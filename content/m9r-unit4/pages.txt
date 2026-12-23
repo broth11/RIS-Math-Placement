@@ -219,7 +219,7 @@ A student writes $(x + 7)^2 = x^2 + 49$. What is wrong?
 - The first term should be $2x$ :: $x \cdot x = x^2$.
 - Nothing is wrong :: Try $x = 1$: $8^2 = 64$, but $1 + 49 = 50$.
 >> $(a + b)^2 = a^2 + 2ab + b^2$ || Use the square of a binomial with $a = x$ and $b = 7$.
->> $x^2 + 2(x)(7) + 7^2$ || Substitute.
+>> $x^2 + 2(x)(7) + 7^2$ || Put $x$ and $7$ into the pattern.
 >> $x^2 + 14x + 49$ || Work out each term.
 ?? expand((x+7)**2)==x**2+14*x+49
 @@mcq Key idea
@@ -676,7 +676,7 @@ Factor completely.
 = $x = 4$, $y = 2$
 ?? [(i,j) for i in range(1,60) for j in range(1,60) if i*j+5*i-3*j==22]==[(4,2)]
 (c) [2] Find $k$ so that $x^3 + 2x^2 + kx + 14$ can be factored by grouping as $(x + 2)(x^2 + k)$.
->> $(x + 2)(x^2 + k) = x^3 + 2x^2 + kx + 2k$ || Expand. || M1
+>> $(x + 2)(x^2 + k) = x^3 + 2x^2 + kx + 2k$ || Expand the product to compare it with the question. || M1
 >> $2k = 14$, so $k = 7$ || Compare the constants. || A1
 = $k = 7$
 ?? expand((x+2)*(x**2+7))==x**3+2*x**2+7*x+14
