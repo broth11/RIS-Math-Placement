@@ -1,0 +1,786 @@
+@@page 1 | Relations and functions | 2.02 | | Functions | C
+Decide if a set of points, a table, a graph or a rule gives a function.
+@@mcq Definition
+What makes a relation a function?
+* Each input has exactly one output :: No $x$-value may be paired with two different $y$-values.
+- Each output has exactly one input :: Two inputs may share an output. For example, $y = x^2$ is a function.
+- Its graph is a straight line :: Curves and separate points can be functions too.
+- Every number can be an input :: A function may have a limited set of inputs.
+>> One input, one output || Think of a function as a rule. The same input must always give the same result.
+>> $(2, 5)$ and $(3, 5)$ can both belong to a function || Different inputs may have the same output.
+>> $(2, 5)$ and $(2, 7)$ cannot || The input $2$ would have two outputs.
+@@mcq Key idea
+Which table shows a relation that is **not** a function?
+* $x$: $1, 4, 4, 6$ and $y$: $2, 3, 5, 7$ :: The input $4$ has two outputs, $3$ and $5$.
+- $x$: $1, 2, 3, 4$ and $y$: $6, 6, 6, 6$ :: Every input has one output. They may all be equal.
+- $x$: $0, 2, 4, 6$ and $y$: $1, 3, 1, 3$ :: Outputs may repeat.
+- $x$: $-1, 0, 1, 2$ and $y$: $5, 4, 3, 2$ :: No input repeats, so this is a function.
+>> Look for a repeated $x$-value || Only a repeated input can stop a relation from being a function.
+>> $x = 4$ gives $y = 3$ and $y = 5$ || One input has two different outputs, so this is not a function.
+@@mcq Conclusion
+The vertical line $x = 2$ meets a graph at two points. What does this tell you?
+* The graph is not a function :: The input $2$ has two outputs.
+- The graph is a function :: A function meets every vertical line at most once.
+- You need to check more vertical lines before you can decide :: One failure is enough.
+- The graph is a parabola :: Other graphs, such as circles, do this too.
+>> Points on $x = 2$ all have the input $2$ || A vertical line collects the points with one $x$-value.
+>> Two points means two outputs for $x = 2$ || This breaks the rule for a function. This is the vertical line test.
+@@frq Basic | Function or not?
+Say if each relation is a function. Give a reason.
+(a) [2] $\{(-4, 1), (-1, 6), (0, 1), (3, 8)\}$
+>> Inputs: $-4$, $-1$, $0$, $3$ || List the $x$-values and look for a repeat. || M1
+>> It is a function || No input repeats, so each has one output. The output $1$ may appear twice. || R1
+= Yes, it is a function.
+?? len({-4,-1,0,3})==4
+(b) [2] $\{(5, 2), (3, 0), (5, -2), (1, 4)\}$
+>> The input $5$ appears twice || It is paired with $2$ and with $-2$. || M1
+>> It is not a function || One input has two different outputs. || R1
+= No, it is not a function.
+?? len({5,3,5,1})==3
+@@frq On-level | Use the vertical line test
+Say if each graph shows a function. Give a reason.
+(a) [2] Graph A
+
+[[plot -8 8 -6 6 | grid | par 0.5,0,-4 ; 1,0 ; -5 5]]
+>> $x = 0$ meets the graph where $y$ is about $2.8$ and $-2.8$ || Draw a vertical line, such as the $y$-axis. || M1
+>> It is not a function || The input $0$ has two outputs. || R1
+= Not a function
+?? len(solve(x**2/2-4,x))==2
+(b) [2] Graph B
+
+[[plot -8 8 -6 6 | grid | -0.5,0,4]]
+>> Every vertical line meets the graph once || Imagine a vertical line moving from left to right. || M1
+>> It is a function || Each input has one output. || R1
+= A function
+?? True
+(c) [2] Write one point that could be added to $\{(1, 3), (2, 5), (4, 5)\}$ so that the new relation is **not** a function, and explain.
+>> Use an input that is there already, with a new output, such as $(2, 0)$ || A repeated input is needed. || M1
+>> $2$ would have the outputs $5$ and $0$ || One input with two outputs is not allowed. || R1
+= For example $(2, 0)$. Any point with $x = 1$, $2$ or $4$ and a new $y$-value works.
+?? True
+@@frq Advanced | Discrete or continuous
+(a) [2] A shop sells pens for $15$ baht each. Is the cost a function of the number of pens? Is its graph discrete or continuous?
+>> It is a function || Each number of pens has exactly one cost. || A1
+>> It is discrete || You can buy only whole pens, so the graph is separate points. || R1
+= A function, and discrete
+?? True
+(b) [2] Water runs into a tank at $6$ liters per minute for $10$ minutes. Is the volume a discrete or a continuous function of time? Give a reason.
+>> Time can be any number from $0$ to $10$, such as $2.5$ minutes || Think about which inputs make sense. || M1
+>> It is continuous || The graph is a line segment with no gaps. || R1
+= Continuous
+?? True
+(c) [3] For which value of $k$ is $\{(k, 3), (4, 7), (2k - 6, 5)\}$ certain to have a repeated input? Find every such $k$.
+>> $k = 4$ || The first two inputs are equal. || A1
+>> $2k - 6 = 4$, so $k = 5$ || The last two inputs are equal. || A1
+>> $2k - 6 = k$, so $k = 6$ || The first and last inputs are equal. || A1
+!> For these values the relation is not a function, because the outputs $3$, $7$ and $5$ are all different.
+= $k = 4$, $k = 5$ or $k = 6$
+?? [i for i in range(-20,20) if len({i,4,2*i-6})<3]==[4,5,6]
+
+@@page 2 | Function notation | 2.01, 2.03, 2.04 | 1 | Functions | C
+Read, evaluate and solve with $f(x)$.
+@@mcq Definition
+What does $f(3) = 8$ mean?
+* When the input is $3$, the output is $8$ :: The point $(3, 8)$ is on the graph of $f$.
+- $f$ times $3$ equals $8$ :: The brackets do not mean multiplication here.
+- When the input is $8$, the output is $3$ :: The number in the bracket is the input.
+- $f$ equals $\tfrac83$ :: $f$ is the name of a function, not a number.
+>> $f(\text{input}) = \text{output}$ || The input goes inside the bracket.
+>> $x = 3$ and $y = 8$, so $(3, 8)$ is on the graph || $f(x)$ is another name for $y$.
+@@mcq First step
+Let $g(x) = 7 - 2x$. What do you do first to solve $g(x) = 15$?
+* Write $7 - 2x = 15$ :: The output is $15$, so replace $g(x)$ with $15$.
+- Work out $7 - 2(15)$ :: That is $g(15)$, where $15$ is the input.
+- Write $g = 15x$ :: The bracket does not mean multiply.
+- Write $x = 15$ :: $15$ is the output here.
+>> $7 - 2x = 15$ || $g(x)$ is the output, so set the rule equal to $15$.
+>> $-2x = 8$, so $x = -4$ || Subtract $7$, then divide by $-2$.
+?? 7-2*(-4)==15
+@@mcq Common mistake
+Let $h(x) = x^2 - 3x$. A student writes $h(-2) = -4 + 6 = 2$. What is wrong?
+* $(-2)^2$ is $4$, not $-4$ :: Put the input in brackets before you square it.
+- $-3(-2)$ is $-6$ :: A negative times a negative is positive.
+- They should multiply $h$ by $-2$ :: $h(-2)$ means use $-2$ as the input.
+- Nothing is wrong :: $(-2)^2 - 3(-2) = 10$.
+>> $h(-2) = (-2)^2 - 3(-2)$ || Replace every $x$ with $(-2)$, in brackets.
+>> $h(-2) = 4 + 6 = 10$ || Square first, then multiply, then add.
+?? (-2)**2-3*(-2)==10
+@@frq Basic | Input and output
+Let $f(x) = 6x - 5$.
+(a) [2] Find $f(4)$ and $f(-1)$.
+>> $f(4) = 6(4) - 5 = 19$ || Replace $x$ with $4$. || A1
+>> $f(-1) = 6(-1) - 5 = -11$ || Replace $x$ with $-1$. || A1
+= $f(4) = 19$ and $f(-1) = -11$
+?? 6*4-5==19 and 6*(-1)-5==-11
+(b) [2] Find $x$ if $f(x) = 13$.
+>> $6x - 5 = 13$ || $13$ is the output, so set the rule equal to $13$. || M1
+>> $6x = 18$, so $x = 3$ || Add $5$, then divide by $6$. || A1
+= $x = 3$
+?? solve(6*x-5-13,x)==[3]
+@@frq On-level | From a graph
+The graph shows $y = f(x)$.
+
+[[plot -8 8 -6 6 | grid | seg -6,-2 -2,4 cc | seg -2,4 4,-2 -c]]
+(a) [2] Find $f(-2)$ and $f(4)$.
+>> $f(-2) = 4$ || Find $-2$ on the $x$-axis, go to the graph and read the height. || A1
+>> $f(4) = -2$ || Do the same with $4$. || A1
+= $f(-2) = 4$ and $f(4) = -2$
+?? -(-2)+2==4 and -(4)+2==-2
+(b) [2] Find all the values of $x$ with $f(x) = 1$.
+>> Draw the horizontal line $y = 1$ || $1$ is the output, so look for points at height $1$. || M1
+>> $x = -4$ and $x = 1$ || The line meets the graph at $(-4, 1)$ and $(1, 1)$. || A1
+= $x = -4$ and $x = 1$
+?? R(3,2)*(-4+2)+4==1 and -1+2==1
+(c) [2] The function $T(h)$ gives the temperature of an oven, in $^\circ$C, $h$ minutes after it is turned on. Explain what $T(5) = 120$ and $T(0) = T(40)$ mean.
+>> $T(5) = 120$: after $5$ minutes the oven is at $120^\circ$C || The input is the time and the output is the temperature. || A1
+>> $T(0) = T(40)$: the oven has the same temperature after $40$ minutes as at the start || Two inputs have the same output. || A1
+= After $5$ minutes it is $120^\circ$C. After $40$ minutes it is back to its starting temperature.
+?? True
+@@frq Advanced | Inputs with letters
+Let $f(x) = 3x + 2$ and $g(x) = 10 - x$.
+(a) [2] Find and simplify $f(a - 4)$.
+>> $f(a - 4) = 3(a - 4) + 2$ || Replace $x$ with the whole expression, in brackets. || M1
+>> $= 3a - 12 + 2 = 3a - 10$ || Expand, then combine the numbers. || A1
+= $3a - 10$
+?? expand(3*(k-4)+2)==3*k-10
+(b) [3] Find the value of $x$ for which $f(x) = g(x)$, and the output there.
+# Method 1: Algebra
+>> $3x + 2 = 10 - x$ || Set the two rules equal. || M1
+>> $4x = 8$, so $x = 2$ || Add $x$ and subtract $2$, then divide by $4$. || A1
+>> $f(2) = 3(2) + 2 = 8$ || Put $x = 2$ into either rule. || A1
+# Method 2: Graphing calculator
+>> $y_1 = 3x + 2$ and $y_2 = 10 - x$ || Graph both functions. || M1
+>> $(2, 8)$, so $x = 2$ || Use G-Solv, then INTSECT. || A1
+>> The output is $8$ || Read the $y$-coordinate. || A1
+= $x = 2$, and the output is $8$
+?? solve(3*x+2-10+x,x)==[2] and 10-2==8
+(c) [2] Find $f(x + 1) - f(x)$ and say what it tells you about the graph.
+>> $f(x + 1) - f(x) = 3(x + 1) + 2 - (3x + 2) = 3$ || Expand and combine like terms. || M1
+>> Each step of $1$ to the right goes up $3$, so $3$ is the slope || The answer does not depend on $x$. || R1
+= $3$, which is the slope
+?? expand(3*(x+1)+2-3*x-2)==3
+
+@@page 3 | Domain and range | 2.09, 2.10 | 1, 2 | Functions | C
+Give all the inputs and all the outputs of a relation, as a list, an inequality or an interval.
+@@mcq Definition
+What is the range of $\{(1, 4), (2, 6), (5, 4)\}$?
+* $\{4, 6\}$ :: The range is the set of outputs. Write each one once.
+- $\{1, 2, 5\}$ :: These are the inputs, which make the domain.
+- $\{4, 6, 4\}$ :: A repeated value is written only once in a set.
+- $4 \le y \le 6$ :: The outputs are only $4$ and $6$, not the numbers between them.
+>> Outputs: $4$, $6$, $4$ || Read the second coordinate of each point.
+>> $\{4, 6\}$ || List each value once, in order.
+@@mcq Key idea
+Which direction do you look along to find the domain of a graph?
+* Left to right, along the $x$-axis :: The domain is the set of $x$-values that the graph covers.
+- Bottom to top, along the $y$-axis :: This gives the range.
+- Along the graph, from one end to the other :: The length of the graph does not matter.
+- Only at the points where the graph crosses the axes :: These are the intercepts.
+>> Domain: $x$-values || Look at how far left and how far right the graph goes.
+>> Range: $y$-values || Look at the lowest and highest points.
+@@mcq Conclusion
+A graph has a lowest point at $(2, -5)$ and goes up forever on both sides. What is its range?
+* $[-5, \infty)$ :: The lowest $y$-value is $-5$, and it is included.
+- $[2, \infty)$ :: $2$ is the $x$-coordinate of the lowest point.
+- $(-\infty, \infty)$ :: This is the domain.
+- $(-5, \infty)$ :: The graph reaches $-5$, so it is included.
+>> Lowest $y$-value: $-5$ || Use the $y$-coordinate of the lowest point.
+>> $y \ge -5$, or $[-5, \infty)$ || There is no highest value.
+@@frq Basic | Lists and tables
+(a) [2] Find the domain and range of $\{(-3, 7), (0, 2), (4, 2), (6, -1)\}$.
+>> Domain: $\{-3, 0, 4, 6\}$ || List the $x$-coordinates. || A1
+>> Range: $\{-1, 2, 7\}$ || List the $y$-coordinates once each, in order. || A1
+= Domain $\{-3, 0, 4, 6\}$, range $\{-1, 2, 7\}$
+?? {7,2,2,-1}=={-1,2,7}
+(b) [2] The domain of $f(x) = 2x + 3$ is $\{-1, 0, 5\}$. Find the range.
+>> $f(-1) = 1$, $\; f(0) = 3$, $\; f(5) = 13$ || Put each input into the rule. || M1
+>> Range: $\{1, 3, 13\}$ || Collect the outputs. || A1
+= $\{1, 3, 13\}$
+?? {2*i+3 for i in (-1,0,5)}=={1,3,13}
+@@frq On-level | Read it from the graph
+(a) [4] Find the domain and range. Write each as an inequality and as an interval.
+
+[[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co]]
+>> $-5 \le x < 3$ || Look from left to right. The closed end is included and the open end is not. || A1
+>> $[-5, 3)$ || Use $[$ for the closed end and $)$ for the open end. || A1
+>> $-3 \le y < 5$ || Look from bottom to top. || A1
+>> $[-3, 5)$ || Use the same ends for the outputs. || A1
+= Domain $-5 \le x < 3$, $[-5, 3)$. Range $-3 \le y < 5$, $[-3, 5)$.
+?? -5+2==-3 and 3+2==5
+(b) [2] Find the domain and range of this graph, which continues in the directions shown.
+
+[[plot -8 8 -6 6 | grid | -1,-2,3 | @ -1,4]]
+>> Domain: $(-\infty, \infty)$ || The graph spreads left and right without end. || A1
+>> Range: $(-\infty, 4]$ || The highest point has $y = 4$, and it is included. || A1
+= Domain $(-\infty, \infty)$, range $(-\infty, 4]$
+?? (-x**2-2*x+3).subs(x,-1)==4
+@@frq Advanced | Domains that make sense
+A candle is $18$ cm tall. It gets $1.5$ cm shorter each hour until it is gone. Its height after $t$ hours is $h(t) = 18 - 1.5t$.
+(a) [3] Find the domain of $h$ in this situation.
+>> $t \ge 0$ || Time starts when the candle is lit. || A1
+>> $18 - 1.5t = 0$, so $t = 12$ || The candle is gone when its height is $0$. || M1
+>> $0 \le t \le 12$, or $[0, 12]$ || Put the two limits together. || A1
+= $0 \le t \le 12$
+?? 18-1.5*12==0
+(b) [2] Find the range.
+>> $h(0) = 18$ and $h(12) = 0$ || The height falls all the time, so the ends of the domain give the greatest and least heights. || M1
+>> $0 \le h \le 18$, or $[0, 18]$ || Write the smaller number first. || A1
+= $0 \le h \le 18$
+?? True
+(c) [3] A relation is given by $x = |y| - 3$. Find its domain and range, and say if it is a function.
+>> $|y| \ge 0$, so $x \ge -3$: the domain is $[-3, \infty)$ || An absolute value is never negative, so the least $x$ is $-3$. || A1
+>> The range is $(-\infty, \infty)$ || Any $y$-value can be used. || A1
+>> Not a function: $x = 0$ gives $y = 3$ and $y = -3$ || One input has two outputs. || R1
+= Domain $[-3, \infty)$, range $(-\infty, \infty)$, not a function
+?? abs(3)-3==0 and abs(-3)-3==0
+
+@@page 4 | Slope | 2.05 | 2 | Slope and graphs | C
+Find the slope from two points, a graph, a table or an equation, and say what it means.
+@@mcq Key idea
+What is the slope of a horizontal line?
+* $0$ :: The height does not change, so the rise is $0$.
+- Undefined :: This is the slope of a vertical line, where the run is $0$.
+- $1$ :: A slope of $1$ goes up $1$ for each $1$ to the right.
+- It has no slope at all :: $0$ is a slope.
+>> $m = \dfrac{y_2 - y_1}{x_2 - x_1} = \dfrac{0}{x_2 - x_1} = 0$ || The $y$-values are equal, so the top of the fraction is $0$.
+!> On a vertical line the $x$-values are equal. The bottom is $0$, so the slope is undefined.
+@@mcq Common mistake
+A student finds the slope through $(1, 7)$ and $(4, 1)$ as $\dfrac{7 - 1}{4 - 1} = 2$. What is wrong?
+* The points are subtracted in different orders :: The top uses first minus second, but the bottom uses second minus first.
+- The fraction is upside down :: The change in $y$ is on top, which is right.
+- They should add the coordinates :: Slope uses differences.
+- Nothing is wrong :: The line goes down from left to right, so its slope is negative.
+>> $m = \dfrac{y_2 - y_1}{x_2 - x_1} = \dfrac{1 - 7}{4 - 1}$ || Take second minus first on the top **and** the bottom.
+>> $m = \dfrac{-6}{3} = -2$ || The line goes down, so a negative slope makes sense.
+?? R(1-7,4-1)==-2
+@@mcq Conclusion
+A line gives the cost, $C$ baht, of a taxi ride of $d$ km. Its slope is $6.5$. What does this mean?
+* Each extra kilometer costs $6.5$ baht :: Slope is the change in $C$ for each $1$ km.
+- The ride costs $6.5$ baht before it starts :: That is the $C$-intercept.
+- The ride is $6.5$ km long :: The slope is a rate, not a distance.
+- One baht pays for $6.5$ km :: The rate is the other way around.
+>> $m = \dfrac{\text{change in } C}{\text{change in } d}$ || Slope is the change in the vertical amount divided by the change in the horizontal amount.
+>> $6.5$ baht per km || The units of a slope are the vertical units per horizontal unit.
+@@frq Basic | Two points and a table
+(a) [2] Find the slope of the line through $(-2, 5)$ and $(6, 1)$.
+>> $m = \dfrac{y_2 - y_1}{x_2 - x_1} = \dfrac{1 - 5}{6 - (-2)}$ || Substitute both points in the same order. || M1
+>> $m = \dfrac{-4}{8} = -\dfrac{1}{2}$ || Work out the top and the bottom, then simplify. || A1
+= $-\dfrac{1}{2}$
+?? R(1-5,6+2)==-R(1,2)
+(b) [2] The table shows a linear function. Find its slope.
+
+| $x$ ¦ 2 ¦ 5 ¦ 8 ¦ 11 |
+| $y$ ¦ -1 ¦ 6 ¦ 13 ¦ 20 |
+>> $m = \dfrac{6 - (-1)}{5 - 2}$ || Choose any two columns. || M1
+>> $m = \dfrac{7}{3}$ || The other columns also go up $7$ for each $3$. || A1
+!> The answer is not $7$. The $x$-values go up by $3$, not by $1$.
+= $\dfrac{7}{3}$
+?? R(20-13,11-8)==R(7,3)
+@@frq On-level | Lines on a grid
+(a) [4] Find the slope of each line, $A$ and $B$.
+
+[[plot -8 8 -6 6 | grid | line 0.6666666667,1 | line -3,-4 | name 6,3.6 A | name -3.7,4.5 B]]
+>> $A$ passes through $(0, 1)$ and $(3, 3)$ || Choose two points where the line crosses the corners of the grid. || M1
+>> $m_A = \dfrac{3 - 1}{3 - 0} = \dfrac{2}{3}$ || Up $2$ and right $3$. || A1
+>> $B$ passes through $(-2, 2)$ and $(0, -4)$ || Choose two clear points on $B$. || M1
+>> $m_B = \dfrac{-4 - 2}{0 - (-2)} = \dfrac{-6}{2} = -3$ || The line falls, so the slope is negative. || A1
+= $m_A = \dfrac{2}{3}$ and $m_B = -3$
+?? R(2,3)*3+1==3 and -3*(-2)-4==2
+(b) [2] Find the slope of $5x - 2y = 8$.
+>> $-2y = -5x + 8$ || Subtract $5x$ from both sides to start isolating $y$. || M1
+>> $y = \dfrac{5}{2}x - 4$, so $m = \dfrac{5}{2}$ || Divide every term by $-2$. The slope is the coefficient of $x$. || A1
+= $\dfrac{5}{2}$
+?? diff(solve(5*x-2*y-8,y)[0],x)==R(5,2)
+@@frq Advanced | Find the missing number
+(a) [3] The line through $(3, k)$ and $(-1, 6)$ has slope $\dfrac{3}{4}$. Find $k$.
+>> $\dfrac{6 - k}{-1 - 3} = \dfrac{3}{4}$ || Put the points into the slope formula. || M1
+>> $6 - k = -3$ || Multiply both sides by $-4$. || A1
+>> $k = 9$ || Subtract $6$, then multiply by $-1$. || A1
+= $k = 9$
+?? R(6-9,-1-3)==R(3,4)
+(b) [3] The line $2x + ky = 10$ has slope $-\dfrac{4}{7}$. Find $k$.
+>> $ky = -2x + 10$, so $y = -\dfrac{2}{k}x + \dfrac{10}{k}$ || Write the equation in slope-intercept form. || M1
+>> $-\dfrac{2}{k} = -\dfrac{4}{7}$ || The slope is the coefficient of $x$. || M1
+>> $4k = 14$, so $k = \dfrac{7}{2}$ || Cross multiply, then divide by $4$. || A1
+= $k = \dfrac{7}{2}$
+?? -2/R(7,2)==-R(4,7)
+(c) [2] Do $(0, 2)$, $(4, 5)$ and $(12, 11)$ lie on one line? Explain.
+>> $\dfrac{5 - 2}{4 - 0} = \dfrac{3}{4}$ and $\dfrac{11 - 5}{12 - 4} = \dfrac{6}{8} = \dfrac{3}{4}$ || Find the slope between each pair. || M1
+>> Yes || The slopes are equal and the middle point is shared, so the points are on one line. || R1
+= Yes
+?? R(3,4)==R(6,8)
+
+@@page 5 | Graphing lines from slope and a point | 2.06, 2.07 | 4 | Slope and graphs | C
+Graph lines in slope-intercept form, $y = mx + b$, and in point-slope form, $y - y_1 = m(x - x_1)$.
+@@mcq First step
+How do you start to graph $y = -\dfrac{2}{3}x + 4$?
+* Plot $(0, 4)$ :: This is the $y$-intercept. Then use the slope to find another point.
+- Plot $(4, 0)$ :: The $4$ is the value of $y$ when $x = 0$.
+- Plot $(-2, 3)$ :: The slope is not a point.
+- Plot $\left(0, -\tfrac23\right)$ :: $-\tfrac23$ is the slope, not the intercept.
+>> $b = 4$, so plot $(0, 4)$ || In $y = mx + b$ the $y$-intercept is $(0, b)$.
+>> $m = \dfrac{-2}{3}$: go right $3$ and down $2$ to $(3, 2)$ || Slope is rise over run.
+>> Draw the line through $(0, 4)$ and $(3, 2)$ || Two points fix a line.
+?? -R(2,3)*3+4==2
+@@mcq Key idea
+Which point and slope do you read from $y + 2 = 5(x - 3)$?
+* $(3, -2)$ and slope $5$ :: $y + 2 = y - (-2)$, so $y_1 = -2$.
+- $(-3, 2)$ and slope $5$ :: The signs change: $x - 3$ gives $x_1 = 3$.
+- $(3, 2)$ and slope $5$ :: $y + 2$ means $y_1 = -2$.
+- $(3, -2)$ and slope $-5$ :: The slope is the number in front of the bracket, $5$.
+>> $y - y_1 = m(x - x_1)$ || Compare with point-slope form.
+>> $y - (-2) = 5(x - 3)$ || So $m = 5$, $x_1 = 3$ and $y_1 = -2$.
+@@mcq Common mistake
+A student graphs a line with slope $-\dfrac{1}{4}$ by going down $1$ and **left** $4$ from a point. What is wrong?
+* Going down and left gives a positive slope :: $\dfrac{-1}{-4} = \dfrac14$. Go down $1$ and right $4$ instead.
+- They should go down $4$ and right $1$ :: That gives a slope of $-4$.
+- They should start at $(0, 0)$ :: You can start at any known point on the line.
+- Nothing is wrong :: The line would go up from left to right.
+>> $-\dfrac{1}{4} = \dfrac{-1}{4}$ || Down $1$ and right $4$.
+>> $-\dfrac{1}{4} = \dfrac{1}{-4}$ || Up $1$ and left $4$ is also correct. Only one of the two moves is negative.
+@@frq Basic | Slope-intercept form
+(a) [2] Graph $y = \dfrac{3}{2}x - 5$.
+>> Plot $(0, -5)$. Go right $2$ and up $3$ to $(2, -2)$. || The $y$-intercept is $-5$ and the slope is $\tfrac32$. || M1
+>> [[plot -8 8 -6 6 | grid | line 1.5,-5 | @ 0,-5 2,-2]] || Draw a straight line through both points. || A1
+= A line through $(0, -5)$ and $(2, -2)$
+?? R(3,2)*2-5==-2
+(b) [2] Write the equation of this line in slope-intercept form.
+
+[[plot -8 8 -6 6 | grid | line -0.5,3]]
+>> The line crosses the $y$-axis at $3$, so $b = 3$ || Read the $y$-intercept. || A1
+>> From $(0, 3)$ to $(2, 2)$: $m = \dfrac{-1}{2}$, so $y = -\dfrac{1}{2}x + 3$ || The line goes down $1$ for each $2$ to the right. || A1
+= $y = -\dfrac{1}{2}x + 3$
+?? -R(1,2)*2+3==2
+@@frq On-level | Point-slope form
+(a) [2] Graph $y - 1 = -2(x + 3)$.
+>> Plot $(-3, 1)$. Go right $1$ and down $2$ to $(-2, -1)$. || Compare with $y - y_1 = m(x - x_1)$: the point is $(-3, 1)$ and the slope is $-2$. || M1
+>> [[plot -8 8 -6 6 | grid | line -2,-5 | @ -3,1 -2,-1]] || Draw a straight line through both points. || A1
+= A line through $(-3, 1)$ and $(-2, -1)$
+?? -2*(-3+3)+1==1 and -2*(-2+3)+1==-1
+(b) [2] Write the equation from part (a) in slope-intercept form.
+>> $y - 1 = -2x - 6$ || Expand the bracket. || M1
+>> $y = -2x - 5$ || Add $1$ to both sides. The graph crosses the $y$-axis at $-5$. || A1
+= $y = -2x - 5$
+?? expand(-2*(x+3)+1)==-2*x-5
+(c) [2] Write an equation of the line through $(4, -7)$ with slope $\dfrac{1}{3}$ in point-slope form.
+>> $y - y_1 = m(x - x_1)$ with $m = \dfrac{1}{3}$, $x_1 = 4$ and $y_1 = -7$ || Write the form and match the numbers. || M1
+>> $y + 7 = \dfrac{1}{3}(x - 4)$ || $y - (-7)$ becomes $y + 7$. || A1
+= $y + 7 = \dfrac{1}{3}(x - 4)$
+?? R(1,3)*(4-4)-7==-7
+@@frq Advanced | Filling a pool
+A pool already holds some water. A pump adds water at a steady rate. After $3$ hours there are $34$ m$^3$ in the pool, and after $8$ hours there are $64$ m$^3$.
+(a) [2] Find the rate, in m$^3$ per hour.
+>> $m = \dfrac{64 - 34}{8 - 3}$ || The rate is the slope between $(3, 34)$ and $(8, 64)$. || M1
+>> $m = \dfrac{30}{5} = 6$ m$^3$ per hour || Divide the change in volume by the change in time. || A1
+= $6$ m$^3$ per hour
+?? R(64-34,8-3)==6
+(b) [3] Write the volume, $V$, after $t$ hours in slope-intercept form.
+# Method 1: Point-slope form
+>> $V - 34 = 6(t - 3)$ || Use the point $(3, 34)$ and the slope $6$. || M1
+>> $V - 34 = 6t - 18$ || Expand the bracket. || A1
+>> $V = 6t + 16$ || Add $34$ to both sides. || A1
+# Method 2: Find the intercept
+>> $V = 6t + b$, so $34 = 6(3) + b$ || Substitute the point $(3, 34)$. || M1
+>> $b = 34 - 18 = 16$ || Subtract $18$ from both sides. || A1
+>> $V = 6t + 16$ || Write the equation. || A1
+= $V = 6t + 16$
+?? 6*3+16==34 and 6*8+16==64
+(c) [3] Explain the meaning of the $V$-intercept, and find when the pool holds $100$ m$^3$.
+>> The pool held $16$ m$^3$ when the pump started || At the $V$-intercept, $t = 0$. || R1
+>> $6t + 16 = 100$ || Set $V$ equal to $100$. || M1
+>> $6t = 84$, so $t = 14$ hours || Subtract $16$, then divide by $6$. || A1
+= $16$ m$^3$ at the start; after $14$ hours
+?? 6*14+16==100
+
+@@page 6 | Lines in standard form | 2.08 | 4, 5 | Slope and graphs | C
+Graph $Ax + By = C$ with its intercepts, or by changing it to slope-intercept form.
+@@mcq Key idea
+How do you find the $x$-intercept of $4x - 3y = 24$?
+* Put $y = 0$ and solve for $x$ :: Every point on the $x$-axis has $y = 0$.
+- Put $x = 0$ and solve for $y$ :: This gives the $y$-intercept.
+- Read the number in front of $x$ :: The $4$ is not an intercept.
+- Put $x = 24$ :: $24$ is the constant, not a coordinate.
+>> $4x - 3(0) = 24$ || On the $x$-axis, $y = 0$.
+>> $x = 6$, so the $x$-intercept is $(6, 0)$ || Divide both sides by $4$.
+?? 4*6==24
+@@mcq First step
+You want to write $6x + 2y = 10$ in slope-intercept form. Which first step is correct?
+* Subtract $6x$ from both sides :: This leaves $2y$ alone on the left.
+- Divide only the $2y$ by $2$ :: Every term must be divided.
+- Add $6x$ to both sides :: This gives $12x + 2y$, which does not isolate $y$.
+- Put $x = 0$ :: This finds the $y$-intercept, not the whole equation.
+>> $2y = -6x + 10$ || Subtract $6x$ from both sides.
+>> $y = -3x + 5$ || Divide every term by $2$.
+?? expand(solve(6*x+2*y-10,y)[0])==5-3*x
+@@mcq Conclusion
+What does the graph of $x = -3$ look like?
+* A vertical line through $(-3, 0)$ :: Every point has the $x$-coordinate $-3$.
+- A horizontal line through $(0, -3)$ :: This is $y = -3$.
+- A single point :: $y$ can be any number.
+- A line with slope $-3$ :: There is no $y$ in the equation, so the slope is undefined.
+>> $(-3, 0)$, $(-3, 2)$ and $(-3, -5)$ all satisfy $x = -3$ || $x$ is fixed and $y$ is free.
+>> These points make a vertical line || A vertical line is not a function.
+@@frq Basic | Graph with intercepts
+(a) [3] Find the intercepts of $3x + 4y = 12$ and draw the graph.
+>> $y = 0$: $\; 3x = 12$, so $x = 4$ || Find the $x$-intercept. || A1
+>> $x = 0$: $\; 4y = 12$, so $y = 3$ || Find the $y$-intercept. || A1
+>> [[plot -8 8 -6 6 | grid | line -0.75,3 | @ 4,0 0,3]] || Draw the line through the two intercepts. || A1
+= $(4, 0)$ and $(0, 3)$
+?? 3*4==12 and 4*3==12
+(b) [2] Write $5x - y = 7$ in slope-intercept form.
+>> $-y = -5x + 7$ || Subtract $5x$ from both sides. || M1
+>> $y = 5x - 7$ || Multiply every term by $-1$. || A1
+= $y = 5x - 7$
+?? expand(solve(5*x-y-7,y)[0])==5*x-7
+@@frq On-level | Both ways
+A line has the equation $2x - 5y = -10$.
+(a) [2] Write it in slope-intercept form and state its slope.
+>> $-5y = -2x - 10$ || Subtract $2x$ from both sides. || M1
+>> $y = \dfrac{2}{5}x + 2$, with slope $\dfrac{2}{5}$ || Divide every term by $-5$. || A1
+= $y = \dfrac{2}{5}x + 2$, slope $\dfrac{2}{5}$
+?? expand(solve(2*x-5*y+10,y)[0])==R(2,5)*x+2
+(b) [2] Find both intercepts.
+>> $y = 0$: $\; 2x = -10$, so $(-5, 0)$ || Put $y = 0$ into the original equation. || A1
+>> $x = 0$: $\; -5y = -10$, so $(0, 2)$ || Put $x = 0$ into the original equation. || A1
+= $(-5, 0)$ and $(0, 2)$
+?? 2*(-5)==-10 and -5*2==-10
+(c) [3] Write $y = \dfrac{3}{4}x - 2$ in the form $Ax + By = C$ with whole numbers and $A > 0$.
+>> $4y = 3x - 8$ || Multiply every term by $4$ to clear the fraction. || M1
+>> $-3x + 4y = -8$ || Subtract $3x$ from both sides. || M1
+>> $3x - 4y = 8$ || Multiply every term by $-1$, so that $A$ is positive. || A1
+= $3x - 4y = 8$
+?? expand(3*x-4*(R(3,4)*x-2))==8
+@@frq Advanced | The area between lines
+(a) [3] The line $3x + 2y = 18$ and the axes make a triangle. Find its area.
+>> $(6, 0)$ and $(0, 9)$ || Put $y = 0$, then $x = 0$, to find the intercepts. || M1
+>> Base $6$ and height $9$ || The axes meet at a right angle, so the intercepts give the base and height. || A1
+>> Area $= \dfrac{1}{2}(6)(9) = 27$ square units || Use $A = \tfrac12 bh$. || A1
+= $27$ square units
+?? R(1,2)*6*9==27
+(b) [4] Find the area enclosed by $x = 2$, $y = -1$ and $x + y = 7$.
+>> $x = 2$ and $y = -1$ meet at $(2, -1)$ || Find each corner. A vertical line and a horizontal line meet at a right angle. || A1
+>> $x = 2$: $\; y = 5$, so $(2, 5)$ || Put $x = 2$ into $x + y = 7$. || A1
+>> $y = -1$: $\; x = 8$, so $(8, -1)$ || Put $y = -1$ into $x + y = 7$. || A1
+>> Area $= \dfrac{1}{2}(8 - 2)(5 - (-1)) = \dfrac{1}{2}(6)(6) = 18$ square units || The base is $6$ and the height is $6$. || A1
+= $18$ square units
+?? R(1,2)*(8-2)*(5+1)==18
+(c) [2] The line $3x + 2y = c$ and the axes make a triangle with area $12$, where $c > 0$. Find $c$.
+>> $\dfrac{1}{2} \cdot \dfrac{c}{3} \cdot \dfrac{c}{2} = 12$, so $c^2 = 144$ || The intercepts are $\tfrac{c}{3}$ and $\tfrac{c}{2}$. || M1
+>> $c = 12$ || Take the positive square root, because $c > 0$. || A1
+= $c = 12$
+?? R(1,2)*R(12,3)*R(12,2)==12
+
+@@page 7 | Writing the equation of a line | 2.01, 2.05, 2.07 | 5, 6 | Equations of lines | C
+Find the equation of a line from a slope and a point, from two points, or from a graph.
+@@mcq First step
+You know two points on a line. What do you find first?
+* The slope :: Every form that you need uses the slope and a point.
+- The $y$-intercept :: You can find it after you know the slope.
+- The $x$-intercept :: It is not needed to write the equation.
+- The distance between the points :: Distance does not give the direction of the line.
+>> $m = \dfrac{y_2 - y_1}{x_2 - x_1}$ || Use both points to find the slope.
+>> $y - y_1 = m(x - x_1)$ || Then use the slope with either point.
+@@mcq Key idea
+Which equation is a line with slope $4$ through $(0, -9)$?
+* $y = 4x - 9$ :: $(0, -9)$ is the $y$-intercept, so $b = -9$.
+- $y = -9x + 4$ :: The slope and the intercept are swapped.
+- $y = 4x + 9$ :: The intercept is $-9$.
+- $y = 4(x - 9)$ :: At $x = 0$ this gives $-36$.
+>> $m = 4$ and $b = -9$ || The point has $x = 0$, so it is the $y$-intercept.
+>> $y = 4x - 9$ || Substitute into $y = mx + b$.
+@@mcq Common mistake
+A line has slope $2$ and passes through $(5, 3)$. A student writes $y = 2x + 3$. What is wrong?
+* The $3$ is the height at $x = 5$, not at $x = 0$ :: $b$ must be the $y$-intercept.
+- The slope should be $3$ :: The slope is given as $2$.
+- It should be $y = 5x + 3$ :: $5$ is an $x$-coordinate, not the slope.
+- Nothing is wrong :: At $x = 5$ this gives $13$, not $3$.
+>> $3 = 2(5) + b$ || Substitute the point to find $b$.
+>> $b = 3 - 10 = -7$ || Subtract $10$ from both sides.
+>> $y = 2x - 7$ || Check: $2(5) - 7 = 3$.
+?? 2*5-7==3
+@@frq Basic | Slope and a point
+Write each equation in slope-intercept form.
+(a) [2] Slope $-3$, through $(2, 4)$
+# Method 1: Find the intercept
+>> $4 = -3(2) + b$ || Substitute the slope and the point into $y = mx + b$. || M1
+>> $b = 10$, so $y = -3x + 10$ || Add $6$ to both sides. || A1
+# Method 2: Point-slope form
+>> $y - 4 = -3(x - 2)$ || Substitute into $y - y_1 = m(x - x_1)$. || M1
+>> $y = -3x + 6 + 4 = -3x + 10$ || Expand, then add $4$ to both sides. || A1
+= $y = -3x + 10$
+?? -3*2+10==4
+(b) [3] Through $(1, -2)$ and $(5, 10)$
+>> $m = \dfrac{10 - (-2)}{5 - 1} = \dfrac{12}{4} = 3$ || Find the slope first. || M1
+>> $-2 = 3(1) + b$, so $b = -5$ || Substitute the point $(1, -2)$. || M1
+>> $y = 3x - 5$ || Check with the other point: $3(5) - 5 = 10$. || A1
+= $y = 3x - 5$
+?? 3*1-5==-2 and 3*5-5==10
+@@frq On-level | Three forms
+A line passes through $(-4, 7)$ and $(2, -5)$.
+(a) [2] Find its slope.
+>> $m = \dfrac{-5 - 7}{2 - (-4)}$ || Substitute both points in the same order. || M1
+>> $m = \dfrac{-12}{6} = -2$ || Work out the top and the bottom. || A1
+= $-2$
+?? R(-5-7,2+4)==-2
+(b) [1] Write an equation in point-slope form.
+>> $y - 7 = -2(x + 4)$ || Use the point $(-4, 7)$. With the other point it is $y + 5 = -2(x - 2)$. || A1
+= $y - 7 = -2(x + 4)$
+?? -2*(2+4)+7==-5
+(c) [2] Write it in slope-intercept form as a function, $f(x)$.
+>> $y - 7 = -2x - 8$ || Expand the bracket. || M1
+>> $f(x) = -2x - 1$ || Add $7$ to both sides and write $f(x)$ for $y$. || A1
+= $f(x) = -2x - 1$
+?? expand(-2*(x+4)+7)==-2*x-1
+(d) [2] Is $(50, -101)$ on this line?
+>> $f(50) = -2(50) - 1$ || Substitute $x = 50$. || M1
+>> $f(50) = -101$, so yes || The output matches the $y$-coordinate. || A1
+= Yes
+?? -2*50-1==-101
+@@frq Advanced | A linear model
+Water boils at $100^\circ$C at sea level and at $95^\circ$C at a height of $1500$ m. Suppose the boiling point, $B$, is a linear function of the height, $h$ meters.
+(a) [3] Write $B$ as a function of $h$.
+>> $m = \dfrac{95 - 100}{1500 - 0} = -\dfrac{1}{300}$ || Use the points $(0, 100)$ and $(1500, 95)$. || M1A1
+>> $B(h) = -\dfrac{1}{300}h + 100$ || The $B$-intercept is $100$, because $h = 0$ at sea level. || A1
+= $B(h) = -\dfrac{1}{300}h + 100$
+?? -R(1500,300)+100==95
+(b) [2] Predict the boiling point at the top of Doi Inthanon, $2565$ m high.
+>> $B(2565) = -\dfrac{2565}{300} + 100$ || Substitute $h = 2565$. || M1
+>> $B = 91.5 \; (91.45)$, so about $91.5^\circ$C || Divide, then subtract from $100$. || A1
+= About $91.5^\circ$C
+?? abs(-2565/300+100-91.45)<1e-9
+(c) [3] A climber finds that water boils at $88^\circ$C. Estimate the height.
+>> $-\dfrac{1}{300}h + 100 = 88$ || Set $B$ equal to $88$. || M1
+>> $-\dfrac{1}{300}h = -12$ || Subtract $100$ from both sides. || A1
+>> $h = 3600$ m || Multiply both sides by $-300$. || A1
+= $3600$ m
+?? -R(3600,300)+100==88
+
+@@page 8 | Parallel and perpendicular lines | 2.11, 2.12, 2.13, 2.14 | 7 | Equations of lines | C
+Use slopes to recognize parallel and perpendicular lines and to write their equations.
+@@mcq Key idea
+A line has slope $\dfrac{2}{5}$. What is the slope of a line perpendicular to it?
+* $-\dfrac{5}{2}$ :: Turn the fraction upside down and change the sign.
+- $\dfrac{2}{5}$ :: This is the slope of a parallel line.
+- $-\dfrac{2}{5}$ :: The fraction must be turned upside down too.
+- $\dfrac{5}{2}$ :: The sign must change too.
+>> $m_1 \times m_2 = -1$ || The slopes of perpendicular lines multiply to $-1$.
+>> $\dfrac{2}{5} \times \left(-\dfrac{5}{2}\right) = -1$ || So the perpendicular slope is the negative reciprocal.
+?? R(2,5)*(-R(5,2))==-1
+@@mcq Conclusion
+How are $y = 3x + 1$ and $6x - 2y = 7$ related?
+* Parallel :: Both have slope $3$, and their $y$-intercepts are different.
+- Perpendicular :: Their slopes would have to multiply to $-1$.
+- The same line :: The $y$-intercepts are $1$ and $-\tfrac72$.
+- They cross, but not at a right angle :: Lines with equal slopes do not cross.
+>> $-2y = -6x + 7$, so $y = 3x - \dfrac{7}{2}$ || Write the second line in slope-intercept form.
+>> $3 = 3$ and $1 \ne -\dfrac{7}{2}$ || Equal slopes and different intercepts mean parallel.
+?? expand(solve(6*x-2*y-7,y)[0])==3*x-R(7,2)
+@@mcq Common mistake
+A student says that the line perpendicular to $y = 4$ through $(3, 1)$ is $y = 1$. What should it be?
+* $x = 3$ :: $y = 4$ is horizontal, so the perpendicular line is vertical.
+- $y = 1$ :: This is horizontal, so it is parallel to $y = 4$.
+- $y = -\dfrac{1}{4}x$ :: The $4$ is a height, not a slope.
+- $x = 1$ :: This is vertical, but it does not pass through $(3, 1)$.
+>> $y = 4$ has slope $0$ || It is a horizontal line.
+>> $x = 3$ || A perpendicular line is vertical, and it has the $x$-coordinate of the point.
+@@frq Basic | Compare slopes
+(a) [3] Decide if $y = \dfrac{1}{3}x - 2$ and $3x + y = 5$ are parallel, perpendicular or neither.
+>> $y = -3x + 5$ || Subtract $3x$ to write the second line in slope-intercept form. || M1
+>> $\dfrac{1}{3} \times (-3) = -1$ || Multiply the slopes. || A1
+>> Perpendicular || A product of $-1$ means a right angle. || R1
+= Perpendicular
+?? R(1,3)*(-3)==-1
+(b) [2] Write the equation of the line parallel to $y = -5x + 2$ through $(0, 8)$.
+>> $m = -5$ || Parallel lines have equal slopes. || M1
+>> $y = -5x + 8$ || $(0, 8)$ is the $y$-intercept. || A1
+= $y = -5x + 8$
+?? -5*0+8==8
+@@frq On-level | Through a point
+(a) [3] Find the equation of the line parallel to $y = \dfrac{3}{2}x + 5$ through $(4, -1)$.
+>> $m = \dfrac{3}{2}$ || Parallel lines have equal slopes. || M1
+>> $-1 = \dfrac{3}{2}(4) + b$, so $b = -7$ || Substitute the point, then subtract $6$. || M1
+>> $y = \dfrac{3}{2}x - 7$ || Write the equation. || A1
+= $y = \dfrac{3}{2}x - 7$
+?? R(3,2)*4-7==-1
+(b) [4] Find the equation of the line perpendicular to $x - 2y = 6$ through $(-3, 5)$.
+>> $y = \dfrac{1}{2}x - 3$ || Write the given line in slope-intercept form to find its slope. || M1
+>> $m = -2$ || Take the negative reciprocal of $\tfrac12$. || A1
+>> $y - 5 = -2(x + 3)$ || Use point-slope form with $(-3, 5)$. || M1
+>> $y = -2x - 1$ || Expand to $-2x - 6$, then add $5$. || A1
+= $y = -2x - 1$
+?? -2*(-3)-1==5 and R(1,2)*-2==-1
+@@frq Advanced | What shape is it?
+The points are $A(-2, 1)$, $B(2, 3)$, $C(4, -1)$ and $D(0, -3)$.
+(a) [3] Show that $ABCD$ is a parallelogram.
+>> $m_{AB} = \dfrac{3 - 1}{2 - (-2)} = \dfrac{1}{2}$ and $m_{DC} = \dfrac{-1 - (-3)}{4 - 0} = \dfrac{1}{2}$ || Find the slopes of one pair of opposite sides. || M1
+>> $m_{BC} = \dfrac{-1 - 3}{4 - 2} = -2$ and $m_{AD} = \dfrac{-3 - 1}{0 - (-2)} = -2$ || Find the slopes of the other pair. || A1
+>> Both pairs of opposite sides are parallel, so $ABCD$ is a parallelogram || Equal slopes mean parallel sides. || R1
+= Both pairs of opposite sides are parallel (AG)
+?? R(2,4)==R(2,4) and R(-4,2)==-2
+(b) [2] Show that it is a rectangle.
+>> $m_{AB} \times m_{BC} = \dfrac{1}{2} \times (-2) = -1$ || Multiply the slopes of two sides that meet. || M1
+>> $AB$ and $BC$ are perpendicular, so the parallelogram is a rectangle || One right angle in a parallelogram makes all four right angles. || R1
+= $AB \perp BC$ (AG)
+?? R(1,2)*-2==-1
+(c) [3] The line $kx + 3y = 6$ is perpendicular to $AB$. Find $k$.
+>> $y = -\dfrac{k}{3}x + 2$ || Write the line in slope-intercept form. || M1
+>> $-\dfrac{k}{3} = -2$ || The slope perpendicular to $\tfrac12$ is $-2$. || M1
+>> $k = 6$ || Multiply both sides by $-3$. || A1
+= $k = 6$
+?? -R(6,3)==-2
+
+@@page 9 | Midpoint and distance | 2.15, 2.16, 2.17, 2.18 | 4 | Midpoint and distance | C
+Find the middle of a segment and its length from the coordinates of its ends.
+@@mcq Key idea
+How do you find the midpoint of a segment?
+* Find the mean of the $x$-coordinates and the mean of the $y$-coordinates :: The midpoint is halfway in both directions.
+- Subtract the coordinates and divide by $2$ :: This gives half of the change, not a position.
+- Add all four coordinates and divide by $4$ :: A point needs two separate coordinates.
+- Take the square root of the sum of the squares :: This is part of the distance formula.
+>> $M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}\right)$ || Halfway between two numbers is their mean.
+@@mcq Common mistake
+A student finds the distance from $(1, 2)$ to $(4, 6)$ as $\sqrt{3^2 + 4^2} = 3 + 4 = 7$. What is wrong?
+* $\sqrt{9 + 16}$ is $\sqrt{25}$, not $3 + 4$ :: Add first, then take the root.
+- The differences should be $5$ and $8$ :: Distance uses differences: $4 - 1 = 3$ and $6 - 2 = 4$.
+- The squares should be subtracted :: The Pythagorean theorem adds the squares.
+- Nothing is wrong :: The straight path must be shorter than going $3$ across and $4$ up.
+>> $d = \sqrt{(4 - 1)^2 + (6 - 2)^2} = \sqrt{9 + 16}$ || Substitute into the distance formula.
+>> $d = \sqrt{25} = 5$ || Add under the root before you take the square root.
+?? sqrt(9+16)==5
+@@mcq First step
+$M(2, 5)$ is the midpoint of $AB$, and $A$ is $(-1, 3)$. Which equation finds the $x$-coordinate of $B$?
+* $\dfrac{-1 + x}{2} = 2$ :: The mean of the two $x$-coordinates is $2$.
+- $\dfrac{-1 + 2}{2} = x$ :: This finds the midpoint of $A$ and $M$.
+- $\dfrac{-1 + x}{2} = 5$ :: $5$ is the $y$-coordinate of $M$.
+- $-1 + x = 2$ :: The sum must be divided by $2$.
+>> $\dfrac{-1 + x}{2} = 2$ || Write the midpoint formula with $x$ for the unknown end.
+>> $-1 + x = 4$, so $x = 5$ || Multiply both sides by $2$, then add $1$.
+?? R(-1+5,2)==2
+@@frq Basic | Use the formulas
+$P$ is $(-3, 8)$ and $Q$ is $(5, 2)$.
+(a) [2] Find the midpoint of $PQ$.
+>> $M = \left(\dfrac{-3 + 5}{2}, \dfrac{8 + 2}{2}\right)$ || Substitute into the midpoint formula. || M1
+>> $M = (1, 5)$ || Work out each mean. || A1
+= $(1, 5)$
+?? (R(-3+5,2),R(8+2,2))==(1,5)
+(b) [3] Find the length of $PQ$.
+>> $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \sqrt{(5 - (-3))^2 + (2 - 8)^2}$ || Substitute into the distance formula. || M1
+>> $d = \sqrt{64 + 36}$ || Square $8$ and $-6$. Both squares are positive. || A1
+>> $d = \sqrt{100} = 10$ || Add, then take the square root. || A1
+= $10$
+?? sqrt(8**2+6**2)==10
+@@frq On-level | Exact lengths
+(a) [3] Find the distance from $(-2, -1)$ to $(4, 2)$. Give an exact answer and a value to $3$ significant figures.
+>> $d = \sqrt{(4 - (-2))^2 + (2 - (-1))^2} = \sqrt{6^2 + 3^2}$ || Substitute into the distance formula. || M1
+>> $d = \sqrt{45} = \sqrt{9 \times 5} = 3\sqrt{5}$ || Take out the square factor, $9$. || A1
+>> $d = 6.71 \; (6.7082\ldots)$ || Evaluate and round. || A1
+= $3\sqrt{5} \approx 6.71$
+?? sqrt(45)==3*sqrt(5) and near(sqrt(45),6.71)
+(b) [3] $M(3, -2)$ is the midpoint of $CD$. $C$ is $(7, 1)$. Find $D$.
+>> $\dfrac{7 + x}{2} = 3$ and $\dfrac{1 + y}{2} = -2$ || Write one equation for each coordinate. || M1
+>> $7 + x = 6$, so $x = -1$ || Multiply by $2$, then subtract $7$. || A1
+>> $1 + y = -4$, so $y = -5$ and $D$ is $(-1, -5)$ || Multiply by $2$, then subtract $1$. || A1
+= $(-1, -5)$
+?? R(7-1,2)==3 and R(1-5,2)==-2
+@@frq Advanced | A circle and a triangle
+$AB$ is a diameter of a circle, with $A(-4, 1)$ and $B(2, 9)$.
+(a) [4] Find the center and the radius.
+>> Center $= \left(\dfrac{-4 + 2}{2}, \dfrac{1 + 9}{2}\right) = (-1, 5)$ || The center is the midpoint of a diameter. || M1A1
+>> $AB = \sqrt{(2 + 4)^2 + (9 - 1)^2} = \sqrt{36 + 64} = 10$ || Find the length of the diameter. || M1
+>> Radius $= 5$ || Halve the diameter. || A1
+= Center $(-1, 5)$, radius $5$
+?? sqrt(36+64)/2==5
+(b) [2] Is $P(3, 8)$ on the circle?
+>> Distance from the center: $\sqrt{(3 + 1)^2 + (8 - 5)^2} = \sqrt{16 + 9} = 5$ || A point is on the circle if it is one radius from the center. || M1
+>> Yes, because the distance equals the radius || $5 = 5$. || R1
+= Yes
+?? sqrt(16+9)==5
+(c) [3] Find the area of triangle $APB$. You may use the fact that the angle at $P$ is $90^\circ$.
+>> $AP = \sqrt{(3 + 4)^2 + (8 - 1)^2} = \sqrt{98} = 7\sqrt{2}$ || Find one side next to the right angle. || A1
+>> $PB = \sqrt{(2 - 3)^2 + (9 - 8)^2} = \sqrt{2}$ || Find the other side next to the right angle. || A1
+>> Area $= \dfrac{1}{2} \times 7\sqrt{2} \times \sqrt{2} = \dfrac{1}{2}(14) = 7$ || These two sides are the base and the height. || A1
+= $7$ square units
+?? R(1,2)*sqrt(98)*sqrt(2)==7 and 98+2==100
+
+@@page 10 | Absolute value functions | 2.26 | 3, 5 | Absolute value functions | C
+Graph $y = a|x - h| + k$ and describe how it is moved from $y = |x|$.
+@@mcq Key idea
+What is the vertex of $y = |x + 4| - 1$?
+* $(-4, -1)$ :: $|x + 4|$ is $0$ when $x = -4$, and then $y = -1$.
+- $(4, -1)$ :: $x + 4 = 0$ gives $x = -4$.
+- $(-4, 1)$ :: The $-1$ moves the graph down.
+- $(-1, -4)$ :: The $x$-coordinate comes from inside the bars.
+>> $y = a|x - h| + k$ has vertex $(h, k)$ || Compare with the general form.
+>> $y = |x - (-4)| + (-1)$ || So $h = -4$ and $k = -1$.
+?? abs(-4+4)-1==-1
+@@mcq Conclusion
+How is $y = -2|x|$ different from $y = |x|$?
+* It opens downward and is narrower :: The minus sign flips the graph and the $2$ stretches it vertically.
+- It moves down $2$ :: That would be $y = |x| - 2$.
+- It opens downward and is wider :: A stretch by $2$ makes the sides steeper.
+- It moves left $2$ :: That would be $y = |x + 2|$.
+>> $x = 1$: $\; |1| = 1$, but $-2|1| = -2$ || Each height is multiplied by $-2$.
+>> Reflected in the $x$-axis and stretched vertically by $2$ || The sides have slopes $-2$ and $2$ in place of $1$ and $-1$.
+@@mcq Common mistake
+A student says that $y = |x - 3|$ is $y = |x|$ moved $3$ to the left. What is the correct move?
+* $3$ to the right :: The vertex is where $x - 3 = 0$, which is $x = 3$.
+- $3$ to the left :: This is $y = |x + 3|$.
+- $3$ up :: This is $y = |x| + 3$.
+- $3$ down :: This is $y = |x| - 3$.
+>> $x - 3 = 0$, so $x = 3$ || Find the vertex, where the expression inside is $0$.
+>> The vertex moves from $(0, 0)$ to $(3, 0)$ || That is $3$ units to the right.
+@@frq Basic | Graph and describe
+(a) [3] Graph $y = |x - 2| + 1$ and describe the transformations of $y = |x|$.
+>> Vertex $(2, 1)$ || $h = 2$ and $k = 1$. || A1
+>> [[plot -8 8 -6 6 | grid | abs 1,2,1 | @ 2,1]] || Go up $1$ for each $1$ to the left or right of the vertex. || A1
+>> Right $2$ and up $1$ || The vertex moves from $(0, 0)$ to $(2, 1)$. || A1
+= Vertex $(2, 1)$. Shift right $2$ and up $1$.
+?? abs(2-2)+1==1
+(b) [2] Find the $y$-intercept.
+>> $y = |0 - 2| + 1$ || Put $x = 0$. || M1
+>> $y = 2 + 1 = 3$ || $|-2| = 2$. || A1
+= $(0, 3)$
+?? abs(0-2)+1==3
+@@frq On-level | Stretch and reflect
+Let $f(x) = -\dfrac{1}{2}|x + 1| + 4$.
+(a) [3] Describe the transformations from $y = |x|$.
+>> Reflection in the $x$-axis and a vertical compression by a factor of $\tfrac12$ || The number in front is $-\tfrac12$. || A1A1
+>> Shift left $1$ and up $4$ || $h = -1$ and $k = 4$. || A1
+= Reflect in the $x$-axis, compress vertically by $\tfrac12$, shift left $1$ and up $4$
+?? True
+(b) [3] Graph $f$, and state its range.
+>> Vertex $(-1, 4)$ and points $(3, 2)$ and $(-5, 2)$ || Go down $\tfrac12$ for each $1$ from the vertex, so down $2$ after $4$. || M1
+>> [[plot -8 8 -6 6 | grid | abs -0.5,-1,4 | @ -1,4 3,2]] || Draw two straight sides from the vertex. || A1
+>> Range: $y \le 4$, or $(-\infty, 4]$ || The vertex is the highest point. || A1
+= Range $(-\infty, 4]$
+?? -R(1,2)*abs(3+1)+4==2
+(c) [3] Solve $f(x) = 0$.
+>> $-\dfrac{1}{2}|x + 1| = -4$, so $|x + 1| = 8$ || Subtract $4$, then multiply by $-2$. || M1
+>> $x + 1 = 8$ or $x + 1 = -8$ || Split into two equations. || M1
+>> $x = 7$ or $x = -9$ || Subtract $1$ in each. These are the $x$-intercepts. || A1
+= $x = 7$ or $x = -9$
+?? set(solve(-Abs(k+1)/2+4,k))=={7,-9}
+@@frq Advanced | Find the rule
+(a) [3] Write the equation of this graph in the form $y = a|x - h| + k$.
+
+[[plot -8 8 -6 6 | grid | abs 2,-3,-4 | @ -3,-4 0,2]]
+>> $y = a|x + 3| - 4$ || The vertex is $(-3, -4)$, so $h = -3$ and $k = -4$. || M1
+>> $2 = a|0 + 3| - 4$ || Substitute the point $(0, 2)$. || M1
+>> $3a = 6$, so $a = 2$ and $y = 2|x + 3| - 4$ || Add $4$, then divide by $3$. || A1
+= $y = 2|x + 3| - 4$
+?? 2*abs(0+3)-4==2
+(b) [3] For which values of $x$ is $2|x + 3| - 4 < 0$?
+# Method 1: Algebra
+>> $|x + 3| < 2$ || Add $4$, then divide by $2$. || M1
+>> $-2 < x + 3 < 2$ || "Less than" gives an AND. || M1
+>> $-5 < x < -1$ || Subtract $3$ from all three parts. || A1
+# Method 2: Use the graph
+>> The graph meets the $x$-axis at $x = -5$ and $x = -1$ || Each side rises $4$ from the vertex in $2$ steps of $1$. || M1A1
+>> $-5 < x < -1$ || The graph is below the axis between these values. || A1
+= $-5 < x < -1$
+?? solveset(2*Abs(x+3)-4<0,x,S.Reals)==Interval.open(-5,-1)
+(c) [2] The graph is moved right $5$ and up $1$. Write the new equation.
+>> New vertex: $(-3 + 5, -4 + 1) = (2, -3)$ || Move the vertex. The shape does not change. || M1
+>> $y = 2|x - 2| - 3$ || Keep $a = 2$ and use the new vertex. || A1
+= $y = 2|x - 2| - 3$
+?? (-3+5,-4+1)==(2,-3)
