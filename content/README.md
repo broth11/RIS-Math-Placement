@@ -1,16 +1,23 @@
 # How to edit the content
 
-Each unit has a folder, `unit1/` or `unit2/`. Edit its `pages.txt` (lessons and skill practice) or `set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds `docs/data/u1.js` and `u2.js`, and stops if a question breaks a rule. In the "pages it uses" field, a plain number is a page of the same unit and `u1.4` is page 4 of Unit 1. To add a unit, make its folder, add its title to `UNITS` in `tools/build.py`, and add its data file to `docs/index.html`.
+Each unit has a folder: `unit1/` and `unit2/` are Math 9 Accelerated, and `m10a-unit1/` to `m10a-unit3/` are Math 10 Accelerated. Edit its `pages.txt` (lessons and skill practice) or `set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds the files in `docs/data/`, and stops if a question breaks a rule. In the "pages it uses" field, a plain number is a page of the same unit and `u1.4` is page 4 of Unit 1. To add a unit, make its folder, add it to `UNITS` in `tools/build.py`, add its data file to `docs/index.html`, and list it under a class in `COURSES` in `docs/js/app.js`.
+
+A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the questions directly.
 
 | Line | Meaning |
 |---|---|
-| `@@page n \| title \| skills \| pages it uses \| topic` | Starts a page. The next line is its goal. |
+| `@@page n \| title \| skills \| pages it uses \| topic` | Starts a page. The next line is its goal. Two more fields are optional: `C` or `NC` (calculator allowed or not), then `mai` if IB MAI HL expects the skill. |
 | `@@text heading`, `@@ex title`, `@@trap title` | Teaching text, a worked example, a warning box |
 | `@@graph id \| caption` | A Desmos graph. Put `[[desmos id]]` in the text where it should appear. |
 | `@@mcq kind` | An MCQ. `*` marks the right option, `-` a wrong one, and `::` comes before its feedback. The build shuffles the options. |
 | `@@frq level \| title` | An FRQ. Each part starts `(a) [marks]`. |
 | `>> working \|\| reason \|\| marks` | One solution step. In an FRQ the step marks must add up to the marks for the part. |
 | `= answer` | The final answer |
+| `?? expression` | An answer check. It must be true in Python, and `tools/check_m10a.py` runs it. Students never see it. |
+| `[[plot -4 5 -8 6 \| 1,-1,-6 \| @ -2,0 3,0]]` | A graph: the window, then a polynomial's coefficients from the highest power, then labeled points. A second polynomial is dashed. `box left right height` and `tri x,y x,y x,y` add a shaded shape. |
+| `[[venn T C \| 16 \| 11 \| 15 \| 8]]` | A Venn diagram: names, first only, both, second only, neither |
+| `[[tree B 5/9 > B 4/8, G 4/8 \| G 4/9 > B 5/8, G 3/8]]` | A tree diagram with two stages |
+| `[[normal 150 12 \| 160 oo]]` | A normal curve: mean and standard deviation, then the shaded interval |
 | `[[nl -5 5 \| [-3,2) U (4,oo)]]` | A number line. Name a row with `P: [-3,2)`. A third number after the ends sets the tick step. |
 
 In `set.txt`, `@@mcq` and `@@frq` also begin with the pages the question uses, such as `@@frq 5,7 | On-level | title`.

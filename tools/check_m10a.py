@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Recomputes the answers in the Math 10 Accelerated units.
+Each question in content/m10a-unit*/ carries lines that start with '??'. The rest of such a line is
+a Python expression that must be True. build.py ignores these lines, so students never see them.
+Change the line when you change the question. Run: python3 tools/check_m10a.py (needs sympy and scipy)"""
+import re as regex, sys
+from itertools import combinations, permutations
+from math import perm
+from pathlib import Path
+from scipy.stats import binom as _b, norm as _n
+from sympy import *
+
+x, y = symbols('x y')
+k, n, p, m, c = symbols('k n p m c', real=True)
+R = Rational
+def _f(v): return float(re(N(v)))      # re is sympy's real part
+def near(got, want, tol=0.0051):
+    """True if the values agree to about 3 significant figures."""
+    if isinstance(want, (list, tuple)):
+        got = sorted(_f(g) for g in got)
+        return len(got) == len(want) and all(near(a, b, tol) for a, b in zip(got, sorted(want)))
+    g = _f(got)
+    if want == 0: return abs(g) < 1e-9
+    return float(f'{g:.3g}') == float(f'{want:.3g}') or (tol > 0.0051 and abs(g - want) <= tol * abs(want))
+def same_set(a, b):
+    a, b = list(a), list(b)
+    return len(a) == len(b) and all(any(simplify(i - j) == 0 for j in b) for i in a)
+def bpdf(n, p, k): return _b.pmf(k, n, p)
+def bcdf(n, p, k): return _b.cdf(k, n, p)
+def ncdf(lo, hi, m, s): return _n.cdf(float(hi), m, s) - _n.cdf(float(lo), m, s)
+def invn(area, m, s): return _n.ppf(area, m, s)
+
+ROOT = Path(__file__).resolve().parent.parent / 'content'
+bad = total = 0
+for unit in ('m10a-unit1', 'm10a-unit2', 'm10a-unit3'):
+    for name in ('pages.txt', 'set.txt'):
+        head, need = '', None
+        for i, line in enumerate((ROOT / unit / name).read_text(encoding='utf-8').splitlines(), 1):
+            where = f'{unit}/{name}:{i}'
+            if line.startswith('@@') or regex.match(r'\(\w?\) \[', line):
+                if need: bad += 1; print('NO CHECK LINE', need)
+                need = where if line.startswith('(') else None
+            elif line.startswith('??'):
+                need = None; total += 1
+                try: ok = eval(line[2:].strip())
+                except Exception as e: ok = f'{type(e).__name__}: {e}'
+                if ok is not True and ok != true: bad += 1; print('CHECK', where, line[2:90], '->', ok)
+        if need: bad += 1; print('NO CHECK LINE', need)
+print(total, 'checked,', bad, 'to look at')
+sys.exit(bool(bad))

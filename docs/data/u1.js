@@ -1,6 +1,7 @@
 window.UNITS=window.UNITS||{};
 window.UNITS.u1={
  "id": "u1",
+ "no": 1,
  "title": "Solving Equations and Inequalities",
  "pages": [
   {
@@ -370,7 +371,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 2,
@@ -731,7 +734,9 @@ window.UNITS.u1={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 3,
@@ -1095,7 +1100,9 @@ window.UNITS.u1={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 4,
@@ -1524,7 +1531,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 5,
@@ -1933,7 +1942,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 6,
@@ -2290,7 +2301,9 @@ window.UNITS.u1={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 7,
@@ -2666,7 +2679,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 8,
@@ -3017,7 +3032,9 @@ window.UNITS.u1={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 9,
@@ -3421,7 +3438,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 10,
@@ -3796,7 +3815,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 11,
@@ -4217,7 +4238,9 @@ window.UNITS.u1={
      ],
      "marks": 7
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 12,
@@ -4612,7 +4635,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 13,
@@ -5030,7 +5055,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 14,
@@ -5438,7 +5465,9 @@ window.UNITS.u1={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   }
  ],
  "set": [
@@ -5482,7 +5511,8 @@ window.UNITS.u1={
    "marks": 1,
    "pages": [
     1
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m2",
@@ -5521,7 +5551,8 @@ window.UNITS.u1={
    "pages": [
     2,
     3
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m3",
@@ -5559,7 +5590,8 @@ window.UNITS.u1={
    "marks": 1,
    "pages": [
     4
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m4",
@@ -5601,7 +5633,8 @@ window.UNITS.u1={
    "marks": 1,
    "pages": [
     5
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m5",
@@ -5640,7 +5673,8 @@ window.UNITS.u1={
    "pages": [
     6,
     7
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m6",
@@ -5679,7 +5713,8 @@ window.UNITS.u1={
    "pages": [
     8,
     9
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m7",
@@ -5717,7 +5752,8 @@ window.UNITS.u1={
    "marks": 1,
    "pages": [
     10
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m8",
@@ -5755,7 +5791,8 @@ window.UNITS.u1={
    "marks": 1,
    "pages": [
     11
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m9",
@@ -5793,7 +5830,8 @@ window.UNITS.u1={
    "marks": 1,
    "pages": [
     12
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-m10",
@@ -5832,7 +5870,8 @@ window.UNITS.u1={
    "pages": [
     13,
     14
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f1",
@@ -5868,7 +5907,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     1
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f2",
@@ -5904,7 +5944,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     2
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f3",
@@ -5948,7 +5989,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     3
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f4",
@@ -5984,7 +6026,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     4
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f5",
@@ -6025,7 +6068,8 @@ window.UNITS.u1={
    "marks": 4,
    "pages": [
     5
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f6",
@@ -6056,7 +6100,8 @@ window.UNITS.u1={
    "marks": 2,
    "pages": [
     6
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f7",
@@ -6092,7 +6137,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     7
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f8",
@@ -6123,7 +6169,8 @@ window.UNITS.u1={
    "marks": 2,
    "pages": [
     8
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f9",
@@ -6164,7 +6211,8 @@ window.UNITS.u1={
    "marks": 4,
    "pages": [
     9
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f10",
@@ -6200,7 +6248,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     10
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f11",
@@ -6241,7 +6290,8 @@ window.UNITS.u1={
    "marks": 4,
    "pages": [
     11
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f12",
@@ -6282,7 +6332,8 @@ window.UNITS.u1={
    "marks": 4,
    "pages": [
     12
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f13",
@@ -6323,7 +6374,8 @@ window.UNITS.u1={
    "marks": 4,
    "pages": [
     13
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f14",
@@ -6359,7 +6411,8 @@ window.UNITS.u1={
    "marks": 3,
    "pages": [
     14
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f15",
@@ -6451,7 +6504,8 @@ window.UNITS.u1={
     5,
     7,
     9
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f16",
@@ -6539,7 +6593,8 @@ window.UNITS.u1={
     9,
     11,
     13
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f17",
@@ -6623,7 +6678,8 @@ window.UNITS.u1={
     4,
     11,
     12
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "s-f18",
@@ -6711,7 +6767,8 @@ window.UNITS.u1={
     2,
     8,
     9
-   ]
+   ],
+   "calc": false
   }
  ]
 };

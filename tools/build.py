@@ -1,12 +1,19 @@
 #!/usr/bin/env python3
-"""Turn content/unitN/*.txt into docs/data/uN.js. Run: python3 tools/build.py
+"""Turn the text files in content/ into docs/data/*.js. Run: python3 tools/build.py
 The format is described in content/README.md. The build stops on any broken rule."""
 import json, random, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 errors = []
-UNITS = {1: "Solving Equations and Inequalities", 2: "Solving Quadratic, Root and Exponential Equations"}
+# id used in links and saved progress: (folder in content/, number shown, title)
+UNITS = {
+    "u1": ("unit1", 1, "Solving Equations and Inequalities"),
+    "u2": ("unit2", 2, "Solving Quadratic, Root and Exponential Equations"),
+    "a1": ("m10a-unit1", 1, "Quadratics and Complex Numbers"),
+    "a2": ("m10a-unit2", 2, "Polynomials"),
+    "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
+}
 
 def err(where, msg):
     errors.append(f"{where}: {msg}")
@@ -25,6 +32,8 @@ def parse(path):
     for raw in path.read_text(encoding="utf-8").splitlines():
         if raw.startswith("@@"):
             blocks.append((raw[2:].strip(), []))
+        elif raw.startswith("??"):      # an answer check for tools/check_m10a.py
+            continue
         elif blocks:
             blocks[-1][1].append(raw.rstrip())
     return blocks
@@ -97,14 +106,15 @@ def graph(head, body):
 
 def pages(unit):
     out, cur = [], None
-    pre = "" if unit == 1 else f"u{unit}-"    # unit 1 ids stay as they were: browsers have saved them
-    for head, body in parse(ROOT / f"content/unit{unit}/pages.txt"):
+    pre = "" if unit == "u1" else f"{unit}-"  # u1 ids stay as they were: browsers have saved them
+    for head, body in parse(ROOT / f"content/{UNITS[unit][0]}/pages.txt"):
         kind, _, rest = head.partition(" ")
         if kind == "page":
-            n, title, skills, uses, topic = [b.strip() for b in rest.split("|")]
+            n, title, skills, uses, topic, *more = [b.strip() for b in rest.split("|")]
             cur = {"n": int(n), "title": title, "skills": skills, "topic": topic,
                    "uses": [int(x) if x.strip().isdigit() else x.strip() for x in uses.split(",") if x.strip()], "goal": text(body),
-                   "blocks": [], "graphs": {}, "qs": []}
+                   "blocks": [], "graphs": {}, "qs": [],
+                   "calc": more[:1] == ["C"], "mai": "mai" in more}
             out.append(cur)
         elif kind == "graph":
             gid, g = graph(rest, body); cur["graphs"][gid] = g
@@ -137,8 +147,8 @@ def pages(unit):
 
 def unit_set(unit):
     qs = []
-    pre = "" if unit == 1 else f"u{unit}-"
-    for head, body in parse(ROOT / f"content/unit{unit}/set.txt"):
+    pre = "" if unit == "u1" else f"{unit}-"
+    for head, body in parse(ROOT / f"content/{UNITS[unit][0]}/set.txt"):
         kind, _, rest = head.partition(" ")
         first, _, rest = rest.partition("|")
         uses = [int(x) for x in first.split(",")]
@@ -156,12 +166,15 @@ def build(unit):
             if len(dollars.findall(s)) % 2: err(q["id"], f"odd number of $ in {s[:60]!r}")
     if errors:
         sys.exit("\n".join(errors))
-    data = {"id": f"u{unit}", "title": UNITS[unit], "pages": P, "set": S}
-    (ROOT / f"docs/data/u{unit}.js").write_text(f"window.UNITS=window.UNITS||{{}};\nwindow.UNITS.u{unit}=" +
+    folder, no, title = UNITS[unit]
+    calc = {p["n"] for p in P if p["calc"]}
+    for q in S: q["calc"] = bool(calc & set(q["pages"]))
+    data = {"id": unit, "no": no, "title": title, "pages": P, "set": S}
+    (ROOT / f"docs/data/{unit}.js").write_text(f"window.UNITS=window.UNITS||{{}};\nwindow.UNITS.{unit}=" +
         json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     allq = [q for p in P for q in p["qs"]]
     c = lambda L, t: sum(q["type"] == t for q in L)
-    print(f"Unit {unit}: {len(P)} pages, {c(allq,'mcq')} MCQs, {c(allq,'frq')} FRQs; "
+    print(f"{folder}: {len(P)} pages, {c(allq,'mcq')} MCQs, {c(allq,'frq')} FRQs; "
           f"set: {c(S,'mcq')} MCQs, {c(S,'frq')} FRQs, {sum(q['marks'] for q in S)} marks")
 
 if __name__ == "__main__":

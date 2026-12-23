@@ -2,24 +2,41 @@
 'use strict';
 const $ = (s, r = document) => r.querySelector(s), app = $('#app');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
-const ALL = Object.keys(window.UNITS).sort().map(k => window.UNITS[k]);
+
+/* ---------- courses: the class to enter, and the units its placement test expects ---------- */
+// "only" keeps the skills that one class needs from a unit that several classes share.
+const COURSES = {
+  'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2'], first: 3,
+    later: ['Function Modeling and Regression', 'Functions and Transformations', 'Univariate Statistics', 'Probability', 'Triangle Trigonometry', 'Geometry and 3D Trigonometry']},
+  'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4, only: p => p.mai,
+    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that match its placement test.',
+    later: ['Exponential and Logarithmic Functions', 'Trigonometry']},
+  'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
+    later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},
+};
+const CLASSES = ['Math 9 Regular', 'Math 9 Accelerated', 'Math 10 Regular', 'math-10-accelerated', 'AP Precalculus',
+  'AP Calculus AB or BC', 'AP Statistics', 'IB MAI SL', 'ib-mai-hl', 'IB MAA SL', 'ib-maa-hl'];
+
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
-// The unit being shown, its pages by number, and its test length (one minute a mark).
-let U, PAGE, TEST_MIN, mcqs;
-function use(id) {
-  U = window.UNITS[id]; PAGE = pagesIn(U);
+// A unit as one course sees it. Pages are renumbered (no) when some are left out; p.n stays fixed for links.
+const views = {};
+function view(c, id) {
+  return views[c + id] ||= (() => {
+    const only = COURSES[c].only || (() => true), u = window.UNITS[id];
+    const pages = u.pages.filter(only).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
+    return {...u, pages, set: u.set.filter(q => q.pages.every(n => has.has(n))), key: COURSES[c].only ? `${id}@${c}` : id};
+  })();
+}
+// The course and unit being shown, its pages by number, and its test length (one minute a mark).
+let C = null, U, PAGE, TEST_MIN, mcqs;
+function use(c, id) {
+  C = c; U = view(c, id); PAGE = pagesIn(U);
   TEST_MIN = U.set.reduce((t, q) => t + q.marks, 0);
   mcqs = U.set.filter(q => q.type === 'mcq').length;
 }
-const unitNo = u => u.id.slice(1);
-
-const CLASSES = [
-  ['Math 9 Regular'], ['Math 9 Accelerated'], ['Math 10 Regular'],
-  ['Math 10 Accelerated', '#math-10-accelerated', 'Based on Math 9 Accelerated'],
-  ['AP Precalculus'], ['AP Calculus AB or BC'], ['AP Statistics'],
-  ['IB MAI SL'], ['IB MAI HL'], ['IB MAA SL'], ['IB MAA HL']];
-const LATER = ['Function Modeling and Regression', 'Functions and Transformations',
-  'Univariate Statistics', 'Probability', 'Triangle Trigonometry', 'Geometry and 3D Trigonometry'];
+const unitNo = u => u.no;
+const to = (u, rest) => `#${C}/${u.id}-${rest}`;
+const calcWords = u => !u.set.some(q => q.calc) ? 'No calculator.' : u.set.every(q => q.calc) ? 'Calculator allowed.' : 'Each question says if a calculator is allowed.';
 
 /* ---------- saved progress: this browser only ---------- */
 let D = {};
@@ -37,6 +54,7 @@ function html(t, P) {
   return t.split(/\n\s*\n/).filter(b => b.trim()).map(b => {
     b = b.trim();
     let m;
+    if ((m = b.match(/^\[\[(plot|venn|tree|normal) (.+)\]\]$/))) return figure(m[1], m[2]);
     if ((m = b.match(/^\[\[desmos ([\w-]+)\]\]$/))) return `<div class="fig"><div class="dg" data-g="${m[1]}"><p class="nograph">Loading the Desmos graph…</p></div><div class="cap">${inline(P.graphs[m[1]].cap)}</div></div>`;
     if ((m = b.match(/^\[\[anim ([\w-]+) \| (.+)\]\]$/))) return `<div class="fig"><iframe class="anim" data-a="${m[1]}" title="Animation: ${esc(m[2])}" src="animations/${m[1]}.html?transparent&theme=${theme()}"></iframe><div class="cap">${inline(m[2])}</div></div>`;
     if (/^\[\[nl /.test(b) && /\]\]$/.test(b)) return numberLine(b.slice(5, -2));
@@ -74,50 +92,99 @@ function flip() {
   document.querySelectorAll('.anim').forEach(f => { f.src = `animations/${f.dataset.a}.html?transparent&theme=${D.theme}`; });
 }
 
-const top = () => `<header class="bar"><a class="brand" href="#home">RIS Math Placement Practice</a><span class="draft">Draft</span><span class="sp"></span>${themeBtn()}</header>`;
+const top = extra => `<header class="bar">${extra || ''}<a class="brand" href="#home">RIS Math Placement Practice</a><span class="draft">Draft</span><span class="sp"></span>${themeBtn()}</header>`;
 const count = p => p.qs.filter(q => isDone(q.id)).length;
-const prog = p => `<span class="prog">${count(p)} of ${p.qs.length} questions done<i style="--p:${100 * count(p) / p.qs.length}%"></i></span>`;
 
-/* ---------- choosing ---------- */
+/* ---------- choosing a class ---------- */
 function home() {
   app.innerHTML = `${top()}<main class="wrap"><h1>Which class do you want to enter?</h1>
-  <p class="lede">Pick a class to see the skills its placement test expects. Each skill has a short lesson, then practice questions with full solutions.</p>
-  <div class="classes">${CLASSES.map(([n, h, s]) => h ? `<a class="cls" href="${h}"><b>${n}</b><span>${s}</span></a>` : `<div class="cls"><b>${n}</b><span>Coming later</span></div>`).join('')}</div></main>`;
+  <p class="lede">Pick a class to see the skills its placement test expects, then practice them with full solutions.</p>
+  <div class="classes">${CLASSES.map(c => COURSES[c] ? `<a class="cls" href="#${c}"><b>${COURSES[c].name}</b><span>Based on ${COURSES[c].based}</span></a>` : `<div class="cls"><b>${c}</b><span>Coming later</span></div>`).join('')}</div></main>`;
+}
+
+/* ---------- course page: units on the left, the chosen skill on the right ---------- */
+// The panel is drawn once for each course and then only updated, so it keeps its place and its scroll position.
+function shell(cls) {
+  if (app.firstElementChild?.dataset.c !== C) {
+    const c = COURSES[C];
+    app.innerHTML = `<div class="shell" data-c="${C}">${top('<button id="menu" aria-expanded="true" aria-controls="side">Units</button>')}
+    <nav class="side" id="side" aria-label="Units and skills"><a class="back" href="#home">← All classes</a><a class="cname" href="#${C}">${c.name}</a>
+    ${c.units.map(id => { const u = view(C, id); let last; return `<div class="u" data-u="${id}"><button class="uh" aria-expanded="false" aria-controls="l-${id}"><span><b>Unit ${unitNo(u)}</b>${u.title}</span></button><ul id="l-${id}" hidden>
+      ${u.pages.map(p => { const t = p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : ''; return `${t}<li><a class="sk" data-p="${id}-p${p.n}" href="${to(u, 'p' + p.n)}"><span class="n">${p.no}</span><span>${inline(p.title)}</span><span class="d"></span></a></li>`; }).join('')}
+      <li class="tp">All skills</li><li><a class="sk" data-p="${id}-set" href="${to(u, 'set')}"><span class="n">★</span><span>Unit ${unitNo(u)} set</span><span class="d"></span></a></li></ul></div>`; }).join('')}
+    ${c.later.map((t, i) => `<div class="soon">${c.only ? '' : `<b>Unit ${c.first + i}</b>`}${t}<small>Coming later</small></div>`).join('')}</nav>
+    <main class="pane"></main></div>`;
+    typeset($('.side'));
+    menu(D.menu !== false);
+  }
+  $('.shell').classList.toggle('root', cls === 'overview');
+  if (innerWidth <= 900) menu(false);
+  const pane = $('.pane');
+  pane.className = 'pane ' + cls; pane.innerHTML = '';
+  // Open the unit that holds the current skill.
+  if (cls !== 'overview') openUnit(U.id);
+  const now = location.hash.split('/')[1]?.replace(/(-practice|-results)$/, '');
+  document.querySelectorAll('.sk').forEach(a => a.dataset.p === now ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  $('.sk[aria-current]')?.scrollIntoView({block: 'nearest'});
+  sideCounts();
+  return pane;
+}
+function menu(on) {
+  $('.shell').classList.toggle('closed', !on);
+  $('#menu').setAttribute('aria-expanded', on);
+}
+function openUnit(id) {
+  document.querySelectorAll('.u').forEach(d => {
+    const on = d.dataset.u === id;
+    $('.uh', d).setAttribute('aria-expanded', on); $('ul', d).hidden = !on;
+  });
+}
+function sideCounts() {
+  if (!$('.side')) return;
+  for (const id of COURSES[C].units) {
+    const u = view(C, id);
+    for (const [key, qs] of [...u.pages.map(p => [`${id}-p${p.n}`, p.qs]), [`${id}-set`, u.set]]) {
+      const n = qs.filter(q => isDone(q.id)).length, e = $(`.sk[data-p="${key}"] .d`);
+      e.textContent = n === qs.length ? '✓' : n ? `${n}/${qs.length}` : '';
+      e.classList.toggle('all', n === qs.length);
+      e.setAttribute('aria-label', n ? `${n} of ${qs.length} questions done` : '');
+    }
+  }
 }
 function course() {
-  const unit = u => {
-    const topics = [...new Set(u.pages.map(p => p.topic))], sd = u.set.filter(q => isDone(q.id)).length;
-    return `<section class="unit"><header><h2>Unit ${unitNo(u)}: ${u.title}</h2><span class="muted">No calculator</span></header>
-  ${topics.map(t => `<div class="topic"><h3>${t}</h3>${u.pages.filter(p => p.topic === t).map(p => `<a class="pg" href="#${u.id}-p${p.n}"><span class="n">${p.n}</span><span><b>${inline(p.title)}</b><small>${inline(p.goal)}</small></span>${prog(p)}</a>`).join('')}</div>`).join('')}
-  <div class="setcard"><div><b>Unit ${unitNo(u)} set</b><br><span class="muted">${u.set.length} new questions covering all ${u.pages.length} pages, as practice or as a timed test. ${sd} done so far.</span></div><a class="btn primary" href="#${u.id}-set">Open the unit set</a></div></section>`;
-  };
-  app.innerHTML = `${top()}<main class="wrap"><a class="back" href="#home">← All classes</a><h1>Entering Math 10 Accelerated</h1>
-  <p class="lede">The placement test is based on Math 9 Accelerated. Work through its units in order, because each page builds on earlier ones. If you already know a skill, go straight to its practice.</p>
-  ${ALL.map(unit).join('')}
-  <h2>Later units</h2><ul class="later">${LATER.map((t, i) => `<li>Unit ${i + ALL.length + 1}: ${t}. Coming later.</li>`).join('')}</ul></main>`;
-  typeset(app);
+  const c = COURSES[C], us = c.units.map(id => view(C, id)), all = us.flatMap(u => u.pages.map(p => [u, p]));
+  const next = all.find(([, p]) => count(p) < p.qs.length), begun = all.some(([, p]) => count(p));
+  const pane = shell('overview'), lessons = all.some(([, p]) => p.blocks.length);
+  openUnit(next ? next[0].id : us[0].id);
+  pane.innerHTML = `<div class="wrap"><h1>Entering ${c.name}</h1>
+  <p class="lede">This practice is based on ${c.based}. Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
+  ${c.note ? `<p class="uses">${c.note}</p>` : ''}
+  ${next ? `<p><a class="btn primary" href="${to(next[0], 'p' + next[1].n)}">${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</a></p>` : ''}
+  <table class="res"><tr><th>Unit</th><th>Skills</th><th>Questions done</th></tr>${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...u.set]; return `<tr><td>Unit ${unitNo(u)}: ${u.title}</td><td>${u.pages.length}</td><td>${qs.filter(q => isDone(q.id)).length} of ${qs.length}</td></tr>`; }).join('')}</table></div>`;
+  typeset(pane);
 }
 
 /* ---------- lesson ---------- */
-// A page number in this unit, or "u1.4" for a page in an earlier one.
+// A page number in this unit, or "u1.4" for a page in an earlier one. Pages this course leaves out give ''.
 function useLink(u) {
-  const m = String(u).match(/^(u\d+)\.(\d+)$/), unit = m ? window.UNITS[m[1]] : U, n = m ? +m[2] : u;
-  return `<a href="#${unit.id}-p${n}">${m ? `Unit ${unitNo(unit)}, page ` : ''}${n}. ${inline(pagesIn(unit)[n].title)}</a>`;
+  const m = String(u).match(/^([a-z]\d+)\.(\d+)$/), unit = m ? view(C, m[1]) : U, p = pagesIn(unit)[m ? +m[2] : u];
+  return p ? `<a href="${to(unit, 'p' + p.n)}">${m ? `Unit ${unitNo(unit)}, page ` : ''}${p.no}. ${inline(p.title)}</a>` : '';
 }
+const useLinks = L => L.map(useLink).filter(Boolean).join('; ');
 function lesson(n) {
-  const p = PAGE[n], nx = PAGE[n + 1], pv = PAGE[n - 1], m = p.qs.filter(q => q.type === 'mcq').length;
+  const p = PAGE[n], nx = U.pages[p.no], pv = U.pages[p.no - 2], m = p.qs.filter(q => q.type === 'mcq').length, pane = shell('');
   let ex = 0;
-  app.innerHTML = `${top()}<main class="wrap lesson"><a class="back" href="#math-10-accelerated">← Unit ${unitNo(U)}: ${U.title}</a>
-  <h1>${p.n}. ${inline(p.title)}</h1><p class="lede">${inline(p.goal)}</p>
-  ${p.uses.length ? `<p class="uses"><b>This page uses:</b> ${p.uses.map(useLink).join('; ')}</p>` : ''}
+  pane.innerHTML = `<div class="wrap lesson">
+  <h1>${p.no}. ${inline(p.title)}</h1><p class="lede">${inline(p.goal)}</p>
+  ${p.uses.length ? `<p class="uses"><b>This page uses:</b> ${useLinks(p.uses)}</p>` : ''}
   <div class="body">${p.blocks.map(b =>
     b.k === 'text' ? `${b.h ? `<h2>${inline(b.h)}</h2>` : ''}${html(b.t, p)}` :
     b.k === 'trap' ? `<aside class="trap"><h3>${inline(b.h)}</h3>${html(b.t, p)}</aside>` :
     `<section class="ex"><h3>Example ${++ex}: ${inline(b.h)}</h3><div class="stem">${html(b.t, p)}</div>${steps(b.sol)}${b.ans ? `<p class="ans">${inline(b.ans)}</p>` : ''}</section>`).join('')}</div>
-  <div class="go"><p><b>Practice this skill</b><br><span class="muted">${m} quick multiple choice questions, then 3 written questions: Basic, On-level and Advanced.</span></p><a class="btn primary" href="#${U.id}-p${n}-practice">Start practice</a></div>
-  <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="#${U.id}-p${n - 1}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="#${U.id}-p${n + 1}">${inline(nx.title)} →</a>` : `<a class="btn" href="#${U.id}-set">Unit ${unitNo(U)} set →</a>`}</nav></main>`;
-  typeset(app);
-  app.querySelectorAll('.dg').forEach(e => {
+  <div class="go"><p><b>Practice this skill</b><br><span class="muted">${m} quick multiple choice questions, then 3 written questions: Basic, On-level and Advanced.</span></p><a class="btn primary" href="${to(U, `p${n}-practice`)}">Start practice</a></div>
+  <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="${to(U, 'p' + pv.n)}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="${to(U, 'p' + nx.n)}">${inline(nx.title)} →</a>` : `<a class="btn" href="${to(U, 'set')}">Unit ${unitNo(U)} set →</a>`}</nav></div>`;
+  typeset(pane);
+  pane.querySelectorAll('.dg').forEach(e => {
     // Load each graph only when it is close to the screen.
     const io = new IntersectionObserver(x => { if (x[0].isIntersecting) { io.disconnect(); drawGraph(e, p.graphs[e.dataset.g]); } }, {rootMargin: '400px'});
     io.observe(e);
@@ -126,12 +193,19 @@ function lesson(n) {
 
 /* ---------- practice screen ---------- */
 let S = null, tick = 0;
-const T = () => D.tests[U.id];
+const T = () => D.tests[U.key];
 // mode: practice (answer, retry, solutions) | test (no feedback) | mark (solutions open, student gives marks)
 function practice(qs, name, back, mode, end) {
   S = {qs, i: 0, mode, end, tried: {}};
   if (mode === 'test') S.i = Math.min(T().i || 0, qs.length - 1);
-  app.innerHTML = `<div class="prac"><header class="bar"><a class="btn" href="${back}">← <span>Back</span></a><span class="setname">${inline(name)}</span><nav class="stops" aria-label="Questions"></nav>${mode === 'test' ? '<span id="clock" role="timer"></span><button class="primary" id="finish">Finish</button>' : ''}${themeBtn()}</header><main class="work"></main></div>`;
+  // Practice fills the right pane. The timed test and its marking take the whole screen.
+  const nav = '<nav class="stops" aria-label="Questions"></nav>', full = mode !== 'practice';
+  if (full) app.innerHTML = `<div class="prac"><header class="bar"><a class="btn" href="${back}">← <span>Back</span></a><span class="setname">${inline(name)}</span>${nav}${mode === 'test' ? '<span id="clock" role="timer"></span><button class="primary" id="finish">Finish</button>' : ''}${themeBtn()}</header><main class="work"></main></div>`;
+  else {
+    const pane = shell('prac');
+    pane.innerHTML = `<div class="bar sub"><span class="setname">${inline(name)}</span>${back ? `<a class="btn" href="${back[1]}">${back[0]}</a>` : ''}${nav}</div><div class="work"></div>`;
+    typeset($('.sub', pane));
+  }
   clearInterval(tick);
   if (mode === 'test') { clock(); tick = setInterval(clock, 1000); }
   show(S.i);
@@ -158,8 +232,8 @@ function show(i) {
   if (t) { T().i = i; (T().seen ||= {})[q.id] = 1; save(); }
   $('.work').className = 'work' + (mk ? ' open' : '');
   const title = mc ? `Question ${i + 1}` : `${i + 1}. ${q.title}`;
-  $('.work').innerHTML = `<section class="q" tabindex="0" aria-label="Question"><div class="meta"><span class="tag">${mc ? q.kind : q.level}</span>${q.marks} mark${q.marks > 1 ? 's' : ''}</div><h1>${inline(title)}</h1><div class="txt">${html(q.stem)}</div>
-   ${S.qs[0].pages && !t ? `<p class="links">Uses ${q.pages.map(useLink).join('; ')}</p>` : ''}</section>
+  $('.work').innerHTML = `<section class="q" tabindex="0" aria-label="Question"><div class="meta"><span class="tag">${mc ? q.kind : q.level}</span>${q.marks} mark${q.marks > 1 ? 's' : ''}${q.calc == null ? '' : `<span class="calc">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}</div><h1>${inline(title)}</h1><div class="txt">${html(q.stem)}</div>
+   ${S.qs[0].pages && !t ? `<p class="links">Uses ${useLinks(q.pages)}</p>` : ''}</section>
   <section class="a" aria-label="Your answer">${t ? (mc ? '' : '<div class="acts muted">Write your working on paper. You will mark it at the end.</div>') : mk ? '' : `<div class="acts"><button id="sol" aria-expanded="false">Show solution</button><span class="muted">${mc ? 'Choose an answer.' : 'Work on paper, then check.'}</span></div>`}
    ${mc ? `<div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div>`
      : q.parts.map(p => `<div class="part"><span class="pl">${p.label ? `(${p.label})` : ''}</span><div class="txt">${html(p.text)}</div><span class="pm">[${p.marks}]</span></div>`).join('')}
@@ -169,6 +243,7 @@ function show(i) {
   if (mc && mk) { const a = T().a[q.id]; paint(q, a, true); }
   typeset($('.work')); stops();
   $('.q').scrollTop = 0; if (innerWidth <= 900) scrollTo(0, 0);
+  sideCounts();
 }
 const press = k => document.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', b.dataset.k == k));
 function solution(q, mk) {
@@ -200,22 +275,22 @@ function answer(k) {
   const ok = q.opts[k].ok;
   document.querySelectorAll('.opt').forEach(b => b.classList.remove('no'));
   paint(q, k); typeset($('#fb'));
-  D.q[q.id] = {s: ok ? 'right' : isDone(q.id) ? 'right' : 'wrong'}; save(); stops();
+  D.q[q.id] = {s: ok ? 'right' : isDone(q.id) ? 'right' : 'wrong'}; save(); stops(); sideCounts();
 }
 function finish() {
   const n = S.qs.filter(q => q.type === 'mcq' && T().a[q.id] == null).length;
   if (n && !S.sure) { S.sure = 1; $('#finish').textContent = `${n} MCQ${n > 1 ? 's' : ''} blank. Finish anyway?`; return; }
-  T().end = Date.now(); save(); location.hash = `#${U.id}-set-mark`;
+  T().end = Date.now(); save(); location.hash = to(U, 'set-mark');
 }
 
 /* ---------- unit set ---------- */
 function setStart() {
-  const t = T(), running = t && !t.end;
-  app.innerHTML = `${top()}<main class="wrap"><a class="back" href="#math-10-accelerated">← Unit ${unitNo(U)}: ${U.title}</a><h1>Unit ${unitNo(U)} set</h1>
-  <p class="lede">${mcqs} multiple choice and ${U.set.length - mcqs} written questions, with at least one written question for every page. The last four combine several skills. No calculator.</p>
-  <div class="modes"><section class="mode"><h2>Practice</h2><p>Get feedback on each question as you go. Open the solution whenever you want it.</p><a class="btn primary" href="#${U.id}-set-practice">Start practice</a></section>
-  <section class="mode"><h2>Timed test</h2><p>${TEST_MIN} marks in ${TEST_MIN} minutes, with no feedback until the end. Then you mark your written work from the solutions and see which pages to review.</p>
-  <button class="primary" id="begin">${running ? 'Restart the test' : 'Start the test'}</button>${running ? `<a class="btn" href="#${U.id}-set-test">Continue the test</a>` : t?.end ? `<a class="btn" href="#${U.id}-set-results">See your last results</a>` : ''}</section></div></main>`;
+  const t = T(), running = t && !t.end, multi = U.set.filter(q => q.level === 'Multistage').length, pane = shell('');
+  pane.innerHTML = `<div class="wrap"><h1>Unit ${unitNo(U)} set</h1>
+  <p class="lede">${mcqs} multiple choice and ${U.set.length - mcqs} written questions, with at least one written question for every skill. ${multi > 1 ? `The last ${['', '', 'two', 'three', 'four'][multi]} combine` : 'The last one combines'} several skills. ${calcWords(U)}</p>
+  <div class="modes"><section class="mode"><h2>Practice</h2><p>Get feedback on each question as you go. Open the solution whenever you want it.</p><a class="btn primary" href="${to(U, 'set-practice')}">Start practice</a></section>
+  <section class="mode"><h2>Timed test</h2><p>${TEST_MIN} marks in ${TEST_MIN} minutes, with no feedback until the end. Then you mark your written work from the solutions and see which skills to review.</p>
+  <button class="primary" id="begin">${running ? 'Restart the test' : 'Start the test'}</button>${running ? `<a class="btn" href="${to(U, 'set-test')}">Continue the test</a>` : t?.end ? `<a class="btn" href="${to(U, 'set-results')}">See your last results</a>` : ''}</section></div></div>`;
 }
 function results() {
   const t = T(); if (!t?.end) return setStart();
@@ -225,43 +300,50 @@ function results() {
     sum += g;
     for (const n of q.pages) { (by[n] ||= [0, 0])[0] += g; by[n][1] += q.marks; }
   }
-  const used = Math.round((t.end - t.start) / 60000);
-  app.innerHTML = `${top()}<main class="wrap"><a class="back" href="#${U.id}-set">← Unit ${unitNo(U)} set</a><h1>Your test results</h1>
-  <p class="score">${sum} of ${TEST_MIN}</p><p class="lede">You took ${used} minute${used === 1 ? '' : 's'}. The table counts each question under every page it uses, so the marks in it add up to more than ${TEST_MIN}. This is a practice score, not a placement result.</p>
-  <table class="res"><tr><th>Page</th><th>Marks</th><th>Next step</th></tr>${U.pages.map(p => { const [a, b] = by[p.n], low = a / b < .7; return `<tr class="${low ? 'low' : ''}"><td>${p.n}. ${inline(p.title)}</td><td>${a} of ${b}</td><td>${low ? `<a href="#${U.id}-p${p.n}">Review this page</a>` : 'Looks good'}</td></tr>`; }).join('')}</table>
-  <div class="nav2"><a class="btn" href="#${U.id}-set-mark">Check or change your marks</a><a class="btn primary" href="#math-10-accelerated">Back to Unit ${unitNo(U)}</a></div></main>`;
+  const used = Math.round((t.end - t.start) / 60000), pane = shell('');
+  pane.innerHTML = `<div class="wrap"><a class="back" href="${to(U, 'set')}">← Unit ${unitNo(U)} set</a><h1>Your test results</h1>
+  <p class="score">${sum} of ${TEST_MIN}</p><p class="lede">You took ${used} minute${used === 1 ? '' : 's'}. The table counts each question under every skill it uses, so the marks in it add up to more than ${TEST_MIN}. This is a practice score, not a placement result.</p>
+  <table class="res"><tr><th>Skill</th><th>Marks</th><th>Next step</th></tr>${U.pages.map(p => { const [a, b] = by[p.n], low = a / b < .7; return `<tr class="${low ? 'low' : ''}"><td>${p.no}. ${inline(p.title)}</td><td>${a} of ${b}</td><td>${low ? `<a href="${to(U, 'p' + p.n)}">Review this skill</a>` : 'Looks good'}</td></tr>`; }).join('')}</table>
+  <div class="nav2"><a class="btn" href="${to(U, 'set-mark')}">Check or change your marks</a></div></div>`;
+  typeset(pane);
 }
 
 /* ---------- routes and events ---------- */
 function route() {
   clearInterval(tick); clearGraphs(); S = null;
-  const h = location.hash.slice(1); let m;
-  let title = 'RIS Math Placement Practice';
-  const um = h.match(/^(u\d+)-(p(\d+)(-practice)?|set(-practice|-test|-mark|-results)?)$/);
-  if (um && window.UNITS[um[1]]) use(um[1]);
-  if (h === 'math-10-accelerated') course();
-  else if (!um || !window.UNITS[um[1]]) home();
-  else if (um[3]) {
-    const n = +um[3], p = PAGE[n];
-    if (!p) return home();
-    title = p.title;
-    um[4] ? practice(p.qs, `${n}. ${p.title}`, `#${U.id}-p${n}`, 'practice', PAGE[n + 1] ? ['Next page →', `#${U.id}-p${n + 1}`] : [`Unit ${unitNo(U)} set →`, `#${U.id}-set`]) : lesson(n);
-  } else {
-    const name = `Unit ${unitNo(U)}`;
-    if (um[5] === '-practice') practice(U.set, `${name} set`, `#${U.id}-set`, 'practice', [`Back to ${name}`, '#math-10-accelerated']);
-    else if (um[5] === '-test' && T() && !T().end) practice(U.set, `${name} test`, `#${U.id}-set`, 'test');
-    else if (um[5] === '-mark' && T()?.end) practice(U.set, 'Mark your test', `#${U.id}-set-results`, 'mark');
-    else if (um[5] === '-results') results();
+  let h = decodeURIComponent(location.hash.slice(1)), title = '';
+  // Links from before courses were in the address, such as #u1-p3.
+  if (/^u\d+-/.test(h)) return location.replace('#math-10-accelerated/' + h);
+  const [c, rest = ''] = h.split('/'), m = rest.match(/^([a-z]\d+)-(p(\d+)(-practice)?|set(-practice|-test|-mark|-results)?)$/);
+  if (!COURSES[c]) { C = null; home(); }
+  else if (!m || !COURSES[c].units.includes(m[1])) { C = c; title = COURSES[c].name; course(); }
+  else {
+    use(c, m[1]);
+    const p = PAGE[+m[3]], name = `Unit ${unitNo(U)}`;
+    title = p ? p.title.replace(/\$/g, '') : `${name} set`;
+    if (m[3] && !p) return location.replace('#' + c);
+    if (p) {
+      const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : [`${name} set →`, to(U, 'set')];
+      // A skill without a lesson goes straight to its questions.
+      if (p.blocks.length && !m[4]) lesson(p.n);
+      else practice(p.qs.map(q => ({...q, calc: p.blocks.length ? undefined : p.calc})), `${p.no}. ${p.title}`, p.blocks.length ? ['Lesson', to(U, 'p' + p.n)] : null, 'practice', end);
+    }
+    else if (m[5] === '-practice') practice(U.set, `${name} set`, null, 'practice', [`Back to ${name} set`, to(U, 'set')]);
+    else if (m[5] === '-test' && T() && !T().end) practice(U.set, `${name} test`, to(U, 'set'), 'test');
+    else if (m[5] === '-mark' && T()?.end) practice(U.set, 'Mark your test', to(U, 'set-results'), 'mark');
+    else if (m[5] === '-results') results();
     else setStart();
   }
-  document.title = title === 'RIS Math Placement Practice' ? title : `${title} | RIS Math Placement Practice`;
+  document.title = (title ? title + ' | ' : '') + 'RIS Math Placement Practice';
   scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
 app.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.id === 'theme') return flip();
-  if (b.id === 'begin') { D.tests[U.id] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = `#${U.id}-set-test`; return; }
+  if (b.id === 'menu') { const on = $('.shell').classList.contains('closed'); menu(on); if (innerWidth > 900) { D.menu = on; save(); } return; }
+  if (b.classList.contains('uh')) return openUnit(b.getAttribute('aria-expanded') === 'true' ? null : b.parentNode.dataset.u);
+  if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, 'set-test'); return; }
   if (!S) return;
   const q = S.qs[S.i];
   if (b.dataset.i) show(+b.dataset.i);
@@ -270,8 +352,8 @@ app.addEventListener('click', e => {
   else if (b.id === 'pv') show(S.i - 1);
   else if (b.id === 'sol') setOpen(!$('.work').classList.contains('open'));
   else if (b.id === 'finish' || b.id === 'finish2') finish();
-  else if (b.id === 'results') location.hash = `#${U.id}-set-results`;
-  else if (b.dataset.rate) { D.q[q.id] = {s: b.dataset.rate}; save(); stops(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+  else if (b.id === 'results') location.hash = to(U, 'set-results');
+  else if (b.dataset.rate) { D.q[q.id] = {s: b.dataset.rate}; save(); stops(); sideCounts(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
   else if (b.dataset.d) {
     const k = +b.dataset.p, m = T().m[q.id] ||= q.parts.map(() => 0);
     m[k] = Math.max(0, Math.min(q.parts[k].marks, m[k] + +b.dataset.d)); $('#mk' + k).textContent = m[k]; save(); stops();

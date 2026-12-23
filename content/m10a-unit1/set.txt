@@ -1,0 +1,345 @@
+@@mcq 1 | Conclusion
+A calculator shows that $y = f(x)$ and $y = 5$ meet at $x = -1.2$ and $x = 4.7$. What do these values solve?
+* $f(x) = 5$ :: At a meeting point both graphs have the same output.
+- $f(x) = 0$ :: That needs the graph of $f$ to meet the $x$-axis.
+- $f(5) = x$ :: The $5$ is an output here, not an input.
+- $f(x) > 5$ :: The meeting points give equality only.
+>> $f(-1.2) = 5$ and $f(4.7) = 5$ || Read an intersection as an equation.
+@@mcq 2 | Common mistake
+Which is the complete solution of $x(x - 3) = 2(x - 3)$?
+* $x = 3$ or $x = 2$ :: Move everything to one side: $(x - 3)(x - 2) = 0$.
+- $x = 2$ :: Dividing by $x - 3$ loses the solution $x = 3$.
+- $x = 0$ or $x = 3$ :: The right side is not $0$.
+- $x = -3$ or $x = -2$ :: $x - 3 = 0$ gives $x = 3$.
+>> $(x - 3)(x - 2) = 0$ || Factor out $x - 3$.
+?? set(solve(x*(x-3)-2*(x-3),x))=={3,2}
+@@mcq 5 | Key idea
+Which inequality has the solution $x \le -1$ or $x \ge 6$?
+* $x^2 - 5x - 6 \ge 0$ :: $(x + 1)(x - 6)$ is positive or zero outside the roots.
+- $x^2 - 5x - 6 \le 0$ :: This gives the values between the roots.
+- $x^2 + 5x - 6 \ge 0$ :: This has the roots $-6$ and $1$.
+- $-x^2 + 5x + 6 \ge 0$ :: A negative leading coefficient makes this true between the roots.
+>> $(x + 1)(x - 6) \ge 0$ || Work backward from the roots.
+?? solveset(x**2-5*x-6>=0,x,S.Reals)==Union(Interval(-oo,-1),Interval(6,oo))
+@@mcq 7 | First step
+The graph of $y = x^2$ has been transformed. The new parabola has the vertex $(2, -3)$ and passes through $(3, -7)$. What is its equation?
+* $y = -4(x - 2)^2 - 3$ :: Moving $1$ from the vertex changes the height by $a = -4$.
+- $y = 4(x - 2)^2 - 3$ :: The graph goes down from the vertex, so $a$ is negative.
+- $y = -4(x + 2)^2 - 3$ :: The vertex would be at $x = -2$.
+- $y = -7(x - 2)^2 - 3$ :: At $x = 3$ this gives $-10$.
+>> $a(3 - 2)^2 - 3 = -7$ || Solve for $a$.
+?? (-4*(x-2)**2-3).subs(x,3)==-7
+@@mcq 3,6 | Key idea
+A quadratic is $f(x) = (x - 5)^2 + m$. For which $m$ does $f(x) = 0$ have two real solutions?
+* $m < 0$ :: The vertex $(5, m)$ must be below the $x$-axis.
+- $m > 0$ :: Then the graph stays above the axis.
+- $m = 0$ :: Then there is one repeated solution.
+- $m < 5$ :: Compare the height of the vertex with $0$, not with $5$.
+>> $(x - 5)^2 = -m$ || This needs $-m > 0$.
+@@mcq 4,15 | Definition
+The solutions of $ax^2 + bx + c = 0$ are $\dfrac{-3 \pm \sqrt{-20}}{4}$. Which form is correct?
+* $-\tfrac34 \pm \tfrac{\sqrt5}{2}i$ :: $\sqrt{-20} = 2i\sqrt5$, then divide by $4$.
+- $-\tfrac34 \pm \tfrac{\sqrt{20}}{4}$ :: The minus sign under the root cannot be dropped.
+- $-\tfrac34 \pm 5i$ :: $\sqrt{20}$ is $2\sqrt5$, not $20$.
+- $-3 \pm \tfrac{\sqrt5}{2}i$ :: The $-3$ is divided by $4$ too.
+>> $\dfrac{-3 \pm 2i\sqrt5}{4}$ || Split the fraction.
+?? simplify(2*sqrt(5)/4-sqrt(5)/2)==0
+@@mcq 11 | Common mistake
+A table has $x = 0, 2, 4, 6$ and constant second differences of $8$. What is the coefficient of $x^2$?
+* $1$ :: For a step of $h$, the second difference is $2ah^2$. Here $8a = 8$.
+- $4$ :: $2a = 8$ is true only for a step of $1$.
+- $2$ :: Dividing by the step once is not enough. Use $h^2 = 4$.
+- $8$ :: This is the second difference itself.
+>> $2a(2)^2 = 8$ || Check with $y = x^2$: $0, 4, 16, 36$.
+?? [i*i for i in (0,2,4,6)]==[0,4,16,36] and 16-4-4==8
+@@mcq 12,13 | Conclusion
+$z$ is an imaginary number of the form $bi$, where $b$ is a nonzero integer. What kind of number is $z^2$?
+* A negative integer :: $(bi)^2 = -b^2$.
+- A positive integer :: $i^2 = -1$ makes it negative.
+- Imaginary :: The square of $i$ is real.
+- Irrational :: $b^2$ is an integer.
+>> $z^2 = b^2 i^2 = -b^2$ || $b^2$ is a positive integer.
+@@mcq 14 | Key idea
+Which is always true for a complex number $z = a + bi$ with $a$ and $b$ real?
+* $z\,\overline{z} = |z|^2$ :: Both sides equal $a^2 + b^2$.
+- $z\,\overline{z} = z^2$ :: This is true only for real $z$.
+- $z + \overline{z} = 0$ :: The sum is $2a$.
+- $|z| = a + b$ :: The modulus is $\sqrt{a^2 + b^2}$.
+>> $(a + bi)(a - bi) = a^2 + b^2$ || A sum times a difference.
+@@mcq 8,9 | First step
+You want the greatest value of a quadratic $A(x)$ on a domain $p \le x \le q$. What must you check after finding the vertex?
+* Whether the vertex is inside the domain :: If it is outside, the greatest value is at an endpoint.
+- Whether $A(0)$ is positive :: This does not affect where the greatest value is.
+- Whether the roots are integers :: Roots do not have to be integers.
+- Nothing, because the vertex always gives the greatest value :: This is false for an upward parabola, or when the vertex is outside the domain.
+>> Compare $A(p)$, $A(q)$ and the vertex || Keep only points inside the domain.
+@@frq 1 | On-level | Graph and solve
+Use a graphing calculator. Let $f(x) = 0.4x^2 - 1.5x - 3$.
+(a) [2] Solve $f(x) = 0$ to 3 significant figures.
+>> $x = -1.44$ || First root. || 1
+>> $x = 5.19$ || Second root. || 1
+= $x = -1.44$ or $x = 5.19$
+?? near(solve(R(4,10)*x**2-R(3,2)*x-3,x),[-1.44,5.19])
+(b) [2] Solve $f(x) = 2x - 7$ to 3 significant figures.
+>> Graph $y = 2x - 7$ and use the intersection command || $f(x) = 2x - 7$ where the graphs meet. || 1
+>> $x = 1.35$ or $x = 7.40$ || Read the $x$-coordinates. || 1
+= $x = 1.35$ or $x = 7.40$
+?? near(solve(R(4,10)*x**2-R(7,2)*x+4,x),[1.35,7.40])
+@@frq 2 | On-level | Factor first
+Solve each equation.
+(a) [3] $10x^2 + 11x - 6 = 0$
+>> $10x^2 + 15x - 4x - 6 = 0$ || $15 \cdot (-4) = -60$ and $15 - 4 = 11$. || 1
+>> $(2x + 3)(5x - 2) = 0$ || Factor by grouping. || 1
+>> $x = -\tfrac32$ or $x = \tfrac25$ || Solve each factor. || 1
+= $x = -\tfrac32$ or $x = \tfrac25$
+?? set(solve(10*x**2+11*x-6,x))=={-R(3,2),R(2,5)}
+(b) [2] $(x + 4)^2 = 3(x + 4)$
+>> $(x + 4)(x + 4 - 3) = 0$ || Move all terms to one side and factor out $x + 4$. || 1
+>> $x = -4$ or $x = -1$ || Solve each factor. || 1
+= $x = -4$ or $x = -1$
+?? set(solve((x+4)**2-3*(x+4),x))=={-4,-1}
+@@frq 3 | On-level | Least value
+Let $f(x) = 4x^2 - 24x + 41$.
+(a) [3] Write $f(x)$ in vertex form.
+>> $4(x^2 - 6x) + 41$ || Factor $4$ from the first two terms. || 1
+>> $4(x - 3)^2 - 36 + 41$ || $4 \cdot 9 = 36$. || 1
+>> $4(x - 3)^2 + 5$ || Simplify. || 1
+= $4(x - 3)^2 + 5$
+?? expand(4*(x-3)**2+5)==4*x**2-24*x+41
+(b) [2] Find the greatest value of $\dfrac{10}{f(x)}$.
+>> $f(x)$ is least at $5$ || The fraction is greatest when its positive denominator is least. || 1
+>> $\dfrac{10}{5} = 2$ || It happens at $x = 3$. || 1
+= $2$
+?? 10/minimum(4*x**2-24*x+41,x)==2
+@@frq 4 | On-level | Exact solutions
+() [4] Solve $\dfrac{x}{x - 1} = \dfrac{x + 4}{3}$. Give exact answers.
+>> $3x = (x + 4)(x - 1)$ || Cross multiply. || 1
+>> $x^2 - 4 = 0$ || $x^2 + 3x - 4 - 3x = 0$. || 1
+>> $x = \pm 2$ || Take both square roots. || 1
+>> Neither value is $1$, so both are valid || Check the denominator. || 1
+= $x = 2$ or $x = -2$
+?? set(solve(x/(x-1)-(x+4)/3,x))=={2,-2}
+@@frq 5 | Advanced | A domain
+The function $g(x) = \sqrt{10 + 3x - x^2}$ gives real values only when the expression under the root is not negative.
+() [4] Find the domain of $g$.
+>> $10 + 3x - x^2 \ge 0$ || The condition for a real square root. || 1
+>> $x^2 - 3x - 10 \le 0$ || Multiply by $-1$ and reverse the inequality. || 1
+>> $(x - 5)(x + 2) \le 0$ || Factor. || 1
+>> $-2 \le x \le 5$ || Between the roots. || 1
+= $-2 \le x \le 5$
+?? solveset(10+3*x-x**2>=0,x,S.Reals)==Interval(-2,5)
+@@frq 6 | Advanced | Always positive
+() [4] Find the values of $k$ for which $x^2 + 2kx + (5k + 6) > 0$ for every real $x$.
+>> The discriminant must be negative || An upward parabola with no roots is always positive. || 1
+>> $4k^2 - 4(5k + 6) < 0$ || Substitute. || 1
+>> $k^2 - 5k - 6 < 0$, so $(k - 6)(k + 1) < 0$ || Divide by $4$ and factor. || 1
+>> $-1 < k < 6$ || Between the roots. || 1
+= $-1 < k < 6$
+?? solveset(k**2-5*k-6<0,k,S.Reals)==Interval.open(-1,6)
+@@frq 7 | On-level | Two transformations
+The graph of $f(x) = x^2 - 4$ is changed to $g(x) = -f(x + 1)$.
+(a) [2] Describe the two transformations.
+>> Shift left $1$ || $x + 1$ inside the function. || 1
+>> Reflect in the $x$-axis || The minus sign is outside. || 1
+= Left $1$, and a reflection in the $x$-axis
+?? True
+(b) [3] Find the vertex and the $x$-intercepts of $g$.
+>> Vertex $(0, -4)$ moves to $(-1, 4)$ || Left $1$, then change the sign of the output. || 1
+>> The intercepts $x = \pm2$ move left $1$ || Points on the $x$-axis do not move in the reflection. || 1
+>> $x = -3$ and $x = 1$ || Subtract $1$ from each. || 1
+= Vertex $(-1, 4)$, intercepts $x = -3$ and $x = 1$
+?? set(solve(-((x+1)**2-4),x))=={-3,1} and maximum(-((x+1)**2-4),x)==4
+@@frq 8 | On-level | The widest gap
+() [4] Find the greatest vertical distance between $y = 5 - x^2$ and $y = x^2 - 6x + 5$ for $0 \le x \le 3$.
+>> $d(x) = 5 - x^2 - (x^2 - 6x + 5)$ || Upper minus lower: at $x = 1$ the heights are $4$ and $0$. || 1
+>> $d(x) = -2x^2 + 6x$ || Simplify. || 1
+>> Vertex at $x = 1.5$ || Halfway between the roots $0$ and $3$. || 1
+>> $d(1.5) = 4.5$ || Substitute. || 1
+= $4.5$
+?? maximum(5-x**2-(x**2-6*x+5),x)==R(9,2)
+@@frq 9 | On-level | Largest rectangle
+A rectangle has its base on the $x$-axis and its two upper corners on $y = 6 - 0.5x^2$.
+() [4] Find the greatest possible area.
+>> $A(x) = 2x(6 - 0.5x^2)$ || Width $2x$, height $6 - 0.5x^2$. || 1
+>> $A(x) = 12x - x^3$ || Expand. || 1
+>> Greatest at $x = 2$ || Use the maximum command for $0 < x < \sqrt{12}$. || 1
+>> $A(2) = 16$ || Substitute. || 1
+= $16$
+?? diff(12*x-x**3,x).subs(x,2)==0 and (12*x-x**3).subs(x,2)==16
+@@frq 10 | On-level | Two trains
+Two trains leave the same station at the same time. One travels north at $x$ km/h, and the other travels east $20$ km/h faster. After $2$ hours they are $200$ km apart.
+(a) [3] Show that $x^2 + 20x - 4800 = 0$.
+>> Distances $2x$ and $2(x + 20)$ || Distance is speed times time. || 1
+>> $4x^2 + 4(x + 20)^2 = 40000$ || Use the Pythagorean theorem. || 1
+>> $2x^2 + 40x + 400 = 10000$, so $x^2 + 20x - 4800 = 0$ || Divide by $4$, expand, then divide by $2$. || 1
+= $x^2 + 20x - 4800 = 0$, as required
+?? expand((4*x**2+4*(x+20)**2-40000)/8)==x**2+20*x-4800
+(b) [2] Find the speed of each train.
+>> $x = 60$ or $x = -80$ || $(x - 60)(x + 80) = 0$. || 1
+>> $60$ km/h and $80$ km/h || A speed is positive. || 1
+= $60$ km/h and $80$ km/h
+?? set(solve(x**2+20*x-4800,x))=={60,-80}
+@@frq 11 | On-level | Handshakes
+In a group, each person shakes hands once with every other person. For $1, 2, 3, 4, 5$ people there are $0, 1, 3, 6, 10$ handshakes.
+(a) [2] Use differences to explain why the model is quadratic.
+>> First differences: $1, 2, 3, 4$ || Subtract neighbors. || 1
+>> Second differences: $1, 1, 1$ || They are constant. || 1
+= The second differences are all $1$
+?? [i*(i-1)//2 for i in range(1,6)]==[0,1,3,6,10]
+(b) [3] Find a formula for the number of handshakes $H$ between $n$ people.
+>> $2a = 1$, so $a = 0.5$ || Half of the second difference. || 1
+>> $0.5 + b + c = 0$ and $2 + 2b + c = 1$ || Use $n = 1$ and $n = 2$. || 1
+>> $b = -0.5$, $c = 0$ || Subtract the equations. || 1
+= $H = 0.5n^2 - 0.5n$
+?? True
+@@frq 12 | Basic | Name the sets
+Give the smallest set that contains each number. Choose from natural, integer, rational, irrational and imaginary.
+(a) [1] $\sqrt{\tfrac{4}{9}}$
+>> $\tfrac23$, so rational || Take the root of the top and the bottom. || 1
+= Rational
+?? sqrt(R(4,9))==R(2,3)
+(b) [1] $\sqrt{18}$
+>> $3\sqrt2$, so irrational || $18$ is not a perfect square. || 1
+= Irrational
+?? True
+(c) [1] $i^6 - 2$
+>> $-1 - 2 = -3$, so integer || $i^6 = i^2 = -1$. || 1
+= Integer
+?? I**6-2==-3
+@@frq 13 | On-level | Real or not?
+Let $z = 1 + ki$ and $w = 4 - 2i$, where $k$ is real.
+(a) [3] Write $zw$ in the form $a + bi$.
+>> $4 - 2i + 4ki - 2ki^2$ || Four products. || 1
+>> $-2ki^2 = 2k$ || $i^2 = -1$. || 1
+>> $(4 + 2k) + (4k - 2)i$ || Group the parts. || 1
+= $(4 + 2k) + (4k - 2)i$
+?? expand((1+k*I)*(4-2*I)-((4+2*k)+(4*k-2)*I))==0
+(b) [2] Find $k$ if $zw$ is real, and find $zw$ in that case.
+>> $4k - 2 = 0$, so $k = \tfrac12$ || The imaginary part must be $0$. || 1
+>> $zw = 5$ || $4 + 2 \cdot \tfrac12$. || 1
+= $k = \tfrac12$, $zw = 5$
+?? expand((1+I/2)*(4-2*I))==5
+@@frq 14 | On-level | Quotient and modulus
+Let $z = \dfrac{10}{3 - 4i}$.
+(a) [3] Write $z$ in the form $a + bi$.
+>> $\dfrac{10(3 + 4i)}{25}$ || Multiply by the conjugate: $9 + 16 = 25$. || 1
+>> $\dfrac{30 + 40i}{25}$ || Expand. || 1
+>> $\tfrac65 + \tfrac85 i$ || Divide both parts. || 1
+= $\tfrac65 + \tfrac85 i$
+?? simplify(10/(3-4*I)-(R(6,5)+R(8,5)*I))==0
+(b) [2] Find $|z|$.
+>> $\sqrt{\tfrac{36}{25} + \tfrac{64}{25}}$ || Use the modulus formula. || 1
+>> $\sqrt4 = 2$ || This is also $\tfrac{10}{|3 - 4i|} = \tfrac{10}{5}$. || 1
+= $2$
+?? Abs(R(6,5)+R(8,5)*I)==2
+@@frq 15 | On-level | Imaginary roots
+() [4] Solve $5x^2 - 2x + 1 = 0$ in the form $a + bi$.
+>> $x = \dfrac{2 \pm \sqrt{4 - 20}}{10}$ || Use the formula. || 1
+>> $\sqrt{-16} = 4i$ || Take out $i$. || 1
+>> $x = \dfrac{2 \pm 4i}{10}$ || Substitute. || 1
+>> $x = \tfrac15 \pm \tfrac25 i$ || Divide both parts. || 1
+= $x = \tfrac15 \pm \tfrac25 i$
+?? set(expand(r) for r in solve(5*x**2-2*x+1,x))=={R(1,5)+2*I/5,R(1,5)-2*I/5}
+@@frq 16 | On-level | From root to equation
+() [4] A parabola with real coefficients has the root $5 - 2i$ and passes through $(3, -16)$. Find its equation in the form $y = ax^2 + bx + c$.
+>> $y = a(x^2 - 10x + 29)$ || Sum $10$ and product $25 + 4 = 29$. || 1
+>> $a(9 - 30 + 29) = -16$ || Substitute the point. || 1
+>> $8a = -16$, so $a = -2$ || Solve. || 1
+>> $y = -2x^2 + 20x - 58$ || Expand. || 1
+= $y = -2x^2 + 20x - 58$
+?? (-2*x**2+20*x-58).subs(x,3)==-16 and set(solve(-2*x**2+20*x-58,x))=={5+2*I,5-2*I}
+@@frq 1,5,7 | Multistage | A bridge arch
+The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$ are in meters and the road is at $y = 0$.
+(a) [2] Describe how $y = -0.05x^2$ is moved to give this graph.
+>> Right $20$ || $x - 20$ inside the bracket. || 1
+>> Up $20$ || $+20$ outside. || 1
+= Right $20$ and up $20$
+?? True
+(b) [2] How wide is the arch at road level?
+>> $(x - 20)^2 = 400$, so $x = 0$ or $x = 40$ || Set $y = 0$. || 1
+>> $40$ m || Subtract. || 1
+= $40$ m
+?? set(solve(-R(1,20)*(x-20)**2+20,x))=={0,40}
+(c) [3] For which values of $x$ is the arch at least $15$ m high?
+>> $-0.05(x - 20)^2 + 20 \ge 15$ || Write the condition. || 1
+>> $(x - 20)^2 \le 100$ || Dividing by $-0.05$ reverses the inequality. || 1
+>> $10 \le x \le 30$ || Within $10$ m of the center. || 1
+= $10 \le x \le 30$
+?? solveset(-R(1,20)*(x-20)**2+20>=15,x,S.Reals)==Interval(10,30)
+(d) [2] A second arch has half the width and the same height. Write its equation, if it also starts at $x = 0$.
+>> $y = f(2x)$, where $f$ is the first arch || Halving the width is a horizontal shrink by $\tfrac12$. || 1
+>> $y = -0.05(2x - 20)^2 + 20$ || Replace $x$ with $2x$. || 1
+= $y = -0.05(2x - 20)^2 + 20$, which is $y = -0.2(x - 10)^2 + 20$
+?? set(solve(-R(1,20)*(2*x-20)**2+20,x))=={0,20} and expand(-R(1,20)*(2*x-20)**2-(-R(1,5)*(x-10)**2))==0
+@@frq 3,4,6 | Multistage | One parameter
+Let $f(x) = x^2 - 6x + c$, where $c$ is real.
+(a) [2] Write $f(x)$ in vertex form.
+>> $(x - 3)^2 - 9 + c$ || Half of $-6$ is $-3$. || 1
+>> Vertex $(3, c - 9)$ || Read it from the form. || 1
+= $f(x) = (x - 3)^2 + c - 9$
+?? expand((x-3)**2+c-9)==x**2-6*x+c
+(b) [2] For which values of $c$ does $f(x) = 0$ have two different real solutions?
+>> $36 - 4c > 0$ || The discriminant must be positive. || 1
+>> $c < 9$ || This agrees with a vertex below the axis. || 1
+= $c < 9$
+?? solveset(36-4*c>0,c,S.Reals)==Interval.open(-oo,9)
+(c) [2] Solve $f(x) = 0$ exactly when $c = 2$.
+>> $(x - 3)^2 = 7$ || Use the vertex form. || 1
+>> $x = 3 \pm \sqrt7$ || Take both roots. || 1
+= $x = 3 \pm \sqrt7$
+?? set(solve(x**2-6*x+2,x))=={3+sqrt(7),3-sqrt(7)}
+(d) [3] The solutions of $f(x) = 0$ differ by $4$. Find $c$.
+>> The solutions are $3 \pm \sqrt{9 - c}$ || From $(x - 3)^2 = 9 - c$. || 1
+>> $2\sqrt{9 - c} = 4$ || The difference between them. || 1
+>> $9 - c = 4$, so $c = 5$ || Check: $x^2 - 6x + 5$ has the roots $1$ and $5$. || 1
+= $c = 5$
+?? set(solve(x**2-6*x+5,x))=={1,5}
+@@frq 8,9,10 | Multistage | A greenhouse
+The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.
+(a) [2] Find the width of the floor.
+>> $9 - x^2 = 0$, so $x = \pm3$ || The roof meets the floor. || 1
+>> $6$ m || From $-3$ to $3$. || 1
+= $6$ m
+?? set(solve(9-x**2,x))=={3,-3}
+(b) [3] A rectangular door has its base on the floor and its upper corners on the roof. It must be $2.4$ m wide. Find its height and area.
+>> $x = 1.2$ || Half of the width. || 1
+>> Height $= 9 - 1.44 = 7.56$ m || Substitute. || 1
+>> Area $= 2.4 \cdot 7.56 = 18.1$ m² || Multiply. || 1
+= Height $7.56$ m, area $18.1$ m²
+?? near(9-1.2**2,7.56) and near(2.4*7.56,18.1)
+(c) [3] Find the greatest possible area of such a door, and its width.
+>> $A(x) = 2x(9 - x^2)$ || Width times height. || 1
+>> Greatest area $20.8$ m² || Use the maximum command. || 1
+>> Width $3.46$ m || Double the $x$-value $1.732$. || 1
+= $20.8$ m², with width $3.46$ m
+?? near(2*sqrt(3)*6,20.8) and near(2*sqrt(3),3.46)
+(d) [3] A pipe follows $y = 2x + 1$ inside the greenhouse. Find the greatest vertical distance from the pipe to the roof for $0 \le x \le 2$.
+>> $d(x) = 9 - x^2 - 2x - 1 = -x^2 - 2x + 8$ || Roof minus pipe. || 1
+>> The vertex is at $x = -1$, outside the domain || So check the endpoints. || 1
+>> $d(0) = 8$ m, and $d(2) = 0$ || The distance decreases on this domain. || 1
+= $8$ m, at $x = 0$
+?? [(8-2*x-x**2).subs(x,i) for i in (0,2)]==[8,0]
+@@frq 13,14,15,16 | Multistage | A conjugate pair
+The equation $x^2 - 4x + 20 = 0$ has the roots $z$ and $\overline{z}$, where $z$ has a positive imaginary part.
+(a) [3] Find $z$.
+>> $x = \dfrac{4 \pm \sqrt{16 - 80}}{2}$ || Use the formula. || 1
+>> $\sqrt{-64} = 8i$ || Take out $i$. || 1
+>> $z = 2 + 4i$ || Divide by $2$ and take the positive imaginary part. || 1
+= $z = 2 + 4i$
+?? set(solve(x**2-4*x+20,x))=={2+4*I,2-4*I}
+(b) [2] Find $|z|$ in simplest form.
+>> $\sqrt{4 + 16}$ || Use the modulus formula. || 1
+>> $2\sqrt5$ || $20 = 4 \cdot 5$. || 1
+= $2\sqrt5$
+?? Abs(2+4*I)==2*sqrt(5)
+(c) [3] Write $\dfrac{z}{\overline{z}}$ in the form $a + bi$.
+>> $\dfrac{(2 + 4i)^2}{(2 - 4i)(2 + 4i)}$ || Multiply by the conjugate of the denominator. || 1
+>> $\dfrac{-12 + 16i}{20}$ || $4 + 16i - 16 = -12 + 16i$. || 1
+>> $-\tfrac35 + \tfrac45 i$ || Divide both parts. || 1
+= $-\tfrac35 + \tfrac45 i$
+?? simplify((2+4*I)/(2-4*I)-(-R(3,5)+4*I/5))==0
+(d) [2] A parabola has the same roots and passes through $(0, 5)$. Find its equation.
+>> $y = a(x^2 - 4x + 20)$ and $20a = 5$ || Same roots, unknown $a$. || 1
+>> $y = \tfrac14 x^2 - x + 5$ || $a = \tfrac14$. || 1
+= $y = \tfrac14 x^2 - x + 5$
+?? set(solve(x**2/4-x+5,x))=={2+4*I,2-4*I}

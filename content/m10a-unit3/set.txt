@@ -1,0 +1,318 @@
+@@mcq 4 | Common mistake
+A spinner lands on red with probability $0.4$. It is spun twice. What is the probability of **exactly one** red?
+* $0.48$ :: There are two paths, red then not red, and not red then red: $2(0.4)(0.6)$.
+- $0.24$ :: This is only one of the two orders.
+- $0.16$ :: This is two reds.
+- $0.8$ :: Multiply along a path instead of adding $0.4 + 0.4$.
+>> $0.4(0.6) + 0.6(0.4)$ || Add the two paths.
+?? near(2*0.4*0.6,0.48)
+@@mcq 5 | Key idea
+In a class, every student who studies French also studies history. What is $P(\text{history} \mid \text{French})$?
+* $1$ :: Everyone in the French group studies history.
+- $0$ :: This would mean that nobody studies both.
+- $P(\text{history})$ :: This would mean that the events are independent.
+- It cannot be found without numbers :: The statement gives it directly.
+>> The French circle is inside the history circle || So the overlap is all of French.
+@@mcq 6 | Conclusion
+$P(A) = 0.5$, $P(B) = 0.6$ and $P(A \cup B) = 0.8$. Which is true?
+* $A$ and $B$ are independent :: $P(A \cap B) = 0.3 = 0.5 \times 0.6$.
+- $A$ and $B$ are mutually exclusive :: The overlap is $0.3$, not $0$.
+- $A$ and $B$ are dependent :: The product rule holds.
+- $P(A \mid B) = 0.6$ :: $P(A \mid B) = \tfrac{0.3}{0.6} = 0.5$.
+>> $0.5 + 0.6 - 0.8 = 0.3$ || Find the overlap, then test it.
+?? near(0.5+0.6-0.8,0.3)
+@@mcq 1,2 | First step
+Eight people sit in a row of $8$ chairs. Two of them, Mia and Leo, must sit at the two ends. How do you count the arrangements?
+* $2! \times 6!$ :: Two orders for the ends, then the other six people in the middle.
+- $8! - 2!$ :: The condition is not a small number of cases to subtract.
+- $7! \times 2!$ :: This is for sitting next to each other.
+- $6!$ :: Mia and Leo can swap ends.
+>> $2 \times 720 = 1440$ || Fill the restricted places first.
+?? 2*factorial(6)==1440
+@@mcq 3 | Key idea
+A pizza shop has $9$ toppings. How many different pizzas have exactly $3$ different toppings?
+* $\dbinom93 = 84$ :: The order of the toppings does not matter.
+- ${}^9P_3 = 504$ :: This counts each pizza $6$ times.
+- $9^3 = 729$ :: This allows repeats and counts different orders.
+- $27$ :: This is $9 \times 3$. The number of choices goes down each time.
+>> $\dfrac{9 \cdot 8 \cdot 7}{3!} = 84$ || Divide out the orders.
+?? binomial(9,3)==84
+@@mcq 7 | First step
+A tree diagram shows the causes $A$, $B$ and $C$, then the result $R$. How do you find $P(B \mid R)$?
+* Divide the $B$-then-$R$ path by the sum of all paths that end in $R$ :: This is Bayes' formula.
+- Read it from the branch from $B$ to $R$ :: That branch is $P(R \mid B)$.
+- Multiply all the branches that end in $R$ :: Paths to the same result are added.
+- Divide $P(B)$ by $P(R)$ :: The numerator must be $P(B \cap R)$.
+>> $\dfrac{P(B)P(R \mid B)}{P(R)}$ || The total for $R$ is the denominator.
+@@mcq 8 | Definition
+Which statement about a discrete probability distribution is always true?
+* The probabilities add to $1$ :: One of the listed values must happen.
+- The expected value is one of the possible values :: The mean score on a die is $3.5$.
+- All the values have the same probability :: This is true only for a uniform distribution.
+- The values are whole numbers :: Shoe sizes can include halves.
+>> $\sum P(X = x) = 1$ || Use this to find an unknown probability.
+@@mcq 9,10 | Common mistake
+$X \sim B(12, 0.25)$. Which is $P(\text{more than } 3)$?
+* $1 - P(X \le 3)$ :: "More than $3$" is $4, 5, \ldots, 12$.
+- $1 - P(X \le 2)$ :: This is "$3$ or more".
+- $1 - P(X \le 4)$ :: This leaves out $X = 4$.
+- $P(X \le 3)$ :: This is "at most $3$".
+>> $1 - 0.649 = 0.351$ || Write the list of values to check.
+?? near(1-bcdf(12,0.25,3),0.351) and near(bcdf(12,0.25,3),0.649)
+@@mcq 11 | Key idea
+$X$ is normal with mean $80$, and $P(X < 74) = 0.2$. What is $P(80 < X < 86)$?
+* $0.3$ :: $74$ and $86$ are the same distance from the mean, so $0.2$ is above $86$, and $0.5 - 0.2 = 0.3$.
+- $0.2$ :: This is the area above $86$.
+- $0.6$ :: This is the area between $74$ and $86$.
+- $0.8$ :: This is the area below $86$.
+>> $0.5 - 0.2$ || Use the symmetry about $80$.
+@@mcq 12 | Conclusion
+Ana's score has the $z$-score $1.2$ in math and $0.8$ in science. What can you conclude?
+* Compared with each group, Ana did better in math :: A higher $z$-score is further above the mean, in standard deviations.
+- Ana's math mark is higher than the science mark :: The two tests can have different means and spreads.
+- Ana got $120\%$ in math :: A $z$-score is not a percentage.
+- Ana was below average in science :: A positive $z$-score is above the mean.
+>> $1.2 > 0.8$ || $z$-scores let you compare different scales.
+@@frq 1 | On-level | Simplify and solve
+(a) [2] Simplify $\dfrac{n! + (n - 1)!}{(n - 1)!}$.
+>> $\dfrac{n(n - 1)! + (n - 1)!}{(n - 1)!}$ || $n! = n(n - 1)!$. || 1
+>> $n + 1$ || Divide each term. || 1
+= $n + 1$
+?? [(factorial(i)+factorial(i-1))/factorial(i-1)-(i+1) for i in (3,6)]==[0,0]
+(b) [3] Solve $\dfrac{(n + 2)!}{n!} = 90$.
+>> $(n + 2)(n + 1) = 90$ || Cancel $n!$. || 1
+>> $n^2 + 3n - 88 = 0$ || Collect terms. || 1
+>> $n = 8$ || $(n - 8)(n + 11) = 0$, and $n$ is not negative. || 1
+= $n = 8$
+?? set(solve((n+2)*(n+1)-90,n))=={8,-11}
+@@frq 2 | On-level | Even numbers
+The digits $1, 2, 3, 4, 5, 6, 7$ are used to make $4$-digit numbers. No digit is repeated.
+(a) [2] How many of the numbers are even?
+>> Last digit: $3$ choices ($2$, $4$ or $6$) || Fill the restricted place first. || 1
+>> $3 \cdot 6 \cdot 5 \cdot 4 = 360$ || Then the other three places. || 1
+= $360$
+?? sum(1 for w in permutations(range(1,8),4) if w[-1]%2==0)==360
+(b) [3] How many of the even numbers are greater than $5000$?
+>> Starting with $5$ or $7$: $2 \cdot 3 \cdot 5 \cdot 4 = 120$ || All three even digits are free for the last place. || 1
+>> Starting with $6$: $1 \cdot 2 \cdot 5 \cdot 4 = 40$ || Only $2$ and $4$ are left for the last place. || 1
+>> $120 + 40 = 160$ || Add the separate cases. || 1
+= $160$
+?? sum(1 for w in permutations(range(1,8),4) if w[-1]%2==0 and w[0]>=5)==160
+@@frq 3 | On-level | Playlists
+A playlist of $6$ songs is chosen from $9$ pop songs and $7$ rock songs. The order does not matter.
+(a) [2] How many playlists have the same number of each type?
+>> $\dbinom93\dbinom73$ || Three of each. || 1
+>> $84 \cdot 35 = 2940$ || Multiply. || 1
+= $2940$
+?? binomial(9,3)*binomial(7,3)==2940
+(b) [3] How many have more pop songs than rock songs?
+>> $4$ pop: $\dbinom94\dbinom72 = 2646$ || First case. || 1
+>> $5$ pop: $\dbinom95\dbinom71 = 882$, and $6$ pop: $\dbinom96 = 84$ || The other two cases. || 1
+>> $2646 + 882 + 84 = 3612$ || Add. || 1
+= $3612$
+?? binomial(9,4)*binomial(7,2)+binomial(9,5)*7+binomial(9,6)==3612
+@@frq 4 | On-level | Three circles into two
+In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neither.
+(a) [2] How many have both?
+>> $90 - 17 = 73$ have at least one || Remove those with neither. || 1
+>> $48 + 39 - 73 = 14$ || The overlap was counted twice. || 1
+= $14$
+?? 48+39-73==14
+(b) [3] Two people are chosen at random. Find the probability that both have exactly one of the two pets.
+>> $73 - 14 = 59$ people || Inside one circle only. || 1
+>> $\dfrac{59}{90} \times \dfrac{58}{89}$ || Without replacement. || 1
+>> $0.427$ || Evaluate. || 1
+= $0.427$
+?? near(59/90*58/89,0.427)
+@@frq 5 | On-level | Given that
+$P(A) = 0.6$, $P(B \mid A) = 0.35$ and $P(B \mid A') = 0.5$.
+(a) [2] Find $P(B)$.
+>> $0.6(0.35) + 0.4(0.5)$ || Add the two paths to $B$. || 1
+>> $0.41$ || $0.21 + 0.20$. || 1
+= $0.41$
+?? near(0.6*0.35+0.4*0.5,0.41)
+(b) [2] Find $P(A \cup B)$.
+>> $0.6 + 0.41 - 0.21$ || $P(A \cap B) = 0.21$. || 1
+>> $0.8$ || Evaluate. || 1
+= $0.8$
+?? near(0.6+0.41-0.21,0.8)
+@@frq 6 | On-level | Two alarms
+Two smoke alarms work independently. The first detects smoke with probability $0.9$ and the second with probability $0.85$.
+(a) [2] Find the probability that at least one alarm detects smoke.
+>> $1 - (0.1)(0.15)$ || Complement of both failing. || 1
+>> $0.985$ || Evaluate. || 1
+= $0.985$
+?? near(1-0.015,0.985)
+(b) [3] At least one alarm detected smoke. Find the probability that only the second one did.
+>> $(0.1)(0.85) = 0.085$ || The first fails and the second works. || 1
+>> $\dfrac{0.085}{0.985}$ || Divide by the condition. || 1
+>> $0.0863$ || Evaluate. || 1
+= $0.0863$
+?? near(0.085/0.985,0.0863)
+@@frq 7 | On-level | Email filter
+Of all emails to an office, $35\%$ are spam. The word "prize" is in $24\%$ of spam and in $1\%$ of other emails.
+(a) [2] Find the probability that an email contains "prize".
+>> $0.35(0.24) + 0.65(0.01)$ || Two paths. || 1
+>> $0.0905$ || $0.084 + 0.0065$. || 1
+= $0.0905$
+?? near(0.084+0.0065,0.0905)
+(b) [2] An email contains "prize". Find the probability that it is spam.
+>> $\dfrac{0.084}{0.0905}$ || Bayes' formula. || 1
+>> $0.928$ || Evaluate. || 1
+= $0.928$
+?? near(0.084/0.0905,0.928)
+@@frq 8 | On-level | Find two unknowns
+$X$ takes the values $1, 2, 3, 4$ with probabilities $0.2$, $a$, $b$ and $0.1$. Its expected value is $2.3$.
+(a) [4] Find $a$ and $b$.
+>> $a + b = 0.7$ || The probabilities add to $1$. || 1
+>> $0.2 + 2a + 3b + 0.4 = 2.3$ || Expected value. || 1
+>> $2a + 3b = 1.7$, so $b = 0.3$ || Subtract twice the first equation. || 1
+>> $a = 0.4$ || Substitute back. || 1
+= $a = 0.4$, $b = 0.3$
+?? near(0.2+0.8+0.9+0.4,2.3)
+(b) [1] Is $X$ discrete or continuous?
+>> Discrete || Only four values are possible. || 1
+= Discrete
+?? True
+@@frq 9 | On-level | Exactly
+A goalkeeper saves a penalty with probability $0.22$. There are $9$ penalties, and they are independent.
+(a) [2] Find the probability of exactly $2$ saves.
+>> $\dbinom92(0.22)^2(0.78)^7$ || Binomial formula. || 1
+>> $0.306$ || Evaluate. || 1
+= $0.306$
+?? near(bpdf(9,0.22,2),0.306)
+(b) [2] Find the probability that the **only** saves are the first and the last penalty.
+>> $(0.22)^2(0.78)^7$ || This is one particular order. || 1
+>> $0.00850$ || No combination is needed. || 1
+= $0.00850$
+?? near(0.22**2*0.78**7,0.00850)
+@@frq 10 | On-level | A quality check
+$6\%$ of the tiles from a factory are chipped. A box has $25$ tiles. A box is returned if it has more than $3$ chipped tiles.
+(a) [2] Find the expected number of chipped tiles in a box.
+>> $25(0.06)$ || $np$. || 1
+>> $1.5$ || Multiply. || 1
+= $1.5$
+?? near(25*0.06,1.5)
+(b) [2] Find the probability that a box is returned.
+>> $1 - P(X \le 3)$ || More than $3$. || 1
+>> $0.0598$ || Evaluate. || 1
+= $0.0598$
+?? near(1-bcdf(25,0.06,3),0.0598)
+@@frq 11 | On-level | Reaction times
+Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.
+(a) [2] Find the probability that a time is between $0.25$ s and $0.35$ s.
+>> $P(0.25 < X < 0.35)$ || Enter both bounds. || 1
+>> $0.733$ || Evaluate. || 1
+= $0.733$
+?? near(ncdf(0.25,0.35,0.28,0.04),0.733)
+(b) [2] Of $300$ people, about how many have a time under $0.22$ s?
+>> $P(X < 0.22) = 0.0668$ || Left tail. || 1
+>> $300 \times 0.0668 = 20$ || Expected number. || 1
+= About $20$
+?? near(ncdf(-oo,0.22,0.28,0.04),0.0668) and round(300*float(ncdf(-oo,0.22,0.28,0.04)))==20
+@@frq 12 | On-level | Set the limit
+The life of a phone battery is normal with standard deviation $1.6$ hours. $97\%$ of batteries last at least $15$ hours.
+(a) [3] Find the mean battery life.
+>> $P(X < 15) = 0.03$, so $z = -1.8808$ || Use the inverse normal command. || 1
+>> $\dfrac{15 - \mu}{1.6} = -1.8808$ || Use the $z$-score formula. || 1
+>> $\mu = 18.0$ hours || Solve. || 1
+= $18.0$ hours
+?? near(15-1.6*invn(0.03,0,1),18.0)
+(b) [2] Find the life that only $10\%$ of batteries reach.
+>> Left area $0.9$ || The top $10\%$. || 1
+>> $20.1$ hours || Use the unrounded mean. || 1
+= $20.1$ hours
+?? near(invn(0.9,15-1.6*float(invn(0.03,0,1)),1.6),20.1)
+@@frq 4,5,6 | Multistage | A school survey
+In a survey of $150$ students, $66$ study in the library ($L$), $90$ study with music ($M$), and $30$ do neither.
+(a) [3] Find the number in each part of a Venn diagram.
+>> $150 - 30 = 120$ do at least one || Remove those who do neither. || 1
+>> Both: $66 + 90 - 120 = 36$ || Addition rule. || 1
+>> $L$ only: $30$, and $M$ only: $54$ || Subtract the overlap. || 1
+= $L$ only $30$, both $36$, $M$ only $54$, neither $30$
+?? 30+36+54+30==150
+(b) [2] Find $P(M \mid L)$.
+>> $\dfrac{36}{66}$ || Only library students count. || 1
+>> $\dfrac{6}{11} = 0.545$ || Simplify. || 1
+= $\dfrac{6}{11}$
+?? R(36,66)==R(6,11)
+(c) [2] Are $L$ and $M$ independent? Explain.
+>> $P(M) = \dfrac{90}{150} = 0.6$ || Everyone counts. || 1
+>> $0.545 \ne 0.6$, so they are not independent || Compare with part (b). || 1
+= No
+?? R(6,11)!=R(3,5)
+(d) [3] Two of the $150$ students are chosen at random. Find the probability that one studies in the library and the other does not.
+>> $\dfrac{66}{150} \cdot \dfrac{84}{149}$ || Library first, then not. || 1
+>> Multiply by $2$ || The other order has the same probability. || 1
+>> $0.496$ || Evaluate. || 1
+= $0.496$
+?? near(2*66*84/150/149,0.496)
+@@frq 1,2,3 | Multistage | A chess club
+A club has $7$ girls and $5$ boys.
+(a) [2] In how many ways can a president, a secretary and a treasurer be chosen? They must be different people.
+>> $12 \cdot 11 \cdot 10$ || The jobs are different, so order matters. || 1
+>> $1320$ || Multiply. || 1
+= $1320$
+?? perm(12,3)==1320
+(b) [2] In how many ways can a team of $4$ be chosen with two girls and two boys?
+>> $\dbinom72\dbinom52$ || The order does not matter. || 1
+>> $21 \cdot 10 = 210$ || Multiply. || 1
+= $210$
+?? binomial(7,2)*binomial(5,2)==210
+(c) [3] One of the girls is Kim. How many teams of $4$ include Kim and at least one boy?
+>> Teams with Kim: $\dbinom{11}{3} = 165$ || Choose the other three. || 1
+>> With no boys: $\dbinom63 = 20$ || All three from the other girls. || 1
+>> $165 - 20 = 145$ || Use the complement. || 1
+= $145$
+?? binomial(11,3)-binomial(6,3)==145
+(d) [3] The team of two girls and two boys sits in a row. In how many ways can they sit so that girls and boys alternate, for one chosen team?
+>> $2$ patterns: G B G B or B G B G || Either type can start. || 1
+>> $2! \cdot 2!$ orders in each pattern || Arrange the girls, then the boys. || 1
+>> $2 \cdot 4 = 8$ || Multiply. || 1
+= $8$
+?? 2*2*2==8
+@@frq 7,9,10 | Multistage | Two suppliers
+A shop buys $65\%$ of its light bulbs from supplier A and $35\%$ from supplier B. Of the bulbs, $3\%$ from A and $8\%$ from B are faulty.
+(a) [2] Find the probability that a random bulb is faulty.
+>> $0.65(0.03) + 0.35(0.08)$ || Two paths. || 1
+>> $0.0475$ || $0.0195 + 0.028$. || 1
+= $0.0475$
+?? near(0.0195+0.028,0.0475)
+(b) [2] A bulb is faulty. Find the probability that it came from B.
+>> $\dfrac{0.028}{0.0475}$ || Bayes' formula. || 1
+>> $0.589$ || Evaluate. || 1
+= $0.589$
+?? near(0.028/0.0475,0.589)
+(c) [2] A customer buys $20$ random bulbs. Find the probability that exactly one is faulty.
+>> $X \sim B(20, 0.0475)$ || Use part (a) as $p$. || 1
+>> $0.377$ || Evaluate. || 1
+= $0.377$
+?? near(bpdf(20,0.0475,1),0.377)
+(d) [3] Find the greatest number of bulbs a customer can buy so that the probability of **no** faulty bulbs is still at least $0.5$.
+>> $0.9525^n \ge 0.5$ || All $n$ bulbs work. || 1
+>> $0.9525^{14} = 0.506$ and $0.9525^{15} = 0.482$ || Use a table or a graph. || 1
+>> $n = 14$ || The last value that works. || 1
+= $14$
+?? near(0.9525**14,0.506) and near(0.9525**15,0.482)
+@@frq 8,10,11,12 | Multistage | Sorting oranges
+The diameter of an orange is normal with mean $7.4$ cm and standard deviation $0.5$ cm. Oranges with a diameter under $6.6$ cm are "small".
+(a) [1] Is the diameter discrete or continuous?
+>> Continuous || It is measured. || 1
+= Continuous
+?? True
+(b) [2] Find the probability that an orange is small.
+>> $P(X < 6.6)$ || Left tail. || 1
+>> $0.0548$ || Evaluate. || 1
+= $0.0548$
+?? near(ncdf(-oo,6.6,7.4,0.5),0.0548)
+(c) [2] The largest $15\%$ of oranges are "extra large". Find the least diameter of an extra large orange.
+>> Left area $0.85$ || $1 - 0.15$. || 1
+>> $7.92$ cm || Inverse normal. || 1
+= $7.92$ cm
+?? near(invn(0.85,7.4,0.5),7.92)
+(d) [3] A bag has $12$ random oranges. Find the probability that at least $3$ are extra large.
+>> $Y \sim B(12, 0.15)$ || Each orange is one trial. || 1
+>> $1 - P(Y \le 2)$ || Complement. || 1
+>> $0.264$ || Evaluate. || 1
+= $0.264$
+?? near(1-bcdf(12,0.15,2),0.264)

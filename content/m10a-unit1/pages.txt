@@ -1,0 +1,1239 @@
+@@page 1 | Solving quadratics by graphing | 1.01 | | Solving quadratics | C | mai
+Find the solutions of a quadratic equation from a graph or with a graphing calculator.
+@@mcq Key idea
+The graph of $y = f(x)$ is shown.
+
+[[plot -3 5 -6 6 | 1,-2,-3 | @ -1,0 3,0 1,-4]]
+
+What are the solutions of $f(x) = 0$?
+* $x = -1$ and $x = 3$ :: $f(x) = 0$ where the graph meets the $x$-axis.
+- $x = 1$ :: That is the $x$-coordinate of the lowest point. The graph is at $y = -4$ there, not at $0$.
+- $x = -4$ :: That is the lowest $y$-value.
+- $x = -3$ :: That is the $y$-intercept, where $x = 0$.
+>> $f(-1) = 0$ and $f(3) = 0$ || Read the two $x$-intercepts.
+?? set(solve(x**2-2*x-3,x))=={-1,3} and (x**2-2*x-3).subs(x,1)==-4
+@@mcq First step
+You will solve $x^2 + 3x = 7$ by graphing. Which pair of graphs gives the solutions directly?
+* $y = x^2 + 3x$ and $y = 7$ :: The $x$-coordinates of the points where they meet make both sides equal.
+- $y = x^2 + 3x$ and $y = -7$ :: This would solve $x^2 + 3x = -7$.
+- $y = x^2 + 3x + 7$ and $y = 0$ :: Moving $7$ to the left side changes its sign, so it should be $x^2 + 3x - 7$.
+- $y = x^2$ and $y = 3x + 7$ :: Moving $3x$ to the right side changes its sign, so it should be $-3x + 7$.
+>> Left side $=$ right side || Graph one side as each function.
+@@mcq Conclusion
+A calculator shows that $y = x^2 - 6x + 11$ has its lowest point at $(3, 2)$. What does this tell you about $x^2 - 6x + 11 = 0$?
+* It has no real solutions :: The lowest point is above the $x$-axis, so the graph never reaches $y = 0$.
+- Its solutions are $x = 3$ and $x = 2$ :: These are the coordinates of the lowest point, not two $x$-intercepts.
+- Its only solution is $x = 3$ :: That would need the lowest point to be on the $x$-axis.
+- It has two real solutions :: The graph opens upward from a point that is already above the axis.
+>> Lowest value $2 > 0$ || The value $0$ is never reached.
+?? (x**2-6*x+11).subs(x,3)==2 and discriminant(x**2-6*x+11,x)<0
+@@mcq Common mistake
+A student graphs $y = 2x^2 - 40x + 150$ in the window $-10 \le x \le 10$, $-10 \le y \le 10$. They see one $x$-intercept at $x = 5$ and say it is the only solution. What went wrong?
+* The second intercept, $x = 15$, is outside the window :: Always check that the window shows both sides of the parabola.
+- A quadratic always has two solutions, so $x = -5$ is the other one :: The intercepts are symmetric about $x = 10$, not about $x = 0$.
+- Nothing, because the graph touches the axis there :: The graph crosses the axis at $x = 5$, so it must come back.
+- The student should read the $y$-intercept instead :: Solutions of $y = 0$ are $x$-intercepts.
+>> $2(x - 5)(x - 15) = 0$ || The axis of symmetry is $x = 10$.
+?? set(solve(2*x**2-40*x+150,x))=={5,15}
+@@frq Basic | Read the intercepts
+Use a graphing calculator to solve each equation. Give answers to 3 significant figures.
+(a) [2] $x^2 - 4x - 3 = 0$
+>> Graph $y = x^2 - 4x - 3$ and find where $y = 0$ || Use the root (zero) command. || 1
+>> $x = -0.646$ or $x = 4.65$ || Run the command for each intercept. || 1
+= $x = -0.646$ or $x = 4.65$
+?? near(solve(x**2-4*x-3,x),[-0.646,4.65])
+(b) [2] $-0.5x^2 + 3x + 1 = 0$
+>> Graph $y = -0.5x^2 + 3x + 1$ and find where $y = 0$ || The parabola opens downward. || 1
+>> $x = -0.317$ or $x = 6.32$ || Check that the window shows both intercepts. || 1
+= $x = -0.317$ or $x = 6.32$
+?? near(solve(-x**2/2+3*x+1,x),[-0.317,6.32])
+@@frq On-level | Two graphs
+Let $f(x) = x^2 - 5x + 2$ and $g(x) = 2x - 6$.
+(a) [3] Find the coordinates of the points where the graphs meet. Give values to 3 significant figures.
+>> Graph both functions and use the intersection command || Each meeting point has $f(x) = g(x)$. || 1
+>> $(1.44, -3.12)$ || First intersection. || 1
+>> $(5.56, 5.12)$ || Second intersection. || 1
+= $(1.44, -3.12)$ and $(5.56, 5.12)$
+?? near(solve(x**2-7*x+8,x),[1.44,5.56]) and near([2*r-6 for r in solve(x**2-7*x+8,x)],[-3.12,5.12])
+(b) [2] Write one quadratic equation, with $0$ on one side, that has these $x$-values as its solutions.
+>> $x^2 - 5x + 2 = 2x - 6$ || Set the functions equal. || 1
+>> $x^2 - 7x + 8 = 0$ || Move every term to one side. || 1
+= $x^2 - 7x + 8 = 0$
+?? expand((x**2-5*x+2)-(2*x-6))==x**2-7*x+8
+@@frq Advanced | How many solutions?
+Let $f(x) = x^2 - 8x + 10$.
+(a) [2] Find the coordinates of the lowest point of the graph.
+>> Use the minimum command, or complete the square to get $(x - 4)^2 - 6$ || Either method works. || 1
+>> $(4, -6)$ || Read both coordinates. || 1
+= $(4, -6)$
+?? expand((x-4)**2-6)==x**2-8*x+10
+(b) [3] The equation $f(x) = c$ has exactly one solution. Find $c$ and the solution.
+>> The line $y = c$ must touch the parabola once || Think of a horizontal line moving up and down. || 1
+>> $c = -6$ || It touches at the lowest point. || 1
+>> $x = 4$ || The $x$-coordinate of that point. || 1
+= $c = -6$, $x = 4$
+?? solve(x**2-8*x+10+6,x)==[4]
+(c) [2] For which values of $c$ does $f(x) = c$ have two solutions that are both positive?
+>> $c > -6$ gives two solutions || The line must be above the lowest point. || 1
+>> $c < 10$ keeps both positive, so $-6 < c < 10$ || At $c = f(0) = 10$ the smaller solution is $0$. || 1
+= $-6 < c < 10$
+?? min(solve(x**2-8*x+10-10,x))==0
+
+@@page 2 | Solving quadratics by factoring | 1.02 | 1 | Solving quadratics | NC | mai
+Factor a quadratic, then use the zero-product property to solve it.
+@@mcq Key idea
+Why can you solve $(x - 4)(2x + 1) = 0$ by setting each factor equal to $0$?
+* A product is $0$ only when at least one factor is $0$ :: This is the zero-product property, and it is true only for $0$.
+- Both factors must be $0$ at the same time :: One factor is enough. They cannot both be $0$ for the same $x$ here.
+- You can always split an equation at the brackets :: This fails for other numbers. For example, $(x-4)(2x+1) = 6$ cannot be split.
+- The factors are equal to each other :: Nothing says that $x - 4 = 2x + 1$.
+>> $x - 4 = 0$ or $2x + 1 = 0$ || So $x = 4$ or $x = -\tfrac12$.
+@@mcq Common mistake
+A student solves $x^2 = 5x$ by dividing both sides by $x$ and gets $x = 5$. What is wrong?
+* The solution $x = 0$ was lost :: Dividing by $x$ is not allowed when $x$ could be $0$.
+- Nothing is wrong :: Check $x = 0$: both sides are $0$, so it is also a solution.
+- The answer should be $x = -5$ :: $25 = -25$ is false.
+- They should have taken a square root first :: That gives $x = \pm\sqrt{5x}$, which does not help.
+>> $x(x - 5) = 0$ || Move everything to one side, then factor.
+?? set(solve(x**2-5*x,x))=={0,5}
+@@mcq First step
+What is the best first step to solve $(x - 3)(x + 2) = 14$ by factoring?
+* Expand, then subtract $14$ to get $0$ on one side :: The zero-product property needs $0$ on one side.
+- Set $x - 3 = 14$ and $x + 2 = 14$ :: A product of $14$ does not mean that a factor is $14$.
+- Set $x - 3 = 2$ and $x + 2 = 7$ :: Many pairs of numbers multiply to $14$.
+- Divide both sides by $x - 3$ :: This puts the variable in a denominator and does not isolate $x$.
+>> $x^2 - x - 20 = 0$ || Then $(x - 5)(x + 4) = 0$.
+?? expand((x-3)*(x+2)-14)==expand((x-5)*(x+4))
+@@mcq Conclusion
+A quadratic equation has the solutions $x = \tfrac23$ and $x = -5$. Which equation could it be?
+* $(3x - 2)(x + 5) = 0$ :: $3x - 2 = 0$ gives $x = \tfrac23$, and $x + 5 = 0$ gives $x = -5$.
+- $(2x - 3)(x + 5) = 0$ :: $2x - 3 = 0$ gives $x = \tfrac32$.
+- $(3x + 2)(x - 5) = 0$ :: The signs are reversed: this gives $x = -\tfrac23$ and $x = 5$.
+- $(3x - 2)(x - 5) = 0$ :: The second factor gives $x = 5$.
+>> $x = \tfrac23$ means $3x - 2 = 0$ || Work backward from each solution.
+@@frq Basic | Factor and solve
+Solve each equation by factoring.
+(a) [2] $x^2 + 3x - 28 = 0$
+>> $(x + 7)(x - 4) = 0$ || Find two numbers with product $-28$ and sum $3$. || 1
+>> $x = -7$ or $x = 4$ || Set each factor equal to $0$. || 1
+= $x = -7$ or $x = 4$
+?? set(solve(x**2+3*x-28,x))=={-7,4}
+(b) [2] $6x^2 = 15x$
+>> $3x(2x - 5) = 0$ || Move the terms to one side and take out $3x$. || 1
+>> $x = 0$ or $x = \tfrac52$ || Set each factor equal to $0$. || 1
+= $x = 0$ or $x = \tfrac52$
+?? set(solve(6*x**2-15*x,x))=={0,R(5,2)}
+@@frq On-level | Leading coefficient
+(a) [3] Solve $6x^2 - 7x - 3 = 0$.
+>> $6x^2 - 9x + 2x - 3 = 0$ || Split the middle term: $-9 \cdot 2 = -18 = 6 \cdot (-3)$. || 1
+>> $(3x + 1)(2x - 3) = 0$ || Factor by grouping. || 1
+>> $x = -\tfrac13$ or $x = \tfrac32$ || Set each factor equal to $0$. || 1
+= $x = -\tfrac13$ or $x = \tfrac32$
+?? set(solve(6*x**2-7*x-3,x))=={-R(1,3),R(3,2)}
+(b) [3] Solve $(x - 1)(x + 6) = 18$.
+>> $x^2 + 5x - 24 = 0$ || Expand and subtract $18$. || 1
+>> $(x + 8)(x - 3) = 0$ || Factor. || 1
+>> $x = -8$ or $x = 3$ || Set each factor equal to $0$. || 1
+= $x = -8$ or $x = 3$
+?? set(solve((x-1)*(x+6)-18,x))=={-8,3}
+@@frq Advanced | An unknown constant
+One solution of $2x^2 + kx - 12 = 0$ is $x = 4$.
+(a) [2] Find $k$.
+>> $2(16) + 4k - 12 = 0$ || A solution makes the equation true. || 1
+>> $k = -5$ || $4k = -20$. || 1
+= $k = -5$
+?? solve((2*x**2+k*x-12).subs(x,4),k)==[-5]
+(b) [2] Find the other solution.
+>> $2x^2 - 5x - 12 = (x - 4)(2x + 3)$ || $x = 4$ gives the factor $x - 4$. || 1
+>> $x = -\tfrac32$ || Solve $2x + 3 = 0$. || 1
+= $x = -\tfrac32$
+?? set(solve(2*x**2-5*x-12,x))=={4,-R(3,2)}
+(c) [3] Hence solve $2(y^2)^2 - 5y^2 - 12 = 0$ for real $y$.
+>> Let $x = y^2$, so $y^2 = 4$ or $y^2 = -\tfrac32$ || The equation is the same quadratic in $y^2$. || 1
+>> $y^2 = -\tfrac32$ has no real solution || A real square is never negative. || 1
+>> $y = \pm 2$ || Take both square roots of $4$. || 1
+= $y = \pm 2$
+?? set(solveset(2*x**4-5*x**2-12,x,S.Reals))=={2,-2}
+
+@@page 3 | Completing the square and vertex form | 1.03 | 2 | Solving quadratics | NC
+Rewrite a quadratic in vertex form, and use that form to solve it or to find its vertex.
+@@mcq First step
+To complete the square for $x^2 - 10x$, which number do you add?
+* $25$ :: Halve $-10$ to get $-5$, then square it.
+- $100$ :: Halve the coefficient before you square it.
+- $-25$ :: A square is never negative: $(-5)^2 = 25$.
+- $5$ :: Square the half as well: $5^2 = 25$.
+>> $x^2 - 10x + 25 = (x - 5)^2$ || The half goes inside the bracket.
+?? expand((x-5)**2)==x**2-10*x+25
+@@mcq Key idea
+What is the vertex of $y = -2(x + 3)^2 + 7$?
+* $(-3, 7)$ :: The square is $0$ when $x = -3$, and then $y = 7$.
+- $(3, 7)$ :: $x + 3 = 0$ when $x = -3$.
+- $(-3, -7)$ :: The number added outside the square is $+7$.
+- $(-6, 7)$ :: The $-2$ stretches and reflects the graph. It does not move the vertex.
+>> $y = a(x - h)^2 + k$ has vertex $(h, k)$ || Here $h = -3$ and $k = 7$.
+@@mcq Common mistake
+A student writes $3x^2 + 24x + 7 = 3(x^2 + 8x + 16) + 7 - 16$. What is the mistake?
+* They should subtract $48$, not $16$ :: The $16$ is inside a bracket multiplied by $3$, so $48$ was added.
+- They should add $16$, not subtract it :: Adding $48$ inside must be balanced by subtracting $48$ outside.
+- The number inside should be $64$ :: Half of $8$ is $4$, and $4^2 = 16$.
+- The $7$ should also be divided by $3$ :: The $7$ was left outside the bracket, so it does not change.
+>> $3(x + 4)^2 + 7 - 48 = 3(x + 4)^2 - 41$ || $3 \cdot 16 = 48$.
+?? expand(3*(x+4)**2-41)==3*x**2+24*x+7
+@@mcq Conclusion
+A quadratic can be written as $f(x) = 3(x - 2)^2 + 4$. Which statement is true?
+* The least value of $f$ is $4$ :: $3(x-2)^2$ is never negative, and it is $0$ when $x = 2$.
+- The greatest value of $f$ is $4$ :: The coefficient $3$ is positive, so the graph opens upward.
+- The least value of $f$ is $2$ :: $2$ is the $x$-value where the least value happens.
+- $f(x) = 0$ has two real solutions :: The least value is $4$, so $f$ never reaches $0$.
+>> $3(x - 2)^2 \ge 0$, so $f(x) \ge 4$ || Equality holds at $x = 2$.
+@@frq Basic | Solve by completing the square
+(a) [3] Solve $x^2 + 8x + 5 = 0$. Give exact answers.
+>> $x^2 + 8x + 16 = -5 + 16$ || Move the $5$, then add $4^2$ to both sides. || 1
+>> $(x + 4)^2 = 11$ || Write the left side as a square. || 1
+>> $x = -4 \pm \sqrt{11}$ || Take both square roots. || 1
+= $x = -4 \pm \sqrt{11}$
+?? set(solve(x**2+8*x+5,x))=={-4+sqrt(11),-4-sqrt(11)}
+(b) [1] Write down the vertex of $y = x^2 + 8x + 5$.
+>> $y = (x + 4)^2 - 11$, so the vertex is $(-4, -11)$ || Use the square from part (a). || 1
+= $(-4, -11)$
+?? expand((x+4)**2-11)==x**2+8*x+5
+@@frq On-level | Vertex form
+Let $f(x) = -3x^2 + 18x - 20$.
+(a) [3] Write $f(x)$ in the form $a(x - h)^2 + k$.
+>> $-3(x^2 - 6x) - 20$ || Factor $-3$ from the first two terms only. || 1
+>> $-3(x^2 - 6x + 9) - 20 + 27$ || Adding $9$ inside changes the total by $-27$. || 1
+>> $-3(x - 3)^2 + 7$ || Write the square. || 1
+= $f(x) = -3(x - 3)^2 + 7$
+?? expand(-3*(x-3)**2+7)==-3*x**2+18*x-20
+(b) [1] State the range of $f$.
+>> $f(x) \le 7$ || The graph opens downward from the vertex $(3, 7)$. || 1
+= $f(x) \le 7$
+?? maximum(-3*x**2+18*x-20,x)==7
+(c) [2] Solve $f(x) = 0$. Give exact answers.
+>> $(x - 3)^2 = \tfrac73$ || Rearrange the vertex form. || 1
+>> $x = 3 \pm \sqrt{\tfrac73}$ || Take both square roots. || 1
+= $x = 3 \pm \sqrt{\tfrac73}$, which is $3 \pm \tfrac{\sqrt{21}}{3}$
+?? set(simplify(r) for r in solve(-3*x**2+18*x-20,x))=={3+sqrt(21)/3,3-sqrt(21)/3}
+@@frq Advanced | A vertex with a parameter
+Let $f(x) = x^2 - 2px + p + 6$, where $p$ is a constant.
+(a) [3] Find the vertex in terms of $p$.
+>> $x^2 - 2px + p^2 - p^2 + p + 6$ || Add and subtract $p^2$. || 1
+>> $(x - p)^2 - p^2 + p + 6$ || Write the square. || 1
+>> $(p, \; -p^2 + p + 6)$ || Read the vertex. || 1
+= $(p, \; -p^2 + p + 6)$
+?? expand((x-p)**2-p**2+p+6-(x**2-2*p*x+p+6))==0
+(b) [2] Find the values of $p$ for which the vertex is on the $x$-axis.
+>> $-p^2 + p + 6 = 0$, so $(p - 3)(p + 2) = 0$ || The $y$-coordinate must be $0$. || 1
+>> $p = 3$ or $p = -2$ || Solve. || 1
+= $p = 3$ or $p = -2$
+?? set(solve(-p**2+p+6,p))=={3,-2}
+(c) [2] As $p$ changes, what is the greatest possible $y$-coordinate of the vertex?
+>> $-p^2 + p + 6 = -\left(p - \tfrac12\right)^2 + \tfrac{25}{4}$ || Complete the square in $p$. || 1
+>> $\tfrac{25}{4}$, when $p = \tfrac12$ || The square is $0$ there. || 1
+= $\tfrac{25}{4}$
+?? maximum(-p**2+p+6,p)==R(25,4)
+
+@@page 4 | The quadratic formula | 1.04 | 3 | Solving quadratics | NC
+Use the quadratic formula, and choose a sensible method for a given equation.
+@@mcq First step
+To use the quadratic formula on $3x^2 = 5 - 2x$, what are $a$, $b$ and $c$?
+* $a = 3$, $b = 2$, $c = -5$ :: In standard form the equation is $3x^2 + 2x - 5 = 0$.
+- $a = 3$, $b = -2$, $c = 5$ :: These are read before moving the terms. Both signs change when they cross over.
+- $a = 3$, $b = 5$, $c = -2$ :: $b$ is the coefficient of $x$, not the first number on the right.
+- $a = 3$, $b = 2$, $c = 5$ :: Moving $5$ to the left side makes it $-5$.
+>> $3x^2 + 2x - 5 = 0$ || Write it in standard form first.
+@@mcq Common mistake
+A student solves $x^2 - 6x + 4 = 0$ and writes $x = \dfrac{-6 \pm \sqrt{36 - 16}}{2}$. What is the mistake?
+* $-b$ should be $+6$ :: Here $b = -6$, so $-b = 6$.
+- $36 - 16$ should be $36 + 16$ :: $4ac = 4(1)(4) = 16$, and the formula subtracts it.
+- The denominator should be $1$ :: The denominator is $2a = 2$.
+- $36$ should be $-36$ :: $(-6)^2 = 36$.
+>> $x = \dfrac{6 \pm \sqrt{20}}{2} = 3 \pm \sqrt5$ || The opposite of $-6$ is $6$.
+?? set(solve(x**2-6*x+4,x))=={3+sqrt(5),3-sqrt(5)}
+@@mcq Key idea
+The solutions of a quadratic equation are $x = \dfrac{4 \pm \sqrt{10}}{3}$. What is the axis of symmetry of the related parabola?
+* $x = \tfrac43$ :: The solutions are the same distance on each side of $\tfrac43$.
+- $x = 4$ :: The whole numerator is divided by $3$.
+- $x = \tfrac{\sqrt{10}}{3}$ :: This is the distance from the axis to each solution.
+- $x = -\tfrac43$ :: The value in front of $\pm$ is $+\tfrac43$.
+>> $x = \tfrac43 \pm \tfrac{\sqrt{10}}{3}$ || Split the fraction. The first part is $-\tfrac{b}{2a}$.
+@@mcq Conclusion
+Which equation is best solved with the quadratic formula, because the other methods are awkward or do not work with whole numbers?
+* $5x^2 - 7x - 4 = 0$ :: It does not factor with integers, and completing the square makes fractions.
+- $x^2 - 9x + 20 = 0$ :: This factors quickly as $(x-4)(x-5)$.
+- $(x + 2)^2 = 13$ :: Take square roots of both sides.
+- $4x^2 - 11x = 0$ :: Take out the common factor $x$.
+>> $b^2 - 4ac = 49 + 80 = 129$ || $129$ is not a square, so it does not factor with integers.
+?? discriminant(5*x**2-7*x-4,x)==129
+@@frq Basic | Use the formula
+Solve each equation. Give exact answers in simplest form.
+(a) [3] $x^2 + 5x + 2 = 0$
+>> $a = 1$, $b = 5$, $c = 2$ || Read them from standard form. || 1
+>> $x = \dfrac{-5 \pm \sqrt{25 - 8}}{2}$ || Substitute. || 1
+>> $x = \dfrac{-5 \pm \sqrt{17}}{2}$ || $17$ has no square factor. || 1
+= $x = \dfrac{-5 \pm \sqrt{17}}{2}$
+?? same_set(solve(x**2+5*x+2,x),[(-5+sqrt(17))/2,(-5-sqrt(17))/2])
+(b) [3] $2x^2 - 4x - 5 = 0$
+>> $x = \dfrac{4 \pm \sqrt{16 + 40}}{4}$ || $-4ac = -4(2)(-5) = 40$. || 1
+>> $x = \dfrac{4 \pm 2\sqrt{14}}{4}$ || $\sqrt{56} = 2\sqrt{14}$. || 1
+>> $x = \dfrac{2 \pm \sqrt{14}}{2}$ || Divide every term by $2$. || 1
+= $x = \dfrac{2 \pm \sqrt{14}}{2}$
+?? same_set(solve(2*x**2-4*x-5,x),[1+sqrt(14)/2,1-sqrt(14)/2])
+@@frq On-level | Clear the fractions
+Solve $\dfrac{1}{x} + \dfrac{1}{x + 2} = 3$. Give exact answers.
+() [5]
+>> $(x + 2) + x = 3x(x + 2)$ || Multiply every term by $x(x + 2)$. || 1
+>> $3x^2 + 4x - 2 = 0$ || Expand and collect on one side. || 1
+>> $x = \dfrac{-4 \pm \sqrt{16 + 24}}{6}$ || Substitute into the formula. || 1
+>> $x = \dfrac{-4 \pm 2\sqrt{10}}{6} = \dfrac{-2 \pm \sqrt{10}}{3}$ || $\sqrt{40} = 2\sqrt{10}$, then divide by $2$. || 1
+>> Neither value is $0$ or $-2$, so both are valid || Check the values that make a denominator $0$. || 1
+= $x = \dfrac{-2 \pm \sqrt{10}}{3}$
+?? same_set(solve(1/x+1/(x+2)-3,x),[(-2+sqrt(10))/3,(-2-sqrt(10))/3])
+@@frq Advanced | Sum and product
+The equation $ax^2 + bx + c = 0$ has the solutions $r = \dfrac{-b + \sqrt{b^2-4ac}}{2a}$ and $s = \dfrac{-b - \sqrt{b^2-4ac}}{2a}$.
+(a) [2] Show that $r + s = -\dfrac{b}{a}$.
+>> $r + s = \dfrac{-b - b}{2a}$ || The square roots are opposites, so they cancel. || 1
+>> $= \dfrac{-2b}{2a} = -\dfrac{b}{a}$ || Simplify. || 1
+= $r + s = -\dfrac{b}{a}$, as required
+?? True
+(b) [3] Show that $rs = \dfrac{c}{a}$.
+>> $rs = \dfrac{(-b)^2 - \left(\sqrt{b^2 - 4ac}\right)^2}{4a^2}$ || This is a sum times a difference. || 1
+>> $= \dfrac{b^2 - b^2 + 4ac}{4a^2}$ || Subtract the whole expression under the root. || 1
+>> $= \dfrac{4ac}{4a^2} = \dfrac{c}{a}$ || Simplify. || 1
+= $rs = \dfrac{c}{a}$, as required
+?? True
+(c) [2] Without solving $3x^2 - 12x + 5 = 0$, find $\dfrac1r + \dfrac1s$.
+>> $\dfrac1r + \dfrac1s = \dfrac{r + s}{rs}$ || Add the fractions. || 1
+>> $\dfrac{4}{5/3} = \dfrac{12}{5}$ || $r + s = 4$ and $rs = \tfrac53$. || 1
+= $\dfrac{12}{5}$
+?? simplify(sum(1/r for r in solve(3*x**2-12*x+5,x)))==R(12,5)
+
+@@page 5 | Quadratic inequalities | 1.05 | 2, 4 | Inequalities and the discriminant | NC | mai
+Find where a quadratic is positive or negative, and write the answer as an inequality.
+@@mcq Key idea
+The graph of $y = f(x)$ is shown.
+
+[[plot -4 5 -8 6 | 1,-1,-6 | @ -2,0 3,0]]
+
+Where is $f(x) < 0$?
+* $-2 < x < 3$ :: The graph is below the $x$-axis between its intercepts.
+- $x < -2$ or $x > 3$ :: There the graph is above the axis, so $f(x) > 0$.
+- $x < 0$ :: The question asks where the output $f(x)$ is negative, not where $x$ is.
+- $x < 3$ :: To the left of $x = -2$ the graph is above the axis again.
+>> Below the axis from $x = -2$ to $x = 3$ || The endpoints give $f(x) = 0$, so they are not included.
+@@mcq First step
+What is the best first step to solve $x^2 > 4x + 12$?
+* Rewrite it as $x^2 - 4x - 12 > 0$ :: With $0$ on one side you can use roots and signs.
+- Take the square root of both sides :: The right side is not a number, and roots of inequalities need care with signs.
+- Divide both sides by $x$ :: $x$ could be negative, which would reverse the inequality.
+- Solve $x^2 = 12$ :: The $4x$ term cannot be dropped.
+>> $(x - 6)(x + 2) > 0$ || Then find the roots and test the intervals.
+?? expand((x-6)*(x+2))==x**2-4*x-12
+@@mcq Common mistake
+A student solves $x^2 > 25$ and writes $x > \pm 5$. What is the correct answer?
+* $x < -5$ or $x > 5$ :: Large negative numbers also have a square greater than $25$.
+- $x > 5$ :: Test $x = -6$: $36 > 25$, so it is a solution too.
+- $-5 < x < 5$ :: This solves $x^2 < 25$.
+- $x > -5$ :: Test $x = 0$: $0 > 25$ is false.
+>> $(x - 5)(x + 5) > 0$ || Positive outside the roots.
+@@mcq Conclusion
+A quadratic $f$ has a negative leading coefficient and **no** real roots. What is the solution of $f(x) < 0$?
+* All real numbers :: The graph opens downward and never touches the axis, so it is always below it.
+- No solution :: That is the solution of $f(x) > 0$.
+- Only the $x$-value of the vertex :: The whole graph is below the axis, not one point.
+- It cannot be found without the equation :: The direction and the lack of roots are enough.
+>> The graph lies entirely below the $x$-axis || Sketch it to see this.
+@@frq Basic | Solve and show
+Solve $x^2 - 2x - 15 \le 0$.
+(a) [3] Give the solution as an inequality.
+>> $(x - 5)(x + 3) \le 0$ || Factor. || 1
+>> Roots: $x = -3$ and $x = 5$ || These split the number line into three parts. || 1
+>> $-3 \le x \le 5$ || The graph opens upward, so it is below the axis between the roots. || 1
+= $-3 \le x \le 5$
+?? solveset(x**2-2*x-15<=0,x,S.Reals)==Interval(-3,5)
+(b) [1] Show the solution on a number line.
+>> [[nl -6 8 2 | [-3,5] ]] || Closed circles, because the endpoints are included. || 1
+= Closed circles at $-3$ and $5$, shaded between them
+?? True
+@@frq On-level | Negative leading coefficient
+Solve $-2x^2 + 7x + 4 < 0$.
+() [4]
+>> $2x^2 - 7x - 4 > 0$ || Multiply by $-1$ and reverse the inequality. || 1
+>> $(2x + 1)(x - 4) > 0$ || Factor. || 1
+>> Roots: $x = -\tfrac12$ and $x = 4$ || Set each factor equal to $0$. || 1
+>> $x < -\tfrac12$ or $x > 4$ || The upward parabola is above the axis outside the roots. || 1
+= $x < -\tfrac12$ or $x > 4$
+?? solveset(-2*x**2+7*x+4<0,x,S.Reals)==Union(Interval.open(-oo,-R(1,2)),Interval.open(4,oo))
+@@frq Advanced | Two conditions
+A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm² and at most $96$ cm².
+(a) [3] Solve $x(x + 4) \ge 45$ for the possible widths.
+>> $x^2 + 4x - 45 \ge 0$ || Move $45$ to the left side. || 1
+>> $(x + 9)(x - 5) \ge 0$, so $x \le -9$ or $x \ge 5$ || Positive outside the roots. || 1
+>> $x \ge 5$ || A width is positive. || 1
+= $x \ge 5$
+?? solveset(x*(x+4)>=45,x,Interval.open(0,oo))==Interval(5,oo)
+(b) [2] Solve $x(x + 4) \le 96$ for the possible widths.
+>> $(x + 12)(x - 8) \le 0$ || Rearrange and factor. || 1
+>> $0 < x \le 8$ || Keep the positive part of $-12 \le x \le 8$. || 1
+= $0 < x \le 8$
+?? solveset(x*(x+4)<=96,x,Interval.open(0,oo))==Interval.Lopen(0,8)
+(c) [2] Find all possible **perimeters**.
+>> $5 \le x \le 8$ || Both conditions must hold. || 1
+>> $P = 4x + 8$, so $28 \le P \le 40$ || Substitute the two ends. || 1
+= From $28$ cm to $40$ cm
+?? 4*5+8==28 and 4*8+8==40
+
+@@page 6 | The discriminant | 1.06 | 4, 5 | Inequalities and the discriminant | NC
+Use $b^2 - 4ac$ to count real solutions and to find unknown coefficients.
+@@mcq Definition
+What is the discriminant of $2x^2 - 3x + 5 = 0$?
+* $-31$ :: $(-3)^2 - 4(2)(5) = 9 - 40$.
+- $49$ :: The formula subtracts $4ac$. This value adds it.
+- $-49$ :: $(-3)^2$ is $+9$, not $-9$.
+- $\sqrt{-31}$ :: The discriminant is the number under the root, without the root sign.
+>> $b^2 - 4ac = 9 - 40 = -31$ || So there are no real solutions.
+?? discriminant(2*x**2-3*x+5,x)==-31
+@@mcq Key idea
+The parabola $y = ax^2 + bx + c$ touches the $x$-axis at exactly one point. What must be true?
+* $b^2 - 4ac = 0$ :: The two solutions are equal, so the graph touches the axis once.
+- $b^2 - 4ac > 0$ :: Then the graph crosses the axis twice.
+- $b^2 - 4ac = 1$ :: A positive discriminant always means two intercepts.
+- $c = 0$ :: This makes the graph pass through the origin, which does not fix the number of intercepts.
+>> $x = \dfrac{-b \pm 0}{2a}$ || One repeated solution.
+@@mcq First step
+For which condition does $x^2 + kx + 16 = 0$ have no real solutions?
+* $k^2 - 64 < 0$ :: The discriminant must be negative.
+- $k^2 - 64 > 0$ :: This gives two real solutions.
+- $k^2 - 16 < 0$ :: $4ac$ is $4(1)(16) = 64$.
+- $k - 64 < 0$ :: The formula uses $b^2$, so $k$ is squared.
+>> $k^2 - 4(1)(16) < 0$ || Then solve the inequality for $k$.
+@@mcq Conclusion
+The discriminant of a quadratic with integer coefficients is $49$. What does this tell you?
+* It has two rational solutions, so it factors with integers :: $\sqrt{49} = 7$ is an integer, so the formula gives no root sign.
+- It has two irrational solutions :: The square root of $49$ is a whole number.
+- It has $49$ solutions :: The discriminant's sign gives the number of real solutions, which is at most two.
+- It has one solution, $x = 7$ :: Only a discriminant of $0$ gives one solution.
+>> $x = \dfrac{-b \pm 7}{2a}$ || Both values are fractions of integers.
+@@frq Basic | Count the solutions
+Without solving, state how many real solutions each equation has.
+(a) [2] $4x^2 - 12x + 9 = 0$
+>> $144 - 144 = 0$ || Find $b^2 - 4ac$. || 1
+>> One real solution || The discriminant is $0$. || 1
+= One
+?? discriminant(4*x**2-12*x+9,x)==0
+(b) [2] $x^2 + 3x = 6$
+>> $9 - 4(1)(-6) = 33$ || Write it as $x^2 + 3x - 6 = 0$ first. || 1
+>> Two real solutions || The discriminant is positive. || 1
+= Two
+?? discriminant(x**2+3*x-6,x)==33
+@@frq On-level | Find the parameter
+The equation $kx^2 - 6x + (k + 8) = 0$ has exactly one real solution, and $k \ne 0$.
+(a) [4] Find the possible values of $k$.
+>> $(-6)^2 - 4k(k + 8) = 0$ || One solution means a discriminant of $0$. || 1
+>> $36 - 4k^2 - 32k = 0$ || Expand. || 1
+>> $k^2 + 8k - 9 = 0$, so $(k + 9)(k - 1) = 0$ || Divide by $-4$ and factor. || 1
+>> $k = -9$ or $k = 1$ || Solve. || 1
+= $k = -9$ or $k = 1$
+?? set(solve(36-4*k*(k+8),k))=={-9,1}
+(b) [2] Solve the equation for the positive value of $k$.
+>> $x^2 - 6x + 9 = 0$ || Substitute $k = 1$. || 1
+>> $(x - 3)^2 = 0$, so $x = 3$ || A repeated solution, as expected. || 1
+= $x = 3$
+?? solve(x**2-6*x+9,x)==[3]
+@@frq Advanced | A line and a parabola
+The line $y = mx - 5$ and the parabola $y = x^2 - 2x + 4$ are drawn on the same axes.
+(a) [2] Show that they meet where $x^2 - (m + 2)x + 9 = 0$.
+>> $x^2 - 2x + 4 = mx - 5$ || Set the expressions equal. || 1
+>> $x^2 - 2x - mx + 9 = 0$, so $x^2 - (m + 2)x + 9 = 0$ || Collect terms and factor out $x$. || 1
+= $x^2 - (m + 2)x + 9 = 0$, as required
+?? expand(x**2-2*x+4-(m*x-5)-(x**2-(m+2)*x+9))==0
+(b) [3] Find the values of $m$ for which the line touches the parabola once.
+>> $(m + 2)^2 - 36 = 0$ || The discriminant must be $0$. || 1
+>> $m + 2 = \pm 6$ || Take both square roots. || 1
+>> $m = 4$ or $m = -8$ || Subtract $2$. || 1
+= $m = 4$ or $m = -8$
+?? set(solve((m+2)**2-36,m))=={4,-8}
+(c) [2] For which values of $m$ do they not meet?
+>> $(m + 2)^2 < 36$ || The discriminant must be negative. || 1
+>> $-8 < m < 4$ || Between the two values from part (b). || 1
+= $-8 < m < 4$
+?? solveset((m+2)**2<36,m,S.Reals)==Interval.open(-8,4)
+
+@@page 7 | Transforming quadratic functions | 1.11 | 3 | Transformations | NC | mai
+Describe and apply translations, reflections, stretches and shrinks to a parabola.
+@@mcq Key idea
+How is the graph of $y = (x + 5)^2 - 2$ obtained from $y = x^2$?
+* Shift left $5$ and down $2$ :: The square is $0$ at $x = -5$, so the vertex moves to $(-5, -2)$.
+- Shift right $5$ and down $2$ :: A plus sign inside the bracket moves the graph left.
+- Shift left $5$ and up $2$ :: Subtracting $2$ outside lowers every point.
+- Shift right $5$ and up $2$ :: Both directions are reversed.
+>> Vertex $(-5, -2)$ || Compare it with the vertex $(0, 0)$ of $y = x^2$.
+@@mcq Common mistake
+The graph of $y = f(x)$ is changed to $y = f(2x)$. What happens to it?
+* It shrinks horizontally by a factor of $\tfrac12$ :: Each output now happens at half the original $x$-value.
+- It stretches horizontally by a factor of $2$ :: Multiplying inside the function has the opposite effect.
+- It stretches vertically by a factor of $2$ :: That is $y = 2f(x)$.
+- It shifts left $2$ :: That is $y = f(x + 2)$.
+>> The point $(a, b)$ moves to $\left(\tfrac{a}{2}, b\right)$ || To get the same input, $x$ is halved.
+@@mcq Definition
+Which equation reflects the graph of $y = f(x)$ in the $y$-axis?
+* $y = f(-x)$ :: The point $(a, b)$ moves to $(-a, b)$.
+- $y = -f(x)$ :: This changes the sign of the outputs, so it reflects in the $x$-axis.
+- $y = f(x) - 1$ :: This shifts the graph down $1$.
+- $y = -f(-x)$ :: This reflects in both axes.
+>> $x$ is replaced by $-x$ || Horizontal changes happen inside the function.
+@@mcq Conclusion
+The graph of $y = x^2$ is stretched vertically by a factor of $3$ and **then** shifted up $4$. What is the new equation?
+* $y = 3x^2 + 4$ :: Multiply the outputs by $3$, then add $4$.
+- $y = 3(x^2 + 4)$ :: This shifts first, so the $4$ is stretched to $12$.
+- $y = (3x)^2 + 4$ :: This is a horizontal shrink. It equals $9x^2 + 4$.
+- $y = 3(x + 4)^2$ :: Adding $4$ inside the bracket shifts the graph left.
+>> $x^2 \to 3x^2 \to 3x^2 + 4$ || Apply the changes in the given order.
+@@frq Basic | Move the vertex
+The graph of $f(x) = x^2$ is reflected in the $x$-axis, then shifted right $3$ and up $5$ to give $g$.
+(a) [2] Write the equation of $g$.
+>> $-x^2$ || The reflection changes the sign of the output. || 1
+>> $g(x) = -(x - 3)^2 + 5$ || Shift right with $x - 3$, and up with $+5$. || 1
+= $g(x) = -(x - 3)^2 + 5$
+?? (-(x-3)**2+5).subs(x,3)==5
+(b) [2] State the vertex of $g$ and whether it is a maximum or a minimum.
+>> $(3, 5)$ || The vertex $(0,0)$ moves right $3$ and up $5$. || 1
+>> Maximum || The parabola opens downward. || 1
+= $(3, 5)$, a maximum
+?? maximum(-(x-3)**2+5,x)==5
+@@frq On-level | Follow a point
+The point $(6, -4)$ is on the graph of $y = f(x)$. Find the matching point on each graph.
+(a) [1] $y = f(x - 2) + 1$
+>> $(8, -3)$ || Right $2$ and up $1$. || 1
+= $(8, -3)$
+?? 6+2==8 and -4+1==-3
+(b) [2] $y = -3f(x)$
+>> $x$ stays $6$ || The change is outside the function. || 1
+>> $(6, 12)$ || $-3 \cdot (-4) = 12$. || 1
+= $(6, 12)$
+?? -3*-4==12
+(c) [3] $y = 2f(3x) - 5$
+>> $3x = 6$, so $x = 2$ || The input of $f$ must still be $6$. || 1
+>> $2(-4) - 5$ || Multiply the output first, then subtract. || 1
+>> $(2, -13)$ || Combine. || 1
+= $(2, -13)$
+?? 2*-4-5==-13
+@@frq Advanced | Work backward
+The function $f(x) = 2x^2 - 12x + 11$ is given.
+(a) [3] Write $f(x)$ in vertex form.
+>> $2(x^2 - 6x) + 11$ || Factor $2$ from the first two terms. || 1
+>> $2(x - 3)^2 - 18 + 11$ || $2 \cdot 9 = 18$ must be subtracted. || 1
+>> $2(x - 3)^2 - 7$ || Simplify. || 1
+= $f(x) = 2(x - 3)^2 - 7$
+?? expand(2*(x-3)**2-7)==2*x**2-12*x+11
+(b) [3] Describe, in order, transformations that change $y = x^2$ into $y = f(x)$.
+>> Vertical stretch by a factor of $2$ || The coefficient of the square. || 1
+>> Shift right $3$ || $x - 3$ inside the bracket. || 1
+>> Shift down $7$ || $-7$ outside. It must come after the stretch. || 1
+= Vertical stretch by $2$, then right $3$ and down $7$
+?? True
+(c) [2] The graph of $f$ is shrunk horizontally by a factor of $\tfrac12$ to give $h$. Find the vertex of $h$.
+>> $h(x) = f(2x)$ || A shrink by $\tfrac12$ replaces $x$ with $2x$. || 1
+>> $\left(\tfrac32, -7\right)$ || Halve the $x$-coordinate and keep the $y$-coordinate. || 1
+= $\left(\tfrac32, -7\right)$
+?? minimum(2*(2*x-3)**2-7,x)==-7 and (2*(2*x-3)**2-7).subs(x,R(3,2))==-7
+
+@@page 8 | Greatest distance between two graphs | 1.07 | 1, 3 | Optimization and modeling | C
+Write the vertical distance between two graphs as a function, then find its greatest value.
+@@mcq First step
+On $0 \le x \le 4$ the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?
+* $f(x) - g(x)$ :: Subtract the lower height from the upper height.
+- $g(x) - f(x)$ :: This is negative on the interval, and a distance is not negative.
+- $f(x) + g(x)$ :: Adding heights does not measure the gap between them.
+- $f(4) - f(0)$ :: This compares two points on the same graph.
+>> Upper $-$ lower || Both heights are taken at the same $x$.
+@@mcq Key idea
+Two parabolas meet at $x = 1$ and $x = 7$, and the distance between them is a quadratic function of $x$. Where is the vertical distance greatest on $1 \le x \le 7$?
+* $x = 4$ :: The distance is $0$ at both ends, so its vertex is halfway between them.
+- $x = 7$ :: The graphs meet there, so the distance is $0$.
+- At the vertex of the upper parabola :: The lower graph is changing too, so the gap can be greatest somewhere else.
+- $x = 3$ :: That is half of the width $6$. Start from $x = 1$ and add $3$.
+>> $\dfrac{1 + 7}{2} = 4$ || The axis of symmetry of the distance function.
+@@mcq Common mistake
+$f(x) = 10 - x^2$ and $g(x) = x^2 - 4x$. Which is the distance $d(x) = f(x) - g(x)$?
+* $-2x^2 + 4x + 10$ :: Subtracting $-4x$ gives $+4x$.
+- $-2x^2 - 4x + 10$ :: Change the sign of every term of $g$.
+- $-4x + 10$ :: $-x^2 - x^2 = -2x^2$, so the squares do not cancel.
+- $2x^2 - 4x - 10$ :: This is $g(x) - f(x)$.
+>> $10 - x^2 - x^2 + 4x$ || Put $g$ in brackets before you subtract.
+?? expand(10-x**2-(x**2-4*x))==-2*x**2+4*x+10
+@@mcq Conclusion
+The vertical distance between two graphs is $d(x) = -x^2 + 10x - 16$ for $2 \le x \le 4$. Where is it greatest?
+* At $x = 4$ :: The vertex is at $x = 5$, which is outside the domain. The distance is still increasing up to $x = 4$.
+- At $x = 5$ :: This is the vertex, but it is not in the domain $2 \le x \le 4$.
+- At $x = 3$ :: This is the middle of the domain, not the vertex.
+- At $x = 2$ :: $d(2) = 0$.
+>> $d(4) = 8$ and $d(3) = 5$ || Always compare the vertex with the domain.
+?? [(-x**2+10*x-16).subs(x,i) for i in (2,3,4)]==[0,5,8]
+@@frq Basic | A line above a parabola
+Let $f(x) = x + 6$ and $g(x) = x^2$.
+(a) [2] Find the $x$-values where the graphs meet.
+>> $x^2 - x - 6 = 0$ || Set them equal. || 1
+>> $x = -2$ and $x = 3$ || Factor, or use the intersection command. || 1
+= $x = -2$ and $x = 3$
+?? set(solve(x**2-x-6,x))=={-2,3}
+(b) [3] Find the greatest vertical distance between the graphs for $-2 \le x \le 3$.
+>> $d(x) = x + 6 - x^2$ || The line is the upper graph. || 1
+>> Greatest at $x = 0.5$ || Use the maximum command, or go halfway between the roots. || 1
+>> $d(0.5) = 6.25$ || Substitute. || 1
+= $6.25$
+?? maximum(x+6-x**2,x)==R(25,4)
+@@frq On-level | Two parabolas
+Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
+(a) [2] Find the $x$-values where the graphs meet.
+>> $-2x^2 + 10x - 8 = 0$ || Set $f(x) - g(x) = 0$. || 1
+>> $x = 1$ and $x = 4$ || Divide by $-2$ and factor. || 1
+= $x = 1$ and $x = 4$
+?? set(solve(-x**2+6*x+1-(x**2-4*x+9),x))=={1,4}
+(b) [3] Find the greatest vertical distance between the graphs for $1 \le x \le 4$.
+>> $d(x) = -2x^2 + 10x - 8$ || $f$ is above $g$: test $x = 2$, where $f = 9$ and $g = 5$. || 1
+>> Vertex at $x = 2.5$ || Halfway between $1$ and $4$. || 1
+>> $d(2.5) = 4.5$ || Substitute. || 1
+= $4.5$
+?? maximum(-2*x**2+10*x-8,x)==R(9,2)
+@@frq Advanced | A restricted domain
+A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6$, where $x$ and $y$ are in meters and $0 \le x \le 12$.
+(a) [2] Write the vertical distance $d(x)$ from the road to the cable.
+>> $d(x) = 0.02x^2 + 0.4x + 6 - 0.1x^2$ || Cable minus road. || 1
+>> $d(x) = -0.08x^2 + 0.4x + 6$ || Combine like terms. || 1
+= $d(x) = -0.08x^2 + 0.4x + 6$
+?? expand(R(2,100)*x**2+R(4,10)*x+6-x**2/10-(-R(8,100)*x**2+R(4,10)*x+6))==0
+(b) [2] Find the greatest distance.
+>> Vertex at $x = \dfrac{0.4}{0.16} = 2.5$ || This is inside the domain. || 1
+>> $d(2.5) = 6.5$ m || Substitute, or use the maximum command. || 1
+= $6.5$ m
+?? maximum(-R(8,100)*x**2+R(4,10)*x+6,x)==R(13,2)
+(c) [3] A truck is $4$ m high. For what values of $x$ is there **not** enough space under the cable?
+>> $-0.08x^2 + 0.4x + 6 < 4$ || Not enough space means a distance under $4$ m. || 1
+>> $d(x) = 4$ at $x = 8.09$ || Use the intersection command. The other solution is negative. || 1
+>> $8.09 < x \le 12$ || The distance keeps decreasing after that point. || 1
+= $8.09 < x \le 12$
+?? near(max(solve(-R(8,100)*x**2+R(4,10)*x+2,x)),8.09)
+
+@@page 9 | Greatest area under a curve | 1.08 | 1, 8 | Optimization and modeling | C
+Write the area of a shape under a graph in terms of $x$, then find its greatest value.
+@@mcq First step
+A rectangle has two corners on the $x$-axis and two corners on $y = 9 - x^2$, as shown. The right side is at $x$.
+
+[[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75]]
+
+What is the width of the rectangle?
+* $2x$ :: The graph is symmetric, so the rectangle goes from $-x$ to $x$.
+- $x$ :: This is only the distance from the $y$-axis to the right side.
+- $9 - x^2$ :: This is the height.
+- $x^2$ :: The width is a distance along the $x$-axis: $x - (-x)$.
+>> $x - (-x) = 2x$ || Right end minus left end.
+@@mcq Key idea
+Which function gives the area of a rectangle with width $2x$ and height $9 - x^2$?
+* $A(x) = 18x - 2x^3$ :: Multiply the width by the height.
+- $A(x) = 9x - x^3$ :: This uses half of the width.
+- $A(x) = 2x + 9 - x^2$ :: Area is a product, not a sum.
+- $A(x) = 18x - x^3$ :: The $2x$ must multiply both terms.
+>> $2x(9 - x^2) = 18x - 2x^3$ || Distribute.
+@@mcq Conclusion
+For that rectangle under $y = 9 - x^2$, what values can $x$ take?
+* $0 < x < 3$ :: The width and the height must both be positive.
+- $-3 < x < 3$ :: A negative $x$ would give a negative width $2x$.
+- $x > 0$ :: For $x > 3$ the height $9 - x^2$ is negative.
+- $0 < x < 9$ :: The graph meets the $x$-axis at $x = 3$, not $x = 9$.
+>> $2x > 0$ and $9 - x^2 > 0$ || Combine both conditions.
+@@mcq Common mistake
+A student finds that the area $A(x)$ has its maximum point at $(1.73, 20.8)$. The question asks for the **dimensions** of the largest rectangle, with width $2x$ and height $9 - x^2$. What is the answer?
+* $3.46$ by $6$ :: Substitute $x = 1.73$ into the width and the height.
+- $1.73$ by $20.8$ :: $20.8$ is the greatest area, not a side.
+- $1.73$ by $6$ :: The width is $2x$, not $x$.
+- $20.8$ :: This is the area. The question asks for two lengths.
+>> $2\sqrt3 \approx 3.46$ and $9 - 3 = 6$ || The product is $20.8$, which checks.
+?? near(2*sqrt(3),3.46) and near(12*sqrt(3),20.8)
+@@frq Basic | Under a line
+A rectangle has one corner at the origin, two sides along the axes, and its opposite corner $(x, y)$ on the line $y = 10 - 2x$, with $0 < x < 5$.
+(a) [2] Write its area as a function of $x$.
+>> $A = xy$ || Width $x$ and height $y$. || 1
+>> $A(x) = x(10 - 2x)$ || Substitute the height. || 1
+= $A(x) = 10x - 2x^2$
+?? expand(x*(10-2*x))==10*x-2*x**2
+(b) [2] Find the greatest area.
+>> Vertex at $x = 2.5$ || Halfway between the roots $0$ and $5$. || 1
+>> $A(2.5) = 12.5$ || Substitute. || 1
+= $12.5$
+?? maximum(10*x-2*x**2,x)==R(25,2)
+@@frq On-level | Under a parabola
+A rectangle has its base on the $x$-axis and its two upper corners on $y = 16 - x^2$. Its right side is at $x$, where $0 < x < 4$.
+(a) [2] Show that its area is $A(x) = 32x - 2x^3$.
+>> Width $2x$, height $16 - x^2$ || The graph is symmetric about the $y$-axis. || 1
+>> $A(x) = 2x(16 - x^2) = 32x - 2x^3$ || Multiply. || 1
+= $A(x) = 32x - 2x^3$, as required
+?? expand(2*x*(16-x**2))==32*x-2*x**3
+(b) [3] Find the greatest area and the dimensions of that rectangle, to 3 significant figures.
+>> Greatest at $x = 2.309\ldots$ || Use the maximum command on $0 < x < 4$. || 1
+>> Area $= 49.3$ || Read the $y$-value. || 1
+>> $4.62$ by $10.7$ || Use $2x$ and $16 - x^2$ with the unrounded $x$. || 1
+= $49.3$, with dimensions $4.62$ by $10.7$
+?? near(2*4/sqrt(3),4.62) and near(16-R(16,3),10.7) and near((32*x-2*x**3).subs(x,4/sqrt(3)),49.3)
+@@frq Advanced | A triangle
+The points $O(0, 0)$, $P(x, 0)$ and $Q(x, y)$ form a triangle, where $Q$ is on $y = 8x - x^2$ and $0 < x < 8$.
+
+[[plot -1 9 -2 18 | -1,8,0 | tri 0,0 5,0 5,15]]
+(a) [2] Write the area of the triangle as a function of $x$.
+>> $A = \tfrac12 \cdot x \cdot y$ || The right angle is at $P$. || 1
+>> $A(x) = \tfrac12 x(8x - x^2) = 4x^2 - \tfrac12 x^3$ || Substitute for $y$. || 1
+= $A(x) = 4x^2 - \tfrac12 x^3$
+?? expand(x*(8*x-x**2)/2)==4*x**2-x**3/2
+(b) [3] Find the greatest area, and the coordinates of $Q$ when it happens. Give values to 3 significant figures.
+>> Greatest at $x = 5.333\ldots$ || Use the maximum command. || 1
+>> Area $= 37.9$ || Read the $y$-value of the maximum. || 1
+>> $Q = (5.33, 14.2)$ || $8x - x^2$ at the unrounded $x$. || 1
+= Area $37.9$, with $Q = (5.33, 14.2)$
+?? near((4*x**2-x**3/2).subs(x,R(16,3)),37.9) and near((8*x-x**2).subs(x,R(16,3)),14.2) and diff(4*x**2-x**3/2,x).subs(x,R(16,3))==0
+(c) [2] A student says the greatest area must happen at $x = 4$, because the curve is highest there. Explain why this is not correct.
+>> At $x = 4$ the height is greatest, but the area also depends on the base || Area is $\tfrac12 \cdot$ base $\cdot$ height. || 1
+>> Moving past $x = 4$, the base grows faster than the height falls, and $A(4) = 32 < 37.9$ || Compare the two areas. || 1
+= The base also changes, and $A(4) = 32$ is smaller
+?? (4*x**2-x**3/2).subs(x,4)==32
+
+@@page 10 | Practical problems with quadratics | 1.09 | 1, 3, 5 | Optimization and modeling | C
+Build a quadratic from a situation, solve it, and check that the answer makes sense.
+@@mcq First step
+A farmer has $60$ m of fence for three sides of a rectangular pen. A wall is the fourth side. Each side next to the wall is $x$ m long. How long is the side opposite the wall?
+* $60 - 2x$ :: Two sides of length $x$ are taken from the $60$ m.
+- $60 - x$ :: There are two sides of length $x$.
+- $30 - x$ :: This is for a fence on all four sides.
+- $\dfrac{60}{x}$ :: The fence length is a sum of sides, not a product.
+>> $x + x + L = 60$ || Solve for $L$.
+@@mcq Key idea
+A ball has height $h(t) = -5t^2 + 20t + 2$ meters after $t$ seconds. What does the $2$ represent?
+* The height when it was thrown :: $h(0) = 2$.
+- The time when it lands :: That is the positive solution of $h(t) = 0$.
+- The greatest height :: That is $h(2) = 22$, the value at the vertex.
+- Its starting speed :: That is linked to the coefficient of $t$.
+>> $h(0) = 2$ || Substitute $t = 0$.
+?? maximum(-5*x**2+20*x+2,x)==22
+@@mcq Conclusion
+Solving a problem about the width of a garden gives $w = -14$ or $w = 9$. What should you conclude?
+* The width is $9$ :: A width cannot be negative, so reject $-14$.
+- The width is $-14$ or $9$ :: The equation has two solutions, but the problem allows only one.
+- The width is $14$ or $9$ :: You cannot change the sign of a solution.
+- The problem has no answer :: One of the two values fits the situation.
+>> $w > 0$, so $w = 9$ || Check each solution against the context.
+@@mcq Common mistake
+A shop sells $80$ mugs a week at $10$ dollars each. For each increase of $1$ dollar in the price it sells $4$ fewer. Which function gives the weekly revenue after $n$ increases?
+* $R = (10 + n)(80 - 4n)$ :: The price goes up by $n$ and the sales go down by $4n$.
+- $R = (10 + n)(80 - n)$ :: Each increase loses $4$ sales, not $1$.
+- $R = (10 + 4n)(80 - n)$ :: The $4$ belongs with the sales, not the price.
+- $R = 10n(80 - 4n)$ :: The price is $10 + n$, not $10n$.
+>> Revenue $=$ price $\times$ number sold || Write each one in terms of $n$.
+@@frq Basic | A thrown ball
+A ball is thrown from a balcony. Its height is $h(t) = -4.9t^2 + 12t + 8$ meters after $t$ seconds.
+(a) [2] Find the greatest height and when it happens.
+>> $t = 1.22$ s || Use the maximum command. || 1
+>> $15.3$ m || The $y$-value there. || 1
+= $15.3$ m, at $t = 1.22$ s
+?? near(maximum(-R(49,10)*x**2+12*x+8,x),15.3) and near(12/9.8,1.22)
+(b) [2] When does the ball hit the ground?
+>> $-4.9t^2 + 12t + 8 = 0$ || The ground is $h = 0$. || 1
+>> $t = 2.99$ s || Reject the negative solution. || 1
+= $2.99$ s
+?? near(max(solve(-R(49,10)*x**2+12*x+8,x)),2.99)
+@@frq On-level | Raise the price
+A cinema sells $200$ tickets a night at $12$ dollars each. For each increase of $0.50$ dollars in the price it sells $5$ fewer tickets. Let $n$ be the number of increases.
+(a) [2] Write the revenue $R$ as a function of $n$.
+>> Price $12 + 0.5n$ and tickets $200 - 5n$ || Write each quantity in terms of $n$. || 1
+>> $R(n) = (12 + 0.5n)(200 - 5n)$ || Multiply. || 1
+= $R(n) = (12 + 0.5n)(200 - 5n)$
+?? True
+(b) [3] Find the ticket price that gives the greatest revenue, and that revenue.
+>> Greatest at $n = 8$ || Halfway between the zeros $n = -24$ and $n = 40$. || 1
+>> Price $= 12 + 0.5(8) = 16$ dollars || Convert $n$ to a price. || 1
+>> Revenue $= 16 \cdot 160 = 2560$ dollars || Substitute into $R$. || 1
+= Price $16$ dollars, revenue $2560$ dollars
+?? maximum((12+x/2)*(200-5*x),x)==2560 and (12+x/2).subs(x,8)==16
+@@frq Advanced | A path around a pool
+A rectangular pool is $12$ m by $8$ m. A path of the same width $x$ m goes all the way around it. The path uses $69$ m² of tile.
+(a) [2] Show that $4x^2 + 40x - 69 = 0$.
+>> $(12 + 2x)(8 + 2x) - 96 = 69$ || Total area minus pool area. || 1
+>> $96 + 40x + 4x^2 - 96 = 69$, so $4x^2 + 40x - 69 = 0$ || Expand and rearrange. || 1
+= $4x^2 + 40x - 69 = 0$, as required
+?? expand((12+2*x)*(8+2*x)-96-69)==4*x**2+40*x-69
+(b) [2] Find the width of the path.
+>> $x = 1.5$ or $x = -11.5$ || Use the formula or a graph. || 1
+>> $x = 1.5$ m || A width is positive. || 1
+= $1.5$ m
+?? set(solve(4*x**2+40*x-69,x))=={R(3,2),-R(23,2)}
+(c) [3] Tile for up to $100$ m² is available. Find the greatest path width that is a multiple of $0.1$ m.
+>> $4x^2 + 40x \le 100$ || The path area is at most $100$. || 1
+>> $x \le 2.07$ || Solve $4x^2 + 40x - 100 = 0$ and keep the positive solution. || 1
+>> $x = 2.0$ m || Round down, because $2.1$ needs more than $100$ m². || 1
+= $2.0$ m
+?? near(max(solve(4*x**2+40*x-100,x)),2.07) and 4*2.1**2+84>100
+
+@@page 11 | Finite differences | 1.10 | 10 | Optimization and modeling | C
+Use differences in a table to recognize a quadratic or cubic model and to find its equation.
+@@mcq Definition
+In a table with equally spaced $x$-values, the **second** differences are constant and not $0$. What kind of model fits exactly?
+* Quadratic :: A degree $2$ polynomial has constant second differences.
+- Linear :: A linear model has constant first differences.
+- Cubic :: A cubic needs constant third differences.
+- Exponential :: An exponential has a constant ratio, not a constant difference.
+>> Constant differences at level $n$ mean degree $n$ || Here $n = 2$.
+@@mcq Key idea
+The $x$-values go up by $1$, and the constant second difference is $6$. What is $a$ in $y = ax^2 + bx + c$?
+* $3$ :: For a step of $1$ the second difference is $2a$.
+- $6$ :: The second difference is $2a$, not $a$.
+- $12$ :: Divide by $2$ instead of multiplying.
+- $1$ :: Dividing by $6$ is for a cubic, where the third difference is $6a$.
+>> $2a = 6$ || So $a = 3$.
+@@mcq Common mistake
+Look at this table.
+
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $4$
+| $y$ ¦ $1$ ¦ $3$ ¦ $9$ ¦ $33$
+
+A student finds the first differences $2, 6, 24$ and says that no quadratic can fit. What did they miss?
+* The $x$-values are not equally spaced :: Differences can be compared only when the step in $x$ is constant. Here $x = 3$ is missing.
+- The differences should be divided by $y$ :: Dividing outputs tests an exponential model.
+- A quadratic must pass through the origin :: The constant term can be any number.
+- Three differences are always enough to decide :: They are, but only for equally spaced $x$-values.
+>> $y = 2x^2 + 1$ fits every point || At $x = 3$ it gives $19$.
+?? [(2*x**2+1).subs(x,i) for i in (0,1,2,4)]==[1,3,9,33]
+@@mcq Conclusion
+For $x = 1, 2, 3, 4, 5, 6$ the outputs are $2, 9, 28, 65, 126, 217$. What do the differences show?
+* A cubic model, because the third differences are all $6$ :: First: $7, 19, 37, 61, 91$. Second: $12, 18, 24, 30$. Third: $6, 6, 6$.
+- A quadratic model, because the second differences go up evenly :: They would have to be constant, and here they are not.
+- An exponential model, because the outputs grow quickly :: The ratios $4.5, 3.1, 2.3, \ldots$ are not constant.
+- No polynomial model :: The third differences are constant.
+>> $y = x^3 + 1$ || Third difference $6 = 6a$ gives $a = 1$.
+?? [i**3+1 for i in range(1,7)]==[2,9,28,65,126,217]
+@@frq Basic | Which model?
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
+| $y$ ¦ $5$ ¦ $6$ ¦ $11$ ¦ $20$ ¦ $33$
+(a) [2] Show that a quadratic model fits.
+>> First differences: $1, 5, 9, 13$ || Subtract neighboring outputs. || 1
+>> Second differences: $4, 4, 4$, which are constant || Constant second differences mean quadratic. || 1
+= The second differences are all $4$
+?? [(2*x**2-x+5).subs(x,i) for i in range(5)]==[5,6,11,20,33]
+(b) [3] Find the equation.
+>> $2a = 4$, so $a = 2$ || The $x$-step is $1$. || 1
+>> $c = 5$ || The output at $x = 0$. || 1
+>> $2 + b + 5 = 6$, so $b = -1$ || Use the point $(1, 6)$. || 1
+= $y = 2x^2 - x + 5$
+?? True
+@@frq On-level | A matchstick pattern
+The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The second differences stay constant.
+(a) [2] Show that these four values fit a quadratic model.
+>> First differences: $6, 9, 12$ || Subtract neighbors. || 1
+>> Second differences: $3, 3$ || They are constant. || 1
+= The second differences are both $3$
+?? [R(3,2)*i*(i+1) for i in (1,2,3,4)]==[3,9,18,30]
+(b) [3] Find a formula for the number of matchsticks $L$ in figure $n$.
+>> $2a = 3$, so $a = 1.5$ || Half of the second difference. || 1
+>> $1.5 + b + c = 3$ and $6 + 2b + c = 9$ || Use figures $1$ and $2$. || 1
+>> $b = 1.5$ and $c = 0$ || Subtract the equations. || 1
+= $L = 1.5n^2 + 1.5n$
+?? True
+(c) [2] Which figure uses $360$ matchsticks?
+>> $1.5n^2 + 1.5n = 360$ || Set $L = 360$. || 1
+>> $n = 15$ || Reject $n = -16$. || 1
+= Figure $15$
+?? set(solve(R(3,2)*n*(n+1)-360,n))=={15,-16}
+@@frq Advanced | A cubic model
+| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
+| $y$ ¦ $-3$ ¦ $0$ ¦ $11$ ¦ $42$ ¦ $105$ ¦ $212$
+(a) [3] Show that a cubic model fits.
+>> First differences: $3, 11, 31, 63, 107$ || Subtract neighbors. || 1
+>> Second differences: $8, 20, 32, 44$ || Subtract again. || 1
+>> Third differences: $12, 12, 12$ || Constant third differences mean cubic. || 1
+= The third differences are all $12$
+?? [(2*x**3-2*x**2+3*x-3).subs(x,i) for i in range(6)]==[-3,0,11,42,105,212]
+(b) [4] Find the equation $y = ax^3 + bx^2 + cx + d$.
+>> $6a = 12$, so $a = 2$ || For a cubic, the third difference is $6a$. || 1
+>> $d = -3$ || The output at $x = 0$. || 1
+>> $2 + b + c - 3 = 0$ and $16 + 4b + 2c - 3 = 11$ || Use $x = 1$ and $x = 2$. || 1
+>> $b + c = 1$ and $2b + c = -1$, so $b = -2$ and $c = 3$ || Subtract the equations. || 1
+= $y = 2x^3 - 2x^2 + 3x - 3$
+?? True
+
+@@page 12 | Classifying numbers | 1.12 | 4 | Complex numbers | NC
+Name the number sets that a number belongs to, from natural numbers to complex numbers.
+@@mcq Definition
+Which number is irrational?
+* $\sqrt{12}$ :: $\sqrt{12} = 2\sqrt3$, which cannot be written as a fraction of integers.
+- $\sqrt{16}$ :: This is $4$, a natural number.
+- $0.\overline{27}$ :: A repeating decimal is rational. This one is $\tfrac{3}{11}$.
+- $-\tfrac{22}{7}$ :: This is a fraction of integers.
+>> $12$ is not a perfect square || So its square root is irrational.
+@@mcq Key idea
+Which statement is true?
+* Every integer is a rational number :: Any integer $n$ can be written as $\tfrac{n}{1}$.
+- Every rational number is an integer :: $\tfrac12$ is rational but not an integer.
+- Every real number is rational :: $\pi$ and $\sqrt2$ are real and irrational.
+- Some numbers are both rational and irrational :: Irrational means "not rational", so no number is both.
+>> Natural $\subset$ integer $\subset$ rational $\subset$ real || Each set contains the one before it.
+@@mcq Common mistake
+Which set does $\sqrt{-25}$ belong to?
+* Imaginary numbers :: $\sqrt{-25} = 5i$.
+- Negative integers :: $(-5)^2 = 25$, so $\sqrt{-25}$ is not $-5$.
+- Irrational numbers :: Irrational numbers are real, and this number is not.
+- No set, because it does not exist :: It is not a real number, but it is a complex number.
+>> $\sqrt{-25} = 5\sqrt{-1} = 5i$ || No real number has a negative square.
+@@mcq Conclusion
+$a$ is a rational number that is not $0$, and $b$ is irrational. What can you say about $ab$?
+* It is always irrational :: If $ab$ were rational, then $b = \tfrac{ab}{a}$ would be rational too.
+- It is always rational :: Try $2 \cdot \sqrt3 = 2\sqrt3$.
+- It can be either one :: This is true for two irrational numbers, such as $\sqrt2 \cdot \sqrt2 = 2$.
+- It is imaginary :: Both numbers are real, so their product is real.
+>> Dividing a rational by a rational gives a rational || So $ab$ cannot be rational.
+@@frq Basic | Sort the numbers
+Consider $-3$, $\;0$, $\;\tfrac58$, $\;\sqrt7$, $\;2i$, $\;\sqrt{49}$.
+(a) [2] Which are integers?
+>> $\sqrt{49} = 7$ || Simplify first. || 1
+>> $-3$, $0$ and $\sqrt{49}$ || Integers have no fractional part. || 1
+= $-3$, $0$, $\sqrt{49}$
+?? sqrt(49)==7
+(b) [1] Which are real but not rational?
+>> $\sqrt7$ || $7$ is not a perfect square. || 1
+= $\sqrt7$
+?? not sqrt(7).is_rational
+(c) [1] Which are not real?
+>> $2i$ || $(2i)^2 = -4$ is negative. || 1
+= $2i$
+?? (2*I)**2==-4
+@@frq On-level | Every set
+List **every** set that contains the number. Choose from natural, whole, integer, rational, irrational, real, imaginary.
+(a) [2] $-\sqrt{36}$
+>> $-\sqrt{36} = -6$ || Simplify first. || 1
+>> Integer, rational, real || It is negative, so it is not natural or whole. || 1
+= Integer, rational, real
+?? -sqrt(36)==-6
+(b) [2] $(\sqrt5)(\sqrt{20})$
+>> $\sqrt{100} = 10$ || Multiply under the root. || 1
+>> Natural, whole, integer, rational, real || $10$ is a counting number. || 1
+= Natural, whole, integer, rational, real
+?? sqrt(5)*sqrt(20)==10
+(c) [2] $(3i)^2$
+>> $9i^2 = -9$ || $i^2 = -1$. || 1
+>> Integer, rational, real || The square is real, even though $3i$ is imaginary. || 1
+= Integer, rational, real
+?? (3*I)**2==-9
+@@frq Advanced | True or false?
+Decide whether each statement is true. Give a reason or a counterexample.
+(a) [2] The sum of two irrational numbers is always irrational.
+>> False || One counterexample is enough. || 1
+>> $\sqrt2 + (-\sqrt2) = 0$, which is rational || Both numbers are irrational. || 1
+= False
+?? True
+(b) [2] If $n$ is a natural number, then $\sqrt{n}$ is either a natural number or irrational.
+>> True || Test $n = 9$ and $n = 10$. || 1
+>> If $n$ is a perfect square, the root is natural. If not, the root is irrational || There is no fraction in lowest terms whose square is a whole number that is not a perfect square. || 1
+= True
+?? True
+(c) [3] Show that $0.\overline{36}$ is rational.
+>> Let $x = 0.3636\ldots$, so $100x = 36.3636\ldots$ || Move the repeating block past the point. || 1
+>> $99x = 36$ || Subtract, so the repeating parts cancel. || 1
+>> $x = \tfrac{36}{99} = \tfrac{4}{11}$ || A fraction of integers is rational. || 1
+= $0.\overline{36} = \tfrac{4}{11}$
+?? R(36,99)==R(4,11)
+
+@@page 13 | Adding, subtracting and multiplying complex numbers | 1.13 | 12 | Complex numbers | NC
+Combine complex numbers and write the result in the form $a + bi$.
+@@mcq Definition
+In $z = 7 - 4i$, what is the imaginary part of $z$?
+* $-4$ :: The imaginary part is the real number that multiplies $i$.
+- $-4i$ :: The imaginary part does not include $i$.
+- $4$ :: Keep the sign: $7 - 4i = 7 + (-4)i$.
+- $7$ :: This is the real part.
+>> $z = a + bi$ with $b = -4$ || Compare it with standard form.
+@@mcq Common mistake
+What is $(3 + 2i)(3 + 2i)$?
+* $5 + 12i$ :: $9 + 12i + 4i^2 = 9 + 12i - 4$.
+- $13 + 12i$ :: $4i^2$ is $-4$, not $+4$.
+- $9 + 4i$ :: Squaring a sum also gives a middle term, $12i$.
+- $5$ :: The two middle terms are equal, so they add to $12i$.
+>> $9 + 6i + 6i + 4i^2$ || Replace $i^2$ with $-1$.
+?? expand((3+2*I)**2)==5+12*I
+@@mcq Key idea
+What is $i^{23}$?
+* $-i$ :: The powers repeat every $4$, and $23 = 4 \cdot 5 + 3$, so $i^{23} = i^3$.
+- $i$ :: This is $i^{21}$ or $i^{25}$.
+- $1$ :: This is $i^{24}$.
+- $-1$ :: This is $i^{22}$.
+>> $i^{23} = (i^4)^5 \cdot i^3 = -i$ || Divide the exponent by $4$ and use the remainder.
+?? I**23==-I
+@@mcq Conclusion
+$a$ and $b$ are real, and $(a + 2) + (b - 1)i = 5 + 6i$. What are $a$ and $b$?
+* $a = 3$, $b = 7$ :: The real parts match, and the imaginary parts match.
+- $a = 7$, $b = 5$ :: Undo the $+2$ by subtracting and the $-1$ by adding.
+- $a = 3$, $b = 5$ :: $b - 1 = 6$ gives $b = 7$.
+- There is not enough information :: One complex equation gives two real equations.
+>> $a + 2 = 5$ and $b - 1 = 6$ || Equal complex numbers have equal parts.
+@@frq Basic | Combine
+Let $z = 4 - 3i$ and $w = -1 + 5i$. Write each in the form $a + bi$.
+(a) [1] $z + w$
+>> $3 + 2i$ || Add the real parts, then the imaginary parts. || 1
+= $3 + 2i$
+?? (4-3*I)+(-1+5*I)==3+2*I
+(b) [2] $2z - w$
+>> $8 - 6i + 1 - 5i$ || Subtract both parts of $w$. || 1
+>> $9 - 11i$ || Combine. || 1
+= $9 - 11i$
+?? expand(2*(4-3*I)-(-1+5*I))==9-11*I
+(c) [2] $zw$
+>> $-4 + 20i + 3i - 15i^2$ || Four products. || 1
+>> $11 + 23i$ || $-15i^2 = 15$. || 1
+= $11 + 23i$
+?? expand((4-3*I)*(-1+5*I))==11+23*I
+@@frq On-level | Powers
+(a) [3] Expand $(2 - i)^3$.
+>> $(2 - i)^2 = 4 - 4i + i^2 = 3 - 4i$ || Square first. || 1
+>> $(3 - 4i)(2 - i) = 6 - 3i - 8i + 4i^2$ || Multiply by the last factor. || 1
+>> $2 - 11i$ || $4i^2 = -4$. || 1
+= $2 - 11i$
+?? expand((2-I)**3)==2-11*I
+(b) [2] Simplify $i^{10} + i^{11} + i^{12} + i^{13}$.
+>> $-1 - i + 1 + i$ || Use the remainders $2, 3, 0, 1$. || 1
+>> $0$ || Any four powers in a row add to $0$. || 1
+= $0$
+?? I**10+I**11+I**12+I**13==0
+@@frq Advanced | Compare parts
+$a$ and $b$ are real numbers.
+(a) [3] Find $a$ and $b$ if $(a + 3i)(2 - i) = 13 + bi$.
+>> $2a - ai + 6i - 3i^2 = (2a + 3) + (6 - a)i$ || Expand and group the parts. || 1
+>> $2a + 3 = 13$, so $a = 5$ || Match the real parts. || 1
+>> $b = 6 - 5 = 1$ || Match the imaginary parts. || 1
+= $a = 5$, $b = 1$
+?? expand((5+3*I)*(2-I))==13+I
+(b) [4] Find both square roots of $-5 + 12i$ by solving $(a + bi)^2 = -5 + 12i$.
+>> $a^2 - b^2 = -5$ and $2ab = 12$ || Match the parts of $a^2 + 2abi - b^2$. || 1
+>> $b = \tfrac6a$, so $a^2 - \tfrac{36}{a^2} = -5$ || Substitute. || 1
+>> $a^4 + 5a^2 - 36 = 0$, so $(a^2 + 9)(a^2 - 4) = 0$ || Multiply by $a^2$ and factor. || 1
+>> $a = \pm2$ and $b = \pm3$, giving $\pm(2 + 3i)$ || $a$ is real, so $a^2 = 4$. The signs match because $ab = 6$. || 1
+= $2 + 3i$ and $-2 - 3i$
+?? expand((2+3*I)**2)==-5+12*I
+
+@@page 14 | Conjugate, modulus and division | 1.13, 1.14 | 13 | Complex numbers | NC
+Find the conjugate and the modulus of a complex number, and use the conjugate to divide.
+@@mcq Definition
+What is the complex conjugate of $-3 + 8i$?
+* $-3 - 8i$ :: Only the sign of the imaginary part changes.
+- $3 - 8i$ :: The real part keeps its sign.
+- $3 + 8i$ :: This changes the wrong part.
+- $8 - 3i$ :: The parts do not swap places.
+>> $a + bi \to a - bi$ || Change the sign of $b$ only.
+@@mcq Key idea
+What is $|5 - 12i|$?
+* $13$ :: $\sqrt{5^2 + 12^2} = \sqrt{169}$.
+- $-7$ :: The modulus is a distance from $0$, so it is not negative.
+- $17$ :: Adding the parts is not the same as using the Pythagorean theorem.
+- $\sqrt{-119}$ :: Square the number $-12$, not $-12i$. The parts are added.
+>> $|a + bi| = \sqrt{a^2 + b^2}$ || It is the distance from $0$ in the complex plane.
+?? Abs(5-12*I)==13
+@@mcq First step
+To write $\dfrac{4 + i}{2 - 3i}$ in the form $a + bi$, what do you multiply the top and bottom by?
+* $2 + 3i$ :: The conjugate of the denominator makes the denominator real.
+- $4 - i$ :: This is the conjugate of the numerator, so $i$ stays in the denominator.
+- $2 - 3i$ :: $(2 - 3i)^2$ still contains $i$.
+- $3i$ :: This leaves $i$ in the denominator.
+>> $(2 - 3i)(2 + 3i) = 4 + 9 = 13$ || A real denominator.
+@@mcq Conclusion
+A complex number $z$ satisfies $z = \overline{z}$, where $\overline{z}$ is the conjugate. What can you conclude?
+* $z$ is real :: $a + bi = a - bi$ gives $2bi = 0$, so $b = 0$.
+- $z$ is $0$ :: Any real number works, for example $z = 7$.
+- $z$ is a multiple of $i$ :: For those, $\overline{z} = -z$.
+- This is impossible :: It is true for every real number.
+>> $b = -b$, so $b = 0$ || Compare the imaginary parts.
+@@frq Basic | Conjugate and modulus
+Let $z = 6 - 2i$.
+(a) [1] Write down $\overline{z}$.
+>> $6 + 2i$ || Change the sign of the imaginary part. || 1
+= $6 + 2i$
+?? conjugate(6-2*I)==6+2*I
+(b) [2] Find $z\,\overline{z}$.
+>> $36 - 4i^2$ || A sum times a difference. || 1
+>> $40$ || $-4i^2 = 4$. || 1
+= $40$
+?? expand((6-2*I)*(6+2*I))==40
+(c) [2] Find $|z|$ in simplest form.
+>> $\sqrt{36 + 4} = \sqrt{40}$ || This is the square root of part (b). || 1
+>> $2\sqrt{10}$ || $40 = 4 \cdot 10$. || 1
+= $2\sqrt{10}$
+?? Abs(6-2*I)==2*sqrt(10)
+@@frq On-level | Divide
+Write each in the form $a + bi$.
+(a) [3] $\dfrac{7 + 4i}{1 + 2i}$
+>> $\dfrac{(7 + 4i)(1 - 2i)}{(1 + 2i)(1 - 2i)}$ || Multiply by the conjugate of the denominator. || 1
+>> $\dfrac{7 - 14i + 4i + 8}{5}$ || $-8i^2 = 8$, and $1 + 4 = 5$. || 1
+>> $3 - 2i$ || Divide both parts by $5$. || 1
+= $3 - 2i$
+?? simplify((7+4*I)/(1+2*I)-(3-2*I))==0
+(b) [3] $\dfrac{5}{3 - i} + \dfrac{i}{2}$
+>> $\dfrac{5(3 + i)}{10} = \dfrac{3 + i}{2}$ || Multiply by the conjugate. || 1
+>> $\dfrac{3 + i}{2} + \dfrac{i}{2}$ || Both fractions have denominator $2$. || 1
+>> $\tfrac32 + i$ || Combine. || 1
+= $\tfrac32 + i$
+?? simplify(5/(3-I)+I/2-(R(3,2)+I))==0
+@@frq Advanced | Solve for z
+(a) [4] Solve $(1 + i)z = 6 - 2i + z$, giving $z$ in the form $a + bi$.
+>> $(1 + i)z - z = 6 - 2i$ || Collect the terms in $z$. || 1
+>> $iz = 6 - 2i$ || $1 + i - 1 = i$. || 1
+>> $z = \dfrac{6 - 2i}{i} \cdot \dfrac{-i}{-i} = \dfrac{-6i + 2i^2}{1}$ || Multiply by the conjugate of $i$. || 1
+>> $z = -2 - 6i$ || $2i^2 = -2$. || 1
+= $z = -2 - 6i$
+?? expand((1+I)*(-2-6*I)-(6-2*I+(-2-6*I)))==0
+(b) [4] Find $z = a + bi$ if $z + 2\overline{z} = 9 + 4i$, then find $|z|$.
+>> $(a + bi) + 2(a - bi) = 3a - bi$ || Write both in terms of $a$ and $b$. || 1
+>> $3a = 9$ and $-b = 4$ || Match the parts. || 1
+>> $z = 3 - 4i$ || Solve. || 1
+>> $|z| = \sqrt{9 + 16} = 5$ || Use the modulus formula. || 1
+= $z = 3 - 4i$, $|z| = 5$
+?? expand(3-4*I+2*(3+4*I))==9+4*I and Abs(3-4*I)==5
+
+@@page 15 | Quadratics with imaginary roots | 1.15 | 4, 6, 13 | Complex numbers | NC
+Solve quadratic equations that have no real solutions.
+@@mcq Key idea
+How do you know that $x^2 + 2x + 10 = 0$ has imaginary roots?
+* Its discriminant is $-36$ :: $4 - 40 = -36$ is negative.
+- Its constant term is positive :: $x^2 + 7x + 10 = 0$ has a positive constant and real roots.
+- It does not factor with integers :: $x^2 + 2x - 5 = 0$ does not either, and its roots are real.
+- Its discriminant is $44$ :: $4ac = 40$ is subtracted, not added.
+>> $b^2 - 4ac = 4 - 40 < 0$ || A negative number is under the root.
+?? discriminant(x**2+2*x+10,x)==-36
+@@mcq Common mistake
+What are the solutions of $x^2 + 49 = 0$?
+* $x = \pm 7i$ :: $x^2 = -49$, and $\sqrt{-49} = 7i$.
+- $x = \pm 7$ :: $(\pm7)^2 = 49$, so $x^2 + 49$ would be $98$.
+- $x = 7i$ only :: $(-7i)^2$ is also $-49$.
+- $x = \pm 49i$ :: Take the square root of $49$ as well.
+>> $x = \pm\sqrt{-49}$ || Take both square roots.
+?? set(solve(x**2+49,x))=={7*I,-7*I}
+@@mcq Conclusion
+A quadratic with real coefficients has the root $4 - 3i$. What is the other root?
+* $4 + 3i$ :: The $\pm$ in the formula produces a conjugate pair.
+- $-4 + 3i$ :: Only the sign of the imaginary part changes.
+- $4 - 3i$ again :: A repeated root happens only when the discriminant is $0$, and then the root is real.
+- It cannot be found without the equation :: Real coefficients are enough to know this.
+>> $x = \dfrac{-b \pm \sqrt{D}}{2a}$ with $D < 0$ || The two roots differ only in the sign of the imaginary part.
+@@mcq First step
+Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
+* Factor it as $(x^2 + 9)(x^2 - 4) = 0$ :: It is a quadratic in $x^2$.
+- Use the quadratic formula to find $x$ :: The formula would give $x^2$, not $x$.
+- Take the fourth root of both sides :: The left side has several terms.
+- Divide by $x^2$ :: This leaves $x^2$ in a denominator.
+>> Let $u = x^2$: $u^2 + 5u - 36 = 0$ || Then $x = \pm 3i$ or $x = \pm 2$.
+?? set(solve(x**4+5*x**2-36,x))=={2,-2,3*I,-3*I}
+@@frq Basic | Solve
+(a) [2] $3x^2 + 48 = 0$
+>> $x^2 = -16$ || Isolate the square. || 1
+>> $x = \pm 4i$ || $\sqrt{-16} = 4i$. || 1
+= $x = \pm 4i$
+?? set(solve(3*x**2+48,x))=={4*I,-4*I}
+(b) [3] $x^2 - 6x + 13 = 0$
+>> $x = \dfrac{6 \pm \sqrt{36 - 52}}{2}$ || Use the formula. || 1
+>> $x = \dfrac{6 \pm 4i}{2}$ || $\sqrt{-16} = 4i$. || 1
+>> $x = 3 \pm 2i$ || Divide both terms by $2$. || 1
+= $x = 3 \pm 2i$
+?? set(solve(x**2-6*x+13,x))=={3+2*I,3-2*I}
+@@frq On-level | Exact form
+(a) [4] Solve $2x^2 + 4x + 7 = 0$ in the form $a + bi$.
+>> $x = \dfrac{-4 \pm \sqrt{16 - 56}}{4}$ || Use the formula. || 1
+>> $\sqrt{-40} = 2i\sqrt{10}$ || Take out $i$, then the factor $4$. || 1
+>> $x = \dfrac{-4 \pm 2i\sqrt{10}}{4}$ || Substitute. || 1
+>> $x = -1 \pm \tfrac{\sqrt{10}}{2}i$ || Divide both terms by $4$. || 1
+= $x = -1 \pm \tfrac{\sqrt{10}}{2}i$
+?? same_set(solve(2*x**2+4*x+7,x),[-1+sqrt(10)*I/2,-1-sqrt(10)*I/2])
+(b) [2] What does your answer tell you about the graph of $y = 2x^2 + 4x + 7$?
+>> There are no $x$-intercepts || The roots are not real. || 1
+>> The graph is entirely above the $x$-axis || It opens upward. || 1
+= It never meets the $x$-axis
+?? minimum(2*x**2+4*x+7,x)==5
+@@frq Advanced | A quartic in disguise
+(a) [4] Find all solutions of $x^4 + 3x^2 - 10 = 0$.
+>> $u^2 + 3u - 10 = 0$ with $u = x^2$ || It is a quadratic in $x^2$. || 1
+>> $(u + 5)(u - 2) = 0$ || Factor. || 1
+>> $x^2 = 2$ gives $x = \pm\sqrt2$ || Two real solutions. || 1
+>> $x^2 = -5$ gives $x = \pm i\sqrt5$ || Two imaginary solutions. || 1
+= $x = \pm\sqrt2$ or $x = \pm i\sqrt5$
+?? same_set(solve(x**4+3*x**2-10,x),[sqrt(2),-sqrt(2),I*sqrt(5),-I*sqrt(5)])
+(b) [3] Hence write down all solutions of $(x - 1)^4 + 3(x - 1)^2 - 10 = 0$.
+>> $x - 1$ takes the values from part (a) || The equation is the same with $x$ replaced by $x - 1$. || 1
+>> $x = 1 \pm \sqrt2$ || Add $1$ to the real values. || 1
+>> $x = 1 \pm i\sqrt5$ || Add $1$ to the imaginary values. || 1
+= $x = 1 \pm \sqrt2$ or $x = 1 \pm i\sqrt5$
+?? same_set(solve((x-1)**4+3*(x-1)**2-10,x),[1+sqrt(2),1-sqrt(2),1+I*sqrt(5),1-I*sqrt(5)])
+
+@@page 16 | A parabola from its imaginary roots | 1.16 | 3, 14, 15 | Complex numbers | NC
+Find the equation of a parabola from one imaginary root and one point on its graph.
+@@mcq First step
+A parabola with real coefficients has the root $2 + 5i$. Which product should you start with?
+* $\big(x - (2 + 5i)\big)\big(x - (2 - 5i)\big)$ :: The conjugate must also be a root.
+- $\big(x - (2 + 5i)\big)^2$ :: This expands to an expression with imaginary coefficients.
+- $\big(x + (2 + 5i)\big)\big(x + (2 - 5i)\big)$ :: A root $r$ gives the factor $x - r$.
+- $\big(x - (2 + 5i)\big)\big(x - (-2 - 5i)\big)$ :: $-2 - 5i$ is the opposite, not the conjugate.
+>> $x^2 - 4x + 29$ || The product has real coefficients.
+?? expand((x-2-5*I)*(x-2+5*I))==x**2-4*x+29
+@@mcq Key idea
+The roots of a quadratic are $3 \pm 4i$. What are their sum and product?
+* Sum $6$, product $25$ :: The imaginary parts cancel in the sum, and $9 + 16 = 25$.
+- Sum $6$, product $-7$ :: $-16i^2 = +16$.
+- Sum $8i$, product $25$ :: Adding conjugates cancels the imaginary parts.
+- Sum $3$, product $12$ :: Add and multiply the two complete roots.
+>> $x^2 - (\text{sum})x + \text{product} = x^2 - 6x + 25$ || This is a quick way to the equation.
+@@mcq Conclusion
+A parabola $y = f(x)$ has roots $-1 \pm 2i$. What is the $x$-coordinate of its vertex?
+* $-1$ :: The axis of symmetry is the real part of the roots.
+- $2$ :: This comes from the imaginary part.
+- $1$ :: Keep the sign of the real part.
+- It has no vertex, because the roots are imaginary :: Every parabola has a vertex.
+>> $x = -\tfrac{b}{2a}$ || In $\tfrac{-b \pm \sqrt{D}}{2a}$ this is the real part.
+@@mcq Common mistake
+A parabola has roots $\pm 3i$ and passes through $(1, 20)$. A student writes $y = x^2 + 9$. What did they forget?
+* To multiply by $a$ and use the point :: $a(1 + 9) = 20$ gives $a = 2$.
+- To write $x^2 - 9$ :: $(x - 3i)(x + 3i) = x^2 + 9$ is correct.
+- To add a middle term :: The roots add to $0$, so there is no $x$-term.
+- To add $10$ to get the right output at $x = 1$ :: This would change the roots.
+>> $y = 2(x^2 + 9)$ || It has the same roots and passes through $(1, 20)$.
+?? (2*(x**2+9)).subs(x,1)==20
+@@frq Basic | From a root to an equation
+A quadratic with real coefficients and leading coefficient $1$ has the root $1 + 3i$.
+(a) [1] Write down the other root.
+>> $1 - 3i$ || The conjugate. || 1
+= $1 - 3i$
+?? True
+(b) [3] Find the quadratic in the form $x^2 + bx + c$.
+>> Sum of the roots: $2$ || The imaginary parts cancel. || 1
+>> Product: $1 + 9 = 10$ || $(1 + 3i)(1 - 3i)$. || 1
+>> $x^2 - 2x + 10$ || Use $x^2 - (\text{sum})x + \text{product}$. || 1
+= $x^2 - 2x + 10$
+?? expand((x-1-3*I)*(x-1+3*I))==x**2-2*x+10
+@@frq On-level | Use a point
+A parabola has the root $-2 + i$ and passes through $(0, 15)$. Its coefficients are real.
+() [5] Find its equation in the form $y = ax^2 + bx + c$.
+>> The other root is $-2 - i$ || Real coefficients give conjugate roots. || 1
+>> Sum $-4$ and product $4 + 1 = 5$ || Combine the roots. || 1
+>> $y = a(x^2 + 4x + 5)$ || Keep $a$, because it is unknown. || 1
+>> $5a = 15$, so $a = 3$ || Substitute $(0, 15)$. || 1
+>> $y = 3x^2 + 12x + 15$ || Expand. || 1
+= $y = 3x^2 + 12x + 15$
+?? set(solve(3*x**2+12*x+15,x))=={-2+I,-2-I}
+@@frq Advanced | From the vertex
+A parabola has its vertex at $(3, 8)$ and one of its roots is $3 + 2i$.
+(a) [3] Find its equation in vertex form.
+>> $y = a(x - 3)^2 + 8$ || Use the vertex. || 1
+>> $a(2i)^2 + 8 = 0$ || Substitute $x = 3 + 2i$ and $y = 0$. || 1
+>> $-4a + 8 = 0$, so $y = 2(x - 3)^2 + 8$ || Solve for $a$. || 1
+= $y = 2(x - 3)^2 + 8$
+?? set(solve(2*(x-3)**2+8,x))=={3+2*I,3-2*I}
+(b) [2] The graph is reflected in the $x$-axis. Explain what happens to the roots.
+>> The new equation is $y = -2(x - 3)^2 - 8$ || Change the sign of every output. || 1
+>> The roots do not change, because $-f(x) = 0$ exactly when $f(x) = 0$ || Compare the two equations. || 1
+= They stay $3 \pm 2i$
+?? set(solve(-2*(x-3)**2-8,x))=={3+2*I,3-2*I}
+(c) [2] The original graph is shifted down until it touches the $x$-axis. State the shift and the new root.
+>> Shift down $8$ || The vertex moves to $(3, 0)$. || 1
+>> One repeated real root, $x = 3$ || $2(x - 3)^2 = 0$. || 1
+= Down $8$, with the root $x = 3$
+?? solve(2*(x-3)**2,x)==[3]

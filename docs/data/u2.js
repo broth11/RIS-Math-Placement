@@ -1,6 +1,7 @@
 window.UNITS=window.UNITS||{};
 window.UNITS.u2={
  "id": "u2",
+ "no": 2,
  "title": "Solving Quadratic, Root and Exponential Equations",
  "pages": [
   {
@@ -328,7 +329,9 @@ window.UNITS.u2={
      ],
      "marks": 4
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 2,
@@ -698,7 +701,9 @@ window.UNITS.u2={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 3,
@@ -1090,7 +1095,9 @@ window.UNITS.u2={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 4,
@@ -1439,7 +1446,9 @@ window.UNITS.u2={
      ],
      "marks": 4
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 5,
@@ -1823,7 +1832,9 @@ window.UNITS.u2={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 6,
@@ -2185,7 +2196,9 @@ window.UNITS.u2={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 7,
@@ -2570,7 +2583,9 @@ window.UNITS.u2={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 8,
@@ -2932,7 +2947,9 @@ window.UNITS.u2={
      ],
      "marks": 7
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 9,
@@ -3322,7 +3339,9 @@ window.UNITS.u2={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 10,
@@ -3686,7 +3705,9 @@ window.UNITS.u2={
      ],
      "marks": 6
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 11,
@@ -4053,7 +4074,9 @@ window.UNITS.u2={
      ],
      "marks": 5
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 12,
@@ -4405,7 +4428,9 @@ window.UNITS.u2={
      ],
      "marks": 7
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 13,
@@ -4811,7 +4836,9 @@ window.UNITS.u2={
      ],
      "marks": 8
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 14,
@@ -5147,7 +5174,9 @@ window.UNITS.u2={
      ],
      "marks": 4
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 15,
@@ -5519,7 +5548,9 @@ window.UNITS.u2={
      ],
      "marks": 7
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   },
   {
    "n": 16,
@@ -5909,7 +5940,9 @@ window.UNITS.u2={
      ],
      "marks": 7
     }
-   ]
+   ],
+   "calc": false,
+   "mai": false
   }
  ],
  "set": [
@@ -5950,7 +5983,8 @@ window.UNITS.u2={
    "pages": [
     1,
     2
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m2",
@@ -5988,7 +6022,8 @@ window.UNITS.u2={
    "marks": 1,
    "pages": [
     3
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m3",
@@ -6027,7 +6062,8 @@ window.UNITS.u2={
    "pages": [
     6,
     7
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m4",
@@ -6066,7 +6102,8 @@ window.UNITS.u2={
    "pages": [
     9,
     10
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m5",
@@ -6105,7 +6142,8 @@ window.UNITS.u2={
    "pages": [
     10,
     12
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m6",
@@ -6143,7 +6181,8 @@ window.UNITS.u2={
    "marks": 1,
    "pages": [
     11
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m7",
@@ -6181,7 +6220,8 @@ window.UNITS.u2={
    "marks": 1,
    "pages": [
     13
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m8",
@@ -6220,7 +6260,8 @@ window.UNITS.u2={
    "pages": [
     14,
     15
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m9",
@@ -6258,7 +6299,8 @@ window.UNITS.u2={
    "marks": 1,
    "pages": [
     16
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-m10",
@@ -6296,7 +6338,8 @@ window.UNITS.u2={
    "marks": 1,
    "pages": [
     8
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f1",
@@ -6327,7 +6370,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     1
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f2",
@@ -6358,7 +6402,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     2
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f3",
@@ -6394,7 +6439,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     3
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f4",
@@ -6430,7 +6476,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     4
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f5",
@@ -6471,7 +6518,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     5
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f6",
@@ -6520,7 +6568,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     6
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f7",
@@ -6551,7 +6600,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     7
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f8",
@@ -6592,7 +6642,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     8
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f9",
@@ -6628,7 +6679,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     9
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f10",
@@ -6659,7 +6711,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     10
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f11",
@@ -6695,7 +6748,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     11
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f12",
@@ -6731,7 +6785,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     12
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f13",
@@ -6772,7 +6827,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     13
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f14",
@@ -6808,7 +6864,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     14
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f15",
@@ -6844,7 +6901,8 @@ window.UNITS.u2={
    "marks": 3,
    "pages": [
     15
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f16",
@@ -6880,7 +6938,8 @@ window.UNITS.u2={
    "marks": 4,
    "pages": [
     16
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f17",
@@ -6962,7 +7021,8 @@ window.UNITS.u2={
     2,
     4,
     10
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f18",
@@ -7059,7 +7119,8 @@ window.UNITS.u2={
     3,
     9,
     10
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f19",
@@ -7156,7 +7217,8 @@ window.UNITS.u2={
     11,
     12,
     13
-   ]
+   ],
+   "calc": false
   },
   {
    "id": "u2-s-f20",
@@ -7248,7 +7310,8 @@ window.UNITS.u2={
     14,
     15,
     16
-   ]
+   ],
+   "calc": false
   }
  ]
 };

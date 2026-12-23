@@ -10,7 +10,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--ui)
 a{color:var(--accent);text-underline-offset:3px}
 /* Firefox's "Always underline links" setting overrides text-decoration:none, so for links styled
    as cards or buttons the underline is also moved far off the page. */
-a.brand,a.btn,a.cls,a.pg{text-underline-offset:-100000px}
+a.brand,a.btn,a.cls,a.sk,a.cname{text-underline-offset:-100000px}
 button,input,select{font:inherit;color:inherit}
 button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 16px;background:var(--surface);color:var(--ink);cursor:pointer;font-weight:600;font-size:15px;text-decoration:none}
 button:hover:not(:disabled),.btn:hover{border-color:var(--accent)}
@@ -40,24 +40,34 @@ a.cls:hover{background:var(--accent-soft)}
 div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .wrap h2{font-size:22px;margin:30px 0 12px}
 
-/* Unit and page lists */
-.unit{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:12px}
-.unit>header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:16px 20px;border-bottom:1px solid var(--line);background:var(--accent-soft)}
-.unit>header h2{margin:0;flex:1 1 300px}
-.topic{padding:10px 20px 14px;border-bottom:1px solid var(--line)}
-.topic h3{font-size:15px;color:var(--muted);letter-spacing:0;margin:6px 0 4px}
-.pg{display:grid;grid-template-columns:34px minmax(0,1fr) 150px;gap:12px;align-items:center;padding:10px 8px;border-radius:10px;text-decoration:none;color:var(--ink)}
-.pg:hover{background:var(--accent-soft)}
-.pg .n{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums;font-size:18px;text-align:right}
-.pg b{display:block;line-height:1.3}
-.pg small{font-size:14px;color:var(--muted)}
-.prog{font-size:13px;color:var(--muted)}
-.prog i{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:4px}
-.prog i::before{content:"";display:block;height:100%;width:var(--p);background:var(--good)}
-.setcard{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:18px 20px}
-.setcard div{flex:1 1 320px}
-.later{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.later li{border:1px dashed var(--line);border-radius:12px;padding:10px 18px;color:var(--muted)}
+/* Course page: units and skills on the left, the chosen skill on the right */
+.shell{display:grid;grid-template:auto minmax(0,1fr)/320px minmax(0,1fr);height:100dvh}
+.shell>.bar{grid-column:1/-1;position:static}
+.shell.closed{grid-template-columns:0 minmax(0,1fr)}
+.shell.closed>.side{display:none}
+.shell.closed>.pane{grid-column:1/-1}
+.side{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;background:var(--surface);border-right:1px solid var(--line);padding:16px 10px 40px}
+.side .back{margin:0 8px 6px;font-size:14px}
+.cname{display:block;margin:0 8px 14px;font-size:22px;font-weight:800;letter-spacing:-.025em;color:var(--ink);text-decoration:none}
+.uh{width:100%;justify-content:space-between;text-align:left;padding:10px 12px;border-color:transparent;font-weight:500;line-height:1.3;margin-top:4px}
+.uh b{display:block;font-size:13px;color:var(--accent)}
+.uh::after{content:"";flex:none;width:8px;height:8px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s}
+.uh[aria-expanded=true]{background:var(--accent-soft)}
+.uh[aria-expanded=true]::after{transform:rotate(45deg)}
+.side ul{list-style:none;margin:4px 0 12px;padding:0}
+.tp{font-size:13px;font-weight:600;color:var(--muted);padding:12px 12px 4px}
+.sk{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:9px 12px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35}
+.sk:hover{background:var(--accent-soft)}
+.sk .n{color:var(--muted);font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+.sk .d{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.sk .d.all{color:var(--good);font-weight:700}
+.sk[aria-current]{background:var(--accent);color:var(--on-accent);font-weight:600}
+.sk[aria-current] span{color:inherit}
+.soon{padding:10px 13px;color:var(--muted);line-height:1.3;font-size:15px}
+.soon b{display:block;font-size:13px}.soon small{display:block;font-size:13px}
+.pane{overflow-y:auto;min-height:0}
+.pane .wrap{margin:0 auto}
+.overview .uses{max-width:64ch}
 
 /* Lesson */
 .lesson{max-width:780px}
@@ -76,6 +86,14 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .nl-on{stroke:var(--accent);stroke-width:5}.nl-oh,.nl-c{fill:var(--accent)}
 .nl-c,.nl-o{stroke:var(--accent);stroke-width:3}.nl-o{fill:var(--surface)}
 .nl-t{font:500 13px var(--ui);fill:var(--muted);text-anchor:middle}.nl-n{font:600 13px var(--ui);fill:var(--ink)}
+.fg{display:block;width:100%;max-width:420px;height:auto;margin:.4em 0 1em;font:500 13px var(--ui)}
+.fg text{fill:var(--ink)}.fg .fg-t{fill:var(--muted);font-size:12px}.fg .fg-v{font:italic 600 16px var(--body)}.fg .fg-n{font-size:17px;font-weight:600}
+.fg .fg-l{font-size:14px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.fg-g{stroke:var(--line);stroke-width:1}.fg-ax{stroke:var(--muted);stroke-width:1.5;fill:none}
+.fg-c{stroke:var(--accent);stroke-width:3;fill:none;stroke-linejoin:round}.fg-c.dash{stroke-dasharray:7 6}
+.fg-p{fill:var(--accent);stroke:var(--surface);stroke-width:1.5}
+.fg-a{fill:var(--accent);fill-opacity:.2;stroke:var(--accent);stroke-width:1.5}
+.fg-r{fill:none;stroke:var(--muted);stroke-width:1.5}.fg-o{fill:var(--accent);fill-opacity:.1;stroke:var(--accent);stroke-width:2}
 .ex{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:18px 0;overflow:hidden}
 .ex>h3{font:700 17px/1.3 var(--ui);padding:14px 20px 0}
 .ex>.stem{padding:8px 20px 14px}
@@ -94,30 +112,41 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:40px 0 0;padding:20px;border-radius:14px;background:var(--surface);border:1px solid var(--line)}
 .go p{flex:1 1 300px;margin:0}
 .nav2{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
-.lesson table{border-collapse:collapse;margin:14px 0;width:100%;font-size:17px}
-.lesson th,.lesson td{border:1px solid var(--line);padding:9px 12px;text-align:left;background:var(--surface)}
-.lesson th{font:600 15px var(--ui);background:var(--accent-soft)}
+.lesson table,.txt table{border-collapse:collapse;margin:14px 0;width:100%;font-size:17px}
+.lesson th,.lesson td,.txt th,.txt td{border:1px solid var(--line);padding:9px 12px;text-align:left;background:var(--surface)}
+.lesson th,.txt th{font:600 15px var(--ui);background:var(--accent-soft)}
 
 /* Practice: bar, then question | parts, and a solution column that slides out */
-.prac{height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.prac{height:100dvh;container-type:inline-size;display:flex;flex-direction:column;overflow:hidden}
 .prac .bar{position:static;flex:none;gap:8px}
+.pane.prac{height:auto}
+.sub{background:var(--surface);min-height:60px}.sub .setname{flex:0 1 auto;max-width:none;font-size:17px;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sub .stops{flex:0 1 auto;min-width:min(100%,200px);margin-left:auto}
 .setname{line-height:1.2;max-width:260px;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stops{flex:1;display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding:5px 3px}
-.stop{flex:0 0 44px;padding:0;color:var(--muted);border-style:dashed;font-size:14px;font-variant-numeric:tabular-nums}
+.stop{flex:0 0 44px;width:44px;padding:0;color:var(--muted);border-style:dashed;font-size:14px;font-variant-numeric:tabular-nums}
 .stop.seen{border-style:solid;color:var(--ink)}
 .stop.right{background:var(--good-bg);border-color:var(--good);color:var(--good)}
 .stop.wrong{background:var(--warn-bg);border-color:var(--warn);color:var(--warn)}
 .stop[aria-current=step]{outline:3px solid var(--accent);outline-offset:-1px}
-.gap{flex:0 0 2px;margin:4px 6px;background:var(--line)}
+.gap{flex:0 0 2px;width:2px;margin:4px 6px;background:var(--line)}
 .sq{flex:none;width:44px;padding:0}
 #clock{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 #clock.over{color:var(--warn)}
 .work{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,0fr);background:var(--surface);transition:grid-template-columns .28s ease}
 .work.open{grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1.35fr)}
+/* When there is no room for three columns, the solution takes the right half and the question sits above the parts. */
+@container (min-width:601px) and (max-width:1180px){
+ .work.open{grid-template:minmax(0,.8fr) minmax(0,1fr)/minmax(0,1fr) minmax(0,1.15fr)}
+ .work.open .q{border-bottom:1px solid var(--line)}
+ .work.open .a{grid-row:2}
+ .work.open .s{grid-column:2;grid-row:1/3}
+}
 .work>section{position:relative;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 .q{border-right:1px solid var(--line);padding:clamp(18px,2.4vw,34px)}
 .q h1{font-size:clamp(23px,2.4vw,31px);margin:8px 0 14px}
 .q .meta{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.calc::before{content:"· "}
 .tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--ink)}
 .txt{font:400 clamp(17px,1.4vw,18.5px)/1.6 var(--body)}
 .txt p{margin:0 0 .8em}
@@ -167,6 +196,17 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .res tr.low td{background:var(--warn-bg)}
 
 @media(max-width:900px){
+ .shell{display:block;height:auto}
+ .shell>.bar{position:sticky}
+ .side{border-right:0;border-bottom:1px solid var(--line);padding-bottom:16px}
+ .shell:not(.closed):not(.root)>.pane{display:none}
+ .shell.root{display:flex;flex-direction:column}
+ .shell.root>.side{display:block;order:3;border-top:1px solid var(--line)}
+ .shell.root #menu{display:none}
+ .pane{overflow:visible}
+ .pane.prac{min-height:calc(100dvh - 56px)}
+ .prac .sub{position:static}.sub .setname{display:-webkit-box!important}
+ .sub .stops{max-width:none}
  .prac{height:auto;min-height:100dvh;overflow:visible}
  .prac .bar{position:sticky;flex-wrap:wrap;padding-block:6px}
  .setname{display:none}.stops{order:9;flex:1 0 100%}
@@ -178,12 +218,11 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 }
 @media(max-width:600px){
  .draft{display:none}
- .pg{grid-template-columns:28px minmax(0,1fr)}.pg .prog{grid-column:2}
  .steps li,.s .steps li,.s .steps.plain li{grid-template-columns:minmax(0,1fr) auto}
  .steps .r{grid-column:1/-1;grid-row:2}
  .ex>h3,.ex>.stem,.steps li,.ans{padding-inline:14px}
  .dg{height:360px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.bar,.go,.nav2,.pnav,.acts{display:none}}
+@media print{.shell{display:block;height:auto}.side,.bar,.go,.nav2,.pnav,.acts{display:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
