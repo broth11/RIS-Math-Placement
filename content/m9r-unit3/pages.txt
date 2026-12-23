@@ -1,0 +1,540 @@
+@@page 1 | Solving systems by graphing | 2.20 | r2.5, r2.6 | Solving systems | C
+Graph two lines and read the point that is on both of them.
+@@mcq Definition
+What is a solution of a system of two linear equations?
+* An ordered pair that makes both equations true :: On a graph, it is a point on both lines.
+- Any point on one of the lines :: It must be on both lines.
+- The two $y$-intercepts :: These are where each line crosses the $y$-axis.
+- The slope that the lines share :: Lines with the same slope do not even cross at one point.
+>> $x + y = 5$ and $x - y = 1$: try $(3, 2)$ || Test a pair in both equations.
+>> $3 + 2 = 5$ and $3 - 2 = 1$ || Both are true, so $(3, 2)$ is a solution of this system.
+@@mcq Key idea
+Two lines meet at $(-2, 5)$. Which statement must be true?
+* $x = -2$ and $y = 5$ make both equations true :: The point is on both lines.
+- Both lines have slope $-\tfrac52$ :: The meeting point does not give the slopes.
+- Both lines cross the $y$-axis at $5$ :: The point has $x = -2$, so it is not on the $y$-axis.
+- The system has two solutions, $-2$ and $5$ :: One point is one solution, with two coordinates.
+>> $(-2, 5)$ is on line 1 and on line 2 || A point on a line makes its equation true.
+>> The solution is $x = -2$, $y = 5$ || Give both coordinates.
+@@mcq Common mistake
+A student graphs $y = 2x + 1$ and $y = 2x - 3$ and says "I cannot find where they meet, so my graph is wrong." What is a better conclusion?
+* The lines are parallel, so there is no solution :: Both slopes are $2$ and the intercepts are different.
+- The lines meet at $(0, 1)$ :: This is on the first line only.
+- The lines meet outside the graph paper :: Lines with the same slope never meet.
+- The lines are the same :: Their $y$-intercepts are $1$ and $-3$.
+>> Slopes: $2$ and $2$ || Equal slopes mean that the lines have the same direction.
+>> Intercepts: $1$ and $-3$ || The lines are different, so they are parallel and never meet.
+@@frq Basic | Read and draw
+(a) [2] Write the solution of the system in this graph. Then check it in $y = -x + 1$ and $y = \dfrac{1}{2}x + 4$.
+
+[[plot -8 8 -6 6 | grid | line -1,1 | line 0.5,4]]
+>> The lines meet at $(-2, 3)$ || Read the $x$-coordinate first. || A1
+>> $-(-2) + 1 = 3$ and $\dfrac{1}{2}(-2) + 4 = 3$ || Put $x = -2$ into both equations. Both give $y = 3$. || A1
+= $(-2, 3)$
+?? 2+1==3 and -1+4==3
+(b) [3] Solve by graphing: $y = 2x - 4$ and $y = -x + 5$.
+>> Line 1: $(0, -4)$, slope $2$. Line 2: $(0, 5)$, slope $-1$. || Start each line at its $y$-intercept and use its slope. || M1
+>> [[plot -8 8 -6 6 | grid | line 2,-4 | line -1,5 | @ 3,2]] || Draw both lines on one grid. || A1
+>> $(3, 2)$ || Check: $2(3) - 4 = 2$ and $-3 + 5 = 2$. || A1
+= $(3, 2)$
+?? 2*3-4==2 and -3+5==2
+@@frq On-level | Change the form first
+(a) [4] Solve by graphing: $x + 2y = 6$ and $3x - 2y = 2$.
+>> $y = -\dfrac{1}{2}x + 3$ || Write the first equation in slope-intercept form. || A1
+>> $-2y = -3x + 2$, so $y = \dfrac{3}{2}x - 1$ || Do the same with the second. Divide every term by $-2$. || A1
+>> [[plot -8 8 -6 6 | grid | line -0.5,3 | line 1.5,-1 | @ 2,2]] || Draw both lines. || M1
+>> $(2, 2)$ || Check: $2 + 4 = 6$ and $6 - 4 = 2$. || A1
+= $(2, 2)$
+?? 2+2*2==6 and 3*2-2*2==2
+(b) [3] Use a graphing calculator to solve $5x + 3y = 11$ and $2x - 7y = 9$. Give your answer to $3$ decimal places.
+>> $y_1 = \dfrac{11 - 5x}{3}$ and $y_2 = \dfrac{2x - 9}{7}$ || Solve each equation for $y$ before you enter it. || M1
+>> Graph both, then use G-Solv and INTSECT || The calculator finds the meeting point. || M1
+>> $(2.537, -0.561)$ || Round both coordinates to $3$ decimal places. || A1
+= $(2.537, -0.561)$
+?? abs(solve([5*x+3*y-11,2*x-7*y-9],[x,y])[x]-2.537)<0.0005 and abs(solve([5*x+3*y-11,2*x-7*y-9],[x,y])[y]+0.561)<0.0005
+@@frq Advanced | Same picture or same solution?
+The graph shows a system of equations.
+
+[[plot -8 8 -6 6 | grid | line 1,-1 | line -2,5]]
+(a) [2] Write the solution, and the equation of each line.
+>> $(2, 1)$ || Read the meeting point. || A1
+>> $y = x - 1$ and $y = -2x + 5$ || Use the $y$-intercepts $-1$ and $5$, and the slopes $1$ and $-2$. || A1
+= $(2, 1)$; $y = x - 1$ and $y = -2x + 5$
+?? 2-1==1 and -2*2+5==1
+(b) [3] Does the system $x - y = 1$ and $y = 1$ have the same solution? Does it have the same graph?
+>> $x - 1 = 1$, so $x = 2$ and the solution is $(2, 1)$ || Substitute $y = 1$ into the first equation. || M1
+>> It has the same solution || Both systems have the solution $(2, 1)$. || A1
+>> It does not have the same graph || $x - y = 1$ is the first line, but $y = 1$ is horizontal and the second line in the graph is not. || R1
+= Same solution, but not the same graph
+?? 2-1==1
+(c) [3] Find $a$ if the line $ax + 3y = 11$ also passes through the meeting point. Then write its slope.
+>> $a(2) + 3(1) = 11$ || The point makes the equation true. || M1
+>> $2a = 8$, so $a = 4$ || Subtract $3$, then divide by $2$. || A1
+>> $y = -\dfrac{4}{3}x + \dfrac{11}{3}$, so the slope is $-\dfrac{4}{3}$ || Write the line in slope-intercept form. || A1
+= $a = 4$, slope $-\dfrac{4}{3}$
+?? 4*2+3*1==11
+
+@@page 2 | Substitution | 2.21 | 1 | Solving systems | C
+Replace one variable with an equal expression to get an equation in one variable.
+@@mcq First step
+Which first step is best to solve $3x + y = 7$ and $5x - 2y = 8$ by substitution?
+* Write $y = 7 - 3x$ :: $y$ has the coefficient $1$, so there are no fractions.
+- Write $x = \dfrac{7 - y}{3}$ :: This is correct but gives fractions.
+- Write $y = 3x - 7$ :: The signs are wrong: $y = 7 - 3x$.
+- Write $8x - y = 15$ :: Adding the equations does not remove a variable here.
+>> $y = 7 - 3x$ || Choose a variable whose coefficient is $1$ or $-1$.
+>> $5x - 2(7 - 3x) = 8$ || Substitute into the **other** equation.
+>> $11x = 22$, so $x = 2$ and $y = 1$ || Solve, then go back to find $y$.
+?? solve([3*x+y-7,5*x-2*y-8],[x,y])=={x:2,y:1}
+@@mcq Common mistake
+A student substitutes $y = x - 4$ into $2x - 3y = 10$ and writes $2x - 3x - 4 = 10$. What is wrong?
+* The expression needs brackets: $2x - 3(x - 4) = 10$ :: The $-3$ multiplies both terms, so the constant is $+12$.
+- They should have replaced $x$ :: Replacing $y$ is the right idea.
+- They used the wrong equation :: The other equation is the right place to substitute.
+- Nothing is wrong :: This would give $x = -14$, which does not satisfy the system.
+>> $2x - 3(x - 4) = 10$ || Put brackets around the whole expression.
+>> $2x - 3x + 12 = 10$ || Multiply both terms by $-3$.
+>> $-x = -2$, so $x = 2$ and $y = -2$ || Combine, solve, then use $y = x - 4$.
+?? solve([y-x+4,2*x-3*y-10],[x,y])=={x:2,y:-2}
+@@mcq Conclusion
+A student solves a system by substitution and gets $x = 6$. What should they do next?
+* Substitute $x = 6$ into an equation to find $y$ :: A solution of a system is a pair of values.
+- Stop, because the system is solved :: Only half of the solution has been found.
+- Write the solution as $(6, 6)$ :: $y$ has its own value.
+- Substitute $x = 6$ into the equation they have just solved :: That equation has no $y$ in it.
+>> Use the equation that gives $y$ in terms of $x$ || It is the quickest way to find the second value.
+>> Write $(6, y)$ and check it in both original equations || Checking finds errors in either step.
+@@frq Basic | Ready to substitute
+Solve each system by substitution.
+(a) [3] $y = 3x - 2$ and $x + y = 10$
+>> $x + (3x - 2) = 10$ || Replace $y$ in the second equation. || M1
+>> $4x = 12$, so $x = 3$ || Combine like terms, add $2$, then divide by $4$. || A1
+>> $y = 3(3) - 2 = 7$, so $(3, 7)$ || Substitute $x = 3$ into the first equation. || A1
+= $(3, 7)$
+?? solve([y-3*x+2,x+y-10],[x,y])=={x:3,y:7}
+(b) [3] $x = 2y + 1$ and $3x - 4y = 9$
+>> $3(2y + 1) - 4y = 9$ || Replace $x$ in the second equation. Use brackets. || M1
+>> $6y + 3 - 4y = 9$, so $2y = 6$ and $y = 3$ || Expand, combine, then solve. || A1
+>> $x = 2(3) + 1 = 7$, so $(7, 3)$ || Write the $x$-coordinate first. || A1
+= $(7, 3)$
+?? solve([x-2*y-1,3*x-4*y-9],[x,y])=={x:7,y:3}
+@@frq On-level | Isolate first
+(a) [4] Solve $4x - y = -1$ and $2x + 3y = 17$ by substitution.
+>> $y = 4x + 1$ || Solve the first equation for $y$, which has the coefficient $-1$. || M1
+>> $2x + 3(4x + 1) = 17$ || Substitute into the second equation. || M1
+>> $14x = 14$, so $x = 1$ || Expand to $14x + 3 = 17$, then solve. || A1
+>> $y = 4(1) + 1 = 5$, so $(1, 5)$ || Find $y$. Check: $2(1) + 3(5) = 17$. || A1
+= $(1, 5)$
+?? solve([4*x-y+1,2*x+3*y-17],[x,y])=={x:1,y:5}
+(b) [4] Solve $x + 4y = 3$ and $3x - 2y = -12$ by substitution.
+>> $x = 3 - 4y$ || Solve the first equation for $x$. || M1
+>> $3(3 - 4y) - 2y = -12$ || Substitute into the second equation. || M1
+>> $9 - 14y = -12$, so $y = \dfrac{21}{14} = \dfrac{3}{2}$ || Expand and combine, subtract $9$, then divide by $-14$. || A1
+>> $x = 3 - 4\left(\dfrac{3}{2}\right) = -3$, so $\left(-3, \dfrac{3}{2}\right)$ || Substitute $y$ back. || A1
+= $\left(-3, \dfrac{3}{2}\right)$
+?? solve([x+4*y-3,3*x-2*y+12],[x,y])=={x:-3,y:R(3,2)}
+@@frq Advanced | Two rules and three equations
+(a) [3] Solve $y = \dfrac{1}{2}x + 3$ and $y = -\dfrac{2}{3}x - 4$.
+>> $\dfrac{1}{2}x + 3 = -\dfrac{2}{3}x - 4$ || Both expressions equal $y$, so they equal each other. || M1
+>> $3x + 18 = -4x - 24$, so $7x = -42$ and $x = -6$ || Multiply every term by the LCD, $6$. || A1
+>> $y = \dfrac{1}{2}(-6) + 3 = 0$, so $(-6, 0)$ || Substitute into the first equation. || A1
+= $(-6, 0)$
+?? solve([y-x/2-3,y+R(2,3)*x+4],[x,y])=={x:-6,y:0}
+(b) [4] Decide if $x - y = 4$, $2x + y = 5$ and $5x - 3y = 18$ have one common solution.
+>> $x = y + 4$, so $2(y + 4) + y = 5$ || Solve two of the equations first. || M1
+>> $3y = -3$, so $y = -1$ and $x = 3$ || Expand and solve, then find $x$. || A1
+>> $5(3) - 3(-1) = 15 + 3 = 18$ || Test the pair in the third equation. || M1
+>> Yes: $(3, -1)$ satisfies all three || The third equation is true. || R1
+= Yes, $(3, -1)$
+?? solve([x-y-4,2*x+y-5],[x,y])=={x:3,y:-1} and 15+3==18
+
+@@page 3 | Elimination | 2.22 | 2 | Solving systems | C
+Add or subtract equations so that one variable disappears. This is also called linear combination.
+@@mcq First step
+How do you remove $y$ from $4x + 3y = 10$ and $5x - 3y = 8$?
+* Add the equations :: $3y + (-3y) = 0$.
+- Subtract the equations :: $3y - (-3y) = 6y$, so $y$ stays.
+- Multiply both equations by $3$ :: The coefficients of $y$ are already opposites.
+- Divide the equations :: Dividing one equation by another does not help.
+>> $9x + 0y = 18$ || Add the left sides and add the right sides.
+>> $x = 2$ || Divide both sides by $9$.
+>> $4(2) + 3y = 10$, so $y = \dfrac{2}{3}$ || Substitute to find $y$.
+?? solve([4*x+3*y-10,5*x-3*y-8],[x,y])=={x:2,y:R(2,3)}
+@@mcq Key idea
+You want to eliminate $x$ from $2x + 5y = 1$ and $3x - 4y = 13$. Which multipliers work?
+* First equation by $3$, second by $-2$ :: The $x$-terms become $6x$ and $-6x$.
+- First equation by $2$, second by $3$ :: This gives $4x$ and $9x$.
+- First equation by $4$, second by $5$ :: This eliminates $y$, not $x$.
+- First equation by $3$, second by $2$, then add :: This gives $6x + 6x = 12x$. You would need to subtract.
+>> LCM of $2$ and $3$ is $6$ || Make the $x$-coefficients $6$ and $-6$.
+>> $6x + 15y = 3$ and $-6x + 8y = -26$ || Multiply every term of each equation.
+>> $23y = -23$, so $y = -1$ and $x = 3$ || Add, then substitute back.
+?? solve([2*x+5*y-1,3*x-4*y-13],[x,y])=={x:3,y:-1}
+@@mcq Common mistake
+A student multiplies $x - 2y = 5$ by $3$ and writes $3x - 6y = 5$. What is wrong?
+* The $5$ was not multiplied by $3$ :: Both sides must be multiplied, so it should be $15$.
+- The $-2y$ should stay as $-2y$ :: Every term is multiplied.
+- They should have multiplied only $x$ :: That would change the line.
+- Nothing is wrong :: $(5, 0)$ is on the first line, but $3(5) - 6(0) = 15$, not $5$.
+>> $3(x - 2y) = 3(5)$ || Multiply the whole left side and the whole right side.
+>> $3x - 6y = 15$ || This is the same line as before.
+@@frq Basic | Add or subtract
+Solve each system by elimination.
+(a) [3] $2x + 7y = 3$ and $-2x + 3y = 17$
+>> $10y = 20$ || Add the equations. $2x$ and $-2x$ cancel. || M1
+>> $y = 2$ || Divide both sides by $10$. || A1
+>> $2x + 7(2) = 3$, so $x = -\dfrac{11}{2}$ || Substitute into the first equation, subtract $14$, then divide by $2$. || A1
+= $\left(-\dfrac{11}{2}, 2\right)$
+?? solve([2*x+7*y-3,-2*x+3*y-17],[x,y])=={x:-R(11,2),y:2}
+(b) [3] $5x + 2y = 16$ and $3x + 2y = 8$
+>> $2x = 8$ || Subtract the second equation from the first. $2y - 2y = 0$. || M1
+>> $x = 4$ || Divide both sides by $2$. || A1
+>> $5(4) + 2y = 16$, so $y = -2$ || Substitute, subtract $20$, then divide by $2$. || A1
+= $(4, -2)$
+?? solve([5*x+2*y-16,3*x+2*y-8],[x,y])=={x:4,y:-2}
+@@frq On-level | Multiply first
+(a) [4] Solve $3x + 4y = -2$ and $5x - 2y = 14$.
+# Method 1: Elimination
+>> $10x - 4y = 28$ || Multiply the second equation by $2$, so that the $y$-terms are opposites. || M1
+>> $13x = 26$, so $x = 2$ || Add this to the first equation, then divide by $13$. || A1
+>> $3(2) + 4y = -2$ || Substitute $x = 2$ into the first equation. || M1
+>> $4y = -8$, so $y = -2$ and the solution is $(2, -2)$ || Subtract $6$, then divide by $4$. || A1
+# Method 2: Substitution
+>> $2y = 5x - 14$ || Isolate $2y$ in the second equation. || M1
+>> $3x + 2(5x - 14) = -2$, so $13x = 26$ and $x = 2$ || Write $4y$ as $2(2y)$ in the first equation, then solve. || A1
+>> $2y = 5(2) - 14 = -4$ || Substitute $x = 2$. || M1
+>> $y = -2$, so $(2, -2)$ || Divide both sides by $2$. || A1
+= $(2, -2)$
+?? solve([3*x+4*y+2,5*x-2*y-14],[x,y])=={x:2,y:-2}
+(b) [4] Solve $4x - 3y = 15$ and $6x + 5y = -6$.
+>> $12x - 9y = 45$ and $12x + 10y = -12$ || Multiply the first equation by $3$ and the second by $2$. || M1
+>> $-19y = 57$, so $y = -3$ || Subtract the second from the first: $-9y - 10y = -19y$ and $45 + 12 = 57$. || A1
+>> $4x - 3(-3) = 15$ || Substitute $y = -3$ into the first equation. || M1
+>> $4x = 6$, so $x = \dfrac{3}{2}$ and the solution is $\left(\dfrac{3}{2}, -3\right)$ || Subtract $9$, then divide by $4$. || A1
+= $\left(\dfrac{3}{2}, -3\right)$
+?? solve([4*x-3*y-15,6*x+5*y+6],[x,y])=={x:R(3,2),y:-3}
+@@frq Advanced | Fractions and unknown constants
+(a) [4] Solve $\dfrac{x}{2} + \dfrac{y}{3} = 4$ and $\dfrac{x}{4} - y = -5$.
+>> $3x + 2y = 24$ and $x - 4y = -20$ || Multiply the first equation by $6$ and the second by $4$. || M1
+>> $6x + 4y = 48$ || Multiply the new first equation by $2$. || M1
+>> $7x = 28$, so $x = 4$ || Add this to $x - 4y = -20$. || A1
+>> $4 - 4y = -20$, so $y = 6$ and the solution is $(4, 6)$ || Substitute $x = 4$ and solve. || A1
+= $(4, 6)$
+?? solve([x/2+y/3-4,x/4-y+5],[x,y])=={x:4,y:6}
+(b) [4] The system $ax + by = 4$ and $bx - ay = 7$ has the solution $(2, -1)$. Find $a$ and $b$.
+>> $2a - b = 4$ and $2b + a = 7$ || Put $x = 2$ and $y = -1$ into both equations. || M1
+>> $4a - 2b = 8$ || Multiply the first of these by $2$. || M1
+>> $5a = 15$, so $a = 3$ || Add this to $a + 2b = 7$. || A1
+>> $b = 2(3) - 4 = 2$ || Use $b = 2a - 4$. || A1
+= $a = 3$, $b = 2$
+?? 3*2+2*(-1)==4 and 2*2-3*(-1)==7
+
+@@page 4 | How many solutions? | 2.20, 2.21, 2.22 | 1, 3 | Solving systems | C
+Recognize systems with one solution, no solution and infinitely many solutions, and name them correctly.
+@@mcq Definition
+What does it mean when a system is **inconsistent**?
+* It has no solution :: The lines are parallel and never meet.
+- It has exactly one solution :: This system is consistent and independent.
+- It has infinitely many solutions :: This system is consistent and dependent.
+- Its equations are in different forms :: The form does not matter.
+>> Consistent: at least one solution || The equations can be true together.
+>> Inconsistent: no solution || No pair makes both equations true.
+!> Dependent means that both equations give the same line. Independent means that they give different lines.
+@@mcq Conclusion
+Elimination gives $0 = 0$. What does this tell you about the system?
+* It has infinitely many solutions :: The two equations describe the same line.
+- It has no solution :: This happens with a false statement, such as $0 = 5$.
+- Its solution is $(0, 0)$ :: $0 = 0$ gives no values for $x$ and $y$.
+- An error was made :: A true statement is a possible result.
+>> $0 = 0$ is always true || The second equation adds no new information.
+>> Same line: every point on it is a solution || The system is consistent and dependent.
+@@mcq Key idea
+Which system has no solution?
+* $y = 4x + 1$ and $y = 4x - 6$ :: The slopes are equal and the intercepts are different.
+- $y = 4x + 1$ and $y = -4x + 1$ :: They meet at $(0, 1)$.
+- $y = 4x + 1$ and $2y = 8x + 2$ :: These are the same line.
+- $y = 4x + 1$ and $y = 1$ :: They meet at $(0, 1)$.
+>> Slopes: $4$ and $4$. Intercepts: $1$ and $-6$ || Compare the slopes first, then the intercepts.
+>> Parallel lines, so no solution || $4x + 1 = 4x - 6$ gives $1 = -6$, which is false.
+@@frq Basic | Compare the lines
+Say how many solutions each system has, without solving it.
+(a) [2] $y = -2x + 5$ and $4x + 2y = 10$
+>> $2y = -4x + 10$, so $y = -2x + 5$ || Write the second equation in slope-intercept form. || M1
+>> Infinitely many solutions || The two equations give the same line. || A1
+= Infinitely many
+?? expand(solve(4*x+2*y-10,y)[0])==5-2*x
+(b) [2] $3x - y = 2$ and $y = 3x + 8$
+>> $y = 3x - 2$ || Write the first equation in slope-intercept form. || M1
+>> No solution || The slopes are equal and the intercepts, $-2$ and $8$, are different. || A1
+= None
+?? solve([3*x-y-2,y-3*x-8],[x,y])==[]
+@@frq On-level | Solve and classify
+Solve each system. Then say if it is consistent or inconsistent, and dependent or independent.
+(a) [3] $6x - 9y = 12$ and $-4x + 6y = -8$
+>> $12x - 18y = 24$ and $-12x + 18y = -24$ || Multiply the first equation by $2$ and the second by $3$. || M1
+>> $0 = 0$, so there are infinitely many solutions || Add the equations. The statement is always true. || A1
+>> Consistent and dependent || Both equations are the line $2x - 3y = 4$. || R1
+= All points on $2x - 3y = 4$; consistent, dependent
+?? solve([6*x-9*y-12,-4*x+6*y+8],[x,y])=={x:R(3,2)*y+2}
+(b) [3] $5x + 10y = 4$ and $2x + 4y = 3$
+>> $10x + 20y = 8$ and $10x + 20y = 15$ || Multiply the first equation by $2$ and the second by $5$. || M1
+>> $0 = -7$, so there is no solution || Subtract. The statement is false. || A1
+>> Inconsistent and independent || The lines are parallel and different. || R1
+= No solution; inconsistent, independent
+?? solve([5*x+10*y-4,2*x+4*y-3],[x,y])==[]
+(c) [4] $7x - 2y = 1$ and $3x + 4y = 15$
+>> $14x - 4y = 2$ || Multiply the first equation by $2$. || M1
+>> $17x = 17$, so $x = 1$ || Add this to the second equation. || A1
+>> $3(1) + 4y = 15$, so $y = 3$ || Substitute $x = 1$. || A1
+>> $(1, 3)$; consistent and independent || There is exactly one solution, because the lines are different and cross. || R1
+= $(1, 3)$; consistent, independent
+?? solve([7*x-2*y-1,3*x+4*y-15],[x,y])=={x:1,y:3}
+@@frq Advanced | Choose the constant
+(a) [3] For which value of $k$ does $2x + ky = 7$ and $6x - 15y = 4$ have no solution?
+>> $6x + 3ky = 21$ || Multiply the first equation by $3$, so that the $x$-terms match. || M1
+>> $3k = -15$, so $k = -5$ || Parallel lines need the $y$-terms to match too. || A1
+>> $21 \ne 4$, so the lines are different || This confirms that the system has no solution. || R1
+= $k = -5$
+?? solve([2*x-5*y-7,6*x-15*y-4],[x,y])==[]
+(b) [3] Find $p$ and $q$ if $px + 4y = 10$ and $3x + 2y = q$ have infinitely many solutions.
+>> $6x + 4y = 2q$ || Multiply the second equation by $2$, so that the $y$-terms match. || M1
+>> $p = 6$ || The $x$-terms must be equal. || A1
+>> $2q = 10$, so $q = 5$ || The constants must be equal. || A1
+= $p = 6$, $q = 5$
+?? expand(2*(3*x+2*y-5)-(6*x+4*y-10))==0
+(c) [2] Can a system of two linear equations have exactly two solutions? Explain.
+>> Two different straight lines meet at most once || If two lines share two points, they are the same line. || M1
+>> No: the number of solutions is $0$, $1$ or infinitely many || Two shared points would mean that every point is shared. || R1
+= No
+?? True
+
+@@page 5 | Word problems with systems | 2.23 | 2, 3 | Using systems | C
+Name two unknowns, write two equations, solve the system and answer in context.
+@@mcq First step
+$5$ mangoes and $2$ papayas cost $190$ baht. $3$ mangoes and $4$ papayas cost $240$ baht. What do $m$ and $p$ stand for in $5m + 2p = 190$?
+* The price of one mango and the price of one papaya :: Number of items times price gives baht.
+- The number of mangoes and the number of papayas :: The numbers are already known: $5$ and $2$.
+- The total cost of the mangoes and the total cost of the papayas :: Then the equation would be $m + p = 190$.
+- Mangoes and papayas :: A variable must stand for a number, so say which number.
+>> $5 \text{ mangoes} \times m \text{ baht} + 2 \text{ papayas} \times p \text{ baht} = 190$ baht || Check the units of each term.
+>> $m$ is the price of one mango, in baht || Always define a variable with a number and a unit.
+@@mcq Key idea
+A farm has $h$ hens and $c$ cows: $30$ animals with $84$ legs. Which system is correct?
+* $h + c = 30$ and $2h + 4c = 84$ :: Hens have $2$ legs and cows have $4$.
+- $h + c = 84$ and $2h + 4c = 30$ :: The two totals are swapped.
+- $h + c = 30$ and $4h + 2c = 84$ :: The numbers of legs are swapped.
+- $h + c = 30$ and $h + c = 84$ :: Legs must be multiplied by the number on each animal.
+>> Animals: $h + c = 30$ || Write one equation for each total.
+>> Legs: $2h + 4c = 84$ || Multiply each number of animals by its legs.
+>> $c = 12$ and $h = 18$ || Check: $18 + 12 = 30$ and $36 + 48 = 84$.
+?? solve([x+y-30,2*x+4*y-84],[x,y])=={x:18,y:12}
+@@mcq Conclusion
+A system about the number of adults and children on a boat gives $a = 14$ and $c = -3$. What does this tell you?
+* There is an error in the equations or the working, or the situation is impossible :: A number of children cannot be negative.
+- There are $3$ children :: You cannot just remove the minus sign.
+- There are $14$ adults and no children :: The solution is a pair, so you cannot change one value.
+- $3$ children left the boat :: The equations do not say this.
+>> $c \ge 0$ || A number of people is a whole number, and at least $0$.
+>> $-3 < 0$ || The answer does not fit the situation, so check the equations first.
+@@frq Basic | Two prices
+$4$ coffees and $1$ cake cost $310$ baht. $2$ coffees and $3$ cakes cost $330$ baht.
+(a) [2] Define two variables and write a system of equations.
+>> Let $c$ be the price of a coffee and $k$ the price of a cake, in baht || Say what each letter means. || A1
+>> $4c + k = 310$ and $2c + 3k = 330$ || Write one equation for each order. || A1
+= $4c + k = 310$ and $2c + 3k = 330$
+?? 4*60+70==310 and 2*60+3*70==330
+(b) [3] Find the price of each.
+# Method 1: Substitution
+>> $k = 310 - 4c$, so $2c + 3(310 - 4c) = 330$ || Solve the first equation for $k$ and substitute. || M1
+>> $-10c = -600$, so $c = 60$ || Expand to $930 - 10c = 330$, then solve. || A1
+>> $k = 310 - 4(60) = 70$ || Substitute back. || A1
+# Method 2: Elimination
+>> $4c + 6k = 660$, so $5k = 350$ || Double the second equation, then subtract the first. || M1
+>> $k = 70$ || Divide both sides by $5$. || A1
+>> $4c + 70 = 310$, so $c = 60$ || Substitute back. || A1
+= A coffee is $60$ baht and a cake is $70$ baht.
+?? solve([4*x+y-310,2*x+3*y-330],[x,y])=={x:60,y:70}
+@@frq On-level | Ages and coins
+(a) [4] Som is $4$ years older than twice Tan's age. In $5$ years the sum of their ages will be $44$. Find their ages now.
+>> $s = 2t + 4$ || Let $s$ and $t$ be the ages of Som and Tan now. || A1
+>> $(s + 5) + (t + 5) = 44$, so $s + t = 34$ || In $5$ years **both** are $5$ years older. || M1
+>> $2t + 4 + t = 34$, so $3t = 30$ and $t = 10$ || Substitute the first equation into the second. || A1
+>> $s = 2(10) + 4 = 24$ || Check: $29 + 15 = 44$. || A1
+= Som is $24$ and Tan is $10$.
+?? solve([x-2*y-4,x+y-34],[x,y])=={x:24,y:10}
+(b) [4] A box has $37$ coins. Some are $2$-baht coins and the rest are $10$-baht coins. The total value is $194$ baht. How many of each are there?
+>> $a + b = 37$ and $2a + 10b = 194$ || Let $a$ be the number of $2$-baht coins and $b$ the number of $10$-baht coins. || M1
+>> $2a + 2b = 74$ || Multiply the first equation by $2$. || M1
+>> $8b = 120$, so $b = 15$ || Subtract from the second equation. || A1
+>> $a = 37 - 15 = 22$ || Substitute back. Check: $44 + 150 = 194$. || A1
+= $22$ two-baht coins and $15$ ten-baht coins
+?? solve([x+y-37,2*x+10*y-194],[x,y])=={x:22,y:15}
+@@frq Advanced | With and against the current
+A boat goes $36$ km down a river in $2$ hours. The return trip takes $3$ hours. The boat's speed in still water is $b$ km/h, and the current is $c$ km/h.
+(a) [3] Write a system of equations.
+>> Down the river the speed is $b + c$, and up the river it is $b - c$ || The current helps in one direction and slows the boat in the other. || M1
+>> $2(b + c) = 36$ || Distance is speed times time. || A1
+>> $3(b - c) = 36$ || Use the same distance for the return. || A1
+= $2(b + c) = 36$ and $3(b - c) = 36$
+?? 2*(15+3)==36 and 3*(15-3)==36
+(b) [3] Find $b$ and $c$.
+>> $b + c = 18$ and $b - c = 12$ || Divide the equations by $2$ and by $3$. || M1
+>> $2b = 30$, so $b = 15$ || Add the equations. || A1
+>> $c = 18 - 15 = 3$ || Substitute back. || A1
+= $b = 15$ km/h, $c = 3$ km/h
+?? solve([x+y-18,x-y-12],[x,y])=={x:15,y:3}
+(c) [3] A chemist mixes a $20\%$ salt solution with a $50\%$ salt solution to make $60$ mL of a $30\%$ solution. How much of each is used?
+>> $x + y = 60$ and $0.2x + 0.5y = 0.3(60) = 18$ || Let $x$ mL be the $20\%$ solution and $y$ mL the $50\%$ solution. Write one equation for the volume and one for the salt. || M1
+>> $0.2(60 - y) + 0.5y = 18$, so $0.3y = 6$ and $y = 20$ || Substitute $x = 60 - y$ and solve. || A1
+>> $x = 60 - 20 = 40$ || Substitute back. || A1
+= $40$ mL of the $20\%$ solution and $20$ mL of the $50\%$ solution
+?? solve([x+y-60,R(1,5)*x+R(1,2)*y-18],[x,y])=={x:40,y:20}
+
+@@page 6 | Linear inequalities in two variables | 2.19 | r1.8, r2.6 | Linear inequalities | C
+Graph a boundary line and shade the side that makes the inequality true.
+@@mcq Key idea
+When is the boundary line of an inequality dashed?
+* When the symbol is $<$ or $>$ :: Points on the line are not solutions.
+- When the symbol is $\le$ or $\ge$ :: Points on the line are solutions, so the line is solid.
+- When the slope is negative :: The slope does not matter.
+- When you shade below the line :: The side does not matter.
+>> $y > 2x$ at $(1, 2)$: $\; 2 > 2$ is false || A point on the line does not satisfy $<$ or $>$.
+>> Dashed line || It shows that the line is not included.
+@@mcq First step
+You have drawn the line $3x + 2y = 6$ for the inequality $3x + 2y < 6$. How do you decide which side to shade?
+* Test a point that is not on the line, such as $(0, 0)$ :: $0 < 6$ is true, so shade the side with $(0, 0)$.
+- Always shade below the line for $<$ :: This works only when $y$ is alone on the left and has a positive coefficient.
+- Test a point on the line :: Every point on the line gives $6 = 6$, so it does not tell the sides apart.
+- Shade the side with the $y$-intercept :: The $y$-intercept is on the line.
+>> $3(0) + 2(0) = 0$ || Substitute $(0, 0)$, which is the easiest point to test.
+>> $0 < 6$ is true, so shade the side that contains $(0, 0)$ || All points on one side give the same result.
+@@mcq Common mistake
+A student rewrites $x - 2y \ge 4$ as $y \ge \dfrac{1}{2}x - 2$. What is wrong?
+* The symbol must be reversed :: Both sides were divided by $-2$, so it becomes $\le$.
+- The slope should be $-\dfrac{1}{2}$ :: $-x \div (-2) = \tfrac12 x$.
+- The $-2$ should be $+2$ :: $4 \div (-2) = -2$.
+- Nothing is wrong :: $(0, 0)$ gives $0 \ge 4$, which is false, but $0 \ge -2$ is true.
+>> $-2y \ge -x + 4$ || Subtract $x$ from both sides.
+>> $y \le \dfrac{1}{2}x - 2$ || Divide by $-2$ and reverse the symbol.
+@@frq Basic | Test and graph
+(a) [2] Is $(3, -1)$ a solution of $y < 2x - 7$?
+>> $-1 < 2(3) - 7$ || Substitute $x = 3$ and $y = -1$. || M1
+>> $-1 < -1$ is false, so it is not a solution || The point is on the boundary line, which is not included. || A1
+= No
+?? not (-1<2*3-7)
+(b) [3] Graph $y \ge -x + 2$.
+>> The boundary is $y = -x + 2$, drawn solid || $\ge$ includes the line. || A1
+>> Shade above the line || $y$ is greater than or equal to the value on the line. Test $(0, 0)$: $0 \ge 2$ is false, so do not shade that side. || M1
+>> [[plot -8 8 -6 6 | grid | half -1,2 >=]] || Shade the whole side. || A1
+= Solid line $y = -x + 2$, shaded above
+?? not (0>=2)
+@@frq On-level | Standard form and reading a graph
+(a) [4] Graph $4x - 3y > 12$.
+>> $-3y > -4x + 12$ || Subtract $4x$ from both sides. || M1
+>> $y < \dfrac{4}{3}x - 4$ || Divide by $-3$ and reverse the symbol. || A1
+>> Dashed line through $(0, -4)$ and $(3, 0)$, shaded below || $<$ does not include the line. || A1
+>> [[plot -8 8 -6 6 | grid | half 1.3333333,-4 <]] || Test $(0, 0)$ in the original: $0 > 12$ is false, so do not shade that side. || A1
+= Dashed line $y = \dfrac{4}{3}x - 4$, shaded below
+?? not (4*0-3*0>12)
+(b) [3] Write the inequality for this graph.
+
+[[plot -8 8 -6 6 | grid | half 0.5,1 <=]]
+>> The line passes through $(0, 1)$ and $(2, 2)$: $\; y = \dfrac{1}{2}x + 1$ || Find the equation of the boundary first. || A1
+>> The line is solid and the shading is below || So the symbol is $\le$. || M1
+>> $y \le \dfrac{1}{2}x + 1$ || Check $(0, 0)$, which is shaded: $0 \le 1$ is true. || A1
+= $y \le \dfrac{1}{2}x + 1$
+?? R(1,2)*2+1==2
+@@frq Advanced | A phone budget
+A student has at most $300$ minutes a week for sports and music. Let $s$ and $m$ be the minutes for each.
+(a) [2] Write an inequality, and say what other limits $s$ and $m$ have.
+>> $s + m \le 300$ || "At most" gives $\le$. || A1
+>> $s \ge 0$ and $m \ge 0$ || Times cannot be negative. || A1
+= $s + m \le 300$, with $s \ge 0$ and $m \ge 0$
+?? True
+(b) [2] Is $(s, m) = (180, 130)$ possible?
+>> $180 + 130 = 310$ || Substitute both values. || M1
+>> $310 > 300$, so it is not possible || The total is more than the limit. || A1
+= No
+?? 180+130>300
+(c) [3] The point $(2, k)$ is a solution of $3x - 2y \le 10$. Find the possible values of $k$.
+>> $3(2) - 2k \le 10$ || Substitute $x = 2$ and $y = k$. || M1
+>> $-2k \le 4$ || Subtract $6$ from both sides. || A1
+>> $k \ge -2$ || Divide by $-2$ and reverse the symbol. || A1
+= $k \ge -2$
+?? solveset(6-2*x<=10,x,S.Reals)==Interval(-2,oo)
+
+@@page 7 | Systems of linear inequalities | 2.23, 2.24, 2.25 | 5, 6 | Linear inequalities | C
+Find the region where all the inequalities are true, and write a system from a graph or a situation.
+@@mcq Definition
+What is the solution of a system of linear inequalities?
+* The region where all the shaded sides overlap :: Every point there makes every inequality true.
+- The point where the boundary lines cross :: This is only one corner, and it may not even be included.
+- All the shaded parts together :: Points in only one shaded side fail the other inequality.
+- The part with no shading :: These points make every inequality false.
+>> A solution must make **every** inequality true || This is an AND.
+>> The overlap of the shaded sides || On a graph, look for the darkest region.
+@@mcq Key idea
+Which point is a solution of $y > x - 2$ and $y \le 3$?
+* $(1, 2)$ :: $2 > -1$ and $2 \le 3$ are both true.
+- $(5, 3)$ :: $3 > 3$ is false.
+- $(0, 4)$ :: $4 \le 3$ is false.
+- $(4, 1)$ :: $1 > 2$ is false.
+>> $(1, 2)$: $\; 2 > 1 - 2 = -1$ is true || Test the first inequality.
+>> $2 \le 3$ is true || Test the second. Both must be true.
+?? 2>1-2 and 2<=3 and not 3>5-2 and not 1>4-2
+@@mcq Conclusion
+The system $y > 2x + 3$ and $y < 2x - 1$ is graphed. What is its solution?
+* No solution :: The lines are parallel, and the shaded sides point away from each other.
+- The strip between the lines :: Points there are below the upper line and above the lower one, which is the opposite.
+- All points :: A point between the lines fails both inequalities.
+- The point where the lines cross :: Lines with slope $2$ and different intercepts never cross.
+>> $y$ must be above $2x + 3$ and below $2x - 1$ || But $2x + 3$ is always greater than $2x - 1$.
+>> No solution || The two shaded regions do not overlap.
+@@frq Basic | Graph the overlap
+(a) [3] Graph the system $y \ge x - 3$ and $y < -2x + 3$.
+>> Solid line $y = x - 3$, shaded above || $\ge$ includes the line. || A1
+>> Dashed line $y = -2x + 3$, shaded below || $<$ does not include the line. || A1
+>> [[plot -8 8 -6 6 | grid | half 1,-3 >= | half -2,3 <]] || The solution is the darker region, where the two shadings overlap. || A1
+= The region on the left, above $y = x - 3$ and below $y = -2x + 3$
+?? 0>=0-3 and 0<3
+(b) [2] Are $(0, 0)$ and $(2, -1)$ solutions?
+>> $(0, 0)$: $\; 0 \ge -3$ and $0 < 3$ are both true, so yes || Test both inequalities. || A1
+>> $(2, -1)$: $\; -1 \ge -1$ is true, but $-1 < -1$ is false, so no || This point is on the dashed line. || A1
+= $(0, 0)$ is, $(2, -1)$ is not
+?? -1>=2-3 and not -1<-4+3
+@@frq On-level | Write the system
+(a) [4] Write the system of inequalities for this graph. The solution is the darker region.
+
+[[plot -8 8 -6 6 | grid | half -0.5,2 <= | halfx -3 >]]
+>> The slanted line passes through $(0, 2)$ and $(4, 0)$: $\; y = -\dfrac{1}{2}x + 2$ || Find the equation of the first boundary. || M1
+>> $y \le -\dfrac{1}{2}x + 2$ || The line is solid and the shading is below it. || A1
+>> The vertical line is $x = -3$ || Every point on it has $x = -3$. || M1
+>> $x > -3$ || The line is dashed and the shading is to the right. || A1
+= $y \le -\dfrac{1}{2}x + 2$ and $x > -3$
+?? -R(1,2)*4+2==0
+(b) [3] Find the point where the boundary lines meet. Is it a solution?
+>> $y = -\dfrac{1}{2}(-3) + 2 = \dfrac{7}{2}$ || Put $x = -3$ into the first boundary. || M1
+>> The lines meet at $\left(-3, \dfrac{7}{2}\right)$ || Write both coordinates. || A1
+>> It is not a solution || $x > -3$ does not include $x = -3$. || R1
+= $\left(-3, \dfrac{7}{2}\right)$; no
+?? -R(1,2)*-3+2==R(7,2)
+@@frq Advanced | A bake sale
+A class bakes $c$ cakes and $b$ trays of brownies. A cake takes $2$ hours and a tray of brownies takes $1$ hour. The class has at most $14$ hours. They need at least $9$ items in total.
+(a) [3] Write a system of inequalities.
+>> $2c + b \le 14$ || The total time is at most $14$ hours. || A1
+>> $c + b \ge 9$ || The number of items is at least $9$. || A1
+>> $c \ge 0$ and $b \ge 0$ || The numbers cannot be negative. || A1
+= $2c + b \le 14$, $c + b \ge 9$, $c \ge 0$, $b \ge 0$
+?? True
+(b) [3] Find the greatest number of cakes they can bake.
+>> $2c + b = 14$ and $c + b = 9$ || The greatest $c$ is where the two boundary lines meet. || M1
+>> $c = 5$ and $b = 4$ || Subtract the second equation from the first. || A1
+>> $5$ cakes: with $c = 6$, $b \le 2$ but $b \ge 3$, which is impossible || Check that one more cake does not work. || R1
+= $5$ cakes
+?? max(i for i in range(20) for j in range(30) if 2*i+j<=14 and i+j>=9)==5
+(c) [3] A cake earns $300$ baht and a tray earns $200$ baht. Compare the money from $(c, b) = (5, 4)$ and $(0, 14)$. Are both possible?
+>> $2(5) + 4 = 14$ and $5 + 4 = 9$; $\; 2(0) + 14 = 14$ and $0 + 14 = 14 \ge 9$: both are possible || Test each pair in the system. || A1
+>> $300(5) + 200(4) = 2300$ and $300(0) + 200(14) = 2800$ || Work out the money for each. || A1
+>> $14$ trays of brownies earn $500$ baht more || Subtract. || A1
+= Both are possible. $(0, 14)$ earns $2800$ baht, which is $500$ baht more.
+?? 300*5+200*4==2300 and 200*14==2800
