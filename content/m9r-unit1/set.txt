@@ -1,0 +1,237 @@
+@@mcq 1 | Definition
+Which phrase matches $3(n + 4)$?
+* Three times the sum of a number and $4$ :: The bracket is worked out first, then multiplied by $3$.
+- Four more than three times a number :: This is $3n + 4$.
+- The sum of three times a number and $4$ :: This is also $3n + 4$.
+- Three more than four times a number :: This is $4n + 3$.
+>> $n + 4$ is "the sum of a number and $4$" || Read the bracket first.
+>> $3(n + 4)$ is "three times the sum of a number and $4$" || The $3$ multiplies the whole sum.
+@@mcq 2 | Conclusion
+Solving an equation gives $0 = 7$ after correct steps. What is true about the equation?
+* It has no solution :: $0 = 7$ is false for every value of the variable.
+- Its solution is $0$ :: The $0$ is not a value of the variable.
+- Its solution is $7$ :: The variable has disappeared.
+- Every number is a solution :: This needs a true statement, such as $7 = 7$.
+>> $0 = 7$ is false || The variable has gone, so no value can change this.
+>> No solution || The original equation can never be true.
+@@mcq 3 | First step
+What is the LCD of the fractions in $\dfrac{x}{8} - \dfrac{5}{6} = \dfrac{x}{12}$?
+* $24$ :: $8$, $6$ and $12$ all divide into $24$, and no smaller number works.
+- $12$ :: $8$ does not divide into $12$.
+- $48$ :: This is a common multiple, but not the least one.
+- $576$ :: Multiplying the denominators gives a much larger number than needed.
+>> Multiples of $12$: $12$, $24$ || Check each multiple of the largest denominator.
+>> $24 \div 8 = 3$, $\; 24 \div 6 = 4$, $\; 24 \div 12 = 2$ || $24$ is the first one that all three divide into.
+>> $3x - 20 = 2x$, so $x = 20$ || Multiply every term by $24$, then solve.
+?? solve(x/8-R(5,6)-x/12,x)==[20]
+@@mcq 4 | Common mistake
+A student solves $A = \dfrac{h(a + b)}{2}$ for $b$ and writes $b = \dfrac{2A}{h} + a$. What is the mistake?
+* The $a$ should be subtracted :: $\dfrac{2A}{h} = a + b$, so subtract $a$ from both sides.
+- The $2$ should be on the bottom :: Multiplying both sides by $2$ puts it on top.
+- The $h$ should be subtracted :: $h$ multiplies the bracket, so divide by it.
+- Nothing is wrong :: Try $h = 2$, $a = 1$, $b = 3$: then $A = 4$, but this formula gives $5$.
+>> $2A = h(a + b)$ || Multiply both sides by $2$.
+>> $\dfrac{2A}{h} = a + b$ || Divide both sides by $h$.
+>> $b = \dfrac{2A}{h} - a$ || Subtract $a$ from both sides.
+?? 2*4/2-1==3
+@@mcq 8 | Key idea
+Which inequality has the same solution as $-2x \ge 14$?
+* $x \le -7$ :: Dividing by $-2$ reverses the symbol.
+- $x \ge -7$ :: The symbol must be reversed.
+- $x \le 7$ :: $14 \div (-2) = -7$.
+- $x \ge 7$ :: The sign and the symbol are both wrong.
+>> $x \le \dfrac{14}{-2}$ || Divide both sides by $-2$ and reverse the symbol.
+>> $x \le -7$ || Check with $x = -10$: $-2(-10) = 20 \ge 14$ is true.
+?? solveset(-2*x>=14,x,S.Reals)==Interval(-oo,-7)
+@@mcq 9 | Conclusion
+What is the solution of $x > 1$ OR $x < 5$?
+* All real numbers :: Every number is more than $1$, or less than $5$, or both.
+- $1 < x < 5$ :: This would be right for AND.
+- No solution :: $x = 3$ makes both statements true.
+- $x < 1$ or $x > 5$ :: These numbers do work, but so do the ones in between.
+>> [[nl -3 9 | A: (1,oo) | B: (-oo,5)]] || Graph each inequality.
+>> All real numbers || OR keeps everything that is shaded in at least one row. Together the rows cover the whole line.
+?? Union(Interval.open(1,oo),Interval.open(-oo,5))==S.Reals
+@@mcq 10 | Key idea
+Which equation has exactly one solution?
+* $|x - 8| = 0$ :: Only $x = 8$ is $0$ units away from $8$.
+- $|x - 8| = 3$ :: This has two solutions, $11$ and $5$.
+- $|x - 8| = -3$ :: This has no solution.
+- $|x| = 8$ :: This has two solutions, $8$ and $-8$.
+>> $x - 8 = 0$ || $0$ is the only number whose absolute value is $0$.
+>> $x = 8$ || There is only one equation to solve, so there is one solution.
+@@mcq 7,11 | Key idea
+Which inequality matches this graph?
+
+[[nl -6 6 | (-oo,-4] U [4,oo)]]
+* $|x| \ge 4$ :: The shaded numbers are $4$ or more units from $0$.
+- $|x| \le 4$ :: This would shade between $-4$ and $4$.
+- $|x| > 4$ :: The closed circles show that $-4$ and $4$ are included.
+- $x \ge 4$ :: This leaves out the left side of the graph.
+>> The shading is outside $-4$ and $4$ || So the distance from $0$ is $4$ or more.
+>> $|x| \ge 4$ || Closed circles include the ends.
+?? solveset(Abs(x)>=4,x,S.Reals)==Union(Interval(-oo,-4),Interval(4,oo))
+@@frq 1 | On-level | Two-step equations
+Solve each equation.
+(a) [2] $\dfrac{n}{3} - 8 = -2$
+>> $\dfrac{n}{3} = 6$ || Add $8$ to both sides. || M1
+>> $n = 18$ || Multiply both sides by $3$. || A1
+= $n = 18$
+?? 18/3-8==-2
+(b) [2] $4 - 7t = 32$
+>> $-7t = 28$ || Subtract $4$ from both sides. || M1
+>> $t = -4$ || Divide both sides by $-7$. || A1
+= $t = -4$
+?? 4-7*(-4)==32
+@@frq 2 | On-level | Brackets on both sides
+Solve each equation, or say what is special about it.
+(a) [3] $4(2x - 3) - 3x = 2(x + 6)$
+>> $8x - 12 - 3x = 2x + 12$ || Expand both brackets. || M1
+>> $5x - 12 = 2x + 12$, so $3x = 24$ || Combine like terms. Then subtract $2x$ and add $12$. || M1
+>> $x = 8$ || Divide both sides by $3$. || A1
+= $x = 8$
+?? solve(4*(2*x-3)-3*x-2*(x+6),x)==[8]
+(b) [2] $6(x - 2) = 3(2x - 4)$
+>> $6x - 12 = 6x - 12$ || Expand both brackets. || M1
+>> All real numbers || The two sides are the same expression, so they are equal for every $x$. || R1
+= All real numbers
+?? expand(6*(x-2)-3*(2*x-4))==0
+@@frq 3 | On-level | Clear the fractions
+(a) [4] Solve $\dfrac{x - 2}{3} + \dfrac{x}{6} = \dfrac{7}{2}$.
+>> $6\left(\dfrac{x - 2}{3}\right) + 6\left(\dfrac{x}{6}\right) = 6\left(\dfrac{7}{2}\right)$ || Multiply every term by the LCD, $6$. || M1
+>> $2(x - 2) + x = 21$ || Cancel. Keep the numerator in a bracket. || A1
+>> $3x - 4 = 21$, so $3x = 25$ || Expand and combine, then add $4$. || M1
+>> $x = \dfrac{25}{3}$ || Divide both sides by $3$. || A1
+= $x = \dfrac{25}{3}$
+?? solve((x-2)/3+x/6-R(7,2),x)==[R(25,3)]
+@@frq 4 | On-level | The volume of a pyramid
+A pyramid has the volume $V = \dfrac{1}{3}Bh$, where $B$ is the area of its base and $h$ is its height.
+(a) [2] Solve the formula for $B$.
+>> $3V = Bh$ || Multiply both sides by $3$. || M1
+>> $B = \dfrac{3V}{h}$ || Divide both sides by $h$. || A1
+= $B = \dfrac{3V}{h}$
+?? solve(R(1,3)*x*k-p,x)==[3*p/k]
+(b) [2] Find the base area of a pyramid with volume $120$ cm$^3$ and height $9$ cm.
+>> $B = \dfrac{3(120)}{9} = \dfrac{360}{9}$ || Substitute $V = 120$ and $h = 9$. || M1
+>> $B = 40$ cm$^2$ || Divide $360$ by $9$. An area has square units. || A1
+= $40$ cm$^2$
+?? 3*120/9==40
+@@frq 5 | On-level | Water from a tap
+A tap fills a $1.5$ liter bottle in $20$ seconds.
+(a) [2] How long does it take to fill a $60$ liter tank?
+>> $\dfrac{1.5 \text{ L}}{20 \text{ s}} = \dfrac{60 \text{ L}}{x \text{ s}}$ || Write a proportion with liters on top on both sides. || M1
+>> $1.5x = 1200$, so $x = 800$ s || Cross multiply, then divide by $1.5$. || A1
+= $800$ seconds
+?? 60/1.5*20==800
+(b) [3] Write the flow of the tap in liters per hour. Show the units.
+>> $\dfrac{1.5 \text{ L}}{20 \text{ s}} \times \dfrac{3600 \text{ s}}{1 \text{ h}}$ || Seconds must be on top in the second fraction so that they cancel. || M1
+>> $= \dfrac{5400}{20}$ || Multiply $1.5 \times 3600$. || A1
+>> $= 270$ L/h || Divide by $20$. || A1
+= $270$ liters per hour
+?? 1.5*3600/20==270
+@@frq 6 | On-level | Tickets
+A school sells $180$ tickets for a show. Adult tickets cost $120$ baht and student tickets cost $70$ baht. The total is $15\,600$ baht.
+(a) [2] Let $a$ be the number of adult tickets. Write an equation for the total.
+>> Student tickets: $180 - a$ || The two numbers add to $180$. || M1
+>> $120a + 70(180 - a) = 15\,600$ || Multiply each number of tickets by its price. || A1
+= $120a + 70(180 - a) = 15\,600$
+?? 120*60+70*120==15600
+(b) [3] How many of each ticket did the school sell?
+>> $120a + 12\,600 - 70a = 15\,600$ || Expand the bracket. || M1
+>> $50a = 3000$, so $a = 60$ || Combine like terms, subtract $12\,600$, then divide by $50$. || A1
+>> $60$ adult and $120$ student tickets || Subtract from $180$. || A1
+= $60$ adult and $120$ student tickets
+?? solve(120*x+70*(180-x)-15600,x)==[60]
+@@frq 7 | On-level | Speed limit
+A road sign shows a lowest speed of $40$ km/h and a highest speed of $80$ km/h.
+(a) [2] Write the allowed speeds, $v$, as an inequality and in interval notation.
+>> $40 \le v \le 80$ || Both limits are allowed. || A1
+>> $[40, 80]$ || Use square brackets, because both ends are included. || A1
+= $40 \le v \le 80$, or $[40, 80]$
+?? True
+(b) [2] Write the speeds that are **not** allowed as an inequality. Assume that $v \ge 0$.
+>> $v < 40$ or $v > 80$ || The other speeds are below $40$ or above $80$. || M1
+>> $0 \le v < 40$ or $v > 80$ || Speeds cannot be negative. || A1
+= $0 \le v < 40$ or $v > 80$
+?? True
+@@frq 8 | On-level | Solve and graph
+(a) [4] Solve $2(5 - x) < 3x - 15$ and graph the solution.
+>> $10 - 2x < 3x - 15$ || Expand the bracket. || M1
+>> $-5x < -25$ || Subtract $3x$ and $10$ from both sides. || M1
+>> $x > 5$ || Divide by $-5$ and reverse the symbol. || A1
+>> [[nl 0 10 | (5,oo)]] || Open circle at $5$, shaded to the right. || A1
+= $x > 5$
+?? solveset(2*(5-x)<3*x-15,x,S.Reals)==Interval.open(5,oo)
+@@frq 9 | On-level | Three parts
+(a) [3] Solve $-1 < \dfrac{x + 4}{3} \le 2$.
+>> $-3 < x + 4 \le 6$ || Multiply all three parts by $3$. || M1
+>> $-7 < x \le 2$ || Subtract $4$ from all three parts. || A1
+>> [[nl -9 5 | (-7,2]]] || Open circle at $-7$, closed circle at $2$. || A1
+= $-7 < x \le 2$
+?? Intersection(solveset((x+4)/3>-1,x,S.Reals),solveset((x+4)/3<=2,x,S.Reals))==Interval.Lopen(-7,2)
+@@frq 10 | On-level | Two answers
+(a) [4] Solve $4|3x + 2| - 10 = 34$.
+>> $4|3x + 2| = 44$, so $|3x + 2| = 11$ || Add $10$, then divide by $4$. || M1
+>> $3x + 2 = 11$ or $3x + 2 = -11$ || Split into two equations. || M1
+>> $x = 3$ || Subtract $2$, then divide by $3$. || A1
+>> $x = -\dfrac{13}{3}$ || Do the same with the second equation. || A1
+= $x = 3$ or $x = -\dfrac{13}{3}$
+?? set(solve(4*Abs(3*k+2)-44,k))=={3,-R(13,3)}
+@@frq 11 | On-level | Which kind?
+(a) [3] Solve $|5 - x| \le 3$.
+>> $-3 \le 5 - x \le 3$ || "Less than or equal to" gives an AND. || M1
+>> $-8 \le -x \le -2$ || Subtract $5$ from all three parts. || M1
+>> $2 \le x \le 8$ || Multiply by $-1$, reverse both symbols, and write the smaller number first. || A1
+= $2 \le x \le 8$
+?? solveset(Abs(5-x)<=3,x,S.Reals)==Interval(2,8)
+(b) [2] Explain why $|5 - x| + 4 < 1$ has no solution.
+>> $|5 - x| < -3$ || Subtract $4$ from both sides. || M1
+>> An absolute value is never negative, so it cannot be less than $-3$ || Distances are $0$ or more. || R1
+= The absolute value would have to be less than $-3$.
+?? 1-4==-3
+@@frq 2,4,6 | Multistage | Fencing a garden
+A rectangular garden is $w$ meters wide. Its length is $4$ meters less than three times its width.
+(a) [1] Write an expression for the length.
+>> $3w - 4$ || Take $4$ from three times the width. || A1
+= $3w - 4$
+?? 3*9-4==23
+(b) [2] Show that the perimeter is $P = 8w - 8$.
+>> $P = 2w + 2(3w - 4)$ || Use $P = 2w + 2l$. || M1
+>> $P = 2w + 6w - 8 = 8w - 8$ || Expand and combine like terms. || A1
+= $P = 8w - 8$ (AG)
+?? expand(2*x+2*(3*x-4))==8*x-8
+(c) [2] Solve this formula for $w$.
+>> $P + 8 = 8w$ || Add $8$ to both sides. || M1
+>> $w = \dfrac{P + 8}{8}$ || Divide the whole side by $8$. || A1
+= $w = \dfrac{P + 8}{8}$
+?? solve(8*x-8-p,x)[0]==(p+8)/8
+(d) [3] There are $64$ m of fence. Find the area of the largest garden of this shape.
+>> $w = \dfrac{64 + 8}{8} = 9$ m || Use part (c) with $P = 64$. || M1
+>> Length: $3(9) - 4 = 23$ m || Substitute into part (a). || A1
+>> Area: $9 \times 23 = 207$ m$^2$ || Multiply the width and the length. || A1
+= $207$ m$^2$
+?? 9*23==207 and 2*(9+23)==64
+@@frq 5,8,9,11 | Multistage | Keeping food cold
+A food truck must keep its fridge within $2.5^\circ$C of $3^\circ$C.
+(a) [2] Write an absolute value inequality for the temperature $T$.
+>> The distance from $T$ to $3$ is $|T - 3|$ || "Within" is about distance from the target. || M1
+>> $|T - 3| \le 2.5$ || The distance is at most $2.5$. || A1
+= $|T - 3| \le 2.5$
+?? True
+(b) [2] Solve it.
+>> $-2.5 \le T - 3 \le 2.5$ || Change it to an AND inequality. || M1
+>> $0.5 \le T \le 5.5$ || Add $3$ to all three parts. || A1
+= $0.5 \le T \le 5.5$
+?? solveset(Abs(x-3)<=R(5,2),x,S.Reals)==Interval(R(1,2),R(11,2))
+(c) [3] The power fails when the fridge is at $2^\circ$C. The temperature then goes up by $1.4^\circ$C each hour. For how many hours, $h$, is the food safe?
+>> $2 + 1.4h \le 5.5$ || The temperature after $h$ hours must be at most $5.5$. || M1
+>> $1.4h \le 3.5$ || Subtract $2$ from both sides. || M1
+>> $0 \le h \le 2.5$ || Divide by $1.4$. Time cannot be negative. || A1
+= For up to $2.5$ hours
+?? abs(3.5/1.4-2.5)<1e-9
+(d) [3] The truck is $110$ km from the kitchen. The driver goes at $48$ km/h. Is the food still safe on arrival?
+>> $\dfrac{110 \text{ km}}{48 \text{ km/h}} = 2.29 \; (2.2916\ldots)$ h || Time is distance divided by speed. || M1
+>> $2.29 < 2.5$ || Compare with part (c). || A1
+>> Yes, the food is still safe || The truck arrives before the temperature passes $5.5^\circ$C. || R1
+= Yes
+?? 110/48<2.5

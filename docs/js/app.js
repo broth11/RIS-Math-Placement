@@ -6,6 +6,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 /* ---------- courses: the class to enter, and the units its placement test expects ---------- */
 // "only" keeps the skills that one class needs from a unit that several classes share.
 const COURSES = {
+  'math-10-regular': {name: 'Math 10 Regular', based: 'Math 9 Regular', units: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'], first: 7,
+    later: ['Calculator Graphs, Regression and Piecewise Functions', 'Univariate Statistics', 'Probability', 'Right Angle Trigonometry']},
   'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2'], first: 3,
     later: ['Function Modeling and Regression', 'Functions and Transformations', 'Univariate Statistics', 'Probability', 'Triangle Trigonometry', 'Geometry and 3D Trigonometry']},
   'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4, only: p => p.mai,
@@ -14,7 +16,7 @@ const COURSES = {
   'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
     later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},
 };
-const CLASSES = ['Math 9 Regular', 'Math 9 Accelerated', 'Math 10 Regular', 'math-10-accelerated', 'AP Precalculus',
+const CLASSES = ['Math 9 Regular', 'Math 9 Accelerated', 'math-10-regular', 'math-10-accelerated', 'AP Precalculus',
   'AP Calculus AB or BC', 'AP Statistics', 'IB MAI SL', 'ib-mai-hl', 'IB MAA SL', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));

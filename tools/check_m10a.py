@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Recomputes the answers in the Math 10 Accelerated units.
-Each question in content/m10a-unit*/ carries lines that start with '??'. The rest of such a line is
+"""Recomputes the answers in the Math 9 Regular and Math 10 Accelerated units.
+Each question in content/m9r-unit*/ and content/m10a-unit*/ carries lines that start with '??'. The rest of such a line is
 a Python expression that must be True. build.py ignores these lines, so students never see them.
-Change the line when you change the question. Run: python3 tools/check_m10a.py (needs sympy and scipy)"""
+Change the line when you change the question. Run: python3 tools/check_m10a.py [folder] (needs sympy and scipy)"""
 import re as regex, sys
 from itertools import combinations, permutations
 from math import perm
@@ -32,7 +32,7 @@ def invn(area, m, s): return _n.ppf(area, m, s)
 
 ROOT = Path(__file__).resolve().parent.parent / 'content'
 bad = total = 0
-for unit in ('m10a-unit1', 'm10a-unit2', 'm10a-unit3'):
+for unit in sys.argv[1:] or [f'm9r-unit{i}' for i in range(1, 7)] + ['m10a-unit1', 'm10a-unit2', 'm10a-unit3']:
     for name in ('pages.txt', 'set.txt'):
         head, need = '', None
         for i, line in enumerate((ROOT / unit / name).read_text(encoding='utf-8').splitlines(), 1):

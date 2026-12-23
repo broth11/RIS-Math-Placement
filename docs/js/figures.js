@@ -52,6 +52,9 @@ const pts = s => s.trim().split(/\s+/).map(p => p.split(',').map(Number));
 
 // "x0 x1 y0 y1 | 1,-2,-3 | 2,0 | @ -1,0 3,0 | box left right height | tri 0,0 5,0 5,15"
 // A list of numbers is a polynomial, highest power first. The second one is dashed.
+// Also: "grid" (a line at every unit), "line m,b" and "dash m,b" (a line that is always solid or always dashed), "vl 3" and "vd 3"
+// (a vertical line, solid or dashed), "abs a,h,k", "par 1,0,2 ; 1,0 ; -2 2" (x and y as polynomials in t, then t's limits), "seg 0,1 4,3 oc"
+// (a segment, each end open or closed), "dots 1,2 3,4", "name 1,2 A", and "half m,b >=" or "halfx 3 <" (one side of a line, shaded).
 function plot(src) {
   const [win, ...rows] = src.split('|').map(s => s.trim()), [x0, x1, y0, y1] = win.split(/\s+/).map(Number);
   const W = 400, H = 300, X = x => +((x - x0) / (x1 - x0) * W).toFixed(2), Y = y => +(H - (y - y0) / (y1 - y0) * H).toFixed(2);
@@ -59,9 +62,43 @@ function plot(src) {
   let g = '', top = '', say = [], n = 0;
   for (let v = Math.ceil(x0 / sx) * sx; v <= x1; v += sx) g += `<path class="fg-g" d="M${X(v)} 0V${H}"/>${v && v > x0 && v < x1 ? txt(X(v), Math.min(Y(0) + 15, H - 4), v, 'fg-t') : ''}`;
   for (let v = Math.ceil(y0 / sy) * sy; v <= y1; v += sy) g += `<path class="fg-g" d="M0 ${Y(v)}H${W}"/>${v && v > y0 && v < y1 ? txt(X(0) - 5, Y(v) + 4, v, 'fg-t', 'end') : ''}`;
+  if (rows.includes('grid')) {
+    for (let v = Math.ceil(x0); v <= x1; v++) g = `<path class="fg-g" d="M${X(v)} 0V${H}"/>` + g;
+    for (let v = Math.ceil(y0); v <= y1; v++) g = `<path class="fg-g" d="M0 ${Y(v)}H${W}"/>` + g;
+  }
   g += `<path class="fg-ax" d="M0 ${Y(0)}H${W}M${X(0)} 0V${H}"/>${txt(W - 8, Y(0) - 7, 'x', 'fg-v')}${txt(X(0) + 10, 13, 'y', 'fg-v')}`;
   for (const r of rows) {
-    if (r[0] === '@') for (const [a, b] of pts(r.slice(1))) {
+    const [, word, rest] = r.match(/^([a-z]+) ?(.*)$/) || [];
+    const curve = (fx, fy, a, b, c = '') => {
+      let d = '';
+      for (let i = 0; i <= 200; i++) { const t = a + (b - a) * i / 200; d += `${i ? 'L' : 'M'}${X(fx(t))} ${Y(fy(t))}`; }
+      g += `<path class="fg-c${c}" d="${d}"/>`;
+    };
+    const poly = c => t => c.split(',').reduce((s, k) => s * t + +k, 0);
+    if (word === 'grid') continue;
+    else if (word === 'line' || word === 'dash') { curve(t => t, poly(rest), x0, x1, word === 'dash' ? ' dash' : ''); say.push(word === 'dash' ? 'a dashed line' : 'a line'); }
+    else if (word === 'vl' || word === 'vd') { curve(() => +rest, t => t, y0, y1, word === 'vd' ? ' dash' : ''); say.push(`a ${word === 'vd' ? 'dashed ' : ''}vertical line`); }
+    else if (word === 'abs') { const [a, h, k] = rest.split(',').map(Number), f = t => a * Math.abs(t - h) + k; curve(t => t, f, x0, h); curve(t => t, f, h, x1); say.push('a V-shaped graph'); }
+    else if (word === 'par') { const [a, b, t] = rest.split(';').map(v => v.trim()), [lo, hi] = t.split(' ').map(Number); curve(poly(a), poly(b), lo, hi); say.push('a curve'); }
+    else if (word === 'seg') {
+      const [a, b, ends = '--'] = rest.split(' '), P = pts(`${a} ${b}`);
+      g += `<path class="fg-c" d="M${P.map(([u, v]) => `${X(u)} ${Y(v)}`).join('L')}"/>`;
+      P.forEach(([u, v], i) => { if (ends[i] !== '-') top += `<circle class="${ends[i] === 'o' ? 'nl-o' : 'nl-c'}" cx="${X(u)}" cy="${Y(v)}" r="5"/>`; });
+      say.push(`a segment from ${P[0].join(', ')} to ${P[1].join(', ')}`);
+    }
+    else if (word === 'dots') { for (const [a, b] of pts(rest)) top += `<circle class="fg-p" cx="${X(a)}" cy="${Y(b)}" r="5"/>`; say.push('points at ' + rest.split(' ').map(v => `(${v.replace(',', ', ')})`).join(' ')); }
+    else if (word === 'name') { const [p, ...n] = rest.split(' '), [[a, b]] = pts(p); top += txt(X(a), Y(b), n.join(' '), 'fg-l'); say.push(`the label ${n.join(' ')}`); }
+    else if (word === 'half' || word === 'halfx') {
+      const [c, op] = rest.split(' '), d = op.length > 1 ? '' : ' dash', up = op[0] === '>';
+      if (word === 'half') {
+        const f = poly(c), e = up ? y1 : y0;
+        const far = up ? Math.max(e, f(x0), f(x1)) : Math.min(e, f(x0), f(x1));   // past the edge, where it is cut off
+        g += `<path class="fg-h" d="M${X(x0)} ${Y(f(x0))}L${X(x1)} ${Y(f(x1))}V${Y(far)}H${X(x0)}Z"/>`;
+        curve(t => t, f, x0, x1, d);
+      } else { g += `<path class="fg-h" d="M${X(+c)} 0H${up ? W : 0}V${H}H${X(+c)}Z"/>`; curve(() => +c, t => t, y0, y1, d); }
+      say.push(`a ${d ? 'dashed' : 'solid'} line with the side ${word === 'half' ? (up ? 'above' : 'below') : (up ? 'to the right' : 'to the left')} shaded`);
+    }
+    else if (r[0] === '@') for (const [a, b] of pts(r.slice(1))) {
       const left = X(a) > W - 70;
       top += `<circle class="fg-p" cx="${X(a)}" cy="${Y(b)}" r="4.5"/>${txt(X(a) + (left ? -8 : 8), Y(b) + (b < 0 ? 20 : -8), `(${a}, ${b})`, 'fg-l', left ? 'end' : 'start')}`;
       say.push(`point (${a}, ${b})`);

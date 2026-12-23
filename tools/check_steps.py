@@ -127,4 +127,4 @@ def main(folders, verbose):
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if a != "-v"]
-    sys.exit(bool(main(args or ["unit1", "unit2", "m10a-unit1", "m10a-unit2", "m10a-unit3"], "-v" in sys.argv)))
+    sys.exit(bool(main(args or ["unit1", "unit2", *[f"m9r-unit{i}" for i in range(1, 7)], "m10a-unit1", "m10a-unit2", "m10a-unit3"], "-v" in sys.argv)))
