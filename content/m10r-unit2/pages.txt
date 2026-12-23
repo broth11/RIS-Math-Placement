@@ -1,0 +1,868 @@
+@@page 1 | Real nth roots | 2.01 | | Roots | NC
+Find square, cube and higher roots, and say how many real roots there are.
+@@mcq Key idea
+How many real fourth roots does $81$ have?
+* Two, $3$ and $-3$ :: An even root of a positive number has two real values.
+- One, $3$ :: $(-3)^4$ is also $81$.
+- Four :: Only two of the fourth roots are real.
+- None :: $3^4 = 81$, so there are some.
+>> $3^4 = 81$ and $(-3)^4 = 81$ || An even power removes the sign.
+?? (-3)**4==81
+@@mcq Common mistake
+What is $\sqrt[3]{-27}$?
+* $-3$ :: $(-3)^3 = -27$.
+- $3$ :: $3^3 = 27$, not $-27$.
+- Not a real number :: Odd roots of negative numbers are real.
+- $-9$ :: $-27 \div 3$ is not the cube root.
+>> $(-3)(-3)(-3) = -27$ || The cube root of a negative number is negative.
+?? (-3)**3==-27
+@@mcq Conclusion
+Which is not a real number?
+* $\sqrt[4]{-16}$ :: No real number to an even power is negative.
+- $\sqrt[3]{-8}$ :: This is $-2$.
+- $-\sqrt[4]{16}$ :: This is $-2$.
+- $\sqrt[5]{-1}$ :: This is $-1$.
+>> $x^4 \ge 0$ for every real $x$ || So $x^4 = -16$ has no real solution.
+@@frq Basic | Exact roots
+Find each value.
+(a) [1] $\sqrt[3]{125}$
+>> $5$ || $5^3 = 125$. || A1
+= $5$
+?? root(125,3)==5
+(b) [1] $\sqrt[4]{256}$
+>> $4$ || $4^4 = 256$, and the radical sign means the positive root. || A1
+= $4$
+?? root(256,4)==4
+(c) [1] $\sqrt[5]{-32}$
+>> $-2$ || $(-2)^5 = -32$. || A1
+= $-2$
+?? (-2)**5==-32
+@@frq On-level | Between integers
+(a) [2] Between which two consecutive integers does $\sqrt{90}$ lie? Explain.
+>> $81 < 90 < 100$ || Find the perfect squares on each side. || M1
+>> $9 < \sqrt{90} < 10$ || Square roots keep the order. || R1
+= Between $9$ and $10$
+?? 9<sqrt(90)<10
+(b) [2] Between which two consecutive integers does $\sqrt[3]{-40}$ lie?
+>> $-64 < -40 < -27$ || Find the perfect cubes on each side. || M1
+>> $-4 < \sqrt[3]{-40} < -3$ || Cube roots keep the order. || A1
+= Between $-4$ and $-3$
+?? -4<-root(40,3)<-3
+@@frq Advanced | With variables
+(a) [2] Simplify $\sqrt{(x - 5)^2}$ when $x < 5$.
+>> $\sqrt{(x - 5)^2} = |x - 5|$ || A square root is never negative. || M1
+>> $5 - x$ || $x - 5 < 0$, so change its sign. || A1
+= $5 - x$
+?? abs(-3)==3 and sqrt((2-5)**2)==5-2
+(b) [2] For which real $k$ does $x^6 = k$ have exactly one real solution?
+>> $x = \pm\sqrt[6]{k}$ when $k > 0$, and there is no real root when $k < 0$ || An even root. || M1
+>> Only $k = 0$ || Then $x = 0$ is the single root. || A1
+= $k = 0$
+?? solve(x**6,x)==[0]
+
+@@page 2 | Rational exponents | 2.02 | 1 | Exponents | NC
+Read $a^{m/n}$ as a root and a power, and evaluate it without a calculator.
+@@mcq Key idea
+What does $a^{2/3}$ mean for $a > 0$?
+* $\left(\sqrt[3]{a}\right)^2$ :: The denominator is the root and the numerator is the power.
+- $\left(\sqrt{a}\right)^3$ :: The numbers are swapped.
+- $\dfrac{2a}{3}$ :: This is multiplication, not a power.
+- $\sqrt[2]{a^3}$ :: This is $a^{3/2}$.
+>> $a^{m/n} = \left(\sqrt[n]{a}\right)^m$ || The denominator $n$ gives the root.
+@@mcq Common mistake
+What is $8^{-2/3}$?
+* $\dfrac{1}{4}$ :: $8^{2/3} = 4$, and the minus sign takes the reciprocal.
+- $-4$ :: A negative exponent does not make the value negative.
+- $4$ :: This ignores the minus sign.
+- $-\dfrac14$ :: The reciprocal stays positive.
+>> $8^{-2/3} = \dfrac{1}{\left(\sqrt[3]{8}\right)^2} = \dfrac{1}{2^2}$ || Use the reciprocal, then the root, then the power.
+?? Rational(8,1)**R(-2,3)==R(1,4)
+@@mcq Conclusion
+Which equals $\sqrt[5]{x^2}$ for $x > 0$?
+* $x^{2/5}$ :: Power over root.
+- $x^{5/2}$ :: The root goes in the denominator.
+- $x^{10}$ :: Do not multiply the numbers.
+- $x^{-3}$ :: Do not subtract the numbers.
+>> $\sqrt[n]{x^m} = x^{m/n}$ || Root index $5$ goes under.
+@@frq Basic | Unit fractions
+Evaluate without a calculator.
+(a) [2] $64^{1/3}$
+>> $\sqrt[3]{64}$ || The exponent $\tfrac13$ means cube root. || M1
+>> $4$ || $4^3 = 64$. || A1
+= $4$
+?? 64**R(1,3)==4
+(b) [2] $81^{3/4}$
+>> $\left(\sqrt[4]{81}\right)^3 = 3^3$ || Take the root first. || M1
+>> $27$ || Cube $3$. || A1
+= $27$
+?? 81**R(3,4)==27
+@@frq On-level | Negative exponents and bases
+(a) [3] Evaluate $(-243)^{2/5}$.
+>> $\left(\sqrt[5]{-243}\right)^2$ || Take the fifth root first. || M1
+>> $(-3)^2$ || An odd root of a negative number is negative. || A1
+>> $9$ || Square $-3$. || A1
+= $9$
+?? (-3)**5==-243 and (-3)**2==9
+(b) [3] Evaluate $\left(\dfrac{16}{25}\right)^{-3/2}$.
+>> $\left(\dfrac{25}{16}\right)^{3/2}$ || A negative exponent takes the reciprocal. || M1
+>> $\left(\dfrac{5}{4}\right)^3$ || Take the square root. || A1
+>> $\dfrac{125}{64}$ || Cube. || A1
+= $\dfrac{125}{64}$
+?? R(16,25)**R(-3,2)==R(125,64)
+@@frq Advanced | Combine values
+(a) [3] Evaluate $9^{3/2} + 8^{2/3} - 81^{-1/4}$.
+>> $9^{3/2} = 27$ and $8^{2/3} = 4$ || Root, then power. || M1
+>> $81^{-1/4} = \dfrac13$ || Reciprocal of the fourth root. || A1
+>> $27 + 4 - \dfrac13 = \dfrac{92}{3}$ || Add the values. || A1
+= $\dfrac{92}{3}$
+?? 9**R(3,2)+8**R(2,3)-81**R(-1,4)==R(92,3)
+
+@@page 3 | Solving equations with nth roots | 2.03 | 1,2 | Solving | NC
+Solve $x^n = k$ and remember when there are two answers.
+@@mcq Common mistake
+What are all real solutions of $x^4 = 16$?
+* $x = \pm 2$ :: Both $2^4$ and $(-2)^4$ equal $16$.
+- $x = 2$ :: This loses $-2$.
+- $x = \pm 4$ :: $4^4 = 256$.
+- No real solution :: $16$ is positive.
+>> $x = \pm\sqrt[4]{16}$ || An even power needs both signs.
+?? set(r for r in solve(x**4-16,x) if r.is_real)=={2,-2}
+@@mcq Key idea
+How many real solutions does $x^5 = -7$ have?
+* One :: An odd power takes each real value once.
+- Two :: That happens for even powers.
+- None :: Odd roots of negatives are real.
+- Five :: Only one root is real.
+>> $x = \sqrt[5]{-7}$ || This is a single negative number.
+@@mcq First step
+To solve $(x - 1)^3 = 8$, what comes first?
+* Take the cube root of both sides :: This gives $x - 1 = 2$.
+- Expand the cube :: This makes the equation harder.
+- Divide both sides by $3$ :: The $3$ is an exponent.
+- Square both sides :: This raises the power.
+>> $x - 1 = \sqrt[3]{8}$ || Undo the power with the root.
+@@frq Basic | Isolate and root
+(a) [3] Solve $5x^4 = 35$.
+>> $x^4 = 7$ || Divide both sides by $5$. || M1
+>> $x = \pm\sqrt[4]{7}$ || Take the fourth root with both signs. || M1A1
+= $x = \pm\sqrt[4]{7}$
+?? abs(N(5*root(7,4)**4-35))<1e-9
+@@frq On-level | With a shift
+(a) [3] Solve $2(x + 3)^3 - 1 = -55$.
+>> $(x + 3)^3 = -27$ || Add $1$, then divide by $2$. || M1
+>> $x + 3 = -3$ || Take the cube root. || M1
+>> $x = -6$ || Subtract $3$. || A1
+= $x = -6$
+?? solve(2*(x+3)**3+54,x)[0]==-6
+(b) [3] Solve $(x - 2)^2 = 50$, leaving your answer as a simplified radical.
+>> $x - 2 = \pm\sqrt{50}$ || Take square roots with both signs. || M1
+>> $\sqrt{50} = 5\sqrt{2}$ || Take out the square factor $25$. || A1
+>> $x = 2 \pm 5\sqrt{2}$ || Add $2$. || A1
+= $x = 2 \pm 5\sqrt{2}$
+?? set(solve((x-2)**2-50,x))=={2+5*sqrt(2),2-5*sqrt(2)}
+@@frq Advanced | A formula
+The volume of a sphere is $V = \dfrac43\pi r^3$.
+(a) [3] Find the radius, in exact form, of a sphere with volume $288\pi$ cm$^3$.
+>> $\dfrac43\pi r^3 = 288\pi$ || Set the formula equal to the volume. || M1
+>> $r^3 = 216$ || Divide by $\pi$ and multiply by $\tfrac34$. || A1
+>> $r = 6$ cm || Take the cube root. || A1
+= $r = 6$ cm
+?? R(4,3)*216==288
+
+@@page 4 | Exponent rules with rational exponents | 2.04 | 2 | Exponents | NC
+Multiply, divide and raise powers when the exponents are fractions.
+@@mcq Common mistake
+What is $x^{1/2} \cdot x^{1/3}$?
+* $x^{5/6}$ :: Add the exponents: $\tfrac12 + \tfrac13 = \tfrac56$.
+- $x^{1/6}$ :: This multiplies the exponents.
+- $x^{2/5}$ :: Fractions need a common denominator.
+- $x^{2/6}$ :: This is not the sum of the fractions.
+>> $\dfrac12 + \dfrac13 = \dfrac36 + \dfrac26$ || Same base, so add the exponents.
+?? R(1,2)+R(1,3)==R(5,6)
+@@mcq Key idea
+Which rule gives $(a^{m})^{n}$?
+* $a^{mn}$ :: A power of a power multiplies the exponents.
+- $a^{m+n}$ :: That is for $a^m \cdot a^n$.
+- $a^{m-n}$ :: That is for division.
+- $a^{m^n}$ :: The exponents do not stack this way.
+>> $(a^m)^n = a^{mn}$ || Power of a power.
+@@mcq Conclusion
+Simplify $\dfrac{5^{7/4}}{5^{3/4}}$.
+* $5$ :: $\tfrac74 - \tfrac34 = 1$.
+- $5^{5/2}$ :: This adds the exponents.
+- $1^{1}$ :: The base does not cancel to $1$.
+- $5^{7/3}$ :: This divides the exponents.
+>> $5^{7/4 - 3/4} = 5^1$ || Subtract the exponents.
+?? 5**R(7,4)/5**R(3,4)==5
+@@frq Basic | One rule at a time
+Simplify.
+(a) [2] $\dfrac{7^{1/3}}{7}$
+>> $7^{1/3 - 1}$ || Subtract the exponents. || M1
+>> $7^{-2/3} = \dfrac{1}{7^{2/3}}$ || Write with a positive exponent. || A1
+= $\dfrac{1}{7^{2/3}}$
+?? 7**R(1,3)/7==7**R(-2,3)
+(b) [2] $(9^{3/4})^{2/3}$
+>> $9^{3/4 \times 2/3} = 9^{1/2}$ || Multiply the exponents. || M1
+>> $3$ || Square root of $9$. || A1
+= $3$
+?? (9**R(3,4))**R(2,3)==3
+@@frq On-level | Several rules
+(a) [3] Simplify $\dfrac{2^{2/3} \cdot 16^{2/3}}{4^{2/3}}$.
+>> $2^{2/3} \cdot 2^{8/3}$ in the top, $2^{4/3}$ in the bottom || Write $16 = 2^4$ and $4 = 2^2$. || M1
+>> $2^{10/3} \div 2^{4/3}$ || Add the exponents in the top. || M1
+>> $2^2 = 4$ || Subtract the exponents. || A1
+= $4$
+?? 2**R(2,3)*16**R(2,3)/4**R(2,3)==4
+(b) [3] Simplify $\left(27a^9b^{-6}\right)^{1/3}$ with no negative exponents. Assume $a, b > 0$.
+>> $27^{1/3} a^{3} b^{-2}$ || Apply the power to each factor. || M1
+>> $3a^3b^{-2}$ || $27^{1/3} = 3$. || A1
+>> $\dfrac{3a^3}{b^2}$ || Move $b$ to the bottom. || A1
+= $\dfrac{3a^3}{b^2}$
+?? abs(float((27*2**9*3**-6)**(1/3)-3*8/9))<1e-9
+@@frq Advanced | Change the base
+(a) [3] Write $\dfrac{27^{m}}{9^{n}}$ as a single power of $3$.
+>> $\dfrac{(3^3)^m}{(3^2)^n}$ || Write both bases as powers of $3$. || M1
+>> $\dfrac{3^{3m}}{3^{2n}}$ || Multiply the exponents. || A1
+>> $3^{3m - 2n}$ || Subtract the exponents. || A1
+= $3^{3m-2n}$
+?? R(27**4,9**2)==3**(3*4-2*2)
+(b) [3] Simplify $\dfrac{(9k^6)^{3/2}}{3k^{-2}}$ with positive exponents, $k > 0$.
+>> $9^{3/2} k^{9} = 27k^9$ || Raise each factor to the power. || M1
+>> $\dfrac{27k^9}{3k^{-2}}$ || Keep the bottom as it is. || M1
+>> $9k^{11}$ || Divide and subtract exponents: $9 - (-2) = 11$. || A1
+= $9k^{11}$
+?? abs(float((9*1.5**6)**1.5/(3*1.5**-2)-9*1.5**11))<1e-6
+
+@@page 5 | Simplifying radicals | 2.05 | 4 | Radicals | NC
+Take out perfect powers and remove roots from denominators.
+@@mcq First step
+How should you start to simplify $\sqrt[3]{54}$?
+* Write $54 = 27 \times 2$ :: $27$ is a perfect cube.
+- Write $54 = 9 \times 6$ :: $9$ is a square, not a cube.
+- Divide $54$ by $3$ :: A root is not division.
+- Write $\sqrt[3]{54} = \sqrt{18}$ :: The index must stay $3$.
+>> $\sqrt[3]{27 \cdot 2} = 3\sqrt[3]{2}$ || Look for the largest perfect cube.
+?? cbrt(54)==3*cbrt(2)
+@@mcq Common mistake
+Simplify $\dfrac{1}{\sqrt{3}}$.
+* $\dfrac{\sqrt{3}}{3}$ :: Multiply top and bottom by $\sqrt3$.
+- $\dfrac{1}{3}$ :: Squaring only the bottom changes the value.
+- $\sqrt{3}$ :: That is three times too big.
+- $\dfrac{3}{\sqrt3}$ :: A radical is still in the denominator.
+>> $\dfrac{1}{\sqrt3} \cdot \dfrac{\sqrt3}{\sqrt3} = \dfrac{\sqrt3}{3}$ || Multiply by a form of $1$.
+?? simplify(1/sqrt(3)-sqrt(3)/3)==0
+@@mcq Key idea
+What is the conjugate of $2 + \sqrt{7}$?
+* $2 - \sqrt{7}$ :: The product is a whole number.
+- $-2 - \sqrt{7}$ :: Both signs changed.
+- $\sqrt{7} + 2$ :: This is the same number.
+- $\dfrac{1}{2 + \sqrt7}$ :: This is the reciprocal.
+>> $(2 + \sqrt7)(2 - \sqrt7) = 4 - 7 = -3$ || The difference of squares removes the root.
+?? expand((2+sqrt(7))*(2-sqrt(7)))==-3
+@@frq Basic | Take out squares
+(a) [2] Simplify $\sqrt{180}$.
+>> $\sqrt{36 \times 5}$ || $36$ is the greatest square factor. || M1
+>> $6\sqrt{5}$ || $\sqrt{36} = 6$. || A1
+= $6\sqrt{5}$
+?? sqrt(180)==6*sqrt(5)
+(b) [3] Simplify $\dfrac{7}{\sqrt{20}}$ with a rational denominator.
+>> $\sqrt{20} = 2\sqrt{5}$ || Simplify the denominator first. || M1
+>> $\dfrac{7}{2\sqrt5} \cdot \dfrac{\sqrt5}{\sqrt5}$ || Multiply by $\sqrt5$ over $\sqrt5$. || M1
+>> $\dfrac{7\sqrt{5}}{10}$ || The bottom is $2 \times 5$. || A1
+= $\dfrac{7\sqrt5}{10}$
+?? simplify(7/sqrt(20)-7*sqrt(5)/10)==0
+@@frq On-level | Variables
+(a) [3] Simplify $\sqrt{72a^5b^8c^3}$. All variables are positive.
+>> $\sqrt{36 \cdot a^4 \cdot b^8 \cdot c^2 \cdot 2ac}$ || Split off the perfect squares. || M1
+>> $6a^2b^4c\sqrt{2ac}$ || Take the root of each square. || M1A1
+= $6a^2b^4c\sqrt{2ac}$
+?? abs(float(sqrt(72*2**5*3**8*5**3)-6*4*81*5*sqrt(2*2*5)))<1e-6
+(b) [3] Simplify $\sqrt[3]{\dfrac{5}{49}}$ with a rational denominator.
+>> $\dfrac{\sqrt[3]{5}}{\sqrt[3]{49}}$ || Root the top and bottom. || M1
+>> Multiply by $\dfrac{\sqrt[3]{7}}{\sqrt[3]{7}}$ || $49 \times 7 = 343$ is a cube. || M1
+>> $\dfrac{\sqrt[3]{35}}{7}$ || Write the new top and bottom. || A1
+= $\dfrac{\sqrt[3]{35}}{7}$
+?? abs(float(cbrt(R(5,49))-cbrt(35)/7))<1e-12
+@@frq Advanced | Conjugates
+(a) [4] Simplify $\dfrac{10}{3 + \sqrt{11}}$ with a rational denominator.
+>> $\dfrac{10}{3 + \sqrt{11}} \cdot \dfrac{3 - \sqrt{11}}{3 - \sqrt{11}}$ || Multiply by the conjugate over itself. || M1
+>> $\dfrac{10(3 - \sqrt{11})}{9 - 11}$ || Use the difference of squares. || M1A1
+>> $-15 + 5\sqrt{11}$ || Divide by $-2$. || A1
+= $5\sqrt{11} - 15$
+?? abs(N(10/(3+sqrt(11))-(5*sqrt(11)-15)))<1e-12
+
+@@page 6 | Adding and multiplying radicals | 2.06 | 5 | Radicals | NC
+Combine like radicals after simplifying them, and multiply radical expressions.
+@@mcq Key idea
+Which can be added into one term?
+* $2\sqrt{5} + 7\sqrt{5}$ :: The roots match, so add $2$ and $7$.
+- $\sqrt{2} + \sqrt{3}$ :: The radicands differ.
+- $\sqrt{5} + \sqrt[3]{5}$ :: The indexes differ.
+- $2 + \sqrt{2}$ :: A number and a root are not like terms.
+>> $2\sqrt5 + 7\sqrt5 = 9\sqrt5$ || Add the coefficients.
+@@mcq Common mistake
+What is $\sqrt{8} + \sqrt{18}$?
+* $5\sqrt{2}$ :: $2\sqrt2 + 3\sqrt2$.
+- $\sqrt{26}$ :: Radicals do not add under one sign.
+- $5\sqrt{4}$ :: The radicand stays $2$.
+- $6\sqrt{2}$ :: $2 + 3 = 5$.
+>> $2\sqrt2 + 3\sqrt2 = 5\sqrt2$ || Simplify first, then combine.
+?? sqrt(8)+sqrt(18)==5*sqrt(2)
+@@mcq Conclusion
+What is $\sqrt{27} \cdot \sqrt{12}$?
+* $18$ :: $\sqrt{324} = 18$.
+- $\sqrt{39}$ :: Multiply, do not add.
+- $324$ :: Take the square root of $324$.
+- $5\sqrt{3}$ :: This adds $3\sqrt3$ and $2\sqrt3$.
+>> $\sqrt{27 \times 12} = \sqrt{324}$ || Use $\sqrt a \sqrt b = \sqrt{ab}$.
+?? sqrt(27)*sqrt(12)==18
+@@frq Basic | Like radicals
+(a) [3] Simplify $5\sqrt{27} - 11\sqrt{3}$.
+>> $\sqrt{27} = 3\sqrt3$ || Simplify the first radical. || M1
+>> $15\sqrt3 - 11\sqrt3$ || Multiply by $5$. || M1
+>> $4\sqrt{3}$ || Subtract the coefficients. || A1
+= $4\sqrt3$
+?? 5*sqrt(27)-11*sqrt(3)==4*sqrt(3)
+@@frq On-level | Cube and fourth roots
+(a) [3] Simplify $\sqrt[3]{16} \cdot \sqrt[3]{4}$.
+>> $\sqrt[3]{64}$ || Multiply under one root. || M1A1
+>> $4$ || $4^3 = 64$. || A1
+= $4$
+?? simplify(cbrt(16)*cbrt(4)-4)==0
+(b) [4] Simplify $3a\sqrt[4]{32a^5} + a^2\sqrt[4]{162a}$, $a > 0$.
+>> $\sqrt[4]{32a^5} = 2a\sqrt[4]{2a}$ || $32 = 16 \cdot 2$. || M1
+>> $\sqrt[4]{162a} = 3\sqrt[4]{2a}$ || $162 = 81 \cdot 2$. || M1
+>> $6a^2\sqrt[4]{2a} + 3a^2\sqrt[4]{2a}$ || Multiply by the outside factors. || A1
+>> $9a^2\sqrt[4]{2a}$ || Combine like radicals. || A1
+= $9a^2\sqrt[4]{2a}$
+?? abs(float(3*5*root(32*5**5,4)+25*root(162*5,4)-9*25*root(10,4)))<1e-9
+@@frq Advanced | Brackets
+(a) [3] Expand and simplify $(3 + \sqrt{5})^2$.
+>> $9 + 6\sqrt5 + 5$ || Square the binomial. || M1A1
+>> $14 + 6\sqrt{5}$ || Add the whole numbers. || A1
+= $14 + 6\sqrt5$
+?? expand((3+sqrt(5))**2)==14+6*sqrt(5)
+(b) [3] A rectangle has sides $\sqrt{12} + 1$ and $\sqrt{3}$. Find the area and perimeter in simplest form.
+>> $\sqrt{12} = 2\sqrt3$ || Simplify first. || M1
+>> Area $= \sqrt3(2\sqrt3 + 1) = 6 + \sqrt3$ || Multiply both terms. || A1
+>> Perimeter $= 2(2\sqrt3 + 1 + \sqrt3) = 2 + 6\sqrt3$ || Double the sum of the sides. || A1
+= Area $6 + \sqrt3$; perimeter $2 + 6\sqrt3$
+?? expand(sqrt(3)*(sqrt(12)+1))==6+sqrt(3) and expand(2*(sqrt(12)+1+sqrt(3)))==2+6*sqrt(3)
+
+@@page 7 | Graphing square root and cube root functions | 2.07 | 1,5 | Graphs | C
+Plot the key points and state the domain and range.
+@@mcq Key idea
+What is the domain of $f(x) = \sqrt{x - 4}$?
+* $x \ge 4$ :: The radicand must not be negative.
+- $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$.
+- $x > 4$ :: $x = 4$ is allowed, since $\sqrt0 = 0$.
+- All real numbers :: A square root of a negative number is not real.
+>> $x - 4 \ge 0$ || Set the radicand to be at least $0$.
+@@mcq Common mistake
+What is the domain of $g(x) = \sqrt[3]{x + 2}$?
+* All real numbers :: Cube roots accept negative inputs.
+- $x \ge -2$ :: That is the rule for square roots.
+- $x \ge 2$ :: Neither the sign nor the rule is right.
+- $x > 0$ :: Negative inputs are fine.
+>> $\sqrt[3]{-8} = -2$ || Every real number has a cube root.
+@@mcq Conclusion
+Which graph starts at $(-1, 2)$ and rises to the right?
+* $y = \sqrt{x + 1} + 2$ :: The start is where the radicand is $0$.
+- $y = \sqrt{x - 1} + 2$ :: It starts at $(1, 2)$.
+- $y = \sqrt{x + 2} - 1$ :: It starts at $(-2, -1)$.
+- $y = -\sqrt{x + 1} + 2$ :: It falls to the right.
+>> $x + 1 = 0$ gives $x = -1$, $y = 2$ || Find the starting point.
+@@frq Basic | Table and graph
+$f(x) = 2\sqrt{x + 5} - 3$
+(a) [2] Complete a table for $x = -5, -4, -1, 4$.
+>> $f(-5) = -3$, $f(-4) = -1$ || Substitute into $2\sqrt{x+5} - 3$. || M1
+>> $f(-1) = 1$, $f(4) = 3$ || $\sqrt4 = 2$ and $\sqrt9 = 3$. || A1
+= $-3, -1, 1, 3$
+?? [2*sqrt(t+5)-3 for t in (-5,-4,-1,4)]==[-3,-1,1,3]
+(b) [2] Sketch the graph.
+
+[[plot -6 6 -4 5 | grid]]
+>> Start at $(-5, -3)$ and rise, getting flatter || This is a square root shape. || M1
+>> [[plot -6 6 -4 5 | root 2,-5,-3 | @ -5,-3 -4,-1 -1,1 4,3]] || Draw through the table points. || A1
+= A root curve from $(-5,-3)$ through $(-4,-1)$, $(-1,1)$, $(4,3)$
+?? 2*sqrt(4+5)-3==3
+(c) [2] State the domain and range.
+>> Domain $x \ge -5$ || The radicand must not be negative. || A1
+>> Range $y \ge -3$ || The graph starts at its lowest point. || A1
+= Domain $x \ge -5$, range $y \ge -3$
+?? 2*sqrt(0)-3==-3
+@@frq On-level | A cube root
+$g(x) = 2\sqrt[3]{x - 1}$
+(a) [2] Complete a table for $x = -7, 0, 1, 2, 9$.
+>> $g(-7) = -4$, $g(0) = -2$, $g(1) = 0$ || Cube roots of $-8$, $-1$, $0$. || M1
+>> $g(2) = 2$, $g(9) = 4$ || Cube roots of $1$ and $8$. || A1
+= $-4, -2, 0, 2, 4$
+?? 2*(-2)==-4 and 2*root(8,3)==4
+(b) [2] State the domain and range, and sketch the graph.
+
+[[plot -8 10 -6 6 | grid]]
+>> All real $x$ and all real $y$ || A cube root accepts and gives every real number. || A1
+>> [[plot -8 10 -6 6 | root 2,1,0,3 | @ -7,-4 0,-2 1,0 2,2 9,4]] || Join the points with an S-shaped curve. || A1
+= Domain and range all real numbers
+?? 2*root(1,3)==2
+@@frq Advanced | Reflect and shift
+$h(x) = -\sqrt{4 - x} + 1$
+(a) [3] Find the domain, range and starting point.
+>> $4 - x \ge 0$ gives $x \le 4$ || Divide by $-1$ reverses the sign. || M1
+>> Starting point $(4, 1)$ || The radicand is zero at $x = 4$. || A1
+>> Range $y \le 1$ || The root is subtracted from $1$. || A1
+= Domain $x \le 4$, range $y \le 1$, start $(4, 1)$
+?? -sqrt(4-4)+1==1 and -sqrt(4-0)+1==-1
+(b) [2] Find the $x$-intercept.
+>> $\sqrt{4 - x} = 1$ || Set $h(x) = 0$. || M1
+>> $x = 3$ || Square both sides: $4 - x = 1$. || A1
+= $(3, 0)$
+?? solve(-sqrt(4-x)+1,x)==[3]
+
+@@page 8 | Transformations | 2.08 | 7 | Graphs | NC
+Read a, b, h and k in $y = a f(b(x - h)) + k$ and describe each change.
+@@mcq Key idea
+In $y = f(x - 3) + 2$, how is the graph of $f$ moved?
+* $3$ right and $2$ up :: $x - h$ shifts right by $h$.
+- $3$ left and $2$ up :: The inside sign is opposite to the direction.
+- $3$ right and $2$ down :: The outside $+2$ moves up.
+- $2$ right and $3$ up :: The numbers are swapped.
+>> $h = 3$ and $k = 2$ || $y = f(x - h) + k$.
+@@mcq Common mistake
+What does $y = f(2x)$ do to the graph of $y = f(x)$?
+* Horizontal shrink by factor $\tfrac12$ :: The inside factor works in reverse.
+- Horizontal stretch by factor $2$ :: A larger $b$ compresses.
+- Vertical stretch by factor $2$ :: The $2$ is inside the function.
+- Shift right $2$ :: Shifts use addition.
+>> The point at $x = a$ moves to $x = \tfrac a2$ || Inputs are reached twice as fast.
+@@mcq Conclusion
+Which transformation reflects a graph in the $x$-axis?
+* $y = -f(x)$ :: Every output changes sign.
+- $y = f(-x)$ :: That reflects in the $y$-axis.
+- $y = f(x) - 1$ :: That shifts down.
+- $y = |f(x)|$ :: That folds only the negative part.
+>> $(x, y) \to (x, -y)$ || Outputs change sign.
+@@frq Basic | Describe
+$f(x) = \sqrt{x}$ and $g(x) = -3\sqrt{x - 4} + 2$
+(a) [4] Describe the transformations that take the graph of $f$ to $g$.
+>> Reflection in the $x$-axis || The coefficient is negative. || A1
+>> Vertical stretch by factor $3$ || $|a| = 3$. || A1
+>> Shift $4$ right || $x - 4$ moves right. || A1
+>> Shift $2$ up || $k = 2$. || A1
+= Reflect in $x$-axis, stretch by $3$, move $4$ right and $2$ up
+?? -3*sqrt(5-4)+2==-1
+@@frq On-level | Image points
+The point $(9, 4)$ is on the graph of $y = f(x)$.
+(a) [3] Find its image on $g(x) = -3f(x + 2) + 1$.
+>> New $x = 9 - 2 = 7$ || The inside shift moves $2$ left. || M1
+>> New $y = -3(4) + 1 = -11$ || Apply the outside changes to $y$. || M1
+>> $(7, -11)$ || Write the point. || A1
+= $(7, -11)$
+?? -3*4+1==-11 and 9-2==7
+(b) [3] Describe the transformations from $f(x) = \sqrt[3]{x}$ to $g(x) = \sqrt[3]{-3(x - 5)}$.
+>> Reflection in the $y$-axis || $b$ is negative. || A1
+>> Horizontal shrink by factor $\tfrac13$ || $|b| = 3$. || A1
+>> Shift $5$ right || $h = 5$. || A1
+= Reflect in $y$-axis, shrink horizontally by $\tfrac13$, move $5$ right
+?? root(3*9,3)==3
+@@frq Advanced | Polynomial transformations
+$f(x) = x^3 - 4$
+(a) [3] Translate the graph $3$ units left, then reflect it in the $y$-axis. Find the new function $g(x)$.
+>> Translated: $(x + 3)^3 - 4$ || Replace $x$ with $x + 3$. || M1
+>> Reflected: $(-x + 3)^3 - 4$ || Replace $x$ with $-x$. || M1
+>> $g(x) = -(x - 3)^3 - 4$ || $(-x + 3)^3 = -(x - 3)^3$. || A1
+= $g(x) = -(x - 3)^3 - 4$
+?? expand((-x+3)**3-4+(x-3)**3+4)==0
+(b) [2] Write $g(x)$ in standard form.
+>> $-(x^3 - 9x^2 + 27x - 27) - 4$ || Expand the cube. || M1
+>> $-x^3 + 9x^2 - 27x + 23$ || Change the signs and combine the constants. || A1
+= $-x^3 + 9x^2 - 27x + 23$
+?? expand(-(x-3)**3-4)==-x**3+9*x**2-27*x+23
+
+@@page 9 | Writing transformed functions | 2.09 | 8 | Graphs | NC
+Turn a graph or a description into an equation.
+@@mcq First step
+To write the equation of a shifted square root graph, what do you find first?
+* The starting point $(h, k)$ :: It gives the two shifts.
+- The $y$-intercept :: It may not exist.
+- The slope :: A root curve has no single slope.
+- The domain length :: The domain has no end.
+>> $y = a\sqrt{x - h} + k$ || The curve starts at $(h, k)$.
+@@mcq Key idea
+$\sqrt{x}$ is shifted $5$ down and reflected in the $x$-axis, in that order. What results?
+* $y = -\sqrt{x} + 5$ :: Reflect $\sqrt x - 5$: every sign changes.
+- $y = -\sqrt{x} - 5$ :: The reflection also flips the shift.
+- $y = \sqrt{-x} - 5$ :: That reflects in the $y$-axis.
+- $y = \sqrt{x} + 5$ :: The reflection was not applied to the root.
+>> $-(\sqrt x - 5) = -\sqrt x + 5$ || Reflect the whole function.
+@@mcq Conclusion
+A curve starts at $(0, 0)$ and passes through $(4, 6)$. Which fits?
+* $y = 3\sqrt{x}$ :: $3 \times 2 = 6$.
+- $y = \sqrt{x} + 4$ :: It starts at $(0, 4)$.
+- $y = 2\sqrt{x}$ :: It gives $4$ at $x = 4$.
+- $y = 6\sqrt{x}$ :: It gives $12$.
+>> $6 = a\sqrt4$, so $a = 3$ || Use the point to find $a$.
+@@frq Basic | From a description
+(a) [3] The graph of $f(x) = \sqrt{x}$ is stretched vertically by $4$, then moved $2$ right and $3$ down. Write $g(x)$.
+>> $4\sqrt{x}$ after the stretch || Multiply the outputs by $4$. || M1
+>> $4\sqrt{x - 2}$ after the shift right || Replace $x$ by $x - 2$. || M1
+>> $g(x) = 4\sqrt{x - 2} - 3$ || Subtract $3$. || A1
+= $g(x) = 4\sqrt{x-2} - 3$
+?? 4*sqrt(6-2)-3==5
+@@frq On-level | From a graph
+The graph of $g$, a transformation of $f(x) = \sqrt{x}$, is shown.
+
+[[plot -5 6 -2 6 | root 1,-3,0 | @ -3,0 -2,1 1,2]]
+(a) [3] Write a rule for $g$.
+>> Start point $(-3, 0)$ gives $h = -3$, $k = 0$ || Read the start of the curve. || M1
+>> $1 = a\sqrt{-2 + 3}$, so $a = 1$ || Use the point $(-2, 1)$. || M1
+>> $g(x) = \sqrt{x + 3}$ || Write the rule. || A1
+= $g(x) = \sqrt{x+3}$
+?? sqrt(1+3)==2
+(b) [3] The graph of $k$, a transformation of $\sqrt[3]{x}$, passes through $(-1, -4)$, $(0, 0)$ and $(1, 4)$. Write a rule for $k$.
+>> Center $(0, 0)$, so no shifts || The S-shape is symmetric about the origin. || M1
+>> $4 = a\sqrt[3]{1}$ || Use $(1, 4)$. || M1
+>> $k(x) = 4\sqrt[3]{x}$ || $a = 4$. || A1
+= $k(x) = 4\sqrt[3]{x}$
+?? 4*root(1,3)==4
+@@frq Advanced | Reflected curve
+The graph of $p$ starts at $(4, 3)$, goes left and down, and passes through $(0, -1)$. $p(x) = a\sqrt{b(x - h)} + k$ with $b = -1$.
+(a) [4] Find $p(x)$.
+>> $h = 4$, $k = 3$ || Read the start point. || M1A1
+>> $-1 = a\sqrt{-(0 - 4)} + 3$ || Substitute $(0, -1)$. || M1
+>> $p(x) = -2\sqrt{4 - x} + 3$ || $2a = -4$. || A1
+= $p(x) = -2\sqrt{4-x}+3$
+?? -2*sqrt(4)+3==-1
+
+@@page 10 | Solving radical equations | 2.10 | 3,5 | Equations | C
+Isolate the root, raise to a power, and check every answer.
+@@mcq First step
+What is the first step to solve $\sqrt{2x - 1} + 3 = 8$?
+* Subtract $3$ from both sides :: Isolate the radical before squaring.
+- Square both sides now :: This leaves a middle term with a root.
+- Divide by $2$ :: The $2$ is inside the root.
+- Add $1$ :: The $1$ is also inside.
+>> $\sqrt{2x - 1} = 5$ || Isolate the root.
+@@mcq Key idea
+Why must you check answers after squaring?
+* Squaring can create solutions that do not satisfy the original :: $a^2 = b^2$ allows $a = -b$.
+- Squaring loses solutions :: It adds them instead.
+- The calculator may be wrong :: The issue is in the algebra.
+- Roots are always negative :: The principal root is never negative.
+>> $3 = -3$ is false, but $9 = 9$ || Squaring hides the sign.
+@@mcq Common mistake
+How many solutions has $\sqrt{x + 2} = -4$?
+* None :: A square root is never negative.
+- One, $x = 14$ :: $\sqrt{16} = 4$, not $-4$.
+- Two :: A root has one value.
+- All $x \ge -2$ :: The equation is never true.
+>> $\sqrt{x+2} \ge 0$ || The left side cannot equal a negative number.
+@@frq Basic | One root
+(a) [3] Solve $3\sqrt{x + 5} - 2 = 10$.
+>> $\sqrt{x + 5} = 4$ || Add $2$ and divide by $3$. || M1
+>> $x + 5 = 16$ || Square both sides. || M1
+>> $x = 11$, which checks: $3(4) - 2 = 10$ || Substitute back. || A1
+= $x = 11$
+?? solve(3*sqrt(x+5)-12,x)==[11]
+(b) [3] Solve $\sqrt[3]{2x - 7} + 8 = 11$.
+>> $\sqrt[3]{2x - 7} = 3$ || Subtract $8$. || M1
+>> $2x - 7 = 27$ || Cube both sides. || M1
+>> $x = 17$ || Add $7$, then halve. || A1
+= $x = 17$
+?? 2*17-7==27
+@@frq On-level | Check the answers
+(a) [4] Solve $\sqrt{x + 3} = x - 3$.
+>> $x + 3 = x^2 - 6x + 9$ || Square both sides. || M1
+>> $x^2 - 7x + 6 = 0$, so $(x - 1)(x - 6) = 0$ || Move every term to one side and factor. || M1A1
+>> $x = 6$ only; $x = 1$ gives $2 = -2$ || Check both in the original. || R1
+= $x = 6$
+?? solve(sqrt(x+3)-x+3,x)==[6]
+@@frq Advanced | Two roots
+(a) [5] Solve $\sqrt{2x + 3} - \sqrt{x + 1} = 1$.
+>> $2x + 3 = 1 + 2\sqrt{x + 1} + x + 1$ || Write $\sqrt{2x+3} = 1 + \sqrt{x+1}$, then square. || M1
+>> $x + 1 = 2\sqrt{x + 1}$ || Collect the other terms. || M1
+>> $(x + 1)^2 = 4(x + 1)$ || Square again. || M1
+>> $(x + 1)(x - 3) = 0$ || Factor out $x + 1$. || A1
+>> $x = -1$ and $x = 3$ both check || Substitute each into the original. || A1
+= $x = -1$ or $x = 3$
+?? sorted(solve(sqrt(2*x+3)-sqrt(x+1)-1,x))==[-1,3]
+
+@@page 11 | Radical inequalities | 2.11 | 10 | Equations | C
+Solve the inequality and keep inside the domain.
+@@mcq First step
+Before solving $\sqrt{x - 3} < 5$, what must you record?
+* The domain $x \ge 3$ :: The radicand cannot be negative.
+- That $x < 5$ :: The root equals less than $5$, not $x$.
+- That $x$ is positive :: Only $x - 3 \ge 0$ matters.
+- Nothing :: The domain limits the answer.
+>> $x - 3 \ge 0$ || Domain first.
+@@mcq Common mistake
+What is the solution of $\sqrt{x - 3} < 5$?
+* $3 \le x < 28$ :: Square to get $x < 28$ and keep $x \ge 3$.
+- $x < 28$ :: This includes values where the root is undefined.
+- $x < 8$ :: The $5$ must be squared.
+- $x \ge 3$ :: This ignores the inequality.
+>> $0 \le x - 3 < 25$ || Combine the domain and the squared inequality.
+@@mcq Key idea
+What is the solution of $\sqrt{x} > -1$?
+* $x \ge 0$ :: Every defined root is greater than $-1$.
+- $x > 1$ :: Do not square a negative right side.
+- No solution :: Roots are never negative, so all qualify.
+- All real $x$ :: Negative $x$ is not in the domain.
+>> $\sqrt{x} \ge 0 > -1$ || True on the whole domain.
+@@frq Basic | Square both sides
+(a) [3] Solve $5\sqrt{x + 2} > 20$.
+>> $\sqrt{x + 2} > 4$ || Divide by $5$. || M1
+>> $x + 2 > 16$ || Square both sides; both are positive. || M1
+>> $x > 14$ || This also satisfies $x \ge -2$. || A1
+= $x > 14$
+?? 5*sqrt(15+2)>20 and not 5*sqrt(13+2)>20
+@@frq On-level | Keep the domain
+(a) [3] Solve $2\sqrt{x + 6} \le 10$.
+>> $\sqrt{x + 6} \le 5$ || Divide by $2$. || M1
+>> $x \le 19$ || Square: $x + 6 \le 25$. || A1
+>> $-6 \le x \le 19$ || Include the domain $x \ge -6$. || A1
+= $-6 \le x \le 19$
+?? 2*sqrt(19+6)==10
+(b) [3] Use a calculator graph to solve $\sqrt{2x + 1} \ge x - 1$.
+>> Graph $y = \sqrt{2x + 1}$ and $y = x - 1$ and find the intersection || They meet at $x = 4$. || M1
+>> The root graph is above on $-\tfrac12 \le x \le 4$ || Include the start of the domain. || A1A1
+= $-\dfrac12 \le x \le 4$
+?? solve(sqrt(2*x+1)-x+1,x)==[4]
+@@frq Advanced | Cube root
+(a) [4] Solve $\sqrt[3]{x + 2} \ge -3$ and $\sqrt[3]{x+2} < 2$ together.
+>> $x + 2 \ge -27$ || Cube the first inequality; the order stays. || M1
+>> $x \ge -29$ || Subtract $2$. || A1
+>> $x + 2 < 8$, so $x < 6$ || Cube the second inequality. || M1
+>> $-29 \le x < 6$ || Combine the two. || A1
+= $-29 \le x < 6$
+?? (-29+2)==-27 and (6+2)==8
+
+@@page 12 | Vertical and horizontal line tests | 2.12 | | Inverses | NC
+Test a graph for a function and for a one-to-one function.
+@@mcq Key idea
+What does the vertical line test check?
+* Whether the graph is a function :: Each input has at most one output.
+- Whether it has an inverse function :: That is the horizontal line test.
+- Whether it is continuous :: Continuity is something else.
+- Whether it is increasing :: A test line cannot show that.
+>> One $x$, one $y$ || A vertical line must not meet the graph twice.
+@@mcq Conclusion
+Which function passes the horizontal line test?
+* $y = x^3$ :: Each output comes from only one input.
+- $y = x^2$ :: $2$ and $-2$ give the same output.
+- $y = |x|$ :: Two inputs give each positive output.
+- $y = 4$ :: Every input gives the same output.
+>> $x^3$ always increases || So no horizontal line meets it twice.
+@@mcq Common mistake
+A function fails the horizontal line test. What follows?
+* Its inverse is not a function :: Swapping inputs and outputs gives two outputs for one input.
+- It is not a function :: It may still pass the vertical test.
+- It has no inverse relation :: The relation can always be swapped.
+- It is linear :: Non-horizontal lines pass.
+>> Two inputs share an output || The reversed relation is not single valued.
+@@frq Basic | Apply the tests
+Consider $y = x^2 - 4$.
+
+[[plot -5 5 -6 8 | 1,0,-4]]
+(a) [2] Is it a function? Is its inverse a function? Explain.
+>> Yes, it passes the vertical line test || No vertical line meets the graph twice. || R1
+>> The inverse is not a function || Some horizontal lines meet it twice. || R1
+= Function, but the inverse is not a function
+?? (-3)**2-4==3**2-4
+@@frq On-level | Ordered pairs
+$R = \{(1, 4), (2, 5), (3, 4), (4, 7)\}$
+(a) [2] Is $R$ a function? Is its inverse a function?
+>> $R$ is a function || No $x$-value repeats. || R1
+>> The inverse is not || The $y$-value $4$ appears twice. || R1
+= $R$ is a function; its inverse is not
+?? len(set([1,2,3,4]))==4 and len(set([4,5,4,7]))<4
+(b) [2] Remove one pair so that the inverse is also a function.
+>> Remove $(1, 4)$ || The two pairs with output $4$ cannot both stay. || M1
+>> $\{(2, 5), (3, 4), (4, 7)\}$ || Every output is now different. || A1
+= Remove $(1,4)$ or $(3,4)$
+?? len(set([5,4,7]))==3
+@@frq Advanced | Parameters
+(a) [3] For which values of $k$ is $f(x) = kx + 3$ one-to-one? Explain.
+>> If $k \ne 0$, the graph is a sloping line || It meets each horizontal line once. || M1
+>> If $k = 0$, $f(x) = 3$ for every $x$ || It fails the horizontal line test. || M1
+>> $k \ne 0$ || State the condition. || A1
+= All $k \ne 0$
+?? solve(k*x+3-5,x)==[2/k]
+
+@@page 13 | Finding inverse functions | 2.13 | 3,12 | Inverses | NC
+Swap x and y, solve for y, and restrict the domain when needed.
+@@mcq First step
+What is the first step to find the inverse of $y = 2x - 5$?
+* Swap $x$ and $y$ :: The inverse reverses inputs and outputs.
+- Solve $2x - 5 = 0$ :: That gives a zero, not an inverse.
+- Take $\dfrac{1}{2x - 5}$ :: That is the reciprocal.
+- Change the signs :: That gives $-f(x)$.
+>> $x = 2y - 5$ || Swap, then solve for $y$.
+@@mcq Common mistake
+What is the inverse of $f(x) = x + 7$?
+* $f^{-1}(x) = x - 7$ :: Subtraction undoes addition.
+- $f^{-1}(x) = \dfrac{1}{x + 7}$ :: $f^{-1}$ is not a reciprocal.
+- $f^{-1}(x) = -x - 7$ :: That negates $f$.
+- $f^{-1}(x) = 7 - x$ :: The order of subtraction matters.
+>> $f(f^{-1}(x)) = (x - 7) + 7 = x$ || Check by composing.
+@@mcq Key idea
+How do the domain of $f$ and range of $f^{-1}$ compare?
+* They are equal :: Inputs of $f$ become outputs of $f^{-1}$.
+- They are opposites :: Signs are not involved.
+- They are unrelated :: The inverse reverses the pairs.
+- The range is always bigger :: They are the same set.
+>> $(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$ || Coordinates swap.
+@@frq Basic | Linear
+(a) [3] Find the inverse of $f(x) = \dfrac{3x - 4}{2}$.
+>> $x = \dfrac{3y - 4}{2}$ || Swap $x$ and $y$. || M1
+>> $2x = 3y - 4$ || Multiply by $2$. || M1
+>> $f^{-1}(x) = \dfrac{2x + 4}{3}$ || Solve for $y$. || A1
+= $f^{-1}(x) = \dfrac{2x+4}{3}$
+?? simplify((3*((2*x+4)/3)-4)/2-x)==0
+@@frq On-level | Square root
+Let $f(x) = \sqrt{x - 5}$ for $x \ge 5$.
+(a) [3] Find $f^{-1}(x)$.
+>> $x = \sqrt{y - 5}$ || Swap. || M1
+>> $x^2 = y - 5$ || Square both sides. || M1
+>> $f^{-1}(x) = x^2 + 5$, $x \ge 0$ || The domain is the range of $f$. || A1
+= $f^{-1}(x) = x^2 + 5$, $x \ge 0$
+?? sqrt(3**2+5-5)==3
+(b) [2] Write down the range of $f$ and of $f^{-1}$.
+>> Range of $f$: $y \ge 0$ || A square root is never negative. || A1
+>> Range of $f^{-1}$: $y \ge 5$ || It is the domain of $f$. || A1
+= $y \ge 0$ and $y \ge 5$
+?? sqrt(5-5)==0
+@@frq Advanced | Restrict the domain
+$g(x) = (x - 2)^2 + 1$
+(a) [2] Explain why $g$ has no inverse function on all real numbers, and give a restriction.
+>> $g(1) = g(3) = 2$ || Two inputs share an output. || R1
+>> Restrict to $x \ge 2$ || This keeps one side of the vertex. || A1
+= Not one-to-one; take $x \ge 2$
+?? (1-2)**2+1==(3-2)**2+1
+(b) [3] Find the inverse for your restriction.
+>> $x = (y - 2)^2 + 1$ || Swap. || M1
+>> $y - 2 = \sqrt{x - 1}$ || Take the positive root since $y \ge 2$. || M1
+>> $g^{-1}(x) = 2 + \sqrt{x - 1}$, $x \ge 1$ || Add $2$. || A1
+= $g^{-1}(x) = 2 + \sqrt{x-1}$
+?? (2+sqrt(10-1)-2)**2+1==10
+
+@@page 14 | Graphing an inverse | 2.14 | 12,13 | Inverses | NC
+Reflect a graph in the line y = x.
+@@mcq Key idea
+The graph of $f^{-1}$ is the reflection of $f$ in which line?
+* $y = x$ :: Reflection there swaps the coordinates.
+- The $x$-axis :: That changes the sign of $y$.
+- The $y$-axis :: That changes the sign of $x$.
+- $y = -x$ :: That swaps and negates.
+>> $(a, b) \to (b, a)$ || Swapping coordinates.
+@@mcq Conclusion
+The point $(2, -5)$ is on $f$. Which point is on $f^{-1}$?
+* $(-5, 2)$ :: The coordinates swap.
+- $(-2, 5)$ :: Signs do not change.
+- $\left(\tfrac12, -\tfrac15\right)$ :: These are reciprocals.
+- $(5, -2)$ :: This negates the swapped pair.
+>> $f(2) = -5$ so $f^{-1}(-5) = 2$ || Swap.
+@@mcq Common mistake
+Where do the graphs of $f$ and $f^{-1}$ often meet?
+* On the line $y = x$ :: A point there is its own mirror image.
+- At the $y$-axis :: Only special cases.
+- At $(0, 0)$ only :: Other points are possible.
+- They never meet :: Lines like $2x - 4$ show they can.
+>> $f(a) = a$ means $f^{-1}(a) = a$ || Fixed points lie on $y = x$.
+@@frq Basic | Points
+The graph of $f$ passes through $(-4, 9)$, $(0, 2)$, $(2, 0)$ and $(5, -2)$.
+(a) [2] Write four points on $f^{-1}$.
+>> Swap each pair || Reverse the coordinates. || M1
+>> $(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$ || The new points. || A1
+= $(9,-4)$, $(2,0)$, $(0,2)$, $(-2,5)$
+?? [(b,a) for a,b in [(-4,9),(0,2),(2,0),(5,-2)]]==[(9,-4),(2,0),(0,2),(-2,5)]
+(b) [2] Find $f^{-1}(0)$ and $f(f^{-1}(9))$.
+>> $f^{-1}(0) = 2$ || $f(2) = 0$. || A1
+>> $f(f^{-1}(9)) = 9$ || A function undoes its inverse. || A1
+= $2$ and $9$
+?? 2==2
+@@frq On-level | Sketch a line
+(a) [3] Sketch $f(x) = 2x - 4$ and its inverse on the same axes.
+
+[[plot -6 8 -6 8 | grid]]
+>> $f$ goes through $(0, -4)$ and $(2, 0)$ || Plot two points. || M1
+>> $f^{-1}$ goes through $(-4, 0)$ and $(0, 2)$ || Swap coordinates. || M1
+>> [[plot -6 8 -6 8 | line 2,-4 | line 0.5,2 | dash 1,0 | @ 4,4]] || The dashed line is $y = x$. || A1
+= Lines $y = 2x - 4$ and $y = \tfrac12x + 2$, meeting at $(4, 4)$
+?? solve(2*x-4-x,x)==[4] and solve(x/2+2-x,x)==[4]
+@@frq Advanced | A root graph
+$f(x) = \sqrt{x - 1}$
+(a) [4] Sketch $f$ and $f^{-1}$, and state the domain of $f^{-1}$.
+
+[[plot -1 8 -1 8 | grid]]
+>> $f$ starts at $(1, 0)$ and passes through $(5, 2)$ || Plot points of $f$. || M1
+>> $f^{-1}(x) = x^2 + 1$ for $x \ge 0$ || Its points are $(0, 1)$ and $(2, 5)$. || M1A1
+>> Domain $x \ge 0$ [[plot -1 8 -1 8 | root 1,1,0 | par 1,0 ; 1,0,1 ; 0 2.65 | dash 1,0]] || It is the range of $f$. || A1
+= $f^{-1}(x) = x^2 + 1$ on $x \ge 0$
+?? sqrt((3)**2+1-1)==3
+
+@@page 15 | Composite functions | 2.15 | 13 | Inverses | NC
+Apply one function after another and use it to test inverses.
+@@mcq Key idea
+What does $(f \circ g)(x)$ mean?
+* $f(g(x))$ :: Apply $g$ first, then $f$.
+- $g(f(x))$ :: This is $g \circ f$.
+- $f(x) \cdot g(x)$ :: A circle is not multiplication.
+- $f(x) + g(x)$ :: This is a sum.
+>> $(f \circ g)(x) = f(g(x))$ || Work from the inside out.
+@@mcq Common mistake
+$f(x) = x + 1$ and $g(x) = x^2$. What is $g(f(2))$?
+* $9$ :: $f(2) = 3$, and $3^2 = 9$.
+- $5$ :: This is $f(g(2))$.
+- $12$ :: This multiplies the two.
+- $7$ :: This adds them.
+>> $g(3) = 9$ || Inside first.
+?? (2+1)**2==9
+@@mcq Conclusion
+How do you verify that $f$ and $g$ are inverses?
+* Show $f(g(x)) = x$ and $g(f(x)) = x$ :: Each undoes the other.
+- Show $f(x) g(x) = 1$ :: That tests reciprocals.
+- Show $f(x) + g(x) = 0$ :: That tests opposites.
+- Show $f(0) = g(0)$ :: One value proves nothing.
+>> Both composites give $x$ || This is the identity function.
+@@frq Basic | Evaluate
+$g(x) = \sqrt{x^2 + 4}$
+(a) [2] Find $g(-2)$ and $g(1)$.
+>> $g(-2) = \sqrt{8} = 2\sqrt2$ || Square first. || A1
+>> $g(1) = \sqrt{5}$ || $1 + 4 = 5$. || A1
+= $2\sqrt2$ and $\sqrt{5}$
+?? sqrt((-2)**2+4)==2*sqrt(2) and sqrt(5)**2==5
+(b) [2] Find $g(2x)$.
+>> $\sqrt{(2x)^2 + 4}$ || Replace $x$ with $2x$. || M1
+>> $2\sqrt{x^2 + 1}$ || $4x^2 + 4 = 4(x^2 + 1)$. || A1
+= $2\sqrt{x^2+1}$
+?? simplify(sqrt((2*x)**2+4)-2*sqrt(x**2+1))==0
+(c) [2] Find $g(x - 3)$.
+>> $\sqrt{(x - 3)^2 + 4}$ || Replace $x$ with $x - 3$. || M1
+>> $\sqrt{x^2 - 6x + 13}$ || Expand the square. || A1
+= $\sqrt{x^2-6x+13}$
+?? expand((x-3)**2+4)==x**2-6*x+13
+@@frq On-level | From a table
+| $x$ ¦ $-3$ ¦ $1$ ¦ $3$ ¦ $6$ |
+| $f(x)$ ¦ $6$ ¦ $3$ ¦ $-3$ ¦ $1$ |
+| $g(x)$ ¦ $1$ ¦ $4$ ¦ $6$ ¦ $-5$ |
+(a) [2] Find $f(1)$ and $g(f(1))$.
+>> $f(1) = 3$ || Read the table. || A1
+>> $g(3) = 6$ || Feed the output into $g$. || A1
+= $3$ and $6$
+?? {1:4,3:6}[{1:3}[1]]==6
+(b) [2] Find $g^{-1}(4)$ and $f(g^{-1}(1))$.
+>> $g^{-1}(4) = 1$ || Read $g$ backwards: $g(1) = 4$. || A1
+>> $f(g^{-1}(1)) = f(-3) = 6$ || $g(-3) = 1$, so $g^{-1}(1) = -3$. || A1
+= $1$ and $6$
+?? {4:1,1:-3}[1]==-3
+@@frq Advanced | Verify
+$f(x) = 3x - 5$ and $g(x) = \dfrac{x + 5}{3}$
+(a) [4] Use composition to show that $f$ and $g$ are inverses.
+>> $f(g(x)) = 3\left(\dfrac{x + 5}{3}\right) - 5$ || Put $g(x)$ into $f$. || M1
+>> $= x + 5 - 5 = x$ || The $3$ cancels. || A1
+>> $g(f(x)) = \dfrac{(3x - 5) + 5}{3}$ || Put $f(x)$ into $g$. || M1
+>> $= x$, so $f$ and $g$ are inverses || Both composites are the identity. || R1
+= $f(g(x)) = g(f(x)) = x$
+?? simplify(3*((x+5)/3)-5-x)==0 and simplify(((3*x-5)+5)/3-x)==0

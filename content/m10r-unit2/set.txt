@@ -1,0 +1,156 @@
+@@mcq 1 | Key idea
+Which is $\sqrt[3]{-64}$?
+* $-4$ :: $(-4)^3 = -64$.
+- $4$ :: That cubes to $+64$.
+- $-8$ :: $-8$ squared is $64$, not cubed.
+- Not real :: Odd roots of negatives are real.
+>> $(-4)^3 = -64$ || Check by cubing.
+?? (-4)**3==-64
+@@mcq 2 | Common mistake
+What is $25^{3/2}$?
+* $125$ :: $(\sqrt{25})^3 = 5^3$.
+- $37.5$ :: This multiplies by $\tfrac32$.
+- $15$ :: $5 \times 3$ is not $5^3$.
+- $50$ :: This doubles.
+>> $5^3 = 125$ || Root then power.
+?? 25**R(3,2)==125
+@@mcq 6 | Conclusion
+Which is equal to $\sqrt{50} - \sqrt{8}$?
+* $3\sqrt{2}$ :: $5\sqrt2 - 2\sqrt2$.
+- $\sqrt{42}$ :: Roots do not subtract under one sign.
+- $7\sqrt{2}$ :: This adds.
+- $3$ :: The $\sqrt2$ remains.
+>> $5\sqrt2 - 2\sqrt2 = 3\sqrt2$ || Simplify then subtract.
+?? sqrt(50)-sqrt(8)==3*sqrt(2)
+@@mcq 7 | First step
+What is the range of $y = \sqrt{x} - 2$?
+* $y \ge -2$ :: The smallest value of $\sqrt x$ is $0$.
+- $y \ge 0$ :: The graph is shifted down.
+- $y \le -2$ :: The root increases.
+- All real $y$ :: It starts at $-2$.
+>> $\sqrt{x} \ge 0$, so $y \ge -2$ || Shift the range.
+@@mcq 12 | Key idea
+Which relation has an inverse that is a function?
+* $y = 3x + 1$ :: It passes the horizontal line test.
+- $y = x^2$ :: Two inputs give the same output.
+- $y = |x - 1|$ :: It fails the horizontal test.
+- $y = 7$ :: Every input gives $7$.
+>> A sloping line is one-to-one || No output repeats.
+@@mcq 13 | Common mistake
+$f(x) = \dfrac{x}{4} - 1$. What is $f^{-1}(x)$?
+* $4x + 4$ :: Swap: $x = \tfrac y4 - 1$, so $y = 4(x + 1)$.
+- $4x - 1$ :: Add $1$ before multiplying by $4$.
+- $\dfrac{4}{x} + 1$ :: That takes a reciprocal.
+- $4x + 1$ :: The $1$ must also be multiplied by $4$.
+>> $x + 1 = \dfrac{y}{4}$, so $y = 4x + 4$ || Add $1$, then multiply by $4$.
+?? simplify((4*x+4)/4-1-x)==0
+@@mcq 15 | Conclusion
+$f(x) = 2x$ and $g(x) = x - 3$. What is $f(g(5))$?
+* $4$ :: $g(5) = 2$, then $f(2) = 4$.
+- $7$ :: This is $g(f(5))$.
+- $20$ :: This multiplies.
+- $12$ :: This adds.
+>> $f(2) = 4$ || Inside first.
+?? 2*(5-3)==4
+@@frq 2,4 | On-level | Rational exponents
+(a) [3] Evaluate $8^{2/3} \cdot 4^{-1/2}$.
+>> $8^{2/3} = 4$ || Cube root then square. || M1
+>> $4^{-1/2} = \dfrac12$ || Reciprocal of the root. || A1
+>> $2$ || Multiply. || A1
+= $2$
+?? 8**R(2,3)*4**R(-1,2)==2
+(b) [3] Simplify $\dfrac{x^{3/4}\, x^{1/2}}{x^{1/4}}$, $x > 0$.
+>> $x^{3/4 + 1/2}$ || Add exponents in the top. || M1
+>> $x^{5/4 - 1/4}$ || Subtract exponents. || M1
+>> $x$ || $\tfrac44 = 1$. || A1
+= $x$
+?? R(3,4)+R(1,2)-R(1,4)==1
+@@frq 5,6 | On-level | Radicals
+(a) [3] Simplify $\sqrt{12} \cdot \sqrt{27} - \sqrt{20} \cdot \sqrt{5}$.
+>> $\sqrt{324} - \sqrt{100}$ || Multiply under one root. || M1
+>> $18 - 10$ || Take the roots. || A1
+>> $8$ || Subtract. || A1
+= $8$
+?? sqrt(12)*sqrt(27)-sqrt(20)*sqrt(5)==8
+(b) [4] Rationalize $\dfrac{12}{5 - \sqrt{7}}$.
+>> $\dfrac{12}{5 - \sqrt7} \cdot \dfrac{5 + \sqrt7}{5 + \sqrt7}$ || Use the conjugate. || M1
+>> $\dfrac{12(5 + \sqrt7)}{25 - 7}$ || Difference of squares. || M1A1
+>> $\dfrac{10 + 2\sqrt{7}}{3}$ || Divide $12$ and $18$ by $6$. || A1
+= $\dfrac{10 + 2\sqrt7}{3}$
+?? abs(N(12/(5-sqrt(7))-(10+2*sqrt(7))/3))<1e-12
+@@frq 7,8 | On-level | A transformed root
+$g(x) = -\sqrt{x - 2} + 3$
+(a) [2] State the domain and range.
+>> Domain $x \ge 2$ || Radicand at least $0$. || A1
+>> Range $y \le 3$ || The root is subtracted. || A1
+= $x \ge 2$, $y \le 3$
+?? -sqrt(2-2)+3==3
+(b) [2] Sketch $g$.
+
+[[plot 0 12 -2 5 | grid]]
+>> Start at $(2, 3)$ and go down to the right || Reflected root. || M1
+>> [[plot 0 12 -2 5 | root -1,2,3 | @ 2,3 3,2 6,1 11,0]] || Pass through $(3, 2)$, $(6, 1)$, $(11, 0)$. || A1
+= Curve from $(2,3)$ through $(6,1)$
+?? -sqrt(11-2)+3==0
+@@frq 10 | On-level | A radical equation
+(a) [4] Solve $\sqrt{3x + 4} = x$.
+>> $3x + 4 = x^2$ || Square. || M1
+>> $(x - 4)(x + 1) = 0$ || Rearrange and factor. || M1A1
+>> $x = 4$; reject $x = -1$ since $\sqrt{1} \ne -1$ || Check each. || R1
+= $x = 4$
+?? solve(sqrt(3*x+4)-x,x)==[4]
+@@frq 13,14 | On-level | An inverse
+$f(x) = 3x - 6$
+(a) [2] Find $f^{-1}(x)$.
+>> $x = 3y - 6$ || Swap. || M1
+>> $f^{-1}(x) = \dfrac{x + 6}{3}$ || Solve for $y$. || A1
+= $f^{-1}(x) = \dfrac{x+6}{3}$
+?? simplify(3*(x+6)/3-6-x)==0
+(b) [2] Where do the graphs of $f$ and $f^{-1}$ meet?
+>> $3x - 6 = x$ || They meet on $y = x$. || M1
+>> $(3, 3)$ || $2x = 6$. || A1
+= $(3, 3)$
+?? solve(3*x-6-x,x)==[3]
+@@frq 10,11 | On-level | Root inequality
+(a) [3] Solve $\sqrt{5 - x} \ge 2$.
+>> $5 - x \ge 4$ || Square both sides. || M1
+>> $x \le 1$ || Subtract $5$ and divide by $-1$. || A1
+>> This lies inside the domain $x \le 5$ || Check the domain. || R1
+= $x \le 1$
+?? sqrt(5-1)==2
+@@frq 1,9,13 | Multistage | A cube root function
+$f(x) = \sqrt[3]{x - 1}$
+(a) [2] Find $f(9)$ and $f(-7)$.
+>> $f(9) = 2$ || $\sqrt[3]{8} = 2$. || A1
+>> $f(-7) = -2$ || $\sqrt[3]{-8} = -2$. || A1
+= $2$ and $-2$
+?? root(8,3)==2 and (-2)**3==-8
+(b) [3] Find $f^{-1}(x)$.
+>> $x = \sqrt[3]{y - 1}$ || Swap. || M1
+>> $x^3 = y - 1$ || Cube both sides. || M1
+>> $f^{-1}(x) = x^3 + 1$ || Add $1$. || A1
+= $f^{-1}(x) = x^3 + 1$
+?? root(2**3+1-1,3)==2
+(c) [2] Find $f^{-1}(2)$ and explain its link with part (a).
+>> $f^{-1}(2) = 9$ || $2^3 + 1$. || A1
+>> It matches $f(9) = 2$ || The inverse reverses the pair. || R1
+= $9$
+?? 2**3+1==9
+@@frq 5,8,15 | Multistage | A skid length
+The speed $s$ (mph) of a car from a skid of length $d$ (feet) is $s = \sqrt{24d}$.
+(a) [2] Find $s$ when $d = 54$.
+>> $s = \sqrt{24 \times 54} = \sqrt{1296}$ || Put $d = 54$ into the formula. || M1
+>> $36$ mph || Take the root. || A1
+= $36$ mph
+?? sqrt(24*54)==36
+(b) [3] Find $d$ when $s = 60$.
+>> $60 = \sqrt{24d}$ || Set the speed. || M1
+>> $3600 = 24d$ || Square both sides. || M1
+>> $d = 150$ feet || Divide by $24$. || A1
+= $150$ feet
+?? sqrt(24*150)==60
+(c) [2] Explain how doubling $d$ changes $s$.
+>> $\sqrt{24 \cdot 2d} = \sqrt{2}\sqrt{24d}$ || Factor out the $2$. || M1
+>> $s$ is multiplied by $\sqrt{2}$ || Not doubled. || R1
+= Multiplied by $\sqrt2$
+?? sqrt(48)==sqrt(2)*sqrt(24)

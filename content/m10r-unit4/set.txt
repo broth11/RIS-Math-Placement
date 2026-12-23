@@ -1,0 +1,127 @@
+@@mcq 1 | Key idea
+Which equals $\sin 30^\circ$?
+* $\dfrac12$ :: The side opposite $30^\circ$ is half the hypotenuse.
+- $\dfrac{\sqrt3}{2}$ :: That is $\cos 30^\circ$.
+- $\dfrac{1}{\sqrt3}$ :: That is $\tan 30^\circ$.
+- $1$ :: That is $\sin 90^\circ$.
+>> Triangle with sides $1$, $\sqrt3$, $2$ || Opposite is $1$, hypotenuse $2$.
+?? sin(pi/6)==R(1,2)
+@@mcq 2 | Common mistake
+A leg next to a $25^\circ$ angle is $7$. Which is the opposite leg?
+* $7\tan 25^\circ$ :: Opposite $=$ adjacent $\times \tan$.
+- $\dfrac{7}{\tan 25^\circ}$ :: That divides by tangent.
+- $7\sin 25^\circ$ :: That needs the hypotenuse.
+- $7\cos 25^\circ$ :: That gives an adjacent side from a hypotenuse.
+>> $\tan 25^\circ = \dfrac{x}{7}$ || Multiply by $7$.
+@@mcq 3 | Conclusion
+If $\sin\theta = 0.5$ and $\theta$ is acute, then $\theta =$
+* $30^\circ$ :: $\sin^{-1}(0.5)$.
+- $60^\circ$ :: That is $\sin^{-1}(0.866)$.
+- $45^\circ$ :: $\sin 45^\circ = 0.707$.
+- $50^\circ$ :: The ratio is not the angle.
+>> $\theta = \sin^{-1}(0.5)$ || Use the inverse.
+?? asin(R(1,2))==pi/6
+@@mcq 5 | First step
+An angle of elevation is $40^\circ$ from $20$ m away. The height is
+* $20\tan 40^\circ$ :: Height over distance.
+- $20\sin 40^\circ$ :: The distance is not the hypotenuse.
+- $\dfrac{20}{\tan 40^\circ}$ :: The ratio is inverted.
+- $20\cos 40^\circ$ :: This is not the height.
+>> $\tan 40^\circ = \dfrac{h}{20}$ || Opposite over adjacent.
+@@mcq 7 | Key idea
+The bearing due west is
+* $270^\circ$ :: Three quarters of a turn clockwise.
+- $090^\circ$ :: That is east.
+- $180^\circ$ :: That is south.
+- $360^\circ$ :: That is north.
+>> Clockwise from north || $270^\circ$.
+@@mcq 4 | Common mistake
+In an isosceles triangle with legs $9$ and vertex angle $50^\circ$, the half base is
+* $9\sin 25^\circ$ :: The altitude halves the angle.
+- $9\sin 50^\circ$ :: The angle must be halved.
+- $9\cos 25^\circ$ :: That gives the height.
+- $18\sin 25^\circ$ :: That is the full base.
+>> $\sin 25^\circ = \dfrac{x}{9}$ || Right triangle.
+@@mcq 8 | Conclusion
+The angle between a vertical pole and level ground is
+* $90^\circ$ :: A vertical line is perpendicular to the plane.
+- $0^\circ$ :: That is a line in the plane.
+- $45^\circ$ :: This is not vertical.
+- $180^\circ$ :: That is a straight line.
+>> Perpendicular to the plane || Projection is a point.
+@@frq 1,2 | On-level | Solve with one angle
+A right triangle has an angle of $34^\circ$ and hypotenuse $16$.
+(a) [4] Find both legs.
+>> $a = 16\sin 34^\circ = 8.95$ || Opposite side. || M1A1
+>> $b = 16\cos 34^\circ = 13.3$ || Adjacent side. || M1A1
+= $8.95$ and $13.3$
+?? near(16*sin(rad(34)),8.95) and near(16*cos(rad(34)),13.3)
+@@frq 1,3 | On-level | Find angles
+A right triangle has legs $5$ and $12$.
+(a) [4] Find the hypotenuse and the smallest angle.
+>> $\sqrt{25 + 144} = 13$ || Pythagoras. || M1A1
+>> $\tan^{-1}\left(\dfrac{5}{12}\right) = 22.6^\circ$ || Smallest angle is opposite $5$. || M1A1
+= $13$ and $22.6^\circ$
+?? near(deg(atan(R(5,12))),22.6)
+@@frq 4 | On-level | A rhombus
+A rhombus has diagonals $16$ cm and $12$ cm.
+(a) [4] Find a side and an interior angle.
+>> $\sqrt{8^2 + 6^2} = 10$ cm || Half diagonals form a right triangle. || M1A1
+>> $2\tan^{-1}\left(\dfrac{6}{8}\right) = 73.7^\circ$ || Diagonals bisect the angles. || M1A1
+= $10$ cm, $73.7^\circ$
+?? near(2*deg(atan(R(6,8))),73.7)
+@@frq 5,6 | On-level | A kite
+A kite string is $70$ m long and makes $48^\circ$ with the ground. The hand holding it is $1.2$ m above ground.
+(a) [3] Find the height of the kite.
+>> $70\sin 48^\circ = 52.02$ m above the hand || Right triangle. || M1
+>> $52.02 + 1.2$ || Add the hand height. || M1
+>> $53.2$ m || Round. || A1
+= $53.2$ m
+?? near(70*sin(rad(48))+1.2,53.2)
+@@frq 3,7 | On-level | A bearing
+A plane flies $90$ km east and then $40$ km south.
+(a) [4] Find its distance and bearing from the start.
+>> $\sqrt{90^2 + 40^2} = 98.5$ km || Pythagoras. || M1A1
+>> $\tan\theta = \dfrac{40}{90}$, $\theta = 24.0^\circ$ south of east || Angle from the east direction. || M1
+>> Bearing $090 + 24 = 114^\circ$ || Measure clockwise from north. || A1
+= $98.5$ km, $114^\circ$
+?? near(sqrt(9700),98.5) and near(90+deg(atan(R(4,9))),114)
+@@frq 8 | On-level | A cuboid
+A cuboid is $12$ cm by $5$ cm by $9$ cm high.
+(a) [4] Find the angle between the space diagonal and the base.
+>> Base diagonal $\sqrt{144 + 25} = 13$ cm || Pythagoras in the base. || M1A1
+>> $\tan\theta = \dfrac{9}{13}$ so $\theta = 34.7^\circ$ || Height over base diagonal. || M1A1
+= $34.7^\circ$
+?? near(deg(atan(R(9,13))),34.7)
+@@frq 2,3,6 | Multistage | A ramp
+A ramp of length $6$ m rises to a door $0.9$ m above the ground.
+(a) [2] Find the angle of the ramp.
+>> $\sin\theta = \dfrac{0.9}{6}$ || Opposite over hypotenuse. || M1
+>> $\theta = 8.63^\circ$ || Use inverse sine. || A1
+= $8.63^\circ$
+?? near(deg(asin(0.15)),8.63)
+(b) [2] Find the horizontal length.
+>> $\sqrt{6^2 - 0.9^2}$ || Pythagoras. || M1
+>> $5.93$ m || Work this out with the calculator in degree mode. || A1
+= $5.93$ m
+?? near(sqrt(36-0.81),5.93)
+(c) [3] A rule says the angle must be at most $5^\circ$. Find the length needed.
+>> $\sin 5^\circ = \dfrac{0.9}{L}$ || Use the maximum angle. || M1
+>> $L = \dfrac{0.9}{\sin 5^\circ}$ || Swap the unknown length and the trig ratio. || M1
+>> $10.3$ m || Work this out with the calculator in degree mode. || A1
+= $10.3$ m
+?? near(0.9/sin(rad(5)),10.3)
+@@frq 4,5,6 | Multistage | A regular hexagon
+A regular hexagonal garden has sides $6$ m.
+(a) [3] Find the area.
+>> Six equilateral triangles of side $6$ || Central angle $60^\circ$. || M1
+>> One area $\dfrac12(6)(6\sin 60^\circ) = 15.59$ m$^2$ || Height $6\sin60^\circ$. || A1
+>> Total $93.5$ m$^2$ || Multiply by $6$. || A1
+= $93.5$ m$^2$
+?? near(6*R(1,2)*6*6*sin(pi/3),93.5)
+(b) [3] A pole at the center is $4$ m high. Find the angle of elevation of its top from a corner.
+>> Distance from center to corner is $6$ m || Equilateral triangle. || M1
+>> $\tan\theta = \dfrac46$ || Height over distance. || M1
+>> $\theta = 33.7^\circ$ || Work this out with the calculator in degree mode. || A1
+= $33.7^\circ$
+?? near(deg(atan(R(4,6))),33.7)

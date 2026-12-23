@@ -17,9 +17,15 @@ const COURSES = {
     later: ['Exponential and Logarithmic Functions', 'Trigonometry']},
   'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
     later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},
+  'ap-precalculus': {name: 'AP Precalculus', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
+    later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
+  'ib-mai-sl': {name: 'IB MAI SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
+    later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
+  'ib-maa-sl': {name: 'IB MAA SL', based: 'Math 10 Regular', units: ['t1', 't2', 't3', 't4'], first: 5,
+    later: ['Exponential and Logarithmic Functions', 'Non-Right Triangle Trigonometry', 'Circular Functions', 'Sets, Venn Diagrams and Probability']},
 };
-const CLASSES = ['math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'AP Precalculus',
-  'AP Calculus AB or BC', 'AP Statistics', 'IB MAI SL', 'ib-mai-hl', 'IB MAA SL', 'ib-maa-hl'];
+const CLASSES = ['math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'ap-precalculus',
+  'AP Calculus AB or BC', 'AP Statistics', 'ib-mai-sl', 'ib-mai-hl', 'ib-maa-sl', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
 // A unit as one course sees it. Pages are renumbered (no) when some are left out; p.n stays fixed for links.
@@ -58,7 +64,7 @@ function html(t, P) {
   return t.split(/\n\s*\n/).filter(b => b.trim()).map(b => {
     b = b.trim();
     let m;
-    if ((m = b.match(/^\[\[(plot|venn|tree|normal) (.+)\]\]$/))) return `<figure class="fgw">${figure(m[1], m[2])}</figure>`;
+    if ((m = b.match(/^\[\[(plot|geo|venn|tree|normal) (.+)\]\]$/))) return `<figure class="fgw">${figure(m[1], m[2])}</figure>`;
     if ((m = b.match(/^\[\[desmos ([\w-]+)\]\]$/))) return `<div class="fig"><div class="dg" data-g="${m[1]}"><p class="nograph">Loading the Desmos graph…</p></div><div class="cap">${inline(P.graphs[m[1]].cap)}</div></div>`;
     if ((m = b.match(/^\[\[anim ([\w-]+) \| (.+)\]\]$/))) return `<div class="fig"><iframe class="anim" data-a="${m[1]}" title="Animation: ${esc(m[2])}" src="animations/${m[1]}.html?transparent&theme=${theme()}"></iframe><div class="cap">${inline(m[2])}</div></div>`;
     if (/^\[\[nl /.test(b) && /\]\]$/.test(b)) return numberLine(b.slice(5, -2));

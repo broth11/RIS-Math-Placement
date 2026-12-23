@@ -1,0 +1,599 @@
+@@page 1 | Direct and inverse variation | 3.01 | | Variation | C
+Tell direct variation from inverse variation using equations, tables and graphs.
+@@mcq Key idea
+Which equation shows inverse variation?
+* $y = \dfrac{6}{x}$ :: The product $xy$ is constant.
+- $y = 6x$ :: This is direct variation.
+- $y = x + 6$ :: This is neither.
+- $y = \dfrac{x}{6}$ :: This is direct variation with $k = \tfrac16$.
+>> $xy = 6$ || A constant product means inverse variation.
+@@mcq Common mistake
+A table has $(2, 12)$, $(3, 8)$, $(4, 6)$. What kind of variation is this?
+* Inverse :: Each product is $24$.
+- Direct :: The ratio $\tfrac yx$ changes.
+- Neither :: The products are equal.
+- Both :: A function cannot vary both ways here.
+>> $2 \cdot 12 = 3 \cdot 8 = 4 \cdot 6 = 24$ || Test the products.
+?? 2*12==3*8==4*6
+@@mcq Conclusion
+What shape is the graph of direct variation?
+* A straight line through the origin :: $y = kx$.
+- A curve with two branches :: That is inverse variation.
+- A parabola :: That is quadratic.
+- A line not through the origin :: Then $y = 0$ would not give $x = 0$.
+>> $y = kx$ gives $(0, 0)$ || A line through the origin.
+@@frq Basic | Classify
+Say whether each shows direct variation, inverse variation or neither.
+(a) [1] $xy = 10$
+>> Inverse || The product is constant. || A1
+= Inverse
+?? True
+(b) [1] $y = 4x$
+>> Direct || It has the form $y = kx$. || A1
+= Direct
+?? True
+(c) [1] $y = 3x + 2$
+>> Neither || The line does not pass through the origin. || A1
+= Neither
+?? 3*0+2!=0
+@@frq On-level | From a table
+| $x$ ¦ $1$ ¦ $2$ ¦ $4$ ¦ $5$ |
+| $y$ ¦ $20$ ¦ $10$ ¦ $5$ ¦ $4$ |
+(a) [2] Decide the type of variation and justify it.
+>> $1 \cdot 20 = 2 \cdot 10 = 4 \cdot 5 = 5 \cdot 4 = 20$ || Work out each product. || M1
+>> Inverse variation || The product $xy$ is constant. || R1
+= Inverse variation, $xy = 20$
+?? 1*20==2*10==4*5==5*4
+(b) [2] Find $y$ when $x = 8$.
+>> $y = \dfrac{20}{8}$ || Use $y = \tfrac{20}{x}$. || M1
+>> $y = \dfrac52$ || Simplify the fraction. || A1
+= $\dfrac52$
+?? R(20,8)==R(5,2)
+@@frq Advanced | Constant rates
+(a) [3] A job takes $6$ workers $10$ days. Assume workers and days vary inversely. How many days for $15$ workers?
+>> $k = 6 \times 10 = 60$ worker-days || The product is constant. || M1
+>> $d = \dfrac{60}{15}$ || Divide by the new number of workers. || M1
+>> $4$ days || State the answer. || A1
+= $4$ days
+?? 60/15==4
+
+@@page 2 | Inverse variation equations | 3.02 | 1 | Variation | C
+Find the constant and use the equation to predict.
+@@mcq First step
+$y$ varies inversely with $x$ and $y = 9$ when $x = 4$. What is $k$?
+* $36$ :: $k = xy$.
+- $\dfrac{9}{4}$ :: That is for direct variation.
+- $13$ :: Adding is not used.
+- $\dfrac49$ :: This is a quotient, not a product.
+>> $k = 4 \times 9 = 36$ || Multiply the pair.
+@@mcq Common mistake
+$x$ varies directly with $y$ and $y = 45$ when $x = 9$. Which equation is right?
+* $y = 5x$ :: $45 = 5 \times 9$.
+- $y = \dfrac{405}{x}$ :: That is inverse variation.
+- $y = x + 36$ :: A sum is not variation.
+- $y = \dfrac{x}{5}$ :: This gives $\tfrac95$ at $x = 9$.
+>> $\dfrac yx = 5$ || The ratio is constant.
+@@mcq Conclusion
+If $y$ varies inversely with $x$ and $x$ is doubled, what happens to $y$?
+* It is halved :: The product stays fixed.
+- It is doubled :: That is direct variation.
+- It decreases by $2$ :: The change is a factor, not a difference.
+- It stays the same :: Then the product would double.
+>> $y_2 = \dfrac{k}{2x} = \dfrac12 y_1$ || Substitute $2x$.
+@@frq Basic | Find and use
+$y$ varies inversely with $x$, and $y = 7$ when $x = 8$.
+(a) [2] Write an equation.
+>> $k = 8 \times 7 = 56$ || Multiply $x$ and $y$. || M1
+>> $y = \dfrac{56}{x}$ || Write the model. || A1
+= $y = \dfrac{56}{x}$
+?? 56/8==7
+(b) [2] Find $y$ when $x = 14$.
+>> $y = \dfrac{56}{14}$ || Substitute $x = 14$ into the model. || M1
+>> $y = 4$ || Work out $56 \div 14$. || A1
+= $4$
+?? 56/14==4
+@@frq On-level | Direct variation
+$x$ varies directly with $y$, and $y = 52$ when $x = 4$.
+(a) [2] Write an equation and find $y$ when $x = 30$.
+>> $y = 13x$ || $k = 52 \div 4 = 13$. || M1
+>> $y = 390$ || Replace $x$ with $30$. || A1
+= $y = 13x$; $y = 390$
+?? 13*30==390
+(b) [1] Describe the graph.
+>> A straight line through the origin with slope $13$ || Direct variation. || A1
+= Line through $(0,0)$, slope $13$
+?? 13*0==0
+@@frq Advanced | Gas law
+The volume $V$ of a gas varies inversely with pressure $P$. When $P = 120$ kPa, $V = 3$ L.
+(a) [3] Find $P$ when $V = 4.5$ L.
+>> $k = 120 \times 3 = 360$ || Find the constant. || M1
+>> $360 = P \times 4.5$ || Use $PV = k$. || M1
+>> $P = 80$ kPa || Divide by $4.5$. || A1
+= $80$ kPa
+?? 360/4.5==80
+(b) [2] What happens to $P$ if $V$ is tripled?
+>> $P = \dfrac{k}{3V}$ || Replace $V$ with $3V$. || M1
+>> $P$ is divided by $3$ || The product is fixed. || A1
+= $P$ becomes one third
+?? R(1,3)*3==1
+
+@@page 3 | Graphing the reciprocal function | 3.03 | 2 | Graphs | NC
+Graph $y = \dfrac{a}{x - h} + k$ and name its asymptotes, domain and range.
+@@mcq Key idea
+What is the vertical asymptote of $y = \dfrac{7}{x + 5} - 2$?
+* $x = -5$ :: The denominator is zero there.
+- $x = 5$ :: $x + 5 = 0$ gives $-5$.
+- $y = -2$ :: This is the horizontal one.
+- $x = 7$ :: The numerator does not set the asymptote.
+>> $x + 5 = 0$ || Set the denominator to zero.
+@@mcq Common mistake
+What is the horizontal asymptote of $y = \dfrac{7}{x + 5} - 2$?
+* $y = -2$ :: The fraction approaches $0$.
+- $y = 7$ :: The numerator is not the value approached.
+- $y = 0$ :: The $-2$ shifts the graph down.
+- $y = -5$ :: This comes from the denominator.
+>> $\dfrac{7}{x+5} \to 0$ so $y \to -2$ || As $x$ grows.
+@@mcq Conclusion
+In $y = \dfrac{-2}{x}$, which quadrants hold the graph?
+* II and IV :: $x$ and $y$ have opposite signs.
+- I and III :: That needs a positive numerator.
+- I and II :: A reciprocal graph is not in only upper quadrants.
+- III and IV :: It is in II for negative $x$.
+>> $x > 0$ gives $y < 0$ || Opposite signs.
+@@frq Basic | Read the form
+$f(x) = \dfrac{3}{x - 1} - 2$
+(a) [2] State the asymptotes.
+>> $x = 1$ || Zero denominator. || A1
+>> $y = -2$ || The constant added. || A1
+= $x = 1$, $y = -2$
+?? limit(3/(x-1)-2,x,oo)==-2
+(b) [2] State the domain and range.
+>> Domain: all real $x \ne 1$ || The function is undefined at $1$. || A1
+>> Range: all real $y \ne -2$ || The fraction is never $0$. || A1
+= $x \ne 1$; $y \ne -2$
+?? solve(3/(x-1)-2+2,x)==[]
+@@frq On-level | Sketch
+$g(x) = \dfrac{-4}{x - 1} + 2$
+(a) [2] Find the intercepts.
+>> $g(0) = \dfrac{-4}{-1} + 2 = 6$ || Set $x = 0$. || A1
+>> $\dfrac{-4}{x - 1} = -2$ gives $x = 3$ || Set $g(x) = 0$. || A1
+= $(0, 6)$ and $(3, 0)$
+?? R(-4,-1)+2==6 and solve(-4/(x-1)+2,x)==[3]
+(b) [3] Sketch the graph, showing asymptotes and intercepts.
+
+[[plot -6 8 -6 10 | grid]]
+>> Asymptotes $x = 1$ and $y = 2$ || Draw them dashed. || M1
+>> Negative numerator, so branches are upper left and lower right || Use the sign of $a$. || R1
+>> [[plot -6 8 -6 10 | rat -4,1,2 | @ 0,6 3,0]] || Draw both branches. || A1
+= Branches about $x = 1$, $y = 2$ through $(0, 6)$, $(3, 0)$
+?? limit(-4/(x-1)+2,x,oo)==2
+@@frq Advanced | Describe
+(a) [4] Describe the transformations that take $y = \dfrac1x$ to $g(x) = \dfrac{-5}{x + 2} - 3$.
+>> Reflection in the $x$-axis || The numerator is negative. || A1
+>> Vertical stretch by factor $5$ || $|a| = 5$. || A1
+>> Shift $2$ left || $x + 2$. || A1
+>> Shift $3$ down || $k = -3$. || A1
+= Reflect, stretch by $5$, $2$ left, $3$ down
+?? R(-5,2)-3==R(-11,2)
+
+@@page 4 | Rewriting a linear over linear | 3.04 | 3 | Graphs | NC
+Divide $\dfrac{ax + b}{cx + d}$ to find the transformed reciprocal form.
+@@mcq First step
+How do you rewrite $\dfrac{2x + 5}{x + 1}$?
+* Write $2x + 5 = 2(x + 1) + 3$ :: This gives $2 + \tfrac{3}{x+1}$.
+- Cancel the $x$ :: $x$ is not a factor.
+- Cancel $5$ and $1$ :: Terms are not factors.
+- Multiply by $x$ :: That changes the function.
+>> $\dfrac{2(x+1) + 3}{x+1} = 2 + \dfrac{3}{x+1}$ || Split the fraction.
+?? simplify((2*x+5)/(x+1)-2-3/(x+1))==0
+@@mcq Key idea
+What is the horizontal asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
+* $y = 3$ :: Ratio of leading coefficients $\tfrac62$.
+- $y = 6$ :: The denominator also has a leading coefficient.
+- $y = -\tfrac14$ :: This is the $y$-intercept.
+- $y = -2$ :: This is the vertical asymptote value of $x$.
+>> $\dfrac{6x}{2x} = 3$ || Large $x$ makes the constants unimportant.
+?? limit((6*x-1)/(2*x+4),x,oo)==3
+@@mcq Conclusion
+What is the vertical asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
+* $x = -2$ :: $2x + 4 = 0$.
+- $x = 2$ :: The sign is wrong.
+- $x = -4$ :: Divide by $2$ as well.
+- $x = \tfrac16$ :: This is the zero.
+>> $2x + 4 = 0$ || Denominator zero.
+@@frq Basic | Split the fraction
+(a) [3] Write $f(x) = \dfrac{3x + 7}{x + 2}$ in the form $k + \dfrac{a}{x - h}$.
+>> $3x + 7 = 3(x + 2) + 1$ || Match the denominator. || M1
+>> $\dfrac{3(x+2)}{x+2} + \dfrac{1}{x+2}$ || Split into two fractions. || M1
+>> $f(x) = 3 + \dfrac{1}{x + 2}$ || Simplify the first. || A1
+= $3 + \dfrac{1}{x+2}$
+?? simplify((3*x+7)/(x+2)-3-1/(x+2))==0
+(b) [2] State the asymptotes.
+>> $x = -2$ || Denominator zero. || A1
+>> $y = 3$ || The constant term. || A1
+= $x = -2$, $y = 3$
+?? limit((3*x+7)/(x+2),x,oo)==3
+@@frq On-level | Negative result
+$g(x) = \dfrac{2x - 7}{x - 2}$
+(a) [3] Rewrite $g$ in transformed form.
+>> $2x - 7 = 2(x - 2) - 3$ || Write the numerator using the denominator. || M1
+>> $\dfrac{2(x - 2)}{x - 2} - \dfrac{3}{x - 2}$ || Split. || M1
+>> $g(x) = 2 - \dfrac{3}{x - 2}$ || Divide out the common factors. || A1
+= $g(x) = \dfrac{-3}{x-2} + 2$
+?? simplify((2*x-7)/(x-2)-2+3/(x-2))==0
+(b) [2] Find the intercepts.
+>> $g(0) = \dfrac72$ || Set $x = 0$. || A1
+>> $2x - 7 = 0$ gives $x = \dfrac72$ || Numerator zero. || A1
+= $\left(0,\tfrac72\right)$, $\left(\tfrac72, 0\right)$
+?? R(-7,-2)==R(7,2)
+@@frq Advanced | Leading coefficient
+(a) [4] Write $h(x) = \dfrac{4x + 1}{2x - 6}$ as $k + \dfrac{a}{x - 3}$.
+>> $4x + 1 = 2(2x - 6) + 13$ || Divide: $2(2x - 6) = 4x - 12$. || M1
+>> $h(x) = 2 + \dfrac{13}{2x - 6}$ || Split the fraction. || M1
+>> $\dfrac{13}{2(x - 3)}$ || Factor the $2$ out of the denominator. || A1
+>> $h(x) = 2 + \dfrac{13/2}{x - 3}$ || Write in the requested form. || A1
+= $h(x) = 2 + \dfrac{13/2}{x-3}$
+?? simplify((4*x+1)/(2*x-6)-2-R(13,2)/(x-3))==0
+
+@@page 5 | Intercepts, holes and end behavior | 3.05 | 4 | Graphs | NC
+Factor to find where the graph crosses, where it has a hole and what it does far away.
+@@mcq Key idea
+$f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What happens at $x = 2$?
+* A hole :: The factor cancels.
+- A vertical asymptote :: That needs a factor left in the denominator.
+- An $x$-intercept :: The function is undefined there.
+- Nothing :: The original is undefined at $2$.
+>> $(x - 2)$ cancels but $x \ne 2$ || A removable break.
+@@mcq Common mistake
+For the same $f$, what is the vertical asymptote?
+* $x = -3$ :: This factor stays in the denominator.
+- $x = 2$ :: That is a hole.
+- $x = -1$ :: That is the zero.
+- $x = 3$ :: The sign is wrong.
+>> $x + 3 = 0$ || Remaining denominator factor.
+@@mcq Conclusion
+For the same $f$, what is $f(x)$ approaching as $x \to \infty$?
+* $1$ :: Degrees match with leading coefficients $1$.
+- $0$ :: The top has the same degree.
+- $\infty$ :: The degrees are equal.
+- $-\tfrac13$ :: That is $f(0)$.
+>> $\dfrac{x^2}{x^2} = 1$ || Compare leading terms.
+?? limit((x+1)/(x+3),x,oo)==1
+@@frq Basic | Intercepts
+$f(x) = \dfrac{x - 3}{x + 1}$
+(a) [2] Find the intercepts.
+>> $f(x) = 0$ when $x = 3$ || Numerator zero. || A1
+>> $f(0) = -3$ || Substitute $x = 0$. || A1
+= $(3, 0)$, $(0, -3)$
+?? (0-3)/(0+1)==-3
+(b) [2] State the asymptotes.
+>> $x = -1$ || Denominator zero. || A1
+>> $y = 1$ || Equal degrees, ratio $1$. || A1
+= $x = -1$, $y = 1$
+?? limit((x-3)/(x+1),x,oo)==1
+@@frq On-level | A hole
+$g(x) = \dfrac{x^2 - 4}{x^2 - x - 2}$
+(a) [3] Factor and find the hole.
+>> $\dfrac{(x - 2)(x + 2)}{(x - 2)(x + 1)}$ || Factor top and bottom. || M1
+>> $\dfrac{x + 2}{x + 1}$ for $x \ne 2$ || Cancel the common factor. || M1
+>> Hole at $\left(2, \tfrac43\right)$ || Substitute $x = 2$ in the simplified form. || A1
+= Hole at $\left(2, \tfrac43\right)$
+?? factor((x**2-4)/(x**2-x-2))==(x+2)/(x+1) and R(4,3)==R(4,3)
+(b) [3] State the asymptotes and $x$-intercept.
+>> $x = -1$ || Remaining denominator factor. || A1
+>> $y = 1$ || Ratio of leading coefficients. || A1
+>> $(-2, 0)$ || Set the simplified numerator to zero. || A1
+= $x = -1$, $y = 1$, $(-2, 0)$
+?? limit((x+2)/(x+1),x,oo)==1
+@@frq Advanced | Sketch with a hole
+$h(x) = \dfrac{x^2 - 9}{x^2 - 5x + 6}$
+(a) [3] Simplify and find the key features.
+>> $\dfrac{(x - 3)(x + 3)}{(x - 3)(x - 2)} = \dfrac{x + 3}{x - 2}$, $x \ne 3$ || Factor and cancel. || M1
+>> Hole at $(3, 6)$, asymptotes $x = 2$, $y = 1$ || Substitute $x = 3$ in the simplified form. || A1
+>> Intercepts $(-3, 0)$ and $\left(0, -\tfrac32\right)$ || Use the simplified form. || A1
+= Hole $(3,6)$; $x = 2$, $y = 1$; $(-3,0)$, $(0,-\tfrac32)$
+?? (3+3)/(3-2)==6
+(b) [2] Sketch the graph.
+
+[[plot -6 8 -8 10 | grid]]
+>> Two branches around $x = 2$ and $y = 1$ || Since $h(x) = 1 + \tfrac{5}{x - 2}$. || M1
+>> [[plot -6 8 -8 10 | rat 5,2,1 | seg 3,6 3,6 oo | @ -3,0]] || Mark the hole with an open circle. || A1
+= Reciprocal graph with a hole at $(3, 6)$
+?? simplify(1+5/(x-2)-(x+3)/(x-2))==0
+
+@@page 6 | Simplifying rational expressions | 3.06 | 1 | Algebra | NC
+Factor, cancel common factors and state excluded values.
+@@mcq First step
+What is the first step to simplify $\dfrac{x^2 - 7x}{x^2 - 4x - 21}$?
+* Factor the top and the bottom :: Only factors can cancel.
+- Cancel the $x^2$ terms :: Terms cannot be cancelled.
+- Cancel $7x$ with $4x$ :: They are not factors.
+- Divide by $x^2$ :: This does not simplify the fraction.
+>> $\dfrac{x(x - 7)}{(x - 7)(x + 3)}$ || Factor first.
+?? factor((x**2-7*x)/(x**2-4*x-21))==x/(x+3)
+@@mcq Common mistake
+Which are all the excluded values of $\dfrac{x(x - 7)}{(x - 7)(x + 3)}$?
+* $7$ and $-3$ :: Use the original denominator.
+- $-3$ only :: $7$ also makes the original undefined.
+- $0$ and $7$ :: $0$ is a zero of the top.
+- $-7$ and $3$ :: The signs are wrong.
+>> $(x - 7)(x + 3) = 0$ || Before cancelling.
+@@mcq Conclusion
+Which can be simplified?
+* $\dfrac{3x + 6}{x + 2}$ :: $3x + 6 = 3(x + 2)$.
+- $\dfrac{x + 6}{x + 2}$ :: There is no common factor.
+- $\dfrac{x^2 + 4}{x^2}$ :: $4$ is not a factor of the bottom.
+- $\dfrac{x}{x + 1}$ :: $x$ is a term, not a factor, below.
+>> $\dfrac{3(x + 2)}{x + 2} = 3$ || Common factor.
+@@frq Basic | A common factor
+(a) [3] Simplify $\dfrac{6x^2 + 9x}{3x}$ and state the restriction.
+>> $\dfrac{3x(2x + 3)}{3x}$ || Factor the numerator. || M1
+>> $2x + 3$ || Cancel $3x$. || A1
+>> $x \ne 0$ || The original denominator is $3x$. || A1
+= $2x + 3$, $x \ne 0$
+?? simplify((6*x**2+9*x)/(3*x)-2*x-3)==0
+@@frq On-level | Trinomials
+(a) [4] Simplify $\dfrac{x^2 + 4x}{x^2 - 3x - 28}$, with restrictions.
+>> $\dfrac{x(x + 4)}{(x - 7)(x + 4)}$ || Factor both. || M1A1
+>> $\dfrac{x}{x - 7}$ || Cancel $x + 4$. || A1
+>> $x \ne 7, -4$ || Values that make the original denominator zero. || A1
+= $\dfrac{x}{x-7}$, $x \ne 7, -4$
+?? simplify((x**2+4*x)/(x**2-3*x-28)-x/(x-7))==0
+@@frq Advanced | Opposite factors
+(a) [4] Simplify $\dfrac{9 - x^2}{x^2 + x - 12}$.
+>> $\dfrac{(3 - x)(3 + x)}{(x + 4)(x - 3)}$ || Factor the top and the bottom. || M1
+>> $3 - x = -(x - 3)$ || Make the factors match. || M1
+>> $-\dfrac{x + 3}{x + 4}$ || Cancel $x - 3$. || A1
+>> $x \ne 3, -4$ || From the original denominator. || A1
+= $-\dfrac{x+3}{x+4}$, $x \ne 3, -4$
+?? simplify((9-x**2)/(x**2+x-12)+(x+3)/(x+4))==0
+
+@@page 7 | Multiplying and dividing | 3.07 | 6 | Algebra | NC
+Factor everything, flip for division and cancel across the product.
+@@mcq First step
+How do you divide $\dfrac{a}{b} \div \dfrac{c}{d}$?
+* Multiply by $\dfrac dc$ :: Use the reciprocal of the divisor.
+- Multiply by $\dfrac cd$ :: That is multiplication by the divisor.
+- Divide the numerators only :: Both parts change.
+- Flip the first fraction :: Only the second is flipped.
+>> $\dfrac ab \cdot \dfrac dc$ || Keep, change, flip.
+@@mcq Common mistake
+Which values are excluded in $\dfrac{x}{x - 1} \div \dfrac{x + 2}{x - 3}$?
+* $1, 3$ and $-2$ :: $x + 2$ is in the denominator after flipping.
+- $1$ and $3$ :: The divisor's numerator cannot be zero either.
+- $1$ only :: $3$ makes the divisor undefined.
+- $1$ and $-2$ :: $3$ is also excluded.
+>> $x - 1$, $x - 3$, $x + 2 \ne 0$ || All denominators.
+@@mcq Conclusion
+Simplify $\dfrac{x}{4} \cdot \dfrac{8}{x^2}$.
+* $\dfrac{2}{x}$ :: Cancel $x$ and $4$.
+- $2x$ :: The $x$ should remain below.
+- $\dfrac{x}{2}$ :: The power of $x$ is lower, not higher.
+- $\dfrac{32}{x^3}$ :: This multiplies the wrong parts.
+>> $\dfrac{8x}{4x^2} = \dfrac{2}{x}$ || Cancel.
+?? simplify(x/4*8/x**2-2/x)==0
+@@frq Basic | Multiply
+(a) [4] Simplify $\dfrac{x^2 - 25}{x^2 - 2x - 15} \cdot \dfrac{x + 3}{x + 4}$.
+>> $\dfrac{(x - 5)(x + 5)}{(x - 5)(x + 3)} \cdot \dfrac{x + 3}{x + 4}$ || Factor the first fraction. || M1
+>> $\dfrac{x + 5}{x + 4}$ || Cancel $x - 5$ and $x + 3$. || M1A1
+>> $x \ne 5, -3, -4$ || Zero denominators. || A1
+= $\dfrac{x+5}{x+4}$, $x \ne 5, -3, -4$
+?? simplify((x**2-25)/(x**2-2*x-15)*(x+3)/(x+4)-(x+5)/(x+4))==0
+@@frq On-level | Divide
+(a) [4] Simplify $\dfrac{6x^2 - 18x}{x^2 + x - 12} \div \dfrac{3x}{x^2 - 16}$.
+>> $\dfrac{6x(x - 3)}{(x + 4)(x - 3)} \cdot \dfrac{(x - 4)(x + 4)}{3x}$ || Factor and multiply by the reciprocal. || M1M1
+>> $2(x - 4)$ || Cancel the common factors. || A1
+>> $x \ne 0, 3, \pm4$ || Include the divisor's zeros. || A1
+= $2x - 8$, $x \ne 0, 3, \pm4$
+?? simplify((6*x**2-18*x)/(x**2+x-12)/(3*x/(x**2-16))-2*(x-4))==0
+@@frq Advanced | Longer quotient
+(a) [5] Simplify $\dfrac{x^2 + 7x + 10}{x^2 - 4} \div \dfrac{x + 5}{x + 4}$.
+>> $\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)}$ || Factor the first fraction. || M1
+>> $\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)} \cdot \dfrac{x + 4}{x + 5}$ || Multiply by the reciprocal. || M1
+>> $\dfrac{x + 4}{x - 2}$ || Cancel $x + 2$ and $x + 5$. || A1A1
+>> $x \ne \pm2, -4, -5$ || Exclude zeros of all denominators and the divisor. || A1
+= $\dfrac{x+4}{x-2}$, $x \ne \pm2, -4, -5$
+?? simplify((x**2+7*x+10)/(x**2-4)/((x+5)/(x+4))-(x+4)/(x-2))==0
+
+@@page 8 | Adding and subtracting | 3.08 | 7 | Algebra | NC
+Find the LCD, build each fraction and combine the numerators.
+@@mcq First step
+What is the LCD of $\dfrac{1}{x}$ and $\dfrac{1}{x + 1}$?
+* $x(x + 1)$ :: It contains both denominators.
+- $x + 1$ :: $x$ must divide it too.
+- $2x + 1$ :: Adding the denominators is not the LCD.
+- $x$ :: It is missing $x + 1$.
+>> $x(x+1)$ || Product of different factors.
+@@mcq Common mistake
+Which is $\dfrac{4}{x - 2} + \dfrac{5}{x - 2}$?
+* $\dfrac{9}{x - 2}$ :: Add numerators, keep the denominator.
+- $\dfrac{9}{2x - 4}$ :: Denominators are not added.
+- $\dfrac{20}{x - 2}$ :: This multiplies.
+- $\dfrac{9}{(x-2)^2}$ :: The denominator stays.
+>> $\dfrac{4 + 5}{x - 2}$ || Same denominator.
+@@mcq Key idea
+When subtracting a fraction with numerator $x + 4$, what must you do?
+* Put $x + 4$ in brackets and change every sign :: The minus applies to the whole numerator.
+- Change only the first sign :: The second would be wrong.
+- Subtract the denominators :: They are kept.
+- Ignore the sign :: The result would change.
+>> $-(x + 4) = -x - 4$ || Distribute the minus.
+@@frq Basic | Simple denominators
+(a) [4] Simplify $\dfrac{7}{x} - \dfrac{3}{x + 2}$.
+>> LCD $x(x + 2)$ || Find the common denominator. || M1
+>> $\dfrac{7(x + 2) - 3x}{x(x + 2)}$ || Build and combine. || M1
+>> $\dfrac{4x + 14}{x(x + 2)}$ || Collect like terms. || A1
+>> $x \ne 0, -2$ || Zero denominators. || A1
+= $\dfrac{4x+14}{x(x+2)}$, $x \ne 0, -2$
+?? simplify(7/x-3/(x+2)-(4*x+14)/(x*(x+2)))==0
+@@frq On-level | Factor first
+(a) [4] Simplify $\dfrac{5x}{x^2 - 25} - \dfrac{2}{x - 5}$.
+>> $x^2 - 25 = (x - 5)(x + 5)$, which is the LCD || Factor the first denominator as a difference of squares. || M1
+>> $\dfrac{5x - 2(x + 5)}{(x - 5)(x + 5)}$ || Multiply the second by $\tfrac{x+5}{x+5}$. || M1
+>> $\dfrac{3x - 10}{(x - 5)(x + 5)}$ || Collect the terms in the top. || A1
+>> $x \ne \pm 5$ || Excluded values. || A1
+= $\dfrac{3x-10}{x^2-25}$, $x \ne \pm5$
+?? simplify(5*x/(x**2-25)-2/(x-5)-(3*x-10)/(x**2-25))==0
+@@frq Advanced | Cancel at the end
+(a) [5] Simplify $\dfrac{6x}{x^2 - 25} - \dfrac{3}{x - 5}$.
+>> $x^2 - 25 = (x - 5)(x + 5)$ || Factor the first denominator. || M1
+>> $\dfrac{6x - 3(x + 5)}{(x - 5)(x + 5)}$ || Use the LCD. || M1
+>> $\dfrac{3(x - 5)}{(x - 5)(x + 5)}$ || Collect the top and take out $3$. || A1
+>> $\dfrac{3}{x + 5}$ || Cancel $x - 5$. || A1
+>> $x \ne \pm 5$ || Keep the original restrictions. || A1
+= $\dfrac{3}{x+5}$, $x \ne \pm5$
+?? simplify(6*x/(x**2-25)-3/(x-5)-3/(x+5))==0
+
+@@page 9 | Complex fractions | 3.09 | 8 | Algebra | NC
+Clear small fractions by multiplying by the LCD.
+@@mcq First step
+What is the best first step for $\dfrac{\frac{x}{3} + 2}{1 + \frac{5}{x}}$?
+* Multiply the top and bottom by $3x$ :: $3x$ clears all the small denominators.
+- Cancel the $x$ :: Nothing is a factor yet.
+- Add $1$ and $2$ :: These are different kinds of terms.
+- Flip the top :: Only a division of single fractions is flipped.
+>> $\dfrac{x^2 + 6x}{3x + 15}$ || After multiplying by $3x$.
+?? simplify((x/3+2)/(1+5/x)-(x**2+6*x)/(3*x+15))==0
+@@mcq Common mistake
+Which values are excluded from $\dfrac{1}{1 + \frac{1}{x}}$?
+* $0$ and $-1$ :: $\tfrac1x$ needs $x \ne 0$ and the whole denominator needs $x \ne -1$.
+- $0$ only :: $x = -1$ makes the bottom zero.
+- $-1$ only :: $x = 0$ is undefined.
+- None :: Both values break it.
+>> $1 + \dfrac1x = 0$ when $x = -1$ || Check the main denominator too.
+@@mcq Conclusion
+Simplify $\dfrac{\frac{a}{b}}{\frac{c}{d}}$.
+* $\dfrac{ad}{bc}$ :: Multiply by the reciprocal.
+- $\dfrac{ac}{bd}$ :: That is multiplication.
+- $\dfrac{bc}{ad}$ :: This is upside down.
+- $\dfrac{a + d}{b + c}$ :: Addition is not involved.
+>> $\dfrac ab \cdot \dfrac dc$ || Divide means multiply by the reciprocal.
+@@frq Basic | One variable
+(a) [5] Simplify $\dfrac{\frac{x}{4} - 1}{1 - \frac{4}{x}}$.
+>> Multiply top and bottom by $4x$ || The LCD of the small fractions. || M1
+>> $\dfrac{x^2 - 4x}{4x - 16}$ || Distribute. || M1
+>> $\dfrac{x(x - 4)}{4(x - 4)}$ || Factor the top and the bottom. || A1
+>> $\dfrac{x}{4}$ || Cancel. || A1
+>> $x \ne 0, 4$ || Exclude the zeros. || A1
+= $\dfrac x4$, $x \ne 0, 4$
+?? simplify((x/4-1)/(1-4/x)-x/4)==0
+@@frq On-level | Two terms
+(a) [5] Simplify $\dfrac{\frac{x}{3} + 2}{3 + \frac{9}{x}}$.
+>> Multiply top and bottom by $3x$ || Clear the denominators. || M1
+>> $\dfrac{x^2 + 6x}{9x + 27}$ || Distribute. || M1A1
+>> $\dfrac{x(x + 6)}{9(x + 3)}$ || Factor the top and the bottom. || A1
+>> $x \ne 0, -3$ || Original restrictions. || A1
+= $\dfrac{x(x+6)}{9(x+3)}$, $x \ne 0, -3$
+?? simplify((x/3+2)/(3+9/x)-x*(x+6)/(9*(x+3)))==0
+@@frq Advanced | Fractions in both
+(a) [5] Simplify $\dfrac{\frac{1}{x} - \frac{1}{3}}{\frac{1}{x^2} - \frac19}$.
+>> Multiply top and bottom by $9x^2$ || The LCD. || M1
+>> $\dfrac{9x - 3x^2}{9 - x^2}$ || Distribute. || M1A1
+>> $\dfrac{3x(3 - x)}{(3 - x)(3 + x)}$ || Factor the top and the bottom. || A1
+>> $\dfrac{3x}{x + 3}$, $x \ne 0, \pm 3$ || Cancel $3 - x$. || A1
+= $\dfrac{3x}{x+3}$, $x \ne 0, \pm3$
+?? simplify((1/x-R(1,3))/(1/x**2-R(1,9))-3*x/(x+3))==0
+
+@@page 10 | Solving rational equations | 3.10 | 8 | Equations | C
+Cross multiply or multiply by the LCD, then reject extraneous answers.
+@@mcq First step
+To solve $\dfrac{x + 5}{x} = \dfrac{x - 1}{x - 4}$, what do you do?
+* Cross multiply :: $(x + 5)(x - 4) = x(x - 1)$.
+- Add the numerators :: That loses the denominators.
+- Cancel the $x$ :: $x$ is not a factor on both sides.
+- Set the numerators equal :: Denominators differ.
+>> $(x+5)(x-4) = x(x-1)$ || Cross multiply.
+?? expand((x+5)*(x-4))==x**2+x-20
+@@mcq Common mistake
+An equation with denominator $x - 3$ gives $x = 3$. What is the conclusion?
+* Reject it :: It makes a denominator zero.
+- Keep it :: It is not a valid value.
+- Replace it with $-3$ :: There is no rule for that.
+- The equation has all values :: The equation may have none.
+>> Division by zero is undefined || Extraneous.
+@@mcq Key idea
+Multiplying by the LCD is used to
+* clear every denominator :: Then solve the new equation.
+- make the equation quadratic :: That only happens sometimes.
+- find the domain :: The domain comes from the denominators.
+- avoid checking :: Checking is still needed.
+>> LCD $\times$ each term || Removes fractions.
+@@frq Basic | Cross multiply
+(a) [5] Solve $\dfrac{x + 4}{x} = \dfrac{x - 2}{x - 5}$.
+>> Restrictions $x \ne 0, 5$ || Zero denominators. || A1
+>> $(x + 4)(x - 5) = x(x - 2)$ || Cross multiply. || M1
+>> $x^2 - x - 20 = x^2 - 2x$ || Expand each side. || M1
+>> $x = 20$ || Cancel $x^2$, then add $2x$ and $20$. || A1
+>> Check: $\tfrac{24}{20} = \tfrac{18}{15}$ || Both sides equal $\tfrac65$. || A1
+= $x = 20$
+?? solve((x+4)/x-(x-2)/(x-5),x)==[20]
+@@frq On-level | Number denominators
+(a) [4] Solve $\dfrac{3x + 1}{5} - \dfrac{x - 4}{2} = 3$.
+>> Multiply every term by $10$ || The LCD. || M1
+>> $2(3x + 1) - 5(x - 4) = 30$ || Distribute. || M1
+>> $x + 22 = 30$ || Combine the like terms. || A1
+>> $x = 8$ || Subtract $22$. || A1
+= $x = 8$
+?? solve((3*x+1)/5-(x-4)/2-3,x)==[8]
+@@frq Advanced | Extraneous
+(a) [5] Solve $\dfrac{x}{x - 2} + \dfrac{1}{x} = \dfrac{4}{x^2 - 2x}$.
+>> Restrictions $x \ne 0, 2$ || Factor $x^2 - 2x = x(x - 2)$. || A1
+>> $x^2 + (x - 2) = 4$ || Multiply every term by $x(x - 2)$. || M1
+>> $x^2 + x - 6 = 0$ || Move every term to one side. || A1
+>> $(x + 3)(x - 2) = 0$ || Factor the top and the bottom. || M1
+>> $x = -3$ only, since $x = 2$ is excluded || Reject the extraneous value. || R1
+= $x = -3$
+?? solve(x/(x-2)+1/x-4/(x**2-2*x),x)==[-3]
+
+@@page 11 | Inverse of a rational function | 3.11 | 10 | Inverses | NC
+Swap x and y, clear the denominator and solve for y.
+@@mcq First step
+After swapping in $y = \dfrac{2}{x - 1}$, which equation do you get?
+* $x = \dfrac{2}{y - 1}$ :: Every $x$ and $y$ changes places.
+- $x = \dfrac{2}{x - 1}$ :: $y$ was not swapped.
+- $y = \dfrac{2}{y - 1}$ :: $x$ was not swapped.
+- $x = \dfrac{y - 1}{2}$ :: The fraction was inverted.
+>> Swap both || Then solve for $y$.
+@@mcq Key idea
+What is the inverse of $y = \dfrac1x$?
+* $y = \dfrac1x$ :: The function is its own inverse.
+- $y = x$ :: That is the identity.
+- $y = -\dfrac1x$ :: The sign does not change.
+- $y = x^2$ :: This is unrelated.
+>> $x = \dfrac1y$ gives $y = \dfrac1x$ || Self-inverse.
+@@mcq Conclusion
+If $f$ has vertical asymptote $x = 3$, its inverse has
+* horizontal asymptote $y = 3$ :: The roles of $x$ and $y$ swap.
+- vertical asymptote $x = 3$ :: Coordinates swap.
+- horizontal asymptote $y = -3$ :: The sign does not change.
+- no asymptote :: The asymptotes reflect in $y = x$.
+>> Reflect in $y = x$ || Lines swap.
+@@frq Basic | Shifted reciprocal
+(a) [3] Find the inverse of $f(x) = \dfrac{3}{x} + 2$.
+>> $x = \dfrac3y + 2$ || Swap. || M1
+>> $x - 2 = \dfrac3y$ || Subtract $2$. || M1
+>> $f^{-1}(x) = \dfrac{3}{x - 2}$ || Solve for $y$. || A1
+= $f^{-1}(x) = \dfrac{3}{x-2}$
+?? simplify(3/(3/(x-2))+2-x)==0
+@@frq On-level | Linear over linear
+(a) [4] Find the inverse of $g(x) = \dfrac{x + 1}{x - 2}$.
+>> $x = \dfrac{y + 1}{y - 2}$ || Swap. || M1
+>> $x(y - 2) = y + 1$ || Multiply by $y - 2$. || M1
+>> $xy - y = 2x + 1$ || Collect the $y$ terms. || A1
+>> $g^{-1}(x) = \dfrac{2x + 1}{x - 1}$ || Factor out $y$ and divide. || A1
+= $g^{-1}(x) = \dfrac{2x+1}{x-1}$
+?? simplify(((2*x+1)/(x-1)+1)/((2*x+1)/(x-1)-2)-x)==0
+@@frq Advanced | Domain and range
+$h(x) = \dfrac{2x - 1}{x + 3}$
+(a) [4] Find $h^{-1}(x)$.
+>> $x(y + 3) = 2y - 1$ || Swap and multiply. || M1
+>> $xy - 2y = -1 - 3x$ || Collect $y$. || M1
+>> $y(x - 2) = -(3x + 1)$ || Factor the top and the bottom. || A1
+>> $h^{-1}(x) = \dfrac{-3x - 1}{x - 2}$ || Divide both sides by $x - 2$. || A1
+= $h^{-1}(x) = \dfrac{3x+1}{2-x}$
+?? simplify((2*((3*x+1)/(2-x))-1)/((3*x+1)/(2-x)+3)-x)==0
+(b) [2] State the domain and range of $h^{-1}$.
+>> Domain $x \ne 2$ || $h$ has horizontal asymptote $y = 2$. || A1
+>> Range $y \ne -3$ || $h$ has vertical asymptote $x = -3$. || A1
+= $x \ne 2$; $y \ne -3$
+?? limit((2*x-1)/(x+3),x,oo)==2

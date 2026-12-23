@@ -54,7 +54,7 @@ const pts = s => s.trim().split(/\s+/).map(p => p.split(',').map(Number));
 // A list of numbers is a polynomial, highest power first. The second one is dashed.
 // Also: "grid" (a line at every unit), "line m,b" and "dash m,b" (a line that is always solid or always dashed), "vl 3" and "vd 3"
 // (a vertical line, solid or dashed), "abs a,h,k", "par 1,0,2 ; 1,0 ; -2 2" (x and y as polynomials in t, then t's limits), "seg 0,1 4,3 oc"
-// (a segment, each end open or closed), "dots 1,2 3,4", "name 1,2 A", and "half m,b >=" or "halfx 3 <" (one side of a line, shaded).
+// (a segment, each end open or closed), "root a,h,k,n", "rat a,h,k", "dots 1,2 3,4", "name 1,2 A", and "half m,b >=" or "halfx 3 <" (one side of a line, shaded).
 function plot(src) {
   const [win, ...rows] = src.split('|').map(s => s.trim()), [x0, x1, y0, y1] = win.split(/\s+/).map(Number);
   const W = 400, H = 300, X = x => +((x - x0) / (x1 - x0) * W).toFixed(2), Y = y => +(H - (y - y0) / (y1 - y0) * H).toFixed(2);
@@ -78,6 +78,17 @@ function plot(src) {
     };
     const poly = c => t => c.split(',').reduce((s, k) => s * t + +k, 0);
     if (word === 'grid' || word === 'bare') continue;
+    else if (word === 'root') {   // "root a,h,k,n": y = a times the nth root of (x - h), plus k
+      const [a, h, k, n = 2] = rest.split(',').map(Number), f = t => a * Math.sign(t - h) * Math.abs(t - h) ** (1 / n) + k;
+      // step in u, where x - h = u^n, so that the curve stays smooth where it is steep
+      const u = t => Math.sign(t - h) * Math.abs(t - h) ** (1 / n), from = n % 2 ? u(x0) : 0;
+      curve(v => h + v ** n, v => a * v + k, from, u(x1)); say.push(`a ${n % 2 ? 'cube' : 'square'} root curve`);
+    }
+    else if (word === 'rat') {    // "rat a,h,k": y = a / (x - h) + k, with its two asymptotes dashed
+      const [a, h, k] = rest.split(',').map(Number), gap = Math.abs(a) / (3 * (y1 - y0)), f = t => a / (t - h) + k;
+      g += `<path class="fg-s" d="M${X(h)} 0V${H}M0 ${Y(k)}H${W}"/>`;
+      curve(t => t, f, x0, h - gap); curve(t => t, f, h + gap, x1); say.push(`a curve with two branches and asymptotes x = ${h} and y = ${k}`);
+    }
     else if (word === 'line' || word === 'dash') { curve(t => t, poly(rest), x0, x1, word === 'dash' ? ' dash' : ''); say.push(word === 'dash' ? 'a dashed line' : 'a line'); }
     else if (word === 'vl' || word === 'vd') { curve(() => +rest, t => t, y0, y1, word === 'vd' ? ' dash' : ''); say.push(`a ${word === 'vd' ? 'dashed ' : ''}vertical line`); }
     else if (word === 'abs') { const [a, h, k] = rest.split(',').map(Number), f = t => a * Math.abs(t - h) + k; curve(t => t, f, x0, h); curve(t => t, f, h, x1); say.push('a V-shaped graph'); }
@@ -122,6 +133,34 @@ function plot(src) {
   }
   return svg(W, H, bare ? `Diagram showing ${say.join(', ')}.` : `Graph for x from ${x0} to ${x1} and y from ${y0} to ${y1}, showing ${say.join(', ')}.`, g + top);
 }
+// A drawing without axes, for geometry: "x0 x1 y0 y1 | poly 0,0 4,0 4,3 | right 4,0 -1,1 | dash 0,0 4,0 | seg 0,0 1,1 | name 2,1 12 cm".
+// "right" marks a right angle at its first point; the second pair gives the directions of the square along x and y.
+// "rt 4,0 0,0 4,3" marks a right angle at the first point, between the sides to the other two.
+// "arc 0,0 4,0 4,3" marks the angle at the first point, between the sides to the other two.
+function geo(src) {
+  const [win, ...rows] = src.split('|').map(s => s.trim()), [x0, x1, y0, y1] = win.split(/\s+/).map(Number);
+  const W = 400, k = W / (x1 - x0), H = +((y1 - y0) * k).toFixed(2), X = x => +((x - x0) * k).toFixed(2), Y = y => +((y1 - y) * k).toFixed(2);
+  const path = P => 'M' + P.map(([a, b]) => `${X(a)} ${Y(b)}`).join('L');
+  const toward = ([a, b], [c, d], r) => { const n = Math.hypot(c - a, d - b); return [a + (c - a) / n * r / k, b + (d - b) / n * r / k]; };
+  let g = '', top = '', say = [];
+  for (const row of rows) {
+    const [, word, rest] = row.match(/^([a-z]+) (.*)$/);
+    if (word === 'poly') g += `<path class="fg-o" d="${path(pts(rest))}Z"/>`;
+    else if (word === 'seg' || word === 'dash') g += `<path class="${word === 'seg' ? 'fg-ax' : 'fg-s'}" d="${path(pts(rest))}"/>`;
+    else if (word === 'rt') {
+      const [v, a, b] = pts(rest), p = toward(v, a, 12), q = toward(v, b, 12);
+      g += `<path class="fg-ax" d="${path([p, [p[0] + q[0] - v[0], p[1] + q[1] - v[1]], q])}"/>`;
+    } else if (word === 'arc') {
+      const [v, a, b] = pts(rest), p = toward(v, a, 26), q = toward(v, b, 26);
+      const turn = (p[0] - v[0]) * (q[1] - v[1]) - (p[1] - v[1]) * (q[0] - v[0]);
+      g += `<path class="fg-ax" d="M${X(p[0])} ${Y(p[1])}A26 26 0 0 ${turn > 0 ? 0 : 1} ${X(q[0])} ${Y(q[1])}"/>`;
+    } else if (word === 'name') {
+      const [p, ...n] = rest.split(' '), [[a, b]] = pts(p);
+      top += txt(X(a), Y(b) + 5, n.join(' '), 'fg-l'); say.push(n.join(' '));
+    }
+  }
+  return svg(W, H, `Diagram labeled ${say.join(', ')}.`, g + top);
+}
 // "T C | 16 | 11 | 15 | 8": names, left only, both, right only, neither
 function venn(src) {
   const [names, a, b, c, d] = src.split('|').map(s => s.trim()), [A, B] = names.split(' ');
@@ -157,7 +196,7 @@ function normal(src) {
   for (const v of [lo, hi]) if (isFinite(v)) g += txt(X((v - m) / s), 158, v, 'fg-l');
   return svg(W, H, `Normal curve with mean ${m}. The area from ${lo === -Infinity ? 'the left end' : lo} to ${hi === Infinity ? 'the right end' : hi} is shaded.`, g);
 }
-window.figure = (kind, src) => ({plot, venn, tree, normal})[kind](src);
+window.figure = (kind, src) => ({plot, geo, venn, tree, normal})[kind](src);
 
 const COL = {blue: '#1d4f91', orange: '#c2410c', green: '#2e7d32', grey: '#6b7280'};
 // In dark mode Desmos inverts every colour, so these are the opposites of the colours we want to see.
