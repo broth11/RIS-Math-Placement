@@ -1,0 +1,621 @@
+@@page 1 | Vertex form and transformations | 5.01, 5.02, 5.03 | r2.10, r5.3 | Forms of a quadratic function | NC
+Graph $y = a(x - h)^2 + k$ and describe how $a$, $h$ and $k$ change the graph of $y = x^2$.
+@@mcq Key idea
+What is the axis of symmetry of $y = 4(x + 7)^2 - 1$?
+* $x = -7$ :: The square is $0$ when $x = -7$.
+- $x = 7$ :: $x + 7 = 0$ gives $x = -7$.
+- $y = -1$ :: The axis of symmetry is a vertical line.
+- $x = -1$ :: $-1$ is the height of the vertex.
+>> $y = a(x - h)^2 + k$ has the axis $x = h$ || Compare with vertex form.
+>> $x + 7 = x - (-7)$, so $h = -7$ || Write the axis as the equation $x = -7$.
+@@mcq Conclusion
+Which change makes the graph of $y = x^2$ wider?
+* $y = \dfrac{1}{3}x^2$ :: Every height is one third as large, so the graph is flatter.
+- $y = 3x^2$ :: This stretches the graph vertically, so it looks narrower.
+- $y = x^2 + 3$ :: This moves the graph up.
+- $y = -x^2$ :: This reflects the graph but keeps its shape.
+>> At $x = 3$: $\; x^2 = 9$ but $\dfrac{1}{3}x^2 = 3$ || Compare the heights at one value of $x$.
+>> $0 < |a| < 1$ gives a vertical compression || The graph looks wider.
+@@mcq Common mistake
+A student says that $y = (x - 5)^2 + 2$ is $y = x^2$ moved left $5$ and up $2$. What is the mistake?
+* It moves right $5$ :: The vertex is at $x = 5$.
+- It moves down $2$ :: $+2$ outside the square moves the graph up.
+- It moves right $2$ and up $5$ :: The number inside the bracket gives the horizontal move.
+- There is no mistake :: At $x = -5$ the square is $100$, not $0$.
+>> $x - 5 = 0$, so $x = 5$ || Find where the square is $0$.
+>> Vertex $(5, 2)$ || From $(0, 0)$ this is right $5$ and up $2$.
+@@frq Basic | Graph from the vertex
+(a) [3] Graph $y = (x + 1)^2 - 4$. Label the vertex and draw the axis of symmetry.
+>> Vertex $(-1, -4)$ and axis $x = -1$ || $h = -1$ and $k = -4$. || A1
+>> $(0, -3)$, $(-2, -3)$, $(1, 0)$ and $(-3, 0)$ || $a = 1$: from the vertex go over $1$ and up $1$, then over $2$ and up $4$, on both sides. || M1
+>> [[plot -8 8 -6 6 | grid | 1,2,-3 | vd -1 | @ -1,-4]] || Join the points with a smooth curve. || A1
+= Vertex $(-1, -4)$, axis $x = -1$
+?? expand((x+1)**2-4)==x**2+2*x-3
+(b) [2] Find the $y$-intercept of $y = -2(x - 3)^2 + 10$.
+>> $y = -2(0 - 3)^2 + 10 = -2(9) + 10$ || Put $x = 0$. Square before you multiply. || M1
+>> $y = -8$, so $(0, -8)$ || Add $-18 + 10$. || A1
+= $(0, -8)$
+?? -2*(0-3)**2+10==-8
+@@frq On-level | All the changes
+Let $f(x) = -\dfrac{1}{2}(x - 2)^2 + 5$.
+(a) [4] Describe the transformations from $y = x^2$.
+>> Reflection in the $x$-axis || $a$ is negative. || A1
+>> Vertical compression by a factor of $\dfrac{1}{2}$ || $|a| = \tfrac12$. || A1
+>> Shift right $2$ || $h = 2$. || A1
+>> Shift up $5$ || $k = 5$. || A1
+= Reflect in the $x$-axis, compress vertically by $\dfrac{1}{2}$, shift right $2$ and up $5$
+?? True
+(b) [3] Graph $f$.
+>> Vertex $(2, 5)$ || Start at $(h, k)$. || A1
+>> $(4, 3)$ and $(0, 3)$, $\; (6, -3)$ and $(-2, -3)$ || Over $2$: down $\tfrac12(4) = 2$. Over $4$: down $\tfrac12(16) = 8$. || M1
+>> [[plot -8 8 -6 6 | grid | -0.5,2,3 | @ 2,5 6,-3 -2,-3]] || Join the points with a smooth curve that opens downward. || A1
+= Vertex $(2, 5)$, through $(0, 3)$ and $(4, 3)$
+?? (-(x-2)**2/2+5).subs(x,6)==-3 and expand(-(x-2)**2/2+5)==-x**2/2+2*x+3
+@@frq Advanced | Move it again
+The graph of $y = 3(x + 2)^2 - 1$ is moved left $4$ and up $6$, then reflected in the $x$-axis.
+(a) [2] Write the equation after the two moves.
+>> Vertex: $(-2 - 4, -1 + 6) = (-6, 5)$ || Move the vertex. || M1
+>> $y = 3(x + 6)^2 + 5$ || The value of $a$ does not change when the graph moves. || A1
+= $y = 3(x + 6)^2 + 5$
+?? (-2-4,-1+6)==(-6,5)
+(b) [2] Write the equation after the reflection.
+>> $y = -\left(3(x + 6)^2 + 5\right)$ || A reflection in the $x$-axis changes the sign of every height. || M1
+>> $y = -3(x + 6)^2 - 5$ || Both terms change sign. The vertex is $(-6, -5)$. || A1
+= $y = -3(x + 6)^2 - 5$
+?? expand(-(3*(x+6)**2+5)-(-3*(x+6)**2-5))==0
+(c) [2] How many $x$-intercepts does the final graph have? Explain.
+>> The vertex, $(-6, -5)$, is below the $x$-axis || Find the highest point. || M1
+>> None, because the graph opens downward from there || Every height is $-5$ or less. || R1
+= None
+?? discriminant(-3*(x+6)**2-5,x)<0
+
+@@page 2 | Writing an equation from the vertex | 5.04 | 1 | Forms of a quadratic function | NC
+Use the vertex and one more point to find $a$.
+@@mcq First step
+A parabola has the vertex $(-3, 8)$ and passes through $(1, 0)$. What do you write first?
+* $y = a(x + 3)^2 + 8$ :: Put the vertex into vertex form and keep $a$ unknown.
+- $y = (x + 3)^2 + 8$ :: You do not know yet that $a = 1$.
+- $y = a(x - 3)^2 + 8$ :: $x - (-3) = x + 3$.
+- $y = a(x - 1)^2 + 0$ :: $(1, 0)$ is not the vertex.
+>> $y = a(x + 3)^2 + 8$ || Use $h = -3$ and $k = 8$.
+>> $0 = a(1 + 3)^2 + 8$ || Substitute the other point.
+>> $16a = -8$, so $a = -\dfrac{1}{2}$ || Solve for $a$.
+?? 16*(-R(1,2))+8==0
+@@mcq Conclusion
+The vertex of a parabola is $(2, 6)$, and it passes through $(5, 1)$. What do you know about $a$?
+* $a < 0$ :: The other point is lower than the vertex, so the parabola opens downward.
+- $a > 0$ :: Then every other point would be higher than $6$.
+- $a = 0$ :: Then it would be a horizontal line.
+- You cannot tell :: One more point is enough.
+>> $1 < 6$ || Compare the heights of the point and the vertex.
+>> The vertex is the highest point, so $a < 0$ || Use this to check the sign of your answer.
+@@mcq Common mistake
+A student solves $-6 = a(4 - 1)^2 + 3$ and writes $-6 = 9a + 3$, so $a = -\dfrac{1}{3}$. What is wrong?
+* $-6 - 3 = -9$, so $a = -1$ :: Subtract $3$ from both sides before dividing.
+- $(4 - 1)^2$ is $6$ :: $3^2 = 9$ is right.
+- The $3$ should be multiplied by $a$ :: The $3$ is outside the square.
+- Nothing is wrong :: $9 \times \left(-\tfrac13\right) + 3 = 0$, not $-6$.
+>> $9a = -6 - 3 = -9$ || Subtract $3$ from both sides.
+>> $a = -1$ || Divide both sides by $9$.
+?? -1*9+3==-6
+@@frq Basic | Find $a$
+(a) [3] Find the equation of the parabola with vertex $(1, 4)$ through $(3, 12)$.
+>> $y = a(x - 1)^2 + 4$ || Put the vertex into vertex form. || M1
+>> $12 = a(3 - 1)^2 + 4$, so $4a = 8$ and $a = 2$ || Substitute the point, subtract $4$, then divide by $4$. || A1
+>> $y = 2(x - 1)^2 + 4$ || Write the equation with this value of $a$. || A1
+= $y = 2(x - 1)^2 + 4$
+?? 2*(3-1)**2+4==12
+(b) [2] Write the equation of a parabola with the same shape as $y = -x^2$ and vertex $(-5, 0)$.
+>> $a = -1$, $h = -5$ and $k = 0$ || The same shape and direction means the same value of $a$. || M1
+>> $y = -(x + 5)^2$ || $x - (-5) = x + 5$. || A1
+= $y = -(x + 5)^2$
+?? True
+@@frq On-level | From a graph
+(a) [3] Write the equation of this parabola in vertex form.
+
+[[plot -8 8 -6 6 | grid | -1,-6,-4 | @ -3,5 -1,1]]
+>> $y = a(x + 3)^2 + 5$ || The vertex is $(-3, 5)$. || M1
+>> $1 = a(-1 + 3)^2 + 5$, so $4a = -4$ and $a = -1$ || Substitute $(-1, 1)$, subtract $5$, then divide by $4$. || A1
+>> $y = -(x + 3)^2 + 5$ || Write the equation. It opens downward, so $a < 0$ is right. || A1
+= $y = -(x + 3)^2 + 5$
+?? expand(-(x+3)**2+5)==-x**2-6*x-4
+(b) [2] Write it in standard form.
+>> $y = -(x^2 + 6x + 9) + 5$ || Expand the square first. || M1
+>> $y = -x^2 - 6x - 4$ || Change every sign in the bracket, then add $5$. || A1
+= $y = -x^2 - 6x - 4$
+?? expand(-(x+3)**2+5)==-x**2-6*x-4
+@@frq Advanced | Two points at one height
+A parabola passes through $(-1, 7)$ and $(5, 7)$. Its minimum value is $-2$.
+(a) [2] Find the vertex.
+>> Axis: $x = \dfrac{-1 + 5}{2} = 2$ || Two points at the same height are the same distance from the axis. || M1
+>> Vertex $(2, -2)$ || The minimum value is the $y$-coordinate of the vertex. || A1
+= $(2, -2)$
+?? R(-1+5,2)==2
+(b) [3] Find the equation in vertex form.
+>> $y = a(x - 2)^2 - 2$ || Put the vertex into vertex form. || M1
+>> $7 = a(5 - 2)^2 - 2$, so $9a = 9$ and $a = 1$ || Substitute $(5, 7)$, then solve. || A1
+>> $y = (x - 2)^2 - 2$ || Write the equation. || A1
+= $y = (x - 2)^2 - 2$
+?? (5-2)**2-2==7 and (-1-2)**2-2==7
+(c) [2] The point $(p, 14)$ is on the parabola and $p > 0$. Find $p$.
+>> $(p - 2)^2 - 2 = 14$, so $(p - 2)^2 = 16$ || Substitute the point and isolate the square. || M1
+>> $p = 6$ || $p - 2 = 4$ or $p - 2 = -4$. Reject $p = -2$, because $p > 0$. || A1
+= $p = 6$
+?? (6-2)**2-2==14
+
+@@page 3 | Intercept form | 5.05, 5.06 | 1, r5.5 | Forms of a quadratic function | NC
+Graph and write quadratics in the form $y = a(x - p)(x - q)$.
+@@mcq Key idea
+What are the $x$-intercepts of $y = 2(x - 3)(x + 8)$?
+* $3$ and $-8$ :: Each factor is $0$ at one of these values.
+- $-3$ and $8$ :: The signs change: $x - 3 = 0$ gives $x = 3$.
+- $6$ and $-16$ :: The $2$ does not change where $y = 0$.
+- $2$, $3$ and $-8$ :: $2$ is a stretch factor, not an intercept.
+>> $2(x - 3)(x + 8) = 0$ || On the $x$-axis, $y = 0$.
+>> $x = 3$ or $x = -8$ || Set each factor that contains $x$ equal to $0$.
+@@mcq First step
+You know the intercepts of a parabola from $y = a(x - p)(x - q)$. How do you find the vertex?
+* Find the mean of $p$ and $q$, then substitute it :: The axis of symmetry is halfway between the intercepts.
+- Multiply $p$ and $q$ :: This gives the $y$-intercept when $a = 1$.
+- Put $x = 0$ :: This gives the $y$-intercept.
+- Use $(p, q)$ :: $p$ and $q$ are both $x$-values.
+>> $x = \dfrac{p + q}{2}$ || Find the axis of symmetry.
+>> Substitute this $x$ into the equation || The result is the $y$-coordinate of the vertex.
+@@mcq Conclusion
+The equation of a parabola is $y = -3(x + 1)^2$. What does its graph do at the $x$-axis?
+* It touches the axis once, at $x = -1$ :: The two intercepts are the same.
+- It crosses the axis at $x = 1$ and $x = -1$ :: Both factors are $x + 1$.
+- It never meets the axis :: At $x = -1$ the height is $0$.
+- It crosses the axis at $x = -3$ :: $-3$ is the stretch factor.
+>> $y = -3(x + 1)(x + 1)$ || Write it in intercept form. $p = q = -1$.
+>> Vertex $(-1, 0)$ || The vertex is on the $x$-axis.
+@@frq Basic | Graph it
+Let $f(x) = (x + 4)(x - 2)$.
+(a) [2] Find the $x$-intercepts and the axis of symmetry.
+>> $(-4, 0)$ and $(2, 0)$ || Set each factor equal to $0$. || A1
+>> $x = \dfrac{-4 + 2}{2} = -1$ || The axis is halfway between them. || A1
+= $(-4, 0)$, $(2, 0)$; $x = -1$
+?? R(-4+2,2)==-1
+(b) [3] Find the vertex and draw the graph.
+>> $f(-1) = (-1 + 4)(-1 - 2) = 3(-3) = -9$ || Substitute the axis value. || M1
+>> Vertex $(-1, -9)$ || Write both coordinates. || A1
+>> [[plot -8 8 -10 4 | grid | 1,2,-8 | @ -4,0 2,0 -1,-9]] || Draw a smooth curve through the three points and $(0, -8)$. || A1
+= Vertex $(-1, -9)$
+?? (-1+4)*(-1-2)==-9
+@@frq On-level | Write the equation
+(a) [3] A parabola has $x$-intercepts $-1$ and $5$ and passes through $(3, 16)$. Find its equation.
+>> $y = a(x + 1)(x - 5)$ || Put the intercepts into intercept form. || M1
+>> $16 = a(3 + 1)(3 - 5)$, so $-8a = 16$ and $a = -2$ || Substitute the point, then divide by $-8$. || A1
+>> $y = -2(x + 1)(x - 5)$ || Write the equation. || A1
+= $y = -2(x + 1)(x - 5)$
+?? -2*(3+1)*(3-5)==16
+(b) [3] Write the equation of this parabola in intercept form.
+
+[[plot -8 8 -6 6 | grid | 0.5,1,-4 | @ -4,0 2,0 0,-4]]
+>> $y = a(x + 4)(x - 2)$ || Read the $x$-intercepts, $-4$ and $2$. || M1
+>> $-4 = a(0 + 4)(0 - 2)$, so $-8a = -4$ and $a = \dfrac{1}{2}$ || Substitute the $y$-intercept, $(0, -4)$. || A1
+>> $y = \dfrac{1}{2}(x + 4)(x - 2)$ || Write the equation. || A1
+= $y = \dfrac{1}{2}(x + 4)(x - 2)$
+?? expand((x+4)*(x-2)/2)==x**2/2+x-4
+@@frq Advanced | An arch
+An arch is a parabola. It meets the ground at $x = 0$ and $x = 12$, and its greatest height is $9$ m.
+(a) [3] Write its equation in intercept form.
+>> $y = ax(x - 12)$ || The intercepts are $0$ and $12$. || M1
+>> $9 = a(6)(6 - 12)$, so $-36a = 9$ and $a = -\dfrac{1}{4}$ || The vertex is halfway, at $x = 6$, with height $9$. || A1
+>> $y = -\dfrac{1}{4}x(x - 12)$ || Write the equation. || A1
+= $y = -\dfrac{1}{4}x(x - 12)$
+?? -R(1,4)*6*(6-12)==9
+(b) [3] A truck is $4$ m wide and $7.5$ m tall. It drives through the middle of the arch. Does it fit?
+>> The sides of the truck are at $x = 4$ and $x = 8$ || The middle is $x = 6$, and half of the width is $2$ m. || M1
+>> $y = -\dfrac{1}{4}(4)(4 - 12) = 8$ m || Find the height of the arch at the side of the truck. || A1
+>> It fits, because $8 > 7.5$ || The lowest part of the arch above the truck is $0.5$ m higher. || R1
+= Yes
+?? -R(1,4)*4*(4-12)==8
+(c) [2] Write the equation in vertex form.
+>> $h = 6$ and $k = 9$, with the same $a = -\dfrac{1}{4}$ || $a$ is the same in every form. || M1
+>> $y = -\dfrac{1}{4}(x - 6)^2 + 9$ || Check: at $x = 0$ the height is $-9 + 9 = 0$. || A1
+= $y = -\dfrac{1}{4}(x - 6)^2 + 9$
+?? expand(-(x-6)**2/4+9+x*(x-12)/4)==0
+
+@@page 4 | Graphing from standard form | 5.07 | 1, r5.3 | Forms of a quadratic function | NC
+Use the $y$-intercept, the axis of symmetry and a reflected point to graph $y = ax^2 + bx + c$.
+@@mcq First step
+How do you find the axis of symmetry of $y = 2x^2 - 12x + 5$?
+* $x = -\dfrac{-12}{2(2)} = 3$ :: Use $x = -\tfrac{b}{2a}$ with $a = 2$ and $b = -12$.
+- $x = -\dfrac{12}{2(2)} = -3$ :: $b$ is $-12$, so $-b$ is $+12$.
+- $x = \dfrac{12}{2} = 6$ :: Divide by $2a = 4$, not by $a$.
+- $x = 5$ :: $5$ is the $y$-intercept.
+>> $x = -\dfrac{b}{2a}$ || Write the formula for the axis of symmetry.
+>> $x = -\dfrac{-12}{2(2)} = \dfrac{12}{4} = 3$ || Substitute $b$ with its sign.
+@@mcq Key idea
+The graph of $y = x^2 - 4x + 1$ has the axis $x = 2$. Which point is the reflection of the $y$-intercept?
+* $(4, 1)$ :: $(0, 1)$ is $2$ units left of the axis, so its partner is $2$ units right.
+- $(-4, 1)$ :: The axis is $x = 2$, not $x = -2$.
+- $(2, 1)$ :: This is on the axis itself.
+- $(0, -1)$ :: Reflect across a vertical line, so the height stays $1$.
+>> $y$-intercept: $(0, 1)$ || Put $x = 0$.
+>> $2 + 2 = 4$, so $(4, 1)$ || Go the same distance on the other side at the same height.
+?? (x**2-4*x+1).subs(x,4)==1
+@@mcq Common mistake
+A student finds the axis of $y = -x^2 + 6x$ as $x = 3$ and says that the vertex is $(3, 0)$. What did they forget?
+* To substitute $x = 3$ to find $y$ :: $y = -9 + 18 = 9$, so the vertex is $(3, 9)$.
+- To change the sign of $3$ :: $-\tfrac{6}{2(-1)} = 3$ is right.
+- That there is no vertex, because $c = 0$ :: Every parabola has a vertex.
+- To use the $y$-intercept :: The $y$-intercept is $0$, but the vertex is not there.
+>> $y = -(3)^2 + 6(3)$ || Substitute the axis value into the equation.
+>> $y = -9 + 18 = 9$, so the vertex is $(3, 9)$ || $-(3)^2$ is $-9$, because only the $3$ is squared.
+?? -(3**2)+18==9
+@@frq Basic | Key points
+Let $y = x^2 + 4x - 1$.
+(a) [3] Find the axis of symmetry and the vertex.
+>> $x = -\dfrac{b}{2a} = -\dfrac{4}{2(1)} = -2$ || Substitute $a = 1$ and $b = 4$. || M1
+>> $y = (-2)^2 + 4(-2) - 1 = 4 - 8 - 1 = -5$ || Substitute $x = -2$. || M1
+>> Axis $x = -2$, vertex $(-2, -5)$ || Write the axis as an equation. || A1
+= $x = -2$; $(-2, -5)$
+?? (x**2+4*x-1).subs(x,-2)==-5
+(b) [3] Find the $y$-intercept and its reflection. Draw the graph.
+>> $(0, -1)$ || Put $x = 0$. || A1
+>> $(-4, -1)$ || Go $2$ units to the other side of the axis. || A1
+>> [[plot -8 8 -6 6 | grid | 1,4,-1 | @ -2,-5 0,-1 -4,-1]] || Draw a smooth curve through the three points. || A1
+= $(0, -1)$ and $(-4, -1)$
+?? (x**2+4*x-1).subs(x,-4)==-1
+@@frq On-level | Opening downward
+(a) [5] Graph $y = -2x^2 + 8x - 3$. Show the vertex, the $y$-intercept and one more point.
+>> $x = -\dfrac{b}{2a} = -\dfrac{8}{2(-2)} = 2$ || Find the axis with $a = -2$ and $b = 8$. || M1
+>> $y = -2(2)^2 + 8(2) - 3 = -8 + 16 - 3 = 5$ || Find the height of the vertex. || M1
+>> Vertex $(2, 5)$ || It is a maximum, because $a < 0$. || A1
+>> $(0, -3)$ and its reflection $(4, -3)$ || Put $x = 0$, then reflect across $x = 2$. || A1
+>> [[plot -8 8 -6 6 | grid | -2,8,-3 | @ 2,5 0,-3 4,-3]] || Draw a smooth curve that opens downward. || A1
+= Vertex $(2, 5)$, through $(0, -3)$ and $(4, -3)$
+?? (-2*x**2+8*x-3).subs(x,2)==5 and (-2*x**2+8*x-3).subs(x,4)==-3
+(b) [2] State the range of this function.
+>> The greatest value is $5$ || The vertex is the highest point. || M1
+>> $y \le 5$, or $(-\infty, 5]$ || $5$ is included. || A1
+= $(-\infty, 5]$
+?? True
+@@frq Advanced | Find the coefficients
+The graph of $y = x^2 + bx + c$ has the axis of symmetry $x = -3$ and passes through $(1, 9)$.
+(a) [2] Find $b$.
+>> $-\dfrac{b}{2(1)} = -3$ || Use $x = -\tfrac{b}{2a}$ with $a = 1$. || M1
+>> $b = 6$ || Multiply both sides by $-2$. || A1
+= $b = 6$
+?? -R(6,2)==-3
+(b) [2] Find $c$.
+>> $9 = 1^2 + 6(1) + c$ || Substitute the point $(1, 9)$. || M1
+>> $c = 2$ || Subtract $7$ from both sides. || A1
+= $c = 2$
+?? 1+6+2==9
+(c) [3] Find the least value of the function, and another point with the height $9$.
+>> $y = (-3)^2 + 6(-3) + 2 = 9 - 18 + 2 = -7$ || The least value is at the vertex, where $x = -3$. || M1A1
+>> $(-7, 9)$ || $(1, 9)$ is $4$ units right of the axis, so go $4$ units left of it. || A1
+= Least value $-7$; $(-7, 9)$
+?? (x**2+6*x+2).subs(x,-3)==-7 and (x**2+6*x+2).subs(x,-7)==9
+
+@@page 5 | Changing and choosing the form | 5.08, 5.09 | 2, 3, 4, r5.6 | Forms of a quadratic function | NC
+Change standard form to vertex form, and pick the form that shows what you need.
+@@mcq Key idea
+Which form shows the maximum or minimum value directly?
+* $y = -2(x - 3)^2 + 8$ :: Vertex form shows that the maximum is $8$.
+- $y = -2x^2 + 12x - 10$ :: Standard form shows the $y$-intercept, $-10$.
+- $y = -2(x - 1)(x - 5)$ :: Intercept form shows the zeros, $1$ and $5$.
+- $y + 10 = -2x^2 + 12x$ :: This is standard form with the constant moved.
+>> $-2(x - 3)^2 \le 0$ || A square is never negative, so this term is never positive.
+>> $y \le 8$ || The maximum is $k = 8$, at $x = 3$.
+?? expand(-2*(x-3)**2+8)==-2*x**2+12*x-10 and expand(-2*(x-1)*(x-5))==-2*x**2+12*x-10
+@@mcq First step
+What is the first step to write $y = 3x^2 - 12x + 5$ in vertex form?
+* $y = 3(x^2 - 4x) + 5$ :: Take $3$ out of the first two terms only.
+- $y = 3(x^2 - 12x) + 5$ :: $-12x \div 3 = -4x$.
+- $y = 3(x^2 - 4x + 5)$ :: The $5$ was not divided by $3$, so it cannot go inside.
+- $y = 3x^2 - 12x + 36 + 5$ :: Take out the $3$ before you complete the square.
+>> $y = 3(x^2 - 4x) + 5$ || The coefficient of $x^2$ inside the bracket must be $1$.
+>> $y = 3(x^2 - 4x + 4 - 4) + 5$ || Halve $-4$ and square it. Add and subtract $4$.
+>> $y = 3(x - 2)^2 - 12 + 5 = 3(x - 2)^2 - 7$ || $3 \times (-4) = -12$.
+?? expand(3*(x-2)**2-7)==3*x**2-12*x+5
+@@mcq Common mistake
+A student writes $x^2 + 6x + 1 = (x + 3)^2 + 1$. What is missing?
+* Subtracting $9$ :: $(x + 3)^2$ has an extra $9$, so the answer is $(x + 3)^2 - 8$.
+- Adding $9$ :: The $9$ is already inside the square.
+- Multiplying by $2$ :: The coefficient of $x^2$ is $1$.
+- Nothing is missing :: At $x = 0$ the left side is $1$, but the right side is $10$.
+>> $x^2 + 6x + 9 - 9 + 1$ || Add $9$ to make the square, and subtract it to keep the value.
+>> $(x + 3)^2 - 8$ || Combine $-9 + 1$.
+?? expand((x+3)**2-8)==x**2+6*x+1
+@@frq Basic | Leading coefficient 1
+(a) [3] Write $y = x^2 - 8x + 3$ in vertex form, and state the vertex.
+# Method 1: Complete the square
+>> $y = x^2 - 8x + 16 - 16 + 3$ || Halve $-8$ and square it. Add and subtract $16$. || M1
+>> $y = (x - 4)^2 - 13$ || Write the square and combine $-16 + 3$. || A1
+>> Vertex $(4, -13)$ || Read $(h, k)$. || A1
+# Method 2: Find the vertex first
+>> $x = -\dfrac{b}{2a} = -\dfrac{-8}{2(1)} = 4$ || Find the axis of symmetry. || M1
+>> $y = 4^2 - 8(4) + 3 = 16 - 32 + 3 = -13$, so the vertex is $(4, -13)$ || Substitute $x = 4$. || A1
+>> $y = (x - 4)^2 - 13$ || Use $a = 1$ with this vertex. || A1
+= $y = (x - 4)^2 - 13$; $(4, -13)$
+?? expand((x-4)**2-13)==x**2-8*x+3
+(b) [2] Write $y = (x + 2)(x - 6)$ in standard form.
+>> $y = x^2 - 6x + 2x - 12$ || Write all four products. || M1
+>> $y = x^2 - 4x - 12$ || Combine the middle terms. || A1
+= $y = x^2 - 4x - 12$
+?? expand((x+2)*(x-6))==x**2-4*x-12
+@@frq On-level | A common factor
+(a) [4] Write $y = -2x^2 - 12x - 11$ in vertex form.
+# Method 1: Complete the square
+>> $y = -2(x^2 + 6x) - 11$ || Take $-2$ out of the first two terms. || M1
+>> $y = -2(x^2 + 6x + 9 - 9) - 11$ || Halve $6$ and square it. Add and subtract $9$. || M1
+>> $y = -2(x + 3)^2 + 18 - 11$ || $-2 \times (-9) = +18$. || A1
+>> $y = -2(x + 3)^2 + 7$ || Combine $18 - 11$. || A1
+# Method 2: Find the vertex first
+>> $x = -\dfrac{b}{2a} = -\dfrac{-12}{2(-2)} = -3$ || Find the axis with $a = -2$ and $b = -12$. || M1
+>> $y = -2(-3)^2 - 12(-3) - 11$ || Substitute $x = -3$. || M1
+>> $y = -18 + 36 - 11 = 7$ || Work out each term. The vertex is $(-3, 7)$. || A1
+>> $y = -2(x + 3)^2 + 7$ || Use $a = -2$ with this vertex. || A1
+= $y = -2(x + 3)^2 + 7$
+?? expand(-2*(x+3)**2+7)==-2*x**2-12*x-11
+(b) [3] Three forms of one function are $y = x^2 - 2x - 15$, $\; y = (x - 5)(x + 3)$ and $y = (x - 1)^2 - 16$. Say which form shows (i) the zeros, (ii) the $y$-intercept and (iii) the minimum, and give each one.
+>> (i) $y = (x - 5)(x + 3)$: the zeros are $5$ and $-3$ || Intercept form shows the zeros. || A1
+>> (ii) $y = x^2 - 2x - 15$: the $y$-intercept is $-15$ || In standard form it is $c$. || A1
+>> (iii) $y = (x - 1)^2 - 16$: the minimum is $-16$ || Vertex form shows it as $k$. || A1
+= Zeros $5$ and $-3$; $y$-intercept $-15$; minimum $-16$
+?? expand((x-5)*(x+3))==x**2-2*x-15 and expand((x-1)**2-16)==x**2-2*x-15
+@@frq Advanced | All three forms
+Let $f(x) = 2x^2 - 4x - 30$.
+(a) [2] Write $f(x)$ in intercept form.
+>> $2(x^2 - 2x - 15)$ || Take out the GCF. || M1
+>> $2(x - 5)(x + 3)$ || Two numbers with product $-15$ and sum $-2$ are $-5$ and $3$. || A1
+= $f(x) = 2(x - 5)(x + 3)$
+?? expand(2*(x-5)*(x+3))==2*x**2-4*x-30
+(b) [3] Write $f(x)$ in vertex form.
+>> $2(x^2 - 2x + 1 - 1) - 30$ || Take $2$ out of the first two terms and complete the square. || M1
+>> $2(x - 1)^2 - 2 - 30$ || $2 \times (-1) = -2$. || A1
+>> $2(x - 1)^2 - 32$ || Combine the numbers. || A1
+= $f(x) = 2(x - 1)^2 - 32$
+?? expand(2*(x-1)**2-32)==2*x**2-4*x-30
+(c) [3] For which value of $m$ does $y = f(x) + m$ touch the $x$-axis once? Write that function as a square.
+>> $y = 2(x - 1)^2 - 32 + m$ || Adding $m$ moves the graph up by $m$. || M1
+>> $m = 32$ || The vertex must be on the $x$-axis, so $-32 + m = 0$. || A1
+>> $y = 2(x - 1)^2$ || Substitute $m = 32$. || A1
+= $m = 32$; $y = 2(x - 1)^2$
+?? discriminant(2*x**2-4*x-30+32,x)==0
+
+@@page 6 | When a quadratic meets a condition | 5.10, 5.11 | 3, 4, r5.5 | Using quadratic functions | NC
+Use a graph or an equation to find where $f(x)$ equals, is above or is below a value.
+@@mcq Key idea
+How do you see the solutions of $f(x) > 0$ on a graph?
+* The $x$-values where the graph is above the $x$-axis :: $f(x)$ is the height of the graph.
+- The $x$-values to the right of the $y$-axis :: That is $x > 0$.
+- The $y$-values where the graph is above the $x$-axis :: Solutions are $x$-values.
+- The points where the graph crosses the $x$-axis :: There $f(x) = 0$.
+>> $f(x) > 0$ means that the height is positive || Look at the parts of the graph above the $x$-axis.
+>> Give the $x$-values of those parts || Read them along the $x$-axis.
+@@mcq Conclusion
+A parabola opens downward and has the zeros $-2$ and $4$. Where is $f(x) > 0$?
+* $-2 < x < 4$ :: The graph is above the axis between the zeros.
+- $x < -2$ or $x > 4$ :: The graph is below the axis there.
+- $x > 4$ :: The graph goes down after $4$.
+- Nowhere :: The vertex is above the axis, between the zeros.
+>> Opens downward: the highest point is between the zeros || Sketch the shape.
+>> $-2 < x < 4$ || The zeros are not included, because $f = 0$ there.
+@@mcq First step
+How do you solve $f(x) = 7$ if $f(x) = x^2 - 6x + 12$?
+* Write $x^2 - 6x + 12 = 7$, then make one side $0$ :: This gives $x^2 - 6x + 5 = 0$.
+- Work out $f(7)$ :: $7$ is the output, not the input.
+- Solve $x^2 - 6x + 12 = 0$ :: This is $f(x) = 0$.
+- Find the vertex :: This gives only the lowest point.
+>> $x^2 - 6x + 5 = 0$ || Subtract $7$ from both sides.
+>> $(x - 1)(x - 5) = 0$, so $x = 1$ or $x = 5$ || Factor, then set each factor equal to $0$.
+?? set(solve(x**2-6*x+5,x))=={1,5}
+@@frq Basic | Read the graph
+The graph shows $y = f(x)$.
+
+[[plot -8 8 -6 6 | grid | 1,-2,-3]]
+(a) [2] For which values of $x$ is $f(x) = 0$, and for which is $f(x) = 5$?
+>> $f(x) = 0$: $\; x = -1$ and $x = 3$ || Read the $x$-intercepts. || A1
+>> $f(x) = 5$: $\; x = -2$ and $x = 4$ || Look along the height $y = 5$. || A1
+= $-1$ and $3$; $-2$ and $4$
+?? set(solve(x**2-2*x-3-5,x))=={-2,4}
+(b) [2] For which values of $x$ is $f(x) < 0$, and for which is $f(x) > 0$?
+>> $f(x) < 0$: $\; -1 < x < 3$ || The graph is below the $x$-axis between the zeros. || A1
+>> $f(x) > 0$: $\; x < -1$ or $x > 3$ || The graph is above the axis outside the zeros. || A1
+= $-1 < x < 3$; $x < -1$ or $x > 3$
+?? solveset(x**2-2*x-3<0,x,S.Reals)==Interval.open(-1,3)
+@@frq On-level | With an equation
+Let $g(x) = -x^2 + 2x + 8$.
+(a) [3] Solve $g(x) = 5$, and explain the result on the graph.
+>> $-x^2 + 2x + 8 = 5$, so $x^2 - 2x - 3 = 0$ || Subtract $5$, then multiply by $-1$. || M1
+>> $(x - 3)(x + 1) = 0$, so $x = 3$ or $x = -1$ || Factor, then set each factor equal to $0$. || A1
+>> The graph meets the line $y = 5$ at $(3, 5)$ and $(-1, 5)$ || Each solution is the $x$-coordinate of a meeting point. || R1
+= $x = 3$ or $x = -1$
+?? set(solve(-x**2+2*x+3,x))=={3,-1}
+(b) [3] For which values of $x$ is $g(x) \ge 0$?
+>> $-(x^2 - 2x - 8) = -(x - 4)(x + 2) = 0$, so $x = 4$ or $x = -2$ || Find the zeros. || M1
+>> The graph opens downward || $a = -1$, so the graph is above the axis between the zeros. || M1
+>> $-2 \le x \le 4$ || Include the zeros, because of $\ge$. || A1
+= $-2 \le x \le 4$
+?? solveset(-x**2+2*x+8>=0,x,S.Reals)==Interval(-2,4)
+@@frq Advanced | Above a line
+Let $f(x) = x^2 - 4x + 7$.
+(a) [2] Show that $f(x) > 0$ for every $x$.
+>> $f(x) = x^2 - 4x + 4 - 4 + 7 = (x - 2)^2 + 3$ || Complete the square. || M1
+>> $(x - 2)^2 \ge 0$, so $f(x) \ge 3 > 0$ || A square is never negative. || R1
+= $f(x) \ge 3$ (AG)
+?? expand((x-2)**2+3)==x**2-4*x+7
+(b) [3] For which values of $x$ is $f(x) < 12$?
+>> $x^2 - 4x - 5 = 0$ at the ends || Set $f(x) = 12$ and subtract $12$. || M1
+>> $(x - 5)(x + 1) = 0$, so $x = 5$ or $x = -1$ || Factor, then solve. || A1
+>> $-1 < x < 5$ || The parabola opens upward, so it is below $12$ between these values. || A1
+= $-1 < x < 5$
+?? solveset(x**2-4*x+7<12,x,S.Reals)==Interval.open(-1,5)
+(c) [3] Find $k$ if $f(x) = k$ has two solutions that are $6$ units apart.
+>> $x = 2 + 3 = 5$ and $x = 2 - 3 = -1$ || The solutions are the same distance from the axis, $x = 2$. || M1
+>> $k = f(5) = 25 - 20 + 7$ || Substitute one of them. || M1
+>> $k = 12$ || Check: $f(-1) = 1 + 4 + 7 = 12$. || A1
+= $k = 12$
+?? 25-20+7==12 and 1+4+7==12
+
+@@page 7 | Modeling with quadratic functions | 5.12 | 2, 3, 4, r5.8 | Using quadratic functions | C
+Build a quadratic model and explain its vertex and intercepts in context.
+@@mcq Key idea
+$h(t)$ is the height of a ball after $t$ seconds. What does the vertex $(2, 21)$ mean?
+* The ball reaches its greatest height, $21$ m, after $2$ seconds :: The first coordinate is time and the second is height.
+- The ball travels for $2$ seconds and lands $21$ m away :: The second coordinate is a height, not a distance.
+- The ball starts at a height of $21$ m :: The starting height is $h(0)$.
+- The ball lands after $21$ seconds :: It lands when $h(t) = 0$.
+>> Input: time in seconds. Output: height in meters. || Read the units of each coordinate.
+>> $(2, 21)$ is the highest point || A path in the air opens downward.
+@@mcq First step
+The profit is $P(x) = -4x^2 + 80x - 150$. How do you find the price that gives the greatest profit?
+* Find $x = -\dfrac{b}{2a}$ :: The greatest value is at the vertex.
+- Solve $P(x) = 0$ :: This gives the prices with no profit.
+- Find $P(0)$ :: This is the profit when the price is $0$.
+- Use the largest price possible :: The profit falls after the vertex.
+>> $x = -\dfrac{80}{2(-4)} = 10$ || Find the $x$-coordinate of the vertex.
+>> $P(10) = -400 + 800 - 150 = 250$ || Substitute to find the greatest profit.
+?? (-4*x**2+80*x-150).subs(x,10)==250
+@@mcq Conclusion
+A model for the height of a rocket gives $h(t) = 0$ at $t = -0.5$ and $t = 9$. What does this tell you?
+* The rocket lands after $9$ seconds :: Time starts at $t = 0$, so only the positive value has a meaning.
+- The rocket is launched at $t = -0.5$ :: The model starts at $t = 0$.
+- The rocket is in the air for $9.5$ seconds :: The time before $t = 0$ does not count.
+- The model is wrong :: A model can have values outside its domain.
+>> Domain: $t \ge 0$ || Negative times are before the launch.
+>> $t = 9$ || At this time the height is $0$ again.
+@@frq Basic | A jump
+The height of a frog is $h(t) = -5t^2 + 6t$ meters after $t$ seconds.
+(a) [2] When does the frog land?
+>> $-5t^2 + 6t = 0$, so $t(-5t + 6) = 0$ || On the ground, $h = 0$. Take out the common factor. || M1
+>> $t = 1.2$ s || $t = 0$ is the start of the jump. || A1
+= $1.2$ s
+?? -5*1.2**2+6*1.2==0 or abs(-5*1.44+7.2)<1e-9
+(b) [3] Find the greatest height.
+# Method 1: Axis of symmetry
+>> $t = -\dfrac{b}{2a} = -\dfrac{6}{2(-5)} = 0.6$ || Find when the frog is at its highest. || M1
+>> $h(0.6) = -5(0.6)^2 + 6(0.6)$ || Substitute into the model. || M1
+>> $h = 1.8$ m || $-1.8 + 3.6 = 1.8$. || A1
+# Method 2: Graphing calculator
+>> $y = -5x^2 + 6x$ || Graph the height for $0 \le x \le 2$ and $0 \le y \le 3$. || M1
+>> $(0.6, 1.8)$ || Use G-Solv, then MAX. || M1
+>> $1.8$ m || The $y$-coordinate is the height. || A1
+= $1.8$ m
+?? abs(-5*.36+3.6-1.8)<1e-9
+@@frq On-level | Build the model
+A drone takes off from a roof $6$ m high. Its path is a parabola. After $5$ seconds it reaches its greatest height, $31$ m.
+(a) [3] Write its height, $h(t)$, in vertex form.
+>> $h(t) = a(t - 5)^2 + 31$ || The vertex is $(5, 31)$. || M1
+>> $6 = a(0 - 5)^2 + 31$, so $25a = -25$ and $a = -1$ || At $t = 0$ the height is $6$. || A1
+>> $h(t) = -(t - 5)^2 + 31$ || Write the model. || A1
+= $h(t) = -(t - 5)^2 + 31$
+?? -(0-5)**2+31==6
+(b) [3] When does it reach the ground? Give your answer to $3$ significant figures.
+# Method 1: Square roots
+>> $-(t - 5)^2 + 31 = 0$, so $(t - 5)^2 = 31$ || Set $h = 0$ and isolate the square. || M1
+>> $t = 5 \pm \sqrt{31}$ || Take both square roots. || A1
+>> $t = 10.6 \; (10.567\ldots)$ s || Reject the negative value. || A1
+# Method 2: Graphing calculator
+>> $y = -(x - 5)^2 + 31$ || Graph the height for $0 \le x \le 12$ and $-5 \le y \le 35$. || M1
+>> $x = 10.6 \; (10.567\ldots)$ || Use G-Solv, then ROOT. || A1
+>> $t = 10.6$ s || The other root is negative, so it is before the start. || A1
+= $10.6$ s
+?? near(5+sqrt(31),10.6)
+(c) [2] For how long is the drone higher than $22$ m?
+>> $-(t - 5)^2 + 31 = 22$, so $(t - 5)^2 = 9$ and $t = 2$ or $t = 8$ || Find when the height is exactly $22$ m. || M1
+>> $8 - 2 = 6$ s || The drone is higher than $22$ m between these times. || A1
+= $6$ seconds
+?? -(2-5)**2+31==22 and -(8-5)**2+31==22
+@@frq Advanced | Ticket prices
+A cinema sells $300$ tickets a day at $200$ baht each. For every $10$ baht it adds to the price, it sells $10$ fewer tickets.
+(a) [3] The price goes up by $10$ baht $n$ times. Show that the income is $R = -100n^2 + 1000n + 60\,000$.
+>> Price $200 + 10n$ and tickets $300 - 10n$ || Write both amounts after $n$ increases. || M1
+>> $R = (200 + 10n)(300 - 10n)$ || Income is price times tickets. || M1
+>> $R = 60\,000 - 2000n + 3000n - 100n^2 = -100n^2 + 1000n + 60\,000$ || Expand and combine like terms. || A1
+= $R = -100n^2 + 1000n + 60\,000$ (AG)
+?? expand((200+10*x)*(300-10*x))==-100*x**2+1000*x+60000
+(b) [3] Find the price that gives the greatest income, and that income.
+>> $n = -\dfrac{b}{2a} = -\dfrac{1000}{2(-100)} = 5$ || Find the $n$-coordinate of the vertex. || M1
+>> Price $= 200 + 10(5) = 250$ baht || Change $n$ to a price. || A1
+>> $R = 250 \times 250 = 62\,500$ baht || Tickets: $300 - 50 = 250$. || A1
+= $250$ baht; $62\,500$ baht
+?? (200+50)*(300-50)==62500
+(c) [2] For which values of $n$ is the income at least $60\,000$ baht?
+>> $-100n^2 + 1000n = 0$, so $-100n(n - 10) = 0$ and $n = 0$ or $n = 10$ || Set $R = 60\,000$. || M1
+>> $0 \le n \le 10$ || The graph opens downward, so it is above this value between the two solutions. || A1
+= $0 \le n \le 10$
+?? solveset(-100*x**2+1000*x>=0,x,S.Reals)==Interval(0,10)
+
+@@page 8 | A line and a parabola | 5.13 | 4, 6, r3.2 | Using quadratic functions | NC
+Solve systems with one linear and one quadratic equation.
+@@mcq First step
+How do you begin to solve $y = x^2 - 2x$ and $y = x + 4$?
+* Write $x^2 - 2x = x + 4$ :: Both sides equal $y$ at a meeting point.
+- Write $x^2 - 2x = 0$ and $x + 4 = 0$ :: This finds where each graph meets the $x$-axis.
+- Add the two equations :: This gives $2y$ and does not remove a variable.
+- Find the vertex of the parabola :: This is not needed.
+>> $x^2 - 3x - 4 = 0$ || Subtract $x$ and $4$ from both sides.
+>> $(x - 4)(x + 1) = 0$, so $x = 4$ or $x = -1$ || Factor and solve.
+>> $(4, 8)$ and $(-1, 3)$ || Substitute into $y = x + 4$.
+?? set(solve(x**2-2*x-x-4,x))=={4,-1}
+@@mcq Conclusion
+Setting a line equal to a parabola gives a quadratic with a discriminant of $-7$. What does this mean?
+* The line and the parabola do not meet :: There are no real solutions.
+- They meet at one point :: This needs a discriminant of $0$.
+- They meet at two points :: This needs a positive discriminant.
+- They meet at $x = -7$ :: The discriminant is not a solution.
+>> $b^2 - 4ac < 0$ || The equation has no real solution.
+>> No meeting point || Each real solution is the $x$-coordinate of a meeting point.
+@@mcq Common mistake
+A student solves a line and parabola system and gives the answer "$x = 2$ and $x = 5$". What is missing?
+* The $y$-coordinate for each $x$ :: Each solution of a system is a point.
+- A third solution :: A line and a parabola meet at most twice.
+- The vertex :: The vertex is usually not a solution.
+- Nothing is missing :: Two unknowns need two values for each solution.
+>> Substitute $x = 2$ into the line || The line is easier to use than the parabola.
+>> Substitute $x = 5$ into the line || Write both answers as points $(x, y)$.
+@@frq Basic | Factor the difference
+(a) [4] Solve $y = x^2$ and $y = 2x + 8$.
+>> $x^2 = 2x + 8$, so $x^2 - 2x - 8 = 0$ || Set the two expressions for $y$ equal, then make one side $0$. || M1
+>> $(x - 4)(x + 2) = 0$, so $x = 4$ or $x = -2$ || Factor, then set each factor equal to $0$. || A1
+>> $y = 2(4) + 8 = 16$ and $y = 2(-2) + 8 = 4$ || Substitute each $x$ into the line. || M1
+>> $(4, 16)$ and $(-2, 4)$ || Check in $y = x^2$: $4^2 = 16$ and $(-2)^2 = 4$. || A1
+= $(4, 16)$ and $(-2, 4)$
+?? set(solve(x**2-2*x-8,x))=={4,-2}
+(b) [2] Write the solutions of the system in this graph.
+
+[[plot -8 8 -6 6 | grid | -1,0,4 | 1,2]]
+>> $(-2, 0)$ || Read the first meeting point. || A1
+>> $(1, 3)$ || Read the second meeting point. || A1
+= $(-2, 0)$ and $(1, 3)$
+?? set(solve(4-x**2-x-2,x))=={-2,1}
+@@frq On-level | Two forms
+(a) [4] Solve $y = x^2 + 3x - 4$ and $y = -x + 1$.
+>> $x^2 + 3x - 4 = -x + 1$, so $x^2 + 4x - 5 = 0$ || Set the expressions equal. Add $x$ and subtract $1$. || M1
+>> $(x + 5)(x - 1) = 0$, so $x = -5$ or $x = 1$ || Factor and solve. || A1
+>> $y = -(-5) + 1 = 6$ and $y = -1 + 1 = 0$ || Substitute into the line. || M1
+>> $(-5, 6)$ and $(1, 0)$ || Write each solution as a point. || A1
+= $(-5, 6)$ and $(1, 0)$
+?? set(solve(x**2+4*x-5,x))=={-5,1}
+(b) [4] Solve $y = x^2 - 4x + 9$ and $2x - y = 0$.
+>> $y = 2x$ || Write the line with $y$ alone. || M1
+>> $x^2 - 4x + 9 = 2x$, so $x^2 - 6x + 9 = 0$ || Set the expressions equal and make one side $0$. || M1
+>> $(x - 3)^2 = 0$, so $x = 3$ || The left side is a perfect square, so there is one solution. || A1
+>> $(3, 6)$ || $y = 2(3)$. The line touches the parabola at this point. || A1
+= $(3, 6)$
+?? solve(x**2-6*x+9,x)==[3] and 9-12+9==6
+@@frq Advanced | How many times?
+The line is $y = 2x + k$ and the parabola is $y = x^2 - 2x + 3$.
+(a) [3] Find $k$ if they meet at exactly one point.
+>> $x^2 - 2x + 3 = 2x + k$, so $x^2 - 4x + (3 - k) = 0$ || Set the expressions equal and make one side $0$. || M1
+>> $(-4)^2 - 4(1)(3 - k) = 0$ || One meeting point means that the discriminant is $0$. || M1
+>> $16 - 12 + 4k = 0$, so $k = -1$ || Expand, then solve. || A1
+= $k = -1$
+?? discriminant(x**2-4*x+4,x)==0
+(b) [2] Find that point.
+>> $x^2 - 4x + 4 = 0$, so $(x - 2)^2 = 0$ and $x = 2$ || Substitute $k = -1$. || M1
+>> $y = 2(2) - 1 = 3$, so $(2, 3)$ || Use the line. || A1
+= $(2, 3)$
+?? 4-4+3==3
+(c) [3] Find where they meet when $k = 8$.
+>> $x^2 - 4x - 5 = 0$ || Substitute $k = 8$: $3 - 8 = -5$. || M1
+>> $(x - 5)(x + 1) = 0$, so $x = 5$ or $x = -1$ || Factor and solve. || A1
+>> $(5, 18)$ and $(-1, 6)$ || Use $y = 2x + 8$. || A1
+= $(5, 18)$ and $(-1, 6)$
+?? 25-10+3==18 and 1+2+3==6

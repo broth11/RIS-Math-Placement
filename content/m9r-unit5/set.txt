@@ -187,7 +187,7 @@ Consider $x^2 - 6x + k = 0$.
 = Two for $k < 9$, one for $k = 9$, none for $k > 9$
 ?? discriminant(x**2-6*x+9,x)==0
 (d) [2] Show that the two solutions always add to $6$.
->> $x = \dfrac{6 \pm \sqrt{36 - 4k}}{2} = 3 \pm \dfrac{\sqrt{36 - 4k}}{2}$ || Use the formula. || M1
+>> $x = \dfrac{6 \pm \sqrt{36 - 4k}}{2} = 3 \pm \dfrac{\sqrt{36 - 4k}}{2}$ || Use the quadratic formula with $a = 1$, $b = -6$ and $c = k$. || M1
 >> The $\pm$ parts cancel in the sum, so it is $3 + 3 = 6$ || Add the solution with $+$ and the solution with $-$. || A1
 = $3 + 3 = 6$ (AG)
 ?? expand(sum(solve(x**2-6*x+2,x)))==6
