@@ -1,0 +1,1122 @@
+window.UNITS=window.UNITS||{};
+window.UNITS.e5={
+ "id": "e5",
+ "no": 5,
+ "title": "Systems of Linear Equations",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Solving by graphing",
+   "skills": "Solving systems of linear equations by graphing",
+   "topic": "Systems",
+   "uses": [
+    "e4.4"
+   ],
+   "goal": "Find where two lines cross.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e5-p1-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "The solution of a system of two linear equations, seen on a graph, is",
+     "opts": [
+      {
+       "t": "the point where the lines cross",
+       "fb": "It satisfies both equations.",
+       "ok": true
+      },
+      {
+       "t": "the slope of the lines",
+       "fb": "A slope is not a point.",
+       "ok": false
+      },
+      {
+       "t": "the $y$-intercept of the first line",
+       "fb": "That satisfies only one equation.",
+       "ok": false
+      },
+      {
+       "t": "every point on either line",
+       "fb": "A solution must satisfy both.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "A point on both lines satisfies both equations",
+       "r": "Use the meaning of a graph."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p1-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which point solves $y = x + 2$ and $y = 2x - 1$?",
+     "opts": [
+      {
+       "t": "$(1, 3)$",
+       "fb": "$2x - 1 = 1$ at $x = 1$.",
+       "ok": false
+      },
+      {
+       "t": "$(2, 4)$",
+       "fb": "$2x - 1 = 3$ at $x = 2$.",
+       "ok": false
+      },
+      {
+       "t": "$(5, 3)$",
+       "fb": "The coordinates are swapped.",
+       "ok": false
+      },
+      {
+       "t": "$(3, 5)$",
+       "fb": "$3 + 2 = 5$ and $2(3) - 1 = 5$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x = 3$: $x + 2 = 5$ and $2x - 1 = 5$",
+       "r": "Test the point in both equations."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p1-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student says $(1, 4)$ solves $y = 3x + 1$ and $y = x + 5$ because it satisfies the first equation. What is wrong?",
+     "opts": [
+      {
+       "t": "It must satisfy both equations",
+       "fb": "$1 + 5 = 6$, not $4$.",
+       "ok": true
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "One equation is not enough.",
+       "ok": false
+      },
+      {
+       "t": "The point is not on the first line",
+       "fb": "$3(1) + 1 = 4$, so it is.",
+       "ok": false
+      },
+      {
+       "t": "Systems can only be solved by graphing",
+       "fb": "A check by substitution is valid.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x + 5 = 6 \\ne 4$",
+       "r": "Substitute into the second equation too."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p1-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Check a solution",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Is $(2, 3)$ a solution of $x + y = 5$ and $2x - y = 1$?",
+       "sol": [
+        {
+         "w": "$2 + 3 = 5$",
+         "r": "Substitute into the first equation.",
+         "m": "M1"
+        },
+        {
+         "w": "$2(2) - 3 = 1$, so yes",
+         "r": "Substitute into the second equation. Both are true.",
+         "m": "A1"
+        }
+       ],
+       "ans": "Yes"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Is $(4, 1)$ a solution of the same system?",
+       "sol": [
+        {
+         "w": "$4 + 1 = 5$, but $2(4) - 1 = 7$",
+         "r": "Test both equations.",
+         "m": "M1"
+        },
+        {
+         "w": "No, because the second equation is false",
+         "r": "A solution must make both true.",
+         "m": "R1"
+        }
+       ],
+       "ans": "No"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e5-p1-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Read the crossing",
+     "stem": "[[plot -2 6 -2 8 | grid | 1,1 | -1,5 | @ 2,3]]\n\nThe solid line is $y = x + 1$ and the dashed line is $y = -x + 5$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Use the graph to solve the system.",
+       "sol": [
+        {
+         "w": "The lines cross at $(2, 3)$",
+         "r": "Read the crossing point.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 2$, $y = 3$",
+         "r": "Write both values.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(2, 3)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Check your answer in both equations.",
+       "sol": [
+        {
+         "w": "$2 + 1 = 3$",
+         "r": "Substitute into $y = x + 1$.",
+         "m": "M1"
+        },
+        {
+         "w": "$-2 + 5 = 3$",
+         "r": "Substitute into $y = -x + 5$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "Both are true"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e5-p1-m4",
+     "type": "mcq",
+     "kind": "Solving by graphing",
+     "stem": "To solve $2x + 1 = 7 - x$ with graphs, you graph",
+     "opts": [
+      {
+       "t": "$y = 2x + 1 - 7 - x$ and read the $y$-intercept",
+       "fb": "The solution is not a $y$-intercept.",
+       "ok": false
+      },
+      {
+       "t": "both lines, then read the $y$-value where they cross",
+       "fb": "The equation asks for $x$.",
+       "ok": false
+      },
+      {
+       "t": "only $y = 2x + 1$",
+       "fb": "Both sides are needed.",
+       "ok": false
+      },
+      {
+       "t": "$y = 2x + 1$ and $y = 7 - x$, then read the $x$-value where they cross",
+       "fb": "Each side of the equation is one line.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "The lines cross at $(2, 5)$, so $x = 2$",
+       "r": "Graph each side and read the $x$-coordinate."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p1-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Two plans",
+     "stem": "Plan A: $y = 2x + 1$. Plan B: $y = x + 4$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the crossing point of the two lines, without a graph, and check it.",
+       "sol": [
+        {
+         "w": "$2x + 1 = x + 4$",
+         "r": "At the crossing both $y$-values are equal.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 3$",
+         "r": "Subtract $x$ and $1$ from both sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 7$, and $3 + 4 = 7$",
+         "r": "Substitute into both equations.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(3, 7)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "For which values of $x$ is Plan B greater than Plan A?",
+       "sol": [
+        {
+         "w": "$x + 4 > 2x + 1$ means $x < 3$",
+         "r": "Compare the lines on each side of the crossing.",
+         "m": "M1"
+        },
+        {
+         "w": "Plan B is greater when $x < 3$",
+         "r": "B starts higher and A grows faster.",
+         "m": "R1"
+        }
+       ],
+       "ans": "$x < 3$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 2,
+   "title": "Substitution",
+   "skills": "Solving systems of linear equations by substitution",
+   "topic": "Systems",
+   "uses": [
+    1
+   ],
+   "goal": "Replace one variable using the other equation.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e5-p2-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "For $y = 2x + 1$ and $x + y = 10$, what is the first step of substitution?",
+     "opts": [
+      {
+       "t": "Write $x + 2x = 10$",
+       "fb": "The $+1$ must be kept.",
+       "ok": false
+      },
+      {
+       "t": "Write $2x + 1 = 10$",
+       "fb": "The $x$ in $x + y$ is lost.",
+       "ok": false
+      },
+      {
+       "t": "Write $x + (2x + 1) = 10$",
+       "fb": "Replace $y$ in the second equation.",
+       "ok": true
+      },
+      {
+       "t": "Write $y + 1 = 10$",
+       "fb": "This removes the wrong variable.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x + (2x + 1) = 10$",
+       "r": "Substitute $2x + 1$ for $y$."
+      },
+      {
+       "w": "$3x + 1 = 10$, so $x = 3$",
+       "r": "Collect the terms and solve."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p2-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "After finding $x = 3$ in a system, a student stops. What is still needed?",
+     "opts": [
+      {
+       "t": "Find $y$ by substituting $x = 3$ into an equation",
+       "fb": "A solution is an ordered pair.",
+       "ok": true
+      },
+      {
+       "t": "Graph both equations",
+       "fb": "This is not needed.",
+       "ok": false
+      },
+      {
+       "t": "Find a second value of $x$",
+       "fb": "A linear system with one solution has one $x$.",
+       "ok": false
+      },
+      {
+       "t": "Nothing",
+       "fb": "The pair needs a $y$-value.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = 2(3) + 1 = 7$",
+       "r": "Substitute back, then state $(3, 7)$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p2-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which equation is easiest to substitute from?",
+     "opts": [
+      {
+       "t": "$3x + 5y = 7$",
+       "fb": "Both letters have coefficients.",
+       "ok": false
+      },
+      {
+       "t": "$x = 4y - 3$",
+       "fb": "$x$ is already alone.",
+       "ok": true
+      },
+      {
+       "t": "$2x - 6y = 1$",
+       "fb": "Dividing gives fractions.",
+       "ok": false
+      },
+      {
+       "t": "$7x + 2y = 9$",
+       "fb": "Isolating a letter gives fractions.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x = 4y - 3$ already has $x$ alone",
+       "r": "Choose an equation with a variable on its own."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p2-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Variable already alone",
+     "stem": "Solve by substitution.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$y = x + 4$ and $x + y = 12$",
+       "sol": [
+        {
+         "w": "$x + (x + 4) = 12$",
+         "r": "Replace $y$ with $x + 4$.",
+         "m": "M1"
+        },
+        {
+         "w": "$2x = 8$, so $x = 4$",
+         "r": "Subtract $4$, then divide by $2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 8$",
+         "r": "Substitute $x = 4$ into $y = x + 4$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(4, 8)$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$x = 3y$ and $x - y = 8$",
+       "sol": [
+        {
+         "w": "$3y - y = 8$",
+         "r": "Replace $x$ with $3y$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 4$",
+         "r": "Divide $2y = 8$ by $2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 12$",
+         "r": "Substitute into $x = 3y$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(12, 4)$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "e5-p2-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Isolate first",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $2x + y = 11$ and $3x - 2y = 6$ by substitution.",
+       "sol": [
+        {
+         "w": "$y = 11 - 2x$",
+         "r": "Solve the first equation for $y$.",
+         "m": "M1"
+        },
+        {
+         "w": "$3x - 2(11 - 2x) = 6$",
+         "r": "Substitute into the second equation.",
+         "m": "M1"
+        },
+        {
+         "w": "$7x - 22 = 6$, so $x = 4$",
+         "r": "Expand, collect the terms and divide.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 3$",
+         "r": "Substitute $x = 4$ into $y = 11 - 2x$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(4, 3)$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e5-p2-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Ticket sales",
+     "stem": "A show sold $120$ tickets. Adult tickets cost $200$ baht and child tickets cost $80$ baht. The total was $16{,}800$ baht.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write two equations with $a$ adults and $c$ children.",
+       "sol": [
+        {
+         "w": "$a + c = 120$",
+         "r": "Count the tickets.",
+         "m": "A1"
+        },
+        {
+         "w": "$200a + 80c = 16800$",
+         "r": "Add the money from each kind of ticket.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$a + c = 120$, $200a + 80c = 16800$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Solve by substitution.",
+       "sol": [
+        {
+         "w": "$c = 120 - a$",
+         "r": "Solve the first equation for $c$.",
+         "m": "M1"
+        },
+        {
+         "w": "$200a + 80(120 - a) = 16800$, so $120a = 7200$",
+         "r": "Substitute, expand and collect.",
+         "m": "M1"
+        },
+        {
+         "w": "$a = 60$, $c = 60$",
+         "r": "Divide by $120$, then find $c$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$60$ adults and $60$ children"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 3,
+   "title": "Elimination",
+   "skills": "Solving systems of linear equations by elimination",
+   "topic": "Systems",
+   "uses": [
+    2
+   ],
+   "goal": "Add or subtract the equations to remove one variable.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e5-p3-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "For $3x + 2y = 16$ and $5x - 2y = 8$, what is the best first step?",
+     "opts": [
+      {
+       "t": "Subtract the equations",
+       "fb": "$2y - (-2y) = 4y$, so $y$ stays.",
+       "ok": false
+      },
+      {
+       "t": "Add the equations",
+       "fb": "The $y$ terms cancel.",
+       "ok": true
+      },
+      {
+       "t": "Divide both by $2$",
+       "fb": "This does not remove a variable.",
+       "ok": false
+      },
+      {
+       "t": "Multiply the first by $5$",
+       "fb": "This works, but it is more work.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$8x = 24$",
+       "r": "Add the equations, so $2y$ and $-2y$ cancel."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Divide by $8$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p3-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student subtracts $x + y = 2$ from $3x + y = 10$ and gets $2x = 12$. What is wrong?",
+     "opts": [
+      {
+       "t": "Nothing is wrong",
+       "fb": "$10 - 2 = 8$, not $12$.",
+       "ok": false
+      },
+      {
+       "t": "$10 - 2 = 8$, so $2x = 8$",
+       "fb": "The right sides must be subtracted too.",
+       "ok": true
+      },
+      {
+       "t": "The $y$ terms do not cancel",
+       "fb": "$y - y = 0$.",
+       "ok": false
+      },
+      {
+       "t": "The $x$ terms should add to $4x$",
+       "fb": "They are subtracted, $3x - x = 2x$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$(3x - x) + (y - y) = 10 - 2$",
+       "r": "Subtract each side."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p3-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which multiplication helps eliminate $x$ from $x + 3y = 7$ and $4x + 5y = 14$?",
+     "opts": [
+      {
+       "t": "Multiply the second equation by $4$",
+       "fb": "This gives $16x$.",
+       "ok": false
+      },
+      {
+       "t": "Multiply the first equation by $4$",
+       "fb": "Then both have $4x$.",
+       "ok": true
+      },
+      {
+       "t": "Multiply the first equation by $5$",
+       "fb": "This helps with $y$ only after more work.",
+       "ok": false
+      },
+      {
+       "t": "Add the equations as they are",
+       "fb": "$x + 4x$ does not cancel.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$4x + 12y = 28$",
+       "r": "Multiply every term of the first equation by $4$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p3-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Add or subtract",
+     "stem": "Solve by elimination.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$x + y = 9$ and $x - y = 3$",
+       "sol": [
+        {
+         "w": "$2x = 12$, so $x = 6$",
+         "r": "Add the equations so that $y$ cancels.",
+         "m": "M1"
+        },
+        {
+         "w": "$6 + y = 9$",
+         "r": "Substitute $x = 6$ into the first equation.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 3$",
+         "r": "Subtract $6$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(6, 3)$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$5x + 2y = 24$ and $3x + 2y = 16$",
+       "sol": [
+        {
+         "w": "$2x = 8$, so $x = 4$",
+         "r": "Subtract the second equation from the first.",
+         "m": "M1"
+        },
+        {
+         "w": "$3(4) + 2y = 16$",
+         "r": "Substitute $x = 4$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 2$",
+         "r": "Subtract $12$, then divide by $2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(4, 2)$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "e5-p3-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Multiply first",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $2x + 3y = 13$ and $4x - y = 5$.",
+       "sol": [
+        {
+         "w": "$12x - 3y = 15$",
+         "r": "Multiply the second equation by $3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$14x = 28$, so $x = 2$",
+         "r": "Add it to the first equation and divide.",
+         "m": "M1"
+        },
+        {
+         "w": "$2(2) + 3y = 13$",
+         "r": "Substitute $x = 2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 3$",
+         "r": "Subtract $4$, then divide by $3$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(2, 3)$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e5-p3-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Fruit prices",
+     "stem": "Three mangoes and two papayas cost $165$ baht. Five mangoes and four papayas cost $295$ baht.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write the system.",
+       "sol": [
+        {
+         "w": "$3m + 2p = 165$",
+         "r": "Write the first purchase.",
+         "m": "A1"
+        },
+        {
+         "w": "$5m + 4p = 295$",
+         "r": "Write the second purchase.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$3m + 2p = 165$ and $5m + 4p = 295$"
+      },
+      {
+       "label": "b",
+       "marks": 4,
+       "text": "Find the price of each fruit.",
+       "sol": [
+        {
+         "w": "$6m + 4p = 330$",
+         "r": "Multiply the first equation by $2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$m = 35$",
+         "r": "Subtract the second equation from this.",
+         "m": "M1"
+        },
+        {
+         "w": "$3(35) + 2p = 165$, so $2p = 60$",
+         "r": "Substitute into the first equation.",
+         "m": "A1"
+        },
+        {
+         "w": "$p = 30$",
+         "r": "Divide by $2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "Mango $35$ baht, papaya $30$ baht"
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "calc": true,
+   "mai": false
+  },
+  {
+   "n": 4,
+   "title": "Special systems",
+   "skills": "Solving special systems of linear equations",
+   "topic": "Systems",
+   "uses": [
+    3
+   ],
+   "goal": "Recognize systems with no solution or infinitely many.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "e5-p4-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "A system whose lines are parallel and different has",
+     "opts": [
+      {
+       "t": "infinitely many solutions",
+       "fb": "That needs the same line twice.",
+       "ok": false
+      },
+      {
+       "t": "two solutions",
+       "fb": "Two lines cannot cross twice.",
+       "ok": false
+      },
+      {
+       "t": "no solution",
+       "fb": "The lines never meet.",
+       "ok": true
+      },
+      {
+       "t": "one solution",
+       "fb": "That needs different slopes.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "Parallel lines have the same slope and different intercepts",
+       "r": "They never cross."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p4-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "How many solutions has $y = 2x + 3$ and $y = 2x - 1$?",
+     "opts": [
+      {
+       "t": "Two",
+       "fb": "This is not possible for lines.",
+       "ok": false
+      },
+      {
+       "t": "One",
+       "fb": "The slopes are equal, so the lines do not cross.",
+       "ok": false
+      },
+      {
+       "t": "Infinitely many",
+       "fb": "The intercepts differ.",
+       "ok": false
+      },
+      {
+       "t": "None",
+       "fb": "Same slope, different intercepts.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "Both slopes are $2$, intercepts are $3$ and $-1$",
+       "r": "Compare the slopes and intercepts."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p4-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Solving a system leads to $0 = 0$. What does this mean?",
+     "opts": [
+      {
+       "t": "One solution",
+       "fb": "A single solution gives a value of $x$.",
+       "ok": false
+      },
+      {
+       "t": "The solution is $(0, 0)$",
+       "fb": "The statement has no variables.",
+       "ok": false
+      },
+      {
+       "t": "No solution",
+       "fb": "That gives a false statement, such as $0 = 5$.",
+       "ok": false
+      },
+      {
+       "t": "Infinitely many solutions",
+       "fb": "The two equations describe the same line.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$0 = 0$ is always true",
+       "r": "Every point on the line works."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "e5-p4-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Compare slopes",
+     "stem": "State the number of solutions.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$y = -x + 4$ and $y = -x + 4$",
+       "sol": [
+        {
+         "w": "Same slope and intercept",
+         "r": "Compare the equations.",
+         "m": "M1"
+        },
+        {
+         "w": "Infinitely many solutions",
+         "r": "The two lines are the same.",
+         "m": "A1"
+        }
+       ],
+       "ans": "Infinitely many"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$y = 3x + 2$ and $y = -3x + 2$",
+       "sol": [
+        {
+         "w": "Slopes $3$ and $-3$ are different",
+         "r": "Compare the slopes.",
+         "m": "M1"
+        },
+        {
+         "w": "One solution, $(0, 2)$",
+         "r": "The lines share only their intercept.",
+         "m": "A1"
+        }
+       ],
+       "ans": "One"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "e5-p4-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Rewrite first",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "How many solutions has $2x + y = 5$ and $4x + 2y = 10$? Explain.",
+       "sol": [
+        {
+         "w": "$y = -2x + 5$ and $y = -2x + 5$",
+         "r": "Write each equation in slope-intercept form.",
+         "m": "M1"
+        },
+        {
+         "w": "Same slope and same intercept",
+         "r": "Compare the two forms.",
+         "m": "A1"
+        },
+        {
+         "w": "Infinitely many solutions",
+         "r": "The second equation is $2$ times the first.",
+         "m": "R1"
+        }
+       ],
+       "ans": "Infinitely many"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "How many solutions has $x - y = 1$ and $3x - 3y = 6$?",
+       "sol": [
+        {
+         "w": "$3x - 3y = 3$",
+         "r": "Multiply the first equation by $3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$3x - 3y$ cannot equal both $3$ and $6$",
+         "r": "Compare with the second equation.",
+         "m": "R1"
+        },
+        {
+         "w": "No solution",
+         "r": "The lines are parallel.",
+         "m": "A1"
+        }
+       ],
+       "ans": "No solution"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "e5-p4-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Choose the number",
+     "stem": "The system is $y = 2x + 3$ and $y = ax + b$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Choose $a$ and $b$ so that there is no solution.",
+       "sol": [
+        {
+         "w": "$a = 2$, so the slopes match",
+         "r": "Parallel lines have equal slopes.",
+         "m": "A1"
+        },
+        {
+         "w": "$b$ is any number except $3$, for example $b = 1$",
+         "r": "The intercepts must differ.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$a = 2$, $b \\ne 3$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Choose $a$ and $b$ so that there is exactly one solution.",
+       "sol": [
+        {
+         "w": "$a \\ne 2$, for example $a = 5$",
+         "r": "Different slopes make the lines cross once.",
+         "m": "A1"
+        },
+        {
+         "w": "$b$ can be any number",
+         "r": "The intercepts do not matter.",
+         "m": "R1"
+        }
+       ],
+       "ans": "$a \\ne 2$"
+      }
+     ],
+     "marks": 4
+    }
+   ],
+   "calc": true,
+   "mai": false
+  }
+ ],
+ "set": []
+};

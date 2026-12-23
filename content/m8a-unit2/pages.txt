@@ -1,0 +1,173 @@
+@@page 1 | Graphing linear equations | Graphing linear equations |  | Graphing lines | NC
+Draw and read the graph of a linear equation, including with fractions.
+@@shared lin-graph
+@@mcq Key idea
+Which point is on the line $y = -\dfrac{3}{4}x + 2$?
+* $(8, -4)$ :: $-\tfrac34(8) + 2 = -4$.
+- $(4, 1)$ :: $-\tfrac34(4) + 2 = -1$.
+- $(-4, -1)$ :: $-\tfrac34(-4) + 2 = 5$.
+- $(2, 1)$ :: $-\tfrac34(2) + 2 = \tfrac12$.
+>> $y = -\dfrac34(8) + 2 = -4$ || Substitute $x = 8$.
+?? -R(3,4)*8+2==-4
+@@frq Advanced | Fraction coefficients
+The line is $y = \dfrac12 x - \dfrac34$.
+(a) [2] Find $y$ when $x = -\dfrac32$.
+>> $y = \dfrac12 \times \left(-\dfrac32\right) - \dfrac34$ || Substitute the value of $x$. || M1
+>> $y = -\dfrac32$ || Add $-\tfrac34$ and $-\tfrac34$. || A1
+= $y = -\dfrac32$
+?? R(1,2)*R(-3,2)-R(3,4)==R(-3,2)
+(b) [3] Find where the line crosses each axis.
+>> $x = 0$ gives $y = -\dfrac34$ || Set $x = 0$. || A1
+>> $0 = \dfrac12 x - \dfrac34$ || Set $y = 0$. || M1
+>> $x = \dfrac32$ || Add $\tfrac34$, then multiply by $2$. || A1
+= $(0, -\tfrac34)$ and $(\tfrac32, 0)$
+?? R(1,2)*R(3,2)-R(3,4)==0
+
+@@page 2 | Slope of a line | Slope of a line | 1 | Graphing lines | NC
+Find and use slope, including with fractions and unknown coordinates.
+@@shared slope
+@@mcq Key idea
+What is the slope of the line through $\left(\dfrac12, 1\right)$ and $\left(\dfrac52, -2\right)$?
+* $-\dfrac32$ :: $\dfrac{-2 - 1}{2} = -\dfrac32$.
+- $-\dfrac23$ :: This is run over rise.
+- $\dfrac32$ :: The change in $y$ is negative.
+- $-6$ :: The run is $2$, not $\tfrac12$.
+>> $m = \dfrac{-2 - 1}{\frac52 - \frac12} = \dfrac{-3}{2}$ || Subtract in the same order.
+?? (-2-1)/(R(5,2)-R(1,2))==R(-3,2)
+@@frq Advanced | Collinear points
+The points $(-2, 7)$, $(1, k)$ and $(4, -5)$ are on one line.
+(a) [3] Find $k$.
+>> $m = \dfrac{-5 - 7}{4 - (-2)} = -2$ || Find the slope from the two known points. || M1
+>> $\dfrac{k - 7}{1 - (-2)} = -2$ || The same slope joins $(-2, 7)$ and $(1, k)$. || M1
+>> $k = 1$ || Multiply by $3$ and add $7$. || A1
+= $k = 1$
+?? (1-7)/(1+2)==-2 and (-5-7)/(4+2)==-2
+(b) [2] A line has slope $\dfrac{2}{3}$. If $x$ increases by $7.5$, how much does $y$ change?
+>> $\Delta y = \dfrac23 \times 7.5$ || Multiply the slope by the change in $x$. || M1
+>> $\Delta y = 5$ || Work out the product. || A1
+= Increases by $5$
+?? near(2/3*7.5, 5)
+
+@@page 3 | Slope-intercept form | Graphing linear equations in slope-intercept form | 2 | Graphing lines | NC
+Read and graph $y = mx + b$, rearranging when needed.
+@@shared slope-int
+@@mcq Common mistake
+A student says the slope of $3y = -2x + 9$ is $-2$. What is wrong?
+* Divide by $3$ first: the slope is $-\dfrac23$ :: The form is $y = mx + b$ with $y$ alone.
+- The slope is $9$ :: $9$ is part of the intercept.
+- The slope is $\dfrac32$ :: This is the wrong way round.
+- Nothing is wrong :: $y$ must have coefficient $1$.
+>> $y = -\dfrac23 x + 3$ || Divide every term by $3$.
+?? solve(3*y+2*x-9,y)==[-R(2,3)*x+3]
+@@frq Advanced | Rearrange and graph
+For $4x - 3y = 12$:
+(a) [2] Write it in slope-intercept form.
+>> $-3y = -4x + 12$ || Subtract $4x$ from both sides. || M1
+>> $y = \dfrac43 x - 4$ || Divide every term by $-3$. || A1
+= $y = \dfrac43 x - 4$
+?? 4*3-3*(R(4,3)*3-4)==12
+(b) [3] Find the area of the triangle that the line makes with the axes.
+>> Intercepts $(3, 0)$ and $(0, -4)$ || Set $y = 0$, then $x = 0$. || M1
+>> $\dfrac12 \times 3 \times 4$ || Use lengths, which are positive. || M1
+>> $6$ || Multiply. || A1
+= $6$ square units
+?? R(1,2)*3*4==6
+
+@@page 4 | Standard form and intercepts | Graphing linear equations in standard form | 3 | Graphing lines | NC
+Use intercepts to graph lines written as $Ax + By = C$.
+@@shared std-form
+@@mcq Key idea
+What is the $y$-intercept of $\dfrac{x}{4} + \dfrac{y}{6} = 1$?
+* $(0, 6)$ :: When $x = 0$, $\tfrac{y}{6} = 1$.
+- $(0, 4)$ :: $4$ belongs to the $x$-intercept.
+- $(0, 1)$ :: Multiply by $6$.
+- $(6, 0)$ :: This has $y = 0$.
+>> $\dfrac{y}{6} = 1$, so $y = 6$ || Set $x = 0$.
+?? 0+R(6,6)==1
+@@frq Advanced | Decimals and a parameter
+(a) [3] For $0.5x - 0.2y = 3$, find both intercepts.
+>> $y = 0$: $x = 6$ || Divide $3$ by $0.5$. || A1
+>> $x = 0$: $-0.2y = 3$ || Set $x = 0$. || M1
+>> $y = -15$ || Divide by $-0.2$. || A1
+= $(6, 0)$ and $(0, -15)$
+?? near(0.5*6,3) and near(-0.2*(-15),3)
+(b) [2] The line $kx + 4y = 20$ has $x$-intercept $(8, 0)$. Find $k$.
+>> $8k = 20$ || Substitute $(8, 0)$. || M1
+>> $k = \dfrac52$ || Divide by $8$. || A1
+= $k = 2.5$
+?? R(5,2)*8==20
+
+@@page 5 | Writing equations in slope-intercept form | Writing equations in slope-intercept form; solving real-life problems | 3 | Writing lines | NC
+Write equations of lines and use them in real situations.
+@@shared write-si
+@@mcq Key idea
+Which line passes through $(3, 1)$ and $(-1, 3)$?
+* $y = -\dfrac12 x + \dfrac52$ :: Slope $-\tfrac12$ and $b = \tfrac52$.
+- $y = -2x + 7$ :: This is the wrong way round for the slope.
+- $y = \dfrac12 x - \dfrac12$ :: The slope is negative.
+- $y = -\dfrac12 x + 1$ :: $(3, 1)$ does not fit.
+>> $m = \dfrac{3 - 1}{-1 - 3} = -\dfrac12$, $b = \dfrac52$ || Find the slope, then use $(3, 1)$.
+?? -R(1,2)*3+R(5,2)==1 and -R(1,2)*(-1)+R(5,2)==3
+@@frq Advanced | A model from data
+A pool is being drained. It holds $5400$ L after $3$ minutes and $3900$ L after $8$ minutes, at a steady rate.
+(a) [3] Write $V$ as a function of $t$.
+>> $m = \dfrac{3900 - 5400}{8 - 3} = -300$ || Find the rate of change. || M1
+>> $5400 = -300(3) + b$, so $b = 6300$ || Substitute a point. || M1
+>> $V = -300t + 6300$ || Write the function. || A1
+= $V = 6300 - 300t$
+?? 6300-300*8==3900
+(b) [2] When is the pool empty?
+>> $0 = 6300 - 300t$ || Set $V = 0$. || M1
+>> $t = 21$ minutes || Divide $6300$ by $300$. || A1
+= $21$ minutes
+?? 6300-300*21==0
+
+@@page 6 | Point-slope form | Writing equations in point-slope form | 5 | Writing lines | NC
+Write a line from any point and a slope.
+@@shared point-slope
+@@mcq Key idea
+Which equation is the line with slope $-\dfrac35$ through $(10, -1)$?
+* $y + 1 = -\dfrac35 (x - 10)$ :: Substitute the point with care for signs.
+- $y - 1 = -\dfrac35 (x - 10)$ :: $y - (-1) = y + 1$.
+- $y + 1 = -\dfrac35 (x + 10)$ :: $x - 10$ is needed.
+- $y - 10 = -\dfrac35 (x + 1)$ :: The coordinates are swapped.
+>> $y - (-1) = -\dfrac35 (x - 10)$ || Use $y - y_1 = m(x - x_1)$.
+@@frq Advanced | Fraction slope
+A line has slope $-\dfrac{3}{4}$ and passes through $(8, -1)$.
+(a) [2] Write it in point-slope and slope-intercept form.
+>> $y + 1 = -\dfrac34 (x - 8)$ || Substitute the point and slope. || A1
+>> $y = -\dfrac34 x + 5$ || Multiply out and subtract $1$. || A1
+= $y = -\dfrac34 x + 5$
+?? -R(3,4)*8+5==-1
+(b) [2] Find where it crosses the $x$-axis.
+>> $0 = -\dfrac34 x + 5$ || Set $y = 0$. || M1
+>> $x = \dfrac{20}{3}$ || Multiply by $4$ and divide by $3$. || A1
+= $\left(\dfrac{20}{3}, 0\right)$
+?? -R(3,4)*R(20,3)+5==0
+
+@@page 7 | Parallel and perpendicular lines | Parallel and perpendicular lines | 2,6 | Writing lines | NC
+Use slopes to tell whether lines are parallel or perpendicular, and write such lines.
+@@shared parallel
+@@mcq Parameter
+The lines $y = \dfrac{2}{3}x + 1$ and $kx + 2y = 5$ are perpendicular. What is $k$?
+* $k = 3$ :: The second slope is $-\tfrac{k}{2} = -\tfrac32$.
+- $k = -3$ :: Then the second slope is $\tfrac32$.
+- $k = -\dfrac43$ :: That makes the lines parallel.
+- $k = \dfrac43$ :: The product of the slopes must be $-1$.
+>> Slopes $\dfrac23$ and $-\dfrac{k}{2}$ || Rearrange the second line for $y$.
+>> $-\dfrac{k}{2} = -\dfrac32$, so $k = 3$ || Set the slope equal to the negative reciprocal.
+?? R(2,3)*R(-3,2)==-1
+@@frq Advanced | A rectangle
+Three corners of a shape are $A(0, 0)$, $B(4, 2)$ and $C(2, 6)$.
+(a) [3] Show that $AB$ and $BC$ are perpendicular.
+>> Slope $AB = \dfrac{2}{4} = \dfrac12$ || Use the change in $y$ over $x$. || M1
+>> Slope $BC = \dfrac{6 - 2}{2 - 4} = -2$ || Find the second slope. || M1
+>> $\dfrac12 \times (-2) = -1$, so perpendicular || Multiply the slopes and compare with $-1$. || R1
+= Shown: the product of the slopes is $-1$
+?? R(1,2)*(-2)==-1
+(b) [3] Find the fourth corner $D$ so that $ABCD$ is a rectangle.
+>> $\vec{BA}$: from $B$ to $A$ is left $4$, down $2$ || Opposite sides match in length and direction. || M1
+>> Move the same way from $C$: $D = (2 - 4, 6 - 2)$ || Apply the step to $C$. || M1
+>> $D = (-2, 4)$ || Work out the coordinates. || A1
+= $(-2, 4)$
+?? 2-4==-2 and 6-2==4

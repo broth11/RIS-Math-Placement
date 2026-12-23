@@ -1,0 +1,122 @@
+@@page 1 | Square roots and cube roots | Finding square roots; finding cube roots | | Roots and real numbers | NC
+Find square and cube roots and use them to solve.
+@@shared roots
+@@mcq Evaluate
+What is $20 - 3\sqrt{25} + \sqrt[3]{-27}$?
+* $2$ :: $20 - 15 - 3 = 2$.
+- $8$ :: The cube root of $-27$ is $-3$, not $3$.
+- $82$ :: Multiply before subtracting.
+- $-58$ :: $\sqrt{25}$ is $5$, not $25$.
+>> $20 - 3(5) + (-3) = 2$ || Find the roots, then follow the order of operations.
+?? 20-3*5+(-3)==2
+@@frq Advanced | Fractions and equations
+(a) [2] Solve $x^2 = \dfrac{49}{100}$.
+>> $x = \pm\sqrt{\dfrac{49}{100}}$ || Take both square roots. || M1
+>> $x = \pm \dfrac{7}{10}$ || Take the root of top and bottom. || A1
+= $x = \pm \dfrac{7}{10}$
+?? R(7,10)**2==R(49,100)
+(b) [2] A cube has volume $216$ cm³. Find the area of one face.
+>> Side $= \sqrt[3]{216} = 6$ cm || Take the cube root. || M1
+>> Face area $= 36$ cm² || Square the side. || A1
+= $36$ cm²
+?? 6**3==216 and 6**2==36
+
+@@page 2 | Approximating square roots | Approximating square roots; real numbers | 1 | Roots and real numbers | C
+Estimate a square root between whole numbers, classify real numbers, and write repeating decimals as fractions.
+@@mcq Repeating decimal
+Which fraction equals $0.\overline{4}$?
+* $\dfrac{4}{9}$ :: $4 \div 9 = 0.444\ldots$
+- $\dfrac{4}{10}$ :: This is $0.4$, which stops.
+- $\dfrac{1}{4}$ :: This is $0.25$.
+- $\dfrac{44}{100}$ :: This is $0.44$, which stops.
+>> $10x - x = 4$, so $x = \dfrac49$ || Let $x = 0.444\ldots$ and subtract.
+?? R(4,9)*10-R(4,9)==4
+@@mcq Key idea
+Between which two whole numbers is $\sqrt{40}$?
+* $6$ and $7$ :: $36 < 40 < 49$.
+- $5$ and $6$ :: $36$ is larger than $40$ is not true.
+- $19$ and $21$ :: A root is not half.
+- $39$ and $41$ :: That is $40$, not its root.
+>> $6^2 = 36$ and $7^2 = 49$ || Find perfect squares on each side.
+?? 6**2<40<7**2
+@@mcq Definition
+Which number is irrational?
+* $\sqrt{7}$ :: $7$ is not a perfect square.
+- $\sqrt{81}$ :: This equals $9$.
+- $0.\overline{3}$ :: This equals $\tfrac13$.
+- $-\dfrac{5}{8}$ :: This is a fraction.
+>> $\sqrt7$ is not a whole number or fraction || Check for a perfect square.
+@@mcq Common mistake
+A student says $\sqrt{20}$ is $10$. What is wrong?
+* A square root is not half the number :: $10^2 = 100$, not $20$.
+- $\sqrt{20}$ is $5$ :: $5^2 = 25$.
+- $\sqrt{20}$ is $4$ :: $4^2 = 16$.
+- Nothing is wrong :: Check by squaring.
+>> $4^2 < 20 < 5^2$, so $\sqrt{20}$ is between $4$ and $5$ || Test with squares.
+?? 4**2<20<5**2
+@@frq Basic | Nearest whole number
+(a) [2] Estimate $\sqrt{60}$ to the nearest whole number.
+>> $7^2 = 49$ and $8^2 = 64$ || Find the squares around $60$. || M1
+>> $8$, because $60$ is closer to $64$ || Compare the distances. || A1
+= $8$
+?? abs(60-64)<abs(60-49)
+(b) [2] Order $5.5$, $\sqrt{28}$ and $\sqrt{33}$ from smallest.
+>> $5.5^2 = 30.25$ || Compare squares. || M1
+>> $\sqrt{28}, 5.5, \sqrt{33}$ || Since $28 < 30.25 < 33$. || A1
+= $\sqrt{28}, 5.5, \sqrt{33}$
+?? sqrt(28)<R(11,2)<sqrt(33)
+@@frq On-level | To one decimal place
+(a) [2] Estimate $\sqrt{12}$ to the nearest tenth.
+>> $3.4^2 = 11.56$ and $3.5^2 = 12.25$ || Test tenths on both sides. || M1
+>> $3.5$ || $12$ is closer to $12.25$. || A1
+= $3.5$
+?? near(sqrt(12).evalf(),3.46) and abs(12-12.25)<abs(12-11.56)
+(b) [2] A square has area $30$ m². Is its side more or less than $5.5$ m?
+>> $5.5^2 = 30.25$ || Square $5.5$. || M1
+>> Less, because $30 < 30.25$ || Compare the areas. || A1
+= Less
+?? 30<R(11,2)**2
+@@frq Advanced | Fractions from decimals
+(a) [3] Write $0.\overline{27}$ as a fraction in simplest form.
+>> $x = 0.2727\ldots$ and $100x = 27.2727\ldots$ || Shift the decimal point by one full block. || M1
+>> $99x = 27$ || Subtract the first equation from the second. || M1
+>> $x = \dfrac{3}{11}$ || Divide by $99$ and simplify. || A1
+= $\dfrac{3}{11}$
+?? R(27,99)==R(3,11)
+(b) [2] Which is greater: $\sqrt{10} + 1$ or $4$?
+>> $\sqrt{10} > 3$ || Compare with $\sqrt9$. || M1
+>> $\sqrt{10} + 1 > 4$ || Add $1$ to both sides. || R1
+= $\sqrt{10} + 1$
+?? sqrt(10)+1>4
+
+@@page 3 | The Pythagorean theorem | The Pythagorean theorem | 1 | Pythagorean theorem | C
+Find a missing side of a right triangle.
+@@shared pyth
+@@frq Advanced | Ladder
+A $6$ m ladder leans against a wall. Its foot is $2$ m from the wall.
+(a) [3] How high up the wall does it reach? Give the answer to $3$ significant figures.
+>> $h^2 + 2^2 = 6^2$ || The ladder is the hypotenuse. || M1
+>> $h^2 = 32$ || Subtract $4$. || M1
+>> $h = \sqrt{32} = 5.66$ m || Take the square root. || A1
+= $5.66$ m
+?? near(sqrt(32).evalf(),5.66)
+(b) [1] To reach $5.8$ m, should the foot move closer or further?
+>> Closer, because a smaller base gives a greater height || Use $h^2 = 36 - b^2$. || R1
+= Closer
+?? 36-1.5**2>5.66**2
+
+@@page 4 | Using the theorem | Using the Pythagorean theorem | 3 | Pythagorean theorem | C
+Test for right angles and find distances.
+@@shared pyth-use
+@@frq Advanced | Diagonal of a box
+A box is $3$ cm by $4$ cm by $12$ cm.
+(a) [2] Find the diagonal of the $3$ by $4$ base.
+>> $d^2 = 3^2 + 4^2 = 25$ || Use the two sides of the base. || M1
+>> $d = 5$ cm || Take the square root. || A1
+= $5$ cm
+?? 9+16==25
+(b) [2] Find the diagonal from one corner to the opposite corner of the box.
+>> $D^2 = 5^2 + 12^2 = 169$ || Use the base diagonal and the height as legs. || M1
+>> $D = 13$ cm || Take the square root. || A1
+= $13$ cm
+?? 25+144==169

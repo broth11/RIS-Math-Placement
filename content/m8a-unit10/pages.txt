@@ -1,0 +1,148 @@
+@@page 1 | Graphing square root functions | Graphing square root functions | f8.4 | Square root functions | C
+Find the domain and range and describe how the graph of $y = \sqrt{x}$ is moved.
+@@mcq Definition
+The domain of $y = \sqrt{x}$ is
+* $x \ge 0$ :: A negative number has no real square root.
+- all real numbers :: Negative inputs do not work.
+- $x > 0$ :: $\sqrt0 = 0$ is allowed.
+- $y \ge 0$ :: That is the range.
+>> The number under the root cannot be negative || State the restriction.
+@@mcq Key idea
+What is the domain of $y = \sqrt{x - 5}$?
+* $x \ge 5$ :: $x - 5 \ge 0$.
+- $x \ge -5$ :: The inside is $x - 5$.
+- $x \ge 0$ :: The inside must be nonnegative.
+- $x \le 5$ :: Larger $x$ works.
+>> $x - 5 \ge 0$ || Set the inside at least $0$.
+?? 5-5>=0
+@@mcq Common mistake
+A student says $y = -\sqrt{x} + 4$ has range $y \ge 4$. What is true?
+* The range is $y \le 4$ :: The minus sign reflects the graph downward.
+- The range is $y \ge 0$ :: The graph goes below the axis.
+- The range is all real numbers :: It never goes above $4$.
+- Nothing is wrong :: At $x = 9$, $y = 1$.
+>> $-\sqrt{x} \le 0$, so $y \le 4$ || Think about the sign of the root.
+?? -sqrt(9)+4==1
+@@frq Basic | Values
+Let $y = \sqrt{x}$.
+(a) [2] Find $y$ for $x = 0, 4, 25$.
+>> $0$ and $2$ || Take the square root. || A1
+>> $5$ || Take the square root of $25$. || A1
+= $0, 2, 5$
+?? [sqrt(0),sqrt(4),sqrt(25)]==[0,2,5]
+(b) [1] State the range.
+>> $y \ge 0$ || A square root is never negative. || A1
+= $y \ge 0$
+?? sqrt(9)>=0
+@@frq On-level | Shifted graph
+Let $y = -2\sqrt{x + 5}$.
+(a) [3] State the domain and range and find $y$ at $x = 11$.
+>> $x \ge -5$ || The inside is at least $0$. || A1
+>> $y \le 0$ || The factor $-2$ makes outputs zero or negative. || A1
+>> $y = -8$ || Put $x = 11$ into the rule. || A1
+= $x \ge -5$, $y \le 0$, $-8$
+?? -2*sqrt(11+5)==-8
+@@frq Advanced | Two moves
+(a) [3] The graph of $y = \sqrt{x}$ is moved $3$ units left and $2$ units down. Write the new rule and its range.
+>> $y = \sqrt{x + 3} - 2$ || Left adds inside; down subtracts outside. || M1
+>> Domain $x \ge -3$ || The inside must be at least $0$. || A1
+>> Range $y \ge -2$ || The lowest output moves down by $2$. || A1
+= $y = \sqrt{x+3} - 2$, $y \ge -2$
+?? sqrt(-3+3)-2==-2
+(b) [2] Where does it cross the $x$-axis?
+>> $\sqrt{x + 3} = 2$ || Set $y = 0$. || M1
+>> $x = 1$ || Square both sides and subtract $3$. || A1
+= $(1, 0)$
+?? sqrt(1+3)-2==0
+
+@@page 2 | Solving square root equations | Solving square root equations | 1,f9.2 | Square root functions | C
+Isolate the root, square both sides and check for false solutions.
+@@mcq First step
+To solve $\sqrt{x - 5} = 4$,
+* square both sides :: This removes the root.
+- square only the left side :: Both sides must change.
+- take the square root of $4$ :: The root is already there.
+- add $5$ to the right side first :: The $-5$ is under the root.
+>> $x - 5 = 16$ || Square both sides.
+?? sqrt(21-5)==4
+@@mcq Key idea
+How many real solutions does $\sqrt{x} = -4$ have?
+* none :: A square root is never negative.
+- one, $x = 16$ :: $\sqrt{16} = 4$, not $-4$.
+- two :: No value works.
+- one, $x = -16$ :: $\sqrt{-16}$ is not real.
+>> $\sqrt{x} \ge 0$ || Compare the signs.
+?? sqrt(16)!=-4
+@@mcq Common mistake
+A student solves $\sqrt{2x + 3} = x$ and gets $x = 3$ and $x = -1$. What should be checked?
+* $x = -1$ fails: $\sqrt1 = 1 \ne -1$ :: Squaring can create a false solution.
+- Both work :: $\sqrt{1}$ is not $-1$.
+- $x = 3$ fails :: $\sqrt9 = 3$.
+- Neither works :: $3$ works.
+>> $\sqrt{2(-1) + 3} = 1 \ne -1$ || Put each value back.
+?? sqrt(9)==3 and sqrt(1)!=-1
+@@frq Basic | One step
+(a) [2] Solve $\sqrt{x} = 12$.
+>> $x = 12^2$ || Square both sides. || M1
+>> $x = 144$ || Work out the square. || A1
+= $144$
+?? sqrt(144)==12
+@@frq On-level | Isolate first
+(a) [3] Solve $\sqrt{x - 4} + 2 = 8$.
+>> $\sqrt{x - 4} = 6$ || Subtract $2$. || M1
+>> $x - 4 = 36$ || Square both sides. || M1
+>> $x = 40$ || Add $4$. || A1
+= $40$
+?? sqrt(40-4)+2==8
+(b) [2] Solve $-3\sqrt{x} + 10 = 4$.
+>> $\sqrt{x} = 2$ || Subtract $10$ and divide by $-3$. || M1
+>> $x = 4$ || Square both sides. || A1
+= $4$
+?? -3*sqrt(4)+10==4
+@@frq Advanced | Check solutions
+(a) [4] Solve $\sqrt{2x + 8} = x$.
+>> $2x + 8 = x^2$ || Square both sides. || M1
+>> $x^2 - 2x - 8 = 0$, so $x = 4$ or $x = -2$ || Rearrange and factor. || M1
+>> Check: $\sqrt{16} = 4$ works; $\sqrt{4} = 2 \ne -2$ || Put both back in. || R1
+>> $x = 4$ || Keep only the true solution. || A1
+= $x = 4$
+?? sqrt(2*4+8)==4 and sqrt(2*(-2)+8)!=-2
+(b) [2] Solve $\sqrt{3x - 1} = \sqrt{x + 7}$.
+>> $3x - 1 = x + 7$ || Square both sides. || M1
+>> $x = 4$, which gives $\sqrt{11}$ on both sides || Solve and check. || A1
+= $4$
+?? sqrt(3*4-1)==sqrt(4+7)
+
+@@page 3 | The Pythagorean theorem | The Pythagorean theorem | f6.1 | Pythagorean theorem | C
+Find a missing side of a right triangle, including in three dimensions.
+@@shared pyth
+@@frq Advanced | Inside a box
+A box is $2$ cm by $3$ cm by $6$ cm.
+(a) [3] Find the length of the longest diagonal.
+>> Base diagonal $d^2 = 2^2 + 3^2 = 13$ || Use the two base sides. || M1
+>> $D^2 = 13 + 6^2 = 49$ || Use $d$ and the height as legs. || M1
+>> $D = 7$ cm || Take the square root. || A1
+= $7$ cm
+?? 4+9+36==49
+(b) [2] A right triangle has legs $\sqrt{8}$ and $6$. Find the hypotenuse.
+>> $c^2 = 8 + 36 = 44$ || Square the legs. || M1
+>> $c = 2\sqrt{11}$ || Simplify the root. || A1
+= $2\sqrt{11}$
+?? sqrt(44)==2*sqrt(11)
+
+@@page 4 | Using the Pythagorean theorem | Using the Pythagorean theorem | 3 | Pythagorean theorem | C
+Test for right angles and find distances between points.
+@@shared pyth-use
+@@frq Advanced | A triangle on a grid
+The points are $A(1, 7)$, $B(4, 13)$ and $C(6, -5)$.
+(a) [3] Find the three side lengths exactly.
+>> $AB = \sqrt{9 + 36} = \sqrt{45}$ || Use the distance formula. || M1
+>> $AC = \sqrt{25 + 144} = 13$ || Do the same for $AC$. || A1
+>> $BC = \sqrt{4 + 324} = \sqrt{328}$ || Do the same for $BC$. || A1
+= $\sqrt{45}$, $13$, $\sqrt{328}$
+?? 9+36==45 and 25+144==169 and 4+324==328
+(b) [2] Is it a right triangle?
+>> $45 + 169 = 214 \ne 328$ || Test the two shorter sides against the longest. || M1
+>> No || The converse of the theorem fails. || A1
+= No
+?? 45+169!=328

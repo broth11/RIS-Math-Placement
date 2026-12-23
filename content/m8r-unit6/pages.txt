@@ -1,0 +1,153 @@
+@@page 1 | Relations and functions | Relations and functions | | Functions | C
+Decide whether a set of pairs, a table or a diagram is a function.
+@@mcq Definition
+A relation is a function when
+* each input has exactly one output :: No input is paired with two outputs.
+- each output has exactly one input :: Two inputs may share an output.
+- the inputs are all different numbers from the outputs :: Inputs and outputs may be equal.
+- its graph is a straight line :: Many functions are curves.
+>> Each input gives one output || Recall the definition of a function.
+@@mcq Key idea
+Which set of pairs is not a function?
+* $(1,2), (1,3), (2,4)$ :: The input $1$ has two outputs.
+- $(1,2), (2,2), (3,2)$ :: Outputs may repeat.
+- $(0,0), (1,1), (2,4)$ :: Each input appears once.
+- $(5,1), (6,0), (7,-1)$ :: Each input appears once.
+>> The input $1$ is paired with $2$ and $3$ || Look for a repeated input.
+@@mcq Common mistake
+A student says $(2,5), (3,5), (4,5)$ is not a function because $5$ repeats. What is wrong?
+* Repeated outputs are allowed :: Only repeated inputs break a function.
+- The outputs must be different :: That is not the rule.
+- The pairs must be in order :: Order does not matter.
+- Nothing is wrong :: Each input still has one output.
+>> Inputs $2, 3, 4$ are all different || Check the inputs.
+@@frq Basic | Mapping diagram
+A mapping diagram sends $1 \to 4$, $2 \to 6$, $3 \to 8$ and $4 \to 6$.
+(a) [1] List the ordered pairs.
+>> $(1,4), (2,6), (3,8), (4,6)$ || Write each arrow as (input, output). || A1
+= $(1,4), (2,6), (3,8), (4,6)$
+?? len([(1,4),(2,6),(3,8),(4,6)])==4
+(b) [2] Is this a function? Explain.
+>> Each input has one output || Check that no input repeats. || M1
+>> Yes, even though $6$ appears twice || A repeated output is allowed. || R1
+= Yes
+?? len(set([1,2,3,4]))==4
+@@frq On-level | A rule
+The rule is "triple the input, then subtract $2$".
+(a) [2] Make a table for inputs $0, 2, 5$.
+>> $3(0) - 2 = -2$ and $3(2) - 2 = 4$ || Apply the rule to each input. || M1
+>> $3(5) - 2 = 13$ || Do the same for $5$. || A1
+= $-2, 4, 13$
+?? [3*i-2 for i in (0,2,5)]==[-2,4,13]
+(b) [2] Which input gives the output $19$?
+>> $3x - 2 = 19$ || Set the rule equal to $19$. || M1
+>> $x = 7$ || Add $2$, then divide by $3$. || A1
+= $7$
+?? 3*7-2==19
+@@frq Advanced | Is it always a function
+(a) [2] Is the relation from a student's age to their height a function? Explain.
+>> Two students aged $13$ can have different heights || Find one input with two outputs. || M1
+>> Not a function || One input has more than one output. || R1
+= Not a function
+?? 150!=160
+(b) [2] Is the relation from a student's ID number to their height a function?
+>> Each ID belongs to one student with one height at a given time || Check the inputs. || M1
+>> Yes, a function || Every input has one output. || R1
+= A function
+?? True
+
+@@page 2 | Linear functions | Linear functions; representations of functions | 1,e4.6 | Functions | C
+Write and use linear functions from words, tables and graphs.
+@@shared fn-table
+@@frq Advanced | Saving up
+Mai has $350$ baht and saves $120$ baht each week.
+(a) [2] Write the function for the savings $S$ after $w$ weeks.
+>> Start $350$, rate $120$ || The start is the value at $w = 0$. || M1
+>> $S = 120w + 350$ || Write $S = mw + b$. || A1
+= $S = 120w + 350$
+?? 120*0+350==350
+(b) [2] After how many whole weeks does she have at least $1500$ baht?
+>> $120w + 350 = 1500$ gives $w = 9.58\ldots$ || Set $S = 1500$. || M1
+>> $10$ weeks || Round up, because $9$ weeks is not enough. || A1
+= $10$ weeks
+?? 120*10+350>=1500 and 120*9+350<1500
+
+@@page 3 | Linear or nonlinear | Comparing linear and nonlinear functions | 2 | Functions | C
+Tell linear from nonlinear functions from an equation, a table or a graph.
+@@shared fn-linear
+@@frq Advanced | Area and perimeter
+A square has side $s$.
+(a) [3] Which is a linear function of $s$: the perimeter or the area? Explain using $s = 1, 2, 3$.
+>> Perimeter $4, 8, 12$, area $1, 4, 9$ || Work out both for each side. || M1
+>> Perimeter goes up by $4$ each time || Find the differences. || A1
+>> Perimeter is linear, area is not || Only a constant change means linear. || R1
+= Perimeter is linear
+?? [4*i for i in (1,2,3)]==[4,8,12] and [i*i for i in (1,2,3)]==[1,4,9]
+(b) [1] Write each as a function.
+>> $P = 4s$ and $A = s^2$ || Use the formulas for a square. || A1
+= $P = 4s$, $A = s^2$
+?? 4*3==12 and 3**2==9
+
+@@page 4 | Analyzing and sketching graphs | Analyzing and sketching graphs | 2 | Functions | C
+Read where a graph rises, falls or stays flat, and sketch graphs from stories.
+@@mcq Definition
+A function is increasing on an interval when
+* $y$ goes up as $x$ goes up :: The graph rises from left to right.
+- $y$ is positive :: A positive graph can still fall.
+- the graph is above the $x$-axis :: That is about sign, not change.
+- $x$ goes up :: $x$ always goes up from left to right.
+>> Increasing means rising to the right || Read the graph from left to right.
+@@mcq Conclusion
+A distance-time graph is flat from $t = 3$ to $t = 6$. What happened?
+* The object stopped :: Distance does not change.
+- The object moved faster :: A faster speed is a steeper line.
+- The object went back :: That is a falling line.
+- The object went uphill :: The graph shows distance, not height.
+>> A flat line means the distance is constant || Read the change in $y$.
+@@mcq Common mistake
+A student says the steeper part of a distance-time graph means the object is higher up. What is wrong?
+* Steepness shows speed :: A steeper line means more distance each second.
+- Steepness shows time :: Time is on the $x$-axis.
+- Steepness shows distance :: The $y$-value shows distance.
+- Nothing is wrong :: The graph does not show height.
+>> Slope of distance-time $=$ speed || Read what the slope measures.
+@@frq Basic | Read the graph
+The graph shows the temperature over $8$ hours.
+
+[[plot 0 8 0 40 | seg 0,20 3,32 | seg 3,32 5,32 | seg 5,32 8,23 | @ 0,20 3,32 5,32 8,23]]
+
+(a) [2] When is the temperature increasing, and when is it constant?
+>> Increasing from $0$ to $3$ hours || The graph rises there. || A1
+>> Constant from $3$ to $5$ hours || The graph is flat there. || A1
+= Increasing $0$ to $3$, constant $3$ to $5$
+?? 32>20
+(b) [2] Find the rate of change from $5$ to $8$ hours.
+>> $\dfrac{23 - 32}{8 - 5}$ || Divide the change in temperature by the time. || M1
+>> $-3$ degrees per hour || Work out the quotient. || A1
+= $-3$ per hour
+?? R(23-32,3)==-3
+@@frq On-level | A trip
+Ben walks $400$ m in $5$ minutes, waits $3$ minutes, then walks back home in $4$ minutes.
+(a) [2] Describe the shape of the distance-from-home graph.
+>> A rising line, then a flat line || Distance rises, then stays. || A1
+>> Then a falling line back to $0$ || Distance from home returns to zero. || A1
+= Up, flat, down
+?? True
+(b) [2] In which direction did Ben walk faster?
+>> Out: $\dfrac{400}{5} = 80$, back: $\dfrac{400}{4} = 100$ m per minute || Find each speed. || M1
+>> Faster going back || Compare the speeds. || A1
+= Going back
+?? R(400,5)<R(400,4)
+@@frq Advanced | Sketch and interpret
+A tank is filled for $6$ minutes at $20$ L per minute from empty. Then it is left for $4$ minutes, and then drained at $30$ L per minute until empty.
+(a) [2] What is the largest amount of water in the tank?
+>> $20 \times 6$ || Multiply the rate by the time. || M1
+>> $120$ L || Work out the product. || A1
+= $120$ L
+?? 20*6==120
+(b) [3] How long is the whole process?
+>> Draining takes $\dfrac{120}{30} = 4$ minutes || Divide the amount by the drain rate. || M1
+>> Total $6 + 4 + 4$ || Add the three times. || M1
+>> $14$ minutes || Work out the sum. || A1
+= $14$ minutes
+?? 6+4+120//30==14

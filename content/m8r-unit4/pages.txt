@@ -1,0 +1,178 @@
+@@page 1 | Graphing linear equations | Graphing linear equations | | Graphing lines | C
+Draw and read the graph of a linear equation.
+@@shared lin-graph
+@@frq Advanced | Two lines
+(a) [3] The lines $y = 3$ and $x = 5$ and the two axes make a rectangle. Sketch it and find its area.
+>> $y = 3$ is horizontal and $x = 5$ is vertical || Identify each line. || M1
+>> Sides $5$ and $3$ || Read the lengths from the origin. || A1
+>> Area $= 5 \times 3 = 15$ || Multiply the sides. || A1
+= $15$ square units
+?? 5*3==15
+(b) [2] Is $(-2, 11)$ on the line $y = -4x + 3$?
+>> $-4(-2) + 3 = 11$ || Substitute $x = -2$. || M1
+>> Yes, because the result equals $11$ || Compare with the $y$-coordinate. || A1
+= Yes
+?? -4*(-2)+3==11
+
+@@page 2 | Slope of a line | Slope of a line | 1 | Graphing lines | C
+Measure how steep a line is from two points or from a graph.
+@@shared slope
+@@frq Advanced | A missing coordinate
+(a) [3] The line through $(1, 4)$ and $(5, k)$ has slope $2$. Find $k$.
+>> $\dfrac{k - 4}{5 - 1} = 2$ || Write the slope formula with the unknown $k$. || M1
+>> $k - 4 = 8$ || Multiply both sides by $4$. || M1
+>> $k = 12$ || Add $4$. || A1
+= $k = 12$
+?? R(12-4,4)==2
+(b) [2] Is the point $(9, 20)$ on the same line?
+>> From $(5, 12)$, run $4$ gives rise $8$, so $(9, 20)$ || Use the slope $2$ to move from a known point. || M1
+>> Yes || The point matches. || A1
+= Yes
+?? 12+2*4==20
+
+@@page 3 | Proportional relationships | Graphing proportional relationships | 2 | Graphing lines | C
+Recognize a relationship $y = kx$ and compare unit rates.
+@@mcq Definition
+Which equation shows $y$ proportional to $x$?
+* $y = 4x$ :: It has the form $y = kx$.
+- $y = 4x + 1$ :: The line does not pass through the origin.
+- $y = \dfrac{4}{x}$ :: This is inverse, not proportional.
+- $y = x^2$ :: This is not a line.
+>> $y = kx$ with $k = 4$ || Compare with the form $y = kx$.
+@@mcq Key idea
+The graph of a proportional relationship always
+* is a line through the origin :: When $x = 0$, $y = 0$.
+- is a horizontal line :: Then $y$ would not change with $x$.
+- crosses the $y$-axis at $1$ :: It crosses at $0$.
+- curves upward :: It is a straight line.
+>> $y = k(0) = 0$ || Substitute $x = 0$.
+@@mcq Common mistake
+A table shows $x = 2, 4, 6$ and $y = 9, 18, 27$. A student says $y = x + 7$. What is wrong?
+* The ratio $\dfrac{y}{x}$ is constant, so $y = 4.5x$ :: Check: $4.5(4) = 18$.
+- The rule should be $y = 9x$ :: $9(2) = 18$, not $9$.
+- The data are not proportional :: $\dfrac92 = \dfrac{18}{4} = \dfrac{27}{6}$.
+- Nothing is wrong :: $4 + 7 = 11$, not $18$.
+>> $\dfrac{9}{2} = \dfrac{18}{4} = \dfrac{27}{6} = 4.5$ || Divide each $y$ by its $x$.
+?? R(9,2)==R(18,4)==R(27,6)
+@@frq Basic | Find the constant
+$y$ is proportional to $x$, and $y = 18$ when $x = 6$.
+(a) [2] Write the equation.
+>> $k = \dfrac{18}{6} = 3$ || Divide $y$ by $x$ to find the constant. || M1
+>> $y = 3x$ || Write $y = kx$. || A1
+= $y = 3x$
+?? 3*6==18
+(b) [1] Find $y$ when $x = 11$.
+>> $y = 3(11) = 33$ || Substitute $x = 11$. || A1
+= $33$
+?? 3*11==33
+@@frq On-level | Unit rates
+Printer A prints $90$ pages in $6$ minutes. Printer B is described by $y = 18x$, with $y$ pages in $x$ minutes.
+(a) [2] Find the unit rate of Printer A.
+>> $\dfrac{90}{6}$ || Divide pages by minutes. || M1
+>> $15$ pages per minute || Work out the division. || A1
+= $15$ pages per minute
+?? R(90,6)==15
+(b) [2] Which printer is faster, and by how many pages in $10$ minutes?
+>> B prints $18$ pages per minute, which is faster || Read the slope of $y = 18x$. || A1
+>> $10(18 - 15) = 30$ pages || Multiply the difference in rates by $10$. || A1
+= Printer B, by $30$ pages
+?? 10*(18-15)==30
+@@frq Advanced | From a graph
+The graph shows the cost $y$ baht of $x$ kilograms of rice.
+
+[[plot 0 6 0 200 | 35,0 | @ 2,70 4,140]]
+
+(a) [2] Find the price of one kilogram.
+>> $\dfrac{70}{2}$ || Divide the cost at a marked point by the mass. || M1
+>> $35$ baht per kg || Work out the division. || A1
+= $35$ baht
+?? R(70,2)==35
+(b) [3] A shop sells $5$ kg for $160$ baht. Is it cheaper than the graph shows? How much is saved?
+>> Graph price: $5 \times 35 = 175$ baht || Use $y = 35x$ with $x = 5$. || M1
+>> $175 - 160 = 15$ || Subtract the shop price. || A1
+>> Yes, it saves $15$ baht || State the conclusion. || R1
+= Yes, $15$ baht
+?? 5*35-160==15
+
+@@page 4 | Slope-intercept form | Graphing linear equations in slope-intercept form | 2 | Graphing lines | C
+Read the slope and $y$-intercept from $y = mx + b$ and use them to graph.
+@@shared slope-int
+@@frq Advanced | Meet in the middle
+Tank A holds $50$ L and fills at $4$ L per minute. Tank B holds $110$ L and drains at $2$ L per minute.
+(a) [2] Write an equation for each volume $V$ after $t$ minutes.
+>> $V_A = 4t + 50$ || Use the start value and the rate for Tank A. || A1
+>> $V_B = -2t + 110$ || A draining rate is negative. || A1
+= $V_A = 4t + 50$, $V_B = 110 - 2t$
+?? 4*0+50==50 and 110-2*0==110
+(b) [3] When do the tanks hold the same amount, and how much?
+>> $4t + 50 = 110 - 2t$ || Set the two volumes equal. || M1
+>> $t = 10$ || Add $2t$, subtract $50$, then divide by $6$. || A1
+>> $V = 4(10) + 50 = 90$ L || Substitute $t = 10$. || A1
+= After $10$ minutes, $90$ L
+?? 4*10+50==110-2*10==90
+
+@@page 5 | Standard form and intercepts | Graphing linear equations in standard form | 4 | Graphing lines | C
+Find intercepts and graph a line written as $Ax + By = C$.
+@@shared std-form
+@@frq Advanced | Triangle under a line
+The line $3x + 4y = 24$ and the two axes make a triangle.
+(a) [2] Find the intercepts.
+>> $y = 0$: $x = 8$ || Set $y = 0$. || A1
+>> $x = 0$: $y = 6$ || Set $x = 0$. || A1
+= $(8, 0)$ and $(0, 6)$
+?? 3*8==24 and 4*6==24
+(b) [2] Find the area of the triangle.
+>> $\dfrac12 \times 8 \times 6$ || Use the intercepts as the base and the height. || M1
+>> $24$ square units || Multiply. || A1
+= $24$
+?? R(1,2)*8*6==24
+
+@@page 6 | Writing equations in slope-intercept form | Writing equations in slope-intercept form | 4 | Writing lines | C
+Write the equation of a line from its slope, a point or two points.
+@@shared write-si
+@@frq Advanced | A table with a gap
+A line passes through $(2, 1)$ and $(6, 9)$.
+(a) [2] Write its equation.
+>> $m = \dfrac{9 - 1}{6 - 2} = 2$ || Find the slope from the two points. || M1
+>> $y = 2x - 3$ || Use $(2, 1)$: $1 = 2(2) + b$, so $b = -3$. || A1
+= $y = 2x - 3$
+?? 2*6-3==9
+(b) [2] Find $x$ when $y = 17$.
+>> $17 = 2x - 3$ || Substitute $y = 17$. || M1
+>> $x = 10$ || Add $3$, then divide by $2$. || A1
+= $x = 10$
+?? 2*10-3==17
+
+@@page 7 | Point-slope form | Writing equations in point-slope form | 6 | Writing lines | C
+Write a line from any point on it and its slope.
+@@shared point-slope
+@@frq Advanced | Parallel to a given line
+A line passes through $(4, -2)$ and is parallel to $y = 3x + 1$.
+(a) [2] Write it in point-slope form.
+>> Slope $3$ || Parallel lines have equal slopes. || A1
+>> $y + 2 = 3(x - 4)$ || Substitute the point. || A1
+= $y + 2 = 3(x - 4)$
+?? 3*(4-4)-2==-2
+(b) [2] Find its $y$-intercept.
+>> $y + 2 = 3(0 - 4)$ || Set $x = 0$. || M1
+>> $y = -14$ || Subtract $2$ from $-12$. || A1
+= $(0, -14)$
+?? 3*(-4)-2==-14
+
+@@page 8 | Parallel and perpendicular lines | Parallel and perpendicular lines | 2,6 | Writing lines | C
+Use slopes to tell whether lines are parallel or perpendicular, and write such lines.
+@@shared parallel
+@@frq Advanced | Four lines, one rectangle
+Line $L$ is $y = 2x + 1$. Line $M$ is parallel to $L$ and passes through $(0, -4)$.
+(a) [2] Write the equation of $M$.
+>> Slope $2$ || A parallel line has the same slope. || M1
+>> $y = 2x - 4$ || Use the $y$-intercept $-4$. || A1
+= $y = 2x - 4$
+?? 2*0-4==-4
+(b) [3] Line $N$ is perpendicular to $L$ and passes through $(4, 9)$. Find its equation.
+>> Slope $-\dfrac12$ || Take the negative reciprocal of $2$. || M1
+>> $9 = -\dfrac12 (4) + b$, so $b = 11$ || Substitute the point. || M1
+>> $y = -\dfrac12 x + 11$ || Write the equation. || A1
+= $y = -\dfrac12 x + 11$
+?? -R(1,2)*4+11==9
+

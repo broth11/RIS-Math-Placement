@@ -1,0 +1,91 @@
+@@page 1 | One- and two-step equations | Solving simple equations | | Solving equations | NC
+Undo operations in the right order to solve an equation.
+@@shared eq-simple
+@@mcq Decimals
+What is the solution of $0.4x = 1.2$?
+* $x = 3$ :: $0.4 \times 3 = 1.2$.
+- $x = 0.48$ :: Divide by $0.4$, do not multiply.
+- $x = 0.8$ :: Subtracting does not undo multiplying.
+- $x = 0.3$ :: Check the place value: $0.4 \times 0.3 = 0.12$.
+>> $x = \dfrac{1.2}{0.4} = 3$ || Divide both sides by $0.4$.
+?? R(12,10)/R(4,10)==3
+@@frq Advanced | A number puzzle
+(a) [3] I think of a number, divide it by $3$, then subtract $7$. The result is $-2$. Write an equation and find the number.
+>> $\dfrac{n}{3} - 7 = -2$ || Write each step of the puzzle in order. || M1
+>> $\dfrac{n}{3} = 5$ || Add $7$ to both sides. || M1
+>> $n = 15$ || Multiply both sides by $3$. || A1
+= $n = 15$
+?? R(15,3)-7==-2
+(b) [2] For what value of $k$ is $x = 6$ a solution of $kx - 4 = 20$?
+>> $6k - 4 = 20$ || Substitute $x = 6$ into the equation. || M1
+>> $k = 4$ || Add $4$ to both sides, then divide by $6$. || A1
+= $k = 4$
+?? 4*6-4==20
+
+@@page 2 | Multi-step equations | Solving multi-step equations | 1 | Solving equations | NC
+Expand brackets and collect like terms before solving.
+@@shared eq-multi
+@@mcq Fractions
+What is the solution of $\dfrac{1}{2}(x - 8) = \dfrac{1}{4}x$?
+* $x = 16$ :: $\tfrac12(8) = 4$ and $\tfrac14(16) = 4$.
+- $x = 8$ :: The left side is then $0$.
+- $x = \dfrac{32}{3}$ :: Subtract the $x$ terms, do not add them.
+- $x = 32$ :: Multiply every term by $4$: $2x - 16 = x$.
+>> $2(x - 8) = x$ || Multiply both sides by $4$.
+>> $x = 16$ || Multiply out and collect $x$.
+?? R(1,2)*(16-8)==R(16,4)
+@@frq Advanced | A perimeter
+A rectangle is $5$ cm longer than it is wide.
+(a) [3] Its perimeter is $46$ cm. Find its width.
+>> $2w + 2(w + 5) = 46$ || Write the perimeter with $w$ for the width. || M1
+>> $4w + 10 = 46$, so $4w = 36$ || Expand, collect like terms and subtract $10$. || M1
+>> $w = 9$ cm || Divide by $4$. || A1
+= $9$ cm
+?? 2*9+2*14==46
+(b) [2] A second rectangle has the same perimeter but is a square. Find its area.
+>> Side $= \dfrac{46}{4} = 11.5$ cm || Divide the perimeter by $4$. || M1
+>> Area $= 11.5^2 = 132.25$ cm² || Square the side. || A1
+= $132.25$ cm²
+?? near(11.5**2, 132.25)
+
+@@page 3 | Variables on both sides | Solving equations with variables on both sides | 2 | Solving equations | NC
+Move the variable to one side, and spot equations with no solution or with every number as a solution.
+@@shared eq-both
+@@mcq Fractions on both sides
+What is the solution of $\dfrac{5}{3}w - 6 = \dfrac{2}{3}w$?
+* $w = 6$ :: $\tfrac53 w - \tfrac23 w = w$.
+- $w = -6$ :: Add $6$ to both sides.
+- $w = 2$ :: Subtract the fractions: $\tfrac53 - \tfrac23 = 1$.
+- $w = \dfrac{18}{7}$ :: The $w$ terms are subtracted, not added.
+>> $w - 6 = 0$ || Subtract $\dfrac23 w$ from both sides.
+>> $w = 6$ || Add $6$.
+?? R(5,3)*6-6==R(2,3)*6
+@@frq Advanced | How many solutions
+(a) [3] Solve $5(x - 2) + 4 = 5x - 6$. How many solutions are there?
+>> $5x - 10 + 4 = 5x - 6$ || Multiply out the bracket. || M1
+>> $5x - 6 = 5x - 6$ || Combine $-10 + 4$. || M1
+>> Infinitely many solutions || The two sides are identical. || R1
+= All real numbers
+?? expand(5*(x-2)+4-(5*x-6))==0
+(b) [2] Change one number on the right side so that the equation has no solution.
+>> Keep $5x$ and change the $-6$ to another number, for example $5x - 1$ || The $x$ terms must match and the numbers must differ. || M1
+>> $-6 = -1$ is false, so there is no solution || Subtract $5x$ from both sides to check. || R1
+= For example, $5x - 1$
+?? expand(5*(x-2)+4-(5*x-1))!=0
+
+@@page 4 | Rewriting equations and formulas | Rewriting equations and formulas | 1 | Solving equations | NC
+Solve a formula for any one of its letters.
+@@shared eq-formula
+@@frq Advanced | Temperature formula
+The formula $F = \dfrac{9}{5}C + 32$ converts Celsius to Fahrenheit.
+(a) [3] Solve the formula for $C$.
+>> $F - 32 = \dfrac95 C$ || Subtract $32$ from both sides. || M1
+>> $5(F - 32) = 9C$ || Multiply both sides by $5$. || M1
+>> $C = \dfrac59(F - 32)$ || Divide both sides by $9$. || A1
+= $C = \dfrac59(F - 32)$
+?? solve(R(9,5)*c+32-p, c)==[R(5,9)*p-R(160,9)]
+(b) [2] Find $C$ when $F = 68$.
+>> $C = \dfrac59(68 - 32)$ || Substitute $F = 68$. || M1
+>> $C = 20$ || $\tfrac59 \times 36 = 20$. || A1
+= $20^\circ$C
+?? R(5,9)*(68-32)==20

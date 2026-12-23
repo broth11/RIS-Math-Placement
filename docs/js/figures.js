@@ -62,11 +62,13 @@ function plot(src) {
   let g = '', top = '', say = [], n = 0;
   for (let v = Math.ceil(x0 / sx) * sx; v <= x1; v += sx) g += `<path class="fg-g" d="M${X(v)} 0V${H}"/>${v && v > x0 && v < x1 ? txt(X(v), Math.min(Y(0) + 15, H - 4), v, 'fg-t') : ''}`;
   for (let v = Math.ceil(y0 / sy) * sy; v <= y1; v += sy) g += `<path class="fg-g" d="M0 ${Y(v)}H${W}"/>${v && v > y0 && v < y1 ? txt(X(0) - 5, Y(v) + 4, v, 'fg-t', 'end') : ''}`;
+  const bare = rows.includes('bare');      // a geometry diagram: no axes or grid
   if (rows.includes('grid')) {
     for (let v = Math.ceil(x0); v <= x1; v++) g = `<path class="fg-g" d="M${X(v)} 0V${H}"/>` + g;
     for (let v = Math.ceil(y0); v <= y1; v++) g = `<path class="fg-g" d="M0 ${Y(v)}H${W}"/>` + g;
   }
   g += `<path class="fg-ax" d="M0 ${Y(0)}H${W}M${X(0)} 0V${H}"/>${txt(W - 8, Y(0) - 7, 'x', 'fg-v')}${txt(X(0) + 10, 13, 'y', 'fg-v')}`;
+  if (bare) g = '';
   for (const r of rows) {
     const [, word, rest] = r.match(/^([a-z]+) ?(.*)$/) || [];
     const curve = (fx, fy, a, b, c = '') => {
@@ -75,7 +77,7 @@ function plot(src) {
       g += `<path class="fg-c${c}" d="${d}"/>`;
     };
     const poly = c => t => c.split(',').reduce((s, k) => s * t + +k, 0);
-    if (word === 'grid') continue;
+    if (word === 'grid' || word === 'bare') continue;
     else if (word === 'line' || word === 'dash') { curve(t => t, poly(rest), x0, x1, word === 'dash' ? ' dash' : ''); say.push(word === 'dash' ? 'a dashed line' : 'a line'); }
     else if (word === 'vl' || word === 'vd') { curve(() => +rest, t => t, y0, y1, word === 'vd' ? ' dash' : ''); say.push(`a ${word === 'vd' ? 'dashed ' : ''}vertical line`); }
     else if (word === 'abs') { const [a, h, k] = rest.split(',').map(Number), f = t => a * Math.abs(t - h) + k; curve(t => t, f, x0, h); curve(t => t, f, h, x1); say.push('a V-shaped graph'); }
@@ -105,7 +107,7 @@ function plot(src) {
     } else if (/^(box|tri)/.test(r)) {
       const b = r.slice(4), P = r[0] === 't' ? pts(b) : (([l, q, h]) => [[l, 0], [q, 0], [q, h], [l, h]])(b.split(/\s+/).map(Number));
       top += `<path class="fg-a" d="M${P.map(([a, c]) => `${X(a)} ${Y(c)}`).join('L')}Z"/>`;
-      say.push(r[0] === 't' ? 'a shaded triangle under the curve' : 'a shaded rectangle under the curve');
+      say.push(r[0] !== 't' ? 'a shaded rectangle under the curve' : bare || P.length > 3 ? 'a shaded shape' : 'a shaded triangle under the curve');
     } else {
       const c = r.split(',').map(Number), f = x => c.reduce((s, k) => s * x + k, 0);
       let d = '', on = false;
@@ -118,7 +120,7 @@ function plot(src) {
       say.push(c.length === 2 ? 'a line' : `a curve of degree ${c.length - 1}`);
     }
   }
-  return svg(W, H, `Graph for x from ${x0} to ${x1} and y from ${y0} to ${y1}, showing ${say.join(', ')}.`, g + top);
+  return svg(W, H, bare ? `Diagram showing ${say.join(', ')}.` : `Graph for x from ${x0} to ${x1} and y from ${y0} to ${y1}, showing ${say.join(', ')}.`, g + top);
 }
 // "T C | 16 | 11 | 15 | 8": names, left only, both, right only, neither
 function venn(src) {

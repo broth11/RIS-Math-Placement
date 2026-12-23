@@ -1,0 +1,2138 @@
+window.UNITS=window.UNITS||{};
+window.UNITS.f2={
+ "id": "f2",
+ "no": 2,
+ "title": "Graphing and Writing Linear Equations",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Graphing linear equations",
+   "skills": "Graphing linear equations",
+   "topic": "Graphing lines",
+   "uses": [],
+   "goal": "Draw and read the graph of a linear equation, including with fractions.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p1-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which point is on the graph of $y = 2x - 3$?",
+     "opts": [
+      {
+       "t": "$(-1, -1)$",
+       "fb": "$x = -1$ gives $y = -5$.",
+       "ok": false
+      },
+      {
+       "t": "$(4, 5)$",
+       "fb": "$2(4) - 3 = 5$.",
+       "ok": true
+      },
+      {
+       "t": "$(5, 4)$",
+       "fb": "The coordinates are reversed. $x = 5$ gives $y = 7$.",
+       "ok": false
+      },
+      {
+       "t": "$(0, 3)$",
+       "fb": "$x = 0$ gives $y = -3$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x = 4$: $y = 2(4) - 3 = 5$",
+       "r": "Substitute the $x$-value and compare with the $y$-value."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p1-m2",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "What does the graph of $x = -2$ look like?",
+     "opts": [
+      {
+       "t": "A single point $(-2, 0)$",
+       "fb": "The equation allows any value of $y$.",
+       "ok": false
+      },
+      {
+       "t": "A vertical line through $(-2, 0)$",
+       "fb": "Every point on it has $x = -2$.",
+       "ok": true
+      },
+      {
+       "t": "A line through the origin with slope $-2$",
+       "fb": "That is $y = -2x$.",
+       "ok": false
+      },
+      {
+       "t": "A horizontal line through $(0, -2)$",
+       "fb": "That is $y = -2$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x$ is always $-2$, $y$ can be any number",
+       "r": "Read what the equation fixes."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p1-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "To graph $y = -x + 4$, a student plots $(0, 4)$ and $(1, 5)$. What is wrong?",
+     "opts": [
+      {
+       "t": "$(0, 4)$ should be $(0, -4)$",
+       "fb": "$-0 + 4 = 4$.",
+       "ok": false
+      },
+      {
+       "t": "Two points are not enough to draw a line",
+       "fb": "Two correct points are enough.",
+       "ok": false
+      },
+      {
+       "t": "At $x = 1$, $y$ should be $3$",
+       "fb": "$-1 + 4 = 3$.",
+       "ok": true
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "$-1 + 4$ is not $5$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = -(1) + 4 = 3$",
+       "r": "Substitute $x = 1$."
+      },
+      {
+       "w": "The second point is $(1, 3)$",
+       "r": "Plot the corrected point."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p1-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Make a table",
+     "stem": "For $y = 2x + 1$:",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find $y$ when $x = -1$, $0$ and $2$.",
+       "sol": [
+        {
+         "w": "$y = 2(-1) + 1 = -1$ and $y = 2(0) + 1 = 1$",
+         "r": "Substitute each value of $x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 2(2) + 1 = 5$",
+         "r": "Do the same for $x = 2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$-1$, $1$ and $5$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Is the point $(3, 6)$ on the line? Explain.",
+       "sol": [
+        {
+         "w": "$2(3) + 1 = 7 \\ne 6$, so no",
+         "r": "Substitute $x = 3$ and compare with $6$.",
+         "m": "R1"
+        }
+       ],
+       "ans": "No"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "f2-p1-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Read a graph",
+     "stem": "The graph shows a line.\n\n[[plot -4 6 -4 8 | grid | 2,-2 | @ 0,-2 3,4]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Which equation matches the graph: $y = 2x - 2$, $y = x - 2$ or $y = -2x + 2$? Explain.",
+       "sol": [
+        {
+         "w": "Points $(0, -2)$ and $(3, 4)$",
+         "r": "Read two points from the graph.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 2x - 2$, because $2(3) - 2 = 4$ and $2(0) - 2 = -2$",
+         "r": "Check both points in the equation.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = 2x - 2$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find the value of $x$ where the line crosses the $x$-axis.",
+       "sol": [
+        {
+         "w": "$0 = 2x - 2$",
+         "r": "On the $x$-axis, $y = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 1$",
+         "r": "Add $2$ to both sides, then divide by $2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$x = 1$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p1-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which point is on the line $y = -\\dfrac{3}{4}x + 2$?",
+     "opts": [
+      {
+       "t": "$(4, 1)$",
+       "fb": "$-\\tfrac34(4) + 2 = -1$.",
+       "ok": false
+      },
+      {
+       "t": "$(8, -4)$",
+       "fb": "$-\\tfrac34(8) + 2 = -4$.",
+       "ok": true
+      },
+      {
+       "t": "$(2, 1)$",
+       "fb": "$-\\tfrac34(2) + 2 = \\tfrac12$.",
+       "ok": false
+      },
+      {
+       "t": "$(-4, -1)$",
+       "fb": "$-\\tfrac34(-4) + 2 = 5$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = -\\dfrac34(8) + 2 = -4$",
+       "r": "Substitute $x = 8$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p1-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Fraction coefficients",
+     "stem": "The line is $y = \\dfrac12 x - \\dfrac34$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find $y$ when $x = -\\dfrac32$.",
+       "sol": [
+        {
+         "w": "$y = \\dfrac12 \\times \\left(-\\dfrac32\\right) - \\dfrac34$",
+         "r": "Substitute the value of $x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = -\\dfrac32$",
+         "r": "Add $-\\tfrac34$ and $-\\tfrac34$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = -\\dfrac32$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find where the line crosses each axis.",
+       "sol": [
+        {
+         "w": "$x = 0$ gives $y = -\\dfrac34$",
+         "r": "Set $x = 0$.",
+         "m": "A1"
+        },
+        {
+         "w": "$0 = \\dfrac12 x - \\dfrac34$",
+         "r": "Set $y = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac32$",
+         "r": "Add $\\tfrac34$, then multiply by $2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(0, -\\tfrac34)$ and $(\\tfrac32, 0)$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 2,
+   "title": "Slope of a line",
+   "skills": "Slope of a line",
+   "topic": "Graphing lines",
+   "uses": [
+    1
+   ],
+   "goal": "Find and use slope, including with fractions and unknown coordinates.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p2-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "The slope of a line is",
+     "opts": [
+      {
+       "t": "the change in $x$ divided by the change in $y$",
+       "fb": "This is run over rise.",
+       "ok": false
+      },
+      {
+       "t": "the point where the line crosses the $y$-axis",
+       "fb": "That is the $y$-intercept.",
+       "ok": false
+      },
+      {
+       "t": "the change in $y$ plus the change in $x$",
+       "fb": "Slope is a ratio, not a sum.",
+       "ok": false
+      },
+      {
+       "t": "the change in $y$ divided by the change in $x$",
+       "fb": "Rise over run.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "r": "Recall the slope formula."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p2-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "For $(2, 3)$ and $(6, 11)$ a student writes $m = \\dfrac{6 - 2}{11 - 3} = \\dfrac12$. What is wrong?",
+     "opts": [
+      {
+       "t": "The fraction is upside down",
+       "fb": "The change in $y$ goes on top: $\\dfrac{8}{4} = 2$.",
+       "ok": true
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "The change in $y$ is $8$, not $4$.",
+       "ok": false
+      },
+      {
+       "t": "Slope uses a sum, not a difference",
+       "fb": "It uses differences.",
+       "ok": false
+      },
+      {
+       "t": "The points must be swapped",
+       "fb": "Either order works if it is used for both top and bottom.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m = \\dfrac{11 - 3}{6 - 2} = 2$",
+       "r": "Put the change in $y$ on top."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p2-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which line has slope $0$?",
+     "opts": [
+      {
+       "t": "$y = x$",
+       "fb": "Its slope is $1$.",
+       "ok": false
+      },
+      {
+       "t": "$y = 4$",
+       "fb": "It is horizontal, so $y$ never changes.",
+       "ok": true
+      },
+      {
+       "t": "$y = 4x$",
+       "fb": "Its slope is $4$.",
+       "ok": false
+      },
+      {
+       "t": "$x = 4$",
+       "fb": "A vertical line has no slope (undefined).",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = 4$ has the same $y$ everywhere",
+       "r": "The change in $y$ is $0$, so the slope is $0$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p2-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "From two points",
+     "stem": "Find the slope of the line through each pair of points.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$(1, 2)$ and $(5, 14)$",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{14 - 2}{5 - 1}$",
+         "r": "Use the change in $y$ over the change in $x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$m = 3$",
+         "r": "Divide $12$ by $4$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$3$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$(-3, 5)$ and $(1, -3)$",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{-3 - 5}{1 - (-3)}$",
+         "r": "Subtract in the same order on top and bottom.",
+         "m": "M1"
+        },
+        {
+         "w": "$m = \\dfrac{-8}{4} = -2$",
+         "r": "Carry out the division.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$-2$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p2-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Slope from a graph",
+     "stem": "[[plot -2 8 -2 8 | grid | 0.5,2 | @ 0,2 4,4]]",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the slope of the line.",
+       "sol": [
+        {
+         "w": "Points $(0, 2)$ and $(4, 4)$",
+         "r": "Read two points on grid corners.",
+         "m": "M1"
+        },
+        {
+         "w": "$m = \\dfrac{4 - 2}{4 - 0} = \\dfrac12$",
+         "r": "Divide the rise by the run.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$\\dfrac12$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A ramp rises $2$ m over a run of $10$ m. A second ramp rises $1.5$ m over a run of $6$ m. Which is steeper?",
+       "sol": [
+        {
+         "w": "$\\dfrac{2}{10} = 0.2$ and $\\dfrac{1.5}{6} = 0.25$",
+         "r": "Find each slope as rise over run.",
+         "m": "M1"
+        },
+        {
+         "w": "The second ramp is steeper, because $0.25 > 0.2$",
+         "r": "Compare the two slopes.",
+         "m": "R1"
+        }
+       ],
+       "ans": "The second ramp"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p2-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "What is the slope of the line through $\\left(\\dfrac12, 1\\right)$ and $\\left(\\dfrac52, -2\\right)$?",
+     "opts": [
+      {
+       "t": "$-\\dfrac32$",
+       "fb": "$\\dfrac{-2 - 1}{2} = -\\dfrac32$.",
+       "ok": true
+      },
+      {
+       "t": "$-\\dfrac23$",
+       "fb": "This is run over rise.",
+       "ok": false
+      },
+      {
+       "t": "$-6$",
+       "fb": "The run is $2$, not $\\tfrac12$.",
+       "ok": false
+      },
+      {
+       "t": "$\\dfrac32$",
+       "fb": "The change in $y$ is negative.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m = \\dfrac{-2 - 1}{\\frac52 - \\frac12} = \\dfrac{-3}{2}$",
+       "r": "Subtract in the same order."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p2-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Collinear points",
+     "stem": "The points $(-2, 7)$, $(1, k)$ and $(4, -5)$ are on one line.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find $k$.",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{-5 - 7}{4 - (-2)} = -2$",
+         "r": "Find the slope from the two known points.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac{k - 7}{1 - (-2)} = -2$",
+         "r": "The same slope joins $(-2, 7)$ and $(1, k)$.",
+         "m": "M1"
+        },
+        {
+         "w": "$k = 1$",
+         "r": "Multiply by $3$ and add $7$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$k = 1$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A line has slope $\\dfrac{2}{3}$. If $x$ increases by $7.5$, how much does $y$ change?",
+       "sol": [
+        {
+         "w": "$\\Delta y = \\dfrac23 \\times 7.5$",
+         "r": "Multiply the slope by the change in $x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\Delta y = 5$",
+         "r": "Work out the product.",
+         "m": "A1"
+        }
+       ],
+       "ans": "Increases by $5$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 3,
+   "title": "Slope-intercept form",
+   "skills": "Graphing linear equations in slope-intercept form",
+   "topic": "Graphing lines",
+   "uses": [
+    2
+   ],
+   "goal": "Read and graph $y = mx + b$, rearranging when needed.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p3-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "In $y = mx + b$, what is $b$?",
+     "opts": [
+      {
+       "t": "The $x$-intercept",
+       "fb": "That is where $y = 0$.",
+       "ok": false
+      },
+      {
+       "t": "The change in $y$",
+       "fb": "The change in $y$ per step is $m$.",
+       "ok": false
+      },
+      {
+       "t": "The $y$-intercept",
+       "fb": "The value of $y$ when $x = 0$.",
+       "ok": true
+      },
+      {
+       "t": "The slope",
+       "fb": "The slope is $m$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x = 0$ gives $y = m(0) + b = b$",
+       "r": "Substitute $x = 0$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p3-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "What are the slope and $y$-intercept of $y = -3x + 5$?",
+     "opts": [
+      {
+       "t": "Slope $-3$, $y$-intercept $5$",
+       "fb": "Read $m$ and $b$ from $y = mx + b$.",
+       "ok": true
+      },
+      {
+       "t": "Slope $-3$, $y$-intercept $-5$",
+       "fb": "The sign of $5$ is positive.",
+       "ok": false
+      },
+      {
+       "t": "Slope $5$, $y$-intercept $-3$",
+       "fb": "The two numbers are swapped.",
+       "ok": false
+      },
+      {
+       "t": "Slope $3$, $y$-intercept $5$",
+       "fb": "The minus sign belongs to the slope.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m = -3$, $b = 5$",
+       "r": "Compare with $y = mx + b$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p3-m3",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "To graph $y = 2x - 4$ from the equation, what should you plot first?",
+     "opts": [
+      {
+       "t": "The point $(0, 2)$",
+       "fb": "$2$ is the slope.",
+       "ok": false
+      },
+      {
+       "t": "The point $(-4, 0)$",
+       "fb": "$-4$ is the $y$-intercept, not the $x$-intercept.",
+       "ok": false
+      },
+      {
+       "t": "The point $(2, 0)$ first, then use slope $-4$",
+       "fb": "The slope is $2$, not $-4$.",
+       "ok": false
+      },
+      {
+       "t": "The point $(0, -4)$",
+       "fb": "The $y$-intercept is the easiest start, then use the slope.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$b = -4$, so plot $(0, -4)$",
+       "r": "Start at the $y$-intercept."
+      },
+      {
+       "w": "From there, go right $1$ and up $2$",
+       "r": "Use the slope $2$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p3-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Read the form",
+     "stem": "For $y = 4x - 8$:",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "State the slope and the $y$-intercept.",
+       "sol": [
+        {
+         "w": "Slope $4$",
+         "r": "Read the number in front of $x$.",
+         "m": "A1"
+        },
+        {
+         "w": "$y$-intercept $-8$",
+         "r": "Read the constant term with its sign.",
+         "m": "A1"
+        }
+       ],
+       "ans": "slope $4$, $y$-intercept $-8$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find the $x$-intercept.",
+       "sol": [
+        {
+         "w": "$0 = 4x - 8$",
+         "r": "Set $y = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 2$",
+         "r": "Add $8$ to both sides, then divide by $4$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(2, 0)$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p3-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Build the line",
+     "stem": "A candle is $24$ cm tall. It burns down $3$ cm each hour.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write an equation for the height $h$ cm after $t$ hours.",
+       "sol": [
+        {
+         "w": "Start height $24$, rate $-3$",
+         "r": "The starting value is the $y$-intercept and the rate of change is the slope.",
+         "m": "M1"
+        },
+        {
+         "w": "$h = -3t + 24$",
+         "r": "Put them in slope-intercept form.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$h = -3t + 24$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "When is the candle $9$ cm tall?",
+       "sol": [
+        {
+         "w": "$9 = -3t + 24$",
+         "r": "Substitute $h = 9$.",
+         "m": "M1"
+        },
+        {
+         "w": "$t = 5$ hours",
+         "r": "Subtract $24$ from both sides, then divide by $-3$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$5$ hours"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p3-m4",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student says the slope of $3y = -2x + 9$ is $-2$. What is wrong?",
+     "opts": [
+      {
+       "t": "The slope is $9$",
+       "fb": "$9$ is part of the intercept.",
+       "ok": false
+      },
+      {
+       "t": "The slope is $\\dfrac32$",
+       "fb": "This is the wrong way round.",
+       "ok": false
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "$y$ must have coefficient $1$.",
+       "ok": false
+      },
+      {
+       "t": "Divide by $3$ first: the slope is $-\\dfrac23$",
+       "fb": "The form is $y = mx + b$ with $y$ alone.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = -\\dfrac23 x + 3$",
+       "r": "Divide every term by $3$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p3-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Rearrange and graph",
+     "stem": "For $4x - 3y = 12$:",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write it in slope-intercept form.",
+       "sol": [
+        {
+         "w": "$-3y = -4x + 12$",
+         "r": "Subtract $4x$ from both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = \\dfrac43 x - 4$",
+         "r": "Divide every term by $-3$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = \\dfrac43 x - 4$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the area of the triangle that the line makes with the axes.",
+       "sol": [
+        {
+         "w": "Intercepts $(3, 0)$ and $(0, -4)$",
+         "r": "Set $y = 0$, then $x = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac12 \\times 3 \\times 4$",
+         "r": "Use lengths, which are positive.",
+         "m": "M1"
+        },
+        {
+         "w": "$6$",
+         "r": "Multiply.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$6$ square units"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 4,
+   "title": "Standard form and intercepts",
+   "skills": "Graphing linear equations in standard form",
+   "topic": "Graphing lines",
+   "uses": [
+    3
+   ],
+   "goal": "Use intercepts to graph lines written as $Ax + By = C$.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p4-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "What is the $x$-intercept of $2x + 3y = 12$?",
+     "opts": [
+      {
+       "t": "$(12, 0)$",
+       "fb": "Divide by the coefficient of $x$.",
+       "ok": false
+      },
+      {
+       "t": "$(4, 0)$",
+       "fb": "$12 \\div 2 = 6$, not $4$.",
+       "ok": false
+      },
+      {
+       "t": "$(0, 4)$",
+       "fb": "This is the $y$-intercept.",
+       "ok": false
+      },
+      {
+       "t": "$(6, 0)$",
+       "fb": "Set $y = 0$: $2x = 12$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$2x + 3(0) = 12$",
+       "r": "Set $y = 0$."
+      },
+      {
+       "w": "$x = 6$",
+       "r": "Divide both sides by $2$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p4-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "To find the $y$-intercept of $5x - 2y = 10$, what should you do?",
+     "opts": [
+      {
+       "t": "Set $x = y$",
+       "fb": "That finds where the line meets $y = x$.",
+       "ok": false
+      },
+      {
+       "t": "Set $x = 0$",
+       "fb": "The $y$-axis is where $x = 0$.",
+       "ok": true
+      },
+      {
+       "t": "Set $y = 0$",
+       "fb": "That gives the $x$-intercept.",
+       "ok": false
+      },
+      {
+       "t": "Set $5x = 10$",
+       "fb": "This gives the $x$-intercept.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$-2y = 10$",
+       "r": "Set $x = 0$."
+      },
+      {
+       "w": "$y = -5$",
+       "r": "Divide both sides by $-2$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p4-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student rewrites $3x + y = 6$ as $y = 3x + 6$. What is wrong?",
+     "opts": [
+      {
+       "t": "The slope should be $-3$",
+       "fb": "Subtracting $3x$ from both sides gives $-3x$.",
+       "ok": true
+      },
+      {
+       "t": "The constant should be $-6$",
+       "fb": "$6$ keeps its sign.",
+       "ok": false
+      },
+      {
+       "t": "The $x$ and $y$ should be swapped",
+       "fb": "They stay where they are.",
+       "ok": false
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "Check $x = 1$: $y$ should be $3$, not $9$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = -3x + 6$",
+       "r": "Subtract $3x$ from both sides."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p4-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Intercepts",
+     "stem": "For $4x + 2y = 8$:",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find both intercepts.",
+       "sol": [
+        {
+         "w": "$y = 0$: $4x = 8$, so $x = 2$",
+         "r": "Set $y = 0$ to find the $x$-intercept.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 0$: $2y = 8$, so $y = 4$",
+         "r": "Set $x = 0$ to find the $y$-intercept.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(2, 0)$ and $(0, 4)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write the equation in slope-intercept form.",
+       "sol": [
+        {
+         "w": "$2y = -4x + 8$",
+         "r": "Subtract $4x$ from both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = -2x + 4$",
+         "r": "Divide every term by $2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = -2x + 4$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p4-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "A budget line",
+     "stem": "Pens cost $15$ baht and notebooks cost $45$ baht. Nina spends exactly $180$ baht.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write an equation using $p$ pens and $n$ notebooks.",
+       "sol": [
+        {
+         "w": "$15p + 45n = 180$",
+         "r": "The pen cost plus the notebook cost is the total.",
+         "m": "A1"
+        },
+        {
+         "w": "Also $p + 3n = 12$",
+         "r": "Divide every term by $15$ to simplify the equation.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$15p + 45n = 180$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find both intercepts and explain what each means.",
+       "sol": [
+        {
+         "w": "$n = 0$: $p = 12$",
+         "r": "Set $n = 0$ in $p + 3n = 12$.",
+         "m": "M1"
+        },
+        {
+         "w": "$p = 0$: $n = 4$",
+         "r": "Set $p = 0$.",
+         "m": "A1"
+        },
+        {
+         "w": "Nina can buy $12$ pens and no notebooks, or $4$ notebooks and no pens",
+         "r": "Read each intercept as a purchase.",
+         "m": "R1"
+        }
+       ],
+       "ans": "$12$ pens only, or $4$ notebooks only"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "f2-p4-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "What is the $y$-intercept of $\\dfrac{x}{4} + \\dfrac{y}{6} = 1$?",
+     "opts": [
+      {
+       "t": "$(0, 6)$",
+       "fb": "When $x = 0$, $\\tfrac{y}{6} = 1$.",
+       "ok": true
+      },
+      {
+       "t": "$(6, 0)$",
+       "fb": "This has $y = 0$.",
+       "ok": false
+      },
+      {
+       "t": "$(0, 4)$",
+       "fb": "$4$ belongs to the $x$-intercept.",
+       "ok": false
+      },
+      {
+       "t": "$(0, 1)$",
+       "fb": "Multiply by $6$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$\\dfrac{y}{6} = 1$, so $y = 6$",
+       "r": "Set $x = 0$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p4-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Decimals and a parameter",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "For $0.5x - 0.2y = 3$, find both intercepts.",
+       "sol": [
+        {
+         "w": "$y = 0$: $x = 6$",
+         "r": "Divide $3$ by $0.5$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 0$: $-0.2y = 3$",
+         "r": "Set $x = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = -15$",
+         "r": "Divide by $-0.2$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(6, 0)$ and $(0, -15)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "The line $kx + 4y = 20$ has $x$-intercept $(8, 0)$. Find $k$.",
+       "sol": [
+        {
+         "w": "$8k = 20$",
+         "r": "Substitute $(8, 0)$.",
+         "m": "M1"
+        },
+        {
+         "w": "$k = \\dfrac52$",
+         "r": "Divide by $8$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$k = 2.5$"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 5,
+   "title": "Writing equations in slope-intercept form",
+   "skills": "Writing equations in slope-intercept form; solving real-life problems",
+   "topic": "Writing lines",
+   "uses": [
+    3
+   ],
+   "goal": "Write equations of lines and use them in real situations.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p5-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A line has slope $2$ and $y$-intercept $-7$. Which is its equation?",
+     "opts": [
+      {
+       "t": "$y = -7x + 2$",
+       "fb": "The slope and intercept are swapped.",
+       "ok": false
+      },
+      {
+       "t": "$y = 2x - 7$",
+       "fb": "$m = 2$, $b = -7$.",
+       "ok": true
+      },
+      {
+       "t": "$y = 2x + 7$",
+       "fb": "The intercept is negative.",
+       "ok": false
+      },
+      {
+       "t": "$y = -2x - 7$",
+       "fb": "The slope is positive.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y = mx + b$ with $m = 2$, $b = -7$",
+       "r": "Substitute the values."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p5-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "To write the line through $(0, 3)$ and $(2, 9)$, what should you find first?",
+     "opts": [
+      {
+       "t": "The $x$-intercept",
+       "fb": "It is not needed for this form.",
+       "ok": false
+      },
+      {
+       "t": "The distance between the points",
+       "fb": "It does not give the slope.",
+       "ok": false
+      },
+      {
+       "t": "The slope",
+       "fb": "Then use $(0, 3)$ for the intercept.",
+       "ok": true
+      },
+      {
+       "t": "The midpoint of the points",
+       "fb": "It does not give the slope.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m = \\dfrac{9 - 3}{2 - 0} = 3$",
+       "r": "Find the slope."
+      },
+      {
+       "w": "$y = 3x + 3$",
+       "r": "The point $(0, 3)$ gives the intercept."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p5-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A line has slope $4$ and passes through $(1, 6)$. A student writes $y = 4x + 6$. What is wrong?",
+     "opts": [
+      {
+       "t": "Nothing is wrong",
+       "fb": "$x = 1$ would give $y = 10$.",
+       "ok": false
+      },
+      {
+       "t": "The slope should be $-4$",
+       "fb": "The slope is given as $4$.",
+       "ok": false
+      },
+      {
+       "t": "The equation should be $y = 6x + 4$",
+       "fb": "The slope is $4$.",
+       "ok": false
+      },
+      {
+       "t": "$6$ is not the $y$-intercept",
+       "fb": "The point $(1, 6)$ is not on the $y$-axis. $b = 2$.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$6 = 4(1) + b$, so $b = 2$",
+       "r": "Substitute the point to find $b$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p5-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "From slope and intercept",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Write the line with slope $-5$ and $y$-intercept $2$.",
+       "sol": [
+        {
+         "w": "$y = -5x + 2$",
+         "r": "Put the values into $y = mx + b$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = -5x + 2$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write the line through $(0, -1)$ and $(3, 8)$.",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{8 - (-1)}{3 - 0} = 3$",
+         "r": "Find the slope.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 3x - 1$",
+         "r": "The point $(0, -1)$ gives $b = -1$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = 3x - 1$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "f2-p5-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Neither point on the axis",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write the line through $(2, 7)$ and $(5, 16)$ in slope-intercept form.",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{16 - 7}{5 - 2} = 3$",
+         "r": "Find the slope.",
+         "m": "M1"
+        },
+        {
+         "w": "$7 = 3(2) + b$, so $b = 1$",
+         "r": "Substitute $(2, 7)$ to find the intercept.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 3x + 1$",
+         "r": "Write the equation.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = 3x + 1$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A plant is $11$ cm tall after $2$ weeks and $20$ cm after $5$ weeks. It grows at a constant rate. Write the height $h$ after $w$ weeks.",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{20 - 11}{5 - 2} = 3$",
+         "r": "Find the growth per week.",
+         "m": "M1"
+        },
+        {
+         "w": "$h = 3w + 5$",
+         "r": "Use $(2, 11)$: $11 = 3(2) + b$, so $b = 5$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$h = 3w + 5$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "f2-p5-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which line passes through $(3, 1)$ and $(-1, 3)$?",
+     "opts": [
+      {
+       "t": "$y = -\\dfrac12 x + \\dfrac52$",
+       "fb": "Slope $-\\tfrac12$ and $b = \\tfrac52$.",
+       "ok": true
+      },
+      {
+       "t": "$y = -\\dfrac12 x + 1$",
+       "fb": "$(3, 1)$ does not fit.",
+       "ok": false
+      },
+      {
+       "t": "$y = -2x + 7$",
+       "fb": "This is the wrong way round for the slope.",
+       "ok": false
+      },
+      {
+       "t": "$y = \\dfrac12 x - \\dfrac12$",
+       "fb": "The slope is negative.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m = \\dfrac{3 - 1}{-1 - 3} = -\\dfrac12$, $b = \\dfrac52$",
+       "r": "Find the slope, then use $(3, 1)$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p5-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A model from data",
+     "stem": "A pool is being drained. It holds $5400$ L after $3$ minutes and $3900$ L after $8$ minutes, at a steady rate.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write $V$ as a function of $t$.",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{3900 - 5400}{8 - 3} = -300$",
+         "r": "Find the rate of change.",
+         "m": "M1"
+        },
+        {
+         "w": "$5400 = -300(3) + b$, so $b = 6300$",
+         "r": "Substitute a point.",
+         "m": "M1"
+        },
+        {
+         "w": "$V = -300t + 6300$",
+         "r": "Write the function.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$V = 6300 - 300t$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "When is the pool empty?",
+       "sol": [
+        {
+         "w": "$0 = 6300 - 300t$",
+         "r": "Set $V = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$t = 21$ minutes",
+         "r": "Divide $6300$ by $300$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$21$ minutes"
+      }
+     ],
+     "marks": 5
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 6,
+   "title": "Point-slope form",
+   "skills": "Writing equations in point-slope form",
+   "topic": "Writing lines",
+   "uses": [
+    5
+   ],
+   "goal": "Write a line from any point and a slope.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p6-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "Which is the point-slope form of the line with slope $m$ through $(x_1, y_1)$?",
+     "opts": [
+      {
+       "t": "$y = mx_1 + y_1$",
+       "fb": "This gives one number, not a line.",
+       "ok": false
+      },
+      {
+       "t": "$x - x_1 = m(y - y_1)$",
+       "fb": "$x$ and $y$ are swapped.",
+       "ok": false
+      },
+      {
+       "t": "$y - y_1 = m(x - x_1)$",
+       "fb": "This is point-slope form.",
+       "ok": true
+      },
+      {
+       "t": "$y + y_1 = m(x + x_1)$",
+       "fb": "The signs are reversed.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$\\dfrac{y - y_1}{x - x_1} = m$",
+       "r": "The slope between a general point and the known point is $m$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p6-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which line has slope $3$ and passes through $(-2, 5)$?",
+     "opts": [
+      {
+       "t": "$y - 5 = 3(x - 2)$",
+       "fb": "The $x$-coordinate is $-2$.",
+       "ok": false
+      },
+      {
+       "t": "$y - 5 = 3(x + 2)$",
+       "fb": "$x - (-2) = x + 2$.",
+       "ok": true
+      },
+      {
+       "t": "$y - 2 = 3(x + 5)$",
+       "fb": "The coordinates are swapped.",
+       "ok": false
+      },
+      {
+       "t": "$y + 5 = 3(x - 2)$",
+       "fb": "Both signs are reversed.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y - 5 = 3(x - (-2))$",
+       "r": "Substitute $m = 3$ and $(-2, 5)$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p6-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "What is one point on the line $y + 4 = -2(x - 1)$?",
+     "opts": [
+      {
+       "t": "$(-4, 1)$",
+       "fb": "The coordinates are swapped.",
+       "ok": false
+      },
+      {
+       "t": "$(1, 4)$",
+       "fb": "$y + 4 = y - (-4)$.",
+       "ok": false
+      },
+      {
+       "t": "$(1, -4)$",
+       "fb": "Read $(x_1, y_1)$ with the signs reversed.",
+       "ok": true
+      },
+      {
+       "t": "$(-1, 4)$",
+       "fb": "Both signs are reversed wrongly.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y - (-4) = -2(x - 1)$",
+       "r": "Compare with $y - y_1 = m(x - x_1)$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p6-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Use the form",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write the line with slope $4$ through $(3, -1)$ in point-slope form.",
+       "sol": [
+        {
+         "w": "$y - (-1) = 4(x - 3)$",
+         "r": "Substitute $m = 4$ and the point.",
+         "m": "M1"
+        },
+        {
+         "w": "$y + 1 = 4(x - 3)$",
+         "r": "Write $-(-1)$ as $+1$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y + 1 = 4(x - 3)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Rewrite your equation in slope-intercept form.",
+       "sol": [
+        {
+         "w": "$y + 1 = 4x - 12$",
+         "r": "Multiply out the bracket.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 4x - 13$",
+         "r": "Subtract $1$ from both sides.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = 4x - 13$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p6-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Two points",
+     "stem": "The line goes through $(-1, 8)$ and $(3, 0)$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write it in point-slope form.",
+       "sol": [
+        {
+         "w": "$m = \\dfrac{0 - 8}{3 - (-1)} = -2$",
+         "r": "Find the slope.",
+         "m": "M1"
+        },
+        {
+         "w": "$y - 0 = -2(x - 3)$",
+         "r": "Use the point $(3, 0)$.",
+         "m": "A1"
+        },
+        {
+         "n": "Using $(-1, 8)$ gives $y - 8 = -2(x + 1)$, which is the same line."
+        }
+       ],
+       "ans": "$y = -2(x - 3)$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find where the line crosses the $y$-axis.",
+       "sol": [
+        {
+         "w": "$y = -2(0 - 3)$",
+         "r": "Set $x = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 6$, so $(0, 6)$",
+         "r": "Multiply.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(0, 6)$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p6-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which equation is the line with slope $-\\dfrac35$ through $(10, -1)$?",
+     "opts": [
+      {
+       "t": "$y + 1 = -\\dfrac35 (x + 10)$",
+       "fb": "$x - 10$ is needed.",
+       "ok": false
+      },
+      {
+       "t": "$y - 1 = -\\dfrac35 (x - 10)$",
+       "fb": "$y - (-1) = y + 1$.",
+       "ok": false
+      },
+      {
+       "t": "$y - 10 = -\\dfrac35 (x + 1)$",
+       "fb": "The coordinates are swapped.",
+       "ok": false
+      },
+      {
+       "t": "$y + 1 = -\\dfrac35 (x - 10)$",
+       "fb": "Substitute the point with care for signs.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$y - (-1) = -\\dfrac35 (x - 10)$",
+       "r": "Use $y - y_1 = m(x - x_1)$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p6-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Fraction slope",
+     "stem": "A line has slope $-\\dfrac{3}{4}$ and passes through $(8, -1)$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write it in point-slope and slope-intercept form.",
+       "sol": [
+        {
+         "w": "$y + 1 = -\\dfrac34 (x - 8)$",
+         "r": "Substitute the point and slope.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = -\\dfrac34 x + 5$",
+         "r": "Multiply out and subtract $1$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = -\\dfrac34 x + 5$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Find where it crosses the $x$-axis.",
+       "sol": [
+        {
+         "w": "$0 = -\\dfrac34 x + 5$",
+         "r": "Set $y = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{20}{3}$",
+         "r": "Multiply by $4$ and divide by $3$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$\\left(\\dfrac{20}{3}, 0\\right)$"
+      }
+     ],
+     "marks": 4
+    }
+   ],
+   "calc": false,
+   "mai": false
+  },
+  {
+   "n": 7,
+   "title": "Parallel and perpendicular lines",
+   "skills": "Parallel and perpendicular lines",
+   "topic": "Writing lines",
+   "uses": [
+    2,
+    6
+   ],
+   "goal": "Use slopes to tell whether lines are parallel or perpendicular, and write such lines.",
+   "blocks": [],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "f2-p7-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "Two lines are perpendicular when their slopes",
+     "opts": [
+      {
+       "t": "multiply to $-1$",
+       "fb": "One slope is the negative reciprocal of the other.",
+       "ok": true
+      },
+      {
+       "t": "multiply to $1$",
+       "fb": "The product must be negative.",
+       "ok": false
+      },
+      {
+       "t": "add to $0$",
+       "fb": "This is a reflection, not a right angle.",
+       "ok": false
+      },
+      {
+       "t": "are equal",
+       "fb": "Equal slopes mean parallel lines.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$m_1 m_2 = -1$",
+       "r": "Recall the perpendicular slope rule."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p7-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which line is parallel to $y = 3x - 4$?",
+     "opts": [
+      {
+       "t": "$y = 3x + 7$",
+       "fb": "The slopes are equal.",
+       "ok": true
+      },
+      {
+       "t": "$y = \\dfrac13 x - 4$",
+       "fb": "This is the reciprocal.",
+       "ok": false
+      },
+      {
+       "t": "$y = -3x - 4$",
+       "fb": "The slope has the opposite sign.",
+       "ok": false
+      },
+      {
+       "t": "$y = -\\dfrac13 x + 1$",
+       "fb": "This is perpendicular.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "Both slopes are $3$",
+       "r": "Compare the slopes."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p7-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student says the line perpendicular to $y = 2x + 1$ has slope $\\dfrac12$. What is wrong?",
+     "opts": [
+      {
+       "t": "The sign must change too: $-\\dfrac12$",
+       "fb": "$2 \\times \\left(-\\tfrac12\\right) = -1$.",
+       "ok": true
+      },
+      {
+       "t": "The slope should be $-2$",
+       "fb": "Take the reciprocal as well.",
+       "ok": false
+      },
+      {
+       "t": "The slope stays $2$",
+       "fb": "That is parallel.",
+       "ok": false
+      },
+      {
+       "t": "Nothing is wrong",
+       "fb": "$2 \\times \\tfrac12 = 1$, not $-1$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$2 \\times \\left(-\\dfrac12\\right) = -1$",
+       "r": "Check the product."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p7-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Slopes",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "A line has slope $4$. Give the slope of a parallel and of a perpendicular line.",
+       "sol": [
+        {
+         "w": "Parallel: $4$",
+         "r": "Parallel lines have equal slopes.",
+         "m": "A1"
+        },
+        {
+         "w": "Perpendicular: $-\\dfrac14$",
+         "r": "Take the negative reciprocal.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$4$ and $-\\dfrac14$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Are $y = \\dfrac23 x + 1$ and $y = -\\dfrac32 x + 4$ perpendicular?",
+       "sol": [
+        {
+         "w": "$\\dfrac23 \\times \\left(-\\dfrac32\\right) = -1$",
+         "r": "Multiply the slopes.",
+         "m": "M1"
+        },
+        {
+         "w": "Yes",
+         "r": "A product of $-1$ means perpendicular.",
+         "m": "A1"
+        }
+       ],
+       "ans": "Yes"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "f2-p7-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Write a line",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Write the line through $(2, -3)$ parallel to $2x + y = 8$.",
+       "sol": [
+        {
+         "w": "$y = -2x + 8$, so slope $-2$",
+         "r": "Rearrange to find the slope.",
+         "m": "M1"
+        },
+        {
+         "w": "$y + 3 = -2(x - 2)$",
+         "r": "Use the point.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = -2x + 1$",
+         "r": "Multiply out the bracket, then subtract $3$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = -2x + 1$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Write the line through $(2, -3)$ perpendicular to $2x + y = 8$.",
+       "sol": [
+        {
+         "w": "Slope $\\dfrac12$",
+         "r": "Take the negative reciprocal of $-2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y + 3 = \\dfrac12 (x - 2)$",
+         "r": "Use the point.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = \\dfrac12 x - 4$",
+         "r": "Multiply out the bracket, then subtract $3$.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$y = \\dfrac12 x - 4$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "f2-p7-m4",
+     "type": "mcq",
+     "kind": "Parameter",
+     "stem": "The lines $y = \\dfrac{2}{3}x + 1$ and $kx + 2y = 5$ are perpendicular. What is $k$?",
+     "opts": [
+      {
+       "t": "$k = \\dfrac43$",
+       "fb": "The product of the slopes must be $-1$.",
+       "ok": false
+      },
+      {
+       "t": "$k = -\\dfrac43$",
+       "fb": "That makes the lines parallel.",
+       "ok": false
+      },
+      {
+       "t": "$k = 3$",
+       "fb": "The second slope is $-\\tfrac{k}{2} = -\\tfrac32$.",
+       "ok": true
+      },
+      {
+       "t": "$k = -3$",
+       "fb": "Then the second slope is $\\tfrac32$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "Slopes $\\dfrac23$ and $-\\dfrac{k}{2}$",
+       "r": "Rearrange the second line for $y$."
+      },
+      {
+       "w": "$-\\dfrac{k}{2} = -\\dfrac32$, so $k = 3$",
+       "r": "Set the slope equal to the negative reciprocal."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "f2-p7-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A rectangle",
+     "stem": "Three corners of a shape are $A(0, 0)$, $B(4, 2)$ and $C(2, 6)$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Show that $AB$ and $BC$ are perpendicular.",
+       "sol": [
+        {
+         "w": "Slope $AB = \\dfrac{2}{4} = \\dfrac12$",
+         "r": "Use the change in $y$ over $x$.",
+         "m": "M1"
+        },
+        {
+         "w": "Slope $BC = \\dfrac{6 - 2}{2 - 4} = -2$",
+         "r": "Find the second slope.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac12 \\times (-2) = -1$, so perpendicular",
+         "r": "Multiply the slopes and compare with $-1$.",
+         "m": "R1"
+        }
+       ],
+       "ans": "Shown: the product of the slopes is $-1$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the fourth corner $D$ so that $ABCD$ is a rectangle.",
+       "sol": [
+        {
+         "w": "$\\vec{BA}$: from $B$ to $A$ is left $4$, down $2$",
+         "r": "Opposite sides match in length and direction.",
+         "m": "M1"
+        },
+        {
+         "w": "Move the same way from $C$: $D = (2 - 4, 6 - 2)$",
+         "r": "Apply the step to $C$.",
+         "m": "M1"
+        },
+        {
+         "w": "$D = (-2, 4)$",
+         "r": "Work out the coordinates.",
+         "m": "A1"
+        }
+       ],
+       "ans": "$(-2, 4)$"
+      }
+     ],
+     "marks": 6
+    }
+   ],
+   "calc": false,
+   "mai": false
+  }
+ ],
+ "set": []
+};

@@ -1,0 +1,251 @@
+@@bank exp-product
+@@mcq Definition
+What does $5^4$ mean?
+* $5 \times 5 \times 5 \times 5$ :: The exponent counts the factors.
+- $5 \times 4$ :: This is multiplication, not a power.
+- $4 \times 4 \times 4 \times 4 \times 4$ :: The base is $5$.
+- $5 + 5 + 5 + 5$ :: This is repeated addition.
+>> $5^4 = 5 \times 5 \times 5 \times 5$ || The base is multiplied by itself $4$ times.
+@@mcq Common mistake
+A student writes $3^2 \cdot 3^5 = 9^7$. What is wrong?
+* The base stays $3$ :: $3^2 \cdot 3^5 = 3^7$.
+- The exponents should be multiplied :: Multiply them only for a power of a power.
+- The exponents should be subtracted :: That is for division.
+- Nothing is wrong :: The base does not multiply.
+>> $3^2 \cdot 3^5 = 3^{2+5} = 3^7$ || Add the exponents with the same base.
+?? 3**2*3**5==3**7
+@@mcq Key idea
+Which is equal to $(x^3)^4$?
+* $x^{12}$ :: Multiply the exponents.
+- $x^7$ :: That adds them, which is for a product of powers.
+- $x^{81}$ :: The exponents are not raised to each other.
+- $4x^3$ :: A power is not repeated addition.
+>> $(x^3)^4 = x^{3 \times 4} = x^{12}$ || Multiply the exponents for a power of a power.
+?? (x**3)**4==x**12
+@@frq Basic | Product rules
+Write each as a single power.
+(a) [1] $7^3 \cdot 7^4$
+>> $7^7$ || Add the exponents. || A1
+= $7^7$
+?? 7**3*7**4==7**7
+(b) [1] $(2^4)^3$
+>> $2^{12}$ || Multiply the exponents. || A1
+= $2^{12}$
+?? (2**4)**3==2**12
+(c) [2] $(4y)^2$
+>> $4^2 y^2$ || Raise each factor to the power. || M1
+>> $16y^2$ || Work out $4^2$. || A1
+= $16y^2$
+?? expand((4*y)**2)==16*y**2
+@@frq On-level | Combine the rules
+(a) [3] Simplify $2a^3 \cdot (3a^2)^2$.
+>> $(3a^2)^2 = 9a^4$ || Raise each factor in the bracket to the power $2$. || M1
+>> $2a^3 \cdot 9a^4$ || Multiply the numbers and the powers separately. || M1
+>> $18a^7$ || Multiply $2 \times 9$ and add the exponents. || A1
+= $18a^7$
+?? expand(2*x**3*(3*x**2)**2)==18*x**7
+(b) [2] Find $n$ if $2^n \cdot 2^4 = 2^{10}$.
+>> $n + 4 = 10$ || Add the exponents on the left. || M1
+>> $n = 6$ || Subtract $4$. || A1
+= $n = 6$
+?? 2**6*2**4==2**10
+
+@@bank exp-quotient
+@@mcq Definition
+What is $8^0$?
+* $1$ :: Any non-zero number to the power $0$ is $1$.
+- $0$ :: A power of $0$ does not give $0$.
+- $8$ :: That is $8^1$.
+- undefined :: It is defined for a non-zero base.
+>> $\dfrac{8^3}{8^3} = 8^0 = 1$ || Divide a power by itself.
+@@mcq Key idea
+Which equals $4^{-2}$?
+* $\dfrac{1}{16}$ :: $4^{-2} = \dfrac{1}{4^2}$.
+- $-16$ :: A negative exponent does not make the value negative.
+- $-8$ :: An exponent is not a multiplier.
+- $16$ :: That is $4^2$.
+>> $4^{-2} = \dfrac{1}{4^2} = \dfrac{1}{16}$ || Take the reciprocal.
+?? R(1,4**2)==R(1,16)
+@@mcq Common mistake
+A student writes $\dfrac{x^8}{x^2} = x^4$. What is wrong?
+* The exponents should be subtracted :: $x^{8-2} = x^6$.
+- The exponents should be added :: Addition is for a product.
+- The answer should be $4x$ :: The base stays.
+- Nothing is wrong :: $8 \div 2$ is not the rule.
+>> $\dfrac{x^8}{x^2} = x^{8-2} = x^6$ || Subtract the exponents.
+?? x**8/x**2==x**6
+@@frq Basic | Divide powers
+Simplify. Use positive exponents.
+(a) [1] $\dfrac{5^9}{5^6}$
+>> $5^3 = 125$ || Subtract the exponents. || A1
+= $125$
+?? R(5**9,5**6)==125
+(b) [1] $\dfrac{y^4}{y^7}$
+>> $y^{-3} = \dfrac{1}{y^3}$ || Subtract the exponents, then write a positive exponent. || A1
+= $\dfrac{1}{y^3}$
+?? y**4/y**7==1/y**3
+(c) [2] $(-3)^0 + 2^{-3}$
+>> $(-3)^0 = 1$ and $2^{-3} = \tfrac18$ || Use the zero and negative exponent rules. || M1
+>> $\tfrac98$ || Add. || A1
+= $\dfrac98$
+?? (-3)**0+R(1,2**3)==R(9,8)
+@@frq On-level | Several letters
+(a) [3] Simplify $\dfrac{12a^5 b^2}{4a^2 b^6}$ with positive exponents.
+>> $\dfrac{12}{4} = 3$ || Divide the numbers. || M1
+>> $a^{5-2} b^{2-6} = a^3 b^{-4}$ || Subtract the exponents for each letter. || M1
+>> $\dfrac{3a^3}{b^4}$ || Move $b^{-4}$ to the bottom. || A1
+= $\dfrac{3a^3}{b^4}$
+?? simplify(12*x**5*y**2/(4*x**2*y**6)-3*x**3/y**4)==0
+(b) [2] Find $k$ if $\dfrac{6^k}{6^2} = \dfrac{1}{6^3}$.
+>> $k - 2 = -3$ || Subtract the exponents and compare. || M1
+>> $k = -1$ || Add $2$. || A1
+= $k = -1$
+?? R(1,6)**3==R(1,6)*R(1,36)
+
+@@bank roots
+@@mcq Definition
+What are the square roots of $49$?
+* $7$ and $-7$ :: Both square to $49$.
+- only $7$ :: $(-7)^2 = 49$ too.
+- $24.5$ :: A square root is not half.
+- $49^2$ :: Squaring is the opposite operation.
+>> $7^2 = 49$ and $(-7)^2 = 49$ || Look for numbers whose square is $49$.
+?? 7**2==(-7)**2==49
+@@mcq Key idea
+What is $\sqrt[3]{-64}$?
+* $-4$ :: $(-4)^3 = -64$.
+- $4$ :: $4^3 = 64$, not $-64$.
+- not a real number :: Cube roots of negative numbers are real.
+- $-8$ :: $(-8)^3 = -512$.
+>> $(-4)^3 = -64$ || Find the number whose cube is $-64$.
+?? (-4)**3==-64
+@@mcq Common mistake
+A student writes $\sqrt{9 + 16} = 3 + 4 = 7$. What is wrong?
+* Add inside the root first :: $\sqrt{25} = 5$.
+- Square roots cannot be taken of sums :: They can, after adding.
+- The answer should be $12$ :: $3 \times 4$ is not right either.
+- Nothing is wrong :: $\sqrt{25} = 5$, not $7$.
+>> $\sqrt{9 + 16} = \sqrt{25} = 5$ || Work out the inside first.
+?? sqrt(9+16)==5
+@@frq Basic | Evaluate roots
+Evaluate.
+(a) [1] $-\sqrt{144}$
+>> $-12$ || The minus sign is outside the root. || A1
+= $-12$
+?? -sqrt(144)==-12
+(b) [1] $\sqrt[3]{125}$
+>> $5$ || $5^3 = 125$. || A1
+= $5$
+?? 5**3==125
+(c) [2] $\sqrt{\dfrac{25}{81}}$
+>> $\dfrac{\sqrt{25}}{\sqrt{81}}$ || Take the root of the top and the bottom. || M1
+>> $\dfrac59$ || Evaluate each root. || A1
+= $\dfrac59$
+?? sqrt(R(25,81))==R(5,9)
+@@frq On-level | Use roots
+(a) [2] A square garden has area $196$ m². Find the length of its fence.
+>> Side $= \sqrt{196} = 14$ m || Take the square root of the area. || M1
+>> Perimeter $= 4 \times 14 = 56$ m || Multiply the side by $4$. || A1
+= $56$ m
+?? 4*sqrt(196)==56
+(b) [3] Solve $x^3 - 5 = 22$.
+>> $x^3 = 27$ || Add $5$ to both sides. || M1
+>> $x = \sqrt[3]{27}$ || Take the cube root of both sides. || M1
+>> $x = 3$ || A cube root has one real value. || A1
+= $x = 3$
+?? 3**3-5==22
+
+@@bank pyth
+@@mcq Definition
+In $a^2 + b^2 = c^2$, which side is $c$?
+* The hypotenuse :: It is opposite the right angle and is the longest side.
+- The shortest side :: The shortest side is a leg.
+- Either leg :: The legs are $a$ and $b$.
+- The side next to the right angle :: Sides next to it are legs.
+>> $c$ faces the right angle || The hypotenuse is always the longest side.
+@@mcq Key idea
+A right triangle has legs $6$ and $8$. What is the hypotenuse?
+* $10$ :: $36 + 64 = 100$.
+- $14$ :: The legs are squared before adding.
+- $100$ :: Take the square root at the end.
+- $\sqrt{28}$ :: Add the squares, do not subtract.
+>> $c^2 = 6^2 + 8^2 = 100$ || Add the squares of the legs.
+>> $c = 10$ || Take the square root.
+?? 36+64==100
+@@mcq Common mistake
+A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?
+* They should subtract: $13^2 - 5^2$ :: The unknown is a leg, not the hypotenuse.
+- They should add $13 + 5$ :: Use the squares.
+- The leg is the longest side :: The hypotenuse is longest.
+- Nothing is wrong :: The answer would be longer than the hypotenuse.
+>> $b^2 = 13^2 - 5^2 = 144$, so $b = 12$ || Subtract the known leg squared from the hypotenuse squared.
+?? 13**2-5**2==144
+@@frq Basic | Find the hypotenuse
+(a) [2] A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.
+>> $c^2 = 9^2 + 12^2 = 225$ || Add the squares of the legs. || M1
+>> $c = 15$ cm || Take the positive square root. || A1
+= $15$ cm
+?? 81+144==225
+(b) [2] A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.
+>> $b^2 = 17^2 - 8^2 = 225$ || Subtract the known leg squared. || M1
+>> $b = 15$ cm || Take the square root. || A1
+= $15$ cm
+?? 289-64==225
+@@frq On-level | In a rectangle
+A rectangle is $24$ cm long and $10$ cm wide.
+(a) [2] Find the length of its diagonal.
+>> $d^2 = 24^2 + 10^2 = 676$ || The diagonal is the hypotenuse of a right triangle. || M1
+>> $d = 26$ cm || Take the square root. || A1
+= $26$ cm
+?? 576+100==676
+(b) [2] How much longer is walking along two sides than along the diagonal?
+>> $24 + 10 = 34$ cm || Add the two sides. || M1
+>> $34 - 26 = 8$ cm || Subtract the diagonal. || A1
+= $8$ cm
+?? 34-26==8
+
+@@bank pyth-use
+@@mcq Key idea
+Which side lengths make a right triangle?
+* $7, 24, 25$ :: $49 + 576 = 625$.
+- $4, 5, 6$ :: $16 + 25 = 41 \ne 36$.
+- $5, 10, 12$ :: $25 + 100 = 125 \ne 144$.
+- $8, 9, 10$ :: $64 + 81 = 145 \ne 100$.
+>> $7^2 + 24^2 = 625 = 25^2$ || Test the two shorter squares against the longest.
+?? 49+576==625
+@@mcq First step
+To test if $9, 40, 41$ make a right triangle, what should you do first?
+* Find the longest side and use it as $c$ :: Then check $a^2 + b^2 = c^2$.
+- Add all three sides :: A perimeter does not test the angle.
+- Square only the longest side :: Both sides of the equation are needed.
+- Multiply $9$ and $40$ :: This is not the test.
+>> $c = 41$ || Choose the longest side as the hypotenuse.
+>> $81 + 1600 = 1681 = 41^2$ || Compare.
+?? 81+1600==41**2
+@@mcq Common mistake
+To find the distance between $(1, 2)$ and $(4, 6)$, a student writes $3 + 4 = 7$. What is wrong?
+* Use $\sqrt{3^2 + 4^2}$ :: The distance is the hypotenuse, $5$.
+- Use $4^2 - 3^2$ :: The distance is a hypotenuse, so add the squares.
+- Use $3 \times 4$ :: That is not a distance.
+- Nothing is wrong :: $7$ is the walk along the grid lines.
+>> $d = \sqrt{(4-1)^2 + (6-2)^2} = 5$ || Use the Pythagorean theorem on the differences.
+?? sqrt(9+16)==5
+@@frq Basic | Right or not
+(a) [2] Do $12, 16, 20$ make a right triangle?
+>> $12^2 + 16^2 = 400$ and $20^2 = 400$ || Compare the sum of the squares with the longest side squared. || M1
+>> Yes || The two values are equal. || A1
+= Yes
+?? 144+256==400
+(b) [2] Do $6, 9, 11$ make a right triangle?
+>> $6^2 + 9^2 = 117$ and $11^2 = 121$ || Compare the squares. || M1
+>> No || $117 \ne 121$. || A1
+= No
+?? 36+81!=121
+@@frq On-level | Distance on a grid
+Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.
+(a) [3] Find the distance $AB$.
+>> Horizontal $4 - (-2) = 6$, vertical $9 - 1 = 8$ || Find the two legs. || M1
+>> $AB^2 = 6^2 + 8^2 = 100$ || Use the Pythagorean theorem. || M1
+>> $AB = 10$ || Take the square root. || A1
+= $10$ units
+?? sqrt(36+64)==10

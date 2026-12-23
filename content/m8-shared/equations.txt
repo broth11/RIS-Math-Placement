@@ -1,0 +1,215 @@
+@@bank eq-simple
+@@mcq First step
+What is the first step to solve $\dfrac{x}{4} = -12$?
+* Multiply both sides by $4$ :: $x$ is divided by $4$, so multiplying by $4$ undoes it.
+- Divide both sides by $4$ :: This gives $\dfrac{x}{16}$, which moves further from $x$.
+- Add $4$ to both sides :: Addition does not undo a division.
+- Multiply both sides by $-12$ :: This does not get $x$ alone.
+>> $\dfrac{x}{4} \cdot 4 = -12 \cdot 4$ || Multiply both sides by $4$.
+>> $x = -48$ || Write the value of $x$.
+@@mcq Common mistake
+A student solves $x - 9 = -2$ and writes $x = -11$. What went wrong?
+* They subtracted $9$ instead of adding it :: To undo $-9$, add $9$ to both sides.
+- They should have multiplied by $9$ :: $9$ is subtracted, not divided.
+- The sign of $-2$ should change to $+2$ :: A number keeps its sign unless an operation changes it.
+- Nothing is wrong :: $-11 - 9 = -20$, not $-2$.
+>> $x - 9 + 9 = -2 + 9$ || Add $9$ to both sides.
+>> $x = 7$ || Check: $7 - 9 = -2$.
+?? 7-9==-2
+@@mcq Key idea
+Which equation has the solution $x = -5$?
+* $-3x = 15$ :: $-3(-5) = 15$.
+- $x + 5 = 10$ :: This gives $x = 5$.
+- $\dfrac{x}{5} = 1$ :: This gives $x = 5$.
+- $x - 5 = 0$ :: This gives $x = 5$.
+>> $-3(-5) = 15$ || Substitute $x = -5$. A solution makes the equation true.
+?? -3*(-5)==15
+@@frq Basic | One step
+Solve each equation.
+(a) [1] $y + 7 = -4$
+>> $y = -4 - 7 = -11$ || Subtract $7$ from both sides. || A1
+= $y = -11$
+?? -11+7==-4
+(b) [1] $-6k = 42$
+>> $k = \dfrac{42}{-6} = -7$ || Divide both sides by $-6$. || A1
+= $k = -7$
+?? -6*(-7)==42
+(c) [1] $\dfrac{m}{3} = 8$
+>> $m = 8 \times 3 = 24$ || Multiply both sides by $3$. || A1
+= $m = 24$
+?? 24/3==8
+@@frq On-level | Two steps
+Solve each equation.
+(a) [2] $4n - 9 = 27$
+>> $4n = 36$ || Add $9$ to both sides. || M1
+>> $n = 9$ || Divide both sides by $4$. || A1
+= $n = 9$
+?? 4*9-9==27
+(b) [2] $\dfrac{p}{5} + 6 = 2$
+>> $\dfrac{p}{5} = -4$ || Subtract $6$ from both sides. || M1
+>> $p = -20$ || Multiply both sides by $5$. || A1
+= $p = -20$
+?? -20/5+6==2
+(c) [3] A taxi ride costs a fixed fee of $40$ baht plus $8$ baht for each kilometer. A ride costs $136$ baht. How far was it?
+>> $40 + 8d = 136$ || Write an equation with $d$ for the distance in kilometers. || M1
+>> $8d = 96$ || Subtract $40$ from both sides. || M1
+>> $d = 12$ || Divide both sides by $8$. The ride was $12$ km. || A1
+= $12$ km
+?? 40+8*12==136
+
+@@bank eq-multi
+@@mcq First step
+Which is a correct first step for $3(x + 4) - x = 20$?
+* $3x + 12 - x = 20$ :: The $3$ multiplies both terms in the bracket.
+- $3x + 4 - x = 20$ :: The $3$ must multiply the $4$ as well.
+- $2x(x + 4) = 20$ :: The $-x$ cannot join the $3$ outside the bracket.
+- $x + 4 - x = 17$ :: $3$ multiplies the bracket, so it cannot be subtracted.
+>> $3x + 12 - x = 20$ || Multiply each term in the bracket by $3$.
+>> $2x + 12 = 20$, so $x = 4$ || Collect the $x$ terms, then undo the addition and the multiplication.
+?? 3*(4+4)-4==20
+@@mcq Common mistake
+A student writes $-2(x - 5) = -2x - 10$. What is wrong?
+* The second term should be $+10$ :: $-2 \times (-5) = +10$.
+- The first term should be $+2x$ :: $-2 \times x = -2x$ is correct.
+- The bracket should be removed with no change :: Each term must be multiplied by $-2$.
+- Nothing is wrong :: Try $x = 0$: the left side is $10$, the right side is $-10$.
+>> $-2(x - 5) = -2x + 10$ || Multiply both terms by $-2$.
+>> $x = 0$: $-2(-5) = 10$ || Check with a number.
+?? expand(-2*(x-5))==-2*x+10
+@@mcq Key idea
+Which equation is the same as $5x - 2x + 7 = 22$?
+* $3x + 7 = 22$ :: $5x - 2x = 3x$.
+- $7x + 7 = 22$ :: The $2x$ is subtracted, not added.
+- $10x = 22$ :: $x$ terms and numbers cannot be combined.
+- $3x = 29$ :: $7$ must be subtracted from both sides, not added.
+>> $5x - 2x = 3x$ || Collect the like terms.
+>> $3x + 7 = 22$ || Keep the $+7$ and the $22$.
+@@frq Basic | Expand and collect
+Solve each equation.
+(a) [2] $2(x + 6) = 30$
+# Method 1: Expand
+>> $2x + 12 = 30$ || Multiply each term by $2$. || M1
+>> $2x = 18$, so $x = 9$ || Subtract $12$ from both sides, then divide by $2$. || A1
+# Method 2: Divide first
+>> $x + 6 = 15$ || Divide both sides by $2$. || M1
+>> $x = 9$ || Subtract $6$ from both sides. || A1
+= $x = 9$
+?? 2*(9+6)==30
+(b) [2] $7a + 3a - 4 = 46$
+>> $10a - 4 = 46$ || Collect the $a$ terms. || M1
+>> $10a = 50$, so $a = 5$ || Add $4$ to both sides, then divide by $10$. || A1
+= $a = 5$
+?? 7*5+3*5-4==46
+@@frq On-level | Brackets and like terms
+(a) [3] Solve $4(2y - 1) - 3y = 31$.
+>> $8y - 4 - 3y = 31$ || Multiply each term in the bracket by $4$. || M1
+>> $5y - 4 = 31$, so $5y = 35$ || Collect the $y$ terms, then add $4$ to both sides. || M1
+>> $y = 7$ || Divide both sides by $5$. || A1
+= $y = 7$
+?? 4*(2*7-1)-3*7==31
+(b) [3] The angles of a triangle are $x^\circ$, $2x^\circ$ and $(x + 20)^\circ$. Find $x$ and the largest angle.
+>> $x + 2x + (x + 20) = 180$ || The angles of a triangle add to $180^\circ$. || M1
+>> $4x + 20 = 180$, so $x = 40$ || Collect like terms, subtract $20$, then divide by $4$. || A1
+>> Largest angle: $2x = 80^\circ$ || Compare $40^\circ$, $80^\circ$ and $60^\circ$. || A1
+= $x = 40$; largest angle $80^\circ$
+?? 40+80+60==180
+
+@@bank eq-both
+@@mcq First step
+What is a good first step for $8x - 3 = 5x + 12$?
+* Subtract $5x$ from both sides :: This puts the variable on one side only.
+- Divide both sides by $8x$ :: Dividing by the variable loses information and does not isolate $x$.
+- Add $3x$ to both sides :: This makes more terms, not fewer.
+- Subtract $8$ from both sides :: $8$ is a coefficient, not a separate term.
+>> $3x - 3 = 12$ || Subtract $5x$ from both sides.
+>> $x = 5$ || Add $3$, then divide by $3$.
+?? 8*5-3==5*5+12
+@@mcq Conclusion
+Solving $4x + 1 = 4x - 3$ gives $1 = -3$. What does this mean?
+* There is no solution :: The statement is false for every $x$.
+- The solution is $x = -3$ :: There is no $x$ left to give a value.
+- Every number is a solution :: That happens when the statement is true, such as $1 = 1$.
+- The solution is $x = 1$ :: There is no $x$ left to give a value.
+>> $4x + 1 - 4x = 4x - 3 - 4x$ || Subtract $4x$ from both sides.
+>> $1 = -3$ is false || No value of $x$ can make it true.
+@@mcq Key idea
+Which equation is true for every value of $x$?
+* $2(x + 5) = 2x + 10$ :: Both sides are the same expression.
+- $2(x + 5) = 2x + 5$ :: This has no solution.
+- $2x + 5 = x + 5$ :: This has only $x = 0$.
+- $x + 2 = 2x$ :: This has only $x = 2$.
+>> $2(x + 5) = 2x + 10$ || Multiply out the left side.
+>> All real numbers are solutions || Both sides match for every $x$.
+?? expand(2*(x+5))==2*x+10
+@@frq Basic | Collect the variable
+Solve each equation.
+(a) [2] $6x = 2x + 28$
+>> $4x = 28$ || Subtract $2x$ from both sides. || M1
+>> $x = 7$ || Divide both sides by $4$. || A1
+= $x = 7$
+?? 6*7==2*7+28
+(b) [2] $9w - 5 = 4w + 25$
+>> $5w - 5 = 25$ || Subtract $4w$ from both sides. || M1
+>> $5w = 30$, so $w = 6$ || Add $5$ to both sides, then divide by $5$. || A1
+= $w = 6$
+?? 9*6-5==4*6+25
+@@frq On-level | Brackets on both sides
+(a) [3] Solve $3(2t + 1) = 4(t - 2) + 1$.
+>> $6t + 3 = 4t - 7$ || Multiply out both brackets, then combine $-8 + 1$. || M1
+>> $2t = -10$ || Subtract $4t$ and $3$ from both sides. || M1
+>> $t = -5$ || Divide both sides by $2$. || A1
+= $t = -5$
+?? 3*(2*(-5)+1)==4*(-5-2)+1
+(b) [3] Gym A charges $300$ baht to join and $120$ baht a visit. Gym B charges $600$ baht to join and $70$ baht a visit. After how many visits do they cost the same?
+>> $300 + 120v = 600 + 70v$ || Write both costs with $v$ for the number of visits, and set them equal. || M1
+>> $50v = 300$ || Subtract $70v$ and $300$ from both sides. || M1
+>> $v = 6$ || Divide both sides by $50$. || A1
+= $6$ visits
+?? 300+120*6==600+70*6
+
+@@bank eq-formula
+@@mcq First step
+To solve $y = mx + b$ for $x$, what is the first step?
+* Subtract $b$ from both sides :: Undo the addition before the multiplication.
+- Divide both sides by $y$ :: $y$ is not attached to $x$.
+- Subtract $m$ from both sides :: $m$ multiplies $x$, it is not added.
+- Multiply both sides by $b$ :: $b$ is added, not divided.
+>> $y - b = mx$ || Subtract $b$ from both sides.
+>> $x = \dfrac{y - b}{m}$ || Divide both sides by $m$.
+@@mcq Common mistake
+A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?
+* Divide the whole right side by $2$ :: $2l = P - 2w$, so $l = \dfrac{P - 2w}{2}$.
+- Add $2w$ instead of subtracting :: $2w$ is added to $2l$, so subtract it.
+- Divide only $P$ by $2$ :: Both terms must be divided by $2$.
+- Nothing is missing :: $l$ still has a coefficient of $2$ before this step.
+>> $P - 2w = 2l$ || Subtract $2w$ from both sides.
+>> $l = \dfrac{P - 2w}{2}$ || Divide every term by $2$.
+@@mcq Key idea
+Which formula is $d = rt$ solved for $t$?
+* $t = \dfrac{d}{r}$ :: Divide both sides by $r$.
+- $t = dr$ :: This multiplies instead of dividing.
+- $t = \dfrac{r}{d}$ :: The fraction is upside down.
+- $t = d - r$ :: $r$ multiplies $t$, so divide.
+>> $\dfrac{d}{r} = t$ || Divide both sides by $r$.
+@@frq Basic | Solve for one letter
+(a) [1] Solve $A = lw$ for $w$.
+>> $w = \dfrac{A}{l}$ || Divide both sides by $l$. || A1
+= $w = \dfrac{A}{l}$
+?? solve(x*c - p, c)==[p/x]
+(b) [2] Solve $3x + y = 10$ for $y$, then find $y$ when $x = -2$.
+>> $y = 10 - 3x$ || Subtract $3x$ from both sides. || M1
+>> $y = 10 - 3(-2) = 16$ || Substitute $x = -2$. || A1
+= $y = 10 - 3x$; $y = 16$
+?? 10-3*(-2)==16
+@@frq On-level | Use a formula backwards
+The area of a trapezoid is $A = \dfrac{h(a + b)}{2}$.
+(a) [2] Solve the formula for $h$.
+>> $2A = h(a + b)$ || Multiply both sides by $2$. || M1
+>> $h = \dfrac{2A}{a + b}$ || Divide both sides by $a + b$. || A1
+= $h = \dfrac{2A}{a + b}$
+?? (2*p/(k+n))*(k+n)/2 == p
+(b) [2] A trapezoid has area $54$ cm², with parallel sides $8$ cm and $10$ cm. Find its height.
+>> $h = \dfrac{2(54)}{8 + 10}$ || Substitute $A = 54$, $a = 8$ and $b = 10$ into the formula. || M1
+>> $h = \dfrac{108}{18} = 6$ cm || Carry out the division. || A1
+= $h = 6$ cm
+?? 6*(8+10)/2==54

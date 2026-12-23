@@ -1,0 +1,413 @@
+@@page 1 | Direct and inverse variation | Direct and inverse variation | f2.3 | Variation | C
+Recognize $y = kx$ and $y = \dfrac{k}{x}$ and use them.
+@@mcq Definition
+$y$ varies inversely with $x$ when
+* $y = \dfrac{k}{x}$ :: The product $xy$ stays constant.
+- $y = kx$ :: That is direct variation.
+- $y = x + k$ :: That is a shift.
+- $y = kx^2$ :: That varies with the square.
+>> $xy = k$ || Recall the inverse form.
+@@mcq Key idea
+If $y$ varies directly with $x$ and $y = -28$ when $x = 4$, then
+* $y = -7x$ :: $k = \tfrac{-28}{4} = -7$.
+- $y = 7x$ :: The sign of $k$ is negative.
+- $y = x - 32$ :: Direct variation multiplies.
+- $y = \dfrac{-112}{x}$ :: That is inverse variation.
+>> $k = \dfrac{y}{x} = -7$ || Divide to find $k$.
+?? R(-28,4)==-7
+@@mcq Common mistake
+A student says $y = 2x + 3$ is direct variation. What is wrong?
+* Direct variation must pass through $(0, 0)$ :: The $+3$ stops it.
+- The slope should be $1$ :: Any $k$ is allowed.
+- It is inverse variation :: $x$ is not in the denominator.
+- Nothing is wrong :: The ratio $\tfrac{y}{x}$ is not constant.
+>> $y(1)/1 = 5$ but $y(3)/3 = 3$ || Check the ratio.
+?? R(5,1)!=R(9,3)
+@@frq Basic | Find k
+(a) [2] $y$ varies directly with $x$, and $y = 12$ when $x = 4$. Write the equation.
+>> $k = 3$ || Divide $12$ by $4$. || M1
+>> $y = 3x$ || Write the equation. || A1
+= $y = 3x$
+?? 3*4==12
+@@frq On-level | Inverse
+$y$ varies inversely with $x$, and $y = \dfrac32$ when $x = 6$.
+(a) [2] Write the equation.
+>> $k = 6 \times \dfrac32 = 9$ || Multiply $x$ by $y$. || M1
+>> $y = \dfrac{9}{x}$ || Write the equation. || A1
+= $y = \dfrac9x$
+?? 6*R(3,2)==9
+(b) [1] Find $y$ when $x = 12$.
+>> $y = \dfrac34$ || Divide $9$ by $12$. || A1
+= $\tfrac34$
+?? R(9,12)==R(3,4)
+@@frq Advanced | Which variation
+(a) [3] Five notebooks cost $90$ baht and eight cost $144$ baht. Is this direct or inverse variation? Justify and write the equation.
+>> $\dfrac{90}{5} = 18$ and $\dfrac{144}{8} = 18$ || Check the ratio $\tfrac{y}{x}$. || M1
+>> Direct || The ratio is constant. || R1
+>> $y = 18x$ || Write with the constant $18$. || A1
+= Direct, $y = 18x$
+?? R(90,5)==R(144,8)==18
+(b) [2] A job takes $6$ workers $8$ days. How long would $4$ workers take at the same rate?
+>> Workers times days is constant: $48$ || Inverse variation. || M1
+>> $12$ days || Divide $48$ by $4$. || A1
+= $12$ days
+?? 6*8==4*12
+
+@@page 2 | Graphing rational functions | Graphing rational functions | 1,f8.4 | Rational functions | C
+Find the asymptotes and describe how the graph of $y = \dfrac1x$ moves.
+@@mcq Definition
+The vertical asymptote of $y = \dfrac{1}{x}$ is
+* $x = 0$ :: Division by zero is undefined.
+- $y = 0$ :: That is the horizontal asymptote.
+- $x = 1$ :: $y = 1$ there.
+- there is none :: The graph approaches the $y$-axis.
+>> The denominator is $0$ at $x = 0$ || Find where the function is undefined.
+@@mcq Key idea
+How does $y = \dfrac{1}{x + 6}$ compare with $y = \dfrac1x$?
+* It moves $6$ units left :: The asymptote is $x = -6$.
+- It moves $6$ units right :: The inside adds, which moves left.
+- It moves $6$ units up :: Then the form is $\tfrac1x + 6$.
+- It is steeper :: The shape is unchanged.
+>> $x + 6 = 0$ at $x = -6$ || Find the new asymptote.
+?? -6+6==0
+@@mcq Common mistake
+A student says $y = -\dfrac1x + 6$ has horizontal asymptote $y = 0$. What is true?
+* The asymptote is $y = 6$ :: The graph is shifted up by $6$.
+- There is no asymptote :: The graph levels off.
+- It is $y = -6$ :: The shift is up.
+- Nothing is wrong :: As $x$ grows, $y$ approaches $6$.
+>> $-\dfrac1x \to 0$, so $y \to 6$ || Think about large $x$.
+@@frq Basic | Values
+Let $y = \dfrac{1}{x}$.
+(a) [2] Find $y$ at $x = 2$ and $x = -4$.
+>> $\dfrac12$ || Take the reciprocal. || A1
+>> $-\dfrac14$ || Take the reciprocal and keep the sign. || A1
+= $\tfrac12$, $-\tfrac14$
+?? R(1,2)==R(1,2) and R(1,-4)==R(-1,4)
+(b) [1] For which $x$ is there no value?
+>> $x = 0$ || The denominator cannot be $0$. || A1
+= $x = 0$
+?? True
+@@frq On-level | Asymptotes
+Let $y = \dfrac{1}{x - 3} + 2$.
+(a) [3] Give the asymptotes and the domain.
+>> Vertical $x = 3$ || The denominator is zero there. || A1
+>> Horizontal $y = 2$ || The fraction tends to $0$. || A1
+>> Domain: all $x \ne 3$ || Leave out the bad value. || A1
+= $x = 3$, $y = 2$, $x \ne 3$
+?? R(1,4-3)+2==3
+@@frq Advanced | Intercepts
+Let $y = -\dfrac{3}{x} + 6$.
+(a) [3] Find the $x$-intercept and describe the change from $y = \dfrac1x$.
+>> $-\dfrac3x + 6 = 0$, so $x = \dfrac12$ || Set $y = 0$. || M1
+>> Stretched by $3$ and reflected || Read the factor $-3$. || A1
+>> Shifted up $6$ || Read the $+6$. || A1
+= $x = \tfrac12$
+?? -R(3,1)/R(1,2)+6==0
+(b) [2] Why is there no $y$-intercept?
+>> $x = 0$ makes the denominator zero || Try to evaluate at $0$. || M1
+>> The function is undefined there || Conclude from the domain. || R1
+= Undefined at $x = 0$
+?? True
+
+@@page 3 | Inverse functions | Inverse functions | 2,f5.3 | Functions | C
+Swap inputs and outputs to undo a function.
+@@mcq Definition
+The inverse of $f$ is the function that
+* undoes $f$: if $f(a) = b$ then $f^{-1}(b) = a$ :: Input and output swap.
+- equals $\dfrac{1}{f(x)}$ :: That is the reciprocal.
+- equals $-f(x)$ :: That is a reflection in the $x$-axis.
+- has the same graph as $f$ :: The graphs are reflections in $y = x$.
+>> $(a, b) \to (b, a)$ || Swap the coordinates.
+@@mcq Key idea
+If $f(x) = x + 5$, then $f^{-1}(x)$ is
+* $x - 5$ :: Subtracting undoes adding.
+- $x + 5$ :: That does the same thing again.
+- $5x$ :: The inverse of adding is subtracting.
+- $\dfrac{1}{x + 5}$ :: That is the reciprocal.
+>> $y = x + 5 \Rightarrow x = y - 5$ || Solve for $x$.
+?? (8+5)-5==8
+@@mcq Common mistake
+A student says $f(x) = x^2$ has inverse $\sqrt{x}$ for all real $x$. What is wrong?
+* Restrict to $x \ge 0$ first :: $f(-2) = f(2)$, so it cannot be undone for all $x$.
+- The inverse is $-\sqrt{x}$ :: That fails for positive inputs.
+- There is never an inverse :: A restriction gives one.
+- Nothing is wrong :: Both $2$ and $-2$ give $4$.
+>> $f(-2) = 4 = f(2)$ || Look for two inputs with one output.
+?? (-2)**2==2**2
+@@frq Basic | Undo
+(a) [2] For $f(x) = 3x$, write $f^{-1}(x)$.
+>> $y = 3x$, so $x = \dfrac{y}{3}$ || Solve for $x$. || M1
+>> $f^{-1}(x) = \dfrac{x}{3}$ || Swap the names. || A1
+= $\dfrac x3$
+?? R(3*7,3)==7
+@@frq On-level | Linear inverse
+(a) [3] Find the inverse of $f(x) = -3x + 12$.
+>> $x = -3y + 12$ || Swap $x$ and $y$. || M1
+>> $-3y = x - 12$ || Subtract $12$. || M1
+>> $f^{-1}(x) = -\dfrac13 x + 4$ || Divide by $-3$. || A1
+= $-\tfrac13 x + 4$
+?? expand(-R(1,3)*(-3*x+12)+4)==x
+(b) [1] Find $f^{-1}(0)$.
+>> $4$ || Substitute into the inverse. || A1
+= $4$
+?? -3*4+12==0
+@@frq Advanced | Restricted quadratic
+Let $f(x) = x^2 - 9$ with $x \ge 0$.
+(a) [3] Find $f^{-1}(x)$ and its domain.
+>> $x = y^2 - 9$ with $y \ge 0$ || Swap $x$ and $y$. || M1
+>> $f^{-1}(x) = \sqrt{x + 9}$ || Take the positive root. || A1
+>> Domain $x \ge -9$ || The root needs $x + 9 \ge 0$. || R1
+= $\sqrt{x+9}$, $x \ge -9$
+?? sqrt((4**2-9)+9)==4
+(b) [2] Show $f(f^{-1}(x)) = x$.
+>> $(\sqrt{x + 9})^2 - 9$ || Put the inverse into $f$. || M1
+>> $= x$ || Simplify the square of the root. || A1
+= Shown
+?? expand(sqrt(x+9)**2-9)==x
+
+@@page 4 | Simplifying rational expressions | Simplifying rational expressions | f7.8 | Rational expressions | C
+Factor the top and the bottom, then cancel common factors.
+@@mcq First step
+To simplify $\dfrac{6a^2 + 18a + 12}{3a^2 - 12}$, first
+* factor the numerator and the denominator :: Only factors can cancel.
+- cancel the $a^2$ terms :: Terms in a sum do not cancel.
+- cancel the $12$ with the $-12$ :: They are terms, not factors.
+- multiply out more :: Factoring helps.
+>> $\dfrac{6(a+1)(a+2)}{3(a-2)(a+2)}$ || Factor first.
+?? expand(6*(x+1)*(x+2))==6*x**2+18*x+12
+@@mcq Key idea
+$\dfrac{x^2 - 9}{x - 3}$ simplifies to
+* $x + 3$ for $x \ne 3$ :: $x^2 - 9 = (x-3)(x+3)$.
+- $x - 3$ :: The other factor remains.
+- $x + 3$ for all $x$ :: $x = 3$ is not allowed.
+- $x^2 - 3$ :: Factors cancel, not terms.
+>> $\dfrac{(x - 3)(x + 3)}{x - 3} = x + 3$ || Cancel the common factor.
+?? expand((x-3)*(x+3))==x**2-9
+@@mcq Common mistake
+A student cancels $\dfrac{x + 6}{x + 2}$ to $\dfrac{6}{2} = 3$. What is wrong?
+* $x$ is a term, not a factor :: Only common factors cancel.
+- The answer should be $\dfrac62$ for all $x$ :: At $x = 0$ it is $3$ but not for $x = 2$.
+- It should be $\dfrac{x}{x}$ :: That is also cancelling terms.
+- Nothing is wrong :: At $x = 2$ the value is $2$.
+>> $x = 2$: $\dfrac{8}{4} = 2 \ne 3$ || Test a value.
+?? R(2+6,2+2)!=3
+@@frq Basic | Cancel a factor
+(a) [2] Simplify $\dfrac{36 k^7}{9 k^8}$ with a positive exponent.
+>> $\dfrac{4}{k}$ || Divide numbers and subtract exponents. || A1
+>> $k \ne 0$ || The denominator cannot be zero. || A1
+= $\dfrac4k$
+?? R(36*2**7,9*2**8)==2
+@@frq On-level | Factor and cancel
+(a) [3] Simplify $\dfrac{x^2 + 5x + 6}{x^2 - 4}$.
+>> $\dfrac{(x + 2)(x + 3)}{(x - 2)(x + 2)}$ || Factor top and bottom. || M1
+>> $\dfrac{x + 3}{x - 2}$ || Cancel $x + 2$. || A1
+>> $x \ne \pm 2$ || The original denominator cannot be zero. || A1
+= $\dfrac{x+3}{x-2}$
+?? simplify((x**2+5*x+6)/(x**2-4)-(x+3)/(x-2))==0
+@@frq Advanced | Harder factoring
+(a) [4] Simplify $\dfrac{2x^2 - 8x}{x^2 - 16}$ and state the excluded values.
+>> $2x(x - 4)$ over $(x - 4)(x + 4)$ || Factor both. || M1
+>> $\dfrac{2x}{x + 4}$ || Cancel $x - 4$. || A1
+>> $x \ne 4$ || From the factor cancelled. || A1
+>> $x \ne -4$ || From the factor left. || A1
+= $\dfrac{2x}{x+4}$
+?? simplify((2*x**2-8*x)/(x**2-16)-2*x/(x+4))==0
+
+@@page 5 | Multiplying and dividing rational expressions | Multiplying and dividing rational expressions | 4 | Rational expressions | C
+Factor first, cancel across, and flip the divisor.
+@@mcq First step
+To divide $\dfrac{a}{b} \div \dfrac{c}{d}$,
+* multiply $\dfrac{a}{b}$ by $\dfrac{d}{c}$ :: Multiply by the reciprocal of the divisor.
+- divide the tops and divide the bottoms only when equal :: Use the reciprocal.
+- multiply $\dfrac{b}{a}$ by $\dfrac{c}{d}$ :: The first fraction stays as it is.
+- add the fractions :: This is a division.
+>> $\dfrac{a}{b} \cdot \dfrac{d}{c}$ || Flip the second fraction.
+@@mcq Key idea
+$\dfrac{w + 5}{9w^3} \cdot \dfrac{3w^3}{w + 5}$ equals
+* $\dfrac13$ :: Cancel $w + 5$ and $3w^3$.
+- $3$ :: $\tfrac39 = \tfrac13$.
+- $\dfrac{w}{3}$ :: The $w^3$ terms cancel completely.
+- $\dfrac{(w+5)^2}{27w^6}$ :: Cancel before multiplying.
+>> $\dfrac{3w^3}{9w^3} = \dfrac13$ || Cancel common factors.
+?? R(3,9)==R(1,3)
+@@mcq Common mistake
+When dividing $\dfrac{h - 4}{7h^3} \div \dfrac{3h - 12}{14h^2}$, a student flips the first fraction. What is wrong?
+* Only the second fraction (the divisor) is flipped :: Division means multiply by its reciprocal.
+- Both must be flipped :: Flip only the divisor.
+- The fractions cannot be divided :: They can.
+- Nothing is wrong :: The result would be the reciprocal.
+>> $\dfrac{h-4}{7h^3} \cdot \dfrac{14h^2}{3h-12}$ || Flip the divisor only.
+?? simplify((x-4)/(7*x**3)*(14*x**2)/(3*x-12)-2/(3*x))==0
+@@frq Basic | Multiply
+(a) [2] Simplify $\dfrac{3x}{4} \cdot \dfrac{8}{x^2}$.
+>> $\dfrac{24x}{4x^2}$ || Multiply tops and bottoms. || M1
+>> $\dfrac{6}{x}$ || Cancel. || A1
+= $\dfrac6x$
+?? simplify(3*x/4*8/x**2-6/x)==0
+@@frq On-level | Divide
+(a) [3] Simplify $\dfrac{h - 4}{7h^3} \div \dfrac{3h - 12}{14h^2}$.
+>> $\dfrac{h - 4}{7h^3} \cdot \dfrac{14h^2}{3(h - 4)}$ || Flip the divisor and factor. || M1
+>> $\dfrac{14h^2}{21h^3}$ || Cancel $h - 4$. || M1
+>> $\dfrac{2}{3h}$ || Cancel $7h^2$. || A1
+= $\dfrac{2}{3h}$
+?? simplify((x-4)/(7*x**3)/((3*x-12)/(14*x**2))-2/(3*x))==0
+@@frq Advanced | With trinomials
+(a) [4] Simplify $\dfrac{x^2 - 1}{x^2 + 3x} \cdot \dfrac{x}{x - 1}$.
+>> $x^2 - 1 = (x - 1)(x + 1)$ || Factor the first numerator. || M1
+>> $x^2 + 3x = x(x + 3)$ || Factor the first denominator. || M1
+>> Cancel $x$ and $x - 1$ || Common factors cancel. || A1
+>> $\dfrac{x + 1}{x + 3}$ || Write what remains. || A1
+= $\dfrac{x+1}{x+3}$
+?? simplify((x**2-1)/(x**2+3*x)*x/(x-1)-(x+1)/(x+3))==0
+
+@@page 6 | Dividing polynomials | Dividing polynomials | 4 | Rational expressions | C
+Divide by factoring or by long division, and write any remainder over the divisor.
+@@mcq First step
+To divide $q^2 + 2q - 35$ by $q - 5$, one method is to
+* factor the dividend as $(q - 5)(q + 7)$ :: Then cancel $q - 5$.
+- subtract $q - 5$ from the dividend :: Division is not a single subtraction.
+- divide $q^2$ by $-5$ :: Start with the leading terms.
+- square the divisor :: That is not division.
+>> $(q - 5)(q + 7) = q^2 + 2q - 35$ || Check by expanding.
+?? expand((x-5)*(x+7))==x**2+2*x-35
+@@mcq Key idea
+The remainder when $e^2 - 6e + 13$ is divided by $e - 4$ is
+* $5$ :: Put $e = 4$: $16 - 24 + 13 = 5$.
+- $13$ :: That is the constant term.
+- $0$ :: $e - 4$ is not a factor.
+- $53$ :: Substitute $e = 4$, not $-4$.
+>> $16 - 24 + 13 = 5$ || Substitute the zero of the divisor.
+?? 16-24+13==5
+@@mcq Common mistake
+A student writes $\dfrac{x^2 + 5}{x} = x + 5$. What is wrong?
+* Every term is divided: $x + \dfrac5x$ :: The $5$ must be divided by $x$ too.
+- The answer is $x^2 + 5$ :: Dividing changes it.
+- It is $2x + 5$ :: That is not division.
+- Nothing is wrong :: At $x = 1$: $6 \ne 6$ only by chance.
+>> $\dfrac{x^2}{x} + \dfrac5x$ || Split the numerator.
+?? simplify((x**2+5)/x-x-5/x)==0
+@@frq Basic | By factoring
+(a) [2] Divide $x^2 + 7x + 12$ by $x + 3$.
+>> $(x + 3)(x + 4)$ || Factor the dividend. || M1
+>> $x + 4$ || Cancel the divisor. || A1
+= $x + 4$
+?? expand((x+3)*(x+4))==x**2+7*x+12
+@@frq On-level | Long division
+(a) [4] Divide $e^2 - 6e + 13$ by $e - 4$.
+>> $e(e - 4) = e^2 - 4e$ || First term of the quotient is $e$. || M1
+>> Subtract: $-2e + 13$ || Take away and bring down. || M1
+>> $-2(e - 4) = -2e + 8$, remainder $5$ || Next term is $-2$. || A1
+>> $e - 2 + \dfrac{5}{e - 4}$ || Put the remainder over the divisor. || A1
+= $e - 2 + \dfrac{5}{e-4}$
+?? expand((x-2)*(x-4)+5)==x**2-6*x+13
+@@frq Advanced | Higher degree
+(a) [4] Divide $2x^3 + 3x^2 - 5x + 1$ by $x + 2$.
+>> $2x^2(x + 2) = 2x^3 + 4x^2$, leaving $-x^2 - 5x$ || First step of long division. || M1
+>> $-x(x + 2) = -x^2 - 2x$, leaving $-3x + 1$ || Second step. || M1
+>> $-3(x + 2) = -3x - 6$, remainder $7$ || Third step. || A1
+>> $2x^2 - x - 3 + \dfrac{7}{x + 2}$ || Write the answer. || A1
+= $2x^2 - x - 3 + \dfrac{7}{x+2}$
+?? expand((2*x**2-x-3)*(x+2)+7)==2*x**3+3*x**2-5*x+1
+
+@@page 7 | Adding and subtracting rational expressions | Adding and subtracting rational expressions | 4 | Rational expressions | C
+Find a common denominator, then add the numerators.
+@@mcq First step
+To add $\dfrac{c + 5}{c^2 - 4} + \dfrac{3c}{c - 2}$,
+* use the denominator $(c - 2)(c + 2)$ :: It is a multiple of both.
+- add the denominators :: Denominators are not added.
+- multiply the numerators :: This is an addition.
+- cancel the $c$ terms first :: They are terms.
+>> $c^2 - 4 = (c - 2)(c + 2)$ || Factor to find the common denominator.
+?? expand((x-2)*(x+2))==x**2-4
+@@mcq Key idea
+$\dfrac{5x^2}{x + 3} - \dfrac{x - 7}{x + 3}$ equals
+* $\dfrac{5x^2 - x + 7}{x + 3}$ :: Subtract the whole numerator.
+- $\dfrac{5x^2 - x - 7}{x + 3}$ :: The minus applies to $-7$ too.
+- $\dfrac{5x^2 + x - 7}{x + 3}$ :: The signs flip.
+- $\dfrac{5x^2 - x + 7}{2x + 6}$ :: The denominator stays.
+>> $5x^2 - (x - 7)$ || Distribute the minus sign.
+?? expand(5*x**2-(x-7))==5*x**2-x+7
+@@mcq Common mistake
+A student writes $\dfrac{1}{x} + \dfrac{1}{3} = \dfrac{2}{x + 3}$. What is wrong?
+* Use a common denominator: $\dfrac{3 + x}{3x}$ :: Denominators are not added.
+- The numerators should be multiplied :: They are added after converting.
+- It should be $\dfrac{1}{3x}$ :: That is the product.
+- Nothing is wrong :: At $x = 1$: $\tfrac43 \ne \tfrac12$.
+>> $\dfrac{3}{3x} + \dfrac{x}{3x}$ || Write over $3x$.
+?? R(1,1)+R(1,3)!=R(2,4)
+@@frq Basic | Same denominator
+(a) [2] Simplify $\dfrac{5x}{x + 1} + \dfrac{5}{x + 1}$.
+>> $\dfrac{5x + 5}{x + 1}$ || Add the numerators. || M1
+>> $5$ for $x \ne -1$ || Factor and cancel. || A1
+= $5$
+?? simplify(5*x/(x+1)+5/(x+1)-5)==0
+@@frq On-level | Unlike denominators
+(a) [3] Simplify $\dfrac{2}{x} + \dfrac{3}{x + 4}$.
+>> $\dfrac{2(x + 4)}{x(x + 4)} + \dfrac{3x}{x(x + 4)}$ || Write over $x(x + 4)$. || M1
+>> $\dfrac{2x + 8 + 3x}{x(x + 4)}$ || Add the numerators. || M1
+>> $\dfrac{5x + 8}{x(x + 4)}$ || Collect like terms. || A1
+= $\dfrac{5x+8}{x(x+4)}$
+?? simplify(2/x+3/(x+4)-(5*x+8)/(x*(x+4)))==0
+@@frq Advanced | Factor first
+(a) [4] Simplify $\dfrac{c + 5}{c^2 - 4} + \dfrac{3c}{c - 2}$.
+>> $\dfrac{c + 5}{(c - 2)(c + 2)} + \dfrac{3c(c + 2)}{(c - 2)(c + 2)}$ || Use the common denominator. || M1
+>> $\dfrac{c + 5 + 3c^2 + 6c}{(c - 2)(c + 2)}$ || Add the numerators. || M1
+>> $\dfrac{3c^2 + 7c + 5}{(c - 2)(c + 2)}$ || Collect like terms. || A1
+>> $c \ne \pm2$ || Excluded values. || A1
+= $\dfrac{3c^2+7c+5}{c^2-4}$
+?? simplify((x+5)/(x**2-4)+3*x/(x-2)-(3*x**2+7*x+5)/(x**2-4))==0
+
+@@page 8 | Solving rational equations | Solving rational equations | 5,7 | Rational equations | C
+Multiply by the common denominator, solve, and reject values that make a denominator zero.
+@@mcq First step
+To solve $\dfrac{5}{x + 4} = \dfrac{3}{x + 10}$,
+* cross multiply to get $5(x + 10) = 3(x + 4)$ :: This clears both denominators.
+- add the denominators :: That is not allowed.
+- subtract $4$ from each denominator :: That changes the fractions.
+- set the numerators equal :: The denominators differ.
+>> $5x + 50 = 3x + 12$ || Cross multiply.
+?? 5*(-19+10)==3*(-19+4)
+@@mcq Key idea
+A value that makes a denominator zero is
+* not a solution, even if algebra produces it :: The equation is undefined there.
+- always the solution :: It cannot be used.
+- allowed if it is positive :: Sign does not matter.
+- a solution for one side :: Both sides must be defined.
+>> Check each denominator || Exclude values that give zero.
+@@mcq Common mistake
+A student solves $\dfrac{x}{x - 1} = \dfrac{1}{x - 1}$ and writes $x = 1$. What is wrong?
+* $x = 1$ makes the denominators zero, so there is no solution :: Always check.
+- $x = -1$ is the solution :: $\tfrac{-1}{-2} \ne \tfrac{1}{-2}$.
+- Every $x$ works :: Only the excluded value satisfies the numerators.
+- Nothing is wrong :: The equation is undefined there.
+>> $x - 1 = 0$ at $x = 1$ || Test the denominator.
+?? 1-1==0
+@@frq Basic | Cross multiply
+(a) [3] Solve $\dfrac{x}{x - 1} = \dfrac{12}{x + 5}$.
+>> $x(x + 5) = 12(x - 1)$ || Cross multiply. || M1
+>> $x^2 - 7x + 12 = 0$ || Collect on one side. || M1
+>> $x = 3$ or $x = 4$ || Factor; neither makes a denominator $0$. || A1
+= $x = 3, 4$
+?? 3*(3+5)==12*(3-1) and 4*(4+5)==12*(4-1)
+@@frq On-level | Clear denominators
+(a) [3] Solve $\dfrac{3}{m} + \dfrac{1}{4} = \dfrac{m - 6}{m}$.
+>> $12 + m = 4(m - 6)$ || Multiply every term by $4m$. || M1
+>> $12 + m = 4m - 24$ || Multiply out. || M1
+>> $m = 12$ || Solve; $m \ne 0$. || A1
+= $12$
+?? R(3,12)+R(1,4)==R(12-6,12)
+@@frq Advanced | Working together
+One pipe fills a tank in $9$ hours and a second pipe fills it in $18$ hours.
+(a) [3] How long does it take with both pipes open?
+>> $\dfrac19 + \dfrac{1}{18} = \dfrac1t$ || Add the rates. || M1
+>> $\dfrac{1}{6} = \dfrac{1}{t}$ || Add the fractions. || M1
+>> $t = 6$ h || Take the reciprocal. || A1
+= $6$ hours
+?? R(1,9)+R(1,18)==R(1,6)
+(b) [3] Solve $\tfrac{5}{y - 3} - \tfrac{2}{y + 4} = \tfrac{7y + 2}{y^2 + y - 12}$.
+>> $5(y + 4) - 2(y - 3) = 7y + 2$ || Multiply by $(y - 3)(y + 4)$. || M1
+>> $3y + 26 = 7y + 2$ || Expand and collect. || M1
+>> $y = 6$ || Solve; it is allowed. || A1
+= $6$
+?? R(5,3)-R(2,10)==R(7*6+2,36+6-12)

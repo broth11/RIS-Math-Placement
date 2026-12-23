@@ -81,7 +81,7 @@ def values(line, seen):
 
 def main(folders, verbose):
     bad = good = unread = 0
-    for path in [ROOT / d / f for d in folders for f in ("pages.txt", "set.txt")]:
+    for path in [f for d in folders for f in sorted((ROOT / d).glob("*.txt"))]:
         lines = path.read_text(encoding="utf-8").splitlines()
         starts = [i for i, l in enumerate(lines) if l.startswith("@@")] + [len(lines)]
         for s, e in zip(starts, starts[1:]):
@@ -127,4 +127,4 @@ def main(folders, verbose):
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if a != "-v"]
-    sys.exit(bool(main(args or ["unit1", "unit2", *[f"m9r-unit{i}" for i in range(1, 7)], "m10a-unit1", "m10a-unit2", "m10a-unit3"], "-v" in sys.argv)))
+    sys.exit(bool(main(args or ["unit1", "unit2", *[f"m9r-unit{i}" for i in range(1, 7)], "m10a-unit1", "m10a-unit2", "m10a-unit3", "m8-shared", *[f"m8r-unit{i}" for i in range(1, 11)], *[f"m8a-unit{i}" for i in range(1, 12)]], "-v" in sys.argv)))

@@ -1,0 +1,390 @@
+@@page 1 | Congruent figures | Congruent figures | | Congruence and transformations | NC
+Match the corresponding angles and sides of congruent figures and use them to find unknown lengths.
+@@mcq Definition
+Two figures are congruent when
+* they have the same shape and the same size :: Corresponding sides and angles are equal.
+- they have the same shape only :: That describes similar figures.
+- they have the same area only :: Different shapes can share an area.
+- they face the same direction :: Position and direction do not matter.
+>> Same shape and same size || Recall the meaning of congruent.
+@@mcq Key idea
+Triangle $ABC$ is congruent to triangle $PQR$. Which side matches $BC$?
+* $QR$ :: The letters are in the same order, so $B$ matches $Q$ and $C$ matches $R$.
+- $PQ$ :: $PQ$ matches $AB$.
+- $PR$ :: $PR$ matches $AC$.
+- $BC$ has no partner :: Every side has a partner.
+>> $B \to Q$ and $C \to R$ || Read the letters in matching order.
+@@mcq Common mistake
+A $3$ by $8$ rectangle and a $4$ by $6$ rectangle both have area $24$. Are they congruent?
+* No, their side lengths are different :: Congruent figures have equal corresponding sides.
+- Yes, their areas are equal :: Equal area is not enough.
+- Yes, both are rectangles :: The sizes must match too.
+- No, their perimeters are equal :: Their perimeters are $22$ and $20$.
+>> Sides $3, 8$ and $4, 6$ do not match || Compare the side lengths.
+?? 3*8==4*6
+@@frq Basic | Matching parts
+Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $AB = 7$ cm and $\angle C = 110^\circ$.
+(a) [1] Which side matches $AB$, and how long is it?
+>> $EF = 7$ cm || Matching sides of congruent figures are equal. || A1
+= $EF = 7$ cm
+?? 7==7
+(b) [1] What is the measure of $\angle G$?
+>> $\angle G = \angle C = 110^\circ$ || $G$ matches $C$. || A1
+= $110^\circ$
+?? 110==110
+@@frq On-level | Use the perimeter
+Two kites are congruent. One has sides $y$, $y$, $y + 6$ and $y + 6$, in centimeters.
+(a) [3] The perimeter of the other kite is $40$ cm. Find $y$.
+>> $y + y + (y + 6) + (y + 6) = 40$ || Congruent figures have equal perimeters. || M1
+>> $4y + 12 = 40$ || Collect like terms. || M1
+>> $y = 7$ || Subtract $12$, then divide by $4$. || A1
+= $y = 7$
+?? 7+7+13+13==40
+@@frq Advanced | Congruent or not
+(a) [2] Triangle $1$ has sides $7, 24, 25$. Triangle $2$ has sides $9, 40, 41$. Are they congruent? Explain.
+>> No side of one equals the matching side of the other || Compare the sides from shortest to longest. || M1
+>> Not congruent || Corresponding sides must all be equal. || R1
+= Not congruent
+?? sorted([7,24,25])!=sorted([9,40,41])
+(b) [2] Two squares each have perimeter $36$ cm. Must they be congruent? Explain.
+>> Each side is $36 \div 4 = 9$ cm || Divide the perimeter by $4$. || M1
+>> Yes: all squares with side $9$ cm are the same shape and size || A square is fixed by its side length. || R1
+= Yes
+?? 36//4==9
+
+@@page 2 | Translations | Translations | 1 | Congruence and transformations | NC
+Slide figures in the coordinate plane and describe the slide with a rule.
+@@mcq Definition
+A translation
+* slides every point the same distance in the same direction :: The figure does not turn or flip.
+- flips a figure over a line :: That is a reflection.
+- turns a figure about a point :: That is a rotation.
+- makes a figure larger :: That is a dilation.
+>> Every point moves by the same amount || Recall the meaning of a translation.
+@@mcq Key idea
+$A(2, -1)$ is translated $3$ units left and $5$ units up. What is the image?
+* $(-1, 4)$ :: $2 - 3 = -1$ and $-1 + 5 = 4$.
+- $(5, -6)$ :: Left subtracts from $x$ and up adds to $y$.
+- $(7, -4)$ :: The $3$ changes $x$ and the $5$ changes $y$.
+- $(-1, -6)$ :: Up adds to $y$.
+>> $(2 - 3, -1 + 5)$ || Change $x$ for left or right and $y$ for up or down.
+?? (2-3,-1+5)==(-1,4)
+@@mcq Conclusion
+Is a translated figure congruent to the original?
+* Yes, always :: A slide keeps all lengths and angles.
+- Only if it moves left or right :: Any direction keeps the size.
+- Only if it moves a short way :: The distance does not matter.
+- No, the position changes :: Position does not affect congruence.
+>> Lengths and angles do not change || A translation is a rigid motion.
+@@frq Basic | Move the vertices
+Translate the triangle $4$ units right and $1$ unit down.
+
+[[plot -6 6 -4.5 4.5 | grid | tri -4,1 -1,1 -4,3 | name -4.4,0.6 A | name -0.9,0.6 B | name -4.4,3.2 C]]
+
+(a) [3] Give the coordinates of $A'$, $B'$ and $C'$.
+>> $A(-4, 1) \to A'(0, 0)$ || Add $4$ to $x$ and subtract $1$ from $y$. || M1
+>> $B(-1, 1) \to B'(3, 0)$ || Apply the same rule. || A1
+>> $C(-4, 3) \to C'(0, 2)$ || Apply the same rule. || A1
+= $(0, 0)$, $(3, 0)$, $(0, 2)$
+?? [(x+4,y-1) for x,y in [(-4,1),(-1,1),(-4,3)]]==[(0,0),(3,0),(0,2)]
+@@frq On-level | Find the rule
+A point $P(5, -2)$ moves to $P'(-1, 6)$ by a translation.
+(a) [2] Write the rule.
+>> $-1 - 5 = -6$ and $6 - (-2) = 8$ || Subtract the old coordinates from the new ones. || M1
+>> $(x, y) \to (x - 6, y + 8)$ || Write the changes in $x$ and $y$. || A1
+= $(x - 6, y + 8)$
+?? (5-6,-2+8)==(-1,6)
+(b) [2] The same rule moves $Q$ to $Q'(2, 3)$. Where was $Q$?
+>> $x - 6 = 2$ and $y + 8 = 3$ || Set the rule equal to the image. || M1
+>> $Q(8, -5)$ || Undo each change. || A1
+= $(8, -5)$
+?? (8-6,-5+8)==(2,3)
+@@frq Advanced | Two slides
+A figure is translated by $(x, y) \to (x + 3, y - 4)$ and then by $(x, y) \to (x - 7, y + 1)$.
+(a) [2] Write one rule for both.
+>> $3 - 7 = -4$ and $-4 + 1 = -3$ || Add the changes. || M1
+>> $(x, y) \to (x - 4, y - 3)$ || Write the single translation. || A1
+= $(x - 4, y - 3)$
+?? (0+3-7,0-4+1)==(-4,-3)
+(b) [2] What translation takes the final image back to the start?
+>> Reverse each change || Undo a slide with the opposite slide. || M1
+>> $(x, y) \to (x + 4, y + 3)$ || Change both signs. || A1
+= $(x + 4, y + 3)$
+?? (-4+4,-3+3)==(0,0)
+
+@@page 3 | Reflections | Reflections | 2 | Congruence and transformations | NC
+Reflect figures in the $x$-axis and the $y$-axis and use the coordinate rules.
+@@mcq Key idea
+Reflecting $(x, y)$ in the $x$-axis gives
+* $(x, -y)$ :: The point moves above or below the axis, so only $y$ changes sign.
+- $(-x, y)$ :: That is the reflection in the $y$-axis.
+- $(-x, -y)$ :: That is a turn of $180^\circ$.
+- $(y, x)$ :: That is a reflection in the line $y = x$.
+>> The $x$-coordinate stays and $y$ changes sign || Picture the fold along the $x$-axis.
+@@mcq First step
+Reflect $(-3, 5)$ in the $y$-axis.
+* $(3, 5)$ :: The $x$-coordinate changes sign.
+- $(-3, -5)$ :: That reflects in the $x$-axis.
+- $(3, -5)$ :: Only one coordinate changes.
+- $(5, -3)$ :: The coordinates do not swap.
+>> $(x, y) \to (-x, y)$ || Change the sign of $x$.
+?? (-(-3),5)==(3,5)
+@@mcq Common mistake
+A student says a reflection and a translation give the same kind of image. What is different?
+* A reflection flips the figure, a translation does not :: The order of the vertices reverses in a mirror image.
+- A reflection changes the size :: Reflections keep the size.
+- A translation turns the figure :: A translation only slides.
+- Nothing is different :: The orientation differs.
+>> A mirror image reverses the orientation || Compare the order of the vertices.
+@@frq Basic | Across an axis
+[[plot -6 6 -4.5 4.5 | grid | tri 1,1 4,1 4,3 | name 0.6,0.6 A | name 4.1,0.6 B | name 4.1,3.2 C]]
+
+(a) [3] Reflect the triangle in the $x$-axis. Give the image of each vertex.
+>> $(x, y) \to (x, -y)$ || Use the rule for the $x$-axis. || M1
+>> $A'(1, -1)$ and $B'(4, -1)$ || Change the sign of $y$. || A1
+>> $C'(4, -3)$ || Change the sign of $y$. || A1
+= $(1, -1)$, $(4, -1)$, $(4, -3)$
+?? [(x,-y) for x,y in [(1,1),(4,1),(4,3)]]==[(1,-1),(4,-1),(4,-3)]
+@@frq On-level | Reflect then slide
+$R(-2, 4)$ is reflected in the $y$-axis and then translated $3$ units down.
+(a) [3] Find the final image.
+>> $(-2, 4) \to (2, 4)$ || Change the sign of $x$. || M1
+>> $(2, 4 - 3)$ || Subtract $3$ from $y$. || M1
+>> $(2, 1)$ || Write the image. || A1
+= $(2, 1)$
+?? (2,4-3)==(2,1)
+@@frq Advanced | Which mirror
+(a) [2] Point $(a, b)$ is reflected to $(a, -b)$, then to $(-a, -b)$. Name the two mirror lines.
+>> First the $x$-axis: only $y$ changes || Compare the signs after the first step. || A1
+>> Then the $y$-axis: only $x$ changes || Compare the signs after the second step. || A1
+= $x$-axis, then $y$-axis
+?? True
+(b) [2] A triangle is reflected in the $y$-axis twice. Where does it end up? Explain.
+>> $(x, y) \to (-x, y) \to (x, y)$ || Apply the rule twice. || M1
+>> Back where it started || Two changes of sign cancel. || R1
+= At the start
+?? -(-7)==7
+
+@@page 4 | Rotations | Rotations | 3 | Congruence and transformations | NC
+Turn figures about the origin by $90^\circ$, $180^\circ$ and $270^\circ$.
+@@mcq Key idea
+Rotating $(x, y)$ by $180^\circ$ about the origin gives
+* $(-x, -y)$ :: Both coordinates change sign.
+- $(x, -y)$ :: That is a reflection in the $x$-axis.
+- $(y, -x)$ :: That is a turn of $90^\circ$ clockwise.
+- $(-y, x)$ :: That is a turn of $90^\circ$ counterclockwise.
+>> $(x, y) \to (-x, -y)$ || Recall the half-turn rule.
+@@mcq First step
+Rotate $(4, 1)$ by $90^\circ$ counterclockwise about the origin.
+* $(-1, 4)$ :: Use $(x, y) \to (-y, x)$.
+- $(1, -4)$ :: That is a clockwise turn.
+- $(-4, -1)$ :: That is a half turn.
+- $(-4, 1)$ :: That is a reflection in the $y$-axis.
+>> $(-y, x) = (-1, 4)$ || Apply the counterclockwise rule.
+?? (-1,4)==(-1,4)
+@@mcq Common mistake
+A student says turning $90^\circ$ clockwise is the same as turning $90^\circ$ counterclockwise. What is true?
+* $90^\circ$ clockwise matches $270^\circ$ counterclockwise :: The two add to a full turn of $360^\circ$.
+- They give the same image :: They end on opposite sides.
+- Clockwise turns make the figure smaller :: Rotations keep the size.
+- Only half turns have a direction :: A half turn is the one case where direction does not matter.
+>> $360 - 90 = 270$ || Compare with a full turn.
+@@frq Basic | Half turn
+[[plot -6 6 -4.5 4.5 | grid | tri 2,1 5,1 2,4 | name 1.6,0.6 A | name 5.1,0.6 B | name 1.6,4.1 C]]
+
+(a) [3] Rotate the triangle $180^\circ$ about the origin. Give the image of each vertex.
+>> $(x, y) \to (-x, -y)$ || Use the half-turn rule. || M1
+>> $A'(-2, -1)$ and $B'(-5, -1)$ || Change both signs. || A1
+>> $C'(-2, -4)$ || Change both signs. || A1
+= $(-2, -1)$, $(-5, -1)$, $(-2, -4)$
+?? [(-x,-y) for x,y in [(2,1),(5,1),(2,4)]]==[(-2,-1),(-5,-1),(-2,-4)]
+@@frq On-level | Quarter turns
+The point is $P(3, -2)$.
+(a) [2] Rotate $P$ by $90^\circ$ clockwise about the origin.
+>> $(x, y) \to (y, -x)$ || Use the clockwise rule. || M1
+>> $(-2, -3)$ || Put $x = 3$ and $y = -2$ into the rule. || A1
+= $(-2, -3)$
+?? (-2,-3)==(-2,-3)
+(b) [2] Rotate $P$ by $90^\circ$ counterclockwise about the origin.
+>> $(x, y) \to (-y, x)$ || Use the counterclockwise rule. || M1
+>> $(2, 3)$ || Put the coordinates into the rule. || A1
+= $(2, 3)$
+?? (-(-2),3)==(2,3)
+@@frq Advanced | Two ways
+(a) [3] Show that rotating $(2, 5)$ by $180^\circ$ gives the same point as reflecting it in the $x$-axis and then in the $y$-axis.
+>> Half turn: $(-2, -5)$ || Change both signs. || M1
+>> Two reflections: $(2, -5)$, then $(-2, -5)$ || Apply one reflection at a time. || M1
+>> Both give $(-2, -5)$ || Compare the results. || A1
+= Shown: both give $(-2, -5)$
+?? (-2,-5)==(-2,-5)
+(b) [1] Which quarter turn takes $(2, 5)$ to $(-5, 2)$?
+>> $(x, y) \to (-y, x)$: counterclockwise || Match the rule with the image. || A1
+= $90^\circ$ counterclockwise
+?? (-5,2)==(-5,2)
+
+@@page 5 | Dilations | Dilations | 1 | Similarity | NC
+Enlarge and reduce figures from the origin with a scale factor.
+@@mcq Definition
+A dilation with scale factor $k$ about the origin sends $(x, y)$ to
+* $(kx, ky)$ :: Both coordinates are multiplied by $k$.
+- $(x + k, y + k)$ :: Adding slides the figure.
+- $(kx, y)$ :: Both coordinates must change.
+- $(x^k, y^k)$ :: Dilation multiplies, it does not use powers.
+>> $(x, y) \to (kx, ky)$ || Recall the rule.
+@@mcq Key idea
+A dilation has scale factor $\dfrac13$. It is
+* a reduction :: A factor between $0$ and $1$ makes the figure smaller.
+- an enlargement :: That needs a factor greater than $1$.
+- a translation :: A dilation changes size.
+- neither, the size is unchanged :: Only a factor of $1$ keeps the size.
+>> $0 < \dfrac13 < 1$ || Compare the factor with $1$.
+@@mcq Common mistake
+A student dilates $(2, 6)$ by $3$ and writes $(5, 9)$. What went wrong?
+* They added $3$ instead of multiplying :: The image is $(6, 18)$.
+- They divided by $3$ :: Dividing gives smaller numbers.
+- They only changed $x$ :: Both numbers changed.
+- Nothing went wrong :: A dilation multiplies.
+>> $(3 \times 2, 3 \times 6) = (6, 18)$ || Multiply both coordinates.
+?? (3*2,3*6)==(6,18)
+@@frq Basic | Enlarge
+The vertices of a triangle are $A(1, 1)$, $B(3, 1)$ and $C(1, 2)$.
+(a) [2] Dilate it by a scale factor of $3$ about the origin.
+>> $(x, y) \to (3x, 3y)$ || Multiply both coordinates by $3$. || M1
+>> $A'(3, 3)$, $B'(9, 3)$, $C'(3, 6)$ || Work out each image. || A1
+= $(3, 3)$, $(9, 3)$, $(3, 6)$
+?? [(3*x,3*y) for x,y in [(1,1),(3,1),(1,2)]]==[(3,3),(9,3),(3,6)]
+(b) [1] Is this an enlargement or a reduction?
+>> $3 > 1$, so an enlargement || Compare the factor with $1$. || A1
+= Enlargement
+?? 3>1
+@@frq On-level | Reduce and reflect
+The vertices are $X(-8, -6)$, $Y(-4, -6)$ and $Z(-4, -2)$.
+(a) [3] Dilate by $\dfrac12$, then reflect in the $x$-axis.
+>> Dilate: $(-4, -3)$, $(-2, -3)$, $(-2, -1)$ || Multiply both coordinates by $\tfrac12$. || M1
+>> Reflect: $(x, y) \to (x, -y)$ || Use the rule for the $x$-axis. || M1
+>> $(-4, 3)$, $(-2, 3)$, $(-2, 1)$ || Change the sign of each $y$. || A1
+= $(-4, 3)$, $(-2, 3)$, $(-2, 1)$
+?? [(R(x,2),-R(y,2)) for x,y in [(-8,-6),(-4,-6),(-4,-2)]]==[(-4,3),(-2,3),(-2,1)]
+@@frq Advanced | Find the factor
+A dilation about the origin sends $(4, -10)$ to $(6, -15)$.
+(a) [2] Find the scale factor.
+>> $k = \dfrac{6}{4} = \dfrac32$ || Divide the image by the original. || M1
+>> Check: $\dfrac{-15}{-10} = \dfrac32$ || Confirm with the other coordinate. || A1
+= $\dfrac32$
+?? R(6,4)==R(15,10)
+(b) [2] Which point is sent to $(12, 3)$?
+>> $\dfrac32 x = 12$ and $\dfrac32 y = 3$ || Set the rule equal to the image. || M1
+>> $(8, 2)$ || Divide by $\tfrac32$. || A1
+= $(8, 2)$
+?? (R(3,2)*8,R(3,2)*2)==(12,3)
+
+@@page 6 | Similar figures | Similar figures | 5 | Similarity | NC
+Recognize similar figures and use proportions to find unknown lengths.
+@@mcq Definition
+Two polygons are similar when
+* matching angles are equal and matching sides are proportional :: Both conditions are needed.
+- matching sides are equal :: That gives congruent figures.
+- only matching angles are equal :: For polygons the sides must be proportional too.
+- they have the same perimeter :: Perimeter does not fix the shape.
+>> Equal angles and proportional sides || Recall the conditions for similarity.
+@@mcq Key idea
+Is a $5$ by $8$ rectangle similar to a $4$ by $6$ rectangle?
+* No, $\dfrac{5}{4} \ne \dfrac{8}{6}$ :: The ratios of matching sides differ.
+- Yes, all rectangles are similar :: Only the angles are equal.
+- Yes, both sides grew by about the same amount :: Similarity uses ratios, not differences.
+- No, the areas differ :: Similar figures can have different areas.
+>> $1.25 \ne 1.\overline{3}$ || Compare the two ratios.
+?? R(5,4)!=R(8,6)
+@@mcq Common mistake
+A $6$ by $9$ photo is enlarged so the short side is $10$. A student says the long side is $13$. What is wrong?
+* The long side is multiplied, not added to: it is $15$ :: The factor is $\tfrac{10}{6} = \tfrac53$.
+- The long side stays $9$ :: Both sides change.
+- The long side is $12$ :: $9 \times \tfrac53 = 15$.
+- Nothing is wrong :: $13$ is not proportional.
+>> $9 \times \dfrac{10}{6} = 15$ || Multiply by the scale factor.
+?? 9*R(10,6)==15
+@@frq Basic | Find a side
+Two parallelograms are similar. The first has sides $12$ and $8$. The longer side of the second is $18$.
+(a) [2] Find the shorter side $x$ of the second.
+>> $\dfrac{x}{8} = \dfrac{18}{12}$ || Set up a proportion with matching sides. || M1
+>> $x = 12$ || Multiply both sides by $8$. || A1
+= $12$
+?? R(12,8)==R(18,12)
+@@frq On-level | Similar or not
+Triangle $1$ has sides $4, 6, 8$. Triangle $2$ has sides $6, 9, 12$.
+(a) [3] Are the triangles similar? Show your work.
+>> $\dfrac{6}{4} = \dfrac32$ and $\dfrac{9}{6} = \dfrac32$ || Divide matching sides, smallest with smallest. || M1
+>> $\dfrac{12}{8} = \dfrac32$ || Check the third pair. || M1
+>> Similar, scale factor $\dfrac32$ || All three ratios are equal. || A1
+= Similar, factor $1.5$
+?? R(6,4)==R(9,6)==R(12,8)
+@@frq Advanced | A map
+The scale on a map is $2$ cm to $75$ km.
+(a) [2] Two cities are $9$ cm apart on the map. How far apart are they really?
+>> $\dfrac{d}{9} = \dfrac{75}{2}$ || Set up a proportion. || M1
+>> $d = 337.5$ km || Multiply by $9$. || A1
+= $337.5$ km
+?? R(75,2)*9==R(675,2)
+(b) [2] A road is $450$ km long. How long is it on the map?
+>> $\dfrac{450}{75} \times 2$ || Divide by $75$, then multiply by $2$. || M1
+>> $12$ cm || Work out the value. || A1
+= $12$ cm
+?? R(450,75)*2==12
+
+@@page 7 | Perimeters and areas of similar figures | Perimeters and areas of similar figures | 6 | Similarity | NC
+Use the scale factor for lengths and perimeters, and its square for areas.
+@@mcq Key idea
+Two similar figures have side ratio $2 : 5$. What is the ratio of their areas?
+* $4 : 25$ :: Square the ratio of the sides.
+- $2 : 5$ :: That is the ratio of the perimeters.
+- $4 : 10$ :: Square each number, do not double it.
+- $8 : 125$ :: That is for volumes.
+>> $2^2 : 5^2 = 4 : 25$ || Square the side ratio.
+?? R(2,5)**2==R(4,25)
+@@mcq Conclusion
+Each side of a square is tripled. What happens to its perimeter and area?
+* Perimeter $\times 3$, area $\times 9$ :: Lengths scale by $k$ and areas by $k^2$.
+- Both $\times 3$ :: Area grows in two directions.
+- Both $\times 9$ :: Perimeter is a length.
+- Perimeter $\times 12$, area $\times 9$ :: Perimeter scales with the side.
+>> $k = 3$: perimeter $\times k$, area $\times k^2$ || Compare a length with an area.
+@@mcq Common mistake
+The areas of two similar triangles are $9$ and $25$. A student says the side ratio is $9 : 25$. What is it?
+* $3 : 5$ :: Take the square root of the area ratio.
+- $81 : 625$ :: That squares the ratio again.
+- $9 : 25$ :: That is the area ratio.
+- $4.5 : 12.5$ :: Halving does not undo a square.
+>> $\sqrt9 : \sqrt{25} = 3 : 5$ || Take square roots.
+?? sqrt(R(9,25))==R(3,5)
+@@frq Basic | Scale up
+Two similar rectangles have a side ratio of $1 : 4$. The smaller has perimeter $14$ cm and area $12$ cm².
+(a) [2] Find the perimeter of the larger one.
+>> $14 \times 4$ || Perimeter scales like a length. || M1
+>> $56$ cm || Work out the product. || A1
+= $56$ cm
+?? 14*4==56
+(b) [2] Find the area of the larger one.
+>> $12 \times 4^2$ || Area scales by the square. || M1
+>> $192$ cm² || Work out the product. || A1
+= $192$ cm²
+?? 12*16==192
+@@frq On-level | Find the smaller area
+Triangles $A$ and $B$ are similar with side ratio $3 : 4$. The area of $B$ is $80$ m².
+(a) [3] Find the area of $A$.
+>> $\dfrac{\text{Area } A}{80} = \left(\dfrac34\right)^2$ || Square the side ratio. || M1
+>> $\text{Area } A = 80 \times \dfrac{9}{16}$ || Multiply both sides by $80$. || M1
+>> $45$ m² || Work out the product. || A1
+= $45$ m²
+?? 80*R(9,16)==45
+@@frq Advanced | From areas to lengths
+Two similar gardens have areas $50$ m² and $200$ m². The smaller needs $30$ m of fence.
+(a) [2] Find the ratio of their side lengths.
+>> Area ratio $\dfrac{50}{200} = \dfrac14$ || Simplify the ratio of areas. || M1
+>> Side ratio $1 : 2$ || Take the square root. || A1
+= $1 : 2$
+?? sqrt(R(50,200))==R(1,2)
+(b) [2] How much fence does the larger garden need?
+>> $30 \times 2$ || Perimeter scales like the sides. || M1
+>> $60$ m || Work out the product. || A1
+= $60$ m
+?? 30*2==60

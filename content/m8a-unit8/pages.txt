@@ -1,0 +1,348 @@
+@@page 1 | Graphing y = ax² | Graphing $y = ax^2$ | | Quadratic graphs | C
+See how the number $a$ changes the shape and direction of a parabola.
+@@mcq Definition
+The graph of $y = x^2$ is a
+* parabola with vertex $(0, 0)$ :: It is symmetric about the $y$-axis.
+- line through the origin :: A squared term gives a curve.
+- V shape :: That is $y = |x|$.
+- curve that is always falling :: It falls, then rises.
+>> Vertex $(0,0)$, axis $x = 0$ || Recall the basic parabola.
+@@mcq Key idea
+Compared with $y = x^2$, the graph of $y = -3x^2$ is
+* narrower and opens downward :: $|a| = 3 > 1$ and $a < 0$.
+- wider and opens downward :: A larger $|a|$ makes it narrower.
+- narrower and opens upward :: A negative $a$ opens downward.
+- shifted down $3$ :: That is $y = x^2 - 3$.
+>> $|a| > 1$: narrower; $a < 0$: down || Look at the size and sign of $a$.
+@@mcq Common mistake
+A student says $y = \dfrac13 x^2$ is narrower than $y = x^2$ because of the fraction. What is true?
+* It is wider :: At $x = 3$: $3$ compared with $9$.
+- It is narrower :: Its $y$-values are smaller.
+- It is the same shape :: The factor changes the shape.
+- It opens downward :: $\tfrac13$ is positive.
+>> $\dfrac13 (3)^2 = 3 < 9$ || Compare the values at one $x$.
+?? R(1,3)*9<9
+@@frq Basic | Table and graph
+Let $y = 2x^2$.
+(a) [2] Complete a table for $x = -2, -1, 0, 1, 2$.
+>> $8, 2, 0$ || Square $x$ first, then double. || M1
+>> $2, 8$ || Use the symmetry. || A1
+= $8, 2, 0, 2, 8$
+?? [2*x*x for x in [-2,-1,0,1,2]]==[8,2,0,2,8]
+(b) [1] Does it open up or down?
+>> Up, since $a = 2 > 0$ || Read the sign of $a$. || A1
+= Up
+?? 2>0
+@@frq On-level | Find a
+
+[[plot -5 5 -2 10 | 0.5,0,0 | @ 0,0 4,8]]
+
+(a) [2] The graph is $y = ax^2$. Find $a$.
+>> $8 = a(4)^2$ || Substitute the marked point. || M1
+>> $a = \dfrac12$ || Divide by $16$. || A1
+= $a = \tfrac12$
+?? R(1,2)*16==8
+(b) [2] Find $y$ when $x = -6$.
+>> $y = \dfrac12 (-6)^2$ || Substitute, keeping the brackets. || M1
+>> $18$ || Work out the value. || A1
+= $18$
+?? R(1,2)*36==18
+@@frq Advanced | Compare
+(a) [3] The graph of $y = ax^2$ passes through $(-3, -6)$. Find $a$ and describe the graph compared with $y = x^2$.
+>> $-6 = 9a$, so $a = -\dfrac23$ || Substitute the point. || M1
+>> Opens downward || Since $a < 0$. || A1
+>> Wider, since $|a| < 1$ || Compare the size of $a$ with $1$. || R1
+= $a = -\tfrac23$
+?? R(-2,3)*9==-6
+(b) [2] Find the average rate of change of $y = ax^2$ from $x = 0$ to $x = 3$.
+>> $\dfrac{-6 - 0}{3 - 0}$ || Divide the change in $y$ by the change in $x$. || M1
+>> $-2$ || Work out. || A1
+= $-2$
+?? R(-6,3)==-2
+
+@@page 2 | The focus of a parabola | Focus of a parabola | 1 | Quadratic graphs | C
+Connect $y = ax^2$ with the focus $(0, p)$.
+@@mcq Definition
+A parabola with vertex $(0, 0)$ and focus $(0, p)$ has equation
+* $y = \dfrac{1}{4p} x^2$ :: The focus and $a$ are linked by $a = \tfrac{1}{4p}$.
+- $y = 4p x^2$ :: The $4p$ goes in the denominator.
+- $y = p x^2$ :: There is a factor of $4$.
+- $y = x^2 + p$ :: That shifts the vertex.
+>> $a = \dfrac{1}{4p}$ || Recall the focus formula.
+@@mcq Key idea
+Where is the focus of $y = \dfrac{1}{8} x^2$?
+* $(0, 2)$ :: $\tfrac{1}{4p} = \tfrac18$ gives $p = 2$.
+- $(0, 8)$ :: Solve $4p = 8$.
+- $(0, \tfrac18)$ :: That is $a$, not $p$.
+- $(2, 0)$ :: The focus is on the $y$-axis.
+>> $4p = 8$, so $p = 2$ || Match the formula.
+?? R(1,4*2)==R(1,8)
+@@mcq Conclusion
+The focus of a parabola moves farther from the vertex. The parabola becomes
+* wider :: $a = \tfrac{1}{4p}$ gets smaller.
+- narrower :: A larger $p$ gives a smaller $a$.
+- a line :: It stays a parabola.
+- turned downward :: The focus is still above.
+>> Larger $p$ means smaller $a$ || Link $p$ and $a$.
+@@frq Basic | Write the equation
+(a) [2] Write the parabola with vertex $(0,0)$ and focus $(0, 6)$.
+>> $a = \dfrac{1}{4(6)}$ || Use $a = \tfrac{1}{4p}$. || M1
+>> $y = \dfrac{1}{24} x^2$ || Write the equation. || A1
+= $y = \tfrac{1}{24}x^2$
+?? R(1,4*6)==R(1,24)
+@@frq On-level | Find the focus
+(a) [3] Find the focus of $y = \dfrac{5}{12} x^2$.
+>> $\dfrac{1}{4p} = \dfrac{5}{12}$ || Match the coefficient. || M1
+>> $4p = \dfrac{12}{5}$ || Take reciprocals. || M1
+>> Focus $\left(0, \dfrac35\right)$ || Divide by $4$. || A1
+= $(0, \tfrac35)$
+?? R(1,4)/R(3,5)==R(5,12)
+@@frq Advanced | A solar cooker
+A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at the focus, $25$ cm above the vertex.
+(a) [2] Write the equation of the bowl.
+>> $a = \dfrac{1}{4(25)} = \dfrac{1}{100}$ || Use $a = \tfrac{1}{4p}$. || M1
+>> $y = \dfrac{1}{100} x^2$ || Write the equation. || A1
+= $y = \tfrac{1}{100}x^2$
+?? R(1,100)==R(1,4*25)
+(b) [3] The bowl is $80$ cm wide. How deep is it?
+>> Half the width is $40$ cm || The bowl is symmetric. || M1
+>> $y = \dfrac{1600}{100}$ || Substitute $x = 40$. || M1
+>> $16$ cm || Work out the value. || A1
+= $16$ cm
+?? R(1600,100)==16
+
+@@page 3 | Graphing y = ax² + c | Graphing $y = ax^2 + c$ | 1 | Quadratic graphs | C
+Shift a parabola up or down and find where it crosses the axes.
+@@mcq Key idea
+How does the graph of $y = x^2 - 7$ compare with $y = x^2$?
+* It is shifted down $7$ :: Every $y$-value is $7$ less.
+- It is shifted up $7$ :: Subtracting lowers it.
+- It is shifted right $7$ :: The change is to the output.
+- It is narrower :: $a$ is still $1$.
+>> $c = -7$ moves the graph down || Look at the constant.
+@@mcq First step
+To find the $x$-intercepts of $y = x^2 - 9$,
+* set $y = 0$ and solve $x^2 = 9$ :: Then $x = \pm 3$.
+- set $x = 0$ :: That gives the $y$-intercept.
+- halve $9$ :: A square root is needed.
+- add $9$ to $x$ :: Solve $x^2 = 9$.
+>> $x^2 - 9 = 0$ || Set the output to zero.
+?? 3**2-9==0 and (-3)**2-9==0
+@@mcq Common mistake
+A student says $y = -x^2 - 1$ crosses the $x$-axis twice. What is true?
+* It never crosses: its highest point is $(0, -1)$ :: $-x^2 - 1 < 0$ for all $x$.
+- It crosses once :: The vertex is below the axis.
+- It crosses at $\pm 1$ :: At $x = 1$, $y = -2$.
+- It crosses at $0$ :: At $x = 0$, $y = -1$.
+>> $-x^2 - 1 \le -1$ || Find the largest value.
+@@frq Basic | Vertex and intercept
+Let $y = x^2 + 3$.
+(a) [2] Give the vertex and the $y$-intercept.
+>> Vertex $(0, 3)$ || A parabola $ax^2 + c$ has vertex $(0, c)$. || A1
+>> $y$-intercept $3$ || Set $x = 0$. || A1
+= $(0, 3)$, $3$
+?? 0**2+3==3
+@@frq On-level | Zeros
+Let $y = -2x^2 + 8$.
+(a) [3] Find the $x$-intercepts.
+>> $-2x^2 + 8 = 0$ || Set $y = 0$. || M1
+>> $x^2 = 4$ || Subtract $8$ and divide by $-2$. || M1
+>> $x = \pm 2$ || Take both square roots. || A1
+= $x = \pm 2$
+?? -2*4+8==0
+(b) [2] State the maximum value and the range.
+>> Maximum $8$ at $x = 0$ || The graph opens downward. || A1
+>> $y \le 8$ || All outputs are at most $8$. || A1
+= $8$, $y \le 8$
+?? -2*0+8==8
+@@frq Advanced | A dropped ball
+A ball is dropped from $80$ m. Its height after $t$ seconds is $h = 80 - 5t^2$.
+(a) [2] When does it hit the ground?
+>> $80 - 5t^2 = 0$, so $t^2 = 16$ || Set $h = 0$. || M1
+>> $t = 4$ s || Time is positive. || A1
+= $4$ s
+?? 80-5*16==0
+(b) [3] Find the domain and range that make sense.
+>> $0 \le t \le 4$ || From release to landing. || A1
+>> $0 \le h \le 80$ || From the ground to the start. || A1
+>> Negative times and heights have no meaning here || Explain the limits. || R1
+= $0 \le t \le 4$, $0 \le h \le 80$
+?? 80-5*0==80
+
+@@page 4 | Shifting and reflecting parabolas | Graphing $y = ax^2 + c$ | 3 | Quadratic graphs | C
+Read the vertex from $y = a(x - h)^2 + k$.
+@@mcq Definition
+The vertex of $y = a(x - h)^2 + k$ is
+* $(h, k)$ :: The square is zero when $x = h$.
+- $(-h, k)$ :: The sign inside the bracket flips.
+- $(k, h)$ :: The coordinates are swapped.
+- $(a, k)$ :: $a$ sets the shape only.
+>> $(x - h)^2 = 0$ at $x = h$ || Find where the square is zero.
+@@mcq Key idea
+What is the vertex of $y = (x + 6)^2$?
+* $(-6, 0)$ :: $x + 6 = 0$ at $x = -6$.
+- $(6, 0)$ :: The graph moves left, not right.
+- $(0, 6)$ :: That is $x^2 + 6$.
+- $(0, 36)$ :: That is the $y$-intercept.
+>> $x + 6 = 0$ || Set the bracket to zero.
+?? (-6+6)**2==0
+@@mcq Conclusion
+$y = -(x - 5)^2 + 3$ has
+* a maximum value of $3$ at $x = 5$ :: It opens downward.
+- a minimum value of $3$ at $x = 5$ :: A negative leading sign opens it downward.
+- a maximum value of $5$ at $x = 3$ :: The coordinates are swapped.
+- a minimum value of $-5$ :: The vertex is $(5, 3)$.
+>> $-(x-5)^2 \le 0$ || The squared term can only lower $y$.
+@@frq Basic | Read the vertex
+(a) [2] Give the vertex and axis of symmetry of $y = (x - 4)^2 - 7$.
+>> $(4, -7)$ || Read $h$ and $k$. || A1
+>> $x = 4$ || The axis passes through the vertex. || A1
+= $(4, -7)$, $x = 4$
+?? (4-4)**2-7==-7
+@@frq On-level | Describe the change
+(a) [3] Describe how to get $y = -2(x + 1)^2 + 5$ from $y = x^2$.
+>> Reflect in the $x$-axis and stretch by $2$ || Read $a = -2$. || A1
+>> Shift left $1$ || Read $x + 1$. || A1
+>> Shift up $5$ || Read $+5$. || A1
+= Reflect, stretch $2$, left $1$, up $5$
+?? -2*(-1+1)**2+5==5
+(b) [2] Find the $y$-intercept.
+>> $y = -2(0 + 1)^2 + 5$ || Set $x = 0$. || M1
+>> $3$ || Work out the value. || A1
+= $3$
+?? -2*1+5==3
+@@frq Advanced | Write the equation
+(a) [3] A parabola has vertex $(2, -3)$ and passes through $(4, 5)$. Write its equation.
+>> $y = a(x - 2)^2 - 3$ || Use the vertex form. || M1
+>> $5 = 4a - 3$, so $a = 2$ || Substitute the point. || M1
+>> $y = 2(x - 2)^2 - 3$ || Write the equation. || A1
+= $y = 2(x - 2)^2 - 3$
+?? 2*(4-2)**2-3==5
+(b) [2] Find another point on it with $y = 5$.
+>> By symmetry, $x = 2 - 2$ || Reflect in the axis $x = 2$. || M1
+>> $(0, 5)$ || Write the point. || A1
+= $(0, 5)$
+?? 2*(0-2)**2-3==5
+
+@@page 5 | Graphing y = ax² + bx + c | Graphing $y = ax^2 + bx + c$ | 3 | Quadratic graphs | C
+Find the axis of symmetry, the vertex and the intercepts from standard form.
+@@mcq First step
+The axis of symmetry of $y = ax^2 + bx + c$ is
+* $x = -\dfrac{b}{2a}$ :: It is halfway between the zeros.
+- $x = \dfrac{b}{2a}$ :: The sign is negative.
+- $x = -\dfrac{b}{a}$ :: Divide by $2a$.
+- $x = c$ :: $c$ is the $y$-intercept.
+>> $x = -\dfrac{b}{2a}$ || Recall the axis formula.
+@@mcq Key idea
+What is the $y$-intercept of $y = -3x^2 + 12x - 7$?
+* $-7$ :: Set $x = 0$.
+- $12$ :: That is $b$.
+- $7$ :: The sign stays with the term.
+- $-3$ :: That is $a$.
+>> $y(0) = -7$ || Substitute $x = 0$.
+?? -3*0+12*0-7==-7
+@@mcq Common mistake
+For $y = x^2 - 4x - 3$, a student finds the axis $x = -2$. What went wrong?
+* The sign: $x = -\dfrac{-4}{2} = 2$ :: $b$ is $-4$.
+- They should use $c$ :: $c$ does not set the axis.
+- The axis is $x = 4$ :: Divide by $2a$.
+- Nothing is wrong :: $-\tfrac{b}{2a}$ is $+2$.
+>> $-\dfrac{b}{2a} = -\dfrac{-4}{2(1)} = 2$ || Substitute $b$ with its sign.
+?? -R(-4,2)==2
+@@frq Basic | Vertex
+Let $y = x^2 - 6x + 5$.
+(a) [3] Find the axis of symmetry and the vertex.
+>> $x = -\dfrac{-6}{2} = 3$ || Use $x = -\tfrac{b}{2a}$. || M1
+>> $y = 9 - 18 + 5 = -4$ || Put $x = 3$ into the rule. || M1
+>> Vertex $(3, -4)$ || Write the point. || A1
+= $x = 3$, $(3, -4)$
+?? 9-18+5==-4
+@@frq On-level | Key features
+Let $y = -2x^2 + 8x - 3$.
+(a) [3] Find the vertex and say whether it is a maximum or minimum.
+>> $x = -\dfrac{8}{2(-2)} = 2$ || Use the axis formula. || M1
+>> $y = -8 + 16 - 3 = 5$ || Substitute $x = 2$. || M1
+>> $(2, 5)$, a maximum || Since $a < 0$. || A1
+= Maximum $(2, 5)$
+?? -2*4+16-3==5
+(b) [2] State the domain and range.
+>> Domain: all real numbers || Every $x$ can be used. || A1
+>> Range: $y \le 5$ || The maximum is $5$. || A1
+= All reals, $y \le 5$
+?? -2*0+0-3<=5
+@@frq Advanced | A basketball
+A ball's height in meters after $t$ seconds is $h = -5t^2 + 12t + 2$.
+(a) [3] Find the greatest height.
+>> $t = -\dfrac{12}{2(-5)} = 1.2$ || Use the axis formula. || M1
+>> $h = -5(1.44) + 12(1.2) + 2$ || Substitute $t = 1.2$. || M1
+>> $9.2$ m || Work out the value. || A1
+= $9.2$ m
+?? near(-5*1.44+12*1.2+2,9.2)
+(b) [2] When is it at height $2$ m again?
+>> $-5t^2 + 12t = 0$ || Set $h = 2$ and subtract $2$. || M1
+>> $t = 2.4$ s || Factor $t(12 - 5t) = 0$. || A1
+= $2.4$ s
+?? near(-5*2.4**2+12*2.4+2,2)
+
+@@page 6 | Linear, exponential and quadratic | Comparing linear, exponential and quadratic functions | 5,f6.5 | Modeling | C
+Use differences and ratios to choose a model for a table.
+@@mcq Key idea
+For equally spaced $x$, a quadratic table has
+* constant second differences :: The differences of the differences are equal.
+- constant first differences :: That is linear.
+- constant ratios :: That is exponential.
+- no pattern :: There is a clear one.
+>> Second differences constant || Recall the three tests.
+@@mcq First step
+Which model fits $3, 9, 27, 81$?
+* exponential :: Each term is $3$ times the one before.
+- linear :: The differences are $6, 18, 54$.
+- quadratic :: The second differences are not constant.
+- none :: The ratio is constant.
+>> $\dfrac{9}{3} = \dfrac{27}{9} = 3$ || Check the ratios.
+?? R(9,3)==R(27,9)==R(81,27)
+@@mcq Conclusion
+For large $x$, which grows fastest: $100x$, $x^2$ or $2^x$?
+* $2^x$ :: Exponential growth passes any line or parabola.
+- $100x$ :: It is ahead only for small $x$.
+- $x^2$ :: It is passed by $2^x$.
+- they are equal :: Their growth differs.
+>> $2^{20} > 100(20)$ and $20^2$ || Test a large value.
+?? 2**20>100*20 and 2**20>20**2
+@@frq Basic | Which type
+| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4 ¦ 5
+| $y$ ¦ 3 ¦ 12 ¦ 27 ¦ 48 ¦ 75
+
+(a) [2] Is the table linear, exponential or quadratic?
+>> Differences $9, 15, 21, 27$, second differences $6$ || Find first and second differences. || M1
+>> Quadratic || Constant second differences. || A1
+= Quadratic
+?? [12-3,27-12,48-27,75-48]==[9,15,21,27]
+(b) [2] Write its rule.
+>> $y = ax^2$ with $3 = a(1)^2$ || Test the form $ax^2$. || M1
+>> $y = 3x^2$ || Check: $3(5)^2 = 75$. || A1
+= $y = 3x^2$
+?? [3*x*x for x in [1,2,3,4,5]]==[3,12,27,48,75]
+@@frq On-level | Model and predict
+| $w$ ¦ 1 ¦ 2 ¦ 3 ¦ 4
+| $d$ ¦ 2.5 ¦ 10 ¦ 22.5 ¦ 40
+
+(a) [3] Write a rule for $d$ and predict $d$ when $w = 6$.
+>> Second differences $5$, so quadratic || Find the differences. || M1
+>> $d = 2.5w^2$ || Use $d(1) = 2.5$. || A1
+>> $d(6) = 90$ || Substitute $w = 6$. || A1
+= $d = 2.5w^2$, $90$
+?? near(2.5*36,90) and near(2.5*16,40)
+@@frq Advanced | Choose between two
+Offer A pays $1000$ baht per week. Offer B pays $2^{w}$ baht in week $w$.
+(a) [2] Write the type of each pattern.
+>> A: the total is linear || A constant amount is added. || A1
+>> B: the weekly pay is exponential || It doubles each week. || A1
+= Linear and exponential
+?? 2**3==8
+(b) [3] In which week does B's weekly pay first pass A's?
+>> $2^9 = 512$ and $2^{10} = 1024$ || Test powers of $2$. || M1
+>> $1024 > 1000$ || Compare with A. || M1
+>> Week $10$ || The first week above $1000$. || A1
+= Week $10$
+?? 2**9<1000<2**10

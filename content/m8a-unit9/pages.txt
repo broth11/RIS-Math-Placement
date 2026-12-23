@@ -1,0 +1,267 @@
+@@page 1 | Solving by graphing | Solving quadratic equations by graphing | f8.5 | Solving quadratics | C
+The solutions of $ax^2 + bx + c = 0$ are the $x$-intercepts of the graph.
+@@mcq Definition
+The real solutions of $x^2 - 4 = 0$ are shown on the graph of $y = x^2 - 4$ as
+* the $x$-intercepts :: There $y = 0$.
+- the $y$-intercept :: That is where $x = 0$.
+- the vertex :: The vertex is the turning point.
+- the axis of symmetry :: That is a line, not a solution.
+>> $y = 0$ on the $x$-axis || Link the equation with the graph.
+@@mcq Key idea
+A parabola opens upward with vertex $(1, 2)$. How many real solutions does $y = 0$ have?
+* none :: The whole graph is above the $x$-axis.
+- one :: That needs the vertex on the axis.
+- two :: That needs the vertex below the axis.
+- infinitely many :: A parabola meets a line at most twice.
+>> Lowest $y$ is $2 > 0$ || Compare the vertex with the axis.
+@@mcq Common mistake
+To solve $x^2 = 3x + 4$ by graphing, a student graphs only $y = x^2$. What is missing?
+* The line $y = 3x + 4$, or rearrange to $y = x^2 - 3x - 4$ :: Both sides are needed.
+- The point $(0, 4)$ only :: A line is needed.
+- The solution is the vertex :: The vertex of $x^2$ is $(0,0)$.
+- Nothing is missing :: Then there is nothing to compare.
+>> $x^2 - 3x - 4 = 0$ || Write in standard form first.
+?? expand((x-4)*(x+1))==x**2-3*x-4
+@@frq Basic | Read the graph
+
+[[plot -5 5 -8 7 | 1,-1,-6 | @ -2,0 3,0]]
+
+The graph is $y = x^2 - x - 6$.
+(a) [2] Solve $x^2 - x - 6 = 0$.
+>> $x$-intercepts $-2$ and $3$ || Read where the graph meets the $x$-axis. || M1
+>> $x = -2, 3$ || State both. || A1
+= $x = -2, 3$
+?? 4+2-6==0 and 9-3-6==0
+@@frq On-level | Rearrange first
+(a) [3] Solve $x^2 + 6x - 7 = 0$ and give the vertex of the related graph.
+>> $(x + 7)(x - 1) = 0$, so $x = -7, 1$ || Factor to find the intercepts. || M1
+>> Axis $x = -3$ || Take the midpoint of the zeros. || M1
+>> Vertex $(-3, -16)$ || Put $x = -3$ into the rule. || A1
+= $x = -7, 1$; $(-3, -16)$
+?? 9-18-7==-16
+@@frq Advanced | How many solutions
+(a) [3] For which values of $k$ does $x^2 - 6x + k = 0$ have exactly one, two, or no real solutions?
+>> $x^2 - 6x + k = (x - 3)^2 + k - 9$ || Write in vertex form. || M1
+>> Vertex height $k - 9$: one solution when $k = 9$ || The vertex touches the axis. || A1
+>> Two when $k < 9$, none when $k > 9$ || The graph opens upward. || A1
+= $k = 9$; $k < 9$; $k > 9$
+?? expand((x-3)**2-9)==x**2-6*x
+(b) [1] What are the solutions when $k = 5$?
+>> $x = 1, 5$ || Factor $(x - 1)(x - 5)$. || A1
+= $1, 5$
+?? 1-6+5==0 and 25-30+5==0
+
+@@page 2 | Solving with square roots | Solving quadratic equations using square roots | 1,f6.1 | Solving quadratics | C
+Isolate the square and take both square roots.
+@@mcq First step
+To solve $5x^2 - 45 = 0$,
+* add $45$ and divide by $5$ to get $x^2 = 9$ :: Isolate the square first.
+- take the square root of $5x^2 - 45$ :: The square is not alone.
+- divide by $x$ :: That loses solutions.
+- subtract $45$ :: Add $45$ to undo $-45$.
+>> $x^2 = 9$, $x = \pm 3$ || Isolate, then take both roots.
+?? 5*9-45==0
+@@mcq Key idea
+How many real solutions does $9x^2 + 4 = 0$ have?
+* none :: $x^2 = -\tfrac49$ is impossible for real numbers.
+- one :: A square is never negative.
+- two :: There is no real square root of a negative.
+- infinitely many :: Only two at most.
+>> $x^2 = -\dfrac49$ || Isolate the square.
+@@mcq Common mistake
+A student solves $(x + 3)^2 = 64$ and gets $x = 5$ only. What is missing?
+* The negative root: $x + 3 = -8$, so $x = -11$ :: Both $8$ and $-8$ square to $64$.
+- The answer $x = 61$ :: Take the square root first.
+- The value $x = -5$ :: $-5 + 3 = -2$.
+- Nothing :: There are two solutions.
+>> $x + 3 = \pm 8$ || Take both roots.
+?? (5+3)**2==64 and (-11+3)**2==64
+@@frq Basic | Isolate and root
+(a) [2] Solve $x^2 = 49$.
+>> $x = \pm\sqrt{49}$ || Take both square roots. || M1
+>> $x = \pm 7$ || Evaluate the root. || A1
+= $x = \pm 7$
+?? 7**2==49
+@@frq On-level | Bracket squared
+(a) [3] Solve $2(x - 1)^2 = 50$.
+>> $(x - 1)^2 = 25$ || Divide by $2$. || M1
+>> $x - 1 = \pm 5$ || Take both roots. || M1
+>> $x = 6$ or $x = -4$ || Add $1$. || A1
+= $x = 6, -4$
+?? 2*(6-1)**2==50 and 2*(-4-1)**2==50
+@@frq Advanced | A garden bed
+A garden bed has sides $(x - 2)$ m and $(x + 2)$ m and area $32$ m².
+(a) [3] Find the dimensions.
+>> $(x - 2)(x + 2) = x^2 - 4$ || Multiply the sides. || M1
+>> $x^2 = 36$, so $x = 6$ || Set equal to $32$; take the positive root. || M1
+>> $4$ m by $8$ m || Put $x = 6$ into each side. || A1
+= $4 \times 8$ m
+?? 4*8==32
+(b) [2] Solve $(2x + 1)^2 = 18$ exactly.
+>> $2x + 1 = \pm 3\sqrt2$ || Take both roots and simplify. || M1
+>> $x = \dfrac{-1 \pm 3\sqrt2}{2}$ || Subtract $1$ and halve. || A1
+= $\dfrac{-1 \pm 3\sqrt2}{2}$
+?? simplify((2*((-1+3*sqrt(2))/2)+1)**2-18)==0
+
+@@page 3 | Completing the square | Solving quadratic equations by completing the square | 2,f7.4 | Solving quadratics | C
+Make a perfect square, then take square roots.
+@@mcq First step
+To complete the square for $x^2 + 8x$, you add
+* $16$ :: Half of $8$ is $4$, and $4^2 = 16$.
+- $8$ :: Halve $b$ before squaring.
+- $64$ :: Halve first.
+- $4$ :: Square the half.
+>> $\left(\dfrac{8}{2}\right)^2 = 16$ || Halve, then square.
+?? (R(8,2))**2==16
+@@mcq Key idea
+Which $b$ makes $x^2 + bx + 81$ a perfect square?
+* $18$ or $-18$ :: $(x \pm 9)^2 = x^2 \pm 18x + 81$.
+- $9$ only :: The middle term is twice $9$.
+- $81$ :: The constant is $9^2$.
+- $162$ :: Twice $9$, not twice $81$.
+>> $b = \pm 2\sqrt{81}$ || Use the square pattern.
+?? expand((x+9)**2)==x**2+18*x+81
+@@mcq Common mistake
+A student writes $x^2 + 6x = 7$ as $(x + 3)^2 = 7$. What is wrong?
+* The $9$ added on the left must be added on the right: $(x + 3)^2 = 16$ :: Keep the equation balanced.
+- The bracket should be $(x + 6)^2$ :: Use half of $6$.
+- The $7$ should be subtracted from $9$ :: Add $9$ to both sides.
+- Nothing is wrong :: $(x+3)^2$ equals $x^2 + 6x + 9$.
+>> $x^2 + 6x + 9 = 16$ || Add to both sides.
+?? expand((x+3)**2)-9==x**2+6*x
+@@frq Basic | Even middle term
+(a) [3] Solve $x^2 + 2x = 15$ by completing the square.
+>> $x^2 + 2x + 1 = 16$ || Add $1$ to both sides. || M1
+>> $(x + 1)^2 = 16$, so $x + 1 = \pm 4$ || Write as a square and take roots. || M1
+>> $x = 3$ or $x = -5$ || Subtract $1$. || A1
+= $x = 3, -5$
+?? 9+6==15 and 25-10==15
+@@frq On-level | Surd answers
+(a) [4] Solve $x^2 - 8x + 11 = 0$.
+>> $x^2 - 8x = -11$ || Move the constant. || M1
+>> $(x - 4)^2 = 5$ || Add $16$ to both sides. || M1
+>> $x - 4 = \pm\sqrt5$ || Take both roots. || A1
+>> $x = 4 \pm \sqrt5$ || Add $4$. || A1
+= $4 \pm \sqrt5$
+?? simplify((4+sqrt(5))**2-8*(4+sqrt(5))+11)==0
+@@frq Advanced | Leading coefficient
+(a) [4] Solve $3x^2 + 18x - 48 = 0$ by completing the square.
+>> $x^2 + 6x = 16$ || Divide by $3$ and move the constant. || M1
+>> $(x + 3)^2 = 25$ || Add $9$ to both sides. || M1
+>> $x + 3 = \pm 5$ || Take both roots. || A1
+>> $x = 2$ or $x = -8$ || Subtract $3$. || A1
+= $x = 2, -8$
+?? 12+36-48==0 and 192-144-48==0
+(b) [2] Find the minimum value of $x^2 + 5x + 1$.
+>> $\left(x + \dfrac52\right)^2 - \dfrac{21}{4}$ || Complete the square. || M1
+>> Minimum $-\dfrac{21}{4}$ || The square is at least $0$. || A1
+= $-\tfrac{21}{4}$
+?? expand((x+R(5,2))**2-R(21,4))==x**2+5*x+1
+
+@@page 4 | The quadratic formula | Solving quadratic equations using the quadratic formula | 3 | Solving quadratics | C
+Solve any quadratic and use the discriminant to count solutions.
+@@mcq Definition
+The quadratic formula for $ax^2 + bx + c = 0$ is
+* $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ :: The whole numerator is over $2a$.
+- $x = -b \pm \dfrac{\sqrt{b^2 - 4ac}}{2a}$ :: $-b$ is over $2a$ too.
+- $x = \dfrac{b \pm \sqrt{b^2 - 4ac}}{2a}$ :: The sign of $b$ is negative.
+- $x = \dfrac{-b \pm \sqrt{b^2 + 4ac}}{2a}$ :: The sign is minus $4ac$.
+>> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ || Recall the formula.
+@@mcq Key idea
+If $b^2 - 4ac < 0$, the equation has
+* no real solutions :: A negative number has no real square root.
+- one solution :: That is when the discriminant is $0$.
+- two solutions :: That needs a positive discriminant.
+- infinitely many :: A quadratic has at most two.
+>> $\sqrt{\text{negative}}$ is not real || Look under the root.
+@@mcq Common mistake
+For $x^2 - 5x - 9 = -3$, a student uses $c = -9$. What is wrong?
+* First move $-3$: $x^2 - 5x - 6 = 0$, so $c = -6$ :: The equation must equal $0$.
+- $c$ is $+9$ :: The sign stays with the term.
+- $b$ is $5$ :: $b = -5$.
+- Nothing is wrong :: The right side is not zero.
+>> $x^2 - 5x - 6 = 0$ || Make one side zero.
+?? expand(x**2-5*x-9-(-3))==x**2-5*x-6
+@@frq Basic | Use the formula
+(a) [3] Solve $2x^2 + 7x + 5 = 0$.
+>> $x = \dfrac{-7 \pm \sqrt{49 - 40}}{4}$ || Substitute $a = 2$, $b = 7$, $c = 5$. || M1
+>> $x = \dfrac{-7 \pm 3}{4}$ || Simplify the root. || M1
+>> $x = -1$ or $x = -\dfrac52$ || Work out both values. || A1
+= $x = -1, -\tfrac52$
+?? 2-7+5==0 and 2*R(25,4)-R(35,2)+5==0
+@@frq On-level | Exact answers
+(a) [3] Solve $5x^2 - 8x = -3$.
+>> $5x^2 - 8x + 3 = 0$ || Move $-3$ to the left. || M1
+>> $x = \dfrac{8 \pm \sqrt{64 - 60}}{10}$ || Put the values into the quadratic formula. || M1
+>> $x = 1$ or $x = \dfrac35$ || Work out both values. || A1
+= $x = 1, \tfrac35$
+?? 5-8+3==0 and 5*R(9,25)-R(24,5)+3==0
+(b) [2] How many real solutions has $x^2 - 5x + 8 = 0$?
+>> $25 - 32 = -7 < 0$ || Find the discriminant. || M1
+>> None || A negative discriminant gives no real roots. || A1
+= None
+?? 25-32<0
+@@frq Advanced | A batted ball
+A ball's height in feet after $t$ seconds is $h = -16t^2 + 48t + 5$.
+(a) [3] How long is it in the air?
+>> $0 = -16t^2 + 48t + 5$ || Set $h = 0$. || M1
+>> $t = \dfrac{-48 \pm \sqrt{2304 + 320}}{-32}$ || Put the values into the quadratic formula. || M1
+>> $t \approx 3.10$ s || Take the positive value. || A1
+= About $3.10$ s
+?? abs((-48-sqrt(2624))/(-32)-3.10)<0.01
+(b) [2] For which $k$ does $x^2 + kx + 9 = 0$ have exactly one solution?
+>> $k^2 - 36 = 0$ || Set the discriminant to $0$. || M1
+>> $k = \pm 6$ || Take both roots. || A1
+= $k = \pm 6$
+?? 6**2-36==0
+
+@@page 5 | Linear and quadratic systems | Solving systems of linear and quadratic equations | 4,f4.2 | Solving quadratics | C
+Substitute the line into the parabola and solve.
+@@mcq Key idea
+A line and a parabola can meet in
+* $0$, $1$ or $2$ points :: Substituting gives a quadratic.
+- exactly $2$ points :: The line may miss the parabola.
+- at most $1$ point :: A line can cross twice.
+- any number of points :: A quadratic has at most two roots.
+>> A quadratic has $0$, $1$ or $2$ real roots || Think about the substituted equation.
+@@mcq First step
+For $y = x^2$ and $y = 5x + 24$, first
+* set $x^2 = 5x + 24$ :: Both equal $y$.
+- add the two equations :: That keeps both variables.
+- set $x = 0$ :: That finds intercepts only.
+- multiply the equations :: This is not needed.
+>> $x^2 - 5x - 24 = 0$ || Set the expressions equal.
+?? expand((x-8)*(x+3))==x**2-5*x-24
+@@mcq Common mistake
+A student solves a system and gives only $x = -3$ and $x = 8$. What is missing?
+* The $y$-values: each solution is a point :: Put each $x$ into one equation.
+- A third $x$ :: A quadratic has two roots.
+- The vertex :: That is not a solution.
+- Nothing :: A system needs pairs.
+>> Solutions are $(x, y)$ || Find $y$ for each $x$.
+@@frq Basic | Substitute
+(a) [3] Solve $y = x^2$ and $y = x + 6$.
+>> $x^2 - x - 6 = 0$ || Set the expressions equal. || M1
+>> $x = 3$ or $x = -2$ || Write the left side as two brackets. || M1
+>> $(3, 9)$ and $(-2, 4)$ || Find each $y$. || A1
+= $(3, 9)$, $(-2, 4)$
+?? 9==3+6 and 4==-2+6
+@@frq On-level | Rearrange
+(a) [3] Solve $y = x + 3$ and $y = x^2 - 2x - 7$.
+>> $x^2 - 3x - 10 = 0$ || Set equal and collect. || M1
+>> $x = 5$ or $x = -2$ || Write the left side as two brackets. || M1
+>> $(5, 8)$ and $(-2, 1)$ || Use the line for $y$. || A1
+= $(5, 8)$, $(-2, 1)$
+?? 25-10-7==8 and 4+4-7==1
+@@frq Advanced | Tangent
+(a) [3] Show that $y = 2x - 1$ meets $y = x^2$ at exactly one point.
+>> $x^2 - 2x + 1 = 0$ || Set equal and collect. || M1
+>> $(x - 1)^2 = 0$, so $x = 1$ only || Factor the perfect square. || M1
+>> One point, $(1, 1)$ || Put $x = 1$ into the line. || R1
+= Shown: $(1, 1)$
+?? 1==2-1
+(b) [2] For which $c$ does $y = 2x + c$ miss $y = x^2$?
+>> $x^2 - 2x - c = 0$ with $4 + 4c < 0$ || Use the discriminant. || M1
+>> $c < -1$ || Solve the inequality. || A1
+= $c < -1$
+?? 4+4*(-2)<0

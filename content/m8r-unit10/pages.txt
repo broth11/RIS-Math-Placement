@@ -1,0 +1,105 @@
+@@page 1 | Exponents and powers | Exponents; product of powers property | | Exponents | NC
+Read powers and use the product and power rules.
+@@shared exp-product
+@@mcq Power of a product
+What is $(3x^2)^3$?
+* $27x^6$ :: Raise each factor to the power $3$.
+- $3x^6$ :: The $3$ is raised to the power too.
+- $9x^5$ :: Multiply the exponents, and $3^3 = 27$.
+- $27x^5$ :: A power of a power multiplies the exponents.
+>> $(3x^2)^3 = 3^3 \cdot x^{2 \cdot 3} = 27x^6$ || Raise each factor to the power.
+?? expand((3*x**2)**3)==27*x**6
+@@frq Advanced | Powers of powers
+(a) [3] Simplify $(2x^2)^3 \cdot x$.
+>> $(2x^2)^3 = 8x^6$ || Raise each factor to the power $3$. || M1
+>> $8x^6 \cdot x = 8x^{6+1}$ || Add the exponents of $x$. || M1
+>> $8x^7$ || Write the single power. || A1
+= $8x^7$
+?? expand((2*x**2)**3*x)==8*x**7
+(b) [2] Which is larger, $2^5$ or $5^2$?
+>> $2^5 = 32$ and $5^2 = 25$ || Work out both. || M1
+>> $2^5$ || Compare. || A1
+= $2^5$
+?? 2**5>5**2
+
+@@page 2 | Quotients, zero and negative exponents | Quotient of powers property; zero and negative exponents | 1 | Exponents | NC
+Divide powers and give meaning to zero and negative exponents.
+@@shared exp-quotient
+@@frq Advanced | Mix the rules
+(a) [3] Simplify $\dfrac{4^5 \cdot 4^{-2}}{4^4}$ and write it as a fraction.
+>> $4^5 \cdot 4^{-2} = 4^3$ || Add the exponents on top. || M1
+>> $\dfrac{4^3}{4^4} = 4^{-1}$ || Subtract the exponents. || M1
+>> $\dfrac14$ || Write a positive exponent. || A1
+= $\dfrac14$
+?? R(4**5,4**2*4**4)==R(1,4)
+(b) [2] Order $3^{-2}$, $3^0$ and $2^{-3}$ from smallest.
+>> $3^{-2} = \tfrac19$, $3^0 = 1$, $2^{-3} = \tfrac18$ || Evaluate each. || M1
+>> $3^{-2}, 2^{-3}, 3^0$ || Compare the values. || A1
+= $3^{-2}, 2^{-3}, 3^0$
+?? R(1,9)<R(1,8)<1
+
+@@page 3 | Scientific notation | Reading and writing scientific notation | 2 | Exponents | C
+Write very large and very small numbers as $a \times 10^n$, and compare them.
+@@mcq Definition
+Which number is written in scientific notation?
+* $4.7 \times 10^5$ :: The first number is at least $1$ and less than $10$.
+- $47 \times 10^4$ :: $47$ is not less than $10$.
+- $0.47 \times 10^6$ :: $0.47$ is less than $1$.
+- $4.7 \times 5^{10}$ :: The base must be $10$.
+>> $1 \le 4.7 < 10$ with base $10$ || Check both conditions.
+@@mcq Key idea
+What is $0.00052$ in scientific notation?
+* $5.2 \times 10^{-4}$ :: Move the point four places.
+- $5.2 \times 10^4$ :: A small number has a negative exponent.
+- $52 \times 10^{-5}$ :: $52$ is not less than $10$.
+- $5.2 \times 10^{-3}$ :: That is $0.0052$.
+>> $0.00052 = 5.2 \times 10^{-4}$ || Count the places the point moves.
+?? near(5.2e-4,0.00052)
+@@mcq Common mistake
+A student says $4 \times 10^6 + 3 \times 10^6 = 7 \times 10^{12}$. What is wrong?
+* Add the front numbers and keep the power: $7 \times 10^6$ :: $4000000 + 3000000 = 7000000$.
+- Multiply the front numbers :: This is for multiplication.
+- Add the exponents and the numbers :: Exponents add only when multiplying.
+- Nothing is wrong :: $7 \times 10^{12}$ is far too large.
+>> $4000000 + 3000000 = 7000000$ || Write the numbers out to check.
+?? 4*10**6+3*10**6==7*10**6
+@@frq Basic | Convert
+(a) [1] Write $36{,}000$ in scientific notation.
+>> $3.6 \times 10^4$ || Move the point four places left. || A1
+= $3.6 \times 10^4$
+?? 36*1000==36000
+(b) [1] Write $2.08 \times 10^{-3}$ in standard form.
+>> $0.00208$ || Move the point three places left. || A1
+= $0.00208$
+?? near(2.08e-3,0.00208)
+(c) [2] Order $7 \times 10^{-3}$, $2 \times 10^{-2}$ and $9 \times 10^{-4}$ from smallest.
+>> Compare the powers of $10$ first || The smaller the exponent, the smaller the number. || M1
+>> $9 \times 10^{-4}, 7 \times 10^{-3}, 2 \times 10^{-2}$ || Arrange by exponent. || A1
+= $9 \times 10^{-4}, 7 \times 10^{-3}, 2 \times 10^{-2}$
+?? 9e-4<7e-3<2e-2
+@@frq On-level | Multiply
+(a) [3] Work out $(4 \times 10^3)(5 \times 10^6)$ in scientific notation.
+>> $4 \times 5 = 20$ and $10^3 \cdot 10^6 = 10^9$ || Multiply the numbers and the powers. || M1
+>> $20 \times 10^9$ || Put them together. || M1
+>> $2 \times 10^{10}$ || Move the point so the first number is below $10$. || A1
+= $2 \times 10^{10}$
+?? 4*10**3*5*10**6==2*10**10
+(b) [3] A school uses $3 \times 10^5$ sheets of paper in a year of $2 \times 10^2$ school days. How many per day?
+>> $\dfrac{3 \times 10^5}{2 \times 10^2}$ || Divide the sheets by the days. || M1
+>> $1.5 \times 10^3$ || Divide the numbers and subtract the exponents. || M1
+>> $1500$ sheets || Write in standard form. || A1
+= $1500$
+?? R(3*10**5,2*10**2)==1500
+@@frq Advanced | How many times bigger
+A cell is $2.4 \times 10^{-5}$ m wide. A grain of sand is $6 \times 10^{-4}$ m wide.
+(a) [3] How many times wider is the grain than the cell?
+>> $\dfrac{6 \times 10^{-4}}{2.4 \times 10^{-5}}$ || Divide the larger by the smaller. || M1
+>> $2.5 \times 10^{1}$ || Divide the numbers and subtract the exponents. || M1
+>> $25$ times || Write the number. || A1
+= $25$ times
+?? near((6e-4)/(2.4e-5),25)
+(b) [2] Write the sum $6 \times 10^{-4} + 2.4 \times 10^{-5}$ in scientific notation.
+>> $60 \times 10^{-5} + 2.4 \times 10^{-5}$ || Write both with the same power. || M1
+>> $6.24 \times 10^{-4}$ || Add, then adjust. || A1
+= $6.24 \times 10^{-4}$
+?? near(6e-4+2.4e-5, 6.24e-4, 1e-9)

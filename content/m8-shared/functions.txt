@@ -1,0 +1,106 @@
+@@bank fn-linear
+@@mcq Key idea
+Which equation is a nonlinear function?
+* $y = x^2 + 1$ :: The power of $x$ is $2$.
+- $y = 3x - 7$ :: This has the form $mx + b$.
+- $y = \dfrac{x}{4} + 2$ :: This has slope $\tfrac14$.
+- $2x + y = 9$ :: This is $y = -2x + 9$.
+>> $x^2$ gives a curve || A linear function has $x$ to the first power only.
+@@mcq Conclusion
+A table has $y$ values $2, 5, 8, 11$ for $x = 1, 2, 3, 4$. The function is
+* linear, because $y$ goes up by $3$ each time :: A constant rate of change.
+- nonlinear, because $y$ is not equal to $x$ :: Linear does not mean $y = x$.
+- nonlinear, because $y$ does not start at $0$ :: A line can start anywhere.
+- linear, because $x$ goes up by $1$ :: The change in $y$ must be constant too.
+>> $5 - 2 = 8 - 5 = 11 - 8 = 3$ || Check the change in $y$.
+?? 5-2==8-5==11-8
+@@mcq Common mistake
+A table has $x = 1, 2, 4$ and $y = 4, 7, 13$. A student says it is nonlinear because $y$ goes up by $3$ then $6$. What is wrong?
+* The changes in $x$ are not equal, so compare rates :: $\dfrac{3}{1} = \dfrac{6}{2} = 3$, so it is linear.
+- The changes in $y$ should be multiplied :: Rate is change in $y$ over change in $x$.
+- Only the first two rows matter :: All rows must fit.
+- Nothing is wrong :: The rate is constant.
+>> $\dfrac{7 - 4}{2 - 1} = 3$ and $\dfrac{13 - 7}{4 - 2} = 3$ || Divide each change in $y$ by the change in $x$.
+?? (7-4)/1==(13-7)/2
+@@frq Basic | Linear or not
+Say whether each is linear.
+(a) [2] $y = 5 - 2x$
+>> It has the form $y = mx + b$ with $m = -2$ || Rewrite as $y = -2x + 5$. || M1
+>> Linear || The power of $x$ is $1$. || A1
+= Linear
+?? expand(5-2*x)==-2*x+5
+(b) [2] $x = 1, 2, 3$ and $y = 1, 4, 9$
+>> Changes in $y$: $3$, then $5$ || Find the differences. || M1
+>> Nonlinear || The changes are not equal. || A1
+= Nonlinear
+?? 4-1!=9-4
+@@frq On-level | Compare two plans
+Plan P: the cost is $c = 40 + 10n$. Plan Q: the cost is shown in the table.
+
+| $n$ ¦ 0 ¦ 2 ¦ 4 ¦ 6
+| Q cost ¦ 20 ¦ 50 ¦ 80 ¦ 110
+
+(a) [2] Is Plan Q linear? Explain.
+>> Changes: $30$ for every $2$ months || Find the change in cost for each step of $n$. || M1
+>> Linear, with rate $15$ || The rate of change is constant. || R1
+= Linear
+?? (50-20)/2==(110-80)/2==15
+(b) [3] Which plan costs less for $n = 8$?
+>> Q: $c = 20 + 15n$ || The rate is $15$ and the start is $20$. || M1
+>> $P = 40 + 10(8) = 120$ and $Q = 20 + 15(8) = 140$ || Substitute $n = 8$ into each. || A1
+>> Plan P is cheaper || Compare $120$ with $140$. || A1
+= Plan P
+?? 40+10*8==120 and 20+15*8==140
+
+@@bank fn-table
+@@mcq Key idea
+A linear function has $f$ values $7$ at $x = 0$ and $13$ at $x = 3$. What is its rate of change?
+* $2$ :: $\dfrac{13 - 7}{3} = 2$.
+- $6$ :: Divide the change in $y$ by the change in $x$.
+- $3$ :: This is the change in $x$.
+- $7$ :: This is the starting value.
+>> $\dfrac{13 - 7}{3 - 0} = 2$ || Use change in $y$ over change in $x$.
+?? (13-7)/3==2
+@@mcq Definition
+For a linear function written as $y = mx + b$, the starting value is
+* $b$, the value when $x = 0$ :: The graph crosses the $y$-axis at $b$.
+- $m$, the rate of change :: That is the slope.
+- the value of $x$ when $y = 0$ :: That is the $x$-intercept.
+- the first value listed in a table :: It is the start only when $x = 0$.
+>> $x = 0$ gives $y = b$ || Read the value at zero.
+@@mcq First step
+To write a linear function from the table $x = 2, 3, 4$ and $y = 9, 13, 17$, what should you find first?
+* The change in $y$ for each step of $x$ :: This is the slope $4$.
+- The sum of the $y$ values :: A sum is not used.
+- The $y$ value at $x = 2$ as the intercept :: $x = 2$ is not $0$.
+- The average of the $x$ values :: It is not needed.
+>> $13 - 9 = 4$, so $m = 4$ || Find the slope.
+>> $9 = 4(2) + b$, so $b = 1$ || Then find the intercept.
+?? 4*2+1==9
+@@frq Basic | Write the rule
+The table shows a linear function.
+
+| $x$ ¦ 0 ¦ 1 ¦ 2 ¦ 3
+| $y$ ¦ 5 ¦ 8 ¦ 11 ¦ 14
+
+(a) [3] Write the function.
+>> Change in $y$: $3$ each step || Find the rate of change. || M1
+>> $b = 5$ || Read $y$ at $x = 0$. || A1
+>> $y = 3x + 5$ || Write the function. || A1
+= $y = 3x + 5$
+?? [3*i+5 for i in range(4)]==[5,8,11,14]
+@@frq On-level | From a graph
+The graph shows the water $w$ liters in a tank after $t$ minutes.
+
+[[plot 0 8 0 100 | -10,80 | @ 0,80 6,20]]
+
+(a) [2] Write $w$ as a function of $t$.
+>> Start $80$, rate $\dfrac{20 - 80}{6 - 0} = -10$ || Read two points and find the slope. || M1
+>> $w = 80 - 10t$ || Put the start value and the rate in. || A1
+= $w = 80 - 10t$
+?? 80-10*6==20
+(b) [2] When is the tank empty?
+>> $0 = 80 - 10t$ || Set $w = 0$. || M1
+>> $t = 8$ minutes || Add $10t$ to both sides, then divide. || A1
+= $8$ minutes
+?? 80-10*8==0

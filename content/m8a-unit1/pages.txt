@@ -1,0 +1,169 @@
+@@page 1 | One- and two-step equations | Solving simple equations | | Solving equations | NC
+Undo operations in the right order, including with fractions and decimals.
+@@shared eq-simple
+@@mcq Key idea
+What is the solution of $\dfrac{3}{4}x - \dfrac12 = \dfrac14$?
+* $x = 1$ :: $\tfrac34(1) - \tfrac12 = \tfrac14$.
+- $x = \dfrac{9}{16}$ :: Divide by $\tfrac34$, do not multiply.
+- $x = -\dfrac13$ :: Add $\tfrac12$ to both sides first.
+- $x = 3$ :: Divide $\tfrac34$ by $\tfrac34$.
+>> $\dfrac34 x = \dfrac34$ || Add $\tfrac12$ to both sides.
+>> $x = 1$ || Divide both sides by $\tfrac34$.
+?? R(3,4)*1-R(1,2)==R(1,4)
+@@frq Advanced | Fraction and decimal coefficients
+(a) [3] Solve $\dfrac{2}{3}x - \dfrac{5}{6} = \dfrac{1}{2}$.
+# Method 1: Clear the fractions
+>> $4x - 5 = 3$ || Multiply every term by $6$, the least common denominator. || M1
+>> $4x = 8$ || Add $5$ to both sides. || M1
+>> $x = 2$ || Divide by $4$. || A1
+# Method 2: Work with fractions
+>> $\dfrac23 x = \dfrac12 + \dfrac56 = \dfrac43$ || Add $\tfrac56$ to both sides. || M1
+>> $x = \dfrac43 \times \dfrac32$ || Multiply by the reciprocal of $\tfrac23$. || M1
+>> $x = 2$ || Work out the product. || A1
+= $x = 2$
+?? R(2,3)*2-R(5,6)==R(1,2)
+(b) [3] Solve $0.4y + 1.25 = -0.35$.
+>> $0.4y = -1.6$ || Subtract $1.25$ from both sides. || M1
+>> $y = \dfrac{-1.6}{0.4}$ || Divide both sides by $0.4$. || M1
+>> $y = -4$ || Work out the quotient. || A1
+= $y = -4$
+?? abs(0.4*(-4)+1.25-(-0.35))<1e-9
+
+@@page 2 | Multi-step equations | Solving multi-step equations | 1 | Solving equations | NC
+Expand brackets, clear fractions and collect like terms.
+@@shared eq-multi
+@@mcq Common mistake
+A student solves $\dfrac{x + 3}{2} - \dfrac{x}{5} = 3$ and writes $5(x + 3) - 2x = 3$. What is wrong?
+* The right side must also be multiplied by $10$ :: It should be $5(x + 3) - 2x = 30$.
+- The denominator should be $7$ :: The least common denominator of $2$ and $5$ is $10$.
+- The signs inside the bracket change :: No sign change is needed.
+- Nothing is wrong :: Every term, including $3$, is multiplied by $10$.
+>> $10 \cdot 3 = 30$ || Multiply every term by $10$.
+>> $5x + 15 - 2x = 30$, so $x = 5$ || Expand, collect and solve.
+?? R(5+3,2)-R(5,5)==3
+@@frq Advanced | Nested brackets and fractions
+(a) [4] Solve $\dfrac{3(x - 2)}{4} + \dfrac{x}{2} = 6$.
+>> $3(x - 2) + 2x = 24$ || Multiply every term by $4$. || M1
+>> $3x - 6 + 2x = 24$ || Multiply out the bracket. || M1
+>> $5x = 30$ || Collect the terms and add $6$. || A1
+>> $x = 6$ || Divide by $5$. || A1
+= $x = 6$
+?? R(3*(6-2),4)+R(6,2)==6
+(b) [2] Without solving again, explain why $x = 6$ makes $\dfrac{3(x - 2)}{4} = 3$.
+>> $\dfrac{3(6 - 2)}{4} = 3$ || Substitute $x = 6$. || M1
+>> Then $\tfrac{x}{2} = 3$, and $3 + 3 = 6$ || Check both terms. || R1
+= Both terms equal $3$
+?? R(3*4,4)==3
+
+@@page 3 | Variables on both sides | Solving equations with variables on both sides | 2 | Solving equations | NC
+Collect the variable on one side, including equations with no solution or all numbers as solutions.
+@@shared eq-both
+@@mcq Key idea
+For which value of $k$ does $3(kx + 2) = 12x + 6$ have every number as a solution?
+* $k = 4$ :: Then both sides are $12x + 6$.
+- $k = 12$ :: Then the left side is $36x + 6$.
+- $k = 6$ :: The left side becomes $18x + 6$.
+- $k = 3$ :: The left side becomes $9x + 6$.
+>> $3kx + 6 = 12x + 6$ || Multiply out the bracket.
+>> $3k = 12$, so $k = 4$ || Match the $x$ terms.
+?? expand(3*(4*x+2))==12*x+6
+@@frq Advanced | Parameter
+The equation is $2(x + a) = 5x - 9$.
+(a) [2] Solve it for $x$ in terms of $a$.
+>> $2x + 2a = 5x - 9$, so $3x = 2a + 9$ || Expand, then collect $x$ on one side. || M1
+>> $x = \dfrac{2a + 9}{3}$ || Divide by $3$. || A1
+= $x = \dfrac{2a + 9}{3}$
+?? solve(2*(x+p)-5*x+9, x)==[(2*p+9)/3]
+(b) [2] For what value of $a$ is $x = 7$?
+>> $\dfrac{2a + 9}{3} = 7$ || Set $x = 7$. || M1
+>> $a = 6$ || Multiply by $3$, subtract $9$, divide by $2$. || A1
+= $a = 6$
+?? R(2*6+9,3)==7
+
+@@page 4 | Rewriting equations and formulas | Rewriting equations and formulas | 1 | Solving equations | NC
+Solve a formula for any letter, including letters that appear twice.
+@@shared eq-formula
+@@mcq Key idea
+Solve $\dfrac{y - b}{m} = x$ for $y$.
+* $y = mx + b$ :: Multiply by $m$, then add $b$.
+- $y = \dfrac{x}{m} + b$ :: Multiply both sides by $m$, do not divide.
+- $y = m(x + b)$ :: $b$ is added after multiplying.
+- $y = mx - b$ :: $b$ must be added to undo the subtraction.
+>> $y - b = mx$ || Multiply both sides by $m$.
+>> $y = mx + b$ || Add $b$.
+?? solve((y-p)/k - x, y)==[k*x+p]
+@@frq Advanced | A letter that appears twice
+(a) [3] Solve $A = P + Prt$ for $P$.
+>> $A = P(1 + rt)$ || Take $P$ out of both terms. || M1
+>> $P = \dfrac{A}{1 + rt}$ || Divide both sides by $1 + rt$. || M1
+>> Valid when $1 + rt \ne 0$ || The divisor cannot be zero. || R1
+= $P = \dfrac{A}{1 + rt}$
+?? simplify(p/(1+k*n)*(1+k*n) - p)==0
+(b) [2] Find $P$ when $A = 1150$, $r = 0.05$ and $t = 3$.
+>> $P = \dfrac{1150}{1 + 0.15}$ || Substitute the values. || M1
+>> $P = 1000$ || Work out the division. || A1
+= $1000$
+?? near(1150/1.15, 1000)
+
+@@page 5 | Absolute value equations | Solving absolute value equations | 3 | Solving equations | NC
+Use distance from zero to solve equations with $|x|$.
+@@mcq Definition
+What does $|x| = 6$ say?
+* $x$ is $6$ units from $0$ :: So $x = 6$ or $x = -6$.
+- $x$ is $6$ :: $x = -6$ works too.
+- $x$ is greater than $6$ :: This is an inequality, not this equation.
+- $x$ is $-6$ only :: $6$ is also a solution.
+>> $|x|$ is the distance from $0$ || Use the meaning of absolute value.
+@@mcq Key idea
+How many solutions does $|x - 3| = -2$ have?
+* None :: An absolute value is never negative.
+- One :: No value makes a distance negative.
+- Two :: There is no negative distance.
+- Infinitely many :: There are none.
+>> $|x - 3| \ge 0$ for all $x$ || A distance cannot be negative.
+@@mcq Common mistake
+A student solves $|x + 1| = 7$ and writes $x = 6$ only. What is missing?
+* The case $x + 1 = -7$, so $x = -8$ :: Both $7$ and $-7$ have absolute value $7$.
+- The case $x - 1 = 7$ :: The expression inside stays $x + 1$.
+- The solution $x = 7$ :: $|7 + 1| = 8$.
+- Nothing :: There are two solutions.
+>> $x + 1 = 7$ or $x + 1 = -7$ || Write both cases.
+>> $x = 6$ or $x = -8$ || Subtract $1$ in each case.
+?? abs(6+1)==abs(-8+1)==7
+@@frq Basic | Two cases
+Solve each equation.
+(a) [2] $|x - 5| = 9$
+>> $x - 5 = 9$ or $x - 5 = -9$ || Write the two cases. || M1
+>> $x = 14$ or $x = -4$ || Add $5$ in each case. || A1
+= $x = 14$ or $x = -4$
+?? abs(14-5)==abs(-4-5)==9
+(b) [2] $|2x| = 10$
+>> $2x = 10$ or $2x = -10$ || Write the two cases. || M1
+>> $x = 5$ or $x = -5$ || Divide by $2$. || A1
+= $x = \pm5$
+?? abs(2*5)==abs(2*(-5))==10
+@@frq On-level | Isolate first
+(a) [3] Solve $3|x + 4| - 5 = 16$.
+>> $3|x + 4| = 21$, so $|x + 4| = 7$ || Add $5$, then divide by $3$. || M1
+>> $x + 4 = 7$ or $x + 4 = -7$ || Write the two cases. || M1
+>> $x = 3$ or $x = -11$ || Subtract $4$ in each case. || A1
+= $x = 3$ or $x = -11$
+?? 3*abs(3+4)-5==16 and 3*abs(-11+4)-5==16
+(b) [2] Solve $|x - 2| + 8 = 3$.
+>> $|x - 2| = -5$ || Subtract $8$. || M1
+>> No solution || An absolute value cannot be negative. || R1
+= No solution
+?? abs(0-2)+8!=3
+@@frq Advanced | Absolute value on both sides
+(a) [4] Solve $|2x - 1| = |x + 4|$.
+>> $2x - 1 = x + 4$ or $2x - 1 = -(x + 4)$ || Two expressions with equal size are equal or opposite. || M1
+>> $x = 5$ || Solve the first case. || A1
+>> $2x - 1 = -x - 4$ || Remove the bracket in the second case. || M1
+>> $x = -1$ || Add $x$ and $1$, then divide by $3$. || A1
+= $x = 5$ or $x = -1$
+?? abs(2*5-1)==abs(5+4) and abs(2*(-1)-1)==abs(-1+4)
+(b) [2] Write an absolute value equation whose solutions are $x = 2$ and $x = 10$.
+>> Midpoint $6$, distance $4$ || The solutions are equally far from the middle. || M1
+>> $|x - 6| = 4$ || Write the distance from $6$. || A1
+= $|x - 6| = 4$
+?? abs(2-6)==abs(10-6)==4

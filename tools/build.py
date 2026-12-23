@@ -16,6 +16,28 @@ UNITS = {
     "r4": ("m9r-unit4", 4, "Polynomials and Factoring"),
     "r5": ("m9r-unit5", 5, "Quadratic Equations"),
     "r6": ("m9r-unit6", 6, "Quadratic Functions"),
+    # Math 8 Regular (e) and Math 8 Accelerated (f): practice for students entering Math 9.
+    "e1": ("m8r-unit1", 1, "Equations"),
+    "e2": ("m8r-unit2", 2, "Transformations"),
+    "e3": ("m8r-unit3", 3, "Angles and Triangles"),
+    "e4": ("m8r-unit4", 4, "Graphing and Writing Linear Equations"),
+    "e5": ("m8r-unit5", 5, "Systems of Linear Equations"),
+    "e6": ("m8r-unit6", 6, "Functions"),
+    "e7": ("m8r-unit7", 7, "Real Numbers and the Pythagorean Theorem"),
+    "e8": ("m8r-unit8", 8, "Volume and Similar Solids"),
+    "e9": ("m8r-unit9", 9, "Data Analysis and Displays"),
+    "e10": ("m8r-unit10", 10, "Exponents and Scientific Notation"),
+    "f1": ("m8a-unit1", 1, "Solving Linear Equations"),
+    "f2": ("m8a-unit2", 2, "Graphing and Writing Linear Equations"),
+    "f3": ("m8a-unit3", 3, "Solving Linear Inequalities"),
+    "f4": ("m8a-unit4", 4, "Systems of Linear Equations"),
+    "f5": ("m8a-unit5", 5, "Linear Functions"),
+    "f6": ("m8a-unit6", 6, "Exponential Equations and Functions"),
+    "f7": ("m8a-unit7", 7, "Polynomial Equations and Factoring"),
+    "f8": ("m8a-unit8", 8, "Graphing Quadratic Functions"),
+    "f9": ("m8a-unit9", 9, "Solving Quadratic Equations"),
+    "f10": ("m8a-unit10", 10, "Square Root Functions and Geometry"),
+    "f11": ("m8a-unit11", 11, "Rational Equations and Functions"),
     "a1": ("m10a-unit1", 1, "Quadratics and Complex Numbers"),
     "a2": ("m10a-unit2", 2, "Polynomials"),
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
@@ -67,7 +89,37 @@ def methods(sol):
 def worth(steps):
     return sum(int(d) for s in steps for d in re.findall(r"\d", s["m"]))
 
+BANK = None
+def bank():
+    """Questions that Math 8 Regular and Accelerated share: content/m8-shared/*.txt, grouped under '@@bank key'."""
+    global BANK
+    if BANK is None:
+        BANK, key = {}, None
+        for f in sorted((ROOT / "content/m8-shared").glob("*.txt")):
+            for head, body in split(f):
+                if head.startswith("bank "):
+                    key = head[5:].strip()
+                    if key in BANK: err(f.name, f"bank {key} appears twice")
+                    BANK[key] = []
+                else: BANK[key].append((head, body))
+    return BANK
+
 def parse(path):
+    """The blocks of a file, with each '@@shared key' replaced by the questions of that bank.
+    In set.txt the line is '@@shared pages | key', and the pages go in front of each question."""
+    out = []
+    for head, body in split(path):
+        if not head.startswith("shared "):
+            out.append((head, body)); continue
+        pages_, _, key = head[7:].rpartition("|")
+        key = key.strip()
+        if key not in bank(): err(path.parent.name, f"no shared bank {key}"); continue
+        for h, b in bank()[key]:
+            kind, _, rest = h.partition(" ")
+            out.append((f"{kind} {pages_.strip()} | {rest}" if pages_ else h, b))
+    return out
+
+def split(path):
     """Split a file into (header, body lines) blocks."""
     blocks = []
     for raw in path.read_text(encoding="utf-8").splitlines():
@@ -190,6 +242,7 @@ def pages(unit):
 
 def unit_set(unit):
     qs = []
+    if not (ROOT / f"content/{UNITS[unit][0]}/set.txt").exists(): return qs
     pre = "" if unit == "u1" else f"{unit}-"
     for head, body in parse(ROOT / f"content/{UNITS[unit][0]}/set.txt"):
         kind, _, rest = head.partition(" ")

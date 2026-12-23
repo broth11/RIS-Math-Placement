@@ -6,6 +6,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', 
 /* ---------- courses: the class to enter, and the units its placement test expects ---------- */
 // "only" keeps the skills that one class needs from a unit that several classes share.
 const COURSES = {
+  'math-9-regular': {name: 'Math 9 Regular', based: 'Math 8 Regular', units: ['e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'e9', 'e10'], first: 11, later: []},
+  'math-9-accelerated': {name: 'Math 9 Accelerated', based: 'Math 8 Accelerated', units: ['f1', 'f2', 'f3', 'f4', 'f5', 'f6', 'f7', 'f8', 'f9', 'f10', 'f11'], first: 12, later: []},
   'math-10-regular': {name: 'Math 10 Regular', based: 'Math 9 Regular', units: ['r1', 'r2', 'r3', 'r4', 'r5', 'r6'], first: 7,
     later: ['Calculator Graphs, Regression and Piecewise Functions', 'Univariate Statistics', 'Probability', 'Right Angle Trigonometry']},
   'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2'], first: 3,
@@ -16,7 +18,7 @@ const COURSES = {
   'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
     later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},
 };
-const CLASSES = ['Math 9 Regular', 'Math 9 Accelerated', 'math-10-regular', 'math-10-accelerated', 'AP Precalculus',
+const CLASSES = ['math-9-regular', 'math-9-accelerated', 'math-10-regular', 'math-10-accelerated', 'AP Precalculus',
   'AP Calculus AB or BC', 'AP Statistics', 'IB MAI SL', 'ib-mai-hl', 'IB MAA SL', 'ib-maa-hl'];
 
 const pagesIn = u => Object.fromEntries(u.pages.map(p => [p.n, p]));
@@ -121,7 +123,7 @@ const count = p => p.qs.filter(q => isDone(q.id)).length;
 /* ---------- choosing a class ---------- */
 function home() {
   app.innerHTML = `${top()}<main class="wrap"><h1>Which class do you want to enter?</h1>
-  <p class="lede">Pick a class to see the skills its placement test expects, then practice them with full solutions.</p>
+  <p class="lede">Pick a class to see the skills it builds on, then practice them with full solutions.</p>
   <div class="classes">${CLASSES.map(c => COURSES[c] ? `<a class="cls" href="#${c}"><b>${COURSES[c].name}</b><span>Based on ${COURSES[c].based}</span></a>` : `<div class="cls"><b>${c}</b><span>Coming later</span></div>`).join('')}</div></main>`;
 }
 
@@ -134,7 +136,7 @@ function shell(cls) {
     <nav class="side" id="side" aria-label="Units and skills"><a class="back" href="#home">← All classes</a><a class="cname" href="#${C}">${c.name}</a>
     ${c.units.map(id => { const u = view(C, id); let last; return `<div class="u" data-u="${id}"><button class="uh" aria-expanded="false" aria-controls="l-${id}"><span><b>Unit ${unitNo(u)}</b>${u.title}</span></button><ul id="l-${id}" hidden>
       ${u.pages.map(p => { const t = p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : ''; return `${t}<li><a class="sk" data-p="${id}-p${p.n}" href="${to(u, 'p' + p.n)}"><span class="n">${p.no}</span><span>${inline(p.title)}</span><span class="d"></span></a></li>`; }).join('')}
-      <li class="tp">All skills</li><li><a class="sk" data-p="${id}-set" href="${to(u, 'set')}"><span class="n">★</span><span>Unit ${unitNo(u)} set</span><span class="d"></span></a></li></ul></div>`; }).join('')}
+      ${u.set.length ? `<li class="tp">All skills</li><li><a class="sk" data-p="${id}-set" href="${to(u, 'set')}"><span class="n">★</span><span>Unit ${unitNo(u)} set</span><span class="d"></span></a></li>` : ''}</ul></div>`; }).join('')}
     ${c.later.map((t, i) => `<div class="soon">${c.only ? '' : `<b>Unit ${c.first + i}</b>`}${t}<small>Coming later</small></div>`).join('')}</nav>
     <main class="pane"></main></div>`;
     typeset($('.side'));
@@ -166,7 +168,7 @@ function sideCounts() {
   if (!$('.side')) return;
   for (const id of COURSES[C].units) {
     const u = view(C, id);
-    for (const [key, qs] of [...u.pages.map(p => [`${id}-p${p.n}`, p.qs]), [`${id}-set`, u.set]]) {
+    for (const [key, qs] of [...u.pages.map(p => [`${id}-p${p.n}`, p.qs]), ...(u.set.length ? [[`${id}-set`, u.set]] : [])]) {
       const n = qs.filter(q => isDone(q.id)).length, e = $(`.sk[data-p="${key}"] .d`);
       e.textContent = n === qs.length ? '✓' : n ? `${n}/${qs.length}` : '';
       e.classList.toggle('all', n === qs.length);
@@ -205,7 +207,7 @@ function lesson(n) {
     b.k === 'trap' ? `<aside class="trap"><h3>${inline(b.h)}</h3>${html(b.t, p)}</aside>` :
     `<section class="ex"><h3>Example ${++ex}: ${inline(b.h)}</h3><div class="stem">${html(b.t, p)}</div>${steps(b.sol)}${b.ans ? `<p class="ans">${inline(b.ans)}</p>` : ''}</section>`).join('')}</div>
   <div class="go"><p><b>Practice this skill</b><br><span class="muted">${m} quick multiple choice questions, then 3 written questions: Basic, On-level and Advanced.</span></p><a class="btn primary" href="${to(U, `p${n}-practice`)}">Start practice</a></div>
-  <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="${to(U, 'p' + pv.n)}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="${to(U, 'p' + nx.n)}">${inline(nx.title)} →</a>` : `<a class="btn" href="${to(U, 'set')}">Unit ${unitNo(U)} set →</a>`}</nav></div>`;
+  <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="${to(U, 'p' + pv.n)}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="${to(U, 'p' + nx.n)}">${inline(nx.title)} →</a>` : U.set.length ? `<a class="btn" href="${to(U, 'set')}">Unit ${unitNo(U)} set →</a>` : '<span></span>'}</nav></div>`;
   typeset(pane);
   pane.querySelectorAll('.dg').forEach(e => {
     // Load each graph only when it is close to the screen.
@@ -402,7 +404,7 @@ function route() {
     title = p ? p.title.replace(/\$/g, '') : `${name} set`;
     if (m[3] && !p) return location.replace('#' + c);
     if (p) {
-      const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : [`${name} set →`, to(U, 'set')];
+      const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${name} set →`, to(U, 'set')] : ['All units →', '#' + c];
       // A skill without a lesson goes straight to its questions.
       if (p.blocks.length && !m[4]) lesson(p.n);
       else practice(p.qs.map(q => ({...q, calc: p.blocks.length ? undefined : p.calc})), `${p.no}. ${p.title}`, p.blocks.length ? ['Lesson', to(U, 'p' + p.n)] : null, 'practice', end);
