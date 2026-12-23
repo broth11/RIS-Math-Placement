@@ -19,9 +19,11 @@ def err(where, msg):
     errors.append(f"{where}: {msg}")
 
 def step(line, where, marked):
-    """'>> working || reason || code', or '# Method 1: name'. Codes (M1, A1, R1, AG) are for FRQs only."""
+    """'>> working || reason || code', '# Method 1: name' or '!> note'. Codes (M1, A1, R1, AG) are for FRQs only."""
     if line.startswith("#"):
         return {"h": line[1:].strip()}
+    if line.startswith("!>"):
+        return {"n": line[2:].strip()}
     bits = [b.strip() for b in line[2:].split("||")]
     out = {"w": bits[0], "r": bits[1] if len(bits) > 1 else ""}
     if marked:
@@ -41,7 +43,7 @@ def methods(sol):
         if "h" in s:
             if s["h"] == "Then": now = after
             else: ways.append([]); now = ways[-1]
-        else: (before if now is None else now).append(s)
+        elif "n" not in s: (before if now is None else now).append(s)
     return [before + w + after for w in ways or [[]]]
 
 def worth(steps):
@@ -68,7 +70,7 @@ def mcq(kind, body, qid):
         if re.match(r"[*-] .*::", l):
             t, fb = l[2:].split("::", 1)
             opts.append({"t": t.strip(), "fb": fb.strip(), "ok": l[0] == "*"})
-        elif l.startswith((">>", "#")):
+        elif l.startswith((">>", "#", "!>")):
             sol.append(step(l, qid, False))
         elif not opts:
             stem.append(l)
@@ -89,7 +91,7 @@ def frq(head, body, qid):
         m = re.match(r"\((\w?)\) \[(\d+)\] ?(.*)", l)
         if m:
             q["parts"].append({"label": m[1], "marks": int(m[2]), "text": m[3], "sol": [], "ans": ""})
-        elif l.startswith((">>", "#")):
+        elif l.startswith((">>", "#", "!>")):
             q["parts"][-1]["sol"].append(step(l, qid, True))
         elif l.startswith("= "):
             q["parts"][-1]["ans"] = l[2:].strip()

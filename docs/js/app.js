@@ -66,7 +66,7 @@ function html(t, P) {
     return `<p>${inline(b)}</p>`;
   }).join('');
 }
-const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.h ? `<li class="mh">${inline(s.h)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
+const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.h ? `<li class="mh">${inline(s.h)}</li>` : s.n ? `<li class="note"><b>Note:</b> ${inline(s.n)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
   // Keep punctuation on the same line as the math before it.
