@@ -43,8 +43,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$f(x) = 0$ means $y = 0$",
+       "r": "Solutions of $f(x) = 0$ are the points where the graph has height $0$, so look on the $x$-axis."
+      },
+      {
        "w": "$f(-1) = 0$ and $f(3) = 0$",
-       "r": "Read the two $x$-intercepts."
+       "r": "Read the two $x$-intercepts, $(-1, 0)$ and $(3, 0)$."
+      },
+      {
+       "w": "$x = -1$ and $x = 3$",
+       "r": "Write the $x$-coordinates."
       }
      ],
      "marks": 1
@@ -78,8 +86,15 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Left side $=$ right side",
-       "r": "Graph one side as each function."
+       "w": "$\\underbrace{x^2 + 3x}_{y_1} = \\underbrace{7}_{y_2}$",
+       "r": "Graph each side of the equation as its own function."
+      },
+      {
+       "w": "$y_1 = x^2 + 3x$ and $y_2 = 7$",
+       "r": "Where the graphs meet, both sides have the same value, so the $x$-coordinate is a solution."
+      },
+      {
+       "n": "You could also move $7$ across and find where $y = x^2 + 3x - 7$ meets the $x$-axis."
       }
      ],
      "marks": 1
@@ -113,8 +128,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Lowest value $2 > 0$",
-       "r": "The value $0$ is never reached."
+       "w": "$y \\ge 2$ for every $x$",
+       "r": "The parabola opens upward, so its lowest point $(3, 2)$ gives the least value."
+      },
+      {
+       "w": "$x^2 - 6x + 11 = 0$ needs $y = 0$",
+       "r": "But $0 < 2$, so the graph never reaches the $x$-axis."
+      },
+      {
+       "w": "$b^2 - 4ac = (-6)^2 - 4(1)(11) = 36 - 44 = -8$",
+       "r": "Check with the discriminant. It is negative, so there are no real solutions."
       }
      ],
      "marks": 1
@@ -148,8 +171,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$2(x - 5)(x - 15) = 0$",
-       "r": "The axis of symmetry is $x = 10$."
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-40}{2(2)} = 10$",
+       "r": "Find the axis of symmetry. It is at the very edge of the window, so half of the graph is hidden."
+      },
+      {
+       "w": "$10 - 5 = 5$ and $10 + 5 = 15$",
+       "r": "The known intercept is $5$ units left of the axis, so the other is $5$ units right of it."
+      },
+      {
+       "w": "$2(x - 5)(x - 15) = 2(x^2 - 20x + 75) = 2x^2 - 40x + 150$",
+       "r": "Check by expanding."
       }
      ],
      "marks": 1
@@ -167,14 +198,38 @@ window.UNITS.a1={
        "text": "$x^2 - 4x - 3 = 0$",
        "sol": [
         {
-         "w": "Graph $y = x^2 - 4x - 3$ and find where $y = 0$",
-         "r": "Use the root (zero) command.",
-         "m": 1
+         "h": "Method 1: Graphing calculator"
+        },
+        {
+         "w": "$y = x^2 - 4x - 3$",
+         "r": "Enter the left side as a function. The solutions are where $y = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = -0.646 \\; (-0.645751\\ldots)$ or $x = 4.65 \\; (4.64575\\ldots)$",
+         "r": "Use G-Solv, then ROOT. Move right to get the second root.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Quadratic formula"
+        },
+        {
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-3)}}{2(1)}$",
+         "r": "Substitute $a = 1$, $b = -4$ and $c = -3$ into the formula.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{4 \\pm \\sqrt{28}}{2}$",
+         "r": "Work out $16 + 12 = 28$ under the root.",
+         "m": ""
         },
         {
          "w": "$x = -0.646$ or $x = 4.65$",
-         "r": "Run the command for each intercept.",
-         "m": 1
+         "r": "Evaluate with $-$ and then with $+$, and round to 3 significant figures.",
+         "m": "A1"
+        },
+        {
+         "n": "Both solutions are needed for the A1."
         }
        ],
        "ans": "$x = -0.646$ or $x = 4.65$"
@@ -185,14 +240,35 @@ window.UNITS.a1={
        "text": "$-0.5x^2 + 3x + 1 = 0$",
        "sol": [
         {
-         "w": "Graph $y = -0.5x^2 + 3x + 1$ and find where $y = 0$",
-         "r": "The parabola opens downward.",
-         "m": 1
+         "h": "Method 1: Graphing calculator"
+        },
+        {
+         "w": "$y = -0.5x^2 + 3x + 1$",
+         "r": "Enter the left side as a function. It opens downward, so make sure the window shows both intercepts.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = -0.317 \\; (-0.316624\\ldots)$ or $x = 6.32 \\; (6.31662\\ldots)$",
+         "r": "Use G-Solv, then ROOT, for each intercept.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Quadratic formula"
+        },
+        {
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-3 \\pm \\sqrt{3^2 - 4(-0.5)(1)}}{2(-0.5)}$",
+         "r": "Substitute $a = -0.5$, $b = 3$ and $c = 1$ into the formula.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{-3 \\pm \\sqrt{11}}{-1} = 3 \\mp \\sqrt{11}$",
+         "r": "Work out $9 + 2 = 11$, then divide both terms by $-1$.",
+         "m": ""
         },
         {
          "w": "$x = -0.317$ or $x = 6.32$",
-         "r": "Check that the window shows both intercepts.",
-         "m": 1
+         "r": "Evaluate each value and round.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -0.317$ or $x = 6.32$"
@@ -213,19 +289,48 @@ window.UNITS.a1={
        "text": "Find the coordinates of the points where the graphs meet. Give values to 3 significant figures.",
        "sol": [
         {
-         "w": "Graph both functions and use the intersection command",
-         "r": "Each meeting point has $f(x) = g(x)$.",
-         "m": 1
+         "h": "Method 1: Graphing calculator"
         },
         {
-         "w": "$(1.44, -3.12)$",
-         "r": "First intersection.",
-         "m": 1
+         "w": "$y_1 = x^2 - 5x + 2$ and $y_2 = 2x - 6$",
+         "r": "Graph both functions. The meeting points have $f(x) = g(x)$.",
+         "m": "M1"
         },
         {
-         "w": "$(5.56, 5.12)$",
-         "r": "Second intersection.",
-         "m": 1
+         "w": "$(1.44, -3.12) \\; (1.43844\\ldots, -3.12310\\ldots)$",
+         "r": "Use G-Solv, then INTSECT, for the first point.",
+         "m": "A1"
+        },
+        {
+         "w": "$(5.56, 5.12) \\; (5.56155\\ldots, 5.12310\\ldots)$",
+         "r": "Move right for the second point.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Algebra"
+        },
+        {
+         "w": "$x^2 - 5x + 2 = 2x - 6$, so $x^2 - 7x + 8 = 0$",
+         "r": "Set $f(x) = g(x)$ and move every term to one side.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{7 \\pm \\sqrt{(-7)^2 - 4(1)(8)}}{2(1)} = \\dfrac{7 \\pm \\sqrt{17}}{2}$",
+         "r": "Use the quadratic formula with $a = 1$, $b = -7$ and $c = 8$.",
+         "m": ""
+        },
+        {
+         "w": "$x = 1.44$ or $x = 5.56$",
+         "r": "Evaluate both values.",
+         "m": "A1"
+        },
+        {
+         "w": "$g(1.43844\\ldots) = -3.12$ and $g(5.56155\\ldots) = 5.12$",
+         "r": "Substitute the unrounded $x$-values into $g(x) = 2x - 6$.",
+         "m": "A1"
+        },
+        {
+         "n": "Do not round $x$ before you find $y$. Using $x = 1.44$ gives $y = -3.12$ here, but in other questions early rounding changes the answer."
         }
        ],
        "ans": "$(1.44, -3.12)$ and $(5.56, 5.12)$"
@@ -237,13 +342,21 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$x^2 - 5x + 2 = 2x - 6$",
-         "r": "Set the functions equal.",
-         "m": 1
+         "r": "At a meeting point the outputs are equal, so set $f(x) = g(x)$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x^2 - 5x - 2x + 2 + 6 = 0$",
+         "r": "Subtract $2x$ from both sides and add $6$ to both sides.",
+         "m": ""
         },
         {
          "w": "$x^2 - 7x + 8 = 0$",
-         "r": "Move every term to one side.",
-         "m": 1
+         "r": "Combine like terms.",
+         "m": "A1"
+        },
+        {
+         "n": "Any multiple is also correct, such as $2x^2 - 14x + 16 = 0$."
         }
        ],
        "ans": "$x^2 - 7x + 8 = 0$"
@@ -264,14 +377,56 @@ window.UNITS.a1={
        "text": "Find the coordinates of the lowest point of the graph.",
        "sol": [
         {
-         "w": "Use the minimum command, or complete the square to get $(x - 4)^2 - 6$",
-         "r": "Either method works.",
-         "m": 1
+         "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$(4, -6)$",
-         "r": "Read both coordinates.",
-         "m": 1
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-8}{2(1)} = 4$",
+         "r": "The lowest point is on the axis of symmetry. Substitute $a = 1$ and $b = -8$.",
+         "m": "M1"
+        },
+        {
+         "w": "$f(4) = 4^2 - 8(4) + 10 = 16 - 32 + 10 = -6$",
+         "r": "Substitute $x = 4$ into $f(x)$ to find the $y$-coordinate.",
+         "m": ""
+        },
+        {
+         "w": "Lowest point $(4, -6)$",
+         "r": "Write both coordinates.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$f(x) = x^2 - 8x + 16 - 16 + 10$",
+         "r": "Halve $-8$ and square it: $(-4)^2 = 16$. Add and subtract $16$.",
+         "m": "M1"
+        },
+        {
+         "w": "$f(x) = (x - 4)^2 - 6$",
+         "r": "Write the first three terms as a square, and combine $-16 + 10$.",
+         "m": ""
+        },
+        {
+         "w": "Lowest point $(4, -6)$",
+         "r": "The vertex of $y = a(x - h)^2 + k$ is $(h, k)$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 3: Graphing calculator"
+        },
+        {
+         "w": "$y = x^2 - 8x + 10$",
+         "r": "Graph the function and use G-Solv, then MIN.",
+         "m": "M1"
+        },
+        {
+         "w": "Lowest point $(4, -6)$",
+         "r": "Read both coordinates from the screen.",
+         "m": "A1"
+        },
+        {
+         "n": "The sign inside the bracket changes: $(x - 4)^2$ gives $x = 4$, not $x = -4$."
         }
        ],
        "ans": "$(4, -6)$"
@@ -282,19 +437,45 @@ window.UNITS.a1={
        "text": "The equation $f(x) = c$ has exactly one solution. Find $c$ and the solution.",
        "sol": [
         {
-         "w": "The line $y = c$ must touch the parabola once",
-         "r": "Think of a horizontal line moving up and down.",
-         "m": 1
+         "h": "Method 1: Think about the graph"
+        },
+        {
+         "w": "$y = f(x)$ and $y = c$",
+         "r": "Solutions of $f(x) = c$ are where the horizontal line $y = c$ meets the parabola. One solution means the line touches it once.",
+         "m": "M1"
         },
         {
          "w": "$c = -6$",
-         "r": "It touches at the lowest point.",
-         "m": 1
+         "r": "The line touches only at the lowest point $(4, -6)$ from part (a), so $c$ is its $y$-coordinate.",
+         "m": "A1"
         },
         {
          "w": "$x = 4$",
-         "r": "The $x$-coordinate of that point.",
-         "m": 1
+         "r": "The solution is the $x$-coordinate of that point.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Discriminant"
+        },
+        {
+         "w": "$x^2 - 8x + (10 - c) = 0$ has $b^2 - 4ac = 0$",
+         "r": "Move $c$ to the left side. Exactly one solution means a discriminant of $0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(-8)^2 - 4(1)(10 - c) = 0$",
+         "r": "Substitute $a = 1$, $b = -8$ and constant term $10 - c$.",
+         "m": ""
+        },
+        {
+         "w": "$64 - 40 + 4c = 0$, so $4c = -24$ and $c = -6$",
+         "r": "Expand, then solve for $c$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x^2 - 8x + 16 = 0$, so $(x - 4)^2 = 0$ and $x = 4$",
+         "r": "Substitute $c = -6$ and factor.",
+         "m": "A1"
         }
        ],
        "ans": "$c = -6$, $x = 4$"
@@ -305,14 +486,40 @@ window.UNITS.a1={
        "text": "For which values of $c$ does $f(x) = c$ have two solutions that are both positive?",
        "sol": [
         {
-         "w": "$c > -6$ gives two solutions",
-         "r": "The line must be above the lowest point.",
-         "m": 1
+         "h": "Method 1: Think about the graph"
         },
         {
-         "w": "$c < 10$ keeps both positive, so $-6 < c < 10$",
-         "r": "At $c = f(0) = 10$ the smaller solution is $0$.",
-         "m": 1
+         "w": "$c > -6$",
+         "r": "Two solutions need the line $y = c$ to be above the lowest point.",
+         "m": "M1"
+        },
+        {
+         "w": "$f(0) = 0^2 - 8(0) + 10 = 10$",
+         "r": "The smaller solution is $0$ when the line passes through the $y$-intercept, so find $f(0)$.",
+         "m": ""
+        },
+        {
+         "w": "$-6 < c < 10$",
+         "r": "Below $10$, both meeting points are to the right of the $y$-axis.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Solve for $x$"
+        },
+        {
+         "w": "$(x - 4)^2 - 6 = c$, so $x = 4 \\pm \\sqrt{c + 6}$",
+         "r": "Use the vertex form and solve for $x$. Two solutions need $c + 6 > 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$4 - \\sqrt{c + 6} > 0$, so $\\sqrt{c + 6} < 4$",
+         "r": "The smaller solution must be positive.",
+         "m": ""
+        },
+        {
+         "w": "$c + 6 < 16$, so $-6 < c < 10$",
+         "r": "Square both sides, then combine with $c > -6$.",
+         "m": "A1"
         }
        ],
        "ans": "$-6 < c < 10$"
@@ -365,8 +572,19 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$A \\cdot B = 0$ means $A = 0$ or $B = 0$",
+       "r": "This is the zero-product property."
+      },
+      {
        "w": "$x - 4 = 0$ or $2x + 1 = 0$",
-       "r": "So $x = 4$ or $x = -\\tfrac12$."
+       "r": "Apply it to the two factors."
+      },
+      {
+       "w": "$x = 4$ or $x = -\\tfrac12$",
+       "r": "Solve each linear equation."
+      },
+      {
+       "n": "It works only for $0$. If $AB = 6$, neither factor has to be $6$."
       }
      ],
      "marks": 1
@@ -400,8 +618,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$x^2 - 5x = 0$",
+       "r": "Subtract $5x$ from both sides instead of dividing."
+      },
+      {
        "w": "$x(x - 5) = 0$",
-       "r": "Move everything to one side, then factor."
+       "r": "Take out the common factor $x$."
+      },
+      {
+       "w": "$x = 0$ or $x = 5$",
+       "r": "Set each factor equal to $0$. Both values work in $x^2 = 5x$."
       }
      ],
      "marks": 1
@@ -435,8 +661,20 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$x^2 + 2x - 3x - 6 = 14$",
+       "r": "Expand the left side."
+      },
+      {
        "w": "$x^2 - x - 20 = 0$",
-       "r": "Then $(x - 5)(x + 4) = 0$."
+       "r": "Subtract $14$ from both sides so that one side is $0$."
+      },
+      {
+       "w": "$(x - 5)(x + 4) = 0$",
+       "r": "Find two numbers with product $-20$ and sum $-1$: they are $-5$ and $4$."
+      },
+      {
+       "w": "$x = 5$ or $x = -4$",
+       "r": "Set each factor equal to $0$."
       }
      ],
      "marks": 1
@@ -470,8 +708,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x = \\tfrac23$ means $3x - 2 = 0$",
-       "r": "Work backward from each solution."
+       "w": "$x = \\tfrac23$, so $3x = 2$ and $3x - 2 = 0$",
+       "r": "Turn each solution into a factor. Multiply by $3$ first to clear the fraction."
+      },
+      {
+       "w": "$x = -5$, so $x + 5 = 0$",
+       "r": "Do the same with the second solution."
+      },
+      {
+       "w": "$(3x - 2)(x + 5) = 0$",
+       "r": "Multiply the factors."
       }
      ],
      "marks": 1
@@ -489,14 +735,27 @@ window.UNITS.a1={
        "text": "$x^2 + 3x - 28 = 0$",
        "sol": [
         {
-         "w": "$(x + 7)(x - 4) = 0$",
+         "w": "$7 \\times (-4) = -28$ and $7 + (-4) = 3$",
          "r": "Find two numbers with product $-28$ and sum $3$.",
-         "m": 1
+         "m": ""
+        },
+        {
+         "w": "$(x + 7)(x - 4) = 0$",
+         "r": "Use them to write the two factors.",
+         "m": "M1"
+        },
+        {
+         "w": "$x + 7 = 0$ or $x - 4 = 0$",
+         "r": "Set each factor equal to $0$.",
+         "m": ""
         },
         {
          "w": "$x = -7$ or $x = 4$",
-         "r": "Set each factor equal to $0$.",
-         "m": 1
+         "r": "Solve both equations.",
+         "m": "A1"
+        },
+        {
+         "n": "To check a factored form, expand it: $x^2 - 4x + 7x - 28 = x^2 + 3x - 28$."
         }
        ],
        "ans": "$x = -7$ or $x = 4$"
@@ -507,14 +766,27 @@ window.UNITS.a1={
        "text": "$6x^2 = 15x$",
        "sol": [
         {
+         "w": "$6x^2 - 15x = 0$",
+         "r": "Subtract $15x$ from both sides so that one side is $0$.",
+         "m": ""
+        },
+        {
          "w": "$3x(2x - 5) = 0$",
-         "r": "Move the terms to one side and take out $3x$.",
-         "m": 1
+         "r": "Take out the greatest common factor, $3x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$3x = 0$ or $2x - 5 = 0$",
+         "r": "Set each factor equal to $0$.",
+         "m": ""
         },
         {
          "w": "$x = 0$ or $x = \\tfrac52$",
-         "r": "Set each factor equal to $0$.",
-         "m": 1
+         "r": "Solve both equations.",
+         "m": "A1"
+        },
+        {
+         "n": "Dividing both sides by $x$ loses the solution $x = 0$."
         }
        ],
        "ans": "$x = 0$ or $x = \\tfrac52$"
@@ -535,19 +807,50 @@ window.UNITS.a1={
        "text": "Solve $6x^2 - 7x - 3 = 0$.",
        "sol": [
         {
+         "h": "Method 1: Split the middle term"
+        },
+        {
+         "w": "$6 \\times (-3) = -18$",
+         "r": "Multiply $a$ and $c$. Find two numbers with product $-18$ and sum $-7$: they are $-9$ and $2$.",
+         "m": ""
+        },
+        {
          "w": "$6x^2 - 9x + 2x - 3 = 0$",
-         "r": "Split the middle term: $-9 \\cdot 2 = -18 = 6 \\cdot (-3)$.",
-         "m": 1
+         "r": "Replace $-7x$ with $-9x + 2x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$3x(2x - 3) + 1(2x - 3) = 0$",
+         "r": "Factor each pair of terms.",
+         "m": ""
         },
         {
          "w": "$(3x + 1)(2x - 3) = 0$",
-         "r": "Factor by grouping.",
-         "m": 1
+         "r": "Take out the common bracket $2x - 3$.",
+         "m": "A1"
         },
         {
          "w": "$x = -\\tfrac13$ or $x = \\tfrac32$",
-         "r": "Set each factor equal to $0$.",
-         "m": 1
+         "r": "Solve $3x + 1 = 0$ and $2x - 3 = 0$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Quadratic formula"
+        },
+        {
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{7 \\pm \\sqrt{(-7)^2 - 4(6)(-3)}}{2(6)}$",
+         "r": "Substitute $a = 6$, $b = -7$ and $c = -3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{7 \\pm \\sqrt{121}}{12} = \\dfrac{7 \\pm 11}{12}$",
+         "r": "Work out $49 + 72 = 121$, and $\\sqrt{121} = 11$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = \\dfrac{-4}{12} = -\\tfrac13$ or $x = \\dfrac{18}{12} = \\tfrac32$",
+         "r": "Use $-$ and then $+$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -\\tfrac13$ or $x = \\tfrac32$"
@@ -558,19 +861,27 @@ window.UNITS.a1={
        "text": "Solve $(x - 1)(x + 6) = 18$.",
        "sol": [
         {
+         "w": "$x^2 + 6x - x - 6 = 18$",
+         "r": "Expand the left side. The right side is not $0$, so the factors cannot be used yet.",
+         "m": ""
+        },
+        {
          "w": "$x^2 + 5x - 24 = 0$",
-         "r": "Expand and subtract $18$.",
-         "m": 1
+         "r": "Combine like terms and subtract $18$ from both sides.",
+         "m": "M1"
         },
         {
          "w": "$(x + 8)(x - 3) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Find two numbers with product $-24$ and sum $5$: they are $8$ and $-3$.",
+         "m": "A1"
         },
         {
          "w": "$x = -8$ or $x = 3$",
-         "r": "Set each factor equal to $0$.",
-         "m": 1
+         "r": "Set each factor equal to $0$ and solve.",
+         "m": "A1"
+        },
+        {
+         "n": "Setting $x - 1 = 18$ and $x + 6 = 18$ is a common error. The zero-product property needs $0$ on one side."
         }
        ],
        "ans": "$x = -8$ or $x = 3$"
@@ -591,14 +902,24 @@ window.UNITS.a1={
        "text": "Find $k$.",
        "sol": [
         {
-         "w": "$2(16) + 4k - 12 = 0$",
-         "r": "A solution makes the equation true.",
-         "m": 1
+         "w": "$2(4)^2 + k(4) - 12 = 0$",
+         "r": "A solution makes the equation true, so substitute $x = 4$.",
+         "m": "M1"
+        },
+        {
+         "w": "$32 + 4k - 12 = 0$",
+         "r": "Work out $2 \\times 16 = 32$.",
+         "m": ""
+        },
+        {
+         "w": "$4k = -20$",
+         "r": "Combine $32 - 12 = 20$, then subtract $20$ from both sides.",
+         "m": ""
         },
         {
          "w": "$k = -5$",
-         "r": "$4k = -20$.",
-         "m": 1
+         "r": "Divide both sides by $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$k = -5$"
@@ -609,14 +930,30 @@ window.UNITS.a1={
        "text": "Find the other solution.",
        "sol": [
         {
-         "w": "$2x^2 - 5x - 12 = (x - 4)(2x + 3)$",
-         "r": "$x = 4$ gives the factor $x - 4$.",
-         "m": 1
+         "h": "Method 1: Factor"
         },
         {
-         "w": "$x = -\\tfrac32$",
-         "r": "Solve $2x + 3 = 0$.",
-         "m": 1
+         "w": "$2x^2 - 5x - 12 = (x - 4)(2x + 3)$",
+         "r": "$x = 4$ is a solution, so $x - 4$ is a factor. The other factor must start with $2x$ and end with $-12 \\div (-4) = 3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$2x + 3 = 0$, so $x = -\\tfrac32$",
+         "r": "Set the other factor equal to $0$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Product of the roots"
+        },
+        {
+         "w": "$4 \\times r = \\dfrac{c}{a} = \\dfrac{-12}{2} = -6$",
+         "r": "The solutions of $ax^2 + bx + c = 0$ multiply to $\\tfrac{c}{a}$. Call the other solution $r$.",
+         "m": "M1"
+        },
+        {
+         "w": "$r = \\dfrac{-6}{4} = -\\tfrac32$",
+         "r": "Divide by $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -\\tfrac32$"
@@ -627,19 +964,24 @@ window.UNITS.a1={
        "text": "Hence solve $2(y^2)^2 - 5y^2 - 12 = 0$ for real $y$.",
        "sol": [
         {
-         "w": "Let $x = y^2$, so $y^2 = 4$ or $y^2 = -\\tfrac32$",
-         "r": "The equation is the same quadratic in $y^2$.",
-         "m": 1
+         "w": "$2x^2 - 5x - 12 = 0$ with $x = y^2$",
+         "r": "\"Hence\" means use the earlier parts. The new equation is the same quadratic with $y^2$ in place of $x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y^2 = 4$ or $y^2 = -\\tfrac32$",
+         "r": "Put $y^2$ equal to each solution from part (b).",
+         "m": ""
         },
         {
          "w": "$y^2 = -\\tfrac32$ has no real solution",
-         "r": "A real square is never negative.",
-         "m": 1
+         "r": "The square of a real number is never negative.",
+         "m": "R1"
         },
         {
-         "w": "$y = \\pm 2$",
+         "w": "$y = \\pm\\sqrt4 = \\pm 2$",
          "r": "Take both square roots of $4$.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$y = \\pm 2$"
@@ -692,8 +1034,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$\\dfrac{-10}{2} = -5$ and $(-5)^2 = 25$",
+       "r": "Halve the coefficient of $x$, then square it."
+      },
+      {
        "w": "$x^2 - 10x + 25 = (x - 5)^2$",
-       "r": "The half goes inside the bracket."
+       "r": "Add $25$. The half, $-5$, goes inside the bracket."
+      },
+      {
+       "w": "$(x - 5)^2 = x^2 - 5x - 5x + 25$",
+       "r": "Check by expanding."
       }
      ],
      "marks": 1
@@ -728,7 +1078,15 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$y = a(x - h)^2 + k$ has vertex $(h, k)$",
-       "r": "Here $h = -3$ and $k = 7$."
+       "r": "Compare the equation with vertex form."
+      },
+      {
+       "w": "$y = -2\\big(x - (-3)\\big)^2 + 7$",
+       "r": "Write $x + 3$ as $x - (-3)$, so $h = -3$ and $k = 7$."
+      },
+      {
+       "w": "Vertex $(-3, 7)$",
+       "r": "Write the coordinates."
       }
      ],
      "marks": 1
@@ -762,8 +1120,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$3(x + 4)^2 + 7 - 48 = 3(x + 4)^2 - 41$",
-       "r": "$3 \\cdot 16 = 48$."
+       "w": "$3x^2 + 24x + 7 = 3(x^2 + 8x) + 7$",
+       "r": "Take $3$ out of the first two terms."
+      },
+      {
+       "w": "$3(x^2 + 8x + 16) + 7 - 3(16)$",
+       "r": "Adding $16$ inside the bracket adds $3 \\times 16 = 48$ in total, so subtract $48$."
+      },
+      {
+       "w": "$3(x + 4)^2 - 41$",
+       "r": "Write the square and combine $7 - 48 = -41$."
       }
      ],
      "marks": 1
@@ -797,8 +1163,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$3(x - 2)^2 \\ge 0$, so $f(x) \\ge 4$",
-       "r": "Equality holds at $x = 2$."
+       "w": "$(x - 2)^2 \\ge 0$",
+       "r": "A square is never negative."
+      },
+      {
+       "w": "$3(x - 2)^2 + 4 \\ge 4$",
+       "r": "Multiply by $3$, which is positive, then add $4$."
+      },
+      {
+       "w": "$f(2) = 3(0)^2 + 4 = 4$",
+       "r": "The least value, $4$, happens at the vertex, where $x = 2$."
       }
      ],
      "marks": 1
@@ -816,19 +1190,32 @@ window.UNITS.a1={
        "text": "Solve $x^2 + 8x + 5 = 0$. Give exact answers.",
        "sol": [
         {
+         "w": "$x^2 + 8x = -5$",
+         "r": "Subtract $5$ from both sides, so only the $x$-terms are on the left.",
+         "m": ""
+        },
+        {
          "w": "$x^2 + 8x + 16 = -5 + 16$",
-         "r": "Move the $5$, then add $4^2$ to both sides.",
-         "m": 1
+         "r": "Halve $8$ and square it: $4^2 = 16$. Add $16$ to **both** sides.",
+         "m": "M1"
         },
         {
          "w": "$(x + 4)^2 = 11$",
          "r": "Write the left side as a square.",
-         "m": 1
+         "m": "A1"
+        },
+        {
+         "w": "$x + 4 = \\pm\\sqrt{11}$",
+         "r": "Take the square root of both sides. Include both signs.",
+         "m": ""
         },
         {
          "w": "$x = -4 \\pm \\sqrt{11}$",
-         "r": "Take both square roots.",
-         "m": 1
+         "r": "Subtract $4$ from both sides.",
+         "m": "A1"
+        },
+        {
+         "n": "The answer must be exact. Decimals such as $-0.683$ do not earn the final A1."
         }
        ],
        "ans": "$x = -4 \\pm \\sqrt{11}$"
@@ -839,9 +1226,30 @@ window.UNITS.a1={
        "text": "Write down the vertex of $y = x^2 + 8x + 5$.",
        "sol": [
         {
-         "w": "$y = (x + 4)^2 - 11$, so the vertex is $(-4, -11)$",
-         "r": "Use the square from part (a).",
-         "m": 1
+         "h": "Method 1: Vertex form"
+        },
+        {
+         "w": "$y = x^2 + 8x + 16 - 16 + 5 = (x + 4)^2 - 11$",
+         "r": "Complete the square as in part (a), and keep every term on the same side.",
+         "m": ""
+        },
+        {
+         "w": "Vertex $(-4, -11)$",
+         "r": "In $y = (x - h)^2 + k$ the vertex is $(h, k)$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Axis of symmetry"
+        },
+        {
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{8}{2(1)} = -4$",
+         "r": "Find the $x$-coordinate with $a = 1$ and $b = 8$.",
+         "m": ""
+        },
+        {
+         "w": "$y = (-4)^2 + 8(-4) + 5 = 16 - 32 + 5 = -11$, so the vertex is $(-4, -11)$",
+         "r": "Substitute $x = -4$ to find $y$.",
+         "m": "A1"
         }
        ],
        "ans": "$(-4, -11)$"
@@ -862,19 +1270,45 @@ window.UNITS.a1={
        "text": "Write $f(x)$ in the form $a(x - h)^2 + k$.",
        "sol": [
         {
-         "w": "$-3(x^2 - 6x) - 20$",
-         "r": "Factor $-3$ from the first two terms only.",
-         "m": 1
+         "h": "Method 1: Complete the square"
         },
         {
-         "w": "$-3(x^2 - 6x + 9) - 20 + 27$",
-         "r": "Adding $9$ inside changes the total by $-27$.",
-         "m": 1
+         "w": "$f(x) = -3(x^2 - 6x) - 20$",
+         "r": "Take $-3$ out of the first two terms only.",
+         "m": "M1"
         },
         {
-         "w": "$-3(x - 3)^2 + 7$",
-         "r": "Write the square.",
-         "m": 1
+         "w": "$f(x) = -3(x^2 - 6x + 9 - 9) - 20$",
+         "r": "Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$ inside the bracket.",
+         "m": ""
+        },
+        {
+         "w": "$f(x) = -3(x - 3)^2 + 27 - 20$",
+         "r": "Move $-9$ out of the bracket. It is multiplied by $-3$, so it becomes $+27$.",
+         "m": "A1"
+        },
+        {
+         "w": "$f(x) = -3(x - 3)^2 + 7$",
+         "r": "Combine $27 - 20$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Find the vertex first"
+        },
+        {
+         "w": "$h = -\\dfrac{b}{2a} = -\\dfrac{18}{2(-3)} = 3$",
+         "r": "The vertex $(h, k)$ is on the axis of symmetry. Substitute $a = -3$ and $b = 18$.",
+         "m": "M1"
+        },
+        {
+         "w": "$k = f(3) = -3(3)^2 + 18(3) - 20 = -27 + 54 - 20 = 7$",
+         "r": "Substitute $x = 3$ to find $k$.",
+         "m": "A1"
+        },
+        {
+         "w": "$f(x) = -3(x - 3)^2 + 7$",
+         "r": "Write $a(x - h)^2 + k$. The value of $a$ is the same in both forms.",
+         "m": "A1"
         }
        ],
        "ans": "$f(x) = -3(x - 3)^2 + 7$"
@@ -885,9 +1319,17 @@ window.UNITS.a1={
        "text": "State the range of $f$.",
        "sol": [
         {
+         "w": "$a = -3 < 0$, so the vertex $(3, 7)$ is the highest point",
+         "r": "The graph opens downward.",
+         "m": ""
+        },
+        {
          "w": "$f(x) \\le 7$",
-         "r": "The graph opens downward from the vertex $(3, 7)$.",
-         "m": 1
+         "r": "Every output is $7$ or less.",
+         "m": "A1"
+        },
+        {
+         "n": "$y \\le 7$ is also accepted."
         }
        ],
        "ans": "$f(x) \\le 7$"
@@ -898,14 +1340,38 @@ window.UNITS.a1={
        "text": "Solve $f(x) = 0$. Give exact answers.",
        "sol": [
         {
-         "w": "$(x - 3)^2 = \\tfrac73$",
-         "r": "Rearrange the vertex form.",
-         "m": 1
+         "h": "Method 1: Use the vertex form"
+        },
+        {
+         "w": "$-3(x - 3)^2 + 7 = 0$, so $(x - 3)^2 = \\tfrac73$",
+         "r": "Subtract $7$ from both sides, then divide by $-3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x - 3 = \\pm\\sqrt{\\tfrac73}$",
+         "r": "Take both square roots.",
+         "m": ""
         },
         {
          "w": "$x = 3 \\pm \\sqrt{\\tfrac73}$",
-         "r": "Take both square roots.",
-         "m": 1
+         "r": "Add $3$ to both sides.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Quadratic formula"
+        },
+        {
+         "w": "$x = \\dfrac{-18 \\pm \\sqrt{18^2 - 4(-3)(-20)}}{2(-3)} = \\dfrac{-18 \\pm \\sqrt{84}}{-6}$",
+         "r": "Substitute $a = -3$, $b = 18$ and $c = -20$. Here $324 - 240 = 84$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{-18 \\pm 2\\sqrt{21}}{-6} = 3 \\mp \\dfrac{\\sqrt{21}}{3}$",
+         "r": "Use $\\sqrt{84} = 2\\sqrt{21}$, then divide both terms by $-6$.",
+         "m": "A1"
+        },
+        {
+         "n": "The two answers are equal: $\\sqrt{\\tfrac73} = \\sqrt{\\tfrac{21}{9}} = \\tfrac{\\sqrt{21}}{3}$."
         }
        ],
        "ans": "$x = 3 \\pm \\sqrt{\\tfrac73}$, which is $3 \\pm \\tfrac{\\sqrt{21}}{3}$"
@@ -926,19 +1392,40 @@ window.UNITS.a1={
        "text": "Find the vertex in terms of $p$.",
        "sol": [
         {
-         "w": "$x^2 - 2px + p^2 - p^2 + p + 6$",
-         "r": "Add and subtract $p^2$.",
-         "m": 1
+         "h": "Method 1: Complete the square"
         },
         {
-         "w": "$(x - p)^2 - p^2 + p + 6$",
-         "r": "Write the square.",
-         "m": 1
+         "w": "$f(x) = x^2 - 2px + p^2 - p^2 + p + 6$",
+         "r": "Half of $-2p$ is $-p$, and $(-p)^2 = p^2$. Add and subtract $p^2$.",
+         "m": "M1"
         },
         {
-         "w": "$(p, \\; -p^2 + p + 6)$",
-         "r": "Read the vertex.",
-         "m": 1
+         "w": "$f(x) = (x - p)^2 - p^2 + p + 6$",
+         "r": "Write the first three terms as a square.",
+         "m": "A1"
+        },
+        {
+         "w": "Vertex $(p, \\; -p^2 + p + 6)$",
+         "r": "Compare with $(x - h)^2 + k$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Axis of symmetry"
+        },
+        {
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-2p}{2(1)} = p$",
+         "r": "Substitute $a = 1$ and $b = -2p$.",
+         "m": "M1"
+        },
+        {
+         "w": "$f(p) = p^2 - 2p(p) + p + 6 = -p^2 + p + 6$",
+         "r": "Substitute $x = p$ and combine $p^2 - 2p^2$.",
+         "m": "A1"
+        },
+        {
+         "w": "Vertex $(p, \\; -p^2 + p + 6)$",
+         "r": "Write both coordinates.",
+         "m": "A1"
         }
        ],
        "ans": "$(p, \\; -p^2 + p + 6)$"
@@ -949,14 +1436,40 @@ window.UNITS.a1={
        "text": "Find the values of $p$ for which the vertex is on the $x$-axis.",
        "sol": [
         {
-         "w": "$-p^2 + p + 6 = 0$, so $(p - 3)(p + 2) = 0$",
-         "r": "The $y$-coordinate must be $0$.",
-         "m": 1
+         "h": "Method 1: Use the vertex"
+        },
+        {
+         "w": "$-p^2 + p + 6 = 0$",
+         "r": "A point on the $x$-axis has $y$-coordinate $0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$p^2 - p - 6 = 0$, so $(p - 3)(p + 2) = 0$",
+         "r": "Multiply both sides by $-1$, then factor.",
+         "m": ""
         },
         {
          "w": "$p = 3$ or $p = -2$",
-         "r": "Solve.",
-         "m": 1
+         "r": "Set each factor equal to $0$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Discriminant"
+        },
+        {
+         "w": "$(-2p)^2 - 4(1)(p + 6) = 0$",
+         "r": "The vertex is on the $x$-axis when $f(x) = 0$ has one repeated solution, so $b^2 - 4ac = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$4p^2 - 4p - 24 = 0$, so $p^2 - p - 6 = 0$",
+         "r": "Expand, then divide by $4$.",
+         "m": ""
+        },
+        {
+         "w": "$(p - 3)(p + 2) = 0$, so $p = 3$ or $p = -2$",
+         "r": "Factor and solve.",
+         "m": "A1"
         }
        ],
        "ans": "$p = 3$ or $p = -2$"
@@ -967,14 +1480,30 @@ window.UNITS.a1={
        "text": "As $p$ changes, what is the greatest possible $y$-coordinate of the vertex?",
        "sol": [
         {
-         "w": "$-p^2 + p + 6 = -\\left(p - \\tfrac12\\right)^2 + \\tfrac{25}{4}$",
-         "r": "Complete the square in $p$.",
-         "m": 1
+         "h": "Method 1: Complete the square in $p$"
         },
         {
-         "w": "$\\tfrac{25}{4}$, when $p = \\tfrac12$",
-         "r": "The square is $0$ there.",
-         "m": 1
+         "w": "$-(p^2 - p) + 6 = -\\left(p - \\tfrac12\\right)^2 + \\tfrac14 + 6$",
+         "r": "The $y$-coordinate $-p^2 + p + 6$ is a quadratic in $p$. Halve $-1$ and square it: $\\tfrac14$.",
+         "m": "M1"
+        },
+        {
+         "w": "Greatest value $\\tfrac{25}{4}$, when $p = \\tfrac12$",
+         "r": "The squared term is $0$ at best, which leaves $\\tfrac14 + 6$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Axis of symmetry"
+        },
+        {
+         "w": "$p = -\\dfrac{b}{2a} = -\\dfrac{1}{2(-1)} = \\tfrac12$",
+         "r": "The quadratic in $p$ opens downward, so its greatest value is at its vertex.",
+         "m": "M1"
+        },
+        {
+         "w": "$-\\left(\\tfrac12\\right)^2 + \\tfrac12 + 6 = -\\tfrac14 + \\tfrac24 + \\tfrac{24}{4} = \\tfrac{25}{4}$",
+         "r": "Substitute $p = \\tfrac12$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\tfrac{25}{4}$"
@@ -1027,8 +1556,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$3x^2 = 5 - 2x$",
+       "r": "The formula needs the form $ax^2 + bx + c = 0$."
+      },
+      {
        "w": "$3x^2 + 2x - 5 = 0$",
-       "r": "Write it in standard form first."
+       "r": "Add $2x$ to both sides and subtract $5$ from both sides."
+      },
+      {
+       "w": "$a = 3$, $b = 2$, $c = -5$",
+       "r": "Read each coefficient with its sign."
       }
      ],
      "marks": 1
@@ -1062,8 +1599,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x = \\dfrac{6 \\pm \\sqrt{20}}{2} = 3 \\pm \\sqrt5$",
-       "r": "The opposite of $-6$ is $6$."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ with $a = 1$, $b = -6$, $c = 4$",
+       "r": "Write the formula and the values first."
+      },
+      {
+       "w": "$x = \\dfrac{-(-6) \\pm \\sqrt{(-6)^2 - 4(1)(4)}}{2(1)} = \\dfrac{6 \\pm \\sqrt{20}}{2}$",
+       "r": "Substitute with brackets. The opposite of $-6$ is $+6$."
+      },
+      {
+       "w": "$x = \\dfrac{6 \\pm 2\\sqrt5}{2} = 3 \\pm \\sqrt5$",
+       "r": "Use $\\sqrt{20} = 2\\sqrt5$, then divide both terms by $2$."
       }
      ],
      "marks": 1
@@ -1097,8 +1642,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{b^2 - 4ac}}{2a}$",
+       "r": "Split the formula into two fractions. The first is the axis of symmetry."
+      },
+      {
        "w": "$x = \\tfrac43 \\pm \\tfrac{\\sqrt{10}}{3}$",
-       "r": "Split the fraction. The first part is $-\\tfrac{b}{2a}$."
+       "r": "Split the given solutions in the same way."
+      },
+      {
+       "w": "$x = \\tfrac43$",
+       "r": "The solutions are the same distance on each side of this line."
       }
      ],
      "marks": 1
@@ -1132,8 +1685,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = 49 + 80 = 129$",
-       "r": "$129$ is not a square, so it does not factor with integers."
+       "w": "$b^2 - 4ac = (-7)^2 - 4(5)(-4) = 49 + 80 = 129$",
+       "r": "Find the discriminant of $5x^2 - 7x - 4 = 0$."
+      },
+      {
+       "w": "$11^2 = 121$ and $12^2 = 144$",
+       "r": "$129$ is not a perfect square, so the quadratic does not factor with integers."
+      },
+      {
+       "w": "$x = \\dfrac{7 \\pm \\sqrt{129}}{10}$",
+       "r": "The formula gives the exact solutions in one step."
       }
      ],
      "marks": 1
@@ -1151,19 +1712,40 @@ window.UNITS.a1={
        "text": "$x^2 + 5x + 2 = 0$",
        "sol": [
         {
-         "w": "$a = 1$, $b = 5$, $c = 2$",
-         "r": "Read them from standard form.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-5 \\pm \\sqrt{25 - 8}}{2}$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ with $a = 1$, $b = 5$, $c = 2$",
+         "r": "Write the formula and read the coefficients.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{-5 \\pm \\sqrt{17}}{2}$",
-         "r": "$17$ has no square factor.",
-         "m": 1
+         "w": "$x = \\dfrac{-5 \\pm \\sqrt{5^2 - 4(1)(2)}}{2(1)}$",
+         "r": "Substitute the values.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = \\dfrac{-5 \\pm \\sqrt{25 - 8}}{2} = \\dfrac{-5 \\pm \\sqrt{17}}{2}$",
+         "r": "Work out the number under the root. $17$ has no square factor, so the root cannot be simplified.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$x^2 + 5x + \\tfrac{25}{4} = -2 + \\tfrac{25}{4}$",
+         "r": "Subtract $2$, then add $\\left(\\tfrac52\\right)^2 = \\tfrac{25}{4}$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\left(x + \\tfrac52\\right)^2 = \\tfrac{17}{4}$",
+         "r": "Write the left side as a square, and use $-2 = -\\tfrac84$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = -\\tfrac52 \\pm \\tfrac{\\sqrt{17}}{2}$",
+         "r": "Take both square roots, with $\\sqrt4 = 2$, then subtract $\\tfrac52$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{-5 \\pm \\sqrt{17}}{2}$"
@@ -1174,19 +1756,48 @@ window.UNITS.a1={
        "text": "$2x^2 - 4x - 5 = 0$",
        "sol": [
         {
-         "w": "$x = \\dfrac{4 \\pm \\sqrt{16 + 40}}{4}$",
-         "r": "$-4ac = -4(2)(-5) = 40$.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
+        },
+        {
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-(-4) \\pm \\sqrt{(-4)^2 - 4(2)(-5)}}{2(2)}$",
+         "r": "Substitute $a = 2$, $b = -4$ and $c = -5$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{4 \\pm \\sqrt{16 + 40}}{4} = \\dfrac{4 \\pm \\sqrt{56}}{4}$",
+         "r": "$-4(2)(-5) = +40$.",
+         "m": "A1"
         },
         {
          "w": "$x = \\dfrac{4 \\pm 2\\sqrt{14}}{4}$",
-         "r": "$\\sqrt{56} = 2\\sqrt{14}$.",
-         "m": 1
+         "r": "Take the square factor out: $\\sqrt{56} = \\sqrt4\\sqrt{14}$.",
+         "m": ""
         },
         {
          "w": "$x = \\dfrac{2 \\pm \\sqrt{14}}{2}$",
          "r": "Divide every term by $2$.",
-         "m": 1
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$x^2 - 2x = \\tfrac52$",
+         "r": "Add $5$ to both sides, then divide every term by $2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x^2 - 2x + 1 = \\tfrac52 + 1$, so $(x - 1)^2 = \\tfrac72$",
+         "r": "Add $(-1)^2 = 1$ to both sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 1 \\pm \\sqrt{\\tfrac72} = 1 \\pm \\tfrac{\\sqrt{14}}{2}$",
+         "r": "Take both square roots. Multiply the top and bottom of $\\tfrac72$ by $2$ to get $\\tfrac{14}{4}$.",
+         "m": "A1"
+        },
+        {
+         "n": "Divide **every** term of the numerator. $\\tfrac{4 \\pm 2\\sqrt{14}}{4}$ is not $1 \\pm 2\\sqrt{14}$."
         }
        ],
        "ans": "$x = \\dfrac{2 \\pm \\sqrt{14}}{2}$"
@@ -1207,29 +1818,39 @@ window.UNITS.a1={
        "text": "",
        "sol": [
         {
-         "w": "$(x + 2) + x = 3x(x + 2)$",
-         "r": "Multiply every term by $x(x + 2)$.",
-         "m": 1
+         "w": "$x(x + 2) \\cdot \\dfrac1x + x(x + 2) \\cdot \\dfrac{1}{x + 2} = 3x(x + 2)$",
+         "r": "Multiply every term by the common denominator $x(x + 2)$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x + 2) + x = 3x^2 + 6x$",
+         "r": "Cancel in each fraction, and expand the right side.",
+         "m": "A1"
         },
         {
          "w": "$3x^2 + 4x - 2 = 0$",
-         "r": "Expand and collect on one side.",
-         "m": 1
+         "r": "Subtract $2x + 2$ from both sides.",
+         "m": ""
         },
         {
-         "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 + 24}}{6}$",
-         "r": "Substitute into the formula.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(3)(-2)}}{2(3)}$",
+         "r": "Substitute $a = 3$, $b = 4$ and $c = -2$ into the quadratic formula.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{-4 \\pm 2\\sqrt{10}}{6} = \\dfrac{-2 \\pm \\sqrt{10}}{3}$",
-         "r": "$\\sqrt{40} = 2\\sqrt{10}$, then divide by $2$.",
-         "m": 1
+         "w": "$x = \\dfrac{-4 \\pm \\sqrt{40}}{6} = \\dfrac{-4 \\pm 2\\sqrt{10}}{6}$",
+         "r": "Work out $16 + 24 = 40$, and use $\\sqrt{40} = 2\\sqrt{10}$.",
+         "m": ""
+        },
+        {
+         "w": "$x = \\dfrac{-2 \\pm \\sqrt{10}}{3}$",
+         "r": "Divide every term by $2$.",
+         "m": "A1"
         },
         {
          "w": "Neither value is $0$ or $-2$, so both are valid",
-         "r": "Check the values that make a denominator $0$.",
-         "m": 1
+         "r": "$x = 0$ and $x = -2$ would make a denominator $0$, so check for them.",
+         "m": "R1"
         }
        ],
        "ans": "$x = \\dfrac{-2 \\pm \\sqrt{10}}{3}$"
@@ -1250,14 +1871,24 @@ window.UNITS.a1={
        "text": "Show that $r + s = -\\dfrac{b}{a}$.",
        "sol": [
         {
-         "w": "$r + s = \\dfrac{-b - b}{2a}$",
-         "r": "The square roots are opposites, so they cancel.",
-         "m": 1
+         "w": "$r + s = \\dfrac{-b + \\sqrt{b^2 - 4ac}}{2a} + \\dfrac{-b - \\sqrt{b^2 - 4ac}}{2a}$",
+         "r": "Write the sum of the two solutions.",
+         "m": "M1"
         },
         {
-         "w": "$= \\dfrac{-2b}{2a} = -\\dfrac{b}{a}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= \\dfrac{-b + \\sqrt{b^2 - 4ac} - b - \\sqrt{b^2 - 4ac}}{2a}$",
+         "r": "Add the numerators over the common denominator.",
+         "m": ""
+        },
+        {
+         "w": "$= \\dfrac{-2b}{2a}$",
+         "r": "The square roots are opposites, so they cancel.",
+         "m": "A1"
+        },
+        {
+         "w": "$= -\\dfrac{b}{a}$",
+         "r": "Divide the top and bottom by $2$.",
+         "m": "AG"
         }
        ],
        "ans": "$r + s = -\\dfrac{b}{a}$, as required"
@@ -1268,19 +1899,50 @@ window.UNITS.a1={
        "text": "Show that $rs = \\dfrac{c}{a}$.",
        "sol": [
         {
-         "w": "$rs = \\dfrac{(-b)^2 - \\left(\\sqrt{b^2 - 4ac}\\right)^2}{4a^2}$",
-         "r": "This is a sum times a difference.",
-         "m": 1
+         "h": "Method 1: Multiply the solutions"
         },
         {
-         "w": "$= \\dfrac{b^2 - b^2 + 4ac}{4a^2}$",
-         "r": "Subtract the whole expression under the root.",
-         "m": 1
+         "w": "$rs = \\dfrac{\\left(-b + \\sqrt{b^2 - 4ac}\\right)\\left(-b - \\sqrt{b^2 - 4ac}\\right)}{(2a)(2a)}$",
+         "r": "Multiply the numerators and the denominators.",
+         "m": "M1"
         },
         {
-         "w": "$= \\dfrac{4ac}{4a^2} = \\dfrac{c}{a}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= \\dfrac{(-b)^2 - \\left(\\sqrt{b^2 - 4ac}\\right)^2}{4a^2}$",
+         "r": "Use $(m + n)(m - n) = m^2 - n^2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$= \\dfrac{b^2 - (b^2 - 4ac)}{4a^2} = \\dfrac{4ac}{4a^2}$",
+         "r": "Square each term. Keep the brackets, so that $-4ac$ becomes $+4ac$.",
+         "m": "A1"
+        },
+        {
+         "w": "$= \\dfrac{c}{a}$",
+         "r": "Divide the top and bottom by $4a$.",
+         "m": "AG"
+        },
+        {
+         "h": "Method 2: Compare coefficients"
+        },
+        {
+         "w": "$ax^2 + bx + c = a(x - r)(x - s)$",
+         "r": "$r$ and $s$ are the solutions, so the quadratic has these factors.",
+         "m": "M1"
+        },
+        {
+         "w": "$= a\\left(x^2 - (r + s)x + rs\\right)$",
+         "r": "Expand the two brackets.",
+         "m": "A1"
+        },
+        {
+         "w": "$c = a \\cdot rs$",
+         "r": "Compare the constant terms on both sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$rs = \\dfrac{c}{a}$",
+         "r": "Divide both sides by $a$.",
+         "m": "AG"
         }
        ],
        "ans": "$rs = \\dfrac{c}{a}$, as required"
@@ -1291,14 +1953,24 @@ window.UNITS.a1={
        "text": "Without solving $3x^2 - 12x + 5 = 0$, find $\\dfrac1r + \\dfrac1s$.",
        "sol": [
         {
-         "w": "$\\dfrac1r + \\dfrac1s = \\dfrac{r + s}{rs}$",
-         "r": "Add the fractions.",
-         "m": 1
+         "w": "$\\dfrac1r + \\dfrac1s = \\dfrac{s}{rs} + \\dfrac{r}{rs} = \\dfrac{r + s}{rs}$",
+         "r": "Add the fractions over the common denominator $rs$.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{4}{5/3} = \\dfrac{12}{5}$",
-         "r": "$r + s = 4$ and $rs = \\tfrac53$.",
-         "m": 1
+         "w": "$r + s = -\\dfrac{b}{a} = -\\dfrac{-12}{3} = 4$",
+         "r": "Use part (a) with $a = 3$ and $b = -12$.",
+         "m": ""
+        },
+        {
+         "w": "$rs = \\dfrac{c}{a} = \\dfrac53$",
+         "r": "Use part (b) with $c = 5$.",
+         "m": ""
+        },
+        {
+         "w": "$\\dfrac{4}{5/3} = 4 \\times \\dfrac35 = \\dfrac{12}{5}$",
+         "r": "Dividing by a fraction is multiplying by its reciprocal.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{12}{5}$"
@@ -1352,8 +2024,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Below the axis from $x = -2$ to $x = 3$",
-       "r": "The endpoints give $f(x) = 0$, so they are not included."
+       "w": "$f(x) < 0$ means the graph is below the $x$-axis",
+       "r": "Turn the inequality into a statement about height."
+      },
+      {
+       "w": "The graph is below the axis between $x = -2$ and $x = 3$",
+       "r": "Read the two $x$-intercepts."
+      },
+      {
+       "w": "$-2 < x < 3$",
+       "r": "At the intercepts $f(x) = 0$, which is not less than $0$, so they are not included."
       }
      ],
      "marks": 1
@@ -1387,8 +2067,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$x^2 - 4x - 12 > 0$",
+       "r": "Subtract $4x$ and $12$ from both sides, so that one side is $0$."
+      },
+      {
        "w": "$(x - 6)(x + 2) > 0$",
-       "r": "Then find the roots and test the intervals."
+       "r": "Factor: $-6 \\times 2 = -12$ and $-6 + 2 = -4$."
+      },
+      {
+       "w": "$x < -2$ or $x > 6$",
+       "r": "The parabola opens upward, so it is above the axis outside the roots $-2$ and $6$."
       }
      ],
      "marks": 1
@@ -1422,8 +2110,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$(x - 5)(x + 5) > 0$",
-       "r": "Positive outside the roots."
+       "w": "$x^2 - 25 > 0$, so $(x - 5)(x + 5) > 0$",
+       "r": "Subtract $25$, then factor. The roots are $-5$ and $5$."
+      },
+      {
+       "w": "$(-6)^2 = 36 > 25$ and $0^2 = 0 < 25$",
+       "r": "Test a value outside the roots and a value between them."
+      },
+      {
+       "w": "$x < -5$ or $x > 5$",
+       "r": "Only the outside parts work."
       }
      ],
      "marks": 1
@@ -1457,8 +2153,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "The graph lies entirely below the $x$-axis",
-       "r": "Sketch it to see this."
+       "w": "$a < 0$, so the parabola opens downward",
+       "r": "Use the sign of the leading coefficient."
+      },
+      {
+       "w": "No real roots, so it never meets the $x$-axis",
+       "r": "The whole graph is on one side of the axis."
+      },
+      {
+       "w": "$f(x) < 0$ for all real $x$",
+       "r": "A parabola that opens downward and never meets the axis is entirely below it."
       }
      ],
      "marks": 1
@@ -1476,19 +2180,40 @@ window.UNITS.a1={
        "text": "Give the solution as an inequality.",
        "sol": [
         {
-         "w": "$(x - 5)(x + 3) \\le 0$",
-         "r": "Factor.",
-         "m": 1
+         "h": "Method 1: Sketch the graph"
         },
         {
-         "w": "Roots: $x = -3$ and $x = 5$",
-         "r": "These split the number line into three parts.",
-         "m": 1
+         "w": "$x^2 - 2x - 15 = 0$, so $(x - 5)(x + 3) = 0$",
+         "r": "First solve the equation. Find two numbers with product $-15$ and sum $-2$: they are $-5$ and $3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 5$ and $x = -3$",
+         "r": "These are the $x$-intercepts of the graph.",
+         "m": "A1"
         },
         {
          "w": "$-3 \\le x \\le 5$",
-         "r": "The graph opens upward, so it is below the axis between the roots.",
-         "m": 1
+         "r": "The graph opens upward because $a = 1 > 0$, so it is on or below the axis between the intercepts.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Test each interval"
+        },
+        {
+         "w": "$(x - 5)(x + 3) \\le 0$, with roots $-3$ and $5$",
+         "r": "Factor. The roots split the number line into three intervals.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = -4$ gives $9$, $\\; x = 0$ gives $-15$, $\\; x = 6$ gives $9$",
+         "r": "Substitute one value from each interval into $x^2 - 2x - 15$.",
+         "m": "A1"
+        },
+        {
+         "w": "$-3 \\le x \\le 5$",
+         "r": "Only the middle interval is negative. The roots are included because of $\\le$.",
+         "m": "A1"
         }
        ],
        "ans": "$-3 \\le x \\le 5$"
@@ -1500,8 +2225,8 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "[[nl -6 8 2 | [-3,5] ]]",
-         "r": "Closed circles, because the endpoints are included.",
-         "m": 1
+         "r": "Mark $-3$ and $5$ with closed circles, because $\\le$ includes them. Shade between them.",
+         "m": "A1"
         }
        ],
        "ans": "Closed circles at $-3$ and $5$, shaded between them"
@@ -1522,24 +2247,58 @@ window.UNITS.a1={
        "text": "",
        "sol": [
         {
+         "h": "Method 1: Make the leading coefficient positive"
+        },
+        {
          "w": "$2x^2 - 7x - 4 > 0$",
-         "r": "Multiply by $-1$ and reverse the inequality.",
-         "m": 1
+         "r": "Multiply every term by $-1$ and reverse the inequality sign.",
+         "m": "M1"
         },
         {
-         "w": "$(2x + 1)(x - 4) > 0$",
-         "r": "Factor.",
-         "m": 1
+         "w": "$2x^2 - 8x + x - 4 > 0$",
+         "r": "Split the middle term. The numbers $-8$ and $1$ have product $2 \\times (-4) = -8$ and sum $-7$.",
+         "m": ""
         },
         {
-         "w": "Roots: $x = -\\tfrac12$ and $x = 4$",
-         "r": "Set each factor equal to $0$.",
-         "m": 1
+         "w": "$2x(x - 4) + 1(x - 4) > 0$, so $(2x + 1)(x - 4) > 0$",
+         "r": "Factor each pair, then take out $x - 4$.",
+         "m": "A1"
+        },
+        {
+         "w": "Roots $x = -\\tfrac12$ and $x = 4$",
+         "r": "Solve $2x + 1 = 0$ and $x - 4 = 0$.",
+         "m": "A1"
         },
         {
          "w": "$x < -\\tfrac12$ or $x > 4$",
-         "r": "The upward parabola is above the axis outside the roots.",
-         "m": 1
+         "r": "This parabola opens upward, so it is above the axis outside the roots.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Keep the negative coefficient"
+        },
+        {
+         "w": "$x = \\dfrac{-7 \\pm \\sqrt{7^2 - 4(-2)(4)}}{2(-2)}$",
+         "r": "Solve $-2x^2 + 7x + 4 = 0$ with the formula, using $a = -2$, $b = 7$ and $c = 4$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{-7 \\pm \\sqrt{81}}{-4} = \\dfrac{-7 \\pm 9}{-4}$",
+         "r": "Work out $49 + 32 = 81$.",
+         "m": "A1"
+        },
+        {
+         "w": "Roots $x = -\\tfrac12$ and $x = 4$",
+         "r": "$\\tfrac{2}{-4} = -\\tfrac12$ and $\\tfrac{-16}{-4} = 4$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x < -\\tfrac12$ or $x > 4$",
+         "r": "This parabola opens downward, so it is below the axis outside the roots.",
+         "m": "A1"
+        },
+        {
+         "n": "Do not write $4 < x < -\\tfrac12$. No number is both greater than $4$ and less than $-\\tfrac12$."
         }
        ],
        "ans": "$x < -\\tfrac12$ or $x > 4$"
@@ -1561,18 +2320,23 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$x^2 + 4x - 45 \\ge 0$",
-         "r": "Move $45$ to the left side.",
-         "m": 1
+         "r": "Expand the left side and subtract $45$ from both sides.",
+         "m": "M1"
         },
         {
-         "w": "$(x + 9)(x - 5) \\ge 0$, so $x \\le -9$ or $x \\ge 5$",
-         "r": "Positive outside the roots.",
-         "m": 1
+         "w": "$(x + 9)(x - 5) \\ge 0$",
+         "r": "Find two numbers with product $-45$ and sum $4$: they are $9$ and $-5$.",
+         "m": ""
+        },
+        {
+         "w": "$x \\le -9$ or $x \\ge 5$",
+         "r": "The parabola opens upward, so it is on or above the axis outside the roots.",
+         "m": "A1"
         },
         {
          "w": "$x \\ge 5$",
-         "r": "A width is positive.",
-         "m": 1
+         "r": "A width is positive, so reject $x \\le -9$.",
+         "m": "A1"
         }
        ],
        "ans": "$x \\ge 5$"
@@ -1583,14 +2347,19 @@ window.UNITS.a1={
        "text": "Solve $x(x + 4) \\le 96$ for the possible widths.",
        "sol": [
         {
-         "w": "$(x + 12)(x - 8) \\le 0$",
-         "r": "Rearrange and factor.",
-         "m": 1
+         "w": "$x^2 + 4x - 96 \\le 0$, so $(x + 12)(x - 8) \\le 0$",
+         "r": "Expand, subtract $96$, then factor with $12 \\times (-8) = -96$ and $12 + (-8) = 4$.",
+         "m": "M1"
+        },
+        {
+         "w": "$-12 \\le x \\le 8$",
+         "r": "The parabola is on or below the axis between the roots.",
+         "m": ""
         },
         {
          "w": "$0 < x \\le 8$",
-         "r": "Keep the positive part of $-12 \\le x \\le 8$.",
-         "m": 1
+         "r": "A width is positive, so keep only the positive values.",
+         "m": "A1"
         }
        ],
        "ans": "$0 < x \\le 8$"
@@ -1602,13 +2371,23 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$5 \\le x \\le 8$",
-         "r": "Both conditions must hold.",
-         "m": 1
+         "r": "Both conditions must be true, so combine $x \\ge 5$ with $0 < x \\le 8$.",
+         "m": ""
         },
         {
-         "w": "$P = 4x + 8$, so $28 \\le P \\le 40$",
-         "r": "Substitute the two ends.",
-         "m": 1
+         "w": "$P = 2x + 2(x + 4) = 4x + 8$",
+         "r": "Add two widths and two lengths.",
+         "m": "M1"
+        },
+        {
+         "w": "$4(5) + 8 = 28$ and $4(8) + 8 = 40$",
+         "r": "$P$ increases as $x$ increases, so substitute the smallest and greatest widths.",
+         "m": ""
+        },
+        {
+         "w": "$28 \\le P \\le 40$",
+         "r": "The perimeter is from $28$ cm to $40$ cm.",
+         "m": "A1"
         }
        ],
        "ans": "From $28$ cm to $40$ cm"
@@ -1662,8 +2441,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = 9 - 40 = -31$",
-       "r": "So there are no real solutions."
+       "w": "$\\Delta = b^2 - 4ac$",
+       "r": "Write the formula for the discriminant."
+      },
+      {
+       "w": "$\\Delta = (-3)^2 - 4(2)(5)$",
+       "r": "Substitute $a = 2$, $b = -3$ and $c = 5$."
+      },
+      {
+       "w": "$\\Delta = 9 - 40 = -31$",
+       "r": "It is negative, so the equation has no real solutions."
       }
      ],
      "marks": 1
@@ -1697,8 +2484,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x = \\dfrac{-b \\pm 0}{2a}$",
-       "r": "One repeated solution."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+       "r": "The $x$-intercepts come from the quadratic formula."
+      },
+      {
+       "w": "$b^2 - 4ac = 0$ gives $x = \\dfrac{-b \\pm 0}{2a} = -\\dfrac{b}{2a}$",
+       "r": "With $0$ under the root, both signs give the same value."
+      },
+      {
+       "w": "One intercept, at the vertex",
+       "r": "The parabola touches the axis there and turns back."
       }
      ],
      "marks": 1
@@ -1732,8 +2527,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$b^2 - 4ac < 0$",
+       "r": "No real solutions means a negative discriminant."
+      },
+      {
        "w": "$k^2 - 4(1)(16) < 0$",
-       "r": "Then solve the inequality for $k$."
+       "r": "Substitute $a = 1$, $b = k$ and $c = 16$."
+      },
+      {
+       "w": "$k^2 - 64 < 0$",
+       "r": "Multiply. This is true for $-8 < k < 8$."
       }
      ],
      "marks": 1
@@ -1767,8 +2570,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x = \\dfrac{-b \\pm 7}{2a}$",
-       "r": "Both values are fractions of integers."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{49}}{2a} = \\dfrac{-b \\pm 7}{2a}$",
+       "r": "Substitute the discriminant into the quadratic formula."
+      },
+      {
+       "w": "$-b + 7$, $-b - 7$ and $2a$ are integers",
+       "r": "$a$ and $b$ are integers, so both solutions are fractions of integers."
+      },
+      {
+       "w": "Two different rational solutions",
+       "r": "Rational solutions give factors with integer coefficients."
       }
      ],
      "marks": 1
@@ -1786,14 +2597,14 @@ window.UNITS.a1={
        "text": "$4x^2 - 12x + 9 = 0$",
        "sol": [
         {
-         "w": "$144 - 144 = 0$",
-         "r": "Find $b^2 - 4ac$.",
-         "m": 1
+         "w": "$\\Delta = b^2 - 4ac = (-12)^2 - 4(4)(9) = 144 - 144 = 0$",
+         "r": "Substitute $a = 4$, $b = -12$ and $c = 9$.",
+         "m": "M1"
         },
         {
          "w": "One real solution",
-         "r": "The discriminant is $0$.",
-         "m": 1
+         "r": "A discriminant of $0$ means one repeated solution.",
+         "m": "A1"
         }
        ],
        "ans": "One"
@@ -1804,14 +2615,22 @@ window.UNITS.a1={
        "text": "$x^2 + 3x = 6$",
        "sol": [
         {
-         "w": "$9 - 4(1)(-6) = 33$",
-         "r": "Write it as $x^2 + 3x - 6 = 0$ first.",
-         "m": 1
+         "w": "$x^2 + 3x - 6 = 0$",
+         "r": "Subtract $6$ from both sides to get standard form, so $a = 1$, $b = 3$ and $c = -6$.",
+         "m": ""
+        },
+        {
+         "w": "$\\Delta = b^2 - 4ac = 3^2 - 4(1)(-6) = 9 + 24 = 33$",
+         "r": "Substitute into the discriminant.",
+         "m": "M1"
         },
         {
          "w": "Two real solutions",
          "r": "The discriminant is positive.",
-         "m": 1
+         "m": "A1"
+        },
+        {
+         "n": "Using $c = 6$ gives $-15$ and the wrong conclusion. Always write the equation as $\\ldots = 0$ first."
         }
        ],
        "ans": "Two"
@@ -1832,24 +2651,34 @@ window.UNITS.a1={
        "text": "Find the possible values of $k$.",
        "sol": [
         {
-         "w": "$(-6)^2 - 4k(k + 8) = 0$",
-         "r": "One solution means a discriminant of $0$.",
-         "m": 1
+         "w": "$\\Delta = b^2 - 4ac = 0$",
+         "r": "Exactly one real solution means a discriminant of $0$.",
+         "m": ""
+        },
+        {
+         "w": "$(-6)^2 - 4(k)(k + 8) = 0$",
+         "r": "Substitute $a = k$, $b = -6$ and $c = k + 8$.",
+         "m": "M1"
         },
         {
          "w": "$36 - 4k^2 - 32k = 0$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Expand $-4k(k + 8)$.",
+         "m": "A1"
         },
         {
-         "w": "$k^2 + 8k - 9 = 0$, so $(k + 9)(k - 1) = 0$",
-         "r": "Divide by $-4$ and factor.",
-         "m": 1
+         "w": "$k^2 + 8k - 9 = 0$",
+         "r": "Divide every term by $-4$ and put the terms in order.",
+         "m": ""
+        },
+        {
+         "w": "$(k + 9)(k - 1) = 0$",
+         "r": "Find two numbers with product $-9$ and sum $8$: they are $9$ and $-1$.",
+         "m": "M1"
         },
         {
          "w": "$k = -9$ or $k = 1$",
-         "r": "Solve.",
-         "m": 1
+         "r": "Set each factor equal to $0$.",
+         "m": "A1"
         }
        ],
        "ans": "$k = -9$ or $k = 1$"
@@ -1860,14 +2689,19 @@ window.UNITS.a1={
        "text": "Solve the equation for the positive value of $k$.",
        "sol": [
         {
-         "w": "$x^2 - 6x + 9 = 0$",
-         "r": "Substitute $k = 1$.",
-         "m": 1
+         "w": "$(1)x^2 - 6x + (1 + 8) = 0$, so $x^2 - 6x + 9 = 0$",
+         "r": "Substitute the positive value, $k = 1$.",
+         "m": "M1"
         },
         {
-         "w": "$(x - 3)^2 = 0$, so $x = 3$",
-         "r": "A repeated solution, as expected.",
-         "m": 1
+         "w": "$(x - 3)^2 = 0$",
+         "r": "This is a perfect square, as expected for one solution.",
+         "m": ""
+        },
+        {
+         "w": "$x = 3$",
+         "r": "Take the square root of both sides, then add $3$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 3$"
@@ -1889,13 +2723,18 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$x^2 - 2x + 4 = mx - 5$",
-         "r": "Set the expressions equal.",
-         "m": 1
+         "r": "At a meeting point the $y$-values are equal.",
+         "m": "M1"
         },
         {
-         "w": "$x^2 - 2x - mx + 9 = 0$, so $x^2 - (m + 2)x + 9 = 0$",
-         "r": "Collect terms and factor out $x$.",
-         "m": 1
+         "w": "$x^2 - 2x - mx + 4 + 5 = 0$",
+         "r": "Subtract $mx$ from both sides and add $5$ to both sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$x^2 - (m + 2)x + 9 = 0$",
+         "r": "Take $-x$ out of the two middle terms: $-2x - mx = -(m + 2)x$.",
+         "m": "AG"
         }
        ],
        "ans": "$x^2 - (m + 2)x + 9 = 0$, as required"
@@ -1906,19 +2745,24 @@ window.UNITS.a1={
        "text": "Find the values of $m$ for which the line touches the parabola once.",
        "sol": [
         {
-         "w": "$(m + 2)^2 - 36 = 0$",
-         "r": "The discriminant must be $0$.",
-         "m": 1
+         "w": "$\\Delta = \\big(-(m + 2)\\big)^2 - 4(1)(9) = 0$",
+         "r": "The line touches the parabola when the equation in part (a) has one solution, so set $b^2 - 4ac = 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(m + 2)^2 = 36$",
+         "r": "Add $36$ to both sides.",
+         "m": "A1"
         },
         {
          "w": "$m + 2 = \\pm 6$",
          "r": "Take both square roots.",
-         "m": 1
+         "m": ""
         },
         {
          "w": "$m = 4$ or $m = -8$",
-         "r": "Subtract $2$.",
-         "m": 1
+         "r": "Subtract $2$: $6 - 2 = 4$ and $-6 - 2 = -8$.",
+         "m": "A1"
         }
        ],
        "ans": "$m = 4$ or $m = -8$"
@@ -1929,14 +2773,19 @@ window.UNITS.a1={
        "text": "For which values of $m$ do they not meet?",
        "sol": [
         {
-         "w": "$(m + 2)^2 < 36$",
-         "r": "The discriminant must be negative.",
-         "m": 1
+         "w": "$(m + 2)^2 - 36 < 0$",
+         "r": "They do not meet when the equation has no real solutions, so $\\Delta < 0$.",
+         "m": "M1"
+        },
+        {
+         "w": "$-6 < m + 2 < 6$",
+         "r": "A square is less than $36$ when the number is between $-6$ and $6$.",
+         "m": ""
         },
         {
          "w": "$-8 < m < 4$",
-         "r": "Between the two values from part (b).",
-         "m": 1
+         "r": "Subtract $2$ from all three parts.",
+         "m": "A1"
         }
        ],
        "ans": "$-8 < m < 4$"
@@ -1989,8 +2838,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Vertex $(-5, -2)$",
-       "r": "Compare it with the vertex $(0, 0)$ of $y = x^2$."
+       "w": "$y = (x - h)^2 + k$ moves $y = x^2$ right $h$ and up $k$",
+       "r": "Compare with the general form."
+      },
+      {
+       "w": "$y = \\big(x - (-5)\\big)^2 + (-2)$",
+       "r": "Here $h = -5$ and $k = -2$."
+      },
+      {
+       "w": "Left $5$ and down $2$",
+       "r": "A negative $h$ means left, and a negative $k$ means down. The vertex moves from $(0, 0)$ to $(-5, -2)$."
       }
      ],
      "marks": 1
@@ -2024,8 +2881,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "The point $(a, b)$ moves to $\\left(\\tfrac{a}{2}, b\\right)$",
-       "r": "To get the same input, $x$ is halved."
+       "w": "$y = f(qx)$ is a horizontal stretch by a factor of $\\tfrac1q$",
+       "r": "Changes inside the function act on $x$, in the opposite way to what you may expect."
+      },
+      {
+       "w": "$q = 2$ gives a factor of $\\tfrac12$",
+       "r": "The input $2x$ reaches each value twice as fast."
+      },
+      {
+       "w": "$(a, b)$ moves to $\\left(\\tfrac{a}{2}, b\\right)$",
+       "r": "When $x = \\tfrac{a}{2}$, the input is $2 \\cdot \\tfrac{a}{2} = a$, so the output is still $b$."
       }
      ],
      "marks": 1
@@ -2059,8 +2924,15 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x$ is replaced by $-x$",
-       "r": "Horizontal changes happen inside the function."
+       "w": "$(a, b)$ moves to $(-a, b)$",
+       "r": "A reflection in the $y$-axis changes the sign of $x$ and keeps $y$."
+      },
+      {
+       "w": "$y = f(-x)$",
+       "r": "To get output $b$ at $x = -a$, the input must be $-(-a) = a$. So replace $x$ with $-x$."
+      },
+      {
+       "n": "$y = -f(x)$ changes the sign of $y$ instead. That is a reflection in the $x$-axis."
       }
      ],
      "marks": 1
@@ -2094,8 +2966,15 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x^2 \\to 3x^2 \\to 3x^2 + 4$",
-       "r": "Apply the changes in the given order."
+       "w": "$y = 3x^2$",
+       "r": "Stretch first: multiply every output by $3$."
+      },
+      {
+       "w": "$y = 3x^2 + 4$",
+       "r": "Then shift up: add $4$ to every output."
+      },
+      {
+       "n": "In the other order you would get $3(x^2 + 4) = 3x^2 + 12$, so the order matters."
       }
      ],
      "marks": 1
@@ -2113,14 +2992,22 @@ window.UNITS.a1={
        "text": "Write the equation of $g$.",
        "sol": [
         {
-         "w": "$-x^2$",
-         "r": "The reflection changes the sign of the output.",
-         "m": 1
+         "w": "$y = -x^2$",
+         "r": "Reflect in the $x$-axis: multiply the output by $-1$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = -(x - 3)^2$",
+         "r": "Shift right $3$: replace $x$ with $x - 3$.",
+         "m": ""
         },
         {
          "w": "$g(x) = -(x - 3)^2 + 5$",
-         "r": "Shift right with $x - 3$, and up with $+5$.",
-         "m": 1
+         "r": "Shift up $5$: add $5$ to the output.",
+         "m": "A1"
+        },
+        {
+         "n": "The expanded form $g(x) = -x^2 + 6x - 4$ is also correct."
         }
        ],
        "ans": "$g(x) = -(x - 3)^2 + 5$"
@@ -2131,14 +3018,14 @@ window.UNITS.a1={
        "text": "State the vertex of $g$ and whether it is a maximum or a minimum.",
        "sol": [
         {
-         "w": "$(3, 5)$",
-         "r": "The vertex $(0,0)$ moves right $3$ and up $5$.",
-         "m": 1
+         "w": "Vertex $(3, 5)$",
+         "r": "In $a(x - h)^2 + k$ the vertex is $(h, k)$. You can also move $(0, 0)$ right $3$ and up $5$.",
+         "m": "A1"
         },
         {
          "w": "Maximum",
-         "r": "The parabola opens downward.",
-         "m": 1
+         "r": "$a = -1$ is negative, so the parabola opens downward and the vertex is the highest point.",
+         "m": "A1"
         }
        ],
        "ans": "$(3, 5)$, a maximum"
@@ -2159,9 +3046,14 @@ window.UNITS.a1={
        "text": "$y = f(x - 2) + 1$",
        "sol": [
         {
+         "w": "$x$: $6 + 2 = 8$, $\\; y$: $-4 + 1 = -3$",
+         "r": "$f(x - 2)$ shifts right $2$, and $+1$ shifts up $1$.",
+         "m": ""
+        },
+        {
          "w": "$(8, -3)$",
-         "r": "Right $2$ and up $1$.",
-         "m": 1
+         "r": "Write the new point.",
+         "m": "A1"
         }
        ],
        "ans": "$(8, -3)$"
@@ -2172,14 +3064,14 @@ window.UNITS.a1={
        "text": "$y = -3f(x)$",
        "sol": [
         {
-         "w": "$x$ stays $6$",
-         "r": "The change is outside the function.",
-         "m": 1
+         "w": "$x = 6$ is unchanged",
+         "r": "The multiplication is outside the function, so it acts only on $y$.",
+         "m": "M1"
         },
         {
-         "w": "$(6, 12)$",
-         "r": "$-3 \\cdot (-4) = 12$.",
-         "m": 1
+         "w": "$y = -3f(6) = -3(-4) = 12$, so the point is $(6, 12)$",
+         "r": "Multiply the $y$-coordinate by $-3$.",
+         "m": "A1"
         }
        ],
        "ans": "$(6, 12)$"
@@ -2190,19 +3082,27 @@ window.UNITS.a1={
        "text": "$y = 2f(3x) - 5$",
        "sol": [
         {
-         "w": "$3x = 6$, so $x = 2$",
-         "r": "The input of $f$ must still be $6$.",
-         "m": 1
+         "w": "$3x = 6$",
+         "r": "The point tells you only that $f(6) = -4$, so the input of $f$ must be $6$.",
+         "m": "M1"
         },
         {
-         "w": "$2(-4) - 5$",
-         "r": "Multiply the output first, then subtract.",
-         "m": 1
+         "w": "$x = 2$",
+         "r": "Divide both sides by $3$.",
+         "m": "A1"
         },
         {
-         "w": "$(2, -13)$",
-         "r": "Combine.",
-         "m": 1
+         "w": "$y = 2f(3 \\times 2) - 5 = 2f(6) - 5$",
+         "r": "Substitute $x = 2$ into the new function.",
+         "m": ""
+        },
+        {
+         "w": "$y = 2(-4) - 5 = -8 - 5 = -13$, so the point is $(2, -13)$",
+         "r": "Use $f(6) = -4$. Multiply before you subtract.",
+         "m": "A1"
+        },
+        {
+         "n": "The $x$-coordinate is divided by $3$, not multiplied by $3$."
         }
        ],
        "ans": "$(2, -13)$"
@@ -2223,19 +3123,45 @@ window.UNITS.a1={
        "text": "Write $f(x)$ in vertex form.",
        "sol": [
         {
-         "w": "$2(x^2 - 6x) + 11$",
-         "r": "Factor $2$ from the first two terms.",
-         "m": 1
+         "h": "Method 1: Complete the square"
         },
         {
-         "w": "$2(x - 3)^2 - 18 + 11$",
-         "r": "$2 \\cdot 9 = 18$ must be subtracted.",
-         "m": 1
+         "w": "$f(x) = 2(x^2 - 6x) + 11$",
+         "r": "Take $2$ out of the first two terms.",
+         "m": "M1"
         },
         {
-         "w": "$2(x - 3)^2 - 7$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$f(x) = 2(x^2 - 6x + 9 - 9) + 11$",
+         "r": "Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$ inside the bracket.",
+         "m": ""
+        },
+        {
+         "w": "$f(x) = 2(x - 3)^2 - 18 + 11$",
+         "r": "Move $-9$ out of the bracket. It is multiplied by $2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$f(x) = 2(x - 3)^2 - 7$",
+         "r": "Combine $-18 + 11$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Find the vertex first"
+        },
+        {
+         "w": "$h = -\\dfrac{b}{2a} = -\\dfrac{-12}{2(2)} = 3$",
+         "r": "Substitute $a = 2$ and $b = -12$ into the axis of symmetry formula.",
+         "m": "M1"
+        },
+        {
+         "w": "$k = f(3) = 2(3)^2 - 12(3) + 11 = 18 - 36 + 11 = -7$",
+         "r": "Substitute $x = 3$ to find $k$.",
+         "m": "A1"
+        },
+        {
+         "w": "$f(x) = 2(x - 3)^2 - 7$",
+         "r": "Write $a(x - h)^2 + k$ with $a = 2$.",
+         "m": "A1"
         }
        ],
        "ans": "$f(x) = 2(x - 3)^2 - 7$"
@@ -2246,19 +3172,22 @@ window.UNITS.a1={
        "text": "Describe, in order, transformations that change $y = x^2$ into $y = f(x)$.",
        "sol": [
         {
-         "w": "Vertical stretch by a factor of $2$",
-         "r": "The coefficient of the square.",
-         "m": 1
+         "w": "Vertical stretch by a factor of $2$: $\\; y = 2x^2$",
+         "r": "Compare $f(x) = 2(x - 3)^2 - 7$ with $a(x - h)^2 + k$. The $2$ multiplies the output.",
+         "m": "A1"
         },
         {
-         "w": "Shift right $3$",
-         "r": "$x - 3$ inside the bracket.",
-         "m": 1
+         "w": "Shift right $3$: $\\; y = 2(x - 3)^2$",
+         "r": "$x$ is replaced by $x - 3$.",
+         "m": "A1"
         },
         {
-         "w": "Shift down $7$",
-         "r": "$-7$ outside. It must come after the stretch.",
-         "m": 1
+         "w": "Shift down $7$: $\\; y = 2(x - 3)^2 - 7$",
+         "r": "$7$ is subtracted from the output.",
+         "m": "A1"
+        },
+        {
+         "n": "The shift down must come after the stretch. Otherwise the $7$ would be doubled too."
         }
        ],
        "ans": "Vertical stretch by $2$, then right $3$ and down $7$"
@@ -2269,14 +3198,35 @@ window.UNITS.a1={
        "text": "The graph of $f$ is shrunk horizontally by a factor of $\\tfrac12$ to give $h$. Find the vertex of $h$.",
        "sol": [
         {
-         "w": "$h(x) = f(2x)$",
-         "r": "A shrink by $\\tfrac12$ replaces $x$ with $2x$.",
-         "m": 1
+         "h": "Method 1: Move the vertex"
+        },
+        {
+         "w": "The vertex of $f$ is $(3, -7)$",
+         "r": "Use the vertex form from part (a).",
+         "m": ""
+        },
+        {
+         "w": "$\\left(\\tfrac12 \\times 3, \\; -7\\right)$",
+         "r": "A horizontal shrink by a factor of $\\tfrac12$ multiplies each $x$-coordinate by $\\tfrac12$ and keeps $y$.",
+         "m": "M1"
         },
         {
          "w": "$\\left(\\tfrac32, -7\\right)$",
-         "r": "Halve the $x$-coordinate and keep the $y$-coordinate.",
-         "m": 1
+         "r": "Write the coordinates.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Find the equation of $h$"
+        },
+        {
+         "w": "$h(x) = f(2x) = 2(2x - 3)^2 - 7$",
+         "r": "Replace $x$ with $2x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$2x - 3 = 0$ gives $x = \\tfrac32$, so the vertex is $\\left(\\tfrac32, -7\\right)$",
+         "r": "The square is $0$ at the vertex.",
+         "m": "A1"
         }
        ],
        "ans": "$\\left(\\tfrac32, -7\\right)$"
@@ -2330,8 +3280,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Upper $-$ lower",
-       "r": "Both heights are taken at the same $x$."
+       "w": "Upper height $= f(x)$ and lower height $= g(x)$",
+       "r": "On this interval the graph of $f$ is above the graph of $g$."
+      },
+      {
+       "w": "$d(x) = f(x) - g(x)$",
+       "r": "Subtract the lower height from the upper height at the same $x$. The result is positive."
       }
      ],
      "marks": 1
@@ -2365,8 +3319,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{1 + 7}{2} = 4$",
-       "r": "The axis of symmetry of the distance function."
+       "w": "$d(1) = 0$ and $d(7) = 0$",
+       "r": "The graphs meet at these points, so the distance is $0$ there. They are the roots of $d$."
+      },
+      {
+       "w": "$x = \\dfrac{1 + 7}{2} = 4$",
+       "r": "The vertex of a quadratic is halfway between its roots."
       }
      ],
      "marks": 1
@@ -2400,8 +3358,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$10 - x^2 - x^2 + 4x$",
-       "r": "Put $g$ in brackets before you subtract."
+       "w": "$d(x) = (10 - x^2) - (x^2 - 4x)$",
+       "r": "Write each function in brackets."
+      },
+      {
+       "w": "$d(x) = 10 - x^2 - x^2 + 4x$",
+       "r": "Subtracting changes the sign of both terms of $g$."
+      },
+      {
+       "w": "$d(x) = -2x^2 + 4x + 10$",
+       "r": "Combine like terms."
       }
      ],
      "marks": 1
@@ -2435,8 +3401,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$d(4) = 8$ and $d(3) = 5$",
-       "r": "Always compare the vertex with the domain."
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-1)} = 5$",
+       "r": "Find the vertex. It is outside the domain $2 \\le x \\le 4$."
+      },
+      {
+       "w": "$d(2) = -4 + 20 - 16 = 0$ and $d(4) = -16 + 40 - 16 = 8$",
+       "r": "The greatest value must then be at an endpoint, so find both."
+      },
+      {
+       "w": "$x = 4$",
+       "r": "The distance increases all the way to $x = 4$."
       }
      ],
      "marks": 1
@@ -2454,14 +3428,35 @@ window.UNITS.a1={
        "text": "Find the $x$-values where the graphs meet.",
        "sol": [
         {
-         "w": "$x^2 - x - 6 = 0$",
-         "r": "Set them equal.",
-         "m": 1
+         "h": "Method 1: Factor"
+        },
+        {
+         "w": "$x^2 = x + 6$, so $x^2 - x - 6 = 0$",
+         "r": "At a meeting point $g(x) = f(x)$. Move every term to one side.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x - 3)(x + 2) = 0$",
+         "r": "Find two numbers with product $-6$ and sum $-1$: they are $-3$ and $2$.",
+         "m": ""
         },
         {
          "w": "$x = -2$ and $x = 3$",
-         "r": "Factor, or use the intersection command.",
-         "m": 1
+         "r": "Set each factor equal to $0$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "$y_1 = x + 6$ and $y_2 = x^2$",
+         "r": "Graph both functions.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = -2$ and $x = 3$",
+         "r": "Use G-Solv, then INTSECT, for each point.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -2$ and $x = 3$"
@@ -2472,19 +3467,51 @@ window.UNITS.a1={
        "text": "Find the greatest vertical distance between the graphs for $-2 \\le x \\le 3$.",
        "sol": [
         {
-         "w": "$d(x) = x + 6 - x^2$",
-         "r": "The line is the upper graph.",
-         "m": 1
+         "w": "$d(x) = f(x) - g(x) = x + 6 - x^2$",
+         "r": "The line is above the parabola here: at $x = 0$ the heights are $6$ and $0$. Subtract lower from upper.",
+         "m": "M1"
         },
         {
-         "w": "Greatest at $x = 0.5$",
-         "r": "Use the maximum command, or go halfway between the roots.",
-         "m": 1
+         "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$d(0.5) = 6.25$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{1}{2(-1)} = 0.5$",
+         "r": "Substitute $a = -1$ and $b = 1$. The vertex is inside the domain.",
+         "m": "A1"
+        },
+        {
+         "w": "$d(0.5) = 0.5 + 6 - 0.5^2 = 6.25$",
+         "r": "Substitute to find the greatest distance.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$d(x) = -(x^2 - x) + 6 = -\\left(x - \\tfrac12\\right)^2 + \\tfrac14 + 6$",
+         "r": "Take out $-1$, then halve $-1$ and square it: $\\tfrac14$.",
+         "m": "A1"
+        },
+        {
+         "w": "Greatest distance $6.25$, at $x = 0.5$",
+         "r": "The squared term is $0$ at best.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 3: Graphing calculator"
+        },
+        {
+         "w": "Maximum at $x = 0.5$",
+         "r": "Graph $y = x + 6 - x^2$ and use G-Solv, then MAX.",
+         "m": "A1"
+        },
+        {
+         "w": "Greatest distance $6.25$",
+         "r": "Read the $y$-coordinate.",
+         "m": "A1"
+        },
+        {
+         "n": "The question asks for the distance, $6.25$, not the value of $x$."
         }
        ],
        "ans": "$6.25$"
@@ -2505,14 +3532,40 @@ window.UNITS.a1={
        "text": "Find the $x$-values where the graphs meet.",
        "sol": [
         {
+         "h": "Method 1: Factor"
+        },
+        {
+         "w": "$-x^2 + 6x + 1 = x^2 - 4x + 9$",
+         "r": "Set $f(x) = g(x)$.",
+         "m": "M1"
+        },
+        {
          "w": "$-2x^2 + 10x - 8 = 0$",
-         "r": "Set $f(x) - g(x) = 0$.",
-         "m": 1
+         "r": "Move every term to the left side.",
+         "m": ""
+        },
+        {
+         "w": "$x^2 - 5x + 4 = 0$, so $(x - 1)(x - 4) = 0$",
+         "r": "Divide by $-2$, then factor.",
+         "m": ""
         },
         {
          "w": "$x = 1$ and $x = 4$",
-         "r": "Divide by $-2$ and factor.",
-         "m": 1
+         "r": "Set each factor equal to $0$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "$y_1 = -x^2 + 6x + 1$ and $y_2 = x^2 - 4x + 9$",
+         "r": "Graph both functions.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 1$ and $x = 4$",
+         "r": "Use G-Solv, then INTSECT, for each point.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 1$ and $x = 4$"
@@ -2523,19 +3576,40 @@ window.UNITS.a1={
        "text": "Find the greatest vertical distance between the graphs for $1 \\le x \\le 4$.",
        "sol": [
         {
-         "w": "$d(x) = -2x^2 + 10x - 8$",
-         "r": "$f$ is above $g$: test $x = 2$, where $f = 9$ and $g = 5$.",
-         "m": 1
+         "w": "$f(2) = 9$ and $g(2) = 5$",
+         "r": "Test a value between $1$ and $4$ to see which graph is above. Here it is $f$.",
+         "m": ""
         },
         {
-         "w": "Vertex at $x = 2.5$",
-         "r": "Halfway between $1$ and $4$.",
-         "m": 1
+         "w": "$d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$",
+         "r": "Subtract the lower function in brackets.",
+         "m": "M1"
         },
         {
-         "w": "$d(2.5) = 4.5$",
-         "r": "Substitute.",
-         "m": 1
+         "h": "Method 1: Axis of symmetry"
+        },
+        {
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-2)} = 2.5$",
+         "r": "Substitute $a = -2$ and $b = 10$. This is halfway between $1$ and $4$, as expected.",
+         "m": "A1"
+        },
+        {
+         "w": "$d(2.5) = -2(6.25) + 25 - 8 = 4.5$",
+         "r": "Substitute $x = 2.5$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "Maximum at $x = 2.5$",
+         "r": "Graph $y = -2x^2 + 10x - 8$ and use G-Solv, then MAX.",
+         "m": "A1"
+        },
+        {
+         "w": "Greatest distance $4.5$",
+         "r": "Read the $y$-coordinate.",
+         "m": "A1"
         }
        ],
        "ans": "$4.5$"
@@ -2556,14 +3630,14 @@ window.UNITS.a1={
        "text": "Write the vertical distance $d(x)$ from the road to the cable.",
        "sol": [
         {
-         "w": "$d(x) = 0.02x^2 + 0.4x + 6 - 0.1x^2$",
-         "r": "Cable minus road.",
-         "m": 1
+         "w": "$d(x) = (0.02x^2 + 0.4x + 6) - 0.1x^2$",
+         "r": "The cable is above the road, so subtract the road from the cable.",
+         "m": "M1"
         },
         {
          "w": "$d(x) = -0.08x^2 + 0.4x + 6$",
-         "r": "Combine like terms.",
-         "m": 1
+         "r": "Combine $0.02x^2 - 0.1x^2$.",
+         "m": "A1"
         }
        ],
        "ans": "$d(x) = -0.08x^2 + 0.4x + 6$"
@@ -2574,14 +3648,30 @@ window.UNITS.a1={
        "text": "Find the greatest distance.",
        "sol": [
         {
-         "w": "Vertex at $x = \\dfrac{0.4}{0.16} = 2.5$",
-         "r": "This is inside the domain.",
-         "m": 1
+         "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$d(2.5) = 6.5$ m",
-         "r": "Substitute, or use the maximum command.",
-         "m": 1
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{0.4}{2(-0.08)} = 2.5$",
+         "r": "Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \\le x \\le 12$.",
+         "m": "M1"
+        },
+        {
+         "w": "$d(2.5) = -0.08(6.25) + 0.4(2.5) + 6 = -0.5 + 1 + 6 = 6.5$ m",
+         "r": "Substitute $x = 2.5$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "$y = -0.08x^2 + 0.4x + 6$ for $0 \\le x \\le 12$",
+         "r": "Graph the distance function and use G-Solv, then MAX.",
+         "m": "M1"
+        },
+        {
+         "w": "$6.5$ m",
+         "r": "Read the $y$-coordinate of the maximum $(2.5, 6.5)$.",
+         "m": "A1"
         }
        ],
        "ans": "$6.5$ m"
@@ -2593,18 +3683,44 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$-0.08x^2 + 0.4x + 6 < 4$",
-         "r": "Not enough space means a distance under $4$ m.",
-         "m": 1
+         "r": "There is not enough space when the distance is less than the height of the truck.",
+         "m": "M1"
         },
         {
-         "w": "$d(x) = 4$ at $x = 8.09$",
-         "r": "Use the intersection command. The other solution is negative.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
+        },
+        {
+         "w": "$-0.08x^2 + 0.4x + 2 = 0$",
+         "r": "Find where the distance is exactly $4$: subtract $4$ from both sides.",
+         "m": ""
+        },
+        {
+         "w": "$x = \\dfrac{-0.4 \\pm \\sqrt{0.4^2 - 4(-0.08)(2)}}{2(-0.08)} = \\dfrac{-0.4 \\pm \\sqrt{0.8}}{-0.16}$",
+         "r": "Substitute $a = -0.08$, $b = 0.4$ and $c = 2$.",
+         "m": ""
+        },
+        {
+         "w": "$x = 8.09 \\; (8.09016\\ldots)$ or $x = -3.09$",
+         "r": "Evaluate. Reject the negative value, because $0 \\le x \\le 12$.",
+         "m": "A1"
         },
         {
          "w": "$8.09 < x \\le 12$",
-         "r": "The distance keeps decreasing after that point.",
-         "m": 1
+         "r": "The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 12$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "$x = 8.09 \\; (8.09016\\ldots)$",
+         "r": "Graph $y_1 = d(x)$ and $y_2 = 4$, and use G-Solv, then INTSECT.",
+         "m": "A1"
+        },
+        {
+         "w": "$8.09 < x \\le 12$",
+         "r": "The graph of $d$ is below the line $y = 4$ to the right of this point.",
+         "m": "A1"
         }
        ],
        "ans": "$8.09 < x \\le 12$"
@@ -2658,8 +3774,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x - (-x) = 2x$",
-       "r": "Right end minus left end."
+       "w": "Left end $-x$ and right end $x$",
+       "r": "$y = 9 - x^2$ is symmetric about the $y$-axis, so the rectangle is too."
+      },
+      {
+       "w": "Width $= x - (-x) = 2x$",
+       "r": "Subtract the left end from the right end."
       }
      ],
      "marks": 1
@@ -2693,8 +3813,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$2x(9 - x^2) = 18x - 2x^3$",
-       "r": "Distribute."
+       "w": "Area $=$ width $\\times$ height",
+       "r": "Write the formula."
+      },
+      {
+       "w": "$A(x) = 2x(9 - x^2)$",
+       "r": "Substitute the two expressions."
+      },
+      {
+       "w": "$A(x) = 18x - 2x^3$",
+       "r": "Multiply $2x$ by each term."
       }
      ],
      "marks": 1
@@ -2728,8 +3856,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$2x > 0$ and $9 - x^2 > 0$",
-       "r": "Combine both conditions."
+       "w": "$2x > 0$, so $x > 0$",
+       "r": "The width must be positive."
+      },
+      {
+       "w": "$9 - x^2 > 0$, so $x^2 < 9$ and $-3 < x < 3$",
+       "r": "The height must be positive."
+      },
+      {
+       "w": "$0 < x < 3$",
+       "r": "Both conditions must be true."
       }
      ],
      "marks": 1
@@ -2763,8 +3899,20 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$2\\sqrt3 \\approx 3.46$ and $9 - 3 = 6$",
-       "r": "The product is $20.8$, which checks."
+       "w": "$x = 1.73$ and $A = 20.8$",
+       "r": "The maximum point gives the value of $x$ and the area, not the dimensions."
+      },
+      {
+       "w": "Width $= 2x = 2(1.7320\\ldots) = 3.46$",
+       "r": "Substitute into the width."
+      },
+      {
+       "w": "Height $= 9 - x^2 = 9 - 3 = 6$",
+       "r": "Substitute into the height, using $x = \\sqrt3$."
+      },
+      {
+       "w": "$3.4641\\ldots \\times 6 = 20.8$",
+       "r": "Check that the product is the area."
       }
      ],
      "marks": 1
@@ -2782,14 +3930,14 @@ window.UNITS.a1={
        "text": "Write its area as a function of $x$.",
        "sol": [
         {
-         "w": "$A = xy$",
-         "r": "Width $x$ and height $y$.",
-         "m": 1
+         "w": "Area $=$ width $\\times$ height $= x \\cdot y$",
+         "r": "The rectangle goes from the origin to $(x, y)$.",
+         "m": "M1"
         },
         {
-         "w": "$A(x) = x(10 - 2x)$",
-         "r": "Substitute the height.",
-         "m": 1
+         "w": "$A(x) = x(10 - 2x) = 10x - 2x^2$",
+         "r": "The corner is on the line, so substitute $y = 10 - 2x$ and expand.",
+         "m": "A1"
         }
        ],
        "ans": "$A(x) = 10x - 2x^2$"
@@ -2800,14 +3948,43 @@ window.UNITS.a1={
        "text": "Find the greatest area.",
        "sol": [
         {
-         "w": "Vertex at $x = 2.5$",
-         "r": "Halfway between the roots $0$ and $5$.",
-         "m": 1
+         "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$A(2.5) = 12.5$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-2)} = 2.5$",
+         "r": "$A$ is a quadratic that opens downward. Substitute $a = -2$ and $b = 10$.",
+         "m": "M1"
+        },
+        {
+         "w": "$A(2.5) = 10(2.5) - 2(2.5)^2 = 25 - 12.5 = 12.5$",
+         "r": "Substitute $x = 2.5$ into the area.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$A(x) = -2(x^2 - 5x) = -2(x - 2.5)^2 + 12.5$",
+         "r": "Take out $-2$. Halve $-5$ and square it: $6.25$, and $2 \\times 6.25 = 12.5$.",
+         "m": "M1"
+        },
+        {
+         "w": "Greatest area $12.5$",
+         "r": "The squared term is $0$ at best, when $x = 2.5$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 3: Graphing calculator"
+        },
+        {
+         "w": "$y = 10x - 2x^2$ for $0 < x < 5$",
+         "r": "Graph the area function and use G-Solv, then MAX.",
+         "m": "M1"
+        },
+        {
+         "w": "Greatest area $12.5$",
+         "r": "Read the $y$-coordinate of $(2.5, 12.5)$.",
+         "m": "A1"
         }
        ],
        "ans": "$12.5$"
@@ -2828,14 +4005,24 @@ window.UNITS.a1={
        "text": "Show that its area is $A(x) = 32x - 2x^3$.",
        "sol": [
         {
-         "w": "Width $2x$, height $16 - x^2$",
-         "r": "The graph is symmetric about the $y$-axis.",
-         "m": 1
+         "w": "Width $= x - (-x) = 2x$",
+         "r": "The graph is symmetric about the $y$-axis, so the base goes from $-x$ to $x$.",
+         "m": "M1"
         },
         {
-         "w": "$A(x) = 2x(16 - x^2) = 32x - 2x^3$",
-         "r": "Multiply.",
-         "m": 1
+         "w": "Height $= 16 - x^2$",
+         "r": "The upper corner is on the curve, so the height is its $y$-coordinate.",
+         "m": ""
+        },
+        {
+         "w": "$A(x) = 2x(16 - x^2)$",
+         "r": "Multiply width by height.",
+         "m": "A1"
+        },
+        {
+         "w": "$A(x) = 32x - 2x^3$",
+         "r": "Expand the bracket.",
+         "m": "AG"
         }
        ],
        "ans": "$A(x) = 32x - 2x^3$, as required"
@@ -2846,19 +4033,22 @@ window.UNITS.a1={
        "text": "Find the greatest area and the dimensions of that rectangle, to 3 significant figures.",
        "sol": [
         {
-         "w": "Greatest at $x = 2.309\\ldots$",
-         "r": "Use the maximum command on $0 < x < 4$.",
-         "m": 1
+         "w": "$y = 32x - 2x^3$ for $0 < x < 4$",
+         "r": "Graph the area function. It is a cubic, so the axis of symmetry formula does not apply.",
+         "m": "M1"
         },
         {
-         "w": "Area $= 49.3$",
-         "r": "Read the $y$-value.",
-         "m": 1
+         "w": "Greatest area $49.3 \\; (49.2672\\ldots)$, at $x = 2.30940\\ldots$",
+         "r": "Use G-Solv, then MAX, and read both coordinates.",
+         "m": "A1"
         },
         {
-         "w": "$4.62$ by $10.7$",
-         "r": "Use $2x$ and $16 - x^2$ with the unrounded $x$.",
-         "m": 1
+         "w": "Width $= 2(2.30940\\ldots) = 4.62$ and height $= 16 - (2.30940\\ldots)^2 = 10.7$",
+         "r": "Substitute the unrounded $x$ into the width and the height.",
+         "m": "A1"
+        },
+        {
+         "n": "Keep $x$ unrounded until the end. Check: $4.6188 \\times 10.6667 = 49.267$."
         }
        ],
        "ans": "$49.3$, with dimensions $4.62$ by $10.7$"
@@ -2879,14 +4069,14 @@ window.UNITS.a1={
        "text": "Write the area of the triangle as a function of $x$.",
        "sol": [
         {
-         "w": "$A = \\tfrac12 \\cdot x \\cdot y$",
-         "r": "The right angle is at $P$.",
-         "m": 1
+         "w": "$A = \\tfrac12 \\times$ base $\\times$ height $= \\tfrac12 xy$",
+         "r": "The right angle is at $P$, so $OP = x$ is the base and $PQ = y$ is the height.",
+         "m": "M1"
         },
         {
          "w": "$A(x) = \\tfrac12 x(8x - x^2) = 4x^2 - \\tfrac12 x^3$",
-         "r": "Substitute for $y$.",
-         "m": 1
+         "r": "$Q$ is on the curve, so substitute $y = 8x - x^2$ and expand.",
+         "m": "A1"
         }
        ],
        "ans": "$A(x) = 4x^2 - \\tfrac12 x^3$"
@@ -2897,19 +4087,19 @@ window.UNITS.a1={
        "text": "Find the greatest area, and the coordinates of $Q$ when it happens. Give values to 3 significant figures.",
        "sol": [
         {
-         "w": "Greatest at $x = 5.333\\ldots$",
-         "r": "Use the maximum command.",
-         "m": 1
+         "w": "$y = 4x^2 - \\tfrac12 x^3$ for $0 < x < 8$",
+         "r": "Graph the area function and use G-Solv, then MAX.",
+         "m": "M1"
         },
         {
-         "w": "Area $= 37.9$",
-         "r": "Read the $y$-value of the maximum.",
-         "m": 1
+         "w": "Greatest area $37.9 \\; (37.9259\\ldots)$, at $x = 5.33333\\ldots$",
+         "r": "Read both coordinates of the maximum point.",
+         "m": "A1"
         },
         {
-         "w": "$Q = (5.33, 14.2)$",
-         "r": "$8x - x^2$ at the unrounded $x$.",
-         "m": 1
+         "w": "$y = 8(5.33333\\ldots) - (5.33333\\ldots)^2 = 14.2 \\; (14.2222\\ldots)$, so $Q = (5.33, 14.2)$",
+         "r": "Substitute the unrounded $x$ into the curve, not into the area.",
+         "m": "A1"
         }
        ],
        "ans": "Area $37.9$, with $Q = (5.33, 14.2)$"
@@ -2920,14 +4110,14 @@ window.UNITS.a1={
        "text": "A student says the greatest area must happen at $x = 4$, because the curve is highest there. Explain why this is not correct.",
        "sol": [
         {
-         "w": "At $x = 4$ the height is greatest, but the area also depends on the base",
-         "r": "Area is $\\tfrac12 \\cdot$ base $\\cdot$ height.",
-         "m": 1
+         "w": "$A = \\tfrac12 \\times$ base $\\times$ height, and both change with $x$",
+         "r": "The height is greatest at $x = 4$, but the base is still growing there.",
+         "m": "R1"
         },
         {
-         "w": "Moving past $x = 4$, the base grows faster than the height falls, and $A(4) = 32 < 37.9$",
-         "r": "Compare the two areas.",
-         "m": 1
+         "w": "$A(4) = 4(4)^2 - \\tfrac12(4)^3 = 64 - 32 = 32$, and $32 < 37.9$",
+         "r": "Compare the area at $x = 4$ with the greatest area from part (b).",
+         "m": "A1"
         }
        ],
        "ans": "The base also changes, and $A(4) = 32$ is smaller"
@@ -2983,7 +4173,11 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$x + x + L = 60$",
-       "r": "Solve for $L$."
+       "r": "The fence covers two sides of length $x$ and the opposite side, $L$. The wall needs no fence."
+      },
+      {
+       "w": "$L = 60 - 2x$",
+       "r": "Subtract $2x$ from both sides."
       }
      ],
      "marks": 1
@@ -3017,8 +4211,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$h(0) = 2$",
-       "r": "Substitute $t = 0$."
+       "w": "$h(0) = -5(0)^2 + 20(0) + 2 = 2$",
+       "r": "The ball is thrown at $t = 0$, so substitute $t = 0$."
+      },
+      {
+       "w": "$2$ is the height at the start",
+       "r": "The constant term of $h$ is its value at $t = 0$."
       }
      ],
      "marks": 1
@@ -3052,8 +4250,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$w > 0$, so $w = 9$",
-       "r": "Check each solution against the context."
+       "w": "$w > 0$",
+       "r": "The context gives a condition: a width is a positive length."
+      },
+      {
+       "w": "$w = -14$ is rejected, so $w = 9$",
+       "r": "Only one solution meets the condition."
       }
      ],
      "marks": 1
@@ -3088,7 +4290,15 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "Revenue $=$ price $\\times$ number sold",
-       "r": "Write each one in terms of $n$."
+       "r": "Write the formula in words."
+      },
+      {
+       "w": "Price $= 10 + 1n$ and number sold $= 80 - 4n$",
+       "r": "Write each quantity after $n$ increases."
+      },
+      {
+       "w": "$R = (10 + n)(80 - 4n)$",
+       "r": "Multiply."
       }
      ],
      "marks": 1
@@ -3106,14 +4316,30 @@ window.UNITS.a1={
        "text": "Find the greatest height and when it happens.",
        "sol": [
         {
-         "w": "$t = 1.22$ s",
-         "r": "Use the maximum command.",
-         "m": 1
+         "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$15.3$ m",
-         "r": "The $y$-value there.",
-         "m": 1
+         "w": "$t = -\\dfrac{b}{2a} = -\\dfrac{12}{2(-4.9)} = 1.22 \\; (1.22448\\ldots)$ s",
+         "r": "The greatest height is at the vertex. Substitute $a = -4.9$ and $b = 12$.",
+         "m": "A1"
+        },
+        {
+         "w": "$h(1.22448\\ldots) = -4.9(1.22448\\ldots)^2 + 12(1.22448\\ldots) + 8 = 15.3 \\; (15.3469\\ldots)$ m",
+         "r": "Substitute the unrounded time into $h$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "$t = 1.22 \\; (1.22448\\ldots)$ s",
+         "r": "Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then MAX. The $x$-coordinate is the time.",
+         "m": "A1"
+        },
+        {
+         "w": "Greatest height $15.3 \\; (15.3469\\ldots)$ m",
+         "r": "The $y$-coordinate is the height.",
+         "m": "A1"
         }
        ],
        "ans": "$15.3$ m, at $t = 1.22$ s"
@@ -3125,13 +4351,29 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$-4.9t^2 + 12t + 8 = 0$",
-         "r": "The ground is $h = 0$.",
-         "m": 1
+         "r": "At the ground the height is $0$.",
+         "m": "M1"
         },
         {
-         "w": "$t = 2.99$ s",
-         "r": "Reject the negative solution.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
+        },
+        {
+         "w": "$t = \\dfrac{-12 \\pm \\sqrt{12^2 - 4(-4.9)(8)}}{2(-4.9)} = \\dfrac{-12 \\pm \\sqrt{300.8}}{-9.8}$",
+         "r": "Substitute $a = -4.9$, $b = 12$ and $c = 8$.",
+         "m": ""
+        },
+        {
+         "w": "$t = 2.99 \\; (2.99424\\ldots)$ s",
+         "r": "Reject $t = -0.545$, because the ball is thrown at $t = 0$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Graphing calculator"
+        },
+        {
+         "w": "$t = 2.99 \\; (2.99424\\ldots)$ s",
+         "r": "Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then ROOT. Take the positive root.",
+         "m": "A1"
         }
        ],
        "ans": "$2.99$ s"
@@ -3152,14 +4394,14 @@ window.UNITS.a1={
        "text": "Write the revenue $R$ as a function of $n$.",
        "sol": [
         {
-         "w": "Price $12 + 0.5n$ and tickets $200 - 5n$",
-         "r": "Write each quantity in terms of $n$.",
-         "m": 1
+         "w": "Price $= 12 + 0.5n$ and tickets $= 200 - 5n$",
+         "r": "Each increase adds $0.50$ dollars and loses $5$ tickets.",
+         "m": "M1"
         },
         {
          "w": "$R(n) = (12 + 0.5n)(200 - 5n)$",
-         "r": "Multiply.",
-         "m": 1
+         "r": "Revenue is price times number of tickets.",
+         "m": "A1"
         }
        ],
        "ans": "$R(n) = (12 + 0.5n)(200 - 5n)$"
@@ -3170,19 +4412,68 @@ window.UNITS.a1={
        "text": "Find the ticket price that gives the greatest revenue, and that revenue.",
        "sol": [
         {
-         "w": "Greatest at $n = 8$",
-         "r": "Halfway between the zeros $n = -24$ and $n = 40$.",
-         "m": 1
+         "h": "Method 1: Halfway between the zeros"
+        },
+        {
+         "w": "$12 + 0.5n = 0$ gives $n = -24$, $\\;200 - 5n = 0$ gives $n = 40$",
+         "r": "Find the zeros of $R$. The vertex is halfway between them.",
+         "m": ""
+        },
+        {
+         "w": "$n = \\dfrac{-24 + 40}{2} = 8$",
+         "r": "Find the midpoint.",
+         "m": "M1"
         },
         {
          "w": "Price $= 12 + 0.5(8) = 16$ dollars",
-         "r": "Convert $n$ to a price.",
-         "m": 1
+         "r": "Convert the number of increases into a price.",
+         "m": "A1"
         },
         {
-         "w": "Revenue $= 16 \\cdot 160 = 2560$ dollars",
-         "r": "Substitute into $R$.",
-         "m": 1
+         "w": "$R(8) = 16 \\times (200 - 40) = 16 \\times 160 = 2560$ dollars",
+         "r": "Substitute $n = 8$ into the revenue.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Axis of symmetry"
+        },
+        {
+         "w": "$R(n) = 2400 - 60n + 100n - 2.5n^2 = -2.5n^2 + 40n + 2400$",
+         "r": "Expand the brackets.",
+         "m": ""
+        },
+        {
+         "w": "$n = -\\dfrac{b}{2a} = -\\dfrac{40}{2(-2.5)} = 8$",
+         "r": "Substitute $a = -2.5$ and $b = 40$.",
+         "m": "M1"
+        },
+        {
+         "w": "Price $= 12 + 0.5(8) = 16$ dollars",
+         "r": "Convert $n$ into a price.",
+         "m": "A1"
+        },
+        {
+         "w": "$R(8) = -2.5(64) + 40(8) + 2400 = 2560$ dollars",
+         "r": "Substitute $n = 8$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 3: Graphing calculator"
+        },
+        {
+         "w": "Maximum at $(8, 2560)$",
+         "r": "Graph $y = (12 + 0.5x)(200 - 5x)$ and use G-Solv, then MAX.",
+         "m": "M1"
+        },
+        {
+         "w": "Price $= 12 + 0.5(8) = 16$ dollars",
+         "r": "The $x$-coordinate is $n$, not the price.",
+         "m": "A1"
+        },
+        {
+         "w": "Revenue $2560$ dollars",
+         "r": "Read the $y$-coordinate.",
+         "m": "A1"
         }
        ],
        "ans": "Price $16$ dollars, revenue $2560$ dollars"
@@ -3203,14 +4494,24 @@ window.UNITS.a1={
        "text": "Show that $4x^2 + 40x - 69 = 0$.",
        "sol": [
         {
-         "w": "$(12 + 2x)(8 + 2x) - 96 = 69$",
-         "r": "Total area minus pool area.",
-         "m": 1
+         "w": "Outside length $12 + 2x$ and outside width $8 + 2x$",
+         "r": "The path adds $x$ at both ends of each side.",
+         "m": ""
         },
         {
-         "w": "$96 + 40x + 4x^2 - 96 = 69$, so $4x^2 + 40x - 69 = 0$",
-         "r": "Expand and rearrange.",
-         "m": 1
+         "w": "$(12 + 2x)(8 + 2x) - 12 \\times 8 = 69$",
+         "r": "Path area is the total area minus the pool area.",
+         "m": "M1"
+        },
+        {
+         "w": "$96 + 24x + 16x + 4x^2 - 96 = 69$",
+         "r": "Expand the brackets.",
+         "m": "A1"
+        },
+        {
+         "w": "$4x^2 + 40x - 69 = 0$",
+         "r": "Combine like terms and subtract $69$ from both sides.",
+         "m": "AG"
         }
        ],
        "ans": "$4x^2 + 40x - 69 = 0$, as required"
@@ -3221,14 +4522,43 @@ window.UNITS.a1={
        "text": "Find the width of the path.",
        "sol": [
         {
-         "w": "$x = 1.5$ or $x = -11.5$",
-         "r": "Use the formula or a graph.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
+        },
+        {
+         "w": "$x = \\dfrac{-40 \\pm \\sqrt{40^2 - 4(4)(-69)}}{2(4)} = \\dfrac{-40 \\pm \\sqrt{2704}}{8} = \\dfrac{-40 \\pm 52}{8}$",
+         "r": "Substitute $a = 4$, $b = 40$ and $c = -69$.",
+         "m": "M1"
         },
         {
          "w": "$x = 1.5$ m",
-         "r": "A width is positive.",
-         "m": 1
+         "r": "Reject $x = -11.5$, because a width is positive.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Factor"
+        },
+        {
+         "w": "$(2x - 3)(2x + 23) = 0$",
+         "r": "Check by expanding: $4x^2 + 46x - 6x - 69$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 1.5$ m",
+         "r": "$2x - 3 = 0$ gives $1.5$. Reject $x = -11.5$, because a width is positive.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 3: Graphing calculator"
+        },
+        {
+         "w": "$y = 4x^2 + 40x - 69$",
+         "r": "Graph the function and use G-Solv, then ROOT.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 1.5$ m",
+         "r": "Take the positive root.",
+         "m": "A1"
         }
        ],
        "ans": "$1.5$ m"
@@ -3240,18 +4570,18 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$4x^2 + 40x \\le 100$",
-         "r": "The path area is at most $100$.",
-         "m": 1
+         "r": "From part (a), the path area is $4x^2 + 40x$. It can be at most $100$ m².",
+         "m": "M1"
         },
         {
-         "w": "$x \\le 2.07$",
-         "r": "Solve $4x^2 + 40x - 100 = 0$ and keep the positive solution.",
-         "m": 1
+         "w": "$x = \\dfrac{-40 + \\sqrt{40^2 - 4(4)(-100)}}{2(4)} = 2.07 \\; (2.07106\\ldots)$",
+         "r": "Solve $4x^2 + 40x - 100 = 0$ for the positive value, with the formula or G-Solv, then ROOT.",
+         "m": "A1"
         },
         {
          "w": "$x = 2.0$ m",
-         "r": "Round down, because $2.1$ needs more than $100$ m².",
-         "m": 1
+         "r": "Round **down**. At $2.0$ m the area is $96$ m², but at $2.1$ m it is $101.64$ m², which is too much.",
+         "m": "A1"
         }
        ],
        "ans": "$2.0$ m"
@@ -3304,8 +4634,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Constant differences at level $n$ mean degree $n$",
-       "r": "Here $n = 2$."
+       "w": "Degree $1$: first differences are constant",
+       "r": "Start with the pattern for a linear function."
+      },
+      {
+       "w": "Degree $2$: second differences are constant",
+       "r": "Each extra degree needs one more level of differences."
+      },
+      {
+       "w": "Quadratic",
+       "r": "The second differences are constant and not $0$."
       }
      ],
      "marks": 1
@@ -3339,8 +4677,20 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$2a = 6$",
-       "r": "So $a = 3$."
+       "w": "$y$: $\\; c, \\; a + b + c, \\; 4a + 2b + c$",
+       "r": "Write the outputs of $y = ax^2 + bx + c$ at $x = 0, 1, 2$."
+      },
+      {
+       "w": "First differences: $a + b$ and $3a + b$",
+       "r": "Subtract neighboring outputs."
+      },
+      {
+       "w": "Second difference: $(3a + b) - (a + b) = 2a$",
+       "r": "Subtract again. This is always $2a$ when the step is $1$."
+      },
+      {
+       "w": "$2a = 6$, so $a = 3$",
+       "r": "Set it equal to the given value."
       }
      ],
      "marks": 1
@@ -3374,8 +4724,20 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$y = 2x^2 + 1$ fits every point",
-       "r": "At $x = 3$ it gives $19$."
+       "w": "Steps in $x$: $1, 1, 2$",
+       "r": "Check the spacing first. The last step is $2$, because $x = 3$ is missing."
+      },
+      {
+       "w": "$c = 1$, $\\;a + b + 1 = 3$ and $4a + 2b + 1 = 9$",
+       "r": "Try $y = ax^2 + bx + c$ with the first three points."
+      },
+      {
+       "w": "$a + b = 2$ and $2a + b = 4$, so $a = 2$ and $b = 0$",
+       "r": "Divide the second equation by $2$ and subtract."
+      },
+      {
+       "w": "$2(4)^2 + 1 = 33$",
+       "r": "The rule $y = 2x^2 + 1$ also fits the last point, so a quadratic does fit."
       }
      ],
      "marks": 1
@@ -3409,8 +4771,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$y = x^3 + 1$",
-       "r": "Third difference $6 = 6a$ gives $a = 1$."
+       "w": "First differences: $7, 19, 37, 61, 91$",
+       "r": "Subtract neighboring outputs."
+      },
+      {
+       "w": "Second differences: $12, 18, 24, 30$",
+       "r": "Subtract again. They are not constant."
+      },
+      {
+       "w": "Third differences: $6, 6, 6$",
+       "r": "Subtract again. They are constant, so the model is cubic."
       }
      ],
      "marks": 1
@@ -3428,14 +4798,14 @@ window.UNITS.a1={
        "text": "Show that a quadratic model fits.",
        "sol": [
         {
-         "w": "First differences: $1, 5, 9, 13$",
-         "r": "Subtract neighboring outputs.",
-         "m": 1
+         "w": "$6 - 5, \\; 11 - 6, \\; 20 - 11, \\; 33 - 20$ gives $1, 5, 9, 13$",
+         "r": "The $x$-values go up by $1$ each time, so differences can be used. Subtract neighboring outputs.",
+         "m": "M1"
         },
         {
-         "w": "Second differences: $4, 4, 4$, which are constant",
-         "r": "Constant second differences mean quadratic.",
-         "m": 1
+         "w": "$5 - 1, \\; 9 - 5, \\; 13 - 9$ gives $4, 4, 4$",
+         "r": "Subtract again. The second differences are constant, so a quadratic fits.",
+         "m": "R1"
         }
        ],
        "ans": "The second differences are all $4$"
@@ -3446,19 +4816,63 @@ window.UNITS.a1={
        "text": "Find the equation.",
        "sol": [
         {
+         "h": "Method 1: Use the differences"
+        },
+        {
          "w": "$2a = 4$, so $a = 2$",
-         "r": "The $x$-step is $1$.",
-         "m": 1
+         "r": "For a step of $1$, the second difference is $2a$.",
+         "m": "A1"
         },
         {
          "w": "$c = 5$",
-         "r": "The output at $x = 0$.",
-         "m": 1
+         "r": "$c$ is the output at $x = 0$.",
+         "m": ""
         },
         {
-         "w": "$2 + b + 5 = 6$, so $b = -1$",
-         "r": "Use the point $(1, 6)$.",
-         "m": 1
+         "w": "$2(1)^2 + b(1) + 5 = 6$, so $b = -1$",
+         "r": "Substitute the point $(1, 6)$.",
+         "m": "M1"
+        },
+        {
+         "w": "$y = 2x^2 - x + 5$",
+         "r": "Write the equation. Check with $(2, 11)$: $8 - 2 + 5 = 11$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Use three points"
+        },
+        {
+         "w": "$c = 5$, $\\; a + b + 5 = 6$ and $4a + 2b + 5 = 11$",
+         "r": "Substitute $(0, 5)$, $(1, 6)$ and $(2, 11)$ into $y = ax^2 + bx + c$.",
+         "m": "M1"
+        },
+        {
+         "w": "$a + b = 1$ and $2a + b = 3$, so $a = 2$ and $b = -1$",
+         "r": "Divide the second equation by $2$, then subtract the first.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 2x^2 - x + 5$",
+         "r": "Write the equation.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 3: Quadratic regression"
+        },
+        {
+         "w": "Enter $x$ in List 1 and $y$ in List 2",
+         "r": "Use the Statistics menu: CALC, then REG, then X².",
+         "m": "M1"
+        },
+        {
+         "w": "$a = 2$, $b = -1$, $c = 5$",
+         "r": "Read the coefficients. $R^2 = 1$ shows an exact fit.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 2x^2 - x + 5$",
+         "r": "Write the equation.",
+         "m": "A1"
         }
        ],
        "ans": "$y = 2x^2 - x + 5$"
@@ -3479,14 +4893,14 @@ window.UNITS.a1={
        "text": "Show that these four values fit a quadratic model.",
        "sol": [
         {
-         "w": "First differences: $6, 9, 12$",
-         "r": "Subtract neighbors.",
-         "m": 1
+         "w": "$9 - 3, \\; 18 - 9, \\; 30 - 18$ gives $6, 9, 12$",
+         "r": "Subtract neighboring values. The figure numbers go up by $1$.",
+         "m": "M1"
         },
         {
-         "w": "Second differences: $3, 3$",
-         "r": "They are constant.",
-         "m": 1
+         "w": "$9 - 6, \\; 12 - 9$ gives $3, 3$",
+         "r": "Subtract again. The second differences are constant, so a quadratic fits.",
+         "m": "R1"
         }
        ],
        "ans": "The second differences are both $3$"
@@ -3498,18 +4912,28 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$2a = 3$, so $a = 1.5$",
-         "r": "Half of the second difference.",
-         "m": 1
+         "r": "For a step of $1$, the second difference is $2a$.",
+         "m": "A1"
         },
         {
-         "w": "$1.5 + b + c = 3$ and $6 + 2b + c = 9$",
-         "r": "Use figures $1$ and $2$.",
-         "m": 1
+         "w": "$1.5 + b + c = 3$, so $b + c = 1.5$",
+         "r": "Substitute $n = 1$ and $L = 3$ into $L = an^2 + bn + c$.",
+         "m": "M1"
         },
         {
-         "w": "$b = 1.5$ and $c = 0$",
-         "r": "Subtract the equations.",
-         "m": 1
+         "w": "$1.5(4) + 2b + c = 9$, so $2b + c = 3$",
+         "r": "Substitute $n = 2$ and $L = 9$.",
+         "m": ""
+        },
+        {
+         "w": "$b = 3 - 1.5 = 1.5$ and $c = 0$",
+         "r": "Subtract the first equation from the second, then find $c$.",
+         "m": ""
+        },
+        {
+         "w": "$L = 1.5n^2 + 1.5n$",
+         "r": "Write the formula. Check with $n = 3$: $13.5 + 4.5 = 18$.",
+         "m": "A1"
         }
        ],
        "ans": "$L = 1.5n^2 + 1.5n$"
@@ -3521,13 +4945,18 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$1.5n^2 + 1.5n = 360$",
-         "r": "Set $L = 360$.",
-         "m": 1
+         "r": "Set the formula equal to $360$.",
+         "m": "M1"
         },
         {
-         "w": "$n = 15$",
-         "r": "Reject $n = -16$.",
-         "m": 1
+         "w": "$n^2 + n - 240 = 0$, so $(n + 16)(n - 15) = 0$",
+         "r": "Divide by $1.5$ and subtract $240$. Two numbers with product $-240$ and sum $1$ are $16$ and $-15$.",
+         "m": ""
+        },
+        {
+         "w": "$n = 15$, so figure $15$",
+         "r": "Reject $n = -16$, because a figure number is positive.",
+         "m": "A1"
         }
        ],
        "ans": "Figure $15$"
@@ -3549,18 +4978,18 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "First differences: $3, 11, 31, 63, 107$",
-         "r": "Subtract neighbors.",
-         "m": 1
+         "r": "The $x$-values go up by $1$. Subtract neighboring outputs, starting with $0 - (-3) = 3$.",
+         "m": "M1"
         },
         {
          "w": "Second differences: $8, 20, 32, 44$",
-         "r": "Subtract again.",
-         "m": 1
+         "r": "Subtract again. They are not constant, so the model is not quadratic.",
+         "m": "A1"
         },
         {
          "w": "Third differences: $12, 12, 12$",
-         "r": "Constant third differences mean cubic.",
-         "m": 1
+         "r": "Subtract again. They are constant, so a cubic fits.",
+         "m": "R1"
         }
        ],
        "ans": "The third differences are all $12$"
@@ -3571,24 +5000,60 @@ window.UNITS.a1={
        "text": "Find the equation $y = ax^3 + bx^2 + cx + d$.",
        "sol": [
         {
+         "h": "Method 1: Use the differences"
+        },
+        {
          "w": "$6a = 12$, so $a = 2$",
-         "r": "For a cubic, the third difference is $6a$.",
-         "m": 1
+         "r": "For a cubic and a step of $1$, the third difference is $6a$.",
+         "m": "A1"
         },
         {
          "w": "$d = -3$",
-         "r": "The output at $x = 0$.",
-         "m": 1
+         "r": "$d$ is the output at $x = 0$.",
+         "m": ""
         },
         {
-         "w": "$2 + b + c - 3 = 0$ and $16 + 4b + 2c - 3 = 11$",
-         "r": "Use $x = 1$ and $x = 2$.",
-         "m": 1
+         "w": "$2 + b + c - 3 = 0$, so $b + c = 1$",
+         "r": "Substitute the point $(1, 0)$.",
+         "m": "M1"
         },
         {
-         "w": "$b + c = 1$ and $2b + c = -1$, so $b = -2$ and $c = 3$",
-         "r": "Subtract the equations.",
-         "m": 1
+         "w": "$16 + 4b + 2c - 3 = 11$, so $2b + c = -1$",
+         "r": "Substitute the point $(2, 11)$, then divide by $2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$b = -1 - 1 = -2$ and $c = 1 - (-2) = 3$",
+         "r": "Subtract the first equation from the second, then find $c$.",
+         "m": ""
+        },
+        {
+         "w": "$y = 2x^3 - 2x^2 + 3x - 3$",
+         "r": "Write the equation. Check with $(3, 42)$: $54 - 18 + 9 - 3 = 42$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Cubic regression"
+        },
+        {
+         "w": "Enter $x$ in List 1 and $y$ in List 2",
+         "r": "Use the Statistics menu: CALC, then REG, then X³.",
+         "m": "M1"
+        },
+        {
+         "w": "$a = 2$ and $b = -2$",
+         "r": "Read the first two coefficients.",
+         "m": "A1"
+        },
+        {
+         "w": "$c = 3$ and $d = -3$",
+         "r": "Read the last two. $R^2 = 1$ shows an exact fit.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 2x^3 - 2x^2 + 3x - 3$",
+         "r": "Write the equation.",
+         "m": "A1"
         }
        ],
        "ans": "$y = 2x^3 - 2x^2 + 3x - 3$"
@@ -3641,8 +5106,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$12$ is not a perfect square",
-       "r": "So its square root is irrational."
+       "w": "$\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt3$",
+       "r": "Look for a perfect square factor. A root is left, so $\\sqrt{12}$ is irrational."
+      },
+      {
+       "w": "A rational number can be written as $\\tfrac{p}{q}$ with integers $p$ and $q$",
+       "r": "Use this definition to test the other options. Each of them can be written this way."
       }
      ],
      "marks": 1
@@ -3677,7 +5146,11 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "Natural $\\subset$ integer $\\subset$ rational $\\subset$ real",
-       "r": "Each set contains the one before it."
+       "r": "Each set is inside the next one."
+      },
+      {
+       "w": "$n = \\dfrac{n}{1}$",
+       "r": "Any integer is a fraction with denominator $1$, so it is rational."
       }
      ],
      "marks": 1
@@ -3711,8 +5184,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{-25} = 5\\sqrt{-1} = 5i$",
-       "r": "No real number has a negative square."
+       "w": "$\\sqrt{-25} = \\sqrt{25} \\times \\sqrt{-1}$",
+       "r": "Separate the negative sign."
+      },
+      {
+       "w": "$\\sqrt{-25} = 5i$",
+       "r": "Use $i = \\sqrt{-1}$."
+      },
+      {
+       "w": "Imaginary",
+       "r": "No real number has the square $-25$, because real squares are never negative."
       }
      ],
      "marks": 1
@@ -3746,8 +5227,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Dividing a rational by a rational gives a rational",
-       "r": "So $ab$ cannot be rational."
+       "w": "Suppose $ab = r$, where $r$ is rational",
+       "r": "Test what would follow if the product were rational."
+      },
+      {
+       "w": "$b = \\dfrac{r}{a}$",
+       "r": "Divide both sides by $a$, which is not $0$."
+      },
+      {
+       "w": "$b$ would be rational",
+       "r": "A rational number divided by a rational number is rational. But $b$ is irrational, so $ab$ must be irrational."
       }
      ],
      "marks": 1
@@ -3766,13 +5255,13 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$\\sqrt{49} = 7$",
-         "r": "Simplify first.",
-         "m": 1
+         "r": "Simplify each number before you classify it.",
+         "m": "M1"
         },
         {
          "w": "$-3$, $0$ and $\\sqrt{49}$",
-         "r": "Integers have no fractional part.",
-         "m": 1
+         "r": "Integers are the whole numbers and their negatives. $\\tfrac58$ is between $0$ and $1$.",
+         "m": "A1"
         }
        ],
        "ans": "$-3$, $0$, $\\sqrt{49}$"
@@ -3784,8 +5273,8 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$\\sqrt7$",
-         "r": "$7$ is not a perfect square.",
-         "m": 1
+         "r": "$7$ is not a perfect square, so $\\sqrt7$ cannot be written as a fraction of integers.",
+         "m": "A1"
         }
        ],
        "ans": "$\\sqrt7$"
@@ -3797,8 +5286,8 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$2i$",
-         "r": "$(2i)^2 = -4$ is negative.",
-         "m": 1
+         "r": "$(2i)^2 = 4i^2 = -4$. No real number has a negative square.",
+         "m": "A1"
         }
        ],
        "ans": "$2i$"
@@ -3820,13 +5309,13 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$-\\sqrt{36} = -6$",
-         "r": "Simplify first.",
-         "m": 1
+         "r": "Find the root first, then apply the negative sign.",
+         "m": "M1"
         },
         {
          "w": "Integer, rational, real",
-         "r": "It is negative, so it is not natural or whole.",
-         "m": 1
+         "r": "$-6 = \\tfrac{-6}{1}$ is rational. It is negative, so it is not natural or whole.",
+         "m": "A1"
         }
        ],
        "ans": "Integer, rational, real"
@@ -3837,14 +5326,14 @@ window.UNITS.a1={
        "text": "$(\\sqrt5)(\\sqrt{20})$",
        "sol": [
         {
-         "w": "$\\sqrt{100} = 10$",
-         "r": "Multiply under the root.",
-         "m": 1
+         "w": "$(\\sqrt5)(\\sqrt{20}) = \\sqrt{5 \\times 20} = \\sqrt{100} = 10$",
+         "r": "Use $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$.",
+         "m": "M1"
         },
         {
          "w": "Natural, whole, integer, rational, real",
-         "r": "$10$ is a counting number.",
-         "m": 1
+         "r": "$10$ is a counting number, so it is in every one of these sets.",
+         "m": "A1"
         }
        ],
        "ans": "Natural, whole, integer, rational, real"
@@ -3855,14 +5344,14 @@ window.UNITS.a1={
        "text": "$(3i)^2$",
        "sol": [
         {
-         "w": "$9i^2 = -9$",
-         "r": "$i^2 = -1$.",
-         "m": 1
+         "w": "$(3i)^2 = 3^2 \\times i^2 = 9(-1) = -9$",
+         "r": "Square both factors and use $i^2 = -1$.",
+         "m": "M1"
         },
         {
          "w": "Integer, rational, real",
-         "r": "The square is real, even though $3i$ is imaginary.",
-         "m": 1
+         "r": "$-9$ is a negative whole number. It is not imaginary, even though $3i$ is.",
+         "m": "A1"
         }
        ],
        "ans": "Integer, rational, real"
@@ -3883,14 +5372,14 @@ window.UNITS.a1={
        "text": "The sum of two irrational numbers is always irrational.",
        "sol": [
         {
-         "w": "False",
-         "r": "One counterexample is enough.",
-         "m": 1
+         "w": "Take $\\sqrt2$ and $-\\sqrt2$, which are both irrational",
+         "r": "One counterexample is enough to show that \"always\" is false.",
+         "m": "M1"
         },
         {
-         "w": "$\\sqrt2 + (-\\sqrt2) = 0$, which is rational",
-         "r": "Both numbers are irrational.",
-         "m": 1
+         "w": "$\\sqrt2 + (-\\sqrt2) = 0$, which is rational, so the statement is false",
+         "r": "$0 = \\tfrac01$ is a fraction of integers.",
+         "m": "A1"
         }
        ],
        "ans": "False"
@@ -3901,14 +5390,14 @@ window.UNITS.a1={
        "text": "If $n$ is a natural number, then $\\sqrt{n}$ is either a natural number or irrational.",
        "sol": [
         {
-         "w": "True",
-         "r": "Test $n = 9$ and $n = 10$.",
-         "m": 1
+         "w": "If $n$ is a perfect square, then $\\sqrt{n}$ is a natural number",
+         "r": "For example, $\\sqrt9 = 3$.",
+         "m": "R1"
         },
         {
-         "w": "If $n$ is a perfect square, the root is natural. If not, the root is irrational",
-         "r": "There is no fraction in lowest terms whose square is a whole number that is not a perfect square.",
-         "m": 1
+         "w": "If $n$ is not a perfect square, then $\\sqrt{n}$ is irrational, so the statement is true",
+         "r": "Suppose $\\sqrt{n} = \\tfrac{p}{q}$ in lowest terms with $q > 1$. Then $n = \\tfrac{p^2}{q^2}$ is also in lowest terms, so it is not a whole number.",
+         "m": "A1"
         }
        ],
        "ans": "True"
@@ -3919,19 +5408,24 @@ window.UNITS.a1={
        "text": "Show that $0.\\overline{36}$ is rational.",
        "sol": [
         {
-         "w": "Let $x = 0.3636\\ldots$, so $100x = 36.3636\\ldots$",
-         "r": "Move the repeating block past the point.",
-         "m": 1
+         "w": "Let $x = 0.363636\\ldots$",
+         "r": "Name the number. The repeating block has $2$ digits.",
+         "m": ""
         },
         {
-         "w": "$99x = 36$",
-         "r": "Subtract, so the repeating parts cancel.",
-         "m": 1
+         "w": "$100x = 36.363636\\ldots$",
+         "r": "Multiply by $10^2 = 100$ to move one block past the decimal point.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\tfrac{36}{99} = \\tfrac{4}{11}$",
-         "r": "A fraction of integers is rational.",
-         "m": 1
+         "w": "$100x - x = 36$, so $99x = 36$",
+         "r": "Subtract. The repeating parts are equal, so they cancel.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = \\dfrac{36}{99} = \\dfrac{4}{11}$",
+         "r": "Divide by $99$ and simplify. It is a fraction of integers, so it is rational.",
+         "m": "A1"
         }
        ],
        "ans": "$0.\\overline{36} = \\tfrac{4}{11}$"
@@ -3984,8 +5478,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$z = a + bi$ with $b = -4$",
-       "r": "Compare it with standard form."
+       "w": "$z = a + bi$, where $a$ is the real part and $b$ is the imaginary part",
+       "r": "Write the standard form."
+      },
+      {
+       "w": "$7 - 4i = 7 + (-4)i$, so $b = -4$",
+       "r": "Match the parts. The imaginary part is the real number $-4$, without $i$."
       }
      ],
      "marks": 1
@@ -4019,8 +5517,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$9 + 6i + 6i + 4i^2$",
-       "r": "Replace $i^2$ with $-1$."
+       "w": "$(3 + 2i)(3 + 2i) = 9 + 6i + 6i + 4i^2$",
+       "r": "Multiply each term by each term."
+      },
+      {
+       "w": "$= 9 + 12i + 4(-1)$",
+       "r": "Combine $6i + 6i$, and replace $i^2$ with $-1$."
+      },
+      {
+       "w": "$= 5 + 12i$",
+       "r": "Combine the real parts."
       }
      ],
      "marks": 1
@@ -4054,8 +5560,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$i^{23} = (i^4)^5 \\cdot i^3 = -i$",
-       "r": "Divide the exponent by $4$ and use the remainder."
+       "w": "$i^1 = i$, $\\; i^2 = -1$, $\\; i^3 = -i$, $\\; i^4 = 1$",
+       "r": "The powers of $i$ repeat every $4$."
+      },
+      {
+       "w": "$23 = 4 \\times 5 + 3$",
+       "r": "Divide the exponent by $4$. The remainder is $3$."
+      },
+      {
+       "w": "$i^{23} = (i^4)^5 \\times i^3 = 1^5 \\times (-i) = -i$",
+       "r": "Only the remainder matters."
       }
      ],
      "marks": 1
@@ -4089,8 +5603,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$a + 2 = 5$ and $b - 1 = 6$",
-       "r": "Equal complex numbers have equal parts."
+       "w": "$a + 2 = 5$, so $a = 3$",
+       "r": "Two complex numbers are equal only if their real parts are equal."
+      },
+      {
+       "w": "$b - 1 = 6$, so $b = 7$",
+       "r": "Their imaginary parts must be equal too."
       }
      ],
      "marks": 1
@@ -4108,9 +5626,9 @@ window.UNITS.a1={
        "text": "$z + w$",
        "sol": [
         {
-         "w": "$3 + 2i$",
-         "r": "Add the real parts, then the imaginary parts.",
-         "m": 1
+         "w": "$(4 - 1) + (-3 + 5)i = 3 + 2i$",
+         "r": "Add the real parts, then add the imaginary parts.",
+         "m": "A1"
         }
        ],
        "ans": "$3 + 2i$"
@@ -4121,14 +5639,14 @@ window.UNITS.a1={
        "text": "$2z - w$",
        "sol": [
         {
-         "w": "$8 - 6i + 1 - 5i$",
-         "r": "Subtract both parts of $w$.",
-         "m": 1
+         "w": "$2(4 - 3i) - (-1 + 5i) = 8 - 6i + 1 - 5i$",
+         "r": "Substitute $z$ and $w$, then multiply by $2$ and subtract **both** parts of $w$.",
+         "m": "M1"
         },
         {
-         "w": "$9 - 11i$",
-         "r": "Combine.",
-         "m": 1
+         "w": "$= 9 - 11i$",
+         "r": "Combine the real parts and the imaginary parts.",
+         "m": "A1"
         }
        ],
        "ans": "$9 - 11i$"
@@ -4139,14 +5657,19 @@ window.UNITS.a1={
        "text": "$zw$",
        "sol": [
         {
-         "w": "$-4 + 20i + 3i - 15i^2$",
-         "r": "Four products.",
-         "m": 1
+         "w": "$(4 - 3i)(-1 + 5i) = -4 + 20i + 3i - 15i^2$",
+         "r": "Multiply each term by each term.",
+         "m": "M1"
         },
         {
-         "w": "$11 + 23i$",
-         "r": "$-15i^2 = 15$.",
-         "m": 1
+         "w": "$= -4 + 23i - 15(-1)$",
+         "r": "Combine $20i + 3i$, and replace $i^2$ with $-1$.",
+         "m": ""
+        },
+        {
+         "w": "$= 11 + 23i$",
+         "r": "Combine $-4 + 15$.",
+         "m": "A1"
         }
        ],
        "ans": "$11 + 23i$"
@@ -4167,19 +5690,45 @@ window.UNITS.a1={
        "text": "Expand $(2 - i)^3$.",
        "sol": [
         {
-         "w": "$(2 - i)^2 = 4 - 4i + i^2 = 3 - 4i$",
-         "r": "Square first.",
-         "m": 1
+         "h": "Method 1: Multiply in two steps"
+        },
+        {
+         "w": "$(2 - i)^2 = 4 - 2i - 2i + i^2 = 4 - 4i - 1 = 3 - 4i$",
+         "r": "Square first, using $i^2 = -1$.",
+         "m": "A1"
         },
         {
          "w": "$(3 - 4i)(2 - i) = 6 - 3i - 8i + 4i^2$",
-         "r": "Multiply by the last factor.",
-         "m": 1
+         "r": "Multiply the square by the third factor.",
+         "m": "M1"
         },
         {
-         "w": "$2 - 11i$",
-         "r": "$4i^2 = -4$.",
-         "m": 1
+         "w": "$= 6 - 11i - 4 = 2 - 11i$",
+         "r": "Replace $4i^2$ with $-4$ and combine.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Binomial expansion"
+        },
+        {
+         "w": "$(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$ with $a = 2$ and $b = -i$",
+         "r": "Use the coefficients $1, 3, 3, 1$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 8 + 3(4)(-i) + 3(2)(-i)^2 + (-i)^3$",
+         "r": "Substitute into each term.",
+         "m": ""
+        },
+        {
+         "w": "$= 8 - 12i - 6 + i$",
+         "r": "Use $(-i)^2 = i^2 = -1$ and $(-i)^3 = -i^3 = i$.",
+         "m": "A1"
+        },
+        {
+         "w": "$= 2 - 11i$",
+         "r": "Combine like parts.",
+         "m": "A1"
         }
        ],
        "ans": "$2 - 11i$"
@@ -4190,14 +5739,30 @@ window.UNITS.a1={
        "text": "Simplify $i^{10} + i^{11} + i^{12} + i^{13}$.",
        "sol": [
         {
-         "w": "$-1 - i + 1 + i$",
-         "r": "Use the remainders $2, 3, 0, 1$.",
-         "m": 1
+         "h": "Method 1: Use the cycle of powers"
         },
         {
-         "w": "$0$",
-         "r": "Any four powers in a row add to $0$.",
-         "m": 1
+         "w": "$i^{10} = i^2 = -1$, $\\; i^{11} = i^3 = -i$, $\\; i^{12} = i^4 = 1$, $\\; i^{13} = i^1 = i$",
+         "r": "Divide each exponent by $4$ and use the remainder.",
+         "m": "M1"
+        },
+        {
+         "w": "$-1 - i + 1 + i = 0$",
+         "r": "Add the four values.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Factor"
+        },
+        {
+         "w": "$i^{10}(1 + i + i^2 + i^3)$",
+         "r": "Take out the common factor $i^{10}$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= i^{10}(1 + i - 1 - i) = i^{10} \\times 0 = 0$",
+         "r": "Any four powers of $i$ in a row add to $0$.",
+         "m": "A1"
         }
        ],
        "ans": "$0$"
@@ -4218,19 +5783,24 @@ window.UNITS.a1={
        "text": "Find $a$ and $b$ if $(a + 3i)(2 - i) = 13 + bi$.",
        "sol": [
         {
-         "w": "$2a - ai + 6i - 3i^2 = (2a + 3) + (6 - a)i$",
-         "r": "Expand and group the parts.",
-         "m": 1
+         "w": "$(a + 3i)(2 - i) = 2a - ai + 6i - 3i^2$",
+         "r": "Expand the left side.",
+         "m": "M1"
         },
         {
-         "w": "$2a + 3 = 13$, so $a = 5$",
-         "r": "Match the real parts.",
-         "m": 1
+         "w": "$= (2a + 3) + (6 - a)i$",
+         "r": "Use $-3i^2 = 3$, then group the real and imaginary parts.",
+         "m": ""
         },
         {
-         "w": "$b = 6 - 5 = 1$",
-         "r": "Match the imaginary parts.",
-         "m": 1
+         "w": "$2a + 3 = 13$, so $2a = 10$ and $a = 5$",
+         "r": "Set the real parts equal.",
+         "m": "A1"
+        },
+        {
+         "w": "$b = 6 - a = 6 - 5 = 1$",
+         "r": "Set the imaginary parts equal.",
+         "m": "A1"
         }
        ],
        "ans": "$a = 5$, $b = 1$"
@@ -4241,24 +5811,42 @@ window.UNITS.a1={
        "text": "Find both square roots of $-5 + 12i$ by solving $(a + bi)^2 = -5 + 12i$.",
        "sol": [
         {
+         "w": "$(a + bi)^2 = a^2 + 2abi + b^2i^2 = (a^2 - b^2) + 2abi$",
+         "r": "Expand the square and group the parts.",
+         "m": ""
+        },
+        {
          "w": "$a^2 - b^2 = -5$ and $2ab = 12$",
-         "r": "Match the parts of $a^2 + 2abi - b^2$.",
-         "m": 1
+         "r": "Compare the real parts and the imaginary parts with $-5 + 12i$.",
+         "m": "M1"
         },
         {
-         "w": "$b = \\tfrac6a$, so $a^2 - \\tfrac{36}{a^2} = -5$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$b = \\dfrac{6}{a}$, so $a^2 - \\dfrac{36}{a^2} = -5$",
+         "r": "Solve the second equation for $b$ and substitute into the first.",
+         "m": "M1"
         },
         {
-         "w": "$a^4 + 5a^2 - 36 = 0$, so $(a^2 + 9)(a^2 - 4) = 0$",
-         "r": "Multiply by $a^2$ and factor.",
-         "m": 1
+         "w": "$a^4 + 5a^2 - 36 = 0$",
+         "r": "Multiply every term by $a^2$ and add $5a^2$ to both sides.",
+         "m": ""
         },
         {
-         "w": "$a = \\pm2$ and $b = \\pm3$, giving $\\pm(2 + 3i)$",
-         "r": "$a$ is real, so $a^2 = 4$. The signs match because $ab = 6$.",
-         "m": 1
+         "w": "$(a^2 + 9)(a^2 - 4) = 0$",
+         "r": "Factor as a quadratic in $a^2$: $9 \\times (-4) = -36$ and $9 + (-4) = 5$.",
+         "m": "A1"
+        },
+        {
+         "w": "$a^2 = 4$, so $a = \\pm 2$",
+         "r": "Reject $a^2 = -9$, because $a$ is real.",
+         "m": ""
+        },
+        {
+         "w": "$a = 2$ gives $b = 3$, and $a = -2$ gives $b = -3$, so the roots are $2 + 3i$ and $-2 - 3i$",
+         "r": "Substitute into $b = \\tfrac6a$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $(2 + 3i)^2 = 4 + 12i + 9i^2 = -5 + 12i$."
         }
        ],
        "ans": "$2 + 3i$ and $-2 - 3i$"
@@ -4311,8 +5899,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$a + bi \\to a - bi$",
-       "r": "Change the sign of $b$ only."
+       "w": "$z = a + bi$ has conjugate $\\overline{z} = a - bi$",
+       "r": "Write the definition."
+      },
+      {
+       "w": "$-3 + 8i$ becomes $-3 - 8i$",
+       "r": "Change the sign of the imaginary part only. The real part stays $-3$."
       }
      ],
      "marks": 1
@@ -4347,7 +5939,15 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$|a + bi| = \\sqrt{a^2 + b^2}$",
-       "r": "It is the distance from $0$ in the complex plane."
+       "r": "Write the formula. It comes from the Pythagorean theorem."
+      },
+      {
+       "w": "$|5 - 12i| = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144}$",
+       "r": "Substitute $a = 5$ and $b = -12$."
+      },
+      {
+       "w": "$= \\sqrt{169} = 13$",
+       "r": "Add, then take the root."
       }
      ],
      "marks": 1
@@ -4381,8 +5981,12 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$(2 - 3i)(2 + 3i) = 4 + 9 = 13$",
-       "r": "A real denominator."
+       "w": "The conjugate of $2 - 3i$ is $2 + 3i$",
+       "r": "Multiplying by the conjugate removes $i$ from the denominator."
+      },
+      {
+       "w": "$(2 - 3i)(2 + 3i) = 4 - 9i^2 = 4 + 9 = 13$",
+       "r": "The new denominator is a real number."
       }
      ],
      "marks": 1
@@ -4416,8 +6020,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$b = -b$, so $b = 0$",
-       "r": "Compare the imaginary parts."
+       "w": "$a + bi = a - bi$",
+       "r": "Write $z = \\overline{z}$ in terms of $a$ and $b$."
+      },
+      {
+       "w": "$2bi = 0$, so $b = 0$",
+       "r": "Subtract $a$ from both sides and add $bi$ to both sides."
+      },
+      {
+       "w": "$z = a$",
+       "r": "With no imaginary part, $z$ is real."
       }
      ],
      "marks": 1
@@ -4435,9 +6047,9 @@ window.UNITS.a1={
        "text": "Write down $\\overline{z}$.",
        "sol": [
         {
-         "w": "$6 + 2i$",
-         "r": "Change the sign of the imaginary part.",
-         "m": 1
+         "w": "$\\overline{z} = 6 + 2i$",
+         "r": "The conjugate of $a + bi$ is $a - bi$, so change $-2i$ to $+2i$.",
+         "m": "A1"
         }
        ],
        "ans": "$6 + 2i$"
@@ -4448,14 +6060,30 @@ window.UNITS.a1={
        "text": "Find $z\\,\\overline{z}$.",
        "sol": [
         {
-         "w": "$36 - 4i^2$",
-         "r": "A sum times a difference.",
-         "m": 1
+         "h": "Method 1: Expand"
         },
         {
-         "w": "$40$",
-         "r": "$-4i^2 = 4$.",
-         "m": 1
+         "w": "$(6 - 2i)(6 + 2i) = 36 + 12i - 12i - 4i^2$",
+         "r": "Multiply each term by each term.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 36 + 4 = 40$",
+         "r": "The $i$-terms cancel, and $-4i^2 = 4$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Use the formula"
+        },
+        {
+         "w": "$z\\overline{z} = a^2 + b^2 = 6^2 + (-2)^2$",
+         "r": "Use $(a + bi)(a - bi) = a^2 + b^2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 36 + 4 = 40$",
+         "r": "Add the squares.",
+         "m": "A1"
         }
        ],
        "ans": "$40$"
@@ -4466,14 +6094,14 @@ window.UNITS.a1={
        "text": "Find $|z|$ in simplest form.",
        "sol": [
         {
-         "w": "$\\sqrt{36 + 4} = \\sqrt{40}$",
-         "r": "This is the square root of part (b).",
-         "m": 1
+         "w": "$|z| = \\sqrt{a^2 + b^2} = \\sqrt{6^2 + (-2)^2} = \\sqrt{40}$",
+         "r": "Substitute $a = 6$ and $b = -2$ into the modulus formula.",
+         "m": "M1"
         },
         {
-         "w": "$2\\sqrt{10}$",
-         "r": "$40 = 4 \\cdot 10$.",
-         "m": 1
+         "w": "$= \\sqrt{4 \\times 10} = 2\\sqrt{10}$",
+         "r": "Take out the square factor $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$2\\sqrt{10}$"
@@ -4494,19 +6122,24 @@ window.UNITS.a1={
        "text": "$\\dfrac{7 + 4i}{1 + 2i}$",
        "sol": [
         {
-         "w": "$\\dfrac{(7 + 4i)(1 - 2i)}{(1 + 2i)(1 - 2i)}$",
-         "r": "Multiply by the conjugate of the denominator.",
-         "m": 1
+         "w": "$\\dfrac{7 + 4i}{1 + 2i} \\times \\dfrac{1 - 2i}{1 - 2i}$",
+         "r": "Multiply the top and bottom by the conjugate of the denominator.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{7 - 14i + 4i + 8}{5}$",
-         "r": "$-8i^2 = 8$, and $1 + 4 = 5$.",
-         "m": 1
+         "w": "$= \\dfrac{7 - 14i + 4i - 8i^2}{1 - 4i^2}$",
+         "r": "Expand the numerator and the denominator.",
+         "m": ""
         },
         {
-         "w": "$3 - 2i$",
+         "w": "$= \\dfrac{15 - 10i}{5}$",
+         "r": "Use $i^2 = -1$: the top is $7 + 8 - 10i$ and the bottom is $1 + 4$.",
+         "m": "A1"
+        },
+        {
+         "w": "$= 3 - 2i$",
          "r": "Divide both parts by $5$.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$3 - 2i$"
@@ -4517,19 +6150,19 @@ window.UNITS.a1={
        "text": "$\\dfrac{5}{3 - i} + \\dfrac{i}{2}$",
        "sol": [
         {
-         "w": "$\\dfrac{5(3 + i)}{10} = \\dfrac{3 + i}{2}$",
-         "r": "Multiply by the conjugate.",
-         "m": 1
+         "w": "$\\dfrac{5}{3 - i} \\times \\dfrac{3 + i}{3 + i} = \\dfrac{5(3 + i)}{9 - i^2}$",
+         "r": "Multiply the first fraction by the conjugate of its denominator.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{3 + i}{2} + \\dfrac{i}{2}$",
-         "r": "Both fractions have denominator $2$.",
-         "m": 1
+         "w": "$= \\dfrac{5(3 + i)}{10} = \\dfrac{3 + i}{2}$",
+         "r": "Use $9 - i^2 = 10$, then divide the top and bottom by $5$.",
+         "m": "A1"
         },
         {
-         "w": "$\\tfrac32 + i$",
-         "r": "Combine.",
-         "m": 1
+         "w": "$\\dfrac{3 + i}{2} + \\dfrac{i}{2} = \\dfrac{3 + 2i}{2} = \\tfrac32 + i$",
+         "r": "Add the fractions over the common denominator $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\tfrac32 + i$"
@@ -4551,23 +6184,26 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$(1 + i)z - z = 6 - 2i$",
-         "r": "Collect the terms in $z$.",
-         "m": 1
+         "r": "Subtract $z$ from both sides, so every term in $z$ is on the left.",
+         "m": "M1"
         },
         {
-         "w": "$iz = 6 - 2i$",
-         "r": "$1 + i - 1 = i$.",
-         "m": 1
+         "w": "$z(1 + i - 1) = 6 - 2i$, so $iz = 6 - 2i$",
+         "r": "Take out the factor $z$.",
+         "m": "A1"
         },
         {
-         "w": "$z = \\dfrac{6 - 2i}{i} \\cdot \\dfrac{-i}{-i} = \\dfrac{-6i + 2i^2}{1}$",
-         "r": "Multiply by the conjugate of $i$.",
-         "m": 1
+         "w": "$z = \\dfrac{6 - 2i}{i} \\times \\dfrac{-i}{-i}$",
+         "r": "Divide by $i$, then multiply by the conjugate of $i$.",
+         "m": "M1"
         },
         {
-         "w": "$z = -2 - 6i$",
-         "r": "$2i^2 = -2$.",
-         "m": 1
+         "w": "$z = \\dfrac{-6i + 2i^2}{-i^2} = \\dfrac{-2 - 6i}{1} = -2 - 6i$",
+         "r": "Expand and use $i^2 = -1$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $(1 + i)(-2 - 6i) = -2 - 6i - 2i - 6i^2 = 4 - 8i$, and $6 - 2i + z = 4 - 8i$."
         }
        ],
        "ans": "$z = -2 - 6i$"
@@ -4578,24 +6214,29 @@ window.UNITS.a1={
        "text": "Find $z = a + bi$ if $z + 2\\overline{z} = 9 + 4i$, then find $|z|$.",
        "sol": [
         {
-         "w": "$(a + bi) + 2(a - bi) = 3a - bi$",
-         "r": "Write both in terms of $a$ and $b$.",
-         "m": 1
+         "w": "$(a + bi) + 2(a - bi) = 9 + 4i$",
+         "r": "Substitute $z = a + bi$ and $\\overline{z} = a - bi$.",
+         "m": "M1"
         },
         {
-         "w": "$3a = 9$ and $-b = 4$",
-         "r": "Match the parts.",
-         "m": 1
+         "w": "$3a - bi = 9 + 4i$",
+         "r": "Combine the real parts and the imaginary parts.",
+         "m": ""
+        },
+        {
+         "w": "$3a = 9$ and $-b = 4$, so $a = 3$ and $b = -4$",
+         "r": "Compare the parts.",
+         "m": "A1"
         },
         {
          "w": "$z = 3 - 4i$",
-         "r": "Solve.",
-         "m": 1
+         "r": "Write $z$.",
+         "m": "A1"
         },
         {
-         "w": "$|z| = \\sqrt{9 + 16} = 5$",
-         "r": "Use the modulus formula.",
-         "m": 1
+         "w": "$|z| = \\sqrt{a^2 + b^2} = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$",
+         "r": "Substitute into the modulus formula.",
+         "m": "A1"
         }
        ],
        "ans": "$z = 3 - 4i$, $|z| = 5$"
@@ -4650,8 +6291,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = 4 - 40 < 0$",
-       "r": "A negative number is under the root."
+       "w": "$\\Delta = b^2 - 4ac = 2^2 - 4(1)(10)$",
+       "r": "Substitute $a = 1$, $b = 2$ and $c = 10$ into the discriminant."
+      },
+      {
+       "w": "$\\Delta = 4 - 40 = -36$",
+       "r": "It is negative, so the formula has the root of a negative number."
+      },
+      {
+       "w": "$x = \\dfrac{-2 \\pm \\sqrt{-36}}{2} = -1 \\pm 3i$",
+       "r": "These are the imaginary roots."
       }
      ],
      "marks": 1
@@ -4685,8 +6334,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "w": "$x^2 = -49$",
+       "r": "Subtract $49$ from both sides."
+      },
+      {
        "w": "$x = \\pm\\sqrt{-49}$",
        "r": "Take both square roots."
+      },
+      {
+       "w": "$x = \\pm\\sqrt{49} \\times \\sqrt{-1} = \\pm 7i$",
+       "r": "Separate the negative sign and use $i = \\sqrt{-1}$."
       }
      ],
      "marks": 1
@@ -4720,8 +6377,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{D}}{2a}$ with $D < 0$",
-       "r": "The two roots differ only in the sign of the imaginary part."
+       "w": "$x = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{\\Delta}}{2a}$ with $\\Delta < 0$",
+       "r": "The first part is real, and the second part is imaginary."
+      },
+      {
+       "w": "The two roots are $p + qi$ and $p - qi$",
+       "r": "The $\\pm$ changes only the imaginary part, so the roots are conjugates."
+      },
+      {
+       "w": "$4 - 3i$ and $4 + 3i$",
+       "r": "Change the sign of the imaginary part."
       }
      ],
      "marks": 1
@@ -4755,8 +6420,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Let $u = x^2$: $u^2 + 5u - 36 = 0$",
-       "r": "Then $x = \\pm 3i$ or $x = \\pm 2$."
+       "w": "$u^2 + 5u - 36 = 0$ with $u = x^2$",
+       "r": "Notice that $x^4 = (x^2)^2$, so this is a quadratic in $x^2$."
+      },
+      {
+       "w": "$(u + 9)(u - 4) = 0$",
+       "r": "Two numbers with product $-36$ and sum $5$ are $9$ and $-4$."
+      },
+      {
+       "w": "$x^2 = -9$ or $x^2 = 4$",
+       "r": "So $x = \\pm 3i$ or $x = \\pm 2$."
       }
      ],
      "marks": 1
@@ -4774,14 +6447,14 @@ window.UNITS.a1={
        "text": "$3x^2 + 48 = 0$",
        "sol": [
         {
-         "w": "$x^2 = -16$",
-         "r": "Isolate the square.",
-         "m": 1
+         "w": "$3x^2 = -48$, so $x^2 = -16$",
+         "r": "Subtract $48$ from both sides, then divide by $3$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\pm 4i$",
-         "r": "$\\sqrt{-16} = 4i$.",
-         "m": 1
+         "w": "$x = \\pm\\sqrt{-16} = \\pm 4i$",
+         "r": "Take both square roots, with $\\sqrt{-16} = \\sqrt{16}\\sqrt{-1}$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm 4i$"
@@ -4792,19 +6465,40 @@ window.UNITS.a1={
        "text": "$x^2 - 6x + 13 = 0$",
        "sol": [
         {
-         "w": "$x = \\dfrac{6 \\pm \\sqrt{36 - 52}}{2}$",
-         "r": "Use the formula.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{6 \\pm 4i}{2}$",
-         "r": "$\\sqrt{-16} = 4i$.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(1)(13)}}{2(1)}$",
+         "r": "Substitute $a = 1$, $b = -6$ and $c = 13$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{6 \\pm \\sqrt{-16}}{2} = \\dfrac{6 \\pm 4i}{2}$",
+         "r": "Work out $36 - 52 = -16$, and use $\\sqrt{-16} = 4i$.",
+         "m": "A1"
         },
         {
          "w": "$x = 3 \\pm 2i$",
          "r": "Divide both terms by $2$.",
-         "m": 1
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$x^2 - 6x + 9 = -13 + 9$",
+         "r": "Subtract $13$, then add $(-3)^2 = 9$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x - 3)^2 = -4$",
+         "r": "Write the left side as a square.",
+         "m": "A1"
+        },
+        {
+         "w": "$x - 3 = \\pm 2i$, so $x = 3 \\pm 2i$",
+         "r": "Take both square roots, with $\\sqrt{-4} = 2i$, then add $3$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 3 \\pm 2i$"
@@ -4825,24 +6519,50 @@ window.UNITS.a1={
        "text": "Solve $2x^2 + 4x + 7 = 0$ in the form $a + bi$.",
        "sol": [
         {
-         "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 - 56}}{4}$",
-         "r": "Use the formula.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$\\sqrt{-40} = 2i\\sqrt{10}$",
-         "r": "Take out $i$, then the factor $4$.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(2)(7)}}{2(2)}$",
+         "r": "Substitute $a = 2$, $b = 4$ and $c = 7$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{-4 \\pm 2i\\sqrt{10}}{4}$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$x = \\dfrac{-4 \\pm \\sqrt{-40}}{4}$",
+         "r": "Work out $16 - 56 = -40$.",
+         "m": "A1"
+        },
+        {
+         "w": "$\\sqrt{-40} = \\sqrt{4 \\times 10} \\times \\sqrt{-1} = 2\\sqrt{10}\\,i$",
+         "r": "Take out the square factor and $i$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = \\dfrac{-4 \\pm 2\\sqrt{10}\\,i}{4} = -1 \\pm \\tfrac{\\sqrt{10}}{2}i$",
+         "r": "Divide both terms by $4$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$x^2 + 2x = -\\tfrac72$",
+         "r": "Subtract $7$, then divide every term by $2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x + 1)^2 = -\\tfrac72 + 1 = -\\tfrac52$",
+         "r": "Add $1^2 = 1$ to both sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$x + 1 = \\pm\\sqrt{\\tfrac52}\\,i = \\pm\\tfrac{\\sqrt{10}}{2}i$",
+         "r": "Take both square roots. Write $\\tfrac52$ as $\\tfrac{10}{4}$.",
+         "m": "A1"
         },
         {
          "w": "$x = -1 \\pm \\tfrac{\\sqrt{10}}{2}i$",
-         "r": "Divide both terms by $4$.",
-         "m": 1
+         "r": "Subtract $1$ from both sides.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -1 \\pm \\tfrac{\\sqrt{10}}{2}i$"
@@ -4853,14 +6573,14 @@ window.UNITS.a1={
        "text": "What does your answer tell you about the graph of $y = 2x^2 + 4x + 7$?",
        "sol": [
         {
-         "w": "There are no $x$-intercepts",
-         "r": "The roots are not real.",
-         "m": 1
+         "w": "The graph has no $x$-intercepts",
+         "r": "$x$-intercepts are real roots, and these roots are not real.",
+         "m": "R1"
         },
         {
-         "w": "The graph is entirely above the $x$-axis",
-         "r": "It opens upward.",
-         "m": 1
+         "w": "The whole graph is above the $x$-axis",
+         "r": "$a = 2$ is positive, so the parabola opens upward.",
+         "m": "A1"
         }
        ],
        "ans": "It never meets the $x$-axis"
@@ -4881,24 +6601,24 @@ window.UNITS.a1={
        "text": "Find all solutions of $x^4 + 3x^2 - 10 = 0$.",
        "sol": [
         {
-         "w": "$u^2 + 3u - 10 = 0$ with $u = x^2$",
-         "r": "It is a quadratic in $x^2$.",
-         "m": 1
+         "w": "$u^2 + 3u - 10 = 0$, where $u = x^2$",
+         "r": "Since $x^4 = (x^2)^2$, this is a quadratic in $x^2$.",
+         "m": "M1"
         },
         {
-         "w": "$(u + 5)(u - 2) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "w": "$(u + 5)(u - 2) = 0$, so $u = -5$ or $u = 2$",
+         "r": "Two numbers with product $-10$ and sum $3$ are $5$ and $-2$.",
+         "m": "A1"
         },
         {
          "w": "$x^2 = 2$ gives $x = \\pm\\sqrt2$",
-         "r": "Two real solutions.",
-         "m": 1
+         "r": "Replace $u$ with $x^2$ and take both square roots.",
+         "m": "A1"
         },
         {
-         "w": "$x^2 = -5$ gives $x = \\pm i\\sqrt5$",
-         "r": "Two imaginary solutions.",
-         "m": 1
+         "w": "$x^2 = -5$ gives $x = \\pm\\sqrt{-5} = \\pm i\\sqrt5$",
+         "r": "Do the same with the other value.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm\\sqrt2$ or $x = \\pm i\\sqrt5$"
@@ -4909,19 +6629,19 @@ window.UNITS.a1={
        "text": "Hence write down all solutions of $(x - 1)^4 + 3(x - 1)^2 - 10 = 0$.",
        "sol": [
         {
-         "w": "$x - 1$ takes the values from part (a)",
-         "r": "The equation is the same with $x$ replaced by $x - 1$.",
-         "m": 1
+         "w": "Let $w = x - 1$. Then $w^4 + 3w^2 - 10 = 0$",
+         "r": "\"Hence\" means use part (a). This is the same equation with $w$ in place of $x$.",
+         "m": "M1"
         },
         {
-         "w": "$x = 1 \\pm \\sqrt2$",
-         "r": "Add $1$ to the real values.",
-         "m": 1
+         "w": "$x - 1 = \\pm\\sqrt2$, so $x = 1 \\pm \\sqrt2$",
+         "r": "Put $x - 1$ equal to the real solutions from part (a), then add $1$.",
+         "m": "A1"
         },
         {
-         "w": "$x = 1 \\pm i\\sqrt5$",
-         "r": "Add $1$ to the imaginary values.",
-         "m": 1
+         "w": "$x - 1 = \\pm i\\sqrt5$, so $x = 1 \\pm i\\sqrt5$",
+         "r": "Do the same with the imaginary solutions.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 1 \\pm \\sqrt2$ or $x = 1 \\pm i\\sqrt5$"
@@ -4976,8 +6696,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x^2 - 4x + 29$",
-       "r": "The product has real coefficients."
+       "w": "The other root is $2 - 5i$",
+       "r": "Real coefficients mean the roots are a conjugate pair."
+      },
+      {
+       "w": "$\\big(x - (2 + 5i)\\big)\\big(x - (2 - 5i)\\big)$",
+       "r": "Each root $r$ gives a factor $x - r$."
+      },
+      {
+       "w": "$= (x - 2)^2 - (5i)^2 = x^2 - 4x + 4 + 25 = x^2 - 4x + 29$",
+       "r": "Group as $(x - 2) \\mp 5i$ and use $(m - n)(m + n) = m^2 - n^2$."
       }
      ],
      "marks": 1
@@ -5011,8 +6739,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x^2 - (\\text{sum})x + \\text{product} = x^2 - 6x + 25$",
-       "r": "This is a quick way to the equation."
+       "w": "$(3 + 4i) + (3 - 4i) = 6$",
+       "r": "Add the roots. The imaginary parts cancel."
+      },
+      {
+       "w": "$(3 + 4i)(3 - 4i) = 9 - 16i^2 = 9 + 16 = 25$",
+       "r": "Multiply the roots."
+      },
+      {
+       "w": "$x^2 - 6x + 25$",
+       "r": "A quadratic with these roots is $x^2 - (\\text{sum})x + \\text{product}$."
       }
      ],
      "marks": 1
@@ -5046,8 +6782,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$x = -\\tfrac{b}{2a}$",
-       "r": "In $\\tfrac{-b \\pm \\sqrt{D}}{2a}$ this is the real part."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{\\Delta}}{2a} = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{\\Delta}}{2a}$",
+       "r": "Split the quadratic formula. When $\\Delta < 0$, the second part is imaginary."
+      },
+      {
+       "w": "$-\\dfrac{b}{2a} = -1$",
+       "r": "So the axis of symmetry is the real part of the roots."
+      },
+      {
+       "w": "$x = -1$",
+       "r": "The vertex is on the axis of symmetry."
       }
      ],
      "marks": 1
@@ -5081,8 +6825,16 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$y = 2(x^2 + 9)$",
-       "r": "It has the same roots and passes through $(1, 20)$."
+       "w": "$y = a(x - 3i)(x + 3i) = a(x^2 + 9)$",
+       "r": "Many parabolas have these roots, so include the constant $a$."
+      },
+      {
+       "w": "$20 = a(1^2 + 9)$",
+       "r": "Substitute the point $(1, 20)$."
+      },
+      {
+       "w": "$10a = 20$, so $a = 2$ and $y = 2(x^2 + 9)$",
+       "r": "Solve for $a$."
       }
      ],
      "marks": 1
@@ -5101,8 +6853,8 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$1 - 3i$",
-         "r": "The conjugate.",
-         "m": 1
+         "r": "The coefficients are real, so the roots are a conjugate pair.",
+         "m": "A1"
         }
        ],
        "ans": "$1 - 3i$"
@@ -5113,19 +6865,40 @@ window.UNITS.a1={
        "text": "Find the quadratic in the form $x^2 + bx + c$.",
        "sol": [
         {
-         "w": "Sum of the roots: $2$",
-         "r": "The imaginary parts cancel.",
-         "m": 1
+         "h": "Method 1: Sum and product of the roots"
         },
         {
-         "w": "Product: $1 + 9 = 10$",
-         "r": "$(1 + 3i)(1 - 3i)$.",
-         "m": 1
+         "w": "$(1 + 3i) + (1 - 3i) = 2$",
+         "r": "Add the roots.",
+         "m": "A1"
+        },
+        {
+         "w": "$(1 + 3i)(1 - 3i) = 1 - 9i^2 = 10$",
+         "r": "Multiply the roots.",
+         "m": "A1"
         },
         {
          "w": "$x^2 - 2x + 10$",
-         "r": "Use $x^2 - (\\text{sum})x + \\text{product}$.",
-         "m": 1
+         "r": "Substitute into $x^2 - (\\text{sum})x + \\text{product}$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Multiply the factors"
+        },
+        {
+         "w": "$\\big(x - (1 + 3i)\\big)\\big(x - (1 - 3i)\\big)$",
+         "r": "Each root $r$ gives a factor $x - r$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= \\big((x - 1) - 3i\\big)\\big((x - 1) + 3i\\big) = (x - 1)^2 - (3i)^2$",
+         "r": "Group $x - 1$, then use the difference of squares.",
+         "m": "A1"
+        },
+        {
+         "w": "$= x^2 - 2x + 1 + 9 = x^2 - 2x + 10$",
+         "r": "Expand, with $-(3i)^2 = 9$.",
+         "m": "A1"
         }
        ],
        "ans": "$x^2 - 2x + 10$"
@@ -5146,29 +6919,60 @@ window.UNITS.a1={
        "text": "Find its equation in the form $y = ax^2 + bx + c$.",
        "sol": [
         {
-         "w": "The other root is $-2 - i$",
-         "r": "Real coefficients give conjugate roots.",
-         "m": 1
+         "h": "Method 1: Sum and product of the roots"
         },
         {
-         "w": "Sum $-4$ and product $4 + 1 = 5$",
-         "r": "Combine the roots.",
-         "m": 1
+         "w": "The other root is $-2 - i$",
+         "r": "The coefficients are real, so the roots are a conjugate pair.",
+         "m": "A1"
+        },
+        {
+         "w": "Sum $= -4$ and product $= (-2)^2 - i^2 = 4 + 1 = 5$",
+         "r": "Add and multiply the two roots.",
+         "m": "M1"
         },
         {
          "w": "$y = a(x^2 + 4x + 5)$",
-         "r": "Keep $a$, because it is unknown.",
-         "m": 1
+         "r": "Use $x^2 - (\\text{sum})x + \\text{product}$, with a constant $a$ because it is unknown.",
+         "m": "A1"
         },
         {
-         "w": "$5a = 15$, so $a = 3$",
-         "r": "Substitute $(0, 15)$.",
-         "m": 1
+         "w": "$15 = a(0 + 0 + 5)$, so $a = 3$",
+         "r": "Substitute the point $(0, 15)$.",
+         "m": "M1"
         },
         {
          "w": "$y = 3x^2 + 12x + 15$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Multiply each term by $3$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Vertex form"
+        },
+        {
+         "w": "$x = -2$ is the axis of symmetry, so $y = a(x + 2)^2 + k$",
+         "r": "The axis of symmetry is the real part of the roots.",
+         "m": "M1"
+        },
+        {
+         "w": "$a(i)^2 + k = 0$, so $k = a$",
+         "r": "Substitute the root $x = -2 + i$ and $y = 0$. Then $x + 2 = i$.",
+         "m": "A1"
+        },
+        {
+         "w": "$15 = a(0 + 2)^2 + a = 5a$",
+         "r": "Substitute the point $(0, 15)$ and $k = a$.",
+         "m": "M1"
+        },
+        {
+         "w": "$a = 3$ and $k = 3$",
+         "r": "Divide by $5$.",
+         "m": "A1"
+        },
+        {
+         "w": "$y = 3(x + 2)^2 + 3 = 3x^2 + 12x + 15$",
+         "r": "Expand the brackets and combine like terms.",
+         "m": "A1"
         }
        ],
        "ans": "$y = 3x^2 + 12x + 15$"
@@ -5190,18 +6994,23 @@ window.UNITS.a1={
        "sol": [
         {
          "w": "$y = a(x - 3)^2 + 8$",
-         "r": "Use the vertex.",
-         "m": 1
+         "r": "Use $y = a(x - h)^2 + k$ with the vertex $(3, 8)$.",
+         "m": "M1"
         },
         {
-         "w": "$a(2i)^2 + 8 = 0$",
-         "r": "Substitute $x = 3 + 2i$ and $y = 0$.",
-         "m": 1
+         "w": "$0 = a(3 + 2i - 3)^2 + 8 = a(2i)^2 + 8$",
+         "r": "A root makes $y = 0$, so substitute $x = 3 + 2i$.",
+         "m": "M1"
         },
         {
-         "w": "$-4a + 8 = 0$, so $y = 2(x - 3)^2 + 8$",
-         "r": "Solve for $a$.",
-         "m": 1
+         "w": "$-4a + 8 = 0$, so $a = 2$",
+         "r": "Use $(2i)^2 = -4$, then solve for $a$.",
+         "m": ""
+        },
+        {
+         "w": "$y = 2(x - 3)^2 + 8$",
+         "r": "Write the equation.",
+         "m": "A1"
         }
        ],
        "ans": "$y = 2(x - 3)^2 + 8$"
@@ -5212,14 +7021,14 @@ window.UNITS.a1={
        "text": "The graph is reflected in the $x$-axis. Explain what happens to the roots.",
        "sol": [
         {
-         "w": "The new equation is $y = -2(x - 3)^2 - 8$",
-         "r": "Change the sign of every output.",
-         "m": 1
+         "w": "$y = -\\big(2(x - 3)^2 + 8\\big) = -2(x - 3)^2 - 8$",
+         "r": "A reflection in the $x$-axis multiplies every output by $-1$.",
+         "m": "M1"
         },
         {
-         "w": "The roots do not change, because $-f(x) = 0$ exactly when $f(x) = 0$",
-         "r": "Compare the two equations.",
-         "m": 1
+         "w": "$-f(x) = 0$ exactly when $f(x) = 0$, so the roots stay $3 \\pm 2i$",
+         "r": "Multiply both sides by $-1$. The solutions are the same.",
+         "m": "R1"
         }
        ],
        "ans": "They stay $3 \\pm 2i$"
@@ -5230,14 +7039,14 @@ window.UNITS.a1={
        "text": "The original graph is shifted down until it touches the $x$-axis. State the shift and the new root.",
        "sol": [
         {
-         "w": "Shift down $8$",
-         "r": "The vertex moves to $(3, 0)$.",
-         "m": 1
+         "w": "Shift down $8$: $\\; y = 2(x - 3)^2$",
+         "r": "The parabola touches the axis when its vertex has $y$-coordinate $0$, so move $(3, 8)$ to $(3, 0)$.",
+         "m": "A1"
         },
         {
-         "w": "One repeated real root, $x = 3$",
-         "r": "$2(x - 3)^2 = 0$.",
-         "m": 1
+         "w": "$2(x - 3)^2 = 0$, so $x = 3$",
+         "r": "Solve for the new root. It is a repeated real root.",
+         "m": "A1"
         }
        ],
        "ans": "Down $8$, with the root $x = 3$"
@@ -5280,8 +7089,12 @@ window.UNITS.a1={
    ],
    "sol": [
     {
+     "w": "$y = f(x)$ and $y = 5$ meet, so $f(x) = 5$",
+     "r": "At a meeting point both graphs have the same height."
+    },
+    {
      "w": "$f(-1.2) = 5$ and $f(4.7) = 5$",
-     "r": "Read an intersection as an equation."
+     "r": "The $x$-coordinates are the solutions of this equation."
     }
    ],
    "marks": 1,
@@ -5319,8 +7132,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
+     "w": "$x(x - 3) - 2(x - 3) = 0$",
+     "r": "Subtract $2(x - 3)$ from both sides. Do not divide by $x - 3$, because it could be $0$."
+    },
+    {
      "w": "$(x - 3)(x - 2) = 0$",
-     "r": "Factor out $x - 3$."
+     "r": "Take out the common factor $x - 3$."
+    },
+    {
+     "w": "$x = 3$ or $x = 2$",
+     "r": "Set each factor equal to $0$."
     }
    ],
    "marks": 1,
@@ -5358,8 +7179,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$(x + 1)(x - 6) \\ge 0$",
-     "r": "Work backward from the roots."
+     "w": "Roots $x = -1$ and $x = 6$, so the factors are $(x + 1)(x - 6)$",
+     "r": "Work backward from the ends of the solution."
+    },
+    {
+     "w": "$(x + 1)(x - 6) = x^2 - 6x + x - 6 = x^2 - 5x - 6$",
+     "r": "Expand the brackets and combine like terms."
+    },
+    {
+     "w": "$x^2 - 5x - 6 \\ge 0$",
+     "r": "This parabola opens upward, so it is on or above the axis **outside** the roots. That matches the given solution."
     }
    ],
    "marks": 1,
@@ -5397,8 +7226,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$a(3 - 2)^2 - 3 = -7$",
-     "r": "Solve for $a$."
+     "w": "$y = a(x - 2)^2 - 3$",
+     "r": "Use $y = a(x - h)^2 + k$ with the vertex $(2, -3)$."
+    },
+    {
+     "w": "$-7 = a(3 - 2)^2 - 3$",
+     "r": "Substitute the point $(3, -7)$."
+    },
+    {
+     "w": "$a = -4$, so $y = -4(x - 2)^2 - 3$",
+     "r": "Add $3$ to both sides."
     }
    ],
    "marks": 1,
@@ -5436,8 +7273,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$(x - 5)^2 = -m$",
-     "r": "This needs $-m > 0$."
+     "w": "$(x - 5)^2 + m = 0$, so $(x - 5)^2 = -m$",
+     "r": "Subtract $m$ from both sides."
+    },
+    {
+     "w": "$x = 5 \\pm \\sqrt{-m}$",
+     "r": "There are two real solutions only if the number under the root is positive."
+    },
+    {
+     "w": "$-m > 0$, so $m < 0$",
+     "r": "Multiply by $-1$ and reverse the inequality."
     }
    ],
    "marks": 1,
@@ -5476,8 +7321,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$\\dfrac{-3 \\pm 2i\\sqrt5}{4}$",
-     "r": "Split the fraction."
+     "w": "$\\sqrt{-20} = \\sqrt{4 \\times 5} \\times \\sqrt{-1} = 2\\sqrt5\\,i$",
+     "r": "Take out the square factor and $i$."
+    },
+    {
+     "w": "$\\dfrac{-3 \\pm 2\\sqrt5\\,i}{4} = -\\dfrac34 \\pm \\dfrac{2\\sqrt5}{4}i$",
+     "r": "Divide both terms by $4$."
+    },
+    {
+     "w": "$-\\tfrac34 \\pm \\tfrac{\\sqrt5}{2}i$",
+     "r": "Write $\\tfrac24$ as $\\tfrac12$."
     }
    ],
    "marks": 1,
@@ -5516,8 +7369,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$2a(2)^2 = 8$",
-     "r": "Check with $y = x^2$: $0, 4, 16, 36$."
+     "w": "$x^2$ at $0, 2, 4, 6$ gives $0, 4, 16, 36$",
+     "r": "See what $y = x^2$ does with a step of $2$."
+    },
+    {
+     "w": "First differences $4, 12, 20$, second differences $8, 8$",
+     "r": "So $a = 1$ gives a second difference of $8$."
+    },
+    {
+     "w": "$2ah^2 = 2a(2)^2 = 8a = 8$, so $a = 1$",
+     "r": "In general, for a step of $h$ the second difference is $2ah^2$."
     }
    ],
    "marks": 1,
@@ -5555,8 +7416,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$z^2 = b^2 i^2 = -b^2$",
-     "r": "$b^2$ is a positive integer."
+     "w": "$z^2 = (bi)^2 = b^2 i^2$",
+     "r": "Square both factors."
+    },
+    {
+     "w": "$z^2 = -b^2$",
+     "r": "Use $i^2 = -1$."
+    },
+    {
+     "w": "Negative integer",
+     "r": "$b$ is a nonzero integer, so $b^2$ is a positive integer."
     }
    ],
    "marks": 1,
@@ -5595,8 +7464,12 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "$(a + bi)(a - bi) = a^2 + b^2$",
-     "r": "A sum times a difference."
+     "w": "$z\\overline{z} = (a + bi)(a - bi) = a^2 - b^2i^2 = a^2 + b^2$",
+     "r": "Multiply $z$ by its conjugate."
+    },
+    {
+     "w": "$|z|^2 = \\left(\\sqrt{a^2 + b^2}\\right)^2 = a^2 + b^2$",
+     "r": "Square the modulus. The two results are the same."
     }
    ],
    "marks": 1,
@@ -5634,8 +7507,16 @@ window.UNITS.a1={
    ],
    "sol": [
     {
-     "w": "Compare $A(p)$, $A(q)$ and the vertex",
-     "r": "Keep only points inside the domain."
+     "w": "$x = -\\dfrac{b}{2a}$",
+     "r": "Find the $x$-coordinate of the vertex."
+    },
+    {
+     "w": "Is $p \\le -\\dfrac{b}{2a} \\le q$?",
+     "r": "If yes, and the parabola opens downward, the greatest value is at the vertex."
+    },
+    {
+     "w": "If not, compare $A(p)$ and $A(q)$",
+     "r": "The greatest value is then at an endpoint."
     }
    ],
    "marks": 1,
@@ -5658,14 +7539,30 @@ window.UNITS.a1={
      "text": "Solve $f(x) = 0$ to 3 significant figures.",
      "sol": [
       {
-       "w": "$x = -1.44$",
-       "r": "First root.",
-       "m": 1
+       "h": "Method 1: Graphing calculator"
       },
       {
-       "w": "$x = 5.19$",
-       "r": "Second root.",
-       "m": 1
+       "w": "$x = -1.44 \\; (-1.44397\\ldots)$",
+       "r": "Graph $y = 0.4x^2 - 1.5x - 3$ and use G-Solv, then ROOT.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 5.19 \\; (5.19397\\ldots)$",
+       "r": "Move right to the second root.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{1.5 \\pm \\sqrt{(-1.5)^2 - 4(0.4)(-3)}}{2(0.4)}$",
+       "r": "Substitute $a = 0.4$, $b = -1.5$ and $c = -3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{1.5 \\pm \\sqrt{7.05}}{0.8}$, so $x = -1.44$ or $x = 5.19$",
+       "r": "Work out $2.25 + 4.8 = 7.05$, then evaluate both values.",
+       "m": "A1"
       }
      ],
      "ans": "$x = -1.44$ or $x = 5.19$"
@@ -5676,14 +7573,35 @@ window.UNITS.a1={
      "text": "Solve $f(x) = 2x - 7$ to 3 significant figures.",
      "sol": [
       {
-       "w": "Graph $y = 2x - 7$ and use the intersection command",
-       "r": "$f(x) = 2x - 7$ where the graphs meet.",
-       "m": 1
+       "h": "Method 1: Graphing calculator"
+      },
+      {
+       "w": "$y_1 = 0.4x^2 - 1.5x - 3$ and $y_2 = 2x - 7$",
+       "r": "Graph both sides of the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 1.35 \\; (1.35165\\ldots)$ or $x = 7.40 \\; (7.39834\\ldots)$",
+       "r": "Use G-Solv, then INTSECT, for each point.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$0.4x^2 - 3.5x + 4 = 0$",
+       "r": "Subtract $2x$ and add $7$ on both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{3.5 \\pm \\sqrt{(-3.5)^2 - 4(0.4)(4)}}{2(0.4)} = \\dfrac{3.5 \\pm \\sqrt{5.85}}{0.8}$",
+       "r": "Substitute $a = 0.4$, $b = -3.5$ and $c = 4$.",
+       "m": ""
       },
       {
        "w": "$x = 1.35$ or $x = 7.40$",
-       "r": "Read the $x$-coordinates.",
-       "m": 1
+       "r": "Evaluate both values.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 1.35$ or $x = 7.40$"
@@ -5708,19 +7626,45 @@ window.UNITS.a1={
      "text": "$10x^2 + 11x - 6 = 0$",
      "sol": [
       {
-       "w": "$10x^2 + 15x - 4x - 6 = 0$",
-       "r": "$15 \\cdot (-4) = -60$ and $15 - 4 = 11$.",
-       "m": 1
+       "h": "Method 1: Split the middle term"
       },
       {
-       "w": "$(2x + 3)(5x - 2) = 0$",
-       "r": "Factor by grouping.",
-       "m": 1
+       "w": "$10 \\times (-6) = -60$",
+       "r": "Multiply $a$ and $c$. Two numbers with product $-60$ and sum $11$ are $15$ and $-4$.",
+       "m": ""
+      },
+      {
+       "w": "$10x^2 + 15x - 4x - 6 = 0$",
+       "r": "Replace $11x$ with $15x - 4x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5x(2x + 3) - 2(2x + 3) = 0$, so $(2x + 3)(5x - 2) = 0$",
+       "r": "Factor each pair, then take out $2x + 3$.",
+       "m": "A1"
       },
       {
        "w": "$x = -\\tfrac32$ or $x = \\tfrac25$",
-       "r": "Solve each factor.",
-       "m": 1
+       "r": "Solve $2x + 3 = 0$ and $5x - 2 = 0$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{-11 \\pm \\sqrt{11^2 - 4(10)(-6)}}{2(10)}$",
+       "r": "Substitute $a = 10$, $b = 11$ and $c = -6$ into $x = \\tfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{-11 \\pm \\sqrt{361}}{20} = \\dfrac{-11 \\pm 19}{20}$",
+       "r": "Work out $121 + 240 = 361 = 19^2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = -\\tfrac{30}{20} = -\\tfrac32$ or $x = \\tfrac{8}{20} = \\tfrac25$",
+       "r": "Use $-$ and then $+$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = -\\tfrac32$ or $x = \\tfrac25$"
@@ -5731,14 +7675,33 @@ window.UNITS.a1={
      "text": "$(x + 4)^2 = 3(x + 4)$",
      "sol": [
       {
-       "w": "$(x + 4)(x + 4 - 3) = 0$",
-       "r": "Move all terms to one side and factor out $x + 4$.",
-       "m": 1
+       "h": "Method 1: Take out the common factor"
       },
       {
-       "w": "$x = -4$ or $x = -1$",
-       "r": "Solve each factor.",
-       "m": 1
+       "w": "$(x + 4)^2 - 3(x + 4) = 0$, so $(x + 4)(x + 4 - 3) = 0$",
+       "r": "Move every term to one side, then take out $x + 4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x + 4)(x + 1) = 0$, so $x = -4$ or $x = -1$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Expand"
+      },
+      {
+       "w": "$x^2 + 8x + 16 = 3x + 12$, so $x^2 + 5x + 4 = 0$",
+       "r": "Expand both sides, then move every term to the left.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x + 4)(x + 1) = 0$, so $x = -4$ or $x = -1$",
+       "r": "Two numbers with product $4$ and sum $5$ are $4$ and $1$.",
+       "m": "A1"
+      },
+      {
+       "n": "Dividing both sides by $x + 4$ loses the solution $x = -4$."
       }
      ],
      "ans": "$x = -4$ or $x = -1$"
@@ -5763,19 +7726,40 @@ window.UNITS.a1={
      "text": "Write $f(x)$ in vertex form.",
      "sol": [
       {
-       "w": "$4(x^2 - 6x) + 41$",
-       "r": "Factor $4$ from the first two terms.",
-       "m": 1
+       "h": "Method 1: Complete the square"
       },
       {
-       "w": "$4(x - 3)^2 - 36 + 41$",
-       "r": "$4 \\cdot 9 = 36$.",
-       "m": 1
+       "w": "$f(x) = 4(x^2 - 6x) + 41$",
+       "r": "Take $4$ out of the first two terms.",
+       "m": "M1"
       },
       {
-       "w": "$4(x - 3)^2 + 5$",
-       "r": "Simplify.",
-       "m": 1
+       "w": "$f(x) = 4(x^2 - 6x + 9 - 9) + 41 = 4(x - 3)^2 - 36 + 41$",
+       "r": "Halve $-6$ and square it: $9$. When $-9$ leaves the bracket it is multiplied by $4$.",
+       "m": "A1"
+      },
+      {
+       "w": "$f(x) = 4(x - 3)^2 + 5$",
+       "r": "Combine $-36 + 41$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Find the vertex first"
+      },
+      {
+       "w": "$h = -\\dfrac{b}{2a} = -\\dfrac{-24}{2(4)} = 3$",
+       "r": "Substitute $a = 4$ and $b = -24$.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = f(3) = 4(9) - 24(3) + 41 = 36 - 72 + 41 = 5$",
+       "r": "Substitute $x = 3$.",
+       "m": "A1"
+      },
+      {
+       "w": "$f(x) = 4(x - 3)^2 + 5$",
+       "r": "Write $a(x - h)^2 + k$.",
+       "m": "A1"
       }
      ],
      "ans": "$4(x - 3)^2 + 5$"
@@ -5786,14 +7770,14 @@ window.UNITS.a1={
      "text": "Find the greatest value of $\\dfrac{10}{f(x)}$.",
      "sol": [
       {
-       "w": "$f(x)$ is least at $5$",
-       "r": "The fraction is greatest when its positive denominator is least.",
-       "m": 1
+       "w": "$f(x) \\ge 5$",
+       "r": "From part (a), the least value of $f$ is $5$. A fraction with a positive denominator is greatest when the denominator is least.",
+       "m": "M1"
       },
       {
-       "w": "$\\dfrac{10}{5} = 2$",
-       "r": "It happens at $x = 3$.",
-       "m": 1
+       "w": "$\\dfrac{10}{f(3)} = \\dfrac{10}{5} = 2$",
+       "r": "Substitute the least value, which happens at $x = 3$.",
+       "m": "A1"
       }
      ],
      "ans": "$2$"
@@ -5819,23 +7803,28 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$3x = (x + 4)(x - 1)$",
-       "r": "Cross multiply.",
-       "m": 1
+       "r": "Multiply both sides by $3(x - 1)$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x = x^2 - x + 4x - 4$",
+       "r": "Expand the right side.",
+       "m": ""
       },
       {
        "w": "$x^2 - 4 = 0$",
-       "r": "$x^2 + 3x - 4 - 3x = 0$.",
-       "m": 1
+       "r": "Subtract $3x$ from both sides. The $x$-terms cancel.",
+       "m": "A1"
       },
       {
-       "w": "$x = \\pm 2$",
+       "w": "$x^2 = 4$, so $x = \\pm 2$",
        "r": "Take both square roots.",
-       "m": 1
+       "m": "A1"
       },
       {
-       "w": "Neither value is $1$, so both are valid",
-       "r": "Check the denominator.",
-       "m": 1
+       "w": "$x \\ne 1$, so both solutions are valid",
+       "r": "$x = 1$ would make the denominator $x - 1$ equal to $0$.",
+       "m": "R1"
       }
      ],
      "ans": "$x = 2$ or $x = -2$"
@@ -5861,23 +7850,31 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$10 + 3x - x^2 \\ge 0$",
-       "r": "The condition for a real square root.",
-       "m": 1
+       "r": "The number under a square root cannot be negative.",
+       "m": "M1"
       },
       {
        "w": "$x^2 - 3x - 10 \\le 0$",
-       "r": "Multiply by $-1$ and reverse the inequality.",
-       "m": 1
+       "r": "Multiply every term by $-1$ and reverse the inequality.",
+       "m": ""
       },
       {
        "w": "$(x - 5)(x + 2) \\le 0$",
-       "r": "Factor.",
-       "m": 1
+       "r": "Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "Roots $x = -2$ and $x = 5$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1"
       },
       {
        "w": "$-2 \\le x \\le 5$",
-       "r": "Between the roots.",
-       "m": 1
+       "r": "The parabola opens upward, so it is on or below the axis between the roots.",
+       "m": "A1"
+      },
+      {
+       "n": "Interval notation, $[-2, 5]$, is also accepted."
       }
      ],
      "ans": "$-2 \\le x \\le 5$"
@@ -5902,24 +7899,50 @@ window.UNITS.a1={
      "text": "Find the values of $k$ for which $x^2 + 2kx + (5k + 6) > 0$ for every real $x$.",
      "sol": [
       {
-       "w": "The discriminant must be negative",
-       "r": "An upward parabola with no roots is always positive.",
-       "m": 1
+       "h": "Method 1: Discriminant"
       },
       {
-       "w": "$4k^2 - 4(5k + 6) < 0$",
-       "r": "Substitute.",
-       "m": 1
+       "w": "$\\Delta = b^2 - 4ac < 0$",
+       "r": "The parabola opens upward. It is always above the axis if it has no real roots.",
+       "m": "M1"
+      },
+      {
+       "w": "$(2k)^2 - 4(1)(5k + 6) < 0$, so $4k^2 - 20k - 24 < 0$",
+       "r": "Substitute $a = 1$, $b = 2k$ and $c = 5k + 6$, then expand.",
+       "m": "A1"
       },
       {
        "w": "$k^2 - 5k - 6 < 0$, so $(k - 6)(k + 1) < 0$",
-       "r": "Divide by $4$ and factor.",
-       "m": 1
+       "r": "Divide by $4$, then factor.",
+       "m": "A1"
       },
       {
        "w": "$-1 < k < 6$",
-       "r": "Between the roots.",
-       "m": 1
+       "r": "This quadratic in $k$ opens upward, so it is negative between its roots.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Complete the square"
+      },
+      {
+       "w": "$x^2 + 2kx + 5k + 6 = (x + k)^2 - k^2 + 5k + 6$",
+       "r": "Half of $2k$ is $k$. Add and subtract $k^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$-k^2 + 5k + 6 > 0$",
+       "r": "The least value, at $x = -k$, must be positive.",
+       "m": "A1"
+      },
+      {
+       "w": "$k^2 - 5k - 6 < 0$, so $(k - 6)(k + 1) < 0$",
+       "r": "Multiply by $-1$, reverse the inequality, and factor.",
+       "m": "A1"
+      },
+      {
+       "w": "$-1 < k < 6$",
+       "r": "The quadratic in $k$ is negative between its roots.",
+       "m": "A1"
       }
      ],
      "ans": "$-1 < k < 6$"
@@ -5945,13 +7968,13 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "Shift left $1$",
-       "r": "$x + 1$ inside the function.",
-       "m": 1
+       "r": "$x$ is replaced by $x + 1 = x - (-1)$, which moves the graph in the negative $x$-direction.",
+       "m": "A1"
       },
       {
-       "w": "Reflect in the $x$-axis",
-       "r": "The minus sign is outside.",
-       "m": 1
+       "w": "Reflection in the $x$-axis",
+       "r": "The minus sign is outside the function, so every output changes sign.",
+       "m": "A1"
       }
      ],
      "ans": "Left $1$, and a reflection in the $x$-axis"
@@ -5962,19 +7985,40 @@ window.UNITS.a1={
      "text": "Find the vertex and the $x$-intercepts of $g$.",
      "sol": [
       {
-       "w": "Vertex $(0, -4)$ moves to $(-1, 4)$",
-       "r": "Left $1$, then change the sign of the output.",
-       "m": 1
+       "h": "Method 1: Move the points"
       },
       {
-       "w": "The intercepts $x = \\pm2$ move left $1$",
-       "r": "Points on the $x$-axis do not move in the reflection.",
-       "m": 1
+       "w": "$(0, -4)$ moves to $(-1, -4)$, then to $(-1, 4)$",
+       "r": "The vertex of $f$ is $(0, -4)$. Subtract $1$ from $x$, then change the sign of $y$.",
+       "m": "A1"
       },
       {
-       "w": "$x = -3$ and $x = 1$",
-       "r": "Subtract $1$ from each.",
-       "m": 1
+       "w": "$x^2 - 4 = 0$ gives $x = \\pm 2$",
+       "r": "Find the $x$-intercepts of $f$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = -2 - 1 = -3$ and $x = 2 - 1 = 1$",
+       "r": "Shift each intercept left $1$. The reflection does not move points on the $x$-axis.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Find the equation of $g$"
+      },
+      {
+       "w": "$g(x) = -\\big((x + 1)^2 - 4\\big) = -(x + 1)^2 + 4$",
+       "r": "Substitute $x + 1$ into $f$, then multiply by $-1$.",
+       "m": "M1"
+      },
+      {
+       "w": "Vertex $(-1, 4)$",
+       "r": "Compare with $a(x - h)^2 + k$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(x + 1)^2 = 4$, so $x + 1 = \\pm 2$ and $x = -3$ or $x = 1$",
+       "r": "Set $g(x) = 0$ and solve.",
+       "m": "A1"
       }
      ],
      "ans": "Vertex $(-1, 4)$, intercepts $x = -3$ and $x = 1$"
@@ -5999,24 +8043,45 @@ window.UNITS.a1={
      "text": "Find the greatest vertical distance between $y = 5 - x^2$ and $y = x^2 - 6x + 5$ for $0 \\le x \\le 3$.",
      "sol": [
       {
-       "w": "$d(x) = 5 - x^2 - (x^2 - 6x + 5)$",
-       "r": "Upper minus lower: at $x = 1$ the heights are $4$ and $0$.",
-       "m": 1
+       "w": "$5 - 1^2 = 4$ and $1^2 - 6(1) + 5 = 0$",
+       "r": "Test $x = 1$ to see which graph is above. It is $y = 5 - x^2$.",
+       "m": ""
+      },
+      {
+       "w": "$d(x) = (5 - x^2) - (x^2 - 6x + 5)$",
+       "r": "Subtract the lower function in brackets.",
+       "m": "M1"
       },
       {
        "w": "$d(x) = -2x^2 + 6x$",
-       "r": "Simplify.",
-       "m": 1
+       "r": "Combine like terms.",
+       "m": "A1"
       },
       {
-       "w": "Vertex at $x = 1.5$",
-       "r": "Halfway between the roots $0$ and $3$.",
-       "m": 1
+       "h": "Method 1: Axis of symmetry"
       },
       {
-       "w": "$d(1.5) = 4.5$",
-       "r": "Substitute.",
-       "m": 1
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{6}{2(-2)} = 1.5$",
+       "r": "Substitute $a = -2$ and $b = 6$. It is inside $0 \\le x \\le 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$d(1.5) = -2(2.25) + 6(1.5) = -4.5 + 9 = 4.5$",
+       "r": "Substitute $x = 1.5$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Graphing calculator"
+      },
+      {
+       "w": "$y = -2x^2 + 6x$ for $0 \\le x \\le 3$",
+       "r": "Graph the distance and use G-Solv, then MAX.",
+       "m": "M1"
+      },
+      {
+       "w": "Greatest distance $4.5$",
+       "r": "Read the $y$-coordinate of $(1.5, 4.5)$.",
+       "m": "A1"
       }
      ],
      "ans": "$4.5$"
@@ -6041,24 +8106,24 @@ window.UNITS.a1={
      "text": "Find the greatest possible area.",
      "sol": [
       {
-       "w": "$A(x) = 2x(6 - 0.5x^2)$",
-       "r": "Width $2x$, height $6 - 0.5x^2$.",
-       "m": 1
+       "w": "Width $= 2x$ and height $= 6 - 0.5x^2$",
+       "r": "The curve is symmetric about the $y$-axis. Let the right side be at $x$.",
+       "m": "M1"
       },
       {
-       "w": "$A(x) = 12x - x^3$",
-       "r": "Expand.",
-       "m": 1
+       "w": "$A(x) = 2x(6 - 0.5x^2) = 12x - x^3$",
+       "r": "Multiply width by height, then expand.",
+       "m": "A1"
       },
       {
-       "w": "Greatest at $x = 2$",
-       "r": "Use the maximum command for $0 < x < \\sqrt{12}$.",
-       "m": 1
+       "w": "$y = 12x - x^3$ for $0 < x < \\sqrt{12}$",
+       "r": "Graph the area where both dimensions are positive, and use G-Solv, then MAX.",
+       "m": "M1"
       },
       {
-       "w": "$A(2) = 16$",
-       "r": "Substitute.",
-       "m": 1
+       "w": "Greatest area $16$, at $x = 2$",
+       "r": "Read the maximum point $(2, 16)$. Check: $12(2) - 2^3 = 16$.",
+       "m": "A1"
       }
      ],
      "ans": "$16$"
@@ -6084,18 +8149,33 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "Distances $2x$ and $2(x + 20)$",
-       "r": "Distance is speed times time.",
-       "m": 1
+       "r": "Distance is speed times time, and the time is $2$ hours.",
+       "m": ""
       },
       {
-       "w": "$4x^2 + 4(x + 20)^2 = 40000$",
-       "r": "Use the Pythagorean theorem.",
-       "m": 1
+       "w": "$(2x)^2 + \\big(2(x + 20)\\big)^2 = 200^2$",
+       "r": "North and east are perpendicular, so use the Pythagorean theorem.",
+       "m": "M1"
       },
       {
-       "w": "$2x^2 + 40x + 400 = 10000$, so $x^2 + 20x - 4800 = 0$",
-       "r": "Divide by $4$, expand, then divide by $2$.",
-       "m": 1
+       "w": "$4x^2 + 4(x^2 + 40x + 400) = 40000$",
+       "r": "Square each term.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^2 + x^2 + 40x + 400 = 10000$",
+       "r": "Divide every term by $4$.",
+       "m": ""
+      },
+      {
+       "w": "$2x^2 + 40x - 9600 = 0$",
+       "r": "Combine like terms and subtract $10000$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^2 + 20x - 4800 = 0$",
+       "r": "Divide every term by $2$.",
+       "m": "AG"
       }
      ],
      "ans": "$x^2 + 20x - 4800 = 0$, as required"
@@ -6106,14 +8186,30 @@ window.UNITS.a1={
      "text": "Find the speed of each train.",
      "sol": [
       {
-       "w": "$x = 60$ or $x = -80$",
-       "r": "$(x - 60)(x + 80) = 0$.",
-       "m": 1
+       "h": "Method 1: Factor"
       },
       {
-       "w": "$60$ km/h and $80$ km/h",
-       "r": "A speed is positive.",
-       "m": 1
+       "w": "$(x - 60)(x + 80) = 0$",
+       "r": "Two numbers with product $-4800$ and sum $20$ are $80$ and $-60$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 60$, so the speeds are $60$ km/h and $80$ km/h",
+       "r": "Reject $x = -80$, because a speed is positive. The other train is $20$ km/h faster.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{-20 \\pm \\sqrt{20^2 - 4(1)(-4800)}}{2(1)} = \\dfrac{-20 \\pm 140}{2}$",
+       "r": "Substitute $a = 1$, $b = 20$ and $c = -4800$. Here $\\sqrt{19600} = 140$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 60$, so the speeds are $60$ km/h and $80$ km/h",
+       "r": "Reject $x = -80$, then add $20$ for the other train.",
+       "m": "A1"
       }
      ],
      "ans": "$60$ km/h and $80$ km/h"
@@ -6138,14 +8234,14 @@ window.UNITS.a1={
      "text": "Use differences to explain why the model is quadratic.",
      "sol": [
       {
-       "w": "First differences: $1, 2, 3, 4$",
-       "r": "Subtract neighbors.",
-       "m": 1
+       "w": "$1 - 0, \\; 3 - 1, \\; 6 - 3, \\; 10 - 6$ gives $1, 2, 3, 4$",
+       "r": "Subtract neighboring values. The number of people goes up by $1$.",
+       "m": "M1"
       },
       {
-       "w": "Second differences: $1, 1, 1$",
-       "r": "They are constant.",
-       "m": 1
+       "w": "$2 - 1, \\; 3 - 2, \\; 4 - 3$ gives $1, 1, 1$",
+       "r": "Subtract again. Constant second differences mean a quadratic model.",
+       "m": "R1"
       }
      ],
      "ans": "The second differences are all $1$"
@@ -6156,19 +8252,45 @@ window.UNITS.a1={
      "text": "Find a formula for the number of handshakes $H$ between $n$ people.",
      "sol": [
       {
+       "h": "Method 1: Use the differences"
+      },
+      {
        "w": "$2a = 1$, so $a = 0.5$",
-       "r": "Half of the second difference.",
-       "m": 1
+       "r": "For a step of $1$, the second difference is $2a$.",
+       "m": "A1"
       },
       {
-       "w": "$0.5 + b + c = 0$ and $2 + 2b + c = 1$",
-       "r": "Use $n = 1$ and $n = 2$.",
-       "m": 1
+       "w": "$0.5 + b + c = 0$ and $0.5(4) + 2b + c = 1$",
+       "r": "Substitute $n = 1$, $H = 0$ and $n = 2$, $H = 1$ into $H = an^2 + bn + c$.",
+       "m": "M1"
       },
       {
-       "w": "$b = -0.5$, $c = 0$",
-       "r": "Subtract the equations.",
-       "m": 1
+       "w": "$b + c = -0.5$ and $2b + c = -1$, so $b = -0.5$ and $c = 0$",
+       "r": "Subtract the first equation from the second.",
+       "m": ""
+      },
+      {
+       "w": "$H = 0.5n^2 - 0.5n$",
+       "r": "Write the formula. Check with $n = 5$: $12.5 - 2.5 = 10$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Count the handshakes"
+      },
+      {
+       "w": "$n(n - 1)$",
+       "r": "Each of the $n$ people shakes hands with $n - 1$ others.",
+       "m": "M1"
+      },
+      {
+       "w": "$H = \\dfrac{n(n - 1)}{2}$",
+       "r": "This counts every handshake twice, once for each person, so divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$H = 0.5n^2 - 0.5n$",
+       "r": "Expand the brackets and combine like terms.",
+       "m": "A1"
       }
      ],
      "ans": "$H = 0.5n^2 - 0.5n$"
@@ -6193,9 +8315,9 @@ window.UNITS.a1={
      "text": "$\\sqrt{\\tfrac{4}{9}}$",
      "sol": [
       {
-       "w": "$\\tfrac23$, so rational",
-       "r": "Take the root of the top and the bottom.",
-       "m": 1
+       "w": "$\\sqrt{\\tfrac49} = \\dfrac{\\sqrt4}{\\sqrt9} = \\tfrac23$, so rational",
+       "r": "Take the root of the top and the bottom. The result is a fraction of integers, but not an integer.",
+       "m": "A1"
       }
      ],
      "ans": "Rational"
@@ -6206,9 +8328,9 @@ window.UNITS.a1={
      "text": "$\\sqrt{18}$",
      "sol": [
       {
-       "w": "$3\\sqrt2$, so irrational",
-       "r": "$18$ is not a perfect square.",
-       "m": 1
+       "w": "$\\sqrt{18} = \\sqrt{9 \\times 2} = 3\\sqrt2$, so irrational",
+       "r": "A root is left, because $2$ is not a perfect square.",
+       "m": "A1"
       }
      ],
      "ans": "Irrational"
@@ -6219,9 +8341,9 @@ window.UNITS.a1={
      "text": "$i^6 - 2$",
      "sol": [
       {
-       "w": "$-1 - 2 = -3$, so integer",
-       "r": "$i^6 = i^2 = -1$.",
-       "m": 1
+       "w": "$i^6 - 2 = i^4 \\times i^2 - 2 = 1 \\times (-1) - 2 = -3$, so integer",
+       "r": "Use $i^4 = 1$ and $i^2 = -1$. The result is negative, so it is not natural.",
+       "m": "A1"
       }
      ],
      "ans": "Integer"
@@ -6246,19 +8368,19 @@ window.UNITS.a1={
      "text": "Write $zw$ in the form $a + bi$.",
      "sol": [
       {
-       "w": "$4 - 2i + 4ki - 2ki^2$",
-       "r": "Four products.",
-       "m": 1
+       "w": "$(1 + ki)(4 - 2i) = 4 - 2i + 4ki - 2ki^2$",
+       "r": "Multiply each term by each term.",
+       "m": "M1"
       },
       {
-       "w": "$-2ki^2 = 2k$",
-       "r": "$i^2 = -1$.",
-       "m": 1
+       "w": "$= 4 - 2i + 4ki + 2k$",
+       "r": "Replace $i^2$ with $-1$.",
+       "m": "A1"
       },
       {
-       "w": "$(4 + 2k) + (4k - 2)i$",
-       "r": "Group the parts.",
-       "m": 1
+       "w": "$= (4 + 2k) + (4k - 2)i$",
+       "r": "Group the real parts and the imaginary parts.",
+       "m": "A1"
       }
      ],
      "ans": "$(4 + 2k) + (4k - 2)i$"
@@ -6270,13 +8392,13 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$4k - 2 = 0$, so $k = \\tfrac12$",
-       "r": "The imaginary part must be $0$.",
-       "m": 1
+       "r": "A number is real when its imaginary part is $0$.",
+       "m": "M1"
       },
       {
-       "w": "$zw = 5$",
-       "r": "$4 + 2 \\cdot \\tfrac12$.",
-       "m": 1
+       "w": "$zw = 4 + 2\\left(\\tfrac12\\right) = 5$",
+       "r": "Substitute $k = \\tfrac12$ into the real part.",
+       "m": "A1"
       }
      ],
      "ans": "$k = \\tfrac12$, $zw = 5$"
@@ -6301,19 +8423,19 @@ window.UNITS.a1={
      "text": "Write $z$ in the form $a + bi$.",
      "sol": [
       {
-       "w": "$\\dfrac{10(3 + 4i)}{25}$",
-       "r": "Multiply by the conjugate: $9 + 16 = 25$.",
-       "m": 1
+       "w": "$z = \\dfrac{10}{3 - 4i} \\times \\dfrac{3 + 4i}{3 + 4i}$",
+       "r": "Multiply the top and bottom by the conjugate of the denominator.",
+       "m": "M1"
       },
       {
-       "w": "$\\dfrac{30 + 40i}{25}$",
-       "r": "Expand.",
-       "m": 1
+       "w": "$z = \\dfrac{30 + 40i}{9 - 16i^2} = \\dfrac{30 + 40i}{25}$",
+       "r": "Expand, and use $-16i^2 = 16$.",
+       "m": "A1"
       },
       {
-       "w": "$\\tfrac65 + \\tfrac85 i$",
-       "r": "Divide both parts.",
-       "m": 1
+       "w": "$z = \\tfrac65 + \\tfrac85 i$",
+       "r": "Divide both parts by $25$ and simplify the fractions.",
+       "m": "A1"
       }
      ],
      "ans": "$\\tfrac65 + \\tfrac85 i$"
@@ -6324,14 +8446,30 @@ window.UNITS.a1={
      "text": "Find $|z|$.",
      "sol": [
       {
-       "w": "$\\sqrt{\\tfrac{36}{25} + \\tfrac{64}{25}}$",
-       "r": "Use the modulus formula.",
-       "m": 1
+       "h": "Method 1: Modulus formula"
       },
       {
-       "w": "$\\sqrt4 = 2$",
-       "r": "This is also $\\tfrac{10}{|3 - 4i|} = \\tfrac{10}{5}$.",
-       "m": 1
+       "w": "$|z| = \\sqrt{\\left(\\tfrac65\\right)^2 + \\left(\\tfrac85\\right)^2} = \\sqrt{\\tfrac{36 + 64}{25}}$",
+       "r": "Substitute into $|a + bi| = \\sqrt{a^2 + b^2}$.",
+       "m": "M1"
+      },
+      {
+       "w": "$= \\sqrt{\\tfrac{100}{25}} = \\sqrt4 = 2$",
+       "r": "Add, then take the root.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Divide the moduli"
+      },
+      {
+       "w": "$|z| = \\dfrac{|10|}{|3 - 4i|} = \\dfrac{10}{\\sqrt{3^2 + (-4)^2}}$",
+       "r": "The modulus of a quotient is the quotient of the moduli.",
+       "m": "M1"
+      },
+      {
+       "w": "$= \\dfrac{10}{5} = 2$",
+       "r": "Work out $\\sqrt{25} = 5$.",
+       "m": "A1"
       }
      ],
      "ans": "$2$"
@@ -6356,24 +8494,50 @@ window.UNITS.a1={
      "text": "Solve $5x^2 - 2x + 1 = 0$ in the form $a + bi$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{2 \\pm \\sqrt{4 - 20}}{10}$",
-       "r": "Use the formula.",
-       "m": 1
+       "h": "Method 1: Quadratic formula"
       },
       {
-       "w": "$\\sqrt{-16} = 4i$",
-       "r": "Take out $i$.",
-       "m": 1
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{2 \\pm \\sqrt{(-2)^2 - 4(5)(1)}}{2(5)}$",
+       "r": "Substitute $a = 5$, $b = -2$ and $c = 1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{2 \\pm \\sqrt{-16}}{10}$",
+       "r": "Work out $4 - 20 = -16$.",
+       "m": "A1"
       },
       {
        "w": "$x = \\dfrac{2 \\pm 4i}{10}$",
-       "r": "Substitute.",
-       "m": 1
+       "r": "Use $\\sqrt{-16} = 4i$.",
+       "m": "A1"
       },
       {
        "w": "$x = \\tfrac15 \\pm \\tfrac25 i$",
-       "r": "Divide both parts.",
-       "m": 1
+       "r": "Divide both terms by $10$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Complete the square"
+      },
+      {
+       "w": "$x^2 - \\tfrac25 x = -\\tfrac15$",
+       "r": "Subtract $1$, then divide every term by $5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\left(x - \\tfrac15\\right)^2 = -\\tfrac15 + \\tfrac{1}{25} = -\\tfrac{4}{25}$",
+       "r": "Halve $-\\tfrac25$ and square it. Add $\\tfrac{1}{25}$ to both sides.",
+       "m": "A1"
+      },
+      {
+       "w": "$x - \\tfrac15 = \\pm\\tfrac25 i$",
+       "r": "Take both square roots.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = \\tfrac15 \\pm \\tfrac25 i$",
+       "r": "Add $\\tfrac15$ to both sides.",
+       "m": "A1"
       }
      ],
      "ans": "$x = \\tfrac15 \\pm \\tfrac25 i$"
@@ -6398,24 +8562,29 @@ window.UNITS.a1={
      "text": "A parabola with real coefficients has the root $5 - 2i$ and passes through $(3, -16)$. Find its equation in the form $y = ax^2 + bx + c$.",
      "sol": [
       {
-       "w": "$y = a(x^2 - 10x + 29)$",
-       "r": "Sum $10$ and product $25 + 4 = 29$.",
-       "m": 1
+       "w": "Sum $= (5 - 2i) + (5 + 2i) = 10$ and product $= 25 - 4i^2 = 29$",
+       "r": "The coefficients are real, so the other root is the conjugate, $5 + 2i$.",
+       "m": ""
       },
       {
-       "w": "$a(9 - 30 + 29) = -16$",
-       "r": "Substitute the point.",
-       "m": 1
+       "w": "$y = a(x^2 - 10x + 29)$",
+       "r": "Use $x^2 - (\\text{sum})x + \\text{product}$, with an unknown constant $a$.",
+       "m": "M1"
+      },
+      {
+       "w": "$-16 = a(3^2 - 10(3) + 29)$",
+       "r": "Substitute the point $(3, -16)$.",
+       "m": "M1"
       },
       {
        "w": "$8a = -16$, so $a = -2$",
-       "r": "Solve.",
-       "m": 1
+       "r": "Work out $9 - 30 + 29 = 8$.",
+       "m": "A1"
       },
       {
        "w": "$y = -2x^2 + 20x - 58$",
-       "r": "Expand.",
-       "m": 1
+       "r": "Multiply each term by $-2$.",
+       "m": "A1"
       }
      ],
      "ans": "$y = -2x^2 + 20x - 58$"
@@ -6441,13 +8610,13 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "Right $20$",
-       "r": "$x - 20$ inside the bracket.",
-       "m": 1
+       "r": "$x$ is replaced by $x - 20$.",
+       "m": "A1"
       },
       {
        "w": "Up $20$",
-       "r": "$+20$ outside.",
-       "m": 1
+       "r": "$20$ is added to the output. The vertex moves from $(0, 0)$ to $(20, 20)$.",
+       "m": "A1"
       }
      ],
      "ans": "Right $20$ and up $20$"
@@ -6458,14 +8627,14 @@ window.UNITS.a1={
      "text": "How wide is the arch at road level?",
      "sol": [
       {
-       "w": "$(x - 20)^2 = 400$, so $x = 0$ or $x = 40$",
-       "r": "Set $y = 0$.",
-       "m": 1
+       "w": "$-0.05(x - 20)^2 + 20 = 0$, so $(x - 20)^2 = 400$",
+       "r": "The road is at $y = 0$. Subtract $20$, then divide by $-0.05$.",
+       "m": "M1"
       },
       {
-       "w": "$40$ m",
-       "r": "Subtract.",
-       "m": 1
+       "w": "$x - 20 = \\pm 20$, so $x = 0$ or $x = 40$, and the width is $40 - 0 = 40$ m",
+       "r": "Take both square roots, then subtract the two ends.",
+       "m": "A1"
       }
      ],
      "ans": "$40$ m"
@@ -6477,18 +8646,18 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "$-0.05(x - 20)^2 + 20 \\ge 15$",
-       "r": "Write the condition.",
-       "m": 1
+       "r": "\"At least $15$ m\" means $y \\ge 15$.",
+       "m": "M1"
       },
       {
-       "w": "$(x - 20)^2 \\le 100$",
-       "r": "Dividing by $-0.05$ reverses the inequality.",
-       "m": 1
+       "w": "$-0.05(x - 20)^2 \\ge -5$, so $(x - 20)^2 \\le 100$",
+       "r": "Subtract $20$. Then divide by $-0.05$, which reverses the inequality.",
+       "m": "A1"
       },
       {
-       "w": "$10 \\le x \\le 30$",
-       "r": "Within $10$ m of the center.",
-       "m": 1
+       "w": "$-10 \\le x - 20 \\le 10$, so $10 \\le x \\le 30$",
+       "r": "A square is at most $100$ when the number is from $-10$ to $10$. Then add $20$.",
+       "m": "A1"
       }
      ],
      "ans": "$10 \\le x \\le 30$"
@@ -6499,14 +8668,33 @@ window.UNITS.a1={
      "text": "A second arch has half the width and the same height. Write its equation, if it also starts at $x = 0$.",
      "sol": [
       {
+       "h": "Method 1: Horizontal shrink"
+      },
+      {
        "w": "$y = f(2x)$, where $f$ is the first arch",
-       "r": "Halving the width is a horizontal shrink by $\\tfrac12$.",
-       "m": 1
+       "r": "Half the width with the same height is a horizontal shrink by a factor of $\\tfrac12$.",
+       "m": "M1"
       },
       {
        "w": "$y = -0.05(2x - 20)^2 + 20$",
        "r": "Replace $x$ with $2x$.",
-       "m": 1
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Use the new vertex"
+      },
+      {
+       "w": "$y = a(x - 10)^2 + 20$ and $0 = a(0 - 10)^2 + 20$",
+       "r": "The new arch goes from $0$ to $20$, so its vertex is $(10, 20)$. It passes through $(0, 0)$.",
+       "m": "M1"
+      },
+      {
+       "w": "$100a = -20$, so $a = -0.2$ and $y = -0.2(x - 10)^2 + 20$",
+       "r": "Solve for $a$.",
+       "m": "A1"
+      },
+      {
+       "n": "The two forms are equal, because $(2x - 20)^2 = 4(x - 10)^2$ and $-0.05 \\times 4 = -0.2$."
       }
      ],
      "ans": "$y = -0.05(2x - 20)^2 + 20$, which is $y = -0.2(x - 10)^2 + 20$"
@@ -6533,14 +8721,14 @@ window.UNITS.a1={
      "text": "Write $f(x)$ in vertex form.",
      "sol": [
       {
-       "w": "$(x - 3)^2 - 9 + c$",
-       "r": "Half of $-6$ is $-3$.",
-       "m": 1
+       "w": "$f(x) = x^2 - 6x + 9 - 9 + c$",
+       "r": "Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$.",
+       "m": "M1"
       },
       {
-       "w": "Vertex $(3, c - 9)$",
-       "r": "Read it from the form.",
-       "m": 1
+       "w": "$f(x) = (x - 3)^2 + c - 9$",
+       "r": "Write the first three terms as a square.",
+       "m": "A1"
       }
      ],
      "ans": "$f(x) = (x - 3)^2 + c - 9$"
@@ -6551,14 +8739,30 @@ window.UNITS.a1={
      "text": "For which values of $c$ does $f(x) = 0$ have two different real solutions?",
      "sol": [
       {
-       "w": "$36 - 4c > 0$",
-       "r": "The discriminant must be positive.",
-       "m": 1
+       "h": "Method 1: Discriminant"
+      },
+      {
+       "w": "$\\Delta = b^2 - 4ac = (-6)^2 - 4(1)(c) > 0$",
+       "r": "Two different real solutions need a positive discriminant.",
+       "m": "M1"
+      },
+      {
+       "w": "$36 > 4c$, so $c < 9$",
+       "r": "Add $4c$ to both sides, then divide by $4$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Use the vertex"
+      },
+      {
+       "w": "$c - 9 < 0$",
+       "r": "The parabola opens upward, so its vertex $(3, c - 9)$ must be below the $x$-axis.",
+       "m": "M1"
       },
       {
        "w": "$c < 9$",
-       "r": "This agrees with a vertex below the axis.",
-       "m": 1
+       "r": "Add $9$ to both sides.",
+       "m": "A1"
       }
      ],
      "ans": "$c < 9$"
@@ -6569,14 +8773,30 @@ window.UNITS.a1={
      "text": "Solve $f(x) = 0$ exactly when $c = 2$.",
      "sol": [
       {
-       "w": "$(x - 3)^2 = 7$",
-       "r": "Use the vertex form.",
-       "m": 1
+       "h": "Method 1: Use the vertex form"
       },
       {
-       "w": "$x = 3 \\pm \\sqrt7$",
-       "r": "Take both roots.",
-       "m": 1
+       "w": "$(x - 3)^2 + 2 - 9 = 0$, so $(x - 3)^2 = 7$",
+       "r": "Substitute $c = 2$ into part (a), then add $7$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x - 3 = \\pm\\sqrt7$, so $x = 3 \\pm \\sqrt7$",
+       "r": "Take both square roots, then add $3$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(1)(2)}}{2} = \\dfrac{6 \\pm \\sqrt{28}}{2}$",
+       "r": "Substitute $a = 1$, $b = -6$ and $c = 2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{6 \\pm 2\\sqrt7}{2} = 3 \\pm \\sqrt7$",
+       "r": "Use $\\sqrt{28} = 2\\sqrt7$, then divide both terms by $2$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 3 \\pm \\sqrt7$"
@@ -6587,19 +8807,40 @@ window.UNITS.a1={
      "text": "The solutions of $f(x) = 0$ differ by $4$. Find $c$.",
      "sol": [
       {
-       "w": "The solutions are $3 \\pm \\sqrt{9 - c}$",
-       "r": "From $(x - 3)^2 = 9 - c$.",
-       "m": 1
+       "h": "Method 1: Use the vertex form"
       },
       {
-       "w": "$2\\sqrt{9 - c} = 4$",
-       "r": "The difference between them.",
-       "m": 1
+       "w": "$x = 3 \\pm \\sqrt{9 - c}$",
+       "r": "Solve $(x - 3)^2 = 9 - c$.",
+       "m": "M1"
       },
       {
-       "w": "$9 - c = 4$, so $c = 5$",
-       "r": "Check: $x^2 - 6x + 5$ has the roots $1$ and $5$.",
-       "m": 1
+       "w": "$\\left(3 + \\sqrt{9 - c}\\right) - \\left(3 - \\sqrt{9 - c}\\right) = 2\\sqrt{9 - c} = 4$",
+       "r": "Subtract the solutions and set the difference equal to $4$.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\sqrt{9 - c} = 2$, so $9 - c = 4$ and $c = 5$",
+       "r": "Divide by $2$, then square both sides.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Use symmetry"
+      },
+      {
+       "w": "$x = 3 - 2 = 1$ and $x = 3 + 2 = 5$",
+       "r": "The axis of symmetry is $x = 3$. The solutions are $4$ apart, so each is $2$ from the axis.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 1)(x - 5) = x^2 - 6x + 5$",
+       "r": "Multiply the factors.",
+       "m": "A1"
+      },
+      {
+       "w": "$c = 5$",
+       "r": "Compare with $x^2 - 6x + c$.",
+       "m": "A1"
       }
      ],
      "ans": "$c = 5$"
@@ -6626,14 +8867,14 @@ window.UNITS.a1={
      "text": "Find the width of the floor.",
      "sol": [
       {
-       "w": "$9 - x^2 = 0$, so $x = \\pm3$",
-       "r": "The roof meets the floor.",
-       "m": 1
+       "w": "$9 - x^2 = 0$, so $x^2 = 9$ and $x = \\pm 3$",
+       "r": "The roof meets the floor where $y = 0$.",
+       "m": "M1"
       },
       {
-       "w": "$6$ m",
-       "r": "From $-3$ to $3$.",
-       "m": 1
+       "w": "$3 - (-3) = 6$ m",
+       "r": "Subtract the left end from the right end.",
+       "m": "A1"
       }
      ],
      "ans": "$6$ m"
@@ -6644,19 +8885,19 @@ window.UNITS.a1={
      "text": "A rectangular door has its base on the floor and its upper corners on the roof. It must be $2.4$ m wide. Find its height and area.",
      "sol": [
       {
-       "w": "$x = 1.2$",
-       "r": "Half of the width.",
-       "m": 1
+       "w": "$x = \\dfrac{2.4}{2} = 1.2$",
+       "r": "The roof is symmetric about the $y$-axis, so the door goes from $-1.2$ to $1.2$.",
+       "m": "M1"
       },
       {
-       "w": "Height $= 9 - 1.44 = 7.56$ m",
-       "r": "Substitute.",
-       "m": 1
+       "w": "Height $= 9 - 1.2^2 = 9 - 1.44 = 7.56$ m",
+       "r": "Substitute $x = 1.2$ into the roof equation.",
+       "m": "A1"
       },
       {
-       "w": "Area $= 2.4 \\cdot 7.56 = 18.1$ m²",
-       "r": "Multiply.",
-       "m": 1
+       "w": "Area $= 2.4 \\times 7.56 = 18.1 \\; (18.144)$ m²",
+       "r": "Multiply width by height.",
+       "m": "A1"
       }
      ],
      "ans": "Height $7.56$ m, area $18.1$ m²"
@@ -6667,19 +8908,19 @@ window.UNITS.a1={
      "text": "Find the greatest possible area of such a door, and its width.",
      "sol": [
       {
-       "w": "$A(x) = 2x(9 - x^2)$",
-       "r": "Width times height.",
-       "m": 1
+       "w": "$A(x) = 2x(9 - x^2) = 18x - 2x^3$",
+       "r": "Width $2x$ times height $9 - x^2$.",
+       "m": "M1"
       },
       {
-       "w": "Greatest area $20.8$ m²",
-       "r": "Use the maximum command.",
-       "m": 1
+       "w": "Greatest area $20.8 \\; (20.7846\\ldots)$ m²",
+       "r": "Graph $y = 18x - 2x^3$ for $0 < x < 3$ and use G-Solv, then MAX.",
+       "m": "A1"
       },
       {
-       "w": "Width $3.46$ m",
-       "r": "Double the $x$-value $1.732$.",
-       "m": 1
+       "w": "Width $= 2 \\times 1.73205\\ldots = 3.46$ m",
+       "r": "The maximum is at $x = 1.73205\\ldots$, which is half of the width.",
+       "m": "A1"
       }
      ],
      "ans": "$20.8$ m², with width $3.46$ m"
@@ -6690,19 +8931,19 @@ window.UNITS.a1={
      "text": "A pipe follows $y = 2x + 1$ inside the greenhouse. Find the greatest vertical distance from the pipe to the roof for $0 \\le x \\le 2$.",
      "sol": [
       {
-       "w": "$d(x) = 9 - x^2 - 2x - 1 = -x^2 - 2x + 8$",
-       "r": "Roof minus pipe.",
-       "m": 1
+       "w": "$d(x) = (9 - x^2) - (2x + 1) = -x^2 - 2x + 8$",
+       "r": "The roof is above the pipe. Subtract the pipe in brackets.",
+       "m": "M1"
       },
       {
-       "w": "The vertex is at $x = -1$, outside the domain",
-       "r": "So check the endpoints.",
-       "m": 1
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-2}{2(-1)} = -1$",
+       "r": "Find the vertex. It is outside the domain $0 \\le x \\le 2$, so check the endpoints.",
+       "m": "A1"
       },
       {
-       "w": "$d(0) = 8$ m, and $d(2) = 0$",
-       "r": "The distance decreases on this domain.",
-       "m": 1
+       "w": "$d(0) = 8$ and $d(2) = -4 - 4 + 8 = 0$, so the greatest distance is $8$ m",
+       "r": "Compare the endpoints.",
+       "m": "A1"
       }
      ],
      "ans": "$8$ m, at $x = 0$"
@@ -6729,19 +8970,40 @@ window.UNITS.a1={
      "text": "Find $z$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{4 \\pm \\sqrt{16 - 80}}{2}$",
-       "r": "Use the formula.",
-       "m": 1
+       "h": "Method 1: Quadratic formula"
       },
       {
-       "w": "$\\sqrt{-64} = 8i$",
-       "r": "Take out $i$.",
-       "m": 1
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(20)}}{2(1)}$",
+       "r": "Substitute $a = 1$, $b = -4$ and $c = 20$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{-64}}{2} = \\dfrac{4 \\pm 8i}{2}$",
+       "r": "Work out $16 - 80 = -64$, and use $\\sqrt{-64} = 8i$.",
+       "m": "A1"
       },
       {
        "w": "$z = 2 + 4i$",
-       "r": "Divide by $2$ and take the positive imaginary part.",
-       "m": 1
+       "r": "Divide both terms by $2$, and take the root with the positive imaginary part.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Complete the square"
+      },
+      {
+       "w": "$x^2 - 4x + 4 = -20 + 4$",
+       "r": "Subtract $20$, then add $(-2)^2 = 4$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 2)^2 = -16$",
+       "r": "Write the left side as a square.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 2 \\pm 4i$, so $z = 2 + 4i$",
+       "r": "Take both square roots, then choose the positive imaginary part.",
+       "m": "A1"
       }
      ],
      "ans": "$z = 2 + 4i$"
@@ -6752,14 +9014,14 @@ window.UNITS.a1={
      "text": "Find $|z|$ in simplest form.",
      "sol": [
       {
-       "w": "$\\sqrt{4 + 16}$",
-       "r": "Use the modulus formula.",
-       "m": 1
+       "w": "$|z| = \\sqrt{a^2 + b^2} = \\sqrt{2^2 + 4^2} = \\sqrt{20}$",
+       "r": "Substitute $a = 2$ and $b = 4$ into the modulus formula.",
+       "m": "M1"
       },
       {
-       "w": "$2\\sqrt5$",
-       "r": "$20 = 4 \\cdot 5$.",
-       "m": 1
+       "w": "$= \\sqrt{4 \\times 5} = 2\\sqrt5$",
+       "r": "Take out the square factor $4$.",
+       "m": "A1"
       }
      ],
      "ans": "$2\\sqrt5$"
@@ -6770,19 +9032,19 @@ window.UNITS.a1={
      "text": "Write $\\dfrac{z}{\\overline{z}}$ in the form $a + bi$.",
      "sol": [
       {
-       "w": "$\\dfrac{(2 + 4i)^2}{(2 - 4i)(2 + 4i)}$",
-       "r": "Multiply by the conjugate of the denominator.",
-       "m": 1
+       "w": "$\\dfrac{2 + 4i}{2 - 4i} \\times \\dfrac{2 + 4i}{2 + 4i}$",
+       "r": "Multiply the top and bottom by the conjugate of the denominator.",
+       "m": "M1"
       },
       {
-       "w": "$\\dfrac{-12 + 16i}{20}$",
-       "r": "$4 + 16i - 16 = -12 + 16i$.",
-       "m": 1
+       "w": "$= \\dfrac{4 + 8i + 8i + 16i^2}{4 - 16i^2} = \\dfrac{-12 + 16i}{20}$",
+       "r": "Expand, and use $i^2 = -1$.",
+       "m": "A1"
       },
       {
-       "w": "$-\\tfrac35 + \\tfrac45 i$",
-       "r": "Divide both parts.",
-       "m": 1
+       "w": "$= -\\tfrac35 + \\tfrac45 i$",
+       "r": "Divide both parts by $20$ and simplify the fractions.",
+       "m": "A1"
       }
      ],
      "ans": "$-\\tfrac35 + \\tfrac45 i$"
@@ -6793,14 +9055,14 @@ window.UNITS.a1={
      "text": "A parabola has the same roots and passes through $(0, 5)$. Find its equation.",
      "sol": [
       {
-       "w": "$y = a(x^2 - 4x + 20)$ and $20a = 5$",
-       "r": "Same roots, unknown $a$.",
-       "m": 1
+       "w": "$y = a(x^2 - 4x + 20)$ and $5 = a(20)$",
+       "r": "The same roots give the same quadratic times a constant $a$. Substitute $(0, 5)$.",
+       "m": "M1"
       },
       {
-       "w": "$y = \\tfrac14 x^2 - x + 5$",
-       "r": "$a = \\tfrac14$.",
-       "m": 1
+       "w": "$a = \\tfrac14$, so $y = \\tfrac14 x^2 - x + 5$",
+       "r": "Divide by $20$, then multiply each term by $\\tfrac14$.",
+       "m": "A1"
       }
      ],
      "ans": "$y = \\tfrac14 x^2 - x + 5$"

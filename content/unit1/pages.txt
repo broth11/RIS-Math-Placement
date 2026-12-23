@@ -23,8 +23,9 @@ $$\frac{a}{b}+\frac{c}{d}=\frac{ad+bc}{bd}\qquad \frac{a}{b}\times\frac{c}{d}=\f
 @@ex Fractions in the right order
 Evaluate $\dfrac{3}{4} - \dfrac{5}{6} \div \dfrac{10}{3}$. Give a simplified fraction.
 >> $\dfrac{3}{4} - \dfrac{5}{6} \times \dfrac{3}{10}$ || Division comes before subtraction. Multiply by the reciprocal of $\frac{10}{3}$.
->> $\dfrac{3}{4} - \dfrac{15}{60} = \dfrac{3}{4} - \dfrac{1}{4}$ || Multiply, then simplify.
->> $\dfrac{2}{4}$ || The denominators already match.
+>> $\dfrac{3}{4} - \dfrac{15}{60} = \dfrac{3}{4} - \dfrac{1}{4}$ || Multiply the tops and the bottoms, then divide $15$ and $60$ by $15$.
+>> $\dfrac{3 - 1}{4} = \dfrac{2}{4}$ || The denominators already match, so subtract the tops.
+>> $\dfrac{1}{2}$ || Divide the top and bottom by $2$.
 = $\dfrac{1}{2}$
 @@trap Watch out: a negative sign and a square
 $-3^2$ and $(-3)^2$ are different. In $-3^2$ the exponent belongs only to the 3, so the value is $-9$. In $(-3)^2$ the whole of $-3$ is squared, so the value is $9$.
@@ -34,59 +35,75 @@ Which step comes first when you evaluate $12 + 4\,(9 - 5)^2 \div 8$?
 - Add $12$ and $4$ :: Reading from left to right only applies to operations of equal rank. Adding is one of the last steps.
 - Square the $5$ :: The exponent belongs to the whole bracket, so you need the value of the bracket before you can square it.
 - Divide by $8$ :: Dividing comes after grouping and exponents.
->> $12+4(4)^2\div 8$ || The bracket gives 4.
->> $12 + 64 \div 8 = 12 + 8 = 20$ || Then the exponent, multiply and divide, and finally add.
+>> $12 + 4(4)^2 \div 8$ || Work inside the brackets first: $9 - 5 = 4$.
+>> $12 + 4 \times 16 \div 8$ || Next, the exponent: $4^2 = 16$.
+>> $12 + 64 \div 8 = 12 + 8$ || Multiply and divide from left to right.
+>> $20$ || Add last.
 @@mcq Common mistake
 What is the value of $-5^2$?
 * $-25$ :: The exponent belongs only to the 5. Square first, then make it negative.
 - $25$ :: This is $(-5)^2$. Without brackets, the negative sign is not squared.
 - $-10$ :: Squaring means $5 \times 5$, not $5 \times 2$.
 - $10$ :: Squaring means $5 \times 5$, not $5 \times 2$. Check the sign as well.
->> $-5^2 = -(5 \times 5) = -25$ || Exponents come before the negative sign.
+>> $-5^2 = -(5^2)$ || There are no brackets, so the exponent belongs only to the $5$.
+>> $= -(5 \times 5) = -25$ || Square first, then make the result negative.
+>> $(-5)^2 = (-5) \times (-5) = 25$ || Compare: with brackets, the whole of $-5$ is squared.
 @@mcq Key idea
 Which calculation needs a common denominator before you can start combining the tops?
 * $\frac{2}{3} + \frac{1}{5}$ :: Thirds and fifths are different-sized pieces, so they have to be rewritten before they are added.
 - $\frac{2}{3} \times \frac{1}{5}$ :: To multiply, go straight to top times top and bottom times bottom.
 - $\frac{2}{3} \div \frac{1}{5}$ :: To divide, multiply by the reciprocal. No common denominator is needed.
 - $\frac{2}{3} + \frac{1}{3}$ :: These are both thirds already, so the tops can be added right away.
->> $\frac{2}{3} + \frac{1}{5} = \frac{10}{15} + \frac{3}{15} = \frac{13}{15}$ || Only adding and subtracting need a common denominator.
+>> $\frac{2}{3} + \frac{1}{5} = \frac{2 \times 5}{15} + \frac{1 \times 3}{15}$ || Thirds and fifths are different sizes. The lowest common denominator is $15$.
+>> $= \frac{10}{15} + \frac{3}{15} = \frac{13}{15}$ || Now add the tops.
+>> $\frac{2}{3} \times \frac{1}{5} = \frac{2}{15}$ || Compare: multiplying needs no common denominator.
 @@mcq Definition
 What is the reciprocal of $2\frac{1}{3}$?
 * $\frac{3}{7}$ :: Write it as $\frac{7}{3}$ first, then swap the top and the bottom.
 - $2\frac{3}{1}$ :: Flipping only the fraction part changes the number in the wrong way. Write it as a single fraction first.
 - $\frac{7}{3}$ :: This is the same number written as a single fraction. You still have to swap the top and the bottom.
 - $-2\frac{1}{3}$ :: This is the opposite. A number times its reciprocal is 1, but a number plus its opposite is 0.
->> $2\frac{1}{3} = \frac{7}{3}$, so the reciprocal is $\frac{3}{7}$ || Check: $\frac{7}{3} \times \frac{3}{7} = 1$.
+>> $2\frac{1}{3} = \frac{2 \times 3 + 1}{3} = \frac{7}{3}$ || Write the mixed number as one fraction.
+>> $\frac{7}{3}$ becomes $\frac{3}{7}$ || Swap the top and the bottom.
+>> $\frac{7}{3} \times \frac{3}{7} = 1$ || Check: a number times its reciprocal is $1$.
 @@frq Basic | Follow the order
 Evaluate each expression.
 (a) [2] $30 - 4 \times 5 + 2$
->> $30 - 20 + 2$ || Multiply first. || 1
->> $10 + 2$ || Then work from left to right. || 1
+>> $30 - 20 + 2$ || Multiply before you add or subtract: $4 \times 5 = 20$. || M1
+>> $10 + 2 = 12$ || Then add and subtract from left to right. || A1
+!> Adding first gives $30 - 22 = 8$, which is wrong. The $2$ is added, not subtracted.
 = $12$
 (b) [2] $\dfrac{5}{6} - \dfrac{3}{8}$
->> $\dfrac{20}{24} - \dfrac{9}{24}$ || The lowest common denominator is 24. || 1
->> $\dfrac{20-9}{24}$ || Subtract the tops. || 1
+>> $\dfrac{5 \times 4}{24} - \dfrac{3 \times 3}{24} = \dfrac{20}{24} - \dfrac{9}{24}$ || The lowest common multiple of $6$ and $8$ is $24$. Write both fractions with this denominator. || M1
+>> $\dfrac{20 - 9}{24} = \dfrac{11}{24}$ || Subtract the tops. $11$ and $24$ have no common factor. || A1
 = $\dfrac{11}{24}$
 @@frq On-level | Fractions and an exponent
 (a) [3] Evaluate $\left(\dfrac{1}{2} + \dfrac{1}{3}\right)^2 \div \dfrac{5}{9}$. Give a simplified fraction.
->> $\left(\dfrac{5}{6}\right)^2 \div \dfrac{5}{9}$ || Add inside the brackets. || 1
->> $\dfrac{25}{36} \times \dfrac{9}{5}$ || Square, then multiply by the reciprocal. || 1
->> $\dfrac{225}{180}$ || Simplify. || 1
+>> $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6} + \dfrac{2}{6} = \dfrac{5}{6}$ || Work inside the brackets first, with the common denominator $6$. || M1
+>> $\left(\dfrac{5}{6}\right)^2 \div \dfrac{5}{9} = \dfrac{25}{36} \times \dfrac{9}{5}$ || Square the top and the bottom. Then divide by multiplying by the reciprocal. || M1
+>> $= \dfrac{225}{180} = \dfrac{5}{4}$ || Multiply, then divide the top and bottom by $45$. || A1
+!> You can cancel before you multiply: $\frac{25}{5} = 5$ and $\frac{9}{36} = \frac{1}{4}$.
 = $\dfrac{5}{4}$
 (b) [2] A student writes $18 \div 3 \times 2 = 18 \div 6 = 3$. Explain the mistake and give the correct value.
->> The student multiplied before dividing. Division and multiplication rank equally, so they are done from left to right. || Name the rule that was broken. || 1
->> $6 \times 2$ || Divide first because it is further left. || 1
+>> The student multiplied $3 \times 2$ before dividing || Division and multiplication rank equally, so they are done from left to right. || R1
+>> $18 \div 3 \times 2 = 6 \times 2 = 12$ || Divide first, because it is further left. || A1
 = $12$
 @@frq Advanced | A fraction inside a fraction
 (a) [4] Evaluate $\dfrac{\frac{3}{4} - \frac{1}{6}}{2 - \frac{5}{8}}$. Give a simplified fraction.
->> $\dfrac{9}{12} - \dfrac{2}{12} = \dfrac{7}{12}$ || The bar groups the top, so work it out by itself. || 1
->> $\dfrac{16}{8} - \dfrac{5}{8} = \dfrac{11}{8}$ || Do the same with the bottom. || 1
->> $\dfrac{7}{12} \times \dfrac{8}{11}$ || The main bar means divide. || 1
->> $\dfrac{56}{132}$ || Simplify by dividing by 4. || 1
+# Method 1: Simplify the top and the bottom
+>> $\dfrac{3}{4} - \dfrac{1}{6} = \dfrac{9}{12} - \dfrac{2}{12} = \dfrac{7}{12}$ || The long bar groups the top, so work it out by itself. || M1
+>> $2 - \dfrac{5}{8} = \dfrac{16}{8} - \dfrac{5}{8} = \dfrac{11}{8}$ || Do the same with the bottom. || M1
+>> $\dfrac{7}{12} \div \dfrac{11}{8} = \dfrac{7}{12} \times \dfrac{8}{11}$ || The long bar means divide, so multiply by the reciprocal. || M1
+>> $= \dfrac{56}{132} = \dfrac{14}{33}$ || Multiply, then divide the top and bottom by $4$. || A1
+# Method 2: Clear all the small fractions
+>> $\dfrac{24\left(\frac{3}{4} - \frac{1}{6}\right)}{24\left(2 - \frac{5}{8}\right)}$ || The lowest common multiple of $4$, $6$ and $8$ is $24$. Multiply the top and the bottom by $24$. || M1
+>> Top: $18 - 4 = 14$ || Multiply each term of the top by $24$. || M1
+>> Bottom: $48 - 15 = 33$ || Multiply each term of the bottom by $24$. || M1
+>> $\dfrac{14}{33}$ || The two numbers have no common factor. || A1
 = $\dfrac{14}{33}$
 (b) [2] Put one pair of brackets into $4 + 6 \times 3 - 1^2$ to make its value $29$.
->> $(4 + 6) \times 3 - 1^2$ || Making the addition happen first gives $10 \times 3$. || 1
->> $30 - 1 = 29$ || Check it. || 1
+>> $(4 + 6) \times 3 - 1^2$ || $29$ is $30 - 1$, so you need $30$ before subtracting $1^2$. Brackets make the addition happen first. || M1
+>> $10 \times 3 - 1 = 30 - 1 = 29$ || Check the value. || A1
 = $(4 + 6) \times 3 - 1^2$
 
 @@page 2 | Square roots and cube roots | 1.03 | 1 | Arithmetic review
@@ -102,8 +119,9 @@ This works because $\sqrt{ab} = \sqrt{a} \times \sqrt{b}$ when $a$ and $b$ are n
 | Perfect cubes ¦ 8, 27, 64, 125, 216
 @@ex Use the largest perfect square
 Simplify $\sqrt{72}$.
->> $\sqrt{36 \times 2}$ || 4 and 9 also divide 72, but 36 is the largest perfect square that does.
->> $\sqrt{36} \times \sqrt{2}$ || Split the root.
+>> $\sqrt{36 \times 2}$ || $4$ and $9$ also divide $72$, but $36$ is the largest perfect square that does.
+>> $\sqrt{36} \times \sqrt{2}$ || Split the root over the multiplication.
+>> $6 \times \sqrt{2} = 6\sqrt{2}$ || $\sqrt{36} = 6$.
 = $6\sqrt{2}$
 @@ex Cube roots
 Simplify $5\sqrt[3]{-54}$.
@@ -125,56 +143,68 @@ You want to simplify $\sqrt{48}$ in as few steps as possible. How should you spl
 - $\sqrt{4 \times 12}$ :: This works, but 12 still contains a perfect square, so you would have to simplify again.
 - $\sqrt{6 \times 8}$ :: Neither 6 nor 8 is a perfect square, so nothing comes out of the root.
 - $\sqrt{24 \times 2}$ :: Neither 24 nor 2 is a perfect square, so nothing comes out of the root.
->> $\sqrt{48} = \sqrt{16}\times\sqrt{3} = 4\sqrt{3}$ || Use the largest perfect square.
+>> $48 = 16 \times 3$ || Look for the largest perfect square that divides $48$.
+>> $\sqrt{48} = \sqrt{16} \times \sqrt{3} = 4\sqrt{3}$ || Split the root, then use $\sqrt{16} = 4$.
+>> $\sqrt{4 \times 12} = 2\sqrt{12} = 2 \times 2\sqrt{3}$ || Compare: a smaller square works too, but it needs a second step.
 @@mcq Common mistake
 Which statement is true?
 * $\sqrt{4 \times 25} = \sqrt{4} \times \sqrt{25}$ :: A root can be split over multiplication. Both sides equal 10.
 - $\sqrt{4 + 25} = \sqrt{4} + \sqrt{25}$ :: The right side is 7, but $\sqrt{29}$ is less than 6. Roots do not split over addition.
 - $\sqrt{25 - 4} = \sqrt{25} - \sqrt{4}$ :: The right side is 3, but $\sqrt{21}$ is more than 4. Roots do not split over subtraction.
 - $\sqrt{4} + \sqrt{25} = \sqrt{4 \times 25}$ :: The left side is 7 and the right side is 10.
->> $\sqrt{100} = 10$ and $2 \times 5 = 10$ || Check both sides with numbers.
+>> $\sqrt{4 \times 25} = \sqrt{100} = 10$ || Work out the left side.
+>> $\sqrt{4} \times \sqrt{25} = 2 \times 5 = 10$ || Work out the right side. The two sides are equal.
+>> $\sqrt{9 + 16} = 5$, but $\sqrt{9} + \sqrt{16} = 7$ || Compare: a root does not split over addition.
 @@mcq Key idea
 Which of these can be combined into a single term?
 * $\sqrt{8} + \sqrt{2}$ :: $\sqrt{8}$ simplifies to $2\sqrt{2}$, so the total is $3\sqrt{2}$.
 - $\sqrt{5} + \sqrt{2}$ :: Both are already in simplest form and the numbers inside are different.
 - $\sqrt{3} + \sqrt[3]{3}$ :: One is a square root and the other is a cube root, so they are not like terms.
 - $4 + \sqrt{2}$ :: 4 is not a multiple of $\sqrt{2}$ that you can combine, just as $4 + x$ is not $4x$.
->> $\sqrt{8}+\sqrt{2} = 2\sqrt{2} + \sqrt{2} = 3\sqrt{2}$ || Simplify first, then compare.
+>> $\sqrt{8} = \sqrt{4 \times 2} = 2\sqrt{2}$ || Simplify first. Then compare the numbers under the roots.
+>> $2\sqrt{2} + \sqrt{2} = (2 + 1)\sqrt{2} = 3\sqrt{2}$ || Both terms are multiples of $\sqrt{2}$, so they are like terms.
 @@mcq Conclusion
 Without a calculator, what can you say about $\sqrt{60}$?
 * It is between 7 and 8 :: 60 is between $49 = 7^2$ and $64 = 8^2$, so its root is between 7 and 8.
 - It is exactly 30 :: That is half of 60. A square root asks which number times itself makes 60.
 - It is between 6 and 7 :: $7^2 = 49$, which is already less than 60, so the root is more than 7.
 - It equals $15\sqrt{4}$ :: The perfect square comes out as its root and the other factor stays in: $\sqrt{4 \times 15} = 2\sqrt{15}$.
->> $49 < 60 < 64$, so $7 < \sqrt{60} < 8$ || Compare with the nearest perfect squares.
+>> $7^2 = 49$ and $8^2 = 64$ || Find the perfect squares on each side of $60$.
+>> $49 < 60 < 64$ || Put them in order.
+>> $7 < \sqrt{60} < 8$ || Take the square root of each part.
 @@frq Basic | Simplify each root
 (a) [2] $\sqrt{45}$
->> $\sqrt{9 \times 5}$ || 9 is the largest perfect square that divides 45. || 1
->> $\sqrt{9}\times\sqrt{5}$ || Split the root. || 1
+>> $\sqrt{45} = \sqrt{9 \times 5}$ || $9$ is the largest perfect square that divides $45$. || M1
+>> $= \sqrt{9} \times \sqrt{5} = 3\sqrt{5}$ || Use $\sqrt{ab} = \sqrt{a} \times \sqrt{b}$. || A1
 = $3\sqrt{5}$
 (b) [2] $\sqrt[3]{40}$
->> $\sqrt[3]{8 \times 5}$ || 8 is a perfect cube. || 1
->> $\sqrt[3]{8}\times\sqrt[3]{5}$ || Split the root. || 1
+>> $\sqrt[3]{40} = \sqrt[3]{8 \times 5}$ || For a cube root, look for a perfect cube. $8 = 2^3$ divides $40$. || M1
+>> $= \sqrt[3]{8} \times \sqrt[3]{5} = 2\sqrt[3]{5}$ || Use $\sqrt[3]{ab} = \sqrt[3]{a} \times \sqrt[3]{b}$. || A1
 = $2\sqrt[3]{5}$
 @@frq On-level | Combine roots
 (a) [3] Simplify $\sqrt{18} + \sqrt{50} - \sqrt{8}$.
->> $3\sqrt{2} + 5\sqrt{2} - 2\sqrt{2}$ || Simplify each root. Take one mark off for each wrong term. || 2
->> $(3 + 5 - 2)\sqrt{2}$ || Combine like terms. || 1
+>> $\sqrt{9 \times 2} + \sqrt{25 \times 2} - \sqrt{4 \times 2}$ || Take a perfect square out of each root. || M1
+>> $= 3\sqrt{2} + 5\sqrt{2} - 2\sqrt{2}$ || Use $\sqrt{9} = 3$, $\sqrt{25} = 5$ and $\sqrt{4} = 2$. || A1
+>> $= (3 + 5 - 2)\sqrt{2} = 6\sqrt{2}$ || All three are multiples of $\sqrt{2}$, so combine them. || A1
 = $6\sqrt{2}$
 (b) [2] Simplify $2\sqrt{3} \times 5\sqrt{6}$.
->> $10\sqrt{18}$ || Multiply the outside numbers, then the inside numbers. || 1
->> $10 \times 3\sqrt{2}$ || $\sqrt{18} = 3\sqrt{2}$ || 1
+# Method 1: Multiply, then simplify
+>> $2 \times 5 \times \sqrt{3 \times 6} = 10\sqrt{18}$ || Multiply the numbers outside, then the numbers inside. || M1
+>> $= 10 \times \sqrt{9 \times 2} = 10 \times 3\sqrt{2} = 30\sqrt{2}$ || Take out the perfect square $9$. || A1
+# Method 2: Split the root first
+>> $5\sqrt{6} = 5\sqrt{3} \times \sqrt{2}$, so $2\sqrt{3} \times 5\sqrt{3} \times \sqrt{2}$ || Write $\sqrt{6}$ as $\sqrt{3} \times \sqrt{2}$. || M1
+>> $= 10 \times 3 \times \sqrt{2} = 30\sqrt{2}$ || Use $\sqrt{3} \times \sqrt{3} = 3$. || A1
 = $30\sqrt{2}$
 @@frq Advanced | A square inside a square
 A square has an area of $98$ cm². A smaller square has an area of $32$ cm².
 (a) [3] Find the exact difference between their side lengths.
->> Sides: $\sqrt{98}$ and $\sqrt{32}$ || The side is the square root of the area. || 1
->> $7\sqrt{2} - 4\sqrt{2}$ || $98 = 49 \times 2$ and $32 = 16 \times 2$. || 1
->> $3\sqrt{2}$ || Combine like terms. || 1
+>> $A = s^2$, so $s = \sqrt{A}$: the sides are $\sqrt{98}$ and $\sqrt{32}$ || Write the formula for the area of a square, then solve it for the side. || M1
+>> $\sqrt{49 \times 2} = 7\sqrt{2}$ and $\sqrt{16 \times 2} = 4\sqrt{2}$ || Take the largest perfect square out of each root. || A1
+>> $7\sqrt{2} - 4\sqrt{2} = 3\sqrt{2}$ cm || Subtract the like terms. || A1
 = $3\sqrt{2}$ cm
 (b) [2] A third square has a side equal to the sum of the first two sides. Find its exact area.
->> Side: $7\sqrt{2} + 4\sqrt{2} = 11\sqrt{2}$ || Add the sides, not the areas. || 1
->> $(11\sqrt{2})^2 = 121 \times 2$ || Square both parts. || 1
+>> $s = 7\sqrt{2} + 4\sqrt{2} = 11\sqrt{2}$ cm || Add the sides. Do not add the areas. || M1
+>> $A = s^2 = (11\sqrt{2})^2 = 11^2 \times (\sqrt{2})^2 = 121 \times 2 = 242$ cm² || Square both parts, with $(\sqrt{2})^2 = 2$. || A1
 = $242$ cm²
 
 @@page 3 | Scientific notation and significant figures | 1.04, 1.05 | 1 | Arithmetic review
@@ -218,57 +248,64 @@ Which number is written in scientific notation?
 - $70.3 \times 10^{-6}$ :: The value is fine, but 70.3 is not less than 10.
 - $0.703 \times 10^{-4}$ :: The value is fine, but 0.703 is less than 1.
 - $7.03 \times 5^{10}$ :: Scientific notation always uses powers of 10.
->> $1 \le 7.03 < 10$ || Check the front number and the base.
+>> $a \times 10^n$, where $1 \le a < 10$ and $n$ is an integer || Write the definition.
+>> $1 \le 7.03 < 10$ and $-5$ is an integer || Check both conditions. A negative power is allowed.
 @@mcq First step
 What should you do first to find $5 \times 10^7 + 3 \times 10^6$?
 * Rewrite $3 \times 10^6$ as $0.3 \times 10^7$ :: Adding needs matching powers of 10, just as fractions need matching denominators.
 - Add the exponents to get $10^{13}$ :: Adding exponents is for multiplying numbers, not for adding them.
 - Add 5 and 3 to get 8 :: The 5 and the 3 count different powers of 10, so they can't be added yet.
 - Multiply 5 and 3 to get 15 :: The question asks for a sum, not a product.
->> $5 \times 10^7 + 0.3 \times 10^7 = 5.3 \times 10^7$ || Match the powers, then add.
+>> $3 \times 10^6 = 0.3 \times 10^7$ || Adding needs the same power of $10$. The power goes up by $1$, so the front number is divided by $10$.
+>> $5 \times 10^7 + 0.3 \times 10^7 = (5 + 0.3) \times 10^7$ || Take out the common factor $10^7$.
+>> $= 5.3 \times 10^7$ || Add the front numbers.
 @@mcq Key idea
 How many significant figures does $0.00460$ have?
 * 3 :: Counting starts at the 4, and the final zero counts because it comes after the decimal point.
 - 2 :: The final zero counts. It says that the number was measured to that place.
 - 5 :: Zeros at the front only show the size of the number, so they don't count.
 - 6 :: Start counting at the first digit that is not zero.
->> The figures are 4, 6 and 0. || Leading zeros don't count, but final zeros after a decimal point do.
+>> $0.00\mathbf{460}$ || Start counting at the first digit that is not zero, which is $4$.
+>> $4$, $6$, $0$: three figures || The zeros at the front only show the size. The final zero counts, because it is after the decimal point.
 @@mcq Conclusion
 Two answers are $4 \times 10^{-3}$ and $9 \times 10^{-5}$. What can you conclude?
 * The first is larger, because $-3 > -5$ :: The power decides the size: 0.004 is larger than 0.00009.
 - The second is larger, because $9 > 4$ :: Compare the powers of 10 first. The front numbers only matter when the powers match.
 - The second is larger, because $5 > 3$ :: The exponents are negative. A more negative exponent means a smaller number.
 - Both are negative numbers :: A negative exponent makes a small positive number, not a negative one.
->> $0.004 > 0.00009$ || Writing them as decimals confirms it.
+>> $4 \times 10^{-3} = 0.004$ || Move the decimal point $3$ places to the left.
+>> $9 \times 10^{-5} = 0.00009$ || Move it $5$ places to the left.
+>> $0.004 > 0.00009$ || The power decides the size, and $-3 > -5$.
 @@frq Basic | Convert and round
 (a) [1] Write $0.0000609$ in scientific notation.
->> $6.09 \times 10^{-5}$ || The decimal point moves 5 places. || 1
+>> $0.0000609 = 6.09 \times 10^{-5}$ || Move the decimal point $5$ places to the right to get $6.09$, which is between $1$ and $10$. The number is small, so the power is negative. || A1
 = $6.09 \times 10^{-5}$
 (b) [1] Write $3.8 \times 10^4$ as an ordinary number.
->> $38{,}000$ || Move the decimal point 4 places to the right. || 1
+>> $3.8 \times 10^4 = 3.8 \times 10{,}000 = 38{,}000$ || Move the decimal point $4$ places to the right. || A1
 = $38{,}000$
 (c) [1] Round $27{,}486$ to 3 significant figures.
->> $27{,}500$ || The next digit is 8, so the 4 becomes 5. || 1
+>> $\mathbf{274}86 \to 27{,}500$ || The third figure is $4$ and the next digit is $8$, so round up. Fill the last two places with zeros. || A1
 = $27{,}500$
 @@frq On-level | Calculate in scientific notation
 Give each answer in scientific notation.
 (a) [2] $\dfrac{3 \times 10^8}{6 \times 10^{3}}$
->> $0.5 \times 10^{5}$ || Divide the front numbers and subtract the exponents. || 1
->> $5 \times 10^{-1} \times 10^5$ || 0.5 is less than 1, so rewrite it. || 1
+>> $\dfrac{3}{6} \times 10^{8 - 3} = 0.5 \times 10^5$ || Divide the front numbers and subtract the exponents. || M1
+>> $= 5 \times 10^{-1} \times 10^5 = 5 \times 10^4$ || $0.5$ is less than $1$, so write it as $5 \times 10^{-1}$. || A1
 = $5 \times 10^4$
 (b) [2] $6.1 \times 10^{-3} - 5 \times 10^{-4}$
->> $6.1 \times 10^{-3} - 0.5 \times 10^{-3}$ || Match the powers of 10. || 1
->> $(6.1 - 0.5) \times 10^{-3}$ || Subtract the front numbers. || 1
+>> $5 \times 10^{-4} = 0.5 \times 10^{-3}$ || Write both numbers with the same power of $10$. || M1
+>> $6.1 \times 10^{-3} - 0.5 \times 10^{-3} = (6.1 - 0.5) \times 10^{-3} = 5.6 \times 10^{-3}$ || Subtract the front numbers. || A1
 = $5.6 \times 10^{-3}$
 @@frq Advanced | Sheets of paper
 A stack of $500$ sheets of paper is $5.2$ cm thick.
 (a) [2] Find the thickness of one sheet in centimeters. Give your answer in scientific notation.
->> $\dfrac{5.2}{5 \times 10^2} = 1.04 \times 10^{-2}$ || Divide the thickness by the number of sheets. One mark for the division and one for the form. || 2
+>> $\dfrac{5.2}{500} = \dfrac{5.2}{5 \times 10^2}$ || Divide the thickness of the stack by the number of sheets. || M1
+>> $= 1.04 \times 10^{-2}$ cm || Divide $5.2$ by $5$. Dividing by $10^2$ gives $10^{-2}$. || A1
 = $1.04 \times 10^{-2}$ cm
 (b) [3] A school uses $2.5 \times 10^6$ sheets in a year. Find the height of a stack of all of them, in **meters**.
->> $(2.5 \times 10^6)(1.04 \times 10^{-2})$ || Multiply the number of sheets by the thickness of one. || 1
->> $2.6 \times 10^4$ cm || $2.5 \times 1.04 = 2.6$ and $6 + (-2) = 4$. || 1
->> $2.6 \times 10^4 \div 10^2$ || There are $10^2$ centimeters in a meter. || 1
+>> $(2.5 \times 10^6)(1.04 \times 10^{-2})$ || Multiply the number of sheets by the thickness of one sheet. || M1
+>> $= (2.5 \times 1.04) \times 10^{6 + (-2)} = 2.6 \times 10^4$ cm || Multiply the front numbers and add the exponents. || A1
+>> $\dfrac{2.6 \times 10^4}{10^2} = 2.6 \times 10^2$ m, which is $260$ m || $1$ m $= 100$ cm $= 10^2$ cm, so divide by $10^2$. || A1
 = $2.6 \times 10^2$ m, which is $260$ m
 
 @@page 4 | Linear equations with variables on both sides | 1.06 | 1 | Linear equations
@@ -307,7 +344,7 @@ Sometimes every $x$ cancels. Read what is left.
 | $x = 0$ ¦ **One solution**, which is zero.
 @@ex A special case
 Solve $2(3x + 1) = 6x - 5$.
->> $6x + 2 = 6x - 5$ || Expand.
+>> $6x + 2 = 6x - 5$ || Expand the brackets. The number in front multiplies every term.
 >> $2 = -5$ || Subtract $6x$ from both sides. This is never true.
 = No solution
 @@trap Watch out: $x = 0$ is a solution
@@ -318,65 +355,74 @@ Which is the best first step for solving $4(x + 3) = 7x - 6$?
 - Expand to get $4x + 3 = 7x - 6$ :: The 4 must multiply both terms in the bracket.
 - Subtract 3 from both sides :: The 3 is inside a bracket that is multiplied by 4, so it can't be removed on its own yet.
 - Combine to get $11x$ :: The $x$-terms are on opposite sides. Move one across by subtracting it from both sides.
->> $4x + 12 = 7x - 6$ || Expand.
->> $18 = 3x$, so $x = 6$ || Subtract $4x$ and add 6.
+>> $4x + 12 = 7x - 6$ || Expand. The $4$ multiplies both $x$ and $3$.
+>> $12 = 3x - 6$ || Subtract $4x$ from both sides.
+>> $18 = 3x$, so $x = 6$ || Add $6$ to both sides, then divide by $3$.
 @@mcq Conclusion
 You solve an equation correctly and reach $7 = 7$. What does this tell you?
 * Every real number is a solution :: The two sides are always equal, whatever $x$ is. The equation is an identity.
 - The solution is $x = 7$ :: The variable has gone, so this line says nothing about one particular value of $x$.
 - There is no solution :: That happens when the last line is false, such as $7 = 3$.
 - You made a mistake :: The variable can cancel in correct work. The statement that is left tells you which special case you have.
->> $7 = 7$ is true for every $x$. || A true statement means all real numbers.
+>> $7 = 7$ is true, and there is no $x$ in it || The statement does not depend on $x$.
+>> Every real number is a solution || For example, $2(x + 3) + 1 = 2x + 7$ leads to $7 = 7$, and it is true for any $x$ you try.
 @@mcq Key idea
 The graphs of $y = 2x + 5$ and $y = 2x - 1$ are parallel. What does this say about $2x + 5 = 2x - 1$?
 * It has no solution :: The lines never meet, so the two sides are never equal.
 - It has one solution :: One solution needs one crossing point, and parallel lines don't cross.
 - Every number is a solution :: That needs the two graphs to be the same line.
 - Its solution is $x = 2$ :: 2 is the gradient of both lines, not a place where they meet.
->> $5 = -1$ is false || Subtracting $2x$ from both sides gives the same conclusion.
+>> $2x + 5 = 2x - 1$ asks where the two lines meet || The solution is the $x$-value where the heights are equal. Parallel lines never meet.
+>> $5 = -1$, which is false || Check with algebra: subtract $2x$ from both sides.
 @@mcq Common mistake
 A student solves $9 - 2(x - 4) = 3$ and writes $9 - 2x - 8 = 3$. What went wrong?
 * $-2 \times -4$ is $+8$, not $-8$ :: The $-2$ multiplies both terms, and a negative times a negative is positive.
 - They should have worked out $9 - 2$ first :: Multiplying by the bracket comes before subtracting, so 9 has to wait.
 - The 4 should not be multiplied :: The number outside multiplies every term in the bracket.
 - Nothing, the line is correct :: Look again at the sign of the last term in the expansion.
->> $9 - 2x + 8 = 3$ || Expand with the correct sign.
->> $-2x = -14$, so $x = 7$ || Then solve.
+>> $9 - 2(x) - 2(-4) = 9 - 2x + 8$ || The $-2$ multiplies both terms, and $-2 \times (-4) = +8$.
+>> $17 - 2x = 3$ || Combine $9 + 8$.
+>> $-2x = -14$, so $x = 7$ || Subtract $17$ from both sides, then divide by $-2$.
 @@frq Basic | Solve
 Solve each equation.
 (a) [2] $7x - 5 = 3x + 19$
->> $4x = 24$ || Subtract $3x$ and add 5. || 1
->> $x = 24 \div 4$ || Divide by 4. || 1
+>> $4x - 5 = 19$ || Subtract $3x$ from both sides.
+>> $4x = 24$ || Add $5$ to both sides. || M1
+>> $x = \dfrac{24}{4} = 6$ || Divide both sides by $4$. || A1
+!> Check: $7(6) - 5 = 37$ and $3(6) + 19 = 37$.
 = $x = 6$
 (b) [2] $3(x + 4) = 5x$
->> $3x + 12 = 5x$ || Expand. || 1
->> $12 = 2x$ || Subtract $3x$. || 1
+>> $3x + 12 = 5x$ || Expand. The $3$ multiplies both terms. || M1
+>> $12 = 2x$ || Subtract $3x$ from both sides.
+>> $x = 6$ || Divide both sides by $2$. || A1
+!> Check: $3(6 + 4) = 30$ and $5(6) = 30$.
 = $x = 6$
 @@frq On-level | One, none or all
 State whether each equation has one solution, no solution or all real numbers as solutions. If it has one, find it.
 (a) [3] $4(2x - 1) - 3x = 5x + 6$
->> $8x - 4 - 3x = 5x + 6$ || Expand. || 1
->> $5x - 4 = 5x + 6$ || Combine like terms. || 1
->> $-4 = 6$ || This is false. || 1
+>> $8x - 4 - 3x = 5x + 6$ || Expand the brackets. || M1
+>> $5x - 4 = 5x + 6$ || Combine $8x - 3x$. || A1
+>> $-4 = 6$, which is false, so there is no solution || Subtract $5x$ from both sides. The $x$-terms cancel. || A1
 = No solution
 (b) [3] $6 - 2(x - 1) = 8 - 5x$
->> $6 - 2x + 2 = 8 - 5x$ || Expand. Be careful with the signs. || 1
->> $8 - 2x = 8 - 5x$ || Combine like terms. || 1
->> $3x = 0$ || Zero is an ordinary solution. || 1
+>> $6 - 2x + 2 = 8 - 5x$ || Expand. $-2 \times (-1) = +2$. || M1
+>> $8 - 2x = 8 - 5x$ || Combine $6 + 2$.
+>> $3x = 0$ || Add $5x$ to both sides, then subtract $8$. || A1
+>> One solution, $x = 0$ || Divide by $3$. Zero is an ordinary solution. || A1
 = One solution, $x = 0$
 @@frq Advanced | Find the unknown numbers
 The equation $a(x + 2) = 6x + b$ contains two constants, $a$ and $b$.
 (a) [3] Find $a$ and $b$ so that every real number is a solution.
->> $ax + 2a = 6x + b$ || Expand. || 1
->> $a = 6$ || The $x$-terms must match. || 1
->> $b = 2(6)$ || The constant terms must match too. || 1
+>> $ax + 2a = 6x + b$ || Expand the left side. || M1
+>> $a = 6$ || The two sides must be the same expression, so the $x$-coefficients are equal. || A1
+>> $b = 2a = 2(6) = 12$ || The constant terms must be equal too. || A1
 = $a = 6$ and $b = 12$
 (b) [1] For which values of $a$ and $b$ is there no solution?
->> The $x$-terms match but the constants don't. || The lines are parallel. || 1
+>> $a = 6$ and $b \ne 12$ || The $x$-terms cancel, and what is left, $12 = b$, is false. || A1
 = $a = 6$ and $b \ne 12$
 (c) [2] Solve the equation when $a = 4$ and $b = 3$.
->> $4x + 8 = 6x + 3$ || Substitute and expand. || 1
->> $5 = 2x$ || Collect terms. || 1
+>> $4(x + 2) = 6x + 3$, so $4x + 8 = 6x + 3$ || Substitute $a = 4$ and $b = 3$, then expand. || M1
+>> $5 = 2x$, so $x = \dfrac{5}{2}$ || Subtract $4x$ and $3$ from both sides, then divide by $2$. || A1
 = $x = \dfrac{5}{2}$
 
 @@page 5 | Proportions, and equations with fractions and decimals | 1.07, 1.08 | 1, 4 | Linear equations
@@ -394,7 +440,7 @@ Solve $\dfrac{x}{3} - \dfrac{x - 2}{4} = 1$.
 @@ex Clear the decimals
 Solve $0.4x + 1.25 = 0.15x + 2$.
 >> $40x + 125 = 15x + 200$ || The longest decimal has 2 places, so multiply every term by 100.
->> $25x = 75$ || Collect terms.
+>> $25x = 75$ || Collect the variable on one side and the numbers on the other.
 = $x = 3$
 @@text Proportions
 A **proportion** is an equation of the form $\dfrac{a}{b} = \dfrac{c}{d}$. Multiplying both sides by $bd$ gives the shortcut called cross multiplying:
@@ -403,8 +449,8 @@ $$\frac{a}{b} = \frac{c}{d} \quad\Rightarrow\quad ad = bc \qquad (b \ne 0,\ d \n
 @@ex A proportion
 Solve $\dfrac{x + 1}{6} = \dfrac{x - 3}{2}$.
 >> $2(x + 1) = 6(x - 3)$ || Cross multiply. Put brackets around each top.
->> $2x + 2 = 6x - 18$ || Expand.
->> $20 = 4x$ || Collect terms.
+>> $2x + 2 = 6x - 18$ || Expand the brackets. The number in front multiplies every term.
+>> $20 = 4x$ || Collect the variable on one side and the numbers on the other.
 = $x = 5$
 @@trap Watch out: cross multiplying is only for proportions
 In $\dfrac{x}{2} + 3 = \dfrac{x}{5}$, the left side is not a single fraction, so you can't cross multiply. Multiply every term by 10 instead: $5x + 30 = 2x$.
@@ -414,67 +460,81 @@ What is the best first step for $\dfrac{x}{4} + \dfrac{1}{6} = 2$?
 - Multiply only the fractions by 12 :: Every term must be multiplied, including the 2, or the two sides stop being equal.
 - Multiply every term by 10 :: $4 + 6$ is not a common denominator. You need a number that both 4 and 6 divide into.
 - Cross multiply :: The left side has two terms, so this is not a proportion.
->> $3x + 2 = 24$ || Multiply every term by 12.
->> $x = \frac{22}{3}$ || Then solve.
+>> Multiples of $4$: $4, 8, 12$. Multiples of $6$: $6, 12$ || Find the lowest common multiple of the denominators. It is $12$.
+>> $12 \cdot \frac{x}{4} + 12 \cdot \frac{1}{6} = 12 \cdot 2$ || Multiply **every** term by $12$, including the $2$.
+>> $3x + 2 = 24$ || Cancel the denominators.
+>> $3x = 22$, so $x = \frac{22}{3}$ || Subtract $2$, then divide by $3$.
 @@mcq Key idea
 Which equation can be solved by cross multiplying right away?
 * $\dfrac{x + 2}{5} = \dfrac{x}{3}$ :: Each side is a single fraction, so it is a proportion.
 - $\dfrac{x}{5} + 2 = \dfrac{x}{3}$ :: The left side has an extra term. Multiply every term by 15 instead.
 - $\dfrac{x}{5} - \dfrac{x}{3} = 2$ :: Two fractions on the same side do not make a proportion.
 - $\dfrac{x}{5} \times \dfrac{x}{3} = 2$ :: This is a product of fractions, not two equal ratios.
->> $3(x + 2) = 5x$ || One fraction equals one fraction.
->> $x = 3$ || Then solve.
+>> $\dfrac{a}{b} = \dfrac{c}{d}$ gives $ad = bc$ || Cross multiplying needs one fraction on each side.
+>> $3(x + 2) = 5x$ || Multiply each top by the other bottom.
+>> $3x + 6 = 5x$, so $x = 3$ || Expand, subtract $3x$, then divide by $2$.
 @@mcq Common mistake
 A student multiplies $\dfrac{x}{2} - \dfrac{x + 4}{3} = 1$ by 6 and writes $3x - 2x + 8 = 6$. What is the mistake?
 * The last sign: $-2(x + 4)$ is $-2x - 8$ :: The fraction bar groups $x + 4$, so the minus sign applies to both terms.
 - The right side should still be 1 :: Every term is multiplied by 6, so $6 \times 1 = 6$ is correct.
 - They should have multiplied by 5 :: You need a common multiple of 2 and 3. Adding them doesn't give one.
 - $3x$ should be $2x$ :: $6 \cdot \frac{x}{2} = 3x$, so that term is correct.
->> $3x - 2x - 8 = 6$ || Use brackets: $3x - 2(x+4) = 6$.
->> $x = 14$ || Then solve.
+>> $6 \cdot \frac{x}{2} - 6 \cdot \frac{x + 4}{3} = 6 \cdot 1$, so $3x - 2(x + 4) = 6$ || Keep the brackets, because the fraction bar groups $x + 4$.
+>> $3x - 2x - 8 = 6$ || The $-2$ multiplies both terms.
+>> $x = 14$ || Combine like terms, then add $8$.
 @@mcq Conclusion
 Solving $\dfrac{3}{x - 2} = \dfrac{6}{2x - 4}$ leads to $6x - 12 = 6x - 12$. What is the solution set?
 * All real numbers except 2 :: The two sides always match, but $x = 2$ would make both denominators zero.
 - All real numbers :: Almost. Put $x = 2$ into the original denominators and see what happens.
 - No solution :: The last line is true, not false, so there are solutions.
 - $x = 2$ only :: 2 is the one value that is not allowed, because it makes the denominators zero.
->> $6x - 12 = 6x - 12$ is always true. || So every allowed number works.
->> $x - 2 \ne 0$, so $x \ne 2$ || Division by zero is not defined.
+>> $3(2x - 4) = 6(x - 2)$, so $6x - 12 = 6x - 12$ || Cross multiply and expand. This is true for every $x$.
+>> $x - 2 = 0$ when $x = 2$, and $2x - 4 = 0$ when $x = 2$ || Check the denominators. Division by zero is not defined.
+>> All real numbers except $2$ || Leave out the value that is not allowed.
 @@frq Basic | Proportions and decimals
 Solve each equation.
 (a) [2] $\dfrac{x}{12} = \dfrac{5}{8}$
->> $8x = 60$ || Cross multiply. || 1
->> $x = \dfrac{60}{8}$ || Divide and simplify. || 1
+# Method 1: Cross multiply
+>> $8x = 12 \times 5 = 60$ || Each side is one fraction, so use $ad = bc$. || M1
+>> $x = \dfrac{60}{8} = \dfrac{15}{2}$ || Divide by $8$, then divide the top and bottom by $4$. || A1
+# Method 2: Multiply by the denominator of $x$
+>> $x = 12 \times \dfrac{5}{8}$ || Multiply both sides by $12$ to get $x$ alone. || M1
+>> $x = \dfrac{60}{8} = \dfrac{15}{2}$ || Multiply, then divide the top and bottom by $4$. || A1
 = $x = \dfrac{15}{2}$
 (b) [2] $0.3x - 1.2 = 0.9$
->> $3x - 12 = 9$ || Multiply every term by 10. || 1
->> $3x = 21$ || Add 12. || 1
+# Method 1: Clear the decimals
+>> $3x - 12 = 9$ || Multiply every term by $10$. || M1
+>> $3x = 21$, so $x = 7$ || Add $12$ to both sides, then divide by $3$. || A1
+# Method 2: Work with the decimals
+>> $0.3x = 0.9 + 1.2 = 2.1$ || Add $1.2$ to both sides. || M1
+>> $x = \dfrac{2.1}{0.3} = 7$ || Divide both sides by $0.3$. || A1
 = $x = 7$
 @@frq On-level | Clear the fractions
 Solve each equation.
 (a) [3] $\dfrac{2x - 1}{3} = \dfrac{x + 5}{4}$
->> $4(2x - 1) = 3(x + 5)$ || Cross multiply. || 1
->> $8x - 4 = 3x + 15$ || Expand. || 1
->> $5x = 19$ || Collect terms. || 1
+>> $4(2x - 1) = 3(x + 5)$ || Each side is one fraction, so cross multiply. Put brackets around each top. || M1
+>> $8x - 4 = 3x + 15$ || Expand both sides. || A1
+>> $5x = 19$, so $x = \dfrac{19}{5}$ || Subtract $3x$ and add $4$, then divide by $5$. || A1
 = $x = \dfrac{19}{5}$
 (b) [3] $\dfrac{x}{2} - \dfrac{x - 1}{5} = 2$
->> $5x - 2(x - 1) = 20$ || Multiply every term by 10. || 1
->> $5x - 2x + 2 = 20$ || Expand with care. || 1
->> $3x = 18$ || Collect terms. || 1
+>> $10 \cdot \dfrac{x}{2} - 10 \cdot \dfrac{x - 1}{5} = 10 \cdot 2$, so $5x - 2(x - 1) = 20$ || The lowest common denominator is $10$. Multiply every term by it. || M1
+>> $5x - 2x + 2 = 20$ || Expand. $-2 \times (-1) = +2$. || A1
+>> $3x = 18$, so $x = 6$ || Combine like terms, subtract $2$, then divide by $3$. || A1
+!> Check: $\frac{6}{2} - \frac{5}{5} = 3 - 1 = 2$.
 = $x = 6$
 @@frq Advanced | Two taps
 Tap A fills a tank in 6 hours. Tap B fills the same tank in 4 hours.
 (a) [1] What fraction of the tank does tap A fill in $t$ hours?
->> $\dfrac{t}{6}$ || It fills one sixth in each hour. || 1
+>> $\dfrac{1}{6} \times t = \dfrac{t}{6}$ || Tap A fills $\frac{1}{6}$ of the tank in each hour. Multiply by the time. || A1
 = $\dfrac{t}{6}$
 (b) [3] Both taps are open. Write and solve an equation to find how long they take to fill the tank.
->> $\dfrac{t}{6} + \dfrac{t}{4} = 1$ || The two parts add up to one whole tank. || 1
->> $2t + 3t = 12$ || Multiply every term by 12. || 1
->> $5t = 12$ || Combine like terms. || 1
+>> $\dfrac{t}{6} + \dfrac{t}{4} = 1$ || Tap B fills $\frac{t}{4}$. The two parts add up to one whole tank. || M1
+>> $12 \cdot \dfrac{t}{6} + 12 \cdot \dfrac{t}{4} = 12$, so $2t + 3t = 12$ || Multiply every term by the lowest common denominator, $12$. || M1
+>> $5t = 12$, so $t = \dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes || Combine like terms and divide by $5$. Then $0.4 \times 60 = 24$. || A1
 = $t = \dfrac{12}{5}$ hours, which is 2 hours 24 minutes
 (c) [2] A drain empties the full tank in 12 hours. How long does it take to fill the tank if the drain is also open?
->> $\dfrac{t}{6} + \dfrac{t}{4} - \dfrac{t}{12} = 1$ || The drain takes water away, so subtract. || 1
->> $2t + 3t - t = 12$ || Multiply every term by 12. || 1
+>> $\dfrac{t}{6} + \dfrac{t}{4} - \dfrac{t}{12} = 1$ || The drain empties $\frac{1}{12}$ of the tank in each hour, so subtract it. || M1
+>> $2t + 3t - t = 12$, so $4t = 12$ and $t = 3$ hours || Multiply every term by $12$, combine, then divide by $4$. || A1
 = $t = 3$ hours
 
 @@page 6 | One-step inequalities | 1.09, 1.10, 1.11, 1.12 | 1 | Linear inequalities
@@ -513,59 +573,70 @@ Which step makes the inequality sign flip?
 - Subtracting 2 from both sides :: Both numbers move the same distance the same way, so their order stays.
 - Dividing both sides by 2 :: 2 is positive, so the order stays.
 - Adding $-2$ to both sides :: This is the same as subtracting 2. Only multiplying or dividing by a negative flips the sign.
->> $4 < 6$ becomes $-2 > -3$ || Dividing by $-2$ reverses the order.
+>> $4 < 6$ || Start with something true and test the step.
+>> $\frac{4}{-2} = -2$ and $\frac{6}{-2} = -3$ || Divide both sides by $-2$.
+>> $-2 > -3$ || The order is reversed, so the sign must flip.
 @@mcq First step
 How should you start solving $\dfrac{x}{-5} \le 2$?
 * Multiply both sides by $-5$ and flip the sign :: This undoes the division. The number is negative, so the sign flips.
 - Multiply both sides by $-5$ and keep the sign :: Multiplying by a negative number reverses the order.
 - Multiply both sides by 5 and flip the sign :: Multiplying by 5 leaves $-x$, and 5 is positive, so the sign would not flip.
 - Add 5 to both sides :: $x$ is divided by $-5$. Adding 5 does not undo that.
->> $x \ge -10$ || Multiply by $-5$ and flip.
+>> $\dfrac{x}{-5} \times (-5) \ge 2 \times (-5)$ || Multiply both sides by $-5$ to undo the division. It is negative, so flip the sign.
+>> $x \ge -10$ || Multiply.
+>> $x = 0$: $\frac{0}{-5} = 0 \le 2$ || Check with a number from the solution.
 @@mcq Common mistake
 A student solves $5x > -20$ and writes $x < -4$. What went wrong?
 * The sign flipped, but 5 is positive :: Only the number you divide by matters. $-20$ being negative does not cause a flip.
 - They should have subtracted 5 :: $5x$ means 5 times $x$, so dividing is the right step.
 - $-20 \div 5$ is 4 :: A negative divided by a positive is negative, so $-4$ is right.
 - Nothing, the answer is correct :: Test $x = 0$: $5(0) > -20$ is true, but 0 is not in the student's answer.
->> $x > -4$ || Divide by 5 and keep the sign.
+>> $\dfrac{5x}{5} > \dfrac{-20}{5}$ || Divide both sides by $5$. It is positive, so the sign stays.
+>> $x > -4$ || The $-20$ is negative, but that does not matter.
+>> $x = 0$: $5(0) = 0 > -20$ || Check: $0$ is a solution, and it is not in $x < -4$.
 @@mcq Conclusion
 You find that $x > 3$. Which statement is true?
 * 3.01 is a solution, but 3 is not :: Every number greater than 3 works, however close it is. 3 itself does not.
 - 4 is the smallest solution :: $x$ does not have to be a whole number. 3.5 works too.
 - 3 is the smallest solution :: The sign is $>$, so 3 is not included.
 - There are 3 solutions :: There are infinitely many. The 3 marks where they begin.
->> [[nl 0 8 | (3,oo)]] || The open circle shows that 3 is left out.
+>> [[nl 0 8 | (3,oo)]] || Draw the solution. The circle is open because $3$ is left out.
+>> $3.01 > 3$ is true, and $3 > 3$ is false || Test each number in the inequality.
 @@frq Basic | One step each
 Solve each inequality.
 (a) [1] $x + 9 \le 4$
->> $x \le 4 - 9$ || Subtract 9. The sign stays. || 1
+>> $x \le 4 - 9$, so $x \le -5$ || Subtract $9$ from both sides. The sign stays. || A1
 = $x \le -5$
 (b) [1] $6x > 42$
->> $x > 42 \div 6$ || Divide by positive 6. The sign stays. || 1
+>> $x > \dfrac{42}{6}$, so $x > 7$ || Divide both sides by $6$, which is positive. The sign stays. || A1
 = $x > 7$
 (c) [2] $-4x \ge 10$
->> $x \le \dfrac{10}{-4}$ || Divide by $-4$. The sign flips. || 1
->> $x \le -\dfrac{5}{2}$ || Simplify. || 1
+>> $\dfrac{-4x}{-4} \le \dfrac{10}{-4}$ || Divide both sides by $-4$. It is negative, so the sign flips. || M1
+>> $x \le -\dfrac{5}{2}$ || Divide the top and bottom of $\frac{10}{4}$ by $2$. || A1
 = $x \le -\dfrac{5}{2}$
 @@frq On-level | Solve and test
 (a) [2] Solve $-\dfrac{2}{3}x < 8$.
->> $x > 8 \times \left(-\dfrac{3}{2}\right)$ || Multiply by the reciprocal, which is negative, so flip. || 1
->> $x > -12$ || Work out the product. || 1
+# Method 1: Multiply by the reciprocal
+>> $x > 8 \times \left(-\dfrac{3}{2}\right)$ || Multiply both sides by $-\frac{3}{2}$. It is negative, so the sign flips. || M1
+>> $x > -12$ || Work out $\frac{8 \times 3}{2} = 12$. || A1
+# Method 2: Two steps
+>> $-2x < 24$ || Multiply both sides by $3$. It is positive, so the sign stays. || M1
+>> $x > -12$ || Divide both sides by $-2$. It is negative, so the sign flips. || A1
 = $x > -12$
 (b) [2] Test one number from your solution and one number outside it to show that the direction is right.
->> Inside, $x = 0$: $0 < 8$ is true. || Zero is easy to test. || 1
->> Outside, $x = -15$: $10 < 8$ is false. || Any number less than $-12$ works for this test. || 1
+>> Inside, $x = 0$: $\; -\dfrac{2}{3}(0) = 0$, and $0 < 8$ is true || Choose an easy number that is greater than $-12$. || A1
+>> Outside, $x = -15$: $\; -\dfrac{2}{3}(-15) = 10$, and $10 < 8$ is false || Choose a number that is less than $-12$. The direction is right. || A1
 = The direction is right
 @@frq Advanced | Unknown signs
 It is given that $a < b$, and that neither number is zero.
 (a) [2] Decide whether $5 - a > 5 - b$ is always, sometimes or never true. Explain why.
->> $-a > -b$ || Multiply $a < b$ by $-1$, so the sign flips. || 1
->> $5 - a > 5 - b$ || Add 5 to both sides. The sign stays. || 1
+>> $a < b$, so $-a > -b$ || Multiply both sides by $-1$. The sign flips. || M1
+>> $5 - a > 5 - b$, so it is always true || Add $5$ to both sides. The sign stays. This works for any $a < b$. || R1
 = Always true
 (b) [3] Decide whether $\dfrac{1}{a} > \dfrac{1}{b}$ is always, sometimes or never true. Support your answer with examples.
->> $a = 2,\ b = 4$: $\dfrac{1}{2} > \dfrac{1}{4}$ is true. || Try two positive numbers. || 1
->> $a = -2,\ b = 4$: $-\dfrac{1}{2} > \dfrac{1}{4}$ is false. || Try numbers with different signs. || 1
->> One true example and one false example show that it depends on the numbers. || State the conclusion. || 1
+>> $a = 2$, $b = 4$: $\; \dfrac{1}{2} > \dfrac{1}{4}$ is true || Try two positive numbers. || M1
+>> $a = -2$, $b = 4$: $\; -\dfrac{1}{2} > \dfrac{1}{4}$ is false || Try numbers with different signs. || M1
+>> Sometimes true || One true example and one false example show that it depends on the numbers. || A1
 = Sometimes true
 
 @@page 7 | Multi-step inequalities | 1.13 | 4, 6 | Linear inequalities
@@ -576,10 +647,11 @@ A multi-step inequality uses the same steps as a linear equation: expand, collec
 You can often avoid the flip by collecting the variable on the side where its coefficient stays **positive**.
 @@ex Variables on both sides
 Solve $2(x - 5) > 6x + 2$.
->> $2x - 10 > 6x + 2$ || Expand.
->> $-10 > 4x + 2$ || Subtract $2x$, so that $4x$ is positive.
->> $-12 > 4x$ || Subtract 2.
->> $-3 > x$ || Divide by positive 4. No flip.
+>> $2x - 10 > 6x + 2$ || Expand the bracket.
+>> $-10 > 4x + 2$ || Subtract $2x$ from both sides, so that $4x$ is positive.
+>> $-12 > 4x$ || Subtract $2$ from both sides.
+>> $-3 > x$ || Divide by positive $4$. The sign stays.
+>> $x < -3$ || Write it with $x$ first. The sign still points at $x$.
 = $x < -3$
 @@text Reading it backwards
 $-3 > x$ and $x < -3$ say the same thing. The small end of the sign points at $x$ both times. Write your answer with $x$ first, because it is easier to read and to graph.
@@ -602,14 +674,17 @@ Which first step for $3x + 4 < 8x - 11$ avoids dividing by a negative number lat
 - Subtract $8x$ from both sides :: This is allowed, but it leaves $-5x$, so you would have to flip the sign later.
 - Subtract 8 from both sides :: The 8 multiplies $x$, so subtracting 8 doesn't remove it.
 - Divide both sides by 3 :: This creates fractions in every other term.
->> $15 < 5x$ || Subtract $3x$ and add 11.
->> $x > 3$ || Divide by positive 5.
+>> $4 < 5x - 11$ || Subtract $3x$ from both sides. The coefficient of $x$ is positive.
+>> $15 < 5x$ || Add $11$ to both sides.
+>> $3 < x$, so $x > 3$ || Divide by positive $5$. There is no flip.
 @@mcq Common mistake
 You reach $-6 \ge x$. Which answer says the same thing?
 * $x \le -6$ :: The sign still points at $x$. $x$ is less than or equal to $-6$.
 - $x \ge -6$ :: Swapping the sides without turning the sign round changes the meaning.
 - $x \le 6$ :: You only swapped sides, so the number keeps its sign.
 - $x < -6$ :: The original includes $-6$, so the new one must too.
+>> $-6 \ge x$ means "$-6$ is greater than or equal to $x$" || Read it in words.
+>> $x \le -6$ || So $x$ is less than or equal to $-6$. The sign still points at $x$.
 >> [[nl -12 0 2 | (-oo,-6]]] || Both forms describe this graph.
 @@mcq Conclusion
 Solving an inequality leads to $0 > 4$. What is the solution?
@@ -617,45 +692,52 @@ Solving an inequality leads to $0 > 4$. What is the solution?
 - All real numbers :: That would need a statement that is always true, such as $0 < 4$.
 - $x > 4$ :: The variable has cancelled, so $x$ is not being compared with 4.
 - $x = 0$ :: The 0 is what is left after the $x$-terms cancel. It isn't a value of $x$.
->> $0 > 4$ is never true. || A false statement means no solution.
+>> $0 > 4$ is false, and there is no $x$ in it || The statement does not depend on $x$.
+>> No solution || No value of $x$ can make it true.
 @@mcq Key idea
 A lift can carry **at most** 900 kg. It holds $n$ boxes of 60 kg and a worker of 80 kg. Which inequality fits?
 * $60n + 80 \le 900$ :: The total can equal 900 but can't go above it.
 - $60n + 80 \ge 900$ :: This says the load must be 900 kg or more.
 - $60n + 80 < 900$ :: "At most 900" allows exactly 900.
 - $140n \le 900$ :: There is only one worker, so the 80 is not multiplied by $n$.
->> $60n \le 820$ || Subtract 80.
->> $n \le 13\frac{2}{3}$, so at most 13 boxes || The number of boxes must be a whole number.
+>> $60n + 80$ || Add the mass of $n$ boxes to the mass of the worker.
+>> $60n + 80 \le 900$ || "At most $900$" means less than or equal to $900$.
+>> $60n \le 820$, so $n \le 13\frac{2}{3}$ || Subtract $80$, then divide by $60$. The lift can take $13$ boxes.
 @@frq Basic | Two steps
 Solve each inequality.
 (a) [2] $4x - 7 \ge 13$
->> $4x \ge 20$ || Add 7. || 1
->> $x \ge 20 \div 4$ || Divide by positive 4. || 1
+>> $4x \ge 20$ || Add $7$ to both sides. || M1
+>> $x \ge \dfrac{20}{4}$, so $x \ge 5$ || Divide by $4$, which is positive. The sign stays. || A1
 = $x \ge 5$
 (b) [2] $9 - 2x < 1$
->> $-2x < -8$ || Subtract 9. || 1
->> $x > \dfrac{-8}{-2}$ || Divide by $-2$ and flip. || 1
+# Method 1: Divide by a negative number
+>> $-2x < -8$ || Subtract $9$ from both sides. || M1
+>> $x > \dfrac{-8}{-2}$, so $x > 4$ || Divide by $-2$. It is negative, so the sign flips. || A1
+# Method 2: Keep $x$ positive
+>> $9 < 1 + 2x$ || Add $2x$ to both sides. || M1
+>> $8 < 2x$, so $4 < x$ and $x > 4$ || Subtract $1$, then divide by positive $2$. There is no flip. || A1
 = $x > 4$
 @@frq On-level | Brackets on both sides
 (a) [4] Solve $3(2x - 1) - 4 \le 8x + 5$.
->> $6x - 3 - 4 \le 8x + 5$ || Expand. || 1
->> $6x - 7 \le 8x + 5$ || Combine like terms. || 1
->> $-12 \le 2x$ || Subtract $6x$ and 5. || 1
->> $-6 \le x$ || Divide by positive 2. || 1
+>> $6x - 3 - 4 \le 8x + 5$ || Expand. The $3$ multiplies both terms. || M1
+>> $6x - 7 \le 8x + 5$ || Combine $-3 - 4$. || A1
+>> $-12 \le 2x$ || Subtract $6x$ and $5$ from both sides, so that $2x$ is positive. || M1
+>> $-6 \le x$, so $x \ge -6$ || Divide by positive $2$, then write $x$ first. || A1
 = $x \ge -6$
 (b) [1] Write down the smallest **integer** that is a solution.
->> $-6$ is included. || The sign includes equality. || 1
+>> $x \ge -6$ includes $-6$, so the smallest integer is $-6$ || The sign includes equality. || A1
 = $-6$
 @@frq Advanced | Compare two gyms
 Gym A charges 1,500 baht to join and 900 baht each month. Gym B charges 300 baht to join and 1,100 baht each month.
 (a) [4] Write and solve an inequality to find when gym A is cheaper in total.
->> $1500 + 900m < 300 + 1100m$ || Let $m$ be the number of months. || 2
->> $1200 < 200m$ || Subtract $900m$ and 300. || 1
->> $6 < m$ || Divide by positive 200. || 1
+>> A: $1500 + 900m$, $\;$ B: $300 + 1100m$ || Let $m$ be the number of months. Cost is the joining fee plus the monthly price times $m$. || M1
+>> $1500 + 900m < 300 + 1100m$ || "Gym A is cheaper" means that its cost is less. || A1
+>> $1200 < 200m$ || Subtract $900m$ and $300$ from both sides. || M1
+>> $6 < m$, so gym A is cheaper for more than $6$ months || Divide by positive $200$. || A1
 = Gym A is cheaper for more than 6 months
 (b) [2] Gym B wants to change its monthly price so that gym A is **never** cheaper, however long someone stays. What is the highest whole number of baht it can charge each month? Explain.
->> With a monthly price of $p$, A is cheaper when $1200 < (p - 900)m$. || If $p > 900$, this happens once $m$ is large enough. || 1
->> If $p \le 900$, the right side is never positive, so A is never cheaper. || The left side is positive. || 1
+>> $1500 + 900m < 300 + pm$, so $1200 < (p - 900)m$ || Let $p$ be the monthly price at gym B. A is cheaper when this is true. || M1
+>> If $p \le 900$ the right side is never positive, so the highest price is $900$ baht || If $p > 900$, the right side grows, and gym A becomes cheaper after enough months. || R1
 = $900$ baht
 
 @@page 8 | Interval, inequality and number line forms | 1.14 | 7 | Linear inequalities
@@ -696,56 +778,64 @@ Which interval matches this graph?
 - $(-2, \infty)$ :: A round bracket leaves $-2$ out, but the circle is closed.
 - $[-2, \infty]$ :: Infinity is not a number, so it can't be included.
 - $(\infty, -2]$ :: Intervals are written from left to right on the number line, with the smaller end first.
->> $x \ge -2$ || Closed circle, shaded to the right.
+>> $x \ge -2$ || The closed circle includes $-2$, and the line is shaded to the right.
+>> $[-2, \infty)$ || A closed circle matches a square bracket. Infinity always takes a round bracket.
 @@mcq Definition
 What does the interval $(3, 8]$ mean?
 * $3 < x \le 8$ :: The round bracket leaves out 3 and the square bracket includes 8.
 - $3 \le x < 8$ :: The brackets are the wrong way round. The round one is next to 3.
 - $x = 4, 5, 6, 7$ or $8$ :: An interval includes every real number between its ends, such as 3.7.
 - $x < 3$ or $x \ge 8$ :: An interval is the part between its ends, not the parts outside.
->> [[nl 1 10 | (3,8]]] || Open circle at 3, closed circle at 8.
+>> $x > 3$ and $x \le 8$ || The round bracket leaves out $3$. The square bracket includes $8$.
+>> $3 < x \le 8$ || Join the two conditions with $x$ in the middle.
+>> [[nl 1 10 | (3,8]]] || On a number line: open circle at $3$, closed circle at $8$.
 @@mcq Common mistake
 A student writes the solution of $-x < 4$ as $(-\infty, -4)$. What should it be?
 * $(-4, \infty)$ :: Multiplying by $-1$ flips the sign, so $x > -4$.
 - $(-\infty, 4)$ :: Test $x = -10$: $-(-10) < 4$ is $10 < 4$, which is false.
 - $[-4, \infty)$ :: The direction is right, but $x = -4$ gives $4 < 4$, which is false.
 - $(\infty, -4)$ :: The smaller end always comes first.
->> $x > -4$ || Flip the sign when you multiply by $-1$.
+>> $x > -4$ || Multiply both sides of $-x < 4$ by $-1$. The sign flips.
+>> $(-4, \infty)$ || All numbers to the right of $-4$, with $-4$ left out.
+>> $x = 0$: $-0 = 0 < 4$ || Check: $0$ is a solution, and it is in this interval.
 @@mcq Conclusion
 Is $x = 5$ in the interval $[1, 5)$?
 * No, because the round bracket leaves out 5 :: 4.999 is in the interval, but 5 itself is not.
 - Yes, because 5 is written in the interval :: 5 marks where the interval stops. The type of bracket says whether it is included.
 - Yes, because 1 is included :: Each end has its own bracket, so the two ends can behave differently.
 - No, because intervals never include their ends :: The square bracket shows that 1 is included.
->> $1 \le 5 < 5$ is false || Substitute into the inequality form.
+>> $[1, 5)$ means $1 \le x < 5$ || Write the interval as an inequality.
+>> $1 \le 5 < 5$ is false || Substitute $x = 5$. The second part fails, because $5$ is not less than $5$.
 @@frq Basic | Change the form
 (a) [1] Write $x < 7$ as an interval.
->> $(-\infty, 7)$ || Everything to the left of 7, with 7 left out. || 1
+>> $(-\infty, 7)$ || $x$ can be any number to the left of $7$. The round bracket leaves out $7$. || A1
 = $(-\infty, 7)$
 (b) [1] Write $[-4, 0]$ as an inequality.
->> $-4 \le x \le 0$ || Both ends are included. || 1
+>> $-4 \le x \le 0$ || Both brackets are square, so both ends are included. || A1
 = $-4 \le x \le 0$
 (c) [2] Draw $(-1, 3]$ on a number line.
->> [[nl -4 6 | (-1,3]]] || One mark for the shading and one for both circles. || 2
+>> Open circle at $-1$, closed circle at $3$ || The round bracket leaves out $-1$. The square bracket includes $3$. || A1
+>> [[nl -4 6 | (-1,3]]] || Shade the numbers between them. || A1
 = Open circle at $-1$, closed circle at $3$, shaded between them
 @@frq On-level | Solve and show
 (a) [4] Solve $7 - 3(x + 1) < 10$. Give your answer as an inequality, as an interval and on a number line.
->> $4 - 3x < 10$ || Expand and combine. || 1
->> $x > -2$ || Subtract 4, divide by $-3$ and flip. || 1
->> $(-2, \infty)$ || $-2$ is not included. || 1
->> [[nl -6 4 | (-2,oo)]] || Open circle, shaded to the right. || 1
+>> $7 - 3x - 3 < 10$, so $4 - 3x < 10$ || Expand, then combine $7 - 3$. || M1
+>> $-3x < 6$, so $x > -2$ || Subtract $4$. Then divide by $-3$, which flips the sign. || A1
+>> $(-2, \infty)$ || $-2$ is not included, so it takes a round bracket. || A1
+>> [[nl -6 4 | (-2,oo)]] || Draw an open circle at $-2$ and shade to the right. || A1
 = $x > -2$, or $(-2, \infty)$
 @@frq Advanced | Overlapping sets
 Set $P$ is $[-3, 4)$ and set $Q$ is $(1, 6]$.
 (a) [2] Draw both sets, one above the other, on the same scale.
->> [[nl -5 8 | P: [-3,4) | Q: (1,6]]] || One mark for each set. || 2
+>> $P$: closed circle at $-3$, open at $4$. $\;Q$: open circle at $1$, closed at $6$ || Match each circle to its bracket. || M1
+>> [[nl -5 8 | P: [-3,4) | Q: (1,6]]] || Draw both sets on the same scale. || A1
 = As shown in the working
 (b) [2] Write the set of numbers that are in **both** $P$ and $Q$ as an interval.
->> The overlap runs from 1 to 4. || Look for the part that is shaded in both rows. || 1
->> $(1, 4)$ || 1 is not in $Q$ and 4 is not in $P$, so neither end is included. || 1
+>> The overlap goes from $1$ to $4$ || Look for the part that is shaded in both rows. || M1
+>> $(1, 4)$ || $1$ is not in $Q$ and $4$ is not in $P$, so neither end is included. || A1
 = $(1, 4)$
 (c) [1] How many **integers** are in both sets?
->> The integers are 2 and 3. || 1 and 4 are both left out. || 1
+>> $2$ and $3$, so two integers || $1$ and $4$ are both left out of $(1, 4)$. || A1
 = Two
 
 @@page 9 | Compound inequalities | 1.15 | 7, 8 | Compound inequalities
@@ -787,59 +877,71 @@ Which numbers solve "$x > 2$ and $x < 7$"?
 - Numbers that make at least one statement true :: That describes OR.
 - Numbers that make exactly one statement true :: AND needs both statements to be true at once.
 - Only the numbers 2 and 7 :: Those are the endpoints, and neither is included.
->> [[nl 0 9 | (2,7)]] || Keep the overlap.
+>> $x > 2$ and $x < 7$ gives $2 < x < 7$ || AND means that both statements are true at the same time.
+>> [[nl 0 9 | (2,7)]] || Keep the overlap of the two sets.
+>> $x = 5$: $5 > 2$ and $5 < 7$ || Check with a number from the overlap. Both are true.
 @@mcq First step
 What is the best first step for $1 < 3x - 5 \le 10$?
 * Add 5 to all three parts :: This undoes the $-5$ and keeps the statement balanced.
 - Add 5 to the middle only :: The statement stays true only if every part changes in the same way.
 - Divide all three parts by 3 :: This is allowed, but $-5$ would become $-\frac{5}{3}$, and every later step would have fractions.
 - Split it with OR :: One line with $x$ in the middle means AND.
->> $6 < 3x \le 15$ || Add 5 to all three parts.
->> $2 < x \le 5$ || Divide by 3.
+>> $1 + 5 < 3x - 5 + 5 \le 10 + 5$ || Undo the $-5$ by adding $5$ to all **three** parts.
+>> $6 < 3x \le 15$ || Add.
+>> $2 < x \le 5$ || Divide all three parts by $3$.
 @@mcq Key idea
 Which graph shows $x \le -1$ or $x > 3$?
 * [[nl -4 6 | (-oo,-1] U (3,oo)]] :: OR keeps both pieces, with a closed circle at $-1$ and an open circle at 3.
 - [[nl -4 6 | [-1,3)]] :: This is the part between, where neither statement is true apart from the endpoint $-1$.
 - [[nl -4 6 | (-oo,-1) U [3,oo)]] :: The pieces are right, but the circles are the wrong way round.
 - [[nl -4 6 | (-oo,-1]]] :: This shows only the first condition. OR includes the second one too.
->> Two pieces that point away from each other. || The union of both sets.
+>> $x \le -1$: closed circle at $-1$, shaded to the left || Draw the first set.
+>> $x > 3$: open circle at $3$, shaded to the right || Draw the second set.
+>> [[nl -4 6 | (-oo,-1] U (3,oo)]] || OR keeps everything that is in at least one set.
 @@mcq Common mistake
 A student writes "$x < -2$ or $x > 5$" as $5 < x < -2$. Why is this wrong?
 * It says that $x$ is both above 5 and below $-2$ :: One line with $x$ in the middle means AND, and no number does both.
 - It should be $-2 < x < 5$ :: That is the part between, which is exactly the part that is not included.
 - The signs should be $\le$ :: The endpoints are not included in either piece.
 - Nothing, they mean the same :: Try $x = 10$. It fits the first statement, but $10 < -2$ is false.
->> $(-\infty, -2) \cup (5, \infty)$ || An OR with two separate pieces can't be written as one line.
+>> $5 < x < -2$ means $x > 5$ **and** $x < -2$ || One line with $x$ in the middle always means AND.
+>> No number is above $5$ and below $-2$ || So the student's statement has no solution.
+>> $(-\infty, -2) \cup (5, \infty)$ || Write an OR with two separate pieces in this way.
 @@frq Basic | Between two numbers
 (a) [3] Solve $-7 < 4x + 5 \le 13$. Give your answer as an interval.
->> $-12 < 4x \le 8$ || Subtract 5 from all three parts. || 1
->> $-3 < x \le 2$ || Divide all three parts by 4. || 1
->> $(-3, 2]$ || $-3$ is left out and 2 is included. || 1
+>> $-7 - 5 < 4x \le 13 - 5$, so $-12 < 4x \le 8$ || Subtract $5$ from all three parts. || M1
+>> $-3 < x \le 2$ || Divide all three parts by $4$, which is positive. || A1
+>> $(-3, 2]$ || $-3$ is left out and $2$ is included. || A1
 = $(-3, 2]$
 @@frq On-level | AND and OR
 (a) [3] Solve $2x + 3 > 11$ or $5 - x \ge 6$. Give your answer as an interval.
->> $x > 4$ || Subtract 3 and divide by 2. || 1
->> $x \le -1$ || Subtract 5, then multiply by $-1$ and flip. || 1
->> $(-\infty, -1] \cup (4, \infty)$ || OR keeps both pieces. || 1
+>> $2x > 8$, so $x > 4$ || Solve the first one: subtract $3$, then divide by $2$. || A1
+>> $-x \ge 1$, so $x \le -1$ || Solve the second one: subtract $5$, then multiply by $-1$ and flip. || A1
+>> $(-\infty, -1] \cup (4, \infty)$ || OR keeps both pieces. || A1
 = $(-\infty, -1] \cup (4, \infty)$
 (b) [3] Solve $x - 3 < 2$ and $4 - 3x \le 10$. Show the solution on a number line.
->> $x < 5$ || Add 3. || 1
->> $x \ge -2$ || Subtract 4, divide by $-3$ and flip. || 1
->> [[nl -5 8 | [-2,5)]] || AND keeps the overlap. || 1
+>> $x < 5$ || Solve the first one: add $3$ to both sides. || A1
+>> $-3x \le 6$, so $x \ge -2$ || Solve the second one: subtract $4$, then divide by $-3$ and flip. || A1
+>> [[nl -5 8 | [-2,5)]] $\quad [-2, 5)$ || AND keeps the overlap: closed circle at $-2$, open circle at $5$. || A1
 = $[-2, 5)$
 @@frq Advanced | Safe temperatures
 A freezer must stay between $-22$ °C and $-16$ °C, inclusive. Its display uses Fahrenheit, where $F = \dfrac{9}{5}C + 32$.
 (a) [1] Write the safe range as a compound inequality in $C$.
->> $-22 \le C \le -16$ || "Inclusive" means both ends count. || 1
+>> $-22 \le C \le -16$ || "Inclusive" means that both ends count. || A1
 = $-22 \le C \le -16$
 (b) [3] Find the safe range in degrees Fahrenheit.
->> $-22 \le \dfrac{5}{9}(F - 32) \le -16$ || Rearrange the formula for $C$ and substitute. || 1
->> $-39.6 \le F - 32 \le -28.8$ || Multiply all three parts by $\frac{9}{5}$. || 1
->> $-7.6 \le F \le 3.2$ || Add 32 to all three parts. || 1
+# Method 1: Build $F$ from $C$
+>> $\dfrac{9}{5}(-22) \le \dfrac{9}{5}C \le \dfrac{9}{5}(-16)$ || Multiply all three parts by $\frac{9}{5}$. It is positive, so the signs stay. || M1
+>> $-39.6 \le \dfrac{9}{5}C \le -28.8$ || Work out each end. || A1
+>> $-7.6 \le F \le 3.2$ || Add $32$ to all three parts, because $F = \frac{9}{5}C + 32$. || A1
+# Method 2: Solve the formula for $C$
+>> $C = \dfrac{5}{9}(F - 32)$, so $-22 \le \dfrac{5}{9}(F - 32) \le -16$ || Subtract $32$ and multiply by $\frac{5}{9}$ to get $C$ alone, then substitute. || M1
+>> $-39.6 \le F - 32 \le -28.8$ || Multiply all three parts by $\frac{9}{5}$. || A1
+>> $-7.6 \le F \le 3.2$ || Add $32$ to all three parts. || A1
 = $-7.6 \le F \le 3.2$
 (c) [2] The display shows whole numbers only. Write an OR statement for the whole-number readings $F$ that are **not** safe.
->> Safe readings run from $-7$ to $3$. || These are the whole numbers in the range. || 1
->> $F \le -8$ or $F \ge 4$ || The readings on either side. || 1
+>> Safe readings: $-7, -6, \ldots, 3$ || These are the whole numbers from $-7.6$ to $3.2$. || M1
+>> $F \le -8$ or $F \ge 4$ || Write the whole numbers on each side of the safe readings. || A1
 = $F \le -8$ or $F \ge 4$
 
 @@page 10 | Compound special cases | 1.16 | 9 | Compound inequalities
@@ -881,63 +983,67 @@ Which compound inequality has no solution?
 - $x < -1$ or $x > 6$ :: OR needs only one to be true, so there are two pieces of solutions.
 - $x > -1$ and $x < 6$ :: These overlap between $-1$ and 6.
 - $x > -1$ and $x > 6$ :: These overlap wherever $x > 6$.
->> The arrows point away from each other, and AND needs an overlap. || So nothing works.
+>> $x < -1$ and $x > 6$ || AND needs a number that is in both sets.
+>> [[nl -4 9 | x < -1: (-oo,-1) | x > 6: (6,oo) | AND: none]] || The arrows point away from each other, so there is no overlap.
 @@mcq Conclusion
 You solve an OR statement and get $x > -2$ or $x < 3$. What is the solution?
 * All real numbers :: Every number is above $-2$, or below 3, or both.
 - $-2 < x < 3$ :: That is the overlap, which would answer AND.
 - No solution :: Try $x = 0$. It makes both statements true.
 - $x < -2$ or $x > 3$ :: Check $x = 0$: it solves the original but isn't in this set.
->> [[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]] || Together the two rows cover the whole line.
+>> [[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]] || Draw one set above the other.
+>> Every number is in at least one row || OR keeps everything that is shaded in either row, so the whole line is covered.
 @@mcq Common mistake
 What is the solution of "$x \ge 7$ and $x \le 7$"?
 * $x = 7$ only :: 7 makes both true, and it is the only number that does.
 - No solution :: Test $x = 7$. Both signs include equality.
 - All real numbers :: That would be the answer for OR.
 - All real numbers except 7 :: That is "$x > 7$ or $x < 7$".
->> $7 \ge 7$ and $7 \le 7$ are both true || Test the shared number.
+>> $7 \ge 7$ and $7 \le 7$ are both true || Test the shared number. It works in both.
+>> $x = 8$ fails $x \le 7$, and $x = 6$ fails $x \ge 7$ || Any other number fails one of them, so $x = 7$ is the only solution.
 @@mcq Key idea
 Which is the simplest way to write "$x > 2$ and $x > 6$"?
 * $x > 6$ :: A number above 6 is always above 2 as well, so only the stricter condition matters.
 - $x > 2$ :: 4 is above 2 but not above 6, so it fails the second condition.
 - $2 < x < 6$ :: Both signs point the same way, so the solution is not the part between.
 - No solution :: $x = 10$ makes both true.
->> [[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]] || The overlap is the smaller set.
+>> [[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]] || Draw both sets. Both arrows point right.
+>> $x > 6$ || AND keeps the overlap. Every number above $6$ is also above $2$, so the overlap is the smaller set.
 @@frq Basic | Spot the special case
 Write the solution of each compound inequality in its simplest form.
 (a) [1] $x > 8$ and $x < 3$
->> No number is above 8 and below 3. || The sets don't overlap. || 1
+>> No solution || No number is above $8$ and below $3$, so the two sets do not overlap. || A1
 = No solution
 (b) [1] $x > -4$ or $x \le 0$
->> The two sets cover the whole line. || Every number is in at least one of them. || 1
+>> All real numbers || Numbers above $-4$ and numbers up to $0$ cover the whole line together. || A1
 = All real numbers
 (c) [1] $x < 5$ and $x < -1$
->> The stricter condition is $x < -1$. || Both arrows point left. || 1
+>> $x < -1$ || Both arrows point left. AND keeps the smaller set, because every number below $-1$ is also below $5$. || A1
 = $x < -1$
 @@frq On-level | Solve, then decide
 (a) [3] Solve $4x + 1 \le -7$ and $6 - x < 3$.
->> $x \le -2$ || Subtract 1 and divide by 4. || 1
->> $x > 3$ || Subtract 6, then multiply by $-1$ and flip. || 1
->> The sets do not overlap. || AND needs both. || 1
+>> $4x \le -8$, so $x \le -2$ || Solve the first one: subtract $1$, then divide by $4$. || A1
+>> $-x < -3$, so $x > 3$ || Solve the second one: subtract $6$, then multiply by $-1$ and flip. || A1
+>> [[nl -6 7 | x ≤ -2: (-oo,-2] | x > 3: (3,oo) | AND: none]] No solution || AND needs an overlap, and there is none. || A1
 = No solution
 (b) [3] Solve $5 - 2x > 1$ or $3x + 2 \ge -1$.
->> $x < 2$ || Subtract 5, divide by $-2$ and flip. || 1
->> $x \ge -1$ || Subtract 2 and divide by 3. || 1
->> Together they cover every number. || OR keeps everything shaded. || 1
+>> $-2x > -4$, so $x < 2$ || Solve the first one: subtract $5$, then divide by $-2$ and flip. || A1
+>> $3x \ge -3$, so $x \ge -1$ || Solve the second one: subtract $2$, then divide by $3$. || A1
+>> [[nl -5 6 | x < 2: (-oo,2) | x ≥ -1: [-1,oo) | OR: (-oo,oo)]] All real numbers || OR keeps everything shaded, and the two rows cover the whole line. || A1
 = All real numbers
 @@frq Advanced | Choose the number
 In each statement, $k$ is a constant.
 (a) [2] For which values of $k$ does "$x > k$ and $x < 4$" have no solution?
->> There is an overlap only when $k < 4$. || Picture sliding $k$ to the right. || 1
->> At $k = 4$ the statement is $x > 4$ and $x < 4$, which has no solution. || Test the endpoint. || 1
+>> Overlap only when $k < 4$, so no overlap when $k > 4$ || Picture sliding $k$ to the right until it passes $4$. || M1
+>> $k = 4$: $\; x > 4$ and $x < 4$ has no solution, so $k \ge 4$ || Test the endpoint. It is included. || A1
 = $k \ge 4$
 (b) [2] For which values of $k$ is every real number a solution of "$x \ge k$ or $x < 4$"?
->> There is a gap only when $k > 4$. || The gap would run from 4 up to $k$. || 1
->> At $k = 4$ the statement is $x \ge 4$ or $x < 4$, which covers everything. || Test the endpoint. || 1
+>> Gap from $4$ to $k$ only when $k > 4$ || Picture the two sets. They leave a gap when $k$ is to the right of $4$. || M1
+>> $k = 4$: $\; x \ge 4$ or $x < 4$ covers everything, so $k \le 4$ || Test the endpoint. It is included. || A1
 = $k \le 4$
 (c) [2] For which value of $k$ does "$2x + 1 \ge k$ and $x \le 4$" have exactly one solution?
->> $x \ge \dfrac{k - 1}{2}$, and the two endpoints must both be 4. || Then only $x = 4$ works. || 1
->> $\dfrac{k-1}{2} = 4$ || Solve for $k$. || 1
+>> $x \ge \dfrac{k - 1}{2}$ and $x \le 4$ || Solve the first one for $x$: subtract $1$, then divide by $2$. || M1
+>> $\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$ || There is exactly one solution when both endpoints are the same number, $4$. || A1
 = $k = 9$
 
 @@page 11 | Absolute value equations | 1.17 | 4 | Absolute value equations
@@ -983,62 +1089,74 @@ What does $|x - 5| = 3$ say in words?
 - $x$ is 5 units away from 3 :: The number being subtracted is the center, and the other side is the distance.
 - $x$ is 3 units away from $-5$ :: That would be $|x + 5| = 3$.
 - $x$ is 3 more than 5 :: That gives only $x = 8$. It misses the number on the other side of 5.
->> $x = 8$ or $x = 2$ || Go 3 to the right of 5 and 3 to the left of 5.
+>> $|x - a|$ is the distance from $x$ to $a$ || Compare with $|x - 5|$, so $a = 5$.
+>> $|x - 5| = 3$: $x$ is $3$ units away from $5$ || Say the equation in words.
+>> $5 + 3 = 8$ and $5 - 3 = 2$ || Go $3$ units each way to find both solutions.
 @@mcq First step
 What should you do first to solve $4|x - 2| + 1 = 13$?
 * Subtract 1 from both sides :: This starts to get the absolute value alone. Dividing by 4 comes next.
 - Write $4(x - 2) + 1 = -13$ as a second case :: You can only split once the absolute value is alone.
 - Expand to get $|4x - 8|$ :: This is possible because 4 is positive, but the $+1$ would still be in the way.
 - Add 2 to both sides :: The 2 is inside the absolute value, so it can't be moved yet.
->> $|x - 2| = 3$ || Subtract 1 and divide by 4.
->> $x = 5$ or $x = -1$ || Then split.
+>> $4|x - 2| = 12$ || Subtract $1$ from both sides. The aim is to get the absolute value alone.
+>> $|x - 2| = 3$ || Divide both sides by $4$.
+>> $x - 2 = 3$ or $x - 2 = -3$ || Now write the two cases.
+>> $x = 5$ or $x = -1$ || Add $2$ in each case.
 @@mcq Common mistake
 A student solves $|2x + 1| = 9$ and writes $x = 4$ or $x = -4$. What went wrong?
 * The second case should be $2x + 1 = -9$ :: The two cases make the inside opposite, not the final answers. This gives $x = -5$.
 - The first case should give $x = 5$ :: $2(4) + 1 = 9$, so $x = 4$ is correct.
 - There should be only one solution :: 9 is positive, so there are two.
 - Nothing, both answers are correct :: Check $x = -4$: $|2(-4) + 1| = 7$, not 9.
->> $2x + 1 = 9$ or $2x + 1 = -9$ || Set the whole inside to 9 or $-9$.
->> $x = 4$ or $x = -5$ || Solve each case.
+>> $2x + 1 = 9$ or $2x + 1 = -9$ || The whole **inside** is $9$ or $-9$.
+>> $2x = 8$ or $2x = -10$ || Subtract $1$ in each case.
+>> $x = 4$ or $x = -5$ || Divide by $2$. The two answers are not opposites.
 @@mcq Key idea
 Which equation has the solutions $x = -1$ and $x = 7$?
 * $|x - 3| = 4$ :: 3 is halfway between $-1$ and 7, and each is 4 away from it.
 - $|x + 3| = 4$ :: This is centered at $-3$. Its solutions are 1 and $-7$.
 - $|x - 4| = 3$ :: The center and the distance are swapped. Its solutions are 7 and 1.
 - $|x - 7| = 1$ :: Its solutions are 6 and 8, the numbers 1 away from 7.
->> Center: $\frac{-1 + 7}{2} = 3$. Distance: $7 - 3 = 4$. || Find the midpoint first.
+>> Center: $\frac{-1 + 7}{2} = 3$ || The center is halfway between the two solutions.
+>> Distance: $7 - 3 = 4$ || Find how far each solution is from the center.
+>> $|x - 3| = 4$ || Use $|x - \text{center}| = \text{distance}$.
 @@frq Basic | Two solutions
 Solve each equation.
 (a) [2] $|x + 4| = 10$
->> $x + 4 = 10$ or $x + 4 = -10$ || Write two cases. || 1
->> $x = 6$ or $x = -14$ || Subtract 4 in each. || 1
+# Method 1: Two cases
+>> $x + 4 = 10$ or $x + 4 = -10$ || If $|A| = c$, then $A = c$ or $A = -c$. || M1
+>> $x = 6$ or $x = -14$ || Subtract $4$ in each case. || A1
+# Method 2: Distance
+>> $|x - (-4)| = 10$, so $x$ is $10$ units from $-4$ || Write the inside as a subtraction to see the center. || M1
+>> $x = -4 + 10 = 6$ or $x = -4 - 10 = -14$ || Go $10$ units each way. || A1
 = $x = 6$ or $x = -14$
 (b) [3] $3|x| - 5 = 16$
->> $3|x| = 21$ || Add 5. || 1
->> $|x| = 7$ || Divide by 3. || 1
->> $x = 7$ or $x = -7$ || Two numbers are 7 away from zero. || 1
+>> $3|x| = 21$ || Add $5$ to both sides. || M1
+>> $|x| = 7$ || Divide both sides by $3$. Now the absolute value is alone. || A1
+>> $x = 7$ or $x = -7$ || Two numbers are $7$ units away from zero. || A1
 = $x = 7$ or $x = -7$
 @@frq On-level | Isolate first
 (a) [4] Solve $5 - 2|3x - 1| = -9$.
->> $-2|3x - 1| = -14$ || Subtract 5. || 1
->> $|3x - 1| = 7$ || Divide by $-2$. || 1
->> $3x - 1 = 7$ or $3x - 1 = -7$ || Write two cases. || 1
->> $x = \dfrac{8}{3}$ or $x = -2$ || Solve each one. || 1
+>> $-2|3x - 1| = -14$ || Subtract $5$ from both sides. || M1
+>> $|3x - 1| = 7$ || Divide both sides by $-2$. || A1
+>> $3x - 1 = 7$ or $3x - 1 = -7$ || Write the two cases. || M1
+>> $3x = 8$ or $3x = -6$, so $x = \dfrac{8}{3}$ or $x = -2$ || Add $1$ in each case, then divide by $3$. || A1
+!> Check $x = -2$: $\; 5 - 2|-7| = 5 - 14 = -9$.
 = $x = \dfrac{8}{3}$ or $x = -2$
 @@frq Advanced | Build the equation
 A machine fills bags of rice. Each bag should hold $5$ kg, and the heaviest and lightest bags it accepts are both $0.08$ kg from that.
 (a) [2] Write an absolute value equation for the heaviest and lightest masses, $m$.
->> The center is 5 and the distance is 0.08. || Compare with $|m - \text{center}| = \text{distance}$. || 1
->> $|m - 5| = 0.08$ || Put them in place. || 1
+>> Center $5$, distance $0.08$ || Both masses are the same distance from $5$ kg. || M1
+>> $|m - 5| = 0.08$ || Use $|m - \text{center}| = \text{distance}$. || A1
 = $|m - 5| = 0.08$
 (b) [2] Solve your equation.
->> $m - 5 = 0.08$ or $m - 5 = -0.08$ || Write two cases. || 1
->> $m = 5.08$ or $m = 4.92$ || Add 5 in each. || 1
+>> $m - 5 = 0.08$ or $m - 5 = -0.08$ || Write the two cases. || M1
+>> $m = 5.08$ kg or $m = 4.92$ kg || Add $5$ in each case. || A1
 = $4.92$ kg and $5.08$ kg
 (c) [3] A second machine accepts bags from $1.85$ kg to $2.05$ kg. Write an absolute value equation whose solutions are these two masses.
->> $\dfrac{1.85 + 2.05}{2} = 1.95$ || The center is halfway between them. || 1
->> $2.05 - 1.95 = 0.10$ || The distance from the center to either end. || 1
->> $|m - 1.95| = 0.1$ || Put them in place. || 1
+>> Center: $\dfrac{1.85 + 2.05}{2} = \dfrac{3.90}{2} = 1.95$ || The center is halfway between the two masses. || M1
+>> Distance: $2.05 - 1.95 = 0.10$ || Subtract the center from the larger mass. || A1
+>> $|m - 1.95| = 0.1$ || Use $|m - \text{center}| = \text{distance}$. || A1
 = $|m - 1.95| = 0.1$
 
 @@page 12 | Extraneous solutions and special cases | 1.18, 1.19 | 11 | Absolute value equations
@@ -1083,56 +1201,61 @@ What is an extraneous solution?
 - Any negative answer :: Negative answers are often correct. Only the check decides.
 - An answer caused by an arithmetic mistake :: It can appear even when every step is right.
 - The second of two answers :: Either one, both or neither may fail the check.
->> Substitute each answer into the original equation. || An extraneous solution makes the two sides different.
+>> Correct algebra can give extra answers || Splitting into two cases does not use the fact that an absolute value is never negative.
+>> Substitute each answer into the **original** equation || If the two sides are different, the answer is extraneous. Reject it.
 @@mcq First step
 What should you notice first about $|4x + 7| = -2$?
 * An absolute value can't be negative :: The left side is a distance, so there is no solution and no need to solve further.
 - It splits into $4x + 7 = 2$ and $4x + 7 = -2$ :: Splitting only makes sense when the other side is zero or positive.
 - The $-2$ can be changed to 2 :: That makes a different equation.
 - Its only solution is $x = -\frac{9}{4}$ :: Check it: the inside is $-2$, but $|-2| = 2$, not $-2$.
->> $|4x+7| \ge 0 > -2$ || The two sides can never be equal.
+>> $|4x + 7| \ge 0$ for every $x$ || An absolute value is a distance, so it is never negative.
+>> $0 > -2$ || The right side is negative, so the two sides can never be equal. There is no solution.
 @@mcq Key idea
 For which value of $k$ does $|x - 6| = k$ have exactly one solution?
 * $k = 0$ :: Only $x = 6$ is a distance of 0 from 6.
 - $k = 6$ :: This gives two solutions, 12 and 0.
 - $k = 1$ :: This gives two solutions, 7 and 5.
 - $k = -6$ :: A distance can't be negative, so this gives none.
->> $x - 6 = 0$ || Both cases become the same equation.
+>> $x - 6 = k$ or $x - 6 = -k$ || Write the two cases.
+>> $k = -k$ only when $k = 0$ || There is one solution when both cases are the same equation.
+>> $x - 6 = 0$, so $x = 6$ || This is the one solution.
 @@mcq Conclusion
 The two cases of $|x + 2| = 3x$ give $x = 1$ and $x = -\frac{1}{2}$. What is the solution?
 * $x = 1$ only :: When $x = -\frac{1}{2}$, the right side is negative, but an absolute value can't be.
 - Both values :: Substitute $x = -\frac{1}{2}$: the left side is $\frac{3}{2}$ but the right side is $-\frac{3}{2}$.
 - $x = -\frac{1}{2}$ only :: Substitute both. Only $x = 1$ gives $3 = 3$.
 - No solution :: Substitute $x = 1$: $|3| = 3$ and $3(1) = 3$.
->> $x = 1$: $3 = 3$. $x = -\frac{1}{2}$: $\frac{3}{2} \ne -\frac{3}{2}$. || Check both in the original.
+>> $x = 1$: $\; |1 + 2| = 3$ and $3(1) = 3$ || Check in the original equation. The sides are equal, so keep it.
+>> $x = -\frac{1}{2}$: $\; |-\frac{1}{2} + 2| = \frac{3}{2}$ but $3(-\frac{1}{2}) = -\frac{3}{2}$ || The sides are different, so reject it.
 @@frq Basic | How many solutions?
 State the number of solutions, then find any that exist.
 (a) [2] $|x + 9| = 0$
->> Exactly one || The distance is zero. || 1
->> $x + 9 = 0$ || Solve. || 1
+>> $x + 9 = 0$ || Only $0$ has the absolute value $0$, so there is just one case. || M1
+>> One solution, $x = -9$ || Subtract $9$ from both sides. || A1
 = One solution, $x = -9$
 (b) [2] $|3x| + 6 = 2$
->> $|3x| = -4$ || Subtract 6. || 1
->> A distance can't be negative. || So nothing works. || 1
+>> $|3x| = -4$ || Subtract $6$ from both sides to get the absolute value alone. || M1
+>> No solution || An absolute value is a distance, so it cannot be negative. Do not split into cases. || A1
 = No solution
 @@frq On-level | Solve and check
 (a) [5] Solve $|2x + 3| = x + 6$. Check each answer.
->> $2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$ || Write two cases. || 1
->> $x = 3$ || From the first case. || 1
->> $3x = -9$, so $x = -3$ || From the second case. || 1
->> $x = 3$: $|9| = 9$ and $3 + 6 = 9$ || It works. || 1
->> $x = -3$: $|-3| = 3$ and $-3 + 6 = 3$ || It works too, so neither answer is extraneous. || 1
+>> $2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$ || Write the two cases. The second uses the opposite of the **whole** right side. || M1
+>> $x = 3$ || First case: subtract $x$ and $3$ from both sides. || A1
+>> $2x + 3 = -x - 6$, so $3x = -9$ and $x = -3$ || Second case: expand, then add $x$, subtract $3$ and divide by $3$. || A1
+>> $x = 3$: $\; |9| = 9$ and $3 + 6 = 9$. $\quad x = -3$: $\; |-3| = 3$ and $-3 + 6 = 3$ || Check both in the original equation. || M1
+>> $x = 3$ or $x = -3$ || Both work, so neither is extraneous. || A1
 = $x = 3$ or $x = -3$
 @@frq Advanced | When does it fail?
 (a) [4] Solve $|x - 4| = 3x + 2$.
->> $x - 4 = 3x + 2$ gives $x = -3$ || First case. || 1
->> $x - 4 = -(3x + 2)$ gives $x = \dfrac{1}{2}$ || Second case. || 1
->> $x = -3$: $7 \ne -7$, so reject it. || The right side is negative. || 1
->> $x = \dfrac{1}{2}$: $\dfrac{7}{2} = \dfrac{7}{2}$, so keep it. || Both sides match. || 1
+>> $x - 4 = 3x + 2$, so $-6 = 2x$ and $x = -3$ || First case: subtract $x$ and $2$ from both sides, then divide by $2$. || M1
+>> $x - 4 = -3x - 2$, so $4x = 2$ and $x = \dfrac{1}{2}$ || Second case: use $-(3x + 2)$. Add $3x$ and $4$, then divide by $4$. || A1
+>> $x = -3$: $\; |-7| = 7$ but $3(-3) + 2 = -7$ || Check. The sides are different, so reject $x = -3$. || M1
+>> $x = \dfrac{1}{2}$: $\; \left|-\dfrac{7}{2}\right| = \dfrac{7}{2}$ and $\dfrac{3}{2} + 2 = \dfrac{7}{2}$, so $x = \dfrac{1}{2}$ || Check. The sides are equal, so keep it. || A1
 = $x = \dfrac{1}{2}$
 (b) [2] Explain why any solution of this equation must satisfy $x \ge -\dfrac{2}{3}$.
->> The left side is a distance, so $3x + 2 \ge 0$. || The two sides are equal, so neither can be negative. || 1
->> $x \ge -\dfrac{2}{3}$ || Solve the inequality. || 1
+>> $|x - 4| \ge 0$, so $3x + 2 \ge 0$ || The two sides are equal, so the right side cannot be negative. || R1
+>> $3x \ge -2$, so $x \ge -\dfrac{2}{3}$ || Subtract $2$, then divide by $3$. || A1
 = $3x + 2$ can't be negative, so $x \ge -\dfrac{2}{3}$
 
 @@page 13 | Absolute value inequalities | 1.20, 1.21 | 9, 11 | Absolute value inequalities
@@ -1181,59 +1304,66 @@ Which statement matches $|x - 2| < 5$?
 - $x$ is less than 2 away from 5 :: The number being subtracted is the center, so the center is 2.
 - $x$ is more than 5 away from 2 :: That is $|x - 2| > 5$.
 - $x$ is less than 7 :: That is only half of it. $x$ must also be greater than $-3$.
->> $-5 < x - 2 < 5$, so $-3 < x < 7$ || Less than means the part between.
+>> $|x - 2|$ is the distance from $x$ to $2$ || Say the inequality in words: this distance is less than $5$.
+>> $-5 < x - 2 < 5$ || "Less than" means the part between, so use AND.
+>> $-3 < x < 7$ || Add $2$ to all three parts.
 @@mcq First step
 How should $|3x + 1| \ge 8$ be rewritten?
 * $3x + 1 \le -8$ or $3x + 1 \ge 8$ :: At least 8 away from zero means far out on either side.
 - $-8 \le 3x + 1 \le 8$ :: That is for "less than or equal to 8 away".
 - $3x + 1 \ge 8$ or $3x + 1 \ge -8$ :: The sign has to flip in the negative case, because those numbers lie to the left.
 - $3x \ge 7$ :: This keeps only the right-hand piece.
->> $x \le -3$ or $x \ge \frac{7}{3}$ || Solve each piece.
+>> $|A| \ge c$ gives $A \le -c$ or $A \ge c$ || "At least $8$ from zero" means far out on either side, so use OR.
+>> $3x + 1 \le -8$ or $3x + 1 \ge 8$ || Use $A = 3x + 1$ and $c = 8$.
+>> $x \le -3$ or $x \ge \frac{7}{3}$ || Subtract $1$, then divide by $3$ in each piece.
 @@mcq Common mistake
 A student solves $4 - |x| \ge 1$ and concludes that the solution is an OR, because the sign is $\ge$. What did they miss?
 * Isolating $|x|$ flips the sign to $|x| \le 3$ :: Dividing by $-1$ turns it into "less than", which is an AND.
 - $|x|$ can never be more than 1 :: $|x|$ can be any number that isn't negative.
 - OR is only used with $>$, not with $\ge$ :: Both $>$ and $\ge$ give an OR, once the absolute value is alone.
 - Nothing, OR is right :: Test $x = 10$: $4 - 10 = -6$, which is not at least 1.
->> $-|x| \ge -3$ || Subtract 4.
->> $|x| \le 3$, so $-3 \le x \le 3$ || Divide by $-1$ and flip.
+>> $-|x| \ge -3$ || Get the absolute value alone first: subtract $4$ from both sides.
+>> $|x| \le 3$ || Divide by $-1$ and flip the sign. Now it is "less than".
+>> $-3 \le x \le 3$ || "Less than" means AND.
 @@mcq Conclusion
 The solution of an absolute value inequality is $(-\infty, -4) \cup (10, \infty)$. Which inequality is it?
 * $|x - 3| > 7$ :: The center is halfway between $-4$ and 10, and both ends are 7 away.
 - $|x - 3| < 7$ :: This gives the part between $-4$ and 10.
 - $|x + 3| > 7$ :: This is centered at $-3$, so its endpoints are $-10$ and 4.
 - $|x - 7| > 3$ :: The center and the distance are swapped. Its endpoints are 4 and 10.
->> Center: $\frac{-4 + 10}{2} = 3$. Distance: $10 - 3 = 7$. || Two outer pieces mean "greater than".
+>> Center: $\frac{-4 + 10}{2} = 3$ || The center is halfway between the two ends.
+>> Distance: $10 - 3 = 7$ || Find how far each end is from the center.
+>> $|x - 3| > 7$ || There are two outer pieces, so the distance is "greater than". The ends are not included.
 @@frq Basic | Between or outside
 Solve each inequality. Give your answers as intervals.
 (a) [3] $|x - 6| < 2$
->> $-2 < x - 6 < 2$ || Less than means AND. || 1
->> $4 < x < 8$ || Add 6 to all three parts. || 1
->> $(4, 8)$ || Neither end is included. || 1
+>> $-2 < x - 6 < 2$ || $|A| < c$ means $-c < A < c$. || M1
+>> $4 < x < 8$ || Add $6$ to all three parts. || A1
+>> $(4, 8)$ || Neither end is included, so use round brackets. || A1
 = $(4, 8)$
 (b) [3] $|x + 3| \ge 5$
->> $x + 3 \le -5$ or $x + 3 \ge 5$ || Greater than means OR. || 1
->> $x \le -8$ or $x \ge 2$ || Subtract 3 in each. || 1
->> $(-\infty, -8] \cup [2, \infty)$ || Both ends are included. || 1
+>> $x + 3 \le -5$ or $x + 3 \ge 5$ || $|A| \ge c$ means $A \le -c$ or $A \ge c$. || M1
+>> $x \le -8$ or $x \ge 2$ || Subtract $3$ in each. || A1
+>> $(-\infty, -8] \cup [2, \infty)$ || Both ends are included, so use square brackets there. || A1
 = $(-\infty, -8] \cup [2, \infty)$
 @@frq On-level | Isolate, then choose
 (a) [5] Solve $9 - 2|x + 4| > -1$. Show the solution on a number line.
->> $-2|x + 4| > -10$ || Subtract 9. || 1
->> $|x + 4| < 5$ || Divide by $-2$ and flip. || 1
->> $-5 < x + 4 < 5$ || Now it is "less than", so use AND. || 1
->> $-9 < x < 1$ || Subtract 4 from all three parts. || 1
->> [[nl -12 4 2 | (-9,1)]] || Open circles at both ends. || 1
+>> $-2|x + 4| > -10$ || Subtract $9$ from both sides. || M1
+>> $|x + 4| < 5$ || Divide by $-2$ and flip the sign. || A1
+>> $-5 < x + 4 < 5$ || Now it is "less than", so use AND. || M1
+>> $-9 < x < 1$, or $(-9, 1)$ || Subtract $4$ from all three parts. || A1
+>> [[nl -12 4 2 | (-9,1)]] || Draw open circles at both ends and shade between them. || A1
 = $(-9, 1)$
 @@frq Advanced | Two conditions at once
 (a) [4] Find all $x$ for which $1 < |x - 2| \le 5$. Give your answer as intervals.
->> $|x - 2| \le 5$ gives $-3 \le x \le 7$ || Up to 5 away from 2. || 1
->> $|x - 2| > 1$ gives $x < 1$ or $x > 3$ || More than 1 away from 2. || 1
->> [[nl -5 9 | [-3,1) U (3,7]]] || Keep the numbers that satisfy both. || 1
->> $[-3, 1) \cup (3, 7]$ || Write both pieces. || 1
+>> $|x - 2| \le 5$: $\; -5 \le x - 2 \le 5$, so $-3 \le x \le 7$ || Split the statement in two. This part means "up to $5$ away from $2$". || A1
+>> $|x - 2| > 1$: $\; x - 2 < -1$ or $x - 2 > 1$, so $x < 1$ or $x > 3$ || This part means "more than $1$ away from $2$". || A1
+>> [[nl -5 9 | up to 5 away: [-3,7] | over 1 away: (-oo,1) U (3,oo) | both: [-3,1) U (3,7]]] || Both conditions must be true, so keep the overlap. || M1
+>> $[-3, 1) \cup (3, 7]$ || Write both pieces. $-3$ and $7$ are included, but $1$ and $3$ are not. || A1
 = $[-3, 1) \cup (3, 7]$
 (b) [2] The solution of $|x - a| \le b$ is $[-1.5, 6.5]$. Find $a$ and $b$.
->> $a = \dfrac{-1.5 + 6.5}{2}$ || $a$ is the center. || 1
->> $b = 6.5 - 2.5$ || $b$ is the distance from the center to an end. || 1
+>> $a = \dfrac{-1.5 + 6.5}{2} = \dfrac{5}{2} = 2.5$ || $a$ is the center, halfway between the ends. || A1
+>> $b = 6.5 - 2.5 = 4$ || $b$ is the distance from the center to an end. || A1
 = $a = 2.5$ and $b = 4$
 
 @@page 14 | Absolute value inequality special cases | 1.22 | 10, 13 | Absolute value inequalities
@@ -1274,62 +1404,65 @@ What should you do first with $|x + 8| - 5 < -9$?
 - Say there is no solution because of the $-9$ :: The conclusion is right here, but only after isolating. For $|x| - 5 < -1$ the same shortcut would be wrong.
 - Write $-9 < x + 8 < 9$ :: The absolute value isn't alone yet, and the right side is negative.
 - Flip the sign :: Nothing has been multiplied or divided by a negative number.
->> $|x + 8| < -4$ || Add 5.
->> No solution || A distance can't be below $-4$.
+>> $|x + 8| < -4$ || Get the absolute value alone: add $5$ to both sides.
+>> $|x + 8| \ge 0$, so it is never below $-4$ || A distance is never negative. There is no solution.
 @@mcq Key idea
 Which inequality is true for every real number?
 * $|x - 9| > -1$ :: Every distance is zero or more, so it is always above $-1$.
 - $|x - 9| > 0$ :: This fails at $x = 9$, where the distance is exactly 0.
 - $|x - 9| < 1$ :: This is only true between 8 and 10.
 - $|x - 9| \le 0$ :: This is only true at $x = 9$.
->> $|x - 9| \ge 0 > -1$ || So it always holds.
+>> $|x - 9| \ge 0$ for every $x$ || An absolute value is a distance.
+>> $0 > -1$, so $|x - 9| > -1$ for every $x$ || Zero or more is always greater than $-1$.
 @@mcq Conclusion
 What is the solution of $|2x - 6| \le 0$?
 * $x = 3$ :: A distance can't be below 0, but it can equal 0. That happens when $2x - 6 = 0$.
 - No solution :: The sign includes equality. Test $x = 3$.
 - All real numbers :: Test $x = 0$: $|-6| = 6$, which is not at most 0.
 - $x \le 3$ :: Test $x = 0$: $|-6| = 6$, which is not at most 0.
->> $2x - 6 = 0$, so $x = 3$ || Only the equality can hold.
+>> $|2x - 6| \ge 0$, so $|2x - 6| \le 0$ needs $|2x - 6| = 0$ || A distance cannot be below $0$. Only the equality can be true.
+>> $2x - 6 = 0$, so $x = 3$ || Add $6$, then divide by $2$.
 @@mcq Common mistake
 A student solves $|x| > -3$ by writing $x < 3$ or $x > -3$, and concludes "all real numbers". Which comment is best?
 * The answer is right, but the rule for splitting needs a positive number :: The clear reason is that $|x|$ is never negative, so it is always above $-3$.
 - The answer is wrong; there is no solution :: Test $x = 0$: $0 > -3$ is true.
 - The answer is wrong; it should be $x > 3$ or $x < -3$ :: That is $|x| > 3$. Test $x = 0$ in the original.
 - The answer is wrong; it should be $x > -3$ :: Test $x = -10$: $|-10| = 10 > -3$ is true, so numbers below $-3$ work too.
->> $|x| \ge 0 > -3$ || One line of reasoning is enough.
+>> $|x| \ge 0 > -3$ for every $x$ || This one line shows that every number is a solution.
+>> $|A| > c$ splits into $A < -c$ or $A > c$ only for positive $c$ || Here $c = -3$, so the rule for splitting does not apply, although it gave the right answer.
 @@frq Basic | Can a distance do that?
 Write the solution of each inequality.
 (a) [1] $|x + 5| < -1$
->> A distance is never below $-1$. || So nothing works. || 1
+>> $|x + 5| \ge 0$, so it is never below $-1$: no solution || A distance is never negative. || A1
 = No solution
 (b) [1] $|4x| \ge -6$
->> A distance is always at least $-6$. || So everything works. || 1
+>> $|4x| \ge 0 > -6$ for every $x$: all real numbers || A distance is always at least $0$, so it is always above $-6$. || A1
 = All real numbers
 (c) [1] $|x - 7| \le 0$
->> $x - 7 = 0$ || Only a distance of exactly 0 works. || 1
+>> $x - 7 = 0$, so $x = 7$ || A distance cannot be below $0$, so it must be exactly $0$. || A1
 = $x = 7$
 @@frq On-level | Isolate, then decide
 (a) [3] Solve $3|x - 2| + 10 \le 4$.
->> $3|x - 2| \le -6$ || Subtract 10. || 1
->> $|x - 2| \le -2$ || Divide by 3. || 1
->> A distance can't be at most $-2$. || Give the reason. || 1
+>> $3|x - 2| \le -6$ || Subtract $10$ from both sides. || M1
+>> $|x - 2| \le -2$ || Divide both sides by $3$. || A1
+>> No solution || A distance is never negative, so it cannot be $-2$ or less. || R1
 = No solution
 (b) [3] Solve $7 - 4|x + 3| < 7$.
->> $-4|x + 3| < 0$ || Subtract 7. || 1
->> $|x + 3| > 0$ || Divide by $-4$ and flip. || 1
->> This is true unless $x + 3 = 0$. || Only a distance of exactly 0 fails. || 1
+>> $-4|x + 3| < 0$ || Subtract $7$ from both sides. || M1
+>> $|x + 3| > 0$ || Divide by $-4$ and flip the sign. || A1
+>> All real numbers except $-3$ || Every distance is greater than $0$, unless $x + 3 = 0$. || A1
 = All real numbers except $-3$
 @@frq Advanced | Control the solution
 Here $k$ is a constant, and the inequality is $|x - 5| + k < 3$.
 (a) [2] For which values of $k$ is there no solution?
->> $|x - 5| < 3 - k$ || Isolate the absolute value. || 1
->> There is no solution when $3 - k \le 0$. || A distance can't be below zero or a negative number. || 1
+>> $|x - 5| < 3 - k$ || Subtract $k$ from both sides. || M1
+>> $3 - k \le 0$, so $k \ge 3$ || A distance cannot be less than $0$ or less than a negative number. || A1
 = $k \ge 3$
 (b) [2] Solve the inequality when $k = -1$.
->> $|x - 5| < 4$ || $3 - (-1) = 4$ || 1
->> $-4 < x - 5 < 4$ || Less than means AND. || 1
+>> $|x - 5| < 3 - (-1)$, so $|x - 5| < 4$ || Substitute $k = -1$. || M1
+>> $-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$ || "Less than" means AND. Add $5$ to all three parts. || A1
 = $(1, 9)$
 (c) [2] Find the value of $k$ for which the solution is $(3, 7)$.
->> The ends are 2 away from the center, 5, so $3 - k = 2$. || Compare with $|x - 5| < 2$. || 1
->> $k = 3 - 2$ || Solve. || 1
+>> Center $5$ and distance $7 - 5 = 2$, so $|x - 5| < 2$ || Write the inequality that has the solution $(3, 7)$. || M1
+>> $3 - k = 2$, so $k = 1$ || Compare with $|x - 5| < 3 - k$. || A1
 = $k = 1$

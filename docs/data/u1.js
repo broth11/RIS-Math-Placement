@@ -57,11 +57,15 @@ window.UNITS.u1={
       },
       {
        "w": "$\\dfrac{3}{4} - \\dfrac{15}{60} = \\dfrac{3}{4} - \\dfrac{1}{4}$",
-       "r": "Multiply, then simplify."
+       "r": "Multiply the tops and the bottoms, then divide $15$ and $60$ by $15$."
       },
       {
-       "w": "$\\dfrac{2}{4}$",
-       "r": "The denominators already match."
+       "w": "$\\dfrac{3 - 1}{4} = \\dfrac{2}{4}$",
+       "r": "The denominators already match, so subtract the tops."
+      },
+      {
+       "w": "$\\dfrac{1}{2}$",
+       "r": "Divide the top and bottom by $2$."
       }
      ],
      "ans": "$\\dfrac{1}{2}$"
@@ -103,12 +107,20 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$12+4(4)^2\\div 8$",
-       "r": "The bracket gives 4."
+       "w": "$12 + 4(4)^2 \\div 8$",
+       "r": "Work inside the brackets first: $9 - 5 = 4$."
       },
       {
-       "w": "$12 + 64 \\div 8 = 12 + 8 = 20$",
-       "r": "Then the exponent, multiply and divide, and finally add."
+       "w": "$12 + 4 \\times 16 \\div 8$",
+       "r": "Next, the exponent: $4^2 = 16$."
+      },
+      {
+       "w": "$12 + 64 \\div 8 = 12 + 8$",
+       "r": "Multiply and divide from left to right."
+      },
+      {
+       "w": "$20$",
+       "r": "Add last."
       }
      ],
      "marks": 1
@@ -142,8 +154,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$-5^2 = -(5 \\times 5) = -25$",
-       "r": "Exponents come before the negative sign."
+       "w": "$-5^2 = -(5^2)$",
+       "r": "There are no brackets, so the exponent belongs only to the $5$."
+      },
+      {
+       "w": "$= -(5 \\times 5) = -25$",
+       "r": "Square first, then make the result negative."
+      },
+      {
+       "w": "$(-5)^2 = (-5) \\times (-5) = 25$",
+       "r": "Compare: with brackets, the whole of $-5$ is squared."
       }
      ],
      "marks": 1
@@ -177,8 +197,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$\\frac{2}{3} + \\frac{1}{5} = \\frac{10}{15} + \\frac{3}{15} = \\frac{13}{15}$",
-       "r": "Only adding and subtracting need a common denominator."
+       "w": "$\\frac{2}{3} + \\frac{1}{5} = \\frac{2 \\times 5}{15} + \\frac{1 \\times 3}{15}$",
+       "r": "Thirds and fifths are different sizes. The lowest common denominator is $15$."
+      },
+      {
+       "w": "$= \\frac{10}{15} + \\frac{3}{15} = \\frac{13}{15}$",
+       "r": "Now add the tops."
+      },
+      {
+       "w": "$\\frac{2}{3} \\times \\frac{1}{5} = \\frac{2}{15}$",
+       "r": "Compare: multiplying needs no common denominator."
       }
      ],
      "marks": 1
@@ -212,8 +240,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$2\\frac{1}{3} = \\frac{7}{3}$, so the reciprocal is $\\frac{3}{7}$",
-       "r": "Check: $\\frac{7}{3} \\times \\frac{3}{7} = 1$."
+       "w": "$2\\frac{1}{3} = \\frac{2 \\times 3 + 1}{3} = \\frac{7}{3}$",
+       "r": "Write the mixed number as one fraction."
+      },
+      {
+       "w": "$\\frac{7}{3}$ becomes $\\frac{3}{7}$",
+       "r": "Swap the top and the bottom."
+      },
+      {
+       "w": "$\\frac{7}{3} \\times \\frac{3}{7} = 1$",
+       "r": "Check: a number times its reciprocal is $1$."
       }
      ],
      "marks": 1
@@ -232,13 +268,16 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$30 - 20 + 2$",
-         "r": "Multiply first.",
-         "m": 1
+         "r": "Multiply before you add or subtract: $4 \\times 5 = 20$.",
+         "m": "M1"
         },
         {
-         "w": "$10 + 2$",
-         "r": "Then work from left to right.",
-         "m": 1
+         "w": "$10 + 2 = 12$",
+         "r": "Then add and subtract from left to right.",
+         "m": "A1"
+        },
+        {
+         "n": "Adding first gives $30 - 22 = 8$, which is wrong. The $2$ is added, not subtracted."
         }
        ],
        "ans": "$12$"
@@ -249,14 +288,14 @@ window.UNITS.u1={
        "text": "$\\dfrac{5}{6} - \\dfrac{3}{8}$",
        "sol": [
         {
-         "w": "$\\dfrac{20}{24} - \\dfrac{9}{24}$",
-         "r": "The lowest common denominator is 24.",
-         "m": 1
+         "w": "$\\dfrac{5 \\times 4}{24} - \\dfrac{3 \\times 3}{24} = \\dfrac{20}{24} - \\dfrac{9}{24}$",
+         "r": "The lowest common multiple of $6$ and $8$ is $24$. Write both fractions with this denominator.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{20-9}{24}$",
-         "r": "Subtract the tops.",
-         "m": 1
+         "w": "$\\dfrac{20 - 9}{24} = \\dfrac{11}{24}$",
+         "r": "Subtract the tops. $11$ and $24$ have no common factor.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{11}{24}$"
@@ -277,19 +316,22 @@ window.UNITS.u1={
        "text": "Evaluate $\\left(\\dfrac{1}{2} + \\dfrac{1}{3}\\right)^2 \\div \\dfrac{5}{9}$. Give a simplified fraction.",
        "sol": [
         {
-         "w": "$\\left(\\dfrac{5}{6}\\right)^2 \\div \\dfrac{5}{9}$",
-         "r": "Add inside the brackets.",
-         "m": 1
+         "w": "$\\dfrac{1}{2} + \\dfrac{1}{3} = \\dfrac{3}{6} + \\dfrac{2}{6} = \\dfrac{5}{6}$",
+         "r": "Work inside the brackets first, with the common denominator $6$.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{25}{36} \\times \\dfrac{9}{5}$",
-         "r": "Square, then multiply by the reciprocal.",
-         "m": 1
+         "w": "$\\left(\\dfrac{5}{6}\\right)^2 \\div \\dfrac{5}{9} = \\dfrac{25}{36} \\times \\dfrac{9}{5}$",
+         "r": "Square the top and the bottom. Then divide by multiplying by the reciprocal.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{225}{180}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= \\dfrac{225}{180} = \\dfrac{5}{4}$",
+         "r": "Multiply, then divide the top and bottom by $45$.",
+         "m": "A1"
+        },
+        {
+         "n": "You can cancel before you multiply: $\\frac{25}{5} = 5$ and $\\frac{9}{36} = \\frac{1}{4}$."
         }
        ],
        "ans": "$\\dfrac{5}{4}$"
@@ -300,14 +342,14 @@ window.UNITS.u1={
        "text": "A student writes $18 \\div 3 \\times 2 = 18 \\div 6 = 3$. Explain the mistake and give the correct value.",
        "sol": [
         {
-         "w": "The student multiplied before dividing. Division and multiplication rank equally, so they are done from left to right.",
-         "r": "Name the rule that was broken.",
-         "m": 1
+         "w": "The student multiplied $3 \\times 2$ before dividing",
+         "r": "Division and multiplication rank equally, so they are done from left to right.",
+         "m": "R1"
         },
         {
-         "w": "$6 \\times 2$",
-         "r": "Divide first because it is further left.",
-         "m": 1
+         "w": "$18 \\div 3 \\times 2 = 6 \\times 2 = 12$",
+         "r": "Divide first, because it is further left.",
+         "m": "A1"
         }
        ],
        "ans": "$12$"
@@ -328,24 +370,50 @@ window.UNITS.u1={
        "text": "Evaluate $\\dfrac{\\frac{3}{4} - \\frac{1}{6}}{2 - \\frac{5}{8}}$. Give a simplified fraction.",
        "sol": [
         {
-         "w": "$\\dfrac{9}{12} - \\dfrac{2}{12} = \\dfrac{7}{12}$",
-         "r": "The bar groups the top, so work it out by itself.",
-         "m": 1
+         "h": "Method 1: Simplify the top and the bottom"
         },
         {
-         "w": "$\\dfrac{16}{8} - \\dfrac{5}{8} = \\dfrac{11}{8}$",
+         "w": "$\\dfrac{3}{4} - \\dfrac{1}{6} = \\dfrac{9}{12} - \\dfrac{2}{12} = \\dfrac{7}{12}$",
+         "r": "The long bar groups the top, so work it out by itself.",
+         "m": "M1"
+        },
+        {
+         "w": "$2 - \\dfrac{5}{8} = \\dfrac{16}{8} - \\dfrac{5}{8} = \\dfrac{11}{8}$",
          "r": "Do the same with the bottom.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{7}{12} \\times \\dfrac{8}{11}$",
-         "r": "The main bar means divide.",
-         "m": 1
+         "w": "$\\dfrac{7}{12} \\div \\dfrac{11}{8} = \\dfrac{7}{12} \\times \\dfrac{8}{11}$",
+         "r": "The long bar means divide, so multiply by the reciprocal.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{56}{132}$",
-         "r": "Simplify by dividing by 4.",
-         "m": 1
+         "w": "$= \\dfrac{56}{132} = \\dfrac{14}{33}$",
+         "r": "Multiply, then divide the top and bottom by $4$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Clear all the small fractions"
+        },
+        {
+         "w": "$\\dfrac{24\\left(\\frac{3}{4} - \\frac{1}{6}\\right)}{24\\left(2 - \\frac{5}{8}\\right)}$",
+         "r": "The lowest common multiple of $4$, $6$ and $8$ is $24$. Multiply the top and the bottom by $24$.",
+         "m": "M1"
+        },
+        {
+         "w": "Top: $18 - 4 = 14$",
+         "r": "Multiply each term of the top by $24$.",
+         "m": "M1"
+        },
+        {
+         "w": "Bottom: $48 - 15 = 33$",
+         "r": "Multiply each term of the bottom by $24$.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac{14}{33}$",
+         "r": "The two numbers have no common factor.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{14}{33}$"
@@ -357,13 +425,13 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$(4 + 6) \\times 3 - 1^2$",
-         "r": "Making the addition happen first gives $10 \\times 3$.",
-         "m": 1
+         "r": "$29$ is $30 - 1$, so you need $30$ before subtracting $1^2$. Brackets make the addition happen first.",
+         "m": "M1"
         },
         {
-         "w": "$30 - 1 = 29$",
-         "r": "Check it.",
-         "m": 1
+         "w": "$10 \\times 3 - 1 = 30 - 1 = 29$",
+         "r": "Check the value.",
+         "m": "A1"
         }
        ],
        "ans": "$(4 + 6) \\times 3 - 1^2$"
@@ -397,11 +465,15 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$\\sqrt{36 \\times 2}$",
-       "r": "4 and 9 also divide 72, but 36 is the largest perfect square that does."
+       "r": "$4$ and $9$ also divide $72$, but $36$ is the largest perfect square that does."
       },
       {
        "w": "$\\sqrt{36} \\times \\sqrt{2}$",
-       "r": "Split the root."
+       "r": "Split the root over the multiplication."
+      },
+      {
+       "w": "$6 \\times \\sqrt{2} = 6\\sqrt{2}$",
+       "r": "$\\sqrt{36} = 6$."
       }
      ],
      "ans": "$6\\sqrt{2}$"
@@ -480,8 +552,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{48} = \\sqrt{16}\\times\\sqrt{3} = 4\\sqrt{3}$",
-       "r": "Use the largest perfect square."
+       "w": "$48 = 16 \\times 3$",
+       "r": "Look for the largest perfect square that divides $48$."
+      },
+      {
+       "w": "$\\sqrt{48} = \\sqrt{16} \\times \\sqrt{3} = 4\\sqrt{3}$",
+       "r": "Split the root, then use $\\sqrt{16} = 4$."
+      },
+      {
+       "w": "$\\sqrt{4 \\times 12} = 2\\sqrt{12} = 2 \\times 2\\sqrt{3}$",
+       "r": "Compare: a smaller square works too, but it needs a second step."
       }
      ],
      "marks": 1
@@ -515,8 +595,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{100} = 10$ and $2 \\times 5 = 10$",
-       "r": "Check both sides with numbers."
+       "w": "$\\sqrt{4 \\times 25} = \\sqrt{100} = 10$",
+       "r": "Work out the left side."
+      },
+      {
+       "w": "$\\sqrt{4} \\times \\sqrt{25} = 2 \\times 5 = 10$",
+       "r": "Work out the right side. The two sides are equal."
+      },
+      {
+       "w": "$\\sqrt{9 + 16} = 5$, but $\\sqrt{9} + \\sqrt{16} = 7$",
+       "r": "Compare: a root does not split over addition."
       }
      ],
      "marks": 1
@@ -550,8 +638,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{8}+\\sqrt{2} = 2\\sqrt{2} + \\sqrt{2} = 3\\sqrt{2}$",
-       "r": "Simplify first, then compare."
+       "w": "$\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$",
+       "r": "Simplify first. Then compare the numbers under the roots."
+      },
+      {
+       "w": "$2\\sqrt{2} + \\sqrt{2} = (2 + 1)\\sqrt{2} = 3\\sqrt{2}$",
+       "r": "Both terms are multiples of $\\sqrt{2}$, so they are like terms."
       }
      ],
      "marks": 1
@@ -585,8 +677,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$49 < 60 < 64$, so $7 < \\sqrt{60} < 8$",
-       "r": "Compare with the nearest perfect squares."
+       "w": "$7^2 = 49$ and $8^2 = 64$",
+       "r": "Find the perfect squares on each side of $60$."
+      },
+      {
+       "w": "$49 < 60 < 64$",
+       "r": "Put them in order."
+      },
+      {
+       "w": "$7 < \\sqrt{60} < 8$",
+       "r": "Take the square root of each part."
       }
      ],
      "marks": 1
@@ -604,14 +704,14 @@ window.UNITS.u1={
        "text": "$\\sqrt{45}$",
        "sol": [
         {
-         "w": "$\\sqrt{9 \\times 5}$",
-         "r": "9 is the largest perfect square that divides 45.",
-         "m": 1
+         "w": "$\\sqrt{45} = \\sqrt{9 \\times 5}$",
+         "r": "$9$ is the largest perfect square that divides $45$.",
+         "m": "M1"
         },
         {
-         "w": "$\\sqrt{9}\\times\\sqrt{5}$",
-         "r": "Split the root.",
-         "m": 1
+         "w": "$= \\sqrt{9} \\times \\sqrt{5} = 3\\sqrt{5}$",
+         "r": "Use $\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}$.",
+         "m": "A1"
         }
        ],
        "ans": "$3\\sqrt{5}$"
@@ -622,14 +722,14 @@ window.UNITS.u1={
        "text": "$\\sqrt[3]{40}$",
        "sol": [
         {
-         "w": "$\\sqrt[3]{8 \\times 5}$",
-         "r": "8 is a perfect cube.",
-         "m": 1
+         "w": "$\\sqrt[3]{40} = \\sqrt[3]{8 \\times 5}$",
+         "r": "For a cube root, look for a perfect cube. $8 = 2^3$ divides $40$.",
+         "m": "M1"
         },
         {
-         "w": "$\\sqrt[3]{8}\\times\\sqrt[3]{5}$",
-         "r": "Split the root.",
-         "m": 1
+         "w": "$= \\sqrt[3]{8} \\times \\sqrt[3]{5} = 2\\sqrt[3]{5}$",
+         "r": "Use $\\sqrt[3]{ab} = \\sqrt[3]{a} \\times \\sqrt[3]{b}$.",
+         "m": "A1"
         }
        ],
        "ans": "$2\\sqrt[3]{5}$"
@@ -650,14 +750,19 @@ window.UNITS.u1={
        "text": "Simplify $\\sqrt{18} + \\sqrt{50} - \\sqrt{8}$.",
        "sol": [
         {
-         "w": "$3\\sqrt{2} + 5\\sqrt{2} - 2\\sqrt{2}$",
-         "r": "Simplify each root. Take one mark off for each wrong term.",
-         "m": 2
+         "w": "$\\sqrt{9 \\times 2} + \\sqrt{25 \\times 2} - \\sqrt{4 \\times 2}$",
+         "r": "Take a perfect square out of each root.",
+         "m": "M1"
         },
         {
-         "w": "$(3 + 5 - 2)\\sqrt{2}$",
-         "r": "Combine like terms.",
-         "m": 1
+         "w": "$= 3\\sqrt{2} + 5\\sqrt{2} - 2\\sqrt{2}$",
+         "r": "Use $\\sqrt{9} = 3$, $\\sqrt{25} = 5$ and $\\sqrt{4} = 2$.",
+         "m": "A1"
+        },
+        {
+         "w": "$= (3 + 5 - 2)\\sqrt{2} = 6\\sqrt{2}$",
+         "r": "All three are multiples of $\\sqrt{2}$, so combine them.",
+         "m": "A1"
         }
        ],
        "ans": "$6\\sqrt{2}$"
@@ -668,14 +773,30 @@ window.UNITS.u1={
        "text": "Simplify $2\\sqrt{3} \\times 5\\sqrt{6}$.",
        "sol": [
         {
-         "w": "$10\\sqrt{18}$",
-         "r": "Multiply the outside numbers, then the inside numbers.",
-         "m": 1
+         "h": "Method 1: Multiply, then simplify"
         },
         {
-         "w": "$10 \\times 3\\sqrt{2}$",
-         "r": "$\\sqrt{18} = 3\\sqrt{2}$",
-         "m": 1
+         "w": "$2 \\times 5 \\times \\sqrt{3 \\times 6} = 10\\sqrt{18}$",
+         "r": "Multiply the numbers outside, then the numbers inside.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 10 \\times \\sqrt{9 \\times 2} = 10 \\times 3\\sqrt{2} = 30\\sqrt{2}$",
+         "r": "Take out the perfect square $9$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Split the root first"
+        },
+        {
+         "w": "$5\\sqrt{6} = 5\\sqrt{3} \\times \\sqrt{2}$, so $2\\sqrt{3} \\times 5\\sqrt{3} \\times \\sqrt{2}$",
+         "r": "Write $\\sqrt{6}$ as $\\sqrt{3} \\times \\sqrt{2}$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 10 \\times 3 \\times \\sqrt{2} = 30\\sqrt{2}$",
+         "r": "Use $\\sqrt{3} \\times \\sqrt{3} = 3$.",
+         "m": "A1"
         }
        ],
        "ans": "$30\\sqrt{2}$"
@@ -696,19 +817,19 @@ window.UNITS.u1={
        "text": "Find the exact difference between their side lengths.",
        "sol": [
         {
-         "w": "Sides: $\\sqrt{98}$ and $\\sqrt{32}$",
-         "r": "The side is the square root of the area.",
-         "m": 1
+         "w": "$A = s^2$, so $s = \\sqrt{A}$: the sides are $\\sqrt{98}$ and $\\sqrt{32}$",
+         "r": "Write the formula for the area of a square, then solve it for the side.",
+         "m": "M1"
         },
         {
-         "w": "$7\\sqrt{2} - 4\\sqrt{2}$",
-         "r": "$98 = 49 \\times 2$ and $32 = 16 \\times 2$.",
-         "m": 1
+         "w": "$\\sqrt{49 \\times 2} = 7\\sqrt{2}$ and $\\sqrt{16 \\times 2} = 4\\sqrt{2}$",
+         "r": "Take the largest perfect square out of each root.",
+         "m": "A1"
         },
         {
-         "w": "$3\\sqrt{2}$",
-         "r": "Combine like terms.",
-         "m": 1
+         "w": "$7\\sqrt{2} - 4\\sqrt{2} = 3\\sqrt{2}$ cm",
+         "r": "Subtract the like terms.",
+         "m": "A1"
         }
        ],
        "ans": "$3\\sqrt{2}$ cm"
@@ -719,14 +840,14 @@ window.UNITS.u1={
        "text": "A third square has a side equal to the sum of the first two sides. Find its exact area.",
        "sol": [
         {
-         "w": "Side: $7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$",
-         "r": "Add the sides, not the areas.",
-         "m": 1
+         "w": "$s = 7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$ cm",
+         "r": "Add the sides. Do not add the areas.",
+         "m": "M1"
         },
         {
-         "w": "$(11\\sqrt{2})^2 = 121 \\times 2$",
-         "r": "Square both parts.",
-         "m": 1
+         "w": "$A = s^2 = (11\\sqrt{2})^2 = 11^2 \\times (\\sqrt{2})^2 = 121 \\times 2 = 242$ cm²",
+         "r": "Square both parts, with $(\\sqrt{2})^2 = 2$.",
+         "m": "A1"
         }
        ],
        "ans": "$242$ cm²"
@@ -848,8 +969,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$1 \\le 7.03 < 10$",
-       "r": "Check the front number and the base."
+       "w": "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+       "r": "Write the definition."
+      },
+      {
+       "w": "$1 \\le 7.03 < 10$ and $-5$ is an integer",
+       "r": "Check both conditions. A negative power is allowed."
       }
      ],
      "marks": 1
@@ -883,8 +1008,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$5 \\times 10^7 + 0.3 \\times 10^7 = 5.3 \\times 10^7$",
-       "r": "Match the powers, then add."
+       "w": "$3 \\times 10^6 = 0.3 \\times 10^7$",
+       "r": "Adding needs the same power of $10$. The power goes up by $1$, so the front number is divided by $10$."
+      },
+      {
+       "w": "$5 \\times 10^7 + 0.3 \\times 10^7 = (5 + 0.3) \\times 10^7$",
+       "r": "Take out the common factor $10^7$."
+      },
+      {
+       "w": "$= 5.3 \\times 10^7$",
+       "r": "Add the front numbers."
       }
      ],
      "marks": 1
@@ -918,8 +1051,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "The figures are 4, 6 and 0.",
-       "r": "Leading zeros don't count, but final zeros after a decimal point do."
+       "w": "$0.00\\mathbf{460}$",
+       "r": "Start counting at the first digit that is not zero, which is $4$."
+      },
+      {
+       "w": "$4$, $6$, $0$: three figures",
+       "r": "The zeros at the front only show the size. The final zero counts, because it is after the decimal point."
       }
      ],
      "marks": 1
@@ -953,8 +1090,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$4 \\times 10^{-3} = 0.004$",
+       "r": "Move the decimal point $3$ places to the left."
+      },
+      {
+       "w": "$9 \\times 10^{-5} = 0.00009$",
+       "r": "Move it $5$ places to the left."
+      },
+      {
        "w": "$0.004 > 0.00009$",
-       "r": "Writing them as decimals confirms it."
+       "r": "The power decides the size, and $-3 > -5$."
       }
      ],
      "marks": 1
@@ -972,9 +1117,9 @@ window.UNITS.u1={
        "text": "Write $0.0000609$ in scientific notation.",
        "sol": [
         {
-         "w": "$6.09 \\times 10^{-5}$",
-         "r": "The decimal point moves 5 places.",
-         "m": 1
+         "w": "$0.0000609 = 6.09 \\times 10^{-5}$",
+         "r": "Move the decimal point $5$ places to the right to get $6.09$, which is between $1$ and $10$. The number is small, so the power is negative.",
+         "m": "A1"
         }
        ],
        "ans": "$6.09 \\times 10^{-5}$"
@@ -985,9 +1130,9 @@ window.UNITS.u1={
        "text": "Write $3.8 \\times 10^4$ as an ordinary number.",
        "sol": [
         {
-         "w": "$38{,}000$",
-         "r": "Move the decimal point 4 places to the right.",
-         "m": 1
+         "w": "$3.8 \\times 10^4 = 3.8 \\times 10{,}000 = 38{,}000$",
+         "r": "Move the decimal point $4$ places to the right.",
+         "m": "A1"
         }
        ],
        "ans": "$38{,}000$"
@@ -998,9 +1143,9 @@ window.UNITS.u1={
        "text": "Round $27{,}486$ to 3 significant figures.",
        "sol": [
         {
-         "w": "$27{,}500$",
-         "r": "The next digit is 8, so the 4 becomes 5.",
-         "m": 1
+         "w": "$\\mathbf{274}86 \\to 27{,}500$",
+         "r": "The third figure is $4$ and the next digit is $8$, so round up. Fill the last two places with zeros.",
+         "m": "A1"
         }
        ],
        "ans": "$27{,}500$"
@@ -1021,14 +1166,14 @@ window.UNITS.u1={
        "text": "$\\dfrac{3 \\times 10^8}{6 \\times 10^{3}}$",
        "sol": [
         {
-         "w": "$0.5 \\times 10^{5}$",
+         "w": "$\\dfrac{3}{6} \\times 10^{8 - 3} = 0.5 \\times 10^5$",
          "r": "Divide the front numbers and subtract the exponents.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$5 \\times 10^{-1} \\times 10^5$",
-         "r": "0.5 is less than 1, so rewrite it.",
-         "m": 1
+         "w": "$= 5 \\times 10^{-1} \\times 10^5 = 5 \\times 10^4$",
+         "r": "$0.5$ is less than $1$, so write it as $5 \\times 10^{-1}$.",
+         "m": "A1"
         }
        ],
        "ans": "$5 \\times 10^4$"
@@ -1039,14 +1184,14 @@ window.UNITS.u1={
        "text": "$6.1 \\times 10^{-3} - 5 \\times 10^{-4}$",
        "sol": [
         {
-         "w": "$6.1 \\times 10^{-3} - 0.5 \\times 10^{-3}$",
-         "r": "Match the powers of 10.",
-         "m": 1
+         "w": "$5 \\times 10^{-4} = 0.5 \\times 10^{-3}$",
+         "r": "Write both numbers with the same power of $10$.",
+         "m": "M1"
         },
         {
-         "w": "$(6.1 - 0.5) \\times 10^{-3}$",
+         "w": "$6.1 \\times 10^{-3} - 0.5 \\times 10^{-3} = (6.1 - 0.5) \\times 10^{-3} = 5.6 \\times 10^{-3}$",
          "r": "Subtract the front numbers.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$5.6 \\times 10^{-3}$"
@@ -1067,9 +1212,14 @@ window.UNITS.u1={
        "text": "Find the thickness of one sheet in centimeters. Give your answer in scientific notation.",
        "sol": [
         {
-         "w": "$\\dfrac{5.2}{5 \\times 10^2} = 1.04 \\times 10^{-2}$",
-         "r": "Divide the thickness by the number of sheets. One mark for the division and one for the form.",
-         "m": 2
+         "w": "$\\dfrac{5.2}{500} = \\dfrac{5.2}{5 \\times 10^2}$",
+         "r": "Divide the thickness of the stack by the number of sheets.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 1.04 \\times 10^{-2}$ cm",
+         "r": "Divide $5.2$ by $5$. Dividing by $10^2$ gives $10^{-2}$.",
+         "m": "A1"
         }
        ],
        "ans": "$1.04 \\times 10^{-2}$ cm"
@@ -1081,18 +1231,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$(2.5 \\times 10^6)(1.04 \\times 10^{-2})$",
-         "r": "Multiply the number of sheets by the thickness of one.",
-         "m": 1
+         "r": "Multiply the number of sheets by the thickness of one sheet.",
+         "m": "M1"
         },
         {
-         "w": "$2.6 \\times 10^4$ cm",
-         "r": "$2.5 \\times 1.04 = 2.6$ and $6 + (-2) = 4$.",
-         "m": 1
+         "w": "$= (2.5 \\times 1.04) \\times 10^{6 + (-2)} = 2.6 \\times 10^4$ cm",
+         "r": "Multiply the front numbers and add the exponents.",
+         "m": "A1"
         },
         {
-         "w": "$2.6 \\times 10^4 \\div 10^2$",
-         "r": "There are $10^2$ centimeters in a meter.",
-         "m": 1
+         "w": "$\\dfrac{2.6 \\times 10^4}{10^2} = 2.6 \\times 10^2$ m, which is $260$ m",
+         "r": "$1$ m $= 100$ cm $= 10^2$ cm, so divide by $10^2$.",
+         "m": "A1"
         }
        ],
        "ans": "$2.6 \\times 10^2$ m, which is $260$ m"
@@ -1164,7 +1314,7 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$6x + 2 = 6x - 5$",
-       "r": "Expand."
+       "r": "Expand the brackets. The number in front multiplies every term."
       },
       {
        "w": "$2 = -5$",
@@ -1247,11 +1397,15 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$4x + 12 = 7x - 6$",
-       "r": "Expand."
+       "r": "Expand. The $4$ multiplies both $x$ and $3$."
+      },
+      {
+       "w": "$12 = 3x - 6$",
+       "r": "Subtract $4x$ from both sides."
       },
       {
        "w": "$18 = 3x$, so $x = 6$",
-       "r": "Subtract $4x$ and add 6."
+       "r": "Add $6$ to both sides, then divide by $3$."
       }
      ],
      "marks": 1
@@ -1285,8 +1439,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$7 = 7$ is true for every $x$.",
-       "r": "A true statement means all real numbers."
+       "w": "$7 = 7$ is true, and there is no $x$ in it",
+       "r": "The statement does not depend on $x$."
+      },
+      {
+       "w": "Every real number is a solution",
+       "r": "For example, $2(x + 3) + 1 = 2x + 7$ leads to $7 = 7$, and it is true for any $x$ you try."
       }
      ],
      "marks": 1
@@ -1320,8 +1478,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$5 = -1$ is false",
-       "r": "Subtracting $2x$ from both sides gives the same conclusion."
+       "w": "$2x + 5 = 2x - 1$ asks where the two lines meet",
+       "r": "The solution is the $x$-value where the heights are equal. Parallel lines never meet."
+      },
+      {
+       "w": "$5 = -1$, which is false",
+       "r": "Check with algebra: subtract $2x$ from both sides."
       }
      ],
      "marks": 1
@@ -1355,12 +1517,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$9 - 2x + 8 = 3$",
-       "r": "Expand with the correct sign."
+       "w": "$9 - 2(x) - 2(-4) = 9 - 2x + 8$",
+       "r": "The $-2$ multiplies both terms, and $-2 \\times (-4) = +8$."
+      },
+      {
+       "w": "$17 - 2x = 3$",
+       "r": "Combine $9 + 8$."
       },
       {
        "w": "$-2x = -14$, so $x = 7$",
-       "r": "Then solve."
+       "r": "Subtract $17$ from both sides, then divide by $-2$."
       }
      ],
      "marks": 1
@@ -1378,14 +1544,22 @@ window.UNITS.u1={
        "text": "$7x - 5 = 3x + 19$",
        "sol": [
         {
-         "w": "$4x = 24$",
-         "r": "Subtract $3x$ and add 5.",
-         "m": 1
+         "w": "$4x - 5 = 19$",
+         "r": "Subtract $3x$ from both sides.",
+         "m": ""
         },
         {
-         "w": "$x = 24 \\div 4$",
-         "r": "Divide by 4.",
-         "m": 1
+         "w": "$4x = 24$",
+         "r": "Add $5$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{24}{4} = 6$",
+         "r": "Divide both sides by $4$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $7(6) - 5 = 37$ and $3(6) + 19 = 37$."
         }
        ],
        "ans": "$x = 6$"
@@ -1397,13 +1571,21 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$3x + 12 = 5x$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Expand. The $3$ multiplies both terms.",
+         "m": "M1"
         },
         {
          "w": "$12 = 2x$",
-         "r": "Subtract $3x$.",
-         "m": 1
+         "r": "Subtract $3x$ from both sides.",
+         "m": ""
+        },
+        {
+         "w": "$x = 6$",
+         "r": "Divide both sides by $2$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $3(6 + 4) = 30$ and $5(6) = 30$."
         }
        ],
        "ans": "$x = 6$"
@@ -1425,18 +1607,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$8x - 4 - 3x = 5x + 6$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Expand the brackets.",
+         "m": "M1"
         },
         {
          "w": "$5x - 4 = 5x + 6$",
-         "r": "Combine like terms.",
-         "m": 1
+         "r": "Combine $8x - 3x$.",
+         "m": "A1"
         },
         {
-         "w": "$-4 = 6$",
-         "r": "This is false.",
-         "m": 1
+         "w": "$-4 = 6$, which is false, so there is no solution",
+         "r": "Subtract $5x$ from both sides. The $x$-terms cancel.",
+         "m": "A1"
         }
        ],
        "ans": "No solution"
@@ -1448,18 +1630,23 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$6 - 2x + 2 = 8 - 5x$",
-         "r": "Expand. Be careful with the signs.",
-         "m": 1
+         "r": "Expand. $-2 \\times (-1) = +2$.",
+         "m": "M1"
         },
         {
          "w": "$8 - 2x = 8 - 5x$",
-         "r": "Combine like terms.",
-         "m": 1
+         "r": "Combine $6 + 2$.",
+         "m": ""
         },
         {
          "w": "$3x = 0$",
-         "r": "Zero is an ordinary solution.",
-         "m": 1
+         "r": "Add $5x$ to both sides, then subtract $8$.",
+         "m": "A1"
+        },
+        {
+         "w": "One solution, $x = 0$",
+         "r": "Divide by $3$. Zero is an ordinary solution.",
+         "m": "A1"
         }
        ],
        "ans": "One solution, $x = 0$"
@@ -1481,18 +1668,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$ax + 2a = 6x + b$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Expand the left side.",
+         "m": "M1"
         },
         {
          "w": "$a = 6$",
-         "r": "The $x$-terms must match.",
-         "m": 1
+         "r": "The two sides must be the same expression, so the $x$-coefficients are equal.",
+         "m": "A1"
         },
         {
-         "w": "$b = 2(6)$",
-         "r": "The constant terms must match too.",
-         "m": 1
+         "w": "$b = 2a = 2(6) = 12$",
+         "r": "The constant terms must be equal too.",
+         "m": "A1"
         }
        ],
        "ans": "$a = 6$ and $b = 12$"
@@ -1503,9 +1690,9 @@ window.UNITS.u1={
        "text": "For which values of $a$ and $b$ is there no solution?",
        "sol": [
         {
-         "w": "The $x$-terms match but the constants don't.",
-         "r": "The lines are parallel.",
-         "m": 1
+         "w": "$a = 6$ and $b \\ne 12$",
+         "r": "The $x$-terms cancel, and what is left, $12 = b$, is false.",
+         "m": "A1"
         }
        ],
        "ans": "$a = 6$ and $b \\ne 12$"
@@ -1516,14 +1703,14 @@ window.UNITS.u1={
        "text": "Solve the equation when $a = 4$ and $b = 3$.",
        "sol": [
         {
-         "w": "$4x + 8 = 6x + 3$",
-         "r": "Substitute and expand.",
-         "m": 1
+         "w": "$4(x + 2) = 6x + 3$, so $4x + 8 = 6x + 3$",
+         "r": "Substitute $a = 4$ and $b = 3$, then expand.",
+         "m": "M1"
         },
         {
-         "w": "$5 = 2x$",
-         "r": "Collect terms.",
-         "m": 1
+         "w": "$5 = 2x$, so $x = \\dfrac{5}{2}$",
+         "r": "Subtract $4x$ and $3$ from both sides, then divide by $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{5}{2}$"
@@ -1582,7 +1769,7 @@ window.UNITS.u1={
       },
       {
        "w": "$25x = 75$",
-       "r": "Collect terms."
+       "r": "Collect the variable on one side and the numbers on the other."
       }
      ],
      "ans": "$x = 3$"
@@ -1603,11 +1790,11 @@ window.UNITS.u1={
       },
       {
        "w": "$2x + 2 = 6x - 18$",
-       "r": "Expand."
+       "r": "Expand the brackets. The number in front multiplies every term."
       },
       {
        "w": "$20 = 4x$",
-       "r": "Collect terms."
+       "r": "Collect the variable on one side and the numbers on the other."
       }
      ],
      "ans": "$x = 5$"
@@ -1649,12 +1836,20 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$3x + 2 = 24$",
-       "r": "Multiply every term by 12."
+       "w": "Multiples of $4$: $4, 8, 12$. Multiples of $6$: $6, 12$",
+       "r": "Find the lowest common multiple of the denominators. It is $12$."
       },
       {
-       "w": "$x = \\frac{22}{3}$",
-       "r": "Then solve."
+       "w": "$12 \\cdot \\frac{x}{4} + 12 \\cdot \\frac{1}{6} = 12 \\cdot 2$",
+       "r": "Multiply **every** term by $12$, including the $2$."
+      },
+      {
+       "w": "$3x + 2 = 24$",
+       "r": "Cancel the denominators."
+      },
+      {
+       "w": "$3x = 22$, so $x = \\frac{22}{3}$",
+       "r": "Subtract $2$, then divide by $3$."
       }
      ],
      "marks": 1
@@ -1688,12 +1883,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$3(x + 2) = 5x$",
-       "r": "One fraction equals one fraction."
+       "w": "$\\dfrac{a}{b} = \\dfrac{c}{d}$ gives $ad = bc$",
+       "r": "Cross multiplying needs one fraction on each side."
       },
       {
-       "w": "$x = 3$",
-       "r": "Then solve."
+       "w": "$3(x + 2) = 5x$",
+       "r": "Multiply each top by the other bottom."
+      },
+      {
+       "w": "$3x + 6 = 5x$, so $x = 3$",
+       "r": "Expand, subtract $3x$, then divide by $2$."
       }
      ],
      "marks": 1
@@ -1727,12 +1926,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$6 \\cdot \\frac{x}{2} - 6 \\cdot \\frac{x + 4}{3} = 6 \\cdot 1$, so $3x - 2(x + 4) = 6$",
+       "r": "Keep the brackets, because the fraction bar groups $x + 4$."
+      },
+      {
        "w": "$3x - 2x - 8 = 6$",
-       "r": "Use brackets: $3x - 2(x+4) = 6$."
+       "r": "The $-2$ multiplies both terms."
       },
       {
        "w": "$x = 14$",
-       "r": "Then solve."
+       "r": "Combine like terms, then add $8$."
       }
      ],
      "marks": 1
@@ -1766,12 +1969,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$6x - 12 = 6x - 12$ is always true.",
-       "r": "So every allowed number works."
+       "w": "$3(2x - 4) = 6(x - 2)$, so $6x - 12 = 6x - 12$",
+       "r": "Cross multiply and expand. This is true for every $x$."
       },
       {
-       "w": "$x - 2 \\ne 0$, so $x \\ne 2$",
-       "r": "Division by zero is not defined."
+       "w": "$x - 2 = 0$ when $x = 2$, and $2x - 4 = 0$ when $x = 2$",
+       "r": "Check the denominators. Division by zero is not defined."
+      },
+      {
+       "w": "All real numbers except $2$",
+       "r": "Leave out the value that is not allowed."
       }
      ],
      "marks": 1
@@ -1789,14 +1996,30 @@ window.UNITS.u1={
        "text": "$\\dfrac{x}{12} = \\dfrac{5}{8}$",
        "sol": [
         {
-         "w": "$8x = 60$",
-         "r": "Cross multiply.",
-         "m": 1
+         "h": "Method 1: Cross multiply"
         },
         {
-         "w": "$x = \\dfrac{60}{8}$",
-         "r": "Divide and simplify.",
-         "m": 1
+         "w": "$8x = 12 \\times 5 = 60$",
+         "r": "Each side is one fraction, so use $ad = bc$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{60}{8} = \\dfrac{15}{2}$",
+         "r": "Divide by $8$, then divide the top and bottom by $4$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Multiply by the denominator of $x$"
+        },
+        {
+         "w": "$x = 12 \\times \\dfrac{5}{8}$",
+         "r": "Multiply both sides by $12$ to get $x$ alone.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{60}{8} = \\dfrac{15}{2}$",
+         "r": "Multiply, then divide the top and bottom by $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{15}{2}$"
@@ -1807,14 +2030,30 @@ window.UNITS.u1={
        "text": "$0.3x - 1.2 = 0.9$",
        "sol": [
         {
-         "w": "$3x - 12 = 9$",
-         "r": "Multiply every term by 10.",
-         "m": 1
+         "h": "Method 1: Clear the decimals"
         },
         {
-         "w": "$3x = 21$",
-         "r": "Add 12.",
-         "m": 1
+         "w": "$3x - 12 = 9$",
+         "r": "Multiply every term by $10$.",
+         "m": "M1"
+        },
+        {
+         "w": "$3x = 21$, so $x = 7$",
+         "r": "Add $12$ to both sides, then divide by $3$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Work with the decimals"
+        },
+        {
+         "w": "$0.3x = 0.9 + 1.2 = 2.1$",
+         "r": "Add $1.2$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{2.1}{0.3} = 7$",
+         "r": "Divide both sides by $0.3$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 7$"
@@ -1836,18 +2075,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$4(2x - 1) = 3(x + 5)$",
-         "r": "Cross multiply.",
-         "m": 1
+         "r": "Each side is one fraction, so cross multiply. Put brackets around each top.",
+         "m": "M1"
         },
         {
          "w": "$8x - 4 = 3x + 15$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Expand both sides.",
+         "m": "A1"
         },
         {
-         "w": "$5x = 19$",
-         "r": "Collect terms.",
-         "m": 1
+         "w": "$5x = 19$, so $x = \\dfrac{19}{5}$",
+         "r": "Subtract $3x$ and add $4$, then divide by $5$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{19}{5}$"
@@ -1858,19 +2097,22 @@ window.UNITS.u1={
        "text": "$\\dfrac{x}{2} - \\dfrac{x - 1}{5} = 2$",
        "sol": [
         {
-         "w": "$5x - 2(x - 1) = 20$",
-         "r": "Multiply every term by 10.",
-         "m": 1
+         "w": "$10 \\cdot \\dfrac{x}{2} - 10 \\cdot \\dfrac{x - 1}{5} = 10 \\cdot 2$, so $5x - 2(x - 1) = 20$",
+         "r": "The lowest common denominator is $10$. Multiply every term by it.",
+         "m": "M1"
         },
         {
          "w": "$5x - 2x + 2 = 20$",
-         "r": "Expand with care.",
-         "m": 1
+         "r": "Expand. $-2 \\times (-1) = +2$.",
+         "m": "A1"
         },
         {
-         "w": "$3x = 18$",
-         "r": "Collect terms.",
-         "m": 1
+         "w": "$3x = 18$, so $x = 6$",
+         "r": "Combine like terms, subtract $2$, then divide by $3$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $\\frac{6}{2} - \\frac{5}{5} = 3 - 1 = 2$."
         }
        ],
        "ans": "$x = 6$"
@@ -1891,9 +2133,9 @@ window.UNITS.u1={
        "text": "What fraction of the tank does tap A fill in $t$ hours?",
        "sol": [
         {
-         "w": "$\\dfrac{t}{6}$",
-         "r": "It fills one sixth in each hour.",
-         "m": 1
+         "w": "$\\dfrac{1}{6} \\times t = \\dfrac{t}{6}$",
+         "r": "Tap A fills $\\frac{1}{6}$ of the tank in each hour. Multiply by the time.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{t}{6}$"
@@ -1905,18 +2147,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$\\dfrac{t}{6} + \\dfrac{t}{4} = 1$",
-         "r": "The two parts add up to one whole tank.",
-         "m": 1
+         "r": "Tap B fills $\\frac{t}{4}$. The two parts add up to one whole tank.",
+         "m": "M1"
         },
         {
-         "w": "$2t + 3t = 12$",
-         "r": "Multiply every term by 12.",
-         "m": 1
+         "w": "$12 \\cdot \\dfrac{t}{6} + 12 \\cdot \\dfrac{t}{4} = 12$, so $2t + 3t = 12$",
+         "r": "Multiply every term by the lowest common denominator, $12$.",
+         "m": "M1"
         },
         {
-         "w": "$5t = 12$",
-         "r": "Combine like terms.",
-         "m": 1
+         "w": "$5t = 12$, so $t = \\dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes",
+         "r": "Combine like terms and divide by $5$. Then $0.4 \\times 60 = 24$.",
+         "m": "A1"
         }
        ],
        "ans": "$t = \\dfrac{12}{5}$ hours, which is 2 hours 24 minutes"
@@ -1928,13 +2170,13 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$\\dfrac{t}{6} + \\dfrac{t}{4} - \\dfrac{t}{12} = 1$",
-         "r": "The drain takes water away, so subtract.",
-         "m": 1
+         "r": "The drain empties $\\frac{1}{12}$ of the tank in each hour, so subtract it.",
+         "m": "M1"
         },
         {
-         "w": "$2t + 3t - t = 12$",
-         "r": "Multiply every term by 12.",
-         "m": 1
+         "w": "$2t + 3t - t = 12$, so $4t = 12$ and $t = 3$ hours",
+         "r": "Multiply every term by $12$, combine, then divide by $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$t = 3$ hours"
@@ -2039,8 +2281,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$4 < 6$ becomes $-2 > -3$",
-       "r": "Dividing by $-2$ reverses the order."
+       "w": "$4 < 6$",
+       "r": "Start with something true and test the step."
+      },
+      {
+       "w": "$\\frac{4}{-2} = -2$ and $\\frac{6}{-2} = -3$",
+       "r": "Divide both sides by $-2$."
+      },
+      {
+       "w": "$-2 > -3$",
+       "r": "The order is reversed, so the sign must flip."
       }
      ],
      "marks": 1
@@ -2074,8 +2324,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$\\dfrac{x}{-5} \\times (-5) \\ge 2 \\times (-5)$",
+       "r": "Multiply both sides by $-5$ to undo the division. It is negative, so flip the sign."
+      },
+      {
        "w": "$x \\ge -10$",
-       "r": "Multiply by $-5$ and flip."
+       "r": "Multiply."
+      },
+      {
+       "w": "$x = 0$: $\\frac{0}{-5} = 0 \\le 2$",
+       "r": "Check with a number from the solution."
       }
      ],
      "marks": 1
@@ -2109,8 +2367,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$\\dfrac{5x}{5} > \\dfrac{-20}{5}$",
+       "r": "Divide both sides by $5$. It is positive, so the sign stays."
+      },
+      {
        "w": "$x > -4$",
-       "r": "Divide by 5 and keep the sign."
+       "r": "The $-20$ is negative, but that does not matter."
+      },
+      {
+       "w": "$x = 0$: $5(0) = 0 > -20$",
+       "r": "Check: $0$ is a solution, and it is not in $x < -4$."
       }
      ],
      "marks": 1
@@ -2145,7 +2411,11 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "[[nl 0 8 | (3,oo)]]",
-       "r": "The open circle shows that 3 is left out."
+       "r": "Draw the solution. The circle is open because $3$ is left out."
+      },
+      {
+       "w": "$3.01 > 3$ is true, and $3 > 3$ is false",
+       "r": "Test each number in the inequality."
       }
      ],
      "marks": 1
@@ -2163,9 +2433,9 @@ window.UNITS.u1={
        "text": "$x + 9 \\le 4$",
        "sol": [
         {
-         "w": "$x \\le 4 - 9$",
-         "r": "Subtract 9. The sign stays.",
-         "m": 1
+         "w": "$x \\le 4 - 9$, so $x \\le -5$",
+         "r": "Subtract $9$ from both sides. The sign stays.",
+         "m": "A1"
         }
        ],
        "ans": "$x \\le -5$"
@@ -2176,9 +2446,9 @@ window.UNITS.u1={
        "text": "$6x > 42$",
        "sol": [
         {
-         "w": "$x > 42 \\div 6$",
-         "r": "Divide by positive 6. The sign stays.",
-         "m": 1
+         "w": "$x > \\dfrac{42}{6}$, so $x > 7$",
+         "r": "Divide both sides by $6$, which is positive. The sign stays.",
+         "m": "A1"
         }
        ],
        "ans": "$x > 7$"
@@ -2189,14 +2459,14 @@ window.UNITS.u1={
        "text": "$-4x \\ge 10$",
        "sol": [
         {
-         "w": "$x \\le \\dfrac{10}{-4}$",
-         "r": "Divide by $-4$. The sign flips.",
-         "m": 1
+         "w": "$\\dfrac{-4x}{-4} \\le \\dfrac{10}{-4}$",
+         "r": "Divide both sides by $-4$. It is negative, so the sign flips.",
+         "m": "M1"
         },
         {
          "w": "$x \\le -\\dfrac{5}{2}$",
-         "r": "Simplify.",
-         "m": 1
+         "r": "Divide the top and bottom of $\\frac{10}{4}$ by $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x \\le -\\dfrac{5}{2}$"
@@ -2217,14 +2487,30 @@ window.UNITS.u1={
        "text": "Solve $-\\dfrac{2}{3}x < 8$.",
        "sol": [
         {
+         "h": "Method 1: Multiply by the reciprocal"
+        },
+        {
          "w": "$x > 8 \\times \\left(-\\dfrac{3}{2}\\right)$",
-         "r": "Multiply by the reciprocal, which is negative, so flip.",
-         "m": 1
+         "r": "Multiply both sides by $-\\frac{3}{2}$. It is negative, so the sign flips.",
+         "m": "M1"
         },
         {
          "w": "$x > -12$",
-         "r": "Work out the product.",
-         "m": 1
+         "r": "Work out $\\frac{8 \\times 3}{2} = 12$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Two steps"
+        },
+        {
+         "w": "$-2x < 24$",
+         "r": "Multiply both sides by $3$. It is positive, so the sign stays.",
+         "m": "M1"
+        },
+        {
+         "w": "$x > -12$",
+         "r": "Divide both sides by $-2$. It is negative, so the sign flips.",
+         "m": "A1"
         }
        ],
        "ans": "$x > -12$"
@@ -2235,14 +2521,14 @@ window.UNITS.u1={
        "text": "Test one number from your solution and one number outside it to show that the direction is right.",
        "sol": [
         {
-         "w": "Inside, $x = 0$: $0 < 8$ is true.",
-         "r": "Zero is easy to test.",
-         "m": 1
+         "w": "Inside, $x = 0$: $\\; -\\dfrac{2}{3}(0) = 0$, and $0 < 8$ is true",
+         "r": "Choose an easy number that is greater than $-12$.",
+         "m": "A1"
         },
         {
-         "w": "Outside, $x = -15$: $10 < 8$ is false.",
-         "r": "Any number less than $-12$ works for this test.",
-         "m": 1
+         "w": "Outside, $x = -15$: $\\; -\\dfrac{2}{3}(-15) = 10$, and $10 < 8$ is false",
+         "r": "Choose a number that is less than $-12$. The direction is right.",
+         "m": "A1"
         }
        ],
        "ans": "The direction is right"
@@ -2263,14 +2549,14 @@ window.UNITS.u1={
        "text": "Decide whether $5 - a > 5 - b$ is always, sometimes or never true. Explain why.",
        "sol": [
         {
-         "w": "$-a > -b$",
-         "r": "Multiply $a < b$ by $-1$, so the sign flips.",
-         "m": 1
+         "w": "$a < b$, so $-a > -b$",
+         "r": "Multiply both sides by $-1$. The sign flips.",
+         "m": "M1"
         },
         {
-         "w": "$5 - a > 5 - b$",
-         "r": "Add 5 to both sides. The sign stays.",
-         "m": 1
+         "w": "$5 - a > 5 - b$, so it is always true",
+         "r": "Add $5$ to both sides. The sign stays. This works for any $a < b$.",
+         "m": "R1"
         }
        ],
        "ans": "Always true"
@@ -2281,19 +2567,19 @@ window.UNITS.u1={
        "text": "Decide whether $\\dfrac{1}{a} > \\dfrac{1}{b}$ is always, sometimes or never true. Support your answer with examples.",
        "sol": [
         {
-         "w": "$a = 2,\\ b = 4$: $\\dfrac{1}{2} > \\dfrac{1}{4}$ is true.",
+         "w": "$a = 2$, $b = 4$: $\\; \\dfrac{1}{2} > \\dfrac{1}{4}$ is true",
          "r": "Try two positive numbers.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$a = -2,\\ b = 4$: $-\\dfrac{1}{2} > \\dfrac{1}{4}$ is false.",
+         "w": "$a = -2$, $b = 4$: $\\; -\\dfrac{1}{2} > \\dfrac{1}{4}$ is false",
          "r": "Try numbers with different signs.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "One true example and one false example show that it depends on the numbers.",
-         "r": "State the conclusion.",
-         "m": 1
+         "w": "Sometimes true",
+         "r": "One true example and one false example show that it depends on the numbers.",
+         "m": "A1"
         }
        ],
        "ans": "Sometimes true"
@@ -2328,19 +2614,23 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$2x - 10 > 6x + 2$",
-       "r": "Expand."
+       "r": "Expand the bracket."
       },
       {
        "w": "$-10 > 4x + 2$",
-       "r": "Subtract $2x$, so that $4x$ is positive."
+       "r": "Subtract $2x$ from both sides, so that $4x$ is positive."
       },
       {
        "w": "$-12 > 4x$",
-       "r": "Subtract 2."
+       "r": "Subtract $2$ from both sides."
       },
       {
        "w": "$-3 > x$",
-       "r": "Divide by positive 4. No flip."
+       "r": "Divide by positive $4$. The sign stays."
+      },
+      {
+       "w": "$x < -3$",
+       "r": "Write it with $x$ first. The sign still points at $x$."
       }
      ],
      "ans": "$x < -3$"
@@ -2412,12 +2702,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$15 < 5x$",
-       "r": "Subtract $3x$ and add 11."
+       "w": "$4 < 5x - 11$",
+       "r": "Subtract $3x$ from both sides. The coefficient of $x$ is positive."
       },
       {
-       "w": "$x > 3$",
-       "r": "Divide by positive 5."
+       "w": "$15 < 5x$",
+       "r": "Add $11$ to both sides."
+      },
+      {
+       "w": "$3 < x$, so $x > 3$",
+       "r": "Divide by positive $5$. There is no flip."
       }
      ],
      "marks": 1
@@ -2450,6 +2744,14 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "w": "$-6 \\ge x$ means \"$-6$ is greater than or equal to $x$\"",
+       "r": "Read it in words."
+      },
+      {
+       "w": "$x \\le -6$",
+       "r": "So $x$ is less than or equal to $-6$. The sign still points at $x$."
+      },
       {
        "w": "[[nl -12 0 2 | (-oo,-6]]]",
        "r": "Both forms describe this graph."
@@ -2486,8 +2788,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$0 > 4$ is never true.",
-       "r": "A false statement means no solution."
+       "w": "$0 > 4$ is false, and there is no $x$ in it",
+       "r": "The statement does not depend on $x$."
+      },
+      {
+       "w": "No solution",
+       "r": "No value of $x$ can make it true."
       }
      ],
      "marks": 1
@@ -2521,12 +2827,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$60n \\le 820$",
-       "r": "Subtract 80."
+       "w": "$60n + 80$",
+       "r": "Add the mass of $n$ boxes to the mass of the worker."
       },
       {
-       "w": "$n \\le 13\\frac{2}{3}$, so at most 13 boxes",
-       "r": "The number of boxes must be a whole number."
+       "w": "$60n + 80 \\le 900$",
+       "r": "\"At most $900$\" means less than or equal to $900$."
+      },
+      {
+       "w": "$60n \\le 820$, so $n \\le 13\\frac{2}{3}$",
+       "r": "Subtract $80$, then divide by $60$. The lift can take $13$ boxes."
       }
      ],
      "marks": 1
@@ -2545,13 +2855,13 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$4x \\ge 20$",
-         "r": "Add 7.",
-         "m": 1
+         "r": "Add $7$ to both sides.",
+         "m": "M1"
         },
         {
-         "w": "$x \\ge 20 \\div 4$",
-         "r": "Divide by positive 4.",
-         "m": 1
+         "w": "$x \\ge \\dfrac{20}{4}$, so $x \\ge 5$",
+         "r": "Divide by $4$, which is positive. The sign stays.",
+         "m": "A1"
         }
        ],
        "ans": "$x \\ge 5$"
@@ -2562,14 +2872,30 @@ window.UNITS.u1={
        "text": "$9 - 2x < 1$",
        "sol": [
         {
-         "w": "$-2x < -8$",
-         "r": "Subtract 9.",
-         "m": 1
+         "h": "Method 1: Divide by a negative number"
         },
         {
-         "w": "$x > \\dfrac{-8}{-2}$",
-         "r": "Divide by $-2$ and flip.",
-         "m": 1
+         "w": "$-2x < -8$",
+         "r": "Subtract $9$ from both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$x > \\dfrac{-8}{-2}$, so $x > 4$",
+         "r": "Divide by $-2$. It is negative, so the sign flips.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Keep $x$ positive"
+        },
+        {
+         "w": "$9 < 1 + 2x$",
+         "r": "Add $2x$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$8 < 2x$, so $4 < x$ and $x > 4$",
+         "r": "Subtract $1$, then divide by positive $2$. There is no flip.",
+         "m": "A1"
         }
        ],
        "ans": "$x > 4$"
@@ -2591,23 +2917,23 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$6x - 3 - 4 \\le 8x + 5$",
-         "r": "Expand.",
-         "m": 1
+         "r": "Expand. The $3$ multiplies both terms.",
+         "m": "M1"
         },
         {
          "w": "$6x - 7 \\le 8x + 5$",
-         "r": "Combine like terms.",
-         "m": 1
+         "r": "Combine $-3 - 4$.",
+         "m": "A1"
         },
         {
          "w": "$-12 \\le 2x$",
-         "r": "Subtract $6x$ and 5.",
-         "m": 1
+         "r": "Subtract $6x$ and $5$ from both sides, so that $2x$ is positive.",
+         "m": "M1"
         },
         {
-         "w": "$-6 \\le x$",
-         "r": "Divide by positive 2.",
-         "m": 1
+         "w": "$-6 \\le x$, so $x \\ge -6$",
+         "r": "Divide by positive $2$, then write $x$ first.",
+         "m": "A1"
         }
        ],
        "ans": "$x \\ge -6$"
@@ -2618,9 +2944,9 @@ window.UNITS.u1={
        "text": "Write down the smallest **integer** that is a solution.",
        "sol": [
         {
-         "w": "$-6$ is included.",
+         "w": "$x \\ge -6$ includes $-6$, so the smallest integer is $-6$",
          "r": "The sign includes equality.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$-6$"
@@ -2641,19 +2967,24 @@ window.UNITS.u1={
        "text": "Write and solve an inequality to find when gym A is cheaper in total.",
        "sol": [
         {
+         "w": "A: $1500 + 900m$, $\\;$ B: $300 + 1100m$",
+         "r": "Let $m$ be the number of months. Cost is the joining fee plus the monthly price times $m$.",
+         "m": "M1"
+        },
+        {
          "w": "$1500 + 900m < 300 + 1100m$",
-         "r": "Let $m$ be the number of months.",
-         "m": 2
+         "r": "\"Gym A is cheaper\" means that its cost is less.",
+         "m": "A1"
         },
         {
          "w": "$1200 < 200m$",
-         "r": "Subtract $900m$ and 300.",
-         "m": 1
+         "r": "Subtract $900m$ and $300$ from both sides.",
+         "m": "M1"
         },
         {
-         "w": "$6 < m$",
-         "r": "Divide by positive 200.",
-         "m": 1
+         "w": "$6 < m$, so gym A is cheaper for more than $6$ months",
+         "r": "Divide by positive $200$.",
+         "m": "A1"
         }
        ],
        "ans": "Gym A is cheaper for more than 6 months"
@@ -2664,14 +2995,14 @@ window.UNITS.u1={
        "text": "Gym B wants to change its monthly price so that gym A is **never** cheaper, however long someone stays. What is the highest whole number of baht it can charge each month? Explain.",
        "sol": [
         {
-         "w": "With a monthly price of $p$, A is cheaper when $1200 < (p - 900)m$.",
-         "r": "If $p > 900$, this happens once $m$ is large enough.",
-         "m": 1
+         "w": "$1500 + 900m < 300 + pm$, so $1200 < (p - 900)m$",
+         "r": "Let $p$ be the monthly price at gym B. A is cheaper when this is true.",
+         "m": "M1"
         },
         {
-         "w": "If $p \\le 900$, the right side is never positive, so A is never cheaper.",
-         "r": "The left side is positive.",
-         "m": 1
+         "w": "If $p \\le 900$ the right side is never positive, so the highest price is $900$ baht",
+         "r": "If $p > 900$, the right side grows, and gym A becomes cheaper after enough months.",
+         "m": "R1"
         }
        ],
        "ans": "$900$ baht"
@@ -2781,7 +3112,11 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$x \\ge -2$",
-       "r": "Closed circle, shaded to the right."
+       "r": "The closed circle includes $-2$, and the line is shaded to the right."
+      },
+      {
+       "w": "$[-2, \\infty)$",
+       "r": "A closed circle matches a square bracket. Infinity always takes a round bracket."
       }
      ],
      "marks": 1
@@ -2815,8 +3150,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$x > 3$ and $x \\le 8$",
+       "r": "The round bracket leaves out $3$. The square bracket includes $8$."
+      },
+      {
+       "w": "$3 < x \\le 8$",
+       "r": "Join the two conditions with $x$ in the middle."
+      },
+      {
        "w": "[[nl 1 10 | (3,8]]]",
-       "r": "Open circle at 3, closed circle at 8."
+       "r": "On a number line: open circle at $3$, closed circle at $8$."
       }
      ],
      "marks": 1
@@ -2851,7 +3194,15 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$x > -4$",
-       "r": "Flip the sign when you multiply by $-1$."
+       "r": "Multiply both sides of $-x < 4$ by $-1$. The sign flips."
+      },
+      {
+       "w": "$(-4, \\infty)$",
+       "r": "All numbers to the right of $-4$, with $-4$ left out."
+      },
+      {
+       "w": "$x = 0$: $-0 = 0 < 4$",
+       "r": "Check: $0$ is a solution, and it is in this interval."
       }
      ],
      "marks": 1
@@ -2885,8 +3236,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$[1, 5)$ means $1 \\le x < 5$",
+       "r": "Write the interval as an inequality."
+      },
+      {
        "w": "$1 \\le 5 < 5$ is false",
-       "r": "Substitute into the inequality form."
+       "r": "Substitute $x = 5$. The second part fails, because $5$ is not less than $5$."
       }
      ],
      "marks": 1
@@ -2905,8 +3260,8 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$(-\\infty, 7)$",
-         "r": "Everything to the left of 7, with 7 left out.",
-         "m": 1
+         "r": "$x$ can be any number to the left of $7$. The round bracket leaves out $7$.",
+         "m": "A1"
         }
        ],
        "ans": "$(-\\infty, 7)$"
@@ -2918,8 +3273,8 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$-4 \\le x \\le 0$",
-         "r": "Both ends are included.",
-         "m": 1
+         "r": "Both brackets are square, so both ends are included.",
+         "m": "A1"
         }
        ],
        "ans": "$-4 \\le x \\le 0$"
@@ -2930,9 +3285,14 @@ window.UNITS.u1={
        "text": "Draw $(-1, 3]$ on a number line.",
        "sol": [
         {
+         "w": "Open circle at $-1$, closed circle at $3$",
+         "r": "The round bracket leaves out $-1$. The square bracket includes $3$.",
+         "m": "A1"
+        },
+        {
          "w": "[[nl -4 6 | (-1,3]]]",
-         "r": "One mark for the shading and one for both circles.",
-         "m": 2
+         "r": "Shade the numbers between them.",
+         "m": "A1"
         }
        ],
        "ans": "Open circle at $-1$, closed circle at $3$, shaded between them"
@@ -2953,24 +3313,24 @@ window.UNITS.u1={
        "text": "Solve $7 - 3(x + 1) < 10$. Give your answer as an inequality, as an interval and on a number line.",
        "sol": [
         {
-         "w": "$4 - 3x < 10$",
-         "r": "Expand and combine.",
-         "m": 1
+         "w": "$7 - 3x - 3 < 10$, so $4 - 3x < 10$",
+         "r": "Expand, then combine $7 - 3$.",
+         "m": "M1"
         },
         {
-         "w": "$x > -2$",
-         "r": "Subtract 4, divide by $-3$ and flip.",
-         "m": 1
+         "w": "$-3x < 6$, so $x > -2$",
+         "r": "Subtract $4$. Then divide by $-3$, which flips the sign.",
+         "m": "A1"
         },
         {
          "w": "$(-2, \\infty)$",
-         "r": "$-2$ is not included.",
-         "m": 1
+         "r": "$-2$ is not included, so it takes a round bracket.",
+         "m": "A1"
         },
         {
          "w": "[[nl -6 4 | (-2,oo)]]",
-         "r": "Open circle, shaded to the right.",
-         "m": 1
+         "r": "Draw an open circle at $-2$ and shade to the right.",
+         "m": "A1"
         }
        ],
        "ans": "$x > -2$, or $(-2, \\infty)$"
@@ -2991,9 +3351,14 @@ window.UNITS.u1={
        "text": "Draw both sets, one above the other, on the same scale.",
        "sol": [
         {
+         "w": "$P$: closed circle at $-3$, open at $4$. $\\;Q$: open circle at $1$, closed at $6$",
+         "r": "Match each circle to its bracket.",
+         "m": "M1"
+        },
+        {
          "w": "[[nl -5 8 | P: [-3,4) | Q: (1,6]]]",
-         "r": "One mark for each set.",
-         "m": 2
+         "r": "Draw both sets on the same scale.",
+         "m": "A1"
         }
        ],
        "ans": "As shown in the working"
@@ -3004,14 +3369,14 @@ window.UNITS.u1={
        "text": "Write the set of numbers that are in **both** $P$ and $Q$ as an interval.",
        "sol": [
         {
-         "w": "The overlap runs from 1 to 4.",
+         "w": "The overlap goes from $1$ to $4$",
          "r": "Look for the part that is shaded in both rows.",
-         "m": 1
+         "m": "M1"
         },
         {
          "w": "$(1, 4)$",
-         "r": "1 is not in $Q$ and 4 is not in $P$, so neither end is included.",
-         "m": 1
+         "r": "$1$ is not in $Q$ and $4$ is not in $P$, so neither end is included.",
+         "m": "A1"
         }
        ],
        "ans": "$(1, 4)$"
@@ -3022,9 +3387,9 @@ window.UNITS.u1={
        "text": "How many **integers** are in both sets?",
        "sol": [
         {
-         "w": "The integers are 2 and 3.",
-         "r": "1 and 4 are both left out.",
-         "m": 1
+         "w": "$2$ and $3$, so two integers",
+         "r": "$1$ and $4$ are both left out of $(1, 4)$.",
+         "m": "A1"
         }
        ],
        "ans": "Two"
@@ -3170,8 +3535,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$x > 2$ and $x < 7$ gives $2 < x < 7$",
+       "r": "AND means that both statements are true at the same time."
+      },
+      {
        "w": "[[nl 0 9 | (2,7)]]",
-       "r": "Keep the overlap."
+       "r": "Keep the overlap of the two sets."
+      },
+      {
+       "w": "$x = 5$: $5 > 2$ and $5 < 7$",
+       "r": "Check with a number from the overlap. Both are true."
       }
      ],
      "marks": 1
@@ -3205,12 +3578,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$1 + 5 < 3x - 5 + 5 \\le 10 + 5$",
+       "r": "Undo the $-5$ by adding $5$ to all **three** parts."
+      },
+      {
        "w": "$6 < 3x \\le 15$",
-       "r": "Add 5 to all three parts."
+       "r": "Add."
       },
       {
        "w": "$2 < x \\le 5$",
-       "r": "Divide by 3."
+       "r": "Divide all three parts by $3$."
       }
      ],
      "marks": 1
@@ -3244,8 +3621,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "Two pieces that point away from each other.",
-       "r": "The union of both sets."
+       "w": "$x \\le -1$: closed circle at $-1$, shaded to the left",
+       "r": "Draw the first set."
+      },
+      {
+       "w": "$x > 3$: open circle at $3$, shaded to the right",
+       "r": "Draw the second set."
+      },
+      {
+       "w": "[[nl -4 6 | (-oo,-1] U (3,oo)]]",
+       "r": "OR keeps everything that is in at least one set."
       }
      ],
      "marks": 1
@@ -3279,8 +3664,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$5 < x < -2$ means $x > 5$ **and** $x < -2$",
+       "r": "One line with $x$ in the middle always means AND."
+      },
+      {
+       "w": "No number is above $5$ and below $-2$",
+       "r": "So the student's statement has no solution."
+      },
+      {
        "w": "$(-\\infty, -2) \\cup (5, \\infty)$",
-       "r": "An OR with two separate pieces can't be written as one line."
+       "r": "Write an OR with two separate pieces in this way."
       }
      ],
      "marks": 1
@@ -3298,19 +3691,19 @@ window.UNITS.u1={
        "text": "Solve $-7 < 4x + 5 \\le 13$. Give your answer as an interval.",
        "sol": [
         {
-         "w": "$-12 < 4x \\le 8$",
-         "r": "Subtract 5 from all three parts.",
-         "m": 1
+         "w": "$-7 - 5 < 4x \\le 13 - 5$, so $-12 < 4x \\le 8$",
+         "r": "Subtract $5$ from all three parts.",
+         "m": "M1"
         },
         {
          "w": "$-3 < x \\le 2$",
-         "r": "Divide all three parts by 4.",
-         "m": 1
+         "r": "Divide all three parts by $4$, which is positive.",
+         "m": "A1"
         },
         {
          "w": "$(-3, 2]$",
-         "r": "$-3$ is left out and 2 is included.",
-         "m": 1
+         "r": "$-3$ is left out and $2$ is included.",
+         "m": "A1"
         }
        ],
        "ans": "$(-3, 2]$"
@@ -3331,19 +3724,19 @@ window.UNITS.u1={
        "text": "Solve $2x + 3 > 11$ or $5 - x \\ge 6$. Give your answer as an interval.",
        "sol": [
         {
-         "w": "$x > 4$",
-         "r": "Subtract 3 and divide by 2.",
-         "m": 1
+         "w": "$2x > 8$, so $x > 4$",
+         "r": "Solve the first one: subtract $3$, then divide by $2$.",
+         "m": "A1"
         },
         {
-         "w": "$x \\le -1$",
-         "r": "Subtract 5, then multiply by $-1$ and flip.",
-         "m": 1
+         "w": "$-x \\ge 1$, so $x \\le -1$",
+         "r": "Solve the second one: subtract $5$, then multiply by $-1$ and flip.",
+         "m": "A1"
         },
         {
          "w": "$(-\\infty, -1] \\cup (4, \\infty)$",
          "r": "OR keeps both pieces.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$(-\\infty, -1] \\cup (4, \\infty)$"
@@ -3355,18 +3748,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$x < 5$",
-         "r": "Add 3.",
-         "m": 1
+         "r": "Solve the first one: add $3$ to both sides.",
+         "m": "A1"
         },
         {
-         "w": "$x \\ge -2$",
-         "r": "Subtract 4, divide by $-3$ and flip.",
-         "m": 1
+         "w": "$-3x \\le 6$, so $x \\ge -2$",
+         "r": "Solve the second one: subtract $4$, then divide by $-3$ and flip.",
+         "m": "A1"
         },
         {
-         "w": "[[nl -5 8 | [-2,5)]]",
-         "r": "AND keeps the overlap.",
-         "m": 1
+         "w": "[[nl -5 8 | [-2,5)]] $\\quad [-2, 5)$",
+         "r": "AND keeps the overlap: closed circle at $-2$, open circle at $5$.",
+         "m": "A1"
         }
        ],
        "ans": "$[-2, 5)$"
@@ -3388,8 +3781,8 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$-22 \\le C \\le -16$",
-         "r": "\"Inclusive\" means both ends count.",
-         "m": 1
+         "r": "\"Inclusive\" means that both ends count.",
+         "m": "A1"
         }
        ],
        "ans": "$-22 \\le C \\le -16$"
@@ -3400,19 +3793,40 @@ window.UNITS.u1={
        "text": "Find the safe range in degrees Fahrenheit.",
        "sol": [
         {
-         "w": "$-22 \\le \\dfrac{5}{9}(F - 32) \\le -16$",
-         "r": "Rearrange the formula for $C$ and substitute.",
-         "m": 1
+         "h": "Method 1: Build $F$ from $C$"
+        },
+        {
+         "w": "$\\dfrac{9}{5}(-22) \\le \\dfrac{9}{5}C \\le \\dfrac{9}{5}(-16)$",
+         "r": "Multiply all three parts by $\\frac{9}{5}$. It is positive, so the signs stay.",
+         "m": "M1"
+        },
+        {
+         "w": "$-39.6 \\le \\dfrac{9}{5}C \\le -28.8$",
+         "r": "Work out each end.",
+         "m": "A1"
+        },
+        {
+         "w": "$-7.6 \\le F \\le 3.2$",
+         "r": "Add $32$ to all three parts, because $F = \\frac{9}{5}C + 32$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Solve the formula for $C$"
+        },
+        {
+         "w": "$C = \\dfrac{5}{9}(F - 32)$, so $-22 \\le \\dfrac{5}{9}(F - 32) \\le -16$",
+         "r": "Subtract $32$ and multiply by $\\frac{5}{9}$ to get $C$ alone, then substitute.",
+         "m": "M1"
         },
         {
          "w": "$-39.6 \\le F - 32 \\le -28.8$",
          "r": "Multiply all three parts by $\\frac{9}{5}$.",
-         "m": 1
+         "m": "A1"
         },
         {
          "w": "$-7.6 \\le F \\le 3.2$",
-         "r": "Add 32 to all three parts.",
-         "m": 1
+         "r": "Add $32$ to all three parts.",
+         "m": "A1"
         }
        ],
        "ans": "$-7.6 \\le F \\le 3.2$"
@@ -3423,14 +3837,14 @@ window.UNITS.u1={
        "text": "The display shows whole numbers only. Write an OR statement for the whole-number readings $F$ that are **not** safe.",
        "sol": [
         {
-         "w": "Safe readings run from $-7$ to $3$.",
-         "r": "These are the whole numbers in the range.",
-         "m": 1
+         "w": "Safe readings: $-7, -6, \\ldots, 3$",
+         "r": "These are the whole numbers from $-7.6$ to $3.2$.",
+         "m": "M1"
         },
         {
          "w": "$F \\le -8$ or $F \\ge 4$",
-         "r": "The readings on either side.",
-         "m": 1
+         "r": "Write the whole numbers on each side of the safe readings.",
+         "m": "A1"
         }
        ],
        "ans": "$F \\le -8$ or $F \\ge 4$"
@@ -3535,8 +3949,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "The arrows point away from each other, and AND needs an overlap.",
-       "r": "So nothing works."
+       "w": "$x < -1$ and $x > 6$",
+       "r": "AND needs a number that is in both sets."
+      },
+      {
+       "w": "[[nl -4 9 | x < -1: (-oo,-1) | x > 6: (6,oo) | AND: none]]",
+       "r": "The arrows point away from each other, so there is no overlap."
       }
      ],
      "marks": 1
@@ -3571,7 +3989,11 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "[[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]]",
-       "r": "Together the two rows cover the whole line."
+       "r": "Draw one set above the other."
+      },
+      {
+       "w": "Every number is in at least one row",
+       "r": "OR keeps everything that is shaded in either row, so the whole line is covered."
       }
      ],
      "marks": 1
@@ -3606,7 +4028,11 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$7 \\ge 7$ and $7 \\le 7$ are both true",
-       "r": "Test the shared number."
+       "r": "Test the shared number. It works in both."
+      },
+      {
+       "w": "$x = 8$ fails $x \\le 7$, and $x = 6$ fails $x \\ge 7$",
+       "r": "Any other number fails one of them, so $x = 7$ is the only solution."
       }
      ],
      "marks": 1
@@ -3641,7 +4067,11 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "[[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]]",
-       "r": "The overlap is the smaller set."
+       "r": "Draw both sets. Both arrows point right."
+      },
+      {
+       "w": "$x > 6$",
+       "r": "AND keeps the overlap. Every number above $6$ is also above $2$, so the overlap is the smaller set."
       }
      ],
      "marks": 1
@@ -3659,9 +4089,9 @@ window.UNITS.u1={
        "text": "$x > 8$ and $x < 3$",
        "sol": [
         {
-         "w": "No number is above 8 and below 3.",
-         "r": "The sets don't overlap.",
-         "m": 1
+         "w": "No solution",
+         "r": "No number is above $8$ and below $3$, so the two sets do not overlap.",
+         "m": "A1"
         }
        ],
        "ans": "No solution"
@@ -3672,9 +4102,9 @@ window.UNITS.u1={
        "text": "$x > -4$ or $x \\le 0$",
        "sol": [
         {
-         "w": "The two sets cover the whole line.",
-         "r": "Every number is in at least one of them.",
-         "m": 1
+         "w": "All real numbers",
+         "r": "Numbers above $-4$ and numbers up to $0$ cover the whole line together.",
+         "m": "A1"
         }
        ],
        "ans": "All real numbers"
@@ -3685,9 +4115,9 @@ window.UNITS.u1={
        "text": "$x < 5$ and $x < -1$",
        "sol": [
         {
-         "w": "The stricter condition is $x < -1$.",
-         "r": "Both arrows point left.",
-         "m": 1
+         "w": "$x < -1$",
+         "r": "Both arrows point left. AND keeps the smaller set, because every number below $-1$ is also below $5$.",
+         "m": "A1"
         }
        ],
        "ans": "$x < -1$"
@@ -3708,19 +4138,19 @@ window.UNITS.u1={
        "text": "Solve $4x + 1 \\le -7$ and $6 - x < 3$.",
        "sol": [
         {
-         "w": "$x \\le -2$",
-         "r": "Subtract 1 and divide by 4.",
-         "m": 1
+         "w": "$4x \\le -8$, so $x \\le -2$",
+         "r": "Solve the first one: subtract $1$, then divide by $4$.",
+         "m": "A1"
         },
         {
-         "w": "$x > 3$",
-         "r": "Subtract 6, then multiply by $-1$ and flip.",
-         "m": 1
+         "w": "$-x < -3$, so $x > 3$",
+         "r": "Solve the second one: subtract $6$, then multiply by $-1$ and flip.",
+         "m": "A1"
         },
         {
-         "w": "The sets do not overlap.",
-         "r": "AND needs both.",
-         "m": 1
+         "w": "[[nl -6 7 | x ≤ -2: (-oo,-2] | x > 3: (3,oo) | AND: none]] No solution",
+         "r": "AND needs an overlap, and there is none.",
+         "m": "A1"
         }
        ],
        "ans": "No solution"
@@ -3731,19 +4161,19 @@ window.UNITS.u1={
        "text": "Solve $5 - 2x > 1$ or $3x + 2 \\ge -1$.",
        "sol": [
         {
-         "w": "$x < 2$",
-         "r": "Subtract 5, divide by $-2$ and flip.",
-         "m": 1
+         "w": "$-2x > -4$, so $x < 2$",
+         "r": "Solve the first one: subtract $5$, then divide by $-2$ and flip.",
+         "m": "A1"
         },
         {
-         "w": "$x \\ge -1$",
-         "r": "Subtract 2 and divide by 3.",
-         "m": 1
+         "w": "$3x \\ge -3$, so $x \\ge -1$",
+         "r": "Solve the second one: subtract $2$, then divide by $3$.",
+         "m": "A1"
         },
         {
-         "w": "Together they cover every number.",
-         "r": "OR keeps everything shaded.",
-         "m": 1
+         "w": "[[nl -5 6 | x < 2: (-oo,2) | x ≥ -1: [-1,oo) | OR: (-oo,oo)]] All real numbers",
+         "r": "OR keeps everything shaded, and the two rows cover the whole line.",
+         "m": "A1"
         }
        ],
        "ans": "All real numbers"
@@ -3764,14 +4194,14 @@ window.UNITS.u1={
        "text": "For which values of $k$ does \"$x > k$ and $x < 4$\" have no solution?",
        "sol": [
         {
-         "w": "There is an overlap only when $k < 4$.",
-         "r": "Picture sliding $k$ to the right.",
-         "m": 1
+         "w": "Overlap only when $k < 4$, so no overlap when $k > 4$",
+         "r": "Picture sliding $k$ to the right until it passes $4$.",
+         "m": "M1"
         },
         {
-         "w": "At $k = 4$ the statement is $x > 4$ and $x < 4$, which has no solution.",
-         "r": "Test the endpoint.",
-         "m": 1
+         "w": "$k = 4$: $\\; x > 4$ and $x < 4$ has no solution, so $k \\ge 4$",
+         "r": "Test the endpoint. It is included.",
+         "m": "A1"
         }
        ],
        "ans": "$k \\ge 4$"
@@ -3782,14 +4212,14 @@ window.UNITS.u1={
        "text": "For which values of $k$ is every real number a solution of \"$x \\ge k$ or $x < 4$\"?",
        "sol": [
         {
-         "w": "There is a gap only when $k > 4$.",
-         "r": "The gap would run from 4 up to $k$.",
-         "m": 1
+         "w": "Gap from $4$ to $k$ only when $k > 4$",
+         "r": "Picture the two sets. They leave a gap when $k$ is to the right of $4$.",
+         "m": "M1"
         },
         {
-         "w": "At $k = 4$ the statement is $x \\ge 4$ or $x < 4$, which covers everything.",
-         "r": "Test the endpoint.",
-         "m": 1
+         "w": "$k = 4$: $\\; x \\ge 4$ or $x < 4$ covers everything, so $k \\le 4$",
+         "r": "Test the endpoint. It is included.",
+         "m": "A1"
         }
        ],
        "ans": "$k \\le 4$"
@@ -3800,14 +4230,14 @@ window.UNITS.u1={
        "text": "For which value of $k$ does \"$2x + 1 \\ge k$ and $x \\le 4$\" have exactly one solution?",
        "sol": [
         {
-         "w": "$x \\ge \\dfrac{k - 1}{2}$, and the two endpoints must both be 4.",
-         "r": "Then only $x = 4$ works.",
-         "m": 1
+         "w": "$x \\ge \\dfrac{k - 1}{2}$ and $x \\le 4$",
+         "r": "Solve the first one for $x$: subtract $1$, then divide by $2$.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{k-1}{2} = 4$",
-         "r": "Solve for $k$.",
-         "m": 1
+         "w": "$\\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$",
+         "r": "There is exactly one solution when both endpoints are the same number, $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$k = 9$"
@@ -3961,8 +4391,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$x = 8$ or $x = 2$",
-       "r": "Go 3 to the right of 5 and 3 to the left of 5."
+       "w": "$|x - a|$ is the distance from $x$ to $a$",
+       "r": "Compare with $|x - 5|$, so $a = 5$."
+      },
+      {
+       "w": "$|x - 5| = 3$: $x$ is $3$ units away from $5$",
+       "r": "Say the equation in words."
+      },
+      {
+       "w": "$5 + 3 = 8$ and $5 - 3 = 2$",
+       "r": "Go $3$ units each way to find both solutions."
       }
      ],
      "marks": 1
@@ -3996,12 +4434,20 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$4|x - 2| = 12$",
+       "r": "Subtract $1$ from both sides. The aim is to get the absolute value alone."
+      },
+      {
        "w": "$|x - 2| = 3$",
-       "r": "Subtract 1 and divide by 4."
+       "r": "Divide both sides by $4$."
+      },
+      {
+       "w": "$x - 2 = 3$ or $x - 2 = -3$",
+       "r": "Now write the two cases."
       },
       {
        "w": "$x = 5$ or $x = -1$",
-       "r": "Then split."
+       "r": "Add $2$ in each case."
       }
      ],
      "marks": 1
@@ -4036,11 +4482,15 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$2x + 1 = 9$ or $2x + 1 = -9$",
-       "r": "Set the whole inside to 9 or $-9$."
+       "r": "The whole **inside** is $9$ or $-9$."
+      },
+      {
+       "w": "$2x = 8$ or $2x = -10$",
+       "r": "Subtract $1$ in each case."
       },
       {
        "w": "$x = 4$ or $x = -5$",
-       "r": "Solve each case."
+       "r": "Divide by $2$. The two answers are not opposites."
       }
      ],
      "marks": 1
@@ -4074,8 +4524,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "Center: $\\frac{-1 + 7}{2} = 3$. Distance: $7 - 3 = 4$.",
-       "r": "Find the midpoint first."
+       "w": "Center: $\\frac{-1 + 7}{2} = 3$",
+       "r": "The center is halfway between the two solutions."
+      },
+      {
+       "w": "Distance: $7 - 3 = 4$",
+       "r": "Find how far each solution is from the center."
+      },
+      {
+       "w": "$|x - 3| = 4$",
+       "r": "Use $|x - \\text{center}| = \\text{distance}$."
       }
      ],
      "marks": 1
@@ -4093,14 +4551,30 @@ window.UNITS.u1={
        "text": "$|x + 4| = 10$",
        "sol": [
         {
+         "h": "Method 1: Two cases"
+        },
+        {
          "w": "$x + 4 = 10$ or $x + 4 = -10$",
-         "r": "Write two cases.",
-         "m": 1
+         "r": "If $|A| = c$, then $A = c$ or $A = -c$.",
+         "m": "M1"
         },
         {
          "w": "$x = 6$ or $x = -14$",
-         "r": "Subtract 4 in each.",
-         "m": 1
+         "r": "Subtract $4$ in each case.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Distance"
+        },
+        {
+         "w": "$|x - (-4)| = 10$, so $x$ is $10$ units from $-4$",
+         "r": "Write the inside as a subtraction to see the center.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = -4 + 10 = 6$ or $x = -4 - 10 = -14$",
+         "r": "Go $10$ units each way.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 6$ or $x = -14$"
@@ -4112,18 +4586,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$3|x| = 21$",
-         "r": "Add 5.",
-         "m": 1
+         "r": "Add $5$ to both sides.",
+         "m": "M1"
         },
         {
          "w": "$|x| = 7$",
-         "r": "Divide by 3.",
-         "m": 1
+         "r": "Divide both sides by $3$. Now the absolute value is alone.",
+         "m": "A1"
         },
         {
          "w": "$x = 7$ or $x = -7$",
-         "r": "Two numbers are 7 away from zero.",
-         "m": 1
+         "r": "Two numbers are $7$ units away from zero.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 7$ or $x = -7$"
@@ -4145,23 +4619,26 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$-2|3x - 1| = -14$",
-         "r": "Subtract 5.",
-         "m": 1
+         "r": "Subtract $5$ from both sides.",
+         "m": "M1"
         },
         {
          "w": "$|3x - 1| = 7$",
-         "r": "Divide by $-2$.",
-         "m": 1
+         "r": "Divide both sides by $-2$.",
+         "m": "A1"
         },
         {
          "w": "$3x - 1 = 7$ or $3x - 1 = -7$",
-         "r": "Write two cases.",
-         "m": 1
+         "r": "Write the two cases.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{8}{3}$ or $x = -2$",
-         "r": "Solve each one.",
-         "m": 1
+         "w": "$3x = 8$ or $3x = -6$, so $x = \\dfrac{8}{3}$ or $x = -2$",
+         "r": "Add $1$ in each case, then divide by $3$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check $x = -2$: $\\; 5 - 2|-7| = 5 - 14 = -9$."
         }
        ],
        "ans": "$x = \\dfrac{8}{3}$ or $x = -2$"
@@ -4182,14 +4659,14 @@ window.UNITS.u1={
        "text": "Write an absolute value equation for the heaviest and lightest masses, $m$.",
        "sol": [
         {
-         "w": "The center is 5 and the distance is 0.08.",
-         "r": "Compare with $|m - \\text{center}| = \\text{distance}$.",
-         "m": 1
+         "w": "Center $5$, distance $0.08$",
+         "r": "Both masses are the same distance from $5$ kg.",
+         "m": "M1"
         },
         {
          "w": "$|m - 5| = 0.08$",
-         "r": "Put them in place.",
-         "m": 1
+         "r": "Use $|m - \\text{center}| = \\text{distance}$.",
+         "m": "A1"
         }
        ],
        "ans": "$|m - 5| = 0.08$"
@@ -4201,13 +4678,13 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$m - 5 = 0.08$ or $m - 5 = -0.08$",
-         "r": "Write two cases.",
-         "m": 1
+         "r": "Write the two cases.",
+         "m": "M1"
         },
         {
-         "w": "$m = 5.08$ or $m = 4.92$",
-         "r": "Add 5 in each.",
-         "m": 1
+         "w": "$m = 5.08$ kg or $m = 4.92$ kg",
+         "r": "Add $5$ in each case.",
+         "m": "A1"
         }
        ],
        "ans": "$4.92$ kg and $5.08$ kg"
@@ -4218,19 +4695,19 @@ window.UNITS.u1={
        "text": "A second machine accepts bags from $1.85$ kg to $2.05$ kg. Write an absolute value equation whose solutions are these two masses.",
        "sol": [
         {
-         "w": "$\\dfrac{1.85 + 2.05}{2} = 1.95$",
-         "r": "The center is halfway between them.",
-         "m": 1
+         "w": "Center: $\\dfrac{1.85 + 2.05}{2} = \\dfrac{3.90}{2} = 1.95$",
+         "r": "The center is halfway between the two masses.",
+         "m": "M1"
         },
         {
-         "w": "$2.05 - 1.95 = 0.10$",
-         "r": "The distance from the center to either end.",
-         "m": 1
+         "w": "Distance: $2.05 - 1.95 = 0.10$",
+         "r": "Subtract the center from the larger mass.",
+         "m": "A1"
         },
         {
          "w": "$|m - 1.95| = 0.1$",
-         "r": "Put them in place.",
-         "m": 1
+         "r": "Use $|m - \\text{center}| = \\text{distance}$.",
+         "m": "A1"
         }
        ],
        "ans": "$|m - 1.95| = 0.1$"
@@ -4379,8 +4856,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "Substitute each answer into the original equation.",
-       "r": "An extraneous solution makes the two sides different."
+       "w": "Correct algebra can give extra answers",
+       "r": "Splitting into two cases does not use the fact that an absolute value is never negative."
+      },
+      {
+       "w": "Substitute each answer into the **original** equation",
+       "r": "If the two sides are different, the answer is extraneous. Reject it."
       }
      ],
      "marks": 1
@@ -4414,8 +4895,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$|4x+7| \\ge 0 > -2$",
-       "r": "The two sides can never be equal."
+       "w": "$|4x + 7| \\ge 0$ for every $x$",
+       "r": "An absolute value is a distance, so it is never negative."
+      },
+      {
+       "w": "$0 > -2$",
+       "r": "The right side is negative, so the two sides can never be equal. There is no solution."
       }
      ],
      "marks": 1
@@ -4449,8 +4934,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$x - 6 = 0$",
-       "r": "Both cases become the same equation."
+       "w": "$x - 6 = k$ or $x - 6 = -k$",
+       "r": "Write the two cases."
+      },
+      {
+       "w": "$k = -k$ only when $k = 0$",
+       "r": "There is one solution when both cases are the same equation."
+      },
+      {
+       "w": "$x - 6 = 0$, so $x = 6$",
+       "r": "This is the one solution."
       }
      ],
      "marks": 1
@@ -4484,8 +4977,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$x = 1$: $3 = 3$. $x = -\\frac{1}{2}$: $\\frac{3}{2} \\ne -\\frac{3}{2}$.",
-       "r": "Check both in the original."
+       "w": "$x = 1$: $\\; |1 + 2| = 3$ and $3(1) = 3$",
+       "r": "Check in the original equation. The sides are equal, so keep it."
+      },
+      {
+       "w": "$x = -\\frac{1}{2}$: $\\; |-\\frac{1}{2} + 2| = \\frac{3}{2}$ but $3(-\\frac{1}{2}) = -\\frac{3}{2}$",
+       "r": "The sides are different, so reject it."
       }
      ],
      "marks": 1
@@ -4503,14 +5000,14 @@ window.UNITS.u1={
        "text": "$|x + 9| = 0$",
        "sol": [
         {
-         "w": "Exactly one",
-         "r": "The distance is zero.",
-         "m": 1
+         "w": "$x + 9 = 0$",
+         "r": "Only $0$ has the absolute value $0$, so there is just one case.",
+         "m": "M1"
         },
         {
-         "w": "$x + 9 = 0$",
-         "r": "Solve.",
-         "m": 1
+         "w": "One solution, $x = -9$",
+         "r": "Subtract $9$ from both sides.",
+         "m": "A1"
         }
        ],
        "ans": "One solution, $x = -9$"
@@ -4522,13 +5019,13 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$|3x| = -4$",
-         "r": "Subtract 6.",
-         "m": 1
+         "r": "Subtract $6$ from both sides to get the absolute value alone.",
+         "m": "M1"
         },
         {
-         "w": "A distance can't be negative.",
-         "r": "So nothing works.",
-         "m": 1
+         "w": "No solution",
+         "r": "An absolute value is a distance, so it cannot be negative. Do not split into cases.",
+         "m": "A1"
         }
        ],
        "ans": "No solution"
@@ -4550,28 +5047,28 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$",
-         "r": "Write two cases.",
-         "m": 1
+         "r": "Write the two cases. The second uses the opposite of the **whole** right side.",
+         "m": "M1"
         },
         {
          "w": "$x = 3$",
-         "r": "From the first case.",
-         "m": 1
+         "r": "First case: subtract $x$ and $3$ from both sides.",
+         "m": "A1"
         },
         {
-         "w": "$3x = -9$, so $x = -3$",
-         "r": "From the second case.",
-         "m": 1
+         "w": "$2x + 3 = -x - 6$, so $3x = -9$ and $x = -3$",
+         "r": "Second case: expand, then add $x$, subtract $3$ and divide by $3$.",
+         "m": "A1"
         },
         {
-         "w": "$x = 3$: $|9| = 9$ and $3 + 6 = 9$",
-         "r": "It works.",
-         "m": 1
+         "w": "$x = 3$: $\\; |9| = 9$ and $3 + 6 = 9$. $\\quad x = -3$: $\\; |-3| = 3$ and $-3 + 6 = 3$",
+         "r": "Check both in the original equation.",
+         "m": "M1"
         },
         {
-         "w": "$x = -3$: $|-3| = 3$ and $-3 + 6 = 3$",
-         "r": "It works too, so neither answer is extraneous.",
-         "m": 1
+         "w": "$x = 3$ or $x = -3$",
+         "r": "Both work, so neither is extraneous.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 3$ or $x = -3$"
@@ -4592,24 +5089,24 @@ window.UNITS.u1={
        "text": "Solve $|x - 4| = 3x + 2$.",
        "sol": [
         {
-         "w": "$x - 4 = 3x + 2$ gives $x = -3$",
-         "r": "First case.",
-         "m": 1
+         "w": "$x - 4 = 3x + 2$, so $-6 = 2x$ and $x = -3$",
+         "r": "First case: subtract $x$ and $2$ from both sides, then divide by $2$.",
+         "m": "M1"
         },
         {
-         "w": "$x - 4 = -(3x + 2)$ gives $x = \\dfrac{1}{2}$",
-         "r": "Second case.",
-         "m": 1
+         "w": "$x - 4 = -3x - 2$, so $4x = 2$ and $x = \\dfrac{1}{2}$",
+         "r": "Second case: use $-(3x + 2)$. Add $3x$ and $4$, then divide by $4$.",
+         "m": "A1"
         },
         {
-         "w": "$x = -3$: $7 \\ne -7$, so reject it.",
-         "r": "The right side is negative.",
-         "m": 1
+         "w": "$x = -3$: $\\; |-7| = 7$ but $3(-3) + 2 = -7$",
+         "r": "Check. The sides are different, so reject $x = -3$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{1}{2}$: $\\dfrac{7}{2} = \\dfrac{7}{2}$, so keep it.",
-         "r": "Both sides match.",
-         "m": 1
+         "w": "$x = \\dfrac{1}{2}$: $\\; \\left|-\\dfrac{7}{2}\\right| = \\dfrac{7}{2}$ and $\\dfrac{3}{2} + 2 = \\dfrac{7}{2}$, so $x = \\dfrac{1}{2}$",
+         "r": "Check. The sides are equal, so keep it.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{1}{2}$"
@@ -4620,14 +5117,14 @@ window.UNITS.u1={
        "text": "Explain why any solution of this equation must satisfy $x \\ge -\\dfrac{2}{3}$.",
        "sol": [
         {
-         "w": "The left side is a distance, so $3x + 2 \\ge 0$.",
-         "r": "The two sides are equal, so neither can be negative.",
-         "m": 1
+         "w": "$|x - 4| \\ge 0$, so $3x + 2 \\ge 0$",
+         "r": "The two sides are equal, so the right side cannot be negative.",
+         "m": "R1"
         },
         {
-         "w": "$x \\ge -\\dfrac{2}{3}$",
-         "r": "Solve the inequality.",
-         "m": 1
+         "w": "$3x \\ge -2$, so $x \\ge -\\dfrac{2}{3}$",
+         "r": "Subtract $2$, then divide by $3$.",
+         "m": "A1"
         }
        ],
        "ans": "$3x + 2$ can't be negative, so $x \\ge -\\dfrac{2}{3}$"
@@ -4785,8 +5282,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$-5 < x - 2 < 5$, so $-3 < x < 7$",
-       "r": "Less than means the part between."
+       "w": "$|x - 2|$ is the distance from $x$ to $2$",
+       "r": "Say the inequality in words: this distance is less than $5$."
+      },
+      {
+       "w": "$-5 < x - 2 < 5$",
+       "r": "\"Less than\" means the part between, so use AND."
+      },
+      {
+       "w": "$-3 < x < 7$",
+       "r": "Add $2$ to all three parts."
       }
      ],
      "marks": 1
@@ -4820,8 +5325,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$|A| \\ge c$ gives $A \\le -c$ or $A \\ge c$",
+       "r": "\"At least $8$ from zero\" means far out on either side, so use OR."
+      },
+      {
+       "w": "$3x + 1 \\le -8$ or $3x + 1 \\ge 8$",
+       "r": "Use $A = 3x + 1$ and $c = 8$."
+      },
+      {
        "w": "$x \\le -3$ or $x \\ge \\frac{7}{3}$",
-       "r": "Solve each piece."
+       "r": "Subtract $1$, then divide by $3$ in each piece."
       }
      ],
      "marks": 1
@@ -4856,11 +5369,15 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$-|x| \\ge -3$",
-       "r": "Subtract 4."
+       "r": "Get the absolute value alone first: subtract $4$ from both sides."
       },
       {
-       "w": "$|x| \\le 3$, so $-3 \\le x \\le 3$",
-       "r": "Divide by $-1$ and flip."
+       "w": "$|x| \\le 3$",
+       "r": "Divide by $-1$ and flip the sign. Now it is \"less than\"."
+      },
+      {
+       "w": "$-3 \\le x \\le 3$",
+       "r": "\"Less than\" means AND."
       }
      ],
      "marks": 1
@@ -4894,8 +5411,16 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "Center: $\\frac{-4 + 10}{2} = 3$. Distance: $10 - 3 = 7$.",
-       "r": "Two outer pieces mean \"greater than\"."
+       "w": "Center: $\\frac{-4 + 10}{2} = 3$",
+       "r": "The center is halfway between the two ends."
+      },
+      {
+       "w": "Distance: $10 - 3 = 7$",
+       "r": "Find how far each end is from the center."
+      },
+      {
+       "w": "$|x - 3| > 7$",
+       "r": "There are two outer pieces, so the distance is \"greater than\". The ends are not included."
       }
      ],
      "marks": 1
@@ -4914,18 +5439,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$-2 < x - 6 < 2$",
-         "r": "Less than means AND.",
-         "m": 1
+         "r": "$|A| < c$ means $-c < A < c$.",
+         "m": "M1"
         },
         {
          "w": "$4 < x < 8$",
-         "r": "Add 6 to all three parts.",
-         "m": 1
+         "r": "Add $6$ to all three parts.",
+         "m": "A1"
         },
         {
          "w": "$(4, 8)$",
-         "r": "Neither end is included.",
-         "m": 1
+         "r": "Neither end is included, so use round brackets.",
+         "m": "A1"
         }
        ],
        "ans": "$(4, 8)$"
@@ -4937,18 +5462,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$x + 3 \\le -5$ or $x + 3 \\ge 5$",
-         "r": "Greater than means OR.",
-         "m": 1
+         "r": "$|A| \\ge c$ means $A \\le -c$ or $A \\ge c$.",
+         "m": "M1"
         },
         {
          "w": "$x \\le -8$ or $x \\ge 2$",
-         "r": "Subtract 3 in each.",
-         "m": 1
+         "r": "Subtract $3$ in each.",
+         "m": "A1"
         },
         {
          "w": "$(-\\infty, -8] \\cup [2, \\infty)$",
-         "r": "Both ends are included.",
-         "m": 1
+         "r": "Both ends are included, so use square brackets there.",
+         "m": "A1"
         }
        ],
        "ans": "$(-\\infty, -8] \\cup [2, \\infty)$"
@@ -4970,28 +5495,28 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$-2|x + 4| > -10$",
-         "r": "Subtract 9.",
-         "m": 1
+         "r": "Subtract $9$ from both sides.",
+         "m": "M1"
         },
         {
          "w": "$|x + 4| < 5$",
-         "r": "Divide by $-2$ and flip.",
-         "m": 1
+         "r": "Divide by $-2$ and flip the sign.",
+         "m": "A1"
         },
         {
          "w": "$-5 < x + 4 < 5$",
          "r": "Now it is \"less than\", so use AND.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$-9 < x < 1$",
-         "r": "Subtract 4 from all three parts.",
-         "m": 1
+         "w": "$-9 < x < 1$, or $(-9, 1)$",
+         "r": "Subtract $4$ from all three parts.",
+         "m": "A1"
         },
         {
          "w": "[[nl -12 4 2 | (-9,1)]]",
-         "r": "Open circles at both ends.",
-         "m": 1
+         "r": "Draw open circles at both ends and shade between them.",
+         "m": "A1"
         }
        ],
        "ans": "$(-9, 1)$"
@@ -5012,24 +5537,24 @@ window.UNITS.u1={
        "text": "Find all $x$ for which $1 < |x - 2| \\le 5$. Give your answer as intervals.",
        "sol": [
         {
-         "w": "$|x - 2| \\le 5$ gives $-3 \\le x \\le 7$",
-         "r": "Up to 5 away from 2.",
-         "m": 1
+         "w": "$|x - 2| \\le 5$: $\\; -5 \\le x - 2 \\le 5$, so $-3 \\le x \\le 7$",
+         "r": "Split the statement in two. This part means \"up to $5$ away from $2$\".",
+         "m": "A1"
         },
         {
-         "w": "$|x - 2| > 1$ gives $x < 1$ or $x > 3$",
-         "r": "More than 1 away from 2.",
-         "m": 1
+         "w": "$|x - 2| > 1$: $\\; x - 2 < -1$ or $x - 2 > 1$, so $x < 1$ or $x > 3$",
+         "r": "This part means \"more than $1$ away from $2$\".",
+         "m": "A1"
         },
         {
-         "w": "[[nl -5 9 | [-3,1) U (3,7]]]",
-         "r": "Keep the numbers that satisfy both.",
-         "m": 1
+         "w": "[[nl -5 9 | up to 5 away: [-3,7] | over 1 away: (-oo,1) U (3,oo) | both: [-3,1) U (3,7]]]",
+         "r": "Both conditions must be true, so keep the overlap.",
+         "m": "M1"
         },
         {
          "w": "$[-3, 1) \\cup (3, 7]$",
-         "r": "Write both pieces.",
-         "m": 1
+         "r": "Write both pieces. $-3$ and $7$ are included, but $1$ and $3$ are not.",
+         "m": "A1"
         }
        ],
        "ans": "$[-3, 1) \\cup (3, 7]$"
@@ -5040,14 +5565,14 @@ window.UNITS.u1={
        "text": "The solution of $|x - a| \\le b$ is $[-1.5, 6.5]$. Find $a$ and $b$.",
        "sol": [
         {
-         "w": "$a = \\dfrac{-1.5 + 6.5}{2}$",
-         "r": "$a$ is the center.",
-         "m": 1
+         "w": "$a = \\dfrac{-1.5 + 6.5}{2} = \\dfrac{5}{2} = 2.5$",
+         "r": "$a$ is the center, halfway between the ends.",
+         "m": "A1"
         },
         {
-         "w": "$b = 6.5 - 2.5$",
+         "w": "$b = 6.5 - 2.5 = 4$",
          "r": "$b$ is the distance from the center to an end.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$a = 2.5$ and $b = 4$"
@@ -5182,11 +5707,11 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$|x + 8| < -4$",
-       "r": "Add 5."
+       "r": "Get the absolute value alone: add $5$ to both sides."
       },
       {
-       "w": "No solution",
-       "r": "A distance can't be below $-4$."
+       "w": "$|x + 8| \\ge 0$, so it is never below $-4$",
+       "r": "A distance is never negative. There is no solution."
       }
      ],
      "marks": 1
@@ -5220,8 +5745,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$|x - 9| \\ge 0 > -1$",
-       "r": "So it always holds."
+       "w": "$|x - 9| \\ge 0$ for every $x$",
+       "r": "An absolute value is a distance."
+      },
+      {
+       "w": "$0 > -1$, so $|x - 9| > -1$ for every $x$",
+       "r": "Zero or more is always greater than $-1$."
       }
      ],
      "marks": 1
@@ -5255,8 +5784,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "w": "$|2x - 6| \\ge 0$, so $|2x - 6| \\le 0$ needs $|2x - 6| = 0$",
+       "r": "A distance cannot be below $0$. Only the equality can be true."
+      },
+      {
        "w": "$2x - 6 = 0$, so $x = 3$",
-       "r": "Only the equality can hold."
+       "r": "Add $6$, then divide by $2$."
       }
      ],
      "marks": 1
@@ -5290,8 +5823,12 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "$|x| \\ge 0 > -3$",
-       "r": "One line of reasoning is enough."
+       "w": "$|x| \\ge 0 > -3$ for every $x$",
+       "r": "This one line shows that every number is a solution."
+      },
+      {
+       "w": "$|A| > c$ splits into $A < -c$ or $A > c$ only for positive $c$",
+       "r": "Here $c = -3$, so the rule for splitting does not apply, although it gave the right answer."
       }
      ],
      "marks": 1
@@ -5309,9 +5846,9 @@ window.UNITS.u1={
        "text": "$|x + 5| < -1$",
        "sol": [
         {
-         "w": "A distance is never below $-1$.",
-         "r": "So nothing works.",
-         "m": 1
+         "w": "$|x + 5| \\ge 0$, so it is never below $-1$: no solution",
+         "r": "A distance is never negative.",
+         "m": "A1"
         }
        ],
        "ans": "No solution"
@@ -5322,9 +5859,9 @@ window.UNITS.u1={
        "text": "$|4x| \\ge -6$",
        "sol": [
         {
-         "w": "A distance is always at least $-6$.",
-         "r": "So everything works.",
-         "m": 1
+         "w": "$|4x| \\ge 0 > -6$ for every $x$: all real numbers",
+         "r": "A distance is always at least $0$, so it is always above $-6$.",
+         "m": "A1"
         }
        ],
        "ans": "All real numbers"
@@ -5335,9 +5872,9 @@ window.UNITS.u1={
        "text": "$|x - 7| \\le 0$",
        "sol": [
         {
-         "w": "$x - 7 = 0$",
-         "r": "Only a distance of exactly 0 works.",
-         "m": 1
+         "w": "$x - 7 = 0$, so $x = 7$",
+         "r": "A distance cannot be below $0$, so it must be exactly $0$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 7$"
@@ -5359,18 +5896,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$3|x - 2| \\le -6$",
-         "r": "Subtract 10.",
-         "m": 1
+         "r": "Subtract $10$ from both sides.",
+         "m": "M1"
         },
         {
          "w": "$|x - 2| \\le -2$",
-         "r": "Divide by 3.",
-         "m": 1
+         "r": "Divide both sides by $3$.",
+         "m": "A1"
         },
         {
-         "w": "A distance can't be at most $-2$.",
-         "r": "Give the reason.",
-         "m": 1
+         "w": "No solution",
+         "r": "A distance is never negative, so it cannot be $-2$ or less.",
+         "m": "R1"
         }
        ],
        "ans": "No solution"
@@ -5382,18 +5919,18 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$-4|x + 3| < 0$",
-         "r": "Subtract 7.",
-         "m": 1
+         "r": "Subtract $7$ from both sides.",
+         "m": "M1"
         },
         {
          "w": "$|x + 3| > 0$",
-         "r": "Divide by $-4$ and flip.",
-         "m": 1
+         "r": "Divide by $-4$ and flip the sign.",
+         "m": "A1"
         },
         {
-         "w": "This is true unless $x + 3 = 0$.",
-         "r": "Only a distance of exactly 0 fails.",
-         "m": 1
+         "w": "All real numbers except $-3$",
+         "r": "Every distance is greater than $0$, unless $x + 3 = 0$.",
+         "m": "A1"
         }
        ],
        "ans": "All real numbers except $-3$"
@@ -5415,13 +5952,13 @@ window.UNITS.u1={
        "sol": [
         {
          "w": "$|x - 5| < 3 - k$",
-         "r": "Isolate the absolute value.",
-         "m": 1
+         "r": "Subtract $k$ from both sides.",
+         "m": "M1"
         },
         {
-         "w": "There is no solution when $3 - k \\le 0$.",
-         "r": "A distance can't be below zero or a negative number.",
-         "m": 1
+         "w": "$3 - k \\le 0$, so $k \\ge 3$",
+         "r": "A distance cannot be less than $0$ or less than a negative number.",
+         "m": "A1"
         }
        ],
        "ans": "$k \\ge 3$"
@@ -5432,14 +5969,14 @@ window.UNITS.u1={
        "text": "Solve the inequality when $k = -1$.",
        "sol": [
         {
-         "w": "$|x - 5| < 4$",
-         "r": "$3 - (-1) = 4$",
-         "m": 1
+         "w": "$|x - 5| < 3 - (-1)$, so $|x - 5| < 4$",
+         "r": "Substitute $k = -1$.",
+         "m": "M1"
         },
         {
-         "w": "$-4 < x - 5 < 4$",
-         "r": "Less than means AND.",
-         "m": 1
+         "w": "$-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$",
+         "r": "\"Less than\" means AND. Add $5$ to all three parts.",
+         "m": "A1"
         }
        ],
        "ans": "$(1, 9)$"
@@ -5450,14 +5987,14 @@ window.UNITS.u1={
        "text": "Find the value of $k$ for which the solution is $(3, 7)$.",
        "sol": [
         {
-         "w": "The ends are 2 away from the center, 5, so $3 - k = 2$.",
-         "r": "Compare with $|x - 5| < 2$.",
-         "m": 1
+         "w": "Center $5$ and distance $7 - 5 = 2$, so $|x - 5| < 2$",
+         "r": "Write the inequality that has the solution $(3, 7)$.",
+         "m": "M1"
         },
         {
-         "w": "$k = 3 - 2$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$3 - k = 2$, so $k = 1$",
+         "r": "Compare with $|x - 5| < 3 - k$.",
+         "m": "A1"
         }
        ],
        "ans": "$k = 1$"
@@ -5501,11 +6038,15 @@ window.UNITS.u1={
    "sol": [
     {
      "w": "$6 - 2(9)$",
-     "r": "Exponent first."
+     "r": "Exponent first. The brackets show that all of $-3$ is squared: $(-3)(-3) = 9$."
     },
     {
-     "w": "$6 - 18 = -12$",
-     "r": "Multiply, then subtract."
+     "w": "$6 - 18$",
+     "r": "Multiply before you subtract."
+    },
+    {
+     "w": "$-12$",
+     "r": "Subtract."
     }
    ],
    "marks": 1,
@@ -5543,8 +6084,12 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "$\\sqrt{90} > \\sqrt{81} = 9$",
-     "r": "Every other number is less than 9."
+     "w": "$\\sqrt{81} < \\sqrt{90} < \\sqrt{100}$, so $9 < \\sqrt{90} < 10$",
+     "r": "Compare $90$ with the nearest perfect squares."
+    },
+    {
+     "w": "$\\sqrt{90}$ is the largest",
+     "r": "Every other number is less than $9$."
     }
    ],
    "marks": 1,
@@ -5583,8 +6128,12 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "$4x + 3 = 4x - 1$ leaves $3 = -1$",
-     "r": "The lines are parallel."
+     "w": "$4x + 3 = 4x - 1$",
+     "r": "The $x$-terms cancel only when their coefficients are equal, so try $k = 4$."
+    },
+    {
+     "w": "$3 = -1$, which is false",
+     "r": "Subtract $4x$ from both sides. There is no solution."
     }
    ],
    "marks": 1,
@@ -5622,12 +6171,16 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "$3(x - 1) = 2x + 12$",
-     "r": "Multiply every term by 12."
+     "w": "$12 \\cdot \\frac{x - 1}{4} = 12 \\cdot \\frac{x}{6} + 12 \\cdot 1$",
+     "r": "The lowest common multiple of $4$ and $6$ is $12$. Multiply every term, including the $1$."
     },
     {
-     "w": "$x = 15$",
-     "r": "Then solve."
+     "w": "$3(x - 1) = 2x + 12$",
+     "r": "Cancel the denominators."
+    },
+    {
+     "w": "$3x - 3 = 2x + 12$, so $x = 15$",
+     "r": "Expand, subtract $2x$, then add $3$."
     }
    ],
    "marks": 1,
@@ -5665,8 +6218,16 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "w": "$-3x > 12$",
+     "r": "Step 1 is correct: subtract $8$ from both sides."
+    },
+    {
      "w": "$x < -4$",
-     "r": "Divide by $-3$ and flip."
+     "r": "Divide by $-3$. It is negative, so the sign must flip. Step 2 did not do this."
+    },
+    {
+     "w": "$x = -5$: $\\; 8 - 3(-5) = 23 > 20$",
+     "r": "Check with a number below $-4$. It works."
     }
    ],
    "marks": 1,
@@ -5705,8 +6266,12 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "$-5 \\le x < 2$",
-     "r": "Written as one line."
+     "w": "Square bracket at $-5$: $\\; x \\ge -5$. Round bracket at $2$: $\\; x < 2$",
+     "r": "Read each end of the interval."
+    },
+    {
+     "w": "$x \\ge -5$ and $x < 2$, or $-5 \\le x < 2$",
+     "r": "One interval is an overlap, so the joining word is AND."
     }
    ],
    "marks": 1,
@@ -5745,8 +6310,16 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "There is an overlap only when $a < b$.",
-     "r": "So no overlap means $a \\ge b$."
+     "w": "$a < b$: the numbers between $a$ and $b$ work",
+     "r": "There is an overlap only in this case."
+    },
+    {
+     "w": "$a = b$: $\\; x > a$ and $x < a$ has no solution",
+     "r": "Test the endpoint."
+    },
+    {
+     "w": "$a \\ge b$",
+     "r": "No solution means that there is no overlap."
     }
    ],
    "marks": 1,
@@ -5784,8 +6357,16 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "$x = -4$ or $x = -8$",
-     "r": "Go 2 each way from $-6$."
+     "w": "$|x + 6| = |x - (-6)|$",
+     "r": "Write the inside as a subtraction to see the center."
+    },
+    {
+     "w": "$x$ is $2$ units from $-6$",
+     "r": "$|x - a|$ is the distance from $x$ to $a$."
+    },
+    {
+     "w": "$-6 + 2 = -4$ and $-6 - 2 = -8$",
+     "r": "Go $2$ units each way to find the points."
     }
    ],
    "marks": 1,
@@ -5823,8 +6404,16 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "$x = 1$: $2 = 2$. $x = \\frac{1}{5}$: $\\frac{6}{5} \\ne -\\frac{6}{5}$.",
-     "r": "Only $x = 1$ works."
+     "w": "$x + 1 = 4x - 2$ gives $x = 1$, and $x + 1 = -(4x - 2)$ gives $x = \\frac{1}{5}$",
+     "r": "These are the two possible answers."
+    },
+    {
+     "w": "$x = 1$: $\\; |2| = 2$ and $4(1) - 2 = 2$",
+     "r": "The sides are equal, so keep it."
+    },
+    {
+     "w": "$x = \\frac{1}{5}$: $\\; \\frac{6}{5}$ but $\\frac{4}{5} - 2 = -\\frac{6}{5}$",
+     "r": "The sides are different, so reject it."
     }
    ],
    "marks": 1,
@@ -5862,8 +6451,16 @@ window.UNITS.u1={
    ],
    "sol": [
     {
-     "w": "Center: $\\frac{-2 + 8}{2} = 3$. Distance: $8 - 3 = 5$.",
-     "r": "The part between means \"less than\"."
+     "w": "Center: $\\frac{-2 + 8}{2} = 3$",
+     "r": "The center is halfway between the ends."
+    },
+    {
+     "w": "Distance: $8 - 3 = 5$",
+     "r": "Find how far each end is from the center."
+    },
+    {
+     "w": "$|x - 3| < 5$",
+     "r": "The solution is the part between the ends, so the distance is \"less than\"."
     }
    ],
    "marks": 1,
@@ -5887,18 +6484,18 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$\\dfrac{7}{8} - \\dfrac{2}{3} \\times \\dfrac{1}{4}$",
-       "r": "Exponent first.",
-       "m": 1
+       "r": "Exponent first: $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$.",
+       "m": "M1"
       },
       {
-       "w": "$\\dfrac{7}{8} - \\dfrac{1}{6}$",
-       "r": "Then multiply.",
-       "m": 1
+       "w": "$\\dfrac{7}{8} - \\dfrac{2}{12} = \\dfrac{7}{8} - \\dfrac{1}{6}$",
+       "r": "Multiply before you subtract.",
+       "m": "A1"
       },
       {
-       "w": "$\\dfrac{21}{24} - \\dfrac{4}{24}$",
-       "r": "Use the common denominator 24.",
-       "m": 1
+       "w": "$\\dfrac{21}{24} - \\dfrac{4}{24} = \\dfrac{17}{24}$",
+       "r": "Use the lowest common denominator of $8$ and $6$, which is $24$.",
+       "m": "A1"
       }
      ],
      "ans": "$\\dfrac{17}{24}$"
@@ -5923,19 +6520,19 @@ window.UNITS.u1={
      "text": "Simplify $\\sqrt{27} + 2\\sqrt{48}$.",
      "sol": [
       {
-       "w": "$3\\sqrt{3}$",
-       "r": "$27 = 9 \\times 3$",
-       "m": 1
+       "w": "$\\sqrt{27} = \\sqrt{9 \\times 3} = 3\\sqrt{3}$",
+       "r": "Take the largest perfect square out of $27$.",
+       "m": "M1"
       },
       {
-       "w": "$2 \\times 4\\sqrt{3} = 8\\sqrt{3}$",
-       "r": "$48 = 16 \\times 3$",
-       "m": 1
+       "w": "$2\\sqrt{48} = 2\\sqrt{16 \\times 3} = 2 \\times 4\\sqrt{3} = 8\\sqrt{3}$",
+       "r": "Do the same with $48$, and multiply by the $2$ outside.",
+       "m": "A1"
       },
       {
-       "w": "$(3 + 8)\\sqrt{3}$",
-       "r": "Combine like terms.",
-       "m": 1
+       "w": "$3\\sqrt{3} + 8\\sqrt{3} = 11\\sqrt{3}$",
+       "r": "Both are multiples of $\\sqrt{3}$, so combine them.",
+       "m": "A1"
       }
      ],
      "ans": "$11\\sqrt{3}$"
@@ -5960,14 +6557,14 @@ window.UNITS.u1={
      "text": "For how many days would the full reservoir last? Give an ordinary number.",
      "sol": [
       {
-       "w": "$\\dfrac{4.5 \\times 10^7}{1.5 \\times 10^5} = 3 \\times 10^2$",
-       "r": "Divide the front numbers and subtract the exponents.",
-       "m": 1
+       "w": "$\\dfrac{4.5 \\times 10^7}{1.5 \\times 10^5} = \\dfrac{4.5}{1.5} \\times 10^{7 - 5}$",
+       "r": "Divide the volume by the amount used each day. Divide the front numbers and subtract the exponents.",
+       "m": "M1"
       },
       {
-       "w": "$300$",
+       "w": "$= 3 \\times 10^2 = 300$ days",
        "r": "Write it as an ordinary number.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$300$ days"
@@ -5978,9 +6575,9 @@ window.UNITS.u1={
      "text": "The city actually uses $148{,}620$ m³ each day. Round this to 3 significant figures.",
      "sol": [
       {
-       "w": "$149{,}000$",
-       "r": "The next digit is 6, so round up.",
-       "m": 1
+       "w": "$\\mathbf{148}{,}620 \\to 149{,}000$ m³",
+       "r": "The third figure is $8$ and the next digit is $6$, so round up. Fill the other places with zeros.",
+       "m": "A1"
       }
      ],
      "ans": "$149{,}000$ m³"
@@ -6006,18 +6603,21 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$7 - 6x + 8 = 3 - 2x$",
-       "r": "Expand.",
-       "m": 1
+       "r": "Expand. $-2 \\times (-4) = +8$.",
+       "m": "M1"
       },
       {
        "w": "$15 - 6x = 3 - 2x$",
-       "r": "Combine like terms.",
-       "m": 1
+       "r": "Combine $7 + 8$.",
+       "m": "A1"
       },
       {
-       "w": "$12 = 4x$",
-       "r": "Collect terms.",
-       "m": 1
+       "w": "$12 = 4x$, so $x = 3$",
+       "r": "Add $6x$ and subtract $3$ on both sides, then divide by $4$.",
+       "m": "A1"
+      },
+      {
+       "n": "Check: $7 - 2(5) = -3$ and $3 - 2(3) = -3$."
       }
      ],
      "ans": "$x = 3$"
@@ -6042,24 +6642,27 @@ window.UNITS.u1={
      "text": "Solve $\\dfrac{3x + 1}{4} - \\dfrac{x}{6} = 2$.",
      "sol": [
       {
-       "w": "$3(3x + 1) - 2x = 24$",
-       "r": "Multiply every term by 12.",
-       "m": 1
+       "w": "$12 \\cdot \\dfrac{3x + 1}{4} - 12 \\cdot \\dfrac{x}{6} = 12 \\cdot 2$, so $3(3x + 1) - 2x = 24$",
+       "r": "The lowest common denominator is $12$. Multiply every term by it.",
+       "m": "M1"
       },
       {
        "w": "$9x + 3 - 2x = 24$",
-       "r": "Expand.",
-       "m": 1
+       "r": "Expand the bracket.",
+       "m": "A1"
       },
       {
        "w": "$7x + 3 = 24$",
-       "r": "Combine like terms.",
-       "m": 1
+       "r": "Combine $9x - 2x$.",
+       "m": "A1"
       },
       {
-       "w": "$7x = 21$",
-       "r": "Subtract 3.",
-       "m": 1
+       "w": "$7x = 21$, so $x = 3$",
+       "r": "Subtract $3$, then divide by $7$.",
+       "m": "A1"
+      },
+      {
+       "n": "Check: $\\frac{10}{4} - \\frac{3}{6} = 2.5 - 0.5 = 2$."
       }
      ],
      "ans": "$x = 3$"
@@ -6084,14 +6687,14 @@ window.UNITS.u1={
      "text": "Solve $-\\dfrac{x}{7} \\ge 3$, and state one integer that is a solution.",
      "sol": [
       {
-       "w": "$x \\le -21$",
-       "r": "Multiply by $-7$ and flip.",
-       "m": 1
+       "w": "$x \\le 3 \\times (-7)$, so $x \\le -21$",
+       "r": "Multiply both sides by $-7$. It is negative, so the sign flips.",
+       "m": "M1"
       },
       {
-       "w": "$-21$ or any smaller integer",
-       "r": "$-21$ is included.",
-       "m": 1
+       "w": "$x \\le -21$, for example $x = -30$",
+       "r": "Any integer that is $-21$ or less is correct. Check: $\\frac{30}{7} = 4.29 \\ge 3$.",
+       "m": "A1"
       }
      ],
      "ans": "$x \\le -21$, for example $x = -30$"
@@ -6117,18 +6720,18 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$4x + 8 < 3x - 2 + 2x$",
-       "r": "Expand. $-2 \\times -x = +2x$.",
-       "m": 1
+       "r": "Expand both brackets. $-2 \\times (-x) = +2x$.",
+       "m": "M1"
       },
       {
        "w": "$4x + 8 < 5x - 2$",
-       "r": "Combine like terms.",
-       "m": 1
+       "r": "Combine $3x + 2x$.",
+       "m": "A1"
       },
       {
-       "w": "$10 < x$",
-       "r": "Collect terms.",
-       "m": 1
+       "w": "$10 < x$, so $x > 10$",
+       "r": "Subtract $4x$ and add $2$ on both sides, then write $x$ first.",
+       "m": "A1"
       }
      ],
      "ans": "$x > 10$"
@@ -6154,13 +6757,13 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$-3 \\le x < 4$",
-       "r": "Closed circle at $-3$, open circle at 4.",
-       "m": 1
+       "r": "The closed circle includes $-3$. The open circle leaves out $4$.",
+       "m": "A1"
       },
       {
        "w": "$[-3, 4)$",
-       "r": "Match the brackets to the circles.",
-       "m": 1
+       "r": "A closed circle matches a square bracket, and an open circle matches a round one.",
+       "m": "A1"
       }
      ],
      "ans": "$-3 \\le x < 4$, or $[-3, 4)$"
@@ -6186,23 +6789,23 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$-6 < -3x \\le 12$",
-       "r": "Subtract 1 from all three parts.",
-       "m": 1
+       "r": "Subtract $1$ from all three parts.",
+       "m": "M1"
       },
       {
        "w": "$2 > x \\ge -4$",
-       "r": "Divide by $-3$ and flip both signs.",
-       "m": 1
+       "r": "Divide all three parts by $-3$ and flip **both** signs.",
+       "m": "A1"
       },
       {
-       "w": "$-4 \\le x < 2$",
+       "w": "$-4 \\le x < 2$, or $[-4, 2)$",
        "r": "Write it from smallest to largest.",
-       "m": 1
+       "m": "A1"
       },
       {
        "w": "[[nl -7 5 | [-4,2)]]",
-       "r": "Closed circle at $-4$, open circle at 2.",
-       "m": 1
+       "r": "Draw a closed circle at $-4$ and an open circle at $2$.",
+       "m": "A1"
       }
      ],
      "ans": "$[-4, 2)$"
@@ -6227,19 +6830,19 @@ window.UNITS.u1={
      "text": "Solve $2x + 7 < 1$ or $4 - x \\le 9$.",
      "sol": [
       {
-       "w": "$x < -3$",
-       "r": "Subtract 7 and divide by 2.",
-       "m": 1
+       "w": "$2x < -6$, so $x < -3$",
+       "r": "Solve the first one: subtract $7$, then divide by $2$.",
+       "m": "A1"
       },
       {
-       "w": "$x \\ge -5$",
-       "r": "Subtract 4, then multiply by $-1$ and flip.",
-       "m": 1
+       "w": "$-x \\le 5$, so $x \\ge -5$",
+       "r": "Solve the second one: subtract $4$, then multiply by $-1$ and flip.",
+       "m": "A1"
       },
       {
-       "w": "Together they cover the whole line.",
-       "r": "OR keeps everything shaded.",
-       "m": 1
+       "w": "[[nl -9 3 | x < -3: (-oo,-3) | x ≥ -5: [-5,oo) | OR: (-oo,oo)]] All real numbers",
+       "r": "OR keeps everything shaded, and the two rows cover the whole line.",
+       "m": "A1"
       }
      ],
      "ans": "All real numbers"
@@ -6264,24 +6867,24 @@ window.UNITS.u1={
      "text": "Solve $\\dfrac{|2x - 5|}{3} + 1 = 4$.",
      "sol": [
       {
-       "w": "$\\dfrac{|2x-5|}{3} = 3$",
-       "r": "Subtract 1.",
-       "m": 1
+       "w": "$\\dfrac{|2x - 5|}{3} = 3$",
+       "r": "Subtract $1$ from both sides.",
+       "m": "M1"
       },
       {
        "w": "$|2x - 5| = 9$",
-       "r": "Multiply by 3.",
-       "m": 1
+       "r": "Multiply both sides by $3$. Now the absolute value is alone.",
+       "m": "A1"
       },
       {
        "w": "$2x - 5 = 9$ or $2x - 5 = -9$",
-       "r": "Write two cases.",
-       "m": 1
+       "r": "Write the two cases.",
+       "m": "M1"
       },
       {
-       "w": "$x = 7$ or $x = -2$",
-       "r": "Solve each one.",
-       "m": 1
+       "w": "$2x = 14$ or $2x = -4$, so $x = 7$ or $x = -2$",
+       "r": "Add $5$ in each case, then divide by $2$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 7$ or $x = -2$"
@@ -6306,24 +6909,24 @@ window.UNITS.u1={
      "text": "Solve $|3x - 2| = x - 6$.",
      "sol": [
       {
-       "w": "$3x - 2 = x - 6$ gives $x = -2$",
-       "r": "First case.",
-       "m": 1
+       "w": "$3x - 2 = x - 6$, so $2x = -4$ and $x = -2$",
+       "r": "First case: subtract $x$ and add $2$, then divide by $2$.",
+       "m": "M1"
       },
       {
-       "w": "$3x - 2 = -(x - 6)$ gives $x = 2$",
-       "r": "Second case.",
-       "m": 1
+       "w": "$3x - 2 = -x + 6$, so $4x = 8$ and $x = 2$",
+       "r": "Second case: use $-(x - 6)$. Add $x$ and $2$, then divide by $4$.",
+       "m": "A1"
       },
       {
-       "w": "$x = -2$: $8 \\ne -8$",
-       "r": "Reject it.",
-       "m": 1
+       "w": "$x = -2$: $\\; |-8| = 8$ but $-2 - 6 = -8$",
+       "r": "Check. The sides are different, so reject it.",
+       "m": "M1"
       },
       {
-       "w": "$x = 2$: $4 \\ne -4$",
-       "r": "Reject this one too.",
-       "m": 1
+       "w": "$x = 2$: $\\; |4| = 4$ but $2 - 6 = -4$, so there is no solution",
+       "r": "Check. Reject this one too. Both answers are extraneous.",
+       "m": "A1"
       }
      ],
      "ans": "No solution"
@@ -6348,24 +6951,24 @@ window.UNITS.u1={
      "text": "Solve $2|x - 3| + 1 \\ge 9$. Give your answer as an interval.",
      "sol": [
       {
-       "w": "$|x - 3| \\ge 4$",
-       "r": "Subtract 1 and divide by 2.",
-       "m": 1
+       "w": "$2|x - 3| \\ge 8$, so $|x - 3| \\ge 4$",
+       "r": "Subtract $1$, then divide by $2$.",
+       "m": "M1"
       },
       {
        "w": "$x - 3 \\le -4$ or $x - 3 \\ge 4$",
-       "r": "At least 4 away means OR.",
-       "m": 1
+       "r": "$|A| \\ge c$ means $A \\le -c$ or $A \\ge c$.",
+       "m": "M1"
       },
       {
        "w": "$x \\le -1$ or $x \\ge 7$",
-       "r": "Add 3 in each.",
-       "m": 1
+       "r": "Add $3$ in each.",
+       "m": "A1"
       },
       {
        "w": "$(-\\infty, -1] \\cup [7, \\infty)$",
        "r": "Both ends are included.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$(-\\infty, -1] \\cup [7, \\infty)$"
@@ -6391,18 +6994,18 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$-2|x + 6| \\ge 0$",
-       "r": "Subtract 8.",
-       "m": 1
+       "r": "Subtract $8$ from both sides.",
+       "m": "M1"
       },
       {
        "w": "$|x + 6| \\le 0$",
-       "r": "Divide by $-2$ and flip.",
-       "m": 1
+       "r": "Divide by $-2$ and flip the sign.",
+       "m": "A1"
       },
       {
-       "w": "A distance can't be below 0, so it must equal 0.",
-       "r": "Explain it.",
-       "m": 1
+       "w": "$x + 6 = 0$, so $x = -6$",
+       "r": "A distance cannot be below $0$, so it must be exactly $0$.",
+       "m": "R1"
       }
      ],
      "ans": "$x = -6$"
@@ -6427,14 +7030,14 @@ window.UNITS.u1={
      "text": "Write an expression for the cost of $n$ shirts at each shop.",
      "sol": [
       {
-       "w": "$600 + 120n$",
-       "r": "Shop A: the set-up fee and the shirts.",
-       "m": 1
+       "w": "A: $600 + 120n$",
+       "r": "Add the set-up fee to the cost of $n$ shirts.",
+       "m": "A1"
       },
       {
-       "w": "$160n$",
-       "r": "Shop B: the shirts only.",
-       "m": 1
+       "w": "B: $160n$",
+       "r": "There is no set-up fee.",
+       "m": "A1"
       }
      ],
      "ans": "A: $600 + 120n$ and B: $160n$"
@@ -6446,13 +7049,13 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$600 + 120n = 160n$",
-       "r": "Set the costs equal.",
-       "m": 1
+       "r": "Set the two costs equal.",
+       "m": "M1"
       },
       {
-       "w": "$600 = 40n$",
-       "r": "Subtract $120n$.",
-       "m": 1
+       "w": "$600 = 40n$, so $n = 15$ shirts",
+       "r": "Subtract $120n$, then divide by $40$.",
+       "m": "A1"
       }
      ],
      "ans": "$n = 15$"
@@ -6464,18 +7067,18 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$3000 \\le 600 + 120n \\le 4200$",
-       "r": "The cost lies between the two amounts.",
-       "m": 1
+       "r": "The cost at shop A is between the two amounts, and both ends are included.",
+       "m": "M1"
       },
       {
        "w": "$2400 \\le 120n \\le 3600$",
-       "r": "Subtract 600 from all three parts.",
-       "m": 1
+       "r": "Subtract $600$ from all three parts.",
+       "m": "A1"
       },
       {
-       "w": "$20 \\le n \\le 30$",
-       "r": "Divide by 120.",
-       "m": 1
+       "w": "$20 \\le n \\le 30$, so from $20$ to $30$ shirts",
+       "r": "Divide all three parts by $120$.",
+       "m": "A1"
       }
      ],
      "ans": "From 20 to 30 shirts"
@@ -6486,14 +7089,14 @@ window.UNITS.u1={
      "text": "A second club can spend at most 3,000 baht. Which shop lets it buy more shirts, and how many can it buy there?",
      "sol": [
       {
-       "w": "A: $n \\le 20$. B: $160n \\le 3000$, so $n \\le 18.75$, which means 18 shirts.",
-       "r": "The number of shirts must be whole.",
-       "m": 1
+       "w": "A: $600 + 120n \\le 3000$ gives $n \\le 20$. $\\;$ B: $160n \\le 3000$ gives $n \\le 18.75$",
+       "r": "\"At most\" means $\\le$. Solve one inequality for each shop.",
+       "m": "M1"
       },
       {
-       "w": "Shop A gives more shirts.",
-       "r": "Compare 20 with 18.",
-       "m": 1
+       "w": "Shop A, with $20$ shirts",
+       "r": "Shop B gives only $18$, because the number of shirts must be whole.",
+       "m": "A1"
       }
      ],
      "ans": "Shop A, with 20 shirts"
@@ -6520,14 +7123,14 @@ window.UNITS.u1={
      "text": "Write an absolute value inequality for the safe temperatures.",
      "sol": [
       {
-       "w": "The center is 26 and the greatest distance is 2.5.",
-       "r": "\"No more than\" includes the ends.",
-       "m": 1
+       "w": "Center $26$, greatest distance $2.5$",
+       "r": "\"No more than $2.5$ away\" means that the distance is at most $2.5$.",
+       "m": "M1"
       },
       {
        "w": "$|T - 26| \\le 2.5$",
-       "r": "Put them in place.",
-       "m": 1
+       "r": "Use $|T - \\text{center}| \\le \\text{distance}$.",
+       "m": "A1"
       }
      ],
      "ans": "$|T - 26| \\le 2.5$"
@@ -6539,13 +7142,13 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$-2.5 \\le T - 26 \\le 2.5$",
-       "r": "Less than or equal means AND.",
-       "m": 1
+       "r": "$|A| \\le c$ means $-c \\le A \\le c$.",
+       "m": "M1"
       },
       {
-       "w": "$23.5 \\le T \\le 28.5$",
-       "r": "Add 26 to all three parts.",
-       "m": 1
+       "w": "$23.5 \\le T \\le 28.5$, or $[23.5, 28.5]$",
+       "r": "Add $26$ to all three parts.",
+       "m": "A1"
       }
      ],
      "ans": "$[23.5, 28.5]$"
@@ -6557,13 +7160,13 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$T < 23.5$ or $T > 28.5$",
-       "r": "These are the two outer parts.",
-       "m": 1
+       "r": "Not safe means outside the interval from part (b).",
+       "m": "M1"
       },
       {
-       "w": "The ends are safe, so they are left out.",
-       "r": "Use round brackets.",
-       "m": 1
+       "w": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$",
+       "r": "The ends are safe, so leave them out with round brackets.",
+       "m": "A1"
       }
      ],
      "ans": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$"
@@ -6575,13 +7178,13 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$26 - 0.4h < 23.5$",
-       "r": "The temperature after $h$ hours is $26 - 0.4h$.",
-       "m": 1
+       "r": "After $h$ hours the temperature has fallen by $0.4h$. The alarm sounds below $23.5$.",
+       "m": "M1"
       },
       {
-       "w": "$h > \\dfrac{2.5}{0.4}$",
-       "r": "Subtract 26, then divide by $-0.4$ and flip.",
-       "m": 1
+       "w": "$-0.4h < -2.5$, so $h > \\dfrac{2.5}{0.4} = 6.25$ hours",
+       "r": "Subtract $26$. Then divide by $-0.4$ and flip the sign.",
+       "m": "A1"
       }
      ],
      "ans": "Just after $6.25$ hours"
@@ -6609,24 +7212,24 @@ window.UNITS.u1={
      "text": "Solve the equation when $k = 0$, and check your answers.",
      "sol": [
       {
-       "w": "$2x - 6 = x$ gives $x = 6$",
-       "r": "First case.",
-       "m": 1
+       "w": "$2x - 6 = x$ or $2x - 6 = -x$",
+       "r": "Substitute $k = 0$ and write the two cases.",
+       "m": "M1"
       },
       {
-       "w": "$2x - 6 = -x$ gives $x = 2$",
-       "r": "Second case.",
-       "m": 1
+       "w": "$x = 6$",
+       "r": "First case: subtract $x$ and add $6$.",
+       "m": "A1"
       },
       {
-       "w": "$x = 6$: $6 = 6$",
-       "r": "It works.",
-       "m": 1
+       "w": "$3x = 6$, so $x = 2$",
+       "r": "Second case: add $x$ and $6$, then divide by $3$.",
+       "m": "A1"
       },
       {
-       "w": "$x = 2$: $2 = 2$",
-       "r": "It works too.",
-       "m": 1
+       "w": "$x = 6$: $\\; |6| = 6$. $\\quad x = 2$: $\\; |-2| = 2$",
+       "r": "Check both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 6$ or $x = 2$"
@@ -6637,14 +7240,14 @@ window.UNITS.u1={
      "text": "Find the value of $k$ for which $x = 3$ is a solution.",
      "sol": [
       {
-       "w": "$|2(3) - 6| = 0$",
-       "r": "Substitute $x = 3$ on the left.",
-       "m": 1
+       "w": "$|2(3) - 6| = 3 + k$",
+       "r": "Substitute $x = 3$ on both sides.",
+       "m": "M1"
       },
       {
-       "w": "$0 = 3 + k$",
-       "r": "Set it equal to the right side.",
-       "m": 1
+       "w": "$0 = 3 + k$, so $k = -3$",
+       "r": "Work out $|0| = 0$, then subtract $3$.",
+       "m": "A1"
       }
      ],
      "ans": "$k = -3$"
@@ -6655,19 +7258,24 @@ window.UNITS.u1={
      "text": "Show that the equation has no solution when $k = -5$.",
      "sol": [
       {
-       "w": "$2x - 6 = x - 5$ gives $x = 1$, and $2x - 6 = -(x - 5)$ gives $x = \\dfrac{11}{3}$.",
-       "r": "Solve both cases.",
-       "m": 1
+       "w": "$2x - 6 = x - 5$ gives $x = 1$, and $2x - 6 = -x + 5$ gives $x = \\dfrac{11}{3}$",
+       "r": "Solve both cases with $k = -5$.",
+       "m": "M1"
       },
       {
-       "w": "At $x = 1$, the right side is $-4$.",
-       "r": "An absolute value can't be negative, so reject it.",
-       "m": 1
+       "w": "$x = 1$: $\\; |-4| = 4$ but $1 - 5 = -4$",
+       "r": "Check. The sides are different, so reject it.",
+       "m": "A1"
       },
       {
-       "w": "At $x = \\dfrac{11}{3}$, the right side is $-\\dfrac{4}{3}$.",
-       "r": "Reject it for the same reason.",
-       "m": 1
+       "w": "$x = \\dfrac{11}{3}$: $\\; \\left|\\dfrac{4}{3}\\right| = \\dfrac{4}{3}$ but $\\dfrac{11}{3} - 5 = -\\dfrac{4}{3}$",
+       "r": "Check. The sides are different, so reject this one too.",
+       "m": "A1"
+      },
+      {
+       "w": "No solution",
+       "r": "Both answers are extraneous.",
+       "m": "AG"
       }
      ],
      "ans": "Both answers are extraneous, so there is no solution"
@@ -6695,8 +7303,8 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$50 \\le s^2 \\le 128$",
-       "r": "The area of a square is $s^2$.",
-       "m": 1
+       "r": "The area of a square is $A = s^2$. \"At least\" and \"at most\" include the ends.",
+       "m": "A1"
       }
      ],
      "ans": "$50 \\le s^2 \\le 128$"
@@ -6708,18 +7316,18 @@ window.UNITS.u1={
      "sol": [
       {
        "w": "$\\sqrt{50} \\le s \\le \\sqrt{128}$",
-       "r": "A length is positive, so take positive square roots.",
-       "m": 1
+       "r": "Take the positive square root of each part, because a length is positive.",
+       "m": "M1"
       },
       {
-       "w": "$\\sqrt{50} = 5\\sqrt{2}$",
-       "r": "$50 = 25 \\times 2$",
-       "m": 1
+       "w": "$\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}$ and $\\sqrt{128} = \\sqrt{64 \\times 2} = 8\\sqrt{2}$",
+       "r": "Take out the largest perfect squares.",
+       "m": "A1"
       },
       {
-       "w": "$\\sqrt{128} = 8\\sqrt{2}$",
-       "r": "$128 = 64 \\times 2$",
-       "m": 1
+       "w": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$",
+       "r": "Both ends are included.",
+       "m": "A1"
       }
      ],
      "ans": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$"
@@ -6730,14 +7338,14 @@ window.UNITS.u1={
      "text": "Find the exact difference in **perimeter** between the largest and smallest gardens.",
      "sol": [
       {
-       "w": "$4(8\\sqrt{2}) - 4(5\\sqrt{2})$",
-       "r": "The perimeter is $4s$.",
-       "m": 1
+       "w": "$P = 4s$, so $4(8\\sqrt{2}) - 4(5\\sqrt{2})$",
+       "r": "Write the formula for the perimeter of a square, then subtract.",
+       "m": "M1"
       },
       {
-       "w": "$32\\sqrt{2} - 20\\sqrt{2}$",
-       "r": "Combine like terms.",
-       "m": 1
+       "w": "$= 32\\sqrt{2} - 20\\sqrt{2} = 12\\sqrt{2}$ m",
+       "r": "Multiply, then combine the like terms.",
+       "m": "A1"
       }
      ],
      "ans": "$12\\sqrt{2}$ m"
@@ -6748,14 +7356,14 @@ window.UNITS.u1={
      "text": "Which whole-number side lengths are allowed? Show how you know without a calculator.",
      "sol": [
       {
-       "w": "$s^2$ must be between 50 and 128.",
-       "r": "Compare squares, not decimals.",
-       "m": 1
+       "w": "$7^2 = 49 < 50$ and $8^2 = 64 > 50$. $\\quad 11^2 = 121 < 128$ and $12^2 = 144 > 128$",
+       "r": "Compare squares with $50$ and $128$, so you do not need decimals.",
+       "m": "M1"
       },
       {
-       "w": "$8^2 = 64$, $9^2 = 81$, $10^2 = 100$, $11^2 = 121$, but $7^2 = 49$ and $12^2 = 144$",
-       "r": "Test the squares near the ends.",
-       "m": 1
+       "w": "$8$, $9$, $10$ and $11$ meters",
+       "r": "These are the whole numbers with squares from $50$ to $128$.",
+       "m": "A1"
       }
      ],
      "ans": "$8$, $9$, $10$ and $11$ meters"

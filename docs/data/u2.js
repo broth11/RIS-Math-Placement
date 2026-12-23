@@ -52,6 +52,10 @@ window.UNITS.u2={
       {
        "w": "$(5x^2 - 2x^2) + (-3x - 4x) + (1 + 6)$",
        "r": "Group like terms."
+      },
+      {
+       "w": "$3x^2 - 7x + 7$",
+       "r": "Add the coefficients in each group."
       }
      ],
      "ans": "$3x^2 - 7x + 7$"
@@ -94,7 +98,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$-x^5 + 6x^2 + 9$",
-       "r": "In standard form the highest exponent comes first."
+       "r": "Write it in standard form, from the highest exponent to the lowest."
+      },
+      {
+       "w": "The degree is $5$",
+       "r": "The degree is the largest exponent, wherever that term is written."
       }
      ],
      "marks": 1
@@ -128,8 +136,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$x^2 + 4x - x^2 + 3x = 7x$",
-       "r": "Change both signs, then combine."
+       "w": "$x^2 + 4x - x^2 + 3x$",
+       "r": "Subtracting changes both signs in the second bracket: $-(-3x) = +3x$."
+      },
+      {
+       "w": "$(1 - 1)x^2 + (4 + 3)x = 7x$",
+       "r": "Combine like terms. The $x^2$ terms cancel."
       }
      ],
      "marks": 1
@@ -163,8 +175,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$3x^2 - 8x^2 = -5x^2$",
-       "r": "Like terms combine into one term."
+       "w": "$3x^2$ and $-8x^2$ both have $x^2$",
+       "r": "Like terms have the same variable with the same exponent."
+      },
+      {
+       "w": "$3x^2 + (-8x^2) = (3 - 8)x^2 = -5x^2$",
+       "r": "They combine into one term."
       }
      ],
      "marks": 1
@@ -198,8 +214,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$(ax^2 + \\cdots) + (dx^2 + \\cdots) = (a + d)x^2 + \\cdots$",
+       "r": "Add the leading terms. No term has a power above $x^2$."
+      },
+      {
        "w": "$(x^2 + x) + (-x^2 + 1) = x + 1$",
-       "r": "The leading terms cancel."
+       "r": "If $a + d = 0$, the $x^2$ terms cancel and the degree is lower."
       }
      ],
      "marks": 1
@@ -218,13 +238,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$(3x^2 + x^2) + (-5x + 4x) + (2 - 7)$",
-         "r": "Group like terms.",
-         "m": 1
+         "r": "Group like terms. Keep each sign with its term.",
+         "m": "M1"
         },
         {
          "w": "$4x^2 - x - 5$",
-         "r": "Combine them.",
-         "m": 1
+         "r": "Add the coefficients in each group.",
+         "m": "A1"
         }
        ],
        "ans": "$4x^2 - x - 5$"
@@ -236,8 +256,8 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$4$",
-         "r": "It multiplies the highest-degree term.",
-         "m": 1
+         "r": "It is the coefficient of the term with the highest degree, $4x^2$.",
+         "m": "A1"
         }
        ],
        "ans": "$4$"
@@ -259,18 +279,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$4x^3 - 2x + 5 - x^3 - 3x^2 + 2x + 1$",
-         "r": "Change every sign in the second bracket.",
-         "m": 1
+         "r": "Change the sign of every term in the second bracket.",
+         "m": "M1"
         },
         {
-         "w": "$3x^3 - 3x^2 + 0x$",
-         "r": "Combine the $x^3$ and $x$ terms.",
-         "m": 1
+         "w": "$(4x^3 - x^3) - 3x^2 + (-2x + 2x) + (5 + 1)$",
+         "r": "Group like terms.",
+         "m": "A1"
         },
         {
          "w": "$3x^3 - 3x^2 + 6$",
-         "r": "Add the constants.",
-         "m": 1
+         "r": "Combine each group. The $x$-terms cancel.",
+         "m": "A1"
         }
        ],
        "ans": "$3x^3 - 3x^2 + 6$"
@@ -282,13 +302,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$3(-1)^3 - 3(-1)^2 + 6$",
-         "r": "Put brackets around the negative number.",
-         "m": 1
+         "r": "Substitute $x = -1$. Put brackets around the negative number.",
+         "m": "M1"
         },
         {
-         "w": "$-3 - 3 + 6 = 0$",
+         "w": "$= 3(-1) - 3(1) + 6 = 0$",
          "r": "$(-1)^3 = -1$ and $(-1)^2 = 1$.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$0$"
@@ -309,19 +329,24 @@ window.UNITS.u2={
        "text": "Find the third side.",
        "sol": [
         {
-         "w": "$(3x^2 - x + 5) + (2x^2 + 6x - 3) = 5x^2 + 5x + 2$",
-         "r": "Add the two known sides.",
-         "m": 2
+         "w": "Third side $=$ perimeter $-$ (first side $+$ second side)",
+         "r": "The perimeter is the sum of the three sides.",
+         "m": "M1"
         },
         {
-         "w": "$(9x^2 + 2x + 4) - (5x^2 + 5x + 2)$",
-         "r": "Subtract from the perimeter.",
-         "m": 1
+         "w": "$(3x^2 - x + 5) + (2x^2 + 6x - 3) = 5x^2 + 5x + 2$",
+         "r": "Add the two known sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$9x^2 + 2x + 4 - 5x^2 - 5x - 2$",
+         "r": "Subtract the sum. Change every sign in it.",
+         "m": "M1"
         },
         {
          "w": "$4x^2 - 3x + 2$",
-         "r": "Change the signs, then combine.",
-         "m": 1
+         "r": "Combine like terms.",
+         "m": "A1"
         }
        ],
        "ans": "$4x^2 - 3x + 2$"
@@ -363,7 +388,11 @@ window.UNITS.u2={
       },
       {
        "w": "$-3x^2 \\cdot 4 = -12x^2$",
-       "r": "The last term."
+       "r": "Multiply by the last term."
+      },
+      {
+       "w": "$-6x^4 + 3x^3 - 12x^2$",
+       "r": "Write the sum of the three products."
       }
      ],
      "ans": "$-6x^4 + 3x^3 - 12x^2$"
@@ -395,12 +424,16 @@ window.UNITS.u2={
      "t": "Expand $(3x - 4)^2$.",
      "sol": [
       {
-       "w": "$a = 3x$ and $b = 4$",
-       "r": "Match the expression to $(a - b)^2$."
+       "w": "$(a - b)^2 = a^2 - 2ab + b^2$ with $a = 3x$ and $b = 4$",
+       "r": "Match the expression to the pattern."
       },
       {
        "w": "$(3x)^2 - 2(3x)(4) + 4^2$",
        "r": "Substitute into the pattern."
+      },
+      {
+       "w": "$9x^2 - 24x + 16$",
+       "r": "Work out each term. Square the $3$ as well as the $x$."
       }
      ],
      "ans": "$9x^2 - 24x + 16$"
@@ -442,8 +475,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x-6)(x-6) = x^2 - 6x - 6x + 36$",
-       "r": "Multiply it out."
+       "w": "$(x - 6)(x - 6)$",
+       "r": "Squaring means multiplying the bracket by itself."
+      },
+      {
+       "w": "$x^2 - 6x - 6x + 36$",
+       "r": "Write all four products."
+      },
+      {
+       "w": "$x^2 - 12x + 36$",
+       "r": "Combine the middle terms."
       }
      ],
      "marks": 1
@@ -477,8 +518,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(2x+7)(2x-7) = 4x^2 - 49$",
-       "r": "Only the squares remain."
+       "w": "$(a + b)(a - b) = a^2 - b^2$",
+       "r": "A sum times a difference has no middle term."
+      },
+      {
+       "w": "$(2x + 7)(2x - 7) = 4x^2 - 14x + 14x - 49$",
+       "r": "Expand to see why: the $x$-terms cancel."
+      },
+      {
+       "w": "$4x^2 - 49$",
+       "r": "Only the squares are left."
       }
      ],
      "marks": 1
@@ -512,8 +561,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$2 \\times 3 = 6$",
+       "r": "Each of the two terms multiplies each of the three terms."
+      },
+      {
        "w": "$x^3 - 3x^2 + 5x + 2x^2 - 6x + 10$",
-       "r": "Six products, then combine."
+       "r": "Write the six products."
+      },
+      {
+       "w": "$x^3 - x^2 - x + 10$",
+       "r": "Then combine like terms."
       }
      ],
      "marks": 1
@@ -547,8 +604,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$5 \\cdot 2 \\cdot x^{3+4}$",
-       "r": "Regroup the factors."
+       "w": "$5 \\cdot 2 \\cdot x^3 \\cdot x^4$",
+       "r": "Group the numbers and the powers."
+      },
+      {
+       "w": "$10x^{3 + 4} = 10x^7$",
+       "r": "Multiply the coefficients and add the exponents."
       }
      ],
      "marks": 1
@@ -566,14 +627,14 @@ window.UNITS.u2={
        "text": "$4x(3x - 5)$",
        "sol": [
         {
-         "w": "$4x \\cdot 3x = 12x^2$",
-         "r": "First term.",
-         "m": 1
+         "w": "$4x \\cdot 3x + 4x \\cdot (-5)$",
+         "r": "Multiply each term in the bracket by $4x$.",
+         "m": "M1"
         },
         {
-         "w": "$4x \\cdot (-5) = -20x$",
-         "r": "Second term.",
-         "m": 1
+         "w": "$12x^2 - 20x$",
+         "r": "Multiply the coefficients, with $x \\cdot x = x^2$.",
+         "m": "A1"
         }
        ],
        "ans": "$12x^2 - 20x$"
@@ -585,13 +646,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x^2 + 7x + 4x + 28$",
-         "r": "Four products.",
-         "m": 1
+         "r": "Multiply each term by each term. There are four products.",
+         "m": "M1"
         },
         {
          "w": "$x^2 + 11x + 28$",
-         "r": "Combine.",
-         "m": 1
+         "r": "Combine $7x + 4x$.",
+         "m": "A1"
         }
        ],
        "ans": "$x^2 + 11x + 28$"
@@ -612,14 +673,30 @@ window.UNITS.u2={
        "text": "$(5x + 2)^2$",
        "sol": [
         {
+         "h": "Method 1: Use the pattern"
+        },
+        {
          "w": "$(5x)^2 + 2(5x)(2) + 2^2$",
-         "r": "Use the square of a sum.",
-         "m": 1
+         "r": "Substitute $a = 5x$ and $b = 2$ into $(a + b)^2 = a^2 + 2ab + b^2$.",
+         "m": "M1"
         },
         {
          "w": "$25x^2 + 20x + 4$",
-         "r": "Simplify.",
-         "m": 1
+         "r": "Work out each term.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Multiply the brackets"
+        },
+        {
+         "w": "$(5x + 2)(5x + 2) = 25x^2 + 10x + 10x + 4$",
+         "r": "Write the square as a product, then expand.",
+         "m": "M1"
+        },
+        {
+         "w": "$25x^2 + 20x + 4$",
+         "r": "Combine $10x + 10x$.",
+         "m": "A1"
         }
        ],
        "ans": "$25x^2 + 20x + 4$"
@@ -630,19 +707,19 @@ window.UNITS.u2={
        "text": "$(x + 3)(x - 3) - (x - 1)^2$",
        "sol": [
         {
-         "w": "$x^2 - 9$",
-         "r": "Sum times difference.",
-         "m": 1
+         "w": "$(x + 3)(x - 3) = x^2 - 3^2 = x^2 - 9$",
+         "r": "Use $(a + b)(a - b) = a^2 - b^2$.",
+         "m": "A1"
         },
         {
          "w": "$(x - 1)^2 = x^2 - 2x + 1$",
-         "r": "Square of a difference.",
-         "m": 1
+         "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$.",
+         "m": "A1"
         },
         {
          "w": "$x^2 - 9 - x^2 + 2x - 1 = 2x - 10$",
-         "r": "Subtract every term.",
-         "m": 1
+         "r": "Subtract every term of the square, then combine like terms.",
+         "m": "A1"
         }
        ],
        "ans": "$2x - 10$"
@@ -663,19 +740,19 @@ window.UNITS.u2={
        "text": "Write the area of the frame only, in simplest form.",
        "sol": [
         {
-         "w": "Outer size: $(x + 10)$ by $(x + 6)$",
-         "r": "The frame adds 2 cm on both sides.",
-         "m": 1
+         "w": "Outer length $x + 6 + 4 = x + 10$, outer width $x + 2 + 4 = x + 6$",
+         "r": "The frame adds $2$ cm at both ends of each side.",
+         "m": "M1"
         },
         {
-         "w": "$(x^2 + 16x + 60) - (x^2 + 8x + 12)$",
-         "r": "Outer area minus photo area.",
-         "m": 1
+         "w": "$(x + 10)(x + 6) - (x + 6)(x + 2) = (x^2 + 16x + 60) - (x^2 + 8x + 12)$",
+         "r": "Subtract the area of the photo from the outer area, then expand.",
+         "m": "M1"
         },
         {
-         "w": "$8x + 48$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$8x + 48$ cm²",
+         "r": "Subtract every term and combine.",
+         "m": "A1"
         }
        ],
        "ans": "$8x + 48$ cm²"
@@ -687,13 +764,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$8x + 48 = 96$",
-         "r": "Set the area equal to 96.",
-         "m": 1
+         "r": "Set the area of the frame equal to $96$.",
+         "m": "M1"
         },
         {
-         "w": "$x = 6$",
-         "r": "Subtract 48 and divide by 8.",
-         "m": 1
+         "w": "$8x = 48$, so $x = 6$",
+         "r": "Subtract $48$, then divide by $8$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 6$"
@@ -757,7 +834,11 @@ window.UNITS.u2={
       },
       {
        "w": "$3x^2 = 0$ or $2x - 5 = 0$",
-       "r": "Zero-product property."
+       "r": "Set each factor equal to zero."
+      },
+      {
+       "w": "$x = 0$ or $x = \\tfrac{5}{2}$",
+       "r": "Solve each equation."
       }
      ],
      "ans": "$x = 0$ or $x = \\tfrac{5}{2}$"
@@ -831,8 +912,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$x^2 - 3x - 4 = 0$, so $(x-4)(x+1) = 0$",
-       "r": "Make one side zero first."
+       "w": "$x^2 - 3x + 2 = 6$",
+       "r": "The rule needs a product of $0$, so expand first."
+      },
+      {
+       "w": "$x^2 - 3x - 4 = 0$",
+       "r": "Subtract $6$ from both sides to make one side zero."
+      },
+      {
+       "w": "$(x - 4)(x + 1) = 0$, so $x = 4$ or $x = -1$",
+       "r": "Now each factor can be set equal to $0$."
       }
      ],
      "marks": 1
@@ -866,8 +955,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$x^2 - 9x = 0$",
+       "r": "Subtract $9x$ from both sides, so that one side is zero."
+      },
+      {
        "w": "$x(x - 9) = 0$",
-       "r": "Then $x = 0$ or $x = 9$."
+       "r": "Take out the common factor $x$."
+      },
+      {
+       "w": "$x = 0$ or $x = 9$",
+       "r": "Dividing by $x$ at the start would lose $x = 0$."
       }
      ],
      "marks": 1
@@ -901,8 +998,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "Numbers: the largest common factor of $12$ and $18$ is $6$",
+       "r": "Find the number first."
+      },
+      {
+       "w": "$x$: the lower power is $x^2$. $\\;y$: the lower power is $y$",
+       "r": "Take the lowest power of each shared variable."
+      },
+      {
        "w": "$12x^4y = 6x^2y \\cdot 2x^2$ and $18x^2y^3 = 6x^2y \\cdot 3y^2$",
-       "r": "Check by dividing."
+       "r": "Check that $6x^2y$ divides both."
       }
      ],
      "marks": 1
@@ -936,8 +1041,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$(x + 3)(x - 5) = 0$",
+       "r": "The graph crosses the $x$-axis where $y = 0$."
+      },
+      {
        "w": "$x + 3 = 0$ or $x - 5 = 0$",
-       "r": "Read the roots from the factors."
+       "r": "Set each factor equal to zero."
+      },
+      {
+       "w": "$x = -3$ or $x = 5$",
+       "r": "Solve each equation. The signs change."
       }
      ],
      "marks": 1
@@ -956,13 +1069,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x - 8 = 0$ or $x + 1 = 0$",
-         "r": "Zero-product property.",
-         "m": 1
+         "r": "The product is $0$, so at least one factor is $0$.",
+         "m": "M1"
         },
         {
          "w": "$x = 8$ or $x = -1$",
-         "r": "Solve each.",
-         "m": 1
+         "r": "Solve each equation.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 8$ or $x = -1$"
@@ -974,13 +1087,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$3x + 2 = 0$ or $2x - 9 = 0$",
-         "r": "Zero-product property.",
-         "m": 1
+         "r": "Set each factor equal to zero.",
+         "m": "M1"
         },
         {
-         "w": "$x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$",
-         "r": "Solve each.",
-         "m": 1
+         "w": "$3x = -2$ or $2x = 9$, so $x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$",
+         "r": "Solve each equation in two steps.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$"
@@ -1001,14 +1114,14 @@ window.UNITS.u2={
        "text": "Factor $8x^3 - 20x^2 + 4x$ completely.",
        "sol": [
         {
-         "w": "GCF is $4x$",
-         "r": "The largest common number is 4 and every term has $x$.",
-         "m": 1
+         "w": "GCF $= 4x$",
+         "r": "$4$ is the largest number that divides $8$, $20$ and $4$. The lowest power is $x$.",
+         "m": "M1"
         },
         {
          "w": "$4x(2x^2 - 5x + 1)$",
-         "r": "Divide each term by $4x$, and keep the $+1$.",
-         "m": 1
+         "r": "Divide each term by $4x$. The last term is $4x \\div 4x = 1$, not $0$.",
+         "m": "A1"
         }
        ],
        "ans": "$4x(2x^2 - 5x + 1)$"
@@ -1020,18 +1133,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$5x^2 + 35x = 0$",
-         "r": "Make one side zero.",
-         "m": 1
+         "r": "Add $35x$ to both sides, so that one side is zero.",
+         "m": "M1"
         },
         {
          "w": "$5x(x + 7) = 0$",
-         "r": "Factor out $5x$.",
-         "m": 1
+         "r": "Take out the GCF, $5x$.",
+         "m": "A1"
         },
         {
          "w": "$x = 0$ or $x = -7$",
-         "r": "Set each factor to zero.",
-         "m": 1
+         "r": "Set each factor equal to zero.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 0$ or $x = -7$"
@@ -1053,18 +1166,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$20t - 5t^2 = 0$",
-         "r": "Ground level means height zero.",
-         "m": 1
+         "r": "At ground level the height is $0$.",
+         "m": "M1"
         },
         {
          "w": "$5t(4 - t) = 0$",
-         "r": "Factor out $5t$.",
-         "m": 1
+         "r": "Take out the GCF, $5t$.",
+         "m": "A1"
         },
         {
-         "w": "$t = 0$ or $t = 4$",
-         "r": "Both make sense: the throw and the landing.",
-         "m": 1
+         "w": "$t = 0$ s or $t = 4$ s",
+         "r": "Set each factor equal to zero. These are the throw and the landing.",
+         "m": "A1"
         }
        ],
        "ans": "At $t = 0$ s and $t = 4$ s"
@@ -1075,19 +1188,19 @@ window.UNITS.u2={
        "text": "A student solves $20t - 5t^2 = 15$ by writing $5t(4 - t) = 15$, so $5t = 15$ or $4 - t = 15$. Explain the mistake and solve correctly.",
        "sol": [
         {
-         "w": "The product is $15$, not $0$, so the zero-product property does not apply.",
-         "r": "Name the error.",
-         "m": 1
+         "w": "The product is $15$, not $0$, so the factors cannot be set equal to $15$",
+         "r": "Only a product of $0$ forces one of the factors to have a set value.",
+         "m": "R1"
         },
         {
-         "w": "$-5(t - 1)(t - 3) = 0$",
-         "r": "Make one side zero and factor.",
-         "m": 1
+         "w": "$-5t^2 + 20t - 15 = 0$, so $-5(t^2 - 4t + 3) = 0$",
+         "r": "Subtract $15$ from both sides, then take out $-5$.",
+         "m": "M1"
         },
         {
-         "w": "$t = 1$ or $t = 3$",
-         "r": "Once on the way up and once on the way down.",
-         "m": 1
+         "w": "$-5(t - 1)(t - 3) = 0$, so $t = 1$ s or $t = 3$ s",
+         "r": "Two numbers with product $3$ and sum $-4$ are $-1$ and $-3$.",
+         "m": "A1"
         }
        ],
        "ans": "$t = 1$ s or $t = 3$ s"
@@ -1187,8 +1300,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$(x + p)(x + q) = x^2 + (p + q)x + pq$",
+       "r": "Compare with $x^2 - 2x - 24$."
+      },
+      {
+       "w": "$pq = -24$ and $p + q = -2$",
+       "r": "The constant is the product, and the coefficient of $x$ is the sum."
+      },
+      {
        "w": "$-6$ and $4$, so $(x - 6)(x + 4)$",
-       "r": "Check the sum: $-6 + 4 = -2$."
+       "r": "Check: $-6 \\times 4 = -24$ and $-6 + 4 = -2$."
       }
      ],
      "marks": 1
@@ -1222,8 +1343,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$x^2 - 3x - 4x + 12$",
-       "r": "Expanding checks the answer."
+       "w": "Product $12$, sum $-7$: both numbers are negative",
+       "r": "A positive product with a negative sum needs two negative numbers."
+      },
+      {
+       "w": "$-3$ and $-4$, so $(x - 3)(x - 4)$",
+       "r": "Check the pairs of $12$ until the sum is $-7$."
+      },
+      {
+       "w": "$x^2 - 3x - 4x + 12 = x^2 - 7x + 12$",
+       "r": "Expand to check."
       }
      ],
      "marks": 1
@@ -1257,8 +1386,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$pq = -15 < 0$",
-       "r": "So $p$ and $q$ differ in sign."
+       "w": "$pq = -15$",
+       "r": "The constant term is the product of the two numbers."
+      },
+      {
+       "w": "One number is positive and one is negative",
+       "r": "Two numbers with the same sign have a positive product."
       }
      ],
      "marks": 1
@@ -1292,8 +1425,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "No integers have product $7$ and sum $5$",
-       "r": "So it does not factor over the integers."
+       "w": "$1 \\times 7 = 7$, with sum $8$",
+       "r": "List the integer pairs with product $7$."
+      },
+      {
+       "w": "$-1 \\times (-7) = 7$, with sum $-8$",
+       "r": "There are only two pairs."
+      },
+      {
+       "w": "Neither sum is $5$",
+       "r": "So $x^2 + 5x + 7$ does not factor with integers."
       }
      ],
      "marks": 1
@@ -1311,14 +1452,14 @@ window.UNITS.u2={
        "text": "$x^2 + 10x + 21$",
        "sol": [
         {
-         "w": "Product $21$, sum $10$: $3$ and $7$",
-         "r": "Find the pair.",
-         "m": 1
+         "w": "Product $21$ and sum $10$: $\\; 3 \\times 7 = 21$ and $3 + 7 = 10$",
+         "r": "Find two numbers that multiply to $c$ and add to $b$.",
+         "m": "M1"
         },
         {
          "w": "$(x + 3)(x + 7)$",
-         "r": "Write the factors.",
-         "m": 1
+         "r": "Write one number in each bracket.",
+         "m": "A1"
         }
        ],
        "ans": "$(x + 3)(x + 7)$"
@@ -1329,14 +1470,14 @@ window.UNITS.u2={
        "text": "$x^2 + x - 30$",
        "sol": [
         {
-         "w": "Product $-30$, sum $1$: $6$ and $-5$",
-         "r": "The larger size is positive.",
-         "m": 1
+         "w": "Product $-30$ and sum $1$: $\\; 6 \\times (-5) = -30$ and $6 + (-5) = 1$",
+         "r": "The product is negative, so the signs are different.",
+         "m": "M1"
         },
         {
          "w": "$(x + 6)(x - 5)$",
-         "r": "Write the factors.",
-         "m": 1
+         "r": "Write one number in each bracket.",
+         "m": "A1"
         }
        ],
        "ans": "$(x + 6)(x - 5)$"
@@ -1357,19 +1498,19 @@ window.UNITS.u2={
        "text": "$x^2 - 11x + 24 = 0$",
        "sol": [
         {
-         "w": "$-3$ and $-8$",
-         "r": "Product $24$, sum $-11$.",
-         "m": 1
+         "w": "Product $24$ and sum $-11$: $\\; -3$ and $-8$",
+         "r": "The product is positive and the sum is negative, so both numbers are negative. List the pairs of $24$ until the sum is $-11$.",
+         "m": "M1"
         },
         {
          "w": "$(x - 3)(x - 8) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Write one number in each bracket.",
+         "m": "A1"
         },
         {
          "w": "$x = 3$ or $x = 8$",
-         "r": "Zero-product property.",
-         "m": 1
+         "r": "Set each factor equal to zero.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 3$ or $x = 8$"
@@ -1380,19 +1521,22 @@ window.UNITS.u2={
        "text": "$(x + 2)(x - 3) = 14$",
        "sol": [
         {
-         "w": "$x^2 - x - 6 = 14$",
-         "r": "Expand the left side first.",
-         "m": 1
+         "w": "$x^2 - 3x + 2x - 6 = 14$, so $x^2 - x - 20 = 0$",
+         "r": "The product is not $0$. Expand first, then subtract $14$ from both sides.",
+         "m": "M1"
         },
         {
-         "w": "$x^2 - x - 20 = 0$, so $(x - 5)(x + 4) = 0$",
-         "r": "Make one side zero and factor.",
-         "m": 1
+         "w": "$(x - 5)(x + 4) = 0$",
+         "r": "Two numbers with product $-20$ and sum $-1$ are $-5$ and $4$.",
+         "m": "A1"
         },
         {
          "w": "$x = 5$ or $x = -4$",
-         "r": "Solve.",
-         "m": 1
+         "r": "Set each factor equal to zero.",
+         "m": "A1"
+        },
+        {
+         "n": "Check $x = 5$: $\\; (7)(2) = 14$."
         }
        ],
        "ans": "$x = 5$ or $x = -4$"
@@ -1413,19 +1557,19 @@ window.UNITS.u2={
        "text": "Write and solve a quadratic equation for the width $w$.",
        "sol": [
         {
-         "w": "$w^2 + 5w - 84 = 0$",
-         "r": "Area is width times length: $w(w + 5) = 84$.",
-         "m": 1
+         "w": "$w(w + 5) = 84$, so $w^2 + 5w - 84 = 0$",
+         "r": "Area is width times length, and the length is $w + 5$. Expand and subtract $84$.",
+         "m": "M1"
         },
         {
          "w": "$(w + 12)(w - 7) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Two numbers with product $-84$ and sum $5$ are $12$ and $-7$.",
+         "m": "A1"
         },
         {
-         "w": "$w = -12$ or $w = 7$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$w = 7$ m",
+         "r": "Reject $w = -12$, because a width cannot be negative.",
+         "m": "A1"
         }
        ],
        "ans": "$w = 7$, since a width cannot be negative"
@@ -1436,9 +1580,9 @@ window.UNITS.u2={
        "text": "Find the perimeter.",
        "sol": [
         {
-         "w": "$2(7 + 12) = 38$",
-         "r": "The length is $7 + 5 = 12$.",
-         "m": 1
+         "w": "$P = 2(w + l) = 2(7 + 12) = 38$ m",
+         "r": "The length is $7 + 5 = 12$ m.",
+         "m": "A1"
         }
        ],
        "ans": "$38$ m"
@@ -1476,7 +1620,7 @@ window.UNITS.u2={
       },
       {
        "w": "$(x + 2)(x^2 - 5)$",
-       "r": "$(x + 2)$ is common to both."
+       "r": "$(x + 2)$ is common to both, so take it out."
       }
      ],
      "ans": "$(x + 2)(x^2 - 5)$"
@@ -1492,7 +1636,7 @@ window.UNITS.u2={
      "t": "Factor $6x^2 + 7x - 3$.",
      "sol": [
       {
-       "w": "$ac = -18$, $b = 7$: the numbers are $9$ and $-2$",
+       "w": "$ac = 6 \\times (-3) = -18$, $b = 7$: the numbers are $9$ and $-2$",
        "r": "$9 \\times (-2) = -18$ and $9 - 2 = 7$."
       },
       {
@@ -1501,7 +1645,11 @@ window.UNITS.u2={
       },
       {
        "w": "$3x(2x + 3) - 1(2x + 3)$",
-       "r": "Group each pair."
+       "r": "Take out the common factor of each pair."
+      },
+      {
+       "w": "$(2x + 3)(3x - 1)$",
+       "r": "Take out the common bracket."
       }
      ],
      "ans": "$(2x + 3)(3x - 1)$"
@@ -1512,16 +1660,24 @@ window.UNITS.u2={
      "t": "Solve $2x^2 - 5x - 3 = 0$.",
      "sol": [
       {
-       "w": "$ac = -6$: use $-6$ and $1$",
-       "r": "They add to $-5$."
+       "w": "$ac = 2 \\times (-3) = -6$: use $-6$ and $1$",
+       "r": "They multiply to $-6$ and add to $-5$."
+      },
+      {
+       "w": "$2x^2 - 6x + x - 3 = 0$",
+       "r": "Split $-5x$ into $-6x + x$."
       },
       {
        "w": "$2x(x - 3) + 1(x - 3) = 0$",
-       "r": "Split and group."
+       "r": "Take out the common factor of each pair."
       },
       {
        "w": "$(x - 3)(2x + 1) = 0$",
-       "r": "Factor out $(x - 3)$."
+       "r": "Take out the common bracket."
+      },
+      {
+       "w": "$x = 3$ or $x = -\\tfrac{1}{2}$",
+       "r": "Set each factor equal to zero."
       }
      ],
      "ans": "$x = 3$ or $x = -\\tfrac{1}{2}$"
@@ -1563,8 +1719,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$ac = 3 \\times (-8) = -24$ and $b = -10$",
+       "r": "The two numbers multiply to $ac$ and add to $b$."
+      },
+      {
        "w": "$-12$ and $2$",
-       "r": "Split the middle term with these, and group to get $(x - 4)(3x + 2)$."
+       "r": "Check: $-12 \\times 2 = -24$ and $-12 + 2 = -10$."
+      },
+      {
+       "w": "$3x^2 - 12x + 2x - 8 = 3x(x - 4) + 2(x - 4) = (x - 4)(3x + 2)$",
+       "r": "Split the middle term, then group."
       }
      ],
      "marks": 1
@@ -1598,8 +1762,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$x^3 - 3x^2 = x^2(x - 3)$",
+       "r": "Factor the first pair."
+      },
+      {
+       "w": "$-4x + 12 = -4(x - 3)$",
+       "r": "Factor the second pair. Take out $-4$, so that $12 = -4 \\times (-3)$."
+      },
+      {
        "w": "$(x - 3)(x^2 - 4)$",
-       "r": "The bracket is now common."
+       "r": "The brackets match, so take out $x - 3$."
       }
      ],
      "marks": 1
@@ -1633,8 +1805,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$ac = 8$: $8$ and $1$",
-       "r": "$2x^2 + 8x + x + 4$."
+       "w": "$ac = 2 \\times 4 = 8$ and $b = 9$: $\\; 8$ and $1$",
+       "r": "Find two numbers that multiply to $8$ and add to $9$."
+      },
+      {
+       "w": "$2x^2 + 8x + x + 4 = 2x(x + 4) + 1(x + 4)$",
+       "r": "Split the middle term and factor each pair."
+      },
+      {
+       "w": "$(x + 4)(2x + 1)$",
+       "r": "Take out the common bracket."
       }
      ],
      "marks": 1
@@ -1668,8 +1848,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x+4) \\ne (x-4)$",
-       "r": "Grouping needs matching brackets."
+       "w": "$x + 4 \\ne x - 4$",
+       "r": "The two brackets are different, so there is no common bracket to take out."
+      },
+      {
+       "w": "Check the signs, or put the terms in another order",
+       "r": "Grouping works only when the brackets match exactly."
       }
      ],
      "marks": 1
@@ -1688,13 +1872,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x^2(x + 4) + 3(x + 4)$",
-         "r": "Factor each pair.",
-         "m": 2
+         "r": "Group in pairs. Take $x^2$ out of the first pair and $3$ out of the second.",
+         "m": "M1A1"
         },
         {
          "w": "$(x + 4)(x^2 + 3)$",
-         "r": "Take out the common bracket.",
-         "m": 1
+         "r": "Take out the common bracket. $x^2 + 3$ does not factor.",
+         "m": "A1"
         }
        ],
        "ans": "$(x + 4)(x^2 + 3)$"
@@ -1706,13 +1890,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$2x(y + 3) - 5(y + 3)$",
-         "r": "Watch the signs in the second pair.",
-         "m": 1
+         "r": "Take $2x$ out of the first pair and $-5$ out of the second, so that the brackets match.",
+         "m": "M1"
         },
         {
          "w": "$(y + 3)(2x - 5)$",
          "r": "Take out the common bracket.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$(y + 3)(2x - 5)$"
@@ -1733,19 +1917,22 @@ window.UNITS.u2={
        "text": "Factor $5x^2 + 13x - 6$.",
        "sol": [
         {
-         "w": "$ac = -30$: $15$ and $-2$",
-         "r": "They add to $13$.",
-         "m": 1
+         "w": "$ac = 5 \\times (-6) = -30$, $b = 13$: $\\; 15$ and $-2$",
+         "r": "Find two numbers that multiply to $ac$ and add to $b$.",
+         "m": "M1"
         },
         {
-         "w": "$5x(x + 3) - 2(x + 3)$",
-         "r": "Split and group.",
-         "m": 1
+         "w": "$5x^2 + 15x - 2x - 6 = 5x(x + 3) - 2(x + 3)$",
+         "r": "Split $13x$ into $15x - 2x$, then factor each pair.",
+         "m": "A1"
         },
         {
          "w": "$(x + 3)(5x - 2)$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Take out the common bracket.",
+         "m": "A1"
+        },
+        {
+         "n": "Check by expanding: $5x^2 - 2x + 15x - 6 = 5x^2 + 13x - 6$."
         }
        ],
        "ans": "$(x + 3)(5x - 2)$"
@@ -1756,19 +1943,40 @@ window.UNITS.u2={
        "text": "Solve $4x^2 - 8x + 3 = 0$.",
        "sol": [
         {
-         "w": "$ac = 12$: $-2$ and $-6$",
-         "r": "Both negative.",
-         "m": 1
+         "h": "Method 1: Split the middle term"
         },
         {
-         "w": "$(2x - 1)(2x - 3) = 0$",
-         "r": "Split, group and factor.",
-         "m": 1
+         "w": "$ac = 4 \\times 3 = 12$, $b = -8$: $\\; -2$ and $-6$",
+         "r": "Both numbers are negative, because the product is positive and the sum is negative.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\tfrac{1}{2}$ or $x = \\tfrac{3}{2}$",
-         "r": "Set each factor to zero.",
-         "m": 1
+         "w": "$4x^2 - 2x - 6x + 3 = 2x(2x - 1) - 3(2x - 1) = (2x - 1)(2x - 3)$",
+         "r": "Split $-8x$, factor each pair, then take out the common bracket.",
+         "m": "A1"
+        },
+        {
+         "w": "$(2x - 1)(2x - 3) = 0$, so $x = \\tfrac{1}{2}$ or $x = \\tfrac{3}{2}$",
+         "r": "Set each factor equal to zero.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$(2x)^2 - 4(2x) + 3 = 0$",
+         "r": "Write the equation in terms of $2x$, because $4x^2 = (2x)^2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$(2x - 2)^2 = 1$",
+         "r": "Add $1$ to both sides to make a perfect square on the left.",
+         "m": "A1"
+        },
+        {
+         "w": "$2x - 2 = \\pm 1$, so $x = \\tfrac{3}{2}$ or $x = \\tfrac{1}{2}$",
+         "r": "Take both square roots, add $2$, then divide by $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\tfrac{1}{2}$ or $x = \\tfrac{3}{2}$"
@@ -1790,23 +1998,23 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$2(6x^2 - x - 2)$",
-         "r": "Take out the GCF first.",
-         "m": 1
+         "r": "Take out the GCF, $2$, first. The numbers become smaller.",
+         "m": "M1"
         },
         {
-         "w": "$ac = -12$: $3$ and $-4$",
-         "r": "They add to $-1$.",
-         "m": 1
+         "w": "$ac = 6 \\times (-2) = -12$, $b = -1$: $\\; 3$ and $-4$",
+         "r": "Find two numbers that multiply to $ac$ and add to $b$.",
+         "m": "M1"
         },
         {
-         "w": "$3x(2x + 1) - 2(2x + 1)$",
-         "r": "Split and group.",
-         "m": 1
+         "w": "$2\\big(6x^2 + 3x - 4x - 2\\big) = 2\\big(3x(2x + 1) - 2(2x + 1)\\big)$",
+         "r": "Split $-x$ into $3x - 4x$, then factor each pair.",
+         "m": "A1"
         },
         {
          "w": "$2(2x + 1)(3x - 2)$",
-         "r": "Keep the 2 in front.",
-         "m": 1
+         "r": "Take out the common bracket. Keep the $2$ in front.",
+         "m": "A1"
         }
        ],
        "ans": "$2(2x + 1)(3x - 2)$"
@@ -1818,13 +2026,16 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$(2x + 1)(x + 5)$ or $(2x + 5)(x + 1)$",
-         "r": "Try the factor pairs of 5.",
-         "m": 1
+         "r": "The first terms must be $2x$ and $x$. The last terms must be $1$ and $5$, in either order.",
+         "m": "M1"
         },
         {
-         "w": "$k = 11$ or $k = 7$",
-         "r": "Either value is correct.",
-         "m": 1
+         "w": "$k = 10 + 1 = 11$ or $k = 2 + 5 = 7$",
+         "r": "Expand each one and read the coefficient of $x$.",
+         "m": "A1"
+        },
+        {
+         "n": "Either value is a correct answer to the question."
         }
        ],
        "ans": "$k = 7$ or $k = 11$"
@@ -1875,11 +2086,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$(3x)^2$ and $5^2$",
-       "r": "The first and last terms are squares."
+       "r": "The first and last terms are squares: $9x^2 = (3x)^2$ and $25 = 5^2$."
       },
       {
        "w": "$2(3x)(5) = 30x$",
        "r": "The middle term is twice the product, so the pattern fits."
+      },
+      {
+       "w": "$(3x - 5)^2$",
+       "r": "The middle term is negative, so use $a^2 - 2ab + b^2 = (a - b)^2$."
       }
      ],
      "ans": "$(3x - 5)^2$"
@@ -1891,11 +2106,19 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$4x^2 - 81 = 0$",
-       "r": "Make one side zero."
+       "r": "Subtract $81$ from both sides, so that one side is zero."
       },
       {
-       "w": "$(2x - 9)(2x + 9) = 0$",
-       "r": "Difference of squares."
+       "w": "$(2x)^2 - 9^2 = (2x - 9)(2x + 9) = 0$",
+       "r": "Use the difference of squares."
+      },
+      {
+       "w": "$2x = 9$ or $2x = -9$",
+       "r": "Set each factor equal to zero."
+      },
+      {
+       "w": "$x = \\tfrac{9}{2}$ or $x = -\\tfrac{9}{2}$",
+       "r": "Divide by $2$."
       }
      ],
      "ans": "$x = \\tfrac{9}{2}$ or $x = -\\tfrac{9}{2}$"
@@ -1937,8 +2160,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(5x - 6)(5x + 6)$",
-       "r": "Apply the pattern."
+       "w": "$25x^2 - 36 = (5x)^2 - 6^2$",
+       "r": "Both terms are squares, and there is a minus sign between them."
+      },
+      {
+       "w": "$= (5x - 6)(5x + 6)$",
+       "r": "Use $a^2 - b^2 = (a - b)(a + b)$."
       }
      ],
      "marks": 1
@@ -1972,8 +2199,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{64} = 8$",
-       "r": "Use $a = x$ and $b = 8$."
+       "w": "$x^2 - 64 = x^2 - 8^2$",
+       "r": "Write $64$ as a square."
+      },
+      {
+       "w": "$= (x - 8)(x + 8)$",
+       "r": "Use $a^2 - b^2 = (a - b)(a + b)$."
+      },
+      {
+       "w": "$x^2 + 8x - 8x - 64 = x^2 - 64$",
+       "r": "Expand to check. The middle terms cancel."
       }
      ],
      "marks": 1
@@ -2007,8 +2242,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x \\pm 7)^2 = x^2 \\pm 14x + 49$",
-       "r": "Expand both squares."
+       "w": "$x^2 + kx + 7^2$",
+       "r": "The first and last terms are $x^2$ and $7^2$."
+      },
+      {
+       "w": "$kx = \\pm 2(x)(7) = \\pm 14x$",
+       "r": "The middle term must be $2ab$ or $-2ab$."
+      },
+      {
+       "w": "$(x + 7)^2 = x^2 + 14x + 49$ and $(x - 7)^2 = x^2 - 14x + 49$",
+       "r": "Check both values, $k = 14$ and $k = -14$."
       }
      ],
      "marks": 1
@@ -2042,8 +2285,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$x - 3 = 0$",
-       "r": "A repeated root."
+       "w": "$(x - 3)(x - 3) = 0$",
+       "r": "Write the square as two factors."
+      },
+      {
+       "w": "$x - 3 = 0$, so $x = 3$",
+       "r": "Both factors give the same solution, so there is only one."
       }
      ],
      "marks": 1
@@ -2061,14 +2308,14 @@ window.UNITS.u2={
        "text": "$x^2 - 100$",
        "sol": [
         {
-         "w": "$x^2 - 10^2$",
-         "r": "Both are squares.",
-         "m": 1
+         "w": "$x^2 - 100 = x^2 - 10^2$",
+         "r": "Write both terms as squares.",
+         "m": "M1"
         },
         {
          "w": "$(x - 10)(x + 10)$",
-         "r": "Apply the pattern.",
-         "m": 1
+         "r": "Use $a^2 - b^2 = (a - b)(a + b)$.",
+         "m": "A1"
         }
        ],
        "ans": "$(x - 10)(x + 10)$"
@@ -2079,14 +2326,14 @@ window.UNITS.u2={
        "text": "$x^2 + 16x + 64$",
        "sol": [
         {
-         "w": "$2(x)(8) = 16x$",
-         "r": "The pattern fits.",
-         "m": 1
+         "w": "$64 = 8^2$ and $2(x)(8) = 16x$",
+         "r": "The last term is a square, and the middle term is $2ab$. So the pattern fits.",
+         "m": "M1"
         },
         {
          "w": "$(x + 8)^2$",
-         "r": "Write it as a square.",
-         "m": 1
+         "r": "Use $a^2 + 2ab + b^2 = (a + b)^2$.",
+         "m": "A1"
         }
        ],
        "ans": "$(x + 8)^2$"
@@ -2108,13 +2355,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$(6x)^2 - (5y)^2$",
-         "r": "Write as squares.",
-         "m": 1
+         "r": "Write both terms as squares.",
+         "m": "M1"
         },
         {
          "w": "$(6x - 5y)(6x + 5y)$",
-         "r": "Difference of squares.",
-         "m": 1
+         "r": "Use $a^2 - b^2 = (a - b)(a + b)$.",
+         "m": "A1"
         }
        ],
        "ans": "$(6x - 5y)(6x + 5y)$"
@@ -2125,19 +2372,19 @@ window.UNITS.u2={
        "text": "Solve $16x^2 - 24x + 9 = 0$.",
        "sol": [
         {
-         "w": "$(4x)^2 - 2(4x)(3) + 3^2$",
-         "r": "Recognize the pattern.",
-         "m": 1
+         "w": "$(4x)^2 - 2(4x)(3) + 3^2 = 0$",
+         "r": "The first and last terms are squares. The middle term is $-2ab$, because $2(4x)(3) = 24x$.",
+         "m": "M1"
         },
         {
          "w": "$(4x - 3)^2 = 0$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Use $a^2 - 2ab + b^2 = (a - b)^2$.",
+         "m": "A1"
         },
         {
-         "w": "$x = \\tfrac{3}{4}$",
-         "r": "One repeated solution.",
-         "m": 1
+         "w": "$4x - 3 = 0$, so $x = \\tfrac{3}{4}$",
+         "r": "Both factors are the same, so there is one repeated solution.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\tfrac{3}{4}$"
@@ -2159,13 +2406,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$(53 - 47)(53 + 47)$",
-         "r": "Use the pattern.",
-         "m": 1
+         "r": "Use $a^2 - b^2 = (a - b)(a + b)$ with $a = 53$ and $b = 47$.",
+         "m": "M1"
         },
         {
-         "w": "$6 \\times 100 = 600$",
-         "r": "A simple product.",
-         "m": 1
+         "w": "$= 6 \\times 100 = 600$",
+         "r": "Subtract and add, then multiply.",
+         "m": "A1"
         }
        ],
        "ans": "$600$"
@@ -2176,19 +2423,35 @@ window.UNITS.u2={
        "text": "A square of side $5$ cm is cut from a square of side $x$ cm. The remaining area is $56$ cm². Write an equation and find $x$.",
        "sol": [
         {
-         "w": "$x^2 - 25 = 56$",
-         "r": "Area left over.",
-         "m": 1
+         "w": "$x^2 - 5^2 = 56$",
+         "r": "Subtract the area of the small square from the area of the large one.",
+         "m": "M1"
         },
         {
-         "w": "$(x - 9)(x + 9) = 0$",
-         "r": "Make one side zero and factor.",
-         "m": 1
+         "h": "Method 1: Factor"
         },
         {
-         "w": "$x = 9$",
-         "r": "A length is positive.",
-         "m": 1
+         "w": "$x^2 - 81 = 0$, so $(x - 9)(x + 9) = 0$",
+         "r": "Subtract $56$ from both sides, then use the difference of squares.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 9$ cm",
+         "r": "Reject $x = -9$, because a length is positive.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Take square roots"
+        },
+        {
+         "w": "$x^2 = 81$, so $x = \\pm 9$",
+         "r": "Add $25$ to both sides, then take both square roots.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 9$ cm",
+         "r": "Reject $x = -9$, because a length is positive.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 9$ cm"
@@ -2243,11 +2506,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$u^2 - 6u + 8 = (u - 2)(u - 4)$",
-       "r": "Let $u = x + 3$."
+       "r": "Let $u = x + 3$, then factor."
       },
       {
        "w": "$(x + 3 - 2)(x + 3 - 4)$",
-       "r": "Put the bracket back."
+       "r": "Put the bracket back in place of $u$."
+      },
+      {
+       "w": "$(x + 1)(x - 1)$",
+       "r": "Combine the numbers in each bracket."
       }
      ],
      "ans": "$(x + 1)(x - 1)$"
@@ -2314,8 +2581,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$2x(x^2 - 9) = 2x(x - 3)(x + 3)$",
-       "r": "Then factor again."
+       "w": "$2x^3 - 18x = 2x(x^2 - 9)$",
+       "r": "Take out the GCF first. $2x$ divides both terms."
+      },
+      {
+       "w": "$= 2x(x - 3)(x + 3)$",
+       "r": "Now you can see a difference of squares."
       }
      ],
      "marks": 1
@@ -2349,8 +2620,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(u - 8)(u + 1) = 0$",
-       "r": "So $x^3 = 8$ or $x^3 = -1$."
+       "w": "$u = x^3$, so $u^2 = (x^3)^2 = x^6$",
+       "r": "The larger exponent is twice the smaller one, so let $u$ be the smaller power."
+      },
+      {
+       "w": "$u^2 - 7u - 8 = 0$, so $(u - 8)(u + 1) = 0$",
+       "r": "Rewrite the equation in $u$, then factor."
+      },
+      {
+       "w": "$x^3 = 8$ or $x^3 = -1$, so $x = 2$ or $x = -1$",
+       "r": "Put $x^3$ back and take cube roots."
       }
      ],
      "marks": 1
@@ -2385,7 +2664,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$x^4 - 81 = (x^2 - 9)(x^2 + 9)$",
-       "r": "Then factor $x^2 - 9$."
+       "r": "Use the difference of squares once."
+      },
+      {
+       "w": "$x^2 - 9 = (x - 3)(x + 3)$",
+       "r": "Check each factor again. This one factors."
+      },
+      {
+       "w": "$x^2 + 9$ does not factor",
+       "r": "A sum of squares has no real factors, so the work is complete."
       }
      ],
      "marks": 1
@@ -2419,8 +2706,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x^2 - 4)(x^2 + 1) = 0$",
-       "r": "$x^2 + 1$ is never zero for real $x$."
+       "w": "$u^2 - 3u - 4 = (u - 4)(u + 1) = 0$, where $u = x^2$",
+       "r": "Rewrite the equation as a quadratic in $u$, then factor."
+      },
+      {
+       "w": "$x^2 = 4$ gives $x = \\pm 2$",
+       "r": "Put $x^2$ back. This gives two real solutions."
+      },
+      {
+       "w": "$x^2 = -1$ gives no real solutions",
+       "r": "A real square is never negative."
       }
      ],
      "marks": 1
@@ -2439,13 +2734,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$5(x^2 - 9)$",
-         "r": "GCF.",
-         "m": 1
+         "r": "Take out the GCF, $5$.",
+         "m": "M1"
+        },
+        {
+         "w": "$5(x^2 - 3^2)$",
+         "r": "Write the bracket as a difference of squares.",
+         "m": "M1"
         },
         {
          "w": "$5(x - 3)(x + 3)$",
-         "r": "Difference of squares.",
-         "m": 2
+         "r": "Use $a^2 - b^2 = (a - b)(a + b)$.",
+         "m": "A1"
         }
        ],
        "ans": "$5(x - 3)(x + 3)$"
@@ -2457,13 +2757,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$2x(x^2 + 6x + 9)$",
-         "r": "GCF.",
-         "m": 1
+         "r": "Take out the GCF, $2x$.",
+         "m": "M1"
+        },
+        {
+         "w": "$9 = 3^2$ and $2(x)(3) = 6x$",
+         "r": "Check that the bracket is a perfect square trinomial.",
+         "m": "M1"
         },
         {
          "w": "$2x(x + 3)^2$",
-         "r": "Perfect square trinomial.",
-         "m": 2
+         "r": "Use $a^2 + 2ab + b^2 = (a + b)^2$.",
+         "m": "A1"
         }
        ],
        "ans": "$2x(x + 3)^2$"
@@ -2484,24 +2789,24 @@ window.UNITS.u2={
        "text": "Solve $x^4 - 10x^2 + 9 = 0$.",
        "sol": [
         {
-         "w": "$u^2 - 10u + 9 = 0$ with $u = x^2$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$u^2 - 10u + 9 = 0$, where $u = x^2$",
+         "r": "$x^4 = (x^2)^2$, so this is a quadratic in $x^2$.",
+         "m": "M1"
         },
         {
-         "w": "$(u - 1)(u - 9) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "w": "$(u - 1)(u - 9) = 0$, so $u = 1$ or $u = 9$",
+         "r": "Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$.",
+         "m": "A1"
         },
         {
          "w": "$x^2 = 1$ or $x^2 = 9$",
-         "r": "Put $x^2$ back.",
-         "m": 1
+         "r": "Put $x^2$ back in place of $u$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\pm 1$, $x = \\pm 3$",
-         "r": "Take both roots.",
-         "m": 1
+         "w": "$x = \\pm 1$ or $x = \\pm 3$",
+         "r": "Take both square roots each time. There are four solutions.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm 1$ or $x = \\pm 3$"
@@ -2512,19 +2817,40 @@ window.UNITS.u2={
        "text": "Factor $(2x-1)^2 - 25$.",
        "sol": [
         {
-         "w": "$(2x - 1)^2 - 5^2$",
-         "r": "Difference of squares with a bracket.",
-         "m": 1
+         "h": "Method 1: Difference of squares"
         },
         {
-         "w": "$(2x - 6)(2x + 4)$",
-         "r": "Apply the pattern.",
-         "m": 1
+         "w": "$(2x - 1)^2 - 5^2$",
+         "r": "Write $25$ as $5^2$. The first square has a whole bracket.",
+         "m": "M1"
+        },
+        {
+         "w": "$(2x - 1 - 5)(2x - 1 + 5) = (2x - 6)(2x + 4)$",
+         "r": "Use $a^2 - b^2 = (a - b)(a + b)$ with $a = 2x - 1$.",
+         "m": "A1"
+        },
+        {
+         "w": "$2(x - 3) \\cdot 2(x + 2) = 4(x - 3)(x + 2)$",
+         "r": "Take $2$ out of each bracket.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Expand first"
+        },
+        {
+         "w": "$4x^2 - 4x + 1 - 25 = 4x^2 - 4x - 24$",
+         "r": "Expand the square, then combine the constants.",
+         "m": "M1"
+        },
+        {
+         "w": "$4(x^2 - x - 6)$",
+         "r": "Take out the GCF, $4$.",
+         "m": "A1"
         },
         {
          "w": "$4(x - 3)(x + 2)$",
-         "r": "Take out both factors of 2.",
-         "m": 1
+         "r": "Two numbers with product $-6$ and sum $-1$ are $-3$ and $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$4(x - 3)(x + 2)$"
@@ -2546,18 +2872,23 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x(x^4 - 16)$",
-         "r": "GCF.",
-         "m": 1
+         "r": "Take out the GCF, $x$.",
+         "m": "M1"
         },
         {
-         "w": "$x(x^2 - 4)(x^2 + 4)$",
-         "r": "Difference of squares.",
-         "m": 1
+         "w": "$x\\big((x^2)^2 - 4^2\\big) = x(x^2 - 4)(x^2 + 4)$",
+         "r": "Use the difference of squares with $a = x^2$ and $b = 4$.",
+         "m": "M1"
         },
         {
          "w": "$x(x - 2)(x + 2)(x^2 + 4)$",
-         "r": "Factor $x^2 - 4$ again.",
-         "m": 2
+         "r": "$x^2 - 4$ is another difference of squares.",
+         "m": "A1"
+        },
+        {
+         "w": "$x^2 + 4$ does not factor, so this is complete",
+         "r": "A sum of squares has no real factors.",
+         "m": "A1"
         }
        ],
        "ans": "$x(x - 2)(x + 2)(x^2 + 4)$"
@@ -2568,14 +2899,14 @@ window.UNITS.u2={
        "text": "Give all real solutions of $x^5 = 16x$.",
        "sol": [
         {
-         "w": "$x^5 - 16x = 0$, then use part (a)",
-         "r": "Make one side zero.",
-         "m": 1
+         "w": "$x^5 - 16x = 0$, so $x(x - 2)(x + 2)(x^2 + 4) = 0$",
+         "r": "Subtract $16x$ from both sides. Do not divide by $x$. Then use part (a).",
+         "m": "M1"
         },
         {
-         "w": "$x = 0$, $x = 2$, $x = -2$",
-         "r": "$x^2 + 4$ is never zero.",
-         "m": 1
+         "w": "$x = 0$, $x = 2$ or $x = -2$",
+         "r": "Set each factor equal to zero. $x^2 + 4$ is never $0$ for real $x$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 0, \\pm 2$"
@@ -2613,12 +2944,16 @@ window.UNITS.u2={
        "r": "The denominator $x$ cannot be zero."
       },
       {
-       "w": "$x^2 = 36$",
+       "w": "$x \\cdot x = 4 \\cdot 9$, so $x^2 = 36$",
        "r": "Cross multiply."
       },
       {
-       "w": "$(x - 6)(x + 6) = 0$",
-       "r": "Make one side zero and factor."
+       "w": "$x^2 - 36 = (x - 6)(x + 6) = 0$",
+       "r": "Make one side zero, then use the difference of squares."
+      },
+      {
+       "w": "$x = 6$ or $x = -6$",
+       "r": "Set each factor equal to zero. Both are allowed."
       }
      ],
      "ans": "$x = 6$ or $x = -6$"
@@ -2629,16 +2964,24 @@ window.UNITS.u2={
      "t": "Solve $\\dfrac{x + 2}{3} = \\dfrac{8}{x}$.",
      "sol": [
       {
-       "w": "$x(x + 2) = 24$",
-       "r": "Cross multiply."
+       "w": "$x \\ne 0$",
+       "r": "The denominator $x$ cannot be zero."
+      },
+      {
+       "w": "$x(x + 2) = 3 \\cdot 8 = 24$",
+       "r": "Cross multiply. Keep the bracket."
       },
       {
        "w": "$x^2 + 2x - 24 = 0$",
-       "r": "Make one side zero."
+       "r": "Expand and subtract $24$ from both sides."
       },
       {
        "w": "$(x + 6)(x - 4) = 0$",
-       "r": "Factor."
+       "r": "Two numbers with product $-24$ and sum $2$ are $6$ and $-4$."
+      },
+      {
+       "w": "$x = -6$ or $x = 4$",
+       "r": "Set each factor equal to zero. Both are allowed."
       }
      ],
      "ans": "$x = -6$ or $x = 4$"
@@ -2658,11 +3001,11 @@ window.UNITS.u2={
       },
       {
        "w": "$x = 3$ or $x = -3$",
-       "r": "Solve."
+       "r": "Take both square roots."
       },
       {
-       "w": "Reject $x = 3$.",
-       "r": "It makes the denominator zero."
+       "w": "$x = -3$",
+       "r": "Reject $x = 3$, because it makes the denominator zero."
       }
      ],
      "ans": "$x = -3$"
@@ -2705,7 +3048,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$x - 2 \\ne 0$",
-       "r": "So $x \\ne 2$."
+       "r": "A denominator can never be zero."
+      },
+      {
+       "w": "$x \\ne 2$",
+       "r": "Write this first, so that you can reject it later if it appears."
       }
      ],
      "marks": 1
@@ -2739,8 +3086,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$x^2 - 2x - 8 = 0$",
-       "r": "Then factor to get $x = 4$ or $x = -2$."
+       "w": "$x \\cdot x = 2 \\cdot (x + 4)$",
+       "r": "Multiply each numerator by the other denominator. Put $x + 4$ in brackets."
+      },
+      {
+       "w": "$x^2 = 2x + 8$, so $x^2 - 2x - 8 = 0$",
+       "r": "Expand and make one side zero."
+      },
+      {
+       "w": "$(x - 4)(x + 2) = 0$, so $x = 4$ or $x = -2$",
+       "r": "Factor. Both values are allowed."
       }
      ],
      "marks": 1
@@ -2774,8 +3129,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{a}{b}\\cdot bd = \\dfrac{c}{d}\\cdot bd$",
-       "r": "Which gives $ad = bc$."
+       "w": "$\\dfrac{a}{b} \\cdot bd = \\dfrac{c}{d} \\cdot bd$",
+       "r": "Multiply both sides by the same nonzero quantity, $bd$."
+      },
+      {
+       "w": "$ad = bc$",
+       "r": "Cancel $b$ on the left and $d$ on the right."
       }
      ],
      "marks": 1
@@ -2809,8 +3168,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$5 - 5 = 0$",
-       "r": "Division by zero is undefined."
+       "w": "$x = 5$: $\\; x - 5 = 5 - 5 = 0$",
+       "r": "Test each value in the denominator. Division by zero is not defined, so reject it."
+      },
+      {
+       "w": "$x = 1$: $\\; 1 - 5 = -4 \\ne 0$",
+       "r": "This value is allowed, so it is the only solution."
       }
      ],
      "marks": 1
@@ -2828,19 +3191,19 @@ window.UNITS.u2={
        "text": "Solve $\\dfrac{x}{5} = \\dfrac{20}{x}$.",
        "sol": [
         {
-         "w": "$x^2 = 100$",
-         "r": "Cross multiply.",
-         "m": 1
+         "w": "$x \\cdot x = 5 \\cdot 20$, so $x^2 = 100$",
+         "r": "Cross multiply. Note that $x \\ne 0$.",
+         "m": "M1"
         },
         {
-         "w": "$(x - 10)(x + 10) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "w": "$x^2 - 100 = (x - 10)(x + 10) = 0$",
+         "r": "Make one side zero and use the difference of squares. You can also take both square roots.",
+         "m": "A1"
         },
         {
          "w": "$x = 10$ or $x = -10$",
-         "r": "Both are allowed.",
-         "m": 1
+         "r": "Set each factor equal to zero. Both are allowed.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm 10$"
@@ -2861,24 +3224,27 @@ window.UNITS.u2={
        "text": "Solve $\\dfrac{x - 1}{4} = \\dfrac{5}{x + 7}$.",
        "sol": [
         {
-         "w": "$(x - 1)(x + 7) = 20$, with $x \\ne -7$",
-         "r": "Cross multiply and keep brackets.",
-         "m": 1
+         "w": "$(x - 1)(x + 7) = 4 \\cdot 5 = 20$",
+         "r": "Cross multiply and keep the brackets. Note that $x \\ne -7$.",
+         "m": "M1"
         },
         {
-         "w": "$x^2 + 6x - 27 = 0$",
-         "r": "Expand and make one side zero.",
-         "m": 1
+         "w": "$x^2 + 6x - 7 = 20$, so $x^2 + 6x - 27 = 0$",
+         "r": "Expand, then subtract $20$ from both sides.",
+         "m": "A1"
         },
         {
          "w": "$(x + 9)(x - 3) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Two numbers with product $-27$ and sum $6$ are $9$ and $-3$.",
+         "m": "M1"
         },
         {
          "w": "$x = -9$ or $x = 3$",
-         "r": "Both are allowed.",
-         "m": 1
+         "r": "Set each factor equal to zero. Both are allowed.",
+         "m": "A1"
+        },
+        {
+         "n": "Check $x = 3$: $\\; \\tfrac{2}{4} = \\tfrac{1}{2}$ and $\\tfrac{5}{10} = \\tfrac{1}{2}$."
         }
        ],
        "ans": "$x = -9$ or $x = 3$"
@@ -2900,23 +3266,23 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x \\ne 4$",
-         "r": "State the restriction.",
-         "m": 1
+         "r": "Write the restriction first, because $x - 4$ cannot be zero.",
+         "m": "A1"
         },
         {
-         "w": "$x^2 - 2x - 8 = 0$",
-         "r": "Equate numerators and make one side zero.",
-         "m": 1
+         "w": "$x(x - 2) = 8$, so $x^2 - 2x - 8 = 0$",
+         "r": "The denominators are equal, so the numerators are equal. Expand and subtract $8$.",
+         "m": "M1"
         },
         {
-         "w": "$(x - 4)(x + 2) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "w": "$(x - 4)(x + 2) = 0$, so $x = 4$ or $x = -2$",
+         "r": "Two numbers with product $-8$ and sum $-2$ are $-4$ and $2$.",
+         "m": "A1"
         },
         {
-         "w": "$x = -2$; reject $x = 4$",
-         "r": "It makes the denominator zero.",
-         "m": 1
+         "w": "$x = -2$",
+         "r": "Reject $x = 4$, because it makes the denominator zero.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -2$"
@@ -2928,18 +3294,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$\\dfrac{x}{x + 6} = \\dfrac{4}{2x + 2}$",
-         "r": "Match corresponding sides.",
-         "m": 1
+         "r": "In similar triangles, small side over matching large side is always the same.",
+         "m": "M1"
         },
         {
-         "w": "$2x^2 - 2x - 24 = 0$, so $(x - 4)(x + 3) = 0$",
-         "r": "Cross multiply and factor.",
-         "m": 1
+         "w": "$x(2x + 2) = 4(x + 6)$, so $2x^2 - 2x - 24 = 0$ and $2(x - 4)(x + 3) = 0$",
+         "r": "Cross multiply, expand, make one side zero, then factor.",
+         "m": "A1"
         },
         {
          "w": "$x = 4$",
-         "r": "A length is positive.",
-         "m": 1
+         "r": "Reject $x = -3$, because a length is positive.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 4$"
@@ -2973,12 +3339,20 @@ window.UNITS.u2={
      "t": "Solve $2(x + 1)^2 - 18 = 0$.",
      "sol": [
       {
+       "w": "$2(x + 1)^2 = 18$",
+       "r": "Add $18$ to both sides."
+      },
+      {
        "w": "$(x + 1)^2 = 9$",
-       "r": "Add 18, then divide by 2."
+       "r": "Divide both sides by $2$."
       },
       {
        "w": "$x + 1 = \\pm 3$",
        "r": "Take both square roots."
+      },
+      {
+       "w": "$x = 2$ or $x = -4$",
+       "r": "Subtract $1$: $\\; 3 - 1$ and $-3 - 1$."
       }
      ],
      "ans": "$x = 2$ or $x = -4$"
@@ -2995,11 +3369,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$x^2 + 6x = 2$",
-       "r": "Move the constant."
+       "r": "Add $2$ to both sides, so that only the $x$-terms are on the left."
       },
       {
-       "w": "$x^2 + 6x + 9 = 11$",
-       "r": "Half of 6 is 3, and $3^2 = 9$. Add it to both sides."
+       "w": "$x^2 + 6x + 9 = 2 + 9$",
+       "r": "Half of $6$ is $3$, and $3^2 = 9$. Add it to both sides."
       },
       {
        "w": "$(x + 3)^2 = 11$",
@@ -3007,7 +3381,11 @@ window.UNITS.u2={
       },
       {
        "w": "$x + 3 = \\pm\\sqrt{11}$",
-       "r": "Take both roots."
+       "r": "Take both square roots."
+      },
+      {
+       "w": "$x = -3 \\pm \\sqrt{11}$",
+       "r": "Subtract $3$ from both sides."
       }
      ],
      "ans": "$x = -3 \\pm \\sqrt{11}$"
@@ -3018,16 +3396,28 @@ window.UNITS.u2={
      "t": "Solve $2x^2 - 8x + 3 = 0$.",
      "sol": [
       {
+       "w": "$x^2 - 4x + \\tfrac{3}{2} = 0$",
+       "r": "Divide every term by $2$."
+      },
+      {
        "w": "$x^2 - 4x = -\\tfrac{3}{2}$",
-       "r": "Divide by 2 and move the constant."
+       "r": "Subtract $\\tfrac{3}{2}$ from both sides."
+      },
+      {
+       "w": "$x^2 - 4x + 4 = -\\tfrac{3}{2} + 4$",
+       "r": "Half of $-4$ is $-2$, and $(-2)^2 = 4$. Add it to both sides."
       },
       {
        "w": "$(x - 2)^2 = \\tfrac{5}{2}$",
-       "r": "Add $(-2)^2 = 4$ to both sides."
+       "r": "Write the left side as a square."
       },
       {
-       "w": "$x = 2 \\pm \\sqrt{\\tfrac{5}{2}}$",
-       "r": "Take both roots."
+       "w": "$x - 2 = \\pm\\sqrt{\\tfrac{5}{2}} = \\pm\\dfrac{\\sqrt{10}}{2}$",
+       "r": "Take both square roots. Write $\\tfrac{5}{2}$ as $\\tfrac{10}{4}$."
+      },
+      {
+       "w": "$x = 2 \\pm \\dfrac{\\sqrt{10}}{2}$",
+       "r": "Add $2$ to both sides."
       }
      ],
      "ans": "$x = 2 \\pm \\dfrac{\\sqrt{10}}{2}$"
@@ -3101,8 +3491,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$\\left(\\dfrac{b}{2}\\right)^2 = \\left(\\dfrac{-10}{2}\\right)^2 = (-5)^2 = 25$",
+       "r": "Halve the coefficient of $x$, then square it."
+      },
+      {
        "w": "$x^2 - 10x + 25 = (x - 5)^2$",
-       "r": "Check by expanding."
+       "r": "Check: $2(x)(5) = 10x$, so the pattern fits."
       }
      ],
      "marks": 1
@@ -3137,7 +3531,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$x - 2 = \\pm 7$",
-       "r": "Two equations."
+       "r": "Take **both** square roots of $49$."
+      },
+      {
+       "w": "$x = 2 + 7 = 9$ or $x = 2 - 7 = -5$",
+       "r": "Add $2$ to both sides in each case."
       }
      ],
      "marks": 1
@@ -3171,8 +3569,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x+4)^2 \\ge 0 > -9$",
-       "r": "The left side cannot equal the right."
+       "w": "$(x + 4)^2 \\ge 0$ for every real $x$",
+       "r": "A real square is never negative."
+      },
+      {
+       "w": "$-9 < 0$",
+       "r": "The right side is negative, so the two sides are never equal. There are no real solutions."
       }
      ],
      "marks": 1
@@ -3206,8 +3608,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x+4)^2 \\ge 0$",
-       "r": "So $y \\ge -6$."
+       "w": "$(x + 4)^2 \\ge 0$",
+       "r": "A square is never negative."
+      },
+      {
+       "w": "$y = (x + 4)^2 - 6 \\ge -6$",
+       "r": "Subtract $6$ from both sides."
+      },
+      {
+       "w": "$x = -4$ gives $y = 0 - 6 = -6$",
+       "r": "The minimum is reached when the square is $0$."
       }
      ],
      "marks": 1
@@ -3225,14 +3635,14 @@ window.UNITS.u2={
        "text": "$x^2 - 27 = 0$",
        "sol": [
         {
-         "w": "$x^2 = 27$",
-         "r": "Isolate the square.",
-         "m": 1
+         "w": "$x^2 = 27$, so $x = \\pm\\sqrt{27}$",
+         "r": "Add $27$ to both sides, then take both square roots.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\pm 3\\sqrt{3}$",
-         "r": "Simplify the root.",
-         "m": 1
+         "w": "$x = \\pm\\sqrt{9 \\times 3} = \\pm 3\\sqrt{3}$",
+         "r": "Take out the perfect square $9$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm 3\\sqrt{3}$"
@@ -3244,18 +3654,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$(x - 4)^2 = 25$",
-         "r": "Divide by 3.",
-         "m": 1
+         "r": "Divide both sides by $3$ to get the square alone.",
+         "m": "M1"
         },
         {
          "w": "$x - 4 = \\pm 5$",
-         "r": "Both roots.",
-         "m": 1
+         "r": "Take both square roots.",
+         "m": "A1"
         },
         {
          "w": "$x = 9$ or $x = -1$",
-         "r": "Add 4.",
-         "m": 1
+         "r": "Add $4$: $\\; 4 + 5$ and $4 - 5$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 9$ or $x = -1$"
@@ -3277,23 +3687,28 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x^2 - 8x = -5$",
-         "r": "Move the constant.",
-         "m": 1
+         "r": "Subtract $5$ from both sides.",
+         "m": ""
         },
         {
-         "w": "$x^2 - 8x + 16 = 11$",
-         "r": "Add $(-4)^2$ to both sides.",
-         "m": 1
+         "w": "$x^2 - 8x + 16 = -5 + 16$",
+         "r": "Half of $-8$ is $-4$, and $(-4)^2 = 16$. Add it to both sides.",
+         "m": "M1"
         },
         {
          "w": "$(x - 4)^2 = 11$",
-         "r": "Factor the left.",
-         "m": 1
+         "r": "Write the left side as a square.",
+         "m": "A1"
+        },
+        {
+         "w": "$x - 4 = \\pm\\sqrt{11}$",
+         "r": "Take both square roots.",
+         "m": "M1"
         },
         {
          "w": "$x = 4 \\pm \\sqrt{11}$",
-         "r": "Take both roots.",
-         "m": 1
+         "r": "Add $4$ to both sides.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 4 \\pm \\sqrt{11}$"
@@ -3315,23 +3730,31 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x^2 + 4x = \\tfrac{4}{3}$",
-         "r": "Divide by 3 and move the constant.",
-         "m": 1
+         "r": "Divide every term by $3$, then add $\\tfrac{4}{3}$ to both sides.",
+         "m": "M1"
         },
         {
-         "w": "$(x + 2)^2 = \\tfrac{4}{3} + 4$",
-         "r": "Add $2^2$ to both sides.",
-         "m": 2
+         "w": "$x^2 + 4x + 4 = \\tfrac{4}{3} + 4$",
+         "r": "Half of $4$ is $2$, and $2^2 = 4$. Add it to both sides.",
+         "m": "M1"
         },
         {
-         "w": "$(x + 2)^2 = \\tfrac{16}{3}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$(x + 2)^2 = \\tfrac{4}{3} + \\tfrac{12}{3} = \\tfrac{16}{3}$",
+         "r": "Write the left side as a square and add the fractions.",
+         "m": "A1"
         },
         {
-         "w": "$x = -2 \\pm \\dfrac{4}{\\sqrt{3}}$",
-         "r": "Take both roots.",
-         "m": 1
+         "w": "$x + 2 = \\pm\\sqrt{\\tfrac{16}{3}} = \\pm\\dfrac{4}{\\sqrt{3}}$",
+         "r": "Take both square roots.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = -2 \\pm \\dfrac{4\\sqrt{3}}{3}$",
+         "r": "Subtract $2$. Multiply the top and bottom of the fraction by $\\sqrt{3}$.",
+         "m": "A1"
+        },
+        {
+         "n": "$-2 \\pm \\dfrac{4}{\\sqrt{3}}$ is also correct."
         }
        ],
        "ans": "$x = -2 \\pm \\dfrac{4\\sqrt{3}}{3}$"
@@ -3368,12 +3791,16 @@ window.UNITS.u2={
        "r": "Read them with their signs."
       },
       {
-       "w": "$x = \\dfrac{3 \\pm \\sqrt{(-3)^2 - 4(2)(-4)}}{4}$",
-       "r": "$-b = 3$."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-(-3) \\pm \\sqrt{(-3)^2 - 4(2)(-4)}}{2(2)}$",
+       "r": "Write the formula, then substitute."
+      },
+      {
+       "w": "$x = \\dfrac{3 \\pm \\sqrt{9 + 32}}{4}$",
+       "r": "$-4(2)(-4) = +32$."
       },
       {
        "w": "$x = \\dfrac{3 \\pm \\sqrt{41}}{4}$",
-       "r": "$9 + 32 = 41$."
+       "r": "$41$ has no square factor, so stop here."
       }
      ],
      "ans": "$x = \\dfrac{3 \\pm \\sqrt{41}}{4}$"
@@ -3384,16 +3811,20 @@ window.UNITS.u2={
      "t": "Solve $x^2 + 4x - 3 = 0$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 + 12}}{2}$",
-       "r": "$a = 1$, $b = 4$, $c = -3$."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(1)(-3)}}{2(1)}$",
+       "r": "Substitute $a = 1$, $b = 4$ and $c = -3$."
       },
       {
-       "w": "$\\sqrt{28} = 2\\sqrt{7}$",
+       "w": "$x = \\dfrac{-4 \\pm \\sqrt{28}}{2}$",
+       "r": "$16 + 12 = 28$."
+      },
+      {
+       "w": "$\\sqrt{28} = \\sqrt{4 \\times 7} = 2\\sqrt{7}$",
        "r": "Take out the perfect square."
       },
       {
-       "w": "$x = \\dfrac{-4 \\pm 2\\sqrt{7}}{2}$",
-       "r": "Divide **both** terms by 2."
+       "w": "$x = \\dfrac{-4 \\pm 2\\sqrt{7}}{2} = -2 \\pm \\sqrt{7}$",
+       "r": "Divide **both** terms by $2$."
       }
      ],
      "ans": "$x = -2 \\pm \\sqrt{7}$"
@@ -3468,7 +3899,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$3x^2 - 5x + 1 = 0$",
-       "r": "Standard form."
+       "r": "Subtract $5x$ and add $1$ on both sides, so that one side is zero."
+      },
+      {
+       "w": "$a = 3$, $b = -5$, $c = 1$",
+       "r": "Read the coefficients with their signs."
       }
      ],
      "marks": 1
@@ -3502,8 +3937,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$-(-6) = 6$",
-       "r": "Two negatives make a positive."
+       "w": "$b = -6$",
+       "r": "Read the coefficient of $x$ with its sign."
+      },
+      {
+       "w": "$-b = -(-6) = 6$",
+       "r": "The opposite of a negative number is positive."
       }
      ],
      "marks": 1
@@ -3537,8 +3976,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = -12 < 0$",
-       "r": "No real roots."
+       "w": "$b^2 - 4ac = 4^2 - 4(1)(7)$",
+       "r": "Substitute $a = 1$, $b = 4$ and $c = 7$ into the discriminant."
+      },
+      {
+       "w": "$= 16 - 28 = -12 < 0$",
+       "r": "It is negative, so there are no real solutions."
       }
      ],
      "marks": 1
@@ -3572,8 +4015,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$64 - 4k = 0$",
-       "r": "Solve for $k$."
+       "w": "$b^2 - 4ac = 0$",
+       "r": "Exactly one solution means that the discriminant is zero."
+      },
+      {
+       "w": "$(-8)^2 - 4(1)(k) = 0$, so $64 - 4k = 0$",
+       "r": "Substitute $a = 1$, $b = -8$ and $c = k$."
+      },
+      {
+       "w": "$4k = 64$, so $k = 16$",
+       "r": "Add $4k$ to both sides, then divide by $4$."
       }
      ],
      "marks": 1
@@ -3591,19 +4042,22 @@ window.UNITS.u2={
        "text": "Use the formula to solve $x^2 + 5x + 4 = 0$.",
        "sol": [
         {
-         "w": "$x = \\dfrac{-5 \\pm \\sqrt{25 - 16}}{2}$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-5 \\pm \\sqrt{5^2 - 4(1)(4)}}{2(1)}$",
+         "r": "Write the formula. Substitute $a = 1$, $b = 5$ and $c = 4$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{-5 \\pm 3}{2}$",
-         "r": "$\\sqrt{9} = 3$.",
-         "m": 1
+         "w": "$x = \\dfrac{-5 \\pm \\sqrt{9}}{2} = \\dfrac{-5 \\pm 3}{2}$",
+         "r": "$25 - 16 = 9$.",
+         "m": "A1"
         },
         {
-         "w": "$x = -1$ or $x = -4$",
-         "r": "Both signs.",
-         "m": 1
+         "w": "$x = \\dfrac{-2}{2} = -1$ or $x = \\dfrac{-8}{2} = -4$",
+         "r": "Use $+$ and then $-$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check by factoring: $(x + 1)(x + 4) = 0$ gives the same solutions."
         }
        ],
        "ans": "$x = -1$ or $x = -4$"
@@ -3624,24 +4078,50 @@ window.UNITS.u2={
        "text": "Solve $3x^2 - 6x + 1 = 0$. Simplify fully.",
        "sol": [
         {
-         "w": "$x = \\dfrac{6 \\pm \\sqrt{36 - 12}}{6}$",
-         "r": "Substitute $a = 3$, $b = -6$, $c = 1$.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$\\sqrt{24} = 2\\sqrt{6}$",
-         "r": "Simplify the root.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(3)(1)}}{2(3)}$",
+         "r": "Write the formula. Substitute $a = 3$, $b = -6$ and $c = 1$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{6 \\pm 2\\sqrt{6}}{6}$",
-         "r": "Put it back.",
-         "m": 1
+         "w": "$x = \\dfrac{6 \\pm \\sqrt{24}}{6}$",
+         "r": "$36 - 12 = 24$.",
+         "m": "A1"
         },
         {
-         "w": "$x = \\dfrac{3 \\pm \\sqrt{6}}{3}$",
-         "r": "Divide every term by 2.",
-         "m": 1
+         "w": "$\\sqrt{24} = \\sqrt{4 \\times 6} = 2\\sqrt{6}$",
+         "r": "Take out the perfect square.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{6 \\pm 2\\sqrt{6}}{6} = \\dfrac{3 \\pm \\sqrt{6}}{3}$",
+         "r": "Divide every term by $2$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$x^2 - 2x = -\\tfrac{1}{3}$",
+         "r": "Divide every term by $3$, then subtract $\\tfrac{1}{3}$ from both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x - 1)^2 = -\\tfrac{1}{3} + 1 = \\tfrac{2}{3}$",
+         "r": "Add $(-1)^2 = 1$ to both sides.",
+         "m": "A1"
+        },
+        {
+         "w": "$x - 1 = \\pm\\sqrt{\\tfrac{2}{3}} = \\pm\\dfrac{\\sqrt{6}}{3}$",
+         "r": "Take both square roots. Write $\\tfrac{2}{3}$ as $\\tfrac{6}{9}$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = 1 \\pm \\dfrac{\\sqrt{6}}{3} = \\dfrac{3 \\pm \\sqrt{6}}{3}$",
+         "r": "Add $1$ to both sides.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{3 \\pm \\sqrt{6}}{3}$"
@@ -3662,24 +4142,24 @@ window.UNITS.u2={
        "text": "When does it hit the ground? Give the exact time.",
        "sol": [
         {
-         "w": "$5t^2 - 10t - 2 = 0$",
-         "r": "Set $h = 0$ and multiply by $-1$.",
-         "m": 1
+         "w": "$-5t^2 + 10t + 2 = 0$, so $5t^2 - 10t - 2 = 0$",
+         "r": "At the ground $h = 0$. Multiply every term by $-1$.",
+         "m": "M1"
         },
         {
-         "w": "$t = \\dfrac{10 \\pm \\sqrt{140}}{10}$",
-         "r": "$100 + 40 = 140$.",
-         "m": 1
+         "w": "$t = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{10 \\pm \\sqrt{(-10)^2 - 4(5)(-2)}}{2(5)}$",
+         "r": "Write the formula. Substitute $a = 5$, $b = -10$ and $c = -2$.",
+         "m": "M1"
         },
         {
-         "w": "$t = \\dfrac{5 \\pm \\sqrt{35}}{5}$",
-         "r": "$\\sqrt{140} = 2\\sqrt{35}$.",
-         "m": 1
+         "w": "$t = \\dfrac{10 \\pm \\sqrt{140}}{10} = \\dfrac{10 \\pm 2\\sqrt{35}}{10}$",
+         "r": "$100 + 40 = 140$, and $\\sqrt{140} = \\sqrt{4 \\times 35} = 2\\sqrt{35}$.",
+         "m": "A1"
         },
         {
-         "w": "$t = \\dfrac{5 + \\sqrt{35}}{5}$",
-         "r": "The other value is negative.",
-         "m": 1
+         "w": "$t = \\dfrac{5 + \\sqrt{35}}{5}$ seconds",
+         "r": "Divide every term by $2$. Reject the value with $-$, because it is negative.",
+         "m": "A1"
         }
        ],
        "ans": "$t = \\dfrac{5 + \\sqrt{35}}{5}$ seconds"
@@ -3690,14 +4170,30 @@ window.UNITS.u2={
        "text": "Does the stone ever reach $8$ meters? Use the discriminant.",
        "sol": [
         {
-         "w": "$-5t^2 + 10t - 6 = 0$",
-         "r": "Set $h = 8$ and make one side zero.",
-         "m": 1
+         "h": "Method 1: Discriminant"
         },
         {
-         "w": "$100 - 120 = -20 < 0$",
-         "r": "There is no real time.",
-         "m": 1
+         "w": "$-5t^2 + 10t + 2 = 8$, so $-5t^2 + 10t - 6 = 0$",
+         "r": "Set $h = 8$, then subtract $8$ from both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$b^2 - 4ac = 10^2 - 4(-5)(-6) = 100 - 120 = -20 < 0$, so no",
+         "r": "The discriminant is negative, so there is no real time.",
+         "m": "R1"
+        },
+        {
+         "h": "Method 2: Greatest height"
+        },
+        {
+         "w": "$h = -5(t^2 - 2t) + 2 = -5(t - 1)^2 + 7$",
+         "r": "Complete the square. Adding and subtracting $1$ inside gives $-5(-1) = +5$ outside.",
+         "m": "M1"
+        },
+        {
+         "w": "The greatest height is $7$ m, and $7 < 8$, so no",
+         "r": "The squared term is never positive.",
+         "m": "R1"
         }
        ],
        "ans": "No"
@@ -3731,12 +4227,16 @@ window.UNITS.u2={
      "t": "Write $5 + \\sqrt{-12}$ in the form $a + bi$.",
      "sol": [
       {
-       "w": "$\\sqrt{-12} = i\\sqrt{12}$",
+       "w": "$\\sqrt{-12} = \\sqrt{12} \\cdot \\sqrt{-1} = i\\sqrt{12}$",
        "r": "Take out $i$ first."
       },
       {
        "w": "$i\\sqrt{4 \\cdot 3} = 2i\\sqrt{3}$",
-       "r": "Simplify the root."
+       "r": "Take out the perfect square $4$."
+      },
+      {
+       "w": "$5 + 2\\sqrt{3}\\,i$",
+       "r": "Write the real part first, then the imaginary part."
       }
      ],
      "ans": "$5 + 2\\sqrt{3}\\,i$"
@@ -3769,11 +4269,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$8 - 2i + 12i - 3i^2$",
-       "r": "Four products."
+       "r": "Multiply each term by each term."
       },
       {
-       "w": "$8 + 10i + 3$",
-       "r": "$-3i^2 = -3(-1) = 3$."
+       "w": "$8 + 10i - 3(-1)$",
+       "r": "Combine $-2i + 12i$, and replace $i^2$ with $-1$."
+      },
+      {
+       "w": "$11 + 10i$",
+       "r": "Combine the real parts: $8 + 3$."
       }
      ],
      "ans": "$11 + 10i$"
@@ -3815,6 +4319,14 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "w": "$\\sqrt{-49} = \\sqrt{49} \\cdot \\sqrt{-1}$",
+       "r": "Separate the negative sign."
+      },
+      {
+       "w": "$= 7i$",
+       "r": "Use $\\sqrt{49} = 7$ and $\\sqrt{-1} = i$."
+      },
+      {
        "w": "$(7i)^2 = 49i^2 = -49$",
        "r": "Check by squaring."
       }
@@ -3850,8 +4362,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$3^2 \\cdot i^2 = -9$",
+       "w": "$(3i)^2 = 3^2 \\cdot i^2$",
        "r": "Square both factors."
+      },
+      {
+       "w": "$= 9(-1) = -9$",
+       "r": "Use $i^2 = -1$."
       }
      ],
      "marks": 1
@@ -3885,7 +4401,11 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$i^2\\cdot i = -1 \\cdot i$",
+       "w": "$i^3 = i^2 \\cdot i$",
+       "r": "Write the power so that $i^2$ appears."
+      },
+      {
+       "w": "$= -1 \\cdot i = -i$",
        "r": "Use $i^2 = -1$."
       }
      ],
@@ -3920,8 +4440,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$16 - 4i + 4i - i^2 = 17$",
-       "r": "Sum times difference."
+       "w": "$(4 + i)(4 - i) = 16 - 4i + 4i - i^2$",
+       "r": "Multiply each term by each term."
+      },
+      {
+       "w": "$= 16 - (-1) = 17$",
+       "r": "The imaginary terms cancel, and $i^2 = -1$. The result is real."
       }
      ],
      "marks": 1
@@ -3939,14 +4463,14 @@ window.UNITS.u2={
        "text": "$\\sqrt{-81}$",
        "sol": [
         {
-         "w": "$\\sqrt{81}\\cdot\\sqrt{-1}$",
-         "r": "Split.",
-         "m": 1
+         "w": "$\\sqrt{-81} = \\sqrt{81} \\cdot \\sqrt{-1}$",
+         "r": "Separate the negative sign.",
+         "m": "M1"
         },
         {
-         "w": "$9i$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= 9i = 0 + 9i$",
+         "r": "Use $\\sqrt{-1} = i$. The real part is $0$.",
+         "m": "A1"
         }
        ],
        "ans": "$0 + 9i$"
@@ -3957,14 +4481,14 @@ window.UNITS.u2={
        "text": "$7 - \\sqrt{-18}$",
        "sol": [
         {
-         "w": "$\\sqrt{-18} = i\\sqrt{18}$",
-         "r": "Take out $i$.",
-         "m": 1
+         "w": "$\\sqrt{-18} = i\\sqrt{18} = i\\sqrt{9 \\times 2} = 3\\sqrt{2}\\,i$",
+         "r": "Take out $i$ first, then the perfect square $9$.",
+         "m": "M1"
         },
         {
          "w": "$7 - 3\\sqrt{2}\\,i$",
-         "r": "$\\sqrt{18} = 3\\sqrt{2}$.",
-         "m": 1
+         "r": "Subtract this from $7$.",
+         "m": "A1"
         }
        ],
        "ans": "$7 - 3\\sqrt{2}\\,i$"
@@ -3986,13 +4510,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$(6 - 2) + (-5 + 9)i$",
-         "r": "Combine like parts.",
-         "m": 1
+         "r": "Add the real parts, then add the imaginary parts.",
+         "m": "M1"
         },
         {
          "w": "$4 + 4i$",
-         "r": "Simplify.",
-         "m": 1
+         "r": "Combine each pair.",
+         "m": "A1"
         }
        ],
        "ans": "$4 + 4i$"
@@ -4003,19 +4527,19 @@ window.UNITS.u2={
        "text": "$(5 - 2i)^2$",
        "sol": [
         {
-         "w": "$25 - 20i + 4i^2$",
-         "r": "Square of a difference.",
-         "m": 1
+         "w": "$5^2 - 2(5)(2i) + (2i)^2$",
+         "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$ with $a = 5$ and $b = 2i$. You can also expand $(5 - 2i)(5 - 2i)$.",
+         "m": "M1"
         },
         {
-         "w": "$4i^2 = -4$",
-         "r": "Use $i^2 = -1$.",
-         "m": 1
+         "w": "$= 25 - 20i + 4i^2 = 25 - 20i - 4$",
+         "r": "Replace $i^2$ with $-1$.",
+         "m": "A1"
         },
         {
-         "w": "$21 - 20i$",
-         "r": "Combine.",
-         "m": 1
+         "w": "$= 21 - 20i$",
+         "r": "Combine the real parts.",
+         "m": "A1"
         }
        ],
        "ans": "$21 - 20i$"
@@ -4036,14 +4560,14 @@ window.UNITS.u2={
        "text": "Simplify $(3 + 7i)(3 - 7i)$.",
        "sol": [
         {
-         "w": "$9 - 49i^2$",
-         "r": "Sum times difference.",
-         "m": 1
+         "w": "$3^2 - (7i)^2 = 9 - 49i^2$",
+         "r": "Use $(a + b)(a - b) = a^2 - b^2$.",
+         "m": "M1"
         },
         {
-         "w": "$58$",
-         "r": "$-49i^2 = 49$.",
-         "m": 1
+         "w": "$= 9 + 49 = 58$",
+         "r": "$-49i^2 = -49(-1) = 49$.",
+         "m": "A1"
         }
        ],
        "ans": "$58$"
@@ -4054,19 +4578,19 @@ window.UNITS.u2={
        "text": "Find real numbers $x$ and $y$ with $(2x - 1) + (y + 3)i = 9 - 4i$.",
        "sol": [
         {
-         "w": "Real parts and imaginary parts must match.",
-         "r": "Two complex numbers are equal only then.",
-         "m": 1
+         "w": "$2x - 1 = 9$ and $y + 3 = -4$",
+         "r": "Two complex numbers are equal only if their real parts are equal and their imaginary parts are equal.",
+         "m": "M1"
         },
         {
-         "w": "$2x - 1 = 9$ gives $x = 5$",
-         "r": "Real parts.",
-         "m": 1
+         "w": "$2x = 10$, so $x = 5$",
+         "r": "Solve the equation for the real parts.",
+         "m": "A1"
         },
         {
-         "w": "$y + 3 = -4$ gives $y = -7$",
-         "r": "Imaginary parts.",
-         "m": 1
+         "w": "$y = -7$",
+         "r": "Solve the equation for the imaginary parts: subtract $3$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 5$, $y = -7$"
@@ -4100,16 +4624,20 @@ window.UNITS.u2={
      "t": "Solve $x^2 - 4x + 13 = 0$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{4 \\pm \\sqrt{16 - 52}}{2}$",
-       "r": "$a = 1$, $b = -4$, $c = 13$."
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(13)}}{2(1)}$",
+       "r": "Substitute $a = 1$, $b = -4$ and $c = 13$."
       },
       {
        "w": "$x = \\dfrac{4 \\pm \\sqrt{-36}}{2}$",
-       "r": "The discriminant is $-36$."
+       "r": "The discriminant is $16 - 52 = -36$."
       },
       {
        "w": "$x = \\dfrac{4 \\pm 6i}{2}$",
        "r": "$\\sqrt{-36} = 6i$."
+      },
+      {
+       "w": "$x = 2 \\pm 3i$",
+       "r": "Divide both terms by $2$."
       }
      ],
      "ans": "$x = 2 \\pm 3i$"
@@ -4121,11 +4649,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$x + 5 = \\pm\\sqrt{-8}$",
-       "r": "Take both roots."
+       "r": "Take both square roots."
       },
       {
        "w": "$x + 5 = \\pm 2\\sqrt{2}\\,i$",
-       "r": "$\\sqrt{-8} = 2\\sqrt{2}\\,i$."
+       "r": "$\\sqrt{-8} = \\sqrt{4 \\times 2} \\cdot \\sqrt{-1} = 2\\sqrt{2}\\,i$."
+      },
+      {
+       "w": "$x = -5 \\pm 2\\sqrt{2}\\,i$",
+       "r": "Subtract $5$ from both sides."
       }
      ],
      "ans": "$x = -5 \\pm 2\\sqrt{2}\\,i$"
@@ -4167,8 +4699,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = -7$",
-       "r": "Negative."
+       "w": "$b^2 - 4ac = 1^2 - 4(2)(1) = -7$",
+       "r": "Substitute $a = 2$, $b = 1$ and $c = 1$ into the discriminant."
+      },
+      {
+       "w": "$x = \\dfrac{-1 \\pm \\sqrt{7}\\,i}{4}$",
+       "r": "It is negative, so the $\\pm$ part is imaginary. The two solutions are conjugates."
       }
      ],
      "marks": 1
@@ -4203,7 +4739,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$\\dfrac{-6}{2} \\pm \\dfrac{8i}{2}$",
-       "r": "Split the fraction."
+       "r": "Divide **both** terms of the numerator by $2$."
+      },
+      {
+       "w": "$= -3 \\pm 4i$",
+       "r": "Work out each fraction."
       }
      ],
      "marks": 1
@@ -4237,8 +4777,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$x = \\pm 5i$",
-       "r": "Both roots."
+       "w": "$x^2 = -25$",
+       "r": "Subtract $25$ from both sides. There is no $x$-term, so you can take square roots."
+      },
+      {
+       "w": "$x = \\pm\\sqrt{-25} = \\pm 5i$",
+       "r": "Take both roots, with $\\sqrt{-1} = i$."
       }
      ],
      "marks": 1
@@ -4272,8 +4816,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "Conjugate of $3 - 2i$ is $3 + 2i$",
-       "r": "Change the sign of $i$."
+       "w": "$x = p \\pm qi$",
+       "r": "When the coefficients are real, the quadratic formula gives non-real solutions in this form."
+      },
+      {
+       "w": "$3 - 2i$ and $3 + 2i$",
+       "r": "Change the sign of the imaginary part to find the other solution."
       }
      ],
      "marks": 1
@@ -4292,13 +4840,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$x^2 = -64$",
-         "r": "Isolate.",
-         "m": 1
+         "r": "Subtract $64$ from both sides.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\pm 8i$",
-         "r": "Take both roots.",
-         "m": 1
+         "w": "$x = \\pm\\sqrt{-64} = \\pm 8i$",
+         "r": "Take both square roots, with $\\sqrt{-1} = i$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm 8i$"
@@ -4309,19 +4857,19 @@ window.UNITS.u2={
        "text": "Solve $2x^2 + 24 = 0$.",
        "sol": [
         {
-         "w": "$x^2 = -12$",
-         "r": "Divide by 2.",
-         "m": 1
+         "w": "$2x^2 = -24$, so $x^2 = -12$",
+         "r": "Subtract $24$, then divide by $2$.",
+         "m": "M1"
         },
         {
-         "w": "$x = \\pm\\sqrt{-12}$",
-         "r": "Take both roots.",
-         "m": 1
+         "w": "$x = \\pm\\sqrt{-12} = \\pm\\sqrt{12}\\,i$",
+         "r": "Take both square roots and take out $i$.",
+         "m": "A1"
         },
         {
-         "w": "$x = \\pm 2\\sqrt{3}\\,i$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$x = \\pm\\sqrt{4 \\times 3}\\,i = \\pm 2\\sqrt{3}\\,i$",
+         "r": "Take out the perfect square $4$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\pm 2\\sqrt{3}\\,i$"
@@ -4342,24 +4890,50 @@ window.UNITS.u2={
        "text": "Solve $x^2 + 6x + 25 = 0$.",
        "sol": [
         {
-         "w": "$x = \\dfrac{-6 \\pm \\sqrt{36 - 100}}{2}$",
-         "r": "Substitute.",
-         "m": 1
+         "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$\\sqrt{-64} = 8i$",
-         "r": "Use $i$.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-6 \\pm \\sqrt{6^2 - 4(1)(25)}}{2(1)}$",
+         "r": "Write the formula. Substitute $a = 1$, $b = 6$ and $c = 25$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\dfrac{-6 \\pm \\sqrt{-64}}{2}$",
+         "r": "$36 - 100 = -64$.",
+         "m": "A1"
         },
         {
          "w": "$x = \\dfrac{-6 \\pm 8i}{2}$",
-         "r": "Put it together.",
-         "m": 1
+         "r": "$\\sqrt{-64} = 8i$.",
+         "m": "A1"
         },
         {
          "w": "$x = -3 \\pm 4i$",
-         "r": "Divide both parts.",
-         "m": 1
+         "r": "Divide both terms by $2$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Complete the square"
+        },
+        {
+         "w": "$x^2 + 6x + 9 = -25 + 9$",
+         "r": "Subtract $25$, then add $3^2 = 9$ to both sides.",
+         "m": "M1"
+        },
+        {
+         "w": "$(x + 3)^2 = -16$",
+         "r": "Write the left side as a square.",
+         "m": "A1"
+        },
+        {
+         "w": "$x + 3 = \\pm 4i$",
+         "r": "Take both square roots, with $\\sqrt{-16} = 4i$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = -3 \\pm 4i$",
+         "r": "Subtract $3$ from both sides.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -3 \\pm 4i$"
@@ -4380,24 +4954,24 @@ window.UNITS.u2={
        "text": "Solve $2x^2 - 2x + 5 = 0$.",
        "sol": [
         {
-         "w": "$x = \\dfrac{2 \\pm \\sqrt{4 - 40}}{4}$",
-         "r": "Substitute.",
-         "m": 1
+         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{2 \\pm \\sqrt{(-2)^2 - 4(2)(5)}}{2(2)}$",
+         "r": "Write the formula. Substitute $a = 2$, $b = -2$ and $c = 5$.",
+         "m": "M1"
         },
         {
-         "w": "$\\sqrt{-36} = 6i$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$x = \\dfrac{2 \\pm \\sqrt{-36}}{4}$",
+         "r": "$4 - 40 = -36$.",
+         "m": "A1"
         },
         {
          "w": "$x = \\dfrac{2 \\pm 6i}{4}$",
-         "r": "Put it together.",
-         "m": 1
+         "r": "$\\sqrt{-36} = 6i$.",
+         "m": "A1"
         },
         {
-         "w": "$x = \\dfrac{1}{2} \\pm \\dfrac{3}{2}i$",
-         "r": "Divide both parts.",
-         "m": 1
+         "w": "$x = \\dfrac{1 \\pm 3i}{2}$, or $\\dfrac{1}{2} \\pm \\dfrac{3}{2}i$",
+         "r": "Divide every term by $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{1 \\pm 3i}{2}$"
@@ -4408,19 +4982,24 @@ window.UNITS.u2={
        "text": "Show that $x = 1 + 2i$ satisfies $x^2 - 2x + 5 = 0$.",
        "sol": [
         {
-         "w": "$(1 + 2i)^2 = -3 + 4i$",
-         "r": "Square it.",
-         "m": 1
+         "w": "$x^2 = (1 + 2i)^2 = 1 + 4i + 4i^2 = -3 + 4i$",
+         "r": "Square $x$, with $i^2 = -1$.",
+         "m": "M1"
         },
         {
-         "w": "$-2(1 + 2i) = -2 - 4i$",
-         "r": "Second term.",
-         "m": 1
+         "w": "$-2x = -2(1 + 2i) = -2 - 4i$",
+         "r": "Multiply both parts by $-2$.",
+         "m": "A1"
         },
         {
-         "w": "$(-3 + 4i) + (-2 - 4i) + 5 = 0$",
-         "r": "Add all three.",
-         "m": 1
+         "w": "$x^2 - 2x + 5 = (-3 + 4i) + (-2 - 4i) + 5 = 0$",
+         "r": "Add the three terms. The real parts and the imaginary parts both give $0$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 1 + 2i$ is a solution",
+         "r": "The left side equals the right side.",
+         "m": "AG"
         }
        ],
        "ans": "The left side is $0$, so it is a solution"
@@ -4458,12 +5037,16 @@ window.UNITS.u2={
        "r": "Square both sides."
       },
       {
-       "w": "$(x - 2)(x + 1) = 0$",
-       "r": "Rearrange to $x^2 - x - 2 = 0$ and factor."
+       "w": "$x^2 - x - 2 = 0$, so $(x - 2)(x + 1) = 0$",
+       "r": "Make one side zero, then factor."
       },
       {
        "w": "$x = 2$: $\\sqrt{4} = 2$, true. $x = -1$: $\\sqrt{1} = 1 \\ne -1$, false.",
-       "r": "Check each in the original."
+       "r": "Check each value in the original equation."
+      },
+      {
+       "w": "$x = 2$",
+       "r": "Reject $x = -1$. It is extraneous."
       }
      ],
      "ans": "$x = 2$"
@@ -4474,12 +5057,16 @@ window.UNITS.u2={
      "t": "Solve $\\sqrt[3]{2x - 1} = -3$.",
      "sol": [
       {
-       "w": "$2x - 1 = -27$",
+       "w": "$2x - 1 = (-3)^3 = -27$",
        "r": "Cube both sides. A cube root can be negative."
       },
       {
+       "w": "$2x = -26$",
+       "r": "Add $1$ to both sides."
+      },
+      {
        "w": "$x = -13$",
-       "r": "Solve."
+       "r": "Divide both sides by $2$."
       }
      ],
      "ans": "$x = -13$"
@@ -4491,11 +5078,19 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$\\sqrt{3x + 1} = 4$",
-       "r": "Isolate the root."
+       "r": "Add $4$ to both sides, so that the root is alone."
       },
       {
        "w": "$3x + 1 = 16$",
        "r": "Square both sides."
+      },
+      {
+       "w": "$3x = 15$, so $x = 5$",
+       "r": "Subtract $1$, then divide by $3$."
+      },
+      {
+       "w": "$\\sqrt{3(5) + 1} - 4 = 4 - 4 = 0$",
+       "r": "Check in the original equation."
       }
      ],
      "ans": "$x = 5$"
@@ -4562,8 +5157,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{x-3} = 5$",
-       "r": "Then square."
+       "w": "$\\sqrt{x - 3} = 5$",
+       "r": "Subtract $2$ from both sides, so that the root is alone."
+      },
+      {
+       "w": "$x - 3 = 25$",
+       "r": "Then square both sides."
+      },
+      {
+       "w": "$x = 28$",
+       "r": "Add $3$. Check: $\\sqrt{25} + 2 = 7$."
       }
      ],
      "marks": 1
@@ -4597,8 +5200,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x-4)(x-4)$",
-       "r": "Multiply it out."
+       "w": "$(x - 4)^2 = (x - 4)(x - 4)$",
+       "r": "Square the whole right side, not each term."
+      },
+      {
+       "w": "$= x^2 - 4x - 4x + 16 = x^2 - 8x + 16$",
+       "r": "Multiply each term by each term, then combine."
       }
      ],
      "marks": 1
@@ -4632,8 +5239,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$3^2 = (-3)^2$",
-       "r": "So check."
+       "w": "$3 \\ne -3$, but $3^2 = (-3)^2 = 9$",
+       "r": "Opposite numbers have the same square."
+      },
+      {
+       "w": "$A^2 = B^2$ is true when $A = B$ **or** $A = -B$",
+       "r": "So the squared equation can have extra solutions. Check each one in the original."
       }
      ],
      "marks": 1
@@ -4667,8 +5278,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{2x + 7} \\ge 0 > -1$",
-       "r": "No solution."
+       "w": "$\\sqrt{2x + 7} \\ge 0$",
+       "r": "The symbol $\\sqrt{\\phantom{x}}$ means the root that is not negative."
+      },
+      {
+       "w": "$-1 < 0$",
+       "r": "The right side is negative, so the two sides are never equal. There is no real solution."
       }
      ],
      "marks": 1
@@ -4686,14 +5301,14 @@ window.UNITS.u2={
        "text": "$\\sqrt{x + 5} = 6$",
        "sol": [
         {
-         "w": "$x + 5 = 36$",
-         "r": "Square.",
-         "m": 1
+         "w": "$x + 5 = 6^2 = 36$",
+         "r": "Square both sides.",
+         "m": "M1"
         },
         {
          "w": "$x = 31$",
-         "r": "Check: $\\sqrt{36} = 6$.",
-         "m": 1
+         "r": "Subtract $5$. Check: $\\sqrt{31 + 5} = \\sqrt{36} = 6$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 31$"
@@ -4704,14 +5319,14 @@ window.UNITS.u2={
        "text": "$\\sqrt[3]{x - 4} = 2$",
        "sol": [
         {
-         "w": "$x - 4 = 8$",
-         "r": "Cube.",
-         "m": 1
+         "w": "$x - 4 = 2^3 = 8$",
+         "r": "Cube both sides.",
+         "m": "M1"
         },
         {
          "w": "$x = 12$",
-         "r": "Solve.",
-         "m": 1
+         "r": "Add $4$. Check: $\\sqrt[3]{12 - 4} = \\sqrt[3]{8} = 2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 12$"
@@ -4732,19 +5347,19 @@ window.UNITS.u2={
        "text": "Solve $2\\sqrt{x - 1} + 3 = 11$.",
        "sol": [
         {
-         "w": "$\\sqrt{x - 1} = 4$",
-         "r": "Subtract 3, divide by 2.",
-         "m": 1
+         "w": "$2\\sqrt{x - 1} = 8$, so $\\sqrt{x - 1} = 4$",
+         "r": "Subtract $3$, then divide by $2$, so that the root is alone.",
+         "m": "M1"
         },
         {
-         "w": "$x - 1 = 16$",
-         "r": "Square.",
-         "m": 1
+         "w": "$x - 1 = 4^2 = 16$",
+         "r": "Square both sides.",
+         "m": "M1"
         },
         {
          "w": "$x = 17$",
-         "r": "Check: $2(4) + 3 = 11$.",
-         "m": 1
+         "r": "Add $1$. Check: $2\\sqrt{16} + 3 = 8 + 3 = 11$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 17$"
@@ -4756,18 +5371,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$4x + 9 = x + 24$",
-         "r": "Square both sides.",
-         "m": 1
+         "r": "Square both sides. Each side is a single root.",
+         "m": "M1"
         },
         {
-         "w": "$x = 5$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$3x = 15$, so $x = 5$",
+         "r": "Subtract $x$ and $9$ from both sides, then divide by $3$.",
+         "m": "A1"
         },
         {
-         "w": "$\\sqrt{29} = \\sqrt{29}$",
-         "r": "Check.",
-         "m": 1
+         "w": "$\\sqrt{4(5) + 9} = \\sqrt{29}$ and $\\sqrt{5 + 24} = \\sqrt{29}$",
+         "r": "Check in the original equation. The sides are equal, so keep $x = 5$.",
+         "m": "R1"
         }
        ],
        "ans": "$x = 5$"
@@ -4789,23 +5404,28 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$2x + 3 = x^2$",
-         "r": "Square.",
-         "m": 1
+         "r": "Square both sides.",
+         "m": "M1"
         },
         {
-         "w": "$(x - 3)(x + 1) = 0$",
-         "r": "Rearrange and factor.",
-         "m": 2
+         "w": "$x^2 - 2x - 3 = 0$, so $(x - 3)(x + 1) = 0$",
+         "r": "Make one side zero. Two numbers with product $-3$ and sum $-2$ are $-3$ and $1$.",
+         "m": "M1"
         },
         {
-         "w": "$x = 3$ gives $\\sqrt{9} = 3$, true",
-         "r": "Check.",
-         "m": 1
+         "w": "$x = 3$ or $x = -1$",
+         "r": "Set each factor equal to zero. These are possible answers only.",
+         "m": "A1"
         },
         {
-         "w": "$x = -1$ gives $\\sqrt{1} = 1 \\ne -1$",
-         "r": "It is extraneous.",
-         "m": 1
+         "w": "$x = 3$: $\\; \\sqrt{2(3) + 3} = \\sqrt{9} = 3$",
+         "r": "Check. The sides are equal, so keep $x = 3$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = -1$: $\\; \\sqrt{2(-1) + 3} = \\sqrt{1} = 1 \\ne -1$",
+         "r": "Check. The sides are different, so $x = -1$ is extraneous.",
+         "m": "R1"
         }
        ],
        "ans": "$x = 3$"
@@ -4816,19 +5436,19 @@ window.UNITS.u2={
        "text": "Solve $\\sqrt{x + 7} = x - 5$.",
        "sol": [
         {
-         "w": "$x + 7 = x^2 - 10x + 25$",
-         "r": "Square both sides.",
-         "m": 1
+         "w": "$x + 7 = (x - 5)^2 = x^2 - 10x + 25$",
+         "r": "Square both sides. Remember the middle term.",
+         "m": "M1"
         },
         {
-         "w": "$(x - 9)(x - 2) = 0$",
-         "r": "Rearrange and factor.",
-         "m": 1
+         "w": "$x^2 - 11x + 18 = 0$, so $(x - 9)(x - 2) = 0$",
+         "r": "Make one side zero. Two numbers with product $18$ and sum $-11$ are $-9$ and $-2$.",
+         "m": "A1"
         },
         {
-         "w": "$x = 9$; reject $x = 2$ since $x - 5 < 0$",
-         "r": "Check.",
-         "m": 1
+         "w": "$x = 9$: $\\; \\sqrt{16} = 4 = 9 - 5$. $\\quad x = 2$: $\\; \\sqrt{9} = 3$ but $2 - 5 = -3$",
+         "r": "Check both. Keep $x = 9$ and reject $x = 2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 9$"
@@ -4878,12 +5498,16 @@ window.UNITS.u2={
      "t": "Simplify $\\dfrac{4x^{-3}y^2}{8x^2y^{-1}}$ with positive exponents.",
      "sol": [
       {
-       "w": "$\\tfrac{1}{2}\\, x^{-3-2}\\, y^{2-(-1)}$",
-       "r": "Divide the numbers and subtract exponents."
+       "w": "$\\dfrac{4}{8}\\, x^{-3 - 2}\\, y^{2 - (-1)}$",
+       "r": "Divide the numbers and subtract the exponents."
       },
       {
        "w": "$\\tfrac{1}{2} x^{-5} y^3$",
-       "r": "Simplify the exponents."
+       "r": "Work out each exponent: $-3 - 2 = -5$ and $2 + 1 = 3$."
+      },
+      {
+       "w": "$\\dfrac{y^3}{2x^5}$",
+       "r": "$x^{-5} = \\tfrac{1}{x^5}$, so $x^5$ goes to the bottom."
       }
      ],
      "ans": "$\\dfrac{y^3}{2x^5}$"
@@ -4925,8 +5549,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$2^3 (x^4)^3$",
-       "r": "Apply to each factor."
+       "w": "$(ab)^n = a^n b^n$, so $(2x^4)^3 = 2^3 (x^4)^3$",
+       "r": "Raise every factor to the power, including the $2$."
+      },
+      {
+       "w": "$= 8x^{4 \\times 3} = 8x^{12}$",
+       "r": "For a power of a power, multiply the exponents."
       }
      ],
      "marks": 1
@@ -4960,8 +5588,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$a^0 = 1$, $a \\ne 0$",
-       "r": "The rule applies."
+       "w": "$a^0 = 1$ for $a \\ne 0$",
+       "r": "Write the rule. The base here is $-5$, which is not $0$."
+      },
+      {
+       "w": "$(-5)^0 = \\dfrac{(-5)^1}{(-5)^1} = 1$",
+       "r": "It follows from subtracting equal exponents: $1 - 1 = 0$."
       }
      ],
      "marks": 1
@@ -4995,8 +5627,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$3^{-2} = \\dfrac{1}{3^2}$",
-       "r": "Reciprocal."
+       "w": "$a^{-n} = \\dfrac{1}{a^n}$",
+       "r": "Write the rule. A negative exponent means the reciprocal."
+      },
+      {
+       "w": "$3^{-2} = \\dfrac{1}{3^2} = \\dfrac{1}{9}$",
+       "r": "Substitute $a = 3$ and $n = 2$. The result is positive."
       }
      ],
      "marks": 1
@@ -5030,8 +5666,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$2^{a+b} = 2^{10}$",
-       "r": "Exponents must match."
+       "w": "$2^a \\cdot 2^b = 2^{a + b}$",
+       "r": "To multiply powers of the same base, add the exponents."
+      },
+      {
+       "w": "$2^{a + b} = 2^{10}$, so $a + b = 10$",
+       "r": "The bases are equal, so the exponents are equal."
       }
      ],
      "marks": 1
@@ -5049,9 +5689,9 @@ window.UNITS.u2={
        "text": "$x^5 \\cdot x^{-2}$",
        "sol": [
         {
-         "w": "$x^{3}$",
-         "r": "Add the exponents.",
-         "m": 1
+         "w": "$x^{5 + (-2)} = x^3$",
+         "r": "Use $a^m \\cdot a^n = a^{m + n}$.",
+         "m": "A1"
         }
        ],
        "ans": "$x^3$"
@@ -5062,14 +5702,14 @@ window.UNITS.u2={
        "text": "$\\dfrac{6a^8}{2a^3}$",
        "sol": [
         {
-         "w": "$6 \\div 2 = 3$",
-         "r": "Divide the numbers.",
-         "m": 1
+         "w": "$\\dfrac{6}{2} \\cdot a^{8 - 3}$",
+         "r": "Divide the numbers. Use $\\tfrac{a^m}{a^n} = a^{m - n}$ for the powers.",
+         "m": "M1"
         },
         {
-         "w": "$a^5$",
-         "r": "Subtract the exponents.",
-         "m": 1
+         "w": "$3a^5$",
+         "r": "Work out the number and the exponent.",
+         "m": "A1"
         }
        ],
        "ans": "$3a^5$"
@@ -5080,9 +5720,9 @@ window.UNITS.u2={
        "text": "$4^{-2}$",
        "sol": [
         {
-         "w": "$\\dfrac{1}{16}$",
-         "r": "Reciprocal of $4^2$.",
-         "m": 1
+         "w": "$\\dfrac{1}{4^2} = \\dfrac{1}{16}$",
+         "r": "Use $a^{-n} = \\tfrac{1}{a^n}$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{1}{16}$"
@@ -5103,14 +5743,40 @@ window.UNITS.u2={
        "text": "Simplify $(2x^{-3}y)^{-2}$ with positive exponents.",
        "sol": [
         {
-         "w": "$2^{-2} x^{6} y^{-2}$",
-         "r": "Multiply each exponent by $-2$.",
-         "m": 2
+         "h": "Method 1: Raise each factor to the power"
         },
         {
-         "w": "$\\dfrac{x^6}{4y^2}$",
-         "r": "Move negative powers to the bottom.",
-         "m": 1
+         "w": "$2^{-2} \\cdot (x^{-3})^{-2} \\cdot y^{-2}$",
+         "r": "Use $(ab)^n = a^n b^n$ for all three factors.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 2^{-2} x^6 y^{-2}$",
+         "r": "Multiply the exponents: $-3 \\times (-2) = 6$.",
+         "m": "A1"
+        },
+        {
+         "w": "$= \\dfrac{x^6}{4y^2}$",
+         "r": "Move the factors with negative exponents to the bottom, with $2^2 = 4$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Take the reciprocal first"
+        },
+        {
+         "w": "$\\dfrac{1}{(2x^{-3}y)^2}$",
+         "r": "The outside exponent is negative, so take the reciprocal.",
+         "m": "M1"
+        },
+        {
+         "w": "$= \\dfrac{1}{4x^{-6}y^2}$",
+         "r": "Square each factor on the bottom.",
+         "m": "A1"
+        },
+        {
+         "w": "$= \\dfrac{x^6}{4y^2}$",
+         "r": "$x^{-6}$ on the bottom becomes $x^6$ on the top.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{x^6}{4y^2}$"
@@ -5121,14 +5787,14 @@ window.UNITS.u2={
        "text": "Evaluate $\\left(\\dfrac{2}{3}\\right)^{-3}$.",
        "sol": [
         {
-         "w": "$\\left(\\dfrac{3}{2}\\right)^{3}$",
-         "r": "Flip the fraction.",
-         "m": 1
+         "w": "$\\left(\\dfrac{3}{2}\\right)^3$",
+         "r": "A negative exponent means the reciprocal, so turn the fraction over.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{27}{8}$",
-         "r": "Cube.",
-         "m": 1
+         "w": "$= \\dfrac{3^3}{2^3} = \\dfrac{27}{8}$",
+         "r": "Cube the top and the bottom.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{27}{8}$"
@@ -5149,24 +5815,24 @@ window.UNITS.u2={
        "text": "Simplify $\\dfrac{(3m^2n^{-1})^3}{9m^{-1}n^4}$ with positive exponents.",
        "sol": [
         {
-         "w": "$27m^6n^{-3}$ on top",
-         "r": "Cube the top.",
-         "m": 1
+         "w": "$(3m^2n^{-1})^3 = 3^3 m^6 n^{-3} = 27m^6n^{-3}$",
+         "r": "Cube every factor on the top. Multiply the exponents.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{27}{9} = 3$",
-         "r": "Numbers.",
-         "m": 1
+         "w": "$\\dfrac{27}{9} \\cdot m^{6 - (-1)} \\cdot n^{-3 - 4}$",
+         "r": "Divide the numbers and subtract the exponents of each letter.",
+         "m": "M1"
         },
         {
-         "w": "$m^{6-(-1)} = m^7$",
-         "r": "Exponents of $m$.",
-         "m": 1
+         "w": "$= 3m^7n^{-7}$",
+         "r": "Work out the exponents: $6 + 1 = 7$ and $-3 - 4 = -7$.",
+         "m": "A1"
         },
         {
-         "w": "$n^{-3-4} = n^{-7}$",
-         "r": "Exponents of $n$.",
-         "m": 1
+         "w": "$= \\dfrac{3m^7}{n^7}$",
+         "r": "Write $n^{-7}$ as $\\tfrac{1}{n^7}$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{3m^7}{n^7}$"
@@ -5201,11 +5867,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$(\\sqrt[3]{27})^2$",
-       "r": "Denominator 3 means cube root."
+       "r": "Denominator $3$ means cube root. Numerator $2$ means square."
       },
       {
        "w": "$3^2$",
-       "r": "Numerator 2 means square."
+       "r": "$\\sqrt[3]{27} = 3$, because $3^3 = 27$."
+      },
+      {
+       "w": "$9$",
+       "r": "Square the root."
       }
      ],
      "ans": "$9$"
@@ -5232,12 +5902,16 @@ window.UNITS.u2={
      "t": "Write $\\sqrt[3]{x^5}\\cdot\\sqrt{x}$ as a single power.",
      "sol": [
       {
-       "w": "$x^{5/3}\\cdot x^{1/2}$",
+       "w": "$x^{5/3} \\cdot x^{1/2}$",
        "r": "Change each root to a fraction exponent."
       },
       {
        "w": "$x^{10/6 + 3/6}$",
-       "r": "Add the exponents with a common denominator."
+       "r": "Add the exponents with the common denominator $6$."
+      },
+      {
+       "w": "$x^{13/6}$",
+       "r": "Add the tops."
       }
      ],
      "ans": "$x^{13/6}$"
@@ -5279,8 +5953,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(x^{1/4})^4 = x$",
-       "r": "So it is the fourth root."
+       "w": "$a^{1/n} = \\sqrt[n]{a}$",
+       "r": "Write the definition. The denominator is the root."
+      },
+      {
+       "w": "$x^{1/4} = \\sqrt[4]{x}$",
+       "r": "Substitute $n = 4$."
+      },
+      {
+       "w": "$(x^{1/4})^4 = x^{4/4} = x$",
+       "r": "Check: raising it to the power $4$ gives $x$."
       }
      ],
      "marks": 1
@@ -5314,8 +5996,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(\\sqrt[3]{8})^2 = 4$",
-       "r": "Root first."
+       "w": "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$, so $8^{2/3} = (\\sqrt[3]{8})^2$",
+       "r": "The denominator $3$ is the root and the numerator $2$ is the power."
+      },
+      {
+       "w": "$= 2^2 = 4$",
+       "r": "$\\sqrt[3]{8} = 2$, because $2^3 = 8$. Then square."
       }
      ],
      "marks": 1
@@ -5349,8 +6035,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{x^7} = x^{7/2}$",
-       "r": "Power over root."
+       "w": "$\\sqrt{x^7} = (x^7)^{1/2}$",
+       "r": "A square root is the power $\\tfrac{1}{2}$."
+      },
+      {
+       "w": "$= x^{7 \\times 1/2} = x^{7/2}$",
+       "r": "Multiply the exponents. The power is on the top and the root is on the bottom."
       }
      ],
      "marks": 1
@@ -5384,8 +6074,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$3^3 = 27$",
-       "r": "After the root."
+       "w": "$81^{3/4} = (\\sqrt[4]{81})^3$",
+       "r": "The denominator $4$ is the root. Take it first to keep the numbers small."
+      },
+      {
+       "w": "$= 3^3 = 27$",
+       "r": "$\\sqrt[4]{81} = 3$, because $3^4 = 81$. Then cube."
       }
      ],
      "marks": 1
@@ -5403,14 +6097,14 @@ window.UNITS.u2={
        "text": "$49^{1/2}$ and $125^{1/3}$",
        "sol": [
         {
-         "w": "$\\sqrt{49} = 7$",
-         "r": "Square root.",
-         "m": 1
+         "w": "$49^{1/2} = \\sqrt{49} = 7$",
+         "r": "The power $\\tfrac{1}{2}$ is a square root.",
+         "m": "A1"
         },
         {
-         "w": "$\\sqrt[3]{125} = 5$",
-         "r": "Cube root.",
-         "m": 1
+         "w": "$125^{1/3} = \\sqrt[3]{125} = 5$",
+         "r": "The power $\\tfrac{1}{3}$ is a cube root, and $5^3 = 125$.",
+         "m": "A1"
         }
        ],
        "ans": "$7$ and $5$"
@@ -5421,14 +6115,14 @@ window.UNITS.u2={
        "text": "$32^{3/5}$",
        "sol": [
         {
-         "w": "$\\sqrt[5]{32} = 2$",
-         "r": "Fifth root.",
-         "m": 1
+         "w": "$32^{3/5} = (\\sqrt[5]{32})^3$",
+         "r": "The denominator $5$ is the root and the numerator $3$ is the power.",
+         "m": "M1"
         },
         {
-         "w": "$2^3 = 8$",
-         "r": "Cube.",
-         "m": 1
+         "w": "$= 2^3 = 8$",
+         "r": "$\\sqrt[5]{32} = 2$, because $2^5 = 32$. Then cube.",
+         "m": "A1"
         }
        ],
        "ans": "$8$"
@@ -5450,18 +6144,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$\\left(\\dfrac{25}{4}\\right)^{3/2}$",
-         "r": "Flip for the negative exponent.",
-         "m": 1
+         "r": "The exponent is negative, so take the reciprocal of the fraction.",
+         "m": "M1"
         },
         {
-         "w": "$\\left(\\dfrac{5}{2}\\right)^3$",
-         "r": "Square root first.",
-         "m": 1
+         "w": "$= \\left(\\sqrt{\\dfrac{25}{4}}\\right)^3 = \\left(\\dfrac{5}{2}\\right)^3$",
+         "r": "The denominator $2$ means square root. Take it before you cube.",
+         "m": "A1"
         },
         {
-         "w": "$\\dfrac{125}{8}$",
-         "r": "Cube.",
-         "m": 1
+         "w": "$= \\dfrac{125}{8}$",
+         "r": "Cube the top and the bottom.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{125}{8}$"
@@ -5472,14 +6166,14 @@ window.UNITS.u2={
        "text": "Write $\\sqrt[4]{a^3}$ with a rational exponent.",
        "sol": [
         {
-         "w": "The index $4$ is the denominator.",
-         "r": "The root goes on the bottom.",
-         "m": 1
+         "w": "$\\sqrt[n]{a^m} = a^{m/n}$ with $n = 4$ and $m = 3$",
+         "r": "The root goes on the bottom and the power goes on the top.",
+         "m": "M1"
         },
         {
          "w": "$a^{3/4}$",
-         "r": "Power on top.",
-         "m": 1
+         "r": "Substitute the two numbers.",
+         "m": "A1"
         }
        ],
        "ans": "$a^{3/4}$"
@@ -5500,24 +6194,24 @@ window.UNITS.u2={
        "text": "Simplify $\\dfrac{x^{3/4}\\cdot \\sqrt{x}}{\\sqrt[4]{x}}$ as a single power, for $x > 0$.",
        "sol": [
         {
-         "w": "$x^{3/4}\\cdot x^{1/2}$ on top",
-         "r": "Convert the root.",
-         "m": 1
+         "w": "$\\dfrac{x^{3/4} \\cdot x^{1/2}}{x^{1/4}}$",
+         "r": "Write each root as a power: $\\sqrt{x} = x^{1/2}$ and $\\sqrt[4]{x} = x^{1/4}$.",
+         "m": "M1"
         },
         {
-         "w": "$x^{5/4}$",
-         "r": "Add the exponents.",
-         "m": 1
+         "w": "$x^{3/4 + 2/4} = x^{5/4}$ on the top",
+         "r": "Add the exponents with the common denominator $4$.",
+         "m": "A1"
         },
         {
          "w": "$x^{5/4 - 1/4}$",
-         "r": "Subtract for division.",
-         "m": 1
+         "r": "Subtract the exponent of the bottom.",
+         "m": "M1"
         },
         {
-         "w": "$x^{1}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$x^{4/4} = x$",
+         "r": "Work out the exponent.",
+         "m": "A1"
         }
        ],
        "ans": "$x$"
@@ -5528,19 +6222,40 @@ window.UNITS.u2={
        "text": "Solve $x^{2/3} = 25$ for $x > 0$.",
        "sol": [
         {
-         "w": "$x = 25^{3/2}$",
-         "r": "Raise both sides to the reciprocal power.",
-         "m": 1
+         "h": "Method 1: Use the reciprocal power"
         },
         {
-         "w": "$x = (\\sqrt{25})^3$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$\\left(x^{2/3}\\right)^{3/2} = 25^{3/2}$",
+         "r": "Raise both sides to the power $\\tfrac{3}{2}$, because $\\tfrac{2}{3} \\times \\tfrac{3}{2} = 1$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = (\\sqrt{25})^3 = 5^3$",
+         "r": "Take the square root first, then cube.",
+         "m": "A1"
         },
         {
          "w": "$x = 125$",
-         "r": "$5^3$.",
-         "m": 1
+         "r": "Work out $5 \\times 5 \\times 5$.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Undo one step at a time"
+        },
+        {
+         "w": "$(\\sqrt[3]{x})^2 = 25$",
+         "r": "Write the power as a root and a square.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\sqrt[3]{x} = 5$",
+         "r": "Take the square root. Use only $5$, because $x > 0$.",
+         "m": "A1"
+        },
+        {
+         "w": "$x = 5^3 = 125$",
+         "r": "Cube both sides.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 125$"
@@ -5575,11 +6290,15 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$2^{x + 1} = 2^5$",
-       "r": "$32 = 2^5$."
+       "r": "Write $32$ as a power of $2$."
       },
       {
        "w": "$x + 1 = 5$",
        "r": "The bases match, so the exponents match."
+      },
+      {
+       "w": "$x = 4$",
+       "r": "Subtract $1$ from both sides."
       }
      ],
      "ans": "$x = 4$"
@@ -5590,12 +6309,20 @@ window.UNITS.u2={
      "t": "Solve $9^{x} = 27^{x - 1}$.",
      "sol": [
       {
-       "w": "$3^{2x} = 3^{3(x-1)}$",
-       "r": "$9 = 3^2$ and $27 = 3^3$. Use a power of a power."
+       "w": "$(3^2)^x = (3^3)^{x - 1}$",
+       "r": "$9 = 3^2$ and $27 = 3^3$, so use base $3$."
+      },
+      {
+       "w": "$3^{2x} = 3^{3(x - 1)}$",
+       "r": "For a power of a power, multiply the exponents."
       },
       {
        "w": "$2x = 3x - 3$",
-       "r": "Set the exponents equal."
+       "r": "The bases match, so set the exponents equal."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Subtract $2x$ and add $3$ on both sides."
       }
      ],
      "ans": "$x = 3$"
@@ -5606,12 +6333,20 @@ window.UNITS.u2={
      "t": "Solve $4^x = \\dfrac{1}{8}$.",
      "sol": [
       {
+       "w": "$(2^2)^x = \\dfrac{1}{2^3}$",
+       "r": "Write $4$ and $8$ as powers of $2$."
+      },
+      {
        "w": "$2^{2x} = 2^{-3}$",
-       "r": "$\\dfrac{1}{8} = 2^{-3}$."
+       "r": "Multiply the exponents on the left. A reciprocal is a negative exponent."
       },
       {
        "w": "$2x = -3$",
-       "r": "Match the exponents."
+       "r": "The bases match, so the exponents match."
+      },
+      {
+       "w": "$x = -\\tfrac{3}{2}$",
+       "r": "Divide both sides by $2$."
       }
      ],
      "ans": "$x = -\\tfrac{3}{2}$"
@@ -5681,8 +6416,16 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$5^{2x} = 5^3$, so $x = \\tfrac{3}{2}$",
-       "r": "Then match exponents."
+       "w": "$(5^2)^x = 5^3$",
+       "r": "$25$ and $125$ are both powers of $5$, so use base $5$."
+      },
+      {
+       "w": "$5^{2x} = 5^3$, so $2x = 3$",
+       "r": "Multiply the exponents on the left, then set the exponents equal."
+      },
+      {
+       "w": "$x = \\tfrac{3}{2}$",
+       "r": "Divide both sides by $2$."
       }
      ],
      "marks": 1
@@ -5716,8 +6459,12 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "w": "$(2^2)^{x+3} = 2^{2(x+3)}$",
-       "r": "Distribute."
+       "w": "$4^{x + 3} = (2^2)^{x + 3}$",
+       "r": "Write $4$ as $2^2$. Keep the brackets around the exponent."
+      },
+      {
+       "w": "$= 2^{2(x + 3)} = 2^{2x + 6}$",
+       "r": "Multiply the exponents. The $2$ multiplies both terms."
       }
      ],
      "marks": 1
@@ -5752,7 +6499,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$y = 3^x$ is always increasing",
-       "r": "One input for each output."
+       "r": "A larger $x$ always gives a larger $y$, so no value is repeated."
+      },
+      {
+       "w": "$3^a = 3^b$ gives $a = b$",
+       "r": "Equal outputs can only come from equal inputs."
       }
      ],
      "marks": 1
@@ -5787,7 +6538,11 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$2^x > 0$ for every real $x$",
-       "r": "No solution."
+       "r": "Check some values: $2^3 = 8$, $\\; 2^0 = 1$, $\\; 2^{-3} = \\tfrac{1}{8}$. A negative exponent gives a small positive number."
+      },
+      {
+       "w": "$-4 < 0$",
+       "r": "The two sides are never equal, so there is no solution."
       }
      ],
      "marks": 1
@@ -5806,13 +6561,13 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$3^x = 3^4$",
-         "r": "Rewrite.",
-         "m": 1
+         "r": "Write $81$ as a power of $3$: $\\; 3 \\times 3 \\times 3 \\times 3 = 81$.",
+         "m": "M1"
         },
         {
          "w": "$x = 4$",
-         "r": "Match exponents.",
-         "m": 1
+         "r": "The bases match, so the exponents match.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 4$"
@@ -5823,14 +6578,14 @@ window.UNITS.u2={
        "text": "$5^{x - 2} = 125$",
        "sol": [
         {
-         "w": "$5^{x-2} = 5^3$",
-         "r": "Rewrite.",
-         "m": 1
+         "w": "$5^{x - 2} = 5^3$",
+         "r": "Write $125$ as a power of $5$.",
+         "m": "M1"
         },
         {
-         "w": "$x = 5$",
-         "r": "$x - 2 = 3$.",
-         "m": 1
+         "w": "$x - 2 = 3$, so $x = 5$",
+         "r": "Set the exponents equal, then add $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 5$"
@@ -5851,14 +6606,22 @@ window.UNITS.u2={
        "text": "Solve $8^{x} = 16^{x - 1}$.",
        "sol": [
         {
-         "w": "$2^{3x} = 2^{4x - 4}$",
-         "r": "Both as powers of 2.",
-         "m": 2
+         "w": "$(2^3)^x = (2^4)^{x - 1}$",
+         "r": "$8$ and $16$ are both powers of $2$.",
+         "m": "M1"
+        },
+        {
+         "w": "$2^{3x} = 2^{4x - 4}$, so $3x = 4x - 4$",
+         "r": "Multiply the exponents, then set them equal.",
+         "m": "A1"
         },
         {
          "w": "$x = 4$",
-         "r": "$3x = 4x - 4$.",
-         "m": 1
+         "r": "Subtract $3x$ and add $4$ on both sides.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $8^4 = 4096$ and $16^3 = 4096$."
         }
        ],
        "ans": "$x = 4$"
@@ -5869,14 +6632,19 @@ window.UNITS.u2={
        "text": "Solve $\\left(\\dfrac{1}{3}\\right)^{x} = 27$.",
        "sol": [
         {
-         "w": "$3^{-x} = 3^3$",
-         "r": "$\\dfrac13 = 3^{-1}$.",
-         "m": 2
+         "w": "$(3^{-1})^x = 3^3$",
+         "r": "Write $\\tfrac{1}{3}$ as $3^{-1}$ and $27$ as $3^3$.",
+         "m": "M1"
+        },
+        {
+         "w": "$3^{-x} = 3^3$, so $-x = 3$",
+         "r": "Multiply the exponents, then set them equal.",
+         "m": "A1"
         },
         {
          "w": "$x = -3$",
-         "r": "Match exponents.",
-         "m": 1
+         "r": "Multiply both sides by $-1$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = -3$"
@@ -5897,19 +6665,24 @@ window.UNITS.u2={
        "text": "Solve $\\sqrt{5} \\cdot 25^{x} = 125$.",
        "sol": [
         {
-         "w": "$5^{1/2}\\cdot 5^{2x} = 5^3$",
-         "r": "Write everything with base 5.",
-         "m": 2
+         "w": "$5^{1/2} \\cdot (5^2)^x = 5^3$",
+         "r": "Write every number as a power of $5$. A square root is the power $\\tfrac{1}{2}$.",
+         "m": "M1"
         },
         {
-         "w": "$\\tfrac12 + 2x = 3$",
-         "r": "Add exponents on the left.",
-         "m": 1
+         "w": "$5^{1/2 + 2x} = 5^3$",
+         "r": "Multiply powers of the same base by adding the exponents.",
+         "m": "A1"
         },
         {
-         "w": "$x = \\tfrac54$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$\\tfrac{1}{2} + 2x = 3$, so $2x = \\tfrac{5}{2}$",
+         "r": "Set the exponents equal, then subtract $\\tfrac{1}{2}$.",
+         "m": "M1"
+        },
+        {
+         "w": "$x = \\tfrac{5}{4}$",
+         "r": "Divide both sides by $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = \\dfrac{5}{4}$"
@@ -5921,18 +6694,18 @@ window.UNITS.u2={
        "sol": [
         {
          "w": "$100 \\cdot 2^t = 3200$",
-         "r": "Write the model.",
-         "m": 1
+         "r": "The number starts at $100$ and is multiplied by $2$ every hour.",
+         "m": "M1"
         },
         {
          "w": "$2^t = 32 = 2^5$",
-         "r": "Divide by 100.",
-         "m": 1
+         "r": "Divide both sides by $100$, then write $32$ as a power of $2$.",
+         "m": "A1"
         },
         {
-         "w": "$t = 5$",
-         "r": "Match exponents.",
-         "m": 1
+         "w": "$t = 5$, so after $5$ hours",
+         "r": "The bases match, so the exponents match.",
+         "m": "A1"
         }
        ],
        "ans": "After $5$ hours"
@@ -5975,8 +6748,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
+     "w": "$(2x - 1)^2 = 4x^2 - 4x + 1$",
+     "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$."
+    },
+    {
      "w": "$4x^2 - 4x + 1 - x^2 + 4x$",
-     "r": "Expand, then change both signs."
+     "r": "Subtract every term of the second bracket."
+    },
+    {
+     "w": "$3x^2 + 1$",
+     "r": "Combine like terms. The $x$-terms cancel."
     }
    ],
    "marks": 1,
@@ -6015,8 +6796,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
+     "w": "$x(x - 6) = 0$",
+     "r": "On the $x$-axis, $y = 0$."
+    },
+    {
      "w": "$x = 0$ or $x - 6 = 0$",
-     "r": "Zero-product property."
+     "r": "Set each factor equal to zero, including the $x$ in front."
+    },
+    {
+     "w": "$x = 0$ or $x = 6$",
+     "r": "Solve each equation."
     }
    ],
    "marks": 1,
@@ -6054,8 +6843,12 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$x^4 - 1 = (x^2 - 1)(x^2 + 1)$",
-     "r": "Then factor $x^2 - 1$."
+     "w": "$x^4 - 1 = (x^2)^2 - 1^2 = (x^2 - 1)(x^2 + 1)$",
+     "r": "Use the difference of squares."
+    },
+    {
+     "w": "$= (x - 1)(x + 1)(x^2 + 1)$",
+     "r": "$x^2 - 1$ is another difference of squares. There are three factors."
     }
    ],
    "marks": 1,
@@ -6094,8 +6887,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
+     "w": "$x - 7 = \\pm\\sqrt{12}$",
+     "r": "The square is already alone, so take both square roots."
+    },
+    {
+     "w": "$x - 7 = \\pm 2\\sqrt{3}$",
+     "r": "$\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt{3}$."
+    },
+    {
      "w": "$x = 7 \\pm 2\\sqrt{3}$",
-     "r": "Then add 7."
+     "r": "Add $7$ to both sides."
     }
    ],
    "marks": 1,
@@ -6134,8 +6935,12 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$\\sqrt{-16} = 4i$",
-     "r": "So the answers involve $i$."
+     "w": "$x = \\dfrac{-b \\pm \\sqrt{-16}}{2a} = \\dfrac{-b \\pm 4i}{2a}$",
+     "r": "Put the discriminant into the formula, with $\\sqrt{-16} = 4i$."
+    },
+    {
+     "w": "$p + qi$ and $p - qi$",
+     "r": "The $\\pm$ changes only the imaginary part, so the solutions are conjugates."
     }
    ],
    "marks": 1,
@@ -6174,8 +6979,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$(2i)(5i) = -10$",
-     "r": "Take out $i$ first."
+     "w": "$\\sqrt{-4} = 2i$ and $\\sqrt{-25} = 5i$",
+     "r": "Take $i$ out of each root before you multiply."
+    },
+    {
+     "w": "$(2i)(5i) = 10i^2$",
+     "r": "Multiply the numbers and the $i$'s."
+    },
+    {
+     "w": "$= -10$",
+     "r": "Use $i^2 = -1$. The answer is not $\\sqrt{100} = 10$."
     }
    ],
    "marks": 1,
@@ -6213,8 +7026,12 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$\\sqrt{9} = 3$",
-     "r": "Check each value."
+     "w": "$x = 3$: $\\; \\sqrt{3 + 6} = \\sqrt{9} = 3$",
+     "r": "Check in the original equation. The sides are equal, so keep it."
+    },
+    {
+     "w": "$x = -2$: $\\; \\sqrt{-2 + 6} = \\sqrt{4} = 2 \\ne -2$",
+     "r": "The sides are different, so reject it."
     }
    ],
    "marks": 1,
@@ -6252,8 +7069,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$x^{1/3 - 1}$",
+     "w": "$\\sqrt[3]{x} = x^{1/3}$",
+     "r": "Write the root as a power."
+    },
+    {
+     "w": "$x^{1/3} \\cdot x^{-1} = x^{1/3 - 1}$",
      "r": "Add the exponents."
+    },
+    {
+     "w": "$= x^{1/3 - 3/3} = x^{-2/3}$",
+     "r": "Use the common denominator $3$."
     }
    ],
    "marks": 1,
@@ -6292,8 +7117,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$x = \\tfrac32$",
-     "r": "Match the exponents."
+     "w": "$(2^2)^x = 2^3$",
+     "r": "Both $4$ and $8$ are powers of $2$."
+    },
+    {
+     "w": "$2^{2x} = 2^3$, so $2x = 3$",
+     "r": "Multiply the exponents, then set them equal."
+    },
+    {
+     "w": "$x = \\tfrac{3}{2}$",
+     "r": "Divide both sides by $2$."
     }
    ],
    "marks": 1,
@@ -6331,8 +7164,16 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "w": "$x^2 = 4$, $x \\ne -2$",
-     "r": "So only $x = 2$."
+     "w": "$x \\ne -2$",
+     "r": "Write the restriction first, because $x + 2$ cannot be zero."
+    },
+    {
+     "w": "$x^2 = 4$, so $x = \\pm 2$",
+     "r": "The denominators match, so the numerators are equal."
+    },
+    {
+     "w": "$x = 2$",
+     "r": "Reject $x = -2$, because of the restriction."
     }
    ],
    "marks": 1,
@@ -6355,13 +7196,18 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$5x^3 - x^2 + 2 - 2x^3 - 4x^2 + 3x$",
-       "r": "Change every sign in the second bracket.",
-       "m": 2
+       "r": "Change the sign of every term in the second bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$(5x^3 - 2x^3) + (-x^2 - 4x^2) + 3x + 2$",
+       "r": "Group like terms.",
+       "m": "A1"
       },
       {
        "w": "$3x^3 - 5x^2 + 3x + 2$",
-       "r": "Combine like terms.",
-       "m": 1
+       "r": "Combine each group.",
+       "m": "A1"
       }
      ],
      "ans": "$3x^3 - 5x^2 + 3x + 2$"
@@ -6386,14 +7232,19 @@ window.UNITS.u2={
      "text": "Expand and simplify $(x - 2)(x^2 + 2x + 4)$.",
      "sol": [
       {
+       "w": "$x(x^2 + 2x + 4) - 2(x^2 + 2x + 4)$",
+       "r": "Multiply the second bracket by each term of the first.",
+       "m": "M1"
+      },
+      {
        "w": "$x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$",
-       "r": "Six products.",
-       "m": 2
+       "r": "Write all six products.",
+       "m": "A1"
       },
       {
        "w": "$x^3 - 8$",
-       "r": "Combine.",
-       "m": 1
+       "r": "Combine like terms. The $x^2$ and $x$ terms cancel.",
+       "m": "A1"
       }
      ],
      "ans": "$x^3 - 8$"
@@ -6419,18 +7270,21 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$3x^2 - 24x = 0$",
-       "r": "Make one side zero.",
-       "m": 1
+       "r": "Subtract $24x$ from both sides, so that one side is zero.",
+       "m": "M1"
       },
       {
        "w": "$3x(x - 8) = 0$",
-       "r": "Factor.",
-       "m": 1
+       "r": "Take out the GCF, $3x$.",
+       "m": "A1"
       },
       {
        "w": "$x = 0$ or $x = 8$",
-       "r": "Solve.",
-       "m": 1
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      },
+      {
+       "n": "Dividing both sides by $x$ loses the solution $x = 0$."
       }
      ],
      "ans": "$x = 0$ or $x = 8$"
@@ -6455,19 +7309,40 @@ window.UNITS.u2={
      "text": "Solve $x^2 - 2x - 35 = 0$.",
      "sol": [
       {
-       "w": "$-7$ and $5$",
-       "r": "Product $-35$, sum $-2$.",
-       "m": 1
+       "h": "Method 1: Factor"
+      },
+      {
+       "w": "Product $-35$ and sum $-2$: $\\; -7$ and $5$",
+       "r": "Find two numbers that multiply to $c$ and add to $b$.",
+       "m": "M1"
       },
       {
        "w": "$(x - 7)(x + 5) = 0$",
-       "r": "Factor.",
-       "m": 1
+       "r": "Write one number in each bracket.",
+       "m": "A1"
       },
       {
        "w": "$x = 7$ or $x = -5$",
-       "r": "Solve.",
-       "m": 1
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Complete the square"
+      },
+      {
+       "w": "$x^2 - 2x + 1 = 35 + 1$",
+       "r": "Add $35$, then add $(-1)^2 = 1$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 1)^2 = 36$",
+       "r": "Write the left side as a square.",
+       "m": "A1"
+      },
+      {
+       "w": "$x - 1 = \\pm 6$, so $x = 7$ or $x = -5$",
+       "r": "Take both square roots, then add $1$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 7$ or $x = -5$"
@@ -6492,24 +7367,50 @@ window.UNITS.u2={
      "text": "Solve $3x^2 + 10x - 8 = 0$.",
      "sol": [
       {
-       "w": "$ac = -24$: $12$ and $-2$",
-       "r": "Find the pair.",
-       "m": 1
+       "h": "Method 1: Split the middle term"
       },
       {
-       "w": "$3x(x + 4) - 2(x + 4) = 0$",
-       "r": "Split and group.",
-       "m": 1
+       "w": "$ac = 3 \\times (-8) = -24$, $b = 10$: $\\; 12$ and $-2$",
+       "r": "Find two numbers that multiply to $ac$ and add to $b$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x^2 + 12x - 2x - 8 = 3x(x + 4) - 2(x + 4) = 0$",
+       "r": "Split $10x$ into $12x - 2x$, then factor each pair.",
+       "m": "A1"
       },
       {
        "w": "$(x + 4)(3x - 2) = 0$",
-       "r": "Factor.",
-       "m": 1
+       "r": "Take out the common bracket.",
+       "m": "A1"
       },
       {
-       "w": "$x = -4$ or $x = \\tfrac23$",
-       "r": "Solve.",
-       "m": 1
+       "w": "$x = -4$ or $x = \\tfrac{2}{3}$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-10 \\pm \\sqrt{10^2 - 4(3)(-8)}}{2(3)}$",
+       "r": "Write the formula. Substitute $a = 3$, $b = 10$ and $c = -8$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{-10 \\pm \\sqrt{196}}{6}$",
+       "r": "$100 + 96 = 196$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = \\dfrac{-10 \\pm 14}{6}$",
+       "r": "$\\sqrt{196} = 14$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = \\tfrac{4}{6} = \\tfrac{2}{3}$ or $x = \\tfrac{-24}{6} = -4$",
+       "r": "Use $+$ and then $-$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = -4$ or $x = \\tfrac{2}{3}$"
@@ -6534,14 +7435,14 @@ window.UNITS.u2={
      "text": "Factor $81 - 4x^2$.",
      "sol": [
       {
-       "w": "$9^2 - (2x)^2$",
-       "r": "Write as squares.",
-       "m": 1
+       "w": "$81 - 4x^2 = 9^2 - (2x)^2$",
+       "r": "Write both terms as squares.",
+       "m": "M1"
       },
       {
        "w": "$(9 - 2x)(9 + 2x)$",
-       "r": "Apply.",
-       "m": 1
+       "r": "Use $a^2 - b^2 = (a - b)(a + b)$.",
+       "m": "A1"
       }
      ],
      "ans": "$(9 - 2x)(9 + 2x)$"
@@ -6552,14 +7453,14 @@ window.UNITS.u2={
      "text": "Factor $x^2 - 18x + 81$.",
      "sol": [
       {
-       "w": "$2 \\cdot x \\cdot 9 = 18x$",
-       "r": "Check the middle term.",
-       "m": 1
+       "w": "$81 = 9^2$ and $2(x)(9) = 18x$",
+       "r": "The last term is a square, and the middle term has the size $2ab$. So the pattern fits.",
+       "m": "M1"
       },
       {
        "w": "$(x - 9)^2$",
-       "r": "Square of a difference.",
-       "m": 1
+       "r": "Use $a^2 - 2ab + b^2 = (a - b)^2$.",
+       "m": "A1"
       }
      ],
      "ans": "$(x - 9)^2$"
@@ -6585,13 +7486,18 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$4x(x^2 - x - 6)$",
-       "r": "GCF.",
-       "m": 2
+       "r": "Take out the GCF. $4$ and $x$ divide every term.",
+       "m": "M1A1"
+      },
+      {
+       "w": "Product $-6$ and sum $-1$: $\\; -3$ and $2$",
+       "r": "Find the numbers for the trinomial.",
+       "m": "M1"
       },
       {
        "w": "$4x(x - 3)(x + 2)$",
-       "r": "Factor the trinomial.",
-       "m": 2
+       "r": "Keep $4x$ in front.",
+       "m": "A1"
       }
      ],
      "ans": "$4x(x - 3)(x + 2)$"
@@ -6616,24 +7522,24 @@ window.UNITS.u2={
      "text": "Solve $\\dfrac{x}{x + 3} = \\dfrac{4}{x}$.",
      "sol": [
       {
-       "w": "$x^2 = 4(x + 3)$",
-       "r": "Cross multiply.",
-       "m": 1
+       "w": "$x \\cdot x = 4(x + 3)$",
+       "r": "Cross multiply. Note that $x \\ne -3$ and $x \\ne 0$.",
+       "m": "M1"
       },
       {
        "w": "$x^2 - 4x - 12 = 0$",
-       "r": "Make one side zero.",
-       "m": 1
+       "r": "Expand, then make one side zero.",
+       "m": "A1"
       },
       {
        "w": "$(x - 6)(x + 2) = 0$",
-       "r": "Factor.",
-       "m": 1
+       "r": "Two numbers with product $-12$ and sum $-4$ are $-6$ and $2$.",
+       "m": "M1"
       },
       {
        "w": "$x = 6$ or $x = -2$",
-       "r": "Neither makes a denominator zero.",
-       "m": 1
+       "r": "Set each factor equal to zero. Neither value makes a denominator zero.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 6$ or $x = -2$"
@@ -6658,19 +7564,24 @@ window.UNITS.u2={
      "text": "Solve $x^2 + 10x + 7 = 0$ by completing the square.",
      "sol": [
       {
-       "w": "$x^2 + 10x = -7$",
-       "r": "Move the constant.",
-       "m": 1
+       "w": "$x^2 + 10x + 25 = -7 + 25$",
+       "r": "Subtract $7$. Half of $10$ is $5$, and $5^2 = 25$, so add $25$ to both sides.",
+       "m": "M1"
       },
       {
        "w": "$(x + 5)^2 = 18$",
-       "r": "Add 25 to both sides.",
-       "m": 2
+       "r": "Write the left side as a square.",
+       "m": "A1"
+      },
+      {
+       "w": "$x + 5 = \\pm\\sqrt{18} = \\pm 3\\sqrt{2}$",
+       "r": "Take both square roots, with $18 = 9 \\times 2$.",
+       "m": "M1"
       },
       {
        "w": "$x = -5 \\pm 3\\sqrt{2}$",
-       "r": "Take roots and simplify.",
-       "m": 1
+       "r": "Subtract $5$ from both sides.",
+       "m": "A1"
       }
      ],
      "ans": "$x = -5 \\pm 3\\sqrt{2}$"
@@ -6695,14 +7606,24 @@ window.UNITS.u2={
      "text": "Solve $2x^2 + 3x - 1 = 0$.",
      "sol": [
       {
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+       "r": "Write the formula, because the quadratic does not factor with integers.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{-3 \\pm \\sqrt{3^2 - 4(2)(-1)}}{2(2)}$",
+       "r": "Substitute $a = 2$, $b = 3$ and $c = -1$.",
+       "m": "A1"
+      },
+      {
        "w": "$x = \\dfrac{-3 \\pm \\sqrt{9 + 8}}{4}$",
-       "r": "Substitute.",
-       "m": 3
+       "r": "$-4(2)(-1) = +8$.",
+       "m": "A1"
       },
       {
        "w": "$x = \\dfrac{-3 \\pm \\sqrt{17}}{4}$",
-       "r": "Simplify.",
-       "m": 1
+       "r": "$17$ has no square factor, so stop here.",
+       "m": "A1"
       }
      ],
      "ans": "$x = \\dfrac{-3 \\pm \\sqrt{17}}{4}$"
@@ -6728,18 +7649,18 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$10 + 2i - 15i - 3i^2$",
-       "r": "Four products.",
-       "m": 1
+       "r": "Multiply each term by each term.",
+       "m": "M1"
       },
       {
-       "w": "$-3i^2 = 3$",
-       "r": "Use $i^2 = -1$.",
-       "m": 1
+       "w": "$10 - 13i - 3(-1)$",
+       "r": "Combine $2i - 15i$, and replace $i^2$ with $-1$.",
+       "m": "A1"
       },
       {
        "w": "$13 - 13i$",
-       "r": "Combine.",
-       "m": 1
+       "r": "Combine the real parts: $10 + 3$.",
+       "m": "A1"
       }
      ],
      "ans": "$13 - 13i$"
@@ -6764,19 +7685,50 @@ window.UNITS.u2={
      "text": "Solve $x^2 - 2x + 10 = 0$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{2 \\pm \\sqrt{4 - 40}}{2}$",
-       "r": "Substitute.",
-       "m": 2
+       "h": "Method 1: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{2 \\pm \\sqrt{(-2)^2 - 4(1)(10)}}{2(1)}$",
+       "r": "Write the formula. Substitute $a = 1$, $b = -2$ and $c = 10$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{2 \\pm \\sqrt{-36}}{2}$",
+       "r": "$4 - 40 = -36$.",
+       "m": "A1"
       },
       {
        "w": "$x = \\dfrac{2 \\pm 6i}{2}$",
        "r": "$\\sqrt{-36} = 6i$.",
-       "m": 1
+       "m": "A1"
       },
       {
        "w": "$x = 1 \\pm 3i$",
-       "r": "Divide both parts.",
-       "m": 1
+       "r": "Divide both terms by $2$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Complete the square"
+      },
+      {
+       "w": "$x^2 - 2x + 1 = -10 + 1$",
+       "r": "Subtract $10$, then add $(-1)^2 = 1$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 1)^2 = -9$",
+       "r": "Write the left side as a square.",
+       "m": "A1"
+      },
+      {
+       "w": "$x - 1 = \\pm 3i$",
+       "r": "Take both square roots, with $\\sqrt{-9} = 3i$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 1 \\pm 3i$",
+       "r": "Add $1$ to both sides.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 1 \\pm 3i$"
@@ -6801,24 +7753,24 @@ window.UNITS.u2={
      "text": "Solve $\\sqrt{3x + 10} = x + 2$.",
      "sol": [
       {
-       "w": "$3x + 10 = x^2 + 4x + 4$",
-       "r": "Square both sides.",
-       "m": 1
+       "w": "$3x + 10 = (x + 2)^2 = x^2 + 4x + 4$",
+       "r": "Square both sides. Remember the middle term.",
+       "m": "M1"
       },
       {
-       "w": "$(x + 3)(x - 2) = 0$",
-       "r": "Rearrange and factor.",
-       "m": 1
+       "w": "$x^2 + x - 6 = 0$, so $(x + 3)(x - 2) = 0$",
+       "r": "Make one side zero. Two numbers with product $-6$ and sum $1$ are $3$ and $-2$.",
+       "m": "A1"
       },
       {
-       "w": "$x = 2$ works: $\\sqrt{16} = 4$",
-       "r": "Check.",
-       "m": 1
+       "w": "$x = 2$: $\\; \\sqrt{16} = 4$ and $2 + 2 = 4$",
+       "r": "Check in the original equation. The sides are equal, so keep $x = 2$.",
+       "m": "A1"
       },
       {
-       "w": "$x = -3$ is rejected: $x + 2 < 0$",
-       "r": "Check.",
-       "m": 1
+       "w": "$x = -3$: $\\; \\sqrt{1} = 1$ but $-3 + 2 = -1$",
+       "r": "Check. The sides are different, so $x = -3$ is extraneous.",
+       "m": "R1"
       }
      ],
      "ans": "$x = 2$"
@@ -6843,19 +7795,19 @@ window.UNITS.u2={
      "text": "Simplify $\\dfrac{(4a^{3}b^{-2})^2}{8a^{-1}b}$ with positive exponents.",
      "sol": [
       {
-       "w": "$16a^6b^{-4}$ on top",
-       "r": "Square every factor.",
-       "m": 1
+       "w": "$(4a^3b^{-2})^2 = 16a^6b^{-4}$",
+       "r": "Square every factor on the top. Multiply the exponents by $2$.",
+       "m": "M1"
       },
       {
-       "w": "$2a^7b^{-5}$",
-       "r": "Divide.",
-       "m": 1
+       "w": "$\\dfrac{16}{8} \\cdot a^{6 - (-1)} \\cdot b^{-4 - 1} = 2a^7b^{-5}$",
+       "r": "Divide the numbers and subtract the exponents.",
+       "m": "A1"
       },
       {
        "w": "$\\dfrac{2a^7}{b^5}$",
-       "r": "Positive exponents.",
-       "m": 1
+       "r": "Write $b^{-5}$ as $\\tfrac{1}{b^5}$.",
+       "m": "A1"
       }
      ],
      "ans": "$\\dfrac{2a^7}{b^5}$"
@@ -6880,19 +7832,19 @@ window.UNITS.u2={
      "text": "Evaluate $8^{4/3} - 9^{-1/2}$.",
      "sol": [
       {
-       "w": "$8^{4/3} = 2^4 = 16$",
-       "r": "Root then power.",
-       "m": 1
+       "w": "$8^{4/3} = (\\sqrt[3]{8})^4 = 2^4 = 16$",
+       "r": "The denominator is the root and the numerator is the power.",
+       "m": "A1"
       },
       {
-       "w": "$9^{-1/2} = \\tfrac13$",
-       "r": "Reciprocal of the root.",
-       "m": 1
+       "w": "$9^{-1/2} = \\dfrac{1}{\\sqrt{9}} = \\dfrac{1}{3}$",
+       "r": "The negative sign means reciprocal, and the power $\\tfrac{1}{2}$ means square root.",
+       "m": "A1"
       },
       {
-       "w": "$16 - \\tfrac13 = \\tfrac{47}{3}$",
-       "r": "Subtract.",
-       "m": 1
+       "w": "$16 - \\dfrac{1}{3} = \\dfrac{48}{3} - \\dfrac{1}{3} = \\dfrac{47}{3}$",
+       "r": "Subtract with the common denominator $3$.",
+       "m": "A1"
       }
      ],
      "ans": "$\\dfrac{47}{3}$"
@@ -6917,19 +7869,24 @@ window.UNITS.u2={
      "text": "Solve $27^{x+1} = 9^{2x - 1}$.",
      "sol": [
       {
+       "w": "$(3^3)^{x + 1} = (3^2)^{2x - 1}$",
+       "r": "$27$ and $9$ are both powers of $3$.",
+       "m": "M1"
+      },
+      {
        "w": "$3^{3x + 3} = 3^{4x - 2}$",
-       "r": "Base 3 on both sides.",
-       "m": 2
+       "r": "Multiply the exponents. Each number multiplies the whole bracket.",
+       "m": "A1"
       },
       {
        "w": "$3x + 3 = 4x - 2$",
-       "r": "Match the exponents.",
-       "m": 1
+       "r": "The bases match, so set the exponents equal.",
+       "m": "M1"
       },
       {
        "w": "$x = 5$",
-       "r": "Solve.",
-       "m": 1
+       "r": "Subtract $3x$ and add $2$ on both sides.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 5$"
@@ -6954,9 +7911,14 @@ window.UNITS.u2={
      "text": "Write an expression for the total area of the garden and path.",
      "sol": [
       {
+       "w": "Length $8 + x + x$, width $6 + x + x$",
+       "r": "The path adds $x$ at both ends of each side.",
+       "m": "M1"
+      },
+      {
        "w": "$(8 + 2x)(6 + 2x)$",
-       "r": "The path adds $x$ on both sides.",
-       "m": 2
+       "r": "Area is length times width.",
+       "m": "A1"
       }
      ],
      "ans": "$(8 + 2x)(6 + 2x)$"
@@ -6967,14 +7929,19 @@ window.UNITS.u2={
      "text": "The path alone has an area of $72$ m². Show that $x^2 + 7x - 18 = 0$.",
      "sol": [
       {
-       "w": "$4x^2 + 28x + 48 - 48 = 72$",
-       "r": "Total minus garden.",
-       "m": 1
+       "w": "$(8 + 2x)(6 + 2x) - 8 \\times 6 = 72$",
+       "r": "Path area is the total area minus the garden area.",
+       "m": "M1"
       },
       {
-       "w": "$4x^2 + 28x - 72 = 0$, then divide by 4",
-       "r": "Simplify.",
-       "m": 1
+       "w": "$48 + 28x + 4x^2 - 48 = 72$, so $4x^2 + 28x - 72 = 0$",
+       "r": "Expand, combine like terms and subtract $72$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^2 + 7x - 18 = 0$",
+       "r": "Divide every term by $4$.",
+       "m": "AG"
       }
      ],
      "ans": "$x^2 + 7x - 18 = 0$"
@@ -6986,13 +7953,13 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$(x + 9)(x - 2) = 0$",
-       "r": "Factor.",
-       "m": 1
+       "r": "Two numbers with product $-18$ and sum $7$ are $9$ and $-2$.",
+       "m": "M1"
       },
       {
-       "w": "$x = 2$",
-       "r": "A width is positive.",
-       "m": 1
+       "w": "$x = 2$ m",
+       "r": "Reject $x = -9$, because a width is positive.",
+       "m": "A1"
       }
      ],
      "ans": "$2$ m"
@@ -7003,14 +7970,14 @@ window.UNITS.u2={
      "text": "Find the perimeter of the outer edge of the path.",
      "sol": [
       {
-       "w": "Outer size $12$ by $10$",
-       "r": "$8 + 4$ and $6 + 4$.",
-       "m": 1
+       "w": "Outer length $8 + 2(2) = 12$, outer width $6 + 2(2) = 10$",
+       "r": "Substitute $x = 2$.",
+       "m": "M1"
       },
       {
-       "w": "$2(12 + 10) = 44$",
-       "r": "Add the sides.",
-       "m": 1
+       "w": "$P = 2(l + w) = 2(12 + 10) = 44$ m",
+       "r": "Use the formula for the perimeter of a rectangle.",
+       "m": "A1"
       }
      ],
      "ans": "$44$ m"
@@ -7037,14 +8004,14 @@ window.UNITS.u2={
      "text": "At what distance does the water land?",
      "sol": [
       {
-       "w": "$-(x - 5)(x + 1) = 0$",
-       "r": "Set $h = 0$ and factor.",
-       "m": 1
+       "w": "$-x^2 + 4x + 5 = 0$, so $-(x^2 - 4x - 5) = -(x - 5)(x + 1) = 0$",
+       "r": "The water lands where $h = 0$. Take out $-1$, then factor.",
+       "m": "M1"
       },
       {
-       "w": "$x = 5$",
-       "r": "The negative value is behind the nozzle.",
-       "m": 1
+       "w": "$x = 5$ m",
+       "r": "Reject $x = -1$, because it is behind the fountain.",
+       "m": "A1"
       }
      ],
      "ans": "$5$ m"
@@ -7056,18 +8023,21 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$h = -(x^2 - 4x) + 5$",
-       "r": "Factor out the minus sign.",
-       "m": 1
+       "r": "Take $-1$ out of the first two terms.",
+       "m": "M1"
       },
       {
-       "w": "$h = -(x - 2)^2 + 9$",
-       "r": "Complete the square.",
-       "m": 1
+       "w": "$h = -(x^2 - 4x + 4 - 4) + 5 = -(x - 2)^2 + 9$",
+       "r": "Add and subtract $(-2)^2 = 4$ inside. The $-4$ becomes $+4$ outside.",
+       "m": "A1"
       },
       {
-       "w": "Greatest height $9$ m at $x = 2$",
-       "r": "The square is never negative.",
-       "m": 1
+       "w": "$9$ m",
+       "r": "$-(x - 2)^2$ is never positive, so $h$ is greatest when $x = 2$.",
+       "m": "A1"
+      },
+      {
+       "n": "Check with $x = -\\tfrac{b}{2a} = -\\tfrac{4}{2(-1)} = 2$ and $h = -4 + 8 + 5 = 9$."
       }
      ],
      "ans": "$9$ m"
@@ -7078,19 +8048,40 @@ window.UNITS.u2={
      "text": "A sign is $8$ m high. At which distances is the water exactly at $8$ m?",
      "sol": [
       {
-       "w": "$-x^2 + 4x - 3 = 0$",
-       "r": "Set $h = 8$.",
-       "m": 1
+       "h": "Method 1: Factor"
       },
       {
-       "w": "$(x - 1)(x - 3) = 0$",
-       "r": "Multiply by $-1$ and factor.",
-       "m": 1
+       "w": "$-x^2 + 4x + 5 = 8$, so $-x^2 + 4x - 3 = 0$",
+       "r": "Set $h = 8$ and subtract $8$ from both sides.",
+       "m": "M1"
       },
       {
-       "w": "$x = 1$ and $x = 3$",
-       "r": "Both are valid.",
-       "m": 1
+       "w": "$x^2 - 4x + 3 = 0$, so $(x - 1)(x - 3) = 0$",
+       "r": "Multiply by $-1$, then factor.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 1$ m and $x = 3$ m",
+       "r": "Set each factor equal to zero. Both are between $0$ and $5$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Use the completed square"
+      },
+      {
+       "w": "$-(x - 2)^2 + 9 = 8$",
+       "r": "Use the form from part (b).",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 2)^2 = 1$, so $x - 2 = \\pm 1$",
+       "r": "Subtract $9$, multiply by $-1$, then take both square roots.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 3$ m and $x = 1$ m",
+       "r": "Add $2$ in each case.",
+       "m": "A1"
       }
      ],
      "ans": "At $1$ m and $3$ m"
@@ -7102,13 +8093,13 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "The greatest height is $9$ m",
-       "r": "From part (b).",
-       "m": 1
+       "r": "Use the result of part (b).",
+       "m": "M1"
       },
       {
-       "w": "$10 > 9$, so it cannot",
-       "r": "The equation would have no real solution.",
-       "m": 1
+       "w": "$10 > 9$, so the water cannot reach $10$ m",
+       "r": "The equation $-(x - 2)^2 + 9 = 10$ needs $(x - 2)^2 = -1$, which has no real solution.",
+       "m": "R1"
       }
      ],
      "ans": "No"
@@ -7135,14 +8126,14 @@ window.UNITS.u2={
      "text": "Solve it when $k = 3$.",
      "sol": [
       {
-       "w": "$(x - 1)(x - 3) = 0$",
-       "r": "Factor.",
-       "m": 1
+       "w": "$x^2 - 4x + 3 = 0$, so $(x - 1)(x - 3) = 0$",
+       "r": "Two numbers with product $3$ and sum $-4$ are $-1$ and $-3$.",
+       "m": "M1"
       },
       {
        "w": "$x = 1$ or $x = 3$",
-       "r": "Solve.",
-       "m": 1
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 1$ or $x = 3$"
@@ -7153,19 +8144,19 @@ window.UNITS.u2={
      "text": "Solve it when $k = 8$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{4 \\pm \\sqrt{16 - 32}}{2}$",
-       "r": "Formula.",
-       "m": 1
+       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(8)}}{2(1)}$",
+       "r": "Write the formula. Substitute $a = 1$, $b = -4$ and $c = 8$.",
+       "m": "M1"
       },
       {
-       "w": "$x = \\dfrac{4 \\pm 4i}{2}$",
-       "r": "$\\sqrt{-16} = 4i$.",
-       "m": 1
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{-16}}{2} = \\dfrac{4 \\pm 4i}{2}$",
+       "r": "$16 - 32 = -16$, and $\\sqrt{-16} = 4i$.",
+       "m": "A1"
       },
       {
        "w": "$x = 2 \\pm 2i$",
-       "r": "Divide both parts.",
-       "m": 1
+       "r": "Divide both terms by $2$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 2 \\pm 2i$"
@@ -7176,14 +8167,14 @@ window.UNITS.u2={
      "text": "For which values of $k$ are the solutions not real?",
      "sol": [
       {
-       "w": "$16 - 4k < 0$",
-       "r": "The discriminant is negative.",
-       "m": 1
+       "w": "$b^2 - 4ac = (-4)^2 - 4(1)(k) < 0$",
+       "r": "The solutions are not real when the discriminant is negative.",
+       "m": "M1"
       },
       {
-       "w": "$k > 4$",
-       "r": "Solve and flip the sign.",
-       "m": 1
+       "w": "$16 < 4k$, so $k > 4$",
+       "r": "Add $4k$ to both sides, then divide by $4$.",
+       "m": "A1"
       }
      ],
      "ans": "$k > 4$"
@@ -7194,19 +8185,19 @@ window.UNITS.u2={
      "text": "Solve $\\sqrt{x} = x - 6$.",
      "sol": [
       {
-       "w": "$x = x^2 - 12x + 36$",
-       "r": "Square.",
-       "m": 1
+       "w": "$x = (x - 6)^2 = x^2 - 12x + 36$",
+       "r": "Square both sides. Remember the middle term.",
+       "m": "M1"
       },
       {
-       "w": "$(x - 9)(x - 4) = 0$",
-       "r": "Rearrange and factor.",
-       "m": 1
+       "w": "$x^2 - 13x + 36 = 0$, so $(x - 9)(x - 4) = 0$",
+       "r": "Make one side zero. Two numbers with product $36$ and sum $-13$ are $-9$ and $-4$.",
+       "m": "A1"
       },
       {
-       "w": "$x = 9$; reject $x = 4$",
-       "r": "$4 - 6$ is negative.",
-       "m": 1
+       "w": "$x = 9$: $\\; \\sqrt{9} = 3 = 9 - 6$. $\\quad x = 4$: $\\; \\sqrt{4} = 2$ but $4 - 6 = -2$",
+       "r": "Check both. Keep $x = 9$ and reject $x = 4$.",
+       "m": "A1"
       }
      ],
      "ans": "$x = 9$"
@@ -7233,14 +8224,14 @@ window.UNITS.u2={
      "text": "How many cells are there after $12$ hours?",
      "sol": [
       {
-       "w": "$2^{12/3} = 2^4$",
-       "r": "Simplify the exponent.",
-       "m": 1
+       "w": "$N = 50 \\cdot 2^{12/3} = 50 \\cdot 2^4$",
+       "r": "Substitute $t = 12$.",
+       "m": "M1"
       },
       {
-       "w": "$50 \\cdot 16 = 800$",
-       "r": "Multiply.",
-       "m": 1
+       "w": "$= 50 \\cdot 16 = 800$",
+       "r": "Work out the power before you multiply.",
+       "m": "A1"
       }
      ],
      "ans": "$800$"
@@ -7251,19 +8242,19 @@ window.UNITS.u2={
      "text": "When are there $1600$ cells?",
      "sol": [
       {
-       "w": "$2^{t/3} = 32$",
-       "r": "Divide by 50.",
-       "m": 1
+       "w": "$50 \\cdot 2^{t/3} = 1600$, so $2^{t/3} = 32$",
+       "r": "Set $N = 1600$, then divide by $50$.",
+       "m": "M1"
       },
       {
        "w": "$2^{t/3} = 2^5$",
-       "r": "Same base.",
-       "m": 1
+       "r": "Write $32$ as a power of $2$.",
+       "m": "M1"
       },
       {
-       "w": "$t = 15$",
-       "r": "Match and solve.",
-       "m": 1
+       "w": "$\\dfrac{t}{3} = 5$, so $t = 15$ hours",
+       "r": "Set the exponents equal, then multiply by $3$.",
+       "m": "A1"
       }
      ],
      "ans": "After $15$ hours"
@@ -7274,9 +8265,14 @@ window.UNITS.u2={
      "text": "Write $2^{t/3}$ with a cube root.",
      "sol": [
       {
+       "w": "$a^{m/n} = \\sqrt[n]{a^m}$ with $a = 2$, $m = t$ and $n = 3$",
+       "r": "The denominator is the root and the numerator is the power.",
+       "m": "M1"
+      },
+      {
        "w": "$2^{t/3} = \\sqrt[3]{2^t}$",
-       "r": "The denominator is the root.",
-       "m": 2
+       "r": "Substitute. $(\\sqrt[3]{2})^t$ is also correct.",
+       "m": "A1"
       }
      ],
      "ans": "$\\sqrt[3]{2^t}$"
@@ -7288,18 +8284,18 @@ window.UNITS.u2={
      "sol": [
       {
        "w": "$50 \\cdot 2^{t/3} = 200 \\cdot 2^{t/6}$",
-       "r": "Set them equal.",
-       "m": 1
+       "r": "Set the two models equal.",
+       "m": "M1"
       },
       {
-       "w": "$2^{t/3} = 2^{2 + t/6}$",
-       "r": "Divide by 50 and write 4 as $2^2$.",
-       "m": 1
+       "w": "$2^{t/3} = 4 \\cdot 2^{t/6} = 2^{2 + t/6}$",
+       "r": "Divide by $50$, write $4$ as $2^2$, then add the exponents.",
+       "m": "A1"
       },
       {
-       "w": "$t = 12$",
-       "r": "$\\tfrac{t}{3} = 2 + \\tfrac{t}{6}$.",
-       "m": 1
+       "w": "$\\dfrac{t}{3} = 2 + \\dfrac{t}{6}$, so $2t = 12 + t$ and $t = 12$ hours",
+       "r": "Set the exponents equal, then multiply every term by $6$.",
+       "m": "A1"
       }
      ],
      "ans": "After $12$ hours"

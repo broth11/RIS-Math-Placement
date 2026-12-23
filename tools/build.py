@@ -102,6 +102,7 @@ def frq(head, body, qid):
     q["stem"] = text(stem)
     for p in q["parts"]:
         p["text"] = p["text"].strip()
+        if sum("h" in s and s["h"] != "Then" for s in p["sol"]) == 1: err(qid, f"part {p['label']}: a heading needs a second method")
         for i, way in enumerate(methods(p["sol"]), 1):
             if worth(way) != p["marks"]: err(qid, f"part {p['label']}, method {i}: codes give {worth(way)}, part is worth {p['marks']}")
             if p["marks"] > 1 and len(way) < 2: err(qid, f"part {p['label']}, method {i}: {p['marks']} marks but only {len(way)} line")

@@ -43,8 +43,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$6! = 720$",
-       "r": "This is the number of ways to put $6$ different objects in order."
+       "w": "$n! = n \\times (n - 1) \\times (n - 2) \\times \\cdots \\times 1$",
+       "r": "Write the definition. Multiply all the whole numbers from $n$ down to $1$."
+      },
+      {
+       "w": "$6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$",
+       "r": "Use $n = 6$. This is the number of ways to put $6$ different objects in order."
       }
      ],
      "marks": 1
@@ -78,8 +82,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{10 \\cdot 9 \\cdot 8 \\cdot 7 \\cdot 6 \\cdot 5!}{5!}$",
-       "r": "Write $10!$ until you reach $5!$."
+       "w": "$10! = 10 \\cdot 9 \\cdot 8 \\cdot 7 \\cdot 6 \\cdot 5!$",
+       "r": "Write the factors of $10!$ until you reach $5!$."
+      },
+      {
+       "w": "$\\dfrac{10 \\cdot 9 \\cdot 8 \\cdot 7 \\cdot 6 \\cdot 5!}{5!} = 10 \\cdot 9 \\cdot 8 \\cdot 7 \\cdot 6$",
+       "r": "Cancel $5!$. Do not divide $10$ by $5$."
+      },
+      {
+       "w": "$= 30\\,240$",
+       "r": "Multiply the five factors."
       }
      ],
      "marks": 1
@@ -113,8 +125,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "$n! = n \\cdot (n - 1)!$",
+       "r": "Write the rule that connects one factorial to the one before it."
+      },
+      {
        "w": "$1! = 1 \\cdot 0!$",
-       "r": "There is also exactly one way to arrange no objects."
+       "r": "Substitute $n = 1$."
+      },
+      {
+       "w": "$1 = 1 \\cdot 0!$, so $0! = 1$",
+       "r": "Use $1! = 1$. There is also exactly one way to arrange no objects."
       }
      ],
      "marks": 1
@@ -148,8 +168,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$(n + 2)(n + 1)$",
-       "r": "Peel off factors until both factorials match."
+       "w": "$(n + 2)! = (n + 2)(n + 1)\\,n!$",
+       "r": "Write the factors of the larger factorial until you reach $n!$."
+      },
+      {
+       "w": "$\\dfrac{(n + 2)(n + 1)\\,n!}{n!} = (n + 2)(n + 1)$",
+       "r": "Cancel $n!$."
       }
      ],
      "marks": 1
@@ -167,14 +191,14 @@ window.UNITS.a3={
        "text": "$\\dfrac{9!}{7!}$",
        "sol": [
         {
-         "w": "$\\dfrac{9 \\cdot 8 \\cdot 7!}{7!}$",
-         "r": "Stop at the smaller factorial.",
-         "m": 1
+         "w": "$\\dfrac{9!}{7!} = \\dfrac{9 \\cdot 8 \\cdot 7!}{7!}$",
+         "r": "Write $9!$ until you reach the smaller factorial, $7!$.",
+         "m": "M1"
         },
         {
-         "w": "$72$",
-         "r": "Cancel and multiply.",
-         "m": 1
+         "w": "$= 9 \\cdot 8 = 72$",
+         "r": "Cancel $7!$, then multiply.",
+         "m": "A1"
         }
        ],
        "ans": "$72$"
@@ -185,14 +209,14 @@ window.UNITS.a3={
        "text": "$\\dfrac{8!}{5! \\, 3!}$",
        "sol": [
         {
-         "w": "$\\dfrac{8 \\cdot 7 \\cdot 6}{3 \\cdot 2 \\cdot 1}$",
-         "r": "Cancel $5!$.",
-         "m": 1
+         "w": "$\\dfrac{8!}{5!\\,3!} = \\dfrac{8 \\cdot 7 \\cdot 6 \\cdot 5!}{5! \\cdot 3 \\cdot 2 \\cdot 1}$",
+         "r": "Write $8!$ until you reach the larger factorial in the denominator, $5!$.",
+         "m": "M1"
         },
         {
-         "w": "$56$",
-         "r": "$336 \\div 6$.",
-         "m": 1
+         "w": "$= \\dfrac{336}{6} = 56$",
+         "r": "Cancel $5!$, then divide.",
+         "m": "A1"
         }
        ],
        "ans": "$56$"
@@ -213,14 +237,14 @@ window.UNITS.a3={
        "text": "Simplify $\\dfrac{(n + 1)!}{(n - 1)!}$.",
        "sol": [
         {
-         "w": "$\\dfrac{(n + 1)\\,n\\,(n - 1)!}{(n - 1)!}$",
-         "r": "Peel off two factors.",
-         "m": 1
+         "w": "$\\dfrac{(n + 1)!}{(n - 1)!} = \\dfrac{(n + 1) \\cdot n \\cdot (n - 1)!}{(n - 1)!}$",
+         "r": "Each factor is $1$ less than the one before it. Stop at $(n - 1)!$.",
+         "m": "M1"
         },
         {
-         "w": "$n(n + 1)$",
-         "r": "Cancel.",
-         "m": 1
+         "w": "$= n(n + 1)$",
+         "r": "Cancel $(n - 1)!$.",
+         "m": "A1"
         }
        ],
        "ans": "$n(n + 1)$"
@@ -232,18 +256,18 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$9! = 9 \\cdot 8!$",
-         "r": "Peel off one factor.",
-         "m": 1
+         "r": "Use $n! = n \\cdot (n - 1)!$.",
+         "m": "M1"
         },
         {
-         "w": "$8! + 9! = 10 \\cdot 8!$",
-         "r": "$1 + 9 = 10$.",
-         "m": 1
+         "w": "$8! + 9! = 1 \\cdot 8! + 9 \\cdot 8! = 10 \\cdot 8!$",
+         "r": "Take out the common factor $8!$.",
+         "m": "A1"
         },
         {
-         "w": "$\\dfrac{10 \\cdot 8 \\cdot 7!}{7!} = 80$",
-         "r": "Cancel $7!$.",
-         "m": 1
+         "w": "$\\dfrac{10 \\cdot 8!}{7!} = \\dfrac{10 \\cdot 8 \\cdot 7!}{7!} = 80$",
+         "r": "Write $8! = 8 \\cdot 7!$, then cancel $7!$.",
+         "m": "A1"
         }
        ],
        "ans": "$10 \\cdot 8!$ and $80$"
@@ -264,24 +288,27 @@ window.UNITS.a3={
        "text": "Solve $\\dfrac{n!}{(n - 2)!} = 72$.",
        "sol": [
         {
-         "w": "$n(n - 1) = 72$",
-         "r": "Cancel $(n - 2)!$.",
-         "m": 1
+         "w": "$\\dfrac{n(n - 1)(n - 2)!}{(n - 2)!} = n(n - 1) = 72$",
+         "r": "Write $n!$ until you reach $(n - 2)!$, then cancel.",
+         "m": "M1"
         },
         {
          "w": "$n^2 - n - 72 = 0$",
-         "r": "Write a quadratic.",
-         "m": 1
+         "r": "Expand and subtract $72$ from both sides.",
+         "m": "A1"
         },
         {
-         "w": "$(n - 9)(n + 8) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "w": "$(n - 9)(n + 8) = 0$, so $n = 9$ or $n = -8$",
+         "r": "Two numbers with product $-72$ and sum $-1$ are $-9$ and $8$.",
+         "m": "M1"
         },
         {
          "w": "$n = 9$",
-         "r": "$n$ must be at least $2$.",
-         "m": 1
+         "r": "Reject $n = -8$, because $(n - 2)!$ needs $n \\ge 2$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $9 \\times 8 = 72$."
         }
        ],
        "ans": "$n = 9$"
@@ -292,19 +319,19 @@ window.UNITS.a3={
        "text": "Solve $(n + 1)! = 20 \\cdot (n - 1)!$.",
        "sol": [
         {
-         "w": "$(n + 1)n = 20$",
-         "r": "Divide by $(n - 1)!$.",
-         "m": 1
+         "w": "$\\dfrac{(n + 1)!}{(n - 1)!} = (n + 1)n = 20$",
+         "r": "Divide both sides by $(n - 1)!$, then cancel.",
+         "m": "M1"
         },
         {
-         "w": "$(n + 5)(n - 4) = 0$",
-         "r": "Rearrange and factor.",
-         "m": 1
+         "w": "$n^2 + n - 20 = 0$, so $(n + 5)(n - 4) = 0$",
+         "r": "Expand, subtract $20$, and factor.",
+         "m": "A1"
         },
         {
          "w": "$n = 4$",
-         "r": "Reject the negative value.",
-         "m": 1
+         "r": "Reject $n = -5$, because $(n - 1)!$ needs $n \\ge 1$.",
+         "m": "A1"
         }
        ],
        "ans": "$n = 4$"
@@ -357,8 +384,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "A different order counts as a different result",
-       "r": "Ask: \"If I swap two of them, is it a new result?\""
+       "w": "Permutation: order matters. Combination: order does not matter",
+       "r": "Compare the two definitions."
+      },
+      {
+       "w": "Gold for Ann and silver for Bo is not the same as gold for Bo and silver for Ann",
+       "r": "Test: swap two of them. If the result is new, count with permutations."
       }
      ],
      "marks": 1
@@ -392,8 +423,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "$[AB], C, D, E, F, G$",
+       "r": "Join A and B into one block. There are now $6$ objects."
+      },
+      {
+       "w": "$6! = 720$",
+       "r": "Arrange the $6$ objects."
+      },
+      {
        "w": "$6! \\times 2! = 1440$",
-       "r": "Arrange the $6$ objects, then the inside of the block."
+       "r": "Multiply by the $2!$ orders inside the block, AB and BA."
       }
      ],
      "marks": 1
@@ -427,8 +466,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{120}{4} = 30$",
-       "r": "Divide by the arrangements of each repeated letter."
+       "w": "$5! = 120$",
+       "r": "Count the orders as if all five letters were different."
+      },
+      {
+       "w": "$\\dfrac{5!}{2!\\,2!} = \\dfrac{120}{4} = 30$",
+       "r": "Divide by $2!$ for the two Ls and by $2!$ for the two Es, because swapping them changes nothing."
       }
      ],
      "marks": 1
@@ -462,8 +505,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "All $=$ together $+$ not together",
+       "r": "Every arrangement is exactly one of these two kinds."
+      },
+      {
        "w": "$720 - 240 = 480$",
-       "r": "Use the complement."
+       "r": "Subtract the arrangements that you do not want."
       }
      ],
      "marks": 1
@@ -481,14 +528,30 @@ window.UNITS.a3={
        "text": "In how many ways can gold, silver and bronze medals go to $12$ runners?",
        "sol": [
         {
-         "w": "$12 \\cdot 11 \\cdot 10$",
-         "r": "The order matters, and nobody wins twice.",
-         "m": 1
+         "h": "Method 1: Multiply the choices"
         },
         {
-         "w": "$1320$",
-         "r": "This is ${}^{12}P_3$.",
-         "m": 1
+         "w": "$12 \\times 11 \\times 10$",
+         "r": "The order matters, and nobody wins twice. There are $12$ choices for gold, then $11$, then $10$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 1320$",
+         "r": "Multiply.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Permutation formula"
+        },
+        {
+         "w": "${}^{n}P_{r} = \\dfrac{n!}{(n - r)!}$, so ${}^{12}P_{3} = \\dfrac{12!}{9!}$",
+         "r": "Arrange $3$ of the $12$ runners in order.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 1320$",
+         "r": "Use OPTN, PROB, nPr on the calculator.",
+         "m": "A1"
         }
        ],
        "ans": "$1320$"
@@ -499,14 +562,14 @@ window.UNITS.a3={
        "text": "How many $4$-letter codes can be made from the $26$ letters, if letters can repeat?",
        "sol": [
         {
-         "w": "$26^4$",
-         "r": "There are $26$ choices each time.",
-         "m": 1
+         "w": "$26 \\times 26 \\times 26 \\times 26 = 26^4$",
+         "r": "Letters can repeat, so there are $26$ choices for each of the $4$ places.",
+         "m": "M1"
         },
         {
-         "w": "$456\\,976$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 456\\,976$",
+         "r": "Work out the power.",
+         "m": "A1"
         }
        ],
        "ans": "$456\\,976$"
@@ -528,8 +591,8 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$8! = 40\\,320$",
-         "r": "Eight different people.",
-         "m": 1
+         "r": "Arrange $3 + 5 = 8$ different people in a row.",
+         "m": "A1"
         }
        ],
        "ans": "$40\\,320$"
@@ -540,14 +603,14 @@ window.UNITS.a3={
        "text": "In how many do the three teachers stand together?",
        "sol": [
         {
-         "w": "$6! \\cdot 3!$",
-         "r": "One block and five students, then the order in the block.",
-         "m": 1
+         "w": "$6! \\times 3!$",
+         "r": "Join the teachers into one block. Arrange the block and $5$ students ($6!$), then the teachers inside the block ($3!$).",
+         "m": "M1"
         },
         {
-         "w": "$4320$",
-         "r": "$720 \\cdot 6$.",
-         "m": 1
+         "w": "$= 720 \\times 6 = 4320$",
+         "r": "Multiply.",
+         "m": "A1"
         }
        ],
        "ans": "$4320$"
@@ -558,19 +621,22 @@ window.UNITS.a3={
        "text": "In how many are no two teachers next to each other?",
        "sol": [
         {
-         "w": "Arrange the students: $5! = 120$",
-         "r": "Place the people with no condition first.",
-         "m": 1
+         "w": "$5! = 120$",
+         "r": "Place the students first. They have no condition.",
+         "m": "M1"
         },
         {
-         "w": "Choose places for the teachers in the $6$ gaps: $6 \\cdot 5 \\cdot 4 = 120$",
-         "r": "At most one teacher goes in each gap.",
-         "m": 1
+         "w": "$\\_\\,S\\,\\_\\,S\\,\\_\\,S\\,\\_\\,S\\,\\_\\,S\\,\\_$ gives $6 \\times 5 \\times 4 = 120$",
+         "r": "The $5$ students make $6$ gaps. Put each teacher in a different gap.",
+         "m": "M1"
         },
         {
-         "w": "$120 \\cdot 120 = 14\\,400$",
-         "r": "Multiply.",
-         "m": 1
+         "w": "$120 \\times 120 = 14\\,400$",
+         "r": "Multiply, because each arrangement of students goes with each choice of gaps.",
+         "m": "A1"
+        },
+        {
+         "n": "\"All teachers together\" is not the complement of this. Two teachers could be together and the third one apart."
         }
        ],
        "ans": "$14\\,400$"
@@ -592,13 +658,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$\\dfrac{7!}{3!\\,2!}$",
-         "r": "Three As and two Ns.",
-         "m": 1
+         "r": "There are $7$ letters. Divide by $3!$ for the three As and by $2!$ for the two Ns.",
+         "m": "M1"
         },
         {
-         "w": "$420$",
-         "r": "$5040 \\div 12$.",
-         "m": 1
+         "w": "$= \\dfrac{5040}{12} = 420$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
         }
        ],
        "ans": "$420$"
@@ -609,14 +675,14 @@ window.UNITS.a3={
        "text": "In how many are the three As together?",
        "sol": [
         {
-         "w": "The objects are AAA, B, N, N, S",
-         "r": "One block and four letters.",
-         "m": 1
+         "w": "$[AAA], B, N, N, S$ gives $\\dfrac{5!}{2!}$",
+         "r": "Join the As into one block. There are $5$ objects, with two identical Ns.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{5!}{2!} = 60$",
-         "r": "The two Ns are identical.",
-         "m": 1
+         "w": "$= \\dfrac{120}{2} = 60$",
+         "r": "Divide. The three As are identical, so the block has only one order.",
+         "m": "A1"
         }
        ],
        "ans": "$60$"
@@ -627,19 +693,19 @@ window.UNITS.a3={
        "text": "In how many does the arrangement start **and** end with a consonant?",
        "sol": [
         {
-         "w": "The four consonants are B, N, N, S. The first and last letters are taken from them",
-         "r": "The As must fill three of the middle five places.",
-         "m": 1
+         "w": "$\\dbinom{5}{3} = 10$",
+         "r": "The As cannot be first or last, so choose $3$ of the $5$ middle places for them.",
+         "m": "M1"
         },
         {
-         "w": "Places for the As: $\\dfrac{5!}{3!\\,2!} = 10$",
-         "r": "Choose $3$ of the $5$ middle places.",
-         "m": 1
+         "w": "$\\dfrac{4!}{2!} = 12$",
+         "r": "Arrange B, N, N, S in the other four places. The two Ns are identical.",
+         "m": "M1"
         },
         {
-         "w": "Consonants in the other four places: $\\dfrac{4!}{2!} = 12$, so $10 \\cdot 12 = 120$",
-         "r": "The Ns are identical.",
-         "m": 1
+         "w": "$10 \\times 12 = 120$",
+         "r": "Multiply the two results.",
+         "m": "A1"
         }
        ],
        "ans": "$120$"
@@ -693,8 +759,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dbinom{5}{3} = \\dfrac{60}{6} = 10$",
-       "r": "Divide out the orders."
+       "w": "${}^{n}P_{r} = \\dfrac{n!}{(n - r)!}$ and $\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+       "r": "Compare the two formulas. The second one has an extra $r!$ in the denominator."
+      },
+      {
+       "w": "$\\dbinom{5}{3} = \\dfrac{60}{3!} = 10$",
+       "r": "For example, the $60$ ordered choices of $3$ from $5$ are $10$ selections with $6$ orders each."
       }
      ],
      "marks": 1
@@ -728,8 +798,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "$\\dbinom{6}{2} = 15$ and $\\dbinom{5}{2} = 10$",
+       "r": "Choose the juniors and the seniors separately. The order does not matter."
+      },
+      {
        "w": "$15 \\times 10 = 150$",
-       "r": "\"And\" means multiply."
+       "r": "\"And\" means multiply, because each choice of juniors goes with each choice of seniors."
       }
      ],
      "marks": 1
@@ -763,8 +837,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dbinom{13}{4} - \\dbinom{7}{4} = 715 - 35 = 680$",
-       "r": "Use the complement."
+       "w": "At least one man $=$ all committees $-$ committees with no men",
+       "r": "The opposite of \"at least one\" is \"none\", which is only one case."
+      },
+      {
+       "w": "$\\dbinom{13}{4} = 715$ and $\\dbinom{7}{4} = 35$",
+       "r": "Count all committees, then those with $4$ women."
+      },
+      {
+       "w": "$715 - 35 = 680$",
+       "r": "Subtract."
       }
      ],
      "marks": 1
@@ -799,7 +881,11 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$\\dbinom{n}{r} = \\dbinom{n}{n - r}$",
-       "r": "$20 - 6 = 14$."
+       "r": "Choosing $r$ objects to take is the same as choosing $n - r$ to leave."
+      },
+      {
+       "w": "$\\dbinom{20}{14} = \\dbinom{20}{20 - 14} = \\dbinom{20}{6} = 38\\,760$",
+       "r": "Substitute $n = 20$ and $r = 14$."
       }
      ],
      "marks": 1
@@ -817,14 +903,14 @@ window.UNITS.a3={
        "text": "In how many ways can $5$ books be chosen from $11$?",
        "sol": [
         {
-         "w": "$\\dbinom{11}{5}$",
-         "r": "The order does not matter.",
-         "m": 1
+         "w": "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$, so $\\dbinom{11}{5} = \\dfrac{11!}{5!\\,6!}$",
+         "r": "The order of the books does not matter, so use a combination.",
+         "m": "M1"
         },
         {
-         "w": "$462$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 462$",
+         "r": "Cancel $6!$, or use OPTN, PROB, nCr on the calculator.",
+         "m": "A1"
         }
        ],
        "ans": "$462$"
@@ -835,14 +921,30 @@ window.UNITS.a3={
        "text": "Ten people meet, and each pair shakes hands once. How many handshakes are there?",
        "sol": [
         {
-         "w": "$\\dbinom{10}{2}$",
-         "r": "A handshake is a choice of $2$ people.",
-         "m": 1
+         "h": "Method 1: Combination"
         },
         {
-         "w": "$45$",
-         "r": "$\\tfrac{10 \\cdot 9}{2}$.",
-         "m": 1
+         "w": "$\\dbinom{10}{2} = \\dfrac{10 \\times 9}{2 \\times 1}$",
+         "r": "Each handshake is a choice of $2$ people, and the order does not matter.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 45$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Count each person"
+        },
+        {
+         "w": "$\\dfrac{10 \\times 9}{2}$",
+         "r": "Each of the $10$ people shakes $9$ hands. This counts every handshake twice.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 45$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
         }
        ],
        "ans": "$45$"
@@ -864,13 +966,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$\\dbinom{8}{3} \\times \\dbinom{4}{2}$",
-         "r": "The other $2$ are divers.",
-         "m": 1
+         "r": "Choose $3$ of the $8$ swimmers **and** $5 - 3 = 2$ of the $4$ divers.",
+         "m": "M1"
         },
         {
-         "w": "$56 \\times 6 = 336$",
+         "w": "$= 56 \\times 6 = 336$",
          "r": "Multiply.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$336$"
@@ -881,19 +983,40 @@ window.UNITS.a3={
        "text": "How many teams have at least one diver?",
        "sol": [
         {
-         "w": "All teams: $\\dbinom{12}{5} = 792$",
-         "r": "No condition.",
-         "m": 1
+         "h": "Method 1: Use the complement"
         },
         {
-         "w": "No divers: $\\dbinom{8}{5} = 56$",
-         "r": "All five are swimmers.",
-         "m": 1
+         "w": "$\\dbinom{12}{5} = 792$",
+         "r": "Count all teams of $5$ from $12$ people.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dbinom{8}{5} = 56$",
+         "r": "Count the teams with no divers: all $5$ are swimmers.",
+         "m": "M1"
         },
         {
          "w": "$792 - 56 = 736$",
-         "r": "Use the complement.",
-         "m": 1
+         "r": "Subtract the teams with no divers.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Add the cases"
+        },
+        {
+         "w": "$\\dbinom{4}{1}\\dbinom{8}{4} + \\dbinom{4}{2}\\dbinom{8}{3} + \\dbinom{4}{3}\\dbinom{8}{2} + \\dbinom{4}{4}\\dbinom{8}{1}$",
+         "r": "There can be $1$, $2$, $3$ or $4$ divers.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 280 + 336 + 112 + 8$",
+         "r": "Evaluate each case.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 736$",
+         "r": "Add the cases.",
+         "m": "A1"
         }
        ],
        "ans": "$736$"
@@ -904,9 +1027,9 @@ window.UNITS.a3={
        "text": "A team is chosen at random. Find the probability that it has at least one diver.",
        "sol": [
         {
-         "w": "$\\dfrac{736}{792} = 0.929$",
-         "r": "Favorable teams over all teams.",
-         "m": 1
+         "w": "$\\dfrac{736}{792} = \\dfrac{92}{99} = 0.929 \\; (0.929292\\ldots)$",
+         "r": "Probability is the number of favorable teams divided by the number of all teams.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{92}{99} = 0.929$"
@@ -927,24 +1050,27 @@ window.UNITS.a3={
        "text": "Solve $\\dbinom{n}{2} = 3n + 9$.",
        "sol": [
         {
-         "w": "$\\dfrac{n(n - 1)}{2} = 3n + 9$",
+         "w": "$\\dbinom{n}{2} = \\dfrac{n!}{2!\\,(n - 2)!} = \\dfrac{n(n - 1)}{2}$",
          "r": "Write the combination with factors.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$n^2 - 7n - 18 = 0$",
-         "r": "Multiply by $2$ and collect.",
-         "m": 1
+         "w": "$n(n - 1) = 6n + 18$, so $n^2 - 7n - 18 = 0$",
+         "r": "Set it equal to $3n + 9$, multiply by $2$, and move every term to one side.",
+         "m": "A1"
         },
         {
          "w": "$(n - 9)(n + 2) = 0$",
-         "r": "Factor.",
-         "m": 1
+         "r": "Two numbers with product $-18$ and sum $-7$ are $-9$ and $2$.",
+         "m": "M1"
         },
         {
          "w": "$n = 9$",
-         "r": "$n$ must be at least $2$.",
-         "m": 1
+         "r": "Reject $n = -2$, because $n$ must be at least $2$.",
+         "m": "A1"
+        },
+        {
+         "n": "Check: $\\tfrac{9 \\times 8}{2} = 36$ and $3(9) + 9 = 36$."
         }
        ],
        "ans": "$n = 9$"
@@ -955,24 +1081,24 @@ window.UNITS.a3={
        "text": "Four cards are chosen from cards numbered $1$ to $9$. How many selections have an **even** sum?",
        "sol": [
         {
-         "w": "The number of odd cards must be even: $0$, $2$ or $4$",
-         "r": "There are $5$ odd and $4$ even cards.",
-         "m": 1
+         "w": "$0$, $2$ or $4$ odd cards",
+         "r": "The sum is even only when the number of odd cards is even. There are $5$ odd cards and $4$ even cards.",
+         "m": "M1"
         },
         {
-         "w": "$0$ odd: $\\dbinom{4}{4} = 1$, and $4$ odd: $\\dbinom{5}{4} = 5$",
-         "r": "The two end cases.",
-         "m": 1
+         "w": "$0$ odd: $\\dbinom{4}{4} = 1$, $\\;4$ odd: $\\dbinom{5}{4} = 5$",
+         "r": "Count the two end cases.",
+         "m": "A1"
         },
         {
-         "w": "$2$ odd: $\\dbinom{5}{2}\\dbinom{4}{2} = 60$",
-         "r": "Two odd and two even.",
-         "m": 1
+         "w": "$2$ odd and $2$ even: $\\dbinom{5}{2}\\dbinom{4}{2} = 10 \\times 6 = 60$",
+         "r": "Multiply the two choices.",
+         "m": "A1"
         },
         {
          "w": "$1 + 60 + 5 = 66$",
-         "r": "Add the separate cases.",
-         "m": 1
+         "r": "The cases cannot happen together, so add them.",
+         "m": "A1"
         }
        ],
        "ans": "$66$"
@@ -1023,8 +1149,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(\\text{path}) = $ product of its branches",
-       "r": "Then add the paths that fit the event."
+       "w": "$P(A \\text{ and then } B) = P(A) \\times P(B \\mid A)$",
+       "r": "Multiply along one path. This is \"and\"."
+      },
+      {
+       "w": "$P(\\text{event}) = P(\\text{path}_1) + P(\\text{path}_2) + \\cdots$",
+       "r": "Different paths cannot happen together, so add them. This is \"or\"."
       }
      ],
      "marks": 1
@@ -1059,7 +1189,11 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
-       "r": "Use a Venn diagram to see why."
+       "r": "Write the addition rule. The overlap is in both $A$ and $B$, so it is counted twice."
+      },
+      {
+       "w": "$= 0.6 + 0.5 - 0.2 = 0.9$",
+       "r": "Substitute the values."
       }
      ],
      "marks": 1
@@ -1093,8 +1227,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$14$, $8$, $9$, and $40 - 31 = 9$ outside",
-       "r": "Work from the center out."
+       "w": "Overlap: $8$",
+       "r": "Start in the center. Both circles include these students."
+      },
+      {
+       "w": "Art only: $22 - 8 = 14$, music only: $17 - 8 = 9$",
+       "r": "Subtract the overlap from each circle."
+      },
+      {
+       "w": "Neither: $40 - (14 + 8 + 9) = 9$",
+       "r": "Subtract everyone inside the circles from the total."
       }
      ],
      "marks": 1
@@ -1128,8 +1270,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(A \\cap B) = 0$, so $P(A \\cup B) = P(A) + P(B)$",
-       "r": "Nothing is counted twice."
+       "w": "$P(A \\cap B) = 0$",
+       "r": "Mutually exclusive means that both cannot happen together."
+      },
+      {
+       "w": "$P(A \\cup B) = P(A) + P(B) - 0$",
+       "r": "The addition rule becomes a simple sum, because nothing is counted twice."
       }
      ],
      "marks": 1
@@ -1147,9 +1293,9 @@ window.UNITS.a3={
        "text": "$P(T \\cap C)$",
        "sol": [
         {
-         "w": "$\\dfrac{11}{50}$",
-         "r": "The overlap.",
-         "m": 1
+         "w": "$P(T \\cap C) = \\dfrac{n(T \\cap C)}{n(U)} = \\dfrac{11}{50}$",
+         "r": "The overlap has $11$ people. Divide by the total.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{11}{50}$"
@@ -1160,14 +1306,30 @@ window.UNITS.a3={
        "text": "$P(T \\cup C)$",
        "sol": [
         {
-         "w": "$16 + 11 + 15 = 42$",
-         "r": "Everyone inside a circle.",
-         "m": 1
+         "h": "Method 1: Add the regions"
         },
         {
-         "w": "$\\dfrac{42}{50} = \\dfrac{21}{25}$",
+         "w": "$16 + 11 + 15 = 42$",
+         "r": "Count everyone inside at least one circle.",
+         "m": "M1"
+        },
+        {
+         "w": "$P(T \\cup C) = \\dfrac{42}{50} = \\dfrac{21}{25}$",
          "r": "Divide by the total.",
-         "m": 1
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Addition rule"
+        },
+        {
+         "w": "$P(T \\cup C) = P(T) + P(C) - P(T \\cap C) = \\dfrac{27}{50} + \\dfrac{26}{50} - \\dfrac{11}{50}$",
+         "r": "Tea has $16 + 11 = 27$ people and coffee has $11 + 15 = 26$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= \\dfrac{42}{50} = \\dfrac{21}{25}$",
+         "r": "Combine the fractions.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{21}{25}$"
@@ -1178,9 +1340,9 @@ window.UNITS.a3={
        "text": "$P(T')$",
        "sol": [
         {
-         "w": "$\\dfrac{15 + 8}{50} = \\dfrac{23}{50}$",
-         "r": "Everyone outside the tea circle.",
-         "m": 1
+         "w": "$P(T') = \\dfrac{15 + 8}{50} = \\dfrac{23}{50}$",
+         "r": "$T'$ is everyone outside the tea circle. This is also $1 - \\tfrac{27}{50}$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{23}{50}$"
@@ -1201,14 +1363,30 @@ window.UNITS.a3={
        "text": "Find the probability that both socks are black.",
        "sol": [
         {
-         "w": "$\\dfrac59 \\times \\dfrac48$",
-         "r": "Multiply along the top path.",
-         "m": 1
+         "h": "Method 1: Tree diagram"
         },
         {
-         "w": "$\\dfrac{5}{18}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$P(B_1 \\cap B_2) = \\dfrac59 \\times \\dfrac48$",
+         "r": "Multiply along the path. After one black sock, $4$ of the $8$ socks left are black.",
+         "m": "M1"
+        },
+        {
+         "w": "$= \\dfrac{20}{72} = \\dfrac{5}{18}$",
+         "r": "Multiply and simplify the fraction.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Combinations"
+        },
+        {
+         "w": "$\\dfrac{\\binom{5}{2}}{\\binom{9}{2}} = \\dfrac{10}{36}$",
+         "r": "Divide the pairs of black socks by all pairs.",
+         "m": "M1"
+        },
+        {
+         "w": "$= \\dfrac{5}{18}$",
+         "r": "Divide the top and bottom by $2$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{5}{18}$"
@@ -1219,19 +1397,19 @@ window.UNITS.a3={
        "text": "Find the probability that the socks are the same color.",
        "sol": [
         {
-         "w": "$\\dfrac49 \\times \\dfrac38 = \\dfrac16$",
-         "r": "Both gray.",
-         "m": 1
+         "w": "$P(G_1 \\cap G_2) = \\dfrac49 \\times \\dfrac38 = \\dfrac{12}{72} = \\dfrac{3}{18}$",
+         "r": "Find the other path with the same color.",
+         "m": "M1"
         },
         {
          "w": "$\\dfrac{5}{18} + \\dfrac{3}{18}$",
-         "r": "Add the two separate paths.",
-         "m": 1
+         "r": "Both black **or** both gray: add the two paths.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac49$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= \\dfrac{8}{18} = \\dfrac49$",
+         "r": "Add and simplify the fraction.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac49$"
@@ -1242,9 +1420,9 @@ window.UNITS.a3={
        "text": "Find the probability that the colors are different.",
        "sol": [
         {
-         "w": "$1 - \\dfrac49 = \\dfrac59$",
-         "r": "The complement of part (b).",
-         "m": 1
+         "w": "$P(\\text{different}) = 1 - P(\\text{same}) = 1 - \\dfrac49 = \\dfrac59$",
+         "r": "The two socks are either the same color or different colors.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac59$"
@@ -1266,18 +1444,18 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$P(L \\cup S) = 1 - 0.12 = 0.88$",
-         "r": "Everyone except those who do neither.",
-         "m": 1
+         "r": "Everyone does at least one, except those who do neither.",
+         "m": "M1"
         },
         {
          "w": "$0.88 = 0.70 + 0.45 - P(L \\cap S)$",
-         "r": "Use the addition rule.",
-         "m": 1
+         "r": "Use $P(L \\cup S) = P(L) + P(S) - P(L \\cap S)$.",
+         "m": "M1"
         },
         {
-         "w": "$P(L \\cap S) = 0.27$, so $27\\%$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$P(L \\cap S) = 1.15 - 0.88 = 0.27$, so $27\\%$",
+         "r": "Solve for the overlap.",
+         "m": "A1"
         }
        ],
        "ans": "$27\\%$"
@@ -1289,13 +1467,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$(0.70 - 0.27) + (0.45 - 0.27)$",
-         "r": "Remove the overlap from each.",
-         "m": 1
+         "r": "Find language only and sport only. Take the overlap out of each.",
+         "m": "M1"
         },
         {
-         "w": "$0.61$",
-         "r": "Or $0.88 - 0.27$.",
-         "m": 1
+         "w": "$= 0.43 + 0.18 = 0.61$",
+         "r": "Add. This is also $0.88 - 0.27$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.61$"
@@ -1306,19 +1484,19 @@ window.UNITS.a3={
        "text": "Three students are chosen at random from this large school. Find the probability that at least one does neither activity.",
        "sol": [
         {
-         "w": "$P(\\text{does something}) = 0.88$",
-         "r": "For one student.",
-         "m": 1
+         "w": "$P(\\text{at least one does neither}) = 1 - P(\\text{none does neither})$",
+         "r": "Use the complement for \"at least one\".",
+         "m": "M1"
         },
         {
-         "w": "$0.88^3 = 0.681$",
-         "r": "None of the three does neither. The school is large, so the choices are nearly independent.",
-         "m": 1
+         "w": "$0.88^3 = 0.681 \\; (0.681472)$",
+         "r": "Each student does something with probability $0.88$. The school is large, so treat the three choices as independent.",
+         "m": "M1"
         },
         {
-         "w": "$1 - 0.681 = 0.319$",
-         "r": "Use the complement.",
-         "m": 1
+         "w": "$1 - 0.681472 = 0.319 \\; (0.318528)$",
+         "r": "Subtract the unrounded value.",
+         "m": "A1"
         }
        ],
        "ans": "$0.319$"
@@ -1372,7 +1550,11 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$",
-       "r": "The part of $B$ that is also in $A$."
+       "r": "Write the formula. Read the line as \"given\"."
+      },
+      {
+       "w": "The new total is $B$",
+       "r": "You know that $B$ has happened, so only the part of $A$ inside $B$ counts."
       }
      ],
      "marks": 1
@@ -1406,8 +1588,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{24}{52} = \\dfrac{6}{13}$",
-       "r": "The condition sets the denominator."
+       "w": "$24 + 28 = 52$ girls",
+       "r": "The condition is \"girl\", so only this row counts."
+      },
+      {
+       "w": "$P(\\text{walks} \\mid \\text{girl}) = \\dfrac{24}{52} = \\dfrac{6}{13}$",
+       "r": "Divide the girls who walk by all the girls, not by $100$."
       }
      ],
      "marks": 1
@@ -1441,8 +1627,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(A \\mid B) = \\dfrac{0.12}{0.4} = 0.3$",
-       "r": "Divide by the event after the line."
+       "w": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)}$",
+       "r": "Divide by the event after the line. Here it is $B$."
+      },
+      {
+       "w": "$= \\dfrac{0.12}{0.4} = 0.3$",
+       "r": "Substitute $P(B) = 0.4$, not $P(A) = 0.3$."
       }
      ],
      "marks": 1
@@ -1476,8 +1666,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{P(R \\cap C)}{P(C)} \\ne \\dfrac{P(R \\cap C)}{P(R)}$",
-       "r": "Same numerator, different totals."
+       "w": "$P(R \\mid C) = \\dfrac{P(R \\cap C)}{P(C)} = 0.5$ and $P(C \\mid R) = \\dfrac{P(R \\cap C)}{P(R)} = 0.95$",
+       "r": "Write both formulas. They have the same numerator."
+      },
+      {
+       "w": "$P(C) \\ne P(R)$",
+       "r": "The denominators are different, so the results are different."
       }
      ],
      "marks": 1
@@ -1495,9 +1689,9 @@ window.UNITS.a3={
        "text": "had a cold drink",
        "sol": [
         {
-         "w": "$\\dfrac{39}{80}$",
-         "r": "$9 + 30 = 39$ out of everyone.",
-         "m": 1
+         "w": "$P(\\text{cold}) = \\dfrac{9 + 30}{80} = \\dfrac{39}{80}$",
+         "r": "There is no condition, so divide by all $80$ customers.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{39}{80}$"
@@ -1509,13 +1703,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$14 + 30 = 44$",
-         "r": "Only afternoon customers count.",
-         "m": 1
+         "r": "The condition is \"afternoon\", so the total is the afternoon row.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{30}{44} = \\dfrac{15}{22}$",
-         "r": "Those with a cold drink.",
-         "m": 1
+         "w": "$P(\\text{cold} \\mid \\text{afternoon}) = \\dfrac{30}{44} = \\dfrac{15}{22}$",
+         "r": "Divide the afternoon customers with a cold drink by this total.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{15}{22}$"
@@ -1527,13 +1721,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$27 + 14 = 41$",
-         "r": "Only hot drinks count.",
-         "m": 1
+         "r": "The condition is \"hot drink\", so the total is the hot drink column.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{27}{41}$",
-         "r": "Those from the morning.",
-         "m": 1
+         "w": "$P(\\text{morning} \\mid \\text{hot}) = \\dfrac{27}{41}$",
+         "r": "Divide the hot drinks sold in the morning by this total.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{27}{41}$"
@@ -1555,13 +1749,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$0.73 = 0.55 + 0.4 - P(A \\cap B)$",
-         "r": "Addition rule.",
-         "m": 1
+         "r": "Substitute into $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+         "m": "M1"
         },
         {
-         "w": "$0.22$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$P(A \\cap B) = 0.95 - 0.73 = 0.22$",
+         "r": "Solve for the overlap.",
+         "m": "A1"
         }
        ],
        "ans": "$0.22$"
@@ -1572,14 +1766,14 @@ window.UNITS.a3={
        "text": "Find $P(A \\mid B)$.",
        "sol": [
         {
-         "w": "$\\dfrac{0.22}{0.4}$",
-         "r": "Divide by $P(B)$.",
-         "m": 1
+         "w": "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{0.22}{0.4}$",
+         "r": "Write the formula, then substitute.",
+         "m": "M1"
         },
         {
-         "w": "$0.55$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.55$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
         }
        ],
        "ans": "$0.55$"
@@ -1590,19 +1784,22 @@ window.UNITS.a3={
        "text": "Find $P(A \\mid B')$.",
        "sol": [
         {
-         "w": "$P(A \\cap B') = 0.55 - 0.22 = 0.33$",
-         "r": "The part of $A$ outside $B$.",
-         "m": 1
+         "w": "$P(A \\mid B') = \\dfrac{P(A \\cap B')}{P(B')}$, with $P(A \\cap B') = 0.55 - 0.22 = 0.33$",
+         "r": "Write the formula. The part of $A$ outside $B$ is $A$ without the overlap.",
+         "m": "M1"
         },
         {
-         "w": "$P(B') = 0.6$",
-         "r": "The complement.",
-         "m": 1
+         "w": "$P(B') = 1 - 0.4 = 0.6$",
+         "r": "Use the complement of $B$.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{0.33}{0.6} = 0.55$",
-         "r": "Divide.",
-         "m": 1
+         "w": "$P(A \\mid B') = \\dfrac{0.33}{0.6} = 0.55$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
+        },
+        {
+         "n": "$P(A \\mid B) = P(A \\mid B') = P(A) = 0.55$, so $A$ and $B$ are independent."
         }
        ],
        "ans": "$0.55$"
@@ -1623,14 +1820,14 @@ window.UNITS.a3={
        "text": "Find the probability that at least one is dead.",
        "sol": [
         {
-         "w": "$1 - \\dfrac{7}{10} \\cdot \\dfrac{6}{9}$",
-         "r": "Use the complement: both work.",
-         "m": 1
+         "w": "$1 - P(\\text{both work}) = 1 - \\dfrac{7}{10} \\times \\dfrac{6}{9}$",
+         "r": "Use the complement. After one working battery, $6$ of the $9$ left work.",
+         "m": "M1"
         },
         {
-         "w": "$1 - \\dfrac{7}{15} = \\dfrac{8}{15}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= 1 - \\dfrac{42}{90} = \\dfrac{48}{90} = \\dfrac{8}{15}$",
+         "r": "Subtract and simplify the fraction.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{8}{15}$"
@@ -1641,19 +1838,19 @@ window.UNITS.a3={
        "text": "Find the probability that both are dead, given that at least one is dead.",
        "sol": [
         {
-         "w": "$P(\\text{both dead}) = \\dfrac{3}{10} \\cdot \\dfrac{2}{9} = \\dfrac{1}{15}$",
+         "w": "$P(\\text{both dead}) = \\dfrac{3}{10} \\times \\dfrac{2}{9} = \\dfrac{6}{90} = \\dfrac{1}{15}$",
          "r": "Multiply along the path.",
-         "m": 1
+         "m": "A1"
         },
         {
-         "w": "\"Both dead\" is already inside \"at least one dead\"",
-         "r": "So the intersection is $\\tfrac{1}{15}$.",
-         "m": 1
+         "w": "$P(\\text{both} \\mid \\text{at least one}) = \\dfrac{P(\\text{both dead})}{P(\\text{at least one dead})}$",
+         "r": "\"Both dead\" is inside \"at least one dead\", so the intersection is just \"both dead\".",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{1/15}{8/15} = \\dfrac18$",
-         "r": "Divide.",
-         "m": 1
+         "w": "$= \\dfrac{1}{15} \\div \\dfrac{8}{15} = \\dfrac18$",
+         "r": "Divide by the result of part (a).",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac18$"
@@ -1664,19 +1861,19 @@ window.UNITS.a3={
        "text": "Find the probability that the first is dead, given that the second is dead.",
        "sol": [
         {
-         "w": "$P(\\text{2nd dead}) = \\dfrac{3}{10} \\cdot \\dfrac29 + \\dfrac{7}{10} \\cdot \\dfrac39 = \\dfrac{27}{90}$",
-         "r": "Two paths end in a dead second battery.",
-         "m": 1
+         "w": "$P(D_2) = \\dfrac{3}{10} \\times \\dfrac29 + \\dfrac{7}{10} \\times \\dfrac39 = \\dfrac{6 + 21}{90} = \\dfrac{27}{90}$",
+         "r": "Two paths end in a dead second battery: dead then dead, and working then dead.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{6/90}{27/90}$",
-         "r": "Both dead over second dead.",
-         "m": 1
+         "w": "$P(D_1 \\mid D_2) = \\dfrac{P(D_1 \\cap D_2)}{P(D_2)} = \\dfrac{6}{90} \\div \\dfrac{27}{90}$",
+         "r": "Write the formula. The numerator is \"both dead\" from part (b).",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac29$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= \\dfrac{6}{27} = \\dfrac29$",
+         "r": "Divide and simplify the fraction.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac29$"
@@ -1730,8 +1927,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(A \\mid B) = P(A)$",
-       "r": "Knowing $B$ does not change the chance of $A$."
+       "w": "$P(A \\cap B) = P(A) \\cdot P(B)$",
+       "r": "This is the definition of independent events."
+      },
+      {
+       "w": "$P(A \\mid B) = \\dfrac{P(A) \\cdot P(B)}{P(B)} = P(A)$",
+       "r": "So knowing that $B$ has happened does not change the probability of $A$."
       }
      ],
      "marks": 1
@@ -1765,8 +1966,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$0 \\ne P(A) \\cdot P(B)$",
-       "r": "So the test fails."
+       "w": "$P(A \\cap B) = 0$",
+       "r": "Mutually exclusive events cannot happen together."
+      },
+      {
+       "w": "$P(A) \\cdot P(B) > 0$",
+       "r": "Both probabilities are positive, so the product is positive."
+      },
+      {
+       "w": "$P(A \\cap B) \\ne P(A) \\cdot P(B)$",
+       "r": "The test for independence fails."
       }
      ],
      "marks": 1
@@ -1800,8 +2009,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(\\text{2nd red} \\mid \\text{1st red}) = \\tfrac{25}{51} \\ne \\tfrac{26}{52}$",
-       "r": "The probability changed."
+       "w": "$P(\\text{2nd red}) = \\tfrac{26}{52}$ if the first card goes back",
+       "r": "The pack is the same, so the draws are independent."
+      },
+      {
+       "w": "$P(\\text{2nd red} \\mid \\text{1st red}) = \\tfrac{25}{51}$ if it does not",
+       "r": "One red card is missing, so the probability changes. The events are dependent."
       }
      ],
      "marks": 1
@@ -1835,8 +2048,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$0.4 \\times 0.25 = 0.1$",
-       "r": "Compare the product with the overlap."
+       "w": "$P(A) \\cdot P(B) = 0.4 \\times 0.25 = 0.1$",
+       "r": "Find the product."
+      },
+      {
+       "w": "$P(A \\cap B) = 0.1$",
+       "r": "Compare it with the given intersection. They are equal, so the events are independent."
       }
      ],
      "marks": 1
@@ -1854,14 +2071,14 @@ window.UNITS.a3={
        "text": "Find the probability of green and a number greater than $4$.",
        "sol": [
         {
-         "w": "$0.3 \\times \\dfrac26$",
-         "r": "The events are independent.",
-         "m": 1
+         "w": "$P(G \\cap F) = P(G) \\times P(F) = 0.3 \\times \\dfrac26$",
+         "r": "The spinner and the die are independent. Numbers greater than $4$ are $5$ and $6$.",
+         "m": "M1"
         },
         {
-         "w": "$0.1$",
+         "w": "$= 0.1$",
          "r": "Multiply.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$0.1$"
@@ -1872,14 +2089,14 @@ window.UNITS.a3={
        "text": "Find the probability of green or a number greater than $4$.",
        "sol": [
         {
-         "w": "$0.3 + \\dfrac13 - 0.1$",
-         "r": "Subtract the overlap.",
-         "m": 1
+         "w": "$P(G \\cup F) = P(G) + P(F) - P(G \\cap F) = 0.3 + \\dfrac13 - 0.1$",
+         "r": "Use the addition rule, with the intersection from part (a).",
+         "m": "M1"
         },
         {
-         "w": "$0.533$",
-         "r": "This is $\\tfrac{8}{15}$.",
-         "m": 1
+         "w": "$= \\dfrac{8}{15} = 0.533 \\; (0.533333\\ldots)$",
+         "r": "Combine $0.2 + \\tfrac13$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\dfrac{8}{15} = 0.533$"
@@ -1900,14 +2117,14 @@ window.UNITS.a3={
        "text": "Find $P(\\text{reads daily})$ and $P(\\text{reads daily} \\mid \\text{glasses})$.",
        "sol": [
         {
-         "w": "$\\dfrac{90}{200} = 0.45$",
-         "r": "$42 + 48 = 90$.",
-         "m": 1
+         "w": "$P(R) = \\dfrac{42 + 48}{200} = \\dfrac{90}{200} = 0.45$",
+         "r": "Divide all daily readers by all $200$ people.",
+         "m": "A1"
         },
         {
-         "w": "$\\dfrac{42}{80} = 0.525$",
-         "r": "Only the $80$ people with glasses count.",
-         "m": 1
+         "w": "$P(R \\mid G) = \\dfrac{42}{42 + 38} = \\dfrac{42}{80} = 0.525$",
+         "r": "The condition is \"glasses\", so divide by the $80$ people in that row.",
+         "m": "A1"
         }
        ],
        "ans": "$0.45$ and $0.525$"
@@ -1918,14 +2135,17 @@ window.UNITS.a3={
        "text": "Are the two events independent in this group? Explain.",
        "sol": [
         {
-         "w": "$0.45 \\ne 0.525$",
-         "r": "Independence needs these to be equal.",
-         "m": 1
+         "w": "$P(R \\mid G) = 0.525$ and $P(R) = 0.45$",
+         "r": "The events are independent only if $P(R \\mid G) = P(R)$.",
+         "m": "M1"
         },
         {
-         "w": "Not independent",
-         "r": "Wearing glasses changes the probability here.",
-         "m": 1
+         "w": "$0.525 \\ne 0.45$, so they are not independent",
+         "r": "Wearing glasses changes the probability in this group.",
+         "m": "R1"
+        },
+        {
+         "n": "The other test also works: $P(R \\cap G) = \\tfrac{42}{200} = 0.21$, but $P(R) \\cdot P(G) = 0.45 \\times 0.4 = 0.18$."
         }
        ],
        "ans": "No"
@@ -1936,14 +2156,14 @@ window.UNITS.a3={
        "text": "How many of the $80$ people with glasses would read daily if the events were independent?",
        "sol": [
         {
-         "w": "$80 \\times 0.45$",
-         "r": "The same proportion as in the whole group.",
-         "m": 1
+         "w": "$80 \\times P(R) = 80 \\times 0.45$",
+         "r": "With independence, the same proportion would read daily as in the whole group.",
+         "m": "M1"
         },
         {
-         "w": "$36$",
+         "w": "$= 36$",
          "r": "Multiply.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$36$"
@@ -1964,19 +2184,24 @@ window.UNITS.a3={
        "text": "Show that $p^2 - 1.9p + 0.54 = 0$.",
        "sol": [
         {
-         "w": "$P(A \\cap B) = p(p + 0.1)$",
-         "r": "Independence.",
-         "m": 1
+         "w": "$P(A \\cap B) = P(A) \\cdot P(B) = p(p + 0.1)$",
+         "r": "$A$ and $B$ are independent.",
+         "m": "M1"
         },
         {
-         "w": "$0.64 = p + p + 0.1 - p(p + 0.1)$",
-         "r": "Addition rule.",
-         "m": 1
+         "w": "$0.64 = p + (p + 0.1) - p(p + 0.1)$",
+         "r": "Substitute into $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+         "m": "M1"
         },
         {
-         "w": "$0.64 = 1.9p + 0.1 - p^2$, so $p^2 - 1.9p + 0.54 = 0$",
-         "r": "Collect terms.",
-         "m": 1
+         "w": "$0.64 = 2p + 0.1 - p^2 - 0.1p = 1.9p + 0.1 - p^2$",
+         "r": "Expand and combine like terms.",
+         "m": "A1"
+        },
+        {
+         "w": "$p^2 - 1.9p + 0.54 = 0$",
+         "r": "Move every term to the left side.",
+         "m": "AG"
         }
        ],
        "ans": "$p^2 - 1.9p + 0.54 = 0$, as required"
@@ -1987,14 +2212,14 @@ window.UNITS.a3={
        "text": "Find $p$.",
        "sol": [
         {
-         "w": "$p = 0.348$ or $p = 1.55$",
-         "r": "Use the formula or a graph.",
-         "m": 1
+         "w": "$p = \\dfrac{1.9 \\pm \\sqrt{(-1.9)^2 - 4(1)(0.54)}}{2} = \\dfrac{1.9 \\pm \\sqrt{1.45}}{2}$",
+         "r": "Use the quadratic formula. You can also graph $y = x^2 - 1.9x + 0.54$ and use G-Solv, then ROOT.",
+         "m": "M1"
         },
         {
-         "w": "$p = 0.348$",
-         "r": "A probability is at most $1$.",
-         "m": 1
+         "w": "$p = 0.348 \\; (0.347920\\ldots)$",
+         "r": "Reject $p = 1.55$, because a probability is at most $1$.",
+         "m": "A1"
         }
        ],
        "ans": "$p = 0.348$"
@@ -2005,14 +2230,14 @@ window.UNITS.a3={
        "text": "Find the probability that exactly one of $A$ and $B$ happens.",
        "sol": [
         {
-         "w": "$0.64 - p(p + 0.1) = 0.64 - 0.156$",
-         "r": "Remove the overlap from the union.",
-         "m": 1
+         "w": "$P(\\text{exactly one}) = P(A \\cup B) - P(A \\cap B) = 0.64 - p(p + 0.1)$",
+         "r": "Take the overlap out of the union.",
+         "m": "M1"
         },
         {
-         "w": "$0.484$",
-         "r": "Use the unrounded $p$.",
-         "m": 1
+         "w": "$= 0.64 - 0.155840\\ldots = 0.484 \\; (0.484159\\ldots)$",
+         "r": "Substitute the unrounded value of $p$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.484$"
@@ -2065,8 +2290,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(C \\mid R) = \\dfrac{P(C)\\,P(R \\mid C)}{P(R)}$",
-       "r": "The path you want over all paths to the result."
+       "w": "$P(C \\mid R) = \\dfrac{P(C \\cap R)}{P(R)} = \\dfrac{P(C)\\,P(R \\mid C)}{P(R)}$",
+       "r": "Start from conditional probability. The numerator is one path of the tree."
+      },
+      {
+       "w": "$P(R) = $ the sum of all paths that end in $R$",
+       "r": "So Bayes' formula is the path you want, divided by all paths to the result."
       }
      ],
      "marks": 1
@@ -2100,8 +2329,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{0.020}{0.012 + 0.020} = 0.625$",
-       "r": "Then divide the Y path by the total."
+       "w": "$P(F) = 0.6(0.02) + 0.4(0.05) = 0.012 + 0.020 = 0.032$",
+       "r": "Add both paths that end in \"faulty\". This is the denominator."
+      },
+      {
+       "w": "$P(Y \\mid F) = \\dfrac{P(Y)\\,P(F \\mid Y)}{P(F)} = \\dfrac{0.020}{0.032} = 0.625$",
+       "r": "Divide the Y path by the total."
       }
      ],
      "marks": 1
@@ -2135,8 +2368,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "Count both kinds of positive result",
-       "r": "True positives and false positives."
+       "w": "$P(\\text{positive} \\mid \\text{has it}) = 0.99$",
+       "r": "This is what the test maker states."
+      },
+      {
+       "w": "$P(\\text{has it} \\mid \\text{positive}) = \\dfrac{\\text{true positives}}{\\text{true positives} + \\text{false positives}}$",
+       "r": "This is what Sam wants to know."
+      },
+      {
+       "w": "If few people have it, false positives can be the larger number",
+       "r": "So the two probabilities can be very different."
       }
      ],
      "marks": 1
@@ -2170,8 +2411,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$0.10 \\to 0.45$",
-       "r": "New information updates the probability."
+       "w": "$P(C) = 0.10$ and $P(C \\mid \\text{positive}) = 0.45$",
+       "r": "Compare the values before and after the result."
+      },
+      {
+       "w": "$0.45 > 0.10$",
+       "r": "The cause is now more likely."
+      },
+      {
+       "w": "$0.45 < 0.5$",
+       "r": "It is still less likely than not."
       }
      ],
      "marks": 1
@@ -2189,14 +2438,14 @@ window.UNITS.a3={
        "text": "Find the probability that a loaf is late.",
        "sol": [
         {
-         "w": "$0.7(0.04) + 0.3(0.10)$",
+         "w": "$P(L) = P(A)P(L \\mid A) + P(B)P(L \\mid B) = 0.7(0.04) + 0.3(0.10)$",
          "r": "Add the two paths that end in \"late\".",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$0.058$",
-         "r": "$0.028 + 0.030$.",
-         "m": 1
+         "w": "$= 0.028 + 0.030 = 0.058$",
+         "r": "Multiply, then add.",
+         "m": "A1"
         }
        ],
        "ans": "$0.058$"
@@ -2207,14 +2456,14 @@ window.UNITS.a3={
        "text": "A loaf is late. Find the probability that it came from bakery B.",
        "sol": [
         {
-         "w": "$\\dfrac{0.030}{0.058}$",
-         "r": "The B path over all late paths.",
-         "m": 1
+         "w": "$P(B \\mid L) = \\dfrac{P(B)\\,P(L \\mid B)}{P(L)} = \\dfrac{0.030}{0.058}$",
+         "r": "Use Bayes' formula: the B path divided by all late paths.",
+         "m": "M1"
         },
         {
-         "w": "$0.517$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.517 \\; (0.517241\\ldots)$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
         }
        ],
        "ans": "$0.517$"
@@ -2235,19 +2484,19 @@ window.UNITS.a3={
        "text": "Find the probability that a random person tests positive.",
        "sol": [
         {
-         "w": "$0.02(0.95) = 0.019$",
-         "r": "Has it and tests positive.",
-         "m": 1
+         "w": "$P(C \\cap +) = 0.02 \\times 0.95 = 0.019$",
+         "r": "Find the path \"has it and tests positive\".",
+         "m": "M1"
         },
         {
-         "w": "$0.98(0.08) = 0.0784$",
-         "r": "Does not have it but tests positive.",
-         "m": 1
+         "w": "$P(C' \\cap +) = 0.98 \\times 0.08 = 0.0784$",
+         "r": "Find the path \"does not have it but tests positive\".",
+         "m": "M1"
         },
         {
-         "w": "$0.0974$",
-         "r": "Add.",
-         "m": 1
+         "w": "$P(+) = 0.019 + 0.0784 = 0.0974$",
+         "r": "Add the two paths.",
+         "m": "A1"
         }
        ],
        "ans": "$0.0974$"
@@ -2258,14 +2507,30 @@ window.UNITS.a3={
        "text": "A person tests positive. Find the probability that they have the condition.",
        "sol": [
         {
-         "w": "$\\dfrac{0.019}{0.0974}$",
-         "r": "Use Bayes' formula.",
-         "m": 1
+         "h": "Method 1: Bayes' formula"
         },
         {
-         "w": "$0.195$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$P(C \\mid +) = \\dfrac{P(C)\\,P(+ \\mid C)}{P(+)} = \\dfrac{0.019}{0.0974}$",
+         "r": "Divide the path you want by all the paths to a positive result.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 0.195 \\; (0.195071\\ldots)$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Imagine 10 000 people"
+        },
+        {
+         "w": "$200$ have it and $190$ of them test positive. $9800$ do not, and $784$ of them test positive",
+         "r": "Take $2\\%$ of $10\\,000$, then $95\\%$ of $200$ and $8\\%$ of $9800$.",
+         "m": "M1"
+        },
+        {
+         "w": "$\\dfrac{190}{190 + 784} = \\dfrac{190}{974} = 0.195$",
+         "r": "Divide the true positives by all the positives.",
+         "m": "A1"
         }
        ],
        "ans": "$0.195$"
@@ -2276,14 +2541,14 @@ window.UNITS.a3={
        "text": "Explain why this value is so low, although the test is quite accurate.",
        "sol": [
         {
-         "w": "Very few people have the condition",
-         "r": "Only $2$ in every $100$.",
-         "m": 1
+         "w": "Only $2\\%$ of people have the condition, so $98\\%$ can give a false positive",
+         "r": "Compare the sizes of the two groups.",
+         "m": "R1"
         },
         {
-         "w": "So the false positives, $0.0784$, outnumber the true positives, $0.019$",
-         "r": "Compare the two paths.",
-         "m": 1
+         "w": "$0.0784 > 0.019$",
+         "r": "False positives outnumber true positives, so most positive results are wrong.",
+         "m": "R1"
         }
        ],
        "ans": "Most positive results come from the many people without the condition"
@@ -2304,14 +2569,14 @@ window.UNITS.a3={
        "text": "Write $P(\\text{late})$ in terms of $x$.",
        "sol": [
         {
-         "w": "$0.5(0.1) + 0.3(0.2) + 0.2x$",
-         "r": "Add the three paths.",
-         "m": 1
+         "w": "$P(\\text{late}) = 0.5(0.1) + 0.3(0.2) + 0.2(x)$",
+         "r": "Add the three paths that end in \"late\".",
+         "m": "M1"
         },
         {
-         "w": "$0.11 + 0.2x$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= 0.05 + 0.06 + 0.2x = 0.11 + 0.2x$",
+         "r": "Multiply, then combine the constants.",
+         "m": "A1"
         }
        ],
        "ans": "$0.11 + 0.2x$"
@@ -2322,19 +2587,19 @@ window.UNITS.a3={
        "text": "Find $x$.",
        "sol": [
         {
-         "w": "$\\dfrac{0.2x}{0.11 + 0.2x} = \\dfrac{4}{15}$",
-         "r": "Bayes' formula.",
-         "m": 1
+         "w": "$P(C \\mid \\text{late}) = \\dfrac{P(C)\\,P(\\text{late} \\mid C)}{P(\\text{late})} = \\dfrac{0.2x}{0.11 + 0.2x} = \\dfrac{4}{15}$",
+         "r": "Use Bayes' formula, then set it equal to $\\tfrac{4}{15}$.",
+         "m": "M1"
         },
         {
-         "w": "$3x = 0.44 + 0.8x$",
-         "r": "Cross multiply.",
-         "m": 1
+         "w": "$15(0.2x) = 4(0.11 + 0.2x)$, so $3x = 0.44 + 0.8x$",
+         "r": "Multiply both sides by both denominators, then expand.",
+         "m": "A1"
         },
         {
-         "w": "$x = 0.2$",
-         "r": "$2.2x = 0.44$.",
-         "m": 1
+         "w": "$2.2x = 0.44$, so $x = 0.2$",
+         "r": "Subtract $0.8x$, then divide by $2.2$.",
+         "m": "A1"
         }
        ],
        "ans": "$x = 0.2$"
@@ -2345,14 +2610,19 @@ window.UNITS.a3={
        "text": "The driver is **not** late. Find the probability that they took route A.",
        "sol": [
         {
-         "w": "$\\dfrac{0.5(0.9)}{1 - 0.15}$",
-         "r": "$P(\\text{late}) = 0.11 + 0.04 = 0.15$.",
-         "m": 1
+         "w": "$P(\\text{late}) = 0.11 + 0.2(0.2) = 0.15$, so $P(\\text{not late}) = 0.85$",
+         "r": "Substitute $x = 0.2$, then use the complement.",
+         "m": ""
         },
         {
-         "w": "$0.529$",
-         "r": "$\\tfrac{0.45}{0.85}$.",
-         "m": 1
+         "w": "$P(A \\mid \\text{not late}) = \\dfrac{0.5(1 - 0.1)}{0.85} = \\dfrac{0.45}{0.85}$",
+         "r": "Use Bayes' formula with the \"not late\" branches.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 0.529 \\; (0.529411\\ldots)$",
+         "r": "Divide the numerator by the denominator.",
+         "m": "A1"
         }
        ],
        "ans": "$0.529$"
@@ -2403,8 +2673,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "Measured on a scale with no gaps",
-       "r": "Counted values are discrete."
+       "w": "Counted: discrete. Measured: continuous",
+       "r": "Ask how you get the value."
+      },
+      {
+       "w": "Time can be $12.3$ s, $12.31$ s, $12.314$ s and so on",
+       "r": "Time is measured, and there is no gap between possible values."
       }
      ],
      "marks": 1
@@ -2438,8 +2712,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "$P(a < X < b) = $ area under the curve from $a$ to $b$",
+       "r": "Probability is an area for a continuous variable."
+      },
+      {
+       "w": "$P(X = 5) = P(5 \\le X \\le 5) = 0$",
+       "r": "The width is $5 - 5 = 0$, so the area is $0$."
+      },
+      {
        "w": "$P(X < 5) = P(X \\le 5)$",
-       "r": "So the equals sign makes no difference for continuous variables."
+       "r": "So the equals sign makes no difference for a continuous variable."
       }
      ],
      "marks": 1
@@ -2473,8 +2755,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$P(X > 2) = P(X \\ge 3)$",
-       "r": "Count carefully with discrete variables."
+       "w": "$X > 2$ means $X = 3, 4, 5, \\ldots$",
+       "r": "List the values. Goals are counted, so $X$ is discrete."
+      },
+      {
+       "w": "$X \\ge 2$ means $X = 2, 3, 4, \\ldots$",
+       "r": "This list also has $2$."
+      },
+      {
+       "w": "$P(X \\ge 2) = P(X = 2) + P(X > 2)$",
+       "r": "The two are different when $P(X = 2)$ is not $0$."
       }
      ],
      "marks": 1
@@ -2509,7 +2799,11 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$171.5 \\le h < 172.5$",
-       "r": "A rounded value is an interval."
+       "r": "Write all the heights that round to $172$ cm."
+      },
+      {
+       "w": "$h$ can be any value in this interval",
+       "r": "Height is measured, so it is continuous. Only the recorded value is rounded."
       }
      ],
      "marks": 1
@@ -2528,13 +2822,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "Discrete",
-         "r": "You count emails.",
-         "m": 1
+         "r": "Emails are counted.",
+         "m": "A1"
         },
         {
-         "w": "Only $0, 1, 2, \\ldots$ are possible",
-         "r": "There are gaps between the values.",
-         "m": 1
+         "w": "The only possible values are $0, 1, 2, \\ldots$",
+         "r": "There are gaps between the values. For example, $2.5$ emails is not possible.",
+         "m": "R1"
         }
        ],
        "ans": "Discrete"
@@ -2546,13 +2840,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "Continuous",
-         "r": "You measure volume.",
-         "m": 1
+         "r": "Volume is measured.",
+         "m": "A1"
         },
         {
-         "w": "Any value in an interval is possible",
-         "r": "There are no gaps.",
-         "m": 1
+         "w": "Any value in an interval is possible, such as $0.5$, $0.51$ or $0.512$ liters",
+         "r": "There are no gaps between the values.",
+         "m": "R1"
         }
        ],
        "ans": "Continuous"
@@ -2573,14 +2867,14 @@ window.UNITS.a3={
        "text": "Find $k$.",
        "sol": [
         {
-         "w": "$0.1 + 0.35 + k + 0.25 = 1$",
-         "r": "The probabilities add to $1$.",
-         "m": 1
+         "w": "$\\sum P(X = x) = 0.1 + 0.35 + k + 0.25 = 1$",
+         "r": "The probabilities in a distribution add to $1$.",
+         "m": "M1"
         },
         {
-         "w": "$k = 0.3$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$k = 1 - 0.7 = 0.3$",
+         "r": "Subtract the known probabilities from $1$.",
+         "m": "A1"
         }
        ],
        "ans": "$k = 0.3$"
@@ -2591,14 +2885,14 @@ window.UNITS.a3={
        "text": "Find $P(X \\ge 1)$ and $P(X > 1)$.",
        "sol": [
         {
-         "w": "$P(X \\ge 1) = 0.9$",
-         "r": "$1 - 0.1$.",
-         "m": 1
+         "w": "$P(X \\ge 1) = 0.35 + 0.3 + 0.25 = 0.9$",
+         "r": "Include $X = 1$. This is also $1 - 0.1$.",
+         "m": "A1"
         },
         {
-         "w": "$P(X > 1) = 0.55$",
-         "r": "$0.3 + 0.25$. This does not include $X = 1$.",
-         "m": 1
+         "w": "$P(X > 1) = 0.3 + 0.25 = 0.55$",
+         "r": "Do not include $X = 1$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.9$ and $0.55$"
@@ -2609,14 +2903,14 @@ window.UNITS.a3={
        "text": "Find the expected value of $X$.",
        "sol": [
         {
-         "w": "$0(0.1) + 1(0.35) + 2(0.3) + 3(0.25)$",
+         "w": "$E(X) = \\sum x\\,P(X = x) = 0(0.1) + 1(0.35) + 2(0.3) + 3(0.25)$",
          "r": "Multiply each value by its probability.",
-         "m": 1
+         "m": "M1"
         },
         {
-         "w": "$1.7$",
-         "r": "Add.",
-         "m": 1
+         "w": "$= 0.35 + 0.6 + 0.75 = 1.7$",
+         "r": "Add the products.",
+         "m": "A1"
         }
        ],
        "ans": "$1.7$"
@@ -2637,19 +2931,19 @@ window.UNITS.a3={
        "text": "Write the expected **profit** in terms of $w$.",
        "sol": [
         {
-         "w": "Expected payment: $\\tfrac16(12) + \\tfrac26 w$",
-         "r": "Value times probability.",
-         "m": 1
+         "w": "$E(\\text{payment}) = \\tfrac16(12) + \\tfrac26(w) + \\tfrac36(0)$",
+         "r": "Multiply each payment by its probability.",
+         "m": "M1"
         },
         {
-         "w": "$2 + \\tfrac{w}{3}$",
-         "r": "Simplify.",
-         "m": 1
+         "w": "$= 2 + \\tfrac{w}{3}$",
+         "r": "Multiply and simplify the fractions.",
+         "m": "A1"
         },
         {
-         "w": "Profit: $\\tfrac{w}{3} - 2$",
+         "w": "$E(\\text{profit}) = 2 + \\tfrac{w}{3} - 4 = \\tfrac{w}{3} - 2$",
          "r": "Subtract the $4$ dollar cost.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$\\tfrac{w}{3} - 2$ dollars"
@@ -2661,13 +2955,13 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$\\tfrac{w}{3} - 2 = 0$",
-         "r": "A fair game has an expected profit of $0$.",
-         "m": 1
+         "r": "In a fair game, the expected profit is $0$.",
+         "m": "M1"
         },
         {
-         "w": "$w = 6$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$\\tfrac{w}{3} = 2$, so $w = 6$ dollars",
+         "r": "Add $2$, then multiply by $3$.",
+         "m": "A1"
         }
        ],
        "ans": "$6$ dollars"
@@ -2678,14 +2972,14 @@ window.UNITS.a3={
        "text": "Is the profit discrete or continuous when $w = 6$? List its possible values.",
        "sol": [
         {
-         "w": "Discrete",
-         "r": "Only three results are possible.",
-         "m": 1
+         "w": "$12 - 4 = 8$, $\\; 6 - 4 = 2$ and $0 - 4 = -4$ dollars",
+         "r": "Subtract the cost from each payment.",
+         "m": "A1"
         },
         {
-         "w": "$8$, $2$ and $-4$ dollars",
-         "r": "Subtract $4$ from each payment.",
-         "m": 1
+         "w": "Discrete",
+         "r": "Only three separate values are possible.",
+         "m": "A1"
         }
        ],
        "ans": "Discrete: $8$, $2$, $-4$"
@@ -2740,8 +3034,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "A fixed number of trials: $n = 15$",
+       "r": "Check the four conditions. This is the first."
+      },
+      {
+       "w": "Two results: heads or tails. Constant probability $p$. Independent tosses",
+       "r": "Check the other three. All four are true."
+      },
+      {
        "w": "$X \\sim B(15, p)$",
-       "r": "Check the four conditions."
+       "r": "Write the distribution."
       }
      ],
      "marks": 1
@@ -2775,8 +3077,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$56$ different orders",
-       "r": "Choose which $3$ trials are successes."
+       "w": "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+       "r": "Write the binomial formula, with $n = 8$, $r = 3$ and $p = 0.4$."
+      },
+      {
+       "w": "$(0.4)^3(0.6)^5$ is the probability of **one** order",
+       "r": "For example, three successes and then five failures."
+      },
+      {
+       "w": "$\\dbinom{8}{3} = 56$",
+       "r": "Choose which $3$ of the $8$ trials are the successes."
       }
      ],
      "marks": 1
@@ -2810,8 +3120,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$15(0.2)^2(0.8)^4 = 0.246$",
-       "r": "Include every order."
+       "w": "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+       "r": "Write the full formula before you substitute."
+      },
+      {
+       "w": "$P(X = 2) = \\dbinom62(0.2)^2(0.8)^4 = 15(0.04)(0.4096)$",
+       "r": "The student left out $\\dbinom62$, the number of orders."
+      },
+      {
+       "w": "$= 0.246 \\; (0.24576)$",
+       "r": "Multiply."
       }
      ],
      "marks": 1
@@ -2845,8 +3163,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$1 - (0.85)^{10} = 0.803$",
-       "r": "Use the complement for \"at least one\"."
+       "w": "$P(\\text{at least one does not}) = 1 - P(\\text{all grow})$",
+       "r": "The opposite of \"at least one does not grow\" is \"all grow\"."
+      },
+      {
+       "w": "$= 1 - (0.85)^{10}$",
+       "r": "The seeds are independent, so multiply $0.85$ ten times."
+      },
+      {
+       "w": "$= 0.803 \\; (0.803125\\ldots)$",
+       "r": "One calculation replaces ten cases."
       }
      ],
      "marks": 1
@@ -2865,8 +3191,8 @@ window.UNITS.a3={
        "sol": [
         {
          "w": "$X \\sim B(12, 0.9)$",
-         "r": "Twelve independent trials with a constant probability.",
-         "m": 1
+         "r": "There are $n = 12$ independent trials, and the probability of success is always $p = 0.9$.",
+         "m": "A1"
         }
        ],
        "ans": "$X \\sim B(12, 0.9)$"
@@ -2877,14 +3203,30 @@ window.UNITS.a3={
        "text": "Find $P(X = 10)$.",
        "sol": [
         {
-         "w": "$\\dbinom{12}{10}(0.9)^{10}(0.1)^2$",
-         "r": "Use the formula.",
-         "m": 1
+         "h": "Method 1: Formula"
         },
         {
-         "w": "$0.230$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$P(X = 10) = \\dbinom{12}{10}(0.9)^{10}(0.1)^2$",
+         "r": "Substitute $n = 12$, $r = 10$ and $p = 0.9$ into $\\dbinom{n}{r}p^r(1 - p)^{n - r}$.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 0.230 \\; (0.230127\\ldots)$",
+         "r": "Evaluate on the calculator.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Calculator distribution"
+        },
+        {
+         "w": "Bpd with $x = 10$, $n = 12$, $p = 0.9$",
+         "r": "Use Statistics, DIST, BINOMIAL, Bpd. This gives $P(X = x)$.",
+         "m": "M1"
+        },
+        {
+         "w": "$P(X = 10) = 0.230$",
+         "r": "Read the value of $p$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.230$"
@@ -2895,14 +3237,14 @@ window.UNITS.a3={
        "text": "Find the probability that all $12$ are filled correctly.",
        "sol": [
         {
-         "w": "$(0.9)^{12}$",
-         "r": "There is only one order.",
-         "m": 1
+         "w": "$P(X = 12) = \\dbinom{12}{12}(0.9)^{12}(0.1)^0 = (0.9)^{12}$",
+         "r": "There is only one order, and $(0.1)^0 = 1$.",
+         "m": "M1"
         },
         {
-         "w": "$0.282$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.282 \\; (0.282429\\ldots)$",
+         "r": "Evaluate the power.",
+         "m": "A1"
         }
        ],
        "ans": "$0.282$"
@@ -2923,14 +3265,30 @@ window.UNITS.a3={
        "text": "Find the probability of exactly $3$ blues.",
        "sol": [
         {
-         "w": "$\\dbinom73\\left(\\tfrac14\\right)^3\\left(\\tfrac34\\right)^4$",
-         "r": "Three successes and four failures.",
-         "m": 1
+         "h": "Method 1: Formula"
         },
         {
-         "w": "$0.173$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$X \\sim B\\left(7, \\tfrac14\\right)$, $\\; P(X = 3) = \\dbinom73\\left(\\tfrac14\\right)^3\\left(\\tfrac34\\right)^4$",
+         "r": "Write the distribution. There are three successes and four failures.",
+         "m": "M1"
+        },
+        {
+         "w": "$= 0.173 \\; (0.173034\\ldots)$",
+         "r": "Evaluate on the calculator.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Calculator distribution"
+        },
+        {
+         "w": "$X \\sim B\\left(7, \\tfrac14\\right)$, Bpd with $x = 3$, $n = 7$, $p = 0.25$",
+         "r": "Write the distribution, then use Bpd for an exact number.",
+         "m": "M1"
+        },
+        {
+         "w": "$P(X = 3) = 0.173$",
+         "r": "Read the value of $p$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.173$"
@@ -2941,14 +3299,14 @@ window.UNITS.a3={
        "text": "Find the probability of at least one blue.",
        "sol": [
         {
-         "w": "$1 - \\left(\\tfrac34\\right)^7$",
-         "r": "Complement of no blues.",
-         "m": 1
+         "w": "$P(X \\ge 1) = 1 - P(X = 0) = 1 - \\left(\\tfrac34\\right)^7$",
+         "r": "The opposite of \"at least one blue\" is \"no blues\".",
+         "m": "M1"
         },
         {
-         "w": "$0.867$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.867 \\; (0.866516\\ldots)$",
+         "r": "Work out the value on the calculator.",
+         "m": "A1"
         }
        ],
        "ans": "$0.867$"
@@ -2959,19 +3317,19 @@ window.UNITS.a3={
        "text": "Find the probability that the third blue comes on the $7$th spin.",
        "sol": [
         {
-         "w": "There must be exactly $2$ blues in the first $6$ spins",
-         "r": "Then the $7$th spin is blue.",
-         "m": 1
+         "w": "Exactly $2$ blues in the first $6$ spins, then blue on spin $7$",
+         "r": "The third blue must be the last spin.",
+         "m": "M1"
         },
         {
-         "w": "$\\dbinom62\\left(\\tfrac14\\right)^2\\left(\\tfrac34\\right)^4 = 0.297$",
-         "r": "Binomial with $6$ trials.",
-         "m": 1
+         "w": "$\\dbinom62\\left(\\tfrac14\\right)^2\\left(\\tfrac34\\right)^4 = 0.296630\\ldots$",
+         "r": "Use the binomial formula with $n = 6$ and $r = 2$, or Bpd.",
+         "m": "M1"
         },
         {
-         "w": "$0.297 \\times \\tfrac14 = 0.0742$",
-         "r": "Multiply by the last spin.",
-         "m": 1
+         "w": "$0.296630\\ldots \\times \\tfrac14 = 0.0742 \\; (0.0741577\\ldots)$",
+         "r": "Multiply by the probability of blue on the last spin.",
+         "m": "A1"
         }
        ],
        "ans": "$0.0742$"
@@ -2992,14 +3350,14 @@ window.UNITS.a3={
        "text": "Write $P(X = 2)$ and $P(X = 3)$ in terms of $p$.",
        "sol": [
         {
-         "w": "$P(X = 2) = 10p^2(1 - p)^3$",
-         "r": "$\\dbinom52 = 10$.",
-         "m": 1
+         "w": "$P(X = 2) = \\dbinom52 p^2(1 - p)^3 = 10p^2(1 - p)^3$",
+         "r": "Use $\\dbinom{n}{r}p^r(1 - p)^{n - r}$ with $r = 2$.",
+         "m": "A1"
         },
         {
-         "w": "$P(X = 3) = 10p^3(1 - p)^2$",
-         "r": "$\\dbinom53 = 10$.",
-         "m": 1
+         "w": "$P(X = 3) = \\dbinom53 p^3(1 - p)^2 = 10p^3(1 - p)^2$",
+         "r": "Use $r = 3$.",
+         "m": "A1"
         }
        ],
        "ans": "$10p^2(1 - p)^3$ and $10p^3(1 - p)^2$"
@@ -3010,19 +3368,19 @@ window.UNITS.a3={
        "text": "Find $p$ if $P(X = 3) = 2P(X = 2)$.",
        "sol": [
         {
-         "w": "$10p^3(1 - p)^2 = 20p^2(1 - p)^3$",
-         "r": "Write the equation.",
-         "m": 1
+         "w": "$10p^3(1 - p)^2 = 2 \\times 10p^2(1 - p)^3$",
+         "r": "Substitute both expressions into the equation.",
+         "m": "M1"
         },
         {
          "w": "$p = 2(1 - p)$",
-         "r": "Divide by $10p^2(1 - p)^2$, which is not $0$.",
-         "m": 1
+         "r": "Divide both sides by $10p^2(1 - p)^2$. It is not $0$, because $0 < p < 1$.",
+         "m": "A1"
         },
         {
-         "w": "$p = \\tfrac23$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$3p = 2$, so $p = \\tfrac23$",
+         "r": "Expand, then add $2p$ to both sides.",
+         "m": "A1"
         }
        ],
        "ans": "$p = \\tfrac23$"
@@ -3033,19 +3391,19 @@ window.UNITS.a3={
        "text": "Find the values of $p$ for which $P(X = 2) = 0.3$, to 3 significant figures.",
        "sol": [
         {
-         "w": "Graph $y = 10p^2(1 - p)^3$ and $y = 0.3$",
-         "r": "Use the window $0 \\le p \\le 1$.",
-         "m": 1
+         "w": "$10p^2(1 - p)^3 = 0.3$",
+         "r": "Graph $y = 10x^2(1 - x)^3$ and $y = 0.3$ for $0 \\le x \\le 1$.",
+         "m": "M1"
         },
         {
-         "w": "$p = 0.289$",
-         "r": "First intersection.",
-         "m": 1
+         "w": "$p = 0.289 \\; (0.288758\\ldots)$",
+         "r": "Use G-Solv, then INTSECT, for the first point.",
+         "m": "A1"
         },
         {
-         "w": "$p = 0.519$",
-         "r": "Second intersection.",
-         "m": 1
+         "w": "$p = 0.519 \\; (0.518660\\ldots)$",
+         "r": "Move right to the second point.",
+         "m": "A1"
         }
        ],
        "ans": "$p = 0.289$ or $p = 0.519$"
@@ -3098,8 +3456,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$1 - 0.772 = 0.228$",
-       "r": "List the values if you are not sure: $8, 9, \\ldots, 20$."
+       "w": "$\\{8, 9, \\ldots, 20\\}$ is everything except $\\{0, 1, \\ldots, 7\\}$",
+       "r": "List the values if you are not sure."
+      },
+      {
+       "w": "$P(X \\ge 8) = 1 - P(X \\le 7)$",
+       "r": "Use the complement."
+      },
+      {
+       "w": "$= 1 - 0.772271\\ldots = 0.228$",
+       "r": "Use Bcd for $P(X \\le 7)$."
       }
      ],
      "marks": 1
@@ -3133,8 +3499,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$E(X) = np = 50(0.08)$",
-       "r": "Multiply trials by probability."
+       "w": "$E(X) = np = 50(0.08) = 4$",
+       "r": "Write the formula for the mean of a binomial distribution."
+      },
+      {
+       "w": "The mean of $X$ over many samples is close to $4$",
+       "r": "One sample can have more or fewer than $4$ successes."
       }
      ],
      "marks": 1
@@ -3168,8 +3538,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\{0, \\ldots, 6\\}$ without $\\{0, 1, 2\\}$",
-       "r": "Subtract everything below $3$."
+       "w": "$P(X \\le 6)$ counts $0, 1, 2, 3, 4, 5, 6$",
+       "r": "Write the values."
+      },
+      {
+       "w": "$P(X \\le 2)$ counts $0, 1, 2$",
+       "r": "These are the values below $3$, which you do not want."
+      },
+      {
+       "w": "$P(X \\le 6) - P(X \\le 2)$ counts $3, 4, 5, 6$",
+       "r": "Subtract. $X = 3$ stays in, because the range includes it."
       }
      ],
      "marks": 1
@@ -3203,8 +3581,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$E(X) = 2$, but $9$ were found",
-       "r": "Compare the result with the model."
+       "w": "$E(X) = np = 40(0.05) = 2$",
+       "r": "Find the number of faulty bulbs that the model expects."
+      },
+      {
+       "w": "$P(X \\ge 9) = 0.000130$",
+       "r": "Nine or more would happen in about $1$ of $8000$ samples if the claim were true."
+      },
+      {
+       "w": "The real rate is probably higher than $5\\%$",
+       "r": "This is strong evidence, but it is not a proof."
       }
      ],
      "marks": 1
@@ -3222,9 +3608,9 @@ window.UNITS.a3={
        "text": "$P(X \\le 4)$",
        "sol": [
         {
-         "w": "$0.289$",
-         "r": "Use the cumulative command.",
-         "m": 1
+         "w": "$P(X \\le 4) = 0.289 \\; (0.289206\\ldots)$",
+         "r": "Use Bcd with lower $0$, upper $4$, $n = 16$ and $p = 0.35$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.289$"
@@ -3235,14 +3621,14 @@ window.UNITS.a3={
        "text": "$P(X > 7)$",
        "sol": [
         {
-         "w": "$1 - P(X \\le 7)$",
-         "r": "The complement of \"more than $7$\".",
-         "m": 1
+         "w": "$P(X > 7) = P(X \\ge 8) = 1 - P(X \\le 7)$",
+         "r": "\"More than $7$\" starts at $8$.",
+         "m": "M1"
         },
         {
-         "w": "$0.159$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 1 - 0.840594\\ldots = 0.159 \\; (0.159405\\ldots)$",
+         "r": "Use Bcd. You can also enter lower $8$ and upper $16$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.159$"
@@ -3253,9 +3639,9 @@ window.UNITS.a3={
        "text": "$E(X)$",
        "sol": [
         {
-         "w": "$16(0.35) = 5.6$",
-         "r": "$np$.",
-         "m": 1
+         "w": "$E(X) = np = 16(0.35) = 5.6$",
+         "r": "Multiply the number of trials by the probability of success.",
+         "m": "A1"
         }
        ],
        "ans": "$5.6$"
@@ -3276,14 +3662,14 @@ window.UNITS.a3={
        "text": "Find the expected number of passengers who come.",
        "sol": [
         {
-         "w": "$33(0.88)$",
-         "r": "$np$.",
-         "m": 1
+         "w": "$X \\sim B(33, 0.88)$, $\\; E(X) = np = 33(0.88)$",
+         "r": "Let $X$ be the number of passengers who come.",
+         "m": "M1"
         },
         {
-         "w": "$29.0$",
-         "r": "This is $29.04$.",
-         "m": 1
+         "w": "$= 29.0 \\; (29.04)$",
+         "r": "Multiply. An expected value does not have to be a whole number.",
+         "m": "A1"
         }
        ],
        "ans": "$29.0$"
@@ -3294,19 +3680,19 @@ window.UNITS.a3={
        "text": "Find the probability that there are not enough seats.",
        "sol": [
         {
-         "w": "$P(X \\ge 31)$",
-         "r": "More than $30$ passengers come.",
-         "m": 1
+         "w": "$P(X > 30) = P(X \\ge 31)$",
+         "r": "There are not enough seats when more than $30$ passengers come.",
+         "m": "M1"
         },
         {
-         "w": "$1 - P(X \\le 30)$",
-         "r": "Complement.",
-         "m": 1
+         "w": "$= 1 - P(X \\le 30) = 1 - 0.774505\\ldots$",
+         "r": "Use the complement and Bcd, or enter lower $31$ and upper $33$.",
+         "m": "M1"
         },
         {
-         "w": "$0.225$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.225 \\; (0.225494\\ldots)$",
+         "r": "Subtract.",
+         "m": "A1"
         }
        ],
        "ans": "$0.225$"
@@ -3317,14 +3703,14 @@ window.UNITS.a3={
        "text": "The bus runs $5$ nights a week. Find the probability that there are enough seats on every night of a week.",
        "sol": [
         {
-         "w": "$(1 - 0.225)^5$",
-         "r": "The nights are independent.",
-         "m": 1
+         "w": "$\\big(P(X \\le 30)\\big)^5 = (0.774505\\ldots)^5$",
+         "r": "There are enough seats on one night with probability $1 - 0.225494\\ldots$. The nights are independent, so multiply.",
+         "m": "M1"
         },
         {
-         "w": "$0.279$",
-         "r": "Use the unrounded value.",
-         "m": 1
+         "w": "$= 0.279 \\; (0.278691\\ldots)$",
+         "r": "Evaluate with the unrounded value.",
+         "m": "A1"
         }
        ],
        "ans": "$0.279$"
@@ -3345,14 +3731,14 @@ window.UNITS.a3={
        "text": "In a set of $10$ throws, find the probability that the player scores at least $8$.",
        "sol": [
         {
-         "w": "$1 - P(X \\le 7)$",
-         "r": "$X \\sim B(10, 0.7)$.",
-         "m": 1
+         "w": "$X \\sim B(10, 0.7)$, $\\; P(X \\ge 8) = 1 - P(X \\le 7)$",
+         "r": "Write the distribution, then use the complement.",
+         "m": "M1"
         },
         {
-         "w": "$0.383$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 1 - 0.617217\\ldots = 0.383 \\; (0.382782\\ldots)$",
+         "r": "Use Bcd.",
+         "m": "A1"
         }
        ],
        "ans": "$0.383$"
@@ -3363,19 +3749,19 @@ window.UNITS.a3={
        "text": "The player throws $6$ sets of $10$. Find the probability of at least $8$ scores in exactly $2$ of the sets.",
        "sol": [
         {
-         "w": "$Y \\sim B(6, 0.383)$",
-         "r": "Each set is now one trial.",
-         "m": 1
+         "w": "$Y \\sim B(6, 0.382782\\ldots)$",
+         "r": "Each set of $10$ throws is now one trial. Success is \"at least $8$ scores\", from part (a).",
+         "m": "M1"
         },
         {
-         "w": "$\\dbinom62(0.383)^2(0.617)^4$",
-         "r": "Use part (a) as the new $p$.",
-         "m": 1
+         "w": "$P(Y = 2) = \\dbinom62(0.382782\\ldots)^2(0.617217\\ldots)^4$",
+         "r": "Use the formula, or Bpd with $x = 2$.",
+         "m": "M1"
         },
         {
-         "w": "$0.319$",
+         "w": "$= 0.319 \\; (0.318968\\ldots)$",
          "r": "Evaluate with the unrounded value.",
-         "m": 1
+         "m": "A1"
         }
        ],
        "ans": "$0.319$"
@@ -3386,19 +3772,35 @@ window.UNITS.a3={
        "text": "Find the least number of throws needed so that the probability of at least one **miss** is more than $0.99$.",
        "sol": [
         {
-         "w": "$1 - 0.7^n > 0.99$",
-         "r": "Complement of no misses.",
-         "m": 1
+         "w": "$P(\\text{at least one miss}) = 1 - 0.7^n > 0.99$",
+         "r": "The opposite is \"no misses\", which has probability $0.7^n$.",
+         "m": "M1"
         },
         {
-         "w": "$0.7^n < 0.01$",
-         "r": "Rearrange.",
-         "m": 1
+         "h": "Method 1: Test values"
+        },
+        {
+         "w": "$0.7^n < 0.01$: $\\; 0.7^{12} = 0.0138$ and $0.7^{13} = 0.00969$",
+         "r": "Rearrange, then use a table of $y = 0.7^x$ around the boundary.",
+         "m": "A1"
         },
         {
          "w": "$n = 13$",
-         "r": "$0.7^{12} = 0.0138$ and $0.7^{13} = 0.00969$.",
-         "m": 1
+         "r": "This is the first whole number that works.",
+         "m": "A1"
+        },
+        {
+         "h": "Method 2: Logarithms"
+        },
+        {
+         "w": "$n \\log 0.7 < \\log 0.01$, so $n > \\dfrac{\\log 0.01}{\\log 0.7} = 12.9 \\; (12.9113\\ldots)$",
+         "r": "Take logarithms of $0.7^n < 0.01$. Dividing by $\\log 0.7$, which is negative, reverses the inequality.",
+         "m": "A1"
+        },
+        {
+         "w": "$n = 13$",
+         "r": "Round up, because $n$ is a whole number greater than $12.9$.",
+         "m": "A1"
         }
        ],
        "ans": "$13$"
@@ -3451,8 +3853,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "Half of the area is on each side of the mean",
-       "r": "Always sketch the curve first."
+       "w": "The curve is symmetric about $\\mu = 50$",
+       "r": "Sketch the curve and mark the mean."
+      },
+      {
+       "w": "$P(X < 50) = P(X > 50)$ and they add to $1$",
+       "r": "The total area under the curve is $1$."
+      },
+      {
+       "w": "$P(X > 50) = \\tfrac12 = 0.5$",
+       "r": "Each side has half of the area."
       }
      ],
      "marks": 1
@@ -3486,8 +3896,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "Same area, less spread, greater height",
-       "r": "The height adjusts so that the area stays $1$."
+       "w": "Area under each curve $= 1$",
+       "r": "Both are probability distributions."
+      },
+      {
+       "w": "Taller means narrower",
+       "r": "With the same area, a curve with more height has less width."
+      },
+      {
+       "w": "$\\sigma_A < \\sigma_B$",
+       "r": "The standard deviation measures the spread."
       }
      ],
      "marks": 1
@@ -3521,8 +3939,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\sigma^2 = 9$, so $\\sigma = 3$",
-       "r": "Check the notation before you calculate."
+       "w": "$X \\sim N(\\mu, \\sigma^2)$, so $\\mu = 20$ and $\\sigma^2 = 9$",
+       "r": "Compare with the notation. The second number is the variance."
+      },
+      {
+       "w": "$\\sigma = \\sqrt9 = 3$",
+       "r": "The calculator asks for $\\sigma$, so take the root."
       }
      ],
      "marks": 1
@@ -3556,8 +3978,16 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$\\dfrac{100 - 68}{2} = 16$",
-       "r": "Use the symmetry."
+       "w": "$178 = 170 + 8 = \\mu + \\sigma$",
+       "r": "The value is one standard deviation above the mean."
+      },
+      {
+       "w": "$100\\% - 68\\% = 32\\%$",
+       "r": "Find the percentage outside $\\mu \\pm \\sigma$."
+      },
+      {
+       "w": "$\\dfrac{32\\%}{2} = 16\\%$",
+       "r": "Half of it is on the right, because the curve is symmetric."
       }
      ],
      "marks": 1
@@ -3575,14 +4005,14 @@ window.UNITS.a3={
        "text": "Find the probability that an apple has a mass greater than $160$ g.",
        "sol": [
         {
-         "w": "$P(X > 160)$, the shaded area",
-         "r": "Lower bound $160$ and a very large upper bound.",
-         "m": 1
+         "w": "$X \\sim N(150, 12^2)$, $\\; P(X > 160)$",
+         "r": "Write the distribution and the probability. It is the shaded area.",
+         "m": "M1"
         },
         {
-         "w": "$0.202$",
-         "r": "Use the normal cumulative command.",
-         "m": 1
+         "w": "$= 0.202 \\; (0.202328\\ldots)$",
+         "r": "Use Ncd with lower $160$, upper $10^{99}$, $\\sigma = 12$ and $\\mu = 150$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.202$"
@@ -3593,14 +4023,14 @@ window.UNITS.a3={
        "text": "Find $P(140 < X < 155)$.",
        "sol": [
         {
-         "w": "Lower bound $140$, upper bound $155$",
-         "r": "Enter the mean $150$ and the standard deviation $12$.",
-         "m": 1
+         "w": "$P(140 < X < 155)$",
+         "r": "Sketch the curve and shade the area between $140$ and $155$.",
+         "m": "M1"
         },
         {
-         "w": "$0.459$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.459 \\; (0.459210\\ldots)$",
+         "r": "Use Ncd with lower $140$, upper $155$, $\\sigma = 12$ and $\\mu = 150$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.459$"
@@ -3621,14 +4051,14 @@ window.UNITS.a3={
        "text": "Find the probability that a bottle is rejected.",
        "sol": [
         {
-         "w": "$P(X < 498)$",
-         "r": "Use a very small lower bound.",
-         "m": 1
+         "w": "$X \\sim N(505, 4^2)$, $\\; P(X < 498)$",
+         "r": "Write the distribution and the probability.",
+         "m": "M1"
         },
         {
-         "w": "$0.0401$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.0401 \\; (0.0400591\\ldots)$",
+         "r": "Use Ncd with lower $-10^{99}$, upper $498$, $\\sigma = 4$ and $\\mu = 505$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.0401$"
@@ -3639,14 +4069,14 @@ window.UNITS.a3={
        "text": "In a batch of $2000$ bottles, about how many are rejected?",
        "sol": [
         {
-         "w": "$2000 \\times 0.0401$",
-         "r": "Expected number.",
-         "m": 1
+         "w": "$np = 2000 \\times 0.0400591\\ldots$",
+         "r": "The expected number is the number of bottles times the probability.",
+         "m": "M1"
         },
         {
-         "w": "About $80$",
-         "r": "Round to a whole number.",
-         "m": 1
+         "w": "$= 80.1$, so about $80$ bottles",
+         "r": "Round to a whole number of bottles.",
+         "m": "A1"
         }
        ],
        "ans": "About $80$"
@@ -3657,19 +4087,19 @@ window.UNITS.a3={
        "text": "Find the probability that a bottle has more than $510$ ml, given that it was not rejected.",
        "sol": [
         {
-         "w": "$P(X > 510) = 0.1056$",
-         "r": "All of these are also not rejected.",
-         "m": 1
+         "w": "$P(X > 510 \\mid X \\ge 498) = \\dfrac{P(X > 510)}{P(X \\ge 498)}$",
+         "r": "Use $P(A \\mid B) = \\tfrac{P(A \\cap B)}{P(B)}$. Every bottle above $510$ is also above $498$.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{0.1056}{1 - 0.0401}$",
-         "r": "Divide by the probability of the condition.",
-         "m": 1
+         "w": "$= \\dfrac{0.105649\\ldots}{1 - 0.0400591\\ldots}$",
+         "r": "Use Ncd for the numerator and the complement of part (a) for the denominator.",
+         "m": "A1"
         },
         {
-         "w": "$0.110$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.110 \\; (0.110058\\ldots)$",
+         "r": "Divide the unrounded values.",
+         "m": "A1"
         }
        ],
        "ans": "$0.110$"
@@ -3690,14 +4120,14 @@ window.UNITS.a3={
        "text": "Find the probability of being late on one day.",
        "sol": [
         {
-         "w": "$P(X > 40)$",
-         "r": "Area on the right of $40$.",
-         "m": 1
+         "w": "$X \\sim N(32, 5^2)$, $\\; P(X > 40)$",
+         "r": "Write the distribution and the probability.",
+         "m": "M1"
         },
         {
-         "w": "$0.0548$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.0548 \\; (0.0547992\\ldots)$",
+         "r": "Use Ncd with lower $40$, upper $10^{99}$, $\\sigma = 5$ and $\\mu = 32$.",
+         "m": "A1"
         }
        ],
        "ans": "$0.0548$"
@@ -3708,19 +4138,19 @@ window.UNITS.a3={
        "text": "Find the probability of being late on at least $2$ of $20$ school days. Assume the days are independent.",
        "sol": [
         {
-         "w": "$Y \\sim B(20, 0.0548)$",
-         "r": "Each day is one trial.",
-         "m": 1
+         "w": "$Y \\sim B(20, 0.0547992\\ldots)$",
+         "r": "Now you count days. Each day is one trial, and \"late\" is a success.",
+         "m": "M1"
         },
         {
-         "w": "$1 - P(Y \\le 1)$",
-         "r": "Complement of \"$0$ or $1$\".",
-         "m": 1
+         "w": "$P(Y \\ge 2) = 1 - P(Y \\le 1) = 1 - 0.699583\\ldots$",
+         "r": "Use the complement and Bcd.",
+         "m": "M1"
         },
         {
-         "w": "$0.300$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$= 0.300 \\; (0.300416\\ldots)$",
+         "r": "Subtract.",
+         "m": "A1"
         }
        ],
        "ans": "$0.300$"
@@ -3731,14 +4161,14 @@ window.UNITS.a3={
        "text": "Give one reason why the days may not be independent in real life.",
        "sol": [
         {
-         "w": "A cause can last for several days",
-         "r": "For example, road work or bad weather.",
-         "m": 1
+         "w": "A cause such as road work or bad weather can last for several days",
+         "r": "Think of something that affects more than one day.",
+         "m": "R1"
         },
         {
-         "w": "Then being late on one day makes the next day more likely",
-         "r": "This breaks the independence condition.",
-         "m": 1
+         "w": "Then being late on one day makes being late on the next day more likely",
+         "r": "Independence needs the probability to stay the same.",
+         "m": "R1"
         }
        ],
        "ans": "For example, road work can cause delays on several days in a row"
@@ -3791,8 +4221,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "$1 - 0.1 = 0.9$",
-       "r": "Sketch the curve and shade the left side."
+       "w": "$P(X > k) = 0.1$, so $P(X < k) = 1 - 0.1 = 0.9$",
+       "r": "The total area is $1$. Sketch the curve and shade the left side."
+      },
+      {
+       "w": "InvN with area $0.9$",
+       "r": "The calculator uses the area from the far left up to $k$."
       }
      ],
      "marks": 1
@@ -3826,8 +4260,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
-       "w": "Area $\\to$ value",
-       "r": "The cumulative command goes from value to area."
+       "w": "Ncd: value $\\to$ probability",
+       "r": "You know the boundaries and want the area."
+      },
+      {
+       "w": "InvN: probability $\\to$ value",
+       "r": "You know the area and want the boundary."
       }
      ],
      "marks": 1
@@ -3861,8 +4299,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "$100\\% - 80\\% = 20\\%$, so there is $10\\%$ in each tail",
+       "r": "The middle is symmetric, so split the rest equally."
+      },
+      {
        "w": "$0.1 + 0.8 = 0.9$",
-       "r": "The left tail plus the middle."
+       "r": "The area on the left of the upper boundary is the left tail plus the middle."
       }
      ],
      "marks": 1
@@ -3896,8 +4338,12 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "w": "$z = \\dfrac{x - \\mu}{\\sigma} = -1.5$",
+       "r": "Write the $z$-score formula."
+      },
+      {
        "w": "$x = \\mu - 1.5\\sigma$",
-       "r": "Rearrange the $z$-score formula."
+       "r": "Multiply by $\\sigma$ and add $\\mu$. The value is $1.5$ standard deviations **below** the mean."
       }
      ],
      "marks": 1
@@ -3915,14 +4361,14 @@ window.UNITS.a3={
        "text": "$75\\%$ of students score less than $a$. Find $a$.",
        "sol": [
         {
-         "w": "Left area $0.75$",
-         "r": "The area is already on the left.",
-         "m": 1
+         "w": "$P(X < a) = 0.75$, where $X \\sim N(64, 9^2)$",
+         "r": "The area is already on the left of $a$.",
+         "m": "M1"
         },
         {
-         "w": "$a = 70.1$",
-         "r": "Use the inverse normal command.",
-         "m": 1
+         "w": "$a = 70.1 \\; (70.0704\\ldots)$",
+         "r": "Use InvN with tail Left, area $0.75$, $\\sigma = 9$ and $\\mu = 64$.",
+         "m": "A1"
         }
        ],
        "ans": "$a = 70.1$"
@@ -3933,14 +4379,14 @@ window.UNITS.a3={
        "text": "The top $5\\%$ of students receive a prize. Find the lowest score that receives a prize.",
        "sol": [
         {
-         "w": "Left area $0.95$",
-         "r": "$1 - 0.05$.",
-         "m": 1
+         "w": "$P(X > k) = 0.05$, so $P(X < k) = 0.95$",
+         "r": "The top $5\\%$ is on the right, so find the area on the left.",
+         "m": "M1"
         },
         {
-         "w": "$78.8$",
-         "r": "Evaluate.",
-         "m": 1
+         "w": "$k = 78.8 \\; (78.8036\\ldots)$",
+         "r": "Use InvN with tail Left and area $0.95$.",
+         "m": "A1"
         }
        ],
        "ans": "$78.8$"
@@ -3961,19 +4407,19 @@ window.UNITS.a3={
        "text": "Find the interval, symmetric about the mean, that contains $90\\%$ of the lengths.",
        "sol": [
         {
-         "w": "$5\\%$ in each tail",
-         "r": "Split the $10\\%$ outside.",
-         "m": 1
+         "w": "$\\dfrac{1 - 0.90}{2} = 0.05$ in each tail",
+         "r": "The interval is symmetric, so split the $10\\%$ outside.",
+         "m": "M1"
         },
         {
-         "w": "Lower boundary $22.2$ cm",
-         "r": "Left area $0.05$.",
-         "m": 1
+         "w": "Lower: $P(X < a) = 0.05$, so $a = 22.2 \\; (22.2430\\ldots)$ cm",
+         "r": "Use InvN with area $0.05$, $\\sigma = 3.5$ and $\\mu = 28$.",
+         "m": "A1"
         },
         {
-         "w": "Upper boundary $33.8$ cm",
-         "r": "Left area $0.95$.",
-         "m": 1
+         "w": "Upper: $P(X < b) = 0.95$, so $b = 33.8 \\; (33.7569\\ldots)$ cm",
+         "r": "Use InvN with area $0.95$. Check: both are $5.757$ cm from the mean.",
+         "m": "A1"
         }
        ],
        "ans": "From $22.2$ cm to $33.8$ cm"
@@ -3984,14 +4430,14 @@ window.UNITS.a3={
        "text": "Find the interquartile range.",
        "sol": [
         {
-         "w": "$Q_1 = 25.64$ and $Q_3 = 30.36$",
-         "r": "Left areas $0.25$ and $0.75$.",
-         "m": 1
+         "w": "$Q_1 = 25.6392\\ldots$ and $Q_3 = 30.3607\\ldots$",
+         "r": "The quartiles have left areas $0.25$ and $0.75$. Use InvN twice.",
+         "m": "M1"
         },
         {
-         "w": "$4.72$ cm",
-         "r": "Subtract.",
-         "m": 1
+         "w": "$\\text{IQR} = Q_3 - Q_1 = 4.72 \\; (4.72142\\ldots)$ cm",
+         "r": "Subtract the unrounded values.",
+         "m": "A1"
         }
        ],
        "ans": "$4.72$ cm"
@@ -4012,19 +4458,19 @@ window.UNITS.a3={
        "text": "$X$ is normal with standard deviation $6$, and $P(X < 40) = 0.3$. Find the mean.",
        "sol": [
         {
-         "w": "$z = -0.5244$",
-         "r": "Inverse normal with left area $0.3$, mean $0$ and standard deviation $1$.",
-         "m": 1
+         "w": "$P(Z < z) = 0.3$ gives $z = -0.524400\\ldots$",
+         "r": "Use InvN with area $0.3$, $\\sigma = 1$ and $\\mu = 0$ to find the $z$-score.",
+         "m": "M1"
         },
         {
-         "w": "$\\dfrac{40 - \\mu}{6} = -0.5244$",
-         "r": "Use the $z$-score formula.",
-         "m": 1
+         "w": "$z = \\dfrac{x - \\mu}{\\sigma}$, so $\\dfrac{40 - \\mu}{6} = -0.524400\\ldots$",
+         "r": "Substitute $x = 40$ and $\\sigma = 6$.",
+         "m": "M1"
         },
         {
-         "w": "$\\mu = 43.1$",
-         "r": "Solve.",
-         "m": 1
+         "w": "$\\mu = 40 + 6(0.524400\\ldots) = 43.1 \\; (43.1464\\ldots)$",
+         "r": "Multiply by $6$, then solve for $\\mu$.",
+         "m": "A1"
         }
        ],
        "ans": "$\\mu = 43.1$"
@@ -4035,29 +4481,29 @@ window.UNITS.a3={
        "text": "$Y$ is normal, with $P(Y < 12) = 0.1$ and $P(Y < 20) = 0.8$. Find its mean and standard deviation.",
        "sol": [
         {
-         "w": "$z_1 = -1.2816$ and $z_2 = 0.8416$",
-         "r": "Find both $z$-scores.",
-         "m": 1
+         "w": "$z_1 = -1.28155\\ldots$ and $z_2 = 0.841621\\ldots$",
+         "r": "Use InvN with $\\sigma = 1$, $\\mu = 0$ and the left areas $0.1$ and $0.8$.",
+         "m": "M1"
         },
         {
-         "w": "$12 = \\mu - 1.2816\\sigma$",
-         "r": "First equation.",
-         "m": 1
+         "w": "$\\dfrac{12 - \\mu}{\\sigma} = -1.28155\\ldots$, so $12 = \\mu - 1.28155\\ldots\\,\\sigma$",
+         "r": "Use $z = \\tfrac{x - \\mu}{\\sigma}$ with the first value.",
+         "m": "A1"
         },
         {
-         "w": "$20 = \\mu + 0.8416\\sigma$",
-         "r": "Second equation.",
-         "m": 1
+         "w": "$\\dfrac{20 - \\mu}{\\sigma} = 0.841621\\ldots$, so $20 = \\mu + 0.841621\\ldots\\,\\sigma$",
+         "r": "Do the same with the second value.",
+         "m": "A1"
         },
         {
-         "w": "$8 = 2.1232\\sigma$, so $\\sigma = 3.77$",
-         "r": "Subtract the equations.",
-         "m": 1
+         "w": "$8 = 2.12317\\ldots\\,\\sigma$, so $\\sigma = 3.77 \\; (3.76794\\ldots)$",
+         "r": "Subtract the first equation from the second to remove $\\mu$.",
+         "m": "A1"
         },
         {
-         "w": "$\\mu = 16.8$",
-         "r": "Substitute the unrounded $\\sigma$.",
-         "m": 1
+         "w": "$\\mu = 12 + 1.28155\\ldots(3.76794\\ldots) = 16.8 \\; (16.8288\\ldots)$",
+         "r": "Substitute the unrounded $\\sigma$ into the first equation.",
+         "m": "A1"
         }
        ],
        "ans": "$\\mu = 16.8$, $\\sigma = 3.77$"
@@ -4100,7 +4546,15 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "$0.4(0.6) + 0.6(0.4)$",
+     "w": "$P(R \\cap R') = 0.4 \\times 0.6 = 0.24$",
+     "r": "Find the path \"red, then not red\"."
+    },
+    {
+     "w": "$P(R' \\cap R) = 0.6 \\times 0.4 = 0.24$",
+     "r": "Find the path \"not red, then red\"."
+    },
+    {
+     "w": "$0.24 + 0.24 = 0.48$",
      "r": "Add the two paths."
     }
    ],
@@ -4139,8 +4593,16 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "The French circle is inside the history circle",
-     "r": "So the overlap is all of French."
+     "w": "$P(H \\mid F) = \\dfrac{P(H \\cap F)}{P(F)}$",
+     "r": "Write the formula."
+    },
+    {
+     "w": "$P(H \\cap F) = P(F)$",
+     "r": "Every French student is in the history circle, so the overlap is all of French."
+    },
+    {
+     "w": "$P(H \\mid F) = \\dfrac{P(F)}{P(F)} = 1$",
+     "r": "Substitute and cancel."
     }
    ],
    "marks": 1,
@@ -4178,8 +4640,16 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "$0.5 + 0.6 - 0.8 = 0.3$",
-     "r": "Find the overlap, then test it."
+     "w": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0.5 + 0.6 - 0.8 = 0.3$",
+     "r": "Rearrange the addition rule to find the overlap."
+    },
+    {
+     "w": "$P(A) \\cdot P(B) = 0.5 \\times 0.6 = 0.3$",
+     "r": "Find the product."
+    },
+    {
+     "w": "$P(A \\cap B) = P(A) \\cdot P(B)$",
+     "r": "They are equal, so the events are independent."
     }
    ],
    "marks": 1,
@@ -4217,8 +4687,16 @@ window.UNITS.a3={
    ],
    "sol": [
     {
+     "w": "$2! = 2$",
+     "r": "Fill the restricted places first. Mia and Leo can sit at the ends in $2$ orders."
+    },
+    {
+     "w": "$6! = 720$",
+     "r": "Arrange the other six people in the middle."
+    },
+    {
      "w": "$2 \\times 720 = 1440$",
-     "r": "Fill the restricted places first."
+     "r": "Multiply the two results."
     }
    ],
    "marks": 1,
@@ -4257,8 +4735,12 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "$\\dfrac{9 \\cdot 8 \\cdot 7}{3!} = 84$",
-     "r": "Divide out the orders."
+     "w": "$\\dbinom93 = \\dfrac{9!}{3!\\,6!}$",
+     "r": "The order of the toppings does not matter, so use a combination."
+    },
+    {
+     "w": "$= \\dfrac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 84$",
+     "r": "Cancel $6!$, then divide."
     }
    ],
    "marks": 1,
@@ -4296,8 +4778,12 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "$\\dfrac{P(B)P(R \\mid B)}{P(R)}$",
-     "r": "The total for $R$ is the denominator."
+     "w": "$P(R) = P(A)P(R \\mid A) + P(B)P(R \\mid B) + P(C)P(R \\mid C)$",
+     "r": "Add all paths that end in $R$. This is the denominator."
+    },
+    {
+     "w": "$P(B \\mid R) = \\dfrac{P(B)P(R \\mid B)}{P(R)}$",
+     "r": "Divide the path through $B$ by this total."
     }
    ],
    "marks": 1,
@@ -4336,7 +4822,11 @@ window.UNITS.a3={
    "sol": [
     {
      "w": "$\\sum P(X = x) = 1$",
-     "r": "Use this to find an unknown probability."
+     "r": "Exactly one of the listed values must happen."
+    },
+    {
+     "w": "For example, $0.2 + 0.5 + k = 1$ gives $k = 0.3$",
+     "r": "You can use this to find an unknown probability."
     }
    ],
    "marks": 1,
@@ -4374,8 +4864,16 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "$1 - 0.649 = 0.351$",
-     "r": "Write the list of values to check."
+     "w": "More than $3$: $\\; 4, 5, \\ldots, 12$",
+     "r": "Write the list of values."
+    },
+    {
+     "w": "$P(X > 3) = 1 - P(X \\le 3)$",
+     "r": "The rest of the list is $0, 1, 2, 3$."
+    },
+    {
+     "w": "$= 1 - 0.648778\\ldots = 0.351$",
+     "r": "Use Bcd for $P(X \\le 3)$."
     }
    ],
    "marks": 1,
@@ -4414,8 +4912,16 @@ window.UNITS.a3={
    ],
    "sol": [
     {
-     "w": "$0.5 - 0.2$",
-     "r": "Use the symmetry about $80$."
+     "w": "$80 - 74 = 6$ and $86 - 80 = 6$",
+     "r": "Both values are the same distance from the mean."
+    },
+    {
+     "w": "$P(X > 86) = P(X < 74) = 0.2$",
+     "r": "The curve is symmetric about the mean."
+    },
+    {
+     "w": "$P(80 < X < 86) = 0.5 - 0.2 = 0.3$",
+     "r": "Half of the area is above the mean."
     }
    ],
    "marks": 1,
@@ -4453,8 +4959,12 @@ window.UNITS.a3={
    ],
    "sol": [
     {
+     "w": "$z = \\dfrac{x - \\mu}{\\sigma}$",
+     "r": "A $z$-score counts standard deviations above the mean."
+    },
+    {
      "w": "$1.2 > 0.8$",
-     "r": "$z$-scores let you compare different scales."
+     "r": "Ana is further above the mean in math, so the math result is better compared with the group."
     }
    ],
    "marks": 1,
@@ -4476,14 +4986,14 @@ window.UNITS.a3={
      "text": "Simplify $\\dfrac{n! + (n - 1)!}{(n - 1)!}$.",
      "sol": [
       {
-       "w": "$\\dfrac{n(n - 1)! + (n - 1)!}{(n - 1)!}$",
-       "r": "$n! = n(n - 1)!$.",
-       "m": 1
+       "w": "$\\dfrac{n(n - 1)! + (n - 1)!}{(n - 1)!} = \\dfrac{(n - 1)!\\,(n + 1)}{(n - 1)!}$",
+       "r": "Write $n! = n(n - 1)!$, then take out the common factor $(n - 1)!$.",
+       "m": "M1"
       },
       {
-       "w": "$n + 1$",
-       "r": "Divide each term.",
-       "m": 1
+       "w": "$= n + 1$",
+       "r": "Cancel $(n - 1)!$.",
+       "m": "A1"
       }
      ],
      "ans": "$n + 1$"
@@ -4494,19 +5004,19 @@ window.UNITS.a3={
      "text": "Solve $\\dfrac{(n + 2)!}{n!} = 90$.",
      "sol": [
       {
-       "w": "$(n + 2)(n + 1) = 90$",
-       "r": "Cancel $n!$.",
-       "m": 1
+       "w": "$\\dfrac{(n + 2)(n + 1)\\,n!}{n!} = (n + 2)(n + 1) = 90$",
+       "r": "Write the larger factorial until you reach $n!$, then cancel.",
+       "m": "M1"
       },
       {
-       "w": "$n^2 + 3n - 88 = 0$",
-       "r": "Collect terms.",
-       "m": 1
+       "w": "$n^2 + 3n + 2 = 90$, so $n^2 + 3n - 88 = 0$",
+       "r": "Expand, then subtract $90$ from both sides.",
+       "m": "A1"
       },
       {
-       "w": "$n = 8$",
-       "r": "$(n - 8)(n + 11) = 0$, and $n$ is not negative.",
-       "m": 1
+       "w": "$(n - 8)(n + 11) = 0$, so $n = 8$",
+       "r": "Reject $n = -11$, because $n!$ needs $n \\ge 0$.",
+       "m": "A1"
       }
      ],
      "ans": "$n = 8$"
@@ -4532,13 +5042,13 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "Last digit: $3$ choices ($2$, $4$ or $6$)",
-       "r": "Fill the restricted place first.",
-       "m": 1
+       "r": "Fill the restricted place first. An even number ends in an even digit.",
+       "m": "M1"
       },
       {
-       "w": "$3 \\cdot 6 \\cdot 5 \\cdot 4 = 360$",
-       "r": "Then the other three places.",
-       "m": 1
+       "w": "$3 \\times 6 \\times 5 \\times 4 = 360$",
+       "r": "Then fill the other three places from the $6$, $5$ and $4$ digits that are left.",
+       "m": "A1"
       }
      ],
      "ans": "$360$"
@@ -4549,19 +5059,19 @@ window.UNITS.a3={
      "text": "How many of the even numbers are greater than $5000$?",
      "sol": [
       {
-       "w": "Starting with $5$ or $7$: $2 \\cdot 3 \\cdot 5 \\cdot 4 = 120$",
-       "r": "All three even digits are free for the last place.",
-       "m": 1
+       "w": "First digit $5$ or $7$: $\\; 2 \\times 3 \\times 5 \\times 4 = 120$",
+       "r": "The first digit is odd, so all three even digits are free for the last place. Then fill the two middle places.",
+       "m": "M1"
       },
       {
-       "w": "Starting with $6$: $1 \\cdot 2 \\cdot 5 \\cdot 4 = 40$",
-       "r": "Only $2$ and $4$ are left for the last place.",
-       "m": 1
+       "w": "First digit $6$: $\\; 1 \\times 2 \\times 5 \\times 4 = 40$",
+       "r": "Now $6$ is used, so only $2$ and $4$ can be last.",
+       "m": "M1"
       },
       {
        "w": "$120 + 40 = 160$",
-       "r": "Add the separate cases.",
-       "m": 1
+       "r": "The cases are separate, so add them.",
+       "m": "A1"
       }
      ],
      "ans": "$160$"
@@ -4586,14 +5096,14 @@ window.UNITS.a3={
      "text": "How many playlists have the same number of each type?",
      "sol": [
       {
-       "w": "$\\dbinom93\\dbinom73$",
-       "r": "Three of each.",
-       "m": 1
+       "w": "$\\dbinom93 \\times \\dbinom73$",
+       "r": "The same number of each type means $3$ pop **and** $3$ rock.",
+       "m": "M1"
       },
       {
-       "w": "$84 \\cdot 35 = 2940$",
+       "w": "$= 84 \\times 35 = 2940$",
        "r": "Multiply.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$2940$"
@@ -4604,19 +5114,19 @@ window.UNITS.a3={
      "text": "How many have more pop songs than rock songs?",
      "sol": [
       {
-       "w": "$4$ pop: $\\dbinom94\\dbinom72 = 2646$",
-       "r": "First case.",
-       "m": 1
+       "w": "$4$ pop, $2$ rock: $\\dbinom94\\dbinom72 = 126 \\times 21 = 2646$",
+       "r": "More pop than rock means $4$, $5$ or $6$ pop songs.",
+       "m": "M1"
       },
       {
-       "w": "$5$ pop: $\\dbinom95\\dbinom71 = 882$, and $6$ pop: $\\dbinom96 = 84$",
-       "r": "The other two cases.",
-       "m": 1
+       "w": "$5$ pop, $1$ rock: $\\dbinom95\\dbinom71 = 882$, $\\;6$ pop: $\\dbinom96 = 84$",
+       "r": "Count the other two cases.",
+       "m": "A1"
       },
       {
        "w": "$2646 + 882 + 84 = 3612$",
-       "r": "Add.",
-       "m": 1
+       "r": "The cases are separate, so add them.",
+       "m": "A1"
       }
      ],
      "ans": "$3612$"
@@ -4641,14 +5151,14 @@ window.UNITS.a3={
      "text": "How many have both?",
      "sol": [
       {
-       "w": "$90 - 17 = 73$ have at least one",
-       "r": "Remove those with neither.",
-       "m": 1
+       "w": "$n(C \\cup D) = 90 - 17 = 73$",
+       "r": "Remove the people who have neither.",
+       "m": "M1"
       },
       {
-       "w": "$48 + 39 - 73 = 14$",
-       "r": "The overlap was counted twice.",
-       "m": 1
+       "w": "$n(C \\cap D) = 48 + 39 - 73 = 14$",
+       "r": "Use $n(C \\cup D) = n(C) + n(D) - n(C \\cap D)$.",
+       "m": "A1"
       }
      ],
      "ans": "$14$"
@@ -4660,18 +5170,18 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$73 - 14 = 59$ people",
-       "r": "Inside one circle only.",
-       "m": 1
+       "r": "Count those in exactly one circle.",
+       "m": "M1"
       },
       {
        "w": "$\\dfrac{59}{90} \\times \\dfrac{58}{89}$",
-       "r": "Without replacement.",
-       "m": 1
+       "r": "After the first person, $58$ of the $89$ people left have exactly one pet.",
+       "m": "M1"
       },
       {
-       "w": "$0.427$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.427 \\; (0.427215\\ldots)$",
+       "r": "Multiply.",
+       "m": "A1"
       }
      ],
      "ans": "$0.427$"
@@ -4696,14 +5206,14 @@ window.UNITS.a3={
      "text": "Find $P(B)$.",
      "sol": [
       {
-       "w": "$0.6(0.35) + 0.4(0.5)$",
-       "r": "Add the two paths to $B$.",
-       "m": 1
+       "w": "$P(B) = P(A)P(B \\mid A) + P(A')P(B \\mid A') = 0.6(0.35) + 0.4(0.5)$",
+       "r": "Add the two paths that end in $B$.",
+       "m": "M1"
       },
       {
-       "w": "$0.41$",
-       "r": "$0.21 + 0.20$.",
-       "m": 1
+       "w": "$= 0.21 + 0.20 = 0.41$",
+       "r": "Multiply, then add.",
+       "m": "A1"
       }
      ],
      "ans": "$0.41$"
@@ -4714,14 +5224,14 @@ window.UNITS.a3={
      "text": "Find $P(A \\cup B)$.",
      "sol": [
       {
-       "w": "$0.6 + 0.41 - 0.21$",
-       "r": "$P(A \\cap B) = 0.21$.",
-       "m": 1
+       "w": "$P(A \\cap B) = P(A)P(B \\mid A) = 0.21$, so $P(A \\cup B) = 0.6 + 0.41 - 0.21$",
+       "r": "Use the addition rule. The overlap is the first path from part (a).",
+       "m": "M1"
       },
       {
-       "w": "$0.8$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.8$",
+       "r": "Add and subtract.",
+       "m": "A1"
       }
      ],
      "ans": "$0.8$"
@@ -4746,14 +5256,14 @@ window.UNITS.a3={
      "text": "Find the probability that at least one alarm detects smoke.",
      "sol": [
       {
-       "w": "$1 - (0.1)(0.15)$",
-       "r": "Complement of both failing.",
-       "m": 1
+       "w": "$1 - P(\\text{both fail}) = 1 - (1 - 0.9)(1 - 0.85)$",
+       "r": "Use the complement for \"at least one\". The alarms are independent, so multiply.",
+       "m": "M1"
       },
       {
-       "w": "$0.985$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 1 - 0.1 \\times 0.15 = 0.985$",
+       "r": "Multiply, then subtract.",
+       "m": "A1"
       }
      ],
      "ans": "$0.985$"
@@ -4764,19 +5274,19 @@ window.UNITS.a3={
      "text": "At least one alarm detected smoke. Find the probability that only the second one did.",
      "sol": [
       {
-       "w": "$(0.1)(0.85) = 0.085$",
-       "r": "The first fails and the second works.",
-       "m": 1
+       "w": "$P(\\text{only the second}) = 0.1 \\times 0.85 = 0.085$",
+       "r": "The first fails **and** the second works.",
+       "m": "A1"
       },
       {
-       "w": "$\\dfrac{0.085}{0.985}$",
-       "r": "Divide by the condition.",
-       "m": 1
+       "w": "$P(\\text{only second} \\mid \\text{at least one}) = \\dfrac{0.085}{0.985}$",
+       "r": "Use $P(A \\mid B) = \\tfrac{P(A \\cap B)}{P(B)}$. \"Only the second\" is inside \"at least one\".",
+       "m": "M1"
       },
       {
-       "w": "$0.0863$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.0863 \\; (0.0862944\\ldots)$",
+       "r": "Divide the numerator by the denominator.",
+       "m": "A1"
       }
      ],
      "ans": "$0.0863$"
@@ -4801,14 +5311,14 @@ window.UNITS.a3={
      "text": "Find the probability that an email contains \"prize\".",
      "sol": [
       {
-       "w": "$0.35(0.24) + 0.65(0.01)$",
-       "r": "Two paths.",
-       "m": 1
+       "w": "$P(W) = P(S)P(W \\mid S) + P(S')P(W \\mid S') = 0.35(0.24) + 0.65(0.01)$",
+       "r": "Add the two paths that end in \"contains prize\".",
+       "m": "M1"
       },
       {
-       "w": "$0.0905$",
-       "r": "$0.084 + 0.0065$.",
-       "m": 1
+       "w": "$= 0.084 + 0.0065 = 0.0905$",
+       "r": "Multiply, then add.",
+       "m": "A1"
       }
      ],
      "ans": "$0.0905$"
@@ -4819,14 +5329,14 @@ window.UNITS.a3={
      "text": "An email contains \"prize\". Find the probability that it is spam.",
      "sol": [
       {
-       "w": "$\\dfrac{0.084}{0.0905}$",
-       "r": "Bayes' formula.",
-       "m": 1
+       "w": "$P(S \\mid W) = \\dfrac{P(S)\\,P(W \\mid S)}{P(W)} = \\dfrac{0.084}{0.0905}$",
+       "r": "Use Bayes' formula: the spam path divided by both paths.",
+       "m": "M1"
       },
       {
-       "w": "$0.928$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.928 \\; (0.928176\\ldots)$",
+       "r": "Divide the numerator by the denominator.",
+       "m": "A1"
       }
      ],
      "ans": "$0.928$"
@@ -4851,24 +5361,24 @@ window.UNITS.a3={
      "text": "Find $a$ and $b$.",
      "sol": [
       {
-       "w": "$a + b = 0.7$",
+       "w": "$0.2 + a + b + 0.1 = 1$, so $a + b = 0.7$",
        "r": "The probabilities add to $1$.",
-       "m": 1
+       "m": "M1"
       },
       {
-       "w": "$0.2 + 2a + 3b + 0.4 = 2.3$",
-       "r": "Expected value.",
-       "m": 1
+       "w": "$E(X) = 1(0.2) + 2a + 3b + 4(0.1) = 2.3$, so $2a + 3b = 1.7$",
+       "r": "Use $E(X) = \\sum x\\,P(X = x)$, then subtract $0.6$.",
+       "m": "M1"
       },
       {
-       "w": "$2a + 3b = 1.7$, so $b = 0.3$",
-       "r": "Subtract twice the first equation.",
-       "m": 1
+       "w": "$(2a + 3b) - 2(a + b) = 1.7 - 1.4$, so $b = 0.3$",
+       "r": "Subtract twice the first equation to remove $a$.",
+       "m": "A1"
       },
       {
-       "w": "$a = 0.4$",
-       "r": "Substitute back.",
-       "m": 1
+       "w": "$a = 0.7 - 0.3 = 0.4$",
+       "r": "Substitute $b = 0.3$ into the first equation.",
+       "m": "A1"
       }
      ],
      "ans": "$a = 0.4$, $b = 0.3$"
@@ -4880,8 +5390,8 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "Discrete",
-       "r": "Only four values are possible.",
-       "m": 1
+       "r": "$X$ takes only four separate values.",
+       "m": "A1"
       }
      ],
      "ans": "Discrete"
@@ -4906,14 +5416,30 @@ window.UNITS.a3={
      "text": "Find the probability of exactly $2$ saves.",
      "sol": [
       {
-       "w": "$\\dbinom92(0.22)^2(0.78)^7$",
-       "r": "Binomial formula.",
-       "m": 1
+       "h": "Method 1: Formula"
       },
       {
-       "w": "$0.306$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$X \\sim B(9, 0.22)$, $\\; P(X = 2) = \\dbinom92(0.22)^2(0.78)^7$",
+       "r": "Use $\\dbinom{n}{r}p^r(1 - p)^{n - r}$ with $n = 9$, $r = 2$ and $p = 0.22$.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 0.306 \\; (0.306062\\ldots)$",
+       "r": "Work out the value on the calculator.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Calculator distribution"
+      },
+      {
+       "w": "$X \\sim B(9, 0.22)$, Bpd with $x = 2$, $n = 9$, $p = 0.22$",
+       "r": "Write the distribution, then use Bpd for an exact number.",
+       "m": "M1"
+      },
+      {
+       "w": "$P(X = 2) = 0.306$",
+       "r": "Read the value of $p$.",
+       "m": "A1"
       }
      ],
      "ans": "$0.306$"
@@ -4924,14 +5450,14 @@ window.UNITS.a3={
      "text": "Find the probability that the **only** saves are the first and the last penalty.",
      "sol": [
       {
-       "w": "$(0.22)^2(0.78)^7$",
-       "r": "This is one particular order.",
-       "m": 1
+       "w": "$0.22 \\times (0.78)^7 \\times 0.22$",
+       "r": "This is one particular order: a save, seven goals, then a save. There is no $\\dbinom92$.",
+       "m": "M1"
       },
       {
-       "w": "$0.00850$",
-       "r": "No combination is needed.",
-       "m": 1
+       "w": "$= 0.00850 \\; (0.00850173\\ldots)$",
+       "r": "Multiply.",
+       "m": "A1"
       }
      ],
      "ans": "$0.00850$"
@@ -4956,14 +5482,14 @@ window.UNITS.a3={
      "text": "Find the expected number of chipped tiles in a box.",
      "sol": [
       {
-       "w": "$25(0.06)$",
-       "r": "$np$.",
-       "m": 1
+       "w": "$X \\sim B(25, 0.06)$, $\\; E(X) = np = 25(0.06)$",
+       "r": "Write the distribution and the formula for the mean.",
+       "m": "M1"
       },
       {
-       "w": "$1.5$",
+       "w": "$= 1.5$",
        "r": "Multiply.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$1.5$"
@@ -4974,14 +5500,14 @@ window.UNITS.a3={
      "text": "Find the probability that a box is returned.",
      "sol": [
       {
-       "w": "$1 - P(X \\le 3)$",
-       "r": "More than $3$.",
-       "m": 1
+       "w": "$P(X > 3) = 1 - P(X \\le 3) = 1 - 0.940243\\ldots$",
+       "r": "Use the complement and Bcd, or enter lower $4$ and upper $25$.",
+       "m": "M1"
       },
       {
-       "w": "$0.0598$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.0598 \\; (0.0597567\\ldots)$",
+       "r": "Subtract.",
+       "m": "A1"
       }
      ],
      "ans": "$0.0598$"
@@ -5006,14 +5532,14 @@ window.UNITS.a3={
      "text": "Find the probability that a time is between $0.25$ s and $0.35$ s.",
      "sol": [
       {
-       "w": "$P(0.25 < X < 0.35)$",
-       "r": "Enter both bounds.",
-       "m": 1
+       "w": "$X \\sim N(0.28, 0.04^2)$, $\\; P(0.25 < X < 0.35)$",
+       "r": "Write the distribution and the probability.",
+       "m": "M1"
       },
       {
-       "w": "$0.733$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.733 \\; (0.733313\\ldots)$",
+       "r": "Use Ncd with lower $0.25$, upper $0.35$, $\\sigma = 0.04$ and $\\mu = 0.28$.",
+       "m": "A1"
       }
      ],
      "ans": "$0.733$"
@@ -5024,14 +5550,14 @@ window.UNITS.a3={
      "text": "Of $300$ people, about how many have a time under $0.22$ s?",
      "sol": [
       {
-       "w": "$P(X < 0.22) = 0.0668$",
-       "r": "Left tail.",
-       "m": 1
+       "w": "$P(X < 0.22) = 0.0668 \\; (0.0668072\\ldots)$",
+       "r": "Use Ncd with lower $-10^{99}$ and upper $0.22$.",
+       "m": "M1"
       },
       {
-       "w": "$300 \\times 0.0668 = 20$",
-       "r": "Expected number.",
-       "m": 1
+       "w": "$300 \\times 0.0668072\\ldots = 20.0$, so about $20$ people",
+       "r": "Multiply the number of people by the probability.",
+       "m": "A1"
       }
      ],
      "ans": "About $20$"
@@ -5056,19 +5582,19 @@ window.UNITS.a3={
      "text": "Find the mean battery life.",
      "sol": [
       {
-       "w": "$P(X < 15) = 0.03$, so $z = -1.8808$",
-       "r": "Use the inverse normal command.",
-       "m": 1
+       "w": "$P(X < 15) = 1 - 0.97 = 0.03$, so $z = -1.88079\\ldots$",
+       "r": "Find the left area, then use InvN with $\\sigma = 1$ and $\\mu = 0$.",
+       "m": "M1"
       },
       {
-       "w": "$\\dfrac{15 - \\mu}{1.6} = -1.8808$",
-       "r": "Use the $z$-score formula.",
-       "m": 1
+       "w": "$z = \\dfrac{x - \\mu}{\\sigma}$, so $\\dfrac{15 - \\mu}{1.6} = -1.88079\\ldots$",
+       "r": "Substitute $x = 15$ and $\\sigma = 1.6$.",
+       "m": "M1"
       },
       {
-       "w": "$\\mu = 18.0$ hours",
-       "r": "Solve.",
-       "m": 1
+       "w": "$\\mu = 15 + 1.6(1.88079\\ldots) = 18.0 \\; (18.0092\\ldots)$ hours",
+       "r": "Multiply by $1.6$, then solve for $\\mu$.",
+       "m": "A1"
       }
      ],
      "ans": "$18.0$ hours"
@@ -5079,14 +5605,14 @@ window.UNITS.a3={
      "text": "Find the life that only $10\\%$ of batteries reach.",
      "sol": [
       {
-       "w": "Left area $0.9$",
-       "r": "The top $10\\%$.",
-       "m": 1
+       "w": "$P(X > k) = 0.10$, so $P(X < k) = 0.90$",
+       "r": "Only $10\\%$ last longer than $k$, so find the area on the left.",
+       "m": "M1"
       },
       {
-       "w": "$20.1$ hours",
-       "r": "Use the unrounded mean.",
-       "m": 1
+       "w": "$k = 20.1 \\; (20.0597\\ldots)$ hours",
+       "r": "Use InvN with area $0.9$, $\\sigma = 1.6$ and the unrounded mean.",
+       "m": "A1"
       }
      ],
      "ans": "$20.1$ hours"
@@ -5111,19 +5637,19 @@ window.UNITS.a3={
      "text": "Find the number in each part of a Venn diagram.",
      "sol": [
       {
-       "w": "$150 - 30 = 120$ do at least one",
+       "w": "$n(L \\cup M) = 150 - 30 = 120$",
        "r": "Remove those who do neither.",
-       "m": 1
+       "m": "M1"
       },
       {
-       "w": "Both: $66 + 90 - 120 = 36$",
-       "r": "Addition rule.",
-       "m": 1
+       "w": "$n(L \\cap M) = 66 + 90 - 120 = 36$",
+       "r": "Use $n(L \\cup M) = n(L) + n(M) - n(L \\cap M)$.",
+       "m": "A1"
       },
       {
-       "w": "$L$ only: $30$, and $M$ only: $54$",
-       "r": "Subtract the overlap.",
-       "m": 1
+       "w": "$L$ only: $66 - 36 = 30$, $\\; M$ only: $90 - 36 = 54$",
+       "r": "Subtract the overlap from each circle.",
+       "m": "A1"
       }
      ],
      "ans": "$L$ only $30$, both $36$, $M$ only $54$, neither $30$"
@@ -5134,14 +5660,14 @@ window.UNITS.a3={
      "text": "Find $P(M \\mid L)$.",
      "sol": [
       {
-       "w": "$\\dfrac{36}{66}$",
-       "r": "Only library students count.",
-       "m": 1
+       "w": "$P(M \\mid L) = \\dfrac{n(M \\cap L)}{n(L)} = \\dfrac{36}{66}$",
+       "r": "The condition is $L$, so only the $66$ library students count.",
+       "m": "M1"
       },
       {
-       "w": "$\\dfrac{6}{11} = 0.545$",
-       "r": "Simplify.",
-       "m": 1
+       "w": "$= \\dfrac{6}{11} = 0.545 \\; (0.545454\\ldots)$",
+       "r": "Simplify the fraction.",
+       "m": "A1"
       }
      ],
      "ans": "$\\dfrac{6}{11}$"
@@ -5153,13 +5679,13 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$P(M) = \\dfrac{90}{150} = 0.6$",
-       "r": "Everyone counts.",
-       "m": 1
+       "r": "Independence needs $P(M \\mid L) = P(M)$.",
+       "m": "M1"
       },
       {
        "w": "$0.545 \\ne 0.6$, so they are not independent",
        "r": "Compare with part (b).",
-       "m": 1
+       "m": "R1"
       }
      ],
      "ans": "No"
@@ -5170,19 +5696,19 @@ window.UNITS.a3={
      "text": "Two of the $150$ students are chosen at random. Find the probability that one studies in the library and the other does not.",
      "sol": [
       {
-       "w": "$\\dfrac{66}{150} \\cdot \\dfrac{84}{149}$",
-       "r": "Library first, then not.",
-       "m": 1
+       "w": "$\\dfrac{66}{150} \\times \\dfrac{84}{149}$",
+       "r": "First $L$, then not $L$. There are $150 - 66 = 84$ students who are not in $L$.",
+       "m": "M1"
       },
       {
-       "w": "Multiply by $2$",
-       "r": "The other order has the same probability.",
-       "m": 1
+       "w": "$2 \\times \\dfrac{66}{150} \\times \\dfrac{84}{149}$",
+       "r": "The other order, not $L$ and then $L$, has the same probability.",
+       "m": "M1"
       },
       {
-       "w": "$0.496$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.496 \\; (0.496107\\ldots)$",
+       "r": "Multiply.",
+       "m": "A1"
       }
      ],
      "ans": "$0.496$"
@@ -5209,14 +5735,14 @@ window.UNITS.a3={
      "text": "In how many ways can a president, a secretary and a treasurer be chosen? They must be different people.",
      "sol": [
       {
-       "w": "$12 \\cdot 11 \\cdot 10$",
-       "r": "The jobs are different, so order matters.",
-       "m": 1
+       "w": "$12 \\times 11 \\times 10$",
+       "r": "The jobs are different, so the order matters. This is ${}^{12}P_{3}$.",
+       "m": "M1"
       },
       {
-       "w": "$1320$",
+       "w": "$= 1320$",
        "r": "Multiply.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$1320$"
@@ -5227,14 +5753,14 @@ window.UNITS.a3={
      "text": "In how many ways can a team of $4$ be chosen with two girls and two boys?",
      "sol": [
       {
-       "w": "$\\dbinom72\\dbinom52$",
-       "r": "The order does not matter.",
-       "m": 1
+       "w": "$\\dbinom72 \\times \\dbinom52$",
+       "r": "Choose $2$ of $7$ girls **and** $2$ of $5$ boys. The order does not matter.",
+       "m": "M1"
       },
       {
-       "w": "$21 \\cdot 10 = 210$",
+       "w": "$= 21 \\times 10 = 210$",
        "r": "Multiply.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$210$"
@@ -5245,19 +5771,40 @@ window.UNITS.a3={
      "text": "One of the girls is Kim. How many teams of $4$ include Kim and at least one boy?",
      "sol": [
       {
-       "w": "Teams with Kim: $\\dbinom{11}{3} = 165$",
-       "r": "Choose the other three.",
-       "m": 1
+       "h": "Method 1: Use the complement"
       },
       {
-       "w": "With no boys: $\\dbinom63 = 20$",
-       "r": "All three from the other girls.",
-       "m": 1
+       "w": "$\\dbinom{11}{3} = 165$",
+       "r": "Kim is on the team, so choose the other $3$ from $11$ people.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dbinom63 = 20$",
+       "r": "Count the teams with no boys: the other $3$ come from the $6$ other girls.",
+       "m": "M1"
       },
       {
        "w": "$165 - 20 = 145$",
-       "r": "Use the complement.",
-       "m": 1
+       "r": "Subtract the teams with no boys.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Add the cases"
+      },
+      {
+       "w": "$\\dbinom51\\dbinom62 + \\dbinom52\\dbinom61 + \\dbinom53\\dbinom60$",
+       "r": "Kim is on the team. The other three places have $1$, $2$ or $3$ boys.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 75 + 60 + 10$",
+       "r": "Evaluate each case.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 145$",
+       "r": "Add the cases.",
+       "m": "A1"
       }
      ],
      "ans": "$145$"
@@ -5268,19 +5815,19 @@ window.UNITS.a3={
      "text": "The team of two girls and two boys sits in a row. In how many ways can they sit so that girls and boys alternate, for one chosen team?",
      "sol": [
       {
-       "w": "$2$ patterns: G B G B or B G B G",
-       "r": "Either type can start.",
-       "m": 1
+       "w": "G B G B or B G B G: $\\; 2$ patterns",
+       "r": "Either a girl or a boy can be first.",
+       "m": "M1"
       },
       {
-       "w": "$2! \\cdot 2!$ orders in each pattern",
-       "r": "Arrange the girls, then the boys.",
-       "m": 1
+       "w": "$2! \\times 2! = 4$",
+       "r": "In each pattern, arrange the two girls and then the two boys.",
+       "m": "M1"
       },
       {
-       "w": "$2 \\cdot 4 = 8$",
+       "w": "$2 \\times 4 = 8$",
        "r": "Multiply.",
-       "m": 1
+       "m": "A1"
       }
      ],
      "ans": "$8$"
@@ -5307,14 +5854,14 @@ window.UNITS.a3={
      "text": "Find the probability that a random bulb is faulty.",
      "sol": [
       {
-       "w": "$0.65(0.03) + 0.35(0.08)$",
-       "r": "Two paths.",
-       "m": 1
+       "w": "$P(F) = P(A)P(F \\mid A) + P(B)P(F \\mid B) = 0.65(0.03) + 0.35(0.08)$",
+       "r": "Add the two paths that end in \"faulty\".",
+       "m": "M1"
       },
       {
-       "w": "$0.0475$",
-       "r": "$0.0195 + 0.028$.",
-       "m": 1
+       "w": "$= 0.0195 + 0.028 = 0.0475$",
+       "r": "Multiply, then add.",
+       "m": "A1"
       }
      ],
      "ans": "$0.0475$"
@@ -5325,14 +5872,14 @@ window.UNITS.a3={
      "text": "A bulb is faulty. Find the probability that it came from B.",
      "sol": [
       {
-       "w": "$\\dfrac{0.028}{0.0475}$",
-       "r": "Bayes' formula.",
-       "m": 1
+       "w": "$P(B \\mid F) = \\dfrac{P(B)\\,P(F \\mid B)}{P(F)} = \\dfrac{0.028}{0.0475}$",
+       "r": "Use Bayes' formula: the B path divided by both paths.",
+       "m": "M1"
       },
       {
-       "w": "$0.589$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.589 \\; (0.589473\\ldots)$",
+       "r": "Divide the numerator by the denominator.",
+       "m": "A1"
       }
      ],
      "ans": "$0.589$"
@@ -5343,14 +5890,14 @@ window.UNITS.a3={
      "text": "A customer buys $20$ random bulbs. Find the probability that exactly one is faulty.",
      "sol": [
       {
-       "w": "$X \\sim B(20, 0.0475)$",
-       "r": "Use part (a) as $p$.",
-       "m": 1
+       "w": "$X \\sim B(20, 0.0475)$, $\\; P(X = 1) = \\dbinom{20}{1}(0.0475)^1(0.9525)^{19}$",
+       "r": "Use the probability from part (a) as $p$. Use the formula, or Bpd with $x = 1$.",
+       "m": "M1"
       },
       {
-       "w": "$0.377$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.377 \\; (0.376841\\ldots)$",
+       "r": "Work out the value on the calculator.",
+       "m": "A1"
       }
      ],
      "ans": "$0.377$"
@@ -5361,19 +5908,35 @@ window.UNITS.a3={
      "text": "Find the greatest number of bulbs a customer can buy so that the probability of **no** faulty bulbs is still at least $0.5$.",
      "sol": [
       {
-       "w": "$0.9525^n \\ge 0.5$",
-       "r": "All $n$ bulbs work.",
-       "m": 1
+       "w": "$(1 - 0.0475)^n = 0.9525^n \\ge 0.5$",
+       "r": "No faulty bulbs means that all $n$ bulbs work.",
+       "m": "M1"
+      },
+      {
+       "h": "Method 1: Test values"
       },
       {
        "w": "$0.9525^{14} = 0.506$ and $0.9525^{15} = 0.482$",
-       "r": "Use a table or a graph.",
-       "m": 1
+       "r": "Use a table of $y = 0.9525^x$ around the boundary.",
+       "m": "A1"
       },
       {
        "w": "$n = 14$",
-       "r": "The last value that works.",
-       "m": 1
+       "r": "This is the last whole number that works.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Logarithms"
+      },
+      {
+       "w": "$n \\log 0.9525 \\ge \\log 0.5$, so $n \\le \\dfrac{\\log 0.5}{\\log 0.9525} = 14.2 \\; (14.2431\\ldots)$",
+       "r": "Take logarithms. Dividing by $\\log 0.9525$, which is negative, reverses the inequality.",
+       "m": "A1"
+      },
+      {
+       "w": "$n = 14$",
+       "r": "Round down, because $n$ is a whole number that is at most $14.2$.",
+       "m": "A1"
       }
      ],
      "ans": "$14$"
@@ -5401,8 +5964,8 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "Continuous",
-       "r": "It is measured.",
-       "m": 1
+       "r": "Diameter is measured, and any value in an interval is possible.",
+       "m": "A1"
       }
      ],
      "ans": "Continuous"
@@ -5413,14 +5976,14 @@ window.UNITS.a3={
      "text": "Find the probability that an orange is small.",
      "sol": [
       {
-       "w": "$P(X < 6.6)$",
-       "r": "Left tail.",
-       "m": 1
+       "w": "$X \\sim N(7.4, 0.5^2)$, $\\; P(X < 6.6)$",
+       "r": "Write the distribution and the probability.",
+       "m": "M1"
       },
       {
-       "w": "$0.0548$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.0548 \\; (0.0547992\\ldots)$",
+       "r": "Use Ncd with lower $-10^{99}$, upper $6.6$, $\\sigma = 0.5$ and $\\mu = 7.4$.",
+       "m": "A1"
       }
      ],
      "ans": "$0.0548$"
@@ -5431,14 +5994,14 @@ window.UNITS.a3={
      "text": "The largest $15\\%$ of oranges are \"extra large\". Find the least diameter of an extra large orange.",
      "sol": [
       {
-       "w": "Left area $0.85$",
-       "r": "$1 - 0.15$.",
-       "m": 1
+       "w": "$P(X > d) = 0.15$, so $P(X < d) = 0.85$",
+       "r": "The largest $15\\%$ is on the right, so find the area on the left.",
+       "m": "M1"
       },
       {
-       "w": "$7.92$ cm",
-       "r": "Inverse normal.",
-       "m": 1
+       "w": "$d = 7.92 \\; (7.91821\\ldots)$ cm",
+       "r": "Use InvN with area $0.85$, $\\sigma = 0.5$ and $\\mu = 7.4$.",
+       "m": "A1"
       }
      ],
      "ans": "$7.92$ cm"
@@ -5450,18 +6013,18 @@ window.UNITS.a3={
      "sol": [
       {
        "w": "$Y \\sim B(12, 0.15)$",
-       "r": "Each orange is one trial.",
-       "m": 1
+       "r": "Now you count oranges. Each orange is one trial, and \"extra large\" is a success.",
+       "m": "M1"
       },
       {
-       "w": "$1 - P(Y \\le 2)$",
-       "r": "Complement.",
-       "m": 1
+       "w": "$P(Y \\ge 3) = 1 - P(Y \\le 2) = 1 - 0.735818\\ldots$",
+       "r": "Use the complement and Bcd.",
+       "m": "M1"
       },
       {
-       "w": "$0.264$",
-       "r": "Evaluate.",
-       "m": 1
+       "w": "$= 0.264 \\; (0.264181\\ldots)$",
+       "r": "Subtract.",
+       "m": "A1"
       }
      ],
      "ans": "$0.264$"
