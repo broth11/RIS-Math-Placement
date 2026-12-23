@@ -9,7 +9,7 @@ const COURSES = {
   'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2'], first: 3,
     later: ['Function Modeling and Regression', 'Functions and Transformations', 'Univariate Statistics', 'Probability', 'Triangle Trigonometry', 'Geometry and 3D Trigonometry']},
   'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4, only: p => p.mai,
-    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that its placement test uses or that students need before the course starts.',
+    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that its placement test or the course itself uses.',
     later: ['Exponential and Logarithmic Functions', 'Trigonometry']},
   'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
     later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},

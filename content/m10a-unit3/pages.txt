@@ -643,7 +643,7 @@ A driver takes route A, B or C with probabilities $0.5$, $0.3$ and $0.2$. The pr
 = $0.529$
 ?? near(0.45/0.85,0.529)
 
-@@page 8 | Discrete and continuous data | 3.07 | | Probability distributions | NC
+@@page 8 | Discrete and continuous data | 3.07 | | Probability distributions | NC | mai
 Decide whether a variable is discrete or continuous, and what that means for its probabilities.
 @@mcq Definition
 Which variable is continuous?
@@ -731,7 +731,7 @@ A game costs $4$ dollars to play. You roll a fair die. A $6$ pays $12$ dollars, 
 = Discrete: $8$, $2$, $-4$
 ?? 12-4==8 and 6-4==2
 
-@@page 9 | The binomial distribution: exact probabilities | 3.08 | 3, 6, 8 | Probability distributions | C
+@@page 9 | The binomial distribution: exact probabilities | 3.08 | 3, 6, 8 | Probability distributions | C | mai
 Recognize a binomial situation, and find the probability of an exact number of successes.
 @@mcq Definition
 Which situation can be modeled by a binomial distribution?
@@ -834,7 +834,7 @@ $X \sim B(5, p)$ with $0 < p < 1$.
 = $p = 0.289$ or $p = 0.519$
 ?? near([nsolve(10*p**2*(1-p)**3-0.3,p,0.29),nsolve(10*p**2*(1-p)**3-0.3,p,0.52)],[0.289,0.519])
 
-@@page 10 | The binomial distribution: cumulative and applied | 3.08 | 9 | Probability distributions | C
+@@page 10 | The binomial distribution: cumulative and applied | 3.08 | 9 | Probability distributions | C | mai
 Find "at least" and "at most" probabilities, use the expected value, and solve for $n$.
 @@mcq First step
 $X \sim B(20, 0.3)$ and your calculator finds $P(X \le k)$. How do you find $P(X \ge 8)$?
@@ -930,7 +930,7 @@ A player scores a free throw with probability $0.7$.
 = $13$
 ?? 0.7**12>0.01>0.7**13
 
-@@page 11 | The normal distribution | 3.09 | 8 | Probability distributions | C
+@@page 11 | The normal distribution | 3.09 | 8 | Probability distributions | C | mai
 Find probabilities as areas under a normal curve.
 @@mcq Key idea
 $X$ is normally distributed with mean $50$. What is $P(X > 50)$?
@@ -1019,7 +1019,7 @@ The time a student takes to travel to school is normal with mean $32$ minutes an
 = For example, road work can cause delays on several days in a row
 ?? True
 
-@@page 12 | The inverse normal distribution | 3.09 | 11 | Probability distributions | C
+@@page 12 | The inverse normal distribution | 3.09 | 11 | Probability distributions | C | mai
 Find a value, a mean or a standard deviation from a given probability.
 @@mcq First step
 $X$ is normal, and you want the value $k$ with $P(X > k) = 0.1$. Your calculator uses the area on the **left**. Which area do you enter?
