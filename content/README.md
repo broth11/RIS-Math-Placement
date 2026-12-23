@@ -1,6 +1,6 @@
-# How to edit the Unit 1 content
+# How to edit the content
 
-Edit `unit1/pages.txt` (lessons and skill practice) or `unit1/set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds `docs/data/u1.js` and stops if a question breaks a rule.
+Each unit has a folder, `unit1/` or `unit2/`. Edit its `pages.txt` (lessons and skill practice) or `set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds `docs/data/u1.js` and `u2.js`, and stops if a question breaks a rule. In the "pages it uses" field, a plain number is a page of the same unit and `u1.4` is page 4 of Unit 1. To add a unit, make its folder, add its title to `UNITS` in `tools/build.py`, and add its data file to `docs/index.html`.
 
 | Line | Meaning |
 |---|---|

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Turn content/unit1/*.txt into docs/data/u1.js. Run: python3 tools/build.py
+"""Turn content/unitN/*.txt into docs/data/uN.js. Run: python3 tools/build.py
 The format is described in content/README.md. The build stops on any broken rule."""
 import json, random, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 errors = []
+UNITS = {1: "Solving Equations and Inequalities", 2: "Solving Quadratic, Root and Exponential Equations"}
 
 def err(where, msg):
     errors.append(f"{where}: {msg}")
@@ -94,14 +95,15 @@ def graph(head, body):
         g["items"].append(item)
     return gid, g
 
-def pages():
+def pages(unit):
     out, cur = [], None
-    for head, body in parse(ROOT / "content/unit1/pages.txt"):
+    pre = "" if unit == 1 else f"u{unit}-"    # unit 1 ids stay as they were: browsers have saved them
+    for head, body in parse(ROOT / f"content/unit{unit}/pages.txt"):
         kind, _, rest = head.partition(" ")
         if kind == "page":
             n, title, skills, uses, topic = [b.strip() for b in rest.split("|")]
             cur = {"n": int(n), "title": title, "skills": skills, "topic": topic,
-                   "uses": [int(x) for x in uses.split(",") if x.strip()], "goal": text(body),
+                   "uses": [int(x) if x.strip().isdigit() else x.strip() for x in uses.split(",") if x.strip()], "goal": text(body),
                    "blocks": [], "graphs": {}, "qs": []}
             out.append(cur)
         elif kind == "graph":
@@ -117,14 +119,14 @@ def pages():
                 "ans": next((l[2:].strip() for l in body if l.startswith("= ")), "")})
         elif kind == "mcq":
             i = sum(q["type"] == "mcq" for q in cur["qs"]) + 1
-            cur["qs"].append(mcq(rest, body, f"p{cur['n']}-m{i}"))
+            cur["qs"].append(mcq(rest, body, f"{pre}p{cur['n']}-m{i}"))
         elif kind == "frq":
             i = sum(q["type"] == "frq" for q in cur["qs"]) + 1
-            cur["qs"].append(frq(rest, body, f"p{cur['n']}-f{i}"))
+            cur["qs"].append(frq(rest, body, f"{pre}p{cur['n']}-f{i}"))
         else:
             err("pages.txt", f"unknown block @@{head}")
     for p in out:
-        if any(u >= p["n"] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
+        if any(isinstance(u, int) and u >= p["n"] for u in p["uses"]): err(f"page {p['n']}", "uses a later page")
         lv = [q["level"] for q in p["qs"] if q["type"] == "frq"]
         if lv != ["Basic", "On-level", "Advanced"]: err(f"page {p['n']}", f"FRQ levels are {lv}")
         if sum(q["type"] == "mcq" for q in p["qs"]) > 4: err(f"page {p['n']}", "more than 4 MCQs")
@@ -133,30 +135,35 @@ def pages():
                 if g not in p["graphs"]: err(f"page {p['n']}", f"no graph {g}")
     return out
 
-def unit_set():
+def unit_set(unit):
     qs = []
-    for head, body in parse(ROOT / "content/unit1/set.txt"):
+    pre = "" if unit == 1 else f"u{unit}-"
+    for head, body in parse(ROOT / f"content/unit{unit}/set.txt"):
         kind, _, rest = head.partition(" ")
         first, _, rest = rest.partition("|")
         uses = [int(x) for x in first.split(",")]
         i = sum(q["type"] == kind for q in qs) + 1
-        q = (mcq if kind == "mcq" else frq)(rest.strip(), body, f"s-{kind[0]}{i}")
+        q = (mcq if kind == "mcq" else frq)(rest.strip(), body, f"{pre}s-{kind[0]}{i}")
         q["pages"] = uses
         qs.append(q)
     return qs
 
-if __name__ == "__main__":
-    P, S = pages(), unit_set()
+def build(unit):
+    P, S = pages(unit), unit_set(unit)
     dollars = re.compile(r"(?<!\\)\$")
     for q in [q for p in P for q in p["qs"]] + S:
         for s in re.findall(r'"((?:[^"\\]|\\.)*)"', json.dumps(q, ensure_ascii=False)):
             if len(dollars.findall(s)) % 2: err(q["id"], f"odd number of $ in {s[:60]!r}")
     if errors:
         sys.exit("\n".join(errors))
-    data = {"id": "u1", "title": "Solving Equations and Inequalities", "pages": P, "set": S}
-    (ROOT / "docs/data/u1.js").write_text("window.UNITS=window.UNITS||{};\nwindow.UNITS.u1=" +
+    data = {"id": f"u{unit}", "title": UNITS[unit], "pages": P, "set": S}
+    (ROOT / f"docs/data/u{unit}.js").write_text(f"window.UNITS=window.UNITS||{{}};\nwindow.UNITS.u{unit}=" +
         json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     allq = [q for p in P for q in p["qs"]]
     c = lambda L, t: sum(q["type"] == t for q in L)
-    print(f"{len(P)} pages, {c(allq,'mcq')} MCQs, {c(allq,'frq')} FRQs; "
+    print(f"Unit {unit}: {len(P)} pages, {c(allq,'mcq')} MCQs, {c(allq,'frq')} FRQs; "
           f"set: {c(S,'mcq')} MCQs, {c(S,'frq')} FRQs, {sum(q['marks'] for q in S)} marks")
+
+if __name__ == "__main__":
+    for unit in UNITS:
+        build(unit)

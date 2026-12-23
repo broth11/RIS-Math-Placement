@@ -8,6 +8,9 @@
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--ui);overflow-x:clip}
 a{color:var(--accent);text-underline-offset:3px}
+/* Firefox's "Always underline links" setting overrides text-decoration:none, so for links styled
+   as cards or buttons the underline is also moved far off the page. */
+a.brand,a.btn,a.cls,a.pg{text-underline-offset:-100000px}
 button,input,select{font:inherit;color:inherit}
 button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 16px;background:var(--surface);color:var(--ink);cursor:pointer;font-weight:600;font-size:15px;text-decoration:none}
 button:hover:not(:disabled),.btn:hover{border-color:var(--accent)}

@@ -1,0 +1,244 @@
+@@mcq 1,2 | Common mistake
+Which is equal to $(2x - 1)^2 - (x^2 - 4x)$?
+* $3x^2 + 1$ :: Expanding gives $4x^2 - 4x + 1$, and subtracting $x^2 - 4x$ removes the $x$-terms.
+- $3x^2 - 8x + 1$ :: Subtracting $-4x$ adds $4x$.
+- $3x^2 - 1$ :: The square of $-1$ is $+1$.
+- $5x^2 - 8x + 1$ :: The second bracket is subtracted.
+>> $4x^2 - 4x + 1 - x^2 + 4x$ || Expand, then change both signs.
+@@mcq 3 | Key idea
+The graph of $y = x(x - 6)$ crosses the $x$-axis at which points?
+* $x = 0$ and $x = 6$ :: Each factor gives one crossing.
+- $x = 6$ only :: The factor $x$ gives $x = 0$.
+- $x = 0$ and $x = -6$ :: $x - 6 = 0$ gives $+6$.
+- $x = 3$ :: That is halfway between them, where the lowest point is.
+>> $x = 0$ or $x - 6 = 0$ || Zero-product property.
+@@mcq 6,7 | Conclusion
+Which expression can be factored the furthest?
+* $x^4 - 1$ :: It becomes $(x-1)(x+1)(x^2+1)$, which has three factors.
+- $x^2 + 4$ :: It does not factor over the reals.
+- $x^2 - 9$ :: It gives two factors.
+- $x^2 + 2x + 1$ :: It gives a repeated factor, two in total.
+>> $x^4 - 1 = (x^2 - 1)(x^2 + 1)$ || Then factor $x^2 - 1$.
+@@mcq 9,10 | First step
+Which method is quickest for $(x - 7)^2 = 12$?
+* Take square roots of both sides :: The square is already isolated.
+- Expand, then factor :: The result does not factor with integers.
+- Cross multiply :: There is no proportion.
+- Divide by $x$ :: That loses structure and does not isolate $x$.
+>> $x = 7 \pm 2\sqrt{3}$ || Then add 7.
+@@mcq 10,12 | Key idea
+A quadratic equation has a discriminant of $-16$. What are its solutions like?
+* Two complex conjugates :: A negative discriminant gives $\pm$ an imaginary part.
+- Two real numbers :: That needs a positive discriminant.
+- One real number :: That needs zero.
+- Two real numbers, one negative :: There are no real solutions at all.
+>> $\sqrt{-16} = 4i$ || So the answers involve $i$.
+@@mcq 11 | Common mistake
+What is $\sqrt{-4}\cdot\sqrt{-25}$?
+* $-10$ :: $(2i)(5i) = 10i^2 = -10$.
+- $10$ :: You cannot multiply under the roots first when both numbers are negative.
+- $10i$ :: The two $i$ factors make $i^2$.
+- $-10i$ :: $i^2$ is a real number.
+>> $(2i)(5i) = -10$ || Take out $i$ first.
+@@mcq 13 | Conclusion
+Solving $\sqrt{x + 6} = x$ by squaring gives $x = 3$ and $x = -2$. Which is correct?
+* Only $x = 3$ :: $x = -2$ gives $2$ on the left and $-2$ on the right.
+- Only $x = -2$ :: $x = -2$ fails the check.
+- Both :: The check removes one.
+- Neither :: $x = 3$ works.
+>> $\sqrt{9} = 3$ || Check each value.
+@@mcq 14,15 | Definition
+Which is equal to $\sqrt[3]{x}\cdot x^{-1}$?
+* $x^{-2/3}$ :: $\tfrac13 - 1 = -\tfrac23$.
+- $x^{-1/3}$ :: Add the exponents $\tfrac13$ and $-1$.
+- $x^{4/3}$ :: The second exponent is negative.
+- $x^{-1/9}$ :: Exponents add when you multiply powers.
+>> $x^{1/3 - 1}$ || Add the exponents.
+@@mcq 16 | First step
+To solve $4^{x} = 8$, what should you write first?
+* $2^{2x} = 2^3$ :: Both sides become powers of 2.
+- $x = 2$ :: $4^2 = 16$.
+- $4x = 8$ :: That treats an exponent as a multiplier.
+- $4^x = 4^2$ :: $4^2$ is $16$, not $8$.
+>> $x = \tfrac32$ || Match the exponents.
+@@mcq 8 | Common mistake
+Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
+* $x = 2$ only :: $x = -2$ makes the denominator zero.
+- $x = \pm 2$ :: One of these is not allowed.
+- $x = -2$ only :: That value must be rejected.
+- $x = 4$ :: $x^2 = 4$, not $x = 4$.
+>> $x^2 = 4$, $x \ne -2$ || So only $x = 2$.
+@@frq 1 | On-level | Combine polynomials
+(a) [3] Simplify $(5x^3 - x^2 + 2) - (2x^3 + 4x^2 - 3x)$.
+>> $5x^3 - x^2 + 2 - 2x^3 - 4x^2 + 3x$ || Change every sign in the second bracket. || 2
+>> $3x^3 - 5x^2 + 3x + 2$ || Combine like terms. || 1
+= $3x^3 - 5x^2 + 3x + 2$
+@@frq 2 | On-level | Expand
+(a) [3] Expand and simplify $(x - 2)(x^2 + 2x + 4)$.
+>> $x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$ || Six products. || 2
+>> $x^3 - 8$ || Combine. || 1
+= $x^3 - 8$
+@@frq 3 | On-level | Solve with a common factor
+(a) [3] Solve $3x^2 = 24x$.
+>> $3x^2 - 24x = 0$ || Make one side zero. || 1
+>> $3x(x - 8) = 0$ || Factor. || 1
+>> $x = 0$ or $x = 8$ || Solve. || 1
+= $x = 0$ or $x = 8$
+@@frq 4 | On-level | Solve by factoring
+(a) [3] Solve $x^2 - 2x - 35 = 0$.
+>> $-7$ and $5$ || Product $-35$, sum $-2$. || 1
+>> $(x - 7)(x + 5) = 0$ || Factor. || 1
+>> $x = 7$ or $x = -5$ || Solve. || 1
+= $x = 7$ or $x = -5$
+@@frq 5 | On-level | Split the middle term
+(a) [4] Solve $3x^2 + 10x - 8 = 0$.
+>> $ac = -24$: $12$ and $-2$ || Find the pair. || 1
+>> $3x(x + 4) - 2(x + 4) = 0$ || Split and group. || 1
+>> $(x + 4)(3x - 2) = 0$ || Factor. || 1
+>> $x = -4$ or $x = \tfrac23$ || Solve. || 1
+= $x = -4$ or $x = \tfrac{2}{3}$
+@@frq 6 | Basic | Square patterns
+(a) [2] Factor $81 - 4x^2$.
+>> $9^2 - (2x)^2$ || Write as squares. || 1
+>> $(9 - 2x)(9 + 2x)$ || Apply. || 1
+= $(9 - 2x)(9 + 2x)$
+(b) [2] Factor $x^2 - 18x + 81$.
+>> $2 \cdot x \cdot 9 = 18x$ || Check the middle term. || 1
+>> $(x - 9)^2$ || Square of a difference. || 1
+= $(x - 9)^2$
+@@frq 7 | On-level | Factor completely
+(a) [4] Factor $4x^3 - 4x^2 - 24x$ completely.
+>> $4x(x^2 - x - 6)$ || GCF. || 2
+>> $4x(x - 3)(x + 2)$ || Factor the trinomial. || 2
+= $4x(x - 3)(x + 2)$
+@@frq 8 | On-level | Proportion
+(a) [4] Solve $\dfrac{x}{x + 3} = \dfrac{4}{x}$.
+>> $x^2 = 4(x + 3)$ || Cross multiply. || 1
+>> $x^2 - 4x - 12 = 0$ || Make one side zero. || 1
+>> $(x - 6)(x + 2) = 0$ || Factor. || 1
+>> $x = 6$ or $x = -2$ || Neither makes a denominator zero. || 1
+= $x = 6$ or $x = -2$
+@@frq 9 | On-level | Complete the square
+(a) [4] Solve $x^2 + 10x + 7 = 0$ by completing the square.
+>> $x^2 + 10x = -7$ || Move the constant. || 1
+>> $(x + 5)^2 = 18$ || Add 25 to both sides. || 2
+>> $x = -5 \pm 3\sqrt{2}$ || Take roots and simplify. || 1
+= $x = -5 \pm 3\sqrt{2}$
+@@frq 10 | On-level | Quadratic formula
+(a) [4] Solve $2x^2 + 3x - 1 = 0$.
+>> $x = \dfrac{-3 \pm \sqrt{9 + 8}}{4}$ || Substitute. || 3
+>> $x = \dfrac{-3 \pm \sqrt{17}}{4}$ || Simplify. || 1
+= $x = \dfrac{-3 \pm \sqrt{17}}{4}$
+@@frq 11 | On-level | Complex arithmetic
+(a) [3] Simplify $(2 - 3i)(5 + i)$.
+>> $10 + 2i - 15i - 3i^2$ || Four products. || 1
+>> $-3i^2 = 3$ || Use $i^2 = -1$. || 1
+>> $13 - 13i$ || Combine. || 1
+= $13 - 13i$
+@@frq 12 | On-level | Complex solutions
+(a) [4] Solve $x^2 - 2x + 10 = 0$.
+>> $x = \dfrac{2 \pm \sqrt{4 - 40}}{2}$ || Substitute. || 2
+>> $x = \dfrac{2 \pm 6i}{2}$ || $\sqrt{-36} = 6i$. || 1
+>> $x = 1 \pm 3i$ || Divide both parts. || 1
+= $x = 1 \pm 3i$
+@@frq 13 | Advanced | Root equation
+(a) [4] Solve $\sqrt{3x + 10} = x + 2$.
+>> $3x + 10 = x^2 + 4x + 4$ || Square both sides. || 1
+>> $(x + 3)(x - 2) = 0$ || Rearrange and factor. || 1
+>> $x = 2$ works: $\sqrt{16} = 4$ || Check. || 1
+>> $x = -3$ is rejected: $x + 2 < 0$ || Check. || 1
+= $x = 2$
+@@frq 14 | On-level | Exponent rules
+(a) [3] Simplify $\dfrac{(4a^{3}b^{-2})^2}{8a^{-1}b}$ with positive exponents.
+>> $16a^6b^{-4}$ on top || Square every factor. || 1
+>> $2a^7b^{-5}$ || Divide. || 1
+>> $\dfrac{2a^7}{b^5}$ || Positive exponents. || 1
+= $\dfrac{2a^7}{b^5}$
+@@frq 15 | On-level | Rational exponents
+(a) [3] Evaluate $8^{4/3} - 9^{-1/2}$.
+>> $8^{4/3} = 2^4 = 16$ || Root then power. || 1
+>> $9^{-1/2} = \tfrac13$ || Reciprocal of the root. || 1
+>> $16 - \tfrac13 = \tfrac{47}{3}$ || Subtract. || 1
+= $\dfrac{47}{3}$
+@@frq 16 | Advanced | Exponential equation
+(a) [4] Solve $27^{x+1} = 9^{2x - 1}$.
+>> $3^{3x + 3} = 3^{4x - 2}$ || Base 3 on both sides. || 2
+>> $3x + 3 = 4x - 2$ || Match the exponents. || 1
+>> $x = 5$ || Solve. || 1
+= $x = 5$
+@@frq 2,4,10 | Multistage | A garden path
+A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way around it.
+(a) [2] Write an expression for the total area of the garden and path.
+>> $(8 + 2x)(6 + 2x)$ || The path adds $x$ on both sides. || 2
+= $(8 + 2x)(6 + 2x)$
+(b) [2] The path alone has an area of $72$ m². Show that $x^2 + 7x - 18 = 0$.
+>> $4x^2 + 28x + 48 - 48 = 72$ || Total minus garden. || 1
+>> $4x^2 + 28x - 72 = 0$, then divide by 4 || Simplify. || 1
+= $x^2 + 7x - 18 = 0$
+(c) [2] Find the width of the path.
+>> $(x + 9)(x - 2) = 0$ || Factor. || 1
+>> $x = 2$ || A width is positive. || 1
+= $2$ m
+(d) [2] Find the perimeter of the outer edge of the path.
+>> Outer size $12$ by $10$ || $8 + 4$ and $6 + 4$. || 1
+>> $2(12 + 10) = 44$ || Add the sides. || 1
+= $44$ m
+@@frq 3,9,10 | Multistage | A fountain
+Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distance $x$ meters.
+(a) [2] At what distance does the water land?
+>> $-(x - 5)(x + 1) = 0$ || Set $h = 0$ and factor. || 1
+>> $x = 5$ || The negative value is behind the nozzle. || 1
+= $5$ m
+(b) [3] Complete the square to find the greatest height.
+>> $h = -(x^2 - 4x) + 5$ || Factor out the minus sign. || 1
+>> $h = -(x - 2)^2 + 9$ || Complete the square. || 1
+>> Greatest height $9$ m at $x = 2$ || The square is never negative. || 1
+= $9$ m
+(c) [3] A sign is $8$ m high. At which distances is the water exactly at $8$ m?
+>> $-x^2 + 4x - 3 = 0$ || Set $h = 8$. || 1
+>> $(x - 1)(x - 3) = 0$ || Multiply by $-1$ and factor. || 1
+>> $x = 1$ and $x = 3$ || Both are valid. || 1
+= At $1$ m and $3$ m
+(d) [2] Can the water ever reach $10$ m? Explain using your answer to (b).
+>> The greatest height is $9$ m || From part (b). || 1
+>> $10 > 9$, so it cannot || The equation would have no real solution. || 1
+= No
+@@frq 11,12,13 | Multistage | Real or not
+Consider $x^2 - 4x + k = 0$.
+(a) [2] Solve it when $k = 3$.
+>> $(x - 1)(x - 3) = 0$ || Factor. || 1
+>> $x = 1$ or $x = 3$ || Solve. || 1
+= $x = 1$ or $x = 3$
+(b) [3] Solve it when $k = 8$.
+>> $x = \dfrac{4 \pm \sqrt{16 - 32}}{2}$ || Formula. || 1
+>> $x = \dfrac{4 \pm 4i}{2}$ || $\sqrt{-16} = 4i$. || 1
+>> $x = 2 \pm 2i$ || Divide both parts. || 1
+= $x = 2 \pm 2i$
+(c) [2] For which values of $k$ are the solutions not real?
+>> $16 - 4k < 0$ || The discriminant is negative. || 1
+>> $k > 4$ || Solve and flip the sign. || 1
+= $k > 4$
+(d) [3] Solve $\sqrt{x} = x - 6$.
+>> $x = x^2 - 12x + 36$ || Square. || 1
+>> $(x - 9)(x - 4) = 0$ || Rearrange and factor. || 1
+>> $x = 9$; reject $x = 4$ || $4 - 6$ is negative. || 1
+= $x = 9$
+@@frq 14,15,16 | Multistage | A growing colony
+A colony of bacteria has $N = 50 \cdot 2^{t/3}$ cells after $t$ hours.
+(a) [2] How many cells are there after $12$ hours?
+>> $2^{12/3} = 2^4$ || Simplify the exponent. || 1
+>> $50 \cdot 16 = 800$ || Multiply. || 1
+= $800$
+(b) [3] When are there $1600$ cells?
+>> $2^{t/3} = 32$ || Divide by 50. || 1
+>> $2^{t/3} = 2^5$ || Same base. || 1
+>> $t = 15$ || Match and solve. || 1
+= After $15$ hours
+(c) [2] Write $2^{t/3}$ with a cube root.
+>> $2^{t/3} = \sqrt[3]{2^t}$ || The denominator is the root. || 2
+= $\sqrt[3]{2^t}$
+(d) [3] A second colony has $M = 200 \cdot 2^{t/6}$ cells. When are the two equal?
+>> $50 \cdot 2^{t/3} = 200 \cdot 2^{t/6}$ || Set them equal. || 1
+>> $2^{t/3} = 2^{2 + t/6}$ || Divide by 50 and write 4 as $2^2$. || 1
+>> $t = 12$ || $\tfrac{t}{3} = 2 + \tfrac{t}{6}$. || 1
+= After $12$ hours
