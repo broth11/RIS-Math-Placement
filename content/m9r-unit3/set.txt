@@ -98,7 +98,7 @@ Say how many solutions each system has, and if it is consistent.
 >> Infinitely many solutions; consistent || Both equations give the same line. || A1
 = Infinitely many, consistent
 ?? expand(-3*(x+5*y-4)-(-3*x-15*y+12))==0
-@@frq 5 | On-level | Two trains of thought
+@@frq 5 | On-level | Theater seats
 A theater has $420$ seats. A seat at the front costs $250$ baht and a seat at the back costs $150$ baht. A full theater earns $77\,000$ baht.
 (a) [2] Write a system of equations.
 >> $f + b = 420$ || Let $f$ and $b$ be the numbers of front and back seats. || A1
