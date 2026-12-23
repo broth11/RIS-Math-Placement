@@ -6,21 +6,26 @@ Which expression is a polynomial?
 - $x^3 + \dfrac{4}{x}$ :: $\tfrac4x = 4x^{-1}$ has a negative exponent.
 - $5\sqrt{x} - 2$ :: $\sqrt{x} = x^{1/2}$ has a fractional exponent.
 - $3^x + x^2$ :: The variable is in an exponent.
->> Every exponent of $x$ is $0, 1, 2, \ldots$ || Check the exponents, not the coefficients.
+>> $\tfrac12 x^4 - \sqrt3\,x^1 + 7x^0$ || Write the exponent of every term. They are $4$, $1$ and $0$.
+>> Every exponent is $0, 1, 2, \ldots$ || This is the test for a polynomial. The coefficients can be any real numbers.
 @@mcq Key idea
 Which describes the end behavior of $f(x) = -2x^5 + 9x^4 - 1$?
 * As $x \to \infty$, $f(x) \to -\infty$. As $x \to -\infty$, $f(x) \to \infty$ :: The degree is odd and the leading coefficient is negative.
 - As $x \to \infty$, $f(x) \to \infty$. As $x \to -\infty$, $f(x) \to -\infty$ :: This is for a positive leading coefficient.
 - As $x \to \pm\infty$, $f(x) \to -\infty$ :: Both ends match only when the degree is even.
 - As $x \to \pm\infty$, $f(x) \to \infty$ :: The degree is $5$, not $4$.
->> $-2x^5$ controls both ends || Far from $0$, the highest power is much larger than the rest.
+>> $-2x^5$ controls both ends || Far from $0$, the highest power is much larger than the other terms.
+>> $x \to \infty$: $\; x^5 \to \infty$, so $-2x^5 \to -\infty$ || Check the right end. The negative coefficient changes the sign.
+>> $x \to -\infty$: $\; x^5 \to -\infty$, so $-2x^5 \to \infty$ || Check the left end. An odd power of a negative number is negative.
 @@mcq Common mistake
 What are the degree and the leading coefficient of $g(x) = (3 - x)(2x + 1)^2$?
 * Degree $3$, leading coefficient $-4$ :: The leading term is $(-x)(2x)^2 = -4x^3$.
 - Degree $3$, leading coefficient $4$ :: The first factor contributes $-x$.
 - Degree $3$, leading coefficient $-2$ :: The $2x$ is squared, which gives $4x^2$.
 - Degree $2$, leading coefficient $4$ :: The first factor adds one more $x$.
->> $(-x) \cdot (2x)^2 = -4x^3$ || Multiply the leading terms of the factors.
+>> $(3 - x)$ has leading term $-x$, and $(2x + 1)^2$ has leading term $(2x)^2 = 4x^2$ || Find the leading term of each factor.
+>> $(-x)(4x^2) = -4x^3$ || Multiply them. The other products have lower powers.
+>> Degree $3$, leading coefficient $-4$ || Read the exponent and the coefficient.
 ?? Poly((3-x)*(2*x+1)**2,x).LC()==-4 and degree((3-x)*(2*x+1)**2,x)==3
 @@mcq Conclusion
 The graph of a polynomial $f$ goes up at both ends. What must be true?
@@ -28,51 +33,52 @@ The graph of a polynomial $f$ goes up at both ends. What must be true?
 - The degree is $2$ :: Degree $4$, $6$ and so on can also go up at both ends.
 - $f(x)$ is never negative :: The graph can go below the axis in the middle.
 - The constant term is positive :: The constant term gives only the $y$-intercept.
->> Compare $x^2$, $x^4$, $x^6$ || All of them rise at both ends.
+>> Both ends go the same way, so the degree is even || Even powers are positive for positive and negative $x$. Compare $y = x^2$ and $y = x^4$.
+>> Both ends go up, so the leading coefficient is positive || A negative coefficient would turn both ends down.
 @@frq Basic | Read the polynomial
 Let $f(x) = 4x - 3x^4 + x^2 - 8$.
 (a) [2] State the degree and the leading coefficient.
->> $-3x^4 + x^2 + 4x - 8$ || Write it in standard form. || 1
->> Degree $4$, leading coefficient $-3$ || Read the first term. || 1
+>> $f(x) = -3x^4 + x^2 + 4x - 8$ || Write the terms in order, from the highest power to the lowest. || M1
+>> Degree $4$, leading coefficient $-3$ || Read the exponent and the coefficient of the first term. || A1
 = Degree $4$, leading coefficient $-3$
 ?? Poly(4*x-3*x**4+x**2-8,x).LC()==-3
 (b) [2] Describe the end behavior.
->> The degree is even, so both ends go the same way || Even powers are positive on both sides. || 1
->> $f(x) \to -\infty$ as $x \to \pm\infty$ || The leading coefficient is negative. || 1
+>> The degree, $4$, is even, so both ends go the same way || The leading term $-3x^4$ controls the ends. || R1
+>> $f(x) \to -\infty$ as $x \to \infty$ and as $x \to -\infty$ || $x^4$ is positive at both ends, and the coefficient $-3$ makes it negative. || A1
 = $f(x) \to -\infty$ at both ends
 ?? limit(4*x-3*x**4+x**2-8,x,oo)==-oo and limit(4*x-3*x**4+x**2-8,x,-oo)==-oo
 @@frq On-level | From factored form
 Let $g(x) = -2(x - 1)(x + 4)^2$.
 (a) [2] Find the degree and the leading term without expanding completely.
->> $-2 \cdot x \cdot x^2$ || Multiply the leading terms of the factors. || 1
->> $-2x^3$, so the degree is $3$ || Add the exponents. || 1
+>> $(-2) \cdot x \cdot x^2$ || Multiply the constant by the leading term of each factor. $(x + 4)^2$ has leading term $x^2$. || M1
+>> $-2x^3$, so the degree is $3$ || Add the exponents: $1 + 2 = 3$. || A1
 = Degree $3$, leading term $-2x^3$
 ?? Poly(-2*(x-1)*(x+4)**2,x).LC()==-2
 (b) [1] Find the $y$-intercept.
->> $-2(-1)(16) = 32$ || Substitute $x = 0$. || 1
+>> $g(0) = -2(0 - 1)(0 + 4)^2 = -2(-1)(16) = 32$ || The $y$-intercept is where $x = 0$. || A1
 = $32$
 ?? (-2*(x-1)*(x+4)**2).subs(x,0)==32
 (c) [2] Describe the end behavior.
->> $g(x) \to -\infty$ as $x \to \infty$ || Negative leading coefficient. || 1
->> $g(x) \to \infty$ as $x \to -\infty$ || The degree is odd, so the ends are opposite. || 1
+>> $x \to \infty$: $\; -2x^3 \to -\infty$ || Use the leading term. The coefficient is negative, so the right end goes down. || A1
+>> $x \to -\infty$: $\; -2x^3 \to \infty$ || The degree is odd, so the left end goes the opposite way. || A1
 = Up on the left, down on the right
 ?? limit(-2*(x-1)*(x+4)**2,x,oo)==-oo and limit(-2*(x-1)*(x+4)**2,x,-oo)==oo
 @@frq Advanced | Conditions on a constant
 Let $h(x) = (k - 3)x^4 + (k^2 - 9)x^3 + 5x - 1$, where $k$ is a constant.
 (a) [2] For which values of $k$ does the graph go down at both ends?
->> $k - 3 < 0$ || The degree is $4$, so the sign of $k - 3$ decides. || 1
->> $k < 3$ || Solve. || 1
+>> Leading term $(k - 3)x^4$, with $k - 3 < 0$ || The degree is even. Both ends go down when the leading coefficient is negative. || M1
+>> $k < 3$ || Add $3$ to both sides. || A1
 = $k < 3$
 ?? True
 (b) [2] Find the degree of $h$ when $k = 3$.
->> $0x^4 + 0x^3 + 5x - 1$ || Both coefficients become $0$. || 1
->> Degree $1$ || The graph is a line. || 1
+>> $h(x) = (3 - 3)x^4 + (3^2 - 9)x^3 + 5x - 1 = 0x^4 + 0x^3 + 5x - 1$ || Substitute $k = 3$ into every coefficient. || M1
+>> $h(x) = 5x - 1$, so the degree is $1$ || The highest power that is left is $x^1$. || A1
 = $1$
 ?? 3-3==0 and 3**2-9==0
 (c) [3] For another value of $k$ there is no $x^3$ term, but $h$ still has degree $4$. Find $k$ and describe the end behavior.
->> $k^2 - 9 = 0$ gives $k = \pm3$ || The $x^3$ coefficient must be $0$. || 1
->> $k = -3$ || $k = 3$ also removes the $x^4$ term. || 1
->> $-6x^4$ leads, so $h(x) \to -\infty$ at both ends || Even degree, negative coefficient. || 1
+>> $k^2 - 9 = 0$, so $k = \pm 3$ || There is no $x^3$ term when its coefficient is $0$. || M1
+>> $k = -3$ || Reject $k = 3$, because $k - 3 = 0$ would remove the $x^4$ term too. || A1
+>> $h(x) = -6x^4 + 5x - 1$, so $h(x) \to -\infty$ at both ends || Substitute $k = -3$. The degree is even and the leading coefficient is negative. || A1
 = $k = -3$, down at both ends
 ?? solve(k**2-9,k)==[-3,3]
 
@@ -84,14 +90,16 @@ How many products do you write when you expand $(x^2 - 2x + 3)(x^3 + x - 4)$, be
 - $6$ :: The numbers of terms are multiplied, not added.
 - $3$ :: Every term must multiply every term, not only its partner.
 - $5$ :: This is the degree of the product, not the number of products.
->> $3 \times 3 = 9$ || A grid with three rows and three columns keeps track of them.
+>> $x^2(x^3 + x - 4) - 2x(x^3 + x - 4) + 3(x^3 + x - 4)$ || Each term of the first bracket multiplies the whole second bracket.
+>> $3 \times 3 = 9$ products || There are $3$ brackets with $3$ products in each.
 @@mcq Common mistake
 Which is equal to $(x^3 - 2x) - (4x^3 - 5x + 1)$?
 * $-3x^3 + 3x - 1$ :: All three signs in the second bracket change.
 - $-3x^3 - 7x + 1$ :: Only the first sign was changed.
 - $-3x^3 + 3x + 1$ :: The $+1$ is subtracted too.
 - $-3x^6 + 3x^2 - 1$ :: Exponents do not change when you add or subtract.
->> $x^3 - 2x - 4x^3 + 5x - 1$ || Then combine like terms.
+>> $x^3 - 2x - 4x^3 + 5x - 1$ || The minus sign changes the sign of every term in the second bracket.
+>> $(1 - 4)x^3 + (-2 + 5)x - 1 = -3x^3 + 3x - 1$ || Combine like terms.
 ?? expand((x**3-2*x)-(4*x**3-5*x+1))==-3*x**3+3*x-1
 @@mcq Key idea
 $P$ has degree $3$ and $Q$ has degree $4$. What is the degree of $P(x) \cdot Q(x)$?
@@ -99,54 +107,59 @@ $P$ has degree $3$ and $Q$ has degree $4$. What is the degree of $P(x) \cdot Q(x
 - $12$ :: Exponents add when you multiply powers.
 - $4$ :: This is the degree of $P + Q$.
 - It depends on the coefficients :: The product of two nonzero leading coefficients is never $0$.
->> $x^3 \cdot x^4 = x^7$ || No other product has a power this high.
+>> $P(x) = ax^3 + \cdots$ and $Q(x) = bx^4 + \cdots$ || Write the leading terms, with $a \ne 0$ and $b \ne 0$.
+>> $ax^3 \cdot bx^4 = abx^{3 + 4} = abx^7$ || Exponents add when you multiply. No other product has a power this high.
 @@mcq Conclusion
 In the expansion of $(x + 2)(x^2 + kx - 5)$ there is no $x^2$ term. What is $k$?
 * $-2$ :: The $x^2$ terms are $kx^2 + 2x^2$, so $k + 2 = 0$.
 - $2$ :: $k + 2$ must be $0$.
 - $0$ :: The factor $2$ also makes an $x^2$ term.
 - $\tfrac52$ :: This removes the $x$ term, $(2k - 5)x$.
->> $(k + 2)x^2 = 0x^2$ || Collect only the terms you need.
+>> $x \cdot kx = kx^2$ and $2 \cdot x^2 = 2x^2$ || Find only the products that make $x^2$.
+>> $(k + 2)x^2$ || Combine them.
+>> $k + 2 = 0$, so $k = -2$ || There is no $x^2$ term when its coefficient is $0$.
 @@frq Basic | Expand
 (a) [3] Expand and simplify $(x - 3)(x^2 + 4x - 2)$.
->> $x^3 + 4x^2 - 2x$ || Multiply by $x$. || 1
->> $-3x^2 - 12x + 6$ || Multiply by $-3$. || 1
->> $x^3 + x^2 - 14x + 6$ || Combine like terms. || 1
+>> $x(x^2 + 4x - 2) - 3(x^2 + 4x - 2)$ || Multiply the second bracket by each term of the first. || M1
+>> $= x^3 + 4x^2 - 2x - 3x^2 - 12x + 6$ || Write all $6$ products. Watch the sign: $-3 \times (-2) = 6$. || A1
+>> $= x^3 + x^2 - 14x + 6$ || Combine $4x^2 - 3x^2$ and $-2x - 12x$. || A1
 = $x^3 + x^2 - 14x + 6$
 ?? expand((x-3)*(x**2+4*x-2))==x**3+x**2-14*x+6
 (b) [2] Simplify $(2x^4 - x^2 + 6) - (x^4 + 3x^3 - x^2)$.
->> $2x^4 - x^2 + 6 - x^4 - 3x^3 + x^2$ || Change every sign in the second bracket. || 1
->> $x^4 - 3x^3 + 6$ || The $x^2$ terms cancel. || 1
+>> $2x^4 - x^2 + 6 - x^4 - 3x^3 + x^2$ || Change the sign of every term in the second bracket. || M1
+>> $= x^4 - 3x^3 + 6$ || Combine $2x^4 - x^4$. The $x^2$ terms cancel. || A1
 = $x^4 - 3x^3 + 6$
 ?? expand((2*x**4-x**2+6)-(x**4+3*x**3-x**2))==x**4-3*x**3+6
 @@frq On-level | Two operations
 Let $P(x) = 2x^2 - x + 3$ and $Q(x) = x^2 + 2x - 1$.
 (a) [3] Find $P(x) \cdot Q(x)$.
->> $2x^4 + 4x^3 - 2x^2$ and $-x^3 - 2x^2 + x$ || Multiply by $2x^2$ and by $-x$. || 1
->> $3x^2 + 6x - 3$ || Multiply by $3$. || 1
->> $2x^4 + 3x^3 - x^2 + 7x - 3$ || Combine. || 1
+>> $(2x^2 - x + 3)(x^2 + 2x - 1)$ || Write the product, then multiply the second bracket by each term of the first. || M1
+>> $= 2x^4 + 4x^3 - 2x^2 - x^3 - 2x^2 + x + 3x^2 + 6x - 3$ || Write all $9$ products. || A1
+>> $= 2x^4 + 3x^3 - x^2 + 7x - 3$ || Combine like terms: $4 - 1 = 3$, $\; -2 - 2 + 3 = -1$ and $1 + 6 = 7$. || A1
 = $2x^4 + 3x^3 - x^2 + 7x - 3$
 ?? expand((2*x**2-x+3)*(x**2+2*x-1))==2*x**4+3*x**3-x**2+7*x-3
 (b) [3] Find $[Q(x)]^2 - P(x)$.
->> $x^4 + 4x^3 + 2x^2 - 4x + 1$ || Square $Q$ by multiplying it by itself. || 2
->> $x^4 + 4x^3 - 3x + (1 - 3) = x^4 + 4x^3 - 3x - 2$ || Subtract every term of $P$. || 1
+>> $(x^2 + 2x - 1)(x^2 + 2x - 1) = x^4 + 2x^3 - x^2 + 2x^3 + 4x^2 - 2x - x^2 - 2x + 1$ || To square $Q$, multiply it by itself. || M1
+>> $[Q(x)]^2 = x^4 + 4x^3 + 2x^2 - 4x + 1$ || Combine like terms. || A1
+>> $x^4 + 4x^3 + 2x^2 - 4x + 1 - 2x^2 + x - 3 = x^4 + 4x^3 - 3x - 2$ || Subtract every term of $P$, then combine. || A1
 = $x^4 + 4x^3 - 3x - 2$
 ?? expand((x**2+2*x-1)**2-(2*x**2-x+3))==x**4+4*x**3-3*x-2
 @@frq Advanced | An open box
 Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. The sides are folded up to make an open box.
 (a) [3] Write the volume $V(x)$ in standard form.
->> $V = x(30 - 2x)(20 - 2x)$ || Two squares are cut from each length. || 1
->> $(30 - 2x)(20 - 2x) = 600 - 100x + 4x^2$ || Expand the base area. || 1
->> $V(x) = 4x^3 - 100x^2 + 600x$ || Multiply by the height $x$. || 1
+>> $V = $ length $\times$ width $\times$ height $= x(30 - 2x)(20 - 2x)$ || A square is cut from both ends of each side, so each length loses $2x$. The height is $x$. || M1
+>> $(30 - 2x)(20 - 2x) = 600 - 60x - 40x + 4x^2 = 600 - 100x + 4x^2$ || Expand the area of the base. || A1
+>> $V(x) = 4x^3 - 100x^2 + 600x$ || Multiply by $x$, and write the powers in order. || A1
 = $V(x) = 4x^3 - 100x^2 + 600x$
 ?? expand(x*(30-2*x)*(20-2*x))==4*x**3-100*x**2+600*x
 (b) [2] Write the area of card that remains as a polynomial.
->> $600 - 4x^2$ || Four squares are removed from the whole card. || 2
+>> $30 \times 20 - 4 \times x^2$ || Subtract the four squares from the area of the card. || M1
+>> $600 - 4x^2$ || Multiply. || A1
 = $600 - 4x^2$
 ?? 30*20==600
 (c) [2] State the domain of $V$ in this context.
->> $20 - 2x > 0$ || Every length must be positive. The shorter side gives the limit. || 1
->> $0 < x < 10$ || Combine with $x > 0$. || 1
+>> $x > 0$, $\; 30 - 2x > 0$ and $20 - 2x > 0$ || Every length of the box must be positive. || M1
+>> $x < 15$ and $x < 10$, so $0 < x < 10$ || All conditions must be true, so the smaller limit is the one that counts. || A1
 = $0 < x < 10$
 ?? solve(20-2*x,x)==[10]
 
@@ -158,14 +171,18 @@ Which row of Pascal's triangle gives the coefficients of $(a + b)^4$?
 - $1, 3, 3, 1$ :: These are for $(a + b)^3$.
 - $1, 5, 10, 10, 5, 1$ :: These are for $(a + b)^5$.
 - $1, 4, 4, 1$ :: Each inner number is the sum of the two above it: $3 + 3 = 6$.
->> $1, \; 1+3, \; 3+3, \; 3+1, \; 1$ || Build it from the row for $n = 3$.
+>> $n = 3$: $\; 1, 3, 3, 1$ || Start from a row you know.
+>> $1, \; 1 + 3, \; 3 + 3, \; 3 + 1, \; 1$ || Each number is the sum of the two above it.
+>> $1, 4, 6, 4, 1$ || There are $5$ terms in $(a + b)^4$, and the second number is $4$.
 @@mcq Common mistake
 What is the $x^3$ term of $(2x + 1)^4$?
 * $32x^3$ :: $4(2x)^3(1) = 4 \cdot 8x^3$.
 - $8x^3$ :: The $2$ is raised to the power $3$ as well.
 - $4x^3$ :: The coefficient $2$ was left out.
 - $64x^3$ :: $(2x)^3 = 8x^3$. The fourth power of $2$ belongs to the $x^4$ term.
->> $4 \cdot (2x)^3 \cdot 1^1 = 32x^3$ || Raise the whole of $2x$ to the power.
+>> $n = 4$: $\; 1, 4, 6, 4, 1$ || The $x^3$ term is the second term, so its coefficient is $4$.
+>> $4 \cdot (2x)^3 \cdot 1^1$ || The power applies to the whole of $2x$.
+>> $= 4 \cdot 8x^3 = 32x^3$ || Use $2^3 = 8$.
 ?? Poly((2*x+1)**4,x).coeff_monomial(x**3)==32
 @@mcq Key idea
 How do the signs behave in the expansion of $(x - 3)^5$?
@@ -173,57 +190,61 @@ How do the signs behave in the expansion of $(x - 3)^5$?
 - They are all negative :: Even powers of $-3$ are positive.
 - Only the last term is negative :: Every odd power of $-3$ makes a negative term.
 - They alternate, starting with $-$ :: The first term, $x^5$, has no factor of $-3$.
->> $x^5 - 15x^4 + 90x^3 - \cdots$ || Write $(x + (-3))^5$.
+>> $(x - 3)^5 = \big(x + (-3)\big)^5$ || Write it as a sum, so $b = -3$.
+>> $x^5 + 5x^4(-3) + 10x^3(-3)^2 + 10x^2(-3)^3 + \cdots$ || Powers of $-3$ go up one at a time.
+>> $x^5 - 15x^4 + 90x^3 - 270x^2 + \cdots$ || Odd powers of $-3$ are negative and even powers are positive.
 @@mcq Conclusion
 What is the sum of the coefficients in the expansion of $(3x - 1)^6$?
 * $64$ :: Substitute $x = 1$: $(3 - 1)^6 = 2^6$.
 - $729$ :: This is the leading coefficient, $3^6$.
 - $0$ :: This would need the bracket to be $0$ when $x = 1$.
 - $4096$ :: This is $(3 + 1)^6$, which ignores the signs.
->> $(3 \cdot 1 - 1)^6 = 64$ || When $x = 1$ every power of $x$ is $1$.
+>> $(3x - 1)^6 = c_6x^6 + c_5x^5 + \cdots + c_0$ || Name the coefficients.
+>> $x = 1$ gives $c_6 + c_5 + \cdots + c_0$ || Every power of $1$ is $1$, so only the coefficients are left.
+>> $(3 \cdot 1 - 1)^6 = 2^6 = 64$ || Substitute $x = 1$ into the left side.
 ?? sum(Poly((3*x-1)**6,x).all_coeffs())==64
 @@frq Basic | Expand
 (a) [3] Expand $(x + 2)^4$.
->> Coefficients $1, 4, 6, 4, 1$ || The row for $n = 4$. || 1
->> $x^4 + 4x^3(2) + 6x^2(4) + 4x(8) + 16$ || Powers of $x$ go down and powers of $2$ go up. || 1
->> $x^4 + 8x^3 + 24x^2 + 32x + 16$ || Simplify. || 1
+>> $n = 4$: $\; 1, 4, 6, 4, 1$ || Write the row of Pascal's triangle. || M1
+>> $x^4 + 4x^3(2) + 6x^2(2)^2 + 4x(2)^3 + 2^4$ || Powers of $x$ go down as powers of $2$ go up. || A1
+>> $x^4 + 8x^3 + 24x^2 + 32x + 16$ || Work out each coefficient, such as $6 \times 4 = 24$. || A1
 = $x^4 + 8x^3 + 24x^2 + 32x + 16$
 ?? expand((x+2)**4)==x**4+8*x**3+24*x**2+32*x+16
 (b) [3] Expand $(1 - x)^5$.
->> Coefficients $1, 5, 10, 10, 5, 1$ || The row for $n = 5$. || 1
->> Odd powers of $-x$ are negative || The signs alternate. || 1
->> $1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$ || Write each term. || 1
+>> $n = 5$: $\; 1, 5, 10, 10, 5, 1$ || Write the row of Pascal's triangle, with $a = 1$ and $b = -x$. || M1
+>> $1 + 5(-x) + 10(-x)^2 + 10(-x)^3 + 5(-x)^4 + (-x)^5$ || Every power of $1$ is $1$, so only the powers of $-x$ appear. || A1
+>> $1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$ || Odd powers of $-x$ are negative. || A1
 = $1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$
 ?? expand((1-x)**5)==1-5*x+10*x**2-10*x**3+5*x**4-x**5
 @@frq On-level | Coefficients
 (a) [3] Expand $(3x - 2)^3$.
->> $(3x)^3 + 3(3x)^2(-2) + 3(3x)(-2)^2 + (-2)^3$ || Use $1, 3, 3, 1$. || 1
->> $(3x)^2 = 9x^2$ and $(-2)^2 = 4$ || Raise the whole term to the power. || 1
->> $27x^3 - 54x^2 + 36x - 8$ || Simplify. || 1
+>> $(3x)^3 + 3(3x)^2(-2) + 3(3x)(-2)^2 + (-2)^3$ || Use the row $1, 3, 3, 1$ with $a = 3x$ and $b = -2$. || M1
+>> $= 27x^3 + 3(9x^2)(-2) + 3(3x)(4) - 8$ || Raise the whole of $3x$ to each power. || A1
+>> $= 27x^3 - 54x^2 + 36x - 8$ || Multiply the numbers in each term. || A1
 = $27x^3 - 54x^2 + 36x - 8$
 ?? expand((3*x-2)**3)==27*x**3-54*x**2+36*x-8
 (b) [3] Find the coefficient of $x^2$ in $(x + 1)(3x - 2)^3$.
->> $x \cdot 36x = 36x^2$ || One way to make $x^2$. || 1
->> $1 \cdot (-54x^2)$ || The other way. || 1
->> $36 - 54 = -18$ || Add the two parts. || 1
+>> $(x + 1)(27x^3 - 54x^2 + 36x - 8)$ || Use the expansion from part (a). || M1
+>> $x \cdot 36x = 36x^2$ and $1 \cdot (-54x^2) = -54x^2$ || Find only the products that make $x^2$. || A1
+>> $36 - 54 = -18$ || Add the coefficients. || A1
 = $-18$
 ?? Poly((x+1)*(3*x-2)**3,x).coeff_monomial(x**2)==-18
 @@frq Advanced | Find the constant
 In the expansion of $(1 + ax)^5$, the coefficient of $x^2$ is $90$, and $a > 0$.
 (a) [3] Find $a$.
->> The term is $10(ax)^2 = 10a^2x^2$ || The row is $1, 5, 10, 10, 5, 1$. || 1
->> $10a^2 = 90$ || Match the coefficient. || 1
->> $a = 3$ || $a > 0$. || 1
+>> $n = 5$: $\; 1, 5, 10, 10, 5, 1$, so the $x^2$ term is $10(1)^3(ax)^2 = 10a^2x^2$ || Square the whole of $ax$. || M1
+>> $10a^2 = 90$, so $a^2 = 9$ || Set the coefficient equal to $90$, then divide by $10$. || A1
+>> $a = 3$ || Reject $a = -3$, because $a > 0$. || A1
 = $a = 3$
 ?? Poly((1+3*x)**5,x).coeff_monomial(x**2)==90
 (b) [2] Find the sum of all the coefficients.
->> Substitute $x = 1$ || Every power of $x$ becomes $1$. || 1
->> $4^5 = 1024$ || $(1 + 3)^5$. || 1
+>> $(1 + 3 \cdot 1)^5$ || Substitute $x = 1$. Every power of $x$ becomes $1$, which leaves the sum of the coefficients. || M1
+>> $= 4^5 = 1024$ || Work out the power. || A1
 = $1024$
 ?? sum(Poly((1+3*x)**5,x).all_coeffs())==1024
 (c) [2] Use the first three terms with $x = 0.01$ to estimate $1.03^5$.
->> $1 + 15x + 90x^2$ || The first three terms. || 1
->> $1 + 0.15 + 0.009 = 1.159$ || Substitute $x = 0.01$. || 1
+>> $(1 + 3x)^5 \approx 1 + 5(3x) + 10(3x)^2 = 1 + 15x + 90x^2$ || Write the first three terms. || M1
+>> $1.03^5 \approx 1 + 15(0.01) + 90(0.01)^2 = 1 + 0.15 + 0.009 = 1.159$ || $1.03 = 1 + 3(0.01)$, so substitute $x = 0.01$. || A1
 = $1.159$
 ?? abs(1.03**5-1.159)<0.001
 
@@ -235,7 +256,10 @@ Which is the correct factorization of $x^3 + 27$?
 - $(x + 3)^3$ :: This expands to $x^3 + 9x^2 + 27x + 27$.
 - $(x + 3)(x^2 + 3x + 9)$ :: The middle sign is the opposite of the sign in the first bracket.
 - $(x + 3)(x^2 - 6x + 9)$ :: The middle term is $ab$, not $2ab$.
->> $a = x$, $b = 3$ || Check that the middle terms cancel when you expand.
+>> $x^3 + 27 = x^3 + 3^3$ || Write both terms as cubes: $a = x$ and $b = 3$.
+>> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || Write the pattern for a sum of cubes.
+>> $(x + 3)(x^2 - 3x + 9)$ || Substitute $a$ and $b$.
+>> $x^3 - 3x^2 + 9x + 3x^2 - 9x + 27 = x^3 + 27$ || Check by expanding. The middle terms cancel.
 ?? expand((x+3)*(x**2-3*x+9))==x**3+27
 @@mcq First step
 What is the best first step to factor $3x^4 - 48x^2$?
@@ -243,7 +267,8 @@ What is the best first step to factor $3x^4 - 48x^2$?
 - Take square roots :: Factoring does not change the value of the expression.
 - Use a difference of cubes :: Neither term is a cube.
 - Divide both terms by $x^2$ and drop it :: A common factor must stay in the answer.
->> $3x^2(x^2 - 16) = 3x^2(x - 4)(x + 4)$ || Always look for a common factor first.
+>> $3x^4 - 48x^2 = 3x^2(x^2 - 16)$ || Always look for a common factor first. Here it is $3x^2$.
+>> $= 3x^2(x - 4)(x + 4)$ || Then use $a^2 - b^2 = (a - b)(a + b)$ with $b = 4$.
 ?? expand(3*x**2*(x-4)*(x+4))==3*x**4-48*x**2
 @@mcq Common mistake
 A student writes $16x^4 - 1 = (4x^2 - 1)(4x^2 + 1)$ and stops. What should they do next?
@@ -251,51 +276,59 @@ A student writes $16x^4 - 1 = (4x^2 - 1)(4x^2 + 1)$ and stops. What should they 
 - Factor $4x^2 + 1$ as $(2x + 1)^2$ :: That expands to $4x^2 + 4x + 1$. A sum of squares does not factor over the reals.
 - Nothing, the factoring is complete :: One of the factors can still be factored.
 - Take out a common factor of $4$ :: The two terms of each bracket have no common factor.
->> $(2x - 1)(2x + 1)(4x^2 + 1)$ || Check every factor again.
+>> $4x^2 - 1 = (2x)^2 - 1^2 = (2x - 1)(2x + 1)$ || Check each factor again. This one is a difference of squares.
+>> $4x^2 + 1$ has no real factors || It is a sum of squares, so it is never $0$ for real $x$.
+>> $16x^4 - 1 = (2x - 1)(2x + 1)(4x^2 + 1)$ || Write the complete factorization.
 @@mcq Conclusion
 You factor $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$. How many real solutions does $x^3 - 8 = 0$ have?
 * One :: The discriminant of $x^2 + 2x + 4$ is $-12$, so that factor has no real roots.
 - Three :: There are three complex solutions, but only one is real.
 - Two :: $x = -2$ gives $-16$, not $0$.
 - None :: $x = 2$ is a solution.
->> $4 - 16 = -12 < 0$ || Only $x = 2$ is real.
+>> $x - 2 = 0$ gives $x = 2$ || The first factor gives one real solution.
+>> $\Delta = b^2 - 4ac = 2^2 - 4(1)(4) = -12$ || Find the discriminant of $x^2 + 2x + 4$. It is negative, so this factor has no real roots.
 ?? discriminant(x**2+2*x+4,x)==-12
 @@frq Basic | Factor completely
 (a) [2] $5x^3 - 45x$
->> $5x(x^2 - 9)$ || Take out the common factor. || 1
->> $5x(x - 3)(x + 3)$ || Difference of squares. || 1
+>> $5x^3 - 45x = 5x(x^2 - 9)$ || Take out the common factor $5x$. || M1
+>> $= 5x(x - 3)(x + 3)$ || Use $a^2 - b^2 = (a - b)(a + b)$ with $a = x$ and $b = 3$. || A1
 = $5x(x - 3)(x + 3)$
 ?? expand(5*x*(x-3)*(x+3))==5*x**3-45*x
 (b) [2] $64x^3 - 1$
->> $(4x)^3 - 1^3$ || Write it as a difference of cubes. || 1
->> $(4x - 1)(16x^2 + 4x + 1)$ || $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$. || 1
+>> $64x^3 - 1 = (4x)^3 - 1^3$ || Write both terms as cubes: $a = 4x$ and $b = 1$. || M1
+>> $= (4x - 1)(16x^2 + 4x + 1)$ || Substitute into $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$. || A1
 = $(4x - 1)(16x^2 + 4x + 1)$
 ?? expand((4*x-1)*(16*x**2+4*x+1))==64*x**3-1
 @@frq On-level | Several steps
 Factor completely.
 (a) [3] $2x^4 - 20x^2 + 18$
->> $2(x^4 - 10x^2 + 9)$ || Common factor. || 1
->> $2(x^2 - 1)(x^2 - 9)$ || A quadratic in $x^2$. || 1
->> $2(x - 1)(x + 1)(x - 3)(x + 3)$ || Two differences of squares. || 1
+>> $2x^4 - 20x^2 + 18 = 2(x^4 - 10x^2 + 9)$ || Take out the common factor $2$. || M1
+>> $= 2(x^2 - 1)(x^2 - 9)$ || Factor as a quadratic in $x^2$. Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$. || A1
+>> $= 2(x - 1)(x + 1)(x - 3)(x + 3)$ || Both brackets are differences of squares. || A1
 = $2(x - 1)(x + 1)(x - 3)(x + 3)$
 ?? expand(2*(x-1)*(x+1)*(x-3)*(x+3))==2*x**4-20*x**2+18
 (b) [3] $x^3 - 5x^2 - 4x + 20$
->> $x^2(x - 5) - 4(x - 5)$ || Group in pairs. || 1
->> $(x - 5)(x^2 - 4)$ || Take out the common bracket. || 1
->> $(x - 5)(x - 2)(x + 2)$ || Difference of squares. || 1
+# Method 1: Group in pairs
+>> $x^3 - 5x^2 - 4x + 20 = x^2(x - 5) - 4(x - 5)$ || Take out a common factor from each pair. Note that $-4 \times (-5) = 20$. || M1
+>> $= (x - 5)(x^2 - 4)$ || Take out the common bracket $x - 5$. || A1
+>> $= (x - 5)(x - 2)(x + 2)$ || Use the difference of squares. || A1
+# Method 2: Factor theorem
+>> $P(2) = 8 - 20 - 8 + 20 = 0$, so $x - 2$ is a factor || Test the factors of $20$ in $P(x) = x^3 - 5x^2 - 4x + 20$. || M1
+>> $P(x) = (x - 2)(x^2 - 3x - 10)$ || Divide by $x - 2$. || A1
+>> $= (x - 2)(x - 5)(x + 2)$ || Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$. || A1
 = $(x - 5)(x - 2)(x + 2)$
 ?? expand((x-5)*(x-2)*(x+2))==x**3-5*x**2-4*x+20
 @@frq Advanced | Two ways to factor
 (a) [3] Factor $x^6 - 64$ completely over the reals, starting from a difference of squares.
->> $(x^3 - 8)(x^3 + 8)$ || $x^6 = (x^3)^2$. || 1
->> $(x - 2)(x^2 + 2x + 4)$ and $(x + 2)(x^2 - 2x + 4)$ || Difference and sum of cubes. || 1
->> $(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$ || Neither quadratic has real roots. || 1
+>> $x^6 - 64 = (x^3)^2 - 8^2 = (x^3 - 8)(x^3 + 8)$ || Use $a^2 - b^2 = (a - b)(a + b)$ with $a = x^3$ and $b = 8$. || M1
+>> $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ and $x^3 + 8 = (x + 2)(x^2 - 2x + 4)$ || Use the difference and the sum of cubes with $b = 2$. || A1
+>> $(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$ || Both quadratics have $\Delta = 4 - 16 = -12 < 0$, so they do not factor over the reals. || A1
 = $(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$
 ?? expand((x-2)*(x+2)*(x**2+2*x+4)*(x**2-2*x+4))==x**6-64
 (b) [3] Given that $a + b = 6$ and $ab = 4$, use the sum of cubes pattern to find $a^3 + b^3$.
->> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || The pattern. || 1
->> $a^2 + b^2 = 6^2 - 2(4) = 28$ || $(a + b)^2 = a^2 + 2ab + b^2$. || 1
->> $6(28 - 4) = 144$ || Substitute. || 1
+>> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || Write the pattern. You need $a^2 + b^2$. || M1
+>> $a^2 + b^2 = (a + b)^2 - 2ab = 6^2 - 2(4) = 28$ || Rearrange $(a + b)^2 = a^2 + 2ab + b^2$. || M1
+>> $a^3 + b^3 = 6(28 - 4) = 6 \times 24 = 144$ || Substitute $a + b = 6$, $a^2 + b^2 = 28$ and $ab = 4$. || A1
 = $144$
 ?? expand((3+sqrt(5))**3+(3-sqrt(5))**3)==144
 
@@ -307,21 +340,26 @@ You divide $2x^3 - 5x + 4$ by $x - 3$ with synthetic division. Which numbers go 
 - $3 \;|\; 2, \; -5, \; 4$ :: The missing $x^2$ term needs a $0$.
 - $-3 \;|\; 2, \; 0, \; -5, \; 4$ :: $x - 3 = 0$ gives $x = 3$.
 - $3 \;|\; 2, \; -5, \; 0, \; 4$ :: The $0$ goes in the $x^2$ place, before $-5$.
->> $2x^3 + 0x^2 - 5x + 4$ || Write every power before you start.
+>> $2x^3 + 0x^2 - 5x + 4$ || Write every power. The missing $x^2$ term has the coefficient $0$.
+>> $x - 3 = 0$, so $x = 3$ || The number on the left is the value that makes the divisor $0$.
+>> $3 \;|\; 2, \; 0, \; -5, \; 4$ || Write the coefficients in order.
 @@mcq Definition
 Dividing $P(x)$ by $D(x)$ gives the quotient $Q(x)$ and the remainder $R(x)$. Which statement is correct?
 * $P(x) = D(x) \cdot Q(x) + R(x)$ :: This is the same as $17 = 5 \cdot 3 + 2$ for numbers.
 - $P(x) = D(x) + Q(x) \cdot R(x)$ :: The divisor and the quotient are multiplied.
 - $P(x) = \dfrac{Q(x)}{D(x)} + R(x)$ :: Multiply the quotient by the divisor.
 - $P(x) = D(x) \cdot Q(x) \cdot R(x)$ :: The remainder is added.
->> The degree of $R$ is less than the degree of $D$ || That is when the division stops.
+>> $17 = 5 \cdot 3 + 2$ || Compare with numbers: $17 \div 5$ is $3$ with remainder $2$.
+>> $P(x) = D(x) \cdot Q(x) + R(x)$ || The dividend is the divisor times the quotient, plus the remainder.
 @@mcq Common mistake
 In the long division of $x^3 - 4x^2 + x + 6$ by $x - 2$, the first quotient term is $x^2$. What do you get after subtracting $x^3 - 2x^2$?
 * $-2x^2 + x + 6$ :: $-4x^2 - (-2x^2) = -2x^2$.
 - $-6x^2 + x + 6$ :: Subtracting $-2x^2$ means adding $2x^2$.
 - $2x^2 + x + 6$ :: Subtract the lower line from the upper line, not the reverse.
 - $2x^3 - 6x^2 + x + 6$ :: The $x^3$ terms must cancel.
->> $(x^3 - 4x^2) - (x^3 - 2x^2) = -2x^2$ || Change both signs, then add.
+>> $x^2(x - 2) = x^3 - 2x^2$ || Multiply the divisor by the first quotient term.
+>> $(x^3 - 4x^2) - (x^3 - 2x^2) = -4x^2 + 2x^2 = -2x^2$ || Subtract. The sign of $-2x^2$ changes.
+>> $-2x^2 + x + 6$ || Bring down the other terms.
 @@mcq Conclusion
 A polynomial of degree $5$ is divided by one of degree $2$. What can you say about the quotient and the remainder?
 * The quotient has degree $3$, and the remainder has degree $1$ or less :: $5 - 2 = 3$, and the remainder's degree is less than the divisor's.
@@ -329,43 +367,61 @@ A polynomial of degree $5$ is divided by one of degree $2$. What can you say abo
 - The quotient has degree $7$ :: Degrees subtract in a division.
 - The quotient has degree $2$, and the remainder has degree $3$ :: You could still divide a remainder of degree $3$.
 >> $\dfrac{x^5}{x^2} = x^3$ || The leading terms fix the degree of the quotient.
+>> Degree of remainder $< 2$ || The division stops when the remainder has a lower degree than the divisor.
 @@frq Basic | Synthetic division
 Divide $x^3 + 2x^2 - 11x + 5$ by $x - 2$.
 (a) [3] Find the quotient and the remainder.
->> $2 \;|\; 1, \; 2, \; -11, \; 5$ || Set up the first row. || 1
->> Bottom row: $1, \; 4, \; -3, \; -1$ || Multiply by $2$ and add each time. || 1
->> Quotient $x^2 + 4x - 3$, remainder $-1$ || The last number is the remainder. || 1
+# Method 1: Synthetic division
+>> $\begin{array}{r|rrrr} 2 & 1 & 2 & -11 & 5 \\ & & 2 & 8 & -6 \\ \hline & 1 & 4 & -3 & -1 \end{array}$ || Use $2$, because $x - 2 = 0$ when $x = 2$. Bring down $1$. Multiply by $2$, write the result in the next column, and add. || M1
+>> Quotient $x^2 + 4x - 3$ || The first three numbers are the coefficients. The degree is one less. || A1
+>> Remainder $-1$ || The last number is the remainder. || A1
+# Method 2: Long division
+>> $x^3 \div x = x^2$, $\;(x^3 + 2x^2) - (x^3 - 2x^2) = 4x^2$ || Divide the leading terms, multiply $x^2(x - 2)$, and subtract. || M1
+>> $4x^2 \div x = 4x$, $\;(4x^2 - 11x) - (4x^2 - 8x) = -3x$ || Repeat with $4x^2 - 11x$.
+>> $-3x \div x = -3$, $\;(-3x + 5) - (-3x + 6) = -1$ || Repeat with $-3x + 5$.
+>> Quotient $x^2 + 4x - 3$ || Collect the terms $x^2$, $4x$ and $-3$. || A1
+>> Remainder $-1$ || This is what is left. || A1
 = Quotient $x^2 + 4x - 3$, remainder $-1$
 ?? expand((x-2)*(x**2+4*x-3)-1)==x**3+2*x**2-11*x+5
 (b) [1] Write $x^3 + 2x^2 - 11x + 5$ in the form $(x - 2)Q(x) + R$.
->> $(x - 2)(x^2 + 4x - 3) - 1$ || Divisor times quotient plus remainder. || 1
+>> $(x - 2)(x^2 + 4x - 3) - 1$ || Use $P(x) = D(x)Q(x) + R$, with the results from part (a). || A1
 = $(x - 2)(x^2 + 4x - 3) - 1$
 ?? True
 @@frq On-level | Long division
 Divide $3x^4 + 5x^3 - 3x^2 + 6x - 7$ by $x^2 + 2x - 1$.
 () [5]
->> First term $3x^2$: subtract $3x^4 + 6x^3 - 3x^2$ to get $-x^3 + 0x^2 + 6x - 7$ || Keep $0x^2$ to hold the place. || 2
->> Next term $-x$: subtract $-x^3 - 2x^2 + x$ to get $2x^2 + 5x - 7$ || $-x^3 \div x^2 = -x$. || 1
->> Next term $2$: subtract $2x^2 + 4x - 2$ to get $x - 5$ || $2x^2 \div x^2 = 2$. || 1
->> Stop, because $x - 5$ has a lower degree than $x^2 + 2x - 1$ || This is the remainder. || 1
+# Method 1: Long division
+>> $3x^4 \div x^2 = 3x^2$ and $3x^2(x^2 + 2x - 1) = 3x^4 + 6x^3 - 3x^2$ || Divide the leading terms, then multiply back. || M1
+>> $(3x^4 + 5x^3 - 3x^2) - (3x^4 + 6x^3 - 3x^2) = -x^3 + 0x^2$ || Subtract. Then bring down $6x$: $\; -x^3 + 0x^2 + 6x$. || A1
+>> $-x^3 \div x^2 = -x$ and $(-x^3 + 0x^2 + 6x) - (-x^3 - 2x^2 + x) = 2x^2 + 5x$ || Divide, multiply $-x(x^2 + 2x - 1)$, and subtract. Then bring down $-7$. || A1
+>> $2x^2 \div x^2 = 2$ and $(2x^2 + 5x - 7) - (2x^2 + 4x - 2) = x - 5$ || Divide, multiply and subtract again. || A1
+>> Quotient $3x^2 - x + 2$, remainder $x - 5$ || Stop, because $x - 5$ has a lower degree than $x^2 + 2x - 1$. || A1
+# Method 2: Compare coefficients
+>> $3x^4 + 5x^3 - 3x^2 + 6x - 7 = (x^2 + 2x - 1)(3x^2 + bx + c) + dx + e$ || The quotient has degree $2$ and starts with $3x^2$. The remainder has degree $1$ or less. || M1
+>> $x^3$: $\; b + 6 = 5$, so $b = -1$ || Match the products that make $x^3$. || A1
+>> $x^2$: $\; c + 2b - 3 = -3$, so $c = 2$ || Match $x^2$, with $b = -1$. || A1
+>> $x$: $\; 2c - b + d = 6$, so $d = 1$. Constant: $\; -c + e = -7$, so $e = -5$ || Match the last two. || A1
+>> Quotient $3x^2 - x + 2$, remainder $x - 5$ || Write the results. || A1
 = Quotient $3x^2 - x + 2$, remainder $x - 5$
 ?? expand((x**2+2*x-1)*(3*x**2-x+2)+x-5)==3*x**4+5*x**3-3*x**2+6*x-7
 @@frq Advanced | A leading coefficient in the divisor
 (a) [3] Divide $6x^3 - x^2 - 10x + 7$ by $2x + 3$.
->> $3x^2$: subtract $6x^3 + 9x^2$ to get $-10x^2 - 10x + 7$ || $6x^3 \div 2x = 3x^2$. || 1
->> $-5x$: subtract $-10x^2 - 15x$ to get $5x + 7$ || $-10x^2 \div 2x = -5x$. || 1
->> $\tfrac52$: subtract $5x + \tfrac{15}{2}$ to get $-\tfrac12$ || $5x \div 2x = \tfrac52$. || 1
+>> $6x^3 \div 2x = 3x^2$ and $(6x^3 - x^2) - (6x^3 + 9x^2) = -10x^2$ || Divide the leading terms, multiply $3x^2(2x + 3)$, and subtract. || M1
+>> $-10x^2 \div 2x = -5x$ and $(-10x^2 - 10x) - (-10x^2 - 15x) = 5x$ || Bring down $-10x$ and repeat. || A1
+>> $5x \div 2x = \tfrac52$ and $(5x + 7) - \left(5x + \tfrac{15}{2}\right) = -\tfrac12$ || Bring down $7$ and repeat. || A1
+>> Quotient $3x^2 - 5x + \tfrac52$, remainder $-\tfrac12$ || Collect the terms.
+!> Check the remainder with $x = -\tfrac32$: $\; 6\left(-\tfrac{27}{8}\right) - \tfrac94 + 15 + 7 = -\tfrac12$.
 = Quotient $3x^2 - 5x + \tfrac52$, remainder $-\tfrac12$
 ?? expand((2*x+3)*(3*x**2-5*x+R(5,2))-R(1,2))==6*x**3-x**2-10*x+7
 (b) [2] What number must be added to $6x^3 - x^2 - 10x + 7$ so that $2x + 3$ divides it exactly?
->> The remainder must become $0$ || Adding a number changes only the remainder. || 1
->> Add $\tfrac12$ || $-\tfrac12 + \tfrac12 = 0$. || 1
+>> New remainder $= -\tfrac12 + n = 0$ || Exact division means the remainder is $0$. Adding a number $n$ changes only the remainder. || M1
+>> $n = \tfrac12$ || Add $\tfrac12$ to both sides. || A1
 = $\tfrac12$
 ?? rem(6*x**3-x**2-10*x+7+R(1,2),2*x+3,x)==0
 (c) [3] When $x^3 + ax + b$ is divided by $x^2 + 1$, the remainder is $4x - 3$. Find $a$ and $b$.
->> The quotient is $x$, and $x(x^2 + 1) = x^3 + x$ || $x^3 \div x^2 = x$. || 1
->> Remainder $(a - 1)x + b$ || Subtract. || 1
->> $a = 5$ and $b = -3$ || Match it with $4x - 3$. || 1
+>> $x^3 \div x^2 = x$ and $x(x^2 + 1) = x^3 + x$ || Divide the leading terms, then multiply back. || M1
+>> $(x^3 + ax + b) - (x^3 + x) = (a - 1)x + b$ || Subtract. This has degree $1$ or less, so it is the remainder. || A1
+>> $a - 1 = 4$ and $b = -3$, so $a = 5$ and $b = -3$ || Match the coefficients with $4x - 3$. || A1
 = $a = 5$, $b = -3$
 ?? rem(x**3+5*x-3,x**2+1,x)==4*x-3
 
@@ -377,7 +433,9 @@ What is the remainder when $P(x) = x^{10} - 3x + 1$ is divided by $x + 1$?
 - $-1$ :: This is $P(1)$. The divisor $x + 1$ gives $x = -1$.
 - $3$ :: $-3(-1) = +3$, then add $1$ and $1$.
 - $-3$ :: $(-1)^{10}$ is $+1$.
->> Remainder $= P(-1)$ || No division is needed.
+>> $x + 1 = 0$, so $x = -1$ || Find the value that makes the divisor $0$.
+>> $P(-1) = (-1)^{10} - 3(-1) + 1$ || By the remainder theorem, the remainder is $P(-1)$.
+>> $= 1 + 3 + 1 = 5$ || An even power of $-1$ is $1$.
 ?? (x**10-3*x+1).subs(x,-1)==5
 @@mcq Definition
 $P(x)$ is a polynomial and $P(4) = 0$. Which statement must be true?
@@ -385,14 +443,17 @@ $P(x)$ is a polynomial and $P(4) = 0$. Which statement must be true?
 - $x + 4$ is a factor of $P(x)$ :: That needs $P(-4) = 0$.
 - The constant term of $P(x)$ is $4$ :: The constant term is $P(0)$.
 - $4$ is the only zero :: Other factors can give more zeros.
->> $P(x) = (x - 4)Q(x) + P(4)$ || With $P(4) = 0$ this is a product.
+>> $P(x) = (x - 4)Q(x) + P(4)$ || Write the division of $P(x)$ by $x - 4$. The remainder is $P(4)$.
+>> $P(x) = (x - 4)Q(x)$ || Substitute $P(4) = 0$. This is a product, so $x - 4$ is a factor.
 @@mcq First step
 $2x - 1$ is a factor of $P(x) = 4x^3 + kx + 3$. How do you find $k$?
 * Solve $P\left(\tfrac12\right) = 0$ :: $2x - 1 = 0$ when $x = \tfrac12$.
 - Solve $P(1) = 0$ :: $x = 1$ belongs to the factor $x - 1$.
 - Solve $P\left(-\tfrac12\right) = 0$ :: $2x - 1 = 0$ gives a positive value.
 - Solve $P(2) = 0$ :: $x = 2$ belongs to the factor $x - 2$.
->> $\tfrac12 + \tfrac{k}{2} + 3 = 0$, so $k = -7$ || Set the factor equal to $0$ first.
+>> $2x - 1 = 0$, so $x = \tfrac12$ || Find the zero of the factor. It is not $1$ or $-1$.
+>> $P\left(\tfrac12\right) = 4\left(\tfrac18\right) + \tfrac{k}{2} + 3 = 0$ || By the factor theorem, this value is $0$.
+>> $\tfrac{k}{2} = -\tfrac72$, so $k = -7$ || Subtract $\tfrac12 + 3$, then multiply by $2$.
 ?? (4*x**3-7*x+3).subs(x,R(1,2))==0
 @@mcq Conclusion
 When $P(x)$ is divided by $x - 2$, the remainder is $9$. Which point must be on the graph of $y = P(x)$?
@@ -400,51 +461,58 @@ When $P(x)$ is divided by $x - 2$, the remainder is $9$. Which point must be on 
 - $(-2, 9)$ :: $x - 2 = 0$ gives $x = 2$.
 - $(9, 2)$ :: The remainder is an output, so it is the $y$-coordinate.
 - $(2, 0)$ :: This would mean that $x - 2$ is a factor.
->> $P(2) = 9$ || Read the theorem as a point.
+>> Remainder $= P(2) = 9$ || Use the remainder theorem with $x - 2 = 0$.
+>> $(2, 9)$ is on $y = P(x)$ || When $x = 2$, $y = 9$.
 @@frq Basic | Test a factor
 Let $P(x) = 2x^3 - 3x^2 - 11x + 6$.
 (a) [2] Find the remainder when $P(x)$ is divided by $x - 1$.
->> $P(1) = 2 - 3 - 11 + 6$ || Use the remainder theorem. || 1
->> $-6$ || Add. || 1
+# Method 1: Remainder theorem
+>> $P(1) = 2(1)^3 - 3(1)^2 - 11(1) + 6$ || The remainder on division by $x - 1$ is $P(1)$. || M1
+>> $= 2 - 3 - 11 + 6 = -6$ || Add the terms. || A1
+# Method 2: Synthetic division
+>> $\begin{array}{r|rrrr} 1 & 2 & -3 & -11 & 6 \\ & & 2 & -1 & -12 \\ \hline & 2 & -1 & -12 & -6 \end{array}$ || Multiply by $1$ and add in each column. || M1
+>> Remainder $-6$ || Read the last number. || A1
 = $-6$
 ?? (2*x**3-3*x**2-11*x+6).subs(x,1)==-6
 (b) [2] Show that $x - 3$ is a factor of $P(x)$.
->> $P(3) = 54 - 27 - 33 + 6$ || Substitute $x = 3$. || 1
->> $= 0$, so $x - 3$ is a factor || Use the factor theorem. || 1
+>> $P(3) = 2(3)^3 - 3(3)^2 - 11(3) + 6 = 54 - 27 - 33 + 6$ || Substitute $x = 3$, the zero of $x - 3$. || M1
+>> $P(3) = 0$ || Add the terms. || A1
+>> $x - 3$ is a factor of $P(x)$ || This follows from the factor theorem. || AG
 = $P(3) = 0$, as required
 ?? (2*x**3-3*x**2-11*x+6).subs(x,3)==0
 (c) [3] Factor $P(x)$ completely.
->> Divide: $3 \;|\; 2, -3, -11, 6$ gives $2, 3, -2, 0$ || Synthetic division. || 1
->> $P(x) = (x - 3)(2x^2 + 3x - 2)$ || Write the quotient. || 1
->> $(x - 3)(2x - 1)(x + 2)$ || Factor the quadratic. || 1
+>> $\begin{array}{r|rrrr} 3 & 2 & -3 & -11 & 6 \\ & & 6 & 9 & -6 \\ \hline & 2 & 3 & -2 & 0 \end{array}$ || Divide by the factor from part (b). The remainder is $0$, as expected. || M1
+>> $P(x) = (x - 3)(2x^2 + 3x - 2)$ || Write the quotient from the bottom row. || A1
+>> $P(x) = (x - 3)(2x - 1)(x + 2)$ || Split $3x$ into $4x - x$: $\; 2x(x + 2) - (x + 2)$. || A1
 = $(x - 3)(2x - 1)(x + 2)$
 ?? expand((x-3)*(2*x-1)*(x+2))==2*x**3-3*x**2-11*x+6
 @@frq On-level | Two unknowns
 $P(x) = x^3 + ax^2 + bx - 6$. The factor $x - 1$ divides $P(x)$ exactly. Dividing $P(x)$ by $x + 2$ leaves a remainder of $-12$.
 (a) [4] Find $a$ and $b$.
->> $P(1) = 0$ gives $a + b = 5$ || $1 + a + b - 6 = 0$. || 1
->> $P(-2) = -12$ gives $4a - 2b = 2$ || $-8 + 4a - 2b - 6 = -12$. || 1
->> $2a - b = 1$, so $3a = 6$ || Divide by $2$, then add the equations. || 1
->> $a = 2$, $b = 3$ || Substitute back. || 1
+>> $P(1) = 1 + a + b - 6 = 0$, so $a + b = 5$ || $x - 1$ is a factor, so use the factor theorem. || M1
+>> $P(-2) = -8 + 4a - 2b - 6 = -12$, so $4a - 2b = 2$ || The remainder on division by $x + 2$ is $P(-2)$. || M1
+>> $2a - b = 1$, so $3a = 6$ and $a = 2$ || Divide by $2$, then add the equation $a + b = 5$ to remove $b$. || A1
+>> $b = 5 - a = 3$ || Substitute $a = 2$ into the first equation. || A1
 = $a = 2$, $b = 3$
 ?? (x**3+2*x**2+3*x-6).subs(x,1)==0 and (x**3+2*x**2+3*x-6).subs(x,-2)==-12
 (b) [2] Show that $P(x) = 0$ has only one real solution.
->> $P(x) = (x - 1)(x^2 + 3x + 6)$ || Divide by $x - 1$. || 1
->> $9 - 24 < 0$, so the quadratic has no real roots || Use the discriminant. || 1
+>> $\begin{array}{r|rrrr} 1 & 1 & 2 & 3 & -6 \\ & & 1 & 3 & 6 \\ \hline & 1 & 3 & 6 & 0 \end{array}$, so $P(x) = (x - 1)(x^2 + 3x + 6)$ || Divide $x^3 + 2x^2 + 3x - 6$ by the known factor. || M1
+>> $\Delta = b^2 - 4ac = 3^2 - 4(1)(6) = -15 < 0$ || Find the discriminant of the quadratic. It has no real roots. || A1
+>> $x = 1$ is the only real solution || It comes from the factor $x - 1$. || AG
 = The only real solution is $x = 1$
 ?? expand((x-1)*(x**2+3*x+6))==x**3+2*x**2+3*x-6
 @@frq Advanced | A quadratic divisor
 When $P(x)$ is divided by $x - 1$ the remainder is $5$. When it is divided by $x + 3$ the remainder is $-7$.
 (a) [2] Explain why the remainder on dividing $P(x)$ by $(x - 1)(x + 3)$ has the form $ax + b$.
->> The divisor has degree $2$ || $(x - 1)(x + 3)$ is a quadratic. || 1
->> The remainder has degree $1$ or less || Its degree is less than the divisor's. || 1
+>> $(x - 1)(x + 3) = x^2 + 2x - 3$ has degree $2$ || Find the degree of the divisor. || M1
+>> The remainder has degree $1$ or less, so it is $ax + b$ || The remainder always has a lower degree than the divisor. || R1
 = The remainder's degree must be less than $2$
 ?? True
 (b) [4] Find that remainder.
->> $P(x) = (x - 1)(x + 3)Q(x) + ax + b$ || Write the division as an identity. || 1
->> $P(1) = a + b = 5$ || The product is $0$ at $x = 1$. || 1
->> $P(-3) = -3a + b = -7$ || The product is $0$ at $x = -3$. || 1
->> $4a = 12$, so $a = 3$ and $b = 2$ || Subtract the equations. || 1
+>> $P(x) = (x - 1)(x + 3)Q(x) + ax + b$ || Write the division as an identity: divisor times quotient, plus remainder. || M1
+>> $P(1) = a + b = 5$ || At $x = 1$ the product is $0$. The remainder on division by $x - 1$ is $5$. || A1
+>> $P(-3) = -3a + b = -7$ || At $x = -3$ the product is $0$ again. || A1
+>> $4a = 12$, so $a = 3$, $b = 2$ and the remainder is $3x + 2$ || Subtract the second equation from the first, then use $b = 5 - a$. || A1
 = $3x + 2$
 ?? (3*x+2).subs(x,1)==5 and (3*x+2).subs(x,-3)==-7
 
@@ -456,21 +524,27 @@ Which list contains every possible rational zero of $2x^3 - x^2 + 5x - 3$?
 - $\pm1, \; \pm3$ :: The factor $2$ of the leading coefficient gives halves as well.
 - $\pm1, \; \pm2, \; \pm\tfrac13, \; \pm\tfrac23$ :: The fractions are upside down.
 - $1, \; 3, \; \tfrac12, \; \tfrac32$ :: Zeros can be negative too.
->> $\dfrac{\text{factor of the constant term}}{\text{factor of the leading coefficient}}$ || Here $\dfrac{1, 3}{1, 2}$.
+>> $\dfrac{p}{q}$, where $p$ divides the constant term and $q$ divides the leading coefficient || Write the theorem.
+>> $p = \pm1, \pm3$ and $q = 1, 2$ || List the factors of $3$ and the factors of $2$.
+>> $\pm1, \; \pm3, \; \pm\tfrac12, \; \pm\tfrac32$ || Write every fraction.
 @@mcq Common mistake
 The list of possible rational zeros of $x^3 + x + 1$ is $\pm 1$, and neither one works. What can you conclude?
 * The polynomial has no rational zeros :: The theorem lists every possible one, and all of them fail.
 - The polynomial has no real zeros :: A cubic always has at least one real zero. This one is irrational.
 - The theorem does not work here :: It works for every polynomial with integer coefficients.
 - There are more rational zeros to test, such as $\pm\tfrac12$ :: The denominator must divide the leading coefficient, $1$.
->> $P(1) = 3$ and $P(-1) = -1$ || The real zero is between $-1$ and $0$, and it is irrational.
+>> $P(1) = 1 + 1 + 1 = 3$ and $P(-1) = -1 - 1 + 1 = -1$ || Neither value is $0$, so neither number is a zero.
+>> There are no rational zeros || The list contains **every** possible rational zero.
+>> $P(-1) < 0 < P(0)$ || There is still a real zero between $-1$ and $0$. It is irrational.
 @@mcq First step
 You want the rational zeros of $\tfrac12 x^3 - x^2 + \tfrac34 x - 1$. What should you do first?
 * Multiply by $4$ to get integer coefficients :: The theorem needs integer coefficients, and this does not change the zeros.
 - List the factors of $1$ and of $\tfrac12$ :: Fractions do not have factors in this sense.
 - Round the coefficients :: This changes the zeros.
 - Test $x = 0$ :: $P(0) = -1$, so $0$ is not a zero.
->> $2x^3 - 4x^2 + 3x - 4$ || It has the same zeros.
+>> The denominators are $2$ and $4$ || The theorem needs integer coefficients.
+>> $4\left(\tfrac12 x^3 - x^2 + \tfrac34 x - 1\right) = 2x^3 - 4x^2 + 3x - 4$ || Multiply by the lowest common denominator, $4$.
+>> $P(x) = 0$ exactly when $4P(x) = 0$ || So both polynomials have the same zeros.
 ?? expand(4*(x**3/2-x**2+3*x/4-1))==2*x**3-4*x**2+3*x-4
 @@mcq Conclusion
 A polynomial with integer coefficients and leading coefficient $1$ has a rational zero $r$. What must be true about $r$?
@@ -478,46 +552,49 @@ A polynomial with integer coefficients and leading coefficient $1$ has a rationa
 - It is positive :: The zeros of $x + 2$ are negative.
 - It is a fraction :: A denominator that divides $1$ is $1$.
 - It equals the constant term :: It is a factor of it, and not always the whole number.
->> $r = \dfrac{p}{q}$ where $q$ divides $1$ || So $r = \pm p$.
+>> $r = \dfrac{p}{q}$, where $q$ divides $1$ || Use the theorem with the leading coefficient $1$.
+>> $q = 1$, so $r = \pm p$ || So $r$ is an integer.
+>> $p$ divides the constant term || This is the other condition in the theorem.
 @@frq Basic | List and test
 Let $P(x) = x^3 - 2x^2 - 5x + 6$.
 (a) [2] List all possible rational zeros.
->> Factors of $6$: $1, 2, 3, 6$ || The leading coefficient is $1$. || 1
->> $\pm1, \; \pm2, \; \pm3, \; \pm6$ || Include both signs. || 1
+>> $\dfrac{p}{q}$: $\; p$ divides $6$ and $q$ divides $1$ || Use the rational root theorem. || M1
+>> $\pm1, \; \pm2, \; \pm3, \; \pm6$ || List the factors of $6$ with both signs. || A1
 = $\pm1, \; \pm2, \; \pm3, \; \pm6$
 ?? divisors(6)==[1,2,3,6]
 (b) [3] Find all zeros of $P(x)$.
->> $P(1) = 1 - 2 - 5 + 6 = 0$ || Test the easy values first. || 1
->> $P(x) = (x - 1)(x^2 - x - 6)$ || Divide by $x - 1$. || 1
->> $x = 1$, $x = 3$, $x = -2$ || $(x - 3)(x + 2) = 0$. || 1
+>> $P(1) = 1 - 2 - 5 + 6 = 0$, so $x - 1$ is a factor || Test the easy values on the list first. || M1
+>> $\begin{array}{r|rrrr} 1 & 1 & -2 & -5 & 6 \\ & & 1 & -1 & -6 \\ \hline & 1 & -1 & -6 & 0 \end{array}$, so $P(x) = (x - 1)(x^2 - x - 6)$ || Divide by $x - 1$. || A1
+>> $(x - 1)(x - 3)(x + 2) = 0$, so $x = 1$, $3$ or $-2$ || Two numbers with product $-6$ and sum $-1$ are $-3$ and $2$. || A1
 = $x = -2$, $1$, $3$
 ?? set(solve(x**3-2*x**2-5*x+6,x))=={-2,1,3}
 @@frq On-level | A fraction as a zero
 Solve $3x^3 + 4x^2 - 5x - 2 = 0$.
 () [5]
->> Possible rational zeros: $\pm1, \; \pm2, \; \pm\tfrac13, \; \pm\tfrac23$ || Factors of $2$ over factors of $3$. || 1
->> $P(1) = 3 + 4 - 5 - 2 = 0$ || So $x - 1$ is a factor. || 1
->> $(x - 1)(3x^2 + 7x + 2)$ || Divide. || 1
->> $(x - 1)(3x + 1)(x + 2)$ || Factor the quadratic. || 1
->> $x = 1$, $x = -\tfrac13$, $x = -2$ || Solve each factor. || 1
+>> Possible zeros: $\pm1, \; \pm2, \; \pm\tfrac13, \; \pm\tfrac23$ || Write the factors of $2$ over the factors of $3$. || M1
+>> $P(1) = 3 + 4 - 5 - 2 = 0$, so $x - 1$ is a factor || Test values from the list. || A1
+>> $\begin{array}{r|rrrr} 1 & 3 & 4 & -5 & -2 \\ & & 3 & 7 & 2 \\ \hline & 3 & 7 & 2 & 0 \end{array}$, so $(x - 1)(3x^2 + 7x + 2) = 0$ || Divide by $x - 1$. || M1
+>> $(x - 1)(3x + 1)(x + 2) = 0$ || Split $7x$ into $6x + x$: $\; 3x(x + 2) + (x + 2)$. || A1
+>> $x = 1$, $x = -\tfrac13$ or $x = -2$ || Set each factor equal to $0$. || A1
 = $x = -2$, $-\tfrac13$, $1$
 ?? set(solve(3*x**3+4*x**2-5*x-2,x))=={-2,-R(1,3),1}
 @@frq Advanced | Prove that a number is irrational
 (a) [2] Write a polynomial with integer coefficients that has $\sqrt[3]{5}$ as a zero.
->> Let $x = \sqrt[3]{5}$, so $x^3 = 5$ || Cube both sides. || 1
->> $x^3 - 5$ || Move everything to one side. || 1
+>> $x = \sqrt[3]{5}$, so $x^3 = 5$ || Name the number $x$, then cube both sides. || M1
+>> $x^3 - 5 = 0$, so the polynomial is $x^3 - 5$ || Subtract $5$ from both sides. || A1
 = $x^3 - 5$
 ?? True
 (b) [3] Use the rational root theorem to show that $\sqrt[3]{5}$ is irrational.
->> The only possible rational zeros are $\pm1$ and $\pm5$ || Factors of $5$ over factors of $1$. || 1
->> The cubes are $\pm1$ and $\pm125$, and none of them is $5$ || Test every value. || 1
->> $x^3 - 5$ has no rational zeros, so $\sqrt[3]{5}$ is irrational || $\sqrt[3]{5}$ is a zero, so it cannot be rational. || 1
+>> Possible rational zeros of $x^3 - 5$: $\pm1$ and $\pm5$ || Write the factors of $5$ over the factors of $1$. || M1
+>> $(\pm1)^3 = \pm1$ and $(\pm5)^3 = \pm125$, and none of these is $5$ || Test every value. A zero must have the cube $5$. || A1
+>> $x^3 - 5$ has no rational zeros, but $\sqrt[3]{5}$ is a zero || So $\sqrt[3]{5}$ cannot be rational. || R1
+>> $\sqrt[3]{5}$ is irrational || State the conclusion. || AG
 = No possible rational zero works, as required
 ?? all((r**3-5)!=0 for r in (1,-1,5,-5))
 (c) [3] The equation $x^3 + kx + 4 = 0$ has a positive integer solution, and $k$ is an integer. Find all possible values of $k$.
->> The solution is $1$, $2$ or $4$ || It must divide $4$. || 1
->> $1 + k + 4 = 0$ gives $k = -5$, and $8 + 2k + 4 = 0$ gives $k = -6$ || Substitute $1$ and $2$. || 1
->> $64 + 4k + 4 = 0$ gives $k = -17$ || Substitute $4$. || 1
+>> The solution is $1$, $2$ or $4$ || The leading coefficient is $1$, so an integer solution must divide $4$. It is positive. || M1
+>> $1 + k + 4 = 0$ gives $k = -5$, and $8 + 2k + 4 = 0$ gives $k = -6$ || Substitute $x = 1$ and $x = 2$. || A1
+>> $64 + 4k + 4 = 0$ gives $k = -17$ || Substitute $x = 4$. All three values of $k$ are integers. || A1
 = $k = -5$, $-6$ or $-17$
 ?? [solve((x**3+k*x+4).subs(x,i),k)[0] for i in (1,2,4)]==[-5,-6,-17]
 
@@ -529,14 +606,17 @@ What does the fundamental theorem of algebra tell you about $x^5 - 4x^2 + 1 = 0$
 - It has $5$ real solutions :: Some of the solutions can be imaginary.
 - It has $5$ different solutions :: Solutions can repeat in general.
 - It has at most $5$ solutions, and possibly none :: Every polynomial of degree $1$ or more has at least one complex zero.
->> Degree $5$ gives $5$ zeros || Real numbers are complex numbers too.
+>> The degree of $x^5 - 4x^2 + 1$ is $5$ || Find the highest power.
+>> $5$ complex solutions, counting repeats || The number of solutions equals the degree. Real solutions are complex numbers too.
 @@mcq Key idea
 A polynomial with **rational** coefficients has $4 - \sqrt7$ as a zero. Which number must also be a zero?
 * $4 + \sqrt7$ :: Irrational zeros of this form come in conjugate pairs when the coefficients are rational.
 - $-4 + \sqrt7$ :: This is the opposite. Only the sign of the root part changes.
 - $-4 - \sqrt7$ :: The $4$ keeps its sign.
 - No other zero is certain :: With rational coefficients the conjugate is certain.
->> $\big(x - 4 + \sqrt7\big)\big(x - 4 - \sqrt7\big) = x^2 - 8x + 9$ || Rational coefficients again.
+>> $x = 4 \pm \sqrt7$ || The $\pm$ in the quadratic formula gives irrational zeros in pairs.
+>> Sum $= 8$ and product $= 16 - 7 = 9$ || Check that the pair gives rational coefficients.
+>> $x^2 - 8x + 9$ || Both coefficients are rational. With only one of the zeros this would not work.
 ?? expand((x-4+sqrt(7))*(x-4-sqrt(7)))==x**2-8*x+9
 @@mcq Common mistake
 A polynomial with real coefficients has degree $3$. A student says its zeros are $2$, $3i$ and $5$. Why is this impossible?
@@ -544,48 +624,60 @@ A polynomial with real coefficients has degree $3$. A student says its zeros are
 - A cubic cannot have imaginary zeros :: It can have two, as a conjugate pair.
 - The real zeros must be conjugates too :: The conjugate of a real number is itself.
 - All the zeros of a cubic must be real :: Only one of them must be real.
->> $2, \; 5, \; 3i, \; -3i$ || Four zeros need degree $4$.
+>> $3i$ is a zero, so $-3i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs.
+>> $2, \; 5, \; 3i, \; -3i$ || That makes four zeros.
+>> A cubic has exactly $3$ zeros || So these cannot all be zeros of a cubic.
 @@mcq Conclusion
 A polynomial with real coefficients has degree $7$. What is the least number of **real** zeros it can have?
 * $1$ :: Imaginary zeros come in pairs, so at most $6$ of the $7$ are not real.
 - $0$ :: An odd number of zeros cannot all be in pairs.
 - $7$ :: Some of the zeros can be imaginary.
 - $3$ :: Three pairs of imaginary zeros are possible, which leaves one.
->> $7 = 2 + 2 + 2 + 1$ || Counting repeats.
+>> $7 = 2 + 2 + 2 + 1$ || There are $7$ zeros. Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them.
+>> $7 - 6 = 1$ || At least one zero is left, and it is real.
 @@frq Basic | Complete the list
 A polynomial has real coefficients and degree $4$. Two of its zeros are $-i$ and $2 + 3i$.
 (a) [2] Write down the other two zeros.
->> $i$ || Conjugate of $-i$. || 1
->> $2 - 3i$ || Conjugate of $2 + 3i$. || 1
+>> $-i$ is a zero, so $i$ is a zero || The coefficients are real, so the conjugate of each imaginary zero is also a zero. || A1
+>> $2 + 3i$ is a zero, so $2 - 3i$ is a zero || Change the sign of the imaginary part. || A1
 = $i$ and $2 - 3i$
 ?? True
 (b) [3] Write the polynomial with leading coefficient $1$ as a product of two quadratics.
->> $(x - i)(x + i) = x^2 + 1$ || Multiply the first pair. || 1
->> Sum $4$ and product $4 + 9 = 13$ || For the second pair. || 1
->> $(x^2 + 1)(x^2 - 4x + 13)$ || Use $x^2 - (\text{sum})x + \text{product}$. || 1
+>> $(x - i)(x + i) = x^2 - i^2 = x^2 + 1$ || Multiply the factors for the first pair, with $i^2 = -1$. || A1
+>> Sum $= (2 + 3i) + (2 - 3i) = 4$ and product $= 4 - 9i^2 = 13$ || Find the sum and the product of the second pair. || M1
+>> $(x^2 + 1)(x^2 - 4x + 13)$ || Use $x^2 - (\text{sum})x + \text{product}$ for the second quadratic. || A1
 = $(x^2 + 1)(x^2 - 4x + 13)$
 ?? same_set(solve((x**2+1)*(x**2-4*x+13),x),[I,-I,2+3*I,2-3*I])
 @@frq On-level | Find the rest
 $1 + 2i$ is a zero of $P(x) = x^3 - 5x^2 + 11x - 15$.
 () [5] Find the other zeros.
->> $1 - 2i$ is a zero || The coefficients are real. || 1
->> Sum $2$ and product $5$, so $x^2 - 2x + 5$ is a factor || Combine the pair. || 1
->> $x^3 - 5x^2 + 11x - 15 = (x^2 - 2x + 5)(x - 3)$ || Divide, or match $x \cdot x^2$ and $5 \cdot (-3)$. || 2
->> $x = 3$ || Solve the last factor. || 1
+# Method 1: Build the quadratic factor
+>> $1 - 2i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs. || A1
+>> Sum $= 2$ and product $= 1 - 4i^2 = 5$ || Find the sum and the product of the pair. || M1
+>> $x^2 - 2x + 5$ is a factor || Use $x^2 - (\text{sum})x + \text{product}$. || A1
+>> $x^3 - 5x^2 + 11x - 15 = (x^2 - 2x + 5)(x - 3)$ || The other factor starts with $x$, because $x^2 \cdot x = x^3$. It ends with $-3$, because $5 \times (-3) = -15$. || M1
+>> $x = 3$ || Set $x - 3$ equal to $0$. || A1
+# Method 2: Sum of all the zeros
+>> $1 - 2i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs. || A1
+>> $x^3 - 5x^2 + 11x - 15 = (x - p)(x - q)(x - r)$ || Write the cubic in terms of its three zeros. || M1
+>> $p + q + r = 5$ || Compare the $x^2$ terms: $-(p + q + r) = -5$. || A1
+>> $(1 + 2i) + (1 - 2i) + r = 5$ || Substitute the two zeros you know. || M1
+>> $r = 3$ || Subtract $2$ from both sides. || A1
 = $1 - 2i$ and $3$
 ?? expand((x**2-2*x+5)*(x-3))==x**3-5*x**2+11*x-15
 @@frq Advanced | Two kinds of conjugate
 A polynomial $P(x)$ has rational coefficients, and $1 + \sqrt3$ and $2i$ are zeros. Its degree is as small as possible, and $P(0) = 16$.
 (a) [2] State the degree of $P$ and explain.
->> $1 - \sqrt3$ and $-2i$ are also zeros || Use both conjugate theorems. || 1
->> Degree $4$ || Four zeros and no others. || 1
+>> $1 - \sqrt3$ and $-2i$ are also zeros || The coefficients are rational, so both irrational zeros and imaginary zeros come in conjugate pairs. || R1
+>> $4$ zeros, so the degree is $4$ || The smallest degree equals the number of zeros. || A1
 = $4$
 ?? True
 (b) [4] Find $P(x)$ in standard form.
->> $x^2 - 2x - 2$ || Sum $2$, product $1 - 3 = -2$. || 1
->> $x^2 + 4$ || From $\pm 2i$. || 1
->> $P(x) = a(x^2 - 2x - 2)(x^2 + 4)$ with $-8a = 16$, so $a = -2$ || Use $P(0) = 16$. || 1
->> $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$ || Expand $x^4 - 2x^3 + 2x^2 - 8x - 8$ and multiply by $-2$. || 1
+>> Sum $= 2$ and product $= 1^2 - (\sqrt3)^2 = -2$, so $x^2 - 2x - 2$ || Use $x^2 - (\text{sum})x + \text{product}$ for $1 \pm \sqrt3$. || A1
+>> $(x - 2i)(x + 2i) = x^2 - 4i^2 = x^2 + 4$ || Multiply the factors for $\pm 2i$. || A1
+>> $P(x) = a(x^2 - 2x - 2)(x^2 + 4)$ and $P(0) = -8a = 16$, so $a = -2$ || Include an unknown constant $a$, then use $P(0) = 16$. || M1
+>> $P(x) = -2(x^4 - 2x^3 + 2x^2 - 8x - 8)$ || Expand: $x^4 + 4x^2 - 2x^3 - 8x - 2x^2 - 8$.
+>> $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$ || Multiply every term by $-2$. || A1
 = $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$
 ?? expand(-2*(x**2-2*x-2)*(x**2+4))==-2*x**4+4*x**3-4*x**2+16*x+16 and same_set(solve(x**2-2*x-2,x),[1+sqrt(3),1-sqrt(3)])
 
@@ -597,7 +689,9 @@ What is a good first step to solve $x^3 + 6x^2 + 3x - 10 = 0$ by hand?
 - Use the quadratic formula :: It works only for degree $2$.
 - Take the cube root of both sides :: The left side has several terms.
 - Factor by grouping :: $x^2(x + 6)$ and $3x - 10$ share no bracket.
->> $(x - 1)(x^2 + 7x + 10) = 0$ || Then factor the quadratic.
+>> $P(1) = 1 + 6 + 3 - 10 = 0$ || Test the factors of $10$, easiest first. So $x - 1$ is a factor.
+>> $(x - 1)(x^2 + 7x + 10) = 0$ || Divide by $x - 1$.
+>> $(x - 1)(x + 2)(x + 5) = 0$ || Factor the quadratic. The solutions are $1$, $-2$ and $-5$.
 ?? expand((x-1)*(x**2+7*x+10))==x**3+6*x**2+3*x-10
 @@mcq Key idea
 You found one zero of a quartic and divided by its factor. What do you have left to solve?
@@ -605,14 +699,17 @@ You found one zero of a quartic and divided by its factor. What do you have left
 - A quadratic equation :: You need two linear factors, or one quadratic factor, for this.
 - The same quartic :: Use the quotient, which has a lower degree.
 - Nothing, because one zero is enough :: A quartic has four zeros, counting repeats.
->> $4 - 1 = 3$ || Keep going until the quotient is a quadratic.
+>> $P(x) = (x - r)Q(x)$ || Write the quartic with the factor you found.
+>> Degree of $Q$: $\; 4 - 1 = 3$ || The degrees of the factors add to $4$, so $Q(x) = 0$ is a cubic equation.
 @@mcq Common mistake
 A student solves $x^3 = 4x$ and writes $x^2 = 4$, so $x = \pm2$. What is missing?
 * $x = 0$ :: Dividing by $x$ removed a solution.
 - $x = 4$ :: $64 \ne 16$.
 - Two imaginary solutions :: The three solutions of this cubic are all real.
 - Nothing :: A cubic has three zeros, and only two are given.
->> $x(x - 2)(x + 2) = 0$ || Factor instead of dividing.
+>> $x^3 - 4x = 0$ || Move every term to one side. Do not divide by $x$, because $x$ could be $0$.
+>> $x(x^2 - 4) = x(x - 2)(x + 2) = 0$ || Take out $x$, then use the difference of squares.
+>> $x = 0$, $x = 2$ or $x = -2$ || Set each factor equal to $0$.
 ?? set(solve(x**3-4*x,x))=={0,2,-2}
 @@mcq Conclusion
 $P(x) = (x - 2)(x^2 + 4x + 7)$. Which describes the zeros of $P$?
@@ -620,43 +717,46 @@ $P(x) = (x - 2)(x^2 + 4x + 7)$. Which describes the zeros of $P$?
 - Three real :: The quadratic factor has no real zeros.
 - One real and no others :: A cubic has three complex zeros.
 - Two real and one imaginary :: Imaginary zeros come in pairs for real coefficients.
->> $x = 2$ and $x = -2 \pm i\sqrt3$ || Use the formula for the quadratic.
+>> $x - 2 = 0$ gives $x = 2$ || The first factor gives one real zero.
+>> $\Delta = 4^2 - 4(1)(7) = -12$ || The discriminant of the quadratic is negative, so its zeros are imaginary.
+>> $x = \dfrac{-4 \pm \sqrt{-12}}{2} = -2 \pm i\sqrt3$ || Use the quadratic formula, with $\sqrt{-12} = 2\sqrt3\,i$.
 ?? same_set(solve(x**2+4*x+7,x),[-2+sqrt(3)*I,-2-sqrt(3)*I])
 @@frq Basic | A cubic with integer zeros
 () [4] Factor $x^3 - 3x^2 - 10x + 24$ completely, and state its zeros.
->> $P(2) = 8 - 12 - 20 + 24 = 0$ || Test the factors of $24$. || 1
->> $(x - 2)(x^2 - x - 12)$ || Divide by $x - 2$. || 1
->> $(x - 2)(x - 4)(x + 3)$ || Factor the quadratic. || 1
->> $x = 2$, $4$, $-3$ || Set each factor equal to $0$. || 1
+>> $P(2) = 8 - 12 - 20 + 24 = 0$, so $x - 2$ is a factor || Test the factors of $24$. ($P(1) = 12$, so $1$ is not a zero.) || M1
+>> $\begin{array}{r|rrrr} 2 & 1 & -3 & -10 & 24 \\ & & 2 & -2 & -24 \\ \hline & 1 & -1 & -12 & 0 \end{array}$, so $(x - 2)(x^2 - x - 12)$ || Divide by $x - 2$. || A1
+>> $(x - 2)(x - 4)(x + 3)$ || Two numbers with product $-12$ and sum $-1$ are $-4$ and $3$. || A1
+>> $x = 2$, $x = 4$ and $x = -3$ || Set each factor equal to $0$. || A1
 = $(x - 2)(x - 4)(x + 3)$, with zeros $2$, $4$, $-3$
 ?? set(solve(x**3-3*x**2-10*x+24,x))=={2,4,-3}
 @@frq On-level | A quartic
 () [6] Find all zeros of $P(x) = x^4 - x^3 - 7x^2 + 13x - 6$.
->> $P(1) = 1 - 1 - 7 + 13 - 6 = 0$ || Test the factors of $6$. || 1
->> $(x - 1)(x^3 - 7x + 6)$ || Divide by $x - 1$. || 1
->> $x = 1$ is a zero of $x^3 - 7x + 6$ too || $1 - 7 + 6 = 0$. || 1
->> $(x - 1)^2(x^2 + x - 6)$ || Divide again. || 1
->> $(x - 1)^2(x - 2)(x + 3)$ || Factor the quadratic. || 1
->> $x = 1$ (twice), $x = 2$, $x = -3$ || Four zeros, counting the repeat. || 1
+>> $P(1) = 1 - 1 - 7 + 13 - 6 = 0$, so $x - 1$ is a factor || Test the factors of $6$. || M1
+>> $\begin{array}{r|rrrrr} 1 & 1 & -1 & -7 & 13 & -6 \\ & & 1 & 0 & -7 & 6 \\ \hline & 1 & 0 & -7 & 6 & 0 \end{array}$, so $(x - 1)(x^3 - 7x + 6)$ || Divide by $x - 1$. || A1
+>> $1 - 7 + 6 = 0$, so $x - 1$ is a factor of the cubic too || Test $x = 1$ again in $x^3 - 7x + 6$. || M1
+>> $\begin{array}{r|rrrr} 1 & 1 & 0 & -7 & 6 \\ & & 1 & 1 & -6 \\ \hline & 1 & 1 & -6 & 0 \end{array}$, so $(x - 1)^2(x^2 + x - 6)$ || Divide again. Keep a $0$ for the missing $x^2$ term. || A1
+>> $(x - 1)^2(x - 2)(x + 3)$ || Two numbers with product $-6$ and sum $1$ are $3$ and $-2$. || A1
+>> $x = 1$ (twice), $x = 2$ and $x = -3$ || Set each factor equal to $0$. There are four zeros, counting the repeat. || A1
 = $1$ (twice), $2$, $-3$
 ?? expand((x-1)**2*(x-2)*(x+3))==x**4-x**3-7*x**2+13*x-6
 @@frq Advanced | Real and imaginary zeros
 Let $P(x) = 2x^4 - 5x^3 + 5x^2 - 20x - 12$.
 (a) [2] Show that $x - 3$ is a factor.
->> $P(3) = 162 - 135 + 45 - 60 - 12$ || Substitute. || 1
->> $= 0$, so $x - 3$ is a factor || Factor theorem. || 1
+>> $P(3) = 2(81) - 5(27) + 5(9) - 20(3) - 12 = 162 - 135 + 45 - 60 - 12$ || Substitute $x = 3$. || M1
+>> $P(3) = 0$ || Add the terms. || A1
+>> $x - 3$ is a factor || This follows from the factor theorem. || AG
 = $P(3) = 0$, as required
 ?? (2*x**4-5*x**3+5*x**2-20*x-12).subs(x,3)==0
 (b) [4] Find all zeros of $P$.
->> $(x - 3)(2x^3 + x^2 + 8x + 4)$ || Divide by $x - 3$. || 1
->> $x^2(2x + 1) + 4(2x + 1)$ || Group the cubic. || 1
->> $(x - 3)(2x + 1)(x^2 + 4)$ || Take out $2x + 1$. || 1
->> $x = 3$, $-\tfrac12$, $\pm 2i$ || Solve each factor. || 1
+>> $\begin{array}{r|rrrrr} 3 & 2 & -5 & 5 & -20 & -12 \\ & & 6 & 3 & 24 & 12 \\ \hline & 2 & 1 & 8 & 4 & 0 \end{array}$, so $P(x) = (x - 3)(2x^3 + x^2 + 8x + 4)$ || Divide by $x - 3$. || M1
+>> $2x^3 + x^2 + 8x + 4 = x^2(2x + 1) + 4(2x + 1)$ || Group the cubic in pairs. || M1
+>> $P(x) = (x - 3)(2x + 1)(x^2 + 4)$ || Take out the common bracket $2x + 1$. || A1
+>> $x = 3$, $x = -\tfrac12$ and $x = \pm 2i$ || Set each factor equal to $0$. From $x^2 = -4$, $x = \pm 2i$. || A1
 = $3$, $-\tfrac12$, $2i$, $-2i$
 ?? expand((x-3)*(2*x+1)*(x**2+4))==2*x**4-5*x**3+5*x**2-20*x-12
 (c) [2] Solve $P(x) < 0$ for real $x$.
->> $x^2 + 4$ is always positive, so solve $(x - 3)(2x + 1) < 0$ || Only two factors change sign. || 1
->> $-\tfrac12 < x < 3$ || Between the two real zeros. || 1
+>> $x^2 + 4 > 0$ for all real $x$, so $(x - 3)(2x + 1) < 0$ || The factor $x^2 + 4$ never changes the sign of $P(x)$. || M1
+>> $-\tfrac12 < x < 3$ || $(x - 3)(2x + 1)$ is a parabola that opens upward, so it is negative between its zeros. || A1
 = $-\tfrac12 < x < 3$
 ?? solveset((x-3)*(2*x+1)<0,x,S.Reals)==Interval.open(-R(1,2),3)
 
@@ -668,7 +768,9 @@ The graph of a polynomial **touches** the $x$-axis at $x = 2$ and turns back. Wh
 - $(x - 2)$ :: A single factor makes the graph cross the axis.
 - $(x + 2)^2$ :: This is $0$ at $x = -2$.
 - $(x - 2)^3$ :: An odd power changes sign, so the graph crosses.
->> $(x - 2)^2 \ge 0$ on both sides of $2$ || This is a zero of multiplicity $2$.
+>> $(x - 2)^2 \ge 0$ on both sides of $2$ || A square is never negative, so this factor does not change sign.
+>> The graph stays on one side of the axis || It touches at $x = 2$ and turns back. The zero has multiplicity $2$.
+>> $(x - 2)^1$ changes sign at $2$ || A single factor would make the graph cross.
 @@mcq First step
 The graph shows a cubic polynomial.
 
@@ -679,7 +781,9 @@ Which form should you start with to find its equation?
 - $y = a(x - 2)(x - 1)(x + 2)$ :: The intercept $-1$ gives the factor $x + 1$.
 - $y = (x + 2)(x + 1)(x - 2) - 4$ :: Subtracting $4$ would move the intercepts.
 - $y = a(x + 2)(x - 2)$ :: This leaves out the intercept $-1$.
->> $a(2)(1)(-2) = -4$, so $a = 1$ || Substitute $(0, -4)$.
+>> $x$-intercepts $-2$, $-1$ and $2$ || Read them from the graph. Each intercept $r$ gives a factor $x - r$.
+>> $y = a(x + 2)(x + 1)(x - 2)$ || Include $a$, because many cubics have these intercepts.
+>> $a(2)(1)(-2) = -4$, so $a = 1$ || Substitute the point $(0, -4)$.
 ?? expand((x+2)*(x+1)*(x-2))==x**3+x**2-4*x-4
 @@mcq Common mistake
 $f(x) = (x + 1)^2(x - 3)$. For which values of $x$ is $f(x) > 0$?
@@ -687,7 +791,9 @@ $f(x) = (x + 1)^2(x - 3)$. For which values of $x$ is $f(x) > 0$?
 - $x < -1$ or $x > 3$ :: The graph does not change sign at $x = -1$. For $x < -1$ it is negative.
 - $-1 < x < 3$ :: Test $x = 0$: $f(0) = -3$.
 - $x > -1$ :: Test $x = 0$: $f(0) = -3$.
->> $f(-2) = -5$, $f(0) = -3$, $f(4) = 25$ || Test one value in each interval.
+>> $(x + 1)^2 \ge 0$ for every $x$ || A square is never negative, so it does not decide the sign.
+>> $f(x) > 0$ when $x - 3 > 0$ || The sign of $f$ is the sign of $x - 3$.
+>> $f(-2) = -5$, $\;f(0) = -3$, $\;f(4) = 25$ || Check one value in each interval.
 ?? [((x+1)**2*(x-3)).subs(x,i) for i in (-2,0,4)]==[-5,-3,25]
 @@mcq Conclusion
 A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and has no other $x$-intercepts. What is the least possible degree?
@@ -695,22 +801,24 @@ A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and
 - $3$ :: The point where it touches counts at least twice.
 - $5$ :: Degree $5$ is not possible here without another factor. The least is $4$.
 - $2$ :: There are three different zeros.
->> $(x + 3)(x - 1)(x - 4)^2$ || Add the multiplicities.
+>> Crosses at $-3$ and at $1$: $\;(x + 3)(x - 1)$ || Crossing needs an odd multiplicity, which is at least $1$.
+>> Touches at $4$: $\;(x - 4)^2$ || Touching needs an even multiplicity, which is at least $2$.
+>> $1 + 1 + 2 = 4$ || Add the multiplicities to get the degree.
 @@frq Basic | Read a factored form
 Let $f(x) = 3(x + 2)(x - 1)^2$.
 (a) [2] State the $x$-intercepts, and say whether the graph crosses or touches the axis at each one.
->> Crosses at $x = -2$ || Single factor. || 1
->> Touches at $x = 1$ || Squared factor. || 1
+>> $x + 2 = 0$ gives $x = -2$, a single factor, so the graph crosses || An odd multiplicity means that the sign changes. || A1
+>> $(x - 1)^2 = 0$ gives $x = 1$, a squared factor, so the graph touches || An even multiplicity means that the sign does not change. || A1
 = Crosses at $-2$, touches at $1$
 ?? True
 (b) [2] State the $y$-intercept and the degree.
->> $3(2)(1) = 6$ || Substitute $x = 0$. || 1
->> Degree $3$ || $1 + 2$. || 1
+>> $f(0) = 3(0 + 2)(0 - 1)^2 = 3(2)(1) = 6$ || The $y$-intercept is where $x = 0$. || A1
+>> $1 + 2 = 3$, so the degree is $3$ || Add the multiplicities of the factors. || A1
 = $y$-intercept $6$, degree $3$
 ?? (3*(x+2)*(x-1)**2).subs(x,0)==6
 (c) [2] For which $x$ is $f(x) > 0$?
->> The sign depends on $x + 2$ || $3(x - 1)^2$ is never negative. || 1
->> $x > -2$, but not $x = 1$ || $f(1) = 0$. || 1
+>> $3(x - 1)^2 \ge 0$, so $f(x) > 0$ needs $x + 2 > 0$ || Only the factor $x + 2$ changes sign. || M1
+>> $x > -2$, $x \ne 1$ || Leave out $x = 1$, because $f(1) = 0$, which is not greater than $0$. || A1
 = $x > -2$, $x \ne 1$
 ?? (3*(x+2)*(x-1)**2).subs(x,1)==0
 @@frq On-level | Write the equation
@@ -720,33 +828,33 @@ The graph shows a quartic polynomial. It touches the $x$-axis at $x = -1$.
 
 It crosses the $x$-axis at $x = 3$ and at one other point.
 (a) [2] The quartic has the factor $x + 2$. Write its equation with an unknown constant $a$.
->> $(x + 1)^2$ || It touches at $-1$. || 1
->> $y = a(x + 1)^2(x - 3)(x + 2)$ || Single factors where it crosses. || 1
+>> $(x + 1)^2$, $\;(x - 3)$ and $(x + 2)$ || The graph touches at $-1$, so that factor is squared. It crosses at $3$ and at $-2$. || M1
+>> $y = a(x + 1)^2(x - 3)(x + 2)$ || Multiply by an unknown constant. The degree is $2 + 1 + 1 = 4$. || A1
 = $y = a(x + 1)^2(x - 3)(x + 2)$
 ?? True
 (b) [3] Find $a$ and write the $y$-value when $x = 1$.
->> $a(1)(-3)(2) = -3$ || Use $(0, -3)$. || 1
->> $a = \tfrac12$ || Solve. || 1
->> $\tfrac12(4)(-2)(3) = -12$ || Substitute $x = 1$. || 1
+>> $-3 = a(0 + 1)^2(0 - 3)(0 + 2) = -6a$ || Substitute the point $(0, -3)$ from the graph. || M1
+>> $a = \tfrac12$ || Divide both sides by $-6$. || A1
+>> $y = \tfrac12(1 + 1)^2(1 - 3)(1 + 2) = \tfrac12(4)(-2)(3) = -12$ || Substitute $x = 1$. || A1
 = $a = \tfrac12$, and $y = -12$
 ?? (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,0)==-3 and (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,1)==-12
 @@frq Advanced | Work with an unknown intercept
 A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 (a) [4] Find $a$ and $k$.
->> $-4ak = 12$, so $ak = -3$ || Substitute $(0, 12)$. || 1
->> $a(1 - k) = 2$ || Substitute $(1, 2)$. || 1
->> $a - ak = 2$, so $a + 3 = 2$ || Replace $ak$ with $-3$. || 1
->> $a = -1$ and $k = 3$ || Substitute back. || 1
+>> $a(0 - 2)^2(0 - k) = 12$, so $-4ak = 12$ and $ak = -3$ || Substitute the point $(0, 12)$. || M1
+>> $a(1 - 2)^2(1 - k) = 2$, so $a - ak = 2$ || Substitute the point $(1, 2)$ and expand. || A1
+>> $a - (-3) = 2$, so $a = -1$ || Replace $ak$ with $-3$. || M1
+>> $-k = -3$, so $k = 3$ || Substitute $a = -1$ into $ak = -3$. || A1
 = $a = -1$, $k = 3$
 ?? (-(x-2)**2*(x-3)).subs(x,0)==12 and (-(x-2)**2*(x-3)).subs(x,1)==2
 (b) [2] Describe the graph at each $x$-intercept and at its ends.
->> It touches at $x = 2$ and crosses at $x = 3$ || Multiplicities $2$ and $1$. || 1
->> Up on the left, down on the right || Odd degree with a negative leading coefficient. || 1
+>> $P(x) = -(x - 2)^2(x - 3)$, so it touches at $x = 2$ and crosses at $x = 3$ || The multiplicities are $2$ (even) and $1$ (odd). || A1
+>> Leading term $-x^3$, so up on the left and down on the right || The degree is odd and the leading coefficient is negative. || A1
 = Touches at $2$, crosses at $3$, falls from left to right at the ends
 ?? True
 (c) [2] Solve $P(x) \ge 0$.
->> $-(x - 3) \ge 0$, or $x = 2$ || $(x - 2)^2$ is never negative. || 1
->> $x \le 3$ || This includes $x = 2$. || 1
+>> $(x - 2)^2 \ge 0$, so $P(x) \ge 0$ needs $-(x - 3) \ge 0$, or $x = 2$ || Only the factor $-(x - 3)$ changes sign. At $x = 2$, $P$ is $0$. || M1
+>> $x - 3 \le 0$, so $x \le 3$ || Multiply by $-1$ and reverse the inequality. This already includes $x = 2$. || A1
 = $x \le 3$
 ?? solveset(-(x-2)**2*(x-3)>=0,x,S.Reals)==Interval(-oo,3)
 
@@ -758,13 +866,16 @@ $f$ is a polynomial with $f(1) = -4$ and $f(3) = 6$. What must be true?
 - $f$ has exactly one zero between $1$ and $3$ :: The graph could cross three times.
 - $f(2) = 1$ :: The theorem does not give the value halfway.
 - $f$ is increasing between $1$ and $3$ :: The graph can go up and down on the way.
->> $f(1) < 0 < f(3)$ || $0$ is an intermediate value.
+>> $f$ is continuous || Every polynomial is continuous. Its graph has no breaks.
+>> $-4 < 0 < 6$ || $0$ is between $f(1)$ and $f(3)$.
+>> $f(c) = 0$ for at least one $c$ between $1$ and $3$ || This follows from the intermediate value theorem.
 @@mcq Definition
 Which condition does the intermediate value theorem need?
 * The function is continuous on the interval :: The graph must have no breaks or jumps.
 - The function is a quadratic :: Any continuous function works.
 - The function is increasing :: The theorem also works for functions that rise and fall.
 - The function has a zero :: This is what you want to show, not a condition.
+>> Continuous on $[a, b]$ || With no breaks or jumps, the graph takes every height between $f(a)$ and $f(b)$.
 >> Every polynomial is continuous || So the theorem always applies to polynomials.
 @@mcq Common mistake
 $f(x) = \dfrac{1}{x - 2}$ has $f(1) = -1$ and $f(3) = 1$. A student says that $f$ must have a zero between $1$ and $3$. What is wrong?
@@ -772,60 +883,68 @@ $f(x) = \dfrac{1}{x - 2}$ has $f(1) = -1$ and $f(3) = 1$. A student says that $f
 - The signs of $f(1)$ and $f(3)$ are the same :: They are different.
 - Nothing. The zero is $x = 2$ :: $f(2)$ is undefined, not $0$.
 - The interval must start at $0$ :: Any interval is allowed.
->> $\dfrac{1}{x - 2} = 0$ has no solution || Check continuity before you use the theorem.
+>> $x - 2 = 0$ at $x = 2$ || $f$ is not defined there, and $2$ is between $1$ and $3$.
+>> $\dfrac{1}{x - 2} = 0$ has no solution || A fraction is $0$ only when its numerator is $0$.
+>> The theorem does not apply || It needs a function that is continuous on the whole interval.
 @@mcq Conclusion
 $g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the theorem tell you about zeros of $g$ between $0$ and $5$?
 * Nothing. There may or may not be zeros :: $0$ is not between $2$ and $3$.
 - There are no zeros :: The graph could dip below the axis and come back.
 - There is exactly one zero :: The values have the same sign, so the theorem gives no zero.
 - There are two zeros :: This is possible, but it is not certain.
->> $2$ and $3$ are both positive || The theorem does give a point where $g(x) = 2.5$.
+>> $2 > 0$ and $3 > 0$ || Both values are positive, so $0$ is not between them.
+>> $g$ may have no zeros, or two || For example, the graph could stay above the axis, or go below it and come back.
+>> $g(x) = 2.5$ has a solution || This is what the theorem does tell you, because $2 < 2.5 < 3$.
 @@frq Basic | Show that a zero exists
 Let $f(x) = x^3 - 4x - 2$.
 (a) [3] Show that $f$ has a zero between $2$ and $3$.
->> $f(2) = -2$ and $f(3) = 13$ || Evaluate at both ends. || 1
->> $f$ is a polynomial, so it is continuous || This condition must be stated. || 1
->> $-2 < 0 < 13$, so there is a zero in the interval || Intermediate value theorem. || 1
+>> $f(2) = 2^3 - 4(2) - 2 = -2$ and $f(3) = 3^3 - 4(3) - 2 = 13$ || Substitute both ends of the interval. || M1
+>> $f$ is a polynomial, so it is continuous || You must state this condition. || R1
+>> $f(2) < 0 < f(3)$ || The signs are different. || A1
+>> $f$ has a zero between $2$ and $3$ || This follows from the intermediate value theorem. || AG
 = $f$ changes sign and is continuous, as required
 ?? (x**3-4*x-2).subs(x,2)==-2 and (x**3-4*x-2).subs(x,3)==13
 (b) [1] Find this zero to 3 significant figures.
->> $x = 2.21$ || Use the root command. || 1
+>> $x = 2.21 \; (2.21431\ldots)$ || Graph $y = x^3 - 4x - 2$ and use G-Solv, then ROOT. Take the root between $2$ and $3$. || A1
 = $2.21$
 ?? near(nsolve(x**3-4*x-2,2.2),2.21)
 @@frq On-level | Close in
 Let $f(x) = x^4 - 3x^3 + 5$.
 (a) [2] Show that $f$ has a zero between $1$ and $2$.
->> $f(1) = 3$ and $f(2) = -3$ || Evaluate at both ends. || 1
->> $f$ is continuous and changes sign || Intermediate value theorem. || 1
+>> $f(1) = 1 - 3 + 5 = 3$ and $f(2) = 16 - 24 + 5 = -3$ || Substitute both ends of the interval. || M1
+>> $f$ is continuous, and $f(2) < 0 < f(1)$ || $f$ is a polynomial, and its sign changes. || R1
+>> $f$ has a zero between $1$ and $2$ || This follows from the intermediate value theorem. || AG
 = The sign changes, as required
 ?? (x**4-3*x**3+5).subs(x,1)==3 and (x**4-3*x**3+5).subs(x,2)==-3
 (b) [3] Find an interval of width $0.25$ that contains this zero, by halving the interval.
->> $f(1.5) = -0.0625$, so the zero is between $1$ and $1.5$ || Keep the half where the sign changes. || 1
->> $f(1.25) = 1.58$, which is positive || Halve again. || 1
->> $1.25 < x < 1.5$ || The sign changes in this half. || 1
+>> $f(1.5) = 5.0625 - 10.125 + 5 = -0.0625$ || Test the middle of the interval. $f(1) > 0$ and $f(1.5) < 0$, so the zero is between $1$ and $1.5$. || M1
+>> $f(1.25) = 2.44140\ldots - 5.85937\ldots + 5 = 1.58 \; (1.58203\ldots)$ || Test the middle of the new interval. || A1
+>> $1.25 < x < 1.5$ || $f(1.25) > 0$ and $f(1.5) < 0$, so the sign changes in this half. Its width is $0.25$. || A1
 = $1.25 < x < 1.5$
 ?? (x**4-3*x**3+5).subs(x,R(3,2))==-R(1,16) and near((x**4-3*x**3+5).subs(x,R(5,4)),1.58)
 (c) [2] $f$ has another real zero. Between which two consecutive integers is it?
->> $f(2) = -3$ and $f(3) = 5$ || Look for another change of sign. || 1
->> Between $2$ and $3$ || Intermediate value theorem. || 1
+>> $f(2) = -3$ and $f(3) = 81 - 81 + 5 = 5$ || Test the next integers and look for another change of sign. || M1
+>> Between $2$ and $3$ || $f$ is continuous and $f(2) < 0 < f(3)$. || A1
 = Between $2$ and $3$
 ?? (x**4-3*x**3+5).subs(x,3)==5
 @@frq Advanced | Use the theorem with a constant
 Let $f(x) = x^3 - 6x + k$.
 (a) [3] Find the values of $k$ for which $f(1)$ and $f(2)$ have opposite signs.
->> $f(1) = k - 5$ and $f(2) = k - 4$ || Evaluate. || 1
->> $k - 5 < 0$ and $k - 4 > 0$ || $f(1)$ is always the smaller of the two. || 1
->> $4 < k < 5$ || Combine. || 1
+>> $f(1) = 1 - 6 + k = k - 5$ and $f(2) = 8 - 12 + k = k - 4$ || Substitute $x = 1$ and $x = 2$. || M1
+>> $k - 5 < 0$ and $k - 4 > 0$ || $k - 5$ is always less than $k - 4$, so it must be the negative one. || M1
+>> $k < 5$ and $k > 4$, so $4 < k < 5$ || Both conditions must be true. || A1
 = $4 < k < 5$
 ?? (x**3-6*x+k).subs(x,1)==k-5 and (x**3-6*x+k).subs(x,2)==k-4
 (b) [3] When $k = 5.5$, both $f(1)$ and $f(2)$ are positive. Show that $f$ still has zeros between $1$ and $2$.
->> $f(1) = 0.5$ and $f(2) = 1.5$ || Evaluate. || 1
->> $f(1.5) = 3.375 - 9 + 5.5 = -0.125$ || Test a point inside the interval. || 1
->> The sign changes twice, so there is a zero in $(1, 1.5)$ and another in $(1.5, 2)$ || Use the theorem on each half. || 1
+>> $f(1) = 1 - 6 + 5.5 = 0.5$ and $f(2) = 8 - 12 + 5.5 = 1.5$ || Substitute the endpoints. The signs are equal, so test a point between them. || M1
+>> $f(1.5) = 3.375 - 9 + 5.5 = -0.125$ || Test the middle of the interval. || A1
+>> $f(1) > 0 > f(1.5)$ and $f(1.5) < 0 < f(2)$, and $f$ is continuous || Use the intermediate value theorem on each half. || R1
+>> $f$ has a zero in $(1, 1.5)$ and another in $(1.5, 2)$ || State the conclusion. || AG
 = $f(1.5) < 0$, so there are at least two zeros
 ?? (x**3-6*x+R(11,2)).subs(x,R(3,2))==-R(1,8)
 (c) [2] What does this show about using only the endpoints of an interval?
->> Equal signs at the endpoints do not prove that there are no zeros || The theorem gives information only when the signs differ. || 2
+>> $f(1)$ and $f(2)$ have the same sign, but there are two zeros between them || Use the result of part (b) as an example. || M1
+>> Equal signs at the endpoints do not prove that there are no zeros || The theorem gives information only when the signs are different. || R1
 = Same signs at the ends do not rule out zeros
 ?? True
 
@@ -837,74 +956,83 @@ A function satisfies $f(-x) = -f(x)$ for every $x$ in its domain. What do you kn
 - It has reflection symmetry in the $y$-axis :: This is $f(-x) = f(x)$, an even function.
 - It has reflection symmetry in the $x$-axis :: A function's graph cannot have this symmetry unless it is $f(x) = 0$.
 - It passes through $(0, 1)$ :: If $0$ is in the domain, then $f(0) = 0$.
->> $f$ is an odd function || Think of $y = x^3$.
+>> $f(-x) = -f(x)$ is the definition of an odd function || Compare $y = x^3$, where $f(-2) = -8 = -f(2)$.
+>> $(a, b)$ on the graph gives $(-a, -b)$ on the graph || Opposite inputs have opposite outputs.
+>> A $180°$ rotation about the origin maps the graph onto itself || This is what happens when both coordinates change sign.
 @@mcq Common mistake
 Which polynomial is an even function?
 * $x^4 - 3x^2 + 7$ :: Every exponent is even. The constant is $7x^0$.
 - $x^4 + 3x$ :: The degree is even, but the term $3x$ has an odd exponent.
 - $(x - 1)^2$ :: This expands to $x^2 - 2x + 1$, which has an odd power.
 - $x^3 - x$ :: Every exponent is odd, so this is an odd function.
->> $(-x)^4 - 3(-x)^2 + 7 = x^4 - 3x^2 + 7$ || An even degree is not enough.
+>> $(-x)^4 - 3(-x)^2 + 7$ || Substitute $-x$ for $x$.
+>> $= x^4 - 3x^2 + 7 = f(x)$ || Even powers of $-x$ are positive, so nothing changes.
+>> Every exponent is even || The constant counts as $7x^0$. An even degree alone is not enough.
 @@mcq First step
 How do you test algebraically whether $f(x) = x^3 + 2x - 1$ is even, odd or neither?
 * Find and simplify $f(-x)$, then compare it with $f(x)$ and $-f(x)$ :: These are the two definitions.
 - Find $f(1)$ and $f(-1)$ only :: Two values can show that a function is neither, but cannot prove that it is even or odd.
 - Look at the degree :: The degree does not decide it. The $-1$ matters here.
 - Solve $f(x) = 0$ :: The zeros do not decide it.
->> $f(-x) = -x^3 - 2x - 1$ || It equals neither one, so $f$ is neither.
+>> $f(-x) = (-x)^3 + 2(-x) - 1 = -x^3 - 2x - 1$ || Substitute $-x$ for $x$ and simplify.
+>> $f(x) = x^3 + 2x - 1$ and $-f(x) = -x^3 - 2x + 1$ || Write the two functions to compare it with.
+>> $f$ is neither even nor odd || $f(-x)$ is not equal to either of them.
 @@mcq Conclusion
 $f$ is an odd function with domain all real numbers, and $f(3) = 8$. What is $f(-3) + f(0)$?
 * $-8$ :: $f(-3) = -8$ and $f(0) = 0$.
 - $8$ :: For an odd function the sign of the output changes.
 - $0$ :: $f(3) + f(-3) = 0$, but the question adds $f(0)$.
 - It cannot be found :: $f(0) = -f(0)$ gives $f(0) = 0$.
->> $-8 + 0$ || Use the definition twice.
+>> $f(-3) = -f(3) = -8$ || Use the definition $f(-x) = -f(x)$.
+>> $f(0) = -f(0)$, so $2f(0) = 0$ and $f(0) = 0$ || Use the definition with $x = 0$, because $-0 = 0$.
+>> $-8 + 0 = -8$ || Add the two values.
 @@frq Basic | Test each function
 Decide whether each function is even, odd or neither. Show your test.
 (a) [2] $f(x) = 2x^3 - 5x$
->> $f(-x) = -2x^3 + 5x$ || Substitute $-x$. || 1
->> $= -f(x)$, so $f$ is odd || Every sign changed. || 1
+>> $f(-x) = 2(-x)^3 - 5(-x) = -2x^3 + 5x$ || Substitute $-x$ for $x$. An odd power keeps the minus sign. || M1
+>> $= -(2x^3 - 5x) = -f(x)$, so $f$ is odd || Every sign changed, so take out $-1$. || A1
 = Odd
 ?? expand((2*x**3-5*x).subs(x,-x)+(2*x**3-5*x))==0
 (b) [2] $g(x) = x^4 + x^2 - 3x$
->> $g(-x) = x^4 + x^2 + 3x$ || Substitute $-x$. || 1
->> This is neither $g(x)$ nor $-g(x)$, so $g$ is neither || Some signs changed and some did not. || 1
+>> $g(-x) = (-x)^4 + (-x)^2 - 3(-x) = x^4 + x^2 + 3x$ || Substitute $-x$ for $x$. || M1
+>> $g(-x) \ne g(x)$ and $g(-x) \ne -g(x)$, so $g$ is neither || Only one of the three signs changed. || A1
 = Neither
 ?? True
 @@frq On-level | Products and symmetry
 $f$ is an even function and $g$ is an odd function.
 (a) [2] Show that $h(x) = f(x)g(x)$ is odd.
->> $h(-x) = f(-x)g(-x) = f(x) \cdot (-g(x))$ || Use both definitions. || 1
->> $= -h(x)$, so $h$ is odd || Take out the minus sign. || 1
+>> $h(-x) = f(-x) \cdot g(-x) = f(x) \cdot \big(-g(x)\big)$ || $f$ is even, so $f(-x) = f(x)$. $g$ is odd, so $g(-x) = -g(x)$. || M1
+>> $= -f(x)g(x) = -h(x)$ || Move the minus sign to the front. || A1
+>> $h$ is odd || This is the definition of an odd function. || AG
 = $h(-x) = -h(x)$, as required
 ?? True
 (b) [2] Check this result with $f(x) = x^2 + 1$ and $g(x) = x^3$.
->> $h(x) = x^5 + x^3$ || Multiply. || 1
->> All the exponents are odd, so $h$ is odd || This agrees with part (a). || 1
+>> $h(x) = (x^2 + 1)(x^3) = x^5 + x^3$ || Multiply the two functions. || M1
+>> $h(-x) = (-x)^5 + (-x)^3 = -x^5 - x^3 = -h(x)$, so $h$ is odd || Substitute $-x$ for $x$. This agrees with part (a). || A1
 = $h(x) = x^5 + x^3$ is odd
 ?? expand((x**2+1)*x**3)==x**5+x**3
 (c) [2] Decide whether $k(x) = g(g(x))$ is even or odd.
->> $k(-x) = g(-g(x))$ || $g(-x) = -g(x)$. || 1
->> $= -g(g(x)) = -k(x)$, so $k$ is odd || Use the definition again. || 1
+>> $k(-x) = g\big(g(-x)\big) = g\big(-g(x)\big)$ || Substitute $-x$, and use $g(-x) = -g(x)$ on the inside. || M1
+>> $= -g\big(g(x)\big) = -k(x)$, so $k$ is odd || Use the definition again on the outside, with $g(x)$ as the input. || A1
 = Odd
 ?? True
 @@frq Advanced | Find the constants
 $P(x) = (a - 2)x^4 + bx^3 + (a + b)x^2 + 6x + c$.
 (a) [3] Find $a$, $b$ and $c$ if $P$ is an odd function.
->> All the even-power coefficients must be $0$ || These are $x^4$, $x^2$ and the constant. || 1
->> $a = 2$ and $c = 0$ || From $a - 2 = 0$ and the constant term. || 1
->> $b = -2$ || From $a + b = 0$. || 1
+>> $a - 2 = 0$, $\; a + b = 0$ and $c = 0$ || An odd function has only odd powers, so the coefficients of $x^4$, $x^2$ and the constant must be $0$. || M1
+>> $a = 2$ and $c = 0$ || Solve the first equation and read the last one. || A1
+>> $b = -a = -2$ || Substitute $a = 2$ into $a + b = 0$. || A1
 = $a = 2$, $b = -2$, $c = 0$
 ?? 2-2==0 and 2+(-2)==0
 (b) [3] For these values, find the zeros of $P$ and explain how the symmetry appears in them.
->> $P(x) = -2x^3 + 6x$ || Substitute. || 1
->> $-2x(x^2 - 3) = 0$, so $x = 0$ or $x = \pm\sqrt3$ || Factor. || 1
->> The nonzero zeros are opposites, and $0$ is a zero || If $P(r) = 0$, then $P(-r) = -P(r) = 0$. || 1
+>> $P(x) = -2x^3 + 6x = -2x(x^2 - 3)$ || Substitute the values, then take out $-2x$. || M1
+>> $x = 0$ or $x^2 = 3$, so $x = 0$, $\sqrt3$ or $-\sqrt3$ || Set each factor equal to $0$. || A1
+>> The zeros are $0$ and the opposite pair $\pm\sqrt3$ || For an odd function, if $P(r) = 0$ then $P(-r) = -P(r) = 0$. || R1
 = $x = 0$, $\pm\sqrt3$
 ?? set(solve(-2*x**3+6*x,x))=={0,sqrt(3),-sqrt(3)}
 (c) [2] Can $P$ be an even function for any $a$, $b$ and $c$? Explain.
->> No, because of the term $6x$ || An even function has no odd powers. || 1
->> Its coefficient does not depend on $a$, $b$ or $c$ || So it can never be $0$. || 1
+>> An even function has no odd powers, but $P$ has the term $6x$ || Even powers do not change when $x$ becomes $-x$, but $6x$ becomes $-6x$. || R1
+>> The coefficient $6$ does not depend on $a$, $b$ or $c$, so no || It can never be $0$. || A1
 = No
 ?? True
 
@@ -916,21 +1044,24 @@ What is the difference between a local maximum and a global maximum?
 - A local maximum is always higher :: No point is higher than a global maximum.
 - A global maximum is always at the vertex :: Only parabolas have a vertex.
 - They are two names for the same thing :: A cubic can have a local maximum and no global one.
->> Compare "near this point" with "everywhere" || A global maximum is also a local one.
+>> Local: higher than the points **near** it || There can be several local maxima on one graph.
+>> Global: higher than, or equal to, **every** point || A global maximum is usually a local maximum too, but a local one is not always global.
 @@mcq Key idea
 What is the greatest number of turning points that a polynomial of degree $5$ can have?
 * $4$ :: A polynomial of degree $n$ has at most $n - 1$ turning points.
 - $5$ :: This is the greatest number of zeros.
 - $6$ :: The number is one less than the degree, not one more.
 - $3$ :: Degree $5$ can have two maxima and two minima.
->> $5 - 1 = 4$ || It can have fewer, as $y = x^5$ has none.
+>> Degree $n$: at most $n - 1$ turning points || Compare: a line has $0$, a parabola has $1$, and a cubic has at most $2$.
+>> $5 - 1 = 4$ || It can have fewer. For example, $y = x^5$ has none.
 @@mcq Common mistake
 $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$. A student says the greatest value of $f$ is $2$. What is wrong?
 * $f(x) \to \infty$ as $x \to \infty$, so there is no greatest value :: For example, $f(3) = 18$.
 - The greatest value is $-1$ :: $-1$ is the $x$-coordinate of the turning point.
 - The greatest value is at the local minimum :: The local minimum is $(1, -2)$.
 - Nothing is wrong :: Check the ends of the graph as well.
->> $f(3) = 27 - 9 = 18 > 2$ || A local maximum is not always global.
+>> $f(x) \to \infty$ as $x \to \infty$ || The degree is odd, so one end goes up without a limit.
+>> $f(3) = 27 - 9 = 18 > 2$ || One value above $2$ shows that $2$ is not the greatest value.
 ?? (x**3-3*x).subs(x,3)==18
 @@mcq Conclusion
 A polynomial graph has exactly $3$ turning points and goes up at both ends. What can you conclude?
@@ -938,48 +1069,50 @@ A polynomial graph has exactly $3$ turning points and goes up at both ends. What
 - Its degree is exactly $4$ :: Degree $6$ can also have $3$ turning points.
 - Its degree is $3$ :: A cubic has at most $2$ turning points.
 - It has four real zeros :: The graph could stay above the $x$-axis.
->> $n - 1 \ge 3$ with $n$ even || So $n = 4, 6, 8, \ldots$
+>> Both ends go up, so the degree is even || Ends that go the same way need an even degree.
+>> $n - 1 \ge 3$, so $n \ge 4$ || A polynomial of degree $n$ has at most $n - 1$ turning points.
 @@frq Basic | Use the calculator
 Let $f(x) = x^3 - 4x^2 + x + 5$.
 (a) [2] Find the local maximum. Give coordinates to 3 significant figures.
->> Use the maximum command near $x = 0$ || Choose a window that shows both turning points. || 1
->> $(0.131, 5.06)$ || Read both coordinates. || 1
+>> $y = x^3 - 4x^2 + x + 5$ || Graph the function in a window that shows both turning points, and use G-Solv, then MAX. || M1
+>> $(0.131, 5.06) \; (0.131482\ldots, 5.06460\ldots)$ || Read both coordinates and round to 3 significant figures. || A1
 = $(0.131, 5.06)$
 ?? near(solve(3*x**2-8*x+1,x),[0.131,2.54]) and near((x**3-4*x**2+x+5).subs(x,(8-sqrt(52))/6),5.06)
 (b) [2] Find the local minimum. Give coordinates to 3 significant figures.
->> Use the minimum command near $x = 2.5$ || The graph turns up again there. || 1
->> $(2.54, -1.88)$ || Read both coordinates. || 1
+>> Lowest point near $x = 2.5$ || On the same graph, use G-Solv, then MIN. || M1
+>> $(2.54, -1.88) \; (2.53518\ldots, -1.87941\ldots)$ || Read both coordinates and round to 3 significant figures. || A1
 = $(2.54, -1.88)$
 ?? near((x**3-4*x**2+x+5).subs(x,(8+sqrt(52))/6),-1.88)
 @@frq On-level | Local and global
 Let $f(x) = -x^4 + 2x^3 + 3x^2 - 2$.
 (a) [4] Find the coordinates of all the turning points, to 3 significant figures.
->> Maximum at $(-0.686, -1.46)$ || Use the maximum command on the left. || 1
->> Minimum at $(0, -2)$ || Use the minimum command in the middle. || 1
->> Maximum at $(2.19, 10.4)$ || Use the maximum command on the right. || 2
+>> $y = -x^4 + 2x^3 + 3x^2 - 2$ || Graph the function. There are three turning points. || M1
+>> Maximum at $(-0.686, -1.46) \; (-0.686140\ldots, -1.45533\ldots)$ || Use G-Solv, then MAX. The first one is on the left. || A1
+>> Minimum at $(0, -2)$ || Use G-Solv, then MIN. || A1
+>> Maximum at $(2.19, 10.4) \; (2.18614\ldots, 10.3928\ldots)$ || Use MAX again and move right. || A1
 = $(-0.686, -1.46)$, $(0, -2)$ and $(2.19, 10.4)$
 ?? near(sorted(solve(diff(-x**4+2*x**3+3*x**2-2,x),x)),[-0.686,0,2.19]) and near([(-x**4+2*x**3+3*x**2-2).subs(x,(3-sqrt(33))/4),(-x**4+2*x**3+3*x**2-2).subs(x,(3+sqrt(33))/4)],[-1.46,10.4])
 (b) [2] State the range of $f$.
->> Both ends go down, so the higher maximum is global || Even degree, negative leading coefficient. || 1
->> $f(x) \le 10.4$ || There is no least value. || 1
+>> $f(x) \to -\infty$ at both ends, so the greatest value is the higher maximum || Compare $-1.46$ and $10.4$. || M1
+>> $f(x) \le 10.4$ || There is no least value, because both ends go down without a limit. || A1
 = $f(x) \le 10.4$
 ?? True
 @@frq Advanced | Volume of a box
 A box made from a sheet of card has volume $V(x) = x(24 - 2x)(18 - 2x)$ cm³, where $x$ cm is its height.
 (a) [2] State the domain of $V$ in this context.
->> $18 - 2x > 0$ and $x > 0$ || Every length is positive. || 1
->> $0 < x < 9$ || Combine. || 1
+>> $x > 0$, $\; 24 - 2x > 0$ and $18 - 2x > 0$ || Every length of the box must be positive. || M1
+>> $x < 12$ and $x < 9$, so $0 < x < 9$ || All conditions must be true, so the smaller limit is the one that counts. || A1
 = $0 < x < 9$
 ?? solve(18-2*x,x)==[9]
 (b) [3] Find the greatest volume and the height that gives it, to 3 significant figures.
->> Graph $V$ for $0 < x < 9$ || Outside this interval the values have no meaning. || 1
->> $x = 3.39$ cm || Use the maximum command. || 1
->> $V = 655$ cm³ || Read the $y$-value. || 1
+>> $y = x(24 - 2x)(18 - 2x)$ for $0 < x < 9$ || Graph $V$ on its domain and use G-Solv, then MAX. || M1
+>> $x = 3.39 \; (3.39444\ldots)$ cm || The $x$-coordinate is the height. || A1
+>> $V = 655 \; (654.977\ldots)$ cm³ || The $y$-coordinate is the greatest volume. || A1
 = $655$ cm³, with height $3.39$ cm
 ?? near(min(solve(diff(x*(24-2*x)*(18-2*x),x),x)),3.39) and near((x*(24-2*x)*(18-2*x)).subs(x,min(solve(diff(x*(24-2*x)*(18-2*x),x),x))),655)
 (c) [3] The box must hold at least $500$ cm³. Find the possible heights.
->> $V(x) = 500$ || Graph $y = 500$ on the same axes. || 1
->> $x = 1.64$ and $x = 5.50$ || Intersections inside the domain. || 1
->> $1.64 \le x \le 5.50$ || The graph is above $500$ between them. || 1
+>> $V(x) = 500$ || "At least $500$" starts at the boundary. Graph $y = 500$ on the same axes. || M1
+>> $x = 1.64 \; (1.63895\ldots)$ and $x = 5.50 \; (5.50387\ldots)$ || Use G-Solv, then INTSECT, for each point inside the domain. || A1
+>> $1.64 \le x \le 5.50$ || The graph of $V$ is above the line $y = 500$ between these points. || A1
 = $1.64 \le x \le 5.50$
 ?? near(sorted(re(N(r)) for r in Poly(x*(24-2*x)*(18-2*x)-500,x).nroots())[:2],[1.64,5.50])
