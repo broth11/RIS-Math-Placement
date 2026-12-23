@@ -1,0 +1,22 @@
+@@shared 2 | set-py-roots
+@@shared 3,4 | set-py-ladder
+@@shared 4 | set-py-distance
+@@mcq 1 | Key idea
+$\sqrt[3]{-64}$ equals
+* $-4$ :: $(-4)^3 = -64$.
+- $4$ :: $4^3$ is $+64$.
+- $-8$ :: That is a square root idea, not a cube root.
+- not a real number :: Cube roots of negatives are real.
+>> $(-4)(-4)(-4) = -64$ || Check by cubing.
+?? (-4)**3==-64
+@@frq 1,2 | On-level | A square garden
+A square garden has area $90$ m².
+(a) [2] Estimate its side to the nearest tenth.
+>> $9.4^2 = 88.36$ and $9.5^2 = 90.25$ || Test tenths on both sides. || M1
+>> $9.5$ m || $90$ is closer to $90.25$. || A1
+= $9.5$ m
+?? near(9.4**2,88.36) and near(9.5**2,90.25)
+(b) [1] Is the side length rational? Explain.
+>> No, because $90$ is not a perfect square || Name the type of root. || R1
+= Irrational
+?? sqrt(90)!=9

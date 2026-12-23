@@ -874,5 +874,172 @@ window.UNITS.e10={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e10-s-m1",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which statement is true?",
+   "opts": [
+    {
+     "t": "$2^{-3} = -8$",
+     "fb": "The exponent does not change the sign.",
+     "ok": false
+    },
+    {
+     "t": "$2^{-3} = \\dfrac18$",
+     "fb": "A negative exponent gives a reciprocal.",
+     "ok": true
+    },
+    {
+     "t": "$2^{-3} = -6$",
+     "fb": "An exponent is not a multiplication.",
+     "ok": false
+    },
+    {
+     "t": "$2^{-3} = \\dfrac16$",
+     "fb": "$2^3$ is $8$, not $6$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2^{-3} = \\dfrac{1}{2^3}$",
+     "r": "Write the reciprocal first."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Exponent rules",
+   "stem": "Simplify, using positive exponents.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "$\\dfrac{a^7 \\cdot a^2}{a^{12}}$",
+     "sol": [
+      {
+       "w": "$\\dfrac{a^9}{a^{12}}$",
+       "r": "Add the exponents on top.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{1}{a^3}$",
+       "r": "Subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{1}{a^3}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "$(5m^4)^2 \\cdot m^{-3}$",
+     "sol": [
+      {
+       "w": "$25m^8 \\cdot m^{-3}$",
+       "r": "Raise each factor to the power.",
+       "m": "M1"
+      },
+      {
+       "w": "$25m^5$",
+       "r": "Add the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$25m^5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which number is the largest?",
+   "opts": [
+    {
+     "t": "$8.5 \\times 10^3$",
+     "fb": "The power is smaller.",
+     "ok": false
+    },
+    {
+     "t": "$9 \\times 10^4$",
+     "fb": "$90\\,000$ is less than $200\\,000$.",
+     "ok": false
+    },
+    {
+     "t": "$7 \\times 10^{-6}$",
+     "fb": "A negative power gives a small number.",
+     "ok": false
+    },
+    {
+     "t": "$2 \\times 10^5$",
+     "fb": "It has the greatest power of $10$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Compare the powers of $10$ first",
+     "r": "The larger power wins."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e10-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Scientific notation",
+   "stem": "A drop of water has a mass of $5 \\times 10^{-5}$ kg.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the mass of $6 \\times 10^7$ drops, in scientific notation.",
+     "sol": [
+      {
+       "w": "$(5 \\cdot 6) \\times 10^{-5 + 7}$",
+       "r": "Multiply the numbers and add exponents.",
+       "m": "M1"
+      },
+      {
+       "w": "$30 \\times 10^2$",
+       "r": "Work out each part.",
+       "m": "M1"
+      },
+      {
+       "w": "$3 \\times 10^3$ kg",
+       "r": "Make the first number less than $10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3 \\times 10^3$ kg"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  }
+ ]
 };

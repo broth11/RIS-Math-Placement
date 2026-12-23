@@ -1,0 +1,48 @@
+@@mcq 1,2 | Key idea
+A scatter plot of age of a car against its value falls from left to right. The association is
+* negative :: As one goes up, the other goes down.
+- positive :: That rises from left to right.
+- none :: There is a clear pattern.
+- impossible to describe :: The direction shows it.
+>> Falling pattern || Read the direction of the points.
+@@mcq 4 | First step
+Which display best shows how a whole budget is split into parts?
+* a circle graph :: Each slice is a share of the whole.
+- a scatter plot :: That compares two number variables.
+- a line graph :: That shows change over time.
+- a stem-and-leaf plot :: That lists number data.
+>> Parts of a whole || Match the display to the purpose.
+@@frq 1,2 | On-level | A line of fit
+A line of fit for temperature $x$ in degrees and drinks sold $y$ is $y = 6x - 90$.
+(a) [2] Predict the sales at $32$ degrees.
+>> $y = 6(32) - 90$ || Put the temperature into the rule. || M1
+>> $102$ drinks || Work out the value. || A1
+= $102$
+?? 6*32-90==102
+(b) [2] What does the slope mean?
+>> About $6$ more drinks are sold || Say what changes in $y$. || M1
+>> for each degree warmer || Say what changes in $x$. || R1
+= $6$ more drinks per degree
+?? 6*33-90-(6*32-90)==6
+@@frq 3 | On-level | Survey
+| ¦ Walks ¦ Rides
+| Grade 7 ¦ 18 ¦ 42
+| Grade 8 ¦ 24 ¦ 36
+
+(a) [2] What fraction of Grade 8 students walk?
+>> $\dfrac{24}{24 + 36}$ || Use the Grade 8 row only. || M1
+>> $\dfrac25$ || Simplify the fraction. || A1
+= $\dfrac25$
+?? R(24,60)==R(2,5)
+(b) [2] Which grade has the larger share of walkers?
+>> Grade 7: $\dfrac{18}{60} = 0.3$ || Find the other share. || M1
+>> Grade 8, since $0.4 > 0.3$ || Compare the two shares. || A1
+= Grade 8
+?? R(24,60)>R(18,60)
+@@frq 4 | Advanced | Which display
+A class records the heights of $30$ students.
+(a) [2] Name a suitable display and say why.
+>> A histogram || Choose a display for grouped number data. || A1
+>> It shows how many heights fall in each interval || Give the reason. || R1
+= Histogram
+?? 30>0

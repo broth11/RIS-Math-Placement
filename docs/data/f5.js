@@ -1517,5 +1517,274 @@ window.UNITS.f5={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f5-s-m1",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "Which set of pairs is **not** a function?",
+   "opts": [
+    {
+     "t": "$(1, 4), (2, 4), (3, 4)$",
+     "fb": "Outputs may repeat.",
+     "ok": false
+    },
+    {
+     "t": "$(5, 2), (6, 2), (7, 9)$",
+     "fb": "Each input has one output.",
+     "ok": false
+    },
+    {
+     "t": "$(2, 5), (2, 6), (3, 7)$",
+     "fb": "The input $2$ has two outputs.",
+     "ok": true
+    },
+    {
+     "t": "$(0, 0), (1, 1), (2, 4)$",
+     "fb": "Each input has one output.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Each input needs exactly one output",
+     "r": "Look for a repeated input."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A linear model",
+   "stem": "A candle is $24$ cm tall. It burns down $1.5$ cm every hour.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write its height $h$ as a function of the time $t$ in hours.",
+     "sol": [
+      {
+       "w": "Start $24$, rate $-1.5$",
+       "r": "Find the start value and the rate.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 24 - 1.5t$",
+       "r": "Write the linear rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$h = 24 - 1.5t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "When is the candle $9$ cm tall?",
+     "sol": [
+      {
+       "w": "$9 = 24 - 1.5t$",
+       "r": "Put the height into the rule.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 10$ hours",
+       "r": "Solve for the time.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$ hours"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which situation has a discrete domain?",
+   "opts": [
+    {
+     "t": "the number of tickets sold",
+     "fb": "Only whole numbers make sense.",
+     "ok": true
+    },
+    {
+     "t": "the time of a race",
+     "fb": "Any value in an interval works.",
+     "ok": false
+    },
+    {
+     "t": "the mass of water in a tank",
+     "fb": "Any amount is possible.",
+     "ok": false
+    },
+    {
+     "t": "the height of a growing plant",
+     "fb": "Height changes smoothly.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Counting gives separate values",
+     "r": "Ask if values between are possible."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-s-m3",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A table has $x = 1, 2, 4$ and $y = 3, 5, 9$. A student says it is not linear because the $y$ differences are $2$ and $4$. What is right?",
+   "opts": [
+    {
+     "t": "It is linear: the rate is $2$ each time",
+     "fb": "Divide each difference by the change in $x$.",
+     "ok": true
+    },
+    {
+     "t": "The data cannot be compared",
+     "fb": "Rates of change can be.",
+     "ok": false
+    },
+    {
+     "t": "The rate is $4$",
+     "fb": "Divide $4$ by $2$.",
+     "ok": false
+    },
+    {
+     "t": "It is not linear",
+     "fb": "The $x$ steps are unequal, so differences are not enough.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{5-3}{2-1} = 2$ and $\\dfrac{9-5}{4-2} = 2$",
+     "r": "Compare the rates of change."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Function notation",
+   "stem": "Let $g(x) = 5 - 2x$ with domain $-1 \\le x \\le 4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $g(-1)$ and $g(4)$.",
+     "sol": [
+      {
+       "w": "$g(-1) = 7$",
+       "r": "Put $-1$ into the rule.",
+       "m": "A1"
+      },
+      {
+       "w": "$g(4) = -3$",
+       "r": "Put $4$ into the rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7$ and $-3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State the range.",
+     "sol": [
+      {
+       "w": "The graph falls from $7$ to $-3$",
+       "r": "Use the end values.",
+       "m": "M1"
+      },
+      {
+       "w": "$-3 \\le g(x) \\le 7$",
+       "r": "Write the range.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-3 \\le g(x) \\le 7$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f5-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A sequence",
+   "stem": "An arithmetic sequence starts $7, 12, 17, \\ldots$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a rule for the $n$th term.",
+     "sol": [
+      {
+       "w": "$a_n = 7 + 5(n - 1)$",
+       "r": "Use the first term and the difference.",
+       "m": "M1"
+      },
+      {
+       "w": "$a_n = 5n + 2$",
+       "r": "Simplify the rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a_n = 5n + 2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which term equals $97$?",
+     "sol": [
+      {
+       "w": "$5n + 2 = 97$",
+       "r": "Set the rule equal to the value.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 19$",
+       "r": "Solve for the term number.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$19$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": true
+  }
+ ]
 };

@@ -1122,5 +1122,223 @@ window.UNITS.e7={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e7-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Between which two whole numbers is $\\sqrt{70}$?",
+   "opts": [
+    {
+     "t": "$7$ and $8$",
+     "fb": "$\\sqrt{64}$ is already $8$.",
+     "ok": false
+    },
+    {
+     "t": "$8$ and $9$",
+     "fb": "$64 < 70 < 81$.",
+     "ok": true
+    },
+    {
+     "t": "$35$ and $36$",
+     "fb": "A square root is not half.",
+     "ok": false
+    },
+    {
+     "t": "$9$ and $10$",
+     "fb": "$9^2 = 81 > 70$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$8^2 = 64$ and $9^2 = 81$",
+     "r": "Find the squares on both sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A ladder",
+   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "How high up the wall does it reach?",
+     "sol": [
+      {
+       "w": "$h^2 + 2.5^2 = 6.5^2$",
+       "r": "The ladder is the hypotenuse.",
+       "m": "M1"
+      },
+      {
+       "w": "$h^2 = 36$",
+       "r": "Subtract the squares.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 6$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ m"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Three points",
+   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of $PQ$.",
+     "sol": [
+      {
+       "w": "$\\sqrt{8^2 + 6^2}$",
+       "r": "Use the distance formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$10$",
+       "r": "Work out the root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Show that triangle $PQT$ has a right angle at $Q$.",
+     "sol": [
+      {
+       "w": "$QT = 5$ and $PT = \\sqrt{125}$",
+       "r": "Find the other two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$10^2 + 5^2 = 125$",
+       "r": "Compare the squares of the sides.",
+       "m": "M1"
+      },
+      {
+       "w": "The converse of the theorem gives a right angle at $Q$",
+       "r": "State the conclusion.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Shown"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$\\sqrt[3]{-64}$ equals",
+   "opts": [
+    {
+     "t": "$-8$",
+     "fb": "That is a square root idea, not a cube root.",
+     "ok": false
+    },
+    {
+     "t": "$-4$",
+     "fb": "$(-4)^3 = -64$.",
+     "ok": true
+    },
+    {
+     "t": "not a real number",
+     "fb": "Cube roots of negatives are real.",
+     "ok": false
+    },
+    {
+     "t": "$4$",
+     "fb": "$4^3$ is $+64$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(-4)(-4)(-4) = -64$",
+     "r": "Check by cubing."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e7-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square garden",
+   "stem": "A square garden has area $90$ m².",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Estimate its side to the nearest tenth.",
+     "sol": [
+      {
+       "w": "$9.4^2 = 88.36$ and $9.5^2 = 90.25$",
+       "r": "Test tenths on both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$9.5$ m",
+       "r": "$90$ is closer to $90.25$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9.5$ m"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Is the side length rational? Explain.",
+     "sol": [
+      {
+       "w": "No, because $90$ is not a perfect square",
+       "r": "Name the type of root.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Irrational"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  }
+ ]
 };

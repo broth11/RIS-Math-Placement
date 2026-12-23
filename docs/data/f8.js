@@ -1505,5 +1505,196 @@ window.UNITS.f8={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f8-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which parabola opens downward and has vertex $(0, 4)$?",
+   "opts": [
+    {
+     "t": "$y = -2x^2 + 4$",
+     "fb": "The leading number is negative and $c = 4$.",
+     "ok": true
+    },
+    {
+     "t": "$y = -(x + 4)^2$",
+     "fb": "The vertex is $(-4, 0)$.",
+     "ok": false
+    },
+    {
+     "t": "$y = -2x^2 - 4$",
+     "fb": "The vertex is $(0, -4)$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 2x^2 + 4$",
+     "fb": "That opens upward.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$a < 0$ and $c = 4$",
+     "r": "Read the sign and the constant."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "The $y$-values $4, 8, 16, 32$ for $x = 1, 2, 3, 4$ are best modeled by",
+   "opts": [
+    {
+     "t": "a quadratic function",
+     "fb": "The second differences are not constant.",
+     "ok": false
+    },
+    {
+     "t": "an exponential function",
+     "fb": "Each value doubles.",
+     "ok": true
+    },
+    {
+     "t": "a linear function",
+     "fb": "The differences are not constant.",
+     "ok": false
+    },
+    {
+     "t": "none of these",
+     "fb": "There is a constant ratio.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{8}{4} = \\dfrac{16}{8} = 2$",
+     "r": "Check the ratios."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Focus",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "A parabola has equation $y = \\dfrac{1}{20}x^2$. Find its focus.",
+     "sol": [
+      {
+       "w": "$\\dfrac{1}{4p} = \\dfrac{1}{20}$",
+       "r": "Compare with the focus form.",
+       "m": "M1"
+      },
+      {
+       "w": "$4p = 20$",
+       "r": "Take reciprocals of both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(0, 5)$",
+       "r": "The focus is at height $p$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(0, 5)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Two forms",
+   "stem": "Let $f(x) = x^2 - 8x + 7$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the axis of symmetry and the vertex.",
+     "sol": [
+      {
+       "w": "$x = -\\dfrac{-8}{2} = 4$",
+       "r": "Use the axis formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$f(4) = 16 - 32 + 7$",
+       "r": "Put $x = 4$ into the rule.",
+       "m": "M1"
+      },
+      {
+       "w": "Vertex $(4, -9)$",
+       "r": "Write the point.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 4$, $(4, -9)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $f$ in the form $(x - h)^2 + k$.",
+     "sol": [
+      {
+       "w": "$h = 4$ and $k = -9$",
+       "r": "Use the vertex.",
+       "m": "M1"
+      },
+      {
+       "w": "$f(x) = (x - 4)^2 - 9$",
+       "r": "Write the vertex form.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(x - 4)^2 - 9$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Give the range.",
+     "sol": [
+      {
+       "w": "The parabola opens upward",
+       "r": "Read the leading coefficient.",
+       "m": "M1"
+      },
+      {
+       "w": "$f(x) \\ge -9$",
+       "r": "The vertex is the lowest point.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$f(x) \\ge -9$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    4,
+    5
+   ],
+   "calc": true
+  }
+ ]
 };

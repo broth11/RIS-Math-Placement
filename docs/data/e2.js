@@ -1679,5 +1679,284 @@ window.UNITS.e2={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e2-s-m1",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "Two figures are congruent when",
+   "opts": [
+    {
+     "t": "they have the same angles only",
+     "fb": "The sides may differ in length.",
+     "ok": false
+    },
+    {
+     "t": "one is a dilation of the other",
+     "fb": "A dilation can change the size.",
+     "ok": false
+    },
+    {
+     "t": "they have the same perimeter",
+     "fb": "Different shapes can share a perimeter.",
+     "ok": false
+    },
+    {
+     "t": "a rigid motion maps one onto the other",
+     "fb": "Slides, flips and turns keep size and shape.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Same size and same shape",
+     "r": "Recall the meaning of congruent."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The point $(3, -5)$ is rotated $180^\\circ$ about the origin. Its image is",
+   "opts": [
+    {
+     "t": "$(3, 5)$",
+     "fb": "That is a reflection in the $x$-axis.",
+     "ok": false
+    },
+    {
+     "t": "$(-3, 5)$",
+     "fb": "Both signs change.",
+     "ok": true
+    },
+    {
+     "t": "$(-5, 3)$",
+     "fb": "A half turn does not swap the coordinates.",
+     "ok": false
+    },
+    {
+     "t": "$(-3, -5)$",
+     "fb": "That is a reflection in the $y$-axis.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x, y) \\to (-x, -y)$",
+     "r": "Use the half-turn rule."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-s-m3",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Two similar rectangles have side lengths in the ratio $2 : 5$. Their areas are in the ratio",
+   "opts": [
+    {
+     "t": "$4 : 10$",
+     "fb": "Square each number.",
+     "ok": false
+    },
+    {
+     "t": "$4 : 25$",
+     "fb": "Square the side ratio.",
+     "ok": true
+    },
+    {
+     "t": "$2 : 5$",
+     "fb": "That is the ratio of the perimeters.",
+     "ok": false
+    },
+    {
+     "t": "$8 : 125$",
+     "fb": "That is for volumes.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2^2 : 5^2$",
+     "r": "Areas use the square of the ratio."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6,
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two moves",
+   "stem": "The point $A(-5, 2)$ is reflected in the $y$-axis and then translated $3$ units down.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the final image.",
+     "sol": [
+      {
+       "w": "$(5, 2)$",
+       "r": "Change the sign of $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(5, 2 - 3)$",
+       "r": "Subtract $3$ from $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(5, -1)$",
+       "r": "Write the final point.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(5, -1)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Would the order of the two moves change the answer here?",
+     "sol": [
+      {
+       "w": "No, since one changes only $x$ and the other only $y$",
+       "r": "Compare what each move changes.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Enlarge",
+   "stem": "A triangle has vertices $(1, 1)$, $(4, 1)$ and $(1, 3)$. It is dilated by scale factor $3$ about the origin.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the image of each vertex.",
+     "sol": [
+      {
+       "w": "$(3, 3)$ and $(12, 3)$",
+       "r": "Multiply both coordinates by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(3, 3), (12, 3), (3, 9)$",
+       "r": "Do the same for the third.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, 3), (12, 3), (3, 9)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is the image similar to the original, congruent to it, or both?",
+     "sol": [
+      {
+       "w": "The sides are $3$ times as long and the angles are equal",
+       "r": "Compare sides and angles.",
+       "m": "M1"
+      },
+      {
+       "w": "Similar, not congruent",
+       "r": "The size has changed.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Similar only"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Similar gardens",
+   "stem": "Two gardens are similar rectangles. The small one is $6$ m by $8$ m. The large one has perimeter $70$ m.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the dimensions of the large garden.",
+     "sol": [
+      {
+       "w": "Small perimeter $28$ m",
+       "r": "Add all four sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = \\dfrac{70}{28} = 2.5$",
+       "r": "Divide the perimeters.",
+       "m": "M1"
+      },
+      {
+       "w": "$15$ m by $20$ m",
+       "r": "Multiply each side by the factor.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$ m by $20$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the area of the large garden.",
+     "sol": [
+      {
+       "w": "$15 \\cdot 20$",
+       "r": "Multiply the two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$300$ m²",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$300$ m²"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    1,
+    4,
+    7
+   ],
+   "calc": false
+  }
+ ]
 };

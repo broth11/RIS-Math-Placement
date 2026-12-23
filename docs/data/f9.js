@@ -1211,5 +1211,234 @@ window.UNITS.f9={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f9-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "How many real solutions does $x^2 - 10x + 25 = 0$ have?",
+   "opts": [
+    {
+     "t": "three",
+     "fb": "A quadratic has at most two.",
+     "ok": false
+    },
+    {
+     "t": "one",
+     "fb": "The discriminant is $0$.",
+     "ok": true
+    },
+    {
+     "t": "two",
+     "fb": "That needs a positive discriminant.",
+     "ok": false
+    },
+    {
+     "t": "none",
+     "fb": "That needs a negative discriminant.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$100 - 100 = 0$",
+     "r": "Find the discriminant."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "To solve $(x - 7)^2 = 20$, first",
+   "opts": [
+    {
+     "t": "take both square roots of each side",
+     "fb": "The square is already alone.",
+     "ok": true
+    },
+    {
+     "t": "add $7$ to $20$ before taking roots",
+     "fb": "Undo the square first.",
+     "ok": false
+    },
+    {
+     "t": "expand and then divide by $x$",
+     "fb": "That is not needed and loses solutions.",
+     "ok": false
+    },
+    {
+     "t": "divide both sides by $7$",
+     "fb": "The $7$ is inside the bracket.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x - 7 = \\pm\\sqrt{20}$",
+     "r": "Take the square root of both sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Square roots",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $3(x + 1)^2 = 48$.",
+     "sol": [
+      {
+       "w": "$(x + 1)^2 = 16$",
+       "r": "Divide both sides by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + 1 = \\pm 4$",
+       "r": "Take both square roots.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$ or $x = -5$",
+       "r": "Subtract $1$ from each.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3, -5$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Two methods",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x^2 + 4x - 3 = 0$ and give exact answers.",
+     "sol": [
+      {
+       "h": "Method 1: Completing the square"
+      },
+      {
+       "w": "$x^2 + 4x = 3$",
+       "r": "Move the constant across.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x + 2)^2 = 7$",
+       "r": "Add $4$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + 2 = \\pm\\sqrt7$",
+       "r": "Take both square roots.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = -2 \\pm \\sqrt7$",
+       "r": "Subtract $2$ from each.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: The quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 + 12}}{2}$",
+       "r": "Put the values into the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{-4 \\pm \\sqrt{28}}{2}$",
+       "r": "Work under the root.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\sqrt{28} = 2\\sqrt7$",
+       "r": "Simplify the radical.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = -2 \\pm \\sqrt7$",
+       "r": "Divide both terms by $2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-2 \\pm \\sqrt7$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Line and parabola",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $y = x^2 + 1$ and $y = 4x - 2$.",
+     "sol": [
+      {
+       "w": "$x^2 + 1 = 4x - 2$",
+       "r": "Set the two rules equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - 4x + 3 = 0$",
+       "r": "Collect on one side.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 1$ or $x = 3$",
+       "r": "Factor and solve.",
+       "m": "A1"
+      },
+      {
+       "w": "$(1, 2)$ and $(3, 10)$",
+       "r": "Use the line for each height.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(1, 2)$, $(3, 10)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  }
+ ]
 };

@@ -1,0 +1,48 @@
+@@mcq 1 | Definition
+Which symbol means "at least"?
+* $\ge$ :: The value may equal the limit or be greater.
+- $>$ :: That leaves out the limit itself.
+- $\le$ :: That means at most.
+- $<$ :: That means less than.
+>> At least $=$ this much or more || Read the words.
+@@mcq 3 | Common mistake
+To solve $-4x \le 20$, a student writes $x \le -5$. What is right?
+* $x \ge -5$ :: Dividing by a negative flips the symbol.
+- $x \le 5$ :: The sign of $20 \div (-4)$ is negative.
+- $x \ge 5$ :: $20 \div (-4) = -5$.
+- $x \le -5$ :: Check $x = -10$: $40 \le 20$ is false.
+>> Divide by $-4$ and reverse the symbol || Apply the negative divisor rule.
+?? -4*(-5)<=20 and not -4*(-10)<=20
+@@frq 1,2 | On-level | Add and graph
+(a) [3] Solve $x - 7 > -10$ and graph the solution.
+>> $x > -3$ || Add $7$ to both sides. || M1
+>> [[nl -8 4 | (-3,oo)]] || Use an open circle at $-3$. || M1
+>> Shade to the right || Numbers greater than $-3$ are to the right. || A1
+= $x > -3$
+?? -2-7>-10 and not -3-7>-10
+@@frq 4 | On-level | Both sides
+(a) [3] Solve $3(x - 2) \ge 5x + 4$.
+>> $3x - 6 \ge 5x + 4$ || Multiply out the bracket. || M1
+>> $-2x \ge 10$ || Subtract $5x$ and add $6$. || M1
+>> $x \le -5$ || Divide by $-2$ and reverse the symbol. || A1
+= $x \le -5$
+?? 3*(-6-2)>=5*(-6)+4 and not 3*(0-2)>=4
+@@frq 5 | On-level | Test a point
+(a) [3] Is $(2, -1)$ a solution of $y < -2x + 4$? Explain using the graph.
+>> $-2(2) + 4 = 0$ || Find the boundary height at $x = 2$. || M1
+>> $-1 < 0$, so yes || Compare the point with the line. || A1
+>> It lies below the dashed boundary || Describe where the point is. || R1
+= Yes
+?? -1<-2*2+4
+@@frq 3,4 | Advanced | A budget
+You have $500$ baht. A ticket costs $80$ baht and there is a single booking fee of $35$ baht.
+(a) [2] Write an inequality for the number of tickets $n$.
+>> $80n + 35$ is the total cost || Write the total cost. || M1
+>> $80n + 35 \le 500$ || The cost cannot exceed the money. || A1
+= $80n + 35 \le 500$
+?? 80*5+35<=500
+(b) [2] What is the greatest number of tickets?
+>> $n \le 5.8125$ || Subtract $35$ and divide by $80$. || M1
+>> $5$ tickets || Tickets are whole numbers. || A1
+= $5$
+?? 80*5+35<=500<80*6+35

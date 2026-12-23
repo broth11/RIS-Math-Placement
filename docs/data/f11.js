@@ -1869,5 +1869,258 @@ window.UNITS.f11={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f11-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The pair $(x, y)$ satisfies $xy = 36$. Then $y$",
+   "opts": [
+    {
+     "t": "is linear in $x$",
+     "fb": "The graph is a curve.",
+     "ok": false
+    },
+    {
+     "t": "varies directly with $x$",
+     "fb": "That needs a constant ratio.",
+     "ok": false
+    },
+    {
+     "t": "varies inversely with $x$",
+     "fb": "The product is constant.",
+     "ok": true
+    },
+    {
+     "t": "does not depend on $x$",
+     "fb": "$y$ changes as $x$ does.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = \\dfrac{36}{x}$",
+     "r": "Solve for $y$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which value must be excluded from $\\dfrac{x + 2}{x - 8}$?",
+   "opts": [
+    {
+     "t": "$-2$",
+     "fb": "That makes the top zero, which is allowed.",
+     "ok": false
+    },
+    {
+     "t": "$-8$",
+     "fb": "$-8 - 8 = -16$, which is fine.",
+     "ok": false
+    },
+    {
+     "t": "$8$",
+     "fb": "The denominator is zero there.",
+     "ok": true
+    },
+    {
+     "t": "$2$",
+     "fb": "The denominator is $-6$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x - 8 = 0$",
+     "r": "Set the denominator to zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Asymptotes",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "For $y = \\dfrac{1}{x - 4} - 3$, give both asymptotes and the value of $y$ at $x = 5$.",
+     "sol": [
+      {
+       "w": "$x = 4$",
+       "r": "The denominator is zero there.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = -3$",
+       "r": "The fraction tends to zero.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = -2$ at $x = 5$",
+       "r": "Put $x = 5$ into the rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 4$, $y = -3$, $-2$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Undo a rule",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the inverse of $f(x) = \\dfrac{x - 1}{4}$.",
+     "sol": [
+      {
+       "w": "$x = \\dfrac{y - 1}{4}$",
+       "r": "Swap the two variables.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x = y - 1$",
+       "r": "Multiply both sides by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$f^{-1}(x) = 4x + 1$",
+       "r": "Solve for $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4x + 1$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Simplify",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{x^2 - 25}{3x} \\div \\dfrac{x + 5}{x^2}$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{(x - 5)(x + 5)}{3x} \\cdot \\dfrac{x^2}{x + 5}$",
+       "r": "Factor and flip the divisor.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{(x - 5) x^2}{3x}$",
+       "r": "Cancel the common bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{x(x - 5)}{3}$",
+       "r": "Cancel one $x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{x(x-5)}{3}$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Divide $x^2 + 5x + 9$ by $x + 2$.",
+     "sol": [
+      {
+       "w": "$x(x + 2) = x^2 + 2x$, leaving $3x + 9$",
+       "r": "Start the long division.",
+       "m": "M1"
+      },
+      {
+       "w": "$3(x + 2) = 3x + 6$, leaving $3$",
+       "r": "Take the next step.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + 3 + \\dfrac{3}{x + 2}$",
+       "r": "Write the quotient and remainder.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x + 3 + \\dfrac{3}{x+2}$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    4,
+    5,
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-s-f4",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Add and solve",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\dfrac{1}{x} + \\dfrac{1}{2x} = \\dfrac{3}{8}$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{3}{2x} = \\dfrac{3}{8}$",
+       "r": "Add over the denominator $2x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x = 8$",
+       "r": "Compare the denominators.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 4$, and $x \\ne 0$",
+       "r": "Solve and check the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    7,
+    8
+   ],
+   "calc": true
+  }
+ ]
 };

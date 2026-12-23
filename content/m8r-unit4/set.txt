@@ -1,0 +1,23 @@
+@@shared 1,2,4 | set-ln-slope
+@@shared 2,6,7 | set-ln-points
+@@shared 5,8 | set-ln-para
+@@mcq 3 | Key idea
+$y$ is proportional to $x$, and $y = 28$ when $x = 8$. The constant of proportionality is
+* $3.5$ :: $k = \dfrac{28}{8}$.
+- $\dfrac{2}{7}$ :: That is $\dfrac{x}{y}$.
+- $20$ :: Proportional means divide, not subtract.
+- $224$ :: That is the product.
+>> $k = \dfrac{y}{x} = \dfrac{28}{8}$ || Divide $y$ by $x$.
+?? R(28,8)==R(7,2)
+@@frq 3,4 | On-level | Water tank
+A pump fills a tank. After $4$ minutes it holds $90$ liters, and after $10$ minutes it holds $225$ liters.
+(a) [2] Is the volume proportional to the time? Explain.
+>> $\dfrac{90}{4} = 22.5$ and $\dfrac{225}{10} = 22.5$ || Compare the two ratios. || M1
+>> Yes, the ratio is constant || State the conclusion. || R1
+= Yes
+?? R(90,4)==R(225,10)
+(b) [2] How much is in the tank after $14$ minutes?
+>> $V = 22.5t$ || Use the constant ratio. || M1
+>> $315$ liters || Put $t = 14$ into the rule. || A1
+= $315$ liters
+?? near(22.5*14,315)

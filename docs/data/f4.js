@@ -1393,5 +1393,233 @@ window.UNITS.f4={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f4-s-m1",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The lines in a system have the same slope and different $y$-intercepts. The system has",
+   "opts": [
+    {
+     "t": "two solutions",
+     "fb": "Two different lines meet at most once.",
+     "ok": false
+    },
+    {
+     "t": "infinitely many solutions",
+     "fb": "That needs the same intercept too.",
+     "ok": false
+    },
+    {
+     "t": "one solution",
+     "fb": "That needs different slopes.",
+     "ok": false
+    },
+    {
+     "t": "no solution",
+     "fb": "The lines are parallel and never meet.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Parallel lines never cross",
+     "r": "Compare slopes, then intercepts."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve the system",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $4x + 3y = 6$ and $2x - y = 8$.",
+     "sol": [
+      {
+       "w": "$y = 2x - 8$",
+       "r": "Solve the second equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x + 3(2x - 8) = 6$",
+       "r": "Substitute into the first equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$10x = 30$, so $x = 3$",
+       "r": "Expand, then solve for $x$.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = -2$",
+       "r": "Substitute back for $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, -2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Coins",
+   "stem": "A box holds $32$ coins. Each is a $5$-baht coin or a $10$-baht coin, and together they are worth $245$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system of equations.",
+     "sol": [
+      {
+       "w": "$a + b = 32$",
+       "r": "Count the coins of both kinds.",
+       "m": "A1"
+      },
+      {
+       "w": "$5a + 10b = 245$",
+       "r": "Add the values of the coins.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a + b = 32$ and $5a + 10b = 245$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "How many coins of each kind are there?",
+     "sol": [
+      {
+       "w": "$5a + 5b = 160$",
+       "r": "Multiply the first equation by $5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5b = 85$, so $b = 17$",
+       "r": "Subtract from the second equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$a = 15$",
+       "r": "Use the first equation again.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$ five-baht and $17$ ten-baht coins"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which point is a solution of both $y > x + 1$ and $y \\le 6$?",
+   "opts": [
+    {
+     "t": "$(4, 5)$",
+     "fb": "$5$ is not greater than $5$.",
+     "ok": false
+    },
+    {
+     "t": "$(2, 5)$",
+     "fb": "$5 > 3$ and $5 \\le 6$.",
+     "ok": true
+    },
+    {
+     "t": "$(3, 2)$",
+     "fb": "$2$ is not greater than $4$.",
+     "ok": false
+    },
+    {
+     "t": "$(1, 7)$",
+     "fb": "$7$ is greater than $6$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Test each inequality",
+     "r": "A solution must satisfy both."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A shaded region",
+   "stem": "A club sells $x$ small and $y$ large shirts. It can print at most $40$ shirts, and it wants at least $3000$ baht. A small shirt earns $60$ baht and a large one $100$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the system of inequalities for $x, y \\ge 0$.",
+     "sol": [
+      {
+       "w": "$x + y \\le 40$",
+       "r": "Limit the number of shirts.",
+       "m": "A1"
+      },
+      {
+       "w": "$60x + 100y \\ge 3000$",
+       "r": "Require the money earned.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x + y \\le 40$ and $60x + 100y \\ge 3000$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is $10$ small and $20$ large shirts a solution?",
+     "sol": [
+      {
+       "w": "$30 \\le 40$ but $2600 < 3000$",
+       "r": "Put the point into both.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "One inequality fails.",
+       "m": "A1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  }
+ ]
 };

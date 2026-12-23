@@ -1031,5 +1031,220 @@ window.UNITS.f10={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f10-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Between which two whole numbers is $\\sqrt{70}$?",
+   "opts": [
+    {
+     "t": "$35$ and $36$",
+     "fb": "A square root is not half.",
+     "ok": false
+    },
+    {
+     "t": "$9$ and $10$",
+     "fb": "$9^2 = 81 > 70$.",
+     "ok": false
+    },
+    {
+     "t": "$8$ and $9$",
+     "fb": "$64 < 70 < 81$.",
+     "ok": true
+    },
+    {
+     "t": "$7$ and $8$",
+     "fb": "$\\sqrt{64}$ is already $8$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$8^2 = 64$ and $9^2 = 81$",
+     "r": "Find the squares on both sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A ladder",
+   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "How high up the wall does it reach?",
+     "sol": [
+      {
+       "w": "$h^2 + 2.5^2 = 6.5^2$",
+       "r": "The ladder is the hypotenuse.",
+       "m": "M1"
+      },
+      {
+       "w": "$h^2 = 36$",
+       "r": "Subtract the squares.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 6$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ m"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Three points",
+   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of $PQ$.",
+     "sol": [
+      {
+       "w": "$\\sqrt{8^2 + 6^2}$",
+       "r": "Use the distance formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$10$",
+       "r": "Work out the root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Show that triangle $PQT$ has a right angle at $Q$.",
+     "sol": [
+      {
+       "w": "$QT = 5$ and $PT = \\sqrt{125}$",
+       "r": "Find the other two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$10^2 + 5^2 = 125$",
+       "r": "Compare the squares of the sides.",
+       "m": "M1"
+      },
+      {
+       "w": "The converse of the theorem gives a right angle at $Q$",
+       "r": "State the conclusion.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Shown"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The range of $y = \\sqrt{x} + 6$ is",
+   "opts": [
+    {
+     "t": "$y \\ge 6$",
+     "fb": "The root is at least $0$.",
+     "ok": true
+    },
+    {
+     "t": "all real numbers",
+     "fb": "A square root cannot be negative.",
+     "ok": false
+    },
+    {
+     "t": "$x \\ge 6$",
+     "fb": "That describes $x$, not $y$.",
+     "ok": false
+    },
+    {
+     "t": "$y \\ge 0$",
+     "fb": "The graph is shifted up.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\sqrt{x} \\ge 0$, so $y \\ge 6$",
+     "r": "Add $6$ to the smallest root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Root meets line",
+   "stem": "The curve is $y = \\sqrt{x + 10}$ and the line is $y = x - 2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find where they meet.",
+     "sol": [
+      {
+       "w": "$x + 10 = (x - 2)^2$",
+       "r": "Square both sides of the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - 5x - 6 = 0$",
+       "r": "Collect on one side.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 6$ or $x = -1$; only $6$ works",
+       "r": "Check both values in the equation.",
+       "m": "R1"
+      },
+      {
+       "w": "$(6, 4)$",
+       "r": "Find the value of $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(6, 4)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  }
+ ]
 };

@@ -1118,5 +1118,183 @@ window.UNITS.e5={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e5-s-m1",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The lines in a system have the same slope and different $y$-intercepts. The system has",
+   "opts": [
+    {
+     "t": "infinitely many solutions",
+     "fb": "That needs the same intercept too.",
+     "ok": false
+    },
+    {
+     "t": "no solution",
+     "fb": "The lines are parallel and never meet.",
+     "ok": true
+    },
+    {
+     "t": "one solution",
+     "fb": "That needs different slopes.",
+     "ok": false
+    },
+    {
+     "t": "two solutions",
+     "fb": "Two different lines meet at most once.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Parallel lines never cross",
+     "r": "Compare slopes, then intercepts."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve the system",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $4x + 3y = 6$ and $2x - y = 8$.",
+     "sol": [
+      {
+       "w": "$y = 2x - 8$",
+       "r": "Solve the second equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x + 3(2x - 8) = 6$",
+       "r": "Substitute into the first equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$10x = 30$, so $x = 3$",
+       "r": "Expand, then solve for $x$.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = -2$",
+       "r": "Substitute back for $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, -2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Coins",
+   "stem": "A box holds $32$ coins. Each is a $5$-baht coin or a $10$-baht coin, and together they are worth $245$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system of equations.",
+     "sol": [
+      {
+       "w": "$a + b = 32$",
+       "r": "Count the coins of both kinds.",
+       "m": "A1"
+      },
+      {
+       "w": "$5a + 10b = 245$",
+       "r": "Add the values of the coins.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a + b = 32$ and $5a + 10b = 245$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "How many coins of each kind are there?",
+     "sol": [
+      {
+       "w": "$5a + 5b = 160$",
+       "r": "Multiply the first equation by $5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5b = 85$, so $b = 17$",
+       "r": "Subtract from the second equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$a = 15$",
+       "r": "Use the first equation again.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$ five-baht and $17$ ten-baht coins"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which point is the solution of $y = x + 5$ and $y = -3x + 1$?",
+   "opts": [
+    {
+     "t": "$(1, 6)$",
+     "fb": "It is only on the first line.",
+     "ok": false
+    },
+    {
+     "t": "$(4, -1)$",
+     "fb": "The coordinates are swapped.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 1)$",
+     "fb": "It is only on the second line.",
+     "ok": false
+    },
+    {
+     "t": "$(-1, 4)$",
+     "fb": "Both equations are true there.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-1 + 5 = 4$ and $-3(-1) + 1 = 4$",
+     "r": "Test the point in both equations."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  }
+ ]
 };

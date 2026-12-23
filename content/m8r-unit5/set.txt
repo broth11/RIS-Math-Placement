@@ -1,0 +1,11 @@
+@@shared 4 | set-sys-count
+@@shared 2,3 | set-sys-solve
+@@shared 1,3 | set-sys-words
+@@mcq 1 | Key idea
+Which point is the solution of $y = x + 5$ and $y = -3x + 1$?
+* $(-1, 4)$ :: Both equations are true there.
+- $(1, 6)$ :: It is only on the first line.
+- $(0, 1)$ :: It is only on the second line.
+- $(4, -1)$ :: The coordinates are swapped.
+>> $-1 + 5 = 4$ and $-3(-1) + 1 = 4$ || Test the point in both equations.
+?? -1+5==-3*(-1)+1

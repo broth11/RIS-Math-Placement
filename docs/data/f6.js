@@ -2152,5 +2152,278 @@ window.UNITS.f6={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f6-s-m1",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which statement is true?",
+   "opts": [
+    {
+     "t": "$2^{-3} = \\dfrac18$",
+     "fb": "A negative exponent gives a reciprocal.",
+     "ok": true
+    },
+    {
+     "t": "$2^{-3} = \\dfrac16$",
+     "fb": "$2^3$ is $8$, not $6$.",
+     "ok": false
+    },
+    {
+     "t": "$2^{-3} = -6$",
+     "fb": "An exponent is not a multiplication.",
+     "ok": false
+    },
+    {
+     "t": "$2^{-3} = -8$",
+     "fb": "The exponent does not change the sign.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2^{-3} = \\dfrac{1}{2^3}$",
+     "r": "Write the reciprocal first."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Exponent rules",
+   "stem": "Simplify, using positive exponents.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "$\\dfrac{a^7 \\cdot a^2}{a^{12}}$",
+     "sol": [
+      {
+       "w": "$\\dfrac{a^9}{a^{12}}$",
+       "r": "Add the exponents on top.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{1}{a^3}$",
+       "r": "Subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{1}{a^3}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "$(5m^4)^2 \\cdot m^{-3}$",
+     "sol": [
+      {
+       "w": "$25m^8 \\cdot m^{-3}$",
+       "r": "Raise each factor to the power.",
+       "m": "M1"
+      },
+      {
+       "w": "$25m^5$",
+       "r": "Add the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$25m^5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$\\sqrt{2} \\cdot \\sqrt{18}$ equals",
+   "opts": [
+    {
+     "t": "$\\sqrt{20}$",
+     "fb": "Multiply under the root, do not add.",
+     "ok": false
+    },
+    {
+     "t": "$6$",
+     "fb": "$\\sqrt{36} = 6$.",
+     "ok": true
+    },
+    {
+     "t": "$36$",
+     "fb": "Take the square root of $36$.",
+     "ok": false
+    },
+    {
+     "t": "$2\\sqrt{9}$ only as a decimal",
+     "fb": "The value is exactly $6$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\sqrt{2 \\cdot 18} = \\sqrt{36}$",
+     "r": "Multiply under one root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-s-m3",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which function shows decay?",
+   "opts": [
+    {
+     "t": "$y = 0.7(90)^x$",
+     "fb": "The factor is $90$, so it grows.",
+     "ok": false
+    },
+    {
+     "t": "$y = 90 - 0.7x$",
+     "fb": "This is linear, not exponential.",
+     "ok": false
+    },
+    {
+     "t": "$y = 90(0.7)^x$",
+     "fb": "The factor $0.7$ is less than $1$.",
+     "ok": true
+    },
+    {
+     "t": "$y = 90(1.07)^x$",
+     "fb": "A factor above $1$ is growth.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Decay needs $0 < b < 1$",
+     "r": "Read the base of the power."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5,
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Savings",
+   "stem": "An account starts with $2000$ baht and grows by $3\\%$ each year.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a model for the amount $A$ after $t$ years.",
+     "sol": [
+      {
+       "w": "$b = 1.03$",
+       "r": "Add the rate to $1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$A = 2000(1.03)^t$",
+       "r": "Start times factor to the power $t$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$A = 2000(1.03)^t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the amount after $2$ years.",
+     "sol": [
+      {
+       "w": "$2000(1.03)^2$",
+       "r": "Put $t = 2$ into the model.",
+       "m": "M1"
+      },
+      {
+       "w": "$2121.80$ baht",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2121.80$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5,
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A bouncing ball",
+   "stem": "A ball is dropped from $6.4$ m. Each bounce reaches $\\dfrac34$ of the height before it.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the heights of the first three bounces.",
+     "sol": [
+      {
+       "w": "$4.8$ and $3.6$ m",
+       "r": "Multiply by $\\tfrac34$ each time.",
+       "m": "M1"
+      },
+      {
+       "w": "$4.8, 3.6, 2.7$",
+       "r": "Multiply once more for the third.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4.8, 3.6, 2.7$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write a rule for the height of bounce $n$.",
+     "sol": [
+      {
+       "w": "First bounce $4.8$, ratio $\\dfrac34$",
+       "r": "Read the first term and ratio.",
+       "m": "M1"
+      },
+      {
+       "w": "$h_n = 4.8 \\left(\\dfrac34\\right)^{n-1}$",
+       "r": "Use the geometric rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$h_n = 4.8\\left(\\dfrac34\\right)^{n-1}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7,
+    8
+   ],
+   "calc": true
+  }
+ ]
 };

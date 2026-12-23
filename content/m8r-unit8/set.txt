@@ -1,0 +1,47 @@
+@@mcq 1,2 | Key idea
+A cone and a cylinder have the same radius and height. The cone's volume is
+* one third of the cylinder's :: The formula has a factor $\tfrac13$.
+- half of the cylinder's :: The factor is $\tfrac13$.
+- the same :: A cone narrows to a point.
+- three times the cylinder's :: The cone is the smaller one.
+>> $V = \dfrac13 \pi r^2 h$ || Compare the two formulas.
+@@mcq 3 | Common mistake
+A student finds the volume of a sphere of radius $6$ with $\dfrac43 \pi \cdot 6^2$. What is wrong?
+* The radius must be cubed :: Volume uses three lengths.
+- The fraction should be $\tfrac13$ :: A sphere uses $\tfrac43$.
+- The diameter is needed :: The formula uses the radius.
+- Nothing is wrong :: $6^2$ gives an area.
+>> $\dfrac43 \pi \cdot 6^3 = 288\pi$ || Cube the radius.
+?? R(4,3)*216==288
+@@frq 1,2 | On-level | A tank
+A cylinder has radius $5$ cm and height $12$ cm. A cone has the same base and height.
+(a) [2] Find the volume of the cylinder in terms of $\pi$.
+>> $V = \pi (25)(12)$ || Put the values into the formula. || M1
+>> $300\pi$ cm³ || Work out the product. || A1
+= $300\pi$ cm³
+?? 25*12==300
+(b) [2] Find the volume of the cone.
+>> $\dfrac13 (300\pi)$ || Take one third of the cylinder. || M1
+>> $100\pi$ cm³ || Work out the value. || A1
+= $100\pi$ cm³
+?? R(300,3)==100
+@@frq 3 | On-level | Half ball
+A bowl is half of a sphere with radius $9$ cm.
+(a) [3] Find how much it holds, in terms of $\pi$.
+>> $\dfrac43 \pi (729)$ || Find the volume of the whole sphere. || M1
+>> $972\pi$ || Work out the product. || M1
+>> $486\pi$ cm³ || Take half of the sphere. || A1
+= $486\pi$ cm³
+?? R(4,3)*729/2==486
+@@frq 4 | Advanced | Two boxes
+Two similar solids have heights $4$ cm and $10$ cm. The smaller has surface area $80$ cm² and volume $48$ cm³.
+(a) [2] Find the surface area of the larger solid.
+>> $k = \dfrac{10}{4} = \dfrac52$, so areas use $\dfrac{25}{4}$ || Square the scale factor. || M1
+>> $500$ cm² || Multiply the small area. || A1
+= $500$ cm²
+?? 80*R(25,4)==500
+(b) [2] Find its volume.
+>> $48 \cdot \dfrac{125}{8}$ || Cube the scale factor. || M1
+>> $750$ cm³ || Work out the product. || A1
+= $750$ cm³
+?? 48*R(125,8)==750

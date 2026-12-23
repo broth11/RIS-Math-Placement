@@ -1,0 +1,49 @@
+@@mcq 1 | Key idea
+The pair $(x, y)$ satisfies $xy = 36$. Then $y$
+* varies inversely with $x$ :: The product is constant.
+- varies directly with $x$ :: That needs a constant ratio.
+- does not depend on $x$ :: $y$ changes as $x$ does.
+- is linear in $x$ :: The graph is a curve.
+>> $y = \dfrac{36}{x}$ || Solve for $y$.
+@@mcq 4 | Common mistake
+Which value must be excluded from $\dfrac{x + 2}{x - 8}$?
+* $8$ :: The denominator is zero there.
+- $-2$ :: That makes the top zero, which is allowed.
+- $-8$ :: $-8 - 8 = -16$, which is fine.
+- $2$ :: The denominator is $-6$.
+>> $x - 8 = 0$ || Set the denominator to zero.
+?? 8-8==0
+@@frq 2 | On-level | Asymptotes
+(a) [3] For $y = \dfrac{1}{x - 4} - 3$, give both asymptotes and the value of $y$ at $x = 5$.
+>> $x = 4$ || The denominator is zero there. || A1
+>> $y = -3$ || The fraction tends to zero. || A1
+>> $y = -2$ at $x = 5$ || Put $x = 5$ into the rule. || A1
+= $x = 4$, $y = -3$, $-2$
+?? R(1,5-4)-3==-2
+@@frq 3 | On-level | Undo a rule
+(a) [3] Find the inverse of $f(x) = \dfrac{x - 1}{4}$.
+>> $x = \dfrac{y - 1}{4}$ || Swap the two variables. || M1
+>> $4x = y - 1$ || Multiply both sides by $4$. || M1
+>> $f^{-1}(x) = 4x + 1$ || Solve for $y$. || A1
+= $4x + 1$
+?? R(4*7+1-1,4)==7
+@@frq 4,5,6 | Advanced | Simplify
+(a) [3] Simplify $\dfrac{x^2 - 25}{3x} \div \dfrac{x + 5}{x^2}$.
+>> $\dfrac{(x - 5)(x + 5)}{3x} \cdot \dfrac{x^2}{x + 5}$ || Factor and flip the divisor. || M1
+>> $\dfrac{(x - 5) x^2}{3x}$ || Cancel the common bracket. || M1
+>> $\dfrac{x(x - 5)}{3}$ || Cancel one $x$. || A1
+= $\dfrac{x(x-5)}{3}$
+?? simplify((x**2-25)/(3*x)/((x+5)/x**2)-x*(x-5)/3)==0
+(b) [3] Divide $x^2 + 5x + 9$ by $x + 2$.
+>> $x(x + 2) = x^2 + 2x$, leaving $3x + 9$ || Start the long division. || M1
+>> $3(x + 2) = 3x + 6$, leaving $3$ || Take the next step. || M1
+>> $x + 3 + \dfrac{3}{x + 2}$ || Write the quotient and remainder. || A1
+= $x + 3 + \dfrac{3}{x+2}$
+?? expand((x+3)*(x+2)+3)==x**2+5*x+9
+@@frq 7,8 | Advanced | Add and solve
+(a) [3] Solve $\dfrac{1}{x} + \dfrac{1}{2x} = \dfrac{3}{8}$.
+>> $\dfrac{3}{2x} = \dfrac{3}{8}$ || Add over the denominator $2x$. || M1
+>> $2x = 8$ || Compare the denominators. || M1
+>> $x = 4$, and $x \ne 0$ || Solve and check the value. || A1
+= $4$
+?? R(1,4)+R(1,8)==R(3,8)

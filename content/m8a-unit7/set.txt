@@ -1,0 +1,58 @@
+@@mcq 1 | Key idea
+What is the degree of $7 - 2x^3 + x^5$?
+* $5$ :: It is the highest exponent.
+- $3$ :: A higher power is present.
+- $7$ :: That is the constant.
+- $8$ :: Degrees of separate terms are not added.
+>> Highest exponent is $5$ || Look at each power.
+@@mcq 4 | Common mistake
+Which equals $(x - 7)^2$?
+* $x^2 - 14x + 49$ :: The middle term is $2(x)(-7)$.
+- $x^2 - 49$ :: That is a difference of squares.
+- $x^2 + 49$ :: The middle term is missing.
+- $x^2 - 7x + 49$ :: The middle term appears twice.
+>> $(x - 7)(x - 7)$ || Multiply out both brackets.
+?? expand((x-7)**2)==x**2-14*x+49
+@@frq 2,3 | On-level | Combine and multiply
+(a) [2] Subtract $x^2 + 5x - 2$ from $4x^2 - x + 3$.
+>> $4x^2 - x + 3 - x^2 - 5x + 2$ || Change every sign in the second bracket. || M1
+>> $3x^2 - 6x + 5$ || Collect like terms. || A1
+= $3x^2 - 6x + 5$
+?? expand((4*x**2-x+3)-(x**2+5*x-2))==3*x**2-6*x+5
+(b) [3] Expand $(x + 3)(x^2 - 2x + 4)$.
+>> $x^3 - 2x^2 + 4x$ || Multiply by the first term $x$. || M1
+>> $3x^2 - 6x + 12$ || Multiply by the second term $3$. || M1
+>> $x^3 + x^2 - 2x + 12$ || Add and collect. || A1
+= $x^3 + x^2 - 2x + 12$
+?? expand((x+3)*(x**2-2*x+4))==x**3+x**2-2*x+12
+@@frq 5,6 | On-level | Solve by factoring out
+(a) [3] Solve $4x^3 = 36x^2$.
+>> $4x^3 - 36x^2 = 0$ || Move everything to one side. || M1
+>> $4x^2 (x - 9) = 0$ || Factor out the GCF. || M1
+>> $x = 0$ or $x = 9$ || Set each factor to zero. || A1
+= $x = 0, 9$
+?? 4*729==36*81
+@@frq 7,8 | On-level | Two trinomials
+(a) [2] Factor $x^2 - 2x - 35$.
+>> $-7 \cdot 5 = -35$ and $-7 + 5 = -2$ || Find the two numbers. || M1
+>> $(x - 7)(x + 5)$ || Write the factors. || A1
+= $(x - 7)(x + 5)$
+?? expand((x-7)*(x+5))==x**2-2*x-35
+(b) [3] Factor $3x^2 + 11x - 4$.
+>> $ac = -12$; use $12$ and $-1$ || Find the pair with sum $11$. || M1
+>> $3x^2 + 12x - x - 4$ || Split the middle term. || M1
+>> $(3x - 1)(x + 4)$ || Factor by grouping. || A1
+= $(3x - 1)(x + 4)$
+?? expand((3*x-1)*(x+4))==3*x**2+11*x-4
+@@frq 8,9 | Advanced | Factor completely
+(a) [3] Factor $2x^3 - 32x$ completely.
+>> $2x(x^2 - 16)$ || Take out the GCF first. || M1
+>> $x^2 - 16 = (x - 4)(x + 4)$ || Use the difference of squares. || M1
+>> $2x(x - 4)(x + 4)$ || Write all the factors. || A1
+= $2x(x - 4)(x + 4)$
+?? expand(2*x*(x-4)*(x+4))==2*x**3-32*x
+(b) [2] Solve $x^3 + 4x^2 = -4x$.
+>> $x(x + 2)^2 = 0$ || Move terms over and factor. || M1
+>> $x = 0$ or $x = -2$ || Set each factor to zero. || A1
+= $x = 0, -2$
+?? (-2)**3+4*(-2)**2==-4*(-2)

@@ -6,7 +6,7 @@ A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the q
 
 ## Questions shared by two courses
 
-A file in `m8-shared/` holds question banks. `@@bank key` starts a bank (three MCQs, a Basic FRQ and an On-level FRQ). A course page takes a whole bank with `@@shared key`, then adds its own Advanced FRQ, and can add one more MCQ. Editing a bank changes both courses.
+A file in `m8-shared/` holds question banks. `@@bank key` starts a bank (three MCQs, a Basic FRQ and an On-level FRQ). A course page takes a whole bank with `@@shared key`, then adds its own Advanced FRQ, and can add one more MCQ. Editing a bank changes both courses. In `set.txt`, write `@@shared 1,2 | key` to put a bank into a unit set and name the pages it uses. Every page of a unit must be used by at least one question in its set.
 
 | Line | Meaning |
 |---|---|

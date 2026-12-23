@@ -1017,5 +1017,218 @@ window.UNITS.e9={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e9-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A scatter plot of age of a car against its value falls from left to right. The association is",
+   "opts": [
+    {
+     "t": "none",
+     "fb": "There is a clear pattern.",
+     "ok": false
+    },
+    {
+     "t": "positive",
+     "fb": "That rises from left to right.",
+     "ok": false
+    },
+    {
+     "t": "negative",
+     "fb": "As one goes up, the other goes down.",
+     "ok": true
+    },
+    {
+     "t": "impossible to describe",
+     "fb": "The direction shows it.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Falling pattern",
+     "r": "Read the direction of the points."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Which display best shows how a whole budget is split into parts?",
+   "opts": [
+    {
+     "t": "a circle graph",
+     "fb": "Each slice is a share of the whole.",
+     "ok": true
+    },
+    {
+     "t": "a stem-and-leaf plot",
+     "fb": "That lists number data.",
+     "ok": false
+    },
+    {
+     "t": "a line graph",
+     "fb": "That shows change over time.",
+     "ok": false
+    },
+    {
+     "t": "a scatter plot",
+     "fb": "That compares two number variables.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Parts of a whole",
+     "r": "Match the display to the purpose."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A line of fit",
+   "stem": "A line of fit for temperature $x$ in degrees and drinks sold $y$ is $y = 6x - 90$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Predict the sales at $32$ degrees.",
+     "sol": [
+      {
+       "w": "$y = 6(32) - 90$",
+       "r": "Put the temperature into the rule.",
+       "m": "M1"
+      },
+      {
+       "w": "$102$ drinks",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$102$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What does the slope mean?",
+     "sol": [
+      {
+       "w": "About $6$ more drinks are sold",
+       "r": "Say what changes in $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "for each degree warmer",
+       "r": "Say what changes in $x$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$6$ more drinks per degree"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Survey",
+   "stem": "| ¦ Walks ¦ Rides\n| Grade 7 ¦ 18 ¦ 42\n| Grade 8 ¦ 24 ¦ 36",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "What fraction of Grade 8 students walk?",
+     "sol": [
+      {
+       "w": "$\\dfrac{24}{24 + 36}$",
+       "r": "Use the Grade 8 row only.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac25$",
+       "r": "Simplify the fraction.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac25$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which grade has the larger share of walkers?",
+     "sol": [
+      {
+       "w": "Grade 7: $\\dfrac{18}{60} = 0.3$",
+       "r": "Find the other share.",
+       "m": "M1"
+      },
+      {
+       "w": "Grade 8, since $0.4 > 0.3$",
+       "r": "Compare the two shares.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Grade 8"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Which display",
+   "stem": "A class records the heights of $30$ students.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Name a suitable display and say why.",
+     "sol": [
+      {
+       "w": "A histogram",
+       "r": "Choose a display for grouped number data.",
+       "m": "A1"
+      },
+      {
+       "w": "It shows how many heights fall in each interval",
+       "r": "Give the reason.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Histogram"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    4
+   ],
+   "calc": true
+  }
+ ]
 };

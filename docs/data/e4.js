@@ -2129,5 +2129,258 @@ window.UNITS.e4={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e4-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which line is steepest?",
+   "opts": [
+    {
+     "t": "$y = 3x + 8$",
+     "fb": "A slope of $3$ is smaller in size than $4$.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac{5}{2}x$",
+     "fb": "$2.5$ is smaller than $4$.",
+     "ok": false
+    },
+    {
+     "t": "$y = -4x + 1$",
+     "fb": "$|-4|$ is the largest slope size.",
+     "ok": true
+    },
+    {
+     "t": "$y = x + 10$",
+     "fb": "The $10$ is the intercept, not the slope.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Compare $4$, $3$, $1$ and $2.5$",
+     "r": "Look at the size of each slope."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e4-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Line through two points",
+   "stem": "A line passes through $(-2, 7)$ and $(4, -5)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find its slope.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{-5 - 7}{4 - (-2)}$",
+       "r": "Divide the change in $y$ by the change in $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = -2$",
+       "r": "Work out the quotient.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write its equation in slope-intercept form.",
+     "sol": [
+      {
+       "w": "$7 = -2(-2) + b$",
+       "r": "Substitute one point to find $b$.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = -2x + 3$",
+       "r": "Since $b = 3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = -2x + 3$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "Where does it cross the $x$-axis?",
+     "sol": [
+      {
+       "w": "$\\left(\\dfrac32, 0\\right)$",
+       "r": "Set $y = 0$ and solve.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\left(\\dfrac32, 0\\right)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2,
+    6,
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "e4-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Parallel and perpendicular",
+   "stem": "The line $L$ has equation $3x + 2y = 10$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the slope of $L$.",
+     "sol": [
+      {
+       "w": "$y = -\\dfrac32 x + 5$",
+       "r": "Solve the equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = -\\dfrac32$",
+       "r": "Read the coefficient of $x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-\\dfrac32$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Write the line through $(6, 1)$ that is perpendicular to $L$.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac23$",
+       "r": "Take the negative reciprocal of the slope.",
+       "m": "M1"
+      },
+      {
+       "w": "$1 = \\dfrac23 (6) + b$, so $b = -3$",
+       "r": "Substitute the point.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = \\dfrac23 x - 3$",
+       "r": "Write the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = \\dfrac23 x - 3$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5,
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "e4-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$y$ is proportional to $x$, and $y = 28$ when $x = 8$. The constant of proportionality is",
+   "opts": [
+    {
+     "t": "$20$",
+     "fb": "Proportional means divide, not subtract.",
+     "ok": false
+    },
+    {
+     "t": "$224$",
+     "fb": "That is the product.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{2}{7}$",
+     "fb": "That is $\\dfrac{x}{y}$.",
+     "ok": false
+    },
+    {
+     "t": "$3.5$",
+     "fb": "$k = \\dfrac{28}{8}$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$k = \\dfrac{y}{x} = \\dfrac{28}{8}$",
+     "r": "Divide $y$ by $x$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e4-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Water tank",
+   "stem": "A pump fills a tank. After $4$ minutes it holds $90$ liters, and after $10$ minutes it holds $225$ liters.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is the volume proportional to the time? Explain.",
+     "sol": [
+      {
+       "w": "$\\dfrac{90}{4} = 22.5$ and $\\dfrac{225}{10} = 22.5$",
+       "r": "Compare the two ratios.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes, the ratio is constant",
+       "r": "State the conclusion.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How much is in the tank after $14$ minutes?",
+     "sol": [
+      {
+       "w": "$V = 22.5t$",
+       "r": "Use the constant ratio.",
+       "m": "M1"
+      },
+      {
+       "w": "$315$ liters",
+       "r": "Put $t = 14$ into the rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$315$ liters"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": true
+  }
+ ]
 };

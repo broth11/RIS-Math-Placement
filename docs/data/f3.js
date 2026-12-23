@@ -1298,5 +1298,247 @@ window.UNITS.f3={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f3-s-m1",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "Which symbol means \"at least\"?",
+   "opts": [
+    {
+     "t": "$\\le$",
+     "fb": "That means at most.",
+     "ok": false
+    },
+    {
+     "t": "$>$",
+     "fb": "That leaves out the limit itself.",
+     "ok": false
+    },
+    {
+     "t": "$\\ge$",
+     "fb": "The value may equal the limit or be greater.",
+     "ok": true
+    },
+    {
+     "t": "$<$",
+     "fb": "That means less than.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "At least $=$ this much or more",
+     "r": "Read the words."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "To solve $-4x \\le 20$, a student writes $x \\le -5$. What is right?",
+   "opts": [
+    {
+     "t": "$x \\ge -5$",
+     "fb": "Dividing by a negative flips the symbol.",
+     "ok": true
+    },
+    {
+     "t": "$x \\le -5$",
+     "fb": "Check $x = -10$: $40 \\le 20$ is false.",
+     "ok": false
+    },
+    {
+     "t": "$x \\le 5$",
+     "fb": "The sign of $20 \\div (-4)$ is negative.",
+     "ok": false
+    },
+    {
+     "t": "$x \\ge 5$",
+     "fb": "$20 \\div (-4) = -5$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Divide by $-4$ and reverse the symbol",
+     "r": "Apply the negative divisor rule."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Add and graph",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $x - 7 > -10$ and graph the solution.",
+     "sol": [
+      {
+       "w": "$x > -3$",
+       "r": "Add $7$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "[[nl -8 4 | (-3,oo)]]",
+       "r": "Use an open circle at $-3$.",
+       "m": "M1"
+      },
+      {
+       "w": "Shade to the right",
+       "r": "Numbers greater than $-3$ are to the right.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x > -3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Both sides",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $3(x - 2) \\ge 5x + 4$.",
+     "sol": [
+      {
+       "w": "$3x - 6 \\ge 5x + 4$",
+       "r": "Multiply out the bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$-2x \\ge 10$",
+       "r": "Subtract $5x$ and add $6$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x \\le -5$",
+       "r": "Divide by $-2$ and reverse the symbol.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x \\le -5$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Test a point",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Is $(2, -1)$ a solution of $y < -2x + 4$? Explain using the graph.",
+     "sol": [
+      {
+       "w": "$-2(2) + 4 = 0$",
+       "r": "Find the boundary height at $x = 2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$-1 < 0$, so yes",
+       "r": "Compare the point with the line.",
+       "m": "A1"
+      },
+      {
+       "w": "It lies below the dashed boundary",
+       "r": "Describe where the point is.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-s-f4",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A budget",
+   "stem": "You have $500$ baht. A ticket costs $80$ baht and there is a single booking fee of $35$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an inequality for the number of tickets $n$.",
+     "sol": [
+      {
+       "w": "$80n + 35$ is the total cost",
+       "r": "Write the total cost.",
+       "m": "M1"
+      },
+      {
+       "w": "$80n + 35 \\le 500$",
+       "r": "The cost cannot exceed the money.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$80n + 35 \\le 500$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What is the greatest number of tickets?",
+     "sol": [
+      {
+       "w": "$n \\le 5.8125$",
+       "r": "Subtract $35$ and divide by $80$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5$ tickets",
+       "r": "Tickets are whole numbers.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": false
+  }
+ ]
 };

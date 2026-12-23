@@ -1,0 +1,32 @@
+@@shared 3 | set-eq-nosol
+@@shared 2,3 | set-eq-multi
+@@shared 1,3 | set-eq-plans
+@@shared 4 | set-eq-formula
+@@mcq 5 | Key idea
+How many solutions does $|2x - 6| = 0$ have?
+* one :: Only $x = 3$ makes the inside zero.
+- two :: Two cases give the same value here.
+- none :: Zero is a possible absolute value.
+- infinitely many :: Only one value of $x$ works.
+>> $2x - 6 = 0$, so $x = 3$ || An absolute value is $0$ only when the inside is $0$.
+?? abs(2*3-6)==0
+@@frq 5 | Advanced | Absolute value equation
+(a) [4] Solve $3|2x + 1| - 4 = 17$.
+>> $|2x + 1| = 7$ || Add $4$, then divide by $3$. || M1
+>> $2x + 1 = 7$ or $2x + 1 = -7$ || Write both cases. || M1
+>> $x = 3$ || Solve the first case. || A1
+>> $x = -4$ || Solve the second case. || A1
+= $x = 3, -4$
+?? 3*abs(2*3+1)-4==17 and 3*abs(2*(-4)+1)-4==17
+(b) [2] For which $k$ does $|x - 2| = k$ have no solution?
+>> An absolute value is never negative || State the property used. || M1
+>> $k < 0$ || Write the condition. || A1
+= $k < 0$
+?? abs(-5-2)>=0
+@@frq 1,2 | On-level | Fractions
+(a) [3] Solve $\dfrac{3x - 4}{5} = 4$.
+>> $3x - 4 = 20$ || Multiply both sides by $5$. || M1
+>> $3x = 24$ || Add $4$ to both sides. || M1
+>> $x = 8$ || Divide both sides by $3$. || A1
+= $x = 8$
+?? R(3*8-4,5)==4

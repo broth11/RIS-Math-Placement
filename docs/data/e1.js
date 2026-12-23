@@ -1269,5 +1269,272 @@ window.UNITS.e1={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e1-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which equation has no solution?",
+   "opts": [
+    {
+     "t": "$7x = 2x$",
+     "fb": "This has the solution $x = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$7x + 2 = 7x + 2$",
+     "fb": "Every value of $x$ works.",
+     "ok": false
+    },
+    {
+     "t": "$7x + 2 = 7x - 9$",
+     "fb": "The $x$ terms match but the numbers differ.",
+     "ok": true
+    },
+    {
+     "t": "$7x + 2 = 2x + 7$",
+     "fb": "This has the solution $x = 1$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2 = -9$ is false",
+     "r": "Subtract $7x$ from both sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Brackets on both sides",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $5(x - 3) - 2 = 2x + 13$.",
+     "sol": [
+      {
+       "w": "$5x - 15 - 2 = 2x + 13$",
+       "r": "Multiply out the bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$5x - 17 = 2x + 13$",
+       "r": "Collect the numbers on the left.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x = 30$",
+       "r": "Subtract $2x$ and add $17$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 10$",
+       "r": "Divide both sides by $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 10$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two plans",
+   "stem": "A bike shop rents a bike for $60$ baht plus $25$ baht an hour. A second shop charges $40$ baht an hour and no fixed fee.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "For $h$ hours, write an equation that makes the two costs equal.",
+     "sol": [
+      {
+       "w": "$60 + 25h = 40h$",
+       "r": "Write each cost and set them equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$h$ is the number of hours",
+       "r": "State what the letter means.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$60 + 25h = 40h$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "After how many hours are the costs equal, and which shop is cheaper for $6$ hours?",
+     "sol": [
+      {
+       "w": "$60 = 15h$, so $h = 4$",
+       "r": "Subtract $25h$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$210 < 240$, so the first shop",
+       "r": "Put $h = 6$ into both costs.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$ hours; the first shop"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Rearrange a formula",
+   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve the formula for $q$.",
+     "sol": [
+      {
+       "w": "$2A = (p + q)h$",
+       "r": "Multiply both sides by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{2A}{h} = p + q$",
+       "r": "Divide both sides by $h$.",
+       "m": "M1"
+      },
+      {
+       "w": "$q = \\dfrac{2A}{h} - p$",
+       "r": "Subtract $p$ from both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$q = \\dfrac{2A}{h} - p$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $q$ when $A = 45$, $h = 6$ and $p = 7$.",
+     "sol": [
+      {
+       "w": "$q = \\dfrac{90}{6} - 7$",
+       "r": "Put the values into the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$q = 8$",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "To solve $\\dfrac{x}{6} + 4 = 9$, first",
+   "opts": [
+    {
+     "t": "multiply $4$ by $6$ and ignore $9$",
+     "fb": "The right side would be lost.",
+     "ok": false
+    },
+    {
+     "t": "divide by $4$",
+     "fb": "The $4$ is added, not multiplied.",
+     "ok": false
+    },
+    {
+     "t": "subtract $4$ from both sides",
+     "fb": "Undo the addition before the division.",
+     "ok": true
+    },
+    {
+     "t": "subtract $9$ from the $x$ side only",
+     "fb": "Both sides must change.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{x}{6} = 5$, so $x = 30$",
+     "r": "Subtract, then multiply."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e1-s-m3",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A student writes $-3(x - 5) = -3x - 15$. What is right?",
+   "opts": [
+    {
+     "t": "$-3x + 15$",
+     "fb": "$-3 \\times (-5) = +15$.",
+     "ok": true
+    },
+    {
+     "t": "$-3x - 5$",
+     "fb": "The $-3$ multiplies both terms.",
+     "ok": false
+    },
+    {
+     "t": "$3x - 15$",
+     "fb": "The sign of $3x$ is negative.",
+     "ok": false
+    },
+    {
+     "t": "$-3x - 15$",
+     "fb": "A negative times a negative is positive.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-3 \\cdot x + (-3)(-5)$",
+     "r": "Multiply each term."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  }
+ ]
 };

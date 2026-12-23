@@ -864,5 +864,223 @@ window.UNITS.e8={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e8-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A cone and a cylinder have the same radius and height. The cone's volume is",
+   "opts": [
+    {
+     "t": "half of the cylinder's",
+     "fb": "The factor is $\\tfrac13$.",
+     "ok": false
+    },
+    {
+     "t": "three times the cylinder's",
+     "fb": "The cone is the smaller one.",
+     "ok": false
+    },
+    {
+     "t": "one third of the cylinder's",
+     "fb": "The formula has a factor $\\tfrac13$.",
+     "ok": true
+    },
+    {
+     "t": "the same",
+     "fb": "A cone narrows to a point.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$V = \\dfrac13 \\pi r^2 h$",
+     "r": "Compare the two formulas."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A student finds the volume of a sphere of radius $6$ with $\\dfrac43 \\pi \\cdot 6^2$. What is wrong?",
+   "opts": [
+    {
+     "t": "The diameter is needed",
+     "fb": "The formula uses the radius.",
+     "ok": false
+    },
+    {
+     "t": "The radius must be cubed",
+     "fb": "Volume uses three lengths.",
+     "ok": true
+    },
+    {
+     "t": "The fraction should be $\\tfrac13$",
+     "fb": "A sphere uses $\\tfrac43$.",
+     "ok": false
+    },
+    {
+     "t": "Nothing is wrong",
+     "fb": "$6^2$ gives an area.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac43 \\pi \\cdot 6^3 = 288\\pi$",
+     "r": "Cube the radius."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A tank",
+   "stem": "A cylinder has radius $5$ cm and height $12$ cm. A cone has the same base and height.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the volume of the cylinder in terms of $\\pi$.",
+     "sol": [
+      {
+       "w": "$V = \\pi (25)(12)$",
+       "r": "Put the values into the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$300\\pi$ cm³",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$300\\pi$ cm³"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the volume of the cone.",
+     "sol": [
+      {
+       "w": "$\\dfrac13 (300\\pi)$",
+       "r": "Take one third of the cylinder.",
+       "m": "M1"
+      },
+      {
+       "w": "$100\\pi$ cm³",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$100\\pi$ cm³"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Half ball",
+   "stem": "A bowl is half of a sphere with radius $9$ cm.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find how much it holds, in terms of $\\pi$.",
+     "sol": [
+      {
+       "w": "$\\dfrac43 \\pi (729)$",
+       "r": "Find the volume of the whole sphere.",
+       "m": "M1"
+      },
+      {
+       "w": "$972\\pi$",
+       "r": "Work out the product.",
+       "m": "M1"
+      },
+      {
+       "w": "$486\\pi$ cm³",
+       "r": "Take half of the sphere.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$486\\pi$ cm³"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e8-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Two boxes",
+   "stem": "Two similar solids have heights $4$ cm and $10$ cm. The smaller has surface area $80$ cm² and volume $48$ cm³.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the surface area of the larger solid.",
+     "sol": [
+      {
+       "w": "$k = \\dfrac{10}{4} = \\dfrac52$, so areas use $\\dfrac{25}{4}$",
+       "r": "Square the scale factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$500$ cm²",
+       "r": "Multiply the small area.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$500$ cm²"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find its volume.",
+     "sol": [
+      {
+       "w": "$48 \\cdot \\dfrac{125}{8}$",
+       "r": "Cube the scale factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$750$ cm³",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$750$ cm³"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  }
+ ]
 };

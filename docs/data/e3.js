@@ -1011,5 +1011,222 @@ window.UNITS.e3={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e3-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Two parallel lines are cut by a transversal. Corresponding angles are",
+   "opts": [
+    {
+     "t": "equal",
+     "fb": "They sit in matching positions.",
+     "ok": true
+    },
+    {
+     "t": "supplementary",
+     "fb": "That is true of same-side interior angles.",
+     "ok": false
+    },
+    {
+     "t": "never equal",
+     "fb": "Parallel lines make them equal.",
+     "ok": false
+    },
+    {
+     "t": "complementary",
+     "fb": "They need not add to $90^\\circ$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Matching positions",
+     "r": "Recall the parallel line rules."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "The sum of the interior angles of a hexagon is found from",
+   "opts": [
+    {
+     "t": "$360^\\circ \\div 6$",
+     "fb": "That is one exterior angle of a regular hexagon.",
+     "ok": false
+    },
+    {
+     "t": "$6 \\cdot 180^\\circ$",
+     "fb": "That counts angles at the center too.",
+     "ok": false
+    },
+    {
+     "t": "$(6 - 1) \\cdot 180^\\circ$",
+     "fb": "Subtract $2$, not $1$.",
+     "ok": false
+    },
+    {
+     "t": "$(6 - 2) \\cdot 180^\\circ$",
+     "fb": "A hexagon splits into $4$ triangles.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4 \\cdot 180 = 720$",
+     "r": "Count the triangles."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Triangle angles",
+   "stem": "The angles of a triangle are $x^\\circ$, $(x + 20)^\\circ$ and $(2x - 12)^\\circ$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the three angles.",
+     "sol": [
+      {
+       "w": "$x + x + 20 + 2x - 12 = 180$",
+       "r": "Angles of a triangle add to $180$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x = 172$, so $x = 43$",
+       "r": "Collect terms and solve.",
+       "m": "M1"
+      },
+      {
+       "w": "$43^\\circ, 63^\\circ, 74^\\circ$",
+       "r": "Put $x$ into each angle.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$43^\\circ, 63^\\circ, 74^\\circ$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Regular polygon",
+   "stem": "A regular polygon has interior angles of $140^\\circ$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find one exterior angle.",
+     "sol": [
+      {
+       "w": "$180 - 140$",
+       "r": "Angles on a straight line.",
+       "m": "M1"
+      },
+      {
+       "w": "$40^\\circ$",
+       "r": "Work out the difference.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$40^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How many sides does it have?",
+     "sol": [
+      {
+       "w": "$n = \\dfrac{360}{40}$",
+       "r": "Exterior angles add to $360$.",
+       "m": "M1"
+      },
+      {
+       "w": "$9$ sides",
+       "r": "Work out the quotient.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Shadows",
+   "stem": "At the same time of day, a $1.6$ m girl casts a $2.4$ m shadow and a tree casts a $10.5$ m shadow.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Why are the two triangles similar?",
+     "sol": [
+      {
+       "w": "Both have a right angle at the ground",
+       "r": "Compare the first pair of angles.",
+       "m": "M1"
+      },
+      {
+       "w": "The sun's rays make equal angles, so angle-angle applies",
+       "r": "Give the second pair and the rule.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Angle-angle similarity"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How tall is the tree?",
+     "sol": [
+      {
+       "w": "$\\dfrac{h}{10.5} = \\dfrac{1.6}{2.4}$",
+       "r": "Match height with shadow.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 7$ m",
+       "r": "Solve the proportion.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  }
+ ]
 };

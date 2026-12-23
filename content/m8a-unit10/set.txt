@@ -1,0 +1,19 @@
+@@shared 3 | set-py-roots
+@@shared 3,4 | set-py-ladder
+@@shared 4 | set-py-distance
+@@mcq 1 | Key idea
+The range of $y = \sqrt{x} + 6$ is
+* $y \ge 6$ :: The root is at least $0$.
+- $y \ge 0$ :: The graph is shifted up.
+- $x \ge 6$ :: That describes $x$, not $y$.
+- all real numbers :: A square root cannot be negative.
+>> $\sqrt{x} \ge 0$, so $y \ge 6$ || Add $6$ to the smallest root.
+@@frq 1,2 | Advanced | Root meets line
+The curve is $y = \sqrt{x + 10}$ and the line is $y = x - 2$.
+(a) [4] Find where they meet.
+>> $x + 10 = (x - 2)^2$ || Square both sides of the equation. || M1
+>> $x^2 - 5x - 6 = 0$ || Collect on one side. || M1
+>> $x = 6$ or $x = -1$; only $6$ works || Check both values in the equation. || R1
+>> $(6, 4)$ || Find the value of $y$. || A1
+= $(6, 4)$
+?? sqrt(16)==6-2 and sqrt(9)!=-1-2

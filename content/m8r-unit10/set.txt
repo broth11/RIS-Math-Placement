@@ -1,0 +1,18 @@
+@@shared 2 | set-exp-rule
+@@shared 1,2 | set-exp-simplify
+@@mcq 3 | Key idea
+Which number is the largest?
+* $2 \times 10^5$ :: It has the greatest power of $10$.
+- $9 \times 10^4$ :: $90\,000$ is less than $200\,000$.
+- $8.5 \times 10^3$ :: The power is smaller.
+- $7 \times 10^{-6}$ :: A negative power gives a small number.
+>> Compare the powers of $10$ first || The larger power wins.
+?? 2*10**5>9*10**4
+@@frq 3 | On-level | Scientific notation
+A drop of water has a mass of $5 \times 10^{-5}$ kg.
+(a) [3] Find the mass of $6 \times 10^7$ drops, in scientific notation.
+>> $(5 \cdot 6) \times 10^{-5 + 7}$ || Multiply the numbers and add exponents. || M1
+>> $30 \times 10^2$ || Work out each part. || M1
+>> $3 \times 10^3$ kg || Make the first number less than $10$. || A1
+= $3 \times 10^3$ kg
+?? 5*R(1,10**5)*6*10**7==3*10**3

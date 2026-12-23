@@ -1,0 +1,24 @@
+@@shared 1,2,3 | set-ln-slope
+@@shared 2,5,6 | set-ln-points
+@@shared 4,7 | set-ln-para
+@@mcq 4 | First step
+To find the $x$-intercept of $5x - 2y = 20$,
+* set $y = 0$ and solve for $x$ :: The point is on the $x$-axis.
+- set $x = 0$ and solve for $y$ :: That gives the $y$-intercept.
+- read the coefficient of $x$ :: That is not the intercept.
+- divide $20$ by $-2$ :: That gives the $y$-intercept.
+>> $5x = 20$, so $x = 4$ || Put $y = 0$ into the equation.
+?? 5*4==20
+@@frq 3,7 | Advanced | A missing number
+The lines $y = \dfrac{k}{4}x + 1$ and $8x + 2y = 5$ are parallel.
+(a) [3] Find $k$.
+>> $y = -4x + \dfrac52$ || Solve the second equation for $y$. || M1
+>> $\dfrac{k}{4} = -4$ || Parallel lines have equal slopes. || M1
+>> $k = -16$ || Multiply both sides by $4$. || A1
+= $k = -16$
+?? R(-16,4)==-4
+(b) [2] What is the slope of a line perpendicular to both?
+>> $(-4)m = -1$ || Perpendicular slopes multiply to $-1$. || M1
+>> $m = \dfrac14$ || Solve for the slope. || A1
+= $\dfrac14$
+?? -4*R(1,4)==-1

@@ -1,0 +1,47 @@
+@@mcq 1 | Key idea
+Two parallel lines are cut by a transversal. Corresponding angles are
+* equal :: They sit in matching positions.
+- supplementary :: That is true of same-side interior angles.
+- complementary :: They need not add to $90^\circ$.
+- never equal :: Parallel lines make them equal.
+>> Matching positions || Recall the parallel line rules.
+@@mcq 3 | First step
+The sum of the interior angles of a hexagon is found from
+* $(6 - 2) \cdot 180^\circ$ :: A hexagon splits into $4$ triangles.
+- $6 \cdot 180^\circ$ :: That counts angles at the center too.
+- $(6 - 1) \cdot 180^\circ$ :: Subtract $2$, not $1$.
+- $360^\circ \div 6$ :: That is one exterior angle of a regular hexagon.
+>> $4 \cdot 180 = 720$ || Count the triangles.
+?? (6-2)*180==720
+@@frq 2 | On-level | Triangle angles
+The angles of a triangle are $x^\circ$, $(x + 20)^\circ$ and $(2x - 12)^\circ$.
+(a) [3] Find the three angles.
+>> $x + x + 20 + 2x - 12 = 180$ || Angles of a triangle add to $180$. || M1
+>> $4x = 172$, so $x = 43$ || Collect terms and solve. || M1
+>> $43^\circ, 63^\circ, 74^\circ$ || Put $x$ into each angle. || A1
+= $43^\circ, 63^\circ, 74^\circ$
+?? 43+63+74==180
+@@frq 1,3 | On-level | Regular polygon
+A regular polygon has interior angles of $140^\circ$.
+(a) [2] Find one exterior angle.
+>> $180 - 140$ || Angles on a straight line. || M1
+>> $40^\circ$ || Work out the difference. || A1
+= $40^\circ$
+?? 180-140==40
+(b) [2] How many sides does it have?
+>> $n = \dfrac{360}{40}$ || Exterior angles add to $360$. || M1
+>> $9$ sides || Work out the quotient. || A1
+= $9$
+?? R(360,40)==9
+@@frq 4 | Advanced | Shadows
+At the same time of day, a $1.6$ m girl casts a $2.4$ m shadow and a tree casts a $10.5$ m shadow.
+(a) [2] Why are the two triangles similar?
+>> Both have a right angle at the ground || Compare the first pair of angles. || M1
+>> The sun's rays make equal angles, so angle-angle applies || Give the second pair and the rule. || R1
+= Angle-angle similarity
+?? near(1.6/2.4,7/10.5)
+(b) [2] How tall is the tree?
+>> $\dfrac{h}{10.5} = \dfrac{1.6}{2.4}$ || Match height with shadow. || M1
+>> $h = 7$ m || Solve the proportion. || A1
+= $7$ m
+?? near(10.5*1.6/2.4,7)

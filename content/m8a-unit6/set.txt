@@ -1,0 +1,41 @@
+@@shared 3 | set-exp-rule
+@@shared 2,3 | set-exp-simplify
+@@mcq 1,4 | Key idea
+$\sqrt{2} \cdot \sqrt{18}$ equals
+* $6$ :: $\sqrt{36} = 6$.
+- $\sqrt{20}$ :: Multiply under the root, do not add.
+- $36$ :: Take the square root of $36$.
+- $2\sqrt{9}$ only as a decimal :: The value is exactly $6$.
+>> $\sqrt{2 \cdot 18} = \sqrt{36}$ || Multiply under one root.
+?? sqrt(2)*sqrt(18)==6
+@@mcq 5,7 | Conclusion
+Which function shows decay?
+* $y = 90(0.7)^x$ :: The factor $0.7$ is less than $1$.
+- $y = 0.7(90)^x$ :: The factor is $90$, so it grows.
+- $y = 90(1.07)^x$ :: A factor above $1$ is growth.
+- $y = 90 - 0.7x$ :: This is linear, not exponential.
+>> Decay needs $0 < b < 1$ || Read the base of the power.
+@@frq 5,6 | On-level | Savings
+An account starts with $2000$ baht and grows by $3\%$ each year.
+(a) [2] Write a model for the amount $A$ after $t$ years.
+>> $b = 1.03$ || Add the rate to $1$. || M1
+>> $A = 2000(1.03)^t$ || Start times factor to the power $t$. || A1
+= $A = 2000(1.03)^t$
+?? near(2000*1.03,2060)
+(b) [2] Find the amount after $2$ years.
+>> $2000(1.03)^2$ || Put $t = 2$ into the model. || M1
+>> $2121.80$ baht || Work out the value. || A1
+= $2121.80$ baht
+?? near(2000*1.03**2,2121.8)
+@@frq 7,8 | Advanced | A bouncing ball
+A ball is dropped from $6.4$ m. Each bounce reaches $\dfrac34$ of the height before it.
+(a) [2] Write the heights of the first three bounces.
+>> $4.8$ and $3.6$ m || Multiply by $\tfrac34$ each time. || M1
+>> $4.8, 3.6, 2.7$ || Multiply once more for the third. || A1
+= $4.8, 3.6, 2.7$ m
+?? near(6.4*0.75**3,2.7)
+(b) [2] Write a rule for the height of bounce $n$.
+>> First bounce $4.8$, ratio $\dfrac34$ || Read the first term and ratio. || M1
+>> $h_n = 4.8 \left(\dfrac34\right)^{n-1}$ || Use the geometric rule. || A1
+= $h_n = 4.8\left(\dfrac34\right)^{n-1}$
+?? near(4.8*0.75**2,2.7)

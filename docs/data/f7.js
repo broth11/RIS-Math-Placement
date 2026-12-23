@@ -2164,5 +2164,290 @@ window.UNITS.f7={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f7-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "What is the degree of $7 - 2x^3 + x^5$?",
+   "opts": [
+    {
+     "t": "$3$",
+     "fb": "A higher power is present.",
+     "ok": false
+    },
+    {
+     "t": "$5$",
+     "fb": "It is the highest exponent.",
+     "ok": true
+    },
+    {
+     "t": "$7$",
+     "fb": "That is the constant.",
+     "ok": false
+    },
+    {
+     "t": "$8$",
+     "fb": "Degrees of separate terms are not added.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Highest exponent is $5$",
+     "r": "Look at each power."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which equals $(x - 7)^2$?",
+   "opts": [
+    {
+     "t": "$x^2 + 49$",
+     "fb": "The middle term is missing.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 - 49$",
+     "fb": "That is a difference of squares.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 - 14x + 49$",
+     "fb": "The middle term is $2(x)(-7)$.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 - 7x + 49$",
+     "fb": "The middle term appears twice.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x - 7)(x - 7)$",
+     "r": "Multiply out both brackets."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Combine and multiply",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Subtract $x^2 + 5x - 2$ from $4x^2 - x + 3$.",
+     "sol": [
+      {
+       "w": "$4x^2 - x + 3 - x^2 - 5x + 2$",
+       "r": "Change every sign in the second bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x^2 - 6x + 5$",
+       "r": "Collect like terms.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3x^2 - 6x + 5$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Expand $(x + 3)(x^2 - 2x + 4)$.",
+     "sol": [
+      {
+       "w": "$x^3 - 2x^2 + 4x$",
+       "r": "Multiply by the first term $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x^2 - 6x + 12$",
+       "r": "Multiply by the second term $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^3 + x^2 - 2x + 12$",
+       "r": "Add and collect.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x^3 + x^2 - 2x + 12$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve by factoring out",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $4x^3 = 36x^2$.",
+     "sol": [
+      {
+       "w": "$4x^3 - 36x^2 = 0$",
+       "r": "Move everything to one side.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x^2 (x - 9) = 0$",
+       "r": "Factor out the GCF.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 0$ or $x = 9$",
+       "r": "Set each factor to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 0, 9$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two trinomials",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Factor $x^2 - 2x - 35$.",
+     "sol": [
+      {
+       "w": "$-7 \\cdot 5 = -35$ and $-7 + 5 = -2$",
+       "r": "Find the two numbers.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 7)(x + 5)$",
+       "r": "Write the factors.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(x - 7)(x + 5)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Factor $3x^2 + 11x - 4$.",
+     "sol": [
+      {
+       "w": "$ac = -12$; use $12$ and $-1$",
+       "r": "Find the pair with sum $11$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x^2 + 12x - x - 4$",
+       "r": "Split the middle term.",
+       "m": "M1"
+      },
+      {
+       "w": "$(3x - 1)(x + 4)$",
+       "r": "Factor by grouping.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3x - 1)(x + 4)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    7,
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-s-f4",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Factor completely",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Factor $2x^3 - 32x$ completely.",
+     "sol": [
+      {
+       "w": "$2x(x^2 - 16)$",
+       "r": "Take out the GCF first.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - 16 = (x - 4)(x + 4)$",
+       "r": "Use the difference of squares.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x(x - 4)(x + 4)$",
+       "r": "Write all the factors.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2x(x - 4)(x + 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $x^3 + 4x^2 = -4x$.",
+     "sol": [
+      {
+       "w": "$x(x + 2)^2 = 0$",
+       "r": "Move terms over and factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 0$ or $x = -2$",
+       "r": "Set each factor to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 0, -2$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    8,
+    9
+   ],
+   "calc": false
+  }
+ ]
 };

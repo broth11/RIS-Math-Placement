@@ -2134,5 +2134,263 @@ window.UNITS.f2={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "f2-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which line is steepest?",
+   "opts": [
+    {
+     "t": "$y = -4x + 1$",
+     "fb": "$|-4|$ is the largest slope size.",
+     "ok": true
+    },
+    {
+     "t": "$y = 3x + 8$",
+     "fb": "A slope of $3$ is smaller in size than $4$.",
+     "ok": false
+    },
+    {
+     "t": "$y = x + 10$",
+     "fb": "The $10$ is the intercept, not the slope.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac{5}{2}x$",
+     "fb": "$2.5$ is smaller than $4$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Compare $4$, $3$, $1$ and $2.5$",
+     "r": "Look at the size of each slope."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f2-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Line through two points",
+   "stem": "A line passes through $(-2, 7)$ and $(4, -5)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find its slope.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{-5 - 7}{4 - (-2)}$",
+       "r": "Divide the change in $y$ by the change in $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = -2$",
+       "r": "Work out the quotient.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write its equation in slope-intercept form.",
+     "sol": [
+      {
+       "w": "$7 = -2(-2) + b$",
+       "r": "Substitute one point to find $b$.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = -2x + 3$",
+       "r": "Since $b = 3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = -2x + 3$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "Where does it cross the $x$-axis?",
+     "sol": [
+      {
+       "w": "$\\left(\\dfrac32, 0\\right)$",
+       "r": "Set $y = 0$ and solve.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\left(\\dfrac32, 0\\right)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2,
+    5,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "f2-s-f2",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Parallel and perpendicular",
+   "stem": "The line $L$ has equation $3x + 2y = 10$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the slope of $L$.",
+     "sol": [
+      {
+       "w": "$y = -\\dfrac32 x + 5$",
+       "r": "Solve the equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = -\\dfrac32$",
+       "r": "Read the coefficient of $x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-\\dfrac32$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Write the line through $(6, 1)$ that is perpendicular to $L$.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac23$",
+       "r": "Take the negative reciprocal of the slope.",
+       "m": "M1"
+      },
+      {
+       "w": "$1 = \\dfrac23 (6) + b$, so $b = -3$",
+       "r": "Substitute the point.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = \\dfrac23 x - 3$",
+       "r": "Write the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = \\dfrac23 x - 3$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4,
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "f2-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "To find the $x$-intercept of $5x - 2y = 20$,",
+   "opts": [
+    {
+     "t": "set $y = 0$ and solve for $x$",
+     "fb": "The point is on the $x$-axis.",
+     "ok": true
+    },
+    {
+     "t": "divide $20$ by $-2$",
+     "fb": "That gives the $y$-intercept.",
+     "ok": false
+    },
+    {
+     "t": "set $x = 0$ and solve for $y$",
+     "fb": "That gives the $y$-intercept.",
+     "ok": false
+    },
+    {
+     "t": "read the coefficient of $x$",
+     "fb": "That is not the intercept.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$5x = 20$, so $x = 4$",
+     "r": "Put $y = 0$ into the equation."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f2-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A missing number",
+   "stem": "The lines $y = \\dfrac{k}{4}x + 1$ and $8x + 2y = 5$ are parallel.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $k$.",
+     "sol": [
+      {
+       "w": "$y = -4x + \\dfrac52$",
+       "r": "Solve the second equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{k}{4} = -4$",
+       "r": "Parallel lines have equal slopes.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = -16$",
+       "r": "Multiply both sides by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$k = -16$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What is the slope of a line perpendicular to both?",
+     "sol": [
+      {
+       "w": "$(-4)m = -1$",
+       "r": "Perpendicular slopes multiply to $-1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$m = \\dfrac14$",
+       "r": "Solve for the slope.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac14$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3,
+    7
+   ],
+   "calc": false
+  }
+ ]
 };

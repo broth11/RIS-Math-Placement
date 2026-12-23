@@ -1,0 +1,40 @@
+@@mcq 1,3 | Key idea
+Which parabola opens downward and has vertex $(0, 4)$?
+* $y = -2x^2 + 4$ :: The leading number is negative and $c = 4$.
+- $y = 2x^2 + 4$ :: That opens upward.
+- $y = -2x^2 - 4$ :: The vertex is $(0, -4)$.
+- $y = -(x + 4)^2$ :: The vertex is $(-4, 0)$.
+>> $a < 0$ and $c = 4$ || Read the sign and the constant.
+@@mcq 6 | First step
+The $y$-values $4, 8, 16, 32$ for $x = 1, 2, 3, 4$ are best modeled by
+* an exponential function :: Each value doubles.
+- a linear function :: The differences are not constant.
+- a quadratic function :: The second differences are not constant.
+- none of these :: There is a constant ratio.
+>> $\dfrac{8}{4} = \dfrac{16}{8} = 2$ || Check the ratios.
+?? R(8,4)==R(16,8)==2
+@@frq 2 | On-level | Focus
+(a) [3] A parabola has equation $y = \dfrac{1}{20}x^2$. Find its focus.
+>> $\dfrac{1}{4p} = \dfrac{1}{20}$ || Compare with the focus form. || M1
+>> $4p = 20$ || Take reciprocals of both sides. || M1
+>> $(0, 5)$ || The focus is at height $p$. || A1
+= $(0, 5)$
+?? R(1,4*5)==R(1,20)
+@@frq 4,5 | Advanced | Two forms
+Let $f(x) = x^2 - 8x + 7$.
+(a) [3] Find the axis of symmetry and the vertex.
+>> $x = -\dfrac{-8}{2} = 4$ || Use the axis formula. || M1
+>> $f(4) = 16 - 32 + 7$ || Put $x = 4$ into the rule. || M1
+>> Vertex $(4, -9)$ || Write the point. || A1
+= $x = 4$, $(4, -9)$
+?? 16-32+7==-9
+(b) [2] Write $f$ in the form $(x - h)^2 + k$.
+>> $h = 4$ and $k = -9$ || Use the vertex. || M1
+>> $f(x) = (x - 4)^2 - 9$ || Write the vertex form. || A1
+= $(x - 4)^2 - 9$
+?? expand((x-4)**2-9)==x**2-8*x+7
+(c) [2] Give the range.
+>> The parabola opens upward || Read the leading coefficient. || M1
+>> $f(x) \ge -9$ || The vertex is the lowest point. || A1
+= $f(x) \ge -9$
+?? 0-9==-9

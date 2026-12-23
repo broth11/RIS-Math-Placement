@@ -1036,5 +1036,262 @@ window.UNITS.e6={
    "mai": false
   }
  ],
- "set": []
+ "set": [
+  {
+   "id": "e6-s-m1",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "Which set of pairs is **not** a function?",
+   "opts": [
+    {
+     "t": "$(1, 4), (2, 4), (3, 4)$",
+     "fb": "Outputs may repeat.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 0), (1, 1), (2, 4)$",
+     "fb": "Each input has one output.",
+     "ok": false
+    },
+    {
+     "t": "$(5, 2), (6, 2), (7, 9)$",
+     "fb": "Each input has one output.",
+     "ok": false
+    },
+    {
+     "t": "$(2, 5), (2, 6), (3, 7)$",
+     "fb": "The input $2$ has two outputs.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Each input needs exactly one output",
+     "r": "Look for a repeated input."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A linear model",
+   "stem": "A candle is $24$ cm tall. It burns down $1.5$ cm every hour.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write its height $h$ as a function of the time $t$ in hours.",
+     "sol": [
+      {
+       "w": "Start $24$, rate $-1.5$",
+       "r": "Find the start value and the rate.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 24 - 1.5t$",
+       "r": "Write the linear rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$h = 24 - 1.5t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "When is the candle $9$ cm tall?",
+     "sol": [
+      {
+       "w": "$9 = 24 - 1.5t$",
+       "r": "Put the height into the rule.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 10$ hours",
+       "r": "Solve for the time.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$ hours"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which rule is **not** linear?",
+   "opts": [
+    {
+     "t": "$y = x^2 + 1$",
+     "fb": "The variable is squared.",
+     "ok": true
+    },
+    {
+     "t": "$y = \\dfrac{x}{5}$",
+     "fb": "The slope is $\\tfrac15$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 8$",
+     "fb": "A horizontal line is linear.",
+     "ok": false
+    },
+    {
+     "t": "$y = 4 - x$",
+     "fb": "Its graph is a line.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Linear means $y = mx + b$",
+     "r": "Compare each rule with the form."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-s-m3",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A graph of distance from home against time is flat for a while. During that time the person is",
+   "opts": [
+    {
+     "t": "walking away",
+     "fb": "The distance would rise.",
+     "ok": false
+    },
+    {
+     "t": "not moving",
+     "fb": "The distance does not change.",
+     "ok": true
+    },
+    {
+     "t": "speeding up",
+     "fb": "The graph would curve.",
+     "ok": false
+    },
+    {
+     "t": "walking home",
+     "fb": "The distance would fall.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "A flat graph means no change",
+     "r": "Read what the height shows."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Test a table",
+   "stem": "| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4\n| $y$ ¦ 5 ¦ 9 ¦ 15 ¦ 23",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Is the function linear? Explain.",
+     "sol": [
+      {
+       "w": "Differences $4, 6, 8$",
+       "r": "Subtract each output from the next.",
+       "m": "M1"
+      },
+      {
+       "w": "The differences are not equal",
+       "r": "Compare the three differences.",
+       "m": "A1"
+      },
+      {
+       "w": "So it is not linear",
+       "r": "State the conclusion with its reason.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Nonlinear"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e6-s-f3",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A trip",
+   "stem": "A car starts $30$ km from a city and drives toward it at $60$ km per hour.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the distance $d$ from the city after $t$ hours.",
+     "sol": [
+      {
+       "w": "Start $30$, rate $-60$",
+       "r": "Find the start value and the rate.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 30 - 60t$",
+       "r": "Write the rule.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$d = 30 - 60t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Give the domain that makes sense.",
+     "sol": [
+      {
+       "w": "The car arrives when $30 - 60t = 0$",
+       "r": "Find when the distance is zero.",
+       "m": "M1"
+      },
+      {
+       "w": "$0 \\le t \\le 0.5$",
+       "r": "Time runs until arrival.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$0 \\le t \\le 0.5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    2,
+    4
+   ],
+   "calc": true
+  }
+ ]
 };
