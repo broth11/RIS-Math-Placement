@@ -46,6 +46,9 @@ window.numberLine = src => {
 };
 
 const COL = {blue: '#1d4f91', orange: '#c2410c', green: '#2e7d32', grey: '#6b7280'};
+// In dark mode Desmos inverts every colour, so these are the opposites of the colours we want to see.
+const COL_DARK = {blue: '#a73b22', orange: '#0f5faf', green: '#7c3e98', grey: '#5f5a55'};
+const color = (it, t) => (t === 'dark' ? COL_DARK : COL)[it.color || 'blue'];
 let loading;
 const load = () => loading ||= new Promise((ok, no) => {
   if (window.Desmos) return ok();
@@ -56,7 +59,10 @@ const load = () => loading ||= new Promise((ok, no) => {
 });
 const live = new Set();
 window.clearGraphs = () => { live.forEach(c => c.destroy()); live.clear(); };
-window.themeGraphs = t => live.forEach(c => c.updateSettings({invertedColors: t === 'dark'}));
+window.themeGraphs = t => live.forEach(c => {
+  c.updateSettings({invertedColors: t === 'dark'});
+  c.setExpressions(c.items.map((it, i) => ({id: 'e' + i, color: color(it, t)})));
+});
 
 window.drawGraph = async (el, g) => {
   try { await load(); } catch (e) {
@@ -67,16 +73,16 @@ window.drawGraph = async (el, g) => {
   if (!el.isConnected) return;
   el.textContent = '';
   const t = document.documentElement.dataset.theme;
-  // Desmos inverts colours itself in dark mode, so the same hex works in both themes.
   const c = Desmos.GraphingCalculator(el, {expressionsCollapsed: el.clientWidth < 620, settingsMenu: false, border: false,
     keypad: el.clientWidth >= 620, invertedColors: t === 'dark', autosize: true});
   const [left, right, bottom, top] = g.view;
   c.setMathBounds({left, right, bottom, top});
-  c.setExpressions(g.items.map((it, i) => ({id: 'e' + i, latex: it.latex, color: COL[it.color || 'blue'], hidden: !!it.hidden,
+  c.setExpressions(g.items.map((it, i) => ({id: 'e' + i, latex: it.latex, color: color(it, t), hidden: !!it.hidden,
     ...(it.dashed && {lineStyle: Desmos.Styles.DASHED}),
     ...(it.label && {label: it.label, showLabel: true}),
     ...(it.slider && {sliderBounds: {min: it.slider[0], max: it.slider[1], step: it.slider[2]}})})));
   c.setDefaultState(c.getState());
+  c.items = g.items;
   live.add(c);
 };
 })();

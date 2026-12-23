@@ -28,7 +28,7 @@ function html(t, P) {
     b = b.trim();
     let m;
     if ((m = b.match(/^\[\[desmos ([\w-]+)\]\]$/))) return `<div class="fig"><div class="dg" data-g="${m[1]}"><p class="nograph">Loading the Desmos graph…</p></div><div class="cap">${inline(P.graphs[m[1]].cap)}</div></div>`;
-    if ((m = b.match(/^\[\[anim ([\w-]+) \| (.+)\]\]$/))) return `<div class="fig"><iframe class="anim" data-a="${m[1]}" title="Animation: ${esc(m[2])}" src="animations/${m[1]}.html?theme=${theme()}"></iframe><div class="cap">${inline(m[2])}</div></div>`;
+    if ((m = b.match(/^\[\[anim ([\w-]+) \| (.+)\]\]$/))) return `<div class="fig"><iframe class="anim" data-a="${m[1]}" title="Animation: ${esc(m[2])}" src="animations/${m[1]}.html?transparent&theme=${theme()}"></iframe><div class="cap">${inline(m[2])}</div></div>`;
     if (/^\[\[nl /.test(b) && /\]\]$/.test(b)) return numberLine(b.slice(5, -2));
     if (b[0] === '|') {
       const rows = b.split('\n').map(r => r.split('¦').map(c => c.replace(/^\||\|$/g, '').trim()));
@@ -39,7 +39,19 @@ function html(t, P) {
   }).join('');
 }
 const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m ? `[${s.m}]` : ''}</span>` : ''}</li>`).join('')}</ol>`;
-const typeset = r => renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
+const typeset = r => {
+  renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
+  // Keep punctuation on the same line as the math before it.
+  r.querySelectorAll('.katex').forEach(k => {
+    const n = k.parentNode.nextSibling, m = n && n.nodeType === 3 && !k.closest('.katex-display') && n.data.match(/^[.,;:?!)]+/);
+    if (!m || k.parentNode.className) return;
+    const w = document.createElement('span');
+    w.style.whiteSpace = 'nowrap';
+    k.parentNode.before(w);
+    n.data = n.data.slice(m[0].length);
+    w.append(k.parentNode, m[0]);
+  });
+};
 
 /* ---------- theme ---------- */
 const theme = () => document.documentElement.dataset.theme;
@@ -49,7 +61,7 @@ function flip() {
   document.documentElement.dataset.theme = D.theme;
   $('#theme').innerHTML = D.theme === 'dark' ? 'Light' : 'Dark';
   themeGraphs(D.theme);
-  document.querySelectorAll('.anim').forEach(f => { f.src = `animations/${f.dataset.a}.html?theme=${D.theme}`; });
+  document.querySelectorAll('.anim').forEach(f => { f.src = `animations/${f.dataset.a}.html?transparent&theme=${D.theme}`; });
 }
 
 const top = () => `<header class="bar"><a class="brand" href="#home">RIS Math Placement Practice</a><span class="draft">Draft</span><span class="sp"></span>${themeBtn()}</header>`;

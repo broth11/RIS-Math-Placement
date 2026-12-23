@@ -9,7 +9,9 @@
 <link rel="stylesheet" href="../vendor/katex.css">
 <style>
 :root{--bg:#fff;--ink:#1a1a1a;--mut:#555;--a:#E07B00;--b:#1C758A}
-.dark{--bg:#000;--ink:#fff;--mut:#bbb;--a:#FFFF00;--b:#58C4DD}
+/* The scheme must match the page around the iframe, or the browser paints a white box behind it. */
+:root{color-scheme:light}
+.dark{color-scheme:dark;--bg:#000;--ink:#fff;--mut:#bbb;--a:#FFFF00;--b:#58C4DD}
 html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
 .clear,.clear body{background:transparent}
 svg{display:block;width:100%;height:100%;cursor:pointer}
