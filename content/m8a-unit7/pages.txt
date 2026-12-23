@@ -116,6 +116,7 @@ What is $(b + 11)(b - 4)$?
 - $b^2 - 44$ :: The middle terms are missing.
 - $b^2 + 15b - 44$ :: $-4b$ is subtracted.
 - $b^2 + 7b + 44$ :: $11 \times (-4)$ is negative.
+>> [[area b 11 | b −4 | b² 11b ; −4b −44]]
 >> $b^2 - 4b + 11b - 44$ || Multiply out all four.
 ?? expand((x+11)*(x-4))==x**2+7*x-44
 @@mcq Common mistake
@@ -124,16 +125,19 @@ A student writes $3x(2x - 4) = 6x^2 - 4$. What went wrong?
 - The exponent should be $x^3$ :: $3x \cdot 2x = 6x^2$.
 - The sign should be plus :: The minus stays.
 - Nothing went wrong :: Test $x = 1$: $-6 \ne 2$.
+>> [[area 2x −4 | 3x | 6x² −12x]] || The 3x multiplies both terms.
 >> $3x \cdot 2x - 3x \cdot 4 = 6x^2 - 12x$ || Multiply each term.
 ?? expand(3*x*(2*x-4))==6*x**2-12*x
 @@frq Basic | Two binomials
 (a) [2] Expand $(g + 4)(g + 11)$.
+>> [[area g 4 | g 11 | g² 4g ; 11g 44]] || Each term of one bracket multiplies each term of the other.
 >> $g^2 + 11g + 4g + 44$ || Multiply each term by each term. || M1
 >> $g^2 + 15g + 44$ || Collect like terms. || A1
 = $g^2 + 15g + 44$
 ?? expand((x+4)*(x+11))==x**2+15*x+44
 @@frq On-level | Leading coefficients
 (a) [3] Expand $(2w + 5)(6w - 7)$.
+>> [[area 2w 5 | 6w −7 | 12w² 30w ; −14w −35]]
 >> $12w^2 - 14w + 30w - 35$ || Write all four products. || M1
 >> $12w^2 + 16w - 35$ || Collect the middle terms. || A1
 >> Check $w = 1$: $(7)(-1) = -7$ and $12 + 16 - 35 = -7$ || Test a value. || R1
@@ -141,6 +145,9 @@ A student writes $3x(2x - 4) = 6x^2 - 4$. What went wrong?
 ?? expand((2*x+5)*(6*x-7))==12*x**2+16*x-35
 @@frq Advanced | A path
 A patio is $2x$ m by $3x$ m. A path of width $\dfrac{1}{2}$ m goes all the way around it.
+
+[[geo auto 240 180 | poly 0,0 8,0 8,6 0,6 | part 1,1 7,1 7,5 1,5 | side 1,1 7,1 3x | side 7,1 7,5 2x | side 4,6 4,5 ½ m | name 4,3 patio]]
+
 (a) [3] Write the area of patio and path together.
 >> Sides $2x + 1$ and $3x + 1$ || The path adds $\tfrac12$ on both ends. || M1
 >> $(2x + 1)(3x + 1)$ || Multiply the outer sides. || M1
@@ -157,10 +164,14 @@ A patio is $2x$ m by $3x$ m. A path of width $\dfrac{1}{2}$ m goes all the way a
 Use the patterns for a perfect square and a difference of squares.
 @@mcq Definition
 $(a + b)^2$ equals
+
+[[geo auto 160 160 | poly 0,0 8,0 8,8 0,8 | seg 5,0 5,8 | seg 0,3 8,3 | side 0,8 5,8 a | side 5,8 8,8 b | side 0,3 0,8 a | side 0,0 0,3 b]]
+
 * $a^2 + 2ab + b^2$ :: The middle term appears twice.
 - $a^2 + b^2$ :: The two middle products are missing.
 - $a^2 + ab + b^2$ :: There are two $ab$ terms.
 - $2a + 2b$ :: Squaring is not doubling.
+>> [[area a b | a b | a² ab ; ab b²]] || The square with side a + b splits into four parts.
 >> $(a+b)(a+b) = a^2 + 2ab + b^2$ || Expand the two brackets.
 ?? expand((x+y)**2)==x**2+2*x*y+y**2
 @@mcq Key idea
@@ -169,6 +180,7 @@ What is $(m - 11)(m + 11)$?
 - $m^2 + 121$ :: The last product is negative.
 - $m^2 - 22m - 121$ :: The middle terms add to zero.
 - $m^2 - 22$ :: $11 \times 11 = 121$.
+>> [[area m 11 | m −11 | m² 11m ; −11m −121]] || The two middle terms add to 0.
 >> $m^2 + 11m - 11m - 121$ || Watch the middle terms cancel.
 ?? expand((x-11)*(x+11))==x**2-121
 @@mcq Common mistake
@@ -177,16 +189,19 @@ A student writes $(5v + 6)^2 = 25v^2 + 36$. What is missing?
 - A minus sign :: Both signs are plus.
 - The term $30v$ :: There are two such products.
 - Nothing :: Test $v = 1$: $121 \ne 61$.
+>> [[area 5v 6 | 5v 6 | 25v² 30v ; 30v 36]] || The two middle parts add to 60v.
 >> $25v^2 + 60v + 36$ || Use the square pattern.
 ?? expand((5*x+6)**2)==25*x**2+60*x+36
 @@frq Basic | Use a pattern
 (a) [2] Expand $(x + 5)^2$.
+>> [[area x 5 | x 5 | x² 5x ; 5x 25]]
 >> $x^2 + 2(5x) + 25$ || Use $a^2 + 2ab + b^2$. || M1
 >> $x^2 + 10x + 25$ || Work out the middle term. || A1
 = $x^2 + 10x + 25$
 ?? expand((x+5)**2)==x**2+10*x+25
 @@frq On-level | Minus signs
 (a) [2] Expand $(4k - 3)^2$.
+>> [[area 4k −3 | 4k −3 | 16k² −12k ; −12k 9]]
 >> $(4k)^2 - 2(4k)(3) + 3^2$ || Use $a^2 - 2ab + b^2$. || M1
 >> $16k^2 - 24k + 9$ || Work out each term. || A1
 = $16k^2 - 24k + 9$
@@ -248,6 +263,9 @@ A student solves $(x - 3)(x + 1) = 5$ by writing $x - 3 = 5$. What is wrong?
 ?? (3*R(5,3)-5)==0 and (2*R(-7,2)+7)==0
 @@frq Advanced | A tunnel
 A tunnel entrance is modeled by $y = -\dfrac{1}{3}(x - 1)(x - 7)$, with $y$ in meters and the ground along the $x$-axis.
+
+[[plot 0 8 0 4 | noxt | noyt | fn -1/3*(x-1)(x-7) ; 1 7 | xl ground]]
+
 (a) [2] Find the width of the tunnel at ground level.
 >> $x = 1$ or $x = 7$ || Set $y = 0$. || M1
 >> Width $6$ m || Subtract the two values. || A1
@@ -256,6 +274,7 @@ A tunnel entrance is modeled by $y = -\dfrac{1}{3}(x - 1)(x - 7)$, with $y$ in m
 (b) [2] Find the height at the middle.
 >> $x = 4$: $y = -\dfrac13 (3)(-3)$ || The middle is halfway between the zeros. || M1
 >> $3$ m || Work out the value. || A1
+>> [[plot 0 8 0 4 | grid | fn -1/3*(x-1)(x-7) ; 1 7 | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0) | pt 4,3 n (4, 3)]]
 = $3$ m
 ?? -R(1,3)*(4-1)*(4-7)==3
 
@@ -283,10 +302,12 @@ A student factors $4x^2 + 4x$ as $4x(x)$. What is missing?
 - Nothing :: $4x \cdot x = 4x^2$ only.
 - A $4$ inside :: $4x \cdot 4 = 16x$.
 - A second $x$ outside :: Then the factor does not divide $4x$.
+>> [[area x 1 | 4x | 4x² 4x]] || The second part has area 4x, so its width is 1, not 0.
 >> $4x(x + 1) = 4x^2 + 4x$ || Check by expanding.
 ?? expand(4*x*(x+1))==4*x**2+4*x
 @@frq Basic | Factor
 (a) [2] Factor $26b^2 + 39$.
+>> [[area 2b² 3 | 13 | 26b² 39]]
 >> GCF $13$ || Find the largest number dividing both. || M1
 >> $13(2b^2 + 3)$ || Divide each term by $13$. || A1
 = $13(2b^2 + 3)$
@@ -324,6 +345,7 @@ To factor $k^2 + 8k + 12$, find two numbers that
 - add to $12$ and multiply to $8$ :: The sum and product are swapped.
 - multiply to $8$ and add to $12$ :: $12$ is the product.
 - are both $4$ :: Their product would be $16$.
+>> [[area k 6 | k 2 | k² 6k ; 2k 12]] || 6 and 2 multiply to 12, and 6k + 2k = 8k.
 >> $(k + 2)(k + 6)$ || Match the sum and product.
 ?? expand((x+2)*(x+6))==x**2+8*x+12
 @@mcq Key idea
@@ -332,6 +354,7 @@ Factor $p^2 - 5p - 36$.
 - $(p + 9)(p - 4)$ :: The sum would be $+5$.
 - $(p - 18)(p + 2)$ :: The sum would be $-16$.
 - $(p - 9)(p - 4)$ :: The product would be positive.
+>> [[area p −9 | p 4 | p² −9p ; 4p −36]]
 >> $-9 \cdot 4 = -36$, $-9 + 4 = -5$ || Check the product and sum.
 ?? expand((x-9)*(x+4))==x**2-5*x-36
 @@mcq Conclusion
@@ -343,6 +366,7 @@ If $c < 0$ in $x^2 + bx + c = (x + m)(x + n)$, then
 >> $mn = c < 0$ || Think about signs in a product.
 @@frq Basic | Factor
 (a) [2] Factor $y^2 - 11y + 24$.
+>> [[area y −3 | y −8 | y² −3y ; −8y 24]]
 >> $-3 \cdot -8 = 24$ and $-3 - 8 = -11$ || Find the two numbers. || M1
 >> $(y - 3)(y - 8)$ || Write the factors. || A1
 = $(y - 3)(y - 8)$
@@ -356,6 +380,9 @@ If $c < 0$ in $x^2 + bx + c = (x + m)(x + n)$, then
 ?? 64-6==34+24 and 25-6==34-15
 @@frq Advanced | A rectangle
 A rectangle is $(x - 6)$ cm by $(x - 2)$ cm and has area $45$ cm².
+
+[[geo auto 230 130 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 (x − 2) cm | side 9,5 9,0 (x − 6) cm | name 4.5,2.5 45 cm²]]
+
 (a) [3] Find $x$.
 >> $x^2 - 8x + 12 = 45$ || Multiply the sides and set equal to the area. || M1
 >> $(x - 11)(x + 3) = 0$ || Move $45$ over and factor. || M1
@@ -392,10 +419,12 @@ A student factors $2x^2 + 7x + 3$ as $(2x + 3)(x + 1)$. What is wrong?
 - The first terms are wrong :: $2x \cdot x = 2x^2$.
 - The last terms are wrong :: $3 \times 1 = 3$ is correct.
 - Nothing is wrong :: Expanding gives $2x^2 + 5x + 3$.
+>> [[area 2x 1 | x 3 | 2x² x ; 6x 3]] || The middle parts add to 7x.
 >> $(2x + 1)(x + 3) = 2x^2 + 7x + 3$ || Expand to check.
 ?? expand((2*x+1)*(x+3))==2*x**2+7*x+3
 @@frq Basic | Prime leading coefficient
 (a) [3] Factor $5a^2 + 13a - 6$.
+>> [[area 5a −2 | a 3 | 5a² −2a ; 15a −6]] || The four parts add to 5a² + 13a − 6.
 >> $ac = -30$; use $15$ and $-2$ || Find the pair with sum $13$. || M1
 >> $5a^2 + 15a - 2a - 6$ || Split the middle term. || M1
 >> $(5a - 2)(a + 3)$ || Factor by grouping. || A1
@@ -437,6 +466,7 @@ Factor $z^2 - 22z + 121$.
 - $(z - 11)(z + 11)$ :: That gives $z^2 - 121$.
 - $(z - 22)(z - 6)$ :: The sum is $-28$.
 - $(z + 11)^2$ :: The middle term would be $+22z$.
+>> [[area z −11 | z −11 | z² −11z ; −11z 121]]
 >> $(z - 11)^2 = z^2 - 22z + 121$ || Match the square pattern.
 ?? expand((x-11)**2)==x**2-22*x+121
 @@mcq Common mistake

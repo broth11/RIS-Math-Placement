@@ -45,6 +45,10 @@ window.UNITS.f11={
      ],
      "sol": [
       {
+       "f": "[[plot 0 10 0 10 | rat 8,0,0 | fd x]]",
+       "c": "The solid curve shows inverse variation. The dashed line shows direct variation."
+      },
+      {
        "w": "$xy = k$",
        "r": "Recall the inverse form."
       }
@@ -115,6 +119,10 @@ window.UNITS.f11={
      ],
      "sol": [
       {
+       "f": "[[plot -4 5 -4 9 | grid | line 2,3 | pt 0,3 se (0, 3)]]",
+       "c": "The line crosses the y-axis at 3, not at the origin."
+      },
+      {
        "w": "$y(1)/1 = 5$ but $y(3)/3 = 3$",
        "r": "Check the ratio."
       }
@@ -142,6 +150,10 @@ window.UNITS.f11={
          "w": "$y = 3x$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 6 -2 16 | line 3,0 | pt 4,12 nw (4, 12)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x$"
@@ -183,6 +195,10 @@ window.UNITS.f11={
          "w": "$y = \\dfrac34$",
          "r": "Divide $9$ by $12$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 14 0 5 | fn 9/x ; 1.5 14 | pt 6,1.5 ne (6, 1½) | pt 12,0.75 n (12, ¾)]]",
+         "c": ""
         }
        ],
        "ans": "$\\tfrac34$"
@@ -216,6 +232,10 @@ window.UNITS.f11={
          "w": "$y = 18x$",
          "r": "Write with the constant $18$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 180 | line 18,0 | pt 5,90 nw (5, 90) | pt 8,144 nw (8, 144) | xl notebooks | yl cost (baht)]]",
+         "c": ""
         }
        ],
        "ans": "Direct, $y = 18x$"
@@ -234,6 +254,10 @@ window.UNITS.f11={
          "w": "$12$ days",
          "r": "Divide $48$ by $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 30 | fn 48/x ; 1.6 12 | pt 6,8 ne (6, 8) | pt 4,12 ne (4, 12) | xl workers | yl days]]",
+         "c": ""
         }
        ],
        "ans": "$12$ days"
@@ -287,6 +311,10 @@ window.UNITS.f11={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | rat 1,0,0]]",
+       "c": "The curve gets closer and closer to the y-axis, x = 0."
+      },
+      {
        "w": "The denominator is $0$ at $x = 0$",
        "r": "Find where the function is undefined."
       }
@@ -321,6 +349,10 @@ window.UNITS.f11={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -10 4 -4.5 4.5 | grid | rat 1,-6,0]]",
+       "c": "The vertical asymptote has moved to x = −6."
+      },
       {
        "w": "$x + 6 = 0$ at $x = -6$",
        "r": "Find the new asymptote."
@@ -357,6 +389,10 @@ window.UNITS.f11={
      ],
      "sol": [
       {
+       "f": "[[plot -7 7 -2 13 | rat -1,0,6 | tag 5,6 s y = 6]]",
+       "c": ""
+      },
+      {
        "w": "$-\\dfrac1x \\to 0$, so $y \\to 6$",
        "r": "Think about large $x$."
       }
@@ -384,6 +420,10 @@ window.UNITS.f11={
          "w": "$-\\dfrac14$",
          "r": "Take the reciprocal and keep the sign.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -3 3 | grid | rat 1,0,0 | pt 2,0.5 ne (2, ½) | pt -4,-0.25 s (−4, −¼)]]",
+         "c": ""
         }
        ],
        "ans": "$\\tfrac12$, $-\\tfrac14$"
@@ -430,6 +470,10 @@ window.UNITS.f11={
          "w": "Domain: all $x \\ne 3$",
          "r": "Leave out the bad value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 9 -3 7 | grid | rat 1,3,2 | tag 3,-2 e x = 3 | tag 7.5,2 s y = 2]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3$, $y = 2$, $x \\ne 3$"
@@ -463,6 +507,10 @@ window.UNITS.f11={
          "w": "Shifted up $6$",
          "r": "Read the $+6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4 14 | rat -3,0,6 | pt 0.5,0 ne (½, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\tfrac12$"
@@ -604,6 +652,10 @@ window.UNITS.f11={
      ],
      "sol": [
       {
+       "f": "[[plot -4 6 -1 9 | fn x^2 ; 0 6 | fd x^2 ; -4 0 | root 1,0,0]]",
+       "c": "Only the right half of the parabola (solid) is undone by √x. The dashed half would give two inputs for one output."
+      },
+      {
        "w": "$f(-2) = 4 = f(2)$",
        "r": "Look for two inputs with one output."
       }
@@ -664,6 +716,10 @@ window.UNITS.f11={
          "w": "$f^{-1}(x) = -\\dfrac13 x + 4$",
          "r": "Divide by $-3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 14 -3 13 | grid | line -3,12 | dash -0.3333,4 | fd x | pt 3,3 n (3, 3)]]",
+         "c": "The inverse is the reflection of f in the line y = x."
         }
        ],
        "ans": "$-\\tfrac13 x + 4$"
@@ -710,6 +766,10 @@ window.UNITS.f11={
          "w": "Domain $x \\ge -9$",
          "r": "The root needs $x + 9 \\ge 0$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -12 12 -10 8 | grid | fn x^2-9 ; 0 6 | root 1,-9,0 | fd x]]",
+         "c": "f with x ≥ 0 and its inverse are reflections in the dashed line y = x."
         }
        ],
        "ans": "$\\sqrt{x+9}$, $x \\ge -9$"
@@ -1736,6 +1796,10 @@ window.UNITS.f11={
      ],
      "sol": [
       {
+       "f": "[[plot -4 6 -5 5 | grid | rat 1,1,0]]",
+       "c": "The graph of y = 1/(x − 1) has no point at x = 1."
+      },
+      {
        "w": "$x - 1 = 0$ at $x = 1$",
        "r": "Test the denominator."
       }
@@ -1899,6 +1963,10 @@ window.UNITS.f11={
    ],
    "sol": [
     {
+     "f": "[[plot 0 14 0 14 | fn 36/x ; 2.5 14 | dots 3,12 4,9 6,6 9,4 12,3]]",
+     "c": ""
+    },
+    {
      "w": "$y = \\dfrac{36}{x}$",
      "r": "Solve for $y$."
     }
@@ -1974,6 +2042,10 @@ window.UNITS.f11={
        "w": "$y = -2$ at $x = 5$",
        "r": "Put $x = 5$ into the rule.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 10 -8 2 | grid | rat 1,4,-3 | pt 5,-2 ne (5, −2)]]",
+       "c": ""
       }
      ],
      "ans": "$x = 4$, $y = -3$, $-2$"
@@ -2011,6 +2083,10 @@ window.UNITS.f11={
        "w": "$f^{-1}(x) = 4x + 1$",
        "r": "Solve for $y$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 12 -4 8 | grid | line 0.25,-0.25 | dash 4,1 | fd x]]",
+       "c": "f (solid) and its inverse (steeper dashed line) are reflections in y = x."
       }
      ],
      "ans": "$4x + 1$"

@@ -36,6 +36,9 @@ What is the solution of $\dfrac{1}{2}(x - 8) = \dfrac{1}{4}x$?
 ?? R(1,2)*(16-8)==R(16,4)
 @@frq Advanced | A perimeter
 A rectangle is $5$ cm longer than it is wide.
+
+[[geo auto | poly 0,0 14,0 14,9 0,9 | side 14,0 0,0 w + 5 | side 14,9 14,0 w]]
+
 (a) [3] Its perimeter is $46$ cm. Find its width.
 >> $2w + 2(w + 5) = 46$ || Write the perimeter with $w$ for the width. || M1
 >> $4w + 10 = 46$, so $4w = 36$ || Expand, collect like terms and subtract $10$. || M1

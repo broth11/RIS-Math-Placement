@@ -4,6 +4,7 @@ Which pairs show inverse variation?
 - $(2, 6)$, $(3, 9)$, $(4, 12)$ :: Each ratio is $3$.
 - $(1, 4)$, $(2, 5)$, $(3, 6)$ :: Neither is constant.
 - $(2, 4)$, $(3, 9)$, $(4, 16)$ :: This is $y = x^2$.
+>> [[plot 0 9 0 12 | fd 18/x ; 1.5 9 | dots 2,9 3,6 6,3]] || The points lie on y = 18/x.
 >> $2 \cdot 9 = 3 \cdot 6 = 6 \cdot 3$ || Constant product.
 ?? 2*9==3*6==6*3
 @@mcq 3 | Common mistake
@@ -12,6 +13,7 @@ What is the range of $y = \dfrac{5}{x - 4} + 2$?
 - $y \ne 4$ :: That is the excluded $x$.
 - All real $y$ :: $2$ is never reached.
 - $y \ne 5$ :: The numerator does not set the range.
+>> [[plot -5 13 -6 9 | grid | rat 5,4,2 | tag 11,2 s y = 2]]
 >> $\dfrac{5}{x-4} \ne 0$ || So $y \ne 2$.
 @@mcq 5 | Conclusion
 Where is the hole of $\dfrac{(x - 1)(x + 2)}{(x - 1)}$?
@@ -19,6 +21,7 @@ Where is the hole of $\dfrac{(x - 1)(x + 2)}{(x - 1)}$?
 - At $x = -2$ :: That is a zero.
 - There is an asymptote at $x = 1$ :: The factor cancels completely.
 - There is no break :: The original is undefined at $1$.
+>> [[plot -5 5 -3 7 | grid | line 1,2 | open 1,3 | tag 1,3 nw (1, 3)]]
 >> $x - 1$ cancels, $x \ne 1$ || Point $(1, 3)$.
 @@mcq 6 | First step
 Simplify $\dfrac{x^2 - 9}{x - 3}$, $x \ne 3$.
@@ -26,6 +29,7 @@ Simplify $\dfrac{x^2 - 9}{x - 3}$, $x \ne 3$.
 - $x - 3$ :: The other factor remains.
 - $x^2 - 3$ :: Terms were cancelled.
 - $x + 9$ :: The factors are $x \pm 3$.
+>> [[plot -4 6 -2 9 | grid | line 1,3 | open 3,6]] || The graph is the line y = x + 3 with the point at x = 3 missing.
 >> $\dfrac{(x-3)(x+3)}{x-3}$ || Cancel.
 ?? simplify((x**2-9)/(x-3)-(x+3))==0
 @@mcq 8 | Key idea
@@ -48,6 +52,7 @@ Which is the inverse of $y = \dfrac{4}{x - 1}$?
 - $y = \dfrac{4}{x} - 1$ :: The sign is wrong.
 - $y = \dfrac{x - 1}{4}$ :: That is the reciprocal.
 - $y = \dfrac{4}{x + 1}$ :: The $1$ belongs outside.
+>> [[plot -7 9 -6 8 | grid | rat 4,1,0 | fd 4/x+1 ; -7 -0.5 | fd 4/x+1 ; 0.5 9]] || The solid graph is the function and the dashed graph is its inverse.
 >> $y - 1 = \dfrac{4}{x}$ || Solve for $y$.
 ?? simplify(4/(4/x+1-1)-x)==0
 @@frq 2 | On-level | A speed model
@@ -60,6 +65,7 @@ The speed of an object is modelled by $s(t) = \dfrac{900}{t + 6}$ (cm/s), where 
 (b) [2] When is the speed $60$ cm/s?
 >> $60(t + 6) = 900$ || Multiply by $t + 6$. || M1
 >> $t = 9$ || Divide by $60$, then subtract $6$. || A1
+>> [[plot 0 30 0 180 | fn 900/(x+6) | pt 0,150 ne (0, 150) | pt 9,60 ne (9, 60) | pt 12,50 ne (12, 50) | xl time t (s) | yl speed (cm/s)]]
 = $t = 9$ s
 ?? 900/15==60
 (c) [2] State the domain and range in this context.
@@ -79,7 +85,7 @@ $f(x) = \dfrac{x + 4}{x - 2}$
 [[plot -8 10 -8 10 | grid]]
 >> Asymptotes $x = 2$, $y = 1$ || From the rewritten form. || M1
 >> Intercepts $(-4, 0)$ and $(0, -2)$ || Numerator zero; $x = 0$. || A1
->> [[plot -8 10 -8 10 | rat 6,2,1 | @ -4,0 0,-2]] || Draw both branches. || A1
+>> [[plot -8 10 -8 10 | grid | rat 6,2,1 | pt -4,0 sw (−4, 0) | pt 0,-2 w (0, −2)]] || Draw both branches. || A1
 = Branches about $x = 2$, $y = 1$
 ?? (0+4)/(0-2)==-2
 @@frq 6,7 | On-level | Divide
@@ -125,6 +131,7 @@ $I(d) = \dfrac{480}{d + 6}$ models the brightness of a lamp, in lux, at $d$ mete
 >> $20(d + 6) = 480$ || Cross multiply. || M1
 >> $d + 6 = 24$ || Divide by $20$. || A1
 >> $d = 18$ meters || Subtract $6$. || A1
+>> [[plot 0 45 0 100 | fn 480/(x+6) | pt 4,48 ne (4, 48) | pt 18,20 ne (18, 20) | xl distance d (m) | yl brightness (lux)]]
 = $18$ meters
 ?? 480/24==20
 (c) [2] Interpret the horizontal asymptote.

@@ -7,6 +7,7 @@ Which point is on the line $y = -\dfrac{3}{4}x + 2$?
 - $(4, 1)$ :: $-\tfrac34(4) + 2 = -1$.
 - $(-4, -1)$ :: $-\tfrac34(-4) + 2 = 5$.
 - $(2, 1)$ :: $-\tfrac34(2) + 2 = \tfrac12$.
+>> [[plot -3 10 -6 5 | grid | line -0.75,2 | pt 8,-4 ne (8, −4) | pt 0,2 ne (0, 2)]] || From (0, 2), go 8 right and 6 down.
 >> $y = -\dfrac34(8) + 2 = -4$ || Substitute $x = 8$.
 ?? -R(3,4)*8+2==-4
 @@frq Advanced | Fraction coefficients
@@ -20,6 +21,7 @@ The line is $y = \dfrac12 x - \dfrac34$.
 >> $x = 0$ gives $y = -\dfrac34$ || Set $x = 0$. || A1
 >> $0 = \dfrac12 x - \dfrac34$ || Set $y = 0$. || M1
 >> $x = \dfrac32$ || Add $\tfrac34$, then multiply by $2$. || A1
+>> [[plot -2 4 -2 2.5 | line 0.5,-0.75 | pt 0,-0.75 se (0, −¾) | pt 1.5,0 nw (1½, 0)]]
 = $(0, -\tfrac34)$ and $(\tfrac32, 0)$
 ?? R(1,2)*R(3,2)-R(3,4)==0
 
@@ -32,6 +34,7 @@ What is the slope of the line through $\left(\dfrac12, 1\right)$ and $\left(\dfr
 - $-\dfrac23$ :: This is run over rise.
 - $\dfrac32$ :: The change in $y$ is negative.
 - $-6$ :: The run is $2$, not $\tfrac12$.
+>> [[plot -1 5 -4 3 | line -1.5,1.75 | slope 0.5,1 2.5,-2 | pt 0.5,1 w | pt 2.5,-2 e]] || The run is 2 and the line falls 3.
 >> $m = \dfrac{-2 - 1}{\frac52 - \frac12} = \dfrac{-3}{2}$ || Subtract in the same order.
 ?? (-2-1)/(R(5,2)-R(1,2))==R(-3,2)
 @@frq Advanced | Collinear points
@@ -40,6 +43,7 @@ The points $(-2, 7)$, $(1, k)$ and $(4, -5)$ are on one line.
 >> $m = \dfrac{-5 - 7}{4 - (-2)} = -2$ || Find the slope from the two known points. || M1
 >> $\dfrac{k - 7}{1 - (-2)} = -2$ || The same slope joins $(-2, 7)$ and $(1, k)$. || M1
 >> $k = 1$ || Multiply by $3$ and add $7$. || A1
+>> [[plot -5 7 -8 10 | line -2,3 | pt -2,7 e (−2, 7) | pt 1,1 e (1, k) | pt 4,-5 e (4, −5)]]
 = $k = 1$
 ?? (1-7)/(1+2)==-2 and (-5-7)/(4+2)==-2
 (b) [2] A line has slope $\dfrac{2}{3}$. If $x$ increases by $7.5$, how much does $y$ change?
@@ -70,6 +74,7 @@ For $4x - 3y = 12$:
 >> Intercepts $(3, 0)$ and $(0, -4)$ || Set $y = 0$, then $x = 0$. || M1
 >> $\dfrac12 \times 3 \times 4$ || Use lengths, which are positive. || M1
 >> $6$ || Multiply. || A1
+>> [[plot -3 6 -5 2.5 | grid | tri 0,0 3,0 0,-4 | line 1.3333,-4 | pt 3,0 nw (3, 0) | pt 0,-4 se (0, −4)]]
 = $6$ square units
 ?? R(1,2)*3*4==6
 
@@ -82,6 +87,7 @@ What is the $y$-intercept of $\dfrac{x}{4} + \dfrac{y}{6} = 1$?
 - $(0, 4)$ :: $4$ belongs to the $x$-intercept.
 - $(0, 1)$ :: Multiply by $6$.
 - $(6, 0)$ :: This has $y = 0$.
+>> [[plot -2 8 -1 7 | grid | line -1.5,6 | pt 0,6 ne (0, 6) | pt 4,0 ne (4, 0)]]
 >> $\dfrac{y}{6} = 1$, so $y = 6$ || Set $x = 0$.
 ?? 0+R(6,6)==1
 @@frq Advanced | Decimals and a parameter
@@ -89,6 +95,7 @@ What is the $y$-intercept of $\dfrac{x}{4} + \dfrac{y}{6} = 1$?
 >> $y = 0$: $x = 6$ || Divide $3$ by $0.5$. || A1
 >> $x = 0$: $-0.2y = 3$ || Set $x = 0$. || M1
 >> $y = -15$ || Divide by $-0.2$. || A1
+>> [[plot -3 9 -18 3 | line 2.5,-15 | pt 6,0 nw (6, 0) | pt 0,-15 se (0, −15)]]
 = $(6, 0)$ and $(0, -15)$
 ?? near(0.5*6,3) and near(-0.2*(-15),3)
 (b) [2] The line $kx + 4y = 20$ has $x$-intercept $(8, 0)$. Find $k$.
@@ -106,10 +113,14 @@ Which line passes through $(3, 1)$ and $(-1, 3)$?
 - $y = -2x + 7$ :: This is the wrong way round for the slope.
 - $y = \dfrac12 x - \dfrac12$ :: The slope is negative.
 - $y = -\dfrac12 x + 1$ :: $(3, 1)$ does not fit.
+>> [[plot -4 7 -2 5 | grid | line -0.5,2.5 | pt 3,1 ne (3, 1) | pt -1,3 sw (−1, 3)]]
 >> $m = \dfrac{3 - 1}{-1 - 3} = -\dfrac12$, $b = \dfrac52$ || Find the slope, then use $(3, 1)$.
 ?? -R(1,2)*3+R(5,2)==1 and -R(1,2)*(-1)+R(5,2)==3
 @@frq Advanced | A model from data
 A pool is being drained. It holds $5400$ L after $3$ minutes and $3900$ L after $8$ minutes, at a steady rate.
+
+[[plot 0 24 0 7000 | dots 3,5400 8,3900 | xl time (minutes) | yl volume (L)]]
+
 (a) [3] Write $V$ as a function of $t$.
 >> $m = \dfrac{3900 - 5400}{8 - 3} = -300$ || Find the rate of change. || M1
 >> $5400 = -300(3) + b$, so $b = 6300$ || Substitute a point. || M1
@@ -119,6 +130,7 @@ A pool is being drained. It holds $5400$ L after $3$ minutes and $3900$ L after 
 (b) [2] When is the pool empty?
 >> $0 = 6300 - 300t$ || Set $V = 0$. || M1
 >> $t = 21$ minutes || Divide $6300$ by $300$. || A1
+>> [[plot 0 24 0 7000 | fn 6300-300x ; 0 21 | pt 3,5400 ne (3, 5400) | pt 8,3900 ne (8, 3900) | pt 21,0 ne (21, 0) | xl time (minutes) | yl volume (L)]]
 = $21$ minutes
 ?? 6300-300*21==0
 
@@ -131,6 +143,7 @@ Which equation is the line with slope $-\dfrac35$ through $(10, -1)$?
 - $y - 1 = -\dfrac35 (x - 10)$ :: $y - (-1) = y + 1$.
 - $y + 1 = -\dfrac35 (x + 10)$ :: $x - 10$ is needed.
 - $y - 10 = -\dfrac35 (x + 1)$ :: The coordinates are swapped.
+>> [[plot -2 14 -6 6 | grid | line -0.6,5 | pt 10,-1 s (10, −1)]]
 >> $y - (-1) = -\dfrac35 (x - 10)$ || Use $y - y_1 = m(x - x_1)$.
 @@frq Advanced | Fraction slope
 A line has slope $-\dfrac{3}{4}$ and passes through $(8, -1)$.
@@ -142,6 +155,7 @@ A line has slope $-\dfrac{3}{4}$ and passes through $(8, -1)$.
 (b) [2] Find where it crosses the $x$-axis.
 >> $0 = -\dfrac34 x + 5$ || Set $y = 0$. || M1
 >> $x = \dfrac{20}{3}$ || Multiply by $4$ and divide by $3$. || A1
+>> [[plot -2 10 -3 6 | grid | line -0.75,5 | pt 8,-1 ne (8, −1) | pt 6.667,0 ne (6⅔, 0)]]
 = $\left(\dfrac{20}{3}, 0\right)$
 ?? -R(3,4)*R(20,3)+5==0
 
@@ -154,11 +168,15 @@ The lines $y = \dfrac{2}{3}x + 1$ and $kx + 2y = 5$ are perpendicular. What is $
 - $k = -3$ :: Then the second slope is $\tfrac32$.
 - $k = -\dfrac43$ :: That makes the lines parallel.
 - $k = \dfrac43$ :: The product of the slopes must be $-1$.
+>> [[plot -6 6 -4.5 4.5 | grid | line 0.6667,1 | dash -1.5,2.5]] || With k = 3 the dashed line meets y = ⅔x + 1 at a right angle.
 >> Slopes $\dfrac23$ and $-\dfrac{k}{2}$ || Rearrange the second line for $y$.
 >> $-\dfrac{k}{2} = -\dfrac32$, so $k = 3$ || Set the slope equal to the negative reciprocal.
 ?? R(2,3)*R(-3,2)==-1
 @@frq Advanced | A rectangle
 Three corners of a shape are $A(0, 0)$, $B(4, 2)$ and $C(2, 6)$.
+
+[[plot -4 8 -1.5 7.5 | grid | seg 0,0 4,2 | seg 4,2 2,6 | pt 0,0 se A(0, 0) | pt 4,2 e B(4, 2) | pt 2,6 n C(2, 6)]]
+
 (a) [3] Show that $AB$ and $BC$ are perpendicular.
 >> Slope $AB = \dfrac{2}{4} = \dfrac12$ || Use the change in $y$ over $x$. || M1
 >> Slope $BC = \dfrac{6 - 2}{2 - 4} = -2$ || Find the second slope. || M1
@@ -169,5 +187,6 @@ Three corners of a shape are $A(0, 0)$, $B(4, 2)$ and $C(2, 6)$.
 >> $\vec{BA}$: from $B$ to $A$ is left $4$, down $2$ || Opposite sides match in length and direction. || M1
 >> Move the same way from $C$: $D = (2 - 4, 6 - 2)$ || Apply the step to $C$. || M1
 >> $D = (-2, 4)$ || Work out the coordinates. || A1
+>> [[plot -4 8 -1.5 7.5 | grid | poly 0,0 4,2 2,6 -2,4 | pt 0,0 se A | pt 4,2 e B | pt 2,6 n C | pt -2,4 w D(−2, 4)]]
 = $(-2, 4)$
 ?? 2-4==-2 and 6-2==4

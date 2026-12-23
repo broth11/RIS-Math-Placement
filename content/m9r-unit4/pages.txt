@@ -129,6 +129,8 @@ Simplify.
 = $-2x^2 + 9x - 9$
 ?? expand((3*x**2-7*x+4)+(-2*x**2+9*x-9))==x**2+2*x-5
 (b) [3] A triangle has the perimeter $9x^2 + x - 2$. Two sides are $4x^2 - 3$ and $2x^2 + 5x$. Find the third side.
+
+[[geo auto 260 180 | poly 0,0 10,0 5.924,7.06 | side 10,0 0,0 2x² + 5x | side 5.924,7.06 10,0 ? | side 0,0 5.924,7.06 4x² − 3]]
 >> $(4x^2 - 3) + (2x^2 + 5x) = 6x^2 + 5x - 3$ || Add the two known sides. || M1
 >> $9x^2 + x - 2 - (6x^2 + 5x - 3)$ || Subtract from the perimeter. || M1
 >> $3x^2 - 4x + 1$ || Combine like terms. $-(-3) = +3$. || A1
@@ -157,6 +159,7 @@ How many products do you write when you expand $(x + 3)(x^2 - 5x + 2)$?
 - $5$ :: Multiply the numbers of terms. Do not add them.
 - $3$ :: The $3$ in the first bracket must be used as well as the $x$.
 - $2$ :: Every term in the second bracket is multiplied.
+>> [[area x² −5x 2 | x 3 | x³ −5x² 2x ; 3x² −15x 6]] || There are 2 × 3 = 6 parts.
 >> $2 \times 3 = 6$ || Multiply the number of terms in the first bracket by the number in the second.
 >> $x^3 - 5x^2 + 2x + 3x^2 - 15x + 6$ || Count them: there are $6$ products.
 >> $x^3 - 2x^2 - 13x + 6$ || Then combine like terms.
@@ -167,6 +170,7 @@ A student expands $(x + 6)(x - 2)$ as $x^2 - 12$. What is missing?
 - The constant should be $+12$ :: $6 \times (-2) = -12$ is right.
 - The first term should be $2x$ :: $x \cdot x = x^2$ is right.
 - Nothing is missing :: Try $x = 1$: $7 \times (-1) = -7$, but $1 - 12 = -11$.
+>> [[area x −2 | x 6 | x² −2x ; 6x −12]] || The two middle parts are missing: −2x + 6x = 4x.
 >> $x \cdot x - 2x + 6x - 12$ || First, outer, inner, last.
 >> $x^2 + 4x - 12$ || Combine the middle terms.
 ?? expand((x+6)*(x-2))==x**2+4*x-12
@@ -175,11 +179,13 @@ Expand and simplify.
 (a) [2] $-3x(2x - 7)$
 >> $-3x(2x) - 3x(-7)$ || Multiply each term by $-3x$. || M1
 >> $-6x^2 + 21x$ || A negative times a negative is positive. || A1
+>> [[area 2x −7 | −3x | −6x² 21x]]
 = $-6x^2 + 21x$
 ?? expand(-3*x*(2*x-7))==-6*x**2+21*x
 (b) [2] $(x - 5)(x + 9)$
 >> $x^2 + 9x - 5x - 45$ || Multiply each term in the first bracket by each term in the second. || M1
 >> $x^2 + 4x - 45$ || Combine the middle terms. || A1
+>> [[area x 9 | x −5 | x² 9x ; −5x −45]]
 = $x^2 + 4x - 45$
 ?? expand((x-5)*(x+9))==x**2+4*x-45
 @@frq On-level | Bigger products
@@ -187,12 +193,14 @@ Expand and simplify.
 (a) [2] $(5x + 2)(3x - 4)$
 >> $15x^2 - 20x + 6x - 8$ || Write all four products. || M1
 >> $15x^2 - 14x - 8$ || Combine the middle terms. || A1
+>> [[area 3x −4 | 5x 2 | 15x² −20x ; 6x −8]]
 = $15x^2 - 14x - 8$
 ?? expand((5*x+2)*(3*x-4))==15*x**2-14*x-8
 (b) [3] $(2x - 1)(x^2 + 4x - 6)$
 >> $2x(x^2 + 4x - 6) = 2x^3 + 8x^2 - 12x$ || Multiply the trinomial by $2x$. || M1
 >> $-1(x^2 + 4x - 6) = -x^2 - 4x + 6$ || Multiply the trinomial by $-1$. || M1
 >> $2x^3 + 7x^2 - 16x + 6$ || Combine like terms. || A1
+>> [[area x² 4x −6 | 2x −1 | 2x³ 8x² −12x ; −x² −4x 6]]
 = $2x^3 + 7x^2 - 16x + 6$
 ?? expand((2*x-1)*(x**2+4*x-6))==2*x**3+7*x**2-16*x+6
 @@frq Advanced | Equations and area
@@ -204,6 +212,8 @@ Expand and simplify.
 = $x = 3$
 ?? solve((x+4)*(3*x-1)-3*x*(x+2)-11,x)==[3]
 (b) [3] A photo is $2x$ cm by $(x + 5)$ cm. It has a border $3$ cm wide on all four sides. Find an expression for the area of the border.
+
+[[geo auto 250 180 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | side 2,2 10,2 2x | side 10,2 10,8 x + 5 | name 6,1 3 cm | name 6,5 photo]]
 >> $(2x + 6)(x + 11)$ is the area of the photo with its border || The border adds $3$ cm at both ends of each side. || M1
 >> $2x^2 + 22x + 6x + 66 - 2x(x + 5)$ || Expand, then subtract the area of the photo. || M1
 >> $2x^2 + 28x + 66 - 2x^2 - 10x = 18x + 66$ cm$^2$ || Combine like terms. || A1
@@ -218,6 +228,7 @@ A student writes $(x + 7)^2 = x^2 + 49$. What is wrong?
 - The $49$ should be $14$ :: $7^2 = 49$ is right.
 - The first term should be $2x$ :: $x \cdot x = x^2$.
 - Nothing is wrong :: Try $x = 1$: $8^2 = 64$, but $1 + 49 = 50$.
+>> [[area x 7 | x 7 | x² 7x ; 7x 49]] || The two middle parts add to 14x.
 >> $(a + b)^2 = a^2 + 2ab + b^2$ || Use the square of a binomial with $a = x$ and $b = 7$.
 >> $x^2 + 2(x)(7) + 7^2$ || Put $x$ and $7$ into the pattern.
 >> $x^2 + 14x + 49$ || Work out each term.
@@ -228,6 +239,7 @@ Why does $(a + b)(a - b)$ have only two terms?
 - The two brackets are equal :: They have different signs.
 - You multiply only the first and last terms :: You multiply all of them, but two cancel.
 - $a$ and $b$ are both positive :: The pattern works for all numbers.
+>> [[area a b | a −b | a² ab ; −ab −b²]] || The two middle parts add to 0.
 >> $a^2 - ab + ab - b^2$ || Write all four products.
 >> $a^2 - b^2$ || $-ab + ab = 0$.
 @@mcq First step
@@ -236,6 +248,7 @@ To expand $(4x - 3)^2$ with a pattern, what are $a$ and $b$ in $(a - b)^2$?
 - $a = x$ and $b = 3$ :: The $4$ is part of the first term.
 - $a = 4$ and $b = 3x$ :: The $x$ belongs to the first term.
 - $a = 16x$ and $b = 9$ :: Do not square before you use the pattern.
+>> [[area 4x −3 | 4x −3 | 16x² −12x ; −12x 9]]
 >> $(a - b)^2 = a^2 - 2ab + b^2$ || Write the pattern.
 >> $(4x)^2 - 2(4x)(3) + 3^2$ || Substitute $a = 4x$ and $b = 3$.
 >> $16x^2 - 24x + 9$ || Work out each term.
@@ -245,11 +258,13 @@ Expand.
 (a) [2] $(x - 6)^2$
 >> $(a - b)^2 = a^2 - 2ab + b^2 = x^2 - 2(x)(6) + 6^2$ || Use the pattern with $a = x$ and $b = 6$. || M1
 >> $x^2 - 12x + 36$ || Work out each term. || A1
+>> [[area x −6 | x −6 | x² −6x ; −6x 36]]
 = $x^2 - 12x + 36$
 ?? expand((x-6)**2)==x**2-12*x+36
 (b) [2] $(x + 11)(x - 11)$
 >> $(a + b)(a - b) = a^2 - b^2 = x^2 - 11^2$ || Use the pattern with $a = x$ and $b = 11$. || M1
 >> $x^2 - 121$ || Work out $11^2$. || A1
+>> [[area x 11 | x −11 | x² 11x ; −11x −121]]
 = $x^2 - 121$
 ?? expand((x+11)*(x-11))==x**2-121
 @@frq On-level | Coefficients
@@ -257,6 +272,7 @@ Expand.
 (a) [2] $(5x + 4)^2$
 >> $(5x)^2 + 2(5x)(4) + 4^2$ || Use $(a + b)^2 = a^2 + 2ab + b^2$ with $a = 5x$ and $b = 4$. || M1
 >> $25x^2 + 40x + 16$ || Square the $5$ as well as the $x$. || A1
+>> [[area 5x 4 | 5x 4 | 25x² 20x ; 20x 16]]
 = $25x^2 + 40x + 16$
 ?? expand((5*x+4)**2)==25*x**2+40*x+16
 (b) [2] $(6y - 1)(6y + 1)$
@@ -311,6 +327,7 @@ A student factors $8x^2 + 4x$ as $4x(2x)$. What is wrong?
 - The factor should be $8x$ :: $8x$ does not divide $4x$.
 - The bracket should be $(2x + 4)$ :: $4x \cdot 4 = 16x$.
 - Nothing is wrong :: $4x \cdot 2x = 8x^2$ only.
+>> [[area 2x 1 | 4x | 8x² 4x]] || The second part has area 4x, so its width is 1.
 >> $8x^2 \div 4x = 2x$ and $4x \div 4x = 1$ || Divide **each** term by the common factor.
 >> $4x(2x + 1)$ || The bracket must have as many terms as the original.
 >> $4x(2x) + 4x(1) = 8x^2 + 4x$ || Check by expanding.
@@ -330,6 +347,7 @@ Factor each expression.
 (a) [2] $10x^2 + 25x$
 >> The GCF is $5x$ || $5$ divides both numbers, and $x$ is the lower power. || M1
 >> $5x(2x + 5)$ || Divide each term by $5x$. || A1
+>> [[area 2x 5 | 5x | 10x² 25x]]
 = $5x(2x + 5)$
 ?? expand(5*x*(2*x+5))==10*x**2+25*x
 (b) [2] $12y^5 - 18y^3 + 6y^2$
@@ -356,6 +374,8 @@ Factor each expression.
 = $(x - 4)(x + 7)$
 ?? expand((x-4)*(x+7)-x*(x-4)-7*(x-4))==0
 (b) [2] The area of a rectangle is $14x^3 + 21x^2$. Its width is $7x^2$. Find its length.
+
+[[geo auto 230 120 | poly 0,0 9,0 9,4.5 0,4.5 | side 9,0 0,0 length = ? | side 9,4.5 9,0 7x² | name 4.5,2.25 14x³ + 21x²]]
 >> $14x^3 + 21x^2 = 7x^2(2x + 3)$ || Take out the width as a factor. || M1
 >> Length $= 2x + 3$ || Area is width times length. || A1
 = $2x + 3$
@@ -375,6 +395,7 @@ To factor $x^2 - 3x - 40$, which two numbers do you need?
 - $8$ and $-5$ :: The product is $-40$, but the sum is $+3$.
 - $-10$ and $4$ :: The product is $-40$, but the sum is $-6$.
 - $-8$ and $-5$ :: The product is $+40$.
+>> [[area x −8 | x 5 | x² −8x ; 5x −40]] || The middle parts add to −3x.
 >> Product $c = -40$, sum $b = -3$ || Read $b$ and $c$ with their signs.
 >> $-8 \times 5 = -40$ and $-8 + 5 = -3$ || The product is negative, so the signs are different.
 >> $(x - 8)(x + 5)$ || Use the two numbers in the brackets.
@@ -393,6 +414,7 @@ A student factors $x^2 + 5x - 14$ as $(x - 7)(x + 2)$. What is wrong?
 - The numbers should be $14$ and $1$ :: Their sum cannot be $5$ or $-5$.
 - The product is not $-14$ :: $-7 \times 2 = -14$ is right.
 - Nothing is wrong :: Expanding gives $x^2 - 5x - 14$.
+>> [[area x 7 | x −2 | x² 7x ; −2x −14]] || The middle parts add to +5x.
 >> $7 \times (-2) = -14$ and $7 + (-2) = 5$ || Check the sum as well as the product.
 >> $(x + 7)(x - 2)$ || Expand to check: $x^2 - 2x + 7x - 14 = x^2 + 5x - 14$.
 ?? expand((x+7)*(x-2))==x**2+5*x-14
@@ -401,11 +423,13 @@ Factor each trinomial.
 (a) [2] $x^2 + 10x + 21$
 >> $3 \times 7 = 21$ and $3 + 7 = 10$ || Find two numbers with product $21$ and sum $10$. || M1
 >> $(x + 3)(x + 7)$ || Put one number in each bracket. || A1
+>> [[area x 7 | x 3 | x² 7x ; 3x 21]]
 = $(x + 3)(x + 7)$
 ?? expand((x+3)*(x+7))==x**2+10*x+21
 (b) [2] $x^2 - 11x + 24$
 >> $-3 \times (-8) = 24$ and $-3 + (-8) = -11$ || The product is positive and the sum is negative, so both numbers are negative. || M1
 >> $(x - 3)(x - 8)$ || Put one number in each bracket. || A1
+>> [[area x −8 | x −3 | x² −8x ; −3x 24]]
 = $(x - 3)(x - 8)$
 ?? expand((x-3)*(x-8))==x**2-11*x+24
 @@frq On-level | Mixed signs
@@ -433,9 +457,12 @@ Factor each trinomial.
 = $b = 9$, $11$ or $19$
 ?? sorted({i+18//i for i in (1,2,3,6,9,18)})==[9,11,19]
 (b) [3] The area of a rectangle is $x^2 + 3x - 28$, where $x > 4$. Find possible side lengths and an expression for the perimeter.
+
+[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 ? | side 9,5 9,0 ? | name 4.5,2.5 x² + 3x − 28]]
 >> $7 \times (-4) = -28$ and $7 + (-4) = 3$ || Factor the area. || M1
 >> Sides $x + 7$ and $x - 4$ || $x > 4$ makes both sides positive. || A1
 >> $P = 2(x + 7) + 2(x - 4) = 4x + 6$ || Add two of each side. || A1
+>> [[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 x + 7 | side 9,5 9,0 x − 4]]
 = $x + 7$ and $x - 4$; perimeter $4x + 6$
 ?? expand((x+7)*(x-4))==x**2+3*x-28 and expand(2*(x+7)+2*(x-4))==4*x+6
 (c) [2] Factor $x^2 - 7xy + 12y^2$.
@@ -462,6 +489,7 @@ How do you check that $x^2 - 16x + 64$ is a perfect square trinomial?
 - See if $16$ is a perfect square :: The middle coefficient does not need to be a square.
 - See if $64$ is even :: This does not matter.
 - See if all the signs are positive :: A negative middle term gives $(a - b)^2$.
+>> [[area x −8 | x −8 | x² −8x ; −8x 64]]
 >> $x^2 = (x)^2$ and $64 = 8^2$ || The first and last terms must be squares.
 >> $2(x)(8) = 16x$ || The middle term must be twice the product.
 >> $(x - 8)^2$ || The middle sign is negative, so use $a - b$.
@@ -484,6 +512,7 @@ Factor each expression.
 (b) [2] $x^2 + 20x + 100$
 >> $100 = 10^2$ and $2(x)(10) = 20x$ || Check the last term and the middle term. || M1
 >> $(x + 10)^2$ || Use $a^2 + 2ab + b^2 = (a + b)^2$. || A1
+>> [[area x 10 | x 10 | x² 10x ; 10x 100]]
 = $(x + 10)^2$
 ?? expand((x+10)**2)==x**2+20*x+100
 @@frq On-level | With coefficients
@@ -535,6 +564,7 @@ To factor $6x^2 + 11x + 4$ by splitting the middle term, which two numbers do yo
 - $4$ and $1$ :: The product must be $ac = 24$, not $c = 4$.
 - $6$ and $4$ :: Their sum is $10$, not $11$.
 - $12$ and $2$ :: Their sum is $14$.
+>> [[area 3x 4 | 2x 1 | 6x² 8x ; 3x 4]] || The middle parts are 8x and 3x, which add to 11x.
 >> $ac = 6 \times 4 = 24$ || Multiply the first and last coefficients.
 >> $8 \times 3 = 24$ and $8 + 3 = 11$ || Find two numbers with this product and the sum $b$.
 >> $6x^2 + 8x + 3x + 4 = 2x(3x + 4) + 1(3x + 4)$ || Split the middle term and factor each pair.
@@ -546,6 +576,7 @@ Which is the correct factored form of $2x^2 - 7x - 15$?
 - $(2x - 3)(x + 5)$ :: The middle terms are $10x - 3x = 7x$.
 - $(2x + 5)(x - 3)$ :: The middle terms are $-6x + 5x = -x$.
 - $(2x - 15)(x + 1)$ :: The middle terms are $2x - 15x = -13x$.
+>> [[area 2x 3 | x −5 | 2x² 3x ; −10x −15]] || The middle parts add to −7x.
 >> $2x \cdot x = 2x^2$ and $3 \times (-5) = -15$ || All four choices give the right first and last terms.
 >> $2x(-5) + 3x = -7x$ || So check the middle term.
 ?? expand((2*x+3)*(x-5))==2*x**2-7*x-15
@@ -569,12 +600,14 @@ Factor each trinomial.
 >> $(2x + \_)(x + \_)$ || $2x^2$ can only be $2x \cdot x$. || M1
 >> $(2x + 1)(x + 4)$ gives $8x + x = 9x$ || Try the pairs $1, 4$ and $2, 2$ until the middle term is right. || M1
 >> $(2x + 1)(x + 4)$ || Write the answer. || A1
+>> [[area 2x 1 | x 4 | 2x² x ; 8x 4]]
 = $(2x + 1)(x + 4)$
 ?? expand((2*x+1)*(x+4))==2*x**2+9*x+4
 (b) [3] $3x^2 - 10x + 8$
 >> $3 \times 8 = 24$; $\; -6 \times (-4) = 24$ and $-6 + (-4) = -10$ || The product is positive and the sum is negative, so both are negative. || M1
 >> $3x^2 - 6x - 4x + 8 = 3x(x - 2) - 4(x - 2)$ || Split $-10x$, then factor each pair. Take out $-4$ from the second pair. || M1
 >> $(3x - 4)(x - 2)$ || Take out the common bracket. || A1
+>> [[area 3x −4 | x −2 | 3x² −4x ; −6x 8]]
 = $(3x - 4)(x - 2)$
 ?? expand((3*x-4)*(x-2))==3*x**2-10*x+8
 @@frq On-level | Larger coefficients
@@ -583,6 +616,7 @@ Factor completely.
 >> $6 \times (-12) = -72$; $\; -9 \times 8 = -72$ and $-9 + 8 = -1$ || Find two numbers with product $ac$ and sum $b$. || M1
 >> $6x^2 - 9x + 8x - 12 = 3x(2x - 3) + 4(2x - 3)$ || Split $-x$, then factor each pair. || M1
 >> $(3x + 4)(2x - 3)$ || Take out the common bracket. || A1
+>> [[area 3x 4 | 2x −3 | 6x² 8x ; −9x −12]]
 = $(3x + 4)(2x - 3)$
 ?? expand((3*x+4)*(2*x-3))==6*x**2-x-12
 (b) [4] $10x^3 + 35x^2 - 20x$
@@ -600,8 +634,11 @@ Factor completely.
 = $4x + 2$ and $k = -10$
 ?? expand((x-3)*(4*x+2))==4*x**2-10*x-6
 (b) [3] The area of a rectangle is $6x^2 + 19x + 10$. Find expressions for the sides, then find the area and perimeter when $x = 2$.
+
+[[geo auto 220 130 | poly 0,0 9,0 9,5.5 0,5.5 | side 9,0 0,0 ? | side 9,5.5 9,0 ? | name 4.5,2.75 6x² + 19x + 10]]
 >> $6 \times 10 = 60$; $\; 15 \times 4 = 60$ and $15 + 4 = 19$, so $(3x + 2)(2x + 5)$ || $6x^2 + 15x + 4x + 10 = 3x(2x + 5) + 2(2x + 5)$. || M1A1
 >> Sides $8$ and $9$: area $72$ and perimeter $34$ || Substitute $x = 2$. Check: $6(4) + 38 + 10 = 72$. || A1
+>> [[geo auto 220 130 | poly 0,0 9,0 9,5.5 0,5.5 | side 9,0 0,0 2x + 5 | side 9,5.5 9,0 3x + 2]]
 = $3x + 2$ and $2x + 5$; area $72$, perimeter $34$
 ?? expand((3*x+2)*(2*x+5))==6*x**2+19*x+10 and 8*9==72
 
@@ -613,6 +650,7 @@ How do you begin to factor $x^3 + 4x^2 + 3x + 12$ by grouping?
 - Take out $x$ from all four terms :: $12$ does not contain $x$.
 - Add the coefficients :: This does not help with factoring.
 - Write $(x + 4)^3$ :: Expanding this gives different terms.
+>> [[area x 4 | x² 3 | x³ 4x² ; 3x 12]] || Each row has the common factor x + 4.
 >> $x^2(x + 4) + 3(x + 4)$ || Take the GCF out of each pair.
 >> $(x + 4)(x^2 + 3)$ || Take out the common bracket.
 ?? expand((x+4)*(x**2+3))==x**3+4*x**2+3*x+12

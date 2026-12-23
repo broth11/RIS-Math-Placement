@@ -18,7 +18,7 @@ window.UNITS.e8={
      "id": "e8-p1-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "The volume of a cylinder with radius $r$ and height $h$ is",
+     "stem": "The volume of a cylinder with radius $r$ and height $h$ is\n\n[[solid cyl 3 5 | r r | h h]]",
      "opts": [
       {
        "t": "$\\dfrac13 \\pi r^2 h$",
@@ -53,7 +53,7 @@ window.UNITS.e8={
      "id": "e8-p1-m2",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "The radius of a cylinder is doubled and the height stays the same. The volume is multiplied by",
+     "stem": "The radius of a cylinder is doubled and the height stays the same. The volume is multiplied by\n\n[[solid cyl 2 4 | r r | h h | cyl 4 4 | r 2r | h h]]",
      "opts": [
       {
        "t": "$1$",
@@ -88,7 +88,7 @@ window.UNITS.e8={
      "id": "e8-p1-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A cylinder has diameter $10$ cm and height $3$ cm. A student writes $V = \\pi (10)^2 (3)$. What is wrong?",
+     "stem": "A cylinder has diameter $10$ cm and height $3$ cm. A student writes $V = \\pi (10)^2 (3)$. What is wrong?\n\n[[solid cyl 5 3 | d 10 cm | h 3 cm]]",
      "opts": [
       {
        "t": "The height should be squared",
@@ -113,6 +113,10 @@ window.UNITS.e8={
      ],
      "sol": [
       {
+       "f": "[[solid cyl 5 3 | r 5 cm | h 3 cm]]",
+       "c": "The radius goes from the center to the edge, so it is half of the diameter."
+      },
+      {
        "w": "$r = 10 \\div 2 = 5$, so $V = 75\\pi$",
        "r": "Find the radius first."
       }
@@ -124,7 +128,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Basic",
      "title": "Find the volume",
-     "stem": "A cylinder has radius $4$ cm and height $9$ cm.",
+     "stem": "A cylinder has radius $4$ cm and height $9$ cm.\n\n[[solid cyl 4 9 | r 4 cm | h 9 cm]]",
      "parts": [
       {
        "label": "a",
@@ -152,7 +156,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "On-level",
      "title": "Find the height",
-     "stem": "A can holds $500$ cm³ and has radius $4$ cm.",
+     "stem": "A can holds $500$ cm³ and has radius $4$ cm.\n\n[[solid cyl 4 9.9 | r 4 cm | h h]]",
      "parts": [
       {
        "label": "a",
@@ -185,7 +189,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Advanced",
      "title": "A hollow pipe",
-     "stem": "A concrete pipe is $3$ m long. Its outer radius is $6$ m and its inner radius is $2$ m.",
+     "stem": "A concrete pipe is $3$ m long. Its outer radius is $6$ m and its inner radius is $2$ m.\n\n[[solid pipe 6 2 3 | R 6 m | r 2 m | h 3 m]]",
      "parts": [
       {
        "label": "a",
@@ -233,7 +237,7 @@ window.UNITS.e8={
      "id": "e8-p2-m1",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "A cone and a cylinder have the same radius and height. The cylinder holds $60$ cm³. The cone holds",
+     "stem": "A cone and a cylinder have the same radius and height. The cylinder holds $60$ cm³. The cone holds\n\n[[solid cyl 3 6 | r r | h h | cone 3 6 | r r | h h]]",
      "opts": [
       {
        "t": "$180$ cm³",
@@ -268,7 +272,7 @@ window.UNITS.e8={
      "id": "e8-p2-m2",
      "type": "mcq",
      "kind": "First step",
-     "stem": "To find the height of a cone from its volume and radius, you first",
+     "stem": "To find the height of a cone from its volume and radius, you first\n\n[[solid cone 4 6 | r r | h h]]",
      "opts": [
       {
        "t": "divide the volume by the height",
@@ -303,7 +307,7 @@ window.UNITS.e8={
      "id": "e8-p2-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A cone has radius $3$ and height $5$. A student says $V = 45\\pi$. What is wrong?",
+     "stem": "A cone has radius $3$ and height $5$. A student says $V = 45\\pi$. What is wrong?\n\n[[solid cone 3 5 | r 3 | h 5]]",
      "opts": [
       {
        "t": "The radius should not be squared",
@@ -339,7 +343,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Basic",
      "title": "Find the volume",
-     "stem": "A cone has radius $6$ cm and height $7$ cm.",
+     "stem": "A cone has radius $6$ cm and height $7$ cm.\n\n[[solid cone 6 7 | r 6 cm | h 7 cm]]",
      "parts": [
       {
        "label": "a",
@@ -367,7 +371,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "On-level",
      "title": "Find the height",
-     "stem": "A cone has volume $50\\pi$ in³ and radius $5$ in.",
+     "stem": "A cone has volume $50\\pi$ in³ and radius $5$ in.\n\n[[solid cone 5 6 | r 5 in | h h]]",
      "parts": [
       {
        "label": "a",
@@ -400,13 +404,17 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Advanced",
      "title": "Two containers",
-     "stem": "A cone-shaped cup has radius $4$ cm and height $12$ cm. A cylinder has radius $4$ cm.",
+     "stem": "A cone-shaped cup has radius $4$ cm and height $12$ cm. A cylinder has radius $4$ cm.\n\n[[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm]]",
      "parts": [
       {
        "label": "a",
        "marks": 3,
        "text": "The full cone is poured into the cylinder. How high does the water reach?",
        "sol": [
+        {
+         "f": "[[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm | fill .4444]]",
+         "c": "The same volume of water fills the cone and the bottom part of the cylinder."
+        },
         {
          "w": "Cone: $\\dfrac13 \\pi (16)(12) = 64\\pi$ cm³",
          "r": "Find the volume of water.",
@@ -448,7 +456,7 @@ window.UNITS.e8={
      "id": "e8-p3-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "The volume of a sphere with radius $r$ is",
+     "stem": "The volume of a sphere with radius $r$ is\n\n[[solid sph 5 | r r]]",
      "opts": [
       {
        "t": "$\\dfrac43 \\pi r^2$",
@@ -483,7 +491,7 @@ window.UNITS.e8={
      "id": "e8-p3-m2",
      "type": "mcq",
      "kind": "First step",
-     "stem": "A sphere has diameter $12$ cm. Before using the formula you should",
+     "stem": "A sphere has diameter $12$ cm. Before using the formula you should\n\n[[solid sph 6 | d 12 cm]]",
      "opts": [
       {
        "t": "cube the diameter",
@@ -508,6 +516,10 @@ window.UNITS.e8={
      ],
      "sol": [
       {
+       "f": "[[solid sph 6 | r 6 cm]]",
+       "c": ""
+      },
+      {
        "w": "$r = 12 \\div 2 = 6$",
        "r": "Find the radius."
       }
@@ -518,7 +530,7 @@ window.UNITS.e8={
      "id": "e8-p3-m3",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "The radius of a sphere is tripled. The volume is multiplied by",
+     "stem": "The radius of a sphere is tripled. The volume is multiplied by\n\n[[solid sph 2 | d 2r | sph 6 | d 6r]]",
      "opts": [
       {
        "t": "$27$",
@@ -554,7 +566,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Basic",
      "title": "Find the volume",
-     "stem": "A ball has radius $6$ cm.",
+     "stem": "A ball has radius $6$ cm.\n\n[[solid sph 6 | r 6 cm]]",
      "parts": [
       {
        "label": "a",
@@ -582,7 +594,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "On-level",
      "title": "Find the radius",
-     "stem": "A sphere has volume $972\\pi$ m³.",
+     "stem": "A sphere has volume $972\\pi$ m³.\n\n[[solid sph 9 | r r]]",
      "parts": [
       {
        "label": "a",
@@ -615,13 +627,17 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Advanced",
      "title": "A capsule",
-     "stem": "A capsule is a cylinder with a half sphere on each end. The radius is $3$ cm and the whole length is $16$ cm.",
+     "stem": "A capsule is a cylinder with a half sphere on each end. The radius is $3$ cm and the whole length is $16$ cm.\n\n[[solid caps 3 16 | l 16 cm | r 3 cm]]",
      "parts": [
       {
        "label": "a",
        "marks": 3,
        "text": "Find the volume in terms of $\\pi$.",
        "sol": [
+        {
+         "f": "[[solid caps 3 16 | l 16 cm | h 10 cm | r 3 cm]]",
+         "c": "The two half spheres take up 3 cm at each end."
+        },
         {
          "w": "Cylinder length $16 - 2(3) = 10$ cm",
          "r": "Remove the two half spheres from the length.",
@@ -664,7 +680,7 @@ window.UNITS.e8={
      "id": "e8-p4-m1",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "Two similar solids have a length ratio of $2 : 3$. The ratio of their volumes is",
+     "stem": "Two similar solids have a length ratio of $2 : 3$. The ratio of their volumes is\n\n[[solid cone 1.6 4 | h 2 | cone 2.4 6 | h 3]]",
      "opts": [
       {
        "t": "$8 : 27$",
@@ -724,6 +740,10 @@ window.UNITS.e8={
      ],
      "sol": [
       {
+       "f": "[[solid cyl 2 3 | r 2 | h 3 | cyl 4 6 | r 4 | h 6]]",
+       "c": "An example: both the radius and the height are multiplied by 2."
+      },
+      {
        "w": "$\\dfrac{r_1}{r_2} = \\dfrac{h_1}{h_2}$",
        "r": "Compare matching lengths."
       }
@@ -759,6 +779,10 @@ window.UNITS.e8={
      ],
      "sol": [
       {
+       "f": "[[solid box 1 1 1 | h 1 | box 4 4 4 | h 4]]",
+       "c": "A cube with 4 times the height holds 4 × 4 × 4 = 64 of the small cubes."
+      },
+      {
        "w": "$\\left(\\dfrac14\\right)^3 = \\dfrac{1}{64}$",
        "r": "Cube the length ratio."
       }
@@ -770,7 +794,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Basic",
      "title": "Similar or not",
-     "stem": "Cylinder $A$ has radius $3$ cm and height $8$ cm. Cylinder $B$ has radius $6$ cm and height $16$ cm.",
+     "stem": "Cylinder $A$ has radius $3$ cm and height $8$ cm. Cylinder $B$ has radius $6$ cm and height $16$ cm.\n\n[[solid cyl 3 8 | r 3 cm | h 8 cm | cap A | cyl 6 16 | r 6 cm | h 16 cm | cap B]]",
      "parts": [
       {
        "label": "a",
@@ -798,7 +822,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "On-level",
      "title": "Find the larger volume",
-     "stem": "Two similar prisms have heights $6$ ft and $9$ ft. The smaller has volume $200$ ft³.",
+     "stem": "Two similar prisms have heights $6$ ft and $9$ ft. The smaller has volume $200$ ft³.\n\n[[solid box 3 2.5 6 | h 6 ft | cap 200 ft³ | box 4.5 3.75 9 | h 9 ft | cap ?]]",
      "parts": [
       {
        "label": "a",
@@ -831,7 +855,7 @@ window.UNITS.e8={
      "type": "frq",
      "level": "Advanced",
      "title": "From area to volume",
-     "stem": "Two similar boxes have surface areas $90$ cm² and $250$ cm².",
+     "stem": "Two similar boxes have surface areas $90$ cm² and $250$ cm².\n\n[[solid box 4.5 3 3 | cap area 90 cm² | box 7.5 5 5 | cap area 250 cm²]]",
      "parts": [
       {
        "label": "a",
@@ -869,7 +893,7 @@ window.UNITS.e8={
    "id": "e8-s-m1",
    "type": "mcq",
    "kind": "Key idea",
-   "stem": "A cone and a cylinder have the same radius and height. The cone's volume is",
+   "stem": "A cone and a cylinder have the same radius and height. The cone's volume is\n\n[[solid cyl 3 5 | r r | h h | cone 3 5 | r r | h h]]",
    "opts": [
     {
      "t": "half of the cylinder's",
@@ -909,7 +933,7 @@ window.UNITS.e8={
    "id": "e8-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
-   "stem": "A student finds the volume of a sphere of radius $6$ with $\\dfrac43 \\pi \\cdot 6^2$. What is wrong?",
+   "stem": "A student finds the volume of a sphere of radius $6$ with $\\dfrac43 \\pi \\cdot 6^2$. What is wrong?\n\n[[solid sph 6 | r 6]]",
    "opts": [
     {
      "t": "The diameter is needed",
@@ -949,7 +973,7 @@ window.UNITS.e8={
    "type": "frq",
    "level": "On-level",
    "title": "A tank",
-   "stem": "A cylinder has radius $5$ cm and height $12$ cm. A cone has the same base and height.",
+   "stem": "A cylinder has radius $5$ cm and height $12$ cm. A cone has the same base and height.\n\n[[solid cyl 5 12 | r 5 cm | h 12 cm | cone 5 12 | r 5 cm | h 12 cm]]",
    "parts": [
     {
      "label": "a",
@@ -1000,7 +1024,7 @@ window.UNITS.e8={
    "type": "frq",
    "level": "On-level",
    "title": "Half ball",
-   "stem": "A bowl is half of a sphere with radius $9$ cm.",
+   "stem": "A bowl is half of a sphere with radius $9$ cm.\n\n[[solid hemi 9 | r 9 cm]]",
    "parts": [
     {
      "label": "a",
@@ -1037,7 +1061,7 @@ window.UNITS.e8={
    "type": "frq",
    "level": "Advanced",
    "title": "Two boxes",
-   "stem": "Two similar solids have heights $4$ cm and $10$ cm. The smaller has surface area $80$ cm² and volume $48$ cm³.",
+   "stem": "Two similar solids have heights $4$ cm and $10$ cm. The smaller has surface area $80$ cm² and volume $48$ cm³.\n\n[[solid cone 2 4 | h 4 cm | cone 5 10 | h 10 cm]]",
    "parts": [
     {
      "label": "a",

@@ -112,6 +112,9 @@ A student says $125^{1/3} = \dfrac{125}{3}$. What is wrong?
 ?? R(8,27)**R(-2,3)==R(9,4)
 @@frq Advanced | A cube
 The side length of a cube with surface area $A$ is $s = \left(\dfrac{A}{6}\right)^{1/2}$.
+
+[[solid box 5 5 5 | w s]]
+
 (a) [3] Find $s$ when $A = 294$ cm².
 >> $\dfrac{294}{6} = 49$ || Substitute and divide. || M1
 >> $s = 49^{1/2}$ || Write it as a root. || M1
@@ -132,6 +135,7 @@ In $y = a b^x$, the number $a$ is
 - the growth factor :: That is $b$.
 - the slope :: Exponential graphs are curves.
 - the $x$-intercept :: The graph never reaches $y = 0$.
+>> [[plot -3 4 -1 13 | fn 3*1.5^x | pt 0,3 se (0, 3)]] || An example with a = 3: the graph crosses the y-axis at 3.
 >> $y(0) = a b^0 = a$ || Put $x = 0$.
 @@mcq Key idea
 Which table is exponential?
@@ -139,6 +143,7 @@ Which table is exponential?
 - $3, 6, 9, 12$ :: The differences are constant, so it is linear.
 - $1, 4, 9, 16$ :: These are squares.
 - $5, 5, 5, 5$ :: This is constant.
+>> [[plot 0 5 0 26 | dots 1,3 2,6 3,12 4,24 | fd 1.5*2^x]] || Each value is twice the one before.
 >> Ratios $2, 2, 2$ || Compare consecutive terms by dividing.
 ?? [R(6,3),R(12,6),R(24,12)]==[2,2,2]
 @@mcq Common mistake
@@ -147,6 +152,7 @@ A student says $2 \cdot 3^x$ equals $6^x$. What is wrong?
 - They are equal when $x$ is positive :: At $x = 2$ they differ.
 - It should be $5^x$ :: Adding the bases is not a rule.
 - Nothing is wrong :: The order of operations does the power first.
+>> [[plot -2 3 -1 20 | fn 2*3^x | fd 6^x | pt 1,6 e (1, 6)]] || The two graphs meet only at x = 1. The solid curve is 2 · 3ˣ.
 >> $2 \cdot 3^2 = 18 \ne 36$ || Test a value.
 ?? 2*3**2!=6**2
 @@frq Basic | Evaluate
@@ -158,6 +164,7 @@ Let $f(x) = 3 \cdot 2^x$.
 ?? 3*2**0==3 and 3*2**4==48
 (b) [1] Find $f(-1)$.
 >> $3 \cdot \dfrac12 = \dfrac32$ || Use the negative exponent rule. || A1
+>> [[plot -3 5 -4 52 | fn 3*2^x | pt -1,1.5 nw (−1, 1.5) | pt 0,3 e (0, 3) | pt 4,48 w (4, 48)]]
 = $\dfrac32$
 ?? 3*R(1,2)==R(3,2)
 @@frq On-level | Write the rule
@@ -170,6 +177,7 @@ An exponential function has the table below.
 >> $a = 80$ and $b = \dfrac{40}{80} = \dfrac12$ || Read the start and the ratio. || M1
 >> $y = 80 \left(\dfrac12\right)^x$ || Write the function. || A1
 >> $y = 2.5$ || Put $x = 5$ into the rule. || A1
+>> [[plot 0 6 0 90 | fd 80*0.5^x | dots 0,80 1,40 2,20 3,10 | pt 5,2.5 ne (5, 2.5)]]
 = $y = 80(\tfrac12)^x$, $2.5$
 ?? 80*R(1,2)**5==R(5,2)
 @@frq Advanced | From two points
@@ -177,6 +185,7 @@ An exponential function has the table below.
 >> $ab = 12$ and $ab^3 = 108$ || Substitute both points. || M1
 >> $b^2 = 9$, so $b = 3$ || Divide the equations. || A1
 >> $a = 4$ || Put $b = 3$ into $ab = 12$. || A1
+>> [[plot 0 4 0 120 | fn 4*3^x | pt 1,12 nw (1, 12) | pt 3,108 w (3, 108)]]
 = $a = 4$, $b = 3$
 ?? 4*3==12 and 4*3**3==108
 (b) [2] Which is larger at $x = 10$: $4 \cdot 3^x$ or $1000x$?
@@ -211,6 +220,9 @@ A student says a $10\%$ rise for two years is a $20\%$ rise. What is true?
 ?? R(11,10)**2==R(121,100)
 @@frq Basic | Read the model
 The number of members is $M = 120(1.25)^t$ after $t$ years.
+
+[[plot 0 6 0 500 | fn 120*1.25^x | xl years | yl members]]
+
 (a) [2] State the starting number and the yearly percent increase.
 >> $120$ members || The start is the value at $t = 0$. || A1
 >> $25\%$ || Subtract $1$ from the factor. || A1
@@ -226,6 +238,7 @@ $8000$ baht earns $5\%$ compound interest each year.
 >> $A = 8000(1.05)^t$ || Use start times growth factor. || M1
 >> $A = 8000(1.05)^3$ || Put $t = 3$. || M1
 >> $9261$ baht || Work out the value. || A1
+>> [[plot 0 6 0 12000 | fn 8000*1.05^x | pt 0,8000 se (0, 8000) | pt 3,9261 se (3, 9261) | xl years | yl amount (baht)]]
 = $9261$ baht
 ?? 8000*R(105,100)**3==9261
 @@frq Advanced | Doubling
@@ -238,6 +251,7 @@ A colony starts with $50$ cells and doubles every $3$ hours.
 (b) [2] How long until there are $1600$ cells?
 >> $2^{t/3} = 32 = 2^5$ || Divide by $50$ and write as a power of $2$. || M1
 >> $t = 15$ hours || Match the exponents. || A1
+>> [[plot 0 18 0 2000 | fn 50*2^(x/3) | dots 0,50 3,100 6,200 9,400 12,800 | pt 15,1600 w (15, 1600) | xl hours | yl cells]]
 = $15$ hours
 ?? 50*2**5==1600
 
@@ -257,6 +271,7 @@ $y = a b^t$ with $a > 0$ shows decay when
 - $b > 1$ :: That is growth.
 - $b < 0$ :: The base of an exponential function is positive.
 - $a < 1$ :: The start value does not decide growth or decay.
+>> [[plot 0 6 0 10 | fn 8*0.6^x | fd 2*1.3^x]] || The solid curve has b = 0.6 and falls. The dashed curve has b = 1.3 and rises.
 >> Multiplying by a number below $1$ shrinks || Look at the base.
 @@mcq Conclusion
 The value $y = 900(0.5)^t$ halves each year. Will it ever be $0$?
@@ -264,9 +279,13 @@ The value $y = 900(0.5)^t$ halves each year. Will it ever be $0$?
 - Yes, after $2$ years :: After $2$ years it is $225$.
 - Yes, after $900$ years :: It is still positive then.
 - Yes, when $t = 0$ :: At $t = 0$ it is $900$.
+>> [[plot 0 8 0 1000 | fn 900*0.5^x | dots 0,900 1,450 2,225 3,112.5 4,56.25]] || The curve gets closer to the horizontal axis but never touches it.
 >> $900(0.5)^t > 0$ || Each step keeps half.
 @@frq Basic | Read the model
 A phone's value is $V = 24000(0.8)^t$ baht.
+
+[[plot 0 10 0 26000 | fn 24000*0.8^x | xl years | yl value (baht)]]
+
 (a) [2] State the starting value and the yearly percent decrease.
 >> $24000$ baht || Read the value at $t = 0$. || A1
 >> $20\%$ || Subtract the factor from $1$. || A1
@@ -282,6 +301,7 @@ A body clears $30\%$ of a $200$ mg dose each hour.
 >> $m = 200(0.7)^t$ || $70\%$ remains each hour. || M1
 >> $m = 200(0.7)^3$ || Put $t = 3$. || M1
 >> $68.6$ mg || Work out the value. || A1
+>> [[plot 0 8 0 220 | fn 200*0.7^x | pt 0,200 ne (0, 200) | pt 3,68.6 ne (3, 68.6) | xl hours | yl amount (mg)]]
 = $68.6$ mg
 ?? 200*R(7,10)**3==R(686,10)
 @@frq Advanced | Half-life
@@ -295,6 +315,7 @@ A sample of $96$ g halves every $5$ days.
 >> $\left(\dfrac12\right)^{d/5} = \dfrac{1}{16}$ || Divide by $96$. || M1
 >> $\dfrac{d}{5} = 4$ || Write $\tfrac{1}{16}$ as $\left(\tfrac12\right)^4$. || M1
 >> $d = 20$ days || Multiply by $5$. || A1
+>> [[plot 0 25 0 100 | fn 96*0.5^(x/5) | dots 0,96 5,48 10,24 15,12 | pt 20,6 ne (20, 6) | xl days | yl mass (g)]]
 = $20$ days
 ?? 96*R(1,2)**4==6
 
@@ -340,6 +361,7 @@ The sequence is $160, 80, 40, \ldots$
 >> $r = \dfrac12$ || Divide consecutive terms. || A1
 >> $a_n = 160 \left(\dfrac12\right)^{n-1}$ || Use $a_1 r^{n-1}$. || M1
 >> $a_7 = 2.5$ || Put $n = 7$. || A1
+>> [[plot 0 8 0 170 | dots 1,160 2,80 3,40 4,20 5,10 6,5 7,2.5 | xl n | yl term]] || Each term is half of the one before.
 = $a_n = 160(\tfrac12)^{n-1}$, $2.5$
 ?? 160*R(1,2)**6==R(5,2)
 @@frq Advanced | Find the ratio

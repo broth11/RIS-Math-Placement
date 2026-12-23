@@ -88,16 +88,26 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .nl-on{stroke:var(--accent);stroke-width:5}.nl-oh,.nl-c{fill:var(--accent)}
 .nl-c,.nl-o{stroke:var(--accent);stroke-width:3}.nl-o{fill:var(--surface)}
 .nl-t{font:500 13px var(--ui);fill:var(--muted);text-anchor:middle}.nl-n{font:600 13px var(--ui);fill:var(--ink)}
-.fg{display:block;width:100%;max-width:420px;height:auto;margin:.4em 0 1em;font:500 13px var(--ui)}
-.fg text{fill:var(--ink)}.fg .fg-t{fill:var(--muted);font-size:12px}.fg .fg-v{font:italic 600 16px var(--body)}.fg .fg-n{font-size:17px;font-weight:600}
-.fg .fg-l{font-size:14px;font-weight:600;paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
-.fg-g{stroke:var(--line);stroke-width:1}.fg-ax{stroke:var(--muted);stroke-width:1.5;fill:none}
-.fg-c{stroke:var(--accent);stroke-width:3;fill:none;stroke-linejoin:round}.fg-c.dash{stroke-dasharray:7 6}
-.fg-p{fill:var(--accent);stroke:var(--surface);stroke-width:1.5}
-.fg-a{fill:var(--accent);fill-opacity:.2;stroke:var(--accent);stroke-width:1.5}
-.fg-h{fill:var(--accent);fill-opacity:.2}
-.fg-s{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 5;fill:none}
-.fg-r{fill:none;stroke:var(--muted);stroke-width:1.5}.fg-o{fill:var(--accent);fill-opacity:.1;stroke:var(--accent);stroke-width:2}
+/* Figures: serif labels, italic variables and thin ink outlines, as on the past paper site. Each keeps its own natural size. */
+.fg{display:block;width:100%;max-width:calc(var(--w,420px)*1.12);height:auto;margin:.4em 0 1em;font:500 14px var(--body)}
+.fg text{fill:var(--ink)}.fg .fg-t{font-size:13px;fill:var(--muted)}.fg .fg-v{font-size:17px}.fg .fg-n{font-size:17px}.fg .fg-x{font-size:15px}
+.fg .fg-l{font-size:15.5px}.fg .fg-l,.fg .fg-t,.fg .fg-n,.fg .fg-v{paint-order:stroke;stroke:var(--figbg,var(--surface));stroke-width:4px;stroke-linejoin:round}
+.fg-g{stroke:var(--line);stroke-width:1;fill:none}.fg-ax,.fg-k{stroke:var(--ink);stroke-width:1.4;fill:none;stroke-linejoin:round}.fg-ah{fill:var(--ink)}
+.fg-d{stroke:var(--ink);stroke-width:1;fill:none}
+.fg-c{stroke:var(--accent);stroke-width:2.4;fill:none;stroke-linejoin:round}.fg-c.dash{stroke-dasharray:8 5}.fg-c.thin{stroke-width:2}
+.fg-p{fill:var(--accent);stroke:var(--surface);stroke-width:1.2}.fg-po{fill:var(--surface);stroke:var(--accent);stroke-width:2}.fg-pk{fill:var(--ink)}
+.fg-a{fill:var(--accent);fill-opacity:.18;stroke:var(--accent);stroke-width:1.5;stroke-linejoin:round}.fg-a.hl{fill-opacity:.55}
+.fg-i{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:6 4;stroke-linejoin:round}
+.fg-h{fill:var(--accent);fill-opacity:.18}
+.fg-s{stroke:var(--muted);stroke-width:1.4;stroke-dasharray:5 4;fill:none}
+.fg-r{fill:none;stroke:var(--ink);stroke-width:1.4}.fg-o{fill:var(--accent);fill-opacity:.08;stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+/* solids */
+.fg-g1{stop-color:var(--accent);stop-opacity:.3}.fg-g2{stop-color:var(--accent);stop-opacity:.05}
+.fg-w,.fg-lid,.fg-sd,.fg-hole{stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}.fg-lid{fill:var(--accent);fill-opacity:.13}.fg-sd{fill:var(--accent);fill-opacity:.32}.fg-hole{fill:var(--accent);fill-opacity:.4}
+.fg-e{fill:none;stroke:var(--ink);stroke-width:1.2}.fg-e.dash{stroke-dasharray:4 4;stroke-opacity:.75}.fg-wt{fill:var(--accent);fill-opacity:.35}
+/* a diagram inside a solution */
+.steps li.figrow{display:block;padding:12px 20px}.figrow .fgw{margin:0}.figrow .fg,.figrow .nl{margin:0 auto}.figrow .cap{font:400 14px/1.45 var(--ui);color:var(--muted);text-align:center;margin-top:6px}
+.sc{--figbg:var(--ms-bg)}
 .ex{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:18px 0;overflow:hidden}
 .ex>h3{font:700 17px/1.3 var(--ui);padding:14px 20px 0}
 .ex>.stem{padding:8px 20px 14px}
@@ -151,7 +161,7 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .txt{font:400 clamp(17px,1.4vw,18px)/1.55 var(--body)}
 .txt p{margin:0 0 .8em}
 .fgw{margin:12px 0}
-.q .fg{max-width:min(100%,520px);margin:0 auto}
+.q .fg{margin:0 auto;max-width:min(100%,calc(var(--w,420px)*1.25))}
 .xfig{margin-top:1.4em;padding-top:.9em;border-top:1px solid var(--line)}
 .xfig .for{font:700 13px/1.4 var(--ui);color:var(--muted);margin:0}.xfig.on .for{color:var(--accent)}
 .infig{display:none}

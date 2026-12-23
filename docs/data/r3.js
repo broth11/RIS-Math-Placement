@@ -85,6 +85,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -6 4 -1 8 | grid | line 1,7 | dash -1,3 | pt -2,5 e (−2, 5)]]",
+       "c": "An example of two lines that meet at (−2, 5). The point is on both lines."
+      },
+      {
        "w": "$(-2, 5)$ is on line 1 and on line 2",
        "r": "A point on a line makes its equation true."
       },
@@ -123,6 +127,10 @@ window.UNITS.r3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 5 -6 6 | grid | line 2,1 | dash 2,-3]]",
+       "c": "Both lines have slope 2, so they never meet."
+      },
       {
        "w": "Slopes: $2$ and $2$",
        "r": "Equal slopes mean that the lines have the same direction."
@@ -170,7 +178,7 @@ window.UNITS.r3={
          "m": "M1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | line 2,-4 | line -1,5 | @ 3,2]]",
+         "w": "[[plot -2 7 -5 7 | grid | line 2,-4 | dash -1,5 | pt 3,2 e (3, 2)]]",
          "r": "Draw both lines on one grid.",
          "m": "A1"
         },
@@ -208,7 +216,7 @@ window.UNITS.r3={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | line -0.5,3 | line 1.5,-1 | @ 2,2]]",
+         "w": "[[plot -3 7 -3 6 | grid | line -0.5,3 | dash 1.5,-1 | pt 2,2 e (2, 2)]]",
          "r": "Draw both lines.",
          "m": "M1"
         },
@@ -239,6 +247,10 @@ window.UNITS.r3={
          "w": "$(2.537, -0.561)$",
          "r": "Round both coordinates to $3$ decimal places.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -4 5 | grid | line -1.667,3.667 | dash 0.286,-1.286 | pt 2.537,-0.561 sw | tag 3.2,-1.2 e (2.537, −0.561)]]",
+         "c": ""
         }
        ],
        "ans": "$(2.537, -0.561)$"
@@ -313,6 +325,10 @@ window.UNITS.r3={
          "w": "$y = -\\dfrac{4}{3}x + \\dfrac{11}{3}$, so the slope is $-\\dfrac{4}{3}$",
          "r": "Write the line in slope-intercept form.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | line 1,-1 | line -2,5 | dash -1.3333,3.6667 | pt 2,1 e (2, 1)]]",
+         "c": "The dashed line passes through the same point."
         }
        ],
        "ans": "$a = 4$, slope $-\\dfrac{4}{3}$"
@@ -609,6 +625,10 @@ window.UNITS.r3={
          "w": "$y = \\dfrac{1}{2}(-6) + 3 = 0$, so $(-6, 0)$",
          "r": "Substitute into the first equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -11 4 -6 5 | grid | line 0.5,3 | dash -0.667,-4 | pt -6,0 n (−6, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$(-6, 0)$"
@@ -637,6 +657,10 @@ window.UNITS.r3={
          "w": "Yes: $(3, -1)$ satisfies all three",
          "r": "The third equation is true.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -2 7 -6 6 | grid | line 1,-4 | line -2,5 | dash 1.6667,-6 | pt 3,-1 e (3, −1)]]",
+         "c": "All three lines pass through (3, −1)."
         }
        ],
        "ans": "Yes, $(3, -1)$"
@@ -898,6 +922,10 @@ window.UNITS.r3={
          "w": "$y = -2$, so $(2, -2)$",
          "r": "Divide both sides by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 6 -6 4 | grid | line -0.75,-0.5 | dash 2.5,-7 | pt 2,-2 e (2, −2)]]",
+         "c": ""
         }
        ],
        "ans": "$(2, -2)$"
@@ -1045,6 +1073,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -4 5 -4 5 | grid | line 0.5,2 | dash 0.5,-1]]",
+       "c": "Parallel lines have no point in common."
+      },
+      {
        "w": "Consistent: at least one solution",
        "r": "The equations can be true together."
       },
@@ -1087,6 +1119,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -4 5 -4 5 | grid | line 0.5,1 | dots -2,0 0,1 2,2 4,3]]",
+       "c": "Both equations give the same line, so every point on it is a solution."
+      },
+      {
        "w": "$0 = 0$ is always true",
        "r": "The second equation adds no new information."
       },
@@ -1126,6 +1162,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -4 5 -8 8 | grid | line 4,1 | dash 4,-6]]",
+       "c": ""
+      },
+      {
        "w": "Slopes: $4$ and $4$. Intercepts: $1$ and $-6$",
        "r": "Compare the slopes first, then the intercepts."
       },
@@ -1157,6 +1197,10 @@ window.UNITS.r3={
          "w": "Infinitely many solutions",
          "r": "The two equations give the same line.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 6 -4 8 | grid | line -2,5]]",
+         "c": "Both equations give this line."
         }
        ],
        "ans": "Infinitely many"
@@ -1175,6 +1219,10 @@ window.UNITS.r3={
          "w": "No solution",
          "r": "The slopes are equal and the intercepts, $-2$ and $8$, are different.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 5 -6 10 | grid | line 3,-2 | dash 3,8]]",
+         "c": ""
         }
        ],
        "ans": "None"
@@ -1208,6 +1256,10 @@ window.UNITS.r3={
          "w": "Consistent and dependent",
          "r": "Both equations are the line $2x - 3y = 4$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 6 -4 4 | grid | line 0.667,-1.333]]",
+         "c": "Both equations give this line."
         }
        ],
        "ans": "All points on $2x - 3y = 4$; consistent, dependent"
@@ -1231,6 +1283,10 @@ window.UNITS.r3={
          "w": "Inconsistent and independent",
          "r": "The lines are parallel and different.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 4 -2 3 | grid | line -0.5,0.4 | dash -0.5,0.75]]",
+         "c": ""
         }
        ],
        "ans": "No solution; inconsistent, independent"
@@ -1259,6 +1315,10 @@ window.UNITS.r3={
          "w": "$(1, 3)$; consistent and independent",
          "r": "There is exactly one solution, because the lines are different and cross.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 6 -2 7 | grid | line 3.5,-0.5 | dash -0.75,3.75 | pt 1,3 e (1, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(1, 3)$; consistent, independent"
@@ -1292,6 +1352,10 @@ window.UNITS.r3={
          "w": "$21 \\ne 4$, so the lines are different",
          "r": "This confirms that the system has no solution.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 8 -5 4 | grid | line 0.4,-1.4 | dash 0.4,-0.2667]]",
+         "c": "With k = −5 the lines are parallel."
         }
        ],
        "ans": "$k = -5$"
@@ -1425,6 +1489,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot 0 45 0 35 | fn 30-x | fd 21-0.5x | pt 18,12 ne (18, 12) | xl hens h | yl cows c]]",
+       "c": "The two lines meet at 18 hens and 12 cows."
+      },
+      {
        "w": "Animals: $h + c = 30$",
        "r": "Write one equation for each total."
       },
@@ -1543,6 +1611,10 @@ window.UNITS.r3={
          "w": "$4c + 70 = 310$, so $c = 60$",
          "r": "Substitute back.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 120 0 200 | fn 310-4x | fd 110-0.6667x | pt 60,70 ne (60, 70) | xl coffee (baht) | yl cake (baht)]]",
+         "c": ""
         }
        ],
        "ans": "A coffee is $60$ baht and a cake is $70$ baht."
@@ -1609,6 +1681,10 @@ window.UNITS.r3={
          "w": "$a = 37 - 15 = 22$",
          "r": "Substitute back. Check: $44 + 150 = 194$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 45 0 45 | fn 37-x | fd 19.4-0.2x | pt 22,15 ne (22, 15) | xl 2-baht coins | yl 10-baht coins]]",
+         "c": ""
         }
        ],
        "ans": "$22$ two-baht coins and $15$ ten-baht coins"
@@ -1665,6 +1741,10 @@ window.UNITS.r3={
          "w": "$c = 18 - 15 = 3$",
          "r": "Substitute back.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 25 0 25 | fn 18-x | fd x-12 | pt 15,3 e (15, 3) | xl boat speed b | yl current c]]",
+         "c": ""
         }
        ],
        "ans": "$b = 15$ km/h, $c = 3$ km/h"
@@ -1741,6 +1821,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4 4 | grid | half 0.5,1 <]]",
+       "c": "An example, y < ½x + 1. The points on the dashed line are not solutions."
+      },
+      {
        "w": "$y > 2x$ at $(1, 2)$: $\\; 2 > 2$ is false",
        "r": "A point on the line does not satisfy $<$ or $>$."
       },
@@ -1779,6 +1863,10 @@ window.UNITS.r3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 6 -3 6 | grid | half -1.5,3 < | pt 0,0 sw (0, 0)]]",
+       "c": "(0, 0) makes 0 < 6 true, so the side with (0, 0) is shaded."
+      },
       {
        "w": "$3(0) + 2(0) = 0$",
        "r": "Substitute $(0, 0)$, which is the easiest point to test."
@@ -1819,6 +1907,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -8 8 -6 6 | grid | half 0.5,-2 <= | pt 4,-2 s (4, −2)]]",
+       "c": "For example, (4, −2) gives 4 + 4 = 8 ≥ 4, and it is below the line."
+      },
+      {
        "w": "$-2y \\ge -x + 4$",
        "r": "Subtract $x$ from both sides."
       },
@@ -1850,6 +1942,10 @@ window.UNITS.r3={
          "w": "$-1 < -1$ is false, so it is not a solution",
          "r": "The point is on the boundary line, which is not included.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -7 4 | grid | half 2,-7 < | pt 3,-1 n (3, −1)]]",
+         "c": "(3, −1) is on the dashed line."
         }
        ],
        "ans": "No"
@@ -1908,7 +2004,7 @@ window.UNITS.r3={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | half 1.3333333,-4 <]]",
+         "w": "[[plot -8 8 -6 6 | grid | half 1.3333,-4 <]]",
          "r": "Test $(0, 0)$ in the original: $0 > 12$ is false, so do not shade that side.",
          "m": "A1"
         }
@@ -1980,6 +2076,10 @@ window.UNITS.r3={
          "w": "$310 > 300$, so it is not possible",
          "r": "The total is more than the limit.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 350 0 350 | half -1,300 <= | pt 180,130 ne (180, 130) | xl sports s | yl music m]]",
+         "c": ""
         }
        ],
        "ans": "No"
@@ -2003,6 +2103,10 @@ window.UNITS.r3={
          "w": "$k \\ge -2$",
          "r": "Divide by $-2$ and reverse the symbol.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | half 1.5,-5 >= | va 2 | pt 2,-2 e (2, −2)]]",
+         "c": "On the line x = 2, the shaded part starts at y = −2."
         }
        ],
        "ans": "$k \\ge -2$"
@@ -2056,6 +2160,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -8 8 -6 6 | grid | half 0.5,1 <= | half -1,0 >=]]",
+       "c": "An example. The solution is the darkest region."
+      },
+      {
        "w": "A solution must make **every** inequality true",
        "r": "This is an AND."
       },
@@ -2095,6 +2203,10 @@ window.UNITS.r3={
      ],
      "sol": [
       {
+       "f": "[[plot -3 7 -4 6 | grid | half 1,-2 > | half 0,3 <= | pt 1,2 n (1, 2) | pt 5,3 se (5, 3) | pt 0,4 n (0, 4) | pt 4,1 e (4, 1)]]",
+       "c": "Only (1, 2) is in the darkest region."
+      },
+      {
        "w": "$(1, 2)$: $\\; 2 > 1 - 2 = -1$ is true",
        "r": "Test the first inequality."
       },
@@ -2133,6 +2245,10 @@ window.UNITS.r3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 -6 7 | grid | half 2,3 > | half 2,-1 <]]",
+       "c": "The shaded regions never overlap."
+      },
       {
        "w": "$y$ must be above $2x + 3$ and below $2x - 1$",
        "r": "But $2x + 3$ is always greater than $2x - 1$."
@@ -2188,6 +2304,10 @@ window.UNITS.r3={
          "w": "$(2, -1)$: $\\; -1 \\ge -1$ is true, but $-1 < -1$ is false, so no",
          "r": "This point is on the dashed line.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | half 1,-3 >= | half -2,3 < | pt 0,0 nw (0, 0) | pt 2,-1 e (2, −1)]]",
+         "c": "(2, −1) is where the two boundary lines meet, and the dashed line is not included."
         }
        ],
        "ans": "$(0, 0)$ is, $(2, -1)$ is not"
@@ -2305,6 +2425,10 @@ window.UNITS.r3={
          "w": "$5$ cakes: with $c = 6$, $b \\le 2$ but $b \\ge 3$, which is impossible",
          "r": "Check that one more cake does not work.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 10 0 16 | half -2,14 <= | half -1,9 >= | pt 5,4 ne (5, 4) | xl cakes c | yl trays b]]",
+         "c": "The darkest region ends at (5, 4)."
         }
        ],
        "ans": "$5$ cakes"
@@ -2369,6 +2493,10 @@ window.UNITS.r3={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -6 4 -2 7 | grid | line 1,4 | dash -1,2 | pt -1,3 n (−1, 3)]]",
+     "c": ""
+    },
     {
      "w": "$x + 4 = -x + 2$",
      "r": "At the shared point the heights are equal."
@@ -2503,6 +2631,10 @@ window.UNITS.r3={
    ],
    "sol": [
     {
+     "f": "[[plot -4 6 -3 6 | grid | line 1,1 | dash -0.5,3 | pt 1.333,2.333 e one solution]]",
+     "c": ""
+    },
+    {
      "w": "Different slopes mean that the lines are not parallel",
      "r": "So they cross at exactly one point."
     },
@@ -2636,6 +2768,10 @@ window.UNITS.r3={
    ],
    "sol": [
     {
+     "f": "[[plot -3 12 -3 12 | grid | tri 0,0 10,0 0,10 | dash -1,10]]",
+     "c": "The region is inside the triangle. Its edges are not included."
+    },
+    {
      "w": "Positive: $x > 0$ and $y > 0$",
      "r": "Translate one condition at a time."
     },
@@ -2673,7 +2809,7 @@ window.UNITS.r3={
        "m": "A1"
       },
       {
-       "w": "[[plot -8 8 -6 6 | grid | line 1,3 | line -0.3333333,-1 | @ -3,0]]",
+       "w": "[[plot -7 5 -4 6 | grid | line 1,3 | dash -0.333,-1 | pt -3,0 n (−3, 0)]]",
        "r": "Draw both lines.",
        "m": "M1"
       },
@@ -2723,6 +2859,10 @@ window.UNITS.r3={
        "w": "$y = -5(-2) - 4 = 6$, so $(-2, 6)$",
        "r": "Substitute back.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -6 3 -5 10 | grid | line -5,-4 | dash 1.5,9 | pt -2,6 e (−2, 6)]]",
+       "c": ""
       }
      ],
      "ans": "$(-2, 6)$"
@@ -2765,6 +2905,10 @@ window.UNITS.r3={
        "w": "$3y = 15$, so $y = 5$ and the solution is $(-3, 5)$",
        "r": "Add $6$, then divide by $3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -7 5 -3 9 | grid | line -0.667,3 | dash -1.25,1.25 | pt -3,5 ne (−3, 5)]]",
+       "c": ""
       }
      ],
      "ans": "$(-3, 5)$"
@@ -2797,6 +2941,10 @@ window.UNITS.r3={
        "w": "No solution; inconsistent",
        "r": "Equal slopes and different intercepts give parallel lines.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 6 -5 4 | grid | line 0.667,-1 | dash 0.6667,-2]]",
+       "c": ""
       }
      ],
      "ans": "No solution, inconsistent"
@@ -2909,7 +3057,7 @@ window.UNITS.r3={
        "m": "M1"
       },
       {
-       "w": "[[plot -8 8 -6 6 | grid | half -0.4,2 <=]]",
+       "w": "[[plot -4 8 -3 5 | grid | half -0.4,2 <= | pt 5,0 ne (5, 0) | pt 0,2 ne (0, 2)]]",
        "r": "Shade the whole side.",
        "m": "A1"
       }
@@ -2967,6 +3115,10 @@ window.UNITS.r3={
        "w": "It is not a solution, because $-2 < -2$ is false",
        "r": "The point is on the dashed line.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -8 8 -6 6 | grid | half 1,2 < | half -0.25,-3 >= | pt -4,-2 w (−4, −2)]]",
+       "c": ""
       }
      ],
      "ans": "The lines meet there, but it is not a solution."
@@ -3022,6 +3174,10 @@ window.UNITS.r3={
        "w": "$y = 900(6) + 500 = 5900$ baht",
        "r": "Substitute back.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 10 0 10000 | fn 900x+500 | fd 700x+1700 | pt 6,5900 nw (6, 5900) | xl months | yl total cost (baht)]]",
+       "c": "Gym A is the solid line and Gym B is the dashed line."
       }
      ],
      "ans": "After $6$ months, at $5900$ baht"
@@ -3124,6 +3280,10 @@ window.UNITS.r3={
        "w": "$y = 4 - 1 = 3$, so $(4, 3)$",
        "r": "Substitute back.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e (4, 3)]]",
+       "c": ""
       }
      ],
      "ans": "$(4, 3)$"
@@ -3142,6 +3302,10 @@ window.UNITS.r3={
        "w": "$11 \\le 10$ is false, so it is not in the region",
        "r": "All three must be true.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]]",
+       "c": ""
       }
      ],
      "ans": "No"

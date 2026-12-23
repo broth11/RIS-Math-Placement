@@ -6,6 +6,7 @@ How many real fourth roots does $81$ have?
 - One, $3$ :: $(-3)^4$ is also $81$.
 - Four :: Only two of the fourth roots are real.
 - None :: $3^4 = 81$, so there are some.
+>> [[plot -4 4 -10 100 | fn x^4 | dash 0,81 | pt -3,81 ne x = −3 | pt 3,81 nw x = 3]] || The graph of y = x⁴ reaches 81 at two values of x.
 >> $3^4 = 81$ and $(-3)^4 = 81$ || An even power removes the sign.
 ?? (-3)**4==81
 @@mcq Common mistake
@@ -14,6 +15,7 @@ What is $\sqrt[3]{-27}$?
 - $3$ :: $3^3 = 27$, not $-27$.
 - Not a real number :: Odd roots of negative numbers are real.
 - $-9$ :: $-27 \div 3$ is not the cube root.
+>> [[plot -5 5 -40 40 | fn x^3 | dash 0,-27 | pt -3,-27 se (−3, −27)]] || The graph of y = x³ reaches −27 once, at x = −3.
 >> $(-3)(-3)(-3) = -27$ || The cube root of a negative number is negative.
 ?? (-3)**3==-27
 @@mcq Conclusion
@@ -22,6 +24,7 @@ Which is not a real number?
 - $\sqrt[3]{-8}$ :: This is $-2$.
 - $-\sqrt[4]{16}$ :: This is $-2$.
 - $\sqrt[5]{-1}$ :: This is $-1$.
+>> [[plot -3 3 -20 20 | fn x^4 | dash 0,-16]] || The graph of y = x⁴ is never below the x-axis, so it never reaches −16.
 >> $x^4 \ge 0$ for every real $x$ || So $x^4 = -16$ has no real solution.
 @@frq Basic | Exact roots
 Find each value.
@@ -41,11 +44,13 @@ Find each value.
 (a) [2] Between which two consecutive integers does $\sqrt{90}$ lie? Explain.
 >> $81 < 90 < 100$ || Find the perfect squares on each side. || M1
 >> $9 < \sqrt{90} < 10$ || Square roots keep the order. || R1
+>> [[nl 8 11 0.5 | {9.487}]] || √90 is about 9.49.
 = Between $9$ and $10$
 ?? 9<sqrt(90)<10
 (b) [2] Between which two consecutive integers does $\sqrt[3]{-40}$ lie?
 >> $-64 < -40 < -27$ || Find the perfect cubes on each side. || M1
 >> $-4 < \sqrt[3]{-40} < -3$ || Cube roots keep the order. || A1
+>> [[nl -5 -2 0.5 | {-3.42}]] || The cube root of −40 is about −3.42.
 = Between $-4$ and $-3$
 ?? -4<-root(40,3)<-3
 @@frq Advanced | With variables
@@ -57,6 +62,7 @@ Find each value.
 (b) [2] For which real $k$ does $x^6 = k$ have exactly one real solution?
 >> $x = \pm\sqrt[6]{k}$ when $k > 0$, and there is no real root when $k < 0$ || An even root. || M1
 >> Only $k = 0$ || Then $x = 0$ is the single root. || A1
+>> [[plot -2 2 -1 6 | fn x^6 | dash 0,3 | pt 0,0 s]] || A line y = k above 0 meets y = x⁶ twice, and y = 0 touches it once.
 = $k = 0$
 ?? solve(x**6,x)==[0]
 
@@ -125,6 +131,7 @@ What are all real solutions of $x^4 = 16$?
 - $x = 2$ :: This loses $-2$.
 - $x = \pm 4$ :: $4^4 = 256$.
 - No real solution :: $16$ is positive.
+>> [[plot -4 4 -4 25 | fn x^4 | dash 0,16 | pt -2,16 sw x = −2 | pt 2,16 se x = 2]]
 >> $x = \pm\sqrt[4]{16}$ || An even power needs both signs.
 ?? set(r for r in solve(x**4-16,x) if r.is_real)=={2,-2}
 @@mcq Key idea
@@ -133,6 +140,7 @@ How many real solutions does $x^5 = -7$ have?
 - Two :: That happens for even powers.
 - None :: Odd roots of negatives are real.
 - Five :: Only one root is real.
+>> [[plot -3 3 -15 15 | fn x^5 | dash 0,-7 | pt -1.476,-7 nw]] || The graph of y = x⁵ meets y = −7 once.
 >> $x = \sqrt[5]{-7}$ || This is a single negative number.
 @@mcq First step
 To solve $(x - 1)^3 = 8$, what comes first?
@@ -145,6 +153,7 @@ To solve $(x - 1)^3 = 8$, what comes first?
 (a) [3] Solve $5x^4 = 35$.
 >> $x^4 = 7$ || Divide both sides by $5$. || M1
 >> $x = \pm\sqrt[4]{7}$ || Take the fourth root with both signs. || M1A1
+>> [[plot -3 3 -10 50 | fn 5x^4 | dash 0,35 | pt -1.627,35 sw | pt 1.627,35 se]]
 = $x = \pm\sqrt[4]{7}$
 ?? abs(N(5*root(7,4)**4-35))<1e-9
 @@frq On-level | With a shift
@@ -158,10 +167,14 @@ To solve $(x - 1)^3 = 8$, what comes first?
 >> $x - 2 = \pm\sqrt{50}$ || Take square roots with both signs. || M1
 >> $\sqrt{50} = 5\sqrt{2}$ || Take out the square factor $25$. || A1
 >> $x = 2 \pm 5\sqrt{2}$ || Add $2$. || A1
+>> [[plot -7 11 -10 65 | fn (x-2)^2 | dash 0,50 | pt -5.071,50 sw | pt 9.071,50 se]] || The two solutions are the same distance from x = 2.
 = $x = 2 \pm 5\sqrt{2}$
 ?? set(solve((x-2)**2-50,x))=={2+5*sqrt(2),2-5*sqrt(2)}
 @@frq Advanced | A formula
 The volume of a sphere is $V = \dfrac43\pi r^3$.
+
+[[solid sph 5 | r r]]
+
 (a) [3] Find the radius, in exact form, of a sphere with volume $288\pi$ cm$^3$.
 >> $\dfrac43\pi r^3 = 288\pi$ || Set the formula equal to the volume. || M1
 >> $r^3 = 216$ || Divide by $\pi$ and multiply by $\tfrac34$. || A1
@@ -343,6 +356,8 @@ What is $\sqrt{27} \cdot \sqrt{12}$?
 = $14 + 6\sqrt5$
 ?? expand((3+sqrt(5))**2)==14+6*sqrt(5)
 (b) [3] A rectangle has sides $\sqrt{12} + 1$ and $\sqrt{3}$. Find the area and perimeter in simplest form.
+
+[[geo auto 220 100 | poly 0,0 8,0 8,3.1 0,3.1 | side 8,0 0,0 √12 + 1 | side 8,3.1 8,0 √3]]
 >> $\sqrt{12} = 2\sqrt3$ || Simplify first. || M1
 >> Area $= \sqrt3(2\sqrt3 + 1) = 6 + \sqrt3$ || Multiply both terms. || A1
 >> Perimeter $= 2(2\sqrt3 + 1 + \sqrt3) = 2 + 6\sqrt3$ || Double the sum of the sides. || A1
@@ -357,6 +372,7 @@ What is the domain of $f(x) = \sqrt{x - 4}$?
 - $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$.
 - $x > 4$ :: $x = 4$ is allowed, since $\sqrt0 = 0$.
 - All real numbers :: A square root of a negative number is not real.
+>> [[plot -1 12 -2 4 | grid | root 1,4,0 | pt 4,0 nw (4, 0)]] || The graph starts at x = 4.
 >> $x - 4 \ge 0$ || Set the radicand to be at least $0$.
 @@mcq Common mistake
 What is the domain of $g(x) = \sqrt[3]{x + 2}$?
@@ -364,6 +380,7 @@ What is the domain of $g(x) = \sqrt[3]{x + 2}$?
 - $x \ge -2$ :: That is the rule for square roots.
 - $x \ge 2$ :: Neither the sign nor the rule is right.
 - $x > 0$ :: Negative inputs are fine.
+>> [[plot -10 8 -4 4 | grid | root 1,-2,0,3 | pt -2,0 nw (−2, 0)]] || The graph goes on forever in both directions.
 >> $\sqrt[3]{-8} = -2$ || Every real number has a cube root.
 @@mcq Conclusion
 Which graph starts at $(-1, 2)$ and rises to the right?
@@ -371,6 +388,7 @@ Which graph starts at $(-1, 2)$ and rises to the right?
 - $y = \sqrt{x - 1} + 2$ :: It starts at $(1, 2)$.
 - $y = \sqrt{x + 2} - 1$ :: It starts at $(-2, -1)$.
 - $y = -\sqrt{x + 1} + 2$ :: It falls to the right.
+>> [[plot -3 9 -1 7 | grid | root 1,-1,2 | pt -1,2 w (−1, 2)]]
 >> $x + 1 = 0$ gives $x = -1$, $y = 2$ || Find the starting point.
 @@frq Basic | Table and graph
 $f(x) = 2\sqrt{x + 5} - 3$
@@ -383,7 +401,7 @@ $f(x) = 2\sqrt{x + 5} - 3$
 
 [[plot -6 6 -4 5 | grid]]
 >> Start at $(-5, -3)$ and rise, getting flatter || This is a square root shape. || M1
->> [[plot -6 6 -4 5 | root 2,-5,-3 | @ -5,-3 -4,-1 -1,1 4,3]] || Draw through the table points. || A1
+>> [[plot -6 6 -4 5 | grid | root 2,-5,-3 | pt -5,-3 e (−5, −3) | pt -4,-1 e (−4, −1) | pt -1,1 nw (−1, 1) | pt 4,3 nw (4, 3)]] || Draw through the table points. || A1
 = A root curve from $(-5,-3)$ through $(-4,-1)$, $(-1,1)$, $(4,3)$
 ?? 2*sqrt(4+5)-3==3
 (c) [2] State the domain and range.
@@ -402,7 +420,7 @@ $g(x) = 2\sqrt[3]{x - 1}$
 
 [[plot -8 10 -6 6 | grid]]
 >> All real $x$ and all real $y$ || A cube root accepts and gives every real number. || A1
->> [[plot -8 10 -6 6 | root 2,1,0,3 | @ -7,-4 0,-2 1,0 2,2 9,4]] || Join the points with an S-shaped curve. || A1
+>> [[plot -8 10 -6 6 | grid | root 2,1,0,3 | pt -7,-4 se (−7, −4) | pt 0,-2 e (0, −2) | pt 1,0 se (1, 0) | pt 2,2 nw (2, 2) | pt 9,4 nw (9, 4)]] || Join the points with an S-shaped curve. || A1
 = Domain and range all real numbers
 ?? 2*root(1,3)==2
 @@frq Advanced | Reflect and shift
@@ -416,6 +434,7 @@ $h(x) = -\sqrt{4 - x} + 1$
 (b) [2] Find the $x$-intercept.
 >> $\sqrt{4 - x} = 1$ || Set $h(x) = 0$. || M1
 >> $x = 3$ || Square both sides: $4 - x = 1$. || A1
+>> [[plot -8 6 -4 4 | grid | fn 1-sqrt(4-x) ; -8 4 | pt 4,1 n (4, 1) | pt 3,0 se (3, 0)]]
 = $(3, 0)$
 ?? solve(-sqrt(4-x)+1,x)==[3]
 
@@ -427,6 +446,7 @@ In $y = f(x - 3) + 2$, how is the graph of $f$ moved?
 - $3$ left and $2$ up :: The inside sign is opposite to the direction.
 - $3$ right and $2$ down :: The outside $+2$ moves up.
 - $2$ right and $3$ up :: The numbers are swapped.
+>> [[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s]] || An example with f(x) = x². The dashed graph moves 3 right and 2 up.
 >> $h = 3$ and $k = 2$ || $y = f(x - h) + k$.
 @@mcq Common mistake
 What does $y = f(2x)$ do to the graph of $y = f(x)$?
@@ -434,6 +454,7 @@ What does $y = f(2x)$ do to the graph of $y = f(x)$?
 - Horizontal stretch by factor $2$ :: A larger $b$ compresses.
 - Vertical stretch by factor $2$ :: The $2$ is inside the function.
 - Shift right $2$ :: Shifts use addition.
+>> [[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x]] || An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x).
 >> The point at $x = a$ moves to $x = \tfrac a2$ || Inputs are reached twice as fast.
 @@mcq Conclusion
 Which transformation reflects a graph in the $x$-axis?
@@ -441,6 +462,7 @@ Which transformation reflects a graph in the $x$-axis?
 - $y = f(-x)$ :: That reflects in the $y$-axis.
 - $y = f(x) - 1$ :: That shifts down.
 - $y = |f(x)|$ :: That folds only the negative part.
+>> [[plot -3 6 -5 5 | fd (x-2)^2/2+1 | fn -(x-2)^2/2-1]] || An example. The dashed graph y = f(x) is reflected in the x-axis.
 >> $(x, y) \to (x, -y)$ || Outputs change sign.
 @@frq Basic | Describe
 $f(x) = \sqrt{x}$ and $g(x) = -3\sqrt{x - 4} + 2$
@@ -449,6 +471,7 @@ $f(x) = \sqrt{x}$ and $g(x) = -3\sqrt{x - 4} + 2$
 >> Vertical stretch by factor $3$ || $|a| = 3$. || A1
 >> Shift $4$ right || $x - 4$ moves right. || A1
 >> Shift $2$ up || $k = 2$. || A1
+>> [[plot -1 12 -8 5 | grid | fd sqrt(x) | root -3,4,2 | pt 4,2 ne (4, 2)]] || The dashed graph is f and the solid graph is g.
 = Reflect in $x$-axis, stretch by $3$, move $4$ right and $2$ up
 ?? -3*sqrt(5-4)+2==-1
 @@frq On-level | Image points
@@ -457,12 +480,14 @@ The point $(9, 4)$ is on the graph of $y = f(x)$.
 >> New $x = 9 - 2 = 7$ || The inside shift moves $2$ left. || M1
 >> New $y = -3(4) + 1 = -11$ || Apply the outside changes to $y$. || M1
 >> $(7, -11)$ || Write the point. || A1
+>> [[plot -2 12 -13 7 | grid | pt 9,4 ne (9, 4) | pt 7,-11 w (7, −11) | arr 9,4 7.05,-10.6]]
 = $(7, -11)$
 ?? -3*4+1==-11 and 9-2==7
 (b) [3] Describe the transformations from $f(x) = \sqrt[3]{x}$ to $g(x) = \sqrt[3]{-3(x - 5)}$.
 >> Reflection in the $y$-axis || $b$ is negative. || A1
 >> Horizontal shrink by factor $\tfrac13$ || $|b| = 3$. || A1
 >> Shift $5$ right || $h = 5$. || A1
+>> [[plot -6 12 -4 4 | grid | root 1,0,0,3 | root -1.4422,5,0,3 | pt 5,0 ne (5, 0) | pt 0,0 nw]] || The graph of f passes through (0, 0) and the graph of g passes through (5, 0).
 = Reflect in $y$-axis, shrink horizontally by $\tfrac13$, move $5$ right
 ?? root(3*9,3)==3
 @@frq Advanced | Polynomial transformations
@@ -471,6 +496,7 @@ $f(x) = x^3 - 4$
 >> Translated: $(x + 3)^3 - 4$ || Replace $x$ with $x + 3$. || M1
 >> Reflected: $(-x + 3)^3 - 4$ || Replace $x$ with $-x$. || M1
 >> $g(x) = -(x - 3)^3 - 4$ || $(-x + 3)^3 = -(x - 3)^3$. || A1
+>> [[plot -6 7 -16 10 | fd x^3-4 | fn -(x-3)^3-4 | pt 0,-4 w (0, −4) | pt 3,-4 n (3, −4)]] || The dashed graph is f and the solid graph is g.
 = $g(x) = -(x - 3)^3 - 4$
 ?? expand((-x+3)**3-4+(x-3)**3+4)==0
 (b) [2] Write $g(x)$ in standard form.
@@ -494,6 +520,7 @@ $\sqrt{x}$ is shifted $5$ down and reflected in the $x$-axis, in that order. Wha
 - $y = -\sqrt{x} - 5$ :: The reflection also flips the shift.
 - $y = \sqrt{-x} - 5$ :: That reflects in the $y$-axis.
 - $y = \sqrt{x} + 5$ :: The reflection was not applied to the root.
+>> [[plot -1 10 -7 7 | grid | fd sqrt(x) | root -1,0,5 | pt 0,5 e (0, 5)]] || The dashed graph is y = √x.
 >> $-(\sqrt x - 5) = -\sqrt x + 5$ || Reflect the whole function.
 @@mcq Conclusion
 A curve starts at $(0, 0)$ and passes through $(4, 6)$. Which fits?
@@ -501,12 +528,14 @@ A curve starts at $(0, 0)$ and passes through $(4, 6)$. Which fits?
 - $y = \sqrt{x} + 4$ :: It starts at $(0, 4)$.
 - $y = 2\sqrt{x}$ :: It gives $4$ at $x = 4$.
 - $y = 6\sqrt{x}$ :: It gives $12$.
+>> [[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se]]
 >> $6 = a\sqrt4$, so $a = 3$ || Use the point to find $a$.
 @@frq Basic | From a description
 (a) [3] The graph of $f(x) = \sqrt{x}$ is stretched vertically by $4$, then moved $2$ right and $3$ down. Write $g(x)$.
 >> $4\sqrt{x}$ after the stretch || Multiply the outputs by $4$. || M1
 >> $4\sqrt{x - 2}$ after the shift right || Replace $x$ by $x - 2$. || M1
 >> $g(x) = 4\sqrt{x - 2} - 3$ || Subtract $3$. || A1
+>> [[plot -1 12 -4 10 | grid | root 4,2,-3 | pt 2,-3 e (2, −3)]]
 = $g(x) = 4\sqrt{x-2} - 3$
 ?? 4*sqrt(6-2)-3==5
 @@frq On-level | From a graph
@@ -520,13 +549,19 @@ The graph of $g$, a transformation of $f(x) = \sqrt{x}$, is shown.
 = $g(x) = \sqrt{x+3}$
 ?? sqrt(1+3)==2
 (b) [3] The graph of $k$, a transformation of $\sqrt[3]{x}$, passes through $(-1, -4)$, $(0, 0)$ and $(1, 4)$. Write a rule for $k$.
+
+[[plot -4 4 -6 6 | grid | dots -1,-4 0,0 1,4]]
 >> Center $(0, 0)$, so no shifts || The S-shape is symmetric about the origin. || M1
 >> $4 = a\sqrt[3]{1}$ || Use $(1, 4)$. || M1
 >> $k(x) = 4\sqrt[3]{x}$ || $a = 4$. || A1
+>> [[plot -4 4 -6 6 | grid | root 4,0,0,3 | dots -1,-4 0,0 1,4]]
 = $k(x) = 4\sqrt[3]{x}$
 ?? 4*root(1,3)==4
 @@frq Advanced | Reflected curve
 The graph of $p$ starts at $(4, 3)$, goes left and down, and passes through $(0, -1)$. $p(x) = a\sqrt{b(x - h)} + k$ with $b = -1$.
+
+[[plot -6 6 -4 5 | grid | fn 3-2sqrt(4-x) ; -6 4 | pt 4,3 n (4, 3) | pt 0,-1 e (0, −1)]]
+
 (a) [4] Find $p(x)$.
 >> $h = 4$, $k = 3$ || Read the start point. || M1A1
 >> $-1 = a\sqrt{-(0 - 4)} + 3$ || Substitute $(0, -1)$. || M1
@@ -556,12 +591,14 @@ How many solutions has $\sqrt{x + 2} = -4$?
 - One, $x = 14$ :: $\sqrt{16} = 4$, not $-4$.
 - Two :: A root has one value.
 - All $x \ge -2$ :: The equation is never true.
+>> [[plot -4 10 -6 5 | root 1,-2,0 | dash 0,-4]] || A square root is never negative, so the graph never reaches y = −4.
 >> $\sqrt{x+2} \ge 0$ || The left side cannot equal a negative number.
 @@frq Basic | One root
 (a) [3] Solve $3\sqrt{x + 5} - 2 = 10$.
 >> $\sqrt{x + 5} = 4$ || Add $2$ and divide by $3$. || M1
 >> $x + 5 = 16$ || Square both sides. || M1
 >> $x = 11$, which checks: $3(4) - 2 = 10$ || Substitute back. || A1
+>> [[plot -7 16 -4 14 | root 3,-5,-2 | dash 0,10 | pt 11,10 n (11, 10)]]
 = $x = 11$
 ?? solve(3*sqrt(x+5)-12,x)==[11]
 (b) [3] Solve $\sqrt[3]{2x - 7} + 8 = 11$.
@@ -575,6 +612,7 @@ How many solutions has $\sqrt{x + 2} = -4$?
 >> $x + 3 = x^2 - 6x + 9$ || Square both sides. || M1
 >> $x^2 - 7x + 6 = 0$, so $(x - 1)(x - 6) = 0$ || Move every term to one side and factor. || M1A1
 >> $x = 6$ only; $x = 1$ gives $2 = -2$ || Check both in the original. || R1
+>> [[plot -4 9 -4 5 | grid | root 1,-3,0 | dash 1,-3 | pt 6,3 se (6, 3) | open 1,-2]] || The curve and the line meet only at x = 6. At x = 1 the line is below the x-axis, so x = 1 is not a solution.
 = $x = 6$
 ?? solve(sqrt(x+3)-x+3,x)==[6]
 @@frq Advanced | Two roots
@@ -584,6 +622,7 @@ How many solutions has $\sqrt{x + 2} = -4$?
 >> $(x + 1)^2 = 4(x + 1)$ || Square again. || M1
 >> $(x + 1)(x - 3) = 0$ || Factor out $x + 1$. || A1
 >> $x = -1$ and $x = 3$ both check || Substitute each into the original. || A1
+>> [[plot -3 8 -1 3 | grid | fn sqrt(2x+3)-sqrt(x+1) ; -1 8 | dash 0,1 | pt -1,1 nw x = −1 | pt 3,1 n x = 3]]
 = $x = -1$ or $x = 3$
 ?? sorted(solve(sqrt(2*x+3)-sqrt(x+1)-1,x))==[-1,3]
 
@@ -595,6 +634,7 @@ Before solving $\sqrt{x - 3} < 5$, what must you record?
 - That $x < 5$ :: The root equals less than $5$, not $x$.
 - That $x$ is positive :: Only $x - 3 \ge 0$ matters.
 - Nothing :: The domain limits the answer.
+>> [[plot 0 32 -1 7 | root 1,3,0 | dash 0,5 | va 3 | pt 28,5 n (28, 5)]] || The graph starts at x = 3 and stays below y = 5 until x = 28.
 >> $x - 3 \ge 0$ || Domain first.
 @@mcq Common mistake
 What is the solution of $\sqrt{x - 3} < 5$?
@@ -602,6 +642,7 @@ What is the solution of $\sqrt{x - 3} < 5$?
 - $x < 28$ :: This includes values where the root is undefined.
 - $x < 8$ :: The $5$ must be squared.
 - $x \ge 3$ :: This ignores the inequality.
+>> [[nl 0 32 4 | [3,28)]]
 >> $0 \le x - 3 < 25$ || Combine the domain and the squared inequality.
 @@mcq Key idea
 What is the solution of $\sqrt{x} > -1$?
@@ -609,12 +650,14 @@ What is the solution of $\sqrt{x} > -1$?
 - $x > 1$ :: Do not square a negative right side.
 - No solution :: Roots are never negative, so all qualify.
 - All real $x$ :: Negative $x$ is not in the domain.
+>> [[plot -3 9 -3 4 | grid | root 1,0,0 | dash 0,-1]] || The whole graph is above y = −1, and it starts at x = 0.
 >> $\sqrt{x} \ge 0 > -1$ || True on the whole domain.
 @@frq Basic | Square both sides
 (a) [3] Solve $5\sqrt{x + 2} > 20$.
 >> $\sqrt{x + 2} > 4$ || Divide by $5$. || M1
 >> $x + 2 > 16$ || Square both sides; both are positive. || M1
 >> $x > 14$ || This also satisfies $x \ge -2$. || A1
+>> [[nl 8 20 1 | (14,oo)]]
 = $x > 14$
 ?? 5*sqrt(15+2)>20 and not 5*sqrt(13+2)>20
 @@frq On-level | Keep the domain
@@ -622,11 +665,13 @@ What is the solution of $\sqrt{x} > -1$?
 >> $\sqrt{x + 6} \le 5$ || Divide by $2$. || M1
 >> $x \le 19$ || Square: $x + 6 \le 25$. || A1
 >> $-6 \le x \le 19$ || Include the domain $x \ge -6$. || A1
+>> [[nl -10 22 4 | [-6,19]]]
 = $-6 \le x \le 19$
 ?? 2*sqrt(19+6)==10
 (b) [3] Use a calculator graph to solve $\sqrt{2x + 1} \ge x - 1$.
 >> Graph $y = \sqrt{2x + 1}$ and $y = x - 1$ and find the intersection || They meet at $x = 4$. || M1
 >> The root graph is above on $-\tfrac12 \le x \le 4$ || Include the start of the domain. || A1A1
+>> [[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1 | pt -0.5,0 nw (−½, 0) | pt 4,3 n (4, 3)]] || The curve is on or above the line from x = −½ to x = 4.
 = $-\dfrac12 \le x \le 4$
 ?? solve(sqrt(2*x+1)-x+1,x)==[4]
 @@frq Advanced | Cube root
@@ -635,6 +680,7 @@ What is the solution of $\sqrt{x} > -1$?
 >> $x \ge -29$ || Subtract $2$. || A1
 >> $x + 2 < 8$, so $x < 6$ || Cube the second inequality. || M1
 >> $-29 \le x < 6$ || Combine the two. || A1
+>> [[nl -32 12 4 | [-29,6)]]
 = $-29 \le x < 6$
 ?? (-29+2)==-27 and (6+2)==8
 
@@ -646,6 +692,7 @@ What does the vertical line test check?
 - Whether it has an inverse function :: That is the horizontal line test.
 - Whether it is continuous :: Continuity is something else.
 - Whether it is increasing :: A test line cannot show that.
+>> [[plot -6 6 -4 6 | fn x^2/3-2 | va 2]] || Each vertical line meets the graph of a function at most once.
 >> One $x$, one $y$ || A vertical line must not meet the graph twice.
 @@mcq Conclusion
 Which function passes the horizontal line test?
@@ -653,6 +700,7 @@ Which function passes the horizontal line test?
 - $y = x^2$ :: $2$ and $-2$ give the same output.
 - $y = |x|$ :: Two inputs give each positive output.
 - $y = 4$ :: Every input gives the same output.
+>> [[plot -3 3 -8 8 | fn x^3 | ha 4]] || Each horizontal line meets y = x³ once.
 >> $x^3$ always increases || So no horizontal line meets it twice.
 @@mcq Common mistake
 A function fails the horizontal line test. What follows?
@@ -660,6 +708,7 @@ A function fails the horizontal line test. What follows?
 - It is not a function :: It may still pass the vertical test.
 - It has no inverse relation :: The relation can always be swapped.
 - It is linear :: Non-horizontal lines pass.
+>> [[plot -4 4 -3 8 | fn x^2 | ha 4 | pt -2,4 nw (−2, 4) | pt 2,4 ne (2, 4)]] || An example: two inputs give the output 4, so the inverse would send 4 to both −2 and 2.
 >> Two inputs share an output || The reversed relation is not single valued.
 @@frq Basic | Apply the tests
 Consider $y = x^2 - 4$.
@@ -668,10 +717,14 @@ Consider $y = x^2 - 4$.
 (a) [2] Is it a function? Is its inverse a function? Explain.
 >> Yes, it passes the vertical line test || No vertical line meets the graph twice. || R1
 >> The inverse is not a function || Some horizontal lines meet it twice. || R1
+>> [[plot -5 5 -6 8 | 1,0,-4 | ha 3 | pt -2.646,3 nw | pt 2.646,3 ne]] || A horizontal line meets the graph twice.
 = Function, but the inverse is not a function
 ?? (-3)**2-4==3**2-4
 @@frq On-level | Ordered pairs
 $R = \{(1, 4), (2, 5), (3, 4), (4, 7)\}$
+
+[[map 1 2 3 4 | 4 5 7 | 1>4 2>5 3>4 4>7 | x ; y]]
+
 (a) [2] Is $R$ a function? Is its inverse a function?
 >> $R$ is a function || No $x$-value repeats. || R1
 >> The inverse is not || The $y$-value $4$ appears twice. || R1
@@ -705,6 +758,7 @@ What is the inverse of $f(x) = x + 7$?
 - $f^{-1}(x) = \dfrac{1}{x + 7}$ :: $f^{-1}$ is not a reciprocal.
 - $f^{-1}(x) = -x - 7$ :: That negates $f$.
 - $f^{-1}(x) = 7 - x$ :: The order of subtraction matters.
+>> [[plot -10 10 -9 9 | grid | line 1,7 | line 1,-7 | dash 1,0]] || The two graphs are reflections in the dashed line y = x.
 >> $f(f^{-1}(x)) = (x - 7) + 7 = x$ || Check by composing.
 @@mcq Key idea
 How do the domain of $f$ and range of $f^{-1}$ compare?
@@ -718,6 +772,7 @@ How do the domain of $f$ and range of $f^{-1}$ compare?
 >> $x = \dfrac{3y - 4}{2}$ || Swap $x$ and $y$. || M1
 >> $2x = 3y - 4$ || Multiply by $2$. || M1
 >> $f^{-1}(x) = \dfrac{2x + 4}{3}$ || Solve for $y$. || A1
+>> [[plot -6 8 -6 7 | grid | line 1.5,-2 | line 0.667,1.333 | dash 1,0 | pt 4,4 nw (4, 4)]] || The graphs are reflections in the dashed line y = x.
 = $f^{-1}(x) = \dfrac{2x+4}{3}$
 ?? simplify((3*((2*x+4)/3)-4)/2-x)==0
 @@frq On-level | Square root
@@ -731,6 +786,7 @@ Let $f(x) = \sqrt{x - 5}$ for $x \ge 5$.
 (b) [2] Write down the range of $f$ and of $f^{-1}$.
 >> Range of $f$: $y \ge 0$ || A square root is never negative. || A1
 >> Range of $f^{-1}$: $y \ge 5$ || It is the domain of $f$. || A1
+>> [[plot -1 12 -1 12 | grid | root 1,5,0 | fn x^2+5 ; 0 12 | dash 1,0 | pt 5,0 se (5, 0) | pt 0,5 se (0, 5)]] || The graphs are reflections in the dashed line y = x.
 = $y \ge 0$ and $y \ge 5$
 ?? sqrt(5-5)==0
 @@frq Advanced | Restrict the domain
@@ -738,12 +794,14 @@ $g(x) = (x - 2)^2 + 1$
 (a) [2] Explain why $g$ has no inverse function on all real numbers, and give a restriction.
 >> $g(1) = g(3) = 2$ || Two inputs share an output. || R1
 >> Restrict to $x \ge 2$ || This keeps one side of the vertex. || A1
+>> [[plot -2 6 -1 9 | fd (x-2)^2+1 ; -2 2 | fn (x-2)^2+1 ; 2 6 | pt 2,1 s (2, 1)]] || The solid half, with x ≥ 2, passes the horizontal line test.
 = Not one-to-one; take $x \ge 2$
 ?? (1-2)**2+1==(3-2)**2+1
 (b) [3] Find the inverse for your restriction.
 >> $x = (y - 2)^2 + 1$ || Swap. || M1
 >> $y - 2 = \sqrt{x - 1}$ || Take the positive root since $y \ge 2$. || M1
 >> $g^{-1}(x) = 2 + \sqrt{x - 1}$, $x \ge 1$ || Add $2$. || A1
+>> [[plot -1 9 -1 9 | grid | fn (x-2)^2+1 ; 2 9 | root 1,1,2 | dash 1,0]] || The restricted g and its inverse are reflections in y = x.
 = $g^{-1}(x) = 2 + \sqrt{x-1}$
 ?? (2+sqrt(10-1)-2)**2+1==10
 
@@ -755,6 +813,7 @@ The graph of $f^{-1}$ is the reflection of $f$ in which line?
 - The $x$-axis :: That changes the sign of $y$.
 - The $y$-axis :: That changes the sign of $x$.
 - $y = -x$ :: That swaps and negates.
+>> [[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0]] || An example with a line and its inverse.
 >> $(a, b) \to (b, a)$ || Swapping coordinates.
 @@mcq Conclusion
 The point $(2, -5)$ is on $f$. Which point is on $f^{-1}$?
@@ -762,6 +821,7 @@ The point $(2, -5)$ is on $f$. Which point is on $f^{-1}$?
 - $(-2, 5)$ :: Signs do not change.
 - $\left(\tfrac12, -\tfrac15\right)$ :: These are reciprocals.
 - $(5, -2)$ :: This negates the swapped pair.
+>> [[plot -7 7 -7 7 | grid | dash 1,0 | pt 2,-5 e (2, −5) | pt -5,2 n (−5, 2) | guide 2,-5 -5,2]]
 >> $f(2) = -5$ so $f^{-1}(-5) = 2$ || Swap.
 @@mcq Common mistake
 Where do the graphs of $f$ and $f^{-1}$ often meet?
@@ -775,6 +835,7 @@ The graph of $f$ passes through $(-4, 9)$, $(0, 2)$, $(2, 0)$ and $(5, -2)$.
 (a) [2] Write four points on $f^{-1}$.
 >> Swap each pair || Reverse the coordinates. || M1
 >> $(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$ || The new points. || A1
+>> [[plot -5 10 -5 10 | grid | dash 1,0 | dots -4,9 0,2 2,0 5,-2 | open 9,-4 2,0 0,2 -2,5]] || Filled points are on f and open points are on its inverse. The points (0, 2) and (2, 0) are on both.
 = $(9,-4)$, $(2,0)$, $(0,2)$, $(-2,5)$
 ?? [(b,a) for a,b in [(-4,9),(0,2),(2,0),(5,-2)]]==[(9,-4),(2,0),(0,2),(-2,5)]
 (b) [2] Find $f^{-1}(0)$ and $f(f^{-1}(9))$.
@@ -788,7 +849,7 @@ The graph of $f$ passes through $(-4, 9)$, $(0, 2)$, $(2, 0)$ and $(5, -2)$.
 [[plot -6 8 -6 8 | grid]]
 >> $f$ goes through $(0, -4)$ and $(2, 0)$ || Plot two points. || M1
 >> $f^{-1}$ goes through $(-4, 0)$ and $(0, 2)$ || Swap coordinates. || M1
->> [[plot -6 8 -6 8 | line 2,-4 | line 0.5,2 | dash 1,0 | @ 4,4]] || The dashed line is $y = x$. || A1
+>> [[plot -6 8 -6 8 | grid | line 2,-4 | line 0.5,2 | dash 1,0 | pt 4,4 se (4, 4)]] || The dashed line is $y = x$. || A1
 = Lines $y = 2x - 4$ and $y = \tfrac12x + 2$, meeting at $(4, 4)$
 ?? solve(2*x-4-x,x)==[4] and solve(x/2+2-x,x)==[4]
 @@frq Advanced | A root graph
@@ -798,7 +859,8 @@ $f(x) = \sqrt{x - 1}$
 [[plot -1 8 -1 8 | grid]]
 >> $f$ starts at $(1, 0)$ and passes through $(5, 2)$ || Plot points of $f$. || M1
 >> $f^{-1}(x) = x^2 + 1$ for $x \ge 0$ || Its points are $(0, 1)$ and $(2, 5)$. || M1A1
->> Domain $x \ge 0$ [[plot -1 8 -1 8 | root 1,1,0 | par 1,0 ; 1,0,1 ; 0 2.65 | dash 1,0]] || It is the range of $f$. || A1
+>> Domain $x \ge 0$ || It is the range of $f$. || A1
+>> [[plot -1 8 -1 8 | grid | root 1,1,0 | fn x^2+1 ; 0 8 | dash 1,0 | pt 1,0 se (1, 0) | pt 0,1 nw (0, 1)]]
 = $f^{-1}(x) = x^2 + 1$ on $x \ge 0$
 ?? sqrt((3)**2+1-1)==3
 
@@ -825,6 +887,7 @@ How do you verify that $f$ and $g$ are inverses?
 - Show $f(x) g(x) = 1$ :: That tests reciprocals.
 - Show $f(x) + g(x) = 0$ :: That tests opposites.
 - Show $f(0) = g(0)$ :: One value proves nothing.
+>> [[plot -6 6 -5 5 | grid | line 3,-1 | line 0.333,0.333 | dash 1,0]] || An example of a function and its inverse, reflections in y = x.
 >> Both composites give $x$ || This is the identity function.
 @@frq Basic | Evaluate
 $g(x) = \sqrt{x^2 + 4}$
@@ -864,5 +927,6 @@ $f(x) = 3x - 5$ and $g(x) = \dfrac{x + 5}{3}$
 >> $= x + 5 - 5 = x$ || The $3$ cancels. || A1
 >> $g(f(x)) = \dfrac{(3x - 5) + 5}{3}$ || Put $f(x)$ into $g$. || M1
 >> $= x$, so $f$ and $g$ are inverses || Both composites are the identity. || R1
+>> [[plot -5 8 -5 7 | grid | line 3,-5 | line 0.333,1.667 | dash 1,0]] || The graphs are reflections in the dashed line y = x.
 = $f(g(x)) = g(f(x)) = x$
 ?? simplify(3*((x+5)/3)-5-x)==0 and simplify(((3*x-5)+5)/3-x)==0

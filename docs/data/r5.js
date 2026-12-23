@@ -296,7 +296,7 @@ window.UNITS.r5={
       {
        "label": "b",
        "marks": 2,
-       "text": "The area of a square is $108$ cm$^2$. Find its perimeter in simplest radical form.",
+       "text": "The area of a square is $108$ cm$^2$. Find its perimeter in simplest radical form.\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 108 cm²]]",
        "sol": [
         {
          "w": "Side $= \\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$ cm",
@@ -636,7 +636,7 @@ window.UNITS.r5={
       {
        "label": "c",
        "marks": 3,
-       "text": "A rectangle has sides $(\\sqrt{12} + 1)$ cm and $(\\sqrt{12} - 1)$ cm. Find its area and its perimeter.",
+       "text": "A rectangle has sides $(\\sqrt{12} + 1)$ cm and $(\\sqrt{12} - 1)$ cm. Find its area and its perimeter.\n\n[[geo auto 220 120 | poly 0,0 8,0 8,4.6 0,4.6 | side 8,0 0,0 √12 + 1 | side 8,4.6 8,0 √12 − 1]]",
        "sol": [
         {
          "w": "Area $= (\\sqrt{12})^2 - 1^2 = 11$ cm$^2$",
@@ -704,6 +704,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[plot -4 6 -6 7 | fn x^2-2x-3 | pt -1,0 sw zero | pt 3,0 se zero]]",
+       "c": "An example. The zeros are where the graph crosses the x-axis."
+      },
+      {
        "w": "On the $x$-axis, $y = 0$",
        "r": "So $f(x) = 0$ at each $x$-intercept."
       },
@@ -742,6 +746,10 @@ window.UNITS.r5={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 8 -10 6 | fn 0.5(x+2)(x-6) | va 2 | pt -2,0 nw −2 | pt 6,0 ne 6]]",
+       "c": "The axis is halfway between the x-intercepts."
+      },
       {
        "w": "$x = \\dfrac{-2 + 6}{2} = 2$",
        "r": "The axis is halfway between two points at the same height."
@@ -782,6 +790,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -2 11 | fn (x-3)^2+5 | pt 3,5 s (3, 5)]]",
+       "c": "The whole graph is above the x-axis."
+      },
+      {
        "w": "Least value of $f$ is $5$",
        "r": "The parabola opens upward, so the vertex is the lowest point."
       },
@@ -818,6 +830,10 @@ window.UNITS.r5={
          "w": "$(1, -4)$",
          "r": "Read the lowest point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | 1,-2,-3 | pt -1,0 sw (−1, 0) | pt 3,0 se (3, 0) | pt 0,-3 w (0, −3) | pt 1,-4 s (1, −4)]]",
+         "c": ""
         }
        ],
        "ans": "$(-1, 0)$, $(3, 0)$; $(0, -3)$; $(1, -4)$"
@@ -882,6 +898,10 @@ window.UNITS.r5={
          "w": "$x = -3$ and $x = -1$",
          "r": "The line meets the graph at $(-3, 4)$ and $(-1, 4)$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | -1,-4,1 | ha 4 | pt -3,4 nw (−3, 4) | pt -1,4 ne (−1, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -3$ and $x = -1$"
@@ -944,6 +964,10 @@ window.UNITS.r5={
          "w": "$4 + 3 = 7$, so $(7, 0)$",
          "r": "The other one is $3$ units to the right.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | va 4 | pt 4,-9 se (4, −9) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
+         "c": "The two x-intercepts are the same distance from the axis, x = 4."
         }
        ],
        "ans": "$(7, 0)$"
@@ -985,6 +1009,10 @@ window.UNITS.r5={
          "w": "$1 \\le x \\le 7$",
          "r": "Include the intercepts, because of $\\le$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | ha 7 | pt 0,7 ne (0, 7) | pt 8,7 nw (8, 7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$(8, 7)$; $1 \\le x \\le 7$"
@@ -1037,6 +1065,10 @@ window.UNITS.r5={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -10 10 -10 65 | fn x^2 | dash 0,49 | pt -7,49 ne (−7, 49) | pt 7,49 nw (7, 49)]]",
+       "c": ""
+      },
       {
        "w": "$x = \\pm\\sqrt{49}$",
        "r": "Both a positive and a negative number have the square $49$."
@@ -1120,6 +1152,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -1 30 | fn x^2+10 | dash 0,3]]",
+       "c": "The graph of y = x² + 10 never reaches y = 3."
+      },
+      {
        "w": "$x^2 = 3 - 10 = -7$",
        "r": "Subtract $10$ from both sides."
       },
@@ -1151,6 +1187,10 @@ window.UNITS.r5={
          "w": "$x = \\pm 11$",
          "r": "Take both square roots.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -14 14 -140 40 | fn x^2-121 | pt -11,0 ne (−11, 0) | pt 11,0 nw (11, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 11$ or $x = -11$"
@@ -1248,6 +1288,10 @@ window.UNITS.r5={
          "w": "No real solution",
          "r": "A square is never negative.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 8 -1 20 | fn (x-4)^2+9 | pt 4,9 s (4, 9)]]",
+         "c": "The graph of y = (x − 4)² + 9 never meets the x-axis."
         }
        ],
        "ans": "No real solution"
@@ -1302,6 +1346,10 @@ window.UNITS.r5={
          "w": "$t = 3.03$ s",
          "r": "The other root is negative, and time is positive.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 4 0 50 | fn 45-4.9x^2 ; 0 3.0305 | pt 0,45 ne (0, 45) | pt 3.03,0 ne (3.03, 0) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$3.03$ seconds"
@@ -1309,7 +1357,7 @@ window.UNITS.r5={
       {
        "label": "b",
        "marks": 4,
-       "text": "A square garden is made $3$ m longer on every side. The new garden has an area of $200$ m$^2$. Find the side of the first garden, exactly and to $3$ significant figures.",
+       "text": "A square garden is made $3$ m longer on every side. The new garden has an area of $200$ m$^2$. Find the side of the first garden, exactly and to $3$ significant figures.\n\n[[geo auto 180 180 | poly 0,0 9,0 9,9 0,9 | part 0,3 6,3 6,9 0,9 | name 3,6 s by s | side 6,9 9,9 3 m | side 0,0 0,3 3 m]]",
        "sol": [
         {
          "w": "$(x + 3)^2 = 200$",
@@ -1465,6 +1513,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[plot -3 6 -8 8 | fn x^2-3x-4 | pt 4,0 nw (4, 0) | pt -1,0 ne (−1, 0)]]",
+       "c": ""
+      },
+      {
        "w": "$(x - 4)(x + 1) = 0$",
        "r": "Each solution gives a factor with the opposite sign."
       },
@@ -1496,6 +1548,10 @@ window.UNITS.r5={
          "w": "$x = 4$ or $x = 5$",
          "r": "Set each factor equal to $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -3 9 | fn x^2-9x+20 | pt 4,0 sw 4 | pt 5,0 se 5]]",
+         "c": ""
         }
        ],
        "ans": "$x = 4$ or $x = 5$"
@@ -1517,6 +1573,10 @@ window.UNITS.r5={
         },
         {
          "n": "Dividing by $x$ loses the solution $x = 0$."
+        },
+        {
+         "f": "[[plot -6 2 -14 8 | fn 3x^2+12x | pt -4,0 sw (−4, 0) | pt 0,0 se (0, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 0$ or $x = -4$"
@@ -1550,6 +1610,10 @@ window.UNITS.r5={
          "w": "$x = 7$ or $x = -5$",
          "r": "Set each factor equal to $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 9 -10 65 | fn x^2 | dash 2,35 | pt 7,49 nw (7, 49) | pt -5,25 n (−5, 25)]]",
+         "c": "The solutions are where y = x² meets y = 2x + 35."
         }
        ],
        "ans": "$x = 7$ or $x = -5$"
@@ -1618,7 +1682,7 @@ window.UNITS.r5={
       {
        "label": "b",
        "marks": 4,
-       "text": "A picture is $8$ cm by $5$ cm. A frame of equal width $x$ cm goes all around it. The total area of the picture and frame is $88$ cm$^2$. Find $x$.",
+       "text": "A picture is $8$ cm by $5$ cm. A frame of equal width $x$ cm goes all around it. The total area of the picture and frame is $88$ cm$^2$. Find $x$.\n\n[[geo auto 250 180 | poly 0,0 11,0 11,8 0,8 | part 1.5,1.5 9.5,1.5 9.5,6.5 1.5,6.5 | side 1.5,1.5 9.5,1.5 8 cm | side 9.5,1.5 9.5,6.5 5 cm | name 5.5,0.75 x | name 5.5,4 picture]]",
        "sol": [
         {
          "w": "$(8 + 2x)(5 + 2x) = 88$",
@@ -1691,6 +1755,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
+       "c": "Half of 14 goes on each side. The missing corner is 7 × 7 = 49."
+      },
+      {
        "w": "$\\dfrac{14}{2} = 7$",
        "r": "Halve the coefficient of $x$."
       },
@@ -1729,6 +1797,10 @@ window.UNITS.r5={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x −3 | x −3 | x² −3x ; −3x 9]]",
+       "c": ""
+      },
       {
        "w": "$x^2 - 6x + 9 = 2 + 9$",
        "r": "Do the same to both sides."
@@ -1773,6 +1845,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[area x 4 | x 4 | x² 4x ; 4x 16]]",
+       "c": "The corner that completes the square is 16, and 5 + 16 = 21."
+      },
+      {
        "w": "$x^2 + 8x = 5$",
        "r": "Add $5$ to both sides."
       },
@@ -1808,6 +1884,10 @@ window.UNITS.r5={
          "w": "$x^2 - 18x + 81 = (x - 9)^2$",
          "r": "The half, $-9$, goes in the bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x −9 | x −9 | x² −9x ; −9x 81]]",
+         "c": ""
         }
        ],
        "ans": "$c = 81$, $(x - 9)^2$"
@@ -1817,6 +1897,10 @@ window.UNITS.r5={
        "marks": 3,
        "text": "Solve $x^2 + 4x = 21$ by completing the square.",
        "sol": [
+        {
+         "f": "[[area x 2 | x 2 | x² 2x ; 2x 4]]",
+         "c": ""
+        },
         {
          "w": "$x^2 + 4x + 4 = 21 + 4$",
          "r": "Halve $4$ and square it. Add $4$ to both sides.",
@@ -1869,6 +1953,10 @@ window.UNITS.r5={
          "w": "$x = 5 \\pm \\sqrt{18} = 5 \\pm 3\\sqrt{2}$",
          "r": "Take both roots, add $5$, and simplify.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 12 -20 12 | fn x^2-10x+7 | pt 0.757,0 ne 5 − 3√2 | pt 9.243,0 se 5 + 3√2]]",
+         "c": ""
         }
        ],
        "ans": "$x = 5 \\pm 3\\sqrt{2}$"
@@ -1958,6 +2046,10 @@ window.UNITS.r5={
          "w": "$(x - 4)^2 \\ge 0$, so $(x - 4)^2 + 4 \\ge 4$",
          "r": "A square is never negative.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -1 9 -1 14 | fn (x-4)^2+4 | pt 4,4 s (4, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$(x - 4)^2 + 4 \\ge 4$ (AG)"
@@ -1976,6 +2068,10 @@ window.UNITS.r5={
          "w": "$c + 1 \\ge 0$, so $c \\ge -1$",
          "r": "A square equals a number that is not negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 3 -4 6 | fn x^2+2x | dash 0,-1 | pt -1,-1 s (−1, −1)]]",
+         "c": "A horizontal line y = c meets the graph only when c ≥ −1."
         }
        ],
        "ans": "$c \\ge -1$"
@@ -2107,6 +2203,10 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -1 8 | fn (x-2)^2 | pt 2,0 se (2, 0)]]",
+       "c": "An example. The graph touches the x-axis once."
+      },
+      {
        "w": "$x = \\dfrac{-b \\pm \\sqrt{0}}{2a} = -\\dfrac{b}{2a}$",
        "r": "Both signs give the same value."
       },
@@ -2143,6 +2243,10 @@ window.UNITS.r5={
          "w": "$x = -\\dfrac{1}{3}$ or $x = -2$",
          "r": "Use $+$, then $-$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 2 -4 6 | fn 3x^2+7x+2 | pt -2,0 nw −2 | pt -0.333,0 sw −⅓]]",
+         "c": ""
         }
        ],
        "ans": "$x = -\\dfrac{1}{3}$ or $x = -2$"
@@ -2161,6 +2265,10 @@ window.UNITS.r5={
          "w": "$-16 < 0$, so there are no real solutions",
          "r": "A negative number has no real square root.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 3 -1 8 | fn 5x^2-2x+1]]",
+         "c": "The graph never meets the x-axis."
         }
        ],
        "ans": "$-16$; none"
@@ -2225,6 +2333,10 @@ window.UNITS.r5={
          "w": "$x = 3.68$ or $x = -0.679$",
          "r": "Evaluate each value. You can check with G-Solv, then ROOT.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 5 -11 6 | fn 2x^2-6x-5 | pt 3.679,0 nw 3.68 | pt -0.679,0 ne −0.679]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\dfrac{3 \\pm \\sqrt{19}}{2}$, so $x \\approx 3.68$ or $x \\approx -0.679$"
@@ -2248,6 +2360,10 @@ window.UNITS.r5={
          "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{6}{2} = -3$",
          "r": "The $\\pm$ part is $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 1 -2 9 | fn x^2+6x+9 | pt -3,0 s (−3, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -3$"
@@ -2304,6 +2420,10 @@ window.UNITS.r5={
          "w": "$-12m > -36$, so $m < 3$",
          "r": "Divide by $-12$ and reverse the symbol.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 4 -5 9 | fn 3x^2-6x | fd 3x^2-6x+3 | fd 3x^2-6x+6]]",
+         "c": "The solid graph has m = 0. The dashed graphs have m = 3 and m = 6. Only values of m less than 3 give two x-intercepts."
         }
        ],
        "ans": "$m < 3$"
@@ -2486,6 +2606,10 @@ window.UNITS.r5={
          "w": "$x = 0$ or $x = 5$",
          "r": "Set each factor equal to $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -8 8 | fn x^2-5x | pt 0,0 ne (0, 0) | pt 5,0 nw (5, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 0$ or $x = 5$"
@@ -2548,6 +2672,10 @@ window.UNITS.r5={
          "w": "$x = -4.19$ $(-4.1925\\ldots)$",
          "r": "Move to the other root.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 3 -9 7 | fn x^2+3x-5 | pt 1.193,0 se 1.19 | pt -4.193,0 sw −4.19]]",
+         "c": ""
         }
        ],
        "ans": "$x = 1.19$ or $x = -4.19$"
@@ -2560,7 +2688,7 @@ window.UNITS.r5={
      "type": "frq",
      "level": "On-level",
      "title": "A ball in the air",
-     "stem": "The height of a ball is $h(t) = -5t^2 + 18t + 2$ meters after $t$ seconds.",
+     "stem": "The height of a ball is $h(t) = -5t^2 + 18t + 2$ meters after $t$ seconds.\n\n[[plot 0 4.5 0 21 | noxt | noyt | fn -5x^2+18x+2 ; 0 3.708 | xl time (s) | yl height (m)]]",
      "parts": [
       {
        "label": "a",
@@ -2638,6 +2766,10 @@ window.UNITS.r5={
          "w": "$t = 1$ s and $t = 2.6$ s",
          "r": "The ball passes this height going up and coming down.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4.5 0 21 | fn -5x^2+18x+2 ; 0 3.708 | ha 15 | pt 1,15 nw (1, 15) | pt 2.6,15 ne (2.6, 15) | pt 0,2 e (0, 2) | pt 3.708,0 ne (3.71, 0) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$t = 1$ s and $t = 2.6$ s"
@@ -2655,7 +2787,7 @@ window.UNITS.r5={
       {
        "label": "a",
        "marks": 4,
-       "text": "The length of a rectangle is $4$ m more than its width. Its area is $50$ m$^2$. Find the width, exactly and to $3$ significant figures.",
+       "text": "The length of a rectangle is $4$ m more than its width. Its area is $50$ m$^2$. Find the width, exactly and to $3$ significant figures.\n\n[[geo auto 220 130 | poly 0,0 9.35,0 9.35,5.35 0,5.35 | side 9.35,0 0,0 w + 4 | side 9.35,5.35 9.35,0 w | name 4.7,2.7 50 m²]]",
        "sol": [
         {
          "w": "$w(w + 4) = 50$",
@@ -2683,7 +2815,7 @@ window.UNITS.r5={
       {
        "label": "b",
        "marks": 4,
-       "text": "The sides of a right triangle are $x$, $x + 7$ and $x + 8$. Find $x$.",
+       "text": "The sides of a right triangle are $x$, $x + 7$ and $x + 8$. Find $x$.\n\n[[geo auto 170 200 | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 x | side 5,12 5,0 x + 7 | side 0,0 5,12 x + 8]]",
        "sol": [
         {
          "w": "$x^2 + (x + 7)^2 = (x + 8)^2$",
@@ -2832,6 +2964,10 @@ window.UNITS.r5={
    ],
    "sol": [
     {
+     "f": "[[plot -8 8 -6 6 | grid | -1,2,3 | ha 4 | pt 1,4 n (1, 4)]]",
+     "c": "The line y = 4 touches the graph only at the vertex."
+    },
+    {
      "w": "Vertex $(1, 4)$",
      "r": "Read the highest point."
     },
@@ -2918,6 +3054,10 @@ window.UNITS.r5={
    ],
    "sol": [
     {
+     "f": "[[plot -4 8 -10 65 | fn x(x+2) | dash 6,12 | pt 6,48 nw (6, 48) | pt -2,0 s (−2, 0)]]",
+     "c": ""
+    },
+    {
      "w": "$x(x + 2) - 6(x + 2) = 0$",
      "r": "Subtract $6(x + 2)$ from both sides."
     },
@@ -2964,6 +3104,10 @@ window.UNITS.r5={
     }
    ],
    "sol": [
+    {
+     "f": "[[area x −1 | x −1 | x² −x ; −x 1]]",
+     "c": ""
+    },
     {
      "w": "$x^2 - 2x + 1 = 8 + 1$",
      "r": "Halve $-2$ and square it."
@@ -3166,6 +3310,10 @@ window.UNITS.r5={
        "w": "$k < -4.5$",
        "r": "At $k = -4.5$ there is one solution.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -8 8 -6 6 | grid | 0.5,2,-2.5 | pt -5,0 sw (−5, 0) | pt 1,0 se (1, 0) | pt -2,-4.5 s (−2, −4.5)]]",
+       "c": ""
       }
      ],
      "ans": "$k < -4.5$"
@@ -3248,6 +3396,10 @@ window.UNITS.r5={
        "w": "$x = -9$ or $x = 3$",
        "r": "Set each factor equal to $0$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -11 5 -40 12 | fn x^2+6x-27 | pt -9,0 ne (−9, 0) | pt 3,0 nw (3, 0)]]",
+       "c": ""
       }
      ],
      "ans": "$x = -9$ or $x = 3$"
@@ -3294,6 +3446,10 @@ window.UNITS.r5={
      "marks": 4,
      "text": "Solve $x^2 + 12x + 8 = 0$ by completing the square.",
      "sol": [
+      {
+       "f": "[[area x 6 | x 6 | x² 6x ; 6x 36]]",
+       "c": ""
+      },
       {
        "w": "$x^2 + 12x = -8$",
        "r": "Subtract $8$ from both sides.",
@@ -3381,6 +3537,10 @@ window.UNITS.r5={
        "w": "$x = 0.443$ $(0.44300\\ldots)$",
        "r": "Move right to the second root.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 2 -6 6 | fn 4x^2+5x-3 | pt 0.443,0 se 0.443 | pt -1.693,0 sw −1.69]]",
+       "c": ""
       }
      ],
      "ans": "$x = 0.443$ or $x = -1.69$"
@@ -3397,7 +3557,7 @@ window.UNITS.r5={
    "type": "frq",
    "level": "On-level",
    "title": "A sports field",
-   "stem": "A field is $80$ m by $50$ m. A path of equal width $x$ m is built all around the outside. The total area of the field and path is $4600$ m$^2$.",
+   "stem": "A field is $80$ m by $50$ m. A path of equal width $x$ m is built all around the outside. The total area of the field and path is $4600$ m$^2$.\n\n[[geo auto 280 190 | poly 0,0 90,0 90,60 0,60 | part 5,5 85,5 85,55 5,55 | side 5,5 85,5 80 m | side 85,5 85,55 50 m | name 45,2.5 x | name 45,30 field]]",
    "parts": [
     {
      "label": "a",
@@ -3535,6 +3695,10 @@ window.UNITS.r5={
        "w": "One if $k = 9$, and none if $k > 9$",
        "r": "The discriminant is $0$, then negative.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 7 -6 10 | fn x^2-6x+5 | fd x^2-6x+9 | fd x^2-6x+13 | tag 3,-4 s k = 5 | tag 3,0 n k = 9 | tag 3,4 n k = 13]]",
+       "c": ""
       }
      ],
      "ans": "Two for $k < 9$, one for $k = 9$, none for $k > 9$"
@@ -3572,13 +3736,17 @@ window.UNITS.r5={
    "type": "frq",
    "level": "Multistage",
    "title": "A garden by a wall",
-   "stem": "A gardener has $28$ m of fence for three sides of a rectangular garden. The fourth side is a wall. The two sides that meet the wall are each $x$ m long.",
+   "stem": "A gardener has $28$ m of fence for three sides of a rectangular garden. The fourth side is a wall. The two sides that meet the wall are each $x$ m long.\n\n[[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
      "text": "Show that the area is $A = 28x - 2x^2$.",
      "sol": [
+      {
+       "f": "[[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x | side 14,0 0,0 28 − 2x]]",
+       "c": "The third side uses the rest of the fence."
+      },
       {
        "w": "The third side is $28 - 2x$",
        "r": "Two sides of $x$ m use $2x$ m of fence.",
@@ -3634,6 +3802,10 @@ window.UNITS.r5={
        "w": "$98$ m$^2$",
        "r": "The graph opens downward, so the vertex is a maximum.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 16 0 120 | fn 28x-2x^2 ; 0 14 | ha 90 | pt 5,90 nw (5, 90) | pt 9,90 ne (9, 90) | pt 7,98 n (7, 98) | xl x (m) | yl area (m²)]]",
+       "c": ""
       }
      ],
      "ans": "$98$ m$^2$"

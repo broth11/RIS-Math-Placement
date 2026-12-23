@@ -13,6 +13,7 @@ Which number is the largest?
 - $8.9 \times 10^0$ :: $10^0 = 1$, so this is 8.9, which is less than 9.
 - $\sqrt[3]{125}$ :: This is 5.
 - $9.9 \times 10^{-1}$ :: This is 0.99. A negative exponent makes the number smaller.
+>> [[nl 0 10 1 | {0.99} U {5} U {8.9} U {9.487}]] || In order: 0.99, 5, 8.9 and √90, which is about 9.49.
 >> $\sqrt{81} < \sqrt{90} < \sqrt{100}$, so $9 < \sqrt{90} < 10$ || Compare $90$ with the nearest perfect squares.
 >> $\sqrt{90}$ is the largest || Every other number is less than $9$.
 @@mcq 4 | Key idea
@@ -21,6 +22,7 @@ For which value of $k$ does $kx + 3 = 4x - 1$ have no solution?
 - $k = 0$ :: This gives $3 = 4x - 1$, which has the solution $x = 1$.
 - $k = -4$ :: This gives $-4x + 3 = 4x - 1$, which has the solution $x = \frac{1}{2}$.
 - $k = 3$ :: This gives $3x + 3 = 4x - 1$, which has the solution $x = 4$.
+>> [[plot -4 4 -7 9 | grid | line 4,3 | dash 4,-1]] || With k = 4 the two lines are parallel.
 >> $4x + 3 = 4x - 1$ || The $x$-terms cancel only when their coefficients are equal, so try $k = 4$.
 >> $3 = -1$, which is false || Subtract $4x$ from both sides. There is no solution.
 @@mcq 5 | First step
@@ -44,6 +46,7 @@ Step 2: $x > -4$
 - Step 1, because 8 should be added :: Subtracting 8 from both sides is correct.
 - Step 2, because $12 \div (-3)$ is 4 :: A positive divided by a negative is negative.
 - There is no mistake :: Test $x = 0$: $8 > 20$ is false, but 0 is in the final answer.
+>> [[nl -10 2 1 | (-oo,-4)]]
 >> $-3x > 12$ || Step 1 is correct: subtract $8$ from both sides.
 >> $x < -4$ || Divide by $-3$. It is negative, so the sign must flip. Step 2 did not do this.
 >> $x = -5$: $\; 8 - 3(-5) = 23 > 20$ || Check with a number below $-4$. It works.
@@ -53,6 +56,7 @@ Which compound inequality matches $[-5, 2)$?
 - $x \ge -5$ or $x < 2$ :: OR would cover the whole number line.
 - $x > -5$ and $x \le 2$ :: The endpoints are the wrong way round.
 - $x \le -5$ or $x > 2$ :: This is the part outside.
+>> [[nl -7 5 1 | [-5,2)]]
 >> Square bracket at $-5$: $\; x \ge -5$. Round bracket at $2$: $\; x < 2$ || Read each end of the interval.
 >> $x \ge -5$ and $x < 2$, or $-5 \le x < 2$ || One interval is an overlap, so the joining word is AND.
 @@mcq 10 | Conclusion
@@ -61,6 +65,7 @@ Two conditions are $x > a$ and $x < b$, and together they have no solution. What
 - $a < b$ :: Then every number between $a$ and $b$ works.
 - $a = b$ only :: This gives no solution, but so does any $a$ greater than $b$.
 - $a$ and $b$ are both negative :: Their signs don't matter. Only their order does.
+>> [[nl 0 9 1 | x > 6: (6,oo) | x < 3: (-oo,3) | AND: none]] || An example with a = 6 and b = 3.
 >> $a < b$: the numbers between $a$ and $b$ work || There is an overlap only in this case.
 >> $a = b$: $\; x > a$ and $x < a$ has no solution || Test the endpoint.
 >> $a \ge b$ || No solution means that there is no overlap.
@@ -70,6 +75,7 @@ On a number line, the solutions of $|x + 6| = 2$ are the points that are
 - 2 units from 6 :: That would be $|x - 6| = 2$.
 - 6 units from 2 :: The center and the distance are swapped.
 - 6 units from $-2$ :: The number inside gives the center, not the distance.
+>> [[nl -10 0 1 | {-8} U {-6} U {-4}]]
 >> $|x + 6| = |x - (-6)|$ || Write the inside as a subtraction to see the center.
 >> $x$ is $2$ units from $-6$ || $|x - a|$ is the distance from $x$ to $a$.
 >> $-6 + 2 = -4$ and $-6 - 2 = -8$ || Go $2$ units each way to find the points.
@@ -79,6 +85,7 @@ You solve $|x + 1| = 4x - 2$ and get two possible answers. What must you do next
 - Reject the smaller one :: Size doesn't decide. The check does.
 - Reject any negative one :: A negative $x$ can be a solution. What can't be negative is the right side.
 - Write both as the solution :: One of them may not solve the original equation.
+>> [[plot -4 5 -5 7 | grid | fn abs(x+1) | dash 4,-2 | pt 1,2 e (1, 2)]] || The graphs meet only once, although the algebra gives two possible answers.
 >> $x + 1 = 4x - 2$ gives $x = 1$, and $x + 1 = -(4x - 2)$ gives $x = \frac{1}{5}$ || These are the two possible answers.
 >> $x = 1$: $\; |2| = 2$ and $4(1) - 2 = 2$ || The sides are equal, so keep it.
 >> $x = \frac{1}{5}$: $\; \frac{6}{5}$ but $\frac{4}{5} - 2 = -\frac{6}{5}$ || The sides are different, so reject it.
@@ -88,6 +95,7 @@ Which inequality has exactly the solutions $-2 < x < 8$?
 - $|x - 3| > 5$ :: This gives the two outer pieces.
 - $|x - 5| < 3$ :: The center and the distance are swapped. This gives $2 < x < 8$.
 - $|x + 3| < 5$ :: This is centered at $-3$, so it gives $-8 < x < 2$.
+>> [[nl -4 10 1 | (-2,8)]] || The middle is 3, and the ends are 5 away from it.
 >> Center: $\frac{-2 + 8}{2} = 3$ || The center is halfway between the ends.
 >> Distance: $8 - 3 = 5$ || Find how far each end is from the center.
 >> $|x - 3| < 5$ || The solution is the part between the ends, so the distance is "less than".
@@ -118,6 +126,7 @@ A reservoir holds $4.5 \times 10^{7}$ m³ of water. A city uses $1.5 \times 10^{
 >> $15 - 6x = 3 - 2x$ || Combine $7 + 8$. || A1
 >> $12 = 4x$, so $x = 3$ || Add $6x$ and subtract $3$ on both sides, then divide by $4$. || A1
 !> Check: $7 - 2(5) = -3$ and $3 - 2(3) = -3$.
+>> [[plot -1 6 -12 18 | line -6,15 | dash -2,3 | pt 3,-3 ne (3, −3)]] || The graphs of the two sides meet at x = 3.
 = $x = 3$
 @@frq 5 | On-level | Clear the fractions
 (a) [4] Solve $\dfrac{3x + 1}{4} - \dfrac{x}{6} = 2$.
@@ -131,12 +140,14 @@ A reservoir holds $4.5 \times 10^{7}$ m³ of water. A city uses $1.5 \times 10^{
 (a) [2] Solve $-\dfrac{x}{7} \ge 3$, and state one integer that is a solution.
 >> $x \le 3 \times (-7)$, so $x \le -21$ || Multiply both sides by $-7$. It is negative, so the sign flips. || M1
 >> $x \le -21$, for example $x = -30$ || Any integer that is $-21$ or less is correct. Check: $\frac{30}{7} = 4.29 \ge 3$. || A1
+>> [[nl -35 0 5 | (-oo,-21]]]
 = $x \le -21$, for example $x = -30$
 @@frq 7 | On-level | Brackets
 (a) [3] Solve $4(x + 2) < 3x - 2(1 - x)$.
 >> $4x + 8 < 3x - 2 + 2x$ || Expand both brackets. $-2 \times (-x) = +2x$. || M1
 >> $4x + 8 < 5x - 2$ || Combine $3x + 2x$. || A1
 >> $10 < x$, so $x > 10$ || Subtract $4x$ and add $2$ on both sides, then write $x$ first. || A1
+>> [[nl 0 20 2 | (10,oo)]]
 = $x > 10$
 @@frq 8 | Basic | Three forms
 Here is the graph of a set.
@@ -165,6 +176,7 @@ Here is the graph of a set.
 >> $|2x - 5| = 9$ || Multiply both sides by $3$. Now the absolute value is alone. || A1
 >> $2x - 5 = 9$ or $2x - 5 = -9$ || Write the two cases. || M1
 >> $2x = 14$ or $2x = -4$, so $x = 7$ or $x = -2$ || Add $5$ in each case, then divide by $2$. || A1
+>> [[plot -4 9 -2 12 | grid | fn abs(2x-5) | dash 0,9 | pt -2,9 sw −2 | pt 7,9 se 7]] || After isolating, the equation is |2x − 5| = 9.
 = $x = 7$ or $x = -2$
 @@frq 12 | Advanced | Solve and check
 (a) [4] Solve $|3x - 2| = x - 6$.
@@ -172,6 +184,7 @@ Here is the graph of a set.
 >> $3x - 2 = -x + 6$, so $4x = 8$ and $x = 2$ || Second case: use $-(x - 6)$. Add $x$ and $2$, then divide by $4$. || A1
 >> $x = -2$: $\; |-8| = 8$ but $-2 - 6 = -8$ || Check. The sides are different, so reject it. || M1
 >> $x = 2$: $\; |4| = 4$ but $2 - 6 = -4$, so there is no solution || Check. Reject this one too. Both answers are extraneous. || A1
+>> [[plot -4 9 -9 10 | grid | fn abs(3x-2) | dash 1,-6]] || The two graphs never meet.
 = No solution
 @@frq 13 | On-level | Outside the boundary
 (a) [4] Solve $2|x - 3| + 1 \ge 9$. Give your answer as an interval.
@@ -179,12 +192,14 @@ Here is the graph of a set.
 >> $x - 3 \le -4$ or $x - 3 \ge 4$ || $|A| \ge c$ means $A \le -c$ or $A \ge c$. || M1
 >> $x \le -1$ or $x \ge 7$ || Add $3$ in each. || A1
 >> $(-\infty, -1] \cup [7, \infty)$ || Both ends are included. || A1
+>> [[nl -4 10 1 | (-oo,-1] U [7,oo)]]
 = $(-\infty, -1] \cup [7, \infty)$
 @@frq 14 | On-level | Can a distance do that?
 (a) [3] Solve $8 - 2|x + 6| \ge 8$. Explain your answer.
 >> $-2|x + 6| \ge 0$ || Subtract $8$ from both sides. || M1
 >> $|x + 6| \le 0$ || Divide by $-2$ and flip the sign. || A1
 >> $x + 6 = 0$, so $x = -6$ || A distance cannot be below $0$, so it must be exactly $0$. || R1
+>> [[nl -10 -2 1 | {-6}]]
 = $x = -6$
 @@frq 5,7,9 | Multistage | Printing T-shirts
 Shop A charges 600 baht to set up a design and 120 baht for each T-shirt. Shop B charges no set-up fee and 160 baht for each T-shirt.
@@ -195,11 +210,13 @@ Shop A charges 600 baht to set up a design and 120 baht for each T-shirt. Shop B
 (b) [2] For how many shirts do the two shops charge the same?
 >> $600 + 120n = 160n$ || Set the two costs equal. || M1
 >> $600 = 40n$, so $n = 15$ shirts || Subtract $120n$, then divide by $40$. || A1
+>> [[plot 0 32 0 5000 | line 120,600 | dash 160,0 | pt 15,2400 nw (15, 2400) | tag 28,3960 se A | tag 27,4320 nw B | xl number of shirts n | yl cost (baht)]]
 = $n = 15$
 (c) [3] A club has between 3,000 and 4,200 baht to spend, inclusive, and it chooses shop A. Write and solve a compound inequality for $n$.
 >> $3000 \le 600 + 120n \le 4200$ || The cost at shop A is between the two amounts, and both ends are included. || M1
 >> $2400 \le 120n \le 3600$ || Subtract $600$ from all three parts. || A1
 >> $20 \le n \le 30$, so from $20$ to $30$ shirts || Divide all three parts by $120$. || A1
+>> [[nl 15 35 5 | [20,30]]]
 = From 20 to 30 shirts
 (d) [2] A second club can spend at most 3,000 baht. Which shop lets it buy more shirts, and how many can it buy there?
 >> A: $600 + 120n \le 3000$ gives $n \le 20$. $\;$ B: $160n \le 3000$ gives $n \le 18.75$ || "At most" means $\le$. Solve one inequality for each shop. || M1
@@ -214,10 +231,12 @@ A fish tank should be at $26$ °C. The fish are safe when the temperature $T$ is
 (b) [2] Solve it, and write the safe temperatures as an interval.
 >> $-2.5 \le T - 26 \le 2.5$ || $|A| \le c$ means $-c \le A \le c$. || M1
 >> $23.5 \le T \le 28.5$, or $[23.5, 28.5]$ || Add $26$ to all three parts. || A1
+>> [[nl 22 30 1 | [23.5,28.5]]]
 = $[23.5, 28.5]$
 (c) [2] An alarm sounds when the temperature is **not** safe. Write the temperatures that set it off, using interval notation.
 >> $T < 23.5$ or $T > 28.5$ || Not safe means outside the interval from part (b). || M1
 >> $(-\infty, 23.5) \cup (28.5, \infty)$ || The ends are safe, so leave them out with round brackets. || A1
+>> [[nl 22 30 1 | (-oo,23.5) U (28.5,oo)]]
 = $(-\infty, 23.5) \cup (28.5, \infty)$
 (d) [2] The heater fails when the tank is at $26$ °C, and the temperature falls by $0.4$ °C each hour. After how many hours does the alarm sound?
 >> $26 - 0.4h < 23.5$ || After $h$ hours the temperature has fallen by $0.4h$. The alarm sounds below $23.5$. || M1
@@ -230,6 +249,7 @@ The equation $|2x - 6| = x + k$ contains a constant, $k$.
 >> $x = 6$ || First case: subtract $x$ and add $6$. || A1
 >> $3x = 6$, so $x = 2$ || Second case: add $x$ and $6$, then divide by $3$. || A1
 >> $x = 6$: $\; |6| = 6$. $\quad x = 2$: $\; |-2| = 2$ || Check both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$. || A1
+>> [[plot -2 8 -3 9 | grid | fn abs(2x-6) | dash 1,0 | pt 2,2 w (2, 2) | pt 6,6 w (6, 6)]]
 = $x = 6$ or $x = 2$
 (b) [2] Find the value of $k$ for which $x = 3$ is a solution.
 >> $|2(3) - 6| = 3 + k$ || Substitute $x = 3$ on both sides. || M1
@@ -240,9 +260,13 @@ The equation $|2x - 6| = x + k$ contains a constant, $k$.
 >> $x = 1$: $\; |-4| = 4$ but $1 - 5 = -4$ || Check. The sides are different, so reject it. || A1
 >> $x = \dfrac{11}{3}$: $\; \left|\dfrac{4}{3}\right| = \dfrac{4}{3}$ but $\dfrac{11}{3} - 5 = -\dfrac{4}{3}$ || Check. The sides are different, so reject this one too. || A1
 >> No solution || Both answers are extraneous. || AG
+>> [[plot -2 8 -7 9 | grid | fn abs(2x-6) | dash 1,-5]] || The line is always below the graph.
 = Both answers are extraneous, so there is no solution
 @@frq 1,2,8,9 | Multistage | A square garden
 The side of a square garden is $s$ meters. Its area must be at least $50$ m² and at most $128$ m².
+
+[[geo auto 170 130 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s | side 5,5 5,0 s]]
+
 (a) [1] Write this as a compound inequality in terms of $s$.
 >> $50 \le s^2 \le 128$ || The area of a square is $A = s^2$. "At least" and "at most" include the ends. || A1
 = $50 \le s^2 \le 128$
@@ -250,6 +274,7 @@ The side of a square garden is $s$ meters. Its area must be at least $50$ m² an
 >> $\sqrt{50} \le s \le \sqrt{128}$ || Take the positive square root of each part, because a length is positive. || M1
 >> $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$ and $\sqrt{128} = \sqrt{64 \times 2} = 8\sqrt{2}$ || Take out the largest perfect squares. || A1
 >> $[5\sqrt{2},\ 8\sqrt{2}]$ || Both ends are included. || A1
+>> [[nl 6 12 1 | [7.071,11.314]]] || 5√2 is about 7.07 and 8√2 is about 11.31.
 = $[5\sqrt{2},\ 8\sqrt{2}]$
 (c) [2] Find the exact difference in **perimeter** between the largest and smallest gardens.
 >> $P = 4s$, so $4(8\sqrt{2}) - 4(5\sqrt{2})$ || Write the formula for the perimeter of a square, then subtract. || M1

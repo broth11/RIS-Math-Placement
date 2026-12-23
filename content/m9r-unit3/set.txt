@@ -4,6 +4,7 @@ The lines $y = x + 4$ and $y = -x + 2$ are graphed. Which point do they share?
 - $(1, 5)$ :: This is on the first line only.
 - $(3, -1)$ :: This is on the second line only.
 - $(0, 3)$ :: This is halfway between the $y$-intercepts, but on neither line.
+>> [[plot -6 4 -2 7 | grid | line 1,4 | dash -1,2 | pt -1,3 n (−1, 3)]]
 >> $x + 4 = -x + 2$ || At the shared point the heights are equal.
 >> $2x = -2$, so $x = -1$ and $y = 3$ || Add $x$, subtract $4$, then divide by $2$.
 ?? solve(x+4+x-2,x)==[-1]
@@ -32,6 +33,7 @@ Which description fits two lines with different slopes?
 - No solution: inconsistent :: This needs equal slopes and different intercepts.
 - Infinitely many solutions: dependent :: This needs the same line twice.
 - It depends on the $y$-intercepts :: Intercepts matter only when the slopes are equal.
+>> [[plot -4 6 -3 6 | grid | line 1,1 | dash -0.5,3 | pt 1.333,2.333 e one solution]]
 >> Different slopes mean that the lines are not parallel || So they cross at exactly one point.
 >> Consistent and independent || There is a solution, and the lines are different.
 @@mcq 5 | First step
@@ -60,13 +62,14 @@ Which system describes "$x$ and $y$ are positive and their sum is less than $10$
 - $x \ge 0$, $y \ge 0$ and $x + y < 10$ :: Zero is not positive.
 - $x > 0$, $y > 0$ and $x + y \le 10$ :: "Less than" does not include $10$.
 - $xy > 0$ and $x + y < 10$ :: $xy > 0$ also allows two negative numbers.
+>> [[plot -3 12 -3 12 | grid | tri 0,0 10,0 0,10 | dash -1,10]] || The region is inside the triangle. Its edges are not included.
 >> Positive: $x > 0$ and $y > 0$ || Translate one condition at a time.
 >> Sum less than $10$: $x + y < 10$ || All three must be true together.
 @@frq 1 | On-level | Graph a system
 (a) [4] Solve by graphing: $x - y = -3$ and $x + 3y = -3$.
 >> $y = x + 3$ || Write the first equation in slope-intercept form. || A1
 >> $y = -\dfrac{1}{3}x - 1$ || Do the same with the second. || A1
->> [[plot -8 8 -6 6 | grid | line 1,3 | line -0.3333333,-1 | @ -3,0]] || Draw both lines. || M1
+>> [[plot -7 5 -4 6 | grid | line 1,3 | dash -0.333,-1 | pt -3,0 n (−3, 0)]] || Draw both lines. || M1
 >> $(-3, 0)$ || Check: $-3 - 0 = -3$ and $-3 + 0 = -3$. || A1
 = $(-3, 0)$
 ?? solve([x-y+3,x+3*y+3],[x,y])=={x:-3,y:0}
@@ -76,6 +79,7 @@ Which system describes "$x$ and $y$ are positive and their sum is less than $10$
 >> $3x - 2(-5x - 4) = -18$ || Substitute into the second equation, with brackets. || M1
 >> $13x + 8 = -18$, so $x = -2$ || Expand, subtract $8$, then divide by $13$. || A1
 >> $y = -5(-2) - 4 = 6$, so $(-2, 6)$ || Substitute back. || A1
+>> [[plot -6 3 -5 10 | grid | line -5,-4 | dash 1.5,9 | pt -2,6 e (−2, 6)]]
 = $(-2, 6)$
 ?? solve([5*x+y+4,3*x-2*y+18],[x,y])=={x:-2,y:6}
 @@frq 3 | On-level | Eliminate
@@ -84,6 +88,7 @@ Which system describes "$x$ and $y$ are positive and their sum is less than $10$
 >> $7x = -21$, so $x = -3$ || Subtract the first from the second, then divide by $7$. || A1
 >> $2(-3) + 3y = 9$ || Substitute $x = -3$ into the first equation. || M1
 >> $3y = 15$, so $y = 5$ and the solution is $(-3, 5)$ || Add $6$, then divide by $3$. || A1
+>> [[plot -7 5 -3 9 | grid | line -0.667,3 | dash -1.25,1.25 | pt -3,5 ne (−3, 5)]]
 = $(-3, 5)$
 ?? solve([2*x+3*y-9,5*x+4*y-5],[x,y])=={x:-3,y:5}
 @@frq 4 | On-level | Classify
@@ -91,6 +96,7 @@ Say how many solutions each system has, and if it is consistent.
 (a) [2] $y = \dfrac{2}{3}x - 1$ and $2x - 3y = 6$
 >> $-3y = -2x + 6$, so $y = \dfrac{2}{3}x - 2$ || Write the second equation in slope-intercept form. || M1
 >> No solution; inconsistent || Equal slopes and different intercepts give parallel lines. || A1
+>> [[plot -4 6 -5 4 | grid | line 0.667,-1 | dash 0.6667,-2]]
 = No solution, inconsistent
 ?? solve([y-R(2,3)*x+1,2*x-3*y-6],[x,y])==[]
 (b) [2] $x + 5y = 4$ and $-3x - 15y = -12$
@@ -116,7 +122,7 @@ A theater has $420$ seats. A seat at the front costs $250$ baht and a seat at th
 >> $(5, 0)$ and $(0, 2)$ || Find the intercepts of the boundary, $2x + 5y = 10$. || M1
 >> Solid line || $\le$ includes the line. || A1
 >> $2(0) + 5(0) = 0 \le 10$ is true, so shade the side with $(0, 0)$ || Test a point. || M1
->> [[plot -8 8 -6 6 | grid | half -0.4,2 <=]] || Shade the whole side. || A1
+>> [[plot -4 8 -3 5 | grid | half -0.4,2 <= | pt 5,0 ne (5, 0) | pt 0,2 ne (0, 2)]] || Shade the whole side. || A1
 = Solid line through $(5, 0)$ and $(0, 2)$, shaded below
 ?? 2*5==10 and 5*2==10
 @@frq 7 | On-level | Find the region
@@ -129,6 +135,7 @@ A theater has $420$ seats. A seat at the front costs $250$ baht and a seat at th
 (b) [2] Show that $(-4, -2)$ is the point where the lines meet, and say if it is a solution.
 >> $-4 + 2 = -2$ and $-\dfrac{1}{4}(-4) - 3 = -2$ || Substitute $x = -4$ into both boundaries. || M1
 >> It is not a solution, because $-2 < -2$ is false || The point is on the dashed line. || R1
+>> [[plot -8 8 -6 6 | grid | half 1,2 < | half -0.25,-3 >= | pt -4,-2 w (−4, −2)]]
 = The lines meet there, but it is not a solution.
 ?? -4+2==-2 and 1-3==-2
 @@frq 1,2,4,5 | Multistage | Two gyms
@@ -142,6 +149,7 @@ Gym A costs $500$ baht to join and $900$ baht a month. Gym B costs $1700$ baht t
 >> $900x + 500 = 700x + 1700$ || Both expressions equal $y$. || M1
 >> $200x = 1200$, so $x = 6$ months || Subtract $700x$ and $500$, then divide by $200$. || A1
 >> $y = 900(6) + 500 = 5900$ baht || Substitute back. || A1
+>> [[plot 0 10 0 10000 | fn 900x+500 | fd 700x+1700 | pt 6,5900 nw (6, 5900) | xl months | yl total cost (baht)]] || Gym A is the solid line and Gym B is the dashed line.
 = After $6$ months, at $5900$ baht
 ?? solve([y-900*x-500,y-700*x-1700],[x,y])=={x:6,y:5900}
 (c) [2] Which gym is cheaper for one year? Give the difference.
@@ -167,11 +175,13 @@ A region is given by $x \ge -2$, $y \ge x - 1$ and $x + 2y \le 10$.
 >> $x + 2(x - 1) = 10$ || Substitute for $y$. || M1
 >> $3x = 12$, so $x = 4$ || Expand, add $2$, then divide by $3$. || A1
 >> $y = 4 - 1 = 3$, so $(4, 3)$ || Substitute back. || A1
+>> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e (4, 3)]]
 = $(4, 3)$
 ?? solve([y-x+1,x+2*y-10],[x,y])=={x:4,y:3}
 (c) [2] Is $(1, 5)$ in the region?
 >> $1 \ge -2$ and $5 \ge 0$ are true, but $1 + 2(5) = 11$ || Test each inequality. || M1
 >> $11 \le 10$ is false, so it is not in the region || All three must be true. || A1
+>> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]]
 = No
 ?? 1+10>10
 (d) [3] Find the area of the region.

@@ -21,6 +21,7 @@ What is the coefficient of $x$ in the product $(x - 4)(3x + 2)$?
 - $14$ :: $-4 \times 3x$ is negative.
 - $-2$ :: Both the outer and the inner products are needed.
 - $-8$ :: This is the constant term.
+>> [[area 3x 2 | x −4 | 3x² 2x ; −12x −8]] || The middle parts add to −10x.
 >> $x \cdot 2 = 2x$ and $-4 \cdot 3x = -12x$ || Only the outer and inner products contain $x$.
 >> $2x - 12x = -10x$ || Combine them.
 ?? Poly(expand((x-4)*(3*x+2)),x).all_coeffs()==[3,-10,-8]
@@ -30,6 +31,7 @@ Which product equals $x^2 - 100$?
 - $(x - 10)^2$ :: This has the middle term $-20x$.
 - $(x - 50)(x + 2)$ :: This has the middle term $-48x$.
 - $(x + 10)^2$ :: This is $x^2 + 20x + 100$.
+>> [[area x −10 | x 10 | x² −10x ; 10x −100]]
 >> $a^2 - b^2 = (a + b)(a - b)$ || Use the pattern with $a = x$ and $b = 10$.
 >> $x^2 - 10x + 10x - 100 = x^2 - 100$ || Expand to check.
 @@mcq 5 | First step
@@ -55,6 +57,7 @@ Which trinomial is a perfect square?
 - $x^2 + 9x + 81$ :: The middle term should be $18x$.
 - $x^2 + 18x - 81$ :: The last term must be positive.
 - $x^2 - 9x + 18$ :: This is $(x - 3)(x - 6)$.
+>> [[area x −9 | x −9 | x² −9x ; −9x 81]]
 >> $81 = 9^2$ and $2(x)(9) = 18x$ || Check the last term and the middle term.
 >> $(x - 9)^2$ || The middle sign is negative.
 ?? expand((x-9)**2)==x**2-18*x+81
@@ -86,12 +89,14 @@ Expand and simplify.
 (a) [2] $(2x + 9)(4x - 1)$
 >> $8x^2 - 2x + 36x - 9$ || Write all four products. || M1
 >> $8x^2 + 34x - 9$ || Combine the middle terms. || A1
+>> [[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]
 = $8x^2 + 34x - 9$
 ?? expand((2*x+9)*(4*x-1))==8*x**2+34*x-9
 (b) [3] $(x - 3)(x^2 - 2x + 5)$
 >> $x^3 - 2x^2 + 5x$ || Multiply the trinomial by $x$. || M1
 >> $-3x^2 + 6x - 15$ || Multiply the trinomial by $-3$. || M1
 >> $x^3 - 5x^2 + 11x - 15$ || Combine like terms. || A1
+>> [[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]
 = $x^3 - 5x^2 + 11x - 15$
 ?? expand((x-3)*(x**2-2*x+5))==x**3-5*x**2+11*x-15
 @@frq 4 | On-level | Patterns
@@ -99,6 +104,7 @@ Expand.
 (a) [2] $(3x - 8)^2$
 >> $(3x)^2 - 2(3x)(8) + 8^2$ || Use $(a - b)^2 = a^2 - 2ab + b^2$. || M1
 >> $9x^2 - 48x + 64$ || Work out each term. || A1
+>> [[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]
 = $9x^2 - 48x + 64$
 ?? expand((3*x-8)**2)==9*x**2-48*x+64
 (b) [2] $(10 - 3y)(10 + 3y)$
@@ -147,6 +153,7 @@ Factor completely.
 >> $5 \times (-6) = -30$; $\; -15 \times 2 = -30$ and $-15 + 2 = -13$ || Find two numbers with product $ac$ and sum $b$. || M1
 >> $5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3)$ || Split the middle term and factor each pair. || M1
 >> $(5x + 2)(x - 3)$ || Take out the common bracket. || A1
+>> [[area 5x 2 | x −3 | 5x² 2x ; −15x −6]]
 = $(5x + 2)(x - 3)$
 ?? expand((5*x+2)*(x-3))==5*x**2-13*x-6
 @@frq 9 | On-level | Four terms
@@ -172,9 +179,13 @@ Factor completely.
 ?? expand((4*x**2+1)*(2*x+1)*(2*x-1))==16*x**4-1
 @@frq 2,3,5 | Multistage | A folded box
 A sheet of card is $(4x + 10)$ cm by $(3x + 8)$ cm. A square with sides of $x$ cm is cut from each corner, and the sides are folded up to make an open box.
+
+[[geo auto 290 210 | poly 2,0 10,0 10,2 12,2 12,7.5 10,7.5 10,9.5 2,9.5 2,7.5 0,7.5 0,2 2,2 | dash 2,2 10,2 | dash 10,2 10,7.5 | dash 10,7.5 2,7.5 | dash 2,7.5 2,2 | dash 0,0 2,0 | dash 0,0 0,2 | dash 10,9.5 12,9.5 | dash 12,9.5 12,7.5 | dash 10,0 12,0 | dash 12,0 12,2 | dash 0,9.5 2,9.5 | dash 0,9.5 0,7.5 | side 12,-1.14 0,-1.14 4x + 10 | dim 0,-1.14 12,-1.14 | side 12.96,9.5 12.96,0 3x + 8 | dim 12.96,0 12.96,9.5 | side 0,7.5 0,9.5 x]]
+
 (a) [2] Find expressions for the length and the width of the base.
 >> Length: $4x + 10 - 2x = 2x + 10$ || A square is removed at both ends. || A1
 >> Width: $3x + 8 - 2x = x + 8$ || Do the same with the other side. || A1
+>> [[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]] || The open box after folding.
 = $2x + 10$ and $x + 8$
 ?? expand(4*x+10-2*x)==2*x+10
 (b) [3] Show that the volume is $V = 2x^3 + 26x^2 + 80x$.

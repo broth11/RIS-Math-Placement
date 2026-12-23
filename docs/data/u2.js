@@ -321,7 +321,7 @@ window.UNITS.u2={
      "type": "frq",
      "level": "Advanced",
      "title": "Find the missing side",
-     "stem": "The perimeter of a triangle is $9x^2 + 2x + 4$. Two of its sides are $3x^2 - x + 5$ and $2x^2 + 6x - 3$.",
+     "stem": "The perimeter of a triangle is $9x^2 + 2x + 4$. Two of its sides are $3x^2 - x + 5$ and $2x^2 + 6x - 3$.\n\n[[geo auto 270 160 | poly 0,0 10,0 3,5.5 | side 10,0 0,0 3x² − x + 5 | side 3,5.5 10,0 2x² + 6x − 3 | side 0,0 3,5.5 ?]]",
      "parts": [
       {
        "label": "a",
@@ -475,6 +475,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area x −6 | x −6 | x² −6x ; −6x 36]]",
+       "c": "The middle parts add to −12x."
+      },
+      {
        "w": "$(x - 6)(x - 6)$",
        "r": "Squaring means multiplying the bracket by itself."
       },
@@ -518,6 +522,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area 2x −7 | 2x 7 | 4x² −14x ; 14x −49]]",
+       "c": "The middle parts add to 0."
+      },
+      {
        "w": "$(a + b)(a - b) = a^2 - b^2$",
        "r": "A sum times a difference has no middle term."
       },
@@ -560,6 +568,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x² −3x 5 | x 2 | x³ −3x² 5x ; 2x² −6x 10]]",
+       "c": "There are 2 × 3 = 6 parts."
+      },
       {
        "w": "$2 \\times 3 = 6$",
        "r": "Each of the two terms multiplies each of the three terms."
@@ -635,6 +647,10 @@ window.UNITS.u2={
          "w": "$12x^2 - 20x$",
          "r": "Multiply the coefficients, with $x \\cdot x = x^2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 3x −5 | 4x | 12x² −20x]]",
+         "c": ""
         }
        ],
        "ans": "$12x^2 - 20x$"
@@ -653,6 +669,10 @@ window.UNITS.u2={
          "w": "$x^2 + 11x + 28$",
          "r": "Combine $7x + 4x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 7 | x 4 | x² 7x ; 4x 28]]",
+         "c": ""
         }
        ],
        "ans": "$x^2 + 11x + 28$"
@@ -697,6 +717,10 @@ window.UNITS.u2={
          "w": "$25x^2 + 20x + 4$",
          "r": "Combine $10x + 10x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 5x 2 | 5x 2 | 25x² 10x ; 10x 4]]",
+         "c": ""
         }
        ],
        "ans": "$25x^2 + 20x + 4$"
@@ -732,7 +756,7 @@ window.UNITS.u2={
      "type": "frq",
      "level": "Advanced",
      "title": "A frame around a photo",
-     "stem": "A photo is $x + 6$ cm long and $x + 2$ cm wide. A frame $2$ cm wide goes all the way around it.",
+     "stem": "A photo is $x + 6$ cm long and $x + 2$ cm wide. A frame $2$ cm wide goes all the way around it.\n\n[[geo auto 270 190 | poly 0,0 17,0 17,13 0,13 | part 3,3 14,3 14,10 3,10 | side 3,10 14,10 x + 6 | side 14,10 14,3 x + 2 | name 8.5,5.9 photo | seg 8.5,0 8.5,3 | tag 8.5,1.5 e 2 cm]]",
      "parts": [
       {
        "label": "a",
@@ -1041,6 +1065,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -5 7 -18 12 | fn (x+3)(x-5) | pt -3,0 sw −3 | pt 5,0 se 5]]",
+       "c": ""
+      },
+      {
        "w": "$(x + 3)(x - 5) = 0$",
        "r": "The graph crosses the $x$-axis where $y = 0$."
       },
@@ -1076,6 +1104,10 @@ window.UNITS.u2={
          "w": "$x = 8$ or $x = -1$",
          "r": "Solve each equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 10 -23 12 | fn (x-8)(x+1) | pt -1,0 sw −1 | pt 8,0 se 8]]",
+         "c": ""
         }
        ],
        "ans": "$x = 8$ or $x = -1$"
@@ -1094,6 +1126,10 @@ window.UNITS.u2={
          "w": "$3x = -2$ or $2x = 9$, so $x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$",
          "r": "Solve each equation in two steps.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -45 20 | fn (3x+2)(2x-9) | pt -0.667,0 sw −2/3 | pt 4.5,0 se 9/2]]",
+         "c": ""
         }
        ],
        "ans": "$x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$"
@@ -1145,6 +1181,10 @@ window.UNITS.u2={
          "w": "$x = 0$ or $x = -7$",
          "r": "Set each factor equal to zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 4 -30 300 | fn 5x^2 | dash -35,0 | pt -7,245 e x = −7 | pt 0,0 nw x = 0]]",
+         "c": ""
         }
        ],
        "ans": "$x = 0$ or $x = -7$"
@@ -1157,7 +1197,7 @@ window.UNITS.u2={
      "type": "frq",
      "level": "Advanced",
      "title": "A ball thrown upwards",
-     "stem": "The height of a ball $t$ seconds after it is thrown is $h(t) = 20t - 5t^2$ meters.",
+     "stem": "The height of a ball $t$ seconds after it is thrown is $h(t) = 20t - 5t^2$ meters.\n\n[[plot 0 5 0 24 | fn 20x-5x^2 ; 0 4 | noxt | noyt | xl time t (s) | yl height h (m)]]",
      "parts": [
       {
        "label": "a",
@@ -1178,6 +1218,10 @@ window.UNITS.u2={
          "w": "$t = 0$ s or $t = 4$ s",
          "r": "Set each factor equal to zero. These are the throw and the landing.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 5 0 24 | fn 20x-5x^2 ; 0 4 | pt 0,0 ne | pt 4,0 ne 4 | xl time t (s) | yl height h (m)]]",
+         "c": ""
         }
        ],
        "ans": "At $t = 0$ s and $t = 4$ s"
@@ -1201,6 +1245,10 @@ window.UNITS.u2={
          "w": "$-5(t - 1)(t - 3) = 0$, so $t = 1$ s or $t = 3$ s",
          "r": "Two numbers with product $3$ and sum $-4$ are $-1$ and $-3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 5 0 24 | fn 20x-5x^2 ; 0 4 | ha 15 | pt 1,15 nw 1 | pt 3,15 ne 3 | xl time t (s) | yl height h (m)]]",
+         "c": ""
         }
        ],
        "ans": "$t = 1$ s or $t = 3$ s"
@@ -1343,6 +1391,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area x −4 | x −3 | x² −4x ; −3x 12]]",
+       "c": "The middle parts add to −7x."
+      },
+      {
        "w": "Product $12$, sum $-7$: both numbers are negative",
        "r": "A positive product with a negative sum needs two negative numbers."
       },
@@ -1425,6 +1477,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -7 2 -2 9 | fn x^2+5x+7]]",
+       "c": "The graph of y = x² + 5x + 7 never meets the x-axis, so it has no real factors."
+      },
+      {
        "w": "$1 \\times 7 = 7$, with sum $8$",
        "r": "List the integer pairs with product $7$."
       },
@@ -1460,6 +1516,10 @@ window.UNITS.u2={
          "w": "$(x + 3)(x + 7)$",
          "r": "Write one number in each bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 7 | x 3 | x² 7x ; 3x 21]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 3)(x + 7)$"
@@ -1478,6 +1538,10 @@ window.UNITS.u2={
          "w": "$(x + 6)(x - 5)$",
          "r": "Write one number in each bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x −5 | x 6 | x² −5x ; 6x −30]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 6)(x - 5)$"
@@ -1511,6 +1575,10 @@ window.UNITS.u2={
          "w": "$x = 3$ or $x = 8$",
          "r": "Set each factor equal to zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 11 -8 14 | fn x^2-11x+24 | pt 3,0 sw 3 | pt 8,0 se 8]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3$ or $x = 8$"
@@ -1537,6 +1605,10 @@ window.UNITS.u2={
         },
         {
          "n": "Check $x = 5$: $\\; (7)(2) = 14$."
+        },
+        {
+         "f": "[[plot -6 7 -10 20 | fn (x+2)(x-3) | dash 0,14 | pt -4,14 sw −4 | pt 5,14 se 5]]",
+         "c": ""
         }
        ],
        "ans": "$x = 5$ or $x = -4$"
@@ -1549,7 +1621,7 @@ window.UNITS.u2={
      "type": "frq",
      "level": "Advanced",
      "title": "A rectangle",
-     "stem": "A rectangle is $5$ m longer than it is wide, and its area is $84$ m².",
+     "stem": "A rectangle is $5$ m longer than it is wide, and its area is $84$ m².\n\n[[geo auto 210 130 | poly 0,0 9,0 9,5.3 0,5.3 | side 9,0 0,0 w + 5 | side 9,5.3 9,0 w | name 4.5,2.65 84 m²]]",
      "parts": [
       {
        "label": "a",
@@ -1762,6 +1834,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area x −3 | x² −4 | x³ −3x² ; −4x 12]]",
+       "c": "Each row has the common factor x − 3."
+      },
+      {
        "w": "$x^3 - 3x^2 = x^2(x - 3)$",
        "r": "Factor the first pair."
       },
@@ -1804,6 +1880,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[area 2x 1 | x 4 | 2x² x ; 8x 4]]",
+       "c": "The middle parts add to 9x."
+      },
       {
        "w": "$ac = 2 \\times 4 = 8$ and $b = 9$: $\\; 8$ and $1$",
        "r": "Find two numbers that multiply to $8$ and add to $9$."
@@ -1879,6 +1959,10 @@ window.UNITS.u2={
          "w": "$(x + 4)(x^2 + 3)$",
          "r": "Take out the common bracket. $x^2 + 3$ does not factor.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 4 | x² 3 | x³ 4x² ; 3x 12]]",
+         "c": "Each row has the common factor x + 4."
         }
        ],
        "ans": "$(x + 4)(x^2 + 3)$"
@@ -1897,6 +1981,10 @@ window.UNITS.u2={
          "w": "$(y + 3)(2x - 5)$",
          "r": "Take out the common bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area y 3 | 2x −5 | 2xy 6x ; −5y −15]]",
+         "c": "Each row has the common factor y + 3."
         }
        ],
        "ans": "$(y + 3)(2x - 5)$"
@@ -1933,6 +2021,10 @@ window.UNITS.u2={
         },
         {
          "n": "Check by expanding: $5x^2 - 2x + 15x - 6 = 5x^2 + 13x - 6$."
+        },
+        {
+         "f": "[[area 5x −2 | x 3 | 5x² −2x ; 15x −6]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 3)(5x - 2)$"
@@ -1977,6 +2069,10 @@ window.UNITS.u2={
          "w": "$2x - 2 = \\pm 1$, so $x = \\tfrac{3}{2}$ or $x = \\tfrac{1}{2}$",
          "r": "Take both square roots, add $2$, then divide by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 3 -2 5 | fn 4x^2-8x+3 | pt 0.5,0 sw ½ | pt 1.5,0 se 3/2]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\tfrac{1}{2}$ or $x = \\tfrac{3}{2}$"
@@ -2160,6 +2256,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area 5x −6 | 5x 6 | 25x² −30x ; 30x −36]]",
+       "c": "The middle parts cancel."
+      },
+      {
        "w": "$25x^2 - 36 = (5x)^2 - 6^2$",
        "r": "Both terms are squares, and there is a minus sign between them."
       },
@@ -2198,6 +2298,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x −8 | x 8 | x² −8x ; 8x −64]]",
+       "c": "The middle parts cancel."
+      },
       {
        "w": "$x^2 - 64 = x^2 - 8^2$",
        "r": "Write $64$ as a square."
@@ -2242,6 +2346,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
+       "c": "The middle parts add to 14x. With −7 they add to −14x."
+      },
+      {
        "w": "$x^2 + kx + 7^2$",
        "r": "The first and last terms are $x^2$ and $7^2$."
       },
@@ -2284,6 +2392,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 7 -2 9 | fn (x-3)^2 | pt 3,0 s 3]]",
+       "c": "The graph touches the x-axis once."
+      },
       {
        "w": "$(x - 3)(x - 3) = 0$",
        "r": "Write the square as two factors."
@@ -2334,6 +2446,10 @@ window.UNITS.u2={
          "w": "$(x + 8)^2$",
          "r": "Use $a^2 + 2ab + b^2 = (a + b)^2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 8 | x 8 | x² 8x ; 8x 64]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 8)^2$"
@@ -2385,6 +2501,10 @@ window.UNITS.u2={
          "w": "$4x - 3 = 0$, so $x = \\tfrac{3}{4}$",
          "r": "Both factors are the same, so there is one repeated solution.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 2.5 -2 12 | fn 16x^2-24x+9 | pt 0.75,0 s ¾]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\tfrac{3}{4}$"
@@ -2420,7 +2540,7 @@ window.UNITS.u2={
       {
        "label": "b",
        "marks": 3,
-       "text": "A square of side $5$ cm is cut from a square of side $x$ cm. The remaining area is $56$ cm². Write an equation and find $x$.",
+       "text": "A square of side $5$ cm is cut from a square of side $x$ cm. The remaining area is $56$ cm². Write an equation and find $x$.\n\n[[geo auto 220 180 | poly 0,0 9,0 9,4 4,4 4,9 0,9 | dash 4,9 9,9 | dash 9,9 9,4 | side 9,0 0,0 x | side 0,0 0,9 x | side 9,9 9,4 5 cm | side 4,9 9,9 5 cm | name 3,2.2 56 cm²]]",
        "sol": [
         {
          "w": "$x^2 - 5^2 = 56$",
@@ -2706,6 +2826,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -8 10 | fn x^4-3x^2-4 | pt -2,0 sw −2 | pt 2,0 se 2]]",
+       "c": "The graph crosses the x-axis twice."
+      },
+      {
        "w": "$u^2 - 3u - 4 = (u - 4)(u + 1) = 0$, where $u = x^2$",
        "r": "Rewrite the equation as a quadratic in $u$, then factor."
       },
@@ -2807,6 +2931,10 @@ window.UNITS.u2={
          "w": "$x = \\pm 1$ or $x = \\pm 3$",
          "r": "Take both square roots each time. There are four solutions.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -20 20 | fn x^4-10x^2+9 | pt -3,0 sw −3 | pt -1,0 nw −1 | pt 1,0 ne 1 | pt 3,0 se 3]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\pm 1$ or $x = \\pm 3$"
@@ -2907,6 +3035,10 @@ window.UNITS.u2={
          "w": "$x = 0$, $x = 2$ or $x = -2$",
          "r": "Set each factor equal to zero. $x^2 + 4$ is never $0$ for real $x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -30 30 | fn x^5-16x | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 2,0 se 2]]",
+         "c": ""
         }
        ],
        "ans": "$x = 0, \\pm 2$"
@@ -3290,7 +3422,7 @@ window.UNITS.u2={
       {
        "label": "b",
        "marks": 3,
-       "text": "Two triangles are similar. Sides of length $x$ and $4$ on the small triangle match sides of length $x + 6$ and $2x + 2$ on the large one. Write a proportion and solve it for $x$.",
+       "text": "Two triangles are similar. Sides of length $x$ and $4$ on the small triangle match sides of length $x + 6$ and $2x + 2$ on the large one. Write a proportion and solve it for $x$.\n\n[[geo auto 320 150 | poly 0,0 4,0 1.2,3 | poly 6,0 14,0 8.4,6 | side 4,0 0,0 x | side 1.2,3 4,0 4 | side 14,0 6,0 x + 6 | side 8.4,6 14,0 2x + 2]]",
        "sol": [
         {
          "w": "$\\dfrac{x}{x + 6} = \\dfrac{4}{2x + 2}$",
@@ -3491,6 +3623,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area x −5 | x −5 | x² −5x ; −5x 25]]",
+       "c": "The missing corner is (−5)² = 25."
+      },
+      {
        "w": "$\\left(\\dfrac{b}{2}\\right)^2 = \\left(\\dfrac{-10}{2}\\right)^2 = (-5)^2 = 25$",
        "r": "Halve the coefficient of $x$, then square it."
       },
@@ -3529,6 +3665,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -8 12 -10 70 | fn (x-2)^2 | dash 0,49 | pt -5,49 sw −5 | pt 9,49 se 9]]",
+       "c": ""
+      },
       {
        "w": "$x - 2 = \\pm 7$",
        "r": "Take **both** square roots of $49$."
@@ -3569,6 +3709,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -9 1 -12 12 | fn (x+4)^2 | dash 0,-9]]",
+       "c": "A square is never negative, so the graph never reaches y = −9."
+      },
+      {
        "w": "$(x + 4)^2 \\ge 0$ for every real $x$",
        "r": "A real square is never negative."
       },
@@ -3607,6 +3751,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -9 1 -8 12 | fn (x+4)^2-6 | pt -4,-6 s (−4, −6)]]",
+       "c": ""
+      },
       {
        "w": "$(x + 4)^2 \\ge 0$",
        "r": "A square is never negative."
@@ -3666,6 +3814,10 @@ window.UNITS.u2={
          "w": "$x = 9$ or $x = -1$",
          "r": "Add $4$: $\\; 4 + 5$ and $4 - 5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 11 -10 100 | fn 3(x-4)^2 | dash 0,75 | pt -1,75 sw −1 | pt 9,75 se 9]]",
+         "c": ""
         }
        ],
        "ans": "$x = 9$ or $x = -1$"
@@ -3685,6 +3837,10 @@ window.UNITS.u2={
        "marks": 4,
        "text": "Solve $x^2 - 8x + 5 = 0$ by completing the square.",
        "sol": [
+        {
+         "f": "[[area x −4 | x −4 | x² −4x ; −4x 16]]",
+         "c": "x² − 8x needs 16 more to be a complete square."
+        },
         {
          "w": "$x^2 - 8x = -5$",
          "r": "Subtract $5$ from both sides.",
@@ -3709,6 +3865,10 @@ window.UNITS.u2={
          "w": "$x = 4 \\pm \\sqrt{11}$",
          "r": "Add $4$ to both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -13 8 | fn x^2-8x+5 | va 4 | pt 0.683,0 sw 0.683 | pt 7.317,0 se 7.32 | pt 4,-11 s (4, −11)]]",
+         "c": "4 − √11 is about 0.683 and 4 + √11 is about 7.32."
         }
        ],
        "ans": "$x = 4 \\pm \\sqrt{11}$"
@@ -3755,6 +3915,10 @@ window.UNITS.u2={
         },
         {
          "n": "$-2 \\pm \\dfrac{4}{\\sqrt{3}}$ is also correct."
+        },
+        {
+         "f": "[[plot -6 2 -18 12 | fn 3x^2+12x-4 | va -2 | pt -4.309,0 sw −4.31 | pt 0.309,0 se 0.309]]",
+         "c": ""
         }
        ],
        "ans": "$x = -2 \\pm \\dfrac{4\\sqrt{3}}{3}$"
@@ -3976,6 +4140,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 2 -2 12 | fn x^2+4x+7 | pt -2,3 s (−2, 3)]]",
+       "c": "The graph never meets the x-axis."
+      },
+      {
        "w": "$b^2 - 4ac = 4^2 - 4(1)(7)$",
        "r": "Substitute $a = 1$, $b = 4$ and $c = 7$ into the discriminant."
       },
@@ -4014,6 +4182,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 9 -3 14 | fn x^2-8x+16 | pt 4,0 s 4]]",
+       "c": "With k = 16 the graph touches the x-axis once."
+      },
       {
        "w": "$b^2 - 4ac = 0$",
        "r": "Exactly one solution means that the discriminant is zero."
@@ -4058,6 +4230,10 @@ window.UNITS.u2={
         },
         {
          "n": "Check by factoring: $(x + 1)(x + 4) = 0$ gives the same solutions."
+        },
+        {
+         "f": "[[plot -7 2 -4 8 | fn x^2+5x+4 | pt -4,0 sw −4 | pt -1,0 se −1]]",
+         "c": ""
         }
        ],
        "ans": "$x = -1$ or $x = -4$"
@@ -4122,6 +4298,10 @@ window.UNITS.u2={
          "w": "$x = 1 \\pm \\dfrac{\\sqrt{6}}{3} = \\dfrac{3 \\pm \\sqrt{6}}{3}$",
          "r": "Add $1$ to both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 3 -3 6 | fn 3x^2-6x+1 | pt 0.184,0 sw 0.184 | pt 1.816,0 se 1.82]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\dfrac{3 \\pm \\sqrt{6}}{3}$"
@@ -4160,6 +4340,10 @@ window.UNITS.u2={
          "w": "$t = \\dfrac{5 + \\sqrt{35}}{5}$ seconds",
          "r": "Divide every term by $2$. Reject the value with $-$, because it is negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 3 0 10 | fn -5x^2+10x+2 ; 0 2.183 | pt 0,2 ne (0, 2) | pt 2.183,0 ne 2.18 | xl time t (s) | yl height h (m)]]",
+         "c": ""
         }
        ],
        "ans": "$t = \\dfrac{5 + \\sqrt{35}}{5}$ seconds"
@@ -4194,6 +4378,10 @@ window.UNITS.u2={
          "w": "The greatest height is $7$ m, and $7 < 8$, so no",
          "r": "The squared term is never positive.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 3 0 10 | fn -5x^2+10x+2 ; 0 2.183 | dash 0,8 | pt 1,7 n | tag 1,6.7 s (1, 7) | xl time t (s) | yl height h (m)]]",
+         "c": "The highest point is 7 m, which is below 8 m."
         }
        ],
        "ans": "No"
@@ -4400,6 +4588,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 2 -2 2 | grid | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | xl real part | yl imaginary part]]",
+       "c": "Each multiplication by i is a quarter turn: 1, i, −1, −i."
+      },
       {
        "w": "$i^3 = i^2 \\cdot i$",
        "r": "Write the power so that $i^2$ appears."
@@ -4699,6 +4891,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -2 10 | fn 2x^2+x+1]]",
+       "c": "The graph never meets the x-axis, so the solutions are not real."
+      },
+      {
        "w": "$b^2 - 4ac = 1^2 - 4(2)(1) = -7$",
        "r": "Substitute $a = 2$, $b = 1$ and $c = 1$ into the discriminant."
       },
@@ -4777,6 +4973,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -10 60 | fn x^2+25 | pt 0,25 se (0, 25)]]",
+       "c": "The graph is always above the x-axis, so x² = −25 has only imaginary solutions."
+      },
+      {
        "w": "$x^2 = -25$",
        "r": "Subtract $25$ from both sides. There is no $x$-term, so you can take square roots."
       },
@@ -4815,6 +5015,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 6 -4 4 | grid | arr 0,0 3,-2 | arr 0,0 3,2 | pt 3,-2 e 3 − 2i | pt 3,2 e 3 + 2i | xl real part | yl imaginary part]]",
+       "c": "Conjugates are reflections of each other in the real axis."
+      },
       {
        "w": "$x = p \\pm qi$",
        "r": "When the coefficients are real, the quadratic formula gives non-real solutions in this form."
@@ -4934,6 +5138,10 @@ window.UNITS.u2={
          "w": "$x = -3 \\pm 4i$",
          "r": "Subtract $3$ from both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 2 -4 36 | fn x^2+6x+25 | pt -3,16 s (−3, 16)]]",
+         "c": "The graph does not meet the x-axis, so the solutions are not real."
         }
        ],
        "ans": "$x = -3 \\pm 4i$"
@@ -4972,6 +5180,10 @@ window.UNITS.u2={
          "w": "$x = \\dfrac{1 \\pm 3i}{2}$, or $\\dfrac{1}{2} \\pm \\dfrac{3}{2}i$",
          "r": "Divide every term by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 4 -3 20 | fn 2x^2-2x+5]]",
+         "c": "The graph does not meet the x-axis."
         }
        ],
        "ans": "$x = \\dfrac{1 \\pm 3i}{2}$"
@@ -5200,6 +5412,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[area x −4 | x −4 | x² −4x ; −4x 16]]",
+       "c": "The middle parts add to −8x."
+      },
+      {
        "w": "$(x - 4)^2 = (x - 4)(x - 4)$",
        "r": "Square the whole right side, not each term."
       },
@@ -5238,6 +5454,10 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 -2 18 | fn x^2 | dash 0,9 | pt -3,9 sw −3 | pt 3,9 se 3]]",
+       "c": "The numbers 3 and −3 have the same square, so squaring cannot tell them apart."
+      },
       {
        "w": "$3 \\ne -3$, but $3^2 = (-3)^2 = 9$",
        "r": "Opposite numbers have the same square."
@@ -5278,6 +5498,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 6 -3 5 | grid | fn sqrt(2x+7) ; -3.5 6 | dash 0,-1]]",
+       "c": "A square root is never negative, so the graph never reaches y = −1."
+      },
+      {
        "w": "$\\sqrt{2x + 7} \\ge 0$",
        "r": "The symbol $\\sqrt{\\phantom{x}}$ means the root that is not negative."
       },
@@ -5309,6 +5533,10 @@ window.UNITS.u2={
          "w": "$x = 31$",
          "r": "Subtract $5$. Check: $\\sqrt{31 + 5} = \\sqrt{36} = 6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 40 -2 9 | fn sqrt(x+5) ; -5 40 | dash 0,6 | pt 31,6 se (31, 6)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 31$"
@@ -5383,6 +5611,10 @@ window.UNITS.u2={
          "w": "$\\sqrt{4(5) + 9} = \\sqrt{29}$ and $\\sqrt{5 + 24} = \\sqrt{29}$",
          "r": "Check in the original equation. The sides are equal, so keep $x = 5$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -26 14 -2 9 | fn sqrt(4x+9) ; -2.25 14 | fd sqrt(x+24) ; -24 14 | pt 5,5.385 se x = 5]]",
+         "c": ""
         }
        ],
        "ans": "$x = 5$"
@@ -5426,6 +5658,10 @@ window.UNITS.u2={
          "w": "$x = -1$: $\\; \\sqrt{2(-1) + 3} = \\sqrt{1} = 1 \\ne -1$",
          "r": "Check. The sides are different, so $x = -1$ is extraneous.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 6 -3 6 | grid | fn sqrt(2x+3) ; -1.5 6 | dash 1,0 | pt 3,3 se (3, 3) | open -1,-1]]",
+         "c": "The graphs meet only at x = 3. At x = −1 the line is below the x-axis."
         }
        ],
        "ans": "$x = 3$"
@@ -5449,6 +5685,10 @@ window.UNITS.u2={
          "w": "$x = 9$: $\\; \\sqrt{16} = 4 = 9 - 5$. $\\quad x = 2$: $\\; \\sqrt{9} = 3$ but $2 - 5 = -3$",
          "r": "Check both. Keep $x = 9$ and reject $x = 2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 12 -6 7 | grid | fn sqrt(x+7) ; -7 12 | dash 1,-5 | pt 9,4 se (9, 4) | open 2,-3]]",
+         "c": "The other answer, x = 2, is extraneous."
         }
        ],
        "ans": "$x = 9$"
@@ -6498,6 +6738,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -2 12 | fn 3^x | ha 3 | pt 1,3 se]]",
+       "c": "Each height above 0 is reached exactly once."
+      },
+      {
        "w": "$y = 3^x$ is always increasing",
        "r": "A larger $x$ always gives a larger $y$, so no value is repeated."
       },
@@ -6537,6 +6781,10 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -6 10 | fn 2^x | dash 0,-4]]",
+       "c": "The graph of y = 2ˣ is always above the x-axis."
+      },
+      {
        "w": "$2^x > 0$ for every real $x$",
        "r": "Check some values: $2^3 = 8$, $\\; 2^0 = 1$, $\\; 2^{-3} = \\tfrac{1}{8}$. A negative exponent gives a small positive number."
       },
@@ -6568,6 +6816,10 @@ window.UNITS.u2={
          "w": "$x = 4$",
          "r": "The bases match, so the exponents match.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 5 -10 100 | fn 3^x | dash 0,81 | pt 4,81 nw (4, 81)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 4$"
@@ -6706,6 +6958,10 @@ window.UNITS.u2={
          "w": "$t = 5$, so after $5$ hours",
          "r": "The bases match, so the exponents match.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 4000 | fn 100*2^x | ha 3200 | pt 5,3200 nw (5, 3200) | xl time (h) | yl bacteria]]",
+         "c": ""
         }
        ],
        "ans": "After $5$ hours"
@@ -6795,6 +7051,10 @@ window.UNITS.u2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -2 8 -11 8 | fn x^2-6x | pt 0,0 sw | pt 6,0 se 6]]",
+     "c": ""
+    },
     {
      "w": "$x(x - 6) = 0$",
      "r": "On the $x$-axis, $y = 0$."
@@ -6887,6 +7147,10 @@ window.UNITS.u2={
    ],
    "sol": [
     {
+     "f": "[[plot 0 14 -3 20 | fn (x-7)^2 | dash 0,12 | pt 3.536,12 sw | pt 10.464,12 se]]",
+     "c": "The solutions are the same distance on each side of 7."
+    },
+    {
      "w": "$x - 7 = \\pm\\sqrt{12}$",
      "r": "The square is already alone, so take both square roots."
     },
@@ -6934,6 +7198,10 @@ window.UNITS.u2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -1 5 -2 12 | fn (x-2)^2+4]]",
+     "c": "An example, x² − 4x + 8, has the discriminant −16. Its graph never meets the x-axis."
+    },
     {
      "w": "$x = \\dfrac{-b \\pm \\sqrt{-16}}{2a} = \\dfrac{-b \\pm 4i}{2a}$",
      "r": "Put the discriminant into the formula, with $\\sqrt{-16} = 4i$."
@@ -7025,6 +7293,10 @@ window.UNITS.u2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -7 6 -4 6 | grid | fn sqrt(x+6) ; -6 6 | dash 1,0 | pt 3,3 se (3, 3) | open -2,-2]]",
+     "c": "The graphs meet only at x = 3."
+    },
     {
      "w": "$x = 3$: $\\; \\sqrt{3 + 6} = \\sqrt{9} = 3$",
      "r": "Check in the original equation. The sides are equal, so keep it."
@@ -7245,6 +7517,10 @@ window.UNITS.u2={
        "w": "$x^3 - 8$",
        "r": "Combine like terms. The $x^2$ and $x$ terms cancel.",
        "m": "A1"
+      },
+      {
+       "f": "[[area x² 2x 4 | x −2 | x³ 2x² 4x ; −2x² −4x −8]]",
+       "c": "The middle parts cancel in pairs."
       }
      ],
      "ans": "$x^3 - 8$"
@@ -7285,6 +7561,10 @@ window.UNITS.u2={
       },
       {
        "n": "Dividing both sides by $x$ loses the solution $x = 0$."
+      },
+      {
+       "f": "[[plot -3 10 -30 230 | fn 3x^2 | dash 24,0 | pt 0,0 s x = 0 | pt 8,192 w x = 8]]",
+       "c": ""
       }
      ],
      "ans": "$x = 0$ or $x = 8$"
@@ -7343,6 +7623,10 @@ window.UNITS.u2={
        "w": "$x - 1 = \\pm 6$, so $x = 7$ or $x = -5$",
        "r": "Take both square roots, then add $1$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -8 10 -40 25 | fn x^2-2x-35 | pt -5,0 sw −5 | pt 7,0 se 7]]",
+       "c": ""
       }
      ],
      "ans": "$x = 7$ or $x = -5$"
@@ -7411,6 +7695,10 @@ window.UNITS.u2={
        "w": "$x = \\tfrac{4}{6} = \\tfrac{2}{3}$ or $x = \\tfrac{-24}{6} = -4$",
        "r": "Use $+$ and then $-$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -6 3 -18 12 | fn 3x^2+10x-8 | pt -4,0 sw −4 | pt 0.667,0 se 2/3]]",
+       "c": ""
       }
      ],
      "ans": "$x = -4$ or $x = \\tfrac{2}{3}$"
@@ -7461,6 +7749,10 @@ window.UNITS.u2={
        "w": "$(x - 9)^2$",
        "r": "Use $a^2 - 2ab + b^2 = (a - b)^2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[area x −9 | x −9 | x² −9x ; −9x 81]]",
+       "c": ""
       }
      ],
      "ans": "$(x - 9)^2$"
@@ -7564,6 +7856,10 @@ window.UNITS.u2={
      "text": "Solve $x^2 + 10x + 7 = 0$ by completing the square.",
      "sol": [
       {
+       "f": "[[area x 5 | x 5 | x² 5x ; 5x 25]]",
+       "c": "x² + 10x needs 25 more to be a complete square."
+      },
+      {
        "w": "$x^2 + 10x + 25 = -7 + 25$",
        "r": "Subtract $7$. Half of $10$ is $5$, and $5^2 = 25$, so add $25$ to both sides.",
        "m": "M1"
@@ -7624,6 +7920,10 @@ window.UNITS.u2={
        "w": "$x = \\dfrac{-3 \\pm \\sqrt{17}}{4}$",
        "r": "$17$ has no square factor, so stop here.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 2 -4 8 | fn 2x^2+3x-1 | pt -1.781,0 sw −1.78 | pt 0.281,0 se 0.281]]",
+       "c": ""
       }
      ],
      "ans": "$x = \\dfrac{-3 \\pm \\sqrt{17}}{4}$"
@@ -7729,6 +8029,10 @@ window.UNITS.u2={
        "w": "$x = 1 \\pm 3i$",
        "r": "Add $1$ to both sides.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]]",
+       "c": "The graph does not meet the x-axis."
       }
      ],
      "ans": "$x = 1 \\pm 3i$"
@@ -7771,6 +8075,10 @@ window.UNITS.u2={
        "w": "$x = -3$: $\\; \\sqrt{1} = 1$ but $-3 + 2 = -1$",
        "r": "Check. The sides are different, so $x = -3$ is extraneous.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -5 6 -5 7 | grid | fn sqrt(3x+10) ; -3.333 6 | dash 1,2 | pt 2,4 se (2, 4) | open -3,-1]]",
+       "c": "The graphs meet only at x = 2."
       }
      ],
      "ans": "$x = 2$"
@@ -7903,7 +8211,7 @@ window.UNITS.u2={
    "type": "frq",
    "level": "Multistage",
    "title": "A garden path",
-   "stem": "A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way around it.",
+   "stem": "A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way around it.\n\n[[geo auto 270 190 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | side 2,8 10,8 8 m | side 10,8 10,2 6 m | name 6,4.4 garden | seg 6,0 6,2 | tag 6,1 e x]]",
    "parts": [
     {
      "label": "a",
@@ -7996,7 +8304,7 @@ window.UNITS.u2={
    "type": "frq",
    "level": "Multistage",
    "title": "A fountain",
-   "stem": "Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distance $x$ meters.",
+   "stem": "Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distance $x$ meters.\n\n[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | xl distance x (m) | yl height h (m) | noxt | noyt]]",
    "parts": [
     {
      "label": "a",
@@ -8012,6 +8320,10 @@ window.UNITS.u2={
        "w": "$x = 5$ m",
        "r": "Reject $x = -1$, because it is behind the fountain.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 5,0 ne 5 | xl distance x (m) | yl height h (m)]]",
+       "c": ""
       }
      ],
      "ans": "$5$ m"
@@ -8038,6 +8350,10 @@ window.UNITS.u2={
       },
       {
        "n": "Check with $x = -\\tfrac{b}{2a} = -\\tfrac{4}{2(-1)} = 2$ and $h = -4 + 8 + 5 = 9$."
+      },
+      {
+       "f": "[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 2,9 n (2, 9) | xl distance x (m) | yl height h (m)]]",
+       "c": ""
       }
      ],
      "ans": "$9$ m"
@@ -8082,6 +8398,10 @@ window.UNITS.u2={
        "w": "$x = 3$ m and $x = 1$ m",
        "r": "Add $2$ in each case.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | ha 8 | pt 1,8 nw 1 | pt 3,8 ne 3 | xl distance x (m) | yl height h (m)]]",
+       "c": ""
       }
      ],
      "ans": "At $1$ m and $3$ m"
@@ -8157,6 +8477,10 @@ window.UNITS.u2={
        "w": "$x = 2 \\pm 2i$",
        "r": "Divide both terms by $2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 6 -2 14 | fn x^2-4x+8 | pt 2,4 s (2, 4)]]",
+       "c": "With k = 8 the graph does not meet the x-axis."
       }
      ],
      "ans": "$x = 2 \\pm 2i$"
@@ -8175,6 +8499,10 @@ window.UNITS.u2={
        "w": "$16 < 4k$, so $k > 4$",
        "r": "Add $4k$ to both sides, then divide by $4$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 6 -3 12 | fn x^2-4x+7 | fn x^2-4x+4 | fn x^2-4x+2]]",
+       "c": "From top to bottom, k = 7, k = 4 and k = 2. The graph touches the x-axis when k = 4."
       }
      ],
      "ans": "$k > 4$"
@@ -8198,6 +8526,10 @@ window.UNITS.u2={
        "w": "$x = 9$: $\\; \\sqrt{9} = 3 = 9 - 6$. $\\quad x = 4$: $\\; \\sqrt{4} = 2$ but $4 - 6 = -2$",
        "r": "Check both. Keep $x = 9$ and reject $x = 4$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 13 -7 7 | grid | fn sqrt(x) | dash 1,-6 | pt 9,3 se (9, 3) | open 4,-2]]",
+       "c": "The other answer, x = 4, is extraneous."
       }
      ],
      "ans": "$x = 9$"
@@ -8255,6 +8587,10 @@ window.UNITS.u2={
        "w": "$\\dfrac{t}{3} = 5$, so $t = 15$ hours",
        "r": "Set the exponents equal, then multiply by $3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 18 0 2000 | fn 50*2^(x/3) | ha 1600 | pt 12,800 se (12, 800) | pt 15,1600 nw (15, 1600) | xl time t (h) | yl cells]]",
+       "c": ""
       }
      ],
      "ans": "After $15$ hours"
@@ -8296,6 +8632,10 @@ window.UNITS.u2={
        "w": "$\\dfrac{t}{3} = 2 + \\dfrac{t}{6}$, so $2t = 12 + t$ and $t = 12$ hours",
        "r": "Set the exponents equal, then multiply every term by $6$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 16 0 1400 | fn 50*2^(x/3) | fd 200*2^(x/6) | pt 12,800 nw (12, 800) | xl time t (h) | yl cells]]",
+       "c": ""
       }
      ],
      "ans": "After $12$ hours"

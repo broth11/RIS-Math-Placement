@@ -46,6 +46,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -10 2 -3 8 | fn 4(x+7)^2-1 | va -7 | pt -7,-1 se (−7, −1)]]",
+       "c": ""
+      },
+      {
        "w": "$y = a(x - h)^2 + k$ has the axis $x = h$",
        "r": "Compare with vertex form."
       },
@@ -84,6 +88,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 -1 9 | fn 1/3*x^2 | fd x^2]]",
+       "c": "The dashed graph is y = x²."
+      },
       {
        "w": "At $x = 3$: $\\; x^2 = 9$ but $\\dfrac{1}{3}x^2 = 3$",
        "r": "Compare the heights at one value of $x$."
@@ -124,6 +132,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -4 9 -1 10 | fn (x-5)^2+2 | fd x^2 | pt 5,2 s (5, 2)]]",
+       "c": "The dashed graph is y = x²."
+      },
+      {
        "w": "$x - 5 = 0$, so $x = 5$",
        "r": "Find where the square is $0$."
       },
@@ -157,7 +169,7 @@ window.UNITS.r6={
          "m": "M1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | 1,2,-3 | vd -1 | @ -1,-4]]",
+         "w": "[[plot -5 4 -5 6 | grid | fn (x+1)^2-4 | va -1 | pt -1,-4 se (−1, −4)]]",
          "r": "Join the points with a smooth curve.",
          "m": "A1"
         }
@@ -178,6 +190,10 @@ window.UNITS.r6={
          "w": "$y = -8$, so $(0, -8)$",
          "r": "Add $-18 + 10$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -12 12 | fn -2(x-3)^2+10 | pt 0,-8 e (0, −8) | pt 3,10 n (3, 10)]]",
+         "c": ""
         }
        ],
        "ans": "$(0, -8)$"
@@ -236,7 +252,7 @@ window.UNITS.r6={
          "m": "M1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | -0.5,2,3 | @ 2,5 6,-3 -2,-3]]",
+         "w": "[[plot -3 7 -4 7 | grid | fn -0.5(x-2)^2+5 | pt 2,5 n (2, 5) | pt 0,3 nw (0, 3) | pt 4,3 ne (4, 3)]]",
          "r": "Join the points with a smooth curve that opens downward.",
          "m": "A1"
         }
@@ -303,6 +319,10 @@ window.UNITS.r6={
          "w": "None, because the graph opens downward from there",
          "r": "Every height is $-5$ or less.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -9 2 -16 6 | fn -3(x+6)^2-5 | fd 3(x+6)^2+5 | pt -6,-5 ne (−6, −5)]]",
+         "c": "The final graph is solid. It opens downward from (−6, −5)."
         }
        ],
        "ans": "None"
@@ -398,6 +418,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -3 7 -5 8 | fn -5/9*(x-2)^2+6 | pt 2,6 n (2, 6) | pt 5,1 e (5, 1)]]",
+       "c": "The graph goes down from the vertex, so it opens downward."
+      },
+      {
        "w": "$1 < 6$",
        "r": "Compare the heights of the point and the vertex."
       },
@@ -473,6 +497,10 @@ window.UNITS.r6={
          "w": "$y = 2(x - 1)^2 + 4$",
          "r": "Write the equation with this value of $a$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 5 -1 15 | fn 2(x-1)^2+4 | pt 1,4 s (1, 4) | pt 3,12 e (3, 12)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 2(x - 1)^2 + 4$"
@@ -491,6 +519,10 @@ window.UNITS.r6={
          "w": "$y = -(x + 5)^2$",
          "r": "$x - (-5) = x + 5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 3 -8 3 | fn -(x+5)^2 | fd -x^2 | pt -5,0 nw (−5, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -(x + 5)^2$"
@@ -570,6 +602,10 @@ window.UNITS.r6={
          "w": "Vertex $(2, -2)$",
          "r": "The minimum value is the $y$-coordinate of the vertex.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 7 -4 10 | fn (x-2)^2-2 | va 2 | pt -1,7 w (−1, 7) | pt 5,7 e (5, 7) | pt 2,-2 se (2, −2)]]",
+         "c": "The axis of symmetry is halfway between the two points at the same height."
         }
        ],
        "ans": "$(2, -2)$"
@@ -664,6 +700,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -11 6 -70 25 | fn 2(x-3)(x+8) | pt 3,0 nw 3 | pt -8,0 ne −8]]",
+       "c": ""
+      },
+      {
        "w": "$2(x - 3)(x + 8) = 0$",
        "r": "On the $x$-axis, $y = 0$."
       },
@@ -703,6 +743,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -6 8 | fn (x-1)(x-5) | va 3 | pt 1,0 ne p | pt 5,0 nw q | pt 3,-4 se vertex]]",
+       "c": "The vertex is halfway between p and q."
+      },
+      {
        "w": "$x = \\dfrac{p + q}{2}$",
        "r": "Find the axis of symmetry."
       },
@@ -741,6 +785,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 2 -8 3 | fn -3(x+1)^2 | pt -1,0 n (−1, 0)]]",
+       "c": ""
+      },
       {
        "w": "$y = -3(x + 1)(x + 1)$",
        "r": "Write it in intercept form. $p = q = -1$."
@@ -793,7 +841,7 @@ window.UNITS.r6={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -12 4 | grid | 1,2,-8 | @ -4,0 2,0 -1,-9]]",
+         "w": "[[plot -6 4 -10 6 | fn (x+4)(x-2) | va -1 | pt -4,0 sw (−4, 0) | pt 2,0 se (2, 0) | pt -1,-9 se (−1, −9)]]",
          "r": "Draw a smooth curve through the three points and $(0, -8)$.",
          "m": "A1"
         }
@@ -829,6 +877,10 @@ window.UNITS.r6={
          "w": "$y = -2(x + 1)(x - 5)$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 7 -8 21 | fn -2(x+1)(x-5) | pt -1,0 nw (−1, 0) | pt 5,0 ne (5, 0) | pt 3,16 ne (3, 16)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -2(x + 1)(x - 5)$"
@@ -864,7 +916,7 @@ window.UNITS.r6={
      "type": "frq",
      "level": "Advanced",
      "title": "An arch",
-     "stem": "An arch is a parabola. It meets the ground at $x = 0$ and $x = 12$, and its greatest height is $9$ m.",
+     "stem": "An arch is a parabola. It meets the ground at $x = 0$ and $x = 12$, and its greatest height is $9$ m.\n\n[[plot 0 13 0 10 | fn -0.25x(x-12) ; 0 12 | xl x (m) | yl height (m)]]",
      "parts": [
       {
        "label": "a",
@@ -908,6 +960,10 @@ window.UNITS.r6={
          "w": "It fits, because $8 > 7.5$",
          "r": "The lowest part of the arch above the truck is $0.5$ m higher.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 13 0 10 | fn -0.25x(x-12) ; 0 12 | seg 4,0 4,7.5 | seg 4,7.5 8,7.5 | seg 8,7.5 8,0 | pt 4,8 nw (4, 8) | pt 8,8 ne (8, 8) | xl x (m) | yl height (m)]]",
+         "c": "At the sides of the truck the arch is 8 m high, and the truck is 7.5 m high."
         }
        ],
        "ans": "Yes"
@@ -1018,6 +1074,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -4 7 | fn x^2-4x+1 | va 2 | ha 1 | pt 0,1 nw (0, 1) | pt 4,1 ne (4, 1)]]",
+       "c": ""
+      },
+      {
        "w": "$y$-intercept: $(0, 1)$",
        "r": "Put $x = 0$."
       },
@@ -1056,6 +1116,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 7 -2 11 | fn -x^2+6x | va 3 | pt 3,9 ne (3, 9)]]",
+       "c": ""
+      },
       {
        "w": "$y = -(3)^2 + 6(3)$",
        "r": "Substitute the axis value into the equation."
@@ -1113,7 +1177,7 @@ window.UNITS.r6={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | 1,4,-1 | @ -2,-5 0,-1 -4,-1]]",
+         "w": "[[plot -6 3 -6 6 | grid | fn x^2+4x-1 | va -2 | pt -2,-5 se (−2, −5) | pt 0,-1 e (0, −1) | pt -4,-1 w (−4, −1)]]",
          "r": "Draw a smooth curve through the three points.",
          "m": "A1"
         }
@@ -1156,7 +1220,7 @@ window.UNITS.r6={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | -2,8,-3 | @ 2,5 0,-3 4,-3]]",
+         "w": "[[plot -2 6 -6 7 | grid | fn -2x^2+8x-3 | va 2 | pt 2,5 ne (2, 5) | pt 0,-3 e (0, −3) | pt 4,-3 w (4, −3)]]",
          "r": "Draw a smooth curve that opens downward.",
          "m": "A1"
         }
@@ -1241,6 +1305,10 @@ window.UNITS.r6={
          "w": "$(-7, 9)$",
          "r": "$(1, 9)$ is $4$ units right of the axis, so go $4$ units left of it.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 3 -9 12 | fn x^2+6x+2 | va -3 | pt 1,9 e (1, 9) | pt -7,9 w (−7, 9) | pt -3,-7 se (−3, −7)]]",
+         "c": ""
         }
        ],
        "ans": "Least value $-7$; $(-7, 9)$"
@@ -1295,6 +1363,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 7 -10 11 | fn -2(x-3)^2+8 | pt 3,8 n (3, 8)]]",
+       "c": "The vertex (3, 8) can be read from the vertex form."
+      },
       {
        "w": "$-2(x - 3)^2 \\le 0$",
        "r": "A square is never negative, so this term is never positive."
@@ -1378,6 +1450,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -7 1 -9 6 | fn x^2+6x+1 | pt -3,-8 se (−3, −8)]]",
+       "c": ""
+      },
+      {
        "w": "$x^2 + 6x + 9 - 9 + 1$",
        "r": "Add $9$ to make the square, and subtract it to keep the value."
       },
@@ -1435,6 +1511,10 @@ window.UNITS.r6={
          "w": "$y = (x - 4)^2 - 13$",
          "r": "Use $a = 1$ with this vertex.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 -15 8 | fn x^2-8x+3 | pt 4,-13 se (4, −13)]]",
+         "c": ""
         }
        ],
        "ans": "$y = (x - 4)^2 - 13$; $(4, -13)$"
@@ -1517,6 +1597,10 @@ window.UNITS.r6={
          "w": "$y = -2(x + 3)^2 + 7$",
          "r": "Use $a = -2$ with this vertex.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 1 -12 9 | fn -2x^2-12x-11 | pt -3,7 n (−3, 7)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -2(x + 3)^2 + 7$"
@@ -1540,6 +1624,10 @@ window.UNITS.r6={
          "w": "(iii) $y = (x - 1)^2 - 16$: the minimum is $-16$",
          "r": "Vertex form shows it as $k$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 8 -18 8 | fn x^2-2x-15 | pt -3,0 ne (−3, 0) | pt 5,0 nw (5, 0) | pt 0,-15 w (0, −15) | pt 1,-16 se (1, −16)]]",
+         "c": ""
         }
        ],
        "ans": "Zeros $5$ and $-3$; $y$-intercept $-15$; minimum $-16$"
@@ -1614,6 +1702,10 @@ window.UNITS.r6={
          "w": "$y = 3(x - 2)^2$",
          "r": "Substitute $m = 48$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -55 30 | fn 3x^2-12x-36 | fd 3(x-2)^2 | pt 2,-48 se (2, −48) | pt 2,0 ne (2, 0)]]",
+         "c": "Moving the graph up 48 puts the vertex on the x-axis."
         }
        ],
        "ans": "$m = 48$; $y = 3(x - 2)^2$"
@@ -1668,6 +1760,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -4 6 -6 7 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]]",
+       "c": "An example. The shaded parts show where the graph is above the x-axis."
+      },
+      {
        "w": "$f(x) > 0$ means that the height is positive",
        "r": "Look at the parts of the graph above the $x$-axis."
       },
@@ -1706,6 +1802,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 7 -6 11 | fn -(x+2)(x-4) | under -(x+2)(x-4) ; -2 4 | pt -2,0 nw −2 | pt 4,0 ne 4]]",
+       "c": "The graph is above the x-axis between −2 and 4."
+      },
       {
        "w": "Opens downward: the highest point is between the zeros",
        "r": "Sketch the shape."
@@ -1746,6 +1846,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -1 14 | fn x^2-6x+12 | dash 0,7 | pt 1,7 sw (1, 7) | pt 5,7 se (5, 7)]]",
+       "c": ""
+      },
+      {
        "w": "$x^2 - 6x + 5 = 0$",
        "r": "Subtract $7$ from both sides."
       },
@@ -1777,6 +1881,10 @@ window.UNITS.r6={
          "w": "$f(x) = 5$: $\\; x = -2$ and $x = 4$",
          "r": "Look along the height $y = 5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -6 7 | grid | 1,-2,-3 | ha 5 | pt -2,5 nw (−2, 5) | pt 4,5 ne (4, 5) | pt -1,0 sw (−1, 0) | pt 3,0 se (3, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$-1$ and $3$; $-2$ and $4$"
@@ -1795,6 +1903,10 @@ window.UNITS.r6={
          "w": "$f(x) > 0$: $\\; x < -1$ or $x > 3$",
          "r": "The graph is above the axis outside the zeros.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -6 7 | grid | 1,-2,-3 | under x^2-2x-3 ; -1 3]]",
+         "c": "The shaded part shows where the graph is below the x-axis."
         }
        ],
        "ans": "$-1 < x < 3$; $x < -1$ or $x > 3$"
@@ -1828,6 +1940,10 @@ window.UNITS.r6={
          "w": "The graph meets the line $y = 5$ at $(3, 5)$ and $(-1, 5)$",
          "r": "Each solution is the $x$-coordinate of a meeting point.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 6 -4 11 | fn -x^2+2x+8 | ha 5 | pt -1,5 nw (−1, 5) | pt 3,5 ne (3, 5)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3$ or $x = -1$"
@@ -1851,6 +1967,10 @@ window.UNITS.r6={
          "w": "$-2 \\le x \\le 4$",
          "r": "Include the zeros, because of $\\ge$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 6 -4 11 | fn -x^2+2x+8 | under -x^2+2x+8 ; -2 4 | pt -2,0 nw (−2, 0) | pt 4,0 ne (4, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$-2 \\le x \\le 4$"
@@ -1879,6 +1999,10 @@ window.UNITS.r6={
          "w": "$(x - 2)^2 \\ge 0$, so $f(x) \\ge 3 > 0$",
          "r": "A square is never negative.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 7 -1 15 | fn x^2-4x+7 | pt 2,3 s (2, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$f(x) \\ge 3$ (AG)"
@@ -1902,6 +2026,10 @@ window.UNITS.r6={
          "w": "$-1 < x < 5$",
          "r": "The parabola opens upward, so it is below $12$ between these values.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 7 -1 15 | fn x^2-4x+7 | dash 0,12 | pt -1,12 nw (−1, 12) | pt 5,12 ne (5, 12)]]",
+         "c": ""
         }
        ],
        "ans": "$-1 < x < 5$"
@@ -1980,6 +2108,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 5 0 24 | fn -4.25(x-2)^2+21 ; 0 4.222 | pt 2,21 n (2, 21) | xl time (s) | yl height (m)]]",
+       "c": ""
+      },
+      {
        "w": "Input: time in seconds. Output: height in meters.",
        "r": "Read the units of each coordinate."
       },
@@ -2019,6 +2151,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 20 -170 280 | fn -4x^2+80x-150 | pt 10,250 n (10, 250) | xl price x | yl profit]]",
+       "c": "The greatest profit is at the vertex."
+      },
+      {
        "w": "$x = -\\dfrac{80}{2(-4)} = 10$",
        "r": "Find the $x$-coordinate of the vertex."
       },
@@ -2057,6 +2193,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 11 -20 110 | fn -4.4(x+0.5)(x-9) | pt -0.5,0 nw −0.5 | pt 9,0 ne 9]]",
+       "c": "Only the part with t ≥ 0 describes the rocket."
+      },
       {
        "w": "Domain: $t \\ge 0$",
        "r": "Negative times are before the launch."
@@ -2133,6 +2273,10 @@ window.UNITS.r6={
          "w": "$1.8$ m",
          "r": "The $y$-coordinate is the height.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 1.5 0 2.2 | fn 6x-5x^2 ; 0 1.2 | pt 0.6,1.8 n (0.6, 1.8) | pt 1.2,0 ne (1.2, 0) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$1.8$ m"
@@ -2210,6 +2354,10 @@ window.UNITS.r6={
          "w": "$t = 10.6$ s",
          "r": "The other root is negative, so it is before the start.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | pt 0,6 e (0, 6) | pt 5,31 n (5, 31) | pt 10.568,0 ne (10.6, 0) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$10.6$ s"
@@ -2228,6 +2376,10 @@ window.UNITS.r6={
          "w": "$8 - 2 = 6$ s",
          "r": "The drone is higher than $22$ m between these times.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 36 | fn -(x-5)^2+31 ; 0 10.568 | ha 22 | pt 2,22 nw (2, 22) | pt 8,22 ne (8, 22) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$6$ seconds"
@@ -2302,6 +2454,10 @@ window.UNITS.r6={
          "w": "$0 \\le n \\le 10$",
          "r": "The graph opens downward, so it is above this value between the two solutions.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 14 50000 65000 | fn -100x^2+1000x+60000 ; 0 14 | ha 60000 | pt 5,62500 n (5, 62 500) | pt 10,60000 ne (10, 60 000) | xl n | yl income (baht)]]",
+         "c": ""
         }
        ],
        "ans": "$0 \\le n \\le 10$"
@@ -2356,6 +2512,10 @@ window.UNITS.r6={
      ],
      "sol": [
       {
+       "f": "[[plot -3 6 -3 11 | fn x^2-2x | dash 1,4 | pt 4,8 e (4, 8) | pt -1,3 w (−1, 3)]]",
+       "c": "At each meeting point the two y-values are equal."
+      },
+      {
        "w": "$x^2 - 3x - 4 = 0$",
        "r": "Subtract $x$ and $4$ from both sides."
       },
@@ -2398,6 +2558,10 @@ window.UNITS.r6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 5 -3 8 | fn x^2-2x+3 | dash 1,-2]]",
+       "c": "An example of a line that misses the parabola."
+      },
       {
        "w": "$b^2 - 4ac < 0$",
        "r": "The equation has no real solution."
@@ -2479,6 +2643,10 @@ window.UNITS.r6={
          "w": "$(4, 16)$ and $(-2, 4)$",
          "r": "Check in $y = x^2$: $4^2 = 16$ and $(-2)^2 = 4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 7 -2 20 | fn x^2 | dash 2,8 | pt 4,16 e (4, 16) | pt -2,4 w (−2, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 16)$ and $(-2, 4)$"
@@ -2535,6 +2703,10 @@ window.UNITS.r6={
          "w": "$(-5, 6)$ and $(1, 0)$",
          "r": "Write each solution as a point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 3 -8 9 | fn x^2+3x-4 | dash -1,1 | pt -5,6 e (−5, 6) | pt 1,0 ne (1, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$(-5, 6)$ and $(1, 0)$"
@@ -2563,6 +2735,10 @@ window.UNITS.r6={
          "w": "$(3, 6)$",
          "r": "$y = 2(3)$. The line touches the parabola at this point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -1 14 | fn x^2-4x+9 | dash 2,0 | pt 3,6 se (3, 6)]]",
+         "c": "The line touches the parabola at one point."
         }
        ],
        "ans": "$(3, 6)$"
@@ -2637,6 +2813,10 @@ window.UNITS.r6={
          "w": "$(5, 18)$ and $(-1, 6)$",
          "r": "Use $y = 2x + 8$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 7 -4 21 | fn x^2-2x+3 | dash 2,-1 | dash 2,8 | pt 2,3 se (2, 3) | pt 5,18 e (5, 18) | pt -1,6 w (−1, 6)]]",
+         "c": "The lower line has k = −1 and the upper line has k = 8."
         }
        ],
        "ans": "$(5, 18)$ and $(-1, 6)$"
@@ -2678,6 +2858,10 @@ window.UNITS.r6={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 6 -7 6 | fn (x-1)^2-6 | fd x^2 | pt 1,-6 se (1, −6)]]",
+     "c": "The dashed graph is y = x²."
+    },
     {
      "w": "Vertex: $(0 + 1, 0 - 6) = (1, -6)$",
      "r": "Move the vertex."
@@ -2765,6 +2949,10 @@ window.UNITS.r6={
    ],
    "sol": [
     {
+     "f": "[[plot -4 12 -40 210 | fn -5(x+2)(x-10) | va 4 | pt -2,0 nw −2 | pt 10,0 ne 10]]",
+     "c": ""
+    },
+    {
      "w": "Intercepts: $-2$ and $10$",
      "r": "Set each factor equal to $0$."
     },
@@ -2807,6 +2995,10 @@ window.UNITS.r6={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -2 4 -8 6 | fn -3x^2+6x+1 | va 1 | pt 1,4 ne (1, 4)]]",
+     "c": ""
+    },
     {
      "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{6}{2(-3)}$",
      "r": "Substitute $a = -3$ and $b = 6$."
@@ -2893,6 +3085,10 @@ window.UNITS.r6={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot 0 11 -14 12 | fn (x-2)(x-9) | under (x-2)(x-9) ; 2 9 | pt 2,0 ne 2 | pt 9,0 nw 9]]",
+     "c": "The graph is below the x-axis between 2 and 9."
+    },
     {
      "w": "Zeros: $2$ and $9$",
      "r": "Set each factor equal to $0$."
@@ -2984,6 +3180,10 @@ window.UNITS.r6={
    ],
    "sol": [
     {
+     "f": "[[plot -4 5 -4 9 | fn x^2 | dash 1,4 | dash 2,-1 | dash 0.5,-2]]",
+     "c": "A line can meet a parabola at 2, 1 or 0 points."
+    },
+    {
      "w": "$ax^2 + bx + c = mx + d$",
      "r": "Set the two expressions equal."
     },
@@ -3044,7 +3244,7 @@ window.UNITS.r6={
        "m": "M1"
       },
       {
-       "w": "[[plot -8 8 -6 6 | grid | 2,12,13 | @ -3,-5 -1,3]]",
+       "w": "[[plot -7 2 -6 6 | grid | fn 2(x+3)^2-5 | pt -3,-5 se (−3, −5) | pt -1,3 e (−1, 3) | pt -5,3 w (−5, 3)]]",
        "r": "Join the points with a smooth curve.",
        "m": "A1"
       }
@@ -3084,6 +3284,10 @@ window.UNITS.r6={
        "w": "$y = -3(x + 2)^2 + 9$",
        "r": "Write the equation.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 2 -7 11 | fn -3(x+2)^2+9 | pt -2,9 n (−2, 9) | pt 0,-3 e (0, −3)]]",
+       "c": ""
       }
      ],
      "ans": "$y = -3(x + 2)^2 + 9$"
@@ -3139,6 +3343,10 @@ window.UNITS.r6={
        "w": "$y = 2(2)(-2) = -8$, so $(-1, -8)$",
        "r": "Substitute $x = -1$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 4 -10 13 | fn 2(x+3)(x-1) | pt -3,0 sw (−3, 0) | pt 1,0 se (1, 0) | pt 2,10 w (2, 10) | pt -1,-8 s (−1, −8)]]",
+       "c": ""
       }
      ],
      "ans": "$(-1, -8)$"
@@ -3183,7 +3391,7 @@ window.UNITS.r6={
        "m": "A1"
       },
       {
-       "w": "[[plot -8 8 -6 6 | grid | 1,-6,4 | @ 3,-5 0,4 6,4]]",
+       "w": "[[plot -2 8 -6 7 | grid | fn x^2-6x+4 | va 3 | pt 3,-5 se (3, −5) | pt 0,4 w (0, 4) | pt 6,4 e (6, 4)]]",
        "r": "Draw a smooth curve through the points.",
        "m": "A1"
       }
@@ -3254,6 +3462,10 @@ window.UNITS.r6={
        "w": "$y = 4(x + 1)^2 - 5$",
        "r": "Use $a = 4$ with the vertex $(-1, -5)$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 2 -6 8 | fn 4(x+1)^2-5 | pt -1,-5 se (−1, −5)]]",
+       "c": ""
       }
      ],
      "ans": "$y = 4(x + 1)^2 - 5$"
@@ -3291,6 +3503,10 @@ window.UNITS.r6={
        "w": "$-6 \\le x \\le 4$",
        "r": "Include the zeros.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -8 6 -28 12 | fn x^2+2x-24 | under x^2+2x-24 ; -6 4 | pt -6,0 ne (−6, 0) | pt 4,0 nw (4, 0)]]",
+       "c": ""
       }
      ],
      "ans": "$-6 \\le x \\le 4$"
@@ -3325,7 +3541,7 @@ window.UNITS.r6={
    "type": "frq",
    "level": "On-level",
    "title": "A fountain",
-   "stem": "The height of a jet of water is $h(x) = -0.4x^2 + 3.2x$ meters at a distance of $x$ meters from the nozzle.",
+   "stem": "The height of a jet of water is $h(x) = -0.4x^2 + 3.2x$ meters at a distance of $x$ meters from the nozzle.\n\n[[plot 0 9 0 8 | noxt | noyt | fn 3.2x-0.4x^2 ; 0 8 | xl distance (m) | yl height (m)]]",
    "parts": [
     {
      "label": "a",
@@ -3375,6 +3591,10 @@ window.UNITS.r6={
        "w": "$(4, 6.4)$, so $6.4$ m",
        "r": "Use G-Solv, then MAX.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 9 0 8 | fn 3.2x-0.4x^2 ; 0 8 | pt 4,6.4 n (4, 6.4) | pt 8,0 ne (8, 0) | xl distance (m) | yl height (m)]]",
+       "c": ""
       }
      ],
      "ans": "$6.4$ m"
@@ -3417,6 +3637,10 @@ window.UNITS.r6={
        "w": "$(5, 14)$ and $(-1, -4)$",
        "r": "Write each solution as a point.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 7 -9 18 | fn x^2-x-6 | dash 3,-1 | pt 5,14 w (5, 14) | pt -1,-4 e (−1, −4)]]",
+       "c": ""
       }
      ],
      "ans": "$(5, 14)$ and $(-1, -4)$"
@@ -3492,7 +3716,7 @@ window.UNITS.r6={
        "m": "A1"
       },
       {
-       "w": "[[plot -8 8 -4 12 | grid | -1,-2,8 | @ -1,9 -4,0 2,0]]",
+       "w": "[[plot -6 4 -4 11 | grid | fn -x^2-2x+8 | va -1 | pt -1,9 nw (−1, 9) | pt -4,0 nw (−4, 0) | pt 2,0 ne (2, 0) | pt 0,8 ne (0, 8)]]",
        "r": "Draw a smooth curve that opens downward.",
        "m": "A1"
       }
@@ -3532,7 +3756,7 @@ window.UNITS.r6={
    "type": "frq",
    "level": "Multistage",
    "title": "A basketball shot",
-   "stem": "A player throws a ball from a height of $2$ m. The path is a parabola. The ball is at its highest point, $4$ m, at a horizontal distance of $4$ m.",
+   "stem": "A player throws a ball from a height of $2$ m. The path is a parabola. The ball is at its highest point, $4$ m, at a horizontal distance of $4$ m.\n\n[[plot 0 9 0 6 | fn -1/8*(x-4)^2+4 ; 0 9 | noxt | noyt | pt 0,2 e 2 m | pt 4,4 n highest point | xl distance (m) | yl height (m)]]",
    "parts": [
     {
      "label": "a",
@@ -3620,6 +3844,10 @@ window.UNITS.r6={
        "w": "Yes, because $2.875 > 2.8$",
        "r": "The ball is $0.075$ m higher.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot 0 9 0 6 | fn -1/8*(x-4)^2+4 ; 0 9 | seg 1,0 1,2.8 | pt 1,2.875 nw | pt 4,4 n (4, 4) | pt 6.757,3.05 ne (6.76, 3.05) | tag 1,1.4 e defender | xl distance (m) | yl height (m)]]",
+       "c": ""
       }
      ],
      "ans": "Yes"
@@ -3643,6 +3871,10 @@ window.UNITS.r6={
        "w": "$b^2 - 4ac = 100 - 112 = -12 < 0$, so they do not meet",
        "r": "There is no real solution.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot 0 9 0 6 | fn -1/8*(x-4)^2+4 ; 0 9 | dash -0.25,5.5 | xl distance (m) | yl height (m)]]",
+       "c": ""
       }
      ],
      "ans": "The discriminant is negative, so they do not meet. (AG)"

@@ -12,7 +12,8 @@ A solution here does two jobs: it marks the student's work, and it teaches a stu
 6. **Finish the job.** Reject impossible values and say why. Give units. Answer the question that was asked.
 7. **"Show that" questions** start from what is given, show every step, and end with the given result, marked AG.
 8. **Add a note where marks are often lost.** Name the common error, or an equivalent answer that is also correct.
-9. **Multiple choice** solutions show the working that leads to the right option, without mark codes.
+9. **Add a diagram where a picture explains the step,** above all for geometry and graphs. A "sketch" or "draw" question always ends with the finished drawing. See [DIAGRAMS.md](DIAGRAMS.md).
+10. **Multiple choice** solutions show the working that leads to the right option, without mark codes.
 
 ## Mark codes
 

@@ -82,6 +82,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 6 -400 900 | fn -2x^5+9x^4-1]]",
+       "c": "The graph falls on the right and rises on the left."
+      },
+      {
        "w": "$-2x^5$ controls both ends",
        "r": "Far from $0$, the highest power is much larger than the other terms."
       },
@@ -125,6 +129,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 4 -30 30 | fn (3-x)(2x+1)^2 | pt 3,0 ne 3 | pt -0.5,0 s −½]]",
+       "c": "The shape matches a cubic with a negative leading coefficient."
+      },
+      {
        "w": "$(3 - x)$ has leading term $-x$, and $(2x + 1)^2$ has leading term $(2x)^2 = 4x^2$",
        "r": "Find the leading term of each factor."
       },
@@ -167,6 +175,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 4 -6 10 | fn 0.4x^4-3x^2+0.5x+1]]",
+       "c": "An example. Both ends go up, but part of the graph is below the x-axis."
+      },
       {
        "w": "Both ends go the same way, so the degree is even",
        "r": "Even powers are positive for positive and negative $x$. Compare $y = x^2$ and $y = x^4$."
@@ -217,6 +229,10 @@ window.UNITS.a2={
          "w": "$f(x) \\to -\\infty$ as $x \\to \\infty$ and as $x \\to -\\infty$",
          "r": "$x^4$ is positive at both ends, and the coefficient $-3$ makes it negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -25 5 | fn -3x^4+x^2+4x-8]]",
+         "c": ""
         }
        ],
        "ans": "$f(x) \\to -\\infty$ at both ends"
@@ -276,6 +292,10 @@ window.UNITS.a2={
          "w": "$x \\to -\\infty$: $\\; -2x^3 \\to \\infty$",
          "r": "The degree is odd, so the left end goes the opposite way.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 3 -70 60 | fn -2(x-1)(x+4)^2 | pt 0,32 ne (0, 32) | pt -4,0 s −4 | pt 1,0 ne 1]]",
+         "c": ""
         }
        ],
        "ans": "Up on the left, down on the right"
@@ -397,6 +417,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[area x³ x −4 | x² −2x 3 | x⁵ x³ −4x² ; −2x⁴ −2x² 8x ; 3x³ 3x −12]]",
+       "c": "There are 3 × 3 = 9 products."
+      },
+      {
        "w": "$x^2(x^3 + x - 4) - 2x(x^3 + x - 4) + 3(x^3 + x - 4)$",
        "r": "Each term of the first bracket multiplies the whole second bracket."
       },
@@ -514,6 +538,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[area x² kx −5 | x 2 | x³ kx² −5x ; 2x² 2kx −10]]",
+       "c": "The x² parts are kx² and 2x²."
+      },
+      {
        "w": "$x \\cdot kx = kx^2$ and $2 \\cdot x^2 = 2x^2$",
        "r": "Find only the products that make $x^2$."
       },
@@ -554,6 +582,10 @@ window.UNITS.a2={
          "w": "$= x^3 + x^2 - 14x + 6$",
          "r": "Combine $4x^2 - 3x^2$ and $-2x - 12x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]",
+         "c": ""
         }
        ],
        "ans": "$x^3 + x^2 - 14x + 6$"
@@ -605,6 +637,10 @@ window.UNITS.a2={
          "w": "$= 2x^4 + 3x^3 - x^2 + 7x - 3$",
          "r": "Combine like terms: $4 - 1 = 3$, $\\; -2 - 2 + 3 = -1$ and $1 + 6 = 7$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]",
+         "c": ""
         }
        ],
        "ans": "$2x^4 + 3x^3 - x^2 + 7x - 3$"
@@ -640,7 +676,7 @@ window.UNITS.a2={
      "type": "frq",
      "level": "Advanced",
      "title": "An open box",
-     "stem": "Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. The sides are folded up to make an open box.",
+     "stem": "Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. The sides are folded up to make an open box.\n\n[[geo auto 290 210 | poly 4,0 26,0 26,4 30,4 30,16 26,16 26,20 4,20 4,16 0,16 0,4 4,4 | dash 4,4 26,4 | dash 26,4 26,16 | dash 26,16 4,16 | dash 4,16 4,4 | dash 0,0 4,0 | dash 0,0 0,4 | dash 26,20 30,20 | dash 30,20 30,16 | dash 26,0 30,0 | dash 30,0 30,4 | dash 0,20 4,20 | dash 0,20 0,16 | side 30,-2.4 0,-2.4 30 cm | dim 0,-2.4 30,-2.4 | side 32.4,20 32.4,0 20 cm | dim 32.4,0 32.4,20 | side 0,16 0,20 x]]",
      "parts": [
       {
        "label": "a",
@@ -661,6 +697,10 @@ window.UNITS.a2={
          "w": "$V(x) = 4x^3 - 100x^2 + 600x$",
          "r": "Multiply by $x$, and write the powers in order.",
          "m": "A1"
+        },
+        {
+         "f": "[[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]]",
+         "c": "The open box after folding."
         }
        ],
        "ans": "$V(x) = 4x^3 - 100x^2 + 600x$"
@@ -697,6 +737,10 @@ window.UNITS.a2={
          "w": "$x < 15$ and $x < 10$, so $0 < x < 10$",
          "r": "All conditions must be true, so the smaller limit is the one that counts.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 1200 | fn x(30-2x)(20-2x) ; 0 10 | xl x (cm) | yl volume (cm³)]]",
+         "c": ""
         }
        ],
        "ans": "$0 < x < 10$"
@@ -748,6 +792,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]]",
+       "c": "Each number is the sum of the two above it. The outlined row belongs to the power 4."
+      },
       {
        "w": "$n = 3$: $\\; 1, 3, 3, 1$",
        "r": "Start from a row you know."
@@ -905,6 +953,10 @@ window.UNITS.a2={
        "text": "Expand $(x + 2)^4$.",
        "sol": [
         {
+         "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]]",
+         "c": "The outlined row gives the coefficients for the power 4."
+        },
+        {
          "w": "$n = 4$: $\\; 1, 4, 6, 4, 1$",
          "r": "Write the row of Pascal's triangle.",
          "m": "M1"
@@ -927,6 +979,10 @@ window.UNITS.a2={
        "marks": 3,
        "text": "Expand $(1 - x)^5$.",
        "sol": [
+        {
+         "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -4.7,-5.42 4.7,-5.42 4.7,-4.55 -4.7,-4.55]]",
+         "c": "The outlined row gives the coefficients for the power 5."
+        },
         {
          "w": "$n = 5$: $\\; 1, 5, 10, 10, 5, 1$",
          "r": "Write the row of Pascal's triangle, with $a = 1$ and $b = -x$.",
@@ -960,6 +1016,10 @@ window.UNITS.a2={
        "marks": 3,
        "text": "Expand $(3x - 2)^3$.",
        "sol": [
+        {
+         "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.1,-3.42 3.1,-3.42 3.1,-2.55 -3.1,-2.55]]",
+         "c": "The outlined row gives the coefficients for the power 3."
+        },
         {
          "w": "$(3x)^3 + 3(3x)^2(-2) + 3(3x)(-2)^2 + (-2)^3$",
          "r": "Use the row $1, 3, 3, 1$ with $a = 3x$ and $b = -2$.",
@@ -1118,6 +1178,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[area x² −3x 9 | x 3 | x³ −3x² 9x ; 3x² −9x 27]]",
+       "c": "The middle parts cancel in pairs, which leaves x³ + 27."
+      },
+      {
        "w": "$x^3 + 27 = x^3 + 3^3$",
        "r": "Write both terms as cubes: $a = x$ and $b = 3$."
       },
@@ -1247,6 +1311,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 4 -16 12 | fn x^3-8 | pt 2,0 nw 2]]",
+       "c": "The graph of y = x³ − 8 crosses the x-axis once."
+      },
+      {
        "w": "$x - 2 = 0$ gives $x = 2$",
        "r": "The first factor gives one real solution."
       },
@@ -1329,6 +1397,10 @@ window.UNITS.a2={
          "w": "$= 2(x - 1)(x + 1)(x - 3)(x + 3)$",
          "r": "Both brackets are differences of squares.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -40 25 | fn 2x^4-20x^2+18 | pt -3,0 sw −3 | pt -1,0 nw −1 | pt 1,0 ne 1 | pt 3,0 se 3]]",
+         "c": "The four factors match the four x-intercepts."
         }
        ],
        "ans": "$2(x - 1)(x + 1)(x - 3)(x + 3)$"
@@ -1373,6 +1445,10 @@ window.UNITS.a2={
          "w": "$= (x - 2)(x - 5)(x + 2)$",
          "r": "Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 7 -20 30 | fn x^3-5x^2-4x+20 | pt -2,0 nw −2 | pt 2,0 ne 2 | pt 5,0 se 5]]",
+         "c": ""
         }
        ],
        "ans": "$(x - 5)(x - 2)(x + 2)$"
@@ -1673,6 +1749,10 @@ window.UNITS.a2={
          "w": "Remainder $-1$",
          "r": "This is what is left.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x² 4x −3 | x −2 | x³ 4x² −3x ; −2x² −8x 6]]",
+         "c": "Check: this gives x³ + 2x² − 11x + 6, and the remainder −1 makes the last term 5."
         }
        ],
        "ans": "Quotient $x^2 + 4x - 3$, remainder $-1$"
@@ -1937,6 +2017,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -8 8 | fn 0.3(x-4)(x^2+1) | pt 4,0 nw (4, 0)]]",
+       "c": "An example. P(4) = 0 means that the graph meets the x-axis at x = 4."
+      },
+      {
        "w": "$P(x) = (x - 4)Q(x) + P(4)$",
        "r": "Write the division of $P(x)$ by $x - 4$. The remainder is $P(4)$."
       },
@@ -2018,6 +2102,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 5 -4 14 | fn x^3-3x^2+13-0*x | pt 2,9 se (2, 9)]]",
+       "c": "An example. The remainder 9 is the height of the graph at x = 2."
+      },
       {
        "w": "Remainder $= P(2) = 9$",
        "r": "Use the remainder theorem with $x - 2 = 0$."
@@ -2112,6 +2200,10 @@ window.UNITS.a2={
          "w": "$P(x) = (x - 3)(2x - 1)(x + 2)$",
          "r": "Split $3x$ into $4x - x$: $\\; 2x(x + 2) - (x + 2)$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 5 -20 22 | fn 2x^3-3x^2-11x+6 | pt -2,0 nw −2 | pt 0.5,0 ne ½ | pt 3,0 se 3]]",
+         "c": ""
         }
        ],
        "ans": "$(x - 3)(2x - 1)(x + 2)$"
@@ -2173,6 +2265,10 @@ window.UNITS.a2={
          "w": "$x = 1$ is the only real solution",
          "r": "It comes from the factor $x - 1$.",
          "m": "AG"
+        },
+        {
+         "f": "[[plot -4 3 -16 10 | fn x^3+2x^2+3x-6 | pt 1,0 se 1 | pt -2,-12 w (−2, −12)]]",
+         "c": ""
         }
        ],
        "ans": "The only real solution is $x = 1$"
@@ -2324,6 +2420,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -5 5 | fn x^3+x+1 | pt -0.682,0 nw −0.682]]",
+       "c": "There is a real zero near −0.682, but it is not a rational number."
+      },
+      {
        "w": "$P(1) = 1 + 1 + 1 = 3$ and $P(-1) = -1 - 1 + 1 = -1$",
        "r": "Neither value is $0$, so neither number is a zero."
       },
@@ -2468,6 +2568,10 @@ window.UNITS.a2={
          "w": "$(x - 1)(x - 3)(x + 2) = 0$, so $x = 1$, $3$ or $-2$",
          "r": "Two numbers with product $-6$ and sum $-1$ are $-3$ and $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 5 -12 12 | fn x^3-2x^2-5x+6 | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 3,0 se 3]]",
+         "c": ""
         }
        ],
        "ans": "$x = -2$, $1$, $3$"
@@ -2511,6 +2615,10 @@ window.UNITS.a2={
          "w": "$x = 1$, $x = -\\tfrac13$ or $x = -2$",
          "r": "Set each factor equal to $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 3 -8 10 | fn 3x^3+4x^2-5x-2 | pt -2,0 nw −2 | pt -0.333,0 ne −⅓ | pt 1,0 se 1]]",
+         "c": ""
         }
        ],
        "ans": "$x = -2$, $-\\tfrac13$, $1$"
@@ -2768,6 +2876,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -6 6 | fn 0.2x^7+x]]",
+       "c": "An example with one real zero. The ends go in opposite directions, so the graph must cross the x-axis."
+      },
+      {
        "w": "$7 = 2 + 2 + 2 + 1$",
        "r": "There are $7$ zeros. Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them."
       },
@@ -2896,6 +3008,10 @@ window.UNITS.a2={
          "w": "$r = 3$",
          "r": "Subtract $2$ from both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -18 14 | fn x^3-5x^2+11x-15 | pt 3,0 nw 3]]",
+         "c": "The only x-intercept is the real zero, 3."
         }
        ],
        "ans": "$1 - 2i$ and $3$"
@@ -2957,6 +3073,10 @@ window.UNITS.a2={
          "w": "$P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$",
          "r": "Multiply every term by $-2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 4 -20 40 | fn -2x^4+4x^3-4x^2+16x+16 | pt -0.732,0 nw 1 − √3 | pt 2.732,0 ne 1 + √3 | pt 0,16 w (0, 16)]]",
+         "c": ""
         }
        ],
        "ans": "$P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$"
@@ -3093,6 +3213,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -14 14 | fn x^3 | dash 4,0 | pt -2,-8 e | pt 0,0 se | pt 2,8 w]]",
+       "c": "The graphs of y = x³ and y = 4x meet three times, including at x = 0."
+      },
+      {
        "w": "$x^3 - 4x = 0$",
        "r": "Move every term to one side. Do not divide by $x$, because $x$ could be $0$."
       },
@@ -3135,6 +3259,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 4 -30 20 | fn (x-2)(x^2+4x+7) | pt 2,0 nw 2]]",
+       "c": "There is one real zero."
+      },
       {
        "w": "$x - 2 = 0$ gives $x = 2$",
        "r": "The first factor gives one real zero."
@@ -3181,6 +3309,10 @@ window.UNITS.a2={
          "w": "$x = 2$, $x = 4$ and $x = -3$",
          "r": "Set each factor equal to $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 6 -15 40 | fn x^3-3x^2-10x+24 | pt -3,0 nw −3 | pt 2,0 sw 2 | pt 4,0 se 4]]",
+         "c": ""
         }
        ],
        "ans": "$(x - 2)(x - 4)(x + 3)$, with zeros $2$, $4$, $-3$"
@@ -3229,6 +3361,10 @@ window.UNITS.a2={
          "w": "$x = 1$ (twice), $x = 2$ and $x = -3$",
          "r": "Set each factor equal to $0$. There are four zeros, counting the repeat.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 3 -40 12 | fn x^4-x^3-7x^2+13x-6 | pt -3,0 ne −3 | pt 1,0 n 1 | pt 2,0 se 2]]",
+         "c": "The graph touches the axis at 1, the repeated zero."
         }
        ],
        "ans": "$1$ (twice), $2$, $-3$"
@@ -3308,6 +3444,10 @@ window.UNITS.a2={
          "w": "$-\\tfrac12 < x < 3$",
          "r": "$(x - 3)(2x + 1)$ is a parabola that opens upward, so it is negative between its zeros.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]",
+         "c": ""
         }
        ],
        "ans": "$-\\tfrac12 < x < 3$"
@@ -3360,6 +3500,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 5 -2 8 | fn (x-2)^2 | pt 2,0 s 2]]",
+       "c": "The simplest example, y = (x − 2)²."
+      },
       {
        "w": "$(x - 2)^2 \\ge 0$ on both sides of $2$",
        "r": "A square is never negative, so this factor does not change sign."
@@ -3447,6 +3591,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 5 -12 10 | fn (x+1)^2(x-3) | under (x+1)^2(x-3) ; 3 5 | pt -1,0 n −1 | pt 3,0 nw 3]]",
+       "c": ""
+      },
+      {
        "w": "$(x + 1)^2 \\ge 0$ for every $x$",
        "r": "A square is never negative, so it does not decide the sign."
       },
@@ -3489,6 +3637,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 6 -40 60 | fn (x+3)(x-1)(x-4)^2/3 | pt -3,0 sw −3 | pt 1,0 se 1 | pt 4,0 s 4]]",
+       "c": "An example of degree 4: (x + 3)(x − 1)(x − 4)², multiplied by a constant."
+      },
       {
        "w": "Crosses at $-3$ and at $1$: $\\;(x + 3)(x - 1)$",
        "r": "Crossing needs an odd multiplicity, which is at least $1$."
@@ -3561,6 +3713,10 @@ window.UNITS.a2={
          "w": "$x > -2$, $x \\ne 1$",
          "r": "Leave out $x = 1$, because $f(1) = 0$, which is not greater than $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]",
+         "c": ""
         }
        ],
        "ans": "$x > -2$, $x \\ne 1$"
@@ -3612,6 +3768,10 @@ window.UNITS.a2={
          "w": "$y = \\tfrac12(1 + 1)^2(1 - 3)(1 + 2) = \\tfrac12(4)(-2)(3) = -12$",
          "r": "Substitute $x = 1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -20 8 | 0.5,0.5,-3.5,-6.5,-3 | pt -2,0 sw −2 | pt -1,0 n −1 | pt 3,0 nw 3 | pt 1,-12 w (1, −12)]]",
+         "c": ""
         }
        ],
        "ans": "$a = \\tfrac12$, and $y = -12$"
@@ -3668,6 +3828,10 @@ window.UNITS.a2={
          "w": "Leading term $-x^3$, so up on the left and down on the right",
          "r": "The degree is odd and the leading coefficient is negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 5 -6 14 | fn -(x-2)^2(x-3) | grid | pt 0,12 e (0, 12) | pt 1,2 w (1, 2) | pt 2,0 s 2 | pt 3,0 ne 3]]",
+         "c": ""
         }
        ],
        "ans": "Touches at $2$, crosses at $3$, falls from left to right at the ends"
@@ -3738,6 +3902,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 5 -7 9 | fn 5x-9 | pt 1,-4 e (1, −4) | pt 3,6 e (3, 6) | ha 0]]",
+       "c": "The simplest example. A graph with no breaks must cross the x-axis to get from (1, −4) to (3, 6)."
+      },
       {
        "w": "$f$ is continuous",
        "r": "Every polynomial is continuous. Its graph has no breaks."
@@ -3821,6 +3989,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 7 -5 5 | grid | rat 1,2,0 | pt 1,-1 sw (1, −1) | pt 3,1 ne (3, 1)]]",
+       "c": "The graph jumps over the x-axis at x = 2, where f has no value."
+      },
+      {
        "w": "$x - 2 = 0$ at $x = 2$",
        "r": "$f$ is not defined there, and $2$ is between $1$ and $3$."
       },
@@ -3863,6 +4035,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 6 -5 7 | fn 0.2x+2 ; -1 6 | fd x^2-4.8x+2 | pt 0,2 nw (0, 2) | pt 5,3 se (5, 3)]]",
+       "c": "Two graphs through the same points. One has no zeros and the other has two."
+      },
       {
        "w": "$2 > 0$ and $3 > 0$",
        "r": "Both values are positive, so $0$ is not between them."
@@ -3909,6 +4085,10 @@ window.UNITS.a2={
          "w": "$f$ has a zero between $2$ and $3$",
          "r": "This follows from the intermediate value theorem.",
          "m": "AG"
+        },
+        {
+         "f": "[[plot -3 4 -8 14 | fn x^3-4x-2 | pt 2,-2 e (2, −2) | pt 3,13 w (3, 13) | pt 2.214,0 nw]]",
+         "c": ""
         }
        ],
        "ans": "$f$ changes sign and is continuous, as required"
@@ -3955,6 +4135,10 @@ window.UNITS.a2={
          "w": "$f$ has a zero between $1$ and $2$",
          "r": "This follows from the intermediate value theorem.",
          "m": "AG"
+        },
+        {
+         "f": "[[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 1,3 ne (1, 3) | pt 2,-3 w (2, −3)]]",
+         "c": ""
         }
        ],
        "ans": "The sign changes, as required"
@@ -3996,6 +4180,10 @@ window.UNITS.a2={
          "w": "Between $2$ and $3$",
          "r": "$f$ is continuous and $f(2) < 0 < f(3)$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 2,-3 w (2, −3) | pt 3,5 w (3, 5)]]",
+         "c": ""
         }
        ],
        "ans": "Between $2$ and $3$"
@@ -4057,6 +4245,10 @@ window.UNITS.a2={
          "w": "$f$ has a zero in $(1, 1.5)$ and another in $(1.5, 2)$",
          "r": "State the conclusion.",
          "m": "AG"
+        },
+        {
+         "f": "[[plot 0 3 -2 8 | fn x^3-6x+5.5 | pt 1,0.5 ne (1, 0.5) | pt 1.5,-0.125 s | pt 2,1.5 se (2, 1.5)]]",
+         "c": "Both ends of the interval are above the x-axis, but the graph goes below it between them."
         }
        ],
        "ans": "$f(1.5) < 0$, so there are at least two zeros"
@@ -4127,6 +4319,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -6 6 | fn x^3/3-2x | pt -3,-3 w (−3, −3) | pt 3,3 e (3, 3) | guide -3,-3 3,3]]",
+       "c": "An example. A half turn about the origin leaves the graph unchanged."
+      },
+      {
        "w": "$f(-x) = -f(x)$ is the definition of an odd function",
        "r": "Compare $y = x^3$, where $f(-2) = -8 = -f(2)$."
       },
@@ -4169,6 +4365,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 3 -2 14 | fn x^4-3x^2+7]]",
+       "c": "The graph is its own reflection in the y-axis."
+      },
       {
        "w": "$(-x)^4 - 3(-x)^2 + 7$",
        "r": "Substitute $-x$ for $x$."
@@ -4256,6 +4456,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -11 11 | fn x^3/9+5x/3 | pt 3,8 nw (3, 8) | pt -3,-8 se (−3, −8) | pt 0,0 se]]",
+       "c": "An example of an odd function with f(3) = 8."
+      },
+      {
        "w": "$f(-3) = -f(3) = -8$",
        "r": "Use the definition $f(-x) = -f(x)$."
       },
@@ -4291,6 +4495,10 @@ window.UNITS.a2={
          "w": "$= -(2x^3 - 5x) = -f(x)$, so $f$ is odd",
          "r": "Every sign changed, so take out $-1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -8 8 | fn 2x^3-5x]]",
+         "c": "The graph has rotational symmetry about the origin."
         }
        ],
        "ans": "Odd"
@@ -4309,6 +4517,10 @@ window.UNITS.a2={
          "w": "$g(-x) \\ne g(x)$ and $g(-x) \\ne -g(x)$, so $g$ is neither",
          "r": "Only one of the three signs changed.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -4 10 | fn x^4+x^2-3x]]",
+         "c": "The graph has neither kind of symmetry."
         }
        ],
        "ans": "Neither"
@@ -4434,6 +4646,10 @@ window.UNITS.a2={
          "w": "The zeros are $0$ and the opposite pair $\\pm\\sqrt3$",
          "r": "For an odd function, if $P(r) = 0$ then $P(-r) = -P(r) = 0$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 3 -8 8 | fn -2x^3+6x | pt -1.732,0 ne −√3 | pt 0,0 se | pt 1.732,0 ne √3]]",
+         "c": "The zeros −√3 and √3 are the same distance from the origin."
         }
        ],
        "ans": "$x = 0$, $\\pm\\sqrt3$"
@@ -4505,6 +4721,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -6 10 | fn -0.3x^4+2.4x^2+0.8x+1 | pt 2.079,7.432 n global | pt -1.911,4.235 n local]]",
+       "c": "The higher peak is the global maximum. The other peak is only a local maximum."
+      },
+      {
        "w": "Local: higher than the points **near** it",
        "r": "There can be several local maxima on one graph."
       },
@@ -4543,6 +4763,10 @@ window.UNITS.a2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 3 -5 5 | fn x^5-5x^3+4x]]",
+       "c": "This graph of degree 5 has 4 turning points."
+      },
       {
        "w": "Degree $n$: at most $n - 1$ turning points",
        "r": "Compare: a line has $0$, a parabola has $1$, and a cubic has at most $2$."
@@ -4583,6 +4807,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 4 -5 10 | fn x^3-3x | pt -1,2 n (−1, 2)]]",
+       "c": "Further to the right, the graph goes higher than 2."
+      },
+      {
        "w": "$f(x) \\to \\infty$ as $x \\to \\infty$",
        "r": "The degree is odd, so one end goes up without a limit."
       },
@@ -4622,6 +4850,10 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -5 8 | fn x^4-4x^2+x+2]]",
+       "c": "An example of degree 4 with 3 turning points."
+      },
+      {
        "w": "Both ends go up, so the degree is even",
        "r": "Ends that go the same way need an even degree."
       },
@@ -4653,6 +4885,10 @@ window.UNITS.a2={
          "w": "$(0.131, 5.06)$ $(0.131482\\ldots, 5.06460\\ldots)$",
          "r": "Read both coordinates and round to 3 significant figures.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 5 -6 9 | fn x^3-4x^2+x+5 | pt 0.131,5.065 ne (0.131, 5.06) | pt 2.535,-1.879 s (2.54, −1.88)]]",
+         "c": ""
         }
        ],
        "ans": "$(0.131, 5.06)$"
@@ -4709,6 +4945,10 @@ window.UNITS.a2={
          "w": "Maximum at $(2.19, 10.4)$ $(2.18614\\ldots, 10.3928\\ldots)$",
          "r": "Use MAX again and move right.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 4 -8 13 | fn -x^4+2x^3+3x^2-2 | pt -0.686,-1.455 nw | pt 0,-2 s | pt 2.186,10.39 n (2.19, 10.4)]]",
+         "c": "The two turning points on the left are (−0.686, −1.46) and (0, −2)."
         }
        ],
        "ans": "$(-0.686, -1.46)$, $(0, -2)$ and $(2.19, 10.4)$"
@@ -4739,7 +4979,7 @@ window.UNITS.a2={
      "type": "frq",
      "level": "Advanced",
      "title": "Volume of a box",
-     "stem": "A box made from a sheet of card has volume $V(x) = x(24 - 2x)(18 - 2x)$ cm³, where $x$ cm is its height.",
+     "stem": "A box made from a sheet of card has volume $V(x) = x(24 - 2x)(18 - 2x)$ cm³, where $x$ cm is its height.\n\n[[solid box 8 6 2.2 | w 24 − 2x | d 18 − 2x | h x]]",
      "parts": [
       {
        "label": "a",
@@ -4778,6 +5018,10 @@ window.UNITS.a2={
          "w": "$V = 655$ $(654.977\\ldots)$ cm³",
          "r": "The $y$-coordinate is the greatest volume.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | pt 3.394,654.98 n (3.39, 655) | xl x (cm) | yl volume (cm³)]]",
+         "c": ""
         }
        ],
        "ans": "$655$ cm³, with height $3.39$ cm"
@@ -4801,6 +5045,10 @@ window.UNITS.a2={
          "w": "$1.64 \\le x \\le 5.50$",
          "r": "The graph of $V$ is above the line $y = 500$ between these points.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | ha 500 | pt 1.64,500 nw 1.64 | pt 5.5,500 ne 5.50 | xl x (cm) | yl volume (cm³)]]",
+         "c": ""
         }
        ],
        "ans": "$1.64 \\le x \\le 5.50$"
@@ -4842,6 +5090,10 @@ window.UNITS.a2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -3 3 -10 10 | fn -4x^3+5x]]",
+     "c": "An example with leading term −4x³."
+    },
     {
      "w": "The ends go opposite ways, so the degree is odd",
      "r": "Even degrees give ends that go the same way."
@@ -4937,6 +5189,10 @@ window.UNITS.a2={
    ],
    "sol": [
     {
+     "f": "[[plot -4 3 -8 10 | fn -(x+2)(x-1)^2 | pt 1,0 n 1 | pt -2,0 ne −2]]",
+     "c": ""
+    },
+    {
      "w": "$(x - 1)^2 \\ge 0$",
      "r": "The squared factor does not change sign, so the graph touches the axis at $x = 1$."
     },
@@ -4983,6 +5239,10 @@ window.UNITS.a2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 5 -8 12 | fn -0.1x^4+0.133x^3+1.2x^2-0.1x-1]]",
+     "c": "An example of this shape. The higher of the two peaks gives the greatest value."
+    },
     {
      "w": "Both ends go down",
      "r": "So there is a greatest value, and it is at a turning point."
@@ -5170,6 +5430,10 @@ window.UNITS.a2={
    ],
    "sol": [
     {
+     "f": "[[plot -3 3 -6 10 | fn (x-1)(x+2)(x^2+1) | pt -2,0 sw | pt 1,0 se]]",
+     "c": "An example with two real zeros. The other factor, x² + 1, gives a conjugate pair."
+    },
+    {
      "w": "$4 - 2 = 2$",
      "r": "A quartic has four zeros, counting repeats. Two are real and single, so two are left."
     },
@@ -5213,6 +5477,10 @@ window.UNITS.a2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -1 4 -7 6 | fn (5x^3-12x^2-8x+9)/3 | dots 0,3 1,-2 2,-5 3,4]]",
+     "c": "An example through the four points. The sign changes twice between 0 and 3."
+    },
     {
      "w": "$f(0) > 0 > f(1)$",
      "r": "The sign changes, so there is a zero between $0$ and $1$."
@@ -5260,6 +5528,10 @@ window.UNITS.a2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -5 5 -2 8 | line 0,5]]",
+     "c": "The graph is its own reflection in the y-axis."
+    },
     {
      "w": "$f(-x) = 5$",
      "r": "Replace $x$ with $-x$. There is no $x$, so nothing changes."
@@ -5318,6 +5590,10 @@ window.UNITS.a2={
        "w": "$f(0) = (2 - 0)^3(0 + 1) = 8$",
        "r": "The $y$-intercept is where $x = 0$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 4 -12 14 | fn (2-x)^3(x+1) | pt 0,8 ne (0, 8)]]",
+       "c": ""
       }
      ],
      "ans": "Down at both ends, $y$-intercept $8$"
@@ -5360,6 +5636,10 @@ window.UNITS.a2={
        "w": "$b = 3 - 2a = 3 - 6 = -3$",
        "r": "Match the $x$ coefficients.",
        "m": "A1"
+      },
+      {
+       "f": "[[area x² ax 3 | x −2 | x³ ax² 3x ; −2x² −2ax −6]]",
+       "c": ""
       }
      ],
      "ans": "$a = 3$, $b = -3$"
@@ -5383,6 +5663,10 @@ window.UNITS.a2={
      "marks": 3,
      "text": "Expand $(2x - y)^4$.",
      "sol": [
+      {
+       "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]]",
+       "c": "The outlined row gives the coefficients for the power 4."
+      },
       {
        "w": "$n = 4$: $\\; 1, 4, 6, 4, 1$",
        "r": "Write the row of Pascal's triangle, with $a = 2x$ and $b = -y$.",
@@ -5622,6 +5906,10 @@ window.UNITS.a2={
        "w": "$x = -1$, $x = \\tfrac12$ and $x = 2$",
        "r": "Set each factor equal to $0$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 4 -10 10 | fn 2x^3-3x^2-3x+2 | pt -1,0 nw −1 | pt 0.5,0 ne ½ | pt 2,0 se 2]]",
+       "c": ""
       }
      ],
      "ans": "$x = -1$, $\\tfrac12$, $2$"
@@ -5669,6 +5957,10 @@ window.UNITS.a2={
        "w": "$P(x) = 3(x^3 - 6x^2 + 10x - 8) = 3x^3 - 18x^2 + 30x - 24$",
        "r": "Expand the product, then multiply by $3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 6 -30 25 | fn 3x^3-18x^2+30x-24 | pt 4,0 nw 4 | pt 0,-24 e (0, −24)]]",
+       "c": ""
       }
      ],
      "ans": "$P(x) = 3x^3 - 18x^2 + 30x - 24$"
@@ -5747,6 +6039,10 @@ window.UNITS.a2={
        "w": "$(x - 1)^2 = 6$, so $x = 1 \\pm \\sqrt6$",
        "r": "Complete the square in the second factor.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 5 -75 30 | fn x^4-2x^3+4x^2-18x-45 | pt -1.449,0 sw 1 − √6 | pt 3.449,0 nw 1 + √6]]",
+       "c": ""
       }
      ],
      "ans": "$\\pm 3i$ and $1 \\pm \\sqrt6$"
@@ -5789,6 +6085,10 @@ window.UNITS.a2={
        "w": "$y > 0$ when $x + 2 > 0$ and $x \\ne 3$, so $x > -2$, $x \\ne 3$",
        "r": "$(x - 3)^2$ is never negative, and it is $0$ at $x = 3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 5 -4 22 | 1,-4,-3,18 | under x^3-4x^2-3x+18 ; -2 5 | pt -2,0 nw −2 | pt 3,0 s 3 | pt 0,18 ne (0, 18)]]",
+       "c": "The shaded parts are above the x-axis."
       }
      ],
      "ans": "$y = (x + 2)(x - 3)^2$, and $y > 0$ for $x > -2$, $x \\ne 3$"
@@ -5826,6 +6126,10 @@ window.UNITS.a2={
        "w": "$f$ has a zero between $1$ and $2$",
        "r": "This follows from the intermediate value theorem.",
        "m": "AG"
+      },
+      {
+       "f": "[[plot -1 3 -10 14 | fn 2x^3+x-7 | pt 1,-4 e (1, −4) | pt 2,11 w (2, 11)]]",
+       "c": ""
       }
      ],
      "ans": "The sign changes, as required"
@@ -5876,6 +6180,10 @@ window.UNITS.a2={
        "w": "$k = 4$",
        "r": "Add $4$ to both sides.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 4 -24 24 | fn x^3+5x | pt 2,18 w (2, 18) | pt -2,-18 e (−2, −18)]]",
+       "c": ""
       }
      ],
      "ans": "$k = 4$"
@@ -5931,6 +6239,10 @@ window.UNITS.a2={
        "w": "$(1.64, -1.81)$ $(1.64178\\ldots, -1.81184\\ldots)$",
        "r": "Move right to the second minimum.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 4 -7 7 | fn 0.5x^4-3x^2+x+1 | pt -1.812,-5.273 s (−1.81, −5.27) | pt 1.644,-1.812 s (1.64, −1.81)]]",
+       "c": ""
       }
      ],
      "ans": "$(-1.81, -5.27)$ and $(1.64, -1.81)$"
@@ -6048,6 +6360,10 @@ window.UNITS.a2={
        "w": "$-3 < x < -2$ or $2 < x < 3$",
        "r": "Take square roots. Both signs of $x$ are possible.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 4 -10 45 | fn x^4-13x^2+36 | under x^4-13x^2+36 ; -3 -2 | under x^4-13x^2+36 ; 2 3 | pt -3,0 sw −3 | pt -2,0 ne −2 | pt 2,0 nw 2 | pt 3,0 se 3]]",
+       "c": ""
       }
      ],
      "ans": "$-3 < x < -2$ or $2 < x < 3$"
@@ -6146,6 +6462,10 @@ window.UNITS.a2={
        "w": "$\\Delta < 0$, so the only real zero is $x = 3$",
        "r": "The quadratic has no real zeros.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -5 5 -25 20 | fn x^3+0.5x^2-7x-10.5 | pt 3,0 nw 3]]",
+       "c": ""
       }
      ],
      "ans": "One"
@@ -6236,6 +6556,10 @@ window.UNITS.a2={
        "w": "$x = -3$",
        "r": "Set $x + 3$ equal to $0$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 3 -4 4 | grid | arr 0,0 1,2 | arr 0,0 1,-2 | arr 0,0 -3,0 | pt 1,2 e 1 + 2i | pt 1,-2 e 1 − 2i | pt -3,0 n −3 | xl real part | yl imaginary part]]",
+       "c": ""
       }
      ],
      "ans": "$1 - 2i$ and $-3$"
@@ -6270,6 +6594,10 @@ window.UNITS.a2={
        "w": "$4.56$ $(4.56323\\ldots)$ m",
        "r": "Read the $y$-coordinate of the maximum, which is at $t = 2.44097\\ldots$",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 15 0 8 | fn 0.02x^3-0.36x^2+1.4x+3 ; 0 14 | pt 2.461,4.563 n (2.46, 4.56) | xl time t (h) | yl depth (m)]]",
+       "c": ""
       }
      ],
      "ans": "$4.56$ m"
@@ -6311,6 +6639,10 @@ window.UNITS.a2={
        "w": "$t = 7.03$ $(7.02864\\ldots)$ h",
        "r": "Graph $y = 2$ as well, and use G-Solv, then INTSECT.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 15 0 8 | fn 0.02x^3-0.36x^2+1.4x+3 ; 0 14 | ha 2 | pt 7.03,2 ne t = 7.03 | pt 9.56,0.957 n | xl time t (h) | yl depth (m)]]",
+       "c": ""
       }
      ],
      "ans": "$t = 7.03$ h"

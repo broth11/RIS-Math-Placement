@@ -24,6 +24,7 @@ The graph shows $y = f(x)$. How many solutions does $f(x) = 4$ have?
 - Two :: This is true for heights below $4$.
 - None :: The graph reaches the height $4$.
 - Three :: A line meets a parabola at most twice.
+>> [[plot -8 8 -6 6 | grid | -1,2,3 | ha 4 | pt 1,4 n (1, 4)]] || The line y = 4 touches the graph only at the vertex.
 >> Vertex $(1, 4)$ || Read the highest point.
 >> $y = 4$ touches the graph only at $x = 1$ || So there is one solution.
 ?? solve(-x**2+2*x+3-4,x)==[1]
@@ -42,6 +43,7 @@ Which is the complete solution of $x(x + 2) = 6(x + 2)$?
 - $x = 6$ :: Dividing by $x + 2$ loses a solution.
 - $x = 0$ or $x = -2$ :: The right side is not $0$.
 - $x = -6$ or $x = 2$ :: The signs are reversed.
+>> [[plot -4 8 -10 65 | fn x(x+2) | dash 6,12 | pt 6,48 nw (6, 48) | pt -2,0 s (−2, 0)]]
 >> $x(x + 2) - 6(x + 2) = 0$ || Subtract $6(x + 2)$ from both sides.
 >> $(x + 2)(x - 6) = 0$ || Take out the common bracket.
 >> $x = -2$ or $x = 6$ || Set each factor equal to $0$.
@@ -52,6 +54,7 @@ Completing the square turns $x^2 - 2x - 8 = 0$ into which equation?
 - $(x - 1)^2 = 8$ :: The $1$ must be added on the right too.
 - $(x - 2)^2 = 12$ :: Halve $-2$ first.
 - $(x + 1)^2 = 9$ :: Half of $-2$ is $-1$.
+>> [[area x −1 | x −1 | x² −x ; −x 1]]
 >> $x^2 - 2x + 1 = 8 + 1$ || Halve $-2$ and square it.
 >> $(x - 1)^2 = 9$ || Write the left side as a square.
 ?? expand((x-1)**2-9)==x**2-2*x-8
@@ -101,6 +104,7 @@ The graph shows $y = f(x)$.
 (b) [2] For which values of $k$ does $f(x) = k$ have no solution?
 >> The least value of $f$ is $-4.5$ || The line $y = k$ must be below the vertex. || M1
 >> $k < -4.5$ || At $k = -4.5$ there is one solution. || A1
+>> [[plot -8 8 -6 6 | grid | 0.5,2,-2.5 | pt -5,0 sw (−5, 0) | pt 1,0 se (1, 0) | pt -2,-4.5 s (−2, −4.5)]]
 = $k < -4.5$
 ?? True
 @@frq 4 | On-level | Square roots
@@ -119,6 +123,7 @@ Solve each equation by factoring.
 (a) [2] $x^2 + 6x = 27$
 >> $x^2 + 6x - 27 = 0$, so $(x + 9)(x - 3) = 0$ || Make one side $0$. $9 \times (-3) = -27$ and $9 - 3 = 6$. || M1
 >> $x = -9$ or $x = 3$ || Set each factor equal to $0$. || A1
+>> [[plot -11 5 -40 12 | fn x^2+6x-27 | pt -9,0 ne (−9, 0) | pt 3,0 nw (3, 0)]]
 = $x = -9$ or $x = 3$
 ?? set(solve(x**2+6*x-27,x))=={-9,3}
 (b) [3] $4x^2 - 12x + 5 = 0$
@@ -129,6 +134,7 @@ Solve each equation by factoring.
 ?? set(solve(4*x**2-12*x+5,x))=={R(5,2),R(1,2)}
 @@frq 6 | On-level | Complete the square
 (a) [4] Solve $x^2 + 12x + 8 = 0$ by completing the square.
+>> [[area x 6 | x 6 | x² 6x ; 6x 36]]
 >> $x^2 + 12x = -8$ || Subtract $8$ from both sides. || M1
 >> $x^2 + 12x + 36 = -8 + 36$ || Halve $12$ and square it. Add $36$ to both sides. || M1
 >> $(x + 6)^2 = 28$ || Write the left side as a square. || A1
@@ -147,10 +153,14 @@ Solve each equation by factoring.
 >> G-Solv, then ROOT || The roots are the $x$-intercepts. || M1
 >> $x = -1.69 \; (-1.6930\ldots)$ || Read the first root. || A1
 >> $x = 0.443 \; (0.44300\ldots)$ || Move right to the second root. || A1
+>> [[plot -3 2 -6 6 | fn 4x^2+5x-3 | pt 0.443,0 se 0.443 | pt -1.693,0 sw −1.69]]
 = $x = 0.443$ or $x = -1.69$
 ?? near(solve(4*x**2+5*x-3,x),[0.443,-1.69])
 @@frq 8 | On-level | A sports field
 A field is $80$ m by $50$ m. A path of equal width $x$ m is built all around the outside. The total area of the field and path is $4600$ m$^2$.
+
+[[geo auto 280 190 | poly 0,0 90,0 90,60 0,60 | part 5,5 85,5 85,55 5,55 | side 5,5 85,5 80 m | side 85,5 85,55 50 m | name 45,2.5 x | name 45,30 field]]
+
 (a) [2] Write an equation for $x$ in the form $ax^2 + bx + c = 0$.
 >> $(80 + 2x)(50 + 2x) = 4600$ || The path adds $x$ at both ends of each side. || M1
 >> $4x^2 + 260x - 600 = 0$ || Expand to $4x^2 + 260x + 4000$, then subtract $4600$. $x^2 + 65x - 150 = 0$ is also correct. || A1
@@ -184,6 +194,7 @@ Consider $x^2 - 6x + k = 0$.
 >> $b^2 - 4ac = (-6)^2 - 4(1)(k) = 36 - 4k$ || Find the discriminant. || M1
 >> Two solutions if $36 - 4k > 0$, so $k < 9$ || Solve for $k$. Reverse the symbol when you divide by $-4$. || A1
 >> One if $k = 9$, and none if $k > 9$ || The discriminant is $0$, then negative. || A1
+>> [[plot -1 7 -6 10 | fn x^2-6x+5 | fd x^2-6x+9 | fd x^2-6x+13 | tag 3,-4 s k = 5 | tag 3,0 n k = 9 | tag 3,4 n k = 13]]
 = Two for $k < 9$, one for $k = 9$, none for $k > 9$
 ?? discriminant(x**2-6*x+9,x)==0
 (d) [2] Show that the two solutions always add to $6$.
@@ -193,7 +204,11 @@ Consider $x^2 - 6x + k = 0$.
 ?? expand(sum(solve(x**2-6*x+2,x)))==6
 @@frq 3,5,8 | Multistage | A garden by a wall
 A gardener has $28$ m of fence for three sides of a rectangular garden. The fourth side is a wall. The two sides that meet the wall are each $x$ m long.
+
+[[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x]]
+
 (a) [2] Show that the area is $A = 28x - 2x^2$.
+>> [[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x | side 14,0 0,0 28 − 2x]] || The third side uses the rest of the fence.
 >> The third side is $28 - 2x$ || Two sides of $x$ m use $2x$ m of fence. || M1
 >> $A = x(28 - 2x) = 28x - 2x^2$ || Area is length times width. || A1
 = $A = 28x - 2x^2$ (AG)
@@ -208,6 +223,7 @@ A gardener has $28$ m of fence for three sides of a rectangular garden. The four
 >> $x = \dfrac{5 + 9}{2} = 7$ || The two values have the same area, so the axis of symmetry is halfway between them. || M1
 >> $A = 28(7) - 2(7)^2 = 196 - 98$ || Substitute $x = 7$. || M1
 >> $98$ m$^2$ || The graph opens downward, so the vertex is a maximum. || A1
+>> [[plot 0 16 0 120 | fn 28x-2x^2 ; 0 14 | ha 90 | pt 5,90 nw (5, 90) | pt 9,90 ne (9, 90) | pt 7,98 n (7, 98) | xl x (m) | yl area (m²)]]
 = $98$ m$^2$
 ?? 28*7-2*49==98
 (d) [2] Can the area be $100$ m$^2$? Use the discriminant.

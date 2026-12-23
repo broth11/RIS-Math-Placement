@@ -4,6 +4,7 @@ A calculator shows that $y = f(x)$ and $y = 5$ meet at $x = -1.2$ and $x = 4.7$.
 - $f(x) = 0$ :: That needs the graph of $f$ to meet the $x$-axis.
 - $f(5) = x$ :: The $5$ is an output here, not an input.
 - $f(x) > 5$ :: The meeting points give equality only.
+>> [[plot -4 7 -6 12 | fn 0.8(x+1.2)(x-4.7)+5 | dash 0,5 | pt -1.2,5 sw −1.2 | pt 4.7,5 se 4.7]] || An example. The graphs meet where f(x) = 5.
 >> $y = f(x)$ and $y = 5$ meet, so $f(x) = 5$ || At a meeting point both graphs have the same height.
 >> $f(-1.2) = 5$ and $f(4.7) = 5$ || The $x$-coordinates are the solutions of this equation.
 @@mcq 2 | Common mistake
@@ -12,6 +13,7 @@ Which is the complete solution of $x(x - 3) = 2(x - 3)$?
 - $x = 2$ :: Dividing by $x - 3$ loses the solution $x = 3$.
 - $x = 0$ or $x = 3$ :: The right side is not $0$.
 - $x = -3$ or $x = -2$ :: $x - 3 = 0$ gives $x = 3$.
+>> [[plot -2 5 -6 9 | fn x(x-3) | dash 2,-6 | pt 2,-2 e x = 2 | pt 3,0 se x = 3]] || The graphs of y = x(x − 3) and y = 2(x − 3) meet twice.
 >> $x(x - 3) - 2(x - 3) = 0$ || Subtract $2(x - 3)$ from both sides. Do not divide by $x - 3$, because it could be $0$.
 >> $(x - 3)(x - 2) = 0$ || Take out the common factor $x - 3$.
 >> $x = 3$ or $x = 2$ || Set each factor equal to $0$.
@@ -22,6 +24,7 @@ Which inequality has the solution $x \le -1$ or $x \ge 6$?
 - $x^2 - 5x - 6 \le 0$ :: This gives the values between the roots.
 - $x^2 + 5x - 6 \ge 0$ :: This has the roots $-6$ and $1$.
 - $-x^2 + 5x + 6 \ge 0$ :: A negative leading coefficient makes this true between the roots.
+>> [[plot -4 9 -15 12 | fn x^2-5x-6 | under x^2-5x-6 ; -4 -1 | under x^2-5x-6 ; 6 9 | pt -1,0 sw −1 | pt 6,0 se 6]]
 >> Roots $x = -1$ and $x = 6$, so the factors are $(x + 1)(x - 6)$ || Work backward from the ends of the solution.
 >> $(x + 1)(x - 6) = x^2 - 6x + x - 6 = x^2 - 5x - 6$ || Expand the brackets and combine like terms.
 >> $x^2 - 5x - 6 \ge 0$ || This parabola opens upward, so it is on or above the axis **outside** the roots. That matches the given solution.
@@ -32,6 +35,7 @@ The graph of $y = x^2$ has been transformed. The new parabola has the vertex $(2
 - $y = 4(x - 2)^2 - 3$ :: The graph goes down from the vertex, so $a$ is negative.
 - $y = -4(x + 2)^2 - 3$ :: The vertex would be at $x = -2$.
 - $y = -7(x - 2)^2 - 3$ :: At $x = 3$ this gives $-10$.
+>> [[plot -1 5 -12 2 | fn -4(x-2)^2-3 | grid | pt 2,-3 n (2, −3) | pt 3,-7 e (3, −7)]]
 >> $y = a(x - 2)^2 - 3$ || Use $y = a(x - h)^2 + k$ with the vertex $(2, -3)$.
 >> $-7 = a(3 - 2)^2 - 3$ || Substitute the point $(3, -7)$.
 >> $a = -4$, so $y = -4(x - 2)^2 - 3$ || Add $3$ to both sides.
@@ -42,6 +46,7 @@ A quadratic is $f(x) = (x - 5)^2 + m$. For which $m$ does $f(x) = 0$ have two re
 - $m > 0$ :: Then the graph stays above the axis.
 - $m = 0$ :: Then there is one repeated solution.
 - $m < 5$ :: Compare the height of the vertex with $0$, not with $5$.
+>> [[plot 0 10 -6 9 | fn (x-5)^2-4 | fd (x-5)^2+3 | pt 3,0 sw | pt 7,0 se]] || The vertex must be below the x-axis. The solid graph has m = −4 and the dashed graph has m = 3.
 >> $(x - 5)^2 + m = 0$, so $(x - 5)^2 = -m$ || Subtract $m$ from both sides.
 >> $x = 5 \pm \sqrt{-m}$ || There are two real solutions only if the number under the root is positive.
 >> $-m > 0$, so $m < 0$ || Multiply by $-1$ and reverse the inequality.
@@ -88,6 +93,7 @@ You want the greatest value of a quadratic $A(x)$ on a domain $p \le x \le q$. W
 - Whether $A(0)$ is positive :: This does not affect where the greatest value is.
 - Whether the roots are integers :: Roots do not have to be integers.
 - Nothing, because the vertex always gives the greatest value :: This is false for an upward parabola, or when the vertex is outside the domain.
+>> [[plot 0 9 0 11 | fd -0.4(x-6)^2+9 | fn -0.4(x-6)^2+9 ; 2 4 | va 2 | va 4 | tag 2,0 ne p | tag 4,0 ne q | noxt | noyt]] || Here the vertex is outside the domain, so the greatest value is at an endpoint.
 >> $x = -\dfrac{b}{2a}$ || Find the $x$-coordinate of the vertex.
 >> Is $p \le -\dfrac{b}{2a} \le q$? || If yes, and the parabola opens downward, the greatest value is at the vertex.
 >> If not, compare $A(p)$ and $A(q)$ || The greatest value is then at an endpoint.
@@ -100,6 +106,7 @@ Use a graphing calculator. Let $f(x) = 0.4x^2 - 1.5x - 3$.
 # Method 2: Quadratic formula
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{1.5 \pm \sqrt{(-1.5)^2 - 4(0.4)(-3)}}{2(0.4)}$ || Substitute $a = 0.4$, $b = -1.5$ and $c = -3$. || M1
 >> $x = \dfrac{1.5 \pm \sqrt{7.05}}{0.8}$, so $x = -1.44$ or $x = 5.19$ || Work out $2.25 + 4.8 = 7.05$, then evaluate both values. || A1
+>> [[plot -4 8 -6 9 | fn 0.4x^2-1.5x-3 | pt -1.443,0 sw −1.44 | pt 5.193,0 se 5.19]]
 = $x = -1.44$ or $x = 5.19$
 ?? near(solve(R(4,10)*x**2-R(3,2)*x-3,x),[-1.44,5.19])
 (b) [2] Solve $f(x) = 2x - 7$ to 3 significant figures.
@@ -110,6 +117,7 @@ Use a graphing calculator. Let $f(x) = 0.4x^2 - 1.5x - 3$.
 >> $0.4x^2 - 3.5x + 4 = 0$ || Subtract $2x$ and add $7$ on both sides. || M1
 >> $x = \dfrac{3.5 \pm \sqrt{(-3.5)^2 - 4(0.4)(4)}}{2(0.4)} = \dfrac{3.5 \pm \sqrt{5.85}}{0.8}$ || Substitute $a = 0.4$, $b = -3.5$ and $c = 4$.
 >> $x = 1.35$ or $x = 7.40$ || Evaluate both values. || A1
+>> [[plot -3 10 -9 14 | fn 0.4x^2-1.5x-3 | dash 2,-7 | pt 1.35,-4.296 s x = 1.35 | pt 7.4,7.805 nw x = 7.40]]
 = $x = 1.35$ or $x = 7.40$
 ?? near(solve(R(4,10)*x**2-R(7,2)*x+4,x),[1.35,7.40])
 @@frq 2 | On-level | Factor first
@@ -147,6 +155,7 @@ Let $f(x) = 4x^2 - 24x + 41$.
 >> $h = -\dfrac{b}{2a} = -\dfrac{-24}{2(4)} = 3$ || Substitute $a = 4$ and $b = -24$. || M1
 >> $k = f(3) = 4(9) - 24(3) + 41 = 36 - 72 + 41 = 5$ || Substitute $x = 3$. || A1
 >> $f(x) = 4(x - 3)^2 + 5$ || Write $a(x - h)^2 + k$. || A1
+>> [[plot -1 7 -2 22 | fn 4(x-3)^2+5 | pt 3,5 s (3, 5)]]
 = $4(x - 3)^2 + 5$
 ?? expand(4*(x-3)**2+5)==4*x**2-24*x+41
 (b) [2] Find the greatest value of $\dfrac{10}{f(x)}$.
@@ -172,6 +181,7 @@ The function $g(x) = \sqrt{10 + 3x - x^2}$ gives real values only when the expre
 >> Roots $x = -2$ and $x = 5$ || Set each factor equal to $0$. || A1
 >> $-2 \le x \le 5$ || The parabola opens upward, so it is on or below the axis between the roots. || A1
 !> Interval notation, $[-2, 5]$, is also accepted.
+>> [[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]] || The expression under the root is not negative between −2 and 5.
 = $-2 \le x \le 5$
 ?? solveset(10+3*x-x**2>=0,x,S.Reals)==Interval(-2,5)
 @@frq 6 | Advanced | Always positive
@@ -193,6 +203,7 @@ The graph of $f(x) = x^2 - 4$ is changed to $g(x) = -f(x + 1)$.
 (a) [2] Describe the two transformations.
 >> Shift left $1$ || $x$ is replaced by $x + 1 = x - (-1)$, which moves the graph in the negative $x$-direction. || A1
 >> Reflection in the $x$-axis || The minus sign is outside the function, so every output changes sign. || A1
+>> [[plot -5 5 -6 6 | grid | fd x^2-4 | fn -(x+1)^2+4]] || The dashed graph is f and the solid graph is g.
 = Left $1$, and a reflection in the $x$-axis
 ?? True
 (b) [3] Find the vertex and the $x$-intercepts of $g$.
@@ -204,6 +215,7 @@ The graph of $f(x) = x^2 - 4$ is changed to $g(x) = -f(x + 1)$.
 >> $g(x) = -\big((x + 1)^2 - 4\big) = -(x + 1)^2 + 4$ || Substitute $x + 1$ into $f$, then multiply by $-1$. || M1
 >> Vertex $(-1, 4)$ || Compare with $a(x - h)^2 + k$. || A1
 >> $(x + 1)^2 = 4$, so $x + 1 = \pm 2$ and $x = -3$ or $x = 1$ || Set $g(x) = 0$ and solve. || A1
+>> [[plot -5 5 -6 6 | fn -(x+1)^2+4 | grid | pt -1,4 n (−1, 4) | pt -3,0 nw −3 | pt 1,0 ne 1]]
 = Vertex $(-1, 4)$, intercepts $x = -3$ and $x = 1$
 ?? set(solve(-((x+1)**2-4),x))=={-3,1} and maximum(-((x+1)**2-4),x)==4
 @@frq 8 | On-level | The widest gap
@@ -217,19 +229,27 @@ The graph of $f(x) = x^2 - 4$ is changed to $g(x) = -f(x + 1)$.
 # Method 2: Graphing calculator
 >> $y = -2x^2 + 6x$ for $0 \le x \le 3$ || Graph the distance and use G-Solv, then MAX. || M1
 >> Greatest distance $4.5$ || Read the $y$-coordinate of $(1.5, 4.5)$. || A1
+>> [[plot -1 5 -6 8 | fn 5-x^2 | fn x^2-6x+5 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]
 = $4.5$
 ?? maximum(5-x**2-(x**2-6*x+5),x)==R(9,2)
 @@frq 9 | On-level | Largest rectangle
 A rectangle has its base on the $x$-axis and its two upper corners on $y = 6 - 0.5x^2$.
+
+[[plot -4.5 4.5 -1 8 | -0.5,0,6 | box -2.6 2.6 2.62 | pt 2.6,0 s x]]
+
 () [4] Find the greatest possible area.
 >> Width $= 2x$ and height $= 6 - 0.5x^2$ || The curve is symmetric about the $y$-axis. Let the right side be at $x$. || M1
 >> $A(x) = 2x(6 - 0.5x^2) = 12x - x^3$ || Multiply width by height, then expand. || A1
 >> $y = 12x - x^3$ for $0 < x < \sqrt{12}$ || Graph the area where both dimensions are positive, and use G-Solv, then MAX. || M1
 >> Greatest area $16$, at $x = 2$ || Read the maximum point $(2, 16)$. Check: $12(2) - 2^3 = 16$. || A1
+>> [[plot 0 4 0 20 | fn 2x(6-0.5x^2) ; 0 3.464 | pt 2,16 n (2, 16) | xl x | yl area A(x)]]
 = $16$
 ?? diff(12*x-x**3,x).subs(x,2)==0 and (12*x-x**3).subs(x,2)==16
 @@frq 10 | On-level | Two trains
 Two trains leave the same station at the same time. One travels north at $x$ km/h, and the other travels east $20$ km/h faster. After $2$ hours they are $200$ km apart.
+
+[[geo auto 250 170 | poly 0,0 8,0 0,6 | rt 0,0 0,6 8,0 | side 8,0 0,0 2(x + 20) | side 0,6 8,0 200 km | side 0,0 0,6 2x | tag 0,0 sw station]]
+
 (a) [3] Show that $x^2 + 20x - 4800 = 0$.
 >> Distances $2x$ and $2(x + 20)$ || Distance is speed times time, and the time is $2$ hours.
 >> $(2x)^2 + \big(2(x + 20)\big)^2 = 200^2$ || North and east are perpendicular, so use the Pythagorean theorem. || M1
@@ -250,6 +270,9 @@ Two trains leave the same station at the same time. One travels north at $x$ km/
 ?? set(solve(x**2+20*x-4800,x))=={60,-80}
 @@frq 11 | On-level | Handshakes
 In a group, each person shakes hands once with every other person. For $1, 2, 3, 4, 5$ people there are $0, 1, 3, 6, 10$ handshakes.
+
+[[geo auto 170 160 | seg -1.763,-2.427 1.763,-2.427 | seg -1.763,-2.427 2.853,0.927 | seg -1.763,-2.427 0,3 | seg -1.763,-2.427 -2.853,0.927 | seg 1.763,-2.427 2.853,0.927 | seg 1.763,-2.427 0,3 | seg 1.763,-2.427 -2.853,0.927 | seg 2.853,0.927 0,3 | seg 2.853,0.927 -2.853,0.927 | seg 0,3 -2.853,0.927 | dot -1.763,-2.427 | dot 1.763,-2.427 | dot 2.853,0.927 | dot 0,3 | dot -2.853,0.927]]
+
 (a) [2] Use differences to explain why the model is quadratic.
 >> $1 - 0, \; 3 - 1, \; 6 - 3, \; 10 - 6$ gives $1, 2, 3, 4$ || Subtract neighboring values. The number of people goes up by $1$. || M1
 >> $2 - 1, \; 3 - 2, \; 4 - 3$ gives $1, 1, 1$ || Subtract again. Constant second differences mean a quadratic model. || R1
@@ -292,6 +315,7 @@ Let $z = 1 + ki$ and $w = 4 - 2i$, where $k$ is real.
 (b) [2] Find $k$ if $zw$ is real, and find $zw$ in that case.
 >> $4k - 2 = 0$, so $k = \tfrac12$ || A number is real when its imaginary part is $0$. || M1
 >> $zw = 4 + 2\left(\tfrac12\right) = 5$ || Substitute $k = \tfrac12$ into the real part. || A1
+>> [[plot -2 7 -3 3 | grid | arr 0,0 5,0 | pt 5,0 n zw = 5 | xl real part | yl imaginary part]] || A real number lies on the horizontal axis.
 = $k = \tfrac12$, $zw = 5$
 ?? expand((1+I/2)*(4-2*I))==5
 @@frq 14 | On-level | Quotient and modulus
@@ -300,6 +324,7 @@ Let $z = \dfrac{10}{3 - 4i}$.
 >> $z = \dfrac{10}{3 - 4i} \times \dfrac{3 + 4i}{3 + 4i}$ || Multiply the top and bottom by the conjugate of the denominator. || M1
 >> $z = \dfrac{30 + 40i}{9 - 16i^2} = \dfrac{30 + 40i}{25}$ || Expand, and use $-16i^2 = 16$. || A1
 >> $z = \tfrac65 + \tfrac85 i$ || Divide both parts by $25$ and simplify the fractions. || A1
+>> [[plot -1 4 -1 3 | grid | arr 0,0 1.2,1.6 | pt 1.2,1.6 e 6/5 + 8/5 i | xl real part | yl imaginary part]]
 = $\tfrac65 + \tfrac85 i$
 ?? simplify(10/(3-4*I)-(R(6,5)+R(8,5)*I))==0
 (b) [2] Find $|z|$.
@@ -323,6 +348,7 @@ Let $z = \dfrac{10}{3 - 4i}$.
 >> $\left(x - \tfrac15\right)^2 = -\tfrac15 + \tfrac{1}{25} = -\tfrac{4}{25}$ || Halve $-\tfrac25$ and square it. Add $\tfrac{1}{25}$ to both sides. || A1
 >> $x - \tfrac15 = \pm\tfrac25 i$ || Take both square roots. || A1
 >> $x = \tfrac15 \pm \tfrac25 i$ || Add $\tfrac15$ to both sides. || A1
+>> [[plot -1.5 2 -1 6 | fn 5x^2-2x+1 | pt 0.2,0.8 s]] || The graph does not meet the x-axis.
 = $x = \tfrac15 \pm \tfrac25 i$
 ?? set(expand(r) for r in solve(5*x**2-2*x+1,x))=={R(1,5)+2*I/5,R(1,5)-2*I/5}
 @@frq 16 | On-level | From root to equation
@@ -332,10 +358,14 @@ Let $z = \dfrac{10}{3 - 4i}$.
 >> $-16 = a(3^2 - 10(3) + 29)$ || Substitute the point $(3, -16)$. || M1
 >> $8a = -16$, so $a = -2$ || Work out $9 - 30 + 29 = 8$. || A1
 >> $y = -2x^2 + 20x - 58$ || Multiply each term by $-2$. || A1
+>> [[plot 0 10 -24 2 | fn -2(x-5)^2-8 | pt 5,-8 n (5, −8) | pt 3,-16 w (3, −16)]]
 = $y = -2x^2 + 20x - 58$
 ?? (-2*x**2+20*x-58).subs(x,3)==-16 and set(solve(-2*x**2+20*x-58,x))=={5+2*I,5-2*I}
 @@frq 1,5,7 | Multistage | A bridge arch
 The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$ are in meters and the road is at $y = 0$.
+
+[[plot 0 44 0 24 | fn -0.05(x-20)^2+20 ; 0 40 | xl x (m) | yl height y (m)]]
+
 (a) [2] Describe how $y = -0.05x^2$ is moved to give this graph.
 >> Right $20$ || $x$ is replaced by $x - 20$. || A1
 >> Up $20$ || $20$ is added to the output. The vertex moves from $(0, 0)$ to $(20, 20)$. || A1
@@ -350,6 +380,7 @@ The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$
 >> $-0.05(x - 20)^2 + 20 \ge 15$ || "At least $15$ m" means $y \ge 15$. || M1
 >> $-0.05(x - 20)^2 \ge -5$, so $(x - 20)^2 \le 100$ || Subtract $20$. Then divide by $-0.05$, which reverses the inequality. || A1
 >> $-10 \le x - 20 \le 10$, so $10 \le x \le 30$ || A square is at most $100$ when the number is from $-10$ to $10$. Then add $20$. || A1
+>> [[plot 0 44 0 24 | fn -0.05(x-20)^2+20 ; 0 40 | ha 15 | pt 10,15 nw 10 | pt 30,15 ne 30 | xl x (m) | yl height y (m)]]
 = $10 \le x \le 30$
 ?? solveset(-R(1,20)*(x-20)**2+20>=15,x,S.Reals)==Interval(10,30)
 (d) [2] A second arch has half the width and the same height. Write its equation, if it also starts at $x = 0$.
@@ -360,6 +391,7 @@ The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$
 >> $y = a(x - 10)^2 + 20$ and $0 = a(0 - 10)^2 + 20$ || The new arch goes from $0$ to $20$, so its vertex is $(10, 20)$. It passes through $(0, 0)$. || M1
 >> $100a = -20$, so $a = -0.2$ and $y = -0.2(x - 10)^2 + 20$ || Solve for $a$. || A1
 !> The two forms are equal, because $(2x - 20)^2 = 4(x - 10)^2$ and $-0.05 \times 4 = -0.2$.
+>> [[plot 0 44 0 24 | fd -0.05(x-20)^2+20 ; 0 40 | fn -0.2(x-10)^2+20 ; 0 20 | pt 10,20 n (10, 20) | xl x (m) | yl height y (m)]]
 = $y = -0.05(2x - 20)^2 + 20$, which is $y = -0.2(x - 10)^2 + 20$
 ?? set(solve(-R(1,20)*(2*x-20)**2+20,x))=={0,20} and expand(-R(1,20)*(2*x-20)**2-(-R(1,5)*(x-10)**2))==0
 @@frq 3,4,6 | Multistage | One parameter
@@ -396,10 +428,14 @@ Let $f(x) = x^2 - 6x + c$, where $c$ is real.
 >> $x = 3 - 2 = 1$ and $x = 3 + 2 = 5$ || The axis of symmetry is $x = 3$. The solutions are $4$ apart, so each is $2$ from the axis. || M1
 >> $(x - 1)(x - 5) = x^2 - 6x + 5$ || Multiply the factors. || A1
 >> $c = 5$ || Compare with $x^2 - 6x + c$. || A1
+>> [[plot -1 7 -6 8 | fn x^2-6x+5 | pt 1,0 sw 1 | pt 5,0 se 5]] || With c = 5 the solutions are 1 and 5, which differ by 4.
 = $c = 5$
 ?? set(solve(x**2-6*x+5,x))=={1,5}
 @@frq 8,9,10 | Multistage | A greenhouse
 The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.
+
+[[plot -4 4 -1 10 | -1,0,9 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]
+
 (a) [2] Find the width of the floor.
 >> $9 - x^2 = 0$, so $x^2 = 9$ and $x = \pm 3$ || The roof meets the floor where $y = 0$. || M1
 >> $3 - (-3) = 6$ m || Subtract the left end from the right end. || A1
@@ -415,12 +451,14 @@ The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are i
 >> $A(x) = 2x(9 - x^2) = 18x - 2x^3$ || Width $2x$ times height $9 - x^2$. || M1
 >> Greatest area $20.8 \; (20.7846\ldots)$ m² || Graph $y = 18x - 2x^3$ for $0 < x < 3$ and use G-Solv, then MAX. || A1
 >> Width $= 2 \times 1.73205\ldots = 3.46$ m || The maximum is at $x = 1.73205\ldots$, which is half of the width. || A1
+>> [[plot 0 3.5 0 25 | fn 18x-2x^3 ; 0 3 | pt 1.732,20.78 n (1.73, 20.8) | xl x | yl area (m²)]]
 = $20.8$ m², with width $3.46$ m
 ?? near(2*sqrt(3)*6,20.8) and near(2*sqrt(3),3.46)
 (d) [3] A pipe follows $y = 2x + 1$ inside the greenhouse. Find the greatest vertical distance from the pipe to the roof for $0 \le x \le 2$.
 >> $d(x) = (9 - x^2) - (2x + 1) = -x^2 - 2x + 8$ || The roof is above the pipe. Subtract the pipe in brackets. || M1
 >> $x = -\dfrac{b}{2a} = -\dfrac{-2}{2(-1)} = -1$ || Find the vertex. It is outside the domain $0 \le x \le 2$, so check the endpoints. || A1
 >> $d(0) = 8$ and $d(2) = -4 - 4 + 8 = 0$, so the greatest distance is $8$ m || Compare the endpoints. || A1
+>> [[plot -4 4 -1 10 | -1,0,9 | dash 2,1 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]
 = $8$ m, at $x = 0$
 ?? [(8-2*x-x**2).subs(x,i) for i in (0,2)]==[8,0]
 @@frq 13,14,15,16 | Multistage | A conjugate pair
@@ -434,6 +472,7 @@ The equation $x^2 - 4x + 20 = 0$ has the roots $z$ and $\overline{z}$, where $z$
 >> $x^2 - 4x + 4 = -20 + 4$ || Subtract $20$, then add $(-2)^2 = 4$ to both sides. || M1
 >> $(x - 2)^2 = -16$ || Write the left side as a square. || A1
 >> $x = 2 \pm 4i$, so $z = 2 + 4i$ || Take both square roots, then choose the positive imaginary part. || A1
+>> [[plot -2 5 -5 5 | grid | arr 0,0 2,4 | arr 0,0 2,-4 | pt 2,4 e z = 2 + 4i | pt 2,-4 e 2 − 4i | xl real part | yl imaginary part]]
 = $z = 2 + 4i$
 ?? set(solve(x**2-4*x+20,x))=={2+4*I,2-4*I}
 (b) [2] Find $|z|$ in simplest form.
@@ -450,5 +489,6 @@ The equation $x^2 - 4x + 20 = 0$ has the roots $z$ and $\overline{z}$, where $z$
 (d) [2] A parabola has the same roots and passes through $(0, 5)$. Find its equation.
 >> $y = a(x^2 - 4x + 20)$ and $5 = a(20)$ || The same roots give the same quadratic times a constant $a$. Substitute $(0, 5)$. || M1
 >> $a = \tfrac14$, so $y = \tfrac14 x^2 - x + 5$ || Divide by $20$, then multiply each term by $\tfrac14$. || A1
+>> [[plot -4 8 -1 16 | fn 0.25x^2-x+5 | pt 0,5 w (0, 5) | pt 2,4 s (2, 4)]]
 = $y = \tfrac14 x^2 - x + 5$
 ?? set(solve(x**2/4-x+5,x))=={2+4*I,2-4*I}

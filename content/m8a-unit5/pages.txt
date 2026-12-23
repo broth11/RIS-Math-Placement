@@ -16,6 +16,9 @@ What is the range of $\{(-1, 4), (0, 4), (2, 7)\}$?
 >> Outputs: $4, 4, 7$ || Collect the $y$-values and remove repeats.
 @@mcq Common mistake
 A segment runs from $(-2, 1)$ to $(3, 6)$. A student writes the domain as $1 \le x \le 6$. What is wrong?
+
+[[plot -4 5 -1 8 | grid | seg -2,1 3,6 cc | tag -2,1 w (−2, 1) | tag 3,6 e (3, 6)]]
+
 * $1$ to $6$ is the range; the domain is $-2 \le x \le 3$ :: Domain reads along the $x$-axis.
 - The domain is $-2$ and $3$ only :: The segment fills every value between.
 - The domain is all real numbers :: The segment has ends.
@@ -28,6 +31,7 @@ A segment runs from $(-2, 1)$ to $(3, 6)$. A student writes the domain as $1 \le
 (a) [2] State the domain and the range.
 >> Domain $\{-2, 0, 3, 5\}$ || List the $x$-values. || A1
 >> Range $\{-7, -3, 3, 7\}$ || List the $y$-values. || A1
+>> [[plot -4 7 -9 9 | dots -2,7 0,3 3,-3 5,-7]]
 = Domain $\{-2,0,3,5\}$, range $\{-7,-3,3,7\}$
 ?? [-2*x+3 for x in [-2,0,3,5]]==[7,3,-3,-7]
 @@frq On-level | From an equation
@@ -36,6 +40,7 @@ The function is $y = -2x + 5$ with domain $\{-1, 0, 2, 4\}$.
 >> $y(-1) = 7$ and $y(0) = 5$ || Put each input into the rule. || M1
 >> $y(2) = 1$ and $y(4) = -3$ || Do the same for the others. || A1
 >> Range $\{-3, 1, 5, 7\}$ || List the outputs. || A1
+>> [[plot -3 6 -5 9 | dots -1,7 0,5 2,1 4,-3]] || Four inputs give four separate points.
 = $\{-3, 1, 5, 7\}$
 ?? [-2*x+5 for x in [-1,0,2,4]]==[7,5,1,-3]
 @@frq Advanced | Restricted line
@@ -43,6 +48,7 @@ The function is $y = -2x + 5$ with domain $\{-1, 0, 2, 4\}$.
 >> $y(-3) = -3$ || Find the output at the left end. || M1
 >> $y(9) = 5$ || Find the output at the right end. || A1
 >> $-3 \le y \le 5$ || The line increases, so the ends give the range. || R1
+>> [[plot -5 11 -5 7 | grid | seg -3,-3 9,5 cc | tag -3,-3 w (−3, −3) | tag 9,5 n (9, 5)]]
 = $-3 \le y \le 5$
 ?? R(2,3)*(-3)-1==-3 and R(2,3)*9-1==5
 (b) [2] For which $x$ is $y = 1$?
@@ -73,6 +79,7 @@ A student draws a line through the graph of the cost of $n$ movie tickets. What 
 - The line should be curved :: The points are linear.
 - The graph should start at a negative value :: A count cannot be negative.
 - Nothing is wrong :: The line suggests parts of tickets.
+>> [[plot 0 6 0 1000 | dots 0,0 1,160 2,320 3,480 4,640 5,800 | xl tickets n | yl cost (baht)]] || An example with tickets at 160 baht. There is no point at n = 1.5.
 >> Domain: $\{0, 1, 2, \ldots\}$ || The inputs are counts.
 @@frq Basic | Classify
 (a) [2] A rental costs $40x$ baht for $x$ bikes. Is the domain discrete or continuous? Explain.
@@ -91,6 +98,7 @@ A baker sells boxes of $6$ cakes. She has $5$ boxes. Let $y$ be the cakes sold w
 >> $y = 6x$ || Each box holds $6$ cakes. || A1
 >> Domain $\{0, 1, 2, 3, 4, 5\}$ || She sells a whole number of boxes. || A1
 >> Range $\{0, 6, 12, 18, 24, 30\}$ || Apply the rule to each input. || A1
+>> [[plot 0 6 0 34 | dots 0,0 1,6 2,12 3,18 4,24 5,30 | xl boxes x | yl cakes y]]
 = $y = 6x$
 ?? [6*x for x in range(6)]==[0,6,12,18,24,30]
 @@frq Advanced | A tank
@@ -98,6 +106,7 @@ A tank holds $90$ L and drains at $7.5$ L per minute.
 (a) [2] Write the volume $V$ after $t$ minutes and state the domain.
 >> $V = 90 - 7.5t$ || Start at $90$ and subtract the rate times time. || A1
 >> $0 \le t \le 12$ || The tank is empty when $V = 0$. || A1
+>> [[plot 0 14 0 100 | seg 0,90 12,0 cc | xl time t (minutes) | yl volume V (L)]]
 = $V = 90 - 7.5t$, $0 \le t \le 12$
 ?? 90-7.5*12==0
 (b) [2] State the range and say whether the domain is discrete or continuous.
@@ -121,6 +130,7 @@ How does the graph of $g(x) = 4x + 7$ compare with $f(x) = 4x$?
 - It is moved $7$ units down :: Adding raises the graph.
 - It is steeper :: Both slopes are $4$.
 - It is moved $7$ units left :: The change is to the output.
+>> [[plot -5 4 -6 14 | line 4,0 | dash 4,7 | arr 0,0 0,6.7 | tag 0,3.5 e 7]] || Every point moves 7 units up.
 >> $g(x) = f(x) + 7$ || Compare the two rules.
 @@mcq Common mistake
 For $f(x) = 2x + 1$, a student says $f(x + 3) = f(x) + 3$. What is true?
@@ -152,6 +162,7 @@ The function $P(h) = 45h + 20$ gives pay in baht for $h$ hours of work.
 (b) [2] Solve $P(h) = 470$.
 >> $45h + 20 = 470$ || Set the pay equal to $470$. || M1
 >> $h = 10$ || Subtract $20$ and divide by $45$. || A1
+>> [[plot 0 12 0 600 | fn 45x+20 | ha 470 | pt 10,470 nw (10, 470) | xl hours h | yl pay (baht)]]
 = $10$ hours
 ?? 45*10+20==470
 @@frq Advanced | Transform
@@ -159,12 +170,14 @@ Let $f(x) = \dfrac12 x - 3$.
 (a) [2] Write $g(x) = f(x) + 4$ and describe the change in the graph.
 >> $g(x) = \dfrac12 x + 1$ || Add $4$ to the rule. || A1
 >> Shifted up $4$ units || Compare the $y$-intercepts. || A1
+>> [[plot -4 8 -6 5 | grid | line 0.5,-3 | dash 0.5,1 | arr 2,-2 2,1.8]] || Every point moves 4 units up.
 = Up $4$
 ?? R(1,2)*2-3+4==R(1,2)*2+1
 (b) [3] Write $h(x) = f(x - 2)$ and describe the change.
 >> $h(x) = \dfrac12 (x - 2) - 3$ || Replace $x$ with $x - 2$. || M1
 >> $h(x) = \dfrac12 x - 4$ || Multiply out. || A1
 >> Shifted $2$ units right || Every point has the same output $2$ units later. || R1
+>> [[plot -4 10 -7 4 | grid | line 0.5,-3 | dash 0.5,-4 | arr 2,-2 3.9,-2]] || Every point moves 2 units right.
 = $h(x) = \dfrac12 x - 4$
 ?? expand(R(1,2)*(x-2)-3)==R(1,2)*x-4
 
@@ -177,6 +190,7 @@ A linear function has $f(2) = 5$ and $f(8) = 9$.
 >> $m = \dfrac{9 - 5}{8 - 2} = \dfrac23$ || Find the slope from the two points. || M1
 >> $5 = \dfrac23 (2) + b$, so $b = \dfrac{11}{3}$ || Substitute a point. || M1
 >> $f(x) = \dfrac23 x + \dfrac{11}{3}$ || Write the rule. || A1
+>> [[plot -1 10 -1 12 | line 0.667,3.667 | slope 2,5 8,9 | pt 2,5 nw (2, 5) | pt 8,9 nw (8, 9)]]
 = $f(x) = \dfrac23 x + \dfrac{11}{3}$
 ?? R(2,3)*8+R(11,3)==9
 (b) [2] Find $x$ when $f(x) = 17$.
@@ -199,6 +213,7 @@ Plan A pays $100d$ baht after $d$ days. Plan B pays $2^d$ baht on day $d$, added
 (b) [2] On which day does plan B's total first pass plan A's total?
 >> B totals $2^{d+1} - 2$: day $9$ gives $1022 > 900$, day $8$ gives $510 < 800$ || Compare the totals day by day. || M1
 >> Day $9$ || First day with B larger. || A1
+>> [[plot 0 10 0 1200 | dots 1,100 2,200 3,300 4,400 5,500 6,600 7,700 8,800 9,900 10,1000 | open 1,2 2,6 3,14 4,30 5,62 6,126 7,254 8,510 9,1022 | xl day | yl total (baht)]] || Plan A (filled) stays on a line. Plan B (open) curves up and passes it on day 9.
 = Day $9$
 ?? 2**10-2>900 and 2**9-2<800
 
@@ -224,6 +239,7 @@ For $5, 9, 13, \ldots$ a student writes $a_n = 4n + 5$. What is wrong?
 - The difference is $5$ :: The difference is $4$.
 - The rule should use $n^2$ :: The differences are constant.
 - Nothing is wrong :: Test $n = 1$.
+>> [[plot 0 5 0 20 | dots 1,5 2,9 3,13 | open 0,1 | fd 4x+1]] || Going back one step from 5 gives 1, not 5, so the rule is 4n + 1.
 >> $a_n = 5 + 4(n - 1) = 4n + 1$ || Use the first term and difference.
 ?? [4*n+1 for n in (1,2,3)]==[5,9,13]
 @@frq Basic | Next terms
@@ -243,6 +259,7 @@ The sequence is $7, 13, 19, 25, \ldots$
 >> $d = 6$ || Subtract consecutive terms. || A1
 >> $a_n = 7 + 6(n - 1) = 6n + 1$ || Use $a_1 + (n - 1)d$. || M1
 >> $a_{30} = 181$ || Put $n = 30$ into the rule. || A1
+>> [[plot 0 6 0 32 | dots 1,7 2,13 3,19 4,25 | fd 6x+1 | xl n | yl term]] || The terms lie on a line with slope 6.
 = $a_n = 6n + 1$, $181$
 ?? 6*30+1==181
 @@frq Advanced | Find the terms
@@ -251,6 +268,7 @@ An arithmetic sequence has $a_4 = 2$ and $a_{10} = -13$.
 >> $6d = -13 - 2 = -15$ || From term $4$ to term $10$ there are $6$ steps. || M1
 >> $d = -\dfrac52$ || Divide by $6$. || A1
 >> $a_1 = 2 - 3d = \dfrac{19}{2}$ || Step back three times. || A1
+>> [[plot 0 12 -16 12 | dots 1,9.5 2,7 3,4.5 4,2 5,-0.5 6,-3 7,-5.5 8,-8 9,-10.5 10,-13 | pt 4,2 ne (4, 2) | pt 10,-13 ne (10, −13)]] || From term 4 to term 10 there are 6 equal steps.
 = $d = -2.5$, $a_1 = 9.5$
 ?? R(19,2)+3*R(-5,2)==2 and R(19,2)+9*R(-5,2)==-13
 (b) [2] Is $-58$ a term?

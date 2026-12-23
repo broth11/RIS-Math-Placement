@@ -6,13 +6,18 @@ Which side is always the hypotenuse?
 - The side next to angle $\theta$ :: That is the adjacent leg or the hypotenuse.
 - The side opposite angle $\theta$ :: That is the opposite side.
 - The shortest side :: The hypotenuse is the longest.
+>> [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 adjacent | side 8,6 8,0 opposite | side 0,0 8,6 hypotenuse | ang 0,0 8,6 8,0 θ]]
 >> Right angle $\to$ opposite side is the hypotenuse || Identify it first.
 @@mcq Common mistake
 Which ratio is $\tan\theta$?
+
+[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | ang 0,0 8,6 8,0 θ]]
+
 * $\dfrac{\text{opposite}}{\text{adjacent}}$ :: TOA.
 - $\dfrac{\text{opposite}}{\text{hypotenuse}}$ :: That is sine.
 - $\dfrac{\text{adjacent}}{\text{hypotenuse}}$ :: That is cosine.
 - $\dfrac{\text{adjacent}}{\text{opposite}}$ :: This is upside down.
+>> [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 adjacent | side 8,6 8,0 opposite | side 0,0 8,6 hypotenuse | ang 0,0 8,6 8,0 θ]]
 >> SOH CAH TOA || Tangent uses the two legs.
 @@mcq Conclusion
 In a right triangle $\sin\theta = \dfrac35$. What is $\cos\theta$?
@@ -20,12 +25,13 @@ In a right triangle $\sin\theta = \dfrac35$. What is $\cos\theta$?
 - $\dfrac34$ :: That is the tangent.
 - $\dfrac53$ :: A cosine is at most $1$.
 - $\dfrac25$ :: $1 - \tfrac35$ is not the cosine.
+>> [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 4 | side 8,6 8,0 3 | side 0,0 8,6 5 | ang 0,0 8,6 8,0 θ]] || sin θ = 3/5 fits a 3, 4, 5 triangle.
 >> $\sqrt{5^2 - 3^2} = 4$ || Pythagoras for the adjacent side.
 ?? sqrt(25-9)==4
 @@frq Basic | Write the ratios
 The triangle has a right angle at $C$, with $BC = 7$, $AC = 24$ and $AB = 25$.
 
-[[geo -4 30 -4 11 | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | name -1.6,0 A | name 25.4,7.8 B | name 25.6,-1 C | name 12,-2.4 24 | name 26,3 7 | name 10,5 25]]
+[[geo auto 320 150 | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | tag 0,0 w A | tag 24,7 ne B | tag 24,0 se C]]
 (a) [2] Write $\sin A$ and $\cos A$.
 >> $\sin A = \dfrac{7}{25}$ || Opposite over hypotenuse. || A1
 >> $\cos A = \dfrac{24}{25}$ || Adjacent over hypotenuse. || A1
@@ -38,15 +44,20 @@ The triangle has a right angle at $C$, with $BC = 7$, $AC = 24$ and $AB = 25$.
 ?? R(7,24)*R(24,7)==1
 @@frq On-level | A missing side first
 A right triangle has legs $8$ and $15$. Angle $\theta$ is opposite the leg of length $8$.
+
+[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | ang 0,0 15,8 15,0 θ]]
+
 (a) [3] Find the three ratios of $\theta$.
 >> $h = \sqrt{8^2 + 15^2} = 17$ || Use Pythagoras. || M1
 >> $\sin\theta = \dfrac{8}{17}$, $\cos\theta = \dfrac{15}{17}$ || Use the hypotenuse. || A1
 >> $\tan\theta = \dfrac{8}{15}$ || Use the two legs. || A1
+>> [[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | side 0,0 15,8 17 | ang 0,0 15,8 15,0 θ]]
 = $\dfrac{8}{17}$, $\dfrac{15}{17}$, $\dfrac{8}{15}$
 ?? sqrt(64+225)==17
 @@frq Advanced | From one ratio
 $\theta$ is acute and $\cos\theta = \dfrac{2}{3}$.
 (a) [3] Find $\sin\theta$ and $\tan\theta$ exactly.
+>> [[geo auto | poly 0,0 4,0 4,4.472 | rt 4,0 0,0 4,4.472 | side 4,0 0,0 2 | side 4,4.472 4,0 √5 | side 0,0 4,4.472 3 | ang 0,0 4,4.472 4,0 θ]] || Draw a right triangle with adjacent side 2 and hypotenuse 3. The opposite side is √(3² − 2²) = √5.
 >> Adjacent $2$, hypotenuse $3$, opposite $\sqrt{9 - 4} = \sqrt5$ || Draw a triangle and use Pythagoras. || M1A1
 >> $\sin\theta = \dfrac{\sqrt5}{3}$, $\tan\theta = \dfrac{\sqrt5}{2}$ || Read the ratios. || A1
 = $\sin\theta = \dfrac{\sqrt5}{3}$, $\tan\theta = \dfrac{\sqrt5}{2}$
@@ -62,6 +73,9 @@ $\theta$ is acute and $\cos\theta = \dfrac{2}{3}$.
 Choose a ratio that links the known side, the angle and the wanted side.
 @@mcq First step
 You know an angle and the hypotenuse and want the opposite side. Which ratio?
+
+[[geo auto | poly 0,0 8,0 8,5.6 | rt 8,0 0,0 8,5.6 | side 8,5.6 8,0 ? | side 0,0 8,5.6 known | ang 0,0 8,5.6 8,0 known]]
+
 * Sine :: It links opposite and hypotenuse.
 - Cosine :: It uses adjacent.
 - Tangent :: It does not use the hypotenuse.
@@ -69,6 +83,9 @@ You know an angle and the hypotenuse and want the opposite side. Which ratio?
 >> $\sin\theta = \dfrac{O}{H}$ || Match the sides.
 @@mcq Common mistake
 $\tan 40^\circ = \dfrac{7}{x}$. What is $x$?
+
+[[geo auto | poly 0,0 8.34,0 8.34,7 | rt 8.34,0 0,0 8.34,7 | side 8.34,0 0,0 x | side 8.34,7 8.34,0 7 | ang 0,0 8.34,7 8.34,0 40°]]
+
 * $\dfrac{7}{\tan 40^\circ}$ :: Multiply by $x$, then divide by $\tan 40^\circ$.
 - $7\tan 40^\circ$ :: That is for $\tan 40^\circ = \tfrac x7$.
 - $\dfrac{\tan 40^\circ}{7}$ :: This is the reciprocal.
@@ -83,6 +100,9 @@ Which calculator mode must you check?
 >> Set the angle unit to Deg || In SET UP.
 @@frq Basic | Sine
 In a right triangle the hypotenuse is $14$ cm and one acute angle is $32^\circ$.
+
+[[geo auto | poly 0,0 11.873,0 11.873,7.419 | rt 11.873,0 0,0 11.873,7.419 | side 11.873,7.419 11.873,0 x | side 0,0 11.873,7.419 14 cm | ang 0,0 11.873,7.419 11.873,0 32°]]
+
 (a) [3] Find the side opposite the $32^\circ$ angle.
 >> $\sin 32^\circ = \dfrac{x}{14}$ || Set up with the hypotenuse. || M1
 >> $x = 14\sin 32^\circ$ || Multiply by $14$. || M1
@@ -91,6 +111,9 @@ In a right triangle the hypotenuse is $14$ cm and one acute angle is $32^\circ$.
 ?? near(14*sin(rad(32)),7.42)
 @@frq On-level | Unknown at the bottom
 In the triangle, the side opposite the $38^\circ$ angle is $9$ m.
+
+[[geo auto | poly 0,0 11.519,0 11.519,9 | rt 11.519,0 0,0 11.519,9 | side 11.519,9 11.519,0 9 m | ang 0,0 11.519,9 11.519,0 38°]]
+
 (a) [3] Find the hypotenuse.
 >> $\sin 38^\circ = \dfrac{9}{h}$ || Opposite and hypotenuse. || M1
 >> $h = \dfrac{9}{\sin 38^\circ}$ || Swap the unknown length and the trig ratio. || M1
@@ -101,16 +124,18 @@ In the triangle, the side opposite the $38^\circ$ angle is $9$ m.
 >> $\tan 38^\circ = \dfrac{9}{a}$ || Opposite and adjacent. || M1
 >> $a = \dfrac{9}{\tan 38^\circ}$ || Swap the unknown length and the trig ratio. || M1
 >> $a = 11.5$ m || Work this out with the calculator in degree mode. || A1
+>> [[geo auto | poly 0,0 11.519,0 11.519,9 | rt 11.519,0 0,0 11.519,9 | side 11.519,0 0,0 11.5 m | side 11.519,9 11.519,0 9 m | side 0,0 11.519,9 14.6 m | ang 0,0 11.519,9 11.519,0 38°]]
 = $11.5$ m
 ?? near(9/tan(rad(38)),11.5)
 @@frq Advanced | A shared height
 A right triangle $ABC$ has the right angle at $B$, $AB = 12$ cm and $\angle A = 55^\circ$. $D$ is on $BC$ with $\angle BAD = 30^\circ$.
 
-[[geo -3 17 -3 19 | poly 0,0 12,0 12,17.14 | seg 0,0 12,6.93 | rt 12,0 0,0 12,17.14 | name -1,0 A | name 13,-0.8 B | name 13,17.5 C | name 13,7 D | name 6,-1.5 12]]
+[[geo auto 260 260 | poly 0,0 12,0 12,17.14 | seg 0,0 12,6.93 | rt 12,0 0,0 12,17.14 | ang 0,0 12,0 12,6.93 30° | side 12,0 0,0 12 cm | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]]
 (a) [4] Find $CD$.
 >> $BC = 12\tan 55^\circ = 17.14$ cm || Use triangle $ABC$. || M1A1
 >> $BD = 12\tan 30^\circ = 6.93$ cm || Use triangle $ABD$. || A1
 >> $CD = BC - BD = 10.2$ cm || Subtract the lengths. || A1
+>> [[geo auto 240 260 | poly 0,0 12,0 12,17.138 | seg 0,0 12,6.928 | part 0,0 12,6.928 12,17.138 | rt 12,0 0,0 12,17 | ang 0,0 12,0 12,6.928 30° | side 12,0 0,0 12 cm | side 12,6.928 12,0 6.93 | side 12,17.138 12,6.928 10.2 | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]] || CD is the difference BC − BD.
 = $10.2$ cm
 ?? near(12*tan(rad(55))-12*tan(rad(30)),10.2)
 
@@ -125,6 +150,9 @@ If $\tan\theta = 2$, how do you find $\theta$?
 >> Press SHIFT tan on the calculator || That is $\tan^{-1}$.
 @@mcq Common mistake
 In a right triangle, adjacent $= 5$, hypotenuse $= 8$. Which finds $\theta$?
+
+[[geo auto | poly 0,0 5,0 5,6.245 | rt 5,0 0,0 5,6.245 | side 5,0 0,0 5 | side 0,0 5,6.245 8 | ang 0,0 5,6.245 5,0 θ]]
+
 * $\cos^{-1}\left(\dfrac58\right)$ :: Cosine uses adjacent over hypotenuse.
 - $\sin^{-1}\left(\dfrac58\right)$ :: Sine needs the opposite.
 - $\cos^{-1}\left(\dfrac85\right)$ :: A cosine cannot exceed $1$.
@@ -140,6 +168,9 @@ The two acute angles of a right triangle add to
 >> $180 - 90 = 90$ || The rest.
 @@frq Basic | One angle
 A right triangle has a hypotenuse of $17$ and one leg of $7$.
+
+[[geo auto | poly 0,0 7,0 7,15.492 | rt 7,0 0,0 7,15.492 | side 7,0 0,0 7 | side 0,0 7,15.492 17 | ang 0,0 7,15.492 7,0 B]]
+
 (a) [3] Find the angle $B$ between them.
 >> $\cos B = \dfrac{7}{17}$ || Adjacent over hypotenuse. || M1
 >> $B = \cos^{-1}\left(\dfrac{7}{17}\right)$ || Apply the inverse. || M1
@@ -148,14 +179,21 @@ A right triangle has a hypotenuse of $17$ and one leg of $7$.
 ?? near(deg(acos(R(7,17))),65.7)
 @@frq On-level | Solve the triangle
 A right triangle has legs $9$ and $16$.
+
+[[geo auto | poly 0,0 16,0 16,9 | rt 16,0 0,0 16,9 | side 16,0 0,0 16 | side 16,9 16,0 9]]
+
 (a) [5] Find the hypotenuse and both acute angles.
 >> $h = \sqrt{9^2 + 16^2} = \sqrt{337} = 18.4$ || Use Pythagoras. || M1A1
 >> $\theta = \tan^{-1}\left(\dfrac{9}{16}\right) = 29.4^\circ$ || The angle opposite $9$. || M1A1
 >> The other angle is $90 - 29.4 = 60.6^\circ$ || Angles in a triangle. || A1
+>> [[geo auto | poly 0,0 16,0 16,9 | rt 16,0 0,0 16,9 | side 16,0 0,0 16 | side 16,9 16,0 9 | side 0,0 16,9 18.4 | ang 0,0 16,9 16,0 29.4° | ang 16,9 16,0 0,0 60.6°]]
 = $18.4$, $29.4^\circ$, $60.6^\circ$
 ?? near(sqrt(337),18.4) and near(deg(atan(R(9,16))),29.4) and near(90-deg(atan(R(9,16))),60.6)
 @@frq Advanced | A ladder
 A ladder $5.2$ m long leans on a vertical wall. Its top is $4.6$ m above the ground.
+
+[[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]
+
 (a) [4] Find the distance of its foot from the wall and the angle it makes with the ground.
 >> $d = \sqrt{5.2^2 - 4.6^2} = 2.42$ m || Use Pythagoras. || M1A1
 >> $\sin\theta = \dfrac{4.6}{5.2}$, so $\theta = 62.2^\circ$ || Use the given sides. || M1A1
@@ -164,6 +202,7 @@ A ladder $5.2$ m long leans on a vertical wall. Its top is $4.6$ m above the gro
 (b) [2] Find the angle between the ladder and the wall.
 >> $90 - 62.2$ || The wall is perpendicular to the ground. || M1
 >> $27.8^\circ$ || Subtract. || A1
+>> [[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,0 0,0 2.42 m | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | ang 0,0 2.425,4.6 2.425,0 62.2° | ang 2.425,4.6 2.425,0 0,0 27.8° | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]
 = $27.8^\circ$
 ?? near(90-deg(asin(4.6/5.2)),27.8)
 
@@ -175,6 +214,7 @@ How do you find a missing side in an isosceles triangle?
 - Use SOH CAH TOA directly :: The triangle has no right angle yet.
 - Double a side :: This gives a different length.
 - Add the three angles :: That gives angles only.
+>> [[geo auto | poly 0,0 8,0 4,7 | dash 4,7 4,0 | rt 4,0 4,7 8,0 | tick 0,0 4,7 | tick 8,0 4,7 | tick 0,0 4,0 2 | tick 4,0 8,0 2]] || The altitude gives two congruent right triangles.
 >> The altitude bisects the base and the top angle || Two right triangles.
 @@mcq Key idea
 The diagonals of a rhombus
@@ -182,9 +222,13 @@ The diagonals of a rhombus
 - are always equal :: That is a rectangle or square.
 - are parallel :: They cross.
 - have no special property :: They are perpendicular.
+>> [[geo auto | poly 0,-6 8,0 0,6 -8,0 | seg -8,0 8,0 | seg 0,-6 0,6 | rt 0,0 8,0 0,6 | tick -8,0 0,0 2 | tick 0,0 8,0 2 | tick 0,0 0,6 | tick 0,-6 0,0]] || Equal marks show equal halves.
 >> Perpendicular bisectors || Use half diagonals.
 @@mcq Conclusion
 What is the central angle of each triangle in a regular hexagon?
+
+[[geo auto | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash 0,0 -2.5,-4.33 | dash 0,0 2.5,-4.33 | dash 0,0 5,0 | dash 0,0 2.5,4.33 | dash 0,0 -2.5,4.33 | dash 0,0 -5,0 | ang 0,0 -2.5,-4.33 2.5,-4.33 ?]]
+
 * $60^\circ$ :: $360 \div 6$.
 - $120^\circ$ :: This is the interior angle.
 - $45^\circ$ :: This is for $8$ sides.
@@ -192,7 +236,11 @@ What is the central angle of each triangle in a regular hexagon?
 >> $\dfrac{360^\circ}{6} = 60^\circ$ || Six equal angles.
 @@frq Basic | Isosceles area
 An isosceles triangle has equal sides $10$ cm and base $12$ cm.
+
+[[geo auto | poly 0,0 12,0 6,8 | side 12,0 0,0 12 cm | side 6,8 12,0 10 cm | side 0,0 6,8 10 cm]]
+
 (a) [4] Find its height, area and base angle.
+>> [[geo auto | poly 0,0 12,0 6,8 | side 6,8 12,0 10 cm | side 0,0 6,8 10 cm | dash 6,8 6,0 | rt 6,0 6,8 12,0 | side 6,0 0,0 6 cm | side 12,0 6,0 6 cm | side 6,0 6,8 h]] || The height cuts the base into two equal parts of 6 cm.
 >> Half base $6$, height $\sqrt{10^2 - 6^2} = 8$ cm || Draw the altitude. || M1A1
 >> Area $= \dfrac12(12)(8) = 48$ cm$^2$ || Use half base times height. || A1
 >> Base angle $\cos^{-1}(0.6) = 53.1^\circ$ || Adjacent over hypotenuse. || A1
@@ -200,7 +248,11 @@ An isosceles triangle has equal sides $10$ cm and base $12$ cm.
 ?? sqrt(64)==8 and near(deg(acos(0.6)),53.1)
 @@frq On-level | A regular pentagon
 A regular pentagon has sides of length $8$ cm.
+
+[[geo auto | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | side 2.939,-4.045 -2.939,-4.045 8 cm]]
+
 (a) [5] Find the area.
+>> [[geo auto 260 260 | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | part 0,0 -2.939,-4.045 2.939,-4.045 | dash 0,0 -2.939,-4.045 | dash 0,0 2.939,-4.045 | dash 0,0 4.755,1.545 | dash 0,0 0,5 | dash 0,0 -4.755,1.545 | seg 0,0 0,-4.045 | rt 0,-4.045 0,0 2.939,-4.045 | side 2.939,-4.045 0,-4.045 4 cm | ang 0,0 0,-4.045 2.939,-4.045 36°]] || Five equal triangles meet at the center. Half of each central angle is 72° ÷ 2 = 36°.
 >> Central angle $360 \div 5 = 72^\circ$, half is $36^\circ$ || Split into triangles. || M1
 >> Apothem $a = \dfrac{4}{\tan 36^\circ} = 5.506$ cm || Opposite is half a side. || M1A1
 >> Area $= 5 \times \dfrac12 \times 8 \times 5.506$ || Five triangles. || M1
@@ -209,7 +261,11 @@ A regular pentagon has sides of length $8$ cm.
 ?? near(5*8*4/tan(rad(36))/2,110)
 @@frq Advanced | A chord
 A circle has radius $9$ cm. A chord subtends an angle of $104^\circ$ at the centre.
+
+[[geo auto | circ 0,0 9 | seg 0,0 -7.092,-5.541 | seg 0,0 7.092,-5.541 | seg -7.092,-5.541 7.092,-5.541 | ang 0,0 -7.092,-5.541 7.092,-5.541 104° | side -7.092,-5.541 0,0 9 cm | dot 0,0]]
+
 (a) [3] Find the chord length.
+>> [[geo auto | circ 0,0 9 | seg 0,0 -7.092,-5.541 | seg 0,0 7.092,-5.541 | seg -7.092,-5.541 7.092,-5.541 | dash 0,0 0,-5.541 | rt 0,-5.541 0,0 7.092,-5.541 | ang 0,0 0,-5.541 7.092,-5.541 52° | side -7.092,-5.541 0,0 9 cm | dot 0,0]] || The perpendicular from the center halves the angle and the chord.
 >> Half angle $52^\circ$, half chord $9\sin 52^\circ$ || Bisect the angle. || M1
 >> $2 \times 9\sin 52^\circ$ || Double the half chord. || M1
 >> $14.2$ cm || Work this out with the calculator in degree mode. || A1
@@ -229,16 +285,24 @@ An angle of depression is measured
 - down from the vertical :: The reference is horizontal.
 - up from the ground at the object :: That is the elevation.
 - between two objects :: It is from one observer.
+>> [[geo auto 300 170 | dash 0,5 10,5 | seg 0,5 10,0 | seg 0,0 0,5 | seg 0,0 11,0 | ang 0,5 10,5 10,0 depression | dot 10,0 | tag 5,5 n horizontal]]
 >> Start from a horizontal line at the observer || Then turn downward.
 @@mcq Common mistake
 From a cliff, the depression to a boat is $20^\circ$. What is the angle of elevation from the boat to the cliff top?
+
+[[geo auto 300 150 | seg 0,0 0,5 | seg 0,0 14,0 | seg 0,5 13.74,0 | dash 0,5 9,5 | ang 0,5 9,5 13.74,0 20° | dot 13.74,0 | tag 13.74,0 s boat | tag 0,5 nw cliff top]]
+
 * $20^\circ$ :: Alternate angles with parallel horizontals are equal.
 - $70^\circ$ :: That is the angle with the cliff face.
 - $160^\circ$ :: That is supplementary.
 - $40^\circ$ :: It is not doubled.
+>> [[geo auto 300 150 | seg 0,0 0,5 | seg 0,0 14,0 | seg 0,5 13.74,0 | dash 0,5 9,5 | ang 0,5 9,5 13.74,0 20° | ang 13.74,0 0,5 0,0 20°]] || The horizontal lines are parallel, so the two angles are alternate angles.
 >> Alternate angles are equal || The horizontals are parallel.
 @@mcq First step
 A tree casts a $15$ m shadow and the sun's elevation is $50^\circ$. Which gives the height?
+
+[[geo auto | poly 0,0 15,0 15,17.876 | rt 15,0 0,0 15,17.876 | side 15,0 0,0 15 m | ang 0,0 15,17.876 15,0 50° | bold 15,0 15,17.88]]
+
 * $15\tan 50^\circ$ :: Height is opposite and shadow adjacent.
 - $15\sin 50^\circ$ :: The shadow is not the hypotenuse.
 - $\dfrac{15}{\tan 50^\circ}$ :: The division is inverted.
@@ -246,6 +310,9 @@ A tree casts a $15$ m shadow and the sun's elevation is $50^\circ$. Which gives 
 >> $\tan 50^\circ = \dfrac{h}{15}$ || Opposite over adjacent.
 @@frq Basic | A tower
 From a point $40$ m from the base of a tower, the angle of elevation of the top is $52^\circ$.
+
+[[geo auto | poly 0,0 40,0 40,51.198 | rt 40,0 0,0 40,51.198 | side 40,0 0,0 40 m | side 40,51.198 40,0 h | ang 0,0 40,51.198 40,0 52° | bold 40,0 40,51.2]]
+
 (a) [3] Find the height of the tower.
 >> $\tan 52^\circ = \dfrac{h}{40}$ || Opposite over adjacent. || M1
 >> $h = 40\tan 52^\circ$ || Multiply by $40$. || M1
@@ -254,6 +321,9 @@ From a point $40$ m from the base of a tower, the angle of elevation of the top 
 ?? near(40*tan(rad(52)),51.2)
 @@frq On-level | From a lighthouse
 A lighthouse top is $60$ m above sea level. The angle of depression of a boat is $8^\circ$.
+
+[[geo auto 320 170 | seg 0,0 22,0 | bold 0,0 0,7 | seg 0,7 20,0 | dash 0,7 14,7 | ang 0,7 14,7 20,0 8° | dot 20,0 | side 0,7 0,0 60 m | tag 20,0 s boat | tag 11,-2.4 s Not to scale]]
+
 (a) [3] Find the horizontal distance to the boat.
 >> The angle at the boat is $8^\circ$ || Alternate angles. || M1
 >> $d = \dfrac{60}{\tan 8^\circ}$ || Opposite is $60$. || M1
@@ -261,6 +331,7 @@ A lighthouse top is $60$ m above sea level. The angle of depression of a boat is
 = $427$ m
 ?? near(60/tan(rad(8)),427)
 (b) [3] A second boat is at depression $15^\circ$ on the same side. Find the distance between the boats.
+>> [[geo auto 340 190 | seg 0,0 22,0 | bold 0,0 0,8 | seg 0,8 20,0 | seg 0,8 10,0 | dash 0,8 16,8 | ang 20,0 0,8 0,0 8° | ang 10,0 0,8 0,0 15° | dot 20,0 10,0 | side 0,8 0,0 60 m | tag 11,-1.6 s Not to scale]] || Each angle of depression equals the angle of elevation at the boat.
 >> $d_2 = \dfrac{60}{\tan 15^\circ} = 223.9$ m || Use the same method. || M1A1
 >> $427 - 223.9 = 203$ m || Subtract. || A1
 = $203$ m
@@ -268,7 +339,7 @@ A lighthouse top is $60$ m above sea level. The angle of depression of a boat is
 @@frq Advanced | Two sides of a tower
 From the top of an $85$ m building, the angles of depression of two parked cars on opposite sides are $52^\circ$ and $28^\circ$.
 
-[[geo -20 250 -22 105 | seg 0,0 226,0 | seg 66,0 66,85 | seg 66,85 0,0 | seg 66,85 226,0 | dash 0,85 226,85 | name 66,95 T | name -9,0 A | name 236,0 B | name 80,40 85 | name 34,93 52° | name 110,93 28°]]
+[[geo auto 360 200 | seg 0,0 226,0 | seg 66.4,0 66.4,85 | seg 66.4,85 0,0 | seg 66.4,85 226,0 | dash 0,85 226,85 | rt 66.4,0 226,0 66.4,85 | ang 66.4,85 0,85 0,0 52° | ang 66.4,85 226,0 226,85 28° | side 66.4,85 66.4,0 85 m | tag 66.4,85 n T | tag 0,0 w A | tag 226,0 e B]]
 (a) [4] Find the distance between the cars.
 >> $a = \dfrac{85}{\tan 52^\circ} = 66.41$ m || Distance to the first car. || M1A1
 >> $b = \dfrac{85}{\tan 28^\circ} = 159.86$ m || Distance to the second. || A1
@@ -280,6 +351,9 @@ From the top of an $85$ m building, the angles of depression of two parked cars 
 Find a shared side in one triangle and use it in the next.
 @@mcq First step
 In a two-triangle problem, what is usually found first?
+
+[[geo auto 240 170 | poly 0,0 9,0 3,6 | seg 3,0 3,6 | rt 3,0 0,0 3,6 | tag 3,3 e shared]]
+
 * A side shared by both triangles :: It connects the two calculations.
 - The largest angle in the figure :: It may not help.
 - The total perimeter :: It needs the sides first.
@@ -298,27 +372,40 @@ The altitude from the right angle splits a right triangle into
 - two congruent triangles :: Only when it is isosceles.
 - two obtuse triangles :: Both are right triangles.
 - a triangle and a square :: No square is formed.
+>> [[geo auto 280 160 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0]] || All three triangles have the same angles.
 >> Angle sums match || Similar triangles.
 @@frq Basic | Two heights
 From a point on level ground $50$ m from a building, the angle of elevation of the roof is $40^\circ$, and of the top of a flagpole on the roof is $46^\circ$.
+
+[[geo auto 270 260 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | side 50,0 0,0 50 m | ang 0,0 50,0 50,41.955 40° | tag 50,46.626 e flagpole | tag 50,21 e building]]
+
 (a) [4] Find the height of the flagpole.
 >> Roof height $50\tan 40^\circ = 41.95$ m || First triangle. || M1
 >> Top height $50\tan 46^\circ = 51.78$ m || Second triangle. || M1
 >> $51.78 - 41.95$ || Subtract the heights. || A1
 >> $9.82$ m || Round at the end. || A1
+>> [[geo auto 260 250 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | ang 0,0 50,0 50,41.955 40° | side 50,0 0,0 50 m | side 50,51.777 50,41.955 9.82 m | side 50,41.955 50,0 41.95 m]] || The angle of elevation of the top of the flagpole is 46°.
 = $9.82$ m
 ?? near(50*(tan(rad(46))-tan(rad(40))),9.82)
 @@frq On-level | Altitude in a right triangle
 A right triangle has its right angle at $C$, legs $CA = 6$ and $CB = 8$. $CD$ is perpendicular to $AB$.
+
+[[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D]]
+
 (a) [4] Find $CD$ and $AD$.
 >> $AB = 10$ and $\tan A = \dfrac86$, so $A = 53.13^\circ$ || Solve the large triangle. || M1A1
 >> $CD = 6\sin A = 4.8$ || Small triangle $ACD$. || A1
 >> $AD = 6\cos A = 3.6$ || Adjacent side. || A1
+>> [[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D | name 4.3,1.9 4.8 | side 3.6,0 0,0 3.6]]
 = $CD = 4.8$, $AD = 3.6$
 ?? 6*R(8,10)==R(24,5) and 6*R(6,10)==R(18,5)
 @@frq Advanced | Two observers
 The top of a hill is seen at an elevation of $31^\circ$ from point $P$, and at $47^\circ$ from point $Q$, $200$ m closer to the foot of the hill on level ground.
+
+[[geo auto 330 210 | seg 0,0 454.868,0 | seg 0,0 454.868,273.312 | seg 200,0 454.868,273.312 | bold 454.868,0 454.868,273.312 | rt 454.868,0 200,0 454.868,273.312 | ang 0,0 200,0 454.868,273.312 31° | ang 200,0 454.868,0 454.868,273.312 47° | side 200,0 0,0 200 m | side 454.868,273.312 454.868,0 h | tag 0,0 w P | tag 200,0 s Q]]
+
 (a) [6] Find the height of the hill.
+>> [[geo auto 330 210 | seg 0,0 454.868,0 | seg 0,0 454.868,273.312 | seg 200,0 454.868,273.312 | bold 454.868,0 454.868,273.312 | rt 454.868,0 200,0 454.868,273.312 | ang 0,0 200,0 454.868,273.312 31° | ang 200,0 454.868,0 454.868,273.312 47° | side 200,0 0,0 200 m | side 454.868,273.312 454.868,0 h | side 454.868,0 200,0 x | tag 0,0 w P | tag 200,0 s Q]] || Call the distance from Q to the foot of the hill x.
 >> Let $h$ be the height and $x$ the distance from $Q$ || Define the unknowns. || M1
 >> $h = x\tan 47^\circ$ and $h = (x + 200)\tan 31^\circ$ || Write one equation at each point. || M1A1
 >> $x = \dfrac{200\tan 31^\circ}{\tan 47^\circ - \tan 31^\circ} = 255$ m || Set equal and solve. || M1A1
@@ -334,13 +421,18 @@ How is a true bearing measured?
 - Anticlockwise from east :: That is the mathematics convention.
 - Clockwise from south :: North is the reference.
 - From the nearest axis :: Compass-style bearings differ.
+>> [[geo auto | north 0,0 5 | seg 0,0 7.25,-3.381 | bear 0,0 115 115° | tag 0,0 w A | tag 7.25,-3.381 e B]] || An example: the bearing of B from A is 115°.
 >> North is $000^\circ$, east $090^\circ$ || Turning clockwise.
 @@mcq Common mistake
 The bearing of $B$ from $A$ is $070^\circ$. What is the bearing of $A$ from $B$?
+
+[[geo auto | north 0,0 5 | north 8.457,3.078 5 | seg 0,0 8.457,3.078 | bear 0,0 70 070° | tag 0,0 sw A | tag 8.457,3.078 se B]]
+
 * $250^\circ$ :: Add $180^\circ$.
 - $110^\circ$ :: That is $180 - 70$.
 - $070^\circ$ :: The direction reverses.
 - $290^\circ$ :: That is $360 - 70$.
+>> [[geo auto | north 0,0 5 | north 8.457,3.078 5 | seg 0,0 8.457,3.078 | bear 0,0 70 070° | bear 8.457,3.078 250 250° | tag 0,0 sw A | tag 8.457,3.078 nw B]] || Turning back adds 180°.
 >> $070 + 180 = 250$ || The back bearing.
 ?? 70+180==250
 @@mcq Conclusion
@@ -349,10 +441,15 @@ A bearing of $225^\circ$ points
 - northeast :: That is $045^\circ$.
 - southeast :: That is $135^\circ$.
 - northwest :: That is $315^\circ$.
+>> [[geo auto 200 220 | north 0,0 5 | arr 0,0 -4.243,-4.243 | bear 0,0 225 225° | dash 0,0 0,-5 | dash -5,0 5,0 | tag 0,-5 s S | tag -5,0 w W | tag 5,0 e E]]
 >> $225 = 180 + 45$ || Between south and west.
 @@frq Basic | North and east parts
 A boat sails $12$ km on a bearing of $062^\circ$.
+
+[[geo auto | north 0,0 9 | seg 0,0 10.595,5.634 | side 0,0 10.595,5.634 12 km | bear 0,0 62 062°]]
+
 (a) [4] Find how far north and how far east it has travelled.
+>> [[geo auto | north 0,0 9 | seg 0,0 10.595,5.634 | side 0,0 10.595,5.634 12 km | bear 0,0 62 062° | dash 0,5.634 10.595,5.634 | rt 0,5.634 0,0 10.595,5.634]] || The north part is next to the 62° angle, and the east part is opposite it.
 >> North $= 12\cos 62^\circ$ || The angle from north gives the adjacent side. || M1
 >> $5.63$ km north || Work this out with the calculator in degree mode. || A1
 >> East $= 12\sin 62^\circ$ || The opposite side. || M1
@@ -365,20 +462,26 @@ A ship sails $15$ km due north, then $20$ km due east.
 >> $d = \sqrt{15^2 + 20^2} = 25$ km || Use Pythagoras. || M1A1
 >> $\theta = \tan^{-1}\left(\dfrac{20}{15}\right) = 53.1^\circ$ || Angle from north. || M1
 >> Bearing $053^\circ$ || Three figures. || A1
+>> [[geo auto | north 0,0 20 | seg 0,0 0,15 | seg 0,15 20,15 | seg 0,0 20,15 | rt 0,15 0,0 20,15 | bear 0,0 53.13 053° | side 0,0 0,15 15 km | side 0,15 20,15 20 km | side 20,15 0,0 25 km]]
 = $25$ km on a bearing of $053^\circ$
 ?? sqrt(625)==25 and near(deg(atan(R(4,3))),53.1)
 (b) [2] Find the bearing of the start from the ship.
 >> $053 + 180$ || Reverse the direction. || M1
 >> $233^\circ$ || Add $180^\circ$. || A1
+>> [[geo auto | north 0,0 20 | north 20,15 6 | seg 0,0 20,15 | bear 0,0 53.13 053° | bear 20,15 233.13 233° | tag 0,0 s start | tag 20,15 nw ship]]
 = $233^\circ$
 ?? 53+180==233
 @@frq Advanced | Two directions
 A walker goes $4$ km on bearing $040^\circ$, then $3$ km on bearing $130^\circ$.
+
+[[geo auto | north 0,0 3 | north 2.571,3.064 2 | seg 0,0 2.571,3.064 | side 0,0 2.571,3.064 4 km | seg 2.571,3.064 4.869,1.136 | side 2.571,3.064 4.869,1.136 3 km | bear 0,0 40 040° | bear 2.571,3.064 130 130°]]
+
 (a) [6] Find the distance and bearing from the start.
 >> The angle between the two legs is $90^\circ$ || $130 - 40 = 90$. || R1
 >> $d = \sqrt{4^2 + 3^2} = 5$ km || Use Pythagoras. || M1A1
 >> $\tan\alpha = \dfrac34$, so $\alpha = 36.9^\circ$ || Angle between the first leg and the line from start. || M1A1
 >> Bearing $040 + 37 = 077^\circ$ || The second leg turns right of the first. || A1
+>> [[geo auto | north 0,0 3 | seg 0,0 2.571,3.064 | side 0,0 2.571,3.064 4 km | seg 2.571,3.064 4.869,1.136 | side 2.571,3.064 4.869,1.136 3 km | seg 0,0 4.869,1.136 | side 4.869,1.136 0,0 5 km | rt 2.571,3.064 0,0 4.869,1.136 | ang 0,0 2.571,3.064 4.869,1.136 36.9°]] || 130° − 40° = 90°, so the two legs meet at a right angle.
 = $5$ km on bearing $077^\circ$
 ?? near(40+deg(atan(R(3,4))),76.9) and sqrt(25)==5
 
@@ -390,9 +493,13 @@ The angle between a line and a plane is the angle between the line and
 - any line in the plane :: Different lines give different angles.
 - the normal to the plane :: That is the complement.
 - the longest edge :: It depends on the line.
+>> [[geo auto 280 190 | plain 0,0 9,0 12,3 3,3 | seg 3,1.5 9,6 | dash 9,6 9,1.5 | dash 3,1.5 9,1.5 | rt 9,1.5 9,6 3,1.5 | ang 3,1.5 9,1.5 9,6 θ | tag 6,6 w line | tag 6,1.5 s projection | dot 3,1.5]]
 >> Drop a perpendicular to the plane || Then join to the point where the line meets it.
 @@mcq First step
 In a cuboid $a \times b \times c$, what is the diagonal of the base?
+
+[[solid box 7 4 4 | w a | d b | h c | bd ?]]
+
 * $\sqrt{a^2 + b^2}$ :: Pythagoras in the base rectangle.
 - $a + b$ :: That is a walk along edges.
 - $\sqrt{a^2 + c^2}$ :: That uses the height, not the base width.
@@ -404,37 +511,51 @@ The space diagonal of a cube of side $s$ makes what angle with the base?
 - $45^\circ$ :: That is for a face diagonal.
 - $54.7^\circ$ :: That is the angle with a vertical edge.
 - $60^\circ$ :: It depends on the diagonal of the base.
+>> [[geo auto | poly 0,0 5.657,0 5.657,4 | rt 5.657,0 0,0 5.657,4 | side 5.657,0 0,0 s√2 | side 5.657,4 5.657,0 s | side 0,0 5.657,4 s√3 | ang 0,0 5.657,4 5.657,0 35.3°]] || The triangle through the space diagonal, with tan θ = 1/√2.
 >> $\tan\theta = \dfrac{s}{s\sqrt2}$ || Height over base diagonal.
 ?? near(deg(atan(1/sqrt(2))),35.3)
 @@frq Basic | A box
 A cuboid has base $8$ cm by $6$ cm and height $5$ cm.
+
+[[solid box 8 6 5 | w 8 cm | d 6 cm | h 5 cm]]
+
 (a) [2] Find the diagonal of the base.
 >> $\sqrt{8^2 + 6^2}$ || Use Pythagoras. || M1
 >> $10$ cm || Work out. || A1
 = $10$ cm
 ?? sqrt(100)==10
 (b) [3] Find the angle between the space diagonal and the base.
+>> [[solid box 8 6 5 | w 8 cm | d 6 cm | h 5 cm | bd 10 cm | sd ?]]
 >> $\tan\theta = \dfrac{5}{10}$ || Height over base diagonal. || M1
 >> $\theta = \tan^{-1}(0.5)$ || Apply inverse tangent. || M1
 >> $\theta = 26.6^\circ$ || One decimal place. || A1
+>> [[geo auto | poly 0,0 10,0 10,5 | rt 10,0 0,0 10,5 | side 10,0 0,0 10 cm | side 10,5 10,0 5 cm | ang 0,0 10,5 10,0 26.6°]]
 = $26.6^\circ$
 ?? near(deg(atan(0.5)),26.6)
 @@frq On-level | A pyramid
 A square pyramid has base side $10$ m and height $12$ m. The apex is above the center.
+
+[[solid pyr 10 12 | w 10 m | h 12 m]]
+
 (a) [3] Find the angle between a slant edge and the base.
 >> Half diagonal $= \dfrac{10\sqrt2}{2} = 7.07$ m || Projection of the edge. || M1
 >> $\tan\theta = \dfrac{12}{7.07}$ || Height over projection. || M1
 >> $\theta = 59.5^\circ$ || Work this out with the calculator in degree mode. || A1
+>> [[geo auto | poly 0,0 7.07,0 7.07,12 | rt 7.07,0 0,0 7.07,12 | side 7.07,0 0,0 5√2 m | side 7.07,12 7.07,0 12 m | ang 0,0 7.07,12 7.07,0 59.5°]] || The base of this triangle is half of the diagonal of the square.
 = $59.5^\circ$
 ?? near(deg(atan(12/(5*sqrt(2)))),59.5)
 (b) [3] Find the angle between a triangular face and the base.
 >> Distance from the center to the middle of a side is $5$ m || Half the side. || M1
 >> $\tan\phi = \dfrac{12}{5}$ || Height over this distance. || M1
 >> $\phi = 67.4^\circ$ || Work this out with the calculator in degree mode. || A1
+>> [[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 m | side 5,12 5,0 12 m | ang 0,0 5,12 5,0 67.4°]] || The base of this triangle goes from the center to the middle of a side.
 = $67.4^\circ$
 ?? near(deg(atan(R(12,5))),67.4)
 @@frq Advanced | A mast
 A vertical mast stands at corner $D$ of a level rectangular field $ABCD$ with $AB = 40$ m and $BC = 30$ m. From $A$, the elevation of the top is $25^\circ$.
+
+[[geo auto 320 220 | poly 0,0 40,0 52,16 12,16 | bold 12,16 12,32 | dash 0,0 12,32 | rt 12,16 52,16 12,32 | ang 0,0 12,16 12,32 25° | side 40,0 0,0 40 m | side 52,16 40,0 30 m | tag 0,0 sw A | tag 40,0 se B | tag 52,16 ne C | tag 12,16 se D]]
+
 (a) [3] Find the height of the mast. $AD = BC = 30$ m.
 >> $h = 30\tan 25^\circ$ || Right triangle at $D$. || M1
 >> $h = 13.99$ m || Work this out with the calculator in degree mode. || A1
@@ -445,5 +566,6 @@ A vertical mast stands at corner $D$ of a level rectangular field $ABCD$ with $A
 >> $BD = \sqrt{40^2 + 30^2} = 50$ m || Diagonal of the field. || M1
 >> $\tan\theta = \dfrac{13.99}{50}$ || Height over horizontal distance. || M1
 >> $\theta = 15.6^\circ$ || Work this out with the calculator in degree mode. || A1
+>> [[geo auto | poly 0,0 50,0 50,13.99 | rt 50,0 0,0 50,13.99 | side 50,0 0,0 50 m | side 50,13.99 50,0 14.0 m | ang 0,0 50,13.99 50,0 15.6°]] || DB is a diagonal of the field, so DB = √(40² + 30²) = 50 m.
 = $15.6^\circ$
 ?? near(deg(atan(30*tan(rad(25))/50)),15.6)

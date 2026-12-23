@@ -6,6 +6,7 @@ Which equation shows inverse variation?
 - $y = 6x$ :: This is direct variation.
 - $y = x + 6$ :: This is neither.
 - $y = \dfrac{x}{6}$ :: This is direct variation with $k = \tfrac16$.
+>> [[plot 0 13 0 13 | fn 6/x ; 0.4 13 | fd x]] || The solid curve is y = 6/x. The dashed line shows direct variation.
 >> $xy = 6$ || A constant product means inverse variation.
 @@mcq Common mistake
 A table has $(2, 12)$, $(3, 8)$, $(4, 6)$. What kind of variation is this?
@@ -13,6 +14,7 @@ A table has $(2, 12)$, $(3, 8)$, $(4, 6)$. What kind of variation is this?
 - Direct :: The ratio $\tfrac yx$ changes.
 - Neither :: The products are equal.
 - Both :: A function cannot vary both ways here.
+>> [[plot 0 10 0 14 | fd 24/x ; 1.6 10 | dots 2,12 3,8 4,6]] || The points lie on y = 24/x.
 >> $2 \cdot 12 = 3 \cdot 8 = 4 \cdot 6 = 24$ || Test the products.
 ?? 2*12==3*8==4*6
 @@mcq Conclusion
@@ -21,6 +23,7 @@ What shape is the graph of direct variation?
 - A curve with two branches :: That is inverse variation.
 - A parabola :: That is quadratic.
 - A line not through the origin :: Then $y = 0$ would not give $x = 0$.
+>> [[plot 0 6 0 14 | fn 2x | pt 0,0 ne]] || An example, y = 2x.
 >> $y = kx$ gives $(0, 0)$ || A line through the origin.
 @@frq Basic | Classify
 Say whether each shows direct variation, inverse variation or neither.
@@ -34,6 +37,7 @@ Say whether each shows direct variation, inverse variation or neither.
 ?? True
 (c) [1] $y = 3x + 2$
 >> Neither || The line does not pass through the origin. || A1
+>> [[plot -3 4 -3 10 | grid | line 3,2 | pt 0,2 e (0, 2)]] || The line does not pass through the origin.
 = Neither
 ?? 3*0+2!=0
 @@frq On-level | From a table
@@ -47,6 +51,7 @@ Say whether each shows direct variation, inverse variation or neither.
 (b) [2] Find $y$ when $x = 8$.
 >> $y = \dfrac{20}{8}$ || Use $y = \tfrac{20}{x}$. || M1
 >> $y = \dfrac52$ || Simplify the fraction. || A1
+>> [[plot 0 10 0 22 | fd 20/x ; 0.9 10 | dots 1,20 2,10 4,5 5,4 | pt 8,2.5 ne (8, 2.5)]]
 = $\dfrac52$
 ?? R(20,8)==R(5,2)
 @@frq Advanced | Constant rates
@@ -54,6 +59,7 @@ Say whether each shows direct variation, inverse variation or neither.
 >> $k = 6 \times 10 = 60$ worker-days || The product is constant. || M1
 >> $d = \dfrac{60}{15}$ || Divide by the new number of workers. || M1
 >> $4$ days || State the answer. || A1
+>> [[plot 0 20 0 16 | fn 60/x ; 3.7 20 | pt 6,10 ne (6, 10) | pt 15,4 ne (15, 4) | xl workers | yl days]]
 = $4$ days
 ?? 60/15==4
 
@@ -79,6 +85,7 @@ If $y$ varies inversely with $x$ and $x$ is doubled, what happens to $y$?
 - It is doubled :: That is direct variation.
 - It decreases by $2$ :: The change is a factor, not a difference.
 - It stays the same :: Then the product would double.
+>> [[plot 0 12 0 14 | fn 24/x ; 1.7 12 | guide 3,0 3,8 | guide 6,0 6,4 | pt 3,8 ne (3, 8) | pt 6,4 ne (6, 4)]] || An example, y = 24/x: x doubles from 3 to 6, and y halves from 8 to 4.
 >> $y_2 = \dfrac{k}{2x} = \dfrac12 y_1$ || Substitute $2x$.
 @@frq Basic | Find and use
 $y$ varies inversely with $x$, and $y = 7$ when $x = 8$.
@@ -90,6 +97,7 @@ $y$ varies inversely with $x$, and $y = 7$ when $x = 8$.
 (b) [2] Find $y$ when $x = 14$.
 >> $y = \dfrac{56}{14}$ || Substitute $x = 14$ into the model. || M1
 >> $y = 4$ || Work out $56 \div 14$. || A1
+>> [[plot 0 20 0 20 | fn 56/x ; 2.7 20 | pt 8,7 ne (8, 7) | pt 14,4 ne (14, 4)]]
 = $4$
 ?? 56/14==4
 @@frq On-level | Direct variation
@@ -101,6 +109,7 @@ $x$ varies directly with $y$, and $y = 52$ when $x = 4$.
 ?? 13*30==390
 (b) [1] Describe the graph.
 >> A straight line through the origin with slope $13$ || Direct variation. || A1
+>> [[plot 0 10 0 130 | fn 13x | pt 4,52 nw (4, 52)]]
 = Line through $(0,0)$, slope $13$
 ?? 13*0==0
 @@frq Advanced | Gas law
@@ -109,6 +118,7 @@ The volume $V$ of a gas varies inversely with pressure $P$. When $P = 120$ kPa, 
 >> $k = 120 \times 3 = 360$ || Find the constant. || M1
 >> $360 = P \times 4.5$ || Use $PV = k$. || M1
 >> $P = 80$ kPa || Divide by $4.5$. || A1
+>> [[plot 0 10 0 250 | fn 360/x ; 1.4 10 | pt 3,120 ne (3, 120) | pt 4.5,80 ne (4.5, 80) | xl volume V (L) | yl pressure P (kPa)]]
 = $80$ kPa
 ?? 360/4.5==80
 (b) [2] What happens to $P$ if $V$ is tripled?
@@ -125,6 +135,7 @@ What is the vertical asymptote of $y = \dfrac{7}{x + 5} - 2$?
 - $x = 5$ :: $x + 5 = 0$ gives $-5$.
 - $y = -2$ :: This is the horizontal one.
 - $x = 7$ :: The numerator does not set the asymptote.
+>> [[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag -5,5 w x = −5]]
 >> $x + 5 = 0$ || Set the denominator to zero.
 @@mcq Common mistake
 What is the horizontal asymptote of $y = \dfrac{7}{x + 5} - 2$?
@@ -132,6 +143,7 @@ What is the horizontal asymptote of $y = \dfrac{7}{x + 5} - 2$?
 - $y = 7$ :: The numerator is not the value approached.
 - $y = 0$ :: The $-2$ shifts the graph down.
 - $y = -5$ :: This comes from the denominator.
+>> [[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag 3,-2 s y = −2]]
 >> $\dfrac{7}{x+5} \to 0$ so $y \to -2$ || As $x$ grows.
 @@mcq Conclusion
 In $y = \dfrac{-2}{x}$, which quadrants hold the graph?
@@ -139,6 +151,7 @@ In $y = \dfrac{-2}{x}$, which quadrants hold the graph?
 - I and III :: That needs a positive numerator.
 - I and II :: A reciprocal graph is not in only upper quadrants.
 - III and IV :: It is in II for negative $x$.
+>> [[plot -6 6 -4.5 4.5 | grid | rat -2,0,0]] || The graph of y = −2/x.
 >> $x > 0$ gives $y < 0$ || Opposite signs.
 @@frq Basic | Read the form
 $f(x) = \dfrac{3}{x - 1} - 2$
@@ -150,6 +163,7 @@ $f(x) = \dfrac{3}{x - 1} - 2$
 (b) [2] State the domain and range.
 >> Domain: all real $x \ne 1$ || The function is undefined at $1$. || A1
 >> Range: all real $y \ne -2$ || The fraction is never $0$. || A1
+>> [[plot -6 8 -8 5 | grid | rat 3,1,-2 | tag 1,-7 e x = 1 | tag 6,-2 s y = −2]]
 = $x \ne 1$; $y \ne -2$
 ?? solve(3/(x-1)-2+2,x)==[]
 @@frq On-level | Sketch
@@ -164,7 +178,7 @@ $g(x) = \dfrac{-4}{x - 1} + 2$
 [[plot -6 8 -6 10 | grid]]
 >> Asymptotes $x = 1$ and $y = 2$ || Draw them dashed. || M1
 >> Negative numerator, so branches are upper left and lower right || Use the sign of $a$. || R1
->> [[plot -6 8 -6 10 | rat -4,1,2 | @ 0,6 3,0]] || Draw both branches. || A1
+>> [[plot -6 8 -6 10 | grid | rat -4,1,2 | pt 0,6 w (0, 6) | pt 3,0 se (3, 0) | tag 1,9 e x = 1 | tag -5,2 s y = 2]] || Draw both branches. || A1
 = Branches about $x = 1$, $y = 2$ through $(0, 6)$, $(3, 0)$
 ?? limit(-4/(x-1)+2,x,oo)==2
 @@frq Advanced | Describe
@@ -173,6 +187,7 @@ $g(x) = \dfrac{-4}{x - 1} + 2$
 >> Vertical stretch by factor $5$ || $|a| = 5$. || A1
 >> Shift $2$ left || $x + 2$. || A1
 >> Shift $3$ down || $k = -3$. || A1
+>> [[plot -11 7 -11 7 | grid | rat -5,-2,-3 | tag -2,-8 w x = −2 | tag 5,-3 n y = −3]]
 = Reflect, stretch by $5$, $2$ left, $3$ down
 ?? R(-5,2)-3==R(-11,2)
 
@@ -184,6 +199,7 @@ How do you rewrite $\dfrac{2x + 5}{x + 1}$?
 - Cancel the $x$ :: $x$ is not a factor.
 - Cancel $5$ and $1$ :: Terms are not factors.
 - Multiply by $x$ :: That changes the function.
+>> [[plot -7 6 -4 8 | grid | rat 3,-1,2]] || The graph of y = 2 + 3/(x + 1).
 >> $\dfrac{2(x+1) + 3}{x+1} = 2 + \dfrac{3}{x+1}$ || Split the fraction.
 ?? simplify((2*x+5)/(x+1)-2-3/(x+1))==0
 @@mcq Key idea
@@ -192,6 +208,7 @@ What is the horizontal asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
 - $y = 6$ :: The denominator also has a leading coefficient.
 - $y = -\tfrac14$ :: This is the $y$-intercept.
 - $y = -2$ :: This is the vertical asymptote value of $x$.
+>> [[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag 6,3 n y = 3]]
 >> $\dfrac{6x}{2x} = 3$ || Large $x$ makes the constants unimportant.
 ?? limit((6*x-1)/(2*x+4),x,oo)==3
 @@mcq Conclusion
@@ -200,6 +217,7 @@ What is the vertical asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
 - $x = 2$ :: The sign is wrong.
 - $x = -4$ :: Divide by $2$ as well.
 - $x = \tfrac16$ :: This is the zero.
+>> [[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag -2,-5 w x = −2]]
 >> $2x + 4 = 0$ || Denominator zero.
 @@frq Basic | Split the fraction
 (a) [3] Write $f(x) = \dfrac{3x + 7}{x + 2}$ in the form $k + \dfrac{a}{x - h}$.
@@ -211,6 +229,7 @@ What is the vertical asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
 (b) [2] State the asymptotes.
 >> $x = -2$ || Denominator zero. || A1
 >> $y = 3$ || The constant term. || A1
+>> [[plot -8 5 -4 10 | grid | rat 1,-2,3 | tag -2,-2 e x = −2 | tag 3.5,3 s y = 3]]
 = $x = -2$, $y = 3$
 ?? limit((3*x+7)/(x+2),x,oo)==3
 @@frq On-level | Negative result
@@ -224,6 +243,7 @@ $g(x) = \dfrac{2x - 7}{x - 2}$
 (b) [2] Find the intercepts.
 >> $g(0) = \dfrac72$ || Set $x = 0$. || A1
 >> $2x - 7 = 0$ gives $x = \dfrac72$ || Numerator zero. || A1
+>> [[plot -5 9 -5 8 | grid | rat -3,2,2 | pt 0,3.5 w (0, 7/2) | pt 3.5,0 se (7/2, 0)]]
 = $\left(0,\tfrac72\right)$, $\left(\tfrac72, 0\right)$
 ?? R(-7,-2)==R(7,2)
 @@frq Advanced | Leading coefficient
@@ -232,6 +252,7 @@ $g(x) = \dfrac{2x - 7}{x - 2}$
 >> $h(x) = 2 + \dfrac{13}{2x - 6}$ || Split the fraction. || M1
 >> $\dfrac{13}{2(x - 3)}$ || Factor the $2$ out of the denominator. || A1
 >> $h(x) = 2 + \dfrac{13/2}{x - 3}$ || Write in the requested form. || A1
+>> [[plot -9 14 -9 13 | grid | rat 6.5,3,2 | tag 3,-7 e x = 3 | tag 11,2 s y = 2]]
 = $h(x) = 2 + \dfrac{13/2}{x-3}$
 ?? simplify((4*x+1)/(2*x-6)-2-R(13,2)/(x-3))==0
 
@@ -243,6 +264,7 @@ $f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What happens at $x = 2$?
 - A vertical asymptote :: That needs a factor left in the denominator.
 - An $x$-intercept :: The function is undefined there.
 - Nothing :: The original is undefined at $2$.
+>> [[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag 2,0.6 ne hole]] || After the common factor cancels, one point is missing at x = 2.
 >> $(x - 2)$ cancels but $x \ne 2$ || A removable break.
 @@mcq Common mistake
 For the same $f$, what is the vertical asymptote?
@@ -250,6 +272,7 @@ For the same $f$, what is the vertical asymptote?
 - $x = 2$ :: That is a hole.
 - $x = -1$ :: That is the zero.
 - $x = 3$ :: The sign is wrong.
+>> [[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag -3,-4 w x = −3]]
 >> $x + 3 = 0$ || Remaining denominator factor.
 @@mcq Conclusion
 For the same $f$, what is $f(x)$ approaching as $x \to \infty$?
@@ -257,6 +280,7 @@ For the same $f$, what is $f(x)$ approaching as $x \to \infty$?
 - $0$ :: The top has the same degree.
 - $\infty$ :: The degrees are equal.
 - $-\tfrac13$ :: That is $f(0)$.
+>> [[plot -14 14 -6 8 | grid | rat -2,-3,1 | open 2,0.6 | tag 10,1 n y = 1]] || Far to the right, the graph gets close to y = 1.
 >> $\dfrac{x^2}{x^2} = 1$ || Compare leading terms.
 ?? limit((x+1)/(x+3),x,oo)==1
 @@frq Basic | Intercepts
@@ -269,6 +293,7 @@ $f(x) = \dfrac{x - 3}{x + 1}$
 (b) [2] State the asymptotes.
 >> $x = -1$ || Denominator zero. || A1
 >> $y = 1$ || Equal degrees, ratio $1$. || A1
+>> [[plot -8 7 -6 8 | grid | rat -4,-1,1 | pt 3,0 se (3, 0) | pt 0,-3 e (0, −3)]]
 = $x = -1$, $y = 1$
 ?? limit((x-3)/(x+1),x,oo)==1
 @@frq On-level | A hole
@@ -283,6 +308,7 @@ $g(x) = \dfrac{x^2 - 4}{x^2 - x - 2}$
 >> $x = -1$ || Remaining denominator factor. || A1
 >> $y = 1$ || Ratio of leading coefficients. || A1
 >> $(-2, 0)$ || Set the simplified numerator to zero. || A1
+>> [[plot -7 7 -5 7 | grid | rat 1,-1,1 | open 2,1.333 | tag 2,1.333 ne (2, 4/3) | pt -2,0 sw (−2, 0)]]
 = $x = -1$, $y = 1$, $(-2, 0)$
 ?? limit((x+2)/(x+1),x,oo)==1
 @@frq Advanced | Sketch with a hole
@@ -297,7 +323,7 @@ $h(x) = \dfrac{x^2 - 9}{x^2 - 5x + 6}$
 
 [[plot -6 8 -8 10 | grid]]
 >> Two branches around $x = 2$ and $y = 1$ || Since $h(x) = 1 + \tfrac{5}{x - 2}$. || M1
->> [[plot -6 8 -8 10 | rat 5,2,1 | seg 3,6 3,6 oo | @ -3,0]] || Mark the hole with an open circle. || A1
+>> [[plot -6 8 -8 10 | grid | rat 5,2,1 | open 3,6 | tag 3,6 ne (3, 6) | pt -3,0 sw (−3, 0) | pt 0,-1.5 w (0, −3/2)]] || Mark the hole with an open circle. || A1
 = Reciprocal graph with a hole at $(3, 6)$
 ?? simplify(1+5/(x-2)-(x+3)/(x-2))==0
 
@@ -330,6 +356,7 @@ Which can be simplified?
 >> $\dfrac{3x(2x + 3)}{3x}$ || Factor the numerator. || M1
 >> $2x + 3$ || Cancel $3x$. || A1
 >> $x \ne 0$ || The original denominator is $3x$. || A1
+>> [[plot -4 4 -4 9 | grid | line 2,3 | open 0,3]] || The graph is the line y = 2x + 3 with the point at x = 0 missing.
 = $2x + 3$, $x \ne 0$
 ?? simplify((6*x**2+9*x)/(3*x)-2*x-3)==0
 @@frq On-level | Trinomials
@@ -510,6 +537,7 @@ An equation with denominator $x - 3$ gives $x = 3$. What is the conclusion?
 - Keep it :: It is not a valid value.
 - Replace it with $-3$ :: There is no rule for that.
 - The equation has all values :: The equation may have none.
+>> [[plot -2 8 -5 5 | grid | rat 1,3,0]] || An expression with x − 3 in a denominator has no value at x = 3.
 >> Division by zero is undefined || Extraneous.
 @@mcq Key idea
 Multiplying by the LCD is used to
@@ -525,6 +553,7 @@ Multiplying by the LCD is used to
 >> $x^2 - x - 20 = x^2 - 2x$ || Expand each side. || M1
 >> $x = 20$ || Cancel $x^2$, then add $2x$ and $20$. || A1
 >> Check: $\tfrac{24}{20} = \tfrac{18}{15}$ || Both sides equal $\tfrac65$. || A1
+>> [[plot -4 30 -4 6 | rat 4,0,1 | rat 3,5,1 | pt 20,1.2 n x = 20]] || The two curves cross at x = 20.
 = $x = 20$
 ?? solve((x+4)/x-(x-2)/(x-5),x)==[20]
 @@frq On-level | Number denominators
@@ -560,6 +589,7 @@ What is the inverse of $y = \dfrac1x$?
 - $y = x$ :: That is the identity.
 - $y = -\dfrac1x$ :: The sign does not change.
 - $y = x^2$ :: This is unrelated.
+>> [[plot -5 5 -4 4 | grid | rat 1,0,0 | dash 1,0]] || The graph of y = 1/x is its own reflection in the dashed line y = x.
 >> $x = \dfrac1y$ gives $y = \dfrac1x$ || Self-inverse.
 @@mcq Conclusion
 If $f$ has vertical asymptote $x = 3$, its inverse has
@@ -567,12 +597,14 @@ If $f$ has vertical asymptote $x = 3$, its inverse has
 - vertical asymptote $x = 3$ :: Coordinates swap.
 - horizontal asymptote $y = -3$ :: The sign does not change.
 - no asymptote :: The asymptotes reflect in $y = x$.
+>> [[plot -3 9 -3 9 | grid | fn 2/(x-3)+1 ; 3.2 9 | fd 2/(x-1)+3 ; 1.2 9 | va 3 | ha 3]] || An example. The vertical asymptote x = 3 becomes the horizontal asymptote y = 3.
 >> Reflect in $y = x$ || Lines swap.
 @@frq Basic | Shifted reciprocal
 (a) [3] Find the inverse of $f(x) = \dfrac{3}{x} + 2$.
 >> $x = \dfrac3y + 2$ || Swap. || M1
 >> $x - 2 = \dfrac3y$ || Subtract $2$. || M1
 >> $f^{-1}(x) = \dfrac{3}{x - 2}$ || Solve for $y$. || A1
+>> [[plot -6 9 -6 9 | grid | rat 3,0,2 | fd 3/(x-2) ; -6 1.6 | fd 3/(x-2) ; 2.3 9]] || The solid graph is f and the dashed graph is its inverse.
 = $f^{-1}(x) = \dfrac{3}{x-2}$
 ?? simplify(3/(3/(x-2))+2-x)==0
 @@frq On-level | Linear over linear
@@ -581,6 +613,7 @@ If $f$ has vertical asymptote $x = 3$, its inverse has
 >> $x(y - 2) = y + 1$ || Multiply by $y - 2$. || M1
 >> $xy - y = 2x + 1$ || Collect the $y$ terms. || A1
 >> $g^{-1}(x) = \dfrac{2x + 1}{x - 1}$ || Factor out $y$ and divide. || A1
+>> [[plot -6 9 -6 9 | grid | rat 3,2,1 | fd 3/(x-1)+2 ; -6 0.6 | fd 3/(x-1)+2 ; 1.4 9]] || The solid graph is g and the dashed graph is its inverse.
 = $g^{-1}(x) = \dfrac{2x+1}{x-1}$
 ?? simplify(((2*x+1)/(x-1)+1)/((2*x+1)/(x-1)-2)-x)==0
 @@frq Advanced | Domain and range
@@ -595,5 +628,6 @@ $h(x) = \dfrac{2x - 1}{x + 3}$
 (b) [2] State the domain and range of $h^{-1}$.
 >> Domain $x \ne 2$ || $h$ has horizontal asymptote $y = 2$. || A1
 >> Range $y \ne -3$ || $h$ has vertical asymptote $x = -3$. || A1
+>> [[plot -9 12 -13 7 | grid | rat -7,2,-3 | tag 2,5 e x = 2 | tag 8,-3 n y = −3]] || The graph of the inverse of h.
 = $x \ne 2$; $y \ne -3$
 ?? limit((2*x-1)/(x+3),x,oo)==2

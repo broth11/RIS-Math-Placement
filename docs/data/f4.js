@@ -45,6 +45,10 @@ window.UNITS.f4={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -1 6 | grid | line 1,0 | dash -1,4 | pt 2,2 e solution]]",
+       "c": ""
+      },
+      {
        "w": "A point on both lines satisfies both equations",
        "r": "Use the meaning of a graph."
       }
@@ -79,6 +83,10 @@ window.UNITS.f4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 6 -3 8 | grid | line 1,2 | dash 2,-1 | pt 3,5 se (3, 5)]]",
+       "c": ""
+      },
       {
        "w": "$x = 3$: $x + 2 = 5$ and $2x - 1 = 5$",
        "r": "Test the point in both equations."
@@ -115,6 +123,10 @@ window.UNITS.f4={
      ],
      "sol": [
       {
+       "f": "[[plot -2 5 -1 11 | line 3,1 | dash 1,5 | pt 1,4 se (1, 4) | pt 2,7 se (2, 7)]]",
+       "c": "(1, 4) is on the first line only. The lines cross at (2, 7)."
+      },
+      {
        "w": "$x + 5 = 6 \\ne 4$",
        "r": "Substitute into the second equation too."
       }
@@ -142,6 +154,10 @@ window.UNITS.f4={
          "w": "$2(2) - 3 = 1$, so yes",
          "r": "Substitute into the second equation. Both are true.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 2,3 e (2, 3)]]",
+         "c": ""
         }
        ],
        "ans": "Yes"
@@ -160,6 +176,10 @@ window.UNITS.f4={
          "w": "No, because the second equation is false",
          "r": "A solution must make both true.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 4,1 ne (4, 1)]]",
+         "c": "(4, 1) is on the solid line only."
         }
        ],
        "ans": "No"
@@ -217,7 +237,7 @@ window.UNITS.f4={
      "id": "f4-p1-m4",
      "type": "mcq",
      "kind": "Solving by graphing",
-     "stem": "The graphs of $y = \\dfrac12 x + 1$ and $y = 4 - x$ cross at $(2, 2)$. What is the solution of $\\dfrac12 x + 1 = 4 - x$?",
+     "stem": "The graphs of $y = \\dfrac12 x + 1$ and $y = 4 - x$ cross at $(2, 2)$. What is the solution of $\\dfrac12 x + 1 = 4 - x$?\n\n[[plot -3 6 -2 6 | grid | line 0.5,1 | dash -1,4 | pt 2,2 e (2, 2)]]",
      "opts": [
       {
        "t": "$x = 1$",
@@ -274,6 +294,10 @@ window.UNITS.f4={
          "w": "$y = \\dfrac12$",
          "r": "Put $x = 3$ into the first equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -2 6 | grid | line 0.5,-1 | dash -1.5,5 | pt 3,0.5 se (3, ½)]]",
+         "c": ""
         }
        ],
        "ans": "$(3, \\tfrac12)$"
@@ -292,6 +316,10 @@ window.UNITS.f4={
          "w": "$k = -\\dfrac12$",
          "r": "Subtract $2$ and divide by $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -2 6 | grid | line 0.5,-1 | dash -1.5,5 | dash -0.5,2 | pt 3,0.5 n (3, ½)]]",
+         "c": "The third line passes through the same point."
         }
        ],
        "ans": "$k = -\\dfrac12$"
@@ -450,6 +478,10 @@ window.UNITS.f4={
          "w": "$y = 8$",
          "r": "Substitute $x = 4$ into $y = x + 4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 0 14 | line 1,4 | dash -1,12 | pt 4,8 e (4, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 8)$"
@@ -511,6 +543,10 @@ window.UNITS.f4={
          "w": "$y = 3$",
          "r": "Substitute $x = 4$ into $y = 11 - 2x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -4 12 | line -2,11 | dash 1.5,-3 | pt 4,3 e (4, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 3)$"
@@ -546,6 +582,10 @@ window.UNITS.f4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 40 -8 16 | line 0.2,3 | dash 0.5,-6 | pt 30,9 nw (30, 9)]]",
+       "c": "Setting the two expressions equal finds where the lines cross."
+      },
       {
        "w": "$y = y$, so the right sides are equal",
        "r": "Substitute one expression for $y$."
@@ -755,6 +795,10 @@ window.UNITS.f4={
          "w": "$y = 3$",
          "r": "Subtract $6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 11 -3 10 | line -1,9 | dash 1,-3 | pt 6,3 e (6, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(6, 3)$"
@@ -816,6 +860,10 @@ window.UNITS.f4={
          "w": "$y = 3$",
          "r": "Subtract $4$, then divide by $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -5 6 | grid | line -0.6667,4.3333 | dash 4,-5 | pt 2,3 ne (2, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(2, 3)$"
@@ -854,6 +902,10 @@ window.UNITS.f4={
          "w": "$y = 6$",
          "r": "Put $x = 4$ into $3x - 2y = 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 -2 14 | line -1.5,12 | dash 1.5,0 | pt 4,6 e (4, 6)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 6)$"
@@ -907,6 +959,10 @@ window.UNITS.f4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-1]]",
+       "c": "Parallel lines have no point in common."
+      },
+      {
        "w": "Parallel lines have the same slope and different intercepts",
        "r": "They never cross."
       }
@@ -941,6 +997,10 @@ window.UNITS.f4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]]",
+       "c": "Both lines have slope 2, so they never meet."
+      },
       {
        "w": "Both slopes are $2$, intercepts are $3$ and $-1$",
        "r": "Compare the slopes and intercepts."
@@ -1022,6 +1082,10 @@ window.UNITS.f4={
          "w": "One solution, $(0, 2)$",
          "r": "The lines share only their intercept.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4 8 | grid | line 3,2 | dash -3,2 | pt 0,2 e (0, 2)]]",
+         "c": ""
         }
        ],
        "ans": "One"
@@ -1078,6 +1142,10 @@ window.UNITS.f4={
          "w": "No solution",
          "r": "The lines are parallel.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,-1 | dash 1,-2]]",
+         "c": "The same slope and different intercepts."
         }
        ],
        "ans": "No solution"
@@ -1115,6 +1183,10 @@ window.UNITS.f4={
        "marks": 3,
        "text": "For $a = 6$, which $b$ gives infinitely many solutions, and which give none?",
        "sol": [
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | line 0.75,2 | dash 0.75,-1]]",
+         "c": "When a = 6 both lines have slope ¾. They are the same line only if the intercepts match."
+        },
         {
          "w": "Intercepts: $-\\dfrac{b}{8} = 2$",
          "r": "Match the $y$-intercepts for one line.",
@@ -1182,6 +1254,10 @@ window.UNITS.f4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | half 1,0 >= | half -1,2 >]]",
+       "c": "The darkest region, where the two shaded regions overlap, is the solution."
+      },
+      {
        "w": "Every inequality must hold",
        "r": "Recall what a system means."
       }
@@ -1216,6 +1292,10 @@ window.UNITS.f4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 5 -2 4 | grid | half 2,0 <= | half -1,1 > | pt 1,1 e (1, 1)]]",
+       "c": "(1, 1) is in the overlap."
+      },
       {
        "w": "$1 \\le 2$ and $1 > 0$",
        "r": "Test the point in both."
@@ -1252,6 +1332,10 @@ window.UNITS.f4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | half 1,3 > | half 1,-1 <]]",
+       "c": "The two shaded regions never overlap."
+      },
+      {
        "w": "$x + 3 > x - 1$ for all $x$",
        "r": "Compare the two boundaries."
       }
@@ -1279,6 +1363,10 @@ window.UNITS.f4={
          "w": "Yes",
          "r": "Both are true.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 -1 8 | grid | half -1,6 <= | half 0,2 >= | pt 3,2 n (3, 2)]]",
+         "c": "(3, 2) is in the overlap. Its edge is included."
         }
        ],
        "ans": "Yes"
@@ -1297,6 +1385,10 @@ window.UNITS.f4={
          "w": "No",
          "r": "One inequality fails.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 -1 8 | grid | half -1,6 <= | half 0,2 >= | pt 5,3 e (5, 3)]]",
+         "c": "(5, 3) is outside the overlap."
         }
        ],
        "ans": "No"
@@ -1381,6 +1473,10 @@ window.UNITS.f4={
          "w": "$y = 9, 10, 11, 12$",
          "r": "Keep whole numbers in both ranges.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 45 0 45 | half -1,40 <= | half -0.4,20 >= | seg 28,8.8 28,12 | va 28 | xl small cakes x | yl large cakes y]]",
+         "c": "On the line x = 28, the overlap runs from y = 8.8 to y = 12."
         }
        ],
        "ans": "$9$ to $12$"
@@ -1423,6 +1519,10 @@ window.UNITS.f4={
    ],
    "sol": [
     {
+     "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-2]]",
+     "c": "Parallel lines never cross."
+    },
+    {
      "w": "Parallel lines never cross",
      "r": "Compare slopes, then intercepts."
     }
@@ -1464,6 +1564,10 @@ window.UNITS.f4={
        "w": "$y = -2$",
        "r": "Substitute back for $y$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 8 -5 5 | grid | line -1.3333,2 | dash 2,-8 | pt 3,-2 e (3, −2)]]",
+       "c": "The two lines cross at (3, −2)."
       }
      ],
      "ans": "$(3, -2)$"
@@ -1561,6 +1665,10 @@ window.UNITS.f4={
    ],
    "sol": [
     {
+     "f": "[[plot -2 8 -1 8 | grid | half 1,1 > | half 0,6 <= | pt 2,5 n (2, 5) | pt 4,5 e (4, 5)]]",
+     "c": "(2, 5) is in the overlap. (4, 5) is on the dashed line, so it is not."
+    },
+    {
      "w": "Test each inequality",
      "r": "A solution must satisfy both."
     }
@@ -1610,6 +1718,10 @@ window.UNITS.f4={
        "w": "No",
        "r": "One inequality fails.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 55 0 45 | half -1,40 <= | half -0.6,30 >= | pt 10,20 w (10, 20) | xl small shirts x | yl large shirts y]]",
+       "c": "(10, 20) is below the lower line, outside the overlap."
       }
      ],
      "ans": "No"

@@ -8,6 +8,7 @@ How many solutions does $|2x - 6| = 0$ have?
 - two :: Two cases give the same value here.
 - none :: Zero is a possible absolute value.
 - infinitely many :: Only one value of $x$ works.
+>> [[plot -1 7 -1 7 | grid | fn abs(2x-6) | pt 3,0 ne (3, 0)]] || The graph touches the x-axis once.
 >> $2x - 6 = 0$, so $x = 3$ || An absolute value is $0$ only when the inside is $0$.
 ?? abs(2*3-6)==0
 @@frq 5 | Advanced | Absolute value equation
@@ -16,6 +17,7 @@ How many solutions does $|2x - 6| = 0$ have?
 >> $2x + 1 = 7$ or $2x + 1 = -7$ || Write both cases. || M1
 >> $x = 3$ || Solve the first case. || A1
 >> $x = -4$ || Solve the second case. || A1
+>> [[nl -6 6 1 | {-4} U {3}]]
 = $x = 3, -4$
 ?? 3*abs(2*3+1)-4==17 and 3*abs(2*(-4)+1)-4==17
 (b) [2] For which $k$ does $|x - 2| = k$ have no solution?

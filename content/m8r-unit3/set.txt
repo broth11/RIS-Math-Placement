@@ -1,5 +1,8 @@
 @@mcq 1 | Key idea
 Two parallel lines are cut by a transversal. Corresponding angles are
+
+[[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1,-2.5 8.5,6.875 | para 7,0 10,0 | para 8,4 10,4 | ang 6.2,4 10,4 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]]
+
 * equal :: They sit in matching positions.
 - supplementary :: That is true of same-side interior angles.
 - complementary :: They need not add to $90^\circ$.
@@ -11,10 +14,14 @@ The sum of the interior angles of a hexagon is found from
 - $6 \cdot 180^\circ$ :: That counts angles at the center too.
 - $(6 - 1) \cdot 180^\circ$ :: Subtract $2$, not $1$.
 - $360^\circ \div 6$ :: That is one exterior angle of a regular hexagon.
+>> [[geo auto 200 180 | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash -2.5,-4.33 5,0 | dash -2.5,-4.33 2.5,4.33 | dash -2.5,-4.33 -2.5,4.33]] || A hexagon splits into 6 − 2 = 4 triangles.
 >> $4 \cdot 180 = 720$ || Count the triangles.
 ?? (6-2)*180==720
 @@frq 2 | On-level | Triangle angles
 The angles of a triangle are $x^\circ$, $(x + 20)^\circ$ and $(2x - 12)^\circ$.
+
+[[geo auto 330 230 | poly 0,0 9,0 6.101,5.689 | ang 0,0 6.101,5.689 9,0 x° | ang 9,0 0,0 6.101,5.689 (x + 20)° | ang 6.101,5.689 9,0 0,0 (2x − 12)°]]
+
 (a) [3] Find the three angles.
 >> $x + x + 20 + 2x - 12 = 180$ || Angles of a triangle add to $180$. || M1
 >> $4x = 172$, so $x = 43$ || Collect terms and solve. || M1
@@ -24,6 +31,7 @@ The angles of a triangle are $x^\circ$, $(x + 20)^\circ$ and $(2x - 12)^\circ$.
 @@frq 1,3 | On-level | Regular polygon
 A regular polygon has interior angles of $140^\circ$.
 (a) [2] Find one exterior angle.
+>> [[geo auto 200 190 | poly -1.71,-4.698 1.71,-4.698 4.33,-2.5 4.924,0.868 3.214,3.83 0,5 -3.214,3.83 -4.924,0.868 -4.33,-2.5 | ang 1.71,-4.698 -1.71,-4.698 4.33,-2.5 140° | dash 1.71,-4.698 4.446,-4.698 | ang 1.71,-4.698 4.446,-4.698 4.33,-2.5]] || The interior and exterior angles make a straight line.
 >> $180 - 140$ || Angles on a straight line. || M1
 >> $40^\circ$ || Work out the difference. || A1
 = $40^\circ$
@@ -35,6 +43,9 @@ A regular polygon has interior angles of $140^\circ$.
 ?? R(360,40)==9
 @@frq 4 | Advanced | Shadows
 At the same time of day, a $1.6$ m girl casts a $2.4$ m shadow and a tree casts a $10.5$ m shadow.
+
+[[geo auto 320 180 | poly 0,0 3,0 3,2 | rt 3,0 0,0 3,2 | side 3,0 0,0 2.4 m | side 3,2 3,0 1.6 m | poly 6,0 17,0 17,7.33 | rt 17,0 6,0 17,7.33 | side 17,0 6,0 10.5 m | side 17,7.33 17,0 h]]
+
 (a) [2] Why are the two triangles similar?
 >> Both have a right angle at the ground || Compare the first pair of angles. || M1
 >> The sun's rays make equal angles, so angle-angle applies || Give the second pair and the rule. || R1

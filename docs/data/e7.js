@@ -183,7 +183,7 @@ window.UNITS.e7={
       {
        "label": "a",
        "marks": 2,
-       "text": "A square garden has area $196$ m². Find the length of its fence.",
+       "text": "A square garden has area $196$ m². Find the length of its fence.\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 196 m²]]",
        "sol": [
         {
          "w": "Side $= \\sqrt{196} = 14$ m",
@@ -287,7 +287,7 @@ window.UNITS.e7={
       {
        "label": "b",
        "marks": 2,
-       "text": "A cube has volume $216$ cm³. Find the area of one face.",
+       "text": "A cube has volume $216$ cm³. Find the area of one face.\n\n[[solid box 6 6 6 | cap volume 216 cm³]]",
        "sol": [
         {
          "w": "Side $= \\sqrt[3]{216} = 6$ cm",
@@ -385,6 +385,10 @@ window.UNITS.e7={
      ],
      "sol": [
       {
+       "f": "[[nl 5 8 | √40: {6.325}]]",
+       "c": "√40 is between √36 = 6 and √49 = 7."
+      },
+      {
        "w": "$6^2 = 36$ and $7^2 = 49$",
        "r": "Find perfect squares on each side."
       }
@@ -455,6 +459,10 @@ window.UNITS.e7={
      ],
      "sol": [
       {
+       "f": "[[nl 3 6 | √20: {4.472}]]",
+       "c": "√20 is between √16 = 4 and √25 = 5."
+      },
+      {
        "w": "$4^2 < 20 < 5^2$, so $\\sqrt{20}$ is between $4$ and $5$",
        "r": "Test with squares."
       }
@@ -474,6 +482,10 @@ window.UNITS.e7={
        "text": "Estimate $\\sqrt{60}$ to the nearest whole number.",
        "sol": [
         {
+         "f": "[[nl 6 9 | √60: {7.746}]]",
+         "c": "√60 is between 7 and 8, and closer to 8."
+        },
+        {
          "w": "$7^2 = 49$ and $8^2 = 64$",
          "r": "Find the squares around $60$.",
          "m": "M1"
@@ -491,6 +503,10 @@ window.UNITS.e7={
        "marks": 2,
        "text": "Order $5.5$, $\\sqrt{28}$ and $\\sqrt{33}$ from smallest.",
        "sol": [
+        {
+         "f": "[[nl 5 6 0.5 | √28: {5.292} | 5.5: {5.5} | √33: {5.745}]]",
+         "c": ""
+        },
         {
          "w": "$5.5^2 = 30.25$",
          "r": "Compare squares.",
@@ -535,7 +551,7 @@ window.UNITS.e7={
       {
        "label": "b",
        "marks": 2,
-       "text": "A square has area $30$ m². Is its side more or less than $5.5$ m?",
+       "text": "A square has area $30$ m². Is its side more or less than $5.5$ m?\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 30 m²]]",
        "sol": [
         {
          "w": "$5.5^2 = 30.25$",
@@ -624,7 +640,7 @@ window.UNITS.e7={
      "id": "e7-p3-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "In $a^2 + b^2 = c^2$, which side is $c$?",
+     "stem": "In $a^2 + b^2 = c^2$, which side is $c$?\n\n[[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 b | side 4,3 4,0 a | side 0,0 4,3 c]]",
      "opts": [
       {
        "t": "Either leg",
@@ -659,7 +675,7 @@ window.UNITS.e7={
      "id": "e7-p3-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "A right triangle has legs $6$ and $8$. What is the hypotenuse?",
+     "stem": "A right triangle has legs $6$ and $8$. What is the hypotenuse?\n\n[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 ?]]",
      "opts": [
       {
        "t": "$14$",
@@ -698,7 +714,7 @@ window.UNITS.e7={
      "id": "e7-p3-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?",
+     "stem": "A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?\n\n[[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 ? | side 12,5 12,0 5 | side 0,0 12,5 13]]",
      "opts": [
       {
        "t": "They should subtract: $13^2 - 5^2$",
@@ -739,7 +755,7 @@ window.UNITS.e7={
       {
        "label": "a",
        "marks": 2,
-       "text": "A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.",
+       "text": "A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.\n\n[[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 ?]]",
        "sol": [
         {
          "w": "$c^2 = 9^2 + 12^2 = 225$",
@@ -757,7 +773,7 @@ window.UNITS.e7={
       {
        "label": "b",
        "marks": 2,
-       "text": "A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.",
+       "text": "A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.\n\n[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 ? | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]",
        "sol": [
         {
          "w": "$b^2 = 17^2 - 8^2 = 225$",
@@ -780,7 +796,7 @@ window.UNITS.e7={
      "type": "frq",
      "level": "On-level",
      "title": "In a rectangle",
-     "stem": "A rectangle is $24$ cm long and $10$ cm wide.",
+     "stem": "A rectangle is $24$ cm long and $10$ cm wide.\n\n[[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10]]",
      "parts": [
       {
        "label": "a",
@@ -826,7 +842,7 @@ window.UNITS.e7={
      "type": "frq",
      "level": "Advanced",
      "title": "Ladder",
-     "stem": "A $6$ m ladder leans against a wall. Its foot is $2$ m from the wall.",
+     "stem": "A $6$ m ladder leans against a wall. Its foot is $2$ m from the wall.\n\n[[geo auto | seg -0.8,0 2.5,0 | seg 2,0 2,6.339 | bold 0,0 2,5.66 | rt 2,0 0,0 2,5.66 | side 2,0 0,0 2 m | side 2,5.66 2,0 h | side 0,0 2,5.66 6 m]]",
      "parts": [
       {
        "label": "a",
@@ -912,6 +928,10 @@ window.UNITS.e7={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25]]",
+       "c": ""
+      },
+      {
        "w": "$7^2 + 24^2 = 625 = 25^2$",
        "r": "Test the two shorter squares against the longest."
       }
@@ -986,6 +1006,10 @@ window.UNITS.e7={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -1 7 | grid | seg 1,2 4,6 | slope 1,2 4,6 | pt 1,2 w (1, 2) | pt 4,6 n (4, 6)]]",
+       "c": "The run is 3 and the rise is 4. The distance is the hypotenuse."
+      },
+      {
        "w": "$d = \\sqrt{(4-1)^2 + (6-2)^2} = 5$",
        "r": "Use the Pythagorean theorem on the differences."
       }
@@ -1004,6 +1028,10 @@ window.UNITS.e7={
        "marks": 2,
        "text": "Do $12, 16, 20$ make a right triangle?",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 16 | side 16,12 16,0 12 | side 0,0 16,12 20]]",
+         "c": "The longest side has to be the hypotenuse."
+        },
         {
          "w": "$12^2 + 16^2 = 400$ and $20^2 = 400$",
          "r": "Compare the sum of the squares with the longest side squared.",
@@ -1043,13 +1071,17 @@ window.UNITS.e7={
      "type": "frq",
      "level": "On-level",
      "title": "Distance on a grid",
-     "stem": "Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.",
+     "stem": "Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.\n\n[[plot -6 8 -1 10 | grid | seg -2,1 4,9 | pt -2,1 w A | pt 4,9 e B]]",
      "parts": [
       {
        "label": "a",
        "marks": 3,
        "text": "Find the distance $AB$.",
        "sol": [
+        {
+         "f": "[[plot -6 8 -1 10 | grid | seg -2,1 4,9 | slope -2,1 4,9 | pt -2,1 w A | pt 4,9 n B]]",
+         "c": "AB is the hypotenuse of a right triangle with legs 6 and 8."
+        },
         {
          "w": "Horizontal $4 - (-2) = 6$, vertical $9 - 1 = 8$",
          "r": "Find the two legs.",
@@ -1076,13 +1108,17 @@ window.UNITS.e7={
      "type": "frq",
      "level": "Advanced",
      "title": "Diagonal of a box",
-     "stem": "A box is $3$ cm by $4$ cm by $12$ cm.",
+     "stem": "A box is $3$ cm by $4$ cm by $12$ cm.\n\n[[solid box 5 5 9 | w 4 cm | d 3 cm | h 12 cm]]",
      "parts": [
       {
        "label": "a",
        "marks": 2,
        "text": "Find the diagonal of the $3$ by $4$ base.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 cm | side 4,3 4,0 3 cm | side 0,0 4,3 ?]]",
+         "c": "The base seen from above: its diagonal is the hypotenuse of a right triangle."
+        },
         {
          "w": "$d^2 = 3^2 + 4^2 = 25$",
          "r": "Use the two sides of the base.",
@@ -1101,6 +1137,10 @@ window.UNITS.e7={
        "marks": 2,
        "text": "Find the diagonal from one corner to the opposite corner of the box.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 cm | side 5,12 5,0 12 cm | side 0,0 5,12 ?]]",
+         "c": "Stand this triangle inside the box, with the base diagonal along the bottom."
+        },
         {
          "w": "$D^2 = 5^2 + 12^2 = 169$",
          "r": "Use the base diagonal and the height as legs.",
@@ -1152,6 +1192,10 @@ window.UNITS.e7={
    ],
    "sol": [
     {
+     "f": "[[nl 7 10 | √70: {8.367}]]",
+     "c": "√70 is between √64 = 8 and √81 = 9."
+    },
+    {
      "w": "$8^2 = 64$ and $9^2 = 81$",
      "r": "Find the squares on both sides."
     }
@@ -1167,7 +1211,7 @@ window.UNITS.e7={
    "type": "frq",
    "level": "On-level",
    "title": "A ladder",
-   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.",
+   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.\n\n[[geo auto | seg -1,0 3.125,0 | seg 2.5,0 2.5,6.72 | bold 0,0 2.5,6 | rt 2.5,0 0,0 2.5,6 | side 2.5,0 0,0 2.5 m | side 2.5,6 2.5,0 h | side 0,0 2.5,6 6.5 m]]",
    "parts": [
     {
      "label": "a",
@@ -1205,7 +1249,7 @@ window.UNITS.e7={
    "type": "frq",
    "level": "Advanced",
    "title": "Three points",
-   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.",
+   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.\n\n[[plot -5 11 -2 10 | grid | poly -3,1 5,7 8,3 | pt -3,1 w P | pt 5,7 n Q | pt 8,3 e T]]",
    "parts": [
     {
      "label": "a",
@@ -1299,7 +1343,7 @@ window.UNITS.e7={
    "type": "frq",
    "level": "On-level",
    "title": "A square garden",
-   "stem": "A square garden has area $90$ m².",
+   "stem": "A square garden has area $90$ m².\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 90 m²]]",
    "parts": [
     {
      "label": "a",

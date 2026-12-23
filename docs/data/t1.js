@@ -198,6 +198,10 @@ window.UNITS.t1={
          "w": "Degree $3$, cubic",
          "r": "A polynomial of degree $3$ is called cubic.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -35 25 | fn -3x(x-4)^2]]",
+         "c": "The graph of this cubic falls to the right, because the leading coefficient is negative."
         }
        ],
        "ans": "Degree $3$, cubic"
@@ -369,6 +373,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -3 4 -4 9 | fn x^3-2x^2-x+4 | pt 0,4 nw (0, 4)]]",
+       "c": "An example with constant term 4: the graph crosses the y-axis at 4."
+      },
+      {
        "w": "$f(0) = a_n(0)^n + \\dots + a_1(0) + a_0 = a_0$",
        "r": "All the terms containing $x$ vanish."
       }
@@ -403,6 +411,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 4 -7 7 | fn (x-2)(x+1)^2/2 | pt 2,0 se (2, 0)]]",
+       "c": "An example of a graph with g(2) = 0."
+      },
       {
        "w": "$(2, g(2)) = (2, 0)$",
        "r": "A point with output $0$ lies on the $x$-axis."
@@ -507,7 +519,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "Advanced",
      "title": "A model",
-     "stem": "The volume of a box, in cm$^3$, is $V(x) = x(20 - 2x)(14 - 2x)$, where $x$ cm is the height.",
+     "stem": "The volume of a box, in cm$^3$, is $V(x) = x(20 - 2x)(14 - 2x)$, where $x$ cm is the height.\n\n[[solid box 9 6 2.5 | w 20 − 2x | d 14 − 2x | h x]]",
      "parts": [
       {
        "label": "a",
@@ -541,6 +553,10 @@ window.UNITS.t1={
          "w": "A side cannot have a negative length, so $x = 8$ is not possible.",
          "r": "The domain is $0 < x < 7$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 8 0 400 | fn x(20-2x)(14-2x) ; 0 7 | pt 3,336 e (3, 336) | xl height x (cm) | yl volume (cm³)]]",
+         "c": "The model only makes sense for x between 0 and 7."
         }
        ],
        "ans": "One side would be $-2$ cm long"
@@ -593,6 +609,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -9 9 | fn x^4-3x^2-1 | fd -x^3+3x]]",
+       "c": "The solid graph has even degree and a positive leading coefficient. The dashed graph has odd degree and a negative leading coefficient."
+      },
+      {
        "w": "$f(x) \\approx a_n x^n$ for large $|x|$",
        "r": "The term of greatest degree dominates."
       }
@@ -627,6 +647,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 4 -40 40 | fn -2x^5+4x^2]]",
+       "c": ""
+      },
       {
        "w": "$x \\to -\\infty$: $-2x^5 \\to +\\infty$",
        "r": "A negative number to an odd power is negative, and $-2$ times it is positive."
@@ -667,6 +691,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -25 15 | fn 7x^2-x^4]]",
+       "c": "Both ends of the graph go down."
+      },
+      {
        "w": "$g(x) = -x^4 + 7x^2$",
        "r": "Write in standard form first."
       },
@@ -698,6 +726,10 @@ window.UNITS.t1={
          "w": "$f(x) \\to +\\infty$ at both ends",
          "r": "An even power is positive on both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -10 25 | fn 3x^4-8x+1]]",
+         "c": ""
         }
        ],
        "ans": "$f(x) \\to \\infty$ at both ends"
@@ -744,6 +776,10 @@ window.UNITS.t1={
          "w": "As $x \\to +\\infty$, $g(x) \\to -\\infty$",
          "r": "$-x^3$ is negative when $x$ is positive.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 7 -20 35 | fn -x(x+2)(x-5) | pt -2,0 sw −2 | pt 5,0 ne 5]]",
+         "c": ""
         }
        ],
        "ans": "Up on the left, down on the right"
@@ -790,6 +826,10 @@ window.UNITS.t1={
          "w": "Least degree $4$",
          "r": "A polynomial of degree $n$ has at most $n$ zeros.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 4 -10 10 | -1,0,5,0,-4 | pt -2,0 nw | pt -1,0 nw | pt 1,0 ne | pt 2,0 ne]]",
+         "c": "The graph crosses the x-axis 4 times."
         }
        ],
        "ans": "$4$"
@@ -844,6 +884,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -5 4 -10 14 | fn (x-2)(x+1)(x+3) | pt -3,0 nw −3 | pt -1,0 ne −1 | pt 2,0 nw 2]]",
+       "c": ""
+      },
+      {
        "w": "$x - 2 = 0$, $x + 1 = 0$ or $x + 3 = 0$",
        "r": "A product is zero when a factor is zero."
       }
@@ -878,6 +922,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 4 -10 14 | fn (x-2)(x+1)(x+3) | pt 0,-6 w (0, −6)]]",
+       "c": ""
+      },
       {
        "w": "$f(0) = (-2)(1)(3) = -6$",
        "r": "Substitute $x = 0$."
@@ -960,9 +1008,13 @@ window.UNITS.t1={
          "m": "M1"
         },
         {
-         "w": "Draw through $(-2,0)$, $(0,6)$, $(1,0)$ and $(3,0)$ [[plot -4 5 -10 10 | 1,-2,-5,6 | @ -2,0 1,0 3,0 0,6]]",
+         "w": "Draw through $(-2,0)$, $(0,6)$, $(1,0)$ and $(3,0)$",
          "r": "Join the points with one smooth curve.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 5 -10 10 | fn (x+2)(x-1)(x-3) | grid | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 3,0 se 3 | pt 0,6 w (0, 6)]]",
+         "c": ""
         }
        ],
        "ans": "A cubic through $(-2,0)$, $(0,6)$, $(1,0)$, $(3,0)$"
@@ -1024,7 +1076,7 @@ window.UNITS.t1={
          "m": "M1"
         },
         {
-         "w": "[[plot -4 4 -16 16 | -1,0,4,0 | @ -2,0 0,0 2,0]]",
+         "w": "[[plot -4 4 -16 16 | fn -x^3+4x | grid | pt -2,0 ne −2 | pt 0,0 se | pt 2,0 ne 2 | pt -3,15 e (−3, 15) | pt 3,-15 w (3, −15)]]",
          "r": "Draw through the zeros and the table points.",
          "m": "A1"
         }
@@ -1075,7 +1127,7 @@ window.UNITS.t1={
          "m": "M1"
         },
         {
-         "w": "[[plot -3 4 -6 8 | 1,-3,0,4 | @ -1,0 2,0 0,4]]",
+         "w": "[[plot -3 4 -6 8 | fn (x+1)(x-2)^2 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,4 ne (0, 4)]]",
          "r": "Join the intercepts with a smooth curve.",
          "m": "A1"
         }
@@ -1129,6 +1181,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 6 -6 7 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]]",
+       "c": "An example. The function is positive where its graph is above the x-axis."
+      },
       {
        "w": "$f(x) > 0$",
        "r": "The $y$-value of each point is greater than zero."
@@ -1200,6 +1256,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -6 8 | fn x^2-4 | under x^2-4 ; -2 2 | pt -2,0 nw −2 | pt 2,0 ne 2]]",
+       "c": "The shaded part shows where the graph is below the x-axis."
+      },
+      {
        "w": "$x^2 - 4 = 0$ at $x = \\pm2$",
        "r": "Find where the graph meets the axis."
       },
@@ -1231,6 +1291,10 @@ window.UNITS.t1={
          "w": "$(-\\infty, -1) \\cup (3, \\infty)$",
          "r": "The graph is above the axis outside the zeros.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 6 -6 8 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]]",
+         "c": "The shaded parts show where f(x) > 0."
         }
        ],
        "ans": "$(-\\infty, -1) \\cup (3, \\infty)$"
@@ -1300,6 +1364,10 @@ window.UNITS.t1={
          "w": "$(-\\infty, -\\sqrt3) \\cup (0, \\sqrt3)$",
          "r": "Test $g(1) = -2 < 0$ as well.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -5 5 | fn x^3-3x | under x^3-3x ; -3 -1.732 | under x^3-3x ; 0 1.732 | pt -1.732,0 nw −√3 | pt 1.732,0 ne √3 | pt 0,0 ne]]",
+         "c": "The shaded parts show where g(x) < 0."
         }
        ],
        "ans": "$(-\\infty, -\\sqrt3) \\cup (0, \\sqrt3)$"
@@ -1333,6 +1401,10 @@ window.UNITS.t1={
          "w": "$h(x) > 0$ on $(-\\infty, -2)$",
          "r": "Only the first test value is positive.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 3 -10 12 | fn -(x+2)(x-1)^2 | under -(x+2)(x-1)^2 ; -4 -2 | pt -2,0 ne −2 | pt 1,0 n 1]]",
+         "c": ""
         }
        ],
        "ans": "$(-\\infty, -2)$"
@@ -1351,6 +1423,10 @@ window.UNITS.t1={
          "w": "So the sign of $h$ near $1$ depends only on $-(x + 2)$, which stays negative",
          "r": "$-(x+2) < 0$ near $x = 1$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 3 -10 12 | fn -(x+2)(x-1)^2 | pt 1,0 n 1]]",
+         "c": "The graph touches the axis at x = 1 and stays below it on both sides."
         }
        ],
        "ans": "The repeated factor is squared, so it cannot change sign"
@@ -1608,7 +1684,7 @@ window.UNITS.t1={
       {
        "label": "b",
        "marks": 2,
-       "text": "A rectangle has length $3x^2 + 2$ and perimeter $10x^2 + 6x$. Find its width.",
+       "text": "A rectangle has length $3x^2 + 2$ and perimeter $10x^2 + 6x$. Find its width.\n\n[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 3x² + 2 | side 9,5 9,0 w]]",
        "sol": [
         {
          "w": "$2W = 10x^2 + 6x - 2(3x^2 + 2)$",
@@ -1671,6 +1747,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[area x² −x 3 | x 2 | x³ −x² 3x ; 2x² −2x 6]]",
+       "c": "There are 2 × 3 = 6 parts."
+      },
+      {
        "w": "$2 \\times 3 = 6$",
        "r": "Every term of one bracket meets every term of the other."
       }
@@ -1705,6 +1785,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x −4 | x 6 | x² −4x ; 6x −24]]",
+       "c": "The middle parts add to 2x."
+      },
       {
        "w": "$x^2 + 6x - 4x - 24$",
        "r": "Multiply each term by each term."
@@ -1768,6 +1852,10 @@ window.UNITS.t1={
          "w": "$8x^5 + 20x^4 - 12x^3$",
          "r": "Add the exponents.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 2x² 5x −3 | 4x³ | 8x⁵ 20x⁴ −12x³]]",
+         "c": ""
         }
        ],
        "ans": "$8x^5 + 20x^4 - 12x^3$"
@@ -1786,6 +1874,10 @@ window.UNITS.t1={
          "w": "$2x^2 + 7x - 15$",
          "r": "Combine the $x$ terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 2x −3 | x 5 | 2x² −3x ; 10x −15]]",
+         "c": ""
         }
        ],
        "ans": "$2x^2 + 7x - 15$"
@@ -1840,6 +1932,10 @@ window.UNITS.t1={
          "w": "$2x^3 + x^2 - 11x + 12$",
          "r": "Add the matching boxes.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 2x² −5x 4 | x 3 | 2x³ −5x² 4x ; 6x² −15x 12]]",
+         "c": ""
         }
        ],
        "ans": "$2x^3 + x^2 - 11x + 12$"
@@ -1878,6 +1974,10 @@ window.UNITS.t1={
          "w": "$2x^3 - 3x^2 - 8x - 3$",
          "r": "Combine like terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x² −2x −3 | 2x 1 | 2x³ −4x² −6x ; x² −2x −3]]",
+         "c": "First expand (x + 1)(x − 3) = x² − 2x − 3, then multiply by 2x + 1."
         }
        ],
        "ans": "$2x^3 - 3x^2 - 8x - 3$"
@@ -1930,6 +2030,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[area 3m −5 | 3m −5 | 9m² −15m ; −15m 25]]",
+       "c": "The middle parts add to −30m."
+      },
+      {
        "w": "$(3m)^2 - 2(3m)(5) + 5^2$",
        "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$."
       }
@@ -1964,6 +2068,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x 9 | x −9 | x² 9x ; −9x −81]]",
+       "c": "The middle parts add to 0."
+      },
       {
        "w": "$(a + b)(a - b) = a^2 - b^2$",
        "r": "The difference of squares pattern."
@@ -2027,6 +2135,10 @@ window.UNITS.t1={
          "w": "$x^2 + 14x + 49$",
          "r": "Work out each term.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
+         "c": ""
         }
        ],
        "ans": "$x^2 + 14x + 49$"
@@ -2045,6 +2157,10 @@ window.UNITS.t1={
          "w": "$9x^2 - 16$",
          "r": "Square $3x$ and $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 3x −4 | 3x 4 | 9x² −12x ; 12x −16]]",
+         "c": ""
         }
        ],
        "ans": "$9x^2 - 16$"
@@ -2237,6 +2353,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[area 2x² 1 | 2x | 4x³ 2x]]",
+       "c": "The second part has area 2x, so its width is 1."
+      },
+      {
        "w": "$4x^3 + 2x = 2x(2x^2) + 2x(1)$",
        "r": "Write each term as $2x$ times something."
       }
@@ -2403,7 +2523,7 @@ window.UNITS.t1={
       {
        "label": "b",
        "marks": 2,
-       "text": "The surface area of a solid is $S = 2\\pi r^2 + 2\\pi r h$. Write $S$ in factored form and find $h$ when $S = 80\\pi$ and $r = 4$.",
+       "text": "The surface area of a solid is $S = 2\\pi r^2 + 2\\pi r h$. Write $S$ in factored form and find $h$ when $S = 80\\pi$ and $r = 4$.\n\n[[solid cyl 4 6 | r r | h h]]",
        "sol": [
         {
          "w": "$S = 2\\pi r(r + h)$",
@@ -2465,6 +2585,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x 2 | x² 3 | x³ 2x² ; 3x 6]]",
+       "c": "Each row has the common factor x + 2."
+      },
       {
        "w": "$(x^3 + 2x^2) + (3x + 6)$",
        "r": "Group the first two and last two terms."
@@ -2576,6 +2700,10 @@ window.UNITS.t1={
          "w": "$(x + 5)(x^2 + 2)$",
          "r": "Take out the common bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 5 | x² 2 | x³ 5x² ; 2x 10]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 5)(x^2 + 2)$"
@@ -2675,7 +2803,7 @@ window.UNITS.t1={
      "id": "t1-p11-m1",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "Which is the factorization of $a^3 - b^3$?",
+     "stem": "Which is the factorization of $a^3 - b^3$?\n\n[[solid box 5 5 5 | w a | box 2.5 2.5 2.5 | w b]]",
      "opts": [
       {
        "t": "$(a - b)^3$",
@@ -3017,6 +3145,10 @@ window.UNITS.t1={
          "w": "$(x^2 + 3)(x^2 + 7)$",
          "r": "Put $x^2$ back.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x² 7 | x² 3 | x⁴ 7x² ; 3x² 21]]",
+         "c": ""
         }
        ],
        "ans": "$(x^2 + 3)(x^2 + 7)$"
@@ -3414,6 +3546,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -14 14 | fn x^3 | dash 4,0 | pt -2,-8 e (−2, −8) | pt 0,0 se | pt 2,8 w (2, 8)]]",
+       "c": "The graphs of y = x³ and y = 4x meet at three points. Dividing by x would lose x = 0."
+      },
+      {
        "w": "$x^3 - 4x = 0$",
        "r": "Collect everything on one side."
       },
@@ -3488,6 +3624,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -6 5 -9 9 | fn (x-2)(x+3) | dash 0,6 | pt -4,6 sw x = −4 | pt 3,6 se x = 3]]",
+       "c": "The graph meets y = 6 at x = −4 and x = 3."
+      },
+      {
        "w": "$x^2 + x - 12 = 0$, so $(x + 4)(x - 3) = 0$",
        "r": "Expand, subtract $6$, then factor."
       }
@@ -3515,6 +3655,10 @@ window.UNITS.t1={
          "w": "$x = 0, 5, -7$",
          "r": "Solve each equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 7 -200 320 | fn 2x(x-5)(x+7) | pt -7,0 nw −7 | pt 0,0 ne 0 | pt 5,0 nw 5]]",
+         "c": ""
         }
        ],
        "ans": "$x = -7, 0, 5$"
@@ -3553,6 +3697,10 @@ window.UNITS.t1={
          "w": "$n = -3, 2, -2$",
          "r": "Set each factor equal to zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -16 10 | fn (x+3)(x+2)(x-2) | pt -3,0 nw −3 | pt -2,0 ne −2 | pt 2,0 nw 2]]",
+         "c": ""
         }
        ],
        "ans": "$n = -3, -2, 2$"
@@ -3591,6 +3739,10 @@ window.UNITS.t1={
          "w": "$x = \\pm 2, \\pm 3$",
          "r": "Set each factor equal to zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -10 45 | fn x^4-13x^2+36 | pt -3,0 sw −3 | pt -2,0 ne −2 | pt 2,0 nw 2 | pt 3,0 se 3]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\pm2, \\pm3$"
@@ -3644,6 +3796,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -2 5 -5 11 | fn (x-3)^2(x+1) | pt 3,0 s 3 | pt -1,0 nw −1]]",
+       "c": ""
+      },
+      {
        "w": "$(x - 3)^2 \\ge 0$",
        "r": "So the sign of $y$ is the same on both sides of $3$."
       }
@@ -3679,6 +3835,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]]",
+       "c": "At a repeated root the graph touches the x-axis."
+      },
+      {
        "w": "$b^2 - 4ac = 36 - 36 = 0$",
        "r": "A zero discriminant gives one repeated root."
       }
@@ -3713,6 +3873,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 3 -3 10 | fn (x+2)^2 | pt -2,0 s −2]]",
+       "c": "The simplest example, y = (x + 2)²."
+      },
       {
        "w": "$x = -2$ gives factor $x + 2$",
        "r": "Touching means the power is even."
@@ -3759,6 +3923,10 @@ window.UNITS.t1={
          "w": "Touches and turns at $x = 1$",
          "r": "The factor appears twice.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 4 -10 22 | fn (x+4)(x-1)^2 | pt -4,0 nw −4 | pt 1,0 s 1]]",
+         "c": ""
         }
        ],
        "ans": "Crosses at $-4$, touches at $1$"
@@ -3807,7 +3975,7 @@ window.UNITS.t1={
          "m": "M1"
         },
         {
-         "w": "[[plot -2 6 -4 8 | 1,-6,9,0 | @ 0,0 3,0 1,4]]",
+         "w": "[[plot -2 6 -4 8 | fn x(x-3)^2 | grid | pt 0,0 se | pt 3,0 s 3 | pt 1,4 n (1, 4)]]",
          "r": "Draw a smooth curve through $(1, 4)$.",
          "m": "A1"
         }
@@ -3822,7 +3990,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "Advanced",
      "title": "Write the equation",
-     "stem": "The graph of a cubic touches the $x$-axis at $x = 2$, crosses it at $x = -1$, and passes through $(0, 8)$.",
+     "stem": "The graph of a cubic touches the $x$-axis at $x = 2$, crosses it at $x = -1$, and passes through $(0, 8)$.\n\n[[plot -3 5 -6 12 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,8 ne (0, 8)]]",
      "parts": [
       {
        "label": "a",
@@ -3843,6 +4011,10 @@ window.UNITS.t1={
          "w": "$y = 2(x + 1)(x - 2)^2$",
          "r": "$a = 2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 5 -6 12 | fn 2(x+1)(x-2)^2 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,8 ne (0, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 2(x + 1)(x - 2)^2$"
@@ -3930,6 +4102,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -5 7 | fn x^3 | dash 2,1 | pt -1,-1 nw | pt -0.618,-0.236 nw | pt 1.618,4.236 w]]",
+       "c": "The x-coordinates of the three marked points are the solutions."
+      },
+      {
        "w": "$y_1 = x^3$, $y_2 = 2x + 1$",
        "r": "Use G-Solv INTSECT."
       }
@@ -3992,6 +4168,10 @@ window.UNITS.t1={
          "w": "G-Solv ROOT: $x = -0.562 \\ldots$, $x = 1$, $x = 3.561 \\ldots$",
          "r": "Read all three roots.",
          "m": "A1A1"
+        },
+        {
+         "f": "[[plot -2 5 -7 6 | fn x^3-4x^2+x+2 | pt -0.562,0 nw −0.562 | pt 1,0 ne 1.00 | pt 3.562,0 se 3.56]]",
+         "c": ""
         }
        ],
        "ans": "$x = -0.562, 1.00, 3.56$"
@@ -4020,6 +4200,10 @@ window.UNITS.t1={
          "w": "G-Solv INTSECT: $x = -1, 0, 2$",
          "r": "Read the $x$-coordinate of each intersection.",
          "m": "A1A1"
+        },
+        {
+         "f": "[[plot -3 4 -4 18 | fn x^4-2x | fd 3x^2 | pt -1,3 w (−1, 3) | pt 0,0 s | pt 2,12 e (2, 12)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -1, 0, 2$"
@@ -4050,7 +4234,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "Advanced",
      "title": "A box",
-     "stem": "A box has volume $V(x) = x(30 - 2x)(20 - 2x)$ cm$^3$, where $0 < x < 10$.",
+     "stem": "A box has volume $V(x) = x(30 - 2x)(20 - 2x)$ cm$^3$, where $0 < x < 10$.\n\n[[solid box 10 7 3 | w 30 − 2x | d 20 − 2x | h x]]",
      "parts": [
       {
        "label": "a",
@@ -4066,6 +4250,10 @@ window.UNITS.t1={
          "w": "G-Solv INTSECT: $x = 1.87 \\ldots$ and $x = 6.36 \\ldots$",
          "r": "Read both intersections.",
          "m": "A1A1"
+        },
+        {
+         "f": "[[plot 0 12 0 1300 | fn x(30-2x)(20-2x) ; 0 10 | ha 800 | pt 1.875,800 nw 1.88 | pt 6.361,800 ne 6.36 | xl x (cm) | yl volume (cm³)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 1.88$ cm or $6.36$ cm"
@@ -4084,6 +4272,10 @@ window.UNITS.t1={
          "w": "$V \\approx 1060$ cm$^3$ at $x \\approx 3.92$",
          "r": "Read the $y$-coordinate.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 1300 | fn x(30-2x)(20-2x) ; 0 10 | pt 3.924,1056.3 n maximum | xl x (cm) | yl volume (cm³)]]",
+         "c": ""
         }
        ],
        "ans": "$1060$ cm$^3$"
@@ -4207,6 +4399,10 @@ window.UNITS.t1={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -10 14 | fn 2(x-1)(x-5) | pt 1,0 ne 1 | pt 5,0 nw 5 | pt 0,10 e (0, 10)]]",
+       "c": ""
+      },
+      {
        "w": "$f(x) = a(x - 1)(x - 5)$ and $5a = 10$",
        "r": "Use the point to find $a$."
       }
@@ -4239,6 +4435,10 @@ window.UNITS.t1={
          "w": "$f(x) = x^3 - 3x^2 - 10x + 24$",
          "r": "Expand and collect terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 6 -20 40 | fn (x+3)(x-2)(x-4) | pt -3,0 nw −3 | pt 2,0 ne 2 | pt 4,0 se 4]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 3)(x - 2)(x - 4) = x^3 - 3x^2 - 10x + 24$"
@@ -4284,7 +4484,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "Advanced",
      "title": "Use a point",
-     "stem": "A cubic has zeros $-1$, $2$ and $4$, and its graph passes through $(1, -12)$.",
+     "stem": "A cubic has zeros $-1$, $2$ and $4$, and its graph passes through $(1, -12)$.\n\n[[plot -3 6 -20 12 | grid | pt -1,0 nw −1 | pt 2,0 ne 2 | pt 4,0 ne 4 | pt 1,-12 e (1, −12)]]",
      "parts": [
       {
        "label": "a",
@@ -4305,6 +4505,10 @@ window.UNITS.t1={
          "w": "$f(x) = -2(x + 1)(x - 2)(x - 4)$",
          "r": "$6a = -12$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 6 -20 12 | fn -2(x+1)(x-2)(x-4) | grid | pt -1,0 ne −1 | pt 2,0 nw 2 | pt 4,0 ne 4 | pt 1,-12 e (1, −12)]]",
+         "c": ""
         }
        ],
        "ans": "$f(x) = -2(x + 1)(x - 2)(x - 4)$"
@@ -4357,6 +4561,10 @@ window.UNITS.t1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 8 0 10 | dots 1,2 2,5.5 3,6.5 4,5.5 5,4.5 6,5 7,8 | fd 0.15*(x-4.2)^3-1.15*(x-4.2)+5.3]]",
+       "c": "An example of data that rises, falls and rises again."
+      },
       {
        "w": "Two turning points",
        "r": "A polynomial of degree $n$ has at most $n - 1$ turns."
@@ -4439,7 +4647,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "Basic",
      "title": "A quadratic model",
-     "stem": "| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |\n| $y$ ¦ $2$ ¦ $7$ ¦ $10$ ¦ $11$ ¦ $10$ |",
+     "stem": "| $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |\n| $y$ ¦ $2$ ¦ $7$ ¦ $10$ ¦ $11$ ¦ $10$ |\n\n[[plot 0 7 0 14 | dots 0,2 1,7 2,10 3,11 4,10]]",
      "parts": [
       {
        "label": "a",
@@ -4473,6 +4681,10 @@ window.UNITS.t1={
          "w": "$y = 10.75$",
          "r": "Work it out.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 7 0 14 | fn -x^2+6x+2 | dots 0,2 1,7 2,10 3,11 4,10 | pt 2.5,10.75 nw (2.5, 10.75)]]",
+         "c": ""
         }
        ],
        "ans": "$10.75$"
@@ -4485,7 +4697,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "On-level",
      "title": "A cubic model",
-     "stem": "| $t$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ |\n| $h$ ¦ $6$ ¦ $11$ ¦ $12$ ¦ $15$ ¦ $26$ |",
+     "stem": "| $t$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ |\n| $h$ ¦ $6$ ¦ $11$ ¦ $12$ ¦ $15$ ¦ $26$ |\n\n[[plot 0 9 0 30 | dots 1,6 2,11 3,12 4,15 5,26 | xl t | yl h]]",
      "parts": [
       {
        "label": "a",
@@ -4519,6 +4731,10 @@ window.UNITS.t1={
          "w": "Unreliable, because $8$ is outside the data range $1$ to $5$",
          "r": "This is extrapolation.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 9 0 180 | fn x^3-8x^2+22x-9 ; 1 8.2 | dots 1,6 2,11 3,12 4,15 5,26 | pt 8,167 w (8, 167) | xl t | yl h]]",
+         "c": "The prediction at t = 8 is far outside the data."
         }
        ],
        "ans": "$167$, unreliable"
@@ -4531,7 +4747,7 @@ window.UNITS.t1={
      "type": "frq",
      "level": "Advanced",
      "title": "Choose the model",
-     "stem": "| $x$ ¦ $-2$ ¦ $-1$ ¦ $0$ ¦ $1$ ¦ $2$ |\n| $y$ ¦ $-3$ ¦ $3$ ¦ $1$ ¦ $-3$ ¦ $1$ |",
+     "stem": "| $x$ ¦ $-2$ ¦ $-1$ ¦ $0$ ¦ $1$ ¦ $2$ |\n| $y$ ¦ $-1$ ¦ $3$ ¦ $1$ ¦ $-1$ ¦ $3$ |\n\n[[plot -3 3 -5 5 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]",
      "parts": [
       {
        "label": "a",
@@ -4552,6 +4768,10 @@ window.UNITS.t1={
          "w": "$y = x^3 - 3x + 1$",
          "r": "Read the coefficients.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -5 5 | fn x^3-3x+1 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]",
+         "c": ""
         }
        ],
        "ans": "$y = x^3 - 3x + 1$"
@@ -4633,6 +4853,10 @@ window.UNITS.t1={
    ],
    "sol": [
     {
+     "f": "[[plot -3 3 -6 6 | fn 2x^3-x]]",
+     "c": "The graph of f(x) = 2x³ − x."
+    },
+    {
      "w": "Odd degree, $a > 0$",
      "r": "The ends point in opposite directions, up on the right."
     }
@@ -4672,6 +4896,10 @@ window.UNITS.t1={
    ],
    "sol": [
     {
+     "f": "[[plot -1 5 -3 6 | fn (x-3)^2-0.5 | pt 2,0.5 ne x = 2]]",
+     "c": "An example: at x = 2 the graph is above the axis and going down."
+    },
+    {
      "w": "Above the axis: $f(2) > 0$. Falling: decreasing.",
      "r": "Read each property separately."
     }
@@ -4710,6 +4938,10 @@ window.UNITS.t1={
     }
    ],
    "sol": [
+    {
+     "f": "[[area x −6 | x −6 | x² −6x ; −6x 36]]",
+     "c": ""
+    },
     {
      "w": "$x^2 - 2(6x) + 36$",
      "r": "Use the square of a difference."
@@ -4789,6 +5021,10 @@ window.UNITS.t1={
    ],
    "sol": [
     {
+     "f": "[[plot -3 3 -2 14 | fn x^4+5x^2+4]]",
+     "c": "The graph of y = x⁴ + 5x² + 4 never meets the x-axis."
+    },
+    {
      "w": "$(x^2 + 1)(x^2 + 4) = 0$",
      "r": "Neither factor can be zero for real $x$."
     }
@@ -4827,6 +5063,10 @@ window.UNITS.t1={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -5 5 -14 14 | fn x^3-9x | pt -3,0 nw −3 | pt 0,0 ne | pt 3,0 se 3]]",
+     "c": ""
+    },
     {
      "w": "$x(x - 3)(x + 3) = x^3 - 9x$",
      "r": "Multiply the factors."
@@ -4877,6 +5117,10 @@ window.UNITS.t1={
        "w": "$(-\\infty, -3] \\cup [1, 4]$",
        "r": "The graph is on or above the axis there.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 6 -20 20 | -1,2,11,-12 | under -(x+3)(x-1)(x-4) ; -5 -3 | under -(x+3)(x-1)(x-4) ; 1 4 | pt -3,0 ne −3 | pt 1,0 nw 1 | pt 4,0 ne 4]]",
+       "c": "The shaded parts are above the x-axis."
       }
      ],
      "ans": "$(-\\infty, -3] \\cup [1, 4]$"
@@ -4991,6 +5235,10 @@ window.UNITS.t1={
        "w": "$x = -\\tfrac32, 2, -2$",
        "r": "Set each factor to zero.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 3 -16 8 | fn 2x^3+3x^2-8x-12 | pt -2,0 nw −2 | pt -1.5,0 ne −3/2 | pt 2,0 nw 2]]",
+       "c": ""
       }
      ],
      "ans": "$x = -2, -\\dfrac32, 2$"
@@ -5034,6 +5282,10 @@ window.UNITS.t1={
        "w": "$x = \\pm 2$",
        "r": "Take both square roots of $4$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 3 -8 12 | fn x^4-3x^2-4 | pt -2,0 ne −2 | pt 2,0 nw 2]]",
+       "c": ""
       }
      ],
      "ans": "$x = \\pm 2$"
@@ -5072,6 +5324,10 @@ window.UNITS.t1={
        "w": "$f(x) = 2x(x + 2)(x - 5)$",
        "r": "$-12a = -24$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 7 -45 30 | fn 2x(x+2)(x-5) | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 5,0 se 5 | pt 1,-24 e (1, −24)]]",
+       "c": ""
       }
      ],
      "ans": "$f(x) = 2x(x + 2)(x - 5)$"
@@ -5106,7 +5362,7 @@ window.UNITS.t1={
        "m": "A1"
       },
       {
-       "w": "[[plot -5 4 -4 12 | 1,1,-5,3 | @ -3,0 1,0 0,3]]",
+       "w": "[[plot -5 4 -4 12 | fn (x-1)^2(x+3) | grid | pt -3,0 nw −3 | pt 1,0 s 1 | pt 0,3 e (0, 3)]]",
        "r": "Leading term $x^3$: down on the left, up on the right.",
        "m": "A1"
       }
@@ -5178,6 +5434,10 @@ window.UNITS.t1={
        "w": "$(-2, 0) \\cup (3, \\infty)$",
        "r": "Positive on the first middle interval and to the right of $3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 5 -10 8 | fn x^3-x^2-6x | under x^3-x^2-6x ; -2 0 | under x^3-x^2-6x ; 3 5]]",
+       "c": "The shaded parts are above the x-axis."
       }
      ],
      "ans": "$(-2, 0) \\cup (3, \\infty)$"
@@ -5193,7 +5453,7 @@ window.UNITS.t1={
        "m": "M1"
       },
       {
-       "w": "[[plot -4 5 -10 8 | 1,-1,-6,0 | @ -2,0 0,0 3,0]]",
+       "w": "[[plot -4 5 -10 8 | fn x^3-x^2-6x | grid | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 3,0 se 3]]",
        "r": "Draw a smooth curve.",
        "m": "A1"
       }
@@ -5214,7 +5474,7 @@ window.UNITS.t1={
    "type": "frq",
    "level": "Multistage",
    "title": "An open box",
-   "stem": "Squares of side $x$ cm are cut from the corners of a $16$ cm by $10$ cm sheet, and the sides are folded up.",
+   "stem": "Squares of side $x$ cm are cut from the corners of a $16$ cm by $10$ cm sheet, and the sides are folded up.\n\n[[geo auto 290 210 | poly 2.2,0 13.8,0 13.8,2.2 16,2.2 16,7.8 13.8,7.8 13.8,10 2.2,10 2.2,7.8 0,7.8 0,2.2 2.2,2.2 | dash 2.2,2.2 13.8,2.2 | dash 13.8,2.2 13.8,7.8 | dash 13.8,7.8 2.2,7.8 | dash 2.2,7.8 2.2,2.2 | dash 0,0 2.2,0 | dash 0,0 0,2.2 | dash 13.8,10 16,10 | dash 16,10 16,7.8 | dash 13.8,0 16,0 | dash 16,0 16,2.2 | dash 0,10 2.2,10 | dash 0,10 0,7.8 | side 16,-1.2 0,-1.2 16 cm | dim 0,-1.2 16,-1.2 | side 17.28,10 17.28,0 10 cm | dim 17.28,0 17.28,10 | side 0,7.8 0,10 x]]",
    "parts": [
     {
      "label": "a",
@@ -5230,6 +5490,10 @@ window.UNITS.t1={
        "w": "$0 < x < 5$",
        "r": "Every side must be positive.",
        "m": "A1"
+      },
+      {
+       "f": "[[solid box 9 5 2.2 | w 16 − 2x | d 10 − 2x | h x]]",
+       "c": "The open box after folding."
       }
      ],
      "ans": "$V = x(16 - 2x)(10 - 2x)$, $0 < x < 5$"
@@ -5271,6 +5535,10 @@ window.UNITS.t1={
        "w": "$x \\approx 2$, $V = 144$ cm$^3$",
        "r": "Read the maximum.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 6 0 170 | fn x(16-2x)(10-2x) ; 0 5 | pt 2,144 n (2, 144) | xl x (cm) | yl volume (cm³)]]",
+       "c": ""
       }
      ],
      "ans": "$144$ cm$^3$ at $x = 2$"

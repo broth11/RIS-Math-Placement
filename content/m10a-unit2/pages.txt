@@ -14,6 +14,7 @@ Which describes the end behavior of $f(x) = -2x^5 + 9x^4 - 1$?
 - As $x \to \infty$, $f(x) \to \infty$. As $x \to -\infty$, $f(x) \to -\infty$ :: This is for a positive leading coefficient.
 - As $x \to \pm\infty$, $f(x) \to -\infty$ :: Both ends match only when the degree is even.
 - As $x \to \pm\infty$, $f(x) \to \infty$ :: The degree is $5$, not $4$.
+>> [[plot -3 6 -400 900 | fn -2x^5+9x^4-1]] || The graph falls on the right and rises on the left.
 >> $-2x^5$ controls both ends || Far from $0$, the highest power is much larger than the other terms.
 >> $x \to \infty$: $\; x^5 \to \infty$, so $-2x^5 \to -\infty$ || Check the right end. The negative coefficient changes the sign.
 >> $x \to -\infty$: $\; x^5 \to -\infty$, so $-2x^5 \to \infty$ || Check the left end. An odd power of a negative number is negative.
@@ -23,6 +24,7 @@ What are the degree and the leading coefficient of $g(x) = (3 - x)(2x + 1)^2$?
 - Degree $3$, leading coefficient $4$ :: The first factor contributes $-x$.
 - Degree $3$, leading coefficient $-2$ :: The $2x$ is squared, which gives $4x^2$.
 - Degree $2$, leading coefficient $4$ :: The first factor adds one more $x$.
+>> [[plot -3 4 -30 30 | fn (3-x)(2x+1)^2 | pt 3,0 ne 3 | pt -0.5,0 s −½]] || The shape matches a cubic with a negative leading coefficient.
 >> $(3 - x)$ has leading term $-x$, and $(2x + 1)^2$ has leading term $(2x)^2 = 4x^2$ || Find the leading term of each factor.
 >> $(-x)(4x^2) = -4x^3$ || Multiply them. The other products have lower powers.
 >> Degree $3$, leading coefficient $-4$ || Read the exponent and the coefficient.
@@ -33,6 +35,7 @@ The graph of a polynomial $f$ goes up at both ends. What must be true?
 - The degree is $2$ :: Degree $4$, $6$ and so on can also go up at both ends.
 - $f(x)$ is never negative :: The graph can go below the axis in the middle.
 - The constant term is positive :: The constant term gives only the $y$-intercept.
+>> [[plot -4 4 -6 10 | fn 0.4x^4-3x^2+0.5x+1]] || An example. Both ends go up, but part of the graph is below the x-axis.
 >> Both ends go the same way, so the degree is even || Even powers are positive for positive and negative $x$. Compare $y = x^2$ and $y = x^4$.
 >> Both ends go up, so the leading coefficient is positive || A negative coefficient would turn both ends down.
 @@frq Basic | Read the polynomial
@@ -45,6 +48,7 @@ Let $f(x) = 4x - 3x^4 + x^2 - 8$.
 (b) [2] Describe the end behavior.
 >> The degree, $4$, is even, so both ends go the same way || The leading term $-3x^4$ controls the ends. || R1
 >> $f(x) \to -\infty$ as $x \to \infty$ and as $x \to -\infty$ || $x^4$ is positive at both ends, and the coefficient $-3$ makes it negative. || A1
+>> [[plot -3 3 -25 5 | fn -3x^4+x^2+4x-8]]
 = $f(x) \to -\infty$ at both ends
 ?? limit(4*x-3*x**4+x**2-8,x,oo)==-oo and limit(4*x-3*x**4+x**2-8,x,-oo)==-oo
 @@frq On-level | From factored form
@@ -61,6 +65,7 @@ Let $g(x) = -2(x - 1)(x + 4)^2$.
 (c) [2] Describe the end behavior.
 >> $x \to \infty$: $\; -2x^3 \to -\infty$ || Use the leading term. The coefficient is negative, so the right end goes down. || A1
 >> $x \to -\infty$: $\; -2x^3 \to \infty$ || The degree is odd, so the left end goes the opposite way. || A1
+>> [[plot -6 3 -70 60 | fn -2(x-1)(x+4)^2 | pt 0,32 ne (0, 32) | pt -4,0 s −4 | pt 1,0 ne 1]]
 = Up on the left, down on the right
 ?? limit(-2*(x-1)*(x+4)**2,x,oo)==-oo and limit(-2*(x-1)*(x+4)**2,x,-oo)==oo
 @@frq Advanced | Conditions on a constant
@@ -90,6 +95,7 @@ How many products do you write when you expand $(x^2 - 2x + 3)(x^3 + x - 4)$, be
 - $6$ :: The numbers of terms are multiplied, not added.
 - $3$ :: Every term must multiply every term, not only its partner.
 - $5$ :: This is the degree of the product, not the number of products.
+>> [[area x³ x −4 | x² −2x 3 | x⁵ x³ −4x² ; −2x⁴ −2x² 8x ; 3x³ 3x −12]] || There are 3 × 3 = 9 products.
 >> $x^2(x^3 + x - 4) - 2x(x^3 + x - 4) + 3(x^3 + x - 4)$ || Each term of the first bracket multiplies the whole second bracket.
 >> $3 \times 3 = 9$ products || There are $3$ brackets with $3$ products in each.
 @@mcq Common mistake
@@ -115,6 +121,7 @@ In the expansion of $(x + 2)(x^2 + kx - 5)$ there is no $x^2$ term. What is $k$?
 - $2$ :: $k + 2$ must be $0$.
 - $0$ :: The factor $2$ also makes an $x^2$ term.
 - $\tfrac52$ :: This removes the $x$ term, $(2k - 5)x$.
+>> [[area x² kx −5 | x 2 | x³ kx² −5x ; 2x² 2kx −10]] || The x² parts are kx² and 2x².
 >> $x \cdot kx = kx^2$ and $2 \cdot x^2 = 2x^2$ || Find only the products that make $x^2$.
 >> $(k + 2)x^2$ || Combine them.
 >> $k + 2 = 0$, so $k = -2$ || There is no $x^2$ term when its coefficient is $0$.
@@ -123,6 +130,7 @@ In the expansion of $(x + 2)(x^2 + kx - 5)$ there is no $x^2$ term. What is $k$?
 >> $x(x^2 + 4x - 2) - 3(x^2 + 4x - 2)$ || Multiply the second bracket by each term of the first. || M1
 >> $= x^3 + 4x^2 - 2x - 3x^2 - 12x + 6$ || Write all $6$ products. Watch the sign: $-3 \times (-2) = 6$. || A1
 >> $= x^3 + x^2 - 14x + 6$ || Combine $4x^2 - 3x^2$ and $-2x - 12x$. || A1
+>> [[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]
 = $x^3 + x^2 - 14x + 6$
 ?? expand((x-3)*(x**2+4*x-2))==x**3+x**2-14*x+6
 (b) [2] Simplify $(2x^4 - x^2 + 6) - (x^4 + 3x^3 - x^2)$.
@@ -136,6 +144,7 @@ Let $P(x) = 2x^2 - x + 3$ and $Q(x) = x^2 + 2x - 1$.
 >> $(2x^2 - x + 3)(x^2 + 2x - 1)$ || Write the product, then multiply the second bracket by each term of the first. || M1
 >> $= 2x^4 + 4x^3 - 2x^2 - x^3 - 2x^2 + x + 3x^2 + 6x - 3$ || Write all $9$ products. || A1
 >> $= 2x^4 + 3x^3 - x^2 + 7x - 3$ || Combine like terms: $4 - 1 = 3$, $\; -2 - 2 + 3 = -1$ and $1 + 6 = 7$. || A1
+>> [[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]
 = $2x^4 + 3x^3 - x^2 + 7x - 3$
 ?? expand((2*x**2-x+3)*(x**2+2*x-1))==2*x**4+3*x**3-x**2+7*x-3
 (b) [3] Find $[Q(x)]^2 - P(x)$.
@@ -146,10 +155,14 @@ Let $P(x) = 2x^2 - x + 3$ and $Q(x) = x^2 + 2x - 1$.
 ?? expand((x**2+2*x-1)**2-(2*x**2-x+3))==x**4+4*x**3-3*x-2
 @@frq Advanced | An open box
 Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. The sides are folded up to make an open box.
+
+[[geo auto 290 210 | poly 4,0 26,0 26,4 30,4 30,16 26,16 26,20 4,20 4,16 0,16 0,4 4,4 | dash 4,4 26,4 | dash 26,4 26,16 | dash 26,16 4,16 | dash 4,16 4,4 | dash 0,0 4,0 | dash 0,0 0,4 | dash 26,20 30,20 | dash 30,20 30,16 | dash 26,0 30,0 | dash 30,0 30,4 | dash 0,20 4,20 | dash 0,20 0,16 | side 30,-2.4 0,-2.4 30 cm | dim 0,-2.4 30,-2.4 | side 32.4,20 32.4,0 20 cm | dim 32.4,0 32.4,20 | side 0,16 0,20 x]]
+
 (a) [3] Write the volume $V(x)$ in standard form.
 >> $V = $ length $\times$ width $\times$ height $= x(30 - 2x)(20 - 2x)$ || A square is cut from both ends of each side, so each length loses $2x$. The height is $x$. || M1
 >> $(30 - 2x)(20 - 2x) = 600 - 60x - 40x + 4x^2 = 600 - 100x + 4x^2$ || Expand the area of the base. || A1
 >> $V(x) = 4x^3 - 100x^2 + 600x$ || Multiply by $x$, and write the powers in order. || A1
+>> [[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]] || The open box after folding.
 = $V(x) = 4x^3 - 100x^2 + 600x$
 ?? expand(x*(30-2*x)*(20-2*x))==4*x**3-100*x**2+600*x
 (b) [2] Write the area of card that remains as a polynomial.
@@ -160,6 +173,7 @@ Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. Th
 (c) [2] State the domain of $V$ in this context.
 >> $x > 0$, $\; 30 - 2x > 0$ and $20 - 2x > 0$ || Every length of the box must be positive. || M1
 >> $x < 15$ and $x < 10$, so $0 < x < 10$ || All conditions must be true, so the smaller limit is the one that counts. || A1
+>> [[plot 0 12 0 1200 | fn x(30-2x)(20-2x) ; 0 10 | xl x (cm) | yl volume (cm³)]]
 = $0 < x < 10$
 ?? solve(20-2*x,x)==[10]
 
@@ -171,6 +185,7 @@ Which row of Pascal's triangle gives the coefficients of $(a + b)^4$?
 - $1, 3, 3, 1$ :: These are for $(a + b)^3$.
 - $1, 5, 10, 10, 5, 1$ :: These are for $(a + b)^5$.
 - $1, 4, 4, 1$ :: Each inner number is the sum of the two above it: $3 + 3 = 6$.
+>> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]] || Each number is the sum of the two above it. The outlined row belongs to the power 4.
 >> $n = 3$: $\; 1, 3, 3, 1$ || Start from a row you know.
 >> $1, \; 1 + 3, \; 3 + 3, \; 3 + 1, \; 1$ || Each number is the sum of the two above it.
 >> $1, 4, 6, 4, 1$ || There are $5$ terms in $(a + b)^4$, and the second number is $4$.
@@ -205,12 +220,14 @@ What is the sum of the coefficients in the expansion of $(3x - 1)^6$?
 ?? sum(Poly((3*x-1)**6,x).all_coeffs())==64
 @@frq Basic | Expand
 (a) [3] Expand $(x + 2)^4$.
+>> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]] || The outlined row gives the coefficients for the power 4.
 >> $n = 4$: $\; 1, 4, 6, 4, 1$ || Write the row of Pascal's triangle. || M1
 >> $x^4 + 4x^3(2) + 6x^2(2)^2 + 4x(2)^3 + 2^4$ || Powers of $x$ go down as powers of $2$ go up. || A1
 >> $x^4 + 8x^3 + 24x^2 + 32x + 16$ || Work out each coefficient, such as $6 \times 4 = 24$. || A1
 = $x^4 + 8x^3 + 24x^2 + 32x + 16$
 ?? expand((x+2)**4)==x**4+8*x**3+24*x**2+32*x+16
 (b) [3] Expand $(1 - x)^5$.
+>> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -4.7,-5.42 4.7,-5.42 4.7,-4.55 -4.7,-4.55]] || The outlined row gives the coefficients for the power 5.
 >> $n = 5$: $\; 1, 5, 10, 10, 5, 1$ || Write the row of Pascal's triangle, with $a = 1$ and $b = -x$. || M1
 >> $1 + 5(-x) + 10(-x)^2 + 10(-x)^3 + 5(-x)^4 + (-x)^5$ || Every power of $1$ is $1$, so only the powers of $-x$ appear. || A1
 >> $1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$ || Odd powers of $-x$ are negative. || A1
@@ -218,6 +235,7 @@ What is the sum of the coefficients in the expansion of $(3x - 1)^6$?
 ?? expand((1-x)**5)==1-5*x+10*x**2-10*x**3+5*x**4-x**5
 @@frq On-level | Coefficients
 (a) [3] Expand $(3x - 2)^3$.
+>> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.1,-3.42 3.1,-3.42 3.1,-2.55 -3.1,-2.55]] || The outlined row gives the coefficients for the power 3.
 >> $(3x)^3 + 3(3x)^2(-2) + 3(3x)(-2)^2 + (-2)^3$ || Use the row $1, 3, 3, 1$ with $a = 3x$ and $b = -2$. || M1
 >> $= 27x^3 + 3(9x^2)(-2) + 3(3x)(4) - 8$ || Raise the whole of $3x$ to each power. || A1
 >> $= 27x^3 - 54x^2 + 36x - 8$ || Multiply the numbers in each term. || A1
@@ -256,6 +274,7 @@ Which is the correct factorization of $x^3 + 27$?
 - $(x + 3)^3$ :: This expands to $x^3 + 9x^2 + 27x + 27$.
 - $(x + 3)(x^2 + 3x + 9)$ :: The middle sign is the opposite of the sign in the first bracket.
 - $(x + 3)(x^2 - 6x + 9)$ :: The middle term is $ab$, not $2ab$.
+>> [[area x² −3x 9 | x 3 | x³ −3x² 9x ; 3x² −9x 27]] || The middle parts cancel in pairs, which leaves x³ + 27.
 >> $x^3 + 27 = x^3 + 3^3$ || Write both terms as cubes: $a = x$ and $b = 3$.
 >> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || Write the pattern for a sum of cubes.
 >> $(x + 3)(x^2 - 3x + 9)$ || Substitute $a$ and $b$.
@@ -285,6 +304,7 @@ You factor $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$. How many real solutions does $x^3 
 - Three :: There are three complex solutions, but only one is real.
 - Two :: $x = -2$ gives $-16$, not $0$.
 - None :: $x = 2$ is a solution.
+>> [[plot -3 4 -16 12 | fn x^3-8 | pt 2,0 nw 2]] || The graph of y = x³ − 8 crosses the x-axis once.
 >> $x - 2 = 0$ gives $x = 2$ || The first factor gives one real solution.
 >> $\Delta = b^2 - 4ac = 2^2 - 4(1)(4) = -12$ || Find the discriminant of $x^2 + 2x + 4$. It is negative, so this factor has no real roots.
 ?? discriminant(x**2+2*x+4,x)==-12
@@ -305,6 +325,7 @@ Factor completely.
 >> $2x^4 - 20x^2 + 18 = 2(x^4 - 10x^2 + 9)$ || Take out the common factor $2$. || M1
 >> $= 2(x^2 - 1)(x^2 - 9)$ || Factor as a quadratic in $x^2$. Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$. || A1
 >> $= 2(x - 1)(x + 1)(x - 3)(x + 3)$ || Both brackets are differences of squares. || A1
+>> [[plot -4 4 -40 25 | fn 2x^4-20x^2+18 | pt -3,0 sw −3 | pt -1,0 nw −1 | pt 1,0 ne 1 | pt 3,0 se 3]] || The four factors match the four x-intercepts.
 = $2(x - 1)(x + 1)(x - 3)(x + 3)$
 ?? expand(2*(x-1)*(x+1)*(x-3)*(x+3))==2*x**4-20*x**2+18
 (b) [3] $x^3 - 5x^2 - 4x + 20$
@@ -316,6 +337,7 @@ Factor completely.
 >> $P(2) = 8 - 20 - 8 + 20 = 0$, so $x - 2$ is a factor || Test the factors of $20$ in $P(x) = x^3 - 5x^2 - 4x + 20$. || M1
 >> $P(x) = (x - 2)(x^2 - 3x - 10)$ || Divide by $x - 2$. || A1
 >> $= (x - 2)(x - 5)(x + 2)$ || Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$. || A1
+>> [[plot -4 7 -20 30 | fn x^3-5x^2-4x+20 | pt -2,0 nw −2 | pt 2,0 ne 2 | pt 5,0 se 5]]
 = $(x - 5)(x - 2)(x + 2)$
 ?? expand((x-5)*(x-2)*(x+2))==x**3-5*x**2-4*x+20
 @@frq Advanced | Two ways to factor
@@ -381,6 +403,7 @@ Divide $x^3 + 2x^2 - 11x + 5$ by $x - 2$.
 >> $-3x \div x = -3$, $\;(-3x + 5) - (-3x + 6) = -1$ || Repeat with $-3x + 5$.
 >> Quotient $x^2 + 4x - 3$ || Collect the terms $x^2$, $4x$ and $-3$. || A1
 >> Remainder $-1$ || This is what is left. || A1
+>> [[area x² 4x −3 | x −2 | x³ 4x² −3x ; −2x² −8x 6]] || Check: this gives x³ + 2x² − 11x + 6, and the remainder −1 makes the last term 5.
 = Quotient $x^2 + 4x - 3$, remainder $-1$
 ?? expand((x-2)*(x**2+4*x-3)-1)==x**3+2*x**2-11*x+5
 (b) [1] Write $x^3 + 2x^2 - 11x + 5$ in the form $(x - 2)Q(x) + R$.
@@ -443,6 +466,7 @@ $P(x)$ is a polynomial and $P(4) = 0$. Which statement must be true?
 - $x + 4$ is a factor of $P(x)$ :: That needs $P(-4) = 0$.
 - The constant term of $P(x)$ is $4$ :: The constant term is $P(0)$.
 - $4$ is the only zero :: Other factors can give more zeros.
+>> [[plot -2 6 -8 8 | fn 0.3(x-4)(x^2+1) | pt 4,0 nw (4, 0)]] || An example. P(4) = 0 means that the graph meets the x-axis at x = 4.
 >> $P(x) = (x - 4)Q(x) + P(4)$ || Write the division of $P(x)$ by $x - 4$. The remainder is $P(4)$.
 >> $P(x) = (x - 4)Q(x)$ || Substitute $P(4) = 0$. This is a product, so $x - 4$ is a factor.
 @@mcq First step
@@ -461,6 +485,7 @@ When $P(x)$ is divided by $x - 2$, the remainder is $9$. Which point must be on 
 - $(-2, 9)$ :: $x - 2 = 0$ gives $x = 2$.
 - $(9, 2)$ :: The remainder is an output, so it is the $y$-coordinate.
 - $(2, 0)$ :: This would mean that $x - 2$ is a factor.
+>> [[plot -2 5 -4 14 | fn x^3-3x^2+13-0*x | pt 2,9 se (2, 9)]] || An example. The remainder 9 is the height of the graph at x = 2.
 >> Remainder $= P(2) = 9$ || Use the remainder theorem with $x - 2 = 0$.
 >> $(2, 9)$ is on $y = P(x)$ || When $x = 2$, $y = 9$.
 @@frq Basic | Test a factor
@@ -484,6 +509,7 @@ Let $P(x) = 2x^3 - 3x^2 - 11x + 6$.
 >> $\begin{array}{r|rrrr} 3 & 2 & -3 & -11 & 6 \\ & & 6 & 9 & -6 \\ \hline & 2 & 3 & -2 & 0 \end{array}$ || Divide by the factor from part (b). The remainder is $0$, as expected. || M1
 >> $P(x) = (x - 3)(2x^2 + 3x - 2)$ || Write the quotient from the bottom row. || A1
 >> $P(x) = (x - 3)(2x - 1)(x + 2)$ || Split $3x$ into $4x - x$: $\; 2x(x + 2) - (x + 2)$. || A1
+>> [[plot -4 5 -20 22 | fn 2x^3-3x^2-11x+6 | pt -2,0 nw −2 | pt 0.5,0 ne ½ | pt 3,0 se 3]]
 = $(x - 3)(2x - 1)(x + 2)$
 ?? expand((x-3)*(2*x-1)*(x+2))==2*x**3-3*x**2-11*x+6
 @@frq On-level | Two unknowns
@@ -499,6 +525,7 @@ $P(x) = x^3 + ax^2 + bx - 6$. The factor $x - 1$ divides $P(x)$ exactly. Dividin
 >> $\begin{array}{r|rrrr} 1 & 1 & 2 & 3 & -6 \\ & & 1 & 3 & 6 \\ \hline & 1 & 3 & 6 & 0 \end{array}$, so $P(x) = (x - 1)(x^2 + 3x + 6)$ || Divide $x^3 + 2x^2 + 3x - 6$ by the known factor. || M1
 >> $\Delta = b^2 - 4ac = 3^2 - 4(1)(6) = -15 < 0$ || Find the discriminant of the quadratic. It has no real roots. || A1
 >> $x = 1$ is the only real solution || It comes from the factor $x - 1$. || AG
+>> [[plot -4 3 -16 10 | fn x^3+2x^2+3x-6 | pt 1,0 se 1 | pt -2,-12 w (−2, −12)]]
 = The only real solution is $x = 1$
 ?? expand((x-1)*(x**2+3*x+6))==x**3+2*x**2+3*x-6
 @@frq Advanced | A quadratic divisor
@@ -533,6 +560,7 @@ The list of possible rational zeros of $x^3 + x + 1$ is $\pm 1$, and neither one
 - The polynomial has no real zeros :: A cubic always has at least one real zero. This one is irrational.
 - The theorem does not work here :: It works for every polynomial with integer coefficients.
 - There are more rational zeros to test, such as $\pm\tfrac12$ :: The denominator must divide the leading coefficient, $1$.
+>> [[plot -3 3 -5 5 | fn x^3+x+1 | pt -0.682,0 nw −0.682]] || There is a real zero near −0.682, but it is not a rational number.
 >> $P(1) = 1 + 1 + 1 = 3$ and $P(-1) = -1 - 1 + 1 = -1$ || Neither value is $0$, so neither number is a zero.
 >> There are no rational zeros || The list contains **every** possible rational zero.
 >> $P(-1) < 0 < P(0)$ || There is still a real zero between $-1$ and $0$. It is irrational.
@@ -566,6 +594,7 @@ Let $P(x) = x^3 - 2x^2 - 5x + 6$.
 >> $P(1) = 1 - 2 - 5 + 6 = 0$, so $x - 1$ is a factor || Test the easy values on the list first. || M1
 >> $\begin{array}{r|rrrr} 1 & 1 & -2 & -5 & 6 \\ & & 1 & -1 & -6 \\ \hline & 1 & -1 & -6 & 0 \end{array}$, so $P(x) = (x - 1)(x^2 - x - 6)$ || Divide by $x - 1$. || A1
 >> $(x - 1)(x - 3)(x + 2) = 0$, so $x = 1$, $3$ or $-2$ || Two numbers with product $-6$ and sum $-1$ are $-3$ and $2$. || A1
+>> [[plot -4 5 -12 12 | fn x^3-2x^2-5x+6 | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 3,0 se 3]]
 = $x = -2$, $1$, $3$
 ?? set(solve(x**3-2*x**2-5*x+6,x))=={-2,1,3}
 @@frq On-level | A fraction as a zero
@@ -576,6 +605,7 @@ Solve $3x^3 + 4x^2 - 5x - 2 = 0$.
 >> $\begin{array}{r|rrrr} 1 & 3 & 4 & -5 & -2 \\ & & 3 & 7 & 2 \\ \hline & 3 & 7 & 2 & 0 \end{array}$, so $(x - 1)(3x^2 + 7x + 2) = 0$ || Divide by $x - 1$. || M1
 >> $(x - 1)(3x + 1)(x + 2) = 0$ || Split $7x$ into $6x + x$: $\; 3x(x + 2) + (x + 2)$. || A1
 >> $x = 1$, $x = -\tfrac13$ or $x = -2$ || Set each factor equal to $0$. || A1
+>> [[plot -4 3 -8 10 | fn 3x^3+4x^2-5x-2 | pt -2,0 nw −2 | pt -0.333,0 ne −⅓ | pt 1,0 se 1]]
 = $x = -2$, $-\tfrac13$, $1$
 ?? set(solve(3*x**3+4*x**2-5*x-2,x))=={-2,-R(1,3),1}
 @@frq Advanced | Prove that a number is irrational
@@ -633,6 +663,7 @@ A polynomial with real coefficients has degree $7$. What is the least number of 
 - $0$ :: An odd number of zeros cannot all be in pairs.
 - $7$ :: Some of the zeros can be imaginary.
 - $3$ :: Three pairs of imaginary zeros are possible, which leaves one.
+>> [[plot -3 3 -6 6 | fn 0.2x^7+x]] || An example with one real zero. The ends go in opposite directions, so the graph must cross the x-axis.
 >> $7 = 2 + 2 + 2 + 1$ || There are $7$ zeros. Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them.
 >> $7 - 6 = 1$ || At least one zero is left, and it is real.
 @@frq Basic | Complete the list
@@ -663,6 +694,7 @@ $1 + 2i$ is a zero of $P(x) = x^3 - 5x^2 + 11x - 15$.
 >> $p + q + r = 5$ || Compare the $x^2$ terms: $-(p + q + r) = -5$. || A1
 >> $(1 + 2i) + (1 - 2i) + r = 5$ || Substitute the two zeros you know. || M1
 >> $r = 3$ || Subtract $2$ from both sides. || A1
+>> [[plot -2 6 -18 14 | fn x^3-5x^2+11x-15 | pt 3,0 nw 3]] || The only x-intercept is the real zero, 3.
 = $1 - 2i$ and $3$
 ?? expand((x**2-2*x+5)*(x-3))==x**3-5*x**2+11*x-15
 @@frq Advanced | Two kinds of conjugate
@@ -678,6 +710,7 @@ A polynomial $P(x)$ has rational coefficients, and $1 + \sqrt3$ and $2i$ are zer
 >> $P(x) = a(x^2 - 2x - 2)(x^2 + 4)$ and $P(0) = -8a = 16$, so $a = -2$ || Include an unknown constant $a$, then use $P(0) = 16$. || M1
 >> $P(x) = -2(x^4 - 2x^3 + 2x^2 - 8x - 8)$ || Expand: $x^4 + 4x^2 - 2x^3 - 8x - 2x^2 - 8$.
 >> $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$ || Multiply every term by $-2$. || A1
+>> [[plot -3 4 -20 40 | fn -2x^4+4x^3-4x^2+16x+16 | pt -0.732,0 nw 1 − √3 | pt 2.732,0 ne 1 + √3 | pt 0,16 w (0, 16)]]
 = $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$
 ?? expand(-2*(x**2-2*x-2)*(x**2+4))==-2*x**4+4*x**3-4*x**2+16*x+16 and same_set(solve(x**2-2*x-2,x),[1+sqrt(3),1-sqrt(3)])
 
@@ -707,6 +740,7 @@ A student solves $x^3 = 4x$ and writes $x^2 = 4$, so $x = \pm2$. What is missing
 - $x = 4$ :: $64 \ne 16$.
 - Two imaginary solutions :: The three solutions of this cubic are all real.
 - Nothing :: A cubic has three zeros, and only two are given.
+>> [[plot -4 4 -14 14 | fn x^3 | dash 4,0 | pt -2,-8 e | pt 0,0 se | pt 2,8 w]] || The graphs of y = x³ and y = 4x meet three times, including at x = 0.
 >> $x^3 - 4x = 0$ || Move every term to one side. Do not divide by $x$, because $x$ could be $0$.
 >> $x(x^2 - 4) = x(x - 2)(x + 2) = 0$ || Take out $x$, then use the difference of squares.
 >> $x = 0$, $x = 2$ or $x = -2$ || Set each factor equal to $0$.
@@ -717,6 +751,7 @@ $P(x) = (x - 2)(x^2 + 4x + 7)$. Which describes the zeros of $P$?
 - Three real :: The quadratic factor has no real zeros.
 - One real and no others :: A cubic has three complex zeros.
 - Two real and one imaginary :: Imaginary zeros come in pairs for real coefficients.
+>> [[plot -6 4 -30 20 | fn (x-2)(x^2+4x+7) | pt 2,0 nw 2]] || There is one real zero.
 >> $x - 2 = 0$ gives $x = 2$ || The first factor gives one real zero.
 >> $\Delta = 4^2 - 4(1)(7) = -12$ || The discriminant of the quadratic is negative, so its zeros are imaginary.
 >> $x = \dfrac{-4 \pm \sqrt{-12}}{2} = -2 \pm i\sqrt3$ || Use the quadratic formula, with $\sqrt{-12} = 2\sqrt3\,i$.
@@ -727,6 +762,7 @@ $P(x) = (x - 2)(x^2 + 4x + 7)$. Which describes the zeros of $P$?
 >> $\begin{array}{r|rrrr} 2 & 1 & -3 & -10 & 24 \\ & & 2 & -2 & -24 \\ \hline & 1 & -1 & -12 & 0 \end{array}$, so $(x - 2)(x^2 - x - 12)$ || Divide by $x - 2$. || A1
 >> $(x - 2)(x - 4)(x + 3)$ || Two numbers with product $-12$ and sum $-1$ are $-4$ and $3$. || A1
 >> $x = 2$, $x = 4$ and $x = -3$ || Set each factor equal to $0$. || A1
+>> [[plot -5 6 -15 40 | fn x^3-3x^2-10x+24 | pt -3,0 nw −3 | pt 2,0 sw 2 | pt 4,0 se 4]]
 = $(x - 2)(x - 4)(x + 3)$, with zeros $2$, $4$, $-3$
 ?? set(solve(x**3-3*x**2-10*x+24,x))=={2,4,-3}
 @@frq On-level | A quartic
@@ -737,6 +773,7 @@ $P(x) = (x - 2)(x^2 + 4x + 7)$. Which describes the zeros of $P$?
 >> $\begin{array}{r|rrrr} 1 & 1 & 0 & -7 & 6 \\ & & 1 & 1 & -6 \\ \hline & 1 & 1 & -6 & 0 \end{array}$, so $(x - 1)^2(x^2 + x - 6)$ || Divide again. Keep a $0$ for the missing $x^2$ term. || A1
 >> $(x - 1)^2(x - 2)(x + 3)$ || Two numbers with product $-6$ and sum $1$ are $3$ and $-2$. || A1
 >> $x = 1$ (twice), $x = 2$ and $x = -3$ || Set each factor equal to $0$. There are four zeros, counting the repeat. || A1
+>> [[plot -4 3 -40 12 | fn x^4-x^3-7x^2+13x-6 | pt -3,0 ne −3 | pt 1,0 n 1 | pt 2,0 se 2]] || The graph touches the axis at 1, the repeated zero.
 = $1$ (twice), $2$, $-3$
 ?? expand((x-1)**2*(x-2)*(x+3))==x**4-x**3-7*x**2+13*x-6
 @@frq Advanced | Real and imaginary zeros
@@ -757,6 +794,7 @@ Let $P(x) = 2x^4 - 5x^3 + 5x^2 - 20x - 12$.
 (c) [2] Solve $P(x) < 0$ for real $x$.
 >> $x^2 + 4 > 0$ for all real $x$, so $(x - 3)(2x + 1) < 0$ || The factor $x^2 + 4$ never changes the sign of $P(x)$. || M1
 >> $-\tfrac12 < x < 3$ || $(x - 3)(2x + 1)$ is a parabola that opens upward, so it is negative between its zeros. || A1
+>> [[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]
 = $-\tfrac12 < x < 3$
 ?? solveset((x-3)*(2*x+1)<0,x,S.Reals)==Interval.open(-R(1,2),3)
 
@@ -768,6 +806,7 @@ The graph of a polynomial **touches** the $x$-axis at $x = 2$ and turns back. Wh
 - $(x - 2)$ :: A single factor makes the graph cross the axis.
 - $(x + 2)^2$ :: This is $0$ at $x = -2$.
 - $(x - 2)^3$ :: An odd power changes sign, so the graph crosses.
+>> [[plot -1 5 -2 8 | fn (x-2)^2 | pt 2,0 s 2]] || The simplest example, y = (x − 2)².
 >> $(x - 2)^2 \ge 0$ on both sides of $2$ || A square is never negative, so this factor does not change sign.
 >> The graph stays on one side of the axis || It touches at $x = 2$ and turns back. The zero has multiplicity $2$.
 >> $(x - 2)^1$ changes sign at $2$ || A single factor would make the graph cross.
@@ -791,6 +830,7 @@ $f(x) = (x + 1)^2(x - 3)$. For which values of $x$ is $f(x) > 0$?
 - $x < -1$ or $x > 3$ :: The graph does not change sign at $x = -1$. For $x < -1$ it is negative.
 - $-1 < x < 3$ :: Test $x = 0$: $f(0) = -3$.
 - $x > -1$ :: Test $x = 0$: $f(0) = -3$.
+>> [[plot -3 5 -12 10 | fn (x+1)^2(x-3) | under (x+1)^2(x-3) ; 3 5 | pt -1,0 n −1 | pt 3,0 nw 3]]
 >> $(x + 1)^2 \ge 0$ for every $x$ || A square is never negative, so it does not decide the sign.
 >> $f(x) > 0$ when $x - 3 > 0$ || The sign of $f$ is the sign of $x - 3$.
 >> $f(-2) = -5$, $\;f(0) = -3$, $\;f(4) = 25$ || Check one value in each interval.
@@ -801,6 +841,7 @@ A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and
 - $3$ :: The point where it touches counts at least twice.
 - $5$ :: Degree $5$ is not possible here without another factor. The least is $4$.
 - $2$ :: There are three different zeros.
+>> [[plot -5 6 -40 60 | fn (x+3)(x-1)(x-4)^2/3 | pt -3,0 sw −3 | pt 1,0 se 1 | pt 4,0 s 4]] || An example of degree 4: (x + 3)(x − 1)(x − 4)², multiplied by a constant.
 >> Crosses at $-3$ and at $1$: $\;(x + 3)(x - 1)$ || Crossing needs an odd multiplicity, which is at least $1$.
 >> Touches at $4$: $\;(x - 4)^2$ || Touching needs an even multiplicity, which is at least $2$.
 >> $1 + 1 + 2 = 4$ || Add the multiplicities to get the degree.
@@ -819,6 +860,7 @@ Let $f(x) = 3(x + 2)(x - 1)^2$.
 (c) [2] For which $x$ is $f(x) > 0$?
 >> $3(x - 1)^2 \ge 0$, so $f(x) > 0$ needs $x + 2 > 0$ || Only the factor $x + 2$ changes sign. || M1
 >> $x > -2$, $x \ne 1$ || Leave out $x = 1$, because $f(1) = 0$, which is not greater than $0$. || A1
+>> [[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]
 = $x > -2$, $x \ne 1$
 ?? (3*(x+2)*(x-1)**2).subs(x,1)==0
 @@frq On-level | Write the equation
@@ -836,6 +878,7 @@ It crosses the $x$-axis at $x = 3$ and at one other point.
 >> $-3 = a(0 + 1)^2(0 - 3)(0 + 2) = -6a$ || Substitute the point $(0, -3)$ from the graph. || M1
 >> $a = \tfrac12$ || Divide both sides by $-6$. || A1
 >> $y = \tfrac12(1 + 1)^2(1 - 3)(1 + 2) = \tfrac12(4)(-2)(3) = -12$ || Substitute $x = 1$. || A1
+>> [[plot -4 4 -20 8 | 0.5,0.5,-3.5,-6.5,-3 | pt -2,0 sw −2 | pt -1,0 n −1 | pt 3,0 nw 3 | pt 1,-12 w (1, −12)]]
 = $a = \tfrac12$, and $y = -12$
 ?? (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,0)==-3 and (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,1)==-12
 @@frq Advanced | Work with an unknown intercept
@@ -850,6 +893,7 @@ A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 (b) [2] Describe the graph at each $x$-intercept and at its ends.
 >> $P(x) = -(x - 2)^2(x - 3)$, so it touches at $x = 2$ and crosses at $x = 3$ || The multiplicities are $2$ (even) and $1$ (odd). || A1
 >> Leading term $-x^3$, so up on the left and down on the right || The degree is odd and the leading coefficient is negative. || A1
+>> [[plot -1 5 -6 14 | fn -(x-2)^2(x-3) | grid | pt 0,12 e (0, 12) | pt 1,2 w (1, 2) | pt 2,0 s 2 | pt 3,0 ne 3]]
 = Touches at $2$, crosses at $3$, falls from left to right at the ends
 ?? True
 (c) [2] Solve $P(x) \ge 0$.
@@ -866,6 +910,7 @@ $f$ is a polynomial with $f(1) = -4$ and $f(3) = 6$. What must be true?
 - $f$ has exactly one zero between $1$ and $3$ :: The graph could cross three times.
 - $f(2) = 1$ :: The theorem does not give the value halfway.
 - $f$ is increasing between $1$ and $3$ :: The graph can go up and down on the way.
+>> [[plot -1 5 -7 9 | fn 5x-9 | pt 1,-4 e (1, −4) | pt 3,6 e (3, 6) | ha 0]] || The simplest example. A graph with no breaks must cross the x-axis to get from (1, −4) to (3, 6).
 >> $f$ is continuous || Every polynomial is continuous. Its graph has no breaks.
 >> $-4 < 0 < 6$ || $0$ is between $f(1)$ and $f(3)$.
 >> $f(c) = 0$ for at least one $c$ between $1$ and $3$ || This follows from the intermediate value theorem.
@@ -883,6 +928,7 @@ $f(x) = \dfrac{1}{x - 2}$ has $f(1) = -1$ and $f(3) = 1$. A student says that $f
 - The signs of $f(1)$ and $f(3)$ are the same :: They are different.
 - Nothing. The zero is $x = 2$ :: $f(2)$ is undefined, not $0$.
 - The interval must start at $0$ :: Any interval is allowed.
+>> [[plot -3 7 -5 5 | grid | rat 1,2,0 | pt 1,-1 sw (1, −1) | pt 3,1 ne (3, 1)]] || The graph jumps over the x-axis at x = 2, where f has no value.
 >> $x - 2 = 0$ at $x = 2$ || $f$ is not defined there, and $2$ is between $1$ and $3$.
 >> $\dfrac{1}{x - 2} = 0$ has no solution || A fraction is $0$ only when its numerator is $0$.
 >> The theorem does not apply || It needs a function that is continuous on the whole interval.
@@ -892,6 +938,7 @@ $g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the theorem tell y
 - There are no zeros :: The graph could dip below the axis and come back.
 - There is exactly one zero :: The values have the same sign, so the theorem gives no zero.
 - There are two zeros :: This is possible, but it is not certain.
+>> [[plot -1 6 -5 7 | fn 0.2x+2 ; -1 6 | fd x^2-4.8x+2 | pt 0,2 nw (0, 2) | pt 5,3 se (5, 3)]] || Two graphs through the same points. One has no zeros and the other has two.
 >> $2 > 0$ and $3 > 0$ || Both values are positive, so $0$ is not between them.
 >> $g$ may have no zeros, or two || For example, the graph could stay above the axis, or go below it and come back.
 >> $g(x) = 2.5$ has a solution || This is what the theorem does tell you, because $2 < 2.5 < 3$.
@@ -902,6 +949,7 @@ Let $f(x) = x^3 - 4x - 2$.
 >> $f$ is a polynomial, so it is continuous || You must state this condition. || R1
 >> $f(2) < 0 < f(3)$ || The signs are different. || A1
 >> $f$ has a zero between $2$ and $3$ || This follows from the intermediate value theorem. || AG
+>> [[plot -3 4 -8 14 | fn x^3-4x-2 | pt 2,-2 e (2, −2) | pt 3,13 w (3, 13) | pt 2.214,0 nw]]
 = $f$ changes sign and is continuous, as required
 ?? (x**3-4*x-2).subs(x,2)==-2 and (x**3-4*x-2).subs(x,3)==13
 (b) [1] Find this zero to 3 significant figures.
@@ -914,6 +962,7 @@ Let $f(x) = x^4 - 3x^3 + 5$.
 >> $f(1) = 1 - 3 + 5 = 3$ and $f(2) = 16 - 24 + 5 = -3$ || Substitute both ends of the interval. || M1
 >> $f$ is continuous, and $f(2) < 0 < f(1)$ || $f$ is a polynomial, and its sign changes. || R1
 >> $f$ has a zero between $1$ and $2$ || This follows from the intermediate value theorem. || AG
+>> [[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 1,3 ne (1, 3) | pt 2,-3 w (2, −3)]]
 = The sign changes, as required
 ?? (x**4-3*x**3+5).subs(x,1)==3 and (x**4-3*x**3+5).subs(x,2)==-3
 (b) [3] Find an interval of width $0.25$ that contains this zero, by halving the interval.
@@ -925,6 +974,7 @@ Let $f(x) = x^4 - 3x^3 + 5$.
 (c) [2] $f$ has another real zero. Between which two consecutive integers is it?
 >> $f(2) = -3$ and $f(3) = 81 - 81 + 5 = 5$ || Test the next integers and look for another change of sign. || M1
 >> Between $2$ and $3$ || $f$ is continuous and $f(2) < 0 < f(3)$. || A1
+>> [[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 2,-3 w (2, −3) | pt 3,5 w (3, 5)]]
 = Between $2$ and $3$
 ?? (x**4-3*x**3+5).subs(x,3)==5
 @@frq Advanced | Use the theorem with a constant
@@ -940,6 +990,7 @@ Let $f(x) = x^3 - 6x + k$.
 >> $f(1.5) = 3.375 - 9 + 5.5 = -0.125$ || Test the middle of the interval. || A1
 >> $f(1) > 0 > f(1.5)$ and $f(1.5) < 0 < f(2)$, and $f$ is continuous || Use the intermediate value theorem on each half. || R1
 >> $f$ has a zero in $(1, 1.5)$ and another in $(1.5, 2)$ || State the conclusion. || AG
+>> [[plot 0 3 -2 8 | fn x^3-6x+5.5 | pt 1,0.5 ne (1, 0.5) | pt 1.5,-0.125 s | pt 2,1.5 se (2, 1.5)]] || Both ends of the interval are above the x-axis, but the graph goes below it between them.
 = $f(1.5) < 0$, so there are at least two zeros
 ?? (x**3-6*x+R(11,2)).subs(x,R(3,2))==-R(1,8)
 (c) [2] What does this show about using only the endpoints of an interval?
@@ -956,6 +1007,7 @@ A function satisfies $f(-x) = -f(x)$ for every $x$ in its domain. What do you kn
 - It has reflection symmetry in the $y$-axis :: This is $f(-x) = f(x)$, an even function.
 - It has reflection symmetry in the $x$-axis :: A function's graph cannot have this symmetry unless it is $f(x) = 0$.
 - It passes through $(0, 1)$ :: If $0$ is in the domain, then $f(0) = 0$.
+>> [[plot -4 4 -6 6 | fn x^3/3-2x | pt -3,-3 w (−3, −3) | pt 3,3 e (3, 3) | guide -3,-3 3,3]] || An example. A half turn about the origin leaves the graph unchanged.
 >> $f(-x) = -f(x)$ is the definition of an odd function || Compare $y = x^3$, where $f(-2) = -8 = -f(2)$.
 >> $(a, b)$ on the graph gives $(-a, -b)$ on the graph || Opposite inputs have opposite outputs.
 >> A $180°$ rotation about the origin maps the graph onto itself || This is what happens when both coordinates change sign.
@@ -965,6 +1017,7 @@ Which polynomial is an even function?
 - $x^4 + 3x$ :: The degree is even, but the term $3x$ has an odd exponent.
 - $(x - 1)^2$ :: This expands to $x^2 - 2x + 1$, which has an odd power.
 - $x^3 - x$ :: Every exponent is odd, so this is an odd function.
+>> [[plot -3 3 -2 14 | fn x^4-3x^2+7]] || The graph is its own reflection in the y-axis.
 >> $(-x)^4 - 3(-x)^2 + 7$ || Substitute $-x$ for $x$.
 >> $= x^4 - 3x^2 + 7 = f(x)$ || Even powers of $-x$ are positive, so nothing changes.
 >> Every exponent is even || The constant counts as $7x^0$. An even degree alone is not enough.
@@ -983,6 +1036,7 @@ $f$ is an odd function with domain all real numbers, and $f(3) = 8$. What is $f(
 - $8$ :: For an odd function the sign of the output changes.
 - $0$ :: $f(3) + f(-3) = 0$, but the question adds $f(0)$.
 - It cannot be found :: $f(0) = -f(0)$ gives $f(0) = 0$.
+>> [[plot -5 5 -11 11 | fn x^3/9+5x/3 | pt 3,8 nw (3, 8) | pt -3,-8 se (−3, −8) | pt 0,0 se]] || An example of an odd function with f(3) = 8.
 >> $f(-3) = -f(3) = -8$ || Use the definition $f(-x) = -f(x)$.
 >> $f(0) = -f(0)$, so $2f(0) = 0$ and $f(0) = 0$ || Use the definition with $x = 0$, because $-0 = 0$.
 >> $-8 + 0 = -8$ || Add the two values.
@@ -991,11 +1045,13 @@ Decide whether each function is even, odd or neither. Show your test.
 (a) [2] $f(x) = 2x^3 - 5x$
 >> $f(-x) = 2(-x)^3 - 5(-x) = -2x^3 + 5x$ || Substitute $-x$ for $x$. An odd power keeps the minus sign. || M1
 >> $= -(2x^3 - 5x) = -f(x)$, so $f$ is odd || Every sign changed, so take out $-1$. || A1
+>> [[plot -3 3 -8 8 | fn 2x^3-5x]] || The graph has rotational symmetry about the origin.
 = Odd
 ?? expand((2*x**3-5*x).subs(x,-x)+(2*x**3-5*x))==0
 (b) [2] $g(x) = x^4 + x^2 - 3x$
 >> $g(-x) = (-x)^4 + (-x)^2 - 3(-x) = x^4 + x^2 + 3x$ || Substitute $-x$ for $x$. || M1
 >> $g(-x) \ne g(x)$ and $g(-x) \ne -g(x)$, so $g$ is neither || Only one of the three signs changed. || A1
+>> [[plot -3 3 -4 10 | fn x^4+x^2-3x]] || The graph has neither kind of symmetry.
 = Neither
 ?? True
 @@frq On-level | Products and symmetry
@@ -1028,6 +1084,7 @@ $P(x) = (a - 2)x^4 + bx^3 + (a + b)x^2 + 6x + c$.
 >> $P(x) = -2x^3 + 6x = -2x(x^2 - 3)$ || Substitute the values, then take out $-2x$. || M1
 >> $x = 0$ or $x^2 = 3$, so $x = 0$, $\sqrt3$ or $-\sqrt3$ || Set each factor equal to $0$. || A1
 >> The zeros are $0$ and the opposite pair $\pm\sqrt3$ || For an odd function, if $P(r) = 0$ then $P(-r) = -P(r) = 0$. || R1
+>> [[plot -3 3 -8 8 | fn -2x^3+6x | pt -1.732,0 ne −√3 | pt 0,0 se | pt 1.732,0 ne √3]] || The zeros −√3 and √3 are the same distance from the origin.
 = $x = 0$, $\pm\sqrt3$
 ?? set(solve(-2*x**3+6*x,x))=={0,sqrt(3),-sqrt(3)}
 (c) [2] Can $P$ be an even function for any $a$, $b$ and $c$? Explain.
@@ -1044,6 +1101,7 @@ What is the difference between a local maximum and a global maximum?
 - A local maximum is always higher :: No point is higher than a global maximum.
 - A global maximum is always at the vertex :: Only parabolas have a vertex.
 - They are two names for the same thing :: A cubic can have a local maximum and no global one.
+>> [[plot -4 4 -6 10 | fn -0.3x^4+2.4x^2+0.8x+1 | pt 2.079,7.432 n global | pt -1.911,4.235 n local]] || The higher peak is the global maximum. The other peak is only a local maximum.
 >> Local: higher than the points **near** it || There can be several local maxima on one graph.
 >> Global: higher than, or equal to, **every** point || A global maximum is usually a local maximum too, but a local one is not always global.
 @@mcq Key idea
@@ -1052,6 +1110,7 @@ What is the greatest number of turning points that a polynomial of degree $5$ ca
 - $5$ :: This is the greatest number of zeros.
 - $6$ :: The number is one less than the degree, not one more.
 - $3$ :: Degree $5$ can have two maxima and two minima.
+>> [[plot -3 3 -5 5 | fn x^5-5x^3+4x]] || This graph of degree 5 has 4 turning points.
 >> Degree $n$: at most $n - 1$ turning points || Compare: a line has $0$, a parabola has $1$, and a cubic has at most $2$.
 >> $5 - 1 = 4$ || It can have fewer. For example, $y = x^5$ has none.
 @@mcq Common mistake
@@ -1060,6 +1119,7 @@ $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$. A student says the greatest 
 - The greatest value is $-1$ :: $-1$ is the $x$-coordinate of the turning point.
 - The greatest value is at the local minimum :: The local minimum is $(1, -2)$.
 - Nothing is wrong :: Check the ends of the graph as well.
+>> [[plot -3 4 -5 10 | fn x^3-3x | pt -1,2 n (−1, 2)]] || Further to the right, the graph goes higher than 2.
 >> $f(x) \to \infty$ as $x \to \infty$ || The degree is odd, so one end goes up without a limit.
 >> $f(3) = 27 - 9 = 18 > 2$ || One value above $2$ shows that $2$ is not the greatest value.
 ?? (x**3-3*x).subs(x,3)==18
@@ -1069,6 +1129,7 @@ A polynomial graph has exactly $3$ turning points and goes up at both ends. What
 - Its degree is exactly $4$ :: Degree $6$ can also have $3$ turning points.
 - Its degree is $3$ :: A cubic has at most $2$ turning points.
 - It has four real zeros :: The graph could stay above the $x$-axis.
+>> [[plot -3 3 -5 8 | fn x^4-4x^2+x+2]] || An example of degree 4 with 3 turning points.
 >> Both ends go up, so the degree is even || Ends that go the same way need an even degree.
 >> $n - 1 \ge 3$, so $n \ge 4$ || A polynomial of degree $n$ has at most $n - 1$ turning points.
 @@frq Basic | Use the calculator
@@ -1076,6 +1137,7 @@ Let $f(x) = x^3 - 4x^2 + x + 5$.
 (a) [2] Find the local maximum. Give coordinates to 3 significant figures.
 >> $y = x^3 - 4x^2 + x + 5$ || Graph the function in a window that shows both turning points, and use G-Solv, then MAX. || M1
 >> $(0.131, 5.06) \; (0.131482\ldots, 5.06460\ldots)$ || Read both coordinates and round to 3 significant figures. || A1
+>> [[plot -2 5 -6 9 | fn x^3-4x^2+x+5 | pt 0.131,5.065 ne (0.131, 5.06) | pt 2.535,-1.879 s (2.54, −1.88)]]
 = $(0.131, 5.06)$
 ?? near(solve(3*x**2-8*x+1,x),[0.131,2.54]) and near((x**3-4*x**2+x+5).subs(x,(8-sqrt(52))/6),5.06)
 (b) [2] Find the local minimum. Give coordinates to 3 significant figures.
@@ -1090,6 +1152,7 @@ Let $f(x) = -x^4 + 2x^3 + 3x^2 - 2$.
 >> Maximum at $(-0.686, -1.46) \; (-0.686140\ldots, -1.45533\ldots)$ || Use G-Solv, then MAX. The first one is on the left. || A1
 >> Minimum at $(0, -2)$ || Use G-Solv, then MIN. || A1
 >> Maximum at $(2.19, 10.4) \; (2.18614\ldots, 10.3928\ldots)$ || Use MAX again and move right. || A1
+>> [[plot -3 4 -8 13 | fn -x^4+2x^3+3x^2-2 | pt -0.686,-1.455 nw | pt 0,-2 s | pt 2.186,10.39 n (2.19, 10.4)]] || The two turning points on the left are (−0.686, −1.46) and (0, −2).
 = $(-0.686, -1.46)$, $(0, -2)$ and $(2.19, 10.4)$
 ?? near(sorted(solve(diff(-x**4+2*x**3+3*x**2-2,x),x)),[-0.686,0,2.19]) and near([(-x**4+2*x**3+3*x**2-2).subs(x,(3-sqrt(33))/4),(-x**4+2*x**3+3*x**2-2).subs(x,(3+sqrt(33))/4)],[-1.46,10.4])
 (b) [2] State the range of $f$.
@@ -1099,6 +1162,9 @@ Let $f(x) = -x^4 + 2x^3 + 3x^2 - 2$.
 ?? True
 @@frq Advanced | Volume of a box
 A box made from a sheet of card has volume $V(x) = x(24 - 2x)(18 - 2x)$ cm³, where $x$ cm is its height.
+
+[[solid box 8 6 2.2 | w 24 − 2x | d 18 − 2x | h x]]
+
 (a) [2] State the domain of $V$ in this context.
 >> $x > 0$, $\; 24 - 2x > 0$ and $18 - 2x > 0$ || Every length of the box must be positive. || M1
 >> $x < 12$ and $x < 9$, so $0 < x < 9$ || All conditions must be true, so the smaller limit is the one that counts. || A1
@@ -1108,11 +1174,13 @@ A box made from a sheet of card has volume $V(x) = x(24 - 2x)(18 - 2x)$ cm³, wh
 >> $y = x(24 - 2x)(18 - 2x)$ for $0 < x < 9$ || Graph $V$ on its domain and use G-Solv, then MAX. || M1
 >> $x = 3.39 \; (3.39444\ldots)$ cm || The $x$-coordinate is the height. || A1
 >> $V = 655 \; (654.977\ldots)$ cm³ || The $y$-coordinate is the greatest volume. || A1
+>> [[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | pt 3.394,654.98 n (3.39, 655) | xl x (cm) | yl volume (cm³)]]
 = $655$ cm³, with height $3.39$ cm
 ?? near(min(solve(diff(x*(24-2*x)*(18-2*x),x),x)),3.39) and near((x*(24-2*x)*(18-2*x)).subs(x,min(solve(diff(x*(24-2*x)*(18-2*x),x),x))),655)
 (c) [3] The box must hold at least $500$ cm³. Find the possible heights.
 >> $V(x) = 500$ || "At least $500$" starts at the boundary. Graph $y = 500$ on the same axes. || M1
 >> $x = 1.64 \; (1.63895\ldots)$ and $x = 5.50 \; (5.50387\ldots)$ || Use G-Solv, then INTSECT, for each point inside the domain. || A1
 >> $1.64 \le x \le 5.50$ || The graph of $V$ is above the line $y = 500$ between these points. || A1
+>> [[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | ha 500 | pt 1.64,500 nw 1.64 | pt 5.5,500 ne 5.50 | xl x (cm) | yl volume (cm³)]]
 = $1.64 \le x \le 5.50$
 ?? near(sorted(re(N(r)) for r in Poly(x*(24-2*x)*(18-2*x)-500,x).nroots())[:2],[1.64,5.50])

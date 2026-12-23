@@ -44,6 +44,7 @@ $q(x) = -3x(x - 4)^2$
 (a) [2] Find the degree of $q(x)$ and name its type.
 >> $x \cdot x^2 = x^3$ || Multiply the highest power of $x$ from each factor. || M1
 >> Degree $3$, cubic || A polynomial of degree $3$ is called cubic. || A1
+>> [[plot -2 6 -35 25 | fn -3x(x-4)^2]] || The graph of this cubic falls to the right, because the leading coefficient is negative.
 = Degree $3$, cubic
 ?? degree(-3*x*(x-4)**2,x)==3
 (b) [2] Find the leading coefficient and the constant term.
@@ -85,6 +86,7 @@ What does $f(0)$ give for any polynomial $f$?
 - The leading coefficient :: That multiplies the highest power, which becomes $0$.
 - A zero of the function :: A zero is an input that gives output $0$.
 - Always $0$ :: Only if there is no constant term.
+>> [[plot -3 4 -4 9 | fn x^3-2x^2-x+4 | pt 0,4 nw (0, 4)]] || An example with constant term 4: the graph crosses the y-axis at 4.
 >> $f(0) = a_n(0)^n + \dots + a_1(0) + a_0 = a_0$ || All the terms containing $x$ vanish.
 @@mcq Conclusion
 $g(2) = 0$ for a polynomial $g$. What does this tell you?
@@ -92,6 +94,7 @@ $g(2) = 0$ for a polynomial $g$. What does this tell you?
 - The graph crosses the $y$-axis at $2$ :: The $y$-intercept is $g(0)$.
 - $g(0) = 2$ :: The input and output are swapped.
 - The degree of $g$ is $2$ :: One value does not give the degree.
+>> [[plot -3 4 -7 7 | fn (x-2)(x+1)^2/2 | pt 2,0 se (2, 0)]] || An example of a graph with g(2) = 0.
 >> $(2, g(2)) = (2, 0)$ || A point with output $0$ lies on the $x$-axis.
 @@frq Basic | Substitute
 $f(x) = 2x^3 - x^2 + 4$
@@ -119,6 +122,9 @@ $g(x) = 4x^3 - 2x + k$
 ?? 4*R(1,8)-1+3==R(5,2)
 @@frq Advanced | A model
 The volume of a box, in cm$^3$, is $V(x) = x(20 - 2x)(14 - 2x)$, where $x$ cm is the height.
+
+[[solid box 9 6 2.5 | w 20 − 2x | d 14 − 2x | h x]]
+
 (a) [2] Find $V(3)$.
 >> $V(3) = 3(20 - 6)(14 - 6)$ || Substitute $x = 3$ in each factor. || M1
 >> $V(3) = 3 \times 14 \times 8 = 336$ cm$^3$ || Multiply. || A1
@@ -127,6 +133,7 @@ The volume of a box, in cm$^3$, is $V(x) = x(20 - 2x)(14 - 2x)$, where $x$ cm is
 (b) [2] Explain why $x = 8$ gives no real box.
 >> $14 - 2(8) = -2$ || Test each side length at $x = 8$. || M1
 >> A side cannot have a negative length, so $x = 8$ is not possible. || The domain is $0 < x < 7$. || R1
+>> [[plot 0 8 0 400 | fn x(20-2x)(14-2x) ; 0 7 | pt 3,336 e (3, 336) | xl height x (cm) | yl volume (cm³)]] || The model only makes sense for x between 0 and 7.
 = One side would be $-2$ cm long
 ?? 14-2*8<0
 
@@ -138,6 +145,7 @@ Which two facts decide the end behavior of a polynomial?
 - Its constant term and its degree :: The constant only moves the graph up or down.
 - Its zeros and its $y$-intercept :: These describe the middle of the graph.
 - The number of terms and the constant term :: Neither affects large values of $x$.
+>> [[plot -4 4 -9 9 | fn x^4-3x^2-1 | fd -x^3+3x]] || The solid graph has even degree and a positive leading coefficient. The dashed graph has odd degree and a negative leading coefficient.
 >> $f(x) \approx a_n x^n$ for large $|x|$ || The term of greatest degree dominates.
 @@mcq Conclusion
 Which describes $f(x) = -2x^5 + 4x^2$?
@@ -145,6 +153,7 @@ Which describes $f(x) = -2x^5 + 4x^2$?
 - Down on the left, up on the right :: This is odd degree with a positive coefficient.
 - Down on both sides :: That needs an even degree.
 - Up on both sides :: That needs an even degree and a positive coefficient.
+>> [[plot -3 4 -40 40 | fn -2x^5+4x^2]]
 >> $x \to -\infty$: $-2x^5 \to +\infty$ || A negative number to an odd power is negative, and $-2$ times it is positive.
 >> $x \to +\infty$: $-2x^5 \to -\infty$ || A positive power times $-2$ is negative.
 @@mcq Common mistake
@@ -153,6 +162,7 @@ What happens to $g(x) = 7x^2 - x^4$ as $x \to \infty$?
 - $g(x) \to \infty$ :: $7x^2$ is not the leading term.
 - $g(x) \to 0$ :: A polynomial of degree at least $1$ does not level off.
 - $g(x) \to 7$ :: A polynomial has no horizontal asymptote.
+>> [[plot -4 4 -25 15 | fn 7x^2-x^4]] || Both ends of the graph go down.
 >> $g(x) = -x^4 + 7x^2$ || Write in standard form first.
 >> Leading term $-x^4 \to -\infty$ || Even degree, negative coefficient.
 @@frq Basic | State the ends
@@ -160,6 +170,7 @@ $f(x) = 3x^4 - 8x + 1$
 (a) [2] Complete: as $x \to -\infty$, $f(x) \to \,?$, and as $x \to +\infty$, $f(x) \to \,?$
 >> Degree $4$ is even and $a = 3 > 0$ || Find the leading term $3x^4$. || M1
 >> $f(x) \to +\infty$ at both ends || An even power is positive on both sides. || A1
+>> [[plot -3 3 -10 25 | fn 3x^4-8x+1]]
 = $f(x) \to \infty$ at both ends
 ?? limit(3*x**4-8*x+1,x,oo)==oo and limit(3*x**4-8*x+1,x,-oo)==oo
 @@frq On-level | Factored form
@@ -172,6 +183,7 @@ $g(x) = -x(x + 2)(x - 5)$
 (b) [2] Describe the end behavior of $g$.
 >> As $x \to -\infty$, $g(x) \to +\infty$ || $-x^3$ is positive when $x$ is negative. || A1
 >> As $x \to +\infty$, $g(x) \to -\infty$ || $-x^3$ is negative when $x$ is positive. || A1
+>> [[plot -4 7 -20 35 | fn -x(x+2)(x-5) | pt -2,0 sw −2 | pt 5,0 ne 5]]
 = Up on the left, down on the right
 ?? limit(-x*(x+2)*(x-5),x,-oo)==oo and limit(-x*(x+2)*(x-5),x,oo)==-oo
 @@frq Advanced | Work backwards
@@ -186,6 +198,7 @@ The graph of $y = h(x)$ is shown.
 (b) [2] What is the least possible degree of $h$? Explain.
 >> The graph crosses the $x$-axis $4$ times || Count the zeros: $-2, -1, 1, 2$. || M1
 >> Least degree $4$ || A polynomial of degree $n$ has at most $n$ zeros. || R1
+>> [[plot -4 4 -10 10 | -1,0,5,0,-4 | pt -2,0 nw | pt -1,0 nw | pt 1,0 ne | pt 2,0 ne]] || The graph crosses the x-axis 4 times.
 = $4$
 ?? len(solve(-x**4+5*x**2-4,x))==4
 
@@ -197,6 +210,7 @@ What are the zeros of $f(x) = (x - 2)(x + 1)(x + 3)$?
 - $-2, 1, 3$ :: The signs are reversed.
 - $-6$ only :: That is the $y$-intercept.
 - $2, 1, 3$ :: $x + 1 = 0$ gives $x = -1$.
+>> [[plot -5 4 -10 14 | fn (x-2)(x+1)(x+3) | pt -3,0 nw −3 | pt -1,0 ne −1 | pt 2,0 nw 2]]
 >> $x - 2 = 0$, $x + 1 = 0$ or $x + 3 = 0$ || A product is zero when a factor is zero.
 ?? set(solve((x-2)*(x+1)*(x+3),x))=={2,-1,-3}
 @@mcq Key idea
@@ -205,6 +219,7 @@ What is the $y$-intercept of $f(x) = (x - 2)(x + 1)(x + 3)$?
 - $6$ :: One factor is negative at $x = 0$.
 - $2$ :: This is a zero, an $x$-value.
 - $0$ :: $0$ is not a zero of $f$.
+>> [[plot -5 4 -10 14 | fn (x-2)(x+1)(x+3) | pt 0,-6 w (0, −6)]]
 >> $f(0) = (-2)(1)(3) = -6$ || Substitute $x = 0$.
 ?? (-2)*1*3==-6
 @@mcq Conclusion
@@ -228,7 +243,8 @@ $f(x) = (x + 2)(x - 1)(x - 3)$
 
 [[plot -4 5 -10 10 | grid]]
 >> Cubic with positive leading coefficient: down on the left, up on the right || Decide the end behavior first. || M1
->> Draw through $(-2,0)$, $(0,6)$, $(1,0)$ and $(3,0)$ [[plot -4 5 -10 10 | 1,-2,-5,6 | @ -2,0 1,0 3,0 0,6]] || Join the points with one smooth curve. || A1
+>> Draw through $(-2,0)$, $(0,6)$, $(1,0)$ and $(3,0)$ || Join the points with one smooth curve. || A1
+>> [[plot -4 5 -10 10 | fn (x+2)(x-1)(x-3) | grid | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 3,0 se 3 | pt 0,6 w (0, 6)]]
 = A cubic through $(-2,0)$, $(0,6)$, $(1,0)$, $(3,0)$
 ?? expand((x+2)*(x-1)*(x-3))==x**3-2*x**2-5*x+6
 @@frq On-level | Table first
@@ -247,7 +263,7 @@ $g(x) = -x^3 + 4x$
 
 [[plot -4 4 -16 16 | grid]]
 >> Up on the left, down on the right || The leading term is $-x^3$. || M1
->> [[plot -4 4 -16 16 | -1,0,4,0 | @ -2,0 0,0 2,0]] || Draw through the zeros and the table points. || A1
+>> [[plot -4 4 -16 16 | fn -x^3+4x | grid | pt -2,0 ne −2 | pt 0,0 se | pt 2,0 ne 2 | pt -3,15 e (−3, 15) | pt 3,-15 w (3, −15)]] || Draw through the zeros and the table points. || A1
 = A cubic through $(-2,0)$, $(0,0)$, $(2,0)$, falling at both far ends
 ?? limit(-x**3+4*x,x,oo)==-oo
 @@frq Advanced | A repeated factor
@@ -262,7 +278,7 @@ $h(x) = (x + 1)(x - 2)^2$
 [[plot -3 4 -6 8 | grid]]
 >> The graph crosses at $x = -1$ and touches at $x = 2$ || $(x - 2)^2$ is never negative, so the sign does not change at $2$. || R1
 >> Down on the left, up on the right || The leading term is $x^3$. || M1
->> [[plot -3 4 -6 8 | 1,-3,0,4 | @ -1,0 2,0 0,4]] || Join the intercepts with a smooth curve. || A1
+>> [[plot -3 4 -6 8 | fn (x+1)(x-2)^2 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,4 ne (0, 4)]] || Join the intercepts with a smooth curve. || A1
 = Crosses at $(-1,0)$, touches at $(2,0)$, passes through $(0,4)$
 ?? expand((x+1)*(x-2)**2)==x**3-3*x**2+4
 
@@ -274,6 +290,7 @@ When is a function positive on an interval?
 - When its graph rises from left to right there :: That is increasing.
 - When $x$ is positive there :: The sign of $x$ does not decide the sign of $f(x)$.
 - When its graph is right of the $y$-axis :: That only describes $x$.
+>> [[plot -4 6 -6 7 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]] || An example. The function is positive where its graph is above the x-axis.
 >> $f(x) > 0$ || The $y$-value of each point is greater than zero.
 @@mcq Common mistake
 The graph shows $y = f(x) = x^2 - 4$. On which interval is $f$ decreasing?
@@ -290,6 +307,7 @@ For the same $f(x) = x^2 - 4$, where is $f(x) < 0$?
 - $(-\infty, 0)$ :: This is where $f$ decreases.
 - $[-2, 2]$ :: At $\pm 2$ the value is $0$, not negative.
 - $(-\infty, -2) \cup (2, \infty)$ :: There $f$ is positive.
+>> [[plot -5 5 -6 8 | fn x^2-4 | under x^2-4 ; -2 2 | pt -2,0 nw −2 | pt 2,0 ne 2]] || The shaded part shows where the graph is below the x-axis.
 >> $x^2 - 4 = 0$ at $x = \pm2$ || Find where the graph meets the axis.
 >> $f(0) = -4 < 0$ || Test one point between.
 @@frq Basic | Read the signs
@@ -299,6 +317,7 @@ The graph of $y = f(x) = (x + 1)(x - 3)$ is shown.
 (a) [2] State where $f(x) > 0$.
 >> Zeros at $x = -1$ and $x = 3$ || The sign can only change at a zero. || M1
 >> $(-\infty, -1) \cup (3, \infty)$ || The graph is above the axis outside the zeros. || A1
+>> [[plot -4 6 -6 8 | fn x^2-2x-3 | under x^2-2x-3 ; -4 -1 | under x^2-2x-3 ; 3 6]] || The shaded parts show where f(x) > 0.
 = $(-\infty, -1) \cup (3, \infty)$
 ?? (-2+1)*(-2-3)>0 and (4+1)*(4-3)>0
 (b) [2] State where $f$ is increasing and where it is decreasing.
@@ -319,6 +338,7 @@ The graph of $y = g(x) = x^3 - 3x$ is shown, with turning points marked.
 >> $x(x^2 - 3) = 0$, so $x = 0, \pm\sqrt3$ || Take out the common factor $x$. || M1
 >> Below the axis left of $-\sqrt3$ || $g(-2) = -2 < 0$. || A1
 >> $(-\infty, -\sqrt3) \cup (0, \sqrt3)$ || Test $g(1) = -2 < 0$ as well. || A1
+>> [[plot -3 3 -5 5 | fn x^3-3x | under x^3-3x ; -3 -1.732 | under x^3-3x ; 0 1.732 | pt -1.732,0 nw −√3 | pt 1.732,0 ne √3 | pt 0,0 ne]] || The shaded parts show where g(x) < 0.
 = $(-\infty, -\sqrt3) \cup (0, \sqrt3)$
 ?? (-2)**3-3*(-2)<0 and 1-3<0 and set(solve(x**3-3*x,x))=={0,sqrt(3),-sqrt(3)}
 @@frq Advanced | From factors
@@ -327,11 +347,13 @@ $h(x) = -(x + 2)(x - 1)^2$
 >> Zeros $-2$ and $1$ split the line into three intervals || A polynomial can only change sign at a zero. || M1
 >> $h(-3) = 16$, $h(0) = -2$, $h(2) = -4$ || Test one value in each interval. || M1
 >> $h(x) > 0$ on $(-\infty, -2)$ || Only the first test value is positive. || A1
+>> [[plot -4 3 -10 12 | fn -(x+2)(x-1)^2 | under -(x+2)(x-1)^2 ; -4 -2 | pt -2,0 ne −2 | pt 1,0 n 1]]
 = $(-\infty, -2)$
 ?? [-(t+2)*(t-1)**2 for t in (-3,0,2)]==[16,-2,-4]
 (b) [2] Explain why the sign of $h$ does not change at $x = 1$.
 >> $(x - 1)^2 \ge 0$ for every $x$ || A square is never negative. || R1
 >> So the sign of $h$ near $1$ depends only on $-(x + 2)$, which stays negative || $-(x+2) < 0$ near $x = 1$. || R1
+>> [[plot -4 3 -10 12 | fn -(x+2)(x-1)^2 | pt 1,0 n 1]] || The graph touches the axis at x = 1 and stays below it on both sides.
 = The repeated factor is squared, so it cannot change sign
 ?? -(0.9+2)*(0.9-1)**2<0 and -(1.1+2)*(1.1-1)**2<0
 
@@ -391,6 +413,8 @@ $A(x) = 6x^4 - 2x^2 + 1$ and $B(x) = x^4 + 3x^3 - 2x^2$
 = $2x^3 + x^2 + 4x - 8$
 ?? expand((2*x**3+x**2+4*x-8)+(x**3-4*x+7))==3*x**3+x**2-1
 (b) [2] A rectangle has length $3x^2 + 2$ and perimeter $10x^2 + 6x$. Find its width.
+
+[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 3x² + 2 | side 9,5 9,0 w]]
 >> $2W = 10x^2 + 6x - 2(3x^2 + 2)$ || Perimeter $= 2L + 2W$. || M1
 >> $W = 2x^2 + 3x - 2$ || $2W = 4x^2 + 6x - 4$, then halve. || A1
 = $2x^2 + 3x - 2$
@@ -404,6 +428,7 @@ How many products do you write first when expanding $(x + 2)(x^2 - x + 3)$?
 - $5$ :: Count pairs, do not add the numbers of terms.
 - $3$ :: Both terms of the binomial must be used.
 - $2$ :: Each must multiply the whole trinomial.
+>> [[area x² −x 3 | x 2 | x³ −x² 3x ; 2x² −2x 6]] || There are 2 × 3 = 6 parts.
 >> $2 \times 3 = 6$ || Every term of one bracket meets every term of the other.
 @@mcq Common mistake
 What is $(x - 4)(x + 6)$?
@@ -411,6 +436,7 @@ What is $(x - 4)(x + 6)$?
 - $x^2 - 24$ :: The two middle products are missing.
 - $x^2 - 2x - 24$ :: The middle terms add to $+2x$.
 - $x^2 + 10x - 24$ :: $-4x + 6x$ is not $10x$.
+>> [[area x −4 | x 6 | x² −4x ; 6x −24]] || The middle parts add to 2x.
 >> $x^2 + 6x - 4x - 24$ || Multiply each term by each term.
 ?? expand((x-4)*(x+6))==x**2+2*x-24
 @@mcq Conclusion
@@ -425,11 +451,13 @@ What is the constant term of $(x - 1)(x + 2)(x - 5)$?
 (a) [2] $4x^3(2x^2 + 5x - 3)$
 >> $4x^3 \cdot 2x^2 + 4x^3 \cdot 5x - 4x^3 \cdot 3$ || Multiply each term by $4x^3$. || M1
 >> $8x^5 + 20x^4 - 12x^3$ || Add the exponents. || A1
+>> [[area 2x² 5x −3 | 4x³ | 8x⁵ 20x⁴ −12x³]]
 = $8x^5 + 20x^4 - 12x^3$
 ?? expand(4*x**3*(2*x**2+5*x-3))==8*x**5+20*x**4-12*x**3
 (b) [2] $(2x - 3)(x + 5)$
 >> $2x^2 + 10x - 3x - 15$ || Multiply each term by each term. || M1
 >> $2x^2 + 7x - 15$ || Combine the $x$ terms. || A1
+>> [[area 2x −3 | x 5 | 2x² −3x ; 10x −15]]
 = $2x^2 + 7x - 15$
 ?? expand((2*x-3)*(x+5))==2*x**2+7*x-15
 @@frq On-level | Binomial times trinomial
@@ -442,6 +470,7 @@ What is the constant term of $(x - 1)(x + 2)(x - 5)$?
 >> Row $x$: $2x^3, -5x^2, 4x$ || Put the trinomial across the top of a grid and fill the first row. || M1
 >> Row $3$: $6x^2, -15x, 12$ || Fill the second row. || M1
 >> $2x^3 + x^2 - 11x + 12$ || Add the matching boxes. || A1
+>> [[area 2x² −5x 4 | x 3 | 2x³ −5x² 4x ; 6x² −15x 12]]
 = $2x^3 + x^2 - 11x + 12$
 ?? expand((x+3)*(2*x**2-5*x+4))==2*x**3+x**2-11*x+12
 @@frq Advanced | Three brackets
@@ -450,6 +479,7 @@ What is the constant term of $(x - 1)(x + 2)(x - 5)$?
 >> $(x^2 - 2x - 3)(2x + 1)$ || Keep the third bracket. || A1
 >> $2x^3 + x^2 - 4x^2 - 2x - 6x - 3$ || Multiply each term by $2x$ and by $1$. || M1
 >> $2x^3 - 3x^2 - 8x - 3$ || Combine like terms. || A1
+>> [[area x² −2x −3 | 2x 1 | 2x³ −4x² −6x ; x² −2x −3]] || First expand (x + 1)(x − 3) = x² − 2x − 3, then multiply by 2x + 1.
 = $2x^3 - 3x^2 - 8x - 3$
 ?? expand((x+1)*(x-3)*(2*x+1))==2*x**3-3*x**2-8*x-3
 
@@ -461,6 +491,7 @@ What is $(3m - 5)^2$?
 - $9m^2 - 25$ :: This is $(3m - 5)(3m + 5)$.
 - $9m^2 + 25$ :: The middle term is missing.
 - $3m^2 - 30m + 25$ :: $(3m)^2 = 9m^2$.
+>> [[area 3m −5 | 3m −5 | 9m² −15m ; −15m 25]] || The middle parts add to −30m.
 >> $(3m)^2 - 2(3m)(5) + 5^2$ || Use $(a - b)^2 = a^2 - 2ab + b^2$.
 ?? expand((3*x-5)**2)==9*x**2-30*x+25
 @@mcq Key idea
@@ -469,6 +500,7 @@ Which product has no middle term?
 - $(x + 9)^2$ :: The middle term is $18x$.
 - $(x - 9)^2$ :: The middle term is $-18x$.
 - $(x + 9)(x + 2)$ :: The middle term is $11x$.
+>> [[area x 9 | x −9 | x² 9x ; −9x −81]] || The middle parts add to 0.
 >> $(a + b)(a - b) = a^2 - b^2$ || The difference of squares pattern.
 @@mcq Conclusion
 In the expansion of $(x + 2)^3$, what is the coefficient of $x$?
@@ -482,11 +514,13 @@ In the expansion of $(x + 2)^3$, what is the coefficient of $x$?
 (a) [2] $(x + 7)^2$
 >> $x^2 + 2(x)(7) + 7^2$ || Use $(a+b)^2 = a^2 + 2ab + b^2$. || M1
 >> $x^2 + 14x + 49$ || Work out each term. || A1
+>> [[area x 7 | x 7 | x² 7x ; 7x 49]]
 = $x^2 + 14x + 49$
 ?? expand((x+7)**2)==x**2+14*x+49
 (b) [2] $(3x - 4)(3x + 4)$
 >> $(3x)^2 - 4^2$ || Use $(a - b)(a + b) = a^2 - b^2$. || M1
 >> $9x^2 - 16$ || Square $3x$ and $4$. || A1
+>> [[area 3x −4 | 3x 4 | 9x² −12x ; 12x −16]]
 = $9x^2 - 16$
 ?? expand((3*x-4)*(3*x+4))==9*x**2-16
 @@frq On-level | A cube
@@ -529,6 +563,7 @@ Which is the correct factorization of $4x^3 + 2x$?
 - $2x(2x^2)$ :: The $1$ from $2x \div 2x$ is missing.
 - $2x(2x^3 + 1)$ :: $4x^3 \div 2x = 2x^2$.
 - $x(4x^2 + 2)$ :: $2$ is still a common factor.
+>> [[area 2x² 1 | 2x | 4x³ 2x]] || The second part has area 2x, so its width is 1.
 >> $4x^3 + 2x = 2x(2x^2) + 2x(1)$ || Write each term as $2x$ times something.
 ?? expand(2*x*(2*x**2+1))==4*x**3+2*x
 @@mcq Conclusion
@@ -570,6 +605,8 @@ Factor completely.
 = $(x - 5)(2x - 3)(2x + 3)$
 ?? expand((x-5)*(2*x-3)*(2*x+3))==expand(4*x**2*(x-5)-9*(x-5))
 (b) [2] The surface area of a solid is $S = 2\pi r^2 + 2\pi r h$. Write $S$ in factored form and find $h$ when $S = 80\pi$ and $r = 4$.
+
+[[solid cyl 4 6 | r r | h h]]
 >> $S = 2\pi r(r + h)$ || Take out $2\pi r$. || M1
 >> $80\pi = 8\pi(4 + h)$, so $h = 6$ || Divide by $8\pi$, then subtract $4$. || A1
 = $S = 2\pi r(r + h)$, $h = 6$
@@ -583,6 +620,7 @@ How do you begin to factor $x^3 + 2x^2 + 3x + 6$ by grouping?
 - $x(x^2 + 2x + 3) + 6$ :: This leaves no repeated bracket.
 - $(x^3 + 6) + (2x^2 + 3x)$ :: These pairs give no common bracket.
 - $x^2(x + 2) + 6(x + 3)$ :: $3x + 6 = 3(x + 2)$.
+>> [[area x 2 | x² 3 | x³ 2x² ; 3x 6]] || Each row has the common factor x + 2.
 >> $(x^3 + 2x^2) + (3x + 6)$ || Group the first two and last two terms.
 >> $x^2(x + 2) + 3(x + 2)$ || Factor each group.
 ?? expand(x**2*(x+2)+3*(x+2))==x**3+2*x**2+3*x+6
@@ -607,6 +645,7 @@ $x^2(x - 3) - 4(x - 3)$ equals which complete factorization?
 >> $(x^3 + 5x^2) + (2x + 10)$ || Group in pairs. || M1
 >> $x^2(x + 5) + 2(x + 5)$ || Take the common factor from each pair. || M1
 >> $(x + 5)(x^2 + 2)$ || Take out the common bracket. || A1
+>> [[area x 5 | x² 2 | x³ 5x² ; 2x 10]]
 = $(x + 5)(x^2 + 2)$
 ?? factor(x**3+5*x**2+2*x+10)==(x+5)*(x**2+2)
 @@frq On-level | Watch the signs
@@ -629,6 +668,9 @@ $x^2(x - 3) - 4(x - 3)$ equals which complete factorization?
 Recognize two cubes and use the matching pattern.
 @@mcq Key idea
 Which is the factorization of $a^3 - b^3$?
+
+[[solid box 5 5 5 | w a | box 2.5 2.5 2.5 | w b]]
+
 * $(a - b)(a^2 + ab + b^2)$ :: The first sign matches, and the next is opposite.
 - $(a - b)(a^2 - ab + b^2)$ :: For a difference, the middle sign is positive.
 - $(a - b)^3$ :: Expanding this gives middle terms.
@@ -699,6 +741,7 @@ Which is in quadratic form?
 >> Let $u = x^2$: $u^2 + 10u + 21$ || Substitute $u = x^2$. || M1
 >> $(u + 3)(u + 7)$ || $3 \times 7 = 21$ and $3 + 7 = 10$. || M1
 >> $(x^2 + 3)(x^2 + 7)$ || Put $x^2$ back. || A1
+>> [[area x² 7 | x² 3 | x⁴ 7x² ; 3x² 21]]
 = $(x^2 + 3)(x^2 + 7)$
 ?? factor(x**4+10*x**2+21)==(x**2+3)*(x**2+7)
 @@frq On-level | Complete the factorization
@@ -784,6 +827,7 @@ What is the first step to solve $x^3 = 4x$?
 - Divide both sides by $x$ :: This loses the solution $x = 0$.
 - Take the cube root of both sides :: $\sqrt[3]{4x}$ still contains $x$.
 - Set $x = 4$ :: Zero-product needs a zero on one side.
+>> [[plot -4 4 -14 14 | fn x^3 | dash 4,0 | pt -2,-8 e (−2, −8) | pt 0,0 se | pt 2,8 w (2, 8)]] || The graphs of y = x³ and y = 4x meet at three points. Dividing by x would lose x = 0.
 >> $x^3 - 4x = 0$ || Collect everything on one side.
 >> $x(x - 2)(x + 2) = 0$ || Factor completely.
 ?? set(solve(x**3-4*x,x))=={0,2,-2}
@@ -800,12 +844,14 @@ A student solves $(x - 2)(x + 3) = 6$ by setting $x - 2 = 6$. What is wrong?
 - The signs of the factors are wrong :: The factors are copied correctly.
 - Only $x + 3 = 6$ should be used :: Neither is valid.
 - Nothing is wrong :: $x = 8$ gives $6 \times 11 = 66$.
+>> [[plot -6 5 -9 9 | fn (x-2)(x+3) | dash 0,6 | pt -4,6 sw x = −4 | pt 3,6 se x = 3]] || The graph meets y = 6 at x = −4 and x = 3.
 >> $x^2 + x - 12 = 0$, so $(x + 4)(x - 3) = 0$ || Expand, subtract $6$, then factor.
 ?? set(solve((x-2)*(x+3)-6,x))=={-4,3}
 @@frq Basic | Already factored
 (a) [2] Solve $2x(x - 5)(x + 7) = 0$.
 >> $2x = 0$, $x - 5 = 0$ or $x + 7 = 0$ || Set each factor equal to zero. || M1
 >> $x = 0, 5, -7$ || Solve each equation. || A1
+>> [[plot -9 7 -200 320 | fn 2x(x-5)(x+7) | pt -7,0 nw −7 | pt 0,0 ne 0 | pt 5,0 nw 5]]
 = $x = -7, 0, 5$
 ?? set(solve(2*x*(x-5)*(x+7),x))=={0,5,-7}
 @@frq On-level | Group first
@@ -814,6 +860,7 @@ A student solves $(x - 2)(x + 3) = 6$ by setting $x - 2 = 6$. What is wrong?
 >> $(n + 3)(n^2 - 4) = 0$ || Take out the common bracket. || A1
 >> $(n + 3)(n - 2)(n + 2) = 0$ || Factor the difference of squares. || A1
 >> $n = -3, 2, -2$ || Set each factor equal to zero. || A1
+>> [[plot -4 4 -16 10 | fn (x+3)(x+2)(x-2) | pt -3,0 nw −3 | pt -2,0 ne −2 | pt 2,0 nw 2]]
 = $n = -3, -2, 2$
 ?? set(solve(x**3+3*x**2-4*x-12,x))=={-3,-2,2}
 @@frq Advanced | Rearrange first
@@ -822,6 +869,7 @@ A student solves $(x - 2)(x + 3) = 6$ by setting $x - 2 = 6$. What is wrong?
 >> $(x^2 - 4)(x^2 - 9) = 0$ || Factor in quadratic form. || M1
 >> $(x - 2)(x + 2)(x - 3)(x + 3) = 0$ || Factor each difference of squares. || A1
 >> $x = \pm 2, \pm 3$ || Set each factor equal to zero. || A1
+>> [[plot -4 4 -10 45 | fn x^4-13x^2+36 | pt -3,0 sw −3 | pt -2,0 ne −2 | pt 2,0 nw 2 | pt 3,0 se 3]]
 = $x = \pm2, \pm3$
 ?? set(solve(x**4-13*x**2+36,x))=={2,-2,3,-3}
 
@@ -833,6 +881,7 @@ How does the graph of $y = (x - 3)^2(x + 1)$ behave at $x = 3$?
 - It crosses the axis :: The factor $(x - 3)^2$ is never negative.
 - It has a vertical asymptote :: A polynomial has none.
 - It does not meet the axis :: $y = 0$ when $x = 3$.
+>> [[plot -2 5 -5 11 | fn (x-3)^2(x+1) | pt 3,0 s 3 | pt -1,0 nw −1]]
 >> $(x - 3)^2 \ge 0$ || So the sign of $y$ is the same on both sides of $3$.
 @@mcq Conclusion
 Which equation has a repeated root?
@@ -840,6 +889,7 @@ Which equation has a repeated root?
 - $x^2 - 9 = 0$ :: Roots $3$ and $-3$ are different.
 - $x^2 - 6x + 8 = 0$ :: Roots $2$ and $4$.
 - $x^2 + 9 = 0$ :: It has no real root.
+>> [[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]] || At a repeated root the graph touches the x-axis.
 >> $b^2 - 4ac = 36 - 36 = 0$ || A zero discriminant gives one repeated root.
 ?? discriminant(x**2-6*x+9,x)==0
 @@mcq Common mistake
@@ -848,6 +898,7 @@ The graph touches the $x$-axis at $x = -2$. Which factor must the polynomial con
 - $(x - 2)^2$ :: This touches at $x = 2$.
 - $x + 2$ :: A single factor makes the graph cross.
 - $x^2 + 4$ :: This has no real zero.
+>> [[plot -5 3 -3 10 | fn (x+2)^2 | pt -2,0 s −2]] || The simplest example, y = (x + 2)².
 >> $x = -2$ gives factor $x + 2$ || Touching means the power is even.
 @@frq Basic | Roots and behavior
 $f(x) = (x + 4)(x - 1)^2$
@@ -859,6 +910,7 @@ $f(x) = (x + 4)(x - 1)^2$
 (b) [2] Describe the graph at each root.
 >> Crosses the axis at $x = -4$ || The factor appears once. || A1
 >> Touches and turns at $x = 1$ || The factor appears twice. || A1
+>> [[plot -6 4 -10 22 | fn (x+4)(x-1)^2 | pt -4,0 nw −4 | pt 1,0 s 1]]
 = Crosses at $-4$, touches at $1$
 ?? (-5+4)*(36)<0 and (0+4)*1>0 and (2+4)*1>0
 @@frq On-level | Factor to find it
@@ -872,15 +924,19 @@ $f(x) = (x + 4)(x - 1)^2$
 
 [[plot -2 6 -4 8 | grid]]
 >> Crosses at $0$, touches at $3$, rises to the right || Use the roots and the leading term $x^3$. || M1
->> [[plot -2 6 -4 8 | 1,-6,9,0 | @ 0,0 3,0 1,4]] || Draw a smooth curve through $(1, 4)$. || A1
+>> [[plot -2 6 -4 8 | fn x(x-3)^2 | grid | pt 0,0 se | pt 3,0 s 3 | pt 1,4 n (1, 4)]] || Draw a smooth curve through $(1, 4)$. || A1
 = A cubic crossing at $(0,0)$ and touching at $(3,0)$
 ?? (1-6+9)==4
 @@frq Advanced | Write the equation
 The graph of a cubic touches the $x$-axis at $x = 2$, crosses it at $x = -1$, and passes through $(0, 8)$.
+
+[[plot -3 5 -6 12 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,8 ne (0, 8)]]
+
 (a) [3] Find the equation in factored form.
 >> $y = a(x + 1)(x - 2)^2$ || A touching root gives a squared factor. || M1
 >> $8 = a(1)(4)$ || Substitute $(0, 8)$. || M1
 >> $y = 2(x + 1)(x - 2)^2$ || $a = 2$. || A1
+>> [[plot -3 5 -6 12 | fn 2(x+1)(x-2)^2 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,8 ne (0, 8)]]
 = $y = 2(x + 1)(x - 2)^2$
 ?? 2*(0+1)*(0-2)**2==8
 
@@ -899,6 +955,7 @@ How can you solve $x^3 = 2x + 1$ with graphs?
 - Graph $y = x^3$ and read its zeros :: This solves $x^3 = 0$.
 - Graph both sides and read the $y$-coordinates :: The solutions are $x$-values.
 - Find the maximum of $y = x^3$ :: A maximum does not solve the equation.
+>> [[plot -3 3 -5 7 | fn x^3 | dash 2,1 | pt -1,-1 nw | pt -0.618,-0.236 nw | pt 1.618,4.236 w]] || The x-coordinates of the three marked points are the solutions.
 >> $y_1 = x^3$, $y_2 = 2x + 1$ || Use G-Solv INTSECT.
 @@mcq Common mistake
 A GDC window shows only one root of a cubic. What should you check?
@@ -911,12 +968,14 @@ A GDC window shows only one root of a cubic. What should you check?
 (a) [3] Solve $x^3 - 4x^2 + x + 2 = 0$, giving answers to $3$ significant figures.
 >> $y = x^3 - 4x^2 + x + 2$ || Enter the function and draw it. || M1
 >> G-Solv ROOT: $x = -0.562 \ldots$, $x = 1$, $x = 3.561 \ldots$ || Read all three roots. || A1A1
+>> [[plot -2 5 -7 6 | fn x^3-4x^2+x+2 | pt -0.562,0 nw −0.562 | pt 1,0 ne 1.00 | pt 3.562,0 se 3.56]]
 = $x = -0.562, 1.00, 3.56$
 ?? near(Poly(x**3-4*x**2+x+2,x).nroots(), [-0.562,1,3.56])
 @@frq On-level | Intersections
 (a) [3] Solve $x^4 - 2x = 3x^2$.
 >> $y_1 = x^4 - 2x$ and $y_2 = 3x^2$ || Graph each side. || M1
 >> G-Solv INTSECT: $x = -1, 0, 2$ || Read the $x$-coordinate of each intersection. || A1A1
+>> [[plot -3 4 -4 18 | fn x^4-2x | fd 3x^2 | pt -1,3 w (−1, 3) | pt 0,0 s | pt 2,12 e (2, 12)]]
 = $x = -1, 0, 2$
 ?? set(solve(x**4-3*x**2-2*x,x))=={-1,0,2}
 (b) [2] Explain how to check the solution $x = 2$ by substitution.
@@ -926,14 +985,19 @@ A GDC window shows only one root of a cubic. What should you check?
 ?? 16-4==12
 @@frq Advanced | A box
 A box has volume $V(x) = x(30 - 2x)(20 - 2x)$ cm$^3$, where $0 < x < 10$.
+
+[[solid box 10 7 3 | w 30 − 2x | d 20 − 2x | h x]]
+
 (a) [3] Find the values of $x$ that give $V = 800$.
 >> $y_1 = x(30 - 2x)(20 - 2x)$ and $y_2 = 800$ || Graph both in the window $0 \le x \le 10$. || M1
 >> G-Solv INTSECT: $x = 1.87 \ldots$ and $x = 6.36 \ldots$ || Read both intersections. || A1A1
+>> [[plot 0 12 0 1300 | fn x(30-2x)(20-2x) ; 0 10 | ha 800 | pt 1.875,800 nw 1.88 | pt 6.361,800 ne 6.36 | xl x (cm) | yl volume (cm³)]]
 = $x = 1.88$ cm or $6.36$ cm
 ?? near([s for s in Poly(x*(30-2*x)*(20-2*x)-800,x).nroots() if 0<s<10], [1.88,6.36])
 (b) [2] Find the maximum volume, to $3$ significant figures.
 >> G-Solv MAX on $y_1$ || Find the highest point in $0 < x < 10$. || M1
 >> $V \approx 1060$ cm$^3$ at $x \approx 3.92$ || Read the $y$-coordinate. || A1
+>> [[plot 0 12 0 1300 | fn x(30-2x)(20-2x) ; 0 10 | pt 3.924,1056.3 n maximum | xl x (cm) | yl volume (cm³)]]
 = $1060$ cm$^3$
 ?? near((x*(30-2*x)*(20-2*x)).subs(x,(25-5*sqrt(7))/3), 1060)
 
@@ -960,6 +1024,7 @@ Roots $1$ and $5$, and $f(0) = 10$. What is $f(x)$?
 - $(x - 1)(x - 5)$ :: This gives $f(0) = 5$.
 - $10(x - 1)(x - 5)$ :: This gives $f(0) = 50$.
 - $2(x + 1)(x + 5)$ :: The roots would be $-1$ and $-5$.
+>> [[plot -1 7 -10 14 | fn 2(x-1)(x-5) | pt 1,0 ne 1 | pt 5,0 nw 5 | pt 0,10 e (0, 10)]]
 >> $f(x) = a(x - 1)(x - 5)$ and $5a = 10$ || Use the point to find $a$.
 ?? 2*(0-1)*(0-5)==10
 @@frq Basic | Integer roots
@@ -967,6 +1032,7 @@ Roots $1$ and $5$, and $f(0) = 10$. What is $f(x)$?
 >> $f(x) = (x + 3)(x - 2)(x - 4)$ || One factor for each zero. || A1
 >> $(x + 3)(x^2 - 6x + 8)$ || Multiply two factors first. || M1
 >> $f(x) = x^3 - 3x^2 - 10x + 24$ || Expand and collect terms. || A1
+>> [[plot -5 6 -20 40 | fn (x+3)(x-2)(x-4) | pt -3,0 nw −3 | pt 2,0 ne 2 | pt 4,0 se 4]]
 = $(x + 3)(x - 2)(x - 4) = x^3 - 3x^2 - 10x + 24$
 ?? expand((x+3)*(x-2)*(x-4))==x**3-3*x**2-10*x+24
 @@frq On-level | A surd root
@@ -978,10 +1044,14 @@ Roots $1$ and $5$, and $f(0) = 10$. What is $f(x)$?
 ?? expand((x-5)*(x**2-3))==x**3-5*x**2-3*x+15
 @@frq Advanced | Use a point
 A cubic has zeros $-1$, $2$ and $4$, and its graph passes through $(1, -12)$.
+
+[[plot -3 6 -20 12 | grid | pt -1,0 nw −1 | pt 2,0 ne 2 | pt 4,0 ne 4 | pt 1,-12 e (1, −12)]]
+
 (a) [3] Find the function in factored form.
 >> $f(x) = a(x + 1)(x - 2)(x - 4)$ || Keep an unknown leading coefficient. || M1
 >> $-12 = a(2)(-1)(-3)$ || Substitute $(1, -12)$. || M1
 >> $f(x) = -2(x + 1)(x - 2)(x - 4)$ || $6a = -12$. || A1
+>> [[plot -3 6 -20 12 | fn -2(x+1)(x-2)(x-4) | grid | pt -1,0 ne −1 | pt 2,0 nw 2 | pt 4,0 ne 4 | pt 1,-12 e (1, −12)]]
 = $f(x) = -2(x + 1)(x - 2)(x - 4)$
 ?? -2*2*(-1)*(-3)==-12
 
@@ -993,6 +1063,7 @@ Data rises, then falls, then rises again. Which model is the best first try?
 - Linear :: A line never turns.
 - Quadratic :: A parabola turns once.
 - Constant :: A constant does not change.
+>> [[plot 0 8 0 10 | dots 1,2 2,5.5 3,6.5 4,5.5 5,4.5 6,5 7,8 | fd 0.15*(x-4.2)^3-1.15*(x-4.2)+5.3]] || An example of data that rises, falls and rises again.
 >> Two turning points || A polynomial of degree $n$ has at most $n - 1$ turns.
 @@mcq Common mistake
 A model is fitted to data for $1 \le x \le 6$. Which prediction is least reliable?
@@ -1011,6 +1082,9 @@ On the Casio fx-CG50, where do you enter paired data for regression?
 @@frq Basic | A quadratic model
 | $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ |
 | $y$ ¦ $2$ ¦ $7$ ¦ $10$ ¦ $11$ ¦ $10$ |
+
+[[plot 0 7 0 14 | dots 0,2 1,7 2,10 3,11 4,10]]
+
 (a) [2] Find a quadratic regression model.
 >> Enter the lists, then choose REG, X^2 || Use quadratic regression. || M1
 >> $y = -x^2 + 6x + 2$ || The calculator gives $a = -1$, $b = 6$, $c = 2$. || A1
@@ -1019,11 +1093,15 @@ On the Casio fx-CG50, where do you enter paired data for regression?
 (b) [2] Predict $y$ when $x = 2.5$.
 >> $y = -(2.5)^2 + 6(2.5) + 2$ || Substitute into the model. || M1
 >> $y = 10.75$ || Work it out. || A1
+>> [[plot 0 7 0 14 | fn -x^2+6x+2 | dots 0,2 1,7 2,10 3,11 4,10 | pt 2.5,10.75 nw (2.5, 10.75)]]
 = $10.75$
 ?? -2.5**2+6*2.5+2==10.75
 @@frq On-level | A cubic model
 | $t$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$ |
 | $h$ ¦ $6$ ¦ $11$ ¦ $12$ ¦ $15$ ¦ $26$ |
+
+[[plot 0 9 0 30 | dots 1,6 2,11 3,12 4,15 5,26 | xl t | yl h]]
+
 (a) [2] Find a cubic regression model for $h$.
 >> REG, X^3 with the two lists || Use cubic regression. || M1
 >> $h = t^3 - 8t^2 + 22t - 9$ || Read $a$, $b$, $c$ and $d$. || A1
@@ -1032,14 +1110,19 @@ On the Casio fx-CG50, where do you enter paired data for regression?
 (b) [2] Use the model to predict $h$ at $t = 8$, and comment on reliability.
 >> $h = 512 - 512 + 176 - 9 = 167$ || Substitute $t = 8$. || A1
 >> Unreliable, because $8$ is outside the data range $1$ to $5$ || This is extrapolation. || R1
+>> [[plot 0 9 0 180 | fn x^3-8x^2+22x-9 ; 1 8.2 | dots 1,6 2,11 3,12 4,15 5,26 | pt 8,167 w (8, 167) | xl t | yl h]] || The prediction at t = 8 is far outside the data.
 = $167$, unreliable
 ?? 8**3-8*8**2+22*8-9==167
 @@frq Advanced | Choose the model
 | $x$ ¦ $-2$ ¦ $-1$ ¦ $0$ ¦ $1$ ¦ $2$ |
-| $y$ ¦ $-3$ ¦ $3$ ¦ $1$ ¦ $-3$ ¦ $1$ |
+| $y$ ¦ $-1$ ¦ $3$ ¦ $1$ ¦ $-1$ ¦ $3$ |
+
+[[plot -3 3 -5 5 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]
+
 (a) [3] Explain why a cubic is a sensible model, then find it.
 >> The values rise, fall, then rise, so there are two turns || Look at the pattern in $y$. || R1
 >> Cubic regression with the two lists || Use REG, X^3. || M1
 >> $y = x^3 - 3x + 1$ || Read the coefficients. || A1
+>> [[plot -3 3 -5 5 | fn x^3-3x+1 | grid | dots -2,-1 -1,3 0,1 1,-1 2,3]]
 = $y = x^3 - 3x + 1$
 ?? [t**3-3*t+1 for t in range(-2,3)]==[-1,3,1,-1,3]

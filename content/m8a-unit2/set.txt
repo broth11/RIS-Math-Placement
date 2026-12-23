@@ -7,6 +7,7 @@ To find the $x$-intercept of $5x - 2y = 20$,
 - set $x = 0$ and solve for $y$ :: That gives the $y$-intercept.
 - read the coefficient of $x$ :: That is not the intercept.
 - divide $20$ by $-2$ :: That gives the $y$-intercept.
+>> [[plot -3 7 -12 4 | line 2.5,-10 | pt 4,0 nw (4, 0)]] || On the x-axis, y = 0.
 >> $5x = 20$, so $x = 4$ || Put $y = 0$ into the equation.
 ?? 5*4==20
 @@frq 3,7 | Advanced | A missing number

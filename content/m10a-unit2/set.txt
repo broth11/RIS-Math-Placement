@@ -4,6 +4,7 @@ The graph of a polynomial goes up on the left and down on the right. Which could
 - $4x^3$ :: This goes down on the left and up on the right.
 - $-4x^2$ :: An even degree gives matching ends.
 - $4x^4$ :: This goes up at both ends.
+>> [[plot -3 3 -10 10 | fn -4x^3+5x]] || An example with leading term −4x³.
 >> The ends go opposite ways, so the degree is odd || Even degrees give ends that go the same way.
 >> As $x \to \infty$, $-4x^3 \to -\infty$ || The right end goes down, so the leading coefficient is negative.
 >> As $x \to -\infty$, $-4x^3 \to \infty$ || Check that the left end goes up.
@@ -23,6 +24,7 @@ $f(x) = -(x + 2)(x - 1)^2$. What does the graph do at $x = 1$?
 - It touches the $x$-axis from above :: Near $x = 1$, $f(x)$ is negative.
 - It crosses from negative to positive :: A squared factor does not change sign.
 - It crosses from positive to negative :: A squared factor does not change sign.
+>> [[plot -4 3 -8 10 | fn -(x+2)(x-1)^2 | pt 1,0 n 1 | pt -2,0 ne −2]]
 >> $(x - 1)^2 \ge 0$ || The squared factor does not change sign, so the graph touches the axis at $x = 1$.
 >> $-(x + 2)$ is about $-3$ near $x = 1$ || The other factor is negative there, so the graph is below the axis.
 >> $f(0) = -2$ and $f(2) = -4$ || Check a point on each side.
@@ -33,6 +35,7 @@ A quartic has turning points $(-2, 3)$, $(0, -1)$ and $(3, 8)$, and both ends go
 - $3$ :: This is a local maximum, but $8$ is higher.
 - There is no greatest value :: Both ends go down, so the graph has a highest point.
 - $-1$ :: This is a local minimum.
+>> [[plot -4 5 -8 12 | fn -0.1x^4+0.133x^3+1.2x^2-0.1x-1]] || An example of this shape. The higher of the two peaks gives the greatest value.
 >> Both ends go down || So there is a greatest value, and it is at a turning point.
 >> Local maxima at $(-2, 3)$ and $(3, 8)$ || The middle turning point, $(0, -1)$, is a minimum.
 >> Greatest value $8$ || Choose the higher of the two maxima.
@@ -69,6 +72,7 @@ A quartic with real coefficients has exactly two different real zeros, and each 
 - There are no other zeros :: A quartic has four zeros, counting repeats.
 - They are real and equal to each other :: Then there would be a third real value, or a repeat of the first two.
 - One is real and one is imaginary :: Imaginary zeros of a real polynomial come in pairs.
+>> [[plot -3 3 -6 10 | fn (x-1)(x+2)(x^2+1) | pt -2,0 sw | pt 1,0 se]] || An example with two real zeros. The other factor, x² + 1, gives a conjugate pair.
 >> $4 - 2 = 2$ || A quartic has four zeros, counting repeats. Two are real and single, so two are left.
 >> $p + qi$ and $p - qi$ || The other two are not real. The coefficients are real, so they are conjugates.
 @@mcq 11 | Key idea
@@ -77,6 +81,7 @@ $f$ is a polynomial with the values $f(0) = 3$, $f(1) = -2$, $f(2) = -5$ and $f(
 - $1$ :: Look for every change of sign in the list.
 - $3$ :: There is no change of sign between $1$ and $2$.
 - $0$ :: A continuous graph must cross the axis when the sign changes.
+>> [[plot -1 4 -7 6 | fn (5x^3-12x^2-8x+9)/3 | dots 0,3 1,-2 2,-5 3,4]] || An example through the four points. The sign changes twice between 0 and 3.
 >> $f(0) > 0 > f(1)$ || The sign changes, so there is a zero between $0$ and $1$.
 >> $f(1) < 0$ and $f(2) < 0$ || There is no change here, so nothing is certain.
 >> $f(2) < 0 < f(3)$ || The sign changes again, so there is a zero between $2$ and $3$. That makes at least $2$.
@@ -86,6 +91,7 @@ Which statement about $f(x) = 5$ is correct?
 - It is an odd function :: $f(-x)$ would have to be $-5$.
 - It is neither :: $f(-x) = f(x)$ is true for every $x$.
 - It is both :: Only $f(x) = 0$ is both.
+>> [[plot -5 5 -2 8 | line 0,5]] || The graph is its own reflection in the y-axis.
 >> $f(-x) = 5$ || Replace $x$ with $-x$. There is no $x$, so nothing changes.
 >> $f(-x) = f(x)$, so $f$ is even || The graph is a horizontal line, which is symmetric about the $y$-axis.
 >> $-f(x) = -5 \ne f(-x)$ || So $f$ is not odd.
@@ -99,6 +105,7 @@ Let $f(x) = (2 - x)^3(x + 1)$.
 (b) [2] Describe the end behavior and find the $y$-intercept.
 >> $f(x) \to -\infty$ as $x \to \infty$ and as $x \to -\infty$ || The degree is even and the leading coefficient is negative. || A1
 >> $f(0) = (2 - 0)^3(0 + 1) = 8$ || The $y$-intercept is where $x = 0$. || A1
+>> [[plot -2 4 -12 14 | fn (2-x)^3(x+1) | pt 0,8 ne (0, 8)]]
 = Down at both ends, $y$-intercept $8$
 ?? ((2-x)**3*(x+1)).subs(x,0)==8
 @@frq 2 | On-level | Match the coefficients
@@ -107,10 +114,12 @@ Let $f(x) = (2 - x)^3(x + 1)$.
 >> $= x^3 + (a - 2)x^2 + (3 - 2a)x - 6$ || Collect like terms. || A1
 >> $a - 2 = 1$, so $a = 3$ || The two sides are equal for every $x$, so the $x^2$ coefficients are equal. || A1
 >> $b = 3 - 2a = 3 - 6 = -3$ || Match the $x$ coefficients. || A1
+>> [[area x² ax 3 | x −2 | x³ ax² 3x ; −2x² −2ax −6]]
 = $a = 3$, $b = -3$
 ?? expand((x**2+3*x+3)*(x-2))==x**3+x**2-3*x-6
 @@frq 3 | On-level | Binomial power
 (a) [3] Expand $(2x - y)^4$.
+>> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]] || The outlined row gives the coefficients for the power 4.
 >> $n = 4$: $\; 1, 4, 6, 4, 1$ || Write the row of Pascal's triangle, with $a = 2x$ and $b = -y$. || M1
 >> $(2x)^4 + 4(2x)^3(-y) + 6(2x)^2(-y)^2 + 4(2x)(-y)^3 + (-y)^4$ || Powers of $2x$ go down as powers of $-y$ go up. || A1
 >> $16x^4 - 32x^3y + 24x^2y^2 - 8xy^3 + y^4$ || Work out each coefficient, such as $6 \times 4 = 24$. || A1
@@ -161,6 +170,7 @@ Let $f(x) = (2 - x)^3(x + 1)$.
 >> $\begin{array}{r|rrrr} -1 & 2 & -3 & -3 & 2 \\ & & -2 & 5 & -2 \\ \hline & 2 & -5 & 2 & 0 \end{array}$, so $(x + 1)(2x^2 - 5x + 2)$ || Divide by $x + 1$. || M1
 >> $(x + 1)(2x - 1)(x - 2)$ || Split $-5x$ into $-4x - x$: $\; 2x(x - 2) - (x - 2)$. || A1
 >> $x = -1$, $x = \tfrac12$ and $x = 2$ || Set each factor equal to $0$. || A1
+>> [[plot -3 4 -10 10 | fn 2x^3-3x^2-3x+2 | pt -1,0 nw −1 | pt 0.5,0 ne ½ | pt 2,0 se 2]]
 = $x = -1$, $\tfrac12$, $2$
 ?? set(solve(2*x**3-3*x**2-3*x+2,x))=={-1,R(1,2),2}
 @@frq 8 | On-level | Build a polynomial
@@ -170,6 +180,7 @@ Let $f(x) = (2 - x)^3(x + 1)$.
 >> $P(x) = a(x - 4)(x^2 - 2x + 2)$ || Include the real zero and an unknown constant $a$. || A1
 >> $P(0) = a(-4)(2) = -8a = -24$, so $a = 3$ || Substitute the $y$-intercept. || M1
 >> $P(x) = 3(x^3 - 6x^2 + 10x - 8) = 3x^3 - 18x^2 + 30x - 24$ || Expand the product, then multiply by $3$. || A1
+>> [[plot -1 6 -30 25 | fn 3x^3-18x^2+30x-24 | pt 4,0 nw 4 | pt 0,-24 e (0, −24)]]
 = $P(x) = 3x^3 - 18x^2 + 30x - 24$
 ?? expand(3*(x-4)*(x**2-2*x+2))==3*x**3-18*x**2+30*x-24
 @@frq 9 | Advanced | All four zeros
@@ -186,6 +197,7 @@ Let $f(x) = (2 - x)^3(x + 1)$.
 >> $(x^2 + 9)(x^2 - 2x - 5) = 0$ || Take out the common bracket. || A1
 >> $x^2 = -9$, so $x = \pm 3i$ || Solve the first factor. || A1
 >> $(x - 1)^2 = 6$, so $x = 1 \pm \sqrt6$ || Complete the square in the second factor. || A1
+>> [[plot -3 5 -75 30 | fn x^4-2x^3+4x^2-18x-45 | pt -1.449,0 sw 1 − √6 | pt 3.449,0 nw 1 + √6]]
 = $\pm 3i$ and $1 \pm \sqrt6$
 ?? expand((x**2+9)*(x**2-2*x-5))==x**4-2*x**3+4*x**2-18*x-45 and (x**4-2*x**3+4*x**2-18*x-45).subs(x,-1)==-20 and (x**4-2*x**3+4*x**2-18*x-45).subs(x,3)==-36 and same_set(solve(x**2-2*x-5,x),[1+sqrt(6),1-sqrt(6)])
 @@frq 10 | On-level | Equation from a graph
@@ -197,6 +209,7 @@ The graph shows a cubic polynomial. It touches the $x$-axis at $x = 3$.
 >> $18 = a(0 + 2)(0 - 3)^2 = 18a$, so $a = 1$ || Substitute the point $(0, 18)$. || M1
 >> $y = (x + 2)(x - 3)^2$ || Write the equation. || A1
 >> $y > 0$ when $x + 2 > 0$ and $x \ne 3$, so $x > -2$, $x \ne 3$ || $(x - 3)^2$ is never negative, and it is $0$ at $x = 3$. || A1
+>> [[plot -3 5 -4 22 | 1,-4,-3,18 | under x^3-4x^2-3x+18 ; -2 5 | pt -2,0 nw −2 | pt 3,0 s 3 | pt 0,18 ne (0, 18)]] || The shaded parts are above the x-axis.
 = $y = (x + 2)(x - 3)^2$, and $y > 0$ for $x > -2$, $x \ne 3$
 ?? expand((x+2)*(x-3)**2)==x**3-4*x**2-3*x+18
 @@frq 11 | On-level | Where is the zero?
@@ -205,6 +218,7 @@ Let $f(x) = 2x^3 + x - 7$.
 >> $f(1) = 2 + 1 - 7 = -4$ and $f(2) = 16 + 2 - 7 = 11$ || Substitute both ends of the interval. || M1
 >> $f$ is continuous, and $f(1) < 0 < f(2)$ || $f$ is a polynomial, and its sign changes. || R1
 >> $f$ has a zero between $1$ and $2$ || This follows from the intermediate value theorem. || AG
+>> [[plot -1 3 -10 14 | fn 2x^3+x-7 | pt 1,-4 e (1, −4) | pt 2,11 w (2, 11)]]
 = The sign changes, as required
 ?? (2*x**3+x-7).subs(x,1)==-4 and (2*x**3+x-7).subs(x,2)==11
 (b) [2] Without finding it, decide whether the zero is greater or less than $1.5$.
@@ -217,6 +231,7 @@ $f(x) = x^3 + (k - 4)x^2 + 5x$ is an odd function.
 (a) [2] Find $k$.
 >> $k - 4 = 0$ || An odd function has no even powers, so the coefficient of $x^2$ must be $0$. || M1
 >> $k = 4$ || Add $4$ to both sides. || A1
+>> [[plot -4 4 -24 24 | fn x^3+5x | pt 2,18 w (2, 18) | pt -2,-18 e (−2, −18)]]
 = $k = 4$
 ?? True
 (b) [2] $f(2) = 18$. Write down $f(-2)$, and check it by substitution.
@@ -230,6 +245,7 @@ Let $f(x) = 0.5x^4 - 3x^2 + x + 1$.
 >> $y = 0.5x^4 - 3x^2 + x + 1$ || Graph the function and use G-Solv, then MIN. || M1
 >> $(-1.81, -5.27) \; (-1.81003\ldots, -5.27188\ldots)$ || Read the minimum on the left. || A1
 >> $(1.64, -1.81) \; (1.64178\ldots, -1.81184\ldots)$ || Move right to the second minimum. || A1
+>> [[plot -4 4 -7 7 | fn 0.5x^4-3x^2+x+1 | pt -1.812,-5.273 s (−1.81, −5.27) | pt 1.644,-1.812 s (1.64, −1.81)]]
 = $(-1.81, -5.27)$ and $(1.64, -1.81)$
 ?? near([nsolve(2*x**3-6*x+1,-1.8),nsolve(2*x**3-6*x+1,1.6)],[-1.81,1.64]) and near([(x**4/2-3*x**2+x+1).subs(x,nsolve(2*x**3-6*x+1,-1.8)),(x**4/2-3*x**2+x+1).subs(x,nsolve(2*x**3-6*x+1,1.6))],[-5.27,-1.81])
 (b) [2] State the range of $f$.
@@ -259,6 +275,7 @@ Let $f(x) = x^4 - 13x^2 + 36$.
 >> $(u - 4)(u - 9) < 0$, where $u = x^2$ || Use the factored form from part (b). || M1
 >> $4 < x^2 < 9$ || A parabola that opens upward is negative between its zeros. || M1
 >> $-3 < x < -2$ or $2 < x < 3$ || Take square roots. Both signs of $x$ are possible. || A1
+>> [[plot -4 4 -10 45 | fn x^4-13x^2+36 | under x^4-13x^2+36 ; -3 -2 | under x^4-13x^2+36 ; 2 3 | pt -3,0 sw −3 | pt -2,0 ne −2 | pt 2,0 nw 2 | pt 3,0 se 3]]
 = $-3 < x < -2$ or $2 < x < 3$
 ?? solveset(x**4-13*x**2+36<0,x,S.Reals)==Union(Interval.open(-3,-2),Interval.open(2,3))
 (d) [2] A graph has the same zeros but its $y$-intercept is $-18$. Write its equation.
@@ -283,6 +300,7 @@ $P(x) = x^3 + ax^2 - 7x + b$. Dividing by $x - 1$ leaves the remainder $-16$, an
 (c) [2] How many real zeros does $P$ have? Explain.
 >> $\Delta = b^2 - 4ac = \left(\tfrac72\right)^2 - 4(1)\left(\tfrac72\right) = \tfrac{49}{4} - 14 = -\tfrac74$ || Find the discriminant of the quadratic factor. || M1
 >> $\Delta < 0$, so the only real zero is $x = 3$ || The quadratic has no real zeros. || R1
+>> [[plot -5 5 -25 20 | fn x^3+0.5x^2-7x-10.5 | pt 3,0 nw 3]]
 = One
 ?? R(49,4)-14==-R(7,4)
 @@frq 3,8,9 | Multistage | Powers of a complex number
@@ -304,6 +322,7 @@ Let $z = 1 + 2i$.
 >> $1 - 2i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs. || A1
 >> Sum $= 2$ and product $= 1 - 4i^2 = 5$, so $P(x) = (x^2 - 2x + 5)(x + 3)$ || The pair gives $x^2 - (\text{sum})x + \text{product}$. The last factor ends in $3$, because $5 \times 3 = 15$. || M1
 >> $x = -3$ || Set $x + 3$ equal to $0$. || A1
+>> [[plot -5 3 -4 4 | grid | arr 0,0 1,2 | arr 0,0 1,-2 | arr 0,0 -3,0 | pt 1,2 e 1 + 2i | pt 1,-2 e 1 − 2i | pt -3,0 n −3 | xl real part | yl imaginary part]]
 = $1 - 2i$ and $-3$
 ?? expand((x**2-2*x+5)*(x+3))==x**3+x**2-x+15
 @@frq 2,11,13 | Multistage | A water tank
@@ -311,6 +330,7 @@ The depth of water in a tank is modeled by $d(t) = 0.02t^3 - 0.36t^2 + 1.4t + 3$
 (a) [2] Find the greatest depth in the first $6$ hours, to 3 significant figures.
 >> $y = 0.02x^3 - 0.36x^2 + 1.4x + 3$ for $0 \le x \le 6$ || Graph the depth and use G-Solv, then MAX. || M1
 >> $4.56 \; (4.56323\ldots)$ m || Read the $y$-coordinate of the maximum, which is at $t = 2.44097\ldots$ || A1
+>> [[plot 0 15 0 8 | fn 0.02x^3-0.36x^2+1.4x+3 ; 0 14 | pt 2.461,4.563 n (2.46, 4.56) | xl time t (h) | yl depth (m)]]
 = $4.56$ m
 ?? near((R(2,100)*x**3-R(36,100)*x**2+R(14,10)*x+3).subs(x,min(solve(diff(R(2,100)*x**3-R(36,100)*x**2+R(14,10)*x+3,x),x))),4.56)
 (b) [2] Find the least depth, and when it happens.
@@ -322,6 +342,7 @@ The depth of water in a tank is modeled by $d(t) = 0.02t^3 - 0.36t^2 + 1.4t + 3$
 >> $d(6) = 2.76$ and $d(9) = 1.02$ || Substitute both ends of the interval. || M1
 >> $d$ is continuous and $1.02 < 2 < 2.76$, so $d(t) = 2$ at some time between them || $d$ is a polynomial, so the intermediate value theorem applies. || R1
 >> $t = 7.03 \; (7.02864\ldots)$ h || Graph $y = 2$ as well, and use G-Solv, then INTSECT. || A1
+>> [[plot 0 15 0 8 | fn 0.02x^3-0.36x^2+1.4x+3 ; 0 14 | ha 2 | pt 7.03,2 ne t = 7.03 | pt 9.56,0.957 n | xl time t (h) | yl depth (m)]]
 = $t = 7.03$ h
 ?? near([(R(2,100)*x**3-R(36,100)*x**2+R(14,10)*x+3).subs(x,i) for i in (6,9)],[2.76,1.02]) and near(nsolve(0.02*x**3-0.36*x**2+1.4*x+1,7),7.03)
 (d) [2] A pump adds water, so the new depth is $d(t) + 0.1t + 0.5$. Write this as one polynomial.

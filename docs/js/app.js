@@ -57,6 +57,7 @@ if (D.test) { D.tests.u1 = D.test; delete D.test; }   // saved before there was 
 const save = () => { try { localStorage.setItem('ris-placement', JSON.stringify(D)); } catch (e) {} };
 const isDone = id => D.q[id]?.s === 'right';
 
+const FIG = new RegExp(`^\\[\\[(${FIGURES}) (.+)\\]\\]$`);
 /* ---------- text: paragraphs, tables, **bold**, [[figures]], $maths$ ---------- */
 const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
   .replace(/\[\[nl (.+?)\]\](?!\])/g, (m, a) => numberLine(a));
@@ -64,7 +65,7 @@ function html(t, P) {
   return t.split(/\n\s*\n/).filter(b => b.trim()).map(b => {
     b = b.trim();
     let m;
-    if ((m = b.match(/^\[\[(plot|geo|venn|tree|normal) (.+)\]\]$/))) return `<figure class="fgw">${figure(m[1], m[2])}</figure>`;
+    if ((m = b.match(FIG))) return `<figure class="fgw">${figure(m[1], m[2])}</figure>`;
     if ((m = b.match(/^\[\[desmos ([\w-]+)\]\]$/))) return `<div class="fig"><div class="dg" data-g="${m[1]}"><p class="nograph">Loading the Desmos graph…</p></div><div class="cap">${inline(P.graphs[m[1]].cap)}</div></div>`;
     if ((m = b.match(/^\[\[anim ([\w-]+) \| (.+)\]\]$/))) return `<div class="fig"><iframe class="anim" data-a="${m[1]}" title="Animation: ${esc(m[2])}" src="animations/${m[1]}.html?transparent&theme=${theme()}"></iframe><div class="cap">${inline(m[2])}</div></div>`;
     if (/^\[\[nl /.test(b) && /\]\]$/.test(b)) return numberLine(b.slice(5, -2));
@@ -76,7 +77,7 @@ function html(t, P) {
     return `<p>${inline(b)}</p>`;
   }).join('');
 }
-const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.h ? `<li class="mh">${inline(s.h)}</li>` : s.n ? `<li class="note"><b>Note:</b> ${inline(s.n)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
+const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.f ? `<li class="figrow">${html(s.f)}${s.c ? `<div class="cap">${inline(s.c)}</div>` : ''}</li>` : s.h ? `<li class="mh">${inline(s.h)}</li>` : s.n ? `<li class="note"><b>Note:</b> ${inline(s.n)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
   // A long chain of working breaks before its second and later relation signs, as in a markscheme.
@@ -258,7 +259,7 @@ function stops() {
   const c = $('[aria-current]', s); s.scrollLeft = c.offsetLeft - s.offsetLeft - s.clientWidth / 2 + 22;
 }
 // Text and figures of the parts. A figure that belongs to a part is shown with the stem, where it stays in view.
-const isFig = b => /^\[\[(plot|venn|tree|normal) /.test(b.trim());
+const isFig = b => FIG.test(b.trim());
 const blocks = t => t.split(/\n\s*\n/);
 function partFigures(q) {
   return (q.parts || []).flatMap((p, k) => blocks(p.text).filter(isFig).map(f =>

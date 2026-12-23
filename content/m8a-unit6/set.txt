@@ -14,6 +14,7 @@ Which function shows decay?
 - $y = 0.7(90)^x$ :: The factor is $90$, so it grows.
 - $y = 90(1.07)^x$ :: A factor above $1$ is growth.
 - $y = 90 - 0.7x$ :: This is linear, not exponential.
+>> [[plot 0 8 0 100 | fn 90*0.7^x]] || The graph of y = 90(0.7)ˣ falls quickly at first, then more slowly.
 >> Decay needs $0 < b < 1$ || Read the base of the power.
 @@frq 5,6 | On-level | Savings
 An account starts with $2000$ baht and grows by $3\%$ each year.
@@ -25,13 +26,18 @@ An account starts with $2000$ baht and grows by $3\%$ each year.
 (b) [2] Find the amount after $2$ years.
 >> $2000(1.03)^2$ || Put $t = 2$ into the model. || M1
 >> $2121.80$ baht || Work out the value. || A1
+>> [[plot 0 10 0 3000 | fn 2000*1.03^x | pt 2,2121.8 nw (2, 2121.80) | xl years | yl amount (baht)]]
 = $2121.80$ baht
 ?? near(2000*1.03**2,2121.8)
 @@frq 7,8 | Advanced | A bouncing ball
 A ball is dropped from $6.4$ m. Each bounce reaches $\dfrac34$ of the height before it.
+
+[[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 m]]
+
 (a) [2] Write the heights of the first three bounces.
 >> $4.8$ and $3.6$ m || Multiply by $\tfrac34$ each time. || M1
 >> $4.8, 3.6, 2.7$ || Multiply once more for the third. || A1
+>> [[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 | pt 2,4.8 n 4.8 | pt 4,3.6 n 3.6 | pt 6,2.7 n 2.7]]
 = $4.8, 3.6, 2.7$ m
 ?? near(6.4*0.75**3,2.7)
 (b) [2] Write a rule for the height of bounce $n$.

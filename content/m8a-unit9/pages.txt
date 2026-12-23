@@ -6,6 +6,7 @@ The real solutions of $x^2 - 4 = 0$ are shown on the graph of $y = x^2 - 4$ as
 - the $y$-intercept :: That is where $x = 0$.
 - the vertex :: The vertex is the turning point.
 - the axis of symmetry :: That is a line, not a solution.
+>> [[plot -5 5 -5 6 | fn x^2-4 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0)]]
 >> $y = 0$ on the $x$-axis || Link the equation with the graph.
 @@mcq Key idea
 A parabola opens upward with vertex $(1, 2)$. How many real solutions does $y = 0$ have?
@@ -13,6 +14,7 @@ A parabola opens upward with vertex $(1, 2)$. How many real solutions does $y = 
 - one :: That needs the vertex on the axis.
 - two :: That needs the vertex below the axis.
 - infinitely many :: A parabola meets a line at most twice.
+>> [[plot -3 5 -1 8 | fn (x-1)^2+2 | pt 1,2 se (1, 2)]] || The lowest point is above the x-axis, so the graph never reaches y = 0.
 >> Lowest $y$ is $2 > 0$ || Compare the vertex with the axis.
 @@mcq Common mistake
 To solve $x^2 = 3x + 4$ by graphing, a student graphs only $y = x^2$. What is missing?
@@ -20,6 +22,7 @@ To solve $x^2 = 3x + 4$ by graphing, a student graphs only $y = x^2$. What is mi
 - The point $(0, 4)$ only :: A line is needed.
 - The solution is the vertex :: The vertex of $x^2$ is $(0,0)$.
 - Nothing is missing :: Then there is nothing to compare.
+>> [[plot -5 7 -2 20 | fn x^2 | dash 3,4 | pt -1,1 w (−1, 1) | pt 4,16 e (4, 16)]] || The solutions are the x-values where the parabola and the line cross.
 >> $x^2 - 3x - 4 = 0$ || Write in standard form first.
 ?? expand((x-4)*(x+1))==x**2-3*x-4
 @@frq Basic | Read the graph
@@ -37,6 +40,7 @@ The graph is $y = x^2 - x - 6$.
 >> $(x + 7)(x - 1) = 0$, so $x = -7, 1$ || Factor to find the intercepts. || M1
 >> Axis $x = -3$ || Take the midpoint of the zeros. || M1
 >> Vertex $(-3, -16)$ || Put $x = -3$ into the rule. || A1
+>> [[plot -9 3 -18 8 | fn x^2+6x-7 | pt -7,0 ne (−7, 0) | pt 1,0 nw (1, 0) | pt -3,-16 s (−3, −16)]]
 = $x = -7, 1$; $(-3, -16)$
 ?? 9-18-7==-16
 @@frq Advanced | How many solutions
@@ -44,6 +48,7 @@ The graph is $y = x^2 - x - 6$.
 >> $x^2 - 6x + k = (x - 3)^2 + k - 9$ || Write in vertex form. || M1
 >> Vertex height $k - 9$: one solution when $k = 9$ || The vertex touches the axis. || A1
 >> Two when $k < 9$, none when $k > 9$ || The graph opens upward. || A1
+>> [[plot -1 7 -6 10 | fn x^2-6x+9 | fd x^2-6x+5 | fd x^2-6x+13 | tag 3,4 n k = 13 | tag 3,0 n k = 9 | tag 3,-4 s k = 5]] || Changing k moves the parabola up or down.
 = $k = 9$; $k < 9$; $k > 9$
 ?? expand((x-3)**2-9)==x**2-6*x
 (b) [1] What are the solutions when $k = 5$?
@@ -67,6 +72,7 @@ How many real solutions does $9x^2 + 4 = 0$ have?
 - one :: A square is never negative.
 - two :: There is no real square root of a negative.
 - infinitely many :: Only two at most.
+>> [[plot -3 3 -2 20 | fn 9x^2+4 | pt 0,4 se (0, 4)]] || The graph of y = 9x² + 4 stays above the x-axis.
 >> $x^2 = -\dfrac49$ || Isolate the square.
 @@mcq Common mistake
 A student solves $(x + 3)^2 = 64$ and gets $x = 5$ only. What is missing?
@@ -74,6 +80,7 @@ A student solves $(x + 3)^2 = 64$ and gets $x = 5$ only. What is missing?
 - The answer $x = 61$ :: Take the square root first.
 - The value $x = -5$ :: $-5 + 3 = -2$.
 - Nothing :: There are two solutions.
+>> [[nl -12 8 2 | {-11} U {5}]] || Both numbers are 8 units from −3.
 >> $x + 3 = \pm 8$ || Take both roots.
 ?? (5+3)**2==64 and (-11+3)**2==64
 @@frq Basic | Isolate and root
@@ -87,10 +94,14 @@ A student solves $(x + 3)^2 = 64$ and gets $x = 5$ only. What is missing?
 >> $(x - 1)^2 = 25$ || Divide by $2$. || M1
 >> $x - 1 = \pm 5$ || Take both roots. || M1
 >> $x = 6$ or $x = -4$ || Add $1$. || A1
+>> [[plot -6 8 -10 60 | fn 2(x-1)^2 | dash 0,50 | pt -4,50 sw (−4, 50) | pt 6,50 se (6, 50)]]
 = $x = 6, -4$
 ?? 2*(6-1)**2==50 and 2*(-4-1)**2==50
 @@frq Advanced | A garden bed
 A garden bed has sides $(x - 2)$ m and $(x + 2)$ m and area $32$ m².
+
+[[geo auto 220 120 | poly 0,0 8,0 8,4 0,4 | side 8,0 0,0 (x + 2) m | side 8,4 8,0 (x − 2) m | name 4,2 32 m²]]
+
 (a) [3] Find the dimensions.
 >> $(x - 2)(x + 2) = x^2 - 4$ || Multiply the sides. || M1
 >> $x^2 = 36$, so $x = 6$ || Set equal to $32$; take the positive root. || M1
@@ -111,6 +122,7 @@ To complete the square for $x^2 + 8x$, you add
 - $8$ :: Halve $b$ before squaring.
 - $64$ :: Halve first.
 - $4$ :: Square the half.
+>> [[area x 4 | x 4 | x² 4x ; 4x 16]] || Half of 8 goes on each side. The missing corner is 4 × 4 = 16.
 >> $\left(\dfrac{8}{2}\right)^2 = 16$ || Halve, then square.
 ?? (R(8,2))**2==16
 @@mcq Key idea
@@ -127,13 +139,16 @@ A student writes $x^2 + 6x = 7$ as $(x + 3)^2 = 7$. What is wrong?
 - The bracket should be $(x + 6)^2$ :: Use half of $6$.
 - The $7$ should be subtracted from $9$ :: Add $9$ to both sides.
 - Nothing is wrong :: $(x+3)^2$ equals $x^2 + 6x + 9$.
+>> [[area x 3 | x 3 | x² 3x ; 3x 9]] || The corner of area 9 completes the square, so 9 is added to both sides.
 >> $x^2 + 6x + 9 = 16$ || Add to both sides.
 ?? expand((x+3)**2)-9==x**2+6*x
 @@frq Basic | Even middle term
 (a) [3] Solve $x^2 + 2x = 15$ by completing the square.
+>> [[area x 1 | x 1 | x² x ; x 1]] || The corner that completes the square has area 1.
 >> $x^2 + 2x + 1 = 16$ || Add $1$ to both sides. || M1
 >> $(x + 1)^2 = 16$, so $x + 1 = \pm 4$ || Write as a square and take roots. || M1
 >> $x = 3$ or $x = -5$ || Subtract $1$. || A1
+>> [[plot -7 5 -18 6 | fn x^2+2x-15 | pt -5,0 ne (−5, 0) | pt 3,0 nw (3, 0)]]
 = $x = 3, -5$
 ?? 9+6==15 and 25-10==15
 @@frq On-level | Surd answers
@@ -142,6 +157,7 @@ A student writes $x^2 + 6x = 7$ as $(x + 3)^2 = 7$. What is wrong?
 >> $(x - 4)^2 = 5$ || Add $16$ to both sides. || M1
 >> $x - 4 = \pm\sqrt5$ || Take both roots. || A1
 >> $x = 4 \pm \sqrt5$ || Add $4$. || A1
+>> [[plot -1 9 -7 6 | fn x^2-8x+11 | pt 1.764,0 ne 4 − √5 | pt 6.236,0 nw 4 + √5]]
 = $4 \pm \sqrt5$
 ?? simplify((4+sqrt(5))**2-8*(4+sqrt(5))+11)==0
 @@frq Advanced | Leading coefficient
@@ -155,6 +171,7 @@ A student writes $x^2 + 6x = 7$ as $(x + 3)^2 = 7$. What is wrong?
 (b) [2] Find the minimum value of $x^2 + 5x + 1$.
 >> $\left(x + \dfrac52\right)^2 - \dfrac{21}{4}$ || Complete the square. || M1
 >> Minimum $-\dfrac{21}{4}$ || The square is at least $0$. || A1
+>> [[plot -7 2 -7 6 | fn x^2+5x+1 | pt -2.5,-5.25 s | tag -2.5,-5.25 e (−5/2, −21/4)]]
 = $-\tfrac{21}{4}$
 ?? expand((x+R(5,2))**2-R(21,4))==x**2+5*x+1
 
@@ -173,6 +190,7 @@ If $b^2 - 4ac < 0$, the equation has
 - one solution :: That is when the discriminant is $0$.
 - two solutions :: That needs a positive discriminant.
 - infinitely many :: A quadratic has at most two.
+>> [[plot -3 5 -1 8 | fn x^2-2x+3]] || An example with b² − 4ac < 0: the graph never meets the x-axis.
 >> $\sqrt{\text{negative}}$ is not real || Look under the root.
 @@mcq Common mistake
 For $x^2 - 5x - 9 = -3$, a student uses $c = -9$. What is wrong?
@@ -187,6 +205,7 @@ For $x^2 - 5x - 9 = -3$, a student uses $c = -9$. What is wrong?
 >> $x = \dfrac{-7 \pm \sqrt{49 - 40}}{4}$ || Substitute $a = 2$, $b = 7$, $c = 5$. || M1
 >> $x = \dfrac{-7 \pm 3}{4}$ || Simplify the root. || M1
 >> $x = -1$ or $x = -\dfrac52$ || Work out both values. || A1
+>> [[plot -5 2 -3 6 | fn 2x^2+7x+5 | pt -2.5,0 ne −5/2 | pt -1,0 nw −1]]
 = $x = -1, -\tfrac52$
 ?? 2-7+5==0 and 2*R(25,4)-R(35,2)+5==0
 @@frq On-level | Exact answers
@@ -199,6 +218,7 @@ For $x^2 - 5x - 9 = -3$, a student uses $c = -9$. What is wrong?
 (b) [2] How many real solutions has $x^2 - 5x + 8 = 0$?
 >> $25 - 32 = -7 < 0$ || Find the discriminant. || M1
 >> None || A negative discriminant gives no real roots. || A1
+>> [[plot -2 7 -1 9 | fn x^2-5x+8]] || The graph never meets the x-axis.
 = None
 ?? 25-32<0
 @@frq Advanced | A batted ball
@@ -207,6 +227,7 @@ A ball's height in feet after $t$ seconds is $h = -16t^2 + 48t + 5$.
 >> $0 = -16t^2 + 48t + 5$ || Set $h = 0$. || M1
 >> $t = \dfrac{-48 \pm \sqrt{2304 + 320}}{-32}$ || Put the values into the quadratic formula. || M1
 >> $t \approx 3.10$ s || Take the positive value. || A1
+>> [[plot 0 4 0 50 | fn -16x^2+48x+5 ; 0 3.101 | pt 0,5 e (0, 5) | pt 3.1,0 ne (3.10, 0) | xl time (s) | yl height (ft)]]
 = About $3.10$ s
 ?? abs((-48-sqrt(2624))/(-32)-3.10)<0.01
 (b) [2] For which $k$ does $x^2 + kx + 9 = 0$ have exactly one solution?
@@ -223,6 +244,7 @@ A line and a parabola can meet in
 - exactly $2$ points :: The line may miss the parabola.
 - at most $1$ point :: A line can cross twice.
 - any number of points :: A quadratic has at most two roots.
+>> [[plot -4 4 -4 7 | fn x^2 | dash 1,2 | dash 2,-1 | dash 1,-2.5]] || The three dashed lines meet the parabola at 2, 1 and 0 points.
 >> A quadratic has $0$, $1$ or $2$ real roots || Think about the substituted equation.
 @@mcq First step
 For $y = x^2$ and $y = 5x + 24$, first
@@ -244,6 +266,7 @@ A student solves a system and gives only $x = -3$ and $x = 8$. What is missing?
 >> $x^2 - x - 6 = 0$ || Set the expressions equal. || M1
 >> $x = 3$ or $x = -2$ || Write the left side as two brackets. || M1
 >> $(3, 9)$ and $(-2, 4)$ || Find each $y$. || A1
+>> [[plot -5 6 -2 12 | fn x^2 | dash 1,6 | pt 3,9 se (3, 9) | pt -2,4 w (−2, 4)]]
 = $(3, 9)$, $(-2, 4)$
 ?? 9==3+6 and 4==-2+6
 @@frq On-level | Rearrange
@@ -251,6 +274,7 @@ A student solves a system and gives only $x = -3$ and $x = 8$. What is missing?
 >> $x^2 - 3x - 10 = 0$ || Set equal and collect. || M1
 >> $x = 5$ or $x = -2$ || Write the left side as two brackets. || M1
 >> $(5, 8)$ and $(-2, 1)$ || Use the line for $y$. || A1
+>> [[plot -5 8 -9 11 | dash 1,3 | fn x^2-2x-7 | pt 5,8 se (5, 8) | pt -2,1 w (−2, 1)]]
 = $(5, 8)$, $(-2, 1)$
 ?? 25-10-7==8 and 4+4-7==1
 @@frq Advanced | Tangent
@@ -258,10 +282,12 @@ A student solves a system and gives only $x = -3$ and $x = 8$. What is missing?
 >> $x^2 - 2x + 1 = 0$ || Set equal and collect. || M1
 >> $(x - 1)^2 = 0$, so $x = 1$ only || Factor the perfect square. || M1
 >> One point, $(1, 1)$ || Put $x = 1$ into the line. || R1
+>> [[plot -4 5 -4 9 | fn x^2 | dash 2,-1 | pt 1,1 se (1, 1)]] || The line touches the parabola at one point.
 = Shown: $(1, 1)$
 ?? 1==2-1
 (b) [2] For which $c$ does $y = 2x + c$ miss $y = x^2$?
 >> $x^2 - 2x - c = 0$ with $4 + 4c < 0$ || Use the discriminant. || M1
 >> $c < -1$ || Solve the inequality. || A1
+>> [[plot -4 5 -4 9 | fn x^2 | dash 2,-1 | line 2,-3]] || Lines with c < −1, such as c = −3, pass below the parabola.
 = $c < -1$
 ?? 4+4*(-2)<0

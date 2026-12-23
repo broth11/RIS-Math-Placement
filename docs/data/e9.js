@@ -43,6 +43,10 @@ window.UNITS.e9={
      ],
      "sol": [
       {
+       "f": "[[plot 0 10 0 10 | dots 1,1.5 2,3 3,2.6 4,4.2 5,5.6 6,5.4 7,7 8,7.4 9,9 | noxt | noyt]]",
+       "c": "A positive linear relationship: the points rise from left to right."
+      },
+      {
        "w": "Points rise from left to right",
        "r": "Read the direction of the cloud."
       }
@@ -53,7 +57,7 @@ window.UNITS.e9={
      "id": "e9-p1-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "A point lies far away from all the others. It is called",
+     "stem": "A point lies far away from all the others. It is called\n\n[[plot 0 10 0 10 | dots 1,2 2,2.6 3,4 4,4.4 5,5.5 6,6.4 7,7.1 8,8.3 7.5,1.6 | noxt | noyt]]",
      "opts": [
       {
        "t": "an outlier",
@@ -124,7 +128,7 @@ window.UNITS.e9={
      "type": "frq",
      "level": "Basic",
      "title": "Read a scatter plot",
-     "stem": "The plot shows hours studied and quiz score.\n\n[[plot -1 9 -10 110 | dots 1,45 2,55 3,60 4,70 5,72 6,85 7,88]]",
+     "stem": "The plot shows hours studied and quiz score.\n\n[[plot 0 9 0 110 | xl hours studied | yl quiz score | dots 1,45 2,55 3,60 4,70 5,72 6,85 7,88]]",
      "parts": [
       {
        "label": "a",
@@ -227,6 +231,10 @@ window.UNITS.e9={
          "w": "Negative",
          "r": "Price falls as age rises.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 10 | dots 1,9 2,8.2 3,8.4 4,6.5 5,6 6,5.2 7,3.6 8,3.4 9,1.8 | xl age of car | yl resale price | noxt | noyt]]",
+         "c": "The points fall from left to right."
         }
        ],
        "ans": "Negative"
@@ -308,7 +316,7 @@ window.UNITS.e9={
      "id": "e9-p2-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "A line of fit is $y = 2.5x + 12$, where $x$ is weeks and $y$ is plant height in cm. What does $2.5$ mean?",
+     "stem": "A line of fit is $y = 2.5x + 12$, where $x$ is weeks and $y$ is plant height in cm. What does $2.5$ mean?\n\n[[plot 0 10 0 40 | fn 2.5*x+12 | dots 1,15 2,16 3,21 4,21 5,26 6,26 7,30 8,31.5 | xl weeks | yl height (cm)]]",
      "opts": [
       {
        "t": "The plant is $2.5$ cm after $12$ weeks",
@@ -368,6 +376,10 @@ window.UNITS.e9={
      ],
      "sol": [
       {
+       "f": "[[plot 0 220 0 600 | fn 2.5*x+12 ; 0 6 | fd 2.5*x+12 ; 6 220 | pt 200,512 nw prediction? | xl weeks | yl height (cm)]]",
+       "c": "The data cover only the short solid part at the start. The dashed part is a guess."
+      },
+      {
        "w": "Week $200$ is far outside the data",
        "r": "Compare with the range of the data."
       }
@@ -379,13 +391,17 @@ window.UNITS.e9={
      "type": "frq",
      "level": "Basic",
      "title": "Use the line",
-     "stem": "A line of fit for the height $y$ cm of a seedling after $x$ days is $y = 1.5x + 4$.",
+     "stem": "A line of fit for the height $y$ cm of a seedling after $x$ days is $y = 1.5x + 4$.\n\n[[plot 0 14 0 28 | fn 1.5*x+4 | xl days | yl height (cm)]]",
      "parts": [
       {
        "label": "a",
        "marks": 2,
        "text": "Predict the height after $12$ days.",
        "sol": [
+        {
+         "f": "[[plot 0 14 0 28 | fn 1.5*x+4 | guide 12,0 12,22 | guide 0,22 12,22 | pt 12,22 nw (12, 22) | pt 0,4 se (0, 4) | xl days | yl height (cm)]]",
+         "c": ""
+        },
         {
          "w": "$y = 1.5(12) + 4$",
          "r": "Substitute $x = 12$.",
@@ -420,7 +436,7 @@ window.UNITS.e9={
      "type": "frq",
      "level": "On-level",
      "title": "Write the line",
-     "stem": "A line of fit passes through $(2, 34)$ and $(7, 19)$.",
+     "stem": "A line of fit passes through $(2, 34)$ and $(7, 19)$.\n\n[[plot 0 10 0 50 | fn -3*x+40 | dots 1,39 3,29.5 4,30 5,23 6,24 8,14.5 | pt 2,34 ne (2, 34) | pt 7,19 ne (7, 19)]]",
      "parts": [
       {
        "label": "a",
@@ -471,7 +487,7 @@ window.UNITS.e9={
      "type": "frq",
      "level": "Advanced",
      "title": "Predict both ways",
-     "stem": "The table shows the temperature $x$ in degrees Celsius and the number $y$ of hot drinks sold.\n\n| $x$ ¦ 10 ¦ 15 ¦ 20 ¦ 25 ¦ 30\n| $y$ ¦ 82 ¦ 71 ¦ 58 ¦ 49 ¦ 36",
+     "stem": "The table shows the temperature $x$ in degrees Celsius and the number $y$ of hot drinks sold.\n\n| $x$ ¦ 10 ¦ 15 ¦ 20 ¦ 25 ¦ 30\n| $y$ ¦ 82 ¦ 71 ¦ 58 ¦ 49 ¦ 36\n\n[[plot 0 40 0 100 | dots 10,82 15,71 20,58 25,49 30,36 | xl temperature (°C) | yl hot drinks sold]]",
      "parts": [
       {
        "label": "a",
@@ -492,6 +508,10 @@ window.UNITS.e9={
          "w": "$y = -2.3x + 105$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 40 0 100 | dots 10,82 15,71 20,58 25,49 30,36 | fn -2.3*x+105 | xl temperature (°C) | yl hot drinks sold]]",
+         "c": "The line through the first and last points passes close to the others."
         }
        ],
        "ans": "$y = -2.3x + 105$"
@@ -746,6 +766,10 @@ window.UNITS.e9={
          "w": "Students who slept longer passed more often, which shows a link but not a cause",
          "r": "Say what the data can show.",
          "m": "R1"
+        },
+        {
+         "f": "[[bars 80 52 | At_least_8_hours Less_than_8_hours | yl passed (%) | top 100 | vals]]",
+         "c": ""
         }
        ],
        "ans": "$80\\%$ and $52\\%$"
@@ -843,7 +867,7 @@ window.UNITS.e9={
      "id": "e9-p4-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A bar graph of sales starts its vertical axis at $950$ instead of $0$. What is the effect?",
+     "stem": "A bar graph of sales starts its vertical axis at $950$ instead of $0$. What is the effect?\n\n[[bars 962 971 985 | A B C | from 950 | xl shop | yl sales]]",
      "opts": [
       {
        "t": "The graph shows parts of a whole",
@@ -867,6 +891,10 @@ window.UNITS.e9={
       }
      ],
      "sol": [
+      {
+       "f": "[[bars 962 971 985 | A B C | xl shop | yl sales]]",
+       "c": "The same sales with the axis starting at 0. The bars are almost equal."
+      },
       {
        "w": "A broken axis exaggerates differences",
        "r": "Read where the axis starts."
@@ -925,7 +953,7 @@ window.UNITS.e9={
      "type": "frq",
      "level": "On-level",
      "title": "Misleading picture",
-     "stem": "A poster shows two bottles of juice. Brand B sells twice as much as brand A, and its bottle is drawn twice as tall and twice as wide.",
+     "stem": "A poster shows two bottles of juice. Brand B sells twice as much as brand A, and its bottle is drawn twice as tall and twice as wide.\n\n[[geo auto 200 200 | poly 0,0 2,0 2,4 0,4 | poly 4,0 8,0 8,8 4,8 | name 1,-.9 A | name 6,-.9 B | side 2,4 2,0 h | side 8,8 8,0 2h]]",
      "parts": [
       {
        "label": "a",
@@ -971,7 +999,7 @@ window.UNITS.e9={
      "type": "frq",
      "level": "Advanced",
      "title": "Compare the scales",
-     "stem": "Sales were $980$ in June and $1020$ in July.",
+     "stem": "Sales were $980$ in June and $1020$ in July.\n\n[[bars 980 1020 | June July | from 960 | yl sales | vals]]",
      "parts": [
       {
        "label": "a",
@@ -996,6 +1024,10 @@ window.UNITS.e9={
        "marks": 2,
        "text": "What is the true percentage increase? Round to the nearest tenth.",
        "sol": [
+        {
+         "f": "[[bars 980 1020 | June July | yl sales | vals]]",
+         "c": "With the axis starting at 0, the bars show the true size of the change."
+        },
         {
          "w": "$\\dfrac{40}{980} \\times 100$",
          "r": "Divide the increase by the June value.",
@@ -1022,7 +1054,7 @@ window.UNITS.e9={
    "id": "e9-s-m1",
    "type": "mcq",
    "kind": "Key idea",
-   "stem": "A scatter plot of age of a car against its value falls from left to right. The association is",
+   "stem": "A scatter plot of age of a car against its value falls from left to right. The association is\n\n[[plot 0 10 0 10 | dots 1,9 2,8.2 3,8.4 4,6.5 5,6 6,5.2 7,3.6 8,3.4 9,1.8 | noxt | noyt | xl age of car | yl value]]",
    "opts": [
     {
      "t": "none",
@@ -1102,7 +1134,7 @@ window.UNITS.e9={
    "type": "frq",
    "level": "On-level",
    "title": "A line of fit",
-   "stem": "A line of fit for temperature $x$ in degrees and drinks sold $y$ is $y = 6x - 90$.",
+   "stem": "A line of fit for temperature $x$ in degrees and drinks sold $y$ is $y = 6x - 90$.\n\n[[plot 0 40 0 160 | fn 6*x-90 ; 15 40 | xl temperature (°C) | yl drinks sold]]",
    "parts": [
     {
      "label": "a",
@@ -1219,6 +1251,10 @@ window.UNITS.e9={
        "w": "It shows how many heights fall in each interval",
        "r": "Give the reason.",
        "m": "R1"
+      },
+      {
+       "f": "[[bars hist 3 7 11 6 3 | 140 145 150 155 160 165 | xl height (cm) | yl students]]",
+       "c": "An example of a histogram for 30 heights."
       }
      ],
      "ans": "Histogram"

@@ -43,6 +43,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[nl 0 8 1 | (3,oo)]]",
+       "c": "The graph of x > 3. The number 3 itself is not included."
+      },
+      {
        "w": "Open circle: the end value is left out",
        "r": "Recall the graph symbols."
       }
@@ -78,6 +82,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[nl 8 16 1 | [12,oo)]]",
+       "c": "The closed circle shows that 12 is included."
+      },
+      {
        "w": "At least $12$ means $12$ or more",
        "r": "Translate the phrase."
       }
@@ -112,6 +120,10 @@ window.UNITS.f3={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -6 4 1 | (-oo,-2)]]",
+       "c": "The graph of x < −2."
+      },
       {
        "w": "$-3 < -2$ is true and $0 < -2$ is false",
        "r": "Test a point on each side."
@@ -227,6 +239,10 @@ window.UNITS.f3={
          "w": "$m \\le 20$",
          "r": "Turn \"no more than $20$\" into a symbol.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -4 24 4 | (0,20]]]",
+         "c": "0 is not included and 20 is included."
         }
        ],
        "ans": "$m > 0$ and $m \\le 20$"
@@ -368,6 +384,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[nl -8 4 1 | (-3,oo)]]",
+       "c": "The graph of x > −3."
+      },
+      {
        "w": "$5 - 8 < x$, so $x > -3$",
        "r": "Read the inequality from the variable's side."
       }
@@ -395,6 +415,10 @@ window.UNITS.f3={
          "w": "$x \\le -4$",
          "r": "Work out the right side.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -8 2 1 | (-oo,-4]]]",
+         "c": ""
         }
        ],
        "ans": "$x \\le -4$"
@@ -413,6 +437,10 @@ window.UNITS.f3={
          "w": "$y > 4$",
          "r": "Work out the right side.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 9 1 | (4,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$y > 4$"
@@ -441,6 +469,10 @@ window.UNITS.f3={
          "w": "$n \\le 1.5$",
          "r": "Write the variable first.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -1 4 0.5 | (-oo,1.5]]]",
+         "c": ""
         }
        ],
        "ans": "$n \\le 1.5$"
@@ -492,6 +524,10 @@ window.UNITS.f3={
          "w": "$s \\le 155$",
          "r": "Subtract $345$ from both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 200 20 | [0,155]]]",
+         "c": "The extra amount cannot be negative."
         }
        ],
        "ans": "$s \\le 155$"
@@ -592,6 +628,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[nl -16 -8 1 | (-oo,-12]]]",
+       "c": "The solution is x ≤ −12."
+      },
+      {
        "w": "$x \\le -12$",
        "r": "Multiply by $-4$ and turn the sign."
       }
@@ -627,6 +667,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[nl -8 0 1 | (-oo,-4)]]",
+       "c": "The graph of x < −4. For example, 5(−5) = −25 is less than −20."
+      },
+      {
        "w": "$x < -4$",
        "r": "Divide by $5$ and keep the sign."
       }
@@ -654,6 +698,10 @@ window.UNITS.f3={
          "w": "$x \\le 7$",
          "r": "Keep the sign, since $6 > 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 2 10 1 | (-oo,7]]]",
+         "c": ""
         }
        ],
        "ans": "$x \\le 7$"
@@ -672,6 +720,10 @@ window.UNITS.f3={
          "w": "$y > -6$",
          "r": "Work out the quotient.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -9 0 1 | (-6,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$y > -6$"
@@ -700,6 +752,10 @@ window.UNITS.f3={
          "w": "$w < -20$",
          "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -26 -14 2 | (-oo,-20)]]",
+         "c": ""
         }
        ],
        "ans": "$w < -20$"
@@ -718,6 +774,10 @@ window.UNITS.f3={
          "w": "$m \\ge 6$",
          "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 2 11 1 | [6,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$m \\ge 6$"
@@ -817,6 +877,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[nl -4 4 1 | (-oo,oo)]]",
+       "c": "Every number on the line is a solution."
+      },
+      {
        "w": "A true statement means every $x$ works",
        "r": "Read the final statement."
       }
@@ -914,6 +978,10 @@ window.UNITS.f3={
          "w": "$x > 5$",
          "r": "Divide by $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 1 10 1 | (5,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x > 5$"
@@ -932,6 +1000,10 @@ window.UNITS.f3={
          "w": "$n \\ge -10$",
          "r": "Multiply by $-2$ and reverse the sign.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -14 -4 1 | [-10,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$n \\ge -10$"
@@ -965,6 +1037,10 @@ window.UNITS.f3={
          "w": "$x \\le -7$",
          "r": "Divide by $-3$ and reverse the sign.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -12 -2 1 | (-oo,-7]]]",
+         "c": ""
         }
        ],
        "ans": "$x \\le -7$"
@@ -1087,6 +1163,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | half 2,-1 >=]]",
+       "c": "The line is solid because points on it are solutions."
+      },
+      {
        "w": "$\\ge$ includes the line",
        "r": "Match the sign with the line style."
       }
@@ -1121,6 +1201,10 @@ window.UNITS.f3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 6 -3 5 | grid | half -1.5,3 < | pt 0,0 sw (0, 0)]]",
+       "c": "(0, 0) makes 0 < 6 true, so the side with (0, 0) is shaded."
+      },
       {
        "w": "$3(0) + 2(0) = 0 < 6$",
        "r": "Test a point not on the line."
@@ -1157,6 +1241,10 @@ window.UNITS.f3={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | half -1,3 <]]",
+       "c": "The solutions are below the line y = −x + 3."
+      },
+      {
        "w": "$y < -x + 3$",
        "r": "Divide by $-1$ and turn the sign."
       }
@@ -1184,6 +1272,10 @@ window.UNITS.f3={
          "w": "Yes",
          "r": "The statement is true.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -5 4 | grid | half 1,-4 > | pt 3,0 n (3, 0)]]",
+         "c": "(3, 0) is in the shaded region."
         }
        ],
        "ans": "Yes"
@@ -1202,6 +1294,10 @@ window.UNITS.f3={
          "w": "No, it lies on the dashed line",
          "r": "A strict sign leaves out the line.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -5 4 | grid | half 1,-4 > | pt 5,1 e (5, 1)]]",
+         "c": "(5, 1) is on the dashed line, so it is not included."
         }
        ],
        "ans": "No"
@@ -1286,6 +1382,10 @@ window.UNITS.f3={
          "w": "$7$ students",
          "r": "Round down to a whole number.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 18 0 10 | half -0.5333,8 <= | ha 4 | pt 7,4 n (7, 4) | xl students s | yl adults a]]",
+         "c": "Along the dashed line a = 4, the last whole number inside the region is s = 7."
         }
        ],
        "ans": "$7$"
@@ -1367,6 +1467,10 @@ window.UNITS.f3={
    ],
    "sol": [
     {
+     "f": "[[nl -9 1 1 | [-5,oo)]]",
+     "c": "The graph of x ≥ −5."
+    },
+    {
      "w": "Divide by $-4$ and reverse the symbol",
      "r": "Apply the negative divisor rule."
     }
@@ -1441,6 +1545,10 @@ window.UNITS.f3={
        "w": "$x \\le -5$",
        "r": "Divide by $-2$ and reverse the symbol.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl -10 0 1 | (-oo,-5]]]",
+       "c": ""
       }
      ],
      "ans": "$x \\le -5$"
@@ -1478,6 +1586,10 @@ window.UNITS.f3={
        "w": "It lies below the dashed boundary",
        "r": "Describe where the point is.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -4 6 -4 6 | grid | half -2,4 < | pt 2,-1 w (2, −1)]]",
+       "c": "(2, −1) is below the dashed line, in the shaded region."
       }
      ],
      "ans": "Yes"
@@ -1528,6 +1640,10 @@ window.UNITS.f3={
        "w": "$5$ tickets",
        "r": "Tickets are whole numbers.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 0 8 1 | {0} U {1} U {2} U {3} U {4} U {5}]]",
+       "c": "Only whole numbers of tickets make sense."
       }
      ],
      "ans": "$5$"

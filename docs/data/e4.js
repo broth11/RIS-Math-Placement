@@ -43,6 +43,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -2 7 -5 8 | grid | line 2,-3 | pt 4,5 w (4, 5)]]",
+       "c": ""
+      },
+      {
        "w": "$x = 4$: $y = 2(4) - 3 = 5$",
        "r": "Substitute the $x$-value and compare with the $y$-value."
       }
@@ -78,6 +82,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | vl -2 | pt -2,0 nw (−2, 0)]]",
+       "c": "Every point with x = −2 is on this vertical line."
+      },
+      {
        "w": "$x$ is always $-2$, $y$ can be any number",
        "r": "Read what the equation fixes."
       }
@@ -112,6 +120,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 6 -1 6 | grid | line -1,4 | pt 0,4 ne (0, 4) | pt 1,3 ne (1, 3)]]",
+       "c": ""
+      },
       {
        "w": "$y = -(1) + 4 = 3$",
        "r": "Substitute $x = 1$."
@@ -157,6 +169,10 @@ window.UNITS.e4={
          "w": "$2(3) + 1 = 7 \\ne 6$, so no",
          "r": "Substitute $x = 3$ and compare with $6$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 6 -3 9 | grid | line 2,1 | dots -1,-1 0,1 2,5 | pt 3,6 se (3, 6)]]",
+         "c": "(3, 6) is just below the line. The line passes through (3, 7)."
         }
        ],
        "ans": "No"
@@ -222,6 +238,10 @@ window.UNITS.e4={
        "marks": 3,
        "text": "The lines $y = 3$ and $x = 5$ and the two axes make a rectangle. Sketch it and find its area.",
        "sol": [
+        {
+         "f": "[[plot -2 8 -1 6.5 | grid | poly 0,0 5,0 5,3 0,3 | line 0,3 | vl 5 | tag 1.5,3 n y = 3 | tag 5,5 e x = 5]]",
+         "c": ""
+        },
         {
          "w": "$y = 3$ is horizontal and $x = 5$ is vertical",
          "r": "Identify each line.",
@@ -306,6 +326,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -1 6 | grid | line 0.6,1 | slope 0,1 5,4]]",
+       "c": "Here the slope is 3 ÷ 5."
+      },
+      {
        "w": "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
        "r": "Recall the slope formula."
       }
@@ -340,6 +364,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 8 0 13 | line 2,-1 | slope 2,3 6,11 | pt 2,3 nw (2, 3) | pt 6,11 nw (6, 11)]]",
+       "c": "The rise is 8 and the run is 4, so the slope is 2."
+      },
       {
        "w": "$m = \\dfrac{11 - 3}{6 - 2} = 2$",
        "r": "Put the change in $y$ on top."
@@ -376,6 +404,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -2 7 | grid | line 0,4 | tag 3,4 n y = 4]]",
+       "c": "A horizontal line does not rise, so its slope is 0."
+      },
+      {
        "w": "$y = 4$ has the same $y$ everywhere",
        "r": "The change in $y$ is $0$, so the slope is $0$."
       }
@@ -403,6 +435,10 @@ window.UNITS.e4={
          "w": "$m = 3$",
          "r": "Divide $12$ by $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 7 0 16 | line 3,-1 | slope 1,2 5,14 | pt 1,2 w (1, 2) | pt 5,14 w (5, 14)]]",
+         "c": ""
         }
        ],
        "ans": "$3$"
@@ -421,6 +457,10 @@ window.UNITS.e4={
          "w": "$m = \\dfrac{-8}{4} = -2$",
          "r": "Carry out the division.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 3 -5 7 | grid | line -2,-1 | slope -3,5 1,-3 | pt -3,5 e (−3, 5) | pt 1,-3 e (1, −3)]]",
+         "c": "The line falls 8 units over a run of 4."
         }
        ],
        "ans": "$-2$"
@@ -456,7 +496,7 @@ window.UNITS.e4={
       {
        "label": "b",
        "marks": 2,
-       "text": "A ramp rises $2$ m over a run of $10$ m. A second ramp rises $1.5$ m over a run of $6$ m. Which is steeper?",
+       "text": "A ramp rises $2$ m over a run of $10$ m. A second ramp rises $1.5$ m over a run of $6$ m. Which is steeper?\n\n[[geo auto 340 120 | poly 0,0 10,0 10,2 | poly 14,0 20,0 20,1.5 | side 10,0 0,0 10 m | side 10,2 10,0 2 m | side 20,0 14,0 6 m | side 20,1.5 20,0 1.5 m]]",
        "sol": [
         {
          "w": "$\\dfrac{2}{10} = 0.2$ and $\\dfrac{1.5}{6} = 0.25$",
@@ -500,6 +540,10 @@ window.UNITS.e4={
          "w": "$k = 12$",
          "r": "Add $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 22 | line 2,2 | slope 1,4 5,12 | pt 1,4 nw (1, 4) | pt 5,12 nw (5, k)]]",
+         "c": ""
         }
        ],
        "ans": "$k = 12$"
@@ -570,6 +614,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -1 4 -2 12 | line 4,0 | pt 0,0 se (0, 0) | pt 2,8 nw (2, 8)]]",
+       "c": "y = 4x is a line through the origin."
+      },
+      {
        "w": "$y = kx$ with $k = 4$",
        "r": "Compare with the form $y = kx$."
       }
@@ -604,6 +652,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 4 -2 12 | line 3,0 | dash 3,3 | pt 0,0 se (0, 0)]]",
+       "c": "The solid line passes through the origin, so it is proportional. The dashed line is not."
+      },
       {
        "w": "$y = k(0) = 0$",
        "r": "Substitute $x = 0$."
@@ -640,6 +692,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot 0 8 0 30 | line 4.5,0 | dots 2,9 4,18 6,27]]",
+       "c": "The points are on a line through the origin."
+      },
+      {
        "w": "$\\dfrac{9}{2} = \\dfrac{18}{4} = \\dfrac{27}{6} = 4.5$",
        "r": "Divide each $y$ by its $x$."
       }
@@ -667,6 +723,10 @@ window.UNITS.e4={
          "w": "$y = 3x$",
          "r": "Write $y = kx$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 36 | line 3,0 | pt 6,18 nw (6, 18)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x$"
@@ -726,6 +786,10 @@ window.UNITS.e4={
          "w": "$10(18 - 15) = 30$ pages",
          "r": "Multiply the difference in rates by $10$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 200 | line 15,0 | dash 18,0 | pt 10,150 se A: 150 | pt 10,180 nw B: 180 | xl minutes | yl pages]]",
+         "c": ""
         }
        ],
        "ans": "Printer B, by $30$ pages"
@@ -738,7 +802,7 @@ window.UNITS.e4={
      "type": "frq",
      "level": "Advanced",
      "title": "From a graph",
-     "stem": "The graph shows the cost $y$ baht of $x$ kilograms of rice.\n\n[[plot 0 6 0 200 | 35,0 | @ 2,70 4,140]]",
+     "stem": "The graph shows the cost $y$ baht of $x$ kilograms of rice.\n\n[[plot 0 6 0 200 | xl rice x (kg) | yl cost y (baht) | 35,0 | @ 2,70 4,140]]",
      "parts": [
       {
        "label": "a",
@@ -864,6 +928,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -3 5 -4 8 | grid | line -3,5 | slope 0,5 2,-1 | pt 0,5 ne (0, 5)]]",
+       "c": ""
+      },
+      {
        "w": "$m = -3$, $b = 5$",
        "r": "Compare with $y = mx + b$."
       }
@@ -898,6 +966,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 6 -5 4 | grid | line 2,-4 | pt 0,-4 se (0, −4) | guide 0,-4 1,-4 | guide 1,-4 1,-2 | pt 1,-2 e (1, −2)]]",
+       "c": "Start at (0, −4). The slope tells you to go 1 right and 2 up."
+      },
       {
        "w": "$b = -4$, so plot $(0, -4)$",
        "r": "Start at the $y$-intercept."
@@ -948,6 +1020,10 @@ window.UNITS.e4={
          "w": "$x = 2$",
          "r": "Add $8$ to both sides, then divide by $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 5 -10 6 | line 4,-8 | pt 0,-8 se (0, −8) | pt 2,0 se (2, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$(2, 0)$"
@@ -994,6 +1070,10 @@ window.UNITS.e4={
          "w": "$t = 5$ hours",
          "r": "Subtract $24$ from both sides, then divide by $-3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 28 | fn 24-3*x ; 0 8 | ha 9 | pt 5,9 ne (5, 9) | xl time (hours) | yl height (cm)]]",
+         "c": ""
         }
        ],
        "ans": "$5$ hours"
@@ -1045,6 +1125,10 @@ window.UNITS.e4={
          "w": "$V = 4(10) + 50 = 90$ L",
          "r": "Substitute $t = 10$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 20 0 140 | line 4,50 | dash -2,110 | pt 10,90 n (10, 90) | xl minutes | yl volume (L)]]",
+         "c": "Tank A is the solid line and Tank B is the dashed line."
         }
        ],
        "ans": "After $10$ minutes, $90$ L"
@@ -1097,6 +1181,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -2 8 -2 6 | grid | seg -2,5.333 8,-1.333 | pt 6,0 ne (6, 0) | pt 0,4 ne (0, 4)]]",
+       "c": "The x-intercept has y = 0. The point (0, 4) is the y-intercept."
+      },
+      {
        "w": "$2x + 3(0) = 12$",
        "r": "Set $y = 0$."
       },
@@ -1135,6 +1223,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 6 -7 3 | grid | line 2.5,-5 | pt 0,-5 e (0, −5)]]",
+       "c": "Every point on the y-axis has x = 0."
+      },
       {
        "w": "$-2y = 10$",
        "r": "Set $x = 0$."
@@ -1220,6 +1312,10 @@ window.UNITS.e4={
          "w": "$y = -2x + 4$",
          "r": "Divide every term by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 5 -3 6 | grid | line -2,4 | pt 2,0 ne (2, 0) | pt 0,4 ne (0, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -2x + 4$"
@@ -1271,6 +1367,10 @@ window.UNITS.e4={
          "w": "Nina can buy $12$ pens and no notebooks, or $4$ notebooks and no pens",
          "r": "Read each intercept as a purchase.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 14 0 5 | seg 0,4 12,0 | pt 12,0 ne (12, 0) | pt 0,4 ne (0, 4) | dots 3,3 6,2 9,1 | xl pens | yl notebooks]]",
+         "c": "Whole numbers of pens and notebooks that cost exactly 180 baht are marked."
         }
        ],
        "ans": "$12$ pens only, or $4$ notebooks only"
@@ -1308,6 +1408,10 @@ window.UNITS.e4={
        "marks": 2,
        "text": "Find the area of the triangle.",
        "sol": [
+        {
+         "f": "[[plot -2 10 -1 8 | grid | tri 0,0 8,0 0,6 | line -0.75,6 | pt 8,0 ne (8, 0) | pt 0,6 ne (0, 6)]]",
+         "c": ""
+        },
         {
          "w": "$\\dfrac12 \\times 8 \\times 6$",
          "r": "Use the intercepts as the base and the height.",
@@ -1404,6 +1508,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 0 12 | line 3,3 | slope 0,3 2,9 | pt 0,3 nw (0, 3) | pt 2,9 nw (2, 9)]]",
+       "c": ""
+      },
+      {
        "w": "$m = \\dfrac{9 - 3}{2 - 0} = 3$",
        "r": "Find the slope."
       },
@@ -1442,6 +1550,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 5 -1 11 | line 4,2 | pt 1,6 nw (1, 6) | pt 0,2 se (0, 2)]]",
+       "c": "The line passes through (1, 6), but it crosses the y-axis at (0, 2)."
+      },
       {
        "w": "$6 = 4(1) + b$, so $b = 2$",
        "r": "Substitute the point to find $b$."
@@ -1483,6 +1595,10 @@ window.UNITS.e4={
          "w": "$y = 3x - 1$",
          "r": "The point $(0, -1)$ gives $b = -1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 5 -4 10 | line 3,-1 | slope 0,-1 3,8 | pt 0,-1 w (0, −1) | pt 3,8 nw (3, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x - 1$"
@@ -1516,6 +1632,10 @@ window.UNITS.e4={
          "w": "$y = 3x + 1$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 8 0 20 | line 3,1 | slope 2,7 5,16 | pt 2,7 nw (2, 7) | pt 5,16 nw (5, 16)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x + 1$"
@@ -1523,7 +1643,7 @@ window.UNITS.e4={
       {
        "label": "b",
        "marks": 2,
-       "text": "A plant is $11$ cm tall after $2$ weeks and $20$ cm after $5$ weeks. It grows at a constant rate. Write the height $h$ after $w$ weeks.",
+       "text": "A plant is $11$ cm tall after $2$ weeks and $20$ cm after $5$ weeks. It grows at a constant rate. Write the height $h$ after $w$ weeks.\n\n[[plot 0 8 0 28 | dots 2,11 5,20 | xl weeks | yl height (cm)]]",
        "sol": [
         {
          "w": "$m = \\dfrac{20 - 11}{5 - 2} = 3$",
@@ -1562,6 +1682,10 @@ window.UNITS.e4={
          "w": "$y = 2x - 3$",
          "r": "Use $(2, 1)$: $1 = 2(2) + b$, so $b = -3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 2x - 3$"
@@ -1667,6 +1791,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 4 -2 12 | line 3,11 | slope -2,5 0,11 | pt -2,5 nw (−2, 5)]]",
+       "c": ""
+      },
+      {
        "w": "$y - 5 = 3(x - (-2))$",
        "r": "Substitute $m = 3$ and $(-2, 5)$."
       }
@@ -1701,6 +1829,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 5 -8 4 | grid | line -2,-2 | pt 1,-4 ne (1, −4)]]",
+       "c": ""
+      },
       {
        "w": "$y - (-4) = -2(x - 1)$",
        "r": "Compare with $y - y_1 = m(x - x_1)$."
@@ -1747,6 +1879,10 @@ window.UNITS.e4={
          "w": "$y = 4x - 13$",
          "r": "Subtract $1$ from both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -14 6 | line 4,-13 | pt 3,-1 se (3, −1) | pt 0,-13 ne (0, −13)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 4x - 13$"
@@ -1759,7 +1895,7 @@ window.UNITS.e4={
      "type": "frq",
      "level": "On-level",
      "title": "Two points",
-     "stem": "The line goes through $(-1, 8)$ and $(3, 0)$.",
+     "stem": "The line goes through $(-1, 8)$ and $(3, 0)$.\n\n[[plot -4 6 -2 10 | grid | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0)]]",
      "parts": [
       {
        "label": "a",
@@ -1796,6 +1932,10 @@ window.UNITS.e4={
          "w": "$y = 6$, so $(0, 6)$",
          "r": "Multiply.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 6 -2 10 | grid | line -2,6 | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0) | pt 0,6 ne (0, 6)]]",
+         "c": ""
         }
        ],
        "ans": "$(0, 6)$"
@@ -1824,6 +1964,10 @@ window.UNITS.e4={
          "w": "$y + 2 = 3(x - 4)$",
          "r": "Substitute the point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -8 8 | grid | line 3,-14 | dash 3,1 | pt 4,-2 e (4, −2)]]",
+         "c": "The two lines have the same slope, 3."
         }
        ],
        "ans": "$y + 2 = 3(x - 4)$"
@@ -1930,6 +2074,10 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -9 9 | line 3,-4 | dash 3,7 | tag -2.2,2.5 w y = 3x + 7 | tag 2,1 e y = 3x − 4]]",
+       "c": "Equal slopes, so the lines never meet."
+      },
+      {
        "w": "Both slopes are $3$",
        "r": "Compare the slopes."
       }
@@ -1964,6 +2112,10 @@ window.UNITS.e4={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | line 2,1 | dash -0.5,1]]",
+       "c": "The solid line has slope 2. The perpendicular dashed line falls, so its slope is −½."
+      },
       {
        "w": "$2 \\times \\left(-\\dfrac12\\right) = -1$",
        "r": "Check the product."
@@ -2010,6 +2162,10 @@ window.UNITS.e4={
          "w": "Yes",
          "r": "A product of $-1$ means perpendicular.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -3 6 | grid | line 0.6667,1 | dash -1.5,4]]",
+         "c": ""
         }
        ],
        "ans": "Yes"
@@ -2022,7 +2178,7 @@ window.UNITS.e4={
      "type": "frq",
      "level": "On-level",
      "title": "Write a line",
-     "stem": "",
+     "stem": "[[plot -6 10 -5 7 | grid | line -2,8 | pt 2,-3 e (2, −3) | tag 1,6 e 2x + y = 8]]",
      "parts": [
       {
        "label": "a",
@@ -2043,6 +2199,10 @@ window.UNITS.e4={
          "w": "$y = -2x + 1$",
          "r": "Multiply out the bracket, then subtract $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 10 -5 7 | grid | line -2,8 | dash -2,1 | pt 2,-3 e (2, −3)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -2x + 1$"
@@ -2066,6 +2226,10 @@ window.UNITS.e4={
          "w": "$y = \\dfrac12 x - 4$",
          "r": "Multiply out the bracket, then subtract $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 10 -5 7 | grid | line -2,8 | dash 0.5,-4 | pt 2,-3 s (2, −3)]]",
+         "c": ""
         }
        ],
        "ans": "$y = \\dfrac12 x - 4$"
@@ -2078,7 +2242,7 @@ window.UNITS.e4={
      "type": "frq",
      "level": "Advanced",
      "title": "Four lines, one rectangle",
-     "stem": "Line $L$ is $y = 2x + 1$. Line $M$ is parallel to $L$ and passes through $(0, -4)$.",
+     "stem": "Line $L$ is $y = 2x + 1$. Line $M$ is parallel to $L$ and passes through $(0, -4)$.\n\n[[plot -8 12 -5 10 | grid | line 2,1 | tag 3,7.5 e L | pt 0,-4 e (0, −4) | pt 4,9 e (4, 9)]]",
      "parts": [
       {
        "label": "a",
@@ -2117,6 +2281,10 @@ window.UNITS.e4={
          "w": "$y = -\\dfrac12 x + 11$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 12 -5 10 | grid | line 2,1 | line 2,-4 | dash -0.5,11 | tag 1,3 w L | tag 6.6,9 e M | tag 10,5.8 n N | pt 0,-4 e (0, −4) | pt 4,9 w (4, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -\\dfrac12 x + 11$"
@@ -2159,6 +2327,10 @@ window.UNITS.e4={
    ],
    "sol": [
     {
+     "f": "[[plot -3 3 -6 12 | line -4,1 | dash 3,8 | dash 2.5,0 | dash 1,10]]",
+     "c": "The solid line, y = −4x + 1, is the steepest: size 4, going down."
+    },
+    {
      "w": "Compare $4$, $3$, $1$ and $2.5$",
      "r": "Look at the size of each slope."
     }
@@ -2192,6 +2364,10 @@ window.UNITS.e4={
        "w": "$m = -2$",
        "r": "Work out the quotient.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 6 -6 9 | grid | line -2,3 | slope -2,7 4,-5 | pt -2,7 ne (−2, 7) | pt 4,-5 ne (4, −5)]]",
+       "c": ""
       }
      ],
      "ans": "$-2$"
@@ -2280,6 +2456,10 @@ window.UNITS.e4={
        "w": "$y = \\dfrac23 x - 3$",
        "r": "Write the equation.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 12 -5 7 | grid | line -1.5,5 | dash 0.6667,-3 | pt 6,1 se (6, 1)]]",
+       "c": "L is the solid line."
       }
      ],
      "ans": "$y = \\dfrac23 x - 3$"
@@ -2352,6 +2532,10 @@ window.UNITS.e4={
        "w": "Yes, the ratio is constant",
        "r": "State the conclusion.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot 0 16 0 360 | line 22.5,0 | dots 4,90 10,225 | xl minutes | yl liters]]",
+       "c": "Both points are on a line through the origin."
       }
      ],
      "ans": "Yes"

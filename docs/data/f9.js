@@ -45,6 +45,10 @@ window.UNITS.f9={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -5 6 | fn x^2-4 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0)]]",
+       "c": ""
+      },
+      {
        "w": "$y = 0$ on the $x$-axis",
        "r": "Link the equation with the graph."
       }
@@ -80,6 +84,10 @@ window.UNITS.f9={
      ],
      "sol": [
       {
+       "f": "[[plot -3 5 -1 8 | fn (x-1)^2+2 | pt 1,2 se (1, 2)]]",
+       "c": "The lowest point is above the x-axis, so the graph never reaches y = 0."
+      },
+      {
        "w": "Lowest $y$ is $2 > 0$",
        "r": "Compare the vertex with the axis."
       }
@@ -114,6 +122,10 @@ window.UNITS.f9={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 7 -2 20 | fn x^2 | dash 3,4 | pt -1,1 w (−1, 1) | pt 4,16 e (4, 16)]]",
+       "c": "The solutions are the x-values where the parabola and the line cross."
+      },
       {
        "w": "$x^2 - 3x - 4 = 0$",
        "r": "Write in standard form first."
@@ -175,6 +187,10 @@ window.UNITS.f9={
          "w": "Vertex $(-3, -16)$",
          "r": "Put $x = -3$ into the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 3 -18 8 | fn x^2+6x-7 | pt -7,0 ne (−7, 0) | pt 1,0 nw (1, 0) | pt -3,-16 s (−3, −16)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -7, 1$; $(-3, -16)$"
@@ -208,6 +224,10 @@ window.UNITS.f9={
          "w": "Two when $k < 9$, none when $k > 9$",
          "r": "The graph opens upward.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -6 10 | fn x^2-6x+9 | fd x^2-6x+5 | fd x^2-6x+13 | tag 3,4 n k = 13 | tag 3,0 n k = 9 | tag 3,-4 s k = 5]]",
+         "c": "Changing k moves the parabola up or down."
         }
        ],
        "ans": "$k = 9$; $k < 9$; $k > 9$"
@@ -309,6 +329,10 @@ window.UNITS.f9={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -2 20 | fn 9x^2+4 | pt 0,4 se (0, 4)]]",
+       "c": "The graph of y = 9x² + 4 stays above the x-axis."
+      },
+      {
        "w": "$x^2 = -\\dfrac49$",
        "r": "Isolate the square."
       }
@@ -343,6 +367,10 @@ window.UNITS.f9={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -12 8 2 | {-11} U {5}]]",
+       "c": "Both numbers are 8 units from −3."
+      },
       {
        "w": "$x + 3 = \\pm 8$",
        "r": "Take both roots."
@@ -404,6 +432,10 @@ window.UNITS.f9={
          "w": "$x = 6$ or $x = -4$",
          "r": "Add $1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 8 -10 60 | fn 2(x-1)^2 | dash 0,50 | pt -4,50 sw (−4, 50) | pt 6,50 se (6, 50)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 6, -4$"
@@ -416,7 +448,7 @@ window.UNITS.f9={
      "type": "frq",
      "level": "Advanced",
      "title": "A garden bed",
-     "stem": "A garden bed has sides $(x - 2)$ m and $(x + 2)$ m and area $32$ m².",
+     "stem": "A garden bed has sides $(x - 2)$ m and $(x + 2)$ m and area $32$ m².\n\n[[geo auto 220 120 | poly 0,0 8,0 8,4 0,4 | side 8,0 0,0 (x + 2) m | side 8,4 8,0 (x − 2) m | name 4,2 32 m²]]",
      "parts": [
       {
        "label": "a",
@@ -508,6 +540,10 @@ window.UNITS.f9={
      ],
      "sol": [
       {
+       "f": "[[area x 4 | x 4 | x² 4x ; 4x 16]]",
+       "c": "Half of 8 goes on each side. The missing corner is 4 × 4 = 16."
+      },
+      {
        "w": "$\\left(\\dfrac{8}{2}\\right)^2 = 16$",
        "r": "Halve, then square."
       }
@@ -578,6 +614,10 @@ window.UNITS.f9={
      ],
      "sol": [
       {
+       "f": "[[area x 3 | x 3 | x² 3x ; 3x 9]]",
+       "c": "The corner of area 9 completes the square, so 9 is added to both sides."
+      },
+      {
        "w": "$x^2 + 6x + 9 = 16$",
        "r": "Add to both sides."
       }
@@ -597,6 +637,10 @@ window.UNITS.f9={
        "text": "Solve $x^2 + 2x = 15$ by completing the square.",
        "sol": [
         {
+         "f": "[[area x 1 | x 1 | x² x ; x 1]]",
+         "c": "The corner that completes the square has area 1."
+        },
+        {
          "w": "$x^2 + 2x + 1 = 16$",
          "r": "Add $1$ to both sides.",
          "m": "M1"
@@ -610,6 +654,10 @@ window.UNITS.f9={
          "w": "$x = 3$ or $x = -5$",
          "r": "Subtract $1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 5 -18 6 | fn x^2+2x-15 | pt -5,0 ne (−5, 0) | pt 3,0 nw (3, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3, -5$"
@@ -648,6 +696,10 @@ window.UNITS.f9={
          "w": "$x = 4 \\pm \\sqrt5$",
          "r": "Add $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -7 6 | fn x^2-8x+11 | pt 1.764,0 ne 4 − √5 | pt 6.236,0 nw 4 + √5]]",
+         "c": ""
         }
        ],
        "ans": "$4 \\pm \\sqrt5$"
@@ -704,6 +756,10 @@ window.UNITS.f9={
          "w": "Minimum $-\\dfrac{21}{4}$",
          "r": "The square is at least $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 2 -7 6 | fn x^2+5x+1 | pt -2.5,-5.25 s | tag -2.5,-5.25 e (−5/2, −21/4)]]",
+         "c": ""
         }
        ],
        "ans": "$-\\tfrac{21}{4}$"
@@ -791,6 +847,10 @@ window.UNITS.f9={
      ],
      "sol": [
       {
+       "f": "[[plot -3 5 -1 8 | fn x^2-2x+3]]",
+       "c": "An example with b² − 4ac < 0: the graph never meets the x-axis."
+      },
+      {
        "w": "$\\sqrt{\\text{negative}}$ is not real",
        "r": "Look under the root."
       }
@@ -858,6 +918,10 @@ window.UNITS.f9={
          "w": "$x = -1$ or $x = -\\dfrac52$",
          "r": "Work out both values.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 2 -3 6 | fn 2x^2+7x+5 | pt -2.5,0 ne −5/2 | pt -1,0 nw −1]]",
+         "c": ""
         }
        ],
        "ans": "$x = -1, -\\tfrac52$"
@@ -909,6 +973,10 @@ window.UNITS.f9={
          "w": "None",
          "r": "A negative discriminant gives no real roots.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -1 9 | fn x^2-5x+8]]",
+         "c": "The graph never meets the x-axis."
         }
        ],
        "ans": "None"
@@ -942,6 +1010,10 @@ window.UNITS.f9={
          "w": "$t \\approx 3.10$ s",
          "r": "Take the positive value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4 0 50 | fn -16x^2+48x+5 ; 0 3.101 | pt 0,5 e (0, 5) | pt 3.1,0 ne (3.10, 0) | xl time (s) | yl height (ft)]]",
+         "c": ""
         }
        ],
        "ans": "About $3.10$ s"
@@ -1012,6 +1084,10 @@ window.UNITS.f9={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 4 -4 7 | fn x^2 | dash 1,2 | dash 2,-1 | dash 1,-2.5]]",
+       "c": "The three dashed lines meet the parabola at 2, 1 and 0 points."
+      },
       {
        "w": "A quadratic has $0$, $1$ or $2$ real roots",
        "r": "Think about the substituted equation."
@@ -1115,6 +1191,10 @@ window.UNITS.f9={
          "w": "$(3, 9)$ and $(-2, 4)$",
          "r": "Find each $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 6 -2 12 | fn x^2 | dash 1,6 | pt 3,9 se (3, 9) | pt -2,4 w (−2, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$(3, 9)$, $(-2, 4)$"
@@ -1148,6 +1228,10 @@ window.UNITS.f9={
          "w": "$(5, 8)$ and $(-2, 1)$",
          "r": "Use the line for $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -9 11 | dash 1,3 | fn x^2-2x-7 | pt 5,8 se (5, 8) | pt -2,1 w (−2, 1)]]",
+         "c": ""
         }
        ],
        "ans": "$(5, 8)$, $(-2, 1)$"
@@ -1181,6 +1265,10 @@ window.UNITS.f9={
          "w": "One point, $(1, 1)$",
          "r": "Put $x = 1$ into the line.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 5 -4 9 | fn x^2 | dash 2,-1 | pt 1,1 se (1, 1)]]",
+         "c": "The line touches the parabola at one point."
         }
        ],
        "ans": "Shown: $(1, 1)$"
@@ -1199,6 +1287,10 @@ window.UNITS.f9={
          "w": "$c < -1$",
          "r": "Solve the inequality.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 5 -4 9 | fn x^2 | dash 2,-1 | line 2,-3]]",
+         "c": "Lines with c < −1, such as c = −3, pass below the parabola."
         }
        ],
        "ans": "$c < -1$"
@@ -1240,6 +1332,10 @@ window.UNITS.f9={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -1 11 -2 16 | fn x^2-10x+25 | pt 5,0 n (5, 0)]]",
+     "c": "The graph touches the x-axis once."
+    },
     {
      "w": "$100 - 100 = 0$",
      "r": "Find the discriminant."
@@ -1386,6 +1482,10 @@ window.UNITS.f9={
        "w": "$x = -2 \\pm \\sqrt7$",
        "r": "Divide both terms by $2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -7 3 -8 6 | fn x^2+4x-3 | pt -4.646,0 nw −2 − √7 | pt 0.646,0 ne −2 + √7]]",
+       "c": ""
       }
      ],
      "ans": "$-2 \\pm \\sqrt7$"
@@ -1429,6 +1529,10 @@ window.UNITS.f9={
        "w": "$(1, 2)$ and $(3, 10)$",
        "r": "Use the line for each height.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 6 -3 13 | fn x^2+1 | dash 4,-2 | pt 1,2 se (1, 2) | pt 3,10 se (3, 10)]]",
+       "c": ""
       }
      ],
      "ans": "$(1, 2)$, $(3, 10)$"

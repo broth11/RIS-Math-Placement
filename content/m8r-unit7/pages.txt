@@ -16,6 +16,8 @@ What is $20 - 3\sqrt{25} + \sqrt[3]{-27}$?
 = $x = \pm \dfrac{7}{10}$
 ?? R(7,10)**2==R(49,100)
 (b) [2] A cube has volume $216$ cm³. Find the area of one face.
+
+[[solid box 6 6 6 | cap volume 216 cm³]]
 >> Side $= \sqrt[3]{216} = 6$ cm || Take the cube root. || M1
 >> Face area $= 36$ cm² || Square the side. || A1
 = $36$ cm²
@@ -37,6 +39,7 @@ Between which two whole numbers is $\sqrt{40}$?
 - $5$ and $6$ :: $36$ is larger than $40$ is not true.
 - $19$ and $21$ :: A root is not half.
 - $39$ and $41$ :: That is $40$, not its root.
+>> [[nl 5 8 | √40: {6.325}]] || √40 is between √36 = 6 and √49 = 7.
 >> $6^2 = 36$ and $7^2 = 49$ || Find perfect squares on each side.
 ?? 6**2<40<7**2
 @@mcq Definition
@@ -52,15 +55,18 @@ A student says $\sqrt{20}$ is $10$. What is wrong?
 - $\sqrt{20}$ is $5$ :: $5^2 = 25$.
 - $\sqrt{20}$ is $4$ :: $4^2 = 16$.
 - Nothing is wrong :: Check by squaring.
+>> [[nl 3 6 | √20: {4.472}]] || √20 is between √16 = 4 and √25 = 5.
 >> $4^2 < 20 < 5^2$, so $\sqrt{20}$ is between $4$ and $5$ || Test with squares.
 ?? 4**2<20<5**2
 @@frq Basic | Nearest whole number
 (a) [2] Estimate $\sqrt{60}$ to the nearest whole number.
+>> [[nl 6 9 | √60: {7.746}]] || √60 is between 7 and 8, and closer to 8.
 >> $7^2 = 49$ and $8^2 = 64$ || Find the squares around $60$. || M1
 >> $8$, because $60$ is closer to $64$ || Compare the distances. || A1
 = $8$
 ?? abs(60-64)<abs(60-49)
 (b) [2] Order $5.5$, $\sqrt{28}$ and $\sqrt{33}$ from smallest.
+>> [[nl 5 6 0.5 | √28: {5.292} | 5.5: {5.5} | √33: {5.745}]]
 >> $5.5^2 = 30.25$ || Compare squares. || M1
 >> $\sqrt{28}, 5.5, \sqrt{33}$ || Since $28 < 30.25 < 33$. || A1
 = $\sqrt{28}, 5.5, \sqrt{33}$
@@ -72,6 +78,8 @@ A student says $\sqrt{20}$ is $10$. What is wrong?
 = $3.5$
 ?? near(sqrt(12).evalf(),3.46) and abs(12-12.25)<abs(12-11.56)
 (b) [2] A square has area $30$ m². Is its side more or less than $5.5$ m?
+
+[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 30 m²]]
 >> $5.5^2 = 30.25$ || Square $5.5$. || M1
 >> Less, because $30 < 30.25$ || Compare the areas. || A1
 = Less
@@ -94,6 +102,9 @@ Find a missing side of a right triangle.
 @@shared pyth
 @@frq Advanced | Ladder
 A $6$ m ladder leans against a wall. Its foot is $2$ m from the wall.
+
+[[geo auto | seg -0.8,0 2.5,0 | seg 2,0 2,6.339 | bold 0,0 2,5.66 | rt 2,0 0,0 2,5.66 | side 2,0 0,0 2 m | side 2,5.66 2,0 h | side 0,0 2,5.66 6 m]]
+
 (a) [3] How high up the wall does it reach? Give the answer to $3$ significant figures.
 >> $h^2 + 2^2 = 6^2$ || The ladder is the hypotenuse. || M1
 >> $h^2 = 32$ || Subtract $4$. || M1
@@ -110,12 +121,17 @@ Test for right angles and find distances.
 @@shared pyth-use
 @@frq Advanced | Diagonal of a box
 A box is $3$ cm by $4$ cm by $12$ cm.
+
+[[solid box 5 5 9 | w 4 cm | d 3 cm | h 12 cm]]
+
 (a) [2] Find the diagonal of the $3$ by $4$ base.
+>> [[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 cm | side 4,3 4,0 3 cm | side 0,0 4,3 ?]] || The base seen from above: its diagonal is the hypotenuse of a right triangle.
 >> $d^2 = 3^2 + 4^2 = 25$ || Use the two sides of the base. || M1
 >> $d = 5$ cm || Take the square root. || A1
 = $5$ cm
 ?? 9+16==25
 (b) [2] Find the diagonal from one corner to the opposite corner of the box.
+>> [[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 cm | side 5,12 5,0 12 cm | side 0,0 5,12 ?]] || Stand this triangle inside the box, with the base diagonal along the bottom.
 >> $D^2 = 5^2 + 12^2 = 169$ || Use the base diagonal and the height as legs. || M1
 >> $D = 13$ cm || Take the square root. || A1
 = $13$ cm

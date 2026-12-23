@@ -4,6 +4,7 @@ A spinner lands on red with probability $0.4$. It is spun twice. What is the pro
 - $0.24$ :: This is only one of the two orders.
 - $0.16$ :: This is two reds.
 - $0.8$ :: Multiply along a path instead of adding $0.4 + 0.4$.
+>> [[tree R 0.4 > R 0.4, R' 0.6 | R' 0.6 > R 0.4, R' 0.6]] || Two paths give exactly one red.
 >> $P(R \cap R') = 0.4 \times 0.6 = 0.24$ || Find the path "red, then not red".
 >> $P(R' \cap R) = 0.6 \times 0.4 = 0.24$ || Find the path "not red, then red".
 >> $0.24 + 0.24 = 0.48$ || Add the two paths.
@@ -23,6 +24,7 @@ $P(A) = 0.5$, $P(B) = 0.6$ and $P(A \cup B) = 0.8$. Which is true?
 - $A$ and $B$ are mutually exclusive :: The overlap is $0.3$, not $0$.
 - $A$ and $B$ are dependent :: The product rule holds.
 - $P(A \mid B) = 0.6$ :: $P(A \mid B) = \tfrac{0.3}{0.6} = 0.5$.
+>> [[venn A B | 0.2 | 0.3 | 0.3 | 0.2]] || The overlap is 0.3, and 0.5 × 0.6 = 0.3.
 >> $P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0.5 + 0.6 - 0.8 = 0.3$ || Rearrange the addition rule to find the overlap.
 >> $P(A) \cdot P(B) = 0.5 \times 0.6 = 0.3$ || Find the product.
 >> $P(A \cap B) = P(A) \cdot P(B)$ || They are equal, so the events are independent.
@@ -33,6 +35,7 @@ Eight people sit in a row of $8$ chairs. Two of them, Mia and Leo, must sit at t
 - $8! - 2!$ :: The condition is not a small number of cases to subtract.
 - $7! \times 2!$ :: This is for sitting next to each other.
 - $6!$ :: Mia and Leo can swap ends.
+>> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 2 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 6 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 5 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 4 | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 3 | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 2 | poly 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 1 | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 1 | tag 0.5,0 s end | tag 9.25,0 s end]] || The number of choices for each chair.
 >> $2! = 2$ || Fill the restricted places first. Mia and Leo can sit at the ends in $2$ orders.
 >> $6! = 720$ || Arrange the other six people in the middle.
 >> $2 \times 720 = 1440$ || Multiply the two results.
@@ -52,6 +55,7 @@ A tree diagram shows the causes $A$, $B$ and $C$, then the result $R$. How do yo
 - Read it from the branch from $B$ to $R$ :: That branch is $P(R \mid B)$.
 - Multiply all the branches that end in $R$ :: Paths to the same result are added.
 - Divide $P(B)$ by $P(R)$ :: The numerator must be $P(B \cap R)$.
+>> [[tree A p > R a, R' 1−a | B q > R b, R' 1−b | C r > R c, R' 1−c]] || Three paths end in R. The path you want goes through B.
 >> $P(R) = P(A)P(R \mid A) + P(B)P(R \mid B) + P(C)P(R \mid C)$ || Add all paths that end in $R$. This is the denominator.
 >> $P(B \mid R) = \dfrac{P(B)P(R \mid B)}{P(R)}$ || Divide the path through $B$ by this total.
 @@mcq 8 | Definition
@@ -68,6 +72,7 @@ $X \sim B(12, 0.25)$. Which is $P(\text{more than } 3)$?
 - $1 - P(X \le 2)$ :: This is "$3$ or more".
 - $1 - P(X \le 4)$ :: This leaves out $X = 4$.
 - $P(X \le 3)$ :: This is "at most $3$".
+>> [[bars 0.0317 0.1267 0.2323 0.2581 0.1936 0.1032 0.0401 0.0115 0.0024 0.0004 | 0 1 2 3 4 5 6 7 8 9 | xl number of successes | yl probability | hl 5,6,7,8,9,10]] || The darker bars show X > 3. The lighter bars are P(X ≤ 3).
 >> More than $3$: $\; 4, 5, \ldots, 12$ || Write the list of values.
 >> $P(X > 3) = 1 - P(X \le 3)$ || The rest of the list is $0, 1, 2, 3$.
 >> $= 1 - 0.648778\ldots = 0.351$ || Use Bcd for $P(X \le 3)$.
@@ -78,6 +83,7 @@ $X$ is normal with mean $80$, and $P(X < 74) = 0.2$. What is $P(80 < X < 86)$?
 - $0.2$ :: This is the area above $86$.
 - $0.6$ :: This is the area between $74$ and $86$.
 - $0.8$ :: This is the area below $86$.
+>> [[normal 80 7.129 | 80 86 | in 0.3]] || 86 is as far above the mean as 74 is below it.
 >> $80 - 74 = 6$ and $86 - 80 = 6$ || Both values are the same distance from the mean.
 >> $P(X > 86) = P(X < 74) = 0.2$ || The curve is symmetric about the mean.
 >> $P(80 < X < 86) = 0.5 - 0.2 = 0.3$ || Half of the area is above the mean.
@@ -87,6 +93,7 @@ Ana's score has the $z$-score $1.2$ in math and $0.8$ in science. What can you c
 - Ana's math mark is higher than the science mark :: The two tests can have different means and spreads.
 - Ana got $120\%$ in math :: A $z$-score is not a percentage.
 - Ana was below average in science :: A positive $z$-score is above the mean.
+>> [[normal 0 1 | 0.7 1.6 | lab sci. math | mean mean]] || Ana's math score is further above its mean, measured in standard deviations.
 >> $z = \dfrac{x - \mu}{\sigma}$ || A $z$-score counts standard deviations above the mean.
 >> $1.2 > 0.8$ || Ana is further above the mean in math, so the math result is better compared with the group.
 @@frq 1 | On-level | Simplify and solve
@@ -106,6 +113,7 @@ The digits $1, 2, 3, 4, 5, 6, 7$ are used to make $4$-digit numbers. No digit is
 (a) [2] How many of the numbers are even?
 >> Last digit: $3$ choices ($2$, $4$ or $6$) || Fill the restricted place first. An even number ends in an even digit. || M1
 >> $3 \times 6 \times 5 \times 4 = 360$ || Then fill the other three places from the $6$, $5$ and $4$ digits that are left. || A1
+>> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]] || Choose the last digit first: 2, 4 or 6.
 = $360$
 ?? sum(1 for w in permutations(range(1,8),4) if w[-1]%2==0)==360
 (b) [3] How many of the even numbers are greater than $5000$?
@@ -132,6 +140,7 @@ In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neithe
 (a) [2] How many have both?
 >> $n(C \cup D) = 90 - 17 = 73$ || Remove the people who have neither. || M1
 >> $n(C \cap D) = 48 + 39 - 73 = 14$ || Use $n(C \cup D) = n(C) + n(D) - n(C \cap D)$. || A1
+>> [[venn C D | 34 | 14 | 25 | 17]]
 = $14$
 ?? 48+39-73==14
 (b) [3] Two people are chosen at random. Find the probability that both have exactly one of the two pets.
@@ -143,6 +152,7 @@ In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neithe
 @@frq 5 | On-level | Given that
 $P(A) = 0.6$, $P(B \mid A) = 0.35$ and $P(B \mid A') = 0.5$.
 (a) [2] Find $P(B)$.
+>> [[tree A 0.6 > B 0.35, B' 0.65 | A' 0.4 > B 0.5, B' 0.5]]
 >> $P(B) = P(A)P(B \mid A) + P(A')P(B \mid A') = 0.6(0.35) + 0.4(0.5)$ || Add the two paths that end in $B$. || M1
 >> $= 0.21 + 0.20 = 0.41$ || Multiply, then add. || A1
 = $0.41$
@@ -155,6 +165,7 @@ $P(A) = 0.6$, $P(B \mid A) = 0.35$ and $P(B \mid A') = 0.5$.
 @@frq 6 | On-level | Two alarms
 Two smoke alarms work independently. The first detects smoke with probability $0.9$ and the second with probability $0.85$.
 (a) [2] Find the probability that at least one alarm detects smoke.
+>> [[tree 1 0.9 > 2 0.85, 2' 0.15 | 1' 0.1 > 2 0.85, 2' 0.15]] || 1 and 2 mean that the first or second alarm detects smoke.
 >> $1 - P(\text{both fail}) = 1 - (1 - 0.9)(1 - 0.85)$ || Use the complement for "at least one". The alarms are independent, so multiply. || M1
 >> $= 1 - 0.1 \times 0.15 = 0.985$ || Multiply, then subtract. || A1
 = $0.985$
@@ -168,6 +179,7 @@ Two smoke alarms work independently. The first detects smoke with probability $0
 @@frq 7 | On-level | Email filter
 Of all emails to an office, $35\%$ are spam. The word "prize" is in $24\%$ of spam and in $1\%$ of other emails.
 (a) [2] Find the probability that an email contains "prize".
+>> [[tree S 0.35 > P 0.24, P' 0.76 | S' 0.65 > P 0.01, P' 0.99]] || S is spam and P means that the email contains “prize”.
 >> $P(W) = P(S)P(W \mid S) + P(S')P(W \mid S') = 0.35(0.24) + 0.65(0.01)$ || Add the two paths that end in "contains prize". || M1
 >> $= 0.084 + 0.0065 = 0.0905$ || Multiply, then add. || A1
 = $0.0905$
@@ -184,6 +196,7 @@ $X$ takes the values $1, 2, 3, 4$ with probabilities $0.2$, $a$, $b$ and $0.1$. 
 >> $E(X) = 1(0.2) + 2a + 3b + 4(0.1) = 2.3$, so $2a + 3b = 1.7$ || Use $E(X) = \sum x\,P(X = x)$, then subtract $0.6$. || M1
 >> $(2a + 3b) - 2(a + b) = 1.7 - 1.4$, so $b = 0.3$ || Subtract twice the first equation to remove $a$. || A1
 >> $a = 0.7 - 0.3 = 0.4$ || Substitute $b = 0.3$ into the first equation. || A1
+>> [[bars 0.2 0.4 0.3 0.1 | 1 2 3 4 | xl x | yl P(X = x) | vals]]
 = $a = 0.4$, $b = 0.3$
 ?? near(0.2+0.8+0.9+0.4,2.3)
 (b) [1] Is $X$ discrete or continuous?
@@ -199,6 +212,7 @@ A goalkeeper saves a penalty with probability $0.22$. There are $9$ penalties, a
 # Method 2: Calculator distribution
 >> $X \sim B(9, 0.22)$, Bpd with $x = 2$, $n = 9$, $p = 0.22$ || Write the distribution, then use Bpd for an exact number. || M1
 >> $P(X = 2) = 0.306$ || Read the value of $p$. || A1
+>> [[bars 0.1069 0.2713 0.3061 0.2014 0.0852 0.0240 0.0045 0.0005 0.0000 | 0 1 2 3 4 5 6 7 8 | xl number of saves | yl probability | hl 3]]
 = $0.306$
 ?? near(bpdf(9,0.22,2),0.306)
 (b) [2] Find the probability that the **only** saves are the first and the last penalty.
@@ -216,6 +230,7 @@ $6\%$ of the tiles from a factory are chipped. A box has $25$ tiles. A box is re
 (b) [2] Find the probability that a box is returned.
 >> $P(X > 3) = 1 - P(X \le 3) = 1 - 0.940243\ldots$ || Use the complement and Bcd, or enter lower $4$ and upper $25$. || M1
 >> $= 0.0598 \; (0.0597567\ldots)$ || Subtract. || A1
+>> [[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]] || The darker bars show more than 3 chipped tiles.
 = $0.0598$
 ?? near(1-bcdf(25,0.06,3),0.0598)
 @@frq 11 | On-level | Reaction times
@@ -223,16 +238,19 @@ Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.
 (a) [2] Find the probability that a time is between $0.25$ s and $0.35$ s.
 >> $X \sim N(0.28, 0.04^2)$, $\; P(0.25 < X < 0.35)$ || Write the distribution and the probability. || M1
 >> $= 0.733 \; (0.733313\ldots)$ || Use Ncd with lower $0.25$, upper $0.35$, $\sigma = 0.04$ and $\mu = 0.28$. || A1
+>> [[normal 0.28 0.04 | 0.25 0.35 | in 0.733 | xl time (s)]]
 = $0.733$
 ?? near(ncdf(0.25,0.35,0.28,0.04),0.733)
 (b) [2] Of $300$ people, about how many have a time under $0.22$ s?
 >> $P(X < 0.22) = 0.0668 \; (0.0668072\ldots)$ || Use Ncd with lower $-10^{99}$ and upper $0.22$. || M1
 >> $300 \times 0.0668072\ldots = 20.0$, so about $20$ people || Multiply the number of people by the probability. || A1
+>> [[normal 0.28 0.04 | -oo 0.22 | in 0.0668 | xl time (s)]]
 = About $20$
 ?? near(ncdf(-oo,0.22,0.28,0.04),0.0668) and round(300*float(ncdf(-oo,0.22,0.28,0.04)))==20
 @@frq 12 | On-level | Set the limit
 The life of a phone battery is normal with standard deviation $1.6$ hours. $97\%$ of batteries last at least $15$ hours.
 (a) [3] Find the mean battery life.
+>> [[normal 18 1.6 | 15 oo | mean μ | in 97% | xl battery life (hours)]]
 >> $P(X < 15) = 1 - 0.97 = 0.03$, so $z = -1.88079\ldots$ || Find the left area, then use InvN with $\sigma = 1$ and $\mu = 0$. || M1
 >> $z = \dfrac{x - \mu}{\sigma}$, so $\dfrac{15 - \mu}{1.6} = -1.88079\ldots$ || Substitute $x = 15$ and $\sigma = 1.6$. || M1
 >> $\mu = 15 + 1.6(1.88079\ldots) = 18.0 \; (18.0092\ldots)$ hours || Multiply by $1.6$, then solve for $\mu$. || A1
@@ -241,6 +259,7 @@ The life of a phone battery is normal with standard deviation $1.6$ hours. $97\%
 (b) [2] Find the life that only $10\%$ of batteries reach.
 >> $P(X > k) = 0.10$, so $P(X < k) = 0.90$ || Only $10\%$ last longer than $k$, so find the area on the left. || M1
 >> $k = 20.1 \; (20.0597\ldots)$ hours || Use InvN with area $0.9$, $\sigma = 1.6$ and the unrounded mean. || A1
+>> [[normal 18 1.6 | 20.1 oo | in 10% | xl battery life (hours)]]
 = $20.1$ hours
 ?? near(invn(0.9,15-1.6*float(invn(0.03,0,1)),1.6),20.1)
 @@frq 4,5,6 | Multistage | A school survey
@@ -249,6 +268,7 @@ In a survey of $150$ students, $66$ study in the library ($L$), $90$ study with 
 >> $n(L \cup M) = 150 - 30 = 120$ || Remove those who do neither. || M1
 >> $n(L \cap M) = 66 + 90 - 120 = 36$ || Use $n(L \cup M) = n(L) + n(M) - n(L \cap M)$. || A1
 >> $L$ only: $66 - 36 = 30$, $\; M$ only: $90 - 36 = 54$ || Subtract the overlap from each circle. || A1
+>> [[venn L M | 30 | 36 | 54 | 30]]
 = $L$ only $30$, both $36$, $M$ only $54$, neither $30$
 ?? 30+36+54+30==150
 (b) [2] Find $P(M \mid L)$.
@@ -294,11 +314,13 @@ A club has $7$ girls and $5$ boys.
 >> G B G B or B G B G: $\; 2$ patterns || Either a girl or a boy can be first. || M1
 >> $2! \times 2! = 4$ || In each pattern, arrange the two girls and then the two boys. || M1
 >> $2 \times 4 = 8$ || Multiply. || A1
+>> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]] || One of the two patterns. The other starts with a boy.
 = $8$
 ?? 2*2*2==8
 @@frq 7,9,10 | Multistage | Two suppliers
 A shop buys $65\%$ of its light bulbs from supplier A and $35\%$ from supplier B. Of the bulbs, $3\%$ from A and $8\%$ from B are faulty.
 (a) [2] Find the probability that a random bulb is faulty.
+>> [[tree A 0.65 > F 0.03, F' 0.97 | B 0.35 > F 0.08, F' 0.92]] || F means faulty.
 >> $P(F) = P(A)P(F \mid A) + P(B)P(F \mid B) = 0.65(0.03) + 0.35(0.08)$ || Add the two paths that end in "faulty". || M1
 >> $= 0.0195 + 0.028 = 0.0475$ || Multiply, then add. || A1
 = $0.0475$
@@ -332,11 +354,13 @@ The diameter of an orange is normal with mean $7.4$ cm and standard deviation $0
 (b) [2] Find the probability that an orange is small.
 >> $X \sim N(7.4, 0.5^2)$, $\; P(X < 6.6)$ || Write the distribution and the probability. || M1
 >> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd with lower $-10^{99}$, upper $6.6$, $\sigma = 0.5$ and $\mu = 7.4$. || A1
+>> [[normal 7.4 0.5 | -oo 6.6 | in 0.0548 | xl diameter (cm)]]
 = $0.0548$
 ?? near(ncdf(-oo,6.6,7.4,0.5),0.0548)
 (c) [2] The largest $15\%$ of oranges are "extra large". Find the least diameter of an extra large orange.
 >> $P(X > d) = 0.15$, so $P(X < d) = 0.85$ || The largest $15\%$ is on the right, so find the area on the left. || M1
 >> $d = 7.92 \; (7.91821\ldots)$ cm || Use InvN with area $0.85$, $\sigma = 0.5$ and $\mu = 7.4$. || A1
+>> [[normal 7.4 0.5 | 7.92 oo | in 15% | xl diameter (cm)]]
 = $7.92$ cm
 ?? near(invn(0.85,7.4,0.5),7.92)
 (d) [3] A bag has $12$ random oranges. Find the probability that at least $3$ are extra large.

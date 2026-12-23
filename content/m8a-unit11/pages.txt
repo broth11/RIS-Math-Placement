@@ -6,6 +6,7 @@ $y$ varies inversely with $x$ when
 - $y = kx$ :: That is direct variation.
 - $y = x + k$ :: That is a shift.
 - $y = kx^2$ :: That varies with the square.
+>> [[plot 0 10 0 10 | rat 8,0,0 | fd x]] || The solid curve shows inverse variation. The dashed line shows direct variation.
 >> $xy = k$ || Recall the inverse form.
 @@mcq Key idea
 If $y$ varies directly with $x$ and $y = -28$ when $x = 4$, then
@@ -21,12 +22,14 @@ A student says $y = 2x + 3$ is direct variation. What is wrong?
 - The slope should be $1$ :: Any $k$ is allowed.
 - It is inverse variation :: $x$ is not in the denominator.
 - Nothing is wrong :: The ratio $\tfrac{y}{x}$ is not constant.
+>> [[plot -4 5 -4 9 | grid | line 2,3 | pt 0,3 se (0, 3)]] || The line crosses the y-axis at 3, not at the origin.
 >> $y(1)/1 = 5$ but $y(3)/3 = 3$ || Check the ratio.
 ?? R(5,1)!=R(9,3)
 @@frq Basic | Find k
 (a) [2] $y$ varies directly with $x$, and $y = 12$ when $x = 4$. Write the equation.
 >> $k = 3$ || Divide $12$ by $4$. || M1
 >> $y = 3x$ || Write the equation. || A1
+>> [[plot -1 6 -2 16 | line 3,0 | pt 4,12 nw (4, 12)]]
 = $y = 3x$
 ?? 3*4==12
 @@frq On-level | Inverse
@@ -38,6 +41,7 @@ $y$ varies inversely with $x$, and $y = \dfrac32$ when $x = 6$.
 ?? 6*R(3,2)==9
 (b) [1] Find $y$ when $x = 12$.
 >> $y = \dfrac34$ || Divide $9$ by $12$. || A1
+>> [[plot 0 14 0 5 | fn 9/x ; 1.5 14 | pt 6,1.5 ne (6, 1½) | pt 12,0.75 n (12, ¾)]]
 = $\tfrac34$
 ?? R(9,12)==R(3,4)
 @@frq Advanced | Which variation
@@ -45,11 +49,13 @@ $y$ varies inversely with $x$, and $y = \dfrac32$ when $x = 6$.
 >> $\dfrac{90}{5} = 18$ and $\dfrac{144}{8} = 18$ || Check the ratio $\tfrac{y}{x}$. || M1
 >> Direct || The ratio is constant. || R1
 >> $y = 18x$ || Write with the constant $18$. || A1
+>> [[plot 0 10 0 180 | line 18,0 | pt 5,90 nw (5, 90) | pt 8,144 nw (8, 144) | xl notebooks | yl cost (baht)]]
 = Direct, $y = 18x$
 ?? R(90,5)==R(144,8)==18
 (b) [2] A job takes $6$ workers $8$ days. How long would $4$ workers take at the same rate?
 >> Workers times days is constant: $48$ || Inverse variation. || M1
 >> $12$ days || Divide $48$ by $4$. || A1
+>> [[plot 0 12 0 30 | fn 48/x ; 1.6 12 | pt 6,8 ne (6, 8) | pt 4,12 ne (4, 12) | xl workers | yl days]]
 = $12$ days
 ?? 6*8==4*12
 
@@ -61,6 +67,7 @@ The vertical asymptote of $y = \dfrac{1}{x}$ is
 - $y = 0$ :: That is the horizontal asymptote.
 - $x = 1$ :: $y = 1$ there.
 - there is none :: The graph approaches the $y$-axis.
+>> [[plot -6 6 -4.5 4.5 | grid | rat 1,0,0]] || The curve gets closer and closer to the y-axis, x = 0.
 >> The denominator is $0$ at $x = 0$ || Find where the function is undefined.
 @@mcq Key idea
 How does $y = \dfrac{1}{x + 6}$ compare with $y = \dfrac1x$?
@@ -68,6 +75,7 @@ How does $y = \dfrac{1}{x + 6}$ compare with $y = \dfrac1x$?
 - It moves $6$ units right :: The inside adds, which moves left.
 - It moves $6$ units up :: Then the form is $\tfrac1x + 6$.
 - It is steeper :: The shape is unchanged.
+>> [[plot -10 4 -4.5 4.5 | grid | rat 1,-6,0]] || The vertical asymptote has moved to x = −6.
 >> $x + 6 = 0$ at $x = -6$ || Find the new asymptote.
 ?? -6+6==0
 @@mcq Common mistake
@@ -76,12 +84,14 @@ A student says $y = -\dfrac1x + 6$ has horizontal asymptote $y = 0$. What is tru
 - There is no asymptote :: The graph levels off.
 - It is $y = -6$ :: The shift is up.
 - Nothing is wrong :: As $x$ grows, $y$ approaches $6$.
+>> [[plot -7 7 -2 13 | rat -1,0,6 | tag 5,6 s y = 6]]
 >> $-\dfrac1x \to 0$, so $y \to 6$ || Think about large $x$.
 @@frq Basic | Values
 Let $y = \dfrac{1}{x}$.
 (a) [2] Find $y$ at $x = 2$ and $x = -4$.
 >> $\dfrac12$ || Take the reciprocal. || A1
 >> $-\dfrac14$ || Take the reciprocal and keep the sign. || A1
+>> [[plot -6 6 -3 3 | grid | rat 1,0,0 | pt 2,0.5 ne (2, ½) | pt -4,-0.25 s (−4, −¼)]]
 = $\tfrac12$, $-\tfrac14$
 ?? R(1,2)==R(1,2) and R(1,-4)==R(-1,4)
 (b) [1] For which $x$ is there no value?
@@ -94,6 +104,7 @@ Let $y = \dfrac{1}{x - 3} + 2$.
 >> Vertical $x = 3$ || The denominator is zero there. || A1
 >> Horizontal $y = 2$ || The fraction tends to $0$. || A1
 >> Domain: all $x \ne 3$ || Leave out the bad value. || A1
+>> [[plot -3 9 -3 7 | grid | rat 1,3,2 | tag 3,-2 e x = 3 | tag 7.5,2 s y = 2]]
 = $x = 3$, $y = 2$, $x \ne 3$
 ?? R(1,4-3)+2==3
 @@frq Advanced | Intercepts
@@ -102,6 +113,7 @@ Let $y = -\dfrac{3}{x} + 6$.
 >> $-\dfrac3x + 6 = 0$, so $x = \dfrac12$ || Set $y = 0$. || M1
 >> Stretched by $3$ and reflected || Read the factor $-3$. || A1
 >> Shifted up $6$ || Read the $+6$. || A1
+>> [[plot -6 6 -4 14 | rat -3,0,6 | pt 0.5,0 ne (½, 0)]]
 = $x = \tfrac12$
 ?? -R(3,1)/R(1,2)+6==0
 (b) [2] Why is there no $y$-intercept?
@@ -133,6 +145,7 @@ A student says $f(x) = x^2$ has inverse $\sqrt{x}$ for all real $x$. What is wro
 - The inverse is $-\sqrt{x}$ :: That fails for positive inputs.
 - There is never an inverse :: A restriction gives one.
 - Nothing is wrong :: Both $2$ and $-2$ give $4$.
+>> [[plot -4 6 -1 9 | fn x^2 ; 0 6 | fd x^2 ; -4 0 | root 1,0,0]] || Only the right half of the parabola (solid) is undone by √x. The dashed half would give two inputs for one output.
 >> $f(-2) = 4 = f(2)$ || Look for two inputs with one output.
 ?? (-2)**2==2**2
 @@frq Basic | Undo
@@ -146,6 +159,7 @@ A student says $f(x) = x^2$ has inverse $\sqrt{x}$ for all real $x$. What is wro
 >> $x = -3y + 12$ || Swap $x$ and $y$. || M1
 >> $-3y = x - 12$ || Subtract $12$. || M1
 >> $f^{-1}(x) = -\dfrac13 x + 4$ || Divide by $-3$. || A1
+>> [[plot -6 14 -3 13 | grid | line -3,12 | dash -0.3333,4 | fd x | pt 3,3 n (3, 3)]] || The inverse is the reflection of f in the line y = x.
 = $-\tfrac13 x + 4$
 ?? expand(-R(1,3)*(-3*x+12)+4)==x
 (b) [1] Find $f^{-1}(0)$.
@@ -158,6 +172,7 @@ Let $f(x) = x^2 - 9$ with $x \ge 0$.
 >> $x = y^2 - 9$ with $y \ge 0$ || Swap $x$ and $y$. || M1
 >> $f^{-1}(x) = \sqrt{x + 9}$ || Take the positive root. || A1
 >> Domain $x \ge -9$ || The root needs $x + 9 \ge 0$. || R1
+>> [[plot -12 12 -10 8 | grid | fn x^2-9 ; 0 6 | root 1,-9,0 | fd x]] || f with x ≥ 0 and its inverse are reflections in the dashed line y = x.
 = $\sqrt{x+9}$, $x \ge -9$
 ?? sqrt((4**2-9)+9)==4
 (b) [2] Show $f(f^{-1}(x)) = x$.
@@ -381,6 +396,7 @@ A student solves $\dfrac{x}{x - 1} = \dfrac{1}{x - 1}$ and writes $x = 1$. What 
 - $x = -1$ is the solution :: $\tfrac{-1}{-2} \ne \tfrac{1}{-2}$.
 - Every $x$ works :: Only the excluded value satisfies the numerators.
 - Nothing is wrong :: The equation is undefined there.
+>> [[plot -4 6 -5 5 | grid | rat 1,1,0]] || The graph of y = 1/(x − 1) has no point at x = 1.
 >> $x - 1 = 0$ at $x = 1$ || Test the denominator.
 ?? 1-1==0
 @@frq Basic | Cross multiply

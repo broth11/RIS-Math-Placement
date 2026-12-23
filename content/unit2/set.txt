@@ -13,6 +13,7 @@ The graph of $y = x(x - 6)$ crosses the $x$-axis at which points?
 - $x = 6$ only :: The factor $x$ gives $x = 0$.
 - $x = 0$ and $x = -6$ :: $x - 6 = 0$ gives $+6$.
 - $x = 3$ :: That is halfway between them, where the lowest point is.
+>> [[plot -2 8 -11 8 | fn x^2-6x | pt 0,0 sw | pt 6,0 se 6]]
 >> $x(x - 6) = 0$ || On the $x$-axis, $y = 0$.
 >> $x = 0$ or $x - 6 = 0$ || Set each factor equal to zero, including the $x$ in front.
 >> $x = 0$ or $x = 6$ || Solve each equation.
@@ -30,6 +31,7 @@ Which method is quickest for $(x - 7)^2 = 12$?
 - Expand, then factor :: The result does not factor with integers.
 - Cross multiply :: There is no proportion.
 - Divide by $x$ :: That loses structure and does not isolate $x$.
+>> [[plot 0 14 -3 20 | fn (x-7)^2 | dash 0,12 | pt 3.536,12 sw | pt 10.464,12 se]] || The solutions are the same distance on each side of 7.
 >> $x - 7 = \pm\sqrt{12}$ || The square is already alone, so take both square roots.
 >> $x - 7 = \pm 2\sqrt{3}$ || $\sqrt{12} = \sqrt{4 \times 3} = 2\sqrt{3}$.
 >> $x = 7 \pm 2\sqrt{3}$ || Add $7$ to both sides.
@@ -39,6 +41,7 @@ A quadratic equation has a discriminant of $-16$. What are its solutions like?
 - Two real numbers :: That needs a positive discriminant.
 - One real number :: That needs zero.
 - Two real numbers, one negative :: There are no real solutions at all.
+>> [[plot -1 5 -2 12 | fn (x-2)^2+4]] || An example, x² − 4x + 8, has the discriminant −16. Its graph never meets the x-axis.
 >> $x = \dfrac{-b \pm \sqrt{-16}}{2a} = \dfrac{-b \pm 4i}{2a}$ || Put the discriminant into the formula, with $\sqrt{-16} = 4i$.
 >> $p + qi$ and $p - qi$ || The $\pm$ changes only the imaginary part, so the solutions are conjugates.
 @@mcq 11 | Common mistake
@@ -56,6 +59,7 @@ Solving $\sqrt{x + 6} = x$ by squaring gives $x = 3$ and $x = -2$. Which is corr
 - Only $x = -2$ :: $x = -2$ fails the check.
 - Both :: The check removes one.
 - Neither :: $x = 3$ works.
+>> [[plot -7 6 -4 6 | grid | fn sqrt(x+6) ; -6 6 | dash 1,0 | pt 3,3 se (3, 3) | open -2,-2]] || The graphs meet only at x = 3.
 >> $x = 3$: $\; \sqrt{3 + 6} = \sqrt{9} = 3$ || Check in the original equation. The sides are equal, so keep it.
 >> $x = -2$: $\; \sqrt{-2 + 6} = \sqrt{4} = 2 \ne -2$ || The sides are different, so reject it.
 @@mcq 14,15 | Definition
@@ -96,6 +100,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $x(x^2 + 2x + 4) - 2(x^2 + 2x + 4)$ || Multiply the second bracket by each term of the first. || M1
 >> $x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$ || Write all six products. || A1
 >> $x^3 - 8$ || Combine like terms. The $x^2$ and $x$ terms cancel. || A1
+>> [[area x² 2x 4 | x −2 | x³ 2x² 4x ; −2x² −4x −8]] || The middle parts cancel in pairs.
 = $x^3 - 8$
 @@frq 3 | On-level | Solve with a common factor
 (a) [3] Solve $3x^2 = 24x$.
@@ -103,6 +108,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $3x(x - 8) = 0$ || Take out the GCF, $3x$. || A1
 >> $x = 0$ or $x = 8$ || Set each factor equal to zero. || A1
 !> Dividing both sides by $x$ loses the solution $x = 0$.
+>> [[plot -3 10 -30 230 | fn 3x^2 | dash 24,0 | pt 0,0 s x = 0 | pt 8,192 w x = 8]]
 = $x = 0$ or $x = 8$
 @@frq 4 | On-level | Solve by factoring
 (a) [3] Solve $x^2 - 2x - 35 = 0$.
@@ -114,6 +120,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $x^2 - 2x + 1 = 35 + 1$ || Add $35$, then add $(-1)^2 = 1$ to both sides. || M1
 >> $(x - 1)^2 = 36$ || Write the left side as a square. || A1
 >> $x - 1 = \pm 6$, so $x = 7$ or $x = -5$ || Take both square roots, then add $1$. || A1
+>> [[plot -8 10 -40 25 | fn x^2-2x-35 | pt -5,0 sw −5 | pt 7,0 se 7]]
 = $x = 7$ or $x = -5$
 @@frq 5 | On-level | Split the middle term
 (a) [4] Solve $3x^2 + 10x - 8 = 0$.
@@ -127,6 +134,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $x = \dfrac{-10 \pm \sqrt{196}}{6}$ || $100 + 96 = 196$. || A1
 >> $x = \dfrac{-10 \pm 14}{6}$ || $\sqrt{196} = 14$. || A1
 >> $x = \tfrac{4}{6} = \tfrac{2}{3}$ or $x = \tfrac{-24}{6} = -4$ || Use $+$ and then $-$. || A1
+>> [[plot -6 3 -18 12 | fn 3x^2+10x-8 | pt -4,0 sw −4 | pt 0.667,0 se 2/3]]
 = $x = -4$ or $x = \tfrac{2}{3}$
 @@frq 6 | Basic | Square patterns
 (a) [2] Factor $81 - 4x^2$.
@@ -136,6 +144,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 (b) [2] Factor $x^2 - 18x + 81$.
 >> $81 = 9^2$ and $2(x)(9) = 18x$ || The last term is a square, and the middle term has the size $2ab$. So the pattern fits. || M1
 >> $(x - 9)^2$ || Use $a^2 - 2ab + b^2 = (a - b)^2$. || A1
+>> [[area x −9 | x −9 | x² −9x ; −9x 81]]
 = $(x - 9)^2$
 @@frq 7 | On-level | Factor completely
 (a) [4] Factor $4x^3 - 4x^2 - 24x$ completely.
@@ -152,6 +161,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 = $x = 6$ or $x = -2$
 @@frq 9 | On-level | Complete the square
 (a) [4] Solve $x^2 + 10x + 7 = 0$ by completing the square.
+>> [[area x 5 | x 5 | x² 5x ; 5x 25]] || x² + 10x needs 25 more to be a complete square.
 >> $x^2 + 10x + 25 = -7 + 25$ || Subtract $7$. Half of $10$ is $5$, and $5^2 = 25$, so add $25$ to both sides. || M1
 >> $(x + 5)^2 = 18$ || Write the left side as a square. || A1
 >> $x + 5 = \pm\sqrt{18} = \pm 3\sqrt{2}$ || Take both square roots, with $18 = 9 \times 2$. || M1
@@ -163,6 +173,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $x = \dfrac{-3 \pm \sqrt{3^2 - 4(2)(-1)}}{2(2)}$ || Substitute $a = 2$, $b = 3$ and $c = -1$. || A1
 >> $x = \dfrac{-3 \pm \sqrt{9 + 8}}{4}$ || $-4(2)(-1) = +8$. || A1
 >> $x = \dfrac{-3 \pm \sqrt{17}}{4}$ || $17$ has no square factor, so stop here. || A1
+>> [[plot -4 2 -4 8 | fn 2x^2+3x-1 | pt -1.781,0 sw −1.78 | pt 0.281,0 se 0.281]]
 = $x = \dfrac{-3 \pm \sqrt{17}}{4}$
 @@frq 11 | On-level | Complex arithmetic
 (a) [3] Simplify $(2 - 3i)(5 + i)$.
@@ -182,6 +193,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $(x - 1)^2 = -9$ || Write the left side as a square. || A1
 >> $x - 1 = \pm 3i$ || Take both square roots, with $\sqrt{-9} = 3i$. || A1
 >> $x = 1 \pm 3i$ || Add $1$ to both sides. || A1
+>> [[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]] || The graph does not meet the x-axis.
 = $x = 1 \pm 3i$
 @@frq 13 | Advanced | Root equation
 (a) [4] Solve $\sqrt{3x + 10} = x + 2$.
@@ -189,6 +201,7 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 >> $x^2 + x - 6 = 0$, so $(x + 3)(x - 2) = 0$ || Make one side zero. Two numbers with product $-6$ and sum $1$ are $3$ and $-2$. || A1
 >> $x = 2$: $\; \sqrt{16} = 4$ and $2 + 2 = 4$ || Check in the original equation. The sides are equal, so keep $x = 2$. || A1
 >> $x = -3$: $\; \sqrt{1} = 1$ but $-3 + 2 = -1$ || Check. The sides are different, so $x = -3$ is extraneous. || R1
+>> [[plot -5 6 -5 7 | grid | fn sqrt(3x+10) ; -3.333 6 | dash 1,2 | pt 2,4 se (2, 4) | open -3,-1]] || The graphs meet only at x = 2.
 = $x = 2$
 @@frq 14 | On-level | Exponent rules
 (a) [3] Simplify $\dfrac{(4a^{3}b^{-2})^2}{8a^{-1}b}$ with positive exponents.
@@ -211,6 +224,9 @@ Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 = $x = 5$
 @@frq 2,4,10 | Multistage | A garden path
 A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way around it.
+
+[[geo auto 270 190 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | side 2,8 10,8 8 m | side 10,8 10,2 6 m | name 6,4.4 garden | seg 6,0 6,2 | tag 6,1 e x]]
+
 (a) [2] Write an expression for the total area of the garden and path.
 >> Length $8 + x + x$, width $6 + x + x$ || The path adds $x$ at both ends of each side. || M1
 >> $(8 + 2x)(6 + 2x)$ || Area is length times width. || A1
@@ -230,15 +246,20 @@ A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way a
 = $44$ m
 @@frq 3,9,10 | Multistage | A fountain
 Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distance $x$ meters.
+
+[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | xl distance x (m) | yl height h (m) | noxt | noyt]]
+
 (a) [2] At what distance does the water land?
 >> $-x^2 + 4x + 5 = 0$, so $-(x^2 - 4x - 5) = -(x - 5)(x + 1) = 0$ || The water lands where $h = 0$. Take out $-1$, then factor. || M1
 >> $x = 5$ m || Reject $x = -1$, because it is behind the fountain. || A1
+>> [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 5,0 ne 5 | xl distance x (m) | yl height h (m)]]
 = $5$ m
 (b) [3] Complete the square to find the greatest height.
 >> $h = -(x^2 - 4x) + 5$ || Take $-1$ out of the first two terms. || M1
 >> $h = -(x^2 - 4x + 4 - 4) + 5 = -(x - 2)^2 + 9$ || Add and subtract $(-2)^2 = 4$ inside. The $-4$ becomes $+4$ outside. || A1
 >> $9$ m || $-(x - 2)^2$ is never positive, so $h$ is greatest when $x = 2$. || A1
 !> Check with $x = -\tfrac{b}{2a} = -\tfrac{4}{2(-1)} = 2$ and $h = -4 + 8 + 5 = 9$.
+>> [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 2,9 n (2, 9) | xl distance x (m) | yl height h (m)]]
 = $9$ m
 (c) [3] A sign is $8$ m high. At which distances is the water exactly at $8$ m?
 # Method 1: Factor
@@ -249,6 +270,7 @@ Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distan
 >> $-(x - 2)^2 + 9 = 8$ || Use the form from part (b). || M1
 >> $(x - 2)^2 = 1$, so $x - 2 = \pm 1$ || Subtract $9$, multiply by $-1$, then take both square roots. || A1
 >> $x = 3$ m and $x = 1$ m || Add $2$ in each case. || A1
+>> [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | ha 8 | pt 1,8 nw 1 | pt 3,8 ne 3 | xl distance x (m) | yl height h (m)]]
 = At $1$ m and $3$ m
 (d) [2] Can the water ever reach $10$ m? Explain using your answer to (b).
 >> The greatest height is $9$ m || Use the result of part (b). || M1
@@ -264,15 +286,18 @@ Consider $x^2 - 4x + k = 0$.
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{4 \pm \sqrt{(-4)^2 - 4(1)(8)}}{2(1)}$ || Write the formula. Substitute $a = 1$, $b = -4$ and $c = 8$. || M1
 >> $x = \dfrac{4 \pm \sqrt{-16}}{2} = \dfrac{4 \pm 4i}{2}$ || $16 - 32 = -16$, and $\sqrt{-16} = 4i$. || A1
 >> $x = 2 \pm 2i$ || Divide both terms by $2$. || A1
+>> [[plot -2 6 -2 14 | fn x^2-4x+8 | pt 2,4 s (2, 4)]] || With k = 8 the graph does not meet the x-axis.
 = $x = 2 \pm 2i$
 (c) [2] For which values of $k$ are the solutions not real?
 >> $b^2 - 4ac = (-4)^2 - 4(1)(k) < 0$ || The solutions are not real when the discriminant is negative. || M1
 >> $16 < 4k$, so $k > 4$ || Add $4k$ to both sides, then divide by $4$. || A1
+>> [[plot -2 6 -3 12 | fn x^2-4x+7 | fn x^2-4x+4 | fn x^2-4x+2]] || From top to bottom, k = 7, k = 4 and k = 2. The graph touches the x-axis when k = 4.
 = $k > 4$
 (d) [3] Solve $\sqrt{x} = x - 6$.
 >> $x = (x - 6)^2 = x^2 - 12x + 36$ || Square both sides. Remember the middle term. || M1
 >> $x^2 - 13x + 36 = 0$, so $(x - 9)(x - 4) = 0$ || Make one side zero. Two numbers with product $36$ and sum $-13$ are $-9$ and $-4$. || A1
 >> $x = 9$: $\; \sqrt{9} = 3 = 9 - 6$. $\quad x = 4$: $\; \sqrt{4} = 2$ but $4 - 6 = -2$ || Check both. Keep $x = 9$ and reject $x = 4$. || A1
+>> [[plot -1 13 -7 7 | grid | fn sqrt(x) | dash 1,-6 | pt 9,3 se (9, 3) | open 4,-2]] || The other answer, x = 4, is extraneous.
 = $x = 9$
 @@frq 14,15,16 | Multistage | A growing colony
 A colony of bacteria has $N = 50 \cdot 2^{t/3}$ cells after $t$ hours.
@@ -284,6 +309,7 @@ A colony of bacteria has $N = 50 \cdot 2^{t/3}$ cells after $t$ hours.
 >> $50 \cdot 2^{t/3} = 1600$, so $2^{t/3} = 32$ || Set $N = 1600$, then divide by $50$. || M1
 >> $2^{t/3} = 2^5$ || Write $32$ as a power of $2$. || M1
 >> $\dfrac{t}{3} = 5$, so $t = 15$ hours || Set the exponents equal, then multiply by $3$. || A1
+>> [[plot 0 18 0 2000 | fn 50*2^(x/3) | ha 1600 | pt 12,800 se (12, 800) | pt 15,1600 nw (15, 1600) | xl time t (h) | yl cells]]
 = After $15$ hours
 (c) [2] Write $2^{t/3}$ with a cube root.
 >> $a^{m/n} = \sqrt[n]{a^m}$ with $a = 2$, $m = t$ and $n = 3$ || The denominator is the root and the numerator is the power. || M1
@@ -293,4 +319,5 @@ A colony of bacteria has $N = 50 \cdot 2^{t/3}$ cells after $t$ hours.
 >> $50 \cdot 2^{t/3} = 200 \cdot 2^{t/6}$ || Set the two models equal. || M1
 >> $2^{t/3} = 4 \cdot 2^{t/6} = 2^{2 + t/6}$ || Divide by $50$, write $4$ as $2^2$, then add the exponents. || A1
 >> $\dfrac{t}{3} = 2 + \dfrac{t}{6}$, so $2t = 12 + t$ and $t = 12$ hours || Set the exponents equal, then multiply every term by $6$. || A1
+>> [[plot 0 16 0 1400 | fn 50*2^(x/3) | fd 200*2^(x/6) | pt 12,800 nw (12, 800) | xl time t (h) | yl cells]]
 = After $12$ hours

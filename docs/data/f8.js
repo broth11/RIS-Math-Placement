@@ -43,6 +43,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -1 9 | fn x^2 | pt 0,0 se (0, 0)]]",
+       "c": ""
+      },
+      {
        "w": "Vertex $(0,0)$, axis $x = 0$",
        "r": "Recall the basic parabola."
       }
@@ -77,6 +81,10 @@ window.UNITS.f8={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 4 -9 9 | fn -3x^2 | fd x^2]]",
+       "c": "The dashed curve is y = x²."
+      },
       {
        "w": "$|a| > 1$: narrower; $a < 0$: down",
        "r": "Look at the size and sign of $a$."
@@ -113,6 +121,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -1 9 | fn 1/3*x^2 | fd x^2]]",
+       "c": "The solid curve, y = ⅓x², is wider than the dashed curve, y = x²."
+      },
+      {
        "w": "$\\dfrac13 (3)^2 = 3 < 9$",
        "r": "Compare the values at one $x$."
       }
@@ -140,6 +152,10 @@ window.UNITS.f8={
          "w": "$2, 8$",
          "r": "Use the symmetry.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -1 10 | fn 2x^2 | dots -2,8 -1,2 0,0 1,2 2,8]]",
+         "c": ""
         }
        ],
        "ans": "$8, 2, 0, 2, 8$"
@@ -232,6 +248,10 @@ window.UNITS.f8={
          "w": "Wider, since $|a| < 1$",
          "r": "Compare the size of $a$ with $1$.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 5 -9 6 | fn -2/3*x^2 | fd x^2 | pt -3,-6 w (−3, −6)]]",
+         "c": "The dashed curve is y = x²."
         }
        ],
        "ans": "$a = -\\tfrac23$"
@@ -277,7 +297,7 @@ window.UNITS.f8={
      "id": "f8-p2-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "A parabola with vertex $(0, 0)$ and focus $(0, p)$ has equation",
+     "stem": "A parabola with vertex $(0, 0)$ and focus $(0, p)$ has equation\n\n[[plot -6 6 -3 6 | noxt | noyt | fn x^2/8 | pt 0,2 ne focus (0, p) | tag 0,0 se vertex]]",
      "opts": [
       {
        "t": "$y = 4p x^2$",
@@ -337,6 +357,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -8 8 -3 9 | fn x^2/8 | pt 0,2 ne (0, 2)]]",
+       "c": "The focus is inside the curve, 2 units above the vertex."
+      },
+      {
        "w": "$4p = 8$, so $p = 2$",
        "r": "Match the formula."
       }
@@ -372,6 +396,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -1 8 | fn x^2/4 | fd x^2/12 | pt 0,1 e | pt 0,3 e]]",
+       "c": "The solid curve has focus (0, 1). The dashed curve has focus (0, 3) and is wider."
+      },
+      {
        "w": "Larger $p$ means smaller $a$",
        "r": "Link $p$ and $a$."
       }
@@ -399,6 +427,10 @@ window.UNITS.f8={
          "w": "$y = \\dfrac{1}{24} x^2$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -14 14 -3 11 | fn x^2/24 | pt 0,6 ne (0, 6)]]",
+         "c": ""
         }
        ],
        "ans": "$y = \\tfrac{1}{24}x^2$"
@@ -432,6 +464,10 @@ window.UNITS.f8={
          "w": "Focus $\\left(0, \\dfrac35\\right)$",
          "r": "Divide by $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -1 5 | fn 5/12*x^2 | pt 0,0.6 ne (0, ⅗)]]",
+         "c": ""
         }
        ],
        "ans": "$(0, \\tfrac35)$"
@@ -444,7 +480,7 @@ window.UNITS.f8={
      "type": "frq",
      "level": "Advanced",
      "title": "A solar cooker",
-     "stem": "A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at the focus, $25$ cm above the vertex.",
+     "stem": "A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at the focus, $25$ cm above the vertex.\n\n[[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot (0, 25) | xl x (cm) | yl y (cm)]]",
      "parts": [
       {
        "label": "a",
@@ -483,6 +519,10 @@ window.UNITS.f8={
          "w": "$16$ cm",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, 16) | xl x (cm) | yl y (cm)]]",
+         "c": "The edge of the bowl is 40 cm from the axis."
         }
        ],
        "ans": "$16$ cm"
@@ -535,6 +575,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -8 6 | fn x^2-7 | fd x^2 | arr 0,0 0,-6.6]]",
+       "c": "Every point of the dashed curve y = x² moves down 7."
+      },
+      {
        "w": "$c = -7$ moves the graph down",
        "r": "Look at the constant."
       }
@@ -569,6 +613,10 @@ window.UNITS.f8={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 -10 6 | fn x^2-9 | pt -3,0 ne (−3, 0) | pt 3,0 nw (3, 0)]]",
+       "c": ""
+      },
       {
        "w": "$x^2 - 9 = 0$",
        "r": "Set the output to zero."
@@ -605,6 +653,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -8 3 | fn -x^2-1 | tag 0.1,-1 n (0, −1)]]",
+       "c": ""
+      },
+      {
        "w": "$-x^2 - 1 \\le -1$",
        "r": "Find the largest value."
       }
@@ -632,6 +684,10 @@ window.UNITS.f8={
          "w": "$y$-intercept $3$",
          "r": "Set $x = 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -1 11 | fn x^2+3 | pt 0,3 se (0, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(0, 3)$, $3$"
@@ -683,6 +739,10 @@ window.UNITS.f8={
          "w": "$y \\le 8$",
          "r": "All outputs are at most $8$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -6 10 | fn -2x^2+8 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0) | pt 0,8 ne (0, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$8$, $y \\le 8$"
@@ -734,6 +794,10 @@ window.UNITS.f8={
          "w": "Negative times and heights have no meaning here",
          "r": "Explain the limits.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 5 0 90 | fn 80-5x^2 ; 0 4 | pt 0,80 ne (0, 80) | pt 4,0 ne (4, 0) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$0 \\le t \\le 4$, $0 \\le h \\le 80$"
@@ -821,6 +885,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -10 3 -2 9 | fn (x+6)^2 | fd x^2 | pt -6,0 sw (−6, 0)]]",
+       "c": "The dashed curve y = x² moves 6 units left."
+      },
+      {
        "w": "$x + 6 = 0$",
        "r": "Set the bracket to zero."
       }
@@ -856,6 +924,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -1 10 -7 5 | fn -(x-5)^2+3 | pt 5,3 n (5, 3)]]",
+       "c": ""
+      },
+      {
        "w": "$-(x-5)^2 \\le 0$",
        "r": "The squared term can only lower $y$."
       }
@@ -883,6 +955,10 @@ window.UNITS.f8={
          "w": "$x = 4$",
          "r": "The axis passes through the vertex.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -8 5 | fn (x-4)^2-7 | va 4 | pt 4,-7 se (4, −7)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, -7)$, $x = 4$"
@@ -916,6 +992,10 @@ window.UNITS.f8={
          "w": "Shift up $5$",
          "r": "Read $+5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 4 -5 9 | fn -2(x+1)^2+5 | fd x^2 | pt -1,5 ne (−1, 5)]]",
+         "c": ""
         }
        ],
        "ans": "Reflect, stretch $2$, left $1$, up $5$"
@@ -985,6 +1065,10 @@ window.UNITS.f8={
          "w": "$(0, 5)$",
          "r": "Write the point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]]",
+         "c": "The two points at y = 5 are the same distance from the axis of symmetry."
         }
        ],
        "ans": "$(0, 5)$"
@@ -1107,6 +1191,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot -3 7 -8 5 | fn x^2-4x-3 | va 2 | pt 2,-7 se (2, −7)]]",
+       "c": ""
+      },
+      {
        "w": "$-\\dfrac{b}{2a} = -\\dfrac{-4}{2(1)} = 2$",
        "r": "Substitute $b$ with its sign."
       }
@@ -1139,6 +1227,10 @@ window.UNITS.f8={
          "w": "Vertex $(3, -4)$",
          "r": "Write the point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -5 8 | fn x^2-6x+5 | va 3 | pt 3,-4 se (3, −4)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3$, $(3, -4)$"
@@ -1172,6 +1264,10 @@ window.UNITS.f8={
          "w": "$(2, 5)$, a maximum",
          "r": "Since $a < 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 6 -5 7 | fn -2x^2+8x-3 | va 2 | pt 2,5 ne (2, 5)]]",
+         "c": ""
         }
        ],
        "ans": "Maximum $(2, 5)$"
@@ -1202,7 +1298,7 @@ window.UNITS.f8={
      "type": "frq",
      "level": "Advanced",
      "title": "A basketball",
-     "stem": "A ball's height in meters after $t$ seconds is $h = -5t^2 + 12t + 2$.",
+     "stem": "A ball's height in meters after $t$ seconds is $h = -5t^2 + 12t + 2$.\n\n[[geo auto 260 130 | seg -2,0 26,0 | bold 0,2 0.9,3.15 1.8,4.2 2.7,5.15 3.6,6 4.5,6.75 5.4,7.4 6.3,7.95 7.2,8.4 8.1,8.75 9,9 9.9,9.15 10.8,9.2 11.7,9.15 12.6,9 13.5,8.75 14.4,8.4 15.3,7.95 16.2,7.4 17.1,6.75 18,6 18.9,5.15 19.8,4.2 20.7,3.15 21.6,2 | seg 0,0 0,2 | dot 0,2 21.6,2 | side 0,2 0,0 2 m | dash 21.6,0 21.6,2 | side 21.6,2 21.6,0 2 m]]",
      "parts": [
       {
        "label": "a",
@@ -1241,6 +1337,10 @@ window.UNITS.f8={
          "w": "$t = 2.4$ s",
          "r": "Factor $t(12 - 5t) = 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 3 0 11 | fn -5x^2+12x+2 ; 0 2.557 | guide 0,2 2.4,2 | pt 1.2,9.2 n (1.2, 9.2) | pt 2.4,2 ne (2.4, 2) | xl time (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$2.4$ s"
@@ -1364,6 +1464,10 @@ window.UNITS.f8={
      ],
      "sol": [
       {
+       "f": "[[plot 0 12 0 1500 | fn 100x | fd x^2 | fn 2^x ; 0 10.6 | tag 10.2,1300 w 2ˣ | tag 11,1000 s 100x | tag 11,130 n x²]]",
+       "c": "The exponential curve is slow at first, then passes the others."
+      },
+      {
        "w": "$2^{20} > 100(20)$ and $20^2$",
        "r": "Test a large value."
       }
@@ -1409,6 +1513,10 @@ window.UNITS.f8={
          "w": "$y = 3x^2$",
          "r": "Check: $3(5)^2 = 75$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 80 | dots 1,3 2,12 3,27 4,48 5,75 | fd 3x^2]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x^2$"
@@ -1442,6 +1550,10 @@ window.UNITS.f8={
          "w": "$d(6) = 90$",
          "r": "Substitute $w = 6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 7 0 100 | dots 1,2.5 2,10 3,22.5 4,40 | fd 2.5x^2 | pt 6,90 w (6, 90) | xl w | yl d]]",
+         "c": ""
         }
        ],
        "ans": "$d = 2.5w^2$, $90$"
@@ -1493,6 +1605,10 @@ window.UNITS.f8={
          "w": "Week $10$",
          "r": "The first week above $1000$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 11 0 2200 | dots 1,1000 2,1000 3,1000 4,1000 5,1000 6,1000 7,1000 8,1000 9,1000 10,1000 11,1000 | open 1,2 2,4 3,8 4,16 5,32 6,64 7,128 8,256 9,512 10,1024 11,2048 | xl week | yl weekly pay (baht)]]",
+         "c": "Offer B (open circles) is first above Offer A (filled) in week 10."
         }
        ],
        "ans": "Week $10$"
@@ -1534,6 +1650,10 @@ window.UNITS.f8={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 4 -6 6 | fn -2x^2+4 | pt 0,4 ne (0, 4)]]",
+     "c": ""
+    },
     {
      "w": "$a < 0$ and $c = 4$",
      "r": "Read the sign and the constant."
@@ -1611,6 +1731,10 @@ window.UNITS.f8={
        "w": "$(0, 5)$",
        "r": "The focus is at height $p$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -14 14 -3 11 | fn x^2/20 | pt 0,5 ne (0, 5)]]",
+       "c": ""
       }
      ],
      "ans": "$(0, 5)$"
@@ -1648,6 +1772,10 @@ window.UNITS.f8={
        "w": "Vertex $(4, -9)$",
        "r": "Write the point.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 9 -10 8 | fn x^2-8x+7 | va 4 | pt 4,-9 se (4, −9)]]",
+       "c": ""
       }
      ],
      "ans": "$x = 4$, $(4, -9)$"

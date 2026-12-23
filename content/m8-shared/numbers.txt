@@ -144,6 +144,8 @@ Evaluate.
 ?? sqrt(R(25,81))==R(5,9)
 @@frq On-level | Use roots
 (a) [2] A square garden has area $196$ m². Find the length of its fence.
+
+[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 196 m²]]
 >> Side $= \sqrt{196} = 14$ m || Take the square root of the area. || M1
 >> Perimeter $= 4 \times 14 = 56$ m || Multiply the side by $4$. || A1
 = $56$ m
@@ -158,6 +160,9 @@ Evaluate.
 @@bank pyth
 @@mcq Definition
 In $a^2 + b^2 = c^2$, which side is $c$?
+
+[[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 b | side 4,3 4,0 a | side 0,0 4,3 c]]
+
 * The hypotenuse :: It is opposite the right angle and is the longest side.
 - The shortest side :: The shortest side is a leg.
 - Either leg :: The legs are $a$ and $b$.
@@ -165,6 +170,9 @@ In $a^2 + b^2 = c^2$, which side is $c$?
 >> $c$ faces the right angle || The hypotenuse is always the longest side.
 @@mcq Key idea
 A right triangle has legs $6$ and $8$. What is the hypotenuse?
+
+[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 ?]]
+
 * $10$ :: $36 + 64 = 100$.
 - $14$ :: The legs are squared before adding.
 - $100$ :: Take the square root at the end.
@@ -174,6 +182,9 @@ A right triangle has legs $6$ and $8$. What is the hypotenuse?
 ?? 36+64==100
 @@mcq Common mistake
 A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?
+
+[[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 ? | side 12,5 12,0 5 | side 0,0 12,5 13]]
+
 * They should subtract: $13^2 - 5^2$ :: The unknown is a leg, not the hypotenuse.
 - They should add $13 + 5$ :: Use the squares.
 - The leg is the longest side :: The hypotenuse is longest.
@@ -182,17 +193,24 @@ A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other 
 ?? 13**2-5**2==144
 @@frq Basic | Find the hypotenuse
 (a) [2] A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.
+
+[[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 ?]]
 >> $c^2 = 9^2 + 12^2 = 225$ || Add the squares of the legs. || M1
 >> $c = 15$ cm || Take the positive square root. || A1
 = $15$ cm
 ?? 81+144==225
 (b) [2] A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.
+
+[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 ? | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]
 >> $b^2 = 17^2 - 8^2 = 225$ || Subtract the known leg squared. || M1
 >> $b = 15$ cm || Take the square root. || A1
 = $15$ cm
 ?? 289-64==225
 @@frq On-level | In a rectangle
 A rectangle is $24$ cm long and $10$ cm wide.
+
+[[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10]]
+
 (a) [2] Find the length of its diagonal.
 >> $d^2 = 24^2 + 10^2 = 676$ || The diagonal is the hypotenuse of a right triangle. || M1
 >> $d = 26$ cm || Take the square root. || A1
@@ -211,6 +229,7 @@ Which side lengths make a right triangle?
 - $4, 5, 6$ :: $16 + 25 = 41 \ne 36$.
 - $5, 10, 12$ :: $25 + 100 = 125 \ne 144$.
 - $8, 9, 10$ :: $64 + 81 = 145 \ne 100$.
+>> [[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25]]
 >> $7^2 + 24^2 = 625 = 25^2$ || Test the two shorter squares against the longest.
 ?? 49+576==625
 @@mcq First step
@@ -228,10 +247,12 @@ To find the distance between $(1, 2)$ and $(4, 6)$, a student writes $3 + 4 = 7$
 - Use $4^2 - 3^2$ :: The distance is a hypotenuse, so add the squares.
 - Use $3 \times 4$ :: That is not a distance.
 - Nothing is wrong :: $7$ is the walk along the grid lines.
+>> [[plot -1 7 -1 7 | grid | seg 1,2 4,6 | slope 1,2 4,6 | pt 1,2 w (1, 2) | pt 4,6 n (4, 6)]] || The run is 3 and the rise is 4. The distance is the hypotenuse.
 >> $d = \sqrt{(4-1)^2 + (6-2)^2} = 5$ || Use the Pythagorean theorem on the differences.
 ?? sqrt(9+16)==5
 @@frq Basic | Right or not
 (a) [2] Do $12, 16, 20$ make a right triangle?
+>> [[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 16 | side 16,12 16,0 12 | side 0,0 16,12 20]] || The longest side has to be the hypotenuse.
 >> $12^2 + 16^2 = 400$ and $20^2 = 400$ || Compare the sum of the squares with the longest side squared. || M1
 >> Yes || The two values are equal. || A1
 = Yes
@@ -243,7 +264,11 @@ To find the distance between $(1, 2)$ and $(4, 6)$, a student writes $3 + 4 = 7$
 ?? 36+81!=121
 @@frq On-level | Distance on a grid
 Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.
+
+[[plot -6 8 -1 10 | grid | seg -2,1 4,9 | pt -2,1 w A | pt 4,9 e B]]
+
 (a) [3] Find the distance $AB$.
+>> [[plot -6 8 -1 10 | grid | seg -2,1 4,9 | slope -2,1 4,9 | pt -2,1 w A | pt 4,9 n B]] || AB is the hypotenuse of a right triangle with legs 6 and 8.
 >> Horizontal $4 - (-2) = 6$, vertical $9 - 1 = 8$ || Find the two legs. || M1
 >> $AB^2 = 6^2 + 8^2 = 100$ || Use the Pythagorean theorem. || M1
 >> $AB = 10$ || Take the square root. || A1

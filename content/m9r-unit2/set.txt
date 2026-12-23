@@ -4,6 +4,7 @@ Which point can be added to $\{(0, 4), (1, 6), (2, 8)\}$ so that the relation is
 - $(0, 5)$ :: The input $0$ would have two outputs.
 - $(1, 8)$ :: The input $1$ would have two outputs.
 - $(2, 6)$ :: The input $2$ would have two outputs.
+>> [[map 0 1 2 3 | 4 6 8 | 0>4 1>6 2>8 3>4 | Input ; Output]] || Each input still has one output.
 >> Inputs already used: $0$, $1$, $2$ || A new point must not give one of these a second output.
 >> $(3, 4)$ || $3$ is a new input, so the relation is still a function.
 @@mcq 2 | Common mistake
@@ -31,6 +32,7 @@ A line passes through $(2, 7)$ and $(2, -3)$. What is true about it?
 - Its slope is $0$ :: That is a horizontal line.
 - Its slope is $-10$ :: $-10$ is only the rise.
 - It is a function :: The input $2$ has many outputs.
+>> [[plot -3 6 -5 8 | grid | vl 2 | pt 2,7 e (2, 7) | pt 2,-3 e (2, −3)]]
 >> $m = \dfrac{-3 - 7}{2 - 2} = \dfrac{-10}{0}$ || Division by $0$ is not possible.
 >> The line is $x = 2$, which is vertical || The slope of a vertical line is undefined.
 @@mcq 6 | First step
@@ -39,6 +41,7 @@ Which two points are quickest to find to graph $5x + 2y = 20$?
 - $(1, 7.5)$ and $(3, 2.5)$ :: These are on the line, but decimals are hard to plot.
 - $(5, 0)$ and $(0, 2)$ :: The coefficients are not the intercepts.
 - $(0, 0)$ and $(4, 10)$ :: Neither point satisfies the equation.
+>> [[plot -1 7 -2 12 | grid | line -2.5,10 | pt 4,0 ne (4, 0) | pt 0,10 ne (0, 10)]]
 >> $y = 0$: $\; 5x = 20$, so $x = 4$ || Find the $x$-intercept.
 >> $x = 0$: $\; 2y = 20$, so $y = 10$ || Find the $y$-intercept.
 ?? 5*4==20 and 2*10==20
@@ -48,6 +51,7 @@ Which line is perpendicular to $y = -4x + 3$?
 - $y = 4x + 3$ :: The slope must be turned upside down too.
 - $y = -\dfrac{1}{4}x + 3$ :: The sign must change.
 - $y = -4x - 6$ :: Equal slopes give a parallel line.
+>> [[plot -6 6 -8 6 | grid | line -4,3 | dash 0.25,-6]]
 >> $m = \dfrac{1}{4}$ || The negative reciprocal of $-4$ is $\tfrac14$.
 >> $y = \dfrac{1}{4}x - 6$ || The $y$-intercept does not matter.
 @@mcq 9 | Common mistake
@@ -56,6 +60,7 @@ A student finds the midpoint of $(2, 9)$ and $(8, 1)$ as $(3, -4)$. What did the
 - They forgot to halve :: $3$ is half of $8 - 2 = 6$.
 - They swapped $x$ and $y$ :: The order is right, but the operation is not.
 - Nothing is wrong :: A midpoint must be between the ends, and $-4$ is not between $9$ and $1$.
+>> [[plot 0 10 0 11 | grid | seg 2,9 8,1 cc | pt 5,5 ne (5, 5) | tag 2,9 ne (2, 9) | tag 8,1 ne (8, 1)]] || The midpoint must be between the two points.
 >> $\left(\dfrac{2 + 8}{2}, \dfrac{9 + 1}{2}\right)$ || The midpoint uses the **sum** of the coordinates.
 >> $(5, 5)$ || Both values are between the ends.
 @@mcq 10 | Conclusion
@@ -64,6 +69,7 @@ Which equation has a graph that opens downward with its vertex at $(0, 6)$?
 - $y = |x| - 6$ :: This opens upward from $(0, -6)$.
 - $y = -|x + 6|$ :: The vertex is $(-6, 0)$.
 - $y = -6|x|$ :: The vertex is $(0, 0)$.
+>> [[plot -7 7 -2 8 | grid | abs -1,0,6 | pt 0,6 ne (0, 6)]]
 >> $a < 0$ || A graph that opens downward has a negative number in front.
 >> $h = 0$ and $k = 6$, so $y = -|x| + 6$ || Use $y = a|x - h| + k$.
 @@frq 1 | On-level | Two relations
@@ -87,6 +93,7 @@ The battery level of a phone, in percent, after $t$ hours is $B(t) = 96 - 8t$.
 (b) [2] Solve $B(t) = 20$.
 >> $96 - 8t = 20$ || $20$ is the output. || M1
 >> $-8t = -76$, so $t = 9.5$ hours || Subtract $96$, then divide by $-8$. || A1
+>> [[plot 0 14 0 110 | fn 96-8x ; 0 12 | pt 5,56 ne (5, 56) | pt 9.5,20 ne (9.5, 20) | xl time (hours) | yl battery (%)]]
 = $t = 9.5$
 ?? 96-8*9.5==20
 @@frq 3 | On-level | Domain and range of a parabola
@@ -109,12 +116,13 @@ Line $A$ passes through $(-1, -4)$ and $(3, 6)$. Line $B$ is $7x + 3y = 9$.
 >> $3y = -7x + 9$, so $y = -\dfrac{7}{3}x + 3$ || Write line $B$ in slope-intercept form. || M1
 >> $\left|\dfrac{5}{2}\right| = 2.5$ and $\left|-\dfrac{7}{3}\right| = 2.33\ldots$ || Steepness depends on the size of the slope, not on its sign. || A1
 >> Line $A$ is steeper || $2.5 > 2.33\ldots$ || R1
+>> [[plot -5 6 -7 7 | grid | line 2.5,-1.5 | dash -2.3333,3]] || Line A is solid and line B is dashed.
 = Line $A$
 ?? R(5,2)>R(7,3)
 @@frq 5 | On-level | Graph from a point
 (a) [2] Graph the line $y + 3 = \dfrac{4}{3}(x + 2)$.
 >> Plot $(-2, -3)$. Go right $3$ and up $4$ to $(1, 1)$. || Read the point and the slope. || M1
->> [[plot -8 8 -6 6 | grid | line 1.3333333,-0.3333333 | @ -2,-3 1,1]] || Draw the line through both points. || A1
+>> [[plot -6 5 -5 5 | grid | line 1.333,-0.333 | pt -2,-3 w (−2, −3) | pt 1,1 e (1, 1)]] || Draw the line through both points. || A1
 = A line through $(-2, -3)$ and $(1, 1)$
 ?? R(4,3)*(1+2)-3==1
 (b) [2] Find its $y$-intercept.
@@ -127,6 +135,7 @@ A student spends exactly $240$ baht on juice at $30$ baht each and snacks at $20
 (a) [2] Find both intercepts and say what they mean.
 >> $s = 0$: $\; j = 8$. The student can buy $8$ juices and no snacks. || Put $s = 0$. || A1
 >> $j = 0$: $\; s = 12$. The student can buy $12$ snacks and no juice. || Put $j = 0$. || A1
+>> [[plot 0 10 0 14 | seg 0,12 8,0 | pt 0,12 ne (0, 12) | pt 8,0 ne (8, 0) | xl juices j | yl snacks s]]
 = $8$ juices with no snacks, or $12$ snacks with no juice
 ?? 30*8==240 and 20*12==240
 (b) [2] Solve the equation for $s$, and explain the slope.
@@ -139,6 +148,7 @@ A student spends exactly $240$ baht on juice at $30$ baht each and snacks at $20
 >> $m = \dfrac{7 - 1}{3 - (-6)} = \dfrac{6}{9} = \dfrac{2}{3}$ || Find the slope and simplify it. || M1
 >> $7 = \dfrac{2}{3}(3) + b$, so $b = 5$ || Substitute the point $(3, 7)$. || M1
 >> $y = \dfrac{2}{3}x + 5$ || Check with the other point: $\tfrac23(-6) + 5 = 1$. || A1
+>> [[plot -9 6 -2 9 | grid | line 0.667,5 | pt -6,1 nw (−6, 1) | pt 3,7 nw (3, 7)]]
 = $y = \dfrac{2}{3}x + 5$
 ?? R(2,3)*(-6)+5==1 and R(2,3)*3+5==7
 (b) [2] Write it in the form $Ax + By = C$ with whole numbers.
@@ -157,10 +167,14 @@ Both lines pass through $(6, 2)$.
 >> $m = 3$ || The negative reciprocal of $-\tfrac13$ is $3$. || A1
 >> $2 = 3(6) + b$ || Substitute the point. || M1
 >> $b = -16$, so $y = 3x - 16$ || Subtract $18$ from both sides. || A1
+>> [[plot -3 11 -4 8 | grid | line -0.333,4 | dash 3,-16 | pt 6,2 sw (6, 2)]]
 = $y = 3x - 16$
 ?? 3*6-16==2
 @@frq 9 | On-level | Meeting halfway
 On a map with units in kilometers, Ann's house is at $(-5, 2)$ and Bo's house is at $(3, 6)$.
+
+[[plot -8 6 -1 8 | grid | pt -5,2 s Ann (−5, 2) | pt 3,6 n Bo (3, 6)]]
+
 (a) [2] They meet halfway. Where do they meet?
 >> $\left(\dfrac{-5 + 3}{2}, \dfrac{2 + 6}{2}\right)$ || Use the midpoint formula. || M1
 >> $(-1, 4)$ || Work out each mean. || A1
@@ -170,6 +184,7 @@ On a map with units in kilometers, Ann's house is at $(-5, 2)$ and Bo's house is
 >> $\sqrt{(-1 - (-5))^2 + (4 - 2)^2} = \sqrt{16 + 4}$ || Find the distance from Ann's house to the midpoint. || M1
 >> $\sqrt{20} = 2\sqrt{5}$ || Take out the square factor, $4$. || A1
 >> $4.47 \; (4.4721\ldots)$ km || Evaluate and give units. Bo travels the same distance. || A1
+>> [[plot -8 6 -1 8 | grid | seg -5,2 3,6 cc | pt -1,4 nw (−1, 4) | tag -5,2 s Ann | tag 3,6 n Bo]]
 = $2\sqrt{5} \approx 4.47$ km
 ?? near(sqrt(20),4.47)
 @@frq 10 | On-level | A V-shaped path
@@ -183,10 +198,14 @@ Let $g(x) = 3|x - 1| - 6$.
 >> $3|x - 1| = 6$, so $|x - 1| = 2$ || Set $g(x) = 0$, add $6$ and divide by $3$. || M1
 >> $x - 1 = 2$ or $x - 1 = -2$ || Split into two equations. || M1
 >> $(3, 0)$ and $(-1, 0)$ || Add $1$ in each. || A1
+>> [[plot -4 6 -7 5 | grid | abs 3,1,-6 | pt 1,-6 e (1, −6) | pt 3,0 se (3, 0) | pt -1,0 sw (−1, 0)]]
 = $(3, 0)$ and $(-1, 0)$
 ?? set(solve(3*Abs(k-1)-6,k))=={3,-1}
 @@frq 4,7,8,9 | Multistage | The perpendicular bisector
 $A$ is $(-1, 6)$ and $B$ is $(7, 2)$.
+
+[[plot -3 10 -1 9 | grid | seg -1,6 7,2 cc | tag -1,6 w A | tag 7,2 e B]]
+
 (a) [2] Find the midpoint, $M$, of $AB$.
 >> $M = \left(\dfrac{-1 + 7}{2}, \dfrac{6 + 2}{2}\right)$ || Use the midpoint formula. || M1
 >> $M = (3, 4)$ || Work out each mean. || A1
@@ -207,6 +226,7 @@ $A$ is $(-1, 6)$ and $B$ is $(7, 2)$.
 >> $CA = \sqrt{(5 + 1)^2 + (8 - 6)^2} = \sqrt{36 + 4} = \sqrt{40}$ || Use the distance formula. || M1
 >> $CB = \sqrt{(5 - 7)^2 + (8 - 2)^2} = \sqrt{4 + 36} = \sqrt{40}$ || Do the same with $B$. || A1
 >> $CA = CB$ || Both distances are $\sqrt{40}$. || R1
+>> [[plot -3 10 -2 10 | grid | seg -1,6 7,2 cc | dash 2,-2 | seg -1,6 5,8 | seg 5,8 7,2 | pt 3,4 sw M | pt 5,8 e C | tag -1,6 w A | tag 7,2 e B]] || The dashed line is the perpendicular bisector.
 = $CA = CB = \sqrt{40}$ (AG)
 ?? 36+4==4+36 and 2*5-2==8
 @@frq 2,3,5,7 | Multistage | Renting a bike
@@ -231,5 +251,6 @@ The cost of renting a bike is a linear function of time. It costs $95$ baht for 
 (d) [2] Solve $C(t) = 260$ and explain the answer.
 >> $30t + 35 = 260$, so $t = 7.5$ || Subtract $35$, then divide by $30$. || A1
 >> $260$ baht pays for $7.5$ hours || The input is time in hours. || R1
+>> [[plot 0 12 0 400 | seg 0,35 10,335 oc | pt 7.5,260 nw (7.5, 260) | xl hours t | yl cost (baht)]]
 = $t = 7.5$; $260$ baht pays for $7.5$ hours
 ?? 30*7.5+35==260

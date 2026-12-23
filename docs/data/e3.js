@@ -18,7 +18,7 @@ window.UNITS.e3={
      "id": "e3-p1-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "When two parallel lines are cut by a transversal, corresponding angles are",
+     "stem": "When two parallel lines are cut by a transversal, corresponding angles are\n\n[[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1,-2.5 8.5,6.875 | para 7,0 10,0 | para 8,4 10,4 | ang 6.2,4 10,4 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]]",
      "opts": [
       {
        "t": "equal",
@@ -112,6 +112,10 @@ window.UNITS.e3={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto 260 170 | seg 0,0 10,0 | seg 0,3 10,5 | seg 1,-2.5 8.5,6.875 | ang 6.65,4.33 10,5 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]]",
+       "c": "These lines are not parallel, so angles 1 and 2 are not equal, and they do not add to 180° either."
+      },
       {
        "w": "The crossing rules need $r \\parallel s$",
        "r": "Check the condition before using a rule."
@@ -289,6 +293,10 @@ window.UNITS.e3={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,0 8,0 5.264,7.518 | ang 0,0 5.264,7.518 8,0 a | ang 8,0 0,0 5.264,7.518 b | ang 5.264,7.518 8,0 0,0 c]]",
+       "c": "a + b + c = 180° in every triangle."
+      },
+      {
        "w": "Sum of interior angles $= 180^\\circ$",
        "r": "Recall the triangle angle sum."
       }
@@ -299,7 +307,7 @@ window.UNITS.e3={
      "id": "e3-p2-m2",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "An exterior angle of a triangle equals",
+     "stem": "An exterior angle of a triangle equals\n\n[[geo auto | poly 0,0 8,0 4.802,6.858 | seg 8,0 11.5,0 | ang 0,0 8,0 4.802,6.858 1 | ang 4.802,6.858 0,0 8,0 2 | ang 8,0 11.5,0 4.802,6.858 4 | ang 8,0 0,0 4.802,6.858 3]]",
      "opts": [
       {
        "t": "half of the angle opposite",
@@ -334,7 +342,7 @@ window.UNITS.e3={
      "id": "e3-p2-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A right triangle has one angle $35^\\circ$. A student says the third angle is $145^\\circ$. What is wrong?",
+     "stem": "A right triangle has one angle $35^\\circ$. A student says the third angle is $145^\\circ$. What is wrong?\n\n[[geo auto | poly 0,0 8,0 8,5.602 | rt 8,0 0,0 8,5.602 | ang 0,0 8,5.602 8,0 35° | ang 8,5.602 8,0 0,0 ?]]",
      "opts": [
       {
        "t": "Nothing is wrong",
@@ -375,7 +383,7 @@ window.UNITS.e3={
       {
        "label": "a",
        "marks": 2,
-       "text": "A triangle has angles $38^\\circ$, $117^\\circ$ and $x^\\circ$. Find $x$.",
+       "text": "A triangle has angles $38^\\circ$, $117^\\circ$ and $x^\\circ$. Find $x$.\n\n[[geo auto | poly 0,0 10,0 3.738,2.92 | ang 0,0 3.738,2.92 10,0 38° | ang 10,0 0,0 3.738,2.92 x° | ang 3.738,2.92 10,0 0,0 117°]]",
        "sol": [
         {
          "w": "$x + 38 + 117 = 180$",
@@ -396,6 +404,10 @@ window.UNITS.e3={
        "text": "An exterior angle is next to the $117^\\circ$ angle. Find it.",
        "sol": [
         {
+         "f": "[[geo auto | poly 0,0 10,0 3.738,2.92 | seg 3.738,2.92 5.98,4.672 | ang 3.738,2.92 0,0 10,0 117° | ang 3.738,2.92 10,0 5.98,4.672 ?]]",
+         "c": "Extend one side past the 117° corner. The two angles make a straight line."
+        },
+        {
          "w": "$180 - 117 = 63^\\circ$",
          "r": "Angles on a straight line add to $180^\\circ$.",
          "m": "A1"
@@ -411,7 +423,7 @@ window.UNITS.e3={
      "type": "frq",
      "level": "On-level",
      "title": "Exterior angle",
-     "stem": "The two remote interior angles of a triangle are $2x^\\circ$ and $(3x - 8)^\\circ$. The exterior angle is $(4x + 17)^\\circ$.",
+     "stem": "The two remote interior angles of a triangle are $2x^\\circ$ and $(3x - 8)^\\circ$. The exterior angle is $(4x + 17)^\\circ$.\n\n[[geo auto 330 230 | poly 0,0 8,0 4.978,5.932 | seg 8,0 11.5,0 | ang 0,0 8,0 4.978,5.932 2x° | ang 4.978,5.932 0,0 8,0 (3x − 8)° | ang 8,0 11.5,0 4.978,5.932 (4x + 17)°]]",
      "parts": [
       {
        "label": "a",
@@ -451,6 +463,10 @@ window.UNITS.e3={
        "marks": 3,
        "text": "The acute angles of a right triangle are in the ratio $4 : 11$. Find the smaller angle.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 4.5,0 4.5,10.107 | rt 4.5,0 0,0 4.5,10.107 | ang 0,0 4.5,10.107 4.5,0 11k | ang 4.5,10.107 4.5,0 0,0 4k]]",
+         "c": "Call the two acute angles 4k and 11k."
+        },
         {
          "w": "$4k + 11k = 90$",
          "r": "The two acute angles add to $90^\\circ$.",
@@ -535,6 +551,10 @@ window.UNITS.e3={
      ],
      "sol": [
       {
+       "f": "[[geo auto 200 180 | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash -2.5,-4.33 5,0 | dash -2.5,-4.33 2.5,4.33 | dash -2.5,-4.33 -2.5,4.33]]",
+       "c": "A polygon with 6 sides splits into 6 − 2 = 4 triangles from one corner, and each triangle has 180°."
+      },
+      {
        "w": "$S = (n - 2) \\cdot 180^\\circ$",
        "r": "Recall the polygon angle sum."
       }
@@ -570,6 +590,10 @@ window.UNITS.e3={
      ],
      "sol": [
       {
+       "f": "[[geo auto 200 180 | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | dash -2.939,-4.045 -2.303,-6.002 | ang -2.939,-4.045 -2.303,-6.002 2.939,-4.045 | dash 2.939,-4.045 4.996,-4.045 | ang 2.939,-4.045 4.996,-4.045 4.755,1.545 | dash 4.755,1.545 5.391,3.502 | ang 4.755,1.545 5.391,3.502 0,5 | dash 0,5 -1.664,6.209 | ang 0,5 -1.664,6.209 -4.755,1.545 | dash -4.755,1.545 -6.419,0.336 | ang -4.755,1.545 -6.419,0.336 -2.939,-4.045]]",
+       "c": "Walking once around the polygon turns you through all the exterior angles: one full turn, 360°."
+      },
+      {
        "w": "Exterior angle sum $= 360^\\circ$",
        "r": "Walk once around the polygon."
       }
@@ -580,7 +604,7 @@ window.UNITS.e3={
      "id": "e3-p3-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student says each angle of a regular pentagon is $540^\\circ$. What is wrong?",
+     "stem": "A student says each angle of a regular pentagon is $540^\\circ$. What is wrong?\n\n[[geo auto 200 170 | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | ang -2.939,-4.045 -4.755,1.545 2.939,-4.045 ? | ang 2.939,-4.045 -2.939,-4.045 4.755,1.545 ? | ang 4.755,1.545 2.939,-4.045 0,5 ? | ang 0,5 4.755,1.545 -4.755,1.545 ? | ang -4.755,1.545 0,5 -2.939,-4.045 ?]]",
      "opts": [
       {
        "t": "$540^\\circ$ is the total, so each angle is $108^\\circ$",
@@ -624,6 +648,10 @@ window.UNITS.e3={
        "text": "Find the sum of the interior angles of an octagon.",
        "sol": [
         {
+         "f": "[[geo auto 200 180 | poly -1.913,-4.619 1.913,-4.619 4.619,-1.913 4.619,1.913 1.913,4.619 -1.913,4.619 -4.619,1.913 -4.619,-1.913 | dash -1.913,-4.619 4.619,-1.913 | dash -1.913,-4.619 4.619,1.913 | dash -1.913,-4.619 1.913,4.619 | dash -1.913,-4.619 -1.913,4.619 | dash -1.913,-4.619 -4.619,1.913]]",
+         "c": "An octagon splits into 8 − 2 = 6 triangles."
+        },
+        {
          "w": "$S = (8 - 2) \\cdot 180$",
          "r": "Use $n = 8$.",
          "m": "M1"
@@ -641,6 +669,10 @@ window.UNITS.e3={
        "marks": 2,
        "text": "Find one exterior angle of a regular octagon.",
        "sol": [
+        {
+         "f": "[[geo auto 200 180 | poly -1.913,-4.619 1.913,-4.619 4.619,-1.913 4.619,1.913 1.913,4.619 -1.913,4.619 -4.619,1.913 -4.619,-1.913 | dash 1.913,-4.619 4.974,-4.619 | ang 1.913,-4.619 4.974,-4.619 4.619,-1.913 ?]]",
+         "c": "An exterior angle is between one side and the next side extended."
+        },
         {
          "w": "$360 \\div 8$",
          "r": "Share the full turn equally.",
@@ -662,7 +694,7 @@ window.UNITS.e3={
      "type": "frq",
      "level": "On-level",
      "title": "Missing angle",
-     "stem": "A hexagon has five angles of $144^\\circ$, $90^\\circ$, $132^\\circ$, $108^\\circ$ and $121^\\circ$.",
+     "stem": "A hexagon has five angles of $144^\\circ$, $90^\\circ$, $132^\\circ$, $108^\\circ$ and $121^\\circ$.\n\n[[geo auto 280 230 | poly 0,0 5,0 5,3 2.473,5.275 -0.991,3.275 -1.035,0.752 | ang 0,0 -1.035,0.752 5,0 144° | ang 5,0 0,0 5,3 90° | ang 5,3 5,0 2.473,5.275 132° | ang 2.473,5.275 5,3 -0.991,3.275 108° | ang -0.991,3.275 2.473,5.275 -1.035,0.752 121° | ang -1.035,0.752 -0.991,3.275 0,0 ?]]",
      "parts": [
       {
        "label": "a",
@@ -702,6 +734,10 @@ window.UNITS.e3={
        "marks": 3,
        "text": "Each interior angle of a regular polygon is $156^\\circ$. How many sides does it have?",
        "sol": [
+        {
+         "f": "[[geo auto 200 190 | poly -1.04,-4.891 1.04,-4.891 2.939,-4.045 4.33,-2.5 4.973,-0.523 4.755,1.545 3.716,3.346 2.034,4.568 0,5 -2.034,4.568 -3.716,3.346 -4.755,1.545 -4.973,-0.523 -4.33,-2.5 -2.939,-4.045 | ang 1.04,-4.891 -1.04,-4.891 2.939,-4.045 156° | dash 1.04,-4.891 2.912,-4.891 | ang 1.04,-4.891 2.912,-4.891 2.939,-4.045]]",
+         "c": "Extend one side. The exterior angle is 180° − 156° = 24°."
+        },
         {
          "h": "Method 1: Exterior angles"
         },
@@ -744,7 +780,7 @@ window.UNITS.e3={
       {
        "label": "b",
        "marks": 3,
-       "text": "The angles of a quadrilateral are $x$, $2x$, $2x$ and $(x + 30)$ degrees. Find the largest.",
+       "text": "The angles of a quadrilateral are $x$, $2x$, $2x$ and $(x + 30)$ degrees. Find the largest.\n\n[[geo auto 260 200 | poly 0,0 6,0 7.71,4.698 4.926,7.035 | ang 0,0 4.926,7.035 6,0 x° | ang 6,0 0,0 7.71,4.698 2x° | ang 7.71,4.698 6,0 4.926,7.035 2x° | ang 4.926,7.035 7.71,4.698 0,0 (x + 30)°]]",
        "sol": [
         {
          "w": "$6x + 30 = 360$",
@@ -813,6 +849,10 @@ window.UNITS.e3={
      ],
      "sol": [
       {
+       "f": "[[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | ang 0,0 2.962,3.53 5,0 50° | ang 5,0 0,0 2.962,3.53 60° | poly 8,0 16,0 12.739,5.648 | ang 8,0 12.739,5.648 16,0 50° | ang 16,0 8,0 12.739,5.648 60°]]",
+       "c": "Two pairs of equal angles, so the triangles have the same shape."
+      },
+      {
        "w": "Two pairs of equal angles are enough",
        "r": "Recall the angle-angle rule."
       }
@@ -823,7 +863,7 @@ window.UNITS.e3={
      "id": "e3-p4-m2",
      "type": "mcq",
      "kind": "First step",
-     "stem": "One triangle has angles $50^\\circ$ and $60^\\circ$. Another has $60^\\circ$ and $70^\\circ$. Are they similar?",
+     "stem": "One triangle has angles $50^\\circ$ and $60^\\circ$. Another has $60^\\circ$ and $70^\\circ$. Are they similar?\n\n[[geo auto 320 180 | poly 0,0 7,0 4.147,4.942 | ang 0,0 4.147,4.942 7,0 50° | ang 7,0 0,0 4.147,4.942 60° | poly 10,0 17,0 14.293,7.436 | ang 10,0 14.293,7.436 17,0 60° | ang 17,0 10,0 14.293,7.436 70°]]",
      "opts": [
       {
        "t": "Yes",
@@ -858,7 +898,7 @@ window.UNITS.e3={
      "id": "e3-p4-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "Triangles have angles $90^\\circ, 41^\\circ$ and $90^\\circ, 48^\\circ$. A student says they are similar because both are right triangles. What is wrong?",
+     "stem": "Triangles have angles $90^\\circ, 41^\\circ$ and $90^\\circ, 48^\\circ$. A student says they are similar because both are right triangles. What is wrong?\n\n[[geo auto 320 180 | poly 0,0 7,0 7,6.085 | rt 7,0 0,0 7,6.085 | ang 0,0 7,6.085 7,0 41° | poly 11,0 17.5,0 17.5,7.219 | rt 17.5,0 11,0 17.5,7.219 | ang 11,0 17.5,7.219 17.5,0 48°]]",
      "opts": [
       {
        "t": "The acute angles do not match: $41, 49$ against $48, 42$",
@@ -894,7 +934,7 @@ window.UNITS.e3={
      "type": "frq",
      "level": "Basic",
      "title": "Check the angles",
-     "stem": "Triangle $A$ has angles $34^\\circ$ and $79^\\circ$. Triangle $B$ has angles $79^\\circ$ and $67^\\circ$.",
+     "stem": "Triangle $A$ has angles $34^\\circ$ and $79^\\circ$. Triangle $B$ has angles $79^\\circ$ and $67^\\circ$.\n\n[[geo auto 320 180 | poly 0,0 8,0 7.073,4.771 | ang 0,0 7.073,4.771 8,0 34° | ang 8,0 0,0 7.073,4.771 79° | poly 11,0 18,0 15.801,11.311 | ang 11,0 15.801,11.311 18,0 67° | ang 18,0 11,0 15.801,11.311 79° | name 4,-2.6 A | name 14.5,-2.6 B]]",
      "parts": [
       {
        "label": "a",
@@ -927,7 +967,7 @@ window.UNITS.e3={
      "type": "frq",
      "level": "On-level",
      "title": "A tree",
-     "stem": "A $1.5$ m stick casts a $2$ m shadow. At the same time a tree casts a $14$ m shadow.",
+     "stem": "A $1.5$ m stick casts a $2$ m shadow. At the same time a tree casts a $14$ m shadow.\n\n[[geo auto 320 180 | poly 0,0 3,0 3,2.25 | rt 3,0 0,0 3,2.25 | side 3,0 0,0 2 m | side 3,2.25 3,0 1.5 m | poly 6,0 17,0 17,8.25 | rt 17,0 6,0 17,8.25 | side 17,0 6,0 14 m | side 17,8.25 17,0 h]]",
      "parts": [
       {
        "label": "a",
@@ -960,7 +1000,7 @@ window.UNITS.e3={
      "type": "frq",
      "level": "Advanced",
      "title": "Across a river",
-     "stem": "[[plot -1 11 -2 7 | bare | seg 0,0 3,0 | seg 3,0 3,1.5 | seg 0,0 9,4.5 | seg 9,4.5 9,0 | seg 3,0 9,0 | name -0.5,-0.3 A | name 2.9,-0.7 B | name 2.6,2.0 C | name 9.2,-0.7 E | name 9.3,4.7 D]]\n\nIn the diagram, $AB = 40$ m, $BC = 25$ m and $BE = 80$ m. $BC$ and $ED$ are both perpendicular to $AE$.",
+     "stem": "[[geo auto 340 210 | poly 0,0 12,0 12,7.5 | seg 4,0 4,2.5 | rt 4,0 12,0 4,2.5 | rt 12,0 0,0 12,7.5 | side 4,0 0,0 40 m | side 12,0 4,0 80 m | side 4,2.5 4,0 25 m | tag 0,0 w A | tag 4,0 s B | tag 4,2.5 nw C | tag 12,0 se E | tag 12,7.5 ne D]]\n\nIn the diagram, $AB = 40$ m, $BC = 25$ m and $BE = 80$ m. $BC$ and $ED$ are both perpendicular to $AE$.",
      "parts": [
       {
        "label": "a",
@@ -1016,7 +1056,7 @@ window.UNITS.e3={
    "id": "e3-s-m1",
    "type": "mcq",
    "kind": "Key idea",
-   "stem": "Two parallel lines are cut by a transversal. Corresponding angles are",
+   "stem": "Two parallel lines are cut by a transversal. Corresponding angles are\n\n[[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1,-2.5 8.5,6.875 | para 7,0 10,0 | para 8,4 10,4 | ang 6.2,4 10,4 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]]",
    "opts": [
     {
      "t": "equal",
@@ -1080,6 +1120,10 @@ window.UNITS.e3={
    ],
    "sol": [
     {
+     "f": "[[geo auto 200 180 | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash -2.5,-4.33 5,0 | dash -2.5,-4.33 2.5,4.33 | dash -2.5,-4.33 -2.5,4.33]]",
+     "c": "A hexagon splits into 6 − 2 = 4 triangles."
+    },
+    {
      "w": "$4 \\cdot 180 = 720$",
      "r": "Count the triangles."
     }
@@ -1095,7 +1139,7 @@ window.UNITS.e3={
    "type": "frq",
    "level": "On-level",
    "title": "Triangle angles",
-   "stem": "The angles of a triangle are $x^\\circ$, $(x + 20)^\\circ$ and $(2x - 12)^\\circ$.",
+   "stem": "The angles of a triangle are $x^\\circ$, $(x + 20)^\\circ$ and $(2x - 12)^\\circ$.\n\n[[geo auto 330 230 | poly 0,0 9,0 6.101,5.689 | ang 0,0 6.101,5.689 9,0 x° | ang 9,0 0,0 6.101,5.689 (x + 20)° | ang 6.101,5.689 9,0 0,0 (2x − 12)°]]",
    "parts": [
     {
      "label": "a",
@@ -1140,6 +1184,10 @@ window.UNITS.e3={
      "text": "Find one exterior angle.",
      "sol": [
       {
+       "f": "[[geo auto 200 190 | poly -1.71,-4.698 1.71,-4.698 4.33,-2.5 4.924,0.868 3.214,3.83 0,5 -3.214,3.83 -4.924,0.868 -4.33,-2.5 | ang 1.71,-4.698 -1.71,-4.698 4.33,-2.5 140° | dash 1.71,-4.698 4.446,-4.698 | ang 1.71,-4.698 4.446,-4.698 4.33,-2.5]]",
+       "c": "The interior and exterior angles make a straight line."
+      },
+      {
        "w": "$180 - 140$",
        "r": "Angles on a straight line.",
        "m": "M1"
@@ -1183,7 +1231,7 @@ window.UNITS.e3={
    "type": "frq",
    "level": "Advanced",
    "title": "Shadows",
-   "stem": "At the same time of day, a $1.6$ m girl casts a $2.4$ m shadow and a tree casts a $10.5$ m shadow.",
+   "stem": "At the same time of day, a $1.6$ m girl casts a $2.4$ m shadow and a tree casts a $10.5$ m shadow.\n\n[[geo auto 320 180 | poly 0,0 3,0 3,2 | rt 3,0 0,0 3,2 | side 3,0 0,0 2.4 m | side 3,2 3,0 1.6 m | poly 6,0 17,0 17,7.33 | rt 17,0 6,0 17,7.33 | side 17,0 6,0 10.5 m | side 17,7.33 17,0 h]]",
    "parts": [
     {
      "label": "a",

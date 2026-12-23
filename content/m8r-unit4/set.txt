@@ -14,6 +14,7 @@ A pump fills a tank. After $4$ minutes it holds $90$ liters, and after $10$ minu
 (a) [2] Is the volume proportional to the time? Explain.
 >> $\dfrac{90}{4} = 22.5$ and $\dfrac{225}{10} = 22.5$ || Compare the two ratios. || M1
 >> Yes, the ratio is constant || State the conclusion. || R1
+>> [[plot 0 16 0 360 | line 22.5,0 | dots 4,90 10,225 | xl minutes | yl liters]] || Both points are on a line through the origin.
 = Yes
 ?? R(90,4)==R(225,10)
 (b) [2] How much is in the tank after $14$ minutes?

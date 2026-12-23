@@ -197,6 +197,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[geo auto 270 170 | part 0,3.4 2,3.4 2,4.4 0,4.4 | part 2,3.4 4,3.4 4,4.4 2,4.4 | plain 4,3.4 6,3.4 6,4.4 4,4.4 | part 0,1.7 1.2,1.7 1.2,2.7 0,2.7 | plain 1.2,1.7 2.4,1.7 2.4,2.7 1.2,2.7 | plain 2.4,1.7 3.6,1.7 3.6,2.7 2.4,2.7 | plain 3.6,1.7 4.8,1.7 4.8,2.7 3.6,2.7 | plain 4.8,1.7 6,1.7 6,2.7 4.8,2.7 | part 0,0 0.4,0 0.4,1 0,1 | part 0.4,0 0.8,0 0.8,1 0.4,1 | part 0.8,0 1.2,0 1.2,1 0.8,1 | part 1.2,0 1.6,0 1.6,1 1.2,1 | part 1.6,0 2,0 2,1 1.6,1 | part 2,0 2.4,0 2.4,1 2,1 | part 2.4,0 2.8,0 2.8,1 2.4,1 | part 2.8,0 3.2,0 3.2,1 2.8,1 | part 3.2,0 3.6,0 3.6,1 3.2,1 | part 3.6,0 4,0 4,1 3.6,1 | part 4,0 4.4,0 4.4,1 4,1 | part 4.4,0 4.8,0 4.8,1 4.4,1 | part 4.8,0 5.2,0 5.2,1 4.8,1 | plain 5.2,0 5.6,0 5.6,1 5.2,1 | plain 5.6,0 6,0 6,1 5.6,1 | tag 0,3.9 w 2/3 | tag 0,2.2 w 1/5 | tag 0,0.5 w 13/15]]",
+       "c": "Thirds and fifths are different sizes. In fifteenths, the two shaded parts can be added."
+      },
+      {
        "w": "$\\frac{2}{3} + \\frac{1}{5} = \\frac{2 \\times 5}{15} + \\frac{1 \\times 3}{15}$",
        "r": "Thirds and fifths are different sizes. The lowest common denominator is $15$."
       },
@@ -296,6 +300,10 @@ window.UNITS.u1={
          "w": "$\\dfrac{20 - 9}{24} = \\dfrac{11}{24}$",
          "r": "Subtract the tops. $11$ and $24$ have no common factor.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 300 170 | part 0,3.4 0.25,3.4 0.25,4.4 0,4.4 | part 0.25,3.4 0.5,3.4 0.5,4.4 0.25,4.4 | part 0.5,3.4 0.75,3.4 0.75,4.4 0.5,4.4 | part 0.75,3.4 1,3.4 1,4.4 0.75,4.4 | part 1,3.4 1.25,3.4 1.25,4.4 1,4.4 | part 1.25,3.4 1.5,3.4 1.5,4.4 1.25,4.4 | part 1.5,3.4 1.75,3.4 1.75,4.4 1.5,4.4 | part 1.75,3.4 2,3.4 2,4.4 1.75,4.4 | part 2,3.4 2.25,3.4 2.25,4.4 2,4.4 | part 2.25,3.4 2.5,3.4 2.5,4.4 2.25,4.4 | part 2.5,3.4 2.75,3.4 2.75,4.4 2.5,4.4 | part 2.75,3.4 3,3.4 3,4.4 2.75,4.4 | part 3,3.4 3.25,3.4 3.25,4.4 3,4.4 | part 3.25,3.4 3.5,3.4 3.5,4.4 3.25,4.4 | part 3.5,3.4 3.75,3.4 3.75,4.4 3.5,4.4 | part 3.75,3.4 4,3.4 4,4.4 3.75,4.4 | part 4,3.4 4.25,3.4 4.25,4.4 4,4.4 | part 4.25,3.4 4.5,3.4 4.5,4.4 4.25,4.4 | part 4.5,3.4 4.75,3.4 4.75,4.4 4.5,4.4 | part 4.75,3.4 5,3.4 5,4.4 4.75,4.4 | plain 5,3.4 5.25,3.4 5.25,4.4 5,4.4 | plain 5.25,3.4 5.5,3.4 5.5,4.4 5.25,4.4 | plain 5.5,3.4 5.75,3.4 5.75,4.4 5.5,4.4 | plain 5.75,3.4 6,3.4 6,4.4 5.75,4.4 | part 0,1.7 0.25,1.7 0.25,2.7 0,2.7 | part 0.25,1.7 0.5,1.7 0.5,2.7 0.25,2.7 | part 0.5,1.7 0.75,1.7 0.75,2.7 0.5,2.7 | part 0.75,1.7 1,1.7 1,2.7 0.75,2.7 | part 1,1.7 1.25,1.7 1.25,2.7 1,2.7 | part 1.25,1.7 1.5,1.7 1.5,2.7 1.25,2.7 | part 1.5,1.7 1.75,1.7 1.75,2.7 1.5,2.7 | part 1.75,1.7 2,1.7 2,2.7 1.75,2.7 | part 2,1.7 2.25,1.7 2.25,2.7 2,2.7 | plain 2.25,1.7 2.5,1.7 2.5,2.7 2.25,2.7 | plain 2.5,1.7 2.75,1.7 2.75,2.7 2.5,2.7 | plain 2.75,1.7 3,1.7 3,2.7 2.75,2.7 | plain 3,1.7 3.25,1.7 3.25,2.7 3,2.7 | plain 3.25,1.7 3.5,1.7 3.5,2.7 3.25,2.7 | plain 3.5,1.7 3.75,1.7 3.75,2.7 3.5,2.7 | plain 3.75,1.7 4,1.7 4,2.7 3.75,2.7 | plain 4,1.7 4.25,1.7 4.25,2.7 4,2.7 | plain 4.25,1.7 4.5,1.7 4.5,2.7 4.25,2.7 | plain 4.5,1.7 4.75,1.7 4.75,2.7 4.5,2.7 | plain 4.75,1.7 5,1.7 5,2.7 4.75,2.7 | plain 5,1.7 5.25,1.7 5.25,2.7 5,2.7 | plain 5.25,1.7 5.5,1.7 5.5,2.7 5.25,2.7 | plain 5.5,1.7 5.75,1.7 5.75,2.7 5.5,2.7 | plain 5.75,1.7 6,1.7 6,2.7 5.75,2.7 | part 0,0 0.25,0 0.25,1 0,1 | part 0.25,0 0.5,0 0.5,1 0.25,1 | part 0.5,0 0.75,0 0.75,1 0.5,1 | part 0.75,0 1,0 1,1 0.75,1 | part 1,0 1.25,0 1.25,1 1,1 | part 1.25,0 1.5,0 1.5,1 1.25,1 | part 1.5,0 1.75,0 1.75,1 1.5,1 | part 1.75,0 2,0 2,1 1.75,1 | part 2,0 2.25,0 2.25,1 2,1 | part 2.25,0 2.5,0 2.5,1 2.25,1 | part 2.5,0 2.75,0 2.75,1 2.5,1 | plain 2.75,0 3,0 3,1 2.75,1 | plain 3,0 3.25,0 3.25,1 3,1 | plain 3.25,0 3.5,0 3.5,1 3.25,1 | plain 3.5,0 3.75,0 3.75,1 3.5,1 | plain 3.75,0 4,0 4,1 3.75,1 | plain 4,0 4.25,0 4.25,1 4,1 | plain 4.25,0 4.5,0 4.5,1 4.25,1 | plain 4.5,0 4.75,0 4.75,1 4.5,1 | plain 4.75,0 5,0 5,1 4.75,1 | plain 5,0 5.25,0 5.25,1 5,1 | plain 5.25,0 5.5,0 5.5,1 5.25,1 | plain 5.5,0 5.75,0 5.75,1 5.5,1 | plain 5.75,0 6,0 6,1 5.75,1 | tag 0,3.9 w 20/24 | tag 0,2.2 w 9/24 | tag 0,0.5 w 11/24]]",
+         "c": "With pieces of equal size, you can subtract the number of pieces."
         }
        ],
        "ans": "$\\dfrac{11}{24}$"
@@ -677,6 +685,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl 6 9 0.5 | {7.746}]]",
+       "c": "√60 is about 7.75."
+      },
+      {
        "w": "$7^2 = 49$ and $8^2 = 64$",
        "r": "Find the perfect squares on each side of $60$."
       },
@@ -809,7 +821,7 @@ window.UNITS.u1={
      "type": "frq",
      "level": "Advanced",
      "title": "A square inside a square",
-     "stem": "A square has an area of $98$ cm². A smaller square has an area of $32$ cm².",
+     "stem": "A square has an area of $98$ cm². A smaller square has an area of $32$ cm².\n\n[[geo auto 280 150 | poly 0,0 7,0 7,7 0,7 | poly 9,0 13,0 13,4 9,4 | name 3.5,3.5 98 cm² | name 11,2 32 cm²]]",
      "parts": [
       {
        "label": "a",
@@ -1439,6 +1451,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -4 6 | grid | line 1,1 | dash 1,1]]",
+       "c": "An example. When both sides are always equal, the two graphs are the same line."
+      },
+      {
        "w": "$7 = 7$ is true, and there is no $x$ in it",
        "r": "The statement does not depend on $x$."
       },
@@ -1477,6 +1493,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 -6 8 | grid | line 2,5 | dash 2,-1]]",
+       "c": "Parallel lines never meet, so the two sides are never equal."
+      },
       {
        "w": "$2x + 5 = 2x - 1$ asks where the two lines meet",
        "r": "The solution is the $x$-value where the heights are equal. Parallel lines never meet."
@@ -1560,6 +1580,10 @@ window.UNITS.u1={
         },
         {
          "n": "Check: $7(6) - 5 = 37$ and $3(6) + 19 = 37$."
+        },
+        {
+         "f": "[[plot -2 10 -10 50 | line 7,-5 | dash 3,19 | pt 6,37 w (6, 37)]]",
+         "c": "The graphs of the two sides meet at x = 6."
         }
        ],
        "ans": "$x = 6$"
@@ -1647,6 +1671,10 @@ window.UNITS.u1={
          "w": "One solution, $x = 0$",
          "r": "Divide by $3$. Zero is an ordinary solution.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 5 -4 14 | grid | line -2,8 | dash -5,8 | pt 0,8 ne (0, 8)]]",
+         "c": "The two sides are equal only at x = 0."
         }
        ],
        "ans": "One solution, $x = 0$"
@@ -2159,6 +2187,10 @@ window.UNITS.u1={
          "w": "$5t = 12$, so $t = \\dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes",
          "r": "Combine like terms and divide by $5$. Then $0.4 \\times 60 = 24$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 5 0 1.3 | fn 5x/12 ; 0 2.4 | ha 1 | pt 2.4,1 nw (2.4, 1) | xl time t (h) | yl part of tank filled]]",
+         "c": "Together the taps fill 5/12 of the tank each hour."
         }
        ],
        "ans": "$t = \\dfrac{12}{5}$ hours, which is 2 hours 24 minutes"
@@ -2218,8 +2250,8 @@ window.UNITS.u1={
        "r": "Add 4 to both sides. The sign stays."
       },
       {
-       "w": "[[nl -2 8 | [3,oo)]]",
-       "r": "The circle is closed because 3 itself works."
+       "f": "[[nl -2 8 | [3,oo)]]",
+       "c": "The circle is closed because 3 itself works."
       }
      ],
      "ans": "$x \\ge 3$"
@@ -2234,8 +2266,8 @@ window.UNITS.u1={
        "r": "Divide by $-3$. The sign flips."
       },
       {
-       "w": "[[nl -8 2 | (-4,oo)]]",
-       "r": "The circle is open because $-4$ gives $12 < 12$, which is false."
+       "f": "[[nl -8 2 | (-4,oo)]]",
+       "c": "The circle is open because $-4$ gives $12 < 12$, which is false."
       },
       {
        "w": "Try $x = 0$: $-3(0) = 0 < 12$",
@@ -2324,6 +2356,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl -14 4 2 | [-10,oo)]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{x}{-5} \\times (-5) \\ge 2 \\times (-5)$",
        "r": "Multiply both sides by $-5$ to undo the division. It is negative, so flip the sign."
       },
@@ -2366,6 +2402,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -10 4 1 | (-4,oo)]]",
+       "c": ""
+      },
       {
        "w": "$\\dfrac{5x}{5} > \\dfrac{-20}{5}$",
        "r": "Divide both sides by $5$. It is positive, so the sign stays."
@@ -2410,8 +2450,8 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "[[nl 0 8 | (3,oo)]]",
-       "r": "Draw the solution. The circle is open because $3$ is left out."
+       "f": "[[nl 0 8 | (3,oo)]]",
+       "c": "Draw the solution. The circle is open because $3$ is left out."
       },
       {
        "w": "$3.01 > 3$ is true, and $3 > 3$ is false",
@@ -2436,6 +2476,10 @@ window.UNITS.u1={
          "w": "$x \\le 4 - 9$, so $x \\le -5$",
          "r": "Subtract $9$ from both sides. The sign stays.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -10 2 1 | (-oo,-5]]]",
+         "c": ""
         }
        ],
        "ans": "$x \\le -5$"
@@ -2449,6 +2493,10 @@ window.UNITS.u1={
          "w": "$x > \\dfrac{42}{6}$, so $x > 7$",
          "r": "Divide both sides by $6$, which is positive. The sign stays.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 2 14 1 | (7,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x > 7$"
@@ -2467,6 +2515,10 @@ window.UNITS.u1={
          "w": "$x \\le -\\dfrac{5}{2}$",
          "r": "Divide the top and bottom of $\\frac{10}{4}$ by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 2 1 | (-oo,-2.5]]]",
+         "c": ""
         }
        ],
        "ans": "$x \\le -\\dfrac{5}{2}$"
@@ -2511,6 +2563,10 @@ window.UNITS.u1={
          "w": "$x > -12$",
          "r": "Divide both sides by $-2$. It is negative, so the sign flips.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -16 2 2 | (-12,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x > -12$"
@@ -2580,6 +2636,10 @@ window.UNITS.u1={
          "w": "Sometimes true",
          "r": "One true example and one false example show that it depends on the numbers.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 5 -4 4 | fn 1/x ; -5 -0.2 | fn 1/x ; 0.2 5 | grid]]",
+         "c": "The graph of y = 1/x falls on each side of 0, but it jumps up from the negative side to the positive side."
         }
        ],
        "ans": "Sometimes true"
@@ -2702,6 +2762,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl -2 8 1 | (3,oo)]]",
+       "c": "The solution, x > 3."
+      },
+      {
        "w": "$4 < 5x - 11$",
        "r": "Subtract $3x$ from both sides. The coefficient of $x$ is positive."
       },
@@ -2753,8 +2817,8 @@ window.UNITS.u1={
        "r": "So $x$ is less than or equal to $-6$. The sign still points at $x$."
       },
       {
-       "w": "[[nl -12 0 2 | (-oo,-6]]]",
-       "r": "Both forms describe this graph."
+       "f": "[[nl -12 0 2 | (-oo,-6]]]",
+       "c": "Both forms describe this graph."
       }
      ],
      "marks": 1
@@ -2787,6 +2851,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 4 -2 8 | grid | line 1,1 | dash 1,5]]",
+       "c": "An example, x + 1 > x + 5. The solid line is never above the dashed line."
+      },
       {
        "w": "$0 > 4$ is false, and there is no $x$ in it",
        "r": "The statement does not depend on $x$."
@@ -2862,6 +2930,10 @@ window.UNITS.u1={
          "w": "$x \\ge \\dfrac{20}{4}$, so $x \\ge 5$",
          "r": "Divide by $4$, which is positive. The sign stays.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 10 1 | [5,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x \\ge 5$"
@@ -2896,6 +2968,10 @@ window.UNITS.u1={
          "w": "$8 < 2x$, so $4 < x$ and $x > 4$",
          "r": "Subtract $1$, then divide by positive $2$. There is no flip.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 10 1 | (4,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x > 4$"
@@ -2934,6 +3010,10 @@ window.UNITS.u1={
          "w": "$-6 \\le x$, so $x \\ge -6$",
          "r": "Divide by positive $2$, then write $x$ first.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -10 2 1 | [-6,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x \\ge -6$"
@@ -2985,6 +3065,10 @@ window.UNITS.u1={
          "w": "$6 < m$, so gym A is cheaper for more than $6$ months",
          "r": "Divide by positive $200$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 14000 | line 900,1500 | dash 1100,300 | pt 6,6900 nw (6, 6900) | tag 11,11400 s A | tag 10.4,11740 nw B | xl months | yl total cost (baht)]]",
+         "c": "After 6 months, line A is below line B."
         }
        ],
        "ans": "Gym A is cheaper for more than 6 months"
@@ -3052,8 +3136,8 @@ window.UNITS.u1={
        "r": "$-3$ is included, so it takes a square bracket."
       },
       {
-       "w": "[[nl -8 2 | (-oo,-3]]]",
-       "r": "Closed circle at $-3$, shaded to the left."
+       "f": "[[nl -8 2 | (-oo,-3]]]",
+       "c": "Closed circle at $-3$, shaded to the left."
       }
      ],
      "ans": "$x \\le -3$, or $(-\\infty, -3]$"
@@ -3158,8 +3242,8 @@ window.UNITS.u1={
        "r": "Join the two conditions with $x$ in the middle."
       },
       {
-       "w": "[[nl 1 10 | (3,8]]]",
-       "r": "On a number line: open circle at $3$, closed circle at $8$."
+       "f": "[[nl 1 10 | (3,8]]]",
+       "c": "On a number line: open circle at $3$, closed circle at $8$."
       }
      ],
      "marks": 1
@@ -3192,6 +3276,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -8 4 1 | (-4,oo)]]",
+       "c": ""
+      },
       {
        "w": "$x > -4$",
        "r": "Multiply both sides of $-x < 4$ by $-1$. The sign flips."
@@ -3236,6 +3324,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl -1 7 1 | [1,5)]]",
+       "c": "The open circle shows that 5 is left out."
+      },
+      {
        "w": "$[1, 5)$ means $1 \\le x < 5$",
        "r": "Write the interval as an inequality."
       },
@@ -3262,6 +3354,10 @@ window.UNITS.u1={
          "w": "$(-\\infty, 7)$",
          "r": "$x$ can be any number to the left of $7$. The round bracket leaves out $7$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 10 1 | (-oo,7)]]",
+         "c": ""
         }
        ],
        "ans": "$(-\\infty, 7)$"
@@ -3275,6 +3371,10 @@ window.UNITS.u1={
          "w": "$-4 \\le x \\le 0$",
          "r": "Both brackets are square, so both ends are included.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 3 1 | [-4,0]]]",
+         "c": ""
         }
        ],
        "ans": "$-4 \\le x \\le 0$"
@@ -3377,6 +3477,10 @@ window.UNITS.u1={
          "w": "$(1, 4)$",
          "r": "$1$ is not in $Q$ and $4$ is not in $P$, so neither end is included.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -5 8 1 | both: (1,4)]]",
+         "c": ""
         }
        ],
        "ans": "$(1, 4)$"
@@ -3431,8 +3535,8 @@ window.UNITS.u1={
        "r": "Divide all three parts by 2."
       },
       {
-       "w": "[[nl -5 7 | [-2,4)]]",
-       "r": "The solution is the part between."
+       "f": "[[nl -5 7 | [-2,4)]]",
+       "c": "The solution is the part between."
       }
      ],
      "ans": "$[-2, 4)$"
@@ -3447,8 +3551,8 @@ window.UNITS.u1={
        "r": "Solve each one separately."
       },
       {
-       "w": "[[nl -6 9 | (-oo,-2) U [5,oo)]]",
-       "r": "Keep both pieces."
+       "f": "[[nl -6 9 | (-oo,-2) U [5,oo)]]",
+       "c": "Keep both pieces."
       },
       {
        "w": "$(-\\infty, -2) \\cup [5, \\infty)$",
@@ -3539,8 +3643,8 @@ window.UNITS.u1={
        "r": "AND means that both statements are true at the same time."
       },
       {
-       "w": "[[nl 0 9 | (2,7)]]",
-       "r": "Keep the overlap of the two sets."
+       "f": "[[nl 0 9 | (2,7)]]",
+       "c": "Keep the overlap of the two sets."
       },
       {
        "w": "$x = 5$: $5 > 2$ and $5 < 7$",
@@ -3577,6 +3681,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl 0 8 1 | (2,5]]]",
+       "c": ""
+      },
       {
        "w": "$1 + 5 < 3x - 5 + 5 \\le 10 + 5$",
        "r": "Undo the $-5$ by adding $5$ to all **three** parts."
@@ -3629,8 +3737,8 @@ window.UNITS.u1={
        "r": "Draw the second set."
       },
       {
-       "w": "[[nl -4 6 | (-oo,-1] U (3,oo)]]",
-       "r": "OR keeps everything that is in at least one set."
+       "f": "[[nl -4 6 | (-oo,-1] U (3,oo)]]",
+       "c": "OR keeps everything that is in at least one set."
       }
      ],
      "marks": 1
@@ -3663,6 +3771,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -5 8 1 | (-oo,-2) U (5,oo)]]",
+       "c": ""
+      },
       {
        "w": "$5 < x < -2$ means $x > 5$ **and** $x < -2$",
        "r": "One line with $x$ in the middle always means AND."
@@ -3704,6 +3816,10 @@ window.UNITS.u1={
          "w": "$(-3, 2]$",
          "r": "$-3$ is left out and $2$ is included.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 5 1 | (-3,2]]]",
+         "c": ""
         }
        ],
        "ans": "$(-3, 2]$"
@@ -3737,6 +3853,10 @@ window.UNITS.u1={
          "w": "$(-\\infty, -1] \\cup (4, \\infty)$",
          "r": "OR keeps both pieces.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -4 7 1 | (-oo,-1] U (4,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$(-\\infty, -1] \\cup (4, \\infty)$"
@@ -3783,6 +3903,10 @@ window.UNITS.u1={
          "w": "$-22 \\le C \\le -16$",
          "r": "\"Inclusive\" means that both ends count.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -24 -14 1 | [-22,-16]]]",
+         "c": "Safe temperatures in °C."
         }
        ],
        "ans": "$-22 \\le C \\le -16$"
@@ -3845,6 +3969,10 @@ window.UNITS.u1={
          "w": "$F \\le -8$ or $F \\ge 4$",
          "r": "Write the whole numbers on each side of the safe readings.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -12 8 2 | (-oo,-8] U [4,oo)]]",
+         "c": "Unsafe readings in °F. Only whole numbers are shown on the display."
         }
        ],
        "ans": "$F \\le -8$ or $F \\ge 4$"
@@ -3890,8 +4018,8 @@ window.UNITS.u1={
        "r": "Subtract 3, then multiply by $-1$ and flip."
       },
       {
-       "w": "[[nl -2 9 | x > 5: (5,oo) | x ≤ 2: (-oo,2]]]",
-       "r": "No number is in both rows."
+       "f": "[[nl -2 9 | x > 5: (5,oo) | x ≤ 2: (-oo,2]]]",
+       "c": "No number is in both rows."
       }
      ],
      "ans": "No solution"
@@ -3953,8 +4081,8 @@ window.UNITS.u1={
        "r": "AND needs a number that is in both sets."
       },
       {
-       "w": "[[nl -4 9 | x < -1: (-oo,-1) | x > 6: (6,oo) | AND: none]]",
-       "r": "The arrows point away from each other, so there is no overlap."
+       "f": "[[nl -4 9 | x < -1: (-oo,-1) | x > 6: (6,oo) | AND: none]]",
+       "c": "The arrows point away from each other, so there is no overlap."
       }
      ],
      "marks": 1
@@ -3988,8 +4116,8 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "[[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]]",
-       "r": "Draw one set above the other."
+       "f": "[[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]]",
+       "c": "Draw one set above the other."
       },
       {
        "w": "Every number is in at least one row",
@@ -4026,6 +4154,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl 3 11 1 | x ≥ 7: [7,oo) | x ≤ 7: (-oo,7] | AND: {7}]]",
+       "c": "The two sets share only one number."
+      },
       {
        "w": "$7 \\ge 7$ and $7 \\le 7$ are both true",
        "r": "Test the shared number. It works in both."
@@ -4066,8 +4198,8 @@ window.UNITS.u1={
      ],
      "sol": [
       {
-       "w": "[[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]]",
-       "r": "Draw both sets. Both arrows point right."
+       "f": "[[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]]",
+       "c": "Draw both sets. Both arrows point right."
       },
       {
        "w": "$x > 6$",
@@ -4092,6 +4224,10 @@ window.UNITS.u1={
          "w": "No solution",
          "r": "No number is above $8$ and below $3$, so the two sets do not overlap.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 11 1 | x > 8: (8,oo) | x < 3: (-oo,3) | AND: none]]",
+         "c": ""
         }
        ],
        "ans": "No solution"
@@ -4105,6 +4241,10 @@ window.UNITS.u1={
          "w": "All real numbers",
          "r": "Numbers above $-4$ and numbers up to $0$ cover the whole line together.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -7 4 1 | x > -4: (-4,oo) | x ≤ 0: (-oo,0] | OR: (-oo,oo)]]",
+         "c": ""
         }
        ],
        "ans": "All real numbers"
@@ -4118,6 +4258,10 @@ window.UNITS.u1={
          "w": "$x < -1$",
          "r": "Both arrows point left. AND keeps the smaller set, because every number below $-1$ is also below $5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -5 8 1 | x < 5: (-oo,5) | x < -1: (-oo,-1) | AND: (-oo,-1)]]",
+         "c": ""
         }
        ],
        "ans": "$x < -1$"
@@ -4202,6 +4346,10 @@ window.UNITS.u1={
          "w": "$k = 4$: $\\; x > 4$ and $x < 4$ has no solution, so $k \\ge 4$",
          "r": "Test the endpoint. It is included.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 9 1 | x > 5: (5,oo) | x < 4: (-oo,4) | AND: none]]",
+         "c": "An example with k = 5."
         }
        ],
        "ans": "$k \\ge 4$"
@@ -4238,6 +4386,10 @@ window.UNITS.u1={
          "w": "$\\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$",
          "r": "There is exactly one solution when both endpoints are the same number, $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 9 1 | x ≥ 4: [4,oo) | x ≤ 4: (-oo,4] | AND: {4}]]",
+         "c": "With k = 9 the first inequality is x ≥ 4."
         }
        ],
        "ans": "$k = 9$"
@@ -4391,6 +4543,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl 0 10 1 | {2} U {5} U {8}]]",
+       "c": "The points 2 and 8 are both 3 units from 5."
+      },
+      {
        "w": "$|x - a|$ is the distance from $x$ to $a$",
        "r": "Compare with $|x - 5|$, so $a = 5$."
       },
@@ -4433,6 +4589,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 7 -2 7 | grid | fn abs(x-2) | dash 0,3 | pt -1,3 sw −1 | pt 5,3 se 5]]",
+       "c": "After isolating, the equation is |x − 2| = 3."
+      },
       {
        "w": "$4|x - 2| = 12$",
        "r": "Subtract $1$ from both sides. The aim is to get the absolute value alone."
@@ -4481,6 +4641,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -7 6 -2 12 | grid | fn abs(2x+1) | dash 0,9 | pt -5,9 sw x = −5 | pt 4,9 se x = 4]]",
+       "c": ""
+      },
+      {
        "w": "$2x + 1 = 9$ or $2x + 1 = -9$",
        "r": "The whole **inside** is $9$ or $-9$."
       },
@@ -4523,6 +4687,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -3 9 1 | {-1} U {3} U {7}]]",
+       "c": "Both solutions are 4 units from 3."
+      },
       {
        "w": "Center: $\\frac{-1 + 7}{2} = 3$",
        "r": "The center is halfway between the two solutions."
@@ -4575,6 +4743,10 @@ window.UNITS.u1={
          "w": "$x = -4 + 10 = 6$ or $x = -4 - 10 = -14$",
          "r": "Go $10$ units each way.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -17 9 -3 14 | grid | fn abs(x+4) | dash 0,10 | pt -14,10 sw −14 | pt 6,10 se 6]]",
+         "c": ""
         }
        ],
        "ans": "$x = 6$ or $x = -14$"
@@ -4598,6 +4770,10 @@ window.UNITS.u1={
          "w": "$x = 7$ or $x = -7$",
          "r": "Two numbers are $7$ units away from zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -10 10 -2 10 | grid | fn abs(x) | dash 0,7 | pt -7,7 sw −7 | pt 7,7 se 7]]",
+         "c": "The graph of |x| = 7."
         }
        ],
        "ans": "$x = 7$ or $x = -7$"
@@ -4639,6 +4815,10 @@ window.UNITS.u1={
         },
         {
          "n": "Check $x = -2$: $\\; 5 - 2|-7| = 5 - 14 = -9$."
+        },
+        {
+         "f": "[[plot -4 5 -2 11 | grid | fn abs(3x-1) | dash 0,7 | pt -2,7 sw −2 | pt 2.667,7 se 8/3]]",
+         "c": "After isolating, the equation is |3x − 1| = 7."
         }
        ],
        "ans": "$x = \\dfrac{8}{3}$ or $x = -2$"
@@ -4685,6 +4865,10 @@ window.UNITS.u1={
          "w": "$m = 5.08$ kg or $m = 4.92$ kg",
          "r": "Add $5$ in each case.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 4.88 5.12 0.04 | {4.92} U {5} U {5.08}]]",
+         "c": "The two masses are the same distance from 5 kg."
         }
        ],
        "ans": "$4.92$ kg and $5.08$ kg"
@@ -4708,6 +4892,10 @@ window.UNITS.u1={
          "w": "$|m - 1.95| = 0.1$",
          "r": "Use $|m - \\text{center}| = \\text{distance}$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 1.8 2.1 0.05 | {1.85} U {1.95} U {2.05}]]",
+         "c": "The middle of the two masses is 1.95, and each is 0.1 from it."
         }
        ],
        "ans": "$|m - 1.95| = 0.1$"
@@ -4895,6 +5083,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -6 3 -4 8 | grid | fn abs(4x+7) | dash 0,-2]]",
+       "c": "The graph of |4x + 7| is never below the x-axis, so it never meets y = −2."
+      },
+      {
        "w": "$|4x + 7| \\ge 0$ for every $x$",
        "r": "An absolute value is a distance, so it is never negative."
       },
@@ -4933,6 +5125,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 12 -2 7 | fn abs(x-6) | grid | pt 6,0 s 6]]",
+       "c": "The graph touches the x-axis once. A line above 0 meets it twice."
+      },
       {
        "w": "$x - 6 = k$ or $x - 6 = -k$",
        "r": "Write the two cases."
@@ -4977,6 +5173,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -5 4 -5 7 | grid | fn abs(x+2) | dash 3,0 | pt 1,3 nw (1, 3) | open -0.5,-1.5]]",
+       "c": "The graphs of |x + 2| and 3x meet only at x = 1. At x = −½ the line is below the x-axis."
+      },
+      {
        "w": "$x = 1$: $\\; |1 + 2| = 3$ and $3(1) = 3$",
        "r": "Check in the original equation. The sides are equal, so keep it."
       },
@@ -5008,6 +5208,10 @@ window.UNITS.u1={
          "w": "One solution, $x = -9$",
          "r": "Subtract $9$ from both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -15 2 -2 8 | fn abs(x+9) | grid | pt -9,0 s −9]]",
+         "c": ""
         }
        ],
        "ans": "One solution, $x = -9$"
@@ -5026,6 +5230,10 @@ window.UNITS.u1={
          "w": "No solution",
          "r": "An absolute value is a distance, so it cannot be negative. Do not split into cases.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 5 -6 8 | grid | fn abs(3x) | dash 0,-4]]",
+         "c": "After isolating, the equation is |3x| = −4. The graph never reaches y = −4."
         }
        ],
        "ans": "No solution"
@@ -5069,6 +5277,10 @@ window.UNITS.u1={
          "w": "$x = 3$ or $x = -3$",
          "r": "Both work, so neither is extraneous.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 6 -2 12 | grid | fn abs(2x+3) | dash 1,6 | pt -3,3 w (−3, 3) | pt 3,9 nw (3, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3$ or $x = -3$"
@@ -5107,6 +5319,10 @@ window.UNITS.u1={
          "w": "$x = \\dfrac{1}{2}$: $\\; \\left|-\\dfrac{7}{2}\\right| = \\dfrac{7}{2}$ and $\\dfrac{3}{2} + 2 = \\dfrac{7}{2}$, so $x = \\dfrac{1}{2}$",
          "r": "Check. The sides are equal, so keep it.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 7 -8 9 | grid | fn abs(x-4) | dash 3,2 | pt 0.5,3.5 e (½, 3½) | open -3,-7]]",
+         "c": "The line meets the graph only at x = ½. The other answer, −3, belongs to a part of the line below the x-axis."
         }
        ],
        "ans": "$x = \\dfrac{1}{2}$"
@@ -5170,8 +5386,8 @@ window.UNITS.u1={
        "r": "Divide by 2."
       },
       {
-       "w": "[[nl -5 8 | [-2,5]]]",
-       "r": "One piece."
+       "f": "[[nl -5 8 | [-2,5]]]",
+       "c": "One piece."
       }
      ],
      "ans": "$[-2, 5]$"
@@ -5194,8 +5410,8 @@ window.UNITS.u1={
        "r": "Subtract 1 in each."
       },
       {
-       "w": "[[nl -8 6 | (-oo,-5) U (3,oo)]]",
-       "r": "Two pieces."
+       "f": "[[nl -8 6 | (-oo,-5) U (3,oo)]]",
+       "c": "Two pieces."
       }
      ],
      "ans": "$(-\\infty, -5) \\cup (3, \\infty)$"
@@ -5282,6 +5498,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl -5 9 1 | (-3,7)]]",
+       "c": "The numbers less than 5 away from 2."
+      },
+      {
        "w": "$|x - 2|$ is the distance from $x$ to $2$",
        "r": "Say the inequality in words: this distance is less than $5$."
       },
@@ -5324,6 +5544,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -2 14 | fn abs(3x+1) | grid | dash 0,8 | pt -3,8 sw −3 | pt 2.333,8 se 7/3]]",
+       "c": "The graph is on or above y = 8 in two separate parts."
+      },
       {
        "w": "$|A| \\ge c$ gives $A \\le -c$ or $A \\ge c$",
        "r": "\"At least $8$ from zero\" means far out on either side, so use OR."
@@ -5368,6 +5592,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl -6 6 1 | [-3,3]]]",
+       "c": "Every solution is at most 3 away from 0."
+      },
+      {
        "w": "$-|x| \\ge -3$",
        "r": "Get the absolute value alone first: subtract $4$ from both sides."
       },
@@ -5411,6 +5639,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[nl -7 13 1 | (-oo,-4) U {3} U (10,oo)]]",
+       "c": "The middle of −4 and 10 is 3, and both are 7 away from it."
+      },
+      {
        "w": "Center: $\\frac{-4 + 10}{2} = 3$",
        "r": "The center is halfway between the two ends."
       },
@@ -5451,6 +5683,10 @@ window.UNITS.u1={
          "w": "$(4, 8)$",
          "r": "Neither end is included, so use round brackets.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 1 11 1 | (4,8)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 8)$"
@@ -5474,6 +5710,10 @@ window.UNITS.u1={
          "w": "$(-\\infty, -8] \\cup [2, \\infty)$",
          "r": "Both ends are included, so use square brackets there.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -11 5 1 | (-oo,-8] U [2,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$(-\\infty, -8] \\cup [2, \\infty)$"
@@ -5573,6 +5813,10 @@ window.UNITS.u1={
          "w": "$b = 6.5 - 2.5 = 4$",
          "r": "$b$ is the distance from the center to an end.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -3 8 1 | [-1.5,6.5]]]",
+         "c": ""
         }
        ],
        "ans": "$a = 2.5$ and $b = 4$"
@@ -5706,6 +5950,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -14 0 -6 6 | grid | fn abs(x+8) | dash 0,-4]]",
+       "c": "After isolating, the inequality is |x + 8| < −4. The graph is never that low."
+      },
+      {
        "w": "$|x + 8| < -4$",
        "r": "Get the absolute value alone: add $5$ to both sides."
       },
@@ -5744,6 +5992,10 @@ window.UNITS.u1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 16 -3 8 | grid | fn abs(x-9) | dash 0,-1]]",
+       "c": "The whole graph is above y = −1."
+      },
       {
        "w": "$|x - 9| \\ge 0$ for every $x$",
        "r": "An absolute value is a distance."
@@ -5784,6 +6036,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -2 7 | fn abs(2x-6) | grid | pt 3,0 s 3]]",
+       "c": "The graph is never below the x-axis, and it touches the axis only at x = 3."
+      },
+      {
        "w": "$|2x - 6| \\ge 0$, so $|2x - 6| \\le 0$ needs $|2x - 6| = 0$",
        "r": "A distance cannot be below $0$. Only the equality can be true."
       },
@@ -5823,6 +6079,10 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -5 6 | grid | fn abs(x) | dash 0,-3]]",
+       "c": "The whole graph is above y = −3."
+      },
+      {
        "w": "$|x| \\ge 0 > -3$ for every $x$",
        "r": "This one line shows that every number is a solution."
       },
@@ -5849,6 +6109,10 @@ window.UNITS.u1={
          "w": "$|x + 5| \\ge 0$, so it is never below $-1$: no solution",
          "r": "A distance is never negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -11 2 -3 6 | grid | fn abs(x+5) | dash 0,-1]]",
+         "c": "The graph is never below y = −1."
         }
        ],
        "ans": "No solution"
@@ -5875,6 +6139,10 @@ window.UNITS.u1={
          "w": "$x - 7 = 0$, so $x = 7$",
          "r": "A distance cannot be below $0$, so it must be exactly $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 3 11 1 | {7}]]",
+         "c": ""
         }
        ],
        "ans": "$x = 7$"
@@ -5908,6 +6176,10 @@ window.UNITS.u1={
          "w": "No solution",
          "r": "A distance is never negative, so it cannot be $-2$ or less.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -3 7 -4 6 | grid | fn abs(x-2) | dash 0,-2]]",
+         "c": "After isolating, the inequality is |x − 2| ≤ −2."
         }
        ],
        "ans": "No solution"
@@ -5931,6 +6203,10 @@ window.UNITS.u1={
          "w": "All real numbers except $-3$",
          "r": "Every distance is greater than $0$, unless $x + 3 = 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -8 2 1 | (-oo,-3) U (-3,oo)]]",
+         "c": ""
         }
        ],
        "ans": "All real numbers except $-3$"
@@ -5977,6 +6253,10 @@ window.UNITS.u1={
          "w": "$-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$",
          "r": "\"Less than\" means AND. Add $5$ to all three parts.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -1 11 1 | (1,9)]]",
+         "c": ""
         }
        ],
        "ans": "$(1, 9)$"
@@ -5995,6 +6275,10 @@ window.UNITS.u1={
          "w": "$3 - k = 2$, so $k = 1$",
          "r": "Compare with $|x - 5| < 3 - k$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 10 1 | (3,7)]]",
+         "c": "The ends 3 and 7 are both 2 away from 5."
         }
        ],
        "ans": "$k = 1$"
@@ -6084,6 +6368,10 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "f": "[[nl 0 10 1 | {0.99} U {5} U {8.9} U {9.487}]]",
+     "c": "In order: 0.99, 5, 8.9 and √90, which is about 9.49."
+    },
+    {
      "w": "$\\sqrt{81} < \\sqrt{90} < \\sqrt{100}$, so $9 < \\sqrt{90} < 10$",
      "r": "Compare $90$ with the nearest perfect squares."
     },
@@ -6127,6 +6415,10 @@ window.UNITS.u1={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 4 -7 9 | grid | line 4,3 | dash 4,-1]]",
+     "c": "With k = 4 the two lines are parallel."
+    },
     {
      "w": "$4x + 3 = 4x - 1$",
      "r": "The $x$-terms cancel only when their coefficients are equal, so try $k = 4$."
@@ -6218,6 +6510,10 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "f": "[[nl -10 2 1 | (-oo,-4)]]",
+     "c": ""
+    },
+    {
      "w": "$-3x > 12$",
      "r": "Step 1 is correct: subtract $8$ from both sides."
     },
@@ -6266,6 +6562,10 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "f": "[[nl -7 5 1 | [-5,2)]]",
+     "c": ""
+    },
+    {
      "w": "Square bracket at $-5$: $\\; x \\ge -5$. Round bracket at $2$: $\\; x < 2$",
      "r": "Read each end of the interval."
     },
@@ -6309,6 +6609,10 @@ window.UNITS.u1={
     }
    ],
    "sol": [
+    {
+     "f": "[[nl 0 9 1 | x > 6: (6,oo) | x < 3: (-oo,3) | AND: none]]",
+     "c": "An example with a = 6 and b = 3."
+    },
     {
      "w": "$a < b$: the numbers between $a$ and $b$ work",
      "r": "There is an overlap only in this case."
@@ -6357,6 +6661,10 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "f": "[[nl -10 0 1 | {-8} U {-6} U {-4}]]",
+     "c": ""
+    },
+    {
      "w": "$|x + 6| = |x - (-6)|$",
      "r": "Write the inside as a subtraction to see the center."
     },
@@ -6404,6 +6712,10 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "f": "[[plot -4 5 -5 7 | grid | fn abs(x+1) | dash 4,-2 | pt 1,2 e (1, 2)]]",
+     "c": "The graphs meet only once, although the algebra gives two possible answers."
+    },
+    {
      "w": "$x + 1 = 4x - 2$ gives $x = 1$, and $x + 1 = -(4x - 2)$ gives $x = \\frac{1}{5}$",
      "r": "These are the two possible answers."
     },
@@ -6450,6 +6762,10 @@ window.UNITS.u1={
     }
    ],
    "sol": [
+    {
+     "f": "[[nl -4 10 1 | (-2,8)]]",
+     "c": "The middle is 3, and the ends are 5 away from it."
+    },
     {
      "w": "Center: $\\frac{-2 + 8}{2} = 3$",
      "r": "The center is halfway between the ends."
@@ -6618,6 +6934,10 @@ window.UNITS.u1={
       },
       {
        "n": "Check: $7 - 2(5) = -3$ and $3 - 2(3) = -3$."
+      },
+      {
+       "f": "[[plot -1 6 -12 18 | line -6,15 | dash -2,3 | pt 3,-3 ne (3, −3)]]",
+       "c": "The graphs of the two sides meet at x = 3."
       }
      ],
      "ans": "$x = 3$"
@@ -6695,6 +7015,10 @@ window.UNITS.u1={
        "w": "$x \\le -21$, for example $x = -30$",
        "r": "Any integer that is $-21$ or less is correct. Check: $\\frac{30}{7} = 4.29 \\ge 3$.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl -35 0 5 | (-oo,-21]]]",
+       "c": ""
       }
      ],
      "ans": "$x \\le -21$, for example $x = -30$"
@@ -6732,6 +7056,10 @@ window.UNITS.u1={
        "w": "$10 < x$, so $x > 10$",
        "r": "Subtract $4x$ and add $2$ on both sides, then write $x$ first.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 0 20 2 | (10,oo)]]",
+       "c": ""
       }
      ],
      "ans": "$x > 10$"
@@ -6885,6 +7213,10 @@ window.UNITS.u1={
        "w": "$2x = 14$ or $2x = -4$, so $x = 7$ or $x = -2$",
        "r": "Add $5$ in each case, then divide by $2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 9 -2 12 | grid | fn abs(2x-5) | dash 0,9 | pt -2,9 sw −2 | pt 7,9 se 7]]",
+       "c": "After isolating, the equation is |2x − 5| = 9."
       }
      ],
      "ans": "$x = 7$ or $x = -2$"
@@ -6927,6 +7259,10 @@ window.UNITS.u1={
        "w": "$x = 2$: $\\; |4| = 4$ but $2 - 6 = -4$, so there is no solution",
        "r": "Check. Reject this one too. Both answers are extraneous.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 9 -9 10 | grid | fn abs(3x-2) | dash 1,-6]]",
+       "c": "The two graphs never meet."
       }
      ],
      "ans": "No solution"
@@ -6969,6 +7305,10 @@ window.UNITS.u1={
        "w": "$(-\\infty, -1] \\cup [7, \\infty)$",
        "r": "Both ends are included.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl -4 10 1 | (-oo,-1] U [7,oo)]]",
+       "c": ""
       }
      ],
      "ans": "$(-\\infty, -1] \\cup [7, \\infty)$"
@@ -7006,6 +7346,10 @@ window.UNITS.u1={
        "w": "$x + 6 = 0$, so $x = -6$",
        "r": "A distance cannot be below $0$, so it must be exactly $0$.",
        "m": "R1"
+      },
+      {
+       "f": "[[nl -10 -2 1 | {-6}]]",
+       "c": ""
       }
      ],
      "ans": "$x = -6$"
@@ -7056,6 +7400,10 @@ window.UNITS.u1={
        "w": "$600 = 40n$, so $n = 15$ shirts",
        "r": "Subtract $120n$, then divide by $40$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 32 0 5000 | line 120,600 | dash 160,0 | pt 15,2400 nw (15, 2400) | tag 28,3960 se A | tag 27,4320 nw B | xl number of shirts n | yl cost (baht)]]",
+       "c": ""
       }
      ],
      "ans": "$n = 15$"
@@ -7079,6 +7427,10 @@ window.UNITS.u1={
        "w": "$20 \\le n \\le 30$, so from $20$ to $30$ shirts",
        "r": "Divide all three parts by $120$.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 15 35 5 | [20,30]]]",
+       "c": ""
       }
      ],
      "ans": "From 20 to 30 shirts"
@@ -7149,6 +7501,10 @@ window.UNITS.u1={
        "w": "$23.5 \\le T \\le 28.5$, or $[23.5, 28.5]$",
        "r": "Add $26$ to all three parts.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 22 30 1 | [23.5,28.5]]]",
+       "c": ""
       }
      ],
      "ans": "$[23.5, 28.5]$"
@@ -7167,6 +7523,10 @@ window.UNITS.u1={
        "w": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$",
        "r": "The ends are safe, so leave them out with round brackets.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 22 30 1 | (-oo,23.5) U (28.5,oo)]]",
+       "c": ""
       }
      ],
      "ans": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$"
@@ -7230,6 +7590,10 @@ window.UNITS.u1={
        "w": "$x = 6$: $\\; |6| = 6$. $\\quad x = 2$: $\\; |-2| = 2$",
        "r": "Check both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 8 -3 9 | grid | fn abs(2x-6) | dash 1,0 | pt 2,2 w (2, 2) | pt 6,6 w (6, 6)]]",
+       "c": ""
       }
      ],
      "ans": "$x = 6$ or $x = 2$"
@@ -7276,6 +7640,10 @@ window.UNITS.u1={
        "w": "No solution",
        "r": "Both answers are extraneous.",
        "m": "AG"
+      },
+      {
+       "f": "[[plot -2 8 -7 9 | grid | fn abs(2x-6) | dash 1,-5]]",
+       "c": "The line is always below the graph."
       }
      ],
      "ans": "Both answers are extraneous, so there is no solution"
@@ -7294,7 +7662,7 @@ window.UNITS.u1={
    "type": "frq",
    "level": "Multistage",
    "title": "A square garden",
-   "stem": "The side of a square garden is $s$ meters. Its area must be at least $50$ m² and at most $128$ m².",
+   "stem": "The side of a square garden is $s$ meters. Its area must be at least $50$ m² and at most $128$ m².\n\n[[geo auto 170 130 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s | side 5,5 5,0 s]]",
    "parts": [
     {
      "label": "a",
@@ -7328,6 +7696,10 @@ window.UNITS.u1={
        "w": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$",
        "r": "Both ends are included.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 6 12 1 | [7.071,11.314]]]",
+       "c": "5√2 is about 7.07 and 8√2 is about 11.31."
       }
      ],
      "ans": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$"

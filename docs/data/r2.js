@@ -43,6 +43,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[map 1 2 3 | 4 6 | 1>4 2>4 3>6 | Input ; Output]]",
+       "c": "Each input has one arrow. Two inputs may share an output."
+      },
+      {
        "w": "One input, one output",
        "r": "Think of a function as a rule. The same input must always give the same result."
       },
@@ -86,6 +90,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[map 1 4 6 | 2 3 5 7 | 1>2 4>3 4>5 6>7 | x ; y]]",
+       "c": "The input 4 has two arrows."
+      },
+      {
        "w": "Look for a repeated $x$-value",
        "r": "Only a repeated input can stop a relation from being a function."
       },
@@ -125,6 +133,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -2 7 -4 4 | grid | par 1,0,0 ; 1,0 ; -2.3 2.3 | va 2 | dots 2,1.414 2,-1.414]]",
+       "c": "An example: the line x = 2 meets this graph at two points, so x = 2 has two outputs."
+      },
+      {
        "w": "Points on $x = 2$ all have the input $2$",
        "r": "A vertical line collects the points with one $x$-value."
       },
@@ -156,6 +168,10 @@ window.UNITS.r2={
          "w": "It is a function",
          "r": "No input repeats, so each has one output. The output $1$ may appear twice.",
          "m": "R1"
+        },
+        {
+         "f": "[[map -4 -1 0 3 | 1 6 8 | -4>1 -1>6 0>1 3>8 | x ; y]]",
+         "c": ""
         }
        ],
        "ans": "Yes, it is a function."
@@ -174,6 +190,10 @@ window.UNITS.r2={
          "w": "It is not a function",
          "r": "One input has two different outputs.",
          "m": "R1"
+        },
+        {
+         "f": "[[map 1 3 5 | -2 0 2 4 | 5>2 3>0 5>-2 1>4 | x ; y]]",
+         "c": ""
         }
        ],
        "ans": "No, it is not a function."
@@ -266,6 +286,10 @@ window.UNITS.r2={
          "w": "It is discrete",
          "r": "You can buy only whole pens, so the graph is separate points.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 6 0 80 | dots 0,0 1,15 2,30 3,45 4,60 5,75 | xl pens | yl cost (baht)]]",
+         "c": ""
         }
        ],
        "ans": "A function, and discrete"
@@ -284,6 +308,10 @@ window.UNITS.r2={
          "w": "It is continuous",
          "r": "The graph is a line segment with no gaps.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 12 0 70 | seg 0,0 10,60 cc | xl time (minutes) | yl volume (L)]]",
+         "c": ""
         }
        ],
        "ans": "Continuous"
@@ -535,6 +563,10 @@ window.UNITS.r2={
          "w": "$x = -4$ and $x = 1$",
          "r": "The line meets the graph at $(-4, 1)$ and $(1, 1)$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | seg -6,-2 -2,4 cc | seg -2,4 4,-2 -c | ha 1 | pt -4,1 nw (−4, 1) | pt 1,1 ne (1, 1)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -4$ and $x = 1$"
@@ -625,6 +657,10 @@ window.UNITS.r2={
          "w": "The output is $8$",
          "r": "Read the $y$-coordinate.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -4 12 | grid | line 3,2 | dash -1,10 | pt 2,8 e (2, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 2$, and the output is $8$"
@@ -695,6 +731,10 @@ window.UNITS.r2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 7 0 8 | grid | dots 1,4 2,6 5,4 | guide 0,4 5,4 | guide 0,6 2,6]]",
+       "c": "The points use only the heights 4 and 6."
+      },
       {
        "w": "Outputs: $4$, $6$, $4$",
        "r": "Read the second coordinate of each point."
@@ -774,6 +814,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 7 -7 7 | grid | fn (x-2)^2-5 | pt 2,-5 s (2, −5)]]",
+       "c": "An example. The graph uses −5 and every height above it."
+      },
+      {
        "w": "Lowest $y$-value: $-5$",
        "r": "Use the $y$-coordinate of the lowest point."
       },
@@ -805,6 +849,10 @@ window.UNITS.r2={
          "w": "Range: $\\{-1, 2, 7\\}$",
          "r": "List the $y$-coordinates once each, in order.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -3 9 | grid | dots -3,7 0,2 4,2 6,-1]]",
+         "c": ""
         }
        ],
        "ans": "Domain $\\{-3, 0, 4, 6\\}$, range $\\{-1, 2, 7\\}$"
@@ -861,6 +909,10 @@ window.UNITS.r2={
          "w": "$[-3, 5)$",
          "r": "Use the same ends for the outputs.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | seg -5,-3 3,5 co | guide -5,0 -5,-3 | guide 3,0 3,5 | guide 0,-3 -5,-3 | guide 0,5 3,5]]",
+         "c": "The dashed lines show the first and last values of x and y."
         }
        ],
        "ans": "Domain $-5 \\le x < 3$, $[-5, 3)$. Range $-3 \\le y < 5$, $[-3, 5)$."
@@ -930,6 +982,10 @@ window.UNITS.r2={
          "w": "$0 \\le h \\le 18$, or $[0, 18]$",
          "r": "Write the smaller number first.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 14 0 20 | seg 0,18 12,0 cc | tag 0,18 ne (0, 18) | tag 12,0 ne (12, 0) | xl time t (hours) | yl height (cm)]]",
+         "c": ""
         }
        ],
        "ans": "$0 \\le h \\le 18$"
@@ -953,6 +1009,10 @@ window.UNITS.r2={
          "w": "Not a function: $x = 0$ gives $y = 3$ and $y = -3$",
          "r": "One input has two outputs.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 5 -5 5 | grid | seg -3,0 2,5 | seg -3,0 2,-5 | va 0]]",
+         "c": "A vertical line such as x = 0 meets the graph twice."
         }
        ],
        "ans": "Domain $[-3, \\infty)$, range $(-\\infty, \\infty)$, not a function"
@@ -1005,6 +1065,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -3 5 | grid | line 0,2 | pt -3,2 n | pt 4,2 n]]",
+       "c": "The line does not go up or down: the rise is 0."
+      },
+      {
        "w": "$m = \\dfrac{y_2 - y_1}{x_2 - x_1} = \\dfrac{0}{x_2 - x_1} = 0$",
        "r": "The $y$-values are equal, so the top of the fraction is $0$."
       },
@@ -1042,6 +1106,10 @@ window.UNITS.r2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 7 -1 9 | grid | line -2,9 | slope 1,7 4,1 | pt 1,7 sw (1, 7) | pt 4,1 ne]]",
+       "c": "The line falls 6 while it runs 3, so the slope is −2."
+      },
       {
        "w": "$m = \\dfrac{y_2 - y_1}{x_2 - x_1} = \\dfrac{1 - 7}{4 - 1}$",
        "r": "Take second minus first on the top **and** the bottom."
@@ -1113,6 +1181,10 @@ window.UNITS.r2={
          "w": "$m = \\dfrac{-4}{8} = -\\dfrac{1}{2}$",
          "r": "Work out the top and the bottom, then simplify.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -2 8 | grid | line -0.5,4 | slope -2,5 6,1 | pt -2,5 sw (−2, 5) | pt 6,1 e (6, 1)]]",
+         "c": ""
         }
        ],
        "ans": "$-\\dfrac{1}{2}$"
@@ -1172,6 +1244,10 @@ window.UNITS.r2={
          "w": "$m_B = \\dfrac{-4 - 2}{0 - (-2)} = \\dfrac{-6}{2} = -3$",
          "r": "The line falls, so the slope is negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | line 0.667,1 | line -3,-4 | slope -3,-1 3,3 | slope -3,5 -2,2 | name 6,3.6 A | name -4.6,4.5 B]]",
+         "c": ""
         }
        ],
        "ans": "$m_A = \\dfrac{2}{3}$ and $m_B = -3$"
@@ -1223,6 +1299,10 @@ window.UNITS.r2={
          "w": "$k = 9$",
          "r": "Subtract $6$, then multiply by $-1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 6 -1 11 | grid | line 0.75,6.75 | pt -1,6 nw (−1, 6) | pt 3,9 nw (3, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$k = 9$"
@@ -1264,6 +1344,10 @@ window.UNITS.r2={
          "w": "Yes",
          "r": "The slopes are equal and the middle point is shared, so the points are on one line.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 14 0 13 | grid | line 0.75,2 | dots 0,2 4,5 12,11]]",
+         "c": ""
         }
        ],
        "ans": "Yes"
@@ -1316,6 +1400,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 8 -2 6 | grid | line -0.667,4 | pt 0,4 nw (0, 4) | slope 0,4 3,2]]",
+       "c": "Start at (0, 4), then go 3 right and 2 down."
+      },
+      {
        "w": "$b = 4$, so plot $(0, 4)$",
        "r": "In $y = mx + b$ the $y$-intercept is $(0, b)$."
       },
@@ -1359,6 +1447,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -7 6 | grid | line 5,-17 | pt 3,-2 e (3, −2)]]",
+       "c": ""
+      },
+      {
        "w": "$y - y_1 = m(x - x_1)$",
        "r": "Compare with point-slope form."
       },
@@ -1398,6 +1490,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4 4 | grid | line -0.25,0 | dash 0.25,0 | pt 0,0 se | pt -4,-1 s | pt 4,-1 s]]",
+       "c": "Down 1 and left 4 leads to the dashed line, with a positive slope. Down 1 and right 4 stays on the solid line."
+      },
+      {
        "w": "$-\\dfrac{1}{4} = \\dfrac{-1}{4}$",
        "r": "Down $1$ and right $4$."
       },
@@ -1426,7 +1522,7 @@ window.UNITS.r2={
          "m": "M1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | line 1.5,-5 | @ 0,-5 2,-2]]",
+         "w": "[[plot -8 8 -6 6 | grid | line 1.5,-5 | slope 0,-5 2,-2 | pt 0,-5 w (0, −5) | pt 2,-2 nw (2, −2)]]",
          "r": "Draw a straight line through both points.",
          "m": "A1"
         }
@@ -1472,7 +1568,7 @@ window.UNITS.r2={
          "m": "M1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | line -2,-5 | @ -3,1 -2,-1]]",
+         "w": "[[plot -8 8 -6 6 | grid | line -2,-5 | pt -3,1 e (−3, 1) | pt -2,-1 e (−2, −1)]]",
          "r": "Draw a straight line through both points.",
          "m": "A1"
         }
@@ -1511,6 +1607,10 @@ window.UNITS.r2={
          "w": "$y + 7 = \\dfrac{1}{3}(x - 4)$",
          "r": "$y - (-7)$ becomes $y + 7$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 10 -11 2 | grid | line 0.333,-8.333 | pt 4,-7 nw (4, −7)]]",
+         "c": ""
         }
        ],
        "ans": "$y + 7 = \\dfrac{1}{3}(x - 4)$"
@@ -1523,7 +1623,7 @@ window.UNITS.r2={
      "type": "frq",
      "level": "Advanced",
      "title": "Filling a pool",
-     "stem": "A pool already holds some water. A pump adds water at a steady rate. After $3$ hours there are $34$ m$^3$ in the pool, and after $8$ hours there are $64$ m$^3$.",
+     "stem": "A pool already holds some water. A pump adds water at a steady rate. After $3$ hours there are $34$ m$^3$ in the pool, and after $8$ hours there are $64$ m$^3$.\n\n[[plot 0 16 0 120 | dots 3,34 8,64 | xl time t (hours) | yl volume V (m³)]]",
      "parts": [
       {
        "label": "a",
@@ -1606,6 +1706,10 @@ window.UNITS.r2={
          "w": "$6t = 84$, so $t = 14$ hours",
          "r": "Subtract $16$, then divide by $6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 16 0 120 | fn 6x+16 | pt 0,16 se (0, 16) | pt 14,100 nw (14, 100) | xl time t (hours) | yl volume V (m³)]]",
+         "c": ""
         }
        ],
        "ans": "$16$ m$^3$ at the start; after $14$ hours"
@@ -1658,6 +1762,10 @@ window.UNITS.r2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 9 -10 3 | grid | line 1.333,-8 | pt 6,0 nw (6, 0)]]",
+       "c": "On the x-axis, y = 0."
+      },
       {
        "w": "$4x - 3(0) = 24$",
        "r": "On the $x$-axis, $y = 0$."
@@ -1737,6 +1845,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 3 -4 4 | grid | vl -3 | pt -3,0 ne (−3, 0)]]",
+       "c": ""
+      },
+      {
        "w": "$(-3, 0)$, $(-3, 2)$ and $(-3, -5)$ all satisfy $x = -3$",
        "r": "$x$ is fixed and $y$ is free."
       },
@@ -1770,7 +1882,7 @@ window.UNITS.r2={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | line -0.75,3 | @ 4,0 0,3]]",
+         "w": "[[plot -3 7 -3 5 | grid | line -0.75,3 | pt 4,0 ne (4, 0) | pt 0,3 ne (0, 3)]]",
          "r": "Draw the line through the two intercepts.",
          "m": "A1"
         }
@@ -1837,6 +1949,10 @@ window.UNITS.r2={
          "w": "$x = 0$: $\\; -5y = -10$, so $(0, 2)$",
          "r": "Put $x = 0$ into the original equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 4 -3 5 | grid | line 0.4,2 | pt -5,0 nw (−5, 0) | pt 0,2 nw (0, 2)]]",
+         "c": ""
         }
        ],
        "ans": "$(-5, 0)$ and $(0, 2)$"
@@ -1893,6 +2009,10 @@ window.UNITS.r2={
          "w": "Area $= \\dfrac{1}{2}(6)(9) = 27$ square units",
          "r": "Use $A = \\tfrac12 bh$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 9 -2 11 | grid | tri 0,0 6,0 0,9 | line -1.5,9 | pt 6,0 ne (6, 0) | pt 0,9 ne (0, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$27$ square units"
@@ -1921,6 +2041,10 @@ window.UNITS.r2={
          "w": "Area $= \\dfrac{1}{2}(8 - 2)(5 - (-1)) = \\dfrac{1}{2}(6)(6) = 18$ square units",
          "r": "The base is $6$ and the height is $6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 10 -3 7 | grid | tri 2,-1 8,-1 2,5 | vl 2 | line 0,-1 | line -1,7 | pt 2,-1 sw (2, −1) | pt 8,-1 ne (8, −1) | pt 2,5 ne (2, 5)]]",
+         "c": ""
         }
        ],
        "ans": "$18$ square units"
@@ -2031,6 +2155,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 5 -13 5 | grid | line 4,-9 | pt 0,-9 e (0, −9)]]",
+       "c": ""
+      },
+      {
        "w": "$m = 4$ and $b = -9$",
        "r": "The point has $x = 0$, so it is the $y$-intercept."
       },
@@ -2069,6 +2197,10 @@ window.UNITS.r2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 8 -8 6 | grid | line 2,-7 | pt 5,3 e (5, 3) | pt 0,-7 e (0, −7)]]",
+       "c": "The line crosses the y-axis at −7."
+      },
       {
        "w": "$3 = 2(5) + b$",
        "r": "Substitute the point to find $b$."
@@ -2121,6 +2253,10 @@ window.UNITS.r2={
          "w": "$y = -3x + 6 + 4 = -3x + 10$",
          "r": "Expand, then add $4$ to both sides.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -4 11 | grid | line -3,10 | pt 2,4 ne (2, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -3x + 10$"
@@ -2144,6 +2280,10 @@ window.UNITS.r2={
          "w": "$y = 3x - 5$",
          "r": "Check with the other point: $3(5) - 5 = 10$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -6 12 | grid | line 3,-5 | pt 1,-2 e (1, −2) | pt 5,10 w (5, 10)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x - 5$"
@@ -2172,6 +2312,10 @@ window.UNITS.r2={
          "w": "$m = \\dfrac{-12}{6} = -2$",
          "r": "Work out the top and the bottom.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 6 -7 9 | grid | line -2,-1 | slope -4,7 2,-5 | pt -4,7 w (−4, 7) | pt 2,-5 e (2, −5)]]",
+         "c": ""
         }
        ],
        "ans": "$-2$"
@@ -2290,6 +2434,10 @@ window.UNITS.r2={
          "w": "$h = 3600$ m",
          "r": "Multiply both sides by $-300$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4000 80 102 | fn 100-x/300 | pt 1500,95 ne (1500, 95) | pt 3600,88 sw (3600, 88) | xl height h (m) | yl boiling point (°C)]]",
+         "c": ""
         }
        ],
        "ans": "$3600$ m"
@@ -2342,6 +2490,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -5 5 | grid | line 0.4,0 | dash -2.5,0]]",
+       "c": "The lines meet at a right angle."
+      },
+      {
        "w": "$m_1 \\times m_2 = -1$",
        "r": "The slopes of perpendicular lines multiply to $-1$."
       },
@@ -2380,6 +2532,10 @@ window.UNITS.r2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 5 -7 7 | grid | line 3,1 | dash 3,-3.5]]",
+       "c": "The lines have the same slope and different y-intercepts."
+      },
       {
        "w": "$-2y = -6x + 7$, so $y = 3x - \\dfrac{7}{2}$",
        "r": "Write the second line in slope-intercept form."
@@ -2420,6 +2576,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -2 7 -2 6 | grid | line 0,4 | vl 3 | pt 3,1 e (3, 1)]]",
+       "c": ""
+      },
+      {
        "w": "$y = 4$ has slope $0$",
        "r": "It is a horizontal line."
       },
@@ -2456,6 +2616,10 @@ window.UNITS.r2={
          "w": "Perpendicular",
          "r": "A product of $-1$ means a right angle.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 7 -5 6 | grid | line 0.333,-2 | dash -3,5]]",
+         "c": ""
         }
        ],
        "ans": "Perpendicular"
@@ -2474,6 +2638,10 @@ window.UNITS.r2={
          "w": "$y = -5x + 8$",
          "r": "$(0, 8)$ is the $y$-intercept.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 5 -4 10 | grid | line -5,2 | dash -5,8 | pt 0,8 ne (0, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -5x + 8$"
@@ -2507,6 +2675,10 @@ window.UNITS.r2={
          "w": "$y = \\dfrac{3}{2}x - 7$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -8 7 | grid | line 1.5,5 | dash 1.5,-7 | pt 4,-1 e (4, −1)]]",
+         "c": ""
         }
        ],
        "ans": "$y = \\dfrac{3}{2}x - 7$"
@@ -2535,6 +2707,10 @@ window.UNITS.r2={
          "w": "$y = -2x - 1$",
          "r": "Expand to $-2x - 6$, then add $5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 8 -6 7 | grid | line 0.5,-3 | dash -2,-1 | pt -3,5 e (−3, 5)]]",
+         "c": ""
         }
        ],
        "ans": "$y = -2x - 1$"
@@ -2547,7 +2723,7 @@ window.UNITS.r2={
      "type": "frq",
      "level": "Advanced",
      "title": "What shape is it?",
-     "stem": "The points are $A(-2, 1)$, $B(2, 3)$, $C(4, -1)$ and $D(0, -3)$.",
+     "stem": "The points are $A(-2, 1)$, $B(2, 3)$, $C(4, -1)$ and $D(0, -3)$.\n\n[[plot -5 7 -5 5 | grid | poly -2,1 2,3 4,-1 0,-3 | pt -2,1 nw A(−2, 1) | pt 2,3 n B(2, 3) | pt 4,-1 e C(4, −1) | pt 0,-3 s D(0, −3)]]",
      "parts": [
       {
        "label": "a",
@@ -2661,6 +2837,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot 0 9 0 7 | grid | seg 1,2 7,6 cc | pt 4,4 nw M | tag 1,2 w A | tag 7,6 e B]]",
+       "c": "M is halfway across and halfway up."
+      },
+      {
        "w": "$M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$",
        "r": "Halfway between two numbers is their mean."
       }
@@ -2696,6 +2876,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot 0 6 0 7 | grid | seg 1,2 4,6 cc | slope 1,2 4,6 | name 2.1,4.4 5]]",
+       "c": "The distance is the hypotenuse of a right triangle with legs 3 and 4."
+      },
+      {
        "w": "$d = \\sqrt{(4 - 1)^2 + (6 - 2)^2} = \\sqrt{9 + 16}$",
        "r": "Substitute into the distance formula."
       },
@@ -2710,7 +2894,7 @@ window.UNITS.r2={
      "id": "r2-p9-m3",
      "type": "mcq",
      "kind": "First step",
-     "stem": "$M(2, 5)$ is the midpoint of $AB$, and $A$ is $(-1, 3)$. Which equation finds the $x$-coordinate of $B$?",
+     "stem": "$M(2, 5)$ is the midpoint of $AB$, and $A$ is $(-1, 3)$. Which equation finds the $x$-coordinate of $B$?\n\n[[plot -3 7 0 9 | grid | seg -1,3 2,5 | pt -1,3 w A(−1, 3) | pt 2,5 se M(2, 5)]]",
      "opts": [
       {
        "t": "$-1 + x = 2$",
@@ -2766,6 +2950,10 @@ window.UNITS.r2={
          "w": "$M = (1, 5)$",
          "r": "Work out each mean.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | pt 1,5 ne (1, 5) | tag -3,8 w P | tag 5,2 e Q]]",
+         "c": ""
         }
        ],
        "ans": "$(1, 5)$"
@@ -2789,6 +2977,10 @@ window.UNITS.r2={
          "w": "$d = \\sqrt{100} = 10$",
          "r": "Add, then take the square root.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -1 10 | grid | seg -3,8 5,2 cc | slope -3,8 5,2 | tag -3,8 w P | tag 5,2 e Q]]",
+         "c": ""
         }
        ],
        "ans": "$10$"
@@ -2822,6 +3014,10 @@ window.UNITS.r2={
          "w": "$d = 6.71$ $(6.7082\\ldots)$",
          "r": "Evaluate and round.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 7 -3 4 | grid | seg -2,-1 4,2 cc | slope -2,-1 4,2]]",
+         "c": ""
         }
        ],
        "ans": "$3\\sqrt{5} \\approx 6.71$"
@@ -2845,6 +3041,10 @@ window.UNITS.r2={
          "w": "$1 + y = -4$, so $y = -5$ and $D$ is $(-1, -5)$",
          "r": "Multiply by $2$, then subtract $1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 10 -7 3 | grid | seg -1,-5 7,1 cc | pt 3,-2 se M(3, −2) | tag 7,1 ne C(7, 1) | tag -1,-5 sw D(−1, −5)]]",
+         "c": ""
         }
        ],
        "ans": "$(-1, -5)$"
@@ -2896,6 +3096,10 @@ window.UNITS.r2={
          "w": "Yes, because the distance equals the radius",
          "r": "$5 = 5$.",
          "m": "R1"
+        },
+        {
+         "f": "[[geo auto | circ -1,5 5 | seg -4,1 2,9 | seg -1,5 3,8 | dot -1,5 -4,1 2,9 3,8 | tag -4,1 sw A(−4, 1) | tag 2,9 ne B(2, 9) | tag 3,8 e P(3, 8) | tag -1,5 nw C(−1, 5) | side -1,5 3,8 5]]",
+         "c": ""
         }
        ],
        "ans": "Yes"
@@ -2919,6 +3123,10 @@ window.UNITS.r2={
          "w": "Area $= \\dfrac{1}{2} \\times 7\\sqrt{2} \\times \\sqrt{2} = \\dfrac{1}{2}(14) = 7$",
          "r": "These two sides are the base and the height.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | circ -1,5 5 | part -4,1 3,8 2,9 | rt 3,8 2,9 -4,1 | tag -4,1 sw A | tag 2,9 ne B | tag 3,8 e P]]",
+         "c": "The angle at P is a right angle, so AP and BP are the base and height."
         }
        ],
        "ans": "$7$ square units"
@@ -2972,6 +3180,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -9 3 -3 6 | grid | fn abs(x+4)-1 | pt -4,-1 s (−4, −1)]]",
+       "c": ""
+      },
+      {
        "w": "$y = a|x - h| + k$ has vertex $(h, k)$",
        "r": "Compare with the general form."
       },
@@ -3010,6 +3222,10 @@ window.UNITS.r2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 -6 5 | grid | abs -2,0,0 | fd abs(x)]]",
+       "c": "The dashed graph is y = |x|."
+      },
       {
        "w": "$x = 1$: $\\; |1| = 1$, but $-2|1| = -2$",
        "r": "Each height is multiplied by $-2$."
@@ -3050,6 +3266,10 @@ window.UNITS.r2={
      ],
      "sol": [
       {
+       "f": "[[plot -5 8 -1 6 | grid | abs 1,3,0 | fd abs(x) | pt 3,0 se (3, 0)]]",
+       "c": "The dashed graph is y = |x|."
+      },
+      {
        "w": "$x - 3 = 0$, so $x = 3$",
        "r": "Find the vertex, where the expression inside is $0$."
       },
@@ -3078,8 +3298,8 @@ window.UNITS.r2={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | abs 1,2,1 | @ 2,1]]",
-         "r": "Go up $1$ for each $1$ to the left or right of the vertex.",
+         "w": "[[plot -4 8 -1 7 | grid | abs 1,2,1 | fd abs(x) | pt 2,1 s (2, 1) | pt 0,3 nw (0, 3)]]",
+         "r": "Go up $1$ for each $1$ to the left or right of the vertex. The dashed graph is $y = |x|$.",
          "m": "A1"
         },
         {
@@ -3147,7 +3367,7 @@ window.UNITS.r2={
          "m": "M1"
         },
         {
-         "w": "[[plot -8 8 -6 6 | grid | abs -0.5,-1,4 | @ -1,4 3,2]]",
+         "w": "[[plot -11 9 -3 6 | grid | abs -0.5,-1,4 | pt -1,4 nw (−1, 4) | pt 7,0 ne (7, 0) | pt -9,0 nw (−9, 0)]]",
          "r": "Draw two straight sides from the vertex.",
          "m": "A1"
         },
@@ -3250,6 +3470,10 @@ window.UNITS.r2={
          "w": "$-5 < x < -1$",
          "r": "The graph is below the axis between these values.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | abs 2,-3,-4 | pt -5,0 sw (−5, 0) | pt -1,0 se (−1, 0)]]",
+         "c": "The graph is below the x-axis between x = −5 and x = −1."
         }
        ],
        "ans": "$-5 < x < -1$"
@@ -3309,6 +3533,10 @@ window.UNITS.r2={
     }
    ],
    "sol": [
+    {
+     "f": "[[map 0 1 2 3 | 4 6 8 | 0>4 1>6 2>8 3>4 | Input ; Output]]",
+     "c": "Each input still has one output."
+    },
     {
      "w": "Inputs already used: $0$, $1$, $2$",
      "r": "A new point must not give one of these a second output."
@@ -3439,6 +3667,10 @@ window.UNITS.r2={
    ],
    "sol": [
     {
+     "f": "[[plot -3 6 -5 8 | grid | vl 2 | pt 2,7 e (2, 7) | pt 2,-3 e (2, −3)]]",
+     "c": ""
+    },
+    {
      "w": "$m = \\dfrac{-3 - 7}{2 - 2} = \\dfrac{-10}{0}$",
      "r": "Division by $0$ is not possible."
     },
@@ -3481,6 +3713,10 @@ window.UNITS.r2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -1 7 -2 12 | grid | line -2.5,10 | pt 4,0 ne (4, 0) | pt 0,10 ne (0, 10)]]",
+     "c": ""
+    },
     {
      "w": "$y = 0$: $\\; 5x = 20$, so $x = 4$",
      "r": "Find the $x$-intercept."
@@ -3525,6 +3761,10 @@ window.UNITS.r2={
    ],
    "sol": [
     {
+     "f": "[[plot -6 6 -8 6 | grid | line -4,3 | dash 0.25,-6]]",
+     "c": ""
+    },
+    {
      "w": "$m = \\dfrac{1}{4}$",
      "r": "The negative reciprocal of $-4$ is $\\tfrac14$."
     },
@@ -3568,6 +3808,10 @@ window.UNITS.r2={
    ],
    "sol": [
     {
+     "f": "[[plot 0 10 0 11 | grid | seg 2,9 8,1 cc | pt 5,5 ne (5, 5) | tag 2,9 ne (2, 9) | tag 8,1 ne (8, 1)]]",
+     "c": "The midpoint must be between the two points."
+    },
+    {
      "w": "$\\left(\\dfrac{2 + 8}{2}, \\dfrac{9 + 1}{2}\\right)$",
      "r": "The midpoint uses the **sum** of the coordinates."
     },
@@ -3610,6 +3854,10 @@ window.UNITS.r2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -7 7 -2 8 | grid | abs -1,0,6 | pt 0,6 ne (0, 6)]]",
+     "c": ""
+    },
     {
      "w": "$a < 0$",
      "r": "A graph that opens downward has a negative number in front."
@@ -3714,6 +3962,10 @@ window.UNITS.r2={
        "w": "$-8t = -76$, so $t = 9.5$ hours",
        "r": "Subtract $96$, then divide by $-8$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 14 0 110 | fn 96-8x ; 0 12 | pt 5,56 ne (5, 56) | pt 9.5,20 ne (9.5, 20) | xl time (hours) | yl battery (%)]]",
+       "c": ""
       }
      ],
      "ans": "$t = 9.5$"
@@ -3806,6 +4058,10 @@ window.UNITS.r2={
        "w": "Line $A$ is steeper",
        "r": "$2.5 > 2.33\\ldots$",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -5 6 -7 7 | grid | line 2.5,-1.5 | dash -2.3333,3]]",
+       "c": "Line A is solid and line B is dashed."
       }
      ],
      "ans": "Line $A$"
@@ -3835,7 +4091,7 @@ window.UNITS.r2={
        "m": "M1"
       },
       {
-       "w": "[[plot -8 8 -6 6 | grid | line 1.3333333,-0.3333333 | @ -2,-3 1,1]]",
+       "w": "[[plot -6 5 -5 5 | grid | line 1.333,-0.333 | pt -2,-3 w (−2, −3) | pt 1,1 e (1, 1)]]",
        "r": "Draw the line through both points.",
        "m": "A1"
       }
@@ -3888,6 +4144,10 @@ window.UNITS.r2={
        "w": "$j = 0$: $\\; s = 12$. The student can buy $12$ snacks and no juice.",
        "r": "Put $j = 0$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 10 0 14 | seg 0,12 8,0 | pt 0,12 ne (0, 12) | pt 8,0 ne (8, 0) | xl juices j | yl snacks s]]",
+       "c": ""
       }
      ],
      "ans": "$8$ juices with no snacks, or $12$ snacks with no juice"
@@ -3943,6 +4203,10 @@ window.UNITS.r2={
        "w": "$y = \\dfrac{2}{3}x + 5$",
        "r": "Check with the other point: $\\tfrac23(-6) + 5 = 1$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -9 6 -2 9 | grid | line 0.667,5 | pt -6,1 nw (−6, 1) | pt 3,7 nw (3, 7)]]",
+       "c": ""
       }
      ],
      "ans": "$y = \\dfrac{2}{3}x + 5$"
@@ -4016,6 +4280,10 @@ window.UNITS.r2={
        "w": "$b = -16$, so $y = 3x - 16$",
        "r": "Subtract $18$ from both sides.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 11 -4 8 | grid | line -0.333,4 | dash 3,-16 | pt 6,2 sw (6, 2)]]",
+       "c": ""
       }
      ],
      "ans": "$y = 3x - 16$"
@@ -4032,7 +4300,7 @@ window.UNITS.r2={
    "type": "frq",
    "level": "On-level",
    "title": "Meeting halfway",
-   "stem": "On a map with units in kilometers, Ann's house is at $(-5, 2)$ and Bo's house is at $(3, 6)$.",
+   "stem": "On a map with units in kilometers, Ann's house is at $(-5, 2)$ and Bo's house is at $(3, 6)$.\n\n[[plot -8 6 -1 8 | grid | pt -5,2 s Ann (−5, 2) | pt 3,6 n Bo (3, 6)]]",
    "parts": [
     {
      "label": "a",
@@ -4071,6 +4339,10 @@ window.UNITS.r2={
        "w": "$4.47$ $(4.4721\\ldots)$ km",
        "r": "Evaluate and give units. Bo travels the same distance.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -8 6 -1 8 | grid | seg -5,2 3,6 cc | pt -1,4 nw (−1, 4) | tag -5,2 s Ann | tag 3,6 n Bo]]",
+       "c": ""
       }
      ],
      "ans": "$2\\sqrt{5} \\approx 4.47$ km"
@@ -4126,6 +4398,10 @@ window.UNITS.r2={
        "w": "$(3, 0)$ and $(-1, 0)$",
        "r": "Add $1$ in each.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 6 -7 5 | grid | abs 3,1,-6 | pt 1,-6 e (1, −6) | pt 3,0 se (3, 0) | pt -1,0 sw (−1, 0)]]",
+       "c": ""
       }
      ],
      "ans": "$(3, 0)$ and $(-1, 0)$"
@@ -4142,7 +4418,7 @@ window.UNITS.r2={
    "type": "frq",
    "level": "Multistage",
    "title": "The perpendicular bisector",
-   "stem": "$A$ is $(-1, 6)$ and $B$ is $(7, 2)$.",
+   "stem": "$A$ is $(-1, 6)$ and $B$ is $(7, 2)$.\n\n[[plot -3 10 -1 9 | grid | seg -1,6 7,2 cc | tag -1,6 w A | tag 7,2 e B]]",
    "parts": [
     {
      "label": "a",
@@ -4222,6 +4498,10 @@ window.UNITS.r2={
        "w": "$CA = CB$",
        "r": "Both distances are $\\sqrt{40}$.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -3 10 -2 10 | grid | seg -1,6 7,2 cc | dash 2,-2 | seg -1,6 5,8 | seg 5,8 7,2 | pt 3,4 sw M | pt 5,8 e C | tag -1,6 w A | tag 7,2 e B]]",
+       "c": "The dashed line is the perpendicular bisector."
       }
      ],
      "ans": "$CA = CB = \\sqrt{40}$ (AG)"
@@ -4319,6 +4599,10 @@ window.UNITS.r2={
        "w": "$260$ baht pays for $7.5$ hours",
        "r": "The input is time in hours.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot 0 12 0 400 | seg 0,35 10,335 oc | pt 7.5,260 nw (7.5, 260) | xl hours t | yl cost (baht)]]",
+       "c": ""
       }
      ],
      "ans": "$t = 7.5$; $260$ baht pays for $7.5$ hours"

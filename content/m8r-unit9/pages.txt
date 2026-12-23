@@ -6,9 +6,13 @@ In a positive linear relationship,
 - as $x$ increases, $y$ tends to decrease :: That is a negative relationship.
 - all values of $y$ are positive :: The word describes the direction, not the sign.
 - the points form a circle :: That shows no linear relationship.
+>> [[plot 0 10 0 10 | dots 1,1.5 2,3 3,2.6 4,4.2 5,5.6 6,5.4 7,7 8,7.4 9,9 | noxt | noyt]] || A positive linear relationship: the points rise from left to right.
 >> Points rise from left to right || Read the direction of the cloud.
 @@mcq Key idea
 A point lies far away from all the others. It is called
+
+[[plot 0 10 0 10 | dots 1,2 2,2.6 3,4 4,4.4 5,5.5 6,6.4 7,7.1 8,8.3 7.5,1.6 | noxt | noyt]]
+
 * an outlier :: It does not fit the pattern of the rest.
 - a cluster :: A cluster is a group of points close together.
 - a gap :: A gap is a space with no points.
@@ -24,7 +28,7 @@ Ice cream sales and sunburns both rise on hot days. A student says ice cream cau
 @@frq Basic | Read a scatter plot
 The plot shows hours studied and quiz score.
 
-[[plot -1 9 -10 110 | dots 1,45 2,55 3,60 4,70 5,72 6,85 7,88]]
+[[plot 0 9 0 110 | xl hours studied | yl quiz score | dots 1,45 2,55 3,60 4,70 5,72 6,85 7,88]]
 
 (a) [1] What was the score of the student who studied $4$ hours?
 >> $70$ || Read the point above $4$. || A1
@@ -54,6 +58,7 @@ The points are $(2,8)$, $(3,9)$, $(3,10)$, $(4,9)$, $(10,22)$, $(11,23)$, $(11,2
 (a) [2] Say whether you expect a positive, negative or no relationship: a car's age and its resale price.
 >> Older cars usually sell for less || Think about what happens as age increases. || M1
 >> Negative || Price falls as age rises. || A1
+>> [[plot 0 10 0 10 | dots 1,9 2,8.2 3,8.4 4,6.5 5,6 6,5.2 7,3.6 8,3.4 9,1.8 | xl age of car | yl resale price | noxt | noyt]] || The points fall from left to right.
 = Negative
 ?? True
 (b) [2] Do the same for a student's shoe size and their favorite number, and explain.
@@ -73,6 +78,9 @@ To write the equation of a line of fit, first
 >> Find the slope from two points on the line || Use the line, not every data point.
 @@mcq Key idea
 A line of fit is $y = 2.5x + 12$, where $x$ is weeks and $y$ is plant height in cm. What does $2.5$ mean?
+
+[[plot 0 10 0 40 | fn 2.5*x+12 | dots 1,15 2,16 3,21 4,21 5,26 6,26 7,30 8,31.5 | xl weeks | yl height (cm)]]
+
 * The plant grows about $2.5$ cm each week :: The slope is the rate of change.
 - The plant starts at $2.5$ cm :: The start is $12$ cm.
 - The plant grows for $2.5$ weeks :: $2.5$ is a rate.
@@ -84,10 +92,15 @@ A student uses a line of fit built from weeks $1$ to $6$ to predict week $200$. 
 - Lines of fit cannot predict at all :: They can predict near the data.
 - The slope changes sign at week $7$ :: The data says nothing about this.
 - Nothing is wrong :: A plant cannot keep growing like that.
+>> [[plot 0 220 0 600 | fn 2.5*x+12 ; 0 6 | fd 2.5*x+12 ; 6 220 | pt 200,512 nw prediction? | xl weeks | yl height (cm)]] || The data cover only the short solid part at the start. The dashed part is a guess.
 >> Week $200$ is far outside the data || Compare with the range of the data.
 @@frq Basic | Use the line
 A line of fit for the height $y$ cm of a seedling after $x$ days is $y = 1.5x + 4$.
+
+[[plot 0 14 0 28 | fn 1.5*x+4 | xl days | yl height (cm)]]
+
 (a) [2] Predict the height after $12$ days.
+>> [[plot 0 14 0 28 | fn 1.5*x+4 | guide 12,0 12,22 | guide 0,22 12,22 | pt 12,22 nw (12, 22) | pt 0,4 se (0, 4) | xl days | yl height (cm)]]
 >> $y = 1.5(12) + 4$ || Substitute $x = 12$. || M1
 >> $22$ cm || Work out the value. || A1
 = $22$ cm
@@ -98,6 +111,9 @@ A line of fit for the height $y$ cm of a seedling after $x$ days is $y = 1.5x + 
 ?? 1.5*0+4==4
 @@frq On-level | Write the line
 A line of fit passes through $(2, 34)$ and $(7, 19)$.
+
+[[plot 0 10 0 50 | fn -3*x+40 | dots 1,39 3,29.5 4,30 5,23 6,24 8,14.5 | pt 2,34 ne (2, 34) | pt 7,19 ne (7, 19)]]
+
 (a) [3] Write its equation.
 >> $m = \dfrac{19 - 34}{7 - 2} = -3$ || Find the slope. || M1
 >> $34 = -3(2) + b$, so $b = 40$ || Substitute a point. || M1
@@ -115,10 +131,13 @@ The table shows the temperature $x$ in degrees Celsius and the number $y$ of hot
 | $x$ ¦ 10 ¦ 15 ¦ 20 ¦ 25 ¦ 30
 | $y$ ¦ 82 ¦ 71 ¦ 58 ¦ 49 ¦ 36
 
+[[plot 0 40 0 100 | dots 10,82 15,71 20,58 25,49 30,36 | xl temperature (°C) | yl hot drinks sold]]
+
 (a) [3] Use the first and last points to write a line of fit.
 >> $m = \dfrac{36 - 82}{30 - 10} = -2.3$ || Find the slope. || M1
 >> $82 = -2.3(10) + b$, so $b = 105$ || Substitute the first point. || M1
 >> $y = -2.3x + 105$ || Write the equation. || A1
+>> [[plot 0 40 0 100 | dots 10,82 15,71 20,58 25,49 30,36 | fn -2.3*x+105 | xl temperature (°C) | yl hot drinks sold]] || The line through the first and last points passes close to the others.
 = $y = -2.3x + 105$
 ?? near(-2.3*30+105,36)
 (b) [2] At what temperature would you expect $26$ drinks?
@@ -183,6 +202,7 @@ Of $80$ students who sleep at least $8$ hours, $64$ passed a test. Of $50$ who s
 >> $\dfrac{64}{80} = 80\%$ || Find the rate for the first group. || M1
 >> $\dfrac{26}{50} = 52\%$ || Find the rate for the second group. || M1
 >> Students who slept longer passed more often, which shows a link but not a cause || Say what the data can show. || R1
+>> [[bars 80 52 | At_least_8_hours Less_than_8_hours | yl passed (%) | top 100 | vals]]
 = $80\%$ and $52\%$
 ?? R(64,80)==R(80,100) and R(26,50)==R(52,100)
 
@@ -204,10 +224,14 @@ Which display is made to show a change over time?
 >> Change over time calls for a line graph || Match the display to the question.
 @@mcq Common mistake
 A bar graph of sales starts its vertical axis at $950$ instead of $0$. What is the effect?
+
+[[bars 962 971 985 | A B C | from 950 | xl shop | yl sales]]
+
 * Small differences look very large :: The bar heights no longer match the amounts.
 - The values become wrong :: The labels are still correct.
 - The graph shows parts of a whole :: It is still a bar graph.
 - There is no effect :: Cutting the axis changes the picture.
+>> [[bars 962 971 985 | A B C | xl shop | yl sales]] || The same sales with the axis starting at 0. The bars are almost equal.
 >> A broken axis exaggerates differences || Read where the axis starts.
 @@frq Basic | Choose a display
 Choose a display for each and give a reason.
@@ -223,6 +247,9 @@ Choose a display for each and give a reason.
 ?? True
 @@frq On-level | Misleading picture
 A poster shows two bottles of juice. Brand B sells twice as much as brand A, and its bottle is drawn twice as tall and twice as wide.
+
+[[geo auto 200 200 | poly 0,0 2,0 2,4 0,4 | poly 4,0 8,0 8,8 4,8 | name 1,-.9 A | name 6,-.9 B | side 2,4 2,0 h | side 8,8 8,0 2h]]
+
 (a) [2] How many times larger in area is bottle B's picture?
 >> $2 \times 2$ || Multiply the two length factors. || M1
 >> $4$ times || Work out the product. || A1
@@ -235,12 +262,16 @@ A poster shows two bottles of juice. Brand B sells twice as much as brand A, and
 ?? 4!=2
 @@frq Advanced | Compare the scales
 Sales were $980$ in June and $1020$ in July.
+
+[[bars 980 1020 | June July | from 960 | yl sales | vals]]
+
 (a) [2] A graph starts its axis at $960$. How many times taller is the July bar than the June bar?
 >> $\dfrac{1020 - 960}{980 - 960}$ || Measure each bar from where the axis starts. || M1
 >> $3$ times || Work out the quotient. || A1
 = $3$ times
 ?? R(1020-960,980-960)==3
 (b) [2] What is the true percentage increase? Round to the nearest tenth.
+>> [[bars 980 1020 | June July | yl sales | vals]] || With the axis starting at 0, the bars show the true size of the change.
 >> $\dfrac{40}{980} \times 100$ || Divide the increase by the June value. || M1
 >> $4.1\%$ || Work out the value. || A1
 = $4.1\%$

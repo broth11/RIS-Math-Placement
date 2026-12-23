@@ -1884,7 +1884,7 @@ window.UNITS.r1={
       {
        "label": "b",
        "marks": 3,
-       "text": "A rectangle is $5$ m longer than it is wide. Its perimeter is $46$ m. Find its width and length.",
+       "text": "A rectangle is $5$ m longer than it is wide. Its perimeter is $46$ m. Find its width and length.\n\n[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 w + 5 | side 9,5 9,0 w]]",
        "sol": [
         {
          "w": "$2w + 2(w + 5) = 46$",
@@ -1972,6 +1972,10 @@ window.UNITS.r1={
          "w": "$m = 250$",
          "r": "The $x$-coordinate is the number of minutes.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 500 0 1100 | fn 1.5x+250 | fd 0.9x+400 | pt 250,625 nw (250, 625) | xl minutes m | yl cost (baht)]]",
+         "c": "Plan A is the solid line and Plan B is the dashed line."
         }
        ],
        "ans": "$250$ minutes"
@@ -2111,6 +2115,10 @@ window.UNITS.r1={
      ],
      "sol": [
       {
+       "f": "[[nl 2 10 1 | (-oo,7]]]",
+       "c": "The closed circle shows that 7 is included."
+      },
+      {
        "w": "\"At most $7$\" allows $7$, $6$, $5, \\ldots$",
        "r": "Test some values: $7$ is allowed, $8$ is not."
       },
@@ -2196,6 +2204,10 @@ window.UNITS.r1={
      ],
      "sol": [
       {
+       "f": "[[nl 0 8 1 | [3,oo)]]",
+       "c": "The graph goes on forever, so there is no last number to include."
+      },
+      {
        "w": "$x \\ge 3$ starts at $3$ and includes it: $[3$",
        "r": "A closed end uses a square bracket."
       },
@@ -2227,6 +2239,10 @@ window.UNITS.r1={
          "w": "$n \\ge 10$",
          "r": "\"No less than $10$\" means $10$ or more.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 1 1 | (-oo,-2)]]",
+         "c": ""
         }
        ],
        "ans": "$n < -2$ and $n \\ge 10$"
@@ -2291,6 +2307,10 @@ window.UNITS.r1={
          "w": "$0 \\le m \\le 630$",
          "r": "A mass cannot be negative.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 700 100 | [0,630]]]",
+         "c": ""
         }
        ],
        "ans": "$0 \\le m \\le 630$"
@@ -2309,6 +2329,10 @@ window.UNITS.r1={
          "w": "$T$ is less than $4$",
          "r": "The symbol $<$ does not include $4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -7 6 1 | [-5,4)]]",
+         "c": ""
         }
        ],
        "ans": "The temperature is at least $-5$ degrees and less than $4$ degrees."
@@ -2360,6 +2384,10 @@ window.UNITS.r1={
          "w": "$(-2, 1)$",
          "r": "Both ends are open.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -7 6 1 | [-6,1) | (-2,5] | (-2,1)]]",
+         "c": "The top two rows are the given intervals. The bottom row is where they overlap."
         }
        ],
        "ans": "$-2 < x < 1$, or $(-2, 1)$"
@@ -2474,6 +2502,10 @@ window.UNITS.r1={
      ],
      "sol": [
       {
+       "f": "[[nl -8 2 1 | (-5,oo)]]",
+       "c": "The solution is x > −5. For example, 4(0) = 0 is greater than −20."
+      },
+      {
        "w": "$x > \\dfrac{-20}{4}$",
        "r": "Divide both sides by $4$. It is positive, so keep the symbol."
       },
@@ -2512,6 +2544,10 @@ window.UNITS.r1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -5 5 1 | (-oo,oo)]]",
+       "c": "Every number on the line is a solution."
+      },
       {
        "w": "$3x + 6 > 3x + 1$",
        "r": "Expand the bracket."
@@ -2617,6 +2653,10 @@ window.UNITS.r1={
          "w": "$(-\\infty, -6]$",
          "r": "Write the interval with the smaller end first.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -10 -2 1 | (-oo,-6]]]",
+         "c": ""
         }
        ],
        "ans": "$(-\\infty, -6]$"
@@ -2640,6 +2680,10 @@ window.UNITS.r1={
          "w": "$x < 10$",
          "r": "Divide both sides by $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 4 13 1 | (-oo,10)]]",
+         "c": ""
         }
        ],
        "ans": "$x < 10$"
@@ -2686,6 +2730,10 @@ window.UNITS.r1={
          "w": "$89 \\le s \\le 100$",
          "r": "The test is out of $100$, so $s$ cannot be more.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 80 102 2 | [89,100]]]",
+         "c": "The top score is 100."
         }
        ],
        "ans": "$89 \\le s \\le 100$"
@@ -2757,8 +2805,8 @@ window.UNITS.r1={
      ],
      "sol": [
       {
-       "w": "[[nl -5 7 | A: (-1,oo) | B: (-oo,4]]]",
-       "r": "Graph each inequality."
+       "f": "[[nl -5 7 | A: (-1,oo) | B: (-oo,4]]]",
+       "c": "Graph each inequality."
       },
       {
        "w": "$-1 < x \\le 4$",
@@ -2796,8 +2844,8 @@ window.UNITS.r1={
      ],
      "sol": [
       {
-       "w": "[[nl -1 9 | A: (-oo,2) | B: (6,oo)]]",
-       "r": "Graph both inequalities."
+       "f": "[[nl -1 9 | A: (-oo,2) | B: (6,oo)]]",
+       "c": "Graph both inequalities."
       },
       {
        "w": "No solution",
@@ -2931,6 +2979,10 @@ window.UNITS.r1={
          "w": "$-4 \\le x \\le 4$, so $[-4, 4]$",
          "r": "Write it again with the smaller number first.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 6 1 | [-4,4]]]",
+         "c": ""
         }
        ],
        "ans": "$[-4, 4]$"
@@ -2987,6 +3039,10 @@ window.UNITS.r1={
          "w": "No solution",
          "r": "No number is more than $4$ and less than $2$.",
          "m": "R1"
+        },
+        {
+         "f": "[[nl -1 7 1 | (4,oo) | (-oo,2)]]",
+         "c": "The two graphs do not overlap."
         }
        ],
        "ans": "No solution"
@@ -3010,6 +3066,10 @@ window.UNITS.r1={
          "w": "$2 < x \\le 7$",
          "r": "Keep the values that satisfy both.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 9 1 | (2,oo) | (-oo,7] | (2,7]]]",
+         "c": "The bottom row is the overlap."
         }
        ],
        "ans": "$2 < x \\le 7$"
@@ -3028,6 +3088,10 @@ window.UNITS.r1={
          "w": "$k \\ge 5$",
          "r": "If $k = 5$ there is still no number that is both more than $5$ and less than $5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 2 9 1 | (6,oo) | (-oo,5)]]",
+         "c": "An example with k = 6: no overlap."
         }
        ],
        "ans": "$k \\ge 5$"
@@ -3079,6 +3143,10 @@ window.UNITS.r1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -5 9 1 | {-3} U {7}]]",
+       "c": "Both −3 and 7 are 5 units from 2."
+      },
       {
        "w": "$|x - 2|$ is the distance from $x$ to $2$",
        "r": "The distance between two numbers is the absolute value of their difference."
@@ -3166,6 +3234,10 @@ window.UNITS.r1={
      ],
      "sol": [
       {
+       "f": "[[plot -12 5 -7 8 | fn abs(2x+7) | dash 0,-5]]",
+       "c": "The graph of y = |2x + 7| never reaches y = −5."
+      },
+      {
        "w": "$|2x + 7| = 4 - 9 = -5$",
        "r": "Subtract $9$ from both sides."
       },
@@ -3201,6 +3273,10 @@ window.UNITS.r1={
          "w": "$x = 5$ or $x = -17$",
          "r": "Subtract $6$ in each equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -20 8 2 | {-17} U {5}]]",
+         "c": "Both numbers are 11 units from −6."
         }
        ],
        "ans": "$x = 5$ or $x = -17$"
@@ -3224,6 +3300,10 @@ window.UNITS.r1={
          "w": "$2x = -6$, so $x = -3$",
          "r": "Do the same with the second equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -5 8 1 | {-3} U {6}]]",
+         "c": ""
         }
        ],
        "ans": "$x = 6$ or $x = -3$"
@@ -3262,6 +3342,10 @@ window.UNITS.r1={
          "w": "$x = 3$ or $x = -4$",
          "r": "Subtract $1$, then divide by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 5 1 | {-4} U {3}]]",
+         "c": ""
         }
        ],
        "ans": "$x = 3$ or $x = -4$"
@@ -3303,6 +3387,10 @@ window.UNITS.r1={
          "w": "$x = 7$ or $x = -1$",
          "r": "Add $3$ in each.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -3 9 1 | {-1} U {7}]]",
+         "c": "Both numbers are 4 units from 3."
         }
        ],
        "ans": "$x = 7$ or $x = -1$"
@@ -3349,6 +3437,10 @@ window.UNITS.r1={
          "w": "$L = 40.3$ or $L = 39.7$",
          "r": "Add $40$ in each.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 39.5 40.5 0.1 | {39.7} U {40.3}]]",
+         "c": "Both lengths are 0.3 mm from 40 mm."
         }
        ],
        "ans": "$L = 40.3$ mm or $L = 39.7$ mm"
@@ -3377,6 +3469,10 @@ window.UNITS.r1={
          "w": "$|2(7) - 5| = 9 = 7 + 2$ and $|2(1) - 5| = 3 = 1 + 2$",
          "r": "Check both, because $x + 2$ must not be negative. Both work.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 10 -1 12 | grid | fn abs(2x-5) | dash 1,2 | pt 7,9 se (7, 9) | pt 1,3 w (1, 3)]]",
+         "c": "The two graphs cross at x = 1 and x = 7."
         }
        ],
        "ans": "$x = 7$ or $x = 1$"
@@ -3434,8 +3530,8 @@ window.UNITS.r1={
        "r": "Read absolute value as distance."
       },
       {
-       "w": "[[nl -8 8 2 | (-6,6)]]",
-       "r": "All these numbers are close to $0$."
+       "f": "[[nl -8 8 2 | (-6,6)]]",
+       "c": "All these numbers are close to $0$."
       },
       {
        "w": "$-6 < x < 6$",
@@ -3472,6 +3568,10 @@ window.UNITS.r1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -9 4 -4 6 | fn abs(x+3) | dash 0,-2]]",
+       "c": "The graph of y = |x + 3| is always above y = −2."
+      },
       {
        "w": "$|x + 3| \\ge 0$",
        "r": "A distance is never negative."
@@ -3511,6 +3611,10 @@ window.UNITS.r1={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl -4 4 0.5 | (-oo,-1.5] U [2,oo)]]",
+       "c": "The solution has two parts, x ≤ −1.5 or x ≥ 2."
+      },
       {
        "w": "$4x - 1 \\ge 7$ or $4x - 1 \\le -7$",
        "r": "The expression is at least $7$ units from $0$, on either side."
@@ -3637,6 +3741,10 @@ window.UNITS.r1={
          "w": "$x \\ge 3$ or $x \\le -7$",
          "r": "Subtract $2$ in each.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -9 5 1 | (-oo,-7] U [3,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x \\le -7$ or $x \\ge 3$"
@@ -3711,6 +3819,10 @@ window.UNITS.r1={
          "w": "$985 \\le m \\le 1015$",
          "r": "Subtract $15$ from $1000$ and add $15$ to $1000$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 970 1030 5 | [985,1015]]]",
+         "c": ""
         }
        ],
        "ans": "$|m - 1000| \\le 15$, so $985 \\le m \\le 1015$"
@@ -3933,6 +4045,10 @@ window.UNITS.r1={
    ],
    "sol": [
     {
+     "f": "[[nl -12 -2 1 | (-oo,-7]]]",
+     "c": "The graph of x ≤ −7."
+    },
+    {
      "w": "$x \\le \\dfrac{14}{-2}$",
      "r": "Divide both sides by $-2$ and reverse the symbol."
     },
@@ -3976,8 +4092,8 @@ window.UNITS.r1={
    ],
    "sol": [
     {
-     "w": "[[nl -3 9 | A: (1,oo) | B: (-oo,5)]]",
-     "r": "Graph each inequality."
+     "f": "[[nl -3 9 | A: (1,oo) | B: (-oo,5)]]",
+     "c": "Graph each inequality."
     },
     {
      "w": "All real numbers",
@@ -4018,6 +4134,10 @@ window.UNITS.r1={
     }
    ],
    "sol": [
+    {
+     "f": "[[nl 4 12 1 | {8}]]",
+     "c": "Only 8 is 0 units from 8."
+    },
     {
      "w": "$x - 8 = 0$",
      "r": "$0$ is the only number whose absolute value is $0$."
@@ -4229,7 +4349,7 @@ window.UNITS.r1={
    "type": "frq",
    "level": "On-level",
    "title": "The volume of a pyramid",
-   "stem": "A pyramid has the volume $V = \\dfrac{1}{3}Bh$, where $B$ is the area of its base and $h$ is its height.",
+   "stem": "A pyramid has the volume $V = \\dfrac{1}{3}Bh$, where $B$ is the area of its base and $h$ is its height.\n\n[[solid pyr 6 9 | h h]]",
    "parts": [
     {
      "label": "a",
@@ -4405,6 +4525,10 @@ window.UNITS.r1={
        "w": "$[40, 80]$",
        "r": "Use square brackets, because both ends are included.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 20 100 10 | [40,80]]]",
+       "c": ""
       }
      ],
      "ans": "$40 \\le v \\le 80$, or $[40, 80]$"
@@ -4423,6 +4547,10 @@ window.UNITS.r1={
        "w": "$0 \\le v < 40$ or $v > 80$",
        "r": "Speeds cannot be negative.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 0 120 10 | [0,40) U (80,oo)]]",
+       "c": ""
       }
      ],
      "ans": "$0 \\le v < 40$ or $v > 80$"
@@ -4544,6 +4672,10 @@ window.UNITS.r1={
        "w": "$x = -\\dfrac{13}{3}$",
        "r": "Do the same with the second equation.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl -6 5 1 | {-4.333} U {3}]]",
+       "c": ""
       }
      ],
      "ans": "$x = 3$ or $x = -\\dfrac{13}{3}$"
@@ -4581,6 +4713,10 @@ window.UNITS.r1={
        "w": "$2 \\le x \\le 8$",
        "r": "Multiply by $-1$, reverse both symbols, and write the smaller number first.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl 0 10 1 | [2,8]]]",
+       "c": "The numbers at most 3 units from 5."
       }
      ],
      "ans": "$2 \\le x \\le 8$"
@@ -4615,7 +4751,7 @@ window.UNITS.r1={
    "type": "frq",
    "level": "Multistage",
    "title": "Fencing a garden",
-   "stem": "A rectangular garden is $w$ meters wide. Its length is $4$ meters less than three times its width.",
+   "stem": "A rectangular garden is $w$ meters wide. Its length is $4$ meters less than three times its width.\n\n[[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,4.2 10,0 w | name 5,2.1 garden]]",
    "parts": [
     {
      "label": "a",
@@ -4626,6 +4762,10 @@ window.UNITS.r1={
        "w": "$3w - 4$",
        "r": "Take $4$ from three times the width.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,0 0,0 3w − 4 | side 10,4.2 10,0 w]]",
+       "c": ""
       }
      ],
      "ans": "$3w - 4$"
@@ -4737,6 +4877,10 @@ window.UNITS.r1={
        "w": "$0.5 \\le T \\le 5.5$",
        "r": "Add $3$ to all three parts.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl -1 7 0.5 | [0.5,5.5]]]",
+       "c": "The temperatures at most 2.5 units from 3."
       }
      ],
      "ans": "$0.5 \\le T \\le 5.5$"

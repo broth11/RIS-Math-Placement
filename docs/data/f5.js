@@ -88,7 +88,7 @@ window.UNITS.f5={
      "id": "f5-p1-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A segment runs from $(-2, 1)$ to $(3, 6)$. A student writes the domain as $1 \\le x \\le 6$. What is wrong?",
+     "stem": "A segment runs from $(-2, 1)$ to $(3, 6)$. A student writes the domain as $1 \\le x \\le 6$. What is wrong?\n\n[[plot -4 5 -1 8 | grid | seg -2,1 3,6 cc | tag -2,1 w (−2, 1) | tag 3,6 e (3, 6)]]",
      "opts": [
       {
        "t": "The domain is $-2$ and $3$ only",
@@ -140,6 +140,10 @@ window.UNITS.f5={
          "w": "Range $\\{-7, -3, 3, 7\\}$",
          "r": "List the $y$-values.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 7 -9 9 | dots -2,7 0,3 3,-3 5,-7]]",
+         "c": ""
         }
        ],
        "ans": "Domain $\\{-2,0,3,5\\}$, range $\\{-7,-3,3,7\\}$"
@@ -173,6 +177,10 @@ window.UNITS.f5={
          "w": "Range $\\{-3, 1, 5, 7\\}$",
          "r": "List the outputs.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 6 -5 9 | dots -1,7 0,5 2,1 4,-3]]",
+         "c": "Four inputs give four separate points."
         }
        ],
        "ans": "$\\{-3, 1, 5, 7\\}$"
@@ -206,6 +214,10 @@ window.UNITS.f5={
          "w": "$-3 \\le y \\le 5$",
          "r": "The line increases, so the ends give the range.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 11 -5 7 | grid | seg -3,-3 9,5 cc | tag -3,-3 w (−3, −3) | tag 9,5 n (9, 5)]]",
+         "c": ""
         }
        ],
        "ans": "$-3 \\le y \\le 5$"
@@ -346,6 +358,10 @@ window.UNITS.f5={
      ],
      "sol": [
       {
+       "f": "[[plot 0 6 0 1000 | dots 0,0 1,160 2,320 3,480 4,640 5,800 | xl tickets n | yl cost (baht)]]",
+       "c": "An example with tickets at 160 baht. There is no point at n = 1.5."
+      },
+      {
        "w": "Domain: $\\{0, 1, 2, \\ldots\\}$",
        "r": "The inputs are counts."
       }
@@ -424,6 +440,10 @@ window.UNITS.f5={
          "w": "Range $\\{0, 6, 12, 18, 24, 30\\}$",
          "r": "Apply the rule to each input.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 34 | dots 0,0 1,6 2,12 3,18 4,24 5,30 | xl boxes x | yl cakes y]]",
+         "c": ""
         }
        ],
        "ans": "$y = 6x$"
@@ -452,6 +472,10 @@ window.UNITS.f5={
          "w": "$0 \\le t \\le 12$",
          "r": "The tank is empty when $V = 0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 14 0 100 | seg 0,90 12,0 cc | xl time t (minutes) | yl volume V (L)]]",
+         "c": ""
         }
        ],
        "ans": "$V = 90 - 7.5t$, $0 \\le t \\le 12$"
@@ -556,6 +580,10 @@ window.UNITS.f5={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 4 -6 14 | line 4,0 | dash 4,7 | arr 0,0 0,6.7 | tag 0,3.5 e 7]]",
+       "c": "Every point moves 7 units up."
+      },
       {
        "w": "$g(x) = f(x) + 7$",
        "r": "Compare the two rules."
@@ -683,6 +711,10 @@ window.UNITS.f5={
          "w": "$h = 10$",
          "r": "Subtract $20$ and divide by $45$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 600 | fn 45x+20 | ha 470 | pt 10,470 nw (10, 470) | xl hours h | yl pay (baht)]]",
+         "c": ""
         }
        ],
        "ans": "$10$ hours"
@@ -711,6 +743,10 @@ window.UNITS.f5={
          "w": "Shifted up $4$ units",
          "r": "Compare the $y$-intercepts.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -6 5 | grid | line 0.5,-3 | dash 0.5,1 | arr 2,-2 2,1.8]]",
+         "c": "Every point moves 4 units up."
         }
        ],
        "ans": "Up $4$"
@@ -734,6 +770,10 @@ window.UNITS.f5={
          "w": "Shifted $2$ units right",
          "r": "Every point has the same output $2$ units later.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 10 -7 4 | grid | line 0.5,-3 | dash 0.5,-4 | arr 2,-2 3.9,-2]]",
+         "c": "Every point moves 2 units right."
         }
        ],
        "ans": "$h(x) = \\dfrac12 x - 4$"
@@ -893,6 +933,10 @@ window.UNITS.f5={
          "w": "$y = 3x + 5$",
          "r": "Write the function.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4 0 16 | dots 0,5 1,8 2,11 3,14 | fd 3*x+5]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x + 5$"
@@ -972,6 +1016,10 @@ window.UNITS.f5={
          "w": "$f(x) = \\dfrac23 x + \\dfrac{11}{3}$",
          "r": "Write the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 10 -1 12 | line 0.667,3.667 | slope 2,5 8,9 | pt 2,5 nw (2, 5) | pt 8,9 nw (8, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$f(x) = \\dfrac23 x + \\dfrac{11}{3}$"
@@ -1042,6 +1090,10 @@ window.UNITS.f5={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -1 8 | fn x^2+1]]",
+       "c": "The graph of y = x² + 1 is a curve."
+      },
+      {
        "w": "$x^2$ gives a curve",
        "r": "A linear function has $x$ to the first power only."
       }
@@ -1077,6 +1129,10 @@ window.UNITS.f5={
      ],
      "sol": [
       {
+       "f": "[[plot 0 6 0 14 | dots 1,2 2,5 3,8 4,11 | dash 3,-1]]",
+       "c": "The points are on one line."
+      },
+      {
        "w": "$5 - 2 = 8 - 5 = 11 - 8 = 3$",
        "r": "Check the change in $y$."
       }
@@ -1111,6 +1167,10 @@ window.UNITS.f5={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 6 0 16 | dots 1,4 2,7 4,13 | dash 3,1]]",
+       "c": "All three points are on one line, with slope 3."
+      },
       {
        "w": "$\\dfrac{7 - 4}{2 - 1} = 3$ and $\\dfrac{13 - 7}{4 - 2} = 3$",
        "r": "Divide each change in $y$ by the change in $x$."
@@ -1157,6 +1217,10 @@ window.UNITS.f5={
          "w": "Nonlinear",
          "r": "The changes are not equal.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4 0 10 | dots 1,1 2,4 3,9 | fd x^2]]",
+         "c": "The points do not lie on a line."
         }
        ],
        "ans": "Nonlinear"
@@ -1208,6 +1272,10 @@ window.UNITS.f5={
          "w": "Plan P is cheaper",
          "r": "Compare $120$ with $140$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 160 | fn 40+10*x | fd 20+15*x | pt 4,80 nw (4, 80) | tag 9,130 s P | tag 9,155 w Q | xl n | yl cost]]",
+         "c": "Plan P is the solid line and Plan Q is the dashed line. After n = 4, Plan P is lower."
         }
        ],
        "ans": "Plan P"
@@ -1259,6 +1327,10 @@ window.UNITS.f5={
          "w": "Day $9$",
          "r": "First day with B larger.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 1200 | dots 1,100 2,200 3,300 4,400 5,500 6,600 7,700 8,800 9,900 10,1000 | open 1,2 2,6 3,14 4,30 5,62 6,126 7,254 8,510 9,1022 | xl day | yl total (baht)]]",
+         "c": "Plan A (filled) stays on a line. Plan B (open) curves up and passes it on day 9."
         }
        ],
        "ans": "Day $9$"
@@ -1381,6 +1453,10 @@ window.UNITS.f5={
      ],
      "sol": [
       {
+       "f": "[[plot 0 5 0 20 | dots 1,5 2,9 3,13 | open 0,1 | fd 4x+1]]",
+       "c": "Going back one step from 5 gives 1, not 5, so the rule is 4n + 1."
+      },
+      {
        "w": "$a_n = 5 + 4(n - 1) = 4n + 1$",
        "r": "Use the first term and difference."
       }
@@ -1454,6 +1530,10 @@ window.UNITS.f5={
          "w": "$a_{30} = 181$",
          "r": "Put $n = 30$ into the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 32 | dots 1,7 2,13 3,19 4,25 | fd 6x+1 | xl n | yl term]]",
+         "c": "The terms lie on a line with slope 6."
         }
        ],
        "ans": "$a_n = 6n + 1$, $181$"
@@ -1487,6 +1567,10 @@ window.UNITS.f5={
          "w": "$a_1 = 2 - 3d = \\dfrac{19}{2}$",
          "r": "Step back three times.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 -16 12 | dots 1,9.5 2,7 3,4.5 4,2 5,-0.5 6,-3 7,-5.5 8,-8 9,-10.5 10,-13 | pt 4,2 ne (4, 2) | pt 10,-13 ne (10, −13)]]",
+         "c": "From term 4 to term 10 there are 6 equal steps."
         }
        ],
        "ans": "$d = -2.5$, $a_1 = 9.5$"
@@ -1596,6 +1680,10 @@ window.UNITS.f5={
        "w": "$t = 10$ hours",
        "r": "Solve for the time.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 18 0 28 | fn 24-1.5*x ; 0 16 | ha 9 | pt 10,9 ne (10, 9) | xl time (hours) | yl height (cm)]]",
+       "c": ""
       }
      ],
      "ans": "$10$ hours"
@@ -1675,6 +1763,10 @@ window.UNITS.f5={
    ],
    "sol": [
     {
+     "f": "[[plot 0 6 0 12 | dots 1,3 2,5 4,9 | dash 2,1]]",
+     "c": "The three points are on one line."
+    },
+    {
      "w": "$\\dfrac{5-3}{2-1} = 2$ and $\\dfrac{9-5}{4-2} = 2$",
      "r": "Compare the rates of change."
     }
@@ -1706,6 +1798,10 @@ window.UNITS.f5={
        "w": "$g(4) = -3$",
        "r": "Put $4$ into the rule.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 6 -5 9 | grid | seg -1,7 4,-3 cc | tag -1,7 w (−1, 7) | tag 4,-3 w (4, −3)]]",
+       "c": ""
       }
      ],
      "ans": "$7$ and $-3$"

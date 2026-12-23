@@ -43,6 +43,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -10 100 | fn x^4 | dash 0,81 | pt -3,81 ne x = −3 | pt 3,81 nw x = 3]]",
+       "c": "The graph of y = x⁴ reaches 81 at two values of x."
+      },
+      {
        "w": "$3^4 = 81$ and $(-3)^4 = 81$",
        "r": "An even power removes the sign."
       }
@@ -78,6 +82,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -40 40 | fn x^3 | dash 0,-27 | pt -3,-27 se (−3, −27)]]",
+       "c": "The graph of y = x³ reaches −27 once, at x = −3."
+      },
+      {
        "w": "$(-3)(-3)(-3) = -27$",
        "r": "The cube root of a negative number is negative."
       }
@@ -112,6 +120,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 3 -20 20 | fn x^4 | dash 0,-16]]",
+       "c": "The graph of y = x⁴ is never below the x-axis, so it never reaches −16."
+      },
       {
        "w": "$x^4 \\ge 0$ for every real $x$",
        "r": "So $x^4 = -16$ has no real solution."
@@ -189,6 +201,10 @@ window.UNITS.t2={
          "w": "$9 < \\sqrt{90} < 10$",
          "r": "Square roots keep the order.",
          "m": "R1"
+        },
+        {
+         "f": "[[nl 8 11 0.5 | {9.487}]]",
+         "c": "√90 is about 9.49."
         }
        ],
        "ans": "Between $9$ and $10$"
@@ -207,6 +223,10 @@ window.UNITS.t2={
          "w": "$-4 < \\sqrt[3]{-40} < -3$",
          "r": "Cube roots keep the order.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -5 -2 0.5 | {-3.42}]]",
+         "c": "The cube root of −40 is about −3.42."
         }
        ],
        "ans": "Between $-4$ and $-3$"
@@ -253,6 +273,10 @@ window.UNITS.t2={
          "w": "Only $k = 0$",
          "r": "Then $x = 0$ is the single root.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 2 -1 6 | fn x^6 | dash 0,3 | pt 0,0 s]]",
+         "c": "A line y = k above 0 meets y = x⁶ twice, and y = 0 touches it once."
         }
        ],
        "ans": "$k = 0$"
@@ -562,6 +586,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -4 25 | fn x^4 | dash 0,16 | pt -2,16 sw x = −2 | pt 2,16 se x = 2]]",
+       "c": ""
+      },
+      {
        "w": "$x = \\pm\\sqrt[4]{16}$",
        "r": "An even power needs both signs."
       }
@@ -596,6 +624,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 3 -15 15 | fn x^5 | dash 0,-7 | pt -1.476,-7 nw]]",
+       "c": "The graph of y = x⁵ meets y = −7 once."
+      },
       {
        "w": "$x = \\sqrt[5]{-7}$",
        "r": "This is a single negative number."
@@ -659,6 +691,10 @@ window.UNITS.t2={
          "w": "$x = \\pm\\sqrt[4]{7}$",
          "r": "Take the fourth root with both signs.",
          "m": "M1A1"
+        },
+        {
+         "f": "[[plot -3 3 -10 50 | fn 5x^4 | dash 0,35 | pt -1.627,35 sw | pt 1.627,35 se]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\pm\\sqrt[4]{7}$"
@@ -715,6 +751,10 @@ window.UNITS.t2={
          "w": "$x = 2 \\pm 5\\sqrt{2}$",
          "r": "Add $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 11 -10 65 | fn (x-2)^2 | dash 0,50 | pt -5.071,50 sw | pt 9.071,50 se]]",
+         "c": "The two solutions are the same distance from x = 2."
         }
        ],
        "ans": "$x = 2 \\pm 5\\sqrt{2}$"
@@ -727,7 +767,7 @@ window.UNITS.t2={
      "type": "frq",
      "level": "Advanced",
      "title": "A formula",
-     "stem": "The volume of a sphere is $V = \\dfrac43\\pi r^3$.",
+     "stem": "The volume of a sphere is $V = \\dfrac43\\pi r^3$.\n\n[[solid sph 5 | r r]]",
      "parts": [
       {
        "label": "a",
@@ -1528,7 +1568,7 @@ window.UNITS.t2={
       {
        "label": "b",
        "marks": 3,
-       "text": "A rectangle has sides $\\sqrt{12} + 1$ and $\\sqrt{3}$. Find the area and perimeter in simplest form.",
+       "text": "A rectangle has sides $\\sqrt{12} + 1$ and $\\sqrt{3}$. Find the area and perimeter in simplest form.\n\n[[geo auto 220 100 | poly 0,0 8,0 8,3.1 0,3.1 | side 8,0 0,0 √12 + 1 | side 8,3.1 8,0 √3]]",
        "sol": [
         {
          "w": "$\\sqrt{12} = 2\\sqrt3$",
@@ -1597,6 +1637,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -1 12 -2 4 | grid | root 1,4,0 | pt 4,0 nw (4, 0)]]",
+       "c": "The graph starts at x = 4."
+      },
+      {
        "w": "$x - 4 \\ge 0$",
        "r": "Set the radicand to be at least $0$."
       }
@@ -1632,6 +1676,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -10 8 -4 4 | grid | root 1,-2,0,3 | pt -2,0 nw (−2, 0)]]",
+       "c": "The graph goes on forever in both directions."
+      },
+      {
        "w": "$\\sqrt[3]{-8} = -2$",
        "r": "Every real number has a cube root."
       }
@@ -1666,6 +1714,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 9 -1 7 | grid | root 1,-1,2 | pt -1,2 w (−1, 2)]]",
+       "c": ""
+      },
       {
        "w": "$x + 1 = 0$ gives $x = -1$, $y = 2$",
        "r": "Find the starting point."
@@ -1709,7 +1761,7 @@ window.UNITS.t2={
          "m": "M1"
         },
         {
-         "w": "[[plot -6 6 -4 5 | root 2,-5,-3 | @ -5,-3 -4,-1 -1,1 4,3]]",
+         "w": "[[plot -6 6 -4 5 | grid | root 2,-5,-3 | pt -5,-3 e (−5, −3) | pt -4,-1 e (−4, −1) | pt -1,1 nw (−1, 1) | pt 4,3 nw (4, 3)]]",
          "r": "Draw through the table points.",
          "m": "A1"
         }
@@ -1773,7 +1825,7 @@ window.UNITS.t2={
          "m": "A1"
         },
         {
-         "w": "[[plot -8 10 -6 6 | root 2,1,0,3 | @ -7,-4 0,-2 1,0 2,2 9,4]]",
+         "w": "[[plot -8 10 -6 6 | grid | root 2,1,0,3 | pt -7,-4 se (−7, −4) | pt 0,-2 e (0, −2) | pt 1,0 se (1, 0) | pt 2,2 nw (2, 2) | pt 9,4 nw (9, 4)]]",
          "r": "Join the points with an S-shaped curve.",
          "m": "A1"
         }
@@ -1827,6 +1879,10 @@ window.UNITS.t2={
          "w": "$x = 3$",
          "r": "Square both sides: $4 - x = 1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 6 -4 4 | grid | fn 1-sqrt(4-x) ; -8 4 | pt 4,1 n (4, 1) | pt 3,0 se (3, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$(3, 0)$"
@@ -1879,6 +1935,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s]]",
+       "c": "An example with f(x) = x². The dashed graph moves 3 right and 2 up."
+      },
+      {
        "w": "$h = 3$ and $k = 2$",
        "r": "$y = f(x - h) + k$."
       }
@@ -1914,6 +1974,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x]]",
+       "c": "An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x)."
+      },
+      {
        "w": "The point at $x = a$ moves to $x = \\tfrac a2$",
        "r": "Inputs are reached twice as fast."
       }
@@ -1948,6 +2012,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 6 -5 5 | fd (x-2)^2/2+1 | fn -(x-2)^2/2-1]]",
+       "c": "An example. The dashed graph y = f(x) is reflected in the x-axis."
+      },
       {
        "w": "$(x, y) \\to (x, -y)$",
        "r": "Outputs change sign."
@@ -1986,6 +2054,10 @@ window.UNITS.t2={
          "w": "Shift $2$ up",
          "r": "$k = 2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 12 -8 5 | grid | fd sqrt(x) | root -3,4,2 | pt 4,2 ne (4, 2)]]",
+         "c": "The dashed graph is f and the solid graph is g."
         }
        ],
        "ans": "Reflect in $x$-axis, stretch by $3$, move $4$ right and $2$ up"
@@ -2019,6 +2091,10 @@ window.UNITS.t2={
          "w": "$(7, -11)$",
          "r": "Write the point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 12 -13 7 | grid | pt 9,4 ne (9, 4) | pt 7,-11 w (7, −11) | arr 9,4 7.05,-10.6]]",
+         "c": ""
         }
        ],
        "ans": "$(7, -11)$"
@@ -2042,6 +2118,10 @@ window.UNITS.t2={
          "w": "Shift $5$ right",
          "r": "$h = 5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 12 -4 4 | grid | root 1,0,0,3 | root -1.4422,5,0,3 | pt 5,0 ne (5, 0) | pt 0,0 nw]]",
+         "c": "The graph of f passes through (0, 0) and the graph of g passes through (5, 0)."
         }
        ],
        "ans": "Reflect in $y$-axis, shrink horizontally by $\\tfrac13$, move $5$ right"
@@ -2075,6 +2155,10 @@ window.UNITS.t2={
          "w": "$g(x) = -(x - 3)^3 - 4$",
          "r": "$(-x + 3)^3 = -(x - 3)^3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 7 -16 10 | fd x^3-4 | fn -(x-3)^3-4 | pt 0,-4 w (0, −4) | pt 3,-4 n (3, −4)]]",
+         "c": "The dashed graph is f and the solid graph is g."
         }
        ],
        "ans": "$g(x) = -(x - 3)^3 - 4$"
@@ -2180,6 +2264,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -1 10 -7 7 | grid | fd sqrt(x) | root -1,0,5 | pt 0,5 e (0, 5)]]",
+       "c": "The dashed graph is y = √x."
+      },
+      {
        "w": "$-(\\sqrt x - 5) = -\\sqrt x + 5$",
        "r": "Reflect the whole function."
       }
@@ -2215,6 +2303,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se]]",
+       "c": ""
+      },
+      {
        "w": "$6 = a\\sqrt4$, so $a = 3$",
        "r": "Use the point to find $a$."
       }
@@ -2247,6 +2339,10 @@ window.UNITS.t2={
          "w": "$g(x) = 4\\sqrt{x - 2} - 3$",
          "r": "Subtract $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 12 -4 10 | grid | root 4,2,-3 | pt 2,-3 e (2, −3)]]",
+         "c": ""
         }
        ],
        "ans": "$g(x) = 4\\sqrt{x-2} - 3$"
@@ -2287,7 +2383,7 @@ window.UNITS.t2={
       {
        "label": "b",
        "marks": 3,
-       "text": "The graph of $k$, a transformation of $\\sqrt[3]{x}$, passes through $(-1, -4)$, $(0, 0)$ and $(1, 4)$. Write a rule for $k$.",
+       "text": "The graph of $k$, a transformation of $\\sqrt[3]{x}$, passes through $(-1, -4)$, $(0, 0)$ and $(1, 4)$. Write a rule for $k$.\n\n[[plot -4 4 -6 6 | grid | dots -1,-4 0,0 1,4]]",
        "sol": [
         {
          "w": "Center $(0, 0)$, so no shifts",
@@ -2303,6 +2399,10 @@ window.UNITS.t2={
          "w": "$k(x) = 4\\sqrt[3]{x}$",
          "r": "$a = 4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -6 6 | grid | root 4,0,0,3 | dots -1,-4 0,0 1,4]]",
+         "c": ""
         }
        ],
        "ans": "$k(x) = 4\\sqrt[3]{x}$"
@@ -2315,7 +2415,7 @@ window.UNITS.t2={
      "type": "frq",
      "level": "Advanced",
      "title": "Reflected curve",
-     "stem": "The graph of $p$ starts at $(4, 3)$, goes left and down, and passes through $(0, -1)$. $p(x) = a\\sqrt{b(x - h)} + k$ with $b = -1$.",
+     "stem": "The graph of $p$ starts at $(4, 3)$, goes left and down, and passes through $(0, -1)$. $p(x) = a\\sqrt{b(x - h)} + k$ with $b = -1$.\n\n[[plot -6 6 -4 5 | grid | fn 3-2sqrt(4-x) ; -6 4 | pt 4,3 n (4, 3) | pt 0,-1 e (0, −1)]]",
      "parts": [
       {
        "label": "a",
@@ -2459,6 +2559,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 10 -6 5 | root 1,-2,0 | dash 0,-4]]",
+       "c": "A square root is never negative, so the graph never reaches y = −4."
+      },
+      {
        "w": "$\\sqrt{x+2} \\ge 0$",
        "r": "The left side cannot equal a negative number."
       }
@@ -2491,6 +2595,10 @@ window.UNITS.t2={
          "w": "$x = 11$, which checks: $3(4) - 2 = 10$",
          "r": "Substitute back.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 16 -4 14 | root 3,-5,-2 | dash 0,10 | pt 11,10 n (11, 10)]]",
+         "c": ""
         }
        ],
        "ans": "$x = 11$"
@@ -2547,6 +2655,10 @@ window.UNITS.t2={
          "w": "$x = 6$ only; $x = 1$ gives $2 = -2$",
          "r": "Check both in the original.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -4 9 -4 5 | grid | root 1,-3,0 | dash 1,-3 | pt 6,3 se (6, 3) | open 1,-2]]",
+         "c": "The curve and the line meet only at x = 6. At x = 1 the line is below the x-axis, so x = 1 is not a solution."
         }
        ],
        "ans": "$x = 6$"
@@ -2590,6 +2702,10 @@ window.UNITS.t2={
          "w": "$x = -1$ and $x = 3$ both check",
          "r": "Substitute each into the original.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 8 -1 3 | grid | fn sqrt(2x+3)-sqrt(x+1) ; -1 8 | dash 0,1 | pt -1,1 nw x = −1 | pt 3,1 n x = 3]]",
+         "c": ""
         }
        ],
        "ans": "$x = -1$ or $x = 3$"
@@ -2642,6 +2758,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot 0 32 -1 7 | root 1,3,0 | dash 0,5 | va 3 | pt 28,5 n (28, 5)]]",
+       "c": "The graph starts at x = 3 and stays below y = 5 until x = 28."
+      },
+      {
        "w": "$x - 3 \\ge 0$",
        "r": "Domain first."
       }
@@ -2676,6 +2796,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[nl 0 32 4 | [3,28)]]",
+       "c": ""
+      },
       {
        "w": "$0 \\le x - 3 < 25$",
        "r": "Combine the domain and the squared inequality."
@@ -2712,6 +2836,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -3 9 -3 4 | grid | root 1,0,0 | dash 0,-1]]",
+       "c": "The whole graph is above y = −1, and it starts at x = 0."
+      },
+      {
        "w": "$\\sqrt{x} \\ge 0 > -1$",
        "r": "True on the whole domain."
       }
@@ -2744,6 +2872,10 @@ window.UNITS.t2={
          "w": "$x > 14$",
          "r": "This also satisfies $x \\ge -2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 8 20 1 | (14,oo)]]",
+         "c": ""
         }
        ],
        "ans": "$x > 14$"
@@ -2777,6 +2909,10 @@ window.UNITS.t2={
          "w": "$-6 \\le x \\le 19$",
          "r": "Include the domain $x \\ge -6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -10 22 4 | [-6,19]]]",
+         "c": ""
         }
        ],
        "ans": "$-6 \\le x \\le 19$"
@@ -2795,6 +2931,10 @@ window.UNITS.t2={
          "w": "The root graph is above on $-\\tfrac12 \\le x \\le 4$",
          "r": "Include the start of the domain.",
          "m": "A1A1"
+        },
+        {
+         "f": "[[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1 | pt -0.5,0 nw (−½, 0) | pt 4,3 n (4, 3)]]",
+         "c": "The curve is on or above the line from x = −½ to x = 4."
         }
        ],
        "ans": "$-\\dfrac12 \\le x \\le 4$"
@@ -2833,6 +2973,10 @@ window.UNITS.t2={
          "w": "$-29 \\le x < 6$",
          "r": "Combine the two.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -32 12 4 | [-29,6)]]",
+         "c": ""
         }
        ],
        "ans": "$-29 \\le x < 6$"
@@ -2883,6 +3027,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4 6 | fn x^2/3-2 | va 2]]",
+       "c": "Each vertical line meets the graph of a function at most once."
+      },
+      {
        "w": "One $x$, one $y$",
        "r": "A vertical line must not meet the graph twice."
       }
@@ -2917,6 +3065,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 3 -8 8 | fn x^3 | ha 4]]",
+       "c": "Each horizontal line meets y = x³ once."
+      },
       {
        "w": "$x^3$ always increases",
        "r": "So no horizontal line meets it twice."
@@ -2953,6 +3105,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -3 8 | fn x^2 | ha 4 | pt -2,4 nw (−2, 4) | pt 2,4 ne (2, 4)]]",
+       "c": "An example: two inputs give the output 4, so the inverse would send 4 to both −2 and 2."
+      },
+      {
        "w": "Two inputs share an output",
        "r": "The reversed relation is not single valued."
       }
@@ -2980,6 +3136,10 @@ window.UNITS.t2={
          "w": "The inverse is not a function",
          "r": "Some horizontal lines meet it twice.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 5 -6 8 | 1,0,-4 | ha 3 | pt -2.646,3 nw | pt 2.646,3 ne]]",
+         "c": "A horizontal line meets the graph twice."
         }
        ],
        "ans": "Function, but the inverse is not a function"
@@ -2992,7 +3152,7 @@ window.UNITS.t2={
      "type": "frq",
      "level": "On-level",
      "title": "Ordered pairs",
-     "stem": "$R = \\{(1, 4), (2, 5), (3, 4), (4, 7)\\}$",
+     "stem": "$R = \\{(1, 4), (2, 5), (3, 4), (4, 7)\\}$\n\n[[map 1 2 3 4 | 4 5 7 | 1>4 2>5 3>4 4>7 | x ; y]]",
      "parts": [
       {
        "label": "a",
@@ -3147,6 +3307,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -10 10 -9 9 | grid | line 1,7 | line 1,-7 | dash 1,0]]",
+       "c": "The two graphs are reflections in the dashed line y = x."
+      },
+      {
        "w": "$f(f^{-1}(x)) = (x - 7) + 7 = x$",
        "r": "Check by composing."
       }
@@ -3214,6 +3378,10 @@ window.UNITS.t2={
          "w": "$f^{-1}(x) = \\dfrac{2x + 4}{3}$",
          "r": "Solve for $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 8 -6 7 | grid | line 1.5,-2 | line 0.667,1.333 | dash 1,0 | pt 4,4 nw (4, 4)]]",
+         "c": "The graphs are reflections in the dashed line y = x."
         }
        ],
        "ans": "$f^{-1}(x) = \\dfrac{2x+4}{3}$"
@@ -3265,6 +3433,10 @@ window.UNITS.t2={
          "w": "Range of $f^{-1}$: $y \\ge 5$",
          "r": "It is the domain of $f$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 12 -1 12 | grid | root 1,5,0 | fn x^2+5 ; 0 12 | dash 1,0 | pt 5,0 se (5, 0) | pt 0,5 se (0, 5)]]",
+         "c": "The graphs are reflections in the dashed line y = x."
         }
        ],
        "ans": "$y \\ge 0$ and $y \\ge 5$"
@@ -3293,6 +3465,10 @@ window.UNITS.t2={
          "w": "Restrict to $x \\ge 2$",
          "r": "This keeps one side of the vertex.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -1 9 | fd (x-2)^2+1 ; -2 2 | fn (x-2)^2+1 ; 2 6 | pt 2,1 s (2, 1)]]",
+         "c": "The solid half, with x ≥ 2, passes the horizontal line test."
         }
        ],
        "ans": "Not one-to-one; take $x \\ge 2$"
@@ -3316,6 +3492,10 @@ window.UNITS.t2={
          "w": "$g^{-1}(x) = 2 + \\sqrt{x - 1}$, $x \\ge 1$",
          "r": "Add $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -1 9 | grid | fn (x-2)^2+1 ; 2 9 | root 1,1,2 | dash 1,0]]",
+         "c": "The restricted g and its inverse are reflections in y = x."
         }
        ],
        "ans": "$g^{-1}(x) = 2 + \\sqrt{x-1}$"
@@ -3369,6 +3549,10 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0]]",
+       "c": "An example with a line and its inverse."
+      },
+      {
        "w": "$(a, b) \\to (b, a)$",
        "r": "Swapping coordinates."
       }
@@ -3403,6 +3587,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -7 7 -7 7 | grid | dash 1,0 | pt 2,-5 e (2, −5) | pt -5,2 n (−5, 2) | guide 2,-5 -5,2]]",
+       "c": ""
+      },
       {
        "w": "$f(2) = -5$ so $f^{-1}(-5) = 2$",
        "r": "Swap."
@@ -3466,6 +3654,10 @@ window.UNITS.t2={
          "w": "$(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$",
          "r": "The new points.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 10 -5 10 | grid | dash 1,0 | dots -4,9 0,2 2,0 5,-2 | open 9,-4 2,0 0,2 -2,5]]",
+         "c": "Filled points are on f and open points are on its inverse. The points (0, 2) and (2, 0) are on both."
         }
        ],
        "ans": "$(9,-4)$, $(2,0)$, $(0,2)$, $(-2,5)$"
@@ -3514,7 +3706,7 @@ window.UNITS.t2={
          "m": "M1"
         },
         {
-         "w": "[[plot -6 8 -6 8 | line 2,-4 | line 0.5,2 | dash 1,0 | @ 4,4]]",
+         "w": "[[plot -6 8 -6 8 | grid | line 2,-4 | line 0.5,2 | dash 1,0 | pt 4,4 se (4, 4)]]",
          "r": "The dashed line is $y = x$.",
          "m": "A1"
         }
@@ -3547,9 +3739,13 @@ window.UNITS.t2={
          "m": "M1A1"
         },
         {
-         "w": "Domain $x \\ge 0$ [[plot -1 8 -1 8 | root 1,1,0 | par 1,0 ; 1,0,1 ; 0 2.65 | dash 1,0]]",
+         "w": "Domain $x \\ge 0$",
          "r": "It is the range of $f$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 8 -1 8 | grid | root 1,1,0 | fn x^2+1 ; 0 8 | dash 1,0 | pt 1,0 se (1, 0) | pt 0,1 nw (0, 1)]]",
+         "c": ""
         }
        ],
        "ans": "$f^{-1}(x) = x^2 + 1$ on $x \\ge 0$"
@@ -3671,6 +3867,10 @@ window.UNITS.t2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -5 5 | grid | line 3,-1 | line 0.333,0.333 | dash 1,0]]",
+       "c": "An example of a function and its inverse, reflections in y = x."
+      },
       {
        "w": "Both composites give $x$",
        "r": "This is the identity function."
@@ -3819,6 +4019,10 @@ window.UNITS.t2={
          "w": "$= x$, so $f$ and $g$ are inverses",
          "r": "Both composites are the identity.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -5 8 -5 7 | grid | line 3,-5 | line 0.333,1.667 | dash 1,0]]",
+         "c": "The graphs are reflections in the dashed line y = x."
         }
        ],
        "ans": "$f(g(x)) = g(f(x)) = x$"
@@ -3978,6 +4182,10 @@ window.UNITS.t2={
    ],
    "sol": [
     {
+     "f": "[[plot -1 10 -3 3 | grid | root 1,0,-2 | pt 0,-2 e (0, −2)]]",
+     "c": "The lowest point is (0, −2)."
+    },
+    {
      "w": "$\\sqrt{x} \\ge 0$, so $y \\ge -2$",
      "r": "Shift the range."
     }
@@ -4016,6 +4224,10 @@ window.UNITS.t2={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 4 -5 8 | grid | line 3,1 | ha 4]]",
+     "c": "Each horizontal line meets y = 3x + 1 once."
+    },
     {
      "w": "A sloping line is one-to-one",
      "r": "No output repeats."
@@ -4263,7 +4475,7 @@ window.UNITS.t2={
        "m": "M1"
       },
       {
-       "w": "[[plot 0 12 -2 5 | root -1,2,3 | @ 2,3 3,2 6,1 11,0]]",
+       "w": "[[plot 0 12 -2 5 | grid | root -1,2,3 | pt 2,3 ne (2, 3) | pt 6,1 ne (6, 1)]]",
        "r": "Pass through $(3, 2)$, $(6, 1)$, $(11, 0)$.",
        "m": "A1"
       }
@@ -4304,6 +4516,10 @@ window.UNITS.t2={
        "w": "$x = 4$; reject $x = -1$ since $\\sqrt{1} \\ne -1$",
        "r": "Check each.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -3 8 -3 7 | grid | root 1.7321,-1.3333,0 | dash 1,0 | pt 4,4 se (4, 4) | open -1,-1]]",
+       "c": "The curve meets y = x only at x = 4."
       }
      ],
      "ans": "$x = 4$"
@@ -4354,6 +4570,10 @@ window.UNITS.t2={
        "w": "$(3, 3)$",
        "r": "$2x = 6$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 8 -7 7 | grid | line 3,-6 | line 0.333,2 | dash 1,0 | pt 3,3 se (3, 3)]]",
+       "c": ""
       }
      ],
      "ans": "$(3, 3)$"
@@ -4392,6 +4612,10 @@ window.UNITS.t2={
        "w": "This lies inside the domain $x \\le 5$",
        "r": "Check the domain.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot -7 7 -1 5 | grid | fn sqrt(5-x) ; -7 5 | dash 0,2 | pt 1,2 ne (1, 2)]]",
+       "c": "The curve is on or above y = 2 for x ≤ 1."
       }
      ],
      "ans": "$x \\le 1$"
@@ -4448,6 +4672,10 @@ window.UNITS.t2={
        "w": "$f^{-1}(x) = x^3 + 1$",
        "r": "Add $1$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -8 10 -8 10 | grid | root 1,1,0,3 | fn x^3+1 | dash 1,0]]",
+       "c": "The graphs are reflections in the dashed line y = x."
       }
      ],
      "ans": "$f^{-1}(x) = x^3 + 1$"
@@ -4541,6 +4769,10 @@ window.UNITS.t2={
        "w": "$s$ is multiplied by $\\sqrt{2}$",
        "r": "Not doubled.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot 0 220 0 80 | root 4.899,0,0 | pt 54,36 se (54, 36) | pt 150,60 se (150, 60) | xl skid length d (feet) | yl speed s (mph)]]",
+       "c": ""
       }
      ],
      "ans": "Multiplied by $\\sqrt2$"

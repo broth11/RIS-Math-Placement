@@ -108,6 +108,8 @@ Solve each equation.
 = $y = 7$
 ?? 4*(2*7-1)-3*7==31
 (b) [3] The angles of a triangle are $x^\circ$, $2x^\circ$ and $(x + 20)^\circ$. Find $x$ and the largest angle.
+
+[[geo auto 300 230 | poly 0,0 8,0 6.969,5.848 | ang 0,0 6.969,5.848 8,0 x° | ang 8,0 0,0 6.969,5.848 2x° | ang 6.969,5.848 8,0 0,0 (x + 20)°]]
 >> $x + 2x + (x + 20) = 180$ || The angles of a triangle add to $180^\circ$. || M1
 >> $4x + 20 = 180$, so $x = 40$ || Collect like terms, subtract $20$, then divide by $4$. || A1
 >> Largest angle: $2x = 80^\circ$ || Compare $40^\circ$, $80^\circ$ and $60^\circ$. || A1
@@ -164,6 +166,7 @@ Solve each equation.
 >> $300 + 120v = 600 + 70v$ || Write both costs with $v$ for the number of visits, and set them equal. || M1
 >> $50v = 300$ || Subtract $70v$ and $300$ from both sides. || M1
 >> $v = 6$ || Divide both sides by $50$. || A1
+>> [[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl visits | yl cost (baht)]] || Gym A is the solid line and Gym B is the dashed line.
 = $6$ visits
 ?? 300+120*6==600+70*6
 
@@ -178,6 +181,9 @@ To solve $y = mx + b$ for $x$, what is the first step?
 >> $x = \dfrac{y - b}{m}$ || Divide both sides by $m$.
 @@mcq Common mistake
 A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?
+
+[[geo auto | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 l | side 8,5 8,0 w]]
+
 * Divide the whole right side by $2$ :: $2l = P - 2w$, so $l = \dfrac{P - 2w}{2}$.
 - Add $2w$ instead of subtracting :: $2w$ is added to $2l$, so subtract it.
 - Divide only $P$ by $2$ :: Both terms must be divided by $2$.
@@ -203,12 +209,16 @@ Which formula is $d = rt$ solved for $t$?
 ?? 10-3*(-2)==16
 @@frq On-level | Use a formula backwards
 The area of a trapezoid is $A = \dfrac{h(a + b)}{2}$.
+
+[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 a | side 8,0 0,0 b | side 1.2,5 1.2,0 h]]
+
 (a) [2] Solve the formula for $h$.
 >> $2A = h(a + b)$ || Multiply both sides by $2$. || M1
 >> $h = \dfrac{2A}{a + b}$ || Divide both sides by $a + b$. || A1
 = $h = \dfrac{2A}{a + b}$
 ?? (2*p/(k+n))*(k+n)/2 == p
 (b) [2] A trapezoid has area $54$ cm², with parallel sides $8$ cm and $10$ cm. Find its height.
+>> [[geo auto 240 150 | poly 0,0 10,0 8.8,6 0.8,6 | dash 0.8,6 0.8,0 | rt 0.8,0 10,0 0.8,6 | side 0.8,6 8.8,6 8 cm | side 10,0 0,0 10 cm | side 0.8,6 0.8,0 h | name 6.2,3 54 cm²]]
 >> $h = \dfrac{2(54)}{8 + 10}$ || Substitute $A = 54$, $a = 8$ and $b = 10$ into the formula. || M1
 >> $h = \dfrac{108}{18} = 6$ cm || Carry out the division. || A1
 = $h = 6$ cm

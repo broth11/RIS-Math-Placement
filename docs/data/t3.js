@@ -43,6 +43,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot 0 13 0 13 | fn 6/x ; 0.4 13 | fd x]]",
+       "c": "The solid curve is y = 6/x. The dashed line shows direct variation."
+      },
+      {
        "w": "$xy = 6$",
        "r": "A constant product means inverse variation."
       }
@@ -78,6 +82,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot 0 10 0 14 | fd 24/x ; 1.6 10 | dots 2,12 3,8 4,6]]",
+       "c": "The points lie on y = 24/x."
+      },
+      {
        "w": "$2 \\cdot 12 = 3 \\cdot 8 = 4 \\cdot 6 = 24$",
        "r": "Test the products."
       }
@@ -112,6 +120,10 @@ window.UNITS.t3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 6 0 14 | fn 2x | pt 0,0 ne]]",
+       "c": "An example, y = 2x."
+      },
       {
        "w": "$y = kx$ gives $(0, 0)$",
        "r": "A line through the origin."
@@ -161,6 +173,10 @@ window.UNITS.t3={
          "w": "Neither",
          "r": "The line does not pass through the origin.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 4 -3 10 | grid | line 3,2 | pt 0,2 e (0, 2)]]",
+         "c": "The line does not pass through the origin."
         }
        ],
        "ans": "Neither"
@@ -207,6 +223,10 @@ window.UNITS.t3={
          "w": "$y = \\dfrac52$",
          "r": "Simplify the fraction.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 22 | fd 20/x ; 0.9 10 | dots 1,20 2,10 4,5 5,4 | pt 8,2.5 ne (8, 2.5)]]",
+         "c": ""
         }
        ],
        "ans": "$\\dfrac52$"
@@ -240,6 +260,10 @@ window.UNITS.t3={
          "w": "$4$ days",
          "r": "State the answer.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 20 0 16 | fn 60/x ; 3.7 20 | pt 6,10 ne (6, 10) | pt 15,4 ne (15, 4) | xl workers | yl days]]",
+         "c": ""
         }
        ],
        "ans": "$4$ days"
@@ -362,6 +386,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot 0 12 0 14 | fn 24/x ; 1.7 12 | guide 3,0 3,8 | guide 6,0 6,4 | pt 3,8 ne (3, 8) | pt 6,4 ne (6, 4)]]",
+       "c": "An example, y = 24/x: x doubles from 3 to 6, and y halves from 8 to 4."
+      },
+      {
        "w": "$y_2 = \\dfrac{k}{2x} = \\dfrac12 y_1$",
        "r": "Substitute $2x$."
       }
@@ -407,6 +435,10 @@ window.UNITS.t3={
          "w": "$y = 4$",
          "r": "Work out $56 \\div 14$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 20 0 20 | fn 56/x ; 2.7 20 | pt 8,7 ne (8, 7) | pt 14,4 ne (14, 4)]]",
+         "c": ""
         }
        ],
        "ans": "$4$"
@@ -448,6 +480,10 @@ window.UNITS.t3={
          "w": "A straight line through the origin with slope $13$",
          "r": "Direct variation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 130 | fn 13x | pt 4,52 nw (4, 52)]]",
+         "c": ""
         }
        ],
        "ans": "Line through $(0,0)$, slope $13$"
@@ -481,6 +517,10 @@ window.UNITS.t3={
          "w": "$P = 80$ kPa",
          "r": "Divide by $4.5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 250 | fn 360/x ; 1.4 10 | pt 3,120 ne (3, 120) | pt 4.5,80 ne (4.5, 80) | xl volume V (L) | yl pressure P (kPa)]]",
+         "c": ""
         }
        ],
        "ans": "$80$ kPa"
@@ -551,6 +591,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag -5,5 w x = −5]]",
+       "c": ""
+      },
+      {
        "w": "$x + 5 = 0$",
        "r": "Set the denominator to zero."
       }
@@ -586,6 +630,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag 3,-2 s y = −2]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{7}{x+5} \\to 0$ so $y \\to -2$",
        "r": "As $x$ grows."
       }
@@ -620,6 +668,10 @@ window.UNITS.t3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | rat -2,0,0]]",
+       "c": "The graph of y = −2/x."
+      },
       {
        "w": "$x > 0$ gives $y < 0$",
        "r": "Opposite signs."
@@ -666,6 +718,10 @@ window.UNITS.t3={
          "w": "Range: all real $y \\ne -2$",
          "r": "The fraction is never $0$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 8 -8 5 | grid | rat 3,1,-2 | tag 1,-7 e x = 1 | tag 6,-2 s y = −2]]",
+         "c": ""
         }
        ],
        "ans": "$x \\ne 1$; $y \\ne -2$"
@@ -714,7 +770,7 @@ window.UNITS.t3={
          "m": "R1"
         },
         {
-         "w": "[[plot -6 8 -6 10 | rat -4,1,2 | @ 0,6 3,0]]",
+         "w": "[[plot -6 8 -6 10 | grid | rat -4,1,2 | pt 0,6 w (0, 6) | pt 3,0 se (3, 0) | tag 1,9 e x = 1 | tag -5,2 s y = 2]]",
          "r": "Draw both branches.",
          "m": "A1"
         }
@@ -755,6 +811,10 @@ window.UNITS.t3={
          "w": "Shift $3$ down",
          "r": "$k = -3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -11 7 -11 7 | grid | rat -5,-2,-3 | tag -2,-8 w x = −2 | tag 5,-3 n y = −3]]",
+         "c": ""
         }
        ],
        "ans": "Reflect, stretch by $5$, $2$ left, $3$ down"
@@ -807,6 +867,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -7 6 -4 8 | grid | rat 3,-1,2]]",
+       "c": "The graph of y = 2 + 3/(x + 1)."
+      },
+      {
        "w": "$\\dfrac{2(x+1) + 3}{x+1} = 2 + \\dfrac{3}{x+1}$",
        "r": "Split the fraction."
       }
@@ -842,6 +906,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag 6,3 n y = 3]]",
+       "c": ""
+      },
+      {
        "w": "$\\dfrac{6x}{2x} = 3$",
        "r": "Large $x$ makes the constants unimportant."
       }
@@ -876,6 +944,10 @@ window.UNITS.t3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag -2,-5 w x = −2]]",
+       "c": ""
+      },
       {
        "w": "$2x + 4 = 0$",
        "r": "Denominator zero."
@@ -927,6 +999,10 @@ window.UNITS.t3={
          "w": "$y = 3$",
          "r": "The constant term.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 5 -4 10 | grid | rat 1,-2,3 | tag -2,-2 e x = −2 | tag 3.5,3 s y = 3]]",
+         "c": ""
         }
        ],
        "ans": "$x = -2$, $y = 3$"
@@ -978,6 +1054,10 @@ window.UNITS.t3={
          "w": "$2x - 7 = 0$ gives $x = \\dfrac72$",
          "r": "Numerator zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 9 -5 8 | grid | rat -3,2,2 | pt 0,3.5 w (0, 7/2) | pt 3.5,0 se (7/2, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$\\left(0,\\tfrac72\\right)$, $\\left(\\tfrac72, 0\\right)$"
@@ -1016,6 +1096,10 @@ window.UNITS.t3={
          "w": "$h(x) = 2 + \\dfrac{13/2}{x - 3}$",
          "r": "Write in the requested form.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 14 -9 13 | grid | rat 6.5,3,2 | tag 3,-7 e x = 3 | tag 11,2 s y = 2]]",
+         "c": ""
         }
        ],
        "ans": "$h(x) = 2 + \\dfrac{13/2}{x-3}$"
@@ -1068,6 +1152,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag 2,0.6 ne hole]]",
+       "c": "After the common factor cancels, one point is missing at x = 2."
+      },
+      {
        "w": "$(x - 2)$ cancels but $x \\ne 2$",
        "r": "A removable break."
       }
@@ -1103,6 +1191,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag -3,-4 w x = −3]]",
+       "c": ""
+      },
+      {
        "w": "$x + 3 = 0$",
        "r": "Remaining denominator factor."
       }
@@ -1137,6 +1229,10 @@ window.UNITS.t3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -14 14 -6 8 | grid | rat -2,-3,1 | open 2,0.6 | tag 10,1 n y = 1]]",
+       "c": "Far to the right, the graph gets close to y = 1."
+      },
       {
        "w": "$\\dfrac{x^2}{x^2} = 1$",
        "r": "Compare leading terms."
@@ -1183,6 +1279,10 @@ window.UNITS.t3={
          "w": "$y = 1$",
          "r": "Equal degrees, ratio $1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 7 -6 8 | grid | rat -4,-1,1 | pt 3,0 se (3, 0) | pt 0,-3 e (0, −3)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -1$, $y = 1$"
@@ -1239,6 +1339,10 @@ window.UNITS.t3={
          "w": "$(-2, 0)$",
          "r": "Set the simplified numerator to zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -7 7 -5 7 | grid | rat 1,-1,1 | open 2,1.333 | tag 2,1.333 ne (2, 4/3) | pt -2,0 sw (−2, 0)]]",
+         "c": ""
         }
        ],
        "ans": "$x = -1$, $y = 1$, $(-2, 0)$"
@@ -1287,7 +1391,7 @@ window.UNITS.t3={
          "m": "M1"
         },
         {
-         "w": "[[plot -6 8 -8 10 | rat 5,2,1 | seg 3,6 3,6 oo | @ -3,0]]",
+         "w": "[[plot -6 8 -8 10 | grid | rat 5,2,1 | open 3,6 | tag 3,6 ne (3, 6) | pt -3,0 sw (−3, 0) | pt 0,-1.5 w (0, −3/2)]]",
          "r": "Mark the hole with an open circle.",
          "m": "A1"
         }
@@ -1444,6 +1548,10 @@ window.UNITS.t3={
          "w": "$x \\ne 0$",
          "r": "The original denominator is $3x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 4 -4 9 | grid | line 2,3 | open 0,3]]",
+         "c": "The graph is the line y = 2x + 3 with the point at x = 0 missing."
         }
        ],
        "ans": "$2x + 3$, $x \\ne 0$"
@@ -2307,6 +2415,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -2 8 -5 5 | grid | rat 1,3,0]]",
+       "c": "An expression with x − 3 in a denominator has no value at x = 3."
+      },
+      {
        "w": "Division by zero is undefined",
        "r": "Extraneous."
       }
@@ -2384,6 +2496,10 @@ window.UNITS.t3={
          "w": "Check: $\\tfrac{24}{20} = \\tfrac{18}{15}$",
          "r": "Both sides equal $\\tfrac65$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 30 -4 6 | rat 4,0,1 | rat 3,5,1 | pt 20,1.2 n x = 20]]",
+         "c": "The two curves cross at x = 20."
         }
        ],
        "ans": "$x = 20$"
@@ -2552,6 +2668,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -5 5 -4 4 | grid | rat 1,0,0 | dash 1,0]]",
+       "c": "The graph of y = 1/x is its own reflection in the dashed line y = x."
+      },
+      {
        "w": "$x = \\dfrac1y$ gives $y = \\dfrac1x$",
        "r": "Self-inverse."
       }
@@ -2587,6 +2707,10 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "f": "[[plot -3 9 -3 9 | grid | fn 2/(x-3)+1 ; 3.2 9 | fd 2/(x-1)+3 ; 1.2 9 | va 3 | ha 3]]",
+       "c": "An example. The vertical asymptote x = 3 becomes the horizontal asymptote y = 3."
+      },
+      {
        "w": "Reflect in $y = x$",
        "r": "Lines swap."
       }
@@ -2619,6 +2743,10 @@ window.UNITS.t3={
          "w": "$f^{-1}(x) = \\dfrac{3}{x - 2}$",
          "r": "Solve for $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 9 -6 9 | grid | rat 3,0,2 | fd 3/(x-2) ; -6 1.6 | fd 3/(x-2) ; 2.3 9]]",
+         "c": "The solid graph is f and the dashed graph is its inverse."
         }
        ],
        "ans": "$f^{-1}(x) = \\dfrac{3}{x-2}$"
@@ -2657,6 +2785,10 @@ window.UNITS.t3={
          "w": "$g^{-1}(x) = \\dfrac{2x + 1}{x - 1}$",
          "r": "Factor out $y$ and divide.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 9 -6 9 | grid | rat 3,2,1 | fd 3/(x-1)+2 ; -6 0.6 | fd 3/(x-1)+2 ; 1.4 9]]",
+         "c": "The solid graph is g and the dashed graph is its inverse."
         }
        ],
        "ans": "$g^{-1}(x) = \\dfrac{2x+1}{x-1}$"
@@ -2713,6 +2845,10 @@ window.UNITS.t3={
          "w": "Range $y \\ne -3$",
          "r": "$h$ has vertical asymptote $x = -3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -9 12 -13 7 | grid | rat -7,2,-3 | tag 2,5 e x = 2 | tag 8,-3 n y = −3]]",
+         "c": "The graph of the inverse of h."
         }
        ],
        "ans": "$x \\ne 2$; $y \\ne -3$"
@@ -2755,6 +2891,10 @@ window.UNITS.t3={
    ],
    "sol": [
     {
+     "f": "[[plot 0 9 0 12 | fd 18/x ; 1.5 9 | dots 2,9 3,6 6,3]]",
+     "c": "The points lie on y = 18/x."
+    },
+    {
      "w": "$2 \\cdot 9 = 3 \\cdot 6 = 6 \\cdot 3$",
      "r": "Constant product."
     }
@@ -2793,6 +2933,10 @@ window.UNITS.t3={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -5 13 -6 9 | grid | rat 5,4,2 | tag 11,2 s y = 2]]",
+     "c": ""
+    },
     {
      "w": "$\\dfrac{5}{x-4} \\ne 0$",
      "r": "So $y \\ne 2$."
@@ -2833,6 +2977,10 @@ window.UNITS.t3={
    ],
    "sol": [
     {
+     "f": "[[plot -5 5 -3 7 | grid | line 1,2 | open 1,3 | tag 1,3 nw (1, 3)]]",
+     "c": ""
+    },
+    {
      "w": "$x - 1$ cancels, $x \\ne 1$",
      "r": "Point $(1, 3)$."
     }
@@ -2871,6 +3019,10 @@ window.UNITS.t3={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 6 -2 9 | grid | line 1,3 | open 3,6]]",
+     "c": "The graph is the line y = x + 3 with the point at x = 3 missing."
+    },
     {
      "w": "$\\dfrac{(x-3)(x+3)}{x-3}$",
      "r": "Cancel."
@@ -2989,6 +3141,10 @@ window.UNITS.t3={
    ],
    "sol": [
     {
+     "f": "[[plot -7 9 -6 8 | grid | rat 4,1,0 | fd 4/x+1 ; -7 -0.5 | fd 4/x+1 ; 0.5 9]]",
+     "c": "The solid graph is the function and the dashed graph is its inverse."
+    },
+    {
      "w": "$y - 1 = \\dfrac{4}{x}$",
      "r": "Solve for $y$."
     }
@@ -3038,6 +3194,10 @@ window.UNITS.t3={
        "w": "$t = 9$",
        "r": "Divide by $60$, then subtract $6$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 30 0 180 | fn 900/(x+6) | pt 0,150 ne (0, 150) | pt 9,60 ne (9, 60) | pt 12,50 ne (12, 50) | xl time t (s) | yl speed (cm/s)]]",
+       "c": ""
       }
      ],
      "ans": "$t = 9$ s"
@@ -3108,7 +3268,7 @@ window.UNITS.t3={
        "m": "A1"
       },
       {
-       "w": "[[plot -8 10 -8 10 | rat 6,2,1 | @ -4,0 0,-2]]",
+       "w": "[[plot -8 10 -8 10 | grid | rat 6,2,1 | pt -4,0 sw (−4, 0) | pt 0,-2 w (0, −2)]]",
        "r": "Draw both branches.",
        "m": "A1"
       }
@@ -3336,6 +3496,10 @@ window.UNITS.t3={
        "w": "$d = 18$ meters",
        "r": "Subtract $6$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 45 0 100 | fn 480/(x+6) | pt 4,48 ne (4, 48) | pt 18,20 ne (18, 20) | xl distance d (m) | yl brightness (lux)]]",
+       "c": ""
       }
      ],
      "ans": "$18$ meters"

@@ -5,6 +5,7 @@ The solution of a system of two linear equations, seen on a graph, is
 - the $y$-intercept of the first line :: That satisfies only one equation.
 - every point on either line :: A solution must satisfy both.
 - the slope of the lines :: A slope is not a point.
+>> [[plot -2 6 -1 6 | grid | line 1,0 | dash -1,4 | pt 2,2 e solution]]
 >> A point on both lines satisfies both equations || Use the meaning of a graph.
 @@mcq Key idea
 Which point solves $y = x + 2$ and $y = 2x - 1$?
@@ -12,6 +13,7 @@ Which point solves $y = x + 2$ and $y = 2x - 1$?
 - $(2, 4)$ :: $2x - 1 = 3$ at $x = 2$.
 - $(1, 3)$ :: $2x - 1 = 1$ at $x = 1$.
 - $(5, 3)$ :: The coordinates are swapped.
+>> [[plot -3 6 -3 8 | grid | line 1,2 | dash 2,-1 | pt 3,5 se (3, 5)]]
 >> $x = 3$: $x + 2 = 5$ and $2x - 1 = 5$ || Test the point in both equations.
 ?? 3+2==2*3-1==5
 @@mcq Common mistake
@@ -20,17 +22,20 @@ A student says $(1, 4)$ solves $y = 3x + 1$ and $y = x + 5$ because it satisfies
 - The point is not on the first line :: $3(1) + 1 = 4$, so it is.
 - Systems can only be solved by graphing :: A check by substitution is valid.
 - Nothing is wrong :: One equation is not enough.
+>> [[plot -2 5 -1 11 | line 3,1 | dash 1,5 | pt 1,4 se (1, 4) | pt 2,7 se (2, 7)]] || (1, 4) is on the first line only. The lines cross at (2, 7).
 >> $x + 5 = 6 \ne 4$ || Substitute into the second equation too.
 ?? 1+5!=4
 @@frq Basic | Check a solution
 (a) [2] Is $(2, 3)$ a solution of $x + y = 5$ and $2x - y = 1$?
 >> $2 + 3 = 5$ || Substitute into the first equation. || M1
 >> $2(2) - 3 = 1$, so yes || Substitute into the second equation. Both are true. || A1
+>> [[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 2,3 e (2, 3)]]
 = Yes
 ?? 2+3==5 and 4-3==1
 (b) [2] Is $(4, 1)$ a solution of the same system?
 >> $4 + 1 = 5$, but $2(4) - 1 = 7$ || Test both equations. || M1
 >> No, because the second equation is false || A solution must make both true. || R1
+>> [[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 4,1 ne (4, 1)]] || (4, 1) is on the solid line only.
 = No
 ?? 8-1!=1
 @@frq On-level | Read the crossing
@@ -79,6 +84,7 @@ Solve by substitution.
 >> $x + (x + 4) = 12$ || Replace $y$ with $x + 4$. || M1
 >> $2x = 8$, so $x = 4$ || Subtract $4$, then divide by $2$. || A1
 >> $y = 8$ || Substitute $x = 4$ into $y = x + 4$. || A1
+>> [[plot -2 10 0 14 | line 1,4 | dash -1,12 | pt 4,8 e (4, 8)]]
 = $(4, 8)$
 ?? 4+8==12 and 4+4==8
 (b) [3] $x = 3y$ and $x - y = 8$
@@ -93,6 +99,7 @@ Solve by substitution.
 >> $3x - 2(11 - 2x) = 6$ || Substitute into the second equation. || M1
 >> $7x - 22 = 6$, so $x = 4$ || Expand, collect the terms and divide. || A1
 >> $y = 3$ || Substitute $x = 4$ into $y = 11 - 2x$. || A1
+>> [[plot -2 8 -4 12 | line -2,11 | dash 1.5,-3 | pt 4,3 e (4, 3)]]
 = $(4, 3)$
 ?? 2*4+3==11 and 3*4-2*3==6
 
@@ -127,6 +134,7 @@ Solve by elimination.
 >> $2x = 12$, so $x = 6$ || Add the equations so that $y$ cancels. || M1
 >> $6 + y = 9$ || Substitute $x = 6$ into the first equation. || M1
 >> $y = 3$ || Subtract $6$. || A1
+>> [[plot -1 11 -3 10 | line -1,9 | dash 1,-3 | pt 6,3 e (6, 3)]]
 = $(6, 3)$
 ?? 6+3==9 and 6-3==3
 (b) [3] $5x + 2y = 24$ and $3x + 2y = 16$
@@ -141,6 +149,7 @@ Solve by elimination.
 >> $14x = 28$, so $x = 2$ || Add it to the first equation and divide. || M1
 >> $2(2) + 3y = 13$ || Substitute $x = 2$. || A1
 >> $y = 3$ || Subtract $4$, then divide by $3$. || A1
+>> [[plot -2 6 -5 6 | grid | line -0.6667,4.3333 | dash 4,-5 | pt 2,3 ne (2, 3)]]
 = $(2, 3)$
 ?? 2*2+3*3==13 and 4*2-3==5
 
@@ -151,6 +160,7 @@ A system whose lines are parallel and different has
 - one solution :: That needs different slopes.
 - infinitely many solutions :: That needs the same line twice.
 - two solutions :: Two lines cannot cross twice.
+>> [[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-1]] || Parallel lines have no point in common.
 >> Parallel lines have the same slope and different intercepts || They never cross.
 @@mcq Key idea
 How many solutions has $y = 2x + 3$ and $y = 2x - 1$?
@@ -158,6 +168,7 @@ How many solutions has $y = 2x + 3$ and $y = 2x - 1$?
 - One :: The slopes are equal, so the lines do not cross.
 - Infinitely many :: The intercepts differ.
 - Two :: This is not possible for lines.
+>> [[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]] || Both lines have slope 2, so they never meet.
 >> Both slopes are $2$, intercepts are $3$ and $-1$ || Compare the slopes and intercepts.
 @@mcq Conclusion
 Solving a system leads to $0 = 0$. What does this mean?
@@ -176,6 +187,7 @@ State the number of solutions.
 (b) [2] $y = 3x + 2$ and $y = -3x + 2$
 >> Slopes $3$ and $-3$ are different || Compare the slopes. || M1
 >> One solution, $(0, 2)$ || The lines share only their intercept. || A1
+>> [[plot -6 6 -4 8 | grid | line 3,2 | dash -3,2 | pt 0,2 e (0, 2)]]
 = One
 ?? 3*0+2==-3*0+2
 @@frq On-level | Rewrite first
@@ -189,5 +201,6 @@ State the number of solutions.
 >> $3x - 3y = 3$ || Multiply the first equation by $3$. || M1
 >> $3x - 3y$ cannot equal both $3$ and $6$ || Compare with the second equation. || R1
 >> No solution || The lines are parallel. || A1
+>> [[plot -6 6 -4.5 4.5 | grid | line 1,-1 | dash 1,-2]] || The same slope and different intercepts.
 = No solution
 ?? 3*1!=6

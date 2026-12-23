@@ -53,7 +53,7 @@ window.UNITS.e2={
      "id": "e2-p1-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "Triangle $ABC$ is congruent to triangle $PQR$. Which side matches $BC$?",
+     "stem": "Triangle $ABC$ is congruent to triangle $PQR$. Which side matches $BC$?\n\n[[geo auto 320 180 | poly 0,0 5,0 1.5,3 | tag 0,0 sw A | tag 5,0 e B | tag 1.5,3 n C | poly 8,0 13,0 9.5,3 | tag 8,0 sw P | tag 13,0 e Q | tag 9.5,3 n R]]",
      "opts": [
       {
        "t": "$QR$",
@@ -88,7 +88,7 @@ window.UNITS.e2={
      "id": "e2-p1-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A $3$ by $8$ rectangle and a $4$ by $6$ rectangle both have area $24$. Are they congruent?",
+     "stem": "A $3$ by $8$ rectangle and a $4$ by $6$ rectangle both have area $24$. Are they congruent?\n\n[[geo auto 320 180 | poly 0,0 8,0 8,3 0,3 | side 8,0 0,0 8 | side 8,3 8,0 3 | poly 11,0 17,0 17,4 11,4 | side 17,0 11,0 6 | side 17,4 17,0 4]]",
      "opts": [
       {
        "t": "No, their side lengths are different",
@@ -124,7 +124,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "Basic",
      "title": "Matching parts",
-     "stem": "Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $AB = 7$ cm and $\\angle C = 110^\\circ$.",
+     "stem": "Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $AB = 7$ cm and $\\angle C = 110^\\circ$.\n\n[[geo auto 330 180 | poly 0,0 5,0 5.6,2.9 1.686,5.316 | side 5,0 0,0 7 cm | ang 5.6,2.9 5,0 1.686,5.316 110° | tag 0,0 sw A | tag 5,0 se B | tag 5.6,2.9 e C | tag 1.686,5.316 nw D | poly 9,0 14,0 14.6,2.9 10.686,5.316 | tag 9,0 sw E | tag 14,0 se F | tag 14.6,2.9 e G | tag 10.686,5.316 nw H]]",
      "parts": [
       {
        "label": "a",
@@ -160,7 +160,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "On-level",
      "title": "Use the perimeter",
-     "stem": "Two kites are congruent. One has sides $y$, $y$, $y + 6$ and $y + 6$, in centimeters.",
+     "stem": "Two kites are congruent. One has sides $y$, $y$, $y + 6$ and $y + 6$, in centimeters.\n\n[[geo auto 180 200 | poly 0,-3.6 1.9,0 0,1.3 -1.9,0 | side 1.9,0 0,-3.6 y + 6 | side 0,1.3 1.9,0 y | side -1.9,0 0,1.3 y | side 0,-3.6 -1.9,0 y + 6 | tick -1.9,0 0,1.3 1 | tick 0,1.3 1.9,0 1 | tick 0,-3.6 1.9,0 2 | tick -1.9,0 0,-3.6 2]]",
      "parts": [
       {
        "label": "a",
@@ -279,6 +279,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly -5,-3 -2,-3 -5,-1 | image 0,0 3,0 0,2 | arr -5,-1 0,2 | arr -2,-3 3,0]]",
+       "c": "Every point moves the same distance in the same direction."
+      },
+      {
        "w": "Every point moves by the same amount",
        "r": "Recall the meaning of a translation."
       }
@@ -313,6 +317,10 @@ window.UNITS.e2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | pt 2,-1 se A(2, −1) | guide 2,-1 -1,-1 | guide -1,-1 -1,4 | pt -1,4 w A′(−1, 4)]]",
+       "c": "3 units left, then 5 units up."
+      },
       {
        "w": "$(2 - 3, -1 + 5)$",
        "r": "Change $x$ for left or right and $y$ for up or down."
@@ -381,6 +389,10 @@ window.UNITS.e2={
          "w": "$C(-4, 3) \\to C'(0, 2)$",
          "r": "Apply the same rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | poly -4,1 -1,1 -4,3 | image 0,0 3,0 0,2 | tag -4,1 sw A | tag -1,1 s B | tag -4,3 n C | tag 0,0 se A′ | tag 3,0 ne B′ | tag 0,2 ne C′]]",
+         "c": ""
         }
        ],
        "ans": "$(0, 0)$, $(3, 0)$, $(0, 2)$"
@@ -400,6 +412,10 @@ window.UNITS.e2={
        "marks": 2,
        "text": "Write the rule.",
        "sol": [
+        {
+         "f": "[[plot -4 8 -3 7 | grid | pt 5,-2 e P | guide 5,-2 -1,-2 | guide -1,-2 -1,6 | pt -1,6 w P′ | tag 2,-2 n 6 left | tag -1,3 w 8 up]]",
+         "c": ""
+        },
         {
          "w": "$-1 - 5 = -6$ and $6 - (-2) = 8$",
          "r": "Subtract the old coordinates from the new ones.",
@@ -525,6 +541,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | pt 3,2 n (x, y) | pt 3,-2 s (x, −y) | guide 3,2 3,-2]]",
+       "c": "The x-axis is the mirror. Only the y-coordinate changes sign."
+      },
+      {
        "w": "The $x$-coordinate stays and $y$ changes sign",
        "r": "Picture the fold along the $x$-axis."
       }
@@ -559,6 +579,10 @@ window.UNITS.e2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -2 7 | grid | pt -3,5 n (−3, 5) | pt 3,5 n (3, 5) | guide -3,5 3,5]]",
+       "c": "The y-axis is the mirror."
+      },
       {
        "w": "$(x, y) \\to (-x, y)$",
        "r": "Change the sign of $x$."
@@ -595,6 +619,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly -5,1 -2,1 -5,3 | image 5,1 2,1 5,3 | image -5,-3.5 -2,-3.5 -5,-1.5]]",
+       "c": "The image on the right is a reflection in the y-axis: it is flipped. The image below is a translation: it faces the same way."
+      },
+      {
        "w": "A mirror image reverses the orientation",
        "r": "Compare the order of the vertices."
       }
@@ -627,6 +655,10 @@ window.UNITS.e2={
          "w": "$C'(4, -3)$",
          "r": "Change the sign of $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 1,-1 4,-1 4,-3 | tag 1,1 w A | tag 4,1 e B | tag 4,3 n C | tag 1,-1 w A′ | tag 4,-1 e B′ | tag 4,-3 s C′]]",
+         "c": ""
         }
        ],
        "ans": "$(1, -1)$, $(4, -1)$, $(4, -3)$"
@@ -660,6 +692,10 @@ window.UNITS.e2={
          "w": "$(2, 1)$",
          "r": "Write the image.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -2 7 | grid | pt -2,4 w R | guide -2,4 2,4 | pt 2,4 e reflected | guide 2,4 2,1 | pt 2,1 e R′ (2, 1)]]",
+         "c": ""
         }
        ],
        "ans": "$(2, 1)$"
@@ -679,6 +715,10 @@ window.UNITS.e2={
        "marks": 2,
        "text": "Point $(a, b)$ is reflected to $(a, -b)$, then to $(-a, -b)$. Name the two mirror lines.",
        "sol": [
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | pt 3,2 e (a, b) | pt 3,-2 e (a, −b) | pt -3,-2 w (−a, −b) | guide 3,2 3,-2 | guide 3,-2 -3,-2]]",
+         "c": ""
+        },
         {
          "w": "First the $x$-axis: only $y$ changes",
          "r": "Compare the signs after the first step.",
@@ -758,6 +798,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | pt 3,2 e (x, y) | pt -3,-2 w (−x, −y) | seg 3,2 -3,-2]]",
+       "c": "A half turn takes the point to the other side of the origin, the same distance away."
+      },
+      {
        "w": "$(x, y) \\to (-x, -y)$",
        "r": "Recall the half-turn rule."
       }
@@ -792,6 +836,10 @@ window.UNITS.e2={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | pt 4,1 e (4, 1) | pt -1,4 w (−1, 4) | guide 0,0 4,1 | guide 0,0 -1,4]]",
+       "c": "The two dashed lines are equal in length and make a right angle."
+      },
       {
        "w": "$(-y, x) = (-1, 4)$",
        "r": "Apply the counterclockwise rule."
@@ -860,6 +908,10 @@ window.UNITS.e2={
          "w": "$C'(-2, -4)$",
          "r": "Change both signs.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | poly 2,1 5,1 2,4 | image -2,-1 -5,-1 -2,-4 | tag 2,1 sw A | tag 5,1 e B | tag 2,4 n C | tag -2,-1 ne A′ | tag -5,-1 w B′ | tag -2,-4 s C′]]",
+         "c": ""
         }
        ],
        "ans": "$(-2, -1)$, $(-5, -1)$, $(-2, -4)$"
@@ -872,7 +924,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "On-level",
      "title": "Quarter turns",
-     "stem": "The point is $P(3, -2)$.",
+     "stem": "The point is $P(3, -2)$.\n\n[[plot -6 6 -4.5 4.5 | grid | pt 3,-2 e P(3, −2) | guide 0,0 3,-2]]",
      "parts": [
       {
        "label": "a",
@@ -888,6 +940,10 @@ window.UNITS.e2={
          "w": "$(-2, -3)$",
          "r": "Put $x = 3$ and $y = -2$ into the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | pt 3,-2 e P | guide 0,0 3,-2 | pt -2,-3 w P′(−2, −3) | guide 0,0 -2,-3]]",
+         "c": ""
         }
        ],
        "ans": "$(-2, -3)$"
@@ -906,6 +962,10 @@ window.UNITS.e2={
          "w": "$(2, 3)$",
          "r": "Put the coordinates into the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | pt 3,-2 e P | guide 0,0 3,-2 | pt 2,3 e P′(2, 3) | guide 0,0 2,3]]",
+         "c": ""
         }
        ],
        "ans": "$(2, 3)$"
@@ -939,6 +999,10 @@ window.UNITS.e2={
          "w": "Both give $(-2, -5)$",
          "r": "Compare the results.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt 2,-5 e (2, −5) | pt -2,-5 w (−2, −5) | guide 2,5 2,-5 | guide 2,-5 -2,-5 | seg 2,5 -2,-5]]",
+         "c": "The half turn (solid) and the two reflections (dashed) end at the same point."
         }
        ],
        "ans": "Shown: both give $(-2, -5)$"
@@ -1039,6 +1103,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -1 5.25 | grid | poly 3,3 6,3 3,4.5 | image 1,1 2,1 1,1.5 | guide 0,0 6,3]]",
+       "c": "With scale factor ⅓, every length is one third as long."
+      },
+      {
        "w": "$0 < \\dfrac13 < 1$",
        "r": "Compare the factor with $1$."
       }
@@ -1074,6 +1142,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[plot 0 8 0 20 | guide 0,0 6,18 | pt 2,6 e (2, 6) | pt 6,18 w (6, 18) | pt 5,9 e (5, 9)]]",
+       "c": "The image (6, 18) is on the same line from the origin, 3 times as far. The point (5, 9) is not."
+      },
+      {
        "w": "$(3 \\times 2, 3 \\times 6) = (6, 18)$",
        "r": "Multiply both coordinates."
       }
@@ -1085,7 +1157,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "Basic",
      "title": "Enlarge",
-     "stem": "The vertices of a triangle are $A(1, 1)$, $B(3, 1)$ and $C(1, 2)$.",
+     "stem": "The vertices of a triangle are $A(1, 1)$, $B(3, 1)$ and $C(1, 2)$.\n\n[[plot -1 11 -1 8 | grid | poly 1,1 3,1 1,2 | tag 1,1 sw A | tag 3,1 e B | tag 1,2 n C]]",
      "parts": [
       {
        "label": "a",
@@ -1101,6 +1173,10 @@ window.UNITS.e2={
          "w": "$A'(3, 3)$, $B'(9, 3)$, $C'(3, 6)$",
          "r": "Work out each image.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 11 -1 8 | grid | poly 1,1 3,1 1,2 | image 3,3 9,3 3,6 | guide 0,0 9,3 | guide 0,0 3,6 | tag 3,3 se A′ | tag 9,3 e B′ | tag 3,6 n C′]]",
+         "c": ""
         }
        ],
        "ans": "$(3, 3)$, $(9, 3)$, $(3, 6)$"
@@ -1126,7 +1202,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "On-level",
      "title": "Reduce and reflect",
-     "stem": "The vertices are $X(-8, -6)$, $Y(-4, -6)$ and $Z(-4, -2)$.",
+     "stem": "The vertices are $X(-8, -6)$, $Y(-4, -6)$ and $Z(-4, -2)$.\n\n[[plot -10 2 -7 2 | grid | poly -8,-6 -4,-6 -4,-2 | tag -8,-6 w X | tag -4,-6 e Y | tag -4,-2 n Z]]",
      "parts": [
       {
        "label": "a",
@@ -1147,6 +1223,10 @@ window.UNITS.e2={
          "w": "$(-4, 3)$, $(-2, 3)$, $(-2, 1)$",
          "r": "Change the sign of each $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -10 6 -7 5 | grid | poly -8,-6 -4,-6 -4,-2 | image -4,-3 -2,-3 -2,-1 | image -4,3 -2,3 -2,1 | tag -4,3 w X′ | tag -2,3 e Y′ | tag -2,1 e Z′]]",
+         "c": "First the reduction, then its reflection in the x-axis."
         }
        ],
        "ans": "$(-4, 3)$, $(-2, 3)$, $(-2, 1)$"
@@ -1175,6 +1255,10 @@ window.UNITS.e2={
          "w": "Check: $\\dfrac{-15}{-10} = \\dfrac32$",
          "r": "Confirm with the other coordinate.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15)]]",
+         "c": ""
         }
        ],
        "ans": "$\\dfrac32$"
@@ -1255,7 +1339,7 @@ window.UNITS.e2={
      "id": "e2-p6-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "Is a $5$ by $8$ rectangle similar to a $4$ by $6$ rectangle?",
+     "stem": "Is a $5$ by $8$ rectangle similar to a $4$ by $6$ rectangle?\n\n[[geo auto 320 180 | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 8 | side 8,5 8,0 5 | poly 11,0 17,0 17,4 11,4 | side 17,0 11,0 6 | side 17,4 17,0 4]]",
      "opts": [
       {
        "t": "No, $\\dfrac{5}{4} \\ne \\dfrac{8}{6}$",
@@ -1290,7 +1374,7 @@ window.UNITS.e2={
      "id": "e2-p6-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A $6$ by $9$ photo is enlarged so the short side is $10$. A student says the long side is $13$. What is wrong?",
+     "stem": "A $6$ by $9$ photo is enlarged so the short side is $10$. A student says the long side is $13$. What is wrong?\n\n[[geo auto 320 180 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 | side 9,6 9,0 6 | poly 13,0 28,0 28,10 13,10 | side 28,0 13,0 ? | side 28,10 28,0 10]]",
      "opts": [
       {
        "t": "Nothing is wrong",
@@ -1326,7 +1410,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "Basic",
      "title": "Find a side",
-     "stem": "Two parallelograms are similar. The first has sides $12$ and $8$. The longer side of the second is $18$.",
+     "stem": "Two parallelograms are similar. The first has sides $12$ and $8$. The longer side of the second is $18$.\n\n[[geo auto 320 180 | poly 0,0 12,0 15.2,7.332 3.2,7.332 | side 12,0 0,0 12 | side 15.2,7.332 12,0 8 | poly 20,0 38,0 42.8,10.998 24.8,10.998 | side 38,0 20,0 18 | side 42.8,10.998 38,0 x]]",
      "parts": [
       {
        "label": "a",
@@ -1354,7 +1438,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "On-level",
      "title": "Similar or not",
-     "stem": "Triangle $1$ has sides $4, 6, 8$. Triangle $2$ has sides $6, 9, 12$.",
+     "stem": "Triangle $1$ has sides $4, 6, 8$. Triangle $2$ has sides $6, 9, 12$.\n\n[[geo auto 320 180 | poly 0,0 8,0 2.75,2.905 | side 8,0 0,0 8 | side 2.75,2.905 8,0 6 | side 0,0 2.75,2.905 4 | poly 12,0 24,0 16.125,4.357 | side 24,0 12,0 12 | side 16.125,4.357 24,0 9 | side 12,0 16.125,4.357 6 | name 4,-2.6 1 | name 18,-2.6 2]]",
      "parts": [
       {
        "label": "a",
@@ -1473,6 +1557,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[geo auto 280 160 | poly 0,0 2,0 2,2 0,2 | side 2,0 0,0 2 | poly 6,0 11,0 11,5 6,5 | side 11,0 6,0 5 | name 1,1 4 | name 8.5,2.5 25]]",
+       "c": "An example with squares. The sides are in the ratio 2 : 5 and the areas are in the ratio 4 : 25."
+      },
+      {
        "w": "$2^2 : 5^2 = 4 : 25$",
        "r": "Square the side ratio."
       }
@@ -1508,6 +1596,10 @@ window.UNITS.e2={
      ],
      "sol": [
       {
+       "f": "[[geo auto 260 150 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s]]",
+       "c": "The large square holds 9 of the small squares."
+      },
+      {
        "w": "$k = 3$: perimeter $\\times k$, area $\\times k^2$",
        "r": "Compare a length with an area."
       }
@@ -1518,7 +1610,7 @@ window.UNITS.e2={
      "id": "e2-p7-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "The areas of two similar triangles are $9$ and $25$. A student says the side ratio is $9 : 25$. What is it?",
+     "stem": "The areas of two similar triangles are $9$ and $25$. A student says the side ratio is $9 : 25$. What is it?\n\n[[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | poly 8.5,0 16.833,0 13.437,5.883 | name 2.654,0.977 9 | name 12.923,1.761 25]]",
      "opts": [
       {
        "t": "$4.5 : 12.5$",
@@ -1554,7 +1646,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "Basic",
      "title": "Scale up",
-     "stem": "Two similar rectangles have a side ratio of $1 : 4$. The smaller has perimeter $14$ cm and area $12$ cm².",
+     "stem": "Two similar rectangles have a side ratio of $1 : 4$. The smaller has perimeter $14$ cm and area $12$ cm².\n\n[[geo auto 290 170 | poly 0,0 4,0 4,3 0,3 | poly 6,0 22,0 22,12 6,12 | name 14,6 ?]]",
      "parts": [
       {
        "label": "a",
@@ -1600,7 +1692,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "On-level",
      "title": "Find the smaller area",
-     "stem": "Triangles $A$ and $B$ are similar with side ratio $3 : 4$. The area of $B$ is $80$ m².",
+     "stem": "Triangles $A$ and $B$ are similar with side ratio $3 : 4$. The area of $B$ is $80$ m².\n\n[[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | side 5,0 0,0 3 | poly 8.5,0 15.167,0 12.449,4.707 | side 15.167,0 8.5,0 4 | name 2.654,0.977 ? | name 12.039,1.369 80 m²]]",
      "parts": [
       {
        "label": "a",
@@ -1633,7 +1725,7 @@ window.UNITS.e2={
      "type": "frq",
      "level": "Advanced",
      "title": "From areas to lengths",
-     "stem": "Two similar gardens have areas $50$ m² and $200$ m². The smaller needs $30$ m of fence.",
+     "stem": "Two similar gardens have areas $50$ m² and $200$ m². The smaller needs $30$ m of fence.\n\n[[geo auto 320 180 | poly 0,0 5,0 5,3.5 0,3.5 | poly 8,0 18,0 18,7 8,7 | name 2.5,1.75 50 m² | name 13,3.5 200 m²]]",
      "parts": [
       {
        "label": "a",
@@ -1748,6 +1840,10 @@ window.UNITS.e2={
    ],
    "sol": [
     {
+     "f": "[[plot -8 8 -6 6 | grid | pt 3,-5 e (3, −5) | pt -3,5 w (−3, 5) | seg 3,-5 -3,5]]",
+     "c": "A half turn about the origin."
+    },
+    {
      "w": "$(x, y) \\to (-x, -y)$",
      "r": "Use the half-turn rule."
     }
@@ -1788,6 +1884,10 @@ window.UNITS.e2={
    ],
    "sol": [
     {
+     "f": "[[geo auto 280 160 | poly 0,0 2,0 2,2 0,2 | side 2,0 0,0 2 | poly 6,0 11,0 11,5 6,5 | side 11,0 6,0 5 | name 1,1 4 | name 8.5,2.5 25]]",
+     "c": "An example with squares."
+    },
+    {
      "w": "$2^2 : 5^2$",
      "r": "Areas use the square of the ratio."
     }
@@ -1825,6 +1925,10 @@ window.UNITS.e2={
        "w": "$(5, -1)$",
        "r": "Write the final point.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | pt -5,2 n A | guide -5,2 5,2 | guide 5,2 5,-1 | pt 5,-1 s A′]]",
+       "c": ""
       }
      ],
      "ans": "$(5, -1)$"
@@ -1855,7 +1959,7 @@ window.UNITS.e2={
    "type": "frq",
    "level": "On-level",
    "title": "Enlarge",
-   "stem": "A triangle has vertices $(1, 1)$, $(4, 1)$ and $(1, 3)$. It is dilated by scale factor $3$ about the origin.",
+   "stem": "A triangle has vertices $(1, 1)$, $(4, 1)$ and $(1, 3)$. It is dilated by scale factor $3$ about the origin.\n\n[[plot -1 13 -1 9.5 | grid | poly 1,1 4,1 1,3]]",
    "parts": [
     {
      "label": "a",
@@ -1871,6 +1975,10 @@ window.UNITS.e2={
        "w": "$(3, 3), (12, 3), (3, 9)$",
        "r": "Do the same for the third.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 13 -1 9.5 | grid | poly 1,1 4,1 1,3 | image 3,3 12,3 3,9 | guide 0,0 12,3 | guide 0,0 3,9]]",
+       "c": ""
       }
      ],
      "ans": "$(3, 3), (12, 3), (3, 9)$"
@@ -1906,7 +2014,7 @@ window.UNITS.e2={
    "type": "frq",
    "level": "Advanced",
    "title": "Similar gardens",
-   "stem": "Two gardens are similar rectangles. The small one is $6$ m by $8$ m. The large one has perimeter $70$ m.",
+   "stem": "Two gardens are similar rectangles. The small one is $6$ m by $8$ m. The large one has perimeter $70$ m.\n\n[[geo auto 320 180 | poly 0,0 8,0 8,6 0,6 | side 8,0 0,0 8 m | side 8,6 8,0 6 m | poly 13,0 33,0 33,15 13,15]]",
    "parts": [
     {
      "label": "a",

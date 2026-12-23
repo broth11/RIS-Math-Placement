@@ -78,6 +78,10 @@ window.UNITS.e6={
      ],
      "sol": [
       {
+       "f": "[[map 1 2 | 2 3 4 | 1>2 1>3 2>4 | Input ; Output]]",
+       "c": "The input 1 has two arrows, so it has two outputs."
+      },
+      {
        "w": "The input $1$ is paired with $2$ and $3$",
        "r": "Look for a repeated input."
       }
@@ -113,6 +117,10 @@ window.UNITS.e6={
      ],
      "sol": [
       {
+       "f": "[[map 2 3 4 | 5 | 2>5 3>5 4>5 | Input ; Output]]",
+       "c": "Each input has only one arrow, so this is a function."
+      },
+      {
        "w": "Inputs $2, 3, 4$ are all different",
        "r": "Check the inputs."
       }
@@ -124,7 +132,7 @@ window.UNITS.e6={
      "type": "frq",
      "level": "Basic",
      "title": "Mapping diagram",
-     "stem": "A mapping diagram sends $1 \\to 4$, $2 \\to 6$, $3 \\to 8$ and $4 \\to 6$.",
+     "stem": "A mapping diagram sends $1 \\to 4$, $2 \\to 6$, $3 \\to 8$ and $4 \\to 6$.\n\n[[map 1 2 3 4 | 4 6 8 | 1>4 2>6 3>8 4>6 | Input ; Output]]",
      "parts": [
       {
        "label": "a",
@@ -404,6 +412,10 @@ window.UNITS.e6={
          "w": "$y = 3x + 5$",
          "r": "Write the function.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4 0 16 | dots 0,5 1,8 2,11 3,14 | fd 3*x+5]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x + 5$"
@@ -496,6 +508,10 @@ window.UNITS.e6={
          "w": "$10$ weeks",
          "r": "Round up, because $9$ weeks is not enough.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 12 0 1800 | dots 0,350 1,470 2,590 3,710 4,830 5,950 6,1070 7,1190 8,1310 9,1430 10,1550 11,1670 12,1790 | ha 1500 | xl weeks | yl savings (baht)]]",
+         "c": "The points first reach the dashed line at 1500 baht when w = 10."
         }
        ],
        "ans": "$10$ weeks"
@@ -548,6 +564,10 @@ window.UNITS.e6={
      ],
      "sol": [
       {
+       "f": "[[plot -3 3 -1 8 | fn x^2+1]]",
+       "c": "The graph of y = x² + 1 is a curve."
+      },
+      {
        "w": "$x^2$ gives a curve",
        "r": "A linear function has $x$ to the first power only."
       }
@@ -583,6 +603,10 @@ window.UNITS.e6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 6 0 14 | dots 1,2 2,5 3,8 4,11 | dash 3,-1]]",
+       "c": "The points are on one line."
+      },
+      {
        "w": "$5 - 2 = 8 - 5 = 11 - 8 = 3$",
        "r": "Check the change in $y$."
       }
@@ -617,6 +641,10 @@ window.UNITS.e6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 6 0 16 | dots 1,4 2,7 4,13 | dash 3,1]]",
+       "c": "All three points are on one line, with slope 3."
+      },
       {
        "w": "$\\dfrac{7 - 4}{2 - 1} = 3$ and $\\dfrac{13 - 7}{4 - 2} = 3$",
        "r": "Divide each change in $y$ by the change in $x$."
@@ -663,6 +691,10 @@ window.UNITS.e6={
          "w": "Nonlinear",
          "r": "The changes are not equal.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4 0 10 | dots 1,1 2,4 3,9 | fd x^2]]",
+         "c": "The points do not lie on a line."
         }
        ],
        "ans": "Nonlinear"
@@ -714,6 +746,10 @@ window.UNITS.e6={
          "w": "Plan P is cheaper",
          "r": "Compare $120$ with $140$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 10 0 160 | fn 40+10*x | fd 20+15*x | pt 4,80 nw (4, 80) | tag 9,130 s P | tag 9,155 w Q | xl n | yl cost]]",
+         "c": "Plan P is the solid line and Plan Q is the dashed line. After n = 4, Plan P is lower."
         }
        ],
        "ans": "Plan P"
@@ -747,6 +783,10 @@ window.UNITS.e6={
          "w": "Perimeter is linear, area is not",
          "r": "Only a constant change means linear.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot 0 5 0 18 | seg 0,0 4,16 | dots 1,4 2,8 3,12 | open 1,1 2,4 3,9 | fd x^2 | xl side s]]",
+         "c": "The perimeter (filled points) lies on a line. The area (open points) curves."
         }
        ],
        "ans": "Perimeter is linear"
@@ -822,7 +862,7 @@ window.UNITS.e6={
      "id": "e6-p4-m2",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "A distance-time graph is flat from $t = 3$ to $t = 6$. What happened?",
+     "stem": "A distance-time graph is flat from $t = 3$ to $t = 6$. What happened?\n\n[[plot 0 10 0 10 | seg 0,0 3,5 | seg 3,5 6,5 | seg 6,5 9,9 | noyt | xl time t | yl distance]]",
      "opts": [
       {
        "t": "The object stopped",
@@ -882,6 +922,10 @@ window.UNITS.e6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 10 0 10 | seg 0,0 5,2 | seg 5,2 8,9 | noxt | noyt | xl time | yl distance]]",
+       "c": "In the steeper part, more distance is covered in the same time, so the object is faster."
+      },
+      {
        "w": "Slope of distance-time $=$ speed",
        "r": "Read what the slope measures."
       }
@@ -893,7 +937,7 @@ window.UNITS.e6={
      "type": "frq",
      "level": "Basic",
      "title": "Read the graph",
-     "stem": "The graph shows the temperature over $8$ hours.\n\n[[plot 0 8 0 40 | seg 0,20 3,32 | seg 3,32 5,32 | seg 5,32 8,23 | @ 0,20 3,32 5,32 8,23]]",
+     "stem": "The graph shows the temperature over $8$ hours.\n\n[[plot 0 8 0 40 | xl time (hours) | yl temperature (°C) | seg 0,20 3,32 | seg 3,32 5,32 | seg 5,32 8,23 | @ 0,20 3,32 5,32 8,23]]",
      "parts": [
       {
        "label": "a",
@@ -955,6 +999,10 @@ window.UNITS.e6={
          "w": "Then a falling line back to $0$",
          "r": "Distance from home returns to zero.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 13 0 500 | seg 0,0 5,400 | seg 5,400 8,400 | seg 8,400 12,0 | xl time (minutes) | yl distance (m)]]",
+         "c": ""
         }
        ],
        "ans": "Up, flat, down"
@@ -1001,6 +1049,10 @@ window.UNITS.e6={
          "w": "$120$ L",
          "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 16 0 140 | seg 0,0 6,120 | seg 6,120 10,120 | seg 10,120 14,0 | xl time (minutes) | yl water (L)]]",
+         "c": ""
         }
        ],
        "ans": "$120$ L"
@@ -1115,6 +1167,10 @@ window.UNITS.e6={
        "w": "$t = 10$ hours",
        "r": "Solve for the time.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 18 0 28 | fn 24-1.5*x ; 0 16 | ha 9 | pt 10,9 ne (10, 9) | xl time (hours) | yl height (cm)]]",
+       "c": ""
       }
      ],
      "ans": "$10$ hours"
@@ -1155,6 +1211,10 @@ window.UNITS.e6={
    ],
    "sol": [
     {
+     "f": "[[plot -3 3 -1 8 | fn x^2+1]]",
+     "c": "The graph of y = x² + 1 is a curve, not a line."
+    },
+    {
      "w": "Linear means $y = mx + b$",
      "r": "Compare each rule with the form."
     }
@@ -1169,7 +1229,7 @@ window.UNITS.e6={
    "id": "e6-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
-   "stem": "A graph of distance from home against time is flat for a while. During that time the person is",
+   "stem": "A graph of distance from home against time is flat for a while. During that time the person is\n\n[[plot 0 10 0 10 | seg 0,1 3,6 | seg 3,6 6,6 | seg 6,6 9,3 | noxt | noyt | xl time | yl distance from home]]",
    "opts": [
     {
      "t": "walking away",
@@ -1230,6 +1290,10 @@ window.UNITS.e6={
        "w": "So it is not linear",
        "r": "State the conclusion with its reason.",
        "m": "R1"
+      },
+      {
+       "f": "[[plot 0 5 0 26 | dots 1,5 2,9 3,15 4,23 | fd x^2+x+3]]",
+       "c": "The points curve upward. They are not on one line."
       }
      ],
      "ans": "Nonlinear"
@@ -1280,6 +1344,10 @@ window.UNITS.e6={
        "w": "$0 \\le t \\le 0.5$",
        "r": "Time runs until arrival.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 0.8 0 40 | fn 30-60*x ; 0 0.5 | pt 0,30 ne (0, 30) | pt 0.5,0 ne (0.5, 0) | xl time (hours) | yl distance (km)]]",
+       "c": ""
       }
      ],
      "ans": "$0 \\le t \\le 0.5$"

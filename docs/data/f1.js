@@ -589,7 +589,7 @@ window.UNITS.f1={
       {
        "label": "b",
        "marks": 3,
-       "text": "The angles of a triangle are $x^\\circ$, $2x^\\circ$ and $(x + 20)^\\circ$. Find $x$ and the largest angle.",
+       "text": "The angles of a triangle are $x^\\circ$, $2x^\\circ$ and $(x + 20)^\\circ$. Find $x$ and the largest angle.\n\n[[geo auto 300 230 | poly 0,0 8,0 6.969,5.848 | ang 0,0 6.969,5.848 8,0 x° | ang 8,0 0,0 6.969,5.848 2x° | ang 6.969,5.848 8,0 0,0 (x + 20)°]]",
        "sol": [
         {
          "w": "$x + 2x + (x + 20) = 180$",
@@ -935,6 +935,10 @@ window.UNITS.f1={
          "w": "$v = 6$",
          "r": "Divide both sides by $50$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl visits | yl cost (baht)]]",
+         "c": "Gym A is the solid line and Gym B is the dashed line."
         }
        ],
        "ans": "$6$ visits"
@@ -1086,7 +1090,7 @@ window.UNITS.f1={
      "id": "f1-p4-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?",
+     "stem": "A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?\n\n[[geo auto | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 l | side 8,5 8,0 w]]",
      "opts": [
       {
        "t": "Nothing is missing",
@@ -1202,7 +1206,7 @@ window.UNITS.f1={
      "type": "frq",
      "level": "On-level",
      "title": "Use a formula backwards",
-     "stem": "The area of a trapezoid is $A = \\dfrac{h(a + b)}{2}$.",
+     "stem": "The area of a trapezoid is $A = \\dfrac{h(a + b)}{2}$.\n\n[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 a | side 8,0 0,0 b | side 1.2,5 1.2,0 h]]",
      "parts": [
       {
        "label": "a",
@@ -1227,6 +1231,10 @@ window.UNITS.f1={
        "marks": 2,
        "text": "A trapezoid has area $54$ cm², with parallel sides $8$ cm and $10$ cm. Find its height.",
        "sol": [
+        {
+         "f": "[[geo auto 240 150 | poly 0,0 10,0 8.8,6 0.8,6 | dash 0.8,6 0.8,0 | rt 0.8,0 10,0 0.8,6 | side 0.8,6 8.8,6 8 cm | side 10,0 0,0 10 cm | side 0.8,6 0.8,0 h | name 6.2,3 54 cm²]]",
+         "c": ""
+        },
         {
          "w": "$h = \\dfrac{2(54)}{8 + 10}$",
          "r": "Substitute $A = 54$, $a = 8$ and $b = 10$ into the formula.",
@@ -1378,6 +1386,10 @@ window.UNITS.f1={
      ],
      "sol": [
       {
+       "f": "[[nl -8 8 2 | {-6} U {6}]]",
+       "c": "Both −6 and 6 are 6 units from 0."
+      },
+      {
        "w": "$|x|$ is the distance from $0$",
        "r": "Use the meaning of absolute value."
       }
@@ -1412,6 +1424,10 @@ window.UNITS.f1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 8 -4 5 | grid | abs 1,3,0 | dash 0,-2]]",
+       "c": "The graph of y = |x − 3| never goes below the x-axis, so it never reaches y = −2."
+      },
       {
        "w": "$|x - 3| \\ge 0$ for all $x$",
        "r": "A distance cannot be negative."
@@ -1448,6 +1464,10 @@ window.UNITS.f1={
      ],
      "sol": [
       {
+       "f": "[[nl -10 8 2 | {-8} U {6}]]",
+       "c": "Both numbers are 7 units from −1."
+      },
+      {
        "w": "$x + 1 = 7$ or $x + 1 = -7$",
        "r": "Write both cases."
       },
@@ -1479,6 +1499,10 @@ window.UNITS.f1={
          "w": "$x = 14$ or $x = -4$",
          "r": "Add $5$ in each case.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 16 2 | {-4} U {14}]]",
+         "c": "Both numbers are 9 units from 5."
         }
        ],
        "ans": "$x = 14$ or $x = -4$"
@@ -1497,6 +1521,10 @@ window.UNITS.f1={
          "w": "$x = 5$ or $x = -5$",
          "r": "Divide by $2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -6 6 1 | {-5} U {5}]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\pm5$"
@@ -1530,6 +1558,10 @@ window.UNITS.f1={
          "w": "$x = 3$ or $x = -11$",
          "r": "Subtract $4$ in each case.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -14 6 2 | {-11} U {3}]]",
+         "c": "Both numbers are 7 units from −4."
         }
        ],
        "ans": "$x = 3$ or $x = -11$"
@@ -1586,6 +1618,10 @@ window.UNITS.f1={
          "w": "$x = -1$",
          "r": "Add $x$ and $1$, then divide by $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 8 -1 11 | grid | fn abs(2x-1) | fd abs(x+4) | pt 5,9 se (5, 9) | pt -1,3 w (−1, 3)]]",
+         "c": "The two graphs cross at x = −1 and x = 5."
         }
        ],
        "ans": "$x = 5$ or $x = -1$"
@@ -1604,6 +1640,10 @@ window.UNITS.f1={
          "w": "$|x - 6| = 4$",
          "r": "Write the distance from $6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 12 1 | {2} U {10}]]",
+         "c": "The middle is 6, and each solution is 4 units from it."
         }
        ],
        "ans": "$|x - 6| = 4$"
@@ -1738,6 +1778,10 @@ window.UNITS.f1={
        "w": "$210 < 240$, so the first shop",
        "r": "Put $h = 6$ into both costs.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 8 0 320 | fn 60+25*x | fd 40*x | pt 4,160 se (4, 160) | xl hours | yl cost (baht)]]",
+       "c": "The first shop is the solid line. After 4 hours it is lower."
       }
      ],
      "ans": "$4$ hours; the first shop"
@@ -1755,7 +1799,7 @@ window.UNITS.f1={
    "type": "frq",
    "level": "Advanced",
    "title": "Rearrange a formula",
-   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.",
+   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.\n\n[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 p | side 8,0 0,0 q | side 1.2,5 1.2,0 h]]",
    "parts": [
     {
      "label": "a",
@@ -1834,6 +1878,10 @@ window.UNITS.f1={
    ],
    "sol": [
     {
+     "f": "[[plot -1 7 -1 7 | grid | fn abs(2x-6) | pt 3,0 ne (3, 0)]]",
+     "c": "The graph touches the x-axis once."
+    },
+    {
      "w": "$2x - 6 = 0$, so $x = 3$",
      "r": "An absolute value is $0$ only when the inside is $0$."
     }
@@ -1875,6 +1923,10 @@ window.UNITS.f1={
        "w": "$x = -4$",
        "r": "Solve the second case.",
        "m": "A1"
+      },
+      {
+       "f": "[[nl -6 6 1 | {-4} U {3}]]",
+       "c": ""
       }
      ],
      "ans": "$x = 3, -4$"

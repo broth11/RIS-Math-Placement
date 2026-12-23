@@ -20,6 +20,7 @@ You will solve $x^2 + 3x = 7$ by graphing. Which pair of graphs gives the soluti
 - $y = x^2 + 3x$ and $y = -7$ :: This would solve $x^2 + 3x = -7$.
 - $y = x^2 + 3x + 7$ and $y = 0$ :: Moving $7$ to the left side changes its sign, so it should be $x^2 + 3x - 7$.
 - $y = x^2$ and $y = 3x + 7$ :: Moving $3x$ to the right side changes its sign, so it should be $-3x + 7$.
+>> [[plot -6 4 -4 12 | fn x^2+3x | dash 0,7 | pt -4.541,7 sw −4.54 | pt 1.541,7 se 1.54]] || The x-coordinates where the graphs meet are the solutions.
 >> $\underbrace{x^2 + 3x}_{y_1} = \underbrace{7}_{y_2}$ || Graph each side of the equation as its own function.
 >> $y_1 = x^2 + 3x$ and $y_2 = 7$ || Where the graphs meet, both sides have the same value, so the $x$-coordinate is a solution.
 !> You could also move $7$ across and find where $y = x^2 + 3x - 7$ meets the $x$-axis.
@@ -29,6 +30,7 @@ A calculator shows that $y = x^2 - 6x + 11$ has its lowest point at $(3, 2)$. Wh
 - Its solutions are $x = 3$ and $x = 2$ :: These are the coordinates of the lowest point, not two $x$-intercepts.
 - Its only solution is $x = 3$ :: That would need the lowest point to be on the $x$-axis.
 - It has two real solutions :: The graph opens upward from a point that is already above the axis.
+>> [[plot -1 7 -2 10 | fn x^2-6x+11 | pt 3,2 s (3, 2)]] || The lowest point is above the x-axis, so the graph never reaches y = 0.
 >> $y \ge 2$ for every $x$ || The parabola opens upward, so its lowest point $(3, 2)$ gives the least value.
 >> $x^2 - 6x + 11 = 0$ needs $y = 0$ || But $0 < 2$, so the graph never reaches the $x$-axis.
 >> $b^2 - 4ac = (-6)^2 - 4(1)(11) = 36 - 44 = -8$ || Check with the discriminant. It is negative, so there are no real solutions.
@@ -39,6 +41,7 @@ A student graphs $y = 2x^2 - 40x + 150$ in the window $-10 \le x \le 10$, $-10 \
 - A quadratic always has two solutions, so $x = -5$ is the other one :: The intercepts are symmetric about $x = 10$, not about $x = 0$.
 - Nothing, because the graph touches the axis there :: The graph crosses the axis at $x = 5$, so it must come back.
 - The student should read the $y$-intercept instead :: Solutions of $y = 0$ are $x$-intercepts.
+>> [[plot -2 20 -60 60 | fn 2x^2-40x+150 | pt 5,0 ne 5 | pt 15,0 nw 15]] || In a wider window, both intercepts can be seen.
 >> $x = -\dfrac{b}{2a} = -\dfrac{-40}{2(2)} = 10$ || Find the axis of symmetry. It is at the very edge of the window, so half of the graph is hidden.
 >> $10 - 5 = 5$ and $10 + 5 = 15$ || The known intercept is $5$ units left of the axis, so the other is $5$ units right of it.
 >> $2(x - 5)(x - 15) = 2(x^2 - 20x + 75) = 2x^2 - 40x + 150$ || Check by expanding.
@@ -54,6 +57,7 @@ Use a graphing calculator to solve each equation. Give answers to 3 significant 
 >> $x = \dfrac{4 \pm \sqrt{28}}{2}$ || Work out $16 + 12 = 28$ under the root.
 >> $x = -0.646$ or $x = 4.65$ || Evaluate with $-$ and then with $+$, and round to 3 significant figures. || A1
 !> Both solutions are needed for the A1.
+>> [[plot -3 7 -8 8 | fn x^2-4x-3 | pt -0.646,0 sw −0.646 | pt 4.646,0 se 4.65]]
 = $x = -0.646$ or $x = 4.65$
 ?? near(solve(x**2-4*x-3,x),[-0.646,4.65])
 (b) [2] $-0.5x^2 + 3x + 1 = 0$
@@ -64,6 +68,7 @@ Use a graphing calculator to solve each equation. Give answers to 3 significant 
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{-3 \pm \sqrt{3^2 - 4(-0.5)(1)}}{2(-0.5)}$ || Substitute $a = -0.5$, $b = 3$ and $c = 1$ into the formula. || M1
 >> $x = \dfrac{-3 \pm \sqrt{11}}{-1} = 3 \mp \sqrt{11}$ || Work out $9 + 2 = 11$, then divide both terms by $-1$.
 >> $x = -0.317$ or $x = 6.32$ || Evaluate each value and round. || A1
+>> [[plot -2 8 -4 7 | fn -0.5x^2+3x+1 | pt -0.317,0 nw −0.317 | pt 6.317,0 ne 6.32]]
 = $x = -0.317$ or $x = 6.32$
 ?? near(solve(-x**2/2+3*x+1,x),[-0.317,6.32])
 @@frq On-level | Two graphs
@@ -79,6 +84,7 @@ Let $f(x) = x^2 - 5x + 2$ and $g(x) = 2x - 6$.
 >> $x = 1.44$ or $x = 5.56$ || Evaluate both values. || A1
 >> $g(1.43844\ldots) = -3.12$ and $g(5.56155\ldots) = 5.12$ || Substitute the unrounded $x$-values into $g(x) = 2x - 6$. || A1
 !> Do not round $x$ before you find $y$. Using $x = 1.44$ gives $y = -3.12$ here, but in other questions early rounding changes the answer.
+>> [[plot -2 8 -8 10 | fn x^2-5x+2 | line 2,-6 | pt 1.438,-3.123 w (1.44, −3.12) | pt 5.562,5.123 w (5.56, 5.12)]]
 = $(1.44, -3.12)$ and $(5.56, 5.12)$
 ?? near(solve(x**2-7*x+8,x),[1.44,5.56]) and near([2*r-6 for r in solve(x**2-7*x+8,x)],[-3.12,5.12])
 (b) [2] Write one quadratic equation, with $0$ on one side, that has these $x$-values as its solutions.
@@ -126,6 +132,7 @@ Let $f(x) = x^2 - 8x + 10$.
 >> $(x - 4)^2 - 6 = c$, so $x = 4 \pm \sqrt{c + 6}$ || Use the vertex form and solve for $x$. Two solutions need $c + 6 > 0$. || M1
 >> $4 - \sqrt{c + 6} > 0$, so $\sqrt{c + 6} < 4$ || The smaller solution must be positive.
 >> $c + 6 < 16$, so $-6 < c < 10$ || Square both sides, then combine with $c > -6$. || A1
+>> [[plot -1 9 -8 14 | fn x^2-8x+10 | ha 10 | ha -6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]] || Lines between y = −6 and y = 10 meet the graph at two positive x-values.
 = $-6 < c < 10$
 ?? min(solve(x**2-8*x+10-10,x))==0
 
@@ -137,6 +144,7 @@ Why can you solve $(x - 4)(2x + 1) = 0$ by setting each factor equal to $0$?
 - Both factors must be $0$ at the same time :: One factor is enough. They cannot both be $0$ for the same $x$ here.
 - You can always split an equation at the brackets :: This fails for other numbers. For example, $(x-4)(2x+1) = 6$ cannot be split.
 - The factors are equal to each other :: Nothing says that $x - 4 = 2x + 1$.
+>> [[plot -2 6 -12 8 | fn (x-4)(2x+1) | pt -0.5,0 sw −½ | pt 4,0 se 4]] || The graph is at height 0 exactly where one factor is 0.
 >> $A \cdot B = 0$ means $A = 0$ or $B = 0$ || This is the zero-product property.
 >> $x - 4 = 0$ or $2x + 1 = 0$ || Apply it to the two factors.
 >> $x = 4$ or $x = -\tfrac12$ || Solve each linear equation.
@@ -147,6 +155,7 @@ A student solves $x^2 = 5x$ by dividing both sides by $x$ and gets $x = 5$. What
 - Nothing is wrong :: Check $x = 0$: both sides are $0$, so it is also a solution.
 - The answer should be $x = -5$ :: $25 = -25$ is false.
 - They should have taken a square root first :: That gives $x = \pm\sqrt{5x}$, which does not help.
+>> [[plot -3 8 -5 32 | fn x^2 | dash 5,0 | pt 0,0 se x = 0 | pt 5,25 e x = 5]] || The graphs of y = x² and y = 5x meet twice.
 >> $x^2 - 5x = 0$ || Subtract $5x$ from both sides instead of dividing.
 >> $x(x - 5) = 0$ || Take out the common factor $x$.
 >> $x = 0$ or $x = 5$ || Set each factor equal to $0$. Both values work in $x^2 = 5x$.
@@ -179,6 +188,7 @@ Solve each equation by factoring.
 >> $x + 7 = 0$ or $x - 4 = 0$ || Set each factor equal to $0$.
 >> $x = -7$ or $x = 4$ || Solve both equations. || A1
 !> To check a factored form, expand it: $x^2 - 4x + 7x - 28 = x^2 + 3x - 28$.
+>> [[plot -10 8 -35 20 | fn x^2+3x-28 | pt -7,0 ne −7 | pt 4,0 nw 4]]
 = $x = -7$ or $x = 4$
 ?? set(solve(x**2+3*x-28,x))=={-7,4}
 (b) [2] $6x^2 = 15x$
@@ -201,6 +211,7 @@ Solve each equation by factoring.
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{7 \pm \sqrt{(-7)^2 - 4(6)(-3)}}{2(6)}$ || Substitute $a = 6$, $b = -7$ and $c = -3$. || M1
 >> $x = \dfrac{7 \pm \sqrt{121}}{12} = \dfrac{7 \pm 11}{12}$ || Work out $49 + 72 = 121$, and $\sqrt{121} = 11$. || A1
 >> $x = \dfrac{-4}{12} = -\tfrac13$ or $x = \dfrac{18}{12} = \tfrac32$ || Use $-$ and then $+$. || A1
+>> [[plot -2 3 -7 7 | fn 6x^2-7x-3 | pt -0.333,0 sw −⅓ | pt 1.5,0 se 3/2]]
 = $x = -\tfrac13$ or $x = \tfrac32$
 ?? set(solve(6*x**2-7*x-3,x))=={-R(1,3),R(3,2)}
 (b) [3] Solve $(x - 1)(x + 6) = 18$.
@@ -209,6 +220,7 @@ Solve each equation by factoring.
 >> $(x + 8)(x - 3) = 0$ || Find two numbers with product $-24$ and sum $5$: they are $8$ and $-3$. || A1
 >> $x = -8$ or $x = 3$ || Set each factor equal to $0$ and solve. || A1
 !> Setting $x - 1 = 18$ and $x + 6 = 18$ is a common error. The zero-product property needs $0$ on one side.
+>> [[plot -11 6 -16 24 | fn (x-1)(x+6) | dash 0,18 | pt -8,18 sw −8 | pt 3,18 se 3]]
 = $x = -8$ or $x = 3$
 ?? set(solve((x-1)*(x+6)-18,x))=={-8,3}
 @@frq Advanced | An unknown constant
@@ -245,6 +257,7 @@ To complete the square for $x^2 - 10x$, which number do you add?
 - $100$ :: Halve the coefficient before you square it.
 - $-25$ :: A square is never negative: $(-5)^2 = 25$.
 - $5$ :: Square the half as well: $5^2 = 25$.
+>> [[area x −5 | x −5 | x² −5x ; −5x 25]] || The missing corner of the square is (−5)² = 25.
 >> $\dfrac{-10}{2} = -5$ and $(-5)^2 = 25$ || Halve the coefficient of $x$, then square it.
 >> $x^2 - 10x + 25 = (x - 5)^2$ || Add $25$. The half, $-5$, goes inside the bracket.
 >> $(x - 5)^2 = x^2 - 5x - 5x + 25$ || Check by expanding.
@@ -255,6 +268,7 @@ What is the vertex of $y = -2(x + 3)^2 + 7$?
 - $(3, 7)$ :: $x + 3 = 0$ when $x = -3$.
 - $(-3, -7)$ :: The number added outside the square is $+7$.
 - $(-6, 7)$ :: The $-2$ stretches and reflects the graph. It does not move the vertex.
+>> [[plot -6 2 -8 9 | fn -2(x+3)^2+7 | grid | pt -3,7 n (−3, 7)]]
 >> $y = a(x - h)^2 + k$ has vertex $(h, k)$ || Compare the equation with vertex form.
 >> $y = -2\big(x - (-3)\big)^2 + 7$ || Write $x + 3$ as $x - (-3)$, so $h = -3$ and $k = 7$.
 >> Vertex $(-3, 7)$ || Write the coordinates.
@@ -274,11 +288,13 @@ A quadratic can be written as $f(x) = 3(x - 2)^2 + 4$. Which statement is true?
 - The greatest value of $f$ is $4$ :: The coefficient $3$ is positive, so the graph opens upward.
 - The least value of $f$ is $2$ :: $2$ is the $x$-value where the least value happens.
 - $f(x) = 0$ has two real solutions :: The least value is $4$, so $f$ never reaches $0$.
+>> [[plot -1 5 -2 14 | fn 3(x-2)^2+4 | pt 2,4 s (2, 4)]] || The lowest point has height 4.
 >> $(x - 2)^2 \ge 0$ || A square is never negative.
 >> $3(x - 2)^2 + 4 \ge 4$ || Multiply by $3$, which is positive, then add $4$.
 >> $f(2) = 3(0)^2 + 4 = 4$ || The least value, $4$, happens at the vertex, where $x = 2$.
 @@frq Basic | Solve by completing the square
 (a) [3] Solve $x^2 + 8x + 5 = 0$. Give exact answers.
+>> [[area x 4 | x 4 | x² 4x ; 4x 16]] || x² + 8x needs 16 more to be a complete square.
 >> $x^2 + 8x = -5$ || Subtract $5$ from both sides, so only the $x$-terms are on the left.
 >> $x^2 + 8x + 16 = -5 + 16$ || Halve $8$ and square it: $4^2 = 16$. Add $16$ to **both** sides. || M1
 >> $(x + 4)^2 = 11$ || Write the left side as a square. || A1
@@ -294,6 +310,7 @@ A quadratic can be written as $f(x) = 3(x - 2)^2 + 4$. Which statement is true?
 # Method 2: Axis of symmetry
 >> $x = -\dfrac{b}{2a} = -\dfrac{8}{2(1)} = -4$ || Find the $x$-coordinate with $a = 1$ and $b = 8$.
 >> $y = (-4)^2 + 8(-4) + 5 = 16 - 32 + 5 = -11$, so the vertex is $(-4, -11)$ || Substitute $x = -4$ to find $y$. || A1
+>> [[plot -10 2 -13 8 | fn x^2+8x+5 | pt -4,-11 s (−4, −11)]]
 = $(-4, -11)$
 ?? expand((x+4)**2-11)==x**2+8*x+5
 @@frq On-level | Vertex form
@@ -314,6 +331,7 @@ Let $f(x) = -3x^2 + 18x - 20$.
 >> $a = -3 < 0$, so the vertex $(3, 7)$ is the highest point || The graph opens downward.
 >> $f(x) \le 7$ || Every output is $7$ or less. || A1
 !> $y \le 7$ is also accepted.
+>> [[plot -1 7 -10 9 | fn -3(x-3)^2+7 | pt 3,7 n (3, 7)]] || The graph is never above y = 7.
 = $f(x) \le 7$
 ?? maximum(-3*x**2+18*x-20,x)==7
 (c) [2] Solve $f(x) = 0$. Give exact answers.
@@ -349,6 +367,7 @@ Let $f(x) = x^2 - 2px + p + 6$, where $p$ is a constant.
 >> $(-2p)^2 - 4(1)(p + 6) = 0$ || The vertex is on the $x$-axis when $f(x) = 0$ has one repeated solution, so $b^2 - 4ac = 0$. || M1
 >> $4p^2 - 4p - 24 = 0$, so $p^2 - p - 6 = 0$ || Expand, then divide by $4$.
 >> $(p - 3)(p + 2) = 0$, so $p = 3$ or $p = -2$ || Factor and solve. || A1
+>> [[plot -6 7 -2 10 | fn (x-3)^2 | fd (x+2)^2 | pt 3,0 s (3, 0) | pt -2,0 s (−2, 0)]] || The graphs for p = 3 (solid) and p = −2 (dashed).
 = $p = 3$ or $p = -2$
 ?? set(solve(-p**2+p+6,p))=={3,-2}
 (c) [2] As $p$ changes, what is the greatest possible $y$-coordinate of the vertex?
@@ -388,6 +407,7 @@ The solutions of a quadratic equation are $x = \dfrac{4 \pm \sqrt{10}}{3}$. What
 - $x = 4$ :: The whole numerator is divided by $3$.
 - $x = \tfrac{\sqrt{10}}{3}$ :: This is the distance from the axis to each solution.
 - $x = -\tfrac43$ :: The value in front of $\pm$ is $+\tfrac43$.
+>> [[plot -1 4 -5 6 | fn 3x^2-8x+2 | va 1.3333 | tag 1.3333,5 e x = 4/3 | pt 0.279,0 sw | pt 2.387,0 se]] || The two roots are the same distance from the line x = 4/3.
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = -\dfrac{b}{2a} \pm \dfrac{\sqrt{b^2 - 4ac}}{2a}$ || Split the formula into two fractions. The first is the axis of symmetry.
 >> $x = \tfrac43 \pm \tfrac{\sqrt{10}}{3}$ || Split the given solutions in the same way.
 >> $x = \tfrac43$ || The solutions are the same distance on each side of this line.
@@ -425,6 +445,7 @@ Solve each equation. Give exact answers in simplest form.
 >> $x^2 - 2x + 1 = \tfrac52 + 1$, so $(x - 1)^2 = \tfrac72$ || Add $(-1)^2 = 1$ to both sides. || A1
 >> $x = 1 \pm \sqrt{\tfrac72} = 1 \pm \tfrac{\sqrt{14}}{2}$ || Take both square roots. Multiply the top and bottom of $\tfrac72$ by $2$ to get $\tfrac{14}{4}$. || A1
 !> Divide **every** term of the numerator. $\tfrac{4 \pm 2\sqrt{14}}{4}$ is not $1 \pm 2\sqrt{14}$.
+>> [[plot -2 4 -8 8 | fn 2x^2-4x-5 | pt -0.871,0 sw −0.871 | pt 2.871,0 se 2.87]]
 = $x = \dfrac{2 \pm \sqrt{14}}{2}$
 ?? same_set(solve(2*x**2-4*x-5,x),[1+sqrt(14)/2,1-sqrt(14)/2])
 @@frq On-level | Clear the fractions
@@ -481,6 +502,7 @@ Where is $f(x) < 0$?
 - $x < -2$ or $x > 3$ :: There the graph is above the axis, so $f(x) > 0$.
 - $x < 0$ :: The question asks where the output $f(x)$ is negative, not where $x$ is.
 - $x < 3$ :: To the left of $x = -2$ the graph is above the axis again.
+>> [[plot -4 5 -8 6 | fn x^2-x-6 | under x^2-x-6 ; -2 3 | pt -2,0 sw −2 | pt 3,0 se 3]] || The shaded part is below the x-axis.
 >> $f(x) < 0$ means the graph is below the $x$-axis || Turn the inequality into a statement about height.
 >> The graph is below the axis between $x = -2$ and $x = 3$ || Read the two $x$-intercepts.
 >> $-2 < x < 3$ || At the intercepts $f(x) = 0$, which is not less than $0$, so they are not included.
@@ -490,6 +512,7 @@ What is the best first step to solve $x^2 > 4x + 12$?
 - Take the square root of both sides :: The right side is not a number, and roots of inequalities need care with signs.
 - Divide both sides by $x$ :: $x$ could be negative, which would reverse the inequality.
 - Solve $x^2 = 12$ :: The $4x$ term cannot be dropped.
+>> [[plot -5 9 -18 16 | fn x^2-4x-12 | under x^2-4x-12 ; -5 -2 | under x^2-4x-12 ; 6 9 | pt -2,0 sw −2 | pt 6,0 se 6]] || With 0 on one side, you only need to see where the graph is above the x-axis.
 >> $x^2 - 4x - 12 > 0$ || Subtract $4x$ and $12$ from both sides, so that one side is $0$.
 >> $(x - 6)(x + 2) > 0$ || Factor: $-6 \times 2 = -12$ and $-6 + 2 = -4$.
 >> $x < -2$ or $x > 6$ || The parabola opens upward, so it is above the axis outside the roots $-2$ and $6$.
@@ -500,6 +523,7 @@ A student solves $x^2 > 25$ and writes $x > \pm 5$. What is the correct answer?
 - $x > 5$ :: Test $x = -6$: $36 > 25$, so it is a solution too.
 - $-5 < x < 5$ :: This solves $x^2 < 25$.
 - $x > -5$ :: Test $x = 0$: $0 > 25$ is false.
+>> [[nl -8 8 1 | (-oo,-5) U (5,oo)]] || Both parts are more than 5 away from 0.
 >> $x^2 - 25 > 0$, so $(x - 5)(x + 5) > 0$ || Subtract $25$, then factor. The roots are $-5$ and $5$.
 >> $(-6)^2 = 36 > 25$ and $0^2 = 0 < 25$ || Test a value outside the roots and a value between them.
 >> $x < -5$ or $x > 5$ || Only the outside parts work.
@@ -509,6 +533,7 @@ A quadratic $f$ has a negative leading coefficient and **no** real roots. What i
 - No solution :: That is the solution of $f(x) > 0$.
 - Only the $x$-value of the vertex :: The whole graph is below the axis, not one point.
 - It cannot be found without the equation :: The direction and the lack of roots are enough.
+>> [[plot -4 6 -10 3 | fn -0.5(x-1)^2-1]] || An example. The whole graph is below the x-axis.
 >> $a < 0$, so the parabola opens downward || Use the sign of the leading coefficient.
 >> No real roots, so it never meets the $x$-axis || The whole graph is on one side of the axis.
 >> $f(x) < 0$ for all real $x$ || A parabola that opens downward and never meets the axis is entirely below it.
@@ -523,6 +548,7 @@ Solve $x^2 - 2x - 15 \le 0$.
 >> $(x - 5)(x + 3) \le 0$, with roots $-3$ and $5$ || Factor. The roots split the number line into three intervals. || M1
 >> $x = -4$ gives $9$, $\; x = 0$ gives $-15$, $\; x = 6$ gives $9$ || Substitute one value from each interval into $x^2 - 2x - 15$. || A1
 >> $-3 \le x \le 5$ || Only the middle interval is negative. The roots are included because of $\le$. || A1
+>> [[plot -5 7 -18 10 | fn x^2-2x-15 | under x^2-2x-15 ; -3 5 | pt -3,0 ne −3 | pt 5,0 nw 5]]
 = $-3 \le x \le 5$
 ?? solveset(x**2-2*x-15<=0,x,S.Reals)==Interval(-3,5)
 (b) [1] Show the solution on a number line.
@@ -544,10 +570,14 @@ Solve $-2x^2 + 7x + 4 < 0$.
 >> Roots $x = -\tfrac12$ and $x = 4$ || $\tfrac{2}{-4} = -\tfrac12$ and $\tfrac{-16}{-4} = 4$. || A1
 >> $x < -\tfrac12$ or $x > 4$ || This parabola opens downward, so it is below the axis outside the roots. || A1
 !> Do not write $4 < x < -\tfrac12$. No number is both greater than $4$ and less than $-\tfrac12$.
+>> [[plot -3 6 -10 14 | fn -2x^2+7x+4 | under -2x^2+7x+4 ; -3 -0.5 | under -2x^2+7x+4 ; 4 6 | pt -0.5,0 nw −½ | pt 4,0 ne 4]] || The shaded parts are below the x-axis.
 = $x < -\tfrac12$ or $x > 4$
 ?? solveset(-2*x**2+7*x+4<0,x,S.Reals)==Union(Interval.open(-oo,-R(1,2)),Interval.open(4,oo))
 @@frq Advanced | Two conditions
 A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm² and at most $96$ cm².
+
+[[geo auto 180 170 | poly 0,0 6,0 6,9 0,9 | side 6,0 0,0 x cm | side 6,9 6,0 x + 4 cm]]
+
 (a) [3] Solve $x(x + 4) \ge 45$ for the possible widths.
 >> $x^2 + 4x - 45 \ge 0$ || Expand the left side and subtract $45$ from both sides. || M1
 >> $(x + 9)(x - 5) \ge 0$ || Find two numbers with product $-45$ and sum $4$: they are $9$ and $-5$.
@@ -559,6 +589,7 @@ A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm
 >> $x^2 + 4x - 96 \le 0$, so $(x + 12)(x - 8) \le 0$ || Expand, subtract $96$, then factor with $12 \times (-8) = -96$ and $12 + (-8) = 4$. || M1
 >> $-12 \le x \le 8$ || The parabola is on or below the axis between the roots.
 >> $0 < x \le 8$ || A width is positive, so keep only the positive values. || A1
+>> [[nl 0 10 1 | x ≥ 5: [5,oo) | x ≤ 8: (0,8] | both: [5,8]]] || The width must satisfy both conditions.
 = $0 < x \le 8$
 ?? solveset(x*(x+4)<=96,x,Interval.open(0,oo))==Interval.Lopen(0,8)
 (c) [2] Find all possible **perimeters**.
@@ -587,6 +618,7 @@ The parabola $y = ax^2 + bx + c$ touches the $x$-axis at exactly one point. What
 - $b^2 - 4ac > 0$ :: Then the graph crosses the axis twice.
 - $b^2 - 4ac = 1$ :: A positive discriminant always means two intercepts.
 - $c = 0$ :: This makes the graph pass through the origin, which does not fix the number of intercepts.
+>> [[plot -3 9 -3 8 | fn x^2 | fn (x-3)^2+2 | fn (x-6)^2-2]] || From left to right, the discriminant is zero, negative and positive.
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ || The $x$-intercepts come from the quadratic formula.
 >> $b^2 - 4ac = 0$ gives $x = \dfrac{-b \pm 0}{2a} = -\dfrac{b}{2a}$ || With $0$ under the root, both signs give the same value.
 >> One intercept, at the vertex || The parabola touches the axis there and turns back.
@@ -613,6 +645,7 @@ Without solving, state how many real solutions each equation has.
 (a) [2] $4x^2 - 12x + 9 = 0$
 >> $\Delta = b^2 - 4ac = (-12)^2 - 4(4)(9) = 144 - 144 = 0$ || Substitute $a = 4$, $b = -12$ and $c = 9$. || M1
 >> One real solution || A discriminant of $0$ means one repeated solution. || A1
+>> [[plot -1 4 -2 8 | fn 4x^2-12x+9 | pt 1.5,0 s 3/2]]
 = One
 ?? discriminant(4*x**2-12*x+9,x)==0
 (b) [2] $x^2 + 3x = 6$
@@ -620,6 +653,7 @@ Without solving, state how many real solutions each equation has.
 >> $\Delta = b^2 - 4ac = 3^2 - 4(1)(-6) = 9 + 24 = 33$ || Substitute into the discriminant. || M1
 >> Two real solutions || The discriminant is positive. || A1
 !> Using $c = 6$ gives $-15$ and the wrong conclusion. Always write the equation as $\ldots = 0$ first.
+>> [[plot -6 3 -9 8 | fn x^2+3x-6 | pt -4.372,0 sw | pt 1.372,0 se]]
 = Two
 ?? discriminant(x**2+3*x-6,x)==33
 @@frq On-level | Find the parameter
@@ -637,6 +671,7 @@ The equation $kx^2 - 6x + (k + 8) = 0$ has exactly one real solution, and $k \ne
 >> $(1)x^2 - 6x + (1 + 8) = 0$, so $x^2 - 6x + 9 = 0$ || Substitute the positive value, $k = 1$. || M1
 >> $(x - 3)^2 = 0$ || This is a perfect square, as expected for one solution.
 >> $x = 3$ || Take the square root of both sides, then add $3$. || A1
+>> [[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]] || For k = 1 the graph touches the x-axis once.
 = $x = 3$
 ?? solve(x**2-6*x+9,x)==[3]
 @@frq Advanced | A line and a parabola
@@ -658,6 +693,7 @@ The line $y = mx - 5$ and the parabola $y = x^2 - 2x + 4$ are drawn on the same 
 >> $(m + 2)^2 - 36 < 0$ || They do not meet when the equation has no real solutions, so $\Delta < 0$. || M1
 >> $-6 < m + 2 < 6$ || A square is less than $36$ when the number is between $-6$ and $6$.
 >> $-8 < m < 4$ || Subtract $2$ from all three parts. || A1
+>> [[plot -6 7 -8 26 | fn x^2-2x+4 | dash 4,-5 | dash -8,-5 | pt 3,7 e m = 4 | pt -3,19 e m = −8 | pt 0,-5 e (0, −5)]] || Lines through (0, −5) between these two do not meet the parabola.
 = $-8 < m < 4$
 ?? solveset((m+2)**2<36,m,S.Reals)==Interval.open(-8,4)
 
@@ -669,6 +705,7 @@ How is the graph of $y = (x + 5)^2 - 2$ obtained from $y = x^2$?
 - Shift right $5$ and down $2$ :: A plus sign inside the bracket moves the graph left.
 - Shift left $5$ and up $2$ :: Subtracting $2$ outside lowers every point.
 - Shift right $5$ and up $2$ :: Both directions are reversed.
+>> [[plot -10 5 -4 9 | fd x^2 | fn (x+5)^2-2 | arr 0,0 -4.8,-1.9 | pt -5,-2 s (−5, −2)]] || The dashed graph is y = x².
 >> $y = (x - h)^2 + k$ moves $y = x^2$ right $h$ and up $k$ || Compare with the general form.
 >> $y = \big(x - (-5)\big)^2 + (-2)$ || Here $h = -5$ and $k = -2$.
 >> Left $5$ and down $2$ || A negative $h$ means left, and a negative $k$ means down. The vertex moves from $(0, 0)$ to $(-5, -2)$.
@@ -678,6 +715,7 @@ The graph of $y = f(x)$ is changed to $y = f(2x)$. What happens to it?
 - It stretches horizontally by a factor of $2$ :: Multiplying inside the function has the opposite effect.
 - It stretches vertically by a factor of $2$ :: That is $y = 2f(x)$.
 - It shifts left $2$ :: That is $y = f(x + 2)$.
+>> [[plot -6 6 -5 5 | fd x^2-4 | fn (2x)^2-4]] || An example with f(x) = x² − 4. The solid graph y = f(2x) is half as wide.
 >> $y = f(qx)$ is a horizontal stretch by a factor of $\tfrac1q$ || Changes inside the function act on $x$, in the opposite way to what you may expect.
 >> $q = 2$ gives a factor of $\tfrac12$ || The input $2x$ reaches each value twice as fast.
 >> $(a, b)$ moves to $\left(\tfrac{a}{2}, b\right)$ || When $x = \tfrac{a}{2}$, the input is $2 \cdot \tfrac{a}{2} = a$, so the output is still $b$.
@@ -687,6 +725,7 @@ Which equation reflects the graph of $y = f(x)$ in the $y$-axis?
 - $y = -f(x)$ :: This changes the sign of the outputs, so it reflects in the $x$-axis.
 - $y = f(x) - 1$ :: This shifts the graph down $1$.
 - $y = -f(-x)$ :: This reflects in both axes.
+>> [[plot -6 6 -2 4 | fd sqrt(x) ; 0 6 | fn sqrt(-x) ; -6 0]] || An example. The dashed graph is y = √x and the solid graph is y = √(−x).
 >> $(a, b)$ moves to $(-a, b)$ || A reflection in the $y$-axis changes the sign of $x$ and keeps $y$.
 >> $y = f(-x)$ || To get output $b$ at $x = -a$, the input must be $-(-a) = a$. So replace $x$ with $-x$.
 !> $y = -f(x)$ changes the sign of $y$ instead. That is a reflection in the $x$-axis.
@@ -696,6 +735,7 @@ The graph of $y = x^2$ is stretched vertically by a factor of $3$ and **then** s
 - $y = 3(x^2 + 4)$ :: This shifts first, so the $4$ is stretched to $12$.
 - $y = (3x)^2 + 4$ :: This is a horizontal shrink. It equals $9x^2 + 4$.
 - $y = 3(x + 4)^2$ :: Adding $4$ inside the bracket shifts the graph left.
+>> [[plot -4 4 -1 11 | fd x^2 | fn 3x^2+4 | pt 0,4 se (0, 4)]] || The dashed graph is y = x².
 >> $y = 3x^2$ || Stretch first: multiply every output by $3$.
 >> $y = 3x^2 + 4$ || Then shift up: add $4$ to every output.
 !> In the other order you would get $3(x^2 + 4) = 3x^2 + 12$, so the order matters.
@@ -711,6 +751,7 @@ The graph of $f(x) = x^2$ is reflected in the $x$-axis, then shifted right $3$ a
 (b) [2] State the vertex of $g$ and whether it is a maximum or a minimum.
 >> Vertex $(3, 5)$ || In $a(x - h)^2 + k$ the vertex is $(h, k)$. You can also move $(0, 0)$ right $3$ and up $5$. || A1
 >> Maximum || $a = -1$ is negative, so the parabola opens downward and the vertex is the highest point. || A1
+>> [[plot -4 8 -5 8 | grid | fd x^2 | fn -(x-3)^2+5 | pt 3,5 n (3, 5)]] || The dashed graph is f and the solid graph is g.
 = $(3, 5)$, a maximum
 ?? maximum(-(x-3)**2+5,x)==5
 @@frq On-level | Follow a point
@@ -731,6 +772,7 @@ The point $(6, -4)$ is on the graph of $y = f(x)$. Find the matching point on ea
 >> $y = 2f(3 \times 2) - 5 = 2f(6) - 5$ || Substitute $x = 2$ into the new function.
 >> $y = 2(-4) - 5 = -8 - 5 = -13$, so the point is $(2, -13)$ || Use $f(6) = -4$. Multiply before you subtract. || A1
 !> The $x$-coordinate is divided by $3$, not multiplied by $3$.
+>> [[plot -1 10 -15 14 | pt 6,-4 s (6, −4) | pt 8,-3 ne a | pt 6,12 ne b | pt 2,-13 e c | arr 6,-4 7.8,-3.1 | arr 6,-4 6,11.3 | arr 6,-4 2.2,-12.6]] || The point (6, −4) and its image in each part.
 = $(2, -13)$
 ?? 2*-4-5==-13
 @@frq Advanced | Work backward
@@ -752,6 +794,7 @@ The function $f(x) = 2x^2 - 12x + 11$ is given.
 >> Shift right $3$: $\; y = 2(x - 3)^2$ || $x$ is replaced by $x - 3$. || A1
 >> Shift down $7$: $\; y = 2(x - 3)^2 - 7$ || $7$ is subtracted from the output. || A1
 !> The shift down must come after the stretch. Otherwise the $7$ would be doubled too.
+>> [[plot -3 7 -9 11 | fd x^2 | fn 2(x-3)^2-7 | pt 0,0 sw | pt 3,-7 s (3, −7)]] || The dashed graph is y = x².
 = Vertical stretch by $2$, then right $3$ and down $7$
 ?? True
 (c) [2] The graph of $f$ is shrunk horizontally by a factor of $\tfrac12$ to give $h$. Find the vertex of $h$.
@@ -762,6 +805,7 @@ The function $f(x) = 2x^2 - 12x + 11$ is given.
 # Method 2: Find the equation of $h$
 >> $h(x) = f(2x) = 2(2x - 3)^2 - 7$ || Replace $x$ with $2x$. || M1
 >> $2x - 3 = 0$ gives $x = \tfrac32$, so the vertex is $\left(\tfrac32, -7\right)$ || The square is $0$ at the vertex. || A1
+>> [[plot -2 7 -9 11 | fd 2(x-3)^2-7 | fn 2(2x-3)^2-7 | pt 1.5,-7 s (3/2, −7)]] || The dashed graph is f and the solid graph is h.
 = $\left(\tfrac32, -7\right)$
 ?? minimum(2*(2*x-3)**2-7,x)==-7 and (2*(2*x-3)**2-7).subs(x,R(3,2))==-7
 
@@ -769,6 +813,9 @@ The function $f(x) = 2x^2 - 12x + 11$ is given.
 Write the vertical distance between two graphs as a function, then find its greatest value.
 @@mcq First step
 On $0 \le x \le 4$ the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?
+
+[[plot -1 5 -2 9 | fn -0.5x^2+2x+5 | fn 0.4x^2-1.4x+2 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]
+
 * $f(x) - g(x)$ :: Subtract the lower height from the upper height.
 - $g(x) - f(x)$ :: This is negative on the interval, and a distance is not negative.
 - $f(x) + g(x)$ :: Adding heights does not measure the gap between them.
@@ -781,6 +828,7 @@ Two parabolas meet at $x = 1$ and $x = 7$, and the distance between them is a qu
 - $x = 7$ :: The graphs meet there, so the distance is $0$.
 - At the vertex of the upper parabola :: The lower graph is changing too, so the gap can be greatest somewhere else.
 - $x = 3$ :: That is half of the width $6$. Start from $x = 1$ and add $3$.
+>> [[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 | fn 0.5(x-4)^2+2.9 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]] || An example. The greatest distance is halfway between the two meeting points.
 >> $d(1) = 0$ and $d(7) = 0$ || The graphs meet at these points, so the distance is $0$ there. They are the roots of $d$.
 >> $x = \dfrac{1 + 7}{2} = 4$ || The vertex of a quadratic is halfway between its roots.
 @@mcq Common mistake
@@ -799,6 +847,7 @@ The vertical distance between two graphs is $d(x) = -x^2 + 10x - 16$ for $2 \le 
 - At $x = 5$ :: This is the vertex, but it is not in the domain $2 \le x \le 4$.
 - At $x = 3$ :: This is the middle of the domain, not the vertex.
 - At $x = 2$ :: $d(2) = 0$.
+>> [[plot 0 9 0 11 | fd -x^2+10x-16 ; 2 8 | fn -x^2+10x-16 ; 2 4 | pt 4,8 nw (4, 8) | pt 5,9 n (5, 9) | xl x | yl d(x)]] || The solid part is the allowed domain. The vertex at x = 5 is outside it.
 >> $x = -\dfrac{b}{2a} = -\dfrac{10}{2(-1)} = 5$ || Find the vertex. It is outside the domain $2 \le x \le 4$.
 >> $d(2) = -4 + 20 - 16 = 0$ and $d(4) = -16 + 40 - 16 = 8$ || The greatest value must then be at an endpoint, so find both.
 >> $x = 4$ || The distance increases all the way to $x = 4$.
@@ -827,6 +876,7 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 >> Maximum at $x = 0.5$ || Graph $y = x + 6 - x^2$ and use G-Solv, then MAX. || A1
 >> Greatest distance $6.25$ || Read the $y$-coordinate. || A1
 !> The question asks for the distance, $6.25$, not the value of $x$.
+>> [[plot -4 5 -1 12 | fn x+6 | fn x^2 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
 = $6.25$
 ?? maximum(x+6-x**2,x)==R(25,4)
 @@frq On-level | Two parabolas
@@ -851,10 +901,14 @@ Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 # Method 2: Graphing calculator
 >> Maximum at $x = 2.5$ || Graph $y = -2x^2 + 10x - 8$ and use G-Solv, then MAX. || A1
 >> Greatest distance $4.5$ || Read the $y$-coordinate. || A1
+>> [[plot -1 7 -1 13 | fn -x^2+6x+1 | fn x^2-4x+9 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
 = $4.5$
 ?? maximum(-2*x**2+10*x-8,x)==R(9,2)
 @@frq Advanced | A restricted domain
-A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6$, where $x$ and $y$ are in meters and $0 \le x \le 12$.
+A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6$, where $x$ and $y$ are in meters and $0 \le x \le 10$.
+
+[[plot 0 11 0 14 | fn 0.02x^2+0.4x+6 ; 0 10 | fn 0.1x^2 ; 0 10 | seg 4,7.92 4,1.6 cc | tag 4,4.76 e d(x) | tag 8,10.5 nw cable | tag 8,6.4 se road | xl x (m) | yl height y (m)]]
+
 (a) [2] Write the vertical distance $d(x)$ from the road to the cable.
 >> $d(x) = (0.02x^2 + 0.4x + 6) - 0.1x^2$ || The cable is above the road, so subtract the road from the cable. || M1
 >> $d(x) = -0.08x^2 + 0.4x + 6$ || Combine $0.02x^2 - 0.1x^2$. || A1
@@ -862,10 +916,10 @@ A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6
 ?? expand(R(2,100)*x**2+R(4,10)*x+6-x**2/10-(-R(8,100)*x**2+R(4,10)*x+6))==0
 (b) [2] Find the greatest distance.
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{0.4}{2(-0.08)} = 2.5$ || Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \le x \le 12$. || M1
+>> $x = -\dfrac{b}{2a} = -\dfrac{0.4}{2(-0.08)} = 2.5$ || Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \le x \le 10$. || M1
 >> $d(2.5) = -0.08(6.25) + 0.4(2.5) + 6 = -0.5 + 1 + 6 = 6.5$ m || Substitute $x = 2.5$. || A1
 # Method 2: Graphing calculator
->> $y = -0.08x^2 + 0.4x + 6$ for $0 \le x \le 12$ || Graph the distance function and use G-Solv, then MAX. || M1
+>> $y = -0.08x^2 + 0.4x + 6$ for $0 \le x \le 10$ || Graph the distance function and use G-Solv, then MAX. || M1
 >> $6.5$ m || Read the $y$-coordinate of the maximum $(2.5, 6.5)$. || A1
 = $6.5$ m
 ?? maximum(-R(8,100)*x**2+R(4,10)*x+6,x)==R(13,2)
@@ -874,12 +928,13 @@ A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6
 # Method 1: Quadratic formula
 >> $-0.08x^2 + 0.4x + 2 = 0$ || Find where the distance is exactly $4$: subtract $4$ from both sides.
 >> $x = \dfrac{-0.4 \pm \sqrt{0.4^2 - 4(-0.08)(2)}}{2(-0.08)} = \dfrac{-0.4 \pm \sqrt{0.8}}{-0.16}$ || Substitute $a = -0.08$, $b = 0.4$ and $c = 2$.
->> $x = 8.09 \; (8.09016\ldots)$ or $x = -3.09$ || Evaluate. Reject the negative value, because $0 \le x \le 12$. || A1
->> $8.09 < x \le 12$ || The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 12$. || A1
+>> $x = 8.09 \; (8.09016\ldots)$ or $x = -3.09$ || Evaluate. Reject the negative value, because $0 \le x \le 10$. || A1
+>> $8.09 < x \le 10$ || The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 10$. || A1
 # Method 2: Graphing calculator
 >> $x = 8.09 \; (8.09016\ldots)$ || Graph $y_1 = d(x)$ and $y_2 = 4$, and use G-Solv, then INTSECT. || A1
->> $8.09 < x \le 12$ || The graph of $d$ is below the line $y = 4$ to the right of this point. || A1
-= $8.09 < x \le 12$
+>> $8.09 < x \le 10$ || The graph of $d$ is below the line $y = 4$ to the right of this point. || A1
+>> [[plot 0 11 0 8 | fd -0.08x^2+0.4x+6 ; 0 10 | fn -0.08x^2+0.4x+6 ; 8.09 10 | ha 4 | pt 2.5,6.5 n (2.5, 6.5) | pt 8.09,4 ne x = 8.09 | xl x (m) | yl gap d (m)]] || The solid part of the graph is below 4 m.
+= $8.09 < x \le 10$
 ?? near(max(solve(-R(8,100)*x**2+R(4,10)*x+2,x)),8.09)
 
 @@page 9 | Greatest area under a curve | 1.08 | 1, 8 | Optimization and modeling | C
@@ -902,6 +957,7 @@ Which function gives the area of a rectangle with width $2x$ and height $9 - x^2
 - $A(x) = 9x - x^3$ :: This uses half of the width.
 - $A(x) = 2x + 9 - x^2$ :: Area is a product, not a sum.
 - $A(x) = 18x - x^3$ :: The $2x$ must multiply both terms.
+>> [[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt 1.5,6.75 ne (x, 9 − x²)]] || The width is 2x and the height is 9 − x².
 >> Area $=$ width $\times$ height || Write the formula.
 >> $A(x) = 2x(9 - x^2)$ || Substitute the two expressions.
 >> $A(x) = 18x - 2x^3$ || Multiply $2x$ by each term.
@@ -920,6 +976,7 @@ A student finds that the area $A(x)$ has its maximum point at $(1.73, 20.8)$. Th
 - $1.73$ by $20.8$ :: $20.8$ is the greatest area, not a side.
 - $1.73$ by $6$ :: The width is $2x$, not $x$.
 - $20.8$ :: This is the area. The question asks for two lengths.
+>> [[plot -4 4 -1 10 | -1,0,9 | box -1.732 1.732 6 | pt 1.732,6 ne (1.73, 6)]] || The largest rectangle is 3.46 wide and 6 high.
 >> $x = 1.73$ and $A = 20.8$ || The maximum point gives the value of $x$ and the area, not the dimensions.
 >> Width $= 2x = 2(1.7320\ldots) = 3.46$ || Substitute into the width.
 >> Height $= 9 - x^2 = 9 - 3 = 6$ || Substitute into the height, using $x = \sqrt3$.
@@ -927,6 +984,9 @@ A student finds that the area $A(x)$ has its maximum point at $(1.73, 20.8)$. Th
 ?? near(2*sqrt(3),3.46) and near(12*sqrt(3),20.8)
 @@frq Basic | Under a line
 A rectangle has one corner at the origin, two sides along the axes, and its opposite corner $(x, y)$ on the line $y = 10 - 2x$, with $0 < x < 5$.
+
+[[plot -1 7 -1 11 | line -2,10 | box 0 2 6 | pt 2,6 ne (x, y)]]
+
 (a) [2] Write its area as a function of $x$.
 >> Area $=$ width $\times$ height $= x \cdot y$ || The rectangle goes from the origin to $(x, y)$. || M1
 >> $A(x) = x(10 - 2x) = 10x - 2x^2$ || The corner is on the line, so substitute $y = 10 - 2x$ and expand. || A1
@@ -942,10 +1002,14 @@ A rectangle has one corner at the origin, two sides along the axes, and its oppo
 # Method 3: Graphing calculator
 >> $y = 10x - 2x^2$ for $0 < x < 5$ || Graph the area function and use G-Solv, then MAX. || M1
 >> Greatest area $12.5$ || Read the $y$-coordinate of $(2.5, 12.5)$. || A1
+>> [[plot 0 6 0 15 | fn 10x-2x^2 ; 0 5 | pt 2.5,12.5 n (2.5, 12.5) | xl x | yl area A(x)]]
 = $12.5$
 ?? maximum(10*x-2*x**2,x)==R(25,2)
 @@frq On-level | Under a parabola
 A rectangle has its base on the $x$-axis and its two upper corners on $y = 16 - x^2$. Its right side is at $x$, where $0 < x < 4$.
+
+[[plot -5 5 -2 18 | -1,0,16 | box -1.8 1.8 12.76 | pt 1.8,0 s x]]
+
 (a) [2] Show that its area is $A(x) = 32x - 2x^3$.
 >> Width $= x - (-x) = 2x$ || The graph is symmetric about the $y$-axis, so the base goes from $-x$ to $x$. || M1
 >> Height $= 16 - x^2$ || The upper corner is on the curve, so the height is its $y$-coordinate.
@@ -958,6 +1022,7 @@ A rectangle has its base on the $x$-axis and its two upper corners on $y = 16 - 
 >> Greatest area $49.3 \; (49.2672\ldots)$, at $x = 2.30940\ldots$ || Use G-Solv, then MAX, and read both coordinates. || A1
 >> Width $= 2(2.30940\ldots) = 4.62$ and height $= 16 - (2.30940\ldots)^2 = 10.7$ || Substitute the unrounded $x$ into the width and the height. || A1
 !> Keep $x$ unrounded until the end. Check: $4.6188 \times 10.6667 = 49.267$.
+>> [[plot 0 5 0 60 | fn 32x-2x^3 ; 0 4 | pt 2.309,49.27 n (2.31, 49.3) | xl x | yl area A(x)]]
 = $49.3$, with dimensions $4.62$ by $10.7$
 ?? near(2*4/sqrt(3),4.62) and near(16-R(16,3),10.7) and near((32*x-2*x**3).subs(x,4/sqrt(3)),49.3)
 @@frq Advanced | A triangle
@@ -973,6 +1038,7 @@ The points $O(0, 0)$, $P(x, 0)$ and $Q(x, y)$ form a triangle, where $Q$ is on $
 >> $y = 4x^2 - \tfrac12 x^3$ for $0 < x < 8$ || Graph the area function and use G-Solv, then MAX. || M1
 >> Greatest area $37.9 \; (37.9259\ldots)$, at $x = 5.33333\ldots$ || Read both coordinates of the maximum point. || A1
 >> $y = 8(5.33333\ldots) - (5.33333\ldots)^2 = 14.2 \; (14.2222\ldots)$, so $Q = (5.33, 14.2)$ || Substitute the unrounded $x$ into the curve, not into the area. || A1
+>> [[plot 0 9 0 45 | fn 4x^2-0.5x^3 ; 0 8 | pt 4,32 se (4, 32) | pt 5.333,37.93 n (5.33, 37.9) | xl x | yl area A(x)]]
 = Area $37.9$, with $Q = (5.33, 14.2)$
 ?? near((4*x**2-x**3/2).subs(x,R(16,3)),37.9) and near((8*x-x**2).subs(x,R(16,3)),14.2) and diff(4*x**2-x**3/2,x).subs(x,R(16,3))==0
 (c) [2] A student says the greatest area must happen at $x = 4$, because the curve is highest there. Explain why this is not correct.
@@ -985,10 +1051,14 @@ The points $O(0, 0)$, $P(x, 0)$ and $Q(x, y)$ form a triangle, where $Q$ is on $
 Build a quadratic from a situation, solve it, and check that the answer makes sense.
 @@mcq First step
 A farmer has $60$ m of fence for three sides of a rectangular pen. A wall is the fourth side. Each side next to the wall is $x$ m long. How long is the side opposite the wall?
+
+[[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 ?]]
+
 * $60 - 2x$ :: Two sides of length $x$ are taken from the $60$ m.
 - $60 - x$ :: There are two sides of length $x$.
 - $30 - x$ :: This is for a fence on all four sides.
 - $\dfrac{60}{x}$ :: The fence length is a sum of sides, not a product.
+>> [[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 60 − 2x]] || The two sides next to the wall use 2x meters of the fence.
 >> $x + x + L = 60$ || The fence covers two sides of length $x$ and the opposite side, $L$. The wall needs no fence.
 >> $L = 60 - 2x$ || Subtract $2x$ from both sides.
 @@mcq Key idea
@@ -997,6 +1067,7 @@ A ball has height $h(t) = -5t^2 + 20t + 2$ meters after $t$ seconds. What does t
 - The time when it lands :: That is the positive solution of $h(t) = 0$.
 - The greatest height :: That is $h(2) = 22$, the value at the vertex.
 - Its starting speed :: That is linked to the coefficient of $t$.
+>> [[plot 0 5 0 26 | fn -5x^2+20x+2 ; 0 4.098 | pt 0,2 ne (0, 2) | pt 2,22 n | xl time t (s) | yl height (m)]] || At t = 0 the height is 2 m.
 >> $h(0) = -5(0)^2 + 20(0) + 2 = 2$ || The ball is thrown at $t = 0$, so substitute $t = 0$.
 >> $2$ is the height at the start || The constant term of $h$ is its value at $t = 0$.
 ?? maximum(-5*x**2+20*x+2,x)==22
@@ -1026,6 +1097,7 @@ A ball is thrown from a balcony. Its height is $h(t) = -4.9t^2 + 12t + 8$ meters
 # Method 2: Graphing calculator
 >> $t = 1.22 \; (1.22448\ldots)$ s || Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then MAX. The $x$-coordinate is the time. || A1
 >> Greatest height $15.3 \; (15.3469\ldots)$ m || The $y$-coordinate is the height. || A1
+>> [[plot 0 3.5 0 18 | fn -4.9x^2+12x+8 ; 0 2.99 | pt 0,8 se (0, 8) | pt 1.224,15.35 n (1.22, 15.3) | pt 2.99,0 ne 2.99 | xl time t (s) | yl height (m)]]
 = $15.3$ m, at $t = 1.22$ s
 ?? near(maximum(-R(49,10)*x**2+12*x+8,x),15.3) and near(12/9.8,1.22)
 (b) [2] When does the ball hit the ground?
@@ -1059,10 +1131,14 @@ A cinema sells $200$ tickets a night at $12$ dollars each. For each increase of 
 >> Maximum at $(8, 2560)$ || Graph $y = (12 + 0.5x)(200 - 5x)$ and use G-Solv, then MAX. || M1
 >> Price $= 12 + 0.5(8) = 16$ dollars || The $x$-coordinate is $n$, not the price. || A1
 >> Revenue $2560$ dollars || Read the $y$-coordinate. || A1
+>> [[plot 0 42 0 3000 | fn (12+0.5x)(200-5x) ; 0 40 | pt 8,2560 n (8, 2560) | xl number of increases n | yl revenue (dollars)]]
 = Price $16$ dollars, revenue $2560$ dollars
 ?? maximum((12+x/2)*(200-5*x),x)==2560 and (12+x/2).subs(x,8)==16
 @@frq Advanced | A path around a pool
 A rectangular pool is $12$ m by $8$ m. A path of the same width $x$ m goes all the way around it. The path uses $69$ m² of tile.
+
+[[geo auto 270 190 | poly 0,0 17,0 17,13 0,13 | part 2.7,2.7 14.3,2.7 14.3,10.3 2.7,10.3 | side 2.7,10.3 14.3,10.3 12 m | side 14.3,10.3 14.3,2.7 8 m | name 8.5,5.9 pool | seg 8.5,0 8.5,2.7 | tag 8.5,1.35 e x]]
+
 (a) [2] Show that $4x^2 + 40x - 69 = 0$.
 >> Outside length $12 + 2x$ and outside width $8 + 2x$ || The path adds $x$ at both ends of each side.
 >> $(12 + 2x)(8 + 2x) - 12 \times 8 = 69$ || Path area is the total area minus the pool area. || M1
@@ -1158,10 +1234,14 @@ For $x = 1, 2, 3, 4, 5, 6$ the outputs are $2, 9, 28, 65, 126, 217$. What do the
 >> Enter $x$ in List 1 and $y$ in List 2 || Use the Statistics menu: CALC, then REG, then X². || M1
 >> $a = 2$, $b = -1$, $c = 5$ || Read the coefficients. $R^2 = 1$ shows an exact fit. || A1
 >> $y = 2x^2 - x + 5$ || Write the equation. || A1
+>> [[plot -1 5 -2 35 | fn 2x^2-x+5 | dots 0,5 1,6 2,11 3,20 4,33]] || The curve goes through every point in the table.
 = $y = 2x^2 - x + 5$
 ?? True
 @@frq On-level | A matchstick pattern
 The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The second differences stay constant.
+
+[[geo auto 380 150 | seg 1.2,0 0.7,-0.866 | seg 1.2,0 1.7,-0.866 | seg 0.7,-0.866 1.7,-0.866 | seg 3.4,0 2.9,-0.866 | seg 3.4,0 3.9,-0.866 | seg 2.9,-0.866 3.9,-0.866 | seg 2.9,-0.866 2.4,-1.732 | seg 2.9,-0.866 3.4,-1.732 | seg 3.9,-0.866 3.4,-1.732 | seg 3.9,-0.866 4.4,-1.732 | seg 2.4,-1.732 3.4,-1.732 | seg 3.4,-1.732 4.4,-1.732 | seg 6.6,0 6.1,-0.866 | seg 6.6,0 7.1,-0.866 | seg 6.1,-0.866 7.1,-0.866 | seg 6.1,-0.866 5.6,-1.732 | seg 6.1,-0.866 6.6,-1.732 | seg 7.1,-0.866 6.6,-1.732 | seg 7.1,-0.866 7.6,-1.732 | seg 5.6,-1.732 6.6,-1.732 | seg 5.6,-1.732 5.1,-2.598 | seg 5.6,-1.732 6.1,-2.598 | seg 6.6,-1.732 7.6,-1.732 | seg 6.6,-1.732 6.1,-2.598 | seg 6.6,-1.732 7.1,-2.598 | seg 7.6,-1.732 7.1,-2.598 | seg 7.6,-1.732 8.1,-2.598 | seg 5.1,-2.598 6.1,-2.598 | seg 6.1,-2.598 7.1,-2.598 | seg 7.1,-2.598 8.1,-2.598 | seg 10.8,0 10.3,-0.866 | seg 10.8,0 11.3,-0.866 | seg 10.3,-0.866 11.3,-0.866 | seg 10.3,-0.866 9.8,-1.732 | seg 10.3,-0.866 10.8,-1.732 | seg 11.3,-0.866 10.8,-1.732 | seg 11.3,-0.866 11.8,-1.732 | seg 9.8,-1.732 10.8,-1.732 | seg 9.8,-1.732 9.3,-2.598 | seg 9.8,-1.732 10.3,-2.598 | seg 10.8,-1.732 11.8,-1.732 | seg 10.8,-1.732 10.3,-2.598 | seg 10.8,-1.732 11.3,-2.598 | seg 11.8,-1.732 11.3,-2.598 | seg 11.8,-1.732 12.3,-2.598 | seg 9.3,-2.598 10.3,-2.598 | seg 9.3,-2.598 8.8,-3.464 | seg 9.3,-2.598 9.8,-3.464 | seg 10.3,-2.598 11.3,-2.598 | seg 10.3,-2.598 9.8,-3.464 | seg 10.3,-2.598 10.8,-3.464 | seg 11.3,-2.598 12.3,-2.598 | seg 11.3,-2.598 10.8,-3.464 | seg 11.3,-2.598 11.8,-3.464 | seg 12.3,-2.598 11.8,-3.464 | seg 12.3,-2.598 12.8,-3.464 | seg 8.8,-3.464 9.8,-3.464 | seg 9.8,-3.464 10.8,-3.464 | seg 10.8,-3.464 11.8,-3.464 | seg 11.8,-3.464 12.8,-3.464 | tag 1.2,-0.866 s figure 1 | tag 3.4,-1.732 s figure 2 | tag 6.6,-2.598 s figure 3 | tag 10.8,-3.464 s figure 4]]
+
 (a) [2] Show that these four values fit a quadratic model.
 >> $9 - 3, \; 18 - 9, \; 30 - 18$ gives $6, 9, 12$ || Subtract neighboring values. The figure numbers go up by $1$. || M1
 >> $9 - 6, \; 12 - 9$ gives $3, 3$ || Subtract again. The second differences are constant, so a quadratic fits. || R1
@@ -1203,6 +1283,7 @@ The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The
 >> $a = 2$ and $b = -2$ || Read the first two coefficients. || A1
 >> $c = 3$ and $d = -3$ || Read the last two. $R^2 = 1$ shows an exact fit. || A1
 >> $y = 2x^3 - 2x^2 + 3x - 3$ || Write the equation. || A1
+>> [[plot -1 6 -20 230 | fn 2x^3-2x^2+3x-3 | dots 0,-3 1,0 2,11 3,42 4,105 5,212]] || The curve goes through every point in the table.
 = $y = 2x^3 - 2x^2 + 3x - 3$
 ?? True
 
@@ -1222,6 +1303,7 @@ Which statement is true?
 - Every rational number is an integer :: $\tfrac12$ is rational but not an integer.
 - Every real number is rational :: $\pi$ and $\sqrt2$ are real and irrational.
 - Some numbers are both rational and irrational :: Irrational means "not rational", so no number is both.
+>> [[geo auto 320 180 | poly 0,0 14,0 14,7 0,7 | part 1,1 9,1 9,6 1,6 | poly 2,1.7 6,1.7 6,4.4 2,4.4 | name 7,6.5 real | name 5,5.2 rational | name 4,3 integers | name 11.5,3.4 irrational]] || Every integer is inside the set of rational numbers.
 >> Natural $\subset$ integer $\subset$ rational $\subset$ real || Each set is inside the next one.
 >> $n = \dfrac{n}{1}$ || Any integer is a fraction with denominator $1$, so it is rational.
 @@mcq Common mistake
@@ -1247,6 +1329,7 @@ Consider $-3$, $\;0$, $\;\tfrac58$, $\;\sqrt7$, $\;2i$, $\;\sqrt{49}$.
 (a) [2] Which are integers?
 >> $\sqrt{49} = 7$ || Simplify each number before you classify it. || M1
 >> $-3$, $0$ and $\sqrt{49}$ || Integers are the whole numbers and their negatives. $\tfrac58$ is between $0$ and $1$. || A1
+>> [[nl -4 8 1 | {-3} U {0} U {0.625} U {2.646} U {7}]] || The real numbers in the list, from −3 to √49 = 7. The number 2i is not on the line.
 = $-3$, $0$, $\sqrt{49}$
 ?? sqrt(49)==7
 (b) [1] Which are real but not rational?
@@ -1302,6 +1385,7 @@ In $z = 7 - 4i$, what is the imaginary part of $z$?
 - $-4i$ :: The imaginary part does not include $i$.
 - $4$ :: Keep the sign: $7 - 4i = 7 + (-4)i$.
 - $7$ :: This is the real part.
+>> [[plot -2 9 -6 3 | grid | arr 0,0 7,-4 | pt 7,-4 e 7 − 4i | xl real part | yl imaginary part]] || The real part is read along the horizontal axis and the imaginary part along the vertical axis.
 >> $z = a + bi$, where $a$ is the real part and $b$ is the imaginary part || Write the standard form.
 >> $7 - 4i = 7 + (-4)i$, so $b = -4$ || Match the parts. The imaginary part is the real number $-4$, without $i$.
 @@mcq Common mistake
@@ -1320,6 +1404,7 @@ What is $i^{23}$?
 - $i$ :: This is $i^{21}$ or $i^{25}$.
 - $1$ :: This is $i^{24}$.
 - $-1$ :: This is $i^{22}$.
+>> [[plot -2 2 -2 2 | grid | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | xl real part | yl imaginary part]] || Each power of i moves one quarter turn: i, −1, −i, 1, and then it repeats.
 >> $i^1 = i$, $\; i^2 = -1$, $\; i^3 = -i$, $\; i^4 = 1$ || The powers of $i$ repeat every $4$.
 >> $23 = 4 \times 5 + 3$ || Divide the exponent by $4$. The remainder is $3$.
 >> $i^{23} = (i^4)^5 \times i^3 = 1^5 \times (-i) = -i$ || Only the remainder matters.
@@ -1336,6 +1421,7 @@ $a$ and $b$ are real, and $(a + 2) + (b - 1)i = 5 + 6i$. What are $a$ and $b$?
 Let $z = 4 - 3i$ and $w = -1 + 5i$. Write each in the form $a + bi$.
 (a) [1] $z + w$
 >> $(4 - 1) + (-3 + 5)i = 3 + 2i$ || Add the real parts, then add the imaginary parts. || A1
+>> [[plot -3 6 -5 7 | grid | arr 0,0 4,-3 | arr 0,0 -1,5 | arr 0,0 3,2 | guide 4,-3 3,2 | guide -1,5 3,2 | pt 4,-3 e z | pt -1,5 n w | pt 3,2 e z + w | xl real part | yl imaginary part]] || Adding works like putting the two arrows end to end.
 = $3 + 2i$
 ?? (4-3*I)+(-1+5*I)==3+2*I
 (b) [2] $2z - w$
@@ -1400,6 +1486,7 @@ What is the complex conjugate of $-3 + 8i$?
 - $3 - 8i$ :: The real part keeps its sign.
 - $3 + 8i$ :: This changes the wrong part.
 - $8 - 3i$ :: The parts do not swap places.
+>> [[plot -6 3 -10 10 | grid | arr 0,0 -3,8 | arr 0,0 -3,-8 | pt -3,8 w −3 + 8i | pt -3,-8 w −3 − 8i | xl real part | yl imaginary part]] || The conjugate is the reflection in the real axis.
 >> $z = a + bi$ has conjugate $\overline{z} = a - bi$ || Write the definition.
 >> $-3 + 8i$ becomes $-3 - 8i$ || Change the sign of the imaginary part only. The real part stays $-3$.
 @@mcq Key idea
@@ -1408,6 +1495,7 @@ What is $|5 - 12i|$?
 - $-7$ :: The modulus is a distance from $0$, so it is not negative.
 - $17$ :: Adding the parts is not the same as using the Pythagorean theorem.
 - $\sqrt{-119}$ :: Square the number $-12$, not $-12i$. The parts are added.
+>> [[plot -2 8 -14 2 | grid | seg 0,0 5,-12 cc | guide 0,0 5,0 | guide 5,0 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e 12 | pt 5,-12 w 5 − 12i | xl real part | yl imaginary part]] || The modulus is the distance from 0, the hypotenuse of a triangle with legs 5 and 12.
 >> $|a + bi| = \sqrt{a^2 + b^2}$ || Write the formula. It comes from the Pythagorean theorem.
 >> $|5 - 12i| = \sqrt{5^2 + (-12)^2} = \sqrt{25 + 144}$ || Substitute $a = 5$ and $b = -12$.
 >> $= \sqrt{169} = 13$ || Add, then take the root.
@@ -1433,6 +1521,7 @@ A complex number $z$ satisfies $z = \overline{z}$, where $\overline{z}$ is the c
 Let $z = 6 - 2i$.
 (a) [1] Write down $\overline{z}$.
 >> $\overline{z} = 6 + 2i$ || The conjugate of $a + bi$ is $a - bi$, so change $-2i$ to $+2i$. || A1
+>> [[plot -2 8 -4 4 | grid | arr 0,0 6,-2 | arr 0,0 6,2 | pt 6,-2 s z | pt 6,2 n conjugate of z | xl real part | yl imaginary part]]
 = $6 + 2i$
 ?? conjugate(6-2*I)==6+2*I
 (b) [2] Find $z\,\overline{z}$.
@@ -1479,6 +1568,7 @@ Write each in the form $a + bi$.
 >> $3a = 9$ and $-b = 4$, so $a = 3$ and $b = -4$ || Compare the parts. || A1
 >> $z = 3 - 4i$ || Write $z$. || A1
 >> $|z| = \sqrt{a^2 + b^2} = \sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$ || Substitute into the modulus formula. || A1
+>> [[plot -2 5 -5 2 | grid | arr 0,0 3,-4 | pt 3,-4 e 3 − 4i | xl real part | yl imaginary part]] || The distance from 0 is 5.
 = $z = 3 - 4i$, $|z| = 5$
 ?? expand(3-4*I+2*(3+4*I))==9+4*I and Abs(3-4*I)==5
 
@@ -1490,6 +1580,7 @@ How do you know that $x^2 + 2x + 10 = 0$ has imaginary roots?
 - Its constant term is positive :: $x^2 + 7x + 10 = 0$ has a positive constant and real roots.
 - It does not factor with integers :: $x^2 + 2x - 5 = 0$ does not either, and its roots are real.
 - Its discriminant is $44$ :: $4ac = 40$ is subtracted, not added.
+>> [[plot -5 3 -2 20 | fn x^2+2x+10 | pt -1,9 s (−1, 9)]] || The graph never meets the x-axis.
 >> $\Delta = b^2 - 4ac = 2^2 - 4(1)(10)$ || Substitute $a = 1$, $b = 2$ and $c = 10$ into the discriminant.
 >> $\Delta = 4 - 40 = -36$ || It is negative, so the formula has the root of a negative number.
 >> $x = \dfrac{-2 \pm \sqrt{-36}}{2} = -1 \pm 3i$ || These are the imaginary roots.
@@ -1510,6 +1601,7 @@ A quadratic with real coefficients has the root $4 - 3i$. What is the other root
 - $-4 + 3i$ :: Only the sign of the imaginary part changes.
 - $4 - 3i$ again :: A repeated root happens only when the discriminant is $0$, and then the root is real.
 - It cannot be found without the equation :: Real coefficients are enough to know this.
+>> [[plot -2 7 -5 5 | grid | arr 0,0 4,-3 | arr 0,0 4,3 | pt 4,-3 e 4 − 3i | pt 4,3 e 4 + 3i | xl real part | yl imaginary part]] || The roots are reflections of each other in the real axis.
 >> $x = -\dfrac{b}{2a} \pm \dfrac{\sqrt{\Delta}}{2a}$ with $\Delta < 0$ || The first part is real, and the second part is imaginary.
 >> The two roots are $p + qi$ and $p - qi$ || The $\pm$ changes only the imaginary part, so the roots are conjugates.
 >> $4 - 3i$ and $4 + 3i$ || Change the sign of the imaginary part.
@@ -1538,6 +1630,7 @@ Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
 >> $x^2 - 6x + 9 = -13 + 9$ || Subtract $13$, then add $(-3)^2 = 9$ to both sides. || M1
 >> $(x - 3)^2 = -4$ || Write the left side as a square. || A1
 >> $x - 3 = \pm 2i$, so $x = 3 \pm 2i$ || Take both square roots, with $\sqrt{-4} = 2i$, then add $3$. || A1
+>> [[plot -1 7 -2 14 | fn x^2-6x+13 | pt 3,4 s (3, 4)]] || The graph does not meet the x-axis, so there are no real solutions.
 = $x = 3 \pm 2i$
 ?? set(solve(x**2-6*x+13,x))=={3+2*I,3-2*I}
 @@frq On-level | Exact form
@@ -1557,6 +1650,7 @@ Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
 (b) [2] What does your answer tell you about the graph of $y = 2x^2 + 4x + 7$?
 >> The graph has no $x$-intercepts || $x$-intercepts are real roots, and these roots are not real. || R1
 >> The whole graph is above the $x$-axis || $a = 2$ is positive, so the parabola opens upward. || A1
+>> [[plot -5 3 -2 20 | fn 2x^2+4x+7 | pt -1,5 s (−1, 5)]]
 = It never meets the $x$-axis
 ?? minimum(2*x**2+4*x+7,x)==5
 @@frq Advanced | A quartic in disguise
@@ -1565,6 +1659,7 @@ Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
 >> $(u + 5)(u - 2) = 0$, so $u = -5$ or $u = 2$ || Two numbers with product $-10$ and sum $3$ are $5$ and $-2$. || A1
 >> $x^2 = 2$ gives $x = \pm\sqrt2$ || Replace $u$ with $x^2$ and take both square roots. || A1
 >> $x^2 = -5$ gives $x = \pm\sqrt{-5} = \pm i\sqrt5$ || Do the same with the other value. || A1
+>> [[plot -3 3 -14 14 | fn x^4+3x^2-10 | pt -1.414,0 nw −√2 | pt 1.414,0 ne √2]] || The graph shows only the two real solutions.
 = $x = \pm\sqrt2$ or $x = \pm i\sqrt5$
 ?? same_set(solve(x**4+3*x**2-10,x),[sqrt(2),-sqrt(2),I*sqrt(5),-I*sqrt(5)])
 (b) [3] Hence write down all solutions of $(x - 1)^4 + 3(x - 1)^2 - 10 = 0$.
@@ -1601,6 +1696,7 @@ A parabola $y = f(x)$ has roots $-1 \pm 2i$. What is the $x$-coordinate of its v
 - $2$ :: This comes from the imaginary part.
 - $1$ :: Keep the sign of the real part.
 - It has no vertex, because the roots are imaginary :: Every parabola has a vertex.
+>> [[plot -5 3 -2 14 | fn (x+1)^2+4 | va -1 | pt -1,4 se]] || An example, y = (x + 1)² + 4. The axis of symmetry is x = −1.
 >> $x = \dfrac{-b \pm \sqrt{\Delta}}{2a} = -\dfrac{b}{2a} \pm \dfrac{\sqrt{\Delta}}{2a}$ || Split the quadratic formula. When $\Delta < 0$, the second part is imaginary.
 >> $-\dfrac{b}{2a} = -1$ || So the axis of symmetry is the real part of the roots.
 >> $x = -1$ || The vertex is on the axis of symmetry.
@@ -1629,6 +1725,7 @@ A quadratic with real coefficients and leading coefficient $1$ has the root $1 +
 >> $\big(x - (1 + 3i)\big)\big(x - (1 - 3i)\big)$ || Each root $r$ gives a factor $x - r$. || M1
 >> $= \big((x - 1) - 3i\big)\big((x - 1) + 3i\big) = (x - 1)^2 - (3i)^2$ || Group $x - 1$, then use the difference of squares. || A1
 >> $= x^2 - 2x + 1 + 9 = x^2 - 2x + 10$ || Expand, with $-(3i)^2 = 9$. || A1
+>> [[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]]
 = $x^2 - 2x + 10$
 ?? expand((x-1-3*I)*(x-1+3*I))==x**2-2*x+10
 @@frq On-level | Use a point
@@ -1646,6 +1743,7 @@ A parabola has the root $-2 + i$ and passes through $(0, 15)$. Its coefficients 
 >> $15 = a(0 + 2)^2 + a = 5a$ || Substitute the point $(0, 15)$ and $k = a$. || M1
 >> $a = 3$ and $k = 3$ || Divide by $5$. || A1
 >> $y = 3(x + 2)^2 + 3 = 3x^2 + 12x + 15$ || Expand the brackets and combine like terms. || A1
+>> [[plot -6 2 -2 20 | fn 3(x+2)^2+3 | pt -2,3 s (−2, 3) | pt 0,15 e (0, 15)]]
 = $y = 3x^2 + 12x + 15$
 ?? set(solve(3*x**2+12*x+15,x))=={-2+I,-2-I}
 @@frq Advanced | From the vertex
@@ -1655,15 +1753,18 @@ A parabola has its vertex at $(3, 8)$ and one of its roots is $3 + 2i$.
 >> $0 = a(3 + 2i - 3)^2 + 8 = a(2i)^2 + 8$ || A root makes $y = 0$, so substitute $x = 3 + 2i$. || M1
 >> $-4a + 8 = 0$, so $a = 2$ || Use $(2i)^2 = -4$, then solve for $a$.
 >> $y = 2(x - 3)^2 + 8$ || Write the equation. || A1
+>> [[plot -1 7 -2 24 | fn 2(x-3)^2+8 | pt 3,8 s (3, 8)]]
 = $y = 2(x - 3)^2 + 8$
 ?? set(solve(2*(x-3)**2+8,x))=={3+2*I,3-2*I}
 (b) [2] The graph is reflected in the $x$-axis. Explain what happens to the roots.
 >> $y = -\big(2(x - 3)^2 + 8\big) = -2(x - 3)^2 - 8$ || A reflection in the $x$-axis multiplies every output by $-1$. || M1
 >> $-f(x) = 0$ exactly when $f(x) = 0$, so the roots stay $3 \pm 2i$ || Multiply both sides by $-1$. The solutions are the same. || R1
+>> [[plot -1 7 -24 24 | fd 2(x-3)^2+8 | fn -2(x-3)^2-8 | pt 3,-8 n (3, −8)]] || The reflected graph does not meet the x-axis either.
 = They stay $3 \pm 2i$
 ?? set(solve(-2*(x-3)**2-8,x))=={3+2*I,3-2*I}
 (c) [2] The original graph is shifted down until it touches the $x$-axis. State the shift and the new root.
 >> Shift down $8$: $\; y = 2(x - 3)^2$ || The parabola touches the axis when its vertex has $y$-coordinate $0$, so move $(3, 8)$ to $(3, 0)$. || A1
 >> $2(x - 3)^2 = 0$, so $x = 3$ || Solve for the new root. It is a repeated real root. || A1
+>> [[plot -1 7 -4 24 | fd 2(x-3)^2+8 | fn 2(x-3)^2 | pt 3,0 s (3, 0) | arr 3,7.6 3,0.9]]
 = Down $8$, with the root $x = 3$
 ?? solve(2*(x-3)**2,x)==[3]

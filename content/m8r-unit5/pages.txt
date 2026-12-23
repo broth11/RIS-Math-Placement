@@ -7,6 +7,7 @@ To solve $2x + 1 = 7 - x$ with graphs, you graph
 - $y = 2x + 1 - 7 - x$ and read the $y$-intercept :: The solution is not a $y$-intercept.
 - only $y = 2x + 1$ :: Both sides are needed.
 - both lines, then read the $y$-value where they cross :: The equation asks for $x$.
+>> [[plot -2 6 -1 8 | grid | line 2,1 | dash -1,7 | pt 2,5 e (2, 5)]] || The lines cross where x = 2.
 >> The lines cross at $(2, 5)$, so $x = 2$ || Graph each side and read the $x$-coordinate.
 ?? 2*2+1==7-2
 @@frq Advanced | Two plans
@@ -20,6 +21,7 @@ Plan A: $y = 2x + 1$. Plan B: $y = x + 4$.
 (b) [2] For which values of $x$ is Plan B greater than Plan A?
 >> $x + 4 > 2x + 1$ means $x < 3$ || Compare the lines on each side of the crossing. || M1
 >> Plan B is greater when $x < 3$ || B starts higher and A grows faster. || R1
+>> [[plot -2 7 0 14 | line 2,1 | dash 1,4 | pt 3,7 se (3, 7) | tag 6,13 w A | tag 6.4,10.2 s B]] || Before x = 3, the dashed line (Plan B) is higher.
 = $x < 3$
 ?? 0+4>2*0+1 and 4+4<2*4+1
 
@@ -66,10 +68,12 @@ The system is $y = 2x + 3$ and $y = ax + b$.
 (a) [2] Choose $a$ and $b$ so that there is no solution.
 >> $a = 2$, so the slopes match || Parallel lines have equal slopes. || A1
 >> $b$ is any number except $3$, for example $b = 1$ || The intercepts must differ. || A1
+>> [[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]] || An example with a = 2 and b = −1: the lines are parallel.
 = $a = 2$, $b \ne 3$
 ?? 2==2 and 1!=3
 (b) [2] Choose $a$ and $b$ so that there is exactly one solution.
 >> $a \ne 2$, for example $a = 5$ || Different slopes make the lines cross once. || A1
 >> $b$ can be any number || The intercepts do not matter. || R1
+>> [[plot -6 6 -4 8 | grid | line 2,3 | dash -1,3]] || An example with a = −1: the slopes are different, so the lines cross once.
 = $a \ne 2$
 ?? 5!=2

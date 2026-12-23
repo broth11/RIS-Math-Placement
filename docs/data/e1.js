@@ -559,7 +559,7 @@ window.UNITS.e1={
       {
        "label": "b",
        "marks": 3,
-       "text": "The angles of a triangle are $x^\\circ$, $2x^\\circ$ and $(x + 20)^\\circ$. Find $x$ and the largest angle.",
+       "text": "The angles of a triangle are $x^\\circ$, $2x^\\circ$ and $(x + 20)^\\circ$. Find $x$ and the largest angle.\n\n[[geo auto 300 230 | poly 0,0 8,0 6.969,5.848 | ang 0,0 6.969,5.848 8,0 x° | ang 8,0 0,0 6.969,5.848 2x° | ang 6.969,5.848 8,0 0,0 (x + 20)°]]",
        "sol": [
         {
          "w": "$x + 2x + (x + 20) = 180$",
@@ -626,7 +626,7 @@ window.UNITS.e1={
      "type": "frq",
      "level": "Advanced",
      "title": "A perimeter",
-     "stem": "A rectangle is $5$ cm longer than it is wide.",
+     "stem": "A rectangle is $5$ cm longer than it is wide.\n\n[[geo auto | poly 0,0 14,0 14,9 0,9 | side 14,0 0,0 w + 5 | side 14,9 14,0 w]]",
      "parts": [
       {
        "label": "a",
@@ -900,6 +900,10 @@ window.UNITS.e1={
          "w": "$v = 6$",
          "r": "Divide both sides by $50$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl visits | yl cost (baht)]]",
+         "c": "Gym A is the solid line and Gym B is the dashed line."
         }
        ],
        "ans": "$6$ visits"
@@ -1056,7 +1060,7 @@ window.UNITS.e1={
      "id": "e1-p4-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?",
+     "stem": "A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?\n\n[[geo auto | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 l | side 8,5 8,0 w]]",
      "opts": [
       {
        "t": "Divide the whole right side by $2$",
@@ -1172,7 +1176,7 @@ window.UNITS.e1={
      "type": "frq",
      "level": "On-level",
      "title": "Use a formula backwards",
-     "stem": "The area of a trapezoid is $A = \\dfrac{h(a + b)}{2}$.",
+     "stem": "The area of a trapezoid is $A = \\dfrac{h(a + b)}{2}$.\n\n[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 a | side 8,0 0,0 b | side 1.2,5 1.2,0 h]]",
      "parts": [
       {
        "label": "a",
@@ -1197,6 +1201,10 @@ window.UNITS.e1={
        "marks": 2,
        "text": "A trapezoid has area $54$ cm², with parallel sides $8$ cm and $10$ cm. Find its height.",
        "sol": [
+        {
+         "f": "[[geo auto 240 150 | poly 0,0 10,0 8.8,6 0.8,6 | dash 0.8,6 0.8,0 | rt 0.8,0 10,0 0.8,6 | side 0.8,6 8.8,6 8 cm | side 10,0 0,0 10 cm | side 0.8,6 0.8,0 h | name 6.2,3 54 cm²]]",
+         "c": ""
+        },
         {
          "w": "$h = \\dfrac{2(54)}{8 + 10}$",
          "r": "Substitute $A = 54$, $a = 8$ and $b = 10$ into the formula.",
@@ -1391,6 +1399,10 @@ window.UNITS.e1={
        "w": "$210 < 240$, so the first shop",
        "r": "Put $h = 6$ into both costs.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 8 0 320 | fn 60+25*x | fd 40*x | pt 4,160 se (4, 160) | xl hours | yl cost (baht)]]",
+       "c": "The first shop is the solid line. After 4 hours it is lower."
       }
      ],
      "ans": "$4$ hours; the first shop"
@@ -1408,7 +1420,7 @@ window.UNITS.e1={
    "type": "frq",
    "level": "Advanced",
    "title": "Rearrange a formula",
-   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.",
+   "stem": "The area of a shape is given by $A = \\dfrac{1}{2}(p + q)h$.\n\n[[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 p | side 8,0 0,0 q | side 1.2,5 1.2,0 h]]",
    "parts": [
     {
      "label": "a",

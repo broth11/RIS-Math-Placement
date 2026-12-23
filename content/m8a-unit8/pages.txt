@@ -6,6 +6,7 @@ The graph of $y = x^2$ is a
 - line through the origin :: A squared term gives a curve.
 - V shape :: That is $y = |x|$.
 - curve that is always falling :: It falls, then rises.
+>> [[plot -4 4 -1 9 | fn x^2 | pt 0,0 se (0, 0)]]
 >> Vertex $(0,0)$, axis $x = 0$ || Recall the basic parabola.
 @@mcq Key idea
 Compared with $y = x^2$, the graph of $y = -3x^2$ is
@@ -13,6 +14,7 @@ Compared with $y = x^2$, the graph of $y = -3x^2$ is
 - wider and opens downward :: A larger $|a|$ makes it narrower.
 - narrower and opens upward :: A negative $a$ opens downward.
 - shifted down $3$ :: That is $y = x^2 - 3$.
+>> [[plot -4 4 -9 9 | fn -3x^2 | fd x^2]] || The dashed curve is y = x².
 >> $|a| > 1$: narrower; $a < 0$: down || Look at the size and sign of $a$.
 @@mcq Common mistake
 A student says $y = \dfrac13 x^2$ is narrower than $y = x^2$ because of the fraction. What is true?
@@ -20,6 +22,7 @@ A student says $y = \dfrac13 x^2$ is narrower than $y = x^2$ because of the frac
 - It is narrower :: Its $y$-values are smaller.
 - It is the same shape :: The factor changes the shape.
 - It opens downward :: $\tfrac13$ is positive.
+>> [[plot -5 5 -1 9 | fn 1/3*x^2 | fd x^2]] || The solid curve, y = ⅓x², is wider than the dashed curve, y = x².
 >> $\dfrac13 (3)^2 = 3 < 9$ || Compare the values at one $x$.
 ?? R(1,3)*9<9
 @@frq Basic | Table and graph
@@ -27,6 +30,7 @@ Let $y = 2x^2$.
 (a) [2] Complete a table for $x = -2, -1, 0, 1, 2$.
 >> $8, 2, 0$ || Square $x$ first, then double. || M1
 >> $2, 8$ || Use the symmetry. || A1
+>> [[plot -4 4 -1 10 | fn 2x^2 | dots -2,8 -1,2 0,0 1,2 2,8]]
 = $8, 2, 0, 2, 8$
 ?? [2*x*x for x in [-2,-1,0,1,2]]==[8,2,0,2,8]
 (b) [1] Does it open up or down?
@@ -52,6 +56,7 @@ Let $y = 2x^2$.
 >> $-6 = 9a$, so $a = -\dfrac23$ || Substitute the point. || M1
 >> Opens downward || Since $a < 0$. || A1
 >> Wider, since $|a| < 1$ || Compare the size of $a$ with $1$. || R1
+>> [[plot -5 5 -9 6 | fn -2/3*x^2 | fd x^2 | pt -3,-6 w (−3, −6)]] || The dashed curve is y = x².
 = $a = -\tfrac23$
 ?? R(-2,3)*9==-6
 (b) [2] Find the average rate of change of $y = ax^2$ from $x = 0$ to $x = 3$.
@@ -64,6 +69,9 @@ Let $y = 2x^2$.
 Connect $y = ax^2$ with the focus $(0, p)$.
 @@mcq Definition
 A parabola with vertex $(0, 0)$ and focus $(0, p)$ has equation
+
+[[plot -6 6 -3 6 | noxt | noyt | fn x^2/8 | pt 0,2 ne focus (0, p) | tag 0,0 se vertex]]
+
 * $y = \dfrac{1}{4p} x^2$ :: The focus and $a$ are linked by $a = \tfrac{1}{4p}$.
 - $y = 4p x^2$ :: The $4p$ goes in the denominator.
 - $y = p x^2$ :: There is a factor of $4$.
@@ -75,6 +83,7 @@ Where is the focus of $y = \dfrac{1}{8} x^2$?
 - $(0, 8)$ :: Solve $4p = 8$.
 - $(0, \tfrac18)$ :: That is $a$, not $p$.
 - $(2, 0)$ :: The focus is on the $y$-axis.
+>> [[plot -8 8 -3 9 | fn x^2/8 | pt 0,2 ne (0, 2)]] || The focus is inside the curve, 2 units above the vertex.
 >> $4p = 8$, so $p = 2$ || Match the formula.
 ?? R(1,4*2)==R(1,8)
 @@mcq Conclusion
@@ -83,11 +92,13 @@ The focus of a parabola moves farther from the vertex. The parabola becomes
 - narrower :: A larger $p$ gives a smaller $a$.
 - a line :: It stays a parabola.
 - turned downward :: The focus is still above.
+>> [[plot -6 6 -1 8 | fn x^2/4 | fd x^2/12 | pt 0,1 e | pt 0,3 e]] || The solid curve has focus (0, 1). The dashed curve has focus (0, 3) and is wider.
 >> Larger $p$ means smaller $a$ || Link $p$ and $a$.
 @@frq Basic | Write the equation
 (a) [2] Write the parabola with vertex $(0,0)$ and focus $(0, 6)$.
 >> $a = \dfrac{1}{4(6)}$ || Use $a = \tfrac{1}{4p}$. || M1
 >> $y = \dfrac{1}{24} x^2$ || Write the equation. || A1
+>> [[plot -14 14 -3 11 | fn x^2/24 | pt 0,6 ne (0, 6)]]
 = $y = \tfrac{1}{24}x^2$
 ?? R(1,4*6)==R(1,24)
 @@frq On-level | Find the focus
@@ -95,10 +106,14 @@ The focus of a parabola moves farther from the vertex. The parabola becomes
 >> $\dfrac{1}{4p} = \dfrac{5}{12}$ || Match the coefficient. || M1
 >> $4p = \dfrac{12}{5}$ || Take reciprocals. || M1
 >> Focus $\left(0, \dfrac35\right)$ || Divide by $4$. || A1
+>> [[plot -4 4 -1 5 | fn 5/12*x^2 | pt 0,0.6 ne (0, ⅗)]]
 = $(0, \tfrac35)$
 ?? R(1,4)/R(3,5)==R(5,12)
 @@frq Advanced | A solar cooker
 A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at the focus, $25$ cm above the vertex.
+
+[[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot (0, 25) | xl x (cm) | yl y (cm)]]
+
 (a) [2] Write the equation of the bowl.
 >> $a = \dfrac{1}{4(25)} = \dfrac{1}{100}$ || Use $a = \tfrac{1}{4p}$. || M1
 >> $y = \dfrac{1}{100} x^2$ || Write the equation. || A1
@@ -108,6 +123,7 @@ A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at th
 >> Half the width is $40$ cm || The bowl is symmetric. || M1
 >> $y = \dfrac{1600}{100}$ || Substitute $x = 40$. || M1
 >> $16$ cm || Work out the value. || A1
+>> [[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, 16) | xl x (cm) | yl y (cm)]] || The edge of the bowl is 40 cm from the axis.
 = $16$ cm
 ?? R(1600,100)==16
 
@@ -119,6 +135,7 @@ How does the graph of $y = x^2 - 7$ compare with $y = x^2$?
 - It is shifted up $7$ :: Subtracting lowers it.
 - It is shifted right $7$ :: The change is to the output.
 - It is narrower :: $a$ is still $1$.
+>> [[plot -5 5 -8 6 | fn x^2-7 | fd x^2 | arr 0,0 0,-6.6]] || Every point of the dashed curve y = x² moves down 7.
 >> $c = -7$ moves the graph down || Look at the constant.
 @@mcq First step
 To find the $x$-intercepts of $y = x^2 - 9$,
@@ -126,6 +143,7 @@ To find the $x$-intercepts of $y = x^2 - 9$,
 - set $x = 0$ :: That gives the $y$-intercept.
 - halve $9$ :: A square root is needed.
 - add $9$ to $x$ :: Solve $x^2 = 9$.
+>> [[plot -5 5 -10 6 | fn x^2-9 | pt -3,0 ne (−3, 0) | pt 3,0 nw (3, 0)]]
 >> $x^2 - 9 = 0$ || Set the output to zero.
 ?? 3**2-9==0 and (-3)**2-9==0
 @@mcq Common mistake
@@ -134,12 +152,14 @@ A student says $y = -x^2 - 1$ crosses the $x$-axis twice. What is true?
 - It crosses once :: The vertex is below the axis.
 - It crosses at $\pm 1$ :: At $x = 1$, $y = -2$.
 - It crosses at $0$ :: At $x = 0$, $y = -1$.
+>> [[plot -4 4 -8 3 | fn -x^2-1 | tag 0.1,-1 n (0, −1)]]
 >> $-x^2 - 1 \le -1$ || Find the largest value.
 @@frq Basic | Vertex and intercept
 Let $y = x^2 + 3$.
 (a) [2] Give the vertex and the $y$-intercept.
 >> Vertex $(0, 3)$ || A parabola $ax^2 + c$ has vertex $(0, c)$. || A1
 >> $y$-intercept $3$ || Set $x = 0$. || A1
+>> [[plot -4 4 -1 11 | fn x^2+3 | pt 0,3 se (0, 3)]]
 = $(0, 3)$, $3$
 ?? 0**2+3==3
 @@frq On-level | Zeros
@@ -153,6 +173,7 @@ Let $y = -2x^2 + 8$.
 (b) [2] State the maximum value and the range.
 >> Maximum $8$ at $x = 0$ || The graph opens downward. || A1
 >> $y \le 8$ || All outputs are at most $8$. || A1
+>> [[plot -4 4 -6 10 | fn -2x^2+8 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0) | pt 0,8 ne (0, 8)]]
 = $8$, $y \le 8$
 ?? -2*0+8==8
 @@frq Advanced | A dropped ball
@@ -166,6 +187,7 @@ A ball is dropped from $80$ m. Its height after $t$ seconds is $h = 80 - 5t^2$.
 >> $0 \le t \le 4$ || From release to landing. || A1
 >> $0 \le h \le 80$ || From the ground to the start. || A1
 >> Negative times and heights have no meaning here || Explain the limits. || R1
+>> [[plot 0 5 0 90 | fn 80-5x^2 ; 0 4 | pt 0,80 ne (0, 80) | pt 4,0 ne (4, 0) | xl time (s) | yl height (m)]]
 = $0 \le t \le 4$, $0 \le h \le 80$
 ?? 80-5*0==80
 
@@ -184,6 +206,7 @@ What is the vertex of $y = (x + 6)^2$?
 - $(6, 0)$ :: The graph moves left, not right.
 - $(0, 6)$ :: That is $x^2 + 6$.
 - $(0, 36)$ :: That is the $y$-intercept.
+>> [[plot -10 3 -2 9 | fn (x+6)^2 | fd x^2 | pt -6,0 sw (−6, 0)]] || The dashed curve y = x² moves 6 units left.
 >> $x + 6 = 0$ || Set the bracket to zero.
 ?? (-6+6)**2==0
 @@mcq Conclusion
@@ -192,11 +215,13 @@ $y = -(x - 5)^2 + 3$ has
 - a minimum value of $3$ at $x = 5$ :: A negative leading sign opens it downward.
 - a maximum value of $5$ at $x = 3$ :: The coordinates are swapped.
 - a minimum value of $-5$ :: The vertex is $(5, 3)$.
+>> [[plot -1 10 -7 5 | fn -(x-5)^2+3 | pt 5,3 n (5, 3)]]
 >> $-(x-5)^2 \le 0$ || The squared term can only lower $y$.
 @@frq Basic | Read the vertex
 (a) [2] Give the vertex and axis of symmetry of $y = (x - 4)^2 - 7$.
 >> $(4, -7)$ || Read $h$ and $k$. || A1
 >> $x = 4$ || The axis passes through the vertex. || A1
+>> [[plot -1 9 -8 5 | fn (x-4)^2-7 | va 4 | pt 4,-7 se (4, −7)]]
 = $(4, -7)$, $x = 4$
 ?? (4-4)**2-7==-7
 @@frq On-level | Describe the change
@@ -204,6 +229,7 @@ $y = -(x - 5)^2 + 3$ has
 >> Reflect in the $x$-axis and stretch by $2$ || Read $a = -2$. || A1
 >> Shift left $1$ || Read $x + 1$. || A1
 >> Shift up $5$ || Read $+5$. || A1
+>> [[plot -5 4 -5 9 | fn -2(x+1)^2+5 | fd x^2 | pt -1,5 ne (−1, 5)]]
 = Reflect, stretch $2$, left $1$, up $5$
 ?? -2*(-1+1)**2+5==5
 (b) [2] Find the $y$-intercept.
@@ -221,6 +247,7 @@ $y = -(x - 5)^2 + 3$ has
 (b) [2] Find another point on it with $y = 5$.
 >> By symmetry, $x = 2 - 2$ || Reflect in the axis $x = 2$. || M1
 >> $(0, 5)$ || Write the point. || A1
+>> [[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]] || The two points at y = 5 are the same distance from the axis of symmetry.
 = $(0, 5)$
 ?? 2*(0-2)**2-3==5
 
@@ -247,6 +274,7 @@ For $y = x^2 - 4x - 3$, a student finds the axis $x = -2$. What went wrong?
 - They should use $c$ :: $c$ does not set the axis.
 - The axis is $x = 4$ :: Divide by $2a$.
 - Nothing is wrong :: $-\tfrac{b}{2a}$ is $+2$.
+>> [[plot -3 7 -8 5 | fn x^2-4x-3 | va 2 | pt 2,-7 se (2, −7)]]
 >> $-\dfrac{b}{2a} = -\dfrac{-4}{2(1)} = 2$ || Substitute $b$ with its sign.
 ?? -R(-4,2)==2
 @@frq Basic | Vertex
@@ -255,6 +283,7 @@ Let $y = x^2 - 6x + 5$.
 >> $x = -\dfrac{-6}{2} = 3$ || Use $x = -\tfrac{b}{2a}$. || M1
 >> $y = 9 - 18 + 5 = -4$ || Put $x = 3$ into the rule. || M1
 >> Vertex $(3, -4)$ || Write the point. || A1
+>> [[plot -2 8 -5 8 | fn x^2-6x+5 | va 3 | pt 3,-4 se (3, −4)]]
 = $x = 3$, $(3, -4)$
 ?? 9-18+5==-4
 @@frq On-level | Key features
@@ -263,6 +292,7 @@ Let $y = -2x^2 + 8x - 3$.
 >> $x = -\dfrac{8}{2(-2)} = 2$ || Use the axis formula. || M1
 >> $y = -8 + 16 - 3 = 5$ || Substitute $x = 2$. || M1
 >> $(2, 5)$, a maximum || Since $a < 0$. || A1
+>> [[plot -1 6 -5 7 | fn -2x^2+8x-3 | va 2 | pt 2,5 ne (2, 5)]]
 = Maximum $(2, 5)$
 ?? -2*4+16-3==5
 (b) [2] State the domain and range.
@@ -272,6 +302,9 @@ Let $y = -2x^2 + 8x - 3$.
 ?? -2*0+0-3<=5
 @@frq Advanced | A basketball
 A ball's height in meters after $t$ seconds is $h = -5t^2 + 12t + 2$.
+
+[[geo auto 260 130 | seg -2,0 26,0 | bold 0,2 0.9,3.15 1.8,4.2 2.7,5.15 3.6,6 4.5,6.75 5.4,7.4 6.3,7.95 7.2,8.4 8.1,8.75 9,9 9.9,9.15 10.8,9.2 11.7,9.15 12.6,9 13.5,8.75 14.4,8.4 15.3,7.95 16.2,7.4 17.1,6.75 18,6 18.9,5.15 19.8,4.2 20.7,3.15 21.6,2 | seg 0,0 0,2 | dot 0,2 21.6,2 | side 0,2 0,0 2 m | dash 21.6,0 21.6,2 | side 21.6,2 21.6,0 2 m]]
+
 (a) [3] Find the greatest height.
 >> $t = -\dfrac{12}{2(-5)} = 1.2$ || Use the axis formula. || M1
 >> $h = -5(1.44) + 12(1.2) + 2$ || Substitute $t = 1.2$. || M1
@@ -281,6 +314,7 @@ A ball's height in meters after $t$ seconds is $h = -5t^2 + 12t + 2$.
 (b) [2] When is it at height $2$ m again?
 >> $-5t^2 + 12t = 0$ || Set $h = 2$ and subtract $2$. || M1
 >> $t = 2.4$ s || Factor $t(12 - 5t) = 0$. || A1
+>> [[plot 0 3 0 11 | fn -5x^2+12x+2 ; 0 2.557 | guide 0,2 2.4,2 | pt 1.2,9.2 n (1.2, 9.2) | pt 2.4,2 ne (2.4, 2) | xl time (s) | yl height (m)]]
 = $2.4$ s
 ?? near(-5*2.4**2+12*2.4+2,2)
 
@@ -307,6 +341,7 @@ For large $x$, which grows fastest: $100x$, $x^2$ or $2^x$?
 - $100x$ :: It is ahead only for small $x$.
 - $x^2$ :: It is passed by $2^x$.
 - they are equal :: Their growth differs.
+>> [[plot 0 12 0 1500 | fn 100x | fd x^2 | fn 2^x ; 0 10.6 | tag 10.2,1300 w 2ˣ | tag 11,1000 s 100x | tag 11,130 n x²]] || The exponential curve is slow at first, then passes the others.
 >> $2^{20} > 100(20)$ and $20^2$ || Test a large value.
 ?? 2**20>100*20 and 2**20>20**2
 @@frq Basic | Which type
@@ -321,6 +356,7 @@ For large $x$, which grows fastest: $100x$, $x^2$ or $2^x$?
 (b) [2] Write its rule.
 >> $y = ax^2$ with $3 = a(1)^2$ || Test the form $ax^2$. || M1
 >> $y = 3x^2$ || Check: $3(5)^2 = 75$. || A1
+>> [[plot 0 6 0 80 | dots 1,3 2,12 3,27 4,48 5,75 | fd 3x^2]]
 = $y = 3x^2$
 ?? [3*x*x for x in [1,2,3,4,5]]==[3,12,27,48,75]
 @@frq On-level | Model and predict
@@ -331,6 +367,7 @@ For large $x$, which grows fastest: $100x$, $x^2$ or $2^x$?
 >> Second differences $5$, so quadratic || Find the differences. || M1
 >> $d = 2.5w^2$ || Use $d(1) = 2.5$. || A1
 >> $d(6) = 90$ || Substitute $w = 6$. || A1
+>> [[plot 0 7 0 100 | dots 1,2.5 2,10 3,22.5 4,40 | fd 2.5x^2 | pt 6,90 w (6, 90) | xl w | yl d]]
 = $d = 2.5w^2$, $90$
 ?? near(2.5*36,90) and near(2.5*16,40)
 @@frq Advanced | Choose between two
@@ -344,5 +381,6 @@ Offer A pays $1000$ baht per week. Offer B pays $2^{w}$ baht in week $w$.
 >> $2^9 = 512$ and $2^{10} = 1024$ || Test powers of $2$. || M1
 >> $1024 > 1000$ || Compare with A. || M1
 >> Week $10$ || The first week above $1000$. || A1
+>> [[plot 0 11 0 2200 | dots 1,1000 2,1000 3,1000 4,1000 5,1000 6,1000 7,1000 8,1000 9,1000 10,1000 11,1000 | open 1,2 2,4 3,8 4,16 5,32 6,64 7,128 8,256 9,512 10,1024 11,2048 | xl week | yl weekly pay (baht)]] || Offer B (open circles) is first above Offer A (filled) in week 10.
 = Week $10$
 ?? 2**9<1000<2**10

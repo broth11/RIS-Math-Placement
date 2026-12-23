@@ -449,6 +449,8 @@ A student solves a problem about the number of buses needed for a trip and gets 
 = $9$
 ?? 4*9-9==9+18
 (b) [3] A rectangle is $5$ m longer than it is wide. Its perimeter is $46$ m. Find its width and length.
+
+[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 w + 5 | side 9,5 9,0 w]]
 >> $2w + 2(w + 5) = 46$ || Let $w$ be the width. The length is $w + 5$, and $P = 2w + 2l$. || M1
 >> $4w + 10 = 46$, so $w = 9$ || Expand and combine, then subtract $10$ and divide by $4$. || A1
 >> Width $9$ m and length $14$ m || Add $5$ to get the length. Check: $2(9) + 2(14) = 46$. || A1
@@ -470,6 +472,7 @@ Plan A costs $250$ baht a month plus $1.50$ baht for each minute. Plan B costs $
 >> $y_1 = 250 + 1.5x$ and $y_2 = 400 + 0.9x$ || Graph both costs. Use a window such as $0 \le x \le 500$ and $0 \le y \le 1000$. || M1
 >> $(250, 625)$ || Use G-Solv, then INTSECT. || M1
 >> $m = 250$ || The $x$-coordinate is the number of minutes. || A1
+>> [[plot 0 500 0 1100 | fn 1.5x+250 | fd 0.9x+400 | pt 250,625 nw (250, 625) | xl minutes m | yl cost (baht)]] || Plan A is the solid line and Plan B is the dashed line.
 = $250$ minutes
 ?? solve(250+R(3,2)*x-400-R(9,10)*x,x)==[250]
 (c) [1] Which plan is cheaper for $400$ minutes?
@@ -504,6 +507,7 @@ Which inequality means "$x$ is at most $7$"?
 - $x \ge 7$ :: This means at least $7$.
 - $x < 7$ :: "At most $7$" includes $7$.
 - $x > 7$ :: This means more than $7$.
+>> [[nl 2 10 1 | (-oo,7]]] || The closed circle shows that 7 is included.
 >> "At most $7$" allows $7$, $6$, $5, \ldots$ || Test some values: $7$ is allowed, $8$ is not.
 >> $x \le 7$ || Less than or equal to.
 !> "At least" is $\ge$. "No more than" is $\le$.
@@ -524,12 +528,14 @@ A student writes $x \ge 3$ as $[3, \infty]$. What should be changed?
 - The $3$ should have a parenthesis :: $x = 3$ is allowed, so $[$ is right.
 - It should be $[\infty, 3]$ :: The smaller end goes first.
 - It should be $(-\infty, 3]$ :: This is $x \le 3$.
+>> [[nl 0 8 1 | [3,oo)]] || The graph goes on forever, so there is no last number to include.
 >> $x \ge 3$ starts at $3$ and includes it: $[3$ || A closed end uses a square bracket.
 >> $[3, \infty)$ || The values go on without end, so $\infty$ always has a parenthesis.
 @@frq Basic | Three ways to write it
 (a) [2] Write an inequality for each sentence: "a number $n$ is less than $-2$" and "a number $n$ is no less than $10$".
 >> $n < -2$ || "Less than" does not include $-2$. || A1
 >> $n \ge 10$ || "No less than $10$" means $10$ or more. || A1
+>> [[nl -6 1 1 | (-oo,-2)]]
 = $n < -2$ and $n \ge 10$
 ?? True
 (b) [2] Graph $x \le 1$ on a number line and write it in interval notation.
@@ -548,11 +554,13 @@ A student writes $x \ge 3$ as $[3, \infty]$. What should be changed?
 (b) [2] A lift can carry at most $630$ kg. The people in it have a total mass of $m$ kg. Write an inequality for $m$ that also makes sense in this situation.
 >> $m \le 630$ || "At most" includes $630$. || M1
 >> $0 \le m \le 630$ || A mass cannot be negative. || A1
+>> [[nl 0 700 100 | [0,630]]]
 = $0 \le m \le 630$
 ?? True
 (c) [2] Explain in words what $-5 \le T < 4$ says about a temperature of $T$ degrees.
 >> $T$ is at least $-5$ || The symbol $\le$ includes $-5$. || A1
 >> $T$ is less than $4$ || The symbol $<$ does not include $4$. || A1
+>> [[nl -7 6 1 | [-5,4)]]
 = The temperature is at least $-5$ degrees and less than $4$ degrees.
 ?? True
 @@frq Advanced | Integers in an interval
@@ -565,6 +573,7 @@ A student writes $x \ge 3$ as $[3, \infty]$. What should be changed?
 >> [[nl -7 6 | A: [-6,1) | B: (-2,5]]] || Draw both intervals and look for where they overlap. || M1
 >> $-2 < x < 1$ || The overlap starts at $-2$ and ends at $1$. Neither end is in both intervals. || A1
 >> $(-2, 1)$ || Both ends are open. || A1
+>> [[nl -7 6 1 | [-6,1) | (-2,5] | (-2,1)]] || The top two rows are the given intervals. The bottom row is where they overlap.
 = $-2 < x < 1$, or $(-2, 1)$
 ?? Intersection(Interval.Ropen(-6,1),Interval.Lopen(-2,5))==Interval.open(-2,1)
 (c) [2] The interval $[a, a + 4]$ is completely inside $(-1, 7)$. Write an inequality for $a$.
@@ -590,6 +599,7 @@ A student solves $4x > -20$ and writes $x < -5$. What is wrong?
 - They should have added $20$ :: The $4$ multiplies $x$, so divide.
 - The answer should be $x > 5$ :: $-20 \div 4 = -5$.
 - Nothing is wrong :: Try $x = 0$: $0 > -20$ is true, but $0 < -5$ is false.
+>> [[nl -8 2 1 | (-5,oo)]] || The solution is x > −5. For example, 4(0) = 0 is greater than −20.
 >> $x > \dfrac{-20}{4}$ || Divide both sides by $4$. It is positive, so keep the symbol.
 >> $x > -5$ || Check with $x = 0$: $4(0) = 0 > -20$ is true.
 ?? solveset(4*x>-20,x,S.Reals)==Interval.open(-5,oo)
@@ -599,6 +609,7 @@ Solving $3(x + 2) > 3x + 1$ gives $6 > 1$. What is the solution?
 - No solution :: This happens when the statement left is false.
 - $x > 1$ :: There is no $x$ left to compare.
 - $x > 6$ :: The $6$ is not a value of $x$.
+>> [[nl -5 5 1 | (-oo,oo)]] || Every number on the line is a solution.
 >> $3x + 6 > 3x + 1$ || Expand the bracket.
 >> $6 > 1$ || Subtract $3x$ from both sides.
 >> All real numbers, or $(-\infty, \infty)$ || $6 > 1$ is always true, so every $x$ works.
@@ -624,12 +635,14 @@ Solve each inequality and graph the solution.
 >> $3x - 7 \ge 5x + 5$, so $-2x \ge 12$ || Combine like terms, then subtract $5x$ and add $7$. || M1
 >> $x \le -6$ || Divide by $-2$ and reverse the symbol. || A1
 >> $(-\infty, -6]$ || Write the interval with the smaller end first. || A1
+>> [[nl -10 -2 1 | (-oo,-6]]]
 = $(-\infty, -6]$
 ?? solveset(3*(x-4)+5>=5*(x+1),x,S.Reals)==Interval(-oo,-6)
 (b) [3] Solve $\dfrac{x}{2} - 1 < \dfrac{x}{5} + 2$.
 >> $5x - 10 < 2x + 20$ || Multiply every term by the LCD, $10$. It is positive, so keep the symbol. || M1
 >> $3x < 30$ || Subtract $2x$ and add $10$. || M1
 >> $x < 10$ || Divide both sides by $3$. || A1
+>> [[nl 4 13 1 | (-oo,10)]]
 = $x < 10$
 ?? solveset(x/2-1<x/5+2,x,S.Reals)==Interval.open(-oo,10)
 @@frq Advanced | Test scores
@@ -642,6 +655,7 @@ Mali has scores of $78$, $85$ and $80$ on three tests. There is one more test, m
 (b) [2] Solve it, and give all the possible scores.
 >> $243 + s \ge 332$, so $s \ge 89$ || Multiply both sides by $4$, then subtract $243$. || M1
 >> $89 \le s \le 100$ || The test is out of $100$, so $s$ cannot be more. || A1
+>> [[nl 80 102 2 | [89,100]]] || The top score is 100.
 = $89 \le s \le 100$
 ?? solveset((243+x)/4>=83,x,S.Reals)==Interval(89,oo)
 (c) [2] Can Mali get a mean of at least $86$? Explain.
@@ -699,6 +713,7 @@ Solve each compound inequality and graph the solution.
 >> $-8 \le -2x \le 8$ || Subtract $3$ from all three parts. || M1
 >> $4 \ge x \ge -4$ || Divide all three parts by $-2$ and reverse **both** symbols. || A1
 >> $-4 \le x \le 4$, so $[-4, 4]$ || Write it again with the smaller number first. || A1
+>> [[nl -6 6 1 | [-4,4]]]
 = $[-4, 4]$
 ?? Intersection(solveset(3-2*x>=-5,x,S.Reals),solveset(3-2*x<=11,x,S.Reals))==Interval(-4,4)
 (b) [4] Solve $7 - 3x > 19$ or $7 - 3x \le 1$. Graph the solution.
@@ -712,17 +727,20 @@ Solve each compound inequality and graph the solution.
 >> $2x > 8$, so $x > 4$ || Subtract $1$, then divide by $2$. || A1
 >> $-x > -2$, so $x < 2$ || Subtract $5$, then multiply by $-1$ and reverse the symbol. || A1
 >> No solution || No number is more than $4$ and less than $2$. || R1
+>> [[nl -1 7 1 | (4,oo) | (-oo,2)]] || The two graphs do not overlap.
 = No solution
 ?? Intersection(solveset(2*x+1>9,x,S.Reals),solveset(5-x>3,x,S.Reals))==S.EmptySet
 (b) [3] Solve $x + 4 < 3x \le 2x + 7$.
 >> $x + 4 < 3x$ and $3x \le 2x + 7$ || The variable is in every part, so split it into two inequalities joined by AND. || M1
 >> $4 < 2x$, so $x > 2$, and $x \le 7$ || Subtract $x$ from the first, and $2x$ from the second. || A1
 >> $2 < x \le 7$ || Keep the values that satisfy both. || A1
+>> [[nl 0 9 1 | (2,oo) | (-oo,7] | (2,7]]] || The bottom row is the overlap.
 = $2 < x \le 7$
 ?? Intersection(solveset(x+4<3*x,x,S.Reals),solveset(3*x<=2*x+7,x,S.Reals))==Interval.Lopen(2,7)
 (c) [2] For which values of $k$ does "$x > k$ and $x < 5$" have no solution?
 >> $k < 5$ gives numbers between $k$ and $5$ || There is an overlap only when $k$ is less than $5$. || M1
 >> $k \ge 5$ || If $k = 5$ there is still no number that is both more than $5$ and less than $5$. || A1
+>> [[nl 2 9 1 | (6,oo) | (-oo,5)]] || An example with k = 6: no overlap.
 = $k \ge 5$
 ?? Intersection(Interval.open(5,oo),Interval.open(-oo,5))==S.EmptySet
 
@@ -734,6 +752,7 @@ What does $|x - 2| = 5$ say about $x$ on a number line?
 - $x$ is $2$ units away from $5$ :: The $2$ is the center and the $5$ is the distance.
 - $x$ is $5$ units away from $-2$ :: That would be $|x + 2| = 5$.
 - $x$ is $5$ more than $2$ only :: $x$ can also be $5$ less than $2$.
+>> [[nl -5 9 1 | {-3} U {7}]] || Both −3 and 7 are 5 units from 2.
 >> $|x - 2|$ is the distance from $x$ to $2$ || The distance between two numbers is the absolute value of their difference.
 >> $2 + 5 = 7$ and $2 - 5 = -3$ || Move $5$ units each way from $2$.
 ?? set(solve(Abs(k-2)-5,k))=={7,-3}
@@ -754,6 +773,7 @@ How many solutions does $|2x + 7| + 9 = 4$ have?
 - One :: This happens only when the absolute value equals $0$.
 - Two :: This happens only when the absolute value equals a positive number.
 - Infinitely many :: No value of $x$ works here at all.
+>> [[plot -12 5 -7 8 | fn abs(2x+7) | dash 0,-5]] || The graph of y = |2x + 7| never reaches y = −5.
 >> $|2x + 7| = 4 - 9 = -5$ || Subtract $9$ from both sides.
 >> $|2x + 7| \ge 0$ || A distance is never negative, so it cannot equal $-5$.
 >> No solution || Stop here. Do not split the equation.
@@ -763,12 +783,14 @@ Solve each equation.
 (a) [2] $|x + 6| = 11$
 >> $x + 6 = 11$ or $x + 6 = -11$ || The expression inside can be $11$ or $-11$. || M1
 >> $x = 5$ or $x = -17$ || Subtract $6$ in each equation. || A1
+>> [[nl -20 8 2 | {-17} U {5}]] || Both numbers are 11 units from −6.
 = $x = 5$ or $x = -17$
 ?? set(solve(Abs(k+6)-11,k))=={5,-17}
 (b) [3] $|2x - 3| = 9$
 >> $2x - 3 = 9$ or $2x - 3 = -9$ || Write both equations. || M1
 >> $2x = 12$, so $x = 6$ || Add $3$, then divide by $2$. || A1
 >> $2x = -6$, so $x = -3$ || Do the same with the second equation. || A1
+>> [[nl -5 8 1 | {-3} U {6}]]
 = $x = 6$ or $x = -3$
 ?? set(solve(Abs(2*k-3)-9,k))=={6,-3}
 @@frq On-level | Isolate first
@@ -778,6 +800,7 @@ Solve each equation. If there is no solution, explain why.
 >> $|2x + 1| = 7$ || Divide both sides by $5$. || A1
 >> $2x + 1 = 7$ or $2x + 1 = -7$ || Split now that the absolute value is alone. || M1
 >> $x = 3$ or $x = -4$ || Subtract $1$, then divide by $2$. || A1
+>> [[nl -6 5 1 | {-4} U {3}]]
 = $x = 3$ or $x = -4$
 ?? set(solve(5*Abs(2*k+1)-35,k))=={3,-4}
 (b) [2] $12 + 3|x - 5| = 6$
@@ -789,6 +812,7 @@ Solve each equation. If there is no solution, explain why.
 >> $-2|x - 3| = -8$, so $|x - 3| = 4$ || Subtract $10$, then divide by $-2$. || M1
 >> $x - 3 = 4$ or $x - 3 = -4$ || Split into two equations. || M1
 >> $x = 7$ or $x = -1$ || Add $3$ in each. || A1
+>> [[nl -3 9 1 | {-1} U {7}]] || Both numbers are 4 units from 3.
 = $x = 7$ or $x = -1$
 ?? set(solve(10-2*Abs(k-3)-2,k))=={7,-1}
 @@frq Advanced | Making bolts
@@ -801,6 +825,7 @@ A bolt should be $40$ mm long. The machine makes some that are $0.3$ mm too long
 (b) [2] Solve your equation.
 >> $L - 40 = 0.3$ or $L - 40 = -0.3$ || Split into two equations. || M1
 >> $L = 40.3$ or $L = 39.7$ || Add $40$ in each. || A1
+>> [[nl 39.5 40.5 0.1 | {39.7} U {40.3}]] || Both lengths are 0.3 mm from 40 mm.
 = $L = 40.3$ mm or $L = 39.7$ mm
 ?? set(solve(Abs(k-40)-R(3,10),k))=={R(403,10),R(397,10)}
 (c) [4] Solve $|2x - 5| = x + 2$. Check your answers.
@@ -808,6 +833,7 @@ A bolt should be $40$ mm long. The machine makes some that are $0.3$ mm too long
 >> $x = 7$ || Subtract $x$ and add $5$ in the first equation. || A1
 >> $3x = 3$, so $x = 1$ || Add $x$ and add $5$ in the second equation. || A1
 >> $|2(7) - 5| = 9 = 7 + 2$ and $|2(1) - 5| = 3 = 1 + 2$ || Check both, because $x + 2$ must not be negative. Both work. || R1
+>> [[plot -4 10 -1 12 | grid | fn abs(2x-5) | dash 1,2 | pt 7,9 se (7, 9) | pt 1,3 w (1, 3)]] || The two graphs cross at x = 1 and x = 7.
 = $x = 7$ or $x = 1$
 ?? set(solve(Abs(2*k-5)-(k+2),k))=={7,1}
 
@@ -829,6 +855,7 @@ What is the solution of $|x + 3| > -2$?
 - No solution :: This is true for $|x + 3| < -2$.
 - $x > -5$ :: You do not need to split. Check the sign of the right side first.
 - $x < -1$ or $x > -5$ :: The statement is already true before any splitting.
+>> [[plot -9 4 -4 6 | fn abs(x+3) | dash 0,-2]] || The graph of y = |x + 3| is always above y = −2.
 >> $|x + 3| \ge 0$ || A distance is never negative.
 >> $0 > -2$, so $|x + 3| > -2$ for every $x$ || Every absolute value is more than $-2$.
 @@mcq First step
@@ -837,6 +864,7 @@ The absolute value is alone in $|4x - 1| \ge 7$. What is the next step?
 - $-7 \ge 4x - 1 \ge 7$ :: This says that $-7 \ge 7$, which is false.
 - $4x - 1 \ge 7$ or $4x - 1 \ge -7$ :: The second symbol must be reversed.
 - $4x + 1 \ge 7$ :: The bars do not just change the sign inside.
+>> [[nl -4 4 0.5 | (-oo,-1.5] U [2,oo)]] || The solution has two parts, x ≤ −1.5 or x ≥ 2.
 >> $4x - 1 \ge 7$ or $4x - 1 \le -7$ || The expression is at least $7$ units from $0$, on either side.
 >> $x \ge 2$ or $x \le -\tfrac32$ || Add $1$, then divide by $4$ in each.
 ?? solveset(Abs(4*x-1)>=7,x,S.Reals)==Union(Interval(-oo,-R(3,2)),Interval(2,oo))
@@ -867,6 +895,7 @@ Solve each inequality and graph the solution.
 >> $|x + 2| \ge 5$ || Divide by $-3$ and reverse the symbol. || A1
 >> $x + 2 \ge 5$ or $x + 2 \le -5$ || "Greater than" gives an OR. Use the new symbol, not the first one. || M1
 >> $x \ge 3$ or $x \le -7$ || Subtract $2$ in each. || A1
+>> [[nl -9 5 1 | (-oo,-7] U [3,oo)]]
 = $x \le -7$ or $x \ge 3$
 ?? solveset(1-3*Abs(x+2)<=-14,x,S.Reals)==Union(Interval(-oo,-7),Interval(3,oo))
 @@frq Advanced | From the graph
@@ -889,5 +918,6 @@ Solve each inequality and graph the solution.
 (c) [2] A factory accepts bags of rice with a mass within $15$ g of $1000$ g. Write this as an absolute value inequality, and give the range of masses.
 >> $|m - 1000| \le 15$ || "Within $15$ g" means the distance from $1000$ is at most $15$. || M1
 >> $985 \le m \le 1015$ || Subtract $15$ from $1000$ and add $15$ to $1000$. || A1
+>> [[nl 970 1030 5 | [985,1015]]]
 = $|m - 1000| \le 15$, so $985 \le m \le 1015$
 ?? solveset(Abs(x-1000)<=15,x,S.Reals)==Interval(985,1015)

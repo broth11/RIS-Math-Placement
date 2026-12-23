@@ -68,6 +68,9 @@ def step(line, where, marked):
         return {"h": line[1:].strip()}
     if line.startswith("!>"):
         return {"n": line[2:].strip()}
+    m = re.fullmatch(r">>\s*(\[\[.+\]\])\s*(?:\|\|(.*))?", line)      # a diagram in the solution, with a caption if wanted
+    if m and "||" not in (m[2] or ""):                              # a diagram that earns a mark is an ordinary line
+        return {"f": m[1], "c": (m[2] or "").strip()}
     bits = [b.strip() for b in line[2:].split("||")]
     out = {"w": unrounded(bits[0]), "r": bits[1] if len(bits) > 1 else ""}
     if marked:
@@ -87,7 +90,7 @@ def methods(sol):
         if "h" in s:
             if s["h"] == "Then": now = after
             else: ways.append([]); now = ways[-1]
-        elif "n" not in s: (before if now is None else now).append(s)
+        elif "n" not in s and "f" not in s: (before if now is None else now).append(s)
     return [before + w + after for w in ways or [[]]]
 
 def worth(steps):

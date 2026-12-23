@@ -7,6 +7,7 @@ Which point is a solution of both $y > x + 1$ and $y \le 6$?
 - $(4, 5)$ :: $5$ is not greater than $5$.
 - $(1, 7)$ :: $7$ is greater than $6$.
 - $(3, 2)$ :: $2$ is not greater than $4$.
+>> [[plot -2 8 -1 8 | grid | half 1,1 > | half 0,6 <= | pt 2,5 n (2, 5) | pt 4,5 e (4, 5)]] || (2, 5) is in the overlap. (4, 5) is on the dashed line, so it is not.
 >> Test each inequality || A solution must satisfy both.
 ?? 5>2+1 and 5<=6
 @@frq 5 | Advanced | A shaded region
@@ -19,5 +20,6 @@ A club sells $x$ small and $y$ large shirts. It can print at most $40$ shirts, a
 (b) [2] Is $10$ small and $20$ large shirts a solution?
 >> $30 \le 40$ but $2600 < 3000$ || Put the point into both. || M1
 >> No || One inequality fails. || A1
+>> [[plot 0 55 0 45 | half -1,40 <= | half -0.6,30 >= | pt 10,20 w (10, 20) | xl small shirts x | yl large shirts y]] || (10, 20) is below the lower line, outside the overlap.
 = No
 ?? 60*10+100*20==2600

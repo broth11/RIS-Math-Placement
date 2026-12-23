@@ -558,6 +558,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area b 11 | b −4 | b² 11b ; −4b −44]]",
+       "c": ""
+      },
+      {
        "w": "$b^2 - 4b + 11b - 44$",
        "r": "Multiply out all four."
       }
@@ -593,6 +597,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area 2x −4 | 3x | 6x² −12x]]",
+       "c": "The 3x multiplies both terms."
+      },
+      {
        "w": "$3x \\cdot 2x - 3x \\cdot 4 = 6x^2 - 12x$",
        "r": "Multiply each term."
       }
@@ -611,6 +619,10 @@ window.UNITS.f7={
        "marks": 2,
        "text": "Expand $(g + 4)(g + 11)$.",
        "sol": [
+        {
+         "f": "[[area g 4 | g 11 | g² 4g ; 11g 44]]",
+         "c": "Each term of one bracket multiplies each term of the other."
+        },
         {
          "w": "$g^2 + 11g + 4g + 44$",
          "r": "Multiply each term by each term.",
@@ -640,6 +652,10 @@ window.UNITS.f7={
        "text": "Expand $(2w + 5)(6w - 7)$.",
        "sol": [
         {
+         "f": "[[area 2w 5 | 6w −7 | 12w² 30w ; −14w −35]]",
+         "c": ""
+        },
+        {
          "w": "$12w^2 - 14w + 30w - 35$",
          "r": "Write all four products.",
          "m": "M1"
@@ -665,7 +681,7 @@ window.UNITS.f7={
      "type": "frq",
      "level": "Advanced",
      "title": "A path",
-     "stem": "A patio is $2x$ m by $3x$ m. A path of width $\\dfrac{1}{2}$ m goes all the way around it.",
+     "stem": "A patio is $2x$ m by $3x$ m. A path of width $\\dfrac{1}{2}$ m goes all the way around it.\n\n[[geo auto 240 180 | poly 0,0 8,0 8,6 0,6 | part 1,1 7,1 7,5 1,5 | side 1,1 7,1 3x | side 7,1 7,5 2x | side 4,6 4,5 ½ m | name 4,3 patio]]",
      "parts": [
       {
        "label": "a",
@@ -731,7 +747,7 @@ window.UNITS.f7={
      "id": "f7-p4-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "$(a + b)^2$ equals",
+     "stem": "$(a + b)^2$ equals\n\n[[geo auto 160 160 | poly 0,0 8,0 8,8 0,8 | seg 5,0 5,8 | seg 0,3 8,3 | side 0,8 5,8 a | side 5,8 8,8 b | side 0,3 0,8 a | side 0,0 0,3 b]]",
      "opts": [
       {
        "t": "$a^2 + b^2$",
@@ -755,6 +771,10 @@ window.UNITS.f7={
       }
      ],
      "sol": [
+      {
+       "f": "[[area a b | a b | a² ab ; ab b²]]",
+       "c": "The square with side a + b splits into four parts."
+      },
       {
        "w": "$(a+b)(a+b) = a^2 + 2ab + b^2$",
        "r": "Expand the two brackets."
@@ -791,6 +811,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area m 11 | m −11 | m² 11m ; −11m −121]]",
+       "c": "The two middle terms add to 0."
+      },
+      {
        "w": "$m^2 + 11m - 11m - 121$",
        "r": "Watch the middle terms cancel."
       }
@@ -826,6 +850,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area 5v 6 | 5v 6 | 25v² 30v ; 30v 36]]",
+       "c": "The two middle parts add to 60v."
+      },
+      {
        "w": "$25v^2 + 60v + 36$",
        "r": "Use the square pattern."
       }
@@ -844,6 +872,10 @@ window.UNITS.f7={
        "marks": 2,
        "text": "Expand $(x + 5)^2$.",
        "sol": [
+        {
+         "f": "[[area x 5 | x 5 | x² 5x ; 5x 25]]",
+         "c": ""
+        },
         {
          "w": "$x^2 + 2(5x) + 25$",
          "r": "Use $a^2 + 2ab + b^2$.",
@@ -872,6 +904,10 @@ window.UNITS.f7={
        "marks": 2,
        "text": "Expand $(4k - 3)^2$.",
        "sol": [
+        {
+         "f": "[[area 4k −3 | 4k −3 | 16k² −12k ; −12k 9]]",
+         "c": ""
+        },
         {
          "w": "$(4k)^2 - 2(4k)(3) + 3^2$",
          "r": "Use $a^2 - 2ab + b^2$.",
@@ -1139,7 +1175,7 @@ window.UNITS.f7={
      "type": "frq",
      "level": "Advanced",
      "title": "A tunnel",
-     "stem": "A tunnel entrance is modeled by $y = -\\dfrac{1}{3}(x - 1)(x - 7)$, with $y$ in meters and the ground along the $x$-axis.",
+     "stem": "A tunnel entrance is modeled by $y = -\\dfrac{1}{3}(x - 1)(x - 7)$, with $y$ in meters and the ground along the $x$-axis.\n\n[[plot 0 8 0 4 | noxt | noyt | fn -1/3*(x-1)(x-7) ; 1 7 | xl ground]]",
      "parts": [
       {
        "label": "a",
@@ -1173,6 +1209,10 @@ window.UNITS.f7={
          "w": "$3$ m",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 8 0 4 | grid | fn -1/3*(x-1)(x-7) ; 1 7 | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0) | pt 4,3 n (4, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$3$ m"
@@ -1295,6 +1335,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area x 1 | 4x | 4x² 4x]]",
+       "c": "The second part has area 4x, so its width is 1, not 0."
+      },
+      {
        "w": "$4x(x + 1) = 4x^2 + 4x$",
        "r": "Check by expanding."
       }
@@ -1313,6 +1357,10 @@ window.UNITS.f7={
        "marks": 2,
        "text": "Factor $26b^2 + 39$.",
        "sol": [
+        {
+         "f": "[[area 2b² 3 | 13 | 26b² 39]]",
+         "c": ""
+        },
         {
          "w": "GCF $13$",
          "r": "Find the largest number dividing both.",
@@ -1476,6 +1524,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area k 6 | k 2 | k² 6k ; 2k 12]]",
+       "c": "6 and 2 multiply to 12, and 6k + 2k = 8k."
+      },
+      {
        "w": "$(k + 2)(k + 6)$",
        "r": "Match the sum and product."
       }
@@ -1510,6 +1562,10 @@ window.UNITS.f7={
       }
      ],
      "sol": [
+      {
+       "f": "[[area p −9 | p 4 | p² −9p ; 4p −36]]",
+       "c": ""
+      },
       {
        "w": "$-9 \\cdot 4 = -36$, $-9 + 4 = -5$",
        "r": "Check the product and sum."
@@ -1565,6 +1621,10 @@ window.UNITS.f7={
        "text": "Factor $y^2 - 11y + 24$.",
        "sol": [
         {
+         "f": "[[area y −3 | y −8 | y² −3y ; −8y 24]]",
+         "c": ""
+        },
+        {
          "w": "$-3 \\cdot -8 = 24$ and $-3 - 8 = -11$",
          "r": "Find the two numbers.",
          "m": "M1"
@@ -1618,7 +1678,7 @@ window.UNITS.f7={
      "type": "frq",
      "level": "Advanced",
      "title": "A rectangle",
-     "stem": "A rectangle is $(x - 6)$ cm by $(x - 2)$ cm and has area $45$ cm².",
+     "stem": "A rectangle is $(x - 6)$ cm by $(x - 2)$ cm and has area $45$ cm².\n\n[[geo auto 230 130 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 (x − 2) cm | side 9,5 9,0 (x − 6) cm | name 4.5,2.5 45 cm²]]",
      "parts": [
       {
        "label": "a",
@@ -1779,6 +1839,10 @@ window.UNITS.f7={
      ],
      "sol": [
       {
+       "f": "[[area 2x 1 | x 3 | 2x² x ; 6x 3]]",
+       "c": "The middle parts add to 7x."
+      },
+      {
        "w": "$(2x + 1)(x + 3) = 2x^2 + 7x + 3$",
        "r": "Expand to check."
       }
@@ -1797,6 +1861,10 @@ window.UNITS.f7={
        "marks": 3,
        "text": "Factor $5a^2 + 13a - 6$.",
        "sol": [
+        {
+         "f": "[[area 5a −2 | a 3 | 5a² −2a ; 15a −6]]",
+         "c": "The four parts add to 5a² + 13a − 6."
+        },
         {
          "w": "$ac = -30$; use $15$ and $-2$",
          "r": "Find the pair with sum $13$.",
@@ -1987,6 +2055,10 @@ window.UNITS.f7={
       }
      ],
      "sol": [
+      {
+       "f": "[[area z −11 | z −11 | z² −11z ; −11z 121]]",
+       "c": ""
+      },
       {
        "w": "$(z - 11)^2 = z^2 - 22z + 121$",
        "r": "Match the square pattern."
@@ -2233,6 +2305,10 @@ window.UNITS.f7={
    ],
    "sol": [
     {
+     "f": "[[area x −7 | x −7 | x² −7x ; −7x 49]]",
+     "c": ""
+    },
+    {
      "w": "$(x - 7)(x - 7)$",
      "r": "Multiply out both brackets."
     }
@@ -2273,6 +2349,10 @@ window.UNITS.f7={
      "marks": 3,
      "text": "Expand $(x + 3)(x^2 - 2x + 4)$.",
      "sol": [
+      {
+       "f": "[[area x² −2x 4 | x 3 | x³ −2x² 4x ; 3x² −6x 12]]",
+       "c": ""
+      },
       {
        "w": "$x^3 - 2x^2 + 4x$",
        "r": "Multiply by the first term $x$.",
@@ -2350,6 +2430,10 @@ window.UNITS.f7={
      "text": "Factor $x^2 - 2x - 35$.",
      "sol": [
       {
+       "f": "[[area x −7 | x 5 | x² −7x ; 5x −35]]",
+       "c": ""
+      },
+      {
        "w": "$-7 \\cdot 5 = -35$ and $-7 + 5 = -2$",
        "r": "Find the two numbers.",
        "m": "M1"
@@ -2367,6 +2451,10 @@ window.UNITS.f7={
      "marks": 3,
      "text": "Factor $3x^2 + 11x - 4$.",
      "sol": [
+      {
+       "f": "[[area 3x −1 | x 4 | 3x² −x ; 12x −4]]",
+       "c": ""
+      },
       {
        "w": "$ac = -12$; use $12$ and $-1$",
        "r": "Find the pair with sum $11$.",

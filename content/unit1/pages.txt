@@ -54,6 +54,7 @@ Which calculation needs a common denominator before you can start combining the 
 - $\frac{2}{3} \times \frac{1}{5}$ :: To multiply, go straight to top times top and bottom times bottom.
 - $\frac{2}{3} \div \frac{1}{5}$ :: To divide, multiply by the reciprocal. No common denominator is needed.
 - $\frac{2}{3} + \frac{1}{3}$ :: These are both thirds already, so the tops can be added right away.
+>> [[geo auto 270 170 | part 0,3.4 2,3.4 2,4.4 0,4.4 | part 2,3.4 4,3.4 4,4.4 2,4.4 | plain 4,3.4 6,3.4 6,4.4 4,4.4 | part 0,1.7 1.2,1.7 1.2,2.7 0,2.7 | plain 1.2,1.7 2.4,1.7 2.4,2.7 1.2,2.7 | plain 2.4,1.7 3.6,1.7 3.6,2.7 2.4,2.7 | plain 3.6,1.7 4.8,1.7 4.8,2.7 3.6,2.7 | plain 4.8,1.7 6,1.7 6,2.7 4.8,2.7 | part 0,0 0.4,0 0.4,1 0,1 | part 0.4,0 0.8,0 0.8,1 0.4,1 | part 0.8,0 1.2,0 1.2,1 0.8,1 | part 1.2,0 1.6,0 1.6,1 1.2,1 | part 1.6,0 2,0 2,1 1.6,1 | part 2,0 2.4,0 2.4,1 2,1 | part 2.4,0 2.8,0 2.8,1 2.4,1 | part 2.8,0 3.2,0 3.2,1 2.8,1 | part 3.2,0 3.6,0 3.6,1 3.2,1 | part 3.6,0 4,0 4,1 3.6,1 | part 4,0 4.4,0 4.4,1 4,1 | part 4.4,0 4.8,0 4.8,1 4.4,1 | part 4.8,0 5.2,0 5.2,1 4.8,1 | plain 5.2,0 5.6,0 5.6,1 5.2,1 | plain 5.6,0 6,0 6,1 5.6,1 | tag 0,3.9 w 2/3 | tag 0,2.2 w 1/5 | tag 0,0.5 w 13/15]] || Thirds and fifths are different sizes. In fifteenths, the two shaded parts can be added.
 >> $\frac{2}{3} + \frac{1}{5} = \frac{2 \times 5}{15} + \frac{1 \times 3}{15}$ || Thirds and fifths are different sizes. The lowest common denominator is $15$.
 >> $= \frac{10}{15} + \frac{3}{15} = \frac{13}{15}$ || Now add the tops.
 >> $\frac{2}{3} \times \frac{1}{5} = \frac{2}{15}$ || Compare: multiplying needs no common denominator.
@@ -76,6 +77,7 @@ Evaluate each expression.
 (b) [2] $\dfrac{5}{6} - \dfrac{3}{8}$
 >> $\dfrac{5 \times 4}{24} - \dfrac{3 \times 3}{24} = \dfrac{20}{24} - \dfrac{9}{24}$ || The lowest common multiple of $6$ and $8$ is $24$. Write both fractions with this denominator. || M1
 >> $\dfrac{20 - 9}{24} = \dfrac{11}{24}$ || Subtract the tops. $11$ and $24$ have no common factor. || A1
+>> [[geo auto 300 170 | part 0,3.4 0.25,3.4 0.25,4.4 0,4.4 | part 0.25,3.4 0.5,3.4 0.5,4.4 0.25,4.4 | part 0.5,3.4 0.75,3.4 0.75,4.4 0.5,4.4 | part 0.75,3.4 1,3.4 1,4.4 0.75,4.4 | part 1,3.4 1.25,3.4 1.25,4.4 1,4.4 | part 1.25,3.4 1.5,3.4 1.5,4.4 1.25,4.4 | part 1.5,3.4 1.75,3.4 1.75,4.4 1.5,4.4 | part 1.75,3.4 2,3.4 2,4.4 1.75,4.4 | part 2,3.4 2.25,3.4 2.25,4.4 2,4.4 | part 2.25,3.4 2.5,3.4 2.5,4.4 2.25,4.4 | part 2.5,3.4 2.75,3.4 2.75,4.4 2.5,4.4 | part 2.75,3.4 3,3.4 3,4.4 2.75,4.4 | part 3,3.4 3.25,3.4 3.25,4.4 3,4.4 | part 3.25,3.4 3.5,3.4 3.5,4.4 3.25,4.4 | part 3.5,3.4 3.75,3.4 3.75,4.4 3.5,4.4 | part 3.75,3.4 4,3.4 4,4.4 3.75,4.4 | part 4,3.4 4.25,3.4 4.25,4.4 4,4.4 | part 4.25,3.4 4.5,3.4 4.5,4.4 4.25,4.4 | part 4.5,3.4 4.75,3.4 4.75,4.4 4.5,4.4 | part 4.75,3.4 5,3.4 5,4.4 4.75,4.4 | plain 5,3.4 5.25,3.4 5.25,4.4 5,4.4 | plain 5.25,3.4 5.5,3.4 5.5,4.4 5.25,4.4 | plain 5.5,3.4 5.75,3.4 5.75,4.4 5.5,4.4 | plain 5.75,3.4 6,3.4 6,4.4 5.75,4.4 | part 0,1.7 0.25,1.7 0.25,2.7 0,2.7 | part 0.25,1.7 0.5,1.7 0.5,2.7 0.25,2.7 | part 0.5,1.7 0.75,1.7 0.75,2.7 0.5,2.7 | part 0.75,1.7 1,1.7 1,2.7 0.75,2.7 | part 1,1.7 1.25,1.7 1.25,2.7 1,2.7 | part 1.25,1.7 1.5,1.7 1.5,2.7 1.25,2.7 | part 1.5,1.7 1.75,1.7 1.75,2.7 1.5,2.7 | part 1.75,1.7 2,1.7 2,2.7 1.75,2.7 | part 2,1.7 2.25,1.7 2.25,2.7 2,2.7 | plain 2.25,1.7 2.5,1.7 2.5,2.7 2.25,2.7 | plain 2.5,1.7 2.75,1.7 2.75,2.7 2.5,2.7 | plain 2.75,1.7 3,1.7 3,2.7 2.75,2.7 | plain 3,1.7 3.25,1.7 3.25,2.7 3,2.7 | plain 3.25,1.7 3.5,1.7 3.5,2.7 3.25,2.7 | plain 3.5,1.7 3.75,1.7 3.75,2.7 3.5,2.7 | plain 3.75,1.7 4,1.7 4,2.7 3.75,2.7 | plain 4,1.7 4.25,1.7 4.25,2.7 4,2.7 | plain 4.25,1.7 4.5,1.7 4.5,2.7 4.25,2.7 | plain 4.5,1.7 4.75,1.7 4.75,2.7 4.5,2.7 | plain 4.75,1.7 5,1.7 5,2.7 4.75,2.7 | plain 5,1.7 5.25,1.7 5.25,2.7 5,2.7 | plain 5.25,1.7 5.5,1.7 5.5,2.7 5.25,2.7 | plain 5.5,1.7 5.75,1.7 5.75,2.7 5.5,2.7 | plain 5.75,1.7 6,1.7 6,2.7 5.75,2.7 | part 0,0 0.25,0 0.25,1 0,1 | part 0.25,0 0.5,0 0.5,1 0.25,1 | part 0.5,0 0.75,0 0.75,1 0.5,1 | part 0.75,0 1,0 1,1 0.75,1 | part 1,0 1.25,0 1.25,1 1,1 | part 1.25,0 1.5,0 1.5,1 1.25,1 | part 1.5,0 1.75,0 1.75,1 1.5,1 | part 1.75,0 2,0 2,1 1.75,1 | part 2,0 2.25,0 2.25,1 2,1 | part 2.25,0 2.5,0 2.5,1 2.25,1 | part 2.5,0 2.75,0 2.75,1 2.5,1 | plain 2.75,0 3,0 3,1 2.75,1 | plain 3,0 3.25,0 3.25,1 3,1 | plain 3.25,0 3.5,0 3.5,1 3.25,1 | plain 3.5,0 3.75,0 3.75,1 3.5,1 | plain 3.75,0 4,0 4,1 3.75,1 | plain 4,0 4.25,0 4.25,1 4,1 | plain 4.25,0 4.5,0 4.5,1 4.25,1 | plain 4.5,0 4.75,0 4.75,1 4.5,1 | plain 4.75,0 5,0 5,1 4.75,1 | plain 5,0 5.25,0 5.25,1 5,1 | plain 5.25,0 5.5,0 5.5,1 5.25,1 | plain 5.5,0 5.75,0 5.75,1 5.5,1 | plain 5.75,0 6,0 6,1 5.75,1 | tag 0,3.9 w 20/24 | tag 0,2.2 w 9/24 | tag 0,0.5 w 11/24]] || With pieces of equal size, you can subtract the number of pieces.
 = $\dfrac{11}{24}$
 @@frq On-level | Fractions and an exponent
 (a) [3] Evaluate $\left(\dfrac{1}{2} + \dfrac{1}{3}\right)^2 \div \dfrac{5}{9}$. Give a simplified fraction.
@@ -169,6 +171,7 @@ Without a calculator, what can you say about $\sqrt{60}$?
 - It is exactly 30 :: That is half of 60. A square root asks which number times itself makes 60.
 - It is between 6 and 7 :: $7^2 = 49$, which is already less than 60, so the root is more than 7.
 - It equals $15\sqrt{4}$ :: The perfect square comes out as its root and the other factor stays in: $\sqrt{4 \times 15} = 2\sqrt{15}$.
+>> [[nl 6 9 0.5 | {7.746}]] || √60 is about 7.75.
 >> $7^2 = 49$ and $8^2 = 64$ || Find the perfect squares on each side of $60$.
 >> $49 < 60 < 64$ || Put them in order.
 >> $7 < \sqrt{60} < 8$ || Take the square root of each part.
@@ -197,6 +200,9 @@ Without a calculator, what can you say about $\sqrt{60}$?
 = $30\sqrt{2}$
 @@frq Advanced | A square inside a square
 A square has an area of $98$ cm². A smaller square has an area of $32$ cm².
+
+[[geo auto 280 150 | poly 0,0 7,0 7,7 0,7 | poly 9,0 13,0 13,4 9,4 | name 3.5,3.5 98 cm² | name 11,2 32 cm²]]
+
 (a) [3] Find the exact difference between their side lengths.
 >> $A = s^2$, so $s = \sqrt{A}$: the sides are $\sqrt{98}$ and $\sqrt{32}$ || Write the formula for the area of a square, then solve it for the side. || M1
 >> $\sqrt{49 \times 2} = 7\sqrt{2}$ and $\sqrt{16 \times 2} = 4\sqrt{2}$ || Take the largest perfect square out of each root. || A1
@@ -364,6 +370,7 @@ You solve an equation correctly and reach $7 = 7$. What does this tell you?
 - The solution is $x = 7$ :: The variable has gone, so this line says nothing about one particular value of $x$.
 - There is no solution :: That happens when the last line is false, such as $7 = 3$.
 - You made a mistake :: The variable can cancel in correct work. The statement that is left tells you which special case you have.
+>> [[plot -5 5 -4 6 | grid | line 1,1 | dash 1,1]] || An example. When both sides are always equal, the two graphs are the same line.
 >> $7 = 7$ is true, and there is no $x$ in it || The statement does not depend on $x$.
 >> Every real number is a solution || For example, $2(x + 3) + 1 = 2x + 7$ leads to $7 = 7$, and it is true for any $x$ you try.
 @@mcq Key idea
@@ -372,6 +379,7 @@ The graphs of $y = 2x + 5$ and $y = 2x - 1$ are parallel. What does this say abo
 - It has one solution :: One solution needs one crossing point, and parallel lines don't cross.
 - Every number is a solution :: That needs the two graphs to be the same line.
 - Its solution is $x = 2$ :: 2 is the gradient of both lines, not a place where they meet.
+>> [[plot -5 5 -6 8 | grid | line 2,5 | dash 2,-1]] || Parallel lines never meet, so the two sides are never equal.
 >> $2x + 5 = 2x - 1$ asks where the two lines meet || The solution is the $x$-value where the heights are equal. Parallel lines never meet.
 >> $5 = -1$, which is false || Check with algebra: subtract $2x$ from both sides.
 @@mcq Common mistake
@@ -390,6 +398,7 @@ Solve each equation.
 >> $4x = 24$ || Add $5$ to both sides. || M1
 >> $x = \dfrac{24}{4} = 6$ || Divide both sides by $4$. || A1
 !> Check: $7(6) - 5 = 37$ and $3(6) + 19 = 37$.
+>> [[plot -2 10 -10 50 | line 7,-5 | dash 3,19 | pt 6,37 w (6, 37)]] || The graphs of the two sides meet at x = 6.
 = $x = 6$
 (b) [2] $3(x + 4) = 5x$
 >> $3x + 12 = 5x$ || Expand. The $3$ multiplies both terms. || M1
@@ -409,6 +418,7 @@ State whether each equation has one solution, no solution or all real numbers as
 >> $8 - 2x = 8 - 5x$ || Combine $6 + 2$.
 >> $3x = 0$ || Add $5x$ to both sides, then subtract $8$. || A1
 >> One solution, $x = 0$ || Divide by $3$. Zero is an ordinary solution. || A1
+>> [[plot -4 5 -4 14 | grid | line -2,8 | dash -5,8 | pt 0,8 ne (0, 8)]] || The two sides are equal only at x = 0.
 = One solution, $x = 0$
 @@frq Advanced | Find the unknown numbers
 The equation $a(x + 2) = 6x + b$ contains two constants, $a$ and $b$.
@@ -531,6 +541,7 @@ Tap A fills a tank in 6 hours. Tap B fills the same tank in 4 hours.
 >> $\dfrac{t}{6} + \dfrac{t}{4} = 1$ || Tap B fills $\frac{t}{4}$. The two parts add up to one whole tank. || M1
 >> $12 \cdot \dfrac{t}{6} + 12 \cdot \dfrac{t}{4} = 12$, so $2t + 3t = 12$ || Multiply every term by the lowest common denominator, $12$. || M1
 >> $5t = 12$, so $t = \dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes || Combine like terms and divide by $5$. Then $0.4 \times 60 = 24$. || A1
+>> [[plot 0 5 0 1.3 | fn 5x/12 ; 0 2.4 | ha 1 | pt 2.4,1 nw (2.4, 1) | xl time t (h) | yl part of tank filled]] || Together the taps fill 5/12 of the tank each hour.
 = $t = \dfrac{12}{5}$ hours, which is 2 hours 24 minutes
 (c) [2] A drain empties the full tank in 12 hours. How long does it take to fill the tank if the drain is also open?
 >> $\dfrac{t}{6} + \dfrac{t}{4} - \dfrac{t}{12} = 1$ || The drain empties $\frac{1}{12}$ of the tank in each hour, so subtract it. || M1
@@ -582,6 +593,7 @@ How should you start solving $\dfrac{x}{-5} \le 2$?
 - Multiply both sides by $-5$ and keep the sign :: Multiplying by a negative number reverses the order.
 - Multiply both sides by 5 and flip the sign :: Multiplying by 5 leaves $-x$, and 5 is positive, so the sign would not flip.
 - Add 5 to both sides :: $x$ is divided by $-5$. Adding 5 does not undo that.
+>> [[nl -14 4 2 | [-10,oo)]]
 >> $\dfrac{x}{-5} \times (-5) \ge 2 \times (-5)$ || Multiply both sides by $-5$ to undo the division. It is negative, so flip the sign.
 >> $x \ge -10$ || Multiply.
 >> $x = 0$: $\frac{0}{-5} = 0 \le 2$ || Check with a number from the solution.
@@ -591,6 +603,7 @@ A student solves $5x > -20$ and writes $x < -4$. What went wrong?
 - They should have subtracted 5 :: $5x$ means 5 times $x$, so dividing is the right step.
 - $-20 \div 5$ is 4 :: A negative divided by a positive is negative, so $-4$ is right.
 - Nothing, the answer is correct :: Test $x = 0$: $5(0) > -20$ is true, but 0 is not in the student's answer.
+>> [[nl -10 4 1 | (-4,oo)]]
 >> $\dfrac{5x}{5} > \dfrac{-20}{5}$ || Divide both sides by $5$. It is positive, so the sign stays.
 >> $x > -4$ || The $-20$ is negative, but that does not matter.
 >> $x = 0$: $5(0) = 0 > -20$ || Check: $0$ is a solution, and it is not in $x < -4$.
@@ -606,13 +619,16 @@ You find that $x > 3$. Which statement is true?
 Solve each inequality.
 (a) [1] $x + 9 \le 4$
 >> $x \le 4 - 9$, so $x \le -5$ || Subtract $9$ from both sides. The sign stays. || A1
+>> [[nl -10 2 1 | (-oo,-5]]]
 = $x \le -5$
 (b) [1] $6x > 42$
 >> $x > \dfrac{42}{6}$, so $x > 7$ || Divide both sides by $6$, which is positive. The sign stays. || A1
+>> [[nl 2 14 1 | (7,oo)]]
 = $x > 7$
 (c) [2] $-4x \ge 10$
 >> $\dfrac{-4x}{-4} \le \dfrac{10}{-4}$ || Divide both sides by $-4$. It is negative, so the sign flips. || M1
 >> $x \le -\dfrac{5}{2}$ || Divide the top and bottom of $\frac{10}{4}$ by $2$. || A1
+>> [[nl -6 2 1 | (-oo,-2.5]]]
 = $x \le -\dfrac{5}{2}$
 @@frq On-level | Solve and test
 (a) [2] Solve $-\dfrac{2}{3}x < 8$.
@@ -622,6 +638,7 @@ Solve each inequality.
 # Method 2: Two steps
 >> $-2x < 24$ || Multiply both sides by $3$. It is positive, so the sign stays. || M1
 >> $x > -12$ || Divide both sides by $-2$. It is negative, so the sign flips. || A1
+>> [[nl -16 2 2 | (-12,oo)]]
 = $x > -12$
 (b) [2] Test one number from your solution and one number outside it to show that the direction is right.
 >> Inside, $x = 0$: $\; -\dfrac{2}{3}(0) = 0$, and $0 < 8$ is true || Choose an easy number that is greater than $-12$. || A1
@@ -637,6 +654,7 @@ It is given that $a < b$, and that neither number is zero.
 >> $a = 2$, $b = 4$: $\; \dfrac{1}{2} > \dfrac{1}{4}$ is true || Try two positive numbers. || M1
 >> $a = -2$, $b = 4$: $\; -\dfrac{1}{2} > \dfrac{1}{4}$ is false || Try numbers with different signs. || M1
 >> Sometimes true || One true example and one false example show that it depends on the numbers. || A1
+>> [[plot -5 5 -4 4 | fn 1/x ; -5 -0.2 | fn 1/x ; 0.2 5 | grid]] || The graph of y = 1/x falls on each side of 0, but it jumps up from the negative side to the positive side.
 = Sometimes true
 
 @@page 7 | Multi-step inequalities | 1.13 | 4, 6 | Linear inequalities
@@ -674,6 +692,7 @@ Which first step for $3x + 4 < 8x - 11$ avoids dividing by a negative number lat
 - Subtract $8x$ from both sides :: This is allowed, but it leaves $-5x$, so you would have to flip the sign later.
 - Subtract 8 from both sides :: The 8 multiplies $x$, so subtracting 8 doesn't remove it.
 - Divide both sides by 3 :: This creates fractions in every other term.
+>> [[nl -2 8 1 | (3,oo)]] || The solution, x > 3.
 >> $4 < 5x - 11$ || Subtract $3x$ from both sides. The coefficient of $x$ is positive.
 >> $15 < 5x$ || Add $11$ to both sides.
 >> $3 < x$, so $x > 3$ || Divide by positive $5$. There is no flip.
@@ -692,6 +711,7 @@ Solving an inequality leads to $0 > 4$. What is the solution?
 - All real numbers :: That would need a statement that is always true, such as $0 < 4$.
 - $x > 4$ :: The variable has cancelled, so $x$ is not being compared with 4.
 - $x = 0$ :: The 0 is what is left after the $x$-terms cancel. It isn't a value of $x$.
+>> [[plot -4 4 -2 8 | grid | line 1,1 | dash 1,5]] || An example, x + 1 > x + 5. The solid line is never above the dashed line.
 >> $0 > 4$ is false, and there is no $x$ in it || The statement does not depend on $x$.
 >> No solution || No value of $x$ can make it true.
 @@mcq Key idea
@@ -708,6 +728,7 @@ Solve each inequality.
 (a) [2] $4x - 7 \ge 13$
 >> $4x \ge 20$ || Add $7$ to both sides. || M1
 >> $x \ge \dfrac{20}{4}$, so $x \ge 5$ || Divide by $4$, which is positive. The sign stays. || A1
+>> [[nl 0 10 1 | [5,oo)]]
 = $x \ge 5$
 (b) [2] $9 - 2x < 1$
 # Method 1: Divide by a negative number
@@ -716,6 +737,7 @@ Solve each inequality.
 # Method 2: Keep $x$ positive
 >> $9 < 1 + 2x$ || Add $2x$ to both sides. || M1
 >> $8 < 2x$, so $4 < x$ and $x > 4$ || Subtract $1$, then divide by positive $2$. There is no flip. || A1
+>> [[nl 0 10 1 | (4,oo)]]
 = $x > 4$
 @@frq On-level | Brackets on both sides
 (a) [4] Solve $3(2x - 1) - 4 \le 8x + 5$.
@@ -723,6 +745,7 @@ Solve each inequality.
 >> $6x - 7 \le 8x + 5$ || Combine $-3 - 4$. || A1
 >> $-12 \le 2x$ || Subtract $6x$ and $5$ from both sides, so that $2x$ is positive. || M1
 >> $-6 \le x$, so $x \ge -6$ || Divide by positive $2$, then write $x$ first. || A1
+>> [[nl -10 2 1 | [-6,oo)]]
 = $x \ge -6$
 (b) [1] Write down the smallest **integer** that is a solution.
 >> $x \ge -6$ includes $-6$, so the smallest integer is $-6$ || The sign includes equality. || A1
@@ -734,6 +757,7 @@ Gym A charges 1,500 baht to join and 900 baht each month. Gym B charges 300 baht
 >> $1500 + 900m < 300 + 1100m$ || "Gym A is cheaper" means that its cost is less. || A1
 >> $1200 < 200m$ || Subtract $900m$ and $300$ from both sides. || M1
 >> $6 < m$, so gym A is cheaper for more than $6$ months || Divide by positive $200$. || A1
+>> [[plot 0 12 0 14000 | line 900,1500 | dash 1100,300 | pt 6,6900 nw (6, 6900) | tag 11,11400 s A | tag 10.4,11740 nw B | xl months | yl total cost (baht)]] || After 6 months, line A is below line B.
 = Gym A is cheaper for more than 6 months
 (b) [2] Gym B wants to change its monthly price so that gym A is **never** cheaper, however long someone stays. What is the highest whole number of baht it can charge each month? Explain.
 >> $1500 + 900m < 300 + pm$, so $1200 < (p - 900)m$ || Let $p$ be the monthly price at gym B. A is cheaper when this is true. || M1
@@ -795,6 +819,7 @@ A student writes the solution of $-x < 4$ as $(-\infty, -4)$. What should it be?
 - $(-\infty, 4)$ :: Test $x = -10$: $-(-10) < 4$ is $10 < 4$, which is false.
 - $[-4, \infty)$ :: The direction is right, but $x = -4$ gives $4 < 4$, which is false.
 - $(\infty, -4)$ :: The smaller end always comes first.
+>> [[nl -8 4 1 | (-4,oo)]]
 >> $x > -4$ || Multiply both sides of $-x < 4$ by $-1$. The sign flips.
 >> $(-4, \infty)$ || All numbers to the right of $-4$, with $-4$ left out.
 >> $x = 0$: $-0 = 0 < 4$ || Check: $0$ is a solution, and it is in this interval.
@@ -804,14 +829,17 @@ Is $x = 5$ in the interval $[1, 5)$?
 - Yes, because 5 is written in the interval :: 5 marks where the interval stops. The type of bracket says whether it is included.
 - Yes, because 1 is included :: Each end has its own bracket, so the two ends can behave differently.
 - No, because intervals never include their ends :: The square bracket shows that 1 is included.
+>> [[nl -1 7 1 | [1,5)]] || The open circle shows that 5 is left out.
 >> $[1, 5)$ means $1 \le x < 5$ || Write the interval as an inequality.
 >> $1 \le 5 < 5$ is false || Substitute $x = 5$. The second part fails, because $5$ is not less than $5$.
 @@frq Basic | Change the form
 (a) [1] Write $x < 7$ as an interval.
 >> $(-\infty, 7)$ || $x$ can be any number to the left of $7$. The round bracket leaves out $7$. || A1
+>> [[nl 0 10 1 | (-oo,7)]]
 = $(-\infty, 7)$
 (b) [1] Write $[-4, 0]$ as an inequality.
 >> $-4 \le x \le 0$ || Both brackets are square, so both ends are included. || A1
+>> [[nl -6 3 1 | [-4,0]]]
 = $-4 \le x \le 0$
 (c) [2] Draw $(-1, 3]$ on a number line.
 >> Open circle at $-1$, closed circle at $3$ || The round bracket leaves out $-1$. The square bracket includes $3$. || A1
@@ -833,6 +861,7 @@ Set $P$ is $[-3, 4)$ and set $Q$ is $(1, 6]$.
 (b) [2] Write the set of numbers that are in **both** $P$ and $Q$ as an interval.
 >> The overlap goes from $1$ to $4$ || Look for the part that is shaded in both rows. || M1
 >> $(1, 4)$ || $1$ is not in $Q$ and $4$ is not in $P$, so neither end is included. || A1
+>> [[nl -5 8 1 | both: (1,4)]]
 = $(1, 4)$
 (c) [1] How many **integers** are in both sets?
 >> $2$ and $3$, so two integers || $1$ and $4$ are both left out of $(1, 4)$. || A1
@@ -886,6 +915,7 @@ What is the best first step for $1 < 3x - 5 \le 10$?
 - Add 5 to the middle only :: The statement stays true only if every part changes in the same way.
 - Divide all three parts by 3 :: This is allowed, but $-5$ would become $-\frac{5}{3}$, and every later step would have fractions.
 - Split it with OR :: One line with $x$ in the middle means AND.
+>> [[nl 0 8 1 | (2,5]]]
 >> $1 + 5 < 3x - 5 + 5 \le 10 + 5$ || Undo the $-5$ by adding $5$ to all **three** parts.
 >> $6 < 3x \le 15$ || Add.
 >> $2 < x \le 5$ || Divide all three parts by $3$.
@@ -904,6 +934,7 @@ A student writes "$x < -2$ or $x > 5$" as $5 < x < -2$. Why is this wrong?
 - It should be $-2 < x < 5$ :: That is the part between, which is exactly the part that is not included.
 - The signs should be $\le$ :: The endpoints are not included in either piece.
 - Nothing, they mean the same :: Try $x = 10$. It fits the first statement, but $10 < -2$ is false.
+>> [[nl -5 8 1 | (-oo,-2) U (5,oo)]]
 >> $5 < x < -2$ means $x > 5$ **and** $x < -2$ || One line with $x$ in the middle always means AND.
 >> No number is above $5$ and below $-2$ || So the student's statement has no solution.
 >> $(-\infty, -2) \cup (5, \infty)$ || Write an OR with two separate pieces in this way.
@@ -912,12 +943,14 @@ A student writes "$x < -2$ or $x > 5$" as $5 < x < -2$. Why is this wrong?
 >> $-7 - 5 < 4x \le 13 - 5$, so $-12 < 4x \le 8$ || Subtract $5$ from all three parts. || M1
 >> $-3 < x \le 2$ || Divide all three parts by $4$, which is positive. || A1
 >> $(-3, 2]$ || $-3$ is left out and $2$ is included. || A1
+>> [[nl -6 5 1 | (-3,2]]]
 = $(-3, 2]$
 @@frq On-level | AND and OR
 (a) [3] Solve $2x + 3 > 11$ or $5 - x \ge 6$. Give your answer as an interval.
 >> $2x > 8$, so $x > 4$ || Solve the first one: subtract $3$, then divide by $2$. || A1
 >> $-x \ge 1$, so $x \le -1$ || Solve the second one: subtract $5$, then multiply by $-1$ and flip. || A1
 >> $(-\infty, -1] \cup (4, \infty)$ || OR keeps both pieces. || A1
+>> [[nl -4 7 1 | (-oo,-1] U (4,oo)]]
 = $(-\infty, -1] \cup (4, \infty)$
 (b) [3] Solve $x - 3 < 2$ and $4 - 3x \le 10$. Show the solution on a number line.
 >> $x < 5$ || Solve the first one: add $3$ to both sides. || A1
@@ -928,6 +961,7 @@ A student writes "$x < -2$ or $x > 5$" as $5 < x < -2$. Why is this wrong?
 A freezer must stay between $-22$ °C and $-16$ °C, inclusive. Its display uses Fahrenheit, where $F = \dfrac{9}{5}C + 32$.
 (a) [1] Write the safe range as a compound inequality in $C$.
 >> $-22 \le C \le -16$ || "Inclusive" means that both ends count. || A1
+>> [[nl -24 -14 1 | [-22,-16]]] || Safe temperatures in °C.
 = $-22 \le C \le -16$
 (b) [3] Find the safe range in degrees Fahrenheit.
 # Method 1: Build $F$ from $C$
@@ -942,6 +976,7 @@ A freezer must stay between $-22$ °C and $-16$ °C, inclusive. Its display uses
 (c) [2] The display shows whole numbers only. Write an OR statement for the whole-number readings $F$ that are **not** safe.
 >> Safe readings: $-7, -6, \ldots, 3$ || These are the whole numbers from $-7.6$ to $3.2$. || M1
 >> $F \le -8$ or $F \ge 4$ || Write the whole numbers on each side of the safe readings. || A1
+>> [[nl -12 8 2 | (-oo,-8] U [4,oo)]] || Unsafe readings in °F. Only whole numbers are shown on the display.
 = $F \le -8$ or $F \ge 4$
 
 @@page 10 | Compound special cases | 1.16 | 9 | Compound inequalities
@@ -999,6 +1034,7 @@ What is the solution of "$x \ge 7$ and $x \le 7$"?
 - No solution :: Test $x = 7$. Both signs include equality.
 - All real numbers :: That would be the answer for OR.
 - All real numbers except 7 :: That is "$x > 7$ or $x < 7$".
+>> [[nl 3 11 1 | x ≥ 7: [7,oo) | x ≤ 7: (-oo,7] | AND: {7}]] || The two sets share only one number.
 >> $7 \ge 7$ and $7 \le 7$ are both true || Test the shared number. It works in both.
 >> $x = 8$ fails $x \le 7$, and $x = 6$ fails $x \ge 7$ || Any other number fails one of them, so $x = 7$ is the only solution.
 @@mcq Key idea
@@ -1013,12 +1049,15 @@ Which is the simplest way to write "$x > 2$ and $x > 6$"?
 Write the solution of each compound inequality in its simplest form.
 (a) [1] $x > 8$ and $x < 3$
 >> No solution || No number is above $8$ and below $3$, so the two sets do not overlap. || A1
+>> [[nl 0 11 1 | x > 8: (8,oo) | x < 3: (-oo,3) | AND: none]]
 = No solution
 (b) [1] $x > -4$ or $x \le 0$
 >> All real numbers || Numbers above $-4$ and numbers up to $0$ cover the whole line together. || A1
+>> [[nl -7 4 1 | x > -4: (-4,oo) | x ≤ 0: (-oo,0] | OR: (-oo,oo)]]
 = All real numbers
 (c) [1] $x < 5$ and $x < -1$
 >> $x < -1$ || Both arrows point left. AND keeps the smaller set, because every number below $-1$ is also below $5$. || A1
+>> [[nl -5 8 1 | x < 5: (-oo,5) | x < -1: (-oo,-1) | AND: (-oo,-1)]]
 = $x < -1$
 @@frq On-level | Solve, then decide
 (a) [3] Solve $4x + 1 \le -7$ and $6 - x < 3$.
@@ -1036,6 +1075,7 @@ In each statement, $k$ is a constant.
 (a) [2] For which values of $k$ does "$x > k$ and $x < 4$" have no solution?
 >> Overlap only when $k < 4$, so no overlap when $k > 4$ || Picture sliding $k$ to the right until it passes $4$. || M1
 >> $k = 4$: $\; x > 4$ and $x < 4$ has no solution, so $k \ge 4$ || Test the endpoint. It is included. || A1
+>> [[nl 0 9 1 | x > 5: (5,oo) | x < 4: (-oo,4) | AND: none]] || An example with k = 5.
 = $k \ge 4$
 (b) [2] For which values of $k$ is every real number a solution of "$x \ge k$ or $x < 4$"?
 >> Gap from $4$ to $k$ only when $k > 4$ || Picture the two sets. They leave a gap when $k$ is to the right of $4$. || M1
@@ -1044,6 +1084,7 @@ In each statement, $k$ is a constant.
 (c) [2] For which value of $k$ does "$2x + 1 \ge k$ and $x \le 4$" have exactly one solution?
 >> $x \ge \dfrac{k - 1}{2}$ and $x \le 4$ || Solve the first one for $x$: subtract $1$, then divide by $2$. || M1
 >> $\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$ || There is exactly one solution when both endpoints are the same number, $4$. || A1
+>> [[nl 0 9 1 | x ≥ 4: [4,oo) | x ≤ 4: (-oo,4] | AND: {4}]] || With k = 9 the first inequality is x ≥ 4.
 = $k = 9$
 
 @@page 11 | Absolute value equations | 1.17 | 4 | Absolute value equations
@@ -1089,6 +1130,7 @@ What does $|x - 5| = 3$ say in words?
 - $x$ is 5 units away from 3 :: The number being subtracted is the center, and the other side is the distance.
 - $x$ is 3 units away from $-5$ :: That would be $|x + 5| = 3$.
 - $x$ is 3 more than 5 :: That gives only $x = 8$. It misses the number on the other side of 5.
+>> [[nl 0 10 1 | {2} U {5} U {8}]] || The points 2 and 8 are both 3 units from 5.
 >> $|x - a|$ is the distance from $x$ to $a$ || Compare with $|x - 5|$, so $a = 5$.
 >> $|x - 5| = 3$: $x$ is $3$ units away from $5$ || Say the equation in words.
 >> $5 + 3 = 8$ and $5 - 3 = 2$ || Go $3$ units each way to find both solutions.
@@ -1098,6 +1140,7 @@ What should you do first to solve $4|x - 2| + 1 = 13$?
 - Write $4(x - 2) + 1 = -13$ as a second case :: You can only split once the absolute value is alone.
 - Expand to get $|4x - 8|$ :: This is possible because 4 is positive, but the $+1$ would still be in the way.
 - Add 2 to both sides :: The 2 is inside the absolute value, so it can't be moved yet.
+>> [[plot -3 7 -2 7 | grid | fn abs(x-2) | dash 0,3 | pt -1,3 sw −1 | pt 5,3 se 5]] || After isolating, the equation is |x − 2| = 3.
 >> $4|x - 2| = 12$ || Subtract $1$ from both sides. The aim is to get the absolute value alone.
 >> $|x - 2| = 3$ || Divide both sides by $4$.
 >> $x - 2 = 3$ or $x - 2 = -3$ || Now write the two cases.
@@ -1108,6 +1151,7 @@ A student solves $|2x + 1| = 9$ and writes $x = 4$ or $x = -4$. What went wrong?
 - The first case should give $x = 5$ :: $2(4) + 1 = 9$, so $x = 4$ is correct.
 - There should be only one solution :: 9 is positive, so there are two.
 - Nothing, both answers are correct :: Check $x = -4$: $|2(-4) + 1| = 7$, not 9.
+>> [[plot -7 6 -2 12 | grid | fn abs(2x+1) | dash 0,9 | pt -5,9 sw x = −5 | pt 4,9 se x = 4]]
 >> $2x + 1 = 9$ or $2x + 1 = -9$ || The whole **inside** is $9$ or $-9$.
 >> $2x = 8$ or $2x = -10$ || Subtract $1$ in each case.
 >> $x = 4$ or $x = -5$ || Divide by $2$. The two answers are not opposites.
@@ -1117,6 +1161,7 @@ Which equation has the solutions $x = -1$ and $x = 7$?
 - $|x + 3| = 4$ :: This is centered at $-3$. Its solutions are 1 and $-7$.
 - $|x - 4| = 3$ :: The center and the distance are swapped. Its solutions are 7 and 1.
 - $|x - 7| = 1$ :: Its solutions are 6 and 8, the numbers 1 away from 7.
+>> [[nl -3 9 1 | {-1} U {3} U {7}]] || Both solutions are 4 units from 3.
 >> Center: $\frac{-1 + 7}{2} = 3$ || The center is halfway between the two solutions.
 >> Distance: $7 - 3 = 4$ || Find how far each solution is from the center.
 >> $|x - 3| = 4$ || Use $|x - \text{center}| = \text{distance}$.
@@ -1129,11 +1174,13 @@ Solve each equation.
 # Method 2: Distance
 >> $|x - (-4)| = 10$, so $x$ is $10$ units from $-4$ || Write the inside as a subtraction to see the center. || M1
 >> $x = -4 + 10 = 6$ or $x = -4 - 10 = -14$ || Go $10$ units each way. || A1
+>> [[plot -17 9 -3 14 | grid | fn abs(x+4) | dash 0,10 | pt -14,10 sw −14 | pt 6,10 se 6]]
 = $x = 6$ or $x = -14$
 (b) [3] $3|x| - 5 = 16$
 >> $3|x| = 21$ || Add $5$ to both sides. || M1
 >> $|x| = 7$ || Divide both sides by $3$. Now the absolute value is alone. || A1
 >> $x = 7$ or $x = -7$ || Two numbers are $7$ units away from zero. || A1
+>> [[plot -10 10 -2 10 | grid | fn abs(x) | dash 0,7 | pt -7,7 sw −7 | pt 7,7 se 7]] || The graph of |x| = 7.
 = $x = 7$ or $x = -7$
 @@frq On-level | Isolate first
 (a) [4] Solve $5 - 2|3x - 1| = -9$.
@@ -1142,6 +1189,7 @@ Solve each equation.
 >> $3x - 1 = 7$ or $3x - 1 = -7$ || Write the two cases. || M1
 >> $3x = 8$ or $3x = -6$, so $x = \dfrac{8}{3}$ or $x = -2$ || Add $1$ in each case, then divide by $3$. || A1
 !> Check $x = -2$: $\; 5 - 2|-7| = 5 - 14 = -9$.
+>> [[plot -4 5 -2 11 | grid | fn abs(3x-1) | dash 0,7 | pt -2,7 sw −2 | pt 2.667,7 se 8/3]] || After isolating, the equation is |3x − 1| = 7.
 = $x = \dfrac{8}{3}$ or $x = -2$
 @@frq Advanced | Build the equation
 A machine fills bags of rice. Each bag should hold $5$ kg, and the heaviest and lightest bags it accepts are both $0.08$ kg from that.
@@ -1152,11 +1200,13 @@ A machine fills bags of rice. Each bag should hold $5$ kg, and the heaviest and 
 (b) [2] Solve your equation.
 >> $m - 5 = 0.08$ or $m - 5 = -0.08$ || Write the two cases. || M1
 >> $m = 5.08$ kg or $m = 4.92$ kg || Add $5$ in each case. || A1
+>> [[nl 4.88 5.12 0.04 | {4.92} U {5} U {5.08}]] || The two masses are the same distance from 5 kg.
 = $4.92$ kg and $5.08$ kg
 (c) [3] A second machine accepts bags from $1.85$ kg to $2.05$ kg. Write an absolute value equation whose solutions are these two masses.
 >> Center: $\dfrac{1.85 + 2.05}{2} = \dfrac{3.90}{2} = 1.95$ || The center is halfway between the two masses. || M1
 >> Distance: $2.05 - 1.95 = 0.10$ || Subtract the center from the larger mass. || A1
 >> $|m - 1.95| = 0.1$ || Use $|m - \text{center}| = \text{distance}$. || A1
+>> [[nl 1.8 2.1 0.05 | {1.85} U {1.95} U {2.05}]] || The middle of the two masses is 1.95, and each is 0.1 from it.
 = $|m - 1.95| = 0.1$
 
 @@page 12 | Extraneous solutions and special cases | 1.18, 1.19 | 11 | Absolute value equations
@@ -1209,6 +1259,7 @@ What should you notice first about $|4x + 7| = -2$?
 - It splits into $4x + 7 = 2$ and $4x + 7 = -2$ :: Splitting only makes sense when the other side is zero or positive.
 - The $-2$ can be changed to 2 :: That makes a different equation.
 - Its only solution is $x = -\frac{9}{4}$ :: Check it: the inside is $-2$, but $|-2| = 2$, not $-2$.
+>> [[plot -6 3 -4 8 | grid | fn abs(4x+7) | dash 0,-2]] || The graph of |4x + 7| is never below the x-axis, so it never meets y = −2.
 >> $|4x + 7| \ge 0$ for every $x$ || An absolute value is a distance, so it is never negative.
 >> $0 > -2$ || The right side is negative, so the two sides can never be equal. There is no solution.
 @@mcq Key idea
@@ -1217,6 +1268,7 @@ For which value of $k$ does $|x - 6| = k$ have exactly one solution?
 - $k = 6$ :: This gives two solutions, 12 and 0.
 - $k = 1$ :: This gives two solutions, 7 and 5.
 - $k = -6$ :: A distance can't be negative, so this gives none.
+>> [[plot 0 12 -2 7 | fn abs(x-6) | grid | pt 6,0 s 6]] || The graph touches the x-axis once. A line above 0 meets it twice.
 >> $x - 6 = k$ or $x - 6 = -k$ || Write the two cases.
 >> $k = -k$ only when $k = 0$ || There is one solution when both cases are the same equation.
 >> $x - 6 = 0$, so $x = 6$ || This is the one solution.
@@ -1226,6 +1278,7 @@ The two cases of $|x + 2| = 3x$ give $x = 1$ and $x = -\frac{1}{2}$. What is the
 - Both values :: Substitute $x = -\frac{1}{2}$: the left side is $\frac{3}{2}$ but the right side is $-\frac{3}{2}$.
 - $x = -\frac{1}{2}$ only :: Substitute both. Only $x = 1$ gives $3 = 3$.
 - No solution :: Substitute $x = 1$: $|3| = 3$ and $3(1) = 3$.
+>> [[plot -5 4 -5 7 | grid | fn abs(x+2) | dash 3,0 | pt 1,3 nw (1, 3) | open -0.5,-1.5]] || The graphs of |x + 2| and 3x meet only at x = 1. At x = −½ the line is below the x-axis.
 >> $x = 1$: $\; |1 + 2| = 3$ and $3(1) = 3$ || Check in the original equation. The sides are equal, so keep it.
 >> $x = -\frac{1}{2}$: $\; |-\frac{1}{2} + 2| = \frac{3}{2}$ but $3(-\frac{1}{2}) = -\frac{3}{2}$ || The sides are different, so reject it.
 @@frq Basic | How many solutions?
@@ -1233,10 +1286,12 @@ State the number of solutions, then find any that exist.
 (a) [2] $|x + 9| = 0$
 >> $x + 9 = 0$ || Only $0$ has the absolute value $0$, so there is just one case. || M1
 >> One solution, $x = -9$ || Subtract $9$ from both sides. || A1
+>> [[plot -15 2 -2 8 | fn abs(x+9) | grid | pt -9,0 s −9]]
 = One solution, $x = -9$
 (b) [2] $|3x| + 6 = 2$
 >> $|3x| = -4$ || Subtract $6$ from both sides to get the absolute value alone. || M1
 >> No solution || An absolute value is a distance, so it cannot be negative. Do not split into cases. || A1
+>> [[plot -5 5 -6 8 | grid | fn abs(3x) | dash 0,-4]] || After isolating, the equation is |3x| = −4. The graph never reaches y = −4.
 = No solution
 @@frq On-level | Solve and check
 (a) [5] Solve $|2x + 3| = x + 6$. Check each answer.
@@ -1245,6 +1300,7 @@ State the number of solutions, then find any that exist.
 >> $2x + 3 = -x - 6$, so $3x = -9$ and $x = -3$ || Second case: expand, then add $x$, subtract $3$ and divide by $3$. || A1
 >> $x = 3$: $\; |9| = 9$ and $3 + 6 = 9$. $\quad x = -3$: $\; |-3| = 3$ and $-3 + 6 = 3$ || Check both in the original equation. || M1
 >> $x = 3$ or $x = -3$ || Both work, so neither is extraneous. || A1
+>> [[plot -8 6 -2 12 | grid | fn abs(2x+3) | dash 1,6 | pt -3,3 w (−3, 3) | pt 3,9 nw (3, 9)]]
 = $x = 3$ or $x = -3$
 @@frq Advanced | When does it fail?
 (a) [4] Solve $|x - 4| = 3x + 2$.
@@ -1252,6 +1308,7 @@ State the number of solutions, then find any that exist.
 >> $x - 4 = -3x - 2$, so $4x = 2$ and $x = \dfrac{1}{2}$ || Second case: use $-(3x + 2)$. Add $3x$ and $4$, then divide by $4$. || A1
 >> $x = -3$: $\; |-7| = 7$ but $3(-3) + 2 = -7$ || Check. The sides are different, so reject $x = -3$. || M1
 >> $x = \dfrac{1}{2}$: $\; \left|-\dfrac{7}{2}\right| = \dfrac{7}{2}$ and $\dfrac{3}{2} + 2 = \dfrac{7}{2}$, so $x = \dfrac{1}{2}$ || Check. The sides are equal, so keep it. || A1
+>> [[plot -6 7 -8 9 | grid | fn abs(x-4) | dash 3,2 | pt 0.5,3.5 e (½, 3½) | open -3,-7]] || The line meets the graph only at x = ½. The other answer, −3, belongs to a part of the line below the x-axis.
 = $x = \dfrac{1}{2}$
 (b) [2] Explain why any solution of this equation must satisfy $x \ge -\dfrac{2}{3}$.
 >> $|x - 4| \ge 0$, so $3x + 2 \ge 0$ || The two sides are equal, so the right side cannot be negative. || R1
@@ -1304,6 +1361,7 @@ Which statement matches $|x - 2| < 5$?
 - $x$ is less than 2 away from 5 :: The number being subtracted is the center, so the center is 2.
 - $x$ is more than 5 away from 2 :: That is $|x - 2| > 5$.
 - $x$ is less than 7 :: That is only half of it. $x$ must also be greater than $-3$.
+>> [[nl -5 9 1 | (-3,7)]] || The numbers less than 5 away from 2.
 >> $|x - 2|$ is the distance from $x$ to $2$ || Say the inequality in words: this distance is less than $5$.
 >> $-5 < x - 2 < 5$ || "Less than" means the part between, so use AND.
 >> $-3 < x < 7$ || Add $2$ to all three parts.
@@ -1313,6 +1371,7 @@ How should $|3x + 1| \ge 8$ be rewritten?
 - $-8 \le 3x + 1 \le 8$ :: That is for "less than or equal to 8 away".
 - $3x + 1 \ge 8$ or $3x + 1 \ge -8$ :: The sign has to flip in the negative case, because those numbers lie to the left.
 - $3x \ge 7$ :: This keeps only the right-hand piece.
+>> [[plot -6 6 -2 14 | fn abs(3x+1) | grid | dash 0,8 | pt -3,8 sw −3 | pt 2.333,8 se 7/3]] || The graph is on or above y = 8 in two separate parts.
 >> $|A| \ge c$ gives $A \le -c$ or $A \ge c$ || "At least $8$ from zero" means far out on either side, so use OR.
 >> $3x + 1 \le -8$ or $3x + 1 \ge 8$ || Use $A = 3x + 1$ and $c = 8$.
 >> $x \le -3$ or $x \ge \frac{7}{3}$ || Subtract $1$, then divide by $3$ in each piece.
@@ -1322,6 +1381,7 @@ A student solves $4 - |x| \ge 1$ and concludes that the solution is an OR, becau
 - $|x|$ can never be more than 1 :: $|x|$ can be any number that isn't negative.
 - OR is only used with $>$, not with $\ge$ :: Both $>$ and $\ge$ give an OR, once the absolute value is alone.
 - Nothing, OR is right :: Test $x = 10$: $4 - 10 = -6$, which is not at least 1.
+>> [[nl -6 6 1 | [-3,3]]] || Every solution is at most 3 away from 0.
 >> $-|x| \ge -3$ || Get the absolute value alone first: subtract $4$ from both sides.
 >> $|x| \le 3$ || Divide by $-1$ and flip the sign. Now it is "less than".
 >> $-3 \le x \le 3$ || "Less than" means AND.
@@ -1331,6 +1391,7 @@ The solution of an absolute value inequality is $(-\infty, -4) \cup (10, \infty)
 - $|x - 3| < 7$ :: This gives the part between $-4$ and 10.
 - $|x + 3| > 7$ :: This is centered at $-3$, so its endpoints are $-10$ and 4.
 - $|x - 7| > 3$ :: The center and the distance are swapped. Its endpoints are 4 and 10.
+>> [[nl -7 13 1 | (-oo,-4) U {3} U (10,oo)]] || The middle of −4 and 10 is 3, and both are 7 away from it.
 >> Center: $\frac{-4 + 10}{2} = 3$ || The center is halfway between the two ends.
 >> Distance: $10 - 3 = 7$ || Find how far each end is from the center.
 >> $|x - 3| > 7$ || There are two outer pieces, so the distance is "greater than". The ends are not included.
@@ -1340,11 +1401,13 @@ Solve each inequality. Give your answers as intervals.
 >> $-2 < x - 6 < 2$ || $|A| < c$ means $-c < A < c$. || M1
 >> $4 < x < 8$ || Add $6$ to all three parts. || A1
 >> $(4, 8)$ || Neither end is included, so use round brackets. || A1
+>> [[nl 1 11 1 | (4,8)]]
 = $(4, 8)$
 (b) [3] $|x + 3| \ge 5$
 >> $x + 3 \le -5$ or $x + 3 \ge 5$ || $|A| \ge c$ means $A \le -c$ or $A \ge c$. || M1
 >> $x \le -8$ or $x \ge 2$ || Subtract $3$ in each. || A1
 >> $(-\infty, -8] \cup [2, \infty)$ || Both ends are included, so use square brackets there. || A1
+>> [[nl -11 5 1 | (-oo,-8] U [2,oo)]]
 = $(-\infty, -8] \cup [2, \infty)$
 @@frq On-level | Isolate, then choose
 (a) [5] Solve $9 - 2|x + 4| > -1$. Show the solution on a number line.
@@ -1364,6 +1427,7 @@ Solve each inequality. Give your answers as intervals.
 (b) [2] The solution of $|x - a| \le b$ is $[-1.5, 6.5]$. Find $a$ and $b$.
 >> $a = \dfrac{-1.5 + 6.5}{2} = \dfrac{5}{2} = 2.5$ || $a$ is the center, halfway between the ends. || A1
 >> $b = 6.5 - 2.5 = 4$ || $b$ is the distance from the center to an end. || A1
+>> [[nl -3 8 1 | [-1.5,6.5]]]
 = $a = 2.5$ and $b = 4$
 
 @@page 14 | Absolute value inequality special cases | 1.22 | 10, 13 | Absolute value inequalities
@@ -1404,6 +1468,7 @@ What should you do first with $|x + 8| - 5 < -9$?
 - Say there is no solution because of the $-9$ :: The conclusion is right here, but only after isolating. For $|x| - 5 < -1$ the same shortcut would be wrong.
 - Write $-9 < x + 8 < 9$ :: The absolute value isn't alone yet, and the right side is negative.
 - Flip the sign :: Nothing has been multiplied or divided by a negative number.
+>> [[plot -14 0 -6 6 | grid | fn abs(x+8) | dash 0,-4]] || After isolating, the inequality is |x + 8| < −4. The graph is never that low.
 >> $|x + 8| < -4$ || Get the absolute value alone: add $5$ to both sides.
 >> $|x + 8| \ge 0$, so it is never below $-4$ || A distance is never negative. There is no solution.
 @@mcq Key idea
@@ -1412,6 +1477,7 @@ Which inequality is true for every real number?
 - $|x - 9| > 0$ :: This fails at $x = 9$, where the distance is exactly 0.
 - $|x - 9| < 1$ :: This is only true between 8 and 10.
 - $|x - 9| \le 0$ :: This is only true at $x = 9$.
+>> [[plot -1 16 -3 8 | grid | fn abs(x-9) | dash 0,-1]] || The whole graph is above y = −1.
 >> $|x - 9| \ge 0$ for every $x$ || An absolute value is a distance.
 >> $0 > -1$, so $|x - 9| > -1$ for every $x$ || Zero or more is always greater than $-1$.
 @@mcq Conclusion
@@ -1420,6 +1486,7 @@ What is the solution of $|2x - 6| \le 0$?
 - No solution :: The sign includes equality. Test $x = 3$.
 - All real numbers :: Test $x = 0$: $|-6| = 6$, which is not at most 0.
 - $x \le 3$ :: Test $x = 0$: $|-6| = 6$, which is not at most 0.
+>> [[plot -1 7 -2 7 | fn abs(2x-6) | grid | pt 3,0 s 3]] || The graph is never below the x-axis, and it touches the axis only at x = 3.
 >> $|2x - 6| \ge 0$, so $|2x - 6| \le 0$ needs $|2x - 6| = 0$ || A distance cannot be below $0$. Only the equality can be true.
 >> $2x - 6 = 0$, so $x = 3$ || Add $6$, then divide by $2$.
 @@mcq Common mistake
@@ -1428,29 +1495,34 @@ A student solves $|x| > -3$ by writing $x < 3$ or $x > -3$, and concludes "all r
 - The answer is wrong; there is no solution :: Test $x = 0$: $0 > -3$ is true.
 - The answer is wrong; it should be $x > 3$ or $x < -3$ :: That is $|x| > 3$. Test $x = 0$ in the original.
 - The answer is wrong; it should be $x > -3$ :: Test $x = -10$: $|-10| = 10 > -3$ is true, so numbers below $-3$ work too.
+>> [[plot -6 6 -5 6 | grid | fn abs(x) | dash 0,-3]] || The whole graph is above y = −3.
 >> $|x| \ge 0 > -3$ for every $x$ || This one line shows that every number is a solution.
 >> $|A| > c$ splits into $A < -c$ or $A > c$ only for positive $c$ || Here $c = -3$, so the rule for splitting does not apply, although it gave the right answer.
 @@frq Basic | Can a distance do that?
 Write the solution of each inequality.
 (a) [1] $|x + 5| < -1$
 >> $|x + 5| \ge 0$, so it is never below $-1$: no solution || A distance is never negative. || A1
+>> [[plot -11 2 -3 6 | grid | fn abs(x+5) | dash 0,-1]] || The graph is never below y = −1.
 = No solution
 (b) [1] $|4x| \ge -6$
 >> $|4x| \ge 0 > -6$ for every $x$: all real numbers || A distance is always at least $0$, so it is always above $-6$. || A1
 = All real numbers
 (c) [1] $|x - 7| \le 0$
 >> $x - 7 = 0$, so $x = 7$ || A distance cannot be below $0$, so it must be exactly $0$. || A1
+>> [[nl 3 11 1 | {7}]]
 = $x = 7$
 @@frq On-level | Isolate, then decide
 (a) [3] Solve $3|x - 2| + 10 \le 4$.
 >> $3|x - 2| \le -6$ || Subtract $10$ from both sides. || M1
 >> $|x - 2| \le -2$ || Divide both sides by $3$. || A1
 >> No solution || A distance is never negative, so it cannot be $-2$ or less. || R1
+>> [[plot -3 7 -4 6 | grid | fn abs(x-2) | dash 0,-2]] || After isolating, the inequality is |x − 2| ≤ −2.
 = No solution
 (b) [3] Solve $7 - 4|x + 3| < 7$.
 >> $-4|x + 3| < 0$ || Subtract $7$ from both sides. || M1
 >> $|x + 3| > 0$ || Divide by $-4$ and flip the sign. || A1
 >> All real numbers except $-3$ || Every distance is greater than $0$, unless $x + 3 = 0$. || A1
+>> [[nl -8 2 1 | (-oo,-3) U (-3,oo)]]
 = All real numbers except $-3$
 @@frq Advanced | Control the solution
 Here $k$ is a constant, and the inequality is $|x - 5| + k < 3$.
@@ -1461,8 +1533,10 @@ Here $k$ is a constant, and the inequality is $|x - 5| + k < 3$.
 (b) [2] Solve the inequality when $k = -1$.
 >> $|x - 5| < 3 - (-1)$, so $|x - 5| < 4$ || Substitute $k = -1$. || M1
 >> $-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$ || "Less than" means AND. Add $5$ to all three parts. || A1
+>> [[nl -1 11 1 | (1,9)]]
 = $(1, 9)$
 (c) [2] Find the value of $k$ for which the solution is $(3, 7)$.
 >> Center $5$ and distance $7 - 5 = 2$, so $|x - 5| < 2$ || Write the inequality that has the solution $(3, 7)$. || M1
 >> $3 - k = 2$, so $k = 1$ || Compare with $|x - 5| < 3 - k$. || A1
+>> [[nl 0 10 1 | (3,7)]] || The ends 3 and 7 are both 2 away from 5.
 = $k = 1$

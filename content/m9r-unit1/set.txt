@@ -40,6 +40,7 @@ Which inequality has the same solution as $-2x \ge 14$?
 - $x \ge -7$ :: The symbol must be reversed.
 - $x \le 7$ :: $14 \div (-2) = -7$.
 - $x \ge 7$ :: The sign and the symbol are both wrong.
+>> [[nl -12 -2 1 | (-oo,-7]]] || The graph of x ≤ −7.
 >> $x \le \dfrac{14}{-2}$ || Divide both sides by $-2$ and reverse the symbol.
 >> $x \le -7$ || Check with $x = -10$: $-2(-10) = 20 \ge 14$ is true.
 ?? solveset(-2*x>=14,x,S.Reals)==Interval(-oo,-7)
@@ -58,6 +59,7 @@ Which equation has exactly one solution?
 - $|x - 8| = 3$ :: This has two solutions, $11$ and $5$.
 - $|x - 8| = -3$ :: This has no solution.
 - $|x| = 8$ :: This has two solutions, $8$ and $-8$.
+>> [[nl 4 12 1 | {8}]] || Only 8 is 0 units from 8.
 >> $x - 8 = 0$ || $0$ is the only number whose absolute value is $0$.
 >> $x = 8$ || There is only one equation to solve, so there is one solution.
 @@mcq 7,11 | Key idea
@@ -106,6 +108,9 @@ Solve each equation, or say what is special about it.
 ?? solve((x-2)/3+x/6-R(7,2),x)==[R(25,3)]
 @@frq 4 | On-level | The volume of a pyramid
 A pyramid has the volume $V = \dfrac{1}{3}Bh$, where $B$ is the area of its base and $h$ is its height.
+
+[[solid pyr 6 9 | h h]]
+
 (a) [2] Solve the formula for $B$.
 >> $3V = Bh$ || Multiply both sides by $3$. || M1
 >> $B = \dfrac{3V}{h}$ || Divide both sides by $h$. || A1
@@ -147,11 +152,13 @@ A road sign shows a lowest speed of $40$ km/h and a highest speed of $80$ km/h.
 (a) [2] Write the allowed speeds, $v$, as an inequality and in interval notation.
 >> $40 \le v \le 80$ || Both limits are allowed. || A1
 >> $[40, 80]$ || Use square brackets, because both ends are included. || A1
+>> [[nl 20 100 10 | [40,80]]]
 = $40 \le v \le 80$, or $[40, 80]$
 ?? True
 (b) [2] Write the speeds that are **not** allowed as an inequality. Assume that $v \ge 0$.
 >> $v < 40$ or $v > 80$ || The other speeds are below $40$ or above $80$. || M1
 >> $0 \le v < 40$ or $v > 80$ || Speeds cannot be negative. || A1
+>> [[nl 0 120 10 | [0,40) U (80,oo)]]
 = $0 \le v < 40$ or $v > 80$
 ?? True
 @@frq 8 | On-level | Solve and graph
@@ -175,6 +182,7 @@ A road sign shows a lowest speed of $40$ km/h and a highest speed of $80$ km/h.
 >> $3x + 2 = 11$ or $3x + 2 = -11$ || Split into two equations. || M1
 >> $x = 3$ || Subtract $2$, then divide by $3$. || A1
 >> $x = -\dfrac{13}{3}$ || Do the same with the second equation. || A1
+>> [[nl -6 5 1 | {-4.333} U {3}]]
 = $x = 3$ or $x = -\dfrac{13}{3}$
 ?? set(solve(4*Abs(3*k+2)-44,k))=={3,-R(13,3)}
 @@frq 11 | On-level | Which kind?
@@ -182,6 +190,7 @@ A road sign shows a lowest speed of $40$ km/h and a highest speed of $80$ km/h.
 >> $-3 \le 5 - x \le 3$ || "Less than or equal to" gives an AND. || M1
 >> $-8 \le -x \le -2$ || Subtract $5$ from all three parts. || M1
 >> $2 \le x \le 8$ || Multiply by $-1$, reverse both symbols, and write the smaller number first. || A1
+>> [[nl 0 10 1 | [2,8]]] || The numbers at most 3 units from 5.
 = $2 \le x \le 8$
 ?? solveset(Abs(5-x)<=3,x,S.Reals)==Interval(2,8)
 (b) [2] Explain why $|5 - x| + 4 < 1$ has no solution.
@@ -191,8 +200,12 @@ A road sign shows a lowest speed of $40$ km/h and a highest speed of $80$ km/h.
 ?? 1-4==-3
 @@frq 2,4,6 | Multistage | Fencing a garden
 A rectangular garden is $w$ meters wide. Its length is $4$ meters less than three times its width.
+
+[[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,4.2 10,0 w | name 5,2.1 garden]]
+
 (a) [1] Write an expression for the length.
 >> $3w - 4$ || Take $4$ from three times the width. || A1
+>> [[geo auto 230 110 | poly 0,0 10,0 10,4.2 0,4.2 | side 10,0 0,0 3w − 4 | side 10,4.2 10,0 w]]
 = $3w - 4$
 ?? 3*9-4==23
 (b) [2] Show that the perimeter is $P = 8w - 8$.
@@ -221,6 +234,7 @@ A food truck must keep its fridge within $2.5^\circ$C of $3^\circ$C.
 (b) [2] Solve it.
 >> $-2.5 \le T - 3 \le 2.5$ || Change it to an AND inequality. || M1
 >> $0.5 \le T \le 5.5$ || Add $3$ to all three parts. || A1
+>> [[nl -1 7 0.5 | [0.5,5.5]]] || The temperatures at most 2.5 units from 3.
 = $0.5 \le T \le 5.5$
 ?? solveset(Abs(x-3)<=R(5,2),x,S.Reals)==Interval(R(1,2),R(11,2))
 (c) [3] The power fails when the fridge is at $2^\circ$C. The temperature then goes up by $1.4^\circ$C each hour. For how many hours, $h$, is the food safe?

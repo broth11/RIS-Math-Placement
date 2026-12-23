@@ -4,6 +4,7 @@ How many real solutions does $x^2 - 10x + 25 = 0$ have?
 - two :: That needs a positive discriminant.
 - none :: That needs a negative discriminant.
 - three :: A quadratic has at most two.
+>> [[plot -1 11 -2 16 | fn x^2-10x+25 | pt 5,0 n (5, 0)]] || The graph touches the x-axis once.
 >> $100 - 100 = 0$ || Find the discriminant.
 ?? (-10)**2-4*25==0
 @@mcq 1,2 | First step
@@ -32,6 +33,7 @@ To solve $(x - 7)^2 = 20$, first
 >> $x = \dfrac{-4 \pm \sqrt{28}}{2}$ || Work under the root. || M1
 >> $\sqrt{28} = 2\sqrt7$ || Simplify the radical. || A1
 >> $x = -2 \pm \sqrt7$ || Divide both terms by $2$. || A1
+>> [[plot -7 3 -8 6 | fn x^2+4x-3 | pt -4.646,0 nw −2 − √7 | pt 0.646,0 ne −2 + √7]]
 = $-2 \pm \sqrt7$
 ?? simplify((-2+sqrt(7))**2+4*(-2+sqrt(7))-3)==0
 @@frq 5 | Advanced | Line and parabola
@@ -40,5 +42,6 @@ To solve $(x - 7)^2 = 20$, first
 >> $x^2 - 4x + 3 = 0$ || Collect on one side. || M1
 >> $x = 1$ or $x = 3$ || Factor and solve. || A1
 >> $(1, 2)$ and $(3, 10)$ || Use the line for each height. || A1
+>> [[plot -4 6 -3 13 | fn x^2+1 | dash 4,-2 | pt 1,2 se (1, 2) | pt 3,10 se (3, 10)]]
 = $(1, 2)$, $(3, 10)$
 ?? 1+1==4-2 and 9+1==12-2

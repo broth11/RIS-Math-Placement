@@ -86,6 +86,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -6 4 -4 12 | fn x^2+3x | dash 0,7 | pt -4.541,7 sw −4.54 | pt 1.541,7 se 1.54]]",
+       "c": "The x-coordinates where the graphs meet are the solutions."
+      },
+      {
        "w": "$\\underbrace{x^2 + 3x}_{y_1} = \\underbrace{7}_{y_2}$",
        "r": "Graph each side of the equation as its own function."
       },
@@ -127,6 +131,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 7 -2 10 | fn x^2-6x+11 | pt 3,2 s (3, 2)]]",
+       "c": "The lowest point is above the x-axis, so the graph never reaches y = 0."
+      },
       {
        "w": "$y \\ge 2$ for every $x$",
        "r": "The parabola opens upward, so its lowest point $(3, 2)$ gives the least value."
@@ -170,6 +178,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 20 -60 60 | fn 2x^2-40x+150 | pt 5,0 ne 5 | pt 15,0 nw 15]]",
+       "c": "In a wider window, both intercepts can be seen."
+      },
       {
        "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-40}{2(2)} = 10$",
        "r": "Find the axis of symmetry. It is at the very edge of the window, so half of the graph is hidden."
@@ -230,6 +242,10 @@ window.UNITS.a1={
         },
         {
          "n": "Both solutions are needed for the A1."
+        },
+        {
+         "f": "[[plot -3 7 -8 8 | fn x^2-4x-3 | pt -0.646,0 sw −0.646 | pt 4.646,0 se 4.65]]",
+         "c": ""
         }
        ],
        "ans": "$x = -0.646$ or $x = 4.65$"
@@ -269,6 +285,10 @@ window.UNITS.a1={
          "w": "$x = -0.317$ or $x = 6.32$",
          "r": "Evaluate each value and round.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -4 7 | fn -0.5x^2+3x+1 | pt -0.317,0 nw −0.317 | pt 6.317,0 ne 6.32]]",
+         "c": ""
         }
        ],
        "ans": "$x = -0.317$ or $x = 6.32$"
@@ -331,6 +351,10 @@ window.UNITS.a1={
         },
         {
          "n": "Do not round $x$ before you find $y$. Using $x = 1.44$ gives $y = -3.12$ here, but in other questions early rounding changes the answer."
+        },
+        {
+         "f": "[[plot -2 8 -8 10 | fn x^2-5x+2 | line 2,-6 | pt 1.438,-3.123 w (1.44, −3.12) | pt 5.562,5.123 w (5.56, 5.12)]]",
+         "c": ""
         }
        ],
        "ans": "$(1.44, -3.12)$ and $(5.56, 5.12)$"
@@ -520,6 +544,10 @@ window.UNITS.a1={
          "w": "$c + 6 < 16$, so $-6 < c < 10$",
          "r": "Square both sides, then combine with $c > -6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 9 -8 14 | fn x^2-8x+10 | ha 10 | ha -6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]]",
+         "c": "Lines between y = −6 and y = 10 meet the graph at two positive x-values."
         }
        ],
        "ans": "$-6 < c < 10$"
@@ -572,6 +600,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -12 8 | fn (x-4)(2x+1) | pt -0.5,0 sw −½ | pt 4,0 se 4]]",
+       "c": "The graph is at height 0 exactly where one factor is 0."
+      },
+      {
        "w": "$A \\cdot B = 0$ means $A = 0$ or $B = 0$",
        "r": "This is the zero-product property."
       },
@@ -617,6 +649,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 8 -5 32 | fn x^2 | dash 5,0 | pt 0,0 se x = 0 | pt 5,25 e x = 5]]",
+       "c": "The graphs of y = x² and y = 5x meet twice."
+      },
       {
        "w": "$x^2 - 5x = 0$",
        "r": "Subtract $5x$ from both sides instead of dividing."
@@ -756,6 +792,10 @@ window.UNITS.a1={
         },
         {
          "n": "To check a factored form, expand it: $x^2 - 4x + 7x - 28 = x^2 + 3x - 28$."
+        },
+        {
+         "f": "[[plot -10 8 -35 20 | fn x^2+3x-28 | pt -7,0 ne −7 | pt 4,0 nw 4]]",
+         "c": ""
         }
        ],
        "ans": "$x = -7$ or $x = 4$"
@@ -851,6 +891,10 @@ window.UNITS.a1={
          "w": "$x = \\dfrac{-4}{12} = -\\tfrac13$ or $x = \\dfrac{18}{12} = \\tfrac32$",
          "r": "Use $-$ and then $+$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 3 -7 7 | fn 6x^2-7x-3 | pt -0.333,0 sw −⅓ | pt 1.5,0 se 3/2]]",
+         "c": ""
         }
        ],
        "ans": "$x = -\\tfrac13$ or $x = \\tfrac32$"
@@ -882,6 +926,10 @@ window.UNITS.a1={
         },
         {
          "n": "Setting $x - 1 = 18$ and $x + 6 = 18$ is a common error. The zero-product property needs $0$ on one side."
+        },
+        {
+         "f": "[[plot -11 6 -16 24 | fn (x-1)(x+6) | dash 0,18 | pt -8,18 sw −8 | pt 3,18 se 3]]",
+         "c": ""
         }
        ],
        "ans": "$x = -8$ or $x = 3$"
@@ -1034,6 +1082,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[area x −5 | x −5 | x² −5x ; −5x 25]]",
+       "c": "The missing corner of the square is (−5)² = 25."
+      },
+      {
        "w": "$\\dfrac{-10}{2} = -5$ and $(-5)^2 = 25$",
        "r": "Halve the coefficient of $x$, then square it."
       },
@@ -1076,6 +1128,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 2 -8 9 | fn -2(x+3)^2+7 | grid | pt -3,7 n (−3, 7)]]",
+       "c": ""
+      },
       {
        "w": "$y = a(x - h)^2 + k$ has vertex $(h, k)$",
        "r": "Compare the equation with vertex form."
@@ -1163,6 +1219,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -1 5 -2 14 | fn 3(x-2)^2+4 | pt 2,4 s (2, 4)]]",
+       "c": "The lowest point has height 4."
+      },
+      {
        "w": "$(x - 2)^2 \\ge 0$",
        "r": "A square is never negative."
       },
@@ -1189,6 +1249,10 @@ window.UNITS.a1={
        "marks": 3,
        "text": "Solve $x^2 + 8x + 5 = 0$. Give exact answers.",
        "sol": [
+        {
+         "f": "[[area x 4 | x 4 | x² 4x ; 4x 16]]",
+         "c": "x² + 8x needs 16 more to be a complete square."
+        },
         {
          "w": "$x^2 + 8x = -5$",
          "r": "Subtract $5$ from both sides, so only the $x$-terms are on the left.",
@@ -1250,6 +1314,10 @@ window.UNITS.a1={
          "w": "$y = (-4)^2 + 8(-4) + 5 = 16 - 32 + 5 = -11$, so the vertex is $(-4, -11)$",
          "r": "Substitute $x = -4$ to find $y$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -10 2 -13 8 | fn x^2+8x+5 | pt -4,-11 s (−4, −11)]]",
+         "c": ""
         }
        ],
        "ans": "$(-4, -11)$"
@@ -1330,6 +1398,10 @@ window.UNITS.a1={
         },
         {
          "n": "$y \\le 7$ is also accepted."
+        },
+        {
+         "f": "[[plot -1 7 -10 9 | fn -3(x-3)^2+7 | pt 3,7 n (3, 7)]]",
+         "c": "The graph is never above y = 7."
         }
        ],
        "ans": "$f(x) \\le 7$"
@@ -1470,6 +1542,10 @@ window.UNITS.a1={
          "w": "$(p - 3)(p + 2) = 0$, so $p = 3$ or $p = -2$",
          "r": "Factor and solve.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 7 -2 10 | fn (x-3)^2 | fd (x+2)^2 | pt 3,0 s (3, 0) | pt -2,0 s (−2, 0)]]",
+         "c": "The graphs for p = 3 (solid) and p = −2 (dashed)."
         }
        ],
        "ans": "$p = 3$ or $p = -2$"
@@ -1642,6 +1718,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -1 4 -5 6 | fn 3x^2-8x+2 | va 1.3333 | tag 1.3333,5 e x = 4/3 | pt 0.279,0 sw | pt 2.387,0 se]]",
+       "c": "The two roots are the same distance from the line x = 4/3."
+      },
+      {
        "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{b^2 - 4ac}}{2a}$",
        "r": "Split the formula into two fractions. The first is the axis of symmetry."
       },
@@ -1798,6 +1878,10 @@ window.UNITS.a1={
         },
         {
          "n": "Divide **every** term of the numerator. $\\tfrac{4 \\pm 2\\sqrt{14}}{4}$ is not $1 \\pm 2\\sqrt{14}$."
+        },
+        {
+         "f": "[[plot -2 4 -8 8 | fn 2x^2-4x-5 | pt -0.871,0 sw −0.871 | pt 2.871,0 se 2.87]]",
+         "c": ""
         }
        ],
        "ans": "$x = \\dfrac{2 \\pm \\sqrt{14}}{2}$"
@@ -2024,6 +2108,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -4 5 -8 6 | fn x^2-x-6 | under x^2-x-6 ; -2 3 | pt -2,0 sw −2 | pt 3,0 se 3]]",
+       "c": "The shaded part is below the x-axis."
+      },
+      {
        "w": "$f(x) < 0$ means the graph is below the $x$-axis",
        "r": "Turn the inequality into a statement about height."
       },
@@ -2066,6 +2154,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 9 -18 16 | fn x^2-4x-12 | under x^2-4x-12 ; -5 -2 | under x^2-4x-12 ; 6 9 | pt -2,0 sw −2 | pt 6,0 se 6]]",
+       "c": "With 0 on one side, you only need to see where the graph is above the x-axis."
+      },
       {
        "w": "$x^2 - 4x - 12 > 0$",
        "r": "Subtract $4x$ and $12$ from both sides, so that one side is $0$."
@@ -2110,6 +2202,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[nl -8 8 1 | (-oo,-5) U (5,oo)]]",
+       "c": "Both parts are more than 5 away from 0."
+      },
+      {
        "w": "$x^2 - 25 > 0$, so $(x - 5)(x + 5) > 0$",
        "r": "Subtract $25$, then factor. The roots are $-5$ and $5$."
       },
@@ -2152,6 +2248,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 6 -10 3 | fn -0.5(x-1)^2-1]]",
+       "c": "An example. The whole graph is below the x-axis."
+      },
       {
        "w": "$a < 0$, so the parabola opens downward",
        "r": "Use the sign of the leading coefficient."
@@ -2214,6 +2314,10 @@ window.UNITS.a1={
          "w": "$-3 \\le x \\le 5$",
          "r": "Only the middle interval is negative. The roots are included because of $\\le$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 7 -18 10 | fn x^2-2x-15 | under x^2-2x-15 ; -3 5 | pt -3,0 ne −3 | pt 5,0 nw 5]]",
+         "c": ""
         }
        ],
        "ans": "$-3 \\le x \\le 5$"
@@ -2299,6 +2403,10 @@ window.UNITS.a1={
         },
         {
          "n": "Do not write $4 < x < -\\tfrac12$. No number is both greater than $4$ and less than $-\\tfrac12$."
+        },
+        {
+         "f": "[[plot -3 6 -10 14 | fn -2x^2+7x+4 | under -2x^2+7x+4 ; -3 -0.5 | under -2x^2+7x+4 ; 4 6 | pt -0.5,0 nw −½ | pt 4,0 ne 4]]",
+         "c": "The shaded parts are below the x-axis."
         }
        ],
        "ans": "$x < -\\tfrac12$ or $x > 4$"
@@ -2311,7 +2419,7 @@ window.UNITS.a1={
      "type": "frq",
      "level": "Advanced",
      "title": "Two conditions",
-     "stem": "A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm² and at most $96$ cm².",
+     "stem": "A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm² and at most $96$ cm².\n\n[[geo auto 180 170 | poly 0,0 6,0 6,9 0,9 | side 6,0 0,0 x cm | side 6,9 6,0 x + 4 cm]]",
      "parts": [
       {
        "label": "a",
@@ -2360,6 +2468,10 @@ window.UNITS.a1={
          "w": "$0 < x \\le 8$",
          "r": "A width is positive, so keep only the positive values.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl 0 10 1 | x ≥ 5: [5,oo) | x ≤ 8: (0,8] | both: [5,8]]]",
+         "c": "The width must satisfy both conditions."
         }
        ],
        "ans": "$0 < x \\le 8$"
@@ -2484,6 +2596,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -3 9 -3 8 | fn x^2 | fn (x-3)^2+2 | fn (x-6)^2-2]]",
+       "c": "From left to right, the discriminant is zero, negative and positive."
+      },
+      {
        "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
        "r": "The $x$-intercepts come from the quadratic formula."
       },
@@ -2605,6 +2721,10 @@ window.UNITS.a1={
          "w": "One real solution",
          "r": "A discriminant of $0$ means one repeated solution.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 4 -2 8 | fn 4x^2-12x+9 | pt 1.5,0 s 3/2]]",
+         "c": ""
         }
        ],
        "ans": "One"
@@ -2631,6 +2751,10 @@ window.UNITS.a1={
         },
         {
          "n": "Using $c = 6$ gives $-15$ and the wrong conclusion. Always write the equation as $\\ldots = 0$ first."
+        },
+        {
+         "f": "[[plot -6 3 -9 8 | fn x^2+3x-6 | pt -4.372,0 sw | pt 1.372,0 se]]",
+         "c": ""
         }
        ],
        "ans": "Two"
@@ -2702,6 +2826,10 @@ window.UNITS.a1={
          "w": "$x = 3$",
          "r": "Take the square root of both sides, then add $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]]",
+         "c": "For k = 1 the graph touches the x-axis once."
         }
        ],
        "ans": "$x = 3$"
@@ -2786,6 +2914,10 @@ window.UNITS.a1={
          "w": "$-8 < m < 4$",
          "r": "Subtract $2$ from all three parts.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 7 -8 26 | fn x^2-2x+4 | dash 4,-5 | dash -8,-5 | pt 3,7 e m = 4 | pt -3,19 e m = −8 | pt 0,-5 e (0, −5)]]",
+         "c": "Lines through (0, −5) between these two do not meet the parabola."
         }
        ],
        "ans": "$-8 < m < 4$"
@@ -2838,6 +2970,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -10 5 -4 9 | fd x^2 | fn (x+5)^2-2 | arr 0,0 -4.8,-1.9 | pt -5,-2 s (−5, −2)]]",
+       "c": "The dashed graph is y = x²."
+      },
+      {
        "w": "$y = (x - h)^2 + k$ moves $y = x^2$ right $h$ and up $k$",
        "r": "Compare with the general form."
       },
@@ -2880,6 +3016,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -5 5 | fd x^2-4 | fn (2x)^2-4]]",
+       "c": "An example with f(x) = x² − 4. The solid graph y = f(2x) is half as wide."
+      },
       {
        "w": "$y = f(qx)$ is a horizontal stretch by a factor of $\\tfrac1q$",
        "r": "Changes inside the function act on $x$, in the opposite way to what you may expect."
@@ -2924,6 +3064,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -2 4 | fd sqrt(x) ; 0 6 | fn sqrt(-x) ; -6 0]]",
+       "c": "An example. The dashed graph is y = √x and the solid graph is y = √(−x)."
+      },
+      {
        "w": "$(a, b)$ moves to $(-a, b)$",
        "r": "A reflection in the $y$-axis changes the sign of $x$ and keeps $y$."
       },
@@ -2965,6 +3109,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -4 4 -1 11 | fd x^2 | fn 3x^2+4 | pt 0,4 se (0, 4)]]",
+       "c": "The dashed graph is y = x²."
+      },
       {
        "w": "$y = 3x^2$",
        "r": "Stretch first: multiply every output by $3$."
@@ -3026,6 +3174,10 @@ window.UNITS.a1={
          "w": "Maximum",
          "r": "$a = -1$ is negative, so the parabola opens downward and the vertex is the highest point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -4 8 -5 8 | grid | fd x^2 | fn -(x-3)^2+5 | pt 3,5 n (3, 5)]]",
+         "c": "The dashed graph is f and the solid graph is g."
         }
        ],
        "ans": "$(3, 5)$, a maximum"
@@ -3103,6 +3255,10 @@ window.UNITS.a1={
         },
         {
          "n": "The $x$-coordinate is divided by $3$, not multiplied by $3$."
+        },
+        {
+         "f": "[[plot -1 10 -15 14 | pt 6,-4 s (6, −4) | pt 8,-3 ne a | pt 6,12 ne b | pt 2,-13 e c | arr 6,-4 7.8,-3.1 | arr 6,-4 6,11.3 | arr 6,-4 2.2,-12.6]]",
+         "c": "The point (6, −4) and its image in each part."
         }
        ],
        "ans": "$(2, -13)$"
@@ -3188,6 +3344,10 @@ window.UNITS.a1={
         },
         {
          "n": "The shift down must come after the stretch. Otherwise the $7$ would be doubled too."
+        },
+        {
+         "f": "[[plot -3 7 -9 11 | fd x^2 | fn 2(x-3)^2-7 | pt 0,0 sw | pt 3,-7 s (3, −7)]]",
+         "c": "The dashed graph is y = x²."
         }
        ],
        "ans": "Vertical stretch by $2$, then right $3$ and down $7$"
@@ -3227,6 +3387,10 @@ window.UNITS.a1={
          "w": "$2x - 3 = 0$ gives $x = \\tfrac32$, so the vertex is $\\left(\\tfrac32, -7\\right)$",
          "r": "The square is $0$ at the vertex.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -9 11 | fd 2(x-3)^2-7 | fn 2(2x-3)^2-7 | pt 1.5,-7 s (3/2, −7)]]",
+         "c": "The dashed graph is f and the solid graph is h."
         }
        ],
        "ans": "$\\left(\\tfrac32, -7\\right)$"
@@ -3255,7 +3419,7 @@ window.UNITS.a1={
      "id": "a1-p8-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "On $0 \\le x \\le 4$ the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?",
+     "stem": "On $0 \\le x \\le 4$ the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?\n\n[[plot -1 5 -2 9 | fn -0.5x^2+2x+5 | fn 0.4x^2-1.4x+2 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]",
      "opts": [
       {
        "t": "$g(x) - f(x)$",
@@ -3318,6 +3482,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 | fn 0.5(x-4)^2+2.9 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]]",
+       "c": "An example. The greatest distance is halfway between the two meeting points."
+      },
       {
        "w": "$d(1) = 0$ and $d(7) = 0$",
        "r": "The graphs meet at these points, so the distance is $0$ there. They are the roots of $d$."
@@ -3400,6 +3568,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 9 0 11 | fd -x^2+10x-16 ; 2 8 | fn -x^2+10x-16 ; 2 4 | pt 4,8 nw (4, 8) | pt 5,9 n (5, 9) | xl x | yl d(x)]]",
+       "c": "The solid part is the allowed domain. The vertex at x = 5 is outside it."
+      },
       {
        "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-1)} = 5$",
        "r": "Find the vertex. It is outside the domain $2 \\le x \\le 4$."
@@ -3512,6 +3684,10 @@ window.UNITS.a1={
         },
         {
          "n": "The question asks for the distance, $6.25$, not the value of $x$."
+        },
+        {
+         "f": "[[plot -4 5 -1 12 | fn x+6 | fn x^2 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$6.25$"
@@ -3610,6 +3786,10 @@ window.UNITS.a1={
          "w": "Greatest distance $4.5$",
          "r": "Read the $y$-coordinate.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 | fn x^2-4x+9 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$4.5$"
@@ -3622,7 +3802,7 @@ window.UNITS.a1={
      "type": "frq",
      "level": "Advanced",
      "title": "A restricted domain",
-     "stem": "A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6$, where $x$ and $y$ are in meters and $0 \\le x \\le 12$.",
+     "stem": "A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6$, where $x$ and $y$ are in meters and $0 \\le x \\le 10$.\n\n[[plot 0 11 0 14 | fn 0.02x^2+0.4x+6 ; 0 10 | fn 0.1x^2 ; 0 10 | seg 4,7.92 4,1.6 cc | tag 4,4.76 e d(x) | tag 8,10.5 nw cable | tag 8,6.4 se road | xl x (m) | yl height y (m)]]",
      "parts": [
       {
        "label": "a",
@@ -3652,7 +3832,7 @@ window.UNITS.a1={
         },
         {
          "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{0.4}{2(-0.08)} = 2.5$",
-         "r": "Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \\le x \\le 12$.",
+         "r": "Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \\le x \\le 10$.",
          "m": "M1"
         },
         {
@@ -3664,7 +3844,7 @@ window.UNITS.a1={
          "h": "Method 2: Graphing calculator"
         },
         {
-         "w": "$y = -0.08x^2 + 0.4x + 6$ for $0 \\le x \\le 12$",
+         "w": "$y = -0.08x^2 + 0.4x + 6$ for $0 \\le x \\le 10$",
          "r": "Graph the distance function and use G-Solv, then MAX.",
          "m": "M1"
         },
@@ -3701,12 +3881,12 @@ window.UNITS.a1={
         },
         {
          "w": "$x = 8.09$ $(8.09016\\ldots)$ or $x = -3.09$",
-         "r": "Evaluate. Reject the negative value, because $0 \\le x \\le 12$.",
+         "r": "Evaluate. Reject the negative value, because $0 \\le x \\le 10$.",
          "m": "A1"
         },
         {
-         "w": "$8.09 < x \\le 12$",
-         "r": "The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 12$.",
+         "w": "$8.09 < x \\le 10$",
+         "r": "The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 10$.",
          "m": "A1"
         },
         {
@@ -3718,12 +3898,16 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "w": "$8.09 < x \\le 12$",
+         "w": "$8.09 < x \\le 10$",
          "r": "The graph of $d$ is below the line $y = 4$ to the right of this point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 11 0 8 | fd -0.08x^2+0.4x+6 ; 0 10 | fn -0.08x^2+0.4x+6 ; 8.09 10 | ha 4 | pt 2.5,6.5 n (2.5, 6.5) | pt 8.09,4 ne x = 8.09 | xl x (m) | yl gap d (m)]]",
+         "c": "The solid part of the graph is below 4 m."
         }
        ],
-       "ans": "$8.09 < x \\le 12$"
+       "ans": "$8.09 < x \\le 10$"
       }
      ],
      "marks": 7
@@ -3813,6 +3997,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt 1.5,6.75 ne (x, 9 − x²)]]",
+       "c": "The width is 2x and the height is 9 − x²."
+      },
+      {
        "w": "Area $=$ width $\\times$ height",
        "r": "Write the formula."
       },
@@ -3899,6 +4087,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -4 4 -1 10 | -1,0,9 | box -1.732 1.732 6 | pt 1.732,6 ne (1.73, 6)]]",
+       "c": "The largest rectangle is 3.46 wide and 6 high."
+      },
+      {
        "w": "$x = 1.73$ and $A = 20.8$",
        "r": "The maximum point gives the value of $x$ and the area, not the dimensions."
       },
@@ -3922,7 +4114,7 @@ window.UNITS.a1={
      "type": "frq",
      "level": "Basic",
      "title": "Under a line",
-     "stem": "A rectangle has one corner at the origin, two sides along the axes, and its opposite corner $(x, y)$ on the line $y = 10 - 2x$, with $0 < x < 5$.",
+     "stem": "A rectangle has one corner at the origin, two sides along the axes, and its opposite corner $(x, y)$ on the line $y = 10 - 2x$, with $0 < x < 5$.\n\n[[plot -1 7 -1 11 | line -2,10 | box 0 2 6 | pt 2,6 ne (x, y)]]",
      "parts": [
       {
        "label": "a",
@@ -3985,6 +4177,10 @@ window.UNITS.a1={
          "w": "Greatest area $12.5$",
          "r": "Read the $y$-coordinate of $(2.5, 12.5)$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 15 | fn 10x-2x^2 ; 0 5 | pt 2.5,12.5 n (2.5, 12.5) | xl x | yl area A(x)]]",
+         "c": ""
         }
        ],
        "ans": "$12.5$"
@@ -3997,7 +4193,7 @@ window.UNITS.a1={
      "type": "frq",
      "level": "On-level",
      "title": "Under a parabola",
-     "stem": "A rectangle has its base on the $x$-axis and its two upper corners on $y = 16 - x^2$. Its right side is at $x$, where $0 < x < 4$.",
+     "stem": "A rectangle has its base on the $x$-axis and its two upper corners on $y = 16 - x^2$. Its right side is at $x$, where $0 < x < 4$.\n\n[[plot -5 5 -2 18 | -1,0,16 | box -1.8 1.8 12.76 | pt 1.8,0 s x]]",
      "parts": [
       {
        "label": "a",
@@ -4049,6 +4245,10 @@ window.UNITS.a1={
         },
         {
          "n": "Keep $x$ unrounded until the end. Check: $4.6188 \\times 10.6667 = 49.267$."
+        },
+        {
+         "f": "[[plot 0 5 0 60 | fn 32x-2x^3 ; 0 4 | pt 2.309,49.27 n (2.31, 49.3) | xl x | yl area A(x)]]",
+         "c": ""
         }
        ],
        "ans": "$49.3$, with dimensions $4.62$ by $10.7$"
@@ -4100,6 +4300,10 @@ window.UNITS.a1={
          "w": "$y = 8(5.33333\\ldots) - (5.33333\\ldots)^2 = 14.2$ $(14.2222\\ldots)$, so $Q = (5.33, 14.2)$",
          "r": "Substitute the unrounded $x$ into the curve, not into the area.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 9 0 45 | fn 4x^2-0.5x^3 ; 0 8 | pt 4,32 se (4, 32) | pt 5.333,37.93 n (5.33, 37.9) | xl x | yl area A(x)]]",
+         "c": ""
         }
        ],
        "ans": "Area $37.9$, with $Q = (5.33, 14.2)$"
@@ -4147,7 +4351,7 @@ window.UNITS.a1={
      "id": "a1-p10-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "A farmer has $60$ m of fence for three sides of a rectangular pen. A wall is the fourth side. Each side next to the wall is $x$ m long. How long is the side opposite the wall?",
+     "stem": "A farmer has $60$ m of fence for three sides of a rectangular pen. A wall is the fourth side. Each side next to the wall is $x$ m long. How long is the side opposite the wall?\n\n[[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 ?]]",
      "opts": [
       {
        "t": "$60 - x$",
@@ -4171,6 +4375,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 60 − 2x]]",
+       "c": "The two sides next to the wall use 2x meters of the fence."
+      },
       {
        "w": "$x + x + L = 60$",
        "r": "The fence covers two sides of length $x$ and the opposite side, $L$. The wall needs no fence."
@@ -4210,6 +4418,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot 0 5 0 26 | fn -5x^2+20x+2 ; 0 4.098 | pt 0,2 ne (0, 2) | pt 2,22 n | xl time t (s) | yl height (m)]]",
+       "c": "At t = 0 the height is 2 m."
+      },
       {
        "w": "$h(0) = -5(0)^2 + 20(0) + 2 = 2$",
        "r": "The ball is thrown at $t = 0$, so substitute $t = 0$."
@@ -4340,6 +4552,10 @@ window.UNITS.a1={
          "w": "Greatest height $15.3$ $(15.3469\\ldots)$ m",
          "r": "The $y$-coordinate is the height.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 3.5 0 18 | fn -4.9x^2+12x+8 ; 0 2.99 | pt 0,8 se (0, 8) | pt 1.224,15.35 n (1.22, 15.3) | pt 2.99,0 ne 2.99 | xl time t (s) | yl height (m)]]",
+         "c": ""
         }
        ],
        "ans": "$15.3$ m, at $t = 1.22$ s"
@@ -4474,6 +4690,10 @@ window.UNITS.a1={
          "w": "Revenue $2560$ dollars",
          "r": "Read the $y$-coordinate.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 42 0 3000 | fn (12+0.5x)(200-5x) ; 0 40 | pt 8,2560 n (8, 2560) | xl number of increases n | yl revenue (dollars)]]",
+         "c": ""
         }
        ],
        "ans": "Price $16$ dollars, revenue $2560$ dollars"
@@ -4486,7 +4706,7 @@ window.UNITS.a1={
      "type": "frq",
      "level": "Advanced",
      "title": "A path around a pool",
-     "stem": "A rectangular pool is $12$ m by $8$ m. A path of the same width $x$ m goes all the way around it. The path uses $69$ m² of tile.",
+     "stem": "A rectangular pool is $12$ m by $8$ m. A path of the same width $x$ m goes all the way around it. The path uses $69$ m² of tile.\n\n[[geo auto 270 190 | poly 0,0 17,0 17,13 0,13 | part 2.7,2.7 14.3,2.7 14.3,10.3 2.7,10.3 | side 2.7,10.3 14.3,10.3 12 m | side 14.3,10.3 14.3,2.7 8 m | name 8.5,5.9 pool | seg 8.5,0 8.5,2.7 | tag 8.5,1.35 e x]]",
      "parts": [
       {
        "label": "a",
@@ -4873,6 +5093,10 @@ window.UNITS.a1={
          "w": "$y = 2x^2 - x + 5$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 5 -2 35 | fn 2x^2-x+5 | dots 0,5 1,6 2,11 3,20 4,33]]",
+         "c": "The curve goes through every point in the table."
         }
        ],
        "ans": "$y = 2x^2 - x + 5$"
@@ -4885,7 +5109,7 @@ window.UNITS.a1={
      "type": "frq",
      "level": "On-level",
      "title": "A matchstick pattern",
-     "stem": "The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The second differences stay constant.",
+     "stem": "The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The second differences stay constant.\n\n[[geo auto 380 150 | seg 1.2,0 0.7,-0.866 | seg 1.2,0 1.7,-0.866 | seg 0.7,-0.866 1.7,-0.866 | seg 3.4,0 2.9,-0.866 | seg 3.4,0 3.9,-0.866 | seg 2.9,-0.866 3.9,-0.866 | seg 2.9,-0.866 2.4,-1.732 | seg 2.9,-0.866 3.4,-1.732 | seg 3.9,-0.866 3.4,-1.732 | seg 3.9,-0.866 4.4,-1.732 | seg 2.4,-1.732 3.4,-1.732 | seg 3.4,-1.732 4.4,-1.732 | seg 6.6,0 6.1,-0.866 | seg 6.6,0 7.1,-0.866 | seg 6.1,-0.866 7.1,-0.866 | seg 6.1,-0.866 5.6,-1.732 | seg 6.1,-0.866 6.6,-1.732 | seg 7.1,-0.866 6.6,-1.732 | seg 7.1,-0.866 7.6,-1.732 | seg 5.6,-1.732 6.6,-1.732 | seg 5.6,-1.732 5.1,-2.598 | seg 5.6,-1.732 6.1,-2.598 | seg 6.6,-1.732 7.6,-1.732 | seg 6.6,-1.732 6.1,-2.598 | seg 6.6,-1.732 7.1,-2.598 | seg 7.6,-1.732 7.1,-2.598 | seg 7.6,-1.732 8.1,-2.598 | seg 5.1,-2.598 6.1,-2.598 | seg 6.1,-2.598 7.1,-2.598 | seg 7.1,-2.598 8.1,-2.598 | seg 10.8,0 10.3,-0.866 | seg 10.8,0 11.3,-0.866 | seg 10.3,-0.866 11.3,-0.866 | seg 10.3,-0.866 9.8,-1.732 | seg 10.3,-0.866 10.8,-1.732 | seg 11.3,-0.866 10.8,-1.732 | seg 11.3,-0.866 11.8,-1.732 | seg 9.8,-1.732 10.8,-1.732 | seg 9.8,-1.732 9.3,-2.598 | seg 9.8,-1.732 10.3,-2.598 | seg 10.8,-1.732 11.8,-1.732 | seg 10.8,-1.732 10.3,-2.598 | seg 10.8,-1.732 11.3,-2.598 | seg 11.8,-1.732 11.3,-2.598 | seg 11.8,-1.732 12.3,-2.598 | seg 9.3,-2.598 10.3,-2.598 | seg 9.3,-2.598 8.8,-3.464 | seg 9.3,-2.598 9.8,-3.464 | seg 10.3,-2.598 11.3,-2.598 | seg 10.3,-2.598 9.8,-3.464 | seg 10.3,-2.598 10.8,-3.464 | seg 11.3,-2.598 12.3,-2.598 | seg 11.3,-2.598 10.8,-3.464 | seg 11.3,-2.598 11.8,-3.464 | seg 12.3,-2.598 11.8,-3.464 | seg 12.3,-2.598 12.8,-3.464 | seg 8.8,-3.464 9.8,-3.464 | seg 9.8,-3.464 10.8,-3.464 | seg 10.8,-3.464 11.8,-3.464 | seg 11.8,-3.464 12.8,-3.464 | tag 1.2,-0.866 s figure 1 | tag 3.4,-1.732 s figure 2 | tag 6.6,-2.598 s figure 3 | tag 10.8,-3.464 s figure 4]]",
      "parts": [
       {
        "label": "a",
@@ -5054,6 +5278,10 @@ window.UNITS.a1={
          "w": "$y = 2x^3 - 2x^2 + 3x - 3$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 6 -20 230 | fn 2x^3-2x^2+3x-3 | dots 0,-3 1,0 2,11 3,42 4,105 5,212]]",
+         "c": "The curve goes through every point in the table."
         }
        ],
        "ans": "$y = 2x^3 - 2x^2 + 3x - 3$"
@@ -5144,6 +5372,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto 320 180 | poly 0,0 14,0 14,7 0,7 | part 1,1 9,1 9,6 1,6 | poly 2,1.7 6,1.7 6,4.4 2,4.4 | name 7,6.5 real | name 5,5.2 rational | name 4,3 integers | name 11.5,3.4 irrational]]",
+       "c": "Every integer is inside the set of rational numbers."
+      },
       {
        "w": "Natural $\\subset$ integer $\\subset$ rational $\\subset$ real",
        "r": "Each set is inside the next one."
@@ -5262,6 +5494,10 @@ window.UNITS.a1={
          "w": "$-3$, $0$ and $\\sqrt{49}$",
          "r": "Integers are the whole numbers and their negatives. $\\tfrac58$ is between $0$ and $1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[nl -4 8 1 | {-3} U {0} U {0.625} U {2.646} U {7}]]",
+         "c": "The real numbers in the list, from −3 to √49 = 7. The number 2i is not on the line."
         }
        ],
        "ans": "$-3$, $0$, $\\sqrt{49}$"
@@ -5478,6 +5714,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -2 9 -6 3 | grid | arr 0,0 7,-4 | pt 7,-4 e 7 − 4i | xl real part | yl imaginary part]]",
+       "c": "The real part is read along the horizontal axis and the imaginary part along the vertical axis."
+      },
+      {
        "w": "$z = a + bi$, where $a$ is the real part and $b$ is the imaginary part",
        "r": "Write the standard form."
       },
@@ -5560,6 +5800,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -2 2 -2 2 | grid | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | xl real part | yl imaginary part]]",
+       "c": "Each power of i moves one quarter turn: i, −1, −i, 1, and then it repeats."
+      },
+      {
        "w": "$i^1 = i$, $\\; i^2 = -1$, $\\; i^3 = -i$, $\\; i^4 = 1$",
        "r": "The powers of $i$ repeat every $4$."
       },
@@ -5629,6 +5873,10 @@ window.UNITS.a1={
          "w": "$(4 - 1) + (-3 + 5)i = 3 + 2i$",
          "r": "Add the real parts, then add the imaginary parts.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 6 -5 7 | grid | arr 0,0 4,-3 | arr 0,0 -1,5 | arr 0,0 3,2 | guide 4,-3 3,2 | guide -1,5 3,2 | pt 4,-3 e z | pt -1,5 n w | pt 3,2 e z + w | xl real part | yl imaginary part]]",
+         "c": "Adding works like putting the two arrows end to end."
         }
        ],
        "ans": "$3 + 2i$"
@@ -5899,6 +6147,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -6 3 -10 10 | grid | arr 0,0 -3,8 | arr 0,0 -3,-8 | pt -3,8 w −3 + 8i | pt -3,-8 w −3 − 8i | xl real part | yl imaginary part]]",
+       "c": "The conjugate is the reflection in the real axis."
+      },
+      {
        "w": "$z = a + bi$ has conjugate $\\overline{z} = a - bi$",
        "r": "Write the definition."
       },
@@ -5937,6 +6189,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 8 -14 2 | grid | seg 0,0 5,-12 cc | guide 0,0 5,0 | guide 5,0 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e 12 | pt 5,-12 w 5 − 12i | xl real part | yl imaginary part]]",
+       "c": "The modulus is the distance from 0, the hypotenuse of a triangle with legs 5 and 12."
+      },
       {
        "w": "$|a + bi| = \\sqrt{a^2 + b^2}$",
        "r": "Write the formula. It comes from the Pythagorean theorem."
@@ -6050,6 +6306,10 @@ window.UNITS.a1={
          "w": "$\\overline{z} = 6 + 2i$",
          "r": "The conjugate of $a + bi$ is $a - bi$, so change $-2i$ to $+2i$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -4 4 | grid | arr 0,0 6,-2 | arr 0,0 6,2 | pt 6,-2 s z | pt 6,2 n conjugate of z | xl real part | yl imaginary part]]",
+         "c": ""
         }
        ],
        "ans": "$6 + 2i$"
@@ -6237,6 +6497,10 @@ window.UNITS.a1={
          "w": "$|z| = \\sqrt{a^2 + b^2} = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$",
          "r": "Substitute into the modulus formula.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 5 -5 2 | grid | arr 0,0 3,-4 | pt 3,-4 e 3 − 4i | xl real part | yl imaginary part]]",
+         "c": "The distance from 0 is 5."
         }
        ],
        "ans": "$z = 3 - 4i$, $|z| = 5$"
@@ -6290,6 +6554,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 3 -2 20 | fn x^2+2x+10 | pt -1,9 s (−1, 9)]]",
+       "c": "The graph never meets the x-axis."
+      },
       {
        "w": "$\\Delta = b^2 - 4ac = 2^2 - 4(1)(10)$",
        "r": "Substitute $a = 1$, $b = 2$ and $c = 10$ into the discriminant."
@@ -6376,6 +6644,10 @@ window.UNITS.a1={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 7 -5 5 | grid | arr 0,0 4,-3 | arr 0,0 4,3 | pt 4,-3 e 4 − 3i | pt 4,3 e 4 + 3i | xl real part | yl imaginary part]]",
+       "c": "The roots are reflections of each other in the real axis."
+      },
       {
        "w": "$x = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{\\Delta}}{2a}$ with $\\Delta < 0$",
        "r": "The first part is real, and the second part is imaginary."
@@ -6499,6 +6771,10 @@ window.UNITS.a1={
          "w": "$x - 3 = \\pm 2i$, so $x = 3 \\pm 2i$",
          "r": "Take both square roots, with $\\sqrt{-4} = 2i$, then add $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -2 14 | fn x^2-6x+13 | pt 3,4 s (3, 4)]]",
+         "c": "The graph does not meet the x-axis, so there are no real solutions."
         }
        ],
        "ans": "$x = 3 \\pm 2i$"
@@ -6581,6 +6857,10 @@ window.UNITS.a1={
          "w": "The whole graph is above the $x$-axis",
          "r": "$a = 2$ is positive, so the parabola opens upward.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 3 -2 20 | fn 2x^2+4x+7 | pt -1,5 s (−1, 5)]]",
+         "c": ""
         }
        ],
        "ans": "It never meets the $x$-axis"
@@ -6619,6 +6899,10 @@ window.UNITS.a1={
          "w": "$x^2 = -5$ gives $x = \\pm\\sqrt{-5} = \\pm i\\sqrt5$",
          "r": "Do the same with the other value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 3 -14 14 | fn x^4+3x^2-10 | pt -1.414,0 nw −√2 | pt 1.414,0 ne √2]]",
+         "c": "The graph shows only the two real solutions."
         }
        ],
        "ans": "$x = \\pm\\sqrt2$ or $x = \\pm i\\sqrt5$"
@@ -6782,6 +7066,10 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "f": "[[plot -5 3 -2 14 | fn (x+1)^2+4 | va -1 | pt -1,4 se]]",
+       "c": "An example, y = (x + 1)² + 4. The axis of symmetry is x = −1."
+      },
+      {
        "w": "$x = \\dfrac{-b \\pm \\sqrt{\\Delta}}{2a} = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{\\Delta}}{2a}$",
        "r": "Split the quadratic formula. When $\\Delta < 0$, the second part is imaginary."
       },
@@ -6899,6 +7187,10 @@ window.UNITS.a1={
          "w": "$= x^2 - 2x + 1 + 9 = x^2 - 2x + 10$",
          "r": "Expand, with $-(3i)^2 = 9$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]]",
+         "c": ""
         }
        ],
        "ans": "$x^2 - 2x + 10$"
@@ -6973,6 +7265,10 @@ window.UNITS.a1={
          "w": "$y = 3(x + 2)^2 + 3 = 3x^2 + 12x + 15$",
          "r": "Expand the brackets and combine like terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 2 -2 20 | fn 3(x+2)^2+3 | pt -2,3 s (−2, 3) | pt 0,15 e (0, 15)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 3x^2 + 12x + 15$"
@@ -7011,6 +7307,10 @@ window.UNITS.a1={
          "w": "$y = 2(x - 3)^2 + 8$",
          "r": "Write the equation.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -2 24 | fn 2(x-3)^2+8 | pt 3,8 s (3, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 2(x - 3)^2 + 8$"
@@ -7029,6 +7329,10 @@ window.UNITS.a1={
          "w": "$-f(x) = 0$ exactly when $f(x) = 0$, so the roots stay $3 \\pm 2i$",
          "r": "Multiply both sides by $-1$. The solutions are the same.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -1 7 -24 24 | fd 2(x-3)^2+8 | fn -2(x-3)^2-8 | pt 3,-8 n (3, −8)]]",
+         "c": "The reflected graph does not meet the x-axis either."
         }
        ],
        "ans": "They stay $3 \\pm 2i$"
@@ -7047,6 +7351,10 @@ window.UNITS.a1={
          "w": "$2(x - 3)^2 = 0$, so $x = 3$",
          "r": "Solve for the new root. It is a repeated real root.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 7 -4 24 | fd 2(x-3)^2+8 | fn 2(x-3)^2 | pt 3,0 s (3, 0) | arr 3,7.6 3,0.9]]",
+         "c": ""
         }
        ],
        "ans": "Down $8$, with the root $x = 3$"
@@ -7088,6 +7396,10 @@ window.UNITS.a1={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 7 -6 12 | fn 0.8(x+1.2)(x-4.7)+5 | dash 0,5 | pt -1.2,5 sw −1.2 | pt 4.7,5 se 4.7]]",
+     "c": "An example. The graphs meet where f(x) = 5."
+    },
     {
      "w": "$y = f(x)$ and $y = 5$ meet, so $f(x) = 5$",
      "r": "At a meeting point both graphs have the same height."
@@ -7131,6 +7443,10 @@ window.UNITS.a1={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -2 5 -6 9 | fn x(x-3) | dash 2,-6 | pt 2,-2 e x = 2 | pt 3,0 se x = 3]]",
+     "c": "The graphs of y = x(x − 3) and y = 2(x − 3) meet twice."
+    },
     {
      "w": "$x(x - 3) - 2(x - 3) = 0$",
      "r": "Subtract $2(x - 3)$ from both sides. Do not divide by $x - 3$, because it could be $0$."
@@ -7179,6 +7495,10 @@ window.UNITS.a1={
    ],
    "sol": [
     {
+     "f": "[[plot -4 9 -15 12 | fn x^2-5x-6 | under x^2-5x-6 ; -4 -1 | under x^2-5x-6 ; 6 9 | pt -1,0 sw −1 | pt 6,0 se 6]]",
+     "c": ""
+    },
+    {
      "w": "Roots $x = -1$ and $x = 6$, so the factors are $(x + 1)(x - 6)$",
      "r": "Work backward from the ends of the solution."
     },
@@ -7226,6 +7546,10 @@ window.UNITS.a1={
    ],
    "sol": [
     {
+     "f": "[[plot -1 5 -12 2 | fn -4(x-2)^2-3 | grid | pt 2,-3 n (2, −3) | pt 3,-7 e (3, −7)]]",
+     "c": ""
+    },
+    {
      "w": "$y = a(x - 2)^2 - 3$",
      "r": "Use $y = a(x - h)^2 + k$ with the vertex $(2, -3)$."
     },
@@ -7272,6 +7596,10 @@ window.UNITS.a1={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot 0 10 -6 9 | fn (x-5)^2-4 | fd (x-5)^2+3 | pt 3,0 sw | pt 7,0 se]]",
+     "c": "The vertex must be below the x-axis. The solid graph has m = −4 and the dashed graph has m = 3."
+    },
     {
      "w": "$(x - 5)^2 + m = 0$, so $(x - 5)^2 = -m$",
      "r": "Subtract $m$ from both sides."
@@ -7507,6 +7835,10 @@ window.UNITS.a1={
    ],
    "sol": [
     {
+     "f": "[[plot 0 9 0 11 | fd -0.4(x-6)^2+9 | fn -0.4(x-6)^2+9 ; 2 4 | va 2 | va 4 | tag 2,0 ne p | tag 4,0 ne q | noxt | noyt]]",
+     "c": "Here the vertex is outside the domain, so the greatest value is at an endpoint."
+    },
+    {
      "w": "$x = -\\dfrac{b}{2a}$",
      "r": "Find the $x$-coordinate of the vertex."
     },
@@ -7563,6 +7895,10 @@ window.UNITS.a1={
        "w": "$x = \\dfrac{1.5 \\pm \\sqrt{7.05}}{0.8}$, so $x = -1.44$ or $x = 5.19$",
        "r": "Work out $2.25 + 4.8 = 7.05$, then evaluate both values.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 8 -6 9 | fn 0.4x^2-1.5x-3 | pt -1.443,0 sw −1.44 | pt 5.193,0 se 5.19]]",
+       "c": ""
       }
      ],
      "ans": "$x = -1.44$ or $x = 5.19$"
@@ -7602,6 +7938,10 @@ window.UNITS.a1={
        "w": "$x = 1.35$ or $x = 7.40$",
        "r": "Evaluate both values.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -3 10 -9 14 | fn 0.4x^2-1.5x-3 | dash 2,-7 | pt 1.35,-4.296 s x = 1.35 | pt 7.4,7.805 nw x = 7.40]]",
+       "c": ""
       }
      ],
      "ans": "$x = 1.35$ or $x = 7.40$"
@@ -7760,6 +8100,10 @@ window.UNITS.a1={
        "w": "$f(x) = 4(x - 3)^2 + 5$",
        "r": "Write $a(x - h)^2 + k$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 7 -2 22 | fn 4(x-3)^2+5 | pt 3,5 s (3, 5)]]",
+       "c": ""
       }
      ],
      "ans": "$4(x - 3)^2 + 5$"
@@ -7875,6 +8219,10 @@ window.UNITS.a1={
       },
       {
        "n": "Interval notation, $[-2, 5]$, is also accepted."
+      },
+      {
+       "f": "[[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]]",
+       "c": "The expression under the root is not negative between −2 and 5."
       }
      ],
      "ans": "$-2 \\le x \\le 5$"
@@ -7975,6 +8323,10 @@ window.UNITS.a1={
        "w": "Reflection in the $x$-axis",
        "r": "The minus sign is outside the function, so every output changes sign.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 5 -6 6 | grid | fd x^2-4 | fn -(x+1)^2+4]]",
+       "c": "The dashed graph is f and the solid graph is g."
       }
      ],
      "ans": "Left $1$, and a reflection in the $x$-axis"
@@ -8019,6 +8371,10 @@ window.UNITS.a1={
        "w": "$(x + 1)^2 = 4$, so $x + 1 = \\pm 2$ and $x = -3$ or $x = 1$",
        "r": "Set $g(x) = 0$ and solve.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -5 5 -6 6 | fn -(x+1)^2+4 | grid | pt -1,4 n (−1, 4) | pt -3,0 nw −3 | pt 1,0 ne 1]]",
+       "c": ""
       }
      ],
      "ans": "Vertex $(-1, 4)$, intercepts $x = -3$ and $x = 1$"
@@ -8082,6 +8438,10 @@ window.UNITS.a1={
        "w": "Greatest distance $4.5$",
        "r": "Read the $y$-coordinate of $(1.5, 4.5)$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 5 -6 8 | fn 5-x^2 | fn x^2-6x+5 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]",
+       "c": ""
       }
      ],
      "ans": "$4.5$"
@@ -8098,7 +8458,7 @@ window.UNITS.a1={
    "type": "frq",
    "level": "On-level",
    "title": "Largest rectangle",
-   "stem": "A rectangle has its base on the $x$-axis and its two upper corners on $y = 6 - 0.5x^2$.",
+   "stem": "A rectangle has its base on the $x$-axis and its two upper corners on $y = 6 - 0.5x^2$.\n\n[[plot -4.5 4.5 -1 8 | -0.5,0,6 | box -2.6 2.6 2.62 | pt 2.6,0 s x]]",
    "parts": [
     {
      "label": "",
@@ -8124,6 +8484,10 @@ window.UNITS.a1={
        "w": "Greatest area $16$, at $x = 2$",
        "r": "Read the maximum point $(2, 16)$. Check: $12(2) - 2^3 = 16$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 4 0 20 | fn 2x(6-0.5x^2) ; 0 3.464 | pt 2,16 n (2, 16) | xl x | yl area A(x)]]",
+       "c": ""
       }
      ],
      "ans": "$16$"
@@ -8140,7 +8504,7 @@ window.UNITS.a1={
    "type": "frq",
    "level": "On-level",
    "title": "Two trains",
-   "stem": "Two trains leave the same station at the same time. One travels north at $x$ km/h, and the other travels east $20$ km/h faster. After $2$ hours they are $200$ km apart.",
+   "stem": "Two trains leave the same station at the same time. One travels north at $x$ km/h, and the other travels east $20$ km/h faster. After $2$ hours they are $200$ km apart.\n\n[[geo auto 250 170 | poly 0,0 8,0 0,6 | rt 0,0 0,6 8,0 | side 8,0 0,0 2(x + 20) | side 0,6 8,0 200 km | side 0,0 0,6 2x | tag 0,0 sw station]]",
    "parts": [
     {
      "label": "a",
@@ -8226,7 +8590,7 @@ window.UNITS.a1={
    "type": "frq",
    "level": "On-level",
    "title": "Handshakes",
-   "stem": "In a group, each person shakes hands once with every other person. For $1, 2, 3, 4, 5$ people there are $0, 1, 3, 6, 10$ handshakes.",
+   "stem": "In a group, each person shakes hands once with every other person. For $1, 2, 3, 4, 5$ people there are $0, 1, 3, 6, 10$ handshakes.\n\n[[geo auto 170 160 | seg -1.763,-2.427 1.763,-2.427 | seg -1.763,-2.427 2.853,0.927 | seg -1.763,-2.427 0,3 | seg -1.763,-2.427 -2.853,0.927 | seg 1.763,-2.427 2.853,0.927 | seg 1.763,-2.427 0,3 | seg 1.763,-2.427 -2.853,0.927 | seg 2.853,0.927 0,3 | seg 2.853,0.927 -2.853,0.927 | seg 0,3 -2.853,0.927 | dot -1.763,-2.427 | dot 1.763,-2.427 | dot 2.853,0.927 | dot 0,3 | dot -2.853,0.927]]",
    "parts": [
     {
      "label": "a",
@@ -8399,6 +8763,10 @@ window.UNITS.a1={
        "w": "$zw = 4 + 2\\left(\\tfrac12\\right) = 5$",
        "r": "Substitute $k = \\tfrac12$ into the real part.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 7 -3 3 | grid | arr 0,0 5,0 | pt 5,0 n zw = 5 | xl real part | yl imaginary part]]",
+       "c": "A real number lies on the horizontal axis."
       }
      ],
      "ans": "$k = \\tfrac12$, $zw = 5$"
@@ -8436,6 +8804,10 @@ window.UNITS.a1={
        "w": "$z = \\tfrac65 + \\tfrac85 i$",
        "r": "Divide both parts by $25$ and simplify the fractions.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 4 -1 3 | grid | arr 0,0 1.2,1.6 | pt 1.2,1.6 e 6/5 + 8/5 i | xl real part | yl imaginary part]]",
+       "c": ""
       }
      ],
      "ans": "$\\tfrac65 + \\tfrac85 i$"
@@ -8538,6 +8910,10 @@ window.UNITS.a1={
        "w": "$x = \\tfrac15 \\pm \\tfrac25 i$",
        "r": "Add $\\tfrac15$ to both sides.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1.5 2 -1 6 | fn 5x^2-2x+1 | pt 0.2,0.8 s]]",
+       "c": "The graph does not meet the x-axis."
       }
      ],
      "ans": "$x = \\tfrac15 \\pm \\tfrac25 i$"
@@ -8585,6 +8961,10 @@ window.UNITS.a1={
        "w": "$y = -2x^2 + 20x - 58$",
        "r": "Multiply each term by $-2$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 10 -24 2 | fn -2(x-5)^2-8 | pt 5,-8 n (5, −8) | pt 3,-16 w (3, −16)]]",
+       "c": ""
       }
      ],
      "ans": "$y = -2x^2 + 20x - 58$"
@@ -8601,7 +8981,7 @@ window.UNITS.a1={
    "type": "frq",
    "level": "Multistage",
    "title": "A bridge arch",
-   "stem": "The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$ are in meters and the road is at $y = 0$.",
+   "stem": "The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$ are in meters and the road is at $y = 0$.\n\n[[plot 0 44 0 24 | fn -0.05(x-20)^2+20 ; 0 40 | xl x (m) | yl height y (m)]]",
    "parts": [
     {
      "label": "a",
@@ -8658,6 +9038,10 @@ window.UNITS.a1={
        "w": "$-10 \\le x - 20 \\le 10$, so $10 \\le x \\le 30$",
        "r": "A square is at most $100$ when the number is from $-10$ to $10$. Then add $20$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 44 0 24 | fn -0.05(x-20)^2+20 ; 0 40 | ha 15 | pt 10,15 nw 10 | pt 30,15 ne 30 | xl x (m) | yl height y (m)]]",
+       "c": ""
       }
      ],
      "ans": "$10 \\le x \\le 30$"
@@ -8695,6 +9079,10 @@ window.UNITS.a1={
       },
       {
        "n": "The two forms are equal, because $(2x - 20)^2 = 4(x - 10)^2$ and $-0.05 \\times 4 = -0.2$."
+      },
+      {
+       "f": "[[plot 0 44 0 24 | fd -0.05(x-20)^2+20 ; 0 40 | fn -0.2(x-10)^2+20 ; 0 20 | pt 10,20 n (10, 20) | xl x (m) | yl height y (m)]]",
+       "c": ""
       }
      ],
      "ans": "$y = -0.05(2x - 20)^2 + 20$, which is $y = -0.2(x - 10)^2 + 20$"
@@ -8841,6 +9229,10 @@ window.UNITS.a1={
        "w": "$c = 5$",
        "r": "Compare with $x^2 - 6x + c$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -1 7 -6 8 | fn x^2-6x+5 | pt 1,0 sw 1 | pt 5,0 se 5]]",
+       "c": "With c = 5 the solutions are 1 and 5, which differ by 4."
       }
      ],
      "ans": "$c = 5$"
@@ -8859,7 +9251,7 @@ window.UNITS.a1={
    "type": "frq",
    "level": "Multistage",
    "title": "A greenhouse",
-   "stem": "The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.",
+   "stem": "The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.\n\n[[plot -4 4 -1 10 | -1,0,9 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]",
    "parts": [
     {
      "label": "a",
@@ -8921,6 +9313,10 @@ window.UNITS.a1={
        "w": "Width $= 2 \\times 1.73205\\ldots = 3.46$ m",
        "r": "The maximum is at $x = 1.73205\\ldots$, which is half of the width.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 3.5 0 25 | fn 18x-2x^3 ; 0 3 | pt 1.732,20.78 n (1.73, 20.8) | xl x | yl area (m²)]]",
+       "c": ""
       }
      ],
      "ans": "$20.8$ m², with width $3.46$ m"
@@ -8944,6 +9340,10 @@ window.UNITS.a1={
        "w": "$d(0) = 8$ and $d(2) = -4 - 4 + 8 = 0$, so the greatest distance is $8$ m",
        "r": "Compare the endpoints.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 4 -1 10 | -1,0,9 | dash 2,1 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]",
+       "c": ""
       }
      ],
      "ans": "$8$ m, at $x = 0$"
@@ -9004,6 +9404,10 @@ window.UNITS.a1={
        "w": "$x = 2 \\pm 4i$, so $z = 2 + 4i$",
        "r": "Take both square roots, then choose the positive imaginary part.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 5 -5 5 | grid | arr 0,0 2,4 | arr 0,0 2,-4 | pt 2,4 e z = 2 + 4i | pt 2,-4 e 2 − 4i | xl real part | yl imaginary part]]",
+       "c": ""
       }
      ],
      "ans": "$z = 2 + 4i$"
@@ -9063,6 +9467,10 @@ window.UNITS.a1={
        "w": "$a = \\tfrac14$, so $y = \\tfrac14 x^2 - x + 5$",
        "r": "Divide by $20$, then multiply each term by $\\tfrac14$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -4 8 -1 16 | fn 0.25x^2-x+5 | pt 0,5 w (0, 5) | pt 2,4 s (2, 4)]]",
+       "c": ""
       }
      ],
      "ans": "$y = \\tfrac14 x^2 - x + 5$"

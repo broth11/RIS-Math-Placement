@@ -183,7 +183,7 @@ window.UNITS.f6={
       {
        "label": "a",
        "marks": 2,
-       "text": "A square garden has area $196$ m². Find the length of its fence.",
+       "text": "A square garden has area $196$ m². Find the length of its fence.\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 196 m²]]",
        "sol": [
         {
          "w": "Side $= \\sqrt{196} = 14$ m",
@@ -1120,7 +1120,7 @@ window.UNITS.f6={
      "type": "frq",
      "level": "Advanced",
      "title": "A cube",
-     "stem": "The side length of a cube with surface area $A$ is $s = \\left(\\dfrac{A}{6}\\right)^{1/2}$.",
+     "stem": "The side length of a cube with surface area $A$ is $s = \\left(\\dfrac{A}{6}\\right)^{1/2}$.\n\n[[solid box 5 5 5 | w s]]",
      "parts": [
       {
        "label": "a",
@@ -1212,6 +1212,10 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "f": "[[plot -3 4 -1 13 | fn 3*1.5^x | pt 0,3 se (0, 3)]]",
+       "c": "An example with a = 3: the graph crosses the y-axis at 3."
+      },
+      {
        "w": "$y(0) = a b^0 = a$",
        "r": "Put $x = 0$."
       }
@@ -1247,6 +1251,10 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 5 0 26 | dots 1,3 2,6 3,12 4,24 | fd 1.5*2^x]]",
+       "c": "Each value is twice the one before."
+      },
+      {
        "w": "Ratios $2, 2, 2$",
        "r": "Compare consecutive terms by dividing."
       }
@@ -1281,6 +1289,10 @@ window.UNITS.f6={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -2 3 -1 20 | fn 2*3^x | fd 6^x | pt 1,6 e (1, 6)]]",
+       "c": "The two graphs meet only at x = 1. The solid curve is 2 · 3ˣ."
+      },
       {
        "w": "$2 \\cdot 3^2 = 18 \\ne 36$",
        "r": "Test a value."
@@ -1322,6 +1334,10 @@ window.UNITS.f6={
          "w": "$3 \\cdot \\dfrac12 = \\dfrac32$",
          "r": "Use the negative exponent rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -3 5 -4 52 | fn 3*2^x | pt -1,1.5 nw (−1, 1.5) | pt 0,3 e (0, 3) | pt 4,48 w (4, 48)]]",
+         "c": ""
         }
        ],
        "ans": "$\\dfrac32$"
@@ -1355,6 +1371,10 @@ window.UNITS.f6={
          "w": "$y = 2.5$",
          "r": "Put $x = 5$ into the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 90 | fd 80*0.5^x | dots 0,80 1,40 2,20 3,10 | pt 5,2.5 ne (5, 2.5)]]",
+         "c": ""
         }
        ],
        "ans": "$y = 80(\\tfrac12)^x$, $2.5$"
@@ -1388,6 +1408,10 @@ window.UNITS.f6={
          "w": "$a = 4$",
          "r": "Put $b = 3$ into $ab = 12$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 4 0 120 | fn 4*3^x | pt 1,12 nw (1, 12) | pt 3,108 w (3, 108)]]",
+         "c": ""
         }
        ],
        "ans": "$a = 4$, $b = 3$"
@@ -1539,7 +1563,7 @@ window.UNITS.f6={
      "type": "frq",
      "level": "Basic",
      "title": "Read the model",
-     "stem": "The number of members is $M = 120(1.25)^t$ after $t$ years.",
+     "stem": "The number of members is $M = 120(1.25)^t$ after $t$ years.\n\n[[plot 0 6 0 500 | fn 120*1.25^x | xl years | yl members]]",
      "parts": [
       {
        "label": "a",
@@ -1601,6 +1625,10 @@ window.UNITS.f6={
          "w": "$9261$ baht",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 6 0 12000 | fn 8000*1.05^x | pt 0,8000 se (0, 8000) | pt 3,9261 se (3, 9261) | xl years | yl amount (baht)]]",
+         "c": ""
         }
        ],
        "ans": "$9261$ baht"
@@ -1647,6 +1675,10 @@ window.UNITS.f6={
          "w": "$t = 15$ hours",
          "r": "Match the exponents.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 18 0 2000 | fn 50*2^(x/3) | dots 0,50 3,100 6,200 9,400 12,800 | pt 15,1600 w (15, 1600) | xl hours | yl cells]]",
+         "c": ""
         }
        ],
        "ans": "$15$ hours"
@@ -1734,6 +1766,10 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 6 0 10 | fn 8*0.6^x | fd 2*1.3^x]]",
+       "c": "The solid curve has b = 0.6 and falls. The dashed curve has b = 1.3 and rises."
+      },
+      {
        "w": "Multiplying by a number below $1$ shrinks",
        "r": "Look at the base."
       }
@@ -1769,6 +1805,10 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "f": "[[plot 0 8 0 1000 | fn 900*0.5^x | dots 0,900 1,450 2,225 3,112.5 4,56.25]]",
+       "c": "The curve gets closer to the horizontal axis but never touches it."
+      },
+      {
        "w": "$900(0.5)^t > 0$",
        "r": "Each step keeps half."
       }
@@ -1780,7 +1820,7 @@ window.UNITS.f6={
      "type": "frq",
      "level": "Basic",
      "title": "Read the model",
-     "stem": "A phone's value is $V = 24000(0.8)^t$ baht.",
+     "stem": "A phone's value is $V = 24000(0.8)^t$ baht.\n\n[[plot 0 10 0 26000 | fn 24000*0.8^x | xl years | yl value (baht)]]",
      "parts": [
       {
        "label": "a",
@@ -1842,6 +1882,10 @@ window.UNITS.f6={
          "w": "$68.6$ mg",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 8 0 220 | fn 200*0.7^x | pt 0,200 ne (0, 200) | pt 3,68.6 ne (3, 68.6) | xl hours | yl amount (mg)]]",
+         "c": ""
         }
        ],
        "ans": "$68.6$ mg"
@@ -1893,6 +1937,10 @@ window.UNITS.f6={
          "w": "$d = 20$ days",
          "r": "Multiply by $5$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 25 0 100 | fn 96*0.5^(x/5) | dots 0,96 5,48 10,24 15,12 | pt 20,6 ne (20, 6) | xl days | yl mass (g)]]",
+         "c": ""
         }
        ],
        "ans": "$20$ days"
@@ -2089,6 +2137,10 @@ window.UNITS.f6={
          "w": "$a_7 = 2.5$",
          "r": "Put $n = 7$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 8 0 170 | dots 1,160 2,80 3,40 4,20 5,10 6,5 7,2.5 | xl n | yl term]]",
+         "c": "Each term is half of the one before."
         }
        ],
        "ans": "$a_n = 160(\\tfrac12)^{n-1}$, $2.5$"
@@ -2312,6 +2364,10 @@ window.UNITS.f6={
    ],
    "sol": [
     {
+     "f": "[[plot 0 8 0 100 | fn 90*0.7^x]]",
+     "c": "The graph of y = 90(0.7)ˣ falls quickly at first, then more slowly."
+    },
+    {
      "w": "Decay needs $0 < b < 1$",
      "r": "Read the base of the power."
     }
@@ -2362,6 +2418,10 @@ window.UNITS.f6={
        "w": "$2121.80$ baht",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 10 0 3000 | fn 2000*1.03^x | pt 2,2121.8 nw (2, 2121.80) | xl years | yl amount (baht)]]",
+       "c": ""
       }
      ],
      "ans": "$2121.80$ baht"
@@ -2379,7 +2439,7 @@ window.UNITS.f6={
    "type": "frq",
    "level": "Advanced",
    "title": "A bouncing ball",
-   "stem": "A ball is dropped from $6.4$ m. Each bounce reaches $\\dfrac34$ of the height before it.",
+   "stem": "A ball is dropped from $6.4$ m. Each bounce reaches $\\dfrac34$ of the height before it.\n\n[[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 m]]",
    "parts": [
     {
      "label": "a",
@@ -2395,6 +2455,10 @@ window.UNITS.f6={
        "w": "$4.8, 3.6, 2.7$",
        "r": "Multiply once more for the third.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 | pt 2,4.8 n 4.8 | pt 4,3.6 n 3.6 | pt 6,2.7 n 2.7]]",
+       "c": ""
       }
      ],
      "ans": "$4.8, 3.6, 2.7$ m"

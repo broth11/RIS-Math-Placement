@@ -570,7 +570,7 @@ window.UNITS.r4={
       {
        "label": "b",
        "marks": 3,
-       "text": "A triangle has the perimeter $9x^2 + x - 2$. Two sides are $4x^2 - 3$ and $2x^2 + 5x$. Find the third side.",
+       "text": "A triangle has the perimeter $9x^2 + x - 2$. Two sides are $4x^2 - 3$ and $2x^2 + 5x$. Find the third side.\n\n[[geo auto 260 180 | poly 0,0 10,0 5.924,7.06 | side 10,0 0,0 2x² + 5x | side 5.924,7.06 10,0 ? | side 0,0 5.924,7.06 4x² − 3]]",
        "sol": [
         {
          "w": "$(4x^2 - 3) + (2x^2 + 5x) = 6x^2 + 5x - 3$",
@@ -699,6 +699,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area x² −5x 2 | x 3 | x³ −5x² 2x ; 3x² −15x 6]]",
+       "c": "There are 2 × 3 = 6 parts."
+      },
+      {
        "w": "$2 \\times 3 = 6$",
        "r": "Multiply the number of terms in the first bracket by the number in the second."
       },
@@ -742,6 +746,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area x −2 | x 6 | x² −2x ; 6x −12]]",
+       "c": "The two middle parts are missing: −2x + 6x = 4x."
+      },
+      {
        "w": "$x \\cdot x - 2x + 6x - 12$",
        "r": "First, outer, inner, last."
       },
@@ -773,6 +781,10 @@ window.UNITS.r4={
          "w": "$-6x^2 + 21x$",
          "r": "A negative times a negative is positive.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 2x −7 | −3x | −6x² 21x]]",
+         "c": ""
         }
        ],
        "ans": "$-6x^2 + 21x$"
@@ -791,6 +803,10 @@ window.UNITS.r4={
          "w": "$x^2 + 4x - 45$",
          "r": "Combine the middle terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 9 | x −5 | x² 9x ; −5x −45]]",
+         "c": ""
         }
        ],
        "ans": "$x^2 + 4x - 45$"
@@ -819,6 +835,10 @@ window.UNITS.r4={
          "w": "$15x^2 - 14x - 8$",
          "r": "Combine the middle terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 3x −4 | 5x 2 | 15x² −20x ; 6x −8]]",
+         "c": ""
         }
        ],
        "ans": "$15x^2 - 14x - 8$"
@@ -842,6 +862,10 @@ window.UNITS.r4={
          "w": "$2x^3 + 7x^2 - 16x + 6$",
          "r": "Combine like terms.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x² 4x −6 | 2x −1 | 2x³ 8x² −12x ; −x² −4x 6]]",
+         "c": ""
         }
        ],
        "ans": "$2x^3 + 7x^2 - 16x + 6$"
@@ -887,7 +911,7 @@ window.UNITS.r4={
       {
        "label": "b",
        "marks": 3,
-       "text": "A photo is $2x$ cm by $(x + 5)$ cm. It has a border $3$ cm wide on all four sides. Find an expression for the area of the border.",
+       "text": "A photo is $2x$ cm by $(x + 5)$ cm. It has a border $3$ cm wide on all four sides. Find an expression for the area of the border.\n\n[[geo auto 250 180 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | side 2,2 10,2 2x | side 10,2 10,8 x + 5 | name 6,1 3 cm | name 6,5 photo]]",
        "sol": [
         {
          "w": "$(2x + 6)(x + 11)$ is the area of the photo with its border",
@@ -955,6 +979,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
+       "c": "The two middle parts add to 14x."
+      },
+      {
        "w": "$(a + b)^2 = a^2 + 2ab + b^2$",
        "r": "Use the square of a binomial with $a = x$ and $b = 7$."
       },
@@ -998,6 +1026,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area a b | a −b | a² ab ; −ab −b²]]",
+       "c": "The two middle parts add to 0."
+      },
+      {
        "w": "$a^2 - ab + ab - b^2$",
        "r": "Write all four products."
       },
@@ -1037,6 +1069,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area 4x −3 | 4x −3 | 16x² −12x ; −12x 9]]",
+       "c": ""
+      },
+      {
        "w": "$(a - b)^2 = a^2 - 2ab + b^2$",
        "r": "Write the pattern."
       },
@@ -1072,6 +1108,10 @@ window.UNITS.r4={
          "w": "$x^2 - 12x + 36$",
          "r": "Work out each term.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x −6 | x −6 | x² −6x ; −6x 36]]",
+         "c": ""
         }
        ],
        "ans": "$x^2 - 12x + 36$"
@@ -1090,6 +1130,10 @@ window.UNITS.r4={
          "w": "$x^2 - 121$",
          "r": "Work out $11^2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 11 | x −11 | x² 11x ; −11x −121]]",
+         "c": ""
         }
        ],
        "ans": "$x^2 - 121$"
@@ -1118,6 +1162,10 @@ window.UNITS.r4={
          "w": "$25x^2 + 40x + 16$",
          "r": "Square the $5$ as well as the $x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 5x 4 | 5x 4 | 25x² 20x ; 20x 16]]",
+         "c": ""
         }
        ],
        "ans": "$25x^2 + 40x + 16$"
@@ -1349,6 +1397,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area 2x 1 | 4x | 8x² 4x]]",
+       "c": "The second part has area 4x, so its width is 1."
+      },
+      {
        "w": "$8x^2 \\div 4x = 2x$ and $4x \\div 4x = 1$",
        "r": "Divide **each** term by the common factor."
       },
@@ -1427,6 +1479,10 @@ window.UNITS.r4={
          "w": "$5x(2x + 5)$",
          "r": "Divide each term by $5x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 2x 5 | 5x | 10x² 25x]]",
+         "c": ""
         }
        ],
        "ans": "$5x(2x + 5)$"
@@ -1531,7 +1587,7 @@ window.UNITS.r4={
       {
        "label": "b",
        "marks": 2,
-       "text": "The area of a rectangle is $14x^3 + 21x^2$. Its width is $7x^2$. Find its length.",
+       "text": "The area of a rectangle is $14x^3 + 21x^2$. Its width is $7x^2$. Find its length.\n\n[[geo auto 230 120 | poly 0,0 9,0 9,4.5 0,4.5 | side 9,0 0,0 length = ? | side 9,4.5 9,0 7x² | name 4.5,2.25 14x³ + 21x²]]",
        "sol": [
         {
          "w": "$14x^3 + 21x^2 = 7x^2(2x + 3)$",
@@ -1618,6 +1674,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area x −8 | x 5 | x² −8x ; 5x −40]]",
+       "c": "The middle parts add to −3x."
+      },
+      {
        "w": "Product $c = -40$, sum $b = -3$",
        "r": "Read $b$ and $c$ with their signs."
       },
@@ -1700,6 +1760,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area x 7 | x −2 | x² 7x ; −2x −14]]",
+       "c": "The middle parts add to +5x."
+      },
+      {
        "w": "$7 \\times (-2) = -14$ and $7 + (-2) = 5$",
        "r": "Check the sum as well as the product."
       },
@@ -1731,6 +1795,10 @@ window.UNITS.r4={
          "w": "$(x + 3)(x + 7)$",
          "r": "Put one number in each bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 7 | x 3 | x² 7x ; 3x 21]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 3)(x + 7)$"
@@ -1749,6 +1817,10 @@ window.UNITS.r4={
          "w": "$(x - 3)(x - 8)$",
          "r": "Put one number in each bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x −8 | x −3 | x² −8x ; −3x 24]]",
+         "c": ""
         }
        ],
        "ans": "$(x - 3)(x - 8)$"
@@ -1858,7 +1930,7 @@ window.UNITS.r4={
       {
        "label": "b",
        "marks": 3,
-       "text": "The area of a rectangle is $x^2 + 3x - 28$, where $x > 4$. Find possible side lengths and an expression for the perimeter.",
+       "text": "The area of a rectangle is $x^2 + 3x - 28$, where $x > 4$. Find possible side lengths and an expression for the perimeter.\n\n[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 ? | side 9,5 9,0 ? | name 4.5,2.5 x² + 3x − 28]]",
        "sol": [
         {
          "w": "$7 \\times (-4) = -28$ and $7 + (-4) = 3$",
@@ -1874,6 +1946,10 @@ window.UNITS.r4={
          "w": "$P = 2(x + 7) + 2(x - 4) = 4x + 6$",
          "r": "Add two of each side.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 x + 7 | side 9,5 9,0 x − 4]]",
+         "c": ""
         }
        ],
        "ans": "$x + 7$ and $x - 4$; perimeter $4x + 6$"
@@ -1988,6 +2064,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area x −8 | x −8 | x² −8x ; −8x 64]]",
+       "c": ""
+      },
+      {
        "w": "$x^2 = (x)^2$ and $64 = 8^2$",
        "r": "The first and last terms must be squares."
       },
@@ -2080,6 +2160,10 @@ window.UNITS.r4={
          "w": "$(x + 10)^2$",
          "r": "Use $a^2 + 2ab + b^2 = (a + b)^2$.",
          "m": "A1"
+        },
+        {
+         "f": "[[area x 10 | x 10 | x² 10x ; 10x 100]]",
+         "c": ""
         }
        ],
        "ans": "$(x + 10)^2$"
@@ -2291,6 +2375,10 @@ window.UNITS.r4={
      ],
      "sol": [
       {
+       "f": "[[area 3x 4 | 2x 1 | 6x² 8x ; 3x 4]]",
+       "c": "The middle parts are 8x and 3x, which add to 11x."
+      },
+      {
        "w": "$ac = 6 \\times 4 = 24$",
        "r": "Multiply the first and last coefficients."
       },
@@ -2337,6 +2425,10 @@ window.UNITS.r4={
       }
      ],
      "sol": [
+      {
+       "f": "[[area 2x 3 | x −5 | 2x² 3x ; −10x −15]]",
+       "c": "The middle parts add to −7x."
+      },
       {
        "w": "$2x \\cdot x = 2x^2$ and $3 \\times (-5) = -15$",
        "r": "All four choices give the right first and last terms."
@@ -2434,6 +2526,10 @@ window.UNITS.r4={
          "w": "$(2x + 1)(x + 4)$",
          "r": "Write the answer.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 2x 1 | x 4 | 2x² x ; 8x 4]]",
+         "c": ""
         }
        ],
        "ans": "$(2x + 1)(x + 4)$"
@@ -2457,6 +2553,10 @@ window.UNITS.r4={
          "w": "$(3x - 4)(x - 2)$",
          "r": "Take out the common bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 3x −4 | x −2 | 3x² −4x ; −6x 8]]",
+         "c": ""
         }
        ],
        "ans": "$(3x - 4)(x - 2)$"
@@ -2490,6 +2590,10 @@ window.UNITS.r4={
          "w": "$(3x + 4)(2x - 3)$",
          "r": "Take out the common bracket.",
          "m": "A1"
+        },
+        {
+         "f": "[[area 3x 4 | 2x −3 | 6x² 8x ; −9x −12]]",
+         "c": ""
         }
        ],
        "ans": "$(3x + 4)(2x - 3)$"
@@ -2558,7 +2662,7 @@ window.UNITS.r4={
       {
        "label": "b",
        "marks": 3,
-       "text": "The area of a rectangle is $6x^2 + 19x + 10$. Find expressions for the sides, then find the area and perimeter when $x = 2$.",
+       "text": "The area of a rectangle is $6x^2 + 19x + 10$. Find expressions for the sides, then find the area and perimeter when $x = 2$.\n\n[[geo auto 220 130 | poly 0,0 9,0 9,5.5 0,5.5 | side 9,0 0,0 ? | side 9,5.5 9,0 ? | name 4.5,2.75 6x² + 19x + 10]]",
        "sol": [
         {
          "w": "$6 \\times 10 = 60$; $\\; 15 \\times 4 = 60$ and $15 + 4 = 19$, so $(3x + 2)(2x + 5)$",
@@ -2569,6 +2673,10 @@ window.UNITS.r4={
          "w": "Sides $8$ and $9$: area $72$ and perimeter $34$",
          "r": "Substitute $x = 2$. Check: $6(4) + 38 + 10 = 72$.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 220 130 | poly 0,0 9,0 9,5.5 0,5.5 | side 9,0 0,0 2x + 5 | side 9,5.5 9,0 3x + 2]]",
+         "c": ""
         }
        ],
        "ans": "$3x + 2$ and $2x + 5$; area $72$, perimeter $34$"
@@ -2621,6 +2729,10 @@ window.UNITS.r4={
       }
      ],
      "sol": [
+      {
+       "f": "[[area x 4 | x² 3 | x³ 4x² ; 3x 12]]",
+       "c": "Each row has the common factor x + 4."
+      },
       {
        "w": "$x^2(x + 4) + 3(x + 4)$",
        "r": "Take the GCF out of each pair."
@@ -3357,6 +3469,10 @@ window.UNITS.r4={
    ],
    "sol": [
     {
+     "f": "[[area 3x 2 | x −4 | 3x² 2x ; −12x −8]]",
+     "c": "The middle parts add to −10x."
+    },
+    {
      "w": "$x \\cdot 2 = 2x$ and $-4 \\cdot 3x = -12x$",
      "r": "Only the outer and inner products contain $x$."
     },
@@ -3399,6 +3515,10 @@ window.UNITS.r4={
     }
    ],
    "sol": [
+    {
+     "f": "[[area x −10 | x 10 | x² −10x ; 10x −100]]",
+     "c": ""
+    },
     {
      "w": "$a^2 - b^2 = (a + b)(a - b)$",
      "r": "Use the pattern with $a = x$ and $b = 10$."
@@ -3529,6 +3649,10 @@ window.UNITS.r4={
     }
    ],
    "sol": [
+    {
+     "f": "[[area x −9 | x −9 | x² −9x ; −9x 81]]",
+     "c": ""
+    },
     {
      "w": "$81 = 9^2$ and $2(x)(9) = 18x$",
      "r": "Check the last term and the middle term."
@@ -3683,6 +3807,10 @@ window.UNITS.r4={
        "w": "$8x^2 + 34x - 9$",
        "r": "Combine the middle terms.",
        "m": "A1"
+      },
+      {
+       "f": "[[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]",
+       "c": ""
       }
      ],
      "ans": "$8x^2 + 34x - 9$"
@@ -3706,6 +3834,10 @@ window.UNITS.r4={
        "w": "$x^3 - 5x^2 + 11x - 15$",
        "r": "Combine like terms.",
        "m": "A1"
+      },
+      {
+       "f": "[[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]",
+       "c": ""
       }
      ],
      "ans": "$x^3 - 5x^2 + 11x - 15$"
@@ -3738,6 +3870,10 @@ window.UNITS.r4={
        "w": "$9x^2 - 48x + 64$",
        "r": "Work out each term.",
        "m": "A1"
+      },
+      {
+       "f": "[[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]",
+       "c": ""
       }
      ],
      "ans": "$9x^2 - 48x + 64$"
@@ -3948,6 +4084,10 @@ window.UNITS.r4={
        "w": "$(5x + 2)(x - 3)$",
        "r": "Take out the common bracket.",
        "m": "A1"
+      },
+      {
+       "f": "[[area 5x 2 | x −3 | 5x² 2x ; −15x −6]]",
+       "c": ""
       }
      ],
      "ans": "$(5x + 2)(x - 3)$"
@@ -4061,7 +4201,7 @@ window.UNITS.r4={
    "type": "frq",
    "level": "Multistage",
    "title": "A folded box",
-   "stem": "A sheet of card is $(4x + 10)$ cm by $(3x + 8)$ cm. A square with sides of $x$ cm is cut from each corner, and the sides are folded up to make an open box.",
+   "stem": "A sheet of card is $(4x + 10)$ cm by $(3x + 8)$ cm. A square with sides of $x$ cm is cut from each corner, and the sides are folded up to make an open box.\n\n[[geo auto 290 210 | poly 2,0 10,0 10,2 12,2 12,7.5 10,7.5 10,9.5 2,9.5 2,7.5 0,7.5 0,2 2,2 | dash 2,2 10,2 | dash 10,2 10,7.5 | dash 10,7.5 2,7.5 | dash 2,7.5 2,2 | dash 0,0 2,0 | dash 0,0 0,2 | dash 10,9.5 12,9.5 | dash 12,9.5 12,7.5 | dash 10,0 12,0 | dash 12,0 12,2 | dash 0,9.5 2,9.5 | dash 0,9.5 0,7.5 | side 12,-1.14 0,-1.14 4x + 10 | dim 0,-1.14 12,-1.14 | side 12.96,9.5 12.96,0 3x + 8 | dim 12.96,0 12.96,9.5 | side 0,7.5 0,9.5 x]]",
    "parts": [
     {
      "label": "a",
@@ -4077,6 +4217,10 @@ window.UNITS.r4={
        "w": "Width: $3x + 8 - 2x = x + 8$",
        "r": "Do the same with the other side.",
        "m": "A1"
+      },
+      {
+       "f": "[[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]]",
+       "c": "The open box after folding."
       }
      ],
      "ans": "$2x + 10$ and $x + 8$"

@@ -11,6 +11,9 @@ $\sqrt[3]{-64}$ equals
 ?? (-4)**3==-64
 @@frq 1,2 | On-level | A square garden
 A square garden has area $90$ m².
+
+[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 90 m²]]
+
 (a) [2] Estimate its side to the nearest tenth.
 >> $9.4^2 = 88.36$ and $9.5^2 = 90.25$ || Test tenths on both sides. || M1
 >> $9.5$ m || $90$ is closer to $90.25$. || A1

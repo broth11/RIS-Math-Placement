@@ -43,6 +43,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 adjacent | side 8,6 8,0 opposite | side 0,0 8,6 hypotenuse | ang 0,0 8,6 8,0 θ]]",
+       "c": ""
+      },
+      {
        "w": "Right angle $\\to$ opposite side is the hypotenuse",
        "r": "Identify it first."
       }
@@ -53,7 +57,7 @@ window.UNITS.t4={
      "id": "t4-p1-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "Which ratio is $\\tan\\theta$?",
+     "stem": "Which ratio is $\\tan\\theta$?\n\n[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | ang 0,0 8,6 8,0 θ]]",
      "opts": [
       {
        "t": "$\\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
@@ -77,6 +81,10 @@ window.UNITS.t4={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 adjacent | side 8,6 8,0 opposite | side 0,0 8,6 hypotenuse | ang 0,0 8,6 8,0 θ]]",
+       "c": ""
+      },
       {
        "w": "SOH CAH TOA",
        "r": "Tangent uses the two legs."
@@ -113,6 +121,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 4 | side 8,6 8,0 3 | side 0,0 8,6 5 | ang 0,0 8,6 8,0 θ]]",
+       "c": "sin θ = 3/5 fits a 3, 4, 5 triangle."
+      },
+      {
        "w": "$\\sqrt{5^2 - 3^2} = 4$",
        "r": "Pythagoras for the adjacent side."
       }
@@ -124,7 +136,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "Write the ratios",
-     "stem": "The triangle has a right angle at $C$, with $BC = 7$, $AC = 24$ and $AB = 25$.\n\n[[geo -4 30 -4 11 | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | name -1.6,0 A | name 25.4,7.8 B | name 25.6,-1 C | name 12,-2.4 24 | name 26,3 7 | name 10,5 25]]",
+     "stem": "The triangle has a right angle at $C$, with $BC = 7$, $AC = 24$ and $AB = 25$.\n\n[[geo auto 320 150 | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25 | tag 0,0 w A | tag 24,7 ne B | tag 24,0 se C]]",
      "parts": [
       {
        "label": "a",
@@ -170,7 +182,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "A missing side first",
-     "stem": "A right triangle has legs $8$ and $15$. Angle $\\theta$ is opposite the leg of length $8$.",
+     "stem": "A right triangle has legs $8$ and $15$. Angle $\\theta$ is opposite the leg of length $8$.\n\n[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | ang 0,0 15,8 15,0 θ]]",
      "parts": [
       {
        "label": "a",
@@ -191,6 +203,10 @@ window.UNITS.t4={
          "w": "$\\tan\\theta = \\dfrac{8}{15}$",
          "r": "Use the two legs.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 15 | side 15,8 15,0 8 | side 0,0 15,8 17 | ang 0,0 15,8 15,0 θ]]",
+         "c": ""
         }
        ],
        "ans": "$\\dfrac{8}{17}$, $\\dfrac{15}{17}$, $\\dfrac{8}{15}$"
@@ -210,6 +226,10 @@ window.UNITS.t4={
        "marks": 3,
        "text": "Find $\\sin\\theta$ and $\\tan\\theta$ exactly.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 4,0 4,4.472 | rt 4,0 0,0 4,4.472 | side 4,0 0,0 2 | side 4,4.472 4,0 √5 | side 0,0 4,4.472 3 | ang 0,0 4,4.472 4,0 θ]]",
+         "c": "Draw a right triangle with adjacent side 2 and hypotenuse 3. The opposite side is √(3² − 2²) = √5."
+        },
         {
          "w": "Adjacent $2$, hypotenuse $3$, opposite $\\sqrt{9 - 4} = \\sqrt5$",
          "r": "Draw a triangle and use Pythagoras.",
@@ -269,7 +289,7 @@ window.UNITS.t4={
      "id": "t4-p2-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "You know an angle and the hypotenuse and want the opposite side. Which ratio?",
+     "stem": "You know an angle and the hypotenuse and want the opposite side. Which ratio?\n\n[[geo auto | poly 0,0 8,0 8,5.6 | rt 8,0 0,0 8,5.6 | side 8,5.6 8,0 ? | side 0,0 8,5.6 known | ang 0,0 8,5.6 8,0 known]]",
      "opts": [
       {
        "t": "Sine",
@@ -304,7 +324,7 @@ window.UNITS.t4={
      "id": "t4-p2-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "$\\tan 40^\\circ = \\dfrac{7}{x}$. What is $x$?",
+     "stem": "$\\tan 40^\\circ = \\dfrac{7}{x}$. What is $x$?\n\n[[geo auto | poly 0,0 8.34,0 8.34,7 | rt 8.34,0 0,0 8.34,7 | side 8.34,0 0,0 x | side 8.34,7 8.34,0 7 | ang 0,0 8.34,7 8.34,0 40°]]",
      "opts": [
       {
        "t": "$7 - \\tan 40^\\circ$",
@@ -375,7 +395,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "Sine",
-     "stem": "In a right triangle the hypotenuse is $14$ cm and one acute angle is $32^\\circ$.",
+     "stem": "In a right triangle the hypotenuse is $14$ cm and one acute angle is $32^\\circ$.\n\n[[geo auto | poly 0,0 11.873,0 11.873,7.419 | rt 11.873,0 0,0 11.873,7.419 | side 11.873,7.419 11.873,0 x | side 0,0 11.873,7.419 14 cm | ang 0,0 11.873,7.419 11.873,0 32°]]",
      "parts": [
       {
        "label": "a",
@@ -408,7 +428,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "Unknown at the bottom",
-     "stem": "In the triangle, the side opposite the $38^\\circ$ angle is $9$ m.",
+     "stem": "In the triangle, the side opposite the $38^\\circ$ angle is $9$ m.\n\n[[geo auto | poly 0,0 11.519,0 11.519,9 | rt 11.519,0 0,0 11.519,9 | side 11.519,9 11.519,0 9 m | ang 0,0 11.519,9 11.519,0 38°]]",
      "parts": [
       {
        "label": "a",
@@ -452,6 +472,10 @@ window.UNITS.t4={
          "w": "$a = 11.5$ m",
          "r": "Work this out with the calculator in degree mode.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 11.519,0 11.519,9 | rt 11.519,0 0,0 11.519,9 | side 11.519,0 0,0 11.5 m | side 11.519,9 11.519,0 9 m | side 0,0 11.519,9 14.6 m | ang 0,0 11.519,9 11.519,0 38°]]",
+         "c": ""
         }
        ],
        "ans": "$11.5$ m"
@@ -464,7 +488,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "A shared height",
-     "stem": "A right triangle $ABC$ has the right angle at $B$, $AB = 12$ cm and $\\angle A = 55^\\circ$. $D$ is on $BC$ with $\\angle BAD = 30^\\circ$.\n\n[[geo -3 17 -3 19 | poly 0,0 12,0 12,17.14 | seg 0,0 12,6.93 | rt 12,0 0,0 12,17.14 | name -1,0 A | name 13,-0.8 B | name 13,17.5 C | name 13,7 D | name 6,-1.5 12]]",
+     "stem": "A right triangle $ABC$ has the right angle at $B$, $AB = 12$ cm and $\\angle A = 55^\\circ$. $D$ is on $BC$ with $\\angle BAD = 30^\\circ$.\n\n[[geo auto 260 260 | poly 0,0 12,0 12,17.14 | seg 0,0 12,6.93 | rt 12,0 0,0 12,17.14 | ang 0,0 12,0 12,6.93 30° | side 12,0 0,0 12 cm | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]]",
      "parts": [
       {
        "label": "a",
@@ -485,6 +509,10 @@ window.UNITS.t4={
          "w": "$CD = BC - BD = 10.2$ cm",
          "r": "Subtract the lengths.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 240 260 | poly 0,0 12,0 12,17.138 | seg 0,0 12,6.928 | part 0,0 12,6.928 12,17.138 | rt 12,0 0,0 12,17 | ang 0,0 12,0 12,6.928 30° | side 12,0 0,0 12 cm | side 12,6.928 12,0 6.93 | side 12,17.138 12,6.928 10.2 | tag 0,0 w A | tag 12,0 se B | tag 12,17.14 ne C | tag 12,6.93 e D]]",
+         "c": "CD is the difference BC − BD."
         }
        ],
        "ans": "$10.2$ cm"
@@ -547,7 +575,7 @@ window.UNITS.t4={
      "id": "t4-p3-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "In a right triangle, adjacent $= 5$, hypotenuse $= 8$. Which finds $\\theta$?",
+     "stem": "In a right triangle, adjacent $= 5$, hypotenuse $= 8$. Which finds $\\theta$?\n\n[[geo auto | poly 0,0 5,0 5,6.245 | rt 5,0 0,0 5,6.245 | side 5,0 0,0 5 | side 0,0 5,6.245 8 | ang 0,0 5,6.245 5,0 θ]]",
      "opts": [
       {
        "t": "$\\sin^{-1}\\left(\\dfrac58\\right)$",
@@ -618,7 +646,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "One angle",
-     "stem": "A right triangle has a hypotenuse of $17$ and one leg of $7$.",
+     "stem": "A right triangle has a hypotenuse of $17$ and one leg of $7$.\n\n[[geo auto | poly 0,0 7,0 7,15.492 | rt 7,0 0,0 7,15.492 | side 7,0 0,0 7 | side 0,0 7,15.492 17 | ang 0,0 7,15.492 7,0 B]]",
      "parts": [
       {
        "label": "a",
@@ -651,7 +679,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "Solve the triangle",
-     "stem": "A right triangle has legs $9$ and $16$.",
+     "stem": "A right triangle has legs $9$ and $16$.\n\n[[geo auto | poly 0,0 16,0 16,9 | rt 16,0 0,0 16,9 | side 16,0 0,0 16 | side 16,9 16,0 9]]",
      "parts": [
       {
        "label": "a",
@@ -672,6 +700,10 @@ window.UNITS.t4={
          "w": "The other angle is $90 - 29.4 = 60.6^\\circ$",
          "r": "Angles in a triangle.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 16,0 16,9 | rt 16,0 0,0 16,9 | side 16,0 0,0 16 | side 16,9 16,0 9 | side 0,0 16,9 18.4 | ang 0,0 16,9 16,0 29.4° | ang 16,9 16,0 0,0 60.6°]]",
+         "c": ""
         }
        ],
        "ans": "$18.4$, $29.4^\\circ$, $60.6^\\circ$"
@@ -684,7 +716,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "A ladder",
-     "stem": "A ladder $5.2$ m long leans on a vertical wall. Its top is $4.6$ m above the ground.",
+     "stem": "A ladder $5.2$ m long leans on a vertical wall. Its top is $4.6$ m above the ground.\n\n[[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]",
      "parts": [
       {
        "label": "a",
@@ -718,6 +750,10 @@ window.UNITS.t4={
          "w": "$27.8^\\circ$",
          "r": "Subtract.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 2.425,0 2.425,4.6 | rt 2.425,0 0,0 2.425,4.6 | side 2.425,0 0,0 2.42 m | side 2.425,4.6 2.425,0 4.6 m | side 0,0 2.425,4.6 5.2 m | ang 0,0 2.425,4.6 2.425,0 62.2° | ang 2.425,4.6 2.425,0 0,0 27.8° | seg 2.43,0 2.43,5.2 | seg -1,0 3.4,0]]",
+         "c": ""
         }
        ],
        "ans": "$27.8^\\circ$"
@@ -770,6 +806,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,0 8,0 4,7 | dash 4,7 4,0 | rt 4,0 4,7 8,0 | tick 0,0 4,7 | tick 8,0 4,7 | tick 0,0 4,0 2 | tick 4,0 8,0 2]]",
+       "c": "The altitude gives two congruent right triangles."
+      },
+      {
        "w": "The altitude bisects the base and the top angle",
        "r": "Two right triangles."
       }
@@ -805,6 +845,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,-6 8,0 0,6 -8,0 | seg -8,0 8,0 | seg 0,-6 0,6 | rt 0,0 8,0 0,6 | tick -8,0 0,0 2 | tick 0,0 8,0 2 | tick 0,0 0,6 | tick 0,-6 0,0]]",
+       "c": "Equal marks show equal halves."
+      },
+      {
        "w": "Perpendicular bisectors",
        "r": "Use half diagonals."
       }
@@ -815,7 +859,7 @@ window.UNITS.t4={
      "id": "t4-p4-m3",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "What is the central angle of each triangle in a regular hexagon?",
+     "stem": "What is the central angle of each triangle in a regular hexagon?\n\n[[geo auto | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash 0,0 -2.5,-4.33 | dash 0,0 2.5,-4.33 | dash 0,0 5,0 | dash 0,0 2.5,4.33 | dash 0,0 -2.5,4.33 | dash 0,0 -5,0 | ang 0,0 -2.5,-4.33 2.5,-4.33 ?]]",
      "opts": [
       {
        "t": "$45^\\circ$",
@@ -851,13 +895,17 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "Isosceles area",
-     "stem": "An isosceles triangle has equal sides $10$ cm and base $12$ cm.",
+     "stem": "An isosceles triangle has equal sides $10$ cm and base $12$ cm.\n\n[[geo auto | poly 0,0 12,0 6,8 | side 12,0 0,0 12 cm | side 6,8 12,0 10 cm | side 0,0 6,8 10 cm]]",
      "parts": [
       {
        "label": "a",
        "marks": 4,
        "text": "Find its height, area and base angle.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 12,0 6,8 | side 6,8 12,0 10 cm | side 0,0 6,8 10 cm | dash 6,8 6,0 | rt 6,0 6,8 12,0 | side 6,0 0,0 6 cm | side 12,0 6,0 6 cm | side 6,0 6,8 h]]",
+         "c": "The height cuts the base into two equal parts of 6 cm."
+        },
         {
          "w": "Half base $6$, height $\\sqrt{10^2 - 6^2} = 8$ cm",
          "r": "Draw the altitude.",
@@ -884,13 +932,17 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "A regular pentagon",
-     "stem": "A regular pentagon has sides of length $8$ cm.",
+     "stem": "A regular pentagon has sides of length $8$ cm.\n\n[[geo auto | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | side 2.939,-4.045 -2.939,-4.045 8 cm]]",
      "parts": [
       {
        "label": "a",
        "marks": 5,
        "text": "Find the area.",
        "sol": [
+        {
+         "f": "[[geo auto 260 260 | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | part 0,0 -2.939,-4.045 2.939,-4.045 | dash 0,0 -2.939,-4.045 | dash 0,0 2.939,-4.045 | dash 0,0 4.755,1.545 | dash 0,0 0,5 | dash 0,0 -4.755,1.545 | seg 0,0 0,-4.045 | rt 0,-4.045 0,0 2.939,-4.045 | side 2.939,-4.045 0,-4.045 4 cm | ang 0,0 0,-4.045 2.939,-4.045 36°]]",
+         "c": "Five equal triangles meet at the center. Half of each central angle is 72° ÷ 2 = 36°."
+        },
         {
          "w": "Central angle $360 \\div 5 = 72^\\circ$, half is $36^\\circ$",
          "r": "Split into triangles.",
@@ -922,13 +974,17 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "A chord",
-     "stem": "A circle has radius $9$ cm. A chord subtends an angle of $104^\\circ$ at the centre.",
+     "stem": "A circle has radius $9$ cm. A chord subtends an angle of $104^\\circ$ at the centre.\n\n[[geo auto | circ 0,0 9 | seg 0,0 -7.092,-5.541 | seg 0,0 7.092,-5.541 | seg -7.092,-5.541 7.092,-5.541 | ang 0,0 -7.092,-5.541 7.092,-5.541 104° | side -7.092,-5.541 0,0 9 cm | dot 0,0]]",
      "parts": [
       {
        "label": "a",
        "marks": 3,
        "text": "Find the chord length.",
        "sol": [
+        {
+         "f": "[[geo auto | circ 0,0 9 | seg 0,0 -7.092,-5.541 | seg 0,0 7.092,-5.541 | seg -7.092,-5.541 7.092,-5.541 | dash 0,0 0,-5.541 | rt 0,-5.541 0,0 7.092,-5.541 | ang 0,0 0,-5.541 7.092,-5.541 52° | side -7.092,-5.541 0,0 9 cm | dot 0,0]]",
+         "c": "The perpendicular from the center halves the angle and the chord."
+        },
         {
          "w": "Half angle $52^\\circ$, half chord $9\\sin 52^\\circ$",
          "r": "Bisect the angle.",
@@ -1013,6 +1069,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto 300 170 | dash 0,5 10,5 | seg 0,5 10,0 | seg 0,0 0,5 | seg 0,0 11,0 | ang 0,5 10,5 10,0 depression | dot 10,0 | tag 5,5 n horizontal]]",
+       "c": ""
+      },
+      {
        "w": "Start from a horizontal line at the observer",
        "r": "Then turn downward."
       }
@@ -1023,7 +1083,7 @@ window.UNITS.t4={
      "id": "t4-p5-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "From a cliff, the depression to a boat is $20^\\circ$. What is the angle of elevation from the boat to the cliff top?",
+     "stem": "From a cliff, the depression to a boat is $20^\\circ$. What is the angle of elevation from the boat to the cliff top?\n\n[[geo auto 300 150 | seg 0,0 0,5 | seg 0,0 14,0 | seg 0,5 13.74,0 | dash 0,5 9,5 | ang 0,5 9,5 13.74,0 20° | dot 13.74,0 | tag 13.74,0 s boat | tag 0,5 nw cliff top]]",
      "opts": [
       {
        "t": "$20^\\circ$",
@@ -1048,6 +1108,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto 300 150 | seg 0,0 0,5 | seg 0,0 14,0 | seg 0,5 13.74,0 | dash 0,5 9,5 | ang 0,5 9,5 13.74,0 20° | ang 13.74,0 0,5 0,0 20°]]",
+       "c": "The horizontal lines are parallel, so the two angles are alternate angles."
+      },
+      {
        "w": "Alternate angles are equal",
        "r": "The horizontals are parallel."
       }
@@ -1058,7 +1122,7 @@ window.UNITS.t4={
      "id": "t4-p5-m3",
      "type": "mcq",
      "kind": "First step",
-     "stem": "A tree casts a $15$ m shadow and the sun's elevation is $50^\\circ$. Which gives the height?",
+     "stem": "A tree casts a $15$ m shadow and the sun's elevation is $50^\\circ$. Which gives the height?\n\n[[geo auto | poly 0,0 15,0 15,17.876 | rt 15,0 0,0 15,17.876 | side 15,0 0,0 15 m | ang 0,0 15,17.876 15,0 50° | bold 15,0 15,17.88]]",
      "opts": [
       {
        "t": "$15\\tan 50^\\circ$",
@@ -1094,7 +1158,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "A tower",
-     "stem": "From a point $40$ m from the base of a tower, the angle of elevation of the top is $52^\\circ$.",
+     "stem": "From a point $40$ m from the base of a tower, the angle of elevation of the top is $52^\\circ$.\n\n[[geo auto | poly 0,0 40,0 40,51.198 | rt 40,0 0,0 40,51.198 | side 40,0 0,0 40 m | side 40,51.198 40,0 h | ang 0,0 40,51.198 40,0 52° | bold 40,0 40,51.2]]",
      "parts": [
       {
        "label": "a",
@@ -1127,7 +1191,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "From a lighthouse",
-     "stem": "A lighthouse top is $60$ m above sea level. The angle of depression of a boat is $8^\\circ$.",
+     "stem": "A lighthouse top is $60$ m above sea level. The angle of depression of a boat is $8^\\circ$.\n\n[[geo auto 320 170 | seg 0,0 22,0 | bold 0,0 0,7 | seg 0,7 20,0 | dash 0,7 14,7 | ang 0,7 14,7 20,0 8° | dot 20,0 | side 0,7 0,0 60 m | tag 20,0 s boat | tag 11,-2.4 s Not to scale]]",
      "parts": [
       {
        "label": "a",
@@ -1158,6 +1222,10 @@ window.UNITS.t4={
        "text": "A second boat is at depression $15^\\circ$ on the same side. Find the distance between the boats.",
        "sol": [
         {
+         "f": "[[geo auto 340 190 | seg 0,0 22,0 | bold 0,0 0,8 | seg 0,8 20,0 | seg 0,8 10,0 | dash 0,8 16,8 | ang 20,0 0,8 0,0 8° | ang 10,0 0,8 0,0 15° | dot 20,0 10,0 | side 0,8 0,0 60 m | tag 11,-1.6 s Not to scale]]",
+         "c": "Each angle of depression equals the angle of elevation at the boat."
+        },
+        {
          "w": "$d_2 = \\dfrac{60}{\\tan 15^\\circ} = 223.9$ m",
          "r": "Use the same method.",
          "m": "M1A1"
@@ -1178,7 +1246,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "Two sides of a tower",
-     "stem": "From the top of an $85$ m building, the angles of depression of two parked cars on opposite sides are $52^\\circ$ and $28^\\circ$.\n\n[[geo -20 250 -22 105 | seg 0,0 226,0 | seg 66,0 66,85 | seg 66,85 0,0 | seg 66,85 226,0 | dash 0,85 226,85 | name 66,95 T | name -9,0 A | name 236,0 B | name 80,40 85 | name 34,93 52° | name 110,93 28°]]",
+     "stem": "From the top of an $85$ m building, the angles of depression of two parked cars on opposite sides are $52^\\circ$ and $28^\\circ$.\n\n[[geo auto 360 200 | seg 0,0 226,0 | seg 66.4,0 66.4,85 | seg 66.4,85 0,0 | seg 66.4,85 226,0 | dash 0,85 226,85 | rt 66.4,0 226,0 66.4,85 | ang 66.4,85 0,85 0,0 52° | ang 66.4,85 226,0 226,85 28° | side 66.4,85 66.4,0 85 m | tag 66.4,85 n T | tag 0,0 w A | tag 226,0 e B]]",
      "parts": [
       {
        "label": "a",
@@ -1227,7 +1295,7 @@ window.UNITS.t4={
      "id": "t4-p6-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "In a two-triangle problem, what is usually found first?",
+     "stem": "In a two-triangle problem, what is usually found first?\n\n[[geo auto 240 170 | poly 0,0 9,0 3,6 | seg 3,0 3,6 | rt 3,0 0,0 3,6 | tag 3,3 e shared]]",
      "opts": [
       {
        "t": "The largest angle in the figure",
@@ -1322,6 +1390,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto 280 160 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0]]",
+       "c": "All three triangles have the same angles."
+      },
+      {
        "w": "Angle sums match",
        "r": "Similar triangles."
       }
@@ -1333,7 +1405,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "Two heights",
-     "stem": "From a point on level ground $50$ m from a building, the angle of elevation of the roof is $40^\\circ$, and of the top of a flagpole on the roof is $46^\\circ$.",
+     "stem": "From a point on level ground $50$ m from a building, the angle of elevation of the roof is $40^\\circ$, and of the top of a flagpole on the roof is $46^\\circ$.\n\n[[geo auto 270 260 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | side 50,0 0,0 50 m | ang 0,0 50,0 50,41.955 40° | tag 50,46.626 e flagpole | tag 50,21 e building]]",
      "parts": [
       {
        "label": "a",
@@ -1359,6 +1431,10 @@ window.UNITS.t4={
          "w": "$9.82$ m",
          "r": "Round at the end.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 260 250 | poly 0,0 50,0 50,41.955 | seg 0,0 50,51.777 | bold 50,41.955 50,51.777 | rt 50,0 0,0 50,40 | ang 0,0 50,0 50,41.955 40° | side 50,0 0,0 50 m | side 50,51.777 50,41.955 9.82 m | side 50,41.955 50,0 41.95 m]]",
+         "c": "The angle of elevation of the top of the flagpole is 46°."
         }
        ],
        "ans": "$9.82$ m"
@@ -1371,7 +1447,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "Altitude in a right triangle",
-     "stem": "A right triangle has its right angle at $C$, legs $CA = 6$ and $CB = 8$. $CD$ is perpendicular to $AB$.",
+     "stem": "A right triangle has its right angle at $C$, legs $CA = 6$ and $CB = 8$. $CD$ is perpendicular to $AB$.\n\n[[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D]]",
      "parts": [
       {
        "label": "a",
@@ -1392,6 +1468,10 @@ window.UNITS.t4={
          "w": "$AD = 6\\cos A = 3.6$",
          "r": "Adjacent side.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 290 180 | poly 0,0 10,0 3.6,4.8 | seg 3.6,0 3.6,4.8 | rt 3.6,4.8 0,0 10,0 | rt 3.6,0 3.6,4.8 10,0 | side 0,0 3.6,4.8 6 | side 3.6,4.8 10,0 8 | tag 0,0 w A | tag 10,0 e B | tag 3.6,4.8 n C | tag 3.6,0 s D | name 4.3,1.9 4.8 | side 3.6,0 0,0 3.6]]",
+         "c": ""
         }
        ],
        "ans": "$CD = 4.8$, $AD = 3.6$"
@@ -1404,13 +1484,17 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "Two observers",
-     "stem": "The top of a hill is seen at an elevation of $31^\\circ$ from point $P$, and at $47^\\circ$ from point $Q$, $200$ m closer to the foot of the hill on level ground.",
+     "stem": "The top of a hill is seen at an elevation of $31^\\circ$ from point $P$, and at $47^\\circ$ from point $Q$, $200$ m closer to the foot of the hill on level ground.\n\n[[geo auto 330 210 | seg 0,0 454.868,0 | seg 0,0 454.868,273.312 | seg 200,0 454.868,273.312 | bold 454.868,0 454.868,273.312 | rt 454.868,0 200,0 454.868,273.312 | ang 0,0 200,0 454.868,273.312 31° | ang 200,0 454.868,0 454.868,273.312 47° | side 200,0 0,0 200 m | side 454.868,273.312 454.868,0 h | tag 0,0 w P | tag 200,0 s Q]]",
      "parts": [
       {
        "label": "a",
        "marks": 6,
        "text": "Find the height of the hill.",
        "sol": [
+        {
+         "f": "[[geo auto 330 210 | seg 0,0 454.868,0 | seg 0,0 454.868,273.312 | seg 200,0 454.868,273.312 | bold 454.868,0 454.868,273.312 | rt 454.868,0 200,0 454.868,273.312 | ang 0,0 200,0 454.868,273.312 31° | ang 200,0 454.868,0 454.868,273.312 47° | side 200,0 0,0 200 m | side 454.868,273.312 454.868,0 h | side 454.868,0 200,0 x | tag 0,0 w P | tag 200,0 s Q]]",
+         "c": "Call the distance from Q to the foot of the hill x."
+        },
         {
          "w": "Let $h$ be the height and $x$ the distance from $Q$",
          "r": "Define the unknowns.",
@@ -1482,6 +1566,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto | north 0,0 5 | seg 0,0 7.25,-3.381 | bear 0,0 115 115° | tag 0,0 w A | tag 7.25,-3.381 e B]]",
+       "c": "An example: the bearing of B from A is 115°."
+      },
+      {
        "w": "North is $000^\\circ$, east $090^\\circ$",
        "r": "Turning clockwise."
       }
@@ -1492,7 +1580,7 @@ window.UNITS.t4={
      "id": "t4-p7-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "The bearing of $B$ from $A$ is $070^\\circ$. What is the bearing of $A$ from $B$?",
+     "stem": "The bearing of $B$ from $A$ is $070^\\circ$. What is the bearing of $A$ from $B$?\n\n[[geo auto | north 0,0 5 | north 8.457,3.078 5 | seg 0,0 8.457,3.078 | bear 0,0 70 070° | tag 0,0 sw A | tag 8.457,3.078 se B]]",
      "opts": [
       {
        "t": "$250^\\circ$",
@@ -1516,6 +1604,10 @@ window.UNITS.t4={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto | north 0,0 5 | north 8.457,3.078 5 | seg 0,0 8.457,3.078 | bear 0,0 70 070° | bear 8.457,3.078 250 250° | tag 0,0 sw A | tag 8.457,3.078 nw B]]",
+       "c": "Turning back adds 180°."
+      },
       {
        "w": "$070 + 180 = 250$",
        "r": "The back bearing."
@@ -1552,6 +1644,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto 200 220 | north 0,0 5 | arr 0,0 -4.243,-4.243 | bear 0,0 225 225° | dash 0,0 0,-5 | dash -5,0 5,0 | tag 0,-5 s S | tag -5,0 w W | tag 5,0 e E]]",
+       "c": ""
+      },
+      {
        "w": "$225 = 180 + 45$",
        "r": "Between south and west."
       }
@@ -1563,13 +1659,17 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "North and east parts",
-     "stem": "A boat sails $12$ km on a bearing of $062^\\circ$.",
+     "stem": "A boat sails $12$ km on a bearing of $062^\\circ$.\n\n[[geo auto | north 0,0 9 | seg 0,0 10.595,5.634 | side 0,0 10.595,5.634 12 km | bear 0,0 62 062°]]",
      "parts": [
       {
        "label": "a",
        "marks": 4,
        "text": "Find how far north and how far east it has travelled.",
        "sol": [
+        {
+         "f": "[[geo auto | north 0,0 9 | seg 0,0 10.595,5.634 | side 0,0 10.595,5.634 12 km | bear 0,0 62 062° | dash 0,5.634 10.595,5.634 | rt 0,5.634 0,0 10.595,5.634]]",
+         "c": "The north part is next to the 62° angle, and the east part is opposite it."
+        },
         {
          "w": "North $= 12\\cos 62^\\circ$",
          "r": "The angle from north gives the adjacent side.",
@@ -1622,6 +1722,10 @@ window.UNITS.t4={
          "w": "Bearing $053^\\circ$",
          "r": "Three figures.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | north 0,0 20 | seg 0,0 0,15 | seg 0,15 20,15 | seg 0,0 20,15 | rt 0,15 0,0 20,15 | bear 0,0 53.13 053° | side 0,0 0,15 15 km | side 0,15 20,15 20 km | side 20,15 0,0 25 km]]",
+         "c": ""
         }
        ],
        "ans": "$25$ km on a bearing of $053^\\circ$"
@@ -1640,6 +1744,10 @@ window.UNITS.t4={
          "w": "$233^\\circ$",
          "r": "Add $180^\\circ$.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | north 0,0 20 | north 20,15 6 | seg 0,0 20,15 | bear 0,0 53.13 053° | bear 20,15 233.13 233° | tag 0,0 s start | tag 20,15 nw ship]]",
+         "c": ""
         }
        ],
        "ans": "$233^\\circ$"
@@ -1652,7 +1760,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "Two directions",
-     "stem": "A walker goes $4$ km on bearing $040^\\circ$, then $3$ km on bearing $130^\\circ$.",
+     "stem": "A walker goes $4$ km on bearing $040^\\circ$, then $3$ km on bearing $130^\\circ$.\n\n[[geo auto | north 0,0 3 | north 2.571,3.064 2 | seg 0,0 2.571,3.064 | side 0,0 2.571,3.064 4 km | seg 2.571,3.064 4.869,1.136 | side 2.571,3.064 4.869,1.136 3 km | bear 0,0 40 040° | bear 2.571,3.064 130 130°]]",
      "parts": [
       {
        "label": "a",
@@ -1678,6 +1786,10 @@ window.UNITS.t4={
          "w": "Bearing $040 + 37 = 077^\\circ$",
          "r": "The second leg turns right of the first.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | north 0,0 3 | seg 0,0 2.571,3.064 | side 0,0 2.571,3.064 4 km | seg 2.571,3.064 4.869,1.136 | side 2.571,3.064 4.869,1.136 3 km | seg 0,0 4.869,1.136 | side 4.869,1.136 0,0 5 km | rt 2.571,3.064 0,0 4.869,1.136 | ang 0,0 2.571,3.064 4.869,1.136 36.9°]]",
+         "c": "130° − 40° = 90°, so the two legs meet at a right angle."
         }
        ],
        "ans": "$5$ km on bearing $077^\\circ$"
@@ -1730,6 +1842,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto 280 190 | plain 0,0 9,0 12,3 3,3 | seg 3,1.5 9,6 | dash 9,6 9,1.5 | dash 3,1.5 9,1.5 | rt 9,1.5 9,6 3,1.5 | ang 3,1.5 9,1.5 9,6 θ | tag 6,6 w line | tag 6,1.5 s projection | dot 3,1.5]]",
+       "c": ""
+      },
+      {
        "w": "Drop a perpendicular to the plane",
        "r": "Then join to the point where the line meets it."
       }
@@ -1740,7 +1856,7 @@ window.UNITS.t4={
      "id": "t4-p8-m2",
      "type": "mcq",
      "kind": "First step",
-     "stem": "In a cuboid $a \\times b \\times c$, what is the diagonal of the base?",
+     "stem": "In a cuboid $a \\times b \\times c$, what is the diagonal of the base?\n\n[[solid box 7 4 4 | w a | d b | h c | bd ?]]",
      "opts": [
       {
        "t": "$\\sqrt{a^2 + c^2}$",
@@ -1800,6 +1916,10 @@ window.UNITS.t4={
      ],
      "sol": [
       {
+       "f": "[[geo auto | poly 0,0 5.657,0 5.657,4 | rt 5.657,0 0,0 5.657,4 | side 5.657,0 0,0 s√2 | side 5.657,4 5.657,0 s | side 0,0 5.657,4 s√3 | ang 0,0 5.657,4 5.657,0 35.3°]]",
+       "c": "The triangle through the space diagonal, with tan θ = 1/√2."
+      },
+      {
        "w": "$\\tan\\theta = \\dfrac{s}{s\\sqrt2}$",
        "r": "Height over base diagonal."
       }
@@ -1811,7 +1931,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Basic",
      "title": "A box",
-     "stem": "A cuboid has base $8$ cm by $6$ cm and height $5$ cm.",
+     "stem": "A cuboid has base $8$ cm by $6$ cm and height $5$ cm.\n\n[[solid box 8 6 5 | w 8 cm | d 6 cm | h 5 cm]]",
      "parts": [
       {
        "label": "a",
@@ -1837,6 +1957,10 @@ window.UNITS.t4={
        "text": "Find the angle between the space diagonal and the base.",
        "sol": [
         {
+         "f": "[[solid box 8 6 5 | w 8 cm | d 6 cm | h 5 cm | bd 10 cm | sd ?]]",
+         "c": ""
+        },
+        {
          "w": "$\\tan\\theta = \\dfrac{5}{10}$",
          "r": "Height over base diagonal.",
          "m": "M1"
@@ -1850,6 +1974,10 @@ window.UNITS.t4={
          "w": "$\\theta = 26.6^\\circ$",
          "r": "One decimal place.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 10,0 10,5 | rt 10,0 0,0 10,5 | side 10,0 0,0 10 cm | side 10,5 10,0 5 cm | ang 0,0 10,5 10,0 26.6°]]",
+         "c": ""
         }
        ],
        "ans": "$26.6^\\circ$"
@@ -1862,7 +1990,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "On-level",
      "title": "A pyramid",
-     "stem": "A square pyramid has base side $10$ m and height $12$ m. The apex is above the center.",
+     "stem": "A square pyramid has base side $10$ m and height $12$ m. The apex is above the center.\n\n[[solid pyr 10 12 | w 10 m | h 12 m]]",
      "parts": [
       {
        "label": "a",
@@ -1883,6 +2011,10 @@ window.UNITS.t4={
          "w": "$\\theta = 59.5^\\circ$",
          "r": "Work this out with the calculator in degree mode.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 7.07,0 7.07,12 | rt 7.07,0 0,0 7.07,12 | side 7.07,0 0,0 5√2 m | side 7.07,12 7.07,0 12 m | ang 0,0 7.07,12 7.07,0 59.5°]]",
+         "c": "The base of this triangle is half of the diagonal of the square."
         }
        ],
        "ans": "$59.5^\\circ$"
@@ -1906,6 +2038,10 @@ window.UNITS.t4={
          "w": "$\\phi = 67.4^\\circ$",
          "r": "Work this out with the calculator in degree mode.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 m | side 5,12 5,0 12 m | ang 0,0 5,12 5,0 67.4°]]",
+         "c": "The base of this triangle goes from the center to the middle of a side."
         }
        ],
        "ans": "$67.4^\\circ$"
@@ -1918,7 +2054,7 @@ window.UNITS.t4={
      "type": "frq",
      "level": "Advanced",
      "title": "A mast",
-     "stem": "A vertical mast stands at corner $D$ of a level rectangular field $ABCD$ with $AB = 40$ m and $BC = 30$ m. From $A$, the elevation of the top is $25^\\circ$.",
+     "stem": "A vertical mast stands at corner $D$ of a level rectangular field $ABCD$ with $AB = 40$ m and $BC = 30$ m. From $A$, the elevation of the top is $25^\\circ$.\n\n[[geo auto 320 220 | poly 0,0 40,0 52,16 12,16 | bold 12,16 12,32 | dash 0,0 12,32 | rt 12,16 52,16 12,32 | ang 0,0 12,16 12,32 25° | side 40,0 0,0 40 m | side 52,16 40,0 30 m | tag 0,0 sw A | tag 40,0 se B | tag 52,16 ne C | tag 12,16 se D]]",
      "parts": [
       {
        "label": "a",
@@ -1962,6 +2098,10 @@ window.UNITS.t4={
          "w": "$\\theta = 15.6^\\circ$",
          "r": "Work this out with the calculator in degree mode.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto | poly 0,0 50,0 50,13.99 | rt 50,0 0,0 50,13.99 | side 50,0 0,0 50 m | side 50,13.99 50,0 14.0 m | ang 0,0 50,13.99 50,0 15.6°]]",
+         "c": "DB is a diagonal of the field, so DB = √(40² + 30²) = 50 m."
         }
        ],
        "ans": "$15.6^\\circ$"
@@ -2004,6 +2144,10 @@ window.UNITS.t4={
    ],
    "sol": [
     {
+     "f": "[[geo auto | poly 0,0 4,0 2,3.464 | dash 2,3.464 2,0 | rt 2,0 2,3.464 4,0 | side 2,3.464 4,0 2 | side 4,0 2,0 1 | ang 2,3.464 2,0 4,0 30°]]",
+     "c": "Half of an equilateral triangle with side 2."
+    },
+    {
      "w": "Triangle with sides $1$, $\\sqrt3$, $2$",
      "r": "Opposite is $1$, hypotenuse $2$."
     }
@@ -2018,7 +2162,7 @@ window.UNITS.t4={
    "id": "t4-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
-   "stem": "A leg next to a $25^\\circ$ angle is $7$. Which is the opposite leg?",
+   "stem": "A leg next to a $25^\\circ$ angle is $7$. Which is the opposite leg?\n\n[[geo auto | poly 0,0 9,0 9,4.197 | rt 9,0 0,0 9,4.197 | side 9,0 0,0 7 | side 9,4.197 9,0 ? | ang 0,0 9,4.197 9,0 25°]]",
    "opts": [
     {
      "t": "$7\\cos 25^\\circ$",
@@ -2096,7 +2240,7 @@ window.UNITS.t4={
    "id": "t4-s-m4",
    "type": "mcq",
    "kind": "First step",
-   "stem": "An angle of elevation is $40^\\circ$ from $20$ m away. The height is",
+   "stem": "An angle of elevation is $40^\\circ$ from $20$ m away. The height is\n\n[[geo auto | poly 0,0 20,0 20,16.782 | rt 20,0 0,0 20,16.782 | side 20,0 0,0 20 m | side 20,16.782 20,0 h | ang 0,0 20,16.782 20,0 40°]]",
    "opts": [
     {
      "t": "$20\\sin 40^\\circ$",
@@ -2160,6 +2304,10 @@ window.UNITS.t4={
    ],
    "sol": [
     {
+     "f": "[[geo auto | north 0,0 5 | arr 0,0 -6,0 | dash 0,0 0,-3 | bear 0,0 270 270°]]",
+     "c": ""
+    },
+    {
      "w": "Clockwise from north",
      "r": "$270^\\circ$."
     }
@@ -2174,7 +2322,7 @@ window.UNITS.t4={
    "id": "t4-s-m6",
    "type": "mcq",
    "kind": "Common mistake",
-   "stem": "In an isosceles triangle with legs $9$ and vertex angle $50^\\circ$, the half base is",
+   "stem": "In an isosceles triangle with legs $9$ and vertex angle $50^\\circ$, the half base is\n\n[[geo auto | poly -3.804,0 3.804,0 0,8.157 | side 0,8.157 3.804,0 9 | side -3.804,0 0,8.157 9 | ang 0,8.157 3.804,0 -3.804,0 50°]]",
    "opts": [
     {
      "t": "$18\\sin 25^\\circ$",
@@ -2198,6 +2346,10 @@ window.UNITS.t4={
     }
    ],
    "sol": [
+    {
+     "f": "[[geo auto | poly -3.804,0 3.804,0 0,8.157 | side 0,8.157 3.804,0 9 | side -3.804,0 0,8.157 9 | dash 0,0 0,8.157 | rt 0,0 0,8 3,0 | ang 0,8.157 0,0 3.804,0 25°]]",
+     "c": ""
+    },
     {
      "w": "$\\sin 25^\\circ = \\dfrac{x}{9}$",
      "r": "Right triangle."
@@ -2253,7 +2405,7 @@ window.UNITS.t4={
    "type": "frq",
    "level": "On-level",
    "title": "Solve with one angle",
-   "stem": "A right triangle has an angle of $34^\\circ$ and hypotenuse $16$.",
+   "stem": "A right triangle has an angle of $34^\\circ$ and hypotenuse $16$.\n\n[[geo auto | poly 0,0 13.265,0 13.265,8.947 | rt 13.265,0 0,0 13.265,8.947 | side 0,0 13.265,8.947 16 | ang 0,0 13.265,8.947 13.265,0 34°]]",
    "parts": [
     {
      "label": "a",
@@ -2286,7 +2438,7 @@ window.UNITS.t4={
    "type": "frq",
    "level": "On-level",
    "title": "Find angles",
-   "stem": "A right triangle has legs $5$ and $12$.",
+   "stem": "A right triangle has legs $5$ and $12$.\n\n[[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 12 | side 12,5 12,0 5]]",
    "parts": [
     {
      "label": "a",
@@ -2319,13 +2471,17 @@ window.UNITS.t4={
    "type": "frq",
    "level": "On-level",
    "title": "A rhombus",
-   "stem": "A rhombus has diagonals $16$ cm and $12$ cm.",
+   "stem": "A rhombus has diagonals $16$ cm and $12$ cm.\n\n[[geo auto | poly 0,-6 8,0 0,6 -8,0 | dash -8,0 8,0 | dash 0,-6 0,6 | tag 4,0 s 16 cm | tag 0,-3 w 12 cm]]",
    "parts": [
     {
      "label": "a",
      "marks": 4,
      "text": "Find a side and an interior angle.",
      "sol": [
+      {
+       "f": "[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 side]]",
+       "c": "The diagonals bisect each other at right angles, so each half diagonal is a leg."
+      },
       {
        "w": "$\\sqrt{8^2 + 6^2} = 10$ cm",
        "r": "Half diagonals form a right triangle.",
@@ -2351,7 +2507,7 @@ window.UNITS.t4={
    "type": "frq",
    "level": "On-level",
    "title": "A kite",
-   "stem": "A kite string is $70$ m long and makes $48^\\circ$ with the ground. The hand holding it is $1.2$ m above ground.",
+   "stem": "A kite string is $70$ m long and makes $48^\\circ$ with the ground. The hand holding it is $1.2$ m above ground.\n\n[[geo auto 250 230 | seg 0,0 46.839,52.02 | dash 0,0 46.839,0 | dash 46.839,52.02 46.839,0 | seg -8,-7 60,-7 | seg 0,-7 0,0 | side 0,0 46.839,52.02 70 m | ang 0,0 46.839,0 46.839,52.02 48° | side 0,0 0,-7 1.2 m | dot 46.839,52.02]]",
    "parts": [
     {
      "label": "a",
@@ -2410,6 +2566,10 @@ window.UNITS.t4={
        "w": "Bearing $090 + 24 = 114^\\circ$",
        "r": "Measure clockwise from north.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 310 220 | north 0,0 35 | seg 0,0 90,0 | seg 90,0 90,-40 | seg 0,0 90,-40 | rt 90,0 0,0 90,-40 | side 0,0 90,0 90 km | side 90,0 90,-40 40 km | side 90,-40 0,0 98.5 km | ang 0,0 90,0 90,-40 24° | bear 0,0 114]]",
+       "c": "The bearing is 90° + 24° = 114°."
       }
      ],
      "ans": "$98.5$ km, $114^\\circ$"
@@ -2427,7 +2587,7 @@ window.UNITS.t4={
    "type": "frq",
    "level": "On-level",
    "title": "A cuboid",
-   "stem": "A cuboid is $12$ cm by $5$ cm by $9$ cm high.",
+   "stem": "A cuboid is $12$ cm by $5$ cm by $9$ cm high.\n\n[[solid box 12 5 9 | w 12 cm | d 5 cm | h 9 cm]]",
    "parts": [
     {
      "label": "a",
@@ -2443,6 +2603,10 @@ window.UNITS.t4={
        "w": "$\\tan\\theta = \\dfrac{9}{13}$ so $\\theta = 34.7^\\circ$",
        "r": "Height over base diagonal.",
        "m": "M1A1"
+      },
+      {
+       "f": "[[geo auto | poly 0,0 13,0 13,9 | rt 13,0 0,0 13,9 | side 13,0 0,0 13 cm | side 13,9 13,0 9 cm | ang 0,0 13,9 13,0 34.7°]]",
+       "c": ""
       }
      ],
      "ans": "$34.7^\\circ$"
@@ -2459,7 +2623,7 @@ window.UNITS.t4={
    "type": "frq",
    "level": "Multistage",
    "title": "A ramp",
-   "stem": "A ramp of length $6$ m rises to a door $0.9$ m above the ground.",
+   "stem": "A ramp of length $6$ m rises to a door $0.9$ m above the ground.\n\n[[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m]]",
    "parts": [
     {
      "label": "a",
@@ -2493,6 +2657,10 @@ window.UNITS.t4={
        "w": "$5.93$ m",
        "r": "Work this out with the calculator in degree mode.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,0 0,0 5.93 m | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 8.63°]]",
+       "c": "Not to scale"
       }
      ],
      "ans": "$5.93$ m"
@@ -2534,13 +2702,17 @@ window.UNITS.t4={
    "type": "frq",
    "level": "Multistage",
    "title": "A regular hexagon",
-   "stem": "A regular hexagonal garden has sides $6$ m.",
+   "stem": "A regular hexagonal garden has sides $6$ m.\n\n[[geo auto | poly -3,-5.196 3,-5.196 6,0 3,5.196 -3,5.196 -6,0 | side 3,-5.196 -3,-5.196 6 m]]",
    "parts": [
     {
      "label": "a",
      "marks": 3,
      "text": "Find the area.",
      "sol": [
+      {
+       "f": "[[geo auto | poly -3,-5.196 3,-5.196 6,0 3,5.196 -3,5.196 -6,0 | part 0,0 -3,-5.196 3,-5.196 | dash 0,0 -3,-5.196 | dash 0,0 3,-5.196 | dash 0,0 6,0 | dash 0,0 3,5.196 | dash 0,0 -3,5.196 | dash 0,0 -6,0 | side 3,-5.196 -3,-5.196 6 m]]",
+       "c": "Six equilateral triangles with side 6 m."
+      },
       {
        "w": "Six equilateral triangles of side $6$",
        "r": "Central angle $60^\\circ$.",
@@ -2564,6 +2736,10 @@ window.UNITS.t4={
      "marks": 3,
      "text": "A pole at the center is $4$ m high. Find the angle of elevation of its top from a corner.",
      "sol": [
+      {
+       "f": "[[geo auto | poly 0,0 6,0 6,4 | rt 6,0 0,0 6,4 | side 6,0 0,0 6 m | side 6,4 6,0 4 m | ang 0,0 6,4 6,0 ?]]",
+       "c": "The distance from the center to a corner is also 6 m."
+      },
       {
        "w": "Distance from center to corner is $6$ m",
        "r": "Equilateral triangle.",

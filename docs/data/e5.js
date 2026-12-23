@@ -45,6 +45,10 @@ window.UNITS.e5={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -1 6 | grid | line 1,0 | dash -1,4 | pt 2,2 e solution]]",
+       "c": ""
+      },
+      {
        "w": "A point on both lines satisfies both equations",
        "r": "Use the meaning of a graph."
       }
@@ -79,6 +83,10 @@ window.UNITS.e5={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 6 -3 8 | grid | line 1,2 | dash 2,-1 | pt 3,5 se (3, 5)]]",
+       "c": ""
+      },
       {
        "w": "$x = 3$: $x + 2 = 5$ and $2x - 1 = 5$",
        "r": "Test the point in both equations."
@@ -115,6 +123,10 @@ window.UNITS.e5={
      ],
      "sol": [
       {
+       "f": "[[plot -2 5 -1 11 | line 3,1 | dash 1,5 | pt 1,4 se (1, 4) | pt 2,7 se (2, 7)]]",
+       "c": "(1, 4) is on the first line only. The lines cross at (2, 7)."
+      },
+      {
        "w": "$x + 5 = 6 \\ne 4$",
        "r": "Substitute into the second equation too."
       }
@@ -142,6 +154,10 @@ window.UNITS.e5={
          "w": "$2(2) - 3 = 1$, so yes",
          "r": "Substitute into the second equation. Both are true.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 2,3 e (2, 3)]]",
+         "c": ""
         }
        ],
        "ans": "Yes"
@@ -160,6 +176,10 @@ window.UNITS.e5={
          "w": "No, because the second equation is false",
          "r": "A solution must make both true.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 4,1 ne (4, 1)]]",
+         "c": "(4, 1) is on the solid line only."
         }
        ],
        "ans": "No"
@@ -242,6 +262,10 @@ window.UNITS.e5={
      ],
      "sol": [
       {
+       "f": "[[plot -2 6 -1 8 | grid | line 2,1 | dash -1,7 | pt 2,5 e (2, 5)]]",
+       "c": "The lines cross where x = 2."
+      },
+      {
        "w": "The lines cross at $(2, 5)$, so $x = 2$",
        "r": "Graph each side and read the $x$-coordinate."
       }
@@ -292,6 +316,10 @@ window.UNITS.e5={
          "w": "Plan B is greater when $x < 3$",
          "r": "B starts higher and A grows faster.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -2 7 0 14 | line 2,1 | dash 1,4 | pt 3,7 se (3, 7) | tag 6,13 w A | tag 6.4,10.2 s B]]",
+         "c": "Before x = 3, the dashed line (Plan B) is higher."
         }
        ],
        "ans": "$x < 3$"
@@ -450,6 +478,10 @@ window.UNITS.e5={
          "w": "$y = 8$",
          "r": "Substitute $x = 4$ into $y = x + 4$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 10 0 14 | line 1,4 | dash -1,12 | pt 4,8 e (4, 8)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 8)$"
@@ -511,6 +543,10 @@ window.UNITS.e5={
          "w": "$y = 3$",
          "r": "Substitute $x = 4$ into $y = 11 - 2x$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 8 -4 12 | line -2,11 | dash 1.5,-3 | pt 4,3 e (4, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(4, 3)$"
@@ -720,6 +756,10 @@ window.UNITS.e5={
          "w": "$y = 3$",
          "r": "Subtract $6$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -1 11 -3 10 | line -1,9 | dash 1,-3 | pt 6,3 e (6, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(6, 3)$"
@@ -781,6 +821,10 @@ window.UNITS.e5={
          "w": "$y = 3$",
          "r": "Subtract $4$, then divide by $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -2 6 -5 6 | grid | line -0.6667,4.3333 | dash 4,-5 | pt 2,3 ne (2, 3)]]",
+         "c": ""
         }
        ],
        "ans": "$(2, 3)$"
@@ -889,6 +933,10 @@ window.UNITS.e5={
      ],
      "sol": [
       {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-1]]",
+       "c": "Parallel lines have no point in common."
+      },
+      {
        "w": "Parallel lines have the same slope and different intercepts",
        "r": "They never cross."
       }
@@ -923,6 +971,10 @@ window.UNITS.e5={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]]",
+       "c": "Both lines have slope 2, so they never meet."
+      },
       {
        "w": "Both slopes are $2$, intercepts are $3$ and $-1$",
        "r": "Compare the slopes and intercepts."
@@ -1004,6 +1056,10 @@ window.UNITS.e5={
          "w": "One solution, $(0, 2)$",
          "r": "The lines share only their intercept.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4 8 | grid | line 3,2 | dash -3,2 | pt 0,2 e (0, 2)]]",
+         "c": ""
         }
        ],
        "ans": "One"
@@ -1060,6 +1116,10 @@ window.UNITS.e5={
          "w": "No solution",
          "r": "The lines are parallel.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,-1 | dash 1,-2]]",
+         "c": "The same slope and different intercepts."
         }
        ],
        "ans": "No solution"
@@ -1088,6 +1148,10 @@ window.UNITS.e5={
          "w": "$b$ is any number except $3$, for example $b = 1$",
          "r": "The intercepts must differ.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]]",
+         "c": "An example with a = 2 and b = −1: the lines are parallel."
         }
        ],
        "ans": "$a = 2$, $b \\ne 3$"
@@ -1106,6 +1170,10 @@ window.UNITS.e5={
          "w": "$b$ can be any number",
          "r": "The intercepts do not matter.",
          "m": "R1"
+        },
+        {
+         "f": "[[plot -6 6 -4 8 | grid | line 2,3 | dash -1,3]]",
+         "c": "An example with a = −1: the slopes are different, so the lines cross once."
         }
        ],
        "ans": "$a \\ne 2$"
@@ -1148,6 +1216,10 @@ window.UNITS.e5={
    ],
    "sol": [
     {
+     "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-2]]",
+     "c": "Parallel lines never cross."
+    },
+    {
      "w": "Parallel lines never cross",
      "r": "Compare slopes, then intercepts."
     }
@@ -1189,6 +1261,10 @@ window.UNITS.e5={
        "w": "$y = -2$",
        "r": "Substitute back for $y$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -2 8 -5 5 | grid | line -1.3333,2 | dash 2,-8 | pt 3,-2 e (3, −2)]]",
+       "c": "The two lines cross at (3, −2)."
       }
      ],
      "ans": "$(3, -2)$"
@@ -1285,6 +1361,10 @@ window.UNITS.e5={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -5 4 -2 8 | grid | line 1,5 | dash -3,1 | pt -1,4 w (−1, 4)]]",
+     "c": ""
+    },
     {
      "w": "$-1 + 5 = 4$ and $-3(-1) + 1 = 4$",
      "r": "Test the point in both equations."

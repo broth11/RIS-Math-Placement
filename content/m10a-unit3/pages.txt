@@ -91,6 +91,7 @@ Seven books are placed in a row. Two of them, volumes A and B, must stand next t
 - Subtract $2$ from $7!$ :: Conditions rarely remove a small fixed number of arrangements.
 - Arrange only the other five books :: The pair needs a position as well.
 - Divide $7!$ by $2$ :: This is for two identical books.
+>> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 AB | plain 1.25,0 2.25,0 2.25,1 1.25,1 | plain 2.5,0 3.5,0 3.5,1 2.5,1 | plain 3.75,0 4.75,0 4.75,1 3.75,1 | plain 5,0 6,0 6,1 5,1 | plain 6.25,0 7.25,0 7.25,1 6.25,1 | tag 0.5,0 s 1 | tag 1.75,0 s 2 | tag 3,0 s 3 | tag 4.25,0 s 4 | tag 5.5,0 s 5 | tag 6.75,0 s 6]] || The block and the other 5 books make 6 objects to arrange. The block itself can be AB or BA.
 >> $[AB], C, D, E, F, G$ || Join A and B into one block. There are now $6$ objects.
 >> $6! = 720$ || Arrange the $6$ objects.
 >> $6! \times 2! = 1440$ || Multiply by the $2!$ orders inside the block, AB and BA.
@@ -120,11 +121,13 @@ There are $720$ ways to arrange some people in a line, and $240$ of these have A
 # Method 2: Permutation formula
 >> ${}^{n}P_{r} = \dfrac{n!}{(n - r)!}$, so ${}^{12}P_{3} = \dfrac{12!}{9!}$ || Arrange $3$ of the $12$ runners in order. || M1
 >> $= 1320$ || Use OPTN, PROB, nPr on the calculator. || A1
+>> [[geo auto 180 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 12 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 11 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 10 | tag 0.5,0 s gold | tag 1.75,0 s silver | tag 3,0 s bronze]] || The number of choices for each medal.
 = $1320$
 ?? perm(12,3)==1320
 (b) [2] How many $4$-letter codes can be made from the $26$ letters, if letters can repeat?
 >> $26 \times 26 \times 26 \times 26 = 26^4$ || Letters can repeat, so there are $26$ choices for each of the $4$ places. || M1
 >> $= 456\,976$ || Work out the power. || A1
+>> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 26 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 26 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 26 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 26 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s 4th]] || The number of choices for each letter.
 = $456\,976$
 ?? 26**4==456976
 @@frq On-level | Photos
@@ -136,6 +139,7 @@ Three teachers and five students stand in a row for a photo.
 (b) [2] In how many do the three teachers stand together?
 >> $6! \times 3!$ || Join the teachers into one block. Arrange the block and $5$ students ($6!$), then the teachers inside the block ($3!$). || M1
 >> $= 720 \times 6 = 4320$ || Multiply. || A1
+>> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 TTT | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 S | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S]] || The three teachers are one block, so there are 6 objects to arrange.
 = $4320$
 ?? factorial(6)*6==4320
 (c) [3] In how many are no two teachers next to each other?
@@ -143,6 +147,7 @@ Three teachers and five students stand in a row for a photo.
 >> $\_\,S\,\_\,S\,\_\,S\,\_\,S\,\_\,S\,\_$ gives $6 \times 5 \times 4 = 120$ || The $5$ students make $6$ gaps. Put each teacher in a different gap. || M1
 >> $120 \times 120 = 14\,400$ || Multiply, because each arrangement of students goes with each choice of gaps. || A1
 !> "All teachers together" is not the complement of this. Two teachers could be together and the third one apart.
+>> [[geo auto 370 60 | plain 0,0 1,0 1,1 0,1 | name 0.5,0.5 – | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | plain 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 – | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | plain 5,0 6,0 6,1 5,1 | name 5.5,0.5 – | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S | plain 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 – | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 S | plain 10,0 11,0 11,1 10,1 | name 10.5,0.5 – | poly 11.25,0 12.25,0 12.25,1 11.25,1 | name 11.75,0.5 S | plain 12.5,0 13.5,0 13.5,1 12.5,1 | name 13,0.5 –]] || The 5 students (S) leave 6 gaps (–). Each teacher goes in a different gap.
 = $14\,400$
 ?? 120*perm(6,3)==14400
 @@frq Advanced | Letters with conditions
@@ -155,12 +160,14 @@ The letters of BANANAS are arranged in a row.
 (b) [2] In how many are the three As together?
 >> $[AAA], B, N, N, S$ gives $\dfrac{5!}{2!}$ || Join the As into one block. There are $5$ objects, with two identical Ns. || M1
 >> $= \dfrac{120}{2} = 60$ || Divide. The three As are identical, so the block has only one order. || A1
+>> [[geo auto 280 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 AAA | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 N | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 N | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S]] || The three As are one block, so there are 5 objects to arrange.
 = $60$
 ?? factorial(5)/2==60
 (c) [3] In how many does the arrangement start **and** end with a consonant?
 >> $\dbinom{5}{3} = 10$ || The As cannot be first or last, so choose $3$ of the $5$ middle places for them. || M1
 >> $\dfrac{4!}{2!} = 12$ || Arrange B, N, N, S in the other four places. The two Ns are identical. || M1
 >> $10 \times 12 = 120$ || Multiply the two results. || A1
+>> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 C | plain 1.25,0 2.25,0 2.25,1 1.25,1 | plain 2.5,0 3.5,0 3.5,1 2.5,1 | plain 3.75,0 4.75,0 4.75,1 3.75,1 | plain 5,0 6,0 6,1 5,1 | plain 6.25,0 7.25,0 7.25,1 6.25,1 | poly 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 C]] || The two ends are consonants (C).
 = $120$
 ?? len({w for w in permutations('BANANAS') if w[0]!='A' and w[-1]!='A'})==120
 
@@ -216,6 +223,7 @@ You know that $\dbinom{20}{6} = 38\,760$. What is $\dbinom{20}{14}$?
 # Method 2: Count each person
 >> $\dfrac{10 \times 9}{2}$ || Each of the $10$ people shakes $9$ hands. This counts every handshake twice. || M1
 >> $= 45$ || Divide the numerator by the denominator. || A1
+>> [[geo auto 200 200 | seg -0.927,-2.853 0.927,-2.853 | seg -0.927,-2.853 2.427,-1.763 | seg -0.927,-2.853 3,0 | seg -0.927,-2.853 2.427,1.763 | seg -0.927,-2.853 0.927,2.853 | seg -0.927,-2.853 -0.927,2.853 | seg -0.927,-2.853 -2.427,1.763 | seg -0.927,-2.853 -3,0 | seg -0.927,-2.853 -2.427,-1.763 | seg 0.927,-2.853 2.427,-1.763 | seg 0.927,-2.853 3,0 | seg 0.927,-2.853 2.427,1.763 | seg 0.927,-2.853 0.927,2.853 | seg 0.927,-2.853 -0.927,2.853 | seg 0.927,-2.853 -2.427,1.763 | seg 0.927,-2.853 -3,0 | seg 0.927,-2.853 -2.427,-1.763 | seg 2.427,-1.763 3,0 | seg 2.427,-1.763 2.427,1.763 | seg 2.427,-1.763 0.927,2.853 | seg 2.427,-1.763 -0.927,2.853 | seg 2.427,-1.763 -2.427,1.763 | seg 2.427,-1.763 -3,0 | seg 2.427,-1.763 -2.427,-1.763 | seg 3,0 2.427,1.763 | seg 3,0 0.927,2.853 | seg 3,0 -0.927,2.853 | seg 3,0 -2.427,1.763 | seg 3,0 -3,0 | seg 3,0 -2.427,-1.763 | seg 2.427,1.763 0.927,2.853 | seg 2.427,1.763 -0.927,2.853 | seg 2.427,1.763 -2.427,1.763 | seg 2.427,1.763 -3,0 | seg 2.427,1.763 -2.427,-1.763 | seg 0.927,2.853 -0.927,2.853 | seg 0.927,2.853 -2.427,1.763 | seg 0.927,2.853 -3,0 | seg 0.927,2.853 -2.427,-1.763 | seg -0.927,2.853 -2.427,1.763 | seg -0.927,2.853 -3,0 | seg -0.927,2.853 -2.427,-1.763 | seg -2.427,1.763 -3,0 | seg -2.427,1.763 -2.427,-1.763 | seg -3,0 -2.427,-1.763 | dot -0.927,-2.853 | dot 0.927,-2.853 | dot 2.427,-1.763 | dot 3,0 | dot 2.427,1.763 | dot 0.927,2.853 | dot -0.927,2.853 | dot -2.427,1.763 | dot -3,0 | dot -2.427,-1.763]] || Each point is a person and each line is a handshake. There are 45 lines.
 = $45$
 ?? binomial(10,2)==45
 @@frq On-level | A mixed team
@@ -265,6 +273,7 @@ How do you find a probability from a tree diagram?
 - Add along the branches, and multiply the results of different paths :: This is the reverse.
 - Add every number on the tree :: The branches from one point already add to $1$.
 - Multiply every number on the tree :: One result uses only one path.
+>> [[tree R 0.4 > R 0.4, R' 0.6 | R' 0.6 > R 0.4, R' 0.6]] || An example. The path for red twice has probability 0.4 × 0.4.
 >> $P(A \text{ and then } B) = P(A) \times P(B \mid A)$ || Multiply along one path. This is "and".
 >> $P(\text{event}) = P(\text{path}_1) + P(\text{path}_2) + \cdots$ || Different paths cannot happen together, so add them. This is "or".
 @@mcq Common mistake
@@ -273,6 +282,7 @@ $P(A) = 0.6$, $P(B) = 0.5$ and $P(A \cap B) = 0.2$. What is $P(A \cup B)$?
 - $1.1$ :: A probability cannot be greater than $1$. Subtract the overlap.
 - $0.3$ :: This is $0.6 \times 0.5$.
 - $0.7$ :: Subtract the overlap once, not twice.
+>> [[venn A B | 0.4 | 0.2 | 0.3 | 0.1]] || The union is everything inside the two circles.
 >> $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ || Write the addition rule. The overlap is in both $A$ and $B$, so it is counted twice.
 >> $= 0.6 + 0.5 - 0.2 = 0.9$ || Substitute the values.
 @@mcq First step
@@ -281,6 +291,7 @@ In a group of $40$ students, $22$ take art, $17$ take music and $8$ take both. Y
 - $22$, in the art circle :: Those $22$ include the $8$ who take both.
 - $40$, outside the circles :: Only the students who take neither go outside.
 - $39$, in the overlap :: This is $22 + 17$, which counts some students twice.
+>> [[venn A M | 14 | 8 | 9 | 9]] || Start with the 8 in the overlap, then find the other parts.
 >> Overlap: $8$ || Start in the center. Both circles include these students.
 >> Art only: $22 - 8 = 14$, music only: $17 - 8 = 9$ || Subtract the overlap from each circle.
 >> Neither: $40 - (14 + 8 + 9) = 9$ || Subtract everyone inside the circles from the total.
@@ -290,6 +301,7 @@ $A$ and $B$ are mutually exclusive. What does the Venn diagram look like?
 - The circles are the same size :: This is about how likely each one is.
 - There is nothing outside the circles :: This would mean that $A \cup B$ is certain.
 - One circle is inside the other :: Then one event always comes with the other.
+>> [[venn A B | P(A) | 0 | P(B) | ]]
 >> $P(A \cap B) = 0$ || Mutually exclusive means that both cannot happen together.
 >> $P(A \cup B) = P(A) + P(B) - 0$ || The addition rule becomes a simple sum, because nothing is counted twice.
 @@frq Basic | A Venn diagram
@@ -344,6 +356,7 @@ In a school, $70\%$ of students take a language, $45\%$ play a sport, and $12\%$
 >> $P(L \cup S) = 1 - 0.12 = 0.88$ || Everyone does at least one, except those who do neither. || M1
 >> $0.88 = 0.70 + 0.45 - P(L \cap S)$ || Use $P(L \cup S) = P(L) + P(S) - P(L \cap S)$. || M1
 >> $P(L \cap S) = 1.15 - 0.88 = 0.27$, so $27\%$ || Solve for the overlap. || A1
+>> [[venn L S | 43% | 27% | 18% | 12%]]
 = $27\%$
 ?? near(0.70+0.45-0.88,0.27)
 (b) [2] Find the probability that a student does exactly one of the two.
@@ -426,6 +439,7 @@ $P(A) = 0.55$, $P(B) = 0.4$ and $P(A \cup B) = 0.73$.
 (a) [2] Find $P(A \cap B)$.
 >> $0.73 = 0.55 + 0.4 - P(A \cap B)$ || Substitute into $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. || M1
 >> $P(A \cap B) = 0.95 - 0.73 = 0.22$ || Solve for the overlap. || A1
+>> [[venn A B | 0.33 | 0.22 | 0.18 | 0.27]]
 = $0.22$
 ?? near(0.55+0.4-0.73,0.22)
 (b) [2] Find $P(A \mid B)$.
@@ -443,6 +457,7 @@ $P(A) = 0.55$, $P(B) = 0.4$ and $P(A \cup B) = 0.73$.
 @@frq Advanced | Two draws with a condition
 A pack holds $7$ working batteries and $3$ dead ones. Two are taken at random without replacement.
 (a) [2] Find the probability that at least one is dead.
+>> [[tree W 7/10 > W 6/9, D 3/9 | D 3/10 > W 7/9, D 2/9]] || W is a working battery and D is a dead one.
 >> $1 - P(\text{both work}) = 1 - \dfrac{7}{10} \times \dfrac{6}{9}$ || Use the complement. After one working battery, $6$ of the $9$ left work. || M1
 >> $= 1 - \dfrac{42}{90} = \dfrac{48}{90} = \dfrac{8}{15}$ || Subtract and simplify the fraction. || A1
 = $\dfrac{8}{15}$
@@ -493,6 +508,7 @@ $P(A) = 0.4$, $P(B) = 0.25$ and $P(A \cap B) = 0.1$. What can you conclude?
 - $A$ and $B$ are mutually exclusive :: The overlap is not $0$.
 - $A$ and $B$ are dependent :: The product rule holds, so they are independent.
 - $P(A \mid B) = 0.25$ :: $P(A \mid B) = \tfrac{0.1}{0.25} = 0.4$.
+>> [[venn A B | 0.3 | 0.1 | 0.15 | 0.45]] || The overlap equals 0.4 × 0.25, so the events are independent.
 >> $P(A) \cdot P(B) = 0.4 \times 0.25 = 0.1$ || Find the product.
 >> $P(A \cap B) = 0.1$ || Compare it with the given intersection. They are equal, so the events are independent.
 @@frq Basic | Use independence
@@ -547,6 +563,7 @@ $A$ and $B$ are independent, $P(A) = p$, $P(B) = p + 0.1$ and $P(A \cup B) = 0.6
 (c) [2] Find the probability that exactly one of $A$ and $B$ happens.
 >> $P(\text{exactly one}) = P(A \cup B) - P(A \cap B) = 0.64 - p(p + 0.1)$ || Take the overlap out of the union. || M1
 >> $= 0.64 - 0.155840\ldots = 0.484 \; (0.484159\ldots)$ || Substitute the unrounded value of $p$. || A1
+>> [[venn A B | 0.192 | 0.156 | 0.292 | 0.360]] || The probability of exactly one event is 0.192 + 0.292.
 = $0.484$
 ?? near(0.64-0.34792*0.44792,0.484)
 
@@ -566,6 +583,7 @@ Machine X makes $60\%$ of the parts and machine Y makes $40\%$. Of these, $2\%$ 
 - $0.05 - 0.02$ :: The difference is not a probability of anything here.
 - $0.4 + 0.05$ :: Multiply along a branch instead of adding.
 - $\dfrac{0.05}{0.07}$ :: This ignores how many parts each machine makes.
+>> [[tree X 0.6 > F 0.02, F' 0.98 | Y 0.4 > F 0.05, F' 0.95]] || F means faulty. Two paths end in F.
 >> $P(F) = 0.6(0.02) + 0.4(0.05) = 0.012 + 0.020 = 0.032$ || Add both paths that end in "faulty". This is the denominator.
 >> $P(Y \mid F) = \dfrac{P(Y)\,P(F \mid Y)}{P(F)} = \dfrac{0.020}{0.032} = 0.625$ || Divide the Y path by the total.
 ?? near(0.02/0.032,0.625)
@@ -575,6 +593,7 @@ A test for a rare condition is positive for $99\%$ of people who have it. Sam's 
 - The test must be wrong :: The test can be accurate and Sam can still be mistaken.
 - The chance is $1\%$ :: $1\%$ is the chance of a negative result for a person who has it.
 - There is no mistake :: The answer also depends on how common the condition is.
+>> [[tree C 0.001 > + 0.99, − 0.01 | C' 0.999 > + 0.02, − 0.98]] || An example for a rare condition C. Most of the positive results come from the lower branch, the people without it.
 >> $P(\text{positive} \mid \text{has it}) = 0.99$ || This is what the test maker states.
 >> $P(\text{has it} \mid \text{positive}) = \dfrac{\text{true positives}}{\text{true positives} + \text{false positives}}$ || This is what Sam wants to know.
 >> If few people have it, false positives can be the larger number || So the two probabilities can be very different.
@@ -604,6 +623,7 @@ A cafe buys $70\%$ of its bread from bakery A and $30\%$ from bakery B. Of the l
 @@frq On-level | A screening test
 $2\%$ of a population has a condition. A test is positive for $95\%$ of people with it and for $8\%$ of people without it.
 (a) [3] Find the probability that a random person tests positive.
+>> [[tree C 0.02 > + 0.95, − 0.05 | C' 0.98 > + 0.08, − 0.92]] || C is the condition and + is a positive test.
 >> $P(C \cap +) = 0.02 \times 0.95 = 0.019$ || Find the path "has it and tests positive". || M1
 >> $P(C' \cap +) = 0.98 \times 0.08 = 0.0784$ || Find the path "does not have it but tests positive". || M1
 >> $P(+) = 0.019 + 0.0784 = 0.0974$ || Add the two paths. || A1
@@ -625,6 +645,9 @@ $2\%$ of a population has a condition. A test is positive for $95\%$ of people w
 ?? 0.0784>0.019
 @@frq Advanced | Three routes and an unknown
 A driver takes route A, B or C with probabilities $0.5$, $0.3$ and $0.2$. The probabilities of being late are $0.1$ for A, $0.2$ for B and $x$ for C. When the driver is late, the probability that they took route C is $\dfrac{4}{15}$.
+
+[[tree A 0.5 > L 0.1, L' 0.9 | B 0.3 > L 0.2, L' 0.8 | C 0.2 > L x, L' 1−x]]
+
 (a) [2] Write $P(\text{late})$ in terms of $x$.
 >> $P(\text{late}) = 0.5(0.1) + 0.3(0.2) + 0.2(x)$ || Add the three paths that end in "late". || M1
 >> $= 0.05 + 0.06 + 0.2x = 0.11 + 0.2x$ || Multiply, then combine the constants. || A1
@@ -659,6 +682,7 @@ $X$ is continuous. What is $P(X = 5)$?
 - It depends on the mean :: The area above a single point is $0$ for any mean.
 - $0.5$ :: This would be the area on one side of the median.
 - It is the height of the curve at $5$ :: The height is not a probability.
+>> [[normal 5 1.5 | 3 7]] || A probability is an area. One single value has no width, so its area is 0.
 >> $P(a < X < b) = $ area under the curve from $a$ to $b$ || Probability is an area for a continuous variable.
 >> $P(X = 5) = P(5 \le X \le 5) = 0$ || The width is $5 - 5 = 0$, so the area is $0$.
 >> $P(X < 5) = P(X \le 5)$ || So the equals sign makes no difference for a continuous variable.
@@ -705,6 +729,7 @@ A discrete variable $X$ has this distribution.
 (b) [2] Find $P(X \ge 1)$ and $P(X > 1)$.
 >> $P(X \ge 1) = 0.35 + 0.3 + 0.25 = 0.9$ || Include $X = 1$. This is also $1 - 0.1$. || A1
 >> $P(X > 1) = 0.3 + 0.25 = 0.55$ || Do not include $X = 1$. || A1
+>> [[bars 0.1 0.35 0.3 0.25 | 0 1 2 3 | xl x | yl P(X = x) | vals | hl 2,3,4]] || The darker bars show X ≥ 1.
 = $0.9$ and $0.55$
 ?? near(0.3+0.25,0.55)
 (c) [2] Find the expected value of $X$.
@@ -728,6 +753,7 @@ A game costs $4$ dollars to play. You roll a fair die. A $6$ pays $12$ dollars, 
 (c) [2] Is the profit discrete or continuous when $w = 6$? List its possible values.
 >> $12 - 4 = 8$, $\; 6 - 4 = 2$ and $0 - 4 = -4$ dollars || Subtract the cost from each payment. || A1
 >> Discrete || Only three separate values are possible. || A1
+>> [[bars 0.5 0.3333 0.1667 | −4 2 8 | xl profit (dollars) | yl probability]] || The profit can take only three values.
 = Discrete: $8$, $2$, $-4$
 ?? 12-4==8 and 6-4==2
 
@@ -758,6 +784,7 @@ $X \sim B(6, 0.2)$. A student writes $P(X = 2) = (0.2)^2(0.8)^4$. What did they 
 - To use $(0.8)^6$ :: Only the $4$ failures use $0.8$.
 - To add $P(X = 0)$ and $P(X = 1)$ :: That would give $P(X \le 2)$.
 - To divide by $6$ :: There is no division in the formula.
+>> [[bars 0.2621 0.3932 0.2458 0.0819 0.0154 0.0015 0.0001 | 0 1 2 3 4 5 6 | xl number of successes | yl probability | hl 3]] || The distribution B(6, 0.2). The height of the darker bar is P(X = 2) = 0.246.
 >> $P(X = r) = \dbinom{n}{r}p^r(1 - p)^{n - r}$ || Write the full formula before you substitute.
 >> $P(X = 2) = \dbinom62(0.2)^2(0.8)^4 = 15(0.04)(0.4096)$ || The student left out $\dbinom62$, the number of orders.
 >> $= 0.246 \; (0.24576)$ || Multiply.
@@ -785,6 +812,7 @@ A machine fills cartons correctly with probability $0.9$. A sample has $12$ cart
 # Method 2: Calculator distribution
 >> Bpd with $x = 10$, $n = 12$, $p = 0.9$ || Use Statistics, DIST, BINOMIAL, Bpd. This gives $P(X = x)$. || M1
 >> $P(X = 10) = 0.230$ || Read the value of $p$. || A1
+>> [[bars 0.0000 0.0005 0.0038 0.0213 0.0852 0.2301 0.3766 0.2824 | 5 6 7 8 9 10 11 12 | xl cartons filled correctly | yl probability | hl 6]] || The darker bar shows P(X = 10).
 = $0.230$
 ?? near(bpdf(12,0.9,10),0.230)
 (c) [2] Find the probability that all $12$ are filled correctly.
@@ -801,11 +829,13 @@ A spinner shows blue with probability $\tfrac14$. It is spun $7$ times.
 # Method 2: Calculator distribution
 >> $X \sim B\left(7, \tfrac14\right)$, Bpd with $x = 3$, $n = 7$, $p = 0.25$ || Write the distribution, then use Bpd for an exact number. || M1
 >> $P(X = 3) = 0.173$ || Read the value of $p$. || A1
+>> [[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 4]] || The darker bar shows P(X = 3).
 = $0.173$
 ?? near(bpdf(7,0.25,3),0.173)
 (b) [2] Find the probability of at least one blue.
 >> $P(X \ge 1) = 1 - P(X = 0) = 1 - \left(\tfrac34\right)^7$ || The opposite of "at least one blue" is "no blues". || M1
 >> $= 0.867 \; (0.866516\ldots)$ || Work out the value on the calculator. || A1
+>> [[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 2,3,4,5,6,7,8]] || The darker bars show at least one blue.
 = $0.867$
 ?? near(1-0.75**7,0.867)
 (c) [3] Find the probability that the third blue comes on the $7$th spin.
@@ -831,6 +861,7 @@ $X \sim B(5, p)$ with $0 < p < 1$.
 >> $10p^2(1 - p)^3 = 0.3$ || Graph $y = 10x^2(1 - x)^3$ and $y = 0.3$ for $0 \le x \le 1$. || M1
 >> $p = 0.289 \; (0.288758\ldots)$ || Use G-Solv, then INTSECT, for the first point. || A1
 >> $p = 0.519 \; (0.518660\ldots)$ || Move right to the second point. || A1
+>> [[plot 0 1 0 0.4 | fn 10x^2(1-x)^3 | ha 0.3 | pt 0.289,0.3 nw 0.289 | pt 0.519,0.3 ne 0.519 | xl p | yl P(X = 2)]]
 = $p = 0.289$ or $p = 0.519$
 ?? near([nsolve(10*p**2*(1-p)**3-0.3,p,0.29),nsolve(10*p**2*(1-p)**3-0.3,p,0.52)],[0.289,0.519])
 
@@ -842,6 +873,7 @@ $X \sim B(20, 0.3)$ and your calculator finds $P(X \le k)$. How do you find $P(X
 - $1 - P(X \le 8)$ :: This removes $X = 8$, which should be included.
 - $P(X \le 8)$ :: This is "$8$ or less".
 - $1 - P(X = 7)$ :: This removes only one value.
+>> [[bars 0.0008 0.0068 0.0278 0.0716 0.1304 0.1789 0.1916 0.1643 0.1144 0.0654 0.0308 0.0120 0.0039 0.0010 0.0002 | 0 _ 2 _ 4 _ 6 _ 8 _ 10 _ 12 _ 14 | xl number of successes | yl probability | hl 9,10,11,12,13,14,15]] || The darker bars show X ≥ 8. The lighter bars, up to 7, are P(X ≤ 7).
 >> $\{8, 9, \ldots, 20\}$ is everything except $\{0, 1, \ldots, 7\}$ || List the values if you are not sure.
 >> $P(X \ge 8) = 1 - P(X \le 7)$ || Use the complement.
 >> $= 1 - 0.772271\ldots = 0.228$ || Use Bcd for $P(X \le 7)$.
@@ -860,6 +892,7 @@ Which is equal to $P(3 \le X \le 6)$ for a binomial variable $X$?
 - $P(X \le 6) - P(X \le 3)$ :: This removes $X = 3$.
 - $P(X \le 6) - P(X \ge 3)$ :: The two parts overlap, so this is not a count of $3$ to $6$.
 - $P(X \le 5) - P(X \le 2)$ :: This leaves out $X = 6$.
+>> [[bars 0.0025 0.0207 0.0763 0.1665 0.2384 0.2340 0.1596 0.0746 0.0229 0.0042 0.0003 | 0 1 2 3 4 5 6 7 8 9 10 | xl number of successes | yl probability | hl 4,5,6,7]] || An example. Taking P(X ≤ 2) away from P(X ≤ 6) leaves the bars from 3 to 6.
 >> $P(X \le 6)$ counts $0, 1, 2, 3, 4, 5, 6$ || Write the values.
 >> $P(X \le 2)$ counts $0, 1, 2$ || These are the values below $3$, which you do not want.
 >> $P(X \le 6) - P(X \le 2)$ counts $3, 4, 5, 6$ || Subtract. $X = 3$ stays in, because the range includes it.
@@ -869,6 +902,7 @@ A company says $5\%$ of its bulbs are faulty. In a sample of $40$, there are $9$
 - The company is certainly lying :: A very unlikely result is not impossible.
 - The real rate is $0.01\%$ :: This is the chance of the result, not the fault rate.
 - The model shows that $9$ faulty bulbs is normal :: The expected number is $2$.
+>> [[bars 0.1285 0.2706 0.2777 0.1851 0.0901 0.0342 0.0105 0.0027 0.0006 0.0001 0.0000 0.0000 0.0000 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl faulty bulbs in 40 | yl probability | hl 10,11,12,13]] || If the rate were 5%, a result of 9 would be far out in the tail.
 >> $E(X) = np = 40(0.05) = 2$ || Find the number of faulty bulbs that the model expects.
 >> $P(X \ge 9) = 0.000130$ || Nine or more would happen in about $1$ of $8000$ samples if the claim were true.
 >> The real rate is probably higher than $5\%$ || This is strong evidence, but it is not a proof.
@@ -877,11 +911,13 @@ A company says $5\%$ of its bulbs are faulty. In a sample of $40$, there are $9$
 $X \sim B(16, 0.35)$. Find each probability.
 (a) [1] $P(X \le 4)$
 >> $P(X \le 4) = 0.289 \; (0.289206\ldots)$ || Use Bcd with lower $0$, upper $4$, $n = 16$ and $p = 0.35$. || A1
+>> [[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 1,2,3,4,5]]
 = $0.289$
 ?? near(bcdf(16,0.35,4),0.289)
 (b) [2] $P(X > 7)$
 >> $P(X > 7) = P(X \ge 8) = 1 - P(X \le 7)$ || "More than $7$" starts at $8$. || M1
 >> $= 1 - 0.840594\ldots = 0.159 \; (0.159405\ldots)$ || Use Bcd. You can also enter lower $8$ and upper $16$. || A1
+>> [[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 9,10,11,12,13]]
 = $0.159$
 ?? near(1-bcdf(16,0.35,7),0.159)
 (c) [1] $E(X)$
@@ -899,6 +935,7 @@ A bus has $30$ seats, and the company sells $33$ tickets. Each passenger comes w
 >> $P(X > 30) = P(X \ge 31)$ || There are not enough seats when more than $30$ passengers come. || M1
 >> $= 1 - P(X \le 30) = 1 - 0.774505\ldots$ || Use the complement and Bcd, or enter lower $31$ and upper $33$. || M1
 >> $= 0.225 \; (0.225494\ldots)$ || Subtract. || A1
+>> [[bars 0.0002 0.0009 0.0030 0.0093 0.0244 0.0551 0.1048 0.1647 0.2083 0.2037 0.1445 0.0662 0.0147 | 21 22 23 24 25 26 27 28 29 30 31 32 33 | xl passengers who come | yl probability | hl 11,12,13]] || There are not enough seats when 31, 32 or 33 passengers come.
 = $0.225$
 ?? near(1-bcdf(33,0.88,30),0.225)
 (c) [2] The bus runs $5$ nights a week. Find the probability that there are enough seats on every night of a week.
@@ -911,6 +948,7 @@ A player scores a free throw with probability $0.7$.
 (a) [2] In a set of $10$ throws, find the probability that the player scores at least $8$.
 >> $X \sim B(10, 0.7)$, $\; P(X \ge 8) = 1 - P(X \le 7)$ || Write the distribution, then use the complement. || M1
 >> $= 1 - 0.617217\ldots = 0.383 \; (0.382782\ldots)$ || Use Bcd. || A1
+>> [[bars 0.0001 0.0014 0.0090 0.0368 0.1029 0.2001 0.2668 0.2335 0.1211 0.0282 | 1 2 3 4 5 6 7 8 9 10 | xl scores in 10 throws | yl probability | hl 8,9,10]]
 = $0.383$
 ?? near(1-bcdf(10,0.7,7),0.383)
 (b) [3] The player throws $6$ sets of $10$. Find the probability of at least $8$ scores in exactly $2$ of the sets.
@@ -938,6 +976,7 @@ $X$ is normally distributed with mean $50$. What is $P(X > 50)$?
 - It depends on the standard deviation :: The mean splits the area in half for any standard deviation.
 - $0$ :: This is $P(X = 50)$.
 - $1$ :: This is the total area under the curve.
+>> [[normal 50 10 | 50 oo | in 0.5]] || The curve is symmetric about the mean.
 >> The curve is symmetric about $\mu = 50$ || Sketch the curve and mark the mean.
 >> $P(X < 50) = P(X > 50)$ and they add to $1$ || The total area under the curve is $1$.
 >> $P(X > 50) = \tfrac12 = 0.5$ || Each side has half of the area.
@@ -947,6 +986,7 @@ Two normal curves have the same mean. Curve A is taller and narrower than curve 
 - A has a larger standard deviation :: A larger spread makes the curve wider and lower.
 - A has more data :: The area under each curve is $1$.
 - A has a larger mean :: The means are the same, so the curves have the same center.
+>> [[plot -5 5 0 1 | fn 0.8/7.389^(x^2) | fd 0.4/1.6487^(x^2) | noyt | tag 0.5,0.6 e A | tag 1.7,0.12 ne B]] || Both curves have the same area, so the narrower one must be taller.
 >> Area under each curve $= 1$ || Both are probability distributions.
 >> Taller means narrower || With the same area, a curve with more height has less width.
 >> $\sigma_A < \sigma_B$ || The standard deviation measures the spread.
@@ -964,6 +1004,7 @@ For a normal distribution, about $68\%$ of the values are within $1$ standard de
 - $32\%$ :: This includes the values below $162$ cm.
 - $34\%$ :: This is the part between $170$ and $178$.
 - $68\%$ :: This is the part between $162$ and $178$.
+>> [[normal 170 8 | 178 oo | in 16%]]
 >> $178 = 170 + 8 = \mu + \sigma$ || The value is one standard deviation above the mean.
 >> $100\% - 68\% = 32\%$ || Find the percentage outside $\mu \pm \sigma$.
 >> $\dfrac{32\%}{2} = 16\%$ || Half of it is on the right, because the curve is symmetric.
@@ -980,6 +1021,7 @@ The masses of apples are normally distributed with mean $150$ g and standard dev
 (b) [2] Find $P(140 < X < 155)$.
 >> $P(140 < X < 155)$ || Sketch the curve and shade the area between $140$ and $155$. || M1
 >> $= 0.459 \; (0.459210\ldots)$ || Use Ncd with lower $140$, upper $155$, $\sigma = 12$ and $\mu = 150$. || A1
+>> [[normal 150 12 | 140 155 | in 0.459]]
 = $0.459$
 ?? near(ncdf(140,155,150,12),0.459)
 @@frq On-level | Bottles
@@ -987,6 +1029,7 @@ A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505
 (a) [2] Find the probability that a bottle is rejected.
 >> $X \sim N(505, 4^2)$, $\; P(X < 498)$ || Write the distribution and the probability. || M1
 >> $= 0.0401 \; (0.0400591\ldots)$ || Use Ncd with lower $-10^{99}$, upper $498$, $\sigma = 4$ and $\mu = 505$. || A1
+>> [[normal 505 4 | -oo 498 | in 0.0401 | xl volume (ml)]]
 = $0.0401$
 ?? near(ncdf(-oo,498,505,4),0.0401)
 (b) [2] In a batch of $2000$ bottles, about how many are rejected?
@@ -998,6 +1041,7 @@ A machine fills bottles with $X$ ml of juice, where $X$ is normal with mean $505
 >> $P(X > 510 \mid X \ge 498) = \dfrac{P(X > 510)}{P(X \ge 498)}$ || Use $P(A \mid B) = \tfrac{P(A \cap B)}{P(B)}$. Every bottle above $510$ is also above $498$. || M1
 >> $= \dfrac{0.105649\ldots}{1 - 0.0400591\ldots}$ || Use Ncd for the numerator and the complement of part (a) for the denominator. || A1
 >> $= 0.110 \; (0.110058\ldots)$ || Divide the unrounded values. || A1
+>> [[normal 505 4 | 510 oo | in 0.106 | xl volume (ml)]]
 = $0.110$
 ?? near(ncdf(510,oo,505,4)/ncdf(498,oo,505,4),0.110)
 @@frq Advanced | Normal, then binomial
@@ -1005,6 +1049,7 @@ The time a student takes to travel to school is normal with mean $32$ minutes an
 (a) [2] Find the probability of being late on one day.
 >> $X \sim N(32, 5^2)$, $\; P(X > 40)$ || Write the distribution and the probability. || M1
 >> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd with lower $40$, upper $10^{99}$, $\sigma = 5$ and $\mu = 32$. || A1
+>> [[normal 32 5 | 40 oo | in 0.0548 | xl time (minutes)]]
 = $0.0548$
 ?? near(ncdf(40,oo,32,5),0.0548)
 (b) [3] Find the probability of being late on at least $2$ of $20$ school days. Assume the days are independent.
@@ -1027,6 +1072,7 @@ $X$ is normal, and you want the value $k$ with $P(X > k) = 0.1$. Your calculator
 - $0.1$ :: This gives the value with $0.1$ below it.
 - $0.4$ :: This is the area between the mean and $k$.
 - $0.05$ :: This is for a tail of $0.05$ on each side.
+>> [[normal 0 1 | -oo 1.2816 | lab k | mean μ | in 0.9]] || The area on the left of k is 1 − 0.1 = 0.9.
 >> $P(X > k) = 0.1$, so $P(X < k) = 1 - 0.1 = 0.9$ || The total area is $1$. Sketch the curve and shade the left side.
 >> InvN with area $0.9$ || The calculator uses the area from the far left up to $k$.
 @@mcq Key idea
@@ -1035,6 +1081,7 @@ When do you use the inverse normal command instead of the normal cumulative comm
 - When you know the value and want the probability :: This is the cumulative command.
 - When the mean is $0$ :: Both commands work for any mean.
 - When the probability is less than $0.5$ :: Both commands work for any probability.
+>> [[normal 0 1 | -oo 0.6 | lab ? | mean μ | in area]] || Here the area is known and the value on the axis is not.
 >> Ncd: value $\to$ probability || You know the boundaries and want the area.
 >> InvN: probability $\to$ value || You know the area and want the boundary.
 @@mcq Common mistake
@@ -1043,6 +1090,7 @@ You want the middle $80\%$ of a normal distribution. A student enters a left are
 - $0.8$ :: This puts all $20\%$ in the right tail.
 - $0.6$ :: The right tail should be $0.1$.
 - $0.4$ :: This is the area from the mean to the upper boundary.
+>> [[normal 0 1 | -1.2816 1.2816 | lab a b | mean μ | in 80%]] || 10% is left in each tail, so the area on the left of b is 0.1 + 0.8 = 0.9.
 >> $100\% - 80\% = 20\%$, so there is $10\%$ in each tail || The middle is symmetric, so split the rest equally.
 >> $0.1 + 0.8 = 0.9$ || The area on the left of the upper boundary is the left tail plus the middle.
 @@mcq Conclusion
@@ -1051,6 +1099,7 @@ A value in a normal distribution has the $z$-score $-1.5$. What does this mean?
 - It is $1.5$ units below the mean :: A $z$-score counts standard deviations, not units.
 - Its probability is $-1.5$ :: A probability is never negative.
 - It is $1.5$ standard deviations above the mean :: That would be a positive $z$-score.
+>> [[normal 0 1 | -oo -1.5 | lab μ−1.5σ | mean μ]] || The value is 1.5 standard deviations to the left of the mean.
 >> $z = \dfrac{x - \mu}{\sigma} = -1.5$ || Write the $z$-score formula.
 >> $x = \mu - 1.5\sigma$ || Multiply by $\sigma$ and add $\mu$. The value is $1.5$ standard deviations **below** the mean.
 @@frq Basic | Find a boundary
@@ -1058,11 +1107,13 @@ Test scores are normal with mean $64$ and standard deviation $9$.
 (a) [2] $75\%$ of students score less than $a$. Find $a$.
 >> $P(X < a) = 0.75$, where $X \sim N(64, 9^2)$ || The area is already on the left of $a$. || M1
 >> $a = 70.1 \; (70.0704\ldots)$ || Use InvN with tail Left, area $0.75$, $\sigma = 9$ and $\mu = 64$. || A1
+>> [[normal 64 9 | -oo 70.1 | in 75% | lab a]]
 = $a = 70.1$
 ?? near(invn(0.75,64,9),70.1)
 (b) [2] The top $5\%$ of students receive a prize. Find the lowest score that receives a prize.
 >> $P(X > k) = 0.05$, so $P(X < k) = 0.95$ || The top $5\%$ is on the right, so find the area on the left. || M1
 >> $k = 78.8 \; (78.8036\ldots)$ || Use InvN with tail Left and area $0.95$. || A1
+>> [[normal 64 9 | 78.8 oo | in 5%]]
 = $78.8$
 ?? near(invn(0.95,64,9),78.8)
 @@frq On-level | The middle of the data
@@ -1071,21 +1122,25 @@ The lengths of fish in a lake are normal with mean $28$ cm and standard deviatio
 >> $\dfrac{1 - 0.90}{2} = 0.05$ in each tail || The interval is symmetric, so split the $10\%$ outside. || M1
 >> Lower: $P(X < a) = 0.05$, so $a = 22.2 \; (22.2430\ldots)$ cm || Use InvN with area $0.05$, $\sigma = 3.5$ and $\mu = 28$. || A1
 >> Upper: $P(X < b) = 0.95$, so $b = 33.8 \; (33.7569\ldots)$ cm || Use InvN with area $0.95$. Check: both are $5.757$ cm from the mean. || A1
+>> [[normal 28 3.5 | 22.2 33.8 | in 90% | xl length (cm)]]
 = From $22.2$ cm to $33.8$ cm
 ?? near([invn(0.05,28,3.5),invn(0.95,28,3.5)],[22.2,33.8])
 (b) [2] Find the interquartile range.
 >> $Q_1 = 25.6392\ldots$ and $Q_3 = 30.3607\ldots$ || The quartiles have left areas $0.25$ and $0.75$. Use InvN twice. || M1
 >> $\text{IQR} = Q_3 - Q_1 = 4.72 \; (4.72142\ldots)$ cm || Subtract the unrounded values. || A1
+>> [[normal 28 3.5 | 25.6 30.4 | in 50% | xl length (cm)]]
 = $4.72$ cm
 ?? near(invn(0.75,28,3.5)-invn(0.25,28,3.5),4.72)
 @@frq Advanced | Unknown mean and standard deviation
 (a) [3] $X$ is normal with standard deviation $6$, and $P(X < 40) = 0.3$. Find the mean.
+>> [[normal 43.1 6 | -oo 40 | mean μ | in 0.3]]
 >> $P(Z < z) = 0.3$ gives $z = -0.524400\ldots$ || Use InvN with area $0.3$, $\sigma = 1$ and $\mu = 0$ to find the $z$-score. || M1
 >> $z = \dfrac{x - \mu}{\sigma}$, so $\dfrac{40 - \mu}{6} = -0.524400\ldots$ || Substitute $x = 40$ and $\sigma = 6$. || M1
 >> $\mu = 40 + 6(0.524400\ldots) = 43.1 \; (43.1464\ldots)$ || Multiply by $6$, then solve for $\mu$. || A1
 = $\mu = 43.1$
 ?? near(40-6*invn(0.3,0,1),43.1)
 (b) [5] $Y$ is normal, with $P(Y < 12) = 0.1$ and $P(Y < 20) = 0.8$. Find its mean and standard deviation.
+>> [[normal 16.8 3.77 | 12 20 | mean μ | in 0.7]] || 0.1 is below 12 and 0.2 is above 20, so 0.7 is between them.
 >> $z_1 = -1.28155\ldots$ and $z_2 = 0.841621\ldots$ || Use InvN with $\sigma = 1$, $\mu = 0$ and the left areas $0.1$ and $0.8$. || M1
 >> $\dfrac{12 - \mu}{\sigma} = -1.28155\ldots$, so $12 = \mu - 1.28155\ldots\,\sigma$ || Use $z = \tfrac{x - \mu}{\sigma}$ with the first value. || A1
 >> $\dfrac{20 - \mu}{\sigma} = 0.841621\ldots$, so $20 = \mu + 0.841621\ldots\,\sigma$ || Do the same with the second value. || A1

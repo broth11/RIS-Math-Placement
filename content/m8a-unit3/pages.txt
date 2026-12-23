@@ -6,6 +6,7 @@ On a number line, an open circle at $3$ means
 - $3$ is a solution :: A closed circle shows that.
 - $3$ is the only solution :: An inequality has many solutions.
 - there are no solutions :: The shading shows the solutions.
+>> [[nl 0 8 1 | (3,oo)]] || The graph of x > 3. The number 3 itself is not included.
 >> Open circle: the end value is left out || Recall the graph symbols.
 @@mcq Key idea
 Which inequality says "you must be at least $12$ years old"?
@@ -13,6 +14,7 @@ Which inequality says "you must be at least $12$ years old"?
 - $a > 12$ :: This leaves out $12$.
 - $a \le 12$ :: This means at most $12$.
 - $a < 12$ :: This means under $12$.
+>> [[nl 8 16 1 | [12,oo)]] || The closed circle shows that 12 is included.
 >> At least $12$ means $12$ or more || Translate the phrase.
 @@mcq Common mistake
 A student graphs $x < -2$ by shading to the right of $-2$. What is wrong?
@@ -20,6 +22,7 @@ A student graphs $x < -2$ by shading to the right of $-2$. What is wrong?
 - The circle should be closed :: $-2$ is not included.
 - Negative numbers cannot be graphed :: Every real number has a place.
 - Nothing is wrong :: Test $0$: $0 < -2$ is false.
+>> [[nl -6 4 1 | (-oo,-2)]] || The graph of x < −2.
 >> $-3 < -2$ is true and $0 < -2$ is false || Test a point on each side.
 @@frq Basic | From words
 (a) [2] Write an inequality for "a number $n$ decreased by $4$ is more than $9$".
@@ -49,6 +52,7 @@ A parcel is accepted if its mass $m$ kg is more than $0$ and no more than $20$.
 (a) [2] Write this as two inequalities.
 >> $m > 0$ || Turn "more than $0$" into a symbol. || A1
 >> $m \le 20$ || Turn "no more than $20$" into a symbol. || A1
+>> [[nl -4 24 4 | (0,20]]] || 0 is not included and 20 is included.
 = $m > 0$ and $m \le 20$
 ?? 20<=20
 (b) [2] How many whole-number masses are accepted?
@@ -79,6 +83,7 @@ A student solves $5 < x + 8$ and writes $x < -3$. What went wrong?
 - $8$ should be added :: Subtract $8$ to undo $+8$.
 - The answer should be $x > 13$ :: $5 - 8 = -3$.
 - Nothing went wrong :: Test $x = 0$: $5 < 8$ is true.
+>> [[nl -8 4 1 | (-3,oo)]] || The graph of x > −3.
 >> $5 - 8 < x$, so $x > -3$ || Read the inequality from the variable's side.
 ?? 5<0+8
 @@frq Basic | One step
@@ -86,17 +91,20 @@ Solve and graph each inequality.
 (a) [2] $x + 6 \le 2$
 >> $x \le 2 - 6$ || Subtract $6$ from both sides. || M1
 >> $x \le -4$ || Work out the right side. || A1
+>> [[nl -8 2 1 | (-oo,-4]]]
 = $x \le -4$
 ?? -4+6<=2
 (b) [2] $y - 9 > -5$
 >> $y > -5 + 9$ || Add $9$ to both sides. || M1
 >> $y > 4$ || Work out the right side. || A1
+>> [[nl 0 9 1 | (4,oo)]]
 = $y > 4$
 ?? 5-9>-5
 @@frq On-level | Fractions and decimals
 (a) [2] Solve $-2.6 \ge n - 4.1$.
 >> $-2.6 + 4.1 \ge n$ || Add $4.1$ to both sides. || M1
 >> $n \le 1.5$ || Write the variable first. || A1
+>> [[nl -1 4 0.5 | (-oo,1.5]]]
 = $n \le 1.5$
 ?? abs((-2.6+4.1)-1.5)<1e-9
 (b) [2] Solve $p + \dfrac{2}{3} < \dfrac{1}{4}$.
@@ -110,6 +118,7 @@ You have $500$ baht. You have spent $285$ baht and want to keep at least $60$ ba
 >> $285 + s + 60 \le 500$ || All the spending and the bus money fit inside $500$. || M1
 >> $s + 345 \le 500$ || Add the known amounts. || M1
 >> $s \le 155$ || Subtract $345$ from both sides. || A1
+>> [[nl 0 200 20 | [0,155]]] || The extra amount cannot be negative.
 = $s \le 155$
 ?? 285+155+60==500
 (b) [1] Can you buy something for $160$ baht?
@@ -133,6 +142,7 @@ To solve $-\dfrac{x}{4} \ge 3$,
 - multiply both sides by $-4$ and keep the sign :: Multiplying by a negative reverses it.
 - multiply both sides by $4$ :: Then the left side is still negative.
 - add $4$ to both sides :: The $4$ is dividing.
+>> [[nl -16 -8 1 | (-oo,-12]]] || The solution is x ≤ −12.
 >> $x \le -12$ || Multiply by $-4$ and turn the sign.
 ?? -(-12)/4>=3
 @@mcq Common mistake
@@ -141,6 +151,7 @@ A student solves $5x < -20$ and writes $x > -4$. What is wrong?
 - $-20 \div 5$ is $4$ :: It is $-4$.
 - The sign must reverse because $-20$ is negative :: Only the number you divide by matters.
 - Nothing is wrong :: Test $x = 0$: $0 < -20$ is false.
+>> [[nl -8 0 1 | (-oo,-4)]] || The graph of x < −4. For example, 5(−5) = −25 is less than −20.
 >> $x < -4$ || Divide by $5$ and keep the sign.
 ?? 5*(-5)<-20
 @@frq Basic | One step
@@ -148,22 +159,26 @@ Solve each inequality.
 (a) [2] $6x \le 42$
 >> $x \le 42 \div 6$ || Divide both sides by $6$. || M1
 >> $x \le 7$ || Keep the sign, since $6 > 0$. || A1
+>> [[nl 2 10 1 | (-oo,7]]]
 = $x \le 7$
 ?? 6*7<=42
 (b) [2] $-3y < 18$
 >> $y > 18 \div (-3)$ || Divide by $-3$ and reverse the sign. || M1
 >> $y > -6$ || Work out the quotient. || A1
+>> [[nl -9 0 1 | (-6,oo)]]
 = $y > -6$
 ?? -3*(-5)<18
 @@frq On-level | Fraction coefficients
 (a) [2] Solve $-\dfrac{2}{5}w > 8$.
 >> $w < 8 \times \left(-\dfrac52\right)$ || Multiply by the reciprocal and reverse the sign. || M1
 >> $w < -20$ || Work out the product. || A1
+>> [[nl -26 -14 2 | (-oo,-20)]]
 = $w < -20$
 ?? -R(2,5)*(-21)>8
 (b) [2] Solve $\dfrac{m}{-1.5} \le -4$.
 >> $m \ge (-4)(-1.5)$ || Multiply by $-1.5$ and reverse the sign. || M1
 >> $m \ge 6$ || Work out the product. || A1
+>> [[nl 2 11 1 | [6,oo)]]
 = $m \ge 6$
 ?? 6/(-1.5)<=-4
 @@frq Advanced | A letter as coefficient
@@ -187,6 +202,7 @@ Solving $2(x + 1) > 2x - 3$ leads to $2 > -3$. The solution is
 - no solution :: The statement is true, not false.
 - $x > -3$ :: The $x$ terms cancel.
 - $x = 2$ :: There is no single value.
+>> [[nl -4 4 1 | (-oo,oo)]] || Every number on the line is a solution.
 >> A true statement means every $x$ works || Read the final statement.
 ?? 2>-3
 @@mcq First step
@@ -210,11 +226,13 @@ Solve each inequality.
 (a) [2] $4x - 7 > 13$
 >> $4x > 20$ || Add $7$ to both sides. || M1
 >> $x > 5$ || Divide by $4$. || A1
+>> [[nl 1 10 1 | (5,oo)]]
 = $x > 5$
 ?? 4*6-7>13
 (b) [2] $\dfrac{n}{-2} + 3 \le 8$
 >> $\dfrac{n}{-2} \le 5$ || Subtract $3$. || M1
 >> $n \ge -10$ || Multiply by $-2$ and reverse the sign. || A1
+>> [[nl -14 -4 1 | [-10,oo)]]
 = $n \ge -10$
 ?? (-10)/(-2)+3<=8
 @@frq On-level | Variables on both sides
@@ -222,6 +240,7 @@ Solve each inequality.
 >> $5x - 10 \ge 8x + 11$ || Multiply out the bracket. || M1
 >> $-3x \ge 21$ || Subtract $8x$ and add $10$. || M1
 >> $x \le -7$ || Divide by $-3$ and reverse the sign. || A1
+>> [[nl -12 -2 1 | (-oo,-7]]]
 = $x \le -7$
 ?? 5*(-7-2)>=8*(-7)+11
 (b) [2] Solve $3(2x + 1) < 6x - 4$.
@@ -250,6 +269,7 @@ The boundary of $y \ge 2x - 1$ is drawn
 - dashed :: Dashed lines are for $<$ and $>$.
 - not at all :: The line separates the two sides.
 - as two lines :: There is one boundary.
+>> [[plot -6 6 -4.5 4.5 | grid | half 2,-1 >=]] || The line is solid because points on it are solutions.
 >> $\ge$ includes the line || Match the sign with the line style.
 @@mcq First step
 To decide which side of $3x + 2y < 6$ to shade,
@@ -257,6 +277,7 @@ To decide which side of $3x + 2y < 6$ to shade,
 - always shade below :: The side depends on the inequality.
 - shade the side with the larger numbers :: Test a point instead.
 - shade both sides :: Only one side works.
+>> [[plot -4 6 -3 5 | grid | half -1.5,3 < | pt 0,0 sw (0, 0)]] || (0, 0) makes 0 < 6 true, so the side with (0, 0) is shaded.
 >> $3(0) + 2(0) = 0 < 6$ || Test a point not on the line.
 ?? 0<6
 @@mcq Common mistake
@@ -265,6 +286,7 @@ A student rewrites $-y > x - 3$ as $y > -x + 3$. What is wrong?
 - $x$ keeps its sign :: Every term is divided by $-1$.
 - The $3$ should be $-3$ :: $-3 \div (-1) = 3$.
 - Nothing is wrong :: Test $(0, 0)$: $0 > 3$ is false.
+>> [[plot -6 6 -4.5 4.5 | grid | half -1,3 <]] || The solutions are below the line y = −x + 3.
 >> $y < -x + 3$ || Divide by $-1$ and turn the sign.
 ?? 0<-0+3
 @@frq Basic | Is it a solution
@@ -272,11 +294,13 @@ The inequality is $y > x - 4$.
 (a) [2] Is $(3, 0)$ a solution?
 >> $0 > 3 - 4 = -1$ || Substitute the point. || M1
 >> Yes || The statement is true. || A1
+>> [[plot -4 8 -5 4 | grid | half 1,-4 > | pt 3,0 n (3, 0)]] || (3, 0) is in the shaded region.
 = Yes
 ?? 0>3-4
 (b) [2] Is $(5, 1)$ a solution?
 >> $1 > 5 - 4 = 1$ is false || Substitute the point. || M1
 >> No, it lies on the dashed line || A strict sign leaves out the line. || A1
+>> [[plot -4 8 -5 4 | grid | half 1,-4 > | pt 5,1 e (5, 1)]] || (5, 1) is on the dashed line, so it is not included.
 = No
 ?? not (1>5-4)
 @@frq On-level | Read the graph
@@ -299,5 +323,6 @@ Tickets cost $80$ baht for students and $150$ baht for adults. A group can spend
 >> $80s + 600 \le 1200$ || Substitute $a = 4$. || M1
 >> $s \le 7.5$ || Subtract $600$ and divide by $80$. || M1
 >> $7$ students || Round down to a whole number. || A1
+>> [[plot 0 18 0 10 | half -0.5333,8 <= | ha 4 | pt 7,4 n (7, 4) | xl students s | yl adults a]] || Along the dashed line a = 4, the last whole number inside the region is s = 7.
 = $7$
 ?? 80*7+600<=1200 and 80*8+600>1200

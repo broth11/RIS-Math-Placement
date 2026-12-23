@@ -7,6 +7,7 @@ The range of $y = \sqrt{x} + 6$ is
 - $y \ge 0$ :: The graph is shifted up.
 - $x \ge 6$ :: That describes $x$, not $y$.
 - all real numbers :: A square root cannot be negative.
+>> [[plot -1 10 -1 10 | grid | root 1,0,6 | pt 0,6 nw (0, 6)]] || The lowest point is (0, 6).
 >> $\sqrt{x} \ge 0$, so $y \ge 6$ || Add $6$ to the smallest root.
 @@frq 1,2 | Advanced | Root meets line
 The curve is $y = \sqrt{x + 10}$ and the line is $y = x - 2$.
@@ -15,5 +16,6 @@ The curve is $y = \sqrt{x + 10}$ and the line is $y = x - 2$.
 >> $x^2 - 5x - 6 = 0$ || Collect on one side. || M1
 >> $x = 6$ or $x = -1$; only $6$ works || Check both values in the equation. || R1
 >> $(6, 4)$ || Find the value of $y$. || A1
+>> [[plot -12 10 -4 6 | grid | root 1,-10,0 | dash 1,-2 | pt 6,4 se (6, 4)]]
 = $(6, 4)$
 ?? sqrt(16)==6-2 and sqrt(9)!=-1-2

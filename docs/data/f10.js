@@ -45,6 +45,10 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "f": "[[plot -3 10 -1 4 | grid | root 1,0,0 | pt 0,0 se (0, 0)]]",
+       "c": "The graph starts at x = 0 and has no points to the left."
+      },
+      {
        "w": "The number under the root cannot be negative",
        "r": "State the restriction."
       }
@@ -79,6 +83,10 @@ window.UNITS.f10={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -1 15 -1 4 | grid | root 1,5,0 | pt 5,0 nw (5, 0)]]",
+       "c": "The graph starts at x = 5."
+      },
       {
        "w": "$x - 5 \\ge 0$",
        "r": "Set the inside at least $0$."
@@ -115,6 +123,10 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "f": "[[plot -1 12 -1 6 | grid | root -1,0,4 | pt 0,4 ne (0, 4)]]",
+       "c": "The highest point is (0, 4)."
+      },
+      {
        "w": "$-\\sqrt{x} \\le 0$, so $y \\le 4$",
        "r": "Think about the sign of the root."
       }
@@ -142,6 +154,10 @@ window.UNITS.f10={
          "w": "$5$",
          "r": "Take the square root of $25$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 30 0 7 | root 1,0,0 | pt 4,2 se (4, 2) | pt 25,5 se (25, 5)]]",
+         "c": ""
         }
        ],
        "ans": "$0, 2, 5$"
@@ -188,6 +204,10 @@ window.UNITS.f10={
          "w": "$y = -8$",
          "r": "Put $x = 11$ into the rule.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 14 -10 3 | root -2,-5,0 | pt -5,0 ne (−5, 0) | pt 11,-8 ne (11, −8)]]",
+         "c": ""
         }
        ],
        "ans": "$x \\ge -5$, $y \\le 0$, $-8$"
@@ -239,6 +259,10 @@ window.UNITS.f10={
          "w": "$x = 1$",
          "r": "Square both sides and subtract $3$.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -3 4 | grid | root 1,-3,-2 | fd sqrt(x) | pt -3,-2 e (−3, −2) | pt 1,0 n (1, 0)]]",
+         "c": "The dashed curve is y = √x."
         }
        ],
        "ans": "$(1, 0)$"
@@ -327,6 +351,10 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "f": "[[plot -2 18 -6 6 | root 1,0,0 | dash 0,-4]]",
+       "c": "The graph of y = √x never reaches y = −4."
+      },
+      {
        "w": "$\\sqrt{x} \\ge 0$",
        "r": "Compare the signs."
       }
@@ -361,6 +389,10 @@ window.UNITS.f10={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -3 6 -3 5 | grid | root 1.4142,-1.5,0 | dash 1,0 | pt 3,3 se (3, 3) | open -1,-1]]",
+       "c": "The curve and the line meet only at x = 3. At x = −1 the curve is above the x-axis and the line is below it."
+      },
       {
        "w": "$\\sqrt{2(-1) + 3} = 1 \\ne -1$",
        "r": "Put each value back."
@@ -478,6 +510,10 @@ window.UNITS.f10={
          "w": "$x = 4$",
          "r": "Keep only the true solution.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -5 8 -4 7 | grid | root 1.4142,-4,0 | dash 1,0 | pt 4,4 se (4, 4)]]",
+         "c": "The curve meets the line y = x only at x = 4."
         }
        ],
        "ans": "$x = 4$"
@@ -496,6 +532,10 @@ window.UNITS.f10={
          "w": "$x = 4$, which gives $\\sqrt{11}$ on both sides",
          "r": "Solve and check.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -8 10 -1 6 | grid | root 1.7321,0.3333,0 | root 1,-7,0 | pt 4,3.3166 se x = 4]]",
+         "c": ""
         }
        ],
        "ans": "$4$"
@@ -523,7 +563,7 @@ window.UNITS.f10={
      "id": "f10-p3-m1",
      "type": "mcq",
      "kind": "Definition",
-     "stem": "In $a^2 + b^2 = c^2$, which side is $c$?",
+     "stem": "In $a^2 + b^2 = c^2$, which side is $c$?\n\n[[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 b | side 4,3 4,0 a | side 0,0 4,3 c]]",
      "opts": [
       {
        "t": "The hypotenuse",
@@ -558,7 +598,7 @@ window.UNITS.f10={
      "id": "f10-p3-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "A right triangle has legs $6$ and $8$. What is the hypotenuse?",
+     "stem": "A right triangle has legs $6$ and $8$. What is the hypotenuse?\n\n[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 ?]]",
      "opts": [
       {
        "t": "$\\sqrt{28}$",
@@ -597,7 +637,7 @@ window.UNITS.f10={
      "id": "f10-p3-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?",
+     "stem": "A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?\n\n[[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 ? | side 12,5 12,0 5 | side 0,0 12,5 13]]",
      "opts": [
       {
        "t": "They should subtract: $13^2 - 5^2$",
@@ -638,7 +678,7 @@ window.UNITS.f10={
       {
        "label": "a",
        "marks": 2,
-       "text": "A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.",
+       "text": "A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.\n\n[[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 ?]]",
        "sol": [
         {
          "w": "$c^2 = 9^2 + 12^2 = 225$",
@@ -656,7 +696,7 @@ window.UNITS.f10={
       {
        "label": "b",
        "marks": 2,
-       "text": "A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.",
+       "text": "A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.\n\n[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 ? | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]",
        "sol": [
         {
          "w": "$b^2 = 17^2 - 8^2 = 225$",
@@ -679,7 +719,7 @@ window.UNITS.f10={
      "type": "frq",
      "level": "On-level",
      "title": "In a rectangle",
-     "stem": "A rectangle is $24$ cm long and $10$ cm wide.",
+     "stem": "A rectangle is $24$ cm long and $10$ cm wide.\n\n[[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10]]",
      "parts": [
       {
        "label": "a",
@@ -725,13 +765,17 @@ window.UNITS.f10={
      "type": "frq",
      "level": "Advanced",
      "title": "Inside a box",
-     "stem": "A box is $2$ cm by $3$ cm by $6$ cm.",
+     "stem": "A box is $2$ cm by $3$ cm by $6$ cm.\n\n[[solid box 5 4 7 | w 2 cm | d 3 cm | h 6 cm]]",
      "parts": [
       {
        "label": "a",
        "marks": 3,
        "text": "Find the length of the longest diagonal.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 ?]]",
+         "c": "The diagonal of the 2 by 3 base is √13 cm. It makes a right angle with the 6 cm edge."
+        },
         {
          "w": "Base diagonal $d^2 = 2^2 + 3^2 = 13$",
          "r": "Use the two base sides.",
@@ -755,6 +799,10 @@ window.UNITS.f10={
        "marks": 2,
        "text": "A right triangle has legs $\\sqrt{8}$ and $6$. Find the hypotenuse.",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 6,0 6,2.828 | rt 6,0 0,0 6,2.828 | side 6,0 0,0 6 | side 6,2.828 6,0 √8 | side 0,0 6,2.828 ?]]",
+         "c": ""
+        },
         {
          "w": "$c^2 = 8 + 36 = 44$",
          "r": "Square the legs.",
@@ -815,6 +863,10 @@ window.UNITS.f10={
       }
      ],
      "sol": [
+      {
+       "f": "[[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25]]",
+       "c": ""
+      },
       {
        "w": "$7^2 + 24^2 = 625 = 25^2$",
        "r": "Test the two shorter squares against the longest."
@@ -890,6 +942,10 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "f": "[[plot -1 7 -1 7 | grid | seg 1,2 4,6 | slope 1,2 4,6 | pt 1,2 w (1, 2) | pt 4,6 n (4, 6)]]",
+       "c": "The run is 3 and the rise is 4. The distance is the hypotenuse."
+      },
+      {
        "w": "$d = \\sqrt{(4-1)^2 + (6-2)^2} = 5$",
        "r": "Use the Pythagorean theorem on the differences."
       }
@@ -908,6 +964,10 @@ window.UNITS.f10={
        "marks": 2,
        "text": "Do $12, 16, 20$ make a right triangle?",
        "sol": [
+        {
+         "f": "[[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 16 | side 16,12 16,0 12 | side 0,0 16,12 20]]",
+         "c": "The longest side has to be the hypotenuse."
+        },
         {
          "w": "$12^2 + 16^2 = 400$ and $20^2 = 400$",
          "r": "Compare the sum of the squares with the longest side squared.",
@@ -947,13 +1007,17 @@ window.UNITS.f10={
      "type": "frq",
      "level": "On-level",
      "title": "Distance on a grid",
-     "stem": "Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.",
+     "stem": "Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.\n\n[[plot -6 8 -1 10 | grid | seg -2,1 4,9 | pt -2,1 w A | pt 4,9 e B]]",
      "parts": [
       {
        "label": "a",
        "marks": 3,
        "text": "Find the distance $AB$.",
        "sol": [
+        {
+         "f": "[[plot -6 8 -1 10 | grid | seg -2,1 4,9 | slope -2,1 4,9 | pt -2,1 w A | pt 4,9 n B]]",
+         "c": "AB is the hypotenuse of a right triangle with legs 6 and 8."
+        },
         {
          "w": "Horizontal $4 - (-2) = 6$, vertical $9 - 1 = 8$",
          "r": "Find the two legs.",
@@ -980,7 +1044,7 @@ window.UNITS.f10={
      "type": "frq",
      "level": "Advanced",
      "title": "A triangle on a grid",
-     "stem": "The points are $A(1, 7)$, $B(4, 13)$ and $C(6, -5)$.",
+     "stem": "The points are $A(1, 7)$, $B(4, 13)$ and $C(6, -5)$.\n\n[[plot -9 17 -6 14 | poly 1,7 4,13 6,-5 | pt 1,7 w A(1, 7) | pt 4,13 e B(4, 13) | pt 6,-5 e C(6, −5)]]",
      "parts": [
       {
        "label": "a",
@@ -1061,6 +1125,10 @@ window.UNITS.f10={
    ],
    "sol": [
     {
+     "f": "[[nl 7 10 | √70: {8.367}]]",
+     "c": "√70 is between √64 = 8 and √81 = 9."
+    },
+    {
      "w": "$8^2 = 64$ and $9^2 = 81$",
      "r": "Find the squares on both sides."
     }
@@ -1076,7 +1144,7 @@ window.UNITS.f10={
    "type": "frq",
    "level": "On-level",
    "title": "A ladder",
-   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.",
+   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.\n\n[[geo auto | seg -1,0 3.125,0 | seg 2.5,0 2.5,6.72 | bold 0,0 2.5,6 | rt 2.5,0 0,0 2.5,6 | side 2.5,0 0,0 2.5 m | side 2.5,6 2.5,0 h | side 0,0 2.5,6 6.5 m]]",
    "parts": [
     {
      "label": "a",
@@ -1114,7 +1182,7 @@ window.UNITS.f10={
    "type": "frq",
    "level": "Advanced",
    "title": "Three points",
-   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.",
+   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.\n\n[[plot -5 11 -2 10 | grid | poly -3,1 5,7 8,3 | pt -3,1 w P | pt 5,7 n Q | pt 8,3 e T]]",
    "parts": [
     {
      "label": "a",
@@ -1193,6 +1261,10 @@ window.UNITS.f10={
    ],
    "sol": [
     {
+     "f": "[[plot -1 10 -1 10 | grid | root 1,0,6 | pt 0,6 nw (0, 6)]]",
+     "c": "The lowest point is (0, 6)."
+    },
+    {
      "w": "$\\sqrt{x} \\ge 0$, so $y \\ge 6$",
      "r": "Add $6$ to the smallest root."
     }
@@ -1234,6 +1306,10 @@ window.UNITS.f10={
        "w": "$(6, 4)$",
        "r": "Find the value of $y$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot -12 10 -4 6 | grid | root 1,-10,0 | dash 1,-2 | pt 6,4 se (6, 4)]]",
+       "c": ""
       }
      ],
      "ans": "$(6, 4)$"

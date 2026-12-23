@@ -423,6 +423,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 AB | plain 1.25,0 2.25,0 2.25,1 1.25,1 | plain 2.5,0 3.5,0 3.5,1 2.5,1 | plain 3.75,0 4.75,0 4.75,1 3.75,1 | plain 5,0 6,0 6,1 5,1 | plain 6.25,0 7.25,0 7.25,1 6.25,1 | tag 0.5,0 s 1 | tag 1.75,0 s 2 | tag 3,0 s 3 | tag 4.25,0 s 4 | tag 5.5,0 s 5 | tag 6.75,0 s 6]]",
+       "c": "The block and the other 5 books make 6 objects to arrange. The block itself can be AB or BA."
+      },
+      {
        "w": "$[AB], C, D, E, F, G$",
        "r": "Join A and B into one block. There are now $6$ objects."
       },
@@ -552,6 +556,10 @@ window.UNITS.a3={
          "w": "$= 1320$",
          "r": "Use OPTN, PROB, nPr on the calculator.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 180 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 12 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 11 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 10 | tag 0.5,0 s gold | tag 1.75,0 s silver | tag 3,0 s bronze]]",
+         "c": "The number of choices for each medal."
         }
        ],
        "ans": "$1320$"
@@ -570,6 +578,10 @@ window.UNITS.a3={
          "w": "$= 456\\,976$",
          "r": "Work out the power.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 26 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 26 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 26 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 26 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s 4th]]",
+         "c": "The number of choices for each letter."
         }
        ],
        "ans": "$456\\,976$"
@@ -611,6 +623,10 @@ window.UNITS.a3={
          "w": "$= 720 \\times 6 = 4320$",
          "r": "Multiply.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 TTT | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 S | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S]]",
+         "c": "The three teachers are one block, so there are 6 objects to arrange."
         }
        ],
        "ans": "$4320$"
@@ -637,6 +653,10 @@ window.UNITS.a3={
         },
         {
          "n": "\"All teachers together\" is not the complement of this. Two teachers could be together and the third one apart."
+        },
+        {
+         "f": "[[geo auto 370 60 | plain 0,0 1,0 1,1 0,1 | name 0.5,0.5 – | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 S | plain 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 – | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 S | plain 5,0 6,0 6,1 5,1 | name 5.5,0.5 – | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 S | plain 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 – | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 S | plain 10,0 11,0 11,1 10,1 | name 10.5,0.5 – | poly 11.25,0 12.25,0 12.25,1 11.25,1 | name 11.75,0.5 S | plain 12.5,0 13.5,0 13.5,1 12.5,1 | name 13,0.5 –]]",
+         "c": "The 5 students (S) leave 6 gaps (–). Each teacher goes in a different gap."
         }
        ],
        "ans": "$14\\,400$"
@@ -683,6 +703,10 @@ window.UNITS.a3={
          "w": "$= \\dfrac{120}{2} = 60$",
          "r": "Divide. The three As are identical, so the block has only one order.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 280 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 AAA | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 N | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 N | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S]]",
+         "c": "The three As are one block, so there are 5 objects to arrange."
         }
        ],
        "ans": "$60$"
@@ -706,6 +730,10 @@ window.UNITS.a3={
          "w": "$10 \\times 12 = 120$",
          "r": "Multiply the two results.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 C | plain 1.25,0 2.25,0 2.25,1 1.25,1 | plain 2.5,0 3.5,0 3.5,1 2.5,1 | plain 3.75,0 4.75,0 4.75,1 3.75,1 | plain 5,0 6,0 6,1 5,1 | plain 6.25,0 7.25,0 7.25,1 6.25,1 | poly 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 C]]",
+         "c": "The two ends are consonants (C)."
         }
        ],
        "ans": "$120$"
@@ -945,6 +973,10 @@ window.UNITS.a3={
          "w": "$= 45$",
          "r": "Divide the numerator by the denominator.",
          "m": "A1"
+        },
+        {
+         "f": "[[geo auto 200 200 | seg -0.927,-2.853 0.927,-2.853 | seg -0.927,-2.853 2.427,-1.763 | seg -0.927,-2.853 3,0 | seg -0.927,-2.853 2.427,1.763 | seg -0.927,-2.853 0.927,2.853 | seg -0.927,-2.853 -0.927,2.853 | seg -0.927,-2.853 -2.427,1.763 | seg -0.927,-2.853 -3,0 | seg -0.927,-2.853 -2.427,-1.763 | seg 0.927,-2.853 2.427,-1.763 | seg 0.927,-2.853 3,0 | seg 0.927,-2.853 2.427,1.763 | seg 0.927,-2.853 0.927,2.853 | seg 0.927,-2.853 -0.927,2.853 | seg 0.927,-2.853 -2.427,1.763 | seg 0.927,-2.853 -3,0 | seg 0.927,-2.853 -2.427,-1.763 | seg 2.427,-1.763 3,0 | seg 2.427,-1.763 2.427,1.763 | seg 2.427,-1.763 0.927,2.853 | seg 2.427,-1.763 -0.927,2.853 | seg 2.427,-1.763 -2.427,1.763 | seg 2.427,-1.763 -3,0 | seg 2.427,-1.763 -2.427,-1.763 | seg 3,0 2.427,1.763 | seg 3,0 0.927,2.853 | seg 3,0 -0.927,2.853 | seg 3,0 -2.427,1.763 | seg 3,0 -3,0 | seg 3,0 -2.427,-1.763 | seg 2.427,1.763 0.927,2.853 | seg 2.427,1.763 -0.927,2.853 | seg 2.427,1.763 -2.427,1.763 | seg 2.427,1.763 -3,0 | seg 2.427,1.763 -2.427,-1.763 | seg 0.927,2.853 -0.927,2.853 | seg 0.927,2.853 -2.427,1.763 | seg 0.927,2.853 -3,0 | seg 0.927,2.853 -2.427,-1.763 | seg -0.927,2.853 -2.427,1.763 | seg -0.927,2.853 -3,0 | seg -0.927,2.853 -2.427,-1.763 | seg -2.427,1.763 -3,0 | seg -2.427,1.763 -2.427,-1.763 | seg -3,0 -2.427,-1.763 | dot -0.927,-2.853 | dot 0.927,-2.853 | dot 2.427,-1.763 | dot 3,0 | dot 2.427,1.763 | dot 0.927,2.853 | dot -0.927,2.853 | dot -2.427,1.763 | dot -3,0 | dot -2.427,-1.763]]",
+         "c": "Each point is a person and each line is a handshake. There are 45 lines."
         }
        ],
        "ans": "$45$"
@@ -1149,6 +1181,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[tree R 0.4 > R 0.4, R' 0.6 | R' 0.6 > R 0.4, R' 0.6]]",
+       "c": "An example. The path for red twice has probability 0.4 × 0.4."
+      },
+      {
        "w": "$P(A \\text{ and then } B) = P(A) \\times P(B \\mid A)$",
        "r": "Multiply along one path. This is \"and\"."
       },
@@ -1188,6 +1224,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[venn A B | 0.4 | 0.2 | 0.3 | 0.1]]",
+       "c": "The union is everything inside the two circles."
+      },
+      {
        "w": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
        "r": "Write the addition rule. The overlap is in both $A$ and $B$, so it is counted twice."
       },
@@ -1226,6 +1266,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[venn A M | 14 | 8 | 9 | 9]]",
+       "c": "Start with the 8 in the overlap, then find the other parts."
+      },
       {
        "w": "Overlap: $8$",
        "r": "Start in the center. Both circles include these students."
@@ -1269,6 +1313,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[venn A B | P(A) | 0 | P(B) | ]]",
+       "c": ""
+      },
       {
        "w": "$P(A \\cap B) = 0$",
        "r": "Mutually exclusive means that both cannot happen together."
@@ -1456,6 +1504,10 @@ window.UNITS.a3={
          "w": "$P(L \\cap S) = 1.15 - 0.88 = 0.27$, so $27\\%$",
          "r": "Solve for the overlap.",
          "m": "A1"
+        },
+        {
+         "f": "[[venn L S | 43% | 27% | 18% | 12%]]",
+         "c": ""
         }
        ],
        "ans": "$27\\%$"
@@ -1756,6 +1808,10 @@ window.UNITS.a3={
          "w": "$P(A \\cap B) = 0.95 - 0.73 = 0.22$",
          "r": "Solve for the overlap.",
          "m": "A1"
+        },
+        {
+         "f": "[[venn A B | 0.33 | 0.22 | 0.18 | 0.27]]",
+         "c": ""
         }
        ],
        "ans": "$0.22$"
@@ -1819,6 +1875,10 @@ window.UNITS.a3={
        "marks": 2,
        "text": "Find the probability that at least one is dead.",
        "sol": [
+        {
+         "f": "[[tree W 7/10 > W 6/9, D 3/9 | D 3/10 > W 7/9, D 2/9]]",
+         "c": "W is a working battery and D is a dead one."
+        },
         {
          "w": "$1 - P(\\text{both work}) = 1 - \\dfrac{7}{10} \\times \\dfrac{6}{9}$",
          "r": "Use the complement. After one working battery, $6$ of the $9$ left work.",
@@ -2048,6 +2108,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[venn A B | 0.3 | 0.1 | 0.15 | 0.45]]",
+       "c": "The overlap equals 0.4 × 0.25, so the events are independent."
+      },
+      {
        "w": "$P(A) \\cdot P(B) = 0.4 \\times 0.25 = 0.1$",
        "r": "Find the product."
       },
@@ -2238,6 +2302,10 @@ window.UNITS.a3={
          "w": "$= 0.64 - 0.155840\\ldots = 0.484$ $(0.484159\\ldots)$",
          "r": "Substitute the unrounded value of $p$.",
          "m": "A1"
+        },
+        {
+         "f": "[[venn A B | 0.192 | 0.156 | 0.292 | 0.360]]",
+         "c": "The probability of exactly one event is 0.192 + 0.292."
         }
        ],
        "ans": "$0.484$"
@@ -2329,6 +2397,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[tree X 0.6 > F 0.02, F' 0.98 | Y 0.4 > F 0.05, F' 0.95]]",
+       "c": "F means faulty. Two paths end in F."
+      },
+      {
        "w": "$P(F) = 0.6(0.02) + 0.4(0.05) = 0.012 + 0.020 = 0.032$",
        "r": "Add both paths that end in \"faulty\". This is the denominator."
       },
@@ -2367,6 +2439,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[tree C 0.001 > + 0.99, − 0.01 | C' 0.999 > + 0.02, − 0.98]]",
+       "c": "An example for a rare condition C. Most of the positive results come from the lower branch, the people without it."
+      },
       {
        "w": "$P(\\text{positive} \\mid \\text{has it}) = 0.99$",
        "r": "This is what the test maker states."
@@ -2484,6 +2560,10 @@ window.UNITS.a3={
        "text": "Find the probability that a random person tests positive.",
        "sol": [
         {
+         "f": "[[tree C 0.02 > + 0.95, − 0.05 | C' 0.98 > + 0.08, − 0.92]]",
+         "c": "C is the condition and + is a positive test."
+        },
+        {
          "w": "$P(C \\cap +) = 0.02 \\times 0.95 = 0.019$",
          "r": "Find the path \"has it and tests positive\".",
          "m": "M1"
@@ -2561,7 +2641,7 @@ window.UNITS.a3={
      "type": "frq",
      "level": "Advanced",
      "title": "Three routes and an unknown",
-     "stem": "A driver takes route A, B or C with probabilities $0.5$, $0.3$ and $0.2$. The probabilities of being late are $0.1$ for A, $0.2$ for B and $x$ for C. When the driver is late, the probability that they took route C is $\\dfrac{4}{15}$.",
+     "stem": "A driver takes route A, B or C with probabilities $0.5$, $0.3$ and $0.2$. The probabilities of being late are $0.1$ for A, $0.2$ for B and $x$ for C. When the driver is late, the probability that they took route C is $\\dfrac{4}{15}$.\n\n[[tree A 0.5 > L 0.1, L' 0.9 | B 0.3 > L 0.2, L' 0.8 | C 0.2 > L x, L' 1−x]]",
      "parts": [
       {
        "label": "a",
@@ -2711,6 +2791,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[normal 5 1.5 | 3 7]]",
+       "c": "A probability is an area. One single value has no width, so its area is 0."
+      },
       {
        "w": "$P(a < X < b) = $ area under the curve from $a$ to $b$",
        "r": "Probability is an area for a continuous variable."
@@ -2893,6 +2977,10 @@ window.UNITS.a3={
          "w": "$P(X > 1) = 0.3 + 0.25 = 0.55$",
          "r": "Do not include $X = 1$.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.1 0.35 0.3 0.25 | 0 1 2 3 | xl x | yl P(X = x) | vals | hl 2,3,4]]",
+         "c": "The darker bars show X ≥ 1."
         }
        ],
        "ans": "$0.9$ and $0.55$"
@@ -2980,6 +3068,10 @@ window.UNITS.a3={
          "w": "Discrete",
          "r": "Only three separate values are possible.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.5 0.3333 0.1667 | −4 2 8 | xl profit (dollars) | yl probability]]",
+         "c": "The profit can take only three values."
         }
        ],
        "ans": "Discrete: $8$, $2$, $-4$"
@@ -3120,6 +3212,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[bars 0.2621 0.3932 0.2458 0.0819 0.0154 0.0015 0.0001 | 0 1 2 3 4 5 6 | xl number of successes | yl probability | hl 3]]",
+       "c": "The distribution B(6, 0.2). The height of the darker bar is P(X = 2) = 0.246."
+      },
+      {
        "w": "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
        "r": "Write the full formula before you substitute."
       },
@@ -3227,6 +3323,10 @@ window.UNITS.a3={
          "w": "$P(X = 10) = 0.230$",
          "r": "Read the value of $p$.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.0000 0.0005 0.0038 0.0213 0.0852 0.2301 0.3766 0.2824 | 5 6 7 8 9 10 11 12 | xl cartons filled correctly | yl probability | hl 6]]",
+         "c": "The darker bar shows P(X = 10)."
         }
        ],
        "ans": "$0.230$"
@@ -3289,6 +3389,10 @@ window.UNITS.a3={
          "w": "$P(X = 3) = 0.173$",
          "r": "Read the value of $p$.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 4]]",
+         "c": "The darker bar shows P(X = 3)."
         }
        ],
        "ans": "$0.173$"
@@ -3307,6 +3411,10 @@ window.UNITS.a3={
          "w": "$= 0.867$ $(0.866516\\ldots)$",
          "r": "Work out the value on the calculator.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.1335 0.3115 0.3115 0.1730 0.0577 0.0115 0.0013 0.0001 | 0 1 2 3 4 5 6 7 | xl number of blues | yl probability | hl 2,3,4,5,6,7,8]]",
+         "c": "The darker bars show at least one blue."
         }
        ],
        "ans": "$0.867$"
@@ -3404,6 +3512,10 @@ window.UNITS.a3={
          "w": "$p = 0.519$ $(0.518660\\ldots)$",
          "r": "Move right to the second point.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot 0 1 0 0.4 | fn 10x^2(1-x)^3 | ha 0.3 | pt 0.289,0.3 nw 0.289 | pt 0.519,0.3 ne 0.519 | xl p | yl P(X = 2)]]",
+         "c": ""
         }
        ],
        "ans": "$p = 0.289$ or $p = 0.519$"
@@ -3455,6 +3567,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[bars 0.0008 0.0068 0.0278 0.0716 0.1304 0.1789 0.1916 0.1643 0.1144 0.0654 0.0308 0.0120 0.0039 0.0010 0.0002 | 0 _ 2 _ 4 _ 6 _ 8 _ 10 _ 12 _ 14 | xl number of successes | yl probability | hl 9,10,11,12,13,14,15]]",
+       "c": "The darker bars show X ≥ 8. The lighter bars, up to 7, are P(X ≤ 7)."
+      },
       {
        "w": "$\\{8, 9, \\ldots, 20\\}$ is everything except $\\{0, 1, \\ldots, 7\\}$",
        "r": "List the values if you are not sure."
@@ -3538,6 +3654,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[bars 0.0025 0.0207 0.0763 0.1665 0.2384 0.2340 0.1596 0.0746 0.0229 0.0042 0.0003 | 0 1 2 3 4 5 6 7 8 9 10 | xl number of successes | yl probability | hl 4,5,6,7]]",
+       "c": "An example. Taking P(X ≤ 2) away from P(X ≤ 6) leaves the bars from 3 to 6."
+      },
+      {
        "w": "$P(X \\le 6)$ counts $0, 1, 2, 3, 4, 5, 6$",
        "r": "Write the values."
       },
@@ -3581,6 +3701,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[bars 0.1285 0.2706 0.2777 0.1851 0.0901 0.0342 0.0105 0.0027 0.0006 0.0001 0.0000 0.0000 0.0000 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl faulty bulbs in 40 | yl probability | hl 10,11,12,13]]",
+       "c": "If the rate were 5%, a result of 9 would be far out in the tail."
+      },
+      {
        "w": "$E(X) = np = 40(0.05) = 2$",
        "r": "Find the number of faulty bulbs that the model expects."
       },
@@ -3611,6 +3735,10 @@ window.UNITS.a3={
          "w": "$P(X \\le 4) = 0.289$ $(0.289206\\ldots)$",
          "r": "Use Bcd with lower $0$, upper $4$, $n = 16$ and $p = 0.35$.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 1,2,3,4,5]]",
+         "c": ""
         }
        ],
        "ans": "$0.289$"
@@ -3629,6 +3757,10 @@ window.UNITS.a3={
          "w": "$= 1 - 0.840594\\ldots = 0.159$ $(0.159405\\ldots)$",
          "r": "Use Bcd. You can also enter lower $8$ and upper $16$.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.0010 0.0087 0.0353 0.0888 0.1553 0.2008 0.1982 0.1524 0.0923 0.0442 0.0167 0.0049 0.0011 | 0 1 2 3 4 5 6 7 8 9 10 11 12 | xl number of successes | yl probability | hl 9,10,11,12,13]]",
+         "c": ""
         }
        ],
        "ans": "$0.159$"
@@ -3693,6 +3825,10 @@ window.UNITS.a3={
          "w": "$= 0.225$ $(0.225494\\ldots)$",
          "r": "Subtract.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.0002 0.0009 0.0030 0.0093 0.0244 0.0551 0.1048 0.1647 0.2083 0.2037 0.1445 0.0662 0.0147 | 21 22 23 24 25 26 27 28 29 30 31 32 33 | xl passengers who come | yl probability | hl 11,12,13]]",
+         "c": "There are not enough seats when 31, 32 or 33 passengers come."
         }
        ],
        "ans": "$0.225$"
@@ -3739,6 +3875,10 @@ window.UNITS.a3={
          "w": "$= 1 - 0.617217\\ldots = 0.383$ $(0.382782\\ldots)$",
          "r": "Use Bcd.",
          "m": "A1"
+        },
+        {
+         "f": "[[bars 0.0001 0.0014 0.0090 0.0368 0.1029 0.2001 0.2668 0.2335 0.1211 0.0282 | 1 2 3 4 5 6 7 8 9 10 | xl scores in 10 throws | yl probability | hl 8,9,10]]",
+         "c": ""
         }
        ],
        "ans": "$0.383$"
@@ -3853,6 +3993,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[normal 50 10 | 50 oo | in 0.5]]",
+       "c": "The curve is symmetric about the mean."
+      },
+      {
        "w": "The curve is symmetric about $\\mu = 50$",
        "r": "Sketch the curve and mark the mean."
       },
@@ -3895,6 +4039,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[plot -5 5 0 1 | fn 0.8/7.389^(x^2) | fd 0.4/1.6487^(x^2) | noyt | tag 0.5,0.6 e A | tag 1.7,0.12 ne B]]",
+       "c": "Both curves have the same area, so the narrower one must be taller."
+      },
       {
        "w": "Area under each curve $= 1$",
        "r": "Both are probability distributions."
@@ -3978,6 +4126,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[normal 170 8 | 178 oo | in 16%]]",
+       "c": ""
+      },
+      {
        "w": "$178 = 170 + 8 = \\mu + \\sigma$",
        "r": "The value is one standard deviation above the mean."
       },
@@ -4031,6 +4183,10 @@ window.UNITS.a3={
          "w": "$= 0.459$ $(0.459210\\ldots)$",
          "r": "Use Ncd with lower $140$, upper $155$, $\\sigma = 12$ and $\\mu = 150$.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 150 12 | 140 155 | in 0.459]]",
+         "c": ""
         }
        ],
        "ans": "$0.459$"
@@ -4059,6 +4215,10 @@ window.UNITS.a3={
          "w": "$= 0.0401$ $(0.0400591\\ldots)$",
          "r": "Use Ncd with lower $-10^{99}$, upper $498$, $\\sigma = 4$ and $\\mu = 505$.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 505 4 | -oo 498 | in 0.0401 | xl volume (ml)]]",
+         "c": ""
         }
        ],
        "ans": "$0.0401$"
@@ -4100,6 +4260,10 @@ window.UNITS.a3={
          "w": "$= 0.110$ $(0.110058\\ldots)$",
          "r": "Divide the unrounded values.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 505 4 | 510 oo | in 0.106 | xl volume (ml)]]",
+         "c": ""
         }
        ],
        "ans": "$0.110$"
@@ -4128,6 +4292,10 @@ window.UNITS.a3={
          "w": "$= 0.0548$ $(0.0547992\\ldots)$",
          "r": "Use Ncd with lower $40$, upper $10^{99}$, $\\sigma = 5$ and $\\mu = 32$.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 32 5 | 40 oo | in 0.0548 | xl time (minutes)]]",
+         "c": ""
         }
        ],
        "ans": "$0.0548$"
@@ -4221,6 +4389,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[normal 0 1 | -oo 1.2816 | lab k | mean μ | in 0.9]]",
+       "c": "The area on the left of k is 1 − 0.1 = 0.9."
+      },
+      {
        "w": "$P(X > k) = 0.1$, so $P(X < k) = 1 - 0.1 = 0.9$",
        "r": "The total area is $1$. Sketch the curve and shade the left side."
       },
@@ -4259,6 +4431,10 @@ window.UNITS.a3={
       }
      ],
      "sol": [
+      {
+       "f": "[[normal 0 1 | -oo 0.6 | lab ? | mean μ | in area]]",
+       "c": "Here the area is known and the value on the axis is not."
+      },
       {
        "w": "Ncd: value $\\to$ probability",
        "r": "You know the boundaries and want the area."
@@ -4299,6 +4475,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[normal 0 1 | -1.2816 1.2816 | lab a b | mean μ | in 80%]]",
+       "c": "10% is left in each tail, so the area on the left of b is 0.1 + 0.8 = 0.9."
+      },
+      {
        "w": "$100\\% - 80\\% = 20\\%$, so there is $10\\%$ in each tail",
        "r": "The middle is symmetric, so split the rest equally."
       },
@@ -4338,6 +4518,10 @@ window.UNITS.a3={
      ],
      "sol": [
       {
+       "f": "[[normal 0 1 | -oo -1.5 | lab μ−1.5σ | mean μ]]",
+       "c": "The value is 1.5 standard deviations to the left of the mean."
+      },
+      {
        "w": "$z = \\dfrac{x - \\mu}{\\sigma} = -1.5$",
        "r": "Write the $z$-score formula."
       },
@@ -4369,6 +4553,10 @@ window.UNITS.a3={
          "w": "$a = 70.1$ $(70.0704\\ldots)$",
          "r": "Use InvN with tail Left, area $0.75$, $\\sigma = 9$ and $\\mu = 64$.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 64 9 | -oo 70.1 | in 75% | lab a]]",
+         "c": ""
         }
        ],
        "ans": "$a = 70.1$"
@@ -4387,6 +4575,10 @@ window.UNITS.a3={
          "w": "$k = 78.8$ $(78.8036\\ldots)$",
          "r": "Use InvN with tail Left and area $0.95$.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 64 9 | 78.8 oo | in 5%]]",
+         "c": ""
         }
        ],
        "ans": "$78.8$"
@@ -4420,6 +4612,10 @@ window.UNITS.a3={
          "w": "Upper: $P(X < b) = 0.95$, so $b = 33.8$ $(33.7569\\ldots)$ cm",
          "r": "Use InvN with area $0.95$. Check: both are $5.757$ cm from the mean.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 28 3.5 | 22.2 33.8 | in 90% | xl length (cm)]]",
+         "c": ""
         }
        ],
        "ans": "From $22.2$ cm to $33.8$ cm"
@@ -4438,6 +4634,10 @@ window.UNITS.a3={
          "w": "$\\text{IQR} = Q_3 - Q_1 = 4.72$ $(4.72142\\ldots)$ cm",
          "r": "Subtract the unrounded values.",
          "m": "A1"
+        },
+        {
+         "f": "[[normal 28 3.5 | 25.6 30.4 | in 50% | xl length (cm)]]",
+         "c": ""
         }
        ],
        "ans": "$4.72$ cm"
@@ -4457,6 +4657,10 @@ window.UNITS.a3={
        "marks": 3,
        "text": "$X$ is normal with standard deviation $6$, and $P(X < 40) = 0.3$. Find the mean.",
        "sol": [
+        {
+         "f": "[[normal 43.1 6 | -oo 40 | mean μ | in 0.3]]",
+         "c": ""
+        },
         {
          "w": "$P(Z < z) = 0.3$ gives $z = -0.524400\\ldots$",
          "r": "Use InvN with area $0.3$, $\\sigma = 1$ and $\\mu = 0$ to find the $z$-score.",
@@ -4480,6 +4684,10 @@ window.UNITS.a3={
        "marks": 5,
        "text": "$Y$ is normal, with $P(Y < 12) = 0.1$ and $P(Y < 20) = 0.8$. Find its mean and standard deviation.",
        "sol": [
+        {
+         "f": "[[normal 16.8 3.77 | 12 20 | mean μ | in 0.7]]",
+         "c": "0.1 is below 12 and 0.2 is above 20, so 0.7 is between them."
+        },
         {
          "w": "$z_1 = -1.28155\\ldots$ and $z_2 = 0.841621\\ldots$",
          "r": "Use InvN with $\\sigma = 1$, $\\mu = 0$ and the left areas $0.1$ and $0.8$.",
@@ -4545,6 +4753,10 @@ window.UNITS.a3={
     }
    ],
    "sol": [
+    {
+     "f": "[[tree R 0.4 > R 0.4, R' 0.6 | R' 0.6 > R 0.4, R' 0.6]]",
+     "c": "Two paths give exactly one red."
+    },
     {
      "w": "$P(R \\cap R') = 0.4 \\times 0.6 = 0.24$",
      "r": "Find the path \"red, then not red\"."
@@ -4640,6 +4852,10 @@ window.UNITS.a3={
    ],
    "sol": [
     {
+     "f": "[[venn A B | 0.2 | 0.3 | 0.3 | 0.2]]",
+     "c": "The overlap is 0.3, and 0.5 × 0.6 = 0.3."
+    },
+    {
      "w": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0.5 + 0.6 - 0.8 = 0.3$",
      "r": "Rearrange the addition rule to find the overlap."
     },
@@ -4686,6 +4902,10 @@ window.UNITS.a3={
     }
    ],
    "sol": [
+    {
+     "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 2 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 6 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 5 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 4 | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 3 | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 2 | poly 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 1 | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 1 | tag 0.5,0 s end | tag 9.25,0 s end]]",
+     "c": "The number of choices for each chair."
+    },
     {
      "w": "$2! = 2$",
      "r": "Fill the restricted places first. Mia and Leo can sit at the ends in $2$ orders."
@@ -4778,6 +4998,10 @@ window.UNITS.a3={
    ],
    "sol": [
     {
+     "f": "[[tree A p > R a, R' 1−a | B q > R b, R' 1−b | C r > R c, R' 1−c]]",
+     "c": "Three paths end in R. The path you want goes through B."
+    },
+    {
      "w": "$P(R) = P(A)P(R \\mid A) + P(B)P(R \\mid B) + P(C)P(R \\mid C)$",
      "r": "Add all paths that end in $R$. This is the denominator."
     },
@@ -4864,6 +5088,10 @@ window.UNITS.a3={
    ],
    "sol": [
     {
+     "f": "[[bars 0.0317 0.1267 0.2323 0.2581 0.1936 0.1032 0.0401 0.0115 0.0024 0.0004 | 0 1 2 3 4 5 6 7 8 9 | xl number of successes | yl probability | hl 5,6,7,8,9,10]]",
+     "c": "The darker bars show X > 3. The lighter bars are P(X ≤ 3)."
+    },
+    {
      "w": "More than $3$: $\\; 4, 5, \\ldots, 12$",
      "r": "Write the list of values."
     },
@@ -4912,6 +5140,10 @@ window.UNITS.a3={
    ],
    "sol": [
     {
+     "f": "[[normal 80 7.129 | 80 86 | in 0.3]]",
+     "c": "86 is as far above the mean as 74 is below it."
+    },
+    {
      "w": "$80 - 74 = 6$ and $86 - 80 = 6$",
      "r": "Both values are the same distance from the mean."
     },
@@ -4958,6 +5190,10 @@ window.UNITS.a3={
     }
    ],
    "sol": [
+    {
+     "f": "[[normal 0 1 | 0.7 1.6 | lab sci. math | mean mean]]",
+     "c": "Ana's math score is further above its mean, measured in standard deviations."
+    },
     {
      "w": "$z = \\dfrac{x - \\mu}{\\sigma}$",
      "r": "A $z$-score counts standard deviations above the mean."
@@ -5049,6 +5285,10 @@ window.UNITS.a3={
        "w": "$3 \\times 6 \\times 5 \\times 4 = 360$",
        "r": "Then fill the other three places from the $6$, $5$ and $4$ digits that are left.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]]",
+       "c": "Choose the last digit first: 2, 4 or 6."
       }
      ],
      "ans": "$360$"
@@ -5159,6 +5399,10 @@ window.UNITS.a3={
        "w": "$n(C \\cap D) = 48 + 39 - 73 = 14$",
        "r": "Use $n(C \\cup D) = n(C) + n(D) - n(C \\cap D)$.",
        "m": "A1"
+      },
+      {
+       "f": "[[venn C D | 34 | 14 | 25 | 17]]",
+       "c": ""
       }
      ],
      "ans": "$14$"
@@ -5205,6 +5449,10 @@ window.UNITS.a3={
      "marks": 2,
      "text": "Find $P(B)$.",
      "sol": [
+      {
+       "f": "[[tree A 0.6 > B 0.35, B' 0.65 | A' 0.4 > B 0.5, B' 0.5]]",
+       "c": ""
+      },
       {
        "w": "$P(B) = P(A)P(B \\mid A) + P(A')P(B \\mid A') = 0.6(0.35) + 0.4(0.5)$",
        "r": "Add the two paths that end in $B$.",
@@ -5255,6 +5503,10 @@ window.UNITS.a3={
      "marks": 2,
      "text": "Find the probability that at least one alarm detects smoke.",
      "sol": [
+      {
+       "f": "[[tree 1 0.9 > 2 0.85, 2' 0.15 | 1' 0.1 > 2 0.85, 2' 0.15]]",
+       "c": "1 and 2 mean that the first or second alarm detects smoke."
+      },
       {
        "w": "$1 - P(\\text{both fail}) = 1 - (1 - 0.9)(1 - 0.85)$",
        "r": "Use the complement for \"at least one\". The alarms are independent, so multiply.",
@@ -5310,6 +5562,10 @@ window.UNITS.a3={
      "marks": 2,
      "text": "Find the probability that an email contains \"prize\".",
      "sol": [
+      {
+       "f": "[[tree S 0.35 > P 0.24, P' 0.76 | S' 0.65 > P 0.01, P' 0.99]]",
+       "c": "S is spam and P means that the email contains “prize”."
+      },
       {
        "w": "$P(W) = P(S)P(W \\mid S) + P(S')P(W \\mid S') = 0.35(0.24) + 0.65(0.01)$",
        "r": "Add the two paths that end in \"contains prize\".",
@@ -5379,6 +5635,10 @@ window.UNITS.a3={
        "w": "$a = 0.7 - 0.3 = 0.4$",
        "r": "Substitute $b = 0.3$ into the first equation.",
        "m": "A1"
+      },
+      {
+       "f": "[[bars 0.2 0.4 0.3 0.1 | 1 2 3 4 | xl x | yl P(X = x) | vals]]",
+       "c": ""
       }
      ],
      "ans": "$a = 0.4$, $b = 0.3$"
@@ -5440,6 +5700,10 @@ window.UNITS.a3={
        "w": "$P(X = 2) = 0.306$",
        "r": "Read the value of $p$.",
        "m": "A1"
+      },
+      {
+       "f": "[[bars 0.1069 0.2713 0.3061 0.2014 0.0852 0.0240 0.0045 0.0005 0.0000 | 0 1 2 3 4 5 6 7 8 | xl number of saves | yl probability | hl 3]]",
+       "c": ""
       }
      ],
      "ans": "$0.306$"
@@ -5508,6 +5772,10 @@ window.UNITS.a3={
        "w": "$= 0.0598$ $(0.0597567\\ldots)$",
        "r": "Subtract.",
        "m": "A1"
+      },
+      {
+       "f": "[[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]]",
+       "c": "The darker bars show more than 3 chipped tiles."
       }
      ],
      "ans": "$0.0598$"
@@ -5540,6 +5808,10 @@ window.UNITS.a3={
        "w": "$= 0.733$ $(0.733313\\ldots)$",
        "r": "Use Ncd with lower $0.25$, upper $0.35$, $\\sigma = 0.04$ and $\\mu = 0.28$.",
        "m": "A1"
+      },
+      {
+       "f": "[[normal 0.28 0.04 | 0.25 0.35 | in 0.733 | xl time (s)]]",
+       "c": ""
       }
      ],
      "ans": "$0.733$"
@@ -5558,6 +5830,10 @@ window.UNITS.a3={
        "w": "$300 \\times 0.0668072\\ldots = 20.0$, so about $20$ people",
        "r": "Multiply the number of people by the probability.",
        "m": "A1"
+      },
+      {
+       "f": "[[normal 0.28 0.04 | -oo 0.22 | in 0.0668 | xl time (s)]]",
+       "c": ""
       }
      ],
      "ans": "About $20$"
@@ -5581,6 +5857,10 @@ window.UNITS.a3={
      "marks": 3,
      "text": "Find the mean battery life.",
      "sol": [
+      {
+       "f": "[[normal 18 1.6 | 15 oo | mean μ | in 97% | xl battery life (hours)]]",
+       "c": ""
+      },
       {
        "w": "$P(X < 15) = 1 - 0.97 = 0.03$, so $z = -1.88079\\ldots$",
        "r": "Find the left area, then use InvN with $\\sigma = 1$ and $\\mu = 0$.",
@@ -5613,6 +5893,10 @@ window.UNITS.a3={
        "w": "$k = 20.1$ $(20.0597\\ldots)$ hours",
        "r": "Use InvN with area $0.9$, $\\sigma = 1.6$ and the unrounded mean.",
        "m": "A1"
+      },
+      {
+       "f": "[[normal 18 1.6 | 20.1 oo | in 10% | xl battery life (hours)]]",
+       "c": ""
       }
      ],
      "ans": "$20.1$ hours"
@@ -5650,6 +5934,10 @@ window.UNITS.a3={
        "w": "$L$ only: $66 - 36 = 30$, $\\; M$ only: $90 - 36 = 54$",
        "r": "Subtract the overlap from each circle.",
        "m": "A1"
+      },
+      {
+       "f": "[[venn L M | 30 | 36 | 54 | 30]]",
+       "c": ""
       }
      ],
      "ans": "$L$ only $30$, both $36$, $M$ only $54$, neither $30$"
@@ -5828,6 +6116,10 @@ window.UNITS.a3={
        "w": "$2 \\times 4 = 8$",
        "r": "Multiply.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]]",
+       "c": "One of the two patterns. The other starts with a boy."
       }
      ],
      "ans": "$8$"
@@ -5853,6 +6145,10 @@ window.UNITS.a3={
      "marks": 2,
      "text": "Find the probability that a random bulb is faulty.",
      "sol": [
+      {
+       "f": "[[tree A 0.65 > F 0.03, F' 0.97 | B 0.35 > F 0.08, F' 0.92]]",
+       "c": "F means faulty."
+      },
       {
        "w": "$P(F) = P(A)P(F \\mid A) + P(B)P(F \\mid B) = 0.65(0.03) + 0.35(0.08)$",
        "r": "Add the two paths that end in \"faulty\".",
@@ -5984,6 +6280,10 @@ window.UNITS.a3={
        "w": "$= 0.0548$ $(0.0547992\\ldots)$",
        "r": "Use Ncd with lower $-10^{99}$, upper $6.6$, $\\sigma = 0.5$ and $\\mu = 7.4$.",
        "m": "A1"
+      },
+      {
+       "f": "[[normal 7.4 0.5 | -oo 6.6 | in 0.0548 | xl diameter (cm)]]",
+       "c": ""
       }
      ],
      "ans": "$0.0548$"
@@ -6002,6 +6302,10 @@ window.UNITS.a3={
        "w": "$d = 7.92$ $(7.91821\\ldots)$ cm",
        "r": "Use InvN with area $0.85$, $\\sigma = 0.5$ and $\\mu = 7.4$.",
        "m": "A1"
+      },
+      {
+       "f": "[[normal 7.4 0.5 | 7.92 oo | in 15% | xl diameter (cm)]]",
+       "c": ""
       }
      ],
      "ans": "$7.92$ cm"
