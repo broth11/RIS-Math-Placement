@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Absolute value as distance</title>
+<!-- 16-second loop. ?theme=dark or ?theme=light, ?t=<seconds> freezes one frame, ?transparent removes the background.
+     Storyboard and review: abs-distance.storyboard.md -->
+<link rel="stylesheet" href="../vendor/katex.css">
+<style>
+:root{--bg:#fff;--ink:#1a1a1a;--mut:#555;--a:#E07B00;--b:#1C758A}
+.dark{--bg:#000;--ink:#fff;--mut:#bbb;--a:#FFFF00;--b:#58C4DD}
+html,body{margin:0;height:100%;background:var(--bg);overflow:hidden}
+.clear,.clear body{background:transparent}
+svg{display:block;width:100%;height:100%;cursor:pointer}
+.fo{color:var(--ink);text-align:center;line-height:1.15;white-space:nowrap}
+.fo .katex{font-size:1em}
+.tk{font:23px KaTeX_Main,serif;fill:var(--mut);text-anchor:middle}
+.hot{fill:var(--ink)}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 600 600" role="img" aria-label="A number line. A segment of length 2 swings from 3 to the right and lands on 5, then swings to the left and lands on 1. Both numbers solve the equation: the distance from x to 3 is 2.">
+<g id="line"></g>
+<path id="right" fill="none" stroke="var(--a)" stroke-width="5"/>
+<path id="left" fill="none" stroke="var(--b)" stroke-width="5"/>
+<circle id="mid" cx="300" cy="300" r="9" fill="var(--ink)"/>
+<circle id="pr" cy="300" r="11" fill="var(--a)"/>
+<circle id="pl" cy="300" r="11" fill="var(--b)"/>
+<foreignObject x="0" y="28" width="600" height="70"><div class="fo" id="goal" style="font-size:42px"></div></foreignObject>
+<foreignObject x="0" y="98" width="600" height="40"><div class="fo" id="say" style="font-size:24px;color:var(--mut)"></div></foreignObject>
+<foreignObject x="300" y="180" width="140" height="50"><div class="fo" id="dr" style="font-size:28px"></div></foreignObject>
+<foreignObject x="160" y="180" width="140" height="50"><div class="fo" id="dl" style="font-size:28px"></div></foreignObject>
+<foreignObject x="0" y="408" width="600" height="56"><div class="fo" id="cap" style="font-size:32px"></div></foreignObject>
+<foreignObject x="0" y="474" width="600" height="50"><div class="fo" id="sub" style="font-size:25px;color:var(--mut)"></div></foreignObject>
+</svg>
+<script src="../vendor/katex.js"></script>
+<script>
+{
+const P = new URLSearchParams(location.search), root = document.documentElement, $ = i => document.getElementById(i);
+if (P.get('theme') === 'dark') root.classList.add('dark');
+if (P.has('transparent')) root.classList.add('clear');
+const col = n => getComputedStyle(root).getPropertyValue(n).trim(), A = col('--a'), B = col('--b');
+const X = v => 300 + (v - 3) * 70, U = 70;
+const tex = s => katex.renderToString(s, {output: 'html', trust: true});
+
+let g = `<path d="M22 300H578" stroke="var(--mut)" stroke-width="2.5"/><path d="M12 300l14 -7v14zM588 300l-14 -7v14z" fill="var(--mut)"/>`;
+for (let v = 0; v <= 6; v++) g += `<path d="M${X(v)} 291v18" stroke="var(--mut)" stroke-width="2.5"/><text class="tk" id="t${v}" x="${X(v)}" y="342">${v}</text>`;
+$('line').innerHTML = g;
+$('goal').innerHTML = tex('|x-3|=2');
+$('say').innerHTML = tex('\\text{Which numbers are 2 away from 3?}');
+$('dr').innerHTML = tex(`\\textcolor{${A}}{2}`);
+$('dl').innerHTML = tex(`\\textcolor{${B}}{2}`);
+
+// start time, caption, sub-caption
+const BEATS = [
+  [0, '\\text{Start at 3.}', '\\text{The distance has to be 2.}'],
+  [2, `\\text{Go 2 to the right: }\\textcolor{${A}}{x=5}`, ''],
+  [4.6, `\\text{Go 2 to the right: }\\textcolor{${A}}{x=5}`, `|\\textcolor{${A}}{5}-3|=|2|=2`],
+  [7, `\\text{Go 2 to the left: }\\textcolor{${B}}{x=1}`, ''],
+  [9.6, `\\text{Go 2 to the left: }\\textcolor{${B}}{x=1}`, `|\\textcolor{${B}}{1}-3|=|-2|=2`],
+  [12, `\\textcolor{${A}}{x=5}\\ \\text{ or }\\ \\textcolor{${B}}{x=1}`, '\\text{One distance, two directions, two solutions.}']
+].map(b => [b[0], b[1] && tex(b[1]), b[2] && tex(b[2])]);
+const END = 16, ease = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+let shown = -1;
+// An arc drawn from 3 toward 3 ± 2, with u from 0 to 1.
+function arc(el, dot, lab, dir, u) {
+  const n = 40; let d = '';
+  for (let i = 0; i <= n * u; i++) { const a = i / n; d += `${i ? 'L' : 'M'}${300 + dir * 2 * U * a} ${300 - 4 * 70 * a * (1 - a)}`; }
+  el.setAttribute('d', d || 'M0 0');
+  dot.setAttribute('cx', 300 + dir * 2 * U * u); dot.setAttribute('cy', 300 - 4 * 70 * u * (1 - u));
+  dot.style.opacity = u > 0 ? 1 : 0; lab.style.opacity = ease((u - .5) * 3);
+}
+function frame(t) {
+  const fade = t > END - .5 ? (END - t) / .5 : 1;
+  const r = ease((t - 2.3) / 1.8), l = ease((t - 7.3) / 1.8);
+  arc($('right'), $('pr'), $('dr'), 1, r); arc($('left'), $('pl'), $('dl'), -1, l);
+  for (const i of ['right', 'pr', 'left', 'pl']) $(i).style.strokeOpacity = $(i).style.fillOpacity = fade;
+  $('dr').style.opacity *= fade; $('dl').style.opacity *= fade;
+  $('t3').classList.add('hot'); $('t5').classList.toggle('hot', r === 1); $('t1').classList.toggle('hot', l === 1);
+  let k = BEATS.findLastIndex(b => t >= b[0]);
+  if (k !== shown) { shown = k; $('cap').innerHTML = BEATS[k][1]; $('sub').innerHTML = BEATS[k][2]; }
+  const since = t - BEATS[k][0], same = k && BEATS[k][1] === BEATS[k - 1][1];
+  $('cap').style.opacity = (same ? 1 : ease(since / .4)) * fade; $('sub').style.opacity = ease(since / .4) * fade;
+}
+if (P.has('t')) frame(+P.get('t'));
+else {
+  const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let on = !still, t = still ? 14 : 0, last = performance.now();
+  frame(t);
+  const go = now => { if (on) { t = (t + Math.max(0, Math.min(.1, (now - last) / 1000))) % END; frame(t); } last = now; requestAnimationFrame(go); };
+  requestAnimationFrame(go);
+  addEventListener('click', () => { on = !on; });
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,6717 @@
+window.UNITS=window.UNITS||{};
+window.UNITS.u1={
+ "id": "u1",
+ "title": "Solving Equations and Inequalities",
+ "pages": [
+  {
+   "n": 1,
+   "title": "Order of operations and fractions",
+   "skills": "1.01, 1.02",
+   "topic": "Arithmetic review",
+   "uses": [],
+   "goal": "Work out long calculations in the right order, and add, subtract, multiply and divide fractions.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "Everyone who reads $8 - 2 \\times 3^2$ has to get the same answer. The order of operations is the agreement that makes this happen.\n\n- **Grouping first:** brackets, and anything above or below a fraction bar or under a root.\n- **Then exponents and roots.**\n- **Then multiply and divide**, from left to right.\n- **Then add and subtract**, from left to right.\n\nMultiplying does not come before dividing. They rank equally, so you do whichever comes first from the left. The same is true of adding and subtracting."
+    },
+    {
+     "k": "ex",
+     "h": "A long calculation",
+     "t": "Evaluate $20 - 2(7 - 4)^2 \\div 6 \\times 5$.",
+     "sol": [
+      {
+       "w": "$20 - 2(3)^2 \\div 6 \\times 5$",
+       "r": "Brackets first."
+      },
+      {
+       "w": "$20 - 2 \\times 9 \\div 6 \\times 5$",
+       "r": "Then the exponent. It belongs to the 3 only, not to the 2."
+      },
+      {
+       "w": "$20 - 18 \\div 6 \\times 5$",
+       "r": "Multiply and divide from left to right."
+      },
+      {
+       "w": "$20 - 3 \\times 5 = 20 - 15$",
+       "r": "$18 \\div 6$ comes before $\\times\\, 5$ because it is further left."
+      }
+     ],
+     "ans": "$5$"
+    },
+    {
+     "k": "text",
+     "h": "Fractions",
+     "t": "To add or subtract, both fractions must be cut into equal-sized pieces, so you need a **common denominator**. To multiply, you don't: multiply the tops and multiply the bottoms. To divide, multiply by the **reciprocal** of the second fraction.\n\n$$\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}\\qquad \\frac{a}{b}\\times\\frac{c}{d}=\\frac{ac}{bd}\\qquad \\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\times\\frac{d}{c}$$"
+    },
+    {
+     "k": "ex",
+     "h": "Fractions in the right order",
+     "t": "Evaluate $\\dfrac{3}{4} - \\dfrac{5}{6} \\div \\dfrac{10}{3}$. Give a simplified fraction.",
+     "sol": [
+      {
+       "w": "$\\dfrac{3}{4} - \\dfrac{5}{6} \\times \\dfrac{3}{10}$",
+       "r": "Division comes before subtraction. Multiply by the reciprocal of $\\frac{10}{3}$."
+      },
+      {
+       "w": "$\\dfrac{3}{4} - \\dfrac{15}{60} = \\dfrac{3}{4} - \\dfrac{1}{4}$",
+       "r": "Multiply, then simplify."
+      },
+      {
+       "w": "$\\dfrac{2}{4}$",
+       "r": "The denominators already match."
+      }
+     ],
+     "ans": "$\\dfrac{1}{2}$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: a negative sign and a square",
+     "t": "$-3^2$ and $(-3)^2$ are different. In $-3^2$ the exponent belongs only to the 3, so the value is $-9$. In $(-3)^2$ the whole of $-3$ is squared, so the value is $9$."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p1-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "Which step comes first when you evaluate $12 + 4\\,(9 - 5)^2 \\div 8$?",
+     "opts": [
+      {
+       "t": "Add $12$ and $4$",
+       "fb": "Reading from left to right only applies to operations of equal rank. Adding is one of the last steps.",
+       "ok": false
+      },
+      {
+       "t": "Subtract $5$ from $9$",
+       "fb": "Grouping comes first, so the bracket is worked out before anything else.",
+       "ok": true
+      },
+      {
+       "t": "Divide by $8$",
+       "fb": "Dividing comes after grouping and exponents.",
+       "ok": false
+      },
+      {
+       "t": "Square the $5$",
+       "fb": "The exponent belongs to the whole bracket, so you need the value of the bracket before you can square it.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$12+4(4)^2\\div 8$",
+       "r": "The bracket gives 4."
+      },
+      {
+       "w": "$12 + 64 \\div 8 = 12 + 8 = 20$",
+       "r": "Then the exponent, multiply and divide, and finally add."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p1-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "What is the value of $-5^2$?",
+     "opts": [
+      {
+       "t": "$25$",
+       "fb": "This is $(-5)^2$. Without brackets, the negative sign is not squared.",
+       "ok": false
+      },
+      {
+       "t": "$-10$",
+       "fb": "Squaring means $5 \\times 5$, not $5 \\times 2$.",
+       "ok": false
+      },
+      {
+       "t": "$-25$",
+       "fb": "The exponent belongs only to the 5. Square first, then make it negative.",
+       "ok": true
+      },
+      {
+       "t": "$10$",
+       "fb": "Squaring means $5 \\times 5$, not $5 \\times 2$. Check the sign as well.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$-5^2 = -(5 \\times 5) = -25$",
+       "r": "Exponents come before the negative sign."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p1-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which calculation needs a common denominator before you can start combining the tops?",
+     "opts": [
+      {
+       "t": "$\\frac{2}{3} + \\frac{1}{5}$",
+       "fb": "Thirds and fifths are different-sized pieces, so they have to be rewritten before they are added.",
+       "ok": true
+      },
+      {
+       "t": "$\\frac{2}{3} \\times \\frac{1}{5}$",
+       "fb": "To multiply, go straight to top times top and bottom times bottom.",
+       "ok": false
+      },
+      {
+       "t": "$\\frac{2}{3} + \\frac{1}{3}$",
+       "fb": "These are both thirds already, so the tops can be added right away.",
+       "ok": false
+      },
+      {
+       "t": "$\\frac{2}{3} \\div \\frac{1}{5}$",
+       "fb": "To divide, multiply by the reciprocal. No common denominator is needed.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$\\frac{2}{3} + \\frac{1}{5} = \\frac{10}{15} + \\frac{3}{15} = \\frac{13}{15}$",
+       "r": "Only adding and subtracting need a common denominator."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p1-m4",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "What is the reciprocal of $2\\frac{1}{3}$?",
+     "opts": [
+      {
+       "t": "$2\\frac{3}{1}$",
+       "fb": "Flipping only the fraction part changes the number in the wrong way. Write it as a single fraction first.",
+       "ok": false
+      },
+      {
+       "t": "$\\frac{7}{3}$",
+       "fb": "This is the same number written as a single fraction. You still have to swap the top and the bottom.",
+       "ok": false
+      },
+      {
+       "t": "$\\frac{3}{7}$",
+       "fb": "Write it as $\\frac{7}{3}$ first, then swap the top and the bottom.",
+       "ok": true
+      },
+      {
+       "t": "$-2\\frac{1}{3}$",
+       "fb": "This is the opposite. A number times its reciprocal is 1, but a number plus its opposite is 0.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$2\\frac{1}{3} = \\frac{7}{3}$, so the reciprocal is $\\frac{3}{7}$",
+       "r": "Check: $\\frac{7}{3} \\times \\frac{3}{7} = 1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p1-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Follow the order",
+     "stem": "Evaluate each expression.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$30 - 4 \\times 5 + 2$",
+       "sol": [
+        {
+         "w": "$30 - 20 + 2$",
+         "r": "Multiply first.",
+         "m": 1
+        },
+        {
+         "w": "$10 + 2$",
+         "r": "Then work from left to right.",
+         "m": 1
+        }
+       ],
+       "ans": "$12$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$\\dfrac{5}{6} - \\dfrac{3}{8}$",
+       "sol": [
+        {
+         "w": "$\\dfrac{20}{24} - \\dfrac{9}{24}$",
+         "r": "The lowest common denominator is 24.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{20-9}{24}$",
+         "r": "Subtract the tops.",
+         "m": 1
+        }
+       ],
+       "ans": "$\\dfrac{11}{24}$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p1-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Fractions and an exponent",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Evaluate $\\left(\\dfrac{1}{2} + \\dfrac{1}{3}\\right)^2 \\div \\dfrac{5}{9}$. Give a simplified fraction.",
+       "sol": [
+        {
+         "w": "$\\left(\\dfrac{5}{6}\\right)^2 \\div \\dfrac{5}{9}$",
+         "r": "Add inside the brackets.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{25}{36} \\times \\dfrac{9}{5}$",
+         "r": "Square, then multiply by the reciprocal.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{225}{180}$",
+         "r": "Simplify.",
+         "m": 1
+        }
+       ],
+       "ans": "$\\dfrac{5}{4}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A student writes $18 \\div 3 \\times 2 = 18 \\div 6 = 3$. Explain the mistake and give the correct value.",
+       "sol": [
+        {
+         "w": "The student multiplied before dividing. Division and multiplication rank equally, so they are done from left to right.",
+         "r": "Name the rule that was broken.",
+         "m": 1
+        },
+        {
+         "w": "$6 \\times 2$",
+         "r": "Divide first because it is further left.",
+         "m": 1
+        }
+       ],
+       "ans": "$12$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p1-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A fraction inside a fraction",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Evaluate $\\dfrac{\\frac{3}{4} - \\frac{1}{6}}{2 - \\frac{5}{8}}$. Give a simplified fraction.",
+       "sol": [
+        {
+         "w": "$\\dfrac{9}{12} - \\dfrac{2}{12} = \\dfrac{7}{12}$",
+         "r": "The bar groups the top, so work it out by itself.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{16}{8} - \\dfrac{5}{8} = \\dfrac{11}{8}$",
+         "r": "Do the same with the bottom.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{7}{12} \\times \\dfrac{8}{11}$",
+         "r": "The main bar means divide.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{56}{132}$",
+         "r": "Simplify by dividing by 4.",
+         "m": 1
+        }
+       ],
+       "ans": "$\\dfrac{14}{33}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Put one pair of brackets into $4 + 6 \\times 3 - 1^2$ to make its value $29$.",
+       "sol": [
+        {
+         "w": "$(4 + 6) \\times 3 - 1^2$",
+         "r": "Making the addition happen first gives $10 \\times 3$.",
+         "m": 1
+        },
+        {
+         "w": "$30 - 1 = 29$",
+         "r": "Check it.",
+         "m": 1
+        }
+       ],
+       "ans": "$(4 + 6) \\times 3 - 1^2$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Square roots and cube roots",
+   "skills": "1.03",
+   "topic": "Arithmetic review",
+   "uses": [
+    1
+   ],
+   "goal": "Write square roots and cube roots in simplest exact form, without a calculator.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "$\\sqrt{50}$ is a little more than 7, but its decimal never ends. To keep it exact, take out any perfect square hiding inside:\n\n$$\\sqrt{50} = \\sqrt{25 \\times 2} = \\sqrt{25} \\times \\sqrt{2} = 5\\sqrt{2}$$\n\nThis works because $\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}$ when $a$ and $b$ are not negative. For a cube root, look for a perfect **cube** instead: $\\sqrt[3]{ab} = \\sqrt[3]{a} \\times \\sqrt[3]{b}$.\n\n| Perfect squares ¦ 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144\n| Perfect cubes ¦ 8, 27, 64, 125, 216"
+    },
+    {
+     "k": "ex",
+     "h": "Use the largest perfect square",
+     "t": "Simplify $\\sqrt{72}$.",
+     "sol": [
+      {
+       "w": "$\\sqrt{36 \\times 2}$",
+       "r": "4 and 9 also divide 72, but 36 is the largest perfect square that does."
+      },
+      {
+       "w": "$\\sqrt{36} \\times \\sqrt{2}$",
+       "r": "Split the root."
+      }
+     ],
+     "ans": "$6\\sqrt{2}$"
+    },
+    {
+     "k": "ex",
+     "h": "Cube roots",
+     "t": "Simplify $5\\sqrt[3]{-54}$.",
+     "sol": [
+      {
+       "w": "$5\\sqrt[3]{-27 \\times 2}$",
+       "r": "$-27 = (-3)^3$, so a cube root of a negative number is fine."
+      },
+      {
+       "w": "$5 \\times (-3) \\times \\sqrt[3]{2}$",
+       "r": "Multiply the numbers outside the root."
+      }
+     ],
+     "ans": "$-15\\sqrt[3]{2}$"
+    },
+    {
+     "k": "text",
+     "h": "Combining roots",
+     "t": "$\\sqrt{2}$ behaves like a letter. Just as $3x + 4x = 7x$, we get $3\\sqrt{2} + 4\\sqrt{2} = 7\\sqrt{2}$. Roots that look different may match once they are simplified."
+    },
+    {
+     "k": "ex",
+     "h": "Simplify, then combine",
+     "t": "Simplify $\\sqrt{75} - \\sqrt{12}$.",
+     "sol": [
+      {
+       "w": "$\\sqrt{25 \\times 3} - \\sqrt{4 \\times 3}$",
+       "r": "Simplify each root on its own."
+      },
+      {
+       "w": "$5\\sqrt{3} - 2\\sqrt{3}$",
+       "r": "Now both are multiples of $\\sqrt{3}$."
+      }
+     ],
+     "ans": "$3\\sqrt{3}$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: roots do not split over addition",
+     "t": "$\\sqrt{9 + 16} = \\sqrt{25} = 5$, but $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. You can split a root over multiplication and division, but never over addition or subtraction."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p2-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "You want to simplify $\\sqrt{48}$ in as few steps as possible. How should you split it?",
+     "opts": [
+      {
+       "t": "$\\sqrt{24 \\times 2}$",
+       "fb": "Neither 24 nor 2 is a perfect square, so nothing comes out of the root.",
+       "ok": false
+      },
+      {
+       "t": "$\\sqrt{16 \\times 3}$",
+       "fb": "16 is the largest perfect square that divides 48, so one step finishes the job.",
+       "ok": true
+      },
+      {
+       "t": "$\\sqrt{6 \\times 8}$",
+       "fb": "Neither 6 nor 8 is a perfect square, so nothing comes out of the root.",
+       "ok": false
+      },
+      {
+       "t": "$\\sqrt{4 \\times 12}$",
+       "fb": "This works, but 12 still contains a perfect square, so you would have to simplify again.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$\\sqrt{48} = \\sqrt{16}\\times\\sqrt{3} = 4\\sqrt{3}$",
+       "r": "Use the largest perfect square."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p2-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "Which statement is true?",
+     "opts": [
+      {
+       "t": "$\\sqrt{4 \\times 25} = \\sqrt{4} \\times \\sqrt{25}$",
+       "fb": "A root can be split over multiplication. Both sides equal 10.",
+       "ok": true
+      },
+      {
+       "t": "$\\sqrt{4} + \\sqrt{25} = \\sqrt{4 \\times 25}$",
+       "fb": "The left side is 7 and the right side is 10.",
+       "ok": false
+      },
+      {
+       "t": "$\\sqrt{25 - 4} = \\sqrt{25} - \\sqrt{4}$",
+       "fb": "The right side is 3, but $\\sqrt{21}$ is more than 4. Roots do not split over subtraction.",
+       "ok": false
+      },
+      {
+       "t": "$\\sqrt{4 + 25} = \\sqrt{4} + \\sqrt{25}$",
+       "fb": "The right side is 7, but $\\sqrt{29}$ is less than 6. Roots do not split over addition.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$\\sqrt{100} = 10$ and $2 \\times 5 = 10$",
+       "r": "Check both sides with numbers."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p2-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which of these can be combined into a single term?",
+     "opts": [
+      {
+       "t": "$4 + \\sqrt{2}$",
+       "fb": "4 is not a multiple of $\\sqrt{2}$ that you can combine, just as $4 + x$ is not $4x$.",
+       "ok": false
+      },
+      {
+       "t": "$\\sqrt{8} + \\sqrt{2}$",
+       "fb": "$\\sqrt{8}$ simplifies to $2\\sqrt{2}$, so the total is $3\\sqrt{2}$.",
+       "ok": true
+      },
+      {
+       "t": "$\\sqrt{5} + \\sqrt{2}$",
+       "fb": "Both are already in simplest form and the numbers inside are different.",
+       "ok": false
+      },
+      {
+       "t": "$\\sqrt{3} + \\sqrt[3]{3}$",
+       "fb": "One is a square root and the other is a cube root, so they are not like terms.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$\\sqrt{8}+\\sqrt{2} = 2\\sqrt{2} + \\sqrt{2} = 3\\sqrt{2}$",
+       "r": "Simplify first, then compare."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p2-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Without a calculator, what can you say about $\\sqrt{60}$?",
+     "opts": [
+      {
+       "t": "It is between 6 and 7",
+       "fb": "$7^2 = 49$, which is already less than 60, so the root is more than 7.",
+       "ok": false
+      },
+      {
+       "t": "It equals $15\\sqrt{4}$",
+       "fb": "The perfect square comes out as its root and the other factor stays in: $\\sqrt{4 \\times 15} = 2\\sqrt{15}$.",
+       "ok": false
+      },
+      {
+       "t": "It is exactly 30",
+       "fb": "That is half of 60. A square root asks which number times itself makes 60.",
+       "ok": false
+      },
+      {
+       "t": "It is between 7 and 8",
+       "fb": "60 is between $49 = 7^2$ and $64 = 8^2$, so its root is between 7 and 8.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$49 < 60 < 64$, so $7 < \\sqrt{60} < 8$",
+       "r": "Compare with the nearest perfect squares."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p2-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Simplify each root",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$\\sqrt{45}$",
+       "sol": [
+        {
+         "w": "$\\sqrt{9 \\times 5}$",
+         "r": "9 is the largest perfect square that divides 45.",
+         "m": 1
+        },
+        {
+         "w": "$\\sqrt{9}\\times\\sqrt{5}$",
+         "r": "Split the root.",
+         "m": 1
+        }
+       ],
+       "ans": "$3\\sqrt{5}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$\\sqrt[3]{40}$",
+       "sol": [
+        {
+         "w": "$\\sqrt[3]{8 \\times 5}$",
+         "r": "8 is a perfect cube.",
+         "m": 1
+        },
+        {
+         "w": "$\\sqrt[3]{8}\\times\\sqrt[3]{5}$",
+         "r": "Split the root.",
+         "m": 1
+        }
+       ],
+       "ans": "$2\\sqrt[3]{5}$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p2-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Combine roots",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Simplify $\\sqrt{18} + \\sqrt{50} - \\sqrt{8}$.",
+       "sol": [
+        {
+         "w": "$3\\sqrt{2} + 5\\sqrt{2} - 2\\sqrt{2}$",
+         "r": "Simplify each root. Take one mark off for each wrong term.",
+         "m": 2
+        },
+        {
+         "w": "$(3 + 5 - 2)\\sqrt{2}$",
+         "r": "Combine like terms.",
+         "m": 1
+        }
+       ],
+       "ans": "$6\\sqrt{2}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Simplify $2\\sqrt{3} \\times 5\\sqrt{6}$.",
+       "sol": [
+        {
+         "w": "$10\\sqrt{18}$",
+         "r": "Multiply the outside numbers, then the inside numbers.",
+         "m": 1
+        },
+        {
+         "w": "$10 \\times 3\\sqrt{2}$",
+         "r": "$\\sqrt{18} = 3\\sqrt{2}$",
+         "m": 1
+        }
+       ],
+       "ans": "$30\\sqrt{2}$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p2-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "A square inside a square",
+     "stem": "A square has an area of $98$ cm². A smaller square has an area of $32$ cm².",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find the exact difference between their side lengths.",
+       "sol": [
+        {
+         "w": "Sides: $\\sqrt{98}$ and $\\sqrt{32}$",
+         "r": "The side is the square root of the area.",
+         "m": 1
+        },
+        {
+         "w": "$7\\sqrt{2} - 4\\sqrt{2}$",
+         "r": "$98 = 49 \\times 2$ and $32 = 16 \\times 2$.",
+         "m": 1
+        },
+        {
+         "w": "$3\\sqrt{2}$",
+         "r": "Combine like terms.",
+         "m": 1
+        }
+       ],
+       "ans": "$3\\sqrt{2}$ cm"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "A third square has a side equal to the sum of the first two sides. Find its exact area.",
+       "sol": [
+        {
+         "w": "Side: $7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$",
+         "r": "Add the sides, not the areas.",
+         "m": 1
+        },
+        {
+         "w": "$(11\\sqrt{2})^2 = 121 \\times 2$",
+         "r": "Square both parts.",
+         "m": 1
+        }
+       ],
+       "ans": "$242$ cm²"
+      }
+     ],
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Scientific notation and significant figures",
+   "skills": "1.04, 1.05",
+   "topic": "Arithmetic review",
+   "uses": [
+    1
+   ],
+   "goal": "Write and calculate with very large and very small numbers, and round to a given number of significant figures.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "A number in **scientific notation** is $a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer. The exponent tells you the size of the number, and $a$ holds its digits.\n\n- $4{,}700{,}000 = 4.7 \\times 10^6$. The number is large, so the exponent is positive.\n- $0.00082 = 8.2 \\times 10^{-4}$. The number is between 0 and 1, so the exponent is negative."
+    },
+    {
+     "k": "text",
+     "h": "Calculating",
+     "t": "To multiply, multiply the front numbers and **add** the exponents. To divide, divide the front numbers and **subtract** the exponents. To add or subtract, first rewrite the numbers with the **same power of 10**."
+    },
+    {
+     "k": "ex",
+     "h": "Multiply, then tidy up",
+     "t": "Work out $(6 \\times 10^5)(4 \\times 10^{-2})$ in scientific notation.",
+     "sol": [
+      {
+       "w": "$24 \\times 10^{3}$",
+       "r": "$6 \\times 4 = 24$ and $5 + (-2) = 3$."
+      },
+      {
+       "w": "$2.4 \\times 10^1 \\times 10^3$",
+       "r": "24 is not less than 10, so rewrite it."
+      }
+     ],
+     "ans": "$2.4 \\times 10^4$"
+    },
+    {
+     "k": "ex",
+     "h": "Add with matching powers",
+     "t": "Work out $3.2 \\times 10^5 + 4 \\times 10^4$ in scientific notation.",
+     "sol": [
+      {
+       "w": "$3.2 \\times 10^5 + 0.4 \\times 10^5$",
+       "r": "Rewrite the smaller number with $10^5$."
+      },
+      {
+       "w": "$(3.2 + 0.4) \\times 10^5$",
+       "r": "Now add the front numbers."
+      }
+     ],
+     "ans": "$3.6 \\times 10^5$"
+    },
+    {
+     "k": "text",
+     "h": "Significant figures",
+     "t": "**Significant figures** are the digits that carry information about a number. Start counting at the first digit that is not zero.\n\n| Number ¦ Significant figures ¦ Why\n| $5072$ ¦ 4 ¦ Zeros between other digits count.\n| $0.0031$ ¦ 2 ¦ Zeros at the front only show the size.\n| $4.50$ ¦ 3 ¦ A final zero after the decimal point counts, because someone chose to write it.\n\nTo round, keep the digits you need and look at the next one. If it is 5 or more, round up."
+    },
+    {
+     "k": "ex",
+     "h": "Round to 3 significant figures",
+     "t": "Round $0.040268$ to 3 significant figures.",
+     "sol": [
+      {
+       "w": "$0.0\\mathbf{402}68$",
+       "r": "Start at the 4. The three figures are 4, 0 and 2."
+      },
+      {
+       "w": "The next digit is 6, so the 2 becomes 3.",
+       "r": "Round up because $6 \\ge 5$."
+      }
+     ],
+     "ans": "$0.0403$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: keep the size of the number",
+     "t": "Rounding $68{,}412$ to 2 significant figures gives $68{,}000$, not $68$. Fill the places you rounded with zeros so that the number stays about the same size."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p3-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "Which number is written in scientific notation?",
+     "opts": [
+      {
+       "t": "$7.03 \\times 10^{-5}$",
+       "fb": "The front number is at least 1 and less than 10, and the power is an integer.",
+       "ok": true
+      },
+      {
+       "t": "$70.3 \\times 10^{-6}$",
+       "fb": "The value is fine, but 70.3 is not less than 10.",
+       "ok": false
+      },
+      {
+       "t": "$7.03 \\times 5^{10}$",
+       "fb": "Scientific notation always uses powers of 10.",
+       "ok": false
+      },
+      {
+       "t": "$0.703 \\times 10^{-4}$",
+       "fb": "The value is fine, but 0.703 is less than 1.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$1 \\le 7.03 < 10$",
+       "r": "Check the front number and the base."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p3-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What should you do first to find $5 \\times 10^7 + 3 \\times 10^6$?",
+     "opts": [
+      {
+       "t": "Multiply 5 and 3 to get 15",
+       "fb": "The question asks for a sum, not a product.",
+       "ok": false
+      },
+      {
+       "t": "Rewrite $3 \\times 10^6$ as $0.3 \\times 10^7$",
+       "fb": "Adding needs matching powers of 10, just as fractions need matching denominators.",
+       "ok": true
+      },
+      {
+       "t": "Add 5 and 3 to get 8",
+       "fb": "The 5 and the 3 count different powers of 10, so they can't be added yet.",
+       "ok": false
+      },
+      {
+       "t": "Add the exponents to get $10^{13}$",
+       "fb": "Adding exponents is for multiplying numbers, not for adding them.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$5 \\times 10^7 + 0.3 \\times 10^7 = 5.3 \\times 10^7$",
+       "r": "Match the powers, then add."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p3-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "How many significant figures does $0.00460$ have?",
+     "opts": [
+      {
+       "t": "3",
+       "fb": "Counting starts at the 4, and the final zero counts because it comes after the decimal point.",
+       "ok": true
+      },
+      {
+       "t": "2",
+       "fb": "The final zero counts. It says that the number was measured to that place.",
+       "ok": false
+      },
+      {
+       "t": "5",
+       "fb": "Zeros at the front only show the size of the number, so they don't count.",
+       "ok": false
+      },
+      {
+       "t": "6",
+       "fb": "Start counting at the first digit that is not zero.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "The figures are 4, 6 and 0.",
+       "r": "Leading zeros don't count, but final zeros after a decimal point do."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p3-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Two answers are $4 \\times 10^{-3}$ and $9 \\times 10^{-5}$. What can you conclude?",
+     "opts": [
+      {
+       "t": "The second is larger, because $5 > 3$",
+       "fb": "The exponents are negative. A more negative exponent means a smaller number.",
+       "ok": false
+      },
+      {
+       "t": "The second is larger, because $9 > 4$",
+       "fb": "Compare the powers of 10 first. The front numbers only matter when the powers match.",
+       "ok": false
+      },
+      {
+       "t": "Both are negative numbers",
+       "fb": "A negative exponent makes a small positive number, not a negative one.",
+       "ok": false
+      },
+      {
+       "t": "The first is larger, because $-3 > -5$",
+       "fb": "The power decides the size: 0.004 is larger than 0.00009.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$0.004 > 0.00009$",
+       "r": "Writing them as decimals confirms it."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p3-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Convert and round",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Write $0.0000609$ in scientific notation.",
+       "sol": [
+        {
+         "w": "$6.09 \\times 10^{-5}$",
+         "r": "The decimal point moves 5 places.",
+         "m": 1
+        }
+       ],
+       "ans": "$6.09 \\times 10^{-5}$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Write $3.8 \\times 10^4$ as an ordinary number.",
+       "sol": [
+        {
+         "w": "$38{,}000$",
+         "r": "Move the decimal point 4 places to the right.",
+         "m": 1
+        }
+       ],
+       "ans": "$38{,}000$"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "Round $27{,}486$ to 3 significant figures.",
+       "sol": [
+        {
+         "w": "$27{,}500$",
+         "r": "The next digit is 8, so the 4 becomes 5.",
+         "m": 1
+        }
+       ],
+       "ans": "$27{,}500$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "p3-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Calculate in scientific notation",
+     "stem": "Give each answer in scientific notation.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$\\dfrac{3 \\times 10^8}{6 \\times 10^{3}}$",
+       "sol": [
+        {
+         "w": "$0.5 \\times 10^{5}$",
+         "r": "Divide the front numbers and subtract the exponents.",
+         "m": 1
+        },
+        {
+         "w": "$5 \\times 10^{-1} \\times 10^5$",
+         "r": "0.5 is less than 1, so rewrite it.",
+         "m": 1
+        }
+       ],
+       "ans": "$5 \\times 10^4$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$6.1 \\times 10^{-3} - 5 \\times 10^{-4}$",
+       "sol": [
+        {
+         "w": "$6.1 \\times 10^{-3} - 0.5 \\times 10^{-3}$",
+         "r": "Match the powers of 10.",
+         "m": 1
+        },
+        {
+         "w": "$(6.1 - 0.5) \\times 10^{-3}$",
+         "r": "Subtract the front numbers.",
+         "m": 1
+        }
+       ],
+       "ans": "$5.6 \\times 10^{-3}$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p3-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Sheets of paper",
+     "stem": "A stack of $500$ sheets of paper is $5.2$ cm thick.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Find the thickness of one sheet in centimeters. Give your answer in scientific notation.",
+       "sol": [
+        {
+         "w": "$\\dfrac{5.2}{5 \\times 10^2} = 1.04 \\times 10^{-2}$",
+         "r": "Divide the thickness by the number of sheets. One mark for the division and one for the form.",
+         "m": 2
+        }
+       ],
+       "ans": "$1.04 \\times 10^{-2}$ cm"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "A school uses $2.5 \\times 10^6$ sheets in a year. Find the height of a stack of all of them, in **meters**.",
+       "sol": [
+        {
+         "w": "$(2.5 \\times 10^6)(1.04 \\times 10^{-2})$",
+         "r": "Multiply the number of sheets by the thickness of one.",
+         "m": 1
+        },
+        {
+         "w": "$2.6 \\times 10^4$ cm",
+         "r": "$2.5 \\times 1.04 = 2.6$ and $6 + (-2) = 4$.",
+         "m": 1
+        },
+        {
+         "w": "$2.6 \\times 10^4 \\div 10^2$",
+         "r": "There are $10^2$ centimeters in a meter.",
+         "m": 1
+        }
+       ],
+       "ans": "$2.6 \\times 10^2$ m, which is $260$ m"
+      }
+     ],
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Linear equations with variables on both sides",
+   "skills": "1.06",
+   "topic": "Linear equations",
+   "uses": [
+    1
+   ],
+   "goal": "Solve linear equations, and recognize the ones that have no solution or are true for every number.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "An equation says that two expressions are equal. Doing the same thing to both sides keeps them equal, so you can simplify step by step until the variable is alone.\n\n- Expand brackets and combine like terms on each side.\n- Collect the variable terms on one side and the numbers on the other.\n- Divide by the number in front of the variable.\n- Check by putting your answer into the original equation."
+    },
+    {
+     "k": "ex",
+     "h": "Variables on both sides",
+     "t": "Solve $5(x - 2) = 2x + 11$.",
+     "sol": [
+      {
+       "w": "$5x - 10 = 2x + 11$",
+       "r": "Expand. The 5 multiplies both terms."
+      },
+      {
+       "w": "$3x - 10 = 11$",
+       "r": "Subtract $2x$ from both sides."
+      },
+      {
+       "w": "$3x = 21$",
+       "r": "Add 10 to both sides."
+      },
+      {
+       "w": "$x = 7$",
+       "r": "Divide by 3."
+      },
+      {
+       "w": "Left: $5(7-2) = 25$. Right: $2(7) + 11 = 25$.",
+       "r": "Check in the original equation."
+      }
+     ],
+     "ans": "$x = 7$"
+    },
+    {
+     "k": "text",
+     "h": "Seeing the solution",
+     "t": "Draw each side as its own line. The solution is the $x$-value where the two sides have the same height.\n\n[[desmos sides]]"
+    },
+    {
+     "k": "text",
+     "h": "When the variable disappears",
+     "t": "Sometimes every $x$ cancels. Read what is left.\n\n| What is left ¦ What it means\n| A false statement, such as $4 = 9$ ¦ **No solution.** The lines are parallel and never meet.\n| A true statement, such as $6 = 6$ ¦ **All real numbers.** The two sides are the same line. This is called an **identity**.\n| $x = 0$ ¦ **One solution**, which is zero."
+    },
+    {
+     "k": "ex",
+     "h": "A special case",
+     "t": "Solve $2(3x + 1) = 6x - 5$.",
+     "sol": [
+      {
+       "w": "$6x + 2 = 6x - 5$",
+       "r": "Expand."
+      },
+      {
+       "w": "$2 = -5$",
+       "r": "Subtract $6x$ from both sides. This is never true."
+      }
+     ],
+     "ans": "No solution"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: $x = 0$ is a solution",
+     "t": "If you reach $4x = 0$, then $x = 0$. That is one ordinary solution. \"No solution\" is only for when you are left with a false statement and no variable."
+    }
+   ],
+   "graphs": {
+    "sides": {
+     "cap": "The two sides of 3x − 2 = m x + b. Drag m and b. What happens to the solution when m is 3?",
+     "view": [
+      -10.0,
+      10.0,
+      -12.0,
+      18.0
+     ],
+     "items": [
+      {
+       "latex": "y=3x-2",
+       "color": "blue"
+      },
+      {
+       "latex": "y=mx+b",
+       "color": "orange"
+      },
+      {
+       "latex": "m=1",
+       "slider": [
+        -5.0,
+        5.0,
+        1.0
+       ]
+      },
+      {
+       "latex": "b=4",
+       "slider": [
+        -10.0,
+        10.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   },
+   "qs": [
+    {
+     "id": "p4-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "Which is the best first step for solving $4(x + 3) = 7x - 6$?",
+     "opts": [
+      {
+       "t": "Combine to get $11x$",
+       "fb": "The $x$-terms are on opposite sides. Move one across by subtracting it from both sides.",
+       "ok": false
+      },
+      {
+       "t": "Expand to get $4x + 12 = 7x - 6$",
+       "fb": "Clearing the brackets lets you collect like terms.",
+       "ok": true
+      },
+      {
+       "t": "Subtract 3 from both sides",
+       "fb": "The 3 is inside a bracket that is multiplied by 4, so it can't be removed on its own yet.",
+       "ok": false
+      },
+      {
+       "t": "Expand to get $4x + 3 = 7x - 6$",
+       "fb": "The 4 must multiply both terms in the bracket.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$4x + 12 = 7x - 6$",
+       "r": "Expand."
+      },
+      {
+       "w": "$18 = 3x$, so $x = 6$",
+       "r": "Subtract $4x$ and add 6."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p4-m2",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "You solve an equation correctly and reach $7 = 7$. What does this tell you?",
+     "opts": [
+      {
+       "t": "Every real number is a solution",
+       "fb": "The two sides are always equal, whatever $x$ is. The equation is an identity.",
+       "ok": true
+      },
+      {
+       "t": "You made a mistake",
+       "fb": "The variable can cancel in correct work. The statement that is left tells you which special case you have.",
+       "ok": false
+      },
+      {
+       "t": "There is no solution",
+       "fb": "That happens when the last line is false, such as $7 = 3$.",
+       "ok": false
+      },
+      {
+       "t": "The solution is $x = 7$",
+       "fb": "The variable has gone, so this line says nothing about one particular value of $x$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$7 = 7$ is true for every $x$.",
+       "r": "A true statement means all real numbers."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p4-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "The graphs of $y = 2x + 5$ and $y = 2x - 1$ are parallel. What does this say about $2x + 5 = 2x - 1$?",
+     "opts": [
+      {
+       "t": "Every number is a solution",
+       "fb": "That needs the two graphs to be the same line.",
+       "ok": false
+      },
+      {
+       "t": "It has no solution",
+       "fb": "The lines never meet, so the two sides are never equal.",
+       "ok": true
+      },
+      {
+       "t": "It has one solution",
+       "fb": "One solution needs one crossing point, and parallel lines don't cross.",
+       "ok": false
+      },
+      {
+       "t": "Its solution is $x = 2$",
+       "fb": "2 is the gradient of both lines, not a place where they meet.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$5 = -1$ is false",
+       "r": "Subtracting $2x$ from both sides gives the same conclusion."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p4-m4",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $9 - 2(x - 4) = 3$ and writes $9 - 2x - 8 = 3$. What went wrong?",
+     "opts": [
+      {
+       "t": "Nothing, the line is correct",
+       "fb": "Look again at the sign of the last term in the expansion.",
+       "ok": false
+      },
+      {
+       "t": "They should have worked out $9 - 2$ first",
+       "fb": "Multiplying by the bracket comes before subtracting, so 9 has to wait.",
+       "ok": false
+      },
+      {
+       "t": "$-2 \\times -4$ is $+8$, not $-8$",
+       "fb": "The $-2$ multiplies both terms, and a negative times a negative is positive.",
+       "ok": true
+      },
+      {
+       "t": "The 4 should not be multiplied",
+       "fb": "The number outside multiplies every term in the bracket.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$9 - 2x + 8 = 3$",
+       "r": "Expand with the correct sign."
+      },
+      {
+       "w": "$-2x = -14$, so $x = 7$",
+       "r": "Then solve."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p4-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Solve",
+     "stem": "Solve each equation.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$7x - 5 = 3x + 19$",
+       "sol": [
+        {
+         "w": "$4x = 24$",
+         "r": "Subtract $3x$ and add 5.",
+         "m": 1
+        },
+        {
+         "w": "$x = 24 \\div 4$",
+         "r": "Divide by 4.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 6$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$3(x + 4) = 5x$",
+       "sol": [
+        {
+         "w": "$3x + 12 = 5x$",
+         "r": "Expand.",
+         "m": 1
+        },
+        {
+         "w": "$12 = 2x$",
+         "r": "Subtract $3x$.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 6$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p4-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "One, none or all",
+     "stem": "State whether each equation has one solution, no solution or all real numbers as solutions. If it has one, find it.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$4(2x - 1) - 3x = 5x + 6$",
+       "sol": [
+        {
+         "w": "$8x - 4 - 3x = 5x + 6$",
+         "r": "Expand.",
+         "m": 1
+        },
+        {
+         "w": "$5x - 4 = 5x + 6$",
+         "r": "Combine like terms.",
+         "m": 1
+        },
+        {
+         "w": "$-4 = 6$",
+         "r": "This is false.",
+         "m": 1
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$6 - 2(x - 1) = 8 - 5x$",
+       "sol": [
+        {
+         "w": "$6 - 2x + 2 = 8 - 5x$",
+         "r": "Expand. Be careful with the signs.",
+         "m": 1
+        },
+        {
+         "w": "$8 - 2x = 8 - 5x$",
+         "r": "Combine like terms.",
+         "m": 1
+        },
+        {
+         "w": "$3x = 0$",
+         "r": "Zero is an ordinary solution.",
+         "m": 1
+        }
+       ],
+       "ans": "One solution, $x = 0$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p4-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Find the unknown numbers",
+     "stem": "The equation $a(x + 2) = 6x + b$ contains two constants, $a$ and $b$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Find $a$ and $b$ so that every real number is a solution.",
+       "sol": [
+        {
+         "w": "$ax + 2a = 6x + b$",
+         "r": "Expand.",
+         "m": 1
+        },
+        {
+         "w": "$a = 6$",
+         "r": "The $x$-terms must match.",
+         "m": 1
+        },
+        {
+         "w": "$b = 2(6)$",
+         "r": "The constant terms must match too.",
+         "m": 1
+        }
+       ],
+       "ans": "$a = 6$ and $b = 12$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "For which values of $a$ and $b$ is there no solution?",
+       "sol": [
+        {
+         "w": "The $x$-terms match but the constants don't.",
+         "r": "The lines are parallel.",
+         "m": 1
+        }
+       ],
+       "ans": "$a = 6$ and $b \\ne 12$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Solve the equation when $a = 4$ and $b = 3$.",
+       "sol": [
+        {
+         "w": "$4x + 8 = 6x + 3$",
+         "r": "Substitute and expand.",
+         "m": 1
+        },
+        {
+         "w": "$5 = 2x$",
+         "r": "Collect terms.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = \\dfrac{5}{2}$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Proportions, and equations with fractions and decimals",
+   "skills": "1.07, 1.08",
+   "topic": "Linear equations",
+   "uses": [
+    1,
+    4
+   ],
+   "goal": "Clear fractions and decimals so that a messy equation becomes an ordinary linear one.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "Fractions make an equation look harder than it is. Multiply **every term** on both sides by a common denominator, and they disappear. What is left is a linear equation like the ones on page 4.\n\nFor decimals, multiply by 10, 100 or 1000 instead."
+    },
+    {
+     "k": "ex",
+     "h": "Clear the fractions",
+     "t": "Solve $\\dfrac{x}{3} - \\dfrac{x - 2}{4} = 1$.",
+     "sol": [
+      {
+       "w": "$12 \\cdot \\dfrac{x}{3} - 12 \\cdot \\dfrac{x-2}{4} = 12 \\cdot 1$",
+       "r": "The lowest common denominator of 3 and 4 is 12."
+      },
+      {
+       "w": "$4x - 3(x - 2) = 12$",
+       "r": "Keep the bracket, because the fraction bar was grouping $x - 2$."
+      },
+      {
+       "w": "$4x - 3x + 6 = 12$",
+       "r": "Expand. $-3 \\times -2 = +6$."
+      }
+     ],
+     "ans": "$x = 6$"
+    },
+    {
+     "k": "ex",
+     "h": "Clear the decimals",
+     "t": "Solve $0.4x + 1.25 = 0.15x + 2$.",
+     "sol": [
+      {
+       "w": "$40x + 125 = 15x + 200$",
+       "r": "The longest decimal has 2 places, so multiply every term by 100."
+      },
+      {
+       "w": "$25x = 75$",
+       "r": "Collect terms."
+      }
+     ],
+     "ans": "$x = 3$"
+    },
+    {
+     "k": "text",
+     "h": "Proportions",
+     "t": "A **proportion** is an equation of the form $\\dfrac{a}{b} = \\dfrac{c}{d}$. Multiplying both sides by $bd$ gives the shortcut called cross multiplying:\n\n$$\\frac{a}{b} = \\frac{c}{d} \\quad\\Rightarrow\\quad ad = bc \\qquad (b \\ne 0,\\ d \\ne 0)$$"
+    },
+    {
+     "k": "ex",
+     "h": "A proportion",
+     "t": "Solve $\\dfrac{x + 1}{6} = \\dfrac{x - 3}{2}$.",
+     "sol": [
+      {
+       "w": "$2(x + 1) = 6(x - 3)$",
+       "r": "Cross multiply. Put brackets around each top."
+      },
+      {
+       "w": "$2x + 2 = 6x - 18$",
+       "r": "Expand."
+      },
+      {
+       "w": "$20 = 4x$",
+       "r": "Collect terms."
+      }
+     ],
+     "ans": "$x = 5$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: cross multiplying is only for proportions",
+     "t": "In $\\dfrac{x}{2} + 3 = \\dfrac{x}{5}$, the left side is not a single fraction, so you can't cross multiply. Multiply every term by 10 instead: $5x + 30 = 2x$."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p5-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What is the best first step for $\\dfrac{x}{4} + \\dfrac{1}{6} = 2$?",
+     "opts": [
+      {
+       "t": "Multiply only the fractions by 12",
+       "fb": "Every term must be multiplied, including the 2, or the two sides stop being equal.",
+       "ok": false
+      },
+      {
+       "t": "Multiply every term by 12",
+       "fb": "12 is the lowest common multiple of 4 and 6, so both fractions clear.",
+       "ok": true
+      },
+      {
+       "t": "Multiply every term by 10",
+       "fb": "$4 + 6$ is not a common denominator. You need a number that both 4 and 6 divide into.",
+       "ok": false
+      },
+      {
+       "t": "Cross multiply",
+       "fb": "The left side has two terms, so this is not a proportion.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$3x + 2 = 24$",
+       "r": "Multiply every term by 12."
+      },
+      {
+       "w": "$x = \\frac{22}{3}$",
+       "r": "Then solve."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p5-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which equation can be solved by cross multiplying right away?",
+     "opts": [
+      {
+       "t": "$\\dfrac{x + 2}{5} = \\dfrac{x}{3}$",
+       "fb": "Each side is a single fraction, so it is a proportion.",
+       "ok": true
+      },
+      {
+       "t": "$\\dfrac{x}{5} + 2 = \\dfrac{x}{3}$",
+       "fb": "The left side has an extra term. Multiply every term by 15 instead.",
+       "ok": false
+      },
+      {
+       "t": "$\\dfrac{x}{5} - \\dfrac{x}{3} = 2$",
+       "fb": "Two fractions on the same side do not make a proportion.",
+       "ok": false
+      },
+      {
+       "t": "$\\dfrac{x}{5} \\times \\dfrac{x}{3} = 2$",
+       "fb": "This is a product of fractions, not two equal ratios.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$3(x + 2) = 5x$",
+       "r": "One fraction equals one fraction."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Then solve."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p5-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student multiplies $\\dfrac{x}{2} - \\dfrac{x + 4}{3} = 1$ by 6 and writes $3x - 2x + 8 = 6$. What is the mistake?",
+     "opts": [
+      {
+       "t": "They should have multiplied by 5",
+       "fb": "You need a common multiple of 2 and 3. Adding them doesn't give one.",
+       "ok": false
+      },
+      {
+       "t": "The last sign: $-2(x + 4)$ is $-2x - 8$",
+       "fb": "The fraction bar groups $x + 4$, so the minus sign applies to both terms.",
+       "ok": true
+      },
+      {
+       "t": "The right side should still be 1",
+       "fb": "Every term is multiplied by 6, so $6 \\times 1 = 6$ is correct.",
+       "ok": false
+      },
+      {
+       "t": "$3x$ should be $2x$",
+       "fb": "$6 \\cdot \\frac{x}{2} = 3x$, so that term is correct.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$3x - 2x - 8 = 6$",
+       "r": "Use brackets: $3x - 2(x+4) = 6$."
+      },
+      {
+       "w": "$x = 14$",
+       "r": "Then solve."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p5-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Solving $\\dfrac{3}{x - 2} = \\dfrac{6}{2x - 4}$ leads to $6x - 12 = 6x - 12$. What is the solution set?",
+     "opts": [
+      {
+       "t": "All real numbers except 2",
+       "fb": "The two sides always match, but $x = 2$ would make both denominators zero.",
+       "ok": true
+      },
+      {
+       "t": "$x = 2$ only",
+       "fb": "2 is the one value that is not allowed, because it makes the denominators zero.",
+       "ok": false
+      },
+      {
+       "t": "All real numbers",
+       "fb": "Almost. Put $x = 2$ into the original denominators and see what happens.",
+       "ok": false
+      },
+      {
+       "t": "No solution",
+       "fb": "The last line is true, not false, so there are solutions.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$6x - 12 = 6x - 12$ is always true.",
+       "r": "So every allowed number works."
+      },
+      {
+       "w": "$x - 2 \\ne 0$, so $x \\ne 2$",
+       "r": "Division by zero is not defined."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p5-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Proportions and decimals",
+     "stem": "Solve each equation.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$\\dfrac{x}{12} = \\dfrac{5}{8}$",
+       "sol": [
+        {
+         "w": "$8x = 60$",
+         "r": "Cross multiply.",
+         "m": 1
+        },
+        {
+         "w": "$x = \\dfrac{60}{8}$",
+         "r": "Divide and simplify.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = \\dfrac{15}{2}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$0.3x - 1.2 = 0.9$",
+       "sol": [
+        {
+         "w": "$3x - 12 = 9$",
+         "r": "Multiply every term by 10.",
+         "m": 1
+        },
+        {
+         "w": "$3x = 21$",
+         "r": "Add 12.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 7$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p5-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Clear the fractions",
+     "stem": "Solve each equation.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$\\dfrac{2x - 1}{3} = \\dfrac{x + 5}{4}$",
+       "sol": [
+        {
+         "w": "$4(2x - 1) = 3(x + 5)$",
+         "r": "Cross multiply.",
+         "m": 1
+        },
+        {
+         "w": "$8x - 4 = 3x + 15$",
+         "r": "Expand.",
+         "m": 1
+        },
+        {
+         "w": "$5x = 19$",
+         "r": "Collect terms.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = \\dfrac{19}{5}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$\\dfrac{x}{2} - \\dfrac{x - 1}{5} = 2$",
+       "sol": [
+        {
+         "w": "$5x - 2(x - 1) = 20$",
+         "r": "Multiply every term by 10.",
+         "m": 1
+        },
+        {
+         "w": "$5x - 2x + 2 = 20$",
+         "r": "Expand with care.",
+         "m": 1
+        },
+        {
+         "w": "$3x = 18$",
+         "r": "Collect terms.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 6$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p5-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Two taps",
+     "stem": "Tap A fills a tank in 6 hours. Tap B fills the same tank in 4 hours.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "What fraction of the tank does tap A fill in $t$ hours?",
+       "sol": [
+        {
+         "w": "$\\dfrac{t}{6}$",
+         "r": "It fills one sixth in each hour.",
+         "m": 1
+        }
+       ],
+       "ans": "$\\dfrac{t}{6}$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Both taps are open. Write and solve an equation to find how long they take to fill the tank.",
+       "sol": [
+        {
+         "w": "$\\dfrac{t}{6} + \\dfrac{t}{4} = 1$",
+         "r": "The two parts add up to one whole tank.",
+         "m": 1
+        },
+        {
+         "w": "$2t + 3t = 12$",
+         "r": "Multiply every term by 12.",
+         "m": 1
+        },
+        {
+         "w": "$5t = 12$",
+         "r": "Combine like terms.",
+         "m": 1
+        }
+       ],
+       "ans": "$t = \\dfrac{12}{5}$ hours, which is 2 hours 24 minutes"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "A drain empties the full tank in 12 hours. How long does it take to fill the tank if the drain is also open?",
+       "sol": [
+        {
+         "w": "$\\dfrac{t}{6} + \\dfrac{t}{4} - \\dfrac{t}{12} = 1$",
+         "r": "The drain takes water away, so subtract.",
+         "m": 1
+        },
+        {
+         "w": "$2t + 3t - t = 12$",
+         "r": "Multiply every term by 12.",
+         "m": 1
+        }
+       ],
+       "ans": "$t = 3$ hours"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "One-step inequalities",
+   "skills": "1.09, 1.10, 1.11, 1.12",
+   "topic": "Linear inequalities",
+   "uses": [
+    1
+   ],
+   "goal": "Solve inequalities by adding, subtracting, multiplying and dividing, and know when the sign flips.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "An inequality such as $x + 3 < 7$ asks for **every** number that makes it true. You solve it like an equation, by doing the same thing to both sides.\n\nThere is one difference. When you multiply or divide both sides by a **negative** number, the inequality sign flips."
+    },
+    {
+     "k": "text",
+     "h": "Why the sign flips",
+     "t": "Start with something true: $2 < 5$. Multiply both sides by $-1$, and each number moves to the opposite side of zero. The number that was further right is now further left.\n\n[[nl -6 6 | Before: {2} U {5} | After: {-2} U {-5}]]\n\nSo $2 < 5$, but $-2 > -5$. Adding, subtracting, and multiplying or dividing by a positive number keep the order, so the sign stays the same.\n\n| What you do to both sides ¦ The sign\n| Add or subtract any number ¦ Stays\n| Multiply or divide by a positive number ¦ Stays\n| Multiply or divide by a negative number ¦ **Flips**"
+    },
+    {
+     "k": "ex",
+     "h": "Add or subtract",
+     "t": "Solve $x - 4 \\ge -1$ and graph the solution.",
+     "sol": [
+      {
+       "w": "$x \\ge 3$",
+       "r": "Add 4 to both sides. The sign stays."
+      },
+      {
+       "w": "[[nl -2 8 | [3,oo)]]",
+       "r": "The circle is closed because 3 itself works."
+      }
+     ],
+     "ans": "$x \\ge 3$"
+    },
+    {
+     "k": "ex",
+     "h": "Divide by a negative number",
+     "t": "Solve $-3x < 12$ and graph the solution.",
+     "sol": [
+      {
+       "w": "$x > -4$",
+       "r": "Divide by $-3$. The sign flips."
+      },
+      {
+       "w": "[[nl -8 2 | (-4,oo)]]",
+       "r": "The circle is open because $-4$ gives $12 < 12$, which is false."
+      },
+      {
+       "w": "Try $x = 0$: $-3(0) = 0 < 12$",
+       "r": "A quick check with a number from the shaded side."
+      }
+     ],
+     "ans": "$x > -4$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: a negative answer does not mean a flip",
+     "t": "In $3x < -12$ you divide by **positive** 3, so $x < -4$ and the sign stays. What matters is the sign of the number you divide by, not the sign of the number on the other side."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p6-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which step makes the inequality sign flip?",
+     "opts": [
+      {
+       "t": "Dividing both sides by 2",
+       "fb": "2 is positive, so the order stays.",
+       "ok": false
+      },
+      {
+       "t": "Adding $-2$ to both sides",
+       "fb": "This is the same as subtracting 2. Only multiplying or dividing by a negative flips the sign.",
+       "ok": false
+      },
+      {
+       "t": "Dividing both sides by $-2$",
+       "fb": "Multiplying or dividing by a negative number reverses the order.",
+       "ok": true
+      },
+      {
+       "t": "Subtracting 2 from both sides",
+       "fb": "Both numbers move the same distance the same way, so their order stays.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$4 < 6$ becomes $-2 > -3$",
+       "r": "Dividing by $-2$ reverses the order."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p6-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "How should you start solving $\\dfrac{x}{-5} \\le 2$?",
+     "opts": [
+      {
+       "t": "Add 5 to both sides",
+       "fb": "$x$ is divided by $-5$. Adding 5 does not undo that.",
+       "ok": false
+      },
+      {
+       "t": "Multiply both sides by $-5$ and flip the sign",
+       "fb": "This undoes the division. The number is negative, so the sign flips.",
+       "ok": true
+      },
+      {
+       "t": "Multiply both sides by $-5$ and keep the sign",
+       "fb": "Multiplying by a negative number reverses the order.",
+       "ok": false
+      },
+      {
+       "t": "Multiply both sides by 5 and flip the sign",
+       "fb": "Multiplying by 5 leaves $-x$, and 5 is positive, so the sign would not flip.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x \\ge -10$",
+       "r": "Multiply by $-5$ and flip."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p6-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $5x > -20$ and writes $x < -4$. What went wrong?",
+     "opts": [
+      {
+       "t": "The sign flipped, but 5 is positive",
+       "fb": "Only the number you divide by matters. $-20$ being negative does not cause a flip.",
+       "ok": true
+      },
+      {
+       "t": "Nothing, the answer is correct",
+       "fb": "Test $x = 0$: $5(0) > -20$ is true, but 0 is not in the student's answer.",
+       "ok": false
+      },
+      {
+       "t": "$-20 \\div 5$ is 4",
+       "fb": "A negative divided by a positive is negative, so $-4$ is right.",
+       "ok": false
+      },
+      {
+       "t": "They should have subtracted 5",
+       "fb": "$5x$ means 5 times $x$, so dividing is the right step.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x > -4$",
+       "r": "Divide by 5 and keep the sign."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p6-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "You find that $x > 3$. Which statement is true?",
+     "opts": [
+      {
+       "t": "3.01 is a solution, but 3 is not",
+       "fb": "Every number greater than 3 works, however close it is. 3 itself does not.",
+       "ok": true
+      },
+      {
+       "t": "4 is the smallest solution",
+       "fb": "$x$ does not have to be a whole number. 3.5 works too.",
+       "ok": false
+      },
+      {
+       "t": "3 is the smallest solution",
+       "fb": "The sign is $>$, so 3 is not included.",
+       "ok": false
+      },
+      {
+       "t": "There are 3 solutions",
+       "fb": "There are infinitely many. The 3 marks where they begin.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "[[nl 0 8 | (3,oo)]]",
+       "r": "The open circle shows that 3 is left out."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p6-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "One step each",
+     "stem": "Solve each inequality.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "$x + 9 \\le 4$",
+       "sol": [
+        {
+         "w": "$x \\le 4 - 9$",
+         "r": "Subtract 9. The sign stays.",
+         "m": 1
+        }
+       ],
+       "ans": "$x \\le -5$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "$6x > 42$",
+       "sol": [
+        {
+         "w": "$x > 42 \\div 6$",
+         "r": "Divide by positive 6. The sign stays.",
+         "m": 1
+        }
+       ],
+       "ans": "$x > 7$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "$-4x \\ge 10$",
+       "sol": [
+        {
+         "w": "$x \\le \\dfrac{10}{-4}$",
+         "r": "Divide by $-4$. The sign flips.",
+         "m": 1
+        },
+        {
+         "w": "$x \\le -\\dfrac{5}{2}$",
+         "r": "Simplify.",
+         "m": 1
+        }
+       ],
+       "ans": "$x \\le -\\dfrac{5}{2}$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p6-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Solve and test",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Solve $-\\dfrac{2}{3}x < 8$.",
+       "sol": [
+        {
+         "w": "$x > 8 \\times \\left(-\\dfrac{3}{2}\\right)$",
+         "r": "Multiply by the reciprocal, which is negative, so flip.",
+         "m": 1
+        },
+        {
+         "w": "$x > -12$",
+         "r": "Work out the product.",
+         "m": 1
+        }
+       ],
+       "ans": "$x > -12$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Test one number from your solution and one number outside it to show that the direction is right.",
+       "sol": [
+        {
+         "w": "Inside, $x = 0$: $0 < 8$ is true.",
+         "r": "Zero is easy to test.",
+         "m": 1
+        },
+        {
+         "w": "Outside, $x = -15$: $10 < 8$ is false.",
+         "r": "Any number less than $-12$ works for this test.",
+         "m": 1
+        }
+       ],
+       "ans": "The direction is right"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p6-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Unknown signs",
+     "stem": "It is given that $a < b$, and that neither number is zero.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Decide whether $5 - a > 5 - b$ is always, sometimes or never true. Explain why.",
+       "sol": [
+        {
+         "w": "$-a > -b$",
+         "r": "Multiply $a < b$ by $-1$, so the sign flips.",
+         "m": 1
+        },
+        {
+         "w": "$5 - a > 5 - b$",
+         "r": "Add 5 to both sides. The sign stays.",
+         "m": 1
+        }
+       ],
+       "ans": "Always true"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Decide whether $\\dfrac{1}{a} > \\dfrac{1}{b}$ is always, sometimes or never true. Support your answer with examples.",
+       "sol": [
+        {
+         "w": "$a = 2,\\ b = 4$: $\\dfrac{1}{2} > \\dfrac{1}{4}$ is true.",
+         "r": "Try two positive numbers.",
+         "m": 1
+        },
+        {
+         "w": "$a = -2,\\ b = 4$: $-\\dfrac{1}{2} > \\dfrac{1}{4}$ is false.",
+         "r": "Try numbers with different signs.",
+         "m": 1
+        },
+        {
+         "w": "One true example and one false example show that it depends on the numbers.",
+         "r": "State the conclusion.",
+         "m": 1
+        }
+       ],
+       "ans": "Sometimes true"
+      }
+     ],
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Multi-step inequalities",
+   "skills": "1.13",
+   "topic": "Linear inequalities",
+   "uses": [
+    4,
+    6
+   ],
+   "goal": "Solve inequalities with brackets and with variables on both sides.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "A multi-step inequality uses the same steps as a linear equation: expand, collect the variable on one side, then divide. Only the last step can flip the sign, and only if you multiply or divide by a negative number.\n\nYou can often avoid the flip by collecting the variable on the side where its coefficient stays **positive**."
+    },
+    {
+     "k": "ex",
+     "h": "Variables on both sides",
+     "t": "Solve $2(x - 5) > 6x + 2$.",
+     "sol": [
+      {
+       "w": "$2x - 10 > 6x + 2$",
+       "r": "Expand."
+      },
+      {
+       "w": "$-10 > 4x + 2$",
+       "r": "Subtract $2x$, so that $4x$ is positive."
+      },
+      {
+       "w": "$-12 > 4x$",
+       "r": "Subtract 2."
+      },
+      {
+       "w": "$-3 > x$",
+       "r": "Divide by positive 4. No flip."
+      }
+     ],
+     "ans": "$x < -3$"
+    },
+    {
+     "k": "text",
+     "h": "Reading it backwards",
+     "t": "$-3 > x$ and $x < -3$ say the same thing. The small end of the sign points at $x$ both times. Write your answer with $x$ first, because it is easier to read and to graph."
+    },
+    {
+     "k": "ex",
+     "h": "A word problem",
+     "t": "A taxi costs 35 baht plus 7 baht for each kilometer. Nok has 126 baht. How far can Nok travel?",
+     "sol": [
+      {
+       "w": "$35 + 7d \\le 126$",
+       "r": "Let $d$ be the distance in km. \"Has 126 baht\" means the cost is at most 126."
+      },
+      {
+       "w": "$7d \\le 91$",
+       "r": "Subtract 35."
+      },
+      {
+       "w": "$d \\le 13$",
+       "r": "Divide by positive 7."
+      }
+     ],
+     "ans": "At most 13 km"
+    },
+    {
+     "k": "text",
+     "h": "Special cases",
+     "t": "As with equations, the variable can cancel.\n\n- $2x + 1 < 2x + 5$ leaves $1 < 5$, which is always true. The solution is **all real numbers**.\n- $2x + 9 < 2x + 5$ leaves $9 < 5$, which is never true. There is **no solution**."
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: words into symbols",
+     "t": "\"At least 5\" means $x \\ge 5$, because 5 is the least it can be. \"At most 5\" means $x \\le 5$. Test a number: if you need at least 5 baht, is 8 enough?"
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p7-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "Which first step for $3x + 4 < 8x - 11$ avoids dividing by a negative number later?",
+     "opts": [
+      {
+       "t": "Subtract $8x$ from both sides",
+       "fb": "This is allowed, but it leaves $-5x$, so you would have to flip the sign later.",
+       "ok": false
+      },
+      {
+       "t": "Subtract $3x$ from both sides",
+       "fb": "This leaves $4 < 5x - 11$, where the coefficient of $x$ is positive.",
+       "ok": true
+      },
+      {
+       "t": "Divide both sides by 3",
+       "fb": "This creates fractions in every other term.",
+       "ok": false
+      },
+      {
+       "t": "Subtract 8 from both sides",
+       "fb": "The 8 multiplies $x$, so subtracting 8 doesn't remove it.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$15 < 5x$",
+       "r": "Subtract $3x$ and add 11."
+      },
+      {
+       "w": "$x > 3$",
+       "r": "Divide by positive 5."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p7-m2",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "You reach $-6 \\ge x$. Which answer says the same thing?",
+     "opts": [
+      {
+       "t": "$x \\le 6$",
+       "fb": "You only swapped sides, so the number keeps its sign.",
+       "ok": false
+      },
+      {
+       "t": "$x < -6$",
+       "fb": "The original includes $-6$, so the new one must too.",
+       "ok": false
+      },
+      {
+       "t": "$x \\le -6$",
+       "fb": "The sign still points at $x$. $x$ is less than or equal to $-6$.",
+       "ok": true
+      },
+      {
+       "t": "$x \\ge -6$",
+       "fb": "Swapping the sides without turning the sign round changes the meaning.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "[[nl -12 0 2 | (-oo,-6]]]",
+       "r": "Both forms describe this graph."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p7-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Solving an inequality leads to $0 > 4$. What is the solution?",
+     "opts": [
+      {
+       "t": "All real numbers",
+       "fb": "That would need a statement that is always true, such as $0 < 4$.",
+       "ok": false
+      },
+      {
+       "t": "$x = 0$",
+       "fb": "The 0 is what is left after the $x$-terms cancel. It isn't a value of $x$.",
+       "ok": false
+      },
+      {
+       "t": "$x > 4$",
+       "fb": "The variable has cancelled, so $x$ is not being compared with 4.",
+       "ok": false
+      },
+      {
+       "t": "No solution",
+       "fb": "The statement is false whatever $x$ is, so no number works.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$0 > 4$ is never true.",
+       "r": "A false statement means no solution."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p7-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "A lift can carry **at most** 900 kg. It holds $n$ boxes of 60 kg and a worker of 80 kg. Which inequality fits?",
+     "opts": [
+      {
+       "t": "$140n \\le 900$",
+       "fb": "There is only one worker, so the 80 is not multiplied by $n$.",
+       "ok": false
+      },
+      {
+       "t": "$60n + 80 \\le 900$",
+       "fb": "The total can equal 900 but can't go above it.",
+       "ok": true
+      },
+      {
+       "t": "$60n + 80 < 900$",
+       "fb": "\"At most 900\" allows exactly 900.",
+       "ok": false
+      },
+      {
+       "t": "$60n + 80 \\ge 900$",
+       "fb": "This says the load must be 900 kg or more.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$60n \\le 820$",
+       "r": "Subtract 80."
+      },
+      {
+       "w": "$n \\le 13\\frac{2}{3}$, so at most 13 boxes",
+       "r": "The number of boxes must be a whole number."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p7-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Two steps",
+     "stem": "Solve each inequality.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$4x - 7 \\ge 13$",
+       "sol": [
+        {
+         "w": "$4x \\ge 20$",
+         "r": "Add 7.",
+         "m": 1
+        },
+        {
+         "w": "$x \\ge 20 \\div 4$",
+         "r": "Divide by positive 4.",
+         "m": 1
+        }
+       ],
+       "ans": "$x \\ge 5$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$9 - 2x < 1$",
+       "sol": [
+        {
+         "w": "$-2x < -8$",
+         "r": "Subtract 9.",
+         "m": 1
+        },
+        {
+         "w": "$x > \\dfrac{-8}{-2}$",
+         "r": "Divide by $-2$ and flip.",
+         "m": 1
+        }
+       ],
+       "ans": "$x > 4$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p7-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Brackets on both sides",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $3(2x - 1) - 4 \\le 8x + 5$.",
+       "sol": [
+        {
+         "w": "$6x - 3 - 4 \\le 8x + 5$",
+         "r": "Expand.",
+         "m": 1
+        },
+        {
+         "w": "$6x - 7 \\le 8x + 5$",
+         "r": "Combine like terms.",
+         "m": 1
+        },
+        {
+         "w": "$-12 \\le 2x$",
+         "r": "Subtract $6x$ and 5.",
+         "m": 1
+        },
+        {
+         "w": "$-6 \\le x$",
+         "r": "Divide by positive 2.",
+         "m": 1
+        }
+       ],
+       "ans": "$x \\ge -6$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Write down the smallest **integer** that is a solution.",
+       "sol": [
+        {
+         "w": "$-6$ is included.",
+         "r": "The sign includes equality.",
+         "m": 1
+        }
+       ],
+       "ans": "$-6$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p7-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Compare two gyms",
+     "stem": "Gym A charges 1,500 baht to join and 900 baht each month. Gym B charges 300 baht to join and 1,100 baht each month.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Write and solve an inequality to find when gym A is cheaper in total.",
+       "sol": [
+        {
+         "w": "$1500 + 900m < 300 + 1100m$",
+         "r": "Let $m$ be the number of months.",
+         "m": 2
+        },
+        {
+         "w": "$1200 < 200m$",
+         "r": "Subtract $900m$ and 300.",
+         "m": 1
+        },
+        {
+         "w": "$6 < m$",
+         "r": "Divide by positive 200.",
+         "m": 1
+        }
+       ],
+       "ans": "Gym A is cheaper for more than 6 months"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Gym B wants to change its monthly price so that gym A is **never** cheaper, however long someone stays. What is the highest whole number of baht it can charge each month? Explain.",
+       "sol": [
+        {
+         "w": "With a monthly price of $p$, A is cheaper when $1200 < (p - 900)m$.",
+         "r": "If $p > 900$, this happens once $m$ is large enough.",
+         "m": 1
+        },
+        {
+         "w": "If $p \\le 900$, the right side is never positive, so A is never cheaper.",
+         "r": "The left side is positive.",
+         "m": 1
+        }
+       ],
+       "ans": "$900$ baht"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Interval, inequality and number line forms",
+   "skills": "1.14",
+   "topic": "Linear inequalities",
+   "uses": [
+    7
+   ],
+   "goal": "Move between three ways of writing the same set of numbers.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "A set of solutions can be written in three ways. Being able to switch between them makes compound and absolute value inequalities much easier.\n\n| Inequality ¦ Interval ¦ Number line\n| $x > 2$ ¦ $(2, \\infty)$ ¦ [[nl -2 6 | (2,oo)]]\n| $x \\le 2$ ¦ $(-\\infty, 2]$ ¦ [[nl -2 6 | (-oo,2]]]\n| $-1 \\le x < 4$ ¦ $[-1, 4)$ ¦ [[nl -2 6 | [-1,4)]]"
+    },
+    {
+     "k": "text",
+     "h": "Reading the symbols",
+     "t": "- A **square bracket** and a **closed circle** mean that the endpoint is included. They match $\\le$ and $\\ge$.\n- A **round bracket** and an **open circle** mean that the endpoint is left out. They match $<$ and $>$.\n- **Infinity** always takes a round bracket, because it is not a number you can reach.\n- Write the smaller number first, exactly as it sits on the number line."
+    },
+    {
+     "k": "ex",
+     "h": "From solving to all three forms",
+     "t": "Solve $5 - 2x \\ge 11$. Give the solution in all three forms.",
+     "sol": [
+      {
+       "w": "$-2x \\ge 6$",
+       "r": "Subtract 5."
+      },
+      {
+       "w": "$x \\le -3$",
+       "r": "Divide by $-2$ and flip."
+      },
+      {
+       "w": "$(-\\infty, -3]$",
+       "r": "$-3$ is included, so it takes a square bracket."
+      },
+      {
+       "w": "[[nl -8 2 | (-oo,-3]]]",
+       "r": "Closed circle at $-3$, shaded to the left."
+      }
+     ],
+     "ans": "$x \\le -3$, or $(-\\infty, -3]$"
+    },
+    {
+     "k": "ex",
+     "h": "From a graph to symbols",
+     "t": "Write this set as an inequality and as an interval.\n\n[[nl -5 5 | (-3,1]]]",
+     "sol": [
+      {
+       "w": "$x > -3$ and $x \\le 1$",
+       "r": "Open circle at $-3$, closed circle at 1."
+      },
+      {
+       "w": "$-3 < x \\le 1$",
+       "r": "Join them with $x$ in the middle."
+      }
+     ],
+     "ans": "$-3 < x \\le 1$, or $(-3, 1]$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: two meanings for $(2, 5)$",
+     "t": "As an interval, $(2, 5)$ is every number between 2 and 5. As coordinates, it is a single point. The question tells you which one is meant."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p8-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which interval matches this graph?\n\n[[nl -4 6 | [-2,oo)]]",
+     "opts": [
+      {
+       "t": "$[-2, \\infty]$",
+       "fb": "Infinity is not a number, so it can't be included.",
+       "ok": false
+      },
+      {
+       "t": "$(\\infty, -2]$",
+       "fb": "Intervals are written from left to right on the number line, with the smaller end first.",
+       "ok": false
+      },
+      {
+       "t": "$[-2, \\infty)$",
+       "fb": "The closed circle means $-2$ is included, and infinity always takes a round bracket.",
+       "ok": true
+      },
+      {
+       "t": "$(-2, \\infty)$",
+       "fb": "A round bracket leaves $-2$ out, but the circle is closed.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x \\ge -2$",
+       "r": "Closed circle, shaded to the right."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p8-m2",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "What does the interval $(3, 8]$ mean?",
+     "opts": [
+      {
+       "t": "$x = 4, 5, 6, 7$ or $8$",
+       "fb": "An interval includes every real number between its ends, such as 3.7.",
+       "ok": false
+      },
+      {
+       "t": "$3 \\le x < 8$",
+       "fb": "The brackets are the wrong way round. The round one is next to 3.",
+       "ok": false
+      },
+      {
+       "t": "$x < 3$ or $x \\ge 8$",
+       "fb": "An interval is the part between its ends, not the parts outside.",
+       "ok": false
+      },
+      {
+       "t": "$3 < x \\le 8$",
+       "fb": "The round bracket leaves out 3 and the square bracket includes 8.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "[[nl 1 10 | (3,8]]]",
+       "r": "Open circle at 3, closed circle at 8."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p8-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student writes the solution of $-x < 4$ as $(-\\infty, -4)$. What should it be?",
+     "opts": [
+      {
+       "t": "$(-4, \\infty)$",
+       "fb": "Multiplying by $-1$ flips the sign, so $x > -4$.",
+       "ok": true
+      },
+      {
+       "t": "$(\\infty, -4)$",
+       "fb": "The smaller end always comes first.",
+       "ok": false
+      },
+      {
+       "t": "$[-4, \\infty)$",
+       "fb": "The direction is right, but $x = -4$ gives $4 < 4$, which is false.",
+       "ok": false
+      },
+      {
+       "t": "$(-\\infty, 4)$",
+       "fb": "Test $x = -10$: $-(-10) < 4$ is $10 < 4$, which is false.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x > -4$",
+       "r": "Flip the sign when you multiply by $-1$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p8-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "Is $x = 5$ in the interval $[1, 5)$?",
+     "opts": [
+      {
+       "t": "No, because intervals never include their ends",
+       "fb": "The square bracket shows that 1 is included.",
+       "ok": false
+      },
+      {
+       "t": "Yes, because 5 is written in the interval",
+       "fb": "5 marks where the interval stops. The type of bracket says whether it is included.",
+       "ok": false
+      },
+      {
+       "t": "Yes, because 1 is included",
+       "fb": "Each end has its own bracket, so the two ends can behave differently.",
+       "ok": false
+      },
+      {
+       "t": "No, because the round bracket leaves out 5",
+       "fb": "4.999 is in the interval, but 5 itself is not.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$1 \\le 5 < 5$ is false",
+       "r": "Substitute into the inequality form."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p8-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Change the form",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Write $x < 7$ as an interval.",
+       "sol": [
+        {
+         "w": "$(-\\infty, 7)$",
+         "r": "Everything to the left of 7, with 7 left out.",
+         "m": 1
+        }
+       ],
+       "ans": "$(-\\infty, 7)$"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "Write $[-4, 0]$ as an inequality.",
+       "sol": [
+        {
+         "w": "$-4 \\le x \\le 0$",
+         "r": "Both ends are included.",
+         "m": 1
+        }
+       ],
+       "ans": "$-4 \\le x \\le 0$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Draw $(-1, 3]$ on a number line.",
+       "sol": [
+        {
+         "w": "[[nl -4 6 | (-1,3]]]",
+         "r": "One mark for the shading and one for both circles.",
+         "m": 2
+        }
+       ],
+       "ans": "Open circle at $-1$, closed circle at $3$, shaded between them"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p8-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Solve and show",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $7 - 3(x + 1) < 10$. Give your answer as an inequality, as an interval and on a number line.",
+       "sol": [
+        {
+         "w": "$4 - 3x < 10$",
+         "r": "Expand and combine.",
+         "m": 1
+        },
+        {
+         "w": "$x > -2$",
+         "r": "Subtract 4, divide by $-3$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "$(-2, \\infty)$",
+         "r": "$-2$ is not included.",
+         "m": 1
+        },
+        {
+         "w": "[[nl -6 4 | (-2,oo)]]",
+         "r": "Open circle, shaded to the right.",
+         "m": 1
+        }
+       ],
+       "ans": "$x > -2$, or $(-2, \\infty)$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p8-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Overlapping sets",
+     "stem": "Set $P$ is $[-3, 4)$ and set $Q$ is $(1, 6]$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Draw both sets, one above the other, on the same scale.",
+       "sol": [
+        {
+         "w": "[[nl -5 8 | P: [-3,4) | Q: (1,6]]]",
+         "r": "One mark for each set.",
+         "m": 2
+        }
+       ],
+       "ans": "As shown in the working"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Write the set of numbers that are in **both** $P$ and $Q$ as an interval.",
+       "sol": [
+        {
+         "w": "The overlap runs from 1 to 4.",
+         "r": "Look for the part that is shaded in both rows.",
+         "m": 1
+        },
+        {
+         "w": "$(1, 4)$",
+         "r": "1 is not in $Q$ and 4 is not in $P$, so neither end is included.",
+         "m": 1
+        }
+       ],
+       "ans": "$(1, 4)$"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "How many **integers** are in both sets?",
+       "sol": [
+        {
+         "w": "The integers are 2 and 3.",
+         "r": "1 and 4 are both left out.",
+         "m": 1
+        }
+       ],
+       "ans": "Two"
+      }
+     ],
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Compound inequalities",
+   "skills": "1.15",
+   "topic": "Compound inequalities",
+   "uses": [
+    7,
+    8
+   ],
+   "goal": "Solve two inequalities joined by AND or OR.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "A **compound inequality** joins two conditions. The joining word decides what counts as a solution.\n\n- **AND** means that both conditions must be true. Keep the **overlap** (the intersection).\n- **OR** means that at least one must be true. Keep **everything shaded** (the union).\n\n[[nl -4 8 | x > 1: (1,oo) | x ≤ 5: (-oo,5] | AND: (1,5] | OR: (-oo,oo)]]"
+    },
+    {
+     "k": "ex",
+     "h": "AND, written as one line",
+     "t": "Solve $-3 \\le 2x + 1 < 9$.",
+     "sol": [
+      {
+       "w": "$-4 \\le 2x < 8$",
+       "r": "Subtract 1 from all **three** parts."
+      },
+      {
+       "w": "$-2 \\le x < 4$",
+       "r": "Divide all three parts by 2."
+      },
+      {
+       "w": "[[nl -5 7 | [-2,4)]]",
+       "r": "The solution is the part between."
+      }
+     ],
+     "ans": "$[-2, 4)$"
+    },
+    {
+     "k": "ex",
+     "h": "OR",
+     "t": "Solve $3x - 2 < -8$ or $x + 4 \\ge 9$.",
+     "sol": [
+      {
+       "w": "$x < -2$ or $x \\ge 5$",
+       "r": "Solve each one separately."
+      },
+      {
+       "w": "[[nl -6 9 | (-oo,-2) U [5,oo)]]",
+       "r": "Keep both pieces."
+      },
+      {
+       "w": "$(-\\infty, -2) \\cup [5, \\infty)$",
+       "r": "$\\cup$ means \"union\" and joins the pieces."
+      }
+     ],
+     "ans": "$x < -2$ or $x \\ge 5$"
+    },
+    {
+     "k": "text",
+     "h": "See the two conditions",
+     "t": "[[desmos and-or]]\n\nDrag $a$ past $b$. The overlap shrinks, then vanishes. That is the special case on the next page."
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: flip both signs",
+     "t": "Dividing $-6 < -2x \\le 8$ by $-2$ flips **both** signs: $3 > x \\ge -4$. Then rewrite it from smallest to largest: $-4 \\le x < 3$."
+    }
+   ],
+   "graphs": {
+    "and-or": {
+     "cap": "The blue region is x > a and the orange region is x < b. Both conditions are true where the colors overlap.",
+     "view": [
+      -10.0,
+      10.0,
+      -6.0,
+      6.0
+     ],
+     "items": [
+      {
+       "latex": "x>a",
+       "color": "blue"
+      },
+      {
+       "latex": "x<b",
+       "color": "orange"
+      },
+      {
+       "latex": "a=-3",
+       "slider": [
+        -8.0,
+        8.0,
+        1.0
+       ]
+      },
+      {
+       "latex": "b=4",
+       "slider": [
+        -8.0,
+        8.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   },
+   "qs": [
+    {
+     "id": "p9-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "Which numbers solve \"$x > 2$ and $x < 7$\"?",
+     "opts": [
+      {
+       "t": "Numbers that make at least one statement true",
+       "fb": "That describes OR.",
+       "ok": false
+      },
+      {
+       "t": "Only the numbers 2 and 7",
+       "fb": "Those are the endpoints, and neither is included.",
+       "ok": false
+      },
+      {
+       "t": "Numbers that make both statements true",
+       "fb": "AND keeps only the overlap, which is $2 < x < 7$.",
+       "ok": true
+      },
+      {
+       "t": "Numbers that make exactly one statement true",
+       "fb": "AND needs both statements to be true at once.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "[[nl 0 9 | (2,7)]]",
+       "r": "Keep the overlap."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p9-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What is the best first step for $1 < 3x - 5 \\le 10$?",
+     "opts": [
+      {
+       "t": "Split it with OR",
+       "fb": "One line with $x$ in the middle means AND.",
+       "ok": false
+      },
+      {
+       "t": "Add 5 to the middle only",
+       "fb": "The statement stays true only if every part changes in the same way.",
+       "ok": false
+      },
+      {
+       "t": "Add 5 to all three parts",
+       "fb": "This undoes the $-5$ and keeps the statement balanced.",
+       "ok": true
+      },
+      {
+       "t": "Divide all three parts by 3",
+       "fb": "This is allowed, but $-5$ would become $-\\frac{5}{3}$, and every later step would have fractions.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$6 < 3x \\le 15$",
+       "r": "Add 5 to all three parts."
+      },
+      {
+       "w": "$2 < x \\le 5$",
+       "r": "Divide by 3."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p9-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which graph shows $x \\le -1$ or $x > 3$?",
+     "opts": [
+      {
+       "t": "[[nl -4 6 | [-1,3)]]",
+       "fb": "This is the part between, where neither statement is true apart from the endpoint $-1$.",
+       "ok": false
+      },
+      {
+       "t": "[[nl -4 6 | (-oo,-1) U [3,oo)]]",
+       "fb": "The pieces are right, but the circles are the wrong way round.",
+       "ok": false
+      },
+      {
+       "t": "[[nl -4 6 | (-oo,-1]]]",
+       "fb": "This shows only the first condition. OR includes the second one too.",
+       "ok": false
+      },
+      {
+       "t": "[[nl -4 6 | (-oo,-1] U (3,oo)]]",
+       "fb": "OR keeps both pieces, with a closed circle at $-1$ and an open circle at 3.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "Two pieces that point away from each other.",
+       "r": "The union of both sets."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p9-m4",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student writes \"$x < -2$ or $x > 5$\" as $5 < x < -2$. Why is this wrong?",
+     "opts": [
+      {
+       "t": "The signs should be $\\le$",
+       "fb": "The endpoints are not included in either piece.",
+       "ok": false
+      },
+      {
+       "t": "It should be $-2 < x < 5$",
+       "fb": "That is the part between, which is exactly the part that is not included.",
+       "ok": false
+      },
+      {
+       "t": "Nothing, they mean the same",
+       "fb": "Try $x = 10$. It fits the first statement, but $10 < -2$ is false.",
+       "ok": false
+      },
+      {
+       "t": "It says that $x$ is both above 5 and below $-2$",
+       "fb": "One line with $x$ in the middle means AND, and no number does both.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$(-\\infty, -2) \\cup (5, \\infty)$",
+       "r": "An OR with two separate pieces can't be written as one line."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p9-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Between two numbers",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve $-7 < 4x + 5 \\le 13$. Give your answer as an interval.",
+       "sol": [
+        {
+         "w": "$-12 < 4x \\le 8$",
+         "r": "Subtract 5 from all three parts.",
+         "m": 1
+        },
+        {
+         "w": "$-3 < x \\le 2$",
+         "r": "Divide all three parts by 4.",
+         "m": 1
+        },
+        {
+         "w": "$(-3, 2]$",
+         "r": "$-3$ is left out and 2 is included.",
+         "m": 1
+        }
+       ],
+       "ans": "$(-3, 2]$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "p9-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "AND and OR",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve $2x + 3 > 11$ or $5 - x \\ge 6$. Give your answer as an interval.",
+       "sol": [
+        {
+         "w": "$x > 4$",
+         "r": "Subtract 3 and divide by 2.",
+         "m": 1
+        },
+        {
+         "w": "$x \\le -1$",
+         "r": "Subtract 5, then multiply by $-1$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "$(-\\infty, -1] \\cup (4, \\infty)$",
+         "r": "OR keeps both pieces.",
+         "m": 1
+        }
+       ],
+       "ans": "$(-\\infty, -1] \\cup (4, \\infty)$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Solve $x - 3 < 2$ and $4 - 3x \\le 10$. Show the solution on a number line.",
+       "sol": [
+        {
+         "w": "$x < 5$",
+         "r": "Add 3.",
+         "m": 1
+        },
+        {
+         "w": "$x \\ge -2$",
+         "r": "Subtract 4, divide by $-3$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "[[nl -5 8 | [-2,5)]]",
+         "r": "AND keeps the overlap.",
+         "m": 1
+        }
+       ],
+       "ans": "$[-2, 5)$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p9-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Safe temperatures",
+     "stem": "A freezer must stay between $-22$ °C and $-16$ °C, inclusive. Its display uses Fahrenheit, where $F = \\dfrac{9}{5}C + 32$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "Write the safe range as a compound inequality in $C$.",
+       "sol": [
+        {
+         "w": "$-22 \\le C \\le -16$",
+         "r": "\"Inclusive\" means both ends count.",
+         "m": 1
+        }
+       ],
+       "ans": "$-22 \\le C \\le -16$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Find the safe range in degrees Fahrenheit.",
+       "sol": [
+        {
+         "w": "$-22 \\le \\dfrac{5}{9}(F - 32) \\le -16$",
+         "r": "Rearrange the formula for $C$ and substitute.",
+         "m": 1
+        },
+        {
+         "w": "$-39.6 \\le F - 32 \\le -28.8$",
+         "r": "Multiply all three parts by $\\frac{9}{5}$.",
+         "m": 1
+        },
+        {
+         "w": "$-7.6 \\le F \\le 3.2$",
+         "r": "Add 32 to all three parts.",
+         "m": 1
+        }
+       ],
+       "ans": "$-7.6 \\le F \\le 3.2$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "The display shows whole numbers only. Write an OR statement for the whole-number readings $F$ that are **not** safe.",
+       "sol": [
+        {
+         "w": "Safe readings run from $-7$ to $3$.",
+         "r": "These are the whole numbers in the range.",
+         "m": 1
+        },
+        {
+         "w": "$F \\le -8$ or $F \\ge 4$",
+         "r": "The readings on either side.",
+         "m": 1
+        }
+       ],
+       "ans": "$F \\le -8$ or $F \\ge 4$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Compound special cases",
+   "skills": "1.16",
+   "topic": "Compound inequalities",
+   "uses": [
+    9
+   ],
+   "goal": "Recognize compound inequalities with no solution, or with every real number as a solution.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "Two conditions can fail to overlap, or can cover the whole line between them. Draw one above the other and look.\n\n**AND with no overlap: no solution.**\n\n[[nl -3 8 | x > 5: (5,oo) | x < 1: (-oo,1) | AND: none]]\n\n**OR that covers everything: all real numbers.**\n\n[[nl -3 8 | x > 1: (1,oo) | x < 5: (-oo,5) | OR: (-oo,oo)]]"
+    },
+    {
+     "k": "text",
+     "h": "What to look for",
+     "t": "| Joined by ¦ Arrows point ¦ Result\n| AND ¦ toward each other, and overlap ¦ The part between\n| AND ¦ away from each other ¦ **No solution**, written $\\varnothing$\n| OR ¦ away from each other ¦ Two separate pieces\n| OR ¦ toward each other, and overlap ¦ **All real numbers**, written $(-\\infty, \\infty)$\n\nWhen both arrows point the **same way**, one condition sits inside the other. AND keeps the smaller set, and OR keeps the larger one."
+    },
+    {
+     "k": "ex",
+     "h": "AND",
+     "t": "Solve $2x - 1 > 9$ and $3 - x \\ge 1$.",
+     "sol": [
+      {
+       "w": "$x > 5$",
+       "r": "Add 1 and divide by 2."
+      },
+      {
+       "w": "$x \\le 2$",
+       "r": "Subtract 3, then multiply by $-1$ and flip."
+      },
+      {
+       "w": "[[nl -2 9 | x > 5: (5,oo) | x ≤ 2: (-oo,2]]]",
+       "r": "No number is in both rows."
+      }
+     ],
+     "ans": "No solution"
+    },
+    {
+     "k": "ex",
+     "h": "Same direction",
+     "t": "Solve $x + 1 > 4$ or $2x > -2$.",
+     "sol": [
+      {
+       "w": "$x > 3$ or $x > -1$",
+       "r": "Solve each one."
+      },
+      {
+       "w": "$x > -1$",
+       "r": "Every number above 3 is also above $-1$, so OR gives the larger set."
+      }
+     ],
+     "ans": "$(-1, \\infty)$"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: check the endpoints when the numbers match",
+     "t": "\"$x \\le 4$ and $x \\ge 4$\" has exactly one solution, $x = 4$. \"$x < 4$ or $x > 4$\" is every number **except** 4. When both numbers are the same, test that number."
+    }
+   ],
+   "graphs": {},
+   "qs": [
+    {
+     "id": "p10-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which compound inequality has no solution?",
+     "opts": [
+      {
+       "t": "$x < -1$ and $x > 6$",
+       "fb": "No number is below $-1$ and above 6 at the same time.",
+       "ok": true
+      },
+      {
+       "t": "$x > -1$ and $x < 6$",
+       "fb": "These overlap between $-1$ and 6.",
+       "ok": false
+      },
+      {
+       "t": "$x < -1$ or $x > 6$",
+       "fb": "OR needs only one to be true, so there are two pieces of solutions.",
+       "ok": false
+      },
+      {
+       "t": "$x > -1$ and $x > 6$",
+       "fb": "These overlap wherever $x > 6$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "The arrows point away from each other, and AND needs an overlap.",
+       "r": "So nothing works."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p10-m2",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "You solve an OR statement and get $x > -2$ or $x < 3$. What is the solution?",
+     "opts": [
+      {
+       "t": "All real numbers",
+       "fb": "Every number is above $-2$, or below 3, or both.",
+       "ok": true
+      },
+      {
+       "t": "$x < -2$ or $x > 3$",
+       "fb": "Check $x = 0$: it solves the original but isn't in this set.",
+       "ok": false
+      },
+      {
+       "t": "No solution",
+       "fb": "Try $x = 0$. It makes both statements true.",
+       "ok": false
+      },
+      {
+       "t": "$-2 < x < 3$",
+       "fb": "That is the overlap, which would answer AND.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "[[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]]",
+       "r": "Together the two rows cover the whole line."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p10-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "What is the solution of \"$x \\ge 7$ and $x \\le 7$\"?",
+     "opts": [
+      {
+       "t": "All real numbers",
+       "fb": "That would be the answer for OR.",
+       "ok": false
+      },
+      {
+       "t": "All real numbers except 7",
+       "fb": "That is \"$x > 7$ or $x < 7$\".",
+       "ok": false
+      },
+      {
+       "t": "No solution",
+       "fb": "Test $x = 7$. Both signs include equality.",
+       "ok": false
+      },
+      {
+       "t": "$x = 7$ only",
+       "fb": "7 makes both true, and it is the only number that does.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$7 \\ge 7$ and $7 \\le 7$ are both true",
+       "r": "Test the shared number."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p10-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which is the simplest way to write \"$x > 2$ and $x > 6$\"?",
+     "opts": [
+      {
+       "t": "$x > 2$",
+       "fb": "4 is above 2 but not above 6, so it fails the second condition.",
+       "ok": false
+      },
+      {
+       "t": "$2 < x < 6$",
+       "fb": "Both signs point the same way, so the solution is not the part between.",
+       "ok": false
+      },
+      {
+       "t": "$x > 6$",
+       "fb": "A number above 6 is always above 2 as well, so only the stricter condition matters.",
+       "ok": true
+      },
+      {
+       "t": "No solution",
+       "fb": "$x = 10$ makes both true.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "[[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]]",
+       "r": "The overlap is the smaller set."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p10-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Spot the special case",
+     "stem": "Write the solution of each compound inequality in its simplest form.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "$x > 8$ and $x < 3$",
+       "sol": [
+        {
+         "w": "No number is above 8 and below 3.",
+         "r": "The sets don't overlap.",
+         "m": 1
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "$x > -4$ or $x \\le 0$",
+       "sol": [
+        {
+         "w": "The two sets cover the whole line.",
+         "r": "Every number is in at least one of them.",
+         "m": 1
+        }
+       ],
+       "ans": "All real numbers"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "$x < 5$ and $x < -1$",
+       "sol": [
+        {
+         "w": "The stricter condition is $x < -1$.",
+         "r": "Both arrows point left.",
+         "m": 1
+        }
+       ],
+       "ans": "$x < -1$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "p10-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Solve, then decide",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve $4x + 1 \\le -7$ and $6 - x < 3$.",
+       "sol": [
+        {
+         "w": "$x \\le -2$",
+         "r": "Subtract 1 and divide by 4.",
+         "m": 1
+        },
+        {
+         "w": "$x > 3$",
+         "r": "Subtract 6, then multiply by $-1$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "The sets do not overlap.",
+         "r": "AND needs both.",
+         "m": 1
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Solve $5 - 2x > 1$ or $3x + 2 \\ge -1$.",
+       "sol": [
+        {
+         "w": "$x < 2$",
+         "r": "Subtract 5, divide by $-2$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "$x \\ge -1$",
+         "r": "Subtract 2 and divide by 3.",
+         "m": 1
+        },
+        {
+         "w": "Together they cover every number.",
+         "r": "OR keeps everything shaded.",
+         "m": 1
+        }
+       ],
+       "ans": "All real numbers"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p10-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Choose the number",
+     "stem": "In each statement, $k$ is a constant.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "For which values of $k$ does \"$x > k$ and $x < 4$\" have no solution?",
+       "sol": [
+        {
+         "w": "There is an overlap only when $k < 4$.",
+         "r": "Picture sliding $k$ to the right.",
+         "m": 1
+        },
+        {
+         "w": "At $k = 4$ the statement is $x > 4$ and $x < 4$, which has no solution.",
+         "r": "Test the endpoint.",
+         "m": 1
+        }
+       ],
+       "ans": "$k \\ge 4$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "For which values of $k$ is every real number a solution of \"$x \\ge k$ or $x < 4$\"?",
+       "sol": [
+        {
+         "w": "There is a gap only when $k > 4$.",
+         "r": "The gap would run from 4 up to $k$.",
+         "m": 1
+        },
+        {
+         "w": "At $k = 4$ the statement is $x \\ge 4$ or $x < 4$, which covers everything.",
+         "r": "Test the endpoint.",
+         "m": 1
+        }
+       ],
+       "ans": "$k \\le 4$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "For which value of $k$ does \"$2x + 1 \\ge k$ and $x \\le 4$\" have exactly one solution?",
+       "sol": [
+        {
+         "w": "$x \\ge \\dfrac{k - 1}{2}$, and the two endpoints must both be 4.",
+         "r": "Then only $x = 4$ works.",
+         "m": 1
+        },
+        {
+         "w": "$\\dfrac{k-1}{2} = 4$",
+         "r": "Solve for $k$.",
+         "m": 1
+        }
+       ],
+       "ans": "$k = 9$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Absolute value equations",
+   "skills": "1.17",
+   "topic": "Absolute value equations",
+   "uses": [
+    4
+   ],
+   "goal": "Use distance to turn one absolute value equation into two linear equations.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "$|x|$ is the **distance** from $x$ to zero. Distance has no direction, so two different numbers can be the same distance away: $|4| = 4$ and $|-4| = 4$.\n\nIn the same way, $|x - 3|$ is the distance from $x$ to 3. So $|x - 3| = 2$ asks: **which numbers are 2 away from 3?**\n\n[[anim abs-distance | Two numbers are exactly 2 away from 3. Click the animation to pause it.]]"
+    },
+    {
+     "k": "text",
+     "h": "The two cases",
+     "t": "If $|A| = c$ and $c$ is positive, then $A$ is $c$ or $-c$:\n\n$$|A| = c \\quad\\Rightarrow\\quad A = c \\ \\text{ or } \\ A = -c$$\n\nBefore you split into cases, get the absolute value **by itself** on one side."
+    },
+    {
+     "k": "ex",
+     "h": "Isolate, then split",
+     "t": "Solve $2|x + 1| - 3 = 7$.",
+     "sol": [
+      {
+       "w": "$2|x + 1| = 10$",
+       "r": "Add 3."
+      },
+      {
+       "w": "$|x + 1| = 5$",
+       "r": "Divide by 2. Now the absolute value is alone."
+      },
+      {
+       "w": "$x + 1 = 5$ or $x + 1 = -5$",
+       "r": "Write the two cases."
+      },
+      {
+       "w": "$x = 4$ or $x = -6$",
+       "r": "Solve each one."
+      },
+      {
+       "w": "$2|5| - 3 = 7$ and $2|-5| - 3 = 7$",
+       "r": "Check both."
+      }
+     ],
+     "ans": "$x = 4$ or $x = -6$"
+    },
+    {
+     "k": "ex",
+     "h": "A coefficient inside",
+     "t": "Solve $|3x - 6| = 9$.",
+     "sol": [
+      {
+       "w": "$3x - 6 = 9$ or $3x - 6 = -9$",
+       "r": "The whole expression inside is 9 or $-9$."
+      },
+      {
+       "w": "$3x = 15$ or $3x = -3$",
+       "r": "Add 6 in both cases."
+      }
+     ],
+     "ans": "$x = 5$ or $x = -1$"
+    },
+    {
+     "k": "text",
+     "h": "Seeing two solutions",
+     "t": "[[desmos vee]]"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: don't split too early",
+     "t": "In $2|x + 1| - 3 = 7$, writing $2(x + 1) - 3 = 7$ or $2(x + 1) - 3 = -7$ is wrong. The $-7$ rule only works when the absolute value is alone on its side."
+    }
+   ],
+   "graphs": {
+    "vee": {
+     "cap": "The V is y = |x − h| and the line is y = c. The solutions of |x − h| = c are the x-values where they cross.",
+     "view": [
+      -10.0,
+      10.0,
+      -3.0,
+      11.0
+     ],
+     "items": [
+      {
+       "latex": "y=\\left|x-h\\right|",
+       "color": "blue"
+      },
+      {
+       "latex": "y=c",
+       "color": "orange"
+      },
+      {
+       "latex": "h=3",
+       "slider": [
+        -8.0,
+        8.0,
+        1.0
+       ]
+      },
+      {
+       "latex": "c=2",
+       "slider": [
+        -2.0,
+        9.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   },
+   "qs": [
+    {
+     "id": "p11-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "What does $|x - 5| = 3$ say in words?",
+     "opts": [
+      {
+       "t": "$x$ is 5 units away from 3",
+       "fb": "The number being subtracted is the center, and the other side is the distance.",
+       "ok": false
+      },
+      {
+       "t": "$x$ is 3 units away from $-5$",
+       "fb": "That would be $|x + 5| = 3$.",
+       "ok": false
+      },
+      {
+       "t": "$x$ is 3 units away from 5",
+       "fb": "$|x - 5|$ is the distance between $x$ and 5.",
+       "ok": true
+      },
+      {
+       "t": "$x$ is 3 more than 5",
+       "fb": "That gives only $x = 8$. It misses the number on the other side of 5.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x = 8$ or $x = 2$",
+       "r": "Go 3 to the right of 5 and 3 to the left of 5."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p11-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What should you do first to solve $4|x - 2| + 1 = 13$?",
+     "opts": [
+      {
+       "t": "Subtract 1 from both sides",
+       "fb": "This starts to get the absolute value alone. Dividing by 4 comes next.",
+       "ok": true
+      },
+      {
+       "t": "Write $4(x - 2) + 1 = -13$ as a second case",
+       "fb": "You can only split once the absolute value is alone.",
+       "ok": false
+      },
+      {
+       "t": "Add 2 to both sides",
+       "fb": "The 2 is inside the absolute value, so it can't be moved yet.",
+       "ok": false
+      },
+      {
+       "t": "Expand to get $|4x - 8|$",
+       "fb": "This is possible because 4 is positive, but the $+1$ would still be in the way.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$|x - 2| = 3$",
+       "r": "Subtract 1 and divide by 4."
+      },
+      {
+       "w": "$x = 5$ or $x = -1$",
+       "r": "Then split."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p11-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $|2x + 1| = 9$ and writes $x = 4$ or $x = -4$. What went wrong?",
+     "opts": [
+      {
+       "t": "The second case should be $2x + 1 = -9$",
+       "fb": "The two cases make the inside opposite, not the final answers. This gives $x = -5$.",
+       "ok": true
+      },
+      {
+       "t": "Nothing, both answers are correct",
+       "fb": "Check $x = -4$: $|2(-4) + 1| = 7$, not 9.",
+       "ok": false
+      },
+      {
+       "t": "There should be only one solution",
+       "fb": "9 is positive, so there are two.",
+       "ok": false
+      },
+      {
+       "t": "The first case should give $x = 5$",
+       "fb": "$2(4) + 1 = 9$, so $x = 4$ is correct.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$2x + 1 = 9$ or $2x + 1 = -9$",
+       "r": "Set the whole inside to 9 or $-9$."
+      },
+      {
+       "w": "$x = 4$ or $x = -5$",
+       "r": "Solve each case."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p11-m4",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which equation has the solutions $x = -1$ and $x = 7$?",
+     "opts": [
+      {
+       "t": "$|x + 3| = 4$",
+       "fb": "This is centered at $-3$. Its solutions are 1 and $-7$.",
+       "ok": false
+      },
+      {
+       "t": "$|x - 3| = 4$",
+       "fb": "3 is halfway between $-1$ and 7, and each is 4 away from it.",
+       "ok": true
+      },
+      {
+       "t": "$|x - 4| = 3$",
+       "fb": "The center and the distance are swapped. Its solutions are 7 and 1.",
+       "ok": false
+      },
+      {
+       "t": "$|x - 7| = 1$",
+       "fb": "Its solutions are 6 and 8, the numbers 1 away from 7.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "Center: $\\frac{-1 + 7}{2} = 3$. Distance: $7 - 3 = 4$.",
+       "r": "Find the midpoint first."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p11-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Two solutions",
+     "stem": "Solve each equation.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$|x + 4| = 10$",
+       "sol": [
+        {
+         "w": "$x + 4 = 10$ or $x + 4 = -10$",
+         "r": "Write two cases.",
+         "m": 1
+        },
+        {
+         "w": "$x = 6$ or $x = -14$",
+         "r": "Subtract 4 in each.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 6$ or $x = -14$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$3|x| - 5 = 16$",
+       "sol": [
+        {
+         "w": "$3|x| = 21$",
+         "r": "Add 5.",
+         "m": 1
+        },
+        {
+         "w": "$|x| = 7$",
+         "r": "Divide by 3.",
+         "m": 1
+        },
+        {
+         "w": "$x = 7$ or $x = -7$",
+         "r": "Two numbers are 7 away from zero.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 7$ or $x = -7$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p11-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Isolate first",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $5 - 2|3x - 1| = -9$.",
+       "sol": [
+        {
+         "w": "$-2|3x - 1| = -14$",
+         "r": "Subtract 5.",
+         "m": 1
+        },
+        {
+         "w": "$|3x - 1| = 7$",
+         "r": "Divide by $-2$.",
+         "m": 1
+        },
+        {
+         "w": "$3x - 1 = 7$ or $3x - 1 = -7$",
+         "r": "Write two cases.",
+         "m": 1
+        },
+        {
+         "w": "$x = \\dfrac{8}{3}$ or $x = -2$",
+         "r": "Solve each one.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = \\dfrac{8}{3}$ or $x = -2$"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p11-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Build the equation",
+     "stem": "A machine fills bags of rice. Each bag should hold $5$ kg, and the heaviest and lightest bags it accepts are both $0.08$ kg from that.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "Write an absolute value equation for the heaviest and lightest masses, $m$.",
+       "sol": [
+        {
+         "w": "The center is 5 and the distance is 0.08.",
+         "r": "Compare with $|m - \\text{center}| = \\text{distance}$.",
+         "m": 1
+        },
+        {
+         "w": "$|m - 5| = 0.08$",
+         "r": "Put them in place.",
+         "m": 1
+        }
+       ],
+       "ans": "$|m - 5| = 0.08$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Solve your equation.",
+       "sol": [
+        {
+         "w": "$m - 5 = 0.08$ or $m - 5 = -0.08$",
+         "r": "Write two cases.",
+         "m": 1
+        },
+        {
+         "w": "$m = 5.08$ or $m = 4.92$",
+         "r": "Add 5 in each.",
+         "m": 1
+        }
+       ],
+       "ans": "$4.92$ kg and $5.08$ kg"
+      },
+      {
+       "label": "c",
+       "marks": 3,
+       "text": "A second machine accepts bags from $1.85$ kg to $2.05$ kg. Write an absolute value equation whose solutions are these two masses.",
+       "sol": [
+        {
+         "w": "$\\dfrac{1.85 + 2.05}{2} = 1.95$",
+         "r": "The center is halfway between them.",
+         "m": 1
+        },
+        {
+         "w": "$2.05 - 1.95 = 0.10$",
+         "r": "The distance from the center to either end.",
+         "m": 1
+        },
+        {
+         "w": "$|m - 1.95| = 0.1$",
+         "r": "Put them in place.",
+         "m": 1
+        }
+       ],
+       "ans": "$|m - 1.95| = 0.1$"
+      }
+     ],
+     "marks": 7
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Extraneous solutions and special cases",
+   "skills": "1.18, 1.19",
+   "topic": "Absolute value equations",
+   "uses": [
+    11
+   ],
+   "goal": "Check answers that may be false, and recognize equations with one solution or none.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "An absolute value is a distance, so it is **never negative**. That gives three outcomes once the absolute value is alone:\n\n| Equation ¦ Solutions ¦ Why\n| $|A| = \\text{positive}$ ¦ Usually two ¦ Two numbers are that far away.\n| $|A| = 0$ ¦ One ¦ Only the center is 0 away from itself.\n| $|A| = \\text{negative}$ ¦ None ¦ A distance can't be negative."
+    },
+    {
+     "k": "ex",
+     "h": "No solution",
+     "t": "Solve $|2x - 5| + 8 = 3$.",
+     "sol": [
+      {
+       "w": "$|2x - 5| = -5$",
+       "r": "Subtract 8."
+      },
+      {
+       "w": "A distance can't equal $-5$.",
+       "r": "Stop here. Don't split into cases."
+      }
+     ],
+     "ans": "No solution"
+    },
+    {
+     "k": "text",
+     "h": "When there is a variable on both sides",
+     "t": "In $|x - 1| = 2x - 5$, the right side might be positive or negative, depending on $x$. Splitting into cases still finds every possible answer, but it can also produce an answer that makes the right side negative. That is an **extraneous solution**: it came from correct algebra, but it does not solve the original equation.\n\nSo with a variable on both sides, checking is part of the method."
+    },
+    {
+     "k": "ex",
+     "h": "Find the extraneous solution",
+     "t": "Solve $|x - 1| = 2x - 5$.",
+     "sol": [
+      {
+       "w": "$x - 1 = 2x - 5$ or $x - 1 = -(2x - 5)$",
+       "r": "The second case is the opposite of the **whole** right side."
+      },
+      {
+       "w": "$x = 4$ or $3x = 6$",
+       "r": "Solve each case. The second gives $x = 2$."
+      },
+      {
+       "w": "$x = 4$: $|3| = 3$ and $2(4) - 5 = 3$",
+       "r": "It works, so keep it."
+      },
+      {
+       "w": "$x = 2$: $|1| = 1$ but $2(2) - 5 = -1$",
+       "r": "It fails, so reject it."
+      }
+     ],
+     "ans": "$x = 4$"
+    },
+    {
+     "k": "text",
+     "h": "Why the false answer appears",
+     "t": "[[desmos extra]]"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: a negative answer can be fine",
+     "t": "Reject a solution because it **fails the check**, not because it is negative. $x = -6$ solves $|x + 1| = 5$ perfectly well."
+    }
+   ],
+   "graphs": {
+    "extra": {
+     "cap": "The V meets the solid line once, at x = 4. The dashed line is its opposite, and it meets the V at x = 2. That crossing is the extraneous solution.",
+     "view": [
+      -3.0,
+      9.0,
+      -5.0,
+      8.0
+     ],
+     "items": [
+      {
+       "latex": "y=\\left|x-1\\right|",
+       "color": "blue"
+      },
+      {
+       "latex": "y=2x-5",
+       "color": "orange"
+      },
+      {
+       "latex": "y=-\\left(2x-5\\right)",
+       "color": "grey",
+       "dashed": true
+      },
+      {
+       "latex": "(4,3)",
+       "color": "blue",
+       "label": "solution"
+      },
+      {
+       "latex": "(2,1)",
+       "color": "grey",
+       "label": "extraneous"
+      }
+     ]
+    }
+   },
+   "qs": [
+    {
+     "id": "p12-m1",
+     "type": "mcq",
+     "kind": "Definition",
+     "stem": "What is an extraneous solution?",
+     "opts": [
+      {
+       "t": "An answer from correct algebra that fails in the original equation",
+       "fb": "The steps allow for possibilities that the original equation does not, so checking is needed.",
+       "ok": true
+      },
+      {
+       "t": "An answer caused by an arithmetic mistake",
+       "fb": "It can appear even when every step is right.",
+       "ok": false
+      },
+      {
+       "t": "Any negative answer",
+       "fb": "Negative answers are often correct. Only the check decides.",
+       "ok": false
+      },
+      {
+       "t": "The second of two answers",
+       "fb": "Either one, both or neither may fail the check.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "Substitute each answer into the original equation.",
+       "r": "An extraneous solution makes the two sides different."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p12-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What should you notice first about $|4x + 7| = -2$?",
+     "opts": [
+      {
+       "t": "It splits into $4x + 7 = 2$ and $4x + 7 = -2$",
+       "fb": "Splitting only makes sense when the other side is zero or positive.",
+       "ok": false
+      },
+      {
+       "t": "Its only solution is $x = -\\frac{9}{4}$",
+       "fb": "Check it: the inside is $-2$, but $|-2| = 2$, not $-2$.",
+       "ok": false
+      },
+      {
+       "t": "An absolute value can't be negative",
+       "fb": "The left side is a distance, so there is no solution and no need to solve further.",
+       "ok": true
+      },
+      {
+       "t": "The $-2$ can be changed to 2",
+       "fb": "That makes a different equation.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$|4x+7| \\ge 0 > -2$",
+       "r": "The two sides can never be equal."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p12-m3",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "For which value of $k$ does $|x - 6| = k$ have exactly one solution?",
+     "opts": [
+      {
+       "t": "$k = 0$",
+       "fb": "Only $x = 6$ is a distance of 0 from 6.",
+       "ok": true
+      },
+      {
+       "t": "$k = -6$",
+       "fb": "A distance can't be negative, so this gives none.",
+       "ok": false
+      },
+      {
+       "t": "$k = 6$",
+       "fb": "This gives two solutions, 12 and 0.",
+       "ok": false
+      },
+      {
+       "t": "$k = 1$",
+       "fb": "This gives two solutions, 7 and 5.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x - 6 = 0$",
+       "r": "Both cases become the same equation."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p12-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "The two cases of $|x + 2| = 3x$ give $x = 1$ and $x = -\\frac{1}{2}$. What is the solution?",
+     "opts": [
+      {
+       "t": "$x = -\\frac{1}{2}$ only",
+       "fb": "Substitute both. Only $x = 1$ gives $3 = 3$.",
+       "ok": false
+      },
+      {
+       "t": "Both values",
+       "fb": "Substitute $x = -\\frac{1}{2}$: the left side is $\\frac{3}{2}$ but the right side is $-\\frac{3}{2}$.",
+       "ok": false
+      },
+      {
+       "t": "$x = 1$ only",
+       "fb": "When $x = -\\frac{1}{2}$, the right side is negative, but an absolute value can't be.",
+       "ok": true
+      },
+      {
+       "t": "No solution",
+       "fb": "Substitute $x = 1$: $|3| = 3$ and $3(1) = 3$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x = 1$: $3 = 3$. $x = -\\frac{1}{2}$: $\\frac{3}{2} \\ne -\\frac{3}{2}$.",
+       "r": "Check both in the original."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p12-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "How many solutions?",
+     "stem": "State the number of solutions, then find any that exist.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "$|x + 9| = 0$",
+       "sol": [
+        {
+         "w": "Exactly one",
+         "r": "The distance is zero.",
+         "m": 1
+        },
+        {
+         "w": "$x + 9 = 0$",
+         "r": "Solve.",
+         "m": 1
+        }
+       ],
+       "ans": "One solution, $x = -9$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "$|3x| + 6 = 2$",
+       "sol": [
+        {
+         "w": "$|3x| = -4$",
+         "r": "Subtract 6.",
+         "m": 1
+        },
+        {
+         "w": "A distance can't be negative.",
+         "r": "So nothing works.",
+         "m": 1
+        }
+       ],
+       "ans": "No solution"
+      }
+     ],
+     "marks": 4
+    },
+    {
+     "id": "p12-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Solve and check",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 5,
+       "text": "Solve $|2x + 3| = x + 6$. Check each answer.",
+       "sol": [
+        {
+         "w": "$2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$",
+         "r": "Write two cases.",
+         "m": 1
+        },
+        {
+         "w": "$x = 3$",
+         "r": "From the first case.",
+         "m": 1
+        },
+        {
+         "w": "$3x = -9$, so $x = -3$",
+         "r": "From the second case.",
+         "m": 1
+        },
+        {
+         "w": "$x = 3$: $|9| = 9$ and $3 + 6 = 9$",
+         "r": "It works.",
+         "m": 1
+        },
+        {
+         "w": "$x = -3$: $|-3| = 3$ and $-3 + 6 = 3$",
+         "r": "It works too, so neither answer is extraneous.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 3$ or $x = -3$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p12-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "When does it fail?",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Solve $|x - 4| = 3x + 2$.",
+       "sol": [
+        {
+         "w": "$x - 4 = 3x + 2$ gives $x = -3$",
+         "r": "First case.",
+         "m": 1
+        },
+        {
+         "w": "$x - 4 = -(3x + 2)$ gives $x = \\dfrac{1}{2}$",
+         "r": "Second case.",
+         "m": 1
+        },
+        {
+         "w": "$x = -3$: $7 \\ne -7$, so reject it.",
+         "r": "The right side is negative.",
+         "m": 1
+        },
+        {
+         "w": "$x = \\dfrac{1}{2}$: $\\dfrac{7}{2} = \\dfrac{7}{2}$, so keep it.",
+         "r": "Both sides match.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = \\dfrac{1}{2}$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Explain why any solution of this equation must satisfy $x \\ge -\\dfrac{2}{3}$.",
+       "sol": [
+        {
+         "w": "The left side is a distance, so $3x + 2 \\ge 0$.",
+         "r": "The two sides are equal, so neither can be negative.",
+         "m": 1
+        },
+        {
+         "w": "$x \\ge -\\dfrac{2}{3}$",
+         "r": "Solve the inequality.",
+         "m": 1
+        }
+       ],
+       "ans": "$3x + 2$ can't be negative, so $x \\ge -\\dfrac{2}{3}$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Absolute value inequalities",
+   "skills": "1.20, 1.21",
+   "topic": "Absolute value inequalities",
+   "uses": [
+    9,
+    11
+   ],
+   "goal": "Turn an absolute value inequality into an AND or an OR.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "Keep thinking about distance.\n\n- $|x| < 3$ means that $x$ is **less than 3 away** from zero. That is the part between $-3$ and 3, so it is an **AND**.\n- $|x| > 3$ means that $x$ is **more than 3 away** from zero. That is the two outer parts, so it is an **OR**.\n\n[[nl -6 6 | Less: (-3,3) | More: (-oo,-3) U (3,oo)]]\n\nFor a positive number $c$:\n\n$$|A| < c \\ \\Rightarrow\\ -c < A < c \\qquad\\qquad |A| > c \\ \\Rightarrow\\ A < -c \\ \\text{ or } \\ A > c$$\n\nThe same is true with $\\le$ and $\\ge$, with the endpoints included."
+    },
+    {
+     "k": "ex",
+     "h": "Less than: the part between",
+     "t": "Solve $|2x - 3| \\le 7$.",
+     "sol": [
+      {
+       "w": "$-7 \\le 2x - 3 \\le 7$",
+       "r": "Less than means AND."
+      },
+      {
+       "w": "$-4 \\le 2x \\le 10$",
+       "r": "Add 3 to all three parts."
+      },
+      {
+       "w": "$-2 \\le x \\le 5$",
+       "r": "Divide by 2."
+      },
+      {
+       "w": "[[nl -5 8 | [-2,5]]]",
+       "r": "One piece."
+      }
+     ],
+     "ans": "$[-2, 5]$"
+    },
+    {
+     "k": "ex",
+     "h": "Greater than: the outer parts",
+     "t": "Solve $3|x + 1| - 2 > 10$.",
+     "sol": [
+      {
+       "w": "$|x + 1| > 4$",
+       "r": "Isolate first: add 2, then divide by 3."
+      },
+      {
+       "w": "$x + 1 < -4$ or $x + 1 > 4$",
+       "r": "Greater than means OR."
+      },
+      {
+       "w": "$x < -5$ or $x > 3$",
+       "r": "Subtract 1 in each."
+      },
+      {
+       "w": "[[nl -8 6 | (-oo,-5) U (3,oo)]]",
+       "r": "Two pieces."
+      }
+     ],
+     "ans": "$(-\\infty, -5) \\cup (3, \\infty)$"
+    },
+    {
+     "k": "text",
+     "h": "See it on a graph",
+     "t": "[[desmos below]]"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: isolating can flip the sign",
+     "t": "$5 - |x| > 2$ gives $-|x| > -3$, and dividing by $-1$ gives $|x| < 3$. An inequality that started with $>$ became an AND. Isolate the absolute value **before** you choose between AND and OR."
+    }
+   ],
+   "graphs": {
+    "below": {
+     "cap": "The solutions of |x − h| < c are the x-values where the V is below the line. They are shaded.",
+     "view": [
+      -10.0,
+      10.0,
+      -3.0,
+      11.0
+     ],
+     "items": [
+      {
+       "latex": "y=\\left|x-h\\right|",
+       "color": "blue"
+      },
+      {
+       "latex": "y=c",
+       "color": "orange"
+      },
+      {
+       "latex": "\\left|x-h\\right|<c",
+       "color": "orange"
+      },
+      {
+       "latex": "h=1",
+       "slider": [
+        -8.0,
+        8.0,
+        1.0
+       ]
+      },
+      {
+       "latex": "c=4",
+       "slider": [
+        -2.0,
+        9.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   },
+   "qs": [
+    {
+     "id": "p13-m1",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which statement matches $|x - 2| < 5$?",
+     "opts": [
+      {
+       "t": "$x$ is more than 5 away from 2",
+       "fb": "That is $|x - 2| > 5$.",
+       "ok": false
+      },
+      {
+       "t": "$x$ is less than 2 away from 5",
+       "fb": "The number being subtracted is the center, so the center is 2.",
+       "ok": false
+      },
+      {
+       "t": "$x$ is less than 5 away from 2",
+       "fb": "So $x$ is between $-3$ and 7.",
+       "ok": true
+      },
+      {
+       "t": "$x$ is less than 7",
+       "fb": "That is only half of it. $x$ must also be greater than $-3$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$-5 < x - 2 < 5$, so $-3 < x < 7$",
+       "r": "Less than means the part between."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p13-m2",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "How should $|3x + 1| \\ge 8$ be rewritten?",
+     "opts": [
+      {
+       "t": "$3x \\ge 7$",
+       "fb": "This keeps only the right-hand piece.",
+       "ok": false
+      },
+      {
+       "t": "$3x + 1 \\ge 8$ or $3x + 1 \\ge -8$",
+       "fb": "The sign has to flip in the negative case, because those numbers lie to the left.",
+       "ok": false
+      },
+      {
+       "t": "$3x + 1 \\le -8$ or $3x + 1 \\ge 8$",
+       "fb": "At least 8 away from zero means far out on either side.",
+       "ok": true
+      },
+      {
+       "t": "$-8 \\le 3x + 1 \\le 8$",
+       "fb": "That is for \"less than or equal to 8 away\".",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$x \\le -3$ or $x \\ge \\frac{7}{3}$",
+       "r": "Solve each piece."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p13-m3",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $4 - |x| \\ge 1$ and concludes that the solution is an OR, because the sign is $\\ge$. What did they miss?",
+     "opts": [
+      {
+       "t": "Nothing, OR is right",
+       "fb": "Test $x = 10$: $4 - 10 = -6$, which is not at least 1.",
+       "ok": false
+      },
+      {
+       "t": "$|x|$ can never be more than 1",
+       "fb": "$|x|$ can be any number that isn't negative.",
+       "ok": false
+      },
+      {
+       "t": "OR is only used with $>$, not with $\\ge$",
+       "fb": "Both $>$ and $\\ge$ give an OR, once the absolute value is alone.",
+       "ok": false
+      },
+      {
+       "t": "Isolating $|x|$ flips the sign to $|x| \\le 3$",
+       "fb": "Dividing by $-1$ turns it into \"less than\", which is an AND.",
+       "ok": true
+      }
+     ],
+     "sol": [
+      {
+       "w": "$-|x| \\ge -3$",
+       "r": "Subtract 4."
+      },
+      {
+       "w": "$|x| \\le 3$, so $-3 \\le x \\le 3$",
+       "r": "Divide by $-1$ and flip."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p13-m4",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "The solution of an absolute value inequality is $(-\\infty, -4) \\cup (10, \\infty)$. Which inequality is it?",
+     "opts": [
+      {
+       "t": "$|x - 7| > 3$",
+       "fb": "The center and the distance are swapped. Its endpoints are 4 and 10.",
+       "ok": false
+      },
+      {
+       "t": "$|x - 3| > 7$",
+       "fb": "The center is halfway between $-4$ and 10, and both ends are 7 away.",
+       "ok": true
+      },
+      {
+       "t": "$|x + 3| > 7$",
+       "fb": "This is centered at $-3$, so its endpoints are $-10$ and 4.",
+       "ok": false
+      },
+      {
+       "t": "$|x - 3| < 7$",
+       "fb": "This gives the part between $-4$ and 10.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "Center: $\\frac{-4 + 10}{2} = 3$. Distance: $10 - 3 = 7$.",
+       "r": "Two outer pieces mean \"greater than\"."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p13-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Between or outside",
+     "stem": "Solve each inequality. Give your answers as intervals.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "$|x - 6| < 2$",
+       "sol": [
+        {
+         "w": "$-2 < x - 6 < 2$",
+         "r": "Less than means AND.",
+         "m": 1
+        },
+        {
+         "w": "$4 < x < 8$",
+         "r": "Add 6 to all three parts.",
+         "m": 1
+        },
+        {
+         "w": "$(4, 8)$",
+         "r": "Neither end is included.",
+         "m": 1
+        }
+       ],
+       "ans": "$(4, 8)$"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "$|x + 3| \\ge 5$",
+       "sol": [
+        {
+         "w": "$x + 3 \\le -5$ or $x + 3 \\ge 5$",
+         "r": "Greater than means OR.",
+         "m": 1
+        },
+        {
+         "w": "$x \\le -8$ or $x \\ge 2$",
+         "r": "Subtract 3 in each.",
+         "m": 1
+        },
+        {
+         "w": "$(-\\infty, -8] \\cup [2, \\infty)$",
+         "r": "Both ends are included.",
+         "m": 1
+        }
+       ],
+       "ans": "$(-\\infty, -8] \\cup [2, \\infty)$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p13-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Isolate, then choose",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 5,
+       "text": "Solve $9 - 2|x + 4| > -1$. Show the solution on a number line.",
+       "sol": [
+        {
+         "w": "$-2|x + 4| > -10$",
+         "r": "Subtract 9.",
+         "m": 1
+        },
+        {
+         "w": "$|x + 4| < 5$",
+         "r": "Divide by $-2$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "$-5 < x + 4 < 5$",
+         "r": "Now it is \"less than\", so use AND.",
+         "m": 1
+        },
+        {
+         "w": "$-9 < x < 1$",
+         "r": "Subtract 4 from all three parts.",
+         "m": 1
+        },
+        {
+         "w": "[[nl -12 4 2 | (-9,1)]]",
+         "r": "Open circles at both ends.",
+         "m": 1
+        }
+       ],
+       "ans": "$(-9, 1)$"
+      }
+     ],
+     "marks": 5
+    },
+    {
+     "id": "p13-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Two conditions at once",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 4,
+       "text": "Find all $x$ for which $1 < |x - 2| \\le 5$. Give your answer as intervals.",
+       "sol": [
+        {
+         "w": "$|x - 2| \\le 5$ gives $-3 \\le x \\le 7$",
+         "r": "Up to 5 away from 2.",
+         "m": 1
+        },
+        {
+         "w": "$|x - 2| > 1$ gives $x < 1$ or $x > 3$",
+         "r": "More than 1 away from 2.",
+         "m": 1
+        },
+        {
+         "w": "[[nl -5 9 | [-3,1) U (3,7]]]",
+         "r": "Keep the numbers that satisfy both.",
+         "m": 1
+        },
+        {
+         "w": "$[-3, 1) \\cup (3, 7]$",
+         "r": "Write both pieces.",
+         "m": 1
+        }
+       ],
+       "ans": "$[-3, 1) \\cup (3, 7]$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "The solution of $|x - a| \\le b$ is $[-1.5, 6.5]$. Find $a$ and $b$.",
+       "sol": [
+        {
+         "w": "$a = \\dfrac{-1.5 + 6.5}{2}$",
+         "r": "$a$ is the center.",
+         "m": 1
+        },
+        {
+         "w": "$b = 6.5 - 2.5$",
+         "r": "$b$ is the distance from the center to an end.",
+         "m": 1
+        }
+       ],
+       "ans": "$a = 2.5$ and $b = 4$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Absolute value inequality special cases",
+   "skills": "1.22",
+   "topic": "Absolute value inequalities",
+   "uses": [
+    10,
+    13
+   ],
+   "goal": "Recognize absolute value inequalities that are always true, never true, or true for one number.",
+   "blocks": [
+    {
+     "k": "text",
+     "h": "The idea",
+     "t": "Before you solve, ask one question: **can a distance do that?** An absolute value is always zero or more, so comparing it with zero or a negative number gives a special case.\n\n| Inequality ¦ Can a distance do that? ¦ Solution\n| $|A| < -2$ ¦ Never. No distance is below $-2$. ¦ No solution\n| $|A| > -2$ ¦ Always. Every distance is above $-2$. ¦ All real numbers\n| $|A| < 0$ ¦ Never. ¦ No solution\n| $|A| \\ge 0$ ¦ Always. ¦ All real numbers\n| $|A| \\le 0$ ¦ Only if the distance is exactly 0. ¦ The one value where $A = 0$\n| $|A| > 0$ ¦ Always, unless the distance is 0. ¦ All real numbers except where $A = 0$"
+    },
+    {
+     "k": "ex",
+     "h": "Never true",
+     "t": "Solve $|5x - 2| + 7 < 4$.",
+     "sol": [
+      {
+       "w": "$|5x - 2| < -3$",
+       "r": "Subtract 7."
+      },
+      {
+       "w": "A distance can't be less than $-3$.",
+       "r": "Stop here."
+      }
+     ],
+     "ans": "No solution"
+    },
+    {
+     "k": "ex",
+     "h": "Always true",
+     "t": "Solve $6 - |x + 1| \\le 8$.",
+     "sol": [
+      {
+       "w": "$-|x + 1| \\le 2$",
+       "r": "Subtract 6."
+      },
+      {
+       "w": "$|x + 1| \\ge -2$",
+       "r": "Divide by $-1$ and flip."
+      },
+      {
+       "w": "Every distance is at least $-2$.",
+       "r": "So every number works."
+      }
+     ],
+     "ans": "All real numbers"
+    },
+    {
+     "k": "text",
+     "h": "Move the line below the V",
+     "t": "[[desmos floor]]"
+    },
+    {
+     "k": "trap",
+     "h": "Watch out: the zero cases",
+     "t": "$|x - 4| > 0$ is **not** true for every number. When $x = 4$ the distance is exactly 0, and $0 > 0$ is false. Its solution is all real numbers except 4."
+    }
+   ],
+   "graphs": {
+    "floor": {
+     "cap": "Drag c below zero. The V never goes below the line, so |x − 2| > c is always true and |x − 2| < c never is.",
+     "view": [
+      -6.0,
+      10.0,
+      -5.0,
+      9.0
+     ],
+     "items": [
+      {
+       "latex": "y=\\left|x-2\\right|",
+       "color": "blue"
+      },
+      {
+       "latex": "y=c",
+       "color": "orange"
+      },
+      {
+       "latex": "c=3",
+       "slider": [
+        -4.0,
+        7.0,
+        1.0
+       ]
+      }
+     ]
+    }
+   },
+   "qs": [
+    {
+     "id": "p14-m1",
+     "type": "mcq",
+     "kind": "First step",
+     "stem": "What should you do first with $|x + 8| - 5 < -9$?",
+     "opts": [
+      {
+       "t": "Add 5 to both sides",
+       "fb": "Isolate first. You get $|x + 8| < -4$, which is never true.",
+       "ok": true
+      },
+      {
+       "t": "Say there is no solution because of the $-9$",
+       "fb": "The conclusion is right here, but only after isolating. For $|x| - 5 < -1$ the same shortcut would be wrong.",
+       "ok": false
+      },
+      {
+       "t": "Write $-9 < x + 8 < 9$",
+       "fb": "The absolute value isn't alone yet, and the right side is negative.",
+       "ok": false
+      },
+      {
+       "t": "Flip the sign",
+       "fb": "Nothing has been multiplied or divided by a negative number.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$|x + 8| < -4$",
+       "r": "Add 5."
+      },
+      {
+       "w": "No solution",
+       "r": "A distance can't be below $-4$."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p14-m2",
+     "type": "mcq",
+     "kind": "Key idea",
+     "stem": "Which inequality is true for every real number?",
+     "opts": [
+      {
+       "t": "$|x - 9| < 1$",
+       "fb": "This is only true between 8 and 10.",
+       "ok": false
+      },
+      {
+       "t": "$|x - 9| > -1$",
+       "fb": "Every distance is zero or more, so it is always above $-1$.",
+       "ok": true
+      },
+      {
+       "t": "$|x - 9| \\le 0$",
+       "fb": "This is only true at $x = 9$.",
+       "ok": false
+      },
+      {
+       "t": "$|x - 9| > 0$",
+       "fb": "This fails at $x = 9$, where the distance is exactly 0.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$|x - 9| \\ge 0 > -1$",
+       "r": "So it always holds."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p14-m3",
+     "type": "mcq",
+     "kind": "Conclusion",
+     "stem": "What is the solution of $|2x - 6| \\le 0$?",
+     "opts": [
+      {
+       "t": "$x \\le 3$",
+       "fb": "Test $x = 0$: $|-6| = 6$, which is not at most 0.",
+       "ok": false
+      },
+      {
+       "t": "All real numbers",
+       "fb": "Test $x = 0$: $|-6| = 6$, which is not at most 0.",
+       "ok": false
+      },
+      {
+       "t": "$x = 3$",
+       "fb": "A distance can't be below 0, but it can equal 0. That happens when $2x - 6 = 0$.",
+       "ok": true
+      },
+      {
+       "t": "No solution",
+       "fb": "The sign includes equality. Test $x = 3$.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$2x - 6 = 0$, so $x = 3$",
+       "r": "Only the equality can hold."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p14-m4",
+     "type": "mcq",
+     "kind": "Common mistake",
+     "stem": "A student solves $|x| > -3$ by writing $x < 3$ or $x > -3$, and concludes \"all real numbers\". Which comment is best?",
+     "opts": [
+      {
+       "t": "The answer is wrong; it should be $x > -3$",
+       "fb": "Test $x = -10$: $|-10| = 10 > -3$ is true, so numbers below $-3$ work too.",
+       "ok": false
+      },
+      {
+       "t": "The answer is right, but the rule for splitting needs a positive number",
+       "fb": "The clear reason is that $|x|$ is never negative, so it is always above $-3$.",
+       "ok": true
+      },
+      {
+       "t": "The answer is wrong; it should be $x > 3$ or $x < -3$",
+       "fb": "That is $|x| > 3$. Test $x = 0$ in the original.",
+       "ok": false
+      },
+      {
+       "t": "The answer is wrong; there is no solution",
+       "fb": "Test $x = 0$: $0 > -3$ is true.",
+       "ok": false
+      }
+     ],
+     "sol": [
+      {
+       "w": "$|x| \\ge 0 > -3$",
+       "r": "One line of reasoning is enough."
+      }
+     ],
+     "marks": 1
+    },
+    {
+     "id": "p14-f1",
+     "type": "frq",
+     "level": "Basic",
+     "title": "Can a distance do that?",
+     "stem": "Write the solution of each inequality.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 1,
+       "text": "$|x + 5| < -1$",
+       "sol": [
+        {
+         "w": "A distance is never below $-1$.",
+         "r": "So nothing works.",
+         "m": 1
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "b",
+       "marks": 1,
+       "text": "$|4x| \\ge -6$",
+       "sol": [
+        {
+         "w": "A distance is always at least $-6$.",
+         "r": "So everything works.",
+         "m": 1
+        }
+       ],
+       "ans": "All real numbers"
+      },
+      {
+       "label": "c",
+       "marks": 1,
+       "text": "$|x - 7| \\le 0$",
+       "sol": [
+        {
+         "w": "$x - 7 = 0$",
+         "r": "Only a distance of exactly 0 works.",
+         "m": 1
+        }
+       ],
+       "ans": "$x = 7$"
+      }
+     ],
+     "marks": 3
+    },
+    {
+     "id": "p14-f2",
+     "type": "frq",
+     "level": "On-level",
+     "title": "Isolate, then decide",
+     "stem": "",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 3,
+       "text": "Solve $3|x - 2| + 10 \\le 4$.",
+       "sol": [
+        {
+         "w": "$3|x - 2| \\le -6$",
+         "r": "Subtract 10.",
+         "m": 1
+        },
+        {
+         "w": "$|x - 2| \\le -2$",
+         "r": "Divide by 3.",
+         "m": 1
+        },
+        {
+         "w": "A distance can't be at most $-2$.",
+         "r": "Give the reason.",
+         "m": 1
+        }
+       ],
+       "ans": "No solution"
+      },
+      {
+       "label": "b",
+       "marks": 3,
+       "text": "Solve $7 - 4|x + 3| < 7$.",
+       "sol": [
+        {
+         "w": "$-4|x + 3| < 0$",
+         "r": "Subtract 7.",
+         "m": 1
+        },
+        {
+         "w": "$|x + 3| > 0$",
+         "r": "Divide by $-4$ and flip.",
+         "m": 1
+        },
+        {
+         "w": "This is true unless $x + 3 = 0$.",
+         "r": "Only a distance of exactly 0 fails.",
+         "m": 1
+        }
+       ],
+       "ans": "All real numbers except $-3$"
+      }
+     ],
+     "marks": 6
+    },
+    {
+     "id": "p14-f3",
+     "type": "frq",
+     "level": "Advanced",
+     "title": "Control the solution",
+     "stem": "Here $k$ is a constant, and the inequality is $|x - 5| + k < 3$.",
+     "parts": [
+      {
+       "label": "a",
+       "marks": 2,
+       "text": "For which values of $k$ is there no solution?",
+       "sol": [
+        {
+         "w": "$|x - 5| < 3 - k$",
+         "r": "Isolate the absolute value.",
+         "m": 1
+        },
+        {
+         "w": "There is no solution when $3 - k \\le 0$.",
+         "r": "A distance can't be below zero or a negative number.",
+         "m": 1
+        }
+       ],
+       "ans": "$k \\ge 3$"
+      },
+      {
+       "label": "b",
+       "marks": 2,
+       "text": "Solve the inequality when $k = -1$.",
+       "sol": [
+        {
+         "w": "$|x - 5| < 4$",
+         "r": "$3 - (-1) = 4$",
+         "m": 1
+        },
+        {
+         "w": "$-4 < x - 5 < 4$",
+         "r": "Less than means AND.",
+         "m": 1
+        }
+       ],
+       "ans": "$(1, 9)$"
+      },
+      {
+       "label": "c",
+       "marks": 2,
+       "text": "Find the value of $k$ for which the solution is $(3, 7)$.",
+       "sol": [
+        {
+         "w": "The ends are 2 away from the center, 5, so $3 - k = 2$.",
+         "r": "Compare with $|x - 5| < 2$.",
+         "m": 1
+        },
+        {
+         "w": "$k = 3 - 2$",
+         "r": "Solve.",
+         "m": 1
+        }
+       ],
+       "ans": "$k = 1$"
+      }
+     ],
+     "marks": 6
+    }
+   ]
+  }
+ ],
+ "set": [
+  {
+   "id": "s-m1",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "What is the value of $6 - 2(-3)^2$?",
+   "opts": [
+    {
+     "t": "$-12$",
+     "fb": "Square first to get 9, multiply by 2, then subtract from 6.",
+     "ok": true
+    },
+    {
+     "t": "$24$",
+     "fb": "This squares 3 as $-9$. The brackets mean that $-3$ is squared, which gives $+9$.",
+     "ok": false
+    },
+    {
+     "t": "$-30$",
+     "fb": "This squares $2 \\times (-3)$ as a whole. The exponent belongs to the bracket only.",
+     "ok": false
+    },
+    {
+     "t": "$36$",
+     "fb": "This subtracts before multiplying. $6 - 2$ comes last, not first.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$6 - 2(9)$",
+     "r": "Exponent first."
+    },
+    {
+     "w": "$6 - 18 = -12$",
+     "r": "Multiply, then subtract."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "id": "s-m2",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which number is the largest?",
+   "opts": [
+    {
+     "t": "$9.9 \\times 10^{-1}$",
+     "fb": "This is 0.99. A negative exponent makes the number smaller.",
+     "ok": false
+    },
+    {
+     "t": "$\\sqrt{90}$",
+     "fb": "90 is between 81 and 100, so its root is between 9 and 10.",
+     "ok": true
+    },
+    {
+     "t": "$8.9 \\times 10^0$",
+     "fb": "$10^0 = 1$, so this is 8.9, which is less than 9.",
+     "ok": false
+    },
+    {
+     "t": "$\\sqrt[3]{125}$",
+     "fb": "This is 5.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\sqrt{90} > \\sqrt{81} = 9$",
+     "r": "Every other number is less than 9."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "For which value of $k$ does $kx + 3 = 4x - 1$ have no solution?",
+   "opts": [
+    {
+     "t": "$k = -4$",
+     "fb": "This gives $-4x + 3 = 4x - 1$, which has the solution $x = \\frac{1}{2}$.",
+     "ok": false
+    },
+    {
+     "t": "$k = 0$",
+     "fb": "This gives $3 = 4x - 1$, which has the solution $x = 1$.",
+     "ok": false
+    },
+    {
+     "t": "$k = 4$",
+     "fb": "The $x$-terms cancel and leave $3 = -1$, which is false.",
+     "ok": true
+    },
+    {
+     "t": "$k = 3$",
+     "fb": "This gives $3x + 3 = 4x - 1$, which has the solution $x = 4$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4x + 3 = 4x - 1$ leaves $3 = -1$",
+     "r": "The lines are parallel."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "s-m4",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "What is the best first step for solving $\\dfrac{x - 1}{4} = \\dfrac{x}{6} + 1$?",
+   "opts": [
+    {
+     "t": "Multiply every term by 12",
+     "fb": "12 is the lowest common denominator, and this clears both fractions.",
+     "ok": true
+    },
+    {
+     "t": "Cross multiply to get $6(x - 1) = 4x + 1$",
+     "fb": "The right side has two terms, so it isn't a proportion.",
+     "ok": false
+    },
+    {
+     "t": "Subtract 1 from both tops",
+     "fb": "The 1 on the right is a separate term, not part of a top.",
+     "ok": false
+    },
+    {
+     "t": "Multiply every term by 10",
+     "fb": "4 and 6 don't both divide into 10.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3(x - 1) = 2x + 12$",
+     "r": "Multiply every term by 12."
+    },
+    {
+     "w": "$x = 15$",
+     "r": "Then solve."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ]
+  },
+  {
+   "id": "s-m5",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which step contains the mistake?\n\n$8 - 3x > 20$\n\nStep 1: $-3x > 12$\n\nStep 2: $x > -4$",
+   "opts": [
+    {
+     "t": "Step 2, because $12 \\div (-3)$ is 4",
+     "fb": "A positive divided by a negative is negative.",
+     "ok": false
+    },
+    {
+     "t": "There is no mistake",
+     "fb": "Test $x = 0$: $8 > 20$ is false, but 0 is in the final answer.",
+     "ok": false
+    },
+    {
+     "t": "Step 1, because 8 should be added",
+     "fb": "Subtracting 8 from both sides is correct.",
+     "ok": false
+    },
+    {
+     "t": "Step 2, because the sign should flip",
+     "fb": "Dividing by $-3$ reverses the order, so $x < -4$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x < -4$",
+     "r": "Divide by $-3$ and flip."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6,
+    7
+   ]
+  },
+  {
+   "id": "s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which compound inequality matches $[-5, 2)$?",
+   "opts": [
+    {
+     "t": "$x \\ge -5$ or $x < 2$",
+     "fb": "OR would cover the whole number line.",
+     "ok": false
+    },
+    {
+     "t": "$x > -5$ and $x \\le 2$",
+     "fb": "The endpoints are the wrong way round.",
+     "ok": false
+    },
+    {
+     "t": "$x \\le -5$ or $x > 2$",
+     "fb": "This is the part outside.",
+     "ok": false
+    },
+    {
+     "t": "$x \\ge -5$ and $x < 2$",
+     "fb": "One interval is an overlap, which means AND. The square bracket includes $-5$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-5 \\le x < 2$",
+     "r": "Written as one line."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8,
+    9
+   ]
+  },
+  {
+   "id": "s-m7",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Two conditions are $x > a$ and $x < b$, and together they have no solution. What must be true?",
+   "opts": [
+    {
+     "t": "$a$ and $b$ are both negative",
+     "fb": "Their signs don't matter. Only their order does.",
+     "ok": false
+    },
+    {
+     "t": "$a < b$",
+     "fb": "Then every number between $a$ and $b$ works.",
+     "ok": false
+    },
+    {
+     "t": "$a \\ge b$",
+     "fb": "Then no number is above $a$ and below $b$ at once.",
+     "ok": true
+    },
+    {
+     "t": "$a = b$ only",
+     "fb": "This gives no solution, but so does any $a$ greater than $b$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "There is an overlap only when $a < b$.",
+     "r": "So no overlap means $a \\ge b$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ]
+  },
+  {
+   "id": "s-m8",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "On a number line, the solutions of $|x + 6| = 2$ are the points that are",
+   "opts": [
+    {
+     "t": "6 units from $-2$",
+     "fb": "The number inside gives the center, not the distance.",
+     "ok": false
+    },
+    {
+     "t": "6 units from 2",
+     "fb": "The center and the distance are swapped.",
+     "ok": false
+    },
+    {
+     "t": "2 units from 6",
+     "fb": "That would be $|x - 6| = 2$.",
+     "ok": false
+    },
+    {
+     "t": "2 units from $-6$",
+     "fb": "$|x + 6| = |x - (-6)|$, so the center is $-6$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = -4$ or $x = -8$",
+     "r": "Go 2 each way from $-6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ]
+  },
+  {
+   "id": "s-m9",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "You solve $|x + 1| = 4x - 2$ and get two possible answers. What must you do next?",
+   "opts": [
+    {
+     "t": "Reject the smaller one",
+     "fb": "Size doesn't decide. The check does.",
+     "ok": false
+    },
+    {
+     "t": "Reject any negative one",
+     "fb": "A negative $x$ can be a solution. What can't be negative is the right side.",
+     "ok": false
+    },
+    {
+     "t": "Substitute both into the original equation",
+     "fb": "The right side could be negative for one of them, which would make it extraneous.",
+     "ok": true
+    },
+    {
+     "t": "Write both as the solution",
+     "fb": "One of them may not solve the original equation.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = 1$: $2 = 2$. $x = \\frac{1}{5}$: $\\frac{6}{5} \\ne -\\frac{6}{5}$.",
+     "r": "Only $x = 1$ works."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ]
+  },
+  {
+   "id": "s-m10",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which inequality has exactly the solutions $-2 < x < 8$?",
+   "opts": [
+    {
+     "t": "$|x - 3| < 5$",
+     "fb": "The center is 3 and both ends are 5 away.",
+     "ok": true
+    },
+    {
+     "t": "$|x - 5| < 3$",
+     "fb": "The center and the distance are swapped. This gives $2 < x < 8$.",
+     "ok": false
+    },
+    {
+     "t": "$|x - 3| > 5$",
+     "fb": "This gives the two outer pieces.",
+     "ok": false
+    },
+    {
+     "t": "$|x + 3| < 5$",
+     "fb": "This is centered at $-3$, so it gives $-8 < x < 2$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Center: $\\frac{-2 + 8}{2} = 3$. Distance: $8 - 3 = 5$.",
+     "r": "The part between means \"less than\"."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Evaluate $\\dfrac{7}{8} - \\dfrac{2}{3} \\times \\left(\\dfrac{1}{2}\\right)^2$. Give a simplified fraction.",
+     "sol": [
+      {
+       "w": "$\\dfrac{7}{8} - \\dfrac{2}{3} \\times \\dfrac{1}{4}$",
+       "r": "Exponent first.",
+       "m": 1
+      },
+      {
+       "w": "$\\dfrac{7}{8} - \\dfrac{1}{6}$",
+       "r": "Then multiply.",
+       "m": 1
+      },
+      {
+       "w": "$\\dfrac{21}{24} - \\dfrac{4}{24}$",
+       "r": "Use the common denominator 24.",
+       "m": 1
+      }
+     ],
+     "ans": "$\\dfrac{17}{24}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "id": "s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Roots",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\sqrt{27} + 2\\sqrt{48}$.",
+     "sol": [
+      {
+       "w": "$3\\sqrt{3}$",
+       "r": "$27 = 9 \\times 3$",
+       "m": 1
+      },
+      {
+       "w": "$2 \\times 4\\sqrt{3} = 8\\sqrt{3}$",
+       "r": "$48 = 16 \\times 3$",
+       "m": 1
+      },
+      {
+       "w": "$(3 + 8)\\sqrt{3}$",
+       "r": "Combine like terms.",
+       "m": 1
+      }
+     ],
+     "ans": "$11\\sqrt{3}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "id": "s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Water in a reservoir",
+   "stem": "A reservoir holds $4.5 \\times 10^{7}$ m³ of water. A city uses $1.5 \\times 10^{5}$ m³ each day.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "For how many days would the full reservoir last? Give an ordinary number.",
+     "sol": [
+      {
+       "w": "$\\dfrac{4.5 \\times 10^7}{1.5 \\times 10^5} = 3 \\times 10^2$",
+       "r": "Divide the front numbers and subtract the exponents.",
+       "m": 1
+      },
+      {
+       "w": "$300$",
+       "r": "Write it as an ordinary number.",
+       "m": 1
+      }
+     ],
+     "ans": "$300$ days"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "The city actually uses $148{,}620$ m³ each day. Round this to 3 significant figures.",
+     "sol": [
+      {
+       "w": "$149{,}000$",
+       "r": "The next digit is 6, so round up.",
+       "m": 1
+      }
+     ],
+     "ans": "$149{,}000$ m³"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ]
+  },
+  {
+   "id": "s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $7 - 2(3x - 4) = 3 - 2x$.",
+     "sol": [
+      {
+       "w": "$7 - 6x + 8 = 3 - 2x$",
+       "r": "Expand.",
+       "m": 1
+      },
+      {
+       "w": "$15 - 6x = 3 - 2x$",
+       "r": "Combine like terms.",
+       "m": 1
+      },
+      {
+       "w": "$12 = 4x$",
+       "r": "Collect terms.",
+       "m": 1
+      }
+     ],
+     "ans": "$x = 3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Clear the fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $\\dfrac{3x + 1}{4} - \\dfrac{x}{6} = 2$.",
+     "sol": [
+      {
+       "w": "$3(3x + 1) - 2x = 24$",
+       "r": "Multiply every term by 12.",
+       "m": 1
+      },
+      {
+       "w": "$9x + 3 - 2x = 24$",
+       "r": "Expand.",
+       "m": 1
+      },
+      {
+       "w": "$7x + 3 = 24$",
+       "r": "Combine like terms.",
+       "m": 1
+      },
+      {
+       "w": "$7x = 21$",
+       "r": "Subtract 3.",
+       "m": 1
+      }
+     ],
+     "ans": "$x = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ]
+  },
+  {
+   "id": "s-f6",
+   "type": "frq",
+   "level": "Basic",
+   "title": "One step at a time",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve $-\\dfrac{x}{7} \\ge 3$, and state one integer that is a solution.",
+     "sol": [
+      {
+       "w": "$x \\le -21$",
+       "r": "Multiply by $-7$ and flip.",
+       "m": 1
+      },
+      {
+       "w": "$-21$ or any smaller integer",
+       "r": "$-21$ is included.",
+       "m": 1
+      }
+     ],
+     "ans": "$x \\le -21$, for example $x = -30$"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    6
+   ]
+  },
+  {
+   "id": "s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Brackets",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $4(x + 2) < 3x - 2(1 - x)$.",
+     "sol": [
+      {
+       "w": "$4x + 8 < 3x - 2 + 2x$",
+       "r": "Expand. $-2 \\times -x = +2x$.",
+       "m": 1
+      },
+      {
+       "w": "$4x + 8 < 5x - 2$",
+       "r": "Combine like terms.",
+       "m": 1
+      },
+      {
+       "w": "$10 < x$",
+       "r": "Collect terms.",
+       "m": 1
+      }
+     ],
+     "ans": "$x > 10$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    7
+   ]
+  },
+  {
+   "id": "s-f8",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Three forms",
+   "stem": "Here is the graph of a set.\n\n[[nl -5 7 | [-3,4)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the set as an inequality and as an interval.",
+     "sol": [
+      {
+       "w": "$-3 \\le x < 4$",
+       "r": "Closed circle at $-3$, open circle at 4.",
+       "m": 1
+      },
+      {
+       "w": "$[-3, 4)$",
+       "r": "Match the brackets to the circles.",
+       "m": 1
+      }
+     ],
+     "ans": "$-3 \\le x < 4$, or $[-3, 4)$"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    8
+   ]
+  },
+  {
+   "id": "s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve and graph",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $-5 < 1 - 3x \\le 13$. Show the solution on a number line.",
+     "sol": [
+      {
+       "w": "$-6 < -3x \\le 12$",
+       "r": "Subtract 1 from all three parts.",
+       "m": 1
+      },
+      {
+       "w": "$2 > x \\ge -4$",
+       "r": "Divide by $-3$ and flip both signs.",
+       "m": 1
+      },
+      {
+       "w": "$-4 \\le x < 2$",
+       "r": "Write it from smallest to largest.",
+       "m": 1
+      },
+      {
+       "w": "[[nl -7 5 | [-4,2)]]",
+       "r": "Closed circle at $-4$, open circle at 2.",
+       "m": 1
+      }
+     ],
+     "ans": "$[-4, 2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ]
+  },
+  {
+   "id": "s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve and decide",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $2x + 7 < 1$ or $4 - x \\le 9$.",
+     "sol": [
+      {
+       "w": "$x < -3$",
+       "r": "Subtract 7 and divide by 2.",
+       "m": 1
+      },
+      {
+       "w": "$x \\ge -5$",
+       "r": "Subtract 4, then multiply by $-1$ and flip.",
+       "m": 1
+      },
+      {
+       "w": "Together they cover the whole line.",
+       "r": "OR keeps everything shaded.",
+       "m": 1
+      }
+     ],
+     "ans": "All real numbers"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    10
+   ]
+  },
+  {
+   "id": "s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Isolate and split",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $\\dfrac{|2x - 5|}{3} + 1 = 4$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{|2x-5|}{3} = 3$",
+       "r": "Subtract 1.",
+       "m": 1
+      },
+      {
+       "w": "$|2x - 5| = 9$",
+       "r": "Multiply by 3.",
+       "m": 1
+      },
+      {
+       "w": "$2x - 5 = 9$ or $2x - 5 = -9$",
+       "r": "Write two cases.",
+       "m": 1
+      },
+      {
+       "w": "$x = 7$ or $x = -2$",
+       "r": "Solve each one.",
+       "m": 1
+      }
+     ],
+     "ans": "$x = 7$ or $x = -2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    11
+   ]
+  },
+  {
+   "id": "s-f12",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Solve and check",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $|3x - 2| = x - 6$.",
+     "sol": [
+      {
+       "w": "$3x - 2 = x - 6$ gives $x = -2$",
+       "r": "First case.",
+       "m": 1
+      },
+      {
+       "w": "$3x - 2 = -(x - 6)$ gives $x = 2$",
+       "r": "Second case.",
+       "m": 1
+      },
+      {
+       "w": "$x = -2$: $8 \\ne -8$",
+       "r": "Reject it.",
+       "m": 1
+      },
+      {
+       "w": "$x = 2$: $4 \\ne -4$",
+       "r": "Reject this one too.",
+       "m": 1
+      }
+     ],
+     "ans": "No solution"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    12
+   ]
+  },
+  {
+   "id": "s-f13",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Outside the boundary",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $2|x - 3| + 1 \\ge 9$. Give your answer as an interval.",
+     "sol": [
+      {
+       "w": "$|x - 3| \\ge 4$",
+       "r": "Subtract 1 and divide by 2.",
+       "m": 1
+      },
+      {
+       "w": "$x - 3 \\le -4$ or $x - 3 \\ge 4$",
+       "r": "At least 4 away means OR.",
+       "m": 1
+      },
+      {
+       "w": "$x \\le -1$ or $x \\ge 7$",
+       "r": "Add 3 in each.",
+       "m": 1
+      },
+      {
+       "w": "$(-\\infty, -1] \\cup [7, \\infty)$",
+       "r": "Both ends are included.",
+       "m": 1
+      }
+     ],
+     "ans": "$(-\\infty, -1] \\cup [7, \\infty)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    13
+   ]
+  },
+  {
+   "id": "s-f14",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Can a distance do that?",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $8 - 2|x + 6| \\ge 8$. Explain your answer.",
+     "sol": [
+      {
+       "w": "$-2|x + 6| \\ge 0$",
+       "r": "Subtract 8.",
+       "m": 1
+      },
+      {
+       "w": "$|x + 6| \\le 0$",
+       "r": "Divide by $-2$ and flip.",
+       "m": 1
+      },
+      {
+       "w": "A distance can't be below 0, so it must equal 0.",
+       "r": "Explain it.",
+       "m": 1
+      }
+     ],
+     "ans": "$x = -6$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    14
+   ]
+  },
+  {
+   "id": "s-f15",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Printing T-shirts",
+   "stem": "Shop A charges 600 baht to set up a design and 120 baht for each T-shirt. Shop B charges no set-up fee and 160 baht for each T-shirt.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an expression for the cost of $n$ shirts at each shop.",
+     "sol": [
+      {
+       "w": "$600 + 120n$",
+       "r": "Shop A: the set-up fee and the shirts.",
+       "m": 1
+      },
+      {
+       "w": "$160n$",
+       "r": "Shop B: the shirts only.",
+       "m": 1
+      }
+     ],
+     "ans": "A: $600 + 120n$ and B: $160n$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For how many shirts do the two shops charge the same?",
+     "sol": [
+      {
+       "w": "$600 + 120n = 160n$",
+       "r": "Set the costs equal.",
+       "m": 1
+      },
+      {
+       "w": "$600 = 40n$",
+       "r": "Subtract $120n$.",
+       "m": 1
+      }
+     ],
+     "ans": "$n = 15$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "A club has between 3,000 and 4,200 baht to spend, inclusive, and it chooses shop A. Write and solve a compound inequality for $n$.",
+     "sol": [
+      {
+       "w": "$3000 \\le 600 + 120n \\le 4200$",
+       "r": "The cost lies between the two amounts.",
+       "m": 1
+      },
+      {
+       "w": "$2400 \\le 120n \\le 3600$",
+       "r": "Subtract 600 from all three parts.",
+       "m": 1
+      },
+      {
+       "w": "$20 \\le n \\le 30$",
+       "r": "Divide by 120.",
+       "m": 1
+      }
+     ],
+     "ans": "From 20 to 30 shirts"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "A second club can spend at most 3,000 baht. Which shop lets it buy more shirts, and how many can it buy there?",
+     "sol": [
+      {
+       "w": "A: $n \\le 20$. B: $160n \\le 3000$, so $n \\le 18.75$, which means 18 shirts.",
+       "r": "The number of shirts must be whole.",
+       "m": 1
+      },
+      {
+       "w": "Shop A gives more shirts.",
+       "r": "Compare 20 with 18.",
+       "m": 1
+      }
+     ],
+     "ans": "Shop A, with 20 shirts"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "s-f16",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Holding a temperature",
+   "stem": "A fish tank should be at $26$ °C. The fish are safe when the temperature $T$ is no more than $2.5$ °C away from this.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an absolute value inequality for the safe temperatures.",
+     "sol": [
+      {
+       "w": "The center is 26 and the greatest distance is 2.5.",
+       "r": "\"No more than\" includes the ends.",
+       "m": 1
+      },
+      {
+       "w": "$|T - 26| \\le 2.5$",
+       "r": "Put them in place.",
+       "m": 1
+      }
+     ],
+     "ans": "$|T - 26| \\le 2.5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve it, and write the safe temperatures as an interval.",
+     "sol": [
+      {
+       "w": "$-2.5 \\le T - 26 \\le 2.5$",
+       "r": "Less than or equal means AND.",
+       "m": 1
+      },
+      {
+       "w": "$23.5 \\le T \\le 28.5$",
+       "r": "Add 26 to all three parts.",
+       "m": 1
+      }
+     ],
+     "ans": "$[23.5, 28.5]$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "An alarm sounds when the temperature is **not** safe. Write the temperatures that set it off, using interval notation.",
+     "sol": [
+      {
+       "w": "$T < 23.5$ or $T > 28.5$",
+       "r": "These are the two outer parts.",
+       "m": 1
+      },
+      {
+       "w": "The ends are safe, so they are left out.",
+       "r": "Use round brackets.",
+       "m": 1
+      }
+     ],
+     "ans": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "The heater fails when the tank is at $26$ °C, and the temperature falls by $0.4$ °C each hour. After how many hours does the alarm sound?",
+     "sol": [
+      {
+       "w": "$26 - 0.4h < 23.5$",
+       "r": "The temperature after $h$ hours is $26 - 0.4h$.",
+       "m": 1
+      },
+      {
+       "w": "$h > \\dfrac{2.5}{0.4}$",
+       "r": "Subtract 26, then divide by $-0.4$ and flip.",
+       "m": 1
+      }
+     ],
+     "ans": "Just after $6.25$ hours"
+    }
+   ],
+   "marks": 8,
+   "pages": [
+    8,
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "s-f17",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "One equation, three outcomes",
+   "stem": "The equation $|2x - 6| = x + k$ contains a constant, $k$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve the equation when $k = 0$, and check your answers.",
+     "sol": [
+      {
+       "w": "$2x - 6 = x$ gives $x = 6$",
+       "r": "First case.",
+       "m": 1
+      },
+      {
+       "w": "$2x - 6 = -x$ gives $x = 2$",
+       "r": "Second case.",
+       "m": 1
+      },
+      {
+       "w": "$x = 6$: $6 = 6$",
+       "r": "It works.",
+       "m": 1
+      },
+      {
+       "w": "$x = 2$: $2 = 2$",
+       "r": "It works too.",
+       "m": 1
+      }
+     ],
+     "ans": "$x = 6$ or $x = 2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the value of $k$ for which $x = 3$ is a solution.",
+     "sol": [
+      {
+       "w": "$|2(3) - 6| = 0$",
+       "r": "Substitute $x = 3$ on the left.",
+       "m": 1
+      },
+      {
+       "w": "$0 = 3 + k$",
+       "r": "Set it equal to the right side.",
+       "m": 1
+      }
+     ],
+     "ans": "$k = -3$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Show that the equation has no solution when $k = -5$.",
+     "sol": [
+      {
+       "w": "$2x - 6 = x - 5$ gives $x = 1$, and $2x - 6 = -(x - 5)$ gives $x = \\dfrac{11}{3}$.",
+       "r": "Solve both cases.",
+       "m": 1
+      },
+      {
+       "w": "At $x = 1$, the right side is $-4$.",
+       "r": "An absolute value can't be negative, so reject it.",
+       "m": 1
+      },
+      {
+       "w": "At $x = \\dfrac{11}{3}$, the right side is $-\\dfrac{4}{3}$.",
+       "r": "Reject it for the same reason.",
+       "m": 1
+      }
+     ],
+     "ans": "Both answers are extraneous, so there is no solution"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    4,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "s-f18",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A square garden",
+   "stem": "The side of a square garden is $s$ meters. Its area must be at least $50$ m² and at most $128$ m².",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "Write this as a compound inequality in terms of $s$.",
+     "sol": [
+      {
+       "w": "$50 \\le s^2 \\le 128$",
+       "r": "The area of a square is $s^2$.",
+       "m": 1
+      }
+     ],
+     "ans": "$50 \\le s^2 \\le 128$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the possible side lengths as an interval, using simplified roots.",
+     "sol": [
+      {
+       "w": "$\\sqrt{50} \\le s \\le \\sqrt{128}$",
+       "r": "A length is positive, so take positive square roots.",
+       "m": 1
+      },
+      {
+       "w": "$\\sqrt{50} = 5\\sqrt{2}$",
+       "r": "$50 = 25 \\times 2$",
+       "m": 1
+      },
+      {
+       "w": "$\\sqrt{128} = 8\\sqrt{2}$",
+       "r": "$128 = 64 \\times 2$",
+       "m": 1
+      }
+     ],
+     "ans": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find the exact difference in **perimeter** between the largest and smallest gardens.",
+     "sol": [
+      {
+       "w": "$4(8\\sqrt{2}) - 4(5\\sqrt{2})$",
+       "r": "The perimeter is $4s$.",
+       "m": 1
+      },
+      {
+       "w": "$32\\sqrt{2} - 20\\sqrt{2}$",
+       "r": "Combine like terms.",
+       "m": 1
+      }
+     ],
+     "ans": "$12\\sqrt{2}$ m"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "Which whole-number side lengths are allowed? Show how you know without a calculator.",
+     "sol": [
+      {
+       "w": "$s^2$ must be between 50 and 128.",
+       "r": "Compare squares, not decimals.",
+       "m": 1
+      },
+      {
+       "w": "$8^2 = 64$, $9^2 = 81$, $10^2 = 100$, $11^2 = 121$, but $7^2 = 49$ and $12^2 = 144$",
+       "r": "Test the squares near the ends.",
+       "m": 1
+      }
+     ],
+     "ans": "$8$, $9$, $10$ and $11$ meters"
+    }
+   ],
+   "marks": 8,
+   "pages": [
+    1,
+    2,
+    8,
+    9
+   ]
+  }
+ ]
+};

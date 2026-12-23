@@ -1,0 +1,243 @@
+@@mcq 1 | Common mistake
+What is the value of $6 - 2(-3)^2$?
+* $-12$ :: Square first to get 9, multiply by 2, then subtract from 6.
+- $24$ :: This squares 3 as $-9$. The brackets mean that $-3$ is squared, which gives $+9$.
+- $36$ :: This subtracts before multiplying. $6 - 2$ comes last, not first.
+- $-30$ :: This squares $2 \times (-3)$ as a whole. The exponent belongs to the bracket only.
+>> $6 - 2(9)$ || Exponent first.
+>> $6 - 18 = -12$ || Multiply, then subtract.
+@@mcq 2,3 | Conclusion
+Which number is the largest?
+* $\sqrt{90}$ :: 90 is between 81 and 100, so its root is between 9 and 10.
+- $8.9 \times 10^0$ :: $10^0 = 1$, so this is 8.9, which is less than 9.
+- $\sqrt[3]{125}$ :: This is 5.
+- $9.9 \times 10^{-1}$ :: This is 0.99. A negative exponent makes the number smaller.
+>> $\sqrt{90} > \sqrt{81} = 9$ || Every other number is less than 9.
+@@mcq 4 | Key idea
+For which value of $k$ does $kx + 3 = 4x - 1$ have no solution?
+* $k = 4$ :: The $x$-terms cancel and leave $3 = -1$, which is false.
+- $k = 0$ :: This gives $3 = 4x - 1$, which has the solution $x = 1$.
+- $k = -4$ :: This gives $-4x + 3 = 4x - 1$, which has the solution $x = \frac{1}{2}$.
+- $k = 3$ :: This gives $3x + 3 = 4x - 1$, which has the solution $x = 4$.
+>> $4x + 3 = 4x - 1$ leaves $3 = -1$ || The lines are parallel.
+@@mcq 5 | First step
+What is the best first step for solving $\dfrac{x - 1}{4} = \dfrac{x}{6} + 1$?
+* Multiply every term by 12 :: 12 is the lowest common denominator, and this clears both fractions.
+- Cross multiply to get $6(x - 1) = 4x + 1$ :: The right side has two terms, so it isn't a proportion.
+- Subtract 1 from both tops :: The 1 on the right is a separate term, not part of a top.
+- Multiply every term by 10 :: 4 and 6 don't both divide into 10.
+>> $3(x - 1) = 2x + 12$ || Multiply every term by 12.
+>> $x = 15$ || Then solve.
+@@mcq 6,7 | Common mistake
+Which step contains the mistake?
+
+$8 - 3x > 20$
+
+Step 1: $-3x > 12$
+
+Step 2: $x > -4$
+* Step 2, because the sign should flip :: Dividing by $-3$ reverses the order, so $x < -4$.
+- Step 1, because 8 should be added :: Subtracting 8 from both sides is correct.
+- Step 2, because $12 \div (-3)$ is 4 :: A positive divided by a negative is negative.
+- There is no mistake :: Test $x = 0$: $8 > 20$ is false, but 0 is in the final answer.
+>> $x < -4$ || Divide by $-3$ and flip.
+@@mcq 8,9 | Key idea
+Which compound inequality matches $[-5, 2)$?
+* $x \ge -5$ and $x < 2$ :: One interval is an overlap, which means AND. The square bracket includes $-5$.
+- $x \ge -5$ or $x < 2$ :: OR would cover the whole number line.
+- $x > -5$ and $x \le 2$ :: The endpoints are the wrong way round.
+- $x \le -5$ or $x > 2$ :: This is the part outside.
+>> $-5 \le x < 2$ || Written as one line.
+@@mcq 10 | Conclusion
+Two conditions are $x > a$ and $x < b$, and together they have no solution. What must be true?
+* $a \ge b$ :: Then no number is above $a$ and below $b$ at once.
+- $a < b$ :: Then every number between $a$ and $b$ works.
+- $a = b$ only :: This gives no solution, but so does any $a$ greater than $b$.
+- $a$ and $b$ are both negative :: Their signs don't matter. Only their order does.
+>> There is an overlap only when $a < b$. || So no overlap means $a \ge b$.
+@@mcq 11 | Definition
+On a number line, the solutions of $|x + 6| = 2$ are the points that are
+* 2 units from $-6$ :: $|x + 6| = |x - (-6)|$, so the center is $-6$.
+- 2 units from 6 :: That would be $|x - 6| = 2$.
+- 6 units from 2 :: The center and the distance are swapped.
+- 6 units from $-2$ :: The number inside gives the center, not the distance.
+>> $x = -4$ or $x = -8$ || Go 2 each way from $-6$.
+@@mcq 12 | First step
+You solve $|x + 1| = 4x - 2$ and get two possible answers. What must you do next?
+* Substitute both into the original equation :: The right side could be negative for one of them, which would make it extraneous.
+- Reject the smaller one :: Size doesn't decide. The check does.
+- Reject any negative one :: A negative $x$ can be a solution. What can't be negative is the right side.
+- Write both as the solution :: One of them may not solve the original equation.
+>> $x = 1$: $2 = 2$. $x = \frac{1}{5}$: $\frac{6}{5} \ne -\frac{6}{5}$. || Only $x = 1$ works.
+@@mcq 13,14 | Key idea
+Which inequality has exactly the solutions $-2 < x < 8$?
+* $|x - 3| < 5$ :: The center is 3 and both ends are 5 away.
+- $|x - 3| > 5$ :: This gives the two outer pieces.
+- $|x - 5| < 3$ :: The center and the distance are swapped. This gives $2 < x < 8$.
+- $|x + 3| < 5$ :: This is centered at $-3$, so it gives $-8 < x < 2$.
+>> Center: $\frac{-2 + 8}{2} = 3$. Distance: $8 - 3 = 5$. || The part between means "less than".
+@@frq 1 | On-level | Fractions
+(a) [3] Evaluate $\dfrac{7}{8} - \dfrac{2}{3} \times \left(\dfrac{1}{2}\right)^2$. Give a simplified fraction.
+>> $\dfrac{7}{8} - \dfrac{2}{3} \times \dfrac{1}{4}$ || Exponent first. || 1
+>> $\dfrac{7}{8} - \dfrac{1}{6}$ || Then multiply. || 1
+>> $\dfrac{21}{24} - \dfrac{4}{24}$ || Use the common denominator 24. || 1
+= $\dfrac{17}{24}$
+@@frq 2 | On-level | Roots
+(a) [3] Simplify $\sqrt{27} + 2\sqrt{48}$.
+>> $3\sqrt{3}$ || $27 = 9 \times 3$ || 1
+>> $2 \times 4\sqrt{3} = 8\sqrt{3}$ || $48 = 16 \times 3$ || 1
+>> $(3 + 8)\sqrt{3}$ || Combine like terms. || 1
+= $11\sqrt{3}$
+@@frq 3 | On-level | Water in a reservoir
+A reservoir holds $4.5 \times 10^{7}$ m³ of water. A city uses $1.5 \times 10^{5}$ m³ each day.
+(a) [2] For how many days would the full reservoir last? Give an ordinary number.
+>> $\dfrac{4.5 \times 10^7}{1.5 \times 10^5} = 3 \times 10^2$ || Divide the front numbers and subtract the exponents. || 1
+>> $300$ || Write it as an ordinary number. || 1
+= $300$ days
+(b) [1] The city actually uses $148{,}620$ m³ each day. Round this to 3 significant figures.
+>> $149{,}000$ || The next digit is 6, so round up. || 1
+= $149{,}000$ m³
+@@frq 4 | On-level | Solve
+(a) [3] Solve $7 - 2(3x - 4) = 3 - 2x$.
+>> $7 - 6x + 8 = 3 - 2x$ || Expand. || 1
+>> $15 - 6x = 3 - 2x$ || Combine like terms. || 1
+>> $12 = 4x$ || Collect terms. || 1
+= $x = 3$
+@@frq 5 | On-level | Clear the fractions
+(a) [4] Solve $\dfrac{3x + 1}{4} - \dfrac{x}{6} = 2$.
+>> $3(3x + 1) - 2x = 24$ || Multiply every term by 12. || 1
+>> $9x + 3 - 2x = 24$ || Expand. || 1
+>> $7x + 3 = 24$ || Combine like terms. || 1
+>> $7x = 21$ || Subtract 3. || 1
+= $x = 3$
+@@frq 6 | Basic | One step at a time
+(a) [2] Solve $-\dfrac{x}{7} \ge 3$, and state one integer that is a solution.
+>> $x \le -21$ || Multiply by $-7$ and flip. || 1
+>> $-21$ or any smaller integer || $-21$ is included. || 1
+= $x \le -21$, for example $x = -30$
+@@frq 7 | On-level | Brackets
+(a) [3] Solve $4(x + 2) < 3x - 2(1 - x)$.
+>> $4x + 8 < 3x - 2 + 2x$ || Expand. $-2 \times -x = +2x$. || 1
+>> $4x + 8 < 5x - 2$ || Combine like terms. || 1
+>> $10 < x$ || Collect terms. || 1
+= $x > 10$
+@@frq 8 | Basic | Three forms
+Here is the graph of a set.
+
+[[nl -5 7 | [-3,4)]]
+(a) [2] Write the set as an inequality and as an interval.
+>> $-3 \le x < 4$ || Closed circle at $-3$, open circle at 4. || 1
+>> $[-3, 4)$ || Match the brackets to the circles. || 1
+= $-3 \le x < 4$, or $[-3, 4)$
+@@frq 9 | On-level | Solve and graph
+(a) [4] Solve $-5 < 1 - 3x \le 13$. Show the solution on a number line.
+>> $-6 < -3x \le 12$ || Subtract 1 from all three parts. || 1
+>> $2 > x \ge -4$ || Divide by $-3$ and flip both signs. || 1
+>> $-4 \le x < 2$ || Write it from smallest to largest. || 1
+>> [[nl -7 5 | [-4,2)]] || Closed circle at $-4$, open circle at 2. || 1
+= $[-4, 2)$
+@@frq 10 | On-level | Solve and decide
+(a) [3] Solve $2x + 7 < 1$ or $4 - x \le 9$.
+>> $x < -3$ || Subtract 7 and divide by 2. || 1
+>> $x \ge -5$ || Subtract 4, then multiply by $-1$ and flip. || 1
+>> Together they cover the whole line. || OR keeps everything shaded. || 1
+= All real numbers
+@@frq 11 | On-level | Isolate and split
+(a) [4] Solve $\dfrac{|2x - 5|}{3} + 1 = 4$.
+>> $\dfrac{|2x-5|}{3} = 3$ || Subtract 1. || 1
+>> $|2x - 5| = 9$ || Multiply by 3. || 1
+>> $2x - 5 = 9$ or $2x - 5 = -9$ || Write two cases. || 1
+>> $x = 7$ or $x = -2$ || Solve each one. || 1
+= $x = 7$ or $x = -2$
+@@frq 12 | Advanced | Solve and check
+(a) [4] Solve $|3x - 2| = x - 6$.
+>> $3x - 2 = x - 6$ gives $x = -2$ || First case. || 1
+>> $3x - 2 = -(x - 6)$ gives $x = 2$ || Second case. || 1
+>> $x = -2$: $8 \ne -8$ || Reject it. || 1
+>> $x = 2$: $4 \ne -4$ || Reject this one too. || 1
+= No solution
+@@frq 13 | On-level | Outside the boundary
+(a) [4] Solve $2|x - 3| + 1 \ge 9$. Give your answer as an interval.
+>> $|x - 3| \ge 4$ || Subtract 1 and divide by 2. || 1
+>> $x - 3 \le -4$ or $x - 3 \ge 4$ || At least 4 away means OR. || 1
+>> $x \le -1$ or $x \ge 7$ || Add 3 in each. || 1
+>> $(-\infty, -1] \cup [7, \infty)$ || Both ends are included. || 1
+= $(-\infty, -1] \cup [7, \infty)$
+@@frq 14 | On-level | Can a distance do that?
+(a) [3] Solve $8 - 2|x + 6| \ge 8$. Explain your answer.
+>> $-2|x + 6| \ge 0$ || Subtract 8. || 1
+>> $|x + 6| \le 0$ || Divide by $-2$ and flip. || 1
+>> A distance can't be below 0, so it must equal 0. || Explain it. || 1
+= $x = -6$
+@@frq 5,7,9 | Multistage | Printing T-shirts
+Shop A charges 600 baht to set up a design and 120 baht for each T-shirt. Shop B charges no set-up fee and 160 baht for each T-shirt.
+(a) [2] Write an expression for the cost of $n$ shirts at each shop.
+>> $600 + 120n$ || Shop A: the set-up fee and the shirts. || 1
+>> $160n$ || Shop B: the shirts only. || 1
+= A: $600 + 120n$ and B: $160n$
+(b) [2] For how many shirts do the two shops charge the same?
+>> $600 + 120n = 160n$ || Set the costs equal. || 1
+>> $600 = 40n$ || Subtract $120n$. || 1
+= $n = 15$
+(c) [3] A club has between 3,000 and 4,200 baht to spend, inclusive, and it chooses shop A. Write and solve a compound inequality for $n$.
+>> $3000 \le 600 + 120n \le 4200$ || The cost lies between the two amounts. || 1
+>> $2400 \le 120n \le 3600$ || Subtract 600 from all three parts. || 1
+>> $20 \le n \le 30$ || Divide by 120. || 1
+= From 20 to 30 shirts
+(d) [2] A second club can spend at most 3,000 baht. Which shop lets it buy more shirts, and how many can it buy there?
+>> A: $n \le 20$. B: $160n \le 3000$, so $n \le 18.75$, which means 18 shirts. || The number of shirts must be whole. || 1
+>> Shop A gives more shirts. || Compare 20 with 18. || 1
+= Shop A, with 20 shirts
+@@frq 8,9,11,13 | Multistage | Holding a temperature
+A fish tank should be at $26$ °C. The fish are safe when the temperature $T$ is no more than $2.5$ °C away from this.
+(a) [2] Write an absolute value inequality for the safe temperatures.
+>> The center is 26 and the greatest distance is 2.5. || "No more than" includes the ends. || 1
+>> $|T - 26| \le 2.5$ || Put them in place. || 1
+= $|T - 26| \le 2.5$
+(b) [2] Solve it, and write the safe temperatures as an interval.
+>> $-2.5 \le T - 26 \le 2.5$ || Less than or equal means AND. || 1
+>> $23.5 \le T \le 28.5$ || Add 26 to all three parts. || 1
+= $[23.5, 28.5]$
+(c) [2] An alarm sounds when the temperature is **not** safe. Write the temperatures that set it off, using interval notation.
+>> $T < 23.5$ or $T > 28.5$ || These are the two outer parts. || 1
+>> The ends are safe, so they are left out. || Use round brackets. || 1
+= $(-\infty, 23.5) \cup (28.5, \infty)$
+(d) [2] The heater fails when the tank is at $26$ °C, and the temperature falls by $0.4$ °C each hour. After how many hours does the alarm sound?
+>> $26 - 0.4h < 23.5$ || The temperature after $h$ hours is $26 - 0.4h$. || 1
+>> $h > \dfrac{2.5}{0.4}$ || Subtract 26, then divide by $-0.4$ and flip. || 1
+= Just after $6.25$ hours
+@@frq 4,11,12 | Multistage | One equation, three outcomes
+The equation $|2x - 6| = x + k$ contains a constant, $k$.
+(a) [4] Solve the equation when $k = 0$, and check your answers.
+>> $2x - 6 = x$ gives $x = 6$ || First case. || 1
+>> $2x - 6 = -x$ gives $x = 2$ || Second case. || 1
+>> $x = 6$: $6 = 6$ || It works. || 1
+>> $x = 2$: $2 = 2$ || It works too. || 1
+= $x = 6$ or $x = 2$
+(b) [2] Find the value of $k$ for which $x = 3$ is a solution.
+>> $|2(3) - 6| = 0$ || Substitute $x = 3$ on the left. || 1
+>> $0 = 3 + k$ || Set it equal to the right side. || 1
+= $k = -3$
+(c) [3] Show that the equation has no solution when $k = -5$.
+>> $2x - 6 = x - 5$ gives $x = 1$, and $2x - 6 = -(x - 5)$ gives $x = \dfrac{11}{3}$. || Solve both cases. || 1
+>> At $x = 1$, the right side is $-4$. || An absolute value can't be negative, so reject it. || 1
+>> At $x = \dfrac{11}{3}$, the right side is $-\dfrac{4}{3}$. || Reject it for the same reason. || 1
+= Both answers are extraneous, so there is no solution
+@@frq 1,2,8,9 | Multistage | A square garden
+The side of a square garden is $s$ meters. Its area must be at least $50$ m² and at most $128$ m².
+(a) [1] Write this as a compound inequality in terms of $s$.
+>> $50 \le s^2 \le 128$ || The area of a square is $s^2$. || 1
+= $50 \le s^2 \le 128$
+(b) [3] Find the possible side lengths as an interval, using simplified roots.
+>> $\sqrt{50} \le s \le \sqrt{128}$ || A length is positive, so take positive square roots. || 1
+>> $\sqrt{50} = 5\sqrt{2}$ || $50 = 25 \times 2$ || 1
+>> $\sqrt{128} = 8\sqrt{2}$ || $128 = 64 \times 2$ || 1
+= $[5\sqrt{2},\ 8\sqrt{2}]$
+(c) [2] Find the exact difference in **perimeter** between the largest and smallest gardens.
+>> $4(8\sqrt{2}) - 4(5\sqrt{2})$ || The perimeter is $4s$. || 1
+>> $32\sqrt{2} - 20\sqrt{2}$ || Combine like terms. || 1
+= $12\sqrt{2}$ m
+(d) [2] Which whole-number side lengths are allowed? Show how you know without a calculator.
+>> $s^2$ must be between 50 and 128. || Compare squares, not decimals. || 1
+>> $8^2 = 64$, $9^2 = 81$, $10^2 = 100$, $11^2 = 121$, but $7^2 = 49$ and $12^2 = 144$ || Test the squares near the ends. || 1
+= $8$, $9$, $10$ and $11$ meters
