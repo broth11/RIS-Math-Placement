@@ -1,6 +1,6 @@
 # How to edit the content
 
-Each unit has a folder: `unit1/` and `unit2/` are Math 9 Accelerated, and `m10a-unit1/` to `m10a-unit3/` are Math 10 Accelerated. Edit its `pages.txt` (lessons and skill practice) or `set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds the files in `docs/data/`, and stops if a question breaks a rule. In the "pages it uses" field, a plain number is a page of the same unit and `u1.4` is page 4 of Unit 1. To add a unit, make its folder, add it to `UNITS` in `tools/build.py`, add its data file to `docs/index.html`, and list it under a class in `COURSES` in `docs/js/app.js`.
+Each unit has a folder: `unit1/` and `unit2/` are Math 9 Accelerated, `m10a-unit1/` to `m10a-unit3/` are Math 10 Accelerated, and `m9r-unit1/` to `m9r-unit6/` are Math 9 Regular. The Regular units keep the skill numbers of the course's skill list, but its Unit 2 is split into Units 2 and 3 here to match the unit tests. Edit its `pages.txt` (lessons and skill practice) or `set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds the files in `docs/data/`, and stops if a question breaks a rule. In the "pages it uses" field, a plain number is a page of the same unit and `u1.4` is page 4 of Unit 1. To add a unit, make its folder, add it to `UNITS` in `tools/build.py`, add its data file to `docs/index.html`, and list it under a class in `COURSES` in `docs/js/app.js`.
 
 A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the questions directly.
 
@@ -15,6 +15,7 @@ A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the q
 | `= answer` | The final answer |
 | `?? expression` | An answer check. It must be true in Python, and `tools/check_m10a.py` runs it. Students never see it. |
 | `[[plot -4 5 -8 6 \| 1,-1,-6 \| @ -2,0 3,0]]` | A graph: the window, then a polynomial's coefficients from the highest power, then labeled points. A second polynomial is dashed. `box left right height` and `tri x,y x,y x,y` add a shaded shape. |
+| `[[plot -8 8 -6 6 \| grid \| line 2,-1 \| dash 1,3]]` | More items for a graph: `grid`; `line m,b` and `dash m,b`; vertical lines `vl c` and `vd c` (dashed); `abs a,h,k`; `par x;y;t0 t1` (a curve in `t`); `seg x,y x,y oc` (ends open or closed); `name x,y text`; `half m,b >=` and `halfx c <` (shaded half-planes). |
 | `[[venn T C \| 16 \| 11 \| 15 \| 8]]` | A Venn diagram: names, first only, both, second only, neither |
 | `[[tree B 5/9 > B 4/8, G 4/8 \| G 4/9 > B 5/8, G 3/8]]` | A tree diagram with two stages |
 | `[[normal 150 12 \| 160 oo]]` | A normal curve: mean and standard deviation, then the shaded interval |

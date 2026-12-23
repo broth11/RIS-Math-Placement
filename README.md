@@ -4,6 +4,7 @@ Practice for students preparing for an RIS math placement test. Students pick th
 
 | Class to enter | Units so far | What each skill has |
 |---|---|---|
+| Math 10 Regular | Math 9 Regular, Semester 1 (Units 1 to 6) | Practice only |
 | Math 10 Accelerated | Math 9 Accelerated, Units 1 and 2 | A lesson, then practice |
 | IB MAA HL | Math 10 Accelerated, Semester 1 (Units 1 to 3) | Practice only |
 | IB MAI HL | The skills in those three units that its placement test or the course itself uses, including all the probability distributions | Practice only |
@@ -16,7 +17,7 @@ Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 - **To change a lesson or a question,** edit the text files in the unit's folder in `content/`, then run `python3 tools/build.py`. The format is explained in [content/README.md](content/README.md).
 - **To write a worked solution,** follow [content/SOLUTIONS.md](content/SOLUTIONS.md): the formula, the substitution, each line of algebra, and every method a student might reasonably use, set out like an IB markscheme. The build stops on a solution that is too thin or whose method and answer codes do not add up to the marks.
 - **To check the working by computer,** run `python3 tools/check_steps.py` with the unit's folder name, such as `unit2`. It tests each equals sign and lists the lines to read by eye.
-- **To check answers by computer,** run `python3 tools/check_answers.py` and `python3 tools/check_unit2.py` (Math 9 Accelerated Units 1 and 2), and `python3 tools/check_m10a.py` (Math 10 Accelerated). They need sympy, and the last one also needs scipy.
+- **To check answers by computer,** run `python3 tools/check_answers.py` and `python3 tools/check_unit2.py` (Math 9 Accelerated Units 1 and 2), and `python3 tools/check_m10a.py` (Math 10 Accelerated and Math 9 Regular). They need sympy, and the last one also needs scipy.
 - **The Desmos key** is in `docs/js/config.js`. Lessons still work without it, but the graphs show a message.
 - **Animations** are single pages in `docs/animations/`, each with a storyboard. Add `?theme=dark` or `?theme=light`.
 - **Student data:** progress stays in the student's own browser. Nothing is sent anywhere.

@@ -1,0 +1,761 @@
+@@page 1 | Polynomial vocabulary | 3.01, 3.02, 3.03, 3.04 | | Polynomial operations | NC
+Name a polynomial by its degree and number of terms, and write it in standard form.
+@@mcq Definition
+What is the degree of $5x^3y^2$?
+* $5$ :: Add the exponents of the variables: $3 + 2$.
+- $3$ :: This is the exponent of $x$ only.
+- $6$ :: Add the exponents. Do not multiply them.
+- $10$ :: The coefficient, $5$, does not affect the degree.
+>> Exponents: $3$ on $x$ and $2$ on $y$ || The degree of a monomial is the sum of the exponents of its variables.
+>> $3 + 2 = 5$ || The coefficient is not used.
+@@mcq Common mistake
+A student says that the leading coefficient of $4x - 7x^3 + 2$ is $4$. What is it?
+* $-7$ :: The leading term has the greatest exponent, $-7x^3$.
+- $4$ :: This is the coefficient of the first term as written, but the polynomial is not in standard form.
+- $3$ :: This is the degree.
+- $7$ :: The minus sign belongs to the coefficient.
+>> $-7x^3 + 4x + 2$ || Write it in standard form, from the greatest exponent to the least.
+>> Leading coefficient $-7$ || It is the number in the first term, with its sign.
+@@mcq Key idea
+Which expression is a polynomial?
+* $\dfrac{1}{2}x^4 - 3x$ :: Every exponent is a whole number. A fraction as a coefficient is allowed.
+- $x^{-2} + 5$ :: A negative exponent is not allowed.
+- $\dfrac{3}{x} + 1$ :: The variable is in the denominator, which is the same as $3x^{-1}$.
+- $\sqrt{x} - 4$ :: A root is the exponent $\tfrac12$, which is not a whole number.
+>> Exponents must be $0$, $1$, $2$, $3, \ldots$ || Check every power of the variable.
+>> $\dfrac{1}{2}x^4 - 3x$ has the exponents $4$ and $1$ || Both are whole numbers.
+@@frq Basic | Name it
+(a) [3] Write $6x - x^4 + 9$ in standard form. State its degree and its leading coefficient.
+>> $-x^4 + 6x + 9$ || Put the terms in order, from the greatest exponent to the least. || A1
+>> Degree $4$ || Read the greatest exponent. || A1
+>> Leading coefficient $-1$ || $-x^4$ means $-1 \cdot x^4$. || A1
+= $-x^4 + 6x + 9$, degree $4$, leading coefficient $-1$
+?? Poly(6*x-x**4+9,x).degree()==4 and Poly(6*x-x**4+9,x).LC()==-1
+(b) [3] Classify $8x^2$, $\; 3x - 5$ and $x^3 + x - 1$ by the number of terms.
+>> $8x^2$: monomial || One term. || A1
+>> $3x - 5$: binomial || Two terms. || A1
+>> $x^3 + x - 1$: trinomial || Three terms. || A1
+= Monomial, binomial, trinomial
+?? len(Add.make_args(x**3+x-1))==3
+@@frq On-level | Degree and terms
+(a) [4] For each polynomial, give the degree and the name by number of terms: $\; 12$, $\; 7x^5 - x^2$, $\; 2 + 9x^2 - 4x$, $\; 3x^2y - 6xy^3$.
+>> $12$: degree $0$, monomial || A constant other than $0$ has degree $0$, because $12 = 12x^0$. || A1
+>> $7x^5 - x^2$: degree $5$, binomial || The degree is the greatest exponent. || A1
+>> $2 + 9x^2 - 4x$: degree $2$, trinomial || The order of the terms does not matter. || A1
+>> $3x^2y - 6xy^3$: degree $4$, binomial || The terms have degrees $2 + 1 = 3$ and $1 + 3 = 4$. Take the greater one. || A1
+= $0$, monomial; $5$, binomial; $2$, trinomial; $4$, binomial
+?? Poly(3*x**2*y-6*x*y**3,x,y).total_degree()==4
+(b) [2] Write a trinomial of degree $3$ with leading coefficient $-2$ and constant term $7$.
+>> It starts with $-2x^3$ and ends with $+7$ || The leading term gives the degree and the leading coefficient. || M1
+>> $-2x^3 + x + 7$ || Add one more term with the exponent $1$ or $2$. Other answers are possible. || A1
+= For example $-2x^3 + x + 7$
+?? Poly(-2*x**3+x+7,x).LC()==-2
+@@frq Advanced | Degrees that change
+Let $P = (k - 3)x^4 + 5x^2 - 2x + 1$.
+(a) [2] For which value of $k$ does $P$ have degree $2$?
+>> $k - 3 = 0$ || The $x^4$ term must disappear. || M1
+>> $k = 3$ || Then $P = 5x^2 - 2x + 1$. || A1
+= $k = 3$
+?? Poly(((k-3)*x**4+5*x**2-2*x+1).subs(k,3),x).degree()==2
+(b) [2] For which value of $k$ is the leading coefficient $-8$?
+>> $k - 3 = -8$ || When $k \ne 3$ the leading coefficient is $k - 3$. || M1
+>> $k = -5$ || Add $3$ to both sides. || A1
+= $k = -5$
+?? -5-3==-8
+(c) [2] A student says that adding two polynomials of degree $3$ always gives a polynomial of degree $3$. Give an example that shows that this is false.
+>> $(x^3 + 2x) + (-x^3 + 5)$ || Choose leading terms that are opposites. || M1
+>> $= 2x + 5$, which has degree $1$ || The $x^3$ terms cancel. || A1
+= For example $(x^3 + 2x) + (-x^3 + 5) = 2x + 5$
+?? expand(x**3+2*x-x**3+5)==2*x+5
+
+@@page 2 | Adding and subtracting polynomials | 3.05 | 1 | Polynomial operations | NC
+Combine like terms, and change every sign when you subtract.
+@@mcq Definition
+Which are like terms?
+* $4x^2y$ and $-x^2y$ :: They have the same variables with the same exponents.
+- $4x^2y$ and $4xy^2$ :: The exponents are on different variables.
+- $3x$ and $3x^2$ :: The exponents are different.
+- $5x$ and $5y$ :: The variables are different.
+>> $4x^2y - x^2y = 3x^2y$ || Like terms can be combined by adding the coefficients.
+>> The variable part does not change || Only the number in front changes.
+@@mcq Common mistake
+A student writes $(5x^2 - 3x) - (2x^2 - 4x) = 3x^2 - 7x$. What is wrong?
+* $-(-4x)$ is $+4x$ :: The minus sign changes both signs in the second bracket.
+- $5x^2 - 2x^2$ is $3$ :: The $x^2$ stays, so $3x^2$ is right.
+- They should have added the brackets :: The question is a subtraction.
+- Nothing is wrong :: Try $x = 1$: the left side is $2 - (-2) = 4$, but $3 - 7 = -4$.
+>> $5x^2 - 3x - 2x^2 + 4x$ || Change every sign in the second bracket.
+>> $3x^2 + x$ || Combine like terms.
+?? expand((5*x**2-3*x)-(2*x**2-4*x))==3*x**2+x
+@@mcq First step
+What is the first step to simplify $(3a + 2b) - 2(a - 5b)$?
+* Write $3a + 2b - 2a + 10b$ :: Multiply both terms in the second bracket by $-2$.
+- Write $3a + 2b - 2a - 5b$ :: The $-2$ must multiply $-5b$ too.
+- Write $3a + 2b - 2a - 10b$ :: $-2 \times (-5b) = +10b$.
+- Write $a(a - 5b)$ :: The $-2$ belongs to the second bracket.
+>> $3a + 2b - 2a + 10b$ || Expand with $-2$.
+>> $a + 12b$ || Combine the $a$-terms and the $b$-terms.
+?? expand(3*x+2*y-2*(x-5*y))==x+12*y
+@@frq Basic | Combine like terms
+Simplify. Write each answer in standard form.
+(a) [2] $(3x^2 + 5x - 8) + (x^2 - 9x + 2)$
+>> $3x^2 + x^2 + 5x - 9x - 8 + 2$ || Group the like terms. || M1
+>> $4x^2 - 4x - 6$ || Add the coefficients in each group. || A1
+= $4x^2 - 4x - 6$
+?? expand((3*x**2+5*x-8)+(x**2-9*x+2))==4*x**2-4*x-6
+(b) [2] $(6y^2 - y + 4) - (2y^2 + 3y - 1)$
+>> $6y^2 - y + 4 - 2y^2 - 3y + 1$ || Change every sign in the second bracket. || M1
+>> $4y^2 - 4y + 5$ || Combine like terms. || A1
+= $4y^2 - 4y + 5$
+?? expand((6*y**2-y+4)-(2*y**2+3*y-1))==4*y**2-4*y+5
+@@frq On-level | Three brackets
+Simplify.
+(a) [3] $(2x^3 - 5x) + (4x^2 + x - 6) - (x^3 - 4x^2 + 3)$
+>> $2x^3 - 5x + 4x^2 + x - 6 - x^3 + 4x^2 - 3$ || Remove the brackets. Change the signs in the last one only. || M1
+>> $(2x^3 - x^3) + (4x^2 + 4x^2) + (-5x + x) + (-6 - 3)$ || Group the like terms. || M1
+>> $x^3 + 8x^2 - 4x - 9$ || Combine each group. || A1
+= $x^3 + 8x^2 - 4x - 9$
+?? expand((2*x**3-5*x)+(4*x**2+x-6)-(x**3-4*x**2+3))==x**3+8*x**2-4*x-9
+(b) [2] $7m - 4(2m - 3n) + 5n$
+>> $7m - 8m + 12n + 5n$ || Multiply both terms in the bracket by $-4$. || M1
+>> $-m + 17n$ || Combine like terms. || A1
+= $-m + 17n$
+?? expand(7*x-4*(2*x-3*y)+5*y)==17*y-x
+@@frq Advanced | A missing polynomial
+(a) [3] What must be added to $3x^2 - 7x + 4$ to get $x^2 + 2x - 5$?
+>> $(x^2 + 2x - 5) - (3x^2 - 7x + 4)$ || Subtract what you have from the total. || M1
+>> $x^2 + 2x - 5 - 3x^2 + 7x - 4$ || Change every sign in the second bracket. || M1
+>> $-2x^2 + 9x - 9$ || Combine like terms. || A1
+= $-2x^2 + 9x - 9$
+?? expand((3*x**2-7*x+4)+(-2*x**2+9*x-9))==x**2+2*x-5
+(b) [3] A triangle has the perimeter $9x^2 + x - 2$. Two sides are $4x^2 - 3$ and $2x^2 + 5x$. Find the third side.
+>> $(4x^2 - 3) + (2x^2 + 5x) = 6x^2 + 5x - 3$ || Add the two known sides. || M1
+>> $9x^2 + x - 2 - (6x^2 + 5x - 3)$ || Subtract from the perimeter. || M1
+>> $3x^2 - 4x + 1$ || Combine like terms. $-(-3) = +3$. || A1
+= $3x^2 - 4x + 1$
+?? expand(9*x**2+x-2-(4*x**2-3)-(2*x**2+5*x))==3*x**2-4*x+1
+(c) [2] Find $k$ if $(5x + 2) - (kx - 6) = 8x + 8$.
+>> $5x - kx = 8x$ || Compare the $x$-terms. The constants already match: $2 + 6 = 8$. || M1
+>> $5 - k = 8$, so $k = -3$ || Compare the coefficients of $x$. || A1
+= $k = -3$
+?? expand((5*x+2)-(-3*x-6))==8*x+8
+
+@@page 3 | Multiplying polynomials | 3.06, 3.09 | 2 | Polynomial operations | NC
+Multiply every term of one polynomial by every term of the other.
+@@mcq Key idea
+What is $4x^3 \cdot 5x^2$?
+* $20x^5$ :: Multiply the coefficients and add the exponents.
+- $20x^6$ :: Exponents are added when powers with the same base are multiplied.
+- $9x^5$ :: The coefficients are multiplied, not added.
+- $9x^6$ :: Multiply the coefficients and add the exponents.
+>> $4 \cdot 5 = 20$ || Multiply the coefficients.
+>> $x^3 \cdot x^2 = x^{3 + 2} = x^5$ || Add the exponents.
+>> $20x^5$ || Put the two parts together.
+@@mcq First step
+How many products do you write when you expand $(x + 3)(x^2 - 5x + 2)$?
+* $6$ :: Each of the $2$ terms multiplies each of the $3$ terms.
+- $5$ :: Multiply the numbers of terms. Do not add them.
+- $3$ :: The $3$ in the first bracket must be used as well as the $x$.
+- $2$ :: Every term in the second bracket is multiplied.
+>> $2 \times 3 = 6$ || Multiply the number of terms in the first bracket by the number in the second.
+>> $x^3 - 5x^2 + 2x + 3x^2 - 15x + 6$ || Count them: there are $6$ products.
+>> $x^3 - 2x^2 - 13x + 6$ || Then combine like terms.
+?? expand((x+3)*(x**2-5*x+2))==x**3-2*x**2-13*x+6
+@@mcq Common mistake
+A student expands $(x + 6)(x - 2)$ as $x^2 - 12$. What is missing?
+* The middle terms, $-2x + 6x$ :: The outer and inner products give $+4x$.
+- The constant should be $+12$ :: $6 \times (-2) = -12$ is right.
+- The first term should be $2x$ :: $x \cdot x = x^2$ is right.
+- Nothing is missing :: Try $x = 1$: $7 \times (-1) = -7$, but $1 - 12 = -11$.
+>> $x \cdot x - 2x + 6x - 12$ || First, outer, inner, last.
+>> $x^2 + 4x - 12$ || Combine the middle terms.
+?? expand((x+6)*(x-2))==x**2+4*x-12
+@@frq Basic | Distribute
+Expand and simplify.
+(a) [2] $-3x(2x - 7)$
+>> $-3x(2x) - 3x(-7)$ || Multiply each term by $-3x$. || M1
+>> $-6x^2 + 21x$ || A negative times a negative is positive. || A1
+= $-6x^2 + 21x$
+?? expand(-3*x*(2*x-7))==-6*x**2+21*x
+(b) [2] $(x - 5)(x + 9)$
+>> $x^2 + 9x - 5x - 45$ || Multiply each term in the first bracket by each term in the second. || M1
+>> $x^2 + 4x - 45$ || Combine the middle terms. || A1
+= $x^2 + 4x - 45$
+?? expand((x-5)*(x+9))==x**2+4*x-45
+@@frq On-level | Bigger products
+Expand and simplify.
+(a) [2] $(5x + 2)(3x - 4)$
+>> $15x^2 - 20x + 6x - 8$ || Write all four products. || M1
+>> $15x^2 - 14x - 8$ || Combine the middle terms. || A1
+= $15x^2 - 14x - 8$
+?? expand((5*x+2)*(3*x-4))==15*x**2-14*x-8
+(b) [3] $(2x - 1)(x^2 + 4x - 6)$
+>> $2x(x^2 + 4x - 6) = 2x^3 + 8x^2 - 12x$ || Multiply the trinomial by $2x$. || M1
+>> $-1(x^2 + 4x - 6) = -x^2 - 4x + 6$ || Multiply the trinomial by $-1$. || M1
+>> $2x^3 + 7x^2 - 16x + 6$ || Combine like terms. || A1
+= $2x^3 + 7x^2 - 16x + 6$
+?? expand((2*x-1)*(x**2+4*x-6))==2*x**3+7*x**2-16*x+6
+@@frq Advanced | Equations and area
+(a) [4] Solve $(x + 4)(3x - 1) = 3x(x + 2) + 11$.
+>> $3x^2 - x + 12x - 4 = 3x^2 + 6x + 11$ || Expand both sides. || M1
+>> $3x^2 + 11x - 4 = 3x^2 + 6x + 11$ || Combine like terms on the left. || A1
+>> $5x = 15$ || Subtract $3x^2$ and $6x$ from both sides, and add $4$. The squares cancel. || M1
+>> $x = 3$ || Divide both sides by $5$. || A1
+= $x = 3$
+?? solve((x+4)*(3*x-1)-3*x*(x+2)-11,x)==[3]
+(b) [3] A photo is $2x$ cm by $(x + 5)$ cm. It has a border $3$ cm wide on all four sides. Find an expression for the area of the border.
+>> $(2x + 6)(x + 11)$ is the area of the photo with its border || The border adds $3$ cm at both ends of each side. || M1
+>> $2x^2 + 22x + 6x + 66 - 2x(x + 5)$ || Expand, then subtract the area of the photo. || M1
+>> $2x^2 + 28x + 66 - 2x^2 - 10x = 18x + 66$ cm$^2$ || Combine like terms. || A1
+= $18x + 66$ cm$^2$
+?? expand((2*x+6)*(x+11)-2*x*(x+5))==18*x+66
+
+@@page 4 | Special products | 3.07, 3.08 | 3 | Polynomial operations | NC
+Use patterns for $(a + b)^2$, $(a - b)^2$ and $(a + b)(a - b)$.
+@@mcq Common mistake
+A student writes $(x + 7)^2 = x^2 + 49$. What is wrong?
+* The middle term, $14x$, is missing :: $(x + 7)^2$ means $(x + 7)(x + 7)$.
+- The $49$ should be $14$ :: $7^2 = 49$ is right.
+- The first term should be $2x$ :: $x \cdot x = x^2$.
+- Nothing is wrong :: Try $x = 1$: $8^2 = 64$, but $1 + 49 = 50$.
+>> $(a + b)^2 = a^2 + 2ab + b^2$ || Use the square of a binomial with $a = x$ and $b = 7$.
+>> $x^2 + 2(x)(7) + 7^2$ || Put $x$ and $7$ into the pattern.
+>> $x^2 + 14x + 49$ || Work out each term.
+?? expand((x+7)**2)==x**2+14*x+49
+@@mcq Key idea
+Why does $(a + b)(a - b)$ have only two terms?
+* The middle terms, $-ab$ and $+ab$, cancel :: Only $a^2$ and $-b^2$ are left.
+- The two brackets are equal :: They have different signs.
+- You multiply only the first and last terms :: You multiply all of them, but two cancel.
+- $a$ and $b$ are both positive :: The pattern works for all numbers.
+>> $a^2 - ab + ab - b^2$ || Write all four products.
+>> $a^2 - b^2$ || $-ab + ab = 0$.
+@@mcq First step
+To expand $(4x - 3)^2$ with a pattern, what are $a$ and $b$ in $(a - b)^2$?
+* $a = 4x$ and $b = 3$ :: The whole first term is $a$, so $a^2 = 16x^2$.
+- $a = x$ and $b = 3$ :: The $4$ is part of the first term.
+- $a = 4$ and $b = 3x$ :: The $x$ belongs to the first term.
+- $a = 16x$ and $b = 9$ :: Do not square before you use the pattern.
+>> $(a - b)^2 = a^2 - 2ab + b^2$ || Write the pattern.
+>> $(4x)^2 - 2(4x)(3) + 3^2$ || Substitute $a = 4x$ and $b = 3$.
+>> $16x^2 - 24x + 9$ || Work out each term.
+?? expand((4*x-3)**2)==16*x**2-24*x+9
+@@frq Basic | Use the pattern
+Expand.
+(a) [2] $(x - 6)^2$
+>> $(a - b)^2 = a^2 - 2ab + b^2 = x^2 - 2(x)(6) + 6^2$ || Use the pattern with $a = x$ and $b = 6$. || M1
+>> $x^2 - 12x + 36$ || Work out each term. || A1
+= $x^2 - 12x + 36$
+?? expand((x-6)**2)==x**2-12*x+36
+(b) [2] $(x + 11)(x - 11)$
+>> $(a + b)(a - b) = a^2 - b^2 = x^2 - 11^2$ || Use the pattern with $a = x$ and $b = 11$. || M1
+>> $x^2 - 121$ || Work out $11^2$. || A1
+= $x^2 - 121$
+?? expand((x+11)*(x-11))==x**2-121
+@@frq On-level | Coefficients
+Expand.
+(a) [2] $(5x + 4)^2$
+>> $(5x)^2 + 2(5x)(4) + 4^2$ || Use $(a + b)^2 = a^2 + 2ab + b^2$ with $a = 5x$ and $b = 4$. || M1
+>> $25x^2 + 40x + 16$ || Square the $5$ as well as the $x$. || A1
+= $25x^2 + 40x + 16$
+?? expand((5*x+4)**2)==25*x**2+40*x+16
+(b) [2] $(6y - 1)(6y + 1)$
+>> $(6y)^2 - 1^2$ || Use $(a + b)(a - b) = a^2 - b^2$ with $a = 6y$ and $b = 1$. || M1
+>> $36y^2 - 1$ || Square $6$ and $y$. || A1
+= $36y^2 - 1$
+?? expand((6*y-1)*(6*y+1))==36*y**2-1
+(c) [3] $(x + 3)^2 - (x - 3)^2$
+# Method 1: Expand each square
+>> $(x^2 + 6x + 9) - (x^2 - 6x + 9)$ || Expand each square and keep the brackets. || M1
+>> $x^2 + 6x + 9 - x^2 + 6x - 9$ || Change every sign in the second bracket. || M1
+>> $12x$ || Combine like terms. || A1
+# Method 2: Difference of squares
+>> $\big((x + 3) + (x - 3)\big)\big((x + 3) - (x - 3)\big)$ || Use $a^2 - b^2 = (a + b)(a - b)$ with $a = x + 3$ and $b = x - 3$. || M1
+>> $(2x)(6)$ || Simplify each bracket. || M1
+>> $12x$ || Multiply. $-(-3) = +3$ gave the $6$. || A1
+= $12x$
+?? expand((x+3)**2-(x-3)**2)==12*x
+@@frq Advanced | Numbers and unknowns
+(a) [2] Use a special product to find $52 \times 48$.
+>> $(50 + 2)(50 - 2) = 50^2 - 2^2$ || Both numbers are $2$ away from $50$. || M1
+>> $2500 - 4 = 2496$ || Subtract. || A1
+= $2496$
+?? 52*48==2496
+(b) [3] $(3x + k)^2 = 9x^2 - 30x + c$ for all $x$. Find $k$ and $c$.
+>> $9x^2 + 6kx + k^2 = 9x^2 - 30x + c$ || Expand the left side with the pattern. || M1
+>> $6k = -30$, so $k = -5$ || Compare the $x$-terms. || A1
+>> $c = k^2 = 25$ || Compare the constants. || A1
+= $k = -5$, $c = 25$
+?? expand((3*x-5)**2)==9*x**2-30*x+25
+(c) [3] Two numbers have a sum of $10$ and a product of $18$. Find the sum of their squares without finding the numbers.
+>> $(a + b)^2 = a^2 + 2ab + b^2$ || This pattern links the sum, the product and the squares. || M1
+>> $10^2 = a^2 + b^2 + 2(18)$ || Substitute $a + b = 10$ and $ab = 18$. || M1
+>> $a^2 + b^2 = 100 - 36 = 64$ || Subtract $36$ from both sides. || A1
+= $64$
+?? 10**2-2*18==64
+
+@@page 5 | Greatest common factor | 3.11 | 3 | Factoring | NC
+Take out the greatest factor that every term shares.
+@@mcq Key idea
+What is the greatest common factor of $18x^4$ and $24x^2$?
+* $6x^2$ :: $6$ is the greatest number that divides both, and $x^2$ is the lower power.
+- $6x^4$ :: $x^4$ does not divide $24x^2$.
+- $72x^4$ :: This is a common multiple, not a factor.
+- $2x^2$ :: This is a common factor, but not the greatest.
+>> $18 = 6 \times 3$ and $24 = 6 \times 4$ || The greatest common factor of the numbers is $6$.
+>> $x^4 = x^2 \cdot x^2$, so both terms contain $x^2$ || Take the lowest power of each variable.
+>> $6x^2$ || Multiply the two parts.
+@@mcq Common mistake
+A student factors $8x^2 + 4x$ as $4x(2x)$. What is wrong?
+* The second term in the bracket should be $1$ :: $4x \div 4x = 1$, so the answer is $4x(2x + 1)$.
+- The factor should be $8x$ :: $8x$ does not divide $4x$.
+- The bracket should be $(2x + 4)$ :: $4x \cdot 4 = 16x$.
+- Nothing is wrong :: $4x \cdot 2x = 8x^2$ only.
+>> $8x^2 \div 4x = 2x$ and $4x \div 4x = 1$ || Divide **each** term by the common factor.
+>> $4x(2x + 1)$ || The bracket must have as many terms as the original.
+>> $4x(2x) + 4x(1) = 8x^2 + 4x$ || Check by expanding.
+?? expand(4*x*(2*x+1))==8*x**2+4*x
+@@mcq First step
+What should you take out of $-6x^3 + 15x^2 - 9x$ so that the bracket starts with a positive term?
+* $-3x$ :: This gives $-3x(2x^2 - 5x + 3)$.
+- $3x$ :: This is correct, but the bracket starts with $-2x^2$.
+- $-3x^2$ :: $x^2$ does not divide $-9x$.
+- $-9x$ :: $9$ does not divide $6$ or $15$.
+>> $-6x^3 \div (-3x) = 2x^2$ || Divide each term by $-3x$.
+>> $15x^2 \div (-3x) = -5x$ and $-9x \div (-3x) = 3$ || Every sign changes.
+>> $-3x(2x^2 - 5x + 3)$ || Write the factor and the bracket.
+?? expand(-3*x*(2*x**2-5*x+3))==-6*x**3+15*x**2-9*x
+@@frq Basic | Take out the GCF
+Factor each expression.
+(a) [2] $10x^2 + 25x$
+>> The GCF is $5x$ || $5$ divides both numbers, and $x$ is the lower power. || M1
+>> $5x(2x + 5)$ || Divide each term by $5x$. || A1
+= $5x(2x + 5)$
+?? expand(5*x*(2*x+5))==10*x**2+25*x
+(b) [2] $12y^5 - 18y^3 + 6y^2$
+>> The GCF is $6y^2$ || $6$ divides all three numbers, and $y^2$ is the lowest power. || M1
+>> $6y^2(2y^3 - 3y + 1)$ || Divide each term. $6y^2 \div 6y^2 = 1$. || A1
+= $6y^2(2y^3 - 3y + 1)$
+?? expand(6*y**2*(2*y**3-3*y+1))==12*y**5-18*y**3+6*y**2
+@@frq On-level | Two variables
+(a) [3] Find the GCF of $42x^4$, $70x^3$ and $28x^6$. Show how you found it.
+>> $42 = 2 \cdot 3 \cdot 7$, $\; 70 = 2 \cdot 5 \cdot 7$, $\; 28 = 2^2 \cdot 7$ || Write each number as a product of primes. || M1
+>> $2 \cdot 7 = 14$ || Multiply the primes that all three share. || A1
+>> The lowest power of $x$ is $x^3$, so the GCF is $14x^3$ || $x^3$ divides $x^4$, $x^3$ and $x^6$. || A1
+= $14x^3$
+?? gcd(gcd(42*x**4,70*x**3),28*x**6)==14*x**3
+(b) [2] Factor $16x^3y - 40x^2y^2 + 8xy$.
+>> The GCF is $8xy$ || $8$ divides all the numbers. The lowest powers are $x$ and $y$. || M1
+>> $8xy(2x^2 - 5xy + 1)$ || Divide each term by $8xy$. || A1
+= $8xy(2x^2 - 5xy + 1)$
+?? expand(8*x*y*(2*x**2-5*x*y+1))==16*x**3*y-40*x**2*y**2+8*x*y
+@@frq Advanced | Areas and brackets
+(a) [2] Factor $x(x - 4) + 7(x - 4)$.
+>> The common factor is the bracket $(x - 4)$ || Both terms contain it. || M1
+>> $(x - 4)(x + 7)$ || Take it out. What is left is $x$ and $+7$. || A1
+= $(x - 4)(x + 7)$
+?? expand((x-4)*(x+7)-x*(x-4)-7*(x-4))==0
+(b) [2] The area of a rectangle is $14x^3 + 21x^2$. Its width is $7x^2$. Find its length.
+>> $14x^3 + 21x^2 = 7x^2(2x + 3)$ || Take out the width as a factor. || M1
+>> Length $= 2x + 3$ || Area is width times length. || A1
+= $2x + 3$
+?? expand(7*x**2*(2*x+3))==14*x**3+21*x**2
+(c) [3] Show that the sum of any three consecutive even numbers is a multiple of $6$.
+>> $2n$, $2n + 2$ and $2n + 4$ || Write the numbers with a whole number $n$. Every even number is $2n$. || M1
+>> $2n + (2n + 2) + (2n + 4) = 6n + 6$ || Add and combine like terms. || A1
+>> $6(n + 1)$ is a multiple of $6$ || Take out the factor $6$. $n + 1$ is a whole number. || R1
+= $6(n + 1)$ (AG)
+?? expand(2*k+2*k+2+2*k+4)==expand(6*(k+1))
+
+@@page 6 | Factoring $x^2 + bx + c$ | 3.10, 3.12 | 3, 5 | Factoring | NC
+Find two numbers with product $c$ and sum $b$.
+@@mcq Key idea
+To factor $x^2 - 3x - 40$, which two numbers do you need?
+* $-8$ and $5$ :: Their product is $-40$ and their sum is $-3$.
+- $8$ and $-5$ :: The product is $-40$, but the sum is $+3$.
+- $-10$ and $4$ :: The product is $-40$, but the sum is $-6$.
+- $-8$ and $-5$ :: The product is $+40$.
+>> Product $c = -40$, sum $b = -3$ || Read $b$ and $c$ with their signs.
+>> $-8 \times 5 = -40$ and $-8 + 5 = -3$ || The product is negative, so the signs are different.
+>> $(x - 8)(x + 5)$ || Use the two numbers in the brackets.
+?? expand((x-8)*(x+5))==x**2-3*x-40
+@@mcq Conclusion
+In $x^2 + bx + c$, $c$ is positive and $b$ is negative. What do you know about the two numbers?
+* Both are negative :: The product of two negatives is positive, and their sum is negative.
+- Both are positive :: Their sum would be positive.
+- They have different signs :: Then $c$ would be negative.
+- One of them is $0$ :: Then $c$ would be $0$.
+>> $c > 0$: the signs are the same || A positive product needs two equal signs.
+>> $b < 0$: both are negative || A negative sum then means that both are negative.
+@@mcq Common mistake
+A student factors $x^2 + 5x - 14$ as $(x - 7)(x + 2)$. What is wrong?
+* The signs are the wrong way around :: $-7 + 2 = -5$, but the middle term is $+5x$.
+- The numbers should be $14$ and $1$ :: Their sum cannot be $5$ or $-5$.
+- The product is not $-14$ :: $-7 \times 2 = -14$ is right.
+- Nothing is wrong :: Expanding gives $x^2 - 5x - 14$.
+>> $7 \times (-2) = -14$ and $7 + (-2) = 5$ || Check the sum as well as the product.
+>> $(x + 7)(x - 2)$ || Expand to check: $x^2 - 2x + 7x - 14 = x^2 + 5x - 14$.
+?? expand((x+7)*(x-2))==x**2+5*x-14
+@@frq Basic | Find the pair
+Factor each trinomial.
+(a) [2] $x^2 + 10x + 21$
+>> $3 \times 7 = 21$ and $3 + 7 = 10$ || Find two numbers with product $21$ and sum $10$. || M1
+>> $(x + 3)(x + 7)$ || Put one number in each bracket. || A1
+= $(x + 3)(x + 7)$
+?? expand((x+3)*(x+7))==x**2+10*x+21
+(b) [2] $x^2 - 11x + 24$
+>> $-3 \times (-8) = 24$ and $-3 + (-8) = -11$ || The product is positive and the sum is negative, so both numbers are negative. || M1
+>> $(x - 3)(x - 8)$ || Put one number in each bracket. || A1
+= $(x - 3)(x - 8)$
+?? expand((x-3)*(x-8))==x**2-11*x+24
+@@frq On-level | Mixed signs
+(a) [2] State $a$, $b$ and $c$ for $x^2 - 9 + 4x$. Compare with $ax^2 + bx + c$.
+>> $x^2 + 4x - 9$ || Write it in standard form first. || M1
+>> $a = 1$, $b = 4$, $c = -9$ || Read the coefficients with their signs. || A1
+= $a = 1$, $b = 4$, $c = -9$
+?? Poly(x**2-9+4*x,x).all_coeffs()==[1,4,-9]
+(b) [2] Factor $x^2 - 2x - 48$.
+>> $-8 \times 6 = -48$ and $-8 + 6 = -2$ || Different signs, and the negative number is the larger in size. || M1
+>> $(x - 8)(x + 6)$ || Put one number in each bracket. || A1
+= $(x - 8)(x + 6)$
+?? expand((x-8)*(x+6))==x**2-2*x-48
+(c) [3] Factor $3x^2 + 24x + 36$ completely.
+>> $3(x^2 + 8x + 12)$ || Take out the GCF, $3$, first. || M1
+>> $2 \times 6 = 12$ and $2 + 6 = 8$ || Find the two numbers for the bracket. || M1
+>> $3(x + 2)(x + 6)$ || Keep the $3$ in the answer. || A1
+= $3(x + 2)(x + 6)$
+?? expand(3*(x+2)*(x+6))==3*x**2+24*x+36
+@@frq Advanced | All the possibilities
+(a) [3] Find all the positive whole numbers $b$ for which $x^2 + bx + 18$ can be factored with whole numbers.
+>> $1 \times 18$, $\; 2 \times 9$ and $3 \times 6$ || List the positive pairs with the product $18$. || M1
+>> $1 + 18 = 19$, $\; 2 + 9 = 11$, $\; 3 + 6 = 9$ || Add each pair. || M1
+>> $b = 9$, $11$ or $19$ || Each sum gives one value of $b$. || A1
+= $b = 9$, $11$ or $19$
+?? sorted({i+18//i for i in (1,2,3,6,9,18)})==[9,11,19]
+(b) [3] The area of a rectangle is $x^2 + 3x - 28$, where $x > 4$. Find possible side lengths and an expression for the perimeter.
+>> $7 \times (-4) = -28$ and $7 + (-4) = 3$ || Factor the area. || M1
+>> Sides $x + 7$ and $x - 4$ || $x > 4$ makes both sides positive. || A1
+>> $P = 2(x + 7) + 2(x - 4) = 4x + 6$ || Add two of each side. || A1
+= $x + 7$ and $x - 4$; perimeter $4x + 6$
+?? expand((x+7)*(x-4))==x**2+3*x-28 and expand(2*(x+7)+2*(x-4))==4*x+6
+(c) [2] Factor $x^2 - 7xy + 12y^2$.
+>> $-3y \times (-4y) = 12y^2$ and $-3y - 4y = -7y$ || Treat $y$ as part of the numbers. || M1
+>> $(x - 3y)(x - 4y)$ || Put one term in each bracket. || A1
+= $(x - 3y)(x - 4y)$
+?? expand((x-3*y)*(x-4*y))==x**2-7*x*y+12*y**2
+
+@@page 7 | Factoring special patterns | 3.13, 3.14, 3.15, 3.16 | 4, 6 | Factoring | NC
+Recognize a difference of squares and a perfect square trinomial.
+@@mcq Key idea
+Which expression is a difference of squares?
+* $9x^2 - 25$ :: $(3x)^2 - 5^2$ is one square minus another.
+- $9x^2 + 25$ :: This is a sum of squares. It does not factor with real numbers.
+- $9x^2 - 24$ :: $24$ is not a square of a whole number.
+- $9x^3 - 25$ :: $x^3$ is not a square.
+>> $9x^2 = (3x)^2$ and $25 = 5^2$ || Check that both terms are squares.
+>> $a^2 - b^2 = (a + b)(a - b)$ || There must be a minus sign between them.
+>> $(3x + 5)(3x - 5)$ || Use $a = 3x$ and $b = 5$.
+?? expand((3*x+5)*(3*x-5))==9*x**2-25
+@@mcq First step
+How do you check that $x^2 - 16x + 64$ is a perfect square trinomial?
+* See if the middle term is $2 \times x \times 8$ :: $2(x)(8) = 16x$, so it is $(x - 8)^2$.
+- See if $16$ is a perfect square :: The middle coefficient does not need to be a square.
+- See if $64$ is even :: This does not matter.
+- See if all the signs are positive :: A negative middle term gives $(a - b)^2$.
+>> $x^2 = (x)^2$ and $64 = 8^2$ || The first and last terms must be squares.
+>> $2(x)(8) = 16x$ || The middle term must be twice the product.
+>> $(x - 8)^2$ || The middle sign is negative, so use $a - b$.
+?? expand((x-8)**2)==x**2-16*x+64
+@@mcq Common mistake
+A student factors $x^2 + 36$ as $(x + 6)^2$. What is correct?
+* $x^2 + 36$ cannot be factored with real numbers :: $(x + 6)^2 = x^2 + 12x + 36$ has a middle term.
+- $(x + 6)(x - 6)$ :: This is $x^2 - 36$.
+- $(x + 6)(x + 6)$ :: This is the same as $(x + 6)^2$.
+- $(x - 6)^2$ :: This is $x^2 - 12x + 36$.
+>> $(x + 6)^2 = x^2 + 12x + 36$ || Expand to test the answer.
+>> Two numbers with product $36$ and sum $0$ do not exist || Equal signs cannot add to $0$, so $x^2 + 36$ is prime.
+@@frq Basic | Spot the pattern
+Factor each expression.
+(a) [2] $x^2 - 81$
+>> $x^2 - 9^2$ || Write both terms as squares. || M1
+>> $(x + 9)(x - 9)$ || Use $a^2 - b^2 = (a + b)(a - b)$. || A1
+= $(x + 9)(x - 9)$
+?? expand((x+9)*(x-9))==x**2-81
+(b) [2] $x^2 + 20x + 100$
+>> $100 = 10^2$ and $2(x)(10) = 20x$ || Check the last term and the middle term. || M1
+>> $(x + 10)^2$ || Use $a^2 + 2ab + b^2 = (a + b)^2$. || A1
+= $(x + 10)^2$
+?? expand((x+10)**2)==x**2+20*x+100
+@@frq On-level | With coefficients
+Factor each expression completely.
+(a) [2] $49x^2 - 16$
+>> $(7x)^2 - 4^2$ || Write both terms as squares. || M1
+>> $(7x + 4)(7x - 4)$ || Use the difference of squares. || A1
+= $(7x + 4)(7x - 4)$
+?? expand((7*x+4)*(7*x-4))==49*x**2-16
+(b) [2] $9x^2 - 30x + 25$
+>> $(3x)^2$, $\; 5^2$ and $2(3x)(5) = 30x$ || All three terms fit the pattern. || M1
+>> $(3x - 5)^2$ || The middle sign is negative. || A1
+= $(3x - 5)^2$
+?? expand((3*x-5)**2)==9*x**2-30*x+25
+(c) [3] $5x^2 - 45$
+>> $5(x^2 - 9)$ || Take out the GCF first. $5$ and $45$ are not squares. || M1
+>> $5(x^2 - 3^2)$ || Now the bracket is a difference of squares. || M1
+>> $5(x + 3)(x - 3)$ || Keep the $5$. || A1
+= $5(x + 3)(x - 3)$
+?? expand(5*(x+3)*(x-3))==5*x**2-45
+@@frq Advanced | Patterns inside patterns
+(a) [2] Find both values of $k$ that make $4x^2 + kx + 81$ a perfect square trinomial.
+>> $(2x \pm 9)^2$ has the middle term $\pm 2(2x)(9)$ || The first term is $(2x)^2$ and the last is $9^2$. || M1
+>> $k = 36$ or $k = -36$ || Both signs give a perfect square. || A1
+= $k = \pm 36$
+?? expand((2*x+9)**2)==4*x**2+36*x+81 and expand((2*x-9)**2)==4*x**2-36*x+81
+(b) [3] Factor $x^4 - 81$ completely.
+>> $(x^2)^2 - 9^2 = (x^2 + 9)(x^2 - 9)$ || Use the difference of squares with $a = x^2$ and $b = 9$. || M1A1
+>> $(x^2 + 9)(x + 3)(x - 3)$ || $x^2 - 9$ is a difference of squares too. $x^2 + 9$ does not factor. || A1
+= $(x^2 + 9)(x + 3)(x - 3)$
+?? expand((x**2+9)*(x+3)*(x-3))==x**4-81
+(c) [3] Factor $(x + 2)^2 - 49$. Give each bracket in its simplest form.
+# Method 1: Difference of squares
+>> $(x + 2)^2 - 7^2$ || Use $a = x + 2$ and $b = 7$. || M1
+>> $(x + 2 + 7)(x + 2 - 7)$ || Write $(a + b)(a - b)$. || M1
+>> $(x + 9)(x - 5)$ || Simplify each bracket. || A1
+# Method 2: Expand first
+>> $x^2 + 4x + 4 - 49 = x^2 + 4x - 45$ || Expand the square and combine. || M1
+>> $9 \times (-5) = -45$ and $9 + (-5) = 4$ || Find the two numbers. || M1
+>> $(x + 9)(x - 5)$ || Write the factors. || A1
+= $(x + 9)(x - 5)$
+?? expand((x+9)*(x-5)-(x+2)**2+49)==0
+
+@@page 8 | Factoring $ax^2 + bx + c$ | 3.18 | 6 | Factoring | NC
+Factor trinomials with a leading coefficient greater than $1$.
+@@mcq First step
+To factor $6x^2 + 11x + 4$ by splitting the middle term, which two numbers do you need?
+* $8$ and $3$ :: Their product is $6 \times 4 = 24$ and their sum is $11$.
+- $4$ and $1$ :: The product must be $ac = 24$, not $c = 4$.
+- $6$ and $4$ :: Their sum is $10$, not $11$.
+- $12$ and $2$ :: Their sum is $14$.
+>> $ac = 6 \times 4 = 24$ || Multiply the first and last coefficients.
+>> $8 \times 3 = 24$ and $8 + 3 = 11$ || Find two numbers with this product and the sum $b$.
+>> $6x^2 + 8x + 3x + 4 = 2x(3x + 4) + 1(3x + 4)$ || Split the middle term and factor each pair.
+>> $(2x + 1)(3x + 4)$ || Take out the common bracket.
+?? expand((2*x+1)*(3*x+4))==6*x**2+11*x+4
+@@mcq Key idea
+Which is the correct factored form of $2x^2 - 7x - 15$?
+* $(2x + 3)(x - 5)$ :: The middle terms are $-10x + 3x = -7x$.
+- $(2x - 3)(x + 5)$ :: The middle terms are $10x - 3x = 7x$.
+- $(2x + 5)(x - 3)$ :: The middle terms are $-6x + 5x = -x$.
+- $(2x - 15)(x + 1)$ :: The middle terms are $2x - 15x = -13x$.
+>> $2x \cdot x = 2x^2$ and $3 \times (-5) = -15$ || All four choices give the right first and last terms.
+>> $2x(-5) + 3x = -7x$ || So check the middle term.
+?? expand((2*x+3)*(x-5))==2*x**2-7*x-15
+@@mcq Common mistake
+A student factors $4x^2 + 14x + 6$ as $(4x + 2)(x + 3)$ and stops. What did they miss?
+* $4x + 2$ still has the common factor $2$ :: The complete answer is $2(2x + 1)(x + 3)$.
+- The middle term is wrong :: $12x + 2x = 14x$ is right.
+- The last term is wrong :: $2 \times 3 = 6$ is right.
+- Nothing is missing :: A complete factorization has no common factor left in any bracket.
+>> $4x^2 + 14x + 6 = 2(2x^2 + 7x + 3)$ || Take out the GCF first.
+>> $2(2x + 1)(x + 3)$ || Then factor the trinomial.
+?? expand(2*(2*x+1)*(x+3))==4*x**2+14*x+6
+@@frq Basic | Small coefficients
+Factor each trinomial.
+(a) [3] $2x^2 + 9x + 4$
+# Method 1: Split the middle term
+>> $2 \times 4 = 8$; $\; 8 \times 1 = 8$ and $8 + 1 = 9$ || Find two numbers with product $ac$ and sum $b$. || M1
+>> $2x^2 + 8x + x + 4 = 2x(x + 4) + 1(x + 4)$ || Split $9x$, then factor each pair. || M1
+>> $(2x + 1)(x + 4)$ || Take out the common bracket. || A1
+# Method 2: Try the factors
+>> $(2x + \_)(x + \_)$ || $2x^2$ can only be $2x \cdot x$. || M1
+>> $(2x + 1)(x + 4)$ gives $8x + x = 9x$ || Try the pairs $1, 4$ and $2, 2$ until the middle term is right. || M1
+>> $(2x + 1)(x + 4)$ || Write the answer. || A1
+= $(2x + 1)(x + 4)$
+?? expand((2*x+1)*(x+4))==2*x**2+9*x+4
+(b) [3] $3x^2 - 10x + 8$
+>> $3 \times 8 = 24$; $\; -6 \times (-4) = 24$ and $-6 + (-4) = -10$ || The product is positive and the sum is negative, so both are negative. || M1
+>> $3x^2 - 6x - 4x + 8 = 3x(x - 2) - 4(x - 2)$ || Split $-10x$, then factor each pair. Take out $-4$ from the second pair. || M1
+>> $(3x - 4)(x - 2)$ || Take out the common bracket. || A1
+= $(3x - 4)(x - 2)$
+?? expand((3*x-4)*(x-2))==3*x**2-10*x+8
+@@frq On-level | Larger coefficients
+Factor completely.
+(a) [3] $6x^2 - x - 12$
+>> $6 \times (-12) = -72$; $\; -9 \times 8 = -72$ and $-9 + 8 = -1$ || Find two numbers with product $ac$ and sum $b$. || M1
+>> $6x^2 - 9x + 8x - 12 = 3x(2x - 3) + 4(2x - 3)$ || Split $-x$, then factor each pair. || M1
+>> $(3x + 4)(2x - 3)$ || Take out the common bracket. || A1
+= $(3x + 4)(2x - 3)$
+?? expand((3*x+4)*(2*x-3))==6*x**2-x-12
+(b) [4] $10x^3 + 35x^2 - 20x$
+>> $5x(2x^2 + 7x - 4)$ || Take out the GCF, $5x$. || M1
+>> $2 \times (-4) = -8$; $\; 8 \times (-1) = -8$ and $8 + (-1) = 7$ || Find the two numbers for the bracket. || M1
+>> $2x^2 + 8x - x - 4 = 2x(x + 4) - 1(x + 4)$ || Split $7x$, then factor each pair. || A1
+>> $5x(2x - 1)(x + 4)$ || Keep the factor $5x$ in the answer. || A1
+= $5x(2x - 1)(x + 4)$
+?? expand(5*x*(2*x-1)*(x+4))==10*x**3+35*x**2-20*x
+@@frq Advanced | Work backward
+(a) [3] $x - 3$ is a factor of $4x^2 + kx - 6$. Find the other factor and $k$.
+>> $(x - 3)(4x + 2)$ || The first terms must multiply to $4x^2$, and the last terms to $-6$. || M1
+>> $4x^2 + 2x - 12x - 6 = 4x^2 - 10x - 6$ || Expand to find the middle term. || M1
+>> Other factor $4x + 2$, and $k = -10$ || Compare the $x$-terms. || A1
+= $4x + 2$ and $k = -10$
+?? expand((x-3)*(4*x+2))==4*x**2-10*x-6
+(b) [3] The area of a rectangle is $6x^2 + 19x + 10$. Find expressions for the sides, then find the area and perimeter when $x = 2$.
+>> $6 \times 10 = 60$; $\; 15 \times 4 = 60$ and $15 + 4 = 19$, so $(3x + 2)(2x + 5)$ || $6x^2 + 15x + 4x + 10 = 3x(2x + 5) + 2(2x + 5)$. || M1A1
+>> Sides $8$ and $9$: area $72$ and perimeter $34$ || Substitute $x = 2$. Check: $6(4) + 38 + 10 = 72$. || A1
+= $3x + 2$ and $2x + 5$; area $72$, perimeter $34$
+?? expand((3*x+2)*(2*x+5))==6*x**2+19*x+10 and 8*9==72
+
+@@page 9 | Factoring by grouping | 3.17 | 5, 7 | Factoring | NC
+Factor four terms in pairs, then take out the common bracket.
+@@mcq First step
+How do you begin to factor $x^3 + 4x^2 + 3x + 12$ by grouping?
+* Write $(x^3 + 4x^2) + (3x + 12)$ :: Each pair has its own common factor.
+- Take out $x$ from all four terms :: $12$ does not contain $x$.
+- Add the coefficients :: This does not help with factoring.
+- Write $(x + 4)^3$ :: Expanding this gives different terms.
+>> $x^2(x + 4) + 3(x + 4)$ || Take the GCF out of each pair.
+>> $(x + 4)(x^2 + 3)$ || Take out the common bracket.
+?? expand((x+4)*(x**2+3))==x**3+4*x**2+3*x+12
+@@mcq Common mistake
+A student writes $x^3 - 2x^2 - 5x + 10 = x^2(x - 2) - 5(x + 2)$. What is wrong?
+* $-5x + 10 = -5(x - 2)$ :: $10 \div (-5) = -2$, so the sign in the bracket changes.
+- They should take out $+5$ :: Then the bracket would be $(-x + 2)$, which does not match directly.
+- $x^3 - 2x^2 = x^2(x - 2)$ is false :: This part is right.
+- Nothing is wrong :: $-5(x + 2) = -5x - 10$, not $-5x + 10$.
+>> $x^2(x - 2) - 5(x - 2)$ || Divide **each** term of the second pair by $-5$.
+>> $(x - 2)(x^2 - 5)$ || Now the brackets match.
+?? expand((x-2)*(x**2-5))==x**3-2*x**2-5*x+10
+@@mcq Conclusion
+After grouping you have $3a(b + 2) + 4(b - 2)$. What does this tell you?
+* This grouping does not give a common bracket :: $b + 2$ and $b - 2$ are different.
+- The answer is $(3a + 4)(b + 2)$ :: The second bracket is $b - 2$.
+- The answer is $(3a + 4)(b^2 - 4)$ :: Two different brackets are not multiplied together here.
+- The answer is $7a(b + 2)(b - 2)$ :: The terms are added, so you cannot combine them like this.
+>> $b + 2 \ne b - 2$ || Grouping works only when both brackets are exactly equal.
+>> Check the signs, or try another order || If no order works, the expression may not factor by grouping.
+@@frq Basic | Two pairs
+Factor by grouping.
+(a) [3] $x^3 + 6x^2 + 2x + 12$
+>> $(x^3 + 6x^2) + (2x + 12)$ || Put the terms in pairs. || M1
+>> $x^2(x + 6) + 2(x + 6)$ || Take the GCF out of each pair. || M1
+>> $(x + 6)(x^2 + 2)$ || Take out the common bracket. || A1
+= $(x + 6)(x^2 + 2)$
+?? expand((x+6)*(x**2+2))==x**3+6*x**2+2*x+12
+(b) [3] $5ab + 10a + 2b + 4$
+>> $(5ab + 10a) + (2b + 4)$ || Put the terms in pairs. || M1
+>> $5a(b + 2) + 2(b + 2)$ || Take the GCF out of each pair. || M1
+>> $(b + 2)(5a + 2)$ || Take out the common bracket. || A1
+= $(5a + 2)(b + 2)$
+?? expand((5*x+2)*(y+2))==5*x*y+10*x+2*y+4
+@@frq On-level | Watch the signs
+Factor completely.
+(a) [3] $2x^3 - 7x^2 - 6x + 21$
+>> $(2x^3 - 7x^2) + (-6x + 21)$ || Put the terms in pairs. Keep the minus sign with $6x$. || M1
+>> $x^2(2x - 7) - 3(2x - 7)$ || Take $-3$ out of the second pair so that the brackets match. || M1
+>> $(2x - 7)(x^2 - 3)$ || Take out the common bracket. || A1
+= $(2x - 7)(x^2 - 3)$
+?? expand((2*x-7)*(x**2-3))==2*x**3-7*x**2-6*x+21
+(b) [4] $x^3 + 5x^2 - 9x - 45$
+>> $x^2(x + 5) - 9(x + 5)$ || Take $x^2$ out of the first pair and $-9$ out of the second. || M1
+>> $(x + 5)(x^2 - 9)$ || Take out the common bracket. || A1
+>> $x^2 - 9 = (x + 3)(x - 3)$ || The second bracket is a difference of squares. || M1
+>> $(x + 5)(x + 3)(x - 3)$ || Write all the factors. || A1
+= $(x + 5)(x + 3)(x - 3)$
+?? expand((x+5)*(x+3)*(x-3))==x**3+5*x**2-9*x-45
+@@frq Advanced | Reorder and reason
+(a) [3] Factor $xy - 15 + 5x - 3y$.
+>> $(xy + 5x) + (-3y - 15)$ || Change the order, so that each pair has a common factor. || M1
+>> $x(y + 5) - 3(y + 5)$ || Take out $x$, then $-3$. || M1
+>> $(x - 3)(y + 5)$ || Take out the common bracket. || A1
+= $(x - 3)(y + 5)$
+?? expand((x-3)*(y+5))==x*y+5*x-3*y-15
+(b) [3] Use part (a) to find all pairs of positive whole numbers with $xy + 5x - 3y = 22$.
+>> $xy + 5x - 3y - 15 = 7$, so $(x - 3)(y + 5) = 7$ || Subtract $15$ from both sides to use part (a). || M1
+>> $y + 5 \ge 6$, so $y + 5 = 7$ and $x - 3 = 1$ || $7 = 1 \times 7$, and $y + 5$ is at least $6$. || R1
+>> $x = 4$ and $y = 2$ || Check: $8 + 20 - 6 = 22$. || A1
+= $x = 4$, $y = 2$
+?? [(i,j) for i in range(1,60) for j in range(1,60) if i*j+5*i-3*j==22]==[(4,2)]
+(c) [2] Find $k$ so that $x^3 + 2x^2 + kx + 14$ can be factored by grouping as $(x + 2)(x^2 + k)$.
+>> $(x + 2)(x^2 + k) = x^3 + 2x^2 + kx + 2k$ || Expand the product to compare it with the question. || M1
+>> $2k = 14$, so $k = 7$ || Compare the constants. || A1
+= $k = 7$
+?? expand((x+2)*(x**2+7))==x**3+2*x**2+7*x+14
+
+@@page 10 | Factoring completely | 3.11, 3.12, 3.13, 3.15, 3.17, 3.18 | 7, 8, 9 | Factoring | NC
+Choose a method, and keep going until no factor can be factored again.
+@@mcq First step
+What should you always look for first when you factor?
+* A greatest common factor :: Taking it out makes every later step easier.
+- A difference of squares :: Check for it after the GCF. For example, $2x^2 - 8$ hides one.
+- Two numbers with product $c$ :: This is for trinomials, after the GCF.
+- Four terms to group :: This comes after the GCF too.
+>> $2x^2 - 8 = 2(x^2 - 4)$ || The GCF, $2$, shows the pattern.
+>> $2(x + 2)(x - 2)$ || Now the difference of squares can be used.
+?? expand(2*(x+2)*(x-2))==2*x**2-8
+@@mcq Key idea
+Which expression is factored completely?
+* $3x(x^2 + 4)$ :: $x^2 + 4$ does not factor with real numbers.
+- $3x(x^2 - 4)$ :: $x^2 - 4 = (x + 2)(x - 2)$.
+- $(2x + 6)(x - 1)$ :: $2x + 6 = 2(x + 3)$.
+- $x(3x^2 + 12)$ :: $3x^2 + 12 = 3(x^2 + 4)$.
+>> Check each factor again || Look for a GCF, a difference of squares or a trinomial that factors.
+>> $x^2 + 4$ is a sum of squares || It has no factors with real numbers.
+@@mcq Conclusion
+A student needs to factor $x^4 - 5x^2 + 4$. Which idea helps?
+* Treat it as a quadratic in $x^2$ :: With $u = x^2$ it is $u^2 - 5u + 4$.
+- Take out $x^2$ :: $4$ does not contain $x^2$.
+- Use the perfect square pattern :: The middle term would have to be $4x^2$ in size.
+- It is prime, because the degree is $4$ :: The degree does not decide this.
+>> $u^2 - 5u + 4 = (u - 1)(u - 4)$ || Let $u = x^2$.
+>> $(x^2 - 1)(x^2 - 4)$ || Put $x^2$ back.
+>> $(x + 1)(x - 1)(x + 2)(x - 2)$ || Both brackets are differences of squares.
+?? expand((x+1)*(x-1)*(x+2)*(x-2))==x**4-5*x**2+4
+@@frq Basic | Two steps
+Factor completely.
+(a) [3] $2x^3 - 50x$
+>> $2x(x^2 - 25)$ || Take out the GCF. || M1
+>> $x^2 - 25 = x^2 - 5^2$ || The bracket is a difference of squares. || M1
+>> $2x(x + 5)(x - 5)$ || Write all the factors. || A1
+= $2x(x + 5)(x - 5)$
+?? expand(2*x*(x+5)*(x-5))==2*x**3-50*x
+(b) [3] $4x^2 - 4x - 80$
+>> $4(x^2 - x - 20)$ || Take out the GCF. || M1
+>> $-5 \times 4 = -20$ and $-5 + 4 = -1$ || Find the two numbers for the bracket. || M1
+>> $4(x - 5)(x + 4)$ || Write all the factors. || A1
+= $4(x - 5)(x + 4)$
+?? expand(4*(x-5)*(x+4))==4*x**2-4*x-80
+@@frq On-level | Longer expressions
+Factor completely.
+(a) [3] $18x^3 - 60x^2 + 50x$
+>> $2x(9x^2 - 30x + 25)$ || Take out the GCF. || M1
+>> $(3x)^2$, $\; 5^2$ and $2(3x)(5) = 30x$ || The bracket is a perfect square trinomial. || M1
+>> $2x(3x - 5)^2$ || Write the factors. || A1
+= $2x(3x - 5)^2$
+?? expand(2*x*(3*x-5)**2)==18*x**3-60*x**2+50*x
+(b) [4] $12x^2y + 14xy - 40y$
+>> $2y(6x^2 + 7x - 20)$ || Take out the GCF, $2y$. || M1
+>> $6 \times (-20) = -120$; $\; 15 \times (-8) = -120$ and $15 + (-8) = 7$ || Find the two numbers. || M1
+>> $6x^2 + 15x - 8x - 20 = 3x(2x + 5) - 4(2x + 5)$ || Split the middle term and factor each pair. || A1
+>> $2y(3x - 4)(2x + 5)$ || Write all the factors. || A1
+= $2y(3x - 4)(2x + 5)$
+?? expand(2*y*(3*x-4)*(2*x+5))==12*x**2*y+14*x*y-40*y
+@@frq Advanced | Higher degrees
+Factor completely.
+(a) [3] $x^4 - 10x^2 + 9$
+>> $u^2 - 10u + 9$ with $u = x^2$ || Treat it as a quadratic in $x^2$. || M1
+>> $(u - 1)(u - 9) = (x^2 - 1)(x^2 - 9)$ || Factor, then put $x^2$ back. || A1
+>> $(x + 1)(x - 1)(x + 3)(x - 3)$ || Both brackets are differences of squares. || A1
+= $(x + 1)(x - 1)(x + 3)(x - 3)$
+?? expand((x+1)*(x-1)*(x+3)*(x-3))==x**4-10*x**2+9
+(b) [3] $3x^4 + 12x^3 - 3x^2 - 12x$
+>> $3x(x^3 + 4x^2 - x - 4)$ || Take out the GCF. || M1
+>> $3x\big(x^2(x + 4) - 1(x + 4)\big) = 3x(x + 4)(x^2 - 1)$ || Factor the bracket by grouping. || M1
+>> $3x(x + 4)(x + 1)(x - 1)$ || $x^2 - 1$ is a difference of squares. || A1
+= $3x(x + 4)(x + 1)(x - 1)$
+?? expand(3*x*(x+4)*(x+1)*(x-1))==3*x**4+12*x**3-3*x**2-12*x
+(c) [3] Use $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ to factor $2x^3 + 54$.
+>> $2(x^3 + 27) = 2(x^3 + 3^3)$ || Take out the GCF, then write both terms as cubes. || M1
+>> $2(x + 3)(x^2 - x(3) + 3^2)$ || Use the formula with $a = x$ and $b = 3$. || M1
+>> $2(x + 3)(x^2 - 3x + 9)$ || Work out the products. || A1
+= $2(x + 3)(x^2 - 3x + 9)$
+?? expand(2*(x+3)*(x**2-3*x+9))==2*x**3+54

@@ -10,6 +10,12 @@ errors = []
 UNITS = {
     "u1": ("unit1", 1, "Solving Equations and Inequalities"),
     "u2": ("unit2", 2, "Solving Quadratic, Root and Exponential Equations"),
+    "r1": ("m9r-unit1", 1, "Linear Equations and Inequalities"),
+    "r2": ("m9r-unit2", 2, "Linear Functions"),
+    "r3": ("m9r-unit3", 3, "Systems of Equations and Inequalities"),
+    "r4": ("m9r-unit4", 4, "Polynomials and Factoring"),
+    "r5": ("m9r-unit5", 5, "Quadratic Equations"),
+    "r6": ("m9r-unit6", 6, "Quadratic Functions"),
     "a1": ("m10a-unit1", 1, "Quadratics and Complex Numbers"),
     "a2": ("m10a-unit2", 2, "Polynomials"),
     "a3": ("m10a-unit3", 3, "Counting Techniques and Probability Distributions"),
@@ -215,5 +221,5 @@ def build(unit):
           f"set: {c(S,'mcq')} MCQs, {c(S,'frq')} FRQs, {sum(q['marks'] for q in S)} marks")
 
 if __name__ == "__main__":
-    for unit in UNITS:
+    for unit in sys.argv[1:] or UNITS:
         build(unit)
