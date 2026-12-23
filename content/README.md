@@ -11,7 +11,7 @@ A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the q
 | `@@graph id \| caption` | A Desmos graph. Put `[[desmos id]]` in the text where it should appear. |
 | `@@mcq kind` | An MCQ. `*` marks the right option, `-` a wrong one, and `::` comes before its feedback. The build shuffles the options. |
 | `@@frq level \| title` | An FRQ. Each part starts `(a) [marks]`. |
-| `>> working \|\| reason \|\| marks` | One solution step. In an FRQ the step marks must add up to the marks for the part. |
+| `>> working \|\| reason \|\| marks` | One solution step. In an FRQ the third field holds M1, A1 or R1 codes, which must add up to the marks for the part in every method. Read [SOLUTIONS.md](SOLUTIONS.md) before writing one: it also covers `# Method 1: Name`, `# Then` and `!> note`. |
 | `= answer` | The final answer |
 | `?? expression` | An answer check. It must be true in Python, and `tools/check_m10a.py` runs it. Students never see it. |
 | `[[plot -4 5 -8 6 \| 1,-1,-6 \| @ -2,0 3,0]]` | A graph: the window, then a polynomial's coefficients from the highest power, then labeled points. A second polynomial is dashed. `box left right height` and `tri x,y x,y x,y` add a shaded shape. |

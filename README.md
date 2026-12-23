@@ -14,6 +14,8 @@ Which units each class sees is set in `COURSES` at the top of `docs/js/app.js`.
 
 - **The site** is the `docs/` folder. GitHub Pages serves it: Settings, Pages, Deploy from a branch, `main`, `/docs`.
 - **To change a lesson or a question,** edit the text files in the unit's folder in `content/`, then run `python3 tools/build.py`. The format is explained in [content/README.md](content/README.md).
+- **To write a worked solution,** follow [content/SOLUTIONS.md](content/SOLUTIONS.md): the formula, the substitution, each line of algebra, and every method a student might reasonably use, set out like an IB markscheme. The build stops on a solution that is too thin or whose method and answer codes do not add up to the marks.
+- **To check the working by computer,** run `python3 tools/check_steps.py` with the unit's folder name, such as `unit2`. It tests each equals sign and lists the lines to read by eye.
 - **To check answers by computer,** run `python3 tools/check_answers.py` and `python3 tools/check_unit2.py` (Math 9 Accelerated Units 1 and 2), and `python3 tools/check_m10a.py` (Math 10 Accelerated). They need sympy, and the last one also needs scipy.
 - **The Desmos key** is in `docs/js/config.js`. Lessons still work without it, but the graphs show a message.
 - **Animations** are single pages in `docs/animations/`, each with a storyboard. Add `?theme=dark` or `?theme=light`.

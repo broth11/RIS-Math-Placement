@@ -69,10 +69,31 @@ function html(t, P) {
 const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.h ? `<li class="mh">${inline(s.h)}</li>` : s.n ? `<li class="note"><b>Note:</b> ${inline(s.n)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
+  // A long chain of working breaks before its second and later relation signs, as in a markscheme.
+  r.querySelectorAll('.steps .txt .katex-html').forEach(k => {
+    const bases = [...k.children], sign = b => [...b.children].reverse().find(e => !e.classList.contains('mspace'));
+    let g, seen = 0, rel = null;
+    bases.forEach(b => {
+      if (rel && ++seen > 1) {
+        // The sign ends the previous piece. Move it, with the spaces around it, to the start of this one.
+        const move = [rel];
+        if (rel.previousElementSibling?.classList.contains('mspace')) move.unshift(rel.previousElementSibling);
+        if (rel.nextElementSibling) move.push(rel.nextElementSibling);
+        b.querySelector('.strut').after(...move);
+        g = null;
+      }
+      const e = sign(b);
+      rel = e?.classList.contains('mrel') ? e : null;
+      if (!g) { g = document.createElement('span'); g.className = 'piece'; b.before(g); }
+      g.append(b);
+    });
+  });
   // Keep punctuation on the same line as the math before it.
   r.querySelectorAll('.katex').forEach(k => {
     const n = k.parentNode.nextSibling, m = n && n.nodeType === 3 && !k.closest('.katex-display') && n.data.match(/^[.,;:?!)]+/);
     if (!m || k.parentNode.className) return;
+    const last = [...k.querySelectorAll('.piece')].pop();
+    if (last) { n.data = n.data.slice(m[0].length); last.append(m[0]); return; }
     const w = document.createElement('span');
     w.style.whiteSpace = 'nowrap';
     k.parentNode.before(w);

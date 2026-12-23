@@ -3919,7 +3919,7 @@ window.UNITS.a2={
        "text": "Find this zero to 3 significant figures.",
        "sol": [
         {
-         "w": "$x = 2.21 \\; (2.21431\\ldots)$",
+         "w": "$x = 2.21$ $(2.21431\\ldots)$",
          "r": "Graph $y = x^3 - 4x - 2$ and use G-Solv, then ROOT. Take the root between $2$ and $3$.",
          "m": "A1"
         }
@@ -3970,7 +3970,7 @@ window.UNITS.a2={
          "m": "M1"
         },
         {
-         "w": "$f(1.25) = 2.44140\\ldots - 5.85937\\ldots + 5 = 1.58 \\; (1.58203\\ldots)$",
+         "w": "$f(1.25) = 2.44140\\ldots - 5.85937\\ldots + 5 = 1.58$ $(1.58203\\ldots)$",
          "r": "Test the middle of the new interval.",
          "m": "A1"
         },
@@ -4650,7 +4650,7 @@ window.UNITS.a2={
          "m": "M1"
         },
         {
-         "w": "$(0.131, 5.06) \\; (0.131482\\ldots, 5.06460\\ldots)$",
+         "w": "$(0.131, 5.06)$ $(0.131482\\ldots, 5.06460\\ldots)$",
          "r": "Read both coordinates and round to 3 significant figures.",
          "m": "A1"
         }
@@ -4668,7 +4668,7 @@ window.UNITS.a2={
          "m": "M1"
         },
         {
-         "w": "$(2.54, -1.88) \\; (2.53518\\ldots, -1.87941\\ldots)$",
+         "w": "$(2.54, -1.88)$ $(2.53518\\ldots, -1.87941\\ldots)$",
          "r": "Read both coordinates and round to 3 significant figures.",
          "m": "A1"
         }
@@ -4696,7 +4696,7 @@ window.UNITS.a2={
          "m": "M1"
         },
         {
-         "w": "Maximum at $(-0.686, -1.46) \\; (-0.686140\\ldots, -1.45533\\ldots)$",
+         "w": "Maximum at $(-0.686, -1.46)$ $(-0.686140\\ldots, -1.45533\\ldots)$",
          "r": "Use G-Solv, then MAX. The first one is on the left.",
          "m": "A1"
         },
@@ -4706,7 +4706,7 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "w": "Maximum at $(2.19, 10.4) \\; (2.18614\\ldots, 10.3928\\ldots)$",
+         "w": "Maximum at $(2.19, 10.4)$ $(2.18614\\ldots, 10.3928\\ldots)$",
          "r": "Use MAX again and move right.",
          "m": "A1"
         }
@@ -4770,12 +4770,12 @@ window.UNITS.a2={
          "m": "M1"
         },
         {
-         "w": "$x = 3.39 \\; (3.39444\\ldots)$ cm",
+         "w": "$x = 3.39$ $(3.39444\\ldots)$ cm",
          "r": "The $x$-coordinate is the height.",
          "m": "A1"
         },
         {
-         "w": "$V = 655 \\; (654.977\\ldots)$ cm³",
+         "w": "$V = 655$ $(654.977\\ldots)$ cm³",
          "r": "The $y$-coordinate is the greatest volume.",
          "m": "A1"
         }
@@ -4793,7 +4793,7 @@ window.UNITS.a2={
          "m": "M1"
         },
         {
-         "w": "$x = 1.64 \\; (1.63895\\ldots)$ and $x = 5.50 \\; (5.50387\\ldots)$",
+         "w": "$x = 1.64$ $(1.63895\\ldots)$ and $x = 5.50$ $(5.50387\\ldots)$",
          "r": "Use G-Solv, then INTSECT, for each point inside the domain.",
          "m": "A1"
         },
@@ -5923,12 +5923,12 @@ window.UNITS.a2={
        "m": "M1"
       },
       {
-       "w": "$(-1.81, -5.27) \\; (-1.81003\\ldots, -5.27188\\ldots)$",
+       "w": "$(-1.81, -5.27)$ $(-1.81003\\ldots, -5.27188\\ldots)$",
        "r": "Read the minimum on the left.",
        "m": "A1"
       },
       {
-       "w": "$(1.64, -1.81) \\; (1.64178\\ldots, -1.81184\\ldots)$",
+       "w": "$(1.64, -1.81)$ $(1.64178\\ldots, -1.81184\\ldots)$",
        "r": "Move right to the second minimum.",
        "m": "A1"
       }
@@ -6267,7 +6267,7 @@ window.UNITS.a2={
        "m": "M1"
       },
       {
-       "w": "$4.56 \\; (4.56323\\ldots)$ m",
+       "w": "$4.56$ $(4.56323\\ldots)$ m",
        "r": "Read the $y$-coordinate of the maximum, which is at $t = 2.44097\\ldots$",
        "m": "A1"
       }
@@ -6280,12 +6280,12 @@ window.UNITS.a2={
      "text": "Find the least depth, and when it happens.",
      "sol": [
       {
-       "w": "$t = 9.56 \\; (9.55902\\ldots)$ h",
+       "w": "$t = 9.56$ $(9.55902\\ldots)$ h",
        "r": "Use G-Solv, then MIN, on $0 \\le t \\le 14$. The $x$-coordinate is the time.",
        "m": "A1"
       },
       {
-       "w": "$0.957 \\; (0.956760\\ldots)$ m",
+       "w": "$0.957$ $(0.956760\\ldots)$ m",
        "r": "The $y$-coordinate is the depth. It is less than $d(0) = 3$ and $d(14) = 6.92$.",
        "m": "A1"
       }
@@ -6308,7 +6308,7 @@ window.UNITS.a2={
        "m": "R1"
       },
       {
-       "w": "$t = 7.03 \\; (7.02864\\ldots)$ h",
+       "w": "$t = 7.03$ $(7.02864\\ldots)$ h",
        "r": "Graph $y = 2$ as well, and use G-Solv, then INTSECT.",
        "m": "A1"
       }

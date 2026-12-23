@@ -1027,7 +1027,7 @@ window.UNITS.a3={
        "text": "A team is chosen at random. Find the probability that it has at least one diver.",
        "sol": [
         {
-         "w": "$\\dfrac{736}{792} = \\dfrac{92}{99} = 0.929 \\; (0.929292\\ldots)$",
+         "w": "$\\dfrac{736}{792} = \\dfrac{92}{99} = 0.929$ $(0.929292\\ldots)$",
          "r": "Probability is the number of favorable teams divided by the number of all teams.",
          "m": "A1"
         }
@@ -1489,12 +1489,12 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$0.88^3 = 0.681 \\; (0.681472)$",
+         "w": "$0.88^3 = 0.681$ $(0.681472)$",
          "r": "Each student does something with probability $0.88$. The school is large, so treat the three choices as independent.",
          "m": "M1"
         },
         {
-         "w": "$1 - 0.681472 = 0.319 \\; (0.318528)$",
+         "w": "$1 - 0.681472 = 0.319$ $(0.318528)$",
          "r": "Subtract the unrounded value.",
          "m": "A1"
         }
@@ -2094,7 +2094,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= \\dfrac{8}{15} = 0.533 \\; (0.533333\\ldots)$",
+         "w": "$= \\dfrac{8}{15} = 0.533$ $(0.533333\\ldots)$",
          "r": "Combine $0.2 + \\tfrac13$.",
          "m": "A1"
         }
@@ -2217,7 +2217,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$p = 0.348 \\; (0.347920\\ldots)$",
+         "w": "$p = 0.348$ $(0.347920\\ldots)$",
          "r": "Reject $p = 1.55$, because a probability is at most $1$.",
          "m": "A1"
         }
@@ -2235,7 +2235,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.64 - 0.155840\\ldots = 0.484 \\; (0.484159\\ldots)$",
+         "w": "$= 0.64 - 0.155840\\ldots = 0.484$ $(0.484159\\ldots)$",
          "r": "Substitute the unrounded value of $p$.",
          "m": "A1"
         }
@@ -2461,7 +2461,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.517 \\; (0.517241\\ldots)$",
+         "w": "$= 0.517$ $(0.517241\\ldots)$",
          "r": "Divide the numerator by the denominator.",
          "m": "A1"
         }
@@ -2515,7 +2515,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.195 \\; (0.195071\\ldots)$",
+         "w": "$= 0.195$ $(0.195071\\ldots)$",
          "r": "Divide the numerator by the denominator.",
          "m": "A1"
         },
@@ -2620,7 +2620,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.529 \\; (0.529411\\ldots)$",
+         "w": "$= 0.529$ $(0.529411\\ldots)$",
          "r": "Divide the numerator by the denominator.",
          "m": "A1"
         }
@@ -3128,7 +3128,7 @@ window.UNITS.a3={
        "r": "The student left out $\\dbinom62$, the number of orders."
       },
       {
-       "w": "$= 0.246 \\; (0.24576)$",
+       "w": "$= 0.246$ $(0.24576)$",
        "r": "Multiply."
       }
      ],
@@ -3171,7 +3171,7 @@ window.UNITS.a3={
        "r": "The seeds are independent, so multiply $0.85$ ten times."
       },
       {
-       "w": "$= 0.803 \\; (0.803125\\ldots)$",
+       "w": "$= 0.803$ $(0.803125\\ldots)$",
        "r": "One calculation replaces ten cases."
       }
      ],
@@ -3211,7 +3211,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.230 \\; (0.230127\\ldots)$",
+         "w": "$= 0.230$ $(0.230127\\ldots)$",
          "r": "Evaluate on the calculator.",
          "m": "A1"
         },
@@ -3242,7 +3242,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.282 \\; (0.282429\\ldots)$",
+         "w": "$= 0.282$ $(0.282429\\ldots)$",
          "r": "Evaluate the power.",
          "m": "A1"
         }
@@ -3273,7 +3273,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.173 \\; (0.173034\\ldots)$",
+         "w": "$= 0.173$ $(0.173034\\ldots)$",
          "r": "Evaluate on the calculator.",
          "m": "A1"
         },
@@ -3304,7 +3304,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.867 \\; (0.866516\\ldots)$",
+         "w": "$= 0.867$ $(0.866516\\ldots)$",
          "r": "Work out the value on the calculator.",
          "m": "A1"
         }
@@ -3327,7 +3327,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$0.296630\\ldots \\times \\tfrac14 = 0.0742 \\; (0.0741577\\ldots)$",
+         "w": "$0.296630\\ldots \\times \\tfrac14 = 0.0742$ $(0.0741577\\ldots)$",
          "r": "Multiply by the probability of blue on the last spin.",
          "m": "A1"
         }
@@ -3396,12 +3396,12 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$p = 0.289 \\; (0.288758\\ldots)$",
+         "w": "$p = 0.289$ $(0.288758\\ldots)$",
          "r": "Use G-Solv, then INTSECT, for the first point.",
          "m": "A1"
         },
         {
-         "w": "$p = 0.519 \\; (0.518660\\ldots)$",
+         "w": "$p = 0.519$ $(0.518660\\ldots)$",
          "r": "Move right to the second point.",
          "m": "A1"
         }
@@ -3608,7 +3608,7 @@ window.UNITS.a3={
        "text": "$P(X \\le 4)$",
        "sol": [
         {
-         "w": "$P(X \\le 4) = 0.289 \\; (0.289206\\ldots)$",
+         "w": "$P(X \\le 4) = 0.289$ $(0.289206\\ldots)$",
          "r": "Use Bcd with lower $0$, upper $4$, $n = 16$ and $p = 0.35$.",
          "m": "A1"
         }
@@ -3626,7 +3626,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 1 - 0.840594\\ldots = 0.159 \\; (0.159405\\ldots)$",
+         "w": "$= 1 - 0.840594\\ldots = 0.159$ $(0.159405\\ldots)$",
          "r": "Use Bcd. You can also enter lower $8$ and upper $16$.",
          "m": "A1"
         }
@@ -3667,7 +3667,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 29.0 \\; (29.04)$",
+         "w": "$= 29.0$ $(29.04)$",
          "r": "Multiply. An expected value does not have to be a whole number.",
          "m": "A1"
         }
@@ -3690,7 +3690,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.225 \\; (0.225494\\ldots)$",
+         "w": "$= 0.225$ $(0.225494\\ldots)$",
          "r": "Subtract.",
          "m": "A1"
         }
@@ -3708,7 +3708,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.279 \\; (0.278691\\ldots)$",
+         "w": "$= 0.279$ $(0.278691\\ldots)$",
          "r": "Evaluate with the unrounded value.",
          "m": "A1"
         }
@@ -3736,7 +3736,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 1 - 0.617217\\ldots = 0.383 \\; (0.382782\\ldots)$",
+         "w": "$= 1 - 0.617217\\ldots = 0.383$ $(0.382782\\ldots)$",
          "r": "Use Bcd.",
          "m": "A1"
         }
@@ -3759,7 +3759,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.319 \\; (0.318968\\ldots)$",
+         "w": "$= 0.319$ $(0.318968\\ldots)$",
          "r": "Evaluate with the unrounded value.",
          "m": "A1"
         }
@@ -3793,7 +3793,7 @@ window.UNITS.a3={
          "h": "Method 2: Logarithms"
         },
         {
-         "w": "$n \\log 0.7 < \\log 0.01$, so $n > \\dfrac{\\log 0.01}{\\log 0.7} = 12.9 \\; (12.9113\\ldots)$",
+         "w": "$n \\log 0.7 < \\log 0.01$, so $n > \\dfrac{\\log 0.01}{\\log 0.7} = 12.9$ $(12.9113\\ldots)$",
          "r": "Take logarithms of $0.7^n < 0.01$. Dividing by $\\log 0.7$, which is negative, reverses the inequality.",
          "m": "A1"
         },
@@ -4010,7 +4010,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.202 \\; (0.202328\\ldots)$",
+         "w": "$= 0.202$ $(0.202328\\ldots)$",
          "r": "Use Ncd with lower $160$, upper $10^{99}$, $\\sigma = 12$ and $\\mu = 150$.",
          "m": "A1"
         }
@@ -4028,7 +4028,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.459 \\; (0.459210\\ldots)$",
+         "w": "$= 0.459$ $(0.459210\\ldots)$",
          "r": "Use Ncd with lower $140$, upper $155$, $\\sigma = 12$ and $\\mu = 150$.",
          "m": "A1"
         }
@@ -4056,7 +4056,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.0401 \\; (0.0400591\\ldots)$",
+         "w": "$= 0.0401$ $(0.0400591\\ldots)$",
          "r": "Use Ncd with lower $-10^{99}$, upper $498$, $\\sigma = 4$ and $\\mu = 505$.",
          "m": "A1"
         }
@@ -4097,7 +4097,7 @@ window.UNITS.a3={
          "m": "A1"
         },
         {
-         "w": "$= 0.110 \\; (0.110058\\ldots)$",
+         "w": "$= 0.110$ $(0.110058\\ldots)$",
          "r": "Divide the unrounded values.",
          "m": "A1"
         }
@@ -4125,7 +4125,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.0548 \\; (0.0547992\\ldots)$",
+         "w": "$= 0.0548$ $(0.0547992\\ldots)$",
          "r": "Use Ncd with lower $40$, upper $10^{99}$, $\\sigma = 5$ and $\\mu = 32$.",
          "m": "A1"
         }
@@ -4148,7 +4148,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$= 0.300 \\; (0.300416\\ldots)$",
+         "w": "$= 0.300$ $(0.300416\\ldots)$",
          "r": "Subtract.",
          "m": "A1"
         }
@@ -4366,7 +4366,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$a = 70.1 \\; (70.0704\\ldots)$",
+         "w": "$a = 70.1$ $(70.0704\\ldots)$",
          "r": "Use InvN with tail Left, area $0.75$, $\\sigma = 9$ and $\\mu = 64$.",
          "m": "A1"
         }
@@ -4384,7 +4384,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$k = 78.8 \\; (78.8036\\ldots)$",
+         "w": "$k = 78.8$ $(78.8036\\ldots)$",
          "r": "Use InvN with tail Left and area $0.95$.",
          "m": "A1"
         }
@@ -4412,12 +4412,12 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "Lower: $P(X < a) = 0.05$, so $a = 22.2 \\; (22.2430\\ldots)$ cm",
+         "w": "Lower: $P(X < a) = 0.05$, so $a = 22.2$ $(22.2430\\ldots)$ cm",
          "r": "Use InvN with area $0.05$, $\\sigma = 3.5$ and $\\mu = 28$.",
          "m": "A1"
         },
         {
-         "w": "Upper: $P(X < b) = 0.95$, so $b = 33.8 \\; (33.7569\\ldots)$ cm",
+         "w": "Upper: $P(X < b) = 0.95$, so $b = 33.8$ $(33.7569\\ldots)$ cm",
          "r": "Use InvN with area $0.95$. Check: both are $5.757$ cm from the mean.",
          "m": "A1"
         }
@@ -4435,7 +4435,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$\\text{IQR} = Q_3 - Q_1 = 4.72 \\; (4.72142\\ldots)$ cm",
+         "w": "$\\text{IQR} = Q_3 - Q_1 = 4.72$ $(4.72142\\ldots)$ cm",
          "r": "Subtract the unrounded values.",
          "m": "A1"
         }
@@ -4468,7 +4468,7 @@ window.UNITS.a3={
          "m": "M1"
         },
         {
-         "w": "$\\mu = 40 + 6(0.524400\\ldots) = 43.1 \\; (43.1464\\ldots)$",
+         "w": "$\\mu = 40 + 6(0.524400\\ldots) = 43.1$ $(43.1464\\ldots)$",
          "r": "Multiply by $6$, then solve for $\\mu$.",
          "m": "A1"
         }
@@ -4496,12 +4496,12 @@ window.UNITS.a3={
          "m": "A1"
         },
         {
-         "w": "$8 = 2.12317\\ldots\\,\\sigma$, so $\\sigma = 3.77 \\; (3.76794\\ldots)$",
+         "w": "$8 = 2.12317\\ldots\\,\\sigma$, so $\\sigma = 3.77$ $(3.76794\\ldots)$",
          "r": "Subtract the first equation from the second to remove $\\mu$.",
          "m": "A1"
         },
         {
-         "w": "$\\mu = 12 + 1.28155\\ldots(3.76794\\ldots) = 16.8 \\; (16.8288\\ldots)$",
+         "w": "$\\mu = 12 + 1.28155\\ldots(3.76794\\ldots) = 16.8$ $(16.8288\\ldots)$",
          "r": "Substitute the unrounded $\\sigma$ into the first equation.",
          "m": "A1"
         }
@@ -5179,7 +5179,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.427 \\; (0.427215\\ldots)$",
+       "w": "$= 0.427$ $(0.427215\\ldots)$",
        "r": "Multiply.",
        "m": "A1"
       }
@@ -5284,7 +5284,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.0863 \\; (0.0862944\\ldots)$",
+       "w": "$= 0.0863$ $(0.0862944\\ldots)$",
        "r": "Divide the numerator by the denominator.",
        "m": "A1"
       }
@@ -5334,7 +5334,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.928 \\; (0.928176\\ldots)$",
+       "w": "$= 0.928$ $(0.928176\\ldots)$",
        "r": "Divide the numerator by the denominator.",
        "m": "A1"
       }
@@ -5424,7 +5424,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.306 \\; (0.306062\\ldots)$",
+       "w": "$= 0.306$ $(0.306062\\ldots)$",
        "r": "Work out the value on the calculator.",
        "m": "A1"
       },
@@ -5455,7 +5455,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.00850 \\; (0.00850173\\ldots)$",
+       "w": "$= 0.00850$ $(0.00850173\\ldots)$",
        "r": "Multiply.",
        "m": "A1"
       }
@@ -5505,7 +5505,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.0598 \\; (0.0597567\\ldots)$",
+       "w": "$= 0.0598$ $(0.0597567\\ldots)$",
        "r": "Subtract.",
        "m": "A1"
       }
@@ -5537,7 +5537,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.733 \\; (0.733313\\ldots)$",
+       "w": "$= 0.733$ $(0.733313\\ldots)$",
        "r": "Use Ncd with lower $0.25$, upper $0.35$, $\\sigma = 0.04$ and $\\mu = 0.28$.",
        "m": "A1"
       }
@@ -5550,7 +5550,7 @@ window.UNITS.a3={
      "text": "Of $300$ people, about how many have a time under $0.22$ s?",
      "sol": [
       {
-       "w": "$P(X < 0.22) = 0.0668 \\; (0.0668072\\ldots)$",
+       "w": "$P(X < 0.22) = 0.0668$ $(0.0668072\\ldots)$",
        "r": "Use Ncd with lower $-10^{99}$ and upper $0.22$.",
        "m": "M1"
       },
@@ -5592,7 +5592,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$\\mu = 15 + 1.6(1.88079\\ldots) = 18.0 \\; (18.0092\\ldots)$ hours",
+       "w": "$\\mu = 15 + 1.6(1.88079\\ldots) = 18.0$ $(18.0092\\ldots)$ hours",
        "r": "Multiply by $1.6$, then solve for $\\mu$.",
        "m": "A1"
       }
@@ -5610,7 +5610,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$k = 20.1 \\; (20.0597\\ldots)$ hours",
+       "w": "$k = 20.1$ $(20.0597\\ldots)$ hours",
        "r": "Use InvN with area $0.9$, $\\sigma = 1.6$ and the unrounded mean.",
        "m": "A1"
       }
@@ -5665,7 +5665,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= \\dfrac{6}{11} = 0.545 \\; (0.545454\\ldots)$",
+       "w": "$= \\dfrac{6}{11} = 0.545$ $(0.545454\\ldots)$",
        "r": "Simplify the fraction.",
        "m": "A1"
       }
@@ -5706,7 +5706,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.496 \\; (0.496107\\ldots)$",
+       "w": "$= 0.496$ $(0.496107\\ldots)$",
        "r": "Multiply.",
        "m": "A1"
       }
@@ -5877,7 +5877,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.589 \\; (0.589473\\ldots)$",
+       "w": "$= 0.589$ $(0.589473\\ldots)$",
        "r": "Divide the numerator by the denominator.",
        "m": "A1"
       }
@@ -5895,7 +5895,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.377 \\; (0.376841\\ldots)$",
+       "w": "$= 0.377$ $(0.376841\\ldots)$",
        "r": "Work out the value on the calculator.",
        "m": "A1"
       }
@@ -5929,7 +5929,7 @@ window.UNITS.a3={
        "h": "Method 2: Logarithms"
       },
       {
-       "w": "$n \\log 0.9525 \\ge \\log 0.5$, so $n \\le \\dfrac{\\log 0.5}{\\log 0.9525} = 14.2 \\; (14.2431\\ldots)$",
+       "w": "$n \\log 0.9525 \\ge \\log 0.5$, so $n \\le \\dfrac{\\log 0.5}{\\log 0.9525} = 14.2$ $(14.2431\\ldots)$",
        "r": "Take logarithms. Dividing by $\\log 0.9525$, which is negative, reverses the inequality.",
        "m": "A1"
       },
@@ -5981,7 +5981,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.0548 \\; (0.0547992\\ldots)$",
+       "w": "$= 0.0548$ $(0.0547992\\ldots)$",
        "r": "Use Ncd with lower $-10^{99}$, upper $6.6$, $\\sigma = 0.5$ and $\\mu = 7.4$.",
        "m": "A1"
       }
@@ -5999,7 +5999,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$d = 7.92 \\; (7.91821\\ldots)$ cm",
+       "w": "$d = 7.92$ $(7.91821\\ldots)$ cm",
        "r": "Use InvN with area $0.85$, $\\sigma = 0.5$ and $\\mu = 7.4$.",
        "m": "A1"
       }
@@ -6022,7 +6022,7 @@ window.UNITS.a3={
        "m": "M1"
       },
       {
-       "w": "$= 0.264 \\; (0.264181\\ldots)$",
+       "w": "$= 0.264$ $(0.264181\\ldots)$",
        "r": "Subtract.",
        "m": "A1"
       }

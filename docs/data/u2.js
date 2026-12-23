@@ -4167,7 +4167,7 @@ window.UNITS.u2={
       {
        "label": "b",
        "marks": 2,
-       "text": "Does the stone ever reach $8$ meters? Use the discriminant.",
+       "text": "Does the stone ever reach $8$ meters? Show how you know.",
        "sol": [
         {
          "h": "Method 1: Discriminant"

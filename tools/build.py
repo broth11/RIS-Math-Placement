@@ -18,6 +18,18 @@ UNITS = {
 def err(where, msg):
     errors.append(f"{where}: {msg}")
 
+def unrounded(w):
+    """End the maths before a bracketed unrounded value, so that a narrow screen can start a new line there."""
+    def cut(m):
+        bits, depth = [""], 0
+        for b in re.split(r"( \\; (?=\())", m[1]):
+            if b == r" \; " and depth == 0: bits.append("")
+            else:
+                bits[-1] += b
+                depth += len(re.findall(r"(?<!\\)\{|\\left", b)) - len(re.findall(r"(?<!\\)\}|\\right", b))
+        return " ".join(f"${b}$" for b in bits)
+    return re.sub(r"(?<!\$)\$([^$]+)\$(?!\$)", cut, w)
+
 def step(line, where, marked):
     """'>> working || reason || code', '# Method 1: name' or '!> note'. Codes (M1, A1, R1, AG) are for FRQs only."""
     if line.startswith("#"):
@@ -25,7 +37,7 @@ def step(line, where, marked):
     if line.startswith("!>"):
         return {"n": line[2:].strip()}
     bits = [b.strip() for b in line[2:].split("||")]
-    out = {"w": bits[0], "r": bits[1] if len(bits) > 1 else ""}
+    out = {"w": unrounded(bits[0]), "r": bits[1] if len(bits) > 1 else ""}
     if marked:
         out["m"] = bits[2] if len(bits) > 2 else ""
         if not re.fullmatch(r"([MAR]\d)*|AG", out["m"]): err(where, f"unknown mark code {out['m']!r}")

@@ -990,7 +990,7 @@ A stone's height is $h = -5t^2 + 10t + 2$ meters after $t$ seconds.
 >> $t = \dfrac{10 \pm \sqrt{140}}{10} = \dfrac{10 \pm 2\sqrt{35}}{10}$ || $100 + 40 = 140$, and $\sqrt{140} = \sqrt{4 \times 35} = 2\sqrt{35}$. || A1
 >> $t = \dfrac{5 + \sqrt{35}}{5}$ seconds || Divide every term by $2$. Reject the value with $-$, because it is negative. || A1
 = $t = \dfrac{5 + \sqrt{35}}{5}$ seconds
-(b) [2] Does the stone ever reach $8$ meters? Use the discriminant.
+(b) [2] Does the stone ever reach $8$ meters? Show how you know.
 # Method 1: Discriminant
 >> $-5t^2 + 10t + 2 = 8$, so $-5t^2 + 10t - 6 = 0$ || Set $h = 8$, then subtract $8$ from both sides. || M1
 >> $b^2 - 4ac = 10^2 - 4(-5)(-6) = 100 - 120 = -20 < 0$, so no || The discriminant is negative, so there is no real time. || R1

@@ -206,7 +206,7 @@ window.UNITS.a1={
          "m": "M1"
         },
         {
-         "w": "$x = -0.646 \\; (-0.645751\\ldots)$ or $x = 4.65 \\; (4.64575\\ldots)$",
+         "w": "$x = -0.646$ $(-0.645751\\ldots)$ or $x = 4.65$ $(4.64575\\ldots)$",
          "r": "Use G-Solv, then ROOT. Move right to get the second root.",
          "m": "A1"
         },
@@ -248,7 +248,7 @@ window.UNITS.a1={
          "m": "M1"
         },
         {
-         "w": "$x = -0.317 \\; (-0.316624\\ldots)$ or $x = 6.32 \\; (6.31662\\ldots)$",
+         "w": "$x = -0.317$ $(-0.316624\\ldots)$ or $x = 6.32$ $(6.31662\\ldots)$",
          "r": "Use G-Solv, then ROOT, for each intercept.",
          "m": "A1"
         },
@@ -297,12 +297,12 @@ window.UNITS.a1={
          "m": "M1"
         },
         {
-         "w": "$(1.44, -3.12) \\; (1.43844\\ldots, -3.12310\\ldots)$",
+         "w": "$(1.44, -3.12)$ $(1.43844\\ldots, -3.12310\\ldots)$",
          "r": "Use G-Solv, then INTSECT, for the first point.",
          "m": "A1"
         },
         {
-         "w": "$(5.56, 5.12) \\; (5.56155\\ldots, 5.12310\\ldots)$",
+         "w": "$(5.56, 5.12)$ $(5.56155\\ldots, 5.12310\\ldots)$",
          "r": "Move right for the second point.",
          "m": "A1"
         },
@@ -3700,7 +3700,7 @@ window.UNITS.a1={
          "m": ""
         },
         {
-         "w": "$x = 8.09 \\; (8.09016\\ldots)$ or $x = -3.09$",
+         "w": "$x = 8.09$ $(8.09016\\ldots)$ or $x = -3.09$",
          "r": "Evaluate. Reject the negative value, because $0 \\le x \\le 12$.",
          "m": "A1"
         },
@@ -3713,7 +3713,7 @@ window.UNITS.a1={
          "h": "Method 2: Graphing calculator"
         },
         {
-         "w": "$x = 8.09 \\; (8.09016\\ldots)$",
+         "w": "$x = 8.09$ $(8.09016\\ldots)$",
          "r": "Graph $y_1 = d(x)$ and $y_2 = 4$, and use G-Solv, then INTSECT.",
          "m": "A1"
         },
@@ -4038,7 +4038,7 @@ window.UNITS.a1={
          "m": "M1"
         },
         {
-         "w": "Greatest area $49.3 \\; (49.2672\\ldots)$, at $x = 2.30940\\ldots$",
+         "w": "Greatest area $49.3$ $(49.2672\\ldots)$, at $x = 2.30940\\ldots$",
          "r": "Use G-Solv, then MAX, and read both coordinates.",
          "m": "A1"
         },
@@ -4092,12 +4092,12 @@ window.UNITS.a1={
          "m": "M1"
         },
         {
-         "w": "Greatest area $37.9 \\; (37.9259\\ldots)$, at $x = 5.33333\\ldots$",
+         "w": "Greatest area $37.9$ $(37.9259\\ldots)$, at $x = 5.33333\\ldots$",
          "r": "Read both coordinates of the maximum point.",
          "m": "A1"
         },
         {
-         "w": "$y = 8(5.33333\\ldots) - (5.33333\\ldots)^2 = 14.2 \\; (14.2222\\ldots)$, so $Q = (5.33, 14.2)$",
+         "w": "$y = 8(5.33333\\ldots) - (5.33333\\ldots)^2 = 14.2$ $(14.2222\\ldots)$, so $Q = (5.33, 14.2)$",
          "r": "Substitute the unrounded $x$ into the curve, not into the area.",
          "m": "A1"
         }
@@ -4319,12 +4319,12 @@ window.UNITS.a1={
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$t = -\\dfrac{b}{2a} = -\\dfrac{12}{2(-4.9)} = 1.22 \\; (1.22448\\ldots)$ s",
+         "w": "$t = -\\dfrac{b}{2a} = -\\dfrac{12}{2(-4.9)} = 1.22$ $(1.22448\\ldots)$ s",
          "r": "The greatest height is at the vertex. Substitute $a = -4.9$ and $b = 12$.",
          "m": "A1"
         },
         {
-         "w": "$h(1.22448\\ldots) = -4.9(1.22448\\ldots)^2 + 12(1.22448\\ldots) + 8 = 15.3 \\; (15.3469\\ldots)$ m",
+         "w": "$h(1.22448\\ldots) = -4.9(1.22448\\ldots)^2 + 12(1.22448\\ldots) + 8 = 15.3$ $(15.3469\\ldots)$ m",
          "r": "Substitute the unrounded time into $h$.",
          "m": "A1"
         },
@@ -4332,12 +4332,12 @@ window.UNITS.a1={
          "h": "Method 2: Graphing calculator"
         },
         {
-         "w": "$t = 1.22 \\; (1.22448\\ldots)$ s",
+         "w": "$t = 1.22$ $(1.22448\\ldots)$ s",
          "r": "Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then MAX. The $x$-coordinate is the time.",
          "m": "A1"
         },
         {
-         "w": "Greatest height $15.3 \\; (15.3469\\ldots)$ m",
+         "w": "Greatest height $15.3$ $(15.3469\\ldots)$ m",
          "r": "The $y$-coordinate is the height.",
          "m": "A1"
         }
@@ -4363,7 +4363,7 @@ window.UNITS.a1={
          "m": ""
         },
         {
-         "w": "$t = 2.99 \\; (2.99424\\ldots)$ s",
+         "w": "$t = 2.99$ $(2.99424\\ldots)$ s",
          "r": "Reject $t = -0.545$, because the ball is thrown at $t = 0$.",
          "m": "A1"
         },
@@ -4371,7 +4371,7 @@ window.UNITS.a1={
          "h": "Method 2: Graphing calculator"
         },
         {
-         "w": "$t = 2.99 \\; (2.99424\\ldots)$ s",
+         "w": "$t = 2.99$ $(2.99424\\ldots)$ s",
          "r": "Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then ROOT. Take the positive root.",
          "m": "A1"
         }
@@ -4574,7 +4574,7 @@ window.UNITS.a1={
          "m": "M1"
         },
         {
-         "w": "$x = \\dfrac{-40 + \\sqrt{40^2 - 4(4)(-100)}}{2(4)} = 2.07 \\; (2.07106\\ldots)$",
+         "w": "$x = \\dfrac{-40 + \\sqrt{40^2 - 4(4)(-100)}}{2(4)} = 2.07$ $(2.07106\\ldots)$",
          "r": "Solve $4x^2 + 40x - 100 = 0$ for the positive value, with the formula or G-Solv, then ROOT.",
          "m": "A1"
         },
@@ -7542,12 +7542,12 @@ window.UNITS.a1={
        "h": "Method 1: Graphing calculator"
       },
       {
-       "w": "$x = -1.44 \\; (-1.44397\\ldots)$",
+       "w": "$x = -1.44$ $(-1.44397\\ldots)$",
        "r": "Graph $y = 0.4x^2 - 1.5x - 3$ and use G-Solv, then ROOT.",
        "m": "A1"
       },
       {
-       "w": "$x = 5.19 \\; (5.19397\\ldots)$",
+       "w": "$x = 5.19$ $(5.19397\\ldots)$",
        "r": "Move right to the second root.",
        "m": "A1"
       },
@@ -7581,7 +7581,7 @@ window.UNITS.a1={
        "m": "M1"
       },
       {
-       "w": "$x = 1.35 \\; (1.35165\\ldots)$ or $x = 7.40 \\; (7.39834\\ldots)$",
+       "w": "$x = 1.35$ $(1.35165\\ldots)$ or $x = 7.40$ $(7.39834\\ldots)$",
        "r": "Use G-Solv, then INTSECT, for each point.",
        "m": "A1"
       },
@@ -8895,7 +8895,7 @@ window.UNITS.a1={
        "m": "A1"
       },
       {
-       "w": "Area $= 2.4 \\times 7.56 = 18.1 \\; (18.144)$ m²",
+       "w": "Area $= 2.4 \\times 7.56 = 18.1$ $(18.144)$ m²",
        "r": "Multiply width by height.",
        "m": "A1"
       }
@@ -8913,7 +8913,7 @@ window.UNITS.a1={
        "m": "M1"
       },
       {
-       "w": "Greatest area $20.8 \\; (20.7846\\ldots)$ m²",
+       "w": "Greatest area $20.8$ $(20.7846\\ldots)$ m²",
        "r": "Graph $y = 18x - 2x^3$ for $0 < x < 3$ and use G-Solv, then MAX.",
        "m": "A1"
       },

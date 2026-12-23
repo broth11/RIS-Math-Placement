@@ -20,6 +20,8 @@ button:disabled{opacity:.5;cursor:default}
 h1,h2,h3{letter-spacing:-.02em;line-height:1.15;text-wrap:balance;margin:0}
 .muted{color:var(--muted)}
 .katex{font-size:1.08em}
+.txt .katex .base{margin:.1em 0}   /* room between stacked fractions */
+.katex .piece{display:inline-block;margin:.08em 0;max-width:100%}
 .katex-display{overflow-x:auto;overflow-y:hidden;margin:.7em 0}
 .bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 clamp(12px,2vw,24px);background:var(--surface);border-bottom:1px solid var(--line)}
 .brand{font-weight:800;letter-spacing:-.02em;text-decoration:none;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
