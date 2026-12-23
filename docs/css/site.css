@@ -185,6 +185,9 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
 .sc .steps .mk{line-height:2}
 .sc .steps .r{grid-column:1/-1;grid-row:2;font-size:14.5px}
 .sc .ans{padding:10px 16px}
+.steps li.mh{display:block;padding:11px 16px 8px;font:700 14.5px/1.35 var(--ui);color:var(--accent);background:var(--accent-soft);border-top:1px solid var(--line)}
+.steps li.mh+li{border-top:0}
+.key{font-weight:500;margin-left:8px}
 .rate{padding:14px 16px;display:none;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end;border-bottom:1px solid var(--line)}
 .open .rate{display:flex}
 .rate p{margin:0 6px 0 0;font-weight:600}
@@ -198,7 +201,6 @@ div.cls{background:transparent;border-style:dashed;color:var(--muted)}
  .work.open{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
  .open .row{grid-template-columns:minmax(0,1fr)}
  .open .sc{border-left:0;border-top:1px solid var(--line)}
- .open .colhead .sc{display:none}
 }
 
 /* Unit set start and results */

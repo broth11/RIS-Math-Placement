@@ -66,7 +66,7 @@ function html(t, P) {
     return `<p>${inline(b)}</p>`;
   }).join('');
 }
-const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m ? `[${s.m}]` : ''}</span>` : ''}</li>`).join('')}</ol>`;
+const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.h ? `<li class="mh">${inline(s.h)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
   // Keep punctuation on the same line as the math before it.
@@ -248,7 +248,7 @@ function show(i) {
    <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="sp"></span>${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
    ${mc ? head(`${mk ? 'Your answer' : 'Choose an answer'} · ${marks}`, 'Solution') + row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,
        `${steps(q.sol)}<p class="ans">${'ABCD'[q.opts.findIndex(o => o.ok)]}</p>`)
-     : head(`${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}${t ? '. Work on paper. You will mark it at the end.' : ''}`, 'Solution')
+     : head(`${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}${t ? '. Work on paper. You will mark it at the end.' : ''}`, 'Solution <span class="key">M method · A answer · R reason · AG given</span>')
        + q.parts.map((p, k) => row(k, p.label ? `Part ${p.label}` : 'Question', `<div class="ask part"><span class="pl">${p.label ? `${p.label})` : ''}</span><div class="txt">${partText(p.text)}</div><span class="pm">[${p.marks}]</span></div>`,
          `${steps(p.sol, true)}<p class="ans">${inline(p.ans)}</p>${mk ? stepper(q, k) : ''}`)).join('')
        + (t || mk ? '' : `<div class="rate"><p>How did it go?</p>${[['right', 'Got it'], ['wrong', 'Not yet']].map(([k, n]) => `<button data-rate="${k}" aria-pressed="${D.q[q.id]?.s === k}">${n}</button>`).join('')}</div>`)}

@@ -19,12 +19,33 @@ def err(where, msg):
     errors.append(f"{where}: {msg}")
 
 def step(line, where, marked):
-    """'>> working || reason || marks'. Marks are needed in FRQs only."""
+    """'>> working || reason || code', or '# Method 1: name'. Codes (M1, A1, R1, AG) are for FRQs only."""
+    if line.startswith("#"):
+        return {"h": line[1:].strip()}
     bits = [b.strip() for b in line[2:].split("||")]
     out = {"w": bits[0], "r": bits[1] if len(bits) > 1 else ""}
     if marked:
-        out["m"] = int(bits[2]) if len(bits) > 2 and bits[2] else 0
+        out["m"] = bits[2] if len(bits) > 2 else ""
+        if not re.fullmatch(r"([MAR]\d)*|AG", out["m"]): err(where, f"unknown mark code {out['m']!r}")
+    if out["r"].rstrip(".").lower() in THIN: err(where, f"the reason {out['r']!r} does not say what was done")
     return out
+
+# Reasons that name no step. content/SOLUTIONS.md says what to write instead.
+THIN = {"solve", "simplify", "evaluate", "calculate", "substitute", "use the formula", "rearrange", "expand",
+        "factor", "either method works", "use a calculator", "read both coordinates", "collect terms", "divide", "combine"}
+
+def methods(sol):
+    """The complete solutions in a list of steps: what comes before the first method, one method, then '# Then'."""
+    before, ways, after, now = [], [], [], None
+    for s in sol:
+        if "h" in s:
+            if s["h"] == "Then": now = after
+            else: ways.append([]); now = ways[-1]
+        else: (before if now is None else now).append(s)
+    return [before + w + after for w in ways or [[]]]
+
+def worth(steps):
+    return sum(int(d) for s in steps for d in re.findall(r"\d", s["m"]))
 
 def parse(path):
     """Split a file into (header, body lines) blocks."""
@@ -47,7 +68,7 @@ def mcq(kind, body, qid):
         if re.match(r"[*-] .*::", l):
             t, fb = l[2:].split("::", 1)
             opts.append({"t": t.strip(), "fb": fb.strip(), "ok": l[0] == "*"})
-        elif l.startswith(">>"):
+        elif l.startswith((">>", "#")):
             sol.append(step(l, qid, False))
         elif not opts:
             stem.append(l)
@@ -68,7 +89,7 @@ def frq(head, body, qid):
         m = re.match(r"\((\w?)\) \[(\d+)\] ?(.*)", l)
         if m:
             q["parts"].append({"label": m[1], "marks": int(m[2]), "text": m[3], "sol": [], "ans": ""})
-        elif l.startswith(">>"):
+        elif l.startswith((">>", "#")):
             q["parts"][-1]["sol"].append(step(l, qid, True))
         elif l.startswith("= "):
             q["parts"][-1]["ans"] = l[2:].strip()
@@ -79,8 +100,9 @@ def frq(head, body, qid):
     q["stem"] = text(stem)
     for p in q["parts"]:
         p["text"] = p["text"].strip()
-        got = sum(s["m"] for s in p["sol"])
-        if got != p["marks"]: err(qid, f"part {p['label']}: steps give {got}, part is worth {p['marks']}")
+        for i, way in enumerate(methods(p["sol"]), 1):
+            if worth(way) != p["marks"]: err(qid, f"part {p['label']}, method {i}: codes give {worth(way)}, part is worth {p['marks']}")
+            if p["marks"] > 1 and len(way) < 2: err(qid, f"part {p['label']}, method {i}: {p['marks']} marks but only {len(way)} line")
         if not p["ans"]: err(qid, f"part {p['label']}: no final answer")
     if not q["parts"]: err(qid, "no parts")
     q["marks"] = sum(p["marks"] for p in q["parts"])
