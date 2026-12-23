@@ -76,7 +76,7 @@ Let $h(x) = (k - 3)x^4 + (k^2 - 9)x^3 + 5x - 1$, where $k$ is a constant.
 = $k = -3$, down at both ends
 ?? solve(k**2-9,k)==[-3,3]
 
-@@page 2 | Adding, subtracting and multiplying polynomials | 2.03 | 1 | Polynomial operations | NC
+@@page 2 | Adding, subtracting and multiplying polynomials | 2.03 | 1 | Polynomial operations | NC | mai
 Combine polynomials of any length and write the result in standard form.
 @@mcq First step
 How many products do you write when you expand $(x^2 - 2x + 3)(x^3 + x - 4)$, before combining like terms?

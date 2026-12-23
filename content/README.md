@@ -20,6 +20,8 @@ A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the q
 | `[[normal 150 12 \| 160 oo]]` | A normal curve: mean and standard deviation, then the shaded interval |
 | `[[nl -5 5 \| [-3,2) U (4,oo)]]` | A number line. Name a row with `P: [-3,2)`. A third number after the ends sets the tick step. |
 
+A graph or diagram inside a question part is shown with the question on the left, labeled with its part, and comes into view when the student reaches that part.
+
 In `set.txt`, `@@mcq` and `@@frq` also begin with the pages the question uses, such as `@@frq 5,7 | On-level | title`.
 
 Math goes between dollar signs, in LaTeX.

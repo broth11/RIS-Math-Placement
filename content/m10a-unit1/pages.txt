@@ -155,7 +155,7 @@ One solution of $2x^2 + kx - 12 = 0$ is $x = 4$.
 = $y = \pm 2$
 ?? set(solveset(2*x**4-5*x**2-12,x,S.Reals))=={2,-2}
 
-@@page 3 | Completing the square and vertex form | 1.03 | 2 | Solving quadratics | NC
+@@page 3 | Completing the square and vertex form | 1.03 | 2 | Solving quadratics | NC | mai
 Rewrite a quadratic in vertex form, and use that form to solve it or to find its vertex.
 @@mcq First step
 To complete the square for $x^2 - 10x$, which number do you add?
@@ -234,7 +234,7 @@ Let $f(x) = x^2 - 2px + p + 6$, where $p$ is a constant.
 = $\tfrac{25}{4}$
 ?? maximum(-p**2+p+6,p)==R(25,4)
 
-@@page 4 | The quadratic formula | 1.04 | 3 | Solving quadratics | NC
+@@page 4 | The quadratic formula | 1.04 | 3 | Solving quadratics | NC | mai
 Use the quadratic formula, and choose a sensible method for a given equation.
 @@mcq First step
 To use the quadratic formula on $3x^2 = 5 - 2x$, what are $a$, $b$ and $c$?
@@ -384,7 +384,7 @@ A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm
 = From $28$ cm to $40$ cm
 ?? 4*5+8==28 and 4*8+8==40
 
-@@page 6 | The discriminant | 1.06 | 4, 5 | Inequalities and the discriminant | NC
+@@page 6 | The discriminant | 1.06 | 4, 5 | Inequalities and the discriminant | NC | mai
 Use $b^2 - 4ac$ to count real solutions and to find unknown coefficients.
 @@mcq Definition
 What is the discriminant of $2x^2 - 3x + 5 = 0$?
@@ -697,7 +697,7 @@ The points $O(0, 0)$, $P(x, 0)$ and $Q(x, y)$ form a triangle, where $Q$ is on $
 = The base also changes, and $A(4) = 32$ is smaller
 ?? (4*x**2-x**3/2).subs(x,4)==32
 
-@@page 10 | Practical problems with quadratics | 1.09 | 1, 3, 5 | Optimization and modeling | C
+@@page 10 | Practical problems with quadratics | 1.09 | 1, 3, 5 | Optimization and modeling | C | mai
 Build a quadratic from a situation, solve it, and check that the answer makes sense.
 @@mcq First step
 A farmer has $60$ m of fence for three sides of a rectangular pen. A wall is the fourth side. Each side next to the wall is $x$ m long. How long is the side opposite the wall?
@@ -858,7 +858,7 @@ The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The
 = $y = 2x^3 - 2x^2 + 3x - 3$
 ?? True
 
-@@page 12 | Classifying numbers | 1.12 | 4 | Complex numbers | NC
+@@page 12 | Classifying numbers | 1.12 | 4 | Complex numbers | NC | mai
 Name the number sets that a number belongs to, from natural numbers to complex numbers.
 @@mcq Definition
 Which number is irrational?

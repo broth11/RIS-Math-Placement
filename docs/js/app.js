@@ -9,7 +9,7 @@ const COURSES = {
   'math-10-accelerated': {name: 'Math 10 Accelerated', based: 'Math 9 Accelerated', units: ['u1', 'u2'], first: 3,
     later: ['Function Modeling and Regression', 'Functions and Transformations', 'Univariate Statistics', 'Probability', 'Triangle Trigonometry', 'Geometry and 3D Trigonometry']},
   'ib-mai-hl': {name: 'IB MAI HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4, only: p => p.mai,
-    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that match its placement test.',
+    note: 'IB MAI HL does not expect every skill in Math 10 Accelerated, so this page lists only the ones that its placement test uses or that students need before the course starts.',
     later: ['Exponential and Logarithmic Functions', 'Trigonometry']},
   'ib-maa-hl': {name: 'IB MAA HL', based: 'Math 10 Accelerated', units: ['a1', 'a2', 'a3'], first: 4,
     later: ['Exponential and Logarithmic Functions', 'Rational Functions', 'Trigonometry']},
@@ -54,7 +54,7 @@ function html(t, P) {
   return t.split(/\n\s*\n/).filter(b => b.trim()).map(b => {
     b = b.trim();
     let m;
-    if ((m = b.match(/^\[\[(plot|venn|tree|normal) (.+)\]\]$/))) return figure(m[1], m[2]);
+    if ((m = b.match(/^\[\[(plot|venn|tree|normal) (.+)\]\]$/))) return `<figure class="fgw">${figure(m[1], m[2])}</figure>`;
     if ((m = b.match(/^\[\[desmos ([\w-]+)\]\]$/))) return `<div class="fig"><div class="dg" data-g="${m[1]}"><p class="nograph">Loading the Desmos graph…</p></div><div class="cap">${inline(P.graphs[m[1]].cap)}</div></div>`;
     if ((m = b.match(/^\[\[anim ([\w-]+) \| (.+)\]\]$/))) return `<div class="fig"><iframe class="anim" data-a="${m[1]}" title="Animation: ${esc(m[2])}" src="animations/${m[1]}.html?transparent&theme=${theme()}"></iframe><div class="cap">${inline(m[2])}</div></div>`;
     if (/^\[\[nl /.test(b) && /\]\]$/.test(b)) return numberLine(b.slice(5, -2));
@@ -226,33 +226,84 @@ function stops() {
   }).join('');
   const c = $('[aria-current]', s); s.scrollLeft = c.offsetLeft - s.offsetLeft - s.clientWidth / 2 + 22;
 }
+// Text and figures of the parts. A figure that belongs to a part is shown with the stem, where it stays in view.
+const isFig = b => /^\[\[(plot|venn|tree|normal) /.test(b.trim());
+const blocks = t => t.split(/\n\s*\n/);
+function partFigures(q) {
+  return (q.parts || []).flatMap((p, k) => blocks(p.text).filter(isFig).map(f =>
+    `<div class="xfig" data-pi="${k}"><p class="for">For part (${p.label})${k < q.parts.length - 1 ? ' onwards' : ''}</p>${html(f)}</div>`)).join('');
+}
+const partText = t => blocks(t).map(b => isFig(b) ? `<div class="infig">${html(b)}</div>` : html(b)).join('');
 function show(i) {
-  S.i = i;
+  S.i = i; S.fig = -1; S.keep = null;
   const q = S.qs[i], mc = q.type === 'mcq', mk = S.mode === 'mark', t = S.mode === 'test';
   if (t) { T().i = i; (T().seen ||= {})[q.id] = 1; save(); }
-  $('.work').className = 'work' + (mk ? ' open' : '');
-  const title = mc ? `Question ${i + 1}` : `${i + 1}. ${q.title}`;
-  $('.work').innerHTML = `<section class="q" tabindex="0" aria-label="Question"><div class="meta"><span class="tag">${mc ? q.kind : q.level}</span>${q.marks} mark${q.marks > 1 ? 's' : ''}${q.calc == null ? '' : `<span class="calc">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}</div><h1>${inline(title)}</h1><div class="txt">${html(q.stem)}</div>
-   ${S.qs[0].pages && !t ? `<p class="links">Uses ${useLinks(q.pages)}</p>` : ''}</section>
-  <section class="a" aria-label="Your answer">${t ? (mc ? '' : '<div class="acts muted">Write your working on paper. You will mark it at the end.</div>') : mk ? '' : `<div class="acts"><button id="sol" aria-expanded="false">Show solution</button><span class="muted">${mc ? 'Choose an answer.' : 'Work on paper, then check.'}</span></div>`}
-   ${mc ? `<div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div>`
-     : q.parts.map(p => `<div class="part"><span class="pl">${p.label ? `(${p.label})` : ''}</span><div class="txt">${html(p.text)}</div><span class="pm">[${p.marks}]</span></div>`).join('')}
-   <div class="pnav"><button id="pv" ${i ? '' : 'disabled'}>← Previous</button>${i < S.qs.length - 1 ? '<button class="primary" id="nx">Next question →</button>' : S.mode === 'practice' ? `<a class="btn primary" href="${S.end[1]}">${S.end[0]}</a>` : t ? '<button class="primary" id="finish2">Finish the test</button>' : '<button class="primary" id="results">See your results</button>'}</div></section>
-  <section class="s" aria-label="Solution">${t ? '' : solution(q, mk)}</section>`;
+  const w = $('.work'); w.className = 'work' + (mk ? ' open' : '');
+  const title = mc ? `Question ${i + 1}` : `${i + 1}. ${q.title}`, marks = `${q.marks} mark${q.marks > 1 ? 's' : ''}`;
+  const head = (left, right) => `<div class="row colhead"><div>${left}</div><div class="sc">${right}</div></div>`;
+  const row = (k, name, ask, sol) => `<section class="row" data-pi="${k}" aria-label="${name}">${ask}${t ? '' : `<div class="sc">${sol}</div>`}</section>`;
+  w.innerHTML = `<section class="q" tabindex="0" aria-label="Question"><h1>${inline(title)}${S.qs[0].pages && !t ? `<span class="info"><button aria-label="Skills in this question" aria-expanded="false" id="info">i</button></span>` : ''}</h1>
+   ${S.qs[0].pages && !t ? `<p class="links" id="links" hidden>Uses ${useLinks(q.pages)}</p>` : ''}<div class="txt">${html(q.stem)}${partFigures(q)}</div></section>
+  <section class="ws" tabindex="0" aria-label="${mc ? 'Options' : 'Parts'}${t ? '' : ' and solution'}">
+   <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="sp"></span>${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
+   ${mc ? head(`${mk ? 'Your answer' : 'Choose an answer'} · ${marks}`, 'Solution') + row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,
+       `${steps(q.sol)}<p class="ans">${'ABCD'[q.opts.findIndex(o => o.ok)]}</p>`)
+     : head(`${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}${t ? '. Work on paper. You will mark it at the end.' : ''}`, 'Solution')
+       + q.parts.map((p, k) => row(k, p.label ? `Part ${p.label}` : 'Question', `<div class="ask part"><span class="pl">${p.label ? `${p.label})` : ''}</span><div class="txt">${partText(p.text)}</div><span class="pm">[${p.marks}]</span></div>`,
+         `${steps(p.sol, true)}<p class="ans">${inline(p.ans)}</p>${mk ? stepper(q, k) : ''}`)).join('')
+       + (t || mk ? '' : `<div class="rate"><p>How did it go?</p>${[['right', 'Got it'], ['wrong', 'Not yet']].map(([k, n]) => `<button data-rate="${k}" aria-pressed="${D.q[q.id]?.s === k}">${n}</button>`).join('')}</div>`)}
+   <div class="pnav"><button id="pv" ${i ? '' : 'disabled'}>← Previous</button>${i < S.qs.length - 1 ? '<button class="primary" id="nx">Next question →</button>' : S.mode === 'practice' ? `<a class="btn primary" href="${S.end[1]}">${S.end[0]}</a>` : t ? '<button class="primary" id="finish2">Finish the test</button>' : '<button class="primary" id="results">See your results</button>'}</div></section>`;
   if (mc && t && T().a[q.id] != null) press(T().a[q.id]);
   if (mc && mk) { const a = T().a[q.id]; paint(q, a, true); }
-  typeset($('.work')); stops();
-  $('.q').scrollTop = 0; if (innerWidth <= 900) scrollTo(0, 0);
+  typeset(w); stops();
+  if (PHONE.matches) scrollTo(0, 0);
+  const ws = $('.ws');
+  ws.addEventListener('scroll', () => requestAnimationFrame(syncStem), {passive: true});
+  fitter.disconnect();
+  [ws, ...ws.querySelectorAll('.ask')].forEach(e => fitter.observe(e));
   sideCounts();
 }
-const press = k => document.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', b.dataset.k == k));
-function solution(q, mk) {
-  if (q.type === 'mcq') return `<div class="in"><h2>Solution</h2>${steps(q.sol)}<p class="ans">${'ABCD'[q.opts.findIndex(o => o.ok)]}</p></div>`;
-  return `<div class="in"><h2>Solution</h2>${q.parts.map((p, k) => `<h3>${p.label ? `Part (${p.label})` : 'Working'}${mk ? stepper(q, k) : ''}</h3>${steps(p.sol, true)}<p class="ans">${inline(p.ans)}</p>`).join('')}
-  ${mk ? '' : `<div class="rate"><p>How did it go?</p>${[['right', 'Got it'], ['wrong', 'Not yet']].map(([k, n]) => `<button data-rate="${k}" aria-pressed="${D.q[q.id]?.s === k}">${n}</button>`).join('')}</div>`}</div>`;
+
+/* ---------- scrolling: each question part stays beside its own solution, and the figure stays in view ---------- */
+const PHONE = matchMedia('(max-width: 600px)');
+const fitter = new ResizeObserver(() => fit());
+// A part sticks below the action bar while its solution scrolls. A part taller than the pane sticks by its bottom edge,
+// so all of it can be read. When the solution is under the part, only short parts stick, to leave room to read.
+function fit() {
+  const ws = $('.ws'); if (!ws || !S) return;
+  const bar = $('.acts', ws).offsetHeight, room = ws.clientHeight - bar;
+  ws.querySelectorAll('.ask').forEach(a => {
+    const under = getComputedStyle(a.parentNode).gridTemplateColumns.split(' ').length < 2, h = a.offsetHeight;
+    a.style.position = under && h > room * .4 ? 'static' : '';
+    a.style.top = (h <= room ? bar : ws.clientHeight - h) + 'px';
+  });
+  // While the solution slides open or shut, hold the part that was being read in place.
+  if (S.keep && performance.now() < S.keep.until) {
+    const by = S.keep.row.getBoundingClientRect().top - S.keep.y;
+    if (Math.abs(by) > 1) (PHONE.matches ? document.scrollingElement : ws).scrollTop += by;
+  }
 }
+// Reading down the parts brings the stem to the figure that the current part uses, if the stem is too long to show it all.
+function syncStem() {
+  const q = $('.q'), ws = $('.ws');
+  if (!S || !q || PHONE.matches || q.scrollHeight <= q.clientHeight + 4) return;
+  const figs = [...q.querySelectorAll('.fgw')], pi = f => +(f.closest('.xfig')?.dataset.pi ?? 0);
+  if (!figs.length) return;
+  const box = ws.getBoundingClientRect(), end = ws.scrollTop + ws.clientHeight >= ws.scrollHeight - 2;
+  const line = end ? box.bottom - 40 : box.top + ws.clientHeight * .35;   // where the student is reading
+  let part = -1;
+  if (ws.scrollTop > 0) ws.querySelectorAll('.row[data-pi]').forEach(r => { if (r.getBoundingClientRect().top <= line) part = +r.dataset.pi; });
+  const k = figs.reduce((a, f, j) => pi(f) <= part ? j : a, -1);
+  if (k === S.fig) return;
+  S.fig = k;
+  q.querySelectorAll('.xfig').forEach(x => x.classList.toggle('on', x.contains(figs[k] || null)));
+  const f = figs[k]?.closest('.xfig') || figs[k];
+  q.scrollTo({top: f ? Math.max(0, Math.min(f.offsetTop - 16, f.offsetTop + f.offsetHeight - q.clientHeight + 16)) : 0,
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+const press = k => document.querySelectorAll('.opt').forEach(b => b.setAttribute('aria-pressed', b.dataset.k == k));
 const got = (q, k) => T().m[q.id]?.[k] ?? 0;
-const stepper = (q, k) => `<span class="stepper"><button data-d="-1" data-p="${k}" aria-label="One mark fewer">−</button><span><span id="mk${k}">${got(q, k)}</span> of ${q.parts[k].marks}</span><button data-d="1" data-p="${k}" aria-label="One mark more">+</button></span>`;
+const stepper = (q, k) => `<div class="stepper"><b>Your marks</b><button data-d="-1" data-p="${k}" aria-label="One mark fewer">−</button><span><span id="mk${k}">${got(q, k)}</span> of ${q.parts[k].marks}</span><button data-d="1" data-p="${k}" aria-label="One mark more">+</button></div>`;
 function paint(q, k, final) {
   const o = q.opts[k], ok = o?.ok;
   document.querySelectorAll('.opt').forEach((b, j) => {
@@ -264,10 +315,15 @@ function paint(q, k, final) {
   $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : ''}"><b>${ok ? 'Correct' : final ? 'Not correct' : 'Not yet. Try again.'}</b><div class="txt">${html(o.fb)}</div></div>`;
 }
 function setOpen(on) {
-  $('.work').classList.toggle('open', on);
   const b = $('#sol'); if (!b) return;
+  const ws = $('.ws'), top = PHONE.matches ? 0 : ws.getBoundingClientRect().top + $('.acts', ws).offsetHeight;
+  const row = [...ws.querySelectorAll('.row[data-pi]')].find(r => r.getBoundingClientRect().bottom > top + 24);
+  if (row && (PHONE.matches || ws.scrollTop > 0)) S.keep = {row, y: row.getBoundingClientRect().top, until: performance.now() + 450};
+  $('.work').classList.toggle('open', on);
   b.textContent = on ? 'Hide solution' : 'Show solution'; b.setAttribute('aria-expanded', on);
-  if (on && innerWidth <= 900) $('.s').scrollIntoView();
+  b.classList.toggle('primary', !on);
+  fit();
+  if (on && PHONE.matches && S.qs[S.i].type === 'mcq') $('.row .sc:not(.colhead .sc)', ws).scrollIntoView({block: 'nearest'});
 }
 function answer(k) {
   const q = S.qs[S.i];
@@ -350,6 +406,7 @@ app.addEventListener('click', e => {
   else if (b.dataset.k) answer(+b.dataset.k);
   else if (b.id === 'nx') show(S.i + 1);
   else if (b.id === 'pv') show(S.i - 1);
+  else if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); }
   else if (b.id === 'sol') setOpen(!$('.work').classList.contains('open'));
   else if (b.id === 'finish' || b.id === 'finish2') finish();
   else if (b.id === 'results') location.hash = to(U, 'set-results');
@@ -363,6 +420,7 @@ addEventListener('keydown', e => {
   if (!S || e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.key === 'ArrowRight' && S.i < S.qs.length - 1) show(S.i + 1);
   if (e.key === 'ArrowLeft' && S.i) show(S.i - 1);
+  if (e.key.toLowerCase() === 'm') setOpen(!$('.work').classList.contains('open'));
 });
 route();
 })();

@@ -984,7 +984,7 @@ window.UNITS.a1={
     }
    ],
    "calc": false,
-   "mai": false
+   "mai": true
   },
   {
    "n": 4,
@@ -1308,7 +1308,7 @@ window.UNITS.a1={
     }
    ],
    "calc": false,
-   "mai": false
+   "mai": true
   },
   {
    "n": 5,
@@ -1946,7 +1946,7 @@ window.UNITS.a1={
     }
    ],
    "calc": false,
-   "mai": false
+   "mai": true
   },
   {
    "n": 7,
@@ -3261,7 +3261,7 @@ window.UNITS.a1={
     }
    ],
    "calc": true,
-   "mai": false
+   "mai": true
   },
   {
    "n": 11,
@@ -3941,7 +3941,7 @@ window.UNITS.a1={
     }
    ],
    "calc": false,
-   "mai": false
+   "mai": true
   },
   {
    "n": 13,
