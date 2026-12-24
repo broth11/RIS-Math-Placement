@@ -1188,40 +1188,157 @@ window.UNITS.e5={
  ],
  "set": [
   {
-   "id": "e5-s-m1",
+   "id": "e5-a-s-m1",
    "type": "mcq",
-   "kind": "Conclusion",
-   "stem": "The lines in a system have the same slope and different $y$-intercepts. The system has",
+   "kind": "Read a graph",
+   "stem": "The graphs of $y = x - 1$ and $y = -x + 3$ are shown. What is the solution of the system?\n\n[[plot -2 6 -3 6 | grid | line 1,-1 | line -1,3 | pt 2,1 e (2, 1)]]",
    "opts": [
     {
-     "t": "infinitely many solutions",
-     "fb": "That needs the same intercept too.",
+     "t": "$(1, 2)$",
+     "fb": "The coordinates are the wrong way round.",
      "ok": false
     },
     {
-     "t": "no solution",
-     "fb": "The lines are parallel and never meet.",
+     "t": "$(2, 1)$",
+     "fb": "The point is on both lines.",
      "ok": true
     },
     {
-     "t": "one solution",
-     "fb": "That needs different slopes.",
+     "t": "$(3, 0)$",
+     "fb": "This point is only on $y = -x + 3$.",
      "ok": false
     },
     {
-     "t": "two solutions",
-     "fb": "Two different lines meet at most once.",
+     "t": "$(1, 0)$",
+     "fb": "This point is only on $y = x - 1$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-2]]",
-     "c": "Parallel lines never cross."
+     "w": "$1 = 2 - 1$ and $1 = -2 + 3$",
+     "r": "The solution is where the lines cross. Check it in both equations."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "To solve $y = 3x - 1$ and $2x + y = 9$ by substitution, you write",
+   "opts": [
+    {
+     "t": "$3x - 1 = 9$",
+     "fb": "The $2x$ has been lost.",
+     "ok": false
     },
     {
-     "w": "Parallel lines never cross",
-     "r": "Compare slopes, then intercepts."
+     "t": "$2(3x - 1) + y = 9$",
+     "fb": "$3x - 1$ equals $y$, not $x$.",
+     "ok": false
+    },
+    {
+     "t": "$2x + 3x = 9 - 1$",
+     "fb": "The $-1$ moves to the other side as $+1$.",
+     "ok": false
+    },
+    {
+     "t": "$2x + (3x - 1) = 9$",
+     "fb": "Replace $y$ in the second equation.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2x + (3x - 1) = 9$",
+     "r": "$y$ equals $3x - 1$, so put that in place of $y$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-m3",
+   "type": "mcq",
+   "kind": "Add the equations",
+   "stem": "You add $3x + 2y = 7$ and $5x - 2y = 1$. The result is",
+   "opts": [
+    {
+     "t": "$2x = 6$",
+     "fb": "That comes from subtracting, and the $y$ terms would not cancel.",
+     "ok": false
+    },
+    {
+     "t": "$8x + 4y = 8$",
+     "fb": "The $y$ terms cancel.",
+     "ok": false
+    },
+    {
+     "t": "$8x = 8$",
+     "fb": "$2y + (-2y) = 0$.",
+     "ok": true
+    },
+    {
+     "t": "$8x = 6$",
+     "fb": "$7 + 1 = 8$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(3x + 5x) + (2y - 2y) = 7 + 1$",
+     "r": "Add the left sides and add the right sides."
+    },
+    {
+     "w": "$8x = 8$",
+     "r": "The $y$ terms cancel."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-m4",
+   "type": "mcq",
+   "kind": "How many",
+   "stem": "How many solutions does the system $y = 2x + 3$ and $y = 2x - 1$ have?",
+   "opts": [
+    {
+     "t": "one",
+     "fb": "Lines with the same slope do not cross once.",
+     "ok": false
+    },
+    {
+     "t": "none",
+     "fb": "The lines are parallel.",
+     "ok": true
+    },
+    {
+     "t": "infinitely many",
+     "fb": "That needs the same intercept too.",
+     "ok": false
+    },
+    {
+     "t": "two",
+     "fb": "Two straight lines cannot cross twice.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Same slope $2$, different intercepts $3$ and $-1$",
+     "r": "Parallel lines never meet."
     }
    ],
    "marks": 1,
@@ -1231,46 +1348,239 @@ window.UNITS.e5={
    "calc": true
   },
   {
-   "id": "e5-s-f1",
+   "id": "e5-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Solve the system",
+   "title": "Draw and solve",
+   "stem": "The system is $y = x + 1$ and $y = -2x + 7$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Draw both lines on the same axes.",
+     "sol": [
+      {
+       "w": "Points for $y = x + 1$: $(0, 1)$, $(3, 4)$. For $y = -2x + 7$: $(0, 7)$, $(3, 1)$.",
+       "r": "Find two points on each line.",
+       "m": "M1"
+      },
+      {
+       "w": "[[plot -2 6 -2 9 | grid | line 1,1 | line -2,7 | pt 2,3 e (2, 3)]]",
+       "r": "Draw both lines through their points.",
+       "m": "A1"
+      }
+     ],
+     "ans": "two lines crossing at $(2, 3)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write the solution and check it in both equations.",
+     "sol": [
+      {
+       "w": "$(2, 3)$",
+       "r": "Read the point where the lines cross.",
+       "m": "A1"
+      },
+      {
+       "w": "$3 = 2 + 1$ and $3 = -2(2) + 7$",
+       "r": "Substitute $x = 2$, $y = 3$ into each equation.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$(2, 3)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Substitute",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 4,
-     "text": "Solve $4x + 3y = 6$ and $2x - y = 8$.",
+     "text": "Solve $y = 2x - 3$ and $3x + 2y = 15$.",
      "sol": [
       {
-       "w": "$y = 2x - 8$",
-       "r": "Solve the second equation for $y$.",
+       "w": "$3x + 2(2x - 3) = 15$",
+       "r": "Substitute $2x - 3$ for $y$.",
        "m": "M1"
       },
       {
-       "w": "$4x + 3(2x - 8) = 6$",
-       "r": "Substitute into the first equation.",
+       "w": "$7x - 6 = 15$, so $x = 3$",
+       "r": "Multiply out, collect like terms and solve.",
        "m": "M1"
       },
       {
-       "w": "$10x = 30$, so $x = 3$",
-       "r": "Expand, then solve for $x$.",
+       "w": "$y = 2(3) - 3 = 3$",
+       "r": "Substitute $x = 3$ back into the first equation.",
        "m": "A1"
       },
       {
-       "w": "$y = -2$",
-       "r": "Substitute back for $y$.",
+       "w": "$(3, 3)$",
+       "r": "Write both values as a point.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -2 8 -5 5 | grid | line -1.3333,2 | dash 2,-8 | pt 3,-2 e (3, −2)]]",
-       "c": "The two lines cross at (3, −2)."
       }
      ],
-     "ans": "$(3, -2)$"
+     "ans": "$(3, 3)$"
     }
    ],
    "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Eliminate",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $2x + 3y = 16$ and $4x - 3y = 14$.",
+     "sol": [
+      {
+       "w": "$6x = 30$",
+       "r": "Add the two equations, so that the $y$ terms cancel.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 5$",
+       "r": "Divide both sides by $6$.",
+       "m": "A1"
+      },
+      {
+       "w": "$2(5) + 3y = 16$",
+       "r": "Substitute $x = 5$ into the first equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 2$",
+       "r": "Solve for $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(5, 2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "How many solutions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How many solutions do $4x - 2y = 6$ and $y = 2x - 3$ have? Explain.",
+     "sol": [
+      {
+       "w": "$4x - 2y = 6$ gives $y = 2x - 3$",
+       "r": "Solve the first equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "Infinitely many",
+       "r": "The two equations are the same line.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Infinitely many"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Change one number in $y = 2x - 3$ so that there is no solution.",
+     "sol": [
+      {
+       "w": "Keep the slope $2$ and change the constant",
+       "r": "Parallel lines have equal slopes and different intercepts.",
+       "m": "M1"
+      },
+      {
+       "w": "For example, $y = 2x + 1$",
+       "r": "Any constant other than $-3$ works.",
+       "m": "A1"
+      }
+     ],
+     "ans": "For example, $y = 2x + 1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two angles",
+   "stem": "Two angles are supplementary, so they add to $180^\\circ$. The larger angle is $20^\\circ$ less than three times the smaller angle.\n\n[[geo auto 260 140 | seg -6,0 6,0 | seg 0,0 3.2,3.8 | name 2,0.8 x° | name -2,0.8 y°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system for the smaller angle $x$ and the larger angle $y$.",
+     "sol": [
+      {
+       "w": "$x + y = 180$",
+       "r": "The two angles make a straight line.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 3x - 20$",
+       "r": "Write \"three times the smaller, less $20$\".",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x + y = 180$, $y = 3x - 20$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find both angles.",
+     "sol": [
+      {
+       "w": "$x + (3x - 20) = 180$",
+       "r": "Substitute the second equation into the first.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 50$",
+       "r": "Solve $4x = 200$.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 130$",
+       "r": "Substitute back into $y = 3x - 20$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$50^\\circ$ and $130^\\circ$"
+    }
+   ],
+   "marks": 5,
    "pages": [
     2,
     3
@@ -1278,101 +1588,546 @@ window.UNITS.e5={
    "calc": true
   },
   {
-   "id": "e5-s-f2",
+   "id": "e5-a-s-f6",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Coins",
-   "stem": "A box holds $32$ coins. Each is a $5$-baht coin or a $10$-baht coin, and together they are worth $245$ baht.",
+   "level": "Multistage",
+   "title": "A head start",
+   "stem": "Lin walks $4$ meters each second and starts $20$ meters ahead. Tom runs $6$ meters each second from the start line.\n\n[[plot 0 16 0 100 | seg 0,20 16,84 cc | seg 0,0 16,96 cc | name 12,62 Lin | name 12,82 Tom | xl time (s) | yl distance (m)]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Write a system of equations.",
+     "text": "Write the distance $d$ from the start line after $t$ seconds for each person.",
      "sol": [
       {
-       "w": "$a + b = 32$",
-       "r": "Count the coins of both kinds.",
+       "w": "$d = 4t + 20$ for Lin",
+       "r": "Use speed times time plus the head start.",
        "m": "A1"
       },
       {
-       "w": "$5a + 10b = 245$",
-       "r": "Add the values of the coins.",
+       "w": "$d = 6t$ for Tom",
+       "r": "Tom starts at $0$.",
        "m": "A1"
       }
      ],
-     "ans": "$a + b = 32$ and $5a + 10b = 245$"
+     "ans": "$d = 4t + 20$, $d = 6t$"
     },
     {
      "label": "b",
-     "marks": 3,
-     "text": "How many coins of each kind are there?",
+     "marks": 2,
+     "text": "When does Tom catch Lin?",
      "sol": [
       {
-       "w": "$5a + 5b = 160$",
-       "r": "Multiply the first equation by $5$.",
+       "w": "$6t = 4t + 20$",
+       "r": "Set the two distances equal.",
        "m": "M1"
       },
       {
-       "w": "$5b = 85$, so $b = 17$",
-       "r": "Subtract from the second equation.",
-       "m": "A1"
-      },
-      {
-       "w": "$a = 15$",
-       "r": "Use the first equation again.",
+       "w": "$t = 10$ seconds",
+       "r": "Solve the equation.",
        "m": "A1"
       }
      ],
-     "ans": "$15$ five-baht and $17$ ten-baht coins"
+     "ans": "$10$ s"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "If Lin ran at $6$ meters each second, would Tom ever catch Lin? Explain.",
+     "sol": [
+      {
+       "w": "The lines $d = 6t + 20$ and $d = 6t$ are parallel",
+       "r": "They have the same slope and different intercepts.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "Parallel lines never meet.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
     }
    ],
-   "marks": 5,
+   "marks": 6,
    "pages": [
     1,
-    3
+    4
    ],
    "calc": true
-  },
+  }
+ ],
+ "setb": [
   {
-   "id": "e5-s-m2",
+   "id": "e5-b-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which point is the solution of $y = x + 5$ and $y = -3x + 1$?",
+   "kind": "Work backward",
+   "stem": "Which system has the solution $(1, 3)$?",
    "opts": [
     {
-     "t": "$(1, 6)$",
+     "t": "$y = 2x + 1$ and $x + y = 4$",
+     "fb": "The point makes both equations true.",
+     "ok": true
+    },
+    {
+     "t": "$y = 2x + 1$ and $x + y = 5$",
      "fb": "It is only on the first line.",
      "ok": false
     },
     {
-     "t": "$(4, -1)$",
-     "fb": "The coordinates are swapped.",
+     "t": "$y = 3x$ and $x - y = 2$",
+     "fb": "$1 - 3 = -2$, not $2$.",
      "ok": false
     },
     {
-     "t": "$(0, 1)$",
-     "fb": "It is only on the second line.",
+     "t": "$y = x + 3$ and $y = 2x + 1$",
+     "fb": "$1 + 3 = 4$, not $3$.",
      "ok": false
-    },
-    {
-     "t": "$(-1, 4)$",
-     "fb": "Both equations are true there.",
-     "ok": true
     }
    ],
    "sol": [
     {
-     "f": "[[plot -5 4 -2 8 | grid | line 1,5 | dash -3,1 | pt -1,4 w (−1, 4)]]",
-     "c": ""
-    },
-    {
-     "w": "$-1 + 5 = 4$ and $-3(-1) + 1 = 4$",
-     "r": "Test the point in both equations."
+     "w": "$3 = 2(1) + 1$ and $1 + 3 = 4$",
+     "r": "Substitute $x = 1$ and $y = 3$ into both equations."
     }
    ],
    "marks": 1,
    "pages": [
     1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-m2",
+   "type": "mcq",
+   "kind": "Substitute",
+   "stem": "If $x = 2y + 1$ and $3x - y = 8$, then $y$ is",
+   "opts": [
+    {
+     "t": "$3$",
+     "fb": "That is the value of $x$.",
+     "ok": false
+    },
+    {
+     "t": "$1$",
+     "fb": "$3(2y + 1) - y = 8$ gives $5y = 5$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac75$",
+     "fb": "The $3$ must multiply the $1$ as well.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{11}{5}$",
+     "fb": "$3$ is subtracted from both sides, not added.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3(2y + 1) - y = 8$",
+     "r": "Replace $x$ with $2y + 1$."
+    },
+    {
+     "w": "$5y + 3 = 8$, so $y = 1$",
+     "r": "Multiply out, then solve."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-m3",
+   "type": "mcq",
+   "kind": "Multiply first",
+   "stem": "In $2x + 3y = 8$ and $4x - y = 2$, which step lets you eliminate $x$ by adding?",
+   "opts": [
+    {
+     "t": "Multiply the first equation by $2$",
+     "fb": "$4x + 4x$ does not cancel.",
+     "ok": false
+    },
+    {
+     "t": "Multiply the second equation by $3$",
+     "fb": "That prepares $y$, not $x$.",
+     "ok": false
+    },
+    {
+     "t": "Multiply the first equation by $-2$",
+     "fb": "It becomes $-4x - 6y = -16$.",
+     "ok": true
+    },
+    {
+     "t": "Multiply the second equation by $-4$",
+     "fb": "$-16x$ and $2x$ do not cancel.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-2(2x + 3y) = -2(8)$ gives $-4x - 6y = -16$",
+     "r": "Make the $x$ terms opposites."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-m4",
+   "type": "mcq",
+   "kind": "Missing number",
+   "stem": "For which $c$ does $y = 3x - 2$ and $6x - 2y = c$ have infinitely many solutions?",
+   "opts": [
+    {
+     "t": "$c = 4$",
+     "fb": "$6x - 2(3x - 2) = 4$.",
+     "ok": true
+    },
+    {
+     "t": "$c = 2$",
+     "fb": "Then there is no solution.",
+     "ok": false
+    },
+    {
+     "t": "$c = -2$",
+     "fb": "Both sides of the equation are multiplied by $2$.",
+     "ok": false
+    },
+    {
+     "t": "$c = -4$",
+     "fb": "Watch the sign: $-2 \\times -2 = +4$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$6x - 2(3x - 2) = c$",
+     "r": "Substitute $y = 3x - 2$."
+    },
+    {
+     "w": "$4 = c$",
+     "r": "The $x$ terms cancel, so the statement is true only if $c = 4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Read two lines",
+   "stem": "The graph shows two lines.\n\n[[plot -2 6 -2 6 | grid | line 0.5,1 | line -1,4 | tag 4.5,3.4 n L | tag 0,4 w M]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the equation of each line.",
+     "sol": [
+      {
+       "w": "$L$: $y = \\dfrac12 x + 1$",
+       "r": "Read the intercept and count the rise over run.",
+       "m": "A1"
+      },
+      {
+       "w": "$M$: $y = -x + 4$",
+       "r": "Read the intercept and count the rise over run.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = \\dfrac12 x + 1$ and $y = -x + 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the solution of the system.",
+     "sol": [
+      {
+       "w": "The lines cross at $(2, 2)$",
+       "r": "Read the point of intersection.",
+       "m": "M1"
+      },
+      {
+       "w": "Check: $\\dfrac12 (2) + 1 = 2$ and $-2 + 4 = 2$",
+       "r": "Substitute into both equations.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(2, 2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two numbers",
+   "stem": "One number is $3$ more than twice another. Their sum is $27$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the two numbers using a system.",
+     "sol": [
+      {
+       "w": "$y = 2x + 3$",
+       "r": "Write the first sentence with $x$ for the smaller number.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + y = 27$",
+       "r": "Write the second sentence.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + 2x + 3 = 27$, so $x = 8$",
+       "r": "Substitute and solve.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 19$",
+       "r": "Substitute $x = 8$ into $y = 2x + 3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ and $19$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "At a café",
+   "stem": "Three coffees and two cakes cost $255$ baht. Five coffees and two cakes cost $365$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the price of one coffee and of one cake.",
+     "sol": [
+      {
+       "w": "$3c + 2k = 255$ and $5c + 2k = 365$",
+       "r": "Write one equation for each order.",
+       "m": "M1"
+      },
+      {
+       "w": "$2c = 110$, so $c = 55$",
+       "r": "Subtract the first equation from the second.",
+       "m": "M1"
+      },
+      {
+       "w": "$3(55) + 2k = 255$",
+       "r": "Substitute $c = 55$.",
+       "m": "A1"
+      },
+      {
+       "w": "$k = 45$ baht",
+       "r": "Solve for $k$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "coffee $55$ baht, cake $45$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two phone plans",
+   "stem": "Plan A costs $200 + 5x$ baht and plan B costs $150 + 5x$ baht for $x$ minutes.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Do the two plans ever cost the same? Explain.",
+     "sol": [
+      {
+       "w": "Same slope $5$, different fixed fees",
+       "r": "Compare the two expressions.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The lines are parallel, so plan B is always $50$ baht cheaper.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Plan B changes its price per minute so that the plans cost the same after $25$ minutes. What is the new price per minute?",
+     "sol": [
+      {
+       "w": "$150 + 25k = 200 + 5(25)$",
+       "r": "Set the costs equal at $x = 25$.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = 7$ baht",
+       "r": "Solve $25k = 175$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A rectangle",
+   "stem": "The perimeter of a rectangle is $46$ cm. The length is $5$ cm more than twice the width.\n\n[[geo auto | poly 0,0 17,0 17,6 0,6 | side 17,0 0,0 l | side 17,6 17,0 w]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system for the length $l$ and width $w$.",
+     "sol": [
+      {
+       "w": "$2l + 2w = 46$",
+       "r": "Use the perimeter.",
+       "m": "A1"
+      },
+      {
+       "w": "$l = 2w + 5$",
+       "r": "Write the second sentence.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2l + 2w = 46$, $l = 2w + 5$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the area of the rectangle.",
+     "sol": [
+      {
+       "w": "$2(2w + 5) + 2w = 46$",
+       "r": "Substitute the second equation into the first.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = 6$ and $l = 17$",
+       "r": "Solve $6w = 36$, then find $l$.",
+       "m": "A1"
+      },
+      {
+       "w": "Area $= 17 \\times 6 = 102$ cm²",
+       "r": "Multiply length by width.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$102$ cm²"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e5-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Tickets",
+   "stem": "A show sells $150$ tickets. Adult tickets cost $120$ baht and student tickets cost $80$ baht. The total is $14800$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system for the number of adult tickets $a$ and student tickets $s$.",
+     "sol": [
+      {
+       "w": "$a + s = 150$",
+       "r": "Count the tickets.",
+       "m": "A1"
+      },
+      {
+       "w": "$120a + 80s = 14800$",
+       "r": "Add the money.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a + s = 150$, $120a + 80s = 14800$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "How many of each kind were sold?",
+     "sol": [
+      {
+       "w": "$80a + 80s = 12000$",
+       "r": "Multiply the first equation by $80$.",
+       "m": "M1"
+      },
+      {
+       "w": "$40a = 2800$, so $a = 70$",
+       "r": "Subtract from the second equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$s = 80$",
+       "r": "Use $a + s = 150$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$70$ adult, $80$ student"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "Could $150$ tickets ever bring in $19000$ baht? Explain.",
+     "sol": [
+      {
+       "w": "No, because $150$ adult tickets bring in only $18000$ baht",
+       "r": "The most possible is when every ticket is an adult ticket.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    4
    ],
    "calc": true
   }

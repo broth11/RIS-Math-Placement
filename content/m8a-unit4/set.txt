@@ -1,25 +1,97 @@
-@@shared 4 | set-sys-count
-@@shared 2,3 | set-sys-solve
-@@shared 1,3 | set-sys-words
-@@mcq 5 | Key idea
-Which point is a solution of both $y > x + 1$ and $y \le 6$?
-* $(2, 5)$ :: $5 > 3$ and $5 \le 6$.
-- $(4, 5)$ :: $5$ is not greater than $5$.
-- $(1, 7)$ :: $7$ is greater than $6$.
-- $(3, 2)$ :: $2$ is not greater than $4$.
->> [[plot -2 8 -1 8 | grid | half 1,1 > | half 0,6 <= | pt 2,5 n (2, 5) | pt 4,5 e (4, 5)]] || (2, 5) is in the overlap. (4, 5) is on the dashed line, so it is not.
->> Test each inequality || A solution must satisfy both.
-?? 5>2+1 and 5<=6
-@@frq 5 | Advanced | A shaded region
-A club sells $x$ small and $y$ large shirts. It can print at most $40$ shirts, and it wants at least $3000$ baht. A small shirt earns $60$ baht and a large one $100$ baht.
-(a) [2] Write the system of inequalities for $x, y \ge 0$.
->> $x + y \le 40$ || Limit the number of shirts. || A1
->> $60x + 100y \ge 3000$ || Require the money earned. || A1
-= $x + y \le 40$ and $60x + 100y \ge 3000$
-?? 10+30<=40 and 600+3000>=3000
-(b) [2] Is $10$ small and $20$ large shirts a solution?
->> $30 \le 40$ but $2600 < 3000$ || Put the point into both. || M1
->> No || One inequality fails. || A1
->> [[plot 0 55 0 45 | half -1,40 <= | half -0.6,30 >= | pt 10,20 w (10, 20) | xl small shirts x | yl large shirts y]] || (10, 20) is below the lower line, outside the overlap.
-= No
-?? 60*10+100*20==2600
+@@shared 1 | a-sys1-m
+@@shared 2 | a-sys2-m
+@@shared 3 | a-sys3-m
+@@shared 4 | a-sys4-m
+@@mcq 5 | Test a point
+Which point is a solution of both $y > x$ and $y \le 4$?
+* $(1, 3)$ :: $3 > 1$ and $3 \le 4$.
+- $(3, 1)$ :: $1$ is not greater than $3$.
+- $(2, 2)$ :: $y > x$ is strict, and $2$ is not greater than $2$.
+- $(1, 5)$ :: $5$ is greater than $4$.
+>> $3 > 1$ is true and $3 \le 4$ is true || A solution must satisfy both inequalities.
+?? 3>1 and 3<=4
+@@frq 1 | On-level | Lines with fractions
+The system is $y = \dfrac12 x - 1$ and $y = -x + 5$.
+(a) [2] Draw both lines on the same axes.
+>> Points for $y = \dfrac12 x - 1$: $(0, -1)$, $(4, 1)$. For $y = -x + 5$: $(0, 5)$, $(5, 0)$. || Find two points on each line. || M1
+>> [[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 ne (4, 1)]] || Draw both lines through their points. || A1
+= two lines crossing at $(4, 1)$
+?? R(1,2)*4-1==1
+(b) [2] Write the solution and check it.
+>> $(4, 1)$ || Read the point where the lines cross. || A1
+>> $1 = \dfrac12 (4) - 1$ and $1 = -4 + 5$ || Substitute into both equations. || R1
+= $(4, 1)$
+?? -4+5==1
+@@frq 2 | On-level | Two fraction lines
+(a) [4] Solve $y = \dfrac12 x - 1$ and $y = \dfrac34 x - 3$.
+>> $\dfrac12 x - 1 = \dfrac34 x - 3$ || Set the two expressions for $y$ equal. || M1
+>> $2x - 4 = 3x - 12$ || Multiply every term by $4$. || M1
+>> $x = 8$ || Solve for $x$. || A1
+>> $(8, 3)$ || Substitute $x = 8$ into either equation. || A1
+= $(8, 3)$
+?? R(1,2)*8-1==3 and R(3,4)*8-3==3
+@@frq 3 | On-level | Clear the fractions
+(a) [4] Solve $\dfrac x2 + \dfrac y3 = 4$ and $x - y = 3$.
+>> $3x + 2y = 24$ || Multiply the first equation by $6$. || M1
+>> $2x - 2y = 6$ || Multiply the second equation by $2$. || M1
+>> $5x = 30$, so $x = 6$ || Add the two new equations. || A1
+>> $(6, 3)$ || Use $x - y = 3$ to find $y$. || A1
+= $(6, 3)$
+?? R(6,2)+R(3,3)==4 and 6-3==3
+@@frq 4 | On-level | A letter in a system
+The system is $kx + 2y = 6$ and $y = 3x + 1$.
+(a) [2] Find $k$ so that there is no solution.
+>> $y = -\dfrac k2 x + 3$ || Solve the first equation for $y$. || M1
+>> $-\dfrac k2 = 3$, so $k = -6$ || Equal slopes and different intercepts give parallel lines. || A1
+= $k = -6$
+?? -R(-6,2)==3
+(b) [2] Find $k$ so that the solution has $x = 1$.
+>> $y = 3(1) + 1 = 4$ || Use the second equation to find $y$. || M1
+>> $k(1) + 2(4) = 6$, so $k = -2$ || Substitute into the first equation. || A1
+= $k = -2$
+?? -2+8==6
+@@frq 5 | On-level | Graph two inequalities
+The system is $y \ge x - 2$ and $y < -x + 4$.
+(a) [2] Is $(1, 1)$ a solution? Show how you know.
+>> $1 \ge 1 - 2$ is true and $1 < -1 + 4$ is true || Substitute the point into both inequalities. || M1
+>> Yes || Both statements are true. || R1
+= Yes
+?? 1>=-1 and 1<3
+(b) [2] Graph the solution region.
+>> Solid line $y = x - 2$, shade above; dashed line $y = -x + 4$, shade below || $\ge$ uses a solid line, $<$ a dashed line. || M1
+>> [[plot -3 7 -4 7 | grid | half 1,-2 >= | half -1,4 < ]] || The solution is where the two shadings overlap. || A1
+= the overlap of the two shadings
+@@frq 2,3 | Multistage | A triangle from lines
+The lines $y = x$, $y = -x + 6$ and the $x$-axis make a triangle.
+
+[[plot -1 7 -1 5 | grid | line 1,0 | line -1,6]]
+
+(a) [3] Find the corner where $y = x$ and $y = -x + 6$ meet.
+>> $x = -x + 6$ || Set the two expressions equal. || M1
+>> $x = 3$ || Add $x$ and divide by $2$. || A1
+>> $(3, 3)$ || Substitute into $y = x$. || A1
+= $(3, 3)$
+?? 3==-3+6
+(b) [3] Find the area of the triangle.
+>> Corners $(0, 0)$ and $(6, 0)$ on the $x$-axis || Set $y = 0$ in each equation. || M1
+>> Base $6$ and height $3$ || Use the two corners and the top point. || A1
+>> Area $\dfrac12 \times 6 \times 3 = 9$ square units || Half of base times height. || A1
+= $9$
+?? R(1,2)*6*3==9
+@@frq 5,3 | Multistage | Snacks on a budget
+Ana buys $x$ drinks and $y$ sandwiches. A drink costs $20$ baht and a sandwich costs $40$ baht. Ana has $200$ baht and wants at least $6$ items.
+(a) [2] Write a system of inequalities.
+>> $20x + 40y \le 200$ || The cost cannot be more than the money. || A1
+>> $x + y \ge 6$ || There are at least $6$ items. || A1
+= $20x + 40y \le 200$, $x + y \ge 6$
+(b) [2] Can Ana buy $4$ drinks and $3$ sandwiches?
+>> $20(4) + 40(3) = 200 \le 200$ and $4 + 3 = 7 \ge 6$ || Check both inequalities. || M1
+>> Yes || Both are true. || R1
+= Yes
+?? 80+120==200 and 4+3>=6
+(c) [3] Find the point where Ana uses all the money on exactly $6$ items.
+>> $20x + 40y = 200$ and $x + y = 6$ || Turn both inequalities into equations. || M1
+>> $y = 4$ || Substitute $x = 6 - y$: $120 + 20y = 200$. || A1
+>> $(2, 4)$: $2$ drinks and $4$ sandwiches || Use $x = 6 - y$. || A1
+= $(2, 4)$
+?? 20*2+40*4==200 and 2+4==6

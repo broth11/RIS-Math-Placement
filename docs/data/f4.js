@@ -1491,40 +1491,157 @@ window.UNITS.f4={
  ],
  "set": [
   {
-   "id": "f4-s-m1",
+   "id": "f4-a-s-m1",
    "type": "mcq",
-   "kind": "Conclusion",
-   "stem": "The lines in a system have the same slope and different $y$-intercepts. The system has",
+   "kind": "Read a graph",
+   "stem": "The graphs of $y = x - 1$ and $y = -x + 3$ are shown. What is the solution of the system?\n\n[[plot -2 6 -3 6 | grid | line 1,-1 | line -1,3 | pt 2,1 e (2, 1)]]",
    "opts": [
     {
-     "t": "two solutions",
-     "fb": "Two different lines meet at most once.",
+     "t": "$(1, 0)$",
+     "fb": "This point is only on $y = x - 1$.",
      "ok": false
     },
     {
-     "t": "infinitely many solutions",
-     "fb": "That needs the same intercept too.",
+     "t": "$(1, 2)$",
+     "fb": "The coordinates are the wrong way round.",
      "ok": false
     },
     {
-     "t": "one solution",
-     "fb": "That needs different slopes.",
+     "t": "$(2, 1)$",
+     "fb": "The point is on both lines.",
+     "ok": true
+    },
+    {
+     "t": "$(3, 0)$",
+     "fb": "This point is only on $y = -x + 3$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$1 = 2 - 1$ and $1 = -2 + 3$",
+     "r": "The solution is where the lines cross. Check it in both equations."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-m2",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "To solve $y = 3x - 1$ and $2x + y = 9$ by substitution, you write",
+   "opts": [
+    {
+     "t": "$2(3x - 1) + y = 9$",
+     "fb": "$3x - 1$ equals $y$, not $x$.",
      "ok": false
     },
     {
-     "t": "no solution",
-     "fb": "The lines are parallel and never meet.",
+     "t": "$2x + (3x - 1) = 9$",
+     "fb": "Replace $y$ in the second equation.",
+     "ok": true
+    },
+    {
+     "t": "$2x + 3x = 9 - 1$",
+     "fb": "The $-1$ moves to the other side as $+1$.",
+     "ok": false
+    },
+    {
+     "t": "$3x - 1 = 9$",
+     "fb": "The $2x$ has been lost.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2x + (3x - 1) = 9$",
+     "r": "$y$ equals $3x - 1$, so put that in place of $y$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-m3",
+   "type": "mcq",
+   "kind": "Add the equations",
+   "stem": "You add $3x + 2y = 7$ and $5x - 2y = 1$. The result is",
+   "opts": [
+    {
+     "t": "$8x + 4y = 8$",
+     "fb": "The $y$ terms cancel.",
+     "ok": false
+    },
+    {
+     "t": "$8x = 6$",
+     "fb": "$7 + 1 = 8$.",
+     "ok": false
+    },
+    {
+     "t": "$2x = 6$",
+     "fb": "That comes from subtracting, and the $y$ terms would not cancel.",
+     "ok": false
+    },
+    {
+     "t": "$8x = 8$",
+     "fb": "$2y + (-2y) = 0$.",
      "ok": true
     }
    ],
    "sol": [
     {
-     "f": "[[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-2]]",
-     "c": "Parallel lines never cross."
+     "w": "$(3x + 5x) + (2y - 2y) = 7 + 1$",
+     "r": "Add the left sides and add the right sides."
     },
     {
-     "w": "Parallel lines never cross",
-     "r": "Compare slopes, then intercepts."
+     "w": "$8x = 8$",
+     "r": "The $y$ terms cancel."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-m4",
+   "type": "mcq",
+   "kind": "How many",
+   "stem": "How many solutions does the system $y = 2x + 3$ and $y = 2x - 1$ have?",
+   "opts": [
+    {
+     "t": "two",
+     "fb": "Two straight lines cannot cross twice.",
+     "ok": false
+    },
+    {
+     "t": "one",
+     "fb": "Lines with the same slope do not cross once.",
+     "ok": false
+    },
+    {
+     "t": "infinitely many",
+     "fb": "That needs the same intercept too.",
+     "ok": false
+    },
+    {
+     "t": "none",
+     "fb": "The lines are parallel.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Same slope $2$, different intercepts $3$ and $-1$",
+     "r": "Parallel lines never meet."
     }
    ],
    "marks": 1,
@@ -1534,143 +1651,36 @@ window.UNITS.f4={
    "calc": true
   },
   {
-   "id": "f4-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Solve the system",
-   "stem": "",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 4,
-     "text": "Solve $4x + 3y = 6$ and $2x - y = 8$.",
-     "sol": [
-      {
-       "w": "$y = 2x - 8$",
-       "r": "Solve the second equation for $y$.",
-       "m": "M1"
-      },
-      {
-       "w": "$4x + 3(2x - 8) = 6$",
-       "r": "Substitute into the first equation.",
-       "m": "M1"
-      },
-      {
-       "w": "$10x = 30$, so $x = 3$",
-       "r": "Expand, then solve for $x$.",
-       "m": "A1"
-      },
-      {
-       "w": "$y = -2$",
-       "r": "Substitute back for $y$.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot -2 8 -5 5 | grid | line -1.3333,2 | dash 2,-8 | pt 3,-2 e (3, −2)]]",
-       "c": "The two lines cross at (3, −2)."
-      }
-     ],
-     "ans": "$(3, -2)$"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    2,
-    3
-   ],
-   "calc": true
-  },
-  {
-   "id": "f4-s-f2",
-   "type": "frq",
-   "level": "Advanced",
-   "title": "Coins",
-   "stem": "A box holds $32$ coins. Each is a $5$-baht coin or a $10$-baht coin, and together they are worth $245$ baht.",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "Write a system of equations.",
-     "sol": [
-      {
-       "w": "$a + b = 32$",
-       "r": "Count the coins of both kinds.",
-       "m": "A1"
-      },
-      {
-       "w": "$5a + 10b = 245$",
-       "r": "Add the values of the coins.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$a + b = 32$ and $5a + 10b = 245$"
-    },
-    {
-     "label": "b",
-     "marks": 3,
-     "text": "How many coins of each kind are there?",
-     "sol": [
-      {
-       "w": "$5a + 5b = 160$",
-       "r": "Multiply the first equation by $5$.",
-       "m": "M1"
-      },
-      {
-       "w": "$5b = 85$, so $b = 17$",
-       "r": "Subtract from the second equation.",
-       "m": "A1"
-      },
-      {
-       "w": "$a = 15$",
-       "r": "Use the first equation again.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$15$ five-baht and $17$ ten-baht coins"
-    }
-   ],
-   "marks": 5,
-   "pages": [
-    1,
-    3
-   ],
-   "calc": true
-  },
-  {
-   "id": "f4-s-m2",
+   "id": "f4-a-s-m5",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which point is a solution of both $y > x + 1$ and $y \\le 6$?",
+   "kind": "Test a point",
+   "stem": "Which point is a solution of both $y > x$ and $y \\le 4$?",
    "opts": [
     {
-     "t": "$(4, 5)$",
-     "fb": "$5$ is not greater than $5$.",
-     "ok": false
-    },
-    {
-     "t": "$(2, 5)$",
-     "fb": "$5 > 3$ and $5 \\le 6$.",
+     "t": "$(1, 3)$",
+     "fb": "$3 > 1$ and $3 \\le 4$.",
      "ok": true
     },
     {
-     "t": "$(3, 2)$",
-     "fb": "$2$ is not greater than $4$.",
+     "t": "$(1, 5)$",
+     "fb": "$5$ is greater than $4$.",
      "ok": false
     },
     {
-     "t": "$(1, 7)$",
-     "fb": "$7$ is greater than $6$.",
+     "t": "$(3, 1)$",
+     "fb": "$1$ is not greater than $3$.",
+     "ok": false
+    },
+    {
+     "t": "$(2, 2)$",
+     "fb": "$y > x$ is strict, and $2$ is not greater than $2$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -2 8 -1 8 | grid | half 1,1 > | half 0,6 <= | pt 2,5 n (2, 5) | pt 4,5 e (4, 5)]]",
-     "c": "(2, 5) is in the overlap. (4, 5) is on the dashed line, so it is not."
-    },
-    {
-     "w": "Test each inequality",
-     "r": "A solution must satisfy both."
+     "w": "$3 > 1$ is true and $3 \\le 4$ is true",
+     "r": "A solution must satisfy both inequalities."
     }
    ],
    "marks": 1,
@@ -1680,56 +1690,945 @@ window.UNITS.f4={
    "calc": true
   },
   {
-   "id": "f4-s-f3",
+   "id": "f4-a-s-f1",
    "type": "frq",
-   "level": "Advanced",
-   "title": "A shaded region",
-   "stem": "A club sells $x$ small and $y$ large shirts. It can print at most $40$ shirts, and it wants at least $3000$ baht. A small shirt earns $60$ baht and a large one $100$ baht.",
+   "level": "On-level",
+   "title": "Lines with fractions",
+   "stem": "The system is $y = \\dfrac12 x - 1$ and $y = -x + 5$.",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Write the system of inequalities for $x, y \\ge 0$.",
+     "text": "Draw both lines on the same axes.",
      "sol": [
       {
-       "w": "$x + y \\le 40$",
-       "r": "Limit the number of shirts.",
-       "m": "A1"
+       "w": "Points for $y = \\dfrac12 x - 1$: $(0, -1)$, $(4, 1)$. For $y = -x + 5$: $(0, 5)$, $(5, 0)$.",
+       "r": "Find two points on each line.",
+       "m": "M1"
       },
       {
-       "w": "$60x + 100y \\ge 3000$",
-       "r": "Require the money earned.",
+       "w": "[[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 ne (4, 1)]]",
+       "r": "Draw both lines through their points.",
        "m": "A1"
       }
      ],
-     "ans": "$x + y \\le 40$ and $60x + 100y \\ge 3000$"
+     "ans": "two lines crossing at $(4, 1)$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Is $10$ small and $20$ large shirts a solution?",
+     "text": "Write the solution and check it.",
      "sol": [
       {
-       "w": "$30 \\le 40$ but $2600 < 3000$",
-       "r": "Put the point into both.",
-       "m": "M1"
-      },
-      {
-       "w": "No",
-       "r": "One inequality fails.",
+       "w": "$(4, 1)$",
+       "r": "Read the point where the lines cross.",
        "m": "A1"
       },
       {
-       "f": "[[plot 0 55 0 45 | half -1,40 <= | half -0.6,30 >= | pt 10,20 w (10, 20) | xl small shirts x | yl large shirts y]]",
-       "c": "(10, 20) is below the lower line, outside the overlap."
+       "w": "$1 = \\dfrac12 (4) - 1$ and $1 = -4 + 5$",
+       "r": "Substitute into both equations.",
+       "m": "R1"
       }
      ],
-     "ans": "No"
+     "ans": "$(4, 1)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two fraction lines",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $y = \\dfrac12 x - 1$ and $y = \\dfrac34 x - 3$.",
+     "sol": [
+      {
+       "w": "$\\dfrac12 x - 1 = \\dfrac34 x - 3$",
+       "r": "Set the two expressions for $y$ equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x - 4 = 3x - 12$",
+       "r": "Multiply every term by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 8$",
+       "r": "Solve for $x$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(8, 3)$",
+       "r": "Substitute $x = 8$ into either equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(8, 3)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Clear the fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $\\dfrac x2 + \\dfrac y3 = 4$ and $x - y = 3$.",
+     "sol": [
+      {
+       "w": "$3x + 2y = 24$",
+       "r": "Multiply the first equation by $6$.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x - 2y = 6$",
+       "r": "Multiply the second equation by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5x = 30$, so $x = 6$",
+       "r": "Add the two new equations.",
+       "m": "A1"
+      },
+      {
+       "w": "$(6, 3)$",
+       "r": "Use $x - y = 3$ to find $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(6, 3)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A letter in a system",
+   "stem": "The system is $kx + 2y = 6$ and $y = 3x + 1$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $k$ so that there is no solution.",
+     "sol": [
+      {
+       "w": "$y = -\\dfrac k2 x + 3$",
+       "r": "Solve the first equation for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$-\\dfrac k2 = 3$, so $k = -6$",
+       "r": "Equal slopes and different intercepts give parallel lines.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$k = -6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $k$ so that the solution has $x = 1$.",
+     "sol": [
+      {
+       "w": "$y = 3(1) + 1 = 4$",
+       "r": "Use the second equation to find $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$k(1) + 2(4) = 6$, so $k = -2$",
+       "r": "Substitute into the first equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$k = -2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Graph two inequalities",
+   "stem": "The system is $y \\ge x - 2$ and $y < -x + 4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is $(1, 1)$ a solution? Show how you know.",
+     "sol": [
+      {
+       "w": "$1 \\ge 1 - 2$ is true and $1 < -1 + 4$ is true",
+       "r": "Substitute the point into both inequalities.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes",
+       "r": "Both statements are true.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Graph the solution region.",
+     "sol": [
+      {
+       "w": "Solid line $y = x - 2$, shade above; dashed line $y = -x + 4$, shade below",
+       "r": "$\\ge$ uses a solid line, $<$ a dashed line.",
+       "m": "M1"
+      },
+      {
+       "w": "[[plot -3 7 -4 7 | grid | half 1,-2 >= | half -1,4 < ]]",
+       "r": "The solution is where the two shadings overlap.",
+       "m": "A1"
+      }
+     ],
+     "ans": "the overlap of the two shadings"
     }
    ],
    "marks": 4,
    "pages": [
     5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A triangle from lines",
+   "stem": "The lines $y = x$, $y = -x + 6$ and the $x$-axis make a triangle.\n\n[[plot -1 7 -1 5 | grid | line 1,0 | line -1,6]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the corner where $y = x$ and $y = -x + 6$ meet.",
+     "sol": [
+      {
+       "w": "$x = -x + 6$",
+       "r": "Set the two expressions equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Add $x$ and divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(3, 3)$",
+       "r": "Substitute into $y = x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, 3)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the area of the triangle.",
+     "sol": [
+      {
+       "w": "Corners $(0, 0)$ and $(6, 0)$ on the $x$-axis",
+       "r": "Set $y = 0$ in each equation.",
+       "m": "M1"
+      },
+      {
+       "w": "Base $6$ and height $3$",
+       "r": "Use the two corners and the top point.",
+       "m": "A1"
+      },
+      {
+       "w": "Area $\\dfrac12 \\times 6 \\times 3 = 9$ square units",
+       "r": "Half of base times height.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-a-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Snacks on a budget",
+   "stem": "Ana buys $x$ drinks and $y$ sandwiches. A drink costs $20$ baht and a sandwich costs $40$ baht. Ana has $200$ baht and wants at least $6$ items.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system of inequalities.",
+     "sol": [
+      {
+       "w": "$20x + 40y \\le 200$",
+       "r": "The cost cannot be more than the money.",
+       "m": "A1"
+      },
+      {
+       "w": "$x + y \\ge 6$",
+       "r": "There are at least $6$ items.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$20x + 40y \\le 200$, $x + y \\ge 6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Can Ana buy $4$ drinks and $3$ sandwiches?",
+     "sol": [
+      {
+       "w": "$20(4) + 40(3) = 200 \\le 200$ and $4 + 3 = 7 \\ge 6$",
+       "r": "Check both inequalities.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes",
+       "r": "Both are true.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Find the point where Ana uses all the money on exactly $6$ items.",
+     "sol": [
+      {
+       "w": "$20x + 40y = 200$ and $x + y = 6$",
+       "r": "Turn both inequalities into equations.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 4$",
+       "r": "Substitute $x = 6 - y$: $120 + 20y = 200$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(2, 4)$: $2$ drinks and $4$ sandwiches",
+       "r": "Use $x = 6 - y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(2, 4)$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    3
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f4-b-s-m1",
+   "type": "mcq",
+   "kind": "Work backward",
+   "stem": "Which system has the solution $(1, 3)$?",
+   "opts": [
+    {
+     "t": "$y = 2x + 1$ and $x + y = 5$",
+     "fb": "It is only on the first line.",
+     "ok": false
+    },
+    {
+     "t": "$y = 2x + 1$ and $x + y = 4$",
+     "fb": "The point makes both equations true.",
+     "ok": true
+    },
+    {
+     "t": "$y = x + 3$ and $y = 2x + 1$",
+     "fb": "$1 + 3 = 4$, not $3$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 3x$ and $x - y = 2$",
+     "fb": "$1 - 3 = -2$, not $2$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3 = 2(1) + 1$ and $1 + 3 = 4$",
+     "r": "Substitute $x = 1$ and $y = 3$ into both equations."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-m2",
+   "type": "mcq",
+   "kind": "Substitute",
+   "stem": "If $x = 2y + 1$ and $3x - y = 8$, then $y$ is",
+   "opts": [
+    {
+     "t": "$\\dfrac{11}{5}$",
+     "fb": "$3$ is subtracted from both sides, not added.",
+     "ok": false
+    },
+    {
+     "t": "$3$",
+     "fb": "That is the value of $x$.",
+     "ok": false
+    },
+    {
+     "t": "$1$",
+     "fb": "$3(2y + 1) - y = 8$ gives $5y = 5$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac75$",
+     "fb": "The $3$ must multiply the $1$ as well.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3(2y + 1) - y = 8$",
+     "r": "Replace $x$ with $2y + 1$."
+    },
+    {
+     "w": "$5y + 3 = 8$, so $y = 1$",
+     "r": "Multiply out, then solve."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-m3",
+   "type": "mcq",
+   "kind": "Multiply first",
+   "stem": "In $2x + 3y = 8$ and $4x - y = 2$, which step lets you eliminate $x$ by adding?",
+   "opts": [
+    {
+     "t": "Multiply the second equation by $3$",
+     "fb": "That prepares $y$, not $x$.",
+     "ok": false
+    },
+    {
+     "t": "Multiply the second equation by $-4$",
+     "fb": "$-16x$ and $2x$ do not cancel.",
+     "ok": false
+    },
+    {
+     "t": "Multiply the first equation by $-2$",
+     "fb": "It becomes $-4x - 6y = -16$.",
+     "ok": true
+    },
+    {
+     "t": "Multiply the first equation by $2$",
+     "fb": "$4x + 4x$ does not cancel.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-2(2x + 3y) = -2(8)$ gives $-4x - 6y = -16$",
+     "r": "Make the $x$ terms opposites."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-m4",
+   "type": "mcq",
+   "kind": "Missing number",
+   "stem": "For which $c$ does $y = 3x - 2$ and $6x - 2y = c$ have infinitely many solutions?",
+   "opts": [
+    {
+     "t": "$c = -4$",
+     "fb": "Watch the sign: $-2 \\times -2 = +4$.",
+     "ok": false
+    },
+    {
+     "t": "$c = 2$",
+     "fb": "Then there is no solution.",
+     "ok": false
+    },
+    {
+     "t": "$c = 4$",
+     "fb": "$6x - 2(3x - 2) = 4$.",
+     "ok": true
+    },
+    {
+     "t": "$c = -2$",
+     "fb": "Both sides of the equation are multiplied by $2$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$6x - 2(3x - 2) = c$",
+     "r": "Substitute $y = 3x - 2$."
+    },
+    {
+     "w": "$4 = c$",
+     "r": "The $x$ terms cancel, so the statement is true only if $c = 4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-m5",
+   "type": "mcq",
+   "kind": "Match a region",
+   "stem": "Which system does the shaded region show?\n\n[[plot -4 6 -4 6 | grid | half 1,0 >= | halfx 3 < ]]",
+   "opts": [
+    {
+     "t": "$y \\le x$ and $x < 3$",
+     "fb": "That region is below the line $y = x$.",
+     "ok": false
+    },
+    {
+     "t": "$y > x$ and $x \\le 3$",
+     "fb": "The line styles do not match.",
+     "ok": false
+    },
+    {
+     "t": "$y \\ge x$ and $x > 3$",
+     "fb": "That region is right of $x = 3$.",
+     "ok": false
+    },
+    {
+     "t": "$y \\ge x$ and $x < 3$",
+     "fb": "The region is above the solid line and left of the dashed line.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Solid line $y = x$ shaded above, dashed line $x = 3$ shaded left",
+     "r": "Read the line style and the side of each."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Which shop",
+   "stem": "Shop A charges $y = 2x + 3$ baht and shop B charges $y = \\dfrac12 x + 6$ baht for $x$ items.\n\n[[plot 0 6 0 14 | seg 0,3 5,13 cc | seg 0,6 6,9 cc | tag 4,11 w A | tag 5,8.5 s B | xl items x | yl cost y (baht)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "For how many items do the shops charge the same?",
+     "sol": [
+      {
+       "w": "$2x + 3 = \\dfrac12 x + 6$",
+       "r": "Set the two costs equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 2$",
+       "r": "Solve $\\dfrac32 x = 3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which shop is cheaper for $5$ items, and by how much?",
+     "sol": [
+      {
+       "w": "A: $13$ baht, B: $8.5$ baht",
+       "r": "Substitute $x = 5$.",
+       "m": "M1"
+      },
+      {
+       "w": "Shop B, by $4.5$ baht",
+       "r": "Subtract.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Shop B, $4.5$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A fraction substitution",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x = \\dfrac23 y + 1$ and $3x + y = 12$.",
+     "sol": [
+      {
+       "w": "$3\\left(\\dfrac23 y + 1\\right) + y = 12$",
+       "r": "Substitute the first equation into the second.",
+       "m": "M1"
+      },
+      {
+       "w": "$3y + 3 = 12$",
+       "r": "Multiply out the bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 3$",
+       "r": "Solve the equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$(3, 3)$",
+       "r": "Substitute $y = 3$ to find $x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, 3)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Decimals",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $0.5x + 0.2y = 3.1$ and $1.5x - y = 4.5$.",
+     "sol": [
+      {
+       "w": "$5x + 2y = 31$",
+       "r": "Multiply the first equation by $10$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x - 2y = 9$",
+       "r": "Multiply the second equation by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$8x = 40$, so $x = 5$",
+       "r": "Add the two new equations.",
+       "m": "A1"
+      },
+      {
+       "w": "$(5, 3)$",
+       "r": "Substitute $x = 5$ to find $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(5, 3)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Same line or not",
+   "stem": "Line $p$ is $6x - 4y = 8$ and line $q$ is $y = 1.5x - 2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How many solutions does the system have?",
+     "sol": [
+      {
+       "w": "$6x - 4y = 8$ gives $y = 1.5x - 2$",
+       "r": "Solve for $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "Infinitely many",
+       "r": "The lines are the same.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Infinitely many"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A third line $r$ has slope $1.5$ and passes through $(0, 4)$. How many solutions do $p$ and $r$ have together?",
+     "sol": [
+      {
+       "w": "$r$ is $y = 1.5x + 4$",
+       "r": "Use the slope and intercept.",
+       "m": "M1"
+      },
+      {
+       "w": "none",
+       "r": "It is parallel to $p$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "none"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Show the overlap",
+   "stem": "A club needs at least $5$ helpers. A boy helper takes $40$ baht and a girl helper takes $60$ baht. There is $360$ baht in total.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write two inequalities for $x$ boys and $y$ girls.",
+     "sol": [
+      {
+       "w": "$x + y \\ge 5$",
+       "r": "At least $5$ helpers.",
+       "m": "A1"
+      },
+      {
+       "w": "$40x + 60y \\le 360$",
+       "r": "The money cannot be more than $360$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x + y \\ge 5$, $40x + 60y \\le 360$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is $(3, 3)$ a solution? Explain.",
+     "sol": [
+      {
+       "w": "$3 + 3 = 6 \\ge 5$ and $120 + 180 = 300 \\le 360$",
+       "r": "Check both inequalities.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes",
+       "r": "Both are true.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A triangle with the y-axis",
+   "stem": "The lines $y = 2x$, $x + y = 9$ and the $y$-axis make a triangle.\n\n[[plot -1 10 -1 11 | grid | line 2,0 | line -1,9]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find where $y = 2x$ and $x + y = 9$ meet.",
+     "sol": [
+      {
+       "w": "$x + 2x = 9$",
+       "r": "Substitute $y = 2x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Divide by $3$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(3, 6)$",
+       "r": "Use $y = 2x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, 6)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the area of the triangle.",
+     "sol": [
+      {
+       "w": "Corners $(0, 0)$ and $(0, 9)$ on the $y$-axis",
+       "r": "Put $x = 0$ in each equation.",
+       "m": "M1"
+      },
+      {
+       "w": "Base $9$ and height $3$",
+       "r": "The height is the distance from the $y$-axis to $(3, 6)$.",
+       "m": "A1"
+      },
+      {
+       "w": "Area $\\dfrac12 \\times 9 \\times 3 = 13.5$ square units",
+       "r": "Half of base times height.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$13.5$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f4-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A boat on a river",
+   "stem": "A boat travels $24$ km down a river in $2$ hours and returns in $3$ hours. Let $x$ be the speed of the boat in still water and $y$ the speed of the river, in km/h.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a system.",
+     "sol": [
+      {
+       "w": "$x + y = 12$",
+       "r": "Down the river, $24 \\div 2 = 12$ km/h.",
+       "m": "A1"
+      },
+      {
+       "w": "$x - y = 8$",
+       "r": "Up the river, $24 \\div 3 = 8$ km/h.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x + y = 12$, $x - y = 8$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find both speeds.",
+     "sol": [
+      {
+       "w": "$2x = 20$",
+       "r": "Add the two equations.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 10$",
+       "r": "Divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 2$",
+       "r": "Use $x + y = 12$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "boat $10$ km/h, river $2$ km/h"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "For safety, $x + y$ must be less than $15$ and $x - y$ greater than $5$. Is this trip safe? Explain.",
+     "sol": [
+      {
+       "w": "$12 < 15$ and $8 > 5$",
+       "r": "Test the two inequalities with the values found.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes",
+       "r": "Both are true.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    3
    ],
    "calc": true
   }
