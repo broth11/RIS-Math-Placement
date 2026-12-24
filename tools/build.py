@@ -80,17 +80,18 @@ def step(line, where, marked):
     return out
 
 # The teaching parts of a solution (content/SOLUTIONS.md). '~rule' and '~why' belong to the '>>' line above them.
-RULES = None
+RULES, OWN = None, set()      # OWN: the steps that have their own '~why', which a rule's usual reason must not add to
 def rules():
-    """content/rules.txt: 'Name | formula' on each line, so that a rule looks the same wherever it is used."""
+    """content/rules.txt: 'Name | formula | why' on each line, so that a rule looks the same wherever it is used."""
     global RULES
     if RULES is None:
         RULES = {}
         for l in (ROOT / "content/rules.txt").read_text(encoding="utf-8").splitlines():
             if "|" not in l or l.startswith("#"): continue
-            name, formula = [b.strip() for b in l.split(" | ", 1)]
-            if name in RULES: err("rules.txt", f"{name} appears twice")
-            RULES[name] = formula
+            bits = [b.strip() for b in l.split(" | ")]
+            if len(bits) != 3: err("rules.txt", f"{bits[0]}: write 'Name | formula | why'"); continue
+            if bits[0] in RULES: err("rules.txt", f"{bits[0]} appears twice")
+            RULES[bits[0]] = bits[1:]
     return RULES
 
 def teach(line, sol, where):
@@ -106,8 +107,11 @@ def teach(line, sol, where):
     elif word == "rule":
         name, _, here = [b.strip() for b in rest.partition(" | ")]
         if name not in rules(): err(where, f"the rule {name!r} is not in content/rules.txt")
-        else: last.setdefault("rules", []).append([name, rules()[name], here])
-    elif word == "why": last["y"] = rest
+        else:
+            formula, why = rules()[name]
+            last.setdefault("rules", []).append([name, formula, here])
+            if id(last) not in OWN and why not in last.get("y", ""): last["y"] = f"{last.get('y', '')} {why}".strip()
+    elif word == "why": last["y"] = rest; OWN.add(id(last))
     else: err(where, f"unknown line ~{word}")
     if not rest: err(where, f"~{word} is empty")
 

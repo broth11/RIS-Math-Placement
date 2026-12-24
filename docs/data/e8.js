@@ -873,6 +873,10 @@ window.UNITS.e8={
          ]
         },
         {
+         "f": "[[solid box 4.5 3 3 | cap V₁ = 54 cm³ | box 7.5 5 5 | cap V₂ = ? (lengths × k)]]",
+         "c": "Let $V_1$ and $V_2$ be the small and large volumes. Let $k$ be the number that turns a small length into the matching large one."
+        },
+        {
          "w": "$k^2 = \\dfrac{250}{90} = \\dfrac{25}{9}$",
          "r": "Use the two areas to find $k^2$, where $k$ is the length scale factor from small to large.",
          "m": "",

@@ -260,6 +260,7 @@ Two similar boxes have surface areas $90$ cm² and $250$ cm².
 (a) [3] The smaller box has volume $54$ cm³. Find the volume of the larger.
 ~plan You cannot go straight from area to volume. Go through length, because both are built from it.
 ~chain Area = $\times\, k^2$ > square root > Length = $\times\, k$ > cube > Volume = $\times\, k^3$
+>> [[solid box 4.5 3 3 | cap V₁ = 54 cm³ | box 7.5 5 5 | cap V₂ = ? (lengths × k)]] || Let $V_1$ and $V_2$ be the small and large volumes. Let $k$ be the number that turns a small length into the matching large one.
 >> $k^2 = \dfrac{250}{90} = \dfrac{25}{9}$ || Use the two areas to find $k^2$, where $k$ is the length scale factor from small to large.
 ~rule Areas of similar solids | $A_1 = 90$, $A_2 = 250$
 ~why An area is a length times a length. Each length is multiplied by $k$, so the area is multiplied by $k \times k = k^2$.

@@ -2159,7 +2159,8 @@ window.UNITS.f2={
            "$y = mx + b$",
            "$m = -2$, $b = 8$"
           ]
-         ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "w": "$m_2 = -2$",
@@ -2171,7 +2172,8 @@ window.UNITS.f2={
            "$m_2 = m_1$",
            ""
           ]
-         ]
+         ],
+         "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
         },
         {
          "w": "$y - (-3) = -2(x - 2)$",
@@ -2193,10 +2195,11 @@ window.UNITS.f2={
          "rules": [
           [
            "Distributive property",
-           "$a(b - c) = ab - ac$",
+           "$a(b \\pm c) = ab \\pm ac$",
            ""
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$y = -2x + 1$",
@@ -2247,7 +2250,8 @@ window.UNITS.f2={
            "$y - y_1 = m(x - x_1)$",
            "$m = 1/2$, $x_1 = 2$, $y_1 = -3$"
           ]
-         ]
+         ],
+         "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
         },
         {
          "w": "$y + 3 = \\dfrac12 x - 1$",
@@ -2256,10 +2260,11 @@ window.UNITS.f2={
          "rules": [
           [
            "Distributive property",
-           "$a(b - c) = ab - ac$",
+           "$a(b \\pm c) = ab \\pm ac$",
            ""
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$y = \\dfrac12 x - 4$",

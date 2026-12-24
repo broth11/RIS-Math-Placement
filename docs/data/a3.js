@@ -702,7 +702,8 @@ window.UNITS.a3={
            "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
            ""
           ]
-         ]
+         ],
+         "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$."
         },
         {
          "k": "Test the rule on a word you can list. AAB gives $\\dfrac{3!}{2!} = 3$: AAB, ABA, BAA."
@@ -732,7 +733,8 @@ window.UNITS.a3={
            "$\\dfrac{n!}{p!\\,q!\\cdots}$",
            "$n = 5$, $p = 2$"
           ]
-         ]
+         ],
+         "y": "Swapping identical items changes nothing, so divide by the number of ways to swap each set of them."
         },
         {
          "w": "$= \\dfrac{120}{2} = 60$",
@@ -783,7 +785,8 @@ window.UNITS.a3={
            "$\\dfrac{n!}{p!\\,q!\\cdots}$",
            "$n = 4$, $p = 2$"
           ]
-         ]
+         ],
+         "y": "Swapping identical items changes nothing, so divide by the number of ways to swap each set of them."
         },
         {
          "w": "$10 \\times 12 = 120$",
@@ -795,7 +798,8 @@ window.UNITS.a3={
            "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
            ""
           ]
-         ]
+         ],
+         "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
         },
         {
          "k": "Use probability. Both ends are consonants with probability $\\tfrac47 \\times \\tfrac36 = \\tfrac27$, and $\\tfrac27 \\times 420 = 120$."
@@ -2258,7 +2262,8 @@ window.UNITS.a3={
            "$P(A) = \\dfrac{n(A)}{n(\\text{total})}$",
            "$n(R) = 42 + 48$, total $200$"
           ]
-         ]
+         ],
+         "y": "When all outcomes are equally likely, the chance is the share of outcomes that count."
         },
         {
          "w": "$P(R \\mid G) = \\dfrac{42}{42 + 38} = \\dfrac{42}{80} = 0.525$",
@@ -2297,7 +2302,8 @@ window.UNITS.a3={
            "$P(A \\mid B) = P(A)$",
            "$A$ is $R$, $B$ is $G$"
           ]
-         ]
+         ],
+         "y": "Independent means that knowing $B$ happened does not change the chance of $A$."
         },
         {
          "w": "$0.525 \\ne 0.45$, so the events are not independent.",
@@ -2328,7 +2334,8 @@ window.UNITS.a3={
            "$n \\times P(A)$",
            "$n = 80$, $P(R) = 0.45$"
           ]
-         ]
+         ],
+         "y": "In the long run, $A$ happens in the fraction $P(A)$ of all trials."
         },
         {
          "w": "$= 36$",

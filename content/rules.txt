@@ -1,68 +1,69 @@
-# Every formula or rule that a solution may name: "Name | general form". One line each, grouped by topic.
-# In a solution, write "~rule Name | the value of each letter". The build puts the general form in, so it is the same everywhere.
+# Every formula or rule that a solution may name: "Name | general form | why it works". One line each, grouped by topic.
+# In a solution, write "~rule Name | the value of each letter". The build puts the general form and the reason in, so they are the same everywhere.
+# The reason is shown as "Why this works", closed until clicked. A "~why" line under a step replaces it.
 # Add a rule here before you use it. Give the letters that students see in class, and do not add a second name for a rule that is here.
 
 # Exponents
-Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$
-Power of one | $a^1 = a$
-Product rule | $a^m \cdot a^n = a^{m+n}$
-Power of a power | $(a^m)^n = a^{mn}$
-Power of a product | $(ab)^n = a^n b^n$
-Negative exponent | $a^{-n} = \dfrac{1}{a^n}$
-Rational exponent | $a^{m/n} = \left(\sqrt[n]{a}\right)^m$
+Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
+Power of one | $a^1 = a$ | An exponent counts the factors of the base, so $a^1$ is just one factor of $a$.
+Product rule | $a^m \cdot a^n = a^{m+n}$ | $x^2 \cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$.
+Power of a power | $(a^m)^n = a^{mn}$ | $(x^2)^3$ is three copies of $x^2$, so there are $2 \times 3 = 6$ factors of $x$.
+Power of a product | $(ab)^n = a^n b^n$ | $(ab)^3 = ab \cdot ab \cdot ab$. Regroup the factors to get $a^3 b^3$.
+Negative exponent | $a^{-n} = \dfrac{1}{a^n}$ | Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \dfrac1a$.
+Rational exponent | $a^{m/n} = \left(\sqrt[n]{a}\right)^m$ | $\left(a^{1/n}\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$.
 
 # Roots and radicals
-Meaning of an nth root | $\sqrt[n]{a} = b$ when $b^n = a$, with $b \ge 0$ if $n$ is even
-Square root of a square | $\sqrt{a^2} = |a|$
-Solving with even powers | if $x^n = k$, $n$ is even and $k > 0$, then $x = \pm\sqrt[n]{k}$
-Solving with odd powers | if $x^n = k$ and $n$ is odd, then $x = \sqrt[n]{k}$
-Product of roots | $\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}$
-Quotient of roots | $\sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$
-Like radicals | $p\sqrt[n]{a} + q\sqrt[n]{a} = (p + q)\sqrt[n]{a}$
+Meaning of an nth root | $\sqrt[n]{a} = b$ when $b^n = a$, with $b \ge 0$ if $n$ is even | A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$.
+Square root of a square | $\sqrt{a^2} = |a|$ | A square root is never negative: $\sqrt{(-3)^2} = \sqrt9 = 3$, which is $|-3|$.
+Solving with even powers | if $x^n = k$, $n$ is even and $k > 0$, then $x = \pm\sqrt[n]{k}$ | An even power removes the sign, so a positive and a negative number both give $k$.
+Solving with odd powers | if $x^n = k$ and $n$ is odd, then $x = \sqrt[n]{k}$ | An odd power keeps the sign and always increases, so it reaches each value exactly once.
+Product of roots | $\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}$ | Raise $\sqrt[n]{a} \cdot \sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$.
+Quotient of roots | $\sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$ | Raise $\dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$ to the power $n$ and you get $\dfrac{a}{b}$, so it is the $n$th root of $\dfrac{a}{b}$.
+Like radicals | $p\sqrt[n]{a} + q\sqrt[n]{a} = (p + q)\sqrt[n]{a}$ | The root is the thing being counted: $2$ of them and $7$ more make $9$ of them.
 
 # Algebra
-Distributive property | $a(b \pm c) = ab \pm ac$
-Difference of squares | $(a + b)(a - b) = a^2 - b^2$
-Square of a binomial | $(a + b)^2 = a^2 + 2ab + b^2$
-Cube of a binomial | $(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$
-Zero product property | if $pq = 0$, then $p = 0$ or $q = 0$
+Distributive property | $a(b \pm c) = ab \pm ac$ | $3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times.
+Difference of squares | $(a + b)(a - b) = a^2 - b^2$ | Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.
+Square of a binomial | $(a + b)^2 = a^2 + 2ab + b^2$ | $(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$.
+Cube of a binomial | $(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$ | Multiply $(a - b)^2 = a^2 - 2ab + b^2$ by $(a - b)$ once more and collect like terms.
+Zero product property | if $pq = 0$, then $p = 0$ or $q = 0$ | Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero.
 
 # Radical equations and graphs
-Even root domain | an even root needs $\text{radicand} \ge 0$
-Square root graph | $y = a\sqrt{x - h} + k$ starts at $(h, k)$
-Transformations | $y = a\,f(b(x - h)) + k$
-Reflection in the x-axis | $y = -f(x)$
-Sphere volume | $V = \dfrac43\pi r^3$
+Even root domain | an even root needs $\text{radicand} \ge 0$ | No real number has a negative square or fourth power, so there is no real even root of a negative number.
+Square root graph | $y = a\sqrt{x - h} + k$ starts at $(h, k)$ | The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$.
+Transformations | $y = a\,f(b(x - h)) + k$ | Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense.
+Reflection in the x-axis | $y = -f(x)$ | Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis.
+Sphere volume | $V = \dfrac43\pi r^3$ | A sphere fills two thirds of the cylinder that just holds it, and $\tfrac23 \cdot \pi r^2 \cdot 2r = \tfrac43 \pi r^3$.
 
 # Functions and inverses
-Vertical line test | a graph is a function if no vertical line meets it twice
-Horizontal line test | the inverse is a function if no horizontal line meets the graph twice
-Inverse points | $(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$
-Composite function | $(f \circ g)(x) = f(g(x))$
-Inverse functions | $f(g(x)) = x$ and $g(f(x)) = x$
+Vertical line test | a graph is a function if no vertical line meets it twice | A vertical line is one input. Meeting the graph twice would mean two outputs for that input.
+Horizontal line test | the inverse is a function if no horizontal line meets the graph twice | A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers.
+Inverse points | $(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$ | The inverse runs the function backwards, so what went in now comes out.
+Composite function | $(f \circ g)(x) = f(g(x))$ | The inside function runs first, and its output becomes the input of the outside one.
+Inverse functions | $f(g(x)) = x$ and $g(f(x)) = x$ | Each function undoes the other, so doing both brings back the starting number.
 
 # Lines
-Slope-intercept form | $y = mx + b$
-Point-slope form | $y - y_1 = m(x - x_1)$
-Parallel lines | $m_2 = m_1$
-Perpendicular lines | $m_1 \times m_2 = -1$
+Slope-intercept form | $y = mx + b$ | At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$.
+Point-slope form | $y - y_1 = m(x - x_1)$ | The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\dfrac{y - y_1}{x - x_1} = m$. Multiply across.
+Parallel lines | $m_2 = m_1$ | Parallel lines rise by the same amount for each step across, so they never get closer or farther apart.
+Perpendicular lines | $m_1 \times m_2 = -1$ | A quarter turn swaps the rise and the run and changes one sign, so $\dfrac{p}{q}$ becomes $-\dfrac{q}{p}$.
 
 # Similar solids
-Areas of similar solids | $\dfrac{A_2}{A_1} = k^2$
-Volumes of similar solids | $V_2 = V_1 \times k^3$
+Areas of similar solids | $\dfrac{A_2}{A_1} = k^2$ | Every face is scaled by $k$ in two directions, so each area is multiplied by $k \times k$.
+Volumes of similar solids | $V_2 = V_1 \times k^3$ | A volume is scaled by $k$ in three directions, so it is multiplied by $k \times k \times k$.
 
 # Counting
-Factorial | $n! = n \times (n - 1) \times \cdots \times 1$
-Arrangements with repeats | $\dfrac{n!}{p!\,q!\cdots}$
-Combinations | $\dbinom{n}{r} = \dfrac{n!}{r!\,(n - r)!}$
-Multiplication principle | $a$ ways, then $b$ ways, gives $a \times b$ ways
+Factorial | $n! = n \times (n - 1) \times \cdots \times 1$ | There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$.
+Arrangements with repeats | $\dfrac{n!}{p!\,q!\cdots}$ | Swapping identical items changes nothing, so divide by the number of ways to swap each set of them.
+Combinations | $\dbinom{n}{r} = \dfrac{n!}{r!\,(n - r)!}$ | $\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$.
+Multiplication principle | $a$ ways, then $b$ ways, gives $a \times b$ ways | Each of the $a$ first choices can be followed by all $b$ second choices.
 
 # Probability
-Probability | $P(A) = \dfrac{n(A)}{n(\text{total})}$
-Conditional probability | $P(A \mid B) = \dfrac{n(A \cap B)}{n(B)}$
-Test for independence | $P(A \mid B) = P(A)$
-Expected number | $n \times P(A)$
+Probability | $P(A) = \dfrac{n(A)}{n(\text{total})}$ | When all outcomes are equally likely, the chance is the share of outcomes that count.
+Conditional probability | $P(A \mid B) = \dfrac{n(A \cap B)}{n(B)}$ | Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$.
+Test for independence | $P(A \mid B) = P(A)$ | Independent means that knowing $B$ happened does not change the chance of $A$.
+Expected number | $n \times P(A)$ | In the long run, $A$ happens in the fraction $P(A)$ of all trials.
 
 # Quadratics
-Axis of symmetry | $x = -\dfrac{b}{2a}$
-Vertex form | $y = a(x - h)^2 + k$, with vertex $(h, k)$
+Axis of symmetry | $x = -\dfrac{b}{2a}$ | The two roots in the quadratic formula sit equally far on each side of $x = -\dfrac{b}{2a}$.
+Vertex form | $y = a(x - h)^2 + k$, with vertex $(h, k)$ | $(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there.

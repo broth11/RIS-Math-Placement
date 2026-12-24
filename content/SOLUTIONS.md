@@ -25,13 +25,14 @@ This is the standard for every solution, set by Ben on 24 December 2026. The sol
 | **Plan** | Straight after the first answer, once for each part of an FRQ | One or two sentences: what to notice in the question, and why that suggests the method. Do not give the answer or list the steps. |
 | **Rule** | On **every** step that uses a formula or rule, even if an earlier step used the same one | The rule's name, its general form, and "Here:" with the value of each letter. It goes between the instruction and the working. |
 | **Check** | At the end of the working | A quick test of the answer, by a different route if there is one: multiply back, substitute the point, count another way. |
-| **Why this works** | Hidden until clicked, the first time a rule is used, if the reason is short | Why the rule is true, in one to three sentences, often with a small number example. |
+| **Why this works** | Hidden until clicked, on **every** rule box | Why the rule is true, in one to three sentences, often with a small number example. The page takes it from [rules.txt](rules.txt). |
 | **What the wrong options show** | Hidden until clicked, after the answer of a multiple choice question | One line for each wrong option: the mistake that leads to it, and the correct idea. |
 
 - Each part of an FRQ opens with a heading row: "Part (b)" on the left and its answer on the right. The last answer is a green row that names its part: "Answer to (b)". A gray band across both columns separates one part from the next, so two answers never touch.
 - An answer that is a value stays pinned beside the question part while the working scrolls, until the green row reaches it. An answer in words does not stay. The page decides: a value has a number or maths and at most three words.
 - The page adds the headings, the second answer and the pinning by itself, so do not write them in a content file.
 - The key to the mark letters (M, A, R, AG) is behind an (i) button to the left of "Hide solution". There is no row of column headings above the parts.
+- **Every new letter is explained, and labelled on a diagram.** A letter that is not in the question, such as $h$ for a height or $a$ for a distance, is introduced in words ("Let $a$ be the distance to car A"). If the question or the solution has a figure, redraw it straight after the plan with the new letter on it. Mark any angle that was moved, such as an angle of depression copied down to the car, and say why.
 - A step reads in this order: instruction, rule, working, then "Why this works".
 - A step that is only arithmetic needs no rule.
 - A plan can include a small chain when the route is the hard part, such as area ($\times k^2$), square root, length ($\times k$), cube, volume ($\times k^3$).
@@ -69,7 +70,7 @@ Example, for "Simplify $\dfrac{5^{7/4}}{5^{3/4}}$":
 2. **Write the plan for this question.** Name the clue in the question and what it suggests. If the same plan would fit any question on the page, it is too general.
 3. **Name the rule where a student would ask "why can you do that?"** Plain arithmetic, and adding the same number to both sides, need no rule.
 4. **Make the check a real one.** Substitute, multiply back, count another way, estimate, or compare with the graph. Never repeat the same working.
-5. **Explain a rule once in each question.** Leave "why" out when it would only repeat the rule in words.
+5. **Let the rule box explain the rule.** Write a `~why` line only when this step needs its own reason. It replaces the usual one.
 6. **For a wrong option, work out what the student did.** Name that step, then the correct idea. Do not repeat the feedback, which must not give the answer away.
 7. **Read it again as a student who could not start.** Cut any sentence that does not help that student.
 
@@ -112,8 +113,8 @@ Every method must earn all the marks for its part. The build checks this.
 | `~plan text` | The plan. It is the first line of the solution. |
 | `~chain A > link > B > link > C` | A small chain under the plan. Write `Area = $\times k^2$` to give a box a second line. |
 | `>> working \|\| instruction \|\| marks` | One step. The page shows the instruction above the working. |
-| `~rule Name \| values` | A rule used by the step above it. The name and its general form come from [rules.txt](rules.txt), so a rule looks the same everywhere. Add a new rule there first. The values can be left out. |
-| `~why text` | "Why this works" for the step above it |
+| `~rule Name \| values` | A rule used by the step above it. The name and its general form come from [rules.txt](rules.txt), so a rule looks the same everywhere. Add a new rule there first, with its reason. The values can be left out. |
+| `~why text` | "Why this works" for the step above it, in place of the usual reason of its rule |
 | `~check text` | The check, after the last step |
 | `~skip check: reason` | Leaves out a `check`, a `rule` or the `wrong` option texts on purpose. Students do not see it. |
 | `- option :: feedback ::: what it shows` | A wrong option. The feedback appears when a student picks it. The text after `:::` is listed in the solution. |
@@ -126,7 +127,7 @@ Lines before the first `#` belong to every method. `# Then` goes back to shared 
 Run these after editing, with the content folder's name or the unit's id from `tools/build.py`:
 
 1. `python3 tools/build.py` stops on a broken line, an unknown rule, or marks that do not add up.
-2. `python3 tools/check_teaching.py m10r-unit2 --against main` lists missing or long parts, plans that give the answer away, text copied between questions, and any question, option, answer or mark that changed. It also counts what is finished.
+2. `python3 tools/check_teaching.py m10r-unit2 --against main` lists missing or long parts, new letters that nothing explains or labels, plans that give the answer away, text copied between questions, and any question, option, answer or mark that changed. It also counts what is finished.
 3. `python3 tools/check_steps.py m10r-unit2` tests the working, the plans, the reasons and the checks line by line.
 4. `python3 tools/shoot_solutions.py t2 out/` opens each finished solution on a wide screen and a phone, checks the layout, and saves a picture.
 

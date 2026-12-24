@@ -57,7 +57,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 4$, $a = 81$, $b = 3$"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$(-3)^4 = 81$",
@@ -122,7 +123,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 3$, $a = -27$, $b = -3$"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "f": "[[plot -5 5 -40 40 | fn x^3 | dash 0,-27 | pt -3,-27 se (−3, −27)]]",
@@ -177,7 +179,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 4$, $a = -16$"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$x^4 \\ge 0$ for every real $x$, so no real number works",
@@ -219,7 +222,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
            "$n = 3$, $a = 125$, $b = 5$"
           ]
-         ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "k": "$125 = 5 \\times 25 = 5 \\times 5 \\times 5$, so there are exactly three factors of $5$."
@@ -272,7 +276,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
            "$n = 5$, $a = -32$, $b = -2$"
           ]
-         ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "k": "Multiply by $-2$ one step at a time: $-2$, $4$, $-8$, $16$, $-32$."
@@ -376,7 +381,8 @@ window.UNITS.t2={
            "$\\sqrt{a^2} = |a|$",
            "$a = x - 5$"
           ]
-         ]
+         ],
+         "y": "A square root is never negative: $\\sqrt{(-3)^2} = \\sqrt9 = 3$, which is $|-3|$."
         },
         {
          "w": "$|x - 5| = -(x - 5) = 5 - x$",
@@ -407,7 +413,8 @@ window.UNITS.t2={
            "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
            "$n = 6$"
           ]
-         ]
+         ],
+         "y": "An even power removes the sign, so a positive and a negative number both give $k$."
         },
         {
          "w": "$k = 0$, where $x = 0$ is the only root",
@@ -538,7 +545,8 @@ window.UNITS.t2={
          "$a^{-n} = \\dfrac{1}{a^n}$",
          "$a = 8$, $n = 2/3$"
         ]
-       ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4$",
@@ -549,7 +557,8 @@ window.UNITS.t2={
          "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
          "$a = 8$, $m = 2$, $n = 3$"
         ]
-       ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$8^{-2/3} = \\dfrac14$",
@@ -604,7 +613,8 @@ window.UNITS.t2={
          "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
          "$a = x$, $m = 2$, $n = 5$"
         ]
-       ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "k": "Raise the answer to the fifth power: $\\left(x^{2/5}\\right)^5 = x^2$, which is what sits under the root."
@@ -637,7 +647,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = 64$, $m = 1$, $n = 3$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$\\sqrt[3]{64} = 4$",
@@ -668,7 +679,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = 81$, $m = 3$, $n = 4$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$3^3 = 27$",
@@ -709,7 +721,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = -243$, $m = 2$, $n = 5$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$(-3)^2$",
@@ -721,7 +734,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
            "$n = 5$, $a = -243$, $b = -3$"
           ]
-         ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$9$",
@@ -765,7 +779,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = \\dfrac{25}{16}$, $m = 3$, $n = 2$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$\\dfrac{125}{64}$",
@@ -806,7 +821,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$9^{3/2} = \\left(\\sqrt{9}\\right)^3$ and $8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$81^{-1/4} = \\dfrac{1}{\\sqrt[4]{81}} = \\dfrac13$",
@@ -818,7 +834,8 @@ window.UNITS.t2={
            "$a^{-n} = \\dfrac{1}{a^n}$",
            "$a = 81$, $n = 1/4$"
           ]
-         ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "w": "$27 + 4 - \\dfrac13 = \\dfrac{92}{3}$",
@@ -894,7 +911,8 @@ window.UNITS.t2={
          "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
          "$n = 4$, $k = 16$"
         ]
-       ]
+       ],
+       "y": "An even power removes the sign, so a positive and a negative number both give $k$."
       },
       {
        "w": "$x = \\pm 2$",
@@ -953,7 +971,8 @@ window.UNITS.t2={
          "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
          "$n = 5$, $k = -7$"
         ]
-       ]
+       ],
+       "y": "An odd power keeps the sign and always increases, so it reaches each value exactly once."
       },
       {
        "w": "$x \\approx -1.48$, and no other real number works",
@@ -1054,7 +1073,8 @@ window.UNITS.t2={
            "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
            "$n = 4$, $k = 7$"
           ]
-         ]
+         ],
+         "y": "An even power removes the sign, so a positive and a negative number both give $k$."
         },
         {
          "f": "[[plot -3 3 -10 50 | fn 5x^4 | dash 0,35 | pt -1.627,35 sw | pt 1.627,35 se]]",
@@ -1104,7 +1124,8 @@ window.UNITS.t2={
            "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
            "$n = 3$, $k = -27$"
           ]
-         ]
+         ],
+         "y": "An odd power keeps the sign and always increases, so it reaches each value exactly once."
         },
         {
          "w": "$x = -6$",
@@ -1135,7 +1156,8 @@ window.UNITS.t2={
            "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
            "$n = 2$, $k = 50$, with $x - 2$ in place of $x$"
           ]
-         ]
+         ],
+         "y": "An even power removes the sign, so a positive and a negative number both give $k$."
         },
         {
          "w": "$\\sqrt{50} = \\sqrt{25} \\cdot \\sqrt{2} = 5\\sqrt{2}$",
@@ -1147,7 +1169,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$a = 25$, $b = 2$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$x = 2 \\pm 5\\sqrt{2}$",
@@ -1192,7 +1215,8 @@ window.UNITS.t2={
            "$V = \\dfrac43\\pi r^3$",
            "$V = 288\\pi$"
           ]
-         ]
+         ],
+         "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
         },
         {
          "w": "$r^3 = 288 \\times \\dfrac34 = 216$",
@@ -1209,7 +1233,8 @@ window.UNITS.t2={
            "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
            "$n = 3$, $k = 216$"
           ]
-         ]
+         ],
+         "y": "An odd power keeps the sign and always increases, so it reaches each value exactly once."
         },
         {
          "k": "Put $r = 6$ back: $6^3 = 216$, and $\\dfrac43$ of $216$ is $288$, giving $288\\pi$ cm$^3$."
@@ -1335,7 +1360,8 @@ window.UNITS.t2={
          "$(a^m)^n = a^{mn}$",
          ""
         ]
-       ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
       },
       {
        "k": "Test small numbers: $(2^3)^2 = 8^2 = 64$, and $2^{3 \\times 2} = 2^6 = 64$."
@@ -1402,7 +1428,8 @@ window.UNITS.t2={
          "$a^1 = a$",
          ""
         ]
-       ]
+       ],
+       "y": "An exponent counts the factors of the base, so $a^1$ is just one factor of $a$."
       },
       {
        "k": "Multiply back: $5^1 \\cdot 5^{3/4} = 5^{1 + 3/4} = 5^{7/4}$, which is the top of the fraction."
@@ -1435,7 +1462,8 @@ window.UNITS.t2={
            "$\\dfrac{a^m}{a^n} = a^{m-n}$",
            "$a = 7$, $m = 1/3$, $n = 1$"
           ]
-         ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$7^{-2/3} = \\dfrac{1}{7^{2/3}}$",
@@ -1447,7 +1475,8 @@ window.UNITS.t2={
            "$a^{-n} = \\dfrac{1}{a^n}$",
            "$a = 7$, $n = 2/3$"
           ]
-         ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "k": "Multiply back: $\\dfrac{1}{7^{2/3}} \\times 7 = 7^{1 - 2/3} = 7^{1/3}$, the original top."
@@ -1473,7 +1502,8 @@ window.UNITS.t2={
            "$(a^m)^n = a^{mn}$",
            "$a = 9$, $m = 3/4$, $n = 2/3$"
           ]
-         ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$9^{1/2} = \\sqrt{9} = 3$",
@@ -1485,7 +1515,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = 9$, $m = 1$, $n = 2$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "k": "Raise the answer to the power $\\tfrac32$: $3^{3/2}$ and $9^{3/4}$ both equal $\\sqrt{27}$."
@@ -1521,7 +1552,8 @@ window.UNITS.t2={
            "$(a^m)^n = a^{mn}$",
            "$(2^4)^{2/3}$ and $(2^2)^{2/3}$"
           ]
-         ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$2^{2/3} \\cdot 2^{8/3} = 2^{10/3}$",
@@ -1533,7 +1565,8 @@ window.UNITS.t2={
            "$a^m \\cdot a^n = a^{m+n}$",
            "$a = 2$, $m = 2/3$, $n = 8/3$"
           ]
-         ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$\\dfrac{2^{10/3}}{2^{4/3}} = 2^2 = 4$",
@@ -1545,7 +1578,8 @@ window.UNITS.t2={
            "$\\dfrac{a^m}{a^n} = a^{m-n}$",
            "$a = 2$, $m = 10/3$, $n = 4/3$"
           ]
-         ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "k": "All three powers are the same, so combine the bases: $2 \\times 16 \\div 4 = 8$, and $8^{2/3} = 4$."
@@ -1576,7 +1610,8 @@ window.UNITS.t2={
            "$(a^m)^n = a^{mn}$",
            "$9 \\times \\tfrac13 = 3$ and $-6 \\times \\tfrac13 = -2$"
           ]
-         ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$. $(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$3a^3b^{-2}$",
@@ -1593,7 +1628,8 @@ window.UNITS.t2={
            "$a^{-n} = \\dfrac{1}{a^n}$",
            "$a = b$, $n = 2$"
           ]
-         ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "k": "Cube the answer: $\\left(\\dfrac{3a^3}{b^2}\\right)^3 = \\dfrac{27a^9}{b^6}$, which is the expression inside the bracket."
@@ -1634,7 +1670,8 @@ window.UNITS.t2={
            "$(a^m)^n = a^{mn}$",
            "$(3^3)^m = 3^{3m}$ and $(3^2)^n = 3^{2n}$"
           ]
-         ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$3^{3m - 2n}$",
@@ -1646,7 +1683,8 @@ window.UNITS.t2={
            "$\\dfrac{a^m}{a^n} = a^{m-n}$",
            "$a = 3$, $m$ becomes $3m$, $n$ becomes $2n$"
           ]
-         ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "k": "Try $m = n = 1$: $\\dfrac{27}{9} = 3$, and $3^{3 - 2} = 3$."
@@ -1672,7 +1710,8 @@ window.UNITS.t2={
            "$(ab)^n = a^n b^n$",
            "$a = 9$, $b = k^6$, $n = 3/2$"
           ]
-         ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "w": "$\\dfrac{27k^9}{3k^{-2}}$",
@@ -1689,7 +1728,8 @@ window.UNITS.t2={
            "$\\dfrac{a^m}{a^n} = a^{m-n}$",
            "$a = k$, $m = 9$, $n = -2$"
           ]
-         ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "k": "Put $k = 1$ into the question and the answer: $9^{3/2} \\div 3 = 27 \\div 3 = 9$, and $9(1)^{11} = 9$."
@@ -1763,7 +1803,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
          "$n = 3$, $a = 27$, $b = 2$"
         ]
-       ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "k": "Cube the result: $\\left(3\\sqrt[3]{2}\\right)^3 = 27 \\times 2 = 54$."
@@ -1863,7 +1904,8 @@ window.UNITS.t2={
          "$(a + b)(a - b) = a^2 - b^2$",
          "$a = 2$, $b = \\sqrt7$"
         ]
-       ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       }
      ],
      "marks": 1
@@ -1898,7 +1940,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$a = 36$, $b = 5$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "k": "Square the answer: $\\left(6\\sqrt5\\right)^2 = 36 \\times 5 = 180$."
@@ -1924,7 +1967,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$a = 4$, $b = 5$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$\\dfrac{7}{2\\sqrt5} \\cdot \\dfrac{\\sqrt5}{\\sqrt5}$",
@@ -1975,7 +2019,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$n = 2$, one factor for each square"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "k": "Square the answer: $36a^4b^8c^2 \\cdot 2ac = 72a^5b^8c^3$."
@@ -2001,7 +2046,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
            "$n = 3$, $a = 5$, $b = 49$"
           ]
-         ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$\\dfrac{\\sqrt[3]{5}}{\\sqrt[3]{49}} \\cdot \\dfrac{\\sqrt[3]{7}}{\\sqrt[3]{7}}$",
@@ -2052,7 +2098,8 @@ window.UNITS.t2={
            "$(a + b)(a - b) = a^2 - b^2$",
            "$a = 3$, $b = \\sqrt{11}$"
           ]
-         ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$-5(3 - \\sqrt{11}) = -15 + 5\\sqrt{11}$",
@@ -2179,7 +2226,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
          "$8 = 4 \\times 2$ and $18 = 9 \\times 2$"
         ]
-       ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$2\\sqrt2 + 3\\sqrt2 = 5\\sqrt2$",
@@ -2190,7 +2238,8 @@ window.UNITS.t2={
          "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
          "$p = 2$, $q = 3$, $a = 2$"
         ]
-       ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
       },
       {
        "k": "Estimate: $\\sqrt8 + \\sqrt{18} \\approx 2.83 + 4.24 = 7.07$, and $5\\sqrt2 \\approx 7.07$."
@@ -2241,7 +2290,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
          "$a = 27$, $b = 12$"
         ]
-       ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$\\sqrt{324} = 18$",
@@ -2278,7 +2328,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$a = 9$, $b = 3$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$5 \\times 3\\sqrt3 - 11\\sqrt3 = 15\\sqrt3 - 11\\sqrt3$",
@@ -2295,7 +2346,8 @@ window.UNITS.t2={
            "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
            "$p = 15$, $q = -11$, $a = 3$"
           ]
-         ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
         },
         {
          "k": "With $\\sqrt3 \\approx 1.732$: $5(5.196) - 11(1.732) \\approx 6.93 = 4(1.732)$."
@@ -2331,7 +2383,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$n = 3$, $a = 16$, $b = 4$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$4$",
@@ -2362,7 +2415,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$n = 4$, one factor a fourth power"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$\\sqrt[4]{162a} = 3\\sqrt[4]{2a}$",
@@ -2384,7 +2438,8 @@ window.UNITS.t2={
            "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
            "$p = 6a^2$, $q = 3a^2$, $n = 4$"
           ]
-         ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
         },
         {
          "k": "Test $a = 8$, where $\\sqrt[4]{2a} = 2$: the question gives $768 + 384 = 1152$, and $9(64)(2) = 1152$."
@@ -2420,7 +2475,8 @@ window.UNITS.t2={
            "$(a + b)^2 = a^2 + 2ab + b^2$",
            "$a = 3$, $b = \\sqrt5$"
           ]
-         ]
+         ],
+         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
         },
         {
          "w": "$14 + 6\\sqrt{5}$",
@@ -2451,7 +2507,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$a = 4$, $b = 3$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "Area $= \\sqrt3(2\\sqrt3 + 1) = 6 + \\sqrt3$",
@@ -2463,7 +2520,8 @@ window.UNITS.t2={
            "$a(b \\pm c) = ab \\pm ac$",
            "$a = \\sqrt3$"
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "Perimeter $= 2(2\\sqrt3 + 1 + \\sqrt3) = 2 + 6\\sqrt3$",
@@ -2539,7 +2597,8 @@ window.UNITS.t2={
          "an even root needs $\\text{radicand} \\ge 0$",
          "the radicand is $x - 4$"
         ]
-       ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
        "w": "$x \\ge 4$",
@@ -2598,7 +2657,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 3$, $a = -8$, $b = -2$"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "All real numbers",
@@ -2657,7 +2717,8 @@ window.UNITS.t2={
          "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
          "$h = -1$, $k = 2$"
         ]
-       ]
+       ],
+       "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
       },
       {
        "w": "The number in front of the root is $+1$, so the graph rises",
@@ -2722,7 +2783,8 @@ window.UNITS.t2={
            "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
            "$h = -5$, $k = -3$"
           ]
-         ]
+         ],
+         "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
         },
         {
          "w": "[[plot -6 6 -4 5 | grid | root 2,-5,-3 | pt -5,-3 e (−5, −3) | pt -4,-1 e (−4, −1) | pt -1,1 nw (−1, 1) | pt 4,3 nw (4, 3)]]",
@@ -2753,7 +2815,8 @@ window.UNITS.t2={
            "an even root needs $\\text{radicand} \\ge 0$",
            "the radicand is $x + 5$"
           ]
-         ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "w": "Range $y \\ge -3$",
@@ -2794,7 +2857,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
            "$n = 3$"
           ]
-         ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$g(2) = 2\\sqrt[3]{1} = 2$ and $g(9) = 2\\sqrt[3]{8} = 4$",
@@ -2859,7 +2923,8 @@ window.UNITS.t2={
            "an even root needs $\\text{radicand} \\ge 0$",
            "the radicand is $4 - x$"
           ]
-         ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "w": "Starting point $(4, 1)$",
@@ -3079,7 +3144,8 @@ window.UNITS.t2={
          "$y = -f(x)$",
          ""
         ]
-       ]
+       ],
+       "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
       },
       {
        "f": "[[plot -3 6 -5 5 | fd (x-2)^2/2+1 | fn -(x-2)^2/2-1]]",
@@ -3116,7 +3182,8 @@ window.UNITS.t2={
            "$y = a\\,f(b(x - h)) + k$",
            "$a = -3$, $h = 4$, $k = 2$"
           ]
-         ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "Vertical stretch by factor $3$",
@@ -3176,7 +3243,8 @@ window.UNITS.t2={
            "$y = a\\,f(b(x - h)) + k$",
            "$a = -3$, $h = -2$, $k = 1$"
           ]
-         ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "$(7, -11)$",
@@ -3211,7 +3279,8 @@ window.UNITS.t2={
            "$y = a\\,f(b(x - h)) + k$",
            "$b = -3$, $h = 5$"
           ]
-         ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "Horizontal shrink by factor $\\tfrac13$",
@@ -3295,7 +3364,8 @@ window.UNITS.t2={
            "$(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$",
            "$a = x$, $b = 3$"
           ]
-         ]
+         ],
+         "y": "Multiply $(a - b)^2 = a^2 - 2ab + b^2$ by $(a - b)$ once more and collect like terms."
         },
         {
          "w": "$-x^3 + 9x^2 - 27x + 23$",
@@ -3370,7 +3440,8 @@ window.UNITS.t2={
          "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
          ""
         ]
-       ]
+       ],
+       "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
       },
       {
        "w": "Read the start of the curve for $h$ and $k$, then use another point for $a$",
@@ -3429,7 +3500,8 @@ window.UNITS.t2={
          "$y = -f(x)$",
          ""
         ]
-       ]
+       ],
+       "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
       },
       {
        "f": "[[plot -1 10 -7 7 | grid | fd sqrt(x) | root -1,0,5 | pt 0,5 e (0, 5)]]",
@@ -3484,7 +3556,8 @@ window.UNITS.t2={
          "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
          "$h = 0$, $k = 0$"
         ]
-       ]
+       ],
+       "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
       },
       {
        "w": "$6 = 2a$, so $a = 3$",
@@ -3535,7 +3608,8 @@ window.UNITS.t2={
            "$y = a\\,f(b(x - h)) + k$",
            "$a = 4$, $h = 2$, $k = -3$"
           ]
-         ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "f": "[[plot -1 12 -4 10 | grid | root 4,2,-3 | pt 2,-3 e (2, −3)]]",
@@ -3575,7 +3649,8 @@ window.UNITS.t2={
            "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
            "$h = -3$, $k = 0$"
           ]
-         ]
+         ],
+         "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
         },
         {
          "w": "$1 = a\\sqrt{-2 + 3}$, so $a = 1$",
@@ -3654,7 +3729,8 @@ window.UNITS.t2={
            "$y = a\\,f(b(x - h)) + k$",
            "$f(x) = \\sqrt{x}$ with $b = -1$, $h = 4$, $k = 3$"
           ]
-         ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "$-1 = a\\sqrt{-(0 - 4)} + 3$",
@@ -3824,7 +3900,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 2$, so the root is not negative"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "No solution, because the left side cannot equal $-4$",
@@ -3903,7 +3980,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
            "$n = 3$, $a = 2x - 7$, $b = 3$"
           ]
-         ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$x = 17$",
@@ -3944,7 +4022,8 @@ window.UNITS.t2={
            "$(a + b)^2 = a^2 + 2ab + b^2$",
            "$a = x$, $b = -3$"
           ]
-         ]
+         ],
+         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
         },
         {
          "w": "$x^2 - 7x + 6 = 0$, so $(x - 1)(x - 6) = 0$",
@@ -3956,7 +4035,8 @@ window.UNITS.t2={
            "if $pq = 0$, then $p = 0$ or $q = 0$",
            "$p = x - 1$, $q = x - 6$, so $x = 1$ or $x = 6$"
           ]
-         ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = 6$ only, because $x = 1$ gives $2 = -2$",
@@ -4001,7 +4081,8 @@ window.UNITS.t2={
            "$(a + b)^2 = a^2 + 2ab + b^2$",
            "$a = 1$, $b = \\sqrt{x + 1}$"
           ]
-         ]
+         ],
+         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
         },
         {
          "w": "$x + 1 = 2\\sqrt{x + 1}$",
@@ -4023,7 +4104,8 @@ window.UNITS.t2={
            "if $pq = 0$, then $p = 0$ or $q = 0$",
            "$p = x + 1$, $q = x - 3$"
           ]
-         ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = -1$ and $x = 3$ both work",
@@ -4102,7 +4184,8 @@ window.UNITS.t2={
          "an even root needs $\\text{radicand} \\ge 0$",
          "the radicand is $x - 3$"
         ]
-       ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
        "w": "$x \\ge 3$",
@@ -4225,7 +4308,8 @@ window.UNITS.t2={
          "an even root needs $\\text{radicand} \\ge 0$",
          "the radicand is $x$"
         ]
-       ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
        "f": "[[plot -3 9 -3 4 | grid | root 1,0,0 | dash 0,-1]]",
@@ -4272,7 +4356,8 @@ window.UNITS.t2={
            "an even root needs $\\text{radicand} \\ge 0$",
            "the radicand is $x + 2$"
           ]
-         ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "f": "[[nl 8 20 1 | (14,oo)]]",
@@ -4322,7 +4407,8 @@ window.UNITS.t2={
            "an even root needs $\\text{radicand} \\ge 0$",
            "the radicand is $x + 6$"
           ]
-         ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "f": "[[nl -10 22 4 | [-6,19]]]",
@@ -4357,7 +4443,8 @@ window.UNITS.t2={
            "an even root needs $\\text{radicand} \\ge 0$",
            "the radicand is $2x + 1$"
           ]
-         ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "f": "[[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1 | pt -0.5,0 nw (−½, 0) | pt 4,3 n (4, 3)]]",
@@ -4478,7 +4565,8 @@ window.UNITS.t2={
          "a graph is a function if no vertical line meets it twice",
          ""
         ]
-       ]
+       ],
+       "y": "A vertical line is one input. Meeting the graph twice would mean two outputs for that input."
       },
       {
        "f": "[[plot -6 6 -4 6 | fn x^2/3-2 | va 2]]",
@@ -4533,7 +4621,8 @@ window.UNITS.t2={
          "the inverse is a function if no horizontal line meets the graph twice",
          ""
         ]
-       ]
+       ],
+       "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
       },
       {
        "f": "[[plot -3 3 -8 8 | fn x^3 | ha 4]]",
@@ -4588,7 +4677,8 @@ window.UNITS.t2={
          "the inverse is a function if no horizontal line meets the graph twice",
          ""
         ]
-       ]
+       ],
+       "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
       },
       {
        "w": "After swapping, one input has two outputs",
@@ -4599,7 +4689,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "f": "[[plot -4 4 -3 8 | fn x^2 | ha 4 | pt -2,4 nw (−2, 4) | pt 2,4 ne (2, 4)]]",
@@ -4636,7 +4727,8 @@ window.UNITS.t2={
            "a graph is a function if no vertical line meets it twice",
            ""
           ]
-         ]
+         ],
+         "y": "A vertical line is one input. Meeting the graph twice would mean two outputs for that input."
         },
         {
          "w": "The inverse is not a function",
@@ -4648,7 +4740,8 @@ window.UNITS.t2={
            "the inverse is a function if no horizontal line meets the graph twice",
            ""
           ]
-         ]
+         ],
+         "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
         },
         {
          "f": "[[plot -5 5 -6 8 | 1,0,-4 | ha 3 | pt -2.646,3 nw | pt 2.646,3 ne]]",
@@ -4693,7 +4786,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "k": "Swapped, the pairs are $(4, 1)$, $(5, 2)$, $(4, 3)$ and $(7, 4)$: $4$ goes to both $1$ and $3$."
@@ -4753,7 +4847,8 @@ window.UNITS.t2={
            "the inverse is a function if no horizontal line meets the graph twice",
            ""
           ]
-         ]
+         ],
+         "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
         },
         {
          "w": "If $k = 0$, $f(x) = 3$ for every $x$",
@@ -4834,7 +4929,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "$y = \\dfrac{x + 5}{2}$",
@@ -4889,7 +4985,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "$f^{-1}(x) = x - 7$",
@@ -4948,7 +5045,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "The input $a$ of $f$ becomes an output of $f^{-1}$",
@@ -4985,7 +5083,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$2x = 3y - 4$",
@@ -5035,7 +5134,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$x^2 = y - 5$",
@@ -5076,7 +5176,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "f": "[[plot -1 12 -1 12 | grid | root 1,5,0 | fn x^2+5 ; 0 12 | dash 1,0 | pt 5,0 se (5, 0) | pt 0,5 se (0, 5)]]",
@@ -5116,7 +5217,8 @@ window.UNITS.t2={
            "the inverse is a function if no horizontal line meets the graph twice",
            ""
           ]
-         ]
+         ],
+         "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
         },
         {
          "w": "Restrict to $x \\ge 2$",
@@ -5151,7 +5253,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$y - 2 = \\sqrt{x - 1}$",
@@ -5236,7 +5339,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "f": "[[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0]]",
@@ -5291,7 +5395,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "f": "[[plot -7 7 -7 7 | grid | dash 1,0 | pt 2,-5 e (2, −5) | pt -5,2 n (−5, 2) | guide 2,-5 -5,2]]",
@@ -5346,7 +5451,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "k": "$2x - 4$ and its inverse $\\tfrac12 x + 2$ both pass through $(4, 4)$."
@@ -5379,7 +5485,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$",
@@ -5414,7 +5521,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$f(f^{-1}(9)) = 9$",
@@ -5426,7 +5534,8 @@ window.UNITS.t2={
            "$f(g(x)) = x$ and $g(f(x)) = x$",
            ""
           ]
-         ]
+         ],
+         "y": "Each function undoes the other, so doing both brings back the starting number."
         },
         {
          "k": "The long way agrees: $f^{-1}(9) = -4$, and $f(-4) = 9$."
@@ -5467,7 +5576,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "[[plot -6 8 -6 8 | grid | line 2,-4 | line 0.5,2 | dash 1,0 | pt 4,4 se (4, 4)]]",
@@ -5513,7 +5623,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "Domain $x \\ge 0$",
@@ -5592,7 +5703,8 @@ window.UNITS.t2={
          "$(f \\circ g)(x) = f(g(x))$",
          ""
         ]
-       ]
+       ],
+       "y": "The inside function runs first, and its output becomes the input of the outside one."
       },
       {
        "k": "With $f(x) = x + 1$ and $g(x) = x^2$, $f(g(3)) = 10$ but $g(f(3)) = 16$, so order matters."
@@ -5647,7 +5759,8 @@ window.UNITS.t2={
          "$(f \\circ g)(x) = f(g(x))$",
          "$g$ is outside and $f$ is inside"
         ]
-       ]
+       ],
+       "y": "The inside function runs first, and its output becomes the input of the outside one."
       },
       {
        "k": "As a single rule, $g(f(x)) = (x + 1)^2$, and $(2 + 1)^2 = 9$."
@@ -5698,7 +5811,8 @@ window.UNITS.t2={
          "$f(g(x)) = x$ and $g(f(x)) = x$",
          ""
         ]
-       ]
+       ],
+       "y": "Each function undoes the other, so doing both brings back the starting number."
       },
       {
        "f": "[[plot -6 6 -5 5 | grid | line 3,-1 | line 0.333,0.333 | dash 1,0]]",
@@ -5735,7 +5849,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$\\sqrt{8} = \\sqrt4 \\cdot \\sqrt2$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$g(1) = \\sqrt{5}$",
@@ -5771,7 +5886,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
            "$a = 4$, $b = x^2 + 1$"
           ]
-         ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "k": "Test $x = 1$: $g(2) = \\sqrt8$, and $2\\sqrt2 = \\sqrt8$."
@@ -5802,7 +5918,8 @@ window.UNITS.t2={
            "$(a + b)^2 = a^2 + 2ab + b^2$",
            "$a = x$, $b = -3$"
           ]
-         ]
+         ],
+         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
         },
         {
          "k": "Test $x = 3$: the question gives $g(0) = 2$, and $\\sqrt{9 - 18 + 13} = 2$."
@@ -5843,7 +5960,8 @@ window.UNITS.t2={
            "$(f \\circ g)(x) = f(g(x))$",
            "$g$ is outside and $f$ is inside"
           ]
-         ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
         },
         {
          "k": "Follow the columns again: $f$ takes $1$ to $3$, and $g$ takes $3$ to $6$."
@@ -5869,7 +5987,8 @@ window.UNITS.t2={
            "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
            ""
           ]
-         ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$f(g^{-1}(1)) = f(-3) = 6$",
@@ -5910,7 +6029,8 @@ window.UNITS.t2={
            "$f(g(x)) = x$ and $g(f(x)) = x$",
            ""
           ]
-         ]
+         ],
+         "y": "Each function undoes the other, so doing both brings back the starting number."
         },
         {
          "w": "$= x + 5 - 5 = x$",
@@ -5989,7 +6109,8 @@ window.UNITS.t2={
        "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
        "$n = 3$, $a = -64$, $b = -4$"
       ]
-     ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
     },
     {
      "k": "Divide step by step: $-64 \\div (-4) = 16$, and $16 \\div (-4) = -4$, so there are three equal factors."
@@ -6044,7 +6165,8 @@ window.UNITS.t2={
        "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
        "$a = 25$, $m = 3$, $n = 2$"
       ]
-     ]
+     ],
+     "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
     },
     {
      "w": "$5^3 = 125$",
@@ -6103,7 +6225,8 @@ window.UNITS.t2={
        "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
        "$50 = 25 \\cdot 2$ and $8 = 4 \\cdot 2$"
       ]
-     ]
+     ],
+     "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
     },
     {
      "w": "$3\\sqrt2$",
@@ -6114,7 +6237,8 @@ window.UNITS.t2={
        "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
        "$p = 5$, $q = -2$, $a = 2$"
       ]
-     ]
+     ],
+     "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
     },
     {
      "k": "As decimals, $7.07 - 2.83 = 4.24$, and $3\\sqrt2 \\approx 4.24$."
@@ -6169,7 +6293,8 @@ window.UNITS.t2={
        "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
        "$h = 0$, $k = -2$"
       ]
-     ]
+     ],
+     "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
     },
     {
      "w": "$\\sqrt{x} - 2 \\ge -2$, so $y \\ge -2$",
@@ -6232,7 +6357,8 @@ window.UNITS.t2={
        "the inverse is a function if no horizontal line meets the graph twice",
        ""
       ]
-     ]
+     ],
+     "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
     },
     {
      "f": "[[plot -4 4 -5 8 | grid | line 3,1 | ha 4]]",
@@ -6291,7 +6417,8 @@ window.UNITS.t2={
        "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
        ""
       ]
-     ]
+     ],
+     "y": "The inverse runs the function backwards, so what went in now comes out."
     },
     {
      "w": "$x + 1 = \\dfrac{y}{4}$, so $y = 4x + 4$",
@@ -6354,7 +6481,8 @@ window.UNITS.t2={
        "$(f \\circ g)(x) = f(g(x))$",
        "$f$ is outside and $g$ is inside"
       ]
-     ]
+     ],
+     "y": "The inside function runs first, and its output becomes the input of the outside one."
     },
     {
      "k": "As one rule, $f(g(x)) = 2(x - 3)$, and $2(5 - 3) = 4$."
@@ -6391,7 +6519,8 @@ window.UNITS.t2={
          "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
          "$a = 8$, $m = 2$, $n = 3$"
         ]
-       ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$4^{-1/2} = \\dfrac{1}{\\sqrt{4}} = \\dfrac12$",
@@ -6403,7 +6532,8 @@ window.UNITS.t2={
          "$a^{-n} = \\dfrac{1}{a^n}$",
          "$a = 4$, $n = 1/2$"
         ]
-       ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$4 \\times \\dfrac12 = 2$",
@@ -6434,7 +6564,8 @@ window.UNITS.t2={
          "$a^m \\cdot a^n = a^{m+n}$",
          "$a = x$, $m = 3/4$, $n = 1/2$"
         ]
-       ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$x^{5/4 - 1/4} = x^{4/4}$",
@@ -6446,7 +6577,8 @@ window.UNITS.t2={
          "$\\dfrac{a^m}{a^n} = a^{m-n}$",
          "$a = x$, $m = 5/4$, $n = 1/4$"
         ]
-       ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "$x$",
@@ -6458,7 +6590,8 @@ window.UNITS.t2={
          "$a^1 = a$",
          ""
         ]
-       ]
+       ],
+       "y": "An exponent counts the factors of the base, so $a^1$ is just one factor of $a$."
       },
       {
        "k": "Test $x = 16$: $8 \\times 4 \\div 2 = 16$."
@@ -6499,7 +6632,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
          "$12 \\times 27 = 324$ and $20 \\times 5 = 100$"
         ]
-       ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$18 - 10$",
@@ -6540,7 +6674,8 @@ window.UNITS.t2={
          "$(a + b)(a - b) = a^2 - b^2$",
          "$a = 5$, $b = \\sqrt7$"
         ]
-       ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
        "w": "$\\dfrac{10 + 2\\sqrt{7}}{3}$",
@@ -6586,7 +6721,8 @@ window.UNITS.t2={
          "an even root needs $\\text{radicand} \\ge 0$",
          "the radicand is $x - 2$"
         ]
-       ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
        "w": "Range $y \\le 3$",
@@ -6617,7 +6753,8 @@ window.UNITS.t2={
          "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
          "$a = -1$, $h = 2$, $k = 3$"
         ]
-       ]
+       ],
+       "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
       },
       {
        "w": "[[plot 0 12 -2 5 | grid | root -1,2,3 | pt 2,3 ne (2, 3) | pt 6,1 ne (6, 1)]]",
@@ -6668,7 +6805,8 @@ window.UNITS.t2={
          "if $pq = 0$, then $p = 0$ or $q = 0$",
          "$p = x - 4$, $q = x + 1$"
         ]
-       ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x = 4$; reject $x = -1$ since $\\sqrt{1} \\ne -1$",
@@ -6717,7 +6855,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "$f^{-1}(x) = \\dfrac{x + 6}{3}$",
@@ -6748,7 +6887,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "$(3, 3)$",
@@ -6808,7 +6948,8 @@ window.UNITS.t2={
          "an even root needs $\\text{radicand} \\ge 0$",
          "the radicand is $5 - x$"
         ]
-       ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
        "f": "[[plot -7 7 -1 5 | grid | fn sqrt(5-x) ; -7 5 | dash 0,2 | pt 1,2 ne (1, 2)]]",
@@ -6853,7 +6994,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 3$"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$f(-7) = -2$",
@@ -6884,7 +7026,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "$x^3 = y - 1$",
@@ -6929,7 +7072,8 @@ window.UNITS.t2={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "k": "The graphs of part (b) show it: $(9, 2)$ on $f$ mirrors $(2, 9)$ on $f^{-1}$."
@@ -6971,7 +7115,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
          "$n = 2$, $a = 1296$"
         ]
-       ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$36$ mph",
@@ -7031,7 +7176,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
          "$a = 2$, $b = 24d$"
         ]
-       ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$s$ is multiplied by $\\sqrt{2}$",
