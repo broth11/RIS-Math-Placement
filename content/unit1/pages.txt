@@ -11,10 +11,18 @@ Everyone who reads $8 - 2 \times 3^2$ has to get the same answer. The order of o
 Multiplying does not come before dividing. They rank equally, so you do whichever comes first from the left. The same is true of adding and subtracting.
 @@ex A long calculation
 Evaluate $20 - 2(7 - 4)^2 \div 6 \times 5$.
->> $20 - 2(3)^2 \div 6 \times 5$ || Brackets first.
->> $20 - 2 \times 9 \div 6 \times 5$ || Then the exponent. It belongs to the 3 only, not to the 2.
->> $20 - 18 \div 6 \times 5$ || Multiply and divide from left to right.
->> $20 - 3 \times 5 = 20 - 15$ || $18 \div 6$ comes before $\times\, 5$ because it is further left.
+~plan Several operations share one line, so rank them before touching any numbers: bracket first, then the square, then $\times$ and $\div$ as they appear.
+>> $20 - 2(3)^2 \div 6 \times 5$ || Work out the bracket.
+~rule Order of operations | brackets first: $7 - 4 = 3$
+>> $20 - 2 \times 9 \div 6 \times 5$ || Square the $3$. The exponent does not reach the $2$ in front.
+~rule Order of operations | powers come before multiplying
+>> $20 - 18 \div 6 \times 5$ || Start the multiplying and dividing at the left.
+~rule Order of operations | $2 \times 9$ is further left than $\div\, 6$
+>> $20 - 3 \times 5 = 20 - 15$ || Divide, then multiply.
+~rule Order of operations | $\div$ and $\times$ rank equally, so $18 \div 6$ comes first
+>> $20 - 15 = 5$ || Subtract last.
+~rule Order of operations | subtracting waits for all multiplying and dividing
+~check Treat it as $20$ minus one long term: $2 \times 9 \times 5 = 90$ and $90 \div 6 = 15$, which leaves $5$.
 = $5$
 @@text Fractions
 To add or subtract, both fractions must be cut into equal-sized pieces, so you need a **common denominator**. To multiply, you don't: multiply the tops and multiply the bottoms. To divide, multiply by the **reciprocal** of the second fraction.
@@ -26,90 +34,143 @@ Halves and thirds are different sizes, but both can be cut into sixths. Then you
 $$\frac{a}{b}+\frac{c}{d}=\frac{ad+bc}{bd}\qquad \frac{a}{b}\times\frac{c}{d}=\frac{ac}{bd}\qquad \frac{a}{b}\div\frac{c}{d}=\frac{a}{b}\times\frac{d}{c}$$
 @@ex Fractions in the right order
 Evaluate $\dfrac{3}{4} - \dfrac{5}{6} \div \dfrac{10}{3}$. Give a simplified fraction.
->> $\dfrac{3}{4} - \dfrac{5}{6} \times \dfrac{3}{10}$ || Division comes before subtraction. Multiply by the reciprocal of $\frac{10}{3}$.
->> $\dfrac{3}{4} - \dfrac{15}{60} = \dfrac{3}{4} - \dfrac{1}{4}$ || Multiply the tops and the bottoms, then divide $15$ and $60$ by $15$.
->> $\dfrac{3 - 1}{4} = \dfrac{2}{4}$ || The denominators already match, so subtract the tops.
->> $\dfrac{1}{2}$ || Divide the top and bottom by $2$.
+~plan A subtraction and a division sit side by side. The division binds more tightly, so the second and third fractions form one block that comes first.
+>> $\dfrac{3}{4} - \dfrac{5}{6} \times \dfrac{3}{10}$ || Turn the division into a multiplication by flipping the divisor.
+~rule Dividing fractions | $\dfrac{c}{d} = \dfrac{10}{3}$, so multiply by $\dfrac{3}{10}$
+>> $\dfrac{3}{4} - \dfrac{15}{60} = \dfrac{3}{4} - \dfrac{1}{4}$ || Multiply across, then reduce $\dfrac{15}{60}$ by $15$.
+~rule Multiplying fractions | $\dfrac{5 \times 3}{6 \times 10} = \dfrac{15}{60}$
+>> $\dfrac{3 - 1}{4} = \dfrac{2}{4}$ || The bottoms match now, so subtract the tops.
+~rule Adding fractions | $a = 3$, $b = 1$, $c = 4$
+>> $\dfrac{2}{4} = \dfrac{1}{2}$ || Divide the top and bottom by $2$.
+~rule Equivalent fractions | $\dfrac{2}{4} = \dfrac{1 \times 2}{2 \times 2}$
+~check Add back what was taken away: $\dfrac12 + \dfrac14 = \dfrac34$. Also $\dfrac14 \times \dfrac{10}{3} = \dfrac56$.
 = $\dfrac{1}{2}$
 @@trap Watch out: a negative sign and a square
 $-3^2$ and $(-3)^2$ are different. In $-3^2$ the exponent belongs only to the 3, so the value is $-9$. In $(-3)^2$ the whole of $-3$ is squared, so the value is $9$.
 @@mcq First step
 Which step comes first when you evaluate $12 + 4\,(9 - 5)^2 \div 8$?
 * Subtract $5$ from $9$ :: Grouping comes first, so the bracket is worked out before anything else.
-- Add $12$ and $4$ :: Reading from left to right only applies to operations of equal rank. Adding is one of the last steps.
-- Square the $5$ :: The exponent belongs to the whole bracket, so you need the value of the bracket before you can square it.
-- Divide by $8$ :: Dividing comes after grouping and exponents.
->> $12 + 4(4)^2 \div 8$ || Work inside the brackets first: $9 - 5 = 4$.
->> $12 + 4 \times 16 \div 8$ || Next, the exponent: $4^2 = 16$.
->> $12 + 64 \div 8 = 12 + 8$ || Multiply and divide from left to right.
->> $20$ || Add last.
+- Add $12$ and $4$ :: Reading from left to right only applies to operations of equal rank. Adding is one of the last steps. ::: Worked straight from left to right without ranking the operations.
+- Square the $5$ :: The exponent belongs to the whole bracket, so you need the value of the bracket before you can square it. ::: Gave the exponent to the $5$ alone, although it sits outside the whole bracket.
+- Divide by $8$ :: Dividing comes after grouping and exponents. ::: Started with a division that has to wait for the bracket and the square.
+~plan Look for the most tightly grouped part of the expression. It needs a value before anything outside can use it.
+>> $12 + 4(4)^2 \div 8$ || Work inside the brackets: $9 - 5 = 4$.
+~rule Order of operations | brackets come first
+>> $12 + 4 \times 16 \div 8$ || Apply the exponent to the value of the bracket.
+~rule Order of operations | powers come next: $4^2 = 16$
+>> $12 + 64 \div 8 = 12 + 8$ || Multiply, then divide, reading left to right.
+~rule Order of operations | $\times$ and $\div$ before $+$
+>> $12 + 8 = 20$ || Add at the end.
+~check Another order gives another value: adding first would make $16 \times 16 \div 8 = 32$. So the first step really decides the answer.
 @@mcq Common mistake
 What is the value of $-5^2$?
 * $-25$ :: The exponent belongs only to the 5. Square first, then make it negative.
-- $25$ :: This is $(-5)^2$. Without brackets, the negative sign is not squared.
-- $-10$ :: Squaring means $5 \times 5$, not $5 \times 2$.
-- $10$ :: Squaring means $5 \times 5$, not $5 \times 2$. Check the sign as well.
->> $-5^2 = -(5^2)$ || There are no brackets, so the exponent belongs only to the $5$.
->> $= -(5 \times 5) = -25$ || Square first, then make the result negative.
->> $(-5)^2 = (-5) \times (-5) = 25$ || Compare: with brackets, the whole of $-5$ is squared.
+- $25$ :: This is $(-5)^2$. Without brackets, the negative sign is not squared. ::: Squared the negative sign too, as if there were brackets around $-5$.
+- $-10$ :: Squaring means $5 \times 5$, not $5 \times 2$. ::: Multiplied the base by the exponent instead of using the base as a factor twice.
+- $10$ :: Squaring means $5 \times 5$, not $5 \times 2$. Check the sign as well. ::: Doubled instead of squaring, and then lost the negative sign as well.
+~plan No brackets surround $-5$. Ask what the exponent is attached to before multiplying anything.
+>> $-5^2 = -(5^2)$ || Attach the exponent to the $5$ only.
+~rule Order of operations | the power is worked out before the negative sign is applied
+>> $-(5 \times 5) = -25$ || Square, then make the result negative.
+>> $(-5)^2 = (-5) \times (-5) = 25$ || Compare: brackets would put the whole of $-5$ under the square.
+~check Read $-5^2$ as $0 - 5^2$. That is $0 - 25 = -25$.
 @@mcq Key idea
 Which calculation needs a common denominator before you can start combining the tops?
 * $\frac{2}{3} + \frac{1}{5}$ :: Thirds and fifths are different-sized pieces, so they have to be rewritten before they are added.
-- $\frac{2}{3} \times \frac{1}{5}$ :: To multiply, go straight to top times top and bottom times bottom.
-- $\frac{2}{3} \div \frac{1}{5}$ :: To divide, multiply by the reciprocal. No common denominator is needed.
-- $\frac{2}{3} + \frac{1}{3}$ :: These are both thirds already, so the tops can be added right away.
+- $\frac{2}{3} \times \frac{1}{5}$ :: To multiply, go straight to top times top and bottom times bottom. ::: Carried the rule for adding over to a product, which works straight across.
+- $\frac{2}{3} \div \frac{1}{5}$ :: To divide, multiply by the reciprocal. No common denominator is needed. ::: Thought dividing needs matching bottoms, but flipping and multiplying needs none.
+- $\frac{2}{3} + \frac{1}{3}$ :: These are both thirds already, so the tops can be added right away. ::: Saw an addition without noticing that the two bottoms already match.
+~plan Only adding and subtracting count pieces, and counting needs pieces of one size. So check both the operation and the denominators.
 >> [[geo auto 270 170 | part 0,3.4 2,3.4 2,4.4 0,4.4 | part 2,3.4 4,3.4 4,4.4 2,4.4 | plain 4,3.4 6,3.4 6,4.4 4,4.4 | part 0,1.7 1.2,1.7 1.2,2.7 0,2.7 | plain 1.2,1.7 2.4,1.7 2.4,2.7 1.2,2.7 | plain 2.4,1.7 3.6,1.7 3.6,2.7 2.4,2.7 | plain 3.6,1.7 4.8,1.7 4.8,2.7 3.6,2.7 | plain 4.8,1.7 6,1.7 6,2.7 4.8,2.7 | part 0,0 0.4,0 0.4,1 0,1 | part 0.4,0 0.8,0 0.8,1 0.4,1 | part 0.8,0 1.2,0 1.2,1 0.8,1 | part 1.2,0 1.6,0 1.6,1 1.2,1 | part 1.6,0 2,0 2,1 1.6,1 | part 2,0 2.4,0 2.4,1 2,1 | part 2.4,0 2.8,0 2.8,1 2.4,1 | part 2.8,0 3.2,0 3.2,1 2.8,1 | part 3.2,0 3.6,0 3.6,1 3.2,1 | part 3.6,0 4,0 4,1 3.6,1 | part 4,0 4.4,0 4.4,1 4,1 | part 4.4,0 4.8,0 4.8,1 4.4,1 | part 4.8,0 5.2,0 5.2,1 4.8,1 | plain 5.2,0 5.6,0 5.6,1 5.2,1 | plain 5.6,0 6,0 6,1 5.6,1 | tag 0,3.9 w 2/3 | tag 0,2.2 w 1/5 | tag 0,0.5 w 13/15]] || Thirds and fifths are different sizes. In fifteenths, the two shaded parts can be added.
->> $\frac{2}{3} + \frac{1}{5} = \frac{2 \times 5}{15} + \frac{1 \times 3}{15}$ || Thirds and fifths are different sizes. The lowest common denominator is $15$.
->> $= \frac{10}{15} + \frac{3}{15} = \frac{13}{15}$ || Now add the tops.
->> $\frac{2}{3} \times \frac{1}{5} = \frac{2}{15}$ || Compare: multiplying needs no common denominator.
+>> $\dfrac{2}{3} + \dfrac{1}{5} = \dfrac{2 \times 5}{15} + \dfrac{1 \times 3}{15}$ || Rewrite both fractions in fifteenths.
+~rule Equivalent fractions | $k = 5$ for $\dfrac23$ and $k = 3$ for $\dfrac15$
+>> $\dfrac{10}{15} + \dfrac{3}{15} = \dfrac{13}{15}$ || Add the tops.
+~rule Adding fractions | $a = 10$, $b = 3$, $c = 15$
+>> $\dfrac{2}{3} \times \dfrac{1}{5} = \dfrac{2}{15}$ || Compare: a product needs no rewriting first.
+~rule Multiplying fractions | $\dfrac{2 \times 1}{3 \times 5}$
+~check The sum should be a little under $1$, and $0.67 + 0.2 = 0.87$ matches $13 \div 15$.
 @@mcq Definition
 What is the reciprocal of $2\frac{1}{3}$?
 * $\frac{3}{7}$ :: Write it as $\frac{7}{3}$ first, then swap the top and the bottom.
-- $2\frac{3}{1}$ :: Flipping only the fraction part changes the number in the wrong way. Write it as a single fraction first.
-- $\frac{7}{3}$ :: This is the same number written as a single fraction. You still have to swap the top and the bottom.
-- $-2\frac{1}{3}$ :: This is the opposite. A number times its reciprocal is 1, but a number plus its opposite is 0.
->> $2\frac{1}{3} = \frac{2 \times 3 + 1}{3} = \frac{7}{3}$ || Write the mixed number as one fraction.
->> $\frac{7}{3}$ becomes $\frac{3}{7}$ || Swap the top and the bottom.
->> $\frac{7}{3} \times \frac{3}{7} = 1$ || Check: a number times its reciprocal is $1$.
+- $2\frac{3}{1}$ :: Flipping only the fraction part changes the number in the wrong way. Write it as a single fraction first. ::: Flipped only the fraction part and left the whole number where it was.
+- $\frac{7}{3}$ :: This is the same number written as a single fraction. You still have to swap the top and the bottom. ::: Stopped after changing the form, which leaves the value exactly as it was.
+- $-2\frac{1}{3}$ :: This is the opposite. A number times its reciprocal is 1, but a number plus its opposite is 0. ::: Mixed up the reciprocal with the opposite, which belongs to addition.
+~plan A mixed number hides an addition. Make it one single fraction before swapping anything.
+>> $2\tfrac{1}{3} = \dfrac{2 \times 3 + 1}{3} = \dfrac{7}{3}$ || Write the mixed number as one fraction.
+~rule Equivalent fractions | $2 = \dfrac{2 \times 3}{3}$, then add the $\dfrac13$
+>> $\dfrac{7}{3}$ becomes $\dfrac{3}{7}$ || Swap the top and the bottom.
+~rule Reciprocal | $a = 7$, $b = 3$
+~check A number times its reciprocal is $1$: $\dfrac73 \times \dfrac37 = \dfrac{21}{21} = 1$.
 @@frq Basic | Follow the order
 Evaluate each expression.
 (a) [2] $30 - 4 \times 5 + 2$
->> $30 - 20 + 2$ || Multiply before you add or subtract: $4 \times 5 = 20$. || M1
->> $10 + 2 = 12$ || Then add and subtract from left to right. || A1
+~plan A product hides between a subtraction and an addition. Give it a value first, then travel from left to right.
+>> $30 - 20 + 2$ || Multiply before adding or subtracting. || M1
+~rule Order of operations | $4 \times 5 = 20$
+>> $10 + 2 = 12$ || Subtract, then add. || A1
+~rule Order of operations | $+$ and $-$ rank equally, so go from left to right
 !> Adding first gives $30 - 22 = 8$, which is wrong. The $2$ is added, not subtracted.
+~check Move the terms together with their signs: $30 + 2 - 20 = 12$.
 = $12$
 (b) [2] $\dfrac{5}{6} - \dfrac{3}{8}$
->> $\dfrac{5 \times 4}{24} - \dfrac{3 \times 3}{24} = \dfrac{20}{24} - \dfrac{9}{24}$ || The lowest common multiple of $6$ and $8$ is $24$. Write both fractions with this denominator. || M1
->> $\dfrac{20 - 9}{24} = \dfrac{11}{24}$ || Subtract the tops. $11$ and $24$ have no common factor. || A1
+~plan Sixths and eighths are pieces of different sizes. Find a size that both can be cut into.
+>> $\dfrac{5 \times 4}{24} - \dfrac{3 \times 3}{24} = \dfrac{20}{24} - \dfrac{9}{24}$ || Write both fractions over $24$, the smallest number that $6$ and $8$ both divide into. || M1
+~rule Equivalent fractions | $k = 4$ for $\dfrac56$ and $k = 3$ for $\dfrac38$
+>> $\dfrac{20 - 9}{24} = \dfrac{11}{24}$ || Subtract the tops. $11$ and $24$ share no factor. || A1
+~rule Adding fractions | $a = 20$, $b = 9$, $c = 24$
 >> [[geo auto 300 170 | part 0,3.4 0.25,3.4 0.25,4.4 0,4.4 | part 0.25,3.4 0.5,3.4 0.5,4.4 0.25,4.4 | part 0.5,3.4 0.75,3.4 0.75,4.4 0.5,4.4 | part 0.75,3.4 1,3.4 1,4.4 0.75,4.4 | part 1,3.4 1.25,3.4 1.25,4.4 1,4.4 | part 1.25,3.4 1.5,3.4 1.5,4.4 1.25,4.4 | part 1.5,3.4 1.75,3.4 1.75,4.4 1.5,4.4 | part 1.75,3.4 2,3.4 2,4.4 1.75,4.4 | part 2,3.4 2.25,3.4 2.25,4.4 2,4.4 | part 2.25,3.4 2.5,3.4 2.5,4.4 2.25,4.4 | part 2.5,3.4 2.75,3.4 2.75,4.4 2.5,4.4 | part 2.75,3.4 3,3.4 3,4.4 2.75,4.4 | part 3,3.4 3.25,3.4 3.25,4.4 3,4.4 | part 3.25,3.4 3.5,3.4 3.5,4.4 3.25,4.4 | part 3.5,3.4 3.75,3.4 3.75,4.4 3.5,4.4 | part 3.75,3.4 4,3.4 4,4.4 3.75,4.4 | part 4,3.4 4.25,3.4 4.25,4.4 4,4.4 | part 4.25,3.4 4.5,3.4 4.5,4.4 4.25,4.4 | part 4.5,3.4 4.75,3.4 4.75,4.4 4.5,4.4 | part 4.75,3.4 5,3.4 5,4.4 4.75,4.4 | plain 5,3.4 5.25,3.4 5.25,4.4 5,4.4 | plain 5.25,3.4 5.5,3.4 5.5,4.4 5.25,4.4 | plain 5.5,3.4 5.75,3.4 5.75,4.4 5.5,4.4 | plain 5.75,3.4 6,3.4 6,4.4 5.75,4.4 | part 0,1.7 0.25,1.7 0.25,2.7 0,2.7 | part 0.25,1.7 0.5,1.7 0.5,2.7 0.25,2.7 | part 0.5,1.7 0.75,1.7 0.75,2.7 0.5,2.7 | part 0.75,1.7 1,1.7 1,2.7 0.75,2.7 | part 1,1.7 1.25,1.7 1.25,2.7 1,2.7 | part 1.25,1.7 1.5,1.7 1.5,2.7 1.25,2.7 | part 1.5,1.7 1.75,1.7 1.75,2.7 1.5,2.7 | part 1.75,1.7 2,1.7 2,2.7 1.75,2.7 | part 2,1.7 2.25,1.7 2.25,2.7 2,2.7 | plain 2.25,1.7 2.5,1.7 2.5,2.7 2.25,2.7 | plain 2.5,1.7 2.75,1.7 2.75,2.7 2.5,2.7 | plain 2.75,1.7 3,1.7 3,2.7 2.75,2.7 | plain 3,1.7 3.25,1.7 3.25,2.7 3,2.7 | plain 3.25,1.7 3.5,1.7 3.5,2.7 3.25,2.7 | plain 3.5,1.7 3.75,1.7 3.75,2.7 3.5,2.7 | plain 3.75,1.7 4,1.7 4,2.7 3.75,2.7 | plain 4,1.7 4.25,1.7 4.25,2.7 4,2.7 | plain 4.25,1.7 4.5,1.7 4.5,2.7 4.25,2.7 | plain 4.5,1.7 4.75,1.7 4.75,2.7 4.5,2.7 | plain 4.75,1.7 5,1.7 5,2.7 4.75,2.7 | plain 5,1.7 5.25,1.7 5.25,2.7 5,2.7 | plain 5.25,1.7 5.5,1.7 5.5,2.7 5.25,2.7 | plain 5.5,1.7 5.75,1.7 5.75,2.7 5.5,2.7 | plain 5.75,1.7 6,1.7 6,2.7 5.75,2.7 | part 0,0 0.25,0 0.25,1 0,1 | part 0.25,0 0.5,0 0.5,1 0.25,1 | part 0.5,0 0.75,0 0.75,1 0.5,1 | part 0.75,0 1,0 1,1 0.75,1 | part 1,0 1.25,0 1.25,1 1,1 | part 1.25,0 1.5,0 1.5,1 1.25,1 | part 1.5,0 1.75,0 1.75,1 1.5,1 | part 1.75,0 2,0 2,1 1.75,1 | part 2,0 2.25,0 2.25,1 2,1 | part 2.25,0 2.5,0 2.5,1 2.25,1 | part 2.5,0 2.75,0 2.75,1 2.5,1 | plain 2.75,0 3,0 3,1 2.75,1 | plain 3,0 3.25,0 3.25,1 3,1 | plain 3.25,0 3.5,0 3.5,1 3.25,1 | plain 3.5,0 3.75,0 3.75,1 3.5,1 | plain 3.75,0 4,0 4,1 3.75,1 | plain 4,0 4.25,0 4.25,1 4,1 | plain 4.25,0 4.5,0 4.5,1 4.25,1 | plain 4.5,0 4.75,0 4.75,1 4.5,1 | plain 4.75,0 5,0 5,1 4.75,1 | plain 5,0 5.25,0 5.25,1 5,1 | plain 5.25,0 5.5,0 5.5,1 5.25,1 | plain 5.5,0 5.75,0 5.75,1 5.5,1 | plain 5.75,0 6,0 6,1 5.75,1 | tag 0,3.9 w 20/24 | tag 0,2.2 w 9/24 | tag 0,0.5 w 11/24]] || With pieces of equal size, you can subtract the number of pieces.
+~check Put $\dfrac38 = \dfrac{9}{24}$ back on: $\dfrac{11}{24} + \dfrac{9}{24} = \dfrac{20}{24}$, which is $\dfrac56$.
 = $\dfrac{11}{24}$
 @@frq On-level | Fractions and an exponent
 (a) [3] Evaluate $\left(\dfrac{1}{2} + \dfrac{1}{3}\right)^2 \div \dfrac{5}{9}$. Give a simplified fraction.
->> $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6} + \dfrac{2}{6} = \dfrac{5}{6}$ || Work inside the brackets first, with the common denominator $6$. || M1
->> $\left(\dfrac{5}{6}\right)^2 \div \dfrac{5}{9} = \dfrac{25}{36} \times \dfrac{9}{5}$ || Square the top and the bottom. Then divide by multiplying by the reciprocal. || M1
->> $= \dfrac{225}{180} = \dfrac{5}{4}$ || Multiply, then divide the top and bottom by $45$. || A1
+~plan Work from the inside out: the bracket is one number, that number gets squared, and only then comes the division.
+>> $\dfrac{1}{2} + \dfrac{1}{3} = \dfrac{3}{6} + \dfrac{2}{6} = \dfrac{5}{6}$ || Add inside the brackets using sixths. || M1
+~rule Equivalent fractions | $\dfrac12 = \dfrac36$ and $\dfrac13 = \dfrac26$
+>> $\left(\dfrac{5}{6}\right)^2 \div \dfrac{5}{9} = \dfrac{25}{36} \times \dfrac{9}{5}$ || Square the top and the bottom, then flip the divisor and multiply. || M1
+~rule Power of a quotient | $a = 5$, $b = 6$, $n = 2$
+~rule Dividing fractions | $\dfrac{c}{d} = \dfrac59$
+>> $\dfrac{225}{180} = \dfrac{5}{4}$ || Multiply, then divide the top and bottom by $45$. || A1
+~rule Multiplying fractions | $\dfrac{25 \times 9}{36 \times 5}$
 !> You can cancel before you multiply: $\frac{25}{5} = 5$ and $\frac{9}{36} = \frac{1}{4}$.
+~check Multiply the answer by the divisor: $\dfrac54 \times \dfrac59 = \dfrac{25}{36}$, which is $\left(\dfrac56\right)^2$.
 = $\dfrac{5}{4}$
 (b) [2] A student writes $18 \div 3 \times 2 = 18 \div 6 = 3$. Explain the mistake and give the correct value.
->> The student multiplied $3 \times 2$ before dividing || Division and multiplication rank equally, so they are done from left to right. || R1
+~plan Find which operation the student did first, then compare that with where the two operations stand on the line.
+>> The student multiplied $3 \times 2$ before dividing || Name the step that broke the order. || R1
+~rule Order of operations | $\div$ and $\times$ rank equally, so go from left to right
 >> $18 \div 3 \times 2 = 6 \times 2 = 12$ || Divide first, because it is further left. || A1
+~rule Order of operations | $18 \div 3 = 6$ comes before $\times\, 2$
+~check Dividing by $3$ is multiplying by $\dfrac13$, so the line is $18 \times \dfrac13 \times 2 = 12$, in any order.
 = $12$
 @@frq Advanced | A fraction inside a fraction
 (a) [4] Evaluate $\dfrac{\frac{3}{4} - \frac{1}{6}}{2 - \frac{5}{8}}$. Give a simplified fraction.
+~plan The long bar groups everything above it and everything below it. Either tidy each group first, or remove all the small fractions at once.
 # Method 1: Simplify the top and the bottom
->> $\dfrac{3}{4} - \dfrac{1}{6} = \dfrac{9}{12} - \dfrac{2}{12} = \dfrac{7}{12}$ || The long bar groups the top, so work it out by itself. || M1
+>> $\dfrac{3}{4} - \dfrac{1}{6} = \dfrac{9}{12} - \dfrac{2}{12} = \dfrac{7}{12}$ || Work out the top by itself. || M1
+~rule Equivalent fractions | twelfths: $k = 3$ for $\dfrac34$ and $k = 2$ for $\dfrac16$
 >> $2 - \dfrac{5}{8} = \dfrac{16}{8} - \dfrac{5}{8} = \dfrac{11}{8}$ || Do the same with the bottom. || M1
->> $\dfrac{7}{12} \div \dfrac{11}{8} = \dfrac{7}{12} \times \dfrac{8}{11}$ || The long bar means divide, so multiply by the reciprocal. || M1
->> $= \dfrac{56}{132} = \dfrac{14}{33}$ || Multiply, then divide the top and bottom by $4$. || A1
+~rule Equivalent fractions | $2 = \dfrac{16}{8}$
+>> $\dfrac{7}{12} \div \dfrac{11}{8} = \dfrac{7}{12} \times \dfrac{8}{11}$ || The long bar means divide. || M1
+~rule Dividing fractions | $\dfrac{c}{d} = \dfrac{11}{8}$
+>> $\dfrac{56}{132} = \dfrac{14}{33}$ || Multiply, then divide the top and bottom by $4$. || A1
+~rule Multiplying fractions | $\dfrac{7 \times 8}{12 \times 11}$
 # Method 2: Clear all the small fractions
->> $\dfrac{24\left(\frac{3}{4} - \frac{1}{6}\right)}{24\left(2 - \frac{5}{8}\right)}$ || The lowest common multiple of $4$, $6$ and $8$ is $24$. Multiply the top and the bottom by $24$. || M1
+>> $\dfrac{24\left(\frac{3}{4} - \frac{1}{6}\right)}{24\left(2 - \frac{5}{8}\right)}$ || Multiply the top and the bottom by $24$, which $4$, $6$ and $8$ all divide into. || M1
+~rule Equivalent fractions | $k = 24$
 >> Top: $18 - 4 = 14$ || Multiply each term of the top by $24$. || M1
+~rule Distributive property | $24 \times \dfrac34 = 18$ and $24 \times \dfrac16 = 4$
 >> Bottom: $48 - 15 = 33$ || Multiply each term of the bottom by $24$. || M1
->> $\dfrac{14}{33}$ || The two numbers have no common factor. || A1
+~rule Distributive property | $24 \times 2 = 48$ and $24 \times \dfrac58 = 15$
+>> $\dfrac{14}{33}$ || Put the two results back together. They share no factor. || A1
+~check In decimals the top is about $0.583$ and the bottom is $1.375$. Their quotient, about $0.424$, matches $14 \div 33$.
 = $\dfrac{14}{33}$
 (b) [2] Put one pair of brackets into $4 + 6 \times 3 - 1^2$ to make its value $29$.
->> $(4 + 6) \times 3 - 1^2$ || $29$ is $30 - 1$, so you need $30$ before subtracting $1^2$. Brackets make the addition happen first. || M1
->> $10 \times 3 - 1 = 30 - 1 = 29$ || Check the value. || A1
+~plan Work backwards from $29$. The last term is $1$, so something before it has to make $30$.
+>> $(4 + 6) \times 3 - 1^2$ || Bracket the addition, so that it happens before the multiplication. || M1
+~rule Order of operations | brackets move the addition to the front of the queue
+>> $10 \times 3 - 1 = 30 - 1 = 29$ || Work out the new expression. || A1
+~rule Order of operations | bracket, power, multiply, subtract
+~check Without the brackets the value is $4 + 18 - 1 = 21$, so the brackets make the difference.
 = $(4 + 6) \times 3 - 1^2$
 
 @@page 2 | Square roots and cube roots | 1.03 | 1 | Arithmetic review
@@ -125,21 +186,35 @@ This works because $\sqrt{ab} = \sqrt{a} \times \sqrt{b}$ when $a$ and $b$ are n
 | Perfect cubes ¦ 8, 27, 64, 125, 216
 @@ex Use the largest perfect square
 Simplify $\sqrt{72}$.
->> $\sqrt{36 \times 2}$ || $4$ and $9$ also divide $72$, but $36$ is the largest perfect square that does.
->> $\sqrt{36} \times \sqrt{2}$ || Split the root over the multiplication.
->> $6 \times \sqrt{2} = 6\sqrt{2}$ || $\sqrt{36} = 6$.
+~plan $72$ is not a perfect square, but it hides one. The bigger the square you find, the shorter the work.
+>> $\sqrt{36 \times 2}$ || Split $72$ using $36$. Both $4$ and $9$ divide $72$ too, but $36$ is the largest square that does.
+>> $\sqrt{36} \times \sqrt{2}$ || Give each factor its own root.
+~rule Product of roots | $n = 2$, $a = 36$, $b = 2$
+>> $6 \times \sqrt{2} = 6\sqrt{2}$ || Replace $\sqrt{36}$ by $6$.
+~rule Meaning of an nth root | $6^2 = 36$
+~check Square the result: $(6\sqrt2)^2 = 36 \times 2 = 72$.
 = $6\sqrt{2}$
 @@ex Cube roots
 Simplify $5\sqrt[3]{-54}$.
->> $5\sqrt[3]{-27 \times 2}$ || $-27 = (-3)^3$, so a cube root of a negative number is fine.
->> $5 \times (-3) \times \sqrt[3]{2}$ || Multiply the numbers outside the root.
+~plan This is a cube root, so hunt for a perfect cube inside $54$. The negative sign can come out with it.
+>> $5\sqrt[3]{-27 \times 2}$ || Split off the cube $-27 = (-3)^3$.
+>> $5 \times (-3) \times \sqrt[3]{2}$ || Take the cube root of $-27$.
+~rule Product of roots | $n = 3$, $a = -27$, $b = 2$
+~rule Meaning of an nth root | $(-3)^3 = -27$
+>> $-15\sqrt[3]{2}$ || Multiply the numbers outside the root.
+~check Divide by $5$ and cube what is left: $(-3\sqrt[3]{2})^3 = -27 \times 2 = -54$.
 = $-15\sqrt[3]{2}$
 @@text Combining roots
 $\sqrt{2}$ behaves like a letter. Just as $3x + 4x = 7x$, we get $3\sqrt{2} + 4\sqrt{2} = 7\sqrt{2}$. Roots that look different may match once they are simplified.
 @@ex Simplify, then combine
 Simplify $\sqrt{75} - \sqrt{12}$.
->> $\sqrt{25 \times 3} - \sqrt{4 \times 3}$ || Simplify each root on its own.
->> $5\sqrt{3} - 2\sqrt{3}$ || Now both are multiples of $\sqrt{3}$.
+~plan The numbers under the roots differ, so nothing combines yet. Simplify each root and see whether the same one appears.
+>> $\sqrt{25 \times 3} - \sqrt{4 \times 3}$ || Find the square factor inside each number.
+>> $5\sqrt{3} - 2\sqrt{3}$ || Take each square root out.
+~rule Product of roots | $\sqrt{25} = 5$ and $\sqrt{4} = 2$
+>> $5\sqrt{3} - 2\sqrt{3} = 3\sqrt{3}$ || Count how many $\sqrt3$ are left.
+~rule Like radicals | $p = 5$, $q = -2$, $a = 3$
+~check In decimals, $8.660 - 3.464 = 5.196$, and $3 \times 1.732 = 5.196$.
 = $3\sqrt{3}$
 @@trap Watch out: roots do not split over addition
 $\sqrt{9 + 16} = \sqrt{25} = 5$, but $\sqrt{9} + \sqrt{16} = 3 + 4 = 7$. You can split a root over multiplication and division, but never over addition or subtraction.
@@ -150,61 +225,91 @@ A right triangle shows it. The long side is $\sqrt{9 + 16} = 5$, which is shorte
 @@mcq First step
 You want to simplify $\sqrt{48}$ in as few steps as possible. How should you split it?
 * $\sqrt{16 \times 3}$ :: 16 is the largest perfect square that divides 48, so one step finishes the job.
-- $\sqrt{4 \times 12}$ :: This works, but 12 still contains a perfect square, so you would have to simplify again.
-- $\sqrt{6 \times 8}$ :: Neither 6 nor 8 is a perfect square, so nothing comes out of the root.
-- $\sqrt{24 \times 2}$ :: Neither 24 nor 2 is a perfect square, so nothing comes out of the root.
->> $48 = 16 \times 3$ || Look for the largest perfect square that divides $48$.
->> $\sqrt{48} = \sqrt{16} \times \sqrt{3} = 4\sqrt{3}$ || Split the root, then use $\sqrt{16} = 4$.
->> $\sqrt{4 \times 12} = 2\sqrt{12} = 2 \times 2\sqrt{3}$ || Compare: a smaller square works too, but it needs a second step.
+- $\sqrt{4 \times 12}$ :: This works, but 12 still contains a perfect square, so you would have to simplify again. ::: Stopped at the first square factor found, not the largest one.
+- $\sqrt{6 \times 8}$ :: Neither 6 nor 8 is a perfect square, so nothing comes out of the root. ::: Chose any pair of factors, although a root can only take out a square.
+- $\sqrt{24 \times 2}$ :: Neither 24 nor 2 is a perfect square, so nothing comes out of the root. ::: Halved the number without looking for a perfect square.
+~plan Fewest steps means pulling out the whole square part at once. Which perfect squares divide $48$?
+>> $48 = 16 \times 3$ || Pick the largest square that divides $48$. $4$ also works, but $16$ is bigger.
+>> $\sqrt{48} = \sqrt{16} \times \sqrt{3} = 4\sqrt{3}$ || Split the root and take $\sqrt{16}$.
+~rule Product of roots | $n = 2$, $a = 16$, $b = 3$
+>> $\sqrt{4 \times 12} = 2\sqrt{12} = 2 \times 2\sqrt{3}$ || Compare: a smaller square needs a second step.
+~rule Product of roots | first $48 = 4 \times 12$, then $12 = 4 \times 3$
+~check Since $1.732 \times 4 = 6.928$ and $6.928^2 \approx 48.0$, the simplified form has the right size.
 @@mcq Common mistake
 Which statement is true?
 * $\sqrt{4 \times 25} = \sqrt{4} \times \sqrt{25}$ :: A root can be split over multiplication. Both sides equal 10.
-- $\sqrt{4 + 25} = \sqrt{4} + \sqrt{25}$ :: The right side is 7, but $\sqrt{29}$ is less than 6. Roots do not split over addition.
-- $\sqrt{25 - 4} = \sqrt{25} - \sqrt{4}$ :: The right side is 3, but $\sqrt{21}$ is more than 4. Roots do not split over subtraction.
-- $\sqrt{4} + \sqrt{25} = \sqrt{4 \times 25}$ :: The left side is 7 and the right side is 10.
->> $\sqrt{4 \times 25} = \sqrt{100} = 10$ || Work out the left side.
->> $\sqrt{4} \times \sqrt{25} = 2 \times 5 = 10$ || Work out the right side. The two sides are equal.
+- $\sqrt{4 + 25} = \sqrt{4} + \sqrt{25}$ :: The right side is 7, but $\sqrt{29}$ is less than 6. Roots do not split over addition. ::: Split a root over addition as if it were multiplication.
+- $\sqrt{25 - 4} = \sqrt{25} - \sqrt{4}$ :: The right side is 3, but $\sqrt{21}$ is more than 4. Roots do not split over subtraction. ::: Split a root over subtraction, which only looks like the product case.
+- $\sqrt{4} + \sqrt{25} = \sqrt{4 \times 25}$ :: The left side is 7 and the right side is 10. ::: Turned a sum of two roots into a single root of a product.
+~plan Every statement can be tested with numbers, because most of these roots are whole. Work out each side on its own.
+>> $\sqrt{4 \times 25} = \sqrt{100} = 10$ || Work out the left side of the first statement.
+>> $\sqrt{4} \times \sqrt{25} = 2 \times 5 = 10$ || Work out its right side. The two sides agree.
+~rule Product of roots | $n = 2$, $a = 4$, $b = 25$
 >> $\sqrt{9 + 16} = 5$, but $\sqrt{9} + \sqrt{16} = 7$ || Compare: a root does not split over addition.
+~check A second pair behaves the same way: $\sqrt{9 \times 16} = 12$ and $\sqrt9 \times \sqrt{16} = 12$.
 @@mcq Key idea
 Which of these can be combined into a single term?
 * $\sqrt{8} + \sqrt{2}$ :: $\sqrt{8}$ simplifies to $2\sqrt{2}$, so the total is $3\sqrt{2}$.
-- $\sqrt{5} + \sqrt{2}$ :: Both are already in simplest form and the numbers inside are different.
-- $\sqrt{3} + \sqrt[3]{3}$ :: One is a square root and the other is a cube root, so they are not like terms.
-- $4 + \sqrt{2}$ :: 4 is not a multiple of $\sqrt{2}$ that you can combine, just as $4 + x$ is not $4x$.
->> $\sqrt{8} = \sqrt{4 \times 2} = 2\sqrt{2}$ || Simplify first. Then compare the numbers under the roots.
->> $2\sqrt{2} + \sqrt{2} = (2 + 1)\sqrt{2} = 3\sqrt{2}$ || Both terms are multiples of $\sqrt{2}$, so they are like terms.
+- $\sqrt{5} + \sqrt{2}$ :: Both are already in simplest form and the numbers inside are different. ::: Thought any two square roots combine, whatever is inside them.
+- $\sqrt{3} + \sqrt[3]{3}$ :: One is a square root and the other is a cube root, so they are not like terms. ::: Matched the numbers under the roots and ignored that the two kinds of root differ.
+- $4 + \sqrt{2}$ :: 4 is not a multiple of $\sqrt{2}$ that you can combine, just as $4 + x$ is not $4x$. ::: Treated a whole number and a root as the same kind of term.
+~plan Only like roots combine. Two roots can look different and still be alike, so simplify every term before judging.
+>> $\sqrt{8} = \sqrt{4 \times 2} = 2\sqrt{2}$ || Simplify $\sqrt8$.
+~rule Product of roots | $a = 4$, $b = 2$
+>> $2\sqrt{2} + \sqrt{2} = 3\sqrt{2}$ || Count the copies of $\sqrt2$.
+~rule Like radicals | $p = 2$, $q = 1$, $a = 2$
+~check Decimals agree: $2.828 + 1.414 = 4.242$, and $3 \times 1.414 = 4.242$.
 @@mcq Conclusion
 Without a calculator, what can you say about $\sqrt{60}$?
 * It is between 7 and 8 :: 60 is between $49 = 7^2$ and $64 = 8^2$, so its root is between 7 and 8.
-- It is exactly 30 :: That is half of 60. A square root asks which number times itself makes 60.
-- It is between 6 and 7 :: $7^2 = 49$, which is already less than 60, so the root is more than 7.
-- It equals $15\sqrt{4}$ :: The perfect square comes out as its root and the other factor stays in: $\sqrt{4 \times 15} = 2\sqrt{15}$.
->> [[nl 6 9 0.5 | {7.746}]] || √60 is about 7.75.
->> $7^2 = 49$ and $8^2 = 64$ || Find the perfect squares on each side of $60$.
->> $49 < 60 < 64$ || Put them in order.
+- It is exactly 30 :: That is half of 60. A square root asks which number times itself makes 60. ::: Halved the number instead of asking what number squares to it.
+- It is between 6 and 7 :: $7^2 = 49$, which is already less than 60, so the root is more than 7. ::: Picked two whole numbers without checking that $60$ lies between their squares.
+- It equals $15\sqrt{4}$ :: The perfect square comes out as its root and the other factor stays in: $\sqrt{4 \times 15} = 2\sqrt{15}$. ::: Moved the square factor outside without taking its root.
+~plan No calculator, so trap $60$ between two perfect squares that you know.
+>> $7^2 = 49$ and $8^2 = 64$ || Find the squares just below and just above $60$.
+>> $49 < 60 < 64$ || Put the three numbers in order.
 >> $7 < \sqrt{60} < 8$ || Take the square root of each part.
+~rule Roots keep order | $49 < 60 < 64$
+>> [[nl 6 9 0.5 | {7.746}]] || √60 is about 7.75.
+~check Square a value in the gap: $7.75^2 \approx 60.1$, so $\sqrt{60}$ is just under $7.75$.
 @@frq Basic | Simplify each root
 (a) [2] $\sqrt{45}$
->> $\sqrt{45} = \sqrt{9 \times 5}$ || $9$ is the largest perfect square that divides $45$. || M1
->> $= \sqrt{9} \times \sqrt{5} = 3\sqrt{5}$ || Use $\sqrt{ab} = \sqrt{a} \times \sqrt{b}$. || A1
+~plan $45$ ends in $5$, so it splits easily. Is one of its factors a perfect square?
+>> $\sqrt{45} = \sqrt{9 \times 5}$ || Split off $9$, the largest square that divides $45$. || M1
+>> $\sqrt{9} \times \sqrt{5} = 3\sqrt{5}$ || Take the square root of $9$. || A1
+~rule Product of roots | $n = 2$, $a = 9$, $b = 5$
+~check Squaring $3\sqrt5$ gives $9 \times 5$, which is $45$ again.
 = $3\sqrt{5}$
 (b) [2] $\sqrt[3]{40}$
->> $\sqrt[3]{40} = \sqrt[3]{8 \times 5}$ || For a cube root, look for a perfect cube. $8 = 2^3$ divides $40$. || M1
->> $= \sqrt[3]{8} \times \sqrt[3]{5} = 2\sqrt[3]{5}$ || Use $\sqrt[3]{ab} = \sqrt[3]{a} \times \sqrt[3]{b}$. || A1
+~plan The index is $3$, so squares are no help here. Look for a cube, such as $8$ or $27$, inside $40$.
+>> $\sqrt[3]{40} = \sqrt[3]{8 \times 5}$ || Split off the cube $8 = 2^3$. || M1
+>> $\sqrt[3]{8} \times \sqrt[3]{5} = 2\sqrt[3]{5}$ || Take the cube root of $8$. || A1
+~rule Product of roots | $n = 3$, $a = 8$, $b = 5$
+~check Cubing gives $2^3 \times 5 = 40$, the number we began with.
 = $2\sqrt[3]{5}$
 @@frq On-level | Combine roots
 (a) [3] Simplify $\sqrt{18} + \sqrt{50} - \sqrt{8}$.
->> $\sqrt{9 \times 2} + \sqrt{25 \times 2} - \sqrt{4 \times 2}$ || Take a perfect square out of each root. || M1
->> $= 3\sqrt{2} + 5\sqrt{2} - 2\sqrt{2}$ || Use $\sqrt{9} = 3$, $\sqrt{25} = 5$ and $\sqrt{4} = 2$. || A1
->> $= (3 + 5 - 2)\sqrt{2} = 6\sqrt{2}$ || All three are multiples of $\sqrt{2}$, so combine them. || A1
+~plan Three different numbers sit under the roots. Adding is only possible if they all reduce to one shared root.
+>> $\sqrt{9 \times 2} + \sqrt{25 \times 2} - \sqrt{4 \times 2}$ || Find the square factor in each number. || M1
+>> $3\sqrt{2} + 5\sqrt{2} - 2\sqrt{2}$ || Take each square root out. || A1
+~rule Product of roots | $\sqrt9 = 3$, $\sqrt{25} = 5$ and $\sqrt4 = 2$
+>> $(3 + 5 - 2)\sqrt{2} = 6\sqrt{2}$ || All three now count $\sqrt2$, so combine them. || A1
+~rule Like radicals | the counts are $3$, $5$ and $-2$
+~check Estimate term by term: $4.24 + 7.07 - 2.83 = 8.48$, and $6 \times 1.414 \approx 8.48$.
 = $6\sqrt{2}$
 (b) [2] Simplify $2\sqrt{3} \times 5\sqrt{6}$.
+~plan In a product, the outside numbers multiply together and so do the roots. Then look for a square left under the root.
 # Method 1: Multiply, then simplify
 >> $2 \times 5 \times \sqrt{3 \times 6} = 10\sqrt{18}$ || Multiply the numbers outside, then the numbers inside. || M1
->> $= 10 \times \sqrt{9 \times 2} = 10 \times 3\sqrt{2} = 30\sqrt{2}$ || Take out the perfect square $9$. || A1
+~rule Product of roots | used backwards: $\sqrt3 \cdot \sqrt6 = \sqrt{18}$
+>> $10 \times \sqrt{9 \times 2} = 10 \times 3\sqrt{2} = 30\sqrt{2}$ || Take out the square factor $9$. || A1
+~rule Product of roots | $a = 9$, $b = 2$
 # Method 2: Split the root first
->> $5\sqrt{6} = 5\sqrt{3} \times \sqrt{2}$, so $2\sqrt{3} \times 5\sqrt{3} \times \sqrt{2}$ || Write $\sqrt{6}$ as $\sqrt{3} \times \sqrt{2}$. || M1
->> $= 10 \times 3 \times \sqrt{2} = 30\sqrt{2}$ || Use $\sqrt{3} \times \sqrt{3} = 3$. || A1
+>> $5\sqrt{6} = 5\sqrt{3} \times \sqrt{2}$, so $2\sqrt{3} \times 5\sqrt{3} \times \sqrt{2}$ || Break $\sqrt6$ apart so that a second $\sqrt3$ appears. || M1
+~rule Product of roots | $6 = 3 \times 2$
+>> $10 \times 3 \times \sqrt{2} = 30\sqrt{2}$ || Pair up the two roots of $3$. || A1
+~rule Meaning of an nth root | $\sqrt3 \times \sqrt3 = 3$
+~check Square both ends: $4 \times 3 \times 25 \times 6 = 1800$, and $900 \times 2 = 1800$.
 = $30\sqrt{2}$
 @@frq Advanced | A square inside a square
 A square has an area of $98$ cm². A smaller square has an area of $32$ cm².
@@ -212,13 +317,23 @@ A square has an area of $98$ cm². A smaller square has an area of $32$ cm².
 [[geo auto 280 150 | poly 0,0 7,0 7,7 0,7 | poly 9,0 13,0 13,4 9,4 | name 3.5,3.5 98 cm² | name 11,2 32 cm²]]
 
 (a) [3] Find the exact difference between their side lengths.
->> $A = s^2$, so $s = \sqrt{A}$: the sides are $\sqrt{98}$ and $\sqrt{32}$ || Write the formula for the area of a square, then solve it for the side. || M1
->> $\sqrt{49 \times 2} = 7\sqrt{2}$ and $\sqrt{16 \times 2} = 4\sqrt{2}$ || Take the largest perfect square out of each root. || A1
->> $7\sqrt{2} - 4\sqrt{2} = 3\sqrt{2}$ cm || Subtract the like terms. || A1
+~plan The areas are given, but the question asks about sides. Go back from each area to its side before comparing.
+>> $\text{side} = \sqrt{\text{area}}$, so the sides are $\sqrt{98}$ cm and $\sqrt{32}$ cm || Undo the square in the area formula. || M1
+~rule Square | $A$ is the area and $s$ the side: $A = 98$, then $A = 32$
+>> $\sqrt{49 \times 2} = 7\sqrt{2}$ and $\sqrt{16 \times 2} = 4\sqrt{2}$ || Simplify each side length. || A1
+~rule Product of roots | the square factors are $49$ and $16$
+>> $7\sqrt{2} - 4\sqrt{2} = 3\sqrt{2}$ cm || Subtract the shorter side from the longer one. || A1
+~rule Like radicals | $p = 7$, $q = -4$, $a = 2$
+~check Decimals give $9.90 - 5.66 = 4.24$ cm, and $3 \times 1.414 = 4.24$.
 = $3\sqrt{2}$ cm
 (b) [2] A third square has a side equal to the sum of the first two sides. Find its exact area.
->> $s = 7\sqrt{2} + 4\sqrt{2} = 11\sqrt{2}$ cm || Add the sides. Do not add the areas. || M1
->> $A = s^2 = (11\sqrt{2})^2 = 11^2 \times (\sqrt{2})^2 = 121 \times 2 = 242$ cm² || Square both parts, with $(\sqrt{2})^2 = 2$. || A1
+~plan It is the sides that are added, not the areas. Build the new side first, then square it.
+>> $\text{side} = 7\sqrt{2} + 4\sqrt{2} = 11\sqrt{2}$ cm || Add the two side lengths. || M1
+~rule Like radicals | $p = 7$, $q = 4$, $a = 2$
+>> $\text{area} = (11\sqrt{2})^2 = 11^2 \times (\sqrt{2})^2 = 121 \times 2 = 242$ cm² || Square the number and the root separately. || A1
+~rule Square | the side is $11\sqrt2$
+~rule Power of a product | $a = 11$, $b = \sqrt2$, $n = 2$
+~check The big square holds both old squares, $98 + 32$, and two rectangles of $7\sqrt2$ by $4\sqrt2$, which is $56$ each. The total is $242$.
 = $242$ cm²
 
 @@page 3 | Scientific notation and significant figures | 1.04, 1.05 | 1 | Arithmetic review
@@ -232,13 +347,24 @@ A number in **scientific notation** is $a \times 10^n$, where $1 \le a < 10$ and
 To multiply, multiply the front numbers and **add** the exponents. To divide, divide the front numbers and **subtract** the exponents. To add or subtract, first rewrite the numbers with the **same power of 10**.
 @@ex Multiply, then tidy up
 Work out $(6 \times 10^5)(4 \times 10^{-2})$ in scientific notation.
->> $24 \times 10^{3}$ || $6 \times 4 = 24$ and $5 + (-2) = 3$.
->> $2.4 \times 10^1 \times 10^3$ || 24 is not less than 10, so rewrite it.
+~plan Multiplying can be done in any order, so pair the front numbers with each other and the powers of ten with each other.
+>> $24 \times 10^{3}$ || Multiply $6$ by $4$, and add the exponents $5$ and $-2$.
+~rule Product rule | $a = 10$, $m = 5$, $n = -2$
+>> $2.4 \times 10^1 \times 10^3$ || $24$ is not less than $10$, so write it as $2.4 \times 10$.
+~rule Scientific notation | the front number must be at least $1$ and less than $10$
+>> $2.4 \times 10^4$ || Combine the two powers of ten.
+~rule Product rule | $m = 1$, $n = 3$
+~check In ordinary numbers, $600{,}000 \times 0.04 = 24{,}000$.
 = $2.4 \times 10^4$
 @@ex Add with matching powers
 Work out $3.2 \times 10^5 + 4 \times 10^4$ in scientific notation.
->> $3.2 \times 10^5 + 0.4 \times 10^5$ || Rewrite the smaller number with $10^5$.
->> $(3.2 + 0.4) \times 10^5$ || Now add the front numbers.
+~plan The two powers of ten differ, so the front numbers count different units. Match the units before adding.
+>> $3.2 \times 10^5 + 0.4 \times 10^5$ || Rewrite the smaller number with $10^5$. Its front number becomes ten times smaller.
+~rule Scientific notation | $4 \times 10^4 = 0.4 \times 10^5$
+>> $(3.2 + 0.4) \times 10^5$ || Take out the shared power of ten.
+~rule Combining like powers of ten | $p = 3.2$, $q = 0.4$, $n = 5$
+>> $3.6 \times 10^5$ || Add the front numbers.
+~check Written out in full, $320{,}000 + 40{,}000 = 360{,}000$.
 = $3.6 \times 10^5$
 @@text Significant figures
 **Significant figures** are the digits that carry information about a number. Start counting at the first digit that is not zero.
@@ -251,8 +377,13 @@ Work out $3.2 \times 10^5 + 4 \times 10^4$ in scientific notation.
 To round, keep the digits you need and look at the next one. If it is 5 or more, round up.
 @@ex Round to 3 significant figures
 Round $0.040268$ to 3 significant figures.
->> $0.0\mathbf{402}68$ || Start at the 4. The three figures are 4, 0 and 2.
->> The next digit is 6, so the 2 becomes 3. || Round up because $6 \ge 5$.
+~plan Zeros at the front only place the decimal point. Find the first digit that is not zero and count three from there.
+>> $0.0\mathbf{402}68$ || Mark the three figures: $4$, $0$ and $2$.
+~rule Significant figures | counting starts at the $4$
+>> The next digit is $6$, so the $2$ becomes $3$. || Look at the digit just after the third figure.
+~rule Significant figures | $6$ is $5$ or more, so round up
+>> $0.040268 \approx 0.0403$ || Write the rounded number.
+~check The number lies between $0.0402$ and $0.0403$, and it is nearer to the second one.
 = $0.0403$
 @@trap Watch out: keep the size of the number
 Rounding $68{,}412$ to 2 significant figures gives $68{,}000$, not $68$. Fill the places you rounded with zeros so that the number stays about the same size.
@@ -263,67 +394,108 @@ The two nearest thousands are $68{,}000$ and $69{,}000$, and $68{,}412$ is close
 @@mcq Definition
 Which number is written in scientific notation?
 * $7.03 \times 10^{-5}$ :: The front number is at least 1 and less than 10, and the power is an integer.
-- $70.3 \times 10^{-6}$ :: The value is fine, but 70.3 is not less than 10.
-- $0.703 \times 10^{-4}$ :: The value is fine, but 0.703 is less than 1.
-- $7.03 \times 5^{10}$ :: Scientific notation always uses powers of 10.
->> $a \times 10^n$, where $1 \le a < 10$ and $n$ is an integer || Write the definition.
->> $1 \le 7.03 < 10$ and $-5$ is an integer || Check both conditions. A negative power is allowed.
+- $70.3 \times 10^{-6}$ :: The value is fine, but 70.3 is not less than 10. ::: Saw that the value is right but did not test the size of the front number.
+- $0.703 \times 10^{-4}$ :: The value is fine, but 0.703 is less than 1. ::: Let the front number drop below $1$.
+- $7.03 \times 5^{10}$ :: Scientific notation always uses powers of 10. ::: Accepted any number times a power, without checking that the base is $10$.
+~plan This form has two conditions to pass: one on the front number, and one on the base and exponent.
+>> $a \times 10^n$, where $1 \le a < 10$ and $n$ is an integer || State the form that is required.
+~rule Scientific notation
+>> $1 \le 7.03 < 10$ and $-5$ is an integer || Test both conditions. A negative exponent is allowed.
+~check Written out, the number is $0.0000703$. Moving its point $5$ places gives $7.03$ again.
 @@mcq First step
 What should you do first to find $5 \times 10^7 + 3 \times 10^6$?
 * Rewrite $3 \times 10^6$ as $0.3 \times 10^7$ :: Adding needs matching powers of 10, just as fractions need matching denominators.
-- Add the exponents to get $10^{13}$ :: Adding exponents is for multiplying numbers, not for adding them.
-- Add 5 and 3 to get 8 :: The 5 and the 3 count different powers of 10, so they can't be added yet.
-- Multiply 5 and 3 to get 15 :: The question asks for a sum, not a product.
->> $3 \times 10^6 = 0.3 \times 10^7$ || Adding needs the same power of $10$. The power goes up by $1$, so the front number is divided by $10$.
+- Add the exponents to get $10^{13}$ :: Adding exponents is for multiplying numbers, not for adding them. ::: Borrowed the exponent rule for multiplying and used it on a sum.
+- Add 5 and 3 to get 8 :: The 5 and the 3 count different powers of 10, so they can't be added yet. ::: Added front numbers that count different sizes of unit.
+- Multiply 5 and 3 to get 15 :: The question asks for a sum, not a product. ::: Multiplied the front numbers, although the question is a sum.
+~plan The operation is addition, and the two powers of ten differ. What must match before front numbers can be added?
+>> $3 \times 10^6 = 0.3 \times 10^7$ || Raise the power by $1$, and divide the front number by $10$ to keep the value.
+~rule Scientific notation | $3 = 0.3 \times 10$
 >> $5 \times 10^7 + 0.3 \times 10^7 = (5 + 0.3) \times 10^7$ || Take out the common factor $10^7$.
->> $= 5.3 \times 10^7$ || Add the front numbers.
+~rule Combining like powers of ten | $p = 5$, $q = 0.3$, $n = 7$
+>> $5.3 \times 10^7$ || Add the front numbers.
+~check In full, $50{,}000{,}000 + 3{,}000{,}000 = 53{,}000{,}000$.
 @@mcq Key idea
 How many significant figures does $0.00460$ have?
 * 3 :: Counting starts at the 4, and the final zero counts because it comes after the decimal point.
-- 2 :: The final zero counts. It says that the number was measured to that place.
-- 5 :: Zeros at the front only show the size of the number, so they don't count.
-- 6 :: Start counting at the first digit that is not zero.
->> $0.00\mathbf{460}$ || Start counting at the first digit that is not zero, which is $4$.
->> $4$, $6$, $0$: three figures || The zeros at the front only show the size. The final zero counts, because it is after the decimal point.
+- 2 :: The final zero counts. It says that the number was measured to that place. ::: Dropped the final zero, which records how precisely the number was measured.
+- 5 :: Zeros at the front only show the size of the number, so they don't count. ::: Counted the two zeros straight after the point, which only place the point.
+- 6 :: Start counting at the first digit that is not zero. ::: Counted every digit written, including all the leading zeros.
+~plan A zero can be a placeholder or a measured digit. Sort the zeros by whether they come before or after the first nonzero digit.
+>> $0.00\mathbf{460}$ || Start counting at $4$, the first digit that is not zero.
+~rule Significant figures | the three zeros in front are not counted
+>> $4$, $6$, $0$: three figures || Keep the final zero. It is after the decimal point, so it was written on purpose.
+~check In scientific notation it is $4.60 \times 10^{-3}$, and the front number shows three digits.
 @@mcq Conclusion
 Two answers are $4 \times 10^{-3}$ and $9 \times 10^{-5}$. What can you conclude?
 * The first is larger, because $-3 > -5$ :: The power decides the size: 0.004 is larger than 0.00009.
-- The second is larger, because $9 > 4$ :: Compare the powers of 10 first. The front numbers only matter when the powers match.
-- The second is larger, because $5 > 3$ :: The exponents are negative. A more negative exponent means a smaller number.
-- Both are negative numbers :: A negative exponent makes a small positive number, not a negative one.
+- The second is larger, because $9 > 4$ :: Compare the powers of 10 first. The front numbers only matter when the powers match. ::: Compared the front numbers first, which only decides when the powers match.
+- The second is larger, because $5 > 3$ :: The exponents are negative. A more negative exponent means a smaller number. ::: Ignored the minus signs on the exponents.
+- Both are negative numbers :: A negative exponent makes a small positive number, not a negative one. ::: Read a negative exponent as making the whole number negative.
+~plan The power of ten sets the size of each number, so compare the exponents before the front numbers.
 >> $4 \times 10^{-3} = 0.004$ || Move the decimal point $3$ places to the left.
+~rule Negative exponent | $a = 10$, $n = 3$
 >> $9 \times 10^{-5} = 0.00009$ || Move it $5$ places to the left.
->> $0.004 > 0.00009$ || The power decides the size, and $-3 > -5$.
+~rule Negative exponent | $a = 10$, $n = 5$
+>> $0.004 > 0.00009$ || Compare them. $-3$ is greater than $-5$.
+~check Divide the first by the second: $\dfrac{4 \times 10^{-3}}{9 \times 10^{-5}} = \dfrac{400}{9}$, about $44$. A quotient above $1$ means the first is larger.
 @@frq Basic | Convert and round
 (a) [1] Write $0.0000609$ in scientific notation.
->> $0.0000609 = 6.09 \times 10^{-5}$ || Move the decimal point $5$ places to the right to get $6.09$, which is between $1$ and $10$. The number is small, so the power is negative. || A1
+~plan The number is tiny, so expect a negative exponent. Count the places from the point to just after the first nonzero digit.
+>> $0.0000609 = 6.09 \times 10^{-5}$ || Move the point $5$ places right, to reach a number between $1$ and $10$. || A1
+~rule Scientific notation | $a = 6.09$, $n = -5$
+~check Undo it: moving the point of $6.09$ five places left gives $0.0000609$ again.
 = $6.09 \times 10^{-5}$
 (b) [1] Write $3.8 \times 10^4$ as an ordinary number.
+~plan A positive exponent means a large number: each factor of $10$ pushes the point one place to the right.
 >> $3.8 \times 10^4 = 3.8 \times 10{,}000 = 38{,}000$ || Move the decimal point $4$ places to the right. || A1
+~rule Scientific notation | $n = 4$, so four places
+~check The first digit of $38{,}000$ sits in the ten-thousands place, which matches $10^4$.
 = $38{,}000$
 (c) [1] Round $27{,}486$ to 3 significant figures.
->> $\mathbf{274}86 \to 27{,}500$ || The third figure is $4$ and the next digit is $8$, so round up. Fill the last two places with zeros. || A1
+~plan Three figures keep the $2$, the $7$ and the $4$. The digit after them decides, and zeros must hold the other places.
+>> $\mathbf{274}86 \to 27{,}500$ || Round the third figure and fill the last two places with zeros. || A1
+~rule Significant figures | the next digit is $8$, so the $4$ goes up to $5$
+~check The number is only $14$ away from $27{,}500$, but $86$ away from $27{,}400$.
 = $27{,}500$
 @@frq On-level | Calculate in scientific notation
 Give each answer in scientific notation.
 (a) [2] $\dfrac{3 \times 10^8}{6 \times 10^{3}}$
+~plan Split the division into front numbers and powers of ten, then repair the form if the front number falls outside $1$ to $10$.
 >> $\dfrac{3}{6} \times 10^{8 - 3} = 0.5 \times 10^5$ || Divide the front numbers and subtract the exponents. || M1
->> $= 5 \times 10^{-1} \times 10^5 = 5 \times 10^4$ || $0.5$ is less than $1$, so write it as $5 \times 10^{-1}$. || A1
+~rule Quotient rule | $a = 10$, $m = 8$, $n = 3$
+>> $5 \times 10^{-1} \times 10^5 = 5 \times 10^4$ || $0.5$ is less than $1$, so write it as $5 \times 10^{-1}$. || A1
+~rule Scientific notation | the front number must be from $1$ up to $10$
+~rule Product rule | $m = -1$, $n = 5$
+~check Multiply back: $(5 \times 10^4)(6 \times 10^3) = 30 \times 10^7$, which is $3 \times 10^8$.
 = $5 \times 10^4$
 (b) [2] $6.1 \times 10^{-3} - 5 \times 10^{-4}$
->> $5 \times 10^{-4} = 0.5 \times 10^{-3}$ || Write both numbers with the same power of $10$. || M1
+~plan Subtraction needs a shared power of ten, exactly as addition does. Convert the smaller term.
+>> $5 \times 10^{-4} = 0.5 \times 10^{-3}$ || Write both numbers with $10^{-3}$. || M1
+~rule Scientific notation | $5 = 0.5 \times 10$, and $10 \times 10^{-4} = 10^{-3}$
 >> $6.1 \times 10^{-3} - 0.5 \times 10^{-3} = (6.1 - 0.5) \times 10^{-3} = 5.6 \times 10^{-3}$ || Subtract the front numbers. || A1
+~rule Combining like powers of ten | $p = 6.1$, $q = -0.5$, $n = -3$
+~check As decimals, $0.0061 - 0.0005 = 0.0056$.
 = $5.6 \times 10^{-3}$
 @@frq Advanced | Sheets of paper
 A stack of $500$ sheets of paper is $5.2$ cm thick.
 (a) [2] Find the thickness of one sheet in centimeters. Give your answer in scientific notation.
+~plan The thickness of the stack is shared equally by all the sheets, so one sheet comes from a division.
 >> $\dfrac{5.2}{500} = \dfrac{5.2}{5 \times 10^2}$ || Divide the thickness of the stack by the number of sheets. || M1
->> $= 1.04 \times 10^{-2}$ cm || Divide $5.2$ by $5$. Dividing by $10^2$ gives $10^{-2}$. || A1
+~rule Scientific notation | $500 = 5 \times 10^2$
+>> $1.04 \times 10^{-2}$ cm || Divide $5.2$ by $5$, and bring the $10^2$ to the top. || A1
+~rule Negative exponent | $\dfrac{1}{10^2} = 10^{-2}$
+~check Stacking $500$ sheets of $0.0104$ cm gives $500 \times 0.0104 = 5.2$ cm.
 = $1.04 \times 10^{-2}$ cm
 (b) [3] A school uses $2.5 \times 10^6$ sheets in a year. Find the height of a stack of all of them, in **meters**.
+~plan Multiply the number of sheets by the thickness of one. The product comes out in centimeters, so convert at the end.
 >> $(2.5 \times 10^6)(1.04 \times 10^{-2})$ || Multiply the number of sheets by the thickness of one sheet. || M1
->> $= (2.5 \times 1.04) \times 10^{6 + (-2)} = 2.6 \times 10^4$ cm || Multiply the front numbers and add the exponents. || A1
->> $\dfrac{2.6 \times 10^4}{10^2} = 2.6 \times 10^2$ m, which is $260$ m || $1$ m $= 100$ cm $= 10^2$ cm, so divide by $10^2$. || A1
+>> $(2.5 \times 1.04) \times 10^{6 + (-2)} = 2.6 \times 10^4$ cm || Multiply the front numbers and add the exponents. || A1
+~rule Product rule | $a = 10$, $m = 6$, $n = -2$
+>> $\dfrac{2.6 \times 10^4}{10^2} = 2.6 \times 10^2$ m, which is $260$ m || Change centimeters to meters. || A1
+~rule Conversion factor | $\dfrac{1 \text{ m}}{100 \text{ cm}} = 1$, and $100 = 10^2$
+~rule Quotient rule | $m = 4$, $n = 2$
+~check The sheets make $5000$ stacks of $500$, and $5000 \times 5.2$ cm is $26{,}000$ cm, or $260$ m.
 = $2.6 \times 10^2$ m, which is $260$ m
 
 @@page 4 | Linear equations with variables on both sides | 1.06 | 1 | Linear equations
@@ -337,12 +509,14 @@ An equation says that two expressions are equal. Doing the same thing to both si
 - Check by putting your answer into the original equation.
 @@ex Variables on both sides
 Solve $5(x - 2) = 2x + 11$.
->> $5x - 10 = 2x + 11$ || Expand. The 5 multiplies both terms.
+~plan $x$ appears on both sides and one side is bracketed. Open the bracket first, then gather the $x$-terms on one side.
+>> $5x - 10 = 2x + 11$ || Expand the left side.
+~rule Distributive property | $a = 5$, $b = x$, $c = 2$
 >> $3x - 10 = 11$ || Subtract $2x$ from both sides.
->> $3x = 21$ || Add 10 to both sides.
->> $x = 7$ || Divide by 3.
->> Left: $5(7-2) = 25$. Right: $2(7) + 11 = 25$. || Check in the original equation.
+>> $3x = 21$ || Add $10$ to both sides.
+>> $x = 7$ || Divide both sides by $3$.
 >> [[plot -2 10 -20 40 | grid | line 5,-10 | dash 2,11 | pt 7,25 se (7, 25) | tag 1.5,14 n y = 2x + 11 | tag 4,10 se y = 5(x − 2)]] || The two sides are equal where the lines cross, at $x = 7$.
+~check Put $7$ into each side of the original: $5(7 - 2) = 25$ and $2(7) + 11 = 25$.
 = $x = 7$
 @@text Seeing the solution
 Draw each side as its own line. The solution is the $x$-value where the two sides have the same height.
@@ -363,90 +537,129 @@ Sometimes every $x$ cancels. Read what is left.
 | $x = 0$ ¦ **One solution**, which is zero.
 @@ex A special case
 Solve $2(3x + 1) = 6x - 5$.
->> $6x + 2 = 6x - 5$ || Expand the brackets. The number in front multiplies every term.
->> $2 = -5$ || Subtract $6x$ from both sides. This is never true.
+~plan Expand first and compare the two sides. If the $x$-terms match they will cancel, and the numbers left will decide.
+>> $6x + 2 = 6x - 5$ || Expand the left side.
+~rule Distributive property | $a = 2$, $b = 3x$, $c = 1$
+>> $2 = -5$ || Subtract $6x$ from both sides.
+~rule Variable cancels out | $2 = -5$ is false, so there is no solution
 >> [[plot -4 4 -10 10 | grid | line 6,2 | dash 6,-5]] || Both sides have slope $6$, so the lines are parallel and never meet.
+~check At $x = 0$ the sides are $2$ and $-5$. At $x = 10$ they are $62$ and $55$. The gap stays at $7$.
 = No solution
 @@trap Watch out: $x = 0$ is a solution
 If you reach $4x = 0$, then $x = 0$. That is one ordinary solution. "No solution" is only for when you are left with a false statement and no variable.
 @@mcq First step
 Which is the best first step for solving $4(x + 3) = 7x - 6$?
 * Expand to get $4x + 12 = 7x - 6$ :: Clearing the brackets lets you collect like terms.
-- Expand to get $4x + 3 = 7x - 6$ :: The 4 must multiply both terms in the bracket.
-- Subtract 3 from both sides :: The 3 is inside a bracket that is multiplied by 4, so it can't be removed on its own yet.
-- Combine to get $11x$ :: The $x$-terms are on opposite sides. Move one across by subtracting it from both sides.
->> $4x + 12 = 7x - 6$ || Expand. The $4$ multiplies both $x$ and $3$.
+- Expand to get $4x + 3 = 7x - 6$ :: The 4 must multiply both terms in the bracket. ::: Gave the $4$ to the first term in the bracket only.
+- Subtract 3 from both sides :: The 3 is inside a bracket that is multiplied by 4, so it can't be removed on its own yet. ::: Pulled a number out of a bracket while it was still being multiplied by $4$.
+- Combine to get $11x$ :: The $x$-terms are on opposite sides. Move one across by subtracting it from both sides. ::: Added terms from opposite sides instead of moving one across by subtracting.
+~plan The $x$ and the $3$ are locked inside a bracket. Free them before moving any term across the equals sign.
+>> $4x + 12 = 7x - 6$ || Expand the bracket.
+~rule Distributive property | $a = 4$, $b = x$, $c = 3$
 >> $12 = 3x - 6$ || Subtract $4x$ from both sides.
 >> $18 = 3x$, so $x = 6$ || Add $6$ to both sides, then divide by $3$.
+~check Both sides come to $36$ when $x = 6$: $4 \times 9$ on the left and $42 - 6$ on the right.
 @@mcq Conclusion
 You solve an equation correctly and reach $7 = 7$. What does this tell you?
 * Every real number is a solution :: The two sides are always equal, whatever $x$ is. The equation is an identity.
-- The solution is $x = 7$ :: The variable has gone, so this line says nothing about one particular value of $x$.
-- There is no solution :: That happens when the last line is false, such as $7 = 3$.
-- You made a mistake :: The variable can cancel in correct work. The statement that is left tells you which special case you have.
+- The solution is $x = 7$ :: The variable has gone, so this line says nothing about one particular value of $x$. ::: Read the number left over as a value of $x$, although no $x$ remains.
+- There is no solution :: That happens when the last line is false, such as $7 = 3$. ::: Mixed up the two special cases. A true statement is not a false one.
+- You made a mistake :: The variable can cancel in correct work. The statement that is left tells you which special case you have. ::: Assumed that a variable can never cancel in correct work.
+~plan The variable has disappeared. Ask whether the statement left behind is true or false.
 >> [[plot -5 5 -4 6 | grid | line 1,1 | dash 1,1]] || An example. When both sides are always equal, the two graphs are the same line.
->> $7 = 7$ is true, and there is no $x$ in it || The statement does not depend on $x$.
->> Every real number is a solution || For example, $2(x + 3) + 1 = 2x + 7$ leads to $7 = 7$, and it is true for any $x$ you try.
+>> $7 = 7$ is true, and there is no $x$ in it || Read the last line.
+~rule Variable cancels out | the statement left is true
+>> Every real number is a solution || For example, $2(x + 3) + 1 = 2x + 7$ leads to this line, and any $x$ fits it.
+~check Pick $x = 100$ in $2(x + 3) + 1 = 2x + 7$. Both sides are $207$.
 @@mcq Key idea
 The graphs of $y = 2x + 5$ and $y = 2x - 1$ are parallel. What does this say about $2x + 5 = 2x - 1$?
 * It has no solution :: The lines never meet, so the two sides are never equal.
-- It has one solution :: One solution needs one crossing point, and parallel lines don't cross.
-- Every number is a solution :: That needs the two graphs to be the same line.
-- Its solution is $x = 2$ :: 2 is the gradient of both lines, not a place where they meet.
+- It has one solution :: One solution needs one crossing point, and parallel lines don't cross. ::: Expected every linear equation to have one answer, without looking at the slopes.
+- Every number is a solution :: That needs the two graphs to be the same line. ::: Confused two lines with equal slopes with one line drawn twice.
+- Its solution is $x = 2$ :: 2 is the gradient of both lines, not a place where they meet. ::: Took the shared slope for the meeting point.
+~plan A solution is an $x$ at which the two graphs have the same height. Picture whether parallel lines ever share a point.
 >> [[plot -5 5 -6 8 | grid | line 2,5 | dash 2,-1]] || Parallel lines never meet, so the two sides are never equal.
->> $2x + 5 = 2x - 1$ asks where the two lines meet || The solution is the $x$-value where the heights are equal. Parallel lines never meet.
->> $5 = -1$, which is false || Check with algebra: subtract $2x$ from both sides.
+>> $2x + 5 = 2x - 1$ asks where the two lines meet || Read each side as the height of a line.
+~rule Parallel lines | both slopes are $2$, and the intercepts $5$ and $-1$ differ
+>> $5 = -1$, which is false || Subtract $2x$ from both sides.
+~rule Variable cancels out | the statement left is false
+~check The first line is always $6$ units higher, since $(2x + 5) - (2x - 1) = 6$. So the gap never closes.
 @@mcq Common mistake
 A student solves $9 - 2(x - 4) = 3$ and writes $9 - 2x - 8 = 3$. What went wrong?
 * $-2 \times -4$ is $+8$, not $-8$ :: The $-2$ multiplies both terms, and a negative times a negative is positive.
-- They should have worked out $9 - 2$ first :: Multiplying by the bracket comes before subtracting, so 9 has to wait.
-- The 4 should not be multiplied :: The number outside multiplies every term in the bracket.
-- Nothing, the line is correct :: Look again at the sign of the last term in the expansion.
->> $9 - 2(x) - 2(-4) = 9 - 2x + 8$ || The $-2$ multiplies both terms, and $-2 \times (-4) = +8$.
+- They should have worked out $9 - 2$ first :: Multiplying by the bracket comes before subtracting, so 9 has to wait. ::: Thought the subtraction comes before the multiplication by the bracket.
+- The 4 should not be multiplied :: The number outside multiplies every term in the bracket. ::: Believed the number outside reaches only the variable.
+- Nothing, the line is correct :: Look again at the sign of the last term in the expansion. ::: Did not test the sign of a negative times a negative.
+~plan Expand the bracket yourself and compare term by term. Watch the sign that travels with the $2$.
+>> $9 - 2(x) - 2(-4) = 9 - 2x + 8$ || Multiply both terms in the bracket by $-2$.
+~rule Distributive property | $a = -2$, $b = x$, $c = 4$
 >> $17 - 2x = 3$ || Combine $9 + 8$.
 >> $-2x = -14$, so $x = 7$ || Subtract $17$ from both sides, then divide by $-2$.
+~check In the original, $x = 7$ gives $9 - 2 \times 3 = 3$. The student's line leads to $x = -1$, which gives $19$ instead.
 @@frq Basic | Solve
 Solve each equation.
 (a) [2] $7x - 5 = 3x + 19$
+~plan Gather the unknown on the side that has more of it, here the left, so that its coefficient stays positive.
 >> $4x - 5 = 19$ || Subtract $3x$ from both sides.
 >> $4x = 24$ || Add $5$ to both sides. || M1
 >> $x = \dfrac{24}{4} = 6$ || Divide both sides by $4$. || A1
-!> Check: $7(6) - 5 = 37$ and $3(6) + 19 = 37$.
 >> [[plot -2 10 -10 50 | line 7,-5 | dash 3,19 | pt 6,37 w (6, 37)]] || The graphs of the two sides meet at x = 6.
+~skip rule: each step does the same thing to both sides
+~check Substituting $6$, the left side is $42 - 5$ and the right side is $18 + 19$. Both are $37$.
 = $x = 6$
 (b) [2] $3(x + 4) = 5x$
->> $3x + 12 = 5x$ || Expand. The $3$ multiplies both terms. || M1
+~plan A bracket hides one of the $x$-terms. Open it, then collect the two $x$-terms on one side.
+>> $3x + 12 = 5x$ || Expand the bracket. || M1
+~rule Distributive property | $a = 3$, $b = x$, $c = 4$
 >> $12 = 2x$ || Subtract $3x$ from both sides.
 >> $x = 6$ || Divide both sides by $2$. || A1
-!> Check: $3(6 + 4) = 30$ and $5(6) = 30$.
+~check Each side of the original comes to $30$ when $x = 6$.
 = $x = 6$
 @@frq On-level | One, none or all
 State whether each equation has one solution, no solution or all real numbers as solutions. If it has one, find it.
 (a) [3] $4(2x - 1) - 3x = 5x + 6$
->> $8x - 4 - 3x = 5x + 6$ || Expand the brackets. || M1
+~plan Three outcomes are possible, so tidy both sides fully and only then compare the $x$-terms.
+>> $8x - 4 - 3x = 5x + 6$ || Expand the bracket. || M1
+~rule Distributive property | $4$ multiplies both $2x$ and $-1$
 >> $5x - 4 = 5x + 6$ || Combine $8x - 3x$. || A1
+~rule Like terms | $8x$ and $-3x$
 >> $-4 = 6$, which is false, so there is no solution || Subtract $5x$ from both sides. The $x$-terms cancel. || A1
+~rule Variable cancels out | the statement left is false
+~check At $x = 1$ the sides are $1$ and $11$. At $x = 2$ they are $6$ and $16$. They stay $10$ apart.
 = No solution
 (b) [3] $6 - 2(x - 1) = 8 - 5x$
->> $6 - 2x + 2 = 8 - 5x$ || Expand. $-2 \times (-1) = +2$. || M1
+~plan Expand with care over the minus sign. If the $x$-terms on the two sides differ, expect exactly one solution.
+>> $6 - 2x + 2 = 8 - 5x$ || Expand the bracket. || M1
+~rule Distributive property | $-2$ multiplies both $x$ and $-1$
 >> $8 - 2x = 8 - 5x$ || Combine $6 + 2$.
 >> $3x = 0$ || Add $5x$ to both sides, then subtract $8$. || A1
 >> One solution, $x = 0$ || Divide by $3$. Zero is an ordinary solution. || A1
 >> [[plot -4 5 -4 14 | grid | line -2,8 | dash -5,8 | pt 0,8 ne (0, 8)]] || The two sides are equal only at x = 0.
+~check At $x = 0$ the left side is $6 - 2(-1) = 8$, and the right side is also $8$.
 = One solution, $x = 0$
 @@frq Advanced | Find the unknown numbers
 The equation $a(x + 2) = 6x + b$ contains two constants, $a$ and $b$.
 (a) [3] Find $a$ and $b$ so that every real number is a solution.
+~plan If every real number works, the two sides must be the same expression. So expand, then match them part by part.
 >> $ax + 2a = 6x + b$ || Expand the left side. || M1
->> $a = 6$ || The two sides must be the same expression, so the $x$-coefficients are equal. || A1
->> $b = 2a = 2(6) = 12$ || The constant terms must be equal too. || A1
+~rule Distributive property | $a$ multiplies both $x$ and $2$
+>> $a = 6$ || Match the numbers in front of $x$. || A1
+>> $b = 2a = 2(6) = 12$ || Match the constant terms. || A1
+~rule Variable cancels out | $6x$ cancels from both sides, and $12 = 12$ is true
+~check With $a = 6$ and $b = 12$, try $x = 5$: $6 \times 7 = 42$ and $30 + 12 = 42$.
 = $a = 6$ and $b = 12$
 (b) [1] For which values of $a$ and $b$ is there no solution?
->> $a = 6$ and $b \ne 12$ || The $x$-terms cancel, and what is left, $12 = b$, is false. || A1
+~plan No solution needs the $x$-terms to cancel while the numbers left over disagree.
+>> $a = 6$ and $b \ne 12$ || With $a = 6$, subtracting $6x$ leaves $12 = b$. Make that false. || A1
+~rule Variable cancels out | $12 = b$ is false when $b \ne 12$
+~check Test $b = 0$: the equation $6x + 12 = 6x$ would need $12 = 0$.
 = $a = 6$ and $b \ne 12$
 (c) [2] Solve the equation when $a = 4$ and $b = 3$.
+~plan Once $a$ and $b$ are given, this is an ordinary equation with a single unknown.
 >> $4(x + 2) = 6x + 3$, so $4x + 8 = 6x + 3$ || Substitute $a = 4$ and $b = 3$, then expand. || M1
+~rule Distributive property | $4$ multiplies both $x$ and $2$
 >> $5 = 2x$, so $x = \dfrac{5}{2}$ || Subtract $4x$ and $3$ from both sides, then divide by $2$. || A1
+~check At $x = 2.5$ the two sides are $4 \times 4.5 = 18$ and $15 + 3 = 18$.
 = $x = \dfrac{5}{2}$
 
 @@page 5 | Proportions, and equations with fractions and decimals | 1.07, 1.08 | 1, 4 | Linear equations
@@ -457,14 +670,24 @@ Fractions make an equation look harder than it is. Multiply **every term** on bo
 For decimals, multiply by 10, 100 or 1000 instead.
 @@ex Clear the fractions
 Solve $\dfrac{x}{3} - \dfrac{x - 2}{4} = 1$.
->> $12 \cdot \dfrac{x}{3} - 12 \cdot \dfrac{x-2}{4} = 12 \cdot 1$ || The lowest common denominator of 3 and 4 is 12.
->> $4x - 3(x - 2) = 12$ || Keep the bracket, because the fraction bar was grouping $x - 2$.
->> $4x - 3x + 6 = 12$ || Expand. $-3 \times -2 = +6$.
+~plan Two denominators, $3$ and $4$, are in the way. One multiplication of the whole equation removes both.
+>> $12 \cdot \dfrac{x}{3} - 12 \cdot \dfrac{x-2}{4} = 12 \cdot 1$ || Multiply every term by $12$.
+~rule Least common denominator | $12$ is the smallest number that $3$ and $4$ both divide into
+>> $4x - 3(x - 2) = 12$ || Cancel each denominator. Keep a bracket, because the fraction bar was grouping $x - 2$.
+>> $4x - 3x + 6 = 12$ || Expand the bracket.
+~rule Distributive property | $-3$ multiplies both $x$ and $-2$
+>> $x + 6 = 12$, so $x = 6$ || Combine the $x$-terms, then subtract $6$.
+~rule Like terms | $4x$ and $-3x$
+~check Put $6$ back into the question: the fractions become $2$ and $1$, and their difference is $1$.
 = $x = 6$
 @@ex Clear the decimals
 Solve $0.4x + 1.25 = 0.15x + 2$.
->> $40x + 125 = 15x + 200$ || The longest decimal has 2 places, so multiply every term by 100.
->> $25x = 75$ || Collect the variable on one side and the numbers on the other.
+~plan The longest decimal has two places, so a single power of ten turns every term into a whole number.
+>> $40x + 125 = 15x + 200$ || Multiply every term by $100$.
+~rule Distributive property | $100$ multiplies each term on both sides
+>> $25x = 75$ || Subtract $15x$ and $125$ from both sides.
+>> $x = 3$ || Divide both sides by $25$.
+~check With $x = 3$ both sides of the original are $2.45$: $1.2 + 1.25$ and $0.45 + 2$.
 = $x = 3$
 @@text Proportions
 A **proportion** is an equation of the form $\dfrac{a}{b} = \dfrac{c}{d}$. Multiplying both sides by $bd$ gives the shortcut called cross multiplying:
@@ -472,94 +695,145 @@ A **proportion** is an equation of the form $\dfrac{a}{b} = \dfrac{c}{d}$. Multi
 $$\frac{a}{b} = \frac{c}{d} \quad\Rightarrow\quad ad = bc \qquad (b \ne 0,\ d \ne 0)$$
 @@ex A proportion
 Solve $\dfrac{x + 1}{6} = \dfrac{x - 3}{2}$.
->> $2(x + 1) = 6(x - 3)$ || Cross multiply. Put brackets around each top.
->> $2x + 2 = 6x - 18$ || Expand the brackets. The number in front multiplies every term.
->> $20 = 4x$ || Collect the variable on one side and the numbers on the other.
+~plan Each side is one single fraction, so this is a proportion and can be cross multiplied straight away.
+>> $2(x + 1) = 6(x - 3)$ || Multiply each top by the other bottom, with brackets around the tops.
+~rule Cross multiplication | $a = x + 1$, $b = 6$, $c = x - 3$, $d = 2$
+>> $2x + 2 = 6x - 18$ || Expand both brackets.
+~rule Distributive property | $2$ and $6$ each multiply both terms
+>> $20 = 4x$ || Add $18$ to both sides and subtract $2x$.
+>> $x = 5$ || Divide both sides by $4$.
+~check At $x = 5$ both fractions equal $1$: $\dfrac{6}{6}$ and $\dfrac{2}{2}$.
 = $x = 5$
 @@trap Watch out: cross multiplying is only for proportions
 In $\dfrac{x}{2} + 3 = \dfrac{x}{5}$, the left side is not a single fraction, so you can't cross multiply. Multiply every term by 10 instead: $5x + 30 = 2x$.
 @@mcq First step
 What is the best first step for $\dfrac{x}{4} + \dfrac{1}{6} = 2$?
 * Multiply every term by 12 :: 12 is the lowest common multiple of 4 and 6, so both fractions clear.
-- Multiply only the fractions by 12 :: Every term must be multiplied, including the 2, or the two sides stop being equal.
-- Multiply every term by 10 :: $4 + 6$ is not a common denominator. You need a number that both 4 and 6 divide into.
-- Cross multiply :: The left side has two terms, so this is not a proportion.
->> Multiples of $4$: $4, 8, 12$. Multiples of $6$: $6, 12$ || Find the lowest common multiple of the denominators. It is $12$.
+- Multiply only the fractions by 12 :: Every term must be multiplied, including the 2, or the two sides stop being equal. ::: Left the whole number out of the multiplication.
+- Multiply every term by 10 :: $4 + 6$ is not a common denominator. You need a number that both 4 and 6 divide into. ::: Added the two denominators to get a multiplier.
+- Cross multiply :: The left side has two terms, so this is not a proportion. ::: Treated a sum on one side as though it were a single fraction.
+~plan Fractions disappear when every term is multiplied by a number that both denominators divide into.
+>> Multiples of $4$: $4, 8, 12$. Multiples of $6$: $6, 12$ || Find the first multiple that both lists share.
+~rule Least common denominator | it is $12$
 >> $12 \cdot \frac{x}{4} + 12 \cdot \frac{1}{6} = 12 \cdot 2$ || Multiply **every** term by $12$, including the $2$.
+~rule Distributive property | $12$ multiplies each term
 >> $3x + 2 = 24$ || Cancel the denominators.
 >> $3x = 22$, so $x = \frac{22}{3}$ || Subtract $2$, then divide by $3$.
+~check A quick size test: $\dfrac{22}{3}$ is about $7.33$, a quarter of it is $1.83$, and adding $\dfrac16$ reaches $2$.
 @@mcq Key idea
 Which equation can be solved by cross multiplying right away?
 * $\dfrac{x + 2}{5} = \dfrac{x}{3}$ :: Each side is a single fraction, so it is a proportion.
-- $\dfrac{x}{5} + 2 = \dfrac{x}{3}$ :: The left side has an extra term. Multiply every term by 15 instead.
-- $\dfrac{x}{5} - \dfrac{x}{3} = 2$ :: Two fractions on the same side do not make a proportion.
-- $\dfrac{x}{5} \times \dfrac{x}{3} = 2$ :: This is a product of fractions, not two equal ratios.
->> $\dfrac{a}{b} = \dfrac{c}{d}$ gives $ad = bc$ || Cross multiplying needs one fraction on each side.
->> $3(x + 2) = 5x$ || Multiply each top by the other bottom.
+- $\dfrac{x}{5} + 2 = \dfrac{x}{3}$ :: The left side has an extra term. Multiply every term by 15 instead. ::: Ignored the $+2$, which stops the left side from being one fraction.
+- $\dfrac{x}{5} - \dfrac{x}{3} = 2$ :: Two fractions on the same side do not make a proportion. ::: Saw two fractions without checking that they are on opposite sides.
+- $\dfrac{x}{5} \times \dfrac{x}{3} = 2$ :: This is a product of fractions, not two equal ratios. ::: Took any equation with two fractions for a proportion.
+~plan Cross multiplying needs one fraction equal to one fraction. Count the terms on each side of each option.
+>> $\dfrac{a}{b} = \dfrac{c}{d}$ gives $ad = bc$ || State the shape that is needed.
+~rule Cross multiplication
+>> $3(x + 2) = 5x$ || Apply it to the equation with that shape.
+~rule Cross multiplication | $a = x + 2$, $b = 5$, $c = x$, $d = 3$
 >> $3x + 6 = 5x$, so $x = 3$ || Expand, subtract $3x$, then divide by $2$.
+~check At $x = 3$ both fractions equal $1$, so the proportion holds.
 @@mcq Common mistake
 A student multiplies $\dfrac{x}{2} - \dfrac{x + 4}{3} = 1$ by 6 and writes $3x - 2x + 8 = 6$. What is the mistake?
 * The last sign: $-2(x + 4)$ is $-2x - 8$ :: The fraction bar groups $x + 4$, so the minus sign applies to both terms.
-- The right side should still be 1 :: Every term is multiplied by 6, so $6 \times 1 = 6$ is correct.
-- They should have multiplied by 5 :: You need a common multiple of 2 and 3. Adding them doesn't give one.
-- $3x$ should be $2x$ :: $6 \cdot \frac{x}{2} = 3x$, so that term is correct.
->> $6 \cdot \frac{x}{2} - 6 \cdot \frac{x + 4}{3} = 6 \cdot 1$, so $3x - 2(x + 4) = 6$ || Keep the brackets, because the fraction bar groups $x + 4$.
->> $3x - 2x - 8 = 6$ || The $-2$ multiplies both terms.
+- The right side should still be 1 :: Every term is multiplied by 6, so $6 \times 1 = 6$ is correct. ::: Thought the right side is left alone when the fractions are cleared.
+- They should have multiplied by 5 :: You need a common multiple of 2 and 3. Adding them doesn't give one. ::: Added the denominators to find a common multiple.
+- $3x$ should be $2x$ :: $6 \cdot \frac{x}{2} = 3x$, so that term is correct. ::: Divided $6$ by the wrong denominator.
+~plan Redo the multiplication by $6$ and watch how the minus sign meets each term of $x + 4$.
+>> $6 \cdot \frac{x}{2} - 6 \cdot \frac{x + 4}{3} = 6 \cdot 1$, so $3x - 2(x + 4) = 6$ || Keep a bracket, because the fraction bar groups $x + 4$.
+~rule Least common denominator | $6$ is the smallest number that $2$ and $3$ divide into
+>> $3x - 2x - 8 = 6$ || Expand the bracket.
+~rule Distributive property | $-2$ multiplies both $x$ and $4$
 >> $x = 14$ || Combine like terms, then add $8$.
+~check With $x = 14$ the two fractions are $7$ and $6$, which differ by $1$ as the equation asks.
 @@mcq Conclusion
 Solving $\dfrac{3}{x - 2} = \dfrac{6}{2x - 4}$ leads to $6x - 12 = 6x - 12$. What is the solution set?
 * All real numbers except 2 :: The two sides always match, but $x = 2$ would make both denominators zero.
-- All real numbers :: Almost. Put $x = 2$ into the original denominators and see what happens.
-- No solution :: The last line is true, not false, so there are solutions.
-- $x = 2$ only :: 2 is the one value that is not allowed, because it makes the denominators zero.
->> $3(2x - 4) = 6(x - 2)$, so $6x - 12 = 6x - 12$ || Cross multiply and expand. This is true for every $x$.
->> $x - 2 = 0$ when $x = 2$, and $2x - 4 = 0$ when $x = 2$ || Check the denominators. Division by zero is not defined.
->> All real numbers except $2$ || Leave out the value that is not allowed.
+- All real numbers :: Almost. Put $x = 2$ into the original denominators and see what happens. ::: Forgot that the starting equation has no value at $x = 2$.
+- No solution :: The last line is true, not false, so there are solutions. ::: Read a true statement as though it were a false one.
+- $x = 2$ only :: 2 is the one value that is not allowed, because it makes the denominators zero. ::: Picked out the one value that cannot be used.
+~plan The algebra can end in a true statement, but the original has denominators. So also ask which values are forbidden.
+>> $3(2x - 4) = 6(x - 2)$, so $6x - 12 = 6x - 12$ || Cross multiply and expand.
+~rule Cross multiplication | $a = 3$, $b = x - 2$, $c = 6$, $d = 2x - 4$
+~rule Distributive property
+>> $x - 2 = 0$ when $x = 2$, and $2x - 4 = 0$ when $x = 2$ || Find where a denominator is zero.
+~rule Excluded values | $x = 2$ must be left out
+>> All real numbers except $2$ || Put the two findings together.
+~check Try $x = 5$: both sides of the original equal $1$. At $x = 2$ neither side has a value.
 @@frq Basic | Proportions and decimals
 Solve each equation.
 (a) [2] $\dfrac{x}{12} = \dfrac{5}{8}$
+~plan There is one fraction on each side, with $x$ on top. Either cross multiply, or simply undo the division by $12$.
 # Method 1: Cross multiply
->> $8x = 12 \times 5 = 60$ || Each side is one fraction, so use $ad = bc$. || M1
+>> $8x = 12 \times 5 = 60$ || Multiply each top by the other bottom. || M1
+~rule Cross multiplication | $a = x$, $b = 12$, $c = 5$, $d = 8$
 >> $x = \dfrac{60}{8} = \dfrac{15}{2}$ || Divide by $8$, then divide the top and bottom by $4$. || A1
+~rule Equivalent fractions | $\dfrac{60}{8} = \dfrac{15 \times 4}{2 \times 4}$
 # Method 2: Multiply by the denominator of $x$
->> $x = 12 \times \dfrac{5}{8}$ || Multiply both sides by $12$ to get $x$ alone. || M1
+>> $x = 12 \times \dfrac{5}{8}$ || Multiply both sides by $12$ to leave $x$ alone. || M1
 >> $x = \dfrac{60}{8} = \dfrac{15}{2}$ || Multiply, then divide the top and bottom by $4$. || A1
+~rule Equivalent fractions | $\dfrac{60}{8} = \dfrac{15 \times 4}{2 \times 4}$
+~check Dividing $\dfrac{15}{2}$ by $12$ gives $\dfrac{15}{24}$, and that reduces to $\dfrac58$.
 = $x = \dfrac{15}{2}$
 (b) [2] $0.3x - 1.2 = 0.9$
+~plan The decimals only make the numbers awkward. Clear them first, or carry on with them as they are.
 # Method 1: Clear the decimals
 >> $3x - 12 = 9$ || Multiply every term by $10$. || M1
+~rule Distributive property | $10$ multiplies each term
 >> $3x = 21$, so $x = 7$ || Add $12$ to both sides, then divide by $3$. || A1
 # Method 2: Work with the decimals
 >> $0.3x = 0.9 + 1.2 = 2.1$ || Add $1.2$ to both sides. || M1
 >> $x = \dfrac{2.1}{0.3} = 7$ || Divide both sides by $0.3$. || A1
+~check Going forwards from $7$: three tenths of it is $2.1$, and taking $1.2$ away leaves $0.9$.
 = $x = 7$
 @@frq On-level | Clear the fractions
 Solve each equation.
 (a) [3] $\dfrac{2x - 1}{3} = \dfrac{x + 5}{4}$
->> $4(2x - 1) = 3(x + 5)$ || Each side is one fraction, so cross multiply. Put brackets around each top. || M1
+~plan Here one fraction equals one fraction, so a single cross multiplication removes both denominators.
+>> $4(2x - 1) = 3(x + 5)$ || Cross multiply, with brackets around each top. || M1
+~rule Cross multiplication | $a = 2x - 1$, $b = 3$, $c = x + 5$, $d = 4$
 >> $8x - 4 = 3x + 15$ || Expand both sides. || A1
+~rule Distributive property | $4$ and $3$ each multiply both terms
 >> $5x = 19$, so $x = \dfrac{19}{5}$ || Subtract $3x$ and add $4$, then divide by $5$. || A1
+~check With this value of $x$, both fractions in the question work out to $\dfrac{11}{5}$.
 = $x = \dfrac{19}{5}$
 (b) [3] $\dfrac{x}{2} - \dfrac{x - 1}{5} = 2$
->> $10 \cdot \dfrac{x}{2} - 10 \cdot \dfrac{x - 1}{5} = 10 \cdot 2$, so $5x - 2(x - 1) = 20$ || The lowest common denominator is $10$. Multiply every term by it. || M1
->> $5x - 2x + 2 = 20$ || Expand. $-2 \times (-1) = +2$. || A1
+~plan Two fractions sit on the same side, so cross multiplying is out. Multiply every term by a common denominator.
+>> $10 \cdot \dfrac{x}{2} - 10 \cdot \dfrac{x - 1}{5} = 10 \cdot 2$, so $5x - 2(x - 1) = 20$ || Multiply every term by $10$. || M1
+~rule Least common denominator | $10$ is the smallest number that $2$ and $5$ divide into
+>> $5x - 2x + 2 = 20$ || Expand the bracket. || A1
+~rule Distributive property | $-2$ multiplies both $x$ and $-1$
 >> $3x = 18$, so $x = 6$ || Combine like terms, subtract $2$, then divide by $3$. || A1
-!> Check: $\frac{6}{2} - \frac{5}{5} = 3 - 1 = 2$.
+~rule Like terms | $5x$ and $-2x$
+~check A value of $6$ turns the left side into $3 - 1$, which equals the $2$ on the right.
 = $x = 6$
 @@frq Advanced | Two taps
 Tap A fills a tank in 6 hours. Tap B fills the same tank in 4 hours.
 (a) [1] What fraction of the tank does tap A fill in $t$ hours?
->> $\dfrac{1}{6} \times t = \dfrac{t}{6}$ || Tap A fills $\frac{1}{6}$ of the tank in each hour. Multiply by the time. || A1
+~plan The whole tank takes $6$ hours. Ask what share of it is filled in just one hour.
+>> $\dfrac{1}{6} \times t = \dfrac{t}{6}$ || Multiply the share filled in one hour by the number of hours. || A1
+~rule Rate of work | the rate of tap A is $\dfrac16$ of the tank per hour
+~check After $6$ hours the expression gives $\dfrac{6}{6} = 1$, which is a full tank.
 = $\dfrac{t}{6}$
 (b) [3] Both taps are open. Write and solve an equation to find how long they take to fill the tank.
->> $\dfrac{t}{6} + \dfrac{t}{4} = 1$ || Tap B fills $\frac{t}{4}$. The two parts add up to one whole tank. || M1
->> $12 \cdot \dfrac{t}{6} + 12 \cdot \dfrac{t}{4} = 12$, so $2t + 3t = 12$ || Multiply every term by the lowest common denominator, $12$. || M1
->> $5t = 12$, so $t = \dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes || Combine like terms and divide by $5$. Then $0.4 \times 60 = 24$. || A1
+~plan The shares of the two taps add up. The job is done when the total share is $1$, a whole tank.
+>> $\dfrac{t}{6} + \dfrac{t}{4} = 1$ || Add the two shares and set them equal to one tank. || M1
+~rule Rate of work | tap B fills $\dfrac14$ of the tank per hour
+>> $12 \cdot \dfrac{t}{6} + 12 \cdot \dfrac{t}{4} = 12$, so $2t + 3t = 12$ || Multiply every term by $12$. || M1
+~rule Least common denominator | $12$ for $6$ and $4$
+>> $5t = 12$, so $t = \dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes || Combine like terms, divide by $5$, then change $0.4$ h into minutes. || A1
+~rule Like terms | $2t$ and $3t$
+~rule Conversion factor | $0.4 \text{ h} \times \dfrac{60 \text{ min}}{1 \text{ h}} = 24$ min
 >> [[plot 0 5 0 1.3 | fn 5x/12 ; 0 2.4 | ha 1 | pt 2.4,1 nw (2.4, 1) | xl time t (h) | yl part of tank filled]] || Together the taps fill 5/12 of the tank each hour.
+~check Two taps must beat tap B alone, which needs $4$ hours. In $2.4$ hours they fill $0.4$ and $0.6$ of the tank.
 = $t = \dfrac{12}{5}$ hours, which is 2 hours 24 minutes
 (c) [2] A drain empties the full tank in 12 hours. How long does it take to fill the tank if the drain is also open?
->> $\dfrac{t}{6} + \dfrac{t}{4} - \dfrac{t}{12} = 1$ || The drain empties $\frac{1}{12}$ of the tank in each hour, so subtract it. || M1
+~plan The drain works against the taps, so its share is taken away from theirs.
+>> $\dfrac{t}{6} + \dfrac{t}{4} - \dfrac{t}{12} = 1$ || Subtract the share that the drain removes. || M1
+~rule Rate of work | the drain empties $\dfrac{1}{12}$ of the tank per hour
 >> $2t + 3t - t = 12$, so $4t = 12$ and $t = 3$ hours || Multiply every term by $12$, combine, then divide by $4$. || A1
+~rule Least common denominator | $12$ for $6$, $4$ and $12$
+~check In $3$ hours the taps add $\dfrac12 + \dfrac34$ of a tank and the drain removes $\dfrac14$. That leaves exactly $1$.
 = $t = 3$ hours
 
 @@page 6 | One-step inequalities | 1.09, 1.10, 1.11, 1.12 | 1 | Linear inequalities

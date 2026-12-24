@@ -50,6 +50,14 @@ Intercept form | $y = a(x - p)(x - q)$ has $x$-intercepts $p$ and $q$ | Each fac
 Which way a parabola opens | $y = ax^2 + \cdots$: $a > 0$ opens upward, $a < 0$ opens downward | Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends.
 Stretching a graph | $y = a\,f(x)$: $|a| > 1$ stretches it, $0 < |a| < 1$ flattens it | Every height is multiplied by $a$ while the inputs stay where they are.
 
+# Math 10 Accelerated
+Order of operations | brackets, then powers and roots, then $\times$ and $\div$ from left to right, then $+$ and $-$ from left to right | Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first.
+Equivalent fractions | $\dfrac{a}{b} = \dfrac{ak}{bk}$, for $k \ne 0$ | Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole.
+Reciprocal | the reciprocal of $\dfrac{a}{b}$ is $\dfrac{b}{a}$, and their product is $1$ | $\dfrac{a}{b} \cdot \dfrac{b}{a} = \dfrac{ab}{ab}$, and a number over itself is $1$.
+Roots keep order | if $0 \le a < b$, then $\sqrt{a} < \sqrt{b}$ | A square with more area has a longer side.
+Significant figures | count from the first digit that is not zero; round up when the next digit is $5$ or more | Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value.
+Rate of work | part of the job done $=$ rate $\times$ time, and the whole job is $1$ | A worker who needs $6$ hours does $\dfrac16$ of the job in each hour.
+
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
 Power of one | $a^1 = a$ | An exponent counts the factors of the base, so $a^1$ is just one factor of $a$.

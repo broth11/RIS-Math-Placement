@@ -23,20 +23,70 @@ window.UNITS.u1={
      "t": "Evaluate $20 - 2(7 - 4)^2 \\div 6 \\times 5$.",
      "sol": [
       {
+       "p": "Several operations share one line, so rank them before touching any numbers: bracket first, then the square, then $\\times$ and $\\div$ as they appear."
+      },
+      {
        "w": "$20 - 2(3)^2 \\div 6 \\times 5$",
-       "r": "Brackets first."
+       "r": "Work out the bracket.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "brackets first: $7 - 4 = 3$"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
        "w": "$20 - 2 \\times 9 \\div 6 \\times 5$",
-       "r": "Then the exponent. It belongs to the 3 only, not to the 2."
+       "r": "Square the $3$. The exponent does not reach the $2$ in front.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "powers come before multiplying"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
        "w": "$20 - 18 \\div 6 \\times 5$",
-       "r": "Multiply and divide from left to right."
+       "r": "Start the multiplying and dividing at the left.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "$2 \\times 9$ is further left than $\\div\\, 6$"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
        "w": "$20 - 3 \\times 5 = 20 - 15$",
-       "r": "$18 \\div 6$ comes before $\\times\\, 5$ because it is further left."
+       "r": "Divide, then multiply.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "$\\div$ and $\\times$ rank equally, so $18 \\div 6$ comes first"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
+      },
+      {
+       "w": "$20 - 15 = 5$",
+       "r": "Subtract last.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "subtracting waits for all multiplying and dividing"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
+      },
+      {
+       "k": "Treat it as $20$ minus one long term: $2 \\times 9 \\times 5 = 90$ and $90 \\div 6 = 15$, which leaves $5$."
       }
      ],
      "ans": "$5$"
@@ -52,20 +102,58 @@ window.UNITS.u1={
      "t": "Evaluate $\\dfrac{3}{4} - \\dfrac{5}{6} \\div \\dfrac{10}{3}$. Give a simplified fraction.",
      "sol": [
       {
+       "p": "A subtraction and a division sit side by side. The division binds more tightly, so the second and third fractions form one block that comes first."
+      },
+      {
        "w": "$\\dfrac{3}{4} - \\dfrac{5}{6} \\times \\dfrac{3}{10}$",
-       "r": "Division comes before subtraction. Multiply by the reciprocal of $\\frac{10}{3}$."
+       "r": "Turn the division into a multiplication by flipping the divisor.",
+       "rules": [
+        [
+         "Dividing fractions",
+         "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+         "$\\dfrac{c}{d} = \\dfrac{10}{3}$, so multiply by $\\dfrac{3}{10}$"
+        ]
+       ],
+       "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
       },
       {
        "w": "$\\dfrac{3}{4} - \\dfrac{15}{60} = \\dfrac{3}{4} - \\dfrac{1}{4}$",
-       "r": "Multiply the tops and the bottoms, then divide $15$ and $60$ by $15$."
+       "r": "Multiply across, then reduce $\\dfrac{15}{60}$ by $15$.",
+       "rules": [
+        [
+         "Multiplying fractions",
+         "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+         "$\\dfrac{5 \\times 3}{6 \\times 10} = \\dfrac{15}{60}$"
+        ]
+       ],
+       "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
       },
       {
        "w": "$\\dfrac{3 - 1}{4} = \\dfrac{2}{4}$",
-       "r": "The denominators already match, so subtract the tops."
+       "r": "The bottoms match now, so subtract the tops.",
+       "rules": [
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         "$a = 3$, $b = 1$, $c = 4$"
+        ]
+       ],
+       "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
       },
       {
-       "w": "$\\dfrac{1}{2}$",
-       "r": "Divide the top and bottom by $2$."
+       "w": "$\\dfrac{2}{4} = \\dfrac{1}{2}$",
+       "r": "Divide the top and bottom by $2$.",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$\\dfrac{2}{4} = \\dfrac{1 \\times 2}{2 \\times 2}$"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+      },
+      {
+       "k": "Add back what was taken away: $\\dfrac12 + \\dfrac14 = \\dfrac34$. Also $\\dfrac14 \\times \\dfrac{10}{3} = \\dfrac56$."
       }
      ],
      "ans": "$\\dfrac{1}{2}$"
@@ -87,7 +175,8 @@ window.UNITS.u1={
       {
        "t": "Add $12$ and $4$",
        "fb": "Reading from left to right only applies to operations of equal rank. Adding is one of the last steps.",
-       "ok": false
+       "ok": false,
+       "y": "Worked straight from left to right without ranking the operations."
       },
       {
        "t": "Subtract $5$ from $9$",
@@ -97,30 +186,62 @@ window.UNITS.u1={
       {
        "t": "Divide by $8$",
        "fb": "Dividing comes after grouping and exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Started with a division that has to wait for the bracket and the square."
       },
       {
        "t": "Square the $5$",
        "fb": "The exponent belongs to the whole bracket, so you need the value of the bracket before you can square it.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the exponent to the $5$ alone, although it sits outside the whole bracket."
       }
      ],
      "sol": [
       {
+       "p": "Look for the most tightly grouped part of the expression. It needs a value before anything outside can use it."
+      },
+      {
        "w": "$12 + 4(4)^2 \\div 8$",
-       "r": "Work inside the brackets first: $9 - 5 = 4$."
+       "r": "Work inside the brackets: $9 - 5 = 4$.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "brackets come first"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
        "w": "$12 + 4 \\times 16 \\div 8$",
-       "r": "Next, the exponent: $4^2 = 16$."
+       "r": "Apply the exponent to the value of the bracket.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "powers come next: $4^2 = 16$"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
        "w": "$12 + 64 \\div 8 = 12 + 8$",
-       "r": "Multiply and divide from left to right."
+       "r": "Multiply, then divide, reading left to right.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "$\\times$ and $\\div$ before $+$"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
-       "w": "$20$",
-       "r": "Add last."
+       "w": "$12 + 8 = 20$",
+       "r": "Add at the end."
+      },
+      {
+       "k": "Another order gives another value: adding first would make $16 \\times 16 \\div 8 = 32$. So the first step really decides the answer."
       }
      ],
      "marks": 1
@@ -134,12 +255,14 @@ window.UNITS.u1={
       {
        "t": "$25$",
        "fb": "This is $(-5)^2$. Without brackets, the negative sign is not squared.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the negative sign too, as if there were brackets around $-5$."
       },
       {
        "t": "$-10$",
        "fb": "Squaring means $5 \\times 5$, not $5 \\times 2$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the base by the exponent instead of using the base as a factor twice."
       },
       {
        "t": "$-25$",
@@ -149,21 +272,36 @@ window.UNITS.u1={
       {
        "t": "$10$",
        "fb": "Squaring means $5 \\times 5$, not $5 \\times 2$. Check the sign as well.",
-       "ok": false
+       "ok": false,
+       "y": "Doubled instead of squaring, and then lost the negative sign as well."
       }
      ],
      "sol": [
       {
-       "w": "$-5^2 = -(5^2)$",
-       "r": "There are no brackets, so the exponent belongs only to the $5$."
+       "p": "No brackets surround $-5$. Ask what the exponent is attached to before multiplying anything."
       },
       {
-       "w": "$= -(5 \\times 5) = -25$",
-       "r": "Square first, then make the result negative."
+       "w": "$-5^2 = -(5^2)$",
+       "r": "Attach the exponent to the $5$ only.",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "the power is worked out before the negative sign is applied"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
+      },
+      {
+       "w": "$-(5 \\times 5) = -25$",
+       "r": "Square, then make the result negative."
       },
       {
        "w": "$(-5)^2 = (-5) \\times (-5) = 25$",
-       "r": "Compare: with brackets, the whole of $-5$ is squared."
+       "r": "Compare: brackets would put the whole of $-5$ under the square."
+      },
+      {
+       "k": "Read $-5^2$ as $0 - 5^2$. That is $0 - 25 = -25$."
       }
      ],
      "marks": 1
@@ -182,35 +320,68 @@ window.UNITS.u1={
       {
        "t": "$\\frac{2}{3} \\times \\frac{1}{5}$",
        "fb": "To multiply, go straight to top times top and bottom times bottom.",
-       "ok": false
+       "ok": false,
+       "y": "Carried the rule for adding over to a product, which works straight across."
       },
       {
        "t": "$\\frac{2}{3} + \\frac{1}{3}$",
        "fb": "These are both thirds already, so the tops can be added right away.",
-       "ok": false
+       "ok": false,
+       "y": "Saw an addition without noticing that the two bottoms already match."
       },
       {
        "t": "$\\frac{2}{3} \\div \\frac{1}{5}$",
        "fb": "To divide, multiply by the reciprocal. No common denominator is needed.",
-       "ok": false
+       "ok": false,
+       "y": "Thought dividing needs matching bottoms, but flipping and multiplying needs none."
       }
      ],
      "sol": [
+      {
+       "p": "Only adding and subtracting count pieces, and counting needs pieces of one size. So check both the operation and the denominators."
+      },
       {
        "f": "[[geo auto 270 170 | part 0,3.4 2,3.4 2,4.4 0,4.4 | part 2,3.4 4,3.4 4,4.4 2,4.4 | plain 4,3.4 6,3.4 6,4.4 4,4.4 | part 0,1.7 1.2,1.7 1.2,2.7 0,2.7 | plain 1.2,1.7 2.4,1.7 2.4,2.7 1.2,2.7 | plain 2.4,1.7 3.6,1.7 3.6,2.7 2.4,2.7 | plain 3.6,1.7 4.8,1.7 4.8,2.7 3.6,2.7 | plain 4.8,1.7 6,1.7 6,2.7 4.8,2.7 | part 0,0 0.4,0 0.4,1 0,1 | part 0.4,0 0.8,0 0.8,1 0.4,1 | part 0.8,0 1.2,0 1.2,1 0.8,1 | part 1.2,0 1.6,0 1.6,1 1.2,1 | part 1.6,0 2,0 2,1 1.6,1 | part 2,0 2.4,0 2.4,1 2,1 | part 2.4,0 2.8,0 2.8,1 2.4,1 | part 2.8,0 3.2,0 3.2,1 2.8,1 | part 3.2,0 3.6,0 3.6,1 3.2,1 | part 3.6,0 4,0 4,1 3.6,1 | part 4,0 4.4,0 4.4,1 4,1 | part 4.4,0 4.8,0 4.8,1 4.4,1 | part 4.8,0 5.2,0 5.2,1 4.8,1 | plain 5.2,0 5.6,0 5.6,1 5.2,1 | plain 5.6,0 6,0 6,1 5.6,1 | tag 0,3.9 w 2/3 | tag 0,2.2 w 1/5 | tag 0,0.5 w 13/15]]",
        "c": "Thirds and fifths are different sizes. In fifteenths, the two shaded parts can be added."
       },
       {
-       "w": "$\\frac{2}{3} + \\frac{1}{5} = \\frac{2 \\times 5}{15} + \\frac{1 \\times 3}{15}$",
-       "r": "Thirds and fifths are different sizes. The lowest common denominator is $15$."
+       "w": "$\\dfrac{2}{3} + \\dfrac{1}{5} = \\dfrac{2 \\times 5}{15} + \\dfrac{1 \\times 3}{15}$",
+       "r": "Rewrite both fractions in fifteenths.",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$k = 5$ for $\\dfrac23$ and $k = 3$ for $\\dfrac15$"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
       },
       {
-       "w": "$= \\frac{10}{15} + \\frac{3}{15} = \\frac{13}{15}$",
-       "r": "Now add the tops."
+       "w": "$\\dfrac{10}{15} + \\dfrac{3}{15} = \\dfrac{13}{15}$",
+       "r": "Add the tops.",
+       "rules": [
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         "$a = 10$, $b = 3$, $c = 15$"
+        ]
+       ],
+       "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
       },
       {
-       "w": "$\\frac{2}{3} \\times \\frac{1}{5} = \\frac{2}{15}$",
-       "r": "Compare: multiplying needs no common denominator."
+       "w": "$\\dfrac{2}{3} \\times \\dfrac{1}{5} = \\dfrac{2}{15}$",
+       "r": "Compare: a product needs no rewriting first.",
+       "rules": [
+        [
+         "Multiplying fractions",
+         "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+         "$\\dfrac{2 \\times 1}{3 \\times 5}$"
+        ]
+       ],
+       "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
+      },
+      {
+       "k": "The sum should be a little under $1$, and $0.67 + 0.2 = 0.87$ matches $13 \\div 15$."
       }
      ],
      "marks": 1
@@ -224,12 +395,14 @@ window.UNITS.u1={
       {
        "t": "$2\\frac{3}{1}$",
        "fb": "Flipping only the fraction part changes the number in the wrong way. Write it as a single fraction first.",
-       "ok": false
+       "ok": false,
+       "y": "Flipped only the fraction part and left the whole number where it was."
       },
       {
        "t": "$\\frac{7}{3}$",
        "fb": "This is the same number written as a single fraction. You still have to swap the top and the bottom.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped after changing the form, which leaves the value exactly as it was."
       },
       {
        "t": "$\\frac{3}{7}$",
@@ -239,21 +412,40 @@ window.UNITS.u1={
       {
        "t": "$-2\\frac{1}{3}$",
        "fb": "This is the opposite. A number times its reciprocal is 1, but a number plus its opposite is 0.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the reciprocal with the opposite, which belongs to addition."
       }
      ],
      "sol": [
       {
-       "w": "$2\\frac{1}{3} = \\frac{2 \\times 3 + 1}{3} = \\frac{7}{3}$",
-       "r": "Write the mixed number as one fraction."
+       "p": "A mixed number hides an addition. Make it one single fraction before swapping anything."
       },
       {
-       "w": "$\\frac{7}{3}$ becomes $\\frac{3}{7}$",
-       "r": "Swap the top and the bottom."
+       "w": "$2\\tfrac{1}{3} = \\dfrac{2 \\times 3 + 1}{3} = \\dfrac{7}{3}$",
+       "r": "Write the mixed number as one fraction.",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$2 = \\dfrac{2 \\times 3}{3}$, then add the $\\dfrac13$"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
       },
       {
-       "w": "$\\frac{7}{3} \\times \\frac{3}{7} = 1$",
-       "r": "Check: a number times its reciprocal is $1$."
+       "w": "$\\dfrac{7}{3}$ becomes $\\dfrac{3}{7}$",
+       "r": "Swap the top and the bottom.",
+       "rules": [
+        [
+         "Reciprocal",
+         "the reciprocal of $\\dfrac{a}{b}$ is $\\dfrac{b}{a}$, and their product is $1$",
+         "$a = 7$, $b = 3$"
+        ]
+       ],
+       "y": "$\\dfrac{a}{b} \\cdot \\dfrac{b}{a} = \\dfrac{ab}{ab}$, and a number over itself is $1$."
+      },
+      {
+       "k": "A number times its reciprocal is $1$: $\\dfrac73 \\times \\dfrac37 = \\dfrac{21}{21} = 1$."
       }
      ],
      "marks": 1
@@ -271,17 +463,39 @@ window.UNITS.u1={
        "text": "$30 - 4 \\times 5 + 2$",
        "sol": [
         {
+         "p": "A product hides between a subtraction and an addition. Give it a value first, then travel from left to right."
+        },
+        {
          "w": "$30 - 20 + 2$",
-         "r": "Multiply before you add or subtract: $4 \\times 5 = 20$.",
-         "m": "M1"
+         "r": "Multiply before adding or subtracting.",
+         "m": "M1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "$4 \\times 5 = 20$"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
         },
         {
          "w": "$10 + 2 = 12$",
-         "r": "Then add and subtract from left to right.",
-         "m": "A1"
+         "r": "Subtract, then add.",
+         "m": "A1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "$+$ and $-$ rank equally, so go from left to right"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
         },
         {
          "n": "Adding first gives $30 - 22 = 8$, which is wrong. The $2$ is added, not subtracted."
+        },
+        {
+         "k": "Move the terms together with their signs: $30 + 2 - 20 = 12$."
         }
        ],
        "ans": "$12$"
@@ -292,18 +506,40 @@ window.UNITS.u1={
        "text": "$\\dfrac{5}{6} - \\dfrac{3}{8}$",
        "sol": [
         {
+         "p": "Sixths and eighths are pieces of different sizes. Find a size that both can be cut into."
+        },
+        {
          "w": "$\\dfrac{5 \\times 4}{24} - \\dfrac{3 \\times 3}{24} = \\dfrac{20}{24} - \\dfrac{9}{24}$",
-         "r": "The lowest common multiple of $6$ and $8$ is $24$. Write both fractions with this denominator.",
-         "m": "M1"
+         "r": "Write both fractions over $24$, the smallest number that $6$ and $8$ both divide into.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$k = 4$ for $\\dfrac56$ and $k = 3$ for $\\dfrac38$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "w": "$\\dfrac{20 - 9}{24} = \\dfrac{11}{24}$",
-         "r": "Subtract the tops. $11$ and $24$ have no common factor.",
-         "m": "A1"
+         "r": "Subtract the tops. $11$ and $24$ share no factor.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "$a = 20$, $b = 9$, $c = 24$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
         },
         {
          "f": "[[geo auto 300 170 | part 0,3.4 0.25,3.4 0.25,4.4 0,4.4 | part 0.25,3.4 0.5,3.4 0.5,4.4 0.25,4.4 | part 0.5,3.4 0.75,3.4 0.75,4.4 0.5,4.4 | part 0.75,3.4 1,3.4 1,4.4 0.75,4.4 | part 1,3.4 1.25,3.4 1.25,4.4 1,4.4 | part 1.25,3.4 1.5,3.4 1.5,4.4 1.25,4.4 | part 1.5,3.4 1.75,3.4 1.75,4.4 1.5,4.4 | part 1.75,3.4 2,3.4 2,4.4 1.75,4.4 | part 2,3.4 2.25,3.4 2.25,4.4 2,4.4 | part 2.25,3.4 2.5,3.4 2.5,4.4 2.25,4.4 | part 2.5,3.4 2.75,3.4 2.75,4.4 2.5,4.4 | part 2.75,3.4 3,3.4 3,4.4 2.75,4.4 | part 3,3.4 3.25,3.4 3.25,4.4 3,4.4 | part 3.25,3.4 3.5,3.4 3.5,4.4 3.25,4.4 | part 3.5,3.4 3.75,3.4 3.75,4.4 3.5,4.4 | part 3.75,3.4 4,3.4 4,4.4 3.75,4.4 | part 4,3.4 4.25,3.4 4.25,4.4 4,4.4 | part 4.25,3.4 4.5,3.4 4.5,4.4 4.25,4.4 | part 4.5,3.4 4.75,3.4 4.75,4.4 4.5,4.4 | part 4.75,3.4 5,3.4 5,4.4 4.75,4.4 | plain 5,3.4 5.25,3.4 5.25,4.4 5,4.4 | plain 5.25,3.4 5.5,3.4 5.5,4.4 5.25,4.4 | plain 5.5,3.4 5.75,3.4 5.75,4.4 5.5,4.4 | plain 5.75,3.4 6,3.4 6,4.4 5.75,4.4 | part 0,1.7 0.25,1.7 0.25,2.7 0,2.7 | part 0.25,1.7 0.5,1.7 0.5,2.7 0.25,2.7 | part 0.5,1.7 0.75,1.7 0.75,2.7 0.5,2.7 | part 0.75,1.7 1,1.7 1,2.7 0.75,2.7 | part 1,1.7 1.25,1.7 1.25,2.7 1,2.7 | part 1.25,1.7 1.5,1.7 1.5,2.7 1.25,2.7 | part 1.5,1.7 1.75,1.7 1.75,2.7 1.5,2.7 | part 1.75,1.7 2,1.7 2,2.7 1.75,2.7 | part 2,1.7 2.25,1.7 2.25,2.7 2,2.7 | plain 2.25,1.7 2.5,1.7 2.5,2.7 2.25,2.7 | plain 2.5,1.7 2.75,1.7 2.75,2.7 2.5,2.7 | plain 2.75,1.7 3,1.7 3,2.7 2.75,2.7 | plain 3,1.7 3.25,1.7 3.25,2.7 3,2.7 | plain 3.25,1.7 3.5,1.7 3.5,2.7 3.25,2.7 | plain 3.5,1.7 3.75,1.7 3.75,2.7 3.5,2.7 | plain 3.75,1.7 4,1.7 4,2.7 3.75,2.7 | plain 4,1.7 4.25,1.7 4.25,2.7 4,2.7 | plain 4.25,1.7 4.5,1.7 4.5,2.7 4.25,2.7 | plain 4.5,1.7 4.75,1.7 4.75,2.7 4.5,2.7 | plain 4.75,1.7 5,1.7 5,2.7 4.75,2.7 | plain 5,1.7 5.25,1.7 5.25,2.7 5,2.7 | plain 5.25,1.7 5.5,1.7 5.5,2.7 5.25,2.7 | plain 5.5,1.7 5.75,1.7 5.75,2.7 5.5,2.7 | plain 5.75,1.7 6,1.7 6,2.7 5.75,2.7 | part 0,0 0.25,0 0.25,1 0,1 | part 0.25,0 0.5,0 0.5,1 0.25,1 | part 0.5,0 0.75,0 0.75,1 0.5,1 | part 0.75,0 1,0 1,1 0.75,1 | part 1,0 1.25,0 1.25,1 1,1 | part 1.25,0 1.5,0 1.5,1 1.25,1 | part 1.5,0 1.75,0 1.75,1 1.5,1 | part 1.75,0 2,0 2,1 1.75,1 | part 2,0 2.25,0 2.25,1 2,1 | part 2.25,0 2.5,0 2.5,1 2.25,1 | part 2.5,0 2.75,0 2.75,1 2.5,1 | plain 2.75,0 3,0 3,1 2.75,1 | plain 3,0 3.25,0 3.25,1 3,1 | plain 3.25,0 3.5,0 3.5,1 3.25,1 | plain 3.5,0 3.75,0 3.75,1 3.5,1 | plain 3.75,0 4,0 4,1 3.75,1 | plain 4,0 4.25,0 4.25,1 4,1 | plain 4.25,0 4.5,0 4.5,1 4.25,1 | plain 4.5,0 4.75,0 4.75,1 4.5,1 | plain 4.75,0 5,0 5,1 4.75,1 | plain 5,0 5.25,0 5.25,1 5,1 | plain 5.25,0 5.5,0 5.5,1 5.25,1 | plain 5.5,0 5.75,0 5.75,1 5.5,1 | plain 5.75,0 6,0 6,1 5.75,1 | tag 0,3.9 w 20/24 | tag 0,2.2 w 9/24 | tag 0,0.5 w 11/24]]",
          "c": "With pieces of equal size, you can subtract the number of pieces."
+        },
+        {
+         "k": "Put $\\dfrac38 = \\dfrac{9}{24}$ back on: $\\dfrac{11}{24} + \\dfrac{9}{24} = \\dfrac{20}{24}$, which is $\\dfrac56$."
         }
        ],
        "ans": "$\\dfrac{11}{24}$"
@@ -324,22 +560,57 @@ window.UNITS.u1={
        "text": "Evaluate $\\left(\\dfrac{1}{2} + \\dfrac{1}{3}\\right)^2 \\div \\dfrac{5}{9}$. Give a simplified fraction.",
        "sol": [
         {
+         "p": "Work from the inside out: the bracket is one number, that number gets squared, and only then comes the division."
+        },
+        {
          "w": "$\\dfrac{1}{2} + \\dfrac{1}{3} = \\dfrac{3}{6} + \\dfrac{2}{6} = \\dfrac{5}{6}$",
-         "r": "Work inside the brackets first, with the common denominator $6$.",
-         "m": "M1"
+         "r": "Add inside the brackets using sixths.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$\\dfrac12 = \\dfrac36$ and $\\dfrac13 = \\dfrac26$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "w": "$\\left(\\dfrac{5}{6}\\right)^2 \\div \\dfrac{5}{9} = \\dfrac{25}{36} \\times \\dfrac{9}{5}$",
-         "r": "Square the top and the bottom. Then divide by multiplying by the reciprocal.",
-         "m": "M1"
+         "r": "Square the top and the bottom, then flip the divisor and multiply.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a quotient",
+           "$\\left(\\dfrac{a}{b}\\right)^n = \\dfrac{a^n}{b^n}$",
+           "$a = 5$, $b = 6$, $n = 2$"
+          ],
+          [
+           "Dividing fractions",
+           "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+           "$\\dfrac{c}{d} = \\dfrac59$"
+          ]
+         ],
+         "y": "The fraction is used as a factor $n$ times, so the tops multiply together and so do the bottoms.\nDividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
         },
         {
-         "w": "$= \\dfrac{225}{180} = \\dfrac{5}{4}$",
+         "w": "$\\dfrac{225}{180} = \\dfrac{5}{4}$",
          "r": "Multiply, then divide the top and bottom by $45$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying fractions",
+           "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+           "$\\dfrac{25 \\times 9}{36 \\times 5}$"
+          ]
+         ],
+         "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
         },
         {
          "n": "You can cancel before you multiply: $\\frac{25}{5} = 5$ and $\\frac{9}{36} = \\frac{1}{4}$."
+        },
+        {
+         "k": "Multiply the answer by the divisor: $\\dfrac54 \\times \\dfrac59 = \\dfrac{25}{36}$, which is $\\left(\\dfrac56\\right)^2$."
         }
        ],
        "ans": "$\\dfrac{5}{4}$"
@@ -350,14 +621,36 @@ window.UNITS.u1={
        "text": "A student writes $18 \\div 3 \\times 2 = 18 \\div 6 = 3$. Explain the mistake and give the correct value.",
        "sol": [
         {
+         "p": "Find which operation the student did first, then compare that with where the two operations stand on the line."
+        },
+        {
          "w": "The student multiplied $3 \\times 2$ before dividing",
-         "r": "Division and multiplication rank equally, so they are done from left to right.",
-         "m": "R1"
+         "r": "Name the step that broke the order.",
+         "m": "R1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "$\\div$ and $\\times$ rank equally, so go from left to right"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
         },
         {
          "w": "$18 \\div 3 \\times 2 = 6 \\times 2 = 12$",
          "r": "Divide first, because it is further left.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "$18 \\div 3 = 6$ comes before $\\times\\, 2$"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
+        },
+        {
+         "k": "Dividing by $3$ is multiplying by $\\dfrac13$, so the line is $18 \\times \\dfrac13 \\times 2 = 12$, in any order."
         }
        ],
        "ans": "$12$"
@@ -378,50 +671,112 @@ window.UNITS.u1={
        "text": "Evaluate $\\dfrac{\\frac{3}{4} - \\frac{1}{6}}{2 - \\frac{5}{8}}$. Give a simplified fraction.",
        "sol": [
         {
+         "p": "The long bar groups everything above it and everything below it. Either tidy each group first, or remove all the small fractions at once."
+        },
+        {
          "h": "Method 1: Simplify the top and the bottom"
         },
         {
          "w": "$\\dfrac{3}{4} - \\dfrac{1}{6} = \\dfrac{9}{12} - \\dfrac{2}{12} = \\dfrac{7}{12}$",
-         "r": "The long bar groups the top, so work it out by itself.",
-         "m": "M1"
+         "r": "Work out the top by itself.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "twelfths: $k = 3$ for $\\dfrac34$ and $k = 2$ for $\\dfrac16$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "w": "$2 - \\dfrac{5}{8} = \\dfrac{16}{8} - \\dfrac{5}{8} = \\dfrac{11}{8}$",
          "r": "Do the same with the bottom.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$2 = \\dfrac{16}{8}$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "w": "$\\dfrac{7}{12} \\div \\dfrac{11}{8} = \\dfrac{7}{12} \\times \\dfrac{8}{11}$",
-         "r": "The long bar means divide, so multiply by the reciprocal.",
-         "m": "M1"
+         "r": "The long bar means divide.",
+         "m": "M1",
+         "rules": [
+          [
+           "Dividing fractions",
+           "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+           "$\\dfrac{c}{d} = \\dfrac{11}{8}$"
+          ]
+         ],
+         "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
         },
         {
-         "w": "$= \\dfrac{56}{132} = \\dfrac{14}{33}$",
+         "w": "$\\dfrac{56}{132} = \\dfrac{14}{33}$",
          "r": "Multiply, then divide the top and bottom by $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying fractions",
+           "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+           "$\\dfrac{7 \\times 8}{12 \\times 11}$"
+          ]
+         ],
+         "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
         },
         {
          "h": "Method 2: Clear all the small fractions"
         },
         {
          "w": "$\\dfrac{24\\left(\\frac{3}{4} - \\frac{1}{6}\\right)}{24\\left(2 - \\frac{5}{8}\\right)}$",
-         "r": "The lowest common multiple of $4$, $6$ and $8$ is $24$. Multiply the top and the bottom by $24$.",
-         "m": "M1"
+         "r": "Multiply the top and the bottom by $24$, which $4$, $6$ and $8$ all divide into.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$k = 24$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "w": "Top: $18 - 4 = 14$",
          "r": "Multiply each term of the top by $24$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$24 \\times \\dfrac34 = 18$ and $24 \\times \\dfrac16 = 4$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "Bottom: $48 - 15 = 33$",
          "r": "Multiply each term of the bottom by $24$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$24 \\times 2 = 48$ and $24 \\times \\dfrac58 = 15$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$\\dfrac{14}{33}$",
-         "r": "The two numbers have no common factor.",
+         "r": "Put the two results back together. They share no factor.",
          "m": "A1"
+        },
+        {
+         "k": "In decimals the top is about $0.583$ and the bottom is $1.375$. Their quotient, about $0.424$, matches $14 \\div 33$."
         }
        ],
        "ans": "$\\dfrac{14}{33}$"
@@ -432,14 +787,36 @@ window.UNITS.u1={
        "text": "Put one pair of brackets into $4 + 6 \\times 3 - 1^2$ to make its value $29$.",
        "sol": [
         {
+         "p": "Work backwards from $29$. The last term is $1$, so something before it has to make $30$."
+        },
+        {
          "w": "$(4 + 6) \\times 3 - 1^2$",
-         "r": "$29$ is $30 - 1$, so you need $30$ before subtracting $1^2$. Brackets make the addition happen first.",
-         "m": "M1"
+         "r": "Bracket the addition, so that it happens before the multiplication.",
+         "m": "M1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "brackets move the addition to the front of the queue"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
         },
         {
          "w": "$10 \\times 3 - 1 = 30 - 1 = 29$",
-         "r": "Check the value.",
-         "m": "A1"
+         "r": "Work out the new expression.",
+         "m": "A1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "bracket, power, multiply, subtract"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
+        },
+        {
+         "k": "Without the brackets the value is $4 + 18 - 1 = 21$, so the brackets make the difference."
         }
        ],
        "ans": "$(4 + 6) \\times 3 - 1^2$"
@@ -472,16 +849,38 @@ window.UNITS.u1={
      "t": "Simplify $\\sqrt{72}$.",
      "sol": [
       {
+       "p": "$72$ is not a perfect square, but it hides one. The bigger the square you find, the shorter the work."
+      },
+      {
        "w": "$\\sqrt{36 \\times 2}$",
-       "r": "$4$ and $9$ also divide $72$, but $36$ is the largest perfect square that does."
+       "r": "Split $72$ using $36$. Both $4$ and $9$ divide $72$ too, but $36$ is the largest square that does."
       },
       {
        "w": "$\\sqrt{36} \\times \\sqrt{2}$",
-       "r": "Split the root over the multiplication."
+       "r": "Give each factor its own root.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, $a = 36$, $b = 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$6 \\times \\sqrt{2} = 6\\sqrt{2}$",
-       "r": "$\\sqrt{36} = 6$."
+       "r": "Replace $\\sqrt{36}$ by $6$.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$6^2 = 36$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Square the result: $(6\\sqrt2)^2 = 36 \\times 2 = 72$."
       }
      ],
      "ans": "$6\\sqrt{2}$"
@@ -492,12 +891,35 @@ window.UNITS.u1={
      "t": "Simplify $5\\sqrt[3]{-54}$.",
      "sol": [
       {
+       "p": "This is a cube root, so hunt for a perfect cube inside $54$. The negative sign can come out with it."
+      },
+      {
        "w": "$5\\sqrt[3]{-27 \\times 2}$",
-       "r": "$-27 = (-3)^3$, so a cube root of a negative number is fine."
+       "r": "Split off the cube $-27 = (-3)^3$."
       },
       {
        "w": "$5 \\times (-3) \\times \\sqrt[3]{2}$",
+       "r": "Take the cube root of $-27$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 3$, $a = -27$, $b = 2$"
+        ],
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$(-3)^3 = -27$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$.\nA root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "w": "$-15\\sqrt[3]{2}$",
        "r": "Multiply the numbers outside the root."
+      },
+      {
+       "k": "Divide by $5$ and cube what is left: $(-3\\sqrt[3]{2})^3 = -27 \\times 2 = -54$."
       }
      ],
      "ans": "$-15\\sqrt[3]{2}$"
@@ -513,12 +935,38 @@ window.UNITS.u1={
      "t": "Simplify $\\sqrt{75} - \\sqrt{12}$.",
      "sol": [
       {
+       "p": "The numbers under the roots differ, so nothing combines yet. Simplify each root and see whether the same one appears."
+      },
+      {
        "w": "$\\sqrt{25 \\times 3} - \\sqrt{4 \\times 3}$",
-       "r": "Simplify each root on its own."
+       "r": "Find the square factor inside each number."
       },
       {
        "w": "$5\\sqrt{3} - 2\\sqrt{3}$",
-       "r": "Now both are multiples of $\\sqrt{3}$."
+       "r": "Take each square root out.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt{25} = 5$ and $\\sqrt{4} = 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "w": "$5\\sqrt{3} - 2\\sqrt{3} = 3\\sqrt{3}$",
+       "r": "Count how many $\\sqrt3$ are left.",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 5$, $q = -2$, $a = 3$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "In decimals, $8.660 - 3.464 = 5.196$, and $3 \\times 1.732 = 5.196$."
       }
      ],
      "ans": "$3\\sqrt{3}$"
@@ -540,7 +988,8 @@ window.UNITS.u1={
       {
        "t": "$\\sqrt{24 \\times 2}$",
        "fb": "Neither 24 nor 2 is a perfect square, so nothing comes out of the root.",
-       "ok": false
+       "ok": false,
+       "y": "Halved the number without looking for a perfect square."
       },
       {
        "t": "$\\sqrt{16 \\times 3}$",
@@ -550,26 +999,50 @@ window.UNITS.u1={
       {
        "t": "$\\sqrt{6 \\times 8}$",
        "fb": "Neither 6 nor 8 is a perfect square, so nothing comes out of the root.",
-       "ok": false
+       "ok": false,
+       "y": "Chose any pair of factors, although a root can only take out a square."
       },
       {
        "t": "$\\sqrt{4 \\times 12}$",
        "fb": "This works, but 12 still contains a perfect square, so you would have to simplify again.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at the first square factor found, not the largest one."
       }
      ],
      "sol": [
       {
+       "p": "Fewest steps means pulling out the whole square part at once. Which perfect squares divide $48$?"
+      },
+      {
        "w": "$48 = 16 \\times 3$",
-       "r": "Look for the largest perfect square that divides $48$."
+       "r": "Pick the largest square that divides $48$. $4$ also works, but $16$ is bigger."
       },
       {
        "w": "$\\sqrt{48} = \\sqrt{16} \\times \\sqrt{3} = 4\\sqrt{3}$",
-       "r": "Split the root, then use $\\sqrt{16} = 4$."
+       "r": "Split the root and take $\\sqrt{16}$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, $a = 16$, $b = 3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$\\sqrt{4 \\times 12} = 2\\sqrt{12} = 2 \\times 2\\sqrt{3}$",
-       "r": "Compare: a smaller square works too, but it needs a second step."
+       "r": "Compare: a smaller square needs a second step.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "first $48 = 4 \\times 12$, then $12 = 4 \\times 3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "Since $1.732 \\times 4 = 6.928$ and $6.928^2 \\approx 48.0$, the simplified form has the right size."
       }
      ],
      "marks": 1
@@ -588,31 +1061,48 @@ window.UNITS.u1={
       {
        "t": "$\\sqrt{4} + \\sqrt{25} = \\sqrt{4 \\times 25}$",
        "fb": "The left side is 7 and the right side is 10.",
-       "ok": false
+       "ok": false,
+       "y": "Turned a sum of two roots into a single root of a product."
       },
       {
        "t": "$\\sqrt{25 - 4} = \\sqrt{25} - \\sqrt{4}$",
        "fb": "The right side is 3, but $\\sqrt{21}$ is more than 4. Roots do not split over subtraction.",
-       "ok": false
+       "ok": false,
+       "y": "Split a root over subtraction, which only looks like the product case."
       },
       {
        "t": "$\\sqrt{4 + 25} = \\sqrt{4} + \\sqrt{25}$",
        "fb": "The right side is 7, but $\\sqrt{29}$ is less than 6. Roots do not split over addition.",
-       "ok": false
+       "ok": false,
+       "y": "Split a root over addition as if it were multiplication."
       }
      ],
      "sol": [
       {
+       "p": "Every statement can be tested with numbers, because most of these roots are whole. Work out each side on its own."
+      },
+      {
        "w": "$\\sqrt{4 \\times 25} = \\sqrt{100} = 10$",
-       "r": "Work out the left side."
+       "r": "Work out the left side of the first statement."
       },
       {
        "w": "$\\sqrt{4} \\times \\sqrt{25} = 2 \\times 5 = 10$",
-       "r": "Work out the right side. The two sides are equal."
+       "r": "Work out its right side. The two sides agree.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, $a = 4$, $b = 25$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$\\sqrt{9 + 16} = 5$, but $\\sqrt{9} + \\sqrt{16} = 7$",
        "r": "Compare: a root does not split over addition."
+      },
+      {
+       "k": "A second pair behaves the same way: $\\sqrt{9 \\times 16} = 12$ and $\\sqrt9 \\times \\sqrt{16} = 12$."
       }
      ],
      "marks": 1
@@ -626,7 +1116,8 @@ window.UNITS.u1={
       {
        "t": "$4 + \\sqrt{2}$",
        "fb": "4 is not a multiple of $\\sqrt{2}$ that you can combine, just as $4 + x$ is not $4x$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a whole number and a root as the same kind of term."
       },
       {
        "t": "$\\sqrt{8} + \\sqrt{2}$",
@@ -636,22 +1127,46 @@ window.UNITS.u1={
       {
        "t": "$\\sqrt{5} + \\sqrt{2}$",
        "fb": "Both are already in simplest form and the numbers inside are different.",
-       "ok": false
+       "ok": false,
+       "y": "Thought any two square roots combine, whatever is inside them."
       },
       {
        "t": "$\\sqrt{3} + \\sqrt[3]{3}$",
        "fb": "One is a square root and the other is a cube root, so they are not like terms.",
-       "ok": false
+       "ok": false,
+       "y": "Matched the numbers under the roots and ignored that the two kinds of root differ."
       }
      ],
      "sol": [
       {
-       "w": "$\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$",
-       "r": "Simplify first. Then compare the numbers under the roots."
+       "p": "Only like roots combine. Two roots can look different and still be alike, so simplify every term before judging."
       },
       {
-       "w": "$2\\sqrt{2} + \\sqrt{2} = (2 + 1)\\sqrt{2} = 3\\sqrt{2}$",
-       "r": "Both terms are multiples of $\\sqrt{2}$, so they are like terms."
+       "w": "$\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$",
+       "r": "Simplify $\\sqrt8$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$a = 4$, $b = 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "w": "$2\\sqrt{2} + \\sqrt{2} = 3\\sqrt{2}$",
+       "r": "Count the copies of $\\sqrt2$.",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 2$, $q = 1$, $a = 2$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "Decimals agree: $2.828 + 1.414 = 4.242$, and $3 \\times 1.414 = 4.242$."
       }
      ],
      "marks": 1
@@ -665,17 +1180,20 @@ window.UNITS.u1={
       {
        "t": "It is between 6 and 7",
        "fb": "$7^2 = 49$, which is already less than 60, so the root is more than 7.",
-       "ok": false
+       "ok": false,
+       "y": "Picked two whole numbers without checking that $60$ lies between their squares."
       },
       {
        "t": "It equals $15\\sqrt{4}$",
        "fb": "The perfect square comes out as its root and the other factor stays in: $\\sqrt{4 \\times 15} = 2\\sqrt{15}$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved the square factor outside without taking its root."
       },
       {
        "t": "It is exactly 30",
        "fb": "That is half of 60. A square root asks which number times itself makes 60.",
-       "ok": false
+       "ok": false,
+       "y": "Halved the number instead of asking what number squares to it."
       },
       {
        "t": "It is between 7 and 8",
@@ -685,20 +1203,34 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "No calculator, so trap $60$ between two perfect squares that you know."
+      },
+      {
+       "w": "$7^2 = 49$ and $8^2 = 64$",
+       "r": "Find the squares just below and just above $60$."
+      },
+      {
+       "w": "$49 < 60 < 64$",
+       "r": "Put the three numbers in order."
+      },
+      {
+       "w": "$7 < \\sqrt{60} < 8$",
+       "r": "Take the square root of each part.",
+       "rules": [
+        [
+         "Roots keep order",
+         "if $0 \\le a < b$, then $\\sqrt{a} < \\sqrt{b}$",
+         "$49 < 60 < 64$"
+        ]
+       ],
+       "y": "A square with more area has a longer side."
+      },
+      {
        "f": "[[nl 6 9 0.5 | {7.746}]]",
        "c": "√60 is about 7.75."
       },
       {
-       "w": "$7^2 = 49$ and $8^2 = 64$",
-       "r": "Find the perfect squares on each side of $60$."
-      },
-      {
-       "w": "$49 < 60 < 64$",
-       "r": "Put them in order."
-      },
-      {
-       "w": "$7 < \\sqrt{60} < 8$",
-       "r": "Take the square root of each part."
+       "k": "Square a value in the gap: $7.75^2 \\approx 60.1$, so $\\sqrt{60}$ is just under $7.75$."
       }
      ],
      "marks": 1
@@ -716,14 +1248,28 @@ window.UNITS.u1={
        "text": "$\\sqrt{45}$",
        "sol": [
         {
+         "p": "$45$ ends in $5$, so it splits easily. Is one of its factors a perfect square?"
+        },
+        {
          "w": "$\\sqrt{45} = \\sqrt{9 \\times 5}$",
-         "r": "$9$ is the largest perfect square that divides $45$.",
+         "r": "Split off $9$, the largest square that divides $45$.",
          "m": "M1"
         },
         {
-         "w": "$= \\sqrt{9} \\times \\sqrt{5} = 3\\sqrt{5}$",
-         "r": "Use $\\sqrt{ab} = \\sqrt{a} \\times \\sqrt{b}$.",
-         "m": "A1"
+         "w": "$\\sqrt{9} \\times \\sqrt{5} = 3\\sqrt{5}$",
+         "r": "Take the square root of $9$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 9$, $b = 5$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "Squaring $3\\sqrt5$ gives $9 \\times 5$, which is $45$ again."
         }
        ],
        "ans": "$3\\sqrt{5}$"
@@ -734,14 +1280,28 @@ window.UNITS.u1={
        "text": "$\\sqrt[3]{40}$",
        "sol": [
         {
+         "p": "The index is $3$, so squares are no help here. Look for a cube, such as $8$ or $27$, inside $40$."
+        },
+        {
          "w": "$\\sqrt[3]{40} = \\sqrt[3]{8 \\times 5}$",
-         "r": "For a cube root, look for a perfect cube. $8 = 2^3$ divides $40$.",
+         "r": "Split off the cube $8 = 2^3$.",
          "m": "M1"
         },
         {
-         "w": "$= \\sqrt[3]{8} \\times \\sqrt[3]{5} = 2\\sqrt[3]{5}$",
-         "r": "Use $\\sqrt[3]{ab} = \\sqrt[3]{a} \\times \\sqrt[3]{b}$.",
-         "m": "A1"
+         "w": "$\\sqrt[3]{8} \\times \\sqrt[3]{5} = 2\\sqrt[3]{5}$",
+         "r": "Take the cube root of $8$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 3$, $a = 8$, $b = 5$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "Cubing gives $2^3 \\times 5 = 40$, the number we began with."
         }
        ],
        "ans": "$2\\sqrt[3]{5}$"
@@ -762,19 +1322,41 @@ window.UNITS.u1={
        "text": "Simplify $\\sqrt{18} + \\sqrt{50} - \\sqrt{8}$.",
        "sol": [
         {
+         "p": "Three different numbers sit under the roots. Adding is only possible if they all reduce to one shared root."
+        },
+        {
          "w": "$\\sqrt{9 \\times 2} + \\sqrt{25 \\times 2} - \\sqrt{4 \\times 2}$",
-         "r": "Take a perfect square out of each root.",
+         "r": "Find the square factor in each number.",
          "m": "M1"
         },
         {
-         "w": "$= 3\\sqrt{2} + 5\\sqrt{2} - 2\\sqrt{2}$",
-         "r": "Use $\\sqrt{9} = 3$, $\\sqrt{25} = 5$ and $\\sqrt{4} = 2$.",
-         "m": "A1"
+         "w": "$3\\sqrt{2} + 5\\sqrt{2} - 2\\sqrt{2}$",
+         "r": "Take each square root out.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$\\sqrt9 = 3$, $\\sqrt{25} = 5$ and $\\sqrt4 = 2$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
-         "w": "$= (3 + 5 - 2)\\sqrt{2} = 6\\sqrt{2}$",
-         "r": "All three are multiples of $\\sqrt{2}$, so combine them.",
-         "m": "A1"
+         "w": "$(3 + 5 - 2)\\sqrt{2} = 6\\sqrt{2}$",
+         "r": "All three now count $\\sqrt2$, so combine them.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "the counts are $3$, $5$ and $-2$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "k": "Estimate term by term: $4.24 + 7.07 - 2.83 = 8.48$, and $6 \\times 1.414 \\approx 8.48$."
         }
        ],
        "ans": "$6\\sqrt{2}$"
@@ -785,30 +1367,68 @@ window.UNITS.u1={
        "text": "Simplify $2\\sqrt{3} \\times 5\\sqrt{6}$.",
        "sol": [
         {
+         "p": "In a product, the outside numbers multiply together and so do the roots. Then look for a square left under the root."
+        },
+        {
          "h": "Method 1: Multiply, then simplify"
         },
         {
          "w": "$2 \\times 5 \\times \\sqrt{3 \\times 6} = 10\\sqrt{18}$",
          "r": "Multiply the numbers outside, then the numbers inside.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "used backwards: $\\sqrt3 \\cdot \\sqrt6 = \\sqrt{18}$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
-         "w": "$= 10 \\times \\sqrt{9 \\times 2} = 10 \\times 3\\sqrt{2} = 30\\sqrt{2}$",
-         "r": "Take out the perfect square $9$.",
-         "m": "A1"
+         "w": "$10 \\times \\sqrt{9 \\times 2} = 10 \\times 3\\sqrt{2} = 30\\sqrt{2}$",
+         "r": "Take out the square factor $9$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 9$, $b = 2$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "h": "Method 2: Split the root first"
         },
         {
          "w": "$5\\sqrt{6} = 5\\sqrt{3} \\times \\sqrt{2}$, so $2\\sqrt{3} \\times 5\\sqrt{3} \\times \\sqrt{2}$",
-         "r": "Write $\\sqrt{6}$ as $\\sqrt{3} \\times \\sqrt{2}$.",
-         "m": "M1"
+         "r": "Break $\\sqrt6$ apart so that a second $\\sqrt3$ appears.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$6 = 3 \\times 2$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
-         "w": "$= 10 \\times 3 \\times \\sqrt{2} = 30\\sqrt{2}$",
-         "r": "Use $\\sqrt{3} \\times \\sqrt{3} = 3$.",
-         "m": "A1"
+         "w": "$10 \\times 3 \\times \\sqrt{2} = 30\\sqrt{2}$",
+         "r": "Pair up the two roots of $3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$\\sqrt3 \\times \\sqrt3 = 3$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "Square both ends: $4 \\times 3 \\times 25 \\times 6 = 1800$, and $900 \\times 2 = 1800$."
         }
        ],
        "ans": "$30\\sqrt{2}$"
@@ -829,19 +1449,49 @@ window.UNITS.u1={
        "text": "Find the exact difference between their side lengths.",
        "sol": [
         {
-         "w": "$A = s^2$, so $s = \\sqrt{A}$: the sides are $\\sqrt{98}$ and $\\sqrt{32}$",
-         "r": "Write the formula for the area of a square, then solve it for the side.",
-         "m": "M1"
+         "p": "The areas are given, but the question asks about sides. Go back from each area to its side before comparing."
+        },
+        {
+         "w": "$\\text{side} = \\sqrt{\\text{area}}$, so the sides are $\\sqrt{98}$ cm and $\\sqrt{32}$ cm",
+         "r": "Undo the square in the area formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square",
+           "$P = 4s$ and $A = s^2$",
+           "$A$ is the area and $s$ the side: $A = 98$, then $A = 32$"
+          ]
+         ],
+         "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
         },
         {
          "w": "$\\sqrt{49 \\times 2} = 7\\sqrt{2}$ and $\\sqrt{16 \\times 2} = 4\\sqrt{2}$",
-         "r": "Take the largest perfect square out of each root.",
-         "m": "A1"
+         "r": "Simplify each side length.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "the square factors are $49$ and $16$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$7\\sqrt{2} - 4\\sqrt{2} = 3\\sqrt{2}$ cm",
-         "r": "Subtract the like terms.",
-         "m": "A1"
+         "r": "Subtract the shorter side from the longer one.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 7$, $q = -4$, $a = 2$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "k": "Decimals give $9.90 - 5.66 = 4.24$ cm, and $3 \\times 1.414 = 4.24$."
         }
        ],
        "ans": "$3\\sqrt{2}$ cm"
@@ -852,14 +1502,41 @@ window.UNITS.u1={
        "text": "A third square has a side equal to the sum of the first two sides. Find its exact area.",
        "sol": [
         {
-         "w": "$s = 7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$ cm",
-         "r": "Add the sides. Do not add the areas.",
-         "m": "M1"
+         "p": "It is the sides that are added, not the areas. Build the new side first, then square it."
         },
         {
-         "w": "$A = s^2 = (11\\sqrt{2})^2 = 11^2 \\times (\\sqrt{2})^2 = 121 \\times 2 = 242$ cm²",
-         "r": "Square both parts, with $(\\sqrt{2})^2 = 2$.",
-         "m": "A1"
+         "w": "$\\text{side} = 7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$ cm",
+         "r": "Add the two side lengths.",
+         "m": "M1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 7$, $q = 4$, $a = 2$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "w": "$\\text{area} = (11\\sqrt{2})^2 = 11^2 \\times (\\sqrt{2})^2 = 121 \\times 2 = 242$ cm²",
+         "r": "Square the number and the root separately.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square",
+           "$P = 4s$ and $A = s^2$",
+           "the side is $11\\sqrt2$"
+          ],
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$a = 11$, $b = \\sqrt2$, $n = 2$"
+          ]
+         ],
+         "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares.\n$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+        },
+        {
+         "k": "The big square holds both old squares, $98 + 32$, and two rectangles of $7\\sqrt2$ by $4\\sqrt2$, which is $56$ each. The total is $242$."
         }
        ],
        "ans": "$242$ cm²"
@@ -897,12 +1574,46 @@ window.UNITS.u1={
      "t": "Work out $(6 \\times 10^5)(4 \\times 10^{-2})$ in scientific notation.",
      "sol": [
       {
+       "p": "Multiplying can be done in any order, so pair the front numbers with each other and the powers of ten with each other."
+      },
+      {
        "w": "$24 \\times 10^{3}$",
-       "r": "$6 \\times 4 = 24$ and $5 + (-2) = 3$."
+       "r": "Multiply $6$ by $4$, and add the exponents $5$ and $-2$.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = 10$, $m = 5$, $n = -2$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$2.4 \\times 10^1 \\times 10^3$",
-       "r": "24 is not less than 10, so rewrite it."
+       "r": "$24$ is not less than $10$, so write it as $2.4 \\times 10$.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "the front number must be at least $1$ and less than $10$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "w": "$2.4 \\times 10^4$",
+       "r": "Combine the two powers of ten.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$m = 1$, $n = 3$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "In ordinary numbers, $600{,}000 \\times 0.04 = 24{,}000$."
       }
      ],
      "ans": "$2.4 \\times 10^4$"
@@ -913,12 +1624,38 @@ window.UNITS.u1={
      "t": "Work out $3.2 \\times 10^5 + 4 \\times 10^4$ in scientific notation.",
      "sol": [
       {
+       "p": "The two powers of ten differ, so the front numbers count different units. Match the units before adding."
+      },
+      {
        "w": "$3.2 \\times 10^5 + 0.4 \\times 10^5$",
-       "r": "Rewrite the smaller number with $10^5$."
+       "r": "Rewrite the smaller number with $10^5$. Its front number becomes ten times smaller.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$4 \\times 10^4 = 0.4 \\times 10^5$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
       },
       {
        "w": "$(3.2 + 0.4) \\times 10^5$",
-       "r": "Now add the front numbers."
+       "r": "Take out the shared power of ten.",
+       "rules": [
+        [
+         "Combining like powers of ten",
+         "$p \\times 10^n + q \\times 10^n = (p + q) \\times 10^n$",
+         "$p = 3.2$, $q = 0.4$, $n = 5$"
+        ]
+       ],
+       "y": "Both amounts count the same unit, $10^n$, so only the counts in front are added."
+      },
+      {
+       "w": "$3.6 \\times 10^5$",
+       "r": "Add the front numbers."
+      },
+      {
+       "k": "Written out in full, $320{,}000 + 40{,}000 = 360{,}000$."
       }
      ],
      "ans": "$3.6 \\times 10^5$"
@@ -934,12 +1671,38 @@ window.UNITS.u1={
      "t": "Round $0.040268$ to 3 significant figures.",
      "sol": [
       {
-       "w": "$0.0\\mathbf{402}68$",
-       "r": "Start at the 4. The three figures are 4, 0 and 2."
+       "p": "Zeros at the front only place the decimal point. Find the first digit that is not zero and count three from there."
       },
       {
-       "w": "The next digit is 6, so the 2 becomes 3.",
-       "r": "Round up because $6 \\ge 5$."
+       "w": "$0.0\\mathbf{402}68$",
+       "r": "Mark the three figures: $4$, $0$ and $2$.",
+       "rules": [
+        [
+         "Significant figures",
+         "count from the first digit that is not zero; round up when the next digit is $5$ or more",
+         "counting starts at the $4$"
+        ]
+       ],
+       "y": "Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value."
+      },
+      {
+       "w": "The next digit is $6$, so the $2$ becomes $3$.",
+       "r": "Look at the digit just after the third figure.",
+       "rules": [
+        [
+         "Significant figures",
+         "count from the first digit that is not zero; round up when the next digit is $5$ or more",
+         "$6$ is $5$ or more, so round up"
+        ]
+       ],
+       "y": "Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value."
+      },
+      {
+       "w": "$0.040268 \\approx 0.0403$",
+       "r": "Write the rounded number."
+      },
+      {
+       "k": "The number lies between $0.0402$ and $0.0403$, and it is nearer to the second one."
       }
      ],
      "ans": "$0.0403$"
@@ -966,27 +1729,44 @@ window.UNITS.u1={
       {
        "t": "$70.3 \\times 10^{-6}$",
        "fb": "The value is fine, but 70.3 is not less than 10.",
-       "ok": false
+       "ok": false,
+       "y": "Saw that the value is right but did not test the size of the front number."
       },
       {
        "t": "$7.03 \\times 5^{10}$",
        "fb": "Scientific notation always uses powers of 10.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted any number times a power, without checking that the base is $10$."
       },
       {
        "t": "$0.703 \\times 10^{-4}$",
        "fb": "The value is fine, but 0.703 is less than 1.",
-       "ok": false
+       "ok": false,
+       "y": "Let the front number drop below $1$."
       }
      ],
      "sol": [
       {
+       "p": "This form has two conditions to pass: one on the front number, and one on the base and exponent."
+      },
+      {
        "w": "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
-       "r": "Write the definition."
+       "r": "State the form that is required.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         ""
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
       },
       {
        "w": "$1 \\le 7.03 < 10$ and $-5$ is an integer",
-       "r": "Check both conditions. A negative power is allowed."
+       "r": "Test both conditions. A negative exponent is allowed."
+      },
+      {
+       "k": "Written out, the number is $0.0000703$. Moving its point $5$ places gives $7.03$ again."
       }
      ],
      "marks": 1
@@ -1000,7 +1780,8 @@ window.UNITS.u1={
       {
        "t": "Multiply 5 and 3 to get 15",
        "fb": "The question asks for a sum, not a product.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the front numbers, although the question is a sum."
       },
       {
        "t": "Rewrite $3 \\times 10^6$ as $0.3 \\times 10^7$",
@@ -1010,26 +1791,50 @@ window.UNITS.u1={
       {
        "t": "Add 5 and 3 to get 8",
        "fb": "The 5 and the 3 count different powers of 10, so they can't be added yet.",
-       "ok": false
+       "ok": false,
+       "y": "Added front numbers that count different sizes of unit."
       },
       {
        "t": "Add the exponents to get $10^{13}$",
        "fb": "Adding exponents is for multiplying numbers, not for adding them.",
-       "ok": false
+       "ok": false,
+       "y": "Borrowed the exponent rule for multiplying and used it on a sum."
       }
      ],
      "sol": [
       {
+       "p": "The operation is addition, and the two powers of ten differ. What must match before front numbers can be added?"
+      },
+      {
        "w": "$3 \\times 10^6 = 0.3 \\times 10^7$",
-       "r": "Adding needs the same power of $10$. The power goes up by $1$, so the front number is divided by $10$."
+       "r": "Raise the power by $1$, and divide the front number by $10$ to keep the value.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$3 = 0.3 \\times 10$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
       },
       {
        "w": "$5 \\times 10^7 + 0.3 \\times 10^7 = (5 + 0.3) \\times 10^7$",
-       "r": "Take out the common factor $10^7$."
+       "r": "Take out the common factor $10^7$.",
+       "rules": [
+        [
+         "Combining like powers of ten",
+         "$p \\times 10^n + q \\times 10^n = (p + q) \\times 10^n$",
+         "$p = 5$, $q = 0.3$, $n = 7$"
+        ]
+       ],
+       "y": "Both amounts count the same unit, $10^n$, so only the counts in front are added."
       },
       {
-       "w": "$= 5.3 \\times 10^7$",
+       "w": "$5.3 \\times 10^7$",
        "r": "Add the front numbers."
+      },
+      {
+       "k": "In full, $50{,}000{,}000 + 3{,}000{,}000 = 53{,}000{,}000$."
       }
      ],
      "marks": 1
@@ -1048,27 +1853,44 @@ window.UNITS.u1={
       {
        "t": "2",
        "fb": "The final zero counts. It says that the number was measured to that place.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the final zero, which records how precisely the number was measured."
       },
       {
        "t": "5",
        "fb": "Zeros at the front only show the size of the number, so they don't count.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the two zeros straight after the point, which only place the point."
       },
       {
        "t": "6",
        "fb": "Start counting at the first digit that is not zero.",
-       "ok": false
+       "ok": false,
+       "y": "Counted every digit written, including all the leading zeros."
       }
      ],
      "sol": [
       {
+       "p": "A zero can be a placeholder or a measured digit. Sort the zeros by whether they come before or after the first nonzero digit."
+      },
+      {
        "w": "$0.00\\mathbf{460}$",
-       "r": "Start counting at the first digit that is not zero, which is $4$."
+       "r": "Start counting at $4$, the first digit that is not zero.",
+       "rules": [
+        [
+         "Significant figures",
+         "count from the first digit that is not zero; round up when the next digit is $5$ or more",
+         "the three zeros in front are not counted"
+        ]
+       ],
+       "y": "Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value."
       },
       {
        "w": "$4$, $6$, $0$: three figures",
-       "r": "The zeros at the front only show the size. The final zero counts, because it is after the decimal point."
+       "r": "Keep the final zero. It is after the decimal point, so it was written on purpose."
+      },
+      {
+       "k": "In scientific notation it is $4.60 \\times 10^{-3}$, and the front number shows three digits."
       }
      ],
      "marks": 1
@@ -1082,17 +1904,20 @@ window.UNITS.u1={
       {
        "t": "The second is larger, because $5 > 3$",
        "fb": "The exponents are negative. A more negative exponent means a smaller number.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the minus signs on the exponents."
       },
       {
        "t": "The second is larger, because $9 > 4$",
        "fb": "Compare the powers of 10 first. The front numbers only matter when the powers match.",
-       "ok": false
+       "ok": false,
+       "y": "Compared the front numbers first, which only decides when the powers match."
       },
       {
        "t": "Both are negative numbers",
        "fb": "A negative exponent makes a small positive number, not a negative one.",
-       "ok": false
+       "ok": false,
+       "y": "Read a negative exponent as making the whole number negative."
       },
       {
        "t": "The first is larger, because $-3 > -5$",
@@ -1102,16 +1927,38 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "The power of ten sets the size of each number, so compare the exponents before the front numbers."
+      },
+      {
        "w": "$4 \\times 10^{-3} = 0.004$",
-       "r": "Move the decimal point $3$ places to the left."
+       "r": "Move the decimal point $3$ places to the left.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 10$, $n = 3$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$9 \\times 10^{-5} = 0.00009$",
-       "r": "Move it $5$ places to the left."
+       "r": "Move it $5$ places to the left.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 10$, $n = 5$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$0.004 > 0.00009$",
-       "r": "The power decides the size, and $-3 > -5$."
+       "r": "Compare them. $-3$ is greater than $-5$."
+      },
+      {
+       "k": "Divide the first by the second: $\\dfrac{4 \\times 10^{-3}}{9 \\times 10^{-5}} = \\dfrac{400}{9}$, about $44$. A quotient above $1$ means the first is larger."
       }
      ],
      "marks": 1
@@ -1129,9 +1976,23 @@ window.UNITS.u1={
        "text": "Write $0.0000609$ in scientific notation.",
        "sol": [
         {
+         "p": "The number is tiny, so expect a negative exponent. Count the places from the point to just after the first nonzero digit."
+        },
+        {
          "w": "$0.0000609 = 6.09 \\times 10^{-5}$",
-         "r": "Move the decimal point $5$ places to the right to get $6.09$, which is between $1$ and $10$. The number is small, so the power is negative.",
-         "m": "A1"
+         "r": "Move the point $5$ places right, to reach a number between $1$ and $10$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$a = 6.09$, $n = -5$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "Undo it: moving the point of $6.09$ five places left gives $0.0000609$ again."
         }
        ],
        "ans": "$6.09 \\times 10^{-5}$"
@@ -1142,9 +2003,23 @@ window.UNITS.u1={
        "text": "Write $3.8 \\times 10^4$ as an ordinary number.",
        "sol": [
         {
+         "p": "A positive exponent means a large number: each factor of $10$ pushes the point one place to the right."
+        },
+        {
          "w": "$3.8 \\times 10^4 = 3.8 \\times 10{,}000 = 38{,}000$",
          "r": "Move the decimal point $4$ places to the right.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$n = 4$, so four places"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "The first digit of $38{,}000$ sits in the ten-thousands place, which matches $10^4$."
         }
        ],
        "ans": "$38{,}000$"
@@ -1155,9 +2030,23 @@ window.UNITS.u1={
        "text": "Round $27{,}486$ to 3 significant figures.",
        "sol": [
         {
+         "p": "Three figures keep the $2$, the $7$ and the $4$. The digit after them decides, and zeros must hold the other places."
+        },
+        {
          "w": "$\\mathbf{274}86 \\to 27{,}500$",
-         "r": "The third figure is $4$ and the next digit is $8$, so round up. Fill the last two places with zeros.",
-         "m": "A1"
+         "r": "Round the third figure and fill the last two places with zeros.",
+         "m": "A1",
+         "rules": [
+          [
+           "Significant figures",
+           "count from the first digit that is not zero; round up when the next digit is $5$ or more",
+           "the next digit is $8$, so the $4$ goes up to $5$"
+          ]
+         ],
+         "y": "Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value."
+        },
+        {
+         "k": "The number is only $14$ away from $27{,}500$, but $86$ away from $27{,}400$."
         }
        ],
        "ans": "$27{,}500$"
@@ -1178,14 +2067,41 @@ window.UNITS.u1={
        "text": "$\\dfrac{3 \\times 10^8}{6 \\times 10^{3}}$",
        "sol": [
         {
-         "w": "$\\dfrac{3}{6} \\times 10^{8 - 3} = 0.5 \\times 10^5$",
-         "r": "Divide the front numbers and subtract the exponents.",
-         "m": "M1"
+         "p": "Split the division into front numbers and powers of ten, then repair the form if the front number falls outside $1$ to $10$."
         },
         {
-         "w": "$= 5 \\times 10^{-1} \\times 10^5 = 5 \\times 10^4$",
+         "w": "$\\dfrac{3}{6} \\times 10^{8 - 3} = 0.5 \\times 10^5$",
+         "r": "Divide the front numbers and subtract the exponents.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$a = 10$, $m = 8$, $n = 3$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+        },
+        {
+         "w": "$5 \\times 10^{-1} \\times 10^5 = 5 \\times 10^4$",
          "r": "$0.5$ is less than $1$, so write it as $5 \\times 10^{-1}$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "the front number must be from $1$ up to $10$"
+          ],
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$m = -1$, $n = 5$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved.\n$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+        },
+        {
+         "k": "Multiply back: $(5 \\times 10^4)(6 \\times 10^3) = 30 \\times 10^7$, which is $3 \\times 10^8$."
         }
        ],
        "ans": "$5 \\times 10^4$"
@@ -1196,14 +2112,36 @@ window.UNITS.u1={
        "text": "$6.1 \\times 10^{-3} - 5 \\times 10^{-4}$",
        "sol": [
         {
+         "p": "Subtraction needs a shared power of ten, exactly as addition does. Convert the smaller term."
+        },
+        {
          "w": "$5 \\times 10^{-4} = 0.5 \\times 10^{-3}$",
-         "r": "Write both numbers with the same power of $10$.",
-         "m": "M1"
+         "r": "Write both numbers with $10^{-3}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$5 = 0.5 \\times 10$, and $10 \\times 10^{-4} = 10^{-3}$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
         },
         {
          "w": "$6.1 \\times 10^{-3} - 0.5 \\times 10^{-3} = (6.1 - 0.5) \\times 10^{-3} = 5.6 \\times 10^{-3}$",
          "r": "Subtract the front numbers.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Combining like powers of ten",
+           "$p \\times 10^n + q \\times 10^n = (p + q) \\times 10^n$",
+           "$p = 6.1$, $q = -0.5$, $n = -3$"
+          ]
+         ],
+         "y": "Both amounts count the same unit, $10^n$, so only the counts in front are added."
+        },
+        {
+         "k": "As decimals, $0.0061 - 0.0005 = 0.0056$."
         }
        ],
        "ans": "$5.6 \\times 10^{-3}$"
@@ -1224,14 +2162,36 @@ window.UNITS.u1={
        "text": "Find the thickness of one sheet in centimeters. Give your answer in scientific notation.",
        "sol": [
         {
-         "w": "$\\dfrac{5.2}{500} = \\dfrac{5.2}{5 \\times 10^2}$",
-         "r": "Divide the thickness of the stack by the number of sheets.",
-         "m": "M1"
+         "p": "The thickness of the stack is shared equally by all the sheets, so one sheet comes from a division."
         },
         {
-         "w": "$= 1.04 \\times 10^{-2}$ cm",
-         "r": "Divide $5.2$ by $5$. Dividing by $10^2$ gives $10^{-2}$.",
-         "m": "A1"
+         "w": "$\\dfrac{5.2}{500} = \\dfrac{5.2}{5 \\times 10^2}$",
+         "r": "Divide the thickness of the stack by the number of sheets.",
+         "m": "M1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$500 = 5 \\times 10^2$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "w": "$1.04 \\times 10^{-2}$ cm",
+         "r": "Divide $5.2$ by $5$, and bring the $10^2$ to the top.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$\\dfrac{1}{10^2} = 10^{-2}$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "k": "Stacking $500$ sheets of $0.0104$ cm gives $500 \\times 0.0104 = 5.2$ cm."
         }
        ],
        "ans": "$1.04 \\times 10^{-2}$ cm"
@@ -1242,19 +2202,46 @@ window.UNITS.u1={
        "text": "A school uses $2.5 \\times 10^6$ sheets in a year. Find the height of a stack of all of them, in **meters**.",
        "sol": [
         {
+         "p": "Multiply the number of sheets by the thickness of one. The product comes out in centimeters, so convert at the end."
+        },
+        {
          "w": "$(2.5 \\times 10^6)(1.04 \\times 10^{-2})$",
          "r": "Multiply the number of sheets by the thickness of one sheet.",
          "m": "M1"
         },
         {
-         "w": "$= (2.5 \\times 1.04) \\times 10^{6 + (-2)} = 2.6 \\times 10^4$ cm",
+         "w": "$(2.5 \\times 1.04) \\times 10^{6 + (-2)} = 2.6 \\times 10^4$ cm",
          "r": "Multiply the front numbers and add the exponents.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$a = 10$, $m = 6$, $n = -2$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$\\dfrac{2.6 \\times 10^4}{10^2} = 2.6 \\times 10^2$ m, which is $260$ m",
-         "r": "$1$ m $= 100$ cm $= 10^2$ cm, so divide by $10^2$.",
-         "m": "A1"
+         "r": "Change centimeters to meters.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$\\dfrac{1 \\text{ m}}{100 \\text{ cm}} = 1$, and $100 = 10^2$"
+          ],
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$m = 4$, $n = 2$"
+          ]
+         ],
+         "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$.\nDividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+        },
+        {
+         "k": "The sheets make $5000$ stacks of $500$, and $5000 \\times 5.2$ cm is $26{,}000$ cm, or $260$ m."
         }
        ],
        "ans": "$2.6 \\times 10^2$ m, which is $260$ m"
@@ -1287,8 +2274,19 @@ window.UNITS.u1={
      "t": "Solve $5(x - 2) = 2x + 11$.",
      "sol": [
       {
+       "p": "$x$ appears on both sides and one side is bracketed. Open the bracket first, then gather the $x$-terms on one side."
+      },
+      {
        "w": "$5x - 10 = 2x + 11$",
-       "r": "Expand. The 5 multiplies both terms."
+       "r": "Expand the left side.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 5$, $b = x$, $c = 2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$3x - 10 = 11$",
@@ -1296,19 +2294,18 @@ window.UNITS.u1={
       },
       {
        "w": "$3x = 21$",
-       "r": "Add 10 to both sides."
+       "r": "Add $10$ to both sides."
       },
       {
        "w": "$x = 7$",
-       "r": "Divide by 3."
-      },
-      {
-       "w": "Left: $5(7-2) = 25$. Right: $2(7) + 11 = 25$.",
-       "r": "Check in the original equation."
+       "r": "Divide both sides by $3$."
       },
       {
        "f": "[[plot -2 10 -20 40 | grid | line 5,-10 | dash 2,11 | pt 7,25 se (7, 25) | tag 1.5,14 n y = 2x + 11 | tag 4,10 se y = 5(x − 2)]]",
        "c": "The two sides are equal where the lines cross, at $x = 7$."
+      },
+      {
+       "k": "Put $7$ into each side of the original: $5(7 - 2) = 25$ and $2(7) + 11 = 25$."
       }
      ],
      "ans": "$x = 7$"
@@ -1329,16 +2326,38 @@ window.UNITS.u1={
      "t": "Solve $2(3x + 1) = 6x - 5$.",
      "sol": [
       {
+       "p": "Expand first and compare the two sides. If the $x$-terms match they will cancel, and the numbers left will decide."
+      },
+      {
        "w": "$6x + 2 = 6x - 5$",
-       "r": "Expand the brackets. The number in front multiplies every term."
+       "r": "Expand the left side.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 2$, $b = 3x$, $c = 1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$2 = -5$",
-       "r": "Subtract $6x$ from both sides. This is never true."
+       "r": "Subtract $6x$ from both sides.",
+       "rules": [
+        [
+         "Variable cancels out",
+         "a true statement left: every real number is a solution; a false one: no solution",
+         "$2 = -5$ is false, so there is no solution"
+        ]
+       ],
+       "y": "With the variable gone, no choice of it can change whether the statement is true."
       },
       {
        "f": "[[plot -4 4 -10 10 | grid | line 6,2 | dash 6,-5]]",
        "c": "Both sides have slope $6$, so the lines are parallel and never meet."
+      },
+      {
+       "k": "At $x = 0$ the sides are $2$ and $-5$. At $x = 10$ they are $62$ and $55$. The gap stays at $7$."
       }
      ],
      "ans": "No solution"
@@ -1396,7 +2415,8 @@ window.UNITS.u1={
       {
        "t": "Combine to get $11x$",
        "fb": "The $x$-terms are on opposite sides. Move one across by subtracting it from both sides.",
-       "ok": false
+       "ok": false,
+       "y": "Added terms from opposite sides instead of moving one across by subtracting."
       },
       {
        "t": "Expand to get $4x + 12 = 7x - 6$",
@@ -1406,18 +2426,31 @@ window.UNITS.u1={
       {
        "t": "Subtract 3 from both sides",
        "fb": "The 3 is inside a bracket that is multiplied by 4, so it can't be removed on its own yet.",
-       "ok": false
+       "ok": false,
+       "y": "Pulled a number out of a bracket while it was still being multiplied by $4$."
       },
       {
        "t": "Expand to get $4x + 3 = 7x - 6$",
        "fb": "The 4 must multiply both terms in the bracket.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the $4$ to the first term in the bracket only."
       }
      ],
      "sol": [
       {
+       "p": "The $x$ and the $3$ are locked inside a bracket. Free them before moving any term across the equals sign."
+      },
+      {
        "w": "$4x + 12 = 7x - 6$",
-       "r": "Expand. The $4$ multiplies both $x$ and $3$."
+       "r": "Expand the bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 4$, $b = x$, $c = 3$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$12 = 3x - 6$",
@@ -1426,6 +2459,9 @@ window.UNITS.u1={
       {
        "w": "$18 = 3x$, so $x = 6$",
        "r": "Add $6$ to both sides, then divide by $3$."
+      },
+      {
+       "k": "Both sides come to $36$ when $x = 6$: $4 \\times 9$ on the left and $42 - 6$ on the right."
       }
      ],
      "marks": 1
@@ -1444,31 +2480,48 @@ window.UNITS.u1={
       {
        "t": "You made a mistake",
        "fb": "The variable can cancel in correct work. The statement that is left tells you which special case you have.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that a variable can never cancel in correct work."
       },
       {
        "t": "There is no solution",
        "fb": "That happens when the last line is false, such as $7 = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the two special cases. A true statement is not a false one."
       },
       {
        "t": "The solution is $x = 7$",
        "fb": "The variable has gone, so this line says nothing about one particular value of $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the number left over as a value of $x$, although no $x$ remains."
       }
      ],
      "sol": [
+      {
+       "p": "The variable has disappeared. Ask whether the statement left behind is true or false."
+      },
       {
        "f": "[[plot -5 5 -4 6 | grid | line 1,1 | dash 1,1]]",
        "c": "An example. When both sides are always equal, the two graphs are the same line."
       },
       {
        "w": "$7 = 7$ is true, and there is no $x$ in it",
-       "r": "The statement does not depend on $x$."
+       "r": "Read the last line.",
+       "rules": [
+        [
+         "Variable cancels out",
+         "a true statement left: every real number is a solution; a false one: no solution",
+         "the statement left is true"
+        ]
+       ],
+       "y": "With the variable gone, no choice of it can change whether the statement is true."
       },
       {
        "w": "Every real number is a solution",
-       "r": "For example, $2(x + 3) + 1 = 2x + 7$ leads to $7 = 7$, and it is true for any $x$ you try."
+       "r": "For example, $2(x + 3) + 1 = 2x + 7$ leads to this line, and any $x$ fits it."
+      },
+      {
+       "k": "Pick $x = 100$ in $2(x + 3) + 1 = 2x + 7$. Both sides are $207$."
       }
      ],
      "marks": 1
@@ -1482,7 +2535,8 @@ window.UNITS.u1={
       {
        "t": "Every number is a solution",
        "fb": "That needs the two graphs to be the same line.",
-       "ok": false
+       "ok": false,
+       "y": "Confused two lines with equal slopes with one line drawn twice."
       },
       {
        "t": "It has no solution",
@@ -1492,26 +2546,50 @@ window.UNITS.u1={
       {
        "t": "It has one solution",
        "fb": "One solution needs one crossing point, and parallel lines don't cross.",
-       "ok": false
+       "ok": false,
+       "y": "Expected every linear equation to have one answer, without looking at the slopes."
       },
       {
        "t": "Its solution is $x = 2$",
        "fb": "2 is the gradient of both lines, not a place where they meet.",
-       "ok": false
+       "ok": false,
+       "y": "Took the shared slope for the meeting point."
       }
      ],
      "sol": [
+      {
+       "p": "A solution is an $x$ at which the two graphs have the same height. Picture whether parallel lines ever share a point."
+      },
       {
        "f": "[[plot -5 5 -6 8 | grid | line 2,5 | dash 2,-1]]",
        "c": "Parallel lines never meet, so the two sides are never equal."
       },
       {
        "w": "$2x + 5 = 2x - 1$ asks where the two lines meet",
-       "r": "The solution is the $x$-value where the heights are equal. Parallel lines never meet."
+       "r": "Read each side as the height of a line.",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "both slopes are $2$, and the intercepts $5$ and $-1$ differ"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
       },
       {
        "w": "$5 = -1$, which is false",
-       "r": "Check with algebra: subtract $2x$ from both sides."
+       "r": "Subtract $2x$ from both sides.",
+       "rules": [
+        [
+         "Variable cancels out",
+         "a true statement left: every real number is a solution; a false one: no solution",
+         "the statement left is false"
+        ]
+       ],
+       "y": "With the variable gone, no choice of it can change whether the statement is true."
+      },
+      {
+       "k": "The first line is always $6$ units higher, since $(2x + 5) - (2x - 1) = 6$. So the gap never closes."
       }
      ],
      "marks": 1
@@ -1525,12 +2603,14 @@ window.UNITS.u1={
       {
        "t": "Nothing, the line is correct",
        "fb": "Look again at the sign of the last term in the expansion.",
-       "ok": false
+       "ok": false,
+       "y": "Did not test the sign of a negative times a negative."
       },
       {
        "t": "They should have worked out $9 - 2$ first",
        "fb": "Multiplying by the bracket comes before subtracting, so 9 has to wait.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the subtraction comes before the multiplication by the bracket."
       },
       {
        "t": "$-2 \\times -4$ is $+8$, not $-8$",
@@ -1540,13 +2620,25 @@ window.UNITS.u1={
       {
        "t": "The 4 should not be multiplied",
        "fb": "The number outside multiplies every term in the bracket.",
-       "ok": false
+       "ok": false,
+       "y": "Believed the number outside reaches only the variable."
       }
      ],
      "sol": [
       {
+       "p": "Expand the bracket yourself and compare term by term. Watch the sign that travels with the $2$."
+      },
+      {
        "w": "$9 - 2(x) - 2(-4) = 9 - 2x + 8$",
-       "r": "The $-2$ multiplies both terms, and $-2 \\times (-4) = +8$."
+       "r": "Multiply both terms in the bracket by $-2$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = -2$, $b = x$, $c = 4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$17 - 2x = 3$",
@@ -1555,6 +2647,9 @@ window.UNITS.u1={
       {
        "w": "$-2x = -14$, so $x = 7$",
        "r": "Subtract $17$ from both sides, then divide by $-2$."
+      },
+      {
+       "k": "In the original, $x = 7$ gives $9 - 2 \\times 3 = 3$. The student's line leads to $x = -1$, which gives $19$ instead."
       }
      ],
      "marks": 1
@@ -1572,6 +2667,9 @@ window.UNITS.u1={
        "text": "$7x - 5 = 3x + 19$",
        "sol": [
         {
+         "p": "Gather the unknown on the side that has more of it, here the left, so that its coefficient stays positive."
+        },
+        {
          "w": "$4x - 5 = 19$",
          "r": "Subtract $3x$ from both sides.",
          "m": ""
@@ -1587,11 +2685,11 @@ window.UNITS.u1={
          "m": "A1"
         },
         {
-         "n": "Check: $7(6) - 5 = 37$ and $3(6) + 19 = 37$."
-        },
-        {
          "f": "[[plot -2 10 -10 50 | line 7,-5 | dash 3,19 | pt 6,37 w (6, 37)]]",
          "c": "The graphs of the two sides meet at x = 6."
+        },
+        {
+         "k": "Substituting $6$, the left side is $42 - 5$ and the right side is $18 + 19$. Both are $37$."
         }
        ],
        "ans": "$x = 6$"
@@ -1602,9 +2700,20 @@ window.UNITS.u1={
        "text": "$3(x + 4) = 5x$",
        "sol": [
         {
+         "p": "A bracket hides one of the $x$-terms. Open it, then collect the two $x$-terms on one side."
+        },
+        {
          "w": "$3x + 12 = 5x$",
-         "r": "Expand. The $3$ multiplies both terms.",
-         "m": "M1"
+         "r": "Expand the bracket.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 3$, $b = x$, $c = 4$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$12 = 2x$",
@@ -1617,7 +2726,7 @@ window.UNITS.u1={
          "m": "A1"
         },
         {
-         "n": "Check: $3(6 + 4) = 30$ and $5(6) = 30$."
+         "k": "Each side of the original comes to $30$ when $x = 6$."
         }
        ],
        "ans": "$x = 6$"
@@ -1638,19 +2747,49 @@ window.UNITS.u1={
        "text": "$4(2x - 1) - 3x = 5x + 6$",
        "sol": [
         {
+         "p": "Three outcomes are possible, so tidy both sides fully and only then compare the $x$-terms."
+        },
+        {
          "w": "$8x - 4 - 3x = 5x + 6$",
-         "r": "Expand the brackets.",
-         "m": "M1"
+         "r": "Expand the bracket.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$4$ multiplies both $2x$ and $-1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5x - 4 = 5x + 6$",
          "r": "Combine $8x - 3x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$8x$ and $-3x$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "w": "$-4 = 6$, which is false, so there is no solution",
          "r": "Subtract $5x$ from both sides. The $x$-terms cancel.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Variable cancels out",
+           "a true statement left: every real number is a solution; a false one: no solution",
+           "the statement left is false"
+          ]
+         ],
+         "y": "With the variable gone, no choice of it can change whether the statement is true."
+        },
+        {
+         "k": "At $x = 1$ the sides are $1$ and $11$. At $x = 2$ they are $6$ and $16$. They stay $10$ apart."
         }
        ],
        "ans": "No solution"
@@ -1661,9 +2800,20 @@ window.UNITS.u1={
        "text": "$6 - 2(x - 1) = 8 - 5x$",
        "sol": [
         {
+         "p": "Expand with care over the minus sign. If the $x$-terms on the two sides differ, expect exactly one solution."
+        },
+        {
          "w": "$6 - 2x + 2 = 8 - 5x$",
-         "r": "Expand. $-2 \\times (-1) = +2$.",
-         "m": "M1"
+         "r": "Expand the bracket.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-2$ multiplies both $x$ and $-1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$8 - 2x = 8 - 5x$",
@@ -1683,6 +2833,9 @@ window.UNITS.u1={
         {
          "f": "[[plot -4 5 -4 14 | grid | line -2,8 | dash -5,8 | pt 0,8 ne (0, 8)]]",
          "c": "The two sides are equal only at x = 0."
+        },
+        {
+         "k": "At $x = 0$ the left side is $6 - 2(-1) = 8$, and the right side is also $8$."
         }
        ],
        "ans": "One solution, $x = 0$"
@@ -1703,19 +2856,41 @@ window.UNITS.u1={
        "text": "Find $a$ and $b$ so that every real number is a solution.",
        "sol": [
         {
+         "p": "If every real number works, the two sides must be the same expression. So expand, then match them part by part."
+        },
+        {
          "w": "$ax + 2a = 6x + b$",
          "r": "Expand the left side.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a$ multiplies both $x$ and $2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$a = 6$",
-         "r": "The two sides must be the same expression, so the $x$-coefficients are equal.",
+         "r": "Match the numbers in front of $x$.",
          "m": "A1"
         },
         {
          "w": "$b = 2a = 2(6) = 12$",
-         "r": "The constant terms must be equal too.",
-         "m": "A1"
+         "r": "Match the constant terms.",
+         "m": "A1",
+         "rules": [
+          [
+           "Variable cancels out",
+           "a true statement left: every real number is a solution; a false one: no solution",
+           "$6x$ cancels from both sides, and $12 = 12$ is true"
+          ]
+         ],
+         "y": "With the variable gone, no choice of it can change whether the statement is true."
+        },
+        {
+         "k": "With $a = 6$ and $b = 12$, try $x = 5$: $6 \\times 7 = 42$ and $30 + 12 = 42$."
         }
        ],
        "ans": "$a = 6$ and $b = 12$"
@@ -1726,9 +2901,23 @@ window.UNITS.u1={
        "text": "For which values of $a$ and $b$ is there no solution?",
        "sol": [
         {
+         "p": "No solution needs the $x$-terms to cancel while the numbers left over disagree."
+        },
+        {
          "w": "$a = 6$ and $b \\ne 12$",
-         "r": "The $x$-terms cancel, and what is left, $12 = b$, is false.",
-         "m": "A1"
+         "r": "With $a = 6$, subtracting $6x$ leaves $12 = b$. Make that false.",
+         "m": "A1",
+         "rules": [
+          [
+           "Variable cancels out",
+           "a true statement left: every real number is a solution; a false one: no solution",
+           "$12 = b$ is false when $b \\ne 12$"
+          ]
+         ],
+         "y": "With the variable gone, no choice of it can change whether the statement is true."
+        },
+        {
+         "k": "Test $b = 0$: the equation $6x + 12 = 6x$ would need $12 = 0$."
         }
        ],
        "ans": "$a = 6$ and $b \\ne 12$"
@@ -1739,14 +2928,28 @@ window.UNITS.u1={
        "text": "Solve the equation when $a = 4$ and $b = 3$.",
        "sol": [
         {
+         "p": "Once $a$ and $b$ are given, this is an ordinary equation with a single unknown."
+        },
+        {
          "w": "$4(x + 2) = 6x + 3$, so $4x + 8 = 6x + 3$",
          "r": "Substitute $a = 4$ and $b = 3$, then expand.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$4$ multiplies both $x$ and $2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5 = 2x$, so $x = \\dfrac{5}{2}$",
          "r": "Subtract $4x$ and $3$ from both sides, then divide by $2$.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 2.5$ the two sides are $4 \\times 4.5 = 18$ and $15 + 3 = 18$."
         }
        ],
        "ans": "$x = \\dfrac{5}{2}$"
@@ -1780,16 +2983,50 @@ window.UNITS.u1={
      "t": "Solve $\\dfrac{x}{3} - \\dfrac{x - 2}{4} = 1$.",
      "sol": [
       {
+       "p": "Two denominators, $3$ and $4$, are in the way. One multiplication of the whole equation removes both."
+      },
+      {
        "w": "$12 \\cdot \\dfrac{x}{3} - 12 \\cdot \\dfrac{x-2}{4} = 12 \\cdot 1$",
-       "r": "The lowest common denominator of 3 and 4 is 12."
+       "r": "Multiply every term by $12$.",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "$12$ is the smallest number that $3$ and $4$ both divide into"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
       },
       {
        "w": "$4x - 3(x - 2) = 12$",
-       "r": "Keep the bracket, because the fraction bar was grouping $x - 2$."
+       "r": "Cancel each denominator. Keep a bracket, because the fraction bar was grouping $x - 2$."
       },
       {
        "w": "$4x - 3x + 6 = 12$",
-       "r": "Expand. $-3 \\times -2 = +6$."
+       "r": "Expand the bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-3$ multiplies both $x$ and $-2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$x + 6 = 12$, so $x = 6$",
+       "r": "Combine the $x$-terms, then subtract $6$.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$4x$ and $-3x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Put $6$ back into the question: the fractions become $2$ and $1$, and their difference is $1$."
       }
      ],
      "ans": "$x = 6$"
@@ -1800,12 +3037,30 @@ window.UNITS.u1={
      "t": "Solve $0.4x + 1.25 = 0.15x + 2$.",
      "sol": [
       {
+       "p": "The longest decimal has two places, so a single power of ten turns every term into a whole number."
+      },
+      {
        "w": "$40x + 125 = 15x + 200$",
-       "r": "The longest decimal has 2 places, so multiply every term by 100."
+       "r": "Multiply every term by $100$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$100$ multiplies each term on both sides"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$25x = 75$",
-       "r": "Collect the variable on one side and the numbers on the other."
+       "r": "Subtract $15x$ and $125$ from both sides."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Divide both sides by $25$."
+      },
+      {
+       "k": "With $x = 3$ both sides of the original are $2.45$: $1.2 + 1.25$ and $0.45 + 2$."
       }
      ],
      "ans": "$x = 3$"
@@ -1821,16 +3076,42 @@ window.UNITS.u1={
      "t": "Solve $\\dfrac{x + 1}{6} = \\dfrac{x - 3}{2}$.",
      "sol": [
       {
+       "p": "Each side is one single fraction, so this is a proportion and can be cross multiplied straight away."
+      },
+      {
        "w": "$2(x + 1) = 6(x - 3)$",
-       "r": "Cross multiply. Put brackets around each top."
+       "r": "Multiply each top by the other bottom, with brackets around the tops.",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$a = x + 1$, $b = 6$, $c = x - 3$, $d = 2$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
       },
       {
        "w": "$2x + 2 = 6x - 18$",
-       "r": "Expand the brackets. The number in front multiplies every term."
+       "r": "Expand both brackets.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2$ and $6$ each multiply both terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$20 = 4x$",
-       "r": "Collect the variable on one side and the numbers on the other."
+       "r": "Add $18$ to both sides and subtract $2x$."
+      },
+      {
+       "w": "$x = 5$",
+       "r": "Divide both sides by $4$."
+      },
+      {
+       "k": "At $x = 5$ both fractions equal $1$: $\\dfrac{6}{6}$ and $\\dfrac{2}{2}$."
       }
      ],
      "ans": "$x = 5$"
@@ -1852,7 +3133,8 @@ window.UNITS.u1={
       {
        "t": "Multiply only the fractions by 12",
        "fb": "Every term must be multiplied, including the 2, or the two sides stop being equal.",
-       "ok": false
+       "ok": false,
+       "y": "Left the whole number out of the multiplication."
       },
       {
        "t": "Multiply every term by 12",
@@ -1862,22 +3144,43 @@ window.UNITS.u1={
       {
        "t": "Multiply every term by 10",
        "fb": "$4 + 6$ is not a common denominator. You need a number that both 4 and 6 divide into.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two denominators to get a multiplier."
       },
       {
        "t": "Cross multiply",
        "fb": "The left side has two terms, so this is not a proportion.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a sum on one side as though it were a single fraction."
       }
      ],
      "sol": [
       {
+       "p": "Fractions disappear when every term is multiplied by a number that both denominators divide into."
+      },
+      {
        "w": "Multiples of $4$: $4, 8, 12$. Multiples of $6$: $6, 12$",
-       "r": "Find the lowest common multiple of the denominators. It is $12$."
+       "r": "Find the first multiple that both lists share.",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "it is $12$"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
       },
       {
        "w": "$12 \\cdot \\frac{x}{4} + 12 \\cdot \\frac{1}{6} = 12 \\cdot 2$",
-       "r": "Multiply **every** term by $12$, including the $2$."
+       "r": "Multiply **every** term by $12$, including the $2$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$12$ multiplies each term"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$3x + 2 = 24$",
@@ -1886,6 +3189,9 @@ window.UNITS.u1={
       {
        "w": "$3x = 22$, so $x = \\frac{22}{3}$",
        "r": "Subtract $2$, then divide by $3$."
+      },
+      {
+       "k": "A quick size test: $\\dfrac{22}{3}$ is about $7.33$, a quarter of it is $1.83$, and adding $\\dfrac16$ reaches $2$."
       }
      ],
      "marks": 1
@@ -1904,31 +3210,56 @@ window.UNITS.u1={
       {
        "t": "$\\dfrac{x}{5} + 2 = \\dfrac{x}{3}$",
        "fb": "The left side has an extra term. Multiply every term by 15 instead.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the $+2$, which stops the left side from being one fraction."
       },
       {
        "t": "$\\dfrac{x}{5} - \\dfrac{x}{3} = 2$",
        "fb": "Two fractions on the same side do not make a proportion.",
-       "ok": false
+       "ok": false,
+       "y": "Saw two fractions without checking that they are on opposite sides."
       },
       {
        "t": "$\\dfrac{x}{5} \\times \\dfrac{x}{3} = 2$",
        "fb": "This is a product of fractions, not two equal ratios.",
-       "ok": false
+       "ok": false,
+       "y": "Took any equation with two fractions for a proportion."
       }
      ],
      "sol": [
       {
+       "p": "Cross multiplying needs one fraction equal to one fraction. Count the terms on each side of each option."
+      },
+      {
        "w": "$\\dfrac{a}{b} = \\dfrac{c}{d}$ gives $ad = bc$",
-       "r": "Cross multiplying needs one fraction on each side."
+       "r": "State the shape that is needed.",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         ""
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
       },
       {
        "w": "$3(x + 2) = 5x$",
-       "r": "Multiply each top by the other bottom."
+       "r": "Apply it to the equation with that shape.",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$a = x + 2$, $b = 5$, $c = x$, $d = 3$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
       },
       {
        "w": "$3x + 6 = 5x$, so $x = 3$",
        "r": "Expand, subtract $3x$, then divide by $2$."
+      },
+      {
+       "k": "At $x = 3$ both fractions equal $1$, so the proportion holds."
       }
      ],
      "marks": 1
@@ -1942,7 +3273,8 @@ window.UNITS.u1={
       {
        "t": "They should have multiplied by 5",
        "fb": "You need a common multiple of 2 and 3. Adding them doesn't give one.",
-       "ok": false
+       "ok": false,
+       "y": "Added the denominators to find a common multiple."
       },
       {
        "t": "The last sign: $-2(x + 4)$ is $-2x - 8$",
@@ -1952,26 +3284,50 @@ window.UNITS.u1={
       {
        "t": "The right side should still be 1",
        "fb": "Every term is multiplied by 6, so $6 \\times 1 = 6$ is correct.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the right side is left alone when the fractions are cleared."
       },
       {
        "t": "$3x$ should be $2x$",
        "fb": "$6 \\cdot \\frac{x}{2} = 3x$, so that term is correct.",
-       "ok": false
+       "ok": false,
+       "y": "Divided $6$ by the wrong denominator."
       }
      ],
      "sol": [
       {
+       "p": "Redo the multiplication by $6$ and watch how the minus sign meets each term of $x + 4$."
+      },
+      {
        "w": "$6 \\cdot \\frac{x}{2} - 6 \\cdot \\frac{x + 4}{3} = 6 \\cdot 1$, so $3x - 2(x + 4) = 6$",
-       "r": "Keep the brackets, because the fraction bar groups $x + 4$."
+       "r": "Keep a bracket, because the fraction bar groups $x + 4$.",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "$6$ is the smallest number that $2$ and $3$ divide into"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
       },
       {
        "w": "$3x - 2x - 8 = 6$",
-       "r": "The $-2$ multiplies both terms."
+       "r": "Expand the bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-2$ multiplies both $x$ and $4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 14$",
        "r": "Combine like terms, then add $8$."
+      },
+      {
+       "k": "With $x = 14$ the two fractions are $7$ and $6$, which differ by $1$ as the equation asks."
       }
      ],
      "marks": 1
@@ -1990,31 +3346,61 @@ window.UNITS.u1={
       {
        "t": "$x = 2$ only",
        "fb": "2 is the one value that is not allowed, because it makes the denominators zero.",
-       "ok": false
+       "ok": false,
+       "y": "Picked out the one value that cannot be used."
       },
       {
        "t": "All real numbers",
        "fb": "Almost. Put $x = 2$ into the original denominators and see what happens.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the starting equation has no value at $x = 2$."
       },
       {
        "t": "No solution",
        "fb": "The last line is true, not false, so there are solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Read a true statement as though it were a false one."
       }
      ],
      "sol": [
       {
+       "p": "The algebra can end in a true statement, but the original has denominators. So also ask which values are forbidden."
+      },
+      {
        "w": "$3(2x - 4) = 6(x - 2)$, so $6x - 12 = 6x - 12$",
-       "r": "Cross multiply and expand. This is true for every $x$."
+       "r": "Cross multiply and expand.",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$a = 3$, $b = x - 2$, $c = 6$, $d = 2x - 4$"
+        ],
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         ""
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels.\n$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x - 2 = 0$ when $x = 2$, and $2x - 4 = 0$ when $x = 2$",
-       "r": "Check the denominators. Division by zero is not defined."
+       "r": "Find where a denominator is zero.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "$x = 2$ must be left out"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
       },
       {
        "w": "All real numbers except $2$",
-       "r": "Leave out the value that is not allowed."
+       "r": "Put the two findings together."
+      },
+      {
+       "k": "Try $x = 5$: both sides of the original equal $1$. At $x = 2$ neither side has a value."
       }
      ],
      "marks": 1
@@ -2032,30 +3418,60 @@ window.UNITS.u1={
        "text": "$\\dfrac{x}{12} = \\dfrac{5}{8}$",
        "sol": [
         {
+         "p": "There is one fraction on each side, with $x$ on top. Either cross multiply, or simply undo the division by $12$."
+        },
+        {
          "h": "Method 1: Cross multiply"
         },
         {
          "w": "$8x = 12 \\times 5 = 60$",
-         "r": "Each side is one fraction, so use $ad = bc$.",
-         "m": "M1"
+         "r": "Multiply each top by the other bottom.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           "$a = x$, $b = 12$, $c = 5$, $d = 8$"
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
         },
         {
          "w": "$x = \\dfrac{60}{8} = \\dfrac{15}{2}$",
          "r": "Divide by $8$, then divide the top and bottom by $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$\\dfrac{60}{8} = \\dfrac{15 \\times 4}{2 \\times 4}$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "h": "Method 2: Multiply by the denominator of $x$"
         },
         {
          "w": "$x = 12 \\times \\dfrac{5}{8}$",
-         "r": "Multiply both sides by $12$ to get $x$ alone.",
+         "r": "Multiply both sides by $12$ to leave $x$ alone.",
          "m": "M1"
         },
         {
          "w": "$x = \\dfrac{60}{8} = \\dfrac{15}{2}$",
          "r": "Multiply, then divide the top and bottom by $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$\\dfrac{60}{8} = \\dfrac{15 \\times 4}{2 \\times 4}$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+        },
+        {
+         "k": "Dividing $\\dfrac{15}{2}$ by $12$ gives $\\dfrac{15}{24}$, and that reduces to $\\dfrac58$."
         }
        ],
        "ans": "$x = \\dfrac{15}{2}$"
@@ -2066,12 +3482,23 @@ window.UNITS.u1={
        "text": "$0.3x - 1.2 = 0.9$",
        "sol": [
         {
+         "p": "The decimals only make the numbers awkward. Clear them first, or carry on with them as they are."
+        },
+        {
          "h": "Method 1: Clear the decimals"
         },
         {
          "w": "$3x - 12 = 9$",
          "r": "Multiply every term by $10$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$10$ multiplies each term"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$3x = 21$, so $x = 7$",
@@ -2090,6 +3517,9 @@ window.UNITS.u1={
          "w": "$x = \\dfrac{2.1}{0.3} = 7$",
          "r": "Divide both sides by $0.3$.",
          "m": "A1"
+        },
+        {
+         "k": "Going forwards from $7$: three tenths of it is $2.1$, and taking $1.2$ away leaves $0.9$."
         }
        ],
        "ans": "$x = 7$"
@@ -2110,19 +3540,41 @@ window.UNITS.u1={
        "text": "$\\dfrac{2x - 1}{3} = \\dfrac{x + 5}{4}$",
        "sol": [
         {
+         "p": "Here one fraction equals one fraction, so a single cross multiplication removes both denominators."
+        },
+        {
          "w": "$4(2x - 1) = 3(x + 5)$",
-         "r": "Each side is one fraction, so cross multiply. Put brackets around each top.",
-         "m": "M1"
+         "r": "Cross multiply, with brackets around each top.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           "$a = 2x - 1$, $b = 3$, $c = x + 5$, $d = 4$"
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
         },
         {
          "w": "$8x - 4 = 3x + 15$",
          "r": "Expand both sides.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$4$ and $3$ each multiply both terms"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5x = 19$, so $x = \\dfrac{19}{5}$",
          "r": "Subtract $3x$ and add $4$, then divide by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "With this value of $x$, both fractions in the question work out to $\\dfrac{11}{5}$."
         }
        ],
        "ans": "$x = \\dfrac{19}{5}$"
@@ -2133,22 +3585,49 @@ window.UNITS.u1={
        "text": "$\\dfrac{x}{2} - \\dfrac{x - 1}{5} = 2$",
        "sol": [
         {
+         "p": "Two fractions sit on the same side, so cross multiplying is out. Multiply every term by a common denominator."
+        },
+        {
          "w": "$10 \\cdot \\dfrac{x}{2} - 10 \\cdot \\dfrac{x - 1}{5} = 10 \\cdot 2$, so $5x - 2(x - 1) = 20$",
-         "r": "The lowest common denominator is $10$. Multiply every term by it.",
-         "m": "M1"
+         "r": "Multiply every term by $10$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           "$10$ is the smallest number that $2$ and $5$ divide into"
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
         },
         {
          "w": "$5x - 2x + 2 = 20$",
-         "r": "Expand. $-2 \\times (-1) = +2$.",
-         "m": "A1"
+         "r": "Expand the bracket.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-2$ multiplies both $x$ and $-1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$3x = 18$, so $x = 6$",
          "r": "Combine like terms, subtract $2$, then divide by $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$5x$ and $-2x$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
-         "n": "Check: $\\frac{6}{2} - \\frac{5}{5} = 3 - 1 = 2$."
+         "k": "A value of $6$ turns the left side into $3 - 1$, which equals the $2$ on the right."
         }
        ],
        "ans": "$x = 6$"
@@ -2169,9 +3648,23 @@ window.UNITS.u1={
        "text": "What fraction of the tank does tap A fill in $t$ hours?",
        "sol": [
         {
+         "p": "The whole tank takes $6$ hours. Ask what share of it is filled in just one hour."
+        },
+        {
          "w": "$\\dfrac{1}{6} \\times t = \\dfrac{t}{6}$",
-         "r": "Tap A fills $\\frac{1}{6}$ of the tank in each hour. Multiply by the time.",
-         "m": "A1"
+         "r": "Multiply the share filled in one hour by the number of hours.",
+         "m": "A1",
+         "rules": [
+          [
+           "Rate of work",
+           "part of the job done $=$ rate $\\times$ time, and the whole job is $1$",
+           "the rate of tap A is $\\dfrac16$ of the tank per hour"
+          ]
+         ],
+         "y": "A worker who needs $6$ hours does $\\dfrac16$ of the job in each hour."
+        },
+        {
+         "k": "After $6$ hours the expression gives $\\dfrac{6}{6} = 1$, which is a full tank."
         }
        ],
        "ans": "$\\dfrac{t}{6}$"
@@ -2182,23 +3675,58 @@ window.UNITS.u1={
        "text": "Both taps are open. Write and solve an equation to find how long they take to fill the tank.",
        "sol": [
         {
+         "p": "The shares of the two taps add up. The job is done when the total share is $1$, a whole tank."
+        },
+        {
          "w": "$\\dfrac{t}{6} + \\dfrac{t}{4} = 1$",
-         "r": "Tap B fills $\\frac{t}{4}$. The two parts add up to one whole tank.",
-         "m": "M1"
+         "r": "Add the two shares and set them equal to one tank.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rate of work",
+           "part of the job done $=$ rate $\\times$ time, and the whole job is $1$",
+           "tap B fills $\\dfrac14$ of the tank per hour"
+          ]
+         ],
+         "y": "A worker who needs $6$ hours does $\\dfrac16$ of the job in each hour."
         },
         {
          "w": "$12 \\cdot \\dfrac{t}{6} + 12 \\cdot \\dfrac{t}{4} = 12$, so $2t + 3t = 12$",
-         "r": "Multiply every term by the lowest common denominator, $12$.",
-         "m": "M1"
+         "r": "Multiply every term by $12$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           "$12$ for $6$ and $4$"
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
         },
         {
          "w": "$5t = 12$, so $t = \\dfrac{12}{5} = 2.4$ hours, which is $2$ hours $24$ minutes",
-         "r": "Combine like terms and divide by $5$. Then $0.4 \\times 60 = 24$.",
-         "m": "A1"
+         "r": "Combine like terms, divide by $5$, then change $0.4$ h into minutes.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$2t$ and $3t$"
+          ],
+          [
+           "Conversion factor",
+           "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+           "$0.4 \\text{ h} \\times \\dfrac{60 \\text{ min}}{1 \\text{ h}} = 24$ min"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all.\nMultiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
         },
         {
          "f": "[[plot 0 5 0 1.3 | fn 5x/12 ; 0 2.4 | ha 1 | pt 2.4,1 nw (2.4, 1) | xl time t (h) | yl part of tank filled]]",
          "c": "Together the taps fill 5/12 of the tank each hour."
+        },
+        {
+         "k": "Two taps must beat tap B alone, which needs $4$ hours. In $2.4$ hours they fill $0.4$ and $0.6$ of the tank."
         }
        ],
        "ans": "$t = \\dfrac{12}{5}$ hours, which is 2 hours 24 minutes"
@@ -2209,14 +3737,36 @@ window.UNITS.u1={
        "text": "A drain empties the full tank in 12 hours. How long does it take to fill the tank if the drain is also open?",
        "sol": [
         {
+         "p": "The drain works against the taps, so its share is taken away from theirs."
+        },
+        {
          "w": "$\\dfrac{t}{6} + \\dfrac{t}{4} - \\dfrac{t}{12} = 1$",
-         "r": "The drain empties $\\frac{1}{12}$ of the tank in each hour, so subtract it.",
-         "m": "M1"
+         "r": "Subtract the share that the drain removes.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rate of work",
+           "part of the job done $=$ rate $\\times$ time, and the whole job is $1$",
+           "the drain empties $\\dfrac{1}{12}$ of the tank per hour"
+          ]
+         ],
+         "y": "A worker who needs $6$ hours does $\\dfrac16$ of the job in each hour."
         },
         {
          "w": "$2t + 3t - t = 12$, so $4t = 12$ and $t = 3$ hours",
          "r": "Multiply every term by $12$, combine, then divide by $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           "$12$ for $6$, $4$ and $12$"
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+        },
+        {
+         "k": "In $3$ hours the taps add $\\dfrac12 + \\dfrac34$ of a tank and the drain removes $\\dfrac14$. That leaves exactly $1$."
         }
        ],
        "ans": "$t = 3$ hours"
