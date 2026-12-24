@@ -3226,8 +3226,7 @@ window.UNITS.t4={
            "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
            ""
           ]
-         ],
-         "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+         ]
         },
         {
          "k": "A face is steeper than a slant edge, since the middle of a side is nearer the center than a corner: $67.4^\\circ > 59.5^\\circ$."

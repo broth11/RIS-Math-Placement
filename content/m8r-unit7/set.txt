@@ -5,24 +5,35 @@ Which is closest to $\sqrt{70}$?
 [[nl 7 10 1 | (7,10) ]]
 
 * $8.4$ :: $8.4^2 = 70.56$.
-- $8.1$ :: $8.1^2 = 65.61$.
-- $8.9$ :: $8.9^2 = 79.21$.
-- $35$ :: A square root is not half.
+- $8.1$ :: $8.1^2 = 65.61$. ::: Stopped at the lower square without testing which tenth fits best.
+- $8.9$ :: $8.9^2 = 79.21$. ::: Went too far toward $9$, although $70$ is nearer $64$.
+- $35$ :: A square root is not half. ::: Halved $70$ instead of taking its root.
+~plan Narrow it to two whole numbers, then square the choices and compare with $70$.
 >> $8^2 = 64$ and $9^2 = 81$, so it is between $8$ and $9$ || Find the nearby perfect squares.
+~rule Meaning of an nth root | $64 < 70 < 81$
 >> $8.4^2 = 70.56$ is closest || Square the choices.
+~skip rule: this compares the squares
+~check The misses are $0.56$ for $8.4$ against $4.39$ for $8.1$.
 ?? abs(sqrt(70)-8.4)<0.1
 @@shared 3 | a-pyth-m
 @@shared 4 | a-use-m
 @@shared 1 | a-root-f
 @@frq 2 | On-level | Order the numbers
 (a) [2] Estimate $\sqrt{45}$ to the nearest integer and then to the nearest tenth.
+~plan Find the whole numbers around $\sqrt{45}$ first, then refine to tenths.
 >> $6^2 = 36$ and $7^2 = 49$, so about $7$ || Find the closest perfect squares. || M1
+~rule Meaning of an nth root | $45$ is nearer $49$ than $36$
 >> $\sqrt{45} \approx 6.7$ || $6.7^2 = 44.89$. || A1
+~skip rule: this tests a tenth
+~check The next tenth, $6.8$, squares to $46.24$, which is farther from $45$.
 = $7$; $6.7$
 ?? abs(sqrt(45)-6.7)<0.05
 (b) [2] Write $\sqrt{45}$, $6.5$ and $\dfrac{27}{4}$ in order from least to greatest.
+~plan Change all three numbers to decimals, then they are easy to compare.
 >> $\sqrt{45} \approx 6.71$ and $\dfrac{27}{4} = 6.75$ || Write each as a decimal. || M1
 >> $6.5, \sqrt{45}, \dfrac{27}{4}$ || Put them in order. || A1
+~skip rule: these convert and sort
+~check Squared, the three are $42.25$, $45$ and $45.5625$.
 = $6.5, \sqrt{45}, \dfrac{27}{4}$
 ?? 6.5<sqrt(45)<6.75
 @@shared 3 | a-pyth-f
@@ -33,14 +44,24 @@ A square has an area of $72$ cm².
 [[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | dash 0,0 5,5 | name 2.5,1.2 72 cm²]]
 
 (a) [2] Write the side length as a square root and estimate it to the nearest tenth.
->> $s = \sqrt{72}$ || The side is the square root of the area. || M1
+~plan A square's area is side times side, so the side is the square root of the area.
+>> $s = \sqrt{72}$ || Let $s$ be the side length in cm, marked below. || M1
+~rule Square | $s^2 = 72$
+>> [[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s | side 5,5 5,0 s | name 2.5,2.5 72 cm²]] || Each side of the square has length s.
 >> $s \approx 8.5$ cm || $8.5^2 = 72.25$. || A1
+~skip rule: this estimates the root
+~check A side of $8$ would give $64$ and a side of $9$ would give $81$.
 = $\sqrt{72} \approx 8.5$ cm
 ?? abs(sqrt(72)-8.5)<0.05
 (b) [3] Find the length of the diagonal.
->> $d^2 = s^2 + s^2 = 72 + 72$ || The diagonal is the hypotenuse with both sides as legs. || M1
+~plan The diagonal splits the square into two right triangles with the sides as legs.
+>> [[geo auto 170 160 | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 s | side 5,5 5,0 s | side 0,0 5,5 d]] || The diagonal d cuts the square into two right triangles.
+>> $d^2 = s^2 + s^2 = 72 + 72$ || Let $d$ be the diagonal, the hypotenuse with both sides as legs. || M1
+~rule Pythagorean theorem | both legs are $s$
 >> $d^2 = 144$ || Add the two squares. || A1
 >> $d = 12$ cm || Take the square root. || A1
+~skip rule: these add and take the root
+~check The diagonal $12$ cm is longer than the side of about $8.5$ cm.
 = $12$ cm
 ?? 72+72==144
 @@frq 4,2 | Multistage | A cable
@@ -49,13 +70,22 @@ A vertical pole is $9$ m tall. A cable runs from the top of the pole to a point 
 [[geo auto 190 190 | poly 0,0 7,0 0,9 | rt 0,0 7,0 0,9 | side 0,0 7,0 7 m | side 7,0 0,9 c | side 0,9 0,0 9 m]]
 
 (a) [3] Find the length of the cable to the nearest tenth of a meter.
+~plan The pole is upright on flat ground, so the cable is a hypotenuse.
 >> $c^2 = 9^2 + 7^2$ || Use the Pythagorean theorem. || M1
+~rule Pythagorean theorem | legs $9$ and $7$
 >> $c^2 = 130$ || Add the squares. || A1
 >> $c \approx 11.4$ m || Take the square root. || A1
+~skip rule: these add and take the root
+~check The cable is longer than the pole but shorter than $9 + 7$ m.
 = $11.4$ m
 ?? abs(sqrt(130)-11.4)<0.05
 (b) [2] A cable of $12$ m is used instead, with the same pole. How far from the base is it fixed, to the nearest tenth?
->> $x^2 = 12^2 - 9^2 = 63$ || Subtract the pole's square from the cable's square. || M1
+~plan Now the cable and pole are known and the ground distance is the missing leg.
+>> [[geo auto 190 190 | poly 0,0 7.9,0 0,9 | rt 0,0 7.9,0 0,9 | side 0,0 7.9,0 x | side 0,9 7.9,0 12 m | side 0,0 0,9 9 m]] || The 12 m cable is fixed x meters from the base of the pole.
+>> $x^2 = 12^2 - 9^2 = 63$ || Let $x$ be the ground distance, and subtract the pole's square. || M1
+~rule Pythagorean theorem | $x^2 + 9^2 = 12^2$
 >> $x \approx 7.9$ m || Take the square root. || A1
+~skip rule: this finishes with a root
+~check A longer cable than in (a) lands farther than $7$ m out.
 = $7.9$ m
 ?? abs(sqrt(63)-7.9)<0.05

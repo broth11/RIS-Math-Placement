@@ -4515,8 +4515,7 @@ window.UNITS.f2={
          "$y = mx + b$",
          "$h = -1.5t + 24$, so $m = -1.5$ and $b = 24$"
         ]
-       ],
-       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+       ]
       },
       {
        "k": "After $2$ hours the height is $21$ cm, which is $3$ cm less."

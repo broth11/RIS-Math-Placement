@@ -2334,7 +2334,8 @@ window.UNITS.a3={
            "$n \\times P(A)$",
            "$n = 80$, $P(R) = 0.45$"
           ]
-         ]
+         ],
+         "y": "In the long run, $A$ happens in the fraction $P(A)$ of all trials."
         },
         {
          "w": "$= 36$",

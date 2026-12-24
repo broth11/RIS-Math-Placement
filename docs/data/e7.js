@@ -330,12 +330,14 @@ window.UNITS.e7={
       {
        "t": "$-58$",
        "fb": "$\\sqrt{25}$ is $5$, not $25$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared $5$ where a square root was asked for."
       },
       {
        "t": "$82$",
        "fb": "Multiply before subtracting.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted $3$ from $20$ before multiplying."
       },
       {
        "t": "$2$",
@@ -345,13 +347,28 @@ window.UNITS.e7={
       {
        "t": "$8$",
        "fb": "The cube root of $-27$ is $-3$, not $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the cube root of a negative number to be positive."
       }
      ],
      "sol": [
       {
+       "p": "Deal with the two roots first, then multiply, then add and subtract from left to right."
+      },
+      {
        "w": "$20 - 3(5) + (-3) = 2$",
-       "r": "Find the roots, then follow the order of operations."
+       "r": "Find the roots, then follow the order of operations.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$5^2 = 25$ and $(-3)^3 = -27$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "In order: $20$, take $15$ to get $5$, then take $3$."
       }
      ],
      "marks": 1
@@ -369,14 +386,36 @@ window.UNITS.e7={
        "text": "Solve $x^2 = \\dfrac{49}{100}$.",
        "sol": [
         {
+         "p": "Undo the squaring with a square root, remembering that two numbers have the same square."
+        },
+        {
          "w": "$x = \\pm\\sqrt{\\dfrac{49}{100}}$",
          "r": "Take both square roots.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = \\dfrac{49}{100}$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = \\pm \\dfrac{7}{10}$",
          "r": "Take the root of top and bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$\\sqrt{49} = 7$ and $\\sqrt{100} = 10$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
+        },
+        {
+         "k": "Squaring $-0.7$ gives $0.49$, the same as squaring $0.7$."
         }
        ],
        "ans": "$x = \\pm \\dfrac{7}{10}$"
@@ -387,14 +426,28 @@ window.UNITS.e7={
        "text": "A cube has volume $216$ cm³. Find the area of one face.\n\n[[solid box 6 6 6 | cap volume 216 cm³]]",
        "sol": [
         {
+         "p": "Volume gives the edge of the cube, and the edge gives the face area."
+        },
+        {
          "w": "Side $= \\sqrt[3]{216} = 6$ cm",
          "r": "Take the cube root.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$6^3 = 216$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "Face area $= 36$ cm²",
          "r": "Square the side.",
          "m": "A1"
+        },
+        {
+         "k": "Six layers of $36$ unit cubes make $216$."
         }
        ],
        "ans": "$36$ cm²"
@@ -427,7 +480,8 @@ window.UNITS.e7={
       {
        "t": "$\\dfrac{44}{100}$",
        "fb": "This is $0.44$, which stops.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped the decimal after two places."
       },
       {
        "t": "$\\dfrac{4}{9}$",
@@ -437,18 +491,34 @@ window.UNITS.e7={
       {
        "t": "$\\dfrac{1}{4}$",
        "fb": "This is $0.25$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the digit $4$ to mean a quarter."
       },
       {
        "t": "$\\dfrac{4}{10}$",
        "fb": "This is $0.4$, which stops.",
-       "ok": false
+       "ok": false,
+       "y": "Read the repeating decimal as if it stopped after one place."
       }
      ],
      "sol": [
       {
+       "p": "Call the decimal $x$. Multiplying by $10$ moves one digit and leaves the same endless tail."
+      },
+      {
        "w": "$10x - x = 4$, so $x = \\dfrac49$",
-       "r": "Let $x = 0.444\\ldots$ and subtract."
+       "r": "Let $x = 0.444\\ldots$ and subtract.",
+       "rules": [
+        [
+         "Repeating decimal",
+         "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+         "the block is one digit, so $n = 1$"
+        ]
+       ],
+       "y": "Moving one full block lines up the endless tails, so subtracting removes them."
+      },
+      {
+       "k": "Dividing $4$ by $9$ leaves remainder $4$ each time, so the digit $4$ repeats for ever."
       }
      ],
      "marks": 1
@@ -467,27 +537,44 @@ window.UNITS.e7={
       {
        "t": "$39$ and $41$",
        "fb": "That is $40$, not its root.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for numbers around $40$ and ignored the root sign."
       },
       {
        "t": "$5$ and $6$",
        "fb": "$36$ is larger than $40$ is not true.",
-       "ok": false
+       "ok": false,
+       "y": "Chose an interval that ends before reaching $40$."
       },
       {
        "t": "$19$ and $21$",
        "fb": "A root is not half.",
-       "ok": false
+       "ok": false,
+       "y": "Halved $40$ and chose numbers around it."
       }
      ],
      "sol": [
+      {
+       "p": "Find the two perfect squares on each side of $40$."
+      },
       {
        "f": "[[nl 5 8 | √40: {6.325}]]",
        "c": "√40 is between √36 = 6 and √49 = 7."
       },
       {
        "w": "$6^2 = 36$ and $7^2 = 49$",
-       "r": "Find perfect squares on each side."
+       "r": "Find perfect squares on each side.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$36 < 40 < 49$, so take roots of all three"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Since $40$ is near $36$, the root should be just above $6$."
       }
      ],
      "marks": 1
@@ -501,17 +588,20 @@ window.UNITS.e7={
       {
        "t": "$-\\dfrac{5}{8}$",
        "fb": "This is a fraction.",
-       "ok": false
+       "ok": false,
+       "y": "Took the minus sign to mean it is not an ordinary fraction."
       },
       {
        "t": "$0.\\overline{3}$",
        "fb": "This equals $\\tfrac13$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought an endless decimal must be irrational, even a repeating one."
       },
       {
        "t": "$\\sqrt{81}$",
        "fb": "This equals $9$.",
-       "ok": false
+       "ok": false,
+       "y": "Did not notice that $81$ is a perfect square."
       },
       {
        "t": "$\\sqrt{7}$",
@@ -521,8 +611,22 @@ window.UNITS.e7={
      ],
      "sol": [
       {
+       "p": "Try to write each number as a whole number or a fraction. The one that cannot be is irrational."
+      },
+      {
        "w": "$\\sqrt7$ is not a whole number or fraction",
-       "r": "Check for a perfect square."
+       "r": "Check for a perfect square.",
+       "rules": [
+        [
+         "Irrational number",
+         "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+         "$7$ lies between the squares $4$ and $9$"
+        ]
+       ],
+       "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+      },
+      {
+       "k": "On a calculator $\\sqrt7 = 2.6457513\\ldots$ shows no repeating block."
       }
      ],
      "marks": 1
@@ -536,12 +640,14 @@ window.UNITS.e7={
       {
        "t": "Nothing is wrong",
        "fb": "Check by squaring.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted halving as the meaning of a square root."
       },
       {
        "t": "$\\sqrt{20}$ is $4$",
        "fb": "$4^2 = 16$.",
-       "ok": false
+       "ok": false,
+       "y": "Picked $4$ because $16$ is near $20$, although it is not exact."
       },
       {
        "t": "A square root is not half the number",
@@ -551,17 +657,32 @@ window.UNITS.e7={
       {
        "t": "$\\sqrt{20}$ is $5$",
        "fb": "$5^2 = 25$.",
-       "ok": false
+       "ok": false,
+       "y": "Guessed a root without squaring it back."
       }
      ],
      "sol": [
+      {
+       "p": "Test a square root by squaring the answer and comparing with $20$."
+      },
       {
        "f": "[[nl 3 6 | √20: {4.472}]]",
        "c": "√20 is between √16 = 4 and √25 = 5."
       },
       {
        "w": "$4^2 < 20 < 5^2$, so $\\sqrt{20}$ is between $4$ and $5$",
-       "r": "Test with squares."
+       "r": "Test with squares.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$\\sqrt{20}$ squared must be $20$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Squaring the claim gives $10^2 = 100$, five times too big."
       }
      ],
      "marks": 1
@@ -579,18 +700,32 @@ window.UNITS.e7={
        "text": "Estimate $\\sqrt{60}$ to the nearest whole number.",
        "sol": [
         {
+         "p": "Trap $60$ between two perfect squares, then see which is nearer."
+        },
+        {
          "f": "[[nl 6 9 | √60: {7.746}]]",
          "c": "√60 is between 7 and 8, and closer to 8."
         },
         {
          "w": "$7^2 = 49$ and $8^2 = 64$",
          "r": "Find the squares around $60$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$49 < 60 < 64$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$8$, because $60$ is closer to $64$",
          "r": "Compare the distances.",
          "m": "A1"
+        },
+        {
+         "k": "The halfway value $7.5$ squares to $56.25$, and $60$ is beyond it."
         }
        ],
        "ans": "$8$"
@@ -601,18 +736,32 @@ window.UNITS.e7={
        "text": "Order $5.5$, $\\sqrt{28}$ and $\\sqrt{33}$ from smallest.",
        "sol": [
         {
+         "p": "All three are positive, so their squares are in the same order as the numbers."
+        },
+        {
          "f": "[[nl 5 6 0.5 | √28: {5.292} | 5.5: {5.5} | √33: {5.745}]]",
          "c": ""
         },
         {
          "w": "$5.5^2 = 30.25$",
          "r": "Compare squares.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "squaring the roots gives $28$ and $33$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$\\sqrt{28}, 5.5, \\sqrt{33}$",
          "r": "Since $28 < 30.25 < 33$.",
          "m": "A1"
+        },
+        {
+         "k": "On the number line $\\sqrt{28}$ is near $5.3$ and $\\sqrt{33}$ near $5.7$."
         }
        ],
        "ans": "$\\sqrt{28}, 5.5, \\sqrt{33}$"
@@ -633,14 +782,28 @@ window.UNITS.e7={
        "text": "Estimate $\\sqrt{12}$ to the nearest tenth.",
        "sol": [
         {
+         "p": "First find the tenths whose squares surround $12$, then choose the nearer one."
+        },
+        {
          "w": "$3.4^2 = 11.56$ and $3.5^2 = 12.25$",
          "r": "Test tenths on both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$11.56 < 12 < 12.25$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$3.5$",
          "r": "$12$ is closer to $12.25$.",
          "m": "A1"
+        },
+        {
+         "k": "The gaps are $0.44$ below and $0.25$ above."
         }
        ],
        "ans": "$3.5$"
@@ -651,14 +814,28 @@ window.UNITS.e7={
        "text": "A square has area $30$ m². Is its side more or less than $5.5$ m?\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 30 m²]]",
        "sol": [
         {
+         "p": "The side is $\\sqrt{30}$. Instead of finding it, compare areas: square $5.5$."
+        },
+        {
          "w": "$5.5^2 = 30.25$",
          "r": "Square $5.5$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square",
+           "$P = 4s$ and $A = s^2$",
+           "side $5.5$ m"
+          ]
+         ],
+         "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
         },
         {
          "w": "Less, because $30 < 30.25$",
          "r": "Compare the areas.",
          "m": "A1"
+        },
+        {
+         "k": "A side of $5.5$ m would give $0.25$ m² more than the square has."
         }
        ],
        "ans": "Less"
@@ -679,9 +856,20 @@ window.UNITS.e7={
        "text": "Write $0.\\overline{27}$ as a fraction in simplest form.",
        "sol": [
         {
+         "p": "Two copies of the decimal with the same tail can be subtracted to remove the tail."
+        },
+        {
          "w": "$x = 0.2727\\ldots$ and $100x = 27.2727\\ldots$",
          "r": "Shift the decimal point by one full block.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Repeating decimal",
+           "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+           "the block $27$ has $n = 2$"
+          ]
+         ],
+         "y": "Moving one full block lines up the endless tails, so subtracting removes them."
         },
         {
          "w": "$99x = 27$",
@@ -692,6 +880,9 @@ window.UNITS.e7={
          "w": "$x = \\dfrac{3}{11}$",
          "r": "Divide by $99$ and simplify.",
          "m": "A1"
+        },
+        {
+         "k": "Dividing $3$ by $11$ gives $0.272727\\ldots$ again."
         }
        ],
        "ans": "$\\dfrac{3}{11}$"
@@ -702,14 +893,28 @@ window.UNITS.e7={
        "text": "Which is greater: $\\sqrt{10} + 1$ or $4$?",
        "sol": [
         {
+         "p": "Compare $\\sqrt{10}$ with a root you know exactly."
+        },
+        {
          "w": "$\\sqrt{10} > 3$",
          "r": "Compare with $\\sqrt9$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$10 > 9$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$\\sqrt{10} + 1 > 4$",
          "r": "Add $1$ to both sides.",
          "m": "R1"
+        },
+        {
+         "k": "Roughly, $\\sqrt{10}$ is $3.16$, so the left side is about $4.16$."
         }
        ],
        "ans": "$\\sqrt{10} + 1$"
@@ -1066,9 +1271,20 @@ window.UNITS.e7={
        "text": "How high up the wall does it reach? Give the answer to $3$ significant figures.",
        "sol": [
         {
+         "p": "The wall and ground meet at a right angle, so the ladder is the longest side of a right triangle."
+        },
+        {
          "w": "$h^2 + 2^2 = 6^2$",
          "r": "The ladder is the hypotenuse.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "legs $h$ and $2$, hypotenuse $6$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$h^2 = 32$",
@@ -1079,6 +1295,9 @@ window.UNITS.e7={
          "w": "$h = \\sqrt{32} = 5.66$ m",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "The height must be less than the $6$ m ladder."
         }
        ],
        "ans": "$5.66$ m"
@@ -1089,9 +1308,23 @@ window.UNITS.e7={
        "text": "To reach $5.8$ m, should the foot move closer or further?",
        "sol": [
         {
+         "p": "The ladder stays $6$ m long, so the height and the base trade off."
+        },
+        {
          "w": "Closer, because a smaller base gives a greater height",
-         "r": "Use $h^2 = 36 - b^2$.",
-         "m": "R1"
+         "r": "A smaller base leaves more of the $6^2$ for the height.",
+         "m": "R1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the two squares always add to $36$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+        },
+        {
+         "k": "At $5.8$ m the base would be $\\sqrt{36 - 33.64} \\approx 1.5$ m, less than $2$ m."
         }
        ],
        "ans": "Closer"
@@ -1425,18 +1658,32 @@ window.UNITS.e7={
        "text": "Find the diagonal of the $3$ by $4$ base.",
        "sol": [
         {
-         "f": "[[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 cm | side 4,3 4,0 3 cm | side 0,0 4,3 ?]]",
-         "c": "The base seen from above: its diagonal is the hypotenuse of a right triangle."
+         "p": "The base is a rectangle, and its diagonal cuts it into two right triangles."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 cm | side 4,3 4,0 3 cm | side 0,0 4,3 d]]",
+         "c": "The base diagonal d is the hypotenuse of this right triangle."
         },
         {
          "w": "$d^2 = 3^2 + 4^2 = 25$",
-         "r": "Use the two sides of the base.",
-         "m": "M1"
+         "r": "Let $d$ be the base diagonal, and use the two sides of the base.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "legs $3$ and $4$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$d = 5$ cm",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "The diagonal is longer than $4$ cm but shorter than $3 + 4$ cm."
         }
        ],
        "ans": "$5$ cm"
@@ -1447,18 +1694,32 @@ window.UNITS.e7={
        "text": "Find the diagonal from one corner to the opposite corner of the box.",
        "sol": [
         {
-         "f": "[[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 cm | side 5,12 5,0 12 cm | side 0,0 5,12 ?]]",
-         "c": "Stand this triangle inside the box, with the base diagonal along the bottom."
+         "p": "The base diagonal and an upright edge meet at a right angle, so use the theorem a second time."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 cm | side 5,12 5,0 12 cm | side 0,0 5,12 D]]",
+         "c": "This triangle stands upright on the base diagonal."
         },
         {
          "w": "$D^2 = 5^2 + 12^2 = 169$",
-         "r": "Use the base diagonal and the height as legs.",
-         "m": "M1"
+         "r": "Let $D$ be the box diagonal, with the base diagonal and height as legs.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "legs $5$ and $12$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$D = 13$ cm",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "All three edges at once give $9 + 16 + 144 = 169$."
         }
        ],
        "ans": "$13$ cm"
@@ -1541,7 +1802,8 @@ window.UNITS.e7={
     {
      "t": "$35$",
      "fb": "A square root is not half.",
-     "ok": false
+     "ok": false,
+     "y": "Halved $70$ instead of taking its root."
     },
     {
      "t": "$8.4$",
@@ -1551,22 +1813,38 @@ window.UNITS.e7={
     {
      "t": "$8.1$",
      "fb": "$8.1^2 = 65.61$.",
-     "ok": false
+     "ok": false,
+     "y": "Stopped at the lower square without testing which tenth fits best."
     },
     {
      "t": "$8.9$",
      "fb": "$8.9^2 = 79.21$.",
-     "ok": false
+     "ok": false,
+     "y": "Went too far toward $9$, although $70$ is nearer $64$."
     }
    ],
    "sol": [
     {
+     "p": "Narrow it to two whole numbers, then square the choices and compare with $70$."
+    },
+    {
      "w": "$8^2 = 64$ and $9^2 = 81$, so it is between $8$ and $9$",
-     "r": "Find the nearby perfect squares."
+     "r": "Find the nearby perfect squares.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$64 < 70 < 81$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
     },
     {
      "w": "$8.4^2 = 70.56$ is closest",
      "r": "Square the choices."
+    },
+    {
+     "k": "The misses are $0.56$ for $8.4$ against $4.39$ for $8.1$."
     }
    ],
    "marks": 1,
@@ -1786,14 +2064,28 @@ window.UNITS.e7={
      "text": "Estimate $\\sqrt{45}$ to the nearest integer and then to the nearest tenth.",
      "sol": [
       {
+       "p": "Find the whole numbers around $\\sqrt{45}$ first, then refine to tenths."
+      },
+      {
        "w": "$6^2 = 36$ and $7^2 = 49$, so about $7$",
        "r": "Find the closest perfect squares.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$45$ is nearer $49$ than $36$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$\\sqrt{45} \\approx 6.7$",
        "r": "$6.7^2 = 44.89$.",
        "m": "A1"
+      },
+      {
+       "k": "The next tenth, $6.8$, squares to $46.24$, which is farther from $45$."
       }
      ],
      "ans": "$7$; $6.7$"
@@ -1804,6 +2096,9 @@ window.UNITS.e7={
      "text": "Write $\\sqrt{45}$, $6.5$ and $\\dfrac{27}{4}$ in order from least to greatest.",
      "sol": [
       {
+       "p": "Change all three numbers to decimals, then they are easy to compare."
+      },
+      {
        "w": "$\\sqrt{45} \\approx 6.71$ and $\\dfrac{27}{4} = 6.75$",
        "r": "Write each as a decimal.",
        "m": "M1"
@@ -1812,6 +2107,9 @@ window.UNITS.e7={
        "w": "$6.5, \\sqrt{45}, \\dfrac{27}{4}$",
        "r": "Put them in order.",
        "m": "A1"
+      },
+      {
+       "k": "Squared, the three are $42.25$, $45$ and $45.5625$."
       }
      ],
      "ans": "$6.5, \\sqrt{45}, \\dfrac{27}{4}$"
@@ -1996,14 +2294,32 @@ window.UNITS.e7={
      "text": "Write the side length as a square root and estimate it to the nearest tenth.",
      "sol": [
       {
+       "p": "A square's area is side times side, so the side is the square root of the area."
+      },
+      {
        "w": "$s = \\sqrt{72}$",
-       "r": "The side is the square root of the area.",
-       "m": "M1"
+       "r": "Let $s$ be the side length in cm, marked below.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square",
+         "$P = 4s$ and $A = s^2$",
+         "$s^2 = 72$"
+        ]
+       ],
+       "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+      },
+      {
+       "f": "[[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s | side 5,5 5,0 s | name 2.5,2.5 72 cm²]]",
+       "c": "Each side of the square has length s."
       },
       {
        "w": "$s \\approx 8.5$ cm",
        "r": "$8.5^2 = 72.25$.",
        "m": "A1"
+      },
+      {
+       "k": "A side of $8$ would give $64$ and a side of $9$ would give $81$."
       }
      ],
      "ans": "$\\sqrt{72} \\approx 8.5$ cm"
@@ -2014,9 +2330,24 @@ window.UNITS.e7={
      "text": "Find the length of the diagonal.",
      "sol": [
       {
+       "p": "The diagonal splits the square into two right triangles with the sides as legs."
+      },
+      {
+       "f": "[[geo auto 170 160 | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 s | side 5,5 5,0 s | side 0,0 5,5 d]]",
+       "c": "The diagonal d cuts the square into two right triangles."
+      },
+      {
        "w": "$d^2 = s^2 + s^2 = 72 + 72$",
-       "r": "The diagonal is the hypotenuse with both sides as legs.",
-       "m": "M1"
+       "r": "Let $d$ be the diagonal, the hypotenuse with both sides as legs.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "both legs are $s$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$d^2 = 144$",
@@ -2027,6 +2358,9 @@ window.UNITS.e7={
        "w": "$d = 12$ cm",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "The diagonal $12$ cm is longer than the side of about $8.5$ cm."
       }
      ],
      "ans": "$12$ cm"
@@ -2052,9 +2386,20 @@ window.UNITS.e7={
      "text": "Find the length of the cable to the nearest tenth of a meter.",
      "sol": [
       {
+       "p": "The pole is upright on flat ground, so the cable is a hypotenuse."
+      },
+      {
        "w": "$c^2 = 9^2 + 7^2$",
        "r": "Use the Pythagorean theorem.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "legs $9$ and $7$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$c^2 = 130$",
@@ -2065,6 +2410,9 @@ window.UNITS.e7={
        "w": "$c \\approx 11.4$ m",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "The cable is longer than the pole but shorter than $9 + 7$ m."
       }
      ],
      "ans": "$11.4$ m"
@@ -2075,14 +2423,32 @@ window.UNITS.e7={
      "text": "A cable of $12$ m is used instead, with the same pole. How far from the base is it fixed, to the nearest tenth?",
      "sol": [
       {
+       "p": "Now the cable and pole are known and the ground distance is the missing leg."
+      },
+      {
+       "f": "[[geo auto 190 190 | poly 0,0 7.9,0 0,9 | rt 0,0 7.9,0 0,9 | side 0,0 7.9,0 x | side 0,9 7.9,0 12 m | side 0,0 0,9 9 m]]",
+       "c": "The 12 m cable is fixed x meters from the base of the pole."
+      },
+      {
        "w": "$x^2 = 12^2 - 9^2 = 63$",
-       "r": "Subtract the pole's square from the cable's square.",
-       "m": "M1"
+       "r": "Let $x$ be the ground distance, and subtract the pole's square.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$x^2 + 9^2 = 12^2$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$x \\approx 7.9$ m",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "A longer cable than in (a) lands farther than $7$ m out."
       }
      ],
      "ans": "$7.9$ m"
@@ -2170,12 +2536,14 @@ window.UNITS.e7={
     {
      "t": "$\\dfrac{22}{7}$",
      "fb": "A fraction of integers is rational.",
-     "ok": false
+     "ok": false,
+     "y": "Mistook $\\dfrac{22}{7}$ for $\\pi$, which it only approximates."
     },
     {
      "t": "$0.\\overline{36}$",
      "fb": "A repeating decimal is rational.",
-     "ok": false
+     "ok": false,
+     "y": "Took an endless repeating decimal to be irrational."
     },
     {
      "t": "$\\sqrt{8}$",
@@ -2185,13 +2553,28 @@ window.UNITS.e7={
     {
      "t": "$\\sqrt{81}$",
      "fb": "It equals $9$.",
-     "ok": false
+     "ok": false,
+     "y": "Saw a root sign and did not test for a perfect square."
     }
    ],
    "sol": [
     {
+     "p": "A number is irrational when no fraction of whole numbers equals it."
+    },
+    {
      "w": "$\\sqrt8 = 2.828\\ldots$ never ends and never repeats",
-     "r": "An irrational number cannot be written as a fraction."
+     "r": "An irrational number cannot be written as a fraction.",
+     "rules": [
+      [
+       "Irrational number",
+       "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+       "$8$ is not a perfect square"
+      ]
+     ],
+     "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+    },
+    {
+     "k": "Each of the other three can be written as a fraction: $\\dfrac91$, $\\dfrac{4}{11}$ and $\\dfrac{22}{7}$."
     }
    ],
    "marks": 1,
@@ -2399,14 +2782,28 @@ window.UNITS.e7={
      "text": "Between which two whole numbers is its side length?",
      "sol": [
       {
+       "p": "Trap $150$ between the squares of two whole numbers next to each other."
+      },
+      {
        "w": "$12^2 = 144$ and $13^2 = 169$",
        "r": "Find the perfect squares around $150$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$144 < 150 < 169$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "Between $12$ and $13$",
        "r": "$144 < 150 < 169$.",
        "m": "A1"
+      },
+      {
+       "k": "Since $150$ is close to $144$, the side is only a little over $12$ cm."
       }
      ],
      "ans": "between $12$ and $13$"
@@ -2417,14 +2814,36 @@ window.UNITS.e7={
      "text": "Estimate the side to the nearest tenth and say if it is rational.",
      "sol": [
       {
+       "p": "Test the tenths just above $12$, then ask whether $150$ is a perfect square."
+      },
+      {
        "w": "$12.2^2 = 148.84$ and $12.3^2 = 151.29$, so $12.2$",
        "r": "Check which is closer.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "the side is $\\sqrt{150}$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "Irrational",
        "r": "$150$ is not a perfect square.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Irrational number",
+         "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+         "no whole number squares to $150$"
+        ]
+       ],
+       "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+      },
+      {
+       "k": "The misses are $1.16$ for $12.2$ and $1.29$ for $12.3$."
       }
      ],
      "ans": "$12.2$ cm; irrational"
@@ -2593,19 +3012,37 @@ window.UNITS.e7={
      "text": "Find the height of the roof.",
      "sol": [
       {
+       "p": "The height from the top drops to the middle of the base and makes a right triangle."
+      },
+      {
        "w": "The height splits the base into two parts of $8$ m",
        "r": "An isosceles triangle is symmetric.",
        "m": "M1"
       },
       {
+       "f": "[[geo auto 260 150 | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 m | side 8,6 8,0 h | side 0,0 8,6 10 m]]",
+       "c": "This is the left half of the roof, with height h."
+      },
+      {
        "w": "$h^2 = 10^2 - 8^2 = 36$",
-       "r": "Use the Pythagorean theorem.",
-       "m": "A1"
+       "r": "Let $h$ be the height, a leg of each half.",
+       "m": "A1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "hypotenuse $10$, leg $8$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$h = 6$ m",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "The sides $6$, $8$, $10$ are twice the familiar $3$, $4$, $5$."
       }
      ],
      "ans": "$6$ m"
@@ -2616,14 +3053,28 @@ window.UNITS.e7={
      "text": "Find the area of the triangle.",
      "sol": [
       {
+       "p": "The whole base and the height just found give the area."
+      },
+      {
        "w": "$\\dfrac12 \\times 16 \\times 6$",
        "r": "Use half of base times height.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "$b = 16$ and height $6$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
       },
       {
        "w": "$48$ m²",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Each half of the roof is $24$ m²."
       }
      ],
      "ans": "$48$ m²"
@@ -2649,14 +3100,32 @@ window.UNITS.e7={
      "text": "Find the length of the diagonal of the base, to the nearest tenth.",
      "sol": [
       {
+       "p": "The base of the box is a rectangle, so its diagonal is a hypotenuse."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12,0 12,4 | rt 12,0 0,0 12,4 | side 12,0 0,0 12 cm | side 12,4 12,0 4 cm | side 0,0 12,4 b]]",
+       "c": "The diagonal b of the base rectangle."
+      },
+      {
        "w": "$b^2 = 12^2 + 4^2 = 160$",
-       "r": "Use the base rectangle.",
-       "m": "M1"
+       "r": "Let $b$ be the base diagonal of the rectangle.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "legs $12$ and $4$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$b \\approx 12.6$ cm",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "The diagonal is just over the $12$ cm length."
       }
      ],
      "ans": "$12.6$ cm"
@@ -2667,9 +3136,24 @@ window.UNITS.e7={
      "text": "A thin rod is $13$ cm long. Does it fit from one corner to the opposite corner?",
      "sol": [
       {
+       "p": "Stand a second right triangle on the base diagonal, with the height as its other leg."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12.6,0 12.6,3 | rt 12.6,0 0,0 12.6,3 | side 12.6,0 0,0 b | side 12.6,3 12.6,0 3 cm | side 0,0 12.6,3 d]]",
+       "c": "The right triangle that stands on the base diagonal."
+      },
+      {
        "w": "$d^2 = 160 + 3^2 = 169$",
-       "r": "The space diagonal has the base diagonal and the height as legs.",
-       "m": "M1"
+       "r": "Let $d$ be the space diagonal, with $b$ and the height as legs.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$b^2 = 160$ and height $3$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$d = 13$ cm",
@@ -2680,6 +3164,9 @@ window.UNITS.e7={
        "w": "Yes, exactly",
        "r": "The rod is as long as the diagonal.",
        "m": "R1"
+      },
+      {
+       "k": "A rod thicker than a line would not quite fit, since there is no spare length."
       }
      ],
      "ans": "Yes"

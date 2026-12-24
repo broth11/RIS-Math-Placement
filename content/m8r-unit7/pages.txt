@@ -4,22 +4,33 @@ Find square and cube roots and use them to solve.
 @@mcq Evaluate
 What is $20 - 3\sqrt{25} + \sqrt[3]{-27}$?
 * $2$ :: $20 - 15 - 3 = 2$.
-- $8$ :: The cube root of $-27$ is $-3$, not $3$.
-- $82$ :: Multiply before subtracting.
-- $-58$ :: $\sqrt{25}$ is $5$, not $25$.
+- $8$ :: The cube root of $-27$ is $-3$, not $3$. ::: Took the cube root of a negative number to be positive.
+- $82$ :: Multiply before subtracting. ::: Subtracted $3$ from $20$ before multiplying.
+- $-58$ :: $\sqrt{25}$ is $5$, not $25$. ::: Squared $5$ where a square root was asked for.
+~plan Deal with the two roots first, then multiply, then add and subtract from left to right.
 >> $20 - 3(5) + (-3) = 2$ || Find the roots, then follow the order of operations.
+~rule Meaning of an nth root | $5^2 = 25$ and $(-3)^3 = -27$
+~check In order: $20$, take $15$ to get $5$, then take $3$.
 ?? 20-3*5+(-3)==2
 @@frq Advanced | Fractions and equations
 (a) [2] Solve $x^2 = \dfrac{49}{100}$.
+~plan Undo the squaring with a square root, remembering that two numbers have the same square.
 >> $x = \pm\sqrt{\dfrac{49}{100}}$ || Take both square roots. || M1
+~rule Square roots of a number | $a = \dfrac{49}{100}$
 >> $x = \pm \dfrac{7}{10}$ || Take the root of top and bottom. || A1
+~rule Quotient of roots | $\sqrt{49} = 7$ and $\sqrt{100} = 10$
+~check Squaring $-0.7$ gives $0.49$, the same as squaring $0.7$.
 = $x = \pm \dfrac{7}{10}$
 ?? R(7,10)**2==R(49,100)
 (b) [2] A cube has volume $216$ cm³. Find the area of one face.
 
 [[solid box 6 6 6 | cap volume 216 cm³]]
+~plan Volume gives the edge of the cube, and the edge gives the face area.
 >> Side $= \sqrt[3]{216} = 6$ cm || Take the cube root. || M1
+~rule Meaning of an nth root | $6^3 = 216$
 >> Face area $= 36$ cm² || Square the side. || A1
+~skip rule: a face is a square of side $6$
+~check Six layers of $36$ unit cubes make $216$.
 = $36$ cm²
 ?? 6**3==216 and 6**2==36
 
@@ -28,72 +39,108 @@ Estimate a square root between whole numbers, classify real numbers, and write r
 @@mcq Repeating decimal
 Which fraction equals $0.\overline{4}$?
 * $\dfrac{4}{9}$ :: $4 \div 9 = 0.444\ldots$
-- $\dfrac{4}{10}$ :: This is $0.4$, which stops.
-- $\dfrac{1}{4}$ :: This is $0.25$.
-- $\dfrac{44}{100}$ :: This is $0.44$, which stops.
+- $\dfrac{4}{10}$ :: This is $0.4$, which stops. ::: Read the repeating decimal as if it stopped after one place.
+- $\dfrac{1}{4}$ :: This is $0.25$. ::: Took the digit $4$ to mean a quarter.
+- $\dfrac{44}{100}$ :: This is $0.44$, which stops. ::: Stopped the decimal after two places.
+~plan Call the decimal $x$. Multiplying by $10$ moves one digit and leaves the same endless tail.
 >> $10x - x = 4$, so $x = \dfrac49$ || Let $x = 0.444\ldots$ and subtract.
+~rule Repeating decimal | the block is one digit, so $n = 1$
+~check Dividing $4$ by $9$ leaves remainder $4$ each time, so the digit $4$ repeats for ever.
 ?? R(4,9)*10-R(4,9)==4
 @@mcq Key idea
 Between which two whole numbers is $\sqrt{40}$?
 * $6$ and $7$ :: $36 < 40 < 49$.
-- $5$ and $6$ :: $36$ is larger than $40$ is not true.
-- $19$ and $21$ :: A root is not half.
-- $39$ and $41$ :: That is $40$, not its root.
+- $5$ and $6$ :: $36$ is larger than $40$ is not true. ::: Chose an interval that ends before reaching $40$.
+- $19$ and $21$ :: A root is not half. ::: Halved $40$ and chose numbers around it.
+- $39$ and $41$ :: That is $40$, not its root. ::: Looked for numbers around $40$ and ignored the root sign.
+~plan Find the two perfect squares on each side of $40$.
 >> [[nl 5 8 | √40: {6.325}]] || √40 is between √36 = 6 and √49 = 7.
 >> $6^2 = 36$ and $7^2 = 49$ || Find perfect squares on each side.
+~rule Meaning of an nth root | $36 < 40 < 49$, so take roots of all three
+~check Since $40$ is near $36$, the root should be just above $6$.
 ?? 6**2<40<7**2
 @@mcq Definition
 Which number is irrational?
 * $\sqrt{7}$ :: $7$ is not a perfect square.
-- $\sqrt{81}$ :: This equals $9$.
-- $0.\overline{3}$ :: This equals $\tfrac13$.
-- $-\dfrac{5}{8}$ :: This is a fraction.
+- $\sqrt{81}$ :: This equals $9$. ::: Did not notice that $81$ is a perfect square.
+- $0.\overline{3}$ :: This equals $\tfrac13$. ::: Thought an endless decimal must be irrational, even a repeating one.
+- $-\dfrac{5}{8}$ :: This is a fraction. ::: Took the minus sign to mean it is not an ordinary fraction.
+~plan Try to write each number as a whole number or a fraction. The one that cannot be is irrational.
 >> $\sqrt7$ is not a whole number or fraction || Check for a perfect square.
+~rule Irrational number | $7$ lies between the squares $4$ and $9$
+~check On a calculator $\sqrt7 = 2.6457513\ldots$ shows no repeating block.
 @@mcq Common mistake
 A student says $\sqrt{20}$ is $10$. What is wrong?
 * A square root is not half the number :: $10^2 = 100$, not $20$.
-- $\sqrt{20}$ is $5$ :: $5^2 = 25$.
-- $\sqrt{20}$ is $4$ :: $4^2 = 16$.
-- Nothing is wrong :: Check by squaring.
+- $\sqrt{20}$ is $5$ :: $5^2 = 25$. ::: Guessed a root without squaring it back.
+- $\sqrt{20}$ is $4$ :: $4^2 = 16$. ::: Picked $4$ because $16$ is near $20$, although it is not exact.
+- Nothing is wrong :: Check by squaring. ::: Accepted halving as the meaning of a square root.
+~plan Test a square root by squaring the answer and comparing with $20$.
 >> [[nl 3 6 | √20: {4.472}]] || √20 is between √16 = 4 and √25 = 5.
 >> $4^2 < 20 < 5^2$, so $\sqrt{20}$ is between $4$ and $5$ || Test with squares.
+~rule Meaning of an nth root | $\sqrt{20}$ squared must be $20$
+~check Squaring the claim gives $10^2 = 100$, five times too big.
 ?? 4**2<20<5**2
 @@frq Basic | Nearest whole number
 (a) [2] Estimate $\sqrt{60}$ to the nearest whole number.
+~plan Trap $60$ between two perfect squares, then see which is nearer.
 >> [[nl 6 9 | √60: {7.746}]] || √60 is between 7 and 8, and closer to 8.
 >> $7^2 = 49$ and $8^2 = 64$ || Find the squares around $60$. || M1
+~rule Meaning of an nth root | $49 < 60 < 64$
 >> $8$, because $60$ is closer to $64$ || Compare the distances. || A1
+~skip rule: the second step compares
+~check The halfway value $7.5$ squares to $56.25$, and $60$ is beyond it.
 = $8$
 ?? abs(60-64)<abs(60-49)
 (b) [2] Order $5.5$, $\sqrt{28}$ and $\sqrt{33}$ from smallest.
+~plan All three are positive, so their squares are in the same order as the numbers.
 >> [[nl 5 6 0.5 | √28: {5.292} | 5.5: {5.5} | √33: {5.745}]]
 >> $5.5^2 = 30.25$ || Compare squares. || M1
+~rule Meaning of an nth root | squaring the roots gives $28$ and $33$
 >> $\sqrt{28}, 5.5, \sqrt{33}$ || Since $28 < 30.25 < 33$. || A1
+~skip rule: the second step orders the squares
+~check On the number line $\sqrt{28}$ is near $5.3$ and $\sqrt{33}$ near $5.7$.
 = $\sqrt{28}, 5.5, \sqrt{33}$
 ?? sqrt(28)<R(11,2)<sqrt(33)
 @@frq On-level | To one decimal place
 (a) [2] Estimate $\sqrt{12}$ to the nearest tenth.
+~plan First find the tenths whose squares surround $12$, then choose the nearer one.
 >> $3.4^2 = 11.56$ and $3.5^2 = 12.25$ || Test tenths on both sides. || M1
+~rule Meaning of an nth root | $11.56 < 12 < 12.25$
 >> $3.5$ || $12$ is closer to $12.25$. || A1
+~skip rule: the second step compares distances
+~check The gaps are $0.44$ below and $0.25$ above.
 = $3.5$
 ?? near(sqrt(12).evalf(),3.46) and abs(12-12.25)<abs(12-11.56)
 (b) [2] A square has area $30$ m². Is its side more or less than $5.5$ m?
 
 [[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 30 m²]]
+~plan The side is $\sqrt{30}$. Instead of finding it, compare areas: square $5.5$.
 >> $5.5^2 = 30.25$ || Square $5.5$. || M1
+~rule Square | side $5.5$ m
 >> Less, because $30 < 30.25$ || Compare the areas. || A1
+~skip rule: a smaller square has a shorter side
+~check A side of $5.5$ m would give $0.25$ m² more than the square has.
 = Less
 ?? 30<R(11,2)**2
 @@frq Advanced | Fractions from decimals
 (a) [3] Write $0.\overline{27}$ as a fraction in simplest form.
+~plan Two copies of the decimal with the same tail can be subtracted to remove the tail.
 >> $x = 0.2727\ldots$ and $100x = 27.2727\ldots$ || Shift the decimal point by one full block. || M1
+~rule Repeating decimal | the block $27$ has $n = 2$
 >> $99x = 27$ || Subtract the first equation from the second. || M1
 >> $x = \dfrac{3}{11}$ || Divide by $99$ and simplify. || A1
+~skip rule: these subtract and simplify
+~check Dividing $3$ by $11$ gives $0.272727\ldots$ again.
 = $\dfrac{3}{11}$
 ?? R(27,99)==R(3,11)
 (b) [2] Which is greater: $\sqrt{10} + 1$ or $4$?
+~plan Compare $\sqrt{10}$ with a root you know exactly.
 >> $\sqrt{10} > 3$ || Compare with $\sqrt9$. || M1
+~rule Meaning of an nth root | $10 > 9$
 >> $\sqrt{10} + 1 > 4$ || Add $1$ to both sides. || R1
+~skip rule: adding keeps the order
+~check Roughly, $\sqrt{10}$ is $3.16$, so the left side is about $4.16$.
 = $\sqrt{10} + 1$
 ?? sqrt(10)+1>4
 
@@ -106,13 +153,20 @@ A $6$ m ladder leans against a wall. Its foot is $2$ m from the wall.
 [[geo auto | seg -0.8,0 2.5,0 | seg 2,0 2,6.339 | bold 0,0 2,5.66 | rt 2,0 0,0 2,5.66 | side 2,0 0,0 2 m | side 2,5.66 2,0 h | side 0,0 2,5.66 6 m]]
 
 (a) [3] How high up the wall does it reach? Give the answer to $3$ significant figures.
+~plan The wall and ground meet at a right angle, so the ladder is the longest side of a right triangle.
 >> $h^2 + 2^2 = 6^2$ || The ladder is the hypotenuse. || M1
+~rule Pythagorean theorem | legs $h$ and $2$, hypotenuse $6$
 >> $h^2 = 32$ || Subtract $4$. || M1
 >> $h = \sqrt{32} = 5.66$ m || Take the square root. || A1
+~skip rule: these solve for $h$
+~check The height must be less than the $6$ m ladder.
 = $5.66$ m
 ?? near(sqrt(32).evalf(),5.66)
 (b) [1] To reach $5.8$ m, should the foot move closer or further?
->> Closer, because a smaller base gives a greater height || Use $h^2 = 36 - b^2$. || R1
+~plan The ladder stays $6$ m long, so the height and the base trade off.
+>> Closer, because a smaller base gives a greater height || A smaller base leaves more of the $6^2$ for the height. || R1
+~rule Pythagorean theorem | the two squares always add to $36$
+~check At $5.8$ m the base would be $\sqrt{36 - 33.64} \approx 1.5$ m, less than $2$ m.
 = Closer
 ?? 36-1.5**2>5.66**2
 
@@ -125,14 +179,22 @@ A box is $3$ cm by $4$ cm by $12$ cm.
 [[solid box 5 5 9 | w 4 cm | d 3 cm | h 12 cm]]
 
 (a) [2] Find the diagonal of the $3$ by $4$ base.
->> [[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 cm | side 4,3 4,0 3 cm | side 0,0 4,3 ?]] || The base seen from above: its diagonal is the hypotenuse of a right triangle.
->> $d^2 = 3^2 + 4^2 = 25$ || Use the two sides of the base. || M1
+~plan The base is a rectangle, and its diagonal cuts it into two right triangles.
+>> [[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 cm | side 4,3 4,0 3 cm | side 0,0 4,3 d]] || The base diagonal d is the hypotenuse of this right triangle.
+>> $d^2 = 3^2 + 4^2 = 25$ || Let $d$ be the base diagonal, and use the two sides of the base. || M1
+~rule Pythagorean theorem | legs $3$ and $4$
 >> $d = 5$ cm || Take the square root. || A1
+~skip rule: this finishes with a root
+~check The diagonal is longer than $4$ cm but shorter than $3 + 4$ cm.
 = $5$ cm
 ?? 9+16==25
 (b) [2] Find the diagonal from one corner to the opposite corner of the box.
->> [[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 cm | side 5,12 5,0 12 cm | side 0,0 5,12 ?]] || Stand this triangle inside the box, with the base diagonal along the bottom.
->> $D^2 = 5^2 + 12^2 = 169$ || Use the base diagonal and the height as legs. || M1
+~plan The base diagonal and an upright edge meet at a right angle, so use the theorem a second time.
+>> [[geo auto | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 5 cm | side 5,12 5,0 12 cm | side 0,0 5,12 D]] || This triangle stands upright on the base diagonal.
+>> $D^2 = 5^2 + 12^2 = 169$ || Let $D$ be the box diagonal, with the base diagonal and height as legs. || M1
+~rule Pythagorean theorem | legs $5$ and $12$
 >> $D = 13$ cm || Take the square root. || A1
+~skip rule: this finishes with a root
+~check All three edges at once give $9 + 16 + 144 = 169$.
 = $13$ cm
 ?? 25+144==169

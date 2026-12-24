@@ -1671,7 +1671,8 @@ window.UNITS.t2={
            "$(a^m)^n = a^{mn}$",
            "$(3^3)^m = 3^{3m}$ and $(3^2)^n = 3^{2n}$"
           ]
-         ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$3^{3m - 2n}$",
@@ -1710,7 +1711,8 @@ window.UNITS.t2={
            "$(ab)^n = a^n b^n$",
            "$a = 9$, $b = k^6$, $n = 3/2$"
           ]
-         ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "w": "$\\dfrac{27k^9}{3k^{-2}}$",

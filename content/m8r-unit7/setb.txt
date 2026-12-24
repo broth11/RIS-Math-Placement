@@ -2,10 +2,13 @@
 @@mcq 2 | Irrational
 Which number is irrational?
 * $\sqrt{8}$ :: $8$ is not a perfect square.
-- $\sqrt{81}$ :: It equals $9$.
-- $0.\overline{36}$ :: A repeating decimal is rational.
-- $\dfrac{22}{7}$ :: A fraction of integers is rational.
+- $\sqrt{81}$ :: It equals $9$. ::: Saw a root sign and did not test for a perfect square.
+- $0.\overline{36}$ :: A repeating decimal is rational. ::: Took an endless repeating decimal to be irrational.
+- $\dfrac{22}{7}$ :: A fraction of integers is rational. ::: Mistook $\dfrac{22}{7}$ for $\pi$, which it only approximates.
+~plan A number is irrational when no fraction of whole numbers equals it.
 >> $\sqrt8 = 2.828\ldots$ never ends and never repeats || An irrational number cannot be written as a fraction.
+~rule Irrational number | $8$ is not a perfect square
+~check Each of the other three can be written as a fraction: $\dfrac91$, $\dfrac{4}{11}$ and $\dfrac{22}{7}$.
 ?? sqrt(8).is_irrational==True
 @@shared 3 | b-pyth-m
 @@shared 4 | b-use-m
@@ -13,13 +16,21 @@ Which number is irrational?
 @@frq 2 | On-level | Between two integers
 A square tile has an area of $150$ cm².
 (a) [2] Between which two whole numbers is its side length?
+~plan Trap $150$ between the squares of two whole numbers next to each other.
 >> $12^2 = 144$ and $13^2 = 169$ || Find the perfect squares around $150$. || M1
+~rule Meaning of an nth root | $144 < 150 < 169$
 >> Between $12$ and $13$ || $144 < 150 < 169$. || A1
+~skip rule: the second step states the interval
+~check Since $150$ is close to $144$, the side is only a little over $12$ cm.
 = between $12$ and $13$
 ?? 12**2<150<13**2
 (b) [2] Estimate the side to the nearest tenth and say if it is rational.
+~plan Test the tenths just above $12$, then ask whether $150$ is a perfect square.
 >> $12.2^2 = 148.84$ and $12.3^2 = 151.29$, so $12.2$ || Check which is closer. || M1
+~rule Meaning of an nth root | the side is $\sqrt{150}$
 >> Irrational || $150$ is not a perfect square. || R1
+~rule Irrational number | no whole number squares to $150$
+~check The misses are $1.16$ for $12.2$ and $1.29$ for $12.3$.
 = $12.2$ cm; irrational
 ?? abs(sqrt(150)-12.2)<0.05
 @@shared 3 | b-pyth-f
@@ -30,14 +41,23 @@ A roof is an isosceles triangle with base $16$ m and two equal sides of $10$ m.
 [[geo auto 260 150 | poly 0,0 16,0 8,6 | dash 8,6 8,0 | rt 8,0 16,0 8,6 | side 16,0 0,0 16 m | side 8,6 16,0 10 m | side 0,0 8,6 10 m]]
 
 (a) [3] Find the height of the roof.
+~plan The height from the top drops to the middle of the base and makes a right triangle.
 >> The height splits the base into two parts of $8$ m || An isosceles triangle is symmetric. || M1
->> $h^2 = 10^2 - 8^2 = 36$ || Use the Pythagorean theorem. || A1
+>> [[geo auto 260 150 | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 m | side 8,6 8,0 h | side 0,0 8,6 10 m]] || This is the left half of the roof, with height h.
+>> $h^2 = 10^2 - 8^2 = 36$ || Let $h$ be the height, a leg of each half. || A1
+~rule Pythagorean theorem | hypotenuse $10$, leg $8$
 >> $h = 6$ m || Take the square root. || A1
+~skip rule: these split and take the root
+~check The sides $6$, $8$, $10$ are twice the familiar $3$, $4$, $5$.
 = $6$ m
 ?? 10**2-8**2==36
 (b) [2] Find the area of the triangle.
+~plan The whole base and the height just found give the area.
 >> $\dfrac12 \times 16 \times 6$ || Use half of base times height. || M1
+~rule Area of a triangle | $b = 16$ and height $6$
 >> $48$ m² || Work out the value. || A1
+~skip rule: this finishes the product
+~check Each half of the roof is $24$ m².
 = $48$ m²
 ?? R(16*6,2)==48
 @@frq 4,2 | Multistage | Inside a box
@@ -46,13 +66,23 @@ A box is $12$ cm long, $4$ cm wide and $3$ cm high.
 [[solid box 12 4 3 | w 12 cm | d 4 cm | h 3 cm]]
 
 (a) [2] Find the length of the diagonal of the base, to the nearest tenth.
->> $b^2 = 12^2 + 4^2 = 160$ || Use the base rectangle. || M1
+~plan The base of the box is a rectangle, so its diagonal is a hypotenuse.
+>> [[geo auto | poly 0,0 12,0 12,4 | rt 12,0 0,0 12,4 | side 12,0 0,0 12 cm | side 12,4 12,0 4 cm | side 0,0 12,4 b]] || The diagonal b of the base rectangle.
+>> $b^2 = 12^2 + 4^2 = 160$ || Let $b$ be the base diagonal of the rectangle. || M1
+~rule Pythagorean theorem | legs $12$ and $4$
 >> $b \approx 12.6$ cm || Take the square root. || A1
+~skip rule: this finishes with a root
+~check The diagonal is just over the $12$ cm length.
 = $12.6$ cm
 ?? abs(sqrt(160)-12.6)<0.05
 (b) [3] A thin rod is $13$ cm long. Does it fit from one corner to the opposite corner?
->> $d^2 = 160 + 3^2 = 169$ || The space diagonal has the base diagonal and the height as legs. || M1
+~plan Stand a second right triangle on the base diagonal, with the height as its other leg.
+>> [[geo auto | poly 0,0 12.6,0 12.6,3 | rt 12.6,0 0,0 12.6,3 | side 12.6,0 0,0 b | side 12.6,3 12.6,0 3 cm | side 0,0 12.6,3 d]] || The right triangle that stands on the base diagonal.
+>> $d^2 = 160 + 3^2 = 169$ || Let $d$ be the space diagonal, with $b$ and the height as legs. || M1
+~rule Pythagorean theorem | $b^2 = 160$ and height $3$
 >> $d = 13$ cm || Take the square root. || A1
 >> Yes, exactly || The rod is as long as the diagonal. || R1
+~skip rule: these take the root and compare
+~check A rod thicker than a line would not quite fit, since there is no spare length.
 = Yes
 ?? 160+9==169

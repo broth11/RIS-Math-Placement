@@ -159,3 +159,8 @@ Function | each input has exactly one output | A function is something you can r
 Linear function | equal steps in $x$ give equal changes in $y$, so $y = mx + b$ | Each step of $1$ across adds the same $m$, which keeps every point on one straight line.
 Shape of a graph | rising: $y$ increases; flat: $y$ stays the same; falling: $y$ decreases | Reading from left to right, $x$ only moves forward, so the height alone shows the change.
 Square | $P = 4s$ and $A = s^2$ | A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares.
+
+# Real numbers
+Square roots of a number | $x^2 = a$ with $a > 0$ gives $x = \pm\sqrt{a}$ | A negative number squared is positive, so both signs give back $a$.
+Irrational number | cannot be written as a fraction of whole numbers: its decimal never ends and never repeats | A fraction's long division has only so many remainders, so its decimal must stop or repeat.
+Repeating decimal | if a block of $n$ digits repeats, $10^n x - x$ is a whole number | Moving one full block lines up the endless tails, so subtracting removes them.
