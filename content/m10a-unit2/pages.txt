@@ -400,86 +400,130 @@ Factor with common factors, differences of squares, and sums and differences of 
 @@mcq Key idea
 Which is the correct factorization of $x^3 + 27$?
 * $(x + 3)(x^2 - 3x + 9)$ :: The pattern is $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$.
-- $(x + 3)^3$ :: This expands to $x^3 + 9x^2 + 27x + 27$.
-- $(x + 3)(x^2 + 3x + 9)$ :: The middle sign is the opposite of the sign in the first bracket.
-- $(x + 3)(x^2 - 6x + 9)$ :: The middle term is $ab$, not $2ab$.
+- $(x + 3)^3$ :: This expands to $x^3 + 9x^2 + 27x + 27$. ::: Cubed each term inside one bracket, as if powers passed through a sum.
+- $(x + 3)(x^2 + 3x + 9)$ :: The middle sign is the opposite of the sign in the first bracket. ::: Gave the middle term the same sign as the first bracket.
+- $(x + 3)(x^2 - 6x + 9)$ :: The middle term is $ab$, not $2ab$. ::: Used $2ab$, which belongs to a squared bracket.
+~plan Both terms are cubes, $x^3$ and $3^3$. A sum of cubes has its own pattern.
 >> [[area x² −3x 9 | x 3 | x³ −3x² 9x ; 3x² −9x 27]] || The middle parts cancel in pairs, which leaves x³ + 27.
->> $x^3 + 27 = x^3 + 3^3$ || Write both terms as cubes: $a = x$ and $b = 3$.
->> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || Write the pattern for a sum of cubes.
->> $(x + 3)(x^2 - 3x + 9)$ || Substitute $a$ and $b$.
->> $x^3 - 3x^2 + 9x + 3x^2 - 9x + 27 = x^3 + 27$ || Check by expanding. The middle terms cancel.
+>> $x^3 + 27 = x^3 + 3^3$ || Write both terms as cubes.
+>> $(x + 3)(x^2 - 3x + 9)$ || Fill $x$ and $3$ into the pattern.
+~rule Sum of cubes | $a = x$, $b = 3$
+~check Expanding gives $x^3 - 3x^2 + 9x + 3x^2 - 9x + 27$, and the middle terms cancel.
 ?? expand((x+3)*(x**2-3*x+9))==x**3+27
 @@mcq First step
 What is the best first step to factor $3x^4 - 48x^2$?
 * Take out the common factor $3x^2$ :: This leaves $x^2 - 16$, a difference of squares.
-- Take square roots :: Factoring does not change the value of the expression.
-- Use a difference of cubes :: Neither term is a cube.
-- Divide both terms by $x^2$ and drop it :: A common factor must stay in the answer.
->> $3x^4 - 48x^2 = 3x^2(x^2 - 16)$ || Always look for a common factor first. Here it is $3x^2$.
->> $= 3x^2(x - 4)(x + 4)$ || Then use $a^2 - b^2 = (a - b)(a + b)$ with $b = 4$.
+- Take square roots :: Factoring does not change the value of the expression. ::: Treated an expression like an equation that can be square rooted.
+- Use a difference of cubes :: Neither term is a cube. ::: Saw powers and assumed that they were cubes.
+- Divide both terms by $x^2$ and drop it :: A common factor must stay in the answer. ::: Threw away a factor, which changes the expression.
+~plan Look for a common factor before anything else.
+>> $3x^4 - 48x^2 = 3x^2(x^2 - 16)$ || Both terms contain $3x^2$.
+~rule Greatest common factor | it is $3x^2$
+>> $= 3x^2(x - 4)(x + 4)$ || What is left in the bracket is a difference of squares.
+~rule Difference of squares | $a = x$, $b = 4$
+~check Put $x = 1$ into each: the question gives $3 - 48$, and the answer gives $3 \times (-3) \times 5$.
 ?? expand(3*x**2*(x-4)*(x+4))==3*x**4-48*x**2
 @@mcq Common mistake
 A student writes $16x^4 - 1 = (4x^2 - 1)(4x^2 + 1)$ and stops. What should they do next?
 * Factor $4x^2 - 1$ as $(2x - 1)(2x + 1)$ :: It is another difference of squares.
-- Factor $4x^2 + 1$ as $(2x + 1)^2$ :: That expands to $4x^2 + 4x + 1$. A sum of squares does not factor over the reals.
-- Nothing, the factoring is complete :: One of the factors can still be factored.
-- Take out a common factor of $4$ :: The two terms of each bracket have no common factor.
+- Factor $4x^2 + 1$ as $(2x + 1)^2$ :: That expands to $4x^2 + 4x + 1$. A sum of squares does not factor over the reals. ::: Thought that a sum of squares factors like a perfect square.
+- Nothing, the factoring is complete :: One of the factors can still be factored. ::: Stopped too early, without looking at each bracket again.
+- Take out a common factor of $4$ :: The two terms of each bracket have no common factor. ::: Looked for a common factor where the terms share none.
+~plan A factorization is finished only when no factor can be split again. Look at each bracket.
 >> $4x^2 - 1 = (2x)^2 - 1^2 = (2x - 1)(2x + 1)$ || Check each factor again. This one is a difference of squares.
+~rule Difference of squares | $a = 2x$, $b = 1$
 >> $4x^2 + 1$ has no real factors || It is a sum of squares, so it is never $0$ for real $x$.
+~rule A square is never negative | $4x^2 + 1$ is at least $1$
 >> $16x^4 - 1 = (2x - 1)(2x + 1)(4x^2 + 1)$ || Write the complete factorization.
+~check At $x = 1$ the three brackets are $1$, $3$ and $5$, and $16 - 1 = 15$.
 @@mcq Conclusion
 You factor $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$. How many real solutions does $x^3 - 8 = 0$ have?
 * One :: The discriminant of $x^2 + 2x + 4$ is $-12$, so that factor has no real roots.
-- Three :: There are three complex solutions, but only one is real.
-- Two :: $x = -2$ gives $-16$, not $0$.
-- None :: $x = 2$ is a solution.
+- Three :: There are three complex solutions, but only one is real. ::: Counted the complex solutions as if they were real.
+- Two :: $x = -2$ gives $-16$, not $0$. ::: Took $-2$ as a solution because its cube has size $8$.
+- None :: $x = 2$ is a solution. ::: Saw no roots in the quadratic and forgot the linear factor.
+~plan Each factor gives its own solutions. Test whether the quadratic one has any real roots.
 >> [[plot -3 4 -16 12 | fn x^3-8 | pt 2,0 nw 2]] || The graph of y = x³ − 8 crosses the x-axis once.
 >> $x - 2 = 0$ gives $x = 2$ || The first factor gives one real solution.
->> $\Delta = b^2 - 4ac = 2^2 - 4(1)(4) = -12$ || Find the discriminant of $x^2 + 2x + 4$. It is negative, so this factor has no real roots.
+~rule Zero product property | one of the two factors must be $0$
+>> $\Delta = 2^2 - 4(1)(4) = -12$ || Find the discriminant of $x^2 + 2x + 4$. It is negative, so this factor has no real roots.
+~rule Discriminant test | $\Delta < 0$
+~check The function $x^3 - 8$ rises all the way, so it can meet the axis only once.
 ?? discriminant(x**2+2*x+4,x)==-12
 @@frq Basic | Factor completely
 (a) [2] $5x^3 - 45x$
->> $5x^3 - 45x = 5x(x^2 - 9)$ || Take out the common factor $5x$. || M1
->> $= 5x(x - 3)(x + 3)$ || Use $a^2 - b^2 = (a - b)(a + b)$ with $a = x$ and $b = 3$. || A1
+~plan Both terms contain $5x$. Take it out, then look at what is left.
+>> $5x^3 - 45x = 5x(x^2 - 9)$ || Take out the common factor. || M1
+~rule Greatest common factor | it is $5x$
+>> $= 5x(x - 3)(x + 3)$ || The bracket is a difference of squares. || A1
+~rule Difference of squares | $a = x$, $b = 3$
+~check At $x = 4$ the factored form is $20 \times 1 \times 7 = 140$, and $320 - 180 = 140$.
 = $5x(x - 3)(x + 3)$
 ?? expand(5*x*(x-3)*(x+3))==5*x**3-45*x
 (b) [2] $64x^3 - 1$
->> $64x^3 - 1 = (4x)^3 - 1^3$ || Write both terms as cubes: $a = 4x$ and $b = 1$. || M1
->> $= (4x - 1)(16x^2 + 4x + 1)$ || Substitute into $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$. || A1
+~plan Both terms are cubes, so use the difference of cubes.
+>> $64x^3 - 1 = (4x)^3 - 1^3$ || Write both terms as cubes. || M1
+>> $= (4x - 1)(16x^2 + 4x + 1)$ || Substitute into the pattern. || A1
+~rule Difference of cubes | $a = 4x$, $b = 1$
+~check At $x = \tfrac14$ the first bracket is $0$, and $64 \times \tfrac1{64} - 1 = 0$.
 = $(4x - 1)(16x^2 + 4x + 1)$
 ?? expand((4*x-1)*(16*x**2+4*x+1))==64*x**3-1
 @@frq On-level | Several steps
 Factor completely.
 (a) [3] $2x^4 - 20x^2 + 18$
->> $2x^4 - 20x^2 + 18 = 2(x^4 - 10x^2 + 9)$ || Take out the common factor $2$. || M1
->> $= 2(x^2 - 1)(x^2 - 9)$ || Factor as a quadratic in $x^2$. Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$. || A1
->> $= 2(x - 1)(x + 1)(x - 3)(x + 3)$ || Both brackets are differences of squares. || A1
+~plan Only even powers appear, so this is a quadratic in $x^2$. Take out the $2$ first.
+>> $2x^4 - 20x^2 + 18 = 2(x^4 - 10x^2 + 9)$ || Take out the common factor. || M1
+~rule Greatest common factor | it is $2$
+>> $= 2(x^2 - 1)(x^2 - 9)$ || Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$. || A1
+~rule Factoring a trinomial | the variable is $x^2$, with $p = -1$, $q = -9$
+>> $= 2(x - 1)(x + 1)(x - 3)(x + 3)$ || Both brackets split again. || A1
+~rule Difference of squares | $b = 1$ and $b = 3$
 >> [[plot -4 4 -40 25 | fn 2x^4-20x^2+18 | pt -3,0 sw −3 | pt -1,0 nw −1 | pt 1,0 ne 1 | pt 3,0 se 3]] || The four factors match the four x-intercepts.
+~check At $x = 2$ the factors give $2 \times 1 \times 3 \times (-1) \times 5 = -30$, the same as $32 - 80 + 18$.
 = $2(x - 1)(x + 1)(x - 3)(x + 3)$
 ?? expand(2*(x-1)*(x+1)*(x-3)*(x+3))==2*x**4-20*x**2+18
 (b) [3] $x^3 - 5x^2 - 4x + 20$
+~plan Four terms suggest grouping in pairs. A known root gives another route.
 # Method 1: Group in pairs
 >> $x^3 - 5x^2 - 4x + 20 = x^2(x - 5) - 4(x - 5)$ || Take out a common factor from each pair. Note that $-4 \times (-5) = 20$. || M1
->> $= (x - 5)(x^2 - 4)$ || Take out the common bracket $x - 5$. || A1
->> $= (x - 5)(x - 2)(x + 2)$ || Use the difference of squares. || A1
+~rule Factoring by grouping | the two pairs share $x - 5$
+>> $= (x - 5)(x^2 - 4)$ || Take out the common bracket. || A1
+>> $= (x - 5)(x - 2)(x + 2)$ || The second bracket splits again. || A1
+~rule Difference of squares | $a = x$, $b = 2$
 # Method 2: Factor theorem
->> $P(2) = 8 - 20 - 8 + 20 = 0$, so $x - 2$ is a factor || Test the factors of $20$ in $P(x) = x^3 - 5x^2 - 4x + 20$. || M1
+>> $P(2) = 8 - 20 - 8 + 20 = 0$, so $x - 2$ is a factor || Let $P$ be the polynomial, written $P(x)$. Test a factor of $20$. || M1
+~rule Factor theorem | $r = 2$
 >> $P(x) = (x - 2)(x^2 - 3x - 10)$ || Divide by $x - 2$. || A1
+~rule Synthetic division | $r = 2$
 >> $= (x - 2)(x - 5)(x + 2)$ || Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$. || A1
->> [[plot -4 7 -20 30 | fn x^3-5x^2-4x+20 | pt -2,0 nw −2 | pt 2,0 ne 2 | pt 5,0 se 5]]
+~rule Factoring a trinomial | $p = -5$, $q = 2$
+# Then
+>> [[plot -4 7 -20 30 | fn x^3-5x^2-4x+20 | pt -2,0 nw −2 | pt 2,0 ne 2 | pt 5,0 se 5 | tag 3.2,18 e y = P(x)]]
+~check The product of the three constants $-5$, $-2$ and $2$ is $20$, the constant term.
 = $(x - 5)(x - 2)(x + 2)$
 ?? expand((x-5)*(x-2)*(x+2))==x**3-5*x**2-4*x+20
 @@frq Advanced | Two ways to factor
 (a) [3] Factor $x^6 - 64$ completely over the reals, starting from a difference of squares.
->> $x^6 - 64 = (x^3)^2 - 8^2 = (x^3 - 8)(x^3 + 8)$ || Use $a^2 - b^2 = (a - b)(a + b)$ with $a = x^3$ and $b = 8$. || M1
->> $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ and $x^3 + 8 = (x + 2)(x^2 - 2x + 4)$ || Use the difference and the sum of cubes with $b = 2$. || A1
+~plan Read $x^6$ as $(x^3)^2$. That gives a sum and a difference of cubes.
+>> $x^6 - 64 = (x^3)^2 - 8^2 = (x^3 - 8)(x^3 + 8)$ || Start with the squares. || M1
+~rule Difference of squares | $a = x^3$, $b = 8$
+>> $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ || Factor the first bracket. || A1
+~rule Difference of cubes | $b = 2$
+>> $x^3 + 8 = (x + 2)(x^2 - 2x + 4)$ || Factor the second bracket.
+~rule Sum of cubes | $b = 2$
 >> $(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$ || Both quadratics have $\Delta = 4 - 16 = -12 < 0$, so they do not factor over the reals. || A1
+~rule Discriminant test | $\Delta < 0$
+~check At $x = 1$ the factors give $-1 \times 3 \times 7 \times 3 = -63$, which is $1 - 64$.
 = $(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$
 ?? expand((x-2)*(x+2)*(x**2+2*x+4)*(x**2-2*x+4))==x**6-64
 (b) [3] Given that $a + b = 6$ and $ab = 4$, use the sum of cubes pattern to find $a^3 + b^3$.
->> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || Write the pattern. You need $a^2 + b^2$. || M1
->> $a^2 + b^2 = (a + b)^2 - 2ab = 6^2 - 2(4) = 28$ || Rearrange $(a + b)^2 = a^2 + 2ab + b^2$. || M1
->> $a^3 + b^3 = 6(28 - 4) = 6 \times 24 = 144$ || Substitute $a + b = 6$, $a^2 + b^2 = 28$ and $ab = 4$. || A1
+~plan The sum of cubes pattern needs $a + b$, $ab$ and $a^2 + b^2$. The last one comes from squaring $a + b$.
+>> $a^2 + b^2 = (a + b)^2 - 2ab = 6^2 - 2(4) = 28$ || Rearrange the square of $a + b$. || M1
+~rule Square of a binomial | $(a + b)^2 = a^2 + 2ab + b^2$
+>> $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$ || Write the pattern. || M1
+~rule Sum of cubes | read from right to left
+>> $a^3 + b^3 = 6(28 - 4) = 144$ || Substitute the three values. || A1
+~check Another route: $(a + b)^3 - 3ab(a + b) = 216 - 72 = 144$.
 = $144$
 ?? expand((3+sqrt(5))**3+(3-sqrt(5))**3)==144
 
@@ -488,92 +532,133 @@ Divide polynomials and write the result with a quotient and a remainder.
 @@mcq First step
 You divide $2x^3 - 5x + 4$ by $x - 3$ with synthetic division. Which numbers go in the first row?
 * $3 \;|\; 2, \; 0, \; -5, \; 4$ :: There is no $x^2$ term, so its place holds a $0$. The divisor $x - 3$ gives $3$.
-- $3 \;|\; 2, \; -5, \; 4$ :: The missing $x^2$ term needs a $0$.
-- $-3 \;|\; 2, \; 0, \; -5, \; 4$ :: $x - 3 = 0$ gives $x = 3$.
-- $3 \;|\; 2, \; -5, \; 0, \; 4$ :: The $0$ goes in the $x^2$ place, before $-5$.
+- $3 \;|\; 2, \; -5, \; 4$ :: The missing $x^2$ term needs a $0$. ::: Skipped the place of the missing power.
+- $-3 \;|\; 2, \; 0, \; -5, \; 4$ :: $x - 3 = 0$ gives $x = 3$. ::: Used the constant of the divisor with its sign unchanged.
+- $3 \;|\; 2, \; -5, \; 0, \; 4$ :: The $0$ goes in the $x^2$ place, before $-5$. ::: Put the zero in the wrong position.
+~plan Synthetic division needs a number for every power, and the zero of the divisor.
 >> $2x^3 + 0x^2 - 5x + 4$ || Write every power. The missing $x^2$ term has the coefficient $0$.
+~rule Standard form | powers $3$, $2$, $1$, $0$
 >> $x - 3 = 0$, so $x = 3$ || The number on the left is the value that makes the divisor $0$.
 >> $3 \;|\; 2, \; 0, \; -5, \; 4$ || Write the coefficients in order.
+~rule Synthetic division | $r = 3$
+~check Four numbers are needed for a cubic: powers $3$ down to $0$.
 @@mcq Definition
 Dividing $P(x)$ by $D(x)$ gives the quotient $Q(x)$ and the remainder $R(x)$. Which statement is correct?
 * $P(x) = D(x) \cdot Q(x) + R(x)$ :: This is the same as $17 = 5 \cdot 3 + 2$ for numbers.
-- $P(x) = D(x) + Q(x) \cdot R(x)$ :: The divisor and the quotient are multiplied.
-- $P(x) = \dfrac{Q(x)}{D(x)} + R(x)$ :: Multiply the quotient by the divisor.
-- $P(x) = D(x) \cdot Q(x) \cdot R(x)$ :: The remainder is added.
+- $P(x) = D(x) + Q(x) \cdot R(x)$ :: The divisor and the quotient are multiplied. ::: Added the divisor where it should multiply.
+- $P(x) = \dfrac{Q(x)}{D(x)} + R(x)$ :: Multiply the quotient by the divisor. ::: Divided again, although the quotient is already the result of dividing.
+- $P(x) = D(x) \cdot Q(x) \cdot R(x)$ :: The remainder is added. ::: Multiplied the remainder instead of adding it.
+~plan Compare with a division of whole numbers.
 >> $17 = 5 \cdot 3 + 2$ || Compare with numbers: $17 \div 5$ is $3$ with remainder $2$.
 >> $P(x) = D(x) \cdot Q(x) + R(x)$ || The dividend is the divisor times the quotient, plus the remainder.
+~rule Division statement | $D$ is the divisor and $Q$ the quotient
+~check With $P(x) = x^2 + 1$ and $D(x) = x$, this reads $x^2 + 1 = x \cdot x + 1$.
 @@mcq Common mistake
 In the long division of $x^3 - 4x^2 + x + 6$ by $x - 2$, the first quotient term is $x^2$. What do you get after subtracting $x^3 - 2x^2$?
 * $-2x^2 + x + 6$ :: $-4x^2 - (-2x^2) = -2x^2$.
-- $-6x^2 + x + 6$ :: Subtracting $-2x^2$ means adding $2x^2$.
-- $2x^2 + x + 6$ :: Subtract the lower line from the upper line, not the reverse.
-- $2x^3 - 6x^2 + x + 6$ :: The $x^3$ terms must cancel.
+- $-6x^2 + x + 6$ :: Subtracting $-2x^2$ means adding $2x^2$. ::: Added the two lines instead of subtracting.
+- $2x^2 + x + 6$ :: Subtract the lower line from the upper line, not the reverse. ::: Subtracted the upper line from the lower one.
+- $2x^3 - 6x^2 + x + 6$ :: The $x^3$ terms must cancel. ::: Did not notice that the leading terms must disappear.
+~plan Subtracting changes the sign of each term that is taken away.
 >> $x^2(x - 2) = x^3 - 2x^2$ || Multiply the divisor by the first quotient term.
->> $(x^3 - 4x^2) - (x^3 - 2x^2) = -4x^2 + 2x^2 = -2x^2$ || Subtract. The sign of $-2x^2$ changes.
+~rule Polynomial long division | the first term of the quotient is $x^2$
+>> $(x^3 - 4x^2) - (x^3 - 2x^2) = -2x^2$ || Subtract. The sign of $-2x^2$ changes, giving $-4x^2 + 2x^2$.
+~rule Distributive property | the factor is $-1$
 >> $-2x^2 + x + 6$ || Bring down the other terms.
+~check Adding $x^3 - 2x^2$ back gives $x^3 - 4x^2 + x + 6$ again.
 @@mcq Conclusion
 A polynomial of degree $5$ is divided by one of degree $2$. What can you say about the quotient and the remainder?
 * The quotient has degree $3$, and the remainder has degree $1$ or less :: $5 - 2 = 3$, and the remainder's degree is less than the divisor's.
-- The quotient has degree $3$, and the remainder is always a number :: The remainder can still contain $x$.
-- The quotient has degree $7$ :: Degrees subtract in a division.
-- The quotient has degree $2$, and the remainder has degree $3$ :: You could still divide a remainder of degree $3$.
+- The quotient has degree $3$, and the remainder is always a number :: The remainder can still contain $x$. ::: Forgot that the remainder may contain $x$ when the divisor is quadratic.
+- The quotient has degree $7$ :: Degrees subtract in a division. ::: Added the degrees, which is the rule for multiplying.
+- The quotient has degree $2$, and the remainder has degree $3$ :: You could still divide a remainder of degree $3$. ::: Swapped the two degrees and left the remainder too large.
+~plan The leading terms give the size of the quotient. The divisor limits the remainder.
 >> $\dfrac{x^5}{x^2} = x^3$ || The leading terms fix the degree of the quotient.
+~rule Quotient rule | $5 - 2 = 3$
 >> Degree of remainder $< 2$ || The division stops when the remainder has a lower degree than the divisor.
+~rule Division statement | the divisor has degree $2$
+~check For $x^5 + x$ divided by $x^2$, the quotient is $x^3$ and the remainder is $x$.
 @@frq Basic | Synthetic division
 Divide $x^3 + 2x^2 - 11x + 5$ by $x - 2$.
 (a) [3] Find the quotient and the remainder.
+~plan The divisor is $x - 2$, so synthetic division works. Long division gives the same result.
 # Method 1: Synthetic division
->> $\begin{array}{r|rrrr} 2 & 1 & 2 & -11 & 5 \\ & & 2 & 8 & -6 \\ \hline & 1 & 4 & -3 & -1 \end{array}$ || Use $2$, because $x - 2 = 0$ when $x = 2$. Bring down $1$. Multiply by $2$, write the result in the next column, and add. || M1
+>> $\begin{array}{r|rrrr} 2 & 1 & 2 & -11 & 5 \\ & & 2 & 8 & -6 \\ \hline & 1 & 4 & -3 & -1 \end{array}$ || Bring down $1$. Multiply by $2$, write the result in the next column, and add. || M1
+~rule Synthetic division | $r = 2$
 >> Quotient $x^2 + 4x - 3$ || The first three numbers are the coefficients. The degree is one less. || A1
 >> Remainder $-1$ || The last number is the remainder. || A1
 # Method 2: Long division
 >> $x^3 \div x = x^2$, $\;(x^3 + 2x^2) - (x^3 - 2x^2) = 4x^2$ || Divide the leading terms, multiply $x^2(x - 2)$, and subtract. || M1
+~rule Polynomial long division | the divisor is $x - 2$
 >> $4x^2 \div x = 4x$, $\;(4x^2 - 11x) - (4x^2 - 8x) = -3x$ || Repeat with $4x^2 - 11x$.
 >> $-3x \div x = -3$, $\;(-3x + 5) - (-3x + 6) = -1$ || Repeat with $-3x + 5$.
->> Quotient $x^2 + 4x - 3$ || Collect the terms $x^2$, $4x$ and $-3$. || A1
+>> Quotient $x^2 + 4x - 3$ || Collect the three terms. || A1
 >> Remainder $-1$ || This is what is left. || A1
+# Then
 >> [[area x² 4x −3 | x −2 | x³ 4x² −3x ; −2x² −8x 6]] || Check: this gives x³ + 2x² − 11x + 6, and the remainder −1 makes the last term 5.
+~check Putting $x = 2$ into the cubic gives $8 + 8 - 22 + 5 = -1$, the remainder.
 = Quotient $x^2 + 4x - 3$, remainder $-1$
 ?? expand((x-2)*(x**2+4*x-3)-1)==x**3+2*x**2-11*x+5
 (b) [1] Write $x^3 + 2x^2 - 11x + 5$ in the form $(x - 2)Q(x) + R$.
->> $(x - 2)(x^2 + 4x - 3) - 1$ || Use $P(x) = D(x)Q(x) + R$, with the results from part (a). || A1
+~plan Put the quotient and remainder from part (a) into the division statement.
+>> $(x - 2)(x^2 + 4x - 3) - 1$ || Divisor times quotient, plus remainder. || A1
+~rule Division statement | $D = x - 2$, $R = -1$
+~check At $x = 0$ this is $(-2)(-3) - 1 = 5$, the constant term.
 = $(x - 2)(x^2 + 4x - 3) - 1$
 ?? True
 @@frq On-level | Long division
 Divide $3x^4 + 5x^3 - 3x^2 + 6x - 7$ by $x^2 + 2x - 1$.
 () [5]
+~plan The divisor is quadratic, so synthetic division does not apply. Divide in full, or match coefficients.
 # Method 1: Long division
 >> $3x^4 \div x^2 = 3x^2$ and $3x^2(x^2 + 2x - 1) = 3x^4 + 6x^3 - 3x^2$ || Divide the leading terms, then multiply back. || M1
->> $(3x^4 + 5x^3 - 3x^2) - (3x^4 + 6x^3 - 3x^2) = -x^3 + 0x^2$ || Subtract. Then bring down $6x$: $\; -x^3 + 0x^2 + 6x$. || A1
->> $-x^3 \div x^2 = -x$ and $(-x^3 + 0x^2 + 6x) - (-x^3 - 2x^2 + x) = 2x^2 + 5x$ || Divide, multiply $-x(x^2 + 2x - 1)$, and subtract. Then bring down $-7$. || A1
->> $2x^2 \div x^2 = 2$ and $(2x^2 + 5x - 7) - (2x^2 + 4x - 2) = x - 5$ || Divide, multiply and subtract again. || A1
->> Quotient $3x^2 - x + 2$, remainder $x - 5$ || Stop, because $x - 5$ has a lower degree than $x^2 + 2x - 1$. || A1
+~rule Polynomial long division | the divisor is $x^2 + 2x - 1$
+>> $(3x^4 + 5x^3 - 3x^2) - (3x^4 + 6x^3 - 3x^2) = -x^3 + 0x^2$ || Subtract. Then bring down $6x$. || A1
+>> $(-x^3 + 0x^2 + 6x) - (-x^3 - 2x^2 + x) = 2x^2 + 5x$ || The next quotient term is $-x$. Multiply back and subtract, then bring down $-7$. || A1
+>> $(2x^2 + 5x - 7) - (2x^2 + 4x - 2) = x - 5$ || The last quotient term is $2$. || A1
+>> Quotient $3x^2 - x + 2$, remainder $x - 5$ || Stop, because $x - 5$ has a lower degree than the divisor. || A1
+~rule Division statement | the remainder has degree $1$
 # Method 2: Compare coefficients
->> $3x^4 + 5x^3 - 3x^2 + 6x - 7 = (x^2 + 2x - 1)(3x^2 + bx + c) + dx + e$ || The quotient has degree $2$ and starts with $3x^2$. The remainder has degree $1$ or less. || M1
+>> $3x^4 + 5x^3 - 3x^2 + 6x - 7 = (x^2 + 2x - 1)(3x^2 + bx + c) + dx + e$ || Let $b$, $c$, $d$ and $e$ be the unknown numbers. The quotient starts with $3x^2$. || M1
+~rule Division statement | the remainder is at most linear
 >> $x^3$: $\; b + 6 = 5$, so $b = -1$ || Match the products that make $x^3$. || A1
+~rule Equal polynomials | each power has the same coefficient on both sides
 >> $x^2$: $\; c + 2b - 3 = -3$, so $c = 2$ || Match $x^2$, with $b = -1$. || A1
 >> $x$: $\; 2c - b + d = 6$, so $d = 1$. Constant: $\; -c + e = -7$, so $e = -5$ || Match the last two. || A1
 >> Quotient $3x^2 - x + 2$, remainder $x - 5$ || Write the results. || A1
+# Then
+~check At $x = 1$ the divisor is $2$, the quotient $4$ and the remainder $-4$, giving $4$, the value of the quartic.
 = Quotient $3x^2 - x + 2$, remainder $x - 5$
 ?? expand((x**2+2*x-1)*(3*x**2-x+2)+x-5)==3*x**4+5*x**3-3*x**2+6*x-7
 @@frq Advanced | A leading coefficient in the divisor
 (a) [3] Divide $6x^3 - x^2 - 10x + 7$ by $2x + 3$.
+~plan The divisor starts with $2x$, so divide the leading terms by $2x$ each time.
 >> $6x^3 \div 2x = 3x^2$ and $(6x^3 - x^2) - (6x^3 + 9x^2) = -10x^2$ || Divide the leading terms, multiply $3x^2(2x + 3)$, and subtract. || M1
+~rule Polynomial long division | the divisor is $2x + 3$
 >> $-10x^2 \div 2x = -5x$ and $(-10x^2 - 10x) - (-10x^2 - 15x) = 5x$ || Bring down $-10x$ and repeat. || A1
 >> $5x \div 2x = \tfrac52$ and $(5x + 7) - \left(5x + \tfrac{15}{2}\right) = -\tfrac12$ || Bring down $7$ and repeat. || A1
 >> Quotient $3x^2 - 5x + \tfrac52$, remainder $-\tfrac12$ || Collect the terms.
-!> Check the remainder with $x = -\tfrac32$: $\; 6\left(-\tfrac{27}{8}\right) - \tfrac94 + 15 + 7 = -\tfrac12$.
+~rule Division statement | the remainder is a number
+~check At $x = -\tfrac32$ the cubic is $6\left(-\tfrac{27}{8}\right) - \tfrac94 + 15 + 7$, which is $-\tfrac12$.
 = Quotient $3x^2 - 5x + \tfrac52$, remainder $-\tfrac12$
 ?? expand((2*x+3)*(3*x**2-5*x+R(5,2))-R(1,2))==6*x**3-x**2-10*x+7
 (b) [2] What number must be added to $6x^3 - x^2 - 10x + 7$ so that $2x + 3$ divides it exactly?
->> New remainder $= -\tfrac12 + n = 0$ || Exact division means the remainder is $0$. Adding a number $n$ changes only the remainder. || M1
+~plan Exact division means remainder zero. Adding a number changes only the remainder.
+>> $-\tfrac12 + n = 0$ || Let $n$ be the number to add. The new remainder must be $0$. || M1
+~rule Division statement | the quotient stays the same
 >> $n = \tfrac12$ || Add $\tfrac12$ to both sides. || A1
+~check The new constant term is $7.5$, and at $x = -1.5$ the cubic $6x^3 - x^2 - 10x + 7.5$ is $0$.
 = $\tfrac12$
 ?? rem(6*x**3-x**2-10*x+7+R(1,2),2*x+3,x)==0
 (c) [3] When $x^3 + ax + b$ is divided by $x^2 + 1$, the remainder is $4x - 3$. Find $a$ and $b$.
+~plan Divide with the letters in place. What is left must match the given remainder.
 >> $x^3 \div x^2 = x$ and $x(x^2 + 1) = x^3 + x$ || Divide the leading terms, then multiply back. || M1
+~rule Polynomial long division | the divisor is $x^2 + 1$
 >> $(x^3 + ax + b) - (x^3 + x) = (a - 1)x + b$ || Subtract. This has degree $1$ or less, so it is the remainder. || A1
+~rule Like terms | $ax - x = (a - 1)x$
 >> $a - 1 = 4$ and $b = -3$, so $a = 5$ and $b = -3$ || Match the coefficients with $4x - 3$. || A1
+~rule Equal polynomials | compare the two linear expressions
+~check Multiplying out, $x(x^2 + 1) + 4x - 3 = x^3 + 5x - 3$.
 = $a = 5$, $b = -3$
 ?? rem(x**3+5*x-3,x**2+1,x)==4*x-3
 
@@ -582,93 +667,136 @@ Find remainders without dividing, and test whether an expression is a factor.
 @@mcq Key idea
 What is the remainder when $P(x) = x^{10} - 3x + 1$ is divided by $x + 1$?
 * $5$ :: $P(-1) = 1 + 3 + 1$.
-- $-1$ :: This is $P(1)$. The divisor $x + 1$ gives $x = -1$.
-- $3$ :: $-3(-1) = +3$, then add $1$ and $1$.
-- $-3$ :: $(-1)^{10}$ is $+1$.
+- $-1$ :: This is $P(1)$. The divisor $x + 1$ gives $x = -1$. ::: Substituted $+1$, the sign shown in the divisor.
+- $3$ :: $-3(-1) = +3$, then add $1$ and $1$. ::: Added the three terms with a sign error on the middle one.
+- $-3$ :: $(-1)^{10}$ is $+1$. ::: Gave a negative value to an even power of $-1$.
+~plan No division is needed. The remainder is the value of $P$ at the zero of the divisor.
 >> $x + 1 = 0$, so $x = -1$ || Find the value that makes the divisor $0$.
->> $P(-1) = (-1)^{10} - 3(-1) + 1$ || By the remainder theorem, the remainder is $P(-1)$.
+>> $P(-1) = (-1)^{10} - 3(-1) + 1$ || Substitute that value.
+~rule Remainder theorem | $r = -1$
 >> $= 1 + 3 + 1 = 5$ || An even power of $-1$ is $1$.
+~rule Sign of a power | the exponent $10$ is even
+~check The number $(-1)^{10} - 3(-1)$ is $4$, one short of the remainder before the constant is added.
 ?? (x**10-3*x+1).subs(x,-1)==5
 @@mcq Definition
 $P(x)$ is a polynomial and $P(4) = 0$. Which statement must be true?
 * $x - 4$ is a factor of $P(x)$ :: A remainder of $0$ means that $x - 4$ divides $P(x)$ exactly.
-- $x + 4$ is a factor of $P(x)$ :: That needs $P(-4) = 0$.
-- The constant term of $P(x)$ is $4$ :: The constant term is $P(0)$.
-- $4$ is the only zero :: Other factors can give more zeros.
->> [[plot -2 6 -8 8 | fn 0.3(x-4)(x^2+1) | pt 4,0 nw (4, 0)]] || An example. P(4) = 0 means that the graph meets the x-axis at x = 4.
->> $P(x) = (x - 4)Q(x) + P(4)$ || Write the division of $P(x)$ by $x - 4$. The remainder is $P(4)$.
+- $x + 4$ is a factor of $P(x)$ :: That needs $P(-4) = 0$. ::: Changed the sign of the zero in the factor.
+- The constant term of $P(x)$ is $4$ :: The constant term is $P(0)$. ::: Mixed up the value of $x$ with the constant term.
+- $4$ is the only zero :: Other factors can give more zeros. ::: Assumed that one known zero is the only one.
+~plan A zero of $P$ and a factor of $P$ are the same fact. Write the division to see why.
+>> [[plot -2 6 -8 8 | fn 0.3(x-4)(x^2+1) | pt 4,0 nw (4, 0) | tag -1.5,5 e Q(x) = 0.3(x² + 1)]] || An example. P(4) = 0 means that the graph meets the x-axis at x = 4.
+>> $P(x) = (x - 4)Q(x) + P(4)$ || Let $Q$ be the quotient, written $Q(x)$. The remainder is $P(4)$.
+~rule Remainder theorem | $r = 4$
 >> $P(x) = (x - 4)Q(x)$ || Substitute $P(4) = 0$. This is a product, so $x - 4$ is a factor.
+~rule Factor theorem | $r = 4$
+~check For $P(x) = x^2 - 16$, which is $0$ at $4$, the factor $x - 4$ does appear.
 @@mcq First step
 $2x - 1$ is a factor of $P(x) = 4x^3 + kx + 3$. How do you find $k$?
 * Solve $P\left(\tfrac12\right) = 0$ :: $2x - 1 = 0$ when $x = \tfrac12$.
-- Solve $P(1) = 0$ :: $x = 1$ belongs to the factor $x - 1$.
-- Solve $P\left(-\tfrac12\right) = 0$ :: $2x - 1 = 0$ gives a positive value.
-- Solve $P(2) = 0$ :: $x = 2$ belongs to the factor $x - 2$.
->> $2x - 1 = 0$, so $x = \tfrac12$ || Find the zero of the factor. It is not $1$ or $-1$.
->> $P\left(\tfrac12\right) = 4\left(\tfrac18\right) + \tfrac{k}{2} + 3 = 0$ || By the factor theorem, this value is $0$.
->> $\tfrac{k}{2} = -\tfrac72$, so $k = -7$ || Subtract $\tfrac12 + 3$, then multiply by $2$.
+- Solve $P(1) = 0$ :: $x = 1$ belongs to the factor $x - 1$. ::: Took the constant $1$ as the zero and ignored the $2$.
+- Solve $P\left(-\tfrac12\right) = 0$ :: $2x - 1 = 0$ gives a positive value. ::: Got the sign of the zero wrong.
+- Solve $P(2) = 0$ :: $x = 2$ belongs to the factor $x - 2$. ::: Took the $2$ in $2x$ as the zero.
+~plan A factor gives a zero. Find that zero and substitute it.
+>> $2x - 1 = 0$, so $x = \tfrac12$ || Find the zero of the factor.
+>> $P\left(\tfrac12\right) = 4\left(\tfrac18\right) + \tfrac{k}{2} + 3 = 0$ || The value of $P$ there must be $0$.
+~rule Factor theorem | the zero is $\tfrac12$
+>> $k = -7$ || Since $\tfrac{k}{2} = -\tfrac72$, multiply by $2$.
+~check Putting the value back, $4\left(\tfrac18\right) - 7\left(\tfrac12\right) + 3$ is zero.
 ?? (4*x**3-7*x+3).subs(x,R(1,2))==0
 @@mcq Conclusion
 When $P(x)$ is divided by $x - 2$, the remainder is $9$. Which point must be on the graph of $y = P(x)$?
 * $(2, 9)$ :: The remainder is $P(2)$.
-- $(-2, 9)$ :: $x - 2 = 0$ gives $x = 2$.
-- $(9, 2)$ :: The remainder is an output, so it is the $y$-coordinate.
-- $(2, 0)$ :: This would mean that $x - 2$ is a factor.
+- $(-2, 9)$ :: $x - 2 = 0$ gives $x = 2$. ::: Changed the sign of the number in the divisor.
+- $(9, 2)$ :: The remainder is an output, so it is the $y$-coordinate. ::: Swapped the input and the output.
+- $(2, 0)$ :: This would mean that $x - 2$ is a factor. ::: Read the remainder $9$ as if it were $0$.
+~plan A remainder is a value of the polynomial. A value is a point on the graph.
 >> [[plot -2 5 -4 14 | fn x^3-3x^2+13-0*x | pt 2,9 se (2, 9)]] || An example. The remainder 9 is the height of the graph at x = 2.
->> Remainder $= P(2) = 9$ || Use the remainder theorem with $x - 2 = 0$.
+>> $P(2) = 9$ || The divisor $x - 2$ is $0$ at $x = 2$.
+~rule Remainder theorem | $r = 2$
 >> $(2, 9)$ is on $y = P(x)$ || When $x = 2$, $y = 9$.
+~check For the constant polynomial $9$, the remainder is $9$ and the graph passes through $(2, 9)$.
 @@frq Basic | Test a factor
 Let $P(x) = 2x^3 - 3x^2 - 11x + 6$.
 (a) [2] Find the remainder when $P(x)$ is divided by $x - 1$.
+~plan The divisor is $x - 1$, so evaluate $P$ at $1$. Synthetic division confirms it.
 # Method 1: Remainder theorem
->> $P(1) = 2(1)^3 - 3(1)^2 - 11(1) + 6$ || The remainder on division by $x - 1$ is $P(1)$. || M1
->> $= 2 - 3 - 11 + 6 = -6$ || Add the terms. || A1
+>> $P(1) = 2(1)^3 - 3(1)^2 - 11(1) + 6$ || Substitute $x = 1$. || M1
+~rule Remainder theorem | $r = 1$
+>> $= -6$ || Add the terms. || A1
 # Method 2: Synthetic division
 >> $\begin{array}{r|rrrr} 1 & 2 & -3 & -11 & 6 \\ & & 2 & -1 & -12 \\ \hline & 2 & -1 & -12 & -6 \end{array}$ || Multiply by $1$ and add in each column. || M1
+~rule Synthetic division | $r = 1$
 >> Remainder $-6$ || Read the last number. || A1
+# Then
+~check With $x = 1$ the remainder is just the sum of the coefficients, $2 - 3 - 11 + 6$.
 = $-6$
 ?? (2*x**3-3*x**2-11*x+6).subs(x,1)==-6
 (b) [2] Show that $x - 3$ is a factor of $P(x)$.
->> $P(3) = 2(3)^3 - 3(3)^2 - 11(3) + 6 = 54 - 27 - 33 + 6$ || Substitute $x = 3$, the zero of $x - 3$. || M1
->> $P(3) = 0$ || Add the terms. || A1
->> $x - 3$ is a factor of $P(x)$ || This follows from the factor theorem. || AG
+~plan To show that $x - 3$ is a factor, show that $P(3)$ is zero.
+>> $P(3) = 2(3)^3 - 3(3)^2 - 11(3) + 6$ || Substitute the zero of $x - 3$. || M1
+>> $P(3) = 54 - 27 - 33 + 6 = 0$ || Add the terms. || A1
+>> $x - 3$ is a factor of $P(x)$ || A zero of $P$ gives a factor. || AG
+~rule Factor theorem | $r = 3$
+~check Another route: synthetic division by $3$ ends with remainder $0$.
 = $P(3) = 0$, as required
 ?? (2*x**3-3*x**2-11*x+6).subs(x,3)==0
 (c) [3] Factor $P(x)$ completely.
->> $\begin{array}{r|rrrr} 3 & 2 & -3 & -11 & 6 \\ & & 6 & 9 & -6 \\ \hline & 2 & 3 & -2 & 0 \end{array}$ || Divide by the factor from part (b). The remainder is $0$, as expected. || M1
+~plan Divide by the factor from part (b). A quadratic remains.
+>> $\begin{array}{r|rrrr} 3 & 2 & -3 & -11 & 6 \\ & & 6 & 9 & -6 \\ \hline & 2 & 3 & -2 & 0 \end{array}$ || The remainder is $0$, as expected. || M1
+~rule Synthetic division | $r = 3$
 >> $P(x) = (x - 3)(2x^2 + 3x - 2)$ || Write the quotient from the bottom row. || A1
->> $P(x) = (x - 3)(2x - 1)(x + 2)$ || Split $3x$ into $4x - x$: $\; 2x(x + 2) - (x + 2)$. || A1
+~rule Division statement | the remainder is $0$
+>> $P(x) = (x - 3)(2x - 1)(x + 2)$ || Split $3x$ into $4x - x$, then group. || A1
+~rule Splitting the middle term | $pq = -4$ and $p + q = 3$
 >> [[plot -4 5 -20 22 | fn 2x^3-3x^2-11x+6 | pt -2,0 nw −2 | pt 0.5,0 ne ½ | pt 3,0 se 3]]
+~check The zeros $3$, $\tfrac12$ and $-2$ multiply to $-3$, which is $-6 \div 2$.
 = $(x - 3)(2x - 1)(x + 2)$
 ?? expand((x-3)*(2*x-1)*(x+2))==2*x**3-3*x**2-11*x+6
 @@frq On-level | Two unknowns
 $P(x) = x^3 + ax^2 + bx - 6$. The factor $x - 1$ divides $P(x)$ exactly. Dividing $P(x)$ by $x + 2$ leaves a remainder of $-12$.
 (a) [4] Find $a$ and $b$.
->> $P(1) = 1 + a + b - 6 = 0$, so $a + b = 5$ || $x - 1$ is a factor, so use the factor theorem. || M1
+~plan Two facts give two equations in the two unknowns.
+>> $P(1) = 1 + a + b - 6 = 0$, so $a + b = 5$ || The factor $x - 1$ means that $P(1) = 0$. || M1
+~rule Factor theorem | $r = 1$
 >> $P(-2) = -8 + 4a - 2b - 6 = -12$, so $4a - 2b = 2$ || The remainder on division by $x + 2$ is $P(-2)$. || M1
->> $2a - b = 1$, so $3a = 6$ and $a = 2$ || Divide by $2$, then add the equation $a + b = 5$ to remove $b$. || A1
->> $b = 5 - a = 3$ || Substitute $a = 2$ into the first equation. || A1
+~rule Remainder theorem | $r = -2$
+>> $3a = 6$, so $a = 2$ || Halve to get $2a - b = 1$, then add $a + b = 5$. || A1
+~rule Adding equations | $b$ and $-b$ cancel
+>> $b = 5 - a = 3$ || Substitute into the first equation. || A1
+~check With $a = 2$, $b = 3$ the value at $-2$ is $-8 + 8 - 6 - 6 = -12$.
 = $a = 2$, $b = 3$
 ?? (x**3+2*x**2+3*x-6).subs(x,1)==0 and (x**3+2*x**2+3*x-6).subs(x,-2)==-12
 (b) [2] Show that $P(x) = 0$ has only one real solution.
->> $\begin{array}{r|rrrr} 1 & 1 & 2 & 3 & -6 \\ & & 1 & 3 & 6 \\ \hline & 1 & 3 & 6 & 0 \end{array}$, so $P(x) = (x - 1)(x^2 + 3x + 6)$ || Divide $x^3 + 2x^2 + 3x - 6$ by the known factor. || M1
->> $\Delta = b^2 - 4ac = 3^2 - 4(1)(6) = -15 < 0$ || Find the discriminant of the quadratic. It has no real roots. || A1
+~plan One real root comes from the known factor. Show that the other factor has none.
+>> $\begin{array}{r|rrrr} 1 & 1 & 2 & 3 & -6 \\ & & 1 & 3 & 6 \\ \hline & 1 & 3 & 6 & 0 \end{array}$ || Divide by the known factor. || M1
+~rule Synthetic division | $r = 1$
+>> $\Delta = 3^2 - 4(1)(6) = -15 < 0$ || Find the discriminant of $x^2 + 3x + 6$. It has no real roots. || A1
+~rule Discriminant test | $\Delta < 0$
 >> $x = 1$ is the only real solution || It comes from the factor $x - 1$. || AG
 >> [[plot -4 3 -16 10 | fn x^3+2x^2+3x-6 | pt 1,0 se 1 | pt -2,-12 w (−2, −12)]]
+~check The quadratic is $\left(x + \tfrac32\right)^2 + \tfrac{15}{4}$, which is always positive.
 = The only real solution is $x = 1$
 ?? expand((x-1)*(x**2+3*x+6))==x**3+2*x**2+3*x-6
 @@frq Advanced | A quadratic divisor
 When $P(x)$ is divided by $x - 1$ the remainder is $5$. When it is divided by $x + 3$ the remainder is $-7$.
 (a) [2] Explain why the remainder on dividing $P(x)$ by $(x - 1)(x + 3)$ has the form $ax + b$.
->> $(x - 1)(x + 3) = x^2 + 2x - 3$ has degree $2$ || Find the degree of the divisor. || M1
->> The remainder has degree $1$ or less, so it is $ax + b$ || The remainder always has a lower degree than the divisor. || R1
+~plan The remainder has a lower degree than the divisor. Find the degree of the divisor.
+>> $(x - 1)(x + 3) = x^2 + 2x - 3$ has degree $2$ || Multiply the factors. || M1
+>> The remainder is $ax + b$ || Its degree is $1$ or less. || R1
+~rule Division statement | the degree of $R$ is less than $2$
+~check Dividing $x^3$ by $x^2 + 2x - 3$ leaves $7x - 6$, which has this form.
 = The remainder's degree must be less than $2$
 ?? True
 (b) [4] Find that remainder.
->> $P(x) = (x - 1)(x + 3)Q(x) + ax + b$ || Write the division as an identity: divisor times quotient, plus remainder. || M1
->> $P(1) = a + b = 5$ || At $x = 1$ the product is $0$. The remainder on division by $x - 1$ is $5$. || A1
+~plan Write the division statement, then use the two values of $x$ that make the divisor zero.
+>> $P(x) = (x - 1)(x + 3)Q(x) + ax + b$ || Let $Q$ be the quotient, written $Q(x)$. || M1
+~rule Division statement | $R(x) = ax + b$
+>> $P(1) = a + b = 5$ || At $x = 1$ the product is $0$. || A1
+~rule Remainder theorem | the remainders are $P(1)$ and $P(-3)$
 >> $P(-3) = -3a + b = -7$ || At $x = -3$ the product is $0$ again. || A1
->> $4a = 12$, so $a = 3$, $b = 2$ and the remainder is $3x + 2$ || Subtract the second equation from the first, then use $b = 5 - a$. || A1
+>> $4a = 12$, so $a = 3$ and $b = 2$ || Subtract the second equation from the first, then use $b = 5 - a$. || A1
+~check The line $3x + 2$ gives $5$ at $1$ and $-7$ at $-3$.
 = $3x + 2$
 ?? (3*x+2).subs(x,1)==5 and (3*x+2).subs(x,-3)==-7
 

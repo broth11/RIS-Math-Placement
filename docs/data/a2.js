@@ -1892,39 +1892,48 @@ window.UNITS.a2={
       {
        "t": "$(x + 3)^3$",
        "fb": "This expands to $x^3 + 9x^2 + 27x + 27$.",
-       "ok": false
+       "ok": false,
+       "y": "Cubed each term inside one bracket, as if powers passed through a sum."
       },
       {
        "t": "$(x + 3)(x^2 + 3x + 9)$",
        "fb": "The middle sign is the opposite of the sign in the first bracket.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the middle term the same sign as the first bracket."
       },
       {
        "t": "$(x + 3)(x^2 - 6x + 9)$",
        "fb": "The middle term is $ab$, not $2ab$.",
-       "ok": false
+       "ok": false,
+       "y": "Used $2ab$, which belongs to a squared bracket."
       }
      ],
      "sol": [
+      {
+       "p": "Both terms are cubes, $x^3$ and $3^3$. A sum of cubes has its own pattern."
+      },
       {
        "f": "[[area x² −3x 9 | x 3 | x³ −3x² 9x ; 3x² −9x 27]]",
        "c": "The middle parts cancel in pairs, which leaves x³ + 27."
       },
       {
        "w": "$x^3 + 27 = x^3 + 3^3$",
-       "r": "Write both terms as cubes: $a = x$ and $b = 3$."
-      },
-      {
-       "w": "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
-       "r": "Write the pattern for a sum of cubes."
+       "r": "Write both terms as cubes."
       },
       {
        "w": "$(x + 3)(x^2 - 3x + 9)$",
-       "r": "Substitute $a$ and $b$."
+       "r": "Fill $x$ and $3$ into the pattern.",
+       "rules": [
+        [
+         "Sum of cubes",
+         "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
+         "$a = x$, $b = 3$"
+        ]
+       ],
+       "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 + b^3$ is left."
       },
       {
-       "w": "$x^3 - 3x^2 + 9x + 3x^2 - 9x + 27 = x^3 + 27$",
-       "r": "Check by expanding. The middle terms cancel."
+       "k": "Expanding gives $x^3 - 3x^2 + 9x + 3x^2 - 9x + 27$, and the middle terms cancel."
       }
      ],
      "marks": 1
@@ -1938,12 +1947,14 @@ window.UNITS.a2={
       {
        "t": "Take square roots",
        "fb": "Factoring does not change the value of the expression.",
-       "ok": false
+       "ok": false,
+       "y": "Treated an expression like an equation that can be square rooted."
       },
       {
        "t": "Use a difference of cubes",
        "fb": "Neither term is a cube.",
-       "ok": false
+       "ok": false,
+       "y": "Saw powers and assumed that they were cubes."
       },
       {
        "t": "Take out the common factor $3x^2$",
@@ -1953,17 +1964,40 @@ window.UNITS.a2={
       {
        "t": "Divide both terms by $x^2$ and drop it",
        "fb": "A common factor must stay in the answer.",
-       "ok": false
+       "ok": false,
+       "y": "Threw away a factor, which changes the expression."
       }
      ],
      "sol": [
       {
+       "p": "Look for a common factor before anything else."
+      },
+      {
        "w": "$3x^4 - 48x^2 = 3x^2(x^2 - 16)$",
-       "r": "Always look for a common factor first. Here it is $3x^2$."
+       "r": "Both terms contain $3x^2$.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "it is $3x^2$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$= 3x^2(x - 4)(x + 4)$",
-       "r": "Then use $a^2 - b^2 = (a - b)(a + b)$ with $b = 4$."
+       "r": "What is left in the bracket is a difference of squares.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 4$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "Put $x = 1$ into each: the question gives $3 - 48$, and the answer gives $3 \\times (-3) \\times 5$."
       }
      ],
      "marks": 1
@@ -1977,17 +2011,20 @@ window.UNITS.a2={
       {
        "t": "Factor $4x^2 + 1$ as $(2x + 1)^2$",
        "fb": "That expands to $4x^2 + 4x + 1$. A sum of squares does not factor over the reals.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that a sum of squares factors like a perfect square."
       },
       {
        "t": "Nothing, the factoring is complete",
        "fb": "One of the factors can still be factored.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped too early, without looking at each bracket again."
       },
       {
        "t": "Take out a common factor of $4$",
        "fb": "The two terms of each bracket have no common factor.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for a common factor where the terms share none."
       },
       {
        "t": "Factor $4x^2 - 1$ as $(2x - 1)(2x + 1)$",
@@ -1997,16 +2034,38 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "A factorization is finished only when no factor can be split again. Look at each bracket."
+      },
+      {
        "w": "$4x^2 - 1 = (2x)^2 - 1^2 = (2x - 1)(2x + 1)$",
-       "r": "Check each factor again. This one is a difference of squares."
+       "r": "Check each factor again. This one is a difference of squares.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 2x$, $b = 1$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
        "w": "$4x^2 + 1$ has no real factors",
-       "r": "It is a sum of squares, so it is never $0$ for real $x$."
+       "r": "It is a sum of squares, so it is never $0$ for real $x$.",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "$4x^2 + 1$ is at least $1$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
       },
       {
        "w": "$16x^4 - 1 = (2x - 1)(2x + 1)(4x^2 + 1)$",
        "r": "Write the complete factorization."
+      },
+      {
+       "k": "At $x = 1$ the three brackets are $1$, $3$ and $5$, and $16 - 1 = 15$."
       }
      ],
      "marks": 1
@@ -2025,31 +2084,56 @@ window.UNITS.a2={
       {
        "t": "None",
        "fb": "$x = 2$ is a solution.",
-       "ok": false
+       "ok": false,
+       "y": "Saw no roots in the quadratic and forgot the linear factor."
       },
       {
        "t": "Three",
        "fb": "There are three complex solutions, but only one is real.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the complex solutions as if they were real."
       },
       {
        "t": "Two",
        "fb": "$x = -2$ gives $-16$, not $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Took $-2$ as a solution because its cube has size $8$."
       }
      ],
      "sol": [
+      {
+       "p": "Each factor gives its own solutions. Test whether the quadratic one has any real roots."
+      },
       {
        "f": "[[plot -3 4 -16 12 | fn x^3-8 | pt 2,0 nw 2]]",
        "c": "The graph of y = x³ − 8 crosses the x-axis once."
       },
       {
        "w": "$x - 2 = 0$ gives $x = 2$",
-       "r": "The first factor gives one real solution."
+       "r": "The first factor gives one real solution.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "one of the two factors must be $0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
-       "w": "$\\Delta = b^2 - 4ac = 2^2 - 4(1)(4) = -12$",
-       "r": "Find the discriminant of $x^2 + 2x + 4$. It is negative, so this factor has no real roots."
+       "w": "$\\Delta = 2^2 - 4(1)(4) = -12$",
+       "r": "Find the discriminant of $x^2 + 2x + 4$. It is negative, so this factor has no real roots.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$\\Delta < 0$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "k": "The function $x^3 - 8$ rises all the way, so it can meet the axis only once."
       }
      ],
      "marks": 1
@@ -2067,14 +2151,36 @@ window.UNITS.a2={
        "text": "$5x^3 - 45x$",
        "sol": [
         {
+         "p": "Both terms contain $5x$. Take it out, then look at what is left."
+        },
+        {
          "w": "$5x^3 - 45x = 5x(x^2 - 9)$",
-         "r": "Take out the common factor $5x$.",
-         "m": "M1"
+         "r": "Take out the common factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "it is $5x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$= 5x(x - 3)(x + 3)$",
-         "r": "Use $a^2 - b^2 = (a - b)(a + b)$ with $a = x$ and $b = 3$.",
-         "m": "A1"
+         "r": "The bracket is a difference of squares.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x$, $b = 3$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "k": "At $x = 4$ the factored form is $20 \\times 1 \\times 7 = 140$, and $320 - 180 = 140$."
         }
        ],
        "ans": "$5x(x - 3)(x + 3)$"
@@ -2085,14 +2191,28 @@ window.UNITS.a2={
        "text": "$64x^3 - 1$",
        "sol": [
         {
+         "p": "Both terms are cubes, so use the difference of cubes."
+        },
+        {
          "w": "$64x^3 - 1 = (4x)^3 - 1^3$",
-         "r": "Write both terms as cubes: $a = 4x$ and $b = 1$.",
+         "r": "Write both terms as cubes.",
          "m": "M1"
         },
         {
          "w": "$= (4x - 1)(16x^2 + 4x + 1)$",
-         "r": "Substitute into $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$.",
-         "m": "A1"
+         "r": "Substitute into the pattern.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of cubes",
+           "$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$",
+           "$a = 4x$, $b = 1$"
+          ]
+         ],
+         "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 - b^3$ is left."
+        },
+        {
+         "k": "At $x = \\tfrac14$ the first bracket is $0$, and $64 \\times \\tfrac1{64} - 1 = 0$."
         }
        ],
        "ans": "$(4x - 1)(16x^2 + 4x + 1)$"
@@ -2113,23 +2233,53 @@ window.UNITS.a2={
        "text": "$2x^4 - 20x^2 + 18$",
        "sol": [
         {
+         "p": "Only even powers appear, so this is a quadratic in $x^2$. Take out the $2$ first."
+        },
+        {
          "w": "$2x^4 - 20x^2 + 18 = 2(x^4 - 10x^2 + 9)$",
-         "r": "Take out the common factor $2$.",
-         "m": "M1"
+         "r": "Take out the common factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "it is $2$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$= 2(x^2 - 1)(x^2 - 9)$",
-         "r": "Factor as a quadratic in $x^2$. Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$.",
-         "m": "A1"
+         "r": "Two numbers with product $9$ and sum $-10$ are $-1$ and $-9$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "the variable is $x^2$, with $p = -1$, $q = -9$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$= 2(x - 1)(x + 1)(x - 3)(x + 3)$",
-         "r": "Both brackets are differences of squares.",
-         "m": "A1"
+         "r": "Both brackets split again.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$b = 1$ and $b = 3$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "f": "[[plot -4 4 -40 25 | fn 2x^4-20x^2+18 | pt -3,0 sw −3 | pt -1,0 nw −1 | pt 1,0 ne 1 | pt 3,0 se 3]]",
          "c": "The four factors match the four x-intercepts."
+        },
+        {
+         "k": "At $x = 2$ the factors give $2 \\times 1 \\times 3 \\times (-1) \\times 5 = -30$, the same as $32 - 80 + 18$."
         }
        ],
        "ans": "$2(x - 1)(x + 1)(x - 3)(x + 3)$"
@@ -2140,44 +2290,93 @@ window.UNITS.a2={
        "text": "$x^3 - 5x^2 - 4x + 20$",
        "sol": [
         {
+         "p": "Four terms suggest grouping in pairs. A known root gives another route."
+        },
+        {
          "h": "Method 1: Group in pairs"
         },
         {
          "w": "$x^3 - 5x^2 - 4x + 20 = x^2(x - 5) - 4(x - 5)$",
          "r": "Take out a common factor from each pair. Note that $-4 \\times (-5) = 20$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the two pairs share $x - 5$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "w": "$= (x - 5)(x^2 - 4)$",
-         "r": "Take out the common bracket $x - 5$.",
+         "r": "Take out the common bracket.",
          "m": "A1"
         },
         {
          "w": "$= (x - 5)(x - 2)(x + 2)$",
-         "r": "Use the difference of squares.",
-         "m": "A1"
+         "r": "The second bracket splits again.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x$, $b = 2$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "h": "Method 2: Factor theorem"
         },
         {
          "w": "$P(2) = 8 - 20 - 8 + 20 = 0$, so $x - 2$ is a factor",
-         "r": "Test the factors of $20$ in $P(x) = x^3 - 5x^2 - 4x + 20$.",
-         "m": "M1"
+         "r": "Let $P$ be the polynomial, written $P(x)$. Test a factor of $20$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 2$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$P(x) = (x - 2)(x^2 - 3x - 10)$",
          "r": "Divide by $x - 2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 2$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$= (x - 2)(x - 5)(x + 2)$",
          "r": "Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -5$, $q = 2$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
-         "f": "[[plot -4 7 -20 30 | fn x^3-5x^2-4x+20 | pt -2,0 nw −2 | pt 2,0 ne 2 | pt 5,0 se 5]]",
+         "h": "Then"
+        },
+        {
+         "f": "[[plot -4 7 -20 30 | fn x^3-5x^2-4x+20 | pt -2,0 nw −2 | pt 2,0 ne 2 | pt 5,0 se 5 | tag 3.2,18 e y = P(x)]]",
          "c": ""
+        },
+        {
+         "k": "The product of the three constants $-5$, $-2$ and $2$ is $20$, the constant term."
         }
        ],
        "ans": "$(x - 5)(x - 2)(x + 2)$"
@@ -2198,19 +2397,62 @@ window.UNITS.a2={
        "text": "Factor $x^6 - 64$ completely over the reals, starting from a difference of squares.",
        "sol": [
         {
-         "w": "$x^6 - 64 = (x^3)^2 - 8^2 = (x^3 - 8)(x^3 + 8)$",
-         "r": "Use $a^2 - b^2 = (a - b)(a + b)$ with $a = x^3$ and $b = 8$.",
-         "m": "M1"
+         "p": "Read $x^6$ as $(x^3)^2$. That gives a sum and a difference of cubes."
         },
         {
-         "w": "$x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ and $x^3 + 8 = (x + 2)(x^2 - 2x + 4)$",
-         "r": "Use the difference and the sum of cubes with $b = 2$.",
-         "m": "A1"
+         "w": "$x^6 - 64 = (x^3)^2 - 8^2 = (x^3 - 8)(x^3 + 8)$",
+         "r": "Start with the squares.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x^3$, $b = 8$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$x^3 - 8 = (x - 2)(x^2 + 2x + 4)$",
+         "r": "Factor the first bracket.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of cubes",
+           "$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$",
+           "$b = 2$"
+          ]
+         ],
+         "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 - b^3$ is left."
+        },
+        {
+         "w": "$x^3 + 8 = (x + 2)(x^2 - 2x + 4)$",
+         "r": "Factor the second bracket.",
+         "m": "",
+         "rules": [
+          [
+           "Sum of cubes",
+           "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
+           "$b = 2$"
+          ]
+         ],
+         "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 + b^3$ is left."
         },
         {
          "w": "$(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$",
          "r": "Both quadratics have $\\Delta = 4 - 16 = -12 < 0$, so they do not factor over the reals.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$\\Delta < 0$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+        },
+        {
+         "k": "At $x = 1$ the factors give $-1 \\times 3 \\times 7 \\times 3 = -63$, which is $1 - 64$."
         }
        ],
        "ans": "$(x - 2)(x + 2)(x^2 + 2x + 4)(x^2 - 2x + 4)$"
@@ -2221,19 +2463,41 @@ window.UNITS.a2={
        "text": "Given that $a + b = 6$ and $ab = 4$, use the sum of cubes pattern to find $a^3 + b^3$.",
        "sol": [
         {
-         "w": "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
-         "r": "Write the pattern. You need $a^2 + b^2$.",
-         "m": "M1"
+         "p": "The sum of cubes pattern needs $a + b$, $ab$ and $a^2 + b^2$. The last one comes from squaring $a + b$."
         },
         {
          "w": "$a^2 + b^2 = (a + b)^2 - 2ab = 6^2 - 2(4) = 28$",
-         "r": "Rearrange $(a + b)^2 = a^2 + 2ab + b^2$.",
-         "m": "M1"
+         "r": "Rearrange the square of $a + b$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$(a + b)^2 = a^2 + 2ab + b^2$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
-         "w": "$a^3 + b^3 = 6(28 - 4) = 6 \\times 24 = 144$",
-         "r": "Substitute $a + b = 6$, $a^2 + b^2 = 28$ and $ab = 4$.",
+         "w": "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
+         "r": "Write the pattern.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sum of cubes",
+           "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
+           "read from right to left"
+          ]
+         ],
+         "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 + b^3$ is left."
+        },
+        {
+         "w": "$a^3 + b^3 = 6(28 - 4) = 144$",
+         "r": "Substitute the three values.",
          "m": "A1"
+        },
+        {
+         "k": "Another route: $(a + b)^3 - 3ab(a + b) = 216 - 72 = 144$."
         }
        ],
        "ans": "$144$"
@@ -2266,7 +2530,8 @@ window.UNITS.a2={
       {
        "t": "$3 \\;|\\; 2, \\; -5, \\; 4$",
        "fb": "The missing $x^2$ term needs a $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Skipped the place of the missing power."
       },
       {
        "t": "$3 \\;|\\; 2, \\; 0, \\; -5, \\; 4$",
@@ -2276,18 +2541,31 @@ window.UNITS.a2={
       {
        "t": "$3 \\;|\\; 2, \\; -5, \\; 0, \\; 4$",
        "fb": "The $0$ goes in the $x^2$ place, before $-5$.",
-       "ok": false
+       "ok": false,
+       "y": "Put the zero in the wrong position."
       },
       {
        "t": "$-3 \\;|\\; 2, \\; 0, \\; -5, \\; 4$",
        "fb": "$x - 3 = 0$ gives $x = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the constant of the divisor with its sign unchanged."
       }
      ],
      "sol": [
       {
+       "p": "Synthetic division needs a number for every power, and the zero of the divisor."
+      },
+      {
        "w": "$2x^3 + 0x^2 - 5x + 4$",
-       "r": "Write every power. The missing $x^2$ term has the coefficient $0$."
+       "r": "Write every power. The missing $x^2$ term has the coefficient $0$.",
+       "rules": [
+        [
+         "Standard form",
+         "terms in order from the greatest power to the least",
+         "powers $3$, $2$, $1$, $0$"
+        ]
+       ],
+       "y": "Adding in a different order does not change the value, and this order puts the leading term first."
       },
       {
        "w": "$x - 3 = 0$, so $x = 3$",
@@ -2295,7 +2573,18 @@ window.UNITS.a2={
       },
       {
        "w": "$3 \\;|\\; 2, \\; 0, \\; -5, \\; 4$",
-       "r": "Write the coefficients in order."
+       "r": "Write the coefficients in order.",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$r = 3$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "k": "Four numbers are needed for a cubic: powers $3$ down to $0$."
       }
      ],
      "marks": 1
@@ -2309,7 +2598,8 @@ window.UNITS.a2={
       {
        "t": "$P(x) = \\dfrac{Q(x)}{D(x)} + R(x)$",
        "fb": "Multiply the quotient by the divisor.",
-       "ok": false
+       "ok": false,
+       "y": "Divided again, although the quotient is already the result of dividing."
       },
       {
        "t": "$P(x) = D(x) \\cdot Q(x) + R(x)$",
@@ -2319,22 +2609,38 @@ window.UNITS.a2={
       {
        "t": "$P(x) = D(x) \\cdot Q(x) \\cdot R(x)$",
        "fb": "The remainder is added.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the remainder instead of adding it."
       },
       {
        "t": "$P(x) = D(x) + Q(x) \\cdot R(x)$",
        "fb": "The divisor and the quotient are multiplied.",
-       "ok": false
+       "ok": false,
+       "y": "Added the divisor where it should multiply."
       }
      ],
      "sol": [
+      {
+       "p": "Compare with a division of whole numbers."
+      },
       {
        "w": "$17 = 5 \\cdot 3 + 2$",
        "r": "Compare with numbers: $17 \\div 5$ is $3$ with remainder $2$."
       },
       {
        "w": "$P(x) = D(x) \\cdot Q(x) + R(x)$",
-       "r": "The dividend is the divisor times the quotient, plus the remainder."
+       "r": "The dividend is the divisor times the quotient, plus the remainder.",
+       "rules": [
+        [
+         "Division statement",
+         "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+         "$D$ is the divisor and $Q$ the quotient"
+        ]
+       ],
+       "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+      },
+      {
+       "k": "With $P(x) = x^2 + 1$ and $D(x) = x$, this reads $x^2 + 1 = x \\cdot x + 1$."
       }
      ],
      "marks": 1
@@ -2348,12 +2654,14 @@ window.UNITS.a2={
       {
        "t": "$2x^2 + x + 6$",
        "fb": "Subtract the lower line from the upper line, not the reverse.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted the upper line from the lower one."
       },
       {
        "t": "$-6x^2 + x + 6$",
        "fb": "Subtracting $-2x^2$ means adding $2x^2$.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two lines instead of subtracting."
       },
       {
        "t": "$-2x^2 + x + 6$",
@@ -2363,21 +2671,44 @@ window.UNITS.a2={
       {
        "t": "$2x^3 - 6x^2 + x + 6$",
        "fb": "The $x^3$ terms must cancel.",
-       "ok": false
+       "ok": false,
+       "y": "Did not notice that the leading terms must disappear."
       }
      ],
      "sol": [
       {
-       "w": "$x^2(x - 2) = x^3 - 2x^2$",
-       "r": "Multiply the divisor by the first quotient term."
+       "p": "Subtracting changes the sign of each term that is taken away."
       },
       {
-       "w": "$(x^3 - 4x^2) - (x^3 - 2x^2) = -4x^2 + 2x^2 = -2x^2$",
-       "r": "Subtract. The sign of $-2x^2$ changes."
+       "w": "$x^2(x - 2) = x^3 - 2x^2$",
+       "r": "Multiply the divisor by the first quotient term.",
+       "rules": [
+        [
+         "Polynomial long division",
+         "divide the leading terms, multiply back, subtract, and repeat",
+         "the first term of the quotient is $x^2$"
+        ]
+       ],
+       "y": "Each round removes the highest power that is left, until what remains is too small to divide."
+      },
+      {
+       "w": "$(x^3 - 4x^2) - (x^3 - 2x^2) = -2x^2$",
+       "r": "Subtract. The sign of $-2x^2$ changes, giving $-4x^2 + 2x^2$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "the factor is $-1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$-2x^2 + x + 6$",
        "r": "Bring down the other terms."
+      },
+      {
+       "k": "Adding $x^3 - 2x^2$ back gives $x^3 - 4x^2 + x + 6$ again."
       }
      ],
      "marks": 1
@@ -2391,17 +2722,20 @@ window.UNITS.a2={
       {
        "t": "The quotient has degree $2$, and the remainder has degree $3$",
        "fb": "You could still divide a remainder of degree $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the two degrees and left the remainder too large."
       },
       {
        "t": "The quotient has degree $3$, and the remainder is always a number",
        "fb": "The remainder can still contain $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the remainder may contain $x$ when the divisor is quadratic."
       },
       {
        "t": "The quotient has degree $7$",
        "fb": "Degrees subtract in a division.",
-       "ok": false
+       "ok": false,
+       "y": "Added the degrees, which is the rule for multiplying."
       },
       {
        "t": "The quotient has degree $3$, and the remainder has degree $1$ or less",
@@ -2411,12 +2745,34 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "The leading terms give the size of the quotient. The divisor limits the remainder."
+      },
+      {
        "w": "$\\dfrac{x^5}{x^2} = x^3$",
-       "r": "The leading terms fix the degree of the quotient."
+       "r": "The leading terms fix the degree of the quotient.",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$5 - 2 = 3$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "Degree of remainder $< 2$",
-       "r": "The division stops when the remainder has a lower degree than the divisor."
+       "r": "The division stops when the remainder has a lower degree than the divisor.",
+       "rules": [
+        [
+         "Division statement",
+         "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+         "the divisor has degree $2$"
+        ]
+       ],
+       "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+      },
+      {
+       "k": "For $x^5 + x$ divided by $x^2$, the quotient is $x^3$ and the remainder is $x$."
       }
      ],
      "marks": 1
@@ -2434,12 +2790,23 @@ window.UNITS.a2={
        "text": "Find the quotient and the remainder.",
        "sol": [
         {
+         "p": "The divisor is $x - 2$, so synthetic division works. Long division gives the same result."
+        },
+        {
          "h": "Method 1: Synthetic division"
         },
         {
          "w": "$\\begin{array}{r|rrrr} 2 & 1 & 2 & -11 & 5 \\\\ & & 2 & 8 & -6 \\\\ \\hline & 1 & 4 & -3 & -1 \\end{array}$",
-         "r": "Use $2$, because $x - 2 = 0$ when $x = 2$. Bring down $1$. Multiply by $2$, write the result in the next column, and add.",
-         "m": "M1"
+         "r": "Bring down $1$. Multiply by $2$, write the result in the next column, and add.",
+         "m": "M1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 2$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "Quotient $x^2 + 4x - 3$",
@@ -2457,7 +2824,15 @@ window.UNITS.a2={
         {
          "w": "$x^3 \\div x = x^2$, $\\;(x^3 + 2x^2) - (x^3 - 2x^2) = 4x^2$",
          "r": "Divide the leading terms, multiply $x^2(x - 2)$, and subtract.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Polynomial long division",
+           "divide the leading terms, multiply back, subtract, and repeat",
+           "the divisor is $x - 2$"
+          ]
+         ],
+         "y": "Each round removes the highest power that is left, until what remains is too small to divide."
         },
         {
          "w": "$4x^2 \\div x = 4x$, $\\;(4x^2 - 11x) - (4x^2 - 8x) = -3x$",
@@ -2471,7 +2846,7 @@ window.UNITS.a2={
         },
         {
          "w": "Quotient $x^2 + 4x - 3$",
-         "r": "Collect the terms $x^2$, $4x$ and $-3$.",
+         "r": "Collect the three terms.",
          "m": "A1"
         },
         {
@@ -2480,8 +2855,14 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[area x² 4x −3 | x −2 | x³ 4x² −3x ; −2x² −8x 6]]",
          "c": "Check: this gives x³ + 2x² − 11x + 6, and the remainder −1 makes the last term 5."
+        },
+        {
+         "k": "Putting $x = 2$ into the cubic gives $8 + 8 - 22 + 5 = -1$, the remainder."
         }
        ],
        "ans": "Quotient $x^2 + 4x - 3$, remainder $-1$"
@@ -2492,9 +2873,23 @@ window.UNITS.a2={
        "text": "Write $x^3 + 2x^2 - 11x + 5$ in the form $(x - 2)Q(x) + R$.",
        "sol": [
         {
+         "p": "Put the quotient and remainder from part (a) into the division statement."
+        },
+        {
          "w": "$(x - 2)(x^2 + 4x - 3) - 1$",
-         "r": "Use $P(x) = D(x)Q(x) + R$, with the results from part (a).",
-         "m": "A1"
+         "r": "Divisor times quotient, plus remainder.",
+         "m": "A1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "$D = x - 2$, $R = -1$"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+        },
+        {
+         "k": "At $x = 0$ this is $(-2)(-3) - 1 = 5$, the constant term."
         }
        ],
        "ans": "$(x - 2)(x^2 + 4x - 3) - 1$"
@@ -2515,45 +2910,80 @@ window.UNITS.a2={
        "text": "",
        "sol": [
         {
+         "p": "The divisor is quadratic, so synthetic division does not apply. Divide in full, or match coefficients."
+        },
+        {
          "h": "Method 1: Long division"
         },
         {
          "w": "$3x^4 \\div x^2 = 3x^2$ and $3x^2(x^2 + 2x - 1) = 3x^4 + 6x^3 - 3x^2$",
          "r": "Divide the leading terms, then multiply back.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Polynomial long division",
+           "divide the leading terms, multiply back, subtract, and repeat",
+           "the divisor is $x^2 + 2x - 1$"
+          ]
+         ],
+         "y": "Each round removes the highest power that is left, until what remains is too small to divide."
         },
         {
          "w": "$(3x^4 + 5x^3 - 3x^2) - (3x^4 + 6x^3 - 3x^2) = -x^3 + 0x^2$",
-         "r": "Subtract. Then bring down $6x$: $\\; -x^3 + 0x^2 + 6x$.",
+         "r": "Subtract. Then bring down $6x$.",
          "m": "A1"
         },
         {
-         "w": "$-x^3 \\div x^2 = -x$ and $(-x^3 + 0x^2 + 6x) - (-x^3 - 2x^2 + x) = 2x^2 + 5x$",
-         "r": "Divide, multiply $-x(x^2 + 2x - 1)$, and subtract. Then bring down $-7$.",
+         "w": "$(-x^3 + 0x^2 + 6x) - (-x^3 - 2x^2 + x) = 2x^2 + 5x$",
+         "r": "The next quotient term is $-x$. Multiply back and subtract, then bring down $-7$.",
          "m": "A1"
         },
         {
-         "w": "$2x^2 \\div x^2 = 2$ and $(2x^2 + 5x - 7) - (2x^2 + 4x - 2) = x - 5$",
-         "r": "Divide, multiply and subtract again.",
+         "w": "$(2x^2 + 5x - 7) - (2x^2 + 4x - 2) = x - 5$",
+         "r": "The last quotient term is $2$.",
          "m": "A1"
         },
         {
          "w": "Quotient $3x^2 - x + 2$, remainder $x - 5$",
-         "r": "Stop, because $x - 5$ has a lower degree than $x^2 + 2x - 1$.",
-         "m": "A1"
+         "r": "Stop, because $x - 5$ has a lower degree than the divisor.",
+         "m": "A1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "the remainder has degree $1$"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
         },
         {
          "h": "Method 2: Compare coefficients"
         },
         {
          "w": "$3x^4 + 5x^3 - 3x^2 + 6x - 7 = (x^2 + 2x - 1)(3x^2 + bx + c) + dx + e$",
-         "r": "The quotient has degree $2$ and starts with $3x^2$. The remainder has degree $1$ or less.",
-         "m": "M1"
+         "r": "Let $b$, $c$, $d$ and $e$ be the unknown numbers. The quotient starts with $3x^2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "the remainder is at most linear"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
         },
         {
          "w": "$x^3$: $\\; b + 6 = 5$, so $b = -1$",
          "r": "Match the products that make $x^3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equal polynomials",
+           "two polynomials are equal for every $x$ only when the coefficients of each power are equal",
+           "each power has the same coefficient on both sides"
+          ]
+         ],
+         "y": "A difference in even one coefficient would give two different values for almost every $x$."
         },
         {
          "w": "$x^2$: $\\; c + 2b - 3 = -3$, so $c = 2$",
@@ -2569,6 +2999,12 @@ window.UNITS.a2={
          "w": "Quotient $3x^2 - x + 2$, remainder $x - 5$",
          "r": "Write the results.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "At $x = 1$ the divisor is $2$, the quotient $4$ and the remainder $-4$, giving $4$, the value of the quartic."
         }
        ],
        "ans": "Quotient $3x^2 - x + 2$, remainder $x - 5$"
@@ -2589,9 +3025,20 @@ window.UNITS.a2={
        "text": "Divide $6x^3 - x^2 - 10x + 7$ by $2x + 3$.",
        "sol": [
         {
+         "p": "The divisor starts with $2x$, so divide the leading terms by $2x$ each time."
+        },
+        {
          "w": "$6x^3 \\div 2x = 3x^2$ and $(6x^3 - x^2) - (6x^3 + 9x^2) = -10x^2$",
          "r": "Divide the leading terms, multiply $3x^2(2x + 3)$, and subtract.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Polynomial long division",
+           "divide the leading terms, multiply back, subtract, and repeat",
+           "the divisor is $2x + 3$"
+          ]
+         ],
+         "y": "Each round removes the highest power that is left, until what remains is too small to divide."
         },
         {
          "w": "$-10x^2 \\div 2x = -5x$ and $(-10x^2 - 10x) - (-10x^2 - 15x) = 5x$",
@@ -2606,10 +3053,18 @@ window.UNITS.a2={
         {
          "w": "Quotient $3x^2 - 5x + \\tfrac52$, remainder $-\\tfrac12$",
          "r": "Collect the terms.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "the remainder is a number"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
         },
         {
-         "n": "Check the remainder with $x = -\\tfrac32$: $\\; 6\\left(-\\tfrac{27}{8}\\right) - \\tfrac94 + 15 + 7 = -\\tfrac12$."
+         "k": "At $x = -\\tfrac32$ the cubic is $6\\left(-\\tfrac{27}{8}\\right) - \\tfrac94 + 15 + 7$, which is $-\\tfrac12$."
         }
        ],
        "ans": "Quotient $3x^2 - 5x + \\tfrac52$, remainder $-\\tfrac12$"
@@ -2620,14 +3075,28 @@ window.UNITS.a2={
        "text": "What number must be added to $6x^3 - x^2 - 10x + 7$ so that $2x + 3$ divides it exactly?",
        "sol": [
         {
-         "w": "New remainder $= -\\tfrac12 + n = 0$",
-         "r": "Exact division means the remainder is $0$. Adding a number $n$ changes only the remainder.",
-         "m": "M1"
+         "p": "Exact division means remainder zero. Adding a number changes only the remainder."
+        },
+        {
+         "w": "$-\\tfrac12 + n = 0$",
+         "r": "Let $n$ be the number to add. The new remainder must be $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "the quotient stays the same"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
         },
         {
          "w": "$n = \\tfrac12$",
          "r": "Add $\\tfrac12$ to both sides.",
          "m": "A1"
+        },
+        {
+         "k": "The new constant term is $7.5$, and at $x = -1.5$ the cubic $6x^3 - x^2 - 10x + 7.5$ is $0$."
         }
        ],
        "ans": "$\\tfrac12$"
@@ -2638,19 +3107,49 @@ window.UNITS.a2={
        "text": "When $x^3 + ax + b$ is divided by $x^2 + 1$, the remainder is $4x - 3$. Find $a$ and $b$.",
        "sol": [
         {
+         "p": "Divide with the letters in place. What is left must match the given remainder."
+        },
+        {
          "w": "$x^3 \\div x^2 = x$ and $x(x^2 + 1) = x^3 + x$",
          "r": "Divide the leading terms, then multiply back.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Polynomial long division",
+           "divide the leading terms, multiply back, subtract, and repeat",
+           "the divisor is $x^2 + 1$"
+          ]
+         ],
+         "y": "Each round removes the highest power that is left, until what remains is too small to divide."
         },
         {
          "w": "$(x^3 + ax + b) - (x^3 + x) = (a - 1)x + b$",
          "r": "Subtract. This has degree $1$ or less, so it is the remainder.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$ax - x = (a - 1)x$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "w": "$a - 1 = 4$ and $b = -3$, so $a = 5$ and $b = -3$",
          "r": "Match the coefficients with $4x - 3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equal polynomials",
+           "two polynomials are equal for every $x$ only when the coefficients of each power are equal",
+           "compare the two linear expressions"
+          ]
+         ],
+         "y": "A difference in even one coefficient would give two different values for almost every $x$."
+        },
+        {
+         "k": "Multiplying out, $x(x^2 + 1) + 4x - 3 = x^3 + 5x - 3$."
         }
        ],
        "ans": "$a = 5$, $b = -3$"
@@ -2688,31 +3187,56 @@ window.UNITS.a2={
       {
        "t": "$-1$",
        "fb": "This is $P(1)$. The divisor $x + 1$ gives $x = -1$.",
-       "ok": false
+       "ok": false,
+       "y": "Substituted $+1$, the sign shown in the divisor."
       },
       {
        "t": "$-3$",
        "fb": "$(-1)^{10}$ is $+1$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave a negative value to an even power of $-1$."
       },
       {
        "t": "$3$",
        "fb": "$-3(-1) = +3$, then add $1$ and $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Added the three terms with a sign error on the middle one."
       }
      ],
      "sol": [
+      {
+       "p": "No division is needed. The remainder is the value of $P$ at the zero of the divisor."
+      },
       {
        "w": "$x + 1 = 0$, so $x = -1$",
        "r": "Find the value that makes the divisor $0$."
       },
       {
        "w": "$P(-1) = (-1)^{10} - 3(-1) + 1$",
-       "r": "By the remainder theorem, the remainder is $P(-1)$."
+       "r": "Substitute that value.",
+       "rules": [
+        [
+         "Remainder theorem",
+         "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+         "$r = -1$"
+        ]
+       ],
+       "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
       },
       {
        "w": "$= 1 + 3 + 1 = 5$",
-       "r": "An even power of $-1$ is $1$."
+       "r": "An even power of $-1$ is $1$.",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "the exponent $10$ is even"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "k": "The number $(-1)^{10} - 3(-1)$ is $4$, one short of the remainder before the constant is added."
       }
      ],
      "marks": 1
@@ -2726,7 +3250,8 @@ window.UNITS.a2={
       {
        "t": "$x + 4$ is a factor of $P(x)$",
        "fb": "That needs $P(-4) = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the zero in the factor."
       },
       {
        "t": "$x - 4$ is a factor of $P(x)$",
@@ -2736,26 +3261,50 @@ window.UNITS.a2={
       {
        "t": "$4$ is the only zero",
        "fb": "Other factors can give more zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that one known zero is the only one."
       },
       {
        "t": "The constant term of $P(x)$ is $4$",
        "fb": "The constant term is $P(0)$.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the value of $x$ with the constant term."
       }
      ],
      "sol": [
       {
-       "f": "[[plot -2 6 -8 8 | fn 0.3(x-4)(x^2+1) | pt 4,0 nw (4, 0)]]",
+       "p": "A zero of $P$ and a factor of $P$ are the same fact. Write the division to see why."
+      },
+      {
+       "f": "[[plot -2 6 -8 8 | fn 0.3(x-4)(x^2+1) | pt 4,0 nw (4, 0) | tag -1.5,5 e Q(x) = 0.3(x² + 1)]]",
        "c": "An example. P(4) = 0 means that the graph meets the x-axis at x = 4."
       },
       {
        "w": "$P(x) = (x - 4)Q(x) + P(4)$",
-       "r": "Write the division of $P(x)$ by $x - 4$. The remainder is $P(4)$."
+       "r": "Let $Q$ be the quotient, written $Q(x)$. The remainder is $P(4)$.",
+       "rules": [
+        [
+         "Remainder theorem",
+         "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+         "$r = 4$"
+        ]
+       ],
+       "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
       },
       {
        "w": "$P(x) = (x - 4)Q(x)$",
-       "r": "Substitute $P(4) = 0$. This is a product, so $x - 4$ is a factor."
+       "r": "Substitute $P(4) = 0$. This is a product, so $x - 4$ is a factor.",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$r = 4$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+      },
+      {
+       "k": "For $P(x) = x^2 - 16$, which is $0$ at $4$, the factor $x - 4$ does appear."
       }
      ],
      "marks": 1
@@ -2769,12 +3318,14 @@ window.UNITS.a2={
       {
        "t": "Solve $P(2) = 0$",
        "fb": "$x = 2$ belongs to the factor $x - 2$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the $2$ in $2x$ as the zero."
       },
       {
        "t": "Solve $P(1) = 0$",
        "fb": "$x = 1$ belongs to the factor $x - 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the constant $1$ as the zero and ignored the $2$."
       },
       {
        "t": "Solve $P\\left(\\tfrac12\\right) = 0$",
@@ -2784,21 +3335,36 @@ window.UNITS.a2={
       {
        "t": "Solve $P\\left(-\\tfrac12\\right) = 0$",
        "fb": "$2x - 1 = 0$ gives a positive value.",
-       "ok": false
+       "ok": false,
+       "y": "Got the sign of the zero wrong."
       }
      ],
      "sol": [
       {
+       "p": "A factor gives a zero. Find that zero and substitute it."
+      },
+      {
        "w": "$2x - 1 = 0$, so $x = \\tfrac12$",
-       "r": "Find the zero of the factor. It is not $1$ or $-1$."
+       "r": "Find the zero of the factor."
       },
       {
        "w": "$P\\left(\\tfrac12\\right) = 4\\left(\\tfrac18\\right) + \\tfrac{k}{2} + 3 = 0$",
-       "r": "By the factor theorem, this value is $0$."
+       "r": "The value of $P$ there must be $0$.",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "the zero is $\\tfrac12$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
       },
       {
-       "w": "$\\tfrac{k}{2} = -\\tfrac72$, so $k = -7$",
-       "r": "Subtract $\\tfrac12 + 3$, then multiply by $2$."
+       "w": "$k = -7$",
+       "r": "Since $\\tfrac{k}{2} = -\\tfrac72$, multiply by $2$."
+      },
+      {
+       "k": "Putting the value back, $4\\left(\\tfrac18\\right) - 7\\left(\\tfrac12\\right) + 3$ is zero."
       }
      ],
      "marks": 1
@@ -2812,17 +3378,20 @@ window.UNITS.a2={
       {
        "t": "$(2, 0)$",
        "fb": "This would mean that $x - 2$ is a factor.",
-       "ok": false
+       "ok": false,
+       "y": "Read the remainder $9$ as if it were $0$."
       },
       {
        "t": "$(-2, 9)$",
        "fb": "$x - 2 = 0$ gives $x = 2$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the number in the divisor."
       },
       {
        "t": "$(9, 2)$",
        "fb": "The remainder is an output, so it is the $y$-coordinate.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the input and the output."
       },
       {
        "t": "$(2, 9)$",
@@ -2832,16 +3401,30 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "A remainder is a value of the polynomial. A value is a point on the graph."
+      },
+      {
        "f": "[[plot -2 5 -4 14 | fn x^3-3x^2+13-0*x | pt 2,9 se (2, 9)]]",
        "c": "An example. The remainder 9 is the height of the graph at x = 2."
       },
       {
-       "w": "Remainder $= P(2) = 9$",
-       "r": "Use the remainder theorem with $x - 2 = 0$."
+       "w": "$P(2) = 9$",
+       "r": "The divisor $x - 2$ is $0$ at $x = 2$.",
+       "rules": [
+        [
+         "Remainder theorem",
+         "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+         "$r = 2$"
+        ]
+       ],
+       "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
       },
       {
        "w": "$(2, 9)$ is on $y = P(x)$",
        "r": "When $x = 2$, $y = 9$."
+      },
+      {
+       "k": "For the constant polynomial $9$, the remainder is $9$ and the graph passes through $(2, 9)$."
       }
      ],
      "marks": 1
@@ -2859,15 +3442,26 @@ window.UNITS.a2={
        "text": "Find the remainder when $P(x)$ is divided by $x - 1$.",
        "sol": [
         {
+         "p": "The divisor is $x - 1$, so evaluate $P$ at $1$. Synthetic division confirms it."
+        },
+        {
          "h": "Method 1: Remainder theorem"
         },
         {
          "w": "$P(1) = 2(1)^3 - 3(1)^2 - 11(1) + 6$",
-         "r": "The remainder on division by $x - 1$ is $P(1)$.",
-         "m": "M1"
+         "r": "Substitute $x = 1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Remainder theorem",
+           "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+           "$r = 1$"
+          ]
+         ],
+         "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
         },
         {
-         "w": "$= 2 - 3 - 11 + 6 = -6$",
+         "w": "$= -6$",
          "r": "Add the terms.",
          "m": "A1"
         },
@@ -2877,12 +3471,26 @@ window.UNITS.a2={
         {
          "w": "$\\begin{array}{r|rrrr} 1 & 2 & -3 & -11 & 6 \\\\ & & 2 & -1 & -12 \\\\ \\hline & 2 & -1 & -12 & -6 \\end{array}$",
          "r": "Multiply by $1$ and add in each column.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 1$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "Remainder $-6$",
          "r": "Read the last number.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "With $x = 1$ the remainder is just the sum of the coefficients, $2 - 3 - 11 + 6$."
         }
        ],
        "ans": "$-6$"
@@ -2893,19 +3501,33 @@ window.UNITS.a2={
        "text": "Show that $x - 3$ is a factor of $P(x)$.",
        "sol": [
         {
-         "w": "$P(3) = 2(3)^3 - 3(3)^2 - 11(3) + 6 = 54 - 27 - 33 + 6$",
-         "r": "Substitute $x = 3$, the zero of $x - 3$.",
+         "p": "To show that $x - 3$ is a factor, show that $P(3)$ is zero."
+        },
+        {
+         "w": "$P(3) = 2(3)^3 - 3(3)^2 - 11(3) + 6$",
+         "r": "Substitute the zero of $x - 3$.",
          "m": "M1"
         },
         {
-         "w": "$P(3) = 0$",
+         "w": "$P(3) = 54 - 27 - 33 + 6 = 0$",
          "r": "Add the terms.",
          "m": "A1"
         },
         {
          "w": "$x - 3$ is a factor of $P(x)$",
-         "r": "This follows from the factor theorem.",
-         "m": "AG"
+         "r": "A zero of $P$ gives a factor.",
+         "m": "AG",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 3$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+        },
+        {
+         "k": "Another route: synthetic division by $3$ ends with remainder $0$."
         }
        ],
        "ans": "$P(3) = 0$, as required"
@@ -2916,23 +3538,53 @@ window.UNITS.a2={
        "text": "Factor $P(x)$ completely.",
        "sol": [
         {
+         "p": "Divide by the factor from part (b). A quadratic remains."
+        },
+        {
          "w": "$\\begin{array}{r|rrrr} 3 & 2 & -3 & -11 & 6 \\\\ & & 6 & 9 & -6 \\\\ \\hline & 2 & 3 & -2 & 0 \\end{array}$",
-         "r": "Divide by the factor from part (b). The remainder is $0$, as expected.",
-         "m": "M1"
+         "r": "The remainder is $0$, as expected.",
+         "m": "M1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 3$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$P(x) = (x - 3)(2x^2 + 3x - 2)$",
          "r": "Write the quotient from the bottom row.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "the remainder is $0$"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
         },
         {
          "w": "$P(x) = (x - 3)(2x - 1)(x + 2)$",
-         "r": "Split $3x$ into $4x - x$: $\\; 2x(x + 2) - (x + 2)$.",
-         "m": "A1"
+         "r": "Split $3x$ into $4x - x$, then group.",
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$pq = -4$ and $p + q = 3$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "f": "[[plot -4 5 -20 22 | fn 2x^3-3x^2-11x+6 | pt -2,0 nw −2 | pt 0.5,0 ne ½ | pt 3,0 se 3]]",
          "c": ""
+        },
+        {
+         "k": "The zeros $3$, $\\tfrac12$ and $-2$ multiply to $-3$, which is $-6 \\div 2$."
         }
        ],
        "ans": "$(x - 3)(2x - 1)(x + 2)$"
@@ -2953,24 +3605,54 @@ window.UNITS.a2={
        "text": "Find $a$ and $b$.",
        "sol": [
         {
+         "p": "Two facts give two equations in the two unknowns."
+        },
+        {
          "w": "$P(1) = 1 + a + b - 6 = 0$, so $a + b = 5$",
-         "r": "$x - 1$ is a factor, so use the factor theorem.",
-         "m": "M1"
+         "r": "The factor $x - 1$ means that $P(1) = 0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 1$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$P(-2) = -8 + 4a - 2b - 6 = -12$, so $4a - 2b = 2$",
          "r": "The remainder on division by $x + 2$ is $P(-2)$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Remainder theorem",
+           "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+           "$r = -2$"
+          ]
+         ],
+         "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
         },
         {
-         "w": "$2a - b = 1$, so $3a = 6$ and $a = 2$",
-         "r": "Divide by $2$, then add the equation $a + b = 5$ to remove $b$.",
-         "m": "A1"
+         "w": "$3a = 6$, so $a = 2$",
+         "r": "Halve to get $2a - b = 1$, then add $a + b = 5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding equations",
+           "if $p = q$ and $r = s$, then $p + r = q + s$",
+           "$b$ and $-b$ cancel"
+          ]
+         ],
+         "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
         },
         {
          "w": "$b = 5 - a = 3$",
-         "r": "Substitute $a = 2$ into the first equation.",
+         "r": "Substitute into the first equation.",
          "m": "A1"
+        },
+        {
+         "k": "With $a = 2$, $b = 3$ the value at $-2$ is $-8 + 8 - 6 - 6 = -12$."
         }
        ],
        "ans": "$a = 2$, $b = 3$"
@@ -2981,14 +3663,33 @@ window.UNITS.a2={
        "text": "Show that $P(x) = 0$ has only one real solution.",
        "sol": [
         {
-         "w": "$\\begin{array}{r|rrrr} 1 & 1 & 2 & 3 & -6 \\\\ & & 1 & 3 & 6 \\\\ \\hline & 1 & 3 & 6 & 0 \\end{array}$, so $P(x) = (x - 1)(x^2 + 3x + 6)$",
-         "r": "Divide $x^3 + 2x^2 + 3x - 6$ by the known factor.",
-         "m": "M1"
+         "p": "One real root comes from the known factor. Show that the other factor has none."
         },
         {
-         "w": "$\\Delta = b^2 - 4ac = 3^2 - 4(1)(6) = -15 < 0$",
-         "r": "Find the discriminant of the quadratic. It has no real roots.",
-         "m": "A1"
+         "w": "$\\begin{array}{r|rrrr} 1 & 1 & 2 & 3 & -6 \\\\ & & 1 & 3 & 6 \\\\ \\hline & 1 & 3 & 6 & 0 \\end{array}$",
+         "r": "Divide by the known factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 1$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+        },
+        {
+         "w": "$\\Delta = 3^2 - 4(1)(6) = -15 < 0$",
+         "r": "Find the discriminant of $x^2 + 3x + 6$. It has no real roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$\\Delta < 0$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "$x = 1$ is the only real solution",
@@ -2998,6 +3699,9 @@ window.UNITS.a2={
         {
          "f": "[[plot -4 3 -16 10 | fn x^3+2x^2+3x-6 | pt 1,0 se 1 | pt -2,-12 w (−2, −12)]]",
          "c": ""
+        },
+        {
+         "k": "The quadratic is $\\left(x + \\tfrac32\\right)^2 + \\tfrac{15}{4}$, which is always positive."
         }
        ],
        "ans": "The only real solution is $x = 1$"
@@ -3018,14 +3722,28 @@ window.UNITS.a2={
        "text": "Explain why the remainder on dividing $P(x)$ by $(x - 1)(x + 3)$ has the form $ax + b$.",
        "sol": [
         {
+         "p": "The remainder has a lower degree than the divisor. Find the degree of the divisor."
+        },
+        {
          "w": "$(x - 1)(x + 3) = x^2 + 2x - 3$ has degree $2$",
-         "r": "Find the degree of the divisor.",
+         "r": "Multiply the factors.",
          "m": "M1"
         },
         {
-         "w": "The remainder has degree $1$ or less, so it is $ax + b$",
-         "r": "The remainder always has a lower degree than the divisor.",
-         "m": "R1"
+         "w": "The remainder is $ax + b$",
+         "r": "Its degree is $1$ or less.",
+         "m": "R1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "the degree of $R$ is less than $2$"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+        },
+        {
+         "k": "Dividing $x^3$ by $x^2 + 2x - 3$ leaves $7x - 6$, which has this form."
         }
        ],
        "ans": "The remainder's degree must be less than $2$"
@@ -3036,14 +3754,33 @@ window.UNITS.a2={
        "text": "Find that remainder.",
        "sol": [
         {
+         "p": "Write the division statement, then use the two values of $x$ that make the divisor zero."
+        },
+        {
          "w": "$P(x) = (x - 1)(x + 3)Q(x) + ax + b$",
-         "r": "Write the division as an identity: divisor times quotient, plus remainder.",
-         "m": "M1"
+         "r": "Let $Q$ be the quotient, written $Q(x)$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Division statement",
+           "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+           "$R(x) = ax + b$"
+          ]
+         ],
+         "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
         },
         {
          "w": "$P(1) = a + b = 5$",
-         "r": "At $x = 1$ the product is $0$. The remainder on division by $x - 1$ is $5$.",
-         "m": "A1"
+         "r": "At $x = 1$ the product is $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Remainder theorem",
+           "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+           "the remainders are $P(1)$ and $P(-3)$"
+          ]
+         ],
+         "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
         },
         {
          "w": "$P(-3) = -3a + b = -7$",
@@ -3051,9 +3788,12 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "w": "$4a = 12$, so $a = 3$, $b = 2$ and the remainder is $3x + 2$",
+         "w": "$4a = 12$, so $a = 3$ and $b = 2$",
          "r": "Subtract the second equation from the first, then use $b = 5 - a$.",
          "m": "A1"
+        },
+        {
+         "k": "The line $3x + 2$ gives $5$ at $1$ and $-7$ at $-3$."
         }
        ],
        "ans": "$3x + 2$"

@@ -81,6 +81,10 @@ Sign of a power | an even power of a negative number is positive, an odd power i
 Pascal's triangle | row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$ | Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$.
 Binomial pattern | $(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise | Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$.
 Sum of the coefficients | substitute $x = 1$ into the polynomial | Every power of $1$ is $1$, so only the coefficients are left to add.
+Division statement | $P(x) = D(x)\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$ | It is the same as $17 = 5 \times 3 + 2$ for whole numbers: the groups that fit, plus what is left over.
+Polynomial long division | divide the leading terms, multiply back, subtract, and repeat | Each round removes the highest power that is left, until what remains is too small to divide.
+Synthetic division | to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column | It is long division with the powers of $x$ left out, because their places already say which power each number belongs to.
+Equal polynomials | two polynomials are equal for every $x$ only when the coefficients of each power are equal | A difference in even one coefficient would give two different values for almost every $x$.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

@@ -67,6 +67,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | IB HL Unit 1 on the site (folder m10a-unit1), skills 12 to 16: number sets and complex numbers | 55 | All finished; pictures read. New names for number sets, rational numbers, adding, conjugate, conjugate product and modulus. No question or answer changed. |
 | 2026-12-24 | IB HL Unit 1 unit set, which completes Unit 1 | 52 | Each solution opens with a plan and ends with a check. |
 | 2026-12-24 | IB HL Unit 2, skills 1 to 3 | 34 | Added four rules for powers and binomial expansions. No mistakes found in the questions. |
+| 2026-12-24 | IB HL Unit 2, skills 4 to 6 | 31 | Added four rules for division. The letter check now skips the column letters of division tables. No mistakes found in the questions. |
 
 ## Corrections to questions or answers
 
