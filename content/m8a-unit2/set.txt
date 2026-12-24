@@ -1,25 +1,81 @@
-@@shared 1,2,3 | set-ln-slope
-@@shared 2,5,6 | set-ln-points
-@@shared 4,7 | set-ln-para
-@@mcq 4 | First step
-To find the $x$-intercept of $5x - 2y = 20$,
-* set $y = 0$ and solve for $x$ :: The point is on the $x$-axis.
-- set $x = 0$ and solve for $y$ :: That gives the $y$-intercept.
-- read the coefficient of $x$ :: That is not the intercept.
-- divide $20$ by $-2$ :: That gives the $y$-intercept.
->> [[plot -3 7 -12 4 | line 2.5,-10 | pt 4,0 nw (4, 0)]] || On the x-axis, y = 0.
->> $5x = 20$, so $x = 4$ || Put $y = 0$ into the equation.
-?? 5*4==20
-@@frq 3,7 | Advanced | A missing number
-The lines $y = \dfrac{k}{4}x + 1$ and $8x + 2y = 5$ are parallel.
-(a) [3] Find $k$.
->> $y = -4x + \dfrac52$ || Solve the second equation for $y$. || M1
->> $\dfrac{k}{4} = -4$ || Parallel lines have equal slopes. || M1
->> $k = -16$ || Multiply both sides by $4$. || A1
-= $k = -16$
-?? R(-16,4)==-4
-(b) [2] What is the slope of a line perpendicular to both?
->> $(-4)m = -1$ || Perpendicular slopes multiply to $-1$. || M1
->> $m = \dfrac14$ || Solve for the slope. || A1
-= $\dfrac14$
-?? -4*R(1,4)==-1
+@@shared 1 | a-graph-m
+@@shared 2 | a-slope-m
+@@shared 3 | a-si-m
+@@shared 4 | a-std-m
+@@shared 5 | a-write-m
+@@shared 6 | a-ps-m
+@@shared 7 | a-par-m
+@@shared 1 | a-graph-f
+@@frq 2 | On-level | Fraction coordinates
+A line passes through $\left(-\dfrac32, 1\right)$ and $\left(\dfrac12, -2\right)$.
+(a) [2] Find its slope.
+>> $m = \dfrac{-2 - 1}{\dfrac12 - \left(-\dfrac32\right)}$ || Substitute both points into the slope formula. || M1
+>> $m = -\dfrac32$ || The top is $-3$ and the bottom is $2$. || A1
+= $-\dfrac32$
+?? R(-3,2)==(-2-1)/(R(1,2)+R(3,2))
+(b) [2] The point $(k, -5)$ is also on the line. Find $k$.
+>> $\dfrac{-5 - (-2)}{k - \dfrac12} = -\dfrac32$ || Use the slope from $\left(\dfrac12, -2\right)$. || M1
+>> $k = \dfrac52$ || $-3 = -\dfrac32 \left(k - \dfrac12\right)$ gives $k - \dfrac12 = 2$. || A1
+= $k = \dfrac52$
+?? R(-3,1)/(R(5,2)-R(1,2))==R(-3,2)
+@@shared 3 | a-si-f
+@@shared 4 | a-std-f
+@@frq 5 | On-level | Two points
+A line passes through $(-4, 5)$ and $(8, -4)$.
+(a) [3] Write its equation in slope-intercept form.
+>> $m = \dfrac{-4 - 5}{8 - (-4)} = -\dfrac34$ || Use the slope formula. || M1
+>> $5 = -\dfrac34 (-4) + b$ || Substitute one point into $y = mx + b$. || M1
+>> $y = -\dfrac34 x + 2$ || Solve for $b = 2$. || A1
+= $y = -\dfrac34 x + 2$
+?? -R(3,4)*8+2==-4
+(b) [1] Find the $x$-intercept.
+>> $x = \dfrac83$ || Solve $0 = -\dfrac34 x + 2$. || A1
+= $\left(\dfrac83, 0\right)$
+?? -R(3,4)*R(8,3)+2==0
+@@shared 6 | a-ps-f
+@@frq 7 | On-level | Perpendicular
+Line $L$ is $3x + 4y = 8$.
+(a) [1] Write the slope of a line perpendicular to $L$.
+>> $L$ is $y = -\dfrac34 x + 2$, so the slope is $\dfrac43$ || Rearrange, then take the negative reciprocal. || A1
+= $\dfrac43$
+?? R(-3,4)*R(4,3)==-1
+(b) [3] Find the equation of the line perpendicular to $L$ through $(6, -1)$.
+>> $y + 1 = \dfrac43 (x - 6)$ || Substitute into point-slope form. || M1
+>> $y + 1 = \dfrac43 x - 8$ || Multiply out the bracket. || M1
+>> $y = \dfrac43 x - 9$ || Subtract $1$ from both sides. || A1
+= $y = \dfrac43 x - 9$
+?? R(4,3)*6-9==-1
+@@frq 7,5 | Multistage | A parallel line
+Line $M$ is parallel to $2x - 3y = 9$ and passes through $(-2, 4)$.
+(a) [2] Find the slope of $M$.
+>> $2x - 3y = 9$ gives $y = \dfrac23 x - 3$ || Solve for $y$. || M1
+>> slope $\dfrac23$ || Parallel lines have equal slopes. || A1
+= $\dfrac23$
+?? R(2,3)*3-3==-1
+(b) [2] Write the equation of $M$ in slope-intercept form.
+>> $y - 4 = \dfrac23 (x + 2)$ || Use point-slope form. || M1
+>> $y = \dfrac23 x + \dfrac{16}{3}$ || Multiply out and add $4$. || A1
+= $y = \dfrac23 x + \dfrac{16}{3}$
+?? R(2,3)*-2+R(16,3)==4
+(c) [2] Find where $M$ crosses the axes.
+>> $\left(0, \dfrac{16}{3}\right)$ || Put $x = 0$. || A1
+>> $(-8, 0)$ || Put $y = 0$: $0 = \dfrac23 x + \dfrac{16}{3}$. || A1
+= $\left(0, \dfrac{16}{3}\right)$ and $(-8, 0)$
+?? R(2,3)*-8+R(16,3)==0
+@@frq 4,7 | Multistage | A line with a letter
+The line $kx + 3y = 12$ has a number $k$ that can change.
+(a) [2] Write its slope and $y$-intercept.
+>> $3y = -kx + 12$ || Subtract $kx$ from both sides. || M1
+>> slope $-\dfrac k3$, $y$-intercept $4$ || Divide by $3$. || A1
+= slope $-\dfrac{k}{3}$, intercept $4$
+?? solve(k*x+3*n-12, n)==[4-k*x/3]
+(b) [2] Find $k$ so that the line is parallel to $y = 2x$.
+>> $-\dfrac k3 = 2$ || Parallel lines have equal slopes. || M1
+>> $k = -6$ || Multiply by $-3$. || A1
+= $k = -6$
+?? -R(-6,3)==2
+(c) [2] Find $k$ so that the line is perpendicular to $y = 2x$.
+>> $-\dfrac k3 = -\dfrac12$ || The slopes must multiply to $-1$. || M1
+>> $k = \dfrac32$ || Multiply by $-3$. || A1
+= $k = \dfrac32$
+?? -R(3,2)/3*2==-1

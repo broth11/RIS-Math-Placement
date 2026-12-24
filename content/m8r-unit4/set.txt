@@ -1,24 +1,108 @@
-@@shared 1,2,4 | set-ln-slope
-@@shared 2,6,7 | set-ln-points
-@@shared 5,8 | set-ln-para
-@@mcq 3 | Key idea
-$y$ is proportional to $x$, and $y = 28$ when $x = 8$. The constant of proportionality is
-* $3.5$ :: $k = \dfrac{28}{8}$.
-- $\dfrac{2}{7}$ :: That is $\dfrac{x}{y}$.
-- $20$ :: Proportional means divide, not subtract.
-- $224$ :: That is the product.
->> $k = \dfrac{y}{x} = \dfrac{28}{8}$ || Divide $y$ by $x$.
-?? R(28,8)==R(7,2)
-@@frq 3,4 | On-level | Water tank
-A pump fills a tank. After $4$ minutes it holds $90$ liters, and after $10$ minutes it holds $225$ liters.
-(a) [2] Is the volume proportional to the time? Explain.
->> $\dfrac{90}{4} = 22.5$ and $\dfrac{225}{10} = 22.5$ || Compare the two ratios. || M1
->> Yes, the ratio is constant || State the conclusion. || R1
->> [[plot 0 16 0 360 | line 22.5,0 | dots 4,90 10,225 | xl minutes | yl liters]] || Both points are on a line through the origin.
-= Yes
-?? R(90,4)==R(225,10)
-(b) [2] How much is in the tank after $14$ minutes?
->> $V = 22.5t$ || Use the constant ratio. || M1
->> $315$ liters || Put $t = 14$ into the rule. || A1
-= $315$ liters
-?? near(22.5*14,315)
+@@shared 1 | a-graph-m
+@@shared 2 | a-slope-m
+@@mcq 3 | Spot proportion
+Which table shows $y$ proportional to $x$?
+* $x = 2, 4, 5$ and $y = 7, 14, 17.5$ :: Every $\dfrac{y}{x}$ equals $3.5$.
+- $x = 1, 2, 3$ and $y = 5, 7, 9$ :: The ratios $\dfrac{y}{x}$ are not equal.
+- $x = 2, 4, 6$ and $y = 12, 10, 8$ :: $y$ goes down, but the ratios change.
+- $x = 1, 3, 4$ and $y = 1, 9, 16$ :: This is $y = x^2$.
+>> $\dfrac72 = \dfrac{14}{4} = \dfrac{17.5}{5} = 3.5$ || A proportional relationship has the same ratio in every column.
+?? R(7,2)==R(14,4)
+@@shared 4 | a-si-m
+@@shared 5 | a-std-m
+@@shared 6 | a-write-m
+@@shared 7 | a-ps-m
+@@shared 8 | a-par-m
+@@shared 1 | a-graph-f
+@@frq 2 | On-level | Same slope
+The line below passes through two marked points.
+
+[[plot -1 7 -1 9 | grid | line 2,-1 | @ 1,1 4,7]]
+
+(a) [2] Find its slope.
+>> $m = \dfrac{7 - 1}{4 - 1}$ || Divide the change in $y$ by the change in $x$. || M1
+>> $m = 2$ || Work out the value. || A1
+= $2$
+?? R(6,3)==2
+(b) [2] A line through $(2, 3)$ and $(6, k)$ has the same slope. Find $k$.
+>> $\dfrac{k - 3}{6 - 2} = 2$ || Set the slope between the points equal to $2$. || M1
+>> $k = 11$ || Multiply by $4$ and add $3$. || A1
+= $k = 11$
+?? R(11-3,4)==2
+@@frq 3 | On-level | Paint
+The area $y$ m² that paint covers is proportional to the volume $x$ liters. $12$ liters cover $96$ m².
+(a) [2] Write an equation for $y$.
+>> $k = \dfrac{96}{12} = 8$ || Divide the area by the volume to get the constant. || M1
+>> $y = 8x$ || Write $y = kx$. || A1
+= $y = 8x$
+?? R(96,12)==8
+(b) [2] How much paint covers $200$ m²?
+>> $200 = 8x$ || Substitute $y = 200$. || M1
+>> $x = 25$ liters || Divide both sides by $8$. || A1
+= $25$ liters
+?? 8*25==200
+@@shared 4 | a-si-f
+@@shared 5 | a-std-f
+@@frq 6 | On-level | Two points
+A line passes through $(3, 1)$ and $(7, 9)$.
+(a) [3] Write its equation in slope-intercept form.
+>> $m = \dfrac{9 - 1}{7 - 3} = 2$ || Use the slope formula. || M1
+>> $1 = 2(3) + b$ || Substitute the slope and the point $(3, 1)$ into $y = mx + b$. || M1
+>> $y = 2x - 5$ || Solve for $b = -5$. || A1
+= $y = 2x - 5$
+?? 2*7-5==9
+(b) [1] Find $y$ when $x = 10$.
+>> $y = 2(10) - 5 = 15$ || Substitute $x = 10$. || A1
+= $15$
+?? 2*10-5==15
+@@shared 7 | a-ps-f
+@@frq 8 | On-level | Perpendicular
+Line $L$ is $y = 3x - 4$.
+(a) [1] Write the slope of a line perpendicular to $L$.
+>> $-\dfrac13$ || Take the negative reciprocal of $3$. || A1
+= $-\dfrac13$
+?? 3*R(-1,3)==-1
+(b) [3] Find the equation of the line perpendicular to $L$ through $(6, 2)$.
+>> $y - 2 = -\dfrac13 (x - 6)$ || Substitute the slope and point into point-slope form. || M1
+>> $y - 2 = -\dfrac13 x + 2$ || Multiply out the bracket. || M1
+>> $y = -\dfrac13 x + 4$ || Add $2$ to both sides. || A1
+= $y = -\dfrac13 x + 4$
+?? -R(1,3)*6+4==2
+@@frq 6,3 | Multistage | A delivery company
+The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.
+
+[[plot 0 8 0 180 | seg 0,30 8,190 cc | @ 2,70 6,150 | xl distance x (km) | yl cost y (baht)]]
+
+(a) [3] Write an equation for $y$.
+>> $m = \dfrac{150 - 70}{6 - 2} = 20$ || Use the slope formula. || M1
+>> $70 = 20(2) + b$ || Substitute a point into $y = mx + b$. || M1
+>> $y = 20x + 30$ || Solve for $b = 30$. || A1
+= $y = 20x + 30$
+?? 20*6+30==150
+(b) [2] What do the slope and $y$-intercept mean?
+>> Each kilometer adds $20$ baht || The slope is the change in cost per kilometer. || A1
+>> There is a fixed fee of $30$ baht || The intercept is the cost at $0$ km. || A1
+= $20$ baht per km, fixed fee $30$ baht
+(c) [1] Is the cost proportional to the distance? Explain.
+>> No, because the line does not pass through $(0, 0)$ || A proportional graph starts at the origin. || R1
+= No
+@@frq 5,8 | Multistage | A triangle with the axes
+Line $L$ has equation $2x + y = 10$.
+
+[[plot -2 8 -2 12 | grid | line -2,10 | @ 0,10 5,0]]
+
+(a) [2] Find the two intercepts of $L$.
+>> $y = 0$ gives $x = 5$; $x = 0$ gives $y = 10$ || Put one letter equal to $0$ each time. || M1
+>> $(5, 0)$ and $(0, 10)$ || Write them as points. || A1
+= $(5, 0)$ and $(0, 10)$
+?? 2*5+0==10 and 0+10==10
+(b) [2] Find the area of the triangle that $L$ makes with the axes.
+>> $\dfrac12 \times 5 \times 10$ || Use half of base times height. || M1
+>> $25$ square units || Work out the value. || A1
+= $25$
+?? R(1,2)*50==25
+(c) [2] Write the equation of the line through $(0, 0)$ perpendicular to $L$.
+>> $L$ is $y = -2x + 10$, so the new slope is $\dfrac12$ || Rearrange $L$ and take the negative reciprocal. || M1
+>> $y = \dfrac12 x$ || The line passes through the origin, so $b = 0$. || A1
+= $y = \dfrac12 x$
+?? -2*R(1,2)==-1
