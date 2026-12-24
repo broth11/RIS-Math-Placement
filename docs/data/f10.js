@@ -573,23 +573,40 @@ window.UNITS.f10={
       {
        "t": "The shortest side",
        "fb": "The shortest side is a leg.",
-       "ok": false
+       "ok": false,
+       "y": "A leg is shorter than the side across from the right angle."
       },
       {
        "t": "Either leg",
        "fb": "The legs are $a$ and $b$.",
-       "ok": false
+       "ok": false,
+       "y": "Those two letters are the legs."
       },
       {
        "t": "The side next to the right angle",
        "fb": "Sides next to it are legs.",
-       "ok": false
+       "ok": false,
+       "y": "The sides that meet at the right angle are the legs."
       }
      ],
      "sol": [
       {
+       "p": "Find the right angle in the picture first, then look across from it."
+      },
+      {
        "w": "$c$ faces the right angle",
-       "r": "The hypotenuse is always the longest side."
+       "r": "The hypotenuse is always the longest side.",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$c$ stands alone on its side of the equation"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "k": "With legs $3$ and $4$ the value of $c$ is $5$, longer than both."
       }
      ],
      "marks": 1
@@ -603,7 +620,8 @@ window.UNITS.f10={
       {
        "t": "$\\sqrt{28}$",
        "fb": "Add the squares, do not subtract.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted the squares, which is how a leg is found."
       },
       {
        "t": "$10$",
@@ -613,22 +631,42 @@ window.UNITS.f10={
       {
        "t": "$100$",
        "fb": "Take the square root at the end.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped before taking the square root."
       },
       {
        "t": "$14$",
        "fb": "The legs are squared before adding.",
-       "ok": false
+       "ok": false,
+       "y": "Added the sides without squaring them."
       }
      ],
      "sol": [
       {
+       "p": "The unknown side is across from the right angle, so square the two known sides and add."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 c]]",
+       "c": ""
+      },
+      {
        "w": "$c^2 = 6^2 + 8^2 = 100$",
-       "r": "Add the squares of the legs."
+       "r": "Let $c$ be the hypotenuse, and add the squares of the legs.",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$a = 6$, $b = 8$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$c = 10$",
        "r": "Take the square root."
+      },
+      {
+       "k": "The result is longer than $8$ and shorter than $6 + 8$, as a hypotenuse must be."
       }
      ],
      "marks": 1
@@ -647,23 +685,44 @@ window.UNITS.f10={
       {
        "t": "The leg is the longest side",
        "fb": "The hypotenuse is longest.",
-       "ok": false
+       "ok": false,
+       "y": "The longest side is already known here."
       },
       {
        "t": "Nothing is wrong",
        "fb": "The answer would be longer than the hypotenuse.",
-       "ok": false
+       "ok": false,
+       "y": "That sum gives a side longer than the hypotenuse, which a leg cannot be."
       },
       {
        "t": "They should add $13 + 5$",
        "fb": "Use the squares.",
-       "ok": false
+       "ok": false,
+       "y": "Adding the squares is right only when the hypotenuse is missing."
       }
      ],
      "sol": [
       {
+       "p": "Use the picture to decide whether the unknown side is a leg or the hypotenuse."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 b | side 12,5 12,0 5 | side 0,0 12,5 13]]",
+       "c": ""
+      },
+      {
        "w": "$b^2 = 13^2 - 5^2 = 144$, so $b = 12$",
-       "r": "Subtract the known leg squared from the hypotenuse squared."
+       "r": "Let $b$ be the unknown leg, and subtract the known leg squared.",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$c = 13$, $a = 5$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "k": "Adding back, $5^2 + 12^2 = 169 = 13^2$."
       }
      ],
      "marks": 1
@@ -681,14 +740,32 @@ window.UNITS.f10={
        "text": "A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.\n\n[[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 ?]]",
        "sol": [
         {
+         "p": "Both known sides are legs, so the missing side is the hypotenuse."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 c]]",
+         "c": ""
+        },
+        {
          "w": "$c^2 = 9^2 + 12^2 = 225$",
-         "r": "Add the squares of the legs.",
-         "m": "M1"
+         "r": "Let $c$ be the hypotenuse, and add the squares of the legs.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "$a = 9$, $b = 12$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$c = 15$ cm",
          "r": "Take the positive square root.",
          "m": "A1"
+        },
+        {
+         "k": "It is a $3$, $4$, $5$ triangle made three times as big."
         }
        ],
        "ans": "$15$ cm"
@@ -699,14 +776,32 @@ window.UNITS.f10={
        "text": "A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.\n\n[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 ? | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]",
        "sol": [
         {
+         "p": "The longest side is given, so this time a leg is missing."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 b | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]",
+         "c": ""
+        },
+        {
          "w": "$b^2 = 17^2 - 8^2 = 225$",
-         "r": "Subtract the known leg squared.",
-         "m": "M1"
+         "r": "Let $b$ be the other leg, and subtract the known leg squared.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "$c = 17$, $a = 8$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$b = 15$ cm",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "Putting the legs back, $64 + 225 = 289$, which is $17^2$."
         }
        ],
        "ans": "$15$ cm"
@@ -727,14 +822,32 @@ window.UNITS.f10={
        "text": "Find the length of its diagonal.",
        "sol": [
         {
+         "p": "The diagonal cuts the rectangle into two right triangles, with the sides as legs."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10 | side 0,0 24,10 d]]",
+         "c": ""
+        },
+        {
          "w": "$d^2 = 24^2 + 10^2 = 676$",
-         "r": "The diagonal is the hypotenuse of a right triangle.",
-         "m": "M1"
+         "r": "Let $d$ be the length of the diagonal, the hypotenuse of a right triangle.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "$a = 24$, $b = 10$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$d = 26$ cm",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "The diagonal is longer than either side and shorter than the two together."
         }
        ],
        "ans": "$26$ cm"
@@ -745,6 +858,9 @@ window.UNITS.f10={
        "text": "How much longer is walking along two sides than along the diagonal?",
        "sol": [
         {
+         "p": "Compare two routes between the same corners: along the edges, or straight across."
+        },
+        {
          "w": "$24 + 10 = 34$ cm",
          "r": "Add the two sides.",
          "m": "M1"
@@ -753,6 +869,9 @@ window.UNITS.f10={
          "w": "$34 - 26 = 8$ cm",
          "r": "Subtract the diagonal.",
          "m": "A1"
+        },
+        {
+         "k": "The straight route is the shorter one, and $26 + 8 = 34$."
         }
        ],
        "ans": "$8$ cm"
@@ -844,17 +963,20 @@ window.UNITS.f10={
       {
        "t": "$8, 9, 10$",
        "fb": "$64 + 81 = 145 \\ne 100$.",
-       "ok": false
+       "ok": false,
+       "y": "The smaller squares overshoot by a long way, so no angle is a right angle."
       },
       {
        "t": "$5, 10, 12$",
        "fb": "$25 + 100 = 125 \\ne 144$.",
-       "ok": false
+       "ok": false,
+       "y": "The smaller squares fall short here, so the angle is wider than a right angle."
       },
       {
        "t": "$4, 5, 6$",
        "fb": "$16 + 25 = 41 \\ne 36$.",
-       "ok": false
+       "ok": false,
+       "y": "The two smaller squares come to more than the largest one."
       },
       {
        "t": "$7, 24, 25$",
@@ -864,12 +986,26 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "p": "Only the longest side can be a hypotenuse. Test each set of sides by squaring."
+      },
+      {
        "f": "[[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25]]",
        "c": ""
       },
       {
        "w": "$7^2 + 24^2 = 625 = 25^2$",
-       "r": "Test the two shorter squares against the longest."
+       "r": "Test the two shorter squares against the longest.",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$a = 7$, $b = 24$, $c = 25$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+      },
+      {
+       "k": "Working backwards, $625 - 576 = 49$, the square of the third side."
       }
      ],
      "marks": 1
@@ -883,17 +1019,20 @@ window.UNITS.f10={
       {
        "t": "Add all three sides",
        "fb": "A perimeter does not test the angle.",
-       "ok": false
+       "ok": false,
+       "y": "A perimeter says nothing about an angle."
       },
       {
        "t": "Multiply $9$ and $40$",
        "fb": "This is not the test.",
-       "ok": false
+       "ok": false,
+       "y": "A product of two sides is no part of the test."
       },
       {
        "t": "Square only the longest side",
        "fb": "Both sides of the equation are needed.",
-       "ok": false
+       "ok": false,
+       "y": "One square alone has nothing to be compared with."
       },
       {
        "t": "Find the longest side and use it as $c$",
@@ -903,12 +1042,26 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "p": "The test compares one side with the other two. Decide which side stands alone."
+      },
+      {
        "w": "$c = 41$",
        "r": "Choose the longest side as the hypotenuse."
       },
       {
        "w": "$81 + 1600 = 1681 = 41^2$",
-       "r": "Compare."
+       "r": "Compare the squares.",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$a = 9$, $b = 40$, $c = 41$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+      },
+      {
+       "k": "The difference $41^2 - 40^2$ is $81$, which is $9^2$."
       }
      ],
      "marks": 1
@@ -927,27 +1080,44 @@ window.UNITS.f10={
       {
        "t": "Use $4^2 - 3^2$",
        "fb": "The distance is a hypotenuse, so add the squares.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracting squares is how a leg is found."
       },
       {
        "t": "Use $3 \\times 4$",
        "fb": "That is not a distance.",
-       "ok": false
+       "ok": false,
+       "y": "A product of the differences is not a length."
       },
       {
        "t": "Nothing is wrong",
        "fb": "$7$ is the walk along the grid lines.",
-       "ok": false
+       "ok": false,
+       "y": "That adds the two differences, which measures the walk round the corner."
       }
      ],
      "sol": [
+      {
+       "p": "The walk along the grid lines turns a corner. The distance asked for is the straight line."
+      },
       {
        "f": "[[plot -1 7 -1 7 | grid | seg 1,2 4,6 | slope 1,2 4,6 | pt 1,2 w (1, 2) | pt 4,6 n (4, 6)]]",
        "c": "The run is 3 and the rise is 4. The distance is the hypotenuse."
       },
       {
-       "w": "$d = \\sqrt{(4-1)^2 + (6-2)^2} = 5$",
-       "r": "Use the Pythagorean theorem on the differences."
+       "w": "$\\text{distance} = \\sqrt{(4-1)^2 + (6-2)^2} = 5$",
+       "r": "Put the two differences into the theorem.",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "the legs are $3$ and $4$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "k": "The straight line must be shorter than the walk of $7$."
       }
      ],
      "marks": 1
@@ -965,18 +1135,32 @@ window.UNITS.f10={
        "text": "Do $12, 16, 20$ make a right triangle?",
        "sol": [
         {
+         "p": "Take the longest side as the possible hypotenuse and see whether the squares balance."
+        },
+        {
          "f": "[[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 16 | side 16,12 16,0 12 | side 0,0 16,12 20]]",
          "c": "The longest side has to be the hypotenuse."
         },
         {
          "w": "$12^2 + 16^2 = 400$ and $20^2 = 400$",
          "r": "Compare the sum of the squares with the longest side squared.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean converse",
+           "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+           "$a = 12$, $b = 16$, $c = 20$"
+          ]
+         ],
+         "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
         },
         {
          "w": "Yes",
          "r": "The two values are equal.",
          "m": "A1"
+        },
+        {
+         "k": "Dividing each side by $4$ gives $3$, $4$, $5$."
         }
        ],
        "ans": "Yes"
@@ -987,14 +1171,28 @@ window.UNITS.f10={
        "text": "Do $6, 9, 11$ make a right triangle?",
        "sol": [
         {
+         "p": "Apply the same test: square the two shorter sides and compare with the longest squared."
+        },
+        {
          "w": "$6^2 + 9^2 = 117$ and $11^2 = 121$",
          "r": "Compare the squares.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean converse",
+           "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+           "$a = 6$, $b = 9$, $c = 11$"
+          ]
+         ],
+         "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
         },
         {
          "w": "No",
-         "r": "$117 \\ne 121$.",
+         "r": "The two values differ.",
          "m": "A1"
+        },
+        {
+         "k": "With a right angle between $6$ and $9$ the third side would be $\\sqrt{117}$, about $10.8$, not $11$."
         }
        ],
        "ans": "No"
@@ -1015,6 +1213,9 @@ window.UNITS.f10={
        "text": "Find the distance $AB$.",
        "sol": [
         {
+         "p": "Turn the slanted segment into a right triangle whose legs follow the grid lines."
+        },
+        {
          "f": "[[plot -6 8 -1 10 | grid | seg -2,1 4,9 | slope -2,1 4,9 | pt -2,1 w A | pt 4,9 n B]]",
          "c": "AB is the hypotenuse of a right triangle with legs 6 and 8."
         },
@@ -1025,13 +1226,24 @@ window.UNITS.f10={
         },
         {
          "w": "$AB^2 = 6^2 + 8^2 = 100$",
-         "r": "Use the Pythagorean theorem.",
-         "m": "M1"
+         "r": "Put the legs into the theorem.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "$a = 6$, $b = 8$, $c = AB$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$AB = 10$",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "It is a $6$, $8$, $10$ triangle, which is $3$, $4$, $5$ doubled."
         }
        ],
        "ans": "$10$ units"

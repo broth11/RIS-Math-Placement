@@ -9,6 +9,7 @@ Power of one | $a^1 = a$ | An exponent counts the factors of the base, so $a^1$ 
 Product rule | $a^m \cdot a^n = a^{m+n}$ | $x^2 \cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$.
 Power of a power | $(a^m)^n = a^{mn}$ | $(x^2)^3$ is three copies of $x^2$, so there are $2 \times 3 = 6$ factors of $x$.
 Power of a product | $(ab)^n = a^n b^n$ | $(ab)^3 = ab \cdot ab \cdot ab$. Regroup the factors to get $a^3 b^3$.
+Zero exponent | $a^0 = 1$ when $a \ne 0$ | $\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$.
 Negative exponent | $a^{-n} = \dfrac{1}{a^n}$ | Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \dfrac1a$.
 Rational exponent | $a^{m/n} = \left(\sqrt[n]{a}\right)^m$ | $\left(a^{1/n}\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$.
 
@@ -69,6 +70,7 @@ Axis of symmetry | $x = -\dfrac{b}{2a}$ | The two roots in the quadratic formula
 Vertex form | $y = a(x - h)^2 + k$, with vertex $(h, k)$ | $(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there.
 
 # Triangles and trigonometry
+Pythagorean converse | if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle | Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small.
 Sine ratio | $\sin\theta = \dfrac{\text{opposite}}{\text{hypotenuse}}$ | Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size.
 Cosine ratio | $\cos\theta = \dfrac{\text{adjacent}}{\text{hypotenuse}}$ | Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change.
 Tangent ratio | $\tan\theta = \dfrac{\text{opposite}}{\text{adjacent}}$ | Tangent measures the steepness of a line at angle $\theta$: rise over run. Every right triangle with that angle has the same steepness.

@@ -1001,8 +1001,7 @@ window.UNITS.t3={
            "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
            "$a = 3$, $h = 1$, $k = -2$"
           ]
-         ],
-         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+         ]
         },
         {
          "w": "$y = -2$",
@@ -1150,7 +1149,8 @@ window.UNITS.t3={
            "$y = a\\,f(b(x - h)) + k$",
            "$a = -5$, $b = 1$, $h = -2$, $k = -3$"
           ]
-         ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "Vertical stretch by factor $5$",
@@ -1394,8 +1394,7 @@ window.UNITS.t3={
            "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
            ""
           ]
-         ],
-         "y": "Dividing a sum by a number divides each part of the sum by it."
+         ]
         },
         {
          "w": "$f(x) = 3 + \\dfrac{1}{x + 2}$",
@@ -2720,7 +2719,8 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "the factors are $3x$, $x - 3$ and $x + 4$"
           ]
-         ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 0, 3, \\pm4$",
@@ -5347,7 +5347,8 @@ window.UNITS.t3={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "It gives the distance at which the brightness is $I$",

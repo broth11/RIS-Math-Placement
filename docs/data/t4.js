@@ -741,8 +741,7 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "opposite $9$, adjacent $a$"
           ]
-         ],
-         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         ]
         },
         {
          "w": "$a = \\dfrac{9}{\\tan 38^\\circ}$",
@@ -812,8 +811,7 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "$\\theta = 30^\\circ$, opposite $BD$, adjacent $12$"
           ]
-         ],
-         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         ]
         },
         {
          "w": "$CD = 17.138 - 6.928 = 10.2$ cm",
@@ -1414,7 +1412,8 @@ window.UNITS.t4={
          "central angle $= \\dfrac{360^\\circ}{n}$",
          "$n = 6$"
         ]
-       ]
+       ],
+       "y": "The $n$ equal triangles meet at the center, and together their angles there make one full turn."
       },
       {
        "k": "Six angles of $60^\\circ$ make $360^\\circ$, and each triangle is then equilateral."

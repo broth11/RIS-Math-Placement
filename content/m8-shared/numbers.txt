@@ -2,51 +2,77 @@
 @@mcq Definition
 What does $5^4$ mean?
 * $5 \times 5 \times 5 \times 5$ :: The exponent counts the factors.
-- $5 \times 4$ :: This is multiplication, not a power.
-- $4 \times 4 \times 4 \times 4 \times 4$ :: The base is $5$.
-- $5 + 5 + 5 + 5$ :: This is repeated addition.
+- $5 \times 4$ :: This is multiplication, not a power. ::: Multiplied the base by the exponent.
+- $4 \times 4 \times 4 \times 4 \times 4$ :: The base is $5$. ::: Swapped the base and the exponent.
+- $5 + 5 + 5 + 5$ :: This is repeated addition. ::: Added four copies, which is the same as multiplying by $4$.
+~plan Say what the small raised number counts, and which number it counts.
 >> $5^4 = 5 \times 5 \times 5 \times 5$ || The base is multiplied by itself $4$ times.
+~skip rule: this is the meaning of a power
+~check Multiplying out gives $625$, and $5 \times 4 = 20$ is something else.
 @@mcq Common mistake
 A student writes $3^2 \cdot 3^5 = 9^7$. What is wrong?
 * The base stays $3$ :: $3^2 \cdot 3^5 = 3^7$.
-- The exponents should be multiplied :: Multiply them only for a power of a power.
-- The exponents should be subtracted :: That is for division.
-- Nothing is wrong :: The base does not multiply.
->> $3^2 \cdot 3^5 = 3^{2+5} = 3^7$ || Add the exponents with the same base.
+- The exponents should be multiplied :: Multiply them only for a power of a power. ::: Multiplying exponents is for a power raised to another power.
+- The exponents should be subtracted :: That is for division. ::: Subtracting exponents is for division.
+- Nothing is wrong :: The base does not multiply. ::: Multiplied the bases, but the factors are all still $3$.
+~plan Picture what each power means and count the factors. Watch what happens to the base.
+>> $3^2 \cdot 3^5 = 3^{2+5} = 3^7$ || Add the exponents, because the bases are the same.
+~rule Product rule | $a = 3$, $m = 2$, $n = 5$
+~check In numbers, $9 \times 243 = 2187$, which is $3^7$.
 ?? 3**2*3**5==3**7
 @@mcq Key idea
 Which is equal to $(x^3)^4$?
 * $x^{12}$ :: Multiply the exponents.
-- $x^7$ :: That adds them, which is for a product of powers.
-- $x^{81}$ :: The exponents are not raised to each other.
-- $4x^3$ :: A power is not repeated addition.
->> $(x^3)^4 = x^{3 \times 4} = x^{12}$ || Multiply the exponents for a power of a power.
+- $x^7$ :: That adds them, which is for a product of powers. ::: Adding is for multiplying two powers of the same base.
+- $x^{81}$ :: The exponents are not raised to each other. ::: Raised the exponent $3$ to the power $4$.
+- $4x^3$ :: A power is not repeated addition. ::: Treated the outer exponent as a number to multiply by.
+~plan The whole of $x^3$ is being repeated. Count how many factors of $x$ that makes.
+>> $(x^3)^4 = x^{3 \times 4} = x^{12}$ || Multiply the exponents.
+~rule Power of a power | $a = x$, $m = 3$, $n = 4$
+~check Written out, it is four groups of three factors of $x$, so twelve factors.
 ?? (x**3)**4==x**12
 @@frq Basic | Product rules
 Write each as a single power.
 (a) [1] $7^3 \cdot 7^4$
+~plan Both powers have the same base and they are multiplied. Count the factors.
 >> $7^7$ || Add the exponents. || A1
+~rule Product rule | $a = 7$, $m = 3$, $n = 4$
+~check Three factors of $7$ and four more make seven of them.
 = $7^7$
 ?? 7**3*7**4==7**7
 (b) [1] $(2^4)^3$
+~plan A power is raised to another power, so the bracket is repeated as a whole.
 >> $2^{12}$ || Multiply the exponents. || A1
+~rule Power of a power | $a = 2$, $m = 4$, $n = 3$
+~check As numbers, $16^3 = 4096 = 2^{12}$.
 = $2^{12}$
 ?? (2**4)**3==2**12
 (c) [2] $(4y)^2$
+~plan The bracket holds a product, so the square applies to every factor inside it.
 >> $4^2 y^2$ || Raise each factor to the power. || M1
+~rule Power of a product | $a = 4$, $b = y$, $n = 2$
 >> $16y^2$ || Work out $4^2$. || A1
+~check With $y = 1$, both the question and the answer equal $16$.
 = $16y^2$
 ?? expand((4*y)**2)==16*y**2
 @@frq On-level | Combine the rules
 (a) [3] Simplify $2a^3 \cdot (3a^2)^2$.
+~plan Deal with the bracket first, because the outer power belongs only to what is inside it.
 >> $(3a^2)^2 = 9a^4$ || Raise each factor in the bracket to the power $2$. || M1
->> $2a^3 \cdot 9a^4$ || Multiply the numbers and the powers separately. || M1
+~rule Power of a product | the factors are $3$ and $a^2$
+~rule Power of a power | $(a^2)^2 = a^4$
+>> $2a^3 \cdot 9a^4$ || Write the first term beside the result. || M1
 >> $18a^7$ || Multiply $2 \times 9$ and add the exponents. || A1
+~rule Product rule | $a^3 \cdot a^4 = a^7$
+~check With $a = 1$ the expression is $2 \cdot 9 = 18$, matching the coefficient.
 = $18a^7$
 ?? expand(2*x**3*(3*x**2)**2)==18*x**7
 (b) [2] Find $n$ if $2^n \cdot 2^4 = 2^{10}$.
->> $n + 4 = 10$ || Add the exponents on the left. || M1
+~plan Both sides are powers of $2$. Once the left is a single power, the exponents must match.
+>> $n + 4 = 10$ || Add the exponents on the left and match them with the right. || M1
+~rule Product rule | the exponents are $n$ and $4$
 >> $n = 6$ || Subtract $4$. || A1
+~check $2^6 \cdot 2^4 = 64 \cdot 16 = 1024 = 2^{10}$.
 = $n = 6$
 ?? 2**6*2**4==2**10
 
@@ -54,51 +80,79 @@ Write each as a single power.
 @@mcq Definition
 What is $8^0$?
 * $1$ :: Any non-zero number to the power $0$ is $1$.
-- $0$ :: A power of $0$ does not give $0$.
-- $8$ :: That is $8^1$.
-- undefined :: It is defined for a non-zero base.
+- $0$ :: A power of $0$ does not give $0$. ::: A zero exponent does not make the value zero.
+- $8$ :: That is $8^1$. ::: That is the first power.
+- undefined :: It is defined for a non-zero base. ::: It is defined for every base except $0$.
+~plan Think of this as what is left when a power is divided by itself.
 >> $\dfrac{8^3}{8^3} = 8^0 = 1$ || Divide a power by itself.
+~rule Zero exponent | $a = 8$
+~check The list $64, 8, 1$ divides by $8$ each time the exponent drops by $1$.
 @@mcq Key idea
 Which equals $4^{-2}$?
 * $\dfrac{1}{16}$ :: $4^{-2} = \dfrac{1}{4^2}$.
-- $-16$ :: A negative exponent does not make the value negative.
-- $-8$ :: An exponent is not a multiplier.
-- $16$ :: That is $4^2$.
+- $-16$ :: A negative exponent does not make the value negative. ::: Made the value negative, but the sign of the exponent does not pass to the value.
+- $-8$ :: An exponent is not a multiplier. ::: Multiplied the base by the exponent.
+- $16$ :: That is $4^2$. ::: Ignored the minus sign in the exponent.
+~plan A negative exponent says to take a reciprocal. It does not make the number negative.
 >> $4^{-2} = \dfrac{1}{4^2} = \dfrac{1}{16}$ || Take the reciprocal.
+~rule Negative exponent | $a = 4$, $n = 2$
+~check Multiply back: $\dfrac{1}{16} \cdot 4^2 = 1$.
 ?? R(1,4**2)==R(1,16)
 @@mcq Common mistake
 A student writes $\dfrac{x^8}{x^2} = x^4$. What is wrong?
 * The exponents should be subtracted :: $x^{8-2} = x^6$.
-- The exponents should be added :: Addition is for a product.
-- The answer should be $4x$ :: The base stays.
-- Nothing is wrong :: $8 \div 2$ is not the rule.
+- The exponents should be added :: Addition is for a product. ::: That rule is for multiplying powers.
+- The answer should be $4x$ :: The base stays. ::: The $4$ is not a coefficient, and the base stays as it is.
+- Nothing is wrong :: $8 \div 2$ is not the rule. ::: Dividing $8$ by $2$ is not how exponents combine.
+~plan Think of cancelling matching factors. How many are left on top?
 >> $\dfrac{x^8}{x^2} = x^{8-2} = x^6$ || Subtract the exponents.
+~rule Quotient rule | $a = x$, $m = 8$, $n = 2$
+~check Multiplying back, $x^6 \cdot x^2 = x^8$.
 ?? x**8/x**2==x**6
 @@frq Basic | Divide powers
 Simplify. Use positive exponents.
 (a) [1] $\dfrac{5^9}{5^6}$
+~plan The base is the same on top and bottom, so factors of $5$ cancel.
 >> $5^3 = 125$ || Subtract the exponents. || A1
+~rule Quotient rule | $a = 5$, $m = 9$, $n = 6$
+~check Six of the nine factors of $5$ cancel, leaving three.
 = $125$
 ?? R(5**9,5**6)==125
 (b) [1] $\dfrac{y^4}{y^7}$
+~plan There are more factors of $y$ underneath than on top.
 >> $y^{-3} = \dfrac{1}{y^3}$ || Subtract the exponents, then write a positive exponent. || A1
+~rule Quotient rule | $a = y$, $m = 4$, $n = 7$
+~rule Negative exponent | $a = y$, $n = 3$
+~check Cancelling four factors from top and bottom leaves $1$ over three of them.
 = $\dfrac{1}{y^3}$
 ?? y**4/y**7==1/y**3
 (c) [2] $(-3)^0 + 2^{-3}$
->> $(-3)^0 = 1$ and $2^{-3} = \tfrac18$ || Use the zero and negative exponent rules. || M1
->> $\tfrac98$ || Add. || A1
+~plan The two terms follow different rules. Work out each on its own, then add.
+>> $(-3)^0 = 1$ and $2^{-3} = \tfrac18$ || Evaluate each power. || M1
+~rule Zero exponent | $a = -3$
+~rule Negative exponent | $a = 2$, $n = 3$
+>> $\tfrac98$ || Add the two values. || A1
+~check The total is a little more than $1$, because one term is $1$ and the other is small.
 = $\dfrac98$
 ?? (-3)**0+R(1,2**3)==R(9,8)
 @@frq On-level | Several letters
 (a) [3] Simplify $\dfrac{12a^5 b^2}{4a^2 b^6}$ with positive exponents.
+~plan Take the numbers and each letter separately.
 >> $\dfrac{12}{4} = 3$ || Divide the numbers. || M1
 >> $a^{5-2} b^{2-6} = a^3 b^{-4}$ || Subtract the exponents for each letter. || M1
->> $\dfrac{3a^3}{b^4}$ || Move $b^{-4}$ to the bottom. || A1
+~rule Quotient rule | $5 - 2$ for $a$, and $2 - 6$ for $b$
+>> $\dfrac{3a^3}{b^4}$ || Move the negative power to the bottom. || A1
+~rule Negative exponent | $b^{-4} = \dfrac{1}{b^4}$
+~check With $a = b = 1$ both forms equal $3$.
 = $\dfrac{3a^3}{b^4}$
 ?? simplify(12*x**5*y**2/(4*x**2*y**6)-3*x**3/y**4)==0
 (b) [2] Find $k$ if $\dfrac{6^k}{6^2} = \dfrac{1}{6^3}$.
->> $k - 2 = -3$ || Subtract the exponents and compare. || M1
+~plan Write both sides as single powers of $6$ and compare the exponents.
+>> $k - 2 = -3$ || Subtract the exponents on the left, and match the exponent on the right. || M1
+~rule Quotient rule | $a = 6$, $m = k$, $n = 2$
+~rule Negative exponent | $\dfrac{1}{6^3} = 6^{-3}$
 >> $k = -1$ || Add $2$. || A1
+~check With $k = -1$ the left side is $\dfrac{6^{-1}}{6^2} = 6^{-3}$.
 = $k = -1$
 ?? R(1,6)**3==R(1,6)*R(1,36)
 
@@ -106,54 +160,78 @@ Simplify. Use positive exponents.
 @@mcq Definition
 What are the square roots of $49$?
 * $7$ and $-7$ :: Both square to $49$.
-- only $7$ :: $(-7)^2 = 49$ too.
-- $24.5$ :: A square root is not half.
-- $49^2$ :: Squaring is the opposite operation.
+- only $7$ :: $(-7)^2 = 49$ too. ::: Left out the negative number that also squares to $49$.
+- $24.5$ :: A square root is not half. ::: Halved the number instead of finding its square root.
+- $49^2$ :: Squaring is the opposite operation. ::: Squared, which is the opposite of what a square root does.
+~plan Ask which numbers give $49$ when multiplied by themselves. Think about signs.
 >> $7^2 = 49$ and $(-7)^2 = 49$ || Look for numbers whose square is $49$.
+~skip rule: this is the definition of a square root
+~check A negative times a negative is positive, so both signs work.
 ?? 7**2==(-7)**2==49
 @@mcq Key idea
 What is $\sqrt[3]{-64}$?
 * $-4$ :: $(-4)^3 = -64$.
-- $4$ :: $4^3 = 64$, not $-64$.
-- not a real number :: Cube roots of negative numbers are real.
-- $-8$ :: $(-8)^3 = -512$.
+- $4$ :: $4^3 = 64$, not $-64$. ::: That cube is positive, so the sign is wrong.
+- not a real number :: Cube roots of negative numbers are real. ::: Odd roots of negative numbers do exist.
+- $-8$ :: $(-8)^3 = -512$. ::: Divided $64$ by $8$ instead of finding the cube root.
+~plan A cube root undoes cubing. Ask which sign a number needs for its cube to be negative.
 >> $(-4)^3 = -64$ || Find the number whose cube is $-64$.
+~rule Meaning of an nth root | $n = 3$
+~check Step by step, $(-4)(-4) = 16$ and $16 \times (-4) = -64$.
 ?? (-4)**3==-64
 @@mcq Common mistake
 A student writes $\sqrt{9 + 16} = 3 + 4 = 7$. What is wrong?
 * Add inside the root first :: $\sqrt{25} = 5$.
-- Square roots cannot be taken of sums :: They can, after adding.
-- The answer should be $12$ :: $3 \times 4$ is not right either.
-- Nothing is wrong :: $\sqrt{25} = 5$, not $7$.
+- Square roots cannot be taken of sums :: They can, after adding. ::: A sum can be rooted once it has been added.
+- The answer should be $12$ :: $3 \times 4$ is not right either. ::: Multiplying $3$ by $4$ gets no closer to the value.
+- Nothing is wrong :: $\sqrt{25} = 5$, not $7$. ::: Splitting a root across a sum changes the value.
+~plan A root sign groups what is under it, just as a bracket does.
 >> $\sqrt{9 + 16} = \sqrt{25} = 5$ || Work out the inside first.
+~skip rule: this is the order of operations
+~check $5^2$ matches $9 + 16$, but $7^2 = 49$ does not.
 ?? sqrt(9+16)==5
 @@frq Basic | Evaluate roots
 Evaluate.
 (a) [1] $-\sqrt{144}$
->> $-12$ || The minus sign is outside the root. || A1
+~plan The minus sign sits outside the root, so find the root first and then attach the sign.
+>> $-12$ || Keep the minus sign in front of the root. || A1
+~skip rule: this reads a square root
+~check $12^2 = 144$, and the sign in front stays.
 = $-12$
 ?? -sqrt(144)==-12
 (b) [1] $\sqrt[3]{125}$
->> $5$ || $5^3 = 125$. || A1
+~plan Ask which number, used three times as a factor, gives $125$.
+>> $5$ || Note that $5^3 = 125$. || A1
+~rule Meaning of an nth root | $a = 125$, $n = 3$
+~check $5 \times 5 = 25$ and $25 \times 5 = 125$.
 = $5$
 ?? 5**3==125
 (c) [2] $\sqrt{\dfrac{25}{81}}$
->> $\dfrac{\sqrt{25}}{\sqrt{81}}$ || Take the root of the top and the bottom. || M1
+~plan The top and the bottom are both perfect squares.
+>> $\dfrac{\sqrt{25}}{\sqrt{81}}$ || Take the root of the top and of the bottom. || M1
+~rule Quotient of roots | $n = 2$, $a = 25$, $b = 81$
 >> $\dfrac59$ || Evaluate each root. || A1
+~check Squaring the answer returns $\dfrac{25}{81}$.
 = $\dfrac59$
 ?? sqrt(R(25,81))==R(5,9)
 @@frq On-level | Use roots
 (a) [2] A square garden has area $196$ m². Find the length of its fence.
 
 [[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 196 m²]]
+~plan The area gives one side, because the sides of a square are equal. The fence goes round all four.
 >> Side $= \sqrt{196} = 14$ m || Take the square root of the area. || M1
+~rule Meaning of an nth root | $a = 196$, $n = 2$
 >> Perimeter $= 4 \times 14 = 56$ m || Multiply the side by $4$. || A1
+~check A side of $14$ m gives back an area of $14^2 = 196$ m².
 = $56$ m
 ?? 4*sqrt(196)==56
 (b) [3] Solve $x^3 - 5 = 22$.
+~plan Undo the operations in reverse order: the subtraction first, then the cube.
 >> $x^3 = 27$ || Add $5$ to both sides. || M1
 >> $x = \sqrt[3]{27}$ || Take the cube root of both sides. || M1
+~rule Solving with odd powers | $n = 3$, $k = 27$
 >> $x = 3$ || A cube root has one real value. || A1
+~check Substituting, $27 - 5 = 22$.
 = $x = 3$
 ?? 3**3-5==22
 
@@ -164,21 +242,28 @@ In $a^2 + b^2 = c^2$, which side is $c$?
 [[geo auto | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 b | side 4,3 4,0 a | side 0,0 4,3 c]]
 
 * The hypotenuse :: It is opposite the right angle and is the longest side.
-- The shortest side :: The shortest side is a leg.
-- Either leg :: The legs are $a$ and $b$.
-- The side next to the right angle :: Sides next to it are legs.
+- The shortest side :: The shortest side is a leg. ::: A leg is shorter than the side across from the right angle.
+- Either leg :: The legs are $a$ and $b$. ::: Those two letters are the legs.
+- The side next to the right angle :: Sides next to it are legs. ::: The sides that meet at the right angle are the legs.
+~plan Find the right angle in the picture first, then look across from it.
 >> $c$ faces the right angle || The hypotenuse is always the longest side.
+~rule Pythagorean theorem | $c$ stands alone on its side of the equation
+~check With legs $3$ and $4$ the value of $c$ is $5$, longer than both.
 @@mcq Key idea
 A right triangle has legs $6$ and $8$. What is the hypotenuse?
 
 [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 ?]]
 
 * $10$ :: $36 + 64 = 100$.
-- $14$ :: The legs are squared before adding.
-- $100$ :: Take the square root at the end.
-- $\sqrt{28}$ :: Add the squares, do not subtract.
->> $c^2 = 6^2 + 8^2 = 100$ || Add the squares of the legs.
+- $14$ :: The legs are squared before adding. ::: Added the sides without squaring them.
+- $100$ :: Take the square root at the end. ::: Stopped before taking the square root.
+- $\sqrt{28}$ :: Add the squares, do not subtract. ::: Subtracted the squares, which is how a leg is found.
+~plan The unknown side is across from the right angle, so square the two known sides and add.
+>> [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 c]]
+>> $c^2 = 6^2 + 8^2 = 100$ || Let $c$ be the hypotenuse, and add the squares of the legs.
+~rule Pythagorean theorem | $a = 6$, $b = 8$
 >> $c = 10$ || Take the square root.
+~check The result is longer than $8$ and shorter than $6 + 8$, as a hypotenuse must be.
 ?? 36+64==100
 @@mcq Common mistake
 A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other leg with $13^2 + 5^2$. What is wrong?
@@ -186,24 +271,36 @@ A right triangle has hypotenuse $13$ and one leg $5$. A student finds the other 
 [[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 ? | side 12,5 12,0 5 | side 0,0 12,5 13]]
 
 * They should subtract: $13^2 - 5^2$ :: The unknown is a leg, not the hypotenuse.
-- They should add $13 + 5$ :: Use the squares.
-- The leg is the longest side :: The hypotenuse is longest.
-- Nothing is wrong :: The answer would be longer than the hypotenuse.
->> $b^2 = 13^2 - 5^2 = 144$, so $b = 12$ || Subtract the known leg squared from the hypotenuse squared.
+- They should add $13 + 5$ :: Use the squares. ::: Adding the squares is right only when the hypotenuse is missing.
+- The leg is the longest side :: The hypotenuse is longest. ::: The longest side is already known here.
+- Nothing is wrong :: The answer would be longer than the hypotenuse. ::: That sum gives a side longer than the hypotenuse, which a leg cannot be.
+~plan Use the picture to decide whether the unknown side is a leg or the hypotenuse.
+>> [[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 b | side 12,5 12,0 5 | side 0,0 12,5 13]]
+>> $b^2 = 13^2 - 5^2 = 144$, so $b = 12$ || Let $b$ be the unknown leg, and subtract the known leg squared.
+~rule Pythagorean theorem | $c = 13$, $a = 5$
+~check Adding back, $5^2 + 12^2 = 169 = 13^2$.
 ?? 13**2-5**2==144
 @@frq Basic | Find the hypotenuse
 (a) [2] A right triangle has legs $9$ cm and $12$ cm. Find the hypotenuse.
 
 [[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 ?]]
->> $c^2 = 9^2 + 12^2 = 225$ || Add the squares of the legs. || M1
+~plan Both known sides are legs, so the missing side is the hypotenuse.
+>> [[geo auto | poly 0,0 12,0 12,9 | rt 12,0 0,0 12,9 | side 12,0 0,0 12 cm | side 12,9 12,0 9 cm | side 0,0 12,9 c]]
+>> $c^2 = 9^2 + 12^2 = 225$ || Let $c$ be the hypotenuse, and add the squares of the legs. || M1
+~rule Pythagorean theorem | $a = 9$, $b = 12$
 >> $c = 15$ cm || Take the positive square root. || A1
+~check It is a $3$, $4$, $5$ triangle made three times as big.
 = $15$ cm
 ?? 81+144==225
 (b) [2] A right triangle has hypotenuse $17$ cm and one leg $8$ cm. Find the other leg.
 
 [[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 ? | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]
->> $b^2 = 17^2 - 8^2 = 225$ || Subtract the known leg squared. || M1
+~plan The longest side is given, so this time a leg is missing.
+>> [[geo auto | poly 0,0 15,0 15,8 | rt 15,0 0,0 15,8 | side 15,0 0,0 b | side 15,8 15,0 8 cm | side 0,0 15,8 17 cm]]
+>> $b^2 = 17^2 - 8^2 = 225$ || Let $b$ be the other leg, and subtract the known leg squared. || M1
+~rule Pythagorean theorem | $c = 17$, $a = 8$
 >> $b = 15$ cm || Take the square root. || A1
+~check Putting the legs back, $64 + 225 = 289$, which is $17^2$.
 = $15$ cm
 ?? 289-64==225
 @@frq On-level | In a rectangle
@@ -212,13 +309,20 @@ A rectangle is $24$ cm long and $10$ cm wide.
 [[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10]]
 
 (a) [2] Find the length of its diagonal.
->> $d^2 = 24^2 + 10^2 = 676$ || The diagonal is the hypotenuse of a right triangle. || M1
+~plan The diagonal cuts the rectangle into two right triangles, with the sides as legs.
+>> [[geo auto | poly 0,0 24,0 24,10 0,10 | side 24,0 0,0 24 cm | side 24,10 24,0 10 cm | dash 0,0 24,10 | side 0,0 24,10 d]]
+>> $d^2 = 24^2 + 10^2 = 676$ || Let $d$ be the length of the diagonal, the hypotenuse of a right triangle. || M1
+~rule Pythagorean theorem | $a = 24$, $b = 10$
 >> $d = 26$ cm || Take the square root. || A1
+~check The diagonal is longer than either side and shorter than the two together.
 = $26$ cm
 ?? 576+100==676
 (b) [2] How much longer is walking along two sides than along the diagonal?
+~plan Compare two routes between the same corners: along the edges, or straight across.
 >> $24 + 10 = 34$ cm || Add the two sides. || M1
 >> $34 - 26 = 8$ cm || Subtract the diagonal. || A1
+~skip rule: this compares two lengths
+~check The straight route is the shorter one, and $26 + 8 = 34$.
 = $8$ cm
 ?? 34-26==8
 
@@ -226,40 +330,55 @@ A rectangle is $24$ cm long and $10$ cm wide.
 @@mcq Key idea
 Which side lengths make a right triangle?
 * $7, 24, 25$ :: $49 + 576 = 625$.
-- $4, 5, 6$ :: $16 + 25 = 41 \ne 36$.
-- $5, 10, 12$ :: $25 + 100 = 125 \ne 144$.
-- $8, 9, 10$ :: $64 + 81 = 145 \ne 100$.
+- $4, 5, 6$ :: $16 + 25 = 41 \ne 36$. ::: The two smaller squares come to more than the largest one.
+- $5, 10, 12$ :: $25 + 100 = 125 \ne 144$. ::: The smaller squares fall short here, so the angle is wider than a right angle.
+- $8, 9, 10$ :: $64 + 81 = 145 \ne 100$. ::: The smaller squares overshoot by a long way, so no angle is a right angle.
+~plan Only the longest side can be a hypotenuse. Test each set of sides by squaring.
 >> [[geo auto | poly 0,0 24,0 24,7 | rt 24,0 0,0 24,7 | side 24,0 0,0 24 | side 24,7 24,0 7 | side 0,0 24,7 25]]
 >> $7^2 + 24^2 = 625 = 25^2$ || Test the two shorter squares against the longest.
+~rule Pythagorean converse | $a = 7$, $b = 24$, $c = 25$
+~check Working backwards, $625 - 576 = 49$, the square of the third side.
 ?? 49+576==625
 @@mcq First step
 To test if $9, 40, 41$ make a right triangle, what should you do first?
 * Find the longest side and use it as $c$ :: Then check $a^2 + b^2 = c^2$.
-- Add all three sides :: A perimeter does not test the angle.
-- Square only the longest side :: Both sides of the equation are needed.
-- Multiply $9$ and $40$ :: This is not the test.
+- Add all three sides :: A perimeter does not test the angle. ::: A perimeter says nothing about an angle.
+- Square only the longest side :: Both sides of the equation are needed. ::: One square alone has nothing to be compared with.
+- Multiply $9$ and $40$ :: This is not the test. ::: A product of two sides is no part of the test.
+~plan The test compares one side with the other two. Decide which side stands alone.
 >> $c = 41$ || Choose the longest side as the hypotenuse.
->> $81 + 1600 = 1681 = 41^2$ || Compare.
+>> $81 + 1600 = 1681 = 41^2$ || Compare the squares.
+~rule Pythagorean converse | $a = 9$, $b = 40$, $c = 41$
+~check The difference $41^2 - 40^2$ is $81$, which is $9^2$.
 ?? 81+1600==41**2
 @@mcq Common mistake
 To find the distance between $(1, 2)$ and $(4, 6)$, a student writes $3 + 4 = 7$. What is wrong?
 * Use $\sqrt{3^2 + 4^2}$ :: The distance is the hypotenuse, $5$.
-- Use $4^2 - 3^2$ :: The distance is a hypotenuse, so add the squares.
-- Use $3 \times 4$ :: That is not a distance.
-- Nothing is wrong :: $7$ is the walk along the grid lines.
+- Use $4^2 - 3^2$ :: The distance is a hypotenuse, so add the squares. ::: Subtracting squares is how a leg is found.
+- Use $3 \times 4$ :: That is not a distance. ::: A product of the differences is not a length.
+- Nothing is wrong :: $7$ is the walk along the grid lines. ::: That adds the two differences, which measures the walk round the corner.
+~plan The walk along the grid lines turns a corner. The distance asked for is the straight line.
 >> [[plot -1 7 -1 7 | grid | seg 1,2 4,6 | slope 1,2 4,6 | pt 1,2 w (1, 2) | pt 4,6 n (4, 6)]] || The run is 3 and the rise is 4. The distance is the hypotenuse.
->> $d = \sqrt{(4-1)^2 + (6-2)^2} = 5$ || Use the Pythagorean theorem on the differences.
+>> $\text{distance} = \sqrt{(4-1)^2 + (6-2)^2} = 5$ || Put the two differences into the theorem.
+~rule Pythagorean theorem | the legs are $3$ and $4$
+~check The straight line must be shorter than the walk of $7$.
 ?? sqrt(9+16)==5
 @@frq Basic | Right or not
 (a) [2] Do $12, 16, 20$ make a right triangle?
+~plan Take the longest side as the possible hypotenuse and see whether the squares balance.
 >> [[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 16 | side 16,12 16,0 12 | side 0,0 16,12 20]] || The longest side has to be the hypotenuse.
 >> $12^2 + 16^2 = 400$ and $20^2 = 400$ || Compare the sum of the squares with the longest side squared. || M1
+~rule Pythagorean converse | $a = 12$, $b = 16$, $c = 20$
 >> Yes || The two values are equal. || A1
+~check Dividing each side by $4$ gives $3$, $4$, $5$.
 = Yes
 ?? 144+256==400
 (b) [2] Do $6, 9, 11$ make a right triangle?
+~plan Apply the same test: square the two shorter sides and compare with the longest squared.
 >> $6^2 + 9^2 = 117$ and $11^2 = 121$ || Compare the squares. || M1
->> No || $117 \ne 121$. || A1
+~rule Pythagorean converse | $a = 6$, $b = 9$, $c = 11$
+>> No || The two values differ. || A1
+~check With a right angle between $6$ and $9$ the third side would be $\sqrt{117}$, about $10.8$, not $11$.
 = No
 ?? 36+81!=121
 @@frq On-level | Distance on a grid
@@ -268,9 +387,12 @@ Points $A(-2, 1)$ and $B(4, 9)$ are on a grid.
 [[plot -6 8 -1 10 | grid | seg -2,1 4,9 | pt -2,1 w A | pt 4,9 e B]]
 
 (a) [3] Find the distance $AB$.
+~plan Turn the slanted segment into a right triangle whose legs follow the grid lines.
 >> [[plot -6 8 -1 10 | grid | seg -2,1 4,9 | slope -2,1 4,9 | pt -2,1 w A | pt 4,9 n B]] || AB is the hypotenuse of a right triangle with legs 6 and 8.
 >> Horizontal $4 - (-2) = 6$, vertical $9 - 1 = 8$ || Find the two legs. || M1
->> $AB^2 = 6^2 + 8^2 = 100$ || Use the Pythagorean theorem. || M1
+>> $AB^2 = 6^2 + 8^2 = 100$ || Put the legs into the theorem. || M1
+~rule Pythagorean theorem | $a = 6$, $b = 8$, $c = AB$
 >> $AB = 10$ || Take the square root. || A1
+~check It is a $6$, $8$, $10$ triangle, which is $3$, $4$, $5$ doubled.
 = $10$ units
 ?? sqrt(36+64)==10
