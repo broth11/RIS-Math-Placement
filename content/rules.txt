@@ -75,6 +75,7 @@ Rational number | can be written as $\dfrac{p}{q}$ with integers $p$ and $q$, $q
 Adding complex numbers | $(a + bi) \pm (c + di) = (a \pm c) + (b \pm d)i$ | Real parts and imaginary parts are like terms, so each kind is collected on its own.
 Conjugate product | $(a + bi)(a - bi) = a^2 + b^2$ | It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$.
 Modulus | $|a + bi| = \sqrt{a^2 + b^2}$ | It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem.
+Complex conjugate | the conjugate of $a + bi$ is $a - bi$ | The pair are mirror images in the real axis, so only the imaginary part changes sign.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

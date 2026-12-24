@@ -333,7 +333,7 @@ One solution of $2x^2 + kx - 12 = 0$ is $x = 4$.
 ~rule Sum and product of solutions | $a = 2$, $c = -12$, and one solution is $4$
 >> $r = \dfrac{-6}{4} = -\tfrac32$ || Divide by $4$. || A1
 # Then
-~check Substituting, $2\left(\tfrac94\right) - 5\left(-\tfrac32\right) - 12 = 4.5 + 7.5 - 12 = 0$.
+~check Putting $x = -\tfrac32$ into the equation leaves $4.5 + 7.5 - 12$, which is $0$.
 = $x = -\tfrac32$
 ?? set(solve(2*x**2-5*x-12,x))=={4,-R(3,2)}
 (c) [3] Hence solve $2(y^2)^2 - 5y^2 - 12 = 0$ for real $y$.
@@ -947,7 +947,7 @@ The equation $kx^2 - 6x + (k + 8) = 0$ has exactly one real solution, and $k \ne
 ~rule Square of a binomial | $a = x$, $b = 3$, with the minus sign
 >> $x = 3$ || Take the square root of both sides, then add $3$. || A1
 >> [[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]] || For k = 1 the graph touches the x-axis once.
-~check Substituting, $9 - 18 + 9 = 0$.
+~check At $x = 3$ the three terms are $9$, $-18$ and $9$, and they cancel.
 = $x = 3$
 ?? solve(x**2-6*x+9,x)==[3]
 @@frq Advanced | A line and a parabola
@@ -1813,88 +1813,133 @@ Name the number sets that a number belongs to, from natural numbers to complex n
 @@mcq Definition
 Which number is irrational?
 * $\sqrt{12}$ :: $\sqrt{12} = 2\sqrt3$, which cannot be written as a fraction of integers.
-- $\sqrt{16}$ :: This is $4$, a natural number.
-- $0.\overline{27}$ :: A repeating decimal is rational. This one is $\tfrac{3}{11}$.
-- $-\tfrac{22}{7}$ :: This is a fraction of integers.
->> $\sqrt{12} = \sqrt{4 \times 3} = 2\sqrt3$ || Look for a perfect square factor. A root is left, so $\sqrt{12}$ is irrational.
->> A rational number can be written as $\tfrac{p}{q}$ with integers $p$ and $q$ || Use this definition to test the other options. Each of them can be written this way.
+- $\sqrt{16}$ :: This is $4$, a natural number. ::: Saw a root sign and did not work it out.
+- $0.\overline{27}$ :: A repeating decimal is rational. This one is $\tfrac{3}{11}$. ::: Took a repeating decimal to be irrational.
+- $-\tfrac{22}{7}$ :: This is a fraction of integers. ::: Confused this fraction with $\pi$, which it only approximates.
+~plan "Irrational" means that it cannot be written as a fraction of integers. Simplify each number before judging it.
+>> $\sqrt{12} = \sqrt{4 \times 3} = 2\sqrt3$ || Look for a perfect square factor. A root is left over.
+~rule Product of roots | $\sqrt{12} = \sqrt4 \cdot \sqrt3$
+>> Each of the other three is a fraction of integers || $\sqrt{16} = \tfrac41$, $0.\overline{27} = \tfrac{3}{11}$, and $-\tfrac{22}{7}$ is already one.
+~rule Rational number | each has integers on top and bottom
+~check As a decimal, $\sqrt{12} = 3.4641\ldots$ never settles into a repeating block.
 @@mcq Key idea
 Which statement is true?
 * Every integer is a rational number :: Any integer $n$ can be written as $\tfrac{n}{1}$.
-- Every rational number is an integer :: $\tfrac12$ is rational but not an integer.
-- Every real number is rational :: $\pi$ and $\sqrt2$ are real and irrational.
-- Some numbers are both rational and irrational :: Irrational means "not rational", so no number is both.
+- Every rational number is an integer :: $\tfrac12$ is rational but not an integer. ::: Turned the statement round, although fractions such as $\tfrac12$ are not integers.
+- Every real number is rational :: $\pi$ and $\sqrt2$ are real and irrational. ::: Forgot the irrational numbers, which are real too.
+- Some numbers are both rational and irrational :: Irrational means "not rational", so no number is both. ::: Missed that "irrational" is defined as "not rational".
+~plan The number sets sit inside one another. Picture which set is inside which, then test each statement.
 >> [[geo auto 320 180 | poly 0,0 14,0 14,7 0,7 | part 1,1 9,1 9,6 1,6 | poly 2,1.7 6,1.7 6,4.4 2,4.4 | name 7,6.5 real | name 5,5.2 rational | name 4,3 integers | name 11.5,3.4 irrational]] || Every integer is inside the set of rational numbers.
 >> Natural $\subset$ integer $\subset$ rational $\subset$ real || Each set is inside the next one.
+~rule Number sets | read the chain from the left
 >> $n = \dfrac{n}{1}$ || Any integer is a fraction with denominator $1$, so it is rational.
+~rule Rational number | $p = n$, $q = 1$
+~check A test: the integer $-4$ is $\tfrac{-4}{1}$, a fraction of integers.
 @@mcq Common mistake
 Which set does $\sqrt{-25}$ belong to?
 * Imaginary numbers :: $\sqrt{-25} = 5i$.
-- Negative integers :: $(-5)^2 = 25$, so $\sqrt{-25}$ is not $-5$.
-- Irrational numbers :: Irrational numbers are real, and this number is not.
-- No set, because it does not exist :: It is not a real number, but it is a complex number.
->> $\sqrt{-25} = \sqrt{25} \times \sqrt{-1}$ || Separate the negative sign.
->> $\sqrt{-25} = 5i$ || Use $i = \sqrt{-1}$.
->> Imaginary || No real number has the square $-25$, because real squares are never negative.
+- Negative integers :: $(-5)^2 = 25$, so $\sqrt{-25}$ is not $-5$. ::: Moved the minus sign outside the root.
+- Irrational numbers :: Irrational numbers are real, and this number is not. ::: Put a non-real number among the irrational numbers, which are all real.
+- No set, because it does not exist :: It is not a real number, but it is a complex number. ::: Thought that a number that is not real does not exist.
+~plan A root of a negative number cannot be a real number. Write it using $i$.
+>> $\sqrt{-25} = 5i$ || Take the root of $25$, and the minus sign becomes $i$.
+~rule Imaginary unit | $k = 25$
+>> Imaginary || No real number has the square $-25$.
+~rule A square is never negative | $u$ is any real number, so $u^2$ cannot be $-25$
+~check Squaring gives $(5i)^2 = 25i^2 = -25$.
 @@mcq Conclusion
 $a$ is a rational number that is not $0$, and $b$ is irrational. What can you say about $ab$?
 * It is always irrational :: If $ab$ were rational, then $b = \tfrac{ab}{a}$ would be rational too.
-- It is always rational :: Try $2 \cdot \sqrt3 = 2\sqrt3$.
-- It can be either one :: This is true for two irrational numbers, such as $\sqrt2 \cdot \sqrt2 = 2$.
-- It is imaginary :: Both numbers are real, so their product is real.
->> Suppose $ab = r$, where $r$ is rational || Test what would follow if the product were rational.
+- It is always rational :: Try $2 \cdot \sqrt3 = 2\sqrt3$. ::: Expected a rational factor to make the product rational.
+- It can be either one :: This is true for two irrational numbers, such as $\sqrt2 \cdot \sqrt2 = 2$. ::: Used a fact about two irrational numbers, but $a$ is rational.
+- It is imaginary :: Both numbers are real, so their product is real. ::: Gave a real product an imaginary value.
+~plan "Always" is tested by asking what would happen if it failed. Suppose the product is rational.
+>> Suppose $ab = r$, where $r$ is rational || Name the product $r$.
 >> $b = \dfrac{r}{a}$ || Divide both sides by $a$, which is not $0$.
->> $b$ would be rational || A rational number divided by a rational number is rational. But $b$ is irrational, so $ab$ must be irrational.
+>> $b$ would be rational || A rational number divided by a rational number is rational. But $b$ is irrational, so this is impossible.
+~rule Rational number | a quotient of two fractions of integers is again one
+~check For example $3 \cdot \sqrt2$ is irrational, and so is $\tfrac12 \cdot \pi$.
 @@frq Basic | Sort the numbers
 Consider $-3$, $\;0$, $\;\tfrac58$, $\;\sqrt7$, $\;2i$, $\;\sqrt{49}$.
 (a) [2] Which are integers?
+~plan Some numbers are written in a disguise. Simplify each one, then ask if it is a whole number or its negative.
 >> $\sqrt{49} = 7$ || Simplify each number before you classify it. || M1
->> $-3$, $0$ and $\sqrt{49}$ || Integers are the whole numbers and their negatives. $\tfrac58$ is between $0$ and $1$. || A1
+>> $-3$, $0$ and $\sqrt{49}$ || Integers are the whole numbers and their negatives. || A1
+~rule Number sets | the integers come after the natural numbers
 >> [[nl -4 8 1 | {-3} U {0} U {0.625} U {2.646} U {7}]] || The real numbers in the list, from −3 to √49 = 7. The number 2i is not on the line.
+~check The others fail: $\tfrac58$ is between $0$ and $1$, $\sqrt7$ is between $2$ and $3$, and $2i$ is not real.
 = $-3$, $0$, $\sqrt{49}$
 ?? sqrt(49)==7
 (b) [1] Which are real but not rational?
->> $\sqrt7$ || $7$ is not a perfect square, so $\sqrt7$ cannot be written as a fraction of integers. || A1
+~plan Look for a real number that no fraction can equal. A root of a number that is not a perfect square is one.
+>> $\sqrt7$ || $7$ is not a perfect square, so $\sqrt7$ is not a fraction of integers. || A1
+~rule Irrational number | $\sqrt7 = 2.6457\ldots$
+~check Its square is $7$, which lies between $4$ and $9$, so it is not a whole number.
 = $\sqrt7$
 ?? not sqrt(7).is_rational
 (c) [1] Which are not real?
->> $2i$ || $(2i)^2 = 4i^2 = -4$. No real number has a negative square. || A1
+~plan A number is not real when its square is negative. Only one number in the list involves $i$.
+>> $2i$ || No real number has a negative square, and $(2i)^2 = -4$. || A1
+~rule Imaginary unit | $i^2 = -1$, so $(2i)^2 = 4(-1)$
+~check Every other number in the list has a place on the number line.
 = $2i$
 ?? (2*I)**2==-4
 @@frq On-level | Every set
 List **every** set that contains the number. Choose from natural, whole, integer, rational, irrational, real, imaginary.
 (a) [2] $-\sqrt{36}$
->> $-\sqrt{36} = -6$ || Find the root first, then apply the negative sign. || M1
->> Integer, rational, real || $-6 = \tfrac{-6}{1}$ is rational. It is negative, so it is not natural or whole. || A1
+~plan Work out the value first. The sets depend on the number, not on the way it is written.
+>> $-\sqrt{36} = -6$ || Find the root first, then apply the minus sign. || M1
+~rule Meaning of an nth root | $\sqrt{36} = 6$ because $6^2 = 36$
+>> Integer, rational, real || It is negative, so it is not natural or whole. || A1
+~rule Number sets | $-6$ is first reached at the integers
+~check As a fraction it is $\tfrac{-6}{1}$, and it sits left of $0$ on the number line.
 = Integer, rational, real
 ?? -sqrt(36)==-6
 (b) [2] $(\sqrt5)(\sqrt{20})$
->> $(\sqrt5)(\sqrt{20}) = \sqrt{5 \times 20} = \sqrt{100} = 10$ || Use $\sqrt{a}\sqrt{b} = \sqrt{ab}$. || M1
->> Natural, whole, integer, rational, real || $10$ is a counting number, so it is in every one of these sets. || A1
+~plan Two irrational-looking roots can multiply to something simple. Multiply before you classify.
+>> $(\sqrt5)(\sqrt{20}) = \sqrt{100} = 10$ || Put both numbers under one root. || M1
+~rule Product of roots | read from right to left, with $5$ and $20$
+>> Natural, whole, integer, rational, real || $10$ is a counting number. || A1
+~rule Number sets | a natural number is in every later set
+~check Since $\sqrt{20} = 2\sqrt5$, the product is $2 \times 5 = 10$.
 = Natural, whole, integer, rational, real
 ?? sqrt(5)*sqrt(20)==10
 (c) [2] $(3i)^2$
->> $(3i)^2 = 3^2 \times i^2 = 9(-1) = -9$ || Square both factors and use $i^2 = -1$. || M1
->> Integer, rational, real || $-9$ is a negative whole number. It is not imaginary, even though $3i$ is. || A1
+~plan Squaring acts on the $3$ and on the $i$. The result may belong to different sets from $3i$ itself.
+>> $(3i)^2 = 3^2 \times i^2 = -9$ || Square both factors. || M1
+~rule Power of a product | $(3i)^2$ with the two factors $3$ and $i$
+~rule Imaginary unit | $i^2 = -1$
+>> Integer, rational, real || $-9$ is a negative whole number, so it is not imaginary. || A1
+~check Also $3i \times 3i = 9i^2 = -9$.
 = Integer, rational, real
 ?? (3*I)**2==-9
 @@frq Advanced | True or false?
 Decide whether each statement is true. Give a reason or a counterexample.
 (a) [2] The sum of two irrational numbers is always irrational.
->> Take $\sqrt2$ and $-\sqrt2$, which are both irrational || One counterexample is enough to show that "always" is false. || M1
+~plan "Always" can be broken by one example. Look for two irrational numbers that cancel each other.
+>> Take $\sqrt2$ and $-\sqrt2$, which are both irrational || One counterexample is enough. || M1
 >> $\sqrt2 + (-\sqrt2) = 0$, which is rational, so the statement is false || $0 = \tfrac01$ is a fraction of integers. || A1
+~rule Rational number | $p = 0$, $q = 1$
+~check Another pair also works: $(1 + \sqrt3) + (1 - \sqrt3) = 2$.
 = False
 ?? True
 (b) [2] If $n$ is a natural number, then $\sqrt{n}$ is either a natural number or irrational.
+~plan There are two cases for a natural number: it is a perfect square or it is not. Treat each one.
 >> If $n$ is a perfect square, then $\sqrt{n}$ is a natural number || For example, $\sqrt9 = 3$. || R1
 >> If $n$ is not a perfect square, then $\sqrt{n}$ is irrational, so the statement is true || Suppose $\sqrt{n} = \tfrac{p}{q}$ in lowest terms with $q > 1$. Then $n = \tfrac{p^2}{q^2}$ is also in lowest terms, so it is not a whole number. || A1
+~rule Rational number | this shows that no fraction can be $\sqrt{n}$
+~check The first few roots fit: $\sqrt1 = 1$, $\sqrt2$ and $\sqrt3$ are irrational, $\sqrt4 = 2$.
 = True
 ?? True
 (c) [3] Show that $0.\overline{36}$ is rational.
+~plan A repeating decimal has an endless tail. Shift it by one whole block, so that two tails match and can be subtracted.
 >> Let $x = 0.363636\ldots$ || Name the number. The repeating block has $2$ digits.
->> $100x = 36.363636\ldots$ || Multiply by $10^2 = 100$ to move one block past the decimal point. || M1
->> $100x - x = 36$, so $99x = 36$ || Subtract. The repeating parts are equal, so they cancel. || A1
->> $x = \dfrac{36}{99} = \dfrac{4}{11}$ || Divide by $99$ and simplify. It is a fraction of integers, so it is rational. || A1
+>> $100x = 36.363636\ldots$ || Multiply by $100$ to move one block past the decimal point. || M1
+~rule Repeating decimal | $n = 2$
+>> $100x - x = 36$, so $99x = 36$ || Subtract. The repeating parts cancel. || A1
+>> $x = \dfrac{36}{99} = \dfrac{4}{11}$ || Divide by $99$ and simplify. It is a fraction of integers. || A1
+~rule Rational number | $p = 4$, $q = 11$
+~check Dividing, $4 \div 11 = 0.363636\ldots$, the number we started with.
 = $0.\overline{36} = \tfrac{4}{11}$
 ?? R(36,99)==R(4,11)
 
@@ -1903,99 +1948,145 @@ Combine complex numbers and write the result in the form $a + bi$.
 @@mcq Definition
 In $z = 7 - 4i$, what is the imaginary part of $z$?
 * $-4$ :: The imaginary part is the real number that multiplies $i$.
-- $-4i$ :: The imaginary part does not include $i$.
-- $4$ :: Keep the sign: $7 - 4i = 7 + (-4)i$.
-- $7$ :: This is the real part.
+- $-4i$ :: The imaginary part does not include $i$. ::: Kept the $i$ as part of the answer.
+- $4$ :: Keep the sign: $7 - 4i = 7 + (-4)i$. ::: Lost the minus sign that belongs to the term.
+- $7$ :: This is the real part. ::: Gave the real part.
+~plan A complex number has a real part and an imaginary part. The imaginary part is the number in front of $i$.
 >> [[plot -2 9 -6 3 | grid | arr 0,0 7,-4 | pt 7,-4 e 7 − 4i | xl real part | yl imaginary part]] || The real part is read along the horizontal axis and the imaginary part along the vertical axis.
->> $z = a + bi$, where $a$ is the real part and $b$ is the imaginary part || Write the standard form.
->> $7 - 4i = 7 + (-4)i$, so $b = -4$ || Match the parts. The imaginary part is the real number $-4$, without $i$.
+>> $7 - 4i = 7 + (-4)i$ || Write the subtraction as adding a negative.
+>> The imaginary part is $-4$ || It is the real number that multiplies $i$, without the $i$.
+~rule Adding complex numbers | the real part is $7$ and the imaginary part is $-4$
+~check On the diagram the point is $4$ units below the horizontal axis.
 @@mcq Common mistake
 What is $(3 + 2i)(3 + 2i)$?
 * $5 + 12i$ :: $9 + 12i + 4i^2 = 9 + 12i - 4$.
-- $13 + 12i$ :: $4i^2$ is $-4$, not $+4$.
-- $9 + 4i$ :: Squaring a sum also gives a middle term, $12i$.
-- $5$ :: The two middle terms are equal, so they add to $12i$.
+- $13 + 12i$ :: $4i^2$ is $-4$, not $+4$. ::: Added $4$ instead of taking it away.
+- $9 + 4i$ :: Squaring a sum also gives a middle term, $12i$. ::: Squared each term and left out the middle ones.
+- $5$ :: The two middle terms are equal, so they add to $12i$. ::: Thought that the two middle terms cancel.
+~plan Multiply the two brackets term by term, then use what $i^2$ equals.
 >> $(3 + 2i)(3 + 2i) = 9 + 6i + 6i + 4i^2$ || Multiply each term by each term.
->> $= 9 + 12i + 4(-1)$ || Combine $6i + 6i$, and replace $i^2$ with $-1$.
+~rule Distributive property | four products in all
+>> $= 9 + 12i + 4(-1)$ || Combine $6i + 6i$, and replace $i^2$.
+~rule Imaginary unit | $i^2 = -1$
 >> $= 5 + 12i$ || Combine the real parts.
+~check The modulus of a square is the modulus squared, and $|5 + 12i| = 13 = (\sqrt{13})^2$.
 ?? expand((3+2*I)**2)==5+12*I
 @@mcq Key idea
 What is $i^{23}$?
 * $-i$ :: The powers repeat every $4$, and $23 = 4 \cdot 5 + 3$, so $i^{23} = i^3$.
-- $i$ :: This is $i^{21}$ or $i^{25}$.
-- $1$ :: This is $i^{24}$.
-- $-1$ :: This is $i^{22}$.
+- $i$ :: This is $i^{21}$ or $i^{25}$. ::: Used a remainder of $1$ instead of $3$.
+- $1$ :: This is $i^{24}$. ::: Treated $23$ as a multiple of $4$.
+- $-1$ :: This is $i^{22}$. ::: Used a remainder of $2$.
+~plan Powers of $i$ go round in a cycle of four. Only the remainder after dividing by $4$ matters.
 >> [[plot -2 2 -2 2 | grid | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | xl real part | yl imaginary part]] || Each power of i moves one quarter turn: i, −1, −i, 1, and then it repeats.
->> $i^1 = i$, $\; i^2 = -1$, $\; i^3 = -i$, $\; i^4 = 1$ || The powers of $i$ repeat every $4$.
+>> $i^1 = i$, $\; i^2 = -1$, $\; i^3 = -i$, $\; i^4 = 1$ || The powers repeat every $4$.
+~rule Imaginary unit | $i^2 = -1$, then multiply by $i$ each time
 >> $23 = 4 \times 5 + 3$ || Divide the exponent by $4$. The remainder is $3$.
->> $i^{23} = (i^4)^5 \times i^3 = 1^5 \times (-i) = -i$ || Only the remainder matters.
+>> $i^{23} = (i^4)^5 \times i^3 = -i$ || Each full cycle is $1$.
+~rule Power of a power | $(i^4)^5 = i^{20}$
+~check One more factor of $i$ gives $i^{24} = 1$, and $-i \times i = -i^2 = 1$.
 ?? I**23==-I
 @@mcq Conclusion
 $a$ and $b$ are real, and $(a + 2) + (b - 1)i = 5 + 6i$. What are $a$ and $b$?
 * $a = 3$, $b = 7$ :: The real parts match, and the imaginary parts match.
-- $a = 7$, $b = 5$ :: Undo the $+2$ by subtracting and the $-1$ by adding.
-- $a = 3$, $b = 5$ :: $b - 1 = 6$ gives $b = 7$.
-- There is not enough information :: One complex equation gives two real equations.
->> $a + 2 = 5$, so $a = 3$ || Two complex numbers are equal only if their real parts are equal.
->> $b - 1 = 6$, so $b = 7$ || Their imaginary parts must be equal too.
+- $a = 7$, $b = 5$ :: Undo the $+2$ by subtracting and the $-1$ by adding. ::: Matched the parts the wrong way round, adding instead of subtracting.
+- $a = 3$, $b = 5$ :: $b - 1 = 6$ gives $b = 7$. ::: Subtracted $1$ again instead of adding it.
+- There is not enough information :: One complex equation gives two real equations. ::: Did not see that one complex equation is two real ones.
+~plan Two complex numbers are equal only if both parts match. That gives one equation for each unknown.
+>> $a + 2 = 5$, so $a = 3$ || Set the real parts equal.
+~rule Equal complex numbers | the real parts are $a + 2$ and $5$
+>> $b - 1 = 6$, so $b = 7$ || Set the imaginary parts equal.
+~check Putting them back, $(3 + 2) + (7 - 1)i = 5 + 6i$.
 @@frq Basic | Combine
 Let $z = 4 - 3i$ and $w = -1 + 5i$. Write each in the form $a + bi$.
 (a) [1] $z + w$
->> $(4 - 1) + (-3 + 5)i = 3 + 2i$ || Add the real parts, then add the imaginary parts. || A1
+~plan Real parts go with real parts and imaginary parts with imaginary parts, like collecting like terms.
+>> $(4 - 1) + (-3 + 5)i = 3 + 2i$ || Add the real parts, then the imaginary parts. || A1
+~rule Adding complex numbers | the parts are $4$, $-3$ and $-1$, $5$
 >> [[plot -3 6 -5 7 | grid | arr 0,0 4,-3 | arr 0,0 -1,5 | arr 0,0 3,2 | guide 4,-3 3,2 | guide -1,5 3,2 | pt 4,-3 e z | pt -1,5 n w | pt 3,2 e z + w | xl real part | yl imaginary part]] || Adding works like putting the two arrows end to end.
+~check Taking $w$ away again gives $(3 + 1) + (2 - 5)i = 4 - 3i$, which is $z$.
 = $3 + 2i$
 ?? (4-3*I)+(-1+5*I)==3+2*I
 (b) [2] $2z - w$
->> $2(4 - 3i) - (-1 + 5i) = 8 - 6i + 1 - 5i$ || Substitute $z$ and $w$, then multiply by $2$ and subtract **both** parts of $w$. || M1
+~plan Double $z$ first. The minus sign then reaches both parts of $w$.
+>> $2(4 - 3i) - (-1 + 5i) = 8 - 6i + 1 - 5i$ || Substitute, multiply by $2$ and subtract **both** parts of $w$. || M1
+~rule Distributive property | $2$ and $-1$ each multiply both terms
 >> $= 9 - 11i$ || Combine the real parts and the imaginary parts. || A1
+~rule Adding complex numbers | $8 + 1$ and $-6 - 5$
+~check Adding $w$ back gives $8 - 6i$, which is $2z$.
 = $9 - 11i$
 ?? expand(2*(4-3*I)-(-1+5*I))==9-11*I
 (c) [2] $zw$
+~plan A product of complex numbers expands like two brackets. Then $i^2$ turns the last term into a real number.
 >> $(4 - 3i)(-1 + 5i) = -4 + 20i + 3i - 15i^2$ || Multiply each term by each term. || M1
->> $= -4 + 23i - 15(-1)$ || Combine $20i + 3i$, and replace $i^2$ with $-1$.
+~rule Distributive property | four products in all
+>> $= -4 + 23i - 15(-1)$ || Combine $20i + 3i$, and replace $i^2$.
+~rule Imaginary unit | $i^2 = -1$
 >> $= 11 + 23i$ || Combine $-4 + 15$. || A1
+~check The moduli multiply too: $25$ times $26$ is $650$, which equals $11^2 + 23^2$.
 = $11 + 23i$
 ?? expand((4-3*I)*(-1+5*I))==11+23*I
 @@frq On-level | Powers
 (a) [3] Expand $(2 - i)^3$.
+~plan A cube is a square times one more factor. Do it in two steps, or use the binomial pattern.
 # Method 1: Multiply in two steps
->> $(2 - i)^2 = 4 - 2i - 2i + i^2 = 4 - 4i - 1 = 3 - 4i$ || Square first, using $i^2 = -1$. || A1
+>> $(2 - i)^2 = 4 - 4i + i^2 = 3 - 4i$ || Square first. || A1
+~rule Square of a binomial | $a = 2$, $b = i$, with the minus sign
 >> $(3 - 4i)(2 - i) = 6 - 3i - 8i + 4i^2$ || Multiply the square by the third factor. || M1
->> $= 6 - 11i - 4 = 2 - 11i$ || Replace $4i^2$ with $-4$ and combine. || A1
-# Method 2: Binomial expansion
->> $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$ with $a = 2$ and $b = -i$ || Use the coefficients $1, 3, 3, 1$. || M1
->> $= 8 + 3(4)(-i) + 3(2)(-i)^2 + (-i)^3$ || Substitute into each term.
->> $= 8 - 12i - 6 + i$ || Use $(-i)^2 = i^2 = -1$ and $(-i)^3 = -i^3 = i$. || A1
+~rule Distributive property | four products in all
+>> $= 2 - 11i$ || Replace $4i^2$ with $-4$ and combine. || A1
+~rule Imaginary unit | $i^2 = -1$
+# Method 2: Binomial pattern
+>> $(2 - i)^3 = 2^3 - 3(2^2)i + 3(2)i^2 - i^3$ || Use the coefficients $1, 3, 3, 1$ with alternating signs. || M1
+~rule Cube of a binomial | $a = 2$, $b = i$, with the minus sign
+>> $= 8 - 12i - 6 + i$ || Use $i^2 = -1$ and $-i^3 = i$. || A1
+~rule Imaginary unit | $i^2 = -1$ and $i^3 = -i$
 >> $= 2 - 11i$ || Combine like parts. || A1
+# Then
+~check Cubing also cubes the modulus, so $2^2 + 11^2$ should be $5^3$, and both are $125$.
 = $2 - 11i$
 ?? expand((2-I)**3)==2-11*I
 (b) [2] Simplify $i^{10} + i^{11} + i^{12} + i^{13}$.
+~plan Four powers in a row go once round the cycle. Reduce each one, or take out the smallest power.
 # Method 1: Use the cycle of powers
->> $i^{10} = i^2 = -1$, $\; i^{11} = i^3 = -i$, $\; i^{12} = i^4 = 1$, $\; i^{13} = i^1 = i$ || Divide each exponent by $4$ and use the remainder. || M1
+>> $i^{10} = -1$, $\; i^{11} = -i$, $\; i^{12} = 1$, $\; i^{13} = i$ || Divide each exponent by $4$ and use the remainder. || M1
+~rule Imaginary unit | $i^2 = -1$, $i^3 = -i$, $i^4 = 1$
 >> $-1 - i + 1 + i = 0$ || Add the four values. || A1
 # Method 2: Factor
 >> $i^{10}(1 + i + i^2 + i^3)$ || Take out the common factor $i^{10}$. || M1
->> $= i^{10}(1 + i - 1 - i) = i^{10} \times 0 = 0$ || Any four powers of $i$ in a row add to $0$. || A1
+~rule Product rule | $i^{13} = i^{10} \cdot i^3$
+>> $= i^{10}(1 + i - 1 - i) = i^{10} \times 0 = 0$ || The four terms in the bracket cancel in pairs. || A1
+# Then
+~check Any four powers in a row are the same four numbers, $i$, $-1$, $-i$ and $1$, which cancel.
 = $0$
 ?? I**10+I**11+I**12+I**13==0
 @@frq Advanced | Compare parts
 $a$ and $b$ are real numbers.
 (a) [3] Find $a$ and $b$ if $(a + 3i)(2 - i) = 13 + bi$.
+~plan Expand the left side, then match it with the right side part by part.
 >> $(a + 3i)(2 - i) = 2a - ai + 6i - 3i^2$ || Expand the left side. || M1
->> $= (2a + 3) + (6 - a)i$ || Use $-3i^2 = 3$, then group the real and imaginary parts.
->> $2a + 3 = 13$, so $2a = 10$ and $a = 5$ || Set the real parts equal. || A1
->> $b = 6 - a = 6 - 5 = 1$ || Set the imaginary parts equal. || A1
+~rule Distributive property | four products in all
+>> $= (2a + 3) + (6 - a)i$ || Use $-3i^2 = 3$, then group the parts.
+~rule Imaginary unit | $i^2 = -1$
+>> $2a + 3 = 13$, so $a = 5$ || Set the real parts equal. || A1
+~rule Equal complex numbers | the right side is $13 + bi$
+>> $b = 6 - a = 1$ || Set the imaginary parts equal. || A1
+~check With these values, $(5 + 3i)(2 - i) = 10 - 5i + 6i + 3 = 13 + i$.
 = $a = 5$, $b = 1$
 ?? expand((5+3*I)*(2-I))==13+I
 (b) [4] Find both square roots of $-5 + 12i$ by solving $(a + bi)^2 = -5 + 12i$.
->> $(a + bi)^2 = a^2 + 2abi + b^2i^2 = (a^2 - b^2) + 2abi$ || Expand the square and group the parts.
->> $a^2 - b^2 = -5$ and $2ab = 12$ || Compare the real parts and the imaginary parts with $-5 + 12i$. || M1
+~plan A square root of $-5 + 12i$ is a number whose square is that. Expand the square and match both parts.
+>> $(a + bi)^2 = (a^2 - b^2) + 2abi$ || Expand the square and group the parts.
+~rule Square of a binomial | $a$ with $bi$, and $(bi)^2 = -b^2$
+>> $a^2 - b^2 = -5$ and $2ab = 12$ || Compare the real parts and the imaginary parts. || M1
+~rule Equal complex numbers | the real part is $-5$ and the imaginary part is $12$
 >> $b = \dfrac{6}{a}$, so $a^2 - \dfrac{36}{a^2} = -5$ || Solve the second equation for $b$ and substitute into the first. || M1
 >> $a^4 + 5a^2 - 36 = 0$ || Multiply every term by $a^2$ and add $5a^2$ to both sides.
->> $(a^2 + 9)(a^2 - 4) = 0$ || Factor as a quadratic in $a^2$: $9 \times (-4) = -36$ and $9 + (-4) = 5$. || A1
+>> $(a^2 + 9)(a^2 - 4) = 0$ || The numbers $9$ and $-4$ have product $-36$ and sum $5$. || A1
+~rule Factoring a trinomial | the variable is $a^2$, with $p = 9$, $q = -4$
 >> $a^2 = 4$, so $a = \pm 2$ || Reject $a^2 = -9$, because $a$ is real.
 >> $a = 2$ gives $b = 3$, and $a = -2$ gives $b = -3$, so the roots are $2 + 3i$ and $-2 - 3i$ || Substitute into $b = \tfrac6a$. || A1
-!> Check: $(2 + 3i)^2 = 4 + 12i + 9i^2 = -5 + 12i$.
+~check Squaring, $(2 + 3i)^2 = 4 + 12i - 9 = -5 + 12i$.
 = $2 + 3i$ and $-2 - 3i$
 ?? expand((2+3*I)**2)==-5+12*I
 
@@ -2004,92 +2095,135 @@ Find the conjugate and the modulus of a complex number, and use the conjugate to
 @@mcq Definition
 What is the complex conjugate of $-3 + 8i$?
 * $-3 - 8i$ :: Only the sign of the imaginary part changes.
-- $3 - 8i$ :: The real part keeps its sign.
-- $3 + 8i$ :: This changes the wrong part.
-- $8 - 3i$ :: The parts do not swap places.
+- $3 - 8i$ :: The real part keeps its sign. ::: Changed the sign of the real part as well.
+- $3 + 8i$ :: This changes the wrong part. ::: Changed the real part instead of the imaginary part.
+- $8 - 3i$ :: The parts do not swap places. ::: Swapped the two parts.
+~plan The conjugate is the mirror partner of a complex number. Exactly one sign changes.
 >> [[plot -6 3 -10 10 | grid | arr 0,0 -3,8 | arr 0,0 -3,-8 | pt -3,8 w −3 + 8i | pt -3,-8 w −3 − 8i | xl real part | yl imaginary part]] || The conjugate is the reflection in the real axis.
->> $z = a + bi$ has conjugate $\overline{z} = a - bi$ || Write the definition.
->> $-3 + 8i$ becomes $-3 - 8i$ || Change the sign of the imaginary part only. The real part stays $-3$.
+>> $-3 + 8i$ becomes $-3 - 8i$ || Change the sign of the imaginary part only.
+~rule Complex conjugate | $a = -3$, $b = 8$
+~check The product of the pair is real: $(-3)^2 + 8^2 = 73$.
 @@mcq Key idea
 What is $|5 - 12i|$?
 * $13$ :: $\sqrt{5^2 + 12^2} = \sqrt{169}$.
-- $-7$ :: The modulus is a distance from $0$, so it is not negative.
-- $17$ :: Adding the parts is not the same as using the Pythagorean theorem.
-- $\sqrt{-119}$ :: Square the number $-12$, not $-12i$. The parts are added.
+- $-7$ :: The modulus is a distance from $0$, so it is not negative. ::: Allowed a distance to be negative.
+- $17$ :: Adding the parts is not the same as using the Pythagorean theorem. ::: Added the lengths of the two legs.
+- $\sqrt{-119}$ :: Square the number $-12$, not $-12i$. The parts are added. ::: Squared $-12i$ instead of $-12$.
+~plan The modulus is the distance from $0$. The two parts are the legs of a right triangle.
 >> [[plot -2 8 -14 2 | grid | seg 0,0 5,-12 cc | guide 0,0 5,0 | guide 5,0 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e 12 | pt 5,-12 w 5 − 12i | xl real part | yl imaginary part]] || The modulus is the distance from 0, the hypotenuse of a triangle with legs 5 and 12.
->> $|a + bi| = \sqrt{a^2 + b^2}$ || Write the formula. It comes from the Pythagorean theorem.
->> $|5 - 12i| = \sqrt{5^2 + (-12)^2} = \sqrt{25 + 144}$ || Substitute $a = 5$ and $b = -12$.
+>> $|5 - 12i| = \sqrt{5^2 + (-12)^2}$ || Square each part, without the $i$.
+~rule Modulus | the parts are $5$ and $-12$
 >> $= \sqrt{169} = 13$ || Add, then take the root.
+~check A distance must be at least as long as each leg and no longer than $5 + 12 = 17$.
 ?? Abs(5-12*I)==13
 @@mcq First step
 To write $\dfrac{4 + i}{2 - 3i}$ in the form $a + bi$, what do you multiply the top and bottom by?
 * $2 + 3i$ :: The conjugate of the denominator makes the denominator real.
-- $4 - i$ :: This is the conjugate of the numerator, so $i$ stays in the denominator.
-- $2 - 3i$ :: $(2 - 3i)^2$ still contains $i$.
-- $3i$ :: This leaves $i$ in the denominator.
->> The conjugate of $2 - 3i$ is $2 + 3i$ || Multiplying by the conjugate removes $i$ from the denominator.
->> $(2 - 3i)(2 + 3i) = 4 - 9i^2 = 4 + 9 = 13$ || The new denominator is a real number.
+- $4 - i$ :: This is the conjugate of the numerator, so $i$ stays in the denominator. ::: Used the conjugate of the top instead of the bottom.
+- $2 - 3i$ :: $(2 - 3i)^2$ still contains $i$. ::: Multiplied by the denominator itself.
+- $3i$ :: This leaves $i$ in the denominator. ::: Cancelled only the imaginary term.
+~plan Division is finished when $i$ is gone from the bottom. Look at the denominator, not the numerator.
+>> $(2 - 3i)(2 + 3i) = 4 - 9i^2 = 13$ || Multiply the denominator by its conjugate.
+~rule Conjugate product | $a = 2$, $b = -3$
+>> Multiply the top and bottom by $2 + 3i$ || The new denominator is the real number $13$.
+~rule Equivalent fractions | the same factor goes on top and bottom
+~check The other choices leave an $i$ below: $(2 - 3i)^2 = -5 - 12i$.
 @@mcq Conclusion
 A complex number $z$ satisfies $z = \overline{z}$, where $\overline{z}$ is the conjugate. What can you conclude?
 * $z$ is real :: $a + bi = a - bi$ gives $2bi = 0$, so $b = 0$.
-- $z$ is $0$ :: Any real number works, for example $z = 7$.
-- $z$ is a multiple of $i$ :: For those, $\overline{z} = -z$.
-- This is impossible :: It is true for every real number.
->> $a + bi = a - bi$ || Write $z = \overline{z}$ in terms of $a$ and $b$.
+- $z$ is $0$ :: Any real number works, for example $z = 7$. ::: Took the one example $0$ for the only one.
+- $z$ is a multiple of $i$ :: For those, $\overline{z} = -z$. ::: Chose the numbers whose conjugate is their opposite.
+- This is impossible :: It is true for every real number. ::: Missed that every real number works.
+~plan Write both sides with a real part and an imaginary part, then compare them.
+>> $a + bi = a - bi$ || Write $z = a + bi$ with real numbers $a$ and $b$.
 >> $2bi = 0$, so $b = 0$ || Subtract $a$ from both sides and add $bi$ to both sides.
->> $z = a$ || With no imaginary part, $z$ is real.
+~rule Equal complex numbers | the imaginary parts $b$ and $-b$ must match
+>> $z$ is real || With no imaginary part, only $a$ is left.
+~check The number $7$ is its own conjugate, but $7 + i$ is not.
 @@frq Basic | Conjugate and modulus
 Let $z = 6 - 2i$.
 (a) [1] Write down $\overline{z}$.
->> $\overline{z} = 6 + 2i$ || The conjugate of $a + bi$ is $a - bi$, so change $-2i$ to $+2i$. || A1
+~plan "Write down" means no working: change the sign of the imaginary part.
+>> $\overline{z} = 6 + 2i$ || Change $-2i$ to $+2i$. || A1
+~rule Complex conjugate | $a = 6$, $b = -2$
 >> [[plot -2 8 -4 4 | grid | arr 0,0 6,-2 | arr 0,0 6,2 | pt 6,-2 s z | pt 6,2 n conjugate of z | xl real part | yl imaginary part]]
+~check The two add to $12$, a real number.
 = $6 + 2i$
 ?? conjugate(6-2*I)==6+2*I
 (b) [2] Find $z\,\overline{z}$.
+~plan A number times its conjugate is a sum times a difference, so the $i$ terms should cancel.
 # Method 1: Expand
 >> $(6 - 2i)(6 + 2i) = 36 + 12i - 12i - 4i^2$ || Multiply each term by each term. || M1
->> $= 36 + 4 = 40$ || The $i$-terms cancel, and $-4i^2 = 4$. || A1
-# Method 2: Use the formula
->> $z\overline{z} = a^2 + b^2 = 6^2 + (-2)^2$ || Use $(a + bi)(a - bi) = a^2 + b^2$. || M1
+~rule Distributive property | four products in all
+>> $= 36 + 4 = 40$ || The $i$ terms cancel, and $-4i^2 = 4$. || A1
+~rule Imaginary unit | $i^2 = -1$
+# Method 2: Use the conjugate rule
+>> $(6 - 2i)(6 + 2i) = 6^2 + 2^2$ || Square the two parts and add. || M1
+~rule Conjugate product | $a = 6$, $b = 2$
 >> $= 36 + 4 = 40$ || Add the squares. || A1
+# Then
+~check The result must be real and positive, and it is the square of the distance from $0$.
 = $40$
 ?? expand((6-2*I)*(6+2*I))==40
 (c) [2] Find $|z|$ in simplest form.
->> $|z| = \sqrt{a^2 + b^2} = \sqrt{6^2 + (-2)^2} = \sqrt{40}$ || Substitute $a = 6$ and $b = -2$ into the modulus formula. || M1
+~plan The modulus needs only the two parts. "Simplest form" means take out any square factor.
+>> $|z| = \sqrt{6^2 + (-2)^2} = \sqrt{40}$ || Square each part and add. || M1
+~rule Modulus | the parts are $6$ and $-2$
 >> $= \sqrt{4 \times 10} = 2\sqrt{10}$ || Take out the square factor $4$. || A1
+~rule Product of roots | $\sqrt{40} = \sqrt4 \cdot \sqrt{10}$
+~check Its square is $40$, which matches $z$ times its conjugate from part (b).
 = $2\sqrt{10}$
 ?? Abs(6-2*I)==2*sqrt(10)
 @@frq On-level | Divide
 Write each in the form $a + bi$.
 (a) [3] $\dfrac{7 + 4i}{1 + 2i}$
->> $\dfrac{7 + 4i}{1 + 2i} \times \dfrac{1 - 2i}{1 - 2i}$ || Multiply the top and bottom by the conjugate of the denominator. || M1
+~plan There is an $i$ in the denominator. The conjugate of the denominator removes it.
+>> $\dfrac{7 + 4i}{1 + 2i} \times \dfrac{1 - 2i}{1 - 2i}$ || Multiply the top and bottom by the conjugate. || M1
+~rule Equivalent fractions | the factor is $1 - 2i$
 >> $= \dfrac{7 - 14i + 4i - 8i^2}{1 - 4i^2}$ || Expand the numerator and the denominator.
->> $= \dfrac{15 - 10i}{5}$ || Use $i^2 = -1$: the top is $7 + 8 - 10i$ and the bottom is $1 + 4$. || A1
+~rule Conjugate product | the bottom has $a = 1$, $b = 2$
+>> $= \dfrac{15 - 10i}{5}$ || The top is $7 + 8 - 10i$ and the bottom is $1 + 4$. || A1
+~rule Imaginary unit | $i^2 = -1$
 >> $= 3 - 2i$ || Divide both parts by $5$. || A1
+~check Multiplying back, $(3 - 2i)(1 + 2i) = 3 + 6i - 2i + 4 = 7 + 4i$.
 = $3 - 2i$
 ?? simplify((7+4*I)/(1+2*I)-(3-2*I))==0
 (b) [3] $\dfrac{5}{3 - i} + \dfrac{i}{2}$
->> $\dfrac{5}{3 - i} \times \dfrac{3 + i}{3 + i} = \dfrac{5(3 + i)}{9 - i^2}$ || Multiply the first fraction by the conjugate of its denominator. || M1
->> $= \dfrac{5(3 + i)}{10} = \dfrac{3 + i}{2}$ || Use $9 - i^2 = 10$, then divide the top and bottom by $5$. || A1
->> $\dfrac{3 + i}{2} + \dfrac{i}{2} = \dfrac{3 + 2i}{2} = \tfrac32 + i$ || Add the fractions over the common denominator $2$. || A1
+~plan Two fractions can be added only when both are simple. Clear the $i$ from the first denominator before adding.
+>> $\dfrac{5}{3 - i} \times \dfrac{3 + i}{3 + i} = \dfrac{5(3 + i)}{9 - i^2}$ || Multiply by the conjugate of the denominator. || M1
+~rule Conjugate product | $a = 3$, $b = -1$
+>> $= \dfrac{5(3 + i)}{10} = \dfrac{3 + i}{2}$ || Use $9 - i^2 = 10$, then divide top and bottom by $5$. || A1
+~rule Imaginary unit | $i^2 = -1$
+>> $\dfrac{3 + i}{2} + \dfrac{i}{2} = \dfrac{3 + 2i}{2} = \tfrac32 + i$ || Add over the common denominator $2$. || A1
+~rule Adding fractions | $c = 2$
+~check Multiplying the first part back, $\tfrac{3 + i}{2}(3 - i) = \tfrac{10}{2} = 5$.
 = $\tfrac32 + i$
 ?? simplify(5/(3-I)+I/2-(R(3,2)+I))==0
 @@frq Advanced | Solve for z
 (a) [4] Solve $(1 + i)z = 6 - 2i + z$, giving $z$ in the form $a + bi$.
->> $(1 + i)z - z = 6 - 2i$ || Subtract $z$ from both sides, so every term in $z$ is on the left. || M1
->> $z(1 + i - 1) = 6 - 2i$, so $iz = 6 - 2i$ || Take out the factor $z$. || A1
+~plan The unknown $z$ is on both sides. Collect every $z$ term on the left, factor it out, then divide.
+>> $(1 + i)z - z = 6 - 2i$ || Subtract $z$ from both sides. || M1
+>> $iz = 6 - 2i$ || Take out the factor $z$, since $1 + i - 1 = i$. || A1
+~rule Distributive property | read from right to left
 >> $z = \dfrac{6 - 2i}{i} \times \dfrac{-i}{-i}$ || Divide by $i$, then multiply by the conjugate of $i$. || M1
->> $z = \dfrac{-6i + 2i^2}{-i^2} = \dfrac{-2 - 6i}{1} = -2 - 6i$ || Expand and use $i^2 = -1$. || A1
-!> Check: $(1 + i)(-2 - 6i) = -2 - 6i - 2i - 6i^2 = 4 - 8i$, and $6 - 2i + z = 4 - 8i$.
+~rule Equivalent fractions | the factor is $-i$
+>> $z = \dfrac{-6i + 2i^2}{-i^2} = -2 - 6i$ || Expand, then simplify with $i^2 = -1$. || A1
+~rule Imaginary unit | $i^2 = -1$
+~check Both sides of the first equation become $4 - 8i$.
 = $z = -2 - 6i$
 ?? expand((1+I)*(-2-6*I)-(6-2*I+(-2-6*I)))==0
 (b) [4] Find $z = a + bi$ if $z + 2\overline{z} = 9 + 4i$, then find $|z|$.
->> $(a + bi) + 2(a - bi) = 9 + 4i$ || Substitute $z = a + bi$ and $\overline{z} = a - bi$. || M1
+~plan The equation mixes $z$ and its conjugate, so it cannot be solved for $z$ directly. Use two real unknowns.
+>> $(a + bi) + 2(a - bi) = 9 + 4i$ || Substitute $z = a + bi$ and its conjugate $a - bi$. || M1
 >> $3a - bi = 9 + 4i$ || Combine the real parts and the imaginary parts.
+~rule Adding complex numbers | real $a + 2a$, imaginary $b - 2b$
 >> $3a = 9$ and $-b = 4$, so $a = 3$ and $b = -4$ || Compare the parts. || A1
+~rule Equal complex numbers | the right side has parts $9$ and $4$
 >> $z = 3 - 4i$ || Write $z$. || A1
->> $|z| = \sqrt{a^2 + b^2} = \sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$ || Substitute into the modulus formula. || A1
+>> $|z| = \sqrt{3^2 + (-4)^2} = 5$ || Find the distance from $0$. || A1
+~rule Modulus | the parts are $3$ and $-4$
 >> [[plot -2 5 -5 2 | grid | arr 0,0 3,-4 | pt 3,-4 e 3 − 4i | xl real part | yl imaginary part]] || The distance from 0 is 5.
+~check With this $z$ the left side is $3 - 4i + 6 + 8i$, which is $9 + 4i$.
 = $z = 3 - 4i$, $|z| = 5$
 ?? expand(3-4*I+2*(3+4*I))==9+4*I and Abs(3-4*I)==5
 
@@ -2098,95 +2232,140 @@ Solve quadratic equations that have no real solutions.
 @@mcq Key idea
 How do you know that $x^2 + 2x + 10 = 0$ has imaginary roots?
 * Its discriminant is $-36$ :: $4 - 40 = -36$ is negative.
-- Its constant term is positive :: $x^2 + 7x + 10 = 0$ has a positive constant and real roots.
-- It does not factor with integers :: $x^2 + 2x - 5 = 0$ does not either, and its roots are real.
-- Its discriminant is $44$ :: $4ac = 40$ is subtracted, not added.
+- Its constant term is positive :: $x^2 + 7x + 10 = 0$ has a positive constant and real roots. ::: Used a property of the coefficients that does not decide the type of root.
+- It does not factor with integers :: $x^2 + 2x - 5 = 0$ does not either, and its roots are real. ::: Thought that not factoring means no real roots.
+- Its discriminant is $44$ :: $4ac = 40$ is subtracted, not added. ::: Added $4ac$ instead of taking it away.
+~plan Imaginary roots come from the root of a negative number. In the quadratic formula, the discriminant sits under that root.
 >> [[plot -5 3 -2 20 | fn x^2+2x+10 | pt -1,9 s (−1, 9)]] || The graph never meets the x-axis.
->> $\Delta = b^2 - 4ac = 2^2 - 4(1)(10)$ || Substitute $a = 1$, $b = 2$ and $c = 10$ into the discriminant.
->> $\Delta = 4 - 40 = -36$ || It is negative, so the formula has the root of a negative number.
+>> $\Delta = 2^2 - 4(1)(10)$ || Put the three coefficients into $b^2 - 4ac$.
+~rule Discriminant test | $a = 1$, $b = 2$, $c = 10$
+>> $\Delta = 4 - 40 = -36$ || It is negative, so the root in the solutions is taken of a negative number.
 >> $x = \dfrac{-2 \pm \sqrt{-36}}{2} = -1 \pm 3i$ || These are the imaginary roots.
+~rule Imaginary unit | $k = 36$
+~check The roots add to $-2$, as the $2x$ term requires, and multiply to $1 + 9 = 10$.
 ?? discriminant(x**2+2*x+10,x)==-36
 @@mcq Common mistake
 What are the solutions of $x^2 + 49 = 0$?
 * $x = \pm 7i$ :: $x^2 = -49$, and $\sqrt{-49} = 7i$.
-- $x = \pm 7$ :: $(\pm7)^2 = 49$, so $x^2 + 49$ would be $98$.
-- $x = 7i$ only :: $(-7i)^2$ is also $-49$.
-- $x = \pm 49i$ :: Take the square root of $49$ as well.
+- $x = \pm 7$ :: $(\pm7)^2 = 49$, so $x^2 + 49$ would be $98$. ::: Ignored the minus sign under the root.
+- $x = 7i$ only :: $(-7i)^2$ is also $-49$. ::: Gave only one of the two square roots.
+- $x = \pm 49i$ :: Take the square root of $49$ as well. ::: Did not take the root of $49$.
+~plan Only $x^2$ and a number appear, so get $x^2$ on its own and take roots.
 >> $x^2 = -49$ || Subtract $49$ from both sides.
 >> $x = \pm\sqrt{-49}$ || Take both square roots.
->> $x = \pm\sqrt{49} \times \sqrt{-1} = \pm 7i$ || Separate the negative sign and use $i = \sqrt{-1}$.
+~rule Roots of a negative number | $u = x$, $k = 49$
+>> $x = \pm 7i$ || Use $\sqrt{49} = 7$.
+~check Squaring, $(7i)^2 = 49i^2 = -49$, and the same for $-7i$.
 ?? set(solve(x**2+49,x))=={7*I,-7*I}
 @@mcq Conclusion
 A quadratic with real coefficients has the root $4 - 3i$. What is the other root?
 * $4 + 3i$ :: The $\pm$ in the formula produces a conjugate pair.
-- $-4 + 3i$ :: Only the sign of the imaginary part changes.
-- $4 - 3i$ again :: A repeated root happens only when the discriminant is $0$, and then the root is real.
-- It cannot be found without the equation :: Real coefficients are enough to know this.
+- $-4 + 3i$ :: Only the sign of the imaginary part changes. ::: Changed the sign of the real part instead.
+- $4 - 3i$ again :: A repeated root happens only when the discriminant is $0$, and then the root is real. ::: Repeated a root that is not real.
+- It cannot be found without the equation :: Real coefficients are enough to know this. ::: Thought that the whole equation was needed.
+~plan Real coefficients treat $i$ and $-i$ alike. So roots that are not real come as a pair.
 >> [[plot -2 7 -5 5 | grid | arr 0,0 4,-3 | arr 0,0 4,3 | pt 4,-3 e 4 − 3i | pt 4,3 e 4 + 3i | xl real part | yl imaginary part]] || The roots are reflections of each other in the real axis.
->> $x = -\dfrac{b}{2a} \pm \dfrac{\sqrt{\Delta}}{2a}$ with $\Delta < 0$ || The first part is real, and the second part is imaginary.
->> The two roots are $p + qi$ and $p - qi$ || The $\pm$ changes only the imaginary part, so the roots are conjugates.
->> $4 - 3i$ and $4 + 3i$ || Change the sign of the imaginary part.
+>> The two roots differ only in the sign of $i$ || The $\pm$ in the solutions changes only the imaginary part.
+~rule Conjugate roots | the given root is $4 - 3i$
+>> The other root is $4 + 3i$ || Change the sign of the imaginary part.
+~check Their sum $8$ and product $25$ are both real, as real coefficients need.
 @@mcq First step
 Solve $x^4 + 5x^2 - 36 = 0$. What is a good first step?
 * Factor it as $(x^2 + 9)(x^2 - 4) = 0$ :: It is a quadratic in $x^2$.
-- Use the quadratic formula to find $x$ :: The formula would give $x^2$, not $x$.
-- Take the fourth root of both sides :: The left side has several terms.
-- Divide by $x^2$ :: This leaves $x^2$ in a denominator.
->> $u^2 + 5u - 36 = 0$ with $u = x^2$ || Notice that $x^4 = (x^2)^2$, so this is a quadratic in $x^2$.
->> $(u + 9)(u - 4) = 0$ || Two numbers with product $-36$ and sum $5$ are $9$ and $-4$.
+- Use the quadratic formula to find $x$ :: The formula would give $x^2$, not $x$. ::: Applied the formula as if the equation were a quadratic in $x$.
+- Take the fourth root of both sides :: The left side has several terms. ::: Took a root of each side of a sum.
+- Divide by $x^2$ :: This leaves $x^2$ in a denominator. ::: Divided by a term that contains the unknown.
+~plan The powers are $x^4$ and $x^2$ only, so this is a quadratic in disguise. Treat $x^2$ as the unknown.
+>> $u^2 + 5u - 36 = 0$ || Let $u$ be $x^2$, so that $x^4$ is $u^2$.
+~rule Power of a power | $x^4 = (x^2)^2$
+>> $(u + 9)(u - 4) = 0$ || The numbers $9$ and $-4$ have product $-36$ and sum $5$.
+~rule Factoring a trinomial | $p = 9$, $q = -4$
 >> $x^2 = -9$ or $x^2 = 4$ || So $x = \pm 3i$ or $x = \pm 2$.
+~rule Zero product property | the factors are $u + 9$ and $u - 4$
+~check At $x = 2$, $16 + 20 - 36 = 0$.
 ?? set(solve(x**4+5*x**2-36,x))=={2,-2,3*I,-3*I}
 @@frq Basic | Solve
 (a) [2] $3x^2 + 48 = 0$
+~plan There is no $x$ term, so isolate $x^2$ and take roots. A negative value gives imaginary roots.
 >> $3x^2 = -48$, so $x^2 = -16$ || Subtract $48$ from both sides, then divide by $3$. || M1
->> $x = \pm\sqrt{-16} = \pm 4i$ || Take both square roots, with $\sqrt{-16} = \sqrt{16}\sqrt{-1}$. || A1
+>> $x = \pm 4i$ || Take both square roots. || A1
+~rule Roots of a negative number | $u = x$, $k = 16$
+~check Substituting, $3(4i)^2 + 48 = -48 + 48 = 0$.
 = $x = \pm 4i$
 ?? set(solve(3*x**2+48,x))=={4*I,-4*I}
 (b) [3] $x^2 - 6x + 13 = 0$
+~plan This does not factor with whole numbers. The formula or completing the square will show the imaginary part.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{6 \pm \sqrt{(-6)^2 - 4(1)(13)}}{2(1)}$ || Substitute $a = 1$, $b = -6$ and $c = 13$. || M1
->> $x = \dfrac{6 \pm \sqrt{-16}}{2} = \dfrac{6 \pm 4i}{2}$ || Work out $36 - 52 = -16$, and use $\sqrt{-16} = 4i$. || A1
+>> $x = \dfrac{6 \pm \sqrt{(-6)^2 - 4(1)(13)}}{2(1)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = -6$, $c = 13$
+>> $x = \dfrac{6 \pm \sqrt{-16}}{2} = \dfrac{6 \pm 4i}{2}$ || Work out $36 - 52 = -16$, and take its root. || A1
+~rule Imaginary unit | $k = 16$
 >> $x = 3 \pm 2i$ || Divide both terms by $2$. || A1
 # Method 2: Complete the square
 >> $x^2 - 6x + 9 = -13 + 9$ || Subtract $13$, then add $(-3)^2 = 9$ to both sides. || M1
+~rule Completing the square | $b = -6$
 >> $(x - 3)^2 = -4$ || Write the left side as a square. || A1
->> $x - 3 = \pm 2i$, so $x = 3 \pm 2i$ || Take both square roots, with $\sqrt{-4} = 2i$, then add $3$. || A1
+>> $x - 3 = \pm 2i$, so $x = 3 \pm 2i$ || Take both square roots, then add $3$. || A1
+~rule Roots of a negative number | $u = x - 3$, $k = 4$
+# Then
 >> [[plot -1 7 -2 14 | fn x^2-6x+13 | pt 3,4 s (3, 4)]] || The graph does not meet the x-axis, so there are no real solutions.
+~check The roots add to $6$ and multiply to $9 + 4 = 13$.
 = $x = 3 \pm 2i$
 ?? set(solve(x**2-6*x+13,x))=={3+2*I,3-2*I}
 @@frq On-level | Exact form
 (a) [4] Solve $2x^2 + 4x + 7 = 0$ in the form $a + bi$.
+~plan The answer must have the form of a real part and an imaginary part, so expect a negative number under the root.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{-4 \pm \sqrt{4^2 - 4(2)(7)}}{2(2)}$ || Substitute $a = 2$, $b = 4$ and $c = 7$. || M1
+>> $x = \dfrac{-4 \pm \sqrt{4^2 - 4(2)(7)}}{2(2)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 2$, $b = 4$, $c = 7$
 >> $x = \dfrac{-4 \pm \sqrt{-40}}{4}$ || Work out $16 - 56 = -40$. || A1
->> $\sqrt{-40} = \sqrt{4 \times 10} \times \sqrt{-1} = 2\sqrt{10}\,i$ || Take out the square factor and $i$. || A1
+>> $\sqrt{-40} = 2\sqrt{10}\,i$ || Take out the square factor $4$ and the $i$. || A1
+~rule Imaginary unit | $k = 40$
 >> $x = \dfrac{-4 \pm 2\sqrt{10}\,i}{4} = -1 \pm \tfrac{\sqrt{10}}{2}i$ || Divide both terms by $4$. || A1
+~rule Splitting a fraction | the denominator is $4$
 # Method 2: Complete the square
 >> $x^2 + 2x = -\tfrac72$ || Subtract $7$, then divide every term by $2$. || M1
->> $(x + 1)^2 = -\tfrac72 + 1 = -\tfrac52$ || Add $1^2 = 1$ to both sides. || A1
->> $x + 1 = \pm\sqrt{\tfrac52}\,i = \pm\tfrac{\sqrt{10}}{2}i$ || Take both square roots. Write $\tfrac52$ as $\tfrac{10}{4}$. || A1
+>> $(x + 1)^2 = -\tfrac72 + 1 = -\tfrac52$ || Add $1$ to both sides. || A1
+~rule Completing the square | $b = 2$
+>> $x + 1 = \pm\tfrac{\sqrt{10}}{2}i$ || Take both square roots. Write $\tfrac52$ as $\tfrac{10}{4}$. || A1
+~rule Roots of a negative number | $u = x + 1$, $k = \tfrac52$
 >> $x = -1 \pm \tfrac{\sqrt{10}}{2}i$ || Subtract $1$ from both sides. || A1
+# Then
+~check The two roots add to $-2$, which matches $-\tfrac42$ from the equation.
 = $x = -1 \pm \tfrac{\sqrt{10}}{2}i$
 ?? same_set(solve(2*x**2+4*x+7,x),[-1+sqrt(10)*I/2,-1-sqrt(10)*I/2])
 (b) [2] What does your answer tell you about the graph of $y = 2x^2 + 4x + 7$?
->> The graph has no $x$-intercepts || $x$-intercepts are real roots, and these roots are not real. || R1
->> The whole graph is above the $x$-axis || $a = 2$ is positive, so the parabola opens upward. || A1
+~plan Real roots are where a graph meets the $x$-axis. These roots are not real, so think about where the graph lies.
+>> The graph has no $x$-intercepts || The roots are not real. || R1
+~rule Zeros of a function | there are no real zeros
+>> The whole graph is above the $x$-axis || The parabola opens upward. || A1
+~rule Which way a parabola opens | $a = 2$
 >> [[plot -5 3 -2 20 | fn 2x^2+4x+7 | pt -1,5 s (−1, 5)]]
+~check The lowest point is at $x = -1$, where the height is $2 - 4 + 7 = 5$.
 = It never meets the $x$-axis
 ?? minimum(2*x**2+4*x+7,x)==5
 @@frq Advanced | A quartic in disguise
 (a) [4] Find all solutions of $x^4 + 3x^2 - 10 = 0$.
->> $u^2 + 3u - 10 = 0$, where $u = x^2$ || Since $x^4 = (x^2)^2$, this is a quadratic in $x^2$. || M1
->> $(u + 5)(u - 2) = 0$, so $u = -5$ or $u = 2$ || Two numbers with product $-10$ and sum $3$ are $5$ and $-2$. || A1
->> $x^2 = 2$ gives $x = \pm\sqrt2$ || Replace $u$ with $x^2$ and take both square roots. || A1
->> $x^2 = -5$ gives $x = \pm\sqrt{-5} = \pm i\sqrt5$ || Do the same with the other value. || A1
+~plan Only even powers appear. Factor it as a quadratic whose unknown is $x^2$, then take square roots.
+>> $(x^2)^2 + 3(x^2) - 10 = 0$ || Write $x^4$ as the square of $x^2$. || M1
+~rule Power of a power | $x^4 = (x^2)^2$
+>> $(x^2 + 5)(x^2 - 2) = 0$, so $x^2 = -5$ or $x^2 = 2$ || The numbers $5$ and $-2$ have product $-10$ and sum $3$. || A1
+~rule Factoring a trinomial | the unknown is $x^2$, with $p = 5$, $q = -2$
+>> $x^2 = 2$ gives $x = \pm\sqrt2$ || Take both square roots. || A1
+~rule Square roots of a number | $a = 2$
+>> $x^2 = -5$ gives $x = \pm i\sqrt5$ || Do the same with the other value. || A1
+~rule Roots of a negative number | $u = x$, $k = 5$
 >> [[plot -3 3 -14 14 | fn x^4+3x^2-10 | pt -1.414,0 nw −√2 | pt 1.414,0 ne √2]] || The graph shows only the two real solutions.
+~check A fourth degree equation can have four roots, and $(i\sqrt5)^4 + 3(i\sqrt5)^2 = 25 - 15 = 10$.
 = $x = \pm\sqrt2$ or $x = \pm i\sqrt5$
 ?? same_set(solve(x**4+3*x**2-10,x),[sqrt(2),-sqrt(2),I*sqrt(5),-I*sqrt(5)])
 (b) [3] Hence write down all solutions of $(x - 1)^4 + 3(x - 1)^2 - 10 = 0$.
->> Let $w = x - 1$. Then $w^4 + 3w^2 - 10 = 0$ || "Hence" means use part (a). This is the same equation with $w$ in place of $x$. || M1
->> $x - 1 = \pm\sqrt2$, so $x = 1 \pm \sqrt2$ || Put $x - 1$ equal to the real solutions from part (a), then add $1$. || A1
->> $x - 1 = \pm i\sqrt5$, so $x = 1 \pm i\sqrt5$ || Do the same with the imaginary solutions. || A1
+~plan "Hence" means reuse part (a). The same pattern appears with $x - 1$ standing where $x$ stood.
+>> $x - 1$ takes the place of $x$ || The equation has the same coefficients as in part (a). || M1
+>> $x - 1 = \pm\sqrt2$, so $x = 1 \pm \sqrt2$ || Use the real solutions, then add $1$. || A1
+>> $x - 1 = \pm i\sqrt5$, so $x = 1 \pm i\sqrt5$ || Use the imaginary solutions in the same way. || A1
+~rule Shifting a graph | $h = 1$ moves every zero $1$ to the right
+~check At $x = 1 + \sqrt2$ the bracket squared is $2$, and $4 + 6 - 10 = 0$.
 = $x = 1 \pm \sqrt2$ or $x = 1 \pm i\sqrt5$
 ?? same_set(solve((x-1)**4+3*(x-1)**2-10,x),[1+sqrt(2),1-sqrt(2),1+I*sqrt(5),1-I*sqrt(5)])
 
@@ -2195,97 +2374,144 @@ Find the equation of a parabola from one imaginary root and one point on its gra
 @@mcq First step
 A parabola with real coefficients has the root $2 + 5i$. Which product should you start with?
 * $\big(x - (2 + 5i)\big)\big(x - (2 - 5i)\big)$ :: The conjugate must also be a root.
-- $\big(x - (2 + 5i)\big)^2$ :: This expands to an expression with imaginary coefficients.
-- $\big(x + (2 + 5i)\big)\big(x + (2 - 5i)\big)$ :: A root $r$ gives the factor $x - r$.
-- $\big(x - (2 + 5i)\big)\big(x - (-2 - 5i)\big)$ :: $-2 - 5i$ is the opposite, not the conjugate.
->> The other root is $2 - 5i$ || Real coefficients mean the roots are a conjugate pair.
->> $\big(x - (2 + 5i)\big)\big(x - (2 - 5i)\big)$ || Each root $r$ gives a factor $x - r$.
->> $= (x - 2)^2 - (5i)^2 = x^2 - 4x + 4 + 25 = x^2 - 4x + 29$ || Group as $(x - 2) \mp 5i$ and use $(m - n)(m + n) = m^2 - n^2$.
+- $\big(x - (2 + 5i)\big)^2$ :: This expands to an expression with imaginary coefficients. ::: Squared one factor, so the conjugate was never used.
+- $\big(x + (2 + 5i)\big)\big(x + (2 - 5i)\big)$ :: A root $r$ gives the factor $x - r$. ::: Added the root inside each factor.
+- $\big(x - (2 + 5i)\big)\big(x - (-2 - 5i)\big)$ :: $-2 - 5i$ is the opposite, not the conjugate. ::: Paired the root with its opposite instead of its conjugate.
+~plan One root that is not real brings a second one with it. Each root gives a factor.
+>> The other root is $2 - 5i$ || The coefficients are real.
+~rule Conjugate roots | $p = 2$, $q = 5$
+>> $\big(x - (2 + 5i)\big)\big(x - (2 - 5i)\big)$ || Each root gives a factor.
+~rule Factor theorem | the zeros are $2 + 5i$ and $2 - 5i$
+>> $= (x - 2)^2 - (5i)^2 = x^2 - 4x + 29$ || Group $x - 2$, then multiply.
+~rule Difference of squares | $a = x - 2$, $b = 5i$
+~check At $x = 0$ the expanded form gives $29$, and $(2 + 5i)(2 - 5i) = 29$.
 ?? expand((x-2-5*I)*(x-2+5*I))==x**2-4*x+29
 @@mcq Key idea
 The roots of a quadratic are $3 \pm 4i$. What are their sum and product?
 * Sum $6$, product $25$ :: The imaginary parts cancel in the sum, and $9 + 16 = 25$.
-- Sum $6$, product $-7$ :: $-16i^2 = +16$.
-- Sum $8i$, product $25$ :: Adding conjugates cancels the imaginary parts.
-- Sum $3$, product $12$ :: Add and multiply the two complete roots.
+- Sum $6$, product $-7$ :: $-16i^2 = +16$. ::: Kept the minus sign from $i^2$ in the product.
+- Sum $8i$, product $25$ :: Adding conjugates cancels the imaginary parts. ::: Subtracted the roots instead of adding them.
+- Sum $3$, product $12$ :: Add and multiply the two complete roots. ::: Used only parts of each root.
+~plan Add the two roots and multiply them. The imaginary parts should disappear in both.
 >> $(3 + 4i) + (3 - 4i) = 6$ || Add the roots. The imaginary parts cancel.
->> $(3 + 4i)(3 - 4i) = 9 - 16i^2 = 9 + 16 = 25$ || Multiply the roots.
->> $x^2 - 6x + 25$ || A quadratic with these roots is $x^2 - (\text{sum})x + \text{product}$.
+~rule Adding complex numbers | $4i$ and $-4i$ cancel
+>> $(3 + 4i)(3 - 4i) = 9 + 16 = 25$ || Multiply the roots.
+~rule Conjugate product | $a = 3$, $b = 4$
+>> Sum $6$, product $25$ || A quadratic with these roots is $x^2 - 6x + 25$.
+~check The discriminant of $x^2 - 6x + 25$ is $36 - 100 = -64$, and $\sqrt{-64} = 8i$, so the roots are $3 \pm 4i$.
 @@mcq Conclusion
 A parabola $y = f(x)$ has roots $-1 \pm 2i$. What is the $x$-coordinate of its vertex?
 * $-1$ :: The axis of symmetry is the real part of the roots.
-- $2$ :: This comes from the imaginary part.
-- $1$ :: Keep the sign of the real part.
-- It has no vertex, because the roots are imaginary :: Every parabola has a vertex.
+- $2$ :: This comes from the imaginary part. ::: Used the imaginary part as a position on the $x$-axis.
+- $1$ :: Keep the sign of the real part. ::: Lost the minus sign of the real part.
+- It has no vertex, because the roots are imaginary :: Every parabola has a vertex. ::: Thought that a parabola without real roots has no vertex.
+~plan The vertex lies on the axis of symmetry, halfway between the two roots. That holds even when they are not real.
 >> [[plot -5 3 -2 14 | fn (x+1)^2+4 | va -1 | pt -1,4 se]] || An example, y = (x + 1)² + 4. The axis of symmetry is x = −1.
->> $x = \dfrac{-b \pm \sqrt{\Delta}}{2a} = -\dfrac{b}{2a} \pm \dfrac{\sqrt{\Delta}}{2a}$ || Split the quadratic formula. When $\Delta < 0$, the second part is imaginary.
->> $-\dfrac{b}{2a} = -1$ || So the axis of symmetry is the real part of the roots.
+>> $\dfrac{(-1 + 2i) + (-1 - 2i)}{2} = -1$ || The average of the two roots. The imaginary parts cancel.
+~rule Sum and product of solutions | the sum is $-2$, and the axis is at half of it
 >> $x = -1$ || The vertex is on the axis of symmetry.
+~rule Axis of symmetry | it is half the sum of the roots
+~check In the example $y = (x + 1)^2 + 4$, the roots are $-1 \pm 2i$ and the vertex is at $x = -1$.
 @@mcq Common mistake
 A parabola has roots $\pm 3i$ and passes through $(1, 20)$. A student writes $y = x^2 + 9$. What did they forget?
 * To multiply by $a$ and use the point :: $a(1 + 9) = 20$ gives $a = 2$.
-- To write $x^2 - 9$ :: $(x - 3i)(x + 3i) = x^2 + 9$ is correct.
-- To add a middle term :: The roots add to $0$, so there is no $x$-term.
-- To add $10$ to get the right output at $x = 1$ :: This would change the roots.
->> $y = a(x - 3i)(x + 3i) = a(x^2 + 9)$ || Many parabolas have these roots, so include the constant $a$.
+- To write $x^2 - 9$ :: $(x - 3i)(x + 3i) = x^2 + 9$ is correct. ::: Doubted the factors, although they are right.
+- To add a middle term :: The roots add to $0$, so there is no $x$-term. ::: Looked for a term that the roots cancel.
+- To add $10$ to get the right output at $x = 1$ :: This would change the roots. ::: Added a constant, which changes where the roots are.
+~plan Many parabolas share the same two roots. The extra point decides which one.
+>> $y = a(x - 3i)(x + 3i) = a(x^2 + 9)$ || Include a number $a$ in front.
+~rule Difference of squares | $a$ here is $x$, and $b$ is $3i$
 >> $20 = a(1^2 + 9)$ || Substitute the point $(1, 20)$.
->> $10a = 20$, so $a = 2$ and $y = 2(x^2 + 9)$ || Solve for $a$.
+~rule Point on a line | the point $(1, 20)$ is on the curve
+>> $a = 2$, so $y = 2(x^2 + 9)$ || Solve for $a$.
+~check At $x = 1$ the new equation gives $2 \times 10 = 20$, but $x^2 + 9$ gives only $10$.
 ?? (2*(x**2+9)).subs(x,1)==20
 @@frq Basic | From a root to an equation
 A quadratic with real coefficients and leading coefficient $1$ has the root $1 + 3i$.
 (a) [1] Write down the other root.
->> $1 - 3i$ || The coefficients are real, so the roots are a conjugate pair. || A1
+~plan "Write down" means that one fact is enough: the coefficients are real.
+>> $1 - 3i$ || Change the sign of the imaginary part. || A1
+~rule Conjugate roots | $p = 1$, $q = 3$
+~check The sum of the two roots is $2$, a real number.
 = $1 - 3i$
 ?? True
 (b) [3] Find the quadratic in the form $x^2 + bx + c$.
+~plan With both roots known, their sum and product give the coefficients. Multiplying the factors also works.
 # Method 1: Sum and product of the roots
 >> $(1 + 3i) + (1 - 3i) = 2$ || Add the roots. || A1
->> $(1 + 3i)(1 - 3i) = 1 - 9i^2 = 10$ || Multiply the roots. || A1
->> $x^2 - 2x + 10$ || Substitute into $x^2 - (\text{sum})x + \text{product}$. || A1
+>> $(1 + 3i)(1 - 3i) = 1 + 9 = 10$ || Multiply the roots. || A1
+~rule Conjugate product | $a = 1$, $b = 3$
+>> $x^2 - 2x + 10$ || Subtract the sum times $x$ and add the product. || A1
+~rule Sum and product of solutions | with $1$ in front, $b = -2$ and $c = 10$
 # Method 2: Multiply the factors
->> $\big(x - (1 + 3i)\big)\big(x - (1 - 3i)\big)$ || Each root $r$ gives a factor $x - r$. || M1
->> $= \big((x - 1) - 3i\big)\big((x - 1) + 3i\big) = (x - 1)^2 - (3i)^2$ || Group $x - 1$, then use the difference of squares. || A1
->> $= x^2 - 2x + 1 + 9 = x^2 - 2x + 10$ || Expand, with $-(3i)^2 = 9$. || A1
+>> $\big(x - (1 + 3i)\big)\big(x - (1 - 3i)\big)$ || Each root gives a factor. || M1
+~rule Factor theorem | the zeros are $1 \pm 3i$
+>> $= (x - 1)^2 - (3i)^2$ || Group $x - 1$, then multiply. || A1
+~rule Difference of squares | $a = x - 1$, $b = 3i$
+>> $= x^2 - 2x + 10$ || Expand, with $-(3i)^2 = 9$. || A1
+# Then
 >> [[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]]
+~check The discriminant $4 - 40 = -36$ gives $\sqrt{-36} = 6i$, so the roots are $1 \pm 3i$.
 = $x^2 - 2x + 10$
 ?? expand((x-1-3*I)*(x-1+3*I))==x**2-2*x+10
 @@frq On-level | Use a point
 A parabola has the root $-2 + i$ and passes through $(0, 15)$. Its coefficients are real.
 () [5] Find its equation in the form $y = ax^2 + bx + c$.
+~plan Use the conjugate to get both roots. The point then fixes the number in front.
 # Method 1: Sum and product of the roots
->> The other root is $-2 - i$ || The coefficients are real, so the roots are a conjugate pair. || A1
->> Sum $= -4$ and product $= (-2)^2 - i^2 = 4 + 1 = 5$ || Add and multiply the two roots. || M1
->> $y = a(x^2 + 4x + 5)$ || Use $x^2 - (\text{sum})x + \text{product}$, with a constant $a$ because it is unknown. || A1
+>> The other root is $-2 - i$ || The coefficients are real. || A1
+~rule Conjugate roots | $p = -2$, $q = 1$
+>> Sum $= -4$ and product $= 4 + 1 = 5$ || Add and multiply the two roots. || M1
+~rule Conjugate product | $a = -2$, $b = 1$
+>> $y = a(x^2 + 4x + 5)$ || Subtract the sum times $x$ and add the product, with $a$ in front. || A1
+~rule Sum and product of solutions | sum $-4$, product $5$
 >> $15 = a(0 + 0 + 5)$, so $a = 3$ || Substitute the point $(0, 15)$. || M1
 >> $y = 3x^2 + 12x + 15$ || Multiply each term by $3$. || A1
 # Method 2: Vertex form
->> $x = -2$ is the axis of symmetry, so $y = a(x + 2)^2 + k$ || The axis of symmetry is the real part of the roots. || M1
->> $a(i)^2 + k = 0$, so $k = a$ || Substitute the root $x = -2 + i$ and $y = 0$. Then $x + 2 = i$. || A1
->> $15 = a(0 + 2)^2 + a = 5a$ || Substitute the point $(0, 15)$ and $k = a$. || M1
+>> $y = a(x + 2)^2 + k$ || Call the height of the vertex $k$. The axis of symmetry is the real part of the roots. || M1
+~rule Vertex form | $h = -2$
+>> $a(i)^2 + k = 0$, so $k = a$ || Substitute the root $x = -2 + i$, so that $x + 2 = i$. || A1
+~rule Imaginary unit | $i^2 = -1$
+>> $15 = a(0 + 2)^2 + a = 5a$ || Substitute the point $(0, 15)$. || M1
 >> $a = 3$ and $k = 3$ || Divide by $5$. || A1
->> $y = 3(x + 2)^2 + 3 = 3x^2 + 12x + 15$ || Expand the brackets and combine like terms. || A1
->> [[plot -6 2 -2 20 | fn 3(x+2)^2+3 | pt -2,3 s (−2, 3) | pt 0,15 e (0, 15)]]
+>> $y = 3(x + 2)^2 + 3 = 3x^2 + 12x + 15$ || Expand and combine like terms. || A1
+# Then
+>> [[plot -6 2 -2 20 | fn 3(x+2)^2+3 | pt -2,3 s (−2, 3) | pt 0,15 e (0, 15) | tag -5,18 e k = 3]] || The height of the vertex is k = 3.
+~check At $x = 0$ the equation gives $15$, and $12^2 - 4(3)(15) = -36$ confirms roots that are not real.
 = $y = 3x^2 + 12x + 15$
 ?? set(solve(3*x**2+12*x+15,x))=={-2+I,-2-I}
 @@frq Advanced | From the vertex
 A parabola has its vertex at $(3, 8)$ and one of its roots is $3 + 2i$.
 (a) [3] Find its equation in vertex form.
->> $y = a(x - 3)^2 + 8$ || Use $y = a(x - h)^2 + k$ with the vertex $(3, 8)$. || M1
->> $0 = a(3 + 2i - 3)^2 + 8 = a(2i)^2 + 8$ || A root makes $y = 0$, so substitute $x = 3 + 2i$. || M1
->> $-4a + 8 = 0$, so $a = 2$ || Use $(2i)^2 = -4$, then solve for $a$.
+~plan The vertex is given, so vertex form needs only the number in front. A root is a point with height $0$.
+>> $y = a(x - 3)^2 + 8$ || Call the number in front $a$, and put in the vertex. || M1
+~rule Vertex form | $h = 3$, $k = 8$
+>> $0 = a(3 + 2i - 3)^2 + 8 = a(2i)^2 + 8$ || Substitute the root $x = 3 + 2i$ and $y = 0$. || M1
+~rule Zeros of a function | a root makes $y = 0$
+>> $-4a + 8 = 0$, so $a = 2$ || Use $(2i)^2 = -4$, then solve.
+~rule Imaginary unit | $i^2 = -1$
 >> $y = 2(x - 3)^2 + 8$ || Write the equation. || A1
->> [[plot -1 7 -2 24 | fn 2(x-3)^2+8 | pt 3,8 s (3, 8)]]
+>> [[plot -1 7 -2 24 | fn 2(x-3)^2+8 | pt 3,8 s (3, 8) | tag 4.6,21 e a = 2]] || The number in front is a = 2.
+~check The other root, $3 - 2i$, gives $2(-2i)^2 + 8 = 0$ as well.
 = $y = 2(x - 3)^2 + 8$
 ?? set(solve(2*(x-3)**2+8,x))=={3+2*I,3-2*I}
 (b) [2] The graph is reflected in the $x$-axis. Explain what happens to the roots.
->> $y = -\big(2(x - 3)^2 + 8\big) = -2(x - 3)^2 - 8$ || A reflection in the $x$-axis multiplies every output by $-1$. || M1
->> $-f(x) = 0$ exactly when $f(x) = 0$, so the roots stay $3 \pm 2i$ || Multiply both sides by $-1$. The solutions are the same. || R1
+~plan A reflection in the $x$-axis changes the sign of every height. Ask what that does to the places where the height is $0$.
+>> $y = -2(x - 3)^2 - 8$ || Multiply every output by $-1$. || M1
+~rule Reflection in the x-axis | $f(x) = 2(x - 3)^2 + 8$
+>> The roots stay $3 \pm 2i$ || $-f(x) = 0$ exactly when $f(x) = 0$. || R1
+~rule Zeros of a function | the zeros of $-f$ and $f$ are the same
 >> [[plot -1 7 -24 24 | fd 2(x-3)^2+8 | fn -2(x-3)^2-8 | pt 3,-8 n (3, −8)]] || The reflected graph does not meet the x-axis either.
+~check Substituting $3 + 2i$ gives $-2(-4) - 8 = 0$.
 = They stay $3 \pm 2i$
 ?? set(solve(-2*(x-3)**2-8,x))=={3+2*I,3-2*I}
 (c) [2] The original graph is shifted down until it touches the $x$-axis. State the shift and the new root.
->> Shift down $8$: $\; y = 2(x - 3)^2$ || The parabola touches the axis when its vertex has $y$-coordinate $0$, so move $(3, 8)$ to $(3, 0)$. || A1
+~plan Touching the axis means the vertex is on it. Move the vertex straight down.
+>> Shift down $8$: $\; y = 2(x - 3)^2$ || Move $(3, 8)$ to $(3, 0)$. || A1
+~rule Shifting a graph | $k = -8$
 >> $2(x - 3)^2 = 0$, so $x = 3$ || Solve for the new root. It is a repeated real root. || A1
+~rule A square is never negative | $u = x - 3$ is $0$ only at $x = 3$
 >> [[plot -1 7 -4 24 | fd 2(x-3)^2+8 | fn 2(x-3)^2 | pt 3,0 s (3, 0) | arr 3,7.6 3,0.9]]
+~check The new discriminant is $144 - 144 = 0$ for $2x^2 - 12x + 18$, which means one repeated root.
 = Down $8$, with the root $x = 3$
 ?? solve(2*(x-3)**2,x)==[3]

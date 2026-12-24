@@ -1548,7 +1548,7 @@ window.UNITS.a1={
          "h": "Then"
         },
         {
-         "k": "Substituting, $2\\left(\\tfrac94\\right) - 5\\left(-\\tfrac32\\right) - 12 = 4.5 + 7.5 - 12 = 0$."
+         "k": "Putting $x = -\\tfrac32$ into the equation leaves $4.5 + 7.5 - 12$, which is $0$."
         }
        ],
        "ans": "$x = -\\tfrac32$"
@@ -4435,7 +4435,7 @@ window.UNITS.a1={
          "c": "For k = 1 the graph touches the x-axis once."
         },
         {
-         "k": "Substituting, $9 - 18 + 9 = 0$."
+         "k": "At $x = 3$ the three terms are $9$, $-18$ and $9$, and they cancel."
         }
        ],
        "ans": "$x = 3$"
@@ -8283,7 +8283,8 @@ window.UNITS.a1={
       {
        "t": "$0.\\overline{27}$",
        "fb": "A repeating decimal is rational. This one is $\\tfrac{3}{11}$.",
-       "ok": false
+       "ok": false,
+       "y": "Took a repeating decimal to be irrational."
       },
       {
        "t": "$\\sqrt{12}$",
@@ -8293,22 +8294,46 @@ window.UNITS.a1={
       {
        "t": "$-\\tfrac{22}{7}$",
        "fb": "This is a fraction of integers.",
-       "ok": false
+       "ok": false,
+       "y": "Confused this fraction with $\\pi$, which it only approximates."
       },
       {
        "t": "$\\sqrt{16}$",
        "fb": "This is $4$, a natural number.",
-       "ok": false
+       "ok": false,
+       "y": "Saw a root sign and did not work it out."
       }
      ],
      "sol": [
       {
-       "w": "$\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt3$",
-       "r": "Look for a perfect square factor. A root is left, so $\\sqrt{12}$ is irrational."
+       "p": "\"Irrational\" means that it cannot be written as a fraction of integers. Simplify each number before judging it."
       },
       {
-       "w": "A rational number can be written as $\\tfrac{p}{q}$ with integers $p$ and $q$",
-       "r": "Use this definition to test the other options. Each of them can be written this way."
+       "w": "$\\sqrt{12} = \\sqrt{4 \\times 3} = 2\\sqrt3$",
+       "r": "Look for a perfect square factor. A root is left over.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt{12} = \\sqrt4 \\cdot \\sqrt3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "w": "Each of the other three is a fraction of integers",
+       "r": "$\\sqrt{16} = \\tfrac41$, $0.\\overline{27} = \\tfrac{3}{11}$, and $-\\tfrac{22}{7}$ is already one.",
+       "rules": [
+        [
+         "Rational number",
+         "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+         "each has integers on top and bottom"
+        ]
+       ],
+       "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+      },
+      {
+       "k": "As a decimal, $\\sqrt{12} = 3.4641\\ldots$ never settles into a repeating block."
       }
      ],
      "marks": 1
@@ -8322,7 +8347,8 @@ window.UNITS.a1={
       {
        "t": "Every real number is rational",
        "fb": "$\\pi$ and $\\sqrt2$ are real and irrational.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot the irrational numbers, which are real too."
       },
       {
        "t": "Every integer is a rational number",
@@ -8332,26 +8358,50 @@ window.UNITS.a1={
       {
        "t": "Every rational number is an integer",
        "fb": "$\\tfrac12$ is rational but not an integer.",
-       "ok": false
+       "ok": false,
+       "y": "Turned the statement round, although fractions such as $\\tfrac12$ are not integers."
       },
       {
        "t": "Some numbers are both rational and irrational",
        "fb": "Irrational means \"not rational\", so no number is both.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that \"irrational\" is defined as \"not rational\"."
       }
      ],
      "sol": [
+      {
+       "p": "The number sets sit inside one another. Picture which set is inside which, then test each statement."
+      },
       {
        "f": "[[geo auto 320 180 | poly 0,0 14,0 14,7 0,7 | part 1,1 9,1 9,6 1,6 | poly 2,1.7 6,1.7 6,4.4 2,4.4 | name 7,6.5 real | name 5,5.2 rational | name 4,3 integers | name 11.5,3.4 irrational]]",
        "c": "Every integer is inside the set of rational numbers."
       },
       {
        "w": "Natural $\\subset$ integer $\\subset$ rational $\\subset$ real",
-       "r": "Each set is inside the next one."
+       "r": "Each set is inside the next one.",
+       "rules": [
+        [
+         "Number sets",
+         "natural $\\subset$ integer $\\subset$ rational $\\subset$ real $\\subset$ complex",
+         "read the chain from the left"
+        ]
+       ],
+       "y": "Each set is built by adding new numbers to the one before it, so nothing is lost on the way."
       },
       {
        "w": "$n = \\dfrac{n}{1}$",
-       "r": "Any integer is a fraction with denominator $1$, so it is rational."
+       "r": "Any integer is a fraction with denominator $1$, so it is rational.",
+       "rules": [
+        [
+         "Rational number",
+         "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+         "$p = n$, $q = 1$"
+        ]
+       ],
+       "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+      },
+      {
+       "k": "A test: the integer $-4$ is $\\tfrac{-4}{1}$, a fraction of integers."
       }
      ],
      "marks": 1
@@ -8365,17 +8415,20 @@ window.UNITS.a1={
       {
        "t": "Irrational numbers",
        "fb": "Irrational numbers are real, and this number is not.",
-       "ok": false
+       "ok": false,
+       "y": "Put a non-real number among the irrational numbers, which are all real."
       },
       {
        "t": "No set, because it does not exist",
        "fb": "It is not a real number, but it is a complex number.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that a number that is not real does not exist."
       },
       {
        "t": "Negative integers",
        "fb": "$(-5)^2 = 25$, so $\\sqrt{-25}$ is not $-5$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved the minus sign outside the root."
       },
       {
        "t": "Imaginary numbers",
@@ -8385,16 +8438,34 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{-25} = \\sqrt{25} \\times \\sqrt{-1}$",
-       "r": "Separate the negative sign."
+       "p": "A root of a negative number cannot be a real number. Write it using $i$."
       },
       {
        "w": "$\\sqrt{-25} = 5i$",
-       "r": "Use $i = \\sqrt{-1}$."
+       "r": "Take the root of $25$, and the minus sign becomes $i$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$k = 25$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "Imaginary",
-       "r": "No real number has the square $-25$, because real squares are never negative."
+       "r": "No real number has the square $-25$.",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "$u$ is any real number, so $u^2$ cannot be $-25$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
+      },
+      {
+       "k": "Squaring gives $(5i)^2 = 25i^2 = -25$."
       }
      ],
      "marks": 1
@@ -8408,7 +8479,8 @@ window.UNITS.a1={
       {
        "t": "It can be either one",
        "fb": "This is true for two irrational numbers, such as $\\sqrt2 \\cdot \\sqrt2 = 2$.",
-       "ok": false
+       "ok": false,
+       "y": "Used a fact about two irrational numbers, but $a$ is rational."
       },
       {
        "t": "It is always irrational",
@@ -8418,18 +8490,23 @@ window.UNITS.a1={
       {
        "t": "It is always rational",
        "fb": "Try $2 \\cdot \\sqrt3 = 2\\sqrt3$.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a rational factor to make the product rational."
       },
       {
        "t": "It is imaginary",
        "fb": "Both numbers are real, so their product is real.",
-       "ok": false
+       "ok": false,
+       "y": "Gave a real product an imaginary value."
       }
      ],
      "sol": [
       {
+       "p": "\"Always\" is tested by asking what would happen if it failed. Suppose the product is rational."
+      },
+      {
        "w": "Suppose $ab = r$, where $r$ is rational",
-       "r": "Test what would follow if the product were rational."
+       "r": "Name the product $r$."
       },
       {
        "w": "$b = \\dfrac{r}{a}$",
@@ -8437,7 +8514,18 @@ window.UNITS.a1={
       },
       {
        "w": "$b$ would be rational",
-       "r": "A rational number divided by a rational number is rational. But $b$ is irrational, so $ab$ must be irrational."
+       "r": "A rational number divided by a rational number is rational. But $b$ is irrational, so this is impossible.",
+       "rules": [
+        [
+         "Rational number",
+         "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+         "a quotient of two fractions of integers is again one"
+        ]
+       ],
+       "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+      },
+      {
+       "k": "For example $3 \\cdot \\sqrt2$ is irrational, and so is $\\tfrac12 \\cdot \\pi$."
       }
      ],
      "marks": 1
@@ -8455,18 +8543,32 @@ window.UNITS.a1={
        "text": "Which are integers?",
        "sol": [
         {
+         "p": "Some numbers are written in a disguise. Simplify each one, then ask if it is a whole number or its negative."
+        },
+        {
          "w": "$\\sqrt{49} = 7$",
          "r": "Simplify each number before you classify it.",
          "m": "M1"
         },
         {
          "w": "$-3$, $0$ and $\\sqrt{49}$",
-         "r": "Integers are the whole numbers and their negatives. $\\tfrac58$ is between $0$ and $1$.",
-         "m": "A1"
+         "r": "Integers are the whole numbers and their negatives.",
+         "m": "A1",
+         "rules": [
+          [
+           "Number sets",
+           "natural $\\subset$ integer $\\subset$ rational $\\subset$ real $\\subset$ complex",
+           "the integers come after the natural numbers"
+          ]
+         ],
+         "y": "Each set is built by adding new numbers to the one before it, so nothing is lost on the way."
         },
         {
          "f": "[[nl -4 8 1 | {-3} U {0} U {0.625} U {2.646} U {7}]]",
          "c": "The real numbers in the list, from −3 to √49 = 7. The number 2i is not on the line."
+        },
+        {
+         "k": "The others fail: $\\tfrac58$ is between $0$ and $1$, $\\sqrt7$ is between $2$ and $3$, and $2i$ is not real."
         }
        ],
        "ans": "$-3$, $0$, $\\sqrt{49}$"
@@ -8477,9 +8579,23 @@ window.UNITS.a1={
        "text": "Which are real but not rational?",
        "sol": [
         {
+         "p": "Look for a real number that no fraction can equal. A root of a number that is not a perfect square is one."
+        },
+        {
          "w": "$\\sqrt7$",
-         "r": "$7$ is not a perfect square, so $\\sqrt7$ cannot be written as a fraction of integers.",
-         "m": "A1"
+         "r": "$7$ is not a perfect square, so $\\sqrt7$ is not a fraction of integers.",
+         "m": "A1",
+         "rules": [
+          [
+           "Irrational number",
+           "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+           "$\\sqrt7 = 2.6457\\ldots$"
+          ]
+         ],
+         "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+        },
+        {
+         "k": "Its square is $7$, which lies between $4$ and $9$, so it is not a whole number."
         }
        ],
        "ans": "$\\sqrt7$"
@@ -8490,9 +8606,23 @@ window.UNITS.a1={
        "text": "Which are not real?",
        "sol": [
         {
+         "p": "A number is not real when its square is negative. Only one number in the list involves $i$."
+        },
+        {
          "w": "$2i$",
-         "r": "$(2i)^2 = 4i^2 = -4$. No real number has a negative square.",
-         "m": "A1"
+         "r": "No real number has a negative square, and $(2i)^2 = -4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$, so $(2i)^2 = 4(-1)$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+        },
+        {
+         "k": "Every other number in the list has a place on the number line."
         }
        ],
        "ans": "$2i$"
@@ -8513,14 +8643,36 @@ window.UNITS.a1={
        "text": "$-\\sqrt{36}$",
        "sol": [
         {
+         "p": "Work out the value first. The sets depend on the number, not on the way it is written."
+        },
+        {
          "w": "$-\\sqrt{36} = -6$",
-         "r": "Find the root first, then apply the negative sign.",
-         "m": "M1"
+         "r": "Find the root first, then apply the minus sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$\\sqrt{36} = 6$ because $6^2 = 36$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "Integer, rational, real",
-         "r": "$-6 = \\tfrac{-6}{1}$ is rational. It is negative, so it is not natural or whole.",
-         "m": "A1"
+         "r": "It is negative, so it is not natural or whole.",
+         "m": "A1",
+         "rules": [
+          [
+           "Number sets",
+           "natural $\\subset$ integer $\\subset$ rational $\\subset$ real $\\subset$ complex",
+           "$-6$ is first reached at the integers"
+          ]
+         ],
+         "y": "Each set is built by adding new numbers to the one before it, so nothing is lost on the way."
+        },
+        {
+         "k": "As a fraction it is $\\tfrac{-6}{1}$, and it sits left of $0$ on the number line."
         }
        ],
        "ans": "Integer, rational, real"
@@ -8531,14 +8683,36 @@ window.UNITS.a1={
        "text": "$(\\sqrt5)(\\sqrt{20})$",
        "sol": [
         {
-         "w": "$(\\sqrt5)(\\sqrt{20}) = \\sqrt{5 \\times 20} = \\sqrt{100} = 10$",
-         "r": "Use $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$.",
-         "m": "M1"
+         "p": "Two irrational-looking roots can multiply to something simple. Multiply before you classify."
+        },
+        {
+         "w": "$(\\sqrt5)(\\sqrt{20}) = \\sqrt{100} = 10$",
+         "r": "Put both numbers under one root.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "read from right to left, with $5$ and $20$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "Natural, whole, integer, rational, real",
-         "r": "$10$ is a counting number, so it is in every one of these sets.",
-         "m": "A1"
+         "r": "$10$ is a counting number.",
+         "m": "A1",
+         "rules": [
+          [
+           "Number sets",
+           "natural $\\subset$ integer $\\subset$ rational $\\subset$ real $\\subset$ complex",
+           "a natural number is in every later set"
+          ]
+         ],
+         "y": "Each set is built by adding new numbers to the one before it, so nothing is lost on the way."
+        },
+        {
+         "k": "Since $\\sqrt{20} = 2\\sqrt5$, the product is $2 \\times 5 = 10$."
         }
        ],
        "ans": "Natural, whole, integer, rational, real"
@@ -8549,14 +8723,33 @@ window.UNITS.a1={
        "text": "$(3i)^2$",
        "sol": [
         {
-         "w": "$(3i)^2 = 3^2 \\times i^2 = 9(-1) = -9$",
-         "r": "Square both factors and use $i^2 = -1$.",
-         "m": "M1"
+         "p": "Squaring acts on the $3$ and on the $i$. The result may belong to different sets from $3i$ itself."
+        },
+        {
+         "w": "$(3i)^2 = 3^2 \\times i^2 = -9$",
+         "r": "Square both factors.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$(3i)^2$ with the two factors $3$ and $i$"
+          ],
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\nThe number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "Integer, rational, real",
-         "r": "$-9$ is a negative whole number. It is not imaginary, even though $3i$ is.",
+         "r": "$-9$ is a negative whole number, so it is not imaginary.",
          "m": "A1"
+        },
+        {
+         "k": "Also $3i \\times 3i = 9i^2 = -9$."
         }
        ],
        "ans": "Integer, rational, real"
@@ -8577,14 +8770,28 @@ window.UNITS.a1={
        "text": "The sum of two irrational numbers is always irrational.",
        "sol": [
         {
+         "p": "\"Always\" can be broken by one example. Look for two irrational numbers that cancel each other."
+        },
+        {
          "w": "Take $\\sqrt2$ and $-\\sqrt2$, which are both irrational",
-         "r": "One counterexample is enough to show that \"always\" is false.",
+         "r": "One counterexample is enough.",
          "m": "M1"
         },
         {
          "w": "$\\sqrt2 + (-\\sqrt2) = 0$, which is rational, so the statement is false",
          "r": "$0 = \\tfrac01$ is a fraction of integers.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational number",
+           "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+           "$p = 0$, $q = 1$"
+          ]
+         ],
+         "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+        },
+        {
+         "k": "Another pair also works: $(1 + \\sqrt3) + (1 - \\sqrt3) = 2$."
         }
        ],
        "ans": "False"
@@ -8595,6 +8802,9 @@ window.UNITS.a1={
        "text": "If $n$ is a natural number, then $\\sqrt{n}$ is either a natural number or irrational.",
        "sol": [
         {
+         "p": "There are two cases for a natural number: it is a perfect square or it is not. Treat each one."
+        },
+        {
          "w": "If $n$ is a perfect square, then $\\sqrt{n}$ is a natural number",
          "r": "For example, $\\sqrt9 = 3$.",
          "m": "R1"
@@ -8602,7 +8812,18 @@ window.UNITS.a1={
         {
          "w": "If $n$ is not a perfect square, then $\\sqrt{n}$ is irrational, so the statement is true",
          "r": "Suppose $\\sqrt{n} = \\tfrac{p}{q}$ in lowest terms with $q > 1$. Then $n = \\tfrac{p^2}{q^2}$ is also in lowest terms, so it is not a whole number.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational number",
+           "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+           "this shows that no fraction can be $\\sqrt{n}$"
+          ]
+         ],
+         "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+        },
+        {
+         "k": "The first few roots fit: $\\sqrt1 = 1$, $\\sqrt2$ and $\\sqrt3$ are irrational, $\\sqrt4 = 2$."
         }
        ],
        "ans": "True"
@@ -8613,24 +8834,46 @@ window.UNITS.a1={
        "text": "Show that $0.\\overline{36}$ is rational.",
        "sol": [
         {
+         "p": "A repeating decimal has an endless tail. Shift it by one whole block, so that two tails match and can be subtracted."
+        },
+        {
          "w": "Let $x = 0.363636\\ldots$",
          "r": "Name the number. The repeating block has $2$ digits.",
          "m": ""
         },
         {
          "w": "$100x = 36.363636\\ldots$",
-         "r": "Multiply by $10^2 = 100$ to move one block past the decimal point.",
-         "m": "M1"
+         "r": "Multiply by $100$ to move one block past the decimal point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Repeating decimal",
+           "if a block of $n$ digits repeats, $10^n x - x$ is a whole number",
+           "$n = 2$"
+          ]
+         ],
+         "y": "Moving one full block lines up the endless tails, so subtracting removes them."
         },
         {
          "w": "$100x - x = 36$, so $99x = 36$",
-         "r": "Subtract. The repeating parts are equal, so they cancel.",
+         "r": "Subtract. The repeating parts cancel.",
          "m": "A1"
         },
         {
          "w": "$x = \\dfrac{36}{99} = \\dfrac{4}{11}$",
-         "r": "Divide by $99$ and simplify. It is a fraction of integers, so it is rational.",
-         "m": "A1"
+         "r": "Divide by $99$ and simplify. It is a fraction of integers.",
+         "m": "A1",
+         "rules": [
+          [
+           "Rational number",
+           "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+           "$p = 4$, $q = 11$"
+          ]
+         ],
+         "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+        },
+        {
+         "k": "Dividing, $4 \\div 11 = 0.363636\\ldots$, the number we started with."
         }
        ],
        "ans": "$0.\\overline{36} = \\tfrac{4}{11}$"
@@ -8663,7 +8906,8 @@ window.UNITS.a1={
       {
        "t": "$4$",
        "fb": "Keep the sign: $7 - 4i = 7 + (-4)i$.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the minus sign that belongs to the term."
       },
       {
        "t": "$-4$",
@@ -8673,26 +8917,42 @@ window.UNITS.a1={
       {
        "t": "$-4i$",
        "fb": "The imaginary part does not include $i$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the $i$ as part of the answer."
       },
       {
        "t": "$7$",
        "fb": "This is the real part.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the real part."
       }
      ],
      "sol": [
+      {
+       "p": "A complex number has a real part and an imaginary part. The imaginary part is the number in front of $i$."
+      },
       {
        "f": "[[plot -2 9 -6 3 | grid | arr 0,0 7,-4 | pt 7,-4 e 7 − 4i | xl real part | yl imaginary part]]",
        "c": "The real part is read along the horizontal axis and the imaginary part along the vertical axis."
       },
       {
-       "w": "$z = a + bi$, where $a$ is the real part and $b$ is the imaginary part",
-       "r": "Write the standard form."
+       "w": "$7 - 4i = 7 + (-4)i$",
+       "r": "Write the subtraction as adding a negative."
       },
       {
-       "w": "$7 - 4i = 7 + (-4)i$, so $b = -4$",
-       "r": "Match the parts. The imaginary part is the real number $-4$, without $i$."
+       "w": "The imaginary part is $-4$",
+       "r": "It is the real number that multiplies $i$, without the $i$.",
+       "rules": [
+        [
+         "Adding complex numbers",
+         "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+         "the real part is $7$ and the imaginary part is $-4$"
+        ]
+       ],
+       "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
+      },
+      {
+       "k": "On the diagram the point is $4$ units below the horizontal axis."
       }
      ],
      "marks": 1
@@ -8706,12 +8966,14 @@ window.UNITS.a1={
       {
        "t": "$9 + 4i$",
        "fb": "Squaring a sum also gives a middle term, $12i$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared each term and left out the middle ones."
       },
       {
        "t": "$13 + 12i$",
        "fb": "$4i^2$ is $-4$, not $+4$.",
-       "ok": false
+       "ok": false,
+       "y": "Added $4$ instead of taking it away."
       },
       {
        "t": "$5 + 12i$",
@@ -8721,21 +8983,44 @@ window.UNITS.a1={
       {
        "t": "$5$",
        "fb": "The two middle terms are equal, so they add to $12i$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that the two middle terms cancel."
       }
      ],
      "sol": [
       {
+       "p": "Multiply the two brackets term by term, then use what $i^2$ equals."
+      },
+      {
        "w": "$(3 + 2i)(3 + 2i) = 9 + 6i + 6i + 4i^2$",
-       "r": "Multiply each term by each term."
+       "r": "Multiply each term by each term.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "four products in all"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$= 9 + 12i + 4(-1)$",
-       "r": "Combine $6i + 6i$, and replace $i^2$ with $-1$."
+       "r": "Combine $6i + 6i$, and replace $i^2$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$= 5 + 12i$",
        "r": "Combine the real parts."
+      },
+      {
+       "k": "The modulus of a square is the modulus squared, and $|5 + 12i| = 13 = (\\sqrt{13})^2$."
       }
      ],
      "marks": 1
@@ -8749,12 +9034,14 @@ window.UNITS.a1={
       {
        "t": "$i$",
        "fb": "This is $i^{21}$ or $i^{25}$.",
-       "ok": false
+       "ok": false,
+       "y": "Used a remainder of $1$ instead of $3$."
       },
       {
        "t": "$1$",
        "fb": "This is $i^{24}$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated $23$ as a multiple of $4$."
       },
       {
        "t": "$-i$",
@@ -8764,25 +9051,48 @@ window.UNITS.a1={
       {
        "t": "$-1$",
        "fb": "This is $i^{22}$.",
-       "ok": false
+       "ok": false,
+       "y": "Used a remainder of $2$."
       }
      ],
      "sol": [
+      {
+       "p": "Powers of $i$ go round in a cycle of four. Only the remainder after dividing by $4$ matters."
+      },
       {
        "f": "[[plot -2 2 -2 2 | grid | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | xl real part | yl imaginary part]]",
        "c": "Each power of i moves one quarter turn: i, −1, −i, 1, and then it repeats."
       },
       {
        "w": "$i^1 = i$, $\\; i^2 = -1$, $\\; i^3 = -i$, $\\; i^4 = 1$",
-       "r": "The powers of $i$ repeat every $4$."
+       "r": "The powers repeat every $4$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$, then multiply by $i$ each time"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$23 = 4 \\times 5 + 3$",
        "r": "Divide the exponent by $4$. The remainder is $3$."
       },
       {
-       "w": "$i^{23} = (i^4)^5 \\times i^3 = 1^5 \\times (-i) = -i$",
-       "r": "Only the remainder matters."
+       "w": "$i^{23} = (i^4)^5 \\times i^3 = -i$",
+       "r": "Each full cycle is $1$.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(i^4)^5 = i^{20}$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "One more factor of $i$ gives $i^{24} = 1$, and $-i \\times i = -i^2 = 1$."
       }
      ],
      "marks": 1
@@ -8796,17 +9106,20 @@ window.UNITS.a1={
       {
        "t": "There is not enough information",
        "fb": "One complex equation gives two real equations.",
-       "ok": false
+       "ok": false,
+       "y": "Did not see that one complex equation is two real ones."
       },
       {
        "t": "$a = 3$, $b = 5$",
        "fb": "$b - 1 = 6$ gives $b = 7$.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted $1$ again instead of adding it."
       },
       {
        "t": "$a = 7$, $b = 5$",
        "fb": "Undo the $+2$ by subtracting and the $-1$ by adding.",
-       "ok": false
+       "ok": false,
+       "y": "Matched the parts the wrong way round, adding instead of subtracting."
       },
       {
        "t": "$a = 3$, $b = 7$",
@@ -8816,12 +9129,26 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Two complex numbers are equal only if both parts match. That gives one equation for each unknown."
+      },
+      {
        "w": "$a + 2 = 5$, so $a = 3$",
-       "r": "Two complex numbers are equal only if their real parts are equal."
+       "r": "Set the real parts equal.",
+       "rules": [
+        [
+         "Equal complex numbers",
+         "$a + bi = c + di$ only when $a = c$ and $b = d$",
+         "the real parts are $a + 2$ and $5$"
+        ]
+       ],
+       "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
       },
       {
        "w": "$b - 1 = 6$, so $b = 7$",
-       "r": "Their imaginary parts must be equal too."
+       "r": "Set the imaginary parts equal."
+      },
+      {
+       "k": "Putting them back, $(3 + 2) + (7 - 1)i = 5 + 6i$."
       }
      ],
      "marks": 1
@@ -8839,13 +9166,27 @@ window.UNITS.a1={
        "text": "$z + w$",
        "sol": [
         {
+         "p": "Real parts go with real parts and imaginary parts with imaginary parts, like collecting like terms."
+        },
+        {
          "w": "$(4 - 1) + (-3 + 5)i = 3 + 2i$",
-         "r": "Add the real parts, then add the imaginary parts.",
-         "m": "A1"
+         "r": "Add the real parts, then the imaginary parts.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding complex numbers",
+           "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+           "the parts are $4$, $-3$ and $-1$, $5$"
+          ]
+         ],
+         "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
         },
         {
          "f": "[[plot -3 6 -5 7 | grid | arr 0,0 4,-3 | arr 0,0 -1,5 | arr 0,0 3,2 | guide 4,-3 3,2 | guide -1,5 3,2 | pt 4,-3 e z | pt -1,5 n w | pt 3,2 e z + w | xl real part | yl imaginary part]]",
          "c": "Adding works like putting the two arrows end to end."
+        },
+        {
+         "k": "Taking $w$ away again gives $(3 + 1) + (2 - 5)i = 4 - 3i$, which is $z$."
         }
        ],
        "ans": "$3 + 2i$"
@@ -8856,14 +9197,36 @@ window.UNITS.a1={
        "text": "$2z - w$",
        "sol": [
         {
+         "p": "Double $z$ first. The minus sign then reaches both parts of $w$."
+        },
+        {
          "w": "$2(4 - 3i) - (-1 + 5i) = 8 - 6i + 1 - 5i$",
-         "r": "Substitute $z$ and $w$, then multiply by $2$ and subtract **both** parts of $w$.",
-         "m": "M1"
+         "r": "Substitute, multiply by $2$ and subtract **both** parts of $w$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$2$ and $-1$ each multiply both terms"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= 9 - 11i$",
          "r": "Combine the real parts and the imaginary parts.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Adding complex numbers",
+           "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+           "$8 + 1$ and $-6 - 5$"
+          ]
+         ],
+         "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
+        },
+        {
+         "k": "Adding $w$ back gives $8 - 6i$, which is $2z$."
         }
        ],
        "ans": "$9 - 11i$"
@@ -8874,19 +9237,41 @@ window.UNITS.a1={
        "text": "$zw$",
        "sol": [
         {
+         "p": "A product of complex numbers expands like two brackets. Then $i^2$ turns the last term into a real number."
+        },
+        {
          "w": "$(4 - 3i)(-1 + 5i) = -4 + 20i + 3i - 15i^2$",
          "r": "Multiply each term by each term.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products in all"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= -4 + 23i - 15(-1)$",
-         "r": "Combine $20i + 3i$, and replace $i^2$ with $-1$.",
-         "m": ""
+         "r": "Combine $20i + 3i$, and replace $i^2$.",
+         "m": "",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$= 11 + 23i$",
          "r": "Combine $-4 + 15$.",
          "m": "A1"
+        },
+        {
+         "k": "The moduli multiply too: $25$ times $26$ is $650$, which equals $11^2 + 23^2$."
         }
        ],
        "ans": "$11 + 23i$"
@@ -8907,45 +9292,89 @@ window.UNITS.a1={
        "text": "Expand $(2 - i)^3$.",
        "sol": [
         {
+         "p": "A cube is a square times one more factor. Do it in two steps, or use the binomial pattern."
+        },
+        {
          "h": "Method 1: Multiply in two steps"
         },
         {
-         "w": "$(2 - i)^2 = 4 - 2i - 2i + i^2 = 4 - 4i - 1 = 3 - 4i$",
-         "r": "Square first, using $i^2 = -1$.",
-         "m": "A1"
+         "w": "$(2 - i)^2 = 4 - 4i + i^2 = 3 - 4i$",
+         "r": "Square first.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 2$, $b = i$, with the minus sign"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$(3 - 4i)(2 - i) = 6 - 3i - 8i + 4i^2$",
          "r": "Multiply the square by the third factor.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products in all"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
-         "w": "$= 6 - 11i - 4 = 2 - 11i$",
+         "w": "$= 2 - 11i$",
          "r": "Replace $4i^2$ with $-4$ and combine.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
-         "h": "Method 2: Binomial expansion"
+         "h": "Method 2: Binomial pattern"
         },
         {
-         "w": "$(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$ with $a = 2$ and $b = -i$",
-         "r": "Use the coefficients $1, 3, 3, 1$.",
-         "m": "M1"
-        },
-        {
-         "w": "$= 8 + 3(4)(-i) + 3(2)(-i)^2 + (-i)^3$",
-         "r": "Substitute into each term.",
-         "m": ""
+         "w": "$(2 - i)^3 = 2^3 - 3(2^2)i + 3(2)i^2 - i^3$",
+         "r": "Use the coefficients $1, 3, 3, 1$ with alternating signs.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cube of a binomial",
+           "$(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$",
+           "$a = 2$, $b = i$, with the minus sign"
+          ]
+         ],
+         "y": "Multiply $(a \\pm b)^2$ by $(a \\pm b)$ once more. Each middle term then appears three times."
         },
         {
          "w": "$= 8 - 12i - 6 + i$",
-         "r": "Use $(-i)^2 = i^2 = -1$ and $(-i)^3 = -i^3 = i$.",
-         "m": "A1"
+         "r": "Use $i^2 = -1$ and $-i^3 = i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$ and $i^3 = -i$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$= 2 - 11i$",
          "r": "Combine like parts.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Cubing also cubes the modulus, so $2^2 + 11^2$ should be $5^3$, and both are $125$."
         }
        ],
        "ans": "$2 - 11i$"
@@ -8956,12 +9385,23 @@ window.UNITS.a1={
        "text": "Simplify $i^{10} + i^{11} + i^{12} + i^{13}$.",
        "sol": [
         {
+         "p": "Four powers in a row go once round the cycle. Reduce each one, or take out the smallest power."
+        },
+        {
          "h": "Method 1: Use the cycle of powers"
         },
         {
-         "w": "$i^{10} = i^2 = -1$, $\\; i^{11} = i^3 = -i$, $\\; i^{12} = i^4 = 1$, $\\; i^{13} = i^1 = i$",
+         "w": "$i^{10} = -1$, $\\; i^{11} = -i$, $\\; i^{12} = 1$, $\\; i^{13} = i$",
          "r": "Divide each exponent by $4$ and use the remainder.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$, $i^3 = -i$, $i^4 = 1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$-1 - i + 1 + i = 0$",
@@ -8974,12 +9414,26 @@ window.UNITS.a1={
         {
          "w": "$i^{10}(1 + i + i^2 + i^3)$",
          "r": "Take out the common factor $i^{10}$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$i^{13} = i^{10} \\cdot i^3$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$= i^{10}(1 + i - 1 - i) = i^{10} \\times 0 = 0$",
-         "r": "Any four powers of $i$ in a row add to $0$.",
+         "r": "The four terms in the bracket cancel in pairs.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Any four powers in a row are the same four numbers, $i$, $-1$, $-i$ and $1$, which cancel."
         }
        ],
        "ans": "$0$"
@@ -9000,24 +9454,54 @@ window.UNITS.a1={
        "text": "Find $a$ and $b$ if $(a + 3i)(2 - i) = 13 + bi$.",
        "sol": [
         {
+         "p": "Expand the left side, then match it with the right side part by part."
+        },
+        {
          "w": "$(a + 3i)(2 - i) = 2a - ai + 6i - 3i^2$",
          "r": "Expand the left side.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products in all"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= (2a + 3) + (6 - a)i$",
-         "r": "Use $-3i^2 = 3$, then group the real and imaginary parts.",
-         "m": ""
+         "r": "Use $-3i^2 = 3$, then group the parts.",
+         "m": "",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
-         "w": "$2a + 3 = 13$, so $2a = 10$ and $a = 5$",
+         "w": "$2a + 3 = 13$, so $a = 5$",
          "r": "Set the real parts equal.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equal complex numbers",
+           "$a + bi = c + di$ only when $a = c$ and $b = d$",
+           "the right side is $13 + bi$"
+          ]
+         ],
+         "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
         },
         {
-         "w": "$b = 6 - a = 6 - 5 = 1$",
+         "w": "$b = 6 - a = 1$",
          "r": "Set the imaginary parts equal.",
          "m": "A1"
+        },
+        {
+         "k": "With these values, $(5 + 3i)(2 - i) = 10 - 5i + 6i + 3 = 13 + i$."
         }
        ],
        "ans": "$a = 5$, $b = 1$"
@@ -9028,14 +9512,33 @@ window.UNITS.a1={
        "text": "Find both square roots of $-5 + 12i$ by solving $(a + bi)^2 = -5 + 12i$.",
        "sol": [
         {
-         "w": "$(a + bi)^2 = a^2 + 2abi + b^2i^2 = (a^2 - b^2) + 2abi$",
+         "p": "A square root of $-5 + 12i$ is a number whose square is that. Expand the square and match both parts."
+        },
+        {
+         "w": "$(a + bi)^2 = (a^2 - b^2) + 2abi$",
          "r": "Expand the square and group the parts.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a$ with $bi$, and $(bi)^2 = -b^2$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$a^2 - b^2 = -5$ and $2ab = 12$",
-         "r": "Compare the real parts and the imaginary parts with $-5 + 12i$.",
-         "m": "M1"
+         "r": "Compare the real parts and the imaginary parts.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equal complex numbers",
+           "$a + bi = c + di$ only when $a = c$ and $b = d$",
+           "the real part is $-5$ and the imaginary part is $12$"
+          ]
+         ],
+         "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
         },
         {
          "w": "$b = \\dfrac{6}{a}$, so $a^2 - \\dfrac{36}{a^2} = -5$",
@@ -9049,8 +9552,16 @@ window.UNITS.a1={
         },
         {
          "w": "$(a^2 + 9)(a^2 - 4) = 0$",
-         "r": "Factor as a quadratic in $a^2$: $9 \\times (-4) = -36$ and $9 + (-4) = 5$.",
-         "m": "A1"
+         "r": "The numbers $9$ and $-4$ have product $-36$ and sum $5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "the variable is $a^2$, with $p = 9$, $q = -4$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$a^2 = 4$, so $a = \\pm 2$",
@@ -9063,7 +9574,7 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "n": "Check: $(2 + 3i)^2 = 4 + 12i + 9i^2 = -5 + 12i$."
+         "k": "Squaring, $(2 + 3i)^2 = 4 + 12i - 9 = -5 + 12i$."
         }
        ],
        "ans": "$2 + 3i$ and $-2 - 3i$"
@@ -9101,31 +9612,44 @@ window.UNITS.a1={
       {
        "t": "$8 - 3i$",
        "fb": "The parts do not swap places.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the two parts."
       },
       {
        "t": "$3 + 8i$",
        "fb": "This changes the wrong part.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the real part instead of the imaginary part."
       },
       {
        "t": "$3 - 8i$",
        "fb": "The real part keeps its sign.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the real part as well."
       }
      ],
      "sol": [
+      {
+       "p": "The conjugate is the mirror partner of a complex number. Exactly one sign changes."
+      },
       {
        "f": "[[plot -6 3 -10 10 | grid | arr 0,0 -3,8 | arr 0,0 -3,-8 | pt -3,8 w −3 + 8i | pt -3,-8 w −3 − 8i | xl real part | yl imaginary part]]",
        "c": "The conjugate is the reflection in the real axis."
       },
       {
-       "w": "$z = a + bi$ has conjugate $\\overline{z} = a - bi$",
-       "r": "Write the definition."
+       "w": "$-3 + 8i$ becomes $-3 - 8i$",
+       "r": "Change the sign of the imaginary part only.",
+       "rules": [
+        [
+         "Complex conjugate",
+         "the conjugate of $a + bi$ is $a - bi$",
+         "$a = -3$, $b = 8$"
+        ]
+       ],
+       "y": "The pair are mirror images in the real axis, so only the imaginary part changes sign."
       },
       {
-       "w": "$-3 + 8i$ becomes $-3 - 8i$",
-       "r": "Change the sign of the imaginary part only. The real part stays $-3$."
+       "k": "The product of the pair is real: $(-3)^2 + 8^2 = 73$."
       }
      ],
      "marks": 1
@@ -9139,12 +9663,14 @@ window.UNITS.a1={
       {
        "t": "$17$",
        "fb": "Adding the parts is not the same as using the Pythagorean theorem.",
-       "ok": false
+       "ok": false,
+       "y": "Added the lengths of the two legs."
       },
       {
        "t": "$-7$",
        "fb": "The modulus is a distance from $0$, so it is not negative.",
-       "ok": false
+       "ok": false,
+       "y": "Allowed a distance to be negative."
       },
       {
        "t": "$13$",
@@ -9154,25 +9680,36 @@ window.UNITS.a1={
       {
        "t": "$\\sqrt{-119}$",
        "fb": "Square the number $-12$, not $-12i$. The parts are added.",
-       "ok": false
+       "ok": false,
+       "y": "Squared $-12i$ instead of $-12$."
       }
      ],
      "sol": [
+      {
+       "p": "The modulus is the distance from $0$. The two parts are the legs of a right triangle."
+      },
       {
        "f": "[[plot -2 8 -14 2 | grid | seg 0,0 5,-12 cc | guide 0,0 5,0 | guide 5,0 5,-12 | tag 2.5,0 n 5 | tag 5,-6 e 12 | pt 5,-12 w 5 − 12i | xl real part | yl imaginary part]]",
        "c": "The modulus is the distance from 0, the hypotenuse of a triangle with legs 5 and 12."
       },
       {
-       "w": "$|a + bi| = \\sqrt{a^2 + b^2}$",
-       "r": "Write the formula. It comes from the Pythagorean theorem."
-      },
-      {
-       "w": "$|5 - 12i| = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144}$",
-       "r": "Substitute $a = 5$ and $b = -12$."
+       "w": "$|5 - 12i| = \\sqrt{5^2 + (-12)^2}$",
+       "r": "Square each part, without the $i$.",
+       "rules": [
+        [
+         "Modulus",
+         "$|a + bi| = \\sqrt{a^2 + b^2}$",
+         "the parts are $5$ and $-12$"
+        ]
+       ],
+       "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
       },
       {
        "w": "$= \\sqrt{169} = 13$",
        "r": "Add, then take the root."
+      },
+      {
+       "k": "A distance must be at least as long as each leg and no longer than $5 + 12 = 17$."
       }
      ],
      "marks": 1
@@ -9186,12 +9723,14 @@ window.UNITS.a1={
       {
        "t": "$4 - i$",
        "fb": "This is the conjugate of the numerator, so $i$ stays in the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Used the conjugate of the top instead of the bottom."
       },
       {
        "t": "$2 - 3i$",
        "fb": "$(2 - 3i)^2$ still contains $i$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by the denominator itself."
       },
       {
        "t": "$2 + 3i$",
@@ -9201,17 +9740,40 @@ window.UNITS.a1={
       {
        "t": "$3i$",
        "fb": "This leaves $i$ in the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Cancelled only the imaginary term."
       }
      ],
      "sol": [
       {
-       "w": "The conjugate of $2 - 3i$ is $2 + 3i$",
-       "r": "Multiplying by the conjugate removes $i$ from the denominator."
+       "p": "Division is finished when $i$ is gone from the bottom. Look at the denominator, not the numerator."
       },
       {
-       "w": "$(2 - 3i)(2 + 3i) = 4 - 9i^2 = 4 + 9 = 13$",
-       "r": "The new denominator is a real number."
+       "w": "$(2 - 3i)(2 + 3i) = 4 - 9i^2 = 13$",
+       "r": "Multiply the denominator by its conjugate.",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = 2$, $b = -3$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "Multiply the top and bottom by $2 + 3i$",
+       "r": "The new denominator is the real number $13$.",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "the same factor goes on top and bottom"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+      },
+      {
+       "k": "The other choices leave an $i$ below: $(2 - 3i)^2 = -5 - 12i$."
       }
      ],
      "marks": 1
@@ -9230,31 +9792,48 @@ window.UNITS.a1={
       {
        "t": "This is impossible",
        "fb": "It is true for every real number.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that every real number works."
       },
       {
        "t": "$z$ is a multiple of $i$",
        "fb": "For those, $\\overline{z} = -z$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the numbers whose conjugate is their opposite."
       },
       {
        "t": "$z$ is $0$",
        "fb": "Any real number works, for example $z = 7$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the one example $0$ for the only one."
       }
      ],
      "sol": [
       {
+       "p": "Write both sides with a real part and an imaginary part, then compare them."
+      },
+      {
        "w": "$a + bi = a - bi$",
-       "r": "Write $z = \\overline{z}$ in terms of $a$ and $b$."
+       "r": "Write $z = a + bi$ with real numbers $a$ and $b$."
       },
       {
        "w": "$2bi = 0$, so $b = 0$",
-       "r": "Subtract $a$ from both sides and add $bi$ to both sides."
+       "r": "Subtract $a$ from both sides and add $bi$ to both sides.",
+       "rules": [
+        [
+         "Equal complex numbers",
+         "$a + bi = c + di$ only when $a = c$ and $b = d$",
+         "the imaginary parts $b$ and $-b$ must match"
+        ]
+       ],
+       "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
       },
       {
-       "w": "$z = a$",
-       "r": "With no imaginary part, $z$ is real."
+       "w": "$z$ is real",
+       "r": "With no imaginary part, only $a$ is left."
+      },
+      {
+       "k": "The number $7$ is its own conjugate, but $7 + i$ is not."
       }
      ],
      "marks": 1
@@ -9272,13 +9851,27 @@ window.UNITS.a1={
        "text": "Write down $\\overline{z}$.",
        "sol": [
         {
+         "p": "\"Write down\" means no working: change the sign of the imaginary part."
+        },
+        {
          "w": "$\\overline{z} = 6 + 2i$",
-         "r": "The conjugate of $a + bi$ is $a - bi$, so change $-2i$ to $+2i$.",
-         "m": "A1"
+         "r": "Change $-2i$ to $+2i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Complex conjugate",
+           "the conjugate of $a + bi$ is $a - bi$",
+           "$a = 6$, $b = -2$"
+          ]
+         ],
+         "y": "The pair are mirror images in the real axis, so only the imaginary part changes sign."
         },
         {
          "f": "[[plot -2 8 -4 4 | grid | arr 0,0 6,-2 | arr 0,0 6,2 | pt 6,-2 s z | pt 6,2 n conjugate of z | xl real part | yl imaginary part]]",
          "c": ""
+        },
+        {
+         "k": "The two add to $12$, a real number."
         }
        ],
        "ans": "$6 + 2i$"
@@ -9289,30 +9882,63 @@ window.UNITS.a1={
        "text": "Find $z\\,\\overline{z}$.",
        "sol": [
         {
+         "p": "A number times its conjugate is a sum times a difference, so the $i$ terms should cancel."
+        },
+        {
          "h": "Method 1: Expand"
         },
         {
          "w": "$(6 - 2i)(6 + 2i) = 36 + 12i - 12i - 4i^2$",
          "r": "Multiply each term by each term.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products in all"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= 36 + 4 = 40$",
-         "r": "The $i$-terms cancel, and $-4i^2 = 4$.",
-         "m": "A1"
+         "r": "The $i$ terms cancel, and $-4i^2 = 4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
-         "h": "Method 2: Use the formula"
+         "h": "Method 2: Use the conjugate rule"
         },
         {
-         "w": "$z\\overline{z} = a^2 + b^2 = 6^2 + (-2)^2$",
-         "r": "Use $(a + bi)(a - bi) = a^2 + b^2$.",
-         "m": "M1"
+         "w": "$(6 - 2i)(6 + 2i) = 6^2 + 2^2$",
+         "r": "Square the two parts and add.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conjugate product",
+           "$(a + bi)(a - bi) = a^2 + b^2$",
+           "$a = 6$, $b = 2$"
+          ]
+         ],
+         "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
         },
         {
          "w": "$= 36 + 4 = 40$",
          "r": "Add the squares.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "The result must be real and positive, and it is the square of the distance from $0$."
         }
        ],
        "ans": "$40$"
@@ -9323,14 +9949,36 @@ window.UNITS.a1={
        "text": "Find $|z|$ in simplest form.",
        "sol": [
         {
-         "w": "$|z| = \\sqrt{a^2 + b^2} = \\sqrt{6^2 + (-2)^2} = \\sqrt{40}$",
-         "r": "Substitute $a = 6$ and $b = -2$ into the modulus formula.",
-         "m": "M1"
+         "p": "The modulus needs only the two parts. \"Simplest form\" means take out any square factor."
+        },
+        {
+         "w": "$|z| = \\sqrt{6^2 + (-2)^2} = \\sqrt{40}$",
+         "r": "Square each part and add.",
+         "m": "M1",
+         "rules": [
+          [
+           "Modulus",
+           "$|a + bi| = \\sqrt{a^2 + b^2}$",
+           "the parts are $6$ and $-2$"
+          ]
+         ],
+         "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
         },
         {
          "w": "$= \\sqrt{4 \\times 10} = 2\\sqrt{10}$",
          "r": "Take out the square factor $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$\\sqrt{40} = \\sqrt4 \\cdot \\sqrt{10}$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "Its square is $40$, which matches $z$ times its conjugate from part (b)."
         }
        ],
        "ans": "$2\\sqrt{10}$"
@@ -9351,24 +9999,54 @@ window.UNITS.a1={
        "text": "$\\dfrac{7 + 4i}{1 + 2i}$",
        "sol": [
         {
+         "p": "There is an $i$ in the denominator. The conjugate of the denominator removes it."
+        },
+        {
          "w": "$\\dfrac{7 + 4i}{1 + 2i} \\times \\dfrac{1 - 2i}{1 - 2i}$",
-         "r": "Multiply the top and bottom by the conjugate of the denominator.",
-         "m": "M1"
+         "r": "Multiply the top and bottom by the conjugate.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "the factor is $1 - 2i$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "w": "$= \\dfrac{7 - 14i + 4i - 8i^2}{1 - 4i^2}$",
          "r": "Expand the numerator and the denominator.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Conjugate product",
+           "$(a + bi)(a - bi) = a^2 + b^2$",
+           "the bottom has $a = 1$, $b = 2$"
+          ]
+         ],
+         "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
         },
         {
          "w": "$= \\dfrac{15 - 10i}{5}$",
-         "r": "Use $i^2 = -1$: the top is $7 + 8 - 10i$ and the bottom is $1 + 4$.",
-         "m": "A1"
+         "r": "The top is $7 + 8 - 10i$ and the bottom is $1 + 4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$= 3 - 2i$",
          "r": "Divide both parts by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "Multiplying back, $(3 - 2i)(1 + 2i) = 3 + 6i - 2i + 4 = 7 + 4i$."
         }
        ],
        "ans": "$3 - 2i$"
@@ -9379,19 +10057,49 @@ window.UNITS.a1={
        "text": "$\\dfrac{5}{3 - i} + \\dfrac{i}{2}$",
        "sol": [
         {
+         "p": "Two fractions can be added only when both are simple. Clear the $i$ from the first denominator before adding."
+        },
+        {
          "w": "$\\dfrac{5}{3 - i} \\times \\dfrac{3 + i}{3 + i} = \\dfrac{5(3 + i)}{9 - i^2}$",
-         "r": "Multiply the first fraction by the conjugate of its denominator.",
-         "m": "M1"
+         "r": "Multiply by the conjugate of the denominator.",
+         "m": "M1",
+         "rules": [
+          [
+           "Conjugate product",
+           "$(a + bi)(a - bi) = a^2 + b^2$",
+           "$a = 3$, $b = -1$"
+          ]
+         ],
+         "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
         },
         {
          "w": "$= \\dfrac{5(3 + i)}{10} = \\dfrac{3 + i}{2}$",
-         "r": "Use $9 - i^2 = 10$, then divide the top and bottom by $5$.",
-         "m": "A1"
+         "r": "Use $9 - i^2 = 10$, then divide top and bottom by $5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$\\dfrac{3 + i}{2} + \\dfrac{i}{2} = \\dfrac{3 + 2i}{2} = \\tfrac32 + i$",
-         "r": "Add the fractions over the common denominator $2$.",
-         "m": "A1"
+         "r": "Add over the common denominator $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "$c = 2$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+        },
+        {
+         "k": "Multiplying the first part back, $\\tfrac{3 + i}{2}(3 - i) = \\tfrac{10}{2} = 5$."
         }
        ],
        "ans": "$\\tfrac32 + i$"
@@ -9412,27 +10120,54 @@ window.UNITS.a1={
        "text": "Solve $(1 + i)z = 6 - 2i + z$, giving $z$ in the form $a + bi$.",
        "sol": [
         {
+         "p": "The unknown $z$ is on both sides. Collect every $z$ term on the left, factor it out, then divide."
+        },
+        {
          "w": "$(1 + i)z - z = 6 - 2i$",
-         "r": "Subtract $z$ from both sides, so every term in $z$ is on the left.",
+         "r": "Subtract $z$ from both sides.",
          "m": "M1"
         },
         {
-         "w": "$z(1 + i - 1) = 6 - 2i$, so $iz = 6 - 2i$",
-         "r": "Take out the factor $z$.",
-         "m": "A1"
+         "w": "$iz = 6 - 2i$",
+         "r": "Take out the factor $z$, since $1 + i - 1 = i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "read from right to left"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$z = \\dfrac{6 - 2i}{i} \\times \\dfrac{-i}{-i}$",
          "r": "Divide by $i$, then multiply by the conjugate of $i$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "the factor is $-i$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
-         "w": "$z = \\dfrac{-6i + 2i^2}{-i^2} = \\dfrac{-2 - 6i}{1} = -2 - 6i$",
-         "r": "Expand and use $i^2 = -1$.",
-         "m": "A1"
+         "w": "$z = \\dfrac{-6i + 2i^2}{-i^2} = -2 - 6i$",
+         "r": "Expand, then simplify with $i^2 = -1$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
-         "n": "Check: $(1 + i)(-2 - 6i) = -2 - 6i - 2i - 6i^2 = 4 - 8i$, and $6 - 2i + z = 4 - 8i$."
+         "k": "Both sides of the first equation become $4 - 8i$."
         }
        ],
        "ans": "$z = -2 - 6i$"
@@ -9443,19 +10178,38 @@ window.UNITS.a1={
        "text": "Find $z = a + bi$ if $z + 2\\overline{z} = 9 + 4i$, then find $|z|$.",
        "sol": [
         {
+         "p": "The equation mixes $z$ and its conjugate, so it cannot be solved for $z$ directly. Use two real unknowns."
+        },
+        {
          "w": "$(a + bi) + 2(a - bi) = 9 + 4i$",
-         "r": "Substitute $z = a + bi$ and $\\overline{z} = a - bi$.",
+         "r": "Substitute $z = a + bi$ and its conjugate $a - bi$.",
          "m": "M1"
         },
         {
          "w": "$3a - bi = 9 + 4i$",
          "r": "Combine the real parts and the imaginary parts.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Adding complex numbers",
+           "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+           "real $a + 2a$, imaginary $b - 2b$"
+          ]
+         ],
+         "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
         },
         {
          "w": "$3a = 9$ and $-b = 4$, so $a = 3$ and $b = -4$",
          "r": "Compare the parts.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equal complex numbers",
+           "$a + bi = c + di$ only when $a = c$ and $b = d$",
+           "the right side has parts $9$ and $4$"
+          ]
+         ],
+         "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
         },
         {
          "w": "$z = 3 - 4i$",
@@ -9463,13 +10217,24 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "w": "$|z| = \\sqrt{a^2 + b^2} = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$",
-         "r": "Substitute into the modulus formula.",
-         "m": "A1"
+         "w": "$|z| = \\sqrt{3^2 + (-4)^2} = 5$",
+         "r": "Find the distance from $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Modulus",
+           "$|a + bi| = \\sqrt{a^2 + b^2}$",
+           "the parts are $3$ and $-4$"
+          ]
+         ],
+         "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
         },
         {
          "f": "[[plot -2 5 -5 2 | grid | arr 0,0 3,-4 | pt 3,-4 e 3 − 4i | xl real part | yl imaginary part]]",
          "c": "The distance from 0 is 5."
+        },
+        {
+         "k": "With this $z$ the left side is $3 - 4i + 6 + 8i$, which is $9 + 4i$."
         }
        ],
        "ans": "$z = 3 - 4i$, $|z| = 5$"
@@ -9504,7 +10269,8 @@ window.UNITS.a1={
       {
        "t": "Its constant term is positive",
        "fb": "$x^2 + 7x + 10 = 0$ has a positive constant and real roots.",
-       "ok": false
+       "ok": false,
+       "y": "Used a property of the coefficients that does not decide the type of root."
       },
       {
        "t": "Its discriminant is $-36$",
@@ -9514,30 +10280,54 @@ window.UNITS.a1={
       {
        "t": "It does not factor with integers",
        "fb": "$x^2 + 2x - 5 = 0$ does not either, and its roots are real.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that not factoring means no real roots."
       },
       {
        "t": "Its discriminant is $44$",
        "fb": "$4ac = 40$ is subtracted, not added.",
-       "ok": false
+       "ok": false,
+       "y": "Added $4ac$ instead of taking it away."
       }
      ],
      "sol": [
+      {
+       "p": "Imaginary roots come from the root of a negative number. In the quadratic formula, the discriminant sits under that root."
+      },
       {
        "f": "[[plot -5 3 -2 20 | fn x^2+2x+10 | pt -1,9 s (−1, 9)]]",
        "c": "The graph never meets the x-axis."
       },
       {
-       "w": "$\\Delta = b^2 - 4ac = 2^2 - 4(1)(10)$",
-       "r": "Substitute $a = 1$, $b = 2$ and $c = 10$ into the discriminant."
+       "w": "$\\Delta = 2^2 - 4(1)(10)$",
+       "r": "Put the three coefficients into $b^2 - 4ac$.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 1$, $b = 2$, $c = 10$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
        "w": "$\\Delta = 4 - 40 = -36$",
-       "r": "It is negative, so the formula has the root of a negative number."
+       "r": "It is negative, so the root in the solutions is taken of a negative number."
       },
       {
        "w": "$x = \\dfrac{-2 \\pm \\sqrt{-36}}{2} = -1 \\pm 3i$",
-       "r": "These are the imaginary roots."
+       "r": "These are the imaginary roots.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$k = 36$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "k": "The roots add to $-2$, as the $2x$ term requires, and multiply to $1 + 9 = 10$."
       }
      ],
      "marks": 1
@@ -9551,7 +10341,8 @@ window.UNITS.a1={
       {
        "t": "$x = \\pm 49i$",
        "fb": "Take the square root of $49$ as well.",
-       "ok": false
+       "ok": false,
+       "y": "Did not take the root of $49$."
       },
       {
        "t": "$x = \\pm 7i$",
@@ -9561,26 +10352,42 @@ window.UNITS.a1={
       {
        "t": "$x = 7i$ only",
        "fb": "$(-7i)^2$ is also $-49$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave only one of the two square roots."
       },
       {
        "t": "$x = \\pm 7$",
        "fb": "$(\\pm7)^2 = 49$, so $x^2 + 49$ would be $98$.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the minus sign under the root."
       }
      ],
      "sol": [
+      {
+       "p": "Only $x^2$ and a number appear, so get $x^2$ on its own and take roots."
+      },
       {
        "w": "$x^2 = -49$",
        "r": "Subtract $49$ from both sides."
       },
       {
        "w": "$x = \\pm\\sqrt{-49}$",
-       "r": "Take both square roots."
+       "r": "Take both square roots.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$u = x$, $k = 49$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
       },
       {
-       "w": "$x = \\pm\\sqrt{49} \\times \\sqrt{-1} = \\pm 7i$",
-       "r": "Separate the negative sign and use $i = \\sqrt{-1}$."
+       "w": "$x = \\pm 7i$",
+       "r": "Use $\\sqrt{49} = 7$."
+      },
+      {
+       "k": "Squaring, $(7i)^2 = 49i^2 = -49$, and the same for $-7i$."
       }
      ],
      "marks": 1
@@ -9594,17 +10401,20 @@ window.UNITS.a1={
       {
        "t": "It cannot be found without the equation",
        "fb": "Real coefficients are enough to know this.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that the whole equation was needed."
       },
       {
        "t": "$4 - 3i$ again",
        "fb": "A repeated root happens only when the discriminant is $0$, and then the root is real.",
-       "ok": false
+       "ok": false,
+       "y": "Repeated a root that is not real."
       },
       {
        "t": "$-4 + 3i$",
        "fb": "Only the sign of the imaginary part changes.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the real part instead."
       },
       {
        "t": "$4 + 3i$",
@@ -9614,20 +10424,30 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Real coefficients treat $i$ and $-i$ alike. So roots that are not real come as a pair."
+      },
+      {
        "f": "[[plot -2 7 -5 5 | grid | arr 0,0 4,-3 | arr 0,0 4,3 | pt 4,-3 e 4 − 3i | pt 4,3 e 4 + 3i | xl real part | yl imaginary part]]",
        "c": "The roots are reflections of each other in the real axis."
       },
       {
-       "w": "$x = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{\\Delta}}{2a}$ with $\\Delta < 0$",
-       "r": "The first part is real, and the second part is imaginary."
+       "w": "The two roots differ only in the sign of $i$",
+       "r": "The $\\pm$ in the solutions changes only the imaginary part.",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "the given root is $4 - 3i$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
       },
       {
-       "w": "The two roots are $p + qi$ and $p - qi$",
-       "r": "The $\\pm$ changes only the imaginary part, so the roots are conjugates."
-      },
-      {
-       "w": "$4 - 3i$ and $4 + 3i$",
+       "w": "The other root is $4 + 3i$",
        "r": "Change the sign of the imaginary part."
+      },
+      {
+       "k": "Their sum $8$ and product $25$ are both real, as real coefficients need."
       }
      ],
      "marks": 1
@@ -9641,7 +10461,8 @@ window.UNITS.a1={
       {
        "t": "Use the quadratic formula to find $x$",
        "fb": "The formula would give $x^2$, not $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Applied the formula as if the equation were a quadratic in $x$."
       },
       {
        "t": "Factor it as $(x^2 + 9)(x^2 - 4) = 0$",
@@ -9651,26 +10472,58 @@ window.UNITS.a1={
       {
        "t": "Take the fourth root of both sides",
        "fb": "The left side has several terms.",
-       "ok": false
+       "ok": false,
+       "y": "Took a root of each side of a sum."
       },
       {
        "t": "Divide by $x^2$",
        "fb": "This leaves $x^2$ in a denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by a term that contains the unknown."
       }
      ],
      "sol": [
       {
-       "w": "$u^2 + 5u - 36 = 0$ with $u = x^2$",
-       "r": "Notice that $x^4 = (x^2)^2$, so this is a quadratic in $x^2$."
+       "p": "The powers are $x^4$ and $x^2$ only, so this is a quadratic in disguise. Treat $x^2$ as the unknown."
+      },
+      {
+       "w": "$u^2 + 5u - 36 = 0$",
+       "r": "Let $u$ be $x^2$, so that $x^4$ is $u^2$.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$x^4 = (x^2)^2$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
       },
       {
        "w": "$(u + 9)(u - 4) = 0$",
-       "r": "Two numbers with product $-36$ and sum $5$ are $9$ and $-4$."
+       "r": "The numbers $9$ and $-4$ have product $-36$ and sum $5$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 9$, $q = -4$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x^2 = -9$ or $x^2 = 4$",
-       "r": "So $x = \\pm 3i$ or $x = \\pm 2$."
+       "r": "So $x = \\pm 3i$ or $x = \\pm 2$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "the factors are $u + 9$ and $u - 4$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = 2$, $16 + 20 - 36 = 0$."
       }
      ],
      "marks": 1
@@ -9688,14 +10541,28 @@ window.UNITS.a1={
        "text": "$3x^2 + 48 = 0$",
        "sol": [
         {
+         "p": "There is no $x$ term, so isolate $x^2$ and take roots. A negative value gives imaginary roots."
+        },
+        {
          "w": "$3x^2 = -48$, so $x^2 = -16$",
          "r": "Subtract $48$ from both sides, then divide by $3$.",
          "m": "M1"
         },
         {
-         "w": "$x = \\pm\\sqrt{-16} = \\pm 4i$",
-         "r": "Take both square roots, with $\\sqrt{-16} = \\sqrt{16}\\sqrt{-1}$.",
-         "m": "A1"
+         "w": "$x = \\pm 4i$",
+         "r": "Take both square roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$u = x$, $k = 16$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "Substituting, $3(4i)^2 + 48 = -48 + 48 = 0$."
         }
        ],
        "ans": "$x = \\pm 4i$"
@@ -9706,17 +10573,36 @@ window.UNITS.a1={
        "text": "$x^2 - 6x + 13 = 0$",
        "sol": [
         {
+         "p": "This does not factor with whole numbers. The formula or completing the square will show the imaginary part."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(1)(13)}}{2(1)}$",
-         "r": "Substitute $a = 1$, $b = -6$ and $c = 13$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(1)(13)}}{2(1)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = -6$, $c = 13$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{6 \\pm \\sqrt{-16}}{2} = \\dfrac{6 \\pm 4i}{2}$",
-         "r": "Work out $36 - 52 = -16$, and use $\\sqrt{-16} = 4i$.",
-         "m": "A1"
+         "r": "Work out $36 - 52 = -16$, and take its root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$k = 16$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$x = 3 \\pm 2i$",
@@ -9729,7 +10615,15 @@ window.UNITS.a1={
         {
          "w": "$x^2 - 6x + 9 = -13 + 9$",
          "r": "Subtract $13$, then add $(-3)^2 = 9$ to both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -6$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$(x - 3)^2 = -4$",
@@ -9738,12 +10632,26 @@ window.UNITS.a1={
         },
         {
          "w": "$x - 3 = \\pm 2i$, so $x = 3 \\pm 2i$",
-         "r": "Take both square roots, with $\\sqrt{-4} = 2i$, then add $3$.",
-         "m": "A1"
+         "r": "Take both square roots, then add $3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$u = x - 3$, $k = 4$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "h": "Then"
         },
         {
          "f": "[[plot -1 7 -2 14 | fn x^2-6x+13 | pt 3,4 s (3, 4)]]",
          "c": "The graph does not meet the x-axis, so there are no real solutions."
+        },
+        {
+         "k": "The roots add to $6$ and multiply to $9 + 4 = 13$."
         }
        ],
        "ans": "$x = 3 \\pm 2i$"
@@ -9764,12 +10672,23 @@ window.UNITS.a1={
        "text": "Solve $2x^2 + 4x + 7 = 0$ in the form $a + bi$.",
        "sol": [
         {
+         "p": "The answer must have the form of a real part and an imaginary part, so expect a negative number under the root."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(2)(7)}}{2(2)}$",
-         "r": "Substitute $a = 2$, $b = 4$ and $c = 7$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(2)(7)}}{2(2)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 2$, $b = 4$, $c = 7$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-4 \\pm \\sqrt{-40}}{4}$",
@@ -9777,14 +10696,30 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "w": "$\\sqrt{-40} = \\sqrt{4 \\times 10} \\times \\sqrt{-1} = 2\\sqrt{10}\\,i$",
-         "r": "Take out the square factor and $i$.",
-         "m": "A1"
+         "w": "$\\sqrt{-40} = 2\\sqrt{10}\\,i$",
+         "r": "Take out the square factor $4$ and the $i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$k = 40$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$x = \\dfrac{-4 \\pm 2\\sqrt{10}\\,i}{4} = -1 \\pm \\tfrac{\\sqrt{10}}{2}i$",
          "r": "Divide both terms by $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting a fraction",
+           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+           "the denominator is $4$"
+          ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
          "h": "Method 2: Complete the square"
@@ -9796,18 +10731,40 @@ window.UNITS.a1={
         },
         {
          "w": "$(x + 1)^2 = -\\tfrac72 + 1 = -\\tfrac52$",
-         "r": "Add $1^2 = 1$ to both sides.",
-         "m": "A1"
+         "r": "Add $1$ to both sides.",
+         "m": "A1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 2$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
-         "w": "$x + 1 = \\pm\\sqrt{\\tfrac52}\\,i = \\pm\\tfrac{\\sqrt{10}}{2}i$",
+         "w": "$x + 1 = \\pm\\tfrac{\\sqrt{10}}{2}i$",
          "r": "Take both square roots. Write $\\tfrac52$ as $\\tfrac{10}{4}$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$u = x + 1$, $k = \\tfrac52$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
         },
         {
          "w": "$x = -1 \\pm \\tfrac{\\sqrt{10}}{2}i$",
          "r": "Subtract $1$ from both sides.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "The two roots add to $-2$, which matches $-\\tfrac42$ from the equation."
         }
        ],
        "ans": "$x = -1 \\pm \\tfrac{\\sqrt{10}}{2}i$"
@@ -9818,18 +10775,40 @@ window.UNITS.a1={
        "text": "What does your answer tell you about the graph of $y = 2x^2 + 4x + 7$?",
        "sol": [
         {
+         "p": "Real roots are where a graph meets the $x$-axis. These roots are not real, so think about where the graph lies."
+        },
+        {
          "w": "The graph has no $x$-intercepts",
-         "r": "$x$-intercepts are real roots, and these roots are not real.",
-         "m": "R1"
+         "r": "The roots are not real.",
+         "m": "R1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "there are no real zeros"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "The whole graph is above the $x$-axis",
-         "r": "$a = 2$ is positive, so the parabola opens upward.",
-         "m": "A1"
+         "r": "The parabola opens upward.",
+         "m": "A1",
+         "rules": [
+          [
+           "Which way a parabola opens",
+           "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+           "$a = 2$"
+          ]
+         ],
+         "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
         },
         {
          "f": "[[plot -5 3 -2 20 | fn 2x^2+4x+7 | pt -1,5 s (−1, 5)]]",
          "c": ""
+        },
+        {
+         "k": "The lowest point is at $x = -1$, where the height is $2 - 4 + 7 = 5$."
         }
        ],
        "ans": "It never meets the $x$-axis"
@@ -9850,28 +10829,66 @@ window.UNITS.a1={
        "text": "Find all solutions of $x^4 + 3x^2 - 10 = 0$.",
        "sol": [
         {
-         "w": "$u^2 + 3u - 10 = 0$, where $u = x^2$",
-         "r": "Since $x^4 = (x^2)^2$, this is a quadratic in $x^2$.",
-         "m": "M1"
+         "p": "Only even powers appear. Factor it as a quadratic whose unknown is $x^2$, then take square roots."
         },
         {
-         "w": "$(u + 5)(u - 2) = 0$, so $u = -5$ or $u = 2$",
-         "r": "Two numbers with product $-10$ and sum $3$ are $5$ and $-2$.",
-         "m": "A1"
+         "w": "$(x^2)^2 + 3(x^2) - 10 = 0$",
+         "r": "Write $x^4$ as the square of $x^2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$x^4 = (x^2)^2$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+        },
+        {
+         "w": "$(x^2 + 5)(x^2 - 2) = 0$, so $x^2 = -5$ or $x^2 = 2$",
+         "r": "The numbers $5$ and $-2$ have product $-10$ and sum $3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "the unknown is $x^2$, with $p = 5$, $q = -2$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x^2 = 2$ gives $x = \\pm\\sqrt2$",
-         "r": "Replace $u$ with $x^2$ and take both square roots.",
-         "m": "A1"
+         "r": "Take both square roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 2$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
-         "w": "$x^2 = -5$ gives $x = \\pm\\sqrt{-5} = \\pm i\\sqrt5$",
+         "w": "$x^2 = -5$ gives $x = \\pm i\\sqrt5$",
          "r": "Do the same with the other value.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$u = x$, $k = 5$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
         },
         {
          "f": "[[plot -3 3 -14 14 | fn x^4+3x^2-10 | pt -1.414,0 nw −√2 | pt 1.414,0 ne √2]]",
          "c": "The graph shows only the two real solutions."
+        },
+        {
+         "k": "A fourth degree equation can have four roots, and $(i\\sqrt5)^4 + 3(i\\sqrt5)^2 = 25 - 15 = 10$."
         }
        ],
        "ans": "$x = \\pm\\sqrt2$ or $x = \\pm i\\sqrt5$"
@@ -9882,19 +10899,33 @@ window.UNITS.a1={
        "text": "Hence write down all solutions of $(x - 1)^4 + 3(x - 1)^2 - 10 = 0$.",
        "sol": [
         {
-         "w": "Let $w = x - 1$. Then $w^4 + 3w^2 - 10 = 0$",
-         "r": "\"Hence\" means use part (a). This is the same equation with $w$ in place of $x$.",
+         "p": "\"Hence\" means reuse part (a). The same pattern appears with $x - 1$ standing where $x$ stood."
+        },
+        {
+         "w": "$x - 1$ takes the place of $x$",
+         "r": "The equation has the same coefficients as in part (a).",
          "m": "M1"
         },
         {
          "w": "$x - 1 = \\pm\\sqrt2$, so $x = 1 \\pm \\sqrt2$",
-         "r": "Put $x - 1$ equal to the real solutions from part (a), then add $1$.",
+         "r": "Use the real solutions, then add $1$.",
          "m": "A1"
         },
         {
          "w": "$x - 1 = \\pm i\\sqrt5$, so $x = 1 \\pm i\\sqrt5$",
-         "r": "Do the same with the imaginary solutions.",
-         "m": "A1"
+         "r": "Use the imaginary solutions in the same way.",
+         "m": "A1",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "$h = 1$ moves every zero $1$ to the right"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
+        },
+        {
+         "k": "At $x = 1 + \\sqrt2$ the bracket squared is $2$, and $4 + 6 - 10 = 0$."
         }
        ],
        "ans": "$x = 1 \\pm \\sqrt2$ or $x = 1 \\pm i\\sqrt5$"
@@ -9929,17 +10960,20 @@ window.UNITS.a1={
       {
        "t": "$\\big(x - (2 + 5i)\\big)^2$",
        "fb": "This expands to an expression with imaginary coefficients.",
-       "ok": false
+       "ok": false,
+       "y": "Squared one factor, so the conjugate was never used."
       },
       {
        "t": "$\\big(x - (2 + 5i)\\big)\\big(x - (-2 - 5i)\\big)$",
        "fb": "$-2 - 5i$ is the opposite, not the conjugate.",
-       "ok": false
+       "ok": false,
+       "y": "Paired the root with its opposite instead of its conjugate."
       },
       {
        "t": "$\\big(x + (2 + 5i)\\big)\\big(x + (2 - 5i)\\big)$",
        "fb": "A root $r$ gives the factor $x - r$.",
-       "ok": false
+       "ok": false,
+       "y": "Added the root inside each factor."
       },
       {
        "t": "$\\big(x - (2 + 5i)\\big)\\big(x - (2 - 5i)\\big)$",
@@ -9949,16 +10983,46 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "One root that is not real brings a second one with it. Each root gives a factor."
+      },
+      {
        "w": "The other root is $2 - 5i$",
-       "r": "Real coefficients mean the roots are a conjugate pair."
+       "r": "The coefficients are real.",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$p = 2$, $q = 5$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
       },
       {
        "w": "$\\big(x - (2 + 5i)\\big)\\big(x - (2 - 5i)\\big)$",
-       "r": "Each root $r$ gives a factor $x - r$."
+       "r": "Each root gives a factor.",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "the zeros are $2 + 5i$ and $2 - 5i$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
       },
       {
-       "w": "$= (x - 2)^2 - (5i)^2 = x^2 - 4x + 4 + 25 = x^2 - 4x + 29$",
-       "r": "Group as $(x - 2) \\mp 5i$ and use $(m - n)(m + n) = m^2 - n^2$."
+       "w": "$= (x - 2)^2 - (5i)^2 = x^2 - 4x + 29$",
+       "r": "Group $x - 2$, then multiply.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x - 2$, $b = 5i$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "At $x = 0$ the expanded form gives $29$, and $(2 + 5i)(2 - 5i) = 29$."
       }
      ],
      "marks": 1
@@ -9972,17 +11036,20 @@ window.UNITS.a1={
       {
        "t": "Sum $6$, product $-7$",
        "fb": "$-16i^2 = +16$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the minus sign from $i^2$ in the product."
       },
       {
        "t": "Sum $3$, product $12$",
        "fb": "Add and multiply the two complete roots.",
-       "ok": false
+       "ok": false,
+       "y": "Used only parts of each root."
       },
       {
        "t": "Sum $8i$, product $25$",
        "fb": "Adding conjugates cancels the imaginary parts.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted the roots instead of adding them."
       },
       {
        "t": "Sum $6$, product $25$",
@@ -9992,16 +11059,38 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Add the two roots and multiply them. The imaginary parts should disappear in both."
+      },
+      {
        "w": "$(3 + 4i) + (3 - 4i) = 6$",
-       "r": "Add the roots. The imaginary parts cancel."
+       "r": "Add the roots. The imaginary parts cancel.",
+       "rules": [
+        [
+         "Adding complex numbers",
+         "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+         "$4i$ and $-4i$ cancel"
+        ]
+       ],
+       "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
       },
       {
-       "w": "$(3 + 4i)(3 - 4i) = 9 - 16i^2 = 9 + 16 = 25$",
-       "r": "Multiply the roots."
+       "w": "$(3 + 4i)(3 - 4i) = 9 + 16 = 25$",
+       "r": "Multiply the roots.",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = 3$, $b = 4$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
       },
       {
-       "w": "$x^2 - 6x + 25$",
-       "r": "A quadratic with these roots is $x^2 - (\\text{sum})x + \\text{product}$."
+       "w": "Sum $6$, product $25$",
+       "r": "A quadratic with these roots is $x^2 - 6x + 25$."
+      },
+      {
+       "k": "The discriminant of $x^2 - 6x + 25$ is $36 - 100 = -64$, and $\\sqrt{-64} = 8i$, so the roots are $3 \\pm 4i$."
       }
      ],
      "marks": 1
@@ -10015,7 +11104,8 @@ window.UNITS.a1={
       {
        "t": "$2$",
        "fb": "This comes from the imaginary part.",
-       "ok": false
+       "ok": false,
+       "y": "Used the imaginary part as a position on the $x$-axis."
       },
       {
        "t": "$-1$",
@@ -10025,30 +11115,50 @@ window.UNITS.a1={
       {
        "t": "$1$",
        "fb": "Keep the sign of the real part.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the minus sign of the real part."
       },
       {
        "t": "It has no vertex, because the roots are imaginary",
        "fb": "Every parabola has a vertex.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that a parabola without real roots has no vertex."
       }
      ],
      "sol": [
+      {
+       "p": "The vertex lies on the axis of symmetry, halfway between the two roots. That holds even when they are not real."
+      },
       {
        "f": "[[plot -5 3 -2 14 | fn (x+1)^2+4 | va -1 | pt -1,4 se]]",
        "c": "An example, y = (x + 1)² + 4. The axis of symmetry is x = −1."
       },
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{\\Delta}}{2a} = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{\\Delta}}{2a}$",
-       "r": "Split the quadratic formula. When $\\Delta < 0$, the second part is imaginary."
-      },
-      {
-       "w": "$-\\dfrac{b}{2a} = -1$",
-       "r": "So the axis of symmetry is the real part of the roots."
+       "w": "$\\dfrac{(-1 + 2i) + (-1 - 2i)}{2} = -1$",
+       "r": "The average of the two roots. The imaginary parts cancel.",
+       "rules": [
+        [
+         "Sum and product of solutions",
+         "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+         "the sum is $-2$, and the axis is at half of it"
+        ]
+       ],
+       "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
       },
       {
        "w": "$x = -1$",
-       "r": "The vertex is on the axis of symmetry."
+       "r": "The vertex is on the axis of symmetry.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "it is half the sum of the roots"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "k": "In the example $y = (x + 1)^2 + 4$, the roots are $-1 \\pm 2i$ and the vertex is at $x = -1$."
       }
      ],
      "marks": 1
@@ -10067,31 +11177,56 @@ window.UNITS.a1={
       {
        "t": "To write $x^2 - 9$",
        "fb": "$(x - 3i)(x + 3i) = x^2 + 9$ is correct.",
-       "ok": false
+       "ok": false,
+       "y": "Doubted the factors, although they are right."
       },
       {
        "t": "To add $10$ to get the right output at $x = 1$",
        "fb": "This would change the roots.",
-       "ok": false
+       "ok": false,
+       "y": "Added a constant, which changes where the roots are."
       },
       {
        "t": "To add a middle term",
        "fb": "The roots add to $0$, so there is no $x$-term.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for a term that the roots cancel."
       }
      ],
      "sol": [
       {
+       "p": "Many parabolas share the same two roots. The extra point decides which one."
+      },
+      {
        "w": "$y = a(x - 3i)(x + 3i) = a(x^2 + 9)$",
-       "r": "Many parabolas have these roots, so include the constant $a$."
+       "r": "Include a number $a$ in front.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a$ here is $x$, and $b$ is $3i$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
        "w": "$20 = a(1^2 + 9)$",
-       "r": "Substitute the point $(1, 20)$."
+       "r": "Substitute the point $(1, 20)$.",
+       "rules": [
+        [
+         "Point on a line",
+         "a point is on a line when its coordinates make the equation true",
+         "the point $(1, 20)$ is on the curve"
+        ]
+       ],
+       "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
       },
       {
-       "w": "$10a = 20$, so $a = 2$ and $y = 2(x^2 + 9)$",
+       "w": "$a = 2$, so $y = 2(x^2 + 9)$",
        "r": "Solve for $a$."
+      },
+      {
+       "k": "At $x = 1$ the new equation gives $2 \\times 10 = 20$, but $x^2 + 9$ gives only $10$."
       }
      ],
      "marks": 1
@@ -10109,9 +11244,23 @@ window.UNITS.a1={
        "text": "Write down the other root.",
        "sol": [
         {
+         "p": "\"Write down\" means that one fact is enough: the coefficients are real."
+        },
+        {
          "w": "$1 - 3i$",
-         "r": "The coefficients are real, so the roots are a conjugate pair.",
-         "m": "A1"
+         "r": "Change the sign of the imaginary part.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "$p = 1$, $q = 3$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
+        },
+        {
+         "k": "The sum of the two roots is $2$, a real number."
         }
        ],
        "ans": "$1 - 3i$"
@@ -10122,6 +11271,9 @@ window.UNITS.a1={
        "text": "Find the quadratic in the form $x^2 + bx + c$.",
        "sol": [
         {
+         "p": "With both roots known, their sum and product give the coefficients. Multiplying the factors also works."
+        },
+        {
          "h": "Method 1: Sum and product of the roots"
         },
         {
@@ -10130,36 +11282,74 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "w": "$(1 + 3i)(1 - 3i) = 1 - 9i^2 = 10$",
+         "w": "$(1 + 3i)(1 - 3i) = 1 + 9 = 10$",
          "r": "Multiply the roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Conjugate product",
+           "$(a + bi)(a - bi) = a^2 + b^2$",
+           "$a = 1$, $b = 3$"
+          ]
+         ],
+         "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
         },
         {
          "w": "$x^2 - 2x + 10$",
-         "r": "Substitute into $x^2 - (\\text{sum})x + \\text{product}$.",
-         "m": "A1"
+         "r": "Subtract the sum times $x$ and add the product.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "with $1$ in front, $b = -2$ and $c = 10$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
         },
         {
          "h": "Method 2: Multiply the factors"
         },
         {
          "w": "$\\big(x - (1 + 3i)\\big)\\big(x - (1 - 3i)\\big)$",
-         "r": "Each root $r$ gives a factor $x - r$.",
-         "m": "M1"
+         "r": "Each root gives a factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "the zeros are $1 \\pm 3i$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
-         "w": "$= \\big((x - 1) - 3i\\big)\\big((x - 1) + 3i\\big) = (x - 1)^2 - (3i)^2$",
-         "r": "Group $x - 1$, then use the difference of squares.",
-         "m": "A1"
+         "w": "$= (x - 1)^2 - (3i)^2$",
+         "r": "Group $x - 1$, then multiply.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x - 1$, $b = 3i$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
-         "w": "$= x^2 - 2x + 1 + 9 = x^2 - 2x + 10$",
+         "w": "$= x^2 - 2x + 10$",
          "r": "Expand, with $-(3i)^2 = 9$.",
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]]",
          "c": ""
+        },
+        {
+         "k": "The discriminant $4 - 40 = -36$ gives $\\sqrt{-36} = 6i$, so the roots are $1 \\pm 3i$."
         }
        ],
        "ans": "$x^2 - 2x + 10$"
@@ -10180,22 +11370,49 @@ window.UNITS.a1={
        "text": "Find its equation in the form $y = ax^2 + bx + c$.",
        "sol": [
         {
+         "p": "Use the conjugate to get both roots. The point then fixes the number in front."
+        },
+        {
          "h": "Method 1: Sum and product of the roots"
         },
         {
          "w": "The other root is $-2 - i$",
-         "r": "The coefficients are real, so the roots are a conjugate pair.",
-         "m": "A1"
+         "r": "The coefficients are real.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "$p = -2$, $q = 1$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
         },
         {
-         "w": "Sum $= -4$ and product $= (-2)^2 - i^2 = 4 + 1 = 5$",
+         "w": "Sum $= -4$ and product $= 4 + 1 = 5$",
          "r": "Add and multiply the two roots.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Conjugate product",
+           "$(a + bi)(a - bi) = a^2 + b^2$",
+           "$a = -2$, $b = 1$"
+          ]
+         ],
+         "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
         },
         {
          "w": "$y = a(x^2 + 4x + 5)$",
-         "r": "Use $x^2 - (\\text{sum})x + \\text{product}$, with a constant $a$ because it is unknown.",
-         "m": "A1"
+         "r": "Subtract the sum times $x$ and add the product, with $a$ in front.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "sum $-4$, product $5$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
         },
         {
          "w": "$15 = a(0 + 0 + 5)$, so $a = 3$",
@@ -10211,18 +11428,34 @@ window.UNITS.a1={
          "h": "Method 2: Vertex form"
         },
         {
-         "w": "$x = -2$ is the axis of symmetry, so $y = a(x + 2)^2 + k$",
-         "r": "The axis of symmetry is the real part of the roots.",
-         "m": "M1"
+         "w": "$y = a(x + 2)^2 + k$",
+         "r": "Call the height of the vertex $k$. The axis of symmetry is the real part of the roots.",
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$h = -2$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "w": "$a(i)^2 + k = 0$, so $k = a$",
-         "r": "Substitute the root $x = -2 + i$ and $y = 0$. Then $x + 2 = i$.",
-         "m": "A1"
+         "r": "Substitute the root $x = -2 + i$, so that $x + 2 = i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$15 = a(0 + 2)^2 + a = 5a$",
-         "r": "Substitute the point $(0, 15)$ and $k = a$.",
+         "r": "Substitute the point $(0, 15)$.",
          "m": "M1"
         },
         {
@@ -10232,12 +11465,18 @@ window.UNITS.a1={
         },
         {
          "w": "$y = 3(x + 2)^2 + 3 = 3x^2 + 12x + 15$",
-         "r": "Expand the brackets and combine like terms.",
+         "r": "Expand and combine like terms.",
          "m": "A1"
         },
         {
-         "f": "[[plot -6 2 -2 20 | fn 3(x+2)^2+3 | pt -2,3 s (−2, 3) | pt 0,15 e (0, 15)]]",
-         "c": ""
+         "h": "Then"
+        },
+        {
+         "f": "[[plot -6 2 -2 20 | fn 3(x+2)^2+3 | pt -2,3 s (−2, 3) | pt 0,15 e (0, 15) | tag -5,18 e k = 3]]",
+         "c": "The height of the vertex is k = 3."
+        },
+        {
+         "k": "At $x = 0$ the equation gives $15$, and $12^2 - 4(3)(15) = -36$ confirms roots that are not real."
         }
        ],
        "ans": "$y = 3x^2 + 12x + 15$"
@@ -10258,19 +11497,46 @@ window.UNITS.a1={
        "text": "Find its equation in vertex form.",
        "sol": [
         {
+         "p": "The vertex is given, so vertex form needs only the number in front. A root is a point with height $0$."
+        },
+        {
          "w": "$y = a(x - 3)^2 + 8$",
-         "r": "Use $y = a(x - h)^2 + k$ with the vertex $(3, 8)$.",
-         "m": "M1"
+         "r": "Call the number in front $a$, and put in the vertex.",
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$h = 3$, $k = 8$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "w": "$0 = a(3 + 2i - 3)^2 + 8 = a(2i)^2 + 8$",
-         "r": "A root makes $y = 0$, so substitute $x = 3 + 2i$.",
-         "m": "M1"
+         "r": "Substitute the root $x = 3 + 2i$ and $y = 0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "a root makes $y = 0$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "$-4a + 8 = 0$, so $a = 2$",
-         "r": "Use $(2i)^2 = -4$, then solve for $a$.",
-         "m": ""
+         "r": "Use $(2i)^2 = -4$, then solve.",
+         "m": "",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$y = 2(x - 3)^2 + 8$",
@@ -10278,8 +11544,11 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "f": "[[plot -1 7 -2 24 | fn 2(x-3)^2+8 | pt 3,8 s (3, 8)]]",
-         "c": ""
+         "f": "[[plot -1 7 -2 24 | fn 2(x-3)^2+8 | pt 3,8 s (3, 8) | tag 4.6,21 e a = 2]]",
+         "c": "The number in front is a = 2."
+        },
+        {
+         "k": "The other root, $3 - 2i$, gives $2(-2i)^2 + 8 = 0$ as well."
         }
        ],
        "ans": "$y = 2(x - 3)^2 + 8$"
@@ -10290,18 +11559,40 @@ window.UNITS.a1={
        "text": "The graph is reflected in the $x$-axis. Explain what happens to the roots.",
        "sol": [
         {
-         "w": "$y = -\\big(2(x - 3)^2 + 8\\big) = -2(x - 3)^2 - 8$",
-         "r": "A reflection in the $x$-axis multiplies every output by $-1$.",
-         "m": "M1"
+         "p": "A reflection in the $x$-axis changes the sign of every height. Ask what that does to the places where the height is $0$."
         },
         {
-         "w": "$-f(x) = 0$ exactly when $f(x) = 0$, so the roots stay $3 \\pm 2i$",
-         "r": "Multiply both sides by $-1$. The solutions are the same.",
-         "m": "R1"
+         "w": "$y = -2(x - 3)^2 - 8$",
+         "r": "Multiply every output by $-1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Reflection in the x-axis",
+           "$y = -f(x)$",
+           "$f(x) = 2(x - 3)^2 + 8$"
+          ]
+         ],
+         "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
+        },
+        {
+         "w": "The roots stay $3 \\pm 2i$",
+         "r": "$-f(x) = 0$ exactly when $f(x) = 0$.",
+         "m": "R1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "the zeros of $-f$ and $f$ are the same"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "f": "[[plot -1 7 -24 24 | fd 2(x-3)^2+8 | fn -2(x-3)^2-8 | pt 3,-8 n (3, −8)]]",
          "c": "The reflected graph does not meet the x-axis either."
+        },
+        {
+         "k": "Substituting $3 + 2i$ gives $-2(-4) - 8 = 0$."
         }
        ],
        "ans": "They stay $3 \\pm 2i$"
@@ -10312,18 +11603,40 @@ window.UNITS.a1={
        "text": "The original graph is shifted down until it touches the $x$-axis. State the shift and the new root.",
        "sol": [
         {
+         "p": "Touching the axis means the vertex is on it. Move the vertex straight down."
+        },
+        {
          "w": "Shift down $8$: $\\; y = 2(x - 3)^2$",
-         "r": "The parabola touches the axis when its vertex has $y$-coordinate $0$, so move $(3, 8)$ to $(3, 0)$.",
-         "m": "A1"
+         "r": "Move $(3, 8)$ to $(3, 0)$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "$k = -8$"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
          "w": "$2(x - 3)^2 = 0$, so $x = 3$",
          "r": "Solve for the new root. It is a repeated real root.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = x - 3$ is $0$ only at $x = 3$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "f": "[[plot -1 7 -4 24 | fd 2(x-3)^2+8 | fn 2(x-3)^2 | pt 3,0 s (3, 0) | arr 3,7.6 3,0.9]]",
          "c": ""
+        },
+        {
+         "k": "The new discriminant is $144 - 144 = 0$ for $2x^2 - 12x + 18$, which means one repeated root."
         }
        ],
        "ans": "Down $8$, with the root $x = 3$"
