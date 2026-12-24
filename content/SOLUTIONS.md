@@ -15,6 +15,49 @@ A solution here does two jobs: it marks the student's work, and it teaches a stu
 9. **Add a diagram where a picture explains the step,** above all for geometry and graphs. A "sketch" or "draw" question always ends with the finished drawing. See [DIAGRAMS.md](DIAGRAMS.md).
 10. **Multiple choice** solutions show the working that leads to the right option, without mark codes.
 
+## Teach the thinking
+
+Approved by Ben on 24 December 2026. The solution should show how to think, not only what to write. Use these parts, and keep each one short.
+
+| Part | When | What it says |
+|---|---|---|
+| **Plan** | At the top of every solution, once for each part of an FRQ | One or two sentences: what to notice in the question, and why that suggests the method. Do not give the answer or list the steps. |
+| **Rule** | On **every** step that uses a formula or rule, even if an earlier step used the same one | The rule's name, its general form, and "Here:" with the value of each letter. It goes between the instruction and the working. |
+| **Check** | At the end of the working | A quick test of the answer, by a different route if there is one: multiply back, substitute the point, count another way. |
+| **Why this works** | Hidden until clicked, the first time a rule is used, if the reason is short | Why the rule is true, in one to three sentences, often with a small number example. |
+| **What the wrong options show** | Hidden until clicked, after the answer of a multiple choice question | One line for each wrong option: the mistake that leads to it, and the correct idea. |
+
+- A step reads in this order: instruction, rule, working, then "Why this works".
+- A step that is only arithmetic needs no rule.
+- A plan can include a small chain when the route is the hard part, such as area ($\times k^2$), square root, length ($\times k$), cube, volume ($\times k^3$).
+- Put a diagram that explains the plan straight after the plan.
+- Notes (`!>`) are still for the place where marks are often lost. Do not repeat the check or the plan in one.
+- For multiple choice, give the value with the letter: "D, $5$".
+
+Example, for "Simplify $\dfrac{5^{7/4}}{5^{3/4}}$":
+
+> **Plan:** The top and bottom have the same base, $5$. So keep the base and work only with the exponents.
+>
+> Subtract the bottom exponent from the top exponent.
+> **Quotient rule:** $\dfrac{a^m}{a^n} = a^{m-n}$. Here: $a = 5$, $m = 7/4$, $n = 3/4$.
+> $\dfrac{5^{7/4}}{5^{3/4}} = 5^{7/4 - 3/4}$
+> *Why this works:* Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
+>
+> The denominators match, so subtract the numerators.
+> $5^{7/4 - 3/4} = 5^{4/4} = 5^1$
+>
+> Write the power as a number.
+> **Power of one:** $a^1 = a$.
+> $5^1 = 5$
+>
+> **Check:** Multiply back: $5^1 \cdot 5^{3/4} = 5^{1 + 3/4} = 5^{7/4}$, which is the top of the fraction.
+>
+> **Answer:** D, $5$
+>
+> *What the wrong options show:* A ($1^1$) divided the bases too. B ($5^{5/2}$) added the exponents, which is the rule for multiplying. C ($5^{7/3}$) divided the exponents.
+
+**Not built yet:** the format below and `tools/build.py` have no lines for these parts, and the solutions already on the site do not have them. Do not invent a line type for them in a content file. Until they are added, put the rule and its values in the step's words and working.
+
 ## Mark codes
 
 | Code | Given for |
