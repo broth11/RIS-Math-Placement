@@ -1,118 +1,174 @@
 @@mcq 1 | From words
 Which inequality says "a ride takes at most $15$ people", where $p$ is the number of people?
 * $p \le 15$ :: "At most" includes $15$ and anything less.
-- $p < 15$ :: This leaves out $15$.
-- $p \ge 15$ :: This means at least $15$.
-- $p > 15$ :: This means more than $15$.
+- $p < 15$ :: This leaves out $15$. ::: Left out $15$ itself.
+- $p \ge 15$ :: This means at least $15$. ::: Read "at most" as "at least".
+- $p > 15$ :: This means more than $15$. ::: Chose numbers beyond the limit.
+~plan "At most" names a ceiling. Decide whether the ceiling itself is allowed.
 >> [[nl 9 17 1 | (-oo,15]]] || The closed circle shows that 15 is allowed.
 >> At most $15$ means $15$ or fewer || Translate the phrase.
+~rule Words for inequalities | "at most" $15$
+~check A ride with $15$ people is allowed, and one with $16$ is not.
 @@mcq 2 | Solve by subtracting
 The solution of $x + 9 < 4$ is
 * $x < -5$ :: Subtract $9$ from both sides.
-- $x < 13$ :: Subtract $9$. Do not add it.
-- $x > -5$ :: Adding or subtracting does not reverse the sign.
-- $x < 5$ :: $4 - 9$ is negative.
+- $x < 13$ :: Subtract $9$. Do not add it. ::: Added $9$ instead of subtracting it.
+- $x > -5$ :: Adding or subtracting does not reverse the sign. ::: Turned the symbol for a subtraction.
+- $x < 5$ :: $4 - 9$ is negative. ::: Lost the minus sign of the difference.
+~plan Undo the addition of $9$. The symbol stays.
 >> $x < 4 - 9$ || Subtract $9$ from both sides.
+~rule Adding to both sides | subtract $9$
 >> $x < -5$ || Work out the difference.
+~check Picking $x = -10$ gives $-1$, which is less than $4$.
 ?? 4-9==-5
 @@mcq 3 | Divide by a negative
 The solution of $-5x > 35$ is
 * $x < -7$ :: Dividing by a negative reverses the sign.
-- $x > -7$ :: The sign must reverse.
-- $x < 7$ :: $35 \div (-5)$ is negative.
-- $x > 40$ :: Divide by $-5$. Do not add $5$.
+- $x > -7$ :: The sign must reverse. ::: Kept the symbol although the divisor is negative.
+- $x < 7$ :: $35 \div (-5)$ is negative. ::: Lost the sign of the quotient.
+- $x > 40$ :: Divide by $-5$. Do not add $5$. ::: Added $5$ where a division is needed.
+~plan The divisor is $-5$, so the symbol must turn.
 >> $x < \dfrac{35}{-5}$ || Divide both sides by $-5$ and reverse the sign.
+~rule Multiplying by a negative number | dividing by $-5$
 >> $x < -7$ || Work out the quotient.
+~check The value $x = -8$ gives $40$, which is above $35$.
 ?? R(35,-5)==-7
 @@mcq 4 | Two steps
 The solution of $2x + 7 > 1$ is
 * $x > -3$ :: Subtract $7$, then divide by $2$.
-- $x > 4$ :: Subtract $7$ from $1$. Do not add it.
-- $x < -3$ :: Dividing by a positive number keeps the sign.
-- $x > -12$ :: Divide $-6$ by $2$.
+- $x > 4$ :: Subtract $7$ from $1$. Do not add it. ::: Added $7$ instead of subtracting it.
+- $x < -3$ :: Dividing by a positive number keeps the sign. ::: Turned the symbol for a positive divisor.
+- $x > -12$ :: Divide $-6$ by $2$. ::: Multiplied by $2$ instead of dividing.
+~plan Undo the $+7$ first, then the multiplication by $2$.
 >> $2x > -6$ || Subtract $7$ from both sides.
+~rule Adding to both sides | subtract $7$
 >> $x > -3$ || Divide both sides by $2$.
+~rule Multiplying by a positive number | dividing by $2$
+~check With $x = 0$ the left side is $7$, greater than $1$.
 ?? R(1-7,2)==-3
 @@mcq 5 | Test a point
 Which point is a solution of $y > 3x - 1$?
 * $(0, 0)$ :: $0 > -1$ is true.
-- $(1, 1)$ :: $1 > 2$ is false.
-- $(2, 3)$ :: $3 > 5$ is false.
-- $(0, -2)$ :: $-2 > -1$ is false.
+- $(1, 1)$ :: $1 > 2$ is false. ::: Assumed that small coordinates must work.
+- $(2, 3)$ :: $3 > 5$ is false. ::: Compared $y$ with $x$ rather than with the right side.
+- $(0, -2)$ :: $-2 > -1$ is false. ::: Treated $-2$ as greater than $-1$.
+~plan Substitute each point and keep the one that makes the statement true.
 >> [[plot -5 5 -5 5 | grid | half 3,-1 > | pt 0,0 nw (0, 0)]] || The shaded region holds the solutions.
 >> $0 > 3(0) - 1$ is true || Put the coordinates into the inequality.
+~rule Solution of an inequality | $x = 0$ and $y = 0$
+~check The origin lies above the line, on the shaded side.
 ?? 0>-1
 @@frq 1 | Basic | A weight limit
 A lift can carry no more than $400$ kg.
 (a) [2] Write an inequality for the weight $w$ in kilograms that the lift can carry.
+~plan Translate the phrase: a ceiling that may be reached.
 >> "No more than" means less than or equal to || Choose the sign from the words. || M1
+~rule Words for inequalities | "no more than" $400$
 >> $w \le 400$ || Write the inequality. || A1
+~check A load of exactly $400$ kg is safe.
 = $w \le 400$
 ?? 400<=400
 (b) [2] Graph the inequality on a number line.
+~plan Mark the end value with the right circle, then shade the values that work.
 >> Use a closed circle at $400$ || $400$ is allowed. || M1
+~rule Circles on a number line | the symbol is $\le$
 >> [[nl 100 600 100 | (-oo,400]]] || Shade to the left of 400. || A1
+~check A lighter load such as $200$ kg sits inside the shading.
 = Closed circle at $400$, shaded to the left
 ?? 399<400
 @@frq 2 | Basic | Solve and graph
 (a) [3] Solve $x + 8 \le 3$ and graph the solution.
+~plan Subtract $8$ and keep the symbol, then draw the answer.
 >> $x \le 3 - 8$ || Subtract $8$ from both sides. || M1
+~rule Adding to both sides | subtract $8$
 >> $x \le -5$ || Work out the difference. || A1
 >> [[nl -10 2 1 | (-oo,-5]]] || Use a closed circle at −5 and shade to the left. || A1
+~check At $x = -5$ the left side is exactly $3$.
 = $x \le -5$
 ?? 3-8==-5
 @@frq 3 | On-level | A negative divisor
 (a) [3] Solve $-\dfrac{x}{4} \ge 3$ and graph the solution.
+~plan $x$ is divided by $-4$, so multiply by $-4$ and turn the symbol.
 >> $x \le 3 \cdot (-4)$ || Multiply both sides by $-4$ and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -4$
 >> $x \le -12$ || Work out the product. || A1
 >> [[nl -18 -6 2 | (-oo,-12]]] || Use a closed circle at −12 and shade to the left. || A1
+~check Trying $x = -20$ gives $5$, which is at least $3$.
 = $x \le -12$
 ?? 3*(-4)==-12
 @@frq 4 | On-level | Variables on both sides
 (a) [3] Solve $5 - 2(x + 1) \le 4x - 9$.
+~plan Simplify the left side, then collect $x$ on the side that keeps it positive.
 >> $3 - 2x \le 4x - 9$ || Expand the bracket and collect the numbers. || M1
+~rule Distributive property | $-2$ multiplies $x$ and $1$
 >> $12 \le 6x$ || Add $2x$ and $9$ to both sides. || M1
+~rule Adding to both sides | add $2x$ and $9$
 >> $x \ge 2$ || Divide both sides by $6$. || A1
+~rule Multiplying by a positive number | dividing by $6$
+~check At $x = 2$ both sides are $-1$.
 = $x \ge 2$
 ?? 5-2*3==4*2-9
 @@frq 5 | On-level | Graph the region
 (a) [3] Graph $y \le 2x - 3$.
+~plan Draw the boundary line from its intercept and slope, choose its style, then shade one side.
 >> Draw the line $y = 2x - 3$ through $(0, -3)$ and $(2, 1)$ || Plot the intercept and use the slope. || M1
+~rule Slope-intercept form | slope $2$ and intercept $-3$
 >> Make the line solid || The sign includes equality. || A1
+~rule Boundary line | the symbol is $\le$
 >> [[plot -5 6 -6 5 | grid | half 2,-3 <= | pt 0,-3 w (0, −3) | pt 2,1 e (2, 1)]] || Shade below the line. Check with (0, 0): 0 ≤ −3 is false, so that side is not shaded. || A1
+~check A point below the line, such as $(3, 0)$, gives $0 \le 3$, which is true.
 = Solid line, shaded below
 ?? not (0<=2*0-3)
 @@frq 1,2,4 | Multistage | A gym budget
 A gym charges a joining fee of $500$ baht and then $300$ baht a month. Kai can spend at most $2600$ baht.
 (a) [2] Write an inequality for the number of months $m$.
+~plan The fee is paid once and the monthly charge repeats. The total cannot pass the budget.
 >> $500 + 300m$ || Add the fee to the monthly cost. || M1
 >> $500 + 300m \le 2600$ || "At most" means less than or equal to. || A1
+~rule Words for inequalities | "at most" $2600$
+~check One month would cost $800$ baht, well within the limit.
 = $500 + 300m \le 2600$
 ?? 500+300*7==2600
 (b) [2] Solve the inequality.
+~plan Remove the fee, then divide by the monthly cost.
 >> $300m \le 2100$ || Subtract $500$ from both sides. || M1
+~rule Adding to both sides | subtract $500$
 >> $m \le 7$ || Divide both sides by $300$. || A1
+~rule Multiplying by a positive number | dividing by $300$
+~check Seven months cost exactly $2600$ baht.
 = $m \le 7$
 ?? R(2600-500,300)==7
 (c) [2] Graph the solution on a number line and say what the greatest number of months is.
+~plan Shade from zero up to the limit, then read the largest value.
 >> [[nl 0 10 1 | [0,7]]] || The number of months cannot be negative. || A1
 >> $7$ months || Read the largest value shaded. || A1
+~rule Circles on a number line | closed circles at $0$ and $7$
+~check An eighth month would raise the cost to $2900$ baht.
 = $7$ months
 ?? 500+300*8>2600
 @@frq 3,5 | Multistage | Snacks
 Juice costs $20$ baht and a sandwich costs $35$ baht. Ana spends at most $280$ baht on $x$ juices and $y$ sandwiches.
 (a) [2] Write an inequality.
+~plan Price times number for each kind, added, must stay within the money.
 >> $20x + 35y$ || Add the cost of each kind. || M1
 >> $20x + 35y \le 280$ || "At most" means less than or equal to. || A1
+~rule Words for inequalities | "at most" $280$
+~check Fourteen juices alone cost the whole $280$ baht.
 = $20x + 35y \le 280$
 ?? 20*14==280 and 35*8==280
 (b) [2] Graph the solutions for $x \ge 0$ and $y \ge 0$.
+~plan Two intercepts fix the boundary line. Both amounts start from zero.
 >> Intercepts $(14, 0)$ and $(0, 8)$ || Set one variable to zero at a time. || M1
+~rule Intercepts | first $y = 0$, then $x = 0$
 >> [[plot 0 16 0 10 | grid | under 8-4*x/7 ; 0 14 | seg 0,8 14,0 | pt 14,0 n (14, 0) | pt 0,8 ne (0, 8) | xl juices | yl sandwiches]] || Join them with a solid line and shade below. || A1
+~check The origin, buying nothing, is inside the shaded triangle.
 = Shaded triangle under the line
 ?? 8-R(4,7)*14==0
 (c) [2] Can Ana buy $6$ juices and $4$ sandwiches? Show why.
+~plan Substitute the order into the left side and compare with the money.
 >> $20(6) + 35(4) = 260$ || Put the numbers into the left side. || M1
 >> Yes, because $260 \le 280$ || Compare with the limit. || R1
+~rule Solution of an inequality | $x = 6$ and $y = 4$
+~check The order leaves $20$ baht unspent.
 = Yes
 ?? 20*6+35*4==260

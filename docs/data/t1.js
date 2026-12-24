@@ -3902,7 +3902,8 @@ window.UNITS.t1={
            "$a(b \\pm c) = ab \\pm ac$",
            "read backwards, with $a = x - 5$"
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$(x - 5)(2x - 3)(2x + 3)$",

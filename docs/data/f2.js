@@ -4447,7 +4447,8 @@ window.UNITS.f2={
          "$m_2 = m_1$",
          "$m_1 = 2$"
         ]
-       ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
       },
       {
        "w": "$k = -6$",

@@ -1560,7 +1560,8 @@ window.UNITS.t4={
            "$A = \\dfrac12 bh$",
            "$b = 8$, and the height is $5.506$"
           ]
-         ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
         },
         {
          "w": "$110$ cm$^2$",

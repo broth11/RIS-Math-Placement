@@ -1063,8 +1063,7 @@ window.UNITS.f5={
            "$y = mx + b$",
            "$m = -10$, $b = 80$"
           ]
-         ],
-         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+         ]
         },
         {
          "k": "At $t = 6$ this gives $20$ liters, matching the second point."

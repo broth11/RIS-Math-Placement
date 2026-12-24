@@ -2239,8 +2239,7 @@ window.UNITS.t2={
          "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
          "$p = 2$, $q = 3$, $a = 2$"
         ]
-       ],
-       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+       ]
       },
       {
        "k": "Estimate: $\\sqrt8 + \\sqrt{18} \\approx 2.83 + 4.24 = 7.07$, and $5\\sqrt2 \\approx 7.07$."

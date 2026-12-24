@@ -3,61 +3,91 @@ Turn words into inequalities and show the solutions on a number line.
 @@mcq Definition
 On a number line, an open circle at $3$ means
 * $3$ is not a solution :: Open circles go with $<$ and $>$.
-- $3$ is a solution :: A closed circle shows that.
-- $3$ is the only solution :: An inequality has many solutions.
-- there are no solutions :: The shading shows the solutions.
+- $3$ is a solution :: A closed circle shows that. ::: Read an open circle as a closed one.
+- $3$ is the only solution :: An inequality has many solutions. ::: Took the circle to be the whole answer.
+- there are no solutions :: The shading shows the solutions. ::: Took "not included" to mean that nothing works.
+~plan The circle tells whether the end value belongs. Recall what an open one means.
 >> [[nl 0 8 1 | (3,oo)]] || The graph of x > 3. The number 3 itself is not included.
 >> Open circle: the end value is left out || Recall the graph symbols.
+~rule Circles on a number line | an open circle at $3$
+~why An open circle marks where the shading ends without counting that value.
+~check The graph of $x > 3$ has this circle, and $3 > 3$ is false.
 @@mcq Key idea
 Which inequality says "you must be at least $12$ years old"?
 * $a \ge 12$ :: "At least" includes $12$.
-- $a > 12$ :: This leaves out $12$.
-- $a \le 12$ :: This means at most $12$.
-- $a < 12$ :: This means under $12$.
+- $a > 12$ :: This leaves out $12$. ::: Left out the boundary age.
+- $a \le 12$ :: This means at most $12$. ::: Read "at least" as "at most".
+- $a < 12$ :: This means under $12$. ::: Reversed the direction and left out the boundary.
+~plan Ask two things: is $12$ itself allowed, and are older or younger ages allowed?
 >> [[nl 8 16 1 | [12,oo)]] || The closed circle shows that 12 is included.
 >> At least $12$ means $12$ or more || Translate the phrase.
+~rule Words for inequalities | "at least" $12$
+~check A $12$ year old and a $15$ year old both pass, and an $11$ year old does not.
 @@mcq Common mistake
 A student graphs $x < -2$ by shading to the right of $-2$. What is wrong?
 * Numbers less than $-2$ are to the left :: For example $-3 < -2$.
-- The circle should be closed :: $-2$ is not included.
-- Negative numbers cannot be graphed :: Every real number has a place.
-- Nothing is wrong :: Test $0$: $0 < -2$ is false.
+- The circle should be closed :: $-2$ is not included. ::: Confused $<$ with $\le$.
+- Negative numbers cannot be graphed :: Every real number has a place. ::: Thought a number line has no room for numbers below zero.
+- Nothing is wrong :: Test $0$: $0 < -2$ is false. ::: Did not test a number from the shaded side.
+~plan Take one number from each side of $-2$ and see which makes the statement true.
 >> [[nl -6 4 1 | (-oo,-2)]] || The graph of x < −2.
 >> $-3 < -2$ is true and $0 < -2$ is false || Test a point on each side.
+~rule Solution of an inequality | try $-3$ and then $0$
+~check Smaller numbers lie to the left on a number line, matching the result.
 @@frq Basic | From words
 (a) [2] Write an inequality for "a number $n$ decreased by $4$ is more than $9$".
+~plan Translate one phrase at a time: first what is done to $n$, then the comparison.
 >> $n - 4 > 9$ || "Decreased by" means subtract. || M1
 >> Strict, because "more than" excludes $9$ || Choose the sign from the words. || A1
+~rule Words for inequalities | "more than" $9$
+~check A large $n$ such as $20$ gives $16$, which is more than $9$.
 = $n - 4 > 9$
 ?? 14-4>9
 (b) [1] Is $13$ a solution?
+~plan Put the value in and ask whether the statement is true.
 >> $13 - 4 = 9$, which is not more than $9$ || Put $13$ into the inequality. || A1
+~rule Solution of an inequality | $n = 13$
+~check The next whole number, $14$, gives $10$ and does work.
 = No
 ?? not (13-4>9)
 @@frq On-level | Read a graph
 [[nl -6 6 | (-oo,4]]]
 
 (a) [2] Write the inequality shown, using $x$.
+~plan Read two things from the picture: the kind of circle and the direction of the shading.
 >> Closed circle at $4$ and shading to the left || Read the end and the direction. || M1
+~rule Circles on a number line | a closed circle at $4$
 >> $x \le 4$ || Write the inequality. || A1
+~check The number $0$ is shaded and $0 \le 4$ is true.
 = $x \le 4$
 ?? 4<=4
 (b) [2] A lift carries at most $630$ kg. It already holds $185$ kg. Write an inequality for the extra mass $m$.
+~plan What is already in the lift plus the extra mass must stay within the limit.
 >> $185 + m \le 630$ || "At most" means less than or equal to. || M1
+~rule Words for inequalities | "at most" $630$
 >> Also $m \ge 0$ || A mass cannot be negative. || R1
+~skip rule: this is common sense about mass
+~check An extra $445$ kg fills the lift exactly to $630$ kg.
 = $185 + m \le 630$
 ?? 185+445<=630
 @@frq Advanced | Two conditions
 A parcel is accepted if its mass $m$ kg is more than $0$ and no more than $20$.
 (a) [2] Write this as two inequalities.
+~plan Each phrase about the mass gives one inequality.
 >> $m > 0$ || Turn "more than $0$" into a symbol. || A1
+~rule Words for inequalities | "more than" $0$
 >> $m \le 20$ || Turn "no more than $20$" into a symbol. || A1
+~rule Words for inequalities | "no more than" $20$ means at most $20$
 >> [[nl -4 24 4 | (0,20]]] || 0 is not included and 20 is included.
+~check A parcel of $20$ kg is accepted, and one of $0$ kg is not.
 = $m > 0$ and $m \le 20$
 ?? 20<=20
 (b) [2] How many whole-number masses are accepted?
+~plan List the whole numbers from the first that is allowed to the last.
 >> Whole numbers from $1$ to $20$ || Leave out $0$ and keep $20$. || M1
 >> $20$ || Count them. || A1
+~skip rule: this is counting
+~check Counting from $1$ to $20$ gives exactly as many numbers as the last one.
 = $20$
 ?? len([m for m in range(-5,40) if m>0 and m<=20])==20
 
@@ -66,63 +96,92 @@ Add or subtract the same number on both sides; the sign stays the same.
 @@mcq First step
 To solve $x - \dfrac{3}{4} > 2$,
 * add $\dfrac34$ to both sides :: This undoes the subtraction.
-- subtract $\dfrac34$ from both sides :: That makes $x - \tfrac32$.
-- multiply both sides by $\dfrac34$ :: The $\tfrac34$ is not multiplying $x$.
-- reverse the sign :: Adding never reverses the sign.
+- subtract $\dfrac34$ from both sides :: That makes $x - \tfrac32$. ::: Repeated the subtraction instead of undoing it.
+- multiply both sides by $\dfrac34$ :: The $\tfrac34$ is not multiplying $x$. ::: Treated a subtraction as a multiplication.
+- reverse the sign :: Adding never reverses the sign. ::: Turned the sign although nothing negative multiplies or divides.
+~plan Look at what is done to $x$ and do the opposite to both sides.
 >> $x > 2 + \dfrac34$ || Undo the subtraction.
+~rule Adding to both sides | add $\tfrac34$
+~check A value such as $x = 3$ gives $2.25 > 2$, which is true.
 @@mcq Key idea
 What happens to the inequality sign when you subtract a negative number from both sides?
 * It stays the same :: Only multiplying or dividing by a negative reverses it.
-- It reverses :: Reversal is not caused by adding or subtracting.
-- It becomes an equals sign :: The relation is still an inequality.
-- It disappears :: The inequality must be kept.
+- It reverses :: Reversal is not caused by adding or subtracting. ::: Saw a negative and reversed, although nothing is multiplied.
+- It becomes an equals sign :: The relation is still an inequality. ::: Thought that subtracting changes the kind of statement.
+- It disappears :: The inequality must be kept. ::: Dropped the comparison itself.
+~plan Only multiplying or dividing by a negative turns the sign, so check which operation this is.
 >> Adding or subtracting keeps the order || Recall the property.
+~rule Adding to both sides | $c$ may be negative too
+~check Taking $-5$ from both sides of $2 < 3$ gives $7 < 8$, still true.
 @@mcq Common mistake
 A student solves $5 < x + 8$ and writes $x < -3$. What went wrong?
 * The sides were swapped without turning the sign: $x > -3$ :: $-3 < x$ means $x > -3$.
-- $8$ should be added :: Subtract $8$ to undo $+8$.
-- The answer should be $x > 13$ :: $5 - 8 = -3$.
-- Nothing went wrong :: Test $x = 0$: $5 < 8$ is true.
+- $8$ should be added :: Subtract $8$ to undo $+8$. ::: Added where the $8$ needs to be taken away.
+- The answer should be $x > 13$ :: $5 - 8 = -3$. ::: Added $8$ to $5$.
+- Nothing went wrong :: Test $x = 0$: $5 < 8$ is true. ::: Did not test a value of $x$.
+~plan Solve with the variable where it is, then read the statement from the side of $x$.
 >> [[nl -8 4 1 | (-3,oo)]] || The graph of x > −3.
 >> $5 - 8 < x$, so $x > -3$ || Read the inequality from the variable's side.
+~rule Adding to both sides | subtract $8$
+~check The student's answer leaves out $x = 0$, although $5 < 0 + 8$ is true.
 ?? 5<0+8
 @@frq Basic | One step
 Solve and graph each inequality.
 (a) [2] $x + 6 \le 2$
+~plan Undo the addition with a subtraction. The sign does not change.
 >> $x \le 2 - 6$ || Subtract $6$ from both sides. || M1
+~rule Adding to both sides | subtract $6$
 >> $x \le -4$ || Work out the right side. || A1
 >> [[nl -8 2 1 | (-oo,-4]]]
+~check At the end value, $-4 + 6$ is exactly $2$.
 = $x \le -4$
 ?? -4+6<=2
 (b) [2] $y - 9 > -5$
+~plan Undo the subtraction with an addition.
 >> $y > -5 + 9$ || Add $9$ to both sides. || M1
+~rule Adding to both sides | add $9$
 >> $y > 4$ || Work out the right side. || A1
 >> [[nl 0 9 1 | (4,oo)]]
+~check The value $y = 10$ gives $1$, which is greater than $-5$.
 = $y > 4$
 ?? 5-9>-5
 @@frq On-level | Fractions and decimals
 (a) [2] Solve $-2.6 \ge n - 4.1$.
+~plan Add $4.1$ to free $n$, then turn the statement round so that $n$ comes first.
 >> $-2.6 + 4.1 \ge n$ || Add $4.1$ to both sides. || M1
+~rule Adding to both sides | add $4.1$
 >> $n \le 1.5$ || Write the variable first. || A1
 >> [[nl -1 4 0.5 | (-oo,1.5]]]
+~check At $n = 1.5$ both sides of the first statement are $-2.6$.
 = $n \le 1.5$
 ?? abs((-2.6+4.1)-1.5)<1e-9
 (b) [2] Solve $p + \dfrac{2}{3} < \dfrac{1}{4}$.
+~plan Subtract $\tfrac23$ from both sides, using a common denominator.
 >> $p < \dfrac14 - \dfrac23$ || Subtract $\tfrac23$ from both sides. || M1
+~rule Adding to both sides | subtract $\tfrac23$
 >> $p < -\dfrac{5}{12}$ || Use twelfths. || A1
+~rule Adding fractions | $\dfrac{3}{12} - \dfrac{8}{12}$
+~check A clearly smaller $p$, such as $-1$, gives $-\tfrac13$, below $\tfrac14$.
 = $p < -\dfrac{5}{12}$
 ?? R(1,4)-R(2,3)==R(-5,12)
 @@frq Advanced | A budget
 You have $500$ baht. You have spent $285$ baht and want to keep at least $60$ baht for the bus.
 (a) [3] Write and solve an inequality for the extra amount $s$ you can spend.
+~plan Money spent, extra spending and bus money together cannot exceed what you have.
 >> $285 + s + 60 \le 500$ || All the spending and the bus money fit inside $500$. || M1
+~rule Words for inequalities | "at least" $60$ must remain
 >> $s + 345 \le 500$ || Add the known amounts. || M1
 >> $s \le 155$ || Subtract $345$ from both sides. || A1
+~rule Adding to both sides | subtract $345$
 >> [[nl 0 200 20 | [0,155]]] || The extra amount cannot be negative.
+~check Spending $155$ more leaves exactly $60$ baht.
 = $s \le 155$
 ?? 285+155+60==500
 (b) [1] Can you buy something for $160$ baht?
+~plan Compare the price with the limit from (a).
 >> No, because $160 > 155$ || Compare with the limit. || A1
+~rule Solution of an inequality | $160$ does not satisfy $s \le 155$
+~check After paying $160$ only $55$ baht would be left for the bus.
 = No
 ?? 160>155
 
@@ -131,66 +190,94 @@ Multiply or divide both sides, reversing the sign when the number is negative.
 @@mcq Key idea
 When do you reverse the inequality sign?
 * When multiplying or dividing both sides by a negative number :: Negation reverses order.
-- When subtracting a number :: Order is kept.
-- When dividing by a positive number :: Order is kept.
-- When the answer is negative :: The sign of the answer does not matter.
+- When subtracting a number :: Order is kept. ::: Confused subtracting with multiplying by a negative.
+- When dividing by a positive number :: Order is kept. ::: Reversed for a division that keeps the order.
+- When the answer is negative :: The sign of the answer does not matter. ::: Looked at the sign of the answer, not of the number used.
+~plan Test the idea on two numbers whose order you know.
 >> $2 < 3$ but $-2 > -3$ || Test with two numbers.
+~rule Multiplying by a negative number | $c = -1$
+~check On a number line $-2$ lies to the right of $-3$.
 ?? -2>-3
 @@mcq First step
 To solve $-\dfrac{x}{4} \ge 3$,
 * multiply both sides by $-4$ and reverse the sign :: This gives $x \le -12$.
-- multiply both sides by $-4$ and keep the sign :: Multiplying by a negative reverses it.
-- multiply both sides by $4$ :: Then the left side is still negative.
-- add $4$ to both sides :: The $4$ is dividing.
+- multiply both sides by $-4$ and keep the sign :: Multiplying by a negative reverses it. ::: Forgot that the multiplier is negative.
+- multiply both sides by $4$ :: Then the left side is still negative. ::: Left the minus sign on $x$.
+- add $4$ to both sides :: The $4$ is dividing. ::: Tried to undo a division with an addition.
+~plan $x$ is divided by $-4$. Undo that by multiplying by $-4$, and watch the sign.
 >> [[nl -16 -8 1 | (-oo,-12]]] || The solution is x ≤ −12.
 >> $x \le -12$ || Multiply by $-4$ and turn the sign.
+~rule Multiplying by a negative number | $c = -4$
+~check Trying $x = -16$ gives $4 \ge 3$, which is true.
 ?? -(-12)/4>=3
 @@mcq Common mistake
 A student solves $5x < -20$ and writes $x > -4$. What is wrong?
 * Dividing by positive $5$ does not reverse the sign :: The answer is $x < -4$.
-- $-20 \div 5$ is $4$ :: It is $-4$.
-- The sign must reverse because $-20$ is negative :: Only the number you divide by matters.
-- Nothing is wrong :: Test $x = 0$: $0 < -20$ is false.
+- $-20 \div 5$ is $4$ :: It is $-4$. ::: Lost the sign of the quotient.
+- The sign must reverse because $-20$ is negative :: Only the number you divide by matters. ::: Judged by the number being divided instead of the divisor.
+- Nothing is wrong :: Test $x = 0$: $0 < -20$ is false. ::: Did not test a value of $x$.
+~plan Only the sign of the number you divide by decides whether the symbol turns.
 >> [[nl -8 0 1 | (-oo,-4)]] || The graph of x < −4. For example, 5(−5) = −25 is less than −20.
 >> $x < -4$ || Divide by $5$ and keep the sign.
+~rule Multiplying by a positive number | dividing by $5$
+~check The student's answer includes $x = 0$, but $0$ is not less than $-20$.
 ?? 5*(-5)<-20
 @@frq Basic | One step
 Solve each inequality.
 (a) [2] $6x \le 42$
+~plan Divide by the coefficient. It is positive, so the symbol stays.
 >> $x \le 42 \div 6$ || Divide both sides by $6$. || M1
+~rule Multiplying by a positive number | dividing by $6$
 >> $x \le 7$ || Keep the sign, since $6 > 0$. || A1
 >> [[nl 2 10 1 | (-oo,7]]]
+~check Six sevens are $42$, so the end value is included.
 = $x \le 7$
 ?? 6*7<=42
 (b) [2] $-3y < 18$
+~plan The coefficient is negative, so the symbol turns when you divide.
 >> $y > 18 \div (-3)$ || Divide by $-3$ and reverse the sign. || M1
+~rule Multiplying by a negative number | dividing by $-3$
 >> $y > -6$ || Work out the quotient. || A1
 >> [[nl -9 0 1 | (-6,oo)]]
+~check At $y = 0$ the left side is $0$, which is below $18$.
 = $y > -6$
 ?? -3*(-5)<18
 @@frq On-level | Fraction coefficients
 (a) [2] Solve $-\dfrac{2}{5}w > 8$.
+~plan Multiply by the reciprocal of $-\tfrac25$, and turn the symbol because it is negative.
 >> $w < 8 \times \left(-\dfrac52\right)$ || Multiply by the reciprocal and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -\tfrac52$
 >> $w < -20$ || Work out the product. || A1
 >> [[nl -26 -14 2 | (-oo,-20)]]
+~check With $w = -25$ the left side is $10$, and $10 > 8$.
 = $w < -20$
 ?? -R(2,5)*(-21)>8
 (b) [2] Solve $\dfrac{m}{-1.5} \le -4$.
+~plan $m$ is divided by a negative decimal, so multiply by it and turn the symbol.
 >> $m \ge (-4)(-1.5)$ || Multiply by $-1.5$ and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -1.5$
 >> $m \ge 6$ || Work out the product. || A1
 >> [[nl 2 11 1 | [6,oo)]]
+~check Choosing $m = 9$ gives $-6$, which is at most $-4$.
 = $m \ge 6$
 ?? 6/(-1.5)<=-4
 @@frq Advanced | A letter as coefficient
 Let $a < 0$.
 (a) [2] Solve $ax > 6a$ for $x$.
+~plan $a$ is negative, so dividing by it turns the symbol.
 >> $x < 6$ || Divide by $a$ and reverse the sign, since $a < 0$. || M1
+~rule Multiplying by a negative number | $c = a$
 >> Check with $a = -1$, $x = 0$: $0 > -6$ is true || Test a value. || A1
+~check A value outside, such as $x = 10$, gives $-10 > -6$, which is false.
 = $x < 6$
 ?? (-1)*0>6*(-1)
 (b) [2] What would the answer be if $a > 0$?
+~plan The same division, now by a positive number.
 >> $x > 6$ || Divide by $a$ and keep the sign. || M1
->> The sign of the coefficient decides the direction || State the rule. || R1
+~rule Multiplying by a positive number | $c = a$
+>> The sign of the coefficient decides the direction || Summarize the two cases. || R1
+~skip rule: this states the conclusion
+~check With $a = 2$, the value $x = 7$ gives $14 > 12$.
 = $x > 6$
 ?? 2*7>6*2
 
@@ -199,65 +286,96 @@ Solve like an equation, watching for a negative multiplier and for special cases
 @@mcq Conclusion
 Solving $2(x + 1) > 2x - 3$ leads to $2 > -3$. The solution is
 * all real numbers :: The statement is true for every $x$.
-- no solution :: The statement is true, not false.
-- $x > -3$ :: The $x$ terms cancel.
-- $x = 2$ :: There is no single value.
+- no solution :: The statement is true, not false. ::: Read a true statement as a false one.
+- $x > -3$ :: The $x$ terms cancel. ::: Turned the final numbers into a limit on $x$.
+- $x = 2$ :: There is no single value. ::: Expected a single value from an inequality.
+~plan When every $x$ cancels, ask only whether what remains is true.
 >> [[nl -4 4 1 | (-oo,oo)]] || Every number on the line is a solution.
 >> A true statement means every $x$ works || Read the final statement.
+~rule Solution of an inequality | $2 > -3$ holds for every $x$
+~check At $x = 100$ the two sides are $202$ and $197$.
 ?? 2>-3
 @@mcq First step
 To solve $7 - 3x \ge 19$,
 * subtract $7$ from both sides :: This isolates the $x$ term.
-- divide both sides by $7$ :: The $7$ is added, not multiplied.
-- add $3x$ only to the left :: Both sides must change.
-- reverse the sign first :: Reverse only when dividing by $-3$.
+- divide both sides by $7$ :: The $7$ is added, not multiplied. ::: Divided by a number that is being added.
+- add $3x$ only to the left :: Both sides must change. ::: Changed one side only.
+- reverse the sign first :: Reverse only when dividing by $-3$. ::: Turned the symbol before any negative multiplier was used.
+~plan Clear the added number first, then deal with the coefficient of $x$.
 >> $-3x \ge 12$, so $x \le -4$ || Subtract $7$, then divide by $-3$.
+~rule Multiplying by a negative number | dividing by $-3$
+~check At $x = -4$ the left side is exactly $19$.
 ?? 7-3*(-4)>=19
 @@mcq Common mistake
 A student expands $-2(x - 5) < 4$ as $-2x - 10 < 4$. What is wrong?
 * $-2 \times (-5) = 10$ :: The correct line is $-2x + 10 < 4$.
-- $-2 \times x = 2x$ :: The product is $-2x$.
-- The sign must reverse when expanding :: Expanding does not change the inequality.
-- Nothing is wrong :: A negative times a negative is positive.
+- $-2 \times x = 2x$ :: The product is $-2x$. ::: Lost the sign on the first product.
+- The sign must reverse when expanding :: Expanding does not change the inequality. ::: Turned the symbol although no side was multiplied.
+- Nothing is wrong :: A negative times a negative is positive. ::: Missed the sign of the second product.
+~plan Expanding multiplies both terms in the bracket by $-2$, signs included.
 >> $-2x + 10 < 4$, so $x > 3$ || Multiply out with signs, then solve.
+~rule Distributive property | $-2$ multiplies $x$ and $-5$
+~check At $x = 4$ the original left side is $2$, below $4$.
 ?? -2*(4-5)<4
 @@frq Basic | Two steps
 Solve each inequality.
 (a) [2] $4x - 7 > 13$
+~plan Undo the subtraction, then the multiplication.
 >> $4x > 20$ || Add $7$ to both sides. || M1
+~rule Adding to both sides | add $7$
 >> $x > 5$ || Divide by $4$. || A1
+~rule Multiplying by a positive number | dividing by $4$
 >> [[nl 1 10 1 | (5,oo)]]
+~check The test value $x = 6$ gives $17$, above $13$.
 = $x > 5$
 ?? 4*6-7>13
 (b) [2] $\dfrac{n}{-2} + 3 \le 8$
+~plan Remove the $3$ first. The last step multiplies by a negative.
 >> $\dfrac{n}{-2} \le 5$ || Subtract $3$. || M1
+~rule Adding to both sides | subtract $3$
 >> $n \ge -10$ || Multiply by $-2$ and reverse the sign. || A1
+~rule Multiplying by a negative number | $c = -2$
 >> [[nl -14 -4 1 | [-10,oo)]]
+~check Setting $n = 0$ gives $3$, and $3 \le 8$.
 = $n \ge -10$
 ?? (-10)/(-2)+3<=8
 @@frq On-level | Variables on both sides
 (a) [3] Solve $5(x - 2) \ge 8x + 11$.
+~plan Expand, then gather $x$ on one side and the numbers on the other.
 >> $5x - 10 \ge 8x + 11$ || Multiply out the bracket. || M1
+~rule Distributive property | $5$ multiplies $x$ and $-2$
 >> $-3x \ge 21$ || Subtract $8x$ and add $10$. || M1
 >> $x \le -7$ || Divide by $-3$ and reverse the sign. || A1
+~rule Multiplying by a negative number | dividing by $-3$
 >> [[nl -12 -2 1 | (-oo,-7]]]
+~check Both sides equal $-45$ at the end value $-7$.
 = $x \le -7$
 ?? 5*(-7-2)>=8*(-7)+11
 (b) [2] Solve $3(2x + 1) < 6x - 4$.
+~plan Expand and collect. Watch what happens to the $x$ terms.
 >> $6x + 3 < 6x - 4$, so $3 < -4$ || Multiply out and subtract $6x$. || M1
+~rule Distributive property | $3$ multiplies $2x$ and $1$
 >> No solution || The statement is false for every $x$. || A1
+~check The left side is always $7$ more than the right, so it is never smaller.
 = No solution
 ?? not (3<-4)
 @@frq Advanced | Letters
 (a) [3] Solve $3x + c \le x + 7c$ for $x$ in terms of $c$.
+~plan Treat $c$ like a known number: $x$ terms on one side, $c$ terms on the other.
 >> $3x - x \le 7c - c$ || Collect $x$ on one side and $c$ on the other. || M1
+~rule Adding to both sides | subtract $x$ and $c$
 >> $2x \le 6c$ || Combine like terms on each side. || M1
 >> $x \le 3c$ || Divide by $2$. || A1
+~rule Multiplying by a positive number | dividing by $2$
+~check With $c = 1$ and $x = 3$, both sides of the first statement are $10$.
 = $x \le 3c$
 ?? 3*3+1==3+7*1
 (b) [2] For which value of $k$ does $kx + 2 > 4x + 2$ have no solution?
+~plan No solution needs the $x$ terms to vanish and leave something false.
 >> $(k - 4)x > 0$ || Collect the $x$ terms. || M1
+~rule Adding to both sides | subtract $4x$ and $2$
 >> $k = 4$, because $0 > 0$ is false || The coefficient must vanish. || R1
+~check With $k = 5$ the value $x = 1$ works, so solutions exist there.
 = $k = 4$
 ?? not (4*5+2>4*5+2)
 
@@ -266,63 +384,91 @@ Draw the boundary line, decide solid or dashed, and shade the side that works.
 @@mcq Definition
 The boundary of $y \ge 2x - 1$ is drawn
 * solid :: Points on the line satisfy $\ge$.
-- dashed :: Dashed lines are for $<$ and $>$.
-- not at all :: The line separates the two sides.
-- as two lines :: There is one boundary.
+- dashed :: Dashed lines are for $<$ and $>$. ::: Used the style of line for a strict symbol.
+- not at all :: The line separates the two sides. ::: Thought the line is only a guide.
+- as two lines :: There is one boundary. ::: Counted the two sides as two boundaries.
+~plan The symbol decides the line style: are points on the line solutions?
 >> [[plot -6 6 -4.5 4.5 | grid | half 2,-1 >=]] || The line is solid because points on it are solutions.
 >> $\ge$ includes the line || Match the sign with the line style.
+~rule Boundary line | the symbol is $\ge$
+~check The point $(0, -1)$ is on the line, and $-1 \ge -1$ is true.
 @@mcq First step
 To decide which side of $3x + 2y < 6$ to shade,
 * test $(0, 0)$ in the inequality :: $0 < 6$ is true, so shade the side with the origin.
-- always shade below :: The side depends on the inequality.
-- shade the side with the larger numbers :: Test a point instead.
-- shade both sides :: Only one side works.
+- always shade below :: The side depends on the inequality. ::: Shaded by habit without testing.
+- shade the side with the larger numbers :: Test a point instead. ::: Chose a side by size instead of by truth.
+- shade both sides :: Only one side works. ::: Forgot that only one side makes the statement true.
+~plan Pick an easy point off the line and see whether it makes the statement true.
 >> [[plot -4 6 -3 5 | grid | half -1.5,3 < | pt 0,0 sw (0, 0)]] || (0, 0) makes 0 < 6 true, so the side with (0, 0) is shaded.
 >> $3(0) + 2(0) = 0 < 6$ || Test a point not on the line.
+~rule Test point | the origin $(0, 0)$
+~check A point on the other side, $(4, 4)$, gives $20$, which is not below $6$.
 ?? 0<6
 @@mcq Common mistake
 A student rewrites $-y > x - 3$ as $y > -x + 3$. What is wrong?
 * Dividing by $-1$ reverses the sign: $y < -x + 3$ :: The inequality must turn.
-- $x$ keeps its sign :: Every term is divided by $-1$.
-- The $3$ should be $-3$ :: $-3 \div (-1) = 3$.
-- Nothing is wrong :: Test $(0, 0)$: $0 > 3$ is false.
+- $x$ keeps its sign :: Every term is divided by $-1$. ::: Divided only the $y$ term.
+- The $3$ should be $-3$ :: $-3 \div (-1) = 3$. ::: Mishandled the sign of the constant.
+- Nothing is wrong :: Test $(0, 0)$: $0 > 3$ is false. ::: Kept the symbol while dividing by $-1$.
+~plan Making $y$ positive means dividing every term by $-1$, which also turns the symbol.
 >> [[plot -6 6 -4.5 4.5 | grid | half -1,3 <]] || The solutions are below the line y = −x + 3.
 >> $y < -x + 3$ || Divide by $-1$ and turn the sign.
+~rule Multiplying by a negative number | $c = -1$
+~check At $(0, 0)$ the first statement and $y < -x + 3$ are both true, but the student's $0 > 3$ is not.
 ?? 0<-0+3
 @@frq Basic | Is it a solution
 The inequality is $y > x - 4$.
 (a) [2] Is $(3, 0)$ a solution?
+~plan A point is a solution if its coordinates make the statement true.
 >> $0 > 3 - 4 = -1$ || Substitute the point. || M1
+~rule Solution of an inequality | $x = 3$ and $y = 0$
 >> Yes || The statement is true. || A1
 >> [[plot -4 8 -5 4 | grid | half 1,-4 > | pt 3,0 n (3, 0)]] || (3, 0) is in the shaded region.
+~check On the graph the point lies above the dashed line.
 = Yes
 ?? 0>3-4
 (b) [2] Is $(5, 1)$ a solution?
+~plan Substitute, and notice what it means if the two sides come out equal.
 >> $1 > 5 - 4 = 1$ is false || Substitute the point. || M1
+~rule Solution of an inequality | $x = 5$ and $y = 1$
 >> No, it lies on the dashed line || A strict sign leaves out the line. || A1
+~rule Boundary line | the symbol is $>$
+~why A dashed line shows where the region ends, without counting its points.
 >> [[plot -4 8 -5 4 | grid | half 1,-4 > | pt 5,1 e (5, 1)]] || (5, 1) is on the dashed line, so it is not included.
+~check Raising the point just a little, to $(5, 2)$, would make it a solution.
 = No
 ?? not (1>5-4)
 @@frq On-level | Read the graph
 [[plot -6 6 -4.5 4.5 | grid | half 1,-1 >= | @ 0,-1 2,1]]
 
 (a) [3] Write the inequality shown.
+~plan Find the line from the two points, then read its style and the shaded side.
 >> Line: $y = x - 1$ || Use the two marked points. || M1
+~rule Slope-intercept form | slope $1$ and intercept $-1$
 >> Solid line, shaded above || Read the style and the side. || M1
+~rule Boundary line | a solid line means $\ge$ or $\le$
 >> $y \ge x - 1$ || Write the inequality. || A1
+~check The origin is in the shaded region, and $0 \ge -1$ is true.
 = $y \ge x - 1$
 ?? 1>=2-1
 @@frq Advanced | A constraint
 Tickets cost $80$ baht for students and $150$ baht for adults. A group can spend at most $1200$ baht.
 (a) [2] Write an inequality for $s$ students and $a$ adults.
+~plan Each group costs its price times its number, and the sum must fit the budget.
 >> $80s + 150a \le 1200$ || Total cost is at most the budget. || M1
+~rule Words for inequalities | "at most" $1200$
 >> With $s \ge 0$, $a \ge 0$ || Counts cannot be negative. || A1
+~skip rule: this is common sense about counting people
+~check Six students and four adults cost $1080$ baht, within the budget.
 = $80s + 150a \le 1200$
 ?? 80*6+150*4<=1200
 (b) [3] If $4$ adults go, what is the largest number of students?
+~plan Put in the number of adults, solve for students, then round sensibly.
 >> $80s + 600 \le 1200$ || Substitute $a = 4$. || M1
 >> $s \le 7.5$ || Subtract $600$ and divide by $80$. || M1
+~rule Multiplying by a positive number | dividing by $80$
 >> $7$ students || Round down to a whole number. || A1
 >> [[plot 0 18 0 10 | half -0.5333,8 <= | ha 4 | pt 7,4 n (7, 4) | xl students s | yl adults a]] || Along the dashed line a = 4, the last whole number inside the region is s = 7.
+~check Seven students cost $560$, but eight would take the total to $1240$.
 = $7$
 ?? 80*7+600<=1200 and 80*8+600>1200

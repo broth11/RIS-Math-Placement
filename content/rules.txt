@@ -197,3 +197,13 @@ Cylinder surface area | $S = 2\pi r^2 + 2\pi r h$ | Two circles make the ends, a
 # Points on lines
 Point on a line | a point is on a line when its coordinates make the equation true | The line is the picture of every pair $(x, y)$ that satisfies the equation.
 Intercepts | on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$ | Every point on an axis has no distance from that axis.
+
+# Inequalities
+Words for inequalities | at least: $\ge$; at most: $\le$; more than: $>$; less than: $<$ | Ask whether the boundary value itself is allowed, then which side of it is allowed.
+Circles on a number line | $<$ and $>$: open circle; $\le$ and $\ge$: closed circle | A closed circle marks an end value that is itself a solution.
+Solution of an inequality | a value that makes the statement true | Substituting the value shows at once whether the statement holds.
+Adding to both sides | if $a < b$, then $a + c < b + c$, and the same for subtracting | Both sides move the same distance along the number line, so their order stays.
+Multiplying by a positive number | if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing | A positive factor stretches the number line without turning it, so the order stays.
+Multiplying by a negative number | if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing | A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$.
+Boundary line | $\le$ and $\ge$: solid line; $<$ and $>$: dashed line | A solid line says that the points on it are solutions too.
+Test point | a point that makes the inequality true lies in the shaded region | The boundary splits the plane, and all points on one side give the same result.
