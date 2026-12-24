@@ -29,7 +29,7 @@ Approved by Ben on 24 December 2026. The solution should show how to think, not 
 | **What the wrong options show** | Hidden until clicked, after the answer of a multiple choice question | One line for each wrong option: the mistake that leads to it, and the correct idea. |
 
 - Each part of an FRQ opens with a heading row: "Part (b)" on the left and its answer on the right. The last answer is a green row that names its part: "Answer to (b)". A gray band across both columns separates one part from the next, so two answers never touch. The page adds all of this, so do not write it in a content file.
-- The key to the mark letters (M, A, R, AG) is behind an (i) button beside the word "Solution".
+- The key to the mark letters (M, A, R, AG) is behind an (i) button to the left of "Hide solution". There is no row of column headings above the parts.
 - A step reads in this order: instruction, rule, working, then "Why this works".
 - A step that is only arithmetic needs no rule.
 - A plan can include a small chain when the route is the hard part, such as area ($\times k^2$), square root, length ($\times k$), cube, volume ($\times k^3$).
