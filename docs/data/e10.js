@@ -1154,17 +1154,20 @@ window.UNITS.e10={
     {
      "t": "$7x^{12}$",
      "fb": "Multiply $2 \\cdot 5$ and add $3 + 4$.",
-     "ok": false
+     "ok": false,
+     "y": "Mixed up what to do with numbers and exponents."
     },
     {
      "t": "$7x^7$",
      "fb": "The numbers are multiplied.",
-     "ok": false
+     "ok": false,
+     "y": "Added the coefficients when they are multiplied."
     },
     {
      "t": "$10x^{12}$",
      "fb": "The exponents are added, not multiplied.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the exponents, which is for a power of a power."
     },
     {
      "t": "$10x^7$",
@@ -1174,8 +1177,22 @@ window.UNITS.e10={
    ],
    "sol": [
     {
+     "p": "Group the numbers together and the powers of $x$ together."
+    },
+    {
      "w": "$2 \\cdot 5 = 10$ and $x^3 \\cdot x^4 = x^7$",
-     "r": "Numbers with numbers, then like bases."
+     "r": "Numbers with numbers, then like bases.",
+     "rules": [
+      [
+       "Product rule",
+       "$a^m \\cdot a^n = a^{m+n}$",
+       "$a = x$, $m = 3$, $n = 4$"
+      ]
+     ],
+     "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+    },
+    {
+     "k": "At $x = 1$ both forms equal $10$."
     }
    ],
    "marks": 1,
@@ -1193,12 +1210,14 @@ window.UNITS.e10={
     {
      "t": "$-12$",
      "fb": "A power is not multiplication by the exponent.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the base by the exponent."
     },
     {
      "t": "$-64$",
      "fb": "A negative exponent does not make the number negative.",
-     "ok": false
+     "ok": false,
+     "y": "Made the value negative."
     },
     {
      "t": "$\\dfrac1{64}$",
@@ -1208,13 +1227,28 @@ window.UNITS.e10={
     {
      "t": "$\\dfrac1{12}$",
      "fb": "$4^3 = 64$.",
-     "ok": false
+     "ok": false,
+     "y": "Took the reciprocal of $3 \\times 4$."
     }
    ],
    "sol": [
     {
+     "p": "A negative exponent says to take one over the power."
+    },
+    {
      "w": "$4^{-3} = \\dfrac{1}{4^3} = \\dfrac1{64}$",
-     "r": "A negative exponent means one over the power."
+     "r": "Take the reciprocal.",
+     "rules": [
+      [
+       "Negative exponent",
+       "$a^{-n} = \\dfrac{1}{a^n}$",
+       "$a = 4$, $n = 3$"
+      ]
+     ],
+     "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+    },
+    {
+     "k": "Multiplying by $4^3 = 64$ gives back $1$."
     }
    ],
    "marks": 1,
@@ -1275,14 +1309,36 @@ window.UNITS.e10={
      "text": "Simplify $(3a^2)^3$.",
      "sol": [
       {
+       "p": "The power outside applies to both factors inside the bracket."
+      },
+      {
        "w": "$3^3 \\cdot (a^2)^3$",
        "r": "Raise each factor to the power.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$3$ and $a^2$, with $n = 3$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
       },
       {
        "w": "$27a^6$",
        "r": "Multiply the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(a^2)^3 = a^6$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "With $a = 1$, $3^3 = 27$."
       }
      ],
      "ans": "$27a^6$"
@@ -1293,6 +1349,9 @@ window.UNITS.e10={
      "text": "Write $8 \\cdot 2^5$ as a single power of $2$.",
      "sol": [
       {
+       "p": "Write $8$ with base $2$, so that the two powers can be combined."
+      },
+      {
        "w": "$8 = 2^3$, so $2^3 \\cdot 2^5$",
        "r": "Write $8$ as a power.",
        "m": "M1"
@@ -1300,7 +1359,18 @@ window.UNITS.e10={
       {
        "w": "$2^8$",
        "r": "Add the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = 2$, $m = 3$, $n = 5$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "In numbers, $8 \\times 32 = 256 = 2^8$."
       }
      ],
      "ans": "$2^8$"
@@ -1325,14 +1395,28 @@ window.UNITS.e10={
      "text": "Simplify $\\dfrac{12y^9}{3y^4}$.",
      "sol": [
       {
+       "p": "Handle the numbers and the powers of $y$ separately."
+      },
+      {
        "w": "$\\dfrac{12}{3} = 4$ and $y^{9 - 4}$",
        "r": "Divide the numbers and subtract the exponents.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = y$, $m = 9$, $n = 4$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "$4y^5$",
        "r": "Put them together.",
        "m": "A1"
+      },
+      {
+       "k": "At $y = 1$ both forms equal $4$."
       }
      ],
      "ans": "$4y^5$"
@@ -1343,14 +1427,41 @@ window.UNITS.e10={
      "text": "Write $\\dfrac{m^2 n^0}{m^6}$ with a positive exponent.",
      "sol": [
       {
+       "p": "Remove the zero power first, then combine the powers of $m$."
+      },
+      {
        "w": "$m^{2 - 6} \\cdot 1 = m^{-4}$",
-       "r": "Subtract the exponents, and $n^0 = 1$.",
-       "m": "M1"
+       "r": "Subtract the exponents, and replace $n^0$ by $1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = m$, $m = 2$ and $n = 6$"
+        ],
+        [
+         "Zero exponent",
+         "$a^0 = 1$ when $a \\ne 0$",
+         "$a = n$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.\n$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
       },
       {
        "w": "$\\dfrac{1}{m^4}$",
-       "r": "Turn a negative exponent into a fraction.",
-       "m": "A1"
+       "r": "Turn the negative exponent into a fraction.",
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = m$, $n = 4$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "Cancelling two factors of $m$ leaves four underneath."
       }
      ],
      "ans": "$\\dfrac{1}{m^4}$"
@@ -1548,23 +1659,40 @@ window.UNITS.e10={
     {
      "t": "$24$",
      "fb": "A power of a power multiplies.",
-     "ok": false
+     "ok": false,
+     "y": "Added where they should multiply."
     },
     {
      "t": "$80$",
      "fb": "Solve $4k = 20$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the exponents instead of dividing."
     },
     {
      "t": "$16$",
      "fb": "The exponents multiply, they do not add.",
-     "ok": false
+     "ok": false,
+     "y": "Added the exponents, which belongs to multiplying powers."
     }
    ],
    "sol": [
     {
+     "p": "A power raised to a power multiplies the exponents. Match the result."
+    },
+    {
      "w": "$4k = 20$, so $k = 5$",
-     "r": "A power of a power multiplies the exponents."
+     "r": "Multiply the exponents and match them.",
+     "rules": [
+      [
+       "Power of a power",
+       "$(a^m)^n = a^{mn}$",
+       "$m = 4$, $n = k$"
+      ]
+     ],
+     "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+    },
+    {
+     "k": "Five groups of $x^4$ give twenty factors of $x$."
     }
    ],
    "marks": 1,
@@ -1582,7 +1710,8 @@ window.UNITS.e10={
     {
      "t": "$0 \\cdot 7$",
      "fb": "This is $0$.",
-     "ok": false
+     "ok": false,
+     "y": "A product with zero is zero."
     },
     {
      "t": "$(-7)^0$",
@@ -1592,18 +1721,34 @@ window.UNITS.e10={
     {
      "t": "$-7^0$",
      "fb": "This is $-(7^0) = -1$.",
-     "ok": false
+     "ok": false,
+     "y": "The exponent reaches only the $7$, so the sign stays."
     },
     {
      "t": "$7^1$",
      "fb": "This is $7$.",
-     "ok": false
+     "ok": false,
+     "y": "An exponent of one leaves the base unchanged."
     }
    ],
    "sol": [
     {
+     "p": "Decide what the base of each exponent is, especially where there is a minus sign."
+    },
+    {
      "w": "$(-7)^0 = 1$",
-     "r": "The bracket makes the whole $-7$ the base."
+     "r": "The bracket makes all of $-7$ the base.",
+     "rules": [
+      [
+       "Zero exponent",
+       "$a^0 = 1$ when $a \\ne 0$",
+       "$a = -7$"
+      ]
+     ],
+     "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+    },
+    {
+     "k": "Without the bracket the value would be $-1$."
     }
    ],
    "marks": 1,
@@ -1664,14 +1809,28 @@ window.UNITS.e10={
      "text": "Write the number in the second dish as one power of $5$.",
      "sol": [
       {
+       "p": "\"Times as many\" means multiply, and the bases already match."
+      },
+      {
        "w": "$5^4 \\cdot 5^6$",
-       "r": "Multiply the number in the first dish by $5^6$.",
+       "r": "Multiply the first number by $5^6$.",
        "m": "M1"
       },
       {
        "w": "$5^{10}$",
        "r": "Add the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = 5$, $m = 4$, $n = 6$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "Four factors of $5$ and six more make ten."
       }
      ],
      "ans": "$5^{10}$"
@@ -1682,14 +1841,28 @@ window.UNITS.e10={
      "text": "A square has sides of $5^3$ cm. Write its area as a power of $5$.",
      "sol": [
       {
+       "p": "The area of a square is its side multiplied by itself."
+      },
+      {
        "w": "$(5^3)^2$",
-       "r": "Area is side squared.",
+       "r": "Square the side.",
        "m": "M1"
       },
       {
        "w": "$5^6$ cm²",
        "r": "Multiply the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$a = 5$, $m = 3$, $n = 2$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "The side is $125$ cm, and $125^2 = 15625 = 5^6$."
       }
      ],
      "ans": "$5^6$"
@@ -1714,14 +1887,28 @@ window.UNITS.e10={
      "text": "Find $n$ if $\\dfrac{6^n}{6^3} = 6^5$.",
      "sol": [
       {
+       "p": "Simplify the left side to one power of $6$, then match exponents."
+      },
+      {
        "w": "$n - 3 = 5$",
        "r": "Subtract the exponents.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = 6$, $m = n$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "$n = 8$",
        "r": "Add $3$.",
        "m": "A1"
+      },
+      {
+       "k": "Eight factors with three cancelled leave five."
       }
      ],
      "ans": "$n = 8$"
@@ -1732,14 +1919,28 @@ window.UNITS.e10={
      "text": "Find $p$ if $3^p = \\dfrac1{81}$.",
      "sol": [
       {
+       "p": "Write the right side as a power of $3$ so the exponents can be compared."
+      },
+      {
        "w": "$81 = 3^4$, so $\\dfrac{1}{81} = 3^{-4}$",
        "r": "Write $81$ as a power of $3$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 3$, $n = 4$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$p = -4$",
        "r": "Match the exponents.",
        "m": "A1"
+      },
+      {
+       "k": "Then $3^{-4} = \\dfrac{1}{81}$."
       }
      ],
      "ans": "$p = -4$"

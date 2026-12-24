@@ -741,7 +741,8 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "opposite $9$, adjacent $a$"
           ]
-         ]
+         ],
+         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
         },
         {
          "w": "$a = \\dfrac{9}{\\tan 38^\\circ}$",
@@ -2648,7 +2649,8 @@ window.UNITS.t4={
            "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
            "opposite is the east distance, hypotenuse $12$"
           ]
-         ]
+         ],
+         "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
         },
         {
          "w": "$10.6$ km east",

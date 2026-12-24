@@ -669,7 +669,8 @@ window.UNITS.t3={
            "$y = kx$, so $\\dfrac{y}{x} = k$",
            "$x = 4$, $y = 52$, so $k = 13$"
           ]
-         ]
+         ],
+         "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
         },
         {
          "w": "$y = 13 \\times 30 = 390$",
@@ -1581,8 +1582,7 @@ window.UNITS.t3={
            "$a(b \\pm c) = ab \\pm ac$",
            ""
           ]
-         ],
-         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+         ]
         },
         {
          "w": "$h(x) = 2 + \\dfrac{13/2}{x - 3}$",
@@ -3294,8 +3294,7 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ],
-       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+       ]
       },
       {
        "k": "At $x = -1$: the bottom is $1 - 1 = 0$."

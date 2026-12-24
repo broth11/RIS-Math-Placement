@@ -3051,12 +3051,14 @@ window.UNITS.f2={
     {
      "t": "$(-1, 3)$",
      "fb": "When $x = -1$, $y = 7$.",
-     "ok": false
+     "ok": false,
+     "y": "Lost the double negative when substituting."
     },
     {
      "t": "$(5, 0)$",
      "fb": "When $x = 5$, $y = -5$.",
-     "ok": false
+     "ok": false,
+     "y": "Read an intercept that belongs to another line."
     },
     {
      "t": "$(4, -3)$",
@@ -3066,13 +3068,20 @@ window.UNITS.f2={
     {
      "t": "$(3, 1)$",
      "fb": "When $x = 3$, $y = -1$.",
-     "ok": false
+     "ok": false,
+     "y": "Found the height at $x = 3$ and did not get $1$."
     }
    ],
    "sol": [
     {
+     "p": "Test a point by putting its $x$ value into the equation and comparing the result with its $y$ value."
+    },
+    {
      "w": "$-2(4) + 5 = -3$",
-     "r": "Substitute $x = 4$. The result matches the $y$-coordinate."
+     "r": "Substitute $x = 4$."
+    },
+    {
+     "k": "The other three points miss by $2$ or more."
     }
    ],
    "marks": 1,
@@ -3090,12 +3099,14 @@ window.UNITS.f2={
     {
      "t": "$-\\dfrac12$",
      "fb": "The change in $y$ goes on top.",
-     "ok": false
+     "ok": false,
+     "y": "Put the change in $x$ on top."
     },
     {
      "t": "$-1$",
      "fb": "$4 - (-2) = 6$, and $-7 - 5 = -12$.",
-     "ok": false
+     "ok": false,
+     "y": "Slipped in one of the two subtractions."
     },
     {
      "t": "$-2$",
@@ -3105,13 +3116,28 @@ window.UNITS.f2={
     {
      "t": "$2$",
      "fb": "The line goes down, so the slope is negative.",
-     "ok": false
+     "ok": false,
+     "y": "Gave a rising slope to a falling line."
     }
    ],
    "sol": [
     {
-     "w": "$m = \\dfrac{y_2 - y_1}{x_2 - x_1} = \\dfrac{-7 - 5}{4 - (-2)} = -2$",
-     "r": "Substitute both points into the slope formula."
+     "p": "Slope is the change in $y$ over the change in $x$, keeping the same order of points."
+    },
+    {
+     "w": "$m = \\dfrac{-7 - 5}{4 - (-2)} = -2$",
+     "r": "Let $m$ be the slope, and substitute both points.",
+     "rules": [
+      [
+       "Slope",
+       "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "the points $(-2, 5)$ and $(4, -7)$"
+      ]
+     ],
+     "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+    },
+    {
+     "k": "From $(-2, 5)$, six steps at $-2$ reach $5 - 12 = -7$."
     }
    ],
    "marks": 1,
@@ -3129,12 +3155,14 @@ window.UNITS.f2={
     {
      "t": "slope $5$, $y$-intercept $-3$",
      "fb": "The two are the wrong way round.",
-     "ok": false
+     "ok": false,
+     "y": "Read the two numbers the wrong way round."
     },
     {
      "t": "slope $3$, $y$-intercept $5$",
      "fb": "The minus sign belongs to the slope.",
-     "ok": false
+     "ok": false,
+     "y": "Dropped the sign of the slope."
     },
     {
      "t": "slope $-3$, $y$-intercept $5$",
@@ -3144,13 +3172,28 @@ window.UNITS.f2={
     {
      "t": "slope $-3$, $y$-intercept $-5$",
      "fb": "The constant is $+5$.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the intercept a sign it does not have."
     }
    ],
    "sol": [
     {
+     "p": "The terms are written in the opposite order from usual. Rearrange before reading."
+    },
+    {
      "w": "$y = -3x + 5$",
-     "r": "Write it as $y = mx + b$."
+     "r": "Write the $x$ term first.",
+     "rules": [
+      [
+       "Slope-intercept form",
+       "$y = mx + b$",
+       "$m = -3$, $b = 5$"
+      ]
+     ],
+     "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "k": "At $x = 0$ the line is at $5$, and at $x = 1$ it is at $2$."
     }
    ],
    "marks": 1,
@@ -3168,12 +3211,14 @@ window.UNITS.f2={
     {
      "t": "$20$",
      "fb": "Divide by $4$ as well.",
-     "ok": false
+     "ok": false,
+     "y": "Divided by nothing and copied the constant."
     },
     {
      "t": "$4$",
      "fb": "Divide $20$ by the number with $x$.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the right side without dividing."
     },
     {
      "t": "$5$",
@@ -3183,13 +3228,20 @@ window.UNITS.f2={
     {
      "t": "$-4$",
      "fb": "That is the $y$-intercept.",
-     "ok": false
+     "ok": false,
+     "y": "Used the other axis."
     }
    ],
    "sol": [
     {
+     "p": "The $x$-intercept has $y = 0$, which removes the $y$ term."
+    },
+    {
      "w": "$4x - 5(0) = 20$, so $x = 5$",
      "r": "Put $y = 0$ and solve."
+    },
+    {
+     "k": "The point $(5, 0)$ gives $20 - 0 = 20$."
     }
    ],
    "marks": 1,
@@ -3207,7 +3259,8 @@ window.UNITS.f2={
     {
      "t": "$y = 7x - 4$",
      "fb": "This has slope $7$.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the slope with the intercept."
     },
     {
      "t": "$y = -4x + 7$",
@@ -3217,18 +3270,34 @@ window.UNITS.f2={
     {
      "t": "$y = 4x + 7$",
      "fb": "This has slope $+4$.",
-     "ok": false
+     "ok": false,
+     "y": "Changed the sign of the slope."
     },
     {
      "t": "$y = -4x - 7$",
      "fb": "This passes through $(0, -7)$.",
-     "ok": false
+     "ok": false,
+     "y": "Took the intercept to be negative."
     }
    ],
    "sol": [
     {
-     "w": "$y = mx + b = -4x + 7$",
-     "r": "$(0, 7)$ is the $y$-intercept."
+     "p": "The point $(0, 7)$ sits on the $y$-axis, so it gives $b$ directly."
+    },
+    {
+     "w": "$y = -4x + 7$",
+     "r": "Put the slope and intercept into place.",
+     "rules": [
+      [
+       "Slope-intercept form",
+       "$y = mx + b$",
+       "$m = -4$, $b = 7$"
+      ]
+     ],
+     "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "k": "At $x = 0$ this gives $7$."
     }
    ],
    "marks": 1,
@@ -3246,7 +3315,8 @@ window.UNITS.f2={
     {
      "t": "$y - 5 = 3(x - 2)$",
      "fb": "The point has $x = -2$.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted the $x$ coordinate without its sign."
     },
     {
      "t": "$y - 5 = 3(x + 2)$",
@@ -3256,18 +3326,34 @@ window.UNITS.f2={
     {
      "t": "$y + 5 = 3(x - 2)$",
      "fb": "Both signs are wrong.",
-     "ok": false
+     "ok": false,
+     "y": "Changed both signs."
     },
     {
      "t": "$y + 2 = 3(x - 5)$",
      "fb": "The coordinates have been swapped.",
-     "ok": false
+     "ok": false,
+     "y": "Put each coordinate with the wrong letter."
     }
    ],
    "sol": [
     {
-     "w": "$y - y_1 = m(x - x_1)$ with $(x_1, y_1) = (-2, 5)$",
-     "r": "Substitute the point and the slope."
+     "p": "Place each coordinate with its own letter, then watch the negative one."
+    },
+    {
+     "w": "$y - 5 = 3(x - (-2))$",
+     "r": "Substitute the point and the slope.",
+     "rules": [
+      [
+       "Point-slope form",
+       "$y - y_1 = m(x - x_1)$",
+       "$m = 3$, $x_1 = -2$, $y_1 = 5$"
+      ]
+     ],
+     "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+    },
+    {
+     "k": "At $x = -2$ the right side is $0$, so $y = 5$."
     }
    ],
    "marks": 1,
@@ -3285,7 +3371,8 @@ window.UNITS.f2={
     {
      "t": "$4x + y = 6$",
      "fb": "Its slope is $-4$.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a line that falls instead of rising."
     },
     {
      "t": "$4x - y = 6$",
@@ -3295,18 +3382,34 @@ window.UNITS.f2={
     {
      "t": "$x - 4y = 1$",
      "fb": "Its slope is $\\dfrac14$.",
-     "ok": false
+     "ok": false,
+     "y": "Took the reciprocal of the slope."
     },
     {
      "t": "$y = -\\dfrac14 x - 1$",
      "fb": "That line is perpendicular.",
-     "ok": false
+     "ok": false,
+     "y": "That line meets the given one at a right angle."
     }
    ],
    "sol": [
     {
+     "p": "Rearrange each choice into $y = mx + b$ and look for the slope $4$."
+    },
+    {
      "w": "$4x - y = 6$ gives $y = 4x - 6$",
-     "r": "Rearrange each equation and compare the slopes."
+     "r": "Rearrange and compare the slopes.",
+     "rules": [
+      [
+       "Parallel lines",
+       "$m_2 = m_1$",
+       "both slopes are $4$"
+      ]
+     ],
+     "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+    },
+    {
+     "k": "The two lines cross the $y$-axis at $-1$ and $-6$, so they are different lines."
     }
    ],
    "marks": 1,
@@ -3328,14 +3431,20 @@ window.UNITS.f2={
      "text": "Copy and complete the table, then draw the line.\n\n| $x$ ¦ $-1$ ¦ $0$ ¦ $3$ |\n| $y$ ¦ ¦ ¦ |",
      "sol": [
       {
+       "p": "Each $x$ in the table gives one point, and the points fix the line."
+      },
+      {
        "w": "$y = -5, -3, 3$",
-       "r": "Substitute $x = -1$, $0$ and $3$ into $y = 2x - 3$.",
+       "r": "Substitute $x = -1$, $0$ and $3$.",
        "m": "M1"
       },
       {
        "w": "[[plot -4 6 -7 6 | grid | line 2,-3 | @ -1,-5 0,-3 3,3]]",
        "r": "Plot the three points and join them with a straight line.",
        "m": "A1"
+      },
+      {
+       "k": "From $x = 0$ to $3$ the value climbs $6$, which is $2$ per step."
       }
      ],
      "ans": "$y = -5, -3, 3$"
@@ -3346,6 +3455,9 @@ window.UNITS.f2={
      "text": "Does the point $(5, 8)$ lie on the line? Explain.",
      "sol": [
       {
+       "p": "Find the height of the line at $x = 5$ and compare it with $8$."
+      },
+      {
        "w": "$2(5) - 3 = 7$",
        "r": "Substitute $x = 5$.",
        "m": "M1"
@@ -3354,6 +3466,9 @@ window.UNITS.f2={
        "w": "No",
        "r": "The line has $y = 7$ when $x = 5$, not $8$.",
        "m": "R1"
+      },
+      {
+       "k": "The point lies $1$ unit above the line."
       }
      ],
      "ans": "No"
@@ -3428,14 +3543,28 @@ window.UNITS.f2={
      "text": "Write its slope and its $y$-intercept.",
      "sol": [
       {
+       "p": "The equation is in slope-intercept form, so both numbers can be read off."
+      },
+      {
        "w": "Slope $-2$",
        "r": "Read the number with $x$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = -2$, $b = 6$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$y$-intercept $6$",
        "r": "Read the constant term.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 1$ the value is $4$, which is $2$ less than at $x = 0$."
       }
      ],
      "ans": "slope $-2$, $y$-intercept $6$"
@@ -3446,6 +3575,9 @@ window.UNITS.f2={
      "text": "Find the $x$-intercept and sketch the line.",
      "sol": [
       {
+       "p": "On the $x$-axis the height is zero. Solve for $x$, then join the two intercepts."
+      },
+      {
        "w": "$0 = -2x + 6$, so $x = 3$",
        "r": "Put $y = 0$ and solve.",
        "m": "M1"
@@ -3454,6 +3586,9 @@ window.UNITS.f2={
        "w": "[[plot -2 6 -3 8 | grid | line -2,6 | @ 0,6 3,0]]",
        "r": "Join the two intercepts.",
        "m": "A1"
+      },
+      {
+       "k": "From $(0, 6)$, three steps at $-2$ come down to zero."
       }
      ],
      "ans": "$(3, 0)$"
@@ -3478,6 +3613,9 @@ window.UNITS.f2={
      "text": "Write an equation in standard form.",
      "sol": [
       {
+       "p": "Each kind of ticket costs its price times how many are bought. Together they use the whole amount."
+      },
+      {
        "w": "Adults cost $80a$ and children cost $50c$",
        "r": "Multiply each price by the number of tickets.",
        "m": "M1"
@@ -3486,6 +3624,9 @@ window.UNITS.f2={
        "w": "$80a + 50c = 2000$",
        "r": "Set the total equal to the money spent.",
        "m": "A1"
+      },
+      {
+       "k": "Ten tickets of each kind would cost $1300$ baht, within the budget."
       }
      ],
      "ans": "$80a + 50c = 2000$"
@@ -3496,6 +3637,9 @@ window.UNITS.f2={
      "text": "Find both intercepts and explain what they mean.",
      "sol": [
       {
+       "p": "At an intercept none of one kind of ticket is bought."
+      },
+      {
        "w": "$c = 0$ gives $a = 25$; $a = 0$ gives $c = 40$",
        "r": "Put one letter equal to $0$ each time.",
        "m": "M1"
@@ -3504,6 +3648,9 @@ window.UNITS.f2={
        "w": "$25$ adults and no children, or $40$ children and no adults",
        "r": "Each intercept uses all the money on one kind of ticket.",
        "m": "A1"
+      },
+      {
+       "k": "Both $25 \\times 80$ and $40 \\times 50$ equal $2000$."
       }
      ],
      "ans": "$(25, 0)$ and $(0, 40)$"
@@ -3578,14 +3725,28 @@ window.UNITS.f2={
      "text": "Write its equation in point-slope form.",
      "sol": [
       {
+       "p": "A point and a slope are exactly what point-slope form takes."
+      },
+      {
        "w": "$y - y_1 = m(x - x_1)$",
        "r": "Start from point-slope form.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "$m = 1/2$, $x_1 = 5$, $y_1 = -1$"
+        ]
+       ],
+       "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
       },
       {
        "w": "$y + 1 = \\dfrac12 (x - 5)$",
        "r": "Substitute $m = \\dfrac12$ and the point.",
        "m": "A1"
+      },
+      {
+       "k": "The point $(5, -1)$ makes both sides zero."
       }
      ],
      "ans": "$y + 1 = \\dfrac12 (x - 5)$"
@@ -3596,14 +3757,28 @@ window.UNITS.f2={
      "text": "Write it in slope-intercept form.",
      "sol": [
       {
+       "p": "Expand the bracket and then get $y$ alone."
+      },
+      {
        "w": "$y + 1 = \\dfrac12 x - \\dfrac52$",
        "r": "Multiply out the bracket.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$1/2$ multiplies $x$ and $-5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$y = \\dfrac12 x - \\dfrac72$",
        "r": "Subtract $1$ from both sides.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 5$, $\\tfrac52 - \\tfrac72 = -1$."
       }
      ],
      "ans": "$y = \\dfrac12 x - \\dfrac72$"
@@ -3814,7 +3989,8 @@ window.UNITS.f2={
     {
      "t": "$y = -x - 2$",
      "fb": "This line crosses the $y$-axis at $-2$.",
-     "ok": false
+     "ok": false,
+     "y": "Took the intercept with the wrong sign."
     },
     {
      "t": "$y = -x + 2$",
@@ -3824,18 +4000,39 @@ window.UNITS.f2={
     {
      "t": "$y = 2x - 1$",
      "fb": "This line goes up and crosses at $-1$.",
-     "ok": false
+     "ok": false,
+     "y": "Matched neither the direction nor the crossing."
     },
     {
      "t": "$y = x + 2$",
      "fb": "This line goes up.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a line that rises."
     }
    ],
    "sol": [
     {
-     "w": "$y$-intercept $2$ and slope $\\dfrac{0 - 2}{2 - 0} = -1$",
-     "r": "Read the two marked points."
+     "p": "Read two things from the graph: where it crosses the $y$-axis, and whether it rises or falls."
+    },
+    {
+     "w": "slope $\\dfrac{0 - 2}{2 - 0} = -1$, $y$-intercept $2$",
+     "r": "Use the two marked points.",
+     "rules": [
+      [
+       "Slope",
+       "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "the points $(0, 2)$ and $(2, 0)$"
+      ],
+      [
+       "Slope-intercept form",
+       "$y = mx + b$",
+       "slope $-1$, intercept $2$"
+      ]
+     ],
+     "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$.\nAt $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "k": "At $x = 2$, $-2 + 2 = 0$, as the graph shows."
     }
    ],
    "marks": 1,
@@ -3853,7 +4050,8 @@ window.UNITS.f2={
     {
      "t": "$8$",
      "fb": "That is run divided by rise.",
-     "ok": false
+     "ok": false,
+     "y": "Turned the ratio upside down."
     },
     {
      "t": "$\\dfrac18$",
@@ -3863,18 +4061,34 @@ window.UNITS.f2={
     {
      "t": "$\\dfrac19$",
      "fb": "Divide by the horizontal distance only.",
-     "ok": false
+     "ok": false,
+     "y": "Divided by the wrong total."
     },
     {
      "t": "$315$",
      "fb": "Slope is a ratio, not a difference.",
-     "ok": false
+     "ok": false,
+     "y": "Took a difference instead of a quotient."
     }
    ],
    "sol": [
     {
-     "w": "slope $= \\dfrac{\\text{rise}}{\\text{run}} = \\dfrac{45}{360} = \\dfrac18$",
-     "r": "Put the rise over the run."
+     "p": "Both lengths are in centimeters, so divide the height gained by the distance covered."
+    },
+    {
+     "w": "$\\dfrac{45}{360} = \\dfrac18$",
+     "r": "Put the rise over the run.",
+     "rules": [
+      [
+       "Slope",
+       "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "rise $45$ over run $360$"
+      ]
+     ],
+     "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+    },
+    {
+     "k": "One eighth of $360$ cm is $45$ cm."
     }
    ],
    "marks": 1,
@@ -3897,23 +4111,44 @@ window.UNITS.f2={
     {
      "t": "$y = -\\dfrac12 x - 2$",
      "fb": "This line goes down.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a line that falls."
     },
     {
      "t": "$y = \\dfrac12 x + 4$",
      "fb": "$4$ is the $x$-intercept, not the $y$-intercept.",
-     "ok": false
+     "ok": false,
+     "y": "Read where it crosses the other axis as $b$."
     },
     {
      "t": "$y = 2x - 2$",
      "fb": "This rises $2$ for every $1$ across.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a line twice as steep in the wrong direction of the ratio."
     }
    ],
    "sol": [
     {
-     "w": "$b = -2$ and $m = \\dfrac{0 - (-2)}{4 - 0} = \\dfrac12$",
-     "r": "Read the intercept, then use the two marked points."
+     "p": "Read the intercept first, then find the slope from the two marked points."
+    },
+    {
+     "w": "$m = \\dfrac{0 - (-2)}{4 - 0} = \\dfrac12$, $b = -2$",
+     "r": "Let $m$ be the slope and $b$ the $y$-intercept.",
+     "rules": [
+      [
+       "Slope",
+       "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "the points $(0, -2)$ and $(4, 0)$"
+      ]
+     ],
+     "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+    },
+    {
+     "f": "[[plot -3 8 -5 4 | grid | line 0.5,-2 | slope 0,-2 4,0 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0) | tag 6,2 nw m = ½ | tag -1,-2 nw b = −2]]",
+     "c": "The line rises 2 over a run of 4."
+    },
+    {
+     "k": "At $x = 4$, $\\tfrac12(4) - 2 = 0$."
     }
    ],
    "marks": 1,
@@ -3936,23 +4171,32 @@ window.UNITS.f2={
     {
      "t": "$6x - 2y = 1$",
      "fb": "Neither point makes it true.",
-     "ok": false
+     "ok": false,
+     "y": "Did not test either point."
     },
     {
      "t": "$3x - y = 6$",
      "fb": "This has intercepts $(2, 0)$ and $(0, -6)$.",
-     "ok": false
+     "ok": false,
+     "y": "That line crosses the axes at other places."
     },
     {
      "t": "$x + 3y = 6$",
      "fb": "This has $y$-intercept $2$.",
-     "ok": false
+     "ok": false,
+     "y": "This crosses the $y$-axis above zero."
     }
    ],
    "sol": [
     {
+     "p": "The correct equation has to be true at both intercepts."
+    },
+    {
      "w": "$6 - 3(0) = 6$ and $0 - 3(-2) = 6$",
-     "r": "Substitute both points into the equation."
+     "r": "Substitute both points."
+    },
+    {
+     "k": "Both substitutions give the right side $6$."
     }
    ],
    "marks": 1,
@@ -3970,17 +4214,20 @@ window.UNITS.f2={
     {
      "t": "$y = 8x$",
      "fb": "This gives $0$ when $x = 0$.",
-     "ok": false
+     "ok": false,
+     "y": "Assumed the line passes through the origin."
     },
     {
      "t": "$y = x + 5$",
      "fb": "This goes up by $1$ each time.",
-     "ok": false
+     "ok": false,
+     "y": "Saw the start value but not the rate."
     },
     {
      "t": "$y = 3x + 5$",
      "fb": "This gives $5$ when $x = 0$.",
-     "ok": false
+     "ok": false,
+     "y": "Exchanged the rate and the starting value."
     },
     {
      "t": "$y = 5x + 3$",
@@ -3990,8 +4237,22 @@ window.UNITS.f2={
    ],
    "sol": [
     {
+     "p": "Find how much $y$ rises per step, and what it is at $x = 0$."
+    },
+    {
      "w": "$m = 8 - 3 = 5$, $b = 3$",
-     "r": "Find the change in $y$ for each step of $1$ in $x$."
+     "r": "Let $m$ be the rise per step and $b$ the value at $x = 0$.",
+     "rules": [
+      [
+       "Slope-intercept form",
+       "$y = mx + b$",
+       "$m = 5$, $b = 3$"
+      ]
+     ],
+     "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "k": "At $x = 2$, $10 + 3 = 13$, the last entry."
     }
    ],
    "marks": 1,
@@ -4009,17 +4270,20 @@ window.UNITS.f2={
     {
      "t": "$(-1, 4)$",
      "fb": "The signs are reversed.",
-     "ok": false
+     "ok": false,
+     "y": "Read both coordinates with the wrong signs."
     },
     {
      "t": "$(1, 4)$",
      "fb": "$y + 4 = 0$ needs $y = -4$.",
-     "ok": false
+     "ok": false,
+     "y": "Missed that the plus sign hides a negative."
     },
     {
      "t": "$(-4, 1)$",
      "fb": "The coordinates are the wrong way round.",
-     "ok": false
+     "ok": false,
+     "y": "Listed the coordinates in the wrong order."
     },
     {
      "t": "$(1, -4)$",
@@ -4029,8 +4293,22 @@ window.UNITS.f2={
    ],
    "sol": [
     {
+     "p": "At the named point, both sides of the equation are zero."
+    },
+    {
      "w": "$x - 1 = 0$ and $y + 4 = 0$",
-     "r": "Find the point that makes each bracket zero."
+     "r": "Find the values that make each side zero.",
+     "rules": [
+      [
+       "Point-slope form",
+       "$y - y_1 = m(x - x_1)$",
+       "$x_1 = 1$, $y_1 = -4$"
+      ]
+     ],
+     "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+    },
+    {
+     "k": "Substituting gives $0 = -2 \\times 0$."
     }
    ],
    "marks": 1,
@@ -4048,17 +4326,20 @@ window.UNITS.f2={
     {
      "t": "$y = 5x$ and $y = -5x$",
      "fb": "The product of the slopes is $-25$.",
-     "ok": false
+     "ok": false,
+     "y": "Changed the sign without flipping."
     },
     {
      "t": "$y = \\dfrac23 x + 1$ and $y = \\dfrac32 x + 4$",
      "fb": "The product of the slopes is $+1$.",
-     "ok": false
+     "ok": false,
+     "y": "Flipped the fraction but kept the sign."
     },
     {
      "t": "$y = 2x + 1$ and $y = 2x - 1$",
      "fb": "These are parallel.",
-     "ok": false
+     "ok": false,
+     "y": "Confused equal slopes with a right angle."
     },
     {
      "t": "$y = \\dfrac23 x + 1$ and $y = -\\dfrac32 x + 4$",
@@ -4068,8 +4349,22 @@ window.UNITS.f2={
    ],
    "sol": [
     {
+     "p": "Multiply each pair of slopes and look for $-1$."
+    },
+    {
      "w": "$\\dfrac23 \\times \\left(-\\dfrac32\\right) = -1$",
-     "r": "Multiply the slopes. Perpendicular lines give $-1$."
+     "r": "Multiply the slopes.",
+     "rules": [
+      [
+       "Perpendicular lines",
+       "$m_1 \\times m_2 = -1$",
+       "$m_1 = 2/3$, $m_2 = -3/2$"
+      ]
+     ],
+     "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
+    },
+    {
+     "k": "One line rises and the other falls steeply, as a right angle needs."
     }
    ],
    "marks": 1,
@@ -4091,6 +4386,9 @@ window.UNITS.f2={
      "text": "Find $y$ when $x = 4$, and find $x$ when $y = -1$.",
      "sol": [
       {
+       "p": "Each reading starts on one axis, goes to the line, then turns to the other axis."
+      },
+      {
        "w": "From $x = 4$ go up to the line: $y = 1$",
        "r": "Read the graph from the $x$-axis.",
        "m": "A1"
@@ -4099,6 +4397,9 @@ window.UNITS.f2={
        "w": "From $y = -1$ go across to the line: $x = 8$",
        "r": "Read the graph from the $y$-axis.",
        "m": "A1"
+      },
+      {
+       "k": "The line drops $2$ for the $4$ steps from $x = 4$ to $8$, matching its gentle slope."
       }
      ],
      "ans": "$y = 1$; $x = 8$"
@@ -4109,6 +4410,9 @@ window.UNITS.f2={
      "text": "The equation is $y = -\\dfrac12 x + 3$. Use it to find $y$ when $x = -10$.",
      "sol": [
       {
+       "p": "The value $x = -10$ is off the graph, so the equation has to do the work."
+      },
+      {
        "w": "$y = -\\dfrac12 (-10) + 3$",
        "r": "Substitute $x = -10$.",
        "m": "M1"
@@ -4117,6 +4421,9 @@ window.UNITS.f2={
        "w": "$y = 8$",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "The line rises to the left, so a height above $3$ is expected."
       }
      ],
      "ans": "$y = 8$"
@@ -4191,6 +4498,9 @@ window.UNITS.f2={
      "text": "What do the numbers $24$ and $-1.5$ tell you?",
      "sol": [
       {
+       "p": "Match the equation to start value plus rate times time."
+      },
+      {
        "w": "The candle is $24$ cm tall at the start",
        "r": "$24$ is the value of $h$ when $t = 0$.",
        "m": "A1"
@@ -4198,7 +4508,18 @@ window.UNITS.f2={
       {
        "w": "It gets $1.5$ cm shorter each hour",
        "r": "$-1.5$ is the slope, the change in $h$ for each hour.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$h = -1.5t + 24$, so $m = -1.5$ and $b = 24$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "After $2$ hours the height is $21$ cm, which is $3$ cm less."
       }
      ],
      "ans": "Start height $24$ cm; loses $1.5$ cm per hour"
@@ -4209,6 +4530,9 @@ window.UNITS.f2={
      "text": "When has the candle burned away completely?",
      "sol": [
       {
+       "p": "A candle that has burned away has height zero."
+      },
+      {
        "w": "$0 = 24 - 1.5t$",
        "r": "Set the height equal to $0$.",
        "m": "M1"
@@ -4217,6 +4541,9 @@ window.UNITS.f2={
        "w": "$t = 16$ hours",
        "r": "Divide $24$ by $1.5$.",
        "m": "A1"
+      },
+      {
+       "k": "Sixteen hours at $1.5$ cm an hour use up all $24$ cm."
       }
      ],
      "ans": "$16$ hours"
@@ -4241,14 +4568,33 @@ window.UNITS.f2={
      "text": "Write its equation in standard form, $Ax + By = C$, with whole numbers.",
      "sol": [
       {
+       "p": "Read the two intercepts, form the line, then clear the fraction."
+      },
+      {
        "w": "$y = -\\dfrac23 x + 8$",
-       "r": "Find the slope $\\dfrac{-8}{12}$ and use the $y$-intercept $8$.",
-       "m": "M1"
+       "r": "Find the slope $\\dfrac{-8}{12}$ and use the intercept $8$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $(0, 8)$ and $(12, 0)$"
+        ],
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = -2/3$, $b = 8$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$.\nAt $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$2x + 3y = 24$",
        "r": "Multiply by $3$ and collect the letters on one side.",
        "m": "A1"
+      },
+      {
+       "k": "Substituting either intercept into $2x + 3y$ returns the total $24$."
       }
      ],
      "ans": "$2x + 3y = 24$"
@@ -4259,6 +4605,9 @@ window.UNITS.f2={
      "text": "If $3$ pens are bought, how many notebooks can be bought?",
      "sol": [
       {
+       "p": "The number of pens is $x$, so put it into the equation and solve for $y$."
+      },
+      {
        "w": "$2(3) + 3y = 24$",
        "r": "Substitute $x = 3$.",
        "m": "M1"
@@ -4267,6 +4616,9 @@ window.UNITS.f2={
        "w": "$y = 6$",
        "r": "Solve for $y$.",
        "m": "A1"
+      },
+      {
+       "k": "On the graph the point $(3, 6)$ lies on the segment."
       }
      ],
      "ans": "$6$ notebooks"
@@ -4341,6 +4693,9 @@ window.UNITS.f2={
      "text": "Write an equation in point-slope form for the cost $y$ of a ride of $x$ km.",
      "sol": [
       {
+       "p": "The extra cost per kilometer is the slope, and the known ride is a point."
+      },
+      {
        "w": "The slope is $7$ and $(8, 101)$ is on the line",
        "r": "The cost rises by $7$ for each kilometer.",
        "m": "M1"
@@ -4348,7 +4703,18 @@ window.UNITS.f2={
       {
        "w": "$y - 101 = 7(x - 8)$",
        "r": "Substitute into point-slope form.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "$m = 7$, $x_1 = 8$, $y_1 = 101$"
+        ]
+       ],
+       "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+      },
+      {
+       "k": "At $x = 9$ the cost is $108$ baht, one kilometer more."
       }
      ],
      "ans": "$y - 101 = 7(x - 8)$"
@@ -4359,6 +4725,9 @@ window.UNITS.f2={
      "text": "Find the cost of a ride of $15$ km.",
      "sol": [
       {
+       "p": "Put the new distance into the equation from (a)."
+      },
+      {
        "w": "$y - 101 = 7(15 - 8)$",
        "r": "Substitute $x = 15$.",
        "m": "M1"
@@ -4367,6 +4736,9 @@ window.UNITS.f2={
        "w": "$y = 150$ baht",
        "r": "Add $101$ to $49$.",
        "m": "A1"
+      },
+      {
+       "k": "Seven extra kilometers add $49$ baht to $101$ baht."
       }
      ],
      "ans": "$150$ baht"

@@ -2,11 +2,14 @@
 @@mcq Evaluate
 What is $\sqrt{121} - \sqrt[3]{-64}$?
 * $15$ :: $11 - (-4) = 15$.
-- $7$ :: The cube root of $-64$ is $-4$, and subtracting it adds $4$.
-- $-7$ :: The square root of $121$ is positive.
-- $19$ :: The cube root of $-64$ is $-4$, not $-8$.
+- $7$ :: The cube root of $-64$ is $-4$, and subtracting it adds $4$. ::: Subtracted $4$ where the minus signs make it an addition.
+- $-7$ :: The square root of $121$ is positive. ::: Took the square root to be negative.
+- $19$ :: The cube root of $-64$ is $-4$, not $-8$. ::: Found the cube root wrongly.
+~plan Find each root separately, then deal with the two minus signs.
 >> $\sqrt{121} = 11$ and $\sqrt[3]{-64} = -4$ || Find each root.
+~rule Meaning of an nth root | $11^2 = 121$ and $(-4)^3 = -64$
 >> $11 - (-4) = 15$ || Subtracting a negative adds.
+~check The answer is bigger than $11$, since taking away a negative increases it.
 ?? sqrt(121)+4==15
 @@bank b-root-m
 @@mcq Work backward
@@ -15,22 +18,32 @@ A cube has a volume of $216$ cm³. Its surface area is
 [[solid box 6 6 6 | w ?]]
 
 * $216$ cm² :: The side is $6$, and $6 \times 6^2 = 216$.
-- $36$ cm² :: That is one face.
-- $72$ cm² :: A cube has six faces.
-- $1296$ cm² :: Take the cube root first.
->> $s = \sqrt[3]{216} = 6$ || The side is the cube root of the volume.
+- $36$ cm² :: That is one face. ::: Stopped at the area of a single face.
+- $72$ cm² :: A cube has six faces. ::: Counted too few faces.
+- $1296$ cm² :: Take the cube root first. ::: Used the volume as if it were an area.
+~plan A cube's surface is six equal squares. First find the side from the volume.
+>> $s = \sqrt[3]{216} = 6$ || Let $s$ be the side length of the cube.
+~rule Meaning of an nth root | $a = 216$, $n = 3$
 >> $6 s^2 = 6 \times 36 = 216$ cm² || Six faces, each $6 \times 6$.
+>> [[solid box 6 6 6 | w s = 6 cm]]
+~check A side of $6$ gives back the volume $6^3 = 216$.
 ?? 6*6**2==216
 @@bank a-root-f
 @@frq On-level | Solve with roots
 (a) [2] Solve $x^2 = 144$.
+~plan Undo the square, and remember that two numbers have the same square.
 >> $x = \pm\sqrt{144}$ || Take the square root of both sides. || M1
+~rule Solving with even powers | $n = 2$, $k = 144$
 >> $x = \pm12$ || Both a positive and a negative number work. || A1
+~check Both $12^2$ and $(-12)^2$ equal $144$.
 = $x = \pm12$
 ?? (-12)**2==144
 (b) [2] Solve $4y^3 = -500$.
+~plan Get the power alone before taking a root.
 >> $y^3 = -125$ || Divide both sides by $4$. || M1
 >> $y = -5$ || Take the cube root. || A1
+~rule Solving with odd powers | $n = 3$, $k = -125$
+~check Four times $-125$ is $-500$.
 = $y = -5$
 ?? 4*(-5)**3==-500
 @@bank b-root-f
@@ -40,13 +53,19 @@ A square garden has an area of $196$ m².
 [[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 196 m² | side 5,0 0,0 s]]
 
 (a) [2] Find the length of one side.
+~plan A square has equal sides, so the side is the square root of the area.
 >> $s^2 = 196$ || Use the area of a square. || M1
->> $s = 14$ m || A length is positive. || A1
+>> $s = 14$ m || Take the positive root, because a length is positive. || A1
+~rule Meaning of an nth root | $a = 196$, $n = 2$
+~check Multiplying $14$ by $14$ returns $196$.
 = $14$ m
 ?? 14**2==196
 (b) [2] Fencing costs $90$ baht for each meter. How much does it cost to fence all four sides?
+~plan Fencing goes around the edge, so find the perimeter and then price it.
 >> $4 \times 14 = 56$ m || Find the perimeter. || M1
 >> $56 \times 90 = 5040$ baht || Multiply the perimeter by the price. || A1
+~skip rule: this is perimeter times price
+~check Each side costs $1260$ baht, and four sides make $5040$ baht.
 = $5040$ baht
 ?? 4*14*90==5040
 @@bank a-pyth-m
@@ -56,11 +75,14 @@ A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is
 [[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 40 cm | side 0,0 0,3 9 cm | side 0,3 8,0 c]]
 
 * $41$ cm :: $81 + 1600 = 1681 = 41^2$.
-- $49$ cm :: The legs are not added.
-- $31$ cm :: The legs are not subtracted.
-- $1681$ cm :: Take the square root.
->> $c^2 = 9^2 + 40^2 = 1681$ || Use $a^2 + b^2 = c^2$.
+- $49$ cm :: The legs are not added. ::: Added the two legs together.
+- $31$ cm :: The legs are not subtracted. ::: Took the difference of the legs.
+- $1681$ cm :: Take the square root. ::: Stopped before taking the square root.
+~plan The hypotenuse faces the right angle, so square the legs and add.
+>> $c^2 = 9^2 + 40^2 = 1681$ || Add the squares of the legs.
+~rule Pythagorean theorem | $a = 9$, $b = 40$
 >> $c = 41$ || Take the square root.
+~check It is longer than $40$ and shorter than $9 + 40$.
 ?? 9**2+40**2==41**2
 @@bank b-pyth-m
 @@mcq Missing leg
@@ -69,23 +91,32 @@ A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other le
 [[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 x | side 0,0 0,3 7 cm | side 0,3 8,0 25 cm]]
 
 * $24$ cm :: $625 - 49 = 576 = 24^2$.
-- $26$ cm :: The hypotenuse is the longest side.
-- $18$ cm :: The sides are not subtracted.
-- $576$ cm :: Take the square root.
->> $x^2 = 25^2 - 7^2 = 576$ || Subtract the known leg from the hypotenuse squared.
+- $26$ cm :: The hypotenuse is the longest side. ::: A leg cannot be longer than the hypotenuse.
+- $18$ cm :: The sides are not subtracted. ::: Subtracted the lengths without squaring.
+- $576$ cm :: Take the square root. ::: Forgot the square root.
+~plan The unknown side is a leg, so subtract the known leg squared from the hypotenuse squared.
+>> $x^2 = 25^2 - 7^2 = 576$ || Subtract the squares.
+~rule Pythagorean theorem | $c = 25$, $a = 7$
 >> $x = 24$ || Take the square root.
+~check Adding back, $49 + 576 = 625$.
 ?? 25**2-7**2==24**2
 @@bank a-pyth-f
 @@frq On-level | Is it a right triangle
 A triangle has sides $8$ cm, $15$ cm and $17$ cm.
 (a) [2] Show that it is a right triangle.
+~plan Test whether the two shorter squares add up to the longest one.
 >> $8^2 + 15^2 = 64 + 225 = 289$ || Add the squares of the two shorter sides. || M1
+~rule Pythagorean converse | $a = 8$, $b = 15$, $c = 17$
 >> $17^2 = 289$, so yes || It equals the square of the longest side. || R1
+~check Working backwards, $289 - 225 = 64 = 8^2$.
 = Yes
 ?? 8**2+15**2==17**2
 (b) [2] Find its area.
->> $\dfrac12 \times 8 \times 15$ || The legs are the base and height. || M1
+~plan The two shorter sides meet at the right angle, so one is the base and the other the height.
+>> $\dfrac12 \times 8 \times 15$ || Use the legs as base and height. || M1
+~rule Area of a triangle | base $8$, height $15$
 >> $60$ cm² || Work out the value. || A1
+~check Half of an $8$ by $15$ rectangle of area $120$ is $60$.
 = $60$ cm²
 ?? R(8*15,2)==60
 @@bank b-pyth-f
@@ -95,13 +126,19 @@ The points $A(-2, 1)$ and $B(4, 9)$ are on a coordinate plane.
 [[plot -4 8 -1 11 | grid | seg -2,1 4,9 cc | dash 0,1 | pt -2,1 sw A | pt 4,9 ne B | guide -2,1 4,1 | guide 4,1 4,9]]
 
 (a) [2] Find the horizontal and vertical distances from $A$ to $B$.
+~plan Move across and then up, and measure each move with the coordinates.
 >> Horizontal $4 - (-2) = 6$ || Subtract the $x$-values. || A1
 >> Vertical $9 - 1 = 8$ || Subtract the $y$-values. || A1
+~skip rule: this subtracts coordinates
+~check Counting grid squares gives the same $6$ and $8$.
 = $6$ and $8$
 ?? 4+2==6 and 9-1==8
 (b) [2] Find the distance $AB$.
->> $AB^2 = 6^2 + 8^2 = 100$ || Use the Pythagorean theorem on the right triangle. || M1
+~plan The two distances are the legs of a right triangle, and $AB$ is its hypotenuse.
+>> $AB^2 = 6^2 + 8^2 = 100$ || Add the squares of the two distances. || M1
+~rule Pythagorean theorem | $a = 6$, $b = 8$, $c = AB$
 >> $AB = 10$ || Take the square root. || A1
+~check The straight route is shorter than $6 + 8 = 14$.
 = $10$
 ?? 6**2+8**2==100
 @@bank a-use-m
@@ -111,20 +148,26 @@ A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high
 [[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 2,0 0,0 1.4 m | side 0,7 2,0 5 m | side 0,0 0,7 h]]
 
 * $4.8$ m :: $25 - 1.96 = 23.04 = 4.8^2$.
-- $3.6$ m :: The sides are not subtracted.
-- $5.2$ m :: The ladder is the hypotenuse, so subtract.
-- $23.04$ m :: Take the square root.
->> $h^2 = 5^2 - 1.4^2 = 23.04$ || The ladder is the hypotenuse.
+- $3.6$ m :: The sides are not subtracted. ::: Subtracted the lengths instead of the squares.
+- $5.2$ m :: The ladder is the hypotenuse, so subtract. ::: Added where a leg is wanted.
+- $23.04$ m :: Take the square root. ::: Stopped at the square of the height.
+~plan The ladder faces the right angle between wall and ground, so it is the hypotenuse.
+>> $h^2 = 5^2 - 1.4^2 = 23.04$ || Subtract the square of the known leg.
+~rule Pythagorean theorem | $c = 5$, $a = 1.4$
 >> $h = 4.8$ || Take the square root.
+~check The height is less than the length of the ladder.
 ?? abs(25-1.96-4.8**2)<1e-9
 @@bank b-use-m
 @@mcq Which is right
 Which set of side lengths gives a right triangle?
 * $12, 35, 37$ :: $144 + 1225 = 1369 = 37^2$.
-- $10, 11, 14$ :: $100 + 121 = 221$, but $14^2 = 196$.
-- $6, 7, 9$ :: $36 + 49 = 85$, but $9^2 = 81$.
-- $5, 9, 11$ :: $25 + 81 = 106$, but $11^2 = 121$.
+- $10, 11, 14$ :: $100 + 121 = 221$, but $14^2 = 196$. ::: These squares do not balance, the sum being too large.
+- $6, 7, 9$ :: $36 + 49 = 85$, but $9^2 = 81$. ::: The sum of the smaller squares is a little too big here.
+- $5, 9, 11$ :: $25 + 81 = 106$, but $11^2 = 121$. ::: The two smaller squares fall short.
+~plan Test each set by comparing the two shorter squares with the longest.
 >> $12^2 + 35^2 = 1369 = 37^2$ || Test the two shorter sides against the longest.
+~rule Pythagorean converse | $a = 12$, $b = 35$, $c = 37$
+~check The difference $1369 - 1225 = 144$ is $12^2$.
 ?? 12**2+35**2==37**2
 @@bank a-use-f
 @@frq On-level | A screen
@@ -133,13 +176,20 @@ A screen is $32$ inches wide and $24$ inches tall.
 [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24]]
 
 (a) [2] Find the length of its diagonal.
->> $d^2 = 32^2 + 24^2 = 1600$ || The diagonal is the hypotenuse of a right triangle. || M1
+~plan The diagonal splits the screen into two right triangles.
+>> $d^2 = 32^2 + 24^2 = 1600$ || Let $d$ be the diagonal, the hypotenuse. || M1
+~rule Pythagorean theorem | $a = 32$, $b = 24$
 >> $d = 40$ inches || Take the square root. || A1
+>> [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24 | name 3.2,3.2 d = 40]]
+~check The sides $32$, $24$, $40$ are $3$, $4$, $5$ with each side taken $8$ times.
 = $40$ inches
 ?? 32**2+24**2==40**2
 (b) [2] A second screen has a diagonal of $50$ inches and is $40$ inches wide. Which screen has the greater area?
+~plan Find the missing side of the second screen, then compare the two areas.
 >> height $= \sqrt{2500 - 1600} = 30$ and area $1200$ || Find the missing side. || M1
+~rule Pythagorean theorem | $c = 50$, $a = 40$
 >> The second screen || $1200$ is more than $32 \times 24 = 768$. || R1
+~check The sides $30$, $40$, $50$ form a right triangle.
 = the second screen
 ?? 40*30>32*24
 @@bank b-use-f
@@ -149,97 +199,143 @@ A park is a rectangle $60$ m by $45$ m. Ming walks straight across from one corn
 [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m]]
 
 (a) [2] How long is the path across?
->> $d^2 = 60^2 + 45^2 = 5625$ || Use the Pythagorean theorem. || M1
+~plan The path is the diagonal of the rectangle, a hypotenuse.
+>> $d^2 = 60^2 + 45^2 = 5625$ || Let $d$ be the length of the path. || M1
+~rule Pythagorean theorem | $a = 60$, $b = 45$
 >> $d = 75$ m || Take the square root. || A1
+>> [[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m | name 3,3.2 d = 75 m]]
+~check It is $3$, $4$, $5$ scaled by $15$.
 = $75$ m
 ?? 60**2+45**2==75**2
 (b) [2] How much shorter is it than walking along two sides?
+~plan Compare the walk along two edges with the straight path.
 >> $60 + 45 - 75$ || Subtract the path from the two sides. || M1
 >> $30$ m || Work out the value. || A1
+~skip rule: this compares two lengths
+~check The walk along the edges is $105$ m, and $105 - 30 = 75$.
 = $30$ m
 ?? 60+45-75==30
 @@bank a-expp-m
 @@mcq Product of powers
 What is $2x^3 \cdot 5x^4$?
 * $10x^7$ :: Multiply the numbers and add the exponents.
-- $10x^{12}$ :: The exponents are added, not multiplied.
-- $7x^7$ :: The numbers are multiplied.
-- $7x^{12}$ :: Multiply $2 \cdot 5$ and add $3 + 4$.
+- $10x^{12}$ :: The exponents are added, not multiplied. ::: Multiplied the exponents, which is for a power of a power.
+- $7x^7$ :: The numbers are multiplied. ::: Added the coefficients when they are multiplied.
+- $7x^{12}$ :: Multiply $2 \cdot 5$ and add $3 + 4$. ::: Mixed up what to do with numbers and exponents.
+~plan Group the numbers together and the powers of $x$ together.
 >> $2 \cdot 5 = 10$ and $x^3 \cdot x^4 = x^7$ || Numbers with numbers, then like bases.
+~rule Product rule | $a = x$, $m = 3$, $n = 4$
+~check At $x = 1$ both forms equal $10$.
 ?? expand(2*x**3*5*x**4)==10*x**7
 @@bank b-expp-m
 @@mcq Missing power
 If $(x^4)^k = x^{20}$, then $k$ is
 * $5$ :: $4k = 20$.
-- $16$ :: The exponents multiply, they do not add.
-- $80$ :: Solve $4k = 20$.
-- $24$ :: A power of a power multiplies.
->> $4k = 20$, so $k = 5$ || A power of a power multiplies the exponents.
+- $16$ :: The exponents multiply, they do not add. ::: Added the exponents, which belongs to multiplying powers.
+- $80$ :: Solve $4k = 20$. ::: Multiplied the exponents instead of dividing.
+- $24$ :: A power of a power multiplies. ::: Added where they should multiply.
+~plan A power raised to a power multiplies the exponents. Match the result.
+>> $4k = 20$, so $k = 5$ || Multiply the exponents and match them.
+~rule Power of a power | $m = 4$, $n = k$
+~check Five groups of $x^4$ give twenty factors of $x$.
 ?? 4*5==20
 @@bank a-expp-f
 @@frq On-level | Simplify powers
 (a) [2] Simplify $(3a^2)^3$.
+~plan The power outside applies to both factors inside the bracket.
 >> $3^3 \cdot (a^2)^3$ || Raise each factor to the power. || M1
+~rule Power of a product | $3$ and $a^2$, with $n = 3$
 >> $27a^6$ || Multiply the exponents. || A1
+~rule Power of a power | $(a^2)^3 = a^6$
+~check With $a = 1$, $3^3 = 27$.
 = $27a^6$
 ?? expand((3*x**2)**3)==27*x**6
 (b) [2] Write $8 \cdot 2^5$ as a single power of $2$.
+~plan Write $8$ with base $2$, so that the two powers can be combined.
 >> $8 = 2^3$, so $2^3 \cdot 2^5$ || Write $8$ as a power. || M1
 >> $2^8$ || Add the exponents. || A1
+~rule Product rule | $a = 2$, $m = 3$, $n = 5$
+~check In numbers, $8 \times 32 = 256 = 2^8$.
 = $2^8$
 ?? 8*2**5==2**8
 @@bank b-expp-f
 @@frq On-level | Bacteria dishes
 A dish holds $5^4$ bacteria. Another dish holds $5^6$ times as many as that.
 (a) [2] Write the number in the second dish as one power of $5$.
->> $5^4 \cdot 5^6$ || Multiply the number in the first dish by $5^6$. || M1
+~plan "Times as many" means multiply, and the bases already match.
+>> $5^4 \cdot 5^6$ || Multiply the first number by $5^6$. || M1
 >> $5^{10}$ || Add the exponents. || A1
+~rule Product rule | $a = 5$, $m = 4$, $n = 6$
+~check Four factors of $5$ and six more make ten.
 = $5^{10}$
 ?? 5**4*5**6==5**10
 (b) [2] A square has sides of $5^3$ cm. Write its area as a power of $5$.
->> $(5^3)^2$ || Area is side squared. || M1
+~plan The area of a square is its side multiplied by itself.
+>> $(5^3)^2$ || Square the side. || M1
 >> $5^6$ cm² || Multiply the exponents. || A1
+~rule Power of a power | $a = 5$, $m = 3$, $n = 2$
+~check The side is $125$ cm, and $125^2 = 15625 = 5^6$.
 = $5^6$
 ?? (5**3)**2==5**6
 @@bank a-quot-m
 @@mcq Negative exponent
 What is $4^{-3}$?
 * $\dfrac1{64}$ :: $4^{-3} = \dfrac{1}{4^3}$.
-- $-64$ :: A negative exponent does not make the number negative.
-- $-12$ :: A power is not multiplication by the exponent.
-- $\dfrac1{12}$ :: $4^3 = 64$.
->> $4^{-3} = \dfrac{1}{4^3} = \dfrac1{64}$ || A negative exponent means one over the power.
+- $-64$ :: A negative exponent does not make the number negative. ::: Made the value negative.
+- $-12$ :: A power is not multiplication by the exponent. ::: Multiplied the base by the exponent.
+- $\dfrac1{12}$ :: $4^3 = 64$. ::: Took the reciprocal of $3 \times 4$.
+~plan A negative exponent says to take one over the power.
+>> $4^{-3} = \dfrac{1}{4^3} = \dfrac1{64}$ || Take the reciprocal.
+~rule Negative exponent | $a = 4$, $n = 3$
+~check Multiplying by $4^3 = 64$ gives back $1$.
 ?? R(4)**-3==R(1,64)
 @@bank b-quot-m
 @@mcq Equal to one
 Which expression equals $1$?
 * $(-7)^0$ :: Any non-zero number to the power $0$ is $1$.
-- $-7^0$ :: This is $-(7^0) = -1$.
-- $0 \cdot 7$ :: This is $0$.
-- $7^1$ :: This is $7$.
->> $(-7)^0 = 1$ || The bracket makes the whole $-7$ the base.
+- $-7^0$ :: This is $-(7^0) = -1$. ::: The exponent reaches only the $7$, so the sign stays.
+- $0 \cdot 7$ :: This is $0$. ::: A product with zero is zero.
+- $7^1$ :: This is $7$. ::: An exponent of one leaves the base unchanged.
+~plan Decide what the base of each exponent is, especially where there is a minus sign.
+>> $(-7)^0 = 1$ || The bracket makes all of $-7$ the base.
+~rule Zero exponent | $a = -7$
+~check Without the bracket the value would be $-1$.
 ?? (-7)**0==1
 @@bank a-quot-f
 @@frq On-level | Quotients
 (a) [2] Simplify $\dfrac{12y^9}{3y^4}$.
+~plan Handle the numbers and the powers of $y$ separately.
 >> $\dfrac{12}{3} = 4$ and $y^{9 - 4}$ || Divide the numbers and subtract the exponents. || M1
+~rule Quotient rule | $a = y$, $m = 9$, $n = 4$
 >> $4y^5$ || Put them together. || A1
+~check At $y = 1$ both forms equal $4$.
 = $4y^5$
 ?? 12*x**9/(3*x**4)==4*x**5
 (b) [2] Write $\dfrac{m^2 n^0}{m^6}$ with a positive exponent.
->> $m^{2 - 6} \cdot 1 = m^{-4}$ || Subtract the exponents, and $n^0 = 1$. || M1
->> $\dfrac{1}{m^4}$ || Turn a negative exponent into a fraction. || A1
+~plan Remove the zero power first, then combine the powers of $m$.
+>> $m^{2 - 6} \cdot 1 = m^{-4}$ || Subtract the exponents, and replace $n^0$ by $1$. || M1
+~rule Quotient rule | $a = m$, $m = 2$ and $n = 6$
+~rule Zero exponent | $a = n$
+>> $\dfrac{1}{m^4}$ || Turn the negative exponent into a fraction. || A1
+~rule Negative exponent | $a = m$, $n = 4$
+~check Cancelling two factors of $m$ leaves four underneath.
 = $\dfrac{1}{m^4}$
 ?? x**2/x**6==1/x**4
 @@bank b-quot-f
 @@frq On-level | Find the exponent
 (a) [2] Find $n$ if $\dfrac{6^n}{6^3} = 6^5$.
+~plan Simplify the left side to one power of $6$, then match exponents.
 >> $n - 3 = 5$ || Subtract the exponents. || M1
+~rule Quotient rule | $a = 6$, $m = n$
 >> $n = 8$ || Add $3$. || A1
+~check Eight factors with three cancelled leave five.
 = $n = 8$
 ?? 6**8/6**3==6**5
 (b) [2] Find $p$ if $3^p = \dfrac1{81}$.
+~plan Write the right side as a power of $3$ so the exponents can be compared.
 >> $81 = 3^4$, so $\dfrac{1}{81} = 3^{-4}$ || Write $81$ as a power of $3$. || M1
+~rule Negative exponent | $a = 3$, $n = 4$
 >> $p = -4$ || Match the exponents. || A1
+~check Then $3^{-4} = \dfrac{1}{81}$.
 = $p = -4$
 ?? R(3)**-4==R(1,81)

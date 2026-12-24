@@ -2049,8 +2049,7 @@ window.UNITS.t1={
            "if $pq = 0$, then $p = 0$ or $q = 0$",
            ""
           ]
-         ],
-         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+         ]
         },
         {
          "w": "Below the axis left of $-\\sqrt3$",
@@ -2859,8 +2858,7 @@ window.UNITS.t1={
            "$a^m \\cdot a^n = a^{m+n}$",
            "for example $x^3 \\cdot x^2 = x^5$"
           ]
-         ],
-         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+         ]
         },
         {
          "f": "[[area 2x² 5x −3 | 4x³ | 8x⁵ 20x⁴ −12x³]]",
@@ -7870,7 +7868,8 @@ window.UNITS.t1={
          "a polynomial can only change sign at a zero",
          ""
         ]
-       ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
       },
       {
        "w": "$(-\\infty, -3] \\cup [1, 4]$",

@@ -1962,12 +1962,14 @@ window.UNITS.f1={
     {
      "t": "$x = \\dfrac52$",
      "fb": "Both operations have been undone the wrong way.",
-     "ok": false
+     "ok": false,
+     "y": "Reversed both operations in the wrong way."
     },
     {
      "t": "$x = -1$",
      "fb": "After subtracting $7$, multiply by $4$, do not divide.",
-     "ok": false
+     "ok": false,
+     "y": "Used division where multiplication was needed."
     },
     {
      "t": "$x = -16$",
@@ -1977,10 +1979,14 @@ window.UNITS.f1={
     {
      "t": "$x = 40$",
      "fb": "$7$ has to be subtracted from both sides, not added.",
-     "ok": false
+     "ok": false,
+     "y": "Added the $7$ to the other side without changing its sign."
     }
    ],
    "sol": [
+    {
+     "p": "Undo the operations in reverse order: the $7$ first, then the division."
+    },
     {
      "w": "$\\dfrac{x}{4} = 3 - 7 = -4$",
      "r": "Subtract $7$ from both sides."
@@ -1988,6 +1994,9 @@ window.UNITS.f1={
     {
      "w": "$x = -4 \\times 4 = -16$",
      "r": "Multiply both sides by $4$."
+    },
+    {
+     "k": "A quarter of $-16$ is $-4$, and $-4 + 7 = 3$."
     }
    ],
    "marks": 1,
@@ -2005,7 +2014,8 @@ window.UNITS.f1={
     {
      "t": "$x = \\dfrac{6}{5}$",
      "fb": "Add $12$ to both sides, do not subtract it.",
-     "ok": false
+     "ok": false,
+     "y": "Moved the constant across with the wrong sign."
     },
     {
      "t": "$x = 6$",
@@ -2015,22 +2025,38 @@ window.UNITS.f1={
     {
      "t": "$x = \\dfrac{21}{5}$",
      "fb": "The $4$ must multiply the $3$ as well as the $2x$.",
-     "ok": false
+     "ok": false,
+     "y": "Only the first term in the bracket was multiplied."
     },
     {
      "t": "$x = \\dfrac{30}{11}$",
      "fb": "The $3x$ is subtracted from $8x$, not added.",
-     "ok": false
+     "ok": false,
+     "y": "Added the $x$ terms when one is subtracted."
     }
    ],
    "sol": [
     {
+     "p": "Remove the bracket, combine like terms, then undo what is left."
+    },
+    {
      "w": "$8x - 12 - 3x = 18$",
-     "r": "Multiply each term in the bracket by $4$."
+     "r": "Multiply each term in the bracket by $4$.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$a = 4$, $b = 2x$, $c = 3$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
     },
     {
      "w": "$5x = 30$, so $x = 6$",
      "r": "Collect the $x$ terms, add $12$, then divide by $5$."
+    },
+    {
+     "k": "The bracket is then $9$, and $36 - 18 = 18$."
     }
    ],
    "marks": 1,
@@ -2048,12 +2074,14 @@ window.UNITS.f1={
     {
      "t": "$3x + 6 = 2x$",
      "fb": "Its solution is $x = -6$.",
-     "ok": false
+     "ok": false,
+     "y": "This also has a single solution, a negative one."
     },
     {
      "t": "$3x + 2 = x + 2$",
      "fb": "Its solution is $x = 0$.",
-     "ok": false
+     "ok": false,
+     "y": "This has a single solution, zero."
     },
     {
      "t": "$3(x + 2) = 3x + 2$",
@@ -2063,17 +2091,32 @@ window.UNITS.f1={
     {
      "t": "$3(x + 2) = 3x + 6$",
      "fb": "Every value of $x$ makes it true.",
-     "ok": false
+     "ok": false,
+     "y": "This is true for every value of $x$."
     }
    ],
    "sol": [
     {
+     "p": "An equation has no solution when the $x$ terms cancel and leave something false."
+    },
+    {
      "w": "$3x + 6 = 3x + 2$",
-     "r": "Multiply out the bracket."
+     "r": "Multiply out the bracket.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$a = 3$, $b = x$, $c = 2$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
     },
     {
      "w": "$6 = 2$",
-     "r": "Subtract $3x$ from both sides. The statement is false, so there is no solution."
+     "r": "Subtract $3x$ from both sides. The statement is false."
+    },
+    {
+     "k": "Whatever $x$ is, the left side stays $4$ more than the right."
     }
    ],
    "marks": 1,
@@ -2091,17 +2134,20 @@ window.UNITS.f1={
     {
      "t": "$y = 4 - 2x$",
      "fb": "The $2x$ must be divided by $5$ too.",
-     "ok": false
+     "ok": false,
+     "y": "Divided only the constant by $5$."
     },
     {
      "t": "$y = 20 - \\dfrac25 x$",
      "fb": "The $20$ must be divided by $5$ too.",
-     "ok": false
+     "ok": false,
+     "y": "Divided only the $x$ term by $5$."
     },
     {
      "t": "$y = \\dfrac25 x - 4$",
      "fb": "Both signs have been changed.",
-     "ok": false
+     "ok": false,
+     "y": "Moved the terms across with the wrong signs."
     },
     {
      "t": "$y = 4 - \\dfrac25 x$",
@@ -2111,12 +2157,18 @@ window.UNITS.f1={
    ],
    "sol": [
     {
+     "p": "Get the $y$ term alone first, then divide the whole other side by its coefficient."
+    },
+    {
      "w": "$5y = 20 - 2x$",
      "r": "Subtract $2x$ from both sides."
     },
     {
      "w": "$y = 4 - \\dfrac25 x$",
      "r": "Divide every term by $5$."
+    },
+    {
+     "k": "The point $(5, 2)$ satisfies both forms."
     }
    ],
    "marks": 1,
@@ -2591,17 +2643,20 @@ window.UNITS.f1={
     {
      "t": "$5 - x = -1$",
      "fb": "Its solution is $x = 6$.",
-     "ok": false
+     "ok": false,
+     "y": "Lost the negative sign when isolating $x$."
     },
     {
      "t": "$-2x + 1 = -11$",
      "fb": "Its solution is $x = 6$.",
-     "ok": false
+     "ok": false,
+     "y": "Picked an equation without testing the value."
     },
     {
      "t": "$\\dfrac{x}{2} - 3 = 0$",
      "fb": "Its solution is $x = 6$.",
-     "ok": false
+     "ok": false,
+     "y": "That equation is solved by the opposite sign."
     },
     {
      "t": "$3x + 4 = -14$",
@@ -2611,8 +2666,14 @@ window.UNITS.f1={
    ],
    "sol": [
     {
+     "p": "Try $x = -6$ in each equation and keep the one that is true."
+    },
+    {
      "w": "$3(-6) + 4 = -18 + 4 = -14$",
      "r": "Substitute $x = -6$. A solution makes the two sides equal."
+    },
+    {
+     "k": "The others give $-6$, $11$ and $13$ on the left, none matching."
     }
    ],
    "marks": 1,
@@ -2630,17 +2691,20 @@ window.UNITS.f1={
     {
      "t": "$13 + 2x = 1$",
      "fb": "The $-2$ multiplies the $x$ too.",
-     "ok": false
+     "ok": false,
+     "y": "Did not multiply the $x$ by $-2$."
     },
     {
      "t": "$-3 - 2x = 1$",
      "fb": "$-2 \\times (-4)$ is $+8$, not $-8$.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the product of two negatives a minus sign."
     },
     {
      "t": "$3x - 12 = 1$",
      "fb": "The $5 - 2$ cannot be done before the bracket is multiplied.",
-     "ok": false
+     "ok": false,
+     "y": "Combined numbers before removing the bracket."
     },
     {
      "t": "$13 - 2x = 1$",
@@ -2650,12 +2714,26 @@ window.UNITS.f1={
    ],
    "sol": [
     {
+     "p": "Expand the bracket carefully, then collect the numbers and see which equation appears."
+    },
+    {
      "w": "$5 - 2x + 8 = 1$",
-     "r": "Multiply each term in the bracket by $-2$."
+     "r": "Multiply each term in the bracket by $-2$.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$a = -2$, $b = x$, $c = 4$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
     },
     {
      "w": "$13 - 2x = 1$",
-     "r": "Collect the numbers. Both equations have the solution $x = 6$."
+     "r": "Collect the numbers."
+    },
+    {
+     "k": "Both the first equation and this one give $x = 6$."
     }
    ],
    "marks": 1,
@@ -2673,7 +2751,8 @@ window.UNITS.f1={
     {
      "t": "$n = 0$",
      "fb": "Then $6 = 0$, so there is no solution.",
-     "ok": false
+     "ok": false,
+     "y": "Made the constants differ, which leaves no value of $x$."
     },
     {
      "t": "$n = 6$",
@@ -2683,22 +2762,38 @@ window.UNITS.f1={
     {
      "t": "$n = 2$",
      "fb": "The two sides must have the same constant, which is $2 \\times 3$.",
-     "ok": false
+     "ok": false,
+     "y": "Matched the constant without expanding."
     },
     {
      "t": "$n = 3$",
      "fb": "The $2$ multiplies the $3$ as well.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied only the $x$ term by $2$."
     }
    ],
    "sol": [
     {
+     "p": "For every value of $x$ to work, the two sides have to be identical."
+    },
+    {
      "w": "$4x + 6 = 4x + n$",
-     "r": "Multiply out the bracket."
+     "r": "Multiply out the bracket.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$a = 2$, $b = 2x$, $c = 3$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
     },
     {
      "w": "$n = 6$",
-     "r": "The two sides are the same expression only when the constants match."
+     "r": "Match the constants, since the $x$ terms already match."
+    },
+    {
+     "k": "With $n = 6$, both sides equal $10$ at $x = 1$."
     }
    ],
    "marks": 1,
@@ -2716,7 +2811,8 @@ window.UNITS.f1={
     {
      "t": "$A = \\dfrac{2h}{b}$",
      "fb": "This gives $b = \\dfrac{2h}{A}$.",
-     "ok": false
+     "ok": false,
+     "y": "This puts $b$ in a denominator."
     },
     {
      "t": "$A = \\dfrac{bh}{2}$",
@@ -2726,22 +2822,30 @@ window.UNITS.f1={
     {
      "t": "$A = \\dfrac{b + h}{2}$",
      "fb": "This gives $b = 2A - h$.",
-     "ok": false
+     "ok": false,
+     "y": "This is a sum, so solving gives a subtraction."
     },
     {
      "t": "$A = 2bh$",
      "fb": "This gives $b = \\dfrac{A}{2h}$.",
-     "ok": false
+     "ok": false,
+     "y": "That formula has no division by $h$ that leaves $2A$ on top."
     }
    ],
    "sol": [
     {
+     "p": "Solve a likely formula for $b$ and see whether the given result appears."
+    },
+    {
      "w": "$2A = bh$",
-     "r": "Multiply both sides of $A = \\dfrac{bh}{2}$ by $2$."
+     "r": "Start from $A = \\dfrac{bh}{2}$ and multiply both sides by $2$."
     },
     {
      "w": "$b = \\dfrac{2A}{h}$",
      "r": "Divide both sides by $h$."
+    },
+    {
+     "k": "A base of $6$ and height of $4$ give $A = 12$, and $\\dfrac{24}{4} = 6$."
     }
    ],
    "marks": 1,

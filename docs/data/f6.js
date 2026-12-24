@@ -2620,12 +2620,14 @@ window.UNITS.f6={
     {
      "t": "$7x^{12}$",
      "fb": "Multiply $2 \\cdot 5$ and add $3 + 4$.",
-     "ok": false
+     "ok": false,
+     "y": "Mixed up what to do with numbers and exponents."
     },
     {
      "t": "$10x^{12}$",
      "fb": "The exponents are added, not multiplied.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the exponents, which is for a power of a power."
     },
     {
      "t": "$10x^7$",
@@ -2635,13 +2637,28 @@ window.UNITS.f6={
     {
      "t": "$7x^7$",
      "fb": "The numbers are multiplied.",
-     "ok": false
+     "ok": false,
+     "y": "Added the coefficients when they are multiplied."
     }
    ],
    "sol": [
     {
+     "p": "Group the numbers together and the powers of $x$ together."
+    },
+    {
      "w": "$2 \\cdot 5 = 10$ and $x^3 \\cdot x^4 = x^7$",
-     "r": "Numbers with numbers, then like bases."
+     "r": "Numbers with numbers, then like bases.",
+     "rules": [
+      [
+       "Product rule",
+       "$a^m \\cdot a^n = a^{m+n}$",
+       "$a = x$, $m = 3$, $n = 4$"
+      ]
+     ],
+     "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+    },
+    {
+     "k": "At $x = 1$ both forms equal $10$."
     }
    ],
    "marks": 1,
@@ -2659,12 +2676,14 @@ window.UNITS.f6={
     {
      "t": "$\\dfrac1{12}$",
      "fb": "$4^3 = 64$.",
-     "ok": false
+     "ok": false,
+     "y": "Took the reciprocal of $3 \\times 4$."
     },
     {
      "t": "$-64$",
      "fb": "A negative exponent does not make the number negative.",
-     "ok": false
+     "ok": false,
+     "y": "Made the value negative."
     },
     {
      "t": "$\\dfrac1{64}$",
@@ -2674,13 +2693,28 @@ window.UNITS.f6={
     {
      "t": "$-12$",
      "fb": "A power is not multiplication by the exponent.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the base by the exponent."
     }
    ],
    "sol": [
     {
+     "p": "A negative exponent says to take one over the power."
+    },
+    {
      "w": "$4^{-3} = \\dfrac{1}{4^3} = \\dfrac1{64}$",
-     "r": "A negative exponent means one over the power."
+     "r": "Take the reciprocal.",
+     "rules": [
+      [
+       "Negative exponent",
+       "$a^{-n} = \\dfrac{1}{a^n}$",
+       "$a = 4$, $n = 3$"
+      ]
+     ],
+     "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+    },
+    {
+     "k": "Multiplying by $4^3 = 64$ gives back $1$."
     }
    ],
    "marks": 1,
@@ -3454,7 +3488,8 @@ window.UNITS.f6={
     {
      "t": "$80$",
      "fb": "Solve $4k = 20$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the exponents instead of dividing."
     },
     {
      "t": "$5$",
@@ -3464,18 +3499,34 @@ window.UNITS.f6={
     {
      "t": "$24$",
      "fb": "A power of a power multiplies.",
-     "ok": false
+     "ok": false,
+     "y": "Added where they should multiply."
     },
     {
      "t": "$16$",
      "fb": "The exponents multiply, they do not add.",
-     "ok": false
+     "ok": false,
+     "y": "Added the exponents, which belongs to multiplying powers."
     }
    ],
    "sol": [
     {
+     "p": "A power raised to a power multiplies the exponents. Match the result."
+    },
+    {
      "w": "$4k = 20$, so $k = 5$",
-     "r": "A power of a power multiplies the exponents."
+     "r": "Multiply the exponents and match them.",
+     "rules": [
+      [
+       "Power of a power",
+       "$(a^m)^n = a^{mn}$",
+       "$m = 4$, $n = k$"
+      ]
+     ],
+     "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+    },
+    {
+     "k": "Five groups of $x^4$ give twenty factors of $x$."
     }
    ],
    "marks": 1,
@@ -3493,12 +3544,14 @@ window.UNITS.f6={
     {
      "t": "$-7^0$",
      "fb": "This is $-(7^0) = -1$.",
-     "ok": false
+     "ok": false,
+     "y": "The exponent reaches only the $7$, so the sign stays."
     },
     {
      "t": "$7^1$",
      "fb": "This is $7$.",
-     "ok": false
+     "ok": false,
+     "y": "An exponent of one leaves the base unchanged."
     },
     {
      "t": "$(-7)^0$",
@@ -3508,13 +3561,28 @@ window.UNITS.f6={
     {
      "t": "$0 \\cdot 7$",
      "fb": "This is $0$.",
-     "ok": false
+     "ok": false,
+     "y": "A product with zero is zero."
     }
    ],
    "sol": [
     {
+     "p": "Decide what the base of each exponent is, especially where there is a minus sign."
+    },
+    {
      "w": "$(-7)^0 = 1$",
-     "r": "The bracket makes the whole $-7$ the base."
+     "r": "The bracket makes all of $-7$ the base.",
+     "rules": [
+      [
+       "Zero exponent",
+       "$a^0 = 1$ when $a \\ne 0$",
+       "$a = -7$"
+      ]
+     ],
+     "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+    },
+    {
+     "k": "Without the bracket the value would be $-1$."
     }
    ],
    "marks": 1,

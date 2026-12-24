@@ -1400,27 +1400,44 @@ window.UNITS.f10={
     {
      "t": "$1681$ cm",
      "fb": "Take the square root.",
-     "ok": false
+     "ok": false,
+     "y": "Stopped before taking the square root."
     },
     {
      "t": "$31$ cm",
      "fb": "The legs are not subtracted.",
-     "ok": false
+     "ok": false,
+     "y": "Took the difference of the legs."
     },
     {
      "t": "$49$ cm",
      "fb": "The legs are not added.",
-     "ok": false
+     "ok": false,
+     "y": "Added the two legs together."
     }
    ],
    "sol": [
     {
+     "p": "The hypotenuse faces the right angle, so square the legs and add."
+    },
+    {
      "w": "$c^2 = 9^2 + 40^2 = 1681$",
-     "r": "Use $a^2 + b^2 = c^2$."
+     "r": "Add the squares of the legs.",
+     "rules": [
+      [
+       "Pythagorean theorem",
+       "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+       "$a = 9$, $b = 40$"
+      ]
+     ],
+     "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
     },
     {
      "w": "$c = 41$",
      "r": "Take the square root."
+    },
+    {
+     "k": "It is longer than $40$ and shorter than $9 + 40$."
     }
    ],
    "marks": 1,
@@ -1438,12 +1455,14 @@ window.UNITS.f10={
     {
      "t": "$5.2$ m",
      "fb": "The ladder is the hypotenuse, so subtract.",
-     "ok": false
+     "ok": false,
+     "y": "Added where a leg is wanted."
     },
     {
      "t": "$3.6$ m",
      "fb": "The sides are not subtracted.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted the lengths instead of the squares."
     },
     {
      "t": "$4.8$ m",
@@ -1453,17 +1472,32 @@ window.UNITS.f10={
     {
      "t": "$23.04$ m",
      "fb": "Take the square root.",
-     "ok": false
+     "ok": false,
+     "y": "Stopped at the square of the height."
     }
    ],
    "sol": [
     {
+     "p": "The ladder faces the right angle between wall and ground, so it is the hypotenuse."
+    },
+    {
      "w": "$h^2 = 5^2 - 1.4^2 = 23.04$",
-     "r": "The ladder is the hypotenuse."
+     "r": "Subtract the square of the known leg.",
+     "rules": [
+      [
+       "Pythagorean theorem",
+       "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+       "$c = 5$, $a = 1.4$"
+      ]
+     ],
+     "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
     },
     {
      "w": "$h = 4.8$",
      "r": "Take the square root."
+    },
+    {
+     "k": "The height is less than the length of the ladder."
     }
    ],
    "marks": 1,
@@ -1585,14 +1619,28 @@ window.UNITS.f10={
      "text": "Show that it is a right triangle.",
      "sol": [
       {
+       "p": "Test whether the two shorter squares add up to the longest one."
+      },
+      {
        "w": "$8^2 + 15^2 = 64 + 225 = 289$",
        "r": "Add the squares of the two shorter sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean converse",
+         "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+         "$a = 8$, $b = 15$, $c = 17$"
+        ]
+       ],
+       "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
       },
       {
        "w": "$17^2 = 289$, so yes",
        "r": "It equals the square of the longest side.",
        "m": "R1"
+      },
+      {
+       "k": "Working backwards, $289 - 225 = 64 = 8^2$."
       }
      ],
      "ans": "Yes"
@@ -1603,14 +1651,28 @@ window.UNITS.f10={
      "text": "Find its area.",
      "sol": [
       {
+       "p": "The two shorter sides meet at the right angle, so one is the base and the other the height."
+      },
+      {
        "w": "$\\dfrac12 \\times 8 \\times 15$",
-       "r": "The legs are the base and height.",
-       "m": "M1"
+       "r": "Use the legs as base and height.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "base $8$, height $15$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
       },
       {
        "w": "$60$ cm²",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Half of an $8$ by $15$ rectangle of area $120$ is $60$."
       }
      ],
      "ans": "$60$ cm²"
@@ -1635,14 +1697,32 @@ window.UNITS.f10={
      "text": "Find the length of its diagonal.",
      "sol": [
       {
+       "p": "The diagonal splits the screen into two right triangles."
+      },
+      {
        "w": "$d^2 = 32^2 + 24^2 = 1600$",
-       "r": "The diagonal is the hypotenuse of a right triangle.",
-       "m": "M1"
+       "r": "Let $d$ be the diagonal, the hypotenuse.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$a = 32$, $b = 24$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$d = 40$ inches",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24 | name 3.2,3.2 d = 40]]",
+       "c": ""
+      },
+      {
+       "k": "The sides $32$, $24$, $40$ are $3$, $4$, $5$ with each side taken $8$ times."
       }
      ],
      "ans": "$40$ inches"
@@ -1653,14 +1733,28 @@ window.UNITS.f10={
      "text": "A second screen has a diagonal of $50$ inches and is $40$ inches wide. Which screen has the greater area?",
      "sol": [
       {
+       "p": "Find the missing side of the second screen, then compare the two areas."
+      },
+      {
        "w": "height $= \\sqrt{2500 - 1600} = 30$ and area $1200$",
        "r": "Find the missing side.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$c = 50$, $a = 40$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "The second screen",
        "r": "$1200$ is more than $32 \\times 24 = 768$.",
        "m": "R1"
+      },
+      {
+       "k": "The sides $30$, $40$, $50$ form a right triangle."
       }
      ],
      "ans": "the second screen"
@@ -1899,7 +1993,8 @@ window.UNITS.f10={
     {
      "t": "$576$ cm",
      "fb": "Take the square root.",
-     "ok": false
+     "ok": false,
+     "y": "Forgot the square root."
     },
     {
      "t": "$24$ cm",
@@ -1909,22 +2004,38 @@ window.UNITS.f10={
     {
      "t": "$26$ cm",
      "fb": "The hypotenuse is the longest side.",
-     "ok": false
+     "ok": false,
+     "y": "A leg cannot be longer than the hypotenuse."
     },
     {
      "t": "$18$ cm",
      "fb": "The sides are not subtracted.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted the lengths without squaring."
     }
    ],
    "sol": [
     {
+     "p": "The unknown side is a leg, so subtract the known leg squared from the hypotenuse squared."
+    },
+    {
      "w": "$x^2 = 25^2 - 7^2 = 576$",
-     "r": "Subtract the known leg from the hypotenuse squared."
+     "r": "Subtract the squares.",
+     "rules": [
+      [
+       "Pythagorean theorem",
+       "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+       "$c = 25$, $a = 7$"
+      ]
+     ],
+     "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
     },
     {
      "w": "$x = 24$",
      "r": "Take the square root."
+    },
+    {
+     "k": "Adding back, $49 + 576 = 625$."
     }
    ],
    "marks": 1,
@@ -1942,12 +2053,14 @@ window.UNITS.f10={
     {
      "t": "$6, 7, 9$",
      "fb": "$36 + 49 = 85$, but $9^2 = 81$.",
-     "ok": false
+     "ok": false,
+     "y": "The sum of the smaller squares is a little too big here."
     },
     {
      "t": "$10, 11, 14$",
      "fb": "$100 + 121 = 221$, but $14^2 = 196$.",
-     "ok": false
+     "ok": false,
+     "y": "These squares do not balance, the sum being too large."
     },
     {
      "t": "$12, 35, 37$",
@@ -1957,13 +2070,28 @@ window.UNITS.f10={
     {
      "t": "$5, 9, 11$",
      "fb": "$25 + 81 = 106$, but $11^2 = 121$.",
-     "ok": false
+     "ok": false,
+     "y": "The two smaller squares fall short."
     }
    ],
    "sol": [
     {
+     "p": "Test each set by comparing the two shorter squares with the longest."
+    },
+    {
      "w": "$12^2 + 35^2 = 1369 = 37^2$",
-     "r": "Test the two shorter sides against the longest."
+     "r": "Test the two shorter sides against the longest.",
+     "rules": [
+      [
+       "Pythagorean converse",
+       "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+       "$a = 12$, $b = 35$, $c = 37$"
+      ]
+     ],
+     "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+    },
+    {
+     "k": "The difference $1369 - 1225 = 144$ is $12^2$."
     }
    ],
    "marks": 1,
@@ -2085,6 +2213,9 @@ window.UNITS.f10={
      "text": "Find the horizontal and vertical distances from $A$ to $B$.",
      "sol": [
       {
+       "p": "Move across and then up, and measure each move with the coordinates."
+      },
+      {
        "w": "Horizontal $4 - (-2) = 6$",
        "r": "Subtract the $x$-values.",
        "m": "A1"
@@ -2093,6 +2224,9 @@ window.UNITS.f10={
        "w": "Vertical $9 - 1 = 8$",
        "r": "Subtract the $y$-values.",
        "m": "A1"
+      },
+      {
+       "k": "Counting grid squares gives the same $6$ and $8$."
       }
      ],
      "ans": "$6$ and $8$"
@@ -2103,14 +2237,28 @@ window.UNITS.f10={
      "text": "Find the distance $AB$.",
      "sol": [
       {
+       "p": "The two distances are the legs of a right triangle, and $AB$ is its hypotenuse."
+      },
+      {
        "w": "$AB^2 = 6^2 + 8^2 = 100$",
-       "r": "Use the Pythagorean theorem on the right triangle.",
-       "m": "M1"
+       "r": "Add the squares of the two distances.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$a = 6$, $b = 8$, $c = AB$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$AB = 10$",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "The straight route is shorter than $6 + 8 = 14$."
       }
      ],
      "ans": "$10$"
@@ -2135,14 +2283,32 @@ window.UNITS.f10={
      "text": "How long is the path across?",
      "sol": [
       {
+       "p": "The path is the diagonal of the rectangle, a hypotenuse."
+      },
+      {
        "w": "$d^2 = 60^2 + 45^2 = 5625$",
-       "r": "Use the Pythagorean theorem.",
-       "m": "M1"
+       "r": "Let $d$ be the length of the path.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$a = 60$, $b = 45$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$d = 75$ m",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "f": "[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m | name 3,3.2 d = 75 m]]",
+       "c": ""
+      },
+      {
+       "k": "It is $3$, $4$, $5$ scaled by $15$."
       }
      ],
      "ans": "$75$ m"
@@ -2153,6 +2319,9 @@ window.UNITS.f10={
      "text": "How much shorter is it than walking along two sides?",
      "sol": [
       {
+       "p": "Compare the walk along two edges with the straight path."
+      },
+      {
        "w": "$60 + 45 - 75$",
        "r": "Subtract the path from the two sides.",
        "m": "M1"
@@ -2161,6 +2330,9 @@ window.UNITS.f10={
        "w": "$30$ m",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "The walk along the edges is $105$ m, and $105 - 30 = 75$."
       }
      ],
      "ans": "$30$ m"

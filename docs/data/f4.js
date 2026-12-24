@@ -650,7 +650,7 @@ window.UNITS.f4={
          "c": ""
         },
         {
-         "k": "In the second equation, $12 - 6 = 6$."
+         "k": "The other equation agrees: $3(4) - 2(3) = 6$."
         }
        ],
        "ans": "$(4, 3)$"
@@ -1763,12 +1763,14 @@ window.UNITS.f4={
     {
      "t": "$(1, 0)$",
      "fb": "This point is only on $y = x - 1$.",
-     "ok": false
+     "ok": false,
+     "y": "Picked a point on just one of the lines."
     },
     {
      "t": "$(1, 2)$",
      "fb": "The coordinates are the wrong way round.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the order of the coordinates."
     },
     {
      "t": "$(2, 1)$",
@@ -1778,13 +1780,20 @@ window.UNITS.f4={
     {
      "t": "$(3, 0)$",
      "fb": "This point is only on $y = -x + 3$.",
-     "ok": false
+     "ok": false,
+     "y": "Chose where one line meets the axis."
     }
    ],
    "sol": [
     {
+     "p": "The solution is the point where the two lines cross. Confirm it in both equations."
+    },
+    {
      "w": "$1 = 2 - 1$ and $1 = -2 + 3$",
-     "r": "The solution is where the lines cross. Check it in both equations."
+     "r": "Put $x = 2$ and $y = 1$ into each equation."
+    },
+    {
+     "k": "Both right sides come to $1$, the height of the crossing."
     }
    ],
    "marks": 1,
@@ -1802,7 +1811,8 @@ window.UNITS.f4={
     {
      "t": "$2(3x - 1) + y = 9$",
      "fb": "$3x - 1$ equals $y$, not $x$.",
-     "ok": false
+     "ok": false,
+     "y": "Put the expression in place of the wrong letter."
     },
     {
      "t": "$2x + (3x - 1) = 9$",
@@ -1812,18 +1822,26 @@ window.UNITS.f4={
     {
      "t": "$2x + 3x = 9 - 1$",
      "fb": "The $-1$ moves to the other side as $+1$.",
-     "ok": false
+     "ok": false,
+     "y": "Kept only part of the expression, and moved the rest wrongly."
     },
     {
      "t": "$3x - 1 = 9$",
      "fb": "The $2x$ has been lost.",
-     "ok": false
+     "ok": false,
+     "y": "Dropped one of the terms from the second equation."
     }
    ],
    "sol": [
     {
+     "p": "The first equation gives $y$. Put its expression into the second."
+    },
+    {
      "w": "$2x + (3x - 1) = 9$",
-     "r": "$y$ equals $3x - 1$, so put that in place of $y$."
+     "r": "Replace $y$ with $3x - 1$."
+    },
+    {
+     "k": "The solution $x = 2$, $y = 5$ fits both equations."
     }
    ],
    "marks": 1,
@@ -1841,17 +1859,20 @@ window.UNITS.f4={
     {
      "t": "$8x + 4y = 8$",
      "fb": "The $y$ terms cancel.",
-     "ok": false
+     "ok": false,
+     "y": "Added $y$ terms that have opposite signs."
     },
     {
      "t": "$8x = 6$",
      "fb": "$7 + 1 = 8$.",
-     "ok": false
+     "ok": false,
+     "y": "Added the numbers on the right wrongly."
     },
     {
      "t": "$2x = 6$",
      "fb": "That comes from subtracting, and the $y$ terms would not cancel.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted when the question says add."
     },
     {
      "t": "$8x = 8$",
@@ -1861,12 +1882,18 @@ window.UNITS.f4={
    ],
    "sol": [
     {
+     "p": "Add the left sides together and the right sides together."
+    },
+    {
      "w": "$(3x + 5x) + (2y - 2y) = 7 + 1$",
-     "r": "Add the left sides and add the right sides."
+     "r": "Add both sides."
     },
     {
      "w": "$8x = 8$",
      "r": "The $y$ terms cancel."
+    },
+    {
+     "k": "Then $x = 1$ and $y = 2$, which fit both equations."
     }
    ],
    "marks": 1,
@@ -1884,17 +1911,20 @@ window.UNITS.f4={
     {
      "t": "two",
      "fb": "Two straight lines cannot cross twice.",
-     "ok": false
+     "ok": false,
+     "y": "Straight lines meet at most once unless they coincide."
     },
     {
      "t": "one",
      "fb": "Lines with the same slope do not cross once.",
-     "ok": false
+     "ok": false,
+     "y": "Two parallel lines cannot meet once."
     },
     {
      "t": "infinitely many",
      "fb": "That needs the same intercept too.",
-     "ok": false
+     "ok": false,
+     "y": "That needs the two equations to be the same line."
     },
     {
      "t": "none",
@@ -1904,8 +1934,22 @@ window.UNITS.f4={
    ],
    "sol": [
     {
+     "p": "Compare the slopes and then the intercepts."
+    },
+    {
      "w": "Same slope $2$, different intercepts $3$ and $-1$",
-     "r": "Parallel lines never meet."
+     "r": "Parallel lines never meet.",
+     "rules": [
+      [
+       "Parallel lines",
+       "$m_2 = m_1$",
+       "both slopes are $2$"
+      ]
+     ],
+     "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+    },
+    {
+     "k": "Setting the two expressions equal gives $3 = -1$, which is false."
     }
    ],
    "marks": 1,
@@ -2333,7 +2377,8 @@ window.UNITS.f4={
     {
      "t": "$y = 2x + 1$ and $x + y = 5$",
      "fb": "It is only on the first line.",
-     "ok": false
+     "ok": false,
+     "y": "The second equation fails at this point."
     },
     {
      "t": "$y = 2x + 1$ and $x + y = 4$",
@@ -2343,18 +2388,26 @@ window.UNITS.f4={
     {
      "t": "$y = x + 3$ and $y = 2x + 1$",
      "fb": "$1 + 3 = 4$, not $3$.",
-     "ok": false
+     "ok": false,
+     "y": "Only one of the two equations holds."
     },
     {
      "t": "$y = 3x$ and $x - y = 2$",
      "fb": "$1 - 3 = -2$, not $2$.",
-     "ok": false
+     "ok": false,
+     "y": "The difference has the wrong sign here."
     }
    ],
    "sol": [
     {
+     "p": "Test the point in both equations of each system."
+    },
+    {
      "w": "$3 = 2(1) + 1$ and $1 + 3 = 4$",
-     "r": "Substitute $x = 1$ and $y = 3$ into both equations."
+     "r": "Substitute $x = 1$ and $y = 3$."
+    },
+    {
+     "k": "Both statements are true, so $(1, 3)$ is on both lines."
     }
    ],
    "marks": 1,
@@ -2372,12 +2425,14 @@ window.UNITS.f4={
     {
      "t": "$\\dfrac{11}{5}$",
      "fb": "$3$ is subtracted from both sides, not added.",
-     "ok": false
+     "ok": false,
+     "y": "Changed the sign on the wrong side."
     },
     {
      "t": "$3$",
      "fb": "That is the value of $x$.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the value of the other variable."
     },
     {
      "t": "$1$",
@@ -2387,17 +2442,32 @@ window.UNITS.f4={
     {
      "t": "$\\dfrac75$",
      "fb": "The $3$ must multiply the $1$ as well.",
-     "ok": false
+     "ok": false,
+     "y": "Only the $y$ term was multiplied by $3$."
     }
    ],
    "sol": [
+    {
+     "p": "$x$ is already alone, so replace it in the second equation and solve for $y$."
+    },
     {
      "w": "$3(2y + 1) - y = 8$",
      "r": "Replace $x$ with $2y + 1$."
     },
     {
      "w": "$5y + 3 = 8$, so $y = 1$",
-     "r": "Multiply out, then solve."
+     "r": "Multiply out, then solve.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$a = 3$, $b = 2y$, $c = 1$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "k": "Then $x = 3$, and $9 - 1 = 8$."
     }
    ],
    "marks": 1,
@@ -2415,12 +2485,14 @@ window.UNITS.f4={
     {
      "t": "Multiply the second equation by $3$",
      "fb": "That prepares $y$, not $x$.",
-     "ok": false
+     "ok": false,
+     "y": "Prepared to remove the other variable."
     },
     {
      "t": "Multiply the second equation by $-4$",
      "fb": "$-16x$ and $2x$ do not cancel.",
-     "ok": false
+     "ok": false,
+     "y": "Made coefficients that do not cancel."
     },
     {
      "t": "Multiply the first equation by $-2$",
@@ -2430,13 +2502,28 @@ window.UNITS.f4={
     {
      "t": "Multiply the first equation by $2$",
      "fb": "$4x + 4x$ does not cancel.",
-     "ok": false
+     "ok": false,
+     "y": "Created matching $x$ terms with the same sign."
     }
    ],
    "sol": [
     {
+     "p": "Adding removes $x$ only when the two $x$ terms are opposites."
+    },
+    {
      "w": "$-2(2x + 3y) = -2(8)$ gives $-4x - 6y = -16$",
-     "r": "Make the $x$ terms opposites."
+     "r": "Make the $x$ terms opposites.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$-2$ multiplies $2x$ and $3y$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "k": "Now $-4x + 4x = 0$."
     }
    ],
    "marks": 1,
@@ -2454,12 +2541,14 @@ window.UNITS.f4={
     {
      "t": "$c = -4$",
      "fb": "Watch the sign: $-2 \\times -2 = +4$.",
-     "ok": false
+     "ok": false,
+     "y": "Used the opposite sign for the product."
     },
     {
      "t": "$c = 2$",
      "fb": "Then there is no solution.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a value that makes the lines parallel."
     },
     {
      "t": "$c = 4$",
@@ -2469,17 +2558,32 @@ window.UNITS.f4={
     {
      "t": "$c = -2$",
      "fb": "Both sides of the equation are multiplied by $2$.",
-     "ok": false
+     "ok": false,
+     "y": "Forgot to double both sides."
     }
    ],
    "sol": [
     {
+     "p": "Infinitely many solutions means both equations describe the same line. Substitute and see what $c$ must be."
+    },
+    {
      "w": "$6x - 2(3x - 2) = c$",
-     "r": "Substitute $y = 3x - 2$."
+     "r": "Substitute $y = 3x - 2$.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$a = -2$, $b = 3x$, $c = 2$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
     },
     {
      "w": "$4 = c$",
-     "r": "The $x$ terms cancel, so the statement is true only if $c = 4$."
+     "r": "The $x$ terms cancel."
+    },
+    {
+     "k": "Doubling $y = 3x - 2$ and rearranging gives $6x - 2y = 4$."
     }
    ],
    "marks": 1,

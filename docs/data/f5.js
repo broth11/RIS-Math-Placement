@@ -1967,17 +1967,20 @@ window.UNITS.f5={
     {
      "t": "$y = \\dfrac{6}{x}$",
      "fb": "$x$ is in the bottom of a fraction.",
-     "ok": false
+     "ok": false,
+     "y": "Missed that dividing by $x$ is not the same as dividing $x$."
     },
     {
      "t": "$y = x^2 + 1$",
      "fb": "The power of $x$ is $2$.",
-     "ok": false
+     "ok": false,
+     "y": "Missed that a squared $x$ makes a curve."
     },
     {
      "t": "$xy = 4$",
      "fb": "This gives $y = \\dfrac4x$.",
-     "ok": false
+     "ok": false,
+     "y": "Did not notice the product of the two variables."
     },
     {
      "t": "$y = 7 - \\dfrac{x}{3}$",
@@ -1987,8 +1990,22 @@ window.UNITS.f5={
    ],
    "sol": [
     {
+     "p": "A linear function can be rearranged into $y = mx + b$. Test each one."
+    },
+    {
      "w": "$y = 7 - \\dfrac x3 = -\\dfrac13 x + 7$",
-     "r": "A linear function can be written as $y = mx + b$."
+     "r": "Write the fraction as a multiple of $x$.",
+     "rules": [
+      [
+       "Slope-intercept form",
+       "$y = mx + b$",
+       "$m = -1/3$, $b = 7$"
+      ]
+     ],
+     "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "k": "Its values at $x = 0, 3, 6$ are $7, 6, 5$, dropping evenly."
     }
    ],
    "marks": 1,
@@ -2249,6 +2266,9 @@ window.UNITS.f5={
      "text": "Is function $B$ linear? Explain.",
      "sol": [
       {
+       "p": "A function is linear when $y$ changes by the same amount for each step of $1$."
+      },
+      {
        "w": "The changes in $y$ are $1$, $3$, $5$",
        "r": "Subtract neighboring values.",
        "m": "M1"
@@ -2257,6 +2277,9 @@ window.UNITS.f5={
        "w": "No",
        "r": "The change is not the same each time.",
        "m": "R1"
+      },
+      {
+       "k": "A line starting $1, 2$ would continue with $3$, but the table shows $5$."
       }
      ],
      "ans": "No"
@@ -2267,6 +2290,9 @@ window.UNITS.f5={
      "text": "Which function is greater when $x = 3$, and by how much?",
      "sol": [
       {
+       "p": "Work out each function at the same input, then compare."
+      },
+      {
        "w": "$A$: $4(3) - 1 = 11$. $B$: $10$.",
        "r": "Find both values at $x = 3$.",
        "m": "M1"
@@ -2275,6 +2301,9 @@ window.UNITS.f5={
        "w": "$A$, by $1$",
        "r": "Subtract.",
        "m": "A1"
+      },
+      {
+       "k": "Adding $1$ to the value of $B$ gives $11$, the value of $A$."
       }
      ],
      "ans": "$A$, by $1$"
@@ -2641,12 +2670,14 @@ window.UNITS.f5={
     {
      "t": "R",
      "fb": "A constant function is linear.",
-     "ok": false
+     "ok": false,
+     "y": "A change of zero each time is constant."
     },
     {
      "t": "S",
      "fb": "$y$ goes up by $5$ each time.",
-     "ok": false
+     "ok": false,
+     "y": "A steady rise is a constant change."
     },
     {
      "t": "P",
@@ -2656,13 +2687,20 @@ window.UNITS.f5={
     {
      "t": "Q",
      "fb": "$y$ goes down by $2$ each time.",
-     "ok": false
+     "ok": false,
+     "y": "A steady fall is still a constant change."
     }
    ],
    "sol": [
     {
+     "p": "Find the change in $y$ from column to column in each row. The row with uneven changes is the odd one."
+    },
+    {
      "w": "$6 - 3 = 3$, $12 - 6 = 6$",
-     "r": "A linear function changes by the same amount for each equal step in $x$."
+     "r": "Subtract neighboring values in row P."
+    },
+    {
+     "k": "Row P doubles each time, which is multiplying, not adding."
     }
    ],
    "marks": 1,
@@ -2923,6 +2961,9 @@ window.UNITS.f5={
      "text": "Write the perimeter $P$ and the area $A$ as functions of $s$.",
      "sol": [
       {
+       "p": "Perimeter adds the four sides. Area multiplies two sides."
+      },
+      {
        "w": "$P = 4s$",
        "r": "Add four equal sides.",
        "m": "A1"
@@ -2931,6 +2972,9 @@ window.UNITS.f5={
        "w": "$A = s^2$",
        "r": "Multiply side by side.",
        "m": "A1"
+      },
+      {
+       "k": "A square with side $3$ has perimeter $12$ and area $9$."
       }
      ],
      "ans": "$P = 4s$, $A = s^2$"
@@ -2941,6 +2985,9 @@ window.UNITS.f5={
      "text": "Which is linear? Show how you know using $s = 1, 2, 3$.",
      "sol": [
       {
+       "p": "A linear function goes up by the same amount for each step of $1$ in $s$."
+      },
+      {
        "w": "$P = 4, 8, 12$ and $A = 1, 4, 9$",
        "r": "Work out both for each side length.",
        "m": "M1"
@@ -2949,6 +2996,9 @@ window.UNITS.f5={
        "w": "Only $P$ is linear",
        "r": "$P$ goes up by $4$ each time, but $A$ does not go up by the same amount.",
        "m": "R1"
+      },
+      {
+       "k": "The changes in $A$ are $3$ and then $5$."
       }
      ],
      "ans": "the perimeter"
