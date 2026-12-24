@@ -71,6 +71,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | IB HL Unit 2, skills 7 and 8 | 19 | Added the rational root theorem and the fundamental theorem of algebra to the rules. No mistakes found in the questions. |
 | 2026-12-24 | IB HL Unit 2, skills 9 and 10 | 21 | No mistakes found in the questions. |
 | 2026-12-24 | IB HL Unit 2, skills 11 to 13, which completes the skill pages | 35 | Added five rules for the intermediate value theorem, symmetry and extrema. No mistakes found in the questions. |
+| 2026-12-24 | IB HL Unit 2 unit set, which completes Unit 2 | 43 | Fixed one solution diagram label: the tank's greatest depth is at t = 2.44, not 2.46. No question, option, answer or mark changed. |
 
 ## Corrections to questions or answers
 

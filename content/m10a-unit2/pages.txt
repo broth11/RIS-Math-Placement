@@ -1328,7 +1328,7 @@ A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 ~rule Repeated factor | no sign change at $2$
 >> $x \le 3$ || Multiply $-(x - 3) \ge 0$ by $-1$ and reverse the inequality. This includes $x = 2$. || A1
 ~rule Multiplying by a negative number | the sign turns round
-~check At $x = 0$ the value is $12$, and at $x = 5$ it is $-18$.
+~check Testing $0$ and $5$ gives $P(0) = 12$ above the axis and $P(5) = -18$ below it.
 = $x \le 3$
 ?? solveset(-(x-2)**2*(x-3)>=0,x,S.Reals)==Interval(-oo,3)
 
