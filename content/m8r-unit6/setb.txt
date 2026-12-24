@@ -1,19 +1,25 @@
 @@mcq 1 | Graph or not
 Which of these is **not** the graph of a function?
 * A vertical line, such as $x = 2$ :: It has one input with many outputs.
-- A horizontal line, such as $y = 2$ :: Every $x$ has one $y$.
-- A line that slopes down :: Every $x$ has one $y$.
-- A V-shaped graph, such as $y = |x|$ :: Every $x$ has one $y$.
+- A horizontal line, such as $y = 2$ :: Every $x$ has one $y$. ::: Many inputs sharing one output is still allowed.
+- A line that slopes down :: Every $x$ has one $y$. ::: A slanted line meets each vertical line only once.
+- A V-shaped graph, such as $y = |x|$ :: Every $x$ has one $y$. ::: The V shape repeats outputs, not inputs.
+~plan Imagine a vertical line sweeping across each graph. A function is never met twice.
 >> [[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]] || The line passes through many points with the same input.
 >> For $x = 2$ there are many values of $y$ || A function gives each input exactly one output.
+~rule Vertical line test | $x = 2$ lies along the test line itself
+~check Both $(2, 0)$ and $(2, 1)$ are on it, one input with two outputs.
 ?? 2==2
 @@mcq 2 | From words
 A function takes a number, doubles it, then adds $7$. Which input gives the output $19$?
 * $6$ :: $2(6) + 7 = 19$.
-- $45$ :: That puts $19$ in as the input.
-- $13$ :: Subtract $7$, then divide by $2$.
-- $26$ :: Undo the addition before the doubling.
+- $45$ :: That puts $19$ in as the input. ::: Ran the machine forward on $19$.
+- $13$ :: Subtract $7$, then divide by $2$. ::: Divided without first removing the $7$.
+- $26$ :: Undo the addition before the doubling. ::: Added $7$ to $19$ instead of taking it away.
+~plan Write the two actions as $2x + 7$, then work backwards from $19$.
 >> $2x + 7 = 19$, so $x = 6$ || Write the rule as an equation and solve.
+~rule Function | the output $19$ equals $2x + 7$
+~check Double $6$ is $12$, and $7$ more is $19$.
 ?? 2*6+7==19
 @@shared 3 | b-linfn-m
 @@mcq 4 | Which story
@@ -22,10 +28,13 @@ Which story fits the graph?
 [[plot 0 10 0 10 | seg 0,8 3,2 | seg 3,2 7,2 | seg 7,2 10,9 | noyt | xl time | yl distance from school]]
 
 * Walk toward school, wait, then walk back away :: The distance falls, stays the same, then rises.
-- Walk away from school, wait, then return :: The distance would rise first.
-- Walk up a hill, stop, walk down :: The graph shows distance from school, not height.
-- Walk toward school without stopping :: The flat part is a stop.
+- Walk away from school, wait, then return :: The distance would rise first. ::: Had the distance rising at the start.
+- Walk up a hill, stop, walk down :: The graph shows distance from school, not height. ::: Took the vertical axis to be height above the ground.
+- Walk toward school without stopping :: The flat part is a stop. ::: Ignored the level part in the middle.
+~plan Translate each part of the graph: down means closer to school, flat means stopped.
 >> Falls, then flat, then rises || A falling distance means getting closer to school.
+~rule Shape of a graph | down, level, up
+~check The graph ends higher than it began, so the walker finishes farther from school.
 ?? 8>2
 @@frq 1 | On-level | A table of pairs
 The table shows ages of students and the number of pets they have.
@@ -34,36 +43,58 @@ The table shows ages of students and the number of pets they have.
 | Pets ¦ $1$ ¦ $0$ ¦ $2$ ¦ $1$ |
 
 (a) [2] Is the number of pets a function of age? Explain.
+~plan Age is the input here. Look for an age listed with two different numbers of pets.
 >> The input $13$ has outputs $0$ and $2$ || Look for a repeated input. || M1
+~rule Function | age $13$ has two outputs
 >> No || One input has two outputs. || R1
+~skip rule: the second step states the conclusion
+~check Knowing a student is $13$ does not fix the number of pets.
 = No
 (b) [2] Is age a function of the number of pets? Explain.
+~plan Swap the roles: the number of pets goes in and the age comes out.
 >> Turn the table around: the input $1$ gives ages $12$ and $14$ || Now the number of pets is the input. || M1
+~rule Function | one pet goes with two ages
 >> No || The input $1$ has two outputs. || R1
+~skip rule: the second step states the conclusion
+~check The two students with one pet each are different ages.
 = No
 ?? 12!=14
 @@frq 2 | On-level | A candle
 A candle is $30$ cm tall and burns $4$ cm each hour.
 (a) [2] Write the height $h$ as a function of time $t$ in hours.
+~plan The candle starts at full height and loses the same length each hour.
 >> $h = 30 - 4t$ || Start at $30$ and take away $4$ each hour. || M1
+~rule Linear function | $b = 30$ and $m = -4$
 >> $h = -4t + 30$ || Write in slope-intercept form. || A1
+~rule Slope-intercept form | slope $-4$, intercept $30$
+~check After $1$ hour the height is $26$ cm, which is $4$ less than $30$.
 = $h = -4t + 30$
 (b) [2] What inputs make sense in this story?
+~plan Time cannot be negative, and the height cannot drop below zero.
 >> $h = 0$ gives $t = 7.5$ || The candle cannot be shorter than $0$. || M1
 >> $0 \le t \le 7.5$ || Time starts at $0$ and ends when the candle is gone. || A1
+~skip rule: these find the two ends
+~check Burning $4$ cm an hour for $7.5$ hours uses the whole $30$ cm.
 = $0 \le t \le 7.5$
 ?? -4*7.5+30==0
 @@shared 3 | b-linfn-f
 @@frq 4 | On-level | Sketch a story
 A kite rises quickly for $2$ minutes, stays at the same height for $3$ minutes, then falls slowly for $5$ minutes.
 (a) [3] Sketch a graph of the height against time.
->> A steep rising part for $0 \le t \le 2$ || Rising quickly means a steep slope. || A1
->> A flat part for $2 \le t \le 5$ || Height does not change. || A1
->> [[plot 0 11 0 10 | seg 0,0 2,8 | seg 2,8 5,8 | seg 5,8 10,0 | noyt | xl time (min) | yl height]] || A gentle falling part for $5 \le t \le 10$. || A1
+~plan Turn each phrase into a piece of graph: the direction from rise, stay or fall, and the steepness from quickly or slowly.
+>> A steep rising part from minute $0$ to minute $2$ || Rising quickly means a steep slope. || A1
+~rule Shape of a graph | rising, and steeply
+>> A flat part from minute $2$ to minute $5$ || Height does not change. || A1
+~rule Shape of a graph | level
+>> [[plot 0 11 0 10 | seg 0,0 2,8 | seg 2,8 5,8 | seg 5,8 10,0 | noyt | xl time (min) | yl height]] || A gentle falling part from minute $5$ to minute $10$. || A1
+~check The three parts last $2$, $3$ and $5$ minutes, ending at minute $10$.
 = graph shown
 ?? 2+3+5==10
 (b) [1] On which part is the rate of change negative?
+~plan A negative rate of change means the height is getting smaller.
 >> From $5$ to $10$ minutes || The graph falls there. || A1
+~rule Shape of a graph | only the last part falls
+~check The first part has a positive rate and the middle part a rate of $0$.
 = $5$ to $10$ minutes
 @@frq 2,3 | Multistage | Two printers
 Printer A prints $12$ pages each minute. Printer B is described by the table.
@@ -72,18 +103,29 @@ Printer A prints $12$ pages each minute. Printer B is described by the table.
 | Pages ¦ $20$ ¦ $30$ ¦ $40$ |
 
 (a) [2] Write a function for each, with $p$ pages after $t$ minutes.
->> $p_A = 12t$ || A constant $12$ pages each minute from $0$. || A1
->> $p_B = 10t + 10$ || The table goes up by $10$, and is $10$ at $t = 0$. || A1
+~plan Find the pages added each minute and the pages at time $0$ for each printer.
+>> $p_A = 12t$ || Let $p_A$ be printer $A$'s pages: $12$ each minute from $0$. || A1
+~rule Linear function | $m = 12$ and $b = 0$
+>> $p_B = 10t + 10$ || Let $p_B$ be printer $B$'s pages: up $10$ a minute. || A1
+~rule Linear function | $m = 10$ and $b = 10$
+~check At $t = 2$ the second function gives $30$, as the table does.
 = $p_A = 12t$, $p_B = 10t + 10$
 ?? 10*3+10==40
 (b) [2] After how many minutes have they printed the same number of pages?
+~plan The same number of pages means the two expressions are equal.
 >> $12t = 10t + 10$ || Set the two equal. || M1
 >> $t = 5$ || Solve $2t = 10$. || A1
+~skip rule: these equate and solve
+~check After $5$ minutes each has printed $60$ pages.
 = $5$ minutes
 ?? 12*5==10*5+10
 (c) [2] Are both functions linear and proportional? Explain.
+~plan Linear needs a constant rate. Proportional also needs zero pages at time zero.
 >> Both are linear || Each goes up by the same amount each minute. || A1
+~rule Linear function | constant rates $12$ and $10$
 >> Only $p_A$ is proportional || $p_B$ is $10$ when $t = 0$. || R1
+~rule Proportional relationship | only $p_A$ has the form $12t$
+~check Printer B's pages do not double when the time doubles from $1$ to $2$ minutes.
 = both linear; only A proportional
 ?? 12*0==0 and 10*0+10!=0
 @@frq 1,4 | Multistage | A parking fee
@@ -92,15 +134,26 @@ A car park charges $20$ baht for any part of the first hour, then $20$ baht for 
 [[plot 0 5 0 100 | seg 0,20 1,20 oc | seg 1,40 2,40 oc | seg 2,60 3,60 oc | seg 3,80 4,80 oc | xl time (hours) | yl fee (baht)]]
 
 (a) [2] Is the fee a function of the time? Explain.
+~plan Ask whether any single time could have two different fees.
 >> Each time has one fee || The graph never has two heights at one time. || M1
+~rule Vertical line test | the open circles stop two fees at one hour mark
 >> Yes || Open and filled circles show which value is used at each hour. || R1
+~skip rule: the second step states the conclusion
+~check At exactly $1$ hour only the filled circle, $20$ baht, counts.
 = Yes
 (b) [2] Find the fee for $2.5$ hours and for exactly $3$ hours.
+~plan Find which step each time belongs to, taking care at the ends.
 >> $2.5$ hours: $60$ baht || $2.5$ is in the third hour. || A1
 >> $3$ hours: $60$ baht || The end at $3$ is included on the third step. || A1
+~skip rule: these read the graph
+~check Three hours or part hours at $20$ baht each make $60$.
 = $60$ and $60$ baht
 ?? 3*20==60
 (c) [2] Is the fee a linear function of time? Explain.
+~plan A linear graph is a single straight line with one constant rate.
 >> The graph is made of flat steps || A linear function is one straight line. || M1
+~rule Linear function | the fee jumps and then stays level
 >> No || The fee does not change at a constant rate. || R1
+~skip rule: the second step states the conclusion
+~check From $0.2$ to $0.8$ hours the fee does not change, but across $1$ hour it jumps.
 = No

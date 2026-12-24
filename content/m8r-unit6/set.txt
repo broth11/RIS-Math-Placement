@@ -4,18 +4,24 @@ Which mapping is **not** a function?
 [[map 1 2 3 | 4 5 6 | 1>4 1>5 2>5 3>6 | Input ; Output]]
 
 * This one, because the input $1$ has two outputs :: A function gives each input exactly one output.
-- This one, because $5$ is used twice :: Two inputs may share an output.
-- This one, because $6$ is bigger than $3$ :: Size does not matter.
-- It is a function :: Look at the input $1$.
+- This one, because $5$ is used twice :: Two inputs may share an output. ::: Two arrows arriving at one output is allowed.
+- This one, because $6$ is bigger than $3$ :: Size does not matter. ::: Compared the sizes of numbers, which the definition never mentions.
+- It is a function :: Look at the input $1$. ::: Did not notice the two arrows leaving one input.
+~plan Count the arrows leaving each input. More than one breaks the function.
 >> $1$ goes to $4$ and to $5$ || Check the arrows from each input.
+~rule Function | input $1$ has two outputs
+~check Inputs $2$ and $3$ have one arrow each, so only $1$ causes the problem.
 ?? 4!=5
 @@mcq 2 | Read the rule
 A function has the rule $y = 3x - 4$. Which input gives the output $11$?
 * $5$ :: $3(5) - 4 = 11$.
-- $29$ :: That puts $11$ into the input place.
-- $\dfrac73$ :: Add $4$ to both sides first.
-- $15$ :: Divide by $3$ after adding $4$.
+- $29$ :: That puts $11$ into the input place. ::: Substituted $11$ for $x$ and found an output.
+- $\dfrac73$ :: Add $4$ to both sides first. ::: Subtracted $4$ where it has to be added.
+- $15$ :: Divide by $3$ after adding $4$. ::: Added $4$ correctly but stopped before dividing by $3$.
+~plan The $11$ is the output $y$. Put it there and solve for $x$.
 >> $11 = 3x - 4$, so $x = 5$ || Set the output equal to $11$ and solve.
+~rule Function | the output $11$ belongs to one input here
+~check Three $5$s make $15$, and $4$ less is $11$.
 ?? 3*5-4==11
 @@shared 3 | a-linfn-m
 @@mcq 4 | Read a graph
@@ -24,31 +30,49 @@ The graph shows the height of water in a bath. When is the water level going dow
 [[plot 0 10 0 40 | seg 0,0 3,30 | seg 3,30 6,30 | seg 6,30 9,0 | xl time (min) | yl height (cm)]]
 
 * from $6$ to $9$ minutes :: The line goes down.
-- from $0$ to $3$ minutes :: The line goes up.
-- from $3$ to $6$ minutes :: The line is flat.
-- never :: The line goes down at the end.
->> From $t = 6$ to $t = 9$ the graph falls || A falling line means a decreasing value.
+- from $0$ to $3$ minutes :: The line goes up. ::: Picked the rising part.
+- from $3$ to $6$ minutes :: The line is flat. ::: Picked the part where the level does not change.
+- never :: The line goes down at the end. ::: Missed the last part of the graph.
+~plan Going down means the height gets smaller as time moves on.
+>> From minute $6$ to minute $9$ the graph falls || A falling line means a decreasing value.
+~rule Shape of a graph | falling after minute $6$
+~check The height is $30$ cm at $6$ minutes and $0$ cm at $9$ minutes.
 ?? 30>0
 @@frq 1 | On-level | Ordered pairs
 A relation is $(2, 5)$, $(3, 7)$, $(4, 9)$, $(5, 11)$.
 (a) [2] Is it a function? Explain.
+~plan Compare the first numbers of the four pairs.
 >> Each input has one output || Check that no input is repeated with a different output. || M1
+~rule Function | four inputs, one output each
 >> Yes || $2$, $3$, $4$ and $5$ each appear once. || R1
+~skip rule: the second step states the conclusion
+~check The outputs go up by $2$ for each step, a clear one-to-one pattern.
 = Yes
 (b) [2] Add one ordered pair so that it is no longer a function.
+~plan Breaking a function needs one input with two different outputs.
 >> Use an input already there with a new output || A repeated input with two outputs breaks the rule. || M1
+~rule Function | give one input a second output
 >> For example, $(2, 8)$ || $2$ would then have outputs $5$ and $8$. || A1
+~skip rule: the second step gives an example
+~check A new input such as $(6, 13)$ would not break it, so the input must be an old one.
 = For example, $(2, 8)$
 ?? 8!=5
 @@frq 2 | On-level | Water tank
 A tank starts with $40$ liters and gains $15$ liters each minute.
 (a) [2] Write the volume $V$ as a function of the time $t$ in minutes.
+~plan Start with the amount already in the tank and add the amount for $t$ minutes.
 >> $V = 40 + 15t$ || Start at $40$ and add $15$ for each minute. || M1
+~rule Linear function | $b = 40$ and $m = 15$
 >> $V = 15t + 40$ || Write in slope-intercept form. || A1
+~rule Slope-intercept form | slope $15$, intercept $40$
+~check At $t = 0$ the tank holds its starting $40$ liters.
 = $V = 15t + 40$
 (b) [2] When is the volume $160$ liters?
+~plan The volume is known, so solve for the time.
 >> $160 = 15t + 40$ || Set $V = 160$. || M1
 >> $t = 8$ minutes || Divide to solve the equation. || A1
+~skip rule: these substitute and solve
+~check In $8$ minutes the tank gains $120$ liters on top of $40$.
 = $8$ minutes
 ?? 15*8+40==160
 @@shared 3 | a-linfn-f
@@ -58,29 +82,48 @@ The graph shows Nok's distance from home.
 [[plot 0 14 0 8 | seg 0,0 4,6 | seg 4,6 7,6 | seg 7,6 13,0 | @ 4,6 7,6 13,0 | xl time (min) | yl distance (km)]]
 
 (a) [2] Find Nok's speed on the way out, in km per minute.
+~plan Speed on the way out is the slope of the first part.
 >> $\dfrac{6 - 0}{4 - 0}$ || Find the slope of the first part. || M1
+~rule Slope | points $(0, 0)$ and $(4, 6)$
 >> $1.5$ km per minute || Work out the value. || A1
+~skip rule: this finishes the slope
+~check Four minutes at $1.5$ km each covers $6$ km.
 = $1.5$
 ?? R(6,4)==R(3,2)
 (b) [2] Describe what happens from $4$ to $7$ and from $7$ to $13$ minutes.
+~plan Look at whether each part is flat or falling, then measure the fall.
 >> Nok stops for $3$ minutes || The graph is flat. || A1
+~rule Shape of a graph | level from $4$ to $7$
 >> Nok rides home more slowly, at $1$ km per minute || The graph falls $6$ km in $6$ minutes. || A1
+~rule Slope | the slope is $-1$ from $7$ to $13$
+~check The last part is less steep than the first, which agrees with a slower ride.
 = stops, then rides home
 ?? R(6,13-7)==1
 @@frq 2,3 | Multistage | Choose a plan
 Gym A charges $500$ baht to join and $100$ baht a visit. Gym B charges $150$ baht a visit with no joining fee.
 (a) [2] Write the cost $C$ of each as a function of the number of visits $v$.
->> $C_A = 100v + 500$ || Joining fee plus the visits. || A1
->> $C_B = 150v$ || Visits only. || A1
+~plan Each cost is a fixed fee plus a price for every visit.
+>> $C_A = 100v + 500$ || Let $C_A$ be the cost at gym $A$ after $v$ visits. || A1
+~rule Linear function | fee $500$, then $100$ a visit
+>> $C_B = 150v$ || Let $C_B$ be the cost at gym $B$. || A1
+~rule Linear function | no fee, $150$ a visit
+~check One visit costs $600$ baht at A and $150$ baht at B.
 = $C_A = 100v + 500$, $C_B = 150v$
 (b) [2] For how many visits do they cost the same?
+~plan Equal cost means the two expressions have the same value.
 >> $100v + 500 = 150v$ || Set the costs equal. || M1
 >> $v = 10$ || Solve $50v = 500$. || A1
+~skip rule: these equate and solve
+~check Ten visits cost $1500$ baht at each gym.
 = $10$ visits
 ?? 100*10+500==150*10
 (c) [2] Both functions are linear. Which one is also proportional? Explain.
+~plan Proportional means no fixed part, so zero visits must cost nothing.
 >> $C_B = 150v$ passes through $(0, 0)$ || A proportional function has no fixed part. || M1
+~rule Proportional relationship | $k = 150$
 >> Only gym B || $C_A$ is $500$ when $v = 0$. || R1
+~skip rule: the second step rules out gym A
+~check Doubling the visits doubles the cost only at gym B.
 = Gym B
 ?? 150*0==0 and 100*0+500!=0
 @@frq 1,4 | Multistage | A falling temperature
@@ -90,16 +133,28 @@ The temperature of a cup of tea is recorded.
 | Temperature (°C) ¦ $90$ ¦ $65$ ¦ $50$ ¦ $40$ |
 
 (a) [2] Is the temperature a function of the time? Explain.
+~plan For a function, each time may have only one temperature.
 >> Each time has one temperature || A thermometer reads one value at a time. || M1
+~rule Function | one time, one reading
 >> Yes || No input has two outputs. || R1
+~skip rule: the second step states the conclusion
+~check The times $0$, $5$, $10$ and $15$ are all different.
 = Yes
 (b) [2] Describe how the temperature changes over time.
+~plan Look at the direction of the values, then at the size of each drop.
 >> It decreases || The values go down. || A1
+~rule Shape of a graph | the values are falling
 >> It falls more slowly as time passes || The falls are $25$, $15$ and $10$. || A1
+~skip rule: this compares the drops
+~check The three drops add to $50$, which is $90 - 40$.
 = decreasing, more slowly
 ?? (90-65, 65-50, 50-40)==(25,15,10)
 (c) [2] Is the function linear? Explain.
+~plan The times are equally spaced, so a linear function would need equal drops.
 >> Changes over equal times are $-25$, $-15$, $-10$ || Compare the changes. || M1
+~rule Linear function | every $5$ minutes should give the same change
 >> No || The changes are not equal. || R1
+~skip rule: the second step states the conclusion
+~check A drop of $25$ every time would reach $15$ degrees by minute $15$, not $40$.
 = No
 ?? -25!=-15

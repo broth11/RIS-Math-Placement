@@ -153,3 +153,9 @@ Proportional relationship | $y = kx$, where $k$ is the constant rate | Every val
 
 # Systems of equations
 Solution of a system | the values that make both equations true at once | On a graph those values are a point on both lines, which is where the lines cross.
+
+# Functions and graphs
+Function | each input has exactly one output | A function is something you can rely on: the same input must always give the same result.
+Linear function | equal steps in $x$ give equal changes in $y$, so $y = mx + b$ | Each step of $1$ across adds the same $m$, which keeps every point on one straight line.
+Shape of a graph | rising: $y$ increases; flat: $y$ stays the same; falling: $y$ decreases | Reading from left to right, $x$ only moves forward, so the height alone shows the change.
+Square | $P = 4s$ and $A = s^2$ | A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares.

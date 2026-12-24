@@ -31,6 +31,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 8 Regular Unit 3, skill pages and unit tests | 67 | All finished, every picture read. New names for the angle facts. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 4, skill pages and unit tests | 53 | All finished, every picture read. A new name for proportional relationships. One test graph had a dot drawn outside it, which is removed. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 5, skill pages and unit tests | 31 | All finished, every picture read. One new name, for the solution of a system. No question or answer changed. |
+| 2026-12-24 | Math 8 Regular Unit 6, skill pages and unit tests | 52 | All finished, every picture read. New names for functions, linear functions and the shape of a graph. No question or answer changed. |
 
 ## Corrections to questions or answers
 

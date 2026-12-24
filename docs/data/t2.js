@@ -679,7 +679,8 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = 81$, $m = 3$, $n = 4$"
           ]
-         ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$3^3 = 27$",
@@ -1670,8 +1671,7 @@ window.UNITS.t2={
            "$(a^m)^n = a^{mn}$",
            "$(3^3)^m = 3^{3m}$ and $(3^2)^n = 3^{2n}$"
           ]
-         ],
-         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+         ]
         },
         {
          "w": "$3^{3m - 2n}$",
@@ -1710,8 +1710,7 @@ window.UNITS.t2={
            "$(ab)^n = a^n b^n$",
            "$a = 9$, $b = k^6$, $n = 3/2$"
           ]
-         ],
-         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+         ]
         },
         {
          "w": "$\\dfrac{27k^9}{3k^{-2}}$",
@@ -4039,7 +4038,8 @@ window.UNITS.t2={
            "if $pq = 0$, then $p = 0$ or $q = 0$",
            "$p = x - 1$, $q = x - 6$, so $x = 1$ or $x = 6$"
           ]
-         ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = 6$ only, because $x = 1$ gives $2 = -2$",
