@@ -1,0 +1,205 @@
+@@mcq 1 | Is it one
+Which expression is a polynomial?
+* $4x^2 - x + 2$ :: Every exponent of $x$ is a whole number.
+- $\dfrac{3}{x} + 1$ :: Dividing by $x$ gives the exponent $-1$.
+- $2^x + 5$ :: The variable is in the exponent.
+- $\sqrt{x} + 1$ :: A square root gives the exponent $\frac12$.
+>> A polynomial has only whole number exponents on its variable || Check each exponent.
+?? 4*4-2+2==16
+@@mcq 2 | Missing addend
+What must be added to $2x^2 + 5x$ to get $7x^2 - x$?
+* $5x^2 - 6x$ :: Subtract $2x^2 + 5x$ from $7x^2 - x$.
+- $5x^2 + 4x$ :: $-x - 5x = -6x$.
+- $9x^2 + 4x$ :: That adds the two polynomials.
+- $-5x^2 + 6x$ :: The subtraction is in the wrong order.
+>> $(7x^2 - x) - (2x^2 + 5x) = 5x^2 - 6x$ || Take the start away from the result.
+?? expand((2*x**2+5*x)+(5*x**2-6*x)-(7*x**2-x))==0
+@@mcq 3 | Read the area model
+Which product does the area model show?
+
+[[area x 7 | x 2 | x² 7x ; 2x 14]]
+
+* $(x + 7)(x + 2)$ :: The side lengths are the labels along the top and the side.
+- $(x + 7)(x + 14)$ :: $14$ is an area, not a side.
+- $(7x)(2x)$ :: Those are two of the areas.
+- $(x + 9)(x + 14)$ :: Add the areas, not the side labels.
+>> $x^2 + 7x + 2x + 14 = x^2 + 9x + 14$ || The four areas add to the product.
+?? expand((x+7)*(x+2)-(x**2+9*x+14))==0
+@@mcq 4 | Missing term
+In $(x - 5)^2 = x^2 + \boxed{\phantom{00}} + 25$, the missing term is
+* $-10x$ :: It is twice the product of $x$ and $-5$.
+- $-5x$ :: There are two middle products.
+- $10x$ :: The sign of $-5$ matters.
+- $-25x$ :: Multiply $x$ by $-5$, then double.
+>> $2 \cdot x \cdot (-5) = -10x$ || Use $(a + b)^2 = a^2 + 2ab + b^2$.
+?? expand((x-5)**2-(x**2-10*x+25))==0
+@@mcq 5 | Build the equation
+Which equation has the solutions $3$ and $-4$?
+* $(x - 3)(x + 4) = 0$ :: Each factor is zero at one solution.
+- $(x + 3)(x - 4) = 0$ :: That has solutions $-3$ and $4$.
+- $(x - 3)(x - 4) = 0$ :: That has solutions $3$ and $4$.
+- $x^2 = 3x - 4$ :: Test $x = 3$: $9 \ne 5$.
+>> $x - 3 = 0$ and $x + 4 = 0$ || Turn each solution into a factor.
+?? (3-3)*(3+4)==0 and (-4-3)*(-4+4)==0
+@@mcq 6 | Name the GCF
+The GCF of $24x^5$ and $40x^2$ is
+* $8x^2$ :: $8$ is the largest common number and $x^2$ the lowest power.
+- $8x^5$ :: $40x^2$ has only two factors of $x$.
+- $4x^2$ :: $8$ also divides both numbers.
+- $120x^5$ :: That is a common multiple.
+>> GCF of $24$ and $40$ is $8$, and the lowest power is $x^2$ || Treat the numbers and the powers separately.
+?? gcd(24,40)==8
+@@mcq 7 | Find b
+$x^2 + bx + 24$ factors as $(x - 3)(x - 8)$. The value of $b$ is
+* $-11$ :: $-3x - 8x = -11x$.
+- $11$ :: Both numbers are negative.
+- $-5$ :: Add $-3$ and $-8$. Do not find their difference.
+- $24$ :: That is the constant term.
+>> $(x - 3)(x - 8) = x^2 - 11x + 24$ || Expand and compare.
+?? expand((x-3)*(x-8)-(x**2-11*x+24))==0
+@@mcq 8 | Which is a factor
+Which is a factor of $3x^2 - 10x - 8$?
+* $x - 4$ :: $3x^2 - 10x - 8 = (x - 4)(3x + 2)$.
+- $x + 4$ :: $3(16) - 10(-4) - 8 = 80$, not $0$.
+- $3x - 2$ :: The other factor is $3x + 2$.
+- $x - 8$ :: $3(64) - 10(8) - 8 = 104$, not $0$.
+>> $(x - 4)(3x + 2)$ || Factor, then check by multiplying out.
+?? expand((x-4)*(3*x+2)-(3*x**2-10*x-8))==0
+@@mcq 9 | Perfect square
+Which is a perfect square trinomial?
+* $x^2 + 16x + 64$ :: It equals $(x + 8)^2$.
+- $x^2 + 8x + 64$ :: The middle term would need to be $16x$.
+- $x^2 + 16x - 64$ :: The last term of a square is positive.
+- $x^2 + 64$ :: It has no middle term.
+>> $x^2 + 2(8)x + 8^2 = (x + 8)^2$ || The middle term is twice the product of the roots.
+?? expand((x+8)**2-(x**2+16*x+64))==0
+@@frq 1 | Basic | Sort by degree
+Look at $5x^2 - 1$, $7$ and $x^3 + x - 9$.
+(a) [3] For each, state the degree and whether it is a monomial, binomial or trinomial.
+>> $5x^2 - 1$: degree $2$, binomial || Read the highest exponent and count the terms. || A1
+>> $7$: degree $0$, monomial || A number alone has degree zero. || A1
+>> $x^3 + x - 9$: degree $3$, trinomial || Do the same for the third. || A1
+= $2$ binomial, $0$ monomial, $3$ trinomial
+?? 2+0+3==5
+@@frq 2 | On-level | Perimeter
+The sides of a triangle are $x^2 + 2x$, $3x - 4$ and $x^2 + 9$ centimeters.
+
+[[geo auto 300 200 | poly 0,0 8,0 3,5 | side 8,0 0,0 x² + 2x | side 0,0 3,5 3x − 4 | side 3,5 8,0 x² + 9]]
+
+(a) [3] Write the perimeter as a polynomial in standard form.
+>> $(x^2 + 2x) + (3x - 4) + (x^2 + 9)$ || Add the three sides. || M1
+>> $(x^2 + x^2) + (2x + 3x) + (-4 + 9)$ || Group the like terms. || M1
+>> $2x^2 + 5x + 5$ || Combine them. || A1
+= $2x^2 + 5x + 5$
+?? expand((x**2+2*x)+(3*x-4)+(x**2+9)-(2*x**2+5*x+5))==0
+@@frq 3 | On-level | Area of a field
+A field is $(x^2 + 2x + 4)$ m long and $(x - 2)$ m wide.
+
+[[geo auto 320 160 | poly 0,0 12,0 12,5 0,5 | side 12,0 0,0 x² + 2x + 4 | side 12,5 12,0 x − 2]]
+
+(a) [3] Write its area as a polynomial.
+>> $(x - 2)(x^2 + 2x + 4)$ || Multiply the length by the width. || M1
+>> $x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$ || Multiply the trinomial by $x$ and by $-2$. || A1
+>> $x^3 - 8$ || Combine the like terms. || A1
+= $x^3 - 8$
+?? expand((x-2)*(x**2+2*x+4)-(x**3-8))==0
+@@frq 4 | On-level | A square tile
+A square tile has sides $(2x - 7)$ cm.
+
+[[geo auto 200 180 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 2x − 7]]
+
+(a) [2] Write its area in standard form.
+>> $(2x - 7)^2 = (2x)^2 - 2(2x)(7) + 7^2$ || Use $(a - b)^2 = a^2 - 2ab + b^2$. || M1
+>> $4x^2 - 28x + 49$ || Work out each term. || A1
+= $4x^2 - 28x + 49$
+?? expand((2*x-7)**2-(4*x**2-28*x+49))==0
+@@frq 5 | On-level | An arch
+The height of an arch in meters is $y = -(x - 1)(x - 9)$, where $x$ is measured along the ground.
+
+[[plot 0 10 0 18 | fn -x^2+10*x-9 ; 1 9 | xl x (m) | yl y (m)]]
+
+(a) [3] Find the width of the arch at ground level.
+>> $-(x - 1)(x - 9) = 0$ || The height is zero on the ground. || M1
+>> $x = 1$ or $x = 9$ || Set each factor equal to zero. || A1
+>> $9 - 1 = 8$ m || Subtract the two positions. || A1
+= $8$ m
+?? -(1-1)*(1-9)==0 and -(9-1)*(9-9)==0
+@@frq 6 | On-level | A missing side
+The area of a rectangle is $8x^2 + 20x$ and one side is $4x$.
+
+[[geo auto 300 170 | poly 0,0 9,0 9,4 0,4 | side 9,0 0,0 ? | side 9,4 9,0 4x | name 4.5,2 8x² + 20x]]
+
+(a) [3] Find the other side and the perimeter.
+>> $8x^2 + 20x = 4x(2x + 5)$ || Factor out the GCF. || M1
+>> Other side $2x + 5$ || Read the second factor. || A1
+>> Perimeter $2(4x + 2x + 5) = 12x + 10$ || Add the sides and double. || A1
+= $2x + 5$ and $12x + 10$
+?? expand(4*x*(2*x+5)-(8*x**2+20*x))==0 and expand(2*(4*x+2*x+5)-(12*x+10))==0
+@@frq 7 | On-level | Find the width
+A rectangle has an area of $54$ m². Its length is $3$ m more than its width $w$.
+
+[[geo auto 300 170 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 w + 3 | side 9,6 9,0 w | name 4.5,3 54 m²]]
+
+(a) [3] Find the width.
+>> $w(w + 3) = 54$, so $w^2 + 3w - 54 = 0$ || Write the area equation with one side zero. || M1
+>> $(w + 9)(w - 6) = 0$ || Use two numbers with product $-54$ and sum $3$. || M1
+>> $w = 6$ m, since a width cannot be $-9$ || Reject the negative solution. || A1
+= $6$ m
+?? 6*9==54
+@@frq 8 | On-level | Solve with a leading number
+(a) [3] Solve $4x^2 + 4x - 3 = 0$.
+>> Product $4 \cdot (-3) = -12$, sum $4$: use $6$ and $-2$ || Find two numbers with that product and sum. || M1
+>> $(2x + 3)(2x - 1) = 0$ || Split the middle term and group. || M1
+>> $x = -\dfrac32$ or $x = \dfrac12$ || Set each factor equal to zero. || A1
+= $x = -\dfrac32$ or $x = \dfrac12$
+?? 4*R(9,4)+4*R(-3,2)-3==0 and 4*R(1,4)+2-3==0
+@@frq 9 | On-level | Side from area
+A square has an area of $9x^2 + 12x + 4$, with $x > 0$.
+
+[[geo auto 200 180 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 ? | name 2.5,2.5 9x² + 12x + 4]]
+
+(a) [2] Find its side length.
+>> $(3x)^2 + 2(3x)(2) + 2^2$ || Check for the pattern $a^2 + 2ab + b^2$. || M1
+>> Side $3x + 2$ || The area is $(3x + 2)^2$. || A1
+= $3x + 2$
+?? expand((3*x+2)**2-(9*x**2+12*x+4))==0
+@@frq 2,3,4 | Multistage | A picture frame
+A square photo has side $x$ cm. A frame $2$ cm wide goes all around it.
+
+[[geo auto 240 220 | poly 0,0 10,0 10,10 0,10 | part 2,2 8,2 8,8 2,8 | name 5,5 photo | side 8,2 2,2 x | dim 0,5 2,5 2]]
+
+(a) [2] Write the area of the photo and frame together as a polynomial.
+>> $(x + 4)^2$ || The frame adds $2$ cm on both sides. || M1
+>> $x^2 + 8x + 16$ || Expand the square. || A1
+= $x^2 + 8x + 16$
+?? expand((x+4)**2-(x**2+8*x+16))==0
+(b) [2] Write the area of the frame alone.
+>> $(x^2 + 8x + 16) - x^2$ || Subtract the area of the photo. || M1
+>> $8x + 16$ || Combine like terms. || A1
+= $8x + 16$
+?? expand((x+4)**2-x**2-(8*x+16))==0
+(c) [2] The frame has an area of $96$ cm². Find $x$.
+>> $8x + 16 = 96$ || Set the frame area equal to $96$. || M1
+>> $x = 10$ || Subtract $16$, then divide by $8$. || A1
+= $x = 10$
+?? 8*10+16==96
+@@frq 5,6,7 | Multistage | A dive
+The height in meters of a diver $t$ seconds after jumping from a board is $h = -5t^2 + 5t + 10$.
+
+[[plot 0 3 0 14 | fn -5*x^2+5*x+10 ; 0 2 | pt 0,10 se (0, 10) | xl t (s) | yl h (m)]]
+
+(a) [2] Factor $-5t^2 + 5t + 10$ completely.
+>> $-5(t^2 - t - 2)$ || Take out the common factor. || M1
+>> $-5(t - 2)(t + 1)$ || Factor the trinomial. || A1
+= $-5(t - 2)(t + 1)$
+?? expand(-5*(x-2)*(x+1)-(-5*x**2+5*x+10))==0
+(b) [2] When does the diver reach the water?
+>> $(t - 2)(t + 1) = 0$ || The height is zero at the water. || M1
+>> $t = 2$ s, since time cannot be $-1$ || Reject the negative solution. || A1
+= After $2$ s
+?? -5*4+10+10==0
+(c) [2] After jumping, when is the diver level with the board again?
+>> $-5t^2 + 5t + 10 = 10$, so $-5t(t - 1) = 0$ || Set the height equal to $10$ and factor. || M1
+>> $t = 1$ s || The other root, $t = 0$, is the jump. || A1
+= After $1$ s
+?? -5+5+10==10

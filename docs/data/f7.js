@@ -2238,36 +2238,36 @@ window.UNITS.f7={
  ],
  "set": [
   {
-   "id": "f7-s-m1",
+   "id": "f7-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "What is the degree of $7 - 2x^3 + x^5$?",
+   "kind": "Standard form",
+   "stem": "Which is $6x^2 - x^4 + 1$ written in standard form?",
    "opts": [
     {
-     "t": "$3$",
-     "fb": "A higher power is present.",
-     "ok": false
-    },
-    {
-     "t": "$5$",
-     "fb": "It is the highest exponent.",
+     "t": "$-x^4 + 6x^2 + 1$",
+     "fb": "The terms go from the highest degree to the lowest.",
      "ok": true
     },
     {
-     "t": "$7$",
-     "fb": "That is the constant.",
+     "t": "$x^4 + 6x^2 + 1$",
+     "fb": "The sign of $x^4$ moves with the term.",
      "ok": false
     },
     {
-     "t": "$8$",
-     "fb": "Degrees of separate terms are not added.",
+     "t": "$6x^2 - x^4 + 1$",
+     "fb": "The term of degree $4$ must come first.",
+     "ok": false
+    },
+    {
+     "t": "$1 + 6x^2 - x^4$",
+     "fb": "That goes from the lowest degree to the highest.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Highest exponent is $5$",
-     "r": "Look at each power."
+     "w": "Degrees $4$, $2$, $0$",
+     "r": "Order the terms by exponent, keeping each sign."
     }
    ],
    "marks": 1,
@@ -2277,40 +2277,118 @@ window.UNITS.f7={
    "calc": false
   },
   {
-   "id": "f7-s-m2",
+   "id": "f7-a-s-m2",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "Which equals $(x - 7)^2$?",
+   "kind": "Add",
+   "stem": "$(3x^2 + 2x) + (x^2 - 5x)$ equals",
    "opts": [
     {
-     "t": "$x^2 + 49$",
-     "fb": "The middle term is missing.",
-     "ok": false
-    },
-    {
-     "t": "$x^2 - 49$",
-     "fb": "That is a difference of squares.",
-     "ok": false
-    },
-    {
-     "t": "$x^2 - 14x + 49$",
-     "fb": "The middle term is $2(x)(-7)$.",
+     "t": "$4x^2 - 3x$",
+     "fb": "Combine the like terms.",
      "ok": true
     },
     {
-     "t": "$x^2 - 7x + 49$",
-     "fb": "The middle term appears twice.",
+     "t": "$4x^2 + 7x$",
+     "fb": "$2x - 5x = -3x$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2$",
+     "fb": "Only like terms combine.",
+     "ok": false
+    },
+    {
+     "t": "$4x^4 - 3x^2$",
+     "fb": "Adding does not change the exponents.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[area x −7 | x −7 | x² −7x ; −7x 49]]",
-     "c": ""
+     "w": "$(3x^2 + x^2) + (2x - 5x) = 4x^2 - 3x$",
+     "r": "Group the like terms and add their coefficients."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-m3",
+   "type": "mcq",
+   "kind": "Multiply",
+   "stem": "$(x + 4)(x - 9)$ equals",
+   "opts": [
+    {
+     "t": "$x^2 - 36$",
+     "fb": "The middle terms do not cancel.",
+     "ok": false
     },
     {
-     "w": "$(x - 7)(x - 7)$",
-     "r": "Multiply out both brackets."
+     "t": "$x^2 - 5x + 36$",
+     "fb": "$4 \\cdot (-9) = -36$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 - 5x - 36$",
+     "fb": "The middle terms are $-9x + 4x$.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 + 5x - 36$",
+     "fb": "$-9x + 4x = -5x$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[area x 4 | x −9 | x² 4x ; −9x −36]]",
+     "c": "Add the four parts."
+    },
+    {
+     "w": "$x^2 - 9x + 4x - 36 = x^2 - 5x - 36$",
+     "r": "Multiply each term by each term and combine."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-m4",
+   "type": "mcq",
+   "kind": "Special product",
+   "stem": "$(x + 6)(x - 6)$ equals",
+   "opts": [
+    {
+     "t": "$x^2 - 12x - 36$",
+     "fb": "$-6x + 6x = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 - 12$",
+     "fb": "Multiply $6$ by $-6$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 - 36$",
+     "fb": "The middle terms cancel.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 + 36$",
+     "fb": "$6 \\cdot (-6) = -36$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(a + b)(a - b) = a^2 - b^2$",
+     "r": "Use the sum and difference pattern."
     }
    ],
    "marks": 1,
@@ -2320,220 +2398,1488 @@ window.UNITS.f7={
    "calc": false
   },
   {
-   "id": "f7-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Combine and multiply",
-   "stem": "",
-   "parts": [
+   "id": "f7-a-s-m5",
+   "type": "mcq",
+   "kind": "Zero product",
+   "stem": "The solutions of $(x - 2)(x + 7) = 0$ are",
+   "opts": [
     {
-     "label": "a",
-     "marks": 2,
-     "text": "Subtract $x^2 + 5x - 2$ from $4x^2 - x + 3$.",
-     "sol": [
-      {
-       "w": "$4x^2 - x + 3 - x^2 - 5x + 2$",
-       "r": "Change every sign in the second bracket.",
-       "m": "M1"
-      },
-      {
-       "w": "$3x^2 - 6x + 5$",
-       "r": "Collect like terms.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$3x^2 - 6x + 5$"
+     "t": "$x = -14$",
+     "fb": "That is the constant term.",
+     "ok": false
     },
     {
-     "label": "b",
-     "marks": 3,
-     "text": "Expand $(x + 3)(x^2 - 2x + 4)$.",
-     "sol": [
-      {
-       "f": "[[area x² −2x 4 | x 3 | x³ −2x² 4x ; 3x² −6x 12]]",
-       "c": ""
-      },
-      {
-       "w": "$x^3 - 2x^2 + 4x$",
-       "r": "Multiply by the first term $x$.",
-       "m": "M1"
-      },
-      {
-       "w": "$3x^2 - 6x + 12$",
-       "r": "Multiply by the second term $3$.",
-       "m": "M1"
-      },
-      {
-       "w": "$x^3 + x^2 - 2x + 12$",
-       "r": "Add and collect.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$x^3 + x^2 - 2x + 12$"
+     "t": "$x = -2$ and $x = 7$",
+     "fb": "Solve $x - 2 = 0$ and $x + 7 = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$x = 2$ and $x = 7$",
+     "fb": "$x + 7 = 0$ gives $x = -7$.",
+     "ok": false
+    },
+    {
+     "t": "$x = 2$ and $x = -7$",
+     "fb": "Each factor is set to zero.",
+     "ok": true
     }
    ],
-   "marks": 5,
+   "sol": [
+    {
+     "w": "$x - 2 = 0$ or $x + 7 = 0$",
+     "r": "A product is zero only when a factor is zero."
+    }
+   ],
+   "marks": 1,
    "pages": [
-    2,
-    3
+    5
    ],
    "calc": false
   },
   {
-   "id": "f7-s-f2",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Solve by factoring out",
-   "stem": "",
-   "parts": [
+   "id": "f7-a-s-m6",
+   "type": "mcq",
+   "kind": "Greatest factor",
+   "stem": "$12x^3 + 18x^2$ factored using the GCF is",
+   "opts": [
     {
-     "label": "a",
-     "marks": 3,
-     "text": "Solve $4x^3 = 36x^2$.",
-     "sol": [
-      {
-       "w": "$4x^3 - 36x^2 = 0$",
-       "r": "Move everything to one side.",
-       "m": "M1"
-      },
-      {
-       "w": "$4x^2 (x - 9) = 0$",
-       "r": "Factor out the GCF.",
-       "m": "M1"
-      },
-      {
-       "w": "$x = 0$ or $x = 9$",
-       "r": "Set each factor to zero.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$x = 0, 9$"
+     "t": "$6x^2(2x + 3)$",
+     "fb": "$6x^2$ is the greatest common factor.",
+     "ok": true
+    },
+    {
+     "t": "$6x^2(2x + 18)$",
+     "fb": "Divide both terms by $6x^2$.",
+     "ok": false
+    },
+    {
+     "t": "$6x(2x^2 + 3x)$",
+     "fb": "There is still a factor $x$ inside.",
+     "ok": false
+    },
+    {
+     "t": "$3x^2(4x + 6)$",
+     "fb": "There is still a factor $2$ inside.",
+     "ok": false
     }
    ],
-   "marks": 3,
+   "sol": [
+    {
+     "w": "GCF of $12x^3$ and $18x^2$ is $6x^2$",
+     "r": "Take the largest number and the lowest power."
+    },
+    {
+     "w": "$6x^2(2x + 3)$",
+     "r": "Divide each term by $6x^2$."
+    }
+   ],
+   "marks": 1,
    "pages": [
-    5,
     6
    ],
    "calc": false
   },
   {
-   "id": "f7-s-f3",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Two trinomials",
-   "stem": "",
-   "parts": [
+   "id": "f7-a-s-m7",
+   "type": "mcq",
+   "kind": "Trinomial",
+   "stem": "$x^2 + 9x + 20$ factors as",
+   "opts": [
     {
-     "label": "a",
-     "marks": 2,
-     "text": "Factor $x^2 - 2x - 35$.",
-     "sol": [
-      {
-       "f": "[[area x −7 | x 5 | x² −7x ; 5x −35]]",
-       "c": ""
-      },
-      {
-       "w": "$-7 \\cdot 5 = -35$ and $-7 + 5 = -2$",
-       "r": "Find the two numbers.",
-       "m": "M1"
-      },
-      {
-       "w": "$(x - 7)(x + 5)$",
-       "r": "Write the factors.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$(x - 7)(x + 5)$"
+     "t": "$(x + 1)(x + 20)$",
+     "fb": "$1 + 20 = 21$.",
+     "ok": false
     },
     {
-     "label": "b",
-     "marks": 3,
-     "text": "Factor $3x^2 + 11x - 4$.",
-     "sol": [
-      {
-       "f": "[[area 3x −1 | x 4 | 3x² −x ; 12x −4]]",
-       "c": ""
-      },
-      {
-       "w": "$ac = -12$; use $12$ and $-1$",
-       "r": "Find the pair with sum $11$.",
-       "m": "M1"
-      },
-      {
-       "w": "$3x^2 + 12x - x - 4$",
-       "r": "Split the middle term.",
-       "m": "M1"
-      },
-      {
-       "w": "$(3x - 1)(x + 4)$",
-       "r": "Factor by grouping.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$(3x - 1)(x + 4)$"
+     "t": "$(x + 2)(x + 10)$",
+     "fb": "$2 + 10 = 12$.",
+     "ok": false
+    },
+    {
+     "t": "$(x - 4)(x - 5)$",
+     "fb": "The middle term would be $-9x$.",
+     "ok": false
+    },
+    {
+     "t": "$(x + 4)(x + 5)$",
+     "fb": "$4 \\cdot 5 = 20$ and $4 + 5 = 9$.",
+     "ok": true
     }
    ],
-   "marks": 5,
+   "sol": [
+    {
+     "w": "$4 \\cdot 5 = 20$ and $4 + 5 = 9$",
+     "r": "Find two numbers with product $20$ and sum $9$."
+    }
+   ],
+   "marks": 1,
    "pages": [
-    7,
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-m8",
+   "type": "mcq",
+   "kind": "Leading coefficient",
+   "stem": "$2x^2 + 7x + 3$ factors as",
+   "opts": [
+    {
+     "t": "$(2x + 1)(x + 3)$",
+     "fb": "The middle term is $6x + x = 7x$.",
+     "ok": true
+    },
+    {
+     "t": "$2(x + 1)(x + 3)$",
+     "fb": "That has $2x^2 + 8x + 6$.",
+     "ok": false
+    },
+    {
+     "t": "$(2x + 3)(x + 1)$",
+     "fb": "The middle term is $5x$.",
+     "ok": false
+    },
+    {
+     "t": "$(x + 7)(2x + 3)$",
+     "fb": "The constant would be $21$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(2x + 1)(x + 3) = 2x^2 + 7x + 3$",
+     "r": "Check by multiplying out."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     8
    ],
    "calc": false
   },
   {
-   "id": "f7-s-f4",
+   "id": "f7-a-s-m9",
+   "type": "mcq",
+   "kind": "Difference of squares",
+   "stem": "$x^2 - 49$ factors as",
+   "opts": [
+    {
+     "t": "$(x - 7)^2$",
+     "fb": "That gives $x^2 - 14x + 49$.",
+     "ok": false
+    },
+    {
+     "t": "$(x - 49)(x + 1)$",
+     "fb": "That gives a middle term.",
+     "ok": false
+    },
+    {
+     "t": "$(x - 7)(x + 7)$",
+     "fb": "It is $x^2 - 7^2$.",
+     "ok": true
+    },
+    {
+     "t": "$(x + 7)^2$",
+     "fb": "That gives $x^2 + 14x + 49$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$a^2 - b^2 = (a - b)(a + b)$ with $b = 7$",
+     "r": "Use the difference of squares."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f1",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Factor completely",
+   "level": "Basic",
+   "title": "Name the polynomial",
+   "stem": "The expression is $4 - 3x^2 + 2x^3 - x$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "Write it in standard form.",
+     "sol": [
+      {
+       "w": "$2x^3 - 3x^2 - x + 4$",
+       "r": "Order the terms from the highest degree to the lowest.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2x^3 - 3x^2 - x + 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State its degree and its number of terms.",
+     "sol": [
+      {
+       "w": "Degree $3$",
+       "r": "Read the highest exponent.",
+       "m": "A1"
+      },
+      {
+       "w": "$4$ terms",
+       "r": "Count the terms.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Degree $3$, four terms"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Subtract",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Factor $2x^3 - 32x$ completely.",
+     "text": "Subtract $2x^2 + 3x - 6$ from $5x^2 - 4x + 1$.",
      "sol": [
       {
-       "w": "$2x(x^2 - 16)$",
-       "r": "Take out the GCF first.",
+       "w": "$(5x^2 - 4x + 1) - (2x^2 + 3x - 6)$",
+       "r": "Write the subtraction in the right order.",
        "m": "M1"
       },
       {
-       "w": "$x^2 - 16 = (x - 4)(x + 4)$",
-       "r": "Use the difference of squares.",
+       "w": "$5x^2 - 4x + 1 - 2x^2 - 3x + 6$",
+       "r": "Change the sign of every term being subtracted.",
        "m": "M1"
       },
       {
-       "w": "$2x(x - 4)(x + 4)$",
-       "r": "Write all the factors.",
+       "w": "$3x^2 - 7x + 7$",
+       "r": "Combine the like terms.",
        "m": "A1"
       }
      ],
-     "ans": "$2x(x - 4)(x + 4)$"
+     "ans": "$3x^2 - 7x + 7$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Three terms by two",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Expand $(2x - 1)(x^2 + 3x - 5)$.",
+     "sol": [
+      {
+       "w": "$2x(x^2 + 3x - 5) - 1(x^2 + 3x - 5)$",
+       "r": "Multiply the trinomial by each term.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x^3 + 6x^2 - 10x - x^2 - 3x + 5$",
+       "r": "Expand both brackets.",
+       "m": "A1"
+      },
+      {
+       "w": "$2x^3 + 5x^2 - 13x + 5$",
+       "r": "Combine the like terms.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2x^3 + 5x^2 - 13x + 5$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Square a binomial",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Expand $(3x + 4)^2$.",
+     "sol": [
+      {
+       "w": "$(3x)^2 + 2(3x)(4) + 4^2$",
+       "r": "Use $(a + b)^2 = a^2 + 2ab + b^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$9x^2 + 24x + 16$",
+       "r": "Work out each term.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9x^2 + 24x + 16$"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Factored form",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $(3x - 6)(x + 8) = 0$.",
+     "sol": [
+      {
+       "w": "$3x - 6 = 0$ or $x + 8 = 0$",
+       "r": "Set each factor equal to zero.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 2$",
+       "r": "Solve the first equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = -8$",
+       "r": "Solve the second equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 2$ or $x = -8$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Keep both roots",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $5x^2 = 30x$.",
+     "sol": [
+      {
+       "w": "$5x^2 - 30x = 0$",
+       "r": "Bring every term to one side. Do not divide by $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5x(x - 6) = 0$",
+       "r": "Factor out the GCF.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 0$ or $x = 6$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 0$ or $x = 6$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve a trinomial",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $x^2 - 3x = 40$.",
+     "sol": [
+      {
+       "w": "$x^2 - 3x - 40 = 0$",
+       "r": "Make one side zero.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 8)(x + 5) = 0$",
+       "r": "Use two numbers with product $-40$ and sum $-3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 8$ or $x = -5$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 8$ or $x = -5$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Factor",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Factor $5x^2 - 13x - 6$.",
+     "sol": [
+      {
+       "w": "Product $5 \\cdot (-6) = -30$, sum $-13$: use $-15$ and $2$",
+       "r": "Find two numbers with that product and sum.",
+       "m": "M1"
+      },
+      {
+       "w": "$5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3)$",
+       "r": "Split the middle term and group.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 3)(5x + 2)$",
+       "r": "Factor out the common bracket.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(x - 3)(5x + 2)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A perfect square",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Factor $4x^2 - 20x + 25$.",
+     "sol": [
+      {
+       "w": "$(2x)^2 - 2(2x)(5) + 5^2$",
+       "r": "Check for the pattern $a^2 - 2ab + b^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(2x - 5)^2$",
+       "r": "Write as a square.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(2x - 5)^2$"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f10",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Garden and pond",
+   "stem": "A rectangular garden is $(x + 9)$ m by $(x + 3)$ m. It has a square pond with side $x$ m.\n\n[[geo auto 320 220 | poly 0,0 13,0 13,7 0,7 | part 1,1 5,1 5,5 1,5 | name 3,3 pond | side 13,0 0,0 x + 9 | side 13,7 13,0 x + 3 | side 5,5 1,5 x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the area of the whole garden as a polynomial.",
+     "sol": [
+      {
+       "w": "$(x + 9)(x + 3)$",
+       "r": "Multiply the length by the width.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 + 12x + 27$",
+       "r": "Expand and combine.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x^2 + 12x + 27$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Solve $x^3 + 4x^2 = -4x$.",
+     "text": "Write the area of the garden without the pond.",
      "sol": [
       {
-       "w": "$x(x + 2)^2 = 0$",
-       "r": "Move terms over and factor.",
+       "w": "$(x^2 + 12x + 27) - x^2$",
+       "r": "Subtract the area of the pond.",
        "m": "M1"
       },
       {
-       "w": "$x = 0$ or $x = -2$",
-       "r": "Set each factor to zero.",
+       "w": "$12x + 27$",
+       "r": "Combine like terms.",
        "m": "A1"
       }
      ],
-     "ans": "$x = 0, -2$"
+     "ans": "$12x + 27$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find that area when $x = 6$.",
+     "sol": [
+      {
+       "w": "$12(6) + 27$",
+       "r": "Put $x = 6$ into the polynomial.",
+       "m": "M1"
+      },
+      {
+       "w": "$99$ m²",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$99$ m²"
     }
    ],
-   "marks": 5,
+   "marks": 6,
    "pages": [
-    8,
+    2,
+    3,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-a-s-f11",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A kicked ball",
+   "stem": "The height in meters of a kicked ball after $t$ seconds is $h = -5t^2 + 20t$.\n\n[[plot 0 5 0 25 | fn -5*x^2+20*x ; 0 4 | xl t (s) | yl h (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Factor $-5t^2 + 20t$ completely.",
+     "sol": [
+      {
+       "w": "The GCF is $-5t$",
+       "r": "Take out the common factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$-5t(t - 4)$",
+       "r": "Divide each term by $-5t$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-5t(t - 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "When does the ball land?",
+     "sol": [
+      {
+       "w": "$-5t(t - 4) = 0$",
+       "r": "The height is zero on the ground.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 4$ s, since $t = 0$ is the kick",
+       "r": "Choose the later time.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $4$ s"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "When is the ball $15$ m high?",
+     "sol": [
+      {
+       "w": "$-5t^2 + 20t = 15$, so $t^2 - 4t + 3 = 0$",
+       "r": "Divide every term by $-5$ after moving $15$ across.",
+       "m": "M1"
+      },
+      {
+       "w": "$(t - 1)(t - 3) = 0$, so $t = 1$ or $t = 3$",
+       "r": "Factor and solve.",
+       "m": "A1"
+      }
+     ],
+     "ans": "At $1$ s and at $3$ s"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    5,
+    6,
+    7
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "f7-b-s-m1",
+   "type": "mcq",
+   "kind": "Is it one",
+   "stem": "Which expression is a polynomial?",
+   "opts": [
+    {
+     "t": "$2^x + 5$",
+     "fb": "The variable is in the exponent.",
+     "ok": false
+    },
+    {
+     "t": "$\\sqrt{x} + 1$",
+     "fb": "A square root gives the exponent $\\frac12$.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{3}{x} + 1$",
+     "fb": "Dividing by $x$ gives the exponent $-1$.",
+     "ok": false
+    },
+    {
+     "t": "$4x^2 - x + 2$",
+     "fb": "Every exponent of $x$ is a whole number.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "A polynomial has only whole number exponents on its variable",
+     "r": "Check each exponent."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m2",
+   "type": "mcq",
+   "kind": "Missing addend",
+   "stem": "What must be added to $2x^2 + 5x$ to get $7x^2 - x$?",
+   "opts": [
+    {
+     "t": "$5x^2 + 4x$",
+     "fb": "$-x - 5x = -6x$.",
+     "ok": false
+    },
+    {
+     "t": "$9x^2 + 4x$",
+     "fb": "That adds the two polynomials.",
+     "ok": false
+    },
+    {
+     "t": "$-5x^2 + 6x$",
+     "fb": "The subtraction is in the wrong order.",
+     "ok": false
+    },
+    {
+     "t": "$5x^2 - 6x$",
+     "fb": "Subtract $2x^2 + 5x$ from $7x^2 - x$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(7x^2 - x) - (2x^2 + 5x) = 5x^2 - 6x$",
+     "r": "Take the start away from the result."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m3",
+   "type": "mcq",
+   "kind": "Read the area model",
+   "stem": "Which product does the area model show?\n\n[[area x 7 | x 2 | x² 7x ; 2x 14]]",
+   "opts": [
+    {
+     "t": "$(x + 7)(x + 2)$",
+     "fb": "The side lengths are the labels along the top and the side.",
+     "ok": true
+    },
+    {
+     "t": "$(x + 9)(x + 14)$",
+     "fb": "Add the areas, not the side labels.",
+     "ok": false
+    },
+    {
+     "t": "$(7x)(2x)$",
+     "fb": "Those are two of the areas.",
+     "ok": false
+    },
+    {
+     "t": "$(x + 7)(x + 14)$",
+     "fb": "$14$ is an area, not a side.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x^2 + 7x + 2x + 14 = x^2 + 9x + 14$",
+     "r": "The four areas add to the product."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m4",
+   "type": "mcq",
+   "kind": "Missing term",
+   "stem": "In $(x - 5)^2 = x^2 + \\boxed{\\phantom{00}} + 25$, the missing term is",
+   "opts": [
+    {
+     "t": "$-25x$",
+     "fb": "Multiply $x$ by $-5$, then double.",
+     "ok": false
+    },
+    {
+     "t": "$10x$",
+     "fb": "The sign of $-5$ matters.",
+     "ok": false
+    },
+    {
+     "t": "$-10x$",
+     "fb": "It is twice the product of $x$ and $-5$.",
+     "ok": true
+    },
+    {
+     "t": "$-5x$",
+     "fb": "There are two middle products.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2 \\cdot x \\cdot (-5) = -10x$",
+     "r": "Use $(a + b)^2 = a^2 + 2ab + b^2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m5",
+   "type": "mcq",
+   "kind": "Build the equation",
+   "stem": "Which equation has the solutions $3$ and $-4$?",
+   "opts": [
+    {
+     "t": "$(x + 3)(x - 4) = 0$",
+     "fb": "That has solutions $-3$ and $4$.",
+     "ok": false
+    },
+    {
+     "t": "$(x - 3)(x + 4) = 0$",
+     "fb": "Each factor is zero at one solution.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 = 3x - 4$",
+     "fb": "Test $x = 3$: $9 \\ne 5$.",
+     "ok": false
+    },
+    {
+     "t": "$(x - 3)(x - 4) = 0$",
+     "fb": "That has solutions $3$ and $4$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x - 3 = 0$ and $x + 4 = 0$",
+     "r": "Turn each solution into a factor."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m6",
+   "type": "mcq",
+   "kind": "Name the GCF",
+   "stem": "The GCF of $24x^5$ and $40x^2$ is",
+   "opts": [
+    {
+     "t": "$8x^2$",
+     "fb": "$8$ is the largest common number and $x^2$ the lowest power.",
+     "ok": true
+    },
+    {
+     "t": "$4x^2$",
+     "fb": "$8$ also divides both numbers.",
+     "ok": false
+    },
+    {
+     "t": "$120x^5$",
+     "fb": "That is a common multiple.",
+     "ok": false
+    },
+    {
+     "t": "$8x^5$",
+     "fb": "$40x^2$ has only two factors of $x$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "GCF of $24$ and $40$ is $8$, and the lowest power is $x^2$",
+     "r": "Treat the numbers and the powers separately."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m7",
+   "type": "mcq",
+   "kind": "Find b",
+   "stem": "$x^2 + bx + 24$ factors as $(x - 3)(x - 8)$. The value of $b$ is",
+   "opts": [
+    {
+     "t": "$24$",
+     "fb": "That is the constant term.",
+     "ok": false
+    },
+    {
+     "t": "$-5$",
+     "fb": "Add $-3$ and $-8$. Do not find their difference.",
+     "ok": false
+    },
+    {
+     "t": "$11$",
+     "fb": "Both numbers are negative.",
+     "ok": false
+    },
+    {
+     "t": "$-11$",
+     "fb": "$-3x - 8x = -11x$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x - 3)(x - 8) = x^2 - 11x + 24$",
+     "r": "Expand and compare."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m8",
+   "type": "mcq",
+   "kind": "Which is a factor",
+   "stem": "Which is a factor of $3x^2 - 10x - 8$?",
+   "opts": [
+    {
+     "t": "$3x - 2$",
+     "fb": "The other factor is $3x + 2$.",
+     "ok": false
+    },
+    {
+     "t": "$x - 8$",
+     "fb": "$3(64) - 10(8) - 8 = 104$, not $0$.",
+     "ok": false
+    },
+    {
+     "t": "$x - 4$",
+     "fb": "$3x^2 - 10x - 8 = (x - 4)(3x + 2)$.",
+     "ok": true
+    },
+    {
+     "t": "$x + 4$",
+     "fb": "$3(16) - 10(-4) - 8 = 80$, not $0$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x - 4)(3x + 2)$",
+     "r": "Factor, then check by multiplying out."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-m9",
+   "type": "mcq",
+   "kind": "Perfect square",
+   "stem": "Which is a perfect square trinomial?",
+   "opts": [
+    {
+     "t": "$x^2 + 8x + 64$",
+     "fb": "The middle term would need to be $16x$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 + 16x - 64$",
+     "fb": "The last term of a square is positive.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 + 64$",
+     "fb": "It has no middle term.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 + 16x + 64$",
+     "fb": "It equals $(x + 8)^2$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x^2 + 2(8)x + 8^2 = (x + 8)^2$",
+     "r": "The middle term is twice the product of the roots."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     9
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f1",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Sort by degree",
+   "stem": "Look at $5x^2 - 1$, $7$ and $x^3 + x - 9$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "For each, state the degree and whether it is a monomial, binomial or trinomial.",
+     "sol": [
+      {
+       "w": "$5x^2 - 1$: degree $2$, binomial",
+       "r": "Read the highest exponent and count the terms.",
+       "m": "A1"
+      },
+      {
+       "w": "$7$: degree $0$, monomial",
+       "r": "A number alone has degree zero.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^3 + x - 9$: degree $3$, trinomial",
+       "r": "Do the same for the third.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2$ binomial, $0$ monomial, $3$ trinomial"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Perimeter",
+   "stem": "The sides of a triangle are $x^2 + 2x$, $3x - 4$ and $x^2 + 9$ centimeters.\n\n[[geo auto 300 200 | poly 0,0 8,0 3,5 | side 8,0 0,0 x² + 2x | side 0,0 3,5 3x − 4 | side 3,5 8,0 x² + 9]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write the perimeter as a polynomial in standard form.",
+     "sol": [
+      {
+       "w": "$(x^2 + 2x) + (3x - 4) + (x^2 + 9)$",
+       "r": "Add the three sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x^2 + x^2) + (2x + 3x) + (-4 + 9)$",
+       "r": "Group the like terms.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x^2 + 5x + 5$",
+       "r": "Combine them.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2x^2 + 5x + 5$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Area of a field",
+   "stem": "A field is $(x^2 + 2x + 4)$ m long and $(x - 2)$ m wide.\n\n[[geo auto 320 160 | poly 0,0 12,0 12,5 0,5 | side 12,0 0,0 x² + 2x + 4 | side 12,5 12,0 x − 2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write its area as a polynomial.",
+     "sol": [
+      {
+       "w": "$(x - 2)(x^2 + 2x + 4)$",
+       "r": "Multiply the length by the width.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$",
+       "r": "Multiply the trinomial by $x$ and by $-2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^3 - 8$",
+       "r": "Combine the like terms.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x^3 - 8$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square tile",
+   "stem": "A square tile has sides $(2x - 7)$ cm.\n\n[[geo auto 200 180 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 2x − 7]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write its area in standard form.",
+     "sol": [
+      {
+       "w": "$(2x - 7)^2 = (2x)^2 - 2(2x)(7) + 7^2$",
+       "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x^2 - 28x + 49$",
+       "r": "Work out each term.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4x^2 - 28x + 49$"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An arch",
+   "stem": "The height of an arch in meters is $y = -(x - 1)(x - 9)$, where $x$ is measured along the ground.\n\n[[plot 0 10 0 18 | fn -x^2+10*x-9 ; 1 9 | xl x (m) | yl y (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the width of the arch at ground level.",
+     "sol": [
+      {
+       "w": "$-(x - 1)(x - 9) = 0$",
+       "r": "The height is zero on the ground.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 1$ or $x = 9$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      },
+      {
+       "w": "$9 - 1 = 8$ m",
+       "r": "Subtract the two positions.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ m"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A missing side",
+   "stem": "The area of a rectangle is $8x^2 + 20x$ and one side is $4x$.\n\n[[geo auto 300 170 | poly 0,0 9,0 9,4 0,4 | side 9,0 0,0 ? | side 9,4 9,0 4x | name 4.5,2 8x² + 20x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the other side and the perimeter.",
+     "sol": [
+      {
+       "w": "$8x^2 + 20x = 4x(2x + 5)$",
+       "r": "Factor out the GCF.",
+       "m": "M1"
+      },
+      {
+       "w": "Other side $2x + 5$",
+       "r": "Read the second factor.",
+       "m": "A1"
+      },
+      {
+       "w": "Perimeter $2(4x + 2x + 5) = 12x + 10$",
+       "r": "Add the sides and double.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2x + 5$ and $12x + 10$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the width",
+   "stem": "A rectangle has an area of $54$ m². Its length is $3$ m more than its width $w$.\n\n[[geo auto 300 170 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 w + 3 | side 9,6 9,0 w | name 4.5,3 54 m²]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the width.",
+     "sol": [
+      {
+       "w": "$w(w + 3) = 54$, so $w^2 + 3w - 54 = 0$",
+       "r": "Write the area equation with one side zero.",
+       "m": "M1"
+      },
+      {
+       "w": "$(w + 9)(w - 6) = 0$",
+       "r": "Use two numbers with product $-54$ and sum $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = 6$ m, since a width cannot be $-9$",
+       "r": "Reject the negative solution.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ m"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve with a leading number",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $4x^2 + 4x - 3 = 0$.",
+     "sol": [
+      {
+       "w": "Product $4 \\cdot (-3) = -12$, sum $4$: use $6$ and $-2$",
+       "r": "Find two numbers with that product and sum.",
+       "m": "M1"
+      },
+      {
+       "w": "$(2x + 3)(2x - 1) = 0$",
+       "r": "Split the middle term and group.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = -\\dfrac32$ or $x = \\dfrac12$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = -\\dfrac32$ or $x = \\dfrac12$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Side from area",
+   "stem": "A square has an area of $9x^2 + 12x + 4$, with $x > 0$.\n\n[[geo auto 200 180 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 ? | name 2.5,2.5 9x² + 12x + 4]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find its side length.",
+     "sol": [
+      {
+       "w": "$(3x)^2 + 2(3x)(2) + 2^2$",
+       "r": "Check for the pattern $a^2 + 2ab + b^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "Side $3x + 2$",
+       "r": "The area is $(3x + 2)^2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3x + 2$"
+    }
+   ],
+   "marks": 2,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f10",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A picture frame",
+   "stem": "A square photo has side $x$ cm. A frame $2$ cm wide goes all around it.\n\n[[geo auto 240 220 | poly 0,0 10,0 10,10 0,10 | part 2,2 8,2 8,8 2,8 | name 5,5 photo | side 8,2 2,2 x | dim 0,5 2,5 2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the area of the photo and frame together as a polynomial.",
+     "sol": [
+      {
+       "w": "$(x + 4)^2$",
+       "r": "The frame adds $2$ cm on both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 + 8x + 16$",
+       "r": "Expand the square.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x^2 + 8x + 16$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write the area of the frame alone.",
+     "sol": [
+      {
+       "w": "$(x^2 + 8x + 16) - x^2$",
+       "r": "Subtract the area of the photo.",
+       "m": "M1"
+      },
+      {
+       "w": "$8x + 16$",
+       "r": "Combine like terms.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8x + 16$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The frame has an area of $96$ cm². Find $x$.",
+     "sol": [
+      {
+       "w": "$8x + 16 = 96$",
+       "r": "Set the frame area equal to $96$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 10$",
+       "r": "Subtract $16$, then divide by $8$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 10$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    3,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f7-b-s-f11",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A dive",
+   "stem": "The height in meters of a diver $t$ seconds after jumping from a board is $h = -5t^2 + 5t + 10$.\n\n[[plot 0 3 0 14 | fn -5*x^2+5*x+10 ; 0 2 | pt 0,10 se (0, 10) | xl t (s) | yl h (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Factor $-5t^2 + 5t + 10$ completely.",
+     "sol": [
+      {
+       "w": "$-5(t^2 - t - 2)$",
+       "r": "Take out the common factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$-5(t - 2)(t + 1)$",
+       "r": "Factor the trinomial.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$-5(t - 2)(t + 1)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "When does the diver reach the water?",
+     "sol": [
+      {
+       "w": "$(t - 2)(t + 1) = 0$",
+       "r": "The height is zero at the water.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 2$ s, since time cannot be $-1$",
+       "r": "Reject the negative solution.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $2$ s"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "After jumping, when is the diver level with the board again?",
+     "sol": [
+      {
+       "w": "$-5t^2 + 5t + 10 = 10$, so $-5t(t - 1) = 0$",
+       "r": "Set the height equal to $10$ and factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 1$ s",
+       "r": "The other root, $t = 0$, is the jump.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $1$ s"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    5,
+    6,
+    7
    ],
    "calc": false
   }

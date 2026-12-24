@@ -1,52 +1,118 @@
-@@mcq 1 | Definition
-Which symbol means "at least"?
-* $\ge$ :: The value may equal the limit or be greater.
-- $>$ :: That leaves out the limit itself.
-- $\le$ :: That means at most.
-- $<$ :: That means less than.
->> At least $=$ this much or more || Read the words.
-@@mcq 3 | Common mistake
-To solve $-4x \le 20$, a student writes $x \le -5$. What is right?
-* $x \ge -5$ :: Dividing by a negative flips the symbol.
-- $x \le 5$ :: The sign of $20 \div (-4)$ is negative.
-- $x \ge 5$ :: $20 \div (-4) = -5$.
-- $x \le -5$ :: Check $x = -10$: $40 \le 20$ is false.
->> [[nl -9 1 1 | [-5,oo)]] || The graph of x ≥ −5.
->> Divide by $-4$ and reverse the symbol || Apply the negative divisor rule.
-?? -4*(-5)<=20 and not -4*(-10)<=20
-@@frq 1,2 | On-level | Add and graph
-(a) [3] Solve $x - 7 > -10$ and graph the solution.
->> $x > -3$ || Add $7$ to both sides. || M1
->> [[nl -8 4 | (-3,oo)]] || Use an open circle at $-3$. || M1
->> Shade to the right || Numbers greater than $-3$ are to the right. || A1
-= $x > -3$
-?? -2-7>-10 and not -3-7>-10
-@@frq 4 | On-level | Both sides
-(a) [3] Solve $3(x - 2) \ge 5x + 4$.
->> $3x - 6 \ge 5x + 4$ || Multiply out the bracket. || M1
->> $-2x \ge 10$ || Subtract $5x$ and add $6$. || M1
->> $x \le -5$ || Divide by $-2$ and reverse the symbol. || A1
->> [[nl -10 0 1 | (-oo,-5]]]
+@@mcq 1 | From words
+Which inequality says "a ride takes at most $15$ people", where $p$ is the number of people?
+* $p \le 15$ :: "At most" includes $15$ and anything less.
+- $p < 15$ :: This leaves out $15$.
+- $p \ge 15$ :: This means at least $15$.
+- $p > 15$ :: This means more than $15$.
+>> [[nl 9 17 1 | (-oo,15]]] || The closed circle shows that 15 is allowed.
+>> At most $15$ means $15$ or fewer || Translate the phrase.
+@@mcq 2 | Solve by subtracting
+The solution of $x + 9 < 4$ is
+* $x < -5$ :: Subtract $9$ from both sides.
+- $x < 13$ :: Subtract $9$. Do not add it.
+- $x > -5$ :: Adding or subtracting does not reverse the sign.
+- $x < 5$ :: $4 - 9$ is negative.
+>> $x < 4 - 9$ || Subtract $9$ from both sides.
+>> $x < -5$ || Work out the difference.
+?? 4-9==-5
+@@mcq 3 | Divide by a negative
+The solution of $-5x > 35$ is
+* $x < -7$ :: Dividing by a negative reverses the sign.
+- $x > -7$ :: The sign must reverse.
+- $x < 7$ :: $35 \div (-5)$ is negative.
+- $x > 40$ :: Divide by $-5$. Do not add $5$.
+>> $x < \dfrac{35}{-5}$ || Divide both sides by $-5$ and reverse the sign.
+>> $x < -7$ || Work out the quotient.
+?? R(35,-5)==-7
+@@mcq 4 | Two steps
+The solution of $2x + 7 > 1$ is
+* $x > -3$ :: Subtract $7$, then divide by $2$.
+- $x > 4$ :: Subtract $7$ from $1$. Do not add it.
+- $x < -3$ :: Dividing by a positive number keeps the sign.
+- $x > -12$ :: Divide $-6$ by $2$.
+>> $2x > -6$ || Subtract $7$ from both sides.
+>> $x > -3$ || Divide both sides by $2$.
+?? R(1-7,2)==-3
+@@mcq 5 | Test a point
+Which point is a solution of $y > 3x - 1$?
+* $(0, 0)$ :: $0 > -1$ is true.
+- $(1, 1)$ :: $1 > 2$ is false.
+- $(2, 3)$ :: $3 > 5$ is false.
+- $(0, -2)$ :: $-2 > -1$ is false.
+>> [[plot -5 5 -5 5 | grid | half 3,-1 > | pt 0,0 nw (0, 0)]] || The shaded region holds the solutions.
+>> $0 > 3(0) - 1$ is true || Put the coordinates into the inequality.
+?? 0>-1
+@@frq 1 | Basic | A weight limit
+A lift can carry no more than $400$ kg.
+(a) [2] Write an inequality for the weight $w$ in kilograms that the lift can carry.
+>> "No more than" means less than or equal to || Choose the sign from the words. || M1
+>> $w \le 400$ || Write the inequality. || A1
+= $w \le 400$
+?? 400<=400
+(b) [2] Graph the inequality on a number line.
+>> Use a closed circle at $400$ || $400$ is allowed. || M1
+>> [[nl 100 600 100 | (-oo,400]]] || Shade to the left of 400. || A1
+= Closed circle at $400$, shaded to the left
+?? 399<400
+@@frq 2 | Basic | Solve and graph
+(a) [3] Solve $x + 8 \le 3$ and graph the solution.
+>> $x \le 3 - 8$ || Subtract $8$ from both sides. || M1
+>> $x \le -5$ || Work out the difference. || A1
+>> [[nl -10 2 1 | (-oo,-5]]] || Use a closed circle at −5 and shade to the left. || A1
 = $x \le -5$
-?? 3*(-6-2)>=5*(-6)+4 and not 3*(0-2)>=4
-@@frq 5 | On-level | Test a point
-(a) [3] Is $(2, -1)$ a solution of $y < -2x + 4$? Explain using the graph.
->> $-2(2) + 4 = 0$ || Find the boundary height at $x = 2$. || M1
->> $-1 < 0$, so yes || Compare the point with the line. || A1
->> It lies below the dashed boundary || Describe where the point is. || R1
->> [[plot -4 6 -4 6 | grid | half -2,4 < | pt 2,-1 w (2, −1)]] || (2, −1) is below the dashed line, in the shaded region.
+?? 3-8==-5
+@@frq 3 | On-level | A negative divisor
+(a) [3] Solve $-\dfrac{x}{4} \ge 3$ and graph the solution.
+>> $x \le 3 \cdot (-4)$ || Multiply both sides by $-4$ and reverse the sign. || M1
+>> $x \le -12$ || Work out the product. || A1
+>> [[nl -18 -6 2 | (-oo,-12]]] || Use a closed circle at −12 and shade to the left. || A1
+= $x \le -12$
+?? 3*(-4)==-12
+@@frq 4 | On-level | Variables on both sides
+(a) [3] Solve $5 - 2(x + 1) \le 4x - 9$.
+>> $3 - 2x \le 4x - 9$ || Expand the bracket and collect the numbers. || M1
+>> $12 \le 6x$ || Add $2x$ and $9$ to both sides. || M1
+>> $x \ge 2$ || Divide both sides by $6$. || A1
+= $x \ge 2$
+?? 5-2*3==4*2-9
+@@frq 5 | On-level | Graph the region
+(a) [3] Graph $y \le 2x - 3$.
+>> Draw the line $y = 2x - 3$ through $(0, -3)$ and $(2, 1)$ || Plot the intercept and use the slope. || M1
+>> Make the line solid || The sign includes equality. || A1
+>> [[plot -5 6 -6 5 | grid | half 2,-3 <= | pt 0,-3 w (0, −3) | pt 2,1 e (2, 1)]] || Shade below the line. Check with (0, 0): 0 ≤ −3 is false, so that side is not shaded. || A1
+= Solid line, shaded below
+?? not (0<=2*0-3)
+@@frq 1,2,4 | Multistage | A gym budget
+A gym charges a joining fee of $500$ baht and then $300$ baht a month. Kai can spend at most $2600$ baht.
+(a) [2] Write an inequality for the number of months $m$.
+>> $500 + 300m$ || Add the fee to the monthly cost. || M1
+>> $500 + 300m \le 2600$ || "At most" means less than or equal to. || A1
+= $500 + 300m \le 2600$
+?? 500+300*7==2600
+(b) [2] Solve the inequality.
+>> $300m \le 2100$ || Subtract $500$ from both sides. || M1
+>> $m \le 7$ || Divide both sides by $300$. || A1
+= $m \le 7$
+?? R(2600-500,300)==7
+(c) [2] Graph the solution on a number line and say what the greatest number of months is.
+>> [[nl 0 10 1 | [0,7]]] || The number of months cannot be negative. || A1
+>> $7$ months || Read the largest value shaded. || A1
+= $7$ months
+?? 500+300*8>2600
+@@frq 3,5 | Multistage | Snacks
+Juice costs $20$ baht and a sandwich costs $35$ baht. Ana spends at most $280$ baht on $x$ juices and $y$ sandwiches.
+(a) [2] Write an inequality.
+>> $20x + 35y$ || Add the cost of each kind. || M1
+>> $20x + 35y \le 280$ || "At most" means less than or equal to. || A1
+= $20x + 35y \le 280$
+?? 20*14==280 and 35*8==280
+(b) [2] Graph the solutions for $x \ge 0$ and $y \ge 0$.
+>> Intercepts $(14, 0)$ and $(0, 8)$ || Set one variable to zero at a time. || M1
+>> [[plot 0 16 0 10 | grid | under 8-4*x/7 ; 0 14 | seg 0,8 14,0 | pt 14,0 n (14, 0) | pt 0,8 ne (0, 8) | xl juices | yl sandwiches]] || Join them with a solid line and shade below. || A1
+= Shaded triangle under the line
+?? 8-R(4,7)*14==0
+(c) [2] Can Ana buy $6$ juices and $4$ sandwiches? Show why.
+>> $20(6) + 35(4) = 260$ || Put the numbers into the left side. || M1
+>> Yes, because $260 \le 280$ || Compare with the limit. || R1
 = Yes
-?? -1<-2*2+4
-@@frq 3,4 | Advanced | A budget
-You have $500$ baht. A ticket costs $80$ baht and there is a single booking fee of $35$ baht.
-(a) [2] Write an inequality for the number of tickets $n$.
->> $80n + 35$ is the total cost || Write the total cost. || M1
->> $80n + 35 \le 500$ || The cost cannot exceed the money. || A1
-= $80n + 35 \le 500$
-?? 80*5+35<=500
-(b) [2] What is the greatest number of tickets?
->> $n \le 5.8125$ || Subtract $35$ and divide by $80$. || M1
->> $5$ tickets || Tickets are whole numbers. || A1
->> [[nl 0 8 1 | {0} U {1} U {2} U {3} U {4} U {5}]] || Only whole numbers of tickets make sense.
-= $5$
-?? 80*5+35<=500<80*6+35
+?? 20*6+35*4==260

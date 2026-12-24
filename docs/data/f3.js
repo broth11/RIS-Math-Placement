@@ -1400,36 +1400,40 @@ window.UNITS.f3={
  ],
  "set": [
   {
-   "id": "f3-s-m1",
+   "id": "f3-a-s-m1",
    "type": "mcq",
-   "kind": "Definition",
-   "stem": "Which symbol means \"at least\"?",
+   "kind": "From words",
+   "stem": "Which inequality says \"a ride takes at most $15$ people\", where $p$ is the number of people?",
    "opts": [
     {
-     "t": "$\\le$",
-     "fb": "That means at most.",
+     "t": "$p < 15$",
+     "fb": "This leaves out $15$.",
      "ok": false
     },
     {
-     "t": "$>$",
-     "fb": "That leaves out the limit itself.",
+     "t": "$p > 15$",
+     "fb": "This means more than $15$.",
      "ok": false
     },
     {
-     "t": "$\\ge$",
-     "fb": "The value may equal the limit or be greater.",
+     "t": "$p \\le 15$",
+     "fb": "\"At most\" includes $15$ and anything less.",
      "ok": true
     },
     {
-     "t": "$<$",
-     "fb": "That means less than.",
+     "t": "$p \\ge 15$",
+     "fb": "This means at least $15$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "At least $=$ this much or more",
-     "r": "Read the words."
+     "f": "[[nl 9 17 1 | (-oo,15]]]",
+     "c": "The closed circle shows that 15 is allowed."
+    },
+    {
+     "w": "At most $15$ means $15$ or fewer",
+     "r": "Translate the phrase."
     }
    ],
    "marks": 1,
@@ -1439,40 +1443,83 @@ window.UNITS.f3={
    "calc": false
   },
   {
-   "id": "f3-s-m2",
+   "id": "f3-a-s-m2",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "To solve $-4x \\le 20$, a student writes $x \\le -5$. What is right?",
+   "kind": "Solve by subtracting",
+   "stem": "The solution of $x + 9 < 4$ is",
    "opts": [
     {
-     "t": "$x \\ge -5$",
-     "fb": "Dividing by a negative flips the symbol.",
+     "t": "$x < -5$",
+     "fb": "Subtract $9$ from both sides.",
      "ok": true
     },
     {
-     "t": "$x \\le -5$",
-     "fb": "Check $x = -10$: $40 \\le 20$ is false.",
+     "t": "$x < 5$",
+     "fb": "$4 - 9$ is negative.",
      "ok": false
     },
     {
-     "t": "$x \\le 5$",
-     "fb": "The sign of $20 \\div (-4)$ is negative.",
+     "t": "$x < 13$",
+     "fb": "Subtract $9$. Do not add it.",
      "ok": false
     },
     {
-     "t": "$x \\ge 5$",
-     "fb": "$20 \\div (-4) = -5$.",
+     "t": "$x > -5$",
+     "fb": "Adding or subtracting does not reverse the sign.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[nl -9 1 1 | [-5,oo)]]",
-     "c": "The graph of x ≥ −5."
+     "w": "$x < 4 - 9$",
+     "r": "Subtract $9$ from both sides."
     },
     {
-     "w": "Divide by $-4$ and reverse the symbol",
-     "r": "Apply the negative divisor rule."
+     "w": "$x < -5$",
+     "r": "Work out the difference."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-a-s-m3",
+   "type": "mcq",
+   "kind": "Divide by a negative",
+   "stem": "The solution of $-5x > 35$ is",
+   "opts": [
+    {
+     "t": "$x < 7$",
+     "fb": "$35 \\div (-5)$ is negative.",
+     "ok": false
+    },
+    {
+     "t": "$x > 40$",
+     "fb": "Divide by $-5$. Do not add $5$.",
+     "ok": false
+    },
+    {
+     "t": "$x > -7$",
+     "fb": "The sign must reverse.",
+     "ok": false
+    },
+    {
+     "t": "$x < -7$",
+     "fb": "Dividing by a negative reverses the sign.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x < \\dfrac{35}{-5}$",
+     "r": "Divide both sides by $-5$ and reverse the sign."
+    },
+    {
+     "w": "$x < -7$",
+     "r": "Work out the quotient."
     }
    ],
    "marks": 1,
@@ -1482,76 +1529,244 @@ window.UNITS.f3={
    "calc": false
   },
   {
-   "id": "f3-s-f1",
+   "id": "f3-a-s-m4",
+   "type": "mcq",
+   "kind": "Two steps",
+   "stem": "The solution of $2x + 7 > 1$ is",
+   "opts": [
+    {
+     "t": "$x > -12$",
+     "fb": "Divide $-6$ by $2$.",
+     "ok": false
+    },
+    {
+     "t": "$x > 4$",
+     "fb": "Subtract $7$ from $1$. Do not add it.",
+     "ok": false
+    },
+    {
+     "t": "$x > -3$",
+     "fb": "Subtract $7$, then divide by $2$.",
+     "ok": true
+    },
+    {
+     "t": "$x < -3$",
+     "fb": "Dividing by a positive number keeps the sign.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2x > -6$",
+     "r": "Subtract $7$ from both sides."
+    },
+    {
+     "w": "$x > -3$",
+     "r": "Divide both sides by $2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-a-s-m5",
+   "type": "mcq",
+   "kind": "Test a point",
+   "stem": "Which point is a solution of $y > 3x - 1$?",
+   "opts": [
+    {
+     "t": "$(1, 1)$",
+     "fb": "$1 > 2$ is false.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 0)$",
+     "fb": "$0 > -1$ is true.",
+     "ok": true
+    },
+    {
+     "t": "$(2, 3)$",
+     "fb": "$3 > 5$ is false.",
+     "ok": false
+    },
+    {
+     "t": "$(0, -2)$",
+     "fb": "$-2 > -1$ is false.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -5 5 -5 5 | grid | half 3,-1 > | pt 0,0 nw (0, 0)]]",
+     "c": "The shaded region holds the solutions."
+    },
+    {
+     "w": "$0 > 3(0) - 1$ is true",
+     "r": "Put the coordinates into the inequality."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-a-s-f1",
    "type": "frq",
-   "level": "On-level",
-   "title": "Add and graph",
+   "level": "Basic",
+   "title": "A weight limit",
+   "stem": "A lift can carry no more than $400$ kg.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an inequality for the weight $w$ in kilograms that the lift can carry.",
+     "sol": [
+      {
+       "w": "\"No more than\" means less than or equal to",
+       "r": "Choose the sign from the words.",
+       "m": "M1"
+      },
+      {
+       "w": "$w \\le 400$",
+       "r": "Write the inequality.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$w \\le 400$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Graph the inequality on a number line.",
+     "sol": [
+      {
+       "w": "Use a closed circle at $400$",
+       "r": "$400$ is allowed.",
+       "m": "M1"
+      },
+      {
+       "w": "[[nl 100 600 100 | (-oo,400]]]",
+       "r": "Shade to the left of 400.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Closed circle at $400$, shaded to the left"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-a-s-f2",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Solve and graph",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Solve $x - 7 > -10$ and graph the solution.",
+     "text": "Solve $x + 8 \\le 3$ and graph the solution.",
      "sol": [
       {
-       "w": "$x > -3$",
-       "r": "Add $7$ to both sides.",
+       "w": "$x \\le 3 - 8$",
+       "r": "Subtract $8$ from both sides.",
        "m": "M1"
       },
       {
-       "w": "[[nl -8 4 | (-3,oo)]]",
-       "r": "Use an open circle at $-3$.",
-       "m": "M1"
+       "w": "$x \\le -5$",
+       "r": "Work out the difference.",
+       "m": "A1"
       },
       {
-       "w": "Shade to the right",
-       "r": "Numbers greater than $-3$ are to the right.",
+       "w": "[[nl -10 2 1 | (-oo,-5]]]",
+       "r": "Use a closed circle at −5 and shade to the left.",
        "m": "A1"
       }
      ],
-     "ans": "$x > -3$"
+     "ans": "$x \\le -5$"
     }
    ],
    "marks": 3,
    "pages": [
-    1,
     2
    ],
    "calc": false
   },
   {
-   "id": "f3-s-f2",
+   "id": "f3-a-s-f3",
    "type": "frq",
    "level": "On-level",
-   "title": "Both sides",
+   "title": "A negative divisor",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Solve $3(x - 2) \\ge 5x + 4$.",
+     "text": "Solve $-\\dfrac{x}{4} \\ge 3$ and graph the solution.",
      "sol": [
       {
-       "w": "$3x - 6 \\ge 5x + 4$",
-       "r": "Multiply out the bracket.",
+       "w": "$x \\le 3 \\cdot (-4)$",
+       "r": "Multiply both sides by $-4$ and reverse the sign.",
        "m": "M1"
       },
       {
-       "w": "$-2x \\ge 10$",
-       "r": "Subtract $5x$ and add $6$.",
-       "m": "M1"
-      },
-      {
-       "w": "$x \\le -5$",
-       "r": "Divide by $-2$ and reverse the symbol.",
+       "w": "$x \\le -12$",
+       "r": "Work out the product.",
        "m": "A1"
       },
       {
-       "f": "[[nl -10 0 1 | (-oo,-5]]]",
-       "c": ""
+       "w": "[[nl -18 -6 2 | (-oo,-12]]]",
+       "r": "Use a closed circle at −12 and shade to the left.",
+       "m": "A1"
       }
      ],
-     "ans": "$x \\le -5$"
+     "ans": "$x \\le -12$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Variables on both sides",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $5 - 2(x + 1) \\le 4x - 9$.",
+     "sol": [
+      {
+       "w": "$3 - 2x \\le 4x - 9$",
+       "r": "Expand the bracket and collect the numbers.",
+       "m": "M1"
+      },
+      {
+       "w": "$12 \\le 6x$",
+       "r": "Add $2x$ and $9$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x \\ge 2$",
+       "r": "Divide both sides by $6$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x \\ge 2$"
     }
    ],
    "marks": 3,
@@ -1561,38 +1776,34 @@ window.UNITS.f3={
    "calc": false
   },
   {
-   "id": "f3-s-f3",
+   "id": "f3-a-s-f5",
    "type": "frq",
    "level": "On-level",
-   "title": "Test a point",
+   "title": "Graph the region",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Is $(2, -1)$ a solution of $y < -2x + 4$? Explain using the graph.",
+     "text": "Graph $y \\le 2x - 3$.",
      "sol": [
       {
-       "w": "$-2(2) + 4 = 0$",
-       "r": "Find the boundary height at $x = 2$.",
+       "w": "Draw the line $y = 2x - 3$ through $(0, -3)$ and $(2, 1)$",
+       "r": "Plot the intercept and use the slope.",
        "m": "M1"
       },
       {
-       "w": "$-1 < 0$, so yes",
-       "r": "Compare the point with the line.",
+       "w": "Make the line solid",
+       "r": "The sign includes equality.",
        "m": "A1"
       },
       {
-       "w": "It lies below the dashed boundary",
-       "r": "Describe where the point is.",
-       "m": "R1"
-      },
-      {
-       "f": "[[plot -4 6 -4 6 | grid | half -2,4 < | pt 2,-1 w (2, −1)]]",
-       "c": "(2, −1) is below the dashed line, in the shaded region."
+       "w": "[[plot -5 6 -6 5 | grid | half 2,-3 <= | pt 0,-3 w (0, −3) | pt 2,1 e (2, 1)]]",
+       "r": "Shade below the line. Check with (0, 0): 0 ≤ −3 is false, so that side is not shaded.",
+       "m": "A1"
       }
      ],
-     "ans": "Yes"
+     "ans": "Solid line, shaded below"
     }
    ],
    "marks": 3,
@@ -1602,57 +1813,695 @@ window.UNITS.f3={
    "calc": false
   },
   {
-   "id": "f3-s-f4",
+   "id": "f3-a-s-f6",
    "type": "frq",
-   "level": "Advanced",
-   "title": "A budget",
-   "stem": "You have $500$ baht. A ticket costs $80$ baht and there is a single booking fee of $35$ baht.",
+   "level": "Multistage",
+   "title": "A gym budget",
+   "stem": "A gym charges a joining fee of $500$ baht and then $300$ baht a month. Kai can spend at most $2600$ baht.",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Write an inequality for the number of tickets $n$.",
+     "text": "Write an inequality for the number of months $m$.",
      "sol": [
       {
-       "w": "$80n + 35$ is the total cost",
-       "r": "Write the total cost.",
+       "w": "$500 + 300m$",
+       "r": "Add the fee to the monthly cost.",
        "m": "M1"
       },
       {
-       "w": "$80n + 35 \\le 500$",
-       "r": "The cost cannot exceed the money.",
+       "w": "$500 + 300m \\le 2600$",
+       "r": "\"At most\" means less than or equal to.",
        "m": "A1"
       }
      ],
-     "ans": "$80n + 35 \\le 500$"
+     "ans": "$500 + 300m \\le 2600$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "What is the greatest number of tickets?",
+     "text": "Solve the inequality.",
      "sol": [
       {
-       "w": "$n \\le 5.8125$",
-       "r": "Subtract $35$ and divide by $80$.",
+       "w": "$300m \\le 2100$",
+       "r": "Subtract $500$ from both sides.",
        "m": "M1"
       },
       {
-       "w": "$5$ tickets",
-       "r": "Tickets are whole numbers.",
+       "w": "$m \\le 7$",
+       "r": "Divide both sides by $300$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$m \\le 7$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Graph the solution on a number line and say what the greatest number of months is.",
+     "sol": [
+      {
+       "w": "[[nl 0 10 1 | [0,7]]]",
+       "r": "The number of months cannot be negative.",
        "m": "A1"
       },
       {
-       "f": "[[nl 0 8 1 | {0} U {1} U {2} U {3} U {4} U {5}]]",
-       "c": "Only whole numbers of tickets make sense."
+       "w": "$7$ months",
+       "r": "Read the largest value shaded.",
+       "m": "A1"
       }
      ],
-     "ans": "$5$"
+     "ans": "$7$ months"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-a-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Snacks",
+   "stem": "Juice costs $20$ baht and a sandwich costs $35$ baht. Ana spends at most $280$ baht on $x$ juices and $y$ sandwiches.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an inequality.",
+     "sol": [
+      {
+       "w": "$20x + 35y$",
+       "r": "Add the cost of each kind.",
+       "m": "M1"
+      },
+      {
+       "w": "$20x + 35y \\le 280$",
+       "r": "\"At most\" means less than or equal to.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$20x + 35y \\le 280$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Graph the solutions for $x \\ge 0$ and $y \\ge 0$.",
+     "sol": [
+      {
+       "w": "Intercepts $(14, 0)$ and $(0, 8)$",
+       "r": "Set one variable to zero at a time.",
+       "m": "M1"
+      },
+      {
+       "w": "[[plot 0 16 0 10 | grid | under 8-4*x/7 ; 0 14 | seg 0,8 14,0 | pt 14,0 n (14, 0) | pt 0,8 ne (0, 8) | xl juices | yl sandwiches]]",
+       "r": "Join them with a solid line and shade below.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Shaded triangle under the line"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Can Ana buy $6$ juices and $4$ sandwiches? Show why.",
+     "sol": [
+      {
+       "w": "$20(6) + 35(4) = 260$",
+       "r": "Put the numbers into the left side.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes, because $260 \\le 280$",
+       "r": "Compare with the limit.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    5
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "f3-b-s-m1",
+   "type": "mcq",
+   "kind": "Read the graph",
+   "stem": "Which inequality is shown on the number line?\n\n[[nl -6 6 1 | [-2,oo)]]",
+   "opts": [
+    {
+     "t": "$x < -2$",
+     "fb": "That shading goes left and leaves out $-2$.",
+     "ok": false
+    },
+    {
+     "t": "$x \\le -2$",
+     "fb": "That shading goes left.",
+     "ok": false
+    },
+    {
+     "t": "$x > -2$",
+     "fb": "An open circle would show that.",
+     "ok": false
+    },
+    {
+     "t": "$x \\ge -2$",
+     "fb": "The closed circle includes $-2$ and the shading goes right.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "Closed circle at $-2$, shaded to the right",
+     "r": "Read the circle and the direction."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-m2",
+   "type": "mcq",
+   "kind": "Which is a solution",
+   "stem": "Which number is a solution of $n - 6 \\ge -2$?",
+   "opts": [
+    {
+     "t": "$5$",
+     "fb": "$5 - 6 = -1$ and $-1 \\ge -2$.",
+     "ok": true
+    },
+    {
+     "t": "$3$",
+     "fb": "$3 - 6 = -3$, which is less than $-2$.",
+     "ok": false
+    },
+    {
+     "t": "$-4$",
+     "fb": "$-4 - 6 = -10$, which is less than $-2$.",
+     "ok": false
+    },
+    {
+     "t": "$0$",
+     "fb": "$0 - 6 = -6$, which is less than $-2$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$n \\ge 4$",
+     "r": "Add $6$ to both sides."
+    },
+    {
+     "w": "$5 \\ge 4$",
+     "r": "Check each number against $n \\ge 4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-m3",
+   "type": "mcq",
+   "kind": "When to reverse",
+   "stem": "In which step must you reverse the inequality symbol?",
+   "opts": [
+    {
+     "t": "dividing both sides by $3$",
+     "fb": "A positive divisor keeps the symbol.",
+     "ok": false
+    },
+    {
+     "t": "adding $-3$ to both sides",
+     "fb": "Adding a negative number keeps the symbol.",
+     "ok": false
+    },
+    {
+     "t": "dividing both sides by $-3$",
+     "fb": "Multiplying or dividing by a negative reverses it.",
+     "ok": true
+    },
+    {
+     "t": "subtracting $3$ from both sides",
+     "fb": "Adding and subtracting keep the symbol.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2 < 6$, but dividing by $-2$ gives $-1 > -3$",
+     "r": "Test with numbers."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-m4",
+   "type": "mcq",
+   "kind": "No solution",
+   "stem": "Which inequality has no solution?",
+   "opts": [
+    {
+     "t": "$2(x + 3) > 2x + 1$",
+     "fb": "It becomes $6 > 1$, which is true for every $x$.",
+     "ok": false
+    },
+    {
+     "t": "$2x + 3 < x + 1$",
+     "fb": "The solutions are $x < -2$.",
+     "ok": false
+    },
+    {
+     "t": "$2(x + 3) < 2x + 1$",
+     "fb": "It becomes $6 < 1$, which is false for every $x$.",
+     "ok": true
+    },
+    {
+     "t": "$3x < 3$",
+     "fb": "The solutions are $x < 1$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2x + 6 < 2x + 1$",
+     "r": "Expand the bracket."
+    },
+    {
+     "w": "$6 < 1$ is false",
+     "r": "Subtract $2x$ from both sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-m5",
+   "type": "mcq",
+   "kind": "Name the region",
+   "stem": "Which inequality is shown?\n\n[[plot -5 5 -4 6 | grid | half 1,2 <= | pt 0,2 nw (0, 2) | pt -2,0 nw (−2, 0)]]",
+   "opts": [
+    {
+     "t": "$y \\le -x + 2$",
+     "fb": "The line rises, so the slope is positive.",
+     "ok": false
+    },
+    {
+     "t": "$y \\ge x + 2$",
+     "fb": "That shading is above the line.",
+     "ok": false
+    },
+    {
+     "t": "$y \\le x + 2$",
+     "fb": "The line is solid and the shading is below it.",
+     "ok": true
+    },
+    {
+     "t": "$y < x + 2$",
+     "fb": "A dashed line would show that.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "The line is $y = x + 2$",
+     "r": "Read the slope and intercept."
+    },
+    {
+     "w": "Test $(0, 0)$: $0 \\le 2$ is true",
+     "r": "$(0, 0)$ is in the shaded region."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f1",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Read the temperature",
+   "stem": "The number line shows the temperatures $t$, in $^\\circ$C, at which a freezer works safely.\n\n[[nl -8 4 1 | (-oo,-2]]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the inequality shown.",
+     "sol": [
+      {
+       "w": "The circle is closed and the shading goes left",
+       "r": "Read the graph.",
+       "m": "M1"
+      },
+      {
+       "w": "$t \\le -2$",
+       "r": "Write the inequality.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$t \\le -2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is the freezer safe at $-2^\\circ$C and at $0^\\circ$C? Explain.",
+     "sol": [
+      {
+       "w": "Safe at $-2^\\circ$C",
+       "r": "The closed circle includes $-2$.",
+       "m": "A1"
+      },
+      {
+       "w": "Not safe at $0^\\circ$C",
+       "r": "$0 > -2$, so $0$ is not shaded.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Safe at $-2$, not at $0$"
     }
    ],
    "marks": 4,
    "pages": [
-    3,
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f2",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Saving for a game",
+   "stem": "Ploy has $250$ baht and needs at least $600$ baht for a game.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write and solve an inequality for the amount $a$ she must still save.",
+     "sol": [
+      {
+       "w": "$250 + a \\ge 600$",
+       "r": "\"At least\" means greater than or equal to.",
+       "m": "M1"
+      },
+      {
+       "w": "$a \\ge 600 - 250$",
+       "r": "Subtract $250$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$a \\ge 350$ baht",
+       "r": "Work out the difference.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a \\ge 350$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the mistake",
+   "stem": "A student solves $-6x < 42$ and writes $x < -7$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Explain the mistake, solve correctly and graph the solution.",
+     "sol": [
+      {
+       "w": "The symbol must reverse when dividing by $-6$",
+       "r": "Name the rule that was missed.",
+       "m": "R1"
+      },
+      {
+       "w": "$x > -7$",
+       "r": "Divide by $-6$ and reverse the symbol.",
+       "m": "A1"
+      },
+      {
+       "w": "[[nl -12 0 1 | (-7,oo)]]",
+       "r": "Use an open circle at −7 and shade to the right.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x > -7$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A fenced pen",
+   "stem": "A rectangular pen is $6$ m longer than it is wide. You have at most $48$ m of fence.\n\n[[geo auto 300 170 | poly 0,0 9,0 9,3 0,3 | side 9,0 0,0 w + 6 | side 9,3 9,0 w]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an inequality for the width $w$.",
+     "sol": [
+      {
+       "w": "$2w + 2(w + 6)$",
+       "r": "The perimeter is twice the width plus twice the length.",
+       "m": "M1"
+      },
+      {
+       "w": "$4w + 12 \\le 48$",
+       "r": "\"At most\" means less than or equal to.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4w + 12 \\le 48$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find the greatest possible width.",
+     "sol": [
+      {
+       "w": "$w \\le 9$, so $9$ m",
+       "r": "Subtract $12$, then divide by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9$ m"
+    }
+   ],
+   "marks": 3,
+   "pages": [
     4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Read the region",
+   "stem": "The graph shows the solutions of an inequality.\n\n[[plot -4 7 -4 7 | grid | half -2,4 > | pt 0,4 ne (0, 4) | pt 2,0 ne (2, 0)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write the inequality.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{0 - 4}{2 - 0} = -2$ and $b = 4$",
+       "r": "Find the line through the two points.",
+       "m": "M1"
+      },
+      {
+       "w": "The line is dashed, so use $<$ or $>$",
+       "r": "Read the line style.",
+       "m": "A1"
+      },
+      {
+       "w": "$y > -2x + 4$",
+       "r": "The region above the line is shaded.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y > -2x + 4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Test scores",
+   "stem": "Mai has scores of $72$, $85$ and $79$. She wants an average of at least $80$ over four tests.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an inequality for the fourth score $x$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{72 + 85 + 79 + x}{4}$",
+       "r": "Add the four scores and divide by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{236 + x}{4} \\ge 80$",
+       "r": "\"At least\" means greater than or equal to.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{236 + x}{4} \\ge 80$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve the inequality.",
+     "sol": [
+      {
+       "w": "$236 + x \\ge 320$",
+       "r": "Multiply both sides by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x \\ge 84$",
+       "r": "Subtract $236$ from both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x \\ge 84$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Scores are whole numbers up to $100$. How many different fourth scores give her the average she wants?",
+     "sol": [
+      {
+       "w": "[[nl 70 110 5 | [84,100]]]",
+       "r": "The scores run from 84 to 100.",
+       "m": "M1"
+      },
+      {
+       "w": "$100 - 84 + 1 = 17$",
+       "r": "Count both end values.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$17$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "f3-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A bake sale",
+   "stem": "A club sells $x$ cookies at $15$ baht and $y$ brownies at $25$ baht. It wants to raise at least $600$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an inequality.",
+     "sol": [
+      {
+       "w": "$15x + 25y$",
+       "r": "Add the money from each kind.",
+       "m": "M1"
+      },
+      {
+       "w": "$15x + 25y \\ge 600$",
+       "r": "\"At least\" means greater than or equal to.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15x + 25y \\ge 600$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The graph shows the solutions. The club sells $15$ cookies. What is the smallest number of brownies it must sell?\n\n[[plot 0 50 0 30 | grid | half -0.6,24 >= | pt 40,0 n (40, 0) | pt 0,24 ne (0, 24) | xl cookies | yl brownies]]",
+     "sol": [
+      {
+       "w": "$25y \\ge 600 - 15(15) = 375$",
+       "r": "Put $x = 15$ into the inequality.",
+       "m": "M1"
+      },
+      {
+       "w": "$y \\ge 15$, so $15$ brownies",
+       "r": "Divide both sides by $25$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Is selling $20$ cookies and $10$ brownies enough? Show why.",
+     "sol": [
+      {
+       "w": "$15(20) + 25(10) = 550$",
+       "r": "Put the numbers into the left side.",
+       "m": "M1"
+      },
+      {
+       "w": "No, because $550 < 600$",
+       "r": "Compare with the goal.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    5
    ],
    "calc": false
   }
