@@ -3,6 +3,19 @@
 # The reason is shown as "Why this works", closed until clicked. A "~why" line under a step replaces it.
 # Add a rule here before you use it. Give the letters that students see in class, and do not add a second name for a rule that is here.
 
+# Math 10 Regular
+Solution of an equation | a value that makes both sides equal | Putting that value in turns the equation into a true statement, so substituting is the test.
+Variable cancels out | a true statement left: every real number is a solution; a false one: no solution | With the variable gone, no choice of it can change whether the statement is true.
+Least common denominator | multiply every term by the smallest number that all the denominators divide into | Each denominator divides into that number, so every fraction turns into a whole amount.
+Conversion factor | $\dfrac{\text{an amount}}{\text{the same amount in another unit}} = 1$ | Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\dfrac{60 \text{ min}}{1 \text{ h}} = 1$.
+Consecutive numbers | integers: $n$, $n+1$, $n+2$; odd or even: $n$, $n+2$, $n+4$ | Neighboring integers are $1$ apart. Odd numbers skip the even ones, so they are $2$ apart, and even numbers are too.
+Percent as a decimal | $p\% = \dfrac{p}{100}$ | Percent means out of each hundred, so $7\%$ is $\dfrac{7}{100} = 0.07$.
+Interval notation | $[\,$ or $\,]$ includes the end; $($ or $)$ leaves it out; $\infty$ takes $($ or $)$ | A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included.
+Compound inequality | AND: both statements are true; OR: at least one is true | AND keeps only where the two graphs overlap. OR keeps everything that either graph covers.
+Absolute value inside a bound | $|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\le$ | The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$.
+Absolute value outside a bound | $|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\ge$ | The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side.
+Absolute value is never negative | $|A| \ge 0$ | It is a distance from $0$, and a distance cannot be less than $0$.
+
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
 Power of one | $a^1 = a$ | An exponent counts the factors of the base, so $a^1$ is just one factor of $a$.

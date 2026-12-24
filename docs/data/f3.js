@@ -773,8 +773,7 @@ window.UNITS.f3={
            "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
            "\"at least\" $60$ must remain"
           ]
-         ],
-         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+         ]
         },
         {
          "w": "$s + 345 \\le 500$",
@@ -2018,8 +2017,7 @@ window.UNITS.f3={
            "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
            "a solid line means $\\ge$ or $\\le$"
           ]
-         ],
-         "y": "A solid line says that the points on it are solutions too."
+         ]
         },
         {
          "w": "$y \\ge x - 1$",

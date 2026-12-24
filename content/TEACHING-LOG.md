@@ -41,7 +41,8 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 9 Accelerated Unit 3 on the site (folder m8a-unit3), inequalities | 79 | All finished, every picture read. New names for inequality words, circles, boundary lines and the steps that keep or turn the order. No question or answer changed. |
 | 2026-12-24 | Math 9 Accelerated Unit 4 on the site (folder m8a-unit4), systems | 45 | All finished, every picture read. New names for substitution, adding and scaling equations, number of solutions, systems of inequalities and speed. No question or answer changed. |
 | 2026-12-24 | Math 9 Accelerated Unit 5 on the site (folder m8a-unit5), functions and sequences | 78 | All finished, every picture read. New names for domain and range, discrete or continuous, function notation, shifting a graph and arithmetic sequences. No question or answer changed. |
+| 2026-12-24 | Math 10 Regular Unit 1 on the site (folder m9r-unit1), equations, inequalities and absolute value | 150 | All finished, every picture read. New names for solutions of an equation, cancelled variables, the LCD, unit conversion, consecutive numbers, percents, interval notation, compound and absolute value inequalities. One multiple choice question had two right options and was corrected. |
 
 ## Corrections to questions or answers
 
-None yet.
+- Math 10 Regular Unit 1, absolute value inequalities, multiple choice on $|x + 3| > -2$: the option "$x < -1$ or $x > -5$" describes every real number, so it was also correct. It is now "$x < -5$ or $x > -1$", with new feedback. The answer is unchanged.

@@ -3936,7 +3936,8 @@ window.UNITS.t4={
          "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
          ""
         ]
-       ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness.\nThe inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
       },
       {
        "k": "The other corner is $2\\tan^{-1}\\left(\\dfrac86\\right) = 106.3^\\circ$, and $73.7 + 106.3 = 180$."

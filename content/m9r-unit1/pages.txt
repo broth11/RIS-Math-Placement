@@ -3,74 +3,105 @@ Turn words into algebra, then solve equations that need one or two steps.
 @@mcq Definition
 Which expression means "five less than twice a number $n$"?
 * $2n - 5$ :: Start with twice the number, then take $5$ away from it.
-- $5 - 2n$ :: "Less than" reverses the order. The $5$ is taken away from $2n$.
-- $2(n - 5)$ :: This is twice the result of taking $5$ from the number.
-- $5n - 2$ :: The number is multiplied by $2$, not by $5$.
+- $5 - 2n$ :: "Less than" reverses the order. The $5$ is taken away from $2n$. ::: Took $2n$ away from $5$, which builds "twice a number less than five".
+- $2(n - 5)$ :: This is twice the result of taking $5$ from the number. ::: Subtracted before doubling, so the bracket changes what is doubled.
+- $5n - 2$ :: The number is multiplied by $2$, not by $5$. ::: Swapped the jobs of the two numbers $2$ and $5$.
+~plan The words "less than" turn the order round, so first build the part after "than", then take five from it.
 >> Twice a number: $2n$ || Translate the part after "than" first.
 >> Five less than that: $2n - 5$ || "Five less than" something means take $5$ away from it.
->> $n = 10$: $\; 2(10) - 5 = 15$ || Check with a number. Twice $10$ is $20$, and five less than $20$ is $15$.
+~check With $n = 10$: twice $10$ is $20$, and five less than $20$ is $15$. The expression gives $2(10) - 5 = 15$.
+~skip rule: this only turns words into symbols
 @@mcq First step
 Which first step keeps the numbers simplest when you solve $\dfrac{x}{4} + 3 = 10$?
 * Subtract $3$ from both sides :: Undo the addition first, then undo the division.
-- Multiply only $\dfrac{x}{4}$ by $4$ :: You must multiply every term on both sides, including the $3$ and the $10$.
-- Add $3$ to both sides :: This gives $\dfrac{x}{4} + 6 = 13$, which does not remove the $3$.
-- Divide both sides by $4$ :: The $x$ is already divided by $4$. Multiplication undoes that.
+- Multiply only $\dfrac{x}{4}$ by $4$ :: You must multiply every term on both sides, including the $3$ and the $10$. ::: Scaled one term only, so the two sides are no longer equal.
+- Add $3$ to both sides :: This gives $\dfrac{x}{4} + 6 = 13$, which does not remove the $3$. ::: Repeated the operation on $x$ instead of undoing it.
+- Divide both sides by $4$ :: The $x$ is already divided by $4$. Multiplication undoes that. ::: Divided again, although $x$ has already been divided by $4$.
+~plan Look at what has been done to $x$: divided by $4$, then $3$ added. Undo the last one first.
 >> $\dfrac{x}{4} + 3 - 3 = 10 - 3$ || Subtract $3$ from both sides, because $3$ was added.
 >> $\dfrac{x}{4} = 7$ || Now only the division is left.
 >> $x = 7 \times 4 = 28$ || Multiply both sides by $4$.
+~rule Scaling an equation | both sides are multiplied by $4$
+~check In the first equation, $28 \div 4$ is $7$, and $7 + 3 = 10$.
 ?? 28/4+3==10
 @@mcq Common mistake
 A student solves $5 - 2x = 17$ and writes $2x = 12$, so $x = 6$. What went wrong?
 * The minus sign in front of $2x$ was lost :: Subtracting $5$ leaves $-2x = 12$.
-- They should have added $5$ to both sides :: The $5$ is positive, so subtract it.
-- They should have divided by $5$ :: The coefficient of $x$ is $-2$.
-- Nothing, $x = 6$ is correct :: $5 - 2(6) = -7$, not $17$.
+- They should have added $5$ to both sides :: The $5$ is positive, so subtract it. ::: Undid the $+5$ by adding $5$ again, which gives $10 - 2x = 22$.
+- They should have divided by $5$ :: The coefficient of $x$ is $-2$. ::: Treated $5$ as the number that multiplies $x$, when it is $-2$.
+- Nothing, $x = 6$ is correct :: $5 - 2(6) = -7$, not $17$. ::: Accepted $x = 6$ without putting it back into the equation.
+~plan Redo the student's steps one at a time and watch the sign that belongs to the $x$-term.
 >> $5 - 2x - 5 = 17 - 5$ || Subtract $5$ from both sides.
->> $-2x = 12$ || The term keeps its minus sign.
+>> $-2x = 12$ || Keep the minus sign with the $2x$.
 >> $x = \dfrac{12}{-2} = -6$ || Divide both sides by $-2$.
->> $5 - 2(-6) = 5 + 12 = 17$ || Check in the original equation.
+~rule Scaling an equation | both sides are divided by $-2$
+~check Put $-6$ into the start: $5 - 2(-6) = 5 + 12 = 17$. The student's $6$ gives $-7$ there.
 ?? solve(5-2*x-17,x)==[-6]
 @@frq Basic | One and two steps
 Solve each equation.
 (a) [1] $\dfrac{3}{5}k = 12$
+~plan The unknown is multiplied by a fraction, so one multiplication by the flipped fraction leaves it alone.
 >> $k = 12 \times \dfrac{5}{3} = 20$ || Multiply both sides by the reciprocal, $\tfrac53$. || A1
+~rule Scaling an equation | both sides are multiplied by $\tfrac53$
+~why A fraction times its reciprocal is $1$: $\tfrac53 \cdot \tfrac35 = 1$, so only $k$ is left on the left side.
+~check Three fifths of $20$: one fifth is $4$, so three fifths are $12$.
 !> You can also multiply by $5$ to get $3k = 60$, then divide by $3$.
 = $k = 20$
 ?? R(3,5)*20==12
 (b) [2] $6m + 13 = -11$
+~plan First $m$ was multiplied by $6$, then $13$ was added. Undo those two moves in the reverse order.
 >> $6m + 13 - 13 = -11 - 13$, so $6m = -24$ || Subtract $13$ from both sides. || M1
 >> $m = \dfrac{-24}{6} = -4$ || Divide both sides by $6$. || A1
+~check Six times $-4$ is $-24$, and $-24 + 13 = -11$, which is the right side.
+~skip rule: the steps only undo addition and multiplication
 = $m = -4$
 ?? 6*(-4)+13==-11
 (c) [2] $9 = 21 - 4r$
->> $9 - 21 = 21 - 4r - 21$, so $-12 = -4r$ || Subtract $21$ from both sides. The $4r$ keeps its minus sign. || M1
+~plan The unknown is on the right, which is fine. Clear the $21$ first, and keep the minus sign with $4r$.
+>> $9 - 21 = 21 - 4r - 21$, so $-12 = -4r$ || Subtract $21$ from both sides. || M1
 >> $r = \dfrac{-12}{-4} = 3$ || Divide both sides by $-4$. || A1
+~check Four times $3$ is $12$, and $21 - 12 = 9$.
+~skip rule: the steps only undo addition and multiplication
 = $r = 3$
 ?? 21-4*3==9
 @@frq On-level | From words to an equation
 (a) [2] Write an expression for "seven more than half of the sum of a number $n$ and $3$".
+~plan Work from the inside of the sentence outward: first the sum, then half of it, then seven more.
 >> The sum is $n + 3$, and half of it is $\tfrac12(n + 3)$ || Use brackets, because the whole sum is halved. || M1
 >> $\tfrac12(n + 3) + 7$ || "Seven more than" means add $7$ at the end. || A1
+~check Try $n = 5$ in words: the sum is $8$, half is $4$, seven more is $11$. The expression also gives $11$.
+~skip rule: this only turns words into symbols
 !> $\tfrac12 n + 3 + 7$ is not correct. It halves only the number.
 = $\tfrac12(n + 3) + 7$
 ?? ((R(1,2)*(x+3)+7).subs(x,5))==11
 (b) [3] The value of the expression is $15$. Find $n$.
+~plan The expression now has a known value. Set them equal, then peel off the layers from the outside in.
 >> $\tfrac12(n + 3) + 7 = 15$ || Set the expression equal to $15$. || M1
 >> $\tfrac12(n + 3) = 8$, so $n + 3 = 16$ || Subtract $7$ from both sides, then multiply both sides by $2$. || A1
+~rule Scaling an equation | both sides are multiplied by $2$
 >> $n = 13$ || Subtract $3$ from both sides. || A1
+~check With $13$: the sum is $16$, half of it is $8$, and seven more is $15$.
 = $n = 13$
 ?? R(1,2)*(13+3)+7==15
 @@frq Advanced | An unknown coefficient
 The equation $ax - 8 = 10$ has the solution $x = -3$.
 (a) [2] Find $a$.
->> $a(-3) - 8 = 10$ || A solution makes the equation true, so put $x = -3$ into it. || M1
+~plan A solution is a value that works, so put $-3$ in place of $x$. Then $a$ is the only unknown.
+>> $a(-3) - 8 = 10$ || Put $x = -3$ into the equation. || M1
+~rule Solution of an equation | the solution is $x = -3$
 >> $-3a = 18$, so $a = -6$ || Add $8$ to both sides, then divide by $-3$. || A1
+~check The equation is then $-6x - 8 = 10$. At $x = -3$ the left side is $18 - 8 = 10$.
 = $a = -6$
 ?? -6*(-3)-8==10
 (b) [3] For which value of $a$ would the solution be $x = \tfrac14$ instead, and for which value of $a$ is there no solution?
->> $\tfrac14 a - 8 = 10$, so $\tfrac14 a = 18$ || Substitute $x = \tfrac14$, then add $8$ to both sides. || M1
+~plan Put the new solution in to find $a$. For no solution, find the value of $a$ that removes $x$ completely.
+>> $\tfrac14 a - 8 = 10$, so $\tfrac14 a = 18$ || Put $x = \tfrac14$ in, then add $8$ to both sides. || M1
+~rule Solution of an equation | the new solution is $x = \tfrac14$
 >> $a = 18 \times 4 = 72$ || Multiply both sides by $4$. || A1
->> $a = 0$ gives $0x = 18$, which is never true || If $a = 0$ the $x$ disappears and the statement left is $-8 = 10$, so no value of $x$ works. || R1
+~rule Scaling an equation | both sides are multiplied by $4$
+>> $a = 0$ gives $0x = 18$, which is never true || With $a = 0$ the $x$ disappears and $-8 = 10$ is left. || R1
+~rule Variable cancels out | the statement left, $-8 = 10$, is false
+~check A quarter of $72$ is $18$, and $18 - 8 = 10$. With $a = 0$ the left side is always $-8$.
 = $a = 72$; no solution when $a = 0$
 ?? 72*R(1,4)-8==10
 
@@ -79,85 +110,124 @@ Expand brackets, collect the variable on one side, and recognize equations with 
 @@mcq First step
 What is a correct first step for $7 - 3(x - 2) = 1$?
 * Write $7 - 3x + 6 = 1$ :: The $-3$ multiplies both terms, and $-3 \times (-2) = +6$.
-- Write $4(x - 2) = 1$ :: The $3$ is attached to the bracket by multiplication, so $7 - 3$ cannot be done first.
-- Write $7 - 3x - 6 = 1$ :: $-3 \times (-2)$ is $+6$, not $-6$.
-- Write $7 - 3x - 2 = 1$ :: The $-3$ must multiply the $-2$ as well.
+- Write $4(x - 2) = 1$ :: The $3$ is attached to the bracket by multiplication, so $7 - 3$ cannot be done first. ::: Subtracted $7 - 3$ first, ignoring that the multiplication comes before that subtraction.
+- Write $7 - 3x - 6 = 1$ :: $-3 \times (-2)$ is $+6$, not $-6$. ::: Carried the minus sign of $-2$ into the product, as if only one factor were negative.
+- Write $7 - 3x - 2 = 1$ :: The $-3$ must multiply the $-2$ as well. ::: Multiplied the $x$ by $-3$ but copied the $-2$ unchanged.
+~plan The minus sign and the $3$ sit against the bracket, so they multiply into it before anything joins the $7$.
 >> $7 - 3x + 6 = 1$ || Multiply each term in the bracket by $-3$.
+~rule Distributive property | $a = -3$, $b = x$, $c = 2$
 >> $13 - 3x = 1$ || Combine $7 + 6$.
 >> $-3x = -12$, so $x = 4$ || Subtract $13$ from both sides, then divide by $-3$.
+~check Put $4$ into the first equation: $7 - 3(4 - 2) = 7 - 6 = 1$.
 ?? solve(7-3*(x-2)-1,x)==[4]
 @@mcq Conclusion
 After correct steps, an equation becomes $6 = 6$. What does this mean?
 * Every real number is a solution :: The statement is true whatever $x$ is.
-- The solution is $x = 6$ :: There is no $x$ left, so this is not a value of $x$.
-- There is no solution :: That happens when the statement left is false, such as $6 = 2$.
-- The solution is $x = 0$ :: $0$ works, but so does every other number.
->> $6 = 6$ is always true || The variable has disappeared, so the truth of the statement does not depend on $x$.
+- The solution is $x = 6$ :: There is no $x$ left, so this is not a value of $x$. ::: Read a number from the last line as if it were the value of $x$.
+- There is no solution :: That happens when the statement left is false, such as $6 = 2$. ::: Mixed up a true statement with a false one.
+- The solution is $x = 0$ :: $0$ works, but so does every other number. ::: Took the missing $x$ to mean that $x$ is zero.
+~plan The letter has vanished, so ask one thing about the statement that is left: is it true or false?
+>> $6 = 6$ is always true || The variable is gone, so the truth of the statement cannot depend on $x$.
+~rule Variable cancels out | the statement $6 = 6$ is true
 >> All real numbers || Both sides of the original equation are equal for every $x$.
+~check An example is $2(x + 3) = 2x + 6$, which ends in $6 = 6$. Both $x = 0$ and $x = 10$ make it true.
 !> A false statement such as $6 = 2$ means no solution.
 @@mcq Key idea
 Which equation has no solution?
 * $4x + 1 = 4x + 9$ :: Subtracting $4x$ leaves $1 = 9$, which is false.
-- $4x + 1 = 9$ :: This gives $x = 2$.
-- $4x + 1 = x + 1$ :: This gives $3x = 0$, so $x = 0$. Zero is a solution.
-- $2(2x + 1) = 4x + 2$ :: Both sides are the same, so every number is a solution.
+- $4x + 1 = 9$ :: This gives $x = 2$. ::: This equation behaves normally and has the single solution $x = 2$.
+- $4x + 1 = x + 1$ :: This gives $3x = 0$, so $x = 0$. Zero is a solution. ::: Mistook the solution $x = 0$ for having no solution.
+- $2(2x + 1) = 4x + 2$ :: Both sides are the same, so every number is a solution. ::: Both sides are one expression, so it is always true rather than never.
+~plan Look for the same $x$-term on both sides with different constants, since then the $x$-terms cancel.
 >> $4x + 1 - 4x = 4x + 9 - 4x$ || Subtract $4x$ from both sides.
 >> $1 = 9$ is false || No value of $x$ can make this true, so there is no solution.
+~rule Variable cancels out | the statement $1 = 9$ is false
+~check At $x = 0$ the sides are $1$ and $9$, and at $x = 5$ they are $21$ and $29$: always $8$ apart.
 !> Look for equal $x$-terms with different constants.
 ?? solve(4*x+1-4*x-9,x)==[]
 @@frq Basic | Expand and collect
 Solve each equation.
 (a) [2] $5(y + 2) = 35$
+~plan One bracket multiplied by one number: either open the bracket, or divide the number away first.
 # Method 1: Expand
 >> $5y + 10 = 35$ || Multiply both terms in the bracket by $5$. || M1
+~rule Distributive property | $a = 5$, $b = y$, $c = 2$
 >> $5y = 25$, so $y = 5$ || Subtract $10$ from both sides, then divide by $5$. || A1
 # Method 2: Divide first
 >> $y + 2 = \dfrac{35}{5} = 7$ || Divide both sides by $5$, which is exact here. || M1
+~rule Scaling an equation | both sides are divided by $5$
 >> $y = 5$ || Subtract $2$ from both sides. || A1
+# Then
+~check The bracket is then $5 + 2 = 7$, and five sevens are $35$.
 = $y = 5$
 ?? 5*(5+2)==35
 (b) [3] $9x - 4 = 5x + 16$
+~plan The unknown appears on both sides, so gather the $x$-terms on one side before anything else.
 >> $4x - 4 = 16$ || Subtract $5x$ from both sides, so that $x$ is on one side only. || M1
+~rule Like terms | $9x - 5x = 4x$
 >> $4x = 20$ || Add $4$ to both sides. || M1
 >> $x = 5$ || Divide both sides by $4$. || A1
+~check Put $5$ into both sides: $9(5) - 4$ and $5(5) + 16$ each come to $41$.
 = $x = 5$
 ?? 9*5-4==5*5+16
 @@frq On-level | Three endings
 Solve each equation. Say if there is no solution or if every real number is a solution.
 (a) [3] $3(2x - 5) = 4(x + 1) + 1$
+~plan There are brackets on both sides. Open both, tidy each side, then bring the $x$-terms together.
 >> $6x - 15 = 4x + 4 + 1$ || Expand both brackets. || M1
+~rule Distributive property | $3$ multiplies $2x - 5$, and $4$ multiplies $x + 1$
 >> $6x - 15 = 4x + 5$, so $2x = 20$ || Combine $4 + 1$. Then subtract $4x$ from both sides and add $15$ to both sides. || M1
 >> $x = 10$ || Divide both sides by $2$. || A1
+~check Left side: $3(20 - 5) = 45$. Right side: $4(11) + 1 = 45$.
 = $x = 10$
 ?? solve(3*(2*x-5)-4*(x+1)-1,x)==[10]
 (b) [3] $2(3x + 4) - x = 5(x - 1)$
+~plan Open the brackets and tidy each side. Then compare the number of $x$'s on the left and on the right.
 >> $6x + 8 - x = 5x - 5$ || Expand both brackets. || M1
+~rule Distributive property | $2$ multiplies $3x + 4$, and $5$ multiplies $x - 1$
 >> $5x + 8 = 5x - 5$, so $8 = -5$ || Combine $6x - x$, then subtract $5x$ from both sides. || A1
+~rule Like terms | $6x - x = 5x$
 >> No solution || $8 = -5$ is false for every $x$. || R1
+~rule Variable cancels out | the statement $8 = -5$ is false
+~check At $x = 0$ the sides are $8$ and $-5$, and at $x = 1$ they are $13$ and $0$: always $13$ apart.
 = No solution
 ?? solve(2*(3*x+4)-x-5*(x-1),x)==[]
 (c) [3] $8 - 2(3 - 4x) = 2(4x + 1)$
+~plan The $-2$ multiplies both terms of its bracket before anything joins the $8$. Watch for two negatives.
 >> $8 - 6 + 8x = 8x + 2$ || Expand. Remember that $-2 \times (-4x) = +8x$. || M1
+~rule Distributive property | $-2$ multiplies $3 - 4x$, and $2$ multiplies $4x + 1$
 >> $2 + 8x = 8x + 2$, so $2 = 2$ || Combine $8 - 6$, then subtract $8x$ from both sides. || A1
 >> All real numbers || $2 = 2$ is true for every $x$. || R1
+~rule Variable cancels out | the statement $2 = 2$ is true
+~check At $x = 1$: $8 - 2(-1) = 10$ and $2(5) = 10$. At $x = 0$: both sides are $2$.
 = All real numbers
 ?? expand(8-2*(3-4*x)-2*(4*x+1))==0
 @@frq Advanced | Choose the constants
 Consider $3(x + a) = bx + 12$, where $a$ and $b$ are constants.
 (a) [3] Find $a$ and $b$ if every real number is a solution.
+~plan For every $x$ to work, the two sides must be one and the same expression: same $x$-term, same constant.
 >> $3x + 3a = bx + 12$ || Expand the bracket. || M1
->> $b = 3$ || Both sides must be the same expression, so the $x$-terms must match. || A1
+~rule Distributive property | $3$ multiplies $x$ and $a$
+>> $b = 3$ || The $x$-terms must match. || A1
+~rule Variable cancels out | $3x$ and $bx$ cancel only when $b = 3$
 >> $3a = 12$, so $a = 4$ || The constant terms must match too. || A1
+~check With these values the equation reads $3(x + 4) = 3x + 12$, and both sides are $3x + 12$.
 = $a = 4$, $b = 3$
 ?? expand(3*(x+4)-(3*x+12))==0
 (b) [2] Describe the values of $a$ and $b$ for which there is no solution.
->> $b = 3$ || The $x$-terms must cancel, which leaves $3a = 12$. || M1
+~plan No solution means a false statement is left, so $x$ must cancel while the constants disagree.
+>> $b = 3$ || Make the $x$-terms cancel, which leaves $3a = 12$. || M1
+~rule Variable cancels out | what is left, $3a = 12$, must be false
 >> $a \ne 4$ || This makes $3a = 12$ false, so there is no solution. || A1
+~check Take $a = 1$ and $b = 3$: then $3x + 3 = 3x + 12$, which says $3 = 12$.
 = $b = 3$ and $a \ne 4$
 ?? solve(3*(x+1)-(3*x+12),x)==[]
 (c) [2] Solve the equation when $a = -1$ and $b = 8$.
->> $3x - 3 = 8x + 12$ || Substitute both values and expand. || M1
+~plan With both letters given, this is an ordinary equation with $x$ on both sides.
+>> $3x - 3 = 8x + 12$ || Put in both values and expand. || M1
+~rule Distributive property | $3$ multiplies $x$ and $-1$
 >> $-15 = 5x$, so $x = -3$ || Subtract $3x$ and $12$ from both sides, then divide by $5$. || A1
+~check Substituting $-3$ makes $3x - 3$ equal $-12$, and $8x + 12$ is also $-12$.
 = $x = -3$
 ?? solve(3*(x-1)-8*x-12,x)==[-3]
 
@@ -166,87 +236,124 @@ Multiply every term by the least common denominator (LCD) to clear the fractions
 @@mcq First step
 To clear the fractions in $\dfrac{x}{6} + \dfrac{3}{4} = \dfrac{5}{3}$, what do you multiply every term by?
 * $12$ :: It is the smallest number that $6$, $4$ and $3$ all divide into.
-- $6$ :: $4$ does not divide into $6$, so one fraction would stay.
-- $13$ :: Do not add the denominators. Look for a common multiple.
-- $4$ :: Neither $6$ nor $3$ divides into $4$.
+- $6$ :: $4$ does not divide into $6$, so one fraction would stay. ::: Chose the largest denominator, but $6 \cdot \tfrac34 = \tfrac92$ is still a fraction.
+- $13$ :: Do not add the denominators. Look for a common multiple. ::: Added the denominators instead of finding a number they all divide into.
+- $4$ :: Neither $6$ nor $3$ divides into $4$. ::: Cleared one fraction only: $4 \cdot \tfrac53$ is still a fraction.
+~plan One multiplier has to remove all three fractions, so it must be divisible by $6$, by $4$ and by $3$.
 >> Multiples of $6$: $6$, $12$, $18, \ldots$ || List multiples of the largest denominator.
->> $12 \div 6 = 2$, $\; 12 \div 4 = 3$, $\; 12 \div 3 = 4$ || $12$ is the first one that all three denominators divide into.
->> $2x + 9 = 20$ || Multiplying every term by $12$ leaves no fractions.
+>> $12 \div 6 = 2$, $\; 12 \div 4 = 3$, $\; 12 \div 3 = 4$ || Stop at the first multiple that all three divide into.
+~rule Least common denominator | the denominators are $6$, $4$ and $3$
+>> $2x + 9 = 20$ || See the result: multiplying every term by $12$ leaves no fractions.
+~check The only smaller multiple of $6$ is $6$ itself, and $4$ does not divide into it.
 ?? ilcm(6,4,3)==12
 @@mcq Common mistake
 A student multiplies $\dfrac{x}{5} + 2 = \dfrac{x}{3}$ by $15$ and writes $3x + 2 = 5x$. What is the mistake?
 * The $2$ was not multiplied by $15$ :: Every term must be multiplied, so it becomes $30$.
-- $15 \times \dfrac{x}{5}$ should be $5x$ :: $15 \div 5 = 3$, so $3x$ is right.
-- They should have multiplied by $8$ :: $15$ is the correct LCD of $5$ and $3$.
-- Nothing is wrong :: Try the result, $x = 1$: $\tfrac15 + 2$ is not $\tfrac13$.
+- $15 \times \dfrac{x}{5}$ should be $5x$ :: $15 \div 5 = 3$, so $3x$ is right. ::: Turned the division $15 \div 5$ into a multiplication.
+- They should have multiplied by $8$ :: $15$ is the correct LCD of $5$ and $3$. ::: Looked for the sum $3 + 5$, but the multiplier must be a common multiple.
+- Nothing is wrong :: Try the result, $x = 1$: $\tfrac15 + 2$ is not $\tfrac13$. ::: Accepted the line without testing its solution in the first equation.
+~plan Multiply each of the three terms by $15$ yourself, then compare your line with the student's.
 >> $15\left(\dfrac{x}{5}\right) + 15(2) = 15\left(\dfrac{x}{3}\right)$ || Multiply **every** term by the LCD.
->> $3x + 30 = 5x$ || Whole numbers are multiplied too.
+~rule Least common denominator | the denominators are $5$ and $3$
+>> $3x + 30 = 5x$ || Work out each product, including the whole number.
 >> $30 = 2x$, so $x = 15$ || Subtract $3x$ from both sides, then divide by $2$.
+~check At $x = 15$ the left side is $3 + 2 = 5$ and the right side is $15 \div 3 = 5$.
 ?? solve(x/5+2-x/3,x)==[15]
 @@mcq Key idea
 Which equation is equivalent to $\dfrac{x + 1}{2} - \dfrac{x - 3}{4} = 5$?
 * $2(x + 1) - (x - 3) = 20$ :: Every term is multiplied by $4$, and the brackets keep the numerators together.
-- $2x + 1 - x - 3 = 20$ :: Without brackets the $1$ is not doubled and the $-3$ has the wrong sign.
-- $2(x + 1) - (x - 3) = 5$ :: The right side must be multiplied by $4$ as well.
-- $4(x + 1) - 2(x - 3) = 5$ :: This multiplies the left side by $8$, so the right side would have to be $40$.
->> $4\left(\dfrac{x + 1}{2}\right) - 4\left(\dfrac{x - 3}{4}\right) = 4(5)$ || The LCD of $2$ and $4$ is $4$.
+- $2x + 1 - x - 3 = 20$ :: Without brackets the $1$ is not doubled and the $-3$ has the wrong sign. ::: Dropped the brackets, so the $2$ missed the $1$ and the minus sign missed the $-3$.
+- $2(x + 1) - (x - 3) = 5$ :: The right side must be multiplied by $4$ as well. ::: Multiplied the left side by $4$ but left the right side alone.
+- $4(x + 1) - 2(x - 3) = 5$ :: This multiplies the left side by $8$, so the right side would have to be $40$. ::: Borrowed the other fraction's denominator for each numerator and left $5$ unchanged.
+~plan Multiply all terms by one number, and keep each numerator together in its own bracket while cancelling.
+>> $4\left(\dfrac{x + 1}{2}\right) - 4\left(\dfrac{x - 3}{4}\right) = 4(5)$ || Multiply every term by the LCD of $2$ and $4$.
+~rule Least common denominator | the denominators are $2$ and $4$
 >> $2(x + 1) - (x - 3) = 20$ || Cancel. Keep each numerator in a bracket.
+~check Both equations give $x = 15$: in the first one, $\tfrac{16}{2} - \tfrac{12}{4} = 8 - 3 = 5$.
 !> The minus sign applies to the whole numerator, so $-(x - 3) = -x + 3$.
 ?? solve((x+1)/2-(x-3)/4-5,x)==solve(2*(x+1)-(x-3)-20,x)
 @@frq Basic | Clear the fractions
 Solve each equation.
 (a) [2] $\dfrac{x}{2} + \dfrac{x}{3} = 10$
+~plan Two different denominators get in the way, so multiply every term by a number both divide into.
 >> $6\left(\dfrac{x}{2}\right) + 6\left(\dfrac{x}{3}\right) = 6(10)$ || Multiply every term by the LCD, $6$. || M1
+~rule Least common denominator | the denominators are $2$ and $3$
 >> $3x + 2x = 60$, so $5x = 60$ and $x = 12$ || Combine like terms, then divide by $5$. || A1
+~rule Like terms | $3x + 2x = 5x$
+~check Half of $12$ is $6$ and a third of $12$ is $4$, and $6 + 4 = 10$.
 = $x = 12$
 ?? solve(x/2+x/3-10,x)==[12]
 (b) [3] $\dfrac{3}{4}x - \dfrac{1}{2} = \dfrac{5}{8}x$
->> $8\left(\dfrac{3}{4}x\right) - 8\left(\dfrac{1}{2}\right) = 8\left(\dfrac{5}{8}x\right)$ || Multiply every term by the LCD of $4$, $2$ and $8$, which is $8$. || M1
+~plan The denominators are $4$, $2$ and $8$, and $8$ holds all of them, so multiply each term by $8$.
+>> $8\left(\dfrac{3}{4}x\right) - 8\left(\dfrac{1}{2}\right) = 8\left(\dfrac{5}{8}x\right)$ || Multiply every term by the LCD, $8$. || M1
+~rule Least common denominator | the denominators are $4$, $2$ and $8$
 >> $6x - 4 = 5x$ || Work out each product. || A1
 >> $x = 4$ || Subtract $5x$ from both sides and add $4$ to both sides. || A1
+~check Left side: $3 - \tfrac12 = 2.5$. Right side: $\tfrac58 \cdot 4 = 2.5$.
 = $x = 4$
 ?? solve(R(3,4)*x-R(1,2)-R(5,8)*x,x)==[4]
 @@frq On-level | Longer numerators
 Solve each equation.
 (a) [3] $\dfrac{2x - 1}{3} = \dfrac{x + 7}{4}$
+~plan Each side is a single fraction, so both denominators can be cleared in one move.
 # Method 1: Multiply by the LCD
->> $12\left(\dfrac{2x - 1}{3}\right) = 12\left(\dfrac{x + 7}{4}\right)$ || The LCD of $3$ and $4$ is $12$. || M1
+>> $12\left(\dfrac{2x - 1}{3}\right) = 12\left(\dfrac{x + 7}{4}\right)$ || Multiply both sides by the LCD of $3$ and $4$. || M1
+~rule Least common denominator | the denominators are $3$ and $4$
 >> $4(2x - 1) = 3(x + 7)$, so $8x - 4 = 3x + 21$ || Cancel, then expand both brackets. || A1
+~rule Distributive property | $4$ multiplies $2x - 1$, and $3$ multiplies $x + 7$
 >> $5x = 25$, so $x = 5$ || Subtract $3x$ and add $4$, then divide by $5$. || A1
 # Method 2: Cross multiply
->> $4(2x - 1) = 3(x + 7)$ || One fraction equals one fraction, so multiply each numerator by the other denominator. || M1
+>> $4(2x - 1) = 3(x + 7)$ || Multiply each numerator by the other denominator. || M1
+~rule Cross multiplication | $a = 2x - 1$, $b = 3$, $c = x + 7$, $d = 4$
 >> $8x - 4 = 3x + 21$ || Expand both brackets. || A1
+~rule Distributive property | $4$ multiplies $2x - 1$, and $3$ multiplies $x + 7$
 >> $5x = 25$, so $x = 5$ || Collect the $x$-terms on the left and the numbers on the right. || A1
+# Then
+~check Both fractions are worth $3$ when $x = 5$, since the tops become $9$ and $12$.
 !> Cross multiplying works only when each side is a single fraction.
 = $x = 5$
 ?? solve((2*x-1)/3-(x+7)/4,x)==[5]
 (b) [4] $\dfrac{x + 5}{2} - \dfrac{x - 1}{5} = 4$
+~plan Two fractions are subtracted, so clear them with one multiplier and protect each numerator with brackets.
 >> $10\left(\dfrac{x + 5}{2}\right) - 10\left(\dfrac{x - 1}{5}\right) = 10(4)$ || Multiply every term by the LCD, $10$. || M1
+~rule Least common denominator | the denominators are $2$ and $5$
 >> $5(x + 5) - 2(x - 1) = 40$ || Cancel. Keep both numerators in brackets. || A1
->> $5x + 25 - 2x + 2 = 40$ || Expand. $-2 \times (-1) = +2$. || M1
+>> $5x + 25 - 2x + 2 = 40$ || Expand. Here $-2 \times (-1) = +2$. || M1
+~rule Distributive property | $5$ multiplies $x + 5$, and $-2$ multiplies $x - 1$
 >> $3x = 13$, so $x = \dfrac{13}{3}$ || Combine to $3x + 27 = 40$, subtract $27$, then divide by $3$. || A1
+~check The two fractions are $\tfrac{14}{3}$ and $\tfrac23$, and $\tfrac{14}{3} - \tfrac23 = \tfrac{12}{3} = 4$.
 = $x = \dfrac{13}{3}$
 ?? solve((x+5)/2-(x-1)/5-4,x)==[R(13,3)]
 @@frq Advanced | A water tank
 A tank is $\tfrac23$ full. After $45$ liters are taken out, it is $\tfrac14$ full.
 (a) [2] Write an equation for the capacity of the tank, $C$ liters.
+~plan Describe the water twice with the capacity $C$: the amount before, and the amount after.
 >> $\tfrac23 C$ liters at the start and $\tfrac14 C$ liters at the end || Write both amounts in terms of the capacity. || M1
->> $\dfrac{2}{3}C - 45 = \dfrac{1}{4}C$ || The start amount, less $45$, equals the end amount. || A1
+>> $\dfrac{2}{3}C - 45 = \dfrac{1}{4}C$ || Take the $45$ liters from the start amount to get the end amount. || A1
+~check The drop, $\tfrac23 - \tfrac14 = \tfrac5{12}$ of the tank, should be the $45$ liters. The equation says $\tfrac5{12}C = 45$.
+~skip rule: this only turns words into an equation
 = $\dfrac{2}{3}C - 45 = \dfrac{1}{4}C$
 ?? R(2,3)*108-45==R(1,4)*108
 (b) [3] Find the capacity.
+~plan The equation has fractions of $C$, so clear them before collecting the $C$-terms.
 >> $12\left(\dfrac{2}{3}C\right) - 12(45) = 12\left(\dfrac{1}{4}C\right)$ || Multiply every term by the LCD, $12$. || M1
+~rule Least common denominator | the denominators are $3$ and $4$
 >> $8C - 540 = 3C$ || Work out each product. || A1
 >> $5C = 540$, so $C = 108$ liters || Subtract $3C$, add $540$, then divide by $5$. || A1
+~check Two thirds of $108$ is $72$. Take out $45$ and $27$ is left, which is a quarter of $108$.
 = $108$ liters
 ?? solve(R(2,3)*x-45-x/4,x)==[108]
 (c) [2] How many more liters are needed to fill the tank from $\tfrac14$ full?
+~plan "Fill the tank" means reach the capacity, so compare what is in it at one quarter with the full amount.
 # Method 1: Subtract
 >> $\tfrac14(108) = 27$ || Find how much water is in the tank. || M1
 >> $108 - 27 = 81$ liters || Subtract from the capacity. || A1
 # Method 2: Use the missing fraction
->> $1 - \tfrac14 = \tfrac34$ || Three quarters of the tank is empty. || M1
+>> $1 - \tfrac14 = \tfrac34$ || Find the fraction of the tank that is empty. || M1
 >> $\tfrac34(108) = 81$ liters || Find that fraction of the capacity. || A1
+# Then
+~check The $45$ L change was $\tfrac5{12}$ of the tank, so one twelfth is $9$ L. The empty part is $\tfrac9{12}$, which is $81$ L.
+~skip rule: taking a fraction of an amount is plain arithmetic
 = $81$ liters
 ?? R(3,4)*108==81
 
@@ -255,82 +362,121 @@ Solve a formula for one letter by treating the other letters like numbers.
 @@mcq Key idea
 Which formula is $P = 2l + 2w$ solved for $w$?
 * $w = \dfrac{P - 2l}{2}$ :: Subtract $2l$, then divide everything by $2$.
-- $w = P - 2l - 2$ :: The $2$ multiplies $w$, so divide by it instead of subtracting.
-- $w = \dfrac{P}{2} - 2l$ :: The $2l$ must be divided by $2$ as well.
-- $w = \dfrac{P + 2l}{2}$ :: The $2l$ is added on the right, so subtract it.
+- $w = P - 2l - 2$ :: The $2$ multiplies $w$, so divide by it instead of subtracting. ::: Took away the $2$ that multiplies $w$, when a factor is undone by dividing.
+- $w = \dfrac{P}{2} - 2l$ :: The $2l$ must be divided by $2$ as well. ::: Halved $P$ but forgot to halve $2l$ too.
+- $w = \dfrac{P + 2l}{2}$ :: The $2l$ is added on the right, so subtract it. ::: Moved $2l$ to the other side without changing its sign.
+~plan Treat $w$ as the only unknown. It is multiplied by $2$ and then $2l$ is added, so undo in reverse.
 >> $P - 2l = 2w$ || Subtract $2l$ from both sides.
 >> $\dfrac{P - 2l}{2} = w$ || Divide the whole left side by $2$.
+~rule Scaling an equation | both sides are divided by $2$
+~check A $5$ by $3$ rectangle has $P = 16$, and $\dfrac{16 - 10}{2} = 3$, the width.
+~skip rule: the formula is given and the steps only undo it
 !> $w = \dfrac{P}{2} - l$ is an equivalent answer.
 ?? solve(2*k+2*m-p,m)[0]==(p-2*k)/2
 @@mcq First step
 You want to solve $A = \dfrac{1}{2}bh$ for $h$. What is the best first step?
 * Multiply both sides by $2$ :: This clears the fraction and gives $2A = bh$.
-- Subtract $\dfrac{1}{2}$ from both sides :: The $\tfrac12$ multiplies $bh$. It is not added.
-- Subtract $b$ from both sides :: $b$ multiplies $h$, so divide by it later.
-- Divide both sides by $2$ :: This gives $\tfrac14 bh$ on the right, which is worse.
+- Subtract $\dfrac{1}{2}$ from both sides :: The $\tfrac12$ multiplies $bh$. It is not added. ::: Treated the factor $\tfrac12$ as an added term.
+- Subtract $b$ from both sides :: $b$ multiplies $h$, so divide by it later. ::: Removed $b$ by subtracting, but a factor is removed by dividing.
+- Divide both sides by $2$ :: This gives $\tfrac14 bh$ on the right, which is worse. ::: Halved again, when the $\tfrac12$ needed to be doubled away.
+~plan The fraction is the awkward part, so look for the move that makes it disappear in one go.
 >> $2A = bh$ || Multiply both sides by $2$ to clear the fraction.
+~rule Scaling an equation | both sides are multiplied by $2$
 >> $\dfrac{2A}{b} = h$ || Divide both sides by $b$.
 >> $h = \dfrac{2A}{b}$ || Write the new subject on the left.
+~check With $b = 6$ and $h = 4$ the area is $12$, and $\dfrac{2(12)}{6}$ gives back $4$.
 @@mcq Common mistake
 A student solves $y = mx + b$ for $x$ and writes $x = \dfrac{y}{m} - b$. What is wrong?
 * They divided only $y$ by $m$ :: The $b$ must be divided too: $x = \dfrac{y - b}{m}$.
-- They should have added $b$ :: Subtracting $b$ is the correct inverse.
-- They should have subtracted $m$ :: $m$ multiplies $x$, so dividing is right.
-- Nothing is wrong :: Try $m = 2$, $b = 4$, $y = 10$: then $x = 3$, but this formula gives $1$.
+- They should have added $b$ :: Subtracting $b$ is the correct inverse. ::: Changed the wrong operation: $b$ was added, so it is taken away.
+- They should have subtracted $m$ :: $m$ multiplies $x$, so dividing is right. ::: Tried to subtract a number that multiplies $x$.
+- Nothing is wrong :: Try $m = 2$, $b = 4$, $y = 10$: then $x = 3$, but this formula gives $1$. ::: Trusted the formula without testing it with numbers.
+~plan To free $x$, undo the added $b$ before the multiplication by $m$, and see which part the student divided.
 >> $y - b = mx$ || Subtract $b$ from both sides.
 >> $x = \dfrac{y - b}{m}$ || Divide the **whole** left side by $m$.
->> $\dfrac{10 - 4}{2} = 3$ and $2(3) + 4 = 10$ || Test with $m = 2$, $b = 4$ and $y = 10$.
+~rule Scaling an equation | both sides are divided by $m$
+~check With $m = 2$, $b = 4$ and $y = 10$: $\dfrac{10 - 4}{2} = 3$, and $2(3) + 4 = 10$.
 ?? (10-4)/2==3 and 10/2-4==1
 @@frq Basic | One or two steps
 (a) [1] Solve $d = rt$ for $r$.
+~plan The letter wanted, $r$, is only multiplied by $t$, so a single move frees it.
 >> $r = \dfrac{d}{t}$ || Divide both sides by $t$, because $t$ multiplies $r$. || A1
+~check Travel $120$ km in $3$ hours: the rate is $40$ km/h, and $40 \times 3 = 120$.
+~skip rule: one division undoes one multiplication
 = $r = \dfrac{d}{t}$
 ?? solve(p-m*k,m)==[p/k]
 (b) [2] Solve $4x + y = 9$ for $y$, then for $x$.
+~plan Each time, pick out the term that holds the wanted letter and move everything else away from it.
 >> $y = 9 - 4x$ || Subtract $4x$ from both sides. || A1
 >> $4x = 9 - y$, so $x = \dfrac{9 - y}{4}$ || Go back to the original equation. Subtract $y$, then divide by $4$. || A1
+~check The pair $x = 2$, $y = 1$ fits $4x + y = 9$: $9 - 4(2) = 1$ and $\dfrac{9 - 1}{4} = 2$.
+~skip rule: the steps only undo addition and multiplication
 = $y = 9 - 4x$ and $x = \dfrac{9 - y}{4}$
 ?? solve(4*x+y-9,x)==[(9-y)/4]
 (c) [2] Solve $v = u + at$ for $a$.
+~plan In $u + at$ the letter $a$ is multiplied first and then $u$ is added, so remove $u$ first.
 >> $v - u = at$ || Subtract $u$ from both sides. || M1
 >> $a = \dfrac{v - u}{t}$ || Divide both sides by $t$. || A1
+~check With $u = 2$, $a = 3$ and $t = 4$, $v$ is $14$, and $\dfrac{14 - 2}{4} = 3$.
+~skip rule: the steps only undo addition and multiplication
 = $a = \dfrac{v - u}{t}$
 ?? simplify(solve(n-m-k*p,k)[0]-(n-m)/p)==0
 @@frq On-level | Temperature
 The formula $C = \dfrac{5}{9}(F - 32)$ changes degrees Fahrenheit to degrees Celsius.
 (a) [3] Solve the formula for $F$.
+~plan The wanted letter $F$ is inside a bracket that is multiplied by a fraction. Undo from the outside in.
 >> $9C = 5(F - 32)$ || Multiply both sides by $9$. || M1
+~rule Scaling an equation | both sides are multiplied by $9$
 >> $\dfrac{9C}{5} = F - 32$ || Divide both sides by $5$. || M1
 >> $F = \dfrac{9}{5}C + 32$ || Add $32$ to both sides. || A1
+~check Water boils at $212^\circ$F, which is $100^\circ$C. The new equation gives $\tfrac95(100) + 32 = 212$.
+~skip rule: the formula is given and the steps only undo it
 = $F = \dfrac{9}{5}C + 32$
 ?? solve(R(5,9)*(x-32)-c,x)[0]==R(9,5)*c+32
 (b) [2] A day in Bangkok reaches $35^\circ$C. Find this temperature in degrees Fahrenheit.
->> $F = \dfrac{9}{5}(35) + 32$ || Substitute $C = 35$ into the new formula. || M1
+~plan The temperature given is in Celsius, so use the version from part (a) that starts with $C$.
+>> $F = \dfrac{9}{5}(35) + 32$ || Put $C = 35$ into the new formula. || M1
+~rule Celsius to Fahrenheit | $C = 35$
 >> $F = 63 + 32 = 95$, so $95^\circ$F || Multiply before you add. || A1
+~check Go back with the first formula: $\tfrac59(95 - 32) = \tfrac59(63) = 35$.
 = $95^\circ$F
 ?? R(9,5)*35+32==95
 (c) [2] At which temperature are the two readings the same number?
->> $x = \dfrac{9}{5}x + 32$ || Put the same letter in for both $F$ and $C$. || M1
+~plan "The same number" means $F$ and $C$ have one value, so one letter can stand for both.
+>> $x = \dfrac{9}{5}x + 32$ || Write $x$ for the shared reading, in place of both $F$ and $C$. || M1
+~rule Celsius to Fahrenheit | $F = x$ and $C = x$
 >> $-\dfrac{4}{5}x = 32$, so $x = -40$ || Subtract $\tfrac95 x$ from both sides, then multiply by $-\tfrac54$. || A1
+~check Change $-40^\circ$F to Celsius: $\tfrac59(-40 - 32) = \tfrac59(-72) = -40$.
 = $-40$ degrees
 ?? R(9,5)*(-40)+32==-40
 @@frq Advanced | The letter appears twice
 (a) [3] The surface area of a box with a square base is $S = 2x^2 + 4xh$. Solve for $h$.
+~plan Only one term contains $h$. Move the other term away, then divide by everything that multiplies $h$.
 >> $S - 2x^2 = 4xh$ || Subtract $2x^2$ from both sides, because it does not contain $h$. || M1
 >> $\dfrac{S - 2x^2}{4x} = h$ || Divide both sides by $4x$. || M1
+~rule Scaling an equation | both sides are divided by $4x$
 >> $h = \dfrac{S - 2x^2}{4x}$ || Write $h$ on the left. || A1
+~check A box with $x = 2$ and $h = 3$ has $S = 8 + 24 = 32$, and $\dfrac{32 - 8}{8} = 3$.
+~skip rule: the formula is given and the steps only undo it
 !> Do not cancel $x$ with only part of the top. $S$ does not contain $x$.
 = $h = \dfrac{S - 2x^2}{4x}$
 ?? simplify(solve(2*x**2+4*x*k-p,k)[0]-(p-2*x**2)/(4*x))==0
 (b) [3] The total cost of an item with tax is $T = p + pr$. Solve for $p$.
->> $T = p(1 + r)$ || $p$ is in both terms, so take it out as a common factor. || M1
+~plan The wanted letter is in two terms, so it must first be written once, as a common factor.
+>> $T = p(1 + r)$ || Take out $p$, which is in both terms. || M1
+~rule Distributive property | read backwards: $p + pr = p(1 + r)$
 >> $\dfrac{T}{1 + r} = p$ || Divide both sides by the whole bracket. || M1
+~rule Scaling an equation | both sides are divided by $1 + r$
 >> $p = \dfrac{T}{1 + r}$ || Write $p$ on the left. || A1
+~check With $p = 200$ and $r = 0.1$ the total is $220$, and $220 \div 1.1 = 200$.
 = $p = \dfrac{T}{1 + r}$
 ?? simplify(solve(p+p*m-n,p)[0]-n/(1+m))==0
 (c) [2] Use part (b) to find the price before a $7\%$ tax, if the total is $856$ baht.
->> $p = \dfrac{856}{1 + 0.07} = \dfrac{856}{1.07}$ || Write $7\%$ as $0.07$ and substitute. || M1
+~plan The total is given and the price before tax is wanted, which is the letter just solved for.
+>> $p = \dfrac{856}{1 + 0.07} = \dfrac{856}{1.07}$ || Write $7\%$ as a decimal and put the values in. || M1
+~rule Percent as a decimal | $7\% = 0.07$
 >> $p = 800$ baht || Divide $856$ by $1.07$. || A1
+~check The tax on $800$ baht is $7 \times 8 = 56$ baht, and $800 + 56 = 856$.
 !> Taking $7\%$ off $856$ gives $796.08$, which is wrong. The tax was $7\%$ of the smaller price.
 = $800$ baht
 ?? abs(856/1.07-800)<1e-9
@@ -340,74 +486,109 @@ Solve proportions, and change units by multiplying by fractions that are equal t
 @@mcq Key idea
 Why does multiplying by $\dfrac{60 \text{ min}}{1 \text{ h}}$ not change the size of a measurement?
 * The top and bottom are equal, so the fraction equals $1$ :: Multiplying by $1$ changes the units but not the amount.
-- The hours always cancel :: Units cancel only if hours are in the other fraction, and that is not the reason.
-- $60$ is a large number :: The size of the number does not matter.
-- It changes the size, but only a little :: $60$ minutes and $1$ hour are exactly the same time.
->> $60 \text{ min} = 1 \text{ h}$ || The top and the bottom are the same length of time.
->> $\dfrac{60 \text{ min}}{1 \text{ h}} = 1$ || A quantity divided by an equal quantity is $1$.
+- The hours always cancel :: Units cancel only if hours are in the other fraction, and that is not the reason. ::: Looked at which units cancel, which chooses the fraction but does not explain its size.
+- $60$ is a large number :: The size of the number does not matter. ::: Judged by the number $60$ alone and ignored the units.
+- It changes the size, but only a little :: $60$ minutes and $1$ hour are exactly the same time. ::: Thought that a new number of units means a new amount of time.
+~plan Compare the top of the fraction with its bottom: are they really different amounts?
+>> $60 \text{ min} = 1 \text{ h}$ || Compare the two times: they are the same length.
+>> $\dfrac{60 \text{ min}}{1 \text{ h}} = 1$ || Divide equal amounts, which gives $1$.
+~rule Conversion factor | $60$ minutes over $1$ hour
+~check Try it on $2$ h: $2 \text{ h} \times \dfrac{60 \text{ min}}{1 \text{ h}} = 120$ min, which is the same stretch of time.
 @@mcq First step
 You want to change $5$ kilometers to miles, and $1$ mile is $1.61$ km. Which product is set up correctly?
 * $5 \text{ km} \times \dfrac{1 \text{ mi}}{1.61 \text{ km}}$ :: Kilometers cancel and miles stay on top.
-- $5 \text{ km} \times \dfrac{1.61 \text{ km}}{1 \text{ mi}}$ :: The kilometers do not cancel here.
-- $5 \text{ km} \times \dfrac{1.61 \text{ mi}}{1 \text{ km}}$ :: This says that $1$ km is $1.61$ miles, which is backward.
-- $5 \text{ km} + 1.61 \text{ mi}$ :: Conversions multiply. They do not add.
->> Put km on the bottom || The unit you want to remove must be on the bottom so that it cancels.
->> $5 \times \dfrac{1}{1.61} = 3.11 \; (3.1055\ldots)$ miles || Divide by $1.61$. A mile is longer than a kilometer, so the number should get smaller.
+- $5 \text{ km} \times \dfrac{1.61 \text{ km}}{1 \text{ mi}}$ :: The kilometers do not cancel here. ::: Put the unit to be removed on top, so kilometers would not cancel.
+- $5 \text{ km} \times \dfrac{1.61 \text{ mi}}{1 \text{ km}}$ :: This says that $1$ km is $1.61$ miles, which is backward. ::: Swapped which unit goes with $1.61$.
+- $5 \text{ km} + 1.61 \text{ mi}$ :: Conversions multiply. They do not add. ::: Added two different units, but a change of unit is a multiplication.
+~plan Kilometers must disappear, so choose the fraction that has kilometers on the bottom.
+>> Put km on the bottom || Place the unit you want to remove underneath, so that it cancels.
+>> $5 \times \dfrac{1}{1.61} = 3.11 \; (3.1055\ldots)$ miles || Divide by $1.61$.
+~rule Conversion factor | $1$ mile over $1.61$ km
+~check A mile is longer than a kilometer, so there should be fewer miles than $5$. Going back, $3.11 \times 1.61 \approx 5.0$ km.
 ?? near(5/1.61,3.11)
 @@mcq Common mistake
 $3$ notebooks cost $84$ baht. A student finds the cost, $x$, of $7$ notebooks with $\dfrac{3}{84} = \dfrac{x}{7}$. What is wrong?
 * The notebooks and baht are in different positions on the two sides :: Both fractions must be in the same order.
-- The student should have added :: The cost grows in proportion, so ratios are right.
-- $3$ and $84$ have a common factor :: Simplifying is allowed, but it is not the problem.
-- Nothing is wrong :: This gives $x = 0.25$ baht for $7$ notebooks, which makes no sense.
+- The student should have added :: The cost grows in proportion, so ratios are right. ::: Thought that costs grow by adding, but they grow by the same factor.
+- $3$ and $84$ have a common factor :: Simplifying is allowed, but it is not the problem. ::: Thought the first fraction had to be simplified before anything else.
+- Nothing is wrong :: This gives $x = 0.25$ baht for $7$ notebooks, which makes no sense. ::: Accepted a price of $0.25$ baht without asking whether it is sensible.
+~plan Write the unit beside every number, and see whether the two fractions are built the same way round.
 >> $\dfrac{3 \text{ notebooks}}{84 \text{ baht}} = \dfrac{7 \text{ notebooks}}{x \text{ baht}}$ || Keep notebooks on top and baht on the bottom on both sides.
 >> $3x = 84 \times 7 = 588$ || Cross multiply.
+~rule Cross multiplication | $a = 3$, $b = 84$, $c = 7$, $d = x$
 >> $x = 196$ baht || Divide both sides by $3$.
+~check One notebook costs $84 \div 3 = 28$ baht, so seven cost $7 \times 28 = 196$ baht.
 ?? R(84,3)*7==196
 @@frq Basic | Solve the proportion
 (a) [2] Solve $\dfrac{x}{15} = \dfrac{8}{6}$.
+~plan One fraction equals another with the unknown on top, so the denominators are easy to remove.
 # Method 1: Cross multiply
 >> $6x = 15 \times 8 = 120$ || Multiply each numerator by the other denominator. || M1
+~rule Cross multiplication | $a = x$, $b = 15$, $c = 8$, $d = 6$
 >> $x = 20$ || Divide both sides by $6$. || A1
 # Method 2: Multiply by the denominator
 >> $x = 15 \times \dfrac{8}{6}$ || Multiply both sides by $15$. || M1
+~rule Scaling an equation | both sides are multiplied by $15$
 >> $x = \dfrac{120}{6} = 20$ || Work out the product, then divide. || A1
+# Then
+~check Both fractions reduce to $\tfrac43$: $\tfrac{20}{15} = \tfrac43$ and $\tfrac86 = \tfrac43$.
 = $x = 20$
 ?? R(20,15)==R(8,6)
 (b) [3] Solve $\dfrac{5}{x + 2} = \dfrac{3}{x - 4}$.
+~plan The unknown is in both denominators. One fraction equals one fraction, so cross multiplying clears both.
 >> $5(x - 4) = 3(x + 2)$ || Cross multiply. Put brackets around each denominator. || M1
+~rule Cross multiplication | $a = 5$, $b = x + 2$, $c = 3$, $d = x - 4$
 >> $5x - 20 = 3x + 6$ || Expand both brackets. || A1
+~rule Distributive property | $5$ multiplies $x - 4$, and $3$ multiplies $x + 2$
 >> $2x = 26$, so $x = 13$ || Subtract $3x$ and add $20$, then divide by $2$. || A1
+~check At $x = 13$ the two sides are $\tfrac5{15}$ and $\tfrac39$, and both equal $\tfrac13$.
 = $x = 13$
 ?? R(5,15)==R(3,9)
 @@frq On-level | Conversions with working
 Show the units in your working.
 (a) [2] A recipe needs $12$ ounces of rice. Change this to grams, using $1$ ounce $= 28.35$ g.
+~plan Ounces must be replaced by grams, so multiply by a fraction that has ounces underneath.
 >> $12 \text{ oz} \times \dfrac{28.35 \text{ g}}{1 \text{ oz}}$ || Put ounces on the bottom so that they cancel. || M1
+~rule Conversion factor | $28.35$ g over $1$ oz
 >> $= 340.2$ g || Multiply $12 \times 28.35$. || A1
+~check An ounce is a bit less than $30$ g, so the answer should be a bit less than $12 \times 30 = 360$ g.
 = $340.2$ g
 ?? abs(12*28.35-340.2)<1e-9
 (b) [3] A room is $18$ feet long. Change this to meters, using $1$ inch $= 2.54$ cm and $1$ foot $= 12$ inches.
->> $18 \text{ ft} \times \dfrac{12 \text{ in}}{1 \text{ ft}} \times \dfrac{2.54 \text{ cm}}{1 \text{ in}} \times \dfrac{1 \text{ m}}{100 \text{ cm}}$ || Make a chain: feet to inches, inches to centimeters, centimeters to meters. || M2
->> $= \dfrac{18 \times 12 \times 2.54}{100} = 5.49 \; (5.4864)$ m || All the units cancel except meters. || A1
+~plan No direct feet-to-meters number is given, so build a chain: each fraction trades one unit for the next.
+>> $18 \text{ ft} \times \dfrac{12 \text{ in}}{1 \text{ ft}} \times \dfrac{2.54 \text{ cm}}{1 \text{ in}} \times \dfrac{1 \text{ m}}{100 \text{ cm}}$ || Change feet to inches, then to centimeters, then to meters. || M2
+~rule Conversion factor | three fractions, each worth $1$
+>> $= \dfrac{18 \times 12 \times 2.54}{100} = 5.49 \; (5.4864)$ m || Cancel the units, leaving meters, and work out the number. || A1
+~check A foot is about $0.3$ m, so $18$ feet should be about $5.4$ m.
 = $5.49$ m
 ?? near(18*12*2.54/100,5.49)
 @@frq Advanced | Two units at once
 A sky train moves at $72$ km/h.
 (a) [3] Change this speed to meters per second.
->> $\dfrac{72 \text{ km}}{1 \text{ h}} \times \dfrac{1000 \text{ m}}{1 \text{ km}} \times \dfrac{1 \text{ h}}{3600 \text{ s}}$ || Change the length and the time. Hours must be on top in the last fraction so that they cancel. || M2
+~plan A speed has two units, one of length and one of time, so each needs its own fraction.
+>> $\dfrac{72 \text{ km}}{1 \text{ h}} \times \dfrac{1000 \text{ m}}{1 \text{ km}} \times \dfrac{1 \text{ h}}{3600 \text{ s}}$ || Change the length and the time. Put hours on top in the last fraction so they cancel. || M2
+~rule Conversion factor | $1000$ m over $1$ km, and $1$ h over $3600$ s
 >> $= \dfrac{72 \times 1000}{3600} = 20$ m/s || Multiply across the top, then divide by $3600$. || A1
+~check At $20$ m each second, one hour gives $20 \times 3600 = 72\,000$ m, which is $72$ km.
 = $20$ m/s
 ?? 72*1000/3600==20
 (b) [2] How long does the train take to travel $850$ m at this speed?
->> $t = \dfrac{d}{v} = \dfrac{850}{20}$ || Time is distance divided by speed. Both must use meters and seconds. || M1
->> $t = 42.5$ s || Divide $850$ by $20$. || A1
+~plan The distance is in meters and the speed from part (a) is in meters per second, so the units already match.
+>> Time $= \dfrac{850}{20}$ || Divide the distance by the speed. || M1
+~rule Speed | distance $= 850$ m and speed $= 20$ m/s
+~why Speed is distance divided by time, so time is distance divided by speed: it counts how many lots of $20$ m fit into $850$ m.
+>> Time $= 42.5$ s || Divide $850$ by $20$. || A1
+~check In $42.5$ seconds at $20$ m each second the train covers $850$ m.
 = $42.5$ s
 ?? 850/20==42.5
 (c) [3] On a map, $2$ cm stands for $5$ km. Two stations are $6.4$ cm apart on the map. How many minutes does the train take to go between them without stopping?
+~plan The map gives a ratio. Turn the map distance into a real one first, then use the speed to get a time.
 >> $\dfrac{2 \text{ cm}}{5 \text{ km}} = \dfrac{6.4 \text{ cm}}{x \text{ km}}$ || Set up a proportion with the units in the same order. || M1
 >> $2x = 32$, so $x = 16$ km || Cross multiply, then divide by $2$. || A1
+~rule Cross multiplication | $a = 2$, $b = 5$, $c = 6.4$, $d = x$
 >> $\dfrac{16 \text{ km}}{72 \text{ km/h}} \times 60 = 13.3 \; (13.333\ldots)$ minutes || Divide by the speed to get hours, then multiply by $60$. || A1
+~rule Speed | distance $= 16$ km and speed $= 72$ km/h
+~check The train covers $72 \div 60 = 1.2$ km each minute, and $16 \div 1.2 = 13.3$.
 = $13.3$ minutes
 ?? near(16/72*60,13.3)
 
@@ -416,86 +597,122 @@ Choose a variable, write an equation, solve it, and answer the question in conte
 @@mcq First step
 Three consecutive odd numbers add to $111$. If the smallest is $n$, which equation is correct?
 * $n + (n + 2) + (n + 4) = 111$ :: Odd numbers go up by $2$ each time.
-- $n + (n + 1) + (n + 2) = 111$ :: These are consecutive integers, so one or two of them are even.
-- $n + (n + 1) + (n + 3) = 111$ :: $n + 1$ is even when $n$ is odd.
-- $3n = 111$ :: The three numbers are not equal.
->> $n$, $n + 2$ and $n + 4$ || The next odd number is always $2$ more.
+- $n + (n + 1) + (n + 2) = 111$ :: These are consecutive integers, so one or two of them are even. ::: Stepped up by $1$, which reaches the even numbers in between.
+- $n + (n + 1) + (n + 3) = 111$ :: $n + 1$ is even when $n$ is odd. ::: Mixed a step of $1$ with a step of $2$, so the middle number is even.
+- $3n = 111$ :: The three numbers are not equal. ::: Counted the same number three times.
+~plan Think about how far apart neighboring odd numbers are, then add the three of them.
+>> $n$, $n + 2$ and $n + 4$ || Write each next odd number as $2$ more.
+~rule Consecutive numbers | the numbers are odd
 >> $n + (n + 2) + (n + 4) = 111$ || Add them and set the total equal to $111$.
->> $3n + 6 = 111$, so $n = 35$ || The numbers are $35$, $37$ and $39$.
+>> $3n + 6 = 111$, so $n = 35$ || Subtract $6$, then divide by $3$.
+~check The numbers are $35$, $37$ and $39$: all odd, and their sum is $111$.
 ?? 35+37+39==111
 @@mcq Key idea
 Ann has $x$ stickers. Ben has $12$ fewer than Ann. Together they have $50$. Which equation is correct?
 * $x + (x - 12) = 50$ :: Ann has $x$ and Ben has $x - 12$.
-- $x + (12 - x) = 50$ :: This says Ben has $12 - x$, which is negative when $x$ is large.
-- $x - 12 = 50$ :: This gives only Ben's stickers.
-- $x + 12x = 50$ :: "$12$ fewer" is a subtraction, not a multiplication.
->> Ann: $x$. Ben: $x - 12$ || "Fewer than Ann" means start with Ann's number and subtract.
->> $x + (x - 12) = 50$ || "Together" means add.
->> $2x = 62$, so $x = 31$ || Ann has $31$ and Ben has $19$. Check: $31 + 19 = 50$.
+- $x + (12 - x) = 50$ :: This says Ben has $12 - x$, which is negative when $x$ is large. ::: Took Ann's number away from $12$ instead of $12$ away from Ann's.
+- $x - 12 = 50$ :: This gives only Ben's stickers. ::: Left Ann's own stickers out of the total.
+- $x + 12x = 50$ :: "$12$ fewer" is a subtraction, not a multiplication. ::: Read "fewer" as a multiplication.
+~plan Write each person's number using $x$ first. "Together" then tells you how to join them.
+>> Ann: $x$. Ben: $x - 12$ || Start from Ann's number and subtract $12$ for Ben.
+>> $x + (x - 12) = 50$ || Add the two amounts to get the total.
+>> $2x = 62$, so $x = 31$ || Add $12$, then divide by $2$.
+~check Ann has $31$ and Ben has $19$: the difference is $12$ and the total is $50$.
+~skip rule: this only turns words into an equation
 ?? 31+19==50
 @@mcq Conclusion
 A student solves a problem about the number of buses needed for a trip and gets $x = 4.3$. What should they write?
 * $5$ buses :: $4$ buses are not enough, so one more is needed.
-- $4.3$ buses :: The number of buses must be whole.
-- $4$ buses :: Some students would have no seat.
-- There is no solution :: The equation is fine. The answer only needs to fit the situation.
->> $4 < 4.3$ || Four buses do not have enough seats.
+- $4.3$ buses :: The number of buses must be whole. ::: Copied the number from the equation, but part of a bus cannot be booked.
+- $4$ buses :: Some students would have no seat. ::: Rounded to the nearest whole number without asking who is left behind.
+- There is no solution :: The equation is fine. The answer only needs to fit the situation. ::: Thought that a decimal result means the problem has no answer.
+~plan The equation is solved. What is left is to make the number fit the real thing being counted.
+>> $4 < 4.3$ || Compare: four buses do not have enough seats.
 >> $5$ buses || Round **up**, because every student needs a seat.
+~check Say a bus seats $10$ and there are $43$ students: four buses seat only $40$, and five seat $50$.
+~skip rule: this is reading a number in its situation
 @@frq Basic | Numbers and lengths
 (a) [3] Four times a number, less $9$, is the same as the number plus $18$. Find the number.
+~plan One number is unknown. Name it, then translate the two sides of "is the same as".
 >> $4n - 9 = n + 18$ || Let $n$ be the number and translate each side. || M1
 >> $3n = 27$ || Subtract $n$ from both sides and add $9$ to both sides. || M1
 >> $n = 9$ || Divide both sides by $3$. || A1
+~check Four times $9$, less $9$, is $27$. The number plus $18$ is also $27$.
+~skip rule: the steps only translate and undo
 = $9$
 ?? 4*9-9==9+18
 (b) [3] A rectangle is $5$ m longer than it is wide. Its perimeter is $46$ m. Find its width and length.
 
 [[geo auto 220 120 | poly 0,0 9,0 9,5 0,5 | side 9,0 0,0 w + 5 | side 9,5 9,0 w]]
->> $2w + 2(w + 5) = 46$ || Let $w$ be the width. The length is $w + 5$, and $P = 2w + 2l$. || M1
+~plan The perimeter goes round all four sides, and both lengths can be written with the width.
+>> $2w + 2(w + 5) = 46$ || Let $w$ be the width. The length is $w + 5$. || M1
+~rule Perimeter of a rectangle | the length is $w + 5$ and the width is $w$
 >> $4w + 10 = 46$, so $w = 9$ || Expand and combine, then subtract $10$ and divide by $4$. || A1
->> Width $9$ m and length $14$ m || Add $5$ to get the length. Check: $2(9) + 2(14) = 46$. || A1
+~rule Distributive property | $2$ multiplies $w + 5$
+>> Width $9$ m and length $14$ m || Add $5$ to get the length. || A1
+~check Going round: $9 + 14 + 9 + 14 = 46$, and $14$ is $5$ more than $9$.
 = $9$ m by $14$ m
 ?? 2*9+2*14==46
 @@frq On-level | Phone plans
 Plan A costs $250$ baht a month plus $1.50$ baht for each minute. Plan B costs $400$ baht a month plus $0.90$ baht for each minute.
 (a) [2] Write an expression for the monthly cost of each plan for $m$ minutes.
+~plan Each plan is a fixed charge plus a charge that grows with the minutes. Add the two pieces.
 >> Plan A: $250 + 1.5m$ || Add the fixed cost to the cost of $m$ minutes. || A1
 >> Plan B: $400 + 0.9m$ || Do the same with the other two numbers. || A1
+~check At $100$ minutes, plan A costs $250 + 150 = 400$ baht and plan B costs $400 + 90 = 490$ baht.
+~skip rule: this only turns words into expressions
 = $A = 250 + 1.5m$ and $B = 400 + 0.9m$
 ?? 250+1.5*250==400+0.9*250
 (b) [3] For how many minutes do the plans cost the same?
+~plan "Cost the same" means the two expressions from part (a) are equal for the same number of minutes.
 # Method 1: Algebra
 >> $250 + 1.5m = 400 + 0.9m$ || Set the two costs equal. || M1
 >> $0.6m = 150$ || Subtract $0.9m$ and $250$ from both sides. || M1
+~rule Like terms | $1.5m - 0.9m = 0.6m$
 >> $m = \dfrac{150}{0.6} = 250$ || Divide both sides by $0.6$. || A1
 # Method 2: Graphing calculator
 >> $y_1 = 250 + 1.5x$ and $y_2 = 400 + 0.9x$ || Graph both costs. Use a window such as $0 \le x \le 500$ and $0 \le y \le 1000$. || M1
 >> $(250, 625)$ || Use G-Solv, then INTSECT. || M1
->> $m = 250$ || The $x$-coordinate is the number of minutes. || A1
+~rule Intersections | $f(x) = 250 + 1.5x$ and $g(x) = 400 + 0.9x$
+>> $m = 250$ || Read the $x$-coordinate, which is the number of minutes. || A1
 >> [[plot 0 500 0 1100 | fn 1.5x+250 | fd 0.9x+400 | pt 250,625 nw (250, 625) | xl minutes m | yl cost (baht)]] || Plan A is the solid line and Plan B is the dashed line.
+# Then
+~check At $250$ minutes, plan A costs $250 + 375 = 625$ baht and plan B costs $400 + 225 = 625$ baht.
 = $250$ minutes
 ?? solve(250+R(3,2)*x-400-R(9,10)*x,x)==[250]
 (c) [1] Which plan is cheaper for $400$ minutes?
->> $A = 250 + 1.5(400) = 850$ and $B = 400 + 0.9(400) = 760$, so Plan B || Work out both costs and compare them. || A1
+~plan Put the same number of minutes into both plans and see which total is smaller.
+>> Plan A: $250 + 1.5(400) = 850$. Plan B: $400 + 0.9(400) = 760$. So plan B || Work out both costs and compare them. || A1
+~check The plans tie at $250$ minutes. After that the cheaper price per minute, plan B's, must win.
+~skip rule: this is substitution into the two expressions
 = Plan B
 ?? 250+1.5*400>400+0.9*400
 @@frq Advanced | Savings
 Nina has saved twice as much as Ploy. Then Nina spends $600$ baht and Ploy saves $500$ baht more. Nina now has $300$ baht more than Ploy.
 (a) [2] Let Ploy have $p$ baht at the start. Write expressions for the amounts they have now.
->> Nina: $2p - 600$ || Nina starts with $2p$ and spends $600$. || A1
->> Ploy: $p + 500$ || Ploy adds $500$ to $p$. || A1
+~plan Describe each person in two moments: what they started with, then what spending or saving does.
+>> Nina: $2p - 600$ || Start from $2p$ for Nina and subtract what is spent. || A1
+>> Ploy: $p + 500$ || Start from $p$ for Ploy and add what is saved. || A1
+~check Try $p = 1000$: Nina goes from $2000$ to $1400$, and Ploy from $1000$ to $1500$. The expressions agree.
+~skip rule: this only turns words into expressions
 = Nina $2p - 600$, Ploy $p + 500$
 ?? 2*1400-600==2200 and 1400+500==1900
 (b) [3] Find how much each had at the start.
->> $2p - 600 = (p + 500) + 300$ || Nina's amount is $300$ more than Ploy's. || M1
+~plan The new amounts differ by $300$ with Nina ahead, so Nina's equals Ploy's plus $300$.
+>> $2p - 600 = (p + 500) + 300$ || Write Nina's amount as $300$ more than Ploy's. || M1
 >> $p = 1400$ || Combine $500 + 300 = 800$, subtract $p$ and add $600$. || A1
->> Ploy $1400$ baht and Nina $2800$ baht || Double Ploy's amount. Check: $2200$ and $1900$ differ by $300$. || A1
+>> Ploy $1400$ baht and Nina $2800$ baht || Double Ploy's amount to get Nina's. || A1
+~check Afterwards Nina has $2800 - 600 = 2200$ and Ploy has $1900$. The difference is $300$.
+~skip rule: this only turns words into an equation
 = Ploy $1400$ baht, Nina $2800$ baht
 ?? solve(2*x-600-(x+500)-300,x)==[1400]
 (c) [3] A month later they have $4300$ baht in total. Nina has $100$ baht more than half of Ploy's amount. How much does each have?
+~plan This is a new moment with new amounts, so use a new letter for Ploy and write Nina's amount from it.
 >> $q + \left(\dfrac{q}{2} + 100\right) = 4300$ || Let Ploy have $q$ baht. Nina has $\tfrac{q}{2} + 100$. || M1
 >> $\dfrac{3q}{2} = 4200$, so $q = 2800$ || Subtract $100$, then multiply by $\tfrac23$. || A1
->> Ploy $2800$ baht and Nina $1500$ baht || $\tfrac{2800}{2} + 100 = 1500$, and $2800 + 1500 = 4300$. || A1
+~rule Scaling an equation | both sides are multiplied by $\tfrac23$
+>> Ploy $2800$ baht and Nina $1500$ baht || Put $2800$ into Nina's expression. || A1
+~check Half of $2800$ is $1400$, and $100$ more is $1500$. Together $2800 + 1500 = 4300$.
 = Ploy $2800$ baht, Nina $1500$ baht
 ?? 2800+2800/2+100==4300
 
@@ -504,81 +721,120 @@ Move between words, inequality symbols, number lines and interval notation.
 @@mcq Definition
 Which inequality means "$x$ is at most $7$"?
 * $x \le 7$ :: The greatest value allowed is $7$, and $7$ itself is included.
-- $x \ge 7$ :: This means at least $7$.
-- $x < 7$ :: "At most $7$" includes $7$.
-- $x > 7$ :: This means more than $7$.
+- $x \ge 7$ :: This means at least $7$. ::: Read "at most" as "at least", which points the other way.
+- $x < 7$ :: "At most $7$" includes $7$. ::: Left out $7$, the largest value that "at most" still allows.
+- $x > 7$ :: This means more than $7$. ::: Chose the values that "at most $7$" rules out.
+~plan Ask two things: may $x$ equal $7$, and are the other allowed values below it or above it?
 >> [[nl 2 10 1 | (-oo,7]]] || The closed circle shows that 7 is included.
 >> "At most $7$" allows $7$, $6$, $5, \ldots$ || Test some values: $7$ is allowed, $8$ is not.
->> $x \le 7$ || Less than or equal to.
+>> $x \le 7$ || Choose the symbol for less than or equal to.
+~rule Words for inequalities | "at most" with the boundary $7$
+~check The statement $7 \le 7$ is true and $8 \le 7$ is false, as the words require.
 !> "At least" is $\ge$. "No more than" is $\le$.
 @@mcq Key idea
 Which interval matches this graph?
 
 [[nl -6 6 | [-4,2)]]
 * $[-4, 2)$ :: The closed circle at $-4$ includes it. The open circle at $2$ does not.
-- $(-4, 2]$ :: The bracket and parenthesis are the wrong way around.
-- $[-4, 2]$ :: The open circle means that $2$ is not included.
-- $(2, -4]$ :: The smaller number is always written first.
->> Closed circle at $-4$: use $[$ || A square bracket means the end is included.
->> Open circle at $2$: use $)$ || A parenthesis means the end is not included.
+- $(-4, 2]$ :: The bracket and parenthesis are the wrong way around. ::: Put the round and square brackets at the opposite ends from the circles.
+- $[-4, 2]$ :: The open circle means that $2$ is not included. ::: Included $2$, although its circle is open.
+- $(2, -4]$ :: The smaller number is always written first. ::: Wrote the ends from right to left.
+~plan Look at the two circles: a filled one keeps its number and an empty one leaves it out.
+>> Closed circle at $-4$: use $[$ || Read the left end first.
+~rule Circles on a number line | the closed circle includes $-4$
+>> Open circle at $2$: use $)$ || Read the right end.
 >> $[-4, 2)$, or $-4 \le x < 2$ || Write the smaller end first.
+~rule Interval notation | from $-4$ included to $2$ left out
+~check The graph shades $-4$ and $0$ but not $2$, and $-4 \le x < 2$ says the same.
 @@mcq Common mistake
 A student writes $x \ge 3$ as $[3, \infty]$. What should be changed?
 * The bracket next to $\infty$ should be a parenthesis :: Infinity is not a number, so it can never be included.
-- The $3$ should have a parenthesis :: $x = 3$ is allowed, so $[$ is right.
-- It should be $[\infty, 3]$ :: The smaller end goes first.
-- It should be $(-\infty, 3]$ :: This is $x \le 3$.
+- The $3$ should have a parenthesis :: $x = 3$ is allowed, so $[$ is right. ::: Changed the correct end: $3$ satisfies $x \ge 3$, so its square bracket stays.
+- It should be $[\infty, 3]$ :: The smaller end goes first. ::: Put the larger end first.
+- It should be $(-\infty, 3]$ :: This is $x \le 3$. ::: Shaded the other direction, which is $x \le 3$.
+~plan Check each end of the interval in turn: is there a real number there that can be included?
 >> [[nl 0 8 1 | [3,oo)]] || The graph goes on forever, so there is no last number to include.
->> $x \ge 3$ starts at $3$ and includes it: $[3$ || A closed end uses a square bracket.
->> $[3, \infty)$ || The values go on without end, so $\infty$ always has a parenthesis.
+>> $x \ge 3$ starts at $3$ and includes it: $[3$ || Give the closed end a square bracket.
+>> $[3, \infty)$ || Put a parenthesis beside $\infty$, since the values never end.
+~rule Interval notation | the end $3$ is included and the other end is $\infty$
+~check No largest number exists: $1000$ and $1\,000\,001$ are both in the set.
 @@frq Basic | Three ways to write it
 (a) [2] Write an inequality for each sentence: "a number $n$ is less than $-2$" and "a number $n$ is no less than $10$".
->> $n < -2$ || "Less than" does not include $-2$. || A1
->> $n \ge 10$ || "No less than $10$" means $10$ or more. || A1
+~plan For each sentence, decide whether the boundary number itself fits the words.
+>> $n < -2$ || Leave out $-2$, since a number is not less than itself. || A1
+>> $n \ge 10$ || Read "no less than $10$" as $10$ or more. || A1
+~rule Words for inequalities | "less than $-2$" and "no less than $10$"
 >> [[nl -6 1 1 | (-oo,-2)]]
+~check Test the boundaries: $-2 < -2$ is false, and $10 \ge 10$ is true.
 = $n < -2$ and $n \ge 10$
 ?? True
 (b) [2] Graph $x \le 1$ on a number line and write it in interval notation.
+~plan The symbol $\le$ answers both questions: whether $1$ belongs, and which way to shade.
 >> [[nl -5 5 | (-oo,1]]] || Draw a closed circle at $1$, because $1$ is included. Shade to the left. || A1
->> $(-\infty, 1]$ || There is no lower end, so start at $-\infty$. || A1
+~rule Circles on a number line | $\le$ means a closed circle at $1$
+>> $(-\infty, 1]$ || Start at $-\infty$, since there is no lower end, and stop at $1$. || A1
+~rule Interval notation | no lower end, and $1$ included
+~check The number $0$ is shaded and $0 \le 1$ is true. The number $2$ is not shaded and $2 \le 1$ is false.
 = $(-\infty, 1]$
 ?? solveset(x<=1,x,S.Reals)==Interval(-oo,1)
 @@frq On-level | Read the graph
 (a) [2] Write an inequality and an interval for this graph.
 
 [[nl -6 6 | (-3,oo)]]
->> $x > -3$ || The circle at $-3$ is open, and the shading goes right. || A1
+~plan Read the circle to decide whether $-3$ counts, and the shading to decide the direction.
+>> $x > -3$ || Read an open circle with shading to the right. || A1
+~rule Circles on a number line | an open circle at $-3$
 >> $(-3, \infty)$ || Use a parenthesis at both ends. || A1
+~rule Interval notation | from $-3$, left out, with no upper end
+~check The point $0$ is shaded, and $0 > -3$ is true. The point $-5$ is not shaded, and $-5 > -3$ is false.
 = $x > -3$, or $(-3, \infty)$
 ?? solveset(x>-3,x,S.Reals)==Interval.open(-3,oo)
 (b) [2] A lift can carry at most $630$ kg. The people in it have a total mass of $m$ kg. Write an inequality for $m$ that also makes sense in this situation.
->> $m \le 630$ || "At most" includes $630$. || M1
->> $0 \le m \le 630$ || A mass cannot be negative. || A1
+~plan "At most" gives the top limit. Then think about which values a mass can have at all.
+>> $m \le 630$ || Include $630$, because the lift can carry exactly that much. || M1
+~rule Words for inequalities | "at most $630$"
+>> $0 \le m \le 630$ || Add the lower limit, since a mass cannot be negative. || A1
 >> [[nl 0 700 100 | [0,630]]]
+~check A load of $630$ kg is allowed, $631$ kg is not, and $-5$ kg makes no sense.
 = $0 \le m \le 630$
 ?? True
 (c) [2] Explain in words what $-5 \le T < 4$ says about a temperature of $T$ degrees.
->> $T$ is at least $-5$ || The symbol $\le$ includes $-5$. || A1
->> $T$ is less than $4$ || The symbol $<$ does not include $4$. || A1
+~plan Split the chain into its two comparisons and say each one in words.
+>> $T$ is at least $-5$ || Read $-5 \le T$: the value $-5$ is included. || A1
+~rule Words for inequalities | $\le$ on the left
+>> $T$ is less than $4$ || Read $T < 4$: the value $4$ is left out. || A1
+~rule Words for inequalities | $<$ on the right
 >> [[nl -7 6 1 | [-5,4)]]
+~check A temperature of $-5$ degrees fits both statements, and $4$ degrees fits only the first.
 = The temperature is at least $-5$ degrees and less than $4$ degrees.
 ?? True
 @@frq Advanced | Integers in an interval
 (a) [2] List the integers in $(-3, 2]$.
+~plan Write the interval as an inequality first, so that it is clear which ends belong.
 >> $-3 < x \le 2$ || Change the interval to an inequality. || M1
->> $-2, -1, 0, 1, 2$ || $-3$ is not included, but $2$ is. || A1
+~rule Interval notation | $($ at $-3$ and $]$ at $2$
+>> $-2, -1, 0, 1, 2$ || List the whole numbers, without $-3$ and with $2$. || A1
+~check The interval is $5$ units long with one end left out, so it holds exactly $5$ integers.
 = $-2, -1, 0, 1, 2$
 ?? [i for i in range(-9,9) if -3<i<=2]==[-2,-1,0,1,2]
 (b) [3] Write an inequality for the values that are in both $[-6, 1)$ and $(-2, 5]$. Then write the interval.
+~plan A value in both sets must pass two tests at once, so draw the two sets and find the overlap.
 >> [[nl -7 6 | A: [-6,1) | B: (-2,5]]] || Draw both intervals and look for where they overlap. || M1
->> $-2 < x < 1$ || The overlap starts at $-2$ and ends at $1$. Neither end is in both intervals. || A1
->> $(-2, 1)$ || Both ends are open. || A1
+>> $-2 < x < 1$ || Read the overlap. Each of $-2$ and $1$ is missing from one set. || A1
+~rule Compound inequality | the values must be in the first set AND in the second
+>> $(-2, 1)$ || Use parentheses, since both ends are left out. || A1
+~rule Interval notation | neither end is included
 >> [[nl -7 6 1 | [-6,1) | (-2,5] | (-2,1)]] || The top two rows are the given intervals. The bottom row is where they overlap.
+~check The number $0$ is in both sets. The number $1$ is missing from the first, and $-2$ from the second.
 = $-2 < x < 1$, or $(-2, 1)$
 ?? Intersection(Interval.Ropen(-6,1),Interval.Lopen(-2,5))==Interval.open(-2,1)
 (c) [2] The interval $[a, a + 4]$ is completely inside $(-1, 7)$. Write an inequality for $a$.
->> $a > -1$ and $a + 4 < 7$ || Both ends must be inside, and $-1$ and $7$ are not allowed. || M1
+~plan An interval lies inside another when both of its ends do, so write one condition for each end.
+>> $a > -1$ and $a + 4 < 7$ || Require both ends to be inside. The values $-1$ and $7$ are not allowed. || M1
+~rule Compound inequality | the left end AND the right end must be inside
 >> $-1 < a < 3$ || Subtract $4$ from both sides of the second inequality. || A1
+~rule Adding to both sides | subtract $4$ from each side of $a + 4 < 7$
+~check At $a = 0$ the interval $[0, 4]$ fits inside. At $a = 3$ it is $[3, 7]$, and $7$ is outside.
 = $-1 < a < 3$
 ?? solveset(x+4<7,x,S.Reals)==Interval.open(-oo,3)
 
@@ -587,80 +843,121 @@ Solve an inequality like an equation, and reverse the symbol when you multiply o
 @@mcq Key idea
 When do you reverse an inequality symbol?
 * When you multiply or divide both sides by a negative number :: For example, $2 < 5$ but $-2 > -5$.
-- When you subtract a number from both sides :: Subtracting moves both sides the same distance, so the order stays.
-- Whenever there is a negative number in the inequality :: $2x < -6$ gives $x < -3$ with no change.
-- When the variable is on the right side :: The position of the variable does not matter.
+- When you subtract a number from both sides :: Subtracting moves both sides the same distance, so the order stays. ::: Thought that moving a number to the other side turns the order round.
+- Whenever there is a negative number in the inequality :: $2x < -6$ gives $x < -3$ with no change. ::: Looked for negative numbers anywhere, instead of at the operation being done.
+- When the variable is on the right side :: The position of the variable does not matter. ::: Linked the order of the two sides with which side holds the variable.
+~plan Try each kind of move on a statement you know is true, and see which one breaks it.
 >> $2 < 5$ is true || Start with a true statement.
 >> $2 \times (-1) = -2$ and $5 \times (-1) = -5$ || Multiply both sides by $-1$.
->> $-2 > -5$ || The order is now reversed, so the symbol must be too.
+>> $-2 > -5$ || Compare the new numbers: the order is reversed, so the symbol must be too.
+~rule Multiplying by a negative number | $a = 2$, $b = 5$, $c = -1$
+~check Subtracting $1$ instead gives $1 < 4$, so there the order stays.
 @@mcq Common mistake
 A student solves $4x > -20$ and writes $x < -5$. What is wrong?
 * The symbol should not be reversed :: They divided by $4$, which is positive. The sign of $-20$ does not matter.
-- They should have added $20$ :: The $4$ multiplies $x$, so divide.
-- The answer should be $x > 5$ :: $-20 \div 4 = -5$.
-- Nothing is wrong :: Try $x = 0$: $0 > -20$ is true, but $0 < -5$ is false.
+- They should have added $20$ :: The $4$ multiplies $x$, so divide. ::: Treated the $4$ as an added number, although it multiplies $x$.
+- The answer should be $x > 5$ :: $-20 \div 4 = -5$. ::: Lost the negative sign of $-20$ in the division.
+- Nothing is wrong :: Try $x = 0$: $0 > -20$ is true, but $0 < -5$ is false. ::: Accepted the answer without testing one value.
+~plan Solve it yourself and watch the sign of the number you divide by, not the sign of the other side.
 >> [[nl -8 2 1 | (-5,oo)]] || The solution is x > −5. For example, 4(0) = 0 is greater than −20.
 >> $x > \dfrac{-20}{4}$ || Divide both sides by $4$. It is positive, so keep the symbol.
->> $x > -5$ || Check with $x = 0$: $4(0) = 0 > -20$ is true.
+~rule Multiplying by a positive number | $4x > -20$ divided by $c = 4$
+>> $x > -5$ || Work out the division.
+~check At $x = 0$ the original says $0 > -20$, which is true, so $0$ must be a solution. It is in $x > -5$.
 ?? solveset(4*x>-20,x,S.Reals)==Interval.open(-5,oo)
 @@mcq Conclusion
 Solving $3(x + 2) > 3x + 1$ gives $6 > 1$. What is the solution?
 * All real numbers :: The statement left is true for every $x$.
-- No solution :: This happens when the statement left is false.
-- $x > 1$ :: There is no $x$ left to compare.
-- $x > 6$ :: The $6$ is not a value of $x$.
+- No solution :: This happens when the statement left is false. ::: Read the true statement $6 > 1$ as a false one.
+- $x > 1$ :: There is no $x$ left to compare. ::: Kept an $x$ in the answer after it had cancelled.
+- $x > 6$ :: The $6$ is not a value of $x$. ::: Used a number from the last line as a bound for $x$.
+~plan The $x$-terms have cancelled, so decide whether the statement left behind is true or false.
 >> [[nl -5 5 1 | (-oo,oo)]] || Every number on the line is a solution.
 >> $3x + 6 > 3x + 1$ || Expand the bracket.
+~rule Distributive property | $3$ multiplies $x + 2$
 >> $6 > 1$ || Subtract $3x$ from both sides.
->> All real numbers, or $(-\infty, \infty)$ || $6 > 1$ is always true, so every $x$ works.
+~rule Adding to both sides | $c = -3x$
+>> All real numbers, or $(-\infty, \infty)$ || Keep every $x$, because $6 > 1$ is always true.
+~rule Variable cancels out | the statement $6 > 1$ is true
+~check At $x = 0$: $6 > 1$. At $x = -100$: $-294 > -299$. Both are true.
 ?? expand(3*(x+2)-3*x-1)==5
 @@frq Basic | Solve and graph
 Solve each inequality and graph the solution.
 (a) [3] $5x + 3 < 18$
+~plan Solve it like an equation: undo the $+3$, then the multiplication by $5$.
 >> $5x < 15$ || Subtract $3$ from both sides. || M1
+~rule Adding to both sides | subtract $3$
 >> $x < 3$ || Divide both sides by $5$. It is positive, so keep the symbol. || A1
+~rule Multiplying by a positive number | divide by $c = 5$
 >> [[nl -5 5 | (-oo,3)]] || Use an open circle at $3$, because $3$ is not included. || A1
+~rule Circles on a number line | $<$ means an open circle at $3$
+~check At $x = 3$ the left side is exactly $18$, the boundary. At $x = 0$ it is $3$, which is less than $18$.
 = $x < 3$
 ?? solveset(5*x+3<18,x,S.Reals)==Interval.open(-oo,3)
 (b) [3] $10 - 3x \le 16$
+~plan The $x$-term is negative, so expect to divide by a negative number and turn the symbol round.
 >> $-3x \le 6$ || Subtract $10$ from both sides. || M1
+~rule Adding to both sides | subtract $10$
 >> $x \ge -2$ || Divide both sides by $-3$ and **reverse** the symbol. || A1
+~rule Multiplying by a negative number | divide by $c = -3$
 >> [[nl -5 5 | [-2,oo)]] || Use a closed circle at $-2$. || A1
+~rule Circles on a number line | $\ge$ means a closed circle at $-2$
+~check The boundary $-2$ gives $10 + 6 = 16$. One step below, at $-3$, the left side is $19$, which is too big.
 !> Check with $x = 0$: $10 \le 16$ is true, and $0$ is in the solution.
 = $x \ge -2$
 ?? solveset(10-3*x<=16,x,S.Reals)==Interval(-2,oo)
 @@frq On-level | Variables on both sides
 (a) [4] Solve $3(x - 4) + 5 \ge 5(x + 1)$. Give your answer in interval notation.
+~plan Brackets on both sides: expand, tidy, then collect the $x$-terms. Watch the sign when dividing.
 >> $3x - 12 + 5 \ge 5x + 5$ || Expand both brackets. || M1
+~rule Distributive property | $3$ multiplies $x - 4$, and $5$ multiplies $x + 1$
 >> $3x - 7 \ge 5x + 5$, so $-2x \ge 12$ || Combine like terms, then subtract $5x$ and add $7$. || M1
+~rule Adding to both sides | subtract $5x$ and add $7$
 >> $x \le -6$ || Divide by $-2$ and reverse the symbol. || A1
+~rule Multiplying by a negative number | divide by $c = -2$
 >> $(-\infty, -6]$ || Write the interval with the smaller end first. || A1
+~rule Interval notation | no lower end, and $-6$ included
 >> [[nl -10 -2 1 | (-oo,-6]]]
+~check At $x = -6$ both sides are $-25$. At $x = -7$ the sides are $-28$ and $-30$, and $-28 \ge -30$.
 = $(-\infty, -6]$
 ?? solveset(3*(x-4)+5>=5*(x+1),x,S.Reals)==Interval(-oo,-6)
 (b) [3] Solve $\dfrac{x}{2} - 1 < \dfrac{x}{5} + 2$.
->> $5x - 10 < 2x + 20$ || Multiply every term by the LCD, $10$. It is positive, so keep the symbol. || M1
+~plan Fractions on both sides: clear them with one positive multiplier, which leaves the symbol alone.
+>> $5x - 10 < 2x + 20$ || Multiply every term by the LCD, $10$. || M1
+~rule Multiplying by a positive number | $c = 10$
 >> $3x < 30$ || Subtract $2x$ and add $10$. || M1
+~rule Adding to both sides | subtract $2x$ and add $10$
 >> $x < 10$ || Divide both sides by $3$. || A1
 >> [[nl 4 13 1 | (-oo,10)]]
+~check At $x = 10$ both sides are $4$, so that is the boundary. At $x = 0$: $-1 < 2$ is true.
 = $x < 10$
 ?? solveset(x/2-1<x/5+2,x,S.Reals)==Interval.open(-oo,10)
 @@frq Advanced | Test scores
 Mali has scores of $78$, $85$ and $80$ on three tests. There is one more test, marked out of $100$. The final grade is the mean of the four scores.
 (a) [2] Write an inequality for the scores, $s$, that give a mean of at least $83$.
+~plan A mean adds all the scores and shares the total by the number of tests, and here there are four.
 >> Mean $= \dfrac{78 + 85 + 80 + s}{4}$ || Add the four scores and divide by $4$. || M1
->> $\dfrac{243 + s}{4} \ge 83$ || "At least" means $\ge$. || A1
+~rule Mean | four values: $78$, $85$, $80$ and $s$
+>> $\dfrac{243 + s}{4} \ge 83$ || Set the mean to be $83$ or more. || A1
+~rule Words for inequalities | "at least $83$"
+~check The first three scores have mean $81$. Putting $s = 81$ in gives $\tfrac{324}{4} = 81$, as it should.
 = $\dfrac{243 + s}{4} \ge 83$
 ?? 78+85+80==243
 (b) [2] Solve it, and give all the possible scores.
+~plan Solve for $s$, then ask which of those numbers can really be a test score.
 >> $243 + s \ge 332$, so $s \ge 89$ || Multiply both sides by $4$, then subtract $243$. || M1
->> $89 \le s \le 100$ || The test is out of $100$, so $s$ cannot be more. || A1
+~rule Multiplying by a positive number | $c = 4$
+>> $89 \le s \le 100$ || Stop at $100$, the most the test can give. || A1
 >> [[nl 80 102 2 | [89,100]]] || The top score is 100.
+~check With $89$ the total is $243 + 89 = 332$, and $332 \div 4 = 83$.
 = $89 \le s \le 100$
 ?? solveset((243+x)/4>=83,x,S.Reals)==Interval(89,oo)
 (c) [2] Can Mali get a mean of at least $86$? Explain.
+~plan Find the score that a mean of $86$ would need, and compare it with the highest score there is.
 >> $\dfrac{243 + s}{4} \ge 86$, so $s \ge 344 - 243 = 101$ || Solve the inequality with $86$ in place of $83$. || M1
->> $101 > 100$, so this is not possible || The highest score is $100$. || R1
+~rule Multiplying by a positive number | $c = 4$
+>> $101 > 100$, so this is not possible || Compare with the highest score, $100$. || R1
+~check Even a perfect $100$ gives a mean of $343 \div 4 = 85.75$, which is below $86$.
 = No
 ?? 86*4-243==101
 
@@ -669,78 +966,119 @@ Solve AND and OR inequalities, and decide when there is no solution.
 @@mcq Key idea
 Which values satisfy $x > -1$ AND $x \le 4$?
 * The values in both graphs, $-1 < x \le 4$ :: AND means that both statements must be true.
-- All real numbers :: This would be the answer for OR.
-- $x > -1$ :: $x = 10$ is more than $-1$, but it is not at most $4$.
-- No values :: $x = 0$ makes both statements true.
+- All real numbers :: This would be the answer for OR. ::: Treated AND as OR, which keeps everything either graph covers.
+- $x > -1$ :: $x = 10$ is more than $-1$, but it is not at most $4$. ::: Kept only the first condition and forgot the second.
+- No values :: $x = 0$ makes both statements true. ::: Assumed the two conditions clash without testing a number.
+~plan AND asks for numbers that pass both tests, so look for where the two graphs overlap.
 >> [[nl -5 7 | A: (-1,oo) | B: (-oo,4]]] || Graph each inequality.
 >> $-1 < x \le 4$ || Keep the part where both graphs are shaded.
+~rule Compound inequality | the word is AND
+~check The number $0$ passes both tests. The number $5$ passes only the first, so it is left out.
 ?? Intersection(Interval.open(-1,oo),Interval(-oo,4))==Interval.Lopen(-1,4)
 @@mcq Conclusion
 What is the solution of $x < 2$ AND $x > 6$?
 * No solution :: No number is less than $2$ and more than $6$ at the same time.
-- $2 < x < 6$ :: These numbers are more than $2$ and less than $6$, which is the opposite.
-- $x < 2$ or $x > 6$ :: This would be right for OR.
-- All real numbers :: $x = 4$ makes both statements false.
+- $2 < x < 6$ :: These numbers are more than $2$ and less than $6$, which is the opposite. ::: Joined $2$ and $6$ into one interval, which reverses both conditions.
+- $x < 2$ or $x > 6$ :: This would be right for OR. ::: Read the word AND as OR.
+- All real numbers :: $x = 4$ makes both statements false. ::: Took two graphs that miss each other as covering the whole line.
+~plan Graph both and check for an overlap, because AND keeps nothing else.
 >> [[nl -1 9 | A: (-oo,2) | B: (6,oo)]] || Graph both inequalities.
->> No solution || AND needs an overlap, and the two graphs do not meet.
+>> No solution || Look for a shared part: the two graphs never meet.
+~rule Compound inequality | AND, with no overlap
+~check Any number below $2$ is also below $6$, so it can never be above $6$.
 ?? Intersection(Interval.open(-oo,2),Interval.open(6,oo))==S.EmptySet
 @@mcq First step
 How do you begin to solve $-7 < 2x + 1 < 9$?
 * Subtract $1$ from all three parts :: This keeps the order and leaves $2x$ alone in the middle.
-- Subtract $1$ from the middle only :: You must do the same to every part.
-- Divide the first part by $2$ :: Every part must be divided, and the $1$ should go first.
-- Reverse both symbols :: Reverse them only after multiplying or dividing by a negative number.
+- Subtract $1$ from the middle only :: You must do the same to every part. ::: Changed the middle alone, so it no longer matches the two ends.
+- Divide the first part by $2$ :: Every part must be divided, and the $1$ should go first. ::: Divided before removing the $1$, and only one part.
+- Reverse both symbols :: Reverse them only after multiplying or dividing by a negative number. ::: Turned the symbols, although nothing is multiplied or divided by a negative number.
+~plan The $x$ sits in the middle of a chain, so every move must be done to all three parts.
 >> $-7 - 1 < 2x + 1 - 1 < 9 - 1$ || Do the same thing to all three parts.
+~rule Adding to both sides | subtract $1$ from all three parts
 >> $-8 < 2x < 8$ || Work out each part.
 >> $-4 < x < 4$ || Divide all three parts by $2$.
+~rule Multiplying by a positive number | divide by $c = 2$
+~check At $x = 4$ the middle is exactly $9$, and at $x = -4$ it is exactly $-7$: the two ends.
 ?? Intersection(solveset(2*x+1>-7,x,S.Reals),solveset(2*x+1<9,x,S.Reals))==Interval.open(-4,4)
 @@frq Basic | One AND, one OR
 Solve each compound inequality and graph the solution.
 (a) [3] $1 \le 4x - 3 < 13$
+~plan One chain with $x$ in the middle: undo the $-3$, then the multiplication by $4$, in all three parts.
 >> $4 \le 4x < 16$ || Add $3$ to all three parts. || M1
+~rule Adding to both sides | add $3$ to all three parts
 >> $1 \le x < 4$ || Divide all three parts by $4$. || A1
+~rule Multiplying by a positive number | divide by $c = 4$
 >> [[nl -3 7 | [1,4)]] || Closed circle at $1$, open circle at $4$, shaded between. || A1
+~rule Circles on a number line | closed at $1$ for $\le$, open at $4$ for $<$
+~check At $x = 1$ the middle is $1$, which is allowed. At $x = 4$ it is $13$, which is not.
 = $1 \le x < 4$
 ?? Intersection(solveset(4*x-3>=1,x,S.Reals),solveset(4*x-3<13,x,S.Reals))==Interval.Ropen(1,4)
 (b) [3] $x + 5 < 2$ or $2x > 6$
+~plan Two separate inequalities joined by OR: solve each one, then keep everything either one allows.
 >> $x < -3$ || Subtract $5$ from both sides of the first inequality. || A1
+~rule Adding to both sides | subtract $5$
 >> $x > 3$ || Divide both sides of the second inequality by $2$. || A1
+~rule Multiplying by a positive number | divide by $c = 2$
 >> [[nl -6 6 | (-oo,-3) U (3,oo)]] || OR keeps both parts. || A1
+~rule Compound inequality | the word is OR, so both pieces stay
+~check At $x = -4$ the first one is true, at $x = 4$ the second is, and at $x = 0$ neither is.
 = $x < -3$ or $x > 3$
 ?? solveset(x+5<2,x,S.Reals)==Interval.open(-oo,-3) and solveset(2*x>6,x,S.Reals)==Interval.open(3,oo)
 @@frq On-level | Watch the sign
 (a) [3] Solve $-5 \le 3 - 2x \le 11$. Give your answer in interval notation.
+~plan The $x$-term is negative, so both symbols of the chain will have to turn when dividing.
 >> $-8 \le -2x \le 8$ || Subtract $3$ from all three parts. || M1
+~rule Adding to both sides | subtract $3$ from all three parts
 >> $4 \ge x \ge -4$ || Divide all three parts by $-2$ and reverse **both** symbols. || A1
+~rule Multiplying by a negative number | divide by $c = -2$
 >> $-4 \le x \le 4$, so $[-4, 4]$ || Write it again with the smaller number first. || A1
+~rule Interval notation | both ends included
 >> [[nl -6 6 1 | [-4,4]]]
+~check The ends give $3 - 2(-4) = 11$ and $3 - 2(4) = -5$, the two limits.
 = $[-4, 4]$
 ?? Intersection(solveset(3-2*x>=-5,x,S.Reals),solveset(3-2*x<=11,x,S.Reals))==Interval(-4,4)
 (b) [4] Solve $7 - 3x > 19$ or $7 - 3x \le 1$. Graph the solution.
+~plan Treat the two inequalities one at a time. Each divides by a negative number, so each symbol turns.
 >> $-3x > 12$, so $x < -4$ || Subtract $7$, then divide by $-3$ and reverse the symbol. || M1A1
+~rule Multiplying by a negative number | divide by $c = -3$
 >> $-3x \le -6$, so $x \ge 2$ || Do the same with the second inequality. || A1
+~rule Multiplying by a negative number | divide by $c = -3$
 >> [[nl -7 5 | (-oo,-4) U [2,oo)]] || Open circle at $-4$, closed circle at $2$. || A1
+~rule Compound inequality | the word is OR, so both pieces stay
+~check At $x = -5$: $22 > 19$. At $x = 2$: $1 \le 1$. At $x = 0$ neither is true, so $0$ is out.
 = $x < -4$ or $x \ge 2$
 ?? solveset(7-3*x>19,x,S.Reals)==Interval.open(-oo,-4) and solveset(7-3*x<=1,x,S.Reals)==Interval(2,oo)
 @@frq Advanced | Overlap or not
 (a) [3] Solve $2x + 1 > 9$ and $5 - x > 3$.
+~plan AND means one number must satisfy both, so solve each and then look for an overlap.
 >> $2x > 8$, so $x > 4$ || Subtract $1$, then divide by $2$. || A1
 >> $-x > -2$, so $x < 2$ || Subtract $5$, then multiply by $-1$ and reverse the symbol. || A1
+~rule Multiplying by a negative number | $c = -1$
 >> No solution || No number is more than $4$ and less than $2$. || R1
+~rule Compound inequality | AND, with no overlap
 >> [[nl -1 7 1 | (4,oo) | (-oo,2)]] || The two graphs do not overlap.
+~check At $x = 5$ the first statement holds, since $11 > 9$, but the second fails, since $0 > 3$ is false.
 = No solution
 ?? Intersection(solveset(2*x+1>9,x,S.Reals),solveset(5-x>3,x,S.Reals))==S.EmptySet
 (b) [3] Solve $x + 4 < 3x \le 2x + 7$.
->> $x + 4 < 3x$ and $3x \le 2x + 7$ || The variable is in every part, so split it into two inequalities joined by AND. || M1
+~plan The unknown is in all three parts, so the chain cannot be solved in one line. Cut it into two.
+>> $x + 4 < 3x$ and $3x \le 2x + 7$ || Split the chain into two inequalities joined by AND. || M1
+~rule Compound inequality | a chain means AND
 >> $4 < 2x$, so $x > 2$, and $x \le 7$ || Subtract $x$ from the first, and $2x$ from the second. || A1
+~rule Adding to both sides | subtract $x$, then subtract $2x$
 >> $2 < x \le 7$ || Keep the values that satisfy both. || A1
 >> [[nl 0 9 1 | (2,oo) | (-oo,7] | (2,7]]] || The bottom row is the overlap.
+~check At $x = 3$: $7 < 9 \le 13$. At $x = 2$: $6 < 6$ fails. At $x = 7$: $11 < 21 \le 21$ holds.
 = $2 < x \le 7$
 ?? Intersection(solveset(x+4<3*x,x,S.Reals),solveset(3*x<=2*x+7,x,S.Reals))==Interval.Lopen(2,7)
 (c) [2] For which values of $k$ does "$x > k$ and $x < 5$" have no solution?
->> $k < 5$ gives numbers between $k$ and $5$ || There is an overlap only when $k$ is less than $5$. || M1
->> $k \ge 5$ || If $k = 5$ there is still no number that is both more than $5$ and less than $5$. || A1
+~plan A number must be above $k$ and below $5$, so think about when no room is left between them.
+>> $k < 5$ gives numbers between $k$ and $5$ || Find when there is an overlap: $k$ is less than $5$. || M1
+~rule Compound inequality | AND needs an overlap
+>> $k \ge 5$ || Take all other values. At $k = 5$ no number is both above and below $5$. || A1
 >> [[nl 2 9 1 | (6,oo) | (-oo,5)]] || An example with k = 6: no overlap.
+~check With $k = 4$ the number $4.5$ works. With $k = 5$ or $k = 6$, nothing does.
 = $k \ge 5$
 ?? Intersection(Interval.open(5,oo),Interval.open(-oo,5))==S.EmptySet
 
@@ -749,91 +1087,124 @@ Isolate the absolute value, then split the equation into two.
 @@mcq Definition
 What does $|x - 2| = 5$ say about $x$ on a number line?
 * $x$ is $5$ units away from $2$ :: Absolute value measures distance, so $x$ is $7$ or $-3$.
-- $x$ is $2$ units away from $5$ :: The $2$ is the center and the $5$ is the distance.
-- $x$ is $5$ units away from $-2$ :: That would be $|x + 2| = 5$.
-- $x$ is $5$ more than $2$ only :: $x$ can also be $5$ less than $2$.
+- $x$ is $2$ units away from $5$ :: The $2$ is the center and the $5$ is the distance. ::: Swapped the center with the distance.
+- $x$ is $5$ units away from $-2$ :: That would be $|x + 2| = 5$. ::: Put the center on the wrong side of zero: $x + 2$ measures from $-2$.
+- $x$ is $5$ more than $2$ only :: $x$ can also be $5$ less than $2$. ::: Went in one direction from $2$ only.
+~plan Read the bars as a distance, and ask which point it is measured from and how far it reaches.
 >> [[nl -5 9 1 | {-3} U {7}]] || Both −3 and 7 are 5 units from 2.
->> $|x - 2|$ is the distance from $x$ to $2$ || The distance between two numbers is the absolute value of their difference.
+>> $|x - 2|$ is the distance from $x$ to $2$ || Read the absolute value as a distance.
+~rule Distance on a number line | $c = 2$, and the distance is $5$
 >> $2 + 5 = 7$ and $2 - 5 = -3$ || Move $5$ units each way from $2$.
+~check Both fit the equation: $|7 - 2| = 5$ and $|-3 - 2| = |-5| = 5$.
 ?? set(solve(Abs(k-2)-5,k))=={7,-3}
 @@mcq First step
 What should you do first to solve $3|x + 1| - 4 = 14$?
 * Add $4$ to both sides :: Get the absolute value alone before you split.
-- Write $3x + 1 - 4 = 14$ or $3x + 1 - 4 = -14$ :: You cannot split until the absolute value is alone.
-- Write $3|x| + 3 - 4 = 14$ :: Absolute value bars are not brackets that you can expand like this.
-- Subtract $1$ from both sides :: The $1$ is inside the bars, so it stays until you split.
+- Write $3x + 1 - 4 = 14$ or $3x + 1 - 4 = -14$ :: You cannot split until the absolute value is alone. ::: Split at once, while the $3$ and the $-4$ were still outside the bars.
+- Write $3|x| + 3 - 4 = 14$ :: Absolute value bars are not brackets that you can expand like this. ::: Expanded the bars as if they were brackets, which can change the value.
+- Subtract $1$ from both sides :: The $1$ is inside the bars, so it stays until you split. ::: Tried to remove the $1$ while it is still inside the bars.
+~plan The two cases can only be written once the bars stand alone, so clear what is outside them first.
 >> $3|x + 1| = 18$ || Add $4$ to both sides.
 >> $|x + 1| = 6$ || Divide both sides by $3$.
->> $x + 1 = 6$ or $x + 1 = -6$ || Now split into two equations.
+>> $x + 1 = 6$ or $x + 1 = -6$ || Split into two equations.
+~rule Absolute value equation | $A = x + 1$ and $k = 6$
 >> $x = 5$ or $x = -7$ || Subtract $1$ in each.
+~check At $x = 5$: $3(6) - 4 = 14$. At $x = -7$: $3|-6| - 4 = 14$.
 ?? set(solve(3*Abs(k+1)-18,k))=={5,-7}
 @@mcq Conclusion
 How many solutions does $|2x + 7| + 9 = 4$ have?
 * None :: It gives $|2x + 7| = -5$, and an absolute value is never negative.
-- One :: This happens only when the absolute value equals $0$.
-- Two :: This happens only when the absolute value equals a positive number.
-- Infinitely many :: No value of $x$ works here at all.
+- One :: This happens only when the absolute value equals $0$. ::: Counted one answer, as if the absolute value came out equal to zero.
+- Two :: This happens only when the absolute value equals a positive number. ::: Split into two equations without looking at the sign of the right side.
+- Infinitely many :: No value of $x$ works here at all. ::: Took an impossible equation to be true for every $x$.
+~plan Get the bars alone and look at the sign of what they must equal before doing anything else.
 >> [[plot -12 5 -7 8 | fn abs(2x+7) | dash 0,-5]] || The graph of y = |2x + 7| never reaches y = −5.
 >> $|2x + 7| = 4 - 9 = -5$ || Subtract $9$ from both sides.
->> $|2x + 7| \ge 0$ || A distance is never negative, so it cannot equal $-5$.
+>> $|2x + 7| \ge 0$ || Compare: a distance is never negative, so it cannot equal $-5$.
+~rule Absolute value is never negative | $A = 2x + 7$
 >> No solution || Stop here. Do not split the equation.
+~check The left side is smallest at $x = -3.5$, where it is $0 + 9 = 9$. That is already more than $4$.
 ?? 4-9<0
 @@frq Basic | Split into two
 Solve each equation.
 (a) [2] $|x + 6| = 11$
->> $x + 6 = 11$ or $x + 6 = -11$ || The expression inside can be $11$ or $-11$. || M1
+~plan The bars are alone and equal a positive number, so the inside can be that number or its opposite.
+>> $x + 6 = 11$ or $x + 6 = -11$ || Write one equation for each sign. || M1
+~rule Absolute value equation | $A = x + 6$ and $k = 11$
 >> $x = 5$ or $x = -17$ || Subtract $6$ in each equation. || A1
 >> [[nl -20 8 2 | {-17} U {5}]] || Both numbers are 11 units from −6.
+~check Both give a distance of $11$: $|5 + 6| = 11$ and $|-17 + 6| = |-11| = 11$.
 = $x = 5$ or $x = -17$
 ?? set(solve(Abs(k+6)-11,k))=={5,-17}
 (b) [3] $|2x - 3| = 9$
+~plan Again the bars are alone, so write the two cases for the whole expression $2x - 3$.
 >> $2x - 3 = 9$ or $2x - 3 = -9$ || Write both equations. || M1
+~rule Absolute value equation | $A = 2x - 3$ and $k = 9$
 >> $2x = 12$, so $x = 6$ || Add $3$, then divide by $2$. || A1
 >> $2x = -6$, so $x = -3$ || Do the same with the second equation. || A1
 >> [[nl -5 8 1 | {-3} U {6}]]
+~check At $6$ the inside is $9$, and at $-3$ it is $-9$. Both have absolute value $9$.
 = $x = 6$ or $x = -3$
 ?? set(solve(Abs(2*k-3)-9,k))=={6,-3}
 @@frq On-level | Isolate first
 Solve each equation. If there is no solution, explain why.
 (a) [4] $5|2x + 1| - 8 = 27$
+~plan Two things surround the bars, a factor of $5$ and a $-8$. Strip them off before splitting.
 >> $5|2x + 1| = 35$ || Add $8$ to both sides. || M1
 >> $|2x + 1| = 7$ || Divide both sides by $5$. || A1
 >> $2x + 1 = 7$ or $2x + 1 = -7$ || Split now that the absolute value is alone. || M1
+~rule Absolute value equation | $A = 2x + 1$ and $k = 7$
 >> $x = 3$ or $x = -4$ || Subtract $1$, then divide by $2$. || A1
 >> [[nl -6 5 1 | {-4} U {3}]]
+~check At $3$: $5(7) - 8 = 27$. At $-4$: $5|-7| - 8 = 27$.
 = $x = 3$ or $x = -4$
 ?? set(solve(5*Abs(2*k+1)-35,k))=={3,-4}
 (b) [2] $12 + 3|x - 5| = 6$
+~plan Isolate the bars and read the sign of the other side before splitting anything.
 >> $3|x - 5| = -6$, so $|x - 5| = -2$ || Subtract $12$, then divide by $3$. || M1
 >> No solution || An absolute value is never negative. || R1
+~rule Absolute value is never negative | $A = x - 5$
+~check The smallest the left side can be is $12$, at $x = 5$, and that is already above $6$.
 = No solution
 ?? (6-12)/3==-2
 (c) [3] $10 - 2|x - 3| = 2$
+~plan The number in front of the bars is negative here. Remove the $10$ first, then divide by it.
 >> $-2|x - 3| = -8$, so $|x - 3| = 4$ || Subtract $10$, then divide by $-2$. || M1
 >> $x - 3 = 4$ or $x - 3 = -4$ || Split into two equations. || M1
+~rule Absolute value equation | $A = x - 3$ and $k = 4$
 >> $x = 7$ or $x = -1$ || Add $3$ in each. || A1
 >> [[nl -3 9 1 | {-1} U {7}]] || Both numbers are 4 units from 3.
+~check At $7$ and at $-1$ the bars give $4$, and $10 - 2(4) = 2$.
 = $x = 7$ or $x = -1$
 ?? set(solve(10-2*Abs(k-3)-2,k))=={7,-1}
 @@frq Advanced | Making bolts
 A bolt should be $40$ mm long. The machine makes some that are $0.3$ mm too long or too short.
 (a) [2] Write an absolute value equation for the lengths, $L$, that are exactly $0.3$ mm from the target.
->> The distance from $L$ to $40$ is $|L - 40|$ || Use the difference between the length and the target. || M1
+~plan "Exactly $0.3$ mm from the target" is a sentence about distance, which is what the bars measure.
+>> The distance from $L$ to $40$ is $|L - 40|$ || Write the gap between the length and the target. || M1
+~rule Distance on a number line | $x = L$ and $c = 40$
 >> $|L - 40| = 0.3$ || Set the distance equal to $0.3$. || A1
+~check A bolt of $40.3$ mm is $0.3$ mm too long, and $|40.3 - 40| = 0.3$.
 = $|L - 40| = 0.3$
 ?? abs(abs(40.3-40)-0.3)<1e-9
 (b) [2] Solve your equation.
+~plan The bars are alone, so the length is $0.3$ mm on one side of $40$ or on the other.
 >> $L - 40 = 0.3$ or $L - 40 = -0.3$ || Split into two equations. || M1
+~rule Absolute value equation | $A = L - 40$ and $k = 0.3$
 >> $L = 40.3$ or $L = 39.7$ || Add $40$ in each. || A1
 >> [[nl 39.5 40.5 0.1 | {39.7} U {40.3}]] || Both lengths are 0.3 mm from 40 mm.
+~check The two lengths average $40$ mm and are $0.6$ mm apart.
 = $L = 40.3$ mm or $L = 39.7$ mm
 ?? set(solve(Abs(k-40)-R(3,10),k))=={R(403,10),R(397,10)}
 (c) [4] Solve $|2x - 5| = x + 2$. Check your answers.
->> $2x - 5 = x + 2$ or $2x - 5 = -(x + 2)$ || The right side is an expression, so make the whole of it negative in the second equation. || M1
+~plan The other side contains $x$, so split as usual but test each result, since that side must not be negative.
+>> $2x - 5 = x + 2$ or $2x - 5 = -(x + 2)$ || Make the whole right side negative in the second equation. || M1
+~rule Absolute value equation | $A = 2x - 5$ and $k = x + 2$
 >> $x = 7$ || Subtract $x$ and add $5$ in the first equation. || A1
 >> $3x = 3$, so $x = 1$ || Add $x$ and add $5$ in the second equation. || A1
 >> $|2(7) - 5| = 9 = 7 + 2$ and $|2(1) - 5| = 3 = 1 + 2$ || Check both, because $x + 2$ must not be negative. Both work. || R1
 >> [[plot -4 10 -1 12 | grid | fn abs(2x-5) | dash 1,2 | pt 7,9 se (7, 9) | pt 1,3 w (1, 3)]] || The two graphs cross at x = 1 and x = 7.
+~check Squaring both sides gives $3x^2 - 24x + 21 = 0$, which factors as $3(x - 1)(x - 7) = 0$.
 = $x = 7$ or $x = 1$
 ?? set(solve(Abs(2*k-5)-(k+2),k))=={7,1}
 
@@ -842,82 +1213,116 @@ Change an absolute value inequality into an AND or an OR.
 @@mcq Key idea
 Which compound inequality has the same meaning as $|x| < 6$?
 * $-6 < x < 6$ :: These numbers are less than $6$ units from $0$.
-- $x < 6$ or $x > -6$ :: OR would include every number.
-- $x < -6$ or $x > 6$ :: This is $|x| > 6$.
-- $x < 6$ :: This includes $-10$, but $|-10| = 10$.
+- $x < 6$ or $x > -6$ :: OR would include every number. ::: Joined the two sides with OR, so that every number passes.
+- $x < -6$ or $x > 6$ :: This is $|x| > 6$. ::: Used the pattern that belongs to "greater than".
+- $x < 6$ :: This includes $-10$, but $|-10| = 10$. ::: Removed the bars and kept only the positive side.
+~plan Say it as a distance: which numbers are less than $6$ units from zero?
 >> $|x| < 6$ means the distance from $0$ is less than $6$ || Read absolute value as distance.
 >> [[nl -8 8 2 | (-6,6)]] || All these numbers are close to $0$.
->> $-6 < x < 6$ || "Less than" gives one interval in the middle, which is an AND.
+>> $-6 < x < 6$ || Write the single middle piece as a chain.
+~rule Absolute value inside a bound | $A = x$ and $k = 6$
+~check The number $-5$ is in: $|-5| < 6$. The number $-10$ is out: $|-10| = 10$.
 ?? solveset(Abs(x)<6,x,S.Reals)==Interval.open(-6,6)
 @@mcq Conclusion
 What is the solution of $|x + 3| > -2$?
 * All real numbers :: An absolute value is always at least $0$, so it is always more than $-2$.
-- No solution :: This is true for $|x + 3| < -2$.
-- $x > -5$ :: You do not need to split. Check the sign of the right side first.
-- $x < -1$ or $x > -5$ :: The statement is already true before any splitting.
+- No solution :: This is true for $|x + 3| < -2$. ::: Saw a negative number and said "no solution" without looking at the symbol's direction.
+- $x > -5$ :: You do not need to split. Check the sign of the right side first. ::: Kept one side only of a split that was not needed.
+- $x < -5$ or $x > -1$ :: The right side is $-2$, not $2$. Check its sign before you split. ::: Split as though the bound were $+2$, losing the minus sign.
+~plan The right side is negative, so first ask what values an absolute value can take.
 >> [[plot -9 4 -4 6 | fn abs(x+3) | dash 0,-2]] || The graph of y = |x + 3| is always above y = −2.
->> $|x + 3| \ge 0$ || A distance is never negative.
->> $0 > -2$, so $|x + 3| > -2$ for every $x$ || Every absolute value is more than $-2$.
+>> $|x + 3| \ge 0$ || Recall that a distance is never negative.
+~rule Absolute value is never negative | $A = x + 3$
+>> $0 > -2$, so $|x + 3| > -2$ for every $x$ || Compare: every absolute value is more than $-2$.
+~check The smallest value is at $x = -3$, where $0 > -2$ is still true.
 @@mcq First step
 The absolute value is alone in $|4x - 1| \ge 7$. What is the next step?
 * $4x - 1 \ge 7$ or $4x - 1 \le -7$ :: "Greater than" gives two separate parts.
-- $-7 \ge 4x - 1 \ge 7$ :: This says that $-7 \ge 7$, which is false.
-- $4x - 1 \ge 7$ or $4x - 1 \ge -7$ :: The second symbol must be reversed.
-- $4x + 1 \ge 7$ :: The bars do not just change the sign inside.
->> [[nl -4 4 0.5 | (-oo,-1.5] U [2,oo)]] || The solution has two parts, x ≤ −1.5 or x ≥ 2.
->> $4x - 1 \ge 7$ or $4x - 1 \le -7$ || The expression is at least $7$ units from $0$, on either side.
+- $-7 \ge 4x - 1 \ge 7$ :: This says that $-7 \ge 7$, which is false. ::: Used the chain that belongs to "less than", which here says $-7 \ge 7$.
+- $4x - 1 \ge 7$ or $4x - 1 \ge -7$ :: The second symbol must be reversed. ::: Kept the same symbol in the negative case.
+- $4x + 1 \ge 7$ :: The bars do not just change the sign inside. ::: Changed one sign inside the bars instead of writing two cases.
+~plan "At least $7$ units from zero" describes two regions, one on each side, so expect two inequalities.
+>> $4x - 1 \ge 7$ or $4x - 1 \le -7$ || Write one inequality for each side of zero.
+~rule Absolute value outside a bound | $A = 4x - 1$ and $k = 7$
 >> $x \ge 2$ or $x \le -\tfrac32$ || Add $1$, then divide by $4$ in each.
+>> [[nl -4 4 0.5 | (-oo,-1.5] U [2,oo)]] || The solution has two parts, x ≤ −1.5 or x ≥ 2.
+~check At $x = 2$: $|7| \ge 7$ is true. At $x = 0$: $|-1| \ge 7$ is false, and $0$ is in neither part.
 ?? solveset(Abs(4*x-1)>=7,x,S.Reals)==Union(Interval(-oo,-R(3,2)),Interval(2,oo))
 @@frq Basic | Less than, greater than
 Solve each inequality and graph the solution.
 (a) [3] $|x - 1| \le 4$
->> $-4 \le x - 1 \le 4$ || "Less than or equal to" gives an AND. || M1
+~plan The bars are alone with "less than or equal to", so the answer is one piece around a center.
+>> $-4 \le x - 1 \le 4$ || Write the chain with both limits. || M1
+~rule Absolute value inside a bound | $A = x - 1$ and $k = 4$
 >> $-3 \le x \le 5$ || Add $1$ to all three parts. || A1
 >> [[nl -6 8 | [-3,5]]] || Use closed circles at both ends. || A1
+~check The ends $-3$ and $5$ are each $4$ units from $1$.
 = $-3 \le x \le 5$
 ?? solveset(Abs(x-1)<=4,x,S.Reals)==Interval(-3,5)
 (b) [3] $|2x| > 6$
->> $2x > 6$ or $2x < -6$ || "Greater than" gives an OR. || M1
+~plan With "greater than" the allowed values are far from zero, on both sides, so write two inequalities.
+>> $2x > 6$ or $2x < -6$ || Write one for each side. || M1
+~rule Absolute value outside a bound | $A = 2x$ and $k = 6$
 >> $x > 3$ or $x < -3$ || Divide by $2$ in each. || A1
 >> [[nl -6 6 | (-oo,-3) U (3,oo)]] || Use open circles, and shade outward. || A1
+~check At $x = -4$: $|-8| = 8 > 6$. At $x = 0$: $0 > 6$ is false.
 = $x < -3$ or $x > 3$
 ?? solveset(Abs(2*x)>6,x,S.Reals)==Union(Interval.open(-oo,-3),Interval.open(3,oo))
 @@frq On-level | Isolate, then split
 (a) [4] Solve $2|3x - 6| + 5 < 23$. Graph the solution.
+~plan Get the bars by themselves first, then choose the pattern from the symbol next to them.
 >> $2|3x - 6| < 18$, so $|3x - 6| < 9$ || Subtract $5$, then divide by $2$. || M1
 >> $-9 < 3x - 6 < 9$ || Write the AND inequality. || M1
+~rule Absolute value inside a bound | $A = 3x - 6$ and $k = 9$
 >> $-3 < 3x < 15$, so $-1 < x < 5$ || Add $6$, then divide by $3$. || A1
 >> [[nl -4 8 | (-1,5)]] || Use open circles at both ends. || A1
+~check At $x = 2$: $2(0) + 5 = 5 < 23$. At $x = 5$: $2(9) + 5 = 23$, which is not less.
 = $-1 < x < 5$
 ?? solveset(2*Abs(3*x-6)+5<23,x,S.Reals)==Interval.open(-1,5)
 (b) [4] Solve $1 - 3|x + 2| \le -14$.
+~plan Dividing by the $-3$ in front of the bars will turn the symbol, so only choose the pattern after that.
 >> $-3|x + 2| \le -15$ || Subtract $1$ from both sides. || M1
 >> $|x + 2| \ge 5$ || Divide by $-3$ and reverse the symbol. || A1
->> $x + 2 \ge 5$ or $x + 2 \le -5$ || "Greater than" gives an OR. Use the new symbol, not the first one. || M1
+~rule Multiplying by a negative number | divide by $c = -3$
+>> $x + 2 \ge 5$ or $x + 2 \le -5$ || Use the new symbol to choose the pattern: two parts. || M1
+~rule Absolute value outside a bound | $A = x + 2$ and $k = 5$
 >> $x \ge 3$ or $x \le -7$ || Subtract $2$ in each. || A1
 >> [[nl -9 5 1 | (-oo,-7] U [3,oo)]]
+~check At $x = 3$: $1 - 15 = -14$, the boundary. At $x = 0$: $1 - 6 = -5$, which is not $\le -14$.
 = $x \le -7$ or $x \ge 3$
 ?? solveset(1-3*Abs(x+2)<=-14,x,S.Reals)==Union(Interval(-oo,-7),Interval(3,oo))
 @@frq Advanced | From the graph
 (a) [3] Write an absolute value inequality for this graph.
 
 [[nl -4 10 | (-1,7)]]
->> Middle: $\dfrac{-1 + 7}{2} = 3$ || The center is halfway between the ends. || M1
->> Distance: $7 - 3 = 4$ || Find how far each end is from the center. || A1
->> $|x - 3| < 4$ || The shading is less than $4$ units from $3$. The open circles give $<$. || A1
+~plan One piece between two ends means "within some distance of the middle". Find the middle and the distance.
+>> Middle: $\dfrac{-1 + 7}{2} = 3$ || Find the point halfway between the ends. || M1
+~rule Midpoint on a number line | $p = -1$ and $q = 7$
+>> Distance: $7 - 3 = 4$ || Find how far each end is from the middle. || A1
+>> $|x - 3| < 4$ || Write "less than $4$ units from $3$". The open circles give $<$. || A1
+~rule Distance on a number line | $c = 3$
+~check At each end, $x = -1$ and $x = 7$, the left side is exactly $4$, and at $x = 3$ it is $0$.
 = $|x - 3| < 4$
 ?? solveset(Abs(x-3)<4,x,S.Reals)==Interval.open(-1,7)
 (b) [3] Write an absolute value inequality for this graph.
 
 [[nl -10 4 | (-oo,-8] U [2,oo)]]
+~plan Two outer pieces mean "at least some distance from the middle of the gap". Find that middle first.
 >> Middle: $\dfrac{-8 + 2}{2} = -3$ || Find the center of the gap. || M1
+~rule Midpoint on a number line | $p = -8$ and $q = 2$
 >> Distance: $2 - (-3) = 5$ || Find how far each end is from the center. || A1
->> $|x + 3| \ge 5$ || The shading is $5$ units or more from $-3$, and $x - (-3) = x + 3$. || A1
+>> $|x + 3| \ge 5$ || Write "$5$ units or more from $-3$", using $x - (-3) = x + 3$. || A1
+~rule Distance on a number line | $c = -3$
+~check The unshaded $0$ gives $|3| \ge 5$, false. The shaded $4$ gives $|7| \ge 5$, true.
 = $|x + 3| \ge 5$
 ?? solveset(Abs(x+3)>=5,x,S.Reals)==Union(Interval(-oo,-8),Interval(2,oo))
 (c) [2] A factory accepts bags of rice with a mass within $15$ g of $1000$ g. Write this as an absolute value inequality, and give the range of masses.
->> $|m - 1000| \le 15$ || "Within $15$ g" means the distance from $1000$ is at most $15$. || M1
+~plan "Within $15$ g of $1000$ g" is a distance limit, measured from $1000$.
+>> $|m - 1000| \le 15$ || Let $m$ be the mass of a bag in grams. Limit its distance from $1000$. || M1
+~rule Distance on a number line | $x = m$ and $c = 1000$
 >> $985 \le m \le 1015$ || Subtract $15$ from $1000$ and add $15$ to $1000$. || A1
+~rule Absolute value inside a bound | $A = m - 1000$ and $k = 15$
 >> [[nl 970 1030 5 | [985,1015]]]
+~check A $990$ g bag is $10$ g off and accepted. A $1020$ g bag is $20$ g off and rejected.
 = $|m - 1000| \le 15$, so $985 \le m \le 1015$
 ?? solveset(Abs(x-1000)<=15,x,S.Reals)==Interval(985,1015)

@@ -812,8 +812,7 @@ window.UNITS.f5={
          "$f(a)$ is the output when the input is $a$",
          "$a = 4$"
         ]
-       ],
-       "y": "The brackets name what goes into the rule."
+       ]
       },
       {
        "k": "For $f(x) = 2x + 1$, putting in $4$ does give $9$."

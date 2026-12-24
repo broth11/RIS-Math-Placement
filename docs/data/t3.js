@@ -1356,7 +1356,8 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
       },
       {
        "k": "At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole."
@@ -1394,8 +1395,7 @@ window.UNITS.t3={
            "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
            ""
           ]
-         ],
-         "y": "Dividing a sum by a number divides each part of the sum by it."
+         ]
         },
         {
          "w": "$f(x) = 3 + \\dfrac{1}{x + 2}$",
