@@ -293,7 +293,8 @@ window.UNITS.f4={
       {
        "t": "$x = 1$",
        "fb": "$1$ is an intercept of the other line.",
-       "ok": false
+       "ok": false,
+       "y": "Took an intercept of the other line."
       },
       {
        "t": "$x = 2$",
@@ -303,18 +304,34 @@ window.UNITS.f4={
       {
        "t": "$(2, 2)$",
        "fb": "The equation has one unknown.",
-       "ok": false
+       "ok": false,
+       "y": "Gave a point, although the equation has only $x$."
       },
       {
        "t": "$x = 4$",
        "fb": "$4$ is an intercept of one line.",
-       "ok": false
+       "ok": false,
+       "y": "Took an intercept of one line as the crossing."
       }
      ],
      "sol": [
       {
+       "p": "Each side of the equation is one of the lines. The sides are equal where the lines cross."
+      },
+      {
        "w": "Both sides equal $2$ when $x = 2$",
-       "r": "Read the $x$-coordinate of the intersection."
+       "r": "Read the $x$-coordinate of the intersection.",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$f(x) = \\tfrac12 x + 1$ and $g(x) = 4 - x$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "k": "Half of $2$ plus $1$ and $4 - 2$ are both $2$."
       }
      ],
      "marks": 1
@@ -332,9 +349,20 @@ window.UNITS.f4={
        "text": "Solve by graphing or algebra: $y = \\dfrac12 x - 1$ and $y = -\\dfrac{3}{2}x + 5$.",
        "sol": [
         {
+         "p": "Both equations give $y$, so the two right sides must be equal where the lines meet."
+        },
+        {
          "w": "$\\dfrac12 x - 1 = -\\dfrac32 x + 5$",
          "r": "Set the two expressions for $y$ equal.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Substitution",
+           "if two expressions are equal, one can replace the other",
+           "both expressions equal $y$"
+          ]
+         ],
+         "y": "Equal things have the same value, so swapping them changes nothing."
         },
         {
          "w": "$2x = 6$, so $x = 3$",
@@ -349,6 +377,9 @@ window.UNITS.f4={
         {
          "f": "[[plot -2 7 -2 6 | grid | line 0.5,-1 | dash -1.5,5 | pt 3,0.5 se (3, ½)]]",
          "c": ""
+        },
+        {
+         "k": "The second equation also gives $-4.5 + 5 = 0.5$."
         }
        ],
        "ans": "$(3, \\tfrac12)$"
@@ -359,9 +390,20 @@ window.UNITS.f4={
        "text": "A third line $y = kx + 2$ passes through the same point. Find $k$.",
        "sol": [
         {
+         "p": "\"Passes through the same point\" means that point makes the third equation true."
+        },
+        {
          "w": "$\\dfrac12 = 3k + 2$",
          "r": "Substitute the point.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Point on a line",
+           "a point is on a line when its coordinates make the equation true",
+           "$x = 3$ and $y = \\tfrac12$"
+          ]
+         ],
+         "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
         },
         {
          "w": "$k = -\\dfrac12$",
@@ -371,6 +413,9 @@ window.UNITS.f4={
         {
          "f": "[[plot -2 7 -2 6 | grid | line 0.5,-1 | dash -1.5,5 | dash -0.5,2 | pt 3,0.5 n (3, ½)]]",
          "c": "The third line passes through the same point."
+        },
+        {
+         "k": "Falling by $\\tfrac12$ for each step, the line drops from $2$ to $\\tfrac12$ in $3$ steps."
         }
        ],
        "ans": "$k = -\\dfrac12$"
@@ -667,7 +712,8 @@ window.UNITS.f4={
       {
        "t": "Set $x = 0$ in both",
        "fb": "That finds intercepts, not the solution.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for intercepts rather than the crossing."
       },
       {
        "t": "Set $\\dfrac15 x + 3 = \\dfrac12 x - 6$",
@@ -677,22 +723,38 @@ window.UNITS.f4={
       {
        "t": "Multiply the two equations",
        "fb": "This does not remove a variable.",
-       "ok": false
+       "ok": false,
+       "y": "Chose an operation that leaves both variables."
       },
       {
        "t": "Add $\\dfrac15$ and $\\dfrac12$",
        "fb": "The constants and $x$ terms must be handled separately.",
-       "ok": false
+       "ok": false,
+       "y": "Combined the two slopes, which removes no variable."
       }
      ],
      "sol": [
+      {
+       "p": "Both equations already give $y$, which points to one quick move."
+      },
       {
        "f": "[[plot 0 40 -8 16 | line 0.2,3 | dash 0.5,-6 | pt 30,9 nw (30, 9)]]",
        "c": "Setting the two expressions equal finds where the lines cross."
       },
       {
        "w": "$y = y$, so the right sides are equal",
-       "r": "Substitute one expression for $y$."
+       "r": "Substitute one expression for $y$.",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "each side of the new equation is a value of $y$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "k": "The crossing at $x = 30$ gives $9$ from both equations."
       }
      ],
      "marks": 1
@@ -710,9 +772,20 @@ window.UNITS.f4={
        "text": "Solve $y = 2x + k$ and $x + y = 5k$ in terms of $k$.",
        "sol": [
         {
+         "p": "One equation already gives $y$, so put that expression into the other."
+        },
+        {
          "w": "$x + 2x + k = 5k$",
          "r": "Substitute for $y$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Substitution",
+           "if two expressions are equal, one can replace the other",
+           "$y$ is replaced by $2x + k$"
+          ]
+         ],
+         "y": "Equal things have the same value, so swapping them changes nothing."
         },
         {
          "w": "$x = \\dfrac{4k}{3}$",
@@ -723,6 +796,9 @@ window.UNITS.f4={
          "w": "$y = \\dfrac{11k}{3}$",
          "r": "Put $x$ back into $y = 2x + k$.",
          "m": "A1"
+        },
+        {
+         "k": "The two values add to $\\tfrac{15k}{3}$, which is $5k$."
         }
        ],
        "ans": "$\\left(\\dfrac{4k}{3}, \\dfrac{11k}{3}\\right)$"
@@ -733,6 +809,9 @@ window.UNITS.f4={
        "text": "For which $k$ is $x = 8$?",
        "sol": [
         {
+         "p": "Part (a) gives $x$ in terms of $k$, so set that expression equal to $8$."
+        },
+        {
          "w": "$\\dfrac{4k}{3} = 8$",
          "r": "Set $x = 8$.",
          "m": "M1"
@@ -741,6 +820,9 @@ window.UNITS.f4={
          "w": "$k = 6$",
          "r": "Multiply by $3$ and divide by $4$.",
          "m": "A1"
+        },
+        {
+         "k": "With $k = 6$ the point is $(8, 22)$, and $8 + 22 = 30$."
         }
        ],
        "ans": "$k = 6$"
@@ -1049,19 +1131,46 @@ window.UNITS.f4={
        "text": "Solve $\\dfrac{x}{2} + \\dfrac{y}{3} = 4$ and $\\dfrac{x}{4} - \\dfrac{y}{6} = 0$.",
        "sol": [
         {
+         "p": "Clear the fractions first. Then the $y$ terms are opposites and adding removes them."
+        },
+        {
          "w": "$3x + 2y = 24$",
          "r": "Multiply the first equation by $6$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Scaling an equation",
+           "multiplying both sides by the same nonzero number keeps the solutions",
+           "by $6$"
+          ]
+         ],
+         "y": "A balance stays level when everything on both sides is scaled alike."
         },
         {
          "w": "$3x - 2y = 0$",
          "r": "Multiply the second equation by $12$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Scaling an equation",
+           "multiplying both sides by the same nonzero number keeps the solutions",
+           "by $12$"
+          ]
+         ],
+         "y": "A balance stays level when everything on both sides is scaled alike."
         },
         {
          "w": "$6x = 24$, so $x = 4$",
          "r": "Add the equations to remove $y$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Adding equations",
+           "if $p = q$ and $r = s$, then $p + r = q + s$",
+           "the terms $2y$ and $-2y$ cancel"
+          ]
+         ],
+         "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
         },
         {
          "w": "$y = 6$",
@@ -1071,6 +1180,9 @@ window.UNITS.f4={
         {
          "f": "[[plot -2 10 -2 14 | line -1.5,12 | dash 1.5,0 | pt 4,6 e (4, 6)]]",
          "c": ""
+        },
+        {
+         "k": "In the first equation $\\tfrac42 + \\tfrac63 = 2 + 2$."
         }
        ],
        "ans": "$(4, 6)$"
@@ -1430,14 +1542,36 @@ window.UNITS.f4={
        "text": "For which $a$ are the lines parallel or the same?",
        "sol": [
         {
+         "p": "Lines that are parallel or identical have the same slope, so find the slope of each."
+        },
+        {
          "w": "$y = \\dfrac{a}{8}x - \\dfrac{b}{8}$",
          "r": "Rearrange the second equation.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "slope $\\tfrac{a}{8}$ and intercept $-\\tfrac{b}{8}$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "w": "$\\dfrac{a}{8} = \\dfrac34$, so $a = 6$",
          "r": "Match the slopes.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Parallel lines",
+           "$m_2 = m_1$",
+           "$m_1 = \\tfrac34$"
+          ]
+         ],
+         "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+        },
+        {
+         "k": "With $a = 6$ the second slope is $\\tfrac68$, which reduces to $\\tfrac34$."
         }
        ],
        "ans": "$a = 6$"
@@ -1448,13 +1582,24 @@ window.UNITS.f4={
        "text": "For $a = 6$, which $b$ gives infinitely many solutions, and which give none?",
        "sol": [
         {
+         "p": "The slopes now match, so the intercepts decide between no solution and infinitely many."
+        },
+        {
          "f": "[[plot -6 6 -4.5 4.5 | grid | line 0.75,2 | dash 0.75,-1]]",
          "c": "When a = 6 both lines have slope ¾. They are the same line only if the intercepts match."
         },
         {
          "w": "Intercepts: $-\\dfrac{b}{8} = 2$",
          "r": "Match the $y$-intercepts for one line.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Number of solutions of a system",
+           "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+           "both slopes are $\\tfrac34$"
+          ]
+         ],
+         "y": "Each solution is a point that the two lines share."
         },
         {
          "w": "$b = -16$ gives infinitely many",
@@ -1465,6 +1610,9 @@ window.UNITS.f4={
          "w": "Any $b \\ne -16$ gives none",
          "r": "The lines are then parallel and distinct.",
          "m": "R1"
+        },
+        {
+         "k": "With $b = -16$, dividing $6x - 8y = -16$ by $-8$ gives the first line."
         }
        ],
        "ans": "$b = -16$: infinitely many"
@@ -1503,27 +1651,44 @@ window.UNITS.f4={
       {
        "t": "the intersection point of the lines only",
        "fb": "The solution is usually a region.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for a single crossing point."
       },
       {
        "t": "the region with no shading",
        "fb": "That satisfies none of them.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the part that fails every inequality."
       },
       {
        "t": "every shaded region combined",
        "fb": "A point in one region only fails the others.",
-       "ok": false
+       "ok": false,
+       "y": "Counted points that satisfy only one inequality."
       }
      ],
      "sol": [
+      {
+       "p": "A system asks for all its statements together, so think about what a shaded region means."
+      },
       {
        "f": "[[plot -6 6 -4.5 4.5 | grid | half 1,0 >= | half -1,2 >]]",
        "c": "The darkest region, where the two shaded regions overlap, is the solution."
       },
       {
        "w": "Every inequality must hold",
-       "r": "Recall what a system means."
+       "r": "Recall what a system means.",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "the region common to all shadings"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
+      },
+      {
+       "k": "A point in only one shading breaks the other inequality."
       }
      ],
      "marks": 1
@@ -1537,7 +1702,8 @@ window.UNITS.f4={
       {
        "t": "No, the second is false",
        "fb": "$1 > 0$ is true.",
-       "ok": false
+       "ok": false,
+       "y": "Judged the second statement false although $1$ is above $0$."
       },
       {
        "t": "Yes, both are true",
@@ -1547,22 +1713,38 @@ window.UNITS.f4={
       {
        "t": "Only if the lines are solid",
        "fb": "The point is not on either line.",
-       "ok": false
+       "ok": false,
+       "y": "Tied the answer to the line style instead of testing."
       },
       {
        "t": "No, the first is false",
        "fb": "$1 \\le 2$ is true.",
-       "ok": false
+       "ok": false,
+       "y": "Judged the first statement false although $1$ is below $2$."
       }
      ],
      "sol": [
+      {
+       "p": "Put the point into each inequality separately."
+      },
       {
        "f": "[[plot -3 5 -2 4 | grid | half 2,0 <= | half -1,1 > | pt 1,1 e (1, 1)]]",
        "c": "(1, 1) is in the overlap."
       },
       {
        "w": "$1 \\le 2$ and $1 > 0$",
-       "r": "Test the point in both."
+       "r": "Test the point in both.",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "$x = 1$ and $y = 1$"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
+      },
+      {
+       "k": "On the graph the point sits in the darkest region."
       }
      ],
      "marks": 1
@@ -1576,7 +1758,8 @@ window.UNITS.f4={
       {
        "t": "one solution",
        "fb": "The boundary lines are parallel.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that two boundary lines must meet."
       },
       {
        "t": "no solution",
@@ -1586,22 +1769,38 @@ window.UNITS.f4={
       {
        "t": "every point",
        "fb": "Some points fail both.",
-       "ok": false
+       "ok": false,
+       "y": "Took \"and\" to mean either one."
       },
       {
        "t": "the strip between the lines",
        "fb": "The strip is below the upper line and above the lower one only if the signs were switched.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the sides that the two symbols choose."
       }
      ],
      "sol": [
+      {
+       "p": "Compare the two boundaries: is there room to be above one and below the other?"
+      },
       {
        "f": "[[plot -6 6 -4.5 4.5 | grid | half 1,3 > | half 1,-1 <]]",
        "c": "The two shaded regions never overlap."
       },
       {
        "w": "$x + 3 > x - 1$ for all $x$",
-       "r": "Compare the two boundaries."
+       "r": "Compare the two boundaries.",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "$y$ would be above $x + 3$ and below $x - 1$"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
+      },
+      {
+       "k": "At $x = 0$ this asks for $y > 3$ and $y < -1$ at once."
       }
      ],
      "marks": 1
@@ -1619,9 +1818,20 @@ window.UNITS.f4={
        "text": "Is $(3, 2)$ a solution?",
        "sol": [
         {
+         "p": "Substitute the point into each inequality; both must hold."
+        },
+        {
          "w": "$3 + 2 = 5 \\le 6$ and $2 \\ge 2$",
          "r": "Test both inequalities.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "System of inequalities",
+           "a solution makes every inequality true at the same time",
+           "$x = 3$ and $y = 2$"
+          ]
+         ],
+         "y": "On a graph these are the points where all the shadings overlap."
         },
         {
          "w": "Yes",
@@ -1631,6 +1841,9 @@ window.UNITS.f4={
         {
          "f": "[[plot -2 10 -1 8 | grid | half -1,6 <= | half 0,2 >= | pt 3,2 n (3, 2)]]",
          "c": "(3, 2) is in the overlap. Its edge is included."
+        },
+        {
+         "k": "The point is on the line $y = 2$, which this symbol allows."
         }
        ],
        "ans": "Yes"
@@ -1641,9 +1854,20 @@ window.UNITS.f4={
        "text": "Is $(5, 3)$ a solution?",
        "sol": [
         {
+         "p": "Test the inequalities one at a time. A single failure settles it."
+        },
+        {
          "w": "$5 + 3 = 8 > 6$",
          "r": "Test the first inequality.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "System of inequalities",
+           "a solution makes every inequality true at the same time",
+           "$x = 5$ and $y = 3$"
+          ]
+         ],
+         "y": "On a graph these are the points where all the shadings overlap."
         },
         {
          "w": "No",
@@ -1653,6 +1877,9 @@ window.UNITS.f4={
         {
          "f": "[[plot -2 10 -1 8 | grid | half -1,6 <= | half 0,2 >= | pt 5,3 e (5, 3)]]",
          "c": "(5, 3) is outside the overlap."
+        },
+        {
+         "k": "The second inequality holds, since $3 \\ge 2$, but that is not enough."
         }
        ],
        "ans": "No"
@@ -1673,19 +1900,49 @@ window.UNITS.f4={
        "text": "Write the system whose solution is the region above both lines.",
        "sol": [
         {
+         "p": "For each boundary decide the symbol from the line style and the side."
+        },
+        {
          "w": "$y \\ge x$",
          "r": "Solid boundary, shaded above.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Boundary line",
+           "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+           "$y = x$ is solid"
+          ]
+         ],
+         "y": "A solid line says that the points on it are solutions too."
         },
         {
          "w": "$y > -x + 2$",
          "r": "Dashed boundary, shaded above.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Boundary line",
+           "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+           "$y = -x + 2$ is dashed"
+          ]
+         ],
+         "y": "A dashed line shows where the region ends, without counting its points."
         },
         {
          "w": "A solution must satisfy both",
          "r": "State what the overlap means.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "System of inequalities",
+           "a solution makes every inequality true at the same time",
+           "the region above both lines"
+          ]
+         ],
+         "y": "On a graph these are the points where all the shadings overlap."
+        },
+        {
+         "k": "The point $(0, 5)$ lies above both lines and satisfies both statements."
         }
        ],
        "ans": "$y \\ge x$ and $y > -x + 2$"
@@ -1706,14 +1963,36 @@ window.UNITS.f4={
        "text": "Write a system for $x$ and $y$.",
        "sol": [
         {
+         "p": "One inequality counts the cakes and the other counts the money."
+        },
+        {
          "w": "$x + y \\le 40$",
          "r": "Limit on the number of cakes.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"at most\" $40$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
         },
         {
          "w": "$30x + 75y \\ge 1500$, with $x, y \\ge 0$",
          "r": "Minimum earnings.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"at least\" $1500$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+        },
+        {
+         "k": "Twenty of each size makes $40$ cakes and earns $2100$ baht."
         }
        ],
        "ans": "$x + y \\le 40$, $30x + 75y \\ge 1500$"
@@ -1724,6 +2003,9 @@ window.UNITS.f4={
        "text": "If $28$ small cakes are made, which values of $y$ work?",
        "sol": [
         {
+         "p": "With $28$ small cakes, each inequality limits $y$. Keep the values that pass both."
+        },
+        {
          "w": "$28 + y \\le 40$, so $y \\le 12$",
          "r": "Use the number limit.",
          "m": "M1"
@@ -1731,7 +2013,15 @@ window.UNITS.f4={
         {
          "w": "$840 + 75y \\ge 1500$, so $y \\ge 8.8$",
          "r": "Use the earnings limit.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "System of inequalities",
+           "a solution makes every inequality true at the same time",
+           "with $x = 28$"
+          ]
+         ],
+         "y": "On a graph these are the points where all the shadings overlap."
         },
         {
          "w": "$y = 9, 10, 11, 12$",
@@ -1741,6 +2031,9 @@ window.UNITS.f4={
         {
          "f": "[[plot 0 45 0 45 | half -1,40 <= | half -0.4,20 >= | seg 28,8.8 28,12 | va 28 | xl small cakes x | yl large cakes y]]",
          "c": "On the line x = 28, the overlap runs from y = 8.8 to y = 12."
+        },
+        {
+         "k": "Eight large cakes would earn only $1440$ baht in total."
         }
        ],
        "ans": "$9$ to $12$"
@@ -1972,23 +2265,40 @@ window.UNITS.f4={
     {
      "t": "$(1, 5)$",
      "fb": "$5$ is greater than $4$.",
-     "ok": false
+     "ok": false,
+     "y": "Checked only one of the two inequalities."
     },
     {
      "t": "$(3, 1)$",
      "fb": "$1$ is not greater than $3$.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the two coordinates."
     },
     {
      "t": "$(2, 2)$",
      "fb": "$y > x$ is strict, and $2$ is not greater than $2$.",
-     "ok": false
+     "ok": false,
+     "y": "Treated the strict symbol as allowing equality."
     }
    ],
    "sol": [
     {
+     "p": "Each option must pass both tests, so try them in turn."
+    },
+    {
      "w": "$3 > 1$ is true and $3 \\le 4$ is true",
-     "r": "A solution must satisfy both inequalities."
+     "r": "A solution must satisfy both inequalities.",
+     "rules": [
+      [
+       "System of inequalities",
+       "a solution makes every inequality true at the same time",
+       "$x = 1$ and $y = 3$"
+      ]
+     ],
+     "y": "On a graph these are the points where all the shadings overlap."
+    },
+    {
+     "k": "The point is above the line $y = x$ and below the line $y = 4$."
     }
    ],
    "marks": 1,
@@ -2010,14 +2320,28 @@ window.UNITS.f4={
      "text": "Draw both lines on the same axes.",
      "sol": [
       {
+       "p": "Two points fix a line. Choose easy values for each equation."
+      },
+      {
        "w": "Points for $y = \\dfrac12 x - 1$: $(0, -1)$, $(4, 1)$. For $y = -x + 5$: $(0, 5)$, $(5, 0)$.",
        "r": "Find two points on each line.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Point on a line",
+         "a point is on a line when its coordinates make the equation true",
+         "each pair fits its own equation"
+        ]
+       ],
+       "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
       },
       {
        "w": "[[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 s (4, 1)]]",
        "r": "Draw both lines through their points.",
        "m": "A1"
+      },
+      {
+       "k": "The first line rises and the second falls, so they must cross once."
       }
      ],
      "ans": "two lines crossing at $(4, 1)$"
@@ -2028,14 +2352,28 @@ window.UNITS.f4={
      "text": "Write the solution and check it.",
      "sol": [
       {
+       "p": "The crossing point lies on both lines, so it solves both equations."
+      },
+      {
        "w": "$(4, 1)$",
        "r": "Read the point where the lines cross.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "the common point"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
       },
       {
        "w": "$1 = \\dfrac12 (4) - 1$ and $1 = -4 + 5$",
        "r": "Substitute into both equations.",
        "m": "R1"
+      },
+      {
+       "k": "The point also appears in the list of points for the first line."
       }
      ],
      "ans": "$(4, 1)$"
@@ -2060,14 +2398,33 @@ window.UNITS.f4={
      "text": "Solve $y = \\dfrac12 x - 1$ and $y = \\dfrac34 x - 3$.",
      "sol": [
       {
+       "p": "Both equations give $y$. Set them equal and clear the fractions."
+      },
+      {
        "w": "$\\dfrac12 x - 1 = \\dfrac34 x - 3$",
        "r": "Set the two expressions for $y$ equal.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "both expressions equal $y$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
        "w": "$2x - 4 = 3x - 12$",
        "r": "Multiply every term by $4$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "by $4$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
       },
       {
        "w": "$x = 8$",
@@ -2078,6 +2435,9 @@ window.UNITS.f4={
        "w": "$(8, 3)$",
        "r": "Substitute $x = 8$ into either equation.",
        "m": "A1"
+      },
+      {
+       "k": "The second equation also gives $6 - 3 = 3$."
       }
      ],
      "ans": "$(8, 3)$"
@@ -2102,24 +2462,54 @@ window.UNITS.f4={
      "text": "Solve $\\dfrac x2 + \\dfrac y3 = 4$ and $x - y = 3$.",
      "sol": [
       {
+       "p": "Clear the fractions, then make the $y$ terms opposites so that adding removes them."
+      },
+      {
        "w": "$3x + 2y = 24$",
        "r": "Multiply the first equation by $6$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "by $6$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
       },
       {
        "w": "$2x - 2y = 6$",
        "r": "Multiply the second equation by $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "by $2$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
       },
       {
        "w": "$5x = 30$, so $x = 6$",
        "r": "Add the two new equations.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "$2y$ and $-2y$ cancel"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
       },
       {
        "w": "$(6, 3)$",
        "r": "Use $x - y = 3$ to find $y$.",
        "m": "A1"
+      },
+      {
+       "k": "Put back, $\\tfrac62 + \\tfrac33 = 3 + 1$."
       }
      ],
      "ans": "$(6, 3)$"
@@ -2144,14 +2534,36 @@ window.UNITS.f4={
      "text": "Find $k$ so that there is no solution.",
      "sol": [
       {
+       "p": "No solution means parallel lines: equal slopes with different intercepts."
+      },
+      {
        "w": "$y = -\\dfrac k2 x + 3$",
        "r": "Solve the first equation for $y$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "slope $-\\tfrac{k}{2}$ and intercept $3$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$-\\dfrac k2 = 3$, so $k = -6$",
        "r": "Equal slopes and different intercepts give parallel lines.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "the intercepts $3$ and $1$ differ"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "k": "With $k = -6$ the first line reads $y = 3x + 3$."
       }
      ],
      "ans": "$k = -6$"
@@ -2162,6 +2574,9 @@ window.UNITS.f4={
      "text": "Find $k$ so that the solution has $x = 1$.",
      "sol": [
       {
+       "p": "The value of $x$ is known, so the second equation gives $y$ first."
+      },
+      {
        "w": "$y = 3(1) + 1 = 4$",
        "r": "Use the second equation to find $y$.",
        "m": "M1"
@@ -2169,7 +2584,18 @@ window.UNITS.f4={
       {
        "w": "$k(1) + 2(4) = 6$, so $k = -2$",
        "r": "Substitute into the first equation.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "the point $(1, 4)$ fits both equations"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
+      },
+      {
+       "k": "The equation $-2x + 2y = 6$ holds at $(1, 4)$."
       }
      ],
      "ans": "$k = -2$"
@@ -2194,14 +2620,28 @@ window.UNITS.f4={
      "text": "Is $(1, 1)$ a solution? Show how you know.",
      "sol": [
       {
+       "p": "Put the point into both statements."
+      },
+      {
        "w": "$1 \\ge 1 - 2$ is true and $1 < -1 + 4$ is true",
        "r": "Substitute the point into both inequalities.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "$x = 1$ and $y = 1$"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
       },
       {
        "w": "Yes",
        "r": "Both statements are true.",
        "m": "R1"
+      },
+      {
+       "k": "It is above the first line and below the second one."
       }
      ],
      "ans": "Yes"
@@ -2212,14 +2652,28 @@ window.UNITS.f4={
      "text": "Graph the solution region.",
      "sol": [
       {
+       "p": "Draw each boundary in its style, shade its side, and keep the common part."
+      },
+      {
        "w": "Solid line $y = x - 2$, shade above; dashed line $y = -x + 4$, shade below",
        "r": "$\\ge$ uses a solid line, $<$ a dashed line.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Boundary line",
+         "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+         "one of each style"
+        ]
+       ],
+       "y": "The style tells a reader whether points on the line are solutions."
       },
       {
        "w": "[[plot -3 7 -4 7 | grid | half 1,-2 >= | half -1,4 < ]]",
        "r": "The solution is where the two shadings overlap.",
        "m": "A1"
+      },
+      {
+       "k": "The point $(1, 1)$ from (a) lies in the overlap."
       }
      ],
      "ans": "the overlap of the two shadings"
@@ -2244,9 +2698,20 @@ window.UNITS.f4={
      "text": "Find the corner where $y = x$ and $y = -x + 6$ meet.",
      "sol": [
       {
+       "p": "At the corner both lines share a point, so set their expressions equal."
+      },
+      {
        "w": "$x = -x + 6$",
        "r": "Set the two expressions equal.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "both expressions equal $y$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
        "w": "$x = 3$",
@@ -2257,6 +2722,9 @@ window.UNITS.f4={
        "w": "$(3, 3)$",
        "r": "Substitute into $y = x$.",
        "m": "A1"
+      },
+      {
+       "k": "The second line gives $-3 + 6 = 3$ there too."
       }
      ],
      "ans": "$(3, 3)$"
@@ -2267,9 +2735,20 @@ window.UNITS.f4={
      "text": "Find the area of the triangle.",
      "sol": [
       {
+       "p": "Use the two corners on the axis as the base and the top corner for the height."
+      },
+      {
        "w": "Corners $(0, 0)$ and $(6, 0)$ on the $x$-axis",
        "r": "Set $y = 0$ in each equation.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "on the $x$-axis"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
       },
       {
        "w": "Base $6$ and height $3$",
@@ -2279,7 +2758,18 @@ window.UNITS.f4={
       {
        "w": "Area $\\dfrac12 \\times 6 \\times 3 = 9$ square units",
        "r": "Half of base times height.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "base $6$ and height $3$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
+      },
+      {
+       "k": "The triangle fills half of a $6$ by $3$ rectangle."
       }
      ],
      "ans": "$9$"
@@ -2305,14 +2795,36 @@ window.UNITS.f4={
      "text": "Write a system of inequalities.",
      "sol": [
       {
+       "p": "One inequality is about money and one is about the number of items."
+      },
+      {
        "w": "$20x + 40y \\le 200$",
        "r": "The cost cannot be more than the money.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at most\" $200$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
       },
       {
        "w": "$x + y \\ge 6$",
        "r": "There are at least $6$ items.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at least\" $6$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "k": "Six drinks alone cost $120$ baht and satisfy both."
       }
      ],
      "ans": "$20x + 40y \\le 200$, $x + y \\ge 6$"
@@ -2323,14 +2835,28 @@ window.UNITS.f4={
      "text": "Can Ana buy $4$ drinks and $3$ sandwiches?",
      "sol": [
       {
+       "p": "Test the order in both inequalities."
+      },
+      {
        "w": "$20(4) + 40(3) = 200 \\le 200$ and $4 + 3 = 7 \\ge 6$",
        "r": "Check both inequalities.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "$x = 4$ and $y = 3$"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
       },
       {
        "w": "Yes",
        "r": "Both are true.",
        "m": "R1"
+      },
+      {
+       "k": "The order uses every baht of the $200$."
       }
      ],
      "ans": "Yes"
@@ -2341,6 +2867,9 @@ window.UNITS.f4={
      "text": "Find the point where Ana uses all the money on exactly $6$ items.",
      "sol": [
       {
+       "p": "\"All the money\" and \"exactly $6$ items\" turn both statements into equations."
+      },
+      {
        "w": "$20x + 40y = 200$ and $x + y = 6$",
        "r": "Turn both inequalities into equations.",
        "m": "M1"
@@ -2348,12 +2877,23 @@ window.UNITS.f4={
       {
        "w": "$y = 4$",
        "r": "Substitute $x = 6 - y$: $120 + 20y = 200$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$x = 6 - y$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
        "w": "$(2, 4)$: $2$ drinks and $4$ sandwiches",
        "r": "Use $x = 6 - y$.",
        "m": "A1"
+      },
+      {
+       "k": "Two drinks and four sandwiches cost $40 + 160$ baht."
       }
      ],
      "ans": "$(2, 4)$"
@@ -2601,17 +3141,20 @@ window.UNITS.f4={
     {
      "t": "$y \\le x$ and $x < 3$",
      "fb": "That region is below the line $y = x$.",
-     "ok": false
+     "ok": false,
+     "y": "Shaded the wrong side of the slanted line."
     },
     {
      "t": "$y > x$ and $x \\le 3$",
      "fb": "The line styles do not match.",
-     "ok": false
+     "ok": false,
+     "y": "Ignored which of the two lines is dashed."
     },
     {
      "t": "$y \\ge x$ and $x > 3$",
      "fb": "That region is right of $x = 3$.",
-     "ok": false
+     "ok": false,
+     "y": "Shaded the wrong side of the vertical line."
     },
     {
      "t": "$y \\ge x$ and $x < 3$",
@@ -2621,8 +3164,22 @@ window.UNITS.f4={
    ],
    "sol": [
     {
+     "p": "Take one boundary at a time: its style gives the symbol and its shading gives the direction."
+    },
+    {
      "w": "Solid line $y = x$ shaded above, dashed line $x = 3$ shaded left",
-     "r": "Read the line style and the side of each."
+     "r": "Read the line style and the side of each.",
+     "rules": [
+      [
+       "Boundary line",
+       "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+       "solid for $y = x$ and dashed for $x = 3$"
+      ]
+     ],
+     "y": "The style tells a reader whether points on the line are solutions."
+    },
+    {
+     "k": "The point $(0, 2)$ is shaded, with $2 \\ge 0$ and $0 < 3$."
     }
    ],
    "marks": 1,
@@ -2644,14 +3201,28 @@ window.UNITS.f4={
      "text": "For how many items do the shops charge the same?",
      "sol": [
       {
+       "p": "Equal charges mean the two expressions for $y$ are equal."
+      },
+      {
        "w": "$2x + 3 = \\dfrac12 x + 6$",
        "r": "Set the two costs equal.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "both expressions equal the cost $y$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
        "w": "$x = 2$",
        "r": "Solve $\\dfrac32 x = 3$.",
        "m": "A1"
+      },
+      {
+       "k": "Each shop charges $7$ baht for two items."
       }
      ],
      "ans": "$2$"
@@ -2662,6 +3233,9 @@ window.UNITS.f4={
      "text": "Which shop is cheaper for $5$ items, and by how much?",
      "sol": [
       {
+       "p": "Work out each cost at five items and subtract."
+      },
+      {
        "w": "A: $13$ baht, B: $8.5$ baht",
        "r": "Substitute $x = 5$.",
        "m": "M1"
@@ -2670,6 +3244,9 @@ window.UNITS.f4={
        "w": "Shop B, by $4.5$ baht",
        "r": "Subtract.",
        "m": "A1"
+      },
+      {
+       "k": "Past the crossing at $2$ items, the flatter line stays lower."
       }
      ],
      "ans": "Shop B, $4.5$ baht"
@@ -2694,14 +3271,33 @@ window.UNITS.f4={
      "text": "Solve $x = \\dfrac23 y + 1$ and $3x + y = 12$.",
      "sol": [
       {
+       "p": "The first equation gives $x$, so put that expression into the second."
+      },
+      {
        "w": "$3\\left(\\dfrac23 y + 1\\right) + y = 12$",
        "r": "Substitute the first equation into the second.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$x$ is replaced by $\\tfrac23 y + 1$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
        "w": "$3y + 3 = 12$",
        "r": "Multiply out the bracket.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3$ multiplies $\\tfrac23 y$ and $1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$y = 3$",
@@ -2712,6 +3308,9 @@ window.UNITS.f4={
        "w": "$(3, 3)$",
        "r": "Substitute $y = 3$ to find $x$.",
        "m": "A1"
+      },
+      {
+       "k": "Both $3 = \\tfrac23 (3) + 1$ and $9 + 3 = 12$ hold."
       }
      ],
      "ans": "$(3, 3)$"
@@ -2736,24 +3335,54 @@ window.UNITS.f4={
      "text": "Solve $0.5x + 0.2y = 3.1$ and $1.5x - y = 4.5$.",
      "sol": [
       {
+       "p": "Turn the decimals into whole numbers, then add so that the $y$ terms cancel."
+      },
+      {
        "w": "$5x + 2y = 31$",
        "r": "Multiply the first equation by $10$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "by $10$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
       },
       {
        "w": "$3x - 2y = 9$",
        "r": "Multiply the second equation by $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "by $2$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
       },
       {
        "w": "$8x = 40$, so $x = 5$",
        "r": "Add the two new equations.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "$2y$ and $-2y$ cancel"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
       },
       {
        "w": "$(5, 3)$",
        "r": "Substitute $x = 5$ to find $y$.",
        "m": "A1"
+      },
+      {
+       "k": "The first equation reads $2.5 + 0.6 = 3.1$."
       }
      ],
      "ans": "$(5, 3)$"
@@ -2778,14 +3407,36 @@ window.UNITS.f4={
      "text": "How many solutions does the system have?",
      "sol": [
       {
+       "p": "Write line $p$ in the same form as line $q$ and compare them."
+      },
+      {
        "w": "$6x - 4y = 8$ gives $y = 1.5x - 2$",
        "r": "Solve for $y$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "slope $1.5$ and intercept $-2$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "Infinitely many",
        "r": "The lines are the same.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "one line written twice"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "k": "The point $(2, 1)$ satisfies both forms."
       }
      ],
      "ans": "Infinitely many"
@@ -2796,14 +3447,36 @@ window.UNITS.f4={
      "text": "A third line $r$ has slope $1.5$ and passes through $(0, 4)$. How many solutions do $p$ and $r$ have together?",
      "sol": [
       {
+       "p": "Compare the slope and intercept of $r$ with those of $p$."
+      },
+      {
        "w": "$r$ is $y = 1.5x + 4$",
        "r": "Use the slope and intercept.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "slope $1.5$ and intercept $4$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "none",
        "r": "It is parallel to $p$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "equal slopes, intercepts $-2$ and $4$"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "k": "At every $x$ line $r$ is $6$ above line $p$."
       }
      ],
      "ans": "none"
@@ -2828,14 +3501,36 @@ window.UNITS.f4={
      "text": "Write two inequalities for $x$ boys and $y$ girls.",
      "sol": [
       {
+       "p": "One statement counts helpers and one counts money."
+      },
+      {
        "w": "$x + y \\ge 5$",
        "r": "At least $5$ helpers.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at least\" $5$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
       },
       {
        "w": "$40x + 60y \\le 360$",
        "r": "The money cannot be more than $360$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at most\" $360$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "k": "Five boys would cost $200$ baht and meet both conditions."
       }
      ],
      "ans": "$x + y \\ge 5$, $40x + 60y \\le 360$"
@@ -2846,14 +3541,28 @@ window.UNITS.f4={
      "text": "Is $(3, 3)$ a solution? Explain.",
      "sol": [
       {
+       "p": "Test three of each in both inequalities."
+      },
+      {
        "w": "$3 + 3 = 6 \\ge 5$ and $120 + 180 = 300 \\le 360$",
        "r": "Check both inequalities.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "$x = 3$ and $y = 3$"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
       },
       {
        "w": "Yes",
        "r": "Both are true.",
        "m": "R1"
+      },
+      {
+       "k": "The club would still have $60$ baht left."
       }
      ],
      "ans": "Yes"
@@ -2878,9 +3587,20 @@ window.UNITS.f4={
      "text": "Find where $y = 2x$ and $x + y = 9$ meet.",
      "sol": [
       {
+       "p": "One equation gives $y$ directly, so substitute it into the other."
+      },
+      {
        "w": "$x + 2x = 9$",
        "r": "Substitute $y = 2x$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$y$ is replaced by $2x$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
        "w": "$x = 3$",
@@ -2891,6 +3611,9 @@ window.UNITS.f4={
        "w": "$(3, 6)$",
        "r": "Use $y = 2x$.",
        "m": "A1"
+      },
+      {
+       "k": "The coordinates $3$ and $6$ add to $9$."
       }
      ],
      "ans": "$(3, 6)$"
@@ -2901,9 +3624,20 @@ window.UNITS.f4={
      "text": "Find the area of the triangle.",
      "sol": [
       {
+       "p": "Take the side on the $y$-axis as the base. The height then goes sideways."
+      },
+      {
        "w": "Corners $(0, 0)$ and $(0, 9)$ on the $y$-axis",
        "r": "Put $x = 0$ in each equation.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "on the $y$-axis"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
       },
       {
        "w": "Base $9$ and height $3$",
@@ -2913,7 +3647,18 @@ window.UNITS.f4={
       {
        "w": "Area $\\dfrac12 \\times 9 \\times 3 = 13.5$ square units",
        "r": "Half of base times height.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "base $9$ and height $3$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
+      },
+      {
+       "k": "A $9$ by $3$ rectangle has area $27$, twice as much."
       }
      ],
      "ans": "$13.5$"
@@ -2939,14 +3684,36 @@ window.UNITS.f4={
      "text": "Write a system.",
      "sol": [
       {
+       "p": "Find each speed over the ground. The river adds going down and takes away coming back."
+      },
+      {
        "w": "$x + y = 12$",
        "r": "Down the river, $24 \\div 2 = 12$ km/h.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Speed",
+         "$\\text{speed} = \\dfrac{\\text{distance}}{\\text{time}}$",
+         "$24$ km in $2$ hours"
+        ]
+       ],
+       "y": "Speed is the distance covered in one unit of time."
       },
       {
        "w": "$x - y = 8$",
        "r": "Up the river, $24 \\div 3 = 8$ km/h.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Speed",
+         "$\\text{speed} = \\dfrac{\\text{distance}}{\\text{time}}$",
+         "$24$ km in $3$ hours"
+        ]
+       ],
+       "y": "Speed is the distance covered in one unit of time."
+      },
+      {
+       "k": "The trip down is faster, as it should be with the river helping."
       }
      ],
      "ans": "$x + y = 12$, $x - y = 8$"
@@ -2957,9 +3724,20 @@ window.UNITS.f4={
      "text": "Find both speeds.",
      "sol": [
       {
+       "p": "The $y$ terms are opposites, so add the equations."
+      },
+      {
        "w": "$2x = 20$",
        "r": "Add the two equations.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "$y$ and $-y$ cancel"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
       },
       {
        "w": "$x = 10$",
@@ -2970,6 +3748,9 @@ window.UNITS.f4={
        "w": "$y = 2$",
        "r": "Use $x + y = 12$.",
        "m": "A1"
+      },
+      {
+       "k": "At $8$ km/h upstream, three hours covers the $24$ km."
       }
      ],
      "ans": "boat $10$ km/h, river $2$ km/h"
@@ -2980,14 +3761,28 @@ window.UNITS.f4={
      "text": "For safety, $x + y$ must be less than $15$ and $x - y$ greater than $5$. Is this trip safe? Explain.",
      "sol": [
       {
+       "p": "Compare the two speeds found with the two safety limits."
+      },
+      {
        "w": "$12 < 15$ and $8 > 5$",
        "r": "Test the two inequalities with the values found.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "$x = 10$ and $y = 2$"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
       },
       {
        "w": "Yes",
        "r": "Both are true.",
        "m": "R1"
+      },
+      {
+       "k": "There is $3$ km/h to spare under each limit."
       }
      ],
      "ans": "Yes"

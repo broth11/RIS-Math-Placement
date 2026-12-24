@@ -2637,8 +2637,7 @@ window.UNITS.f3={
          "$a(b \\pm c) = ab \\pm ac$",
          "$-2$ multiplies $x$ and $1$"
         ]
-       ],
-       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+       ]
       },
       {
        "w": "$12 \\le 6x$",

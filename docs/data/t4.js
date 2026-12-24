@@ -1934,8 +1934,7 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "opposite $60$, adjacent $d$"
           ]
-         ],
-         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         ]
         },
         {
          "w": "$d = 427$ m",
@@ -2713,8 +2712,7 @@ window.UNITS.t4={
            "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
            ""
           ]
-         ],
-         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness.\nThe inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+         ]
         },
         {
          "w": "Bearing $053^\\circ$",

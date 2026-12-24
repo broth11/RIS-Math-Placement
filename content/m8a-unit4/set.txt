@@ -5,61 +5,94 @@
 @@mcq 5 | Test a point
 Which point is a solution of both $y > x$ and $y \le 4$?
 * $(1, 3)$ :: $3 > 1$ and $3 \le 4$.
-- $(3, 1)$ :: $1$ is not greater than $3$.
-- $(2, 2)$ :: $y > x$ is strict, and $2$ is not greater than $2$.
-- $(1, 5)$ :: $5$ is greater than $4$.
+- $(3, 1)$ :: $1$ is not greater than $3$. ::: Swapped the two coordinates.
+- $(2, 2)$ :: $y > x$ is strict, and $2$ is not greater than $2$. ::: Treated the strict symbol as allowing equality.
+- $(1, 5)$ :: $5$ is greater than $4$. ::: Checked only one of the two inequalities.
+~plan Each option must pass both tests, so try them in turn.
 >> $3 > 1$ is true and $3 \le 4$ is true || A solution must satisfy both inequalities.
+~rule System of inequalities | $x = 1$ and $y = 3$
+~check The point is above the line $y = x$ and below the line $y = 4$.
 ?? 3>1 and 3<=4
 @@frq 1 | On-level | Lines with fractions
 The system is $y = \dfrac12 x - 1$ and $y = -x + 5$.
 (a) [2] Draw both lines on the same axes.
+~plan Two points fix a line. Choose easy values for each equation.
 >> Points for $y = \dfrac12 x - 1$: $(0, -1)$, $(4, 1)$. For $y = -x + 5$: $(0, 5)$, $(5, 0)$. || Find two points on each line. || M1
+~rule Point on a line | each pair fits its own equation
 >> [[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 s (4, 1)]] || Draw both lines through their points. || A1
+~check The first line rises and the second falls, so they must cross once.
 = two lines crossing at $(4, 1)$
 ?? R(1,2)*4-1==1
 (b) [2] Write the solution and check it.
+~plan The crossing point lies on both lines, so it solves both equations.
 >> $(4, 1)$ || Read the point where the lines cross. || A1
+~rule Solution of a system | the common point
 >> $1 = \dfrac12 (4) - 1$ and $1 = -4 + 5$ || Substitute into both equations. || R1
+~skip rule: this substitutes to confirm
+~check The point also appears in the list of points for the first line.
 = $(4, 1)$
 ?? -4+5==1
 @@frq 2 | On-level | Two fraction lines
 (a) [4] Solve $y = \dfrac12 x - 1$ and $y = \dfrac34 x - 3$.
+~plan Both equations give $y$. Set them equal and clear the fractions.
 >> $\dfrac12 x - 1 = \dfrac34 x - 3$ || Set the two expressions for $y$ equal. || M1
+~rule Substitution | both expressions equal $y$
 >> $2x - 4 = 3x - 12$ || Multiply every term by $4$. || M1
+~rule Scaling an equation | by $4$
 >> $x = 8$ || Solve for $x$. || A1
 >> $(8, 3)$ || Substitute $x = 8$ into either equation. || A1
+~check The second equation also gives $6 - 3 = 3$.
 = $(8, 3)$
 ?? R(1,2)*8-1==3 and R(3,4)*8-3==3
 @@frq 3 | On-level | Clear the fractions
 (a) [4] Solve $\dfrac x2 + \dfrac y3 = 4$ and $x - y = 3$.
+~plan Clear the fractions, then make the $y$ terms opposites so that adding removes them.
 >> $3x + 2y = 24$ || Multiply the first equation by $6$. || M1
+~rule Scaling an equation | by $6$
 >> $2x - 2y = 6$ || Multiply the second equation by $2$. || M1
+~rule Scaling an equation | by $2$
 >> $5x = 30$, so $x = 6$ || Add the two new equations. || A1
+~rule Adding equations | $2y$ and $-2y$ cancel
 >> $(6, 3)$ || Use $x - y = 3$ to find $y$. || A1
+~check Put back, $\tfrac62 + \tfrac33 = 3 + 1$.
 = $(6, 3)$
 ?? R(6,2)+R(3,3)==4 and 6-3==3
 @@frq 4 | On-level | A letter in a system
 The system is $kx + 2y = 6$ and $y = 3x + 1$.
 (a) [2] Find $k$ so that there is no solution.
+~plan No solution means parallel lines: equal slopes with different intercepts.
 >> $y = -\dfrac k2 x + 3$ || Solve the first equation for $y$. || M1
+~rule Slope-intercept form | slope $-\tfrac{k}{2}$ and intercept $3$
 >> $-\dfrac k2 = 3$, so $k = -6$ || Equal slopes and different intercepts give parallel lines. || A1
+~rule Number of solutions of a system | the intercepts $3$ and $1$ differ
+~check With $k = -6$ the first line reads $y = 3x + 3$.
 = $k = -6$
 ?? -R(-6,2)==3
 (b) [2] Find $k$ so that the solution has $x = 1$.
+~plan The value of $x$ is known, so the second equation gives $y$ first.
 >> $y = 3(1) + 1 = 4$ || Use the second equation to find $y$. || M1
 >> $k(1) + 2(4) = 6$, so $k = -2$ || Substitute into the first equation. || A1
+~rule Solution of a system | the point $(1, 4)$ fits both equations
+~check The equation $-2x + 2y = 6$ holds at $(1, 4)$.
 = $k = -2$
 ?? -2+8==6
 @@frq 5 | On-level | Graph two inequalities
 The system is $y \ge x - 2$ and $y < -x + 4$.
 (a) [2] Is $(1, 1)$ a solution? Show how you know.
+~plan Put the point into both statements.
 >> $1 \ge 1 - 2$ is true and $1 < -1 + 4$ is true || Substitute the point into both inequalities. || M1
+~rule System of inequalities | $x = 1$ and $y = 1$
 >> Yes || Both statements are true. || R1
+~check It is above the first line and below the second one.
 = Yes
 ?? 1>=-1 and 1<3
 (b) [2] Graph the solution region.
+~plan Draw each boundary in its style, shade its side, and keep the common part.
 >> Solid line $y = x - 2$, shade above; dashed line $y = -x + 4$, shade below || $\ge$ uses a solid line, $<$ a dashed line. || M1
+~rule Boundary line | one of each style
+~why The style tells a reader whether points on the line are solutions.
 >> [[plot -3 7 -4 7 | grid | half 1,-2 >= | half -1,4 < ]] || The solution is where the two shadings overlap. || A1
+~check The point $(1, 1)$ from (a) lies in the overlap.
 = the overlap of the two shadings
 @@frq 2,3 | Multistage | A triangle from lines
 The lines $y = x$, $y = -x + 6$ and the $x$-axis make a triangle.
@@ -67,31 +100,48 @@ The lines $y = x$, $y = -x + 6$ and the $x$-axis make a triangle.
 [[plot -1 7 -1 5 | grid | line 1,0 | line -1,6]]
 
 (a) [3] Find the corner where $y = x$ and $y = -x + 6$ meet.
+~plan At the corner both lines share a point, so set their expressions equal.
 >> $x = -x + 6$ || Set the two expressions equal. || M1
+~rule Substitution | both expressions equal $y$
 >> $x = 3$ || Add $x$ and divide by $2$. || A1
 >> $(3, 3)$ || Substitute into $y = x$. || A1
+~check The second line gives $-3 + 6 = 3$ there too.
 = $(3, 3)$
 ?? 3==-3+6
 (b) [3] Find the area of the triangle.
+~plan Use the two corners on the axis as the base and the top corner for the height.
 >> Corners $(0, 0)$ and $(6, 0)$ on the $x$-axis || Set $y = 0$ in each equation. || M1
+~rule Intercepts | on the $x$-axis
 >> Base $6$ and height $3$ || Use the two corners and the top point. || A1
 >> Area $\dfrac12 \times 6 \times 3 = 9$ square units || Half of base times height. || A1
+~rule Area of a triangle | base $6$ and height $3$
+~check The triangle fills half of a $6$ by $3$ rectangle.
 = $9$
 ?? R(1,2)*6*3==9
 @@frq 5,3 | Multistage | Snacks on a budget
 Ana buys $x$ drinks and $y$ sandwiches. A drink costs $20$ baht and a sandwich costs $40$ baht. Ana has $200$ baht and wants at least $6$ items.
 (a) [2] Write a system of inequalities.
+~plan One inequality is about money and one is about the number of items.
 >> $20x + 40y \le 200$ || The cost cannot be more than the money. || A1
+~rule Words for inequalities | "at most" $200$
 >> $x + y \ge 6$ || There are at least $6$ items. || A1
+~rule Words for inequalities | "at least" $6$
+~check Six drinks alone cost $120$ baht and satisfy both.
 = $20x + 40y \le 200$, $x + y \ge 6$
 (b) [2] Can Ana buy $4$ drinks and $3$ sandwiches?
+~plan Test the order in both inequalities.
 >> $20(4) + 40(3) = 200 \le 200$ and $4 + 3 = 7 \ge 6$ || Check both inequalities. || M1
+~rule System of inequalities | $x = 4$ and $y = 3$
 >> Yes || Both are true. || R1
+~check The order uses every baht of the $200$.
 = Yes
 ?? 80+120==200 and 4+3>=6
 (c) [3] Find the point where Ana uses all the money on exactly $6$ items.
+~plan "All the money" and "exactly $6$ items" turn both statements into equations.
 >> $20x + 40y = 200$ and $x + y = 6$ || Turn both inequalities into equations. || M1
 >> $y = 4$ || Substitute $x = 6 - y$: $120 + 20y = 200$. || A1
+~rule Substitution | $x = 6 - y$
 >> $(2, 4)$: $2$ drinks and $4$ sandwiches || Use $x = 6 - y$. || A1
+~check Two drinks and four sandwiches cost $40 + 160$ baht.
 = $(2, 4)$
 ?? 20*2+40*4==200 and 2+4==6

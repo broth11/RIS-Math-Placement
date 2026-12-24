@@ -39,6 +39,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 9 Accelerated Unit 1 on the site (folder m8a-unit1), solving equations | 53 | All finished, every picture read. New names for absolute value equations, distance and midpoint on a number line, and cylinder surface area. No question or answer changed. |
 | 2026-12-24 | Math 9 Accelerated Unit 2 on the site (folder m8a-unit2), graphing and writing lines | 45 | All finished, every picture read. New names for a point on a line and for intercepts. No question or answer changed. |
 | 2026-12-24 | Math 9 Accelerated Unit 3 on the site (folder m8a-unit3), inequalities | 79 | All finished, every picture read. New names for inequality words, circles, boundary lines and the steps that keep or turn the order. No question or answer changed. |
+| 2026-12-24 | Math 9 Accelerated Unit 4 on the site (folder m8a-unit4), systems | 45 | All finished, every picture read. New names for substitution, adding and scaling equations, number of solutions, systems of inequalities and speed. No question or answer changed. |
 
 ## Corrections to questions or answers
 

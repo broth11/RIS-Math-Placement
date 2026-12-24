@@ -207,3 +207,11 @@ Multiplying by a positive number | if $a < b$ and $c > 0$, then $ac < bc$, and t
 Multiplying by a negative number | if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing | A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$.
 Boundary line | $\le$ and $\ge$: solid line; $<$ and $>$: dashed line | A solid line says that the points on it are solutions too.
 Test point | a point that makes the inequality true lies in the shaded region | The boundary splits the plane, and all points on one side give the same result.
+
+# Solving systems
+Substitution | if two expressions are equal, one can replace the other | Equal things have the same value, so swapping them changes nothing.
+Adding equations | if $p = q$ and $r = s$, then $p + r = q + s$ | Adding equal amounts to equal amounts keeps the two sides balanced.
+Scaling an equation | multiplying both sides by the same nonzero number keeps the solutions | A balance stays level when everything on both sides is scaled alike.
+Number of solutions of a system | different slopes: one; same slope, different intercepts: none; same line: infinitely many | Each solution is a point that the two lines share.
+System of inequalities | a solution makes every inequality true at the same time | On a graph these are the points where all the shadings overlap.
+Speed | $\text{speed} = \dfrac{\text{distance}}{\text{time}}$ | Speed is the distance covered in one unit of time.

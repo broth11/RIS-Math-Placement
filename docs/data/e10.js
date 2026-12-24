@@ -432,8 +432,7 @@ window.UNITS.e10={
            "$(ab)^n = a^n b^n$",
            "$2^3 = 8$ and $(x^2)^3 = x^6$"
           ]
-         ],
-         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+         ]
         },
         {
          "w": "$8x^6 \\cdot x = 8x^{6+1}$",

@@ -1103,7 +1103,8 @@ window.UNITS.t3={
            "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
            "$a = -4$, $h = 1$, $k = 2$"
           ]
-         ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
         },
         {
          "w": "Negative numerator, so the branches are upper left and lower right",
@@ -3403,7 +3404,8 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "$c = x - 4$"
           ]
-         ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 0, 4$",

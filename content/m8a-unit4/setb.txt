@@ -8,10 +8,14 @@ Which system does the shaded region show?
 [[plot -4 6 -4 6 | grid | half 1,0 >= | halfx 3 < ]]
 
 * $y \ge x$ and $x < 3$ :: The region is above the solid line and left of the dashed line.
-- $y \le x$ and $x < 3$ :: That region is below the line $y = x$.
-- $y \ge x$ and $x > 3$ :: That region is right of $x = 3$.
-- $y > x$ and $x \le 3$ :: The line styles do not match.
+- $y \le x$ and $x < 3$ :: That region is below the line $y = x$. ::: Shaded the wrong side of the slanted line.
+- $y \ge x$ and $x > 3$ :: That region is right of $x = 3$. ::: Shaded the wrong side of the vertical line.
+- $y > x$ and $x \le 3$ :: The line styles do not match. ::: Ignored which of the two lines is dashed.
+~plan Take one boundary at a time: its style gives the symbol and its shading gives the direction.
 >> Solid line $y = x$ shaded above, dashed line $x = 3$ shaded left || Read the line style and the side of each.
+~rule Boundary line | solid for $y = x$ and dashed for $x = 3$
+~why The style tells a reader whether points on the line are solutions.
+~check The point $(0, 2)$ is shaded, with $2 \ge 0$ and $0 < 3$.
 ?? 1>=0
 @@frq 1 | On-level | Which shop
 Shop A charges $y = 2x + 3$ baht and shop B charges $y = \dfrac12 x + 6$ baht for $x$ items.
@@ -19,52 +23,82 @@ Shop A charges $y = 2x + 3$ baht and shop B charges $y = \dfrac12 x + 6$ baht fo
 [[plot 0 6 0 14 | seg 0,3 5,13 cc | seg 0,6 6,9 cc | tag 4,11 w A | tag 5,8.5 s B | xl items x | yl cost y (baht)]]
 
 (a) [2] For how many items do the shops charge the same?
+~plan Equal charges mean the two expressions for $y$ are equal.
 >> $2x + 3 = \dfrac12 x + 6$ || Set the two costs equal. || M1
+~rule Substitution | both expressions equal the cost $y$
 >> $x = 2$ || Solve $\dfrac32 x = 3$. || A1
+~check Each shop charges $7$ baht for two items.
 = $2$
 ?? 2*2+3==R(1,2)*2+6
 (b) [2] Which shop is cheaper for $5$ items, and by how much?
+~plan Work out each cost at five items and subtract.
 >> A: $13$ baht, B: $8.5$ baht || Substitute $x = 5$. || M1
 >> Shop B, by $4.5$ baht || Subtract. || A1
+~skip rule: this substitutes into each cost
+~check Past the crossing at $2$ items, the flatter line stays lower.
 = Shop B, $4.5$ baht
 ?? 13-8.5==4.5
 @@frq 2 | On-level | A fraction substitution
 (a) [4] Solve $x = \dfrac23 y + 1$ and $3x + y = 12$.
+~plan The first equation gives $x$, so put that expression into the second.
 >> $3\left(\dfrac23 y + 1\right) + y = 12$ || Substitute the first equation into the second. || M1
+~rule Substitution | $x$ is replaced by $\tfrac23 y + 1$
 >> $3y + 3 = 12$ || Multiply out the bracket. || M1
+~rule Distributive property | $3$ multiplies $\tfrac23 y$ and $1$
 >> $y = 3$ || Solve the equation. || A1
 >> $(3, 3)$ || Substitute $y = 3$ to find $x$. || A1
+~check Both $3 = \tfrac23 (3) + 1$ and $9 + 3 = 12$ hold.
 = $(3, 3)$
 ?? R(2,3)*3+1==3 and 3*3+3==12
 @@frq 3 | On-level | Decimals
 (a) [4] Solve $0.5x + 0.2y = 3.1$ and $1.5x - y = 4.5$.
+~plan Turn the decimals into whole numbers, then add so that the $y$ terms cancel.
 >> $5x + 2y = 31$ || Multiply the first equation by $10$. || M1
+~rule Scaling an equation | by $10$
 >> $3x - 2y = 9$ || Multiply the second equation by $2$. || M1
+~rule Scaling an equation | by $2$
 >> $8x = 40$, so $x = 5$ || Add the two new equations. || A1
+~rule Adding equations | $2y$ and $-2y$ cancel
 >> $(5, 3)$ || Substitute $x = 5$ to find $y$. || A1
+~check The first equation reads $2.5 + 0.6 = 3.1$.
 = $(5, 3)$
 ?? abs(0.5*5+0.2*3-3.1)<1e-9 and 1.5*5-3==4.5
 @@frq 4 | On-level | Same line or not
 Line $p$ is $6x - 4y = 8$ and line $q$ is $y = 1.5x - 2$.
 (a) [2] How many solutions does the system have?
+~plan Write line $p$ in the same form as line $q$ and compare them.
 >> $6x - 4y = 8$ gives $y = 1.5x - 2$ || Solve for $y$. || M1
+~rule Slope-intercept form | slope $1.5$ and intercept $-2$
 >> Infinitely many || The lines are the same. || R1
+~rule Number of solutions of a system | one line written twice
+~check The point $(2, 1)$ satisfies both forms.
 = Infinitely many
 ?? expand(6*x-4*(R(3,2)*x-2))==8
 (b) [2] A third line $r$ has slope $1.5$ and passes through $(0, 4)$. How many solutions do $p$ and $r$ have together?
+~plan Compare the slope and intercept of $r$ with those of $p$.
 >> $r$ is $y = 1.5x + 4$ || Use the slope and intercept. || M1
+~rule Slope-intercept form | slope $1.5$ and intercept $4$
 >> none || It is parallel to $p$. || A1
+~rule Number of solutions of a system | equal slopes, intercepts $-2$ and $4$
+~check At every $x$ line $r$ is $6$ above line $p$.
 = none
 ?? 4!=-2
 @@frq 5 | On-level | Show the overlap
 A club needs at least $5$ helpers. A boy helper takes $40$ baht and a girl helper takes $60$ baht. There is $360$ baht in total.
 (a) [2] Write two inequalities for $x$ boys and $y$ girls.
+~plan One statement counts helpers and one counts money.
 >> $x + y \ge 5$ || At least $5$ helpers. || A1
+~rule Words for inequalities | "at least" $5$
 >> $40x + 60y \le 360$ || The money cannot be more than $360$. || A1
+~rule Words for inequalities | "at most" $360$
+~check Five boys would cost $200$ baht and meet both conditions.
 = $x + y \ge 5$, $40x + 60y \le 360$
 (b) [2] Is $(3, 3)$ a solution? Explain.
+~plan Test three of each in both inequalities.
 >> $3 + 3 = 6 \ge 5$ and $120 + 180 = 300 \le 360$ || Check both inequalities. || M1
+~rule System of inequalities | $x = 3$ and $y = 3$
 >> Yes || Both are true. || R1
+~check The club would still have $60$ baht left.
 = Yes
 ?? 6>=5 and 300<=360
 @@frq 2,3 | Multistage | A triangle with the y-axis
@@ -73,31 +107,48 @@ The lines $y = 2x$, $x + y = 9$ and the $y$-axis make a triangle.
 [[plot -1 10 -1 11 | grid | line 2,0 | line -1,9]]
 
 (a) [3] Find where $y = 2x$ and $x + y = 9$ meet.
+~plan One equation gives $y$ directly, so substitute it into the other.
 >> $x + 2x = 9$ || Substitute $y = 2x$. || M1
+~rule Substitution | $y$ is replaced by $2x$
 >> $x = 3$ || Divide by $3$. || A1
 >> $(3, 6)$ || Use $y = 2x$. || A1
+~check The coordinates $3$ and $6$ add to $9$.
 = $(3, 6)$
 ?? 3+6==9
 (b) [3] Find the area of the triangle.
+~plan Take the side on the $y$-axis as the base. The height then goes sideways.
 >> Corners $(0, 0)$ and $(0, 9)$ on the $y$-axis || Put $x = 0$ in each equation. || M1
+~rule Intercepts | on the $y$-axis
 >> Base $9$ and height $3$ || The height is the distance from the $y$-axis to $(3, 6)$. || A1
 >> Area $\dfrac12 \times 9 \times 3 = 13.5$ square units || Half of base times height. || A1
+~rule Area of a triangle | base $9$ and height $3$
+~check A $9$ by $3$ rectangle has area $27$, twice as much.
 = $13.5$
 ?? R(9*3,2)==R(27,2)
 @@frq 5,3 | Multistage | A boat on a river
 A boat travels $24$ km down a river in $2$ hours and returns in $3$ hours. Let $x$ be the speed of the boat in still water and $y$ the speed of the river, in km/h.
 (a) [2] Write a system.
+~plan Find each speed over the ground. The river adds going down and takes away coming back.
 >> $x + y = 12$ || Down the river, $24 \div 2 = 12$ km/h. || A1
+~rule Speed | $24$ km in $2$ hours
 >> $x - y = 8$ || Up the river, $24 \div 3 = 8$ km/h. || A1
+~rule Speed | $24$ km in $3$ hours
+~check The trip down is faster, as it should be with the river helping.
 = $x + y = 12$, $x - y = 8$
 (b) [3] Find both speeds.
+~plan The $y$ terms are opposites, so add the equations.
 >> $2x = 20$ || Add the two equations. || M1
+~rule Adding equations | $y$ and $-y$ cancel
 >> $x = 10$ || Divide by $2$. || A1
 >> $y = 2$ || Use $x + y = 12$. || A1
+~check At $8$ km/h upstream, three hours covers the $24$ km.
 = boat $10$ km/h, river $2$ km/h
 ?? 10+2==12 and 10-2==8
 (c) [2] For safety, $x + y$ must be less than $15$ and $x - y$ greater than $5$. Is this trip safe? Explain.
+~plan Compare the two speeds found with the two safety limits.
 >> $12 < 15$ and $8 > 5$ || Test the two inequalities with the values found. || M1
+~rule System of inequalities | $x = 10$ and $y = 2$
 >> Yes || Both are true. || R1
+~check There is $3$ km/h to spare under each limit.
 = Yes
 ?? 12<15 and 8>5

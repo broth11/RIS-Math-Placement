@@ -7,23 +7,32 @@ The graphs of $y = \dfrac12 x + 1$ and $y = 4 - x$ cross at $(2, 2)$. What is th
 [[plot -3 6 -2 6 | grid | line 0.5,1 | dash -1,4 | pt 2,2 e (2, 2)]]
 
 * $x = 2$ :: The solution is the $x$-coordinate of the crossing.
-- $x = 4$ :: $4$ is an intercept of one line.
-- $(2, 2)$ :: The equation has one unknown.
-- $x = 1$ :: $1$ is an intercept of the other line.
+- $x = 4$ :: $4$ is an intercept of one line. ::: Took an intercept of one line as the crossing.
+- $(2, 2)$ :: The equation has one unknown. ::: Gave a point, although the equation has only $x$.
+- $x = 1$ :: $1$ is an intercept of the other line. ::: Took an intercept of the other line.
+~plan Each side of the equation is one of the lines. The sides are equal where the lines cross.
 >> Both sides equal $2$ when $x = 2$ || Read the $x$-coordinate of the intersection.
+~rule Intersections | $f(x) = \tfrac12 x + 1$ and $g(x) = 4 - x$
+~check Half of $2$ plus $1$ and $4 - 2$ are both $2$.
 ?? R(1,2)*2+1==4-2
 @@frq Advanced | Fraction slopes
 (a) [3] Solve by graphing or algebra: $y = \dfrac12 x - 1$ and $y = -\dfrac{3}{2}x + 5$.
+~plan Both equations give $y$, so the two right sides must be equal where the lines meet.
 >> $\dfrac12 x - 1 = -\dfrac32 x + 5$ || Set the two expressions for $y$ equal. || M1
+~rule Substitution | both expressions equal $y$
 >> $2x = 6$, so $x = 3$ || Add $\tfrac32 x$ and $1$. || A1
 >> $y = \dfrac12$ || Put $x = 3$ into the first equation. || A1
 >> [[plot -2 7 -2 6 | grid | line 0.5,-1 | dash -1.5,5 | pt 3,0.5 se (3, ½)]]
+~check The second equation also gives $-4.5 + 5 = 0.5$.
 = $(3, \tfrac12)$
 ?? R(1,2)*3-1==R(-3,2)*3+5==R(1,2)
 (b) [2] A third line $y = kx + 2$ passes through the same point. Find $k$.
+~plan "Passes through the same point" means that point makes the third equation true.
 >> $\dfrac12 = 3k + 2$ || Substitute the point. || M1
+~rule Point on a line | $x = 3$ and $y = \tfrac12$
 >> $k = -\dfrac12$ || Subtract $2$ and divide by $3$. || A1
 >> [[plot -2 7 -2 6 | grid | line 0.5,-1 | dash -1.5,5 | dash -0.5,2 | pt 3,0.5 n (3, ½)]] || The third line passes through the same point.
+~check Falling by $\tfrac12$ for each step, the line drops from $2$ to $\tfrac12$ in $3$ steps.
 = $k = -\dfrac12$
 ?? R(-1,2)*3+2==R(1,2)
 
@@ -33,21 +42,30 @@ Replace one variable with an expression from the other equation.
 @@mcq First step
 Which is the best first step for $y = \dfrac15 x + 3$ and $y = \dfrac12 x - 6$?
 * Set $\dfrac15 x + 3 = \dfrac12 x - 6$ :: Both expressions equal $y$.
-- Add $\dfrac15$ and $\dfrac12$ :: The constants and $x$ terms must be handled separately.
-- Set $x = 0$ in both :: That finds intercepts, not the solution.
-- Multiply the two equations :: This does not remove a variable.
+- Add $\dfrac15$ and $\dfrac12$ :: The constants and $x$ terms must be handled separately. ::: Combined the two slopes, which removes no variable.
+- Set $x = 0$ in both :: That finds intercepts, not the solution. ::: Looked for intercepts rather than the crossing.
+- Multiply the two equations :: This does not remove a variable. ::: Chose an operation that leaves both variables.
+~plan Both equations already give $y$, which points to one quick move.
 >> [[plot 0 40 -8 16 | line 0.2,3 | dash 0.5,-6 | pt 30,9 nw (30, 9)]] || Setting the two expressions equal finds where the lines cross.
 >> $y = y$, so the right sides are equal || Substitute one expression for $y$.
+~rule Substitution | each side of the new equation is a value of $y$
+~check The crossing at $x = 30$ gives $9$ from both equations.
 @@frq Advanced | A parameter
 (a) [3] Solve $y = 2x + k$ and $x + y = 5k$ in terms of $k$.
+~plan One equation already gives $y$, so put that expression into the other.
 >> $x + 2x + k = 5k$ || Substitute for $y$. || M1
+~rule Substitution | $y$ is replaced by $2x + k$
 >> $x = \dfrac{4k}{3}$ || Collect and divide by $3$. || A1
 >> $y = \dfrac{11k}{3}$ || Put $x$ back into $y = 2x + k$. || A1
+~check The two values add to $\tfrac{15k}{3}$, which is $5k$.
 = $\left(\dfrac{4k}{3}, \dfrac{11k}{3}\right)$
 ?? R(4,3)+R(11,3)==5 and R(11,3)==2*R(4,3)+1
 (b) [2] For which $k$ is $x = 8$?
+~plan Part (a) gives $x$ in terms of $k$, so set that expression equal to $8$.
 >> $\dfrac{4k}{3} = 8$ || Set $x = 8$. || M1
 >> $k = 6$ || Multiply by $3$ and divide by $4$. || A1
+~skip rule: these steps undo operations
+~check With $k = 6$ the point is $(8, 22)$, and $8 + 22 = 30$.
 = $k = 6$
 ?? R(4*6,3)==8
 
@@ -56,11 +74,16 @@ Add or subtract multiples of the equations to remove a variable.
 @@shared sys-elim
 @@frq Advanced | Fraction coefficients
 (a) [4] Solve $\dfrac{x}{2} + \dfrac{y}{3} = 4$ and $\dfrac{x}{4} - \dfrac{y}{6} = 0$.
+~plan Clear the fractions first. Then the $y$ terms are opposites and adding removes them.
 >> $3x + 2y = 24$ || Multiply the first equation by $6$. || M1
+~rule Scaling an equation | by $6$
 >> $3x - 2y = 0$ || Multiply the second equation by $12$. || M1
+~rule Scaling an equation | by $12$
 >> $6x = 24$, so $x = 4$ || Add the equations to remove $y$. || A1
+~rule Adding equations | the terms $2y$ and $-2y$ cancel
 >> $y = 6$ || Put $x = 4$ into $3x - 2y = 0$. || A1
 >> [[plot -2 10 -2 14 | line -1.5,12 | dash 1.5,0 | pt 4,6 e (4, 6)]]
+~check In the first equation $\tfrac42 + \tfrac63 = 2 + 2$.
 = $(4, 6)$
 ?? R(4,2)+R(6,3)==4 and R(4,4)-R(6,6)==0
 
@@ -70,15 +93,22 @@ Recognize systems with no solution or infinitely many solutions.
 @@frq Advanced | Unknown constants
 The system is $y = \dfrac{3}{4}x + 2$ and $ax - 8y = b$.
 (a) [2] For which $a$ are the lines parallel or the same?
+~plan Lines that are parallel or identical have the same slope, so find the slope of each.
 >> $y = \dfrac{a}{8}x - \dfrac{b}{8}$ || Rearrange the second equation. || M1
+~rule Slope-intercept form | slope $\tfrac{a}{8}$ and intercept $-\tfrac{b}{8}$
 >> $\dfrac{a}{8} = \dfrac34$, so $a = 6$ || Match the slopes. || A1
+~rule Parallel lines | $m_1 = \tfrac34$
+~check With $a = 6$ the second slope is $\tfrac68$, which reduces to $\tfrac34$.
 = $a = 6$
 ?? R(6,8)==R(3,4)
 (b) [3] For $a = 6$, which $b$ gives infinitely many solutions, and which give none?
+~plan The slopes now match, so the intercepts decide between no solution and infinitely many.
 >> [[plot -6 6 -4.5 4.5 | grid | line 0.75,2 | dash 0.75,-1]] || When a = 6 both lines have slope ¾. They are the same line only if the intercepts match.
 >> Intercepts: $-\dfrac{b}{8} = 2$ || Match the $y$-intercepts for one line. || M1
+~rule Number of solutions of a system | both slopes are $\tfrac34$
 >> $b = -16$ gives infinitely many || Solve for $b$. || A1
 >> Any $b \ne -16$ gives none || The lines are then parallel and distinct. || R1
+~check With $b = -16$, dividing $6x - 8y = -16$ by $-8$ gives the first line.
 = $b = -16$: infinitely many
 ?? -R(-16,8)==2
 
@@ -87,41 +117,56 @@ Shade each inequality and keep the region that satisfies all of them.
 @@mcq Definition
 The solution of a system of inequalities is
 * the region where all the shaded regions overlap :: A point must satisfy every inequality.
-- every shaded region combined :: A point in one region only fails the others.
-- the intersection point of the lines only :: The solution is usually a region.
-- the region with no shading :: That satisfies none of them.
+- every shaded region combined :: A point in one region only fails the others. ::: Counted points that satisfy only one inequality.
+- the intersection point of the lines only :: The solution is usually a region. ::: Looked for a single crossing point.
+- the region with no shading :: That satisfies none of them. ::: Chose the part that fails every inequality.
+~plan A system asks for all its statements together, so think about what a shaded region means.
 >> [[plot -6 6 -4.5 4.5 | grid | half 1,0 >= | half -1,2 >]] || The darkest region, where the two shaded regions overlap, is the solution.
 >> Every inequality must hold || Recall what a system means.
+~rule System of inequalities | the region common to all shadings
+~check A point in only one shading breaks the other inequality.
 @@mcq Key idea
 Is $(1, 1)$ a solution of $y \le 2x$ and $y > -x + 1$?
 * Yes, both are true :: $1 \le 2$ and $1 > 0$.
-- No, the first is false :: $1 \le 2$ is true.
-- No, the second is false :: $1 > 0$ is true.
-- Only if the lines are solid :: The point is not on either line.
+- No, the first is false :: $1 \le 2$ is true. ::: Judged the first statement false although $1$ is below $2$.
+- No, the second is false :: $1 > 0$ is true. ::: Judged the second statement false although $1$ is above $0$.
+- Only if the lines are solid :: The point is not on either line. ::: Tied the answer to the line style instead of testing.
+~plan Put the point into each inequality separately.
 >> [[plot -3 5 -2 4 | grid | half 2,0 <= | half -1,1 > | pt 1,1 e (1, 1)]] || (1, 1) is in the overlap.
 >> $1 \le 2$ and $1 > 0$ || Test the point in both.
+~rule System of inequalities | $x = 1$ and $y = 1$
+~check On the graph the point sits in the darkest region.
 ?? 1<=2 and 1>-1+1
 @@mcq Conclusion
 The system $y > x + 3$ and $y < x - 1$ has
 * no solution :: No $y$ is above $x + 3$ and below $x - 1$.
-- one solution :: The boundary lines are parallel.
-- the strip between the lines :: The strip is below the upper line and above the lower one only if the signs were switched.
-- every point :: Some points fail both.
+- one solution :: The boundary lines are parallel. ::: Assumed that two boundary lines must meet.
+- the strip between the lines :: The strip is below the upper line and above the lower one only if the signs were switched. ::: Swapped the sides that the two symbols choose.
+- every point :: Some points fail both. ::: Took "and" to mean either one.
+~plan Compare the two boundaries: is there room to be above one and below the other?
 >> [[plot -6 6 -4.5 4.5 | grid | half 1,3 > | half 1,-1 <]] || The two shaded regions never overlap.
 >> $x + 3 > x - 1$ for all $x$ || Compare the two boundaries.
+~rule System of inequalities | $y$ would be above $x + 3$ and below $x - 1$
+~check At $x = 0$ this asks for $y > 3$ and $y < -1$ at once.
 ?? 3>-1
 @@frq Basic | Test points
 The system is $x + y \le 6$ and $y \ge 2$.
 (a) [2] Is $(3, 2)$ a solution?
+~plan Substitute the point into each inequality; both must hold.
 >> $3 + 2 = 5 \le 6$ and $2 \ge 2$ || Test both inequalities. || M1
+~rule System of inequalities | $x = 3$ and $y = 2$
 >> Yes || Both are true. || A1
 >> [[plot -2 10 -1 8 | grid | half -1,6 <= | half 0,2 >= | pt 3,2 n (3, 2)]] || (3, 2) is in the overlap. Its edge is included.
+~check The point is on the line $y = 2$, which this symbol allows.
 = Yes
 ?? 3+2<=6 and 2>=2
 (b) [2] Is $(5, 3)$ a solution?
+~plan Test the inequalities one at a time. A single failure settles it.
 >> $5 + 3 = 8 > 6$ || Test the first inequality. || M1
+~rule System of inequalities | $x = 5$ and $y = 3$
 >> No || One inequality fails. || A1
 >> [[plot -2 10 -1 8 | grid | half -1,6 <= | half 0,2 >= | pt 5,3 e (5, 3)]] || (5, 3) is outside the overlap.
+~check The second inequality holds, since $3 \ge 2$, but that is not enough.
 = No
 ?? not (5+3<=6)
 @@frq On-level | Describe the region
@@ -129,22 +174,35 @@ The system is $x + y \le 6$ and $y \ge 2$.
 
 The boundaries are $y = x$ (solid) and $y = -x + 2$ (dashed).
 (a) [3] Write the system whose solution is the region above both lines.
+~plan For each boundary decide the symbol from the line style and the side.
 >> $y \ge x$ || Solid boundary, shaded above. || A1
+~rule Boundary line | $y = x$ is solid
 >> $y > -x + 2$ || Dashed boundary, shaded above. || A1
+~rule Boundary line | $y = -x + 2$ is dashed
+~why A dashed line shows where the region ends, without counting its points.
 >> A solution must satisfy both || State what the overlap means. || R1
+~rule System of inequalities | the region above both lines
+~check The point $(0, 5)$ lies above both lines and satisfies both statements.
 = $y \ge x$ and $y > -x + 2$
 ?? 3>=1 and 3>-1+2
 @@frq Advanced | A stall
 A stall makes $x$ small and $y$ large cakes. It can make at most $40$ cakes and must earn at least $1500$ baht. A small cake sells for $30$ baht and a large one for $75$ baht.
 (a) [2] Write a system for $x$ and $y$.
+~plan One inequality counts the cakes and the other counts the money.
 >> $x + y \le 40$ || Limit on the number of cakes. || A1
+~rule Words for inequalities | "at most" $40$
 >> $30x + 75y \ge 1500$, with $x, y \ge 0$ || Minimum earnings. || A1
+~rule Words for inequalities | "at least" $1500$
+~check Twenty of each size makes $40$ cakes and earns $2100$ baht.
 = $x + y \le 40$, $30x + 75y \ge 1500$
 ?? 20+20<=40 and 30*20+75*20>=1500
 (b) [3] If $28$ small cakes are made, which values of $y$ work?
+~plan With $28$ small cakes, each inequality limits $y$. Keep the values that pass both.
 >> $28 + y \le 40$, so $y \le 12$ || Use the number limit. || M1
 >> $840 + 75y \ge 1500$, so $y \ge 8.8$ || Use the earnings limit. || M1
+~rule System of inequalities | with $x = 28$
 >> $y = 9, 10, 11, 12$ || Keep whole numbers in both ranges. || A1
 >> [[plot 0 45 0 45 | half -1,40 <= | half -0.4,20 >= | seg 28,8.8 28,12 | va 28 | xl small cakes x | yl large cakes y]] || On the line x = 28, the overlap runs from y = 8.8 to y = 12.
+~check Eight large cakes would earn only $1440$ baht in total.
 = $9$ to $12$
 ?? [y for y in range(50) if 28+y<=40 and 30*28+75*y>=1500]==[9,10,11,12]
