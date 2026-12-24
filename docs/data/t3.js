@@ -1582,7 +1582,8 @@ window.UNITS.t3={
            "$a(b \\pm c) = ab \\pm ac$",
            ""
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$h(x) = 2 + \\dfrac{13/2}{x - 3}$",
@@ -2423,8 +2424,7 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "$c = x - 3$"
           ]
-         ],
-         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+         ]
         },
         {
          "w": "$x \\ne 3, -4$",
@@ -3294,7 +3294,8 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
       },
       {
        "k": "At $x = -1$: the bottom is $1 - 1 = 0$."

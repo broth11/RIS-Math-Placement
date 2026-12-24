@@ -1252,7 +1252,7 @@ window.UNITS.e4={
          "c": ""
         },
         {
-         "k": "Substituting, $4(2) - 8 = 0$."
+         "k": "The graph crosses the axis at $2$, where $4(2)$ cancels the $8$."
         }
        ],
        "ans": "$(2, 0)$"
@@ -2001,7 +2001,7 @@ window.UNITS.e4={
          "c": ""
         },
         {
-         "k": "Substituting $x = 3$ gives $8$."
+         "k": "The second point fits, since $3(3) - 1 = 8$."
         }
        ],
        "ans": "$y = 3x - 1$"
@@ -2337,7 +2337,7 @@ window.UNITS.e4={
        "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
       },
       {
-       "k": "At $(1, -4)$ both sides equal $0$."
+       "k": "The point $(1, -4)$ makes each side vanish."
       }
      ],
      "marks": 1
@@ -3858,7 +3858,7 @@ window.UNITS.e4={
        "m": "A1"
       },
       {
-       "k": "At $x = 5$, $\\tfrac52 - \\tfrac72 = -1$."
+       "k": "Putting $5$ into the new form returns the height $-1$ of the given point."
       }
      ],
      "ans": "$y = \\dfrac12 x - \\dfrac72$"
@@ -4267,7 +4267,7 @@ window.UNITS.e4={
      "c": "The line rises 2 over a run of 4."
     },
     {
-     "k": "At $x = 4$, $\\tfrac12(4) - 2 = 0$."
+     "k": "The equation gives height $\\tfrac12(4) - 2 = 0$ at the second marked point."
     }
    ],
    "marks": 1,
@@ -4427,7 +4427,7 @@ window.UNITS.e4={
      "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
     },
     {
-     "k": "Substituting gives $0 = -2 \\times 0$."
+     "k": "The pair $(1, -4)$ turns the equation into $0 = -2 \\times 0$."
     }
    ],
    "marks": 1,

@@ -1338,7 +1338,7 @@ window.UNITS.e10={
        "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
       },
       {
-       "k": "With $a = 1$, $3^3 = 27$."
+       "k": "Putting $a = 1$ into the question and the answer gives $27$ both times."
       }
      ],
      "ans": "$27a^6$"

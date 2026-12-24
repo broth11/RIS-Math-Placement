@@ -123,7 +123,7 @@ Which equation has this graph?
 >> $m = \dfrac{0 - (-2)}{4 - 0} = \dfrac12$, $b = -2$ || Let $m$ be the slope and $b$ the $y$-intercept.
 ~rule Slope | the points $(0, -2)$ and $(4, 0)$
 >> [[plot -3 8 -5 4 | grid | line 0.5,-2 | slope 0,-2 4,0 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0) | tag 6,2 nw m = ½ | tag -1,-2 nw b = −2]] || The line rises 2 over a run of 4.
-~check At $x = 4$, $\tfrac12(4) - 2 = 0$.
+~check The equation gives height $\tfrac12(4) - 2 = 0$ at the second marked point.
 ?? R(1,2)*4-2==0
 @@bank a-si-f
 @@frq On-level | Slope and intercepts
@@ -277,7 +277,7 @@ The line $y + 4 = -2(x - 1)$ has slope $-2$ and passes through
 ~plan At the named point, both sides of the equation are zero.
 >> $x - 1 = 0$ and $y + 4 = 0$ || Find the values that make each side zero.
 ~rule Point-slope form | $x_1 = 1$, $y_1 = -4$
-~check Substituting gives $0 = -2 \times 0$.
+~check The pair $(1, -4)$ turns the equation into $0 = -2 \times 0$.
 ?? -4+4==-2*(1-1)
 @@bank a-ps-f
 @@frq On-level | Point-slope form
@@ -294,7 +294,7 @@ A line passes through $(5, -1)$ and has slope $\dfrac12$.
 >> $y + 1 = \dfrac12 x - \dfrac52$ || Multiply out the bracket. || M1
 ~rule Distributive property | $1/2$ multiplies $x$ and $-5$
 >> $y = \dfrac12 x - \dfrac72$ || Subtract $1$ from both sides. || A1
-~check At $x = 5$, $\tfrac52 - \tfrac72 = -1$.
+~check Putting $5$ into the new form returns the height $-1$ of the given point.
 = $y = \dfrac12 x - \dfrac72$
 ?? R(1,2)*5-R(7,2)==-1
 @@bank b-ps-f

@@ -2049,7 +2049,8 @@ window.UNITS.t1={
            "if $pq = 0$, then $p = 0$ or $q = 0$",
            ""
           ]
-         ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "Below the axis left of $-\\sqrt3$",
@@ -2858,7 +2859,8 @@ window.UNITS.t1={
            "$a^m \\cdot a^n = a^{m+n}$",
            "for example $x^3 \\cdot x^2 = x^5$"
           ]
-         ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "f": "[[area 2x² 5x −3 | 4x³ | 8x⁵ 20x⁴ −12x³]]",
@@ -3653,8 +3655,7 @@ window.UNITS.t1={
          "$a(b \\pm c) = ab \\pm ac$",
          "read backwards, with $a = 2x$"
         ]
-       ],
-       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+       ]
       },
       {
        "k": "Multiply back: $2x \\cdot 2x^2 = 4x^3$ and $2x \\cdot 1 = 2x$."
@@ -7790,8 +7791,7 @@ window.UNITS.t1={
        "$(a + b)(a - b) = a^2 - b^2$",
        "$a = x$, $b = 3$"
       ]
-     ],
-     "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there.\nMultiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+     ]
     },
     {
      "k": "Substituting $3$ gives $27 - 27 = 0$."

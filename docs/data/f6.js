@@ -313,7 +313,7 @@ window.UNITS.f6={
          "m": "A1"
         },
         {
-         "k": "Substituting, $27 - 5 = 22$."
+         "k": "Cubing $3$ gives $27$, and taking away $5$ leaves $22$."
         }
        ],
        "ans": "$x = 3$"

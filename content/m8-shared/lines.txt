@@ -203,7 +203,7 @@ For $y = 4x - 8$:
 >> $x = 2$ || Add $8$ to both sides, then divide by $4$. || A1
 >> [[plot -3 5 -10 6 | line 4,-8 | pt 0,-8 se (0, −8) | pt 2,0 se (2, 0)]]
 ~skip rule: this solves for an intercept
-~check Substituting, $4(2) - 8 = 0$.
+~check The graph crosses the axis at $2$, where $4(2)$ cancels the $8$.
 = $(2, 0)$
 ?? 4*2-8==0
 @@frq On-level | Build the line
@@ -356,7 +356,7 @@ A line has slope $4$ and passes through $(1, 6)$. A student writes $y = 4x + 6$.
 >> $y = 3x - 1$ || The point $(0, -1)$ gives $b = -1$. || A1
 ~rule Slope-intercept form | $m = 3$, $b = -1$
 >> [[plot -2 5 -4 10 | line 3,-1 | slope 0,-1 3,8 | pt 0,-1 w (0, −1) | pt 3,8 nw (3, 8)]]
-~check Substituting $x = 3$ gives $8$.
+~check The second point fits, since $3(3) - 1 = 8$.
 = $y = 3x - 1$
 ?? 3*3-1==8
 @@frq On-level | Neither point on the axis
@@ -416,7 +416,7 @@ What is one point on the line $y + 4 = -2(x - 1)$?
 >> [[plot -3 5 -8 4 | grid | line -2,-2 | pt 1,-4 ne (1, −4)]]
 >> $y - (-4) = -2(x - 1)$ || Compare with the general form.
 ~rule Point-slope form | $x_1 = 1$, $y_1 = -4$
-~check At $(1, -4)$ both sides equal $0$.
+~check The point $(1, -4)$ makes each side vanish.
 @@frq Basic | Use the form
 (a) [2] Write the line with slope $4$ through $(3, -1)$ in point-slope form.
 ~plan A slope and a point are exactly what point-slope form asks for.

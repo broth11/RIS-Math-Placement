@@ -231,7 +231,7 @@ Evaluate.
 >> $x = \sqrt[3]{27}$ || Take the cube root of both sides. || M1
 ~rule Solving with odd powers | $n = 3$, $k = 27$
 >> $x = 3$ || A cube root has one real value. || A1
-~check Substituting, $27 - 5 = 22$.
+~check Cubing $3$ gives $27$, and taking away $5$ leaves $22$.
 = $x = 3$
 ?? 3**3-5==22
 
