@@ -344,3 +344,19 @@ Exponential decay | $y = a(1 - r)^t$, where $r$ is the rate as a decimal | Losin
 Geometric sequence | $a_n = a_1 r^{n-1}$, where $r$ is the common ratio | Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$.
 Matching exponents | if $b^m = b^n$ with $b > 0$ and $b \ne 1$, then $m = n$ | Powers of such a base never repeat a value, so equal powers need equal exponents.
 Power of a quotient | $\left(\dfrac{a}{b}\right)^n = \dfrac{a^n}{b^n}$ | The fraction is used as a factor $n$ times, so the tops multiply together and so do the bottoms.
+
+# Math 9 Accelerated Units 3 and 4
+Extraneous solution | test each answer in the equation as first written, and reject any that fails | Splitting into cases drops a condition, so a case can produce a number that does not fit the first equation.
+Adding functions | $(f \pm g)(x) = f(x) \pm g(x)$ | Both functions take the same input, and then their two outputs are added or subtracted.
+Cube root graph | $y = a\sqrt[3]{x - h} + k$ has its center at $(h, k)$ | The root is $0$ when $x = h$. Every number has a cube root, so the curve runs on in both directions from that point.
+Exponential asymptote | $y = ab^x + k$ has the horizontal asymptote $y = k$ | The power $b^x$ gets as close to $0$ as you like but never reaches it, so $y$ gets close to $k$.
+Half-life | $y = a\left(\dfrac12\right)^{t/h}$, where $h$ is the half-life | The amount is halved once every $h$ units of time, and $t/h$ counts how many halvings have happened.
+Piecewise function | use the rule whose part of the domain contains the input | Each rule only describes the function on its own part, so the input decides which rule applies.
+Inverse domain and range | the domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$ | The inverse runs backwards, so the old outputs are the new inputs.
+Inverse graph | the graph of $f^{-1}$ is the reflection of the graph of $f$ in the line $y = x$ | Swapping the two coordinates of a point gives its mirror image in the line $y = x$.
+Finding an inverse | write $y = f(x)$, swap $x$ and $y$, then solve for $y$ | The swap says that input and output have changed places, and solving for $y$ gives the rule for the new output.
+Correlation coefficient | $-1 \le r \le 1$: the sign gives the direction, and $|r|$ near $1$ means a strong linear pattern | It measures how closely the points gather around one straight line.
+Coefficient of determination | $R^2$ is the fraction of the variation in $y$ that the model accounts for | It compares the scatter left around the model with the scatter around the mean.
+Residual | residual $=$ actual value $-$ predicted value | It is the vertical gap between a data point and the model.
+Root mean square error | $\text{RMSE} = \sqrt{\dfrac{\text{sum of the squared residuals}}{n}}$ | Squaring stops gaps above and below from canceling, and the root returns to the units of $y$.
+Balancing an equation | if $a = b$, then $a + c = b + c$, and the same for subtracting | A balance stays level when the same weight is added to or taken from both sides.

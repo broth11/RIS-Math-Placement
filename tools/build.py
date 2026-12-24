@@ -10,6 +10,8 @@ errors = []
 UNITS = {
     "u1": ("unit1", 1, "Solving Equations and Inequalities"),
     "u2": ("unit2", 2, "Solving Quadratic, Root and Exponential Equations"),
+    "u3": ("unit3", 3, "Function Modeling and Regression"),
+    "u4": ("unit4", 4, "Functions and Transformations"),
     "r1": ("m9r-unit1", 1, "Linear Equations and Inequalities"),
     "r2": ("m9r-unit2", 2, "Linear Functions"),
     "r3": ("m9r-unit3", 3, "Systems of Equations and Inequalities"),

@@ -1,0 +1,1268 @@
+@@page 1 | Slope-intercept and point-slope form | 3.01, 3.02 | u1.4 | Linear forms
+Write the equation of a line from its slope, its points or a situation.
+@@mcq Key idea
+Which equation describes the line with slope $-2$ that crosses the $y$-axis at $(0, 7)$?
+* $y = -2x + 7$ :: The slope multiplies $x$, and the $y$-intercept is the constant.
+- $y = 7x - 2$ :: The number that multiplies $x$ is the slope. ::: Swapped the slope and the $y$-intercept.
+- $y = -2x - 7$ :: At $x = 0$ the line must be $7$ units above the origin. ::: Changed the sign of the $y$-intercept.
+- $y = 2x + 7$ :: A slope of $-2$ falls from left to right. ::: Dropped the negative sign of the slope.
+~plan Both numbers in slope-intercept form are given, so place each one in its position.
+>> $y = mx + b$ || Write the form that uses a slope and a $y$-intercept.
+>> $y = -2x + 7$ || Put the slope in front of $x$ and the intercept at the end.
+~rule Slope-intercept form | $m = -2$, $b = 7$
+~check One step to the right from $(0, 7)$ gives $(1, 5)$, a drop of $2$.
+?? -2*0+7==7
+@@mcq Common mistake
+Which is a point-slope equation of the line through $(-3, 4)$ with slope $5$?
+* $y - 4 = 5(x + 3)$ :: Subtracting $-3$ gives $x + 3$.
+- $y - 4 = 5(x - 3)$ :: The formula subtracts the $x$-coordinate, which is $-3$. ::: Forgot that subtracting a negative number adds it.
+- $y + 4 = 5(x - 3)$ :: Each coordinate is subtracted, so check both signs. ::: Reversed the signs of both coordinates.
+- $x - 4 = 5(y + 3)$ :: The $y$-coordinate goes with $y$. ::: Exchanged the two variables.
+~plan The line is described by one point and a slope, which is exactly what point-slope form holds.
+>> $y - 4 = 5(x - (-3))$ || Substitute the point and the slope.
+~rule Point-slope form | $m = 5$, $x_1 = -3$, $y_1 = 4$
+>> $y - 4 = 5(x + 3)$ || Write subtraction of a negative as addition.
+~check Putting $x = -3$ into the result makes the right side $0$, so $y = 4$.
+?? 5*(-3+3)+4==4
+@@mcq First step
+You need the equation of the line through $(2, 1)$ and $(6, 13)$. What should you work out first?
+* The slope, $\dfrac{13 - 1}{6 - 2}$ :: With the slope and either point you can write the equation.
+- The fraction $\dfrac{6 - 2}{13 - 1}$ :: Slope compares the change in $y$ to the change in $x$. ::: Turned the slope fraction upside down.
+- The $y$-intercept, which is $1$ :: The point $(2, 1)$ is not on the $y$-axis. ::: Took a $y$-coordinate as the intercept although $x$ is not $0$.
+- The sum of the points, $(8, 14)$ :: Adding points does not measure how steep the line is. ::: Combined the points instead of comparing them.
+~plan Every form of a line needs its slope, and two points give it.
+>> $m = \dfrac{13 - 1}{6 - 2}$ || Divide the change in $y$ by the change in $x$.
+~rule Slope | $(x_1, y_1) = (2, 1)$, $(x_2, y_2) = (6, 13)$
+>> $m = \dfrac{12}{4} = 3$ || Work out both differences and divide.
+~check Going $4$ to the right with slope $3$ rises $12$, from $1$ up to $13$.
+?? Rational(13-1,6-2)==3
+@@frq Basic | A slope and an intercept
+A line has slope $\dfrac34$ and passes through $(0, -2)$.
+(a) [1] Write its equation in slope-intercept form.
+~plan The point given lies on the $y$-axis, so it supplies $b$ directly.
+>> $y = \dfrac34x - 2$ || Insert the slope and the $y$-intercept. || A1
+~rule Slope-intercept form | $m = \tfrac34$, $b = -2$
+~check At $x = 0$ the equation returns $-2$, the point we were given.
+= $y = \dfrac34x - 2$
+?? Rational(3,4)*0-2==-2
+(b) [2] Find the value of $y$ on this line when $x = 8$.
+~plan The equation is known, so the $x$-value only has to be put into it.
+>> $y = \dfrac34(8) - 2$ || Replace $x$ with $8$. || M1
+~rule Point on a line | $x = 8$ lies somewhere on this line
+>> $y = 6 - 2 = 4$ || Multiply first, then subtract. || A1
+~check From $(0, -2)$, going $8$ right at slope $\tfrac34$ rises $6$ and reaches $4$.
+= $y = 4$
+?? Rational(3,4)*8-2==4
+@@frq On-level | Through two points
+A line passes through $(-2, 9)$ and $(4, -3)$.
+(a) [3] Write an equation of the line in point-slope form.
+~plan Two points are given and no slope, so find the slope and then use either point.
+>> $m = \dfrac{-3 - 9}{4 - (-2)}$ || Substitute both points into the slope formula. || M1
+~rule Slope | $(x_1, y_1) = (-2, 9)$, $(x_2, y_2) = (4, -3)$
+>> $m = \dfrac{-12}{6} = -2$ || Divide the change in $y$ by the change in $x$. || A1
+>> $y - 9 = -2(x + 2)$ || Use the point $(-2, 9)$ with this slope. || A1
+~rule Point-slope form | $m = -2$, $x_1 = -2$, $y_1 = 9$
+!> $y + 3 = -2(x - 4)$, which uses the other point, is also correct.
+~check The other point fits: $-2(4 + 2) = -12$, and $-3 - 9 = -12$.
+= $y - 9 = -2(x + 2)$
+?? Rational(-3-9,4+2)==-2 and -3-9==-2*(4+2)
+(b) [2] Write the equation in slope-intercept form.
+~plan Slope-intercept form has $y$ alone, so open the bracket and move the $9$.
+>> $y - 9 = -2x - 4$ || Multiply both terms in the bracket by $-2$. || M1
+~rule Distributive property | $-2$ multiplies $x$ and $2$
+>> $y = -2x + 5$ || Add $9$ to both sides. || A1
+~check At $x = 4$ this gives $-8 + 5 = -3$, which matches the second point.
+= $y = -2x + 5$
+?? -2*4+5==-3 and -2*-2+5==9
+@@frq Advanced | A burning candle
+A candle burns at a constant rate. Its height is $18$ cm after $2$ hours and $12$ cm after $6$ hours.
+
+[[plot -1 16 -2 24 | seg 2,18 6,12 cc | pt 2,18 ne (2, 18) | pt 6,12 ne (6, 12) | xl t (h) | yl h (cm) | step 2 4]]
+(a) [3] Write the height $h$ in centimeters as a function of the time $t$ in hours.
+~plan A constant burning rate means a straight line, and the two measurements are two points on it.
+>> Slope $= \dfrac{12 - 18}{6 - 2} = -1.5$ || Find the change in height for each hour. || M1
+~rule Slope | the points are $(2, 18)$ and $(6, 12)$
+>> $h - 18 = -1.5(t - 2)$ || Use the first measurement and the slope. || A1
+~rule Point-slope form | $m = -1.5$, $t_1 = 2$, $h_1 = 18$
+>> $h = -1.5t + 21$ || Expand and add $18$. || A1
+~check At $t = 6$ the function gives $-9 + 21 = 12$ cm, the second measurement.
+= $h = -1.5t + 21$
+?? -1.5*2+21==18 and -1.5*6+21==12
+(b) [2] Explain what the numbers $-1.5$ and $21$ mean here.
+~plan Read the slope as a change for each hour and the constant as the value at time $0$.
+>> $-1.5$: the candle loses $1.5$ cm of height each hour || Interpret the slope with its unit. || A1
+~rule Slope-intercept form | $m = -1.5$
+>> $21$: the candle was $21$ cm tall when it was lit || Interpret the value at $t = 0$. || A1
+~rule Intercepts | on the height axis $t = 0$
+~check Two hours of burning takes $3$ cm from $21$ cm, leaving the measured $18$ cm.
+= The candle started at $21$ cm and shortens by $1.5$ cm each hour.
+?? -Rational(3,2)*2+21==18
+(c) [2] After how many hours will the candle burn out?
+~plan A burnt-out candle has no height left, so set the height to zero.
+>> $0 = -1.5t + 21$ || Put $h = 0$. || M1
+~rule Intercepts | on the time axis $h = 0$
+>> $t = \dfrac{21}{1.5} = 14$ || Add $1.5t$ to both sides and divide by $1.5$. || A1
+~check Fourteen hours at $1.5$ cm each uses exactly $21$ cm.
+= $14$ hours
+?? solve(-Rational(3,2)*x+21,x)==[14]
+@@page 2 | Standard form and converting between forms | 3.03, 3.04 | 1 | Linear forms
+Move between slope-intercept, point-slope and standard form, and use each one where it helps.
+@@mcq Definition
+Which equation is in standard form $Ax + By = C$ with integers and $A > 0$?
+* $3x - 4y = 8$ :: Both variables are on the left, the numbers are integers and $A = 3$.
+- $y = \dfrac34x - 2$ :: This has $y$ alone, which is slope-intercept form. ::: Picked slope-intercept form.
+- $3x - 4y - 8 = 0$ :: Standard form keeps the constant alone on the right. ::: Left the constant on the same side as the variables.
+- $-3x + 4y = -8$ :: The question asks for $A > 0$. ::: Ignored the condition on the sign of $A$.
+~plan Test each choice against every condition: the layout, the integers and the sign of $A$.
+>> $3x - 4y = 8$ || Compare with $Ax + By = C$.
+~rule Standard form of a line | $A = 3$, $B = -4$, $C = 8$
+~check Solving it for $y$ gives $y = \tfrac34x - 2$, so it is a line.
+@@mcq Key idea
+Where does the line $4x + 5y = 20$ cross the $x$-axis?
+* $(5, 0)$ :: On the $x$-axis $y = 0$, so $4x = 20$.
+- $(4, 0)$ :: Setting $x = 0$ gives $y = 4$, which is the other intercept. ::: Gave the $y$-intercept's number on the wrong axis.
+- $(0, 4)$ :: This point is on the $y$-axis. ::: Found where the line crosses the other axis.
+- $(20, 0)$ :: The $4$ in front of $x$ still has to be divided out. ::: Read the constant as the intercept.
+~plan Every point of the $x$-axis has $y = 0$, which removes one term at once.
+>> $4x + 5(0) = 20$ || Put $y = 0$.
+~rule Intercepts | on the $x$-axis $y = 0$
+>> $x = 5$ || Divide both sides by $4$.
+~check The point fits the line: $4 \times 5 + 5 \times 0 = 20$.
+?? solve(4*x-20,x)==[5]
+@@mcq Common mistake
+Which is $y = -\dfrac23x + 5$ written in standard form?
+* $2x + 3y = 15$ :: Multiplying every term by $3$ and moving the $x$-term gives this.
+- $2x + 3y = 5$ :: The constant must be multiplied by $3$ too. ::: Multiplied only the terms that had the fraction.
+- $2x - 3y = 15$ :: Moving only the $x$-term leaves $+3y$. ::: Changed the sign of the $y$-term while moving the $x$-term.
+- $-2x + 3y = 15$ :: A term that crosses the equals sign changes its sign. ::: Moved the $x$-term without changing its sign.
+~plan Clear the fraction first, then bring both variables to one side.
+>> $3y = -2x + 15$ || Multiply every term by $3$.
+~rule Scaling an equation | the multiplier is $3$
+>> $2x + 3y = 15$ || Add $2x$ to both sides.
+~rule Standard form of a line | $A = 2$, $B = 3$, $C = 15$
+~check Both forms give $y = 3$ when $x = 3$.
+?? Rational(-2,3)*3+5==3 and 2*3+3*3==15
+@@frq Basic | Clear the fraction
+(a) [2] Write $y = \dfrac52x - 4$ in standard form with integer coefficients.
+~plan The fraction has to go before the terms are rearranged.
+>> $2y = 5x - 8$ || Multiply every term by $2$. || M1
+~rule Scaling an equation | the multiplier is $2$
+>> $5x - 2y = 8$ || Subtract $2y$ from both sides and add $8$. || A1
+~rule Standard form of a line | $A = 5$, $B = -2$, $C = 8$
+~check The point $(2, 1)$ satisfies both the first equation and the last one.
+= $5x - 2y = 8$
+?? Rational(5,2)*2-4==1 and 5*2-2*1==8
+@@frq On-level | From standard form
+A line has equation $3x - 6y = 12$.
+(a) [2] Write it in slope-intercept form and state its slope.
+~plan Slope can be read only when $y$ stands alone.
+>> $-6y = -3x + 12$ || Subtract $3x$ from both sides. || M1
+~rule Balancing an equation | the same term leaves each side equal
+>> $y = \dfrac12x - 2$, slope $\dfrac12$ || Divide every term by $-6$. || A1
+~rule Slope-intercept form | $m = \tfrac12$, $b = -2$
+~check When $x = 6$, the new form gives $y = 1$, and $18 - 6 = 12$.
+= $y = \dfrac12x - 2$, with slope $\dfrac12$
+?? 3*6-6*(Rational(1,2)*6-2)==12
+(b) [2] Find both intercepts.
+~plan Each intercept has one coordinate equal to zero.
+>> $y = 0$: $\; 3x = 12$, so $x = 4$ || Find where the line meets the $x$-axis. || A1
+~rule Intercepts | $y = 0$ on the $x$-axis
+>> $x = 0$: $\; -6y = 12$, so $y = -2$ || Find where the line meets the $y$-axis. || A1
+~rule Intercepts | $x = 0$ on the $y$-axis
+>> [[plot -2 7 -4 3 | line 0.5,-2 | pt 4,0 nw (4, 0) | pt 0,-2 se (0, −2)]]
+~check The slope between the two intercepts is $\tfrac{2}{4}$, the slope from part (a).
+= $(4, 0)$ and $(0, -2)$
+?? 3*4-6*0==12 and 3*0-6*-2==12
+@@frq Advanced | A smoothie stall
+A market stall sells large smoothies for $\$6$ and small smoothies for $\$4$. One day the sales come to $\$480$. Let $x$ be the number of large smoothies and $y$ the number of small smoothies.
+(a) [1] Write an equation in standard form.
+~plan Money from each size is price times number, and the two amounts make the total.
+>> $6x + 4y = 480$ || Add the two amounts of money. || A1
+~rule Revenue | $6$ dollars for each of $x$ large and $4$ for each of $y$ small
+~check With no small ones, $80$ large smoothies would bring in the whole $\$480$.
+= $6x + 4y = 480$
+?? 6*80==480
+(b) [3] Write $y$ in terms of $x$ and interpret the slope.
+~plan Solve the equation for $y$, then read what happens when $x$ goes up by one.
+>> $4y = 480 - 6x$ || Subtract $6x$ from both sides. || M1
+~rule Balancing an equation | $-6x$ is added to each side
+>> $y = 120 - 1.5x$ || Divide every term by $4$. || A1
+~rule Slope-intercept form | $m = -1.5$, $b = 120$
+>> Each extra large smoothie means $1.5$ fewer small ones for the same total || Say what the slope does in this setting. || R1
+~check Two large smoothies cost $\$12$, the same as three small ones.
+= $y = 120 - 1.5x$: two more large ones replace three small ones.
+?? 6*2+4*(120-1.5*2)==480
+(c) [2] How many small smoothies were sold if $50$ large ones were sold?
+~plan One of the two unknowns is now given, so the equation gives the other.
+>> $y = 120 - 1.5(50)$ || Substitute $x = 50$. || M1
+~rule Point on a line | the point with $x = 50$
+>> $y = 45$ || Work out $120 - 75$. || A1
+~check Fifty large ones bring $\$300$ and $45$ small ones bring $\$180$, which makes $\$480$.
+= $45$ small smoothies
+?? 6*50+4*45==480
+@@page 3 | Parallel and perpendicular lines | 3.05 | 1 | Linear forms
+Use slopes to find and recognise parallel and perpendicular lines.
+@@mcq Key idea
+A line has slope $\dfrac25$. What is the slope of a line perpendicular to it?
+* $-\dfrac52$ :: Flip the fraction and change its sign.
+- $\dfrac52$ :: The product of perpendicular slopes is negative. ::: Flipped the fraction and kept the sign.
+- $-\dfrac25$ :: The fraction must be flipped as well. ::: Changed the sign only.
+- $\dfrac25$ :: Equal slopes give parallel lines. ::: Used the rule for parallel lines.
+~plan Perpendicular slopes multiply to $-1$, so look for the partner of $\tfrac25$.
+>> $\dfrac25 \times \left(-\dfrac52\right) = -1$ || Test the flipped and negated fraction.
+~rule Perpendicular lines | $m_1 = \tfrac25$
+~check A rise of $2$ over $5$ turns into a fall of $5$ over $2$ after a quarter turn.
+?? Rational(2,5)*Rational(-5,2)==-1
+@@mcq Conclusion
+How are the lines $y = 4x - 1$ and $8x - 2y = 10$ related?
+* They are parallel :: Both slopes are $4$ and the $y$-intercepts differ.
+- They are perpendicular :: Perpendicular slopes multiply to $-1$. ::: Read equal slopes as a right angle.
+- They are the same line :: Compare the $y$-intercepts too. ::: Compared the slopes and not the intercepts.
+- They cross once but not at a right angle :: Lines with equal slopes never cross. ::: Read the $8$ as the slope of the second line.
+~plan The second equation hides its slope, so put it in the same form as the first.
+>> $-2y = -8x + 10$ || Subtract $8x$ from both sides.
+>> $y = 4x - 5$ || Divide every term by $-2$.
+~rule Slope-intercept form | $m = 4$, $b = -5$
+>> Same slope $4$, intercepts $-1$ and $-5$ || Compare the two lines.
+~rule Parallel lines | $m_1 = m_2 = 4$
+~check At $x = 0$ the lines are $4$ units apart, and at $x = 1$ they still are.
+?? solve(8*x-2*y-10,y)==[4*x-5]
+@@mcq Common mistake
+Which line passes through $(5, -1)$ and is parallel to the line $x = 3$?
+* $x = 5$ :: A line parallel to a vertical line is vertical.
+- $y = -1$ :: That line is horizontal, so it crosses $x = 3$. ::: Drew the perpendicular line through the point.
+- $x = -1$ :: A vertical line keeps the $x$-coordinate of its points. ::: Used the $y$-coordinate of the point.
+- $y = 3x - 16$ :: The $3$ in $x = 3$ is not a slope. ::: Treated $x = 3$ as if its slope were $3$.
+~plan $x = 3$ is vertical and has no slope, so think about its direction, not a formula.
+>> [[plot -1 8 -4 4 | vl 3 | vd 5 | pt 5,-1 ne (5, −1)]]
+>> $x = 5$ || Keep the $x$-coordinate of the point for every height.
+~rule Vertical and horizontal lines | the line is $x = c$ with $c = 5$
+~check Both lines stay $2$ units apart at every height.
+@@frq Basic | A parallel line
+(a) [2] Find the equation of the line through $(2, 5)$ that is parallel to $y = -3x + 2$.
+~plan Parallel means the slope is already known; only the intercept is missing.
+>> $y - 5 = -3(x - 2)$ || Use the point with the same slope. || M1
+~rule Parallel lines | $m_1 = m_2 = -3$
+~rule Point-slope form | $x_1 = 2$, $y_1 = 5$
+>> $y = -3x + 11$ || Expand and add $5$. || A1
+~check The new line gives $-6 + 11 = 5$ at $x = 2$, and it has a different intercept from the old one.
+= $y = -3x + 11$
+?? -3*2+11==5
+@@frq On-level | A perpendicular line
+(a) [3] Find the equation of the line through $(10, 1)$ that is perpendicular to $5x + 2y = 6$.
+~plan First uncover the slope of the given line, then turn it into the perpendicular slope.
+>> $y = -\dfrac52x + 3$, so the slope is $-\dfrac52$ || Solve the given equation for $y$. || M1
+~rule Slope-intercept form | $m = -\tfrac52$
+>> Perpendicular slope $\dfrac25$ || Flip the fraction and change its sign. || A1
+~rule Perpendicular lines | $m_1 = -\tfrac52$, $m_2 = \tfrac25$
+>> $y - 1 = \dfrac25(x - 10)$, so $y = \dfrac25x - 3$ || Use the point $(10, 1)$. || A1
+~rule Point-slope form | $m = \tfrac25$
+~check The new line passes through $(10, 1)$ because $\tfrac25(10) - 3 = 1$.
+= $y = \dfrac25x - 3$
+?? Rational(2,5)*10-3==1 and Rational(-5,2)*Rational(2,5)==-1
+@@frq Advanced | A rectangle on a grid
+The points $A(-1, 2)$, $B(3, 4)$ and $C(5, 0)$ are three corners of a quadrilateral.
+
+[[plot -3 7 -4 6 | grid | seg -1,2 3,4 cc | seg 3,4 5,0 cc | pt -1,2 nw A | pt 3,4 ne B | pt 5,0 se C]]
+(a) [3] Show that the angle at $B$ is a right angle.
+~plan Two sides are at right angles exactly when their slopes multiply to $-1$.
+>> Slope of $AB = \dfrac{4 - 2}{3 - (-1)} = \dfrac12$ || Find the slope of side $AB$. || M1
+~rule Slope | from $A(-1, 2)$ to $B(3, 4)$
+>> Slope of $BC = \dfrac{0 - 4}{5 - 3} = -2$ || Find the slope of side $BC$. || A1
+~rule Slope | from $B(3, 4)$ to $C(5, 0)$
+>> $\dfrac12 \times (-2) = -1$, so $AB \perp BC$ || Multiply the slopes and conclude. || R1
+~rule Perpendicular lines | $m_1 = \tfrac12$, $m_2 = -2$
+~check By distances, $AB^2 + BC^2 = 20 + 20 = 40$, which equals $AC^2$.
+= $m_{AB} \times m_{BC} = -1$, so the angle is $90^\circ$.
+?? Rational(1,2)*-2==-1 and (5+1)**2+2**2==40
+(b) [2] Find the point $D$ that makes $ABCD$ a rectangle.
+~plan In a rectangle $AD$ matches $BC$, so repeat the move from $B$ to $C$ starting at $A$.
+>> From $B$ to $C$: $2$ right and $4$ down || Read the move along side $BC$. || M1
+~rule Parallelogram test | $AD$ must be parallel to $BC$ and equal to it
+>> $D = (-1 + 2, \; 2 - 4) = (1, -2)$ || Apply the same move to $A$. || A1
+~check The diagonals $AC$ and $BD$ share the midpoint $(2, 1)$.
+= $D(1, -2)$
+?? (1+3)/2==2 and (-2+4)/2==1
+(c) [2] Find the equation of the line $CD$.
+~plan $CD$ is opposite $AB$, so it borrows the slope of $AB$.
+>> $y - 0 = \dfrac12(x - 5)$ || Use the slope of $AB$ through $C(5, 0)$. || M1
+~rule Parallel lines | $m_{CD} = m_{AB} = \tfrac12$
+>> $y = \dfrac12x - \dfrac52$ || Expand the bracket. || A1
+~check The point $D(1, -2)$ fits, since $\tfrac12 - \tfrac52 = -2$.
+= $y = \dfrac12x - \dfrac52$
+?? Rational(1,2)*1-Rational(5,2)==-2
+@@page 4 | Solving linear systems | 3.06, 3.07, 3.08 | 1, 2 | Linear modeling and systems
+Solve two linear equations together by graphing, substitution and elimination.
+@@mcq Key idea
+Which system has no solution?
+* $y = 2x + 3$ and $y = 2x - 1$ :: The lines are parallel and never meet.
+- $y = 2x + 3$ and $y = -2x + 3$ :: These lines meet at $(0, 3)$. ::: Matched the intercepts, which gives a meeting point.
+- $y = 2x + 3$ and $2y = 4x + 6$ :: These are the same line, with infinitely many solutions. ::: Confused one line written twice with two parallel lines.
+- $y = x$ and $y = 4$ :: These meet at $(4, 4)$. ::: Thought a horizontal line cannot be part of a solution.
+~plan No solution means no meeting point, so look for equal slopes with different intercepts.
+>> [[plot -4 4 -4 8 | line 2,3 | dash 2,-1]] || The two lines keep the same distance apart.
+>> Slopes $2$ and $2$, intercepts $3$ and $-1$ || Compare the two equations of the first choice.
+~rule Number of solutions of a system | $m_1 = m_2 = 2$
+~check Setting $2x + 3 = 2x - 1$ leads to $3 = -1$, which is false.
+@@mcq First step
+Which first step solves $x = 3y - 4$ and $2x + 5y = 14$ most directly?
+* Replace $x$ in the second equation with $3y - 4$ :: One variable disappears at once.
+- Graph both lines by hand :: A graph only gives an approximate point unless it is exact. ::: Chose the least precise method when an exact one is ready.
+- Add the two equations as they stand :: Neither variable would cancel. ::: Added equations without matching coefficients.
+- Replace $y$ in the first equation with $14$ :: The $14$ is not the value of $y$. ::: Took a constant for the value of a variable.
+~plan One equation already says what $x$ equals, so use that.
+>> $2(3y - 4) + 5y = 14$ || Put the expression for $x$ into the other equation.
+~rule Substitution | $x = 3y - 4$
+>> $11y = 22$, so $y = 2$ and $x = 2$ || Collect terms and back-substitute.
+~check The pair $(2, 2)$ gives $4 + 10 = 14$.
+?? solve([x-3*y+4,2*x+5*y-14],[x,y])=={x:2,y:2}
+@@mcq Common mistake
+The equations $3x + 2y = 11$ and $x - 2y = 1$ are added. What results?
+* $4x = 12$ :: The $y$-terms cancel and both sides are added.
+- $4x = 10$ :: The right sides are added too. ::: Subtracted the constants while adding the left sides.
+- $2x = 12$ :: $3x + x$ is $4x$. ::: Subtracted the $x$-terms.
+- $4x + 4y = 12$ :: $2y + (-2y)$ is zero. ::: Added the sizes of the $y$-terms without their signs.
+~plan Opposite coefficients of $y$ make that variable vanish when the equations are added.
+>> $(3x + x) + (2y - 2y) = 11 + 1$ || Add left to left and right to right.
+~rule Adding equations | $p = 3x + 2y$, $r = x - 2y$
+>> $4x = 12$ || Combine like terms.
+~check The solution $x = 3$, $y = 1$ fits both equations.
+?? solve([3*x+2*y-11,x-2*y-1],[x,y])=={x:3,y:1}
+@@frq Basic | Solve by graphing
+(a) [3] Solve $y = x - 1$ and $y = -2x + 8$ by graphing.
+~plan Each equation is a line, and the solution is the point that lies on both.
+>> [[plot -1 6 -3 9 | line 1,-1 | line -2,8]] || Draw each line from its intercept and slope. || M1
+~rule Slope-intercept form | intercepts $-1$ and $8$, slopes $1$ and $-2$
+>> The lines meet at $(3, 2)$ || Read the point of intersection. || A1
+~rule Solution of a system | the point is on both lines
+>> $2 = 3 - 1$ and $2 = -2(3) + 8$ || Confirm the point in both equations. || A1
+~check Setting $x - 1 = -2x + 8$ gives $x = 3$ without any graph.
+= $(3, 2)$
+?? solve([y-x+1,y+2*x-8],[x,y])=={x:3,y:2}
+@@frq On-level | Solve by substitution
+(a) [3] Solve $x + 2y = 1$ and $3x - y = 17$ by substitution.
+~plan In the first equation $x$ has coefficient $1$, so it is easy to isolate.
+>> $x = 1 - 2y$ || Make $x$ the subject of the first equation. || M1
+~rule Balancing an equation | subtract $2y$
+>> $3(1 - 2y) - y = 17$, so $y = -2$ || Substitute into the second equation and solve. || A1
+~rule Substitution | $x = 1 - 2y$
+>> $x = 1 - 2(-2) = 5$ || Return to the expression for $x$. || A1
+~check The second equation gives $15 - (-2) = 17$.
+= $x = 5$, $y = -2$
+?? solve([x+2*y-1,3*x-y-17],[x,y])=={x:5,y:-2}
+@@frq Advanced | Solve by elimination
+(a) [4] Solve $4x + 3y = 5$ and $6x - 5y = 36$ by elimination.
+~plan No coefficient is $1$, so scale both equations until one variable has matching coefficients.
+>> $12x + 9y = 15$ and $12x - 10y = 72$ || Multiply the first by $3$ and the second by $2$. || M1
+~rule Scaling an equation | the multipliers are $3$ and $2$
+>> $19y = -57$, so $y = -3$ || Subtract the second new equation from the first. || A1
+~rule Adding equations | subtracting adds the opposite
+>> $4x + 3(-3) = 5$ || Put $y = -3$ into the first original equation. || M1
+~rule Substitution | $y = -3$
+>> $x = 3.5$ || Add $9$ and divide by $4$. || A1
+~check In the untouched second equation, $21 + 15 = 36$.
+= $x = 3.5$, $y = -3$
+?? solve([4*x+3*y-5,6*x-5*y-36],[x,y])=={x:Rational(7,2),y:-3}
+(b) [2] Find the value of $k$ for which $4x + 3y = 5$ and $8x + ky = 9$ have no solution.
+~plan No solution means parallel lines, so the slopes must match while the intercepts differ.
+>> $-\dfrac43 = -\dfrac8k$ || Set the two slopes equal. || M1
+~rule Parallel lines | the slopes are $-\tfrac43$ and $-\tfrac8k$
+>> $k = 6$ || Cross multiply: $4k = 24$. || A1
+~rule Cross multiplication | $a = 4$, $b = 3$, $c = 8$, $d = k$
+~check With $k = 6$ the left side doubles exactly, but $9$ is not twice $5$.
+= $k = 6$
+?? solve([4*x+3*y-5,8*x+6*y-9],[x,y])==[]
+@@page 5 | Modeling with systems and inequalities | 3.09, 3.10 | 4, u1.7 | Linear modeling and systems
+Turn a story into equations or an inequality, solve it, and say what the answer means.
+@@mcq First step
+A jar holds $30$ coins, all $5$-baht or $10$-baht coins, worth $210$ baht. Let $f$ be the number of $5$-baht coins and $t$ the number of $10$-baht coins. Which system fits?
+* $f + t = 30$ and $5f + 10t = 210$ :: One equation counts coins and the other counts money.
+- $f + t = 210$ and $5f + 10t = 30$ :: The number of coins is $30$. ::: Exchanged the two totals.
+- $5f + t = 30$ and $f + 10t = 210$ :: Each equation should count only one kind of thing. ::: Mixed counting and value inside one equation.
+- $f + t = 30$ and $15ft = 210$ :: The values add; they do not multiply. ::: Multiplied the two unknowns.
+~plan There are two facts, how many coins and how much money, so write one equation for each.
+>> $f + t = 30$ || Count the coins.
+>> $5f + 10t = 210$ || Count the money, coin value times number.
+~rule Solution of a system | both facts must hold for the same $f$ and $t$
+~check Eighteen $5$-baht and twelve $10$-baht coins make $30$ coins and $210$ baht.
+?? 18+12==30 and 5*18+10*12==210
+@@mcq Common mistake
+A club has $\$150$. Printing shirts costs a $\$30$ set-up fee plus $\$12$ for each shirt. Which inequality gives the possible numbers $n$ of shirts?
+* $30 + 12n \le 150$ :: The total cost may equal the money but not pass it.
+- $30 + 12n \ge 150$ :: The club cannot spend more than it has. ::: Turned the inequality the wrong way.
+- $12 + 30n \le 150$ :: The fee is paid once; the price is paid for each shirt. ::: Attached the number of shirts to the one-time fee.
+- $42n \le 150$ :: The fee does not repeat with every shirt. ::: Added the fee to the price of each shirt.
+~plan Separate what is paid once from what is paid for each shirt, then compare the total with the money.
+>> Cost $= 30 + 12n$ || Write the total cost.
+>> $30 + 12n \le 150$ || The cost can be at most $\$150$.
+~rule Words for inequalities | at most: $\le$
+~check Ten shirts cost exactly $\$150$, which is still allowed.
+?? 30+12*10==150
+@@mcq Conclusion
+Gym A charges $\$40$ to join and $\$3$ a visit. Gym B charges $\$10$ to join and $\$8$ a visit. Solving the two cost equations gives $6$ visits. What does this mean?
+* At $6$ visits both gyms cost the same :: The solution is the point where the two costs are equal.
+- Gym A is cheaper for any number of visits up to $6$ :: Compare the costs at $1$ visit. ::: Thought the lower joining fee does not matter at first.
+- A member can visit at most $6$ times :: Nothing limits the visits. ::: Read the solution as a limit.
+- Each gym costs $\$6$ :: The $6$ counts visits, not dollars. ::: Read the number of visits as a price.
+~plan A solution of two cost equations is where they give one value, so test what each gym costs there.
+>> $40 + 3(6) = 58$ and $10 + 8(6) = 58$ || Find each cost at $6$ visits.
+~rule Solution of a system | the same cost for the same number of visits
+~check Past that point gym B costs more: at $7$ visits it is $\$66$ against $\$61$.
+?? 40+3*6==10+8*6==58
+@@frq Basic | Sum and difference
+Two numbers have a sum of $47$ and a difference of $11$.
+(a) [2] Write a system of equations for the two numbers.
+~plan Name the larger and smaller numbers, then turn each sentence into an equation.
+>> Let $x$ be the larger number and $y$ the smaller || Choose the unknowns. || M1
+~rule Solution of a system | one pair must satisfy both sentences
+>> $x + y = 47$ and $x - y = 11$ || Translate the sum and the difference. || A1
+~check Two sentences gave two equations, and the difference is positive because $x$ is larger.
+= $x + y = 47$, $x - y = 11$
+?? 29+18==47 and 29-18==11
+(b) [2] Find the two numbers.
+~plan The terms in $y$ are opposites, so adding the equations removes them.
+>> $2x = 58$, so $x = 29$ || Add the two equations. || M1
+~rule Adding equations | $47 + 11 = 58$
+>> $y = 47 - 29 = 18$ || Put $x$ back into the sum. || A1
+~check The pair $29$ and $18$ differ by $11$.
+= $29$ and $18$
+?? solve([x+y-47,x-y-11],[x,y])=={x:29,y:18}
+@@frq On-level | Crates of fruit
+A café buys $40$ crates of fruit for $\$812$. A crate of mangoes costs $\$26$ and a crate of bananas costs $\$14$.
+(a) [4] How many crates of each fruit did the café buy?
+~plan The number of crates and the total price are two separate facts about the same two unknowns.
+>> Let $m$ be the number of mango crates and $b$ the number of banana crates: $m + b = 40$ and $26m + 14b = 812$ || Write one equation for crates and one for money. || M1
+~rule Solution of a system | both equations describe the same order
+>> $26m + 14(40 - m) = 812$ || Replace $b$ with $40 - m$. || M1
+~rule Substitution | $b = 40 - m$
+>> $12m + 560 = 812$ || Expand and collect the terms in $m$. || A1
+~rule Distributive property | $14$ multiplies $40$ and $-m$
+>> $m = 21$ and $b = 19$ || Subtract $560$, divide by $12$, then find the bananas. || A1
+~check The money adds up: $21 \times 26 = 546$, $19 \times 14 = 266$, and $546 + 266 = 812$.
+= $21$ crates of mangoes and $19$ of bananas
+?? solve([x+y-40,26*x+14*y-812],[x,y])=={x:21,y:19}
+@@frq Advanced | A river trip
+A boat travels $48$ km downstream in $2$ hours. The return trip of $48$ km upstream takes $3$ hours. The speed of the boat in still water and the speed of the current are constant.
+(a) [2] Write a system of equations for these two speeds.
+~plan The current adds to the boat's speed one way and takes away from it the other way.
+>> Let $b$ be the boat's speed and $c$ the current's speed, in km/h: $2(b + c) = 48$ || Write distance as speed times time, going downstream. || M1
+~rule Speed with a current | with the current the speeds add
+>> $3(b - c) = 48$ || Do the same for the trip upstream. || A1
+~rule Speed with a current | against the current it is subtracted
+~check Each equation has the form speed times hours equals kilometers.
+= $2(b + c) = 48$ and $3(b - c) = 48$
+?? 2*(20+4)==48 and 3*(20-4)==48
+(b) [2] Find the speed of the boat in still water and the speed of the current.
+~plan Divide out the times first; then the two equations differ only in the sign of the current.
+>> $b + c = 24$ and $b - c = 16$ || Divide each equation by its number of hours. || M1
+~rule Scaling an equation | divide by $2$ and by $3$
+>> $b = 20$ and $c = 4$ || Add the equations, then substitute. || A1
+~rule Adding equations | $2b = 40$
+~check Downstream $24$ km/h for $2$ h and upstream $16$ km/h for $3$ h both cover $48$ km.
+= Boat $20$ km/h, current $4$ km/h
+?? solve([2*x+2*y-48,3*x-3*y-48],[x,y])=={x:20,y:4}
+(c) [3] Another boat is rented for $\$35$ plus $\$18$ for each hour. Ann has $\$125$. Write an inequality for the number of hours $n$ and find the greatest whole number of hours she can rent it.
+~plan The fee is paid once and the hourly price repeats, and the total may not pass the money.
+>> $35 + 18n \le 125$ || Compare the total cost with $\$125$. || A1
+~rule Words for inequalities | she can spend at most $\$125$
+>> $18n \le 90$ || Subtract $35$ from both sides. || M1
+~rule Adding to both sides | adding $-35$
+>> $n \le 5$, so $5$ hours || Divide both sides by $18$. || A1
+~rule Multiplying by a positive number | dividing by $18$ keeps the direction
+~check Five hours cost exactly $\$125$, and six would cost $\$143$.
+= $35 + 18n \le 125$; at most $5$ hours
+?? 35+18*5==125 and 35+18*6>125
+@@page 6 | Absolute value graphs | 3.11 | u1.5 | Absolute value functions
+Graph $y = a|x - h| + k$ and read its vertex, direction and intercepts.
+@@mcq Key idea
+What is the vertex of the graph of $y = 2|x - 4| + 1$?
+* $(4, 1)$ :: The bars are zero when $x = 4$, and then $y = 1$.
+- $(-4, 1)$ :: Set what is inside the bars to zero: $x - 4 = 0$. ::: Read the sign inside the bars as the sign of the coordinate.
+- $(4, 2)$ :: The $2$ stretches the graph; it is not a coordinate of the vertex. ::: Took the stretch factor for the height.
+- $(1, 4)$ :: The first coordinate comes from inside the bars. ::: Swapped the two coordinates.
+~plan The expression has the shape $a|x - h| + k$, which shows the turning point directly.
+>> $h = 4$, $k = 1$ || Match the expression with the general form.
+~rule Absolute value graph | $a = 2$, $h = 4$, $k = 1$
+~check The points at $x = 3$ and $x = 5$ both have height $3$, above $1$.
+?? 2*abs(4-4)+1==1
+@@mcq Definition
+Which describes the graph of $y = -|x + 3| - 2$?
+* It opens downward and its vertex is $(-3, -2)$ :: The minus sign in front turns the V over.
+- It opens upward and its vertex is $(-3, -2)$ :: A negative coefficient turns the V upside down. ::: Ignored the minus sign in front of the bars.
+- It opens downward and its vertex is $(3, -2)$ :: $x + 3 = 0$ when $x = -3$. ::: Kept the sign that is inside the bars.
+- It opens downward and its vertex is $(-2, -3)$ :: The number outside the bars is the height. ::: Exchanged the two coordinates of the vertex.
+~plan Read the sign in front for the direction, and the two numbers for the turning point.
+>> $a = -1 < 0$, so it opens downward || Look at the coefficient of the bars.
+~rule Stretching a graph | $a = -1$ turns every height over
+>> Vertex $(-3, -2)$ || Write $x + 3$ as $x - (-3)$.
+~rule Absolute value graph | $h = -3$, $k = -2$
+~check At $x = -3$ the value is $-2$, and at $x = 0$ it is $-5$, which is lower.
+?? -abs(0+3)-2==-5
+@@mcq Conclusion
+Which equation gives this graph?
+
+[[plot -5 7 -5 3 | abs 0.5,1,-3 | pt 1,-3 s (1, −3) | pt 3,-2 se (3, −2)]]
+* $y = \dfrac12|x - 1| - 3$ :: The vertex is $(1, -3)$ and the right arm rises $1$ for every $2$ across.
+- $y = 2|x - 1| - 3$ :: A slope of $2$ would rise $4$ from $x = 1$ to $x = 3$. ::: Turned the slope of the arm upside down.
+- $y = \dfrac12|x + 1| - 3$ :: The vertex is at $x = 1$, not $-1$. ::: Put the vertex on the wrong side of the $y$-axis.
+- $y = \dfrac12|x - 1| + 3$ :: The vertex lies below the $x$-axis. ::: Changed the sign of the height of the vertex.
+~plan Read the vertex first, then measure the slope of one arm from it.
+>> Vertex $(1, -3)$ || Take the vertex from the picture.
+~rule Absolute value graph | vertex $(1, -3)$
+>> Stretch factor $= \dfrac{-2 - (-3)}{3 - 1} = \dfrac12$ || Measure rise over run from the vertex to $(3, -2)$.
+~rule Slope | along the right arm
+~check The left arm gives $y = -2$ at $x = -1$, mirroring $(3, -2)$.
+?? Rational(1,2)*abs(3-1)-3==-2
+@@frq Basic | Read and draw
+Consider $y = |x + 2| - 4$.
+(a) [1] Write down the coordinates of the vertex.
+~plan Make the inside of the bars zero to locate the corner of the V.
+>> $(-2, -4)$ || Set $x + 2 = 0$ and read the number outside. || A1
+~rule Absolute value graph | $h = -2$, $k = -4$
+~check No value of $y$ can be below $-4$, since a distance is never negative.
+= $(-2, -4)$
+?? abs(-2+2)-4==-4
+(b) [2] Find the $x$-intercepts.
+~plan On the $x$-axis the height is zero, so solve for the bars.
+>> $|x + 2| = 4$ || Put $y = 0$ and add $4$. || M1
+~rule Intercepts | $y = 0$
+>> $x = 2$ or $x = -6$ || Undo the bars with both signs. || A1
+~rule Absolute value equation | $A = x + 2$, $k = 4$
+>> [[plot -9 5 -5 4 | abs 1,-2,-4 | pt -6,0 nw (−6, 0) | pt 2,0 ne (2, 0) | pt -2,-4 s (−2, −4)]]
+~check The two intercepts are each $4$ units from the line of symmetry $x = -2$.
+= $x = -6$ and $x = 2$
+?? set([v for v in (-6,2) if abs(v+2)-4==0])=={-6,2}
+@@frq On-level | Upside down
+(a) [2] For $y = -2|x - 1| + 6$, state the vertex and the direction in which the graph opens.
+~plan Compare with the general form, watching the sign of the coefficient.
+>> Vertex $(1, 6)$ || Read $h$ and $k$. || A1
+~rule Absolute value graph | $h = 1$, $k = 6$
+>> Opens downward, since $a = -2$ || Read the sign in front of the bars. || A1
+~rule Stretching a graph | $a = -2 < 0$
+~check At $x = 0$ the value is $4$, lower than the vertex value $6$.
+= Vertex $(1, 6)$, opens downward
+?? -2*abs(1-1)+6==6 and -2*abs(0-1)+6==4
+(b) [3] Find all the intercepts.
+~plan One intercept comes from $x = 0$, the other two from $y = 0$.
+>> $y = -2|0 - 1| + 6 = 4$ || Substitute $x = 0$. || A1
+~rule Intercepts | on the $y$-axis $x = 0$
+>> $|x - 1| = 3$ || Put $y = 0$, subtract $6$ and divide by $-2$. || M1
+~rule Intercepts | on the $x$-axis $y = 0$
+>> $x = 4$ or $x = -2$ || Solve both cases. || A1
+~rule Absolute value equation | $A = x - 1$, $k = 3$
+>> [[plot -5 7 -4 8 | abs -2,1,6 | pt 0,4 nw (0, 4) | pt -2,0 se (−2, 0) | pt 4,0 sw (4, 0)]]
+~check Symmetry about $x = 1$ puts $-2$ and $4$ three units each side.
+= $(0, 4)$, $(-2, 0)$ and $(4, 0)$
+?? -2*abs(4-1)+6==0 and -2*abs(-2-1)+6==0
+@@frq Advanced | A tent roof
+The cross-section of a tent is shaped like $y = a|x - 6| + 5$, where $x$ and $y$ are in meters. The roof passes through $(0, 2)$.
+
+[[plot -1 13 -1 7 | seg 0,2 6,5 cc | seg 6,5 12,2 cc | pt 0,2 ne (0, 2) | pt 6,5 n (6, 5) | xl x (m) | yl y (m) | step 2 1]]
+(a) [2] Find the value of $a$.
+~plan The vertex is already in the equation, so one other point fixes the steepness.
+>> $2 = a|0 - 6| + 5$ || Substitute $x = 0$ and $y = 2$. || M1
+~rule Point on a line | $(0, 2)$ lies on the roof
+>> $a = -\dfrac12$ || Solve $6a = -3$. || A1
+~check The roof falls $3$ m over $6$ m, a slope of $-\tfrac12$ away from the peak.
+= $a = -\dfrac12$
+?? Rational(-1,2)*abs(0-6)+5==2
+(b) [3] How wide is the tent at a height of $3$ m?
+~plan The width is the distance between the two points of the roof at that height.
+>> $3 = -\dfrac12|x - 6| + 5$ || Put $y = 3$. || M1
+~rule Point on a line | height $3$ on the roof
+>> $|x - 6| = 4$, so $x = 2$ or $x = 10$ || Isolate the bars and solve. || A1
+~rule Absolute value equation | $A = x - 6$, $k = 4$
+>> Width $10 - 2 = 8$ m || Subtract the two $x$-values. || A1
+~check The points sit $4$ m each side of the center line $x = 6$.
+= $8$ m
+?? Rational(-1,2)*abs(2-6)+5==3 and 10-2==8
+@@page 7 | Absolute value equations and extraneous solutions | 3.12, 3.13 | 6, u1.5 | Absolute value functions
+See an absolute value equation as two graphs meeting, and reject answers that do not fit.
+@@mcq Key idea
+How many solutions does $|x - 2| = -1$ have?
+* None :: A distance cannot be negative.
+- One, $x = 1$ :: $|1 - 2| = 1$, not $-1$. ::: Ignored the sign of the right side.
+- Two, $x = 1$ and $x = 3$ :: Both give $+1$. ::: Treated $-1$ as if it were $1$.
+- Infinitely many :: No value works. ::: Read an impossible equation as an identity.
+~plan Look at which values the left side can take before doing any algebra.
+>> [[plot -2 6 -3 5 | abs 1,2,0 | dash 0,-1]] || The V-shaped graph never goes below the x-axis, so it misses the line.
+>> $|x - 2| \ge 0 > -1$ || Compare the two sides.
+~rule Absolute value is never negative | $A = x - 2$
+~check Trying $x = 2$, the smallest case, gives $0$, still not $-1$.
+@@mcq Common mistake
+Solving $|x - 4| = 2x + 1$ by cases gives $x = -5$ and $x = 1$. Which is correct?
+* Only $x = 1$ :: At $x = -5$ the right side is $-9$, which no absolute value can equal.
+- Only $x = -5$ :: Check it: the left side is $9$ and the right side $-9$. ::: Kept the value that fails.
+- Both :: One of them makes the right side negative. ::: Did not check in the original equation.
+- Neither :: $x = 1$ gives $3$ on both sides. ::: Rejected a value that does work.
+~plan Splitting into cases can create false answers, so test each one in the first equation.
+>> $x = -5$: $\; |-9| = 9$ but $2(-5) + 1 = -9$ || Test the first value.
+~rule Extraneous solution | the sides differ
+>> $x = 1$: $\; |-3| = 3$ and $2(1) + 1 = 3$ || Test the second value.
+~check The graphs of $y = |x - 4|$ and $y = 2x + 1$ cross only once.
+?? abs(1-4)==3 and abs(-5-4)!=-9
+@@mcq First step
+To solve $|2x - 3| = x + 6$ with a graph, what should you graph?
+* $y = |2x - 3|$ and $y = x + 6$ :: The $x$-coordinates where they meet are the solutions.
+- $y = |2x - 3|$ and $y = -x - 6$ :: The graph of the right side is $x + 6$ as written. ::: Graphed the negative of the right side.
+- $y = 2x - 3$ and $y = x + 6$ :: Without the bars the V shape is lost. ::: Dropped the absolute value.
+- $y = |2x - 3| + x + 6$ and $y = 0$ :: Moving a term changes its sign. ::: Added the right side instead of subtracting it.
+~plan Each side of an equation can be drawn as its own function.
+>> $f(x) = |2x - 3|$, $g(x) = x + 6$ || Name each side.
+~rule Intersections | solve $f(x) = g(x)$
+~check At $x = 9$ both graphs have height $15$, so one meeting point is there.
+?? abs(2*9-3)==15
+@@frq Basic | Two cases
+(a) [2] Solve $|x - 3| = 5$.
+~plan A distance of $5$ from $3$ can be reached in two directions.
+>> $x - 3 = 5$ or $x - 3 = -5$ || Write both cases. || M1
+~rule Absolute value equation | $A = x - 3$, $k = 5$
+>> $x = 8$ or $x = -2$ || Add $3$ in each case. || A1
+~check Both $8$ and $-2$ are $5$ units from $3$ on a number line.
+= $x = 8$ or $x = -2$
+?? abs(8-3)==5 and abs(-2-3)==5
+@@frq On-level | Check your answers
+(a) [4] Solve $|2x + 4| = x + 5$ and check each solution.
+~plan The right side contains $x$, so both cases must be solved and then tested.
+>> $2x + 4 = x + 5$, so $x = 1$ || Solve the positive case. || M1
+~rule Absolute value equation | $A = 2x + 4$
+>> $2x + 4 = -(x + 5)$, so $x = -3$ || Solve the negative case. || A1
+~rule Distributive property | the minus sign reaches both $x$ and $5$
+>> $x = 1$: $|6| = 6$ || Substitute into both sides. || M1
+~rule Extraneous solution | test in the first equation
+>> $x = -3$: $|-2| = 2$, so both are solutions || Substitute the other value. || A1
+~check On a graph the V and the line cross twice, at heights $6$ and $2$.
+= $x = 1$ or $x = -3$
+?? abs(2*1+4)==1+5 and abs(2*-3+4)==-3+5
+@@frq Advanced | Solve by graphing
+Let $f(x) = 3|x - 2|$ and $g(x) = 10 - |x|$.
+(a) [2] Sketch both graphs on the same axes.
+~plan Each is a transformation of $|x|$, so find each vertex and the slope of its arms.
+>> [[plot -4 7 -2 14 | abs 3,2,0 | abs -1,0,10 | name 5.6,12.8 f | name 6,4.8 g]] || Draw $f$ with vertex $(2, 0)$ and slopes $\pm 3$, and $g$ with vertex $(0, 10)$ and slopes $\mp 1$. || M1
+~rule Absolute value graph | $f$: $a = 3$, $h = 2$; $g$: $a = -1$, $k = 10$
+>> Vertices $(2, 0)$ and $(0, 10)$ || Label the vertices. || A1
+~check $f(0) = 6$ is below $g(0) = 10$, so the graphs must cross on both sides of the $y$-axis.
+= See the sketch: vertices $(2, 0)$ and $(0, 10)$.
+?? 3*abs(0-2)==6
+(b) [3] Find the points where $f(x) = g(x)$.
+~plan The graphs cross once on each outer arm, so solve on each side separately.
+>> For $x \ge 2$: $3x - 6 = 10 - x$, so $x = 4$ || Remove the bars for large $x$. || M1
+~rule Intersections | right arms of both graphs
+>> For $x < 0$: $6 - 3x = 10 + x$, so $x = -1$ || Remove the bars for negative $x$. || A1
+~rule Absolute value equation | the signs change on the left side
+>> Points $(4, 6)$ and $(-1, 9)$ || Find each $y$-value from $g(x)$. || A1
+~check $f(4) = 6$ and $f(-1) = 9$, so $f$ agrees at both points.
+= $(4, 6)$ and $(-1, 9)$
+?? 3*abs(4-2)==10-4==6 and 3*abs(-1-2)==10-1==9
+@@page 8 | Forms of a quadratic and the vertex | 3.14, 3.15 | u2.9, u2.5 | Quadratic modeling
+Convert between standard, vertex and intercept form, and find the vertex algebraically.
+@@mcq Key idea
+Which form of a quadratic function shows its $x$-intercepts without any working?
+* $y = a(x - p)(x - q)$ :: Each factor is zero at one intercept.
+- $y = ax^2 + bx + c$ :: This shows the $y$-intercept, $c$. ::: Picked the form that shows the other intercept.
+- $y = a(x - h)^2 + k$ :: This shows the vertex. ::: Picked the form that shows the turning point.
+- $y = mx + b$ :: This is a line, not a quadratic. ::: Chose a form that is not quadratic at all.
+~plan An $x$-intercept makes $y$ zero, so ask which form becomes zero by inspection.
+>> $a(x - p)(x - q) = 0$ when $x = p$ or $x = q$ || Set the factored expression to zero.
+~rule Intercept form | the roots are $p$ and $q$
+~check For $y = (x - 1)(x - 5)$, putting $x = 5$ gives $0$ at once.
+@@mcq Common mistake
+What is the vertex of $y = 2(x + 3)^2 - 5$?
+* $(-3, -5)$ :: The square is zero when $x = -3$.
+- $(3, -5)$ :: $x + 3 = 0$ gives a negative number. ::: Kept the sign that appears inside the bracket.
+- $(-3, 5)$ :: The number outside the square is the height, with its own sign. ::: Changed the sign of $k$.
+- $(2, -5)$ :: The $2$ is a stretch, not a coordinate. ::: Used the coefficient as the $x$-coordinate.
+~plan Vertex form hands over the turning point once the sign inside the bracket is read correctly.
+>> $2(x - (-3))^2 - 5$ || Write the bracket as a subtraction.
+~rule Vertex form | $h = -3$, $k = -5$
+~check At $x = -4$ and $x = -2$ the value is $-3$, above $-5$ on both sides.
+?? 2*(-4+3)**2-5==-3
+@@mcq Conclusion
+The parabola $y = x^2 - 8x + 3$ has which axis of symmetry?
+* $x = 4$ :: $-\dfrac{-8}{2} = 4$.
+- $x = -4$ :: The formula has a minus sign in front of $b$, and $b$ is negative. ::: Lost one of the two minus signs.
+- $x = 8$ :: The formula divides by $2a$. ::: Forgot to halve.
+- $x = 3$ :: That is the constant term. ::: Took the constant for the axis.
+~plan The axis depends only on the two leading coefficients.
+>> $x = -\dfrac{-8}{2(1)} = 4$ || Substitute into the axis formula.
+~rule Axis of symmetry | $a = 1$, $b = -8$
+~check The values at $x = 0$ and $x = 8$ are both $3$, so the middle is $4$.
+?? (0**2-8*0+3)==(8**2-8*8+3)
+@@frq Basic | Complete the square
+(a) [3] Write $f(x) = x^2 - 6x + 2$ in the form $(x - h)^2 + k$ and state the vertex.
+~plan Halve the coefficient of $x$ to build the square, then repair the constant.
+>> $f(x) = x^2 - 6x + 9 - 9 + 2$ || Add and subtract $(-3)^2$. || M1
+~rule Completing the square | $b = -6$
+>> $f(x) = (x - 3)^2 - 7$ || Write the first three terms as a square. || A1
+>> Vertex $(3, -7)$ || Read $h$ and $k$. || A1
+~rule Vertex form | $a = 1$, $h = 3$, $k = -7$
+~check At $x = 0$ both forms give $2$.
+= $(x - 3)^2 - 7$, vertex $(3, -7)$
+?? expand((x-3)**2-7)==x**2-6*x+2
+@@frq On-level | To intercept form
+Let $f(x) = 2x^2 + 5x - 12$.
+(a) [3] Factor to find the roots.
+~plan With $a = 2$, split the middle term into two parts whose product is $ac$.
+>> $2x^2 + 8x - 3x - 12$ || Use $8$ and $-3$: their product is $-24$ and their sum is $5$. || M1
+~rule Splitting the middle term | $ac = -24$, $p = 8$, $q = -3$
+>> $(2x - 3)(x + 4)$ || Factor each pair and take out the common bracket. || A1
+~rule Factoring by grouping | the shared bracket is $x + 4$
+>> Roots $\dfrac32$ and $-4$ || Set each factor to zero. || A1
+~rule Zero product property | $2x - 3 = 0$ or $x + 4 = 0$
+~check The roots add to $-\tfrac52$, which is $-\tfrac{b}{a}$.
+= $x = \dfrac32$ or $x = -4$
+?? set(solve(2*x**2+5*x-12,x))=={Rational(3,2),-4}
+(b) [1] Write $f(x)$ in intercept form $a(x - p)(x - q)$.
+~plan The leading coefficient stays in front, with one factor for each root.
+>> $f(x) = 2\left(x - \dfrac32\right)(x + 4)$ || Place $a = 2$ before the two factors. || A1
+~rule Intercept form | $a = 2$, $p = \tfrac32$, $q = -4$
+~check At $x = 0$ the new form gives $2 \times (-1.5) \times 4 = -12$.
+= $2\left(x - \dfrac32\right)(x + 4)$
+?? expand(2*(x-Rational(3,2))*(x+4))==2*x**2+5*x-12
+(c) [1] State the equation of the axis of symmetry.
+~plan The axis lies halfway between the two roots.
+>> $x = \dfrac{\frac32 + (-4)}{2} = -\dfrac54$ || Average the roots. || A1
+~rule Symmetry of a parabola | $p = \tfrac32$, $q = -4$
+~check The formula $-\tfrac{5}{2 \times 2}$ agrees.
+= $x = -\dfrac54$
+?? (Rational(3,2)-4)/2==Rational(-5,4)
+@@frq Advanced | Vertex form and range
+Let $f(x) = -3x^2 + 12x - 7$.
+(a) [3] Write $f(x)$ in the form $a(x - h)^2 + k$.
+~plan Take the coefficient of $x^2$ out of the first two terms before completing the square.
+>> $f(x) = -3(x^2 - 4x) - 7$ || Factor $-3$ from the terms in $x$. || M1
+~rule Distributive property | $-3 \times (-4x) = 12x$
+>> $f(x) = -3[(x - 2)^2 - 4] - 7$ || Complete the square inside the bracket. || A1
+~rule Completing the square | $b = -4$
+>> $f(x) = -3(x - 2)^2 + 5$ || Multiply out the outer bracket and collect constants. || A1
+~check At $x = 1$ the original is $2$, and $-3 + 5 = 2$.
+= $-3(x - 2)^2 + 5$
+?? expand(-3*(x-2)**2+5)==-3*x**2+12*x-7
+(b) [1] Write down the range of $f$.
+~plan The sign of $a$ says whether the vertex is the top or the bottom of the graph.
+>> $f(x) \le 5$, or $(-\infty, 5]$ || The parabola opens down from $(2, 5)$. || A1
+~rule Vertex of a parabola | $a = -3 < 0$, so $(2, 5)$ is the highest point
+>> [[plot -1 5 -8 7 | fn -3x^2+12x-7 | pt 2,5 ne (2, 5)]]
+~check Values on both sides, $f(0) = -7$ and $f(4) = -7$, are below $5$.
+= $f(x) \le 5$
+?? -3*(2)**2+12*2-7==5
+@@page 9 | Modeling with quadratics | 3.16 | 8 | Quadratic modeling
+Choose the form that fits the information, then find the missing numbers.
+@@mcq First step
+A parabola has $x$-intercepts $2$ and $6$ and passes through $(0, 24)$. Which equation is it?
+* $y = 2(x - 2)(x - 6)$ :: At $x = 0$ this gives $2 \times 12 = 24$.
+- $y = (x - 2)(x - 6)$ :: At $x = 0$ this gives $12$, not $24$. ::: Forgot the coefficient $a$.
+- $y = 2(x + 2)(x + 6)$ :: These roots are negative. ::: Changed the signs of the intercepts.
+- $y = 24(x - 2)(x - 6)$ :: The $24$ is a height, not the stretch factor. ::: Used the given height as $a$.
+~plan Two intercepts fix the factors, and the third point fixes the stretch.
+>> $24 = a(0 - 2)(0 - 6)$, so $a = 2$ || Substitute the point and solve.
+~rule Intercept form | $p = 2$, $q = 6$
+~check Halfway, at $x = 4$, the value is $2(2)(-2) = -8$, below the axis as expected.
+?? 2*(0-2)*(0-6)==24
+@@mcq Key idea
+A parabola has vertex $(1, -4)$ and passes through $(3, 4)$. Which equation is it?
+* $y = 2(x - 1)^2 - 4$ :: At $x = 3$ this gives $8 - 4 = 4$.
+- $y = 2(x + 1)^2 - 4$ :: The square must be zero at $x = 1$. ::: Placed the vertex at $x = -1$.
+- $y = (x - 1)^2 - 4$ :: At $x = 3$ this gives $0$. ::: Assumed the stretch factor is $1$.
+- $y = 2(x - 3)^2 + 4$ :: The vertex is $(1, -4)$, not the other point. ::: Used the second point as the vertex.
+~plan Start with vertex form, then let the second point decide the stretch.
+>> $4 = a(3 - 1)^2 - 4$, so $a = 2$ || Substitute $(3, 4)$.
+~rule Vertex form | $h = 1$, $k = -4$
+~check By symmetry the point $(-1, 4)$ is also on the curve.
+?? 2*(-1-1)**2-4==4
+@@mcq Conclusion
+The height of a ball in meters after $t$ seconds is $h = -5(t - 2)^2 + 23$. What does $23$ tell you?
+* The greatest height of the ball, reached at $t = 2$ :: The squared term is zero there and negative elsewhere.
+- The height at the start :: At $t = 0$ the height is $3$ m. ::: Read the vertex value as the starting value.
+- The time when the ball lands :: Landing means $h = 0$. ::: Read a height as a time.
+- The speed of the ball :: The model gives heights. ::: Gave the number a different unit.
+~plan The number added after a square in vertex form is a height of the turning point.
+>> $h(2) = -5(0) + 23 = 23$ || Evaluate at the vertex.
+~rule Vertex of a parabola | opens downward, so $(2, 23)$ is the top
+~check At $t = 1$ and $t = 3$ the ball is at $18$ m, lower than $23$ m.
+?? -5*(0-2)**2+23==3 and -5*(1-2)**2+23==18
+@@frq Basic | Find the stretch
+(a) [2] The graph of $f(x) = a(x - 1)(x - 7)$ passes through $(3, -16)$. Find $a$.
+~plan The only unknown is the coefficient, and one point gives one equation.
+>> $-16 = a(3 - 1)(3 - 7)$ || Substitute $x = 3$ and $f(3) = -16$. || M1
+~rule Point on a line | the same test works for any curve: $(3, -16)$ satisfies it
+>> $-16 = -8a$, so $a = 2$ || Multiply the brackets and divide. || A1
+~check With $a = 2$, $f(3) = 2 \times 2 \times (-4) = -16$.
+= $a = 2$
+?? 2*(3-1)*(3-7)==-16
+@@frq On-level | Two missing numbers
+(a) [4] The vertex of $f(x) = ax^2 + 4x + c$ is $(-1, -5)$. Find $a$ and $c$.
+~plan The vertex gives two facts: where the axis is, and the height there.
+>> $-1 = -\dfrac{4}{2a}$ || Use the $x$-coordinate of the vertex. || M1
+~rule Axis of symmetry | $b = 4$
+>> $a = 2$ || Solve for $a$. || A1
+>> $-5 = 2(-1)^2 + 4(-1) + c$ || Use the $y$-coordinate of the vertex. || M1
+~rule Point on a line | the vertex lies on the graph
+>> $c = -3$ || Work out $2 - 4$ and solve. || A1
+~check $2x^2 + 4x - 3 = 2(x + 1)^2 - 5$, which has the right vertex.
+= $a = 2$, $c = -3$
+?? expand(2*(x+1)**2-5)==2*x**2+4*x-3
+@@frq Advanced | A garden arch
+An arch is $12$ m wide at the ground and $9$ m high at its center. Its shape is a parabola with the left foot at $(0, 0)$.
+
+[[plot -1 13 -1 11 | fn -0.25x^2+3x ; 0 12 | pt 0,0 nw (0, 0) | pt 12,0 ne (12, 0) | pt 6,9 n (6, 9) | xl x (m) | yl y (m) | step 2 2]]
+(a) [3] Find an equation for the arch.
+~plan Both feet are on the ground, so intercept form needs only one more number.
+>> [[plot -1 13 -1 12 | fn -0.25x^2+3x ; 0 12 | pt 0,0 nw (0, 0) | pt 12,0 nw (12, 0) | name 6,10.5 y = a x (x − 12) | step 2 2]]
+>> $y = a(x - 0)(x - 12)$ || Use the two feet as intercepts, and let $a$ be the stretch factor. || M1
+~rule Intercept form | $p = 0$, $q = 12$
+>> $9 = a(6)(-6)$, so $a = -\dfrac14$ || Substitute the top of the arch. || A1
+>> $y = -\dfrac14x(x - 12)$ || Write the equation. || A1
+~check The midpoint between the feet is $x = 6$, where the height given is $9$.
+= $y = -\dfrac14x(x - 12)$
+?? Rational(-1,4)*6*(6-12)==9
+(b) [1] How high is the arch $2$ m from the left foot?
+~plan The horizontal distance from the foot is the value of $x$.
+>> $y = -\dfrac14(2)(-10) = 5$ m || Substitute $x = 2$. || A1
+~rule Point on a line | the point with $x = 2$
+~check The height $5$ m lies between $0$ at the foot and $9$ at the center.
+= $5$ m
+?? Rational(-1,4)*2*(2-12)==5
+(c) [2] A cart $6$ m wide and $6$ m tall drives through the middle. Does it fit?
+~plan A centered cart has its sides $3$ m each way from the middle, so test the height there.
+>> At $x = 3$: $\; y = -\dfrac14(3)(-9) = 6.75$ || Find the arch height above one side of the cart. || M1
+~rule Symmetry of a parabola | the other side, $x = 9$, has the same height
+>> Yes, since $6.75 > 6$ || Compare the arch with the cart. || R1
+~check The corners of the cart are under the curve at both $x = 3$ and $x = 9$.
+= Yes: the arch is $6.75$ m high at the sides of the cart.
+?? Rational(-1,4)*3*(3-12)==Rational(27,4)
+@@page 10 | Quadratics on the calculator | 3.17, 3.18, 3.19 | 8 | Graphical applications of quadratics | C
+Set a viewing window that shows the whole parabola, then find its vertex and roots.
+@@mcq Common mistake
+A student graphs $y = -x^2 + 40x$ in the window $-6 \le x \le 6$, $-10 \le y \le 10$ and sees what looks like a steep line. What went wrong?
+* The window shows only a tiny part of the parabola near the origin :: The vertex is at $(20, 400)$, far outside it.
+- The function is linear :: The $x^2$ term makes it a parabola. ::: Trusted the picture over the equation.
+- The calculator cannot graph negative coefficients :: It can graph any quadratic. ::: Blamed the tool for the choice of window.
+- The roots are both $0$ :: The roots are $0$ and $40$. ::: Did not factor out $x$ to see the second root.
+~plan Find where the important points are before blaming the picture.
+>> Roots $0$ and $40$, vertex $(20, 400)$ || Factor $-x(x - 40)$ and use symmetry.
+~rule Symmetry of a parabola | roots $0$ and $40$ give the axis $x = 20$
+~check Both $x = 20$ and $y = 400$ lie outside the window used.
+?? -(20)**2+40*20==400
+@@mcq Definition
+Which G-Solv command finds the $x$-intercepts of a graph on the calculator?
+* ROOT :: A root is an input that gives $y = 0$.
+- MAX :: This finds the highest point. ::: Confused the intercepts with the turning point.
+- ISCT :: This finds where two graphs cross. ::: Used the command for two graphs on one.
+- Y-CAL :: This finds $y$ for a chosen $x$. ::: Chose the command that goes from $x$ to $y$.
+~plan An intercept on the $x$-axis is where the function equals zero.
+>> Use ROOT || It finds the inputs with output zero.
+~rule Zeros of a function | ROOT looks for $f(x) = 0$
+~check For $y = x - 3$ the command reports $x = 3$, its only intercept.
+@@mcq First step
+You want to see the vertex and both intercepts of $y = (x - 20)(x - 30)$. Which window is best?
+* $x$ from $15$ to $35$ and $y$ from $-30$ to $20$ :: The roots are $20$ and $30$ and the lowest value is $-25$.
+- $x$ from $-10$ to $10$ and $y$ from $-10$ to $10$ :: The roots are far to the right of this window. ::: Kept the default window.
+- $x$ from $15$ to $35$ and $y$ from $0$ to $20$ :: The vertex is below the $x$-axis. ::: Cut off the negative heights.
+- $x$ from $20$ to $30$ and $y$ from $-10$ to $10$ :: The vertex value is $-25$. ::: Chose a height range that misses the vertex.
+~plan Work out the three key points first; the window has to contain all of them.
+>> Roots $20$ and $30$, vertex $(25, -25)$ || Read the factors and use the midpoint.
+~rule Symmetry of a parabola | the axis is $x = 25$
+~check $y(25) = 5 \times (-5) = -25$, inside $-30$ to $20$.
+?? (25-20)*(25-30)==-25
+@@frq Basic | Vertex and roots
+Let $f(x) = x^2 - 7x + 4$. Use a graphing calculator. Give answers to 3 significant figures.
+(a) [2] Find the coordinates of the vertex.
+~plan The lowest point of an upward parabola is found with the minimum command.
+>> Graph $y = x^2 - 7x + 4$ and use G-Solv, MIN || Enter the function and find the lowest point. || M1
+~rule Vertex of a parabola | $a = 1 > 0$, so the vertex is a minimum
+>> $(3.50, -8.25)$ || Read the coordinates. || A1
+>> [[plot -1 8 -10 6 | fn x^2-7x+4 | pt 3.5,-8.25 s (3.5, −8.25)]]
+~check The formula $-\tfrac{b}{2a}$ gives $3.5$ as well.
+= $(3.50, -8.25)$
+?? (Rational(7,2))**2-7*Rational(7,2)+4==Rational(-33,4)
+(b) [2] Find the roots.
+~plan The roots are the two places where the graph crosses the $x$-axis.
+>> Use G-Solv, ROOT, then move right for the second || Read each crossing in turn. || M1
+~rule Zeros of a function | the same graph as before
+>> $x = 0.628 \; (0.62771\ldots)$ and $x = 6.37 \; (6.37228\ldots)$ || Round to 3 significant figures. || A1
+~check The two roots add to $7$, which is $-\tfrac{b}{a}$.
+= $x = 0.628$ or $x = 6.37$
+?? near(solve(x**2-7*x+4,x),[0.628,6.37])
+@@frq On-level | A thrown ball
+The height of a ball in meters after $t$ seconds is $h(t) = -4.9t^2 + 14t + 1.5$.
+(a) [2] Find the maximum height of the ball and when it occurs.
+~plan The highest point of the graph gives both numbers at once.
+>> Graph $h$ with $t$ from $0$ to $4$ and use G-Solv, MAX || Choose a window that shows the peak. || M1
+~rule Vertex of a parabola | $a < 0$, so the vertex is a maximum
+>> $11.5$ m at $t = 1.43$ s || Read the point. || A1
+~check The formula gives $t = \tfrac{14}{9.8}$, the same time.
+= $11.5$ m after $1.43$ s
+?? near(Rational(10,7),1.43) and near(-4.9*(10/7.)**2+14*(10/7.)+1.5,11.5)
+(b) [2] When does the ball hit the ground? Round to two decimal places.
+~plan The ground is height zero, and only a positive time makes sense.
+>> Use G-Solv, ROOT: $t = -0.104$ or $t = 2.96 \; (2.96059\ldots)$ || Find where the height is $0$. || M1
+~rule Zeros of a function | $h(t) = 0$ at ground level
+>> $t = 2.96$ s; reject the negative time || The ball is thrown at $t = 0$. || A1
+>> [[plot -0.5 3.5 -2 14 | fn -4.9x^2+14x+1.5 ; 0 2.96 | pt 1.4286,11.5 n (1.43, 11.5) | pt 2.96,0 ne 2.96 | xl t (s) | yl h (m) | step 1 2]]
+~check Putting $t = 2.96$ into the formula gives a height near $0$.
+= $2.96$ s
+?? near(max(solve(-4.9*x**2+14*x+1.5,x)),2.96)
+@@frq Advanced | Profit from a stall
+A stall's daily profit in dollars at a price of $p$ dollars is $P(p) = -0.8p^2 + 96p - 1500$.
+(a) [2] Give a suitable viewing window that shows the whole hill of the graph.
+~plan Find where the profit is zero and how high it gets, then surround those points.
+>> $x$ from $0$ to $120$ || Both break-even prices lie inside this range. || A1
+~rule Zeros of a function | the roots are near $18$ and $102$
+>> $y$ from $-200$ to $1600$ || The top of the hill is near $1400$. || A1
+~rule Vertex of a parabola | $a < 0$, so there is one highest point
+~check Every key point of the graph falls inside these limits.
+= For example $0 \le x \le 120$ and $-200 \le y \le 1600$
+?? -0.8*60**2+96*60-1500<1600
+(b) [2] Find the greatest profit and the price that gives it.
+~plan The maximum command on the calculator locates the top of the hill.
+>> G-Solv, MAX on $y = -0.8x^2 + 96x - 1500$ || Find the highest point. || M1
+~rule Vertex of a parabola | maximum, since $a = -0.8$
+>> Profit $1380$ dollars at a price of $60$ dollars || Read the coordinates. || A1
+~check The axis $-\tfrac{96}{2(-0.8)} = 60$ agrees with the calculator.
+= $\$1380$ at $\$60$
+?? -0.8*3600+96*60-1500==1380
+(c) [2] For which prices does the stall break even? Give answers to the nearest cent.
+~plan Breaking even means a profit of exactly zero.
+>> G-Solv, ROOT: $p = 18.47$ and $p = 101.53$ || Find both crossings of the price axis. || M1
+~rule Zeros of a function | $P(p) = 0$
+>> Prices $18.47$ dollars and $101.53$ dollars || State both prices. || A1
+>> [[plot -5 125 -300 1700 | fn -0.8x^2+96x-1500 | pt 60,1380 n (60, 1380) | pt 18.47,0 nw 18.47 | pt 101.53,0 ne 101.53 | step 20 500]]
+~check The two prices are equally far from $60$, about $41.53$ each.
+= $\$18.47$ and $\$101.53$
+?? near(sorted(solve(-0.8*x**2+96*x-1500,x))[0],18.5) and near(sorted(solve(-0.8*x**2+96*x-1500,x))[1],102)
+@@page 11 | Intervals and systems with parabolas | 3.20, 3.21, 3.22 | 10, 4 | Graphical applications of quadratics | C
+Find when a quadratic is above or below a value, and where parabolas meet lines or each other.
+@@mcq Key idea
+The height of a model rocket is $h(t) = -5t^2 + 20t$ meters. For which times is it higher than $15$ m?
+* $1 < t < 3$ :: The graph is above the line $y = 15$ between the two crossings.
+- $t < 1$ or $t > 3$ :: Outside the crossings the rocket is lower. ::: Took the region below the line.
+- $t = 1$ and $t = 3$ only :: At those instants it is exactly $15$ m. ::: Gave the crossing times instead of the interval.
+- $t > 1$ :: After $t = 3$ it is below $15$ m again. ::: Forgot that the rocket comes down.
+~plan Compare the parabola with a horizontal line at the given height.
+>> $-5t^2 + 20t = 15$ gives $t = 1$ or $t = 3$ || Find where the height is exactly $15$ m.
+~rule Intersections | $f(t) = -5t^2 + 20t$, $g(t) = 15$
+>> Higher than $15$ m for $1 < t < 3$ || The parabola opens downward, so it is above the line between the crossings.
+~rule Sign of a quadratic | the difference $h - 15$ is positive between its roots
+~check At $t = 2$ the height is $20$ m, above $15$.
+?? -5*2**2+20*2==20
+@@mcq Conclusion
+How many points can a straight line and a parabola have in common?
+* $0$, $1$ or $2$ :: A line can miss it, touch it, or cross it twice.
+- Exactly $2$ :: A line far below a parabola that opens upward misses it. ::: Assumed every line crosses twice.
+- $0$ or $2$ only :: A tangent line meets it once. ::: Forgot the tangent case.
+- Up to $4$ :: Solving gives a quadratic equation, with at most two roots. ::: Counted as if the line bent.
+~plan Setting the two expressions equal gives a quadratic equation, so count its possible roots.
+>> Parabola $=$ line is a quadratic equation, such as $x^2 = 2x + 3$ || Set the parabola equal to the line.
+~rule Discriminant test | zero, one or two real roots
+~check With $y = x^2$, the lines $y = -1$, $y = 0$ and $y = 1$ give $0$, $1$ and $2$ points.
+@@mcq Common mistake
+Where do $y = x^2$ and $y = 8 - x^2$ meet?
+* $(-2, 4)$ and $(2, 4)$ :: Both values of $x$ give the same height.
+- Only $(2, 4)$ :: Squaring to $4$ has two answers. ::: Took only the positive root.
+- $(4, 2)$ and $(4, -2)$ :: The first coordinate is $x$. ::: Swapped the coordinates.
+- $(-4, 16)$ and $(4, 16)$ :: $2x^2 = 8$ gives $x^2 = 4$. ::: Forgot to halve before taking the root.
+~plan At a meeting point the two heights are equal, so set the expressions equal.
+>> $x^2 = 8 - x^2$, so $x^2 = 4$ and $x = \pm 2$ || Solve the resulting equation.
+~rule Square roots of a number | $x^2 = 4$
+~check Each point satisfies $y = 8 - x^2$: $8 - 4 = 4$.
+?? 2**2==8-2**2
+@@frq Basic | A parabola and a line
+(a) [3] Solve $y = x^2 - 2x - 3$ and $y = x + 1$.
+~plan Both equations give $y$, so set the right sides equal.
+# Method 1: Algebra
+>> $x^2 - 2x - 3 = x + 1$ || Equate the two expressions. || M1
+~rule Substitution | $y = x + 1$
+>> $x^2 - 3x - 4 = 0$, so $x = -1$ or $x = 4$ || Collect terms and factor. || A1
+~rule Zero product property | $(x + 1)(x - 4) = 0$
+>> Points $(-1, 0)$ and $(4, 5)$ || Find each $y$ from the line. || A1
+# Method 2: Calculator
+>> Graph both and use G-Solv, ISCT || Find each intersection. || M1
+~rule Intersections | $f(x) = x^2 - 2x - 3$, $g(x) = x + 1$
+>> $(-1, 0)$ || Read the first point. || A1
+>> $(4, 5)$ || Move right and read the second. || A1
+# Then
+>> [[plot -3 6 -5 8 | fn x^2-2x-3 | line 1,1 | pt -1,0 nw (−1, 0) | pt 4,5 se (4, 5)]]
+~check Both points make $y = x + 1$ and the quadratic equal: at $x = 4$ each is $5$.
+= $(-1, 0)$ and $(4, 5)$
+?? set(solve([y-x**2+2*x+3,y-x-1],[x,y]))=={(-1,0),(4,5)}
+@@frq On-level | A drone
+A drone's height in meters after $t$ seconds is $h(t) = -2t^2 + 16t + 3$.
+(a) [3] For how long is the drone higher than $27$ m?
+~plan Find the two times at exactly $27$ m, then measure the stretch of time between them.
+>> $-2t^2 + 16t + 3 = 27$, so $t^2 - 8t + 12 = 0$ || Set the height equal to $27$ and simplify by $-2$. || M1
+~rule Scaling an equation | dividing by $-2$
+>> $t = 2$ or $t = 6$ || Factor, or use G-Solv, ISCT. || A1
+~rule Zero product property | $(t - 2)(t - 6) = 0$
+>> $6 - 2 = 4$ seconds || The height is above $27$ m between these times. || A1
+~rule Sign of a quadratic | $h - 27$ is positive between its roots
+>> [[plot -1 9 -5 40 | fn -2x^2+16x+3 | dash 0,27 | pt 2,27 nw (2, 27) | pt 6,27 ne (6, 27) | xl t (s) | yl h (m) | step 2 10]]
+~check At $t = 4$ the drone is at $35$ m, above $27$.
+= $4$ seconds
+?? solve(-2*x**2+16*x+3-27,x)==[2,6]
+@@frq Advanced | Two parabolas
+Let $f(x) = x^2 - 4x + 1$ and $g(x) = -x^2 + 2x + 9$.
+(a) [3] Find the points where the two graphs meet.
+~plan Equal heights means the expressions are equal, which leaves a quadratic.
+>> $x^2 - 4x + 1 = -x^2 + 2x + 9$ || Set the two functions equal. || M1
+~rule Intersections | $f(x) = g(x)$
+>> $x^2 - 3x - 4 = 0$, so $x = -1$ or $x = 4$ || Collect terms, divide by $2$ and factor. || A1
+~rule Zero product property | $(x + 1)(x - 4) = 0$
+>> $(-1, 6)$ and $(4, 1)$ || Substitute into $f$. || A1
+~check $g(-1) = 6$ and $g(4) = 1$ agree with $f$.
+= $(-1, 6)$ and $(4, 1)$
+?? set(solve([y-x**2+4*x-1,y+x**2-2*x-9],[x,y]))=={(-1,6),(4,1)}
+(b) [3] Find the greatest vertical distance between the graphs for $-1 \le x \le 4$.
+~plan Subtract the lower graph from the upper one; the result is a parabola with a highest point.
+>> $d(x) = g(x) - f(x) = -2x^2 + 6x + 8$ || Form the difference, with $g$ on top. || M1
+~rule Vertical distance | $g$ is above $f$ between the meeting points
+>> $x = -\dfrac{6}{2(-2)} = 1.5$ || Find the axis of the difference. || A1
+~rule Axis of symmetry | $a = -2$, $b = 6$
+>> $d(1.5) = 12.5$ || Evaluate at the axis. || A1
+~check At $x = 1$ the gap is $12$, slightly less than $12.5$.
+= $12.5$
+?? -2*Rational(9,4)+6*Rational(3,2)+8==Rational(25,2)
+@@page 12 | Quadratic inequalities | 3.23, 3.24 | 8, u1.8 | Linear and quadratic inequalities
+Solve quadratic inequalities with a graph or a sign diagram, and write the answer in three ways.
+@@mcq Key idea
+Which describes the solutions of $(x - 2)(x + 5) < 0$?
+* $-5 < x < 2$ :: The product is negative between the two roots.
+- $x < -5$ or $x > 2$ :: There both factors have the same sign, so the product is positive. ::: Took the outside of the roots.
+- $x < 2$ :: At $x = -10$ the product is positive. ::: Used one factor only.
+- $-2 < x < 5$ :: The roots are $2$ and $-5$. ::: Changed the signs of the roots.
+~plan Mark the roots and decide on which side of them the product is negative.
+>> [[plot -7 4 -14 8 | 1,3,-10 | pt -5,0 ne −5 | pt 2,0 nw 2]] || The graph is below the x-axis between the roots.
+>> Roots $-5$ and $2$; negative between them || Read where each factor is zero.
+~rule Sign of a quadratic | $a = 1 > 0$
+~check At $x = 0$ the product is $-10$, which is negative.
+?? (0-2)*(0+5)<0 and (3-2)*(3+5)>0
+@@mcq Common mistake
+Which is the solution of $x^2 > 9$?
+* $x < -3$ or $x > 3$ :: Numbers far from zero in either direction have large squares.
+- $x > 3$ :: $(-4)^2 = 16$ is also greater than $9$. ::: Took square roots as if only positive numbers existed.
+- $x > \pm 3$ :: That is not a single statement. ::: Wrote the roots into the inequality.
+- $-3 < x < 3$ :: There the squares are smaller than $9$. ::: Chose the inside instead of the outside.
+~plan Treat the two roots as the borders and test each region.
+>> $x^2 - 9 = (x - 3)(x + 3)$ || Move $9$ across and factor.
+~rule Difference of squares | $a = x$, $b = 3$
+>> Positive outside the roots || The parabola opens upward.
+~rule Sign of a quadratic | roots $-3$ and $3$
+~check $x = -5$ gives $25 > 9$, and $x = 0$ does not.
+?? (-5)**2>9 and not 0**2>9
+@@mcq Conclusion
+What is the solution set of $x^2 + 4 < 0$?
+* No solutions :: The left side is at least $4$.
+- $x < -2$ :: A square is never negative. ::: Took $x^2 = -4$ to have a negative root.
+- $-2 < x < 2$ :: These values make $x^2 + 4$ positive. ::: Solved $x^2 - 4 < 0$ instead.
+- All real numbers :: At $x = 0$ the value is $4$, which is not below $0$. ::: Reversed the meaning of the inequality.
+~plan Ask what values $x^2$ can take before solving anything.
+>> $x^2 + 4 \ge 4 > 0$ || A square is at least zero.
+~rule A square is never negative | $u = x$
+~check The graph of $y = x^2 + 4$ stays wholly above the $x$-axis.
+@@frq Basic | Factor and sign
+(a) [3] Solve $x^2 - 7x + 10 \le 0$.
+~plan Find where the expression is zero, then keep the side that matches the sign.
+>> $(x - 2)(x - 5) \le 0$ || Factor the left side. || M1
+~rule Factoring a trinomial | $p = -2$, $q = -5$
+>> Zeros at $x = 2$ and $x = 5$ || Read each factor. || A1
+~rule Zero product property | each factor gives one zero
+>> $2 \le x \le 5$, or $[2, 5]$ || A parabola opening upward is below zero between its zeros. || A1
+~rule Sign of a quadratic | $a = 1 > 0$
+>> [[nl 0 7 | [2,5]]]
+~check At $x = 3$ the value is $-2$, and at $x = 6$ it is $4$.
+= $2 \le x \le 5$
+?? (3**2-7*3+10)<0 and 2**2-7*2+10==0 and 5**2-7*5+10==0
+@@frq On-level | Use a sign diagram
+(a) [4] Solve $x^2 + 2x - 15 > 0$ using a sign diagram.
+~plan The expression changes sign only at its zeros, so test one value in each region.
+>> $(x + 5)(x - 3) > 0$, zeros $-5$ and $3$ || Factor and find the zeros. || M1
+~rule Zero product property | factors $x + 5$ and $x - 3$
+>> Test $x = -6$: $(-1)(-9) = 9 > 0$ || Sample the left region. || A1
+~rule Test point | one value shows the sign of its region
+>> Test $x = 0$: $-15 < 0$; test $x = 4$: $9 > 0$ || Sample the other regions. || A1
+~rule Test point | the sign can change only at a zero
+>> $x < -5$ or $x > 3$, or $(-\infty, -5) \cup (3, \infty)$ || Keep the positive regions. || A1
+~rule Interval notation | round brackets leave out $-5$ and $3$
+>> [[nl -8 6 | (-oo,-5) U (3,oo)]]
+~check The value $x = -5$ gives exactly $0$, so it is correctly left out.
+= $x < -5$ or $x > 3$
+?? (-6)**2+2*(-6)-15>0 and 0-15<0 and 4**2+2*4-15>0
+@@frq Advanced | Negative leading coefficient
+(a) [3] Solve $-2x^2 + 3x + 5 \ge 0$.
+~plan A negative leading coefficient turns the parabola over, so check which side is positive.
+>> $2x^2 - 3x - 5 \le 0$ || Multiply by $-1$ and reverse the sign. || M1
+~rule Multiplying by a negative number | $c = -1$
+>> $(2x - 5)(x + 1) \le 0$, zeros $-1$ and $\dfrac52$ || Factor and find the zeros. || A1
+~rule Zero product property | $2x - 5 = 0$ or $x + 1 = 0$
+>> $-1 \le x \le \dfrac52$ || Keep the region between the zeros. || A1
+~rule Sign of a quadratic | $2x^2 - 3x - 5$ is negative between its zeros
+~check At $x = 0$ the original gives $5 \ge 0$, and at $x = 3$ it gives $-4$.
+= $-1 \le x \le \dfrac52$
+?? -2*0+5>=0 and -2*9+9+5<0 and -2*Rational(25,4)+3*Rational(5,2)+5==0
+(b) [3] A rectangle has width $x$ cm and length $x + 4$ cm. Its area must be less than $45$ cm². Which widths are possible?
+~plan Write the area condition as an inequality, and remember that a width is positive.
+>> $x(x + 4) < 45$, so $x^2 + 4x - 45 < 0$ || Form the inequality and bring everything left. || M1
+~rule Area of a rectangle | $l = x + 4$, $w = x$
+>> $(x + 9)(x - 5) < 0$, so $-9 < x < 5$ || Factor and pick the negative region. || A1
+~rule Sign of a quadratic | negative between $-9$ and $5$
+>> $0 < x < 5$ || A width must be greater than zero. || A1
+~check A width of $4$ gives area $32 < 45$, and $5$ gives exactly $45$.
+= $0 < x < 5$ (cm)
+?? 4*8<45 and 5*9==45
+@@page 13 | The discriminant and missing numbers | 3.25 | 8, u2.10 | Discriminant applications
+Use the discriminant to count solutions and to find missing coefficients.
+@@mcq Conclusion
+How many $x$-intercepts does $y = 4x^2 - 12x + 9$ have?
+* One :: The discriminant is zero, so the graph touches the axis.
+- Two :: That needs a positive discriminant. ::: Assumed every quadratic crosses twice.
+- None :: That needs a negative discriminant. ::: Read a zero discriminant as negative.
+- Infinitely many :: Only a line along the axis would do that. ::: Confused a touching point with a whole segment.
+~plan Count roots without solving: the discriminant does that.
+>> $(-12)^2 - 4(4)(9) = 144 - 144 = 0$ || Compute the discriminant.
+~rule Discriminant test | $a = 4$, $b = -12$, $c = 9$
+~check The expression is $(2x - 3)^2$, zero only at $x = 1.5$.
+?? discriminant(4*x**2-12*x+9,x)==0
+@@mcq Key idea
+For which values of $k$ does $x^2 + 6x + k = 0$ have two different real solutions?
+* $k < 9$ :: The discriminant $36 - 4k$ is positive.
+- $k > 9$ :: Then $36 - 4k$ is negative. ::: Turned the inequality the wrong way.
+- $k = 9$ :: That gives a repeated root. ::: Gave the boundary case.
+- $k < 36$ :: The factor $4$ multiplies $k$. ::: Left out the $4$ in the discriminant.
+~plan Two solutions means the discriminant is positive, which becomes an inequality in $k$.
+>> $36 - 4k > 0$, so $k < 9$ || Set up and solve the inequality.
+~rule Discriminant test | $a = 1$, $b = 6$, $c = k$
+~check With $k = 8$ the roots are $-2$ and $-4$.
+?? discriminant(x**2+6*x+8,x)>0 and discriminant(x**2+6*x+10,x)<0
+@@mcq Common mistake
+What is the discriminant of $x^2 - 3x - 5 = 0$?
+* $29$ :: $(-3)^2 - 4(1)(-5) = 9 + 20$.
+- $-11$ :: The product $-4 \times 1 \times (-5)$ is positive. ::: Lost a negative sign from $c$.
+- $-29$ :: The square of $-3$ is positive. ::: Took $(-3)^2$ as negative.
+- $14$ :: The formula squares $b$. ::: Doubled $b$ instead of squaring it.
+~plan Put each coefficient with its own sign into the formula.
+>> $(-3)^2 - 4(1)(-5) = 29$ || Substitute carefully.
+~rule Discriminant test | $b = -3$, $c = -5$
+~check A positive value agrees with the graph crossing the axis on both sides of zero.
+?? discriminant(x**2-3*x-5,x)==29
+@@frq Basic | Count the roots
+(a) [2] Without solving, find how many real solutions $3x^2 + 2x + 5 = 0$ has.
+~plan The number of real roots is decided by the sign of one expression.
+>> $2^2 - 4(3)(5) = -56$ || Compute the discriminant. || M1
+~rule Discriminant test | $a = 3$, $b = 2$, $c = 5$
+>> No real solutions, because $-56 < 0$ || Interpret the sign. || A1
+~check The smallest value of $3x^2 + 2x + 5$ is above zero, at $x = -\tfrac13$.
+= None
+?? discriminant(3*x**2+2*x+5,x)==-56
+@@frq On-level | Two different roots
+(a) [4] Find the values of $k$ for which $kx^2 - 6x + 3 = 0$ has two different real solutions.
+~plan The unknown sits in the leading coefficient, so it must stay nonzero too.
+>> $(-6)^2 - 4(k)(3) = 36 - 12k$ || Write the discriminant. || M1
+~rule Discriminant test | $a = k$, $b = -6$, $c = 3$
+>> $36 - 12k > 0$ || Require two solutions. || A1
+~rule Discriminant test | two solutions need a positive value
+>> $k < 3$ || Solve the inequality. || A1
+~rule Multiplying by a negative number | dividing by $-12$ reverses the sign
+>> $k < 3$ and $k \ne 0$ || With $k = 0$ there is no $x^2$ term, only one root. || R1
+~check For $k = 2$ the discriminant is $12$; for $k = 4$ it is $-12$.
+= $k < 3$, $k \ne 0$
+?? discriminant(2*x**2-6*x+3,x)==12 and discriminant(4*x**2-6*x+3,x)<0
+@@frq Advanced | A quadratic inequality in m
+(a) [5] Find the values of $m$ for which $x^2 + (m - 2)x + 4 = 0$ has two different real solutions. Show your method with a diagram.
+~plan The condition on the discriminant is itself a quadratic inequality in $m$.
+>> $(m - 2)^2 - 4(1)(4) = (m - 2)^2 - 16$ || Write the discriminant. || M1
+~rule Discriminant test | $a = 1$, $b = m - 2$, $c = 4$
+>> $(m - 2)^2 - 16 > 0$ || Two different solutions need it positive. || A1
+~rule Discriminant test | the strict sign keeps the roots different
+>> $(m - 6)(m + 2) > 0$ || Factor as a difference of squares. || M1
+~rule Difference of squares | $(m - 2)^2 - 4^2$
+>> [[plot -5 9 -20 24 | 1,-4,-12 | pt -2,0 ne −2 | pt 6,0 nw 6 | xl m | step 2 8]] || The discriminant is positive where this graph is above the axis. || A1
+>> $m < -2$ or $m > 6$ || Keep the outside of the zeros. || A1
+~check At $m = 0$ the discriminant is $-12$, and at $m = 8$ it is $20$.
+= $m < -2$ or $m > 6$
+?? discriminant(x**2-2*x+4,x)==-12 and discriminant(x**2+6*x+4,x)==20
+@@page 14 | Tangent lines and the discriminant | 3.26 | 13, 4 | Discriminant applications
+A line that touches a parabola gives an equation with one repeated solution.
+@@mcq Definition
+A line is a tangent to a parabola. What is true of the equation that gives their meeting points?
+* Its discriminant is zero :: There is exactly one meeting point.
+- Its discriminant is positive :: That gives two meeting points. ::: Chose the case of a line that cuts through.
+- Its discriminant is negative :: That gives no meeting point. ::: Chose the case of a line that misses.
+- Its constant term is zero :: The constant depends on where the line is. ::: Looked at one coefficient instead of the whole test.
+~plan Touching means meeting once, so think about how many roots are allowed.
+>> One meeting point means one root || Link the picture to the equation.
+~rule Discriminant test | $b^2 - 4ac = 0$
+~check The line $y = 0$ touches $y = (x - 3)^2$ once, and $(x - 3)^2 = 0$ has discriminant $0$.
+?? discriminant((x-3)**2,x)==0
+@@mcq Key idea
+For which $c$ is the line $y = 4x + c$ a tangent to $y = x^2$?
+* $c = -4$ :: $x^2 - 4x - c = 0$ then has discriminant $0$.
+- $c = 4$ :: Moving $c$ across changes its sign. ::: Kept the sign of $c$ when moving it.
+- $c = -16$ :: The discriminant is $16 + 4c$. ::: Left out the factor $4$.
+- $c = 0$ :: That line cuts the parabola twice. ::: Assumed a tangent must pass through the origin.
+~plan Put the line into the parabola and demand a repeated root.
+>> $x^2 = 4x + c$, so $x^2 - 4x - c = 0$ || Equate and rearrange.
+~rule Substitution | $y = 4x + c$
+>> $16 + 4c = 0$, so $c = -4$ || Set the discriminant to zero.
+~rule Discriminant test | $a = 1$, $b = -4$
+~check Then $x^2 - 4x + 4 = (x - 2)^2$, one root.
+?? discriminant(x**2-4*x+4,x)==0
+@@mcq Conclusion
+The line $y = mx$ touches $y = x^2 + 1$. What can $m$ be?
+* $2$ or $-2$ :: The discriminant $m^2 - 4$ is zero.
+- $2$ only :: A negative slope also works, by symmetry. ::: Took only the positive root.
+- $4$ only :: $m^2 = 4$, not $m = 4$. ::: Stopped at the square.
+- $1$ or $-1$ :: Then $m^2 - 4 < 0$, so there is no meeting. ::: Chose slopes that miss the curve.
+~plan Meeting once means the equation from equating both has a zero discriminant.
+>> $x^2 - mx + 1 = 0$ || Equate the line and the parabola.
+~rule Substitution | $y = mx$
+>> $m^2 - 4 = 0$, so $m = \pm 2$ || Set the discriminant to zero.
+~rule Discriminant test | $b = -m$, $c = 1$
+~check With $m = 2$ the equation is $(x - 1)^2 = 0$.
+?? discriminant(x**2-2*x+1,x)==0
+@@frq Basic | Show it touches
+(a) [3] Show that $y = 2x - 1$ is a tangent to $y = x^2$, and find the point of contact.
+~plan Show that the two equations have exactly one common solution.
+>> $x^2 = 2x - 1$, so $x^2 - 2x + 1 = 0$ || Equate and rearrange. || M1
+~rule Substitution | $y = 2x - 1$
+>> $(x - 1)^2 = 0$: a repeated root, so the line is a tangent || Factor and conclude. || R1
+~rule Discriminant | $(-2)^2 - 4 = 0$
+>> Point $(1, 1)$ || Put $x = 1$ into the line. || A1
+>> [[plot -2 4 -3 8 | 1,0,0 | line 2,-1 | pt 1,1 se (1, 1)]]
+~check The point $(1, 1)$ is on both graphs.
+= Tangent at $(1, 1)$
+?? solve(x**2-2*x+1,x)==[1]
+@@frq On-level | Find c
+(a) [4] Find $c$ so that $y = -4x + c$ is a tangent to $y = x^2 + 2x + 5$, and give the point of contact.
+~plan Collect everything on one side, then the repeated-root condition fixes $c$.
+>> $x^2 + 6x + 5 - c = 0$ || Equate the line and the curve. || M1
+~rule Substitution | $y = -4x + c$
+>> $36 - 4(5 - c) = 0$ || Set the discriminant to zero. || M1
+~rule Discriminant test | $a = 1$, $b = 6$, $c$ term $5 - c$
+>> $c = -4$ || Solve $16 + 4c = 0$. || A1
+>> $(x + 3)^2 = 0$, so $x = -3$ and $y = 8$ || Find the point. || A1
+~check The curve at $x = -3$ is $9 - 6 + 5 = 8$, the same as the line $12 - 4$.
+= $c = -4$, point $(-3, 8)$
+?? discriminant(x**2+6*x+9,x)==0 and 9-6+5==-4*-3-4
+@@frq Advanced | Two tangents through a point
+(a) [4] Find the two values of $m$ for which $y = mx - 7$ is a tangent to $y = x^2 - 5x + 2$.
+~plan The unknown slope appears in the middle coefficient, giving two possible lines.
+>> $x^2 - (5 + m)x + 9 = 0$ || Equate and collect. || M1
+~rule Substitution | $y = mx - 7$
+>> $(5 + m)^2 - 36 = 0$ || Set the discriminant to zero. || M1
+~rule Discriminant test | $b = -(5 + m)$, $c = 9$
+>> $5 + m = \pm 6$ || Take both square roots. || A1
+~rule Square roots of a number | $(5 + m)^2 = 36$
+>> $m = 1$ or $m = -11$ || Subtract $5$. || A1
+~check With $m = 1$ the equation is $(x - 3)^2 = 0$, a single root.
+= $m = 1$ or $m = -11$
+?? discriminant(x**2-5*x+2-(x-7),x)==0 and discriminant(x**2-5*x+2-(-11*x-7),x)==0
+(b) [2] Find the point where each of these two lines touches the curve.
+~plan Each slope turns the equation into a perfect square.
+>> $m = 1$: $x = 3$, $y = -4$ || Solve $(x - 3)^2 = 0$ and use the line. || A1
+~rule Point on a line | $y = 1(3) - 7$
+>> $m = -11$: $x = -3$, $y = 26$ || Solve $(x + 3)^2 = 0$ and use the line. || A1
+~rule Point on a line | $y = -11(-3) - 7$
+>> [[plot -6 8 -12 34 | 1,-5,2 | line 1,-7 | line -11,-7 | pt 3,-4 se (3, −4) | pt -3,26 ne (−3, 26) | step 2 5]]
+~check The curve gives $9 - 15 + 2 = -4$ and $9 + 15 + 2 = 26$.
+= $(3, -4)$ and $(-3, 26)$
+?? 9-15+2==-4 and 9+15+2==26

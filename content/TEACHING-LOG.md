@@ -92,3 +92,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 - Math 10 Accelerated Unit 2, "Why is cross multiplying allowed?": the form of the equation is now stated.
 - Math 10 Accelerated Unit 2, Math 10 Regular Unit 5 and Math 9 Regular Unit 8: "the formula" and "the method" are now named.
 - IB HL Unit 1 skill 9 ("For that rectangle") now describes the rectangle and shows it. IB HL Unit 2 ("the theorem") now names the intermediate value theorem. No answer, option or mark changed.
+| 2026-12-24 | Math 9 Accelerated Units 3 and 4, new: skill questions and Tests A and B | 278 | Written to the standard from the start. All diagrams read; layout checked by shoot_solutions.py and only two solution pictures read by eye. Fixed: one wrong crossing time, five open circles drawn as closed, an inequality rule named on equations, four expressions too close to the private tests |
