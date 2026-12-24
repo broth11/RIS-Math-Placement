@@ -1,180 +1,265 @@
 @@mcq 1 | Definition
 What are the degree and name of $7 - 2x^3$?
 * Degree $3$, binomial :: The greatest exponent is $3$ and there are two terms.
-- Degree $3$, trinomial :: There are only two terms.
-- Degree $-2$, binomial :: $-2$ is the leading coefficient.
-- Degree $7$, monomial :: $7$ is the constant term.
+- Degree $3$, trinomial :: There are only two terms. ::: Counted a third term that is not there.
+- Degree $-2$, binomial :: $-2$ is the leading coefficient. ::: Read the leading coefficient as the degree.
+- Degree $7$, monomial :: $7$ is the constant term. ::: Read the constant as the degree.
+~plan Put the terms in standard order, then read the greatest exponent and count.
 >> $-2x^3 + 7$ || Write it in standard form.
->> Degree $3$, two terms || Two terms make a binomial.
+~rule Standard form
+>> Degree $3$, two terms || Read off the name: two terms make a binomial.
+~rule Names by number of terms | two terms
+~check The term $-2x^3$ sets the degree, and $7$ is a constant of degree $0$.
 @@mcq 2 | Common mistake
 What is $(x^2 + 3x) - (x^2 - 3x)$?
 * $6x$ :: The squares cancel, and $3x - (-3x) = 6x$.
-- $0$ :: $-(-3x)$ is $+3x$, so the $x$-terms do not cancel.
-- $2x^2$ :: The squares are subtracted, so they cancel.
-- $2x^2 + 6x$ :: $x^2 - x^2 = 0$.
+- $0$ :: $-(-3x)$ is $+3x$, so the $x$-terms do not cancel. ::: Changed only the first sign in the second bracket.
+- $2x^2$ :: The squares are subtracted, so they cancel. ::: Added the squared terms although one is subtracted.
+- $2x^2 + 6x$ :: $x^2 - x^2 = 0$. ::: Added the squared terms although they cancel.
+~plan Flip both signs in the second bracket, then see what cancels.
 >> $x^2 + 3x - x^2 + 3x$ || Change every sign in the second bracket.
+~rule Distributive property | with $-1$ times the bracket
 >> $6x$ || Combine like terms.
+~rule Like terms
+~check Trying $x = 1$ in the original brackets gives $4 - (-2)$, which is $6$.
 ?? expand((x**2+3*x)-(x**2-3*x))==6*x
 @@mcq 3 | Key idea
 What is the coefficient of $x$ in the product $(x - 4)(3x + 2)$?
 * $-10$ :: The $x$-terms are $2x$ and $-12x$.
-- $14$ :: $-4 \times 3x$ is negative.
-- $-2$ :: Both the outer and the inner products are needed.
-- $-8$ :: This is the constant term.
+- $14$ :: $-4 \times 3x$ is negative. ::: Lost the minus sign on $-4$.
+- $-2$ :: Both the outer and the inner products are needed. ::: Used only one of the two products that give $x$.
+- $-8$ :: This is the constant term. ::: Read off the constant instead.
+~plan Only two of the four products contain a single $x$.
 >> [[area 3x 2 | x −4 | 3x² 2x ; −12x −8]] || The middle parts add to −10x.
->> $x \cdot 2 = 2x$ and $-4 \cdot 3x = -12x$ || Only the outer and inner products contain $x$.
+>> $x \cdot 2 = 2x$ and $-4 \cdot 3x = -12x$ || Pick out the outer and inner products.
+~rule Distributive property | each term of one bracket takes both of the other
 >> $2x - 12x = -10x$ || Combine them.
+~rule Like terms
+~check Put $x = 1$: the product is $-15$, the sum of the coefficients $3$, $-10$ and $-8$.
 ?? Poly(expand((x-4)*(3*x+2)),x).all_coeffs()==[3,-10,-8]
 @@mcq 4 | Conclusion
 Which product equals $x^2 - 100$?
 * $(x + 10)(x - 10)$ :: The middle terms cancel.
-- $(x - 10)^2$ :: This has the middle term $-20x$.
-- $(x - 50)(x + 2)$ :: This has the middle term $-48x$.
-- $(x + 10)^2$ :: This is $x^2 + 20x + 100$.
+- $(x - 10)^2$ :: This has the middle term $-20x$. ::: Used the square of a difference, which keeps a middle term.
+- $(x - 50)(x + 2)$ :: This has the middle term $-48x$. ::: Chose factors whose middle terms do not cancel.
+- $(x + 10)^2$ :: This is $x^2 + 20x + 100$. ::: Used the square of a sum, which keeps a middle term.
+~plan $x^2 - 100$ has two squares and no middle term.
 >> [[area x −10 | x 10 | x² −10x ; 10x −100]]
->> $a^2 - b^2 = (a + b)(a - b)$ || Use the pattern with $a = x$ and $b = 10$.
+>> $x^2 - 10^2 = (x + 10)(x - 10)$ || Use the pattern with $x$ and $10$.
+~rule Difference of squares | $a = x$ and $b = 10$
 >> $x^2 - 10x + 10x - 100 = x^2 - 100$ || Expand to check.
+~check At $x = 10$ both the expression and the product are $0$.
 @@mcq 5 | First step
 What is the GCF of $20a^2b$, $15ab^2$ and $35ab$?
 * $5ab$ :: $5$ divides all the numbers, and each term has at least one $a$ and one $b$.
-- $5a^2b^2$ :: $a^2$ does not divide $15ab^2$.
-- $5$ :: The variables are shared as well.
-- $420a^2b^2$ :: This is the least common multiple.
->> $20 = 5 \times 4$, $\; 15 = 5 \times 3$, $\; 35 = 5 \times 7$ || The greatest common number is $5$.
->> $5ab$ || Take the lowest power of each variable.
+- $5a^2b^2$ :: $a^2$ does not divide $15ab^2$. ::: Took a power of $a$ and $b$ that some terms do not have.
+- $5$ :: The variables are shared as well. ::: Took only the number and left the shared letters behind.
+- $420a^2b^2$ :: This is the least common multiple. ::: Found a common multiple instead of a factor.
+~plan Find the largest number and the lowest power of each letter in all three terms.
+>> $20 = 5 \times 4$, $\; 15 = 5 \times 3$, $\; 35 = 5 \times 7$ || Find the greatest common number.
+>> $5ab$ || Include the lowest power of each variable.
+~rule Greatest common factor
+~check Dividing leaves $4a$, $3b$ and $7$, which share nothing.
 ?? gcd(gcd(20*x**2*y,15*x*y**2),35*x*y)==5*x*y
 @@mcq 6,8 | Common mistake
 A student says that $x^2 + 7x + 5$ factors as $(x + 5)(x + 1)$. What is true?
 * It cannot be factored with whole numbers :: The only pairs with product $5$ add to $6$ or $-6$.
-- The factors are $(x + 7)(x + 5)$ :: Their product has the constant $35$.
-- The factors are $(x + 2)(x + 5)$ :: Their product has the constant $10$.
-- Nothing is wrong :: $(x + 5)(x + 1) = x^2 + 6x + 5$.
->> $1 \times 5 = 5$ and $-1 \times (-5) = 5$ || List all the pairs with product $5$.
->> $1 + 5 = 6$ and $-1 - 5 = -6$ || No pair has the sum $7$, so the trinomial is prime over the whole numbers.
+- The factors are $(x + 7)(x + 5)$ :: Their product has the constant $35$. ::: Picked numbers that give the wrong constant.
+- The factors are $(x + 2)(x + 5)$ :: Their product has the constant $10$. ::: Picked numbers that give the wrong constant after expanding.
+- Nothing is wrong :: $(x + 5)(x + 1) = x^2 + 6x + 5$. ::: Did not expand to test the middle term.
+~plan Look for two whole numbers with product $5$ and sum $7$.
+>> $1 \times 5 = 5$ and $-1 \times (-5) = 5$ || List all the whole-number pairs.
+>> $1 + 5 = 6$ and $-1 - 5 = -6$ || Compare each sum with $7$.
+~rule Prime trinomial | neither pair has the sum $7$
+~check Expanding $(x + 5)(x + 1)$ gives $x^2 + 6x + 5$, not $x^2 + 7x + 5$.
 @@mcq 7 | Key idea
 Which trinomial is a perfect square?
 * $x^2 - 18x + 81$ :: $81 = 9^2$ and $2 \times 9 = 18$.
-- $x^2 + 9x + 81$ :: The middle term should be $18x$.
-- $x^2 + 18x - 81$ :: The last term must be positive.
-- $x^2 - 9x + 18$ :: This is $(x - 3)(x - 6)$.
+- $x^2 + 9x + 81$ :: The middle term should be $18x$. ::: Used a middle term that is half of what the pattern needs.
+- $x^2 + 18x - 81$ :: The last term must be positive. ::: Allowed a negative last term, which cannot be a square.
+- $x^2 - 9x + 18$ :: This is $(x - 3)(x - 6)$. ::: Confused a factorable trinomial with a perfect square.
+~plan Test each choice for square ends and a doubled middle term.
 >> [[area x −9 | x −9 | x² −9x ; −9x 81]]
 >> $81 = 9^2$ and $2(x)(9) = 18x$ || Check the last term and the middle term.
->> $(x - 9)^2$ || The middle sign is negative.
+>> $(x - 9)^2$ || Use a minus sign, as in the middle term.
+~rule Square of a binomial | $a = x$ and $b = 9$
+~check The square should be zero at $x = 9$, and $81 - 162 + 81$ is.
 ?? expand((x-9)**2)==x**2-18*x+81
 @@mcq 9,10 | First step
 Which method fits $x^3 - x^2 + 7x - 7$ best?
 * Grouping :: Four terms with $x^2(x - 1) + 7(x - 1)$.
-- Difference of squares :: That has two terms.
-- Perfect square trinomial :: That has three terms.
-- Taking out a GCF :: The four terms have no common factor.
->> $(x^3 - x^2) + (7x - 7)$ || Four terms with no common factor suggest grouping.
->> $x^2(x - 1) + 7(x - 1) = (x - 1)(x^2 + 7)$ || The brackets match.
+- Difference of squares :: That has two terms. ::: Chose a pattern that needs exactly two terms.
+- Perfect square trinomial :: That has three terms. ::: Chose a pattern that needs exactly three terms.
+- Taking out a GCF :: The four terms have no common factor. ::: Expected a factor in every term, but $-7$ has no $x$.
+~plan Count the terms and see what, if anything, all of them share.
+>> $(x^3 - x^2) + (7x - 7)$ || Try pairs, since no factor is common to all four.
+>> $x^2(x - 1) + 7(x - 1) = (x - 1)(x^2 + 7)$ || Notice that the brackets match.
+~rule Factoring by grouping
+~check At $x = 1$ every form gives $0$.
 ?? expand((x-1)*(x**2+7))==x**3-x**2+7*x-7
 @@frq 1 | On-level | Sort and name
 (a) [3] Write $3x^2 - x^5 + 8 - 6x$ in standard form. State the degree and the leading coefficient.
+~plan Order the exponents from high to low, then read the first term.
 >> $-x^5 + 3x^2 - 6x + 8$ || Order the terms by exponent. || A1
+~rule Standard form
 >> Degree $5$ || Read the greatest exponent. || A1
->> Leading coefficient $-1$ || $-x^5 = -1 \cdot x^5$. || A1
+~rule Degree of a polynomial
+>> Leading coefficient $-1$ || Note that $-x^5 = -1 \cdot x^5$. || A1
+~rule Leading coefficient | the first term is $-x^5$
+~check Reordering kept every term: both orders give $4$ when $x = 1$.
 = $-x^5 + 3x^2 - 6x + 8$; degree $5$; leading coefficient $-1$
 ?? Poly(3*x**2-x**5+8-6*x,x).all_coeffs()==[-1,0,0,3,-6,8]
 @@frq 2 | On-level | Add, then subtract
 (a) [3] Simplify $(5x^2 - 2x + 1) + (x^2 + 6) - (3x^2 - 7x + 4)$.
+~plan Remove the brackets, changing signs only after the minus, then collect by power.
 >> $5x^2 - 2x + 1 + x^2 + 6 - 3x^2 + 7x - 4$ || Change every sign in the last bracket. || M1
+~rule Distributive property | with $-1$ times the last bracket
 >> $(5 + 1 - 3)x^2 + (-2 + 7)x + (1 + 6 - 4)$ || Group the like terms. || M1
 >> $3x^2 + 5x + 3$ || Combine each group. || A1
+~rule Like terms
+~check At $x = 1$ the three brackets combine to $11$, matching $3 + 5 + 3$.
 = $3x^2 + 5x + 3$
 ?? expand((5*x**2-2*x+1)+(x**2+6)-(3*x**2-7*x+4))==3*x**2+5*x+3
 @@frq 3 | On-level | Multiply out
 Expand and simplify.
 (a) [2] $(2x + 9)(4x - 1)$
+~plan Multiply each term of the first binomial by each term of the second.
 >> $8x^2 - 2x + 36x - 9$ || Write all four products. || M1
+~rule Distributive property | with $2x$, then with $9$
 >> $8x^2 + 34x - 9$ || Combine the middle terms. || A1
+~rule Like terms
 >> [[area 4x −1 | 2x 9 | 8x² −2x ; 36x −9]]
+~check The factors give $11 \times 3$ at $x = 1$, equal to $8 + 34 - 9$.
 = $8x^2 + 34x - 9$
 ?? expand((2*x+9)*(4*x-1))==8*x**2+34*x-9
 (b) [3] $(x - 3)(x^2 - 2x + 5)$
+~plan Each term of $x - 3$ multiplies all of the trinomial.
 >> $x^3 - 2x^2 + 5x$ || Multiply the trinomial by $x$. || M1
+~rule Distributive property | with $x$ outside
 >> $-3x^2 + 6x - 15$ || Multiply the trinomial by $-3$. || M1
 >> $x^3 - 5x^2 + 11x - 15$ || Combine like terms. || A1
+~rule Like terms
 >> [[area x² −2x 5 | x −3 | x³ −2x² 5x ; −3x² 6x −15]]
+~check For $x = 1$ the product is $-2$ times $4$, which the cubic also gives.
 = $x^3 - 5x^2 + 11x - 15$
 ?? expand((x-3)*(x**2-2*x+5))==x**3-5*x**2+11*x-15
 @@frq 4 | On-level | Patterns
 Expand.
 (a) [2] $(3x - 8)^2$
->> $(3x)^2 - 2(3x)(8) + 8^2$ || Use $(a - b)^2 = a^2 - 2ab + b^2$. || M1
+~plan A squared difference: square each end and double the product, keeping the minus.
+>> $(3x)^2 - 2(3x)(8) + 8^2$ || Put $3x$ and $8$ into the pattern. || M1
+~rule Square of a binomial | $a = 3x$ and $b = 8$
 >> $9x^2 - 48x + 64$ || Work out each term. || A1
 >> [[area 3x −8 | 3x −8 | 9x² −24x ; −24x 64]]
+~check At $x = 3$ the bracket equals $1$, and so does $81 - 144 + 64$.
 = $9x^2 - 48x + 64$
 ?? expand((3*x-8)**2)==9*x**2-48*x+64
 (b) [2] $(10 - 3y)(10 + 3y)$
->> $10^2 - (3y)^2$ || Use $(a - b)(a + b) = a^2 - b^2$ with $a = 10$ and $b = 3y$. || M1
+~plan The two brackets differ only in the sign, so the middle terms cancel.
+>> $10^2 - (3y)^2$ || Square each term and subtract. || M1
+~rule Difference of squares | $a = 10$ and $b = 3y$
 >> $100 - 9y^2$ || Square $3$ as well as $y$. || A1
+~check With $y = 2$ the brackets are $4$ and $16$, matching $100 - 36$.
 = $100 - 9y^2$
 ?? expand((10-3*y)*(10+3*y))==100-9*y**2
 @@frq 5 | On-level | Common factors
 (a) [2] Factor $27x^4 - 36x^3 + 9x^2$.
->> The GCF is $9x^2$ || $9$ divides all three numbers, and $x^2$ is the lowest power. || M1
+~plan All three coefficients share a number, and the lowest power of $x$ is $x^2$.
+>> The GCF is $9x^2$ || Note that $9$ divides all three numbers and $x^2$ is the lowest power. || M1
+~rule Greatest common factor
 >> $9x^2(3x^2 - 4x + 1)$ || Divide each term by $9x^2$. || A1
+~check The bracket vanishes at $x = 1$, and the original $27 - 36 + 9$ does too.
 = $9x^2(3x^2 - 4x + 1)$
 ?? expand(9*x**2*(3*x**2-4*x+1))==27*x**4-36*x**3+9*x**2
 (b) [2] Factor the bracket too, to finish.
->> $3x^2 - 3x - x + 1 = 3x(x - 1) - 1(x - 1)$ || $-3 \times (-1) = 3$ and $-3 + (-1) = -4$. || M1
+~plan The trinomial in the bracket may factor further.
+>> $3x^2 - 3x - x + 1 = 3x(x - 1) - 1(x - 1)$ || Split $-4x$, using $(-3)(-1) = 3$ and $-3 - 1 = -4$. || M1
+~rule Splitting the middle term | $-4x = -3x - x$
 >> $9x^2(3x - 1)(x - 1)$ || Write all the factors. || A1
+~rule Factoring by grouping
+~check Using $x = 2$, the complete factorization gives $180$, the value of the quartic.
 = $9x^2(3x - 1)(x - 1)$
 ?? expand(9*x**2*(3*x-1)*(x-1))==27*x**4-36*x**3+9*x**2
 @@frq 6 | On-level | Trinomials
 Factor.
 (a) [2] $x^2 + 4x - 32$
+~plan The constant is negative, so one number is positive and one negative.
 >> $8 \times (-4) = -32$ and $8 + (-4) = 4$ || Find two numbers with product $-32$ and sum $4$. || M1
 >> $(x + 8)(x - 4)$ || Put one number in each bracket. || A1
+~rule Factoring a trinomial | $p = 8$ and $q = -4$
+~check The second factor predicts a zero at $4$, and $16 + 16 - 32$ is zero.
 = $(x + 8)(x - 4)$
 ?? expand((x+8)*(x-4))==x**2+4*x-32
 (b) [3] $-x^2 + 9x - 14$
->> $-(x^2 - 9x + 14)$ || Take out $-1$. Every sign changes. || M1
+~plan A negative leading term is awkward, so take out $-1$ first.
+>> $-(x^2 - 9x + 14)$ || Take out $-1$, changing every sign. || M1
+~rule Distributive property | read backwards, with $-1$
 >> $-2 \times (-7) = 14$ and $-2 + (-7) = -9$ || Find the two numbers for the bracket. || M1
 >> $-(x - 2)(x - 7)$ || Keep the minus sign in front. || A1
+~rule Factoring a trinomial | $p = -2$ and $q = -7$
+~check Keeping the minus sign matters: at $x = 2$ the original $-4 + 18 - 14$ is zero.
 = $-(x - 2)(x - 7)$
 ?? expand(-(x-2)*(x-7))==-x**2+9*x-14
 @@frq 7 | On-level | Squares
 Factor completely.
 (a) [2] $64 - 25x^2$
+~plan Two squares with a minus sign, here with the number first.
 >> $8^2 - (5x)^2$ || Write both terms as squares. || M1
->> $(8 + 5x)(8 - 5x)$ || Use the difference of squares. || A1
+>> $(8 + 5x)(8 - 5x)$ || Factor the difference. || A1
+~rule Difference of squares | $a = 8$ and $b = 5x$
+~check Numbers agree for $x = 1$: $13 \times 3$ and $64 - 25$.
 = $(8 + 5x)(8 - 5x)$
 ?? expand((8+5*x)*(8-5*x))==64-25*x**2
 (b) [2] $16x^2 + 24x + 9$
->> $(4x)^2$, $\; 3^2$ and $2(4x)(3) = 24x$ || All three terms fit the pattern. || M1
->> $(4x + 3)^2$ || Use $a = 4x$ and $b = 3$. || A1
+~plan Square ends again, so check whether the middle is twice the product.
+>> $(4x)^2$, $\; 3^2$ and $2(4x)(3) = 24x$ || Match all three terms with the pattern. || M1
+>> $(4x + 3)^2$ || Write it as one square. || A1
+~rule Square of a binomial | $a = 4x$ and $b = 3$
+~check Seven squared at $x = 1$ equals $16 + 24 + 9$.
 = $(4x + 3)^2$
 ?? expand((4*x+3)**2)==16*x**2+24*x+9
 @@frq 8 | On-level | Leading coefficient
 (a) [3] Factor $5x^2 - 13x - 6$.
+~plan A leading coefficient of $5$ calls for numbers with product $ac$ and sum $b$.
 >> $5 \times (-6) = -30$; $\; -15 \times 2 = -30$ and $-15 + 2 = -13$ || Find two numbers with product $ac$ and sum $b$. || M1
+~rule Splitting the middle term | $a = 5$, $b = -13$, $c = -6$
 >> $5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3)$ || Split the middle term and factor each pair. || M1
+~rule Factoring by grouping
 >> $(5x + 2)(x - 3)$ || Take out the common bracket. || A1
 >> [[area 5x 2 | x −3 | 5x² 2x ; −15x −6]]
+~check A root from $x - 3$: substituting gives $45 - 39 - 6$, which is zero.
 = $(5x + 2)(x - 3)$
 ?? expand((5*x+2)*(x-3))==5*x**2-13*x-6
 @@frq 9 | On-level | Four terms
 (a) [3] Factor $4x^3 + 8x^2 - 3x - 6$.
+~plan Pair the terms so that each pair has a common factor.
 >> $(4x^3 + 8x^2) + (-3x - 6)$ || Put the terms in pairs. || M1
 >> $4x^2(x + 2) - 3(x + 2)$ || Take out $4x^2$, then $-3$. || M1
 >> $(x + 2)(4x^2 - 3)$ || Take out the common bracket. || A1
+~rule Factoring by grouping
+~check The common bracket is zero at $-2$, and the four terms then cancel to zero.
 = $(x + 2)(4x^2 - 3)$
 ?? expand((x+2)*(4*x**2-3))==4*x**3+8*x**2-3*x-6
 @@frq 10 | On-level | All the way
 Factor completely.
 (a) [3] $6x^3 - 6x^2 - 72x$
->> $6x(x^2 - x - 12)$ || Take out the GCF. || M1
+~plan Remove $6x$ first, then factor a simple trinomial.
+>> $6x(x^2 - x - 12)$ || Take out $6x$. || M1
+~rule Greatest common factor | $6x$
 >> $-4 \times 3 = -12$ and $-4 + 3 = -1$ || Find the two numbers. || M1
 >> $6x(x - 4)(x + 3)$ || Write all the factors. || A1
+~rule Factoring a trinomial | $p = -4$ and $q = 3$
+~check Since $x - 4$ is a factor, $x = 4$ turns the original into $384 - 96 - 288 = 0$.
 = $6x(x - 4)(x + 3)$
 ?? expand(6*x*(x-4)*(x+3))==6*x**3-6*x**2-72*x
 (b) [3] $16x^4 - 1$
->> $(4x^2)^2 - 1^2 = (4x^2 + 1)(4x^2 - 1)$ || Use the difference of squares. || M1
->> $4x^2 - 1 = (2x + 1)(2x - 1)$ || This bracket is a difference of squares too. || M1
->> $(4x^2 + 1)(2x + 1)(2x - 1)$ || $4x^2 + 1$ does not factor. || A1
+~plan Both terms are squares, and one new factor may split again.
+>> $(4x^2)^2 - 1^2 = (4x^2 + 1)(4x^2 - 1)$ || Factor as a difference of squares. || M1
+~rule Difference of squares | $a = 4x^2$ and $b = 1$
+>> $4x^2 - 1 = (2x + 1)(2x - 1)$ || Factor this bracket too. || M1
+~rule Difference of squares | $a = 2x$ and $b = 1$
+>> $(4x^2 + 1)(2x + 1)(2x - 1)$ || Note that $4x^2 + 1$ does not factor. || A1
+~check The three factors at $x = 1$ multiply to $15$, one less than $16$.
 = $(4x^2 + 1)(2x + 1)(2x - 1)$
 ?? expand((4*x**2+1)*(2*x+1)*(2*x-1))==16*x**4-1
 @@frq 2,3,5 | Multistage | A folded box
@@ -183,48 +268,79 @@ A sheet of card is $(4x + 10)$ cm by $(3x + 8)$ cm. A square with sides of $x$ c
 [[geo auto 290 210 | poly 2,0 10,0 10,2 12,2 12,7.5 10,7.5 10,9.5 2,9.5 2,7.5 0,7.5 0,2 2,2 | dash 2,2 10,2 | dash 10,2 10,7.5 | dash 10,7.5 2,7.5 | dash 2,7.5 2,2 | dash 0,0 2,0 | dash 0,0 0,2 | dash 10,9.5 12,9.5 | dash 12,9.5 12,7.5 | dash 10,0 12,0 | dash 12,0 12,2 | dash 0,9.5 2,9.5 | dash 0,9.5 0,7.5 | side 12,-1.14 0,-1.14 4x + 10 | dim 0,-1.14 12,-1.14 | side 12.96,9.5 12.96,0 3x + 8 | dim 12.96,0 12.96,9.5 | side 0,7.5 0,9.5 x]]
 
 (a) [2] Find expressions for the length and the width of the base.
->> Length: $4x + 10 - 2x = 2x + 10$ || A square is removed at both ends. || A1
+~plan Every side of the sheet loses a square at both ends.
+>> Length: $4x + 10 - 2x = 2x + 10$ || Remove $x$ cm from both ends. || A1
 >> Width: $3x + 8 - 2x = x + 8$ || Do the same with the other side. || A1
+~skip rule: taking away two corner squares from a side is plain subtraction
 >> [[solid box 7 5 2 | w 2x + 10 | d x + 8 | h x]] || The open box after folding.
+~check At $x = 1$ the sheet is $14$ by $11$ and the base $12$ by $9$.
 = $2x + 10$ and $x + 8$
 ?? expand(4*x+10-2*x)==2*x+10
 (b) [3] Show that the volume is $V = 2x^3 + 26x^2 + 80x$.
->> $V = x(2x + 10)(x + 8)$ || The height of the box is $x$. || M1
+~plan Volume is height times length times width, and the folded corners give the height.
+>> $V = x(2x + 10)(x + 8)$ || Use $x$ as the height of the box. || M1
+~rule Box volume | length $2x + 10$, width $x + 8$, height $x$
 >> $V = x(2x^2 + 16x + 10x + 80)$ || Expand the two brackets. || A1
+~rule Distributive property | with $2x$, then with $10$
 >> $V = 2x^3 + 26x^2 + 80x$ || Combine like terms, then multiply by $x$. || A1
+~check A box made with $x = 1$ measures $1$ by $12$ by $9$, holding $108$, as the formula predicts.
 = $V = 2x^3 + 26x^2 + 80x$ (AG)
 ?? expand(x*(2*x+10)*(x+8))==2*x**3+26*x**2+80*x
 (c) [2] Find the area of the card that is left after the squares are cut out.
+~plan The card left is the whole sheet minus the four corner squares.
 >> $(4x + 10)(3x + 8) - 4x^2 = 12x^2 + 32x + 30x + 80 - 4x^2$ || Subtract four squares from the area of the sheet. || M1
+~rule Area of a rectangle | $l = 4x + 10$ and $w = 3x + 8$
 >> $8x^2 + 62x + 80$ cm$^2$ || Combine like terms. || A1
+~rule Like terms
+~check A numerical case, $x = 1$: the sheet minus four unit squares is $150$, matching the answer.
 = $8x^2 + 62x + 80$ cm$^2$
 ?? expand((4*x+10)*(3*x+8)-4*x**2)==8*x**2+62*x+80
 (d) [2] Factor this area.
->> $2(4x^2 + 31x + 40)$ || Take out the GCF. || M1
->> $2(4x^2 + 31x + 40)$ is complete: no two whole numbers have product $160$ and sum $31$ || The pairs $5, 32$ and $8, 20$ have the sums $37$ and $28$, so the bracket does not factor with whole numbers. || R1
+~plan Take out the common factor, then test whether the bracket can split.
+>> $2(4x^2 + 31x + 40)$ || Take out $2$. || M1
+~rule Greatest common factor | $2$
+>> $2(4x^2 + 31x + 40)$ is complete: no two whole numbers have product $160$ and sum $31$ || Note that $5, 32$ and $8, 20$ have sums $37$ and $28$, so the bracket does not factor. || R1
+~rule Splitting the middle term | a pair with product $4 \times 40$ and sum $31$ is needed
+~check The other pairs for $160$ add to $161$, $82$, $44$ and $26$, none of them $31$.
 = $2(4x^2 + 31x + 40)$
 ?? 31 not in [i+160//i for i in range(1,161) if 160%i==0]
 @@frq 4,6,7,10 | Multistage | Consecutive numbers
 Let $n$ be a whole number.
 (a) [2] Expand and simplify $(n + 1)^2 - n^2$.
->> $n^2 + 2n + 1 - n^2$ || Expand the square of the binomial. || M1
->> $2n + 1$ || The squares cancel. || A1
+~plan Expand the square, then watch what the subtraction removes.
+>> $n^2 + 2n + 1 - n^2$ || Expand the square. || M1
+~rule Square of a binomial | $a = n$ and $b = 1$
+>> $2n + 1$ || Cancel the squares. || A1
+~rule Like terms
+~check Consecutive numbers $3$ and $4$ give $16 - 9 = 7$, as $2n + 1$ predicts.
 = $2n + 1$
 ?? expand((k+1)**2-k**2)==2*k+1
 (b) [2] What does this tell you about the difference between the squares of two consecutive whole numbers?
->> $2n$ is even, so $2n + 1$ is odd || One more than an even number is odd. || M1
->> The difference is always odd || It is also the sum of the two numbers, $n + (n + 1)$. || R1
+~plan Ask whether $2n + 1$ is even or odd for every whole number $n$.
+>> $2n$ is even, so $2n + 1$ is odd || Add one to an even number. || M1
+~rule Even and odd numbers
+>> The difference is always odd || Note that it also equals the two numbers added, $n + (n + 1)$. || R1
+~check For example $5^2 - 4^2 = 9$ and $8^2 - 7^2 = 15$, both odd.
 = It is always an odd number.
 ?? all(((i+1)**2-i**2)%2==1 for i in range(50))
 (c) [3] Factor $n^3 - n$ completely, and explain why it is a product of three consecutive numbers.
->> $n(n^2 - 1)$ || Take out the GCF. || M1
->> $n(n + 1)(n - 1)$ || Use the difference of squares. || A1
->> $n - 1$, $n$ and $n + 1$ are three consecutive numbers || They go up by $1$ each time. || R1
+~plan Factor fully, then read the three factors as neighbors.
+>> $n(n^2 - 1)$ || Take out $n$. || M1
+~rule Greatest common factor | $n$
+>> $n(n + 1)(n - 1)$ || Factor the difference of squares. || A1
+~rule Difference of squares | $a = n$ and $b = 1$
+>> $n - 1$, $n$ and $n + 1$ are three consecutive numbers || Note that they go up by $1$ each time. || R1
+~rule Consecutive numbers | with $n$ in the middle
+~check With five as the middle number, $125 - 5$ equals $4 \times 5 \times 6$.
 = $(n - 1)n(n + 1)$
 ?? expand(k*(k+1)*(k-1))==k**3-k
 (d) [3] The product of two consecutive even numbers is $168$. Use $(n - 1)(n + 1) = 168$ to find them.
->> $n^2 - 1 = 168$ || The middle terms cancel. $n$ is the number halfway between them. || M1
->> $n^2 = 169$, so $n = 13$ or $n = -13$ || Add $1$ to both sides. $13^2 = 169$. || A1
+~plan The equation says one less than the square of the middle number is $168$.
+>> $n^2 - 1 = 168$ || Expand, so that the middle terms cancel. || M1
+~rule Difference of squares | $a = n$ and $b = 1$
+>> $n^2 = 169$, so $n = 13$ or $n = -13$ || Add $1$ to both sides, then take both square roots. || A1
+~rule Solving with even powers | $n = 2$ and $k = 169$
 >> $12$ and $14$, or $-14$ and $-12$ || Subtract $1$ and add $1$. || A1
+~check $12 \times 14 = 168$, and so does $(-14)(-12)$.
 = $12$ and $14$, or $-14$ and $-12$
 ?? 12*14==168 and 13**2-1==168

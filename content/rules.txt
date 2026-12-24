@@ -28,6 +28,15 @@ Steepness of a line | the line with the greater $|m|$ is steeper | The size of t
 Names for systems | consistent: at least one solution; inconsistent: none; dependent: both equations give the same line; independent: different lines | Consistent asks whether the equations can be true together. Dependent asks whether the second one adds anything new.
 Shading above or below | with $y$ alone on the left, $>$ and $\ge$ shade above the line, and $<$ and $\le$ shade below | A point above the line has a greater $y$-value than the line has at the same $x$.
 Speed with a current | with the current the two speeds add; against it the current is subtracted | The water carries the boat, helping one way and holding it back the other.
+Degree of a polynomial | the degree of a term is the sum of the exponents of its variables; a polynomial takes the greatest one | The highest degree term grows fastest, so it sets the size of the whole expression.
+Names by number of terms | one term: monomial; two: binomial; three: trinomial | Terms are the parts that are added or subtracted, so like terms must be combined before counting.
+Polynomial | every exponent on a variable is a whole number $0$, $1$, $2$, and so on | A whole number exponent only asks you to multiply the variable by itself, never to divide by it or take a root.
+Leading coefficient | in standard form, the number in front of the first term, with its sign | The first term is the one with the greatest degree, however the terms were first written.
+Greatest common factor | the greatest number, with the lowest power of each variable, that divides every term | A higher power would not fit into the term that has the lowest one.
+Factoring by grouping | $ax + ay + bx + by = (a + b)(x + y)$ | Each pair gives the same bracket, and that bracket can then be taken out like any common factor.
+Area of a rectangle | $A = lw$ | The unit squares fit in $w$ rows of $l$ squares each.
+Even and odd numbers | every even number is $2n$ and every odd number is $2n + 1$, for a whole number $n$ | Even numbers split into two equal groups, and odd numbers have one left over.
+Prime trinomial | $x^2 + bx + c$ factors with integers only if two integers have product $c$ and sum $b$ | Expanding $(x + p)(x + q)$ always gives the product $pq$ and the sum $p + q$.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
