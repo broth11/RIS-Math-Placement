@@ -2147,23 +2147,71 @@ window.UNITS.f2={
        "text": "Write the line through $(2, -3)$ parallel to $2x + y = 8$.",
        "sol": [
         {
-         "w": "$y = -2x + 8$, so slope $-2$",
-         "r": "Rearrange to find the slope.",
-         "m": "M1"
+         "p": "To write a line you need a slope and a point. The point is given, so find the slope first."
         },
         {
-         "w": "$y + 3 = -2(x - 2)$",
-         "r": "Use the point.",
-         "m": "M1"
+         "w": "$y = -2x + 8$, so $m = -2$",
+         "r": "Subtract $2x$ from both sides, then read the slope.",
+         "m": "",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = -2$, $b = 8$"
+          ]
+         ]
+        },
+        {
+         "w": "$m_2 = -2$",
+         "r": "Use the same slope for the new line.",
+         "m": "M1",
+         "rules": [
+          [
+           "Parallel lines",
+           "$m_2 = m_1$",
+           ""
+          ]
+         ]
+        },
+        {
+         "w": "$y - (-3) = -2(x - 2)$",
+         "r": "Substitute the slope and the point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Point-slope form",
+           "$y - y_1 = m(x - x_1)$",
+           "$m = -2$, $x_1 = 2$, $y_1 = -3$"
+          ]
+         ],
+         "y": "It is the slope formula $m = \\dfrac{y - y_1}{x - x_1}$ with both sides multiplied by $(x - x_1)$."
+        },
+        {
+         "w": "$y + 3 = -2x + 4$",
+         "r": "Multiply out the bracket.",
+         "m": "",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b - c) = ab - ac$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$y = -2x + 1$",
-         "r": "Multiply out the bracket, then subtract $3$.",
+         "r": "Subtract $3$ from both sides.",
          "m": "A1"
         },
         {
          "f": "[[plot -6 10 -5 7 | grid | line -2,8 | dash -2,1 | pt 2,-3 e (2, −3)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 2$, $y = -2(2) + 1 = -3$, so the line passes through $(2, -3)$. Its slope is $-2$, as needed."
+        },
+        {
+         "n": "$y_1$ is negative, so $y - (-3)$ becomes $y + 3$, not $y - 3$."
         }
        ],
        "ans": "$y = -2x + 1$"
@@ -2174,23 +2222,56 @@ window.UNITS.f2={
        "text": "Write the line through $(2, -3)$ perpendicular to $2x + y = 8$.",
        "sol": [
         {
-         "w": "Slope $\\dfrac12$",
-         "r": "Take the negative reciprocal of $-2$.",
-         "m": "M1"
+         "p": "The point is the same as in part (a). Only the slope changes."
         },
         {
-         "w": "$y + 3 = \\dfrac12 (x - 2)$",
-         "r": "Use the point.",
-         "m": "M1"
+         "w": "$-2 \\times m_2 = -1$, so $m_2 = \\dfrac12$",
+         "r": "Find the slope that multiplies with $-2$ to give $-1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Perpendicular lines",
+           "$m_1 \\times m_2 = -1$",
+           "$m_1 = -2$"
+          ]
+         ],
+         "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{-2}{1}$ becomes $\\dfrac{1}{2}$."
+        },
+        {
+         "w": "$y - (-3) = \\dfrac12 (x - 2)$",
+         "r": "Substitute the slope and the point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Point-slope form",
+           "$y - y_1 = m(x - x_1)$",
+           "$m = 1/2$, $x_1 = 2$, $y_1 = -3$"
+          ]
+         ]
+        },
+        {
+         "w": "$y + 3 = \\dfrac12 x - 1$",
+         "r": "Multiply out the bracket.",
+         "m": "",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b - c) = ab - ac$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$y = \\dfrac12 x - 4$",
-         "r": "Multiply out the bracket, then subtract $3$.",
+         "r": "Subtract $3$ from both sides.",
          "m": "A1"
         },
         {
          "f": "[[plot -6 10 -5 7 | grid | line -2,8 | dash 0.5,-4 | pt 2,-3 s (2, −3)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 2$, $y = \\tfrac12(2) - 4 = -3$. The slopes multiply to $-2 \\times \\tfrac12 = -1$."
         }
        ],
        "ans": "$y = \\dfrac12 x - 4$"

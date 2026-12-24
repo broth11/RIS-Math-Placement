@@ -17,9 +17,9 @@ A file in `m8-shared/` holds question banks. `@@bank key` starts a bank (three M
 | `@@page n \| title \| skills \| pages it uses \| topic` | Starts a page. The next line is its goal. Two more fields are optional: `C` or `NC` (calculator allowed or not), then `mai` if IB MAI HL expects the skill. |
 | `@@text heading`, `@@ex title`, `@@trap title` | Teaching text, a worked example, a warning box |
 | `@@graph id \| caption` | A Desmos graph. Put `[[desmos id]]` in the text where it should appear. |
-| `@@mcq kind` | An MCQ. `*` marks the right option, `-` a wrong one, and `::` comes before its feedback. The build shuffles the options. |
+| `@@mcq kind` | An MCQ. `*` marks the right option, `-` a wrong one, and `::` comes before its feedback, and `:::` before what a wrong option shows. The build shuffles the options. |
 | `@@frq level \| title` | An FRQ. Each part starts `(a) [marks]`. |
-| `>> working \|\| reason \|\| marks` | One solution step. In an FRQ the third field holds M1, A1 or R1 codes, which must add up to the marks for the part in every method. Read [SOLUTIONS.md](SOLUTIONS.md) before writing one: it also covers `# Method 1: Name`, `# Then` and `!> note`. |
+| `>> working \|\| reason \|\| marks` | One solution step. In an FRQ the third field holds M1, A1 or R1 codes, which must add up to the marks for the part in every method. Read [SOLUTIONS.md](SOLUTIONS.md) before writing one: it also covers `# Method 1: Name`, `# Then`, `!> note`, and the teaching lines `~plan`, `~chain`, `~rule`, `~why`, `~check` and `~skip`. |
 | `>> [[figure]] \|\| caption` | A diagram in a solution. The caption can be left out, and it earns no marks. Read [DIAGRAMS.md](DIAGRAMS.md) for when a question or solution needs a diagram, and for every kind the site can draw. The rows below are the most used. |
 | `= answer` | The final answer |
 | `?? expression` | An answer check. It must be true in Python, and `tools/check_m10a.py` runs it. Students never see it. |

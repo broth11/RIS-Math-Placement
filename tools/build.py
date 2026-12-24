@@ -79,6 +79,43 @@ def step(line, where, marked):
     if out["r"].rstrip(".").lower() in THIN: err(where, f"the reason {out['r']!r} does not say what was done")
     return out
 
+# The teaching parts of a solution (content/SOLUTIONS.md). '~rule' and '~why' belong to the '>>' line above them.
+RULES = None
+def rules():
+    """content/rules.txt: 'Name | formula' on each line, so that a rule looks the same wherever it is used."""
+    global RULES
+    if RULES is None:
+        RULES = {}
+        for l in (ROOT / "content/rules.txt").read_text(encoding="utf-8").splitlines():
+            if "|" not in l or l.startswith("#"): continue
+            name, formula = [b.strip() for b in l.split(" | ", 1)]
+            if name in RULES: err("rules.txt", f"{name} appears twice")
+            RULES[name] = formula
+    return RULES
+
+def teach(line, sol, where):
+    word, _, rest = line[1:].partition(" ")
+    rest, last = rest.strip(), next((s for s in reversed(sol) if "w" in s), None)
+    if word == "plan": sol.append({"p": rest})
+    elif word == "chain":
+        if not (sol and "p" in sol[-1]): err(where, "~chain goes under ~plan")
+        else: sol[-1]["chain"] = [b.strip() for b in rest.split(" > ")]
+    elif word == "check": sol.append({"k": rest})
+    elif word == "skip": pass      # '~skip check: reason' is for tools/check_teaching.py. Students never see it.
+    elif word in ("rule", "why") and last is None: err(where, f"~{word} needs a >> line above it")
+    elif word == "rule":
+        name, _, here = [b.strip() for b in rest.partition(" | ")]
+        if name not in rules(): err(where, f"the rule {name!r} is not in content/rules.txt")
+        else: last.setdefault("rules", []).append([name, rules()[name], here])
+    elif word == "why": last["y"] = rest
+    else: err(where, f"unknown line ~{word}")
+    if not rest: err(where, f"~{word} is empty")
+
+SOLUTION = (">>", "#", "!>", "~")
+def add(line, sol, where, marked):
+    if line[0] == "~": teach(line, sol, where)
+    else: sol.append(step(line, where, marked))
+
 # Reasons that name no step. content/SOLUTIONS.md says what to write instead.
 THIN = {"solve", "simplify", "evaluate", "calculate", "substitute", "use the formula", "rearrange", "expand",
         "factor", "either method works", "use a calculator", "read both coordinates", "collect terms", "divide", "combine"}
@@ -90,7 +127,7 @@ def methods(sol):
         if "h" in s:
             if s["h"] == "Then": now = after
             else: ways.append([]); now = ways[-1]
-        elif "n" not in s and "f" not in s: (before if now is None else now).append(s)
+        elif "w" in s: (before if now is None else now).append(s)
     return [before + w + after for w in ways or [[]]]
 
 def worth(steps):
@@ -146,9 +183,10 @@ def mcq(kind, body, qid):
     for l in body:
         if re.match(r"[*-] .*::", l):
             t, fb = l[2:].split("::", 1)
-            opts.append({"t": t.strip(), "fb": fb.strip(), "ok": l[0] == "*"})
-        elif l.startswith((">>", "#", "!>")):
-            sol.append(step(l, qid, False))
+            fb, _, why = fb.partition(":::")          # what the wrong option shows, listed in the solution
+            opts.append({"t": t.strip(), "fb": fb.strip(), "ok": l[0] == "*", **({"y": why.strip()} if why.strip() else {})})
+        elif l.startswith(SOLUTION):
+            add(l, sol, qid, False)
         elif not opts:
             stem.append(l)
         elif l.strip():
@@ -168,8 +206,8 @@ def frq(head, body, qid):
         m = re.match(r"\((\w?)\) \[(\d+)\] ?(.*)", l)
         if m:
             q["parts"].append({"label": m[1], "marks": int(m[2]), "text": m[3], "sol": [], "ans": ""})
-        elif l.startswith((">>", "#", "!>")):
-            q["parts"][-1]["sol"].append(step(l, qid, True))
+        elif l.startswith(SOLUTION) and q["parts"]:
+            add(l, q["parts"][-1]["sol"], qid, True)
         elif l.startswith("= "):
             q["parts"][-1]["ans"] = l[2:].strip()
         elif q["parts"]:
@@ -225,9 +263,11 @@ def pages(unit):
         elif kind == "trap":
             cur["blocks"].append({"k": "trap", "h": rest, "t": text(body)})
         elif kind == "ex":
-            stem = [l for l in body if not l.startswith((">>", "= "))]
+            stem, sol = [l for l in body if not l.startswith((">>", "= ", "~"))], []
+            for l in body:
+                if l.startswith((">>", "~")): add(l, sol, rest, False)
             cur["blocks"].append({"k": "ex", "h": rest, "t": text(stem),
-                "sol": [step(l, rest, False) for l in body if l.startswith(">>")],
+                "sol": sol,
                 "ans": next((l[2:].strip() for l in body if l.startswith("= ")), "")})
         elif kind == "mcq":
             i = sum(q["type"] == "mcq" for q in cur["qs"]) + 1

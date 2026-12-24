@@ -1,0 +1,23 @@
+# Teaching pass: log
+
+Every solution on the site is being rewritten to the standard in [SOLUTIONS.md](SOLUTIONS.md). `python3 tools/check_teaching.py` gives the live count. This file records who read what, and what was found.
+
+## For each batch (one skill page, or one unit set)
+
+1. Solve each question without looking at the old solution. Note any mistake in the old one.
+2. Write the plan, rules, reasons, check and wrong options.
+3. Run the four checks in SOLUTIONS.md until they are clean, or explain here why a line is fine.
+4. In a separate reading, open every picture and ask: does the plan show how to start? Could a student follow each line? Is the check a real one? Is any sentence not needed?
+5. Fix what the reading found, add a row below, then publish.
+
+Do not change a question, an option, an answer or a mark during the pass, except to correct a mistake. List each correction below.
+
+## Readings
+
+| Date | Batch | Solutions | Found and fixed |
+|---|---|---|---|
+| 2026-12-24 | Five samples: exponent rule, similar solids, parallel and perpendicular lines, arrangements, independence | 10 | Approved by Ben as the standard |
+
+## Corrections to questions or answers
+
+None yet.

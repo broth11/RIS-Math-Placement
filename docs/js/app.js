@@ -82,7 +82,19 @@ function html(t, P) {
     return `<p>${inline(b)}</p>`;
   }).join('');
 }
-const steps = (L, marks) => `<ol class="steps${marks ? '' : ' plain'}">${L.map(s => s.f ? `<li class="figrow">${html(s.f)}${s.c ? `<div class="cap">${inline(s.c)}</div>` : ''}</li>` : s.h ? `<li class="mh">${inline(s.h)}</li>` : s.n ? `<li class="note"><b>Note:</b> ${inline(s.n)}</li>` : `<li class="${s.r ? '' : 'solo'}"><div class="txt">${html(s.w)}</div>${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${marks ? `<span class="mk">${s.m}</span>` : ''}</li>`).join('')}</ol>`;
+// One line of working: what to do, the rule it uses, the working, its mark, and why the rule works (behind a click).
+const more = (name, body) => `<details><summary>${name}</summary><div>${body}</div></details>`;
+const line = (s, marks) => `<li class="teach">${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${(s.rules || []).map(([name, formula, here]) => `<div class="rule"><b>${name}</b><span class="f">${inline(formula)}</span>${here ? `<span class="here">${inline(here)}</span>` : ''}</div>`).join('')}<div class="txt">${html(s.w)}</div>${marks && s.m ? `<span class="mk">${s.m}</span>` : ''}${s.y ? more('Why this works', inline(s.y)) : ''}</li>`;
+// A chain under the plan: places and the links between them take turns.
+const chain = L => `<div class="chain">${L.map((t, i) => { const [a, b] = t.split(' = '); return i % 2 ? `<span class="arrow"><small>${inline(t)}</small></span>` : `<span class="link"><small>${inline(a)}</small>${b ? inline(b) : ''}</span>`; }).join('')}</div>`;
+const label = (name, cls, body) => `<li class="lab ${cls}"><b>${name}</b><div>${body}</div></li>`;
+const steps = (L, marks) => `<ol class="steps">${L.map(s => s.p ? label('Plan', 'plan', inline(s.p) + (s.chain ? chain(s.chain) : '')) : s.k ? label('Check', 'check', inline(s.k))
+  : s.f ? `<li class="figrow">${html(s.f)}${s.c ? `<div class="cap">${inline(s.c)}</div>` : ''}</li>` : s.h ? `<li class="mh">${inline(s.h)}</li>` : s.n ? `<li class="note"><b>Note:</b> ${inline(s.n)}</li>` : line(s, marks)).join('')}</ol>`;
+// Each part of a solution opens with its answer. An answer that is a value stays in view while the working scrolls. Words, such as a reason, do not.
+const isValue = a => /\$|\d/.test(a) && !a.includes('[[') && (a.replace(/\$[^$]*\$/g, ' ').match(/[A-Za-z]{2,}/g) || []).length <= 3;
+const solution = (a, name, body, pin) => `<div class="flow"><div class="phead${pin ? ' pin' : ''}"><b>${name ? `Part (${name})` : 'Answer'}</b><span>${name ? '<small>Answer</small>' : ''}${a}</span></div>${body}</div><p class="ans"${name ? ` data-part="${name}"` : ''}>${a}</p>`;
+const mcAnswer = q => { const k = q.opts.findIndex(o => o.ok), t = q.opts[k].t; return 'ABCD'[k] + (isValue(t) ? `, ${inline(t)}` : ''); };
+const wrongs = q => q.opts.some(o => o.y) ? `<div class="wrongs">${more('What the wrong options show', `<ul>${q.opts.map((o, k) => o.y ? `<li><b>${'ABCD'[k]}</b><span>${inline(o.y)}</span></li>` : '').join('')}</ul>`)}</div>` : '';
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
   // A long chain of working breaks before its second and later relation signs, as in a markscheme.
@@ -298,17 +310,15 @@ function show(i) {
   if (t) { T().i = i; (T().seen ||= {})[q.id] = 1; save(); }
   const w = $('.work'); w.className = 'work' + (mk ? ' open' : '');
   const title = mc ? `Question ${i + 1}` : `${i + 1}. ${q.title}`, marks = `${q.marks} mark${q.marks > 1 ? 's' : ''}`;
-  const head = (left, right) => `<div class="row colhead"><div>${left}</div><div class="sc">${right}</div></div>`;
   const row = (k, name, ask, sol) => `<section class="row" data-pi="${k}" aria-label="${name}">${ask}${t ? '' : `<div class="sc">${sol}</div>`}</section>`;
   w.innerHTML = `<section class="q" tabindex="0" aria-label="Question"><h1>${inline(title)}${S.qs[0].pages && !t ? infoButton('Skills in this question') : ''}</h1>
    ${S.qs[0].pages && !t ? infoLinks(q.pages) : ''}<div class="txt">${html(q.stem)}${partFigures(q)}</div></section>
   <section class="ws" tabindex="0" aria-label="${mc ? 'Options' : 'Parts'}${t ? '' : ' and solution'}">
-   <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="sp"></span>${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
-   ${mc ? head(`${mk ? 'Your answer' : 'Choose an answer'} · ${marks}`, 'Solution') + row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,
-       `${steps(q.sol)}<p class="ans">${'ABCD'[q.opts.findIndex(o => o.ok)]}</p>`)
-     : head(`${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}${t ? '. Work on paper. You will mark it at the end.' : ''}`, 'Solution <span class="key">M method · A answer · R reason · AG given</span>')
-       + q.parts.map((p, k) => row(k, p.label ? `Part ${p.label}` : 'Question', `<div class="ask part"><span class="pl">${p.label ? `${p.label})` : ''}</span><div class="txt">${partText(p.text)}</div><span class="pm">[${p.marks}]</span></div>`,
-         `${steps(p.sol, true)}<p class="ans">${inline(p.ans)}</p>${mk ? stepper(q, k) : ''}`)).join('')
+   <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="muted">${q.calc == null ? '' : '· '}${mc ? marks : `${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}`}${t && !mc ? '. Work on paper. You will mark it at the end.' : ''}</span><span class="sp"></span>${t || mc ? '' : `<span class="info key"><button id="key" aria-expanded="false" aria-controls="keytext" aria-label="What the mark letters mean">i</button><span id="keytext" hidden>The letters beside a step show what it earns.<span><b>M</b> method</span><span><b>A</b> answer</span><span><b>R</b> reason</span><span><b>AG</b> answer given in the question</span></span></span>`}${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
+   ${mc ? row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,
+       solution(mcAnswer(q), '', steps(q.sol), true) + wrongs(q))
+     : q.parts.map((p, k) => row(k, p.label ? `Part ${p.label}` : 'Question', `<div class="ask part"><span class="pl">${p.label ? `${p.label})` : ''}</span><div class="txt">${partText(p.text)}</div><span class="pm">[${p.marks}]</span></div>`,
+         `${solution(inline(p.ans), p.label, steps(p.sol, true), isValue(p.ans))}${mk ? stepper(q, k) : ''}`)).join('')
        + (t || mk ? '' : `<div class="rate"><p>How did it go?</p>${[['right', 'Got it'], ['wrong', 'Not yet']].map(([k, n]) => `<button data-rate="${k}" aria-pressed="${D.q[q.id]?.s === k}">${n}</button>`).join('')}</div>`)}
    <div class="pnav"><button id="pv" ${i ? '' : 'disabled'}>← Previous</button>${i < S.qs.length - 1 ? '<button class="primary" id="nx">Next question →</button>' : S.mode === 'practice' ? `<a class="btn primary" href="${S.end[1]}">${S.end[0]}</a>` : t ? '<button class="primary" id="finish2">Finish the test</button>' : '<button class="primary" id="results">See your results</button>'}</div></section>`;
   if (mc && t && T().a[q.id] != null) press(T().a[q.id]);
@@ -333,6 +343,12 @@ function fit() {
     const under = getComputedStyle(a.parentNode).gridTemplateColumns.split(' ').length < 2, h = a.offsetHeight;
     a.style.position = under && h > room * .4 ? 'static' : '';
     a.style.top = (h <= room ? bar : ws.clientHeight - h) + 'px';
+    // A pinned answer sticks beside its part, or below the part when the solution is underneath. A tall one scrolls.
+    const pin = a.parentNode.querySelector('.phead.pin');
+    if (pin) {
+      pin.style.position = pin.offsetHeight > (PHONE.matches ? innerHeight : room) * .3 ? 'static' : '';
+      pin.style.top = (PHONE.matches ? $('.shell>.bar')?.offsetHeight || 0 : bar + (under && a.style.position !== 'static' ? h : 0)) + 'px';
+    }
   });
   // While the solution slides open or shut, hold the part that was being read in place.
   if (S.keep && performance.now() < S.keep.until) {
@@ -380,7 +396,7 @@ function setOpen(on) {
   b.textContent = on ? 'Hide solution' : 'Show solution'; b.setAttribute('aria-expanded', on);
   b.classList.toggle('primary', !on);
   fit();
-  if (on && PHONE.matches && S.qs[S.i].type === 'mcq') $('.row .sc:not(.colhead .sc)', ws).scrollIntoView({block: 'nearest'});
+  if (on && PHONE.matches && S.qs[S.i].type === 'mcq') $('.row .sc', ws).scrollIntoView({block: 'nearest'});
 }
 function answer(k) {
   const q = S.qs[S.i];
@@ -456,6 +472,7 @@ app.addEventListener('click', e => {
   if (b.id === 'theme') return flip();
   if (b.closest('.crumbs,.fly')) return pickFly(b);
   if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, U.sp + '-test'); return; }
+  if (b.id === 'key') return setKey($('#keytext').hidden);
   if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); return; }
   if (!S) return;
   const q = S.qs[S.i];
@@ -472,7 +489,11 @@ app.addEventListener('click', e => {
     m[k] = Math.max(0, Math.min(q.parts[k].marks, m[k] + +b.dataset.d)); $('#mk' + k).textContent = m[k]; save(); stops();
   }
 });
+// The key to the mark letters is a small box over the page, closed by a click anywhere else.
+function setKey(on) { const k = $('#keytext'); if (k) { k.hidden = !on; $('#key').setAttribute('aria-expanded', on); } }
+document.addEventListener('click', e => { if (!e.target.closest('.key')) setKey(false); });
 addEventListener('keydown', e => {
+  if (e.key === 'Escape') setKey(false);
   if (F && e.key === 'Escape') { const l = F.l; closeFly(); return $(`.crumbs [data-l="${l}"]`).focus(); }
   if (!S || F || e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.key === 'ArrowRight' && S.i < S.qs.length - 1) show(S.i + 1);

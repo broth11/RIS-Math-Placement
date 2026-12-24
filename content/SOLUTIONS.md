@@ -17,7 +17,7 @@ A solution here does two jobs: it marks the student's work, and it teaches a stu
 
 ## Teach the thinking
 
-Approved by Ben on 24 December 2026. The solution should show how to think, not only what to write. Use these parts, and keep each one short.
+This is the standard for every solution, set by Ben on 24 December 2026. The solution should show how to think, not only what to write. Use these parts, and keep each one short.
 
 | Part | When | What it says |
 |---|---|---|
@@ -28,7 +28,9 @@ Approved by Ben on 24 December 2026. The solution should show how to think, not 
 | **Why this works** | Hidden until clicked, the first time a rule is used, if the reason is short | Why the rule is true, in one to three sentences, often with a small number example. |
 | **What the wrong options show** | Hidden until clicked, after the answer of a multiple choice question | One line for each wrong option: the mistake that leads to it, and the correct idea. |
 
-- Each part of an FRQ opens with a heading row: "Part (b)" on the left and its answer on the right. The last answer is a green row that names its part: "Answer to (b)". A gray band across both columns separates one part from the next, so two answers never touch. The page adds all of this, so do not write it in a content file.
+- Each part of an FRQ opens with a heading row: "Part (b)" on the left and its answer on the right. The last answer is a green row that names its part: "Answer to (b)". A gray band across both columns separates one part from the next, so two answers never touch.
+- An answer that is a value stays pinned beside the question part while the working scrolls, until the green row reaches it. An answer in words does not stay. The page decides: a value has a number or maths and at most three words.
+- The page adds the headings, the second answer and the pinning by itself, so do not write them in a content file.
 - The key to the mark letters (M, A, R, AG) is behind an (i) button to the left of "Hide solution". There is no row of column headings above the parts.
 - A step reads in this order: instruction, rule, working, then "Why this works".
 - A step that is only arithmetic needs no rule.
@@ -61,7 +63,17 @@ Example, for "Simplify $\dfrac{5^{7/4}}{5^{3/4}}$":
 >
 > *What the wrong options show:* A ($1^1$) divided the bases too. B ($5^{5/2}$) added the exponents, which is the rule for multiplying. C ($5^{7/3}$) divided the exponents.
 
-**Not built yet:** the format below and `tools/build.py` have no lines for these parts, the page shows the answer only at the end, and the solutions already on the site do not have the new parts. Do not invent a line type for them in a content file. Until they are added, put the rule and its values in the step's words and working.
+### How to write one well
+
+1. **Solve the question yourself first,** before you read the old solution. Fix the old working if it is wrong or skips a line.
+2. **Write the plan for this question.** Name the clue in the question and what it suggests. If the same plan would fit any question on the page, it is too general.
+3. **Name the rule where a student would ask "why can you do that?"** Plain arithmetic, and adding the same number to both sides, need no rule.
+4. **Make the check a real one.** Substitute, multiply back, count another way, estimate, or compare with the graph. Never repeat the same working.
+5. **Explain a rule once in each question.** Leave "why" out when it would only repeat the rule in words.
+6. **For a wrong option, work out what the student did.** Name that step, then the correct idea. Do not repeat the feedback, which must not give the answer away.
+7. **Read it again as a student who could not start.** Cut any sentence that does not help that student.
+
+If a part does not fit, leave it out and say why with a `~skip` line. A one-word definition question may have no rule, and a "show that" question may need no check.
 
 ## Mark codes
 
@@ -78,16 +90,44 @@ Every method must earn all the marks for its part. The build checks this.
 
 ```
 (a) [2] Find the coordinates of the lowest point of the graph of $f(x) = x^2 - 8x + 10$.
+~plan The coefficient of $x^2$ is positive, so the parabola opens up and its lowest point is the vertex.
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{-8}{2(1)} = 4$ || The vertex is on the axis of symmetry. Substitute $a = 1$ and $b = -8$. || M1
+>> $x = -\dfrac{-8}{2(1)} = 4$ || The vertex is on the axis of symmetry, so find that line first. || M1
+~rule Axis of symmetry | $a = 1$, $b = -8$
+~why A parabola is symmetric, so its vertex is halfway between any two points at the same height.
 >> $f(4) = 4^2 - 8(4) + 10 = 16 - 32 + 10 = -6$ || Substitute $x = 4$ into $f(x)$ to find the $y$-coordinate.
 >> Lowest point $(4, -6)$ || Write both coordinates. || A1
 # Method 2: Complete the square
 >> $f(x) = x^2 - 8x + 16 - 16 + 10$ || Halve $-8$ and square it: $(-4)^2 = 16$. Add and subtract $16$. || M1
 >> $f(x) = (x - 4)^2 - 6$ || Write the first three terms as a square.
->> Lowest point $(4, -6)$ || The vertex of $y = a(x - h)^2 + k$ is $(h, k)$. || A1
+>> Lowest point $(4, -6)$ || Read the vertex. || A1
+~rule Vertex form | $h = 4$, $k = -6$
+~check The points on each side are higher: $f(3) = -5$ and $f(5) = -5$.
 !> The sign inside the bracket changes: $(x - 4)^2$ gives $x = 4$, not $x = -4$.
 = $(4, -6)$
 ```
 
-The build shows the words above the working. Lines before the first `#` belong to every method. `# Then` goes back to shared lines after the methods, as IB does with EITHER, OR and THEN. A line that starts with `!>` is a note. After editing, run the build, then `python3 tools/check_steps.py`, which tests the working line by line.
+| Line | Meaning |
+|---|---|
+| `~plan text` | The plan. It is the first line of the solution. |
+| `~chain A > link > B > link > C` | A small chain under the plan. Write `Area = $\times k^2$` to give a box a second line. |
+| `>> working \|\| instruction \|\| marks` | One step. The page shows the instruction above the working. |
+| `~rule Name \| values` | A rule used by the step above it. The name and its general form come from [rules.txt](rules.txt), so a rule looks the same everywhere. Add a new rule there first. The values can be left out. |
+| `~why text` | "Why this works" for the step above it |
+| `~check text` | The check, after the last step |
+| `~skip check: reason` | Leaves out a `check`, a `rule` or the `wrong` option texts on purpose. Students do not see it. |
+| `- option :: feedback ::: what it shows` | A wrong option. The feedback appears when a student picks it. The text after `:::` is listed in the solution. |
+| `!> text` | A note |
+
+Lines before the first `#` belong to every method. `# Then` goes back to shared lines after the methods, as IB does with EITHER, OR and THEN. An older solution without these lines still works, but it counts as not finished.
+
+## Checking
+
+Run these after editing, with the content folder's name or the unit's id from `tools/build.py`:
+
+1. `python3 tools/build.py` stops on a broken line, an unknown rule, or marks that do not add up.
+2. `python3 tools/check_teaching.py m10r-unit2 --against main` lists missing or long parts, plans that give the answer away, text copied between questions, and any question, option, answer or mark that changed. It also counts what is finished.
+3. `python3 tools/check_steps.py m10r-unit2` tests the working, the plans, the reasons and the checks line by line.
+4. `python3 tools/shoot_solutions.py t2 out/` opens each finished solution on a wide screen and a phone, checks the layout, and saves a picture.
+
+Then read every picture. The tools cannot tell if the teaching is good. Record the reading in [TEACHING-LOG.md](TEACHING-LOG.md).

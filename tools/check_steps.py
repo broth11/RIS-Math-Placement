@@ -89,7 +89,7 @@ def main(folders, verbose):
             for l in lines[s:e]:
                 if l.startswith((">>", "= ", "* ", "(")) or (l and l[0] not in "-?!#@"): values(l, seen)
             for i in range(s, e):
-                if not lines[i].startswith((">>", "= ", "!>")): continue
+                if not lines[i].startswith((">>", "= ", "!>", "~check", "~why", "~plan")): continue
                 work = lines[i] if lines[i][0] != ">" else " ".join(lines[i].split("||")[:2])
                 for seg in re.findall(r"(?<!\\)\$([^$]+)(?<!\\)\$", work):
                     if "ne" in re.findall(r"\\([a-z]+)", seg): continue

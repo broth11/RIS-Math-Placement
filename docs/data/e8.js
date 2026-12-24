@@ -863,19 +863,56 @@ window.UNITS.e8={
        "text": "The smaller box has volume $54$ cm³. Find the volume of the larger.",
        "sol": [
         {
-         "w": "$\\dfrac{90}{250} = \\dfrac{9}{25}$, so the length ratio is $\\dfrac35$",
-         "r": "Take the square root of the area ratio.",
+         "p": "You cannot go straight from area to volume. Go through length, because both are built from it.",
+         "chain": [
+          "Area = $\\times\\, k^2$",
+          "square root",
+          "Length = $\\times\\, k$",
+          "cube",
+          "Volume = $\\times\\, k^3$"
+         ]
+        },
+        {
+         "w": "$k^2 = \\dfrac{250}{90} = \\dfrac{25}{9}$",
+         "r": "Use the two areas to find $k^2$, where $k$ is the length scale factor from small to large.",
+         "m": "",
+         "rules": [
+          [
+           "Areas of similar solids",
+           "$\\dfrac{A_2}{A_1} = k^2$",
+           "$A_1 = 90$, $A_2 = 250$"
+          ]
+         ],
+         "y": "An area is a length times a length. Each length is multiplied by $k$, so the area is multiplied by $k \\times k = k^2$."
+        },
+        {
+         "w": "$k = \\sqrt{\\dfrac{25}{9}} = \\dfrac53$",
+         "r": "Take the square root to get back to length. A scale factor is positive.",
          "m": "M1"
         },
         {
-         "w": "$V = 54 \\times \\left(\\dfrac53\\right)^3$",
-         "r": "Cube the length ratio.",
-         "m": "M1"
+         "w": "$V_2 = 54 \\times \\left(\\dfrac53\\right)^3$",
+         "r": "Multiply the small volume by $k^3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Volumes of similar solids",
+           "$V_2 = V_1 \\times k^3$",
+           "$V_1 = 54$, $k = 5/3$"
+          ]
+         ],
+         "y": "A volume is a length times a length times a length, so it is multiplied by $k \\times k \\times k = k^3$."
         },
         {
-         "w": "$250$ cm³",
-         "r": "Work out the product.",
+         "w": "$V_2 = 54 \\times \\dfrac{125}{27} = 250$ cm³",
+         "r": "Cube the fraction, then multiply.",
          "m": "A1"
+        },
+        {
+         "k": "Work back from the volumes: $\\sqrt[3]{\\tfrac{250}{54}} = \\sqrt[3]{\\tfrac{125}{27}} = \\tfrac53$, the same $k$ as the areas gave."
+        },
+        {
+         "n": "$54 \\times \\tfrac{25}{9} = 150$ is the usual wrong answer. It scales a volume by the area factor."
         }
        ],
        "ans": "$250$ cm³"

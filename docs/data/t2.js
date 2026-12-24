@@ -890,17 +890,20 @@ window.UNITS.t2={
       {
        "t": "$1^{1}$",
        "fb": "The base does not cancel to $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided the bases too. The base stays $5$."
       },
       {
        "t": "$5^{5/2}$",
        "fb": "This adds the exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Added the exponents. That is the rule for multiplying: $a^m \\cdot a^n = a^{m+n}$."
       },
       {
        "t": "$5^{7/3}$",
        "fb": "This divides the exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Divided the exponents: $\\tfrac74 \\div \\tfrac34 = \\tfrac73$. Dividing powers means subtracting exponents."
       },
       {
        "t": "$5$",
@@ -910,8 +913,37 @@ window.UNITS.t2={
      ],
      "sol": [
       {
-       "w": "$5^{7/4 - 3/4} = 5^1$",
-       "r": "Subtract the exponents."
+       "p": "The top and bottom have the same base, $5$. So keep the base and work only with the exponents."
+      },
+      {
+       "w": "$\\dfrac{5^{7/4}}{5^{3/4}} = 5^{7/4 - 3/4}$",
+       "r": "Subtract the bottom exponent from the top exponent.",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = 5$, $m = 7/4$, $n = 3/4$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "w": "$5^{7/4 - 3/4} = 5^{4/4} = 5^1$",
+       "r": "The denominators match, so subtract the numerators."
+      },
+      {
+       "w": "$5^1 = 5$",
+       "r": "Write the power as a number.",
+       "rules": [
+        [
+         "Power of one",
+         "$a^1 = a$",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "Multiply back: $5^1 \\cdot 5^{3/4} = 5^{1 + 3/4} = 5^{7/4}$, which is the top of the fraction."
       }
      ],
      "marks": 1

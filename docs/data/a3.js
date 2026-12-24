@@ -677,14 +677,35 @@ window.UNITS.a3={
        "text": "How many different arrangements are there?",
        "sol": [
         {
-         "w": "$\\dfrac{7!}{3!\\,2!}$",
-         "r": "There are $7$ letters. Divide by $3!$ for the three As and by $2!$ for the two Ns.",
-         "m": "M1"
+         "p": "Some letters repeat. Count as if all the letters were different, then divide out the copies that look the same."
         },
         {
-         "w": "$= \\dfrac{5040}{12} = 420$",
-         "r": "Divide the numerator by the denominator.",
-         "m": "A1"
+         "w": "$\\dfrac{7!}{3!\\,2!}$",
+         "r": "Count the letters: $7$ in total, with three As and two Ns.",
+         "m": "M1",
+         "rules": [
+          [
+           "Arrangements with repeats",
+           "$\\dfrac{n!}{p!\\,q!\\cdots}$",
+           "$n = 7$, $p = 3$, $q = 2$"
+          ]
+         ],
+         "y": "Swapping two As does not change the word. The three As can swap in $3!$ ways and the two Ns in $2!$ ways, so each word was counted $3! \\times 2!$ times."
+        },
+        {
+         "w": "$= \\dfrac{5040}{6 \\times 2} = 420$",
+         "r": "Work out each factorial, then divide.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factorial",
+           "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "Test the rule on a word you can list. AAB gives $\\dfrac{3!}{2!} = 3$: AAB, ABA, BAA."
         }
        ],
        "ans": "$420$"
@@ -695,18 +716,34 @@ window.UNITS.a3={
        "text": "In how many are the three As together?",
        "sol": [
         {
-         "w": "$[AAA], B, N, N, S$ gives $\\dfrac{5!}{2!}$",
-         "r": "Join the As into one block. There are $5$ objects, with two identical Ns.",
-         "m": "M1"
-        },
-        {
-         "w": "$= \\dfrac{120}{2} = 60$",
-         "r": "Divide. The three As are identical, so the block has only one order.",
-         "m": "A1"
+         "p": "\"Together\" means they move as one. Join the three As into a single block."
         },
         {
          "f": "[[geo auto 280 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 AAA | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 N | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 N | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 S]]",
          "c": "The three As are one block, so there are 5 objects to arrange."
+        },
+        {
+         "w": "$\\dfrac{5!}{2!}$",
+         "r": "Arrange $5$ objects: AAA, B, N, N, S. Only the two Ns repeat.",
+         "m": "M1",
+         "rules": [
+          [
+           "Arrangements with repeats",
+           "$\\dfrac{n!}{p!\\,q!\\cdots}$",
+           "$n = 5$, $p = 2$"
+          ]
+         ]
+        },
+        {
+         "w": "$= \\dfrac{120}{2} = 60$",
+         "r": "Work out each factorial, then divide.",
+         "m": "A1"
+        },
+        {
+         "k": "Count another way. The block can start in $5$ places, and B, N, N, S fill the rest in $\\dfrac{4!}{2!} = 12$ ways: $5 \\times 12 = 60$."
+        },
+        {
+         "n": "The As are identical, so the block has one order. If they were different people, you would also multiply by $3!$."
         }
        ],
        "ans": "$60$"
@@ -717,23 +754,51 @@ window.UNITS.a3={
        "text": "In how many does the arrangement start **and** end with a consonant?",
        "sol": [
         {
-         "w": "$\\dbinom{5}{3} = 10$",
-         "r": "The As cannot be first or last, so choose $3$ of the $5$ middle places for them.",
-         "m": "M1"
-        },
-        {
-         "w": "$\\dfrac{4!}{2!} = 12$",
-         "r": "Arrange B, N, N, S in the other four places. The two Ns are identical.",
-         "m": "M1"
-        },
-        {
-         "w": "$10 \\times 12 = 120$",
-         "r": "Multiply the two results.",
-         "m": "A1"
+         "p": "Deal with the restricted letters first. The As cannot go at the ends, so place them, then fit the consonants around them."
         },
         {
          "f": "[[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 C | plain 1.25,0 2.25,0 2.25,1 1.25,1 | plain 2.5,0 3.5,0 3.5,1 2.5,1 | plain 3.75,0 4.75,0 4.75,1 3.75,1 | plain 5,0 6,0 6,1 5,1 | plain 6.25,0 7.25,0 7.25,1 6.25,1 | poly 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 C]]",
          "c": "The two ends are consonants (C)."
+        },
+        {
+         "w": "$\\dbinom{5}{3} = \\dfrac{5!}{3!\\,2!} = 10$",
+         "r": "Choose $3$ of the $5$ middle places for the As.",
+         "m": "M1",
+         "rules": [
+          [
+           "Combinations",
+           "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+           "$n = 5$, $r = 3$"
+          ]
+         ],
+         "y": "The As are identical, so only the set of places matters, not the order. That makes it a choice, not an arrangement."
+        },
+        {
+         "w": "$\\dfrac{4!}{2!} = 12$",
+         "r": "Arrange B, N, N, S in the other $4$ places.",
+         "m": "M1",
+         "rules": [
+          [
+           "Arrangements with repeats",
+           "$\\dfrac{n!}{p!\\,q!\\cdots}$",
+           "$n = 4$, $p = 2$"
+          ]
+         ]
+        },
+        {
+         "w": "$10 \\times 12 = 120$",
+         "r": "Do both stages, so multiply.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplication principle",
+           "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "Use probability. Both ends are consonants with probability $\\tfrac47 \\times \\tfrac36 = \\tfrac27$, and $\\tfrac27 \\times 420 = 120$."
         }
        ],
        "ans": "$120$"
@@ -2181,14 +2246,35 @@ window.UNITS.a3={
        "text": "Find $P(\\text{reads daily})$ and $P(\\text{reads daily} \\mid \\text{glasses})$.",
        "sol": [
         {
+         "p": "Let $R$ be \"reads daily\" and $G$ be \"wears glasses\". The first probability is about everyone. The second is only about the people with glasses, so its denominator is smaller."
+        },
+        {
          "w": "$P(R) = \\dfrac{42 + 48}{200} = \\dfrac{90}{200} = 0.45$",
-         "r": "Divide all daily readers by all $200$ people.",
-         "m": "A1"
+         "r": "Divide all the daily readers by all the people.",
+         "m": "A1",
+         "rules": [
+          [
+           "Probability",
+           "$P(A) = \\dfrac{n(A)}{n(\\text{total})}$",
+           "$n(R) = 42 + 48$, total $200$"
+          ]
+         ]
         },
         {
          "w": "$P(R \\mid G) = \\dfrac{42}{42 + 38} = \\dfrac{42}{80} = 0.525$",
-         "r": "The condition is \"glasses\", so divide by the $80$ people in that row.",
-         "m": "A1"
+         "r": "Use only the row for people with glasses.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conditional probability",
+           "$P(A \\mid B) = \\dfrac{n(A \\cap B)}{n(B)}$",
+           "$n(R \\cap G) = 42$, $n(G) = 42 + 38$"
+          ]
+         ],
+         "y": "\"Given glasses\" means you already know the person wears glasses. Nobody else can be the person, so they leave the total."
+        },
+        {
+         "k": "People without glasses read daily at a rate of $\\dfrac{48}{120} = 0.4$. The rate for everyone, $0.45$, must lie between $0.4$ and $0.525$, and it does."
         }
        ],
        "ans": "$0.45$ and $0.525$"
@@ -2199,17 +2285,27 @@ window.UNITS.a3={
        "text": "Are the two events independent in this group? Explain.",
        "sol": [
         {
-         "w": "$P(R \\mid G) = 0.525$ and $P(R) = 0.45$",
-         "r": "The events are independent only if $P(R \\mid G) = P(R)$.",
-         "m": "M1"
+         "p": "Independent means that knowing about glasses tells you nothing about reading. So compare the two probabilities from part (a)."
         },
         {
-         "w": "$0.525 \\ne 0.45$, so they are not independent",
-         "r": "Wearing glasses changes the probability in this group.",
+         "w": "$P(R \\mid G) = 0.525$ and $P(R) = 0.45$",
+         "r": "Compare the probability with the condition and the probability without it.",
+         "m": "M1",
+         "rules": [
+          [
+           "Test for independence",
+           "$P(A \\mid B) = P(A)$",
+           "$A$ is $R$, $B$ is $G$"
+          ]
+         ]
+        },
+        {
+         "w": "$0.525 \\ne 0.45$, so the events are not independent.",
+         "r": "State the conclusion and the reason.",
          "m": "R1"
         },
         {
-         "n": "The other test also works: $P(R \\cap G) = \\tfrac{42}{200} = 0.21$, but $P(R) \\cdot P(G) = 0.45 \\times 0.4 = 0.18$."
+         "k": "Use the other test, $P(A \\cap B) = P(A) \\cdot P(B)$. Here $\\tfrac{42}{200} = 0.21$ but $0.45 \\times 0.4 = 0.18$, so they are not equal."
         }
        ],
        "ans": "No"
@@ -2220,14 +2316,27 @@ window.UNITS.a3={
        "text": "How many of the $80$ people with glasses would read daily if the events were independent?",
        "sol": [
         {
-         "w": "$80 \\times P(R) = 80 \\times 0.45$",
-         "r": "With independence, the same proportion would read daily as in the whole group.",
-         "m": "M1"
+         "p": "If the events were independent, people with glasses would read daily at the same rate as everyone."
+        },
+        {
+         "w": "$80 \\times 0.45$",
+         "r": "Multiply the number of people with glasses by the rate for everyone.",
+         "m": "M1",
+         "rules": [
+          [
+           "Expected number",
+           "$n \\times P(A)$",
+           "$n = 80$, $P(R) = 0.45$"
+          ]
+         ]
         },
         {
          "w": "$= 36$",
-         "r": "Multiply.",
+         "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "k": "$\\dfrac{36}{80} = 0.45$, which matches $P(R)$. The survey found $42$, which is more than $36$, so the events are not independent."
         }
        ],
        "ans": "$36$"

@@ -1,0 +1,36 @@
+# Every formula or rule that a solution may name: "Name | general form". One line each, grouped by topic.
+# In a solution, write "~rule Name | the value of each letter". The build puts the general form in, so it is the same everywhere.
+# Add a rule here before you use it. Give the letters that students see in class, and do not add a second name for a rule that is here.
+
+# Exponents
+Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$
+Power of one | $a^1 = a$
+
+# Algebra
+Distributive property | $a(b - c) = ab - ac$
+
+# Lines
+Slope-intercept form | $y = mx + b$
+Point-slope form | $y - y_1 = m(x - x_1)$
+Parallel lines | $m_2 = m_1$
+Perpendicular lines | $m_1 \times m_2 = -1$
+
+# Similar solids
+Areas of similar solids | $\dfrac{A_2}{A_1} = k^2$
+Volumes of similar solids | $V_2 = V_1 \times k^3$
+
+# Counting
+Factorial | $n! = n \times (n - 1) \times \cdots \times 1$
+Arrangements with repeats | $\dfrac{n!}{p!\,q!\cdots}$
+Combinations | $\dbinom{n}{r} = \dfrac{n!}{r!\,(n - r)!}$
+Multiplication principle | $a$ ways, then $b$ ways, gives $a \times b$ ways
+
+# Probability
+Probability | $P(A) = \dfrac{n(A)}{n(\text{total})}$
+Conditional probability | $P(A \mid B) = \dfrac{n(A \cap B)}{n(B)}$
+Test for independence | $P(A \mid B) = P(A)$
+Expected number | $n \times P(A)$
+
+# Quadratics
+Axis of symmetry | $x = -\dfrac{b}{2a}$
+Vertex form | $y = a(x - h)^2 + k$, with vertex $(h, k)$
