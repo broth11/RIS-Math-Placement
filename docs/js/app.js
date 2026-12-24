@@ -203,12 +203,14 @@ function useLink(u) {
   return p ? `<a href="${to(unit, 'p' + p.n)}">${m ? `Unit ${unitNo(unit)}, page ` : ''}${p.no}. ${inline(p.title)}</a>` : '';
 }
 const useLinks = L => L.map(useLink).filter(Boolean).join('; ');
+// Links to skills stay behind an (i) button beside the heading, here and in the unit sets, so that they do not crowd the page.
+const infoButton = label => `<span class="info"><button aria-label="${label}" aria-expanded="false" id="info">i</button></span>`;
+const infoLinks = L => `<p class="links" id="links" hidden>Uses ${useLinks(L)}</p>`;
 function lesson(n) {
-  const p = PAGE[n], nx = U.pages[p.no], pv = U.pages[p.no - 2], m = p.qs.filter(q => q.type === 'mcq').length, pane = shell('');
+  const p = PAGE[n], nx = U.pages[p.no], pv = U.pages[p.no - 2], m = p.qs.filter(q => q.type === 'mcq').length, pane = shell(''), uses = useLinks(p.uses);
   let ex = 0;
   pane.innerHTML = `<div class="wrap lesson">
-  <h1>${p.no}. ${inline(p.title)}</h1><p class="lede">${inline(p.goal)}</p>
-  ${p.uses.length ? `<p class="uses"><b>This page uses:</b> ${useLinks(p.uses)}</p>` : ''}
+  <h1>${p.no}. ${inline(p.title)}${uses ? infoButton('Skills this page uses') : ''}</h1>${uses ? infoLinks(p.uses) : ''}<p class="lede">${inline(p.goal)}</p>
   <div class="body">${p.blocks.map(b =>
     b.k === 'text' ? `${b.h ? `<h2>${inline(b.h)}</h2>` : ''}${html(b.t, p)}` :
     b.k === 'trap' ? `<aside class="trap"><h3>${inline(b.h)}</h3>${html(b.t, p)}</aside>` :
@@ -274,8 +276,8 @@ function show(i) {
   const title = mc ? `Question ${i + 1}` : `${i + 1}. ${q.title}`, marks = `${q.marks} mark${q.marks > 1 ? 's' : ''}`;
   const head = (left, right) => `<div class="row colhead"><div>${left}</div><div class="sc">${right}</div></div>`;
   const row = (k, name, ask, sol) => `<section class="row" data-pi="${k}" aria-label="${name}">${ask}${t ? '' : `<div class="sc">${sol}</div>`}</section>`;
-  w.innerHTML = `<section class="q" tabindex="0" aria-label="Question"><h1>${inline(title)}${S.qs[0].pages && !t ? `<span class="info"><button aria-label="Skills in this question" aria-expanded="false" id="info">i</button></span>` : ''}</h1>
-   ${S.qs[0].pages && !t ? `<p class="links" id="links" hidden>Uses ${useLinks(q.pages)}</p>` : ''}<div class="txt">${html(q.stem)}${partFigures(q)}</div></section>
+  w.innerHTML = `<section class="q" tabindex="0" aria-label="Question"><h1>${inline(title)}${S.qs[0].pages && !t ? infoButton('Skills in this question') : ''}</h1>
+   ${S.qs[0].pages && !t ? infoLinks(q.pages) : ''}<div class="txt">${html(q.stem)}${partFigures(q)}</div></section>
   <section class="ws" tabindex="0" aria-label="${mc ? 'Options' : 'Parts'}${t ? '' : ' and solution'}">
    <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="sp"></span>${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
    ${mc ? head(`${mk ? 'Your answer' : 'Choose an answer'} · ${marks}`, 'Solution') + row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,
@@ -432,13 +434,13 @@ app.addEventListener('click', e => {
   if (b.id === 'menu') { const on = $('.shell').classList.contains('closed'); menu(on); if (innerWidth > 900) { D.menu = on; save(); } return; }
   if (b.classList.contains('uh')) return openUnit(b.getAttribute('aria-expanded') === 'true' ? null : b.parentNode.dataset.u);
   if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, 'set-test'); return; }
+  if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); return; }
   if (!S) return;
   const q = S.qs[S.i];
   if (b.dataset.i) show(+b.dataset.i);
   else if (b.dataset.k) answer(+b.dataset.k);
   else if (b.id === 'nx') show(S.i + 1);
   else if (b.id === 'pv') show(S.i - 1);
-  else if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); }
   else if (b.id === 'sol') setOpen(!$('.work').classList.contains('open'));
   else if (b.id === 'finish' || b.id === 'finish2') finish();
   else if (b.id === 'results') location.hash = to(U, 'set-results');

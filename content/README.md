@@ -2,6 +2,8 @@
 
 Each unit has a folder: `unit1/` and `unit2/` are Math 9 Accelerated, `m10a-unit1/` to `m10a-unit3/` are Math 10 Accelerated, `m9r-unit1/` to `m9r-unit6/` are Math 9 Regular, `m10r-unit1/` to `m10r-unit4/` are Math 10 Regular, `m8r-unit1/` to `m8r-unit10/` are Math 8 Regular, and `m8a-unit1/` to `m8a-unit11/` are Math 8 Accelerated. Questions that both Math 8 courses use are in `m8-shared/` (see below). The Math 9 Regular units keep the skill numbers of the course's skill list, but its Unit 2 is split into Units 2 and 3 here to match the unit tests. Edit its `pages.txt` (lessons and skill practice) or `set.txt` (the unit set), then run `python3 tools/build.py`. It rebuilds the files in `docs/data/`, and stops if a question breaks a rule. In the "pages it uses" field, a plain number is a page of the same unit and `u1.4` is page 4 of Unit 1. To add a unit, make its folder, add it to `UNITS` in `tools/build.py`, add its data file to `docs/index.html`, and list it under a class in `COURSES` in `docs/js/app.js`.
 
+The skills that a page or a set question uses appear on the site only when a student presses the (i) button beside its heading. Do not write those links out on the page.
+
 A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the questions directly.
 
 ## Questions shared by two courses

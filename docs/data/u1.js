@@ -44,7 +44,7 @@ window.UNITS.u1={
     {
      "k": "text",
      "h": "Fractions",
-     "t": "To add or subtract, both fractions must be cut into equal-sized pieces, so you need a **common denominator**. To multiply, you don't: multiply the tops and multiply the bottoms. To divide, multiply by the **reciprocal** of the second fraction.\n\n$$\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}\\qquad \\frac{a}{b}\\times\\frac{c}{d}=\\frac{ac}{bd}\\qquad \\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\times\\frac{d}{c}$$"
+     "t": "To add or subtract, both fractions must be cut into equal-sized pieces, so you need a **common denominator**. To multiply, you don't: multiply the tops and multiply the bottoms. To divide, multiply by the **reciprocal** of the second fraction.\n\n[[geo -0.4 6.4 -0.75 1.65 | part 0,0 3,0 3,1 0,1 | poly 3,0 5,0 5,1 3,1 | plain 5,0 6,0 6,1 5,1 | seg 1,0 1,1 | seg 2,0 2,1 | seg 4,0 4,1 | name 1.5,1.3 1/2 = 3/6 | name 4,1.3 1/3 = 2/6 | name 3,-0.4 1/2 + 1/3 = 5/6]]\n\nHalves and thirds are different sizes, but both can be cut into sixths. Then you can count the pieces: $3 + 2 = 5$ sixths.\n\n$$\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}\\qquad \\frac{a}{b}\\times\\frac{c}{d}=\\frac{ac}{bd}\\qquad \\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\times\\frac{d}{c}$$"
     },
     {
      "k": "ex",
@@ -526,7 +526,7 @@ window.UNITS.u1={
     {
      "k": "trap",
      "h": "Watch out: roots do not split over addition",
-     "t": "$\\sqrt{9 + 16} = \\sqrt{25} = 5$, but $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. You can split a root over multiplication and division, but never over addition or subtraction."
+     "t": "$\\sqrt{9 + 16} = \\sqrt{25} = 5$, but $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. You can split a root over multiplication and division, but never over addition or subtraction.\n\n[[geo auto 220 150 | poly 0,0 4,0 4,3 | rt 4,0 0,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | side 0,0 4,3 √(9 + 16) = 5]]\n\nA right triangle shows it. The long side is $\\sqrt{9 + 16} = 5$, which is shorter than walking along the other two sides, $3 + 4 = 7$."
     }
    ],
    "graphs": {},
@@ -947,7 +947,7 @@ window.UNITS.u1={
     {
      "k": "trap",
      "h": "Watch out: keep the size of the number",
-     "t": "Rounding $68{,}412$ to 2 significant figures gives $68{,}000$, not $68$. Fill the places you rounded with zeros so that the number stays about the same size."
+     "t": "Rounding $68{,}412$ to 2 significant figures gives $68{,}000$, not $68$. Fill the places you rounded with zeros so that the number stays about the same size.\n\n[[nl 68000 69000 250 | {68412}]]\n\nThe two nearest thousands are $68{,}000$ and $69{,}000$, and $68{,}412$ is closer to $68{,}000$."
     }
    ],
    "graphs": {},
@@ -1305,6 +1305,10 @@ window.UNITS.u1={
       {
        "w": "Left: $5(7-2) = 25$. Right: $2(7) + 11 = 25$.",
        "r": "Check in the original equation."
+      },
+      {
+       "f": "[[plot -2 10 -20 40 | grid | line 5,-10 | dash 2,11 | pt 7,25 se (7, 25) | tag 1.5,14 n y = 2x + 11 | tag 4,10 se y = 5(x − 2)]]",
+       "c": "The two sides are equal where the lines cross, at $x = 7$."
       }
      ],
      "ans": "$x = 7$"
@@ -1331,6 +1335,10 @@ window.UNITS.u1={
       {
        "w": "$2 = -5$",
        "r": "Subtract $6x$ from both sides. This is never true."
+      },
+      {
+       "f": "[[plot -4 4 -10 10 | grid | line 6,2 | dash 6,-5]]",
+       "c": "Both sides have slope $6$, so the lines are parallel and never meet."
       }
      ],
      "ans": "No solution"
@@ -2691,6 +2699,10 @@ window.UNITS.u1={
       {
        "w": "$x < -3$",
        "r": "Write it with $x$ first. The sign still points at $x$."
+      },
+      {
+       "f": "[[nl -8 2 | (-oo,-3)]]",
+       "c": "Open circle at $-3$, shaded to the left."
       }
      ],
      "ans": "$x < -3$"
@@ -2716,6 +2728,10 @@ window.UNITS.u1={
       {
        "w": "$d \\le 13$",
        "r": "Divide by positive 7."
+      },
+      {
+       "f": "[[plot 0 20 0 175 | grid | line 7,35 | dash 0,126 | pt 13,126 se (13, 126) | guide 13,126 13,0 | xl distance (km) | yl cost (baht)]]",
+       "c": "The cost stays at or below $126$ baht up to $13$ km."
       }
      ],
      "ans": "At most 13 km"
@@ -2728,7 +2744,7 @@ window.UNITS.u1={
     {
      "k": "trap",
      "h": "Watch out: words into symbols",
-     "t": "\"At least 5\" means $x \\ge 5$, because 5 is the least it can be. \"At most 5\" means $x \\le 5$. Test a number: if you need at least 5 baht, is 8 enough?"
+     "t": "\"At least 5\" means $x \\ge 5$, because 5 is the least it can be. \"At most 5\" means $x \\le 5$. Test a number: if you need at least 5 baht, is 8 enough?\n\n[[nl 0 10 | x ≥ 5: [5,oo) | x ≤ 5: (-oo,5]]]"
     }
    ],
    "graphs": {},
@@ -3161,7 +3177,7 @@ window.UNITS.u1={
     {
      "k": "trap",
      "h": "Watch out: two meanings for $(2, 5)$",
-     "t": "As an interval, $(2, 5)$ is every number between 2 and 5. As coordinates, it is a single point. The question tells you which one is meant."
+     "t": "As an interval, $(2, 5)$ is every number between 2 and 5. As coordinates, it is a single point. The question tells you which one is meant.\n\n[[nl 0 7 | (2,5)]]\n\n[[plot -1 6 -1 6 | grid | pt 2,5 e (2, 5)]]\n\nThe first picture is the interval. The second is the point."
     }
    ],
    "graphs": {},
@@ -4036,6 +4052,10 @@ window.UNITS.u1={
       {
        "w": "$x > -1$",
        "r": "Every number above 3 is also above $-1$, so OR gives the larger set."
+      },
+      {
+       "f": "[[nl -4 7 | x > 3: (3,oo) | x > −1: (-1,oo) | OR: (-1,oo)]]",
+       "c": ""
       }
      ],
      "ans": "$(-1, \\infty)$"
@@ -4043,7 +4063,7 @@ window.UNITS.u1={
     {
      "k": "trap",
      "h": "Watch out: check the endpoints when the numbers match",
-     "t": "\"$x \\le 4$ and $x \\ge 4$\" has exactly one solution, $x = 4$. \"$x < 4$ or $x > 4$\" is every number **except** 4. When both numbers are the same, test that number."
+     "t": "\"$x \\le 4$ and $x \\ge 4$\" has exactly one solution, $x = 4$. \"$x < 4$ or $x > 4$\" is every number **except** 4. When both numbers are the same, test that number.\n\n[[nl 0 8 | x ≤ 4: (-oo,4] | x ≥ 4: [4,oo) | AND: {4}]]"
     }
    ],
    "graphs": {},
@@ -4445,6 +4465,10 @@ window.UNITS.u1={
       {
        "w": "$2|5| - 3 = 7$ and $2|-5| - 3 = 7$",
        "r": "Check both."
+      },
+      {
+       "f": "[[nl -8 6 | {-6} U {-1} U {4}]]",
+       "c": "$|x + 1|$ is the distance from $x$ to $-1$. Both solutions are $5$ away from $-1$."
       }
      ],
      "ans": "$x = 4$ or $x = -6$"
@@ -4461,6 +4485,10 @@ window.UNITS.u1={
       {
        "w": "$3x = 15$ or $3x = -3$",
        "r": "Add 6 in both cases."
+      },
+      {
+       "f": "[[plot -4 8 -3 14 | grid | fn abs(3x-6) | dash 0,9 | pt -1,9 sw (−1, 9) | pt 5,9 se (5, 9)]]",
+       "c": "The graph of $y = |3x - 6|$ has height $9$ at two places."
       }
      ],
      "ans": "$x = 5$ or $x = -1$"
@@ -4934,6 +4962,10 @@ window.UNITS.u1={
       {
        "w": "A distance can't equal $-5$.",
        "r": "Stop here. Don't split into cases."
+      },
+      {
+       "f": "[[plot -3 8 -2 16 | grid | abs 2,2.5,8 | dash 0,3 | pt 2.5,8 s (2.5, 8)]]",
+       "c": "The lowest point of $y = |2x - 5| + 8$ has height $8$, so it never reaches the line $y = 3$."
       }
      ],
      "ans": "No solution"
@@ -5856,6 +5888,10 @@ window.UNITS.u1={
       {
        "w": "A distance can't be less than $-3$.",
        "r": "Stop here."
+      },
+      {
+       "f": "[[plot -3 4 -5 12 | grid | abs 5,0.4,0 | dash 0,-3]]",
+       "c": "$y = |5x - 2|$ is never below the line $y = -3$."
       }
      ],
      "ans": "No solution"
@@ -5876,6 +5912,10 @@ window.UNITS.u1={
       {
        "w": "Every distance is at least $-2$.",
        "r": "So every number works."
+      },
+      {
+       "f": "[[plot -8 6 -2 10 | grid | abs -1,-1,6 | dash 0,8 | pt -1,6 n (−1, 6)]]",
+       "c": "The highest point of $y = 6 - |x + 1|$ has height $6$, so the graph is always below the line $y = 8$."
       }
      ],
      "ans": "All real numbers"
@@ -5888,7 +5928,7 @@ window.UNITS.u1={
     {
      "k": "trap",
      "h": "Watch out: the zero cases",
-     "t": "$|x - 4| > 0$ is **not** true for every number. When $x = 4$ the distance is exactly 0, and $0 > 0$ is false. Its solution is all real numbers except 4."
+     "t": "$|x - 4| > 0$ is **not** true for every number. When $x = 4$ the distance is exactly 0, and $0 > 0$ is false. Its solution is all real numbers except 4.\n\n[[nl 0 8 | (-oo,4) U (4,oo)]]"
     }
    ],
    "graphs": {

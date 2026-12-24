@@ -103,11 +103,13 @@ Expand $-3x^2(2x^2 - x + 4)$.
 >> $-3x^2 \cdot 2x^2 = -6x^4$ || Multiply the coefficients and add the exponents.
 >> $-3x^2 \cdot (-x) = 3x^3$ || Two negatives give a positive.
 >> $-3x^2 \cdot 4 = -12x^2$ || Multiply by the last term.
+>> [[area 2x² −x 4 | −3x² | −6x⁴ 3x³ −12x²]] || Each box is the monomial times one term.
 >> $-6x^4 + 3x^3 - 12x^2$ || Write the sum of the three products.
 = $-6x^4 + 3x^3 - 12x^2$
 @@ex Two binomials
 Expand $(2x + 3)(x - 5)$.
 >> $2x^2 - 10x + 3x - 15$ || First, outer, inner, last: four products.
+>> [[area x −5 | 2x 3 | 2x² −10x ; 3x −15]] || The four boxes are the four products.
 >> $2x^2 - 7x - 15$ || Combine the two middle terms.
 = $2x^2 - 7x - 15$
 @@text Special products
@@ -119,6 +121,10 @@ $$(a-b)^2 = a^2 - 2ab + b^2$$
 
 $$(a+b)(a-b) = a^2 - b^2$$
 
+[[area a b | a b | a² ab ; ab b²]]
+
+This square has side $a + b$. Its four parts are $a^2$, $ab$, $ab$ and $b^2$, which is the first pattern.
+
 In the third pattern the two middle terms are opposites, so they cancel.
 @@ex Use a pattern
 Expand $(3x - 4)^2$.
@@ -128,6 +134,10 @@ Expand $(3x - 4)^2$.
 = $9x^2 - 24x + 16$
 @@trap Watch out: the middle term
 $(x + 3)^2$ is **not** $x^2 + 9$. It means $(x+3)(x+3)$, which is $x^2 + 6x + 9$. Test $x = 1$: the true value is $16$, not $10$.
+
+[[area x 3 | x 3 | x² 3x ; 3x 9]]
+
+The two boxes of $3x$ are the part that $x^2 + 9$ leaves out.
 @@mcq Common mistake
 Which is equal to $(x - 6)^2$?
 * $x^2 - 12x + 36$ :: The middle term is twice the product, and the last term is $(-6)^2 = 36$.
@@ -228,6 +238,7 @@ b=-3 | slider -6 6 1
 Solve $x(2x - 7)(x + 4) = 0$.
 >> $x = 0$ or $2x - 7 = 0$ or $x + 4 = 0$ || Set every factor equal to zero, including the $x$ in front.
 >> $x = 0$, $x = \tfrac{7}{2}$, $x = -4$ || Solve each one.
+>> [[plot -6 6 -40 40 | grid | fn x(2x-7)(x+4) | pt -4,0 nw −4 | pt 0,0 ne 0 | pt 3.5,0 se 7/2]] || The graph of $y = x(2x - 7)(x + 4)$ meets the $x$-axis at the three solutions.
 = $x = 0,\ \tfrac{7}{2},\ -4$
 @@text The greatest common factor
 Factoring is expanding backwards. The **greatest common factor** (GCF) is the biggest number and the highest power of the variable that divide every term.
@@ -240,6 +251,10 @@ Solve $6x^3 = 15x^2$.
 = $x = 0$ or $x = \tfrac{5}{2}$
 @@trap Watch out: do not divide by the variable
 Dividing $x^2 = 4x$ by $x$ gives $x = 4$ and loses the solution $x = 0$. Move everything to one side and factor instead: $x(x - 4) = 0$.
+
+[[plot -2 6 -4 22 | grid | 1,0,0 | dash 4,0 | pt 0,0 se (0, 0) | pt 4,16 nw (4, 16)]]
+
+The graphs of $y = x^2$ and $y = 4x$ (dashed) meet twice, so there are two solutions.
 @@mcq Key idea
 Why can you not solve $(x - 1)(x - 2) = 6$ by setting each factor equal to $6$?
 * Two numbers can multiply to $6$ without either being $6$ :: For example $2 \times 3$. Only a product of zero forces one factor to have a set value.
@@ -331,12 +346,14 @@ Expand $(x + p)(x + q)$ and you get $x^2 + (p + q)x + pq$. So to factor $x^2 + b
 Factor $x^2 - 9x + 20$.
 >> Multiply to $20$, add to $-9$ || The product is positive and the sum negative, so both numbers are negative.
 >> $-4$ and $-5$ || $(-4)(-5) = 20$ and $-4 + (-5) = -9$.
+>> [[area x −5 | x −4 | x² −5x ; −4x 20]] || The two boxes with $x$ add to $-9x$.
 = $(x - 4)(x - 5)$
 @@ex Solve with factoring
 Solve $x^2 + 3x = 28$.
 >> $x^2 + 3x - 28 = 0$ || Make one side zero.
 >> $(x + 7)(x - 4) = 0$ || $7 \times (-4) = -28$ and $7 + (-4) = 3$.
 >> $x = -7$ or $x = 4$ || Set each factor to zero.
+>> [[plot -10 8 -35 20 | grid | fn (x+7)(x-4) | pt -7,0 sw −7 | pt 4,0 se 4]] || $y = x^2 + 3x - 28$ crosses the $x$-axis at the solutions.
 = $x = -7$ or $x = 4$
 @@trap Watch out: check the sign of the sum
 $(x - 2)(x + 6)$ gives $x^2 + 4x - 12$, but $(x + 2)(x - 6)$ gives $x^2 - 4x - 12$. Expand quickly to check which one you need.
@@ -426,6 +443,7 @@ With four terms, factor out a common factor from each pair. If the two brackets 
 Factor $x^3 + 2x^2 - 5x - 10$.
 >> $x^2(x + 2) - 5(x + 2)$ || Factor each pair. Take out $-5$, not $5$, so the brackets match.
 >> $(x + 2)(x^2 - 5)$ || $(x + 2)$ is common to both, so take it out.
+>> [[area x 2 | x² −5 | x³ 2x² ; −5x −10]] || Each row is one of the pairs.
 = $(x + 2)(x^2 - 5)$
 @@text The ac method
 For $ax^2 + bx + c$, find two numbers that multiply to $ac$ and add to $b$. Use them to split the middle term, then factor by grouping.
@@ -435,6 +453,7 @@ Factor $6x^2 + 7x - 3$.
 >> $6x^2 + 9x - 2x - 3$ || Split $7x$ into $9x - 2x$.
 >> $3x(2x + 3) - 1(2x + 3)$ || Take out the common factor of each pair.
 >> $(2x + 3)(3x - 1)$ || Take out the common bracket.
+>> [[area 2x 3 | 3x −1 | 6x² 9x ; −2x −3]] || The four terms fill the boxes. The factors are along the edges.
 = $(2x + 3)(3x - 1)$
 @@ex Solve
 Solve $2x^2 - 5x - 3 = 0$.
@@ -443,6 +462,7 @@ Solve $2x^2 - 5x - 3 = 0$.
 >> $2x(x - 3) + 1(x - 3) = 0$ || Take out the common factor of each pair.
 >> $(x - 3)(2x + 1) = 0$ || Take out the common bracket.
 >> $x = 3$ or $x = -\tfrac{1}{2}$ || Set each factor equal to zero.
+>> [[plot -3 5 -8 10 | grid | fn 2x^2-5x-3 | pt -0.5,0 sw −1/2 | pt 3,0 se 3]] || $y = 2x^2 - 5x - 3$ crosses the $x$-axis at the solutions.
 = $x = 3$ or $x = -\tfrac{1}{2}$
 @@trap Watch out: take out the GCF first
 In $4x^2 + 14x + 6$, factor out $2$ first: $2(2x^2 + 7x + 3) = 2(2x + 1)(x + 3)$. The numbers become smaller and easier.
@@ -537,6 +557,10 @@ $$a^2 + 2ab + b^2 = (a+b)^2$$
 
 $$a^2 - 2ab + b^2 = (a-b)^2$$
 
+[[geo -1.2 12.5 -0.9 5.9 | poly 0,0 5,0 5,3 3,3 3,5 0,5 | dash 3,5 5,5 5,3 | dash 3,3 3,0 | name 4,4 b² | side 5,0 0,0 a | side 0,0 0,5 a]]
+
+Cut a square of side $b$ from the corner of a square of side $a$. The shaded area is $a^2 - b^2$. Turn the piece on the right, put it on top of the other piece, and it makes a rectangle that is $a + b$ by $a - b$.
+
 A **sum** of squares, such as $x^2 + 9$, does not factor with real numbers.
 @@ex A difference of squares
 Factor $49x^2 - 16$.
@@ -548,6 +572,7 @@ Factor $9x^2 - 30x + 25$.
 >> $(3x)^2$ and $5^2$ || The first and last terms are squares: $9x^2 = (3x)^2$ and $25 = 5^2$.
 >> $2(3x)(5) = 30x$ || The middle term is twice the product, so the pattern fits.
 >> $(3x - 5)^2$ || The middle term is negative, so use $a^2 - 2ab + b^2 = (a - b)^2$.
+>> [[area 3x −5 | 3x −5 | 9x² −15x ; −15x 25]] || The two middle boxes match, so this is a square.
 = $(3x - 5)^2$
 @@ex Solve
 Solve $4x^2 = 81$ by factoring.
@@ -555,6 +580,7 @@ Solve $4x^2 = 81$ by factoring.
 >> $(2x)^2 - 9^2 = (2x - 9)(2x + 9) = 0$ || Use the difference of squares.
 >> $2x = 9$ or $2x = -9$ || Set each factor equal to zero.
 >> $x = \tfrac{9}{2}$ or $x = -\tfrac{9}{2}$ || Divide by $2$.
+>> [[plot -7 7 -90 40 | grid | fn 4x^2-81 | pt -4.5,0 sw −9/2 | pt 4.5,0 se 9/2]] || $y = 4x^2 - 81$ crosses the $x$-axis at the solutions.
 = $x = \tfrac{9}{2}$ or $x = -\tfrac{9}{2}$
 @@trap Watch out: check the middle term
 $x^2 + 10x + 25 = (x+5)^2$, but $x^2 + 25x + 25$ is not a square. Always check that the middle term is exactly $2ab$.
@@ -644,6 +670,7 @@ Factor $x^4 - 5x^2 + 4$ completely.
 >> $u^2 - 5u + 4 = (u - 1)(u - 4)$ || Let $u = x^2$.
 >> $(x^2 - 1)(x^2 - 4)$ || Put $x^2$ back.
 >> $(x-1)(x+1)(x-2)(x+2)$ || Each bracket is a difference of squares.
+>> [[plot -3 3 -4 8 | grid | fn x^4-5x^2+4 | pt -2,0 sw −2 | pt -1,0 ne −1 | pt 1,0 nw 1 | pt 2,0 se 2]] || The four factors match the four places where $y = x^4 - 5x^2 + 4$ meets the $x$-axis.
 = $(x-1)(x+1)(x-2)(x+2)$
 @@ex A bracket as the variable
 Factor $(x+3)^2 - 6(x+3) + 8$.
@@ -755,6 +782,7 @@ Solve $\dfrac{x}{4} = \dfrac{9}{x}$.
 >> $x \cdot x = 4 \cdot 9$, so $x^2 = 36$ || Cross multiply.
 >> $x^2 - 36 = (x - 6)(x + 6) = 0$ || Make one side zero, then use the difference of squares.
 >> $x = 6$ or $x = -6$ || Set each factor equal to zero. Both are allowed.
+>> [[plot -10 10 -5 5 | grid | line 0.25,0 | fn 9/x ; 0.5 10 | fn 9/x ; -10 -0.5 | pt 6,1.5 n (6, 3/2) | pt -6,-1.5 s (−6, −3/2)]] || $y = \dfrac{x}{4}$ and $y = \dfrac{9}{x}$ are equal at $x = 6$ and $x = -6$.
 = $x = 6$ or $x = -6$
 @@ex With binomials
 Solve $\dfrac{x + 2}{3} = \dfrac{8}{x}$.
@@ -763,6 +791,7 @@ Solve $\dfrac{x + 2}{3} = \dfrac{8}{x}$.
 >> $x^2 + 2x - 24 = 0$ || Expand and subtract $24$ from both sides.
 >> $(x + 6)(x - 4) = 0$ || Two numbers with product $-24$ and sum $2$ are $6$ and $-4$.
 >> $x = -6$ or $x = 4$ || Set each factor equal to zero. Both are allowed.
+>> [[plot -10 10 -5 5 | grid | line 0.33333,0.66667 | fn 8/x ; 0.5 10 | fn 8/x ; -10 -0.5 | pt 4,2 n (4, 2) | dots -6,-1.3333 | tag -6.6,-2.2 s (−6, −4/3)]] || The two sides are equal at $x = -6$ and $x = 4$.
 = $x = -6$ or $x = 4$
 @@ex An excluded value
 Solve $\dfrac{x^2}{x - 3} = \dfrac{9}{x - 3}$.
@@ -845,6 +874,7 @@ Solve $2(x + 1)^2 - 18 = 0$.
 >> $(x + 1)^2 = 9$ || Divide both sides by $2$.
 >> $x + 1 = \pm 3$ || Take both square roots.
 >> $x = 2$ or $x = -4$ || Subtract $1$: $\; 3 - 1$ and $-3 - 1$.
+>> [[plot -6 4 -20 15 | grid | fn 2(x+1)^2-18 | pt -4,0 sw −4 | pt 2,0 se 2]] || The solutions are the same distance, $3$, on each side of $x = -1$.
 = $x = 2$ or $x = -4$
 @@text Completing the square
 To turn $x^2 + bx$ into a square, add $\left(\dfrac{b}{2}\right)^2$:
@@ -852,6 +882,10 @@ To turn $x^2 + bx$ into a square, add $\left(\dfrac{b}{2}\right)^2$:
 $$x^2 + bx + \left(\tfrac{b}{2}\right)^2 = \left(x + \tfrac{b}{2}\right)^2$$
 
 Whatever you add to one side you must add to the other.
+
+[[area x 3 | x 3 | x² 3x ; 3x ~]]
+
+This shows $x^2 + 6x$. The empty corner is $3$ by $3$, so adding $9$ completes the square: $x^2 + 6x + 9 = (x + 3)^2$.
 
 [[desmos square]]
 @@graph square | y = (x + h)² + k. The lowest point of the curve is at (−h, k).
@@ -866,6 +900,7 @@ Solve $x^2 + 6x - 2 = 0$.
 >> $(x + 3)^2 = 11$ || The left side is now a square.
 >> $x + 3 = \pm\sqrt{11}$ || Take both square roots.
 >> $x = -3 \pm \sqrt{11}$ || Subtract $3$ from both sides.
+>> [[plot -9 3 -14 10 | grid | fn x^2+6x-2 | pt -6.317,0 sw −6.32 | pt 0.317,0 se 0.32]] || $-3 + \sqrt{11} \approx 0.32$ and $-3 - \sqrt{11} \approx -6.32$.
 = $x = -3 \pm \sqrt{11}$
 @@ex A leading coefficient
 Solve $2x^2 - 8x + 3 = 0$.
@@ -964,6 +999,10 @@ The part under the root, $b^2 - 4ac$, is the **discriminant**.
 | Zero ¦ One ¦ Touches the $x$-axis once
 | Negative ¦ None ¦ Does not reach the $x$-axis
 
+[[plot -7 7 -4 8 | noxt | noyt | fn (x+4)^2-2 | fn x^2 | fn (x-4)^2+2 | tag -4,-2.2 s positive | tag 0,-0.2 s zero | tag 4,1.6 s negative]]
+
+The label under each curve is the sign of its discriminant.
+
 [[desmos disc]]
 @@graph disc | y = x² + bx + c. Change b and c, and count the crossings.
 view: -10 10 -12 14
@@ -976,6 +1015,7 @@ Solve $2x^2 - 3x - 4 = 0$.
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{-(-3) \pm \sqrt{(-3)^2 - 4(2)(-4)}}{2(2)}$ || Write the formula, then substitute.
 >> $x = \dfrac{3 \pm \sqrt{9 + 32}}{4}$ || $-4(2)(-4) = +32$.
 >> $x = \dfrac{3 \pm \sqrt{41}}{4}$ || $41$ has no square factor, so stop here.
+>> [[plot -4 5 -8 12 | grid | fn 2x^2-3x-4 | pt -0.851,0 sw −0.85 | pt 2.351,0 se 2.35]] || As decimals, the solutions are about $2.35$ and $-0.85$.
 = $x = \dfrac{3 \pm \sqrt{41}}{4}$
 @@ex Simplify the root
 Solve $x^2 + 4x - 3 = 0$.
@@ -983,6 +1023,7 @@ Solve $x^2 + 4x - 3 = 0$.
 >> $x = \dfrac{-4 \pm \sqrt{28}}{2}$ || $16 + 12 = 28$.
 >> $\sqrt{28} = \sqrt{4 \times 7} = 2\sqrt{7}$ || Take out the perfect square.
 >> $x = \dfrac{-4 \pm 2\sqrt{7}}{2} = -2 \pm \sqrt{7}$ || Divide **both** terms by $2$.
+>> [[plot -7 3 -10 10 | grid | fn x^2+4x-3 | pt -4.646,0 sw −4.65 | pt 0.646,0 se 0.65]] || As decimals, the solutions are about $0.65$ and $-4.65$.
 = $x = -2 \pm \sqrt{7}$
 @@trap Watch out: the whole top is divided
 In $\dfrac{-4 \pm 2\sqrt{7}}{2}$ both terms are divided by 2. It is not $-4 \pm \sqrt{7}$.
@@ -1086,6 +1127,7 @@ Simplify $(3 + 4i) - (5 - 2i)$.
 @@ex Multiply
 Simplify $(2 + 3i)(4 - i)$.
 >> $8 - 2i + 12i - 3i^2$ || Multiply each term by each term.
+>> [[area 4 −i | 2 3i | 8 −2i ; 12i −3i²]]
 >> $8 + 10i - 3(-1)$ || Combine $-2i + 12i$, and replace $i^2$ with $-1$.
 >> $11 + 10i$ || Combine the real parts: $8 + 3$.
 = $11 + 10i$
@@ -1169,12 +1211,14 @@ Solve $x^2 - 4x + 13 = 0$.
 >> $x = \dfrac{4 \pm \sqrt{-36}}{2}$ || The discriminant is $16 - 52 = -36$.
 >> $x = \dfrac{4 \pm 6i}{2}$ || $\sqrt{-36} = 6i$.
 >> $x = 2 \pm 3i$ || Divide both terms by $2$.
+>> [[plot -4 8 -4 24 | grid | fn x^2-4x+13 | pt 2,9 s (2, 9)]] || The lowest point is above the $x$-axis, so no real number is a solution.
 = $x = 2 \pm 3i$
 @@ex By square roots
 Solve $(x + 5)^2 = -8$.
 >> $x + 5 = \pm\sqrt{-8}$ || Take both square roots.
 >> $x + 5 = \pm 2\sqrt{2}\,i$ || $\sqrt{-8} = \sqrt{4 \times 2} \cdot \sqrt{-1} = 2\sqrt{2}\,i$.
 >> $x = -5 \pm 2\sqrt{2}\,i$ || Subtract $5$ from both sides.
+>> [[plot -11 2 -4 24 | grid | fn (x+5)^2+8 | pt -5,8 s (−5, 8)]] || $y = (x + 5)^2 + 8$ stays above the $x$-axis, so no real number is a solution.
 = $x = -5 \pm 2\sqrt{2}\,i$
 @@trap Watch out: keep i outside the root
 Write $2\sqrt{2}\,i$ or $2i\sqrt{2}$. Writing $\sqrt{2i}$ means something else.
@@ -1280,6 +1324,7 @@ Solve $\sqrt[3]{2x - 1} = -3$.
 >> $2x - 1 = (-3)^3 = -27$ || Cube both sides. A cube root can be negative.
 >> $2x = -26$ || Add $1$ to both sides.
 >> $x = -13$ || Divide both sides by $2$.
+>> [[plot -20 10 -5 5 | grid | root 1.26,0.5,0,3 | dash 0,-3 | pt -13,-3 nw (−13, −3)]] || A cube root graph goes below zero, so it can reach $-3$.
 = $x = -13$
 @@ex Isolate first
 Solve $\sqrt{3x + 1} - 4 = 0$.
@@ -1287,9 +1332,14 @@ Solve $\sqrt{3x + 1} - 4 = 0$.
 >> $3x + 1 = 16$ || Square both sides.
 >> $3x = 15$, so $x = 5$ || Subtract $1$, then divide by $3$.
 >> $\sqrt{3(5) + 1} - 4 = 4 - 4 = 0$ || Check in the original equation.
+>> [[plot -2 9 -2 7 | grid | root 1.7320508,-0.3333333,0 | dash 0,4 | pt 5,4 nw (5, 4)]] || $y = \sqrt{3x + 1}$ reaches $4$ at $x = 5$.
 = $x = 5$
 @@trap Watch out: a square root is never negative
 $\sqrt{x} = -5$ has no real solution. You can see this before squaring.
+
+[[plot -2 10 -7 5 | grid | root 1,0,0 | dash 0,-5]]
+
+The graph of $y = \sqrt{x}$ never goes below the $x$-axis, so it never meets the line $y = -5$.
 @@mcq First step
 What is the first step for $\sqrt{x - 3} + 2 = 7$?
 * Subtract $2$ from both sides :: The root should be alone before you square.
@@ -1376,6 +1426,10 @@ Use the rules for powers, including zero and negative exponents.
 | $a^{-n} = \dfrac{1}{a^n}$ ¦ $5^{-2} = \dfrac{1}{25}$
 
 Zero and negative exponents follow from the pattern: each time the exponent drops by 1, you divide by the base once more.
+
+[[bars 8 4 2 1 0.5 0.25 0.125 | 2³ 2² 2¹ 2⁰ 2⁻¹ 2⁻² 2⁻³ | yl value | vals]]
+
+Each step to the right divides by $2$. The values get close to zero but stay positive.
 @@ex A power of a product
 Simplify $(3x^2y)^3$.
 >> $3^3 (x^2)^3 y^3$ || Raise every factor to the power.
@@ -1469,6 +1523,7 @@ Evaluate $27^{2/3}$.
 >> $(\sqrt[3]{27})^2$ || Denominator $3$ means cube root. Numerator $2$ means square.
 >> $3^2$ || $\sqrt[3]{27} = 3$, because $3^3 = 27$.
 >> $9$ || Square the root.
+>> [[solid box 3 3 3 | w 3 | h 3 | d 3 | cap volume 27]] || A cube with volume $27$ has edges of length $27^{1/3} = 3$. Each face has area $27^{2/3} = 9$.
 = $9$
 @@ex A negative rational exponent
 Evaluate $16^{-3/4}$.
@@ -1574,6 +1629,7 @@ Solve $2^{x + 1} = 32$.
 >> $2^{x + 1} = 2^5$ || Write $32$ as a power of $2$.
 >> $x + 1 = 5$ || The bases match, so the exponents match.
 >> $x = 4$ || Subtract $1$ from both sides.
+>> [[plot -3 6 -5 42 | grid | fn 2^(x+1) | dash 0,32 | pt 4,32 nw (4, 32)]] || $y = 2^{x + 1}$ reaches $32$ at $x = 4$.
 = $x = 4$
 @@ex Change both sides
 Solve $9^{x} = 27^{x - 1}$.
@@ -1588,6 +1644,7 @@ Solve $4^x = \dfrac{1}{8}$.
 >> $2^{2x} = 2^{-3}$ || Multiply the exponents on the left. A reciprocal is a negative exponent.
 >> $2x = -3$ || The bases match, so the exponents match.
 >> $x = -\tfrac{3}{2}$ || Divide both sides by $2$.
+>> [[plot -4 2 -0.2 1.6 | grid | fn 4^x | dash 0,0.125 | pt -1.5,0.125 nw (−3/2, 1/8)]] || $y = 4^x$ has the value $\tfrac{1}{8}$ at $x = -\tfrac{3}{2}$.
 = $x = -\tfrac{3}{2}$
 @@trap Watch out: the whole exponent
 In $8^{x-2} = 2^{3(x-2)}$ the $3$ multiplies all of $x - 2$. Keep the bracket.

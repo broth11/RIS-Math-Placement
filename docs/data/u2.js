@@ -391,6 +391,10 @@ window.UNITS.u2={
        "r": "Multiply by the last term."
       },
       {
+       "f": "[[area 2x² −x 4 | −3x² | −6x⁴ 3x³ −12x²]]",
+       "c": "Each box is the monomial times one term."
+      },
+      {
        "w": "$-6x^4 + 3x^3 - 12x^2$",
        "r": "Write the sum of the three products."
       }
@@ -407,6 +411,10 @@ window.UNITS.u2={
        "r": "First, outer, inner, last: four products."
       },
       {
+       "f": "[[area x −5 | 2x 3 | 2x² −10x ; 3x −15]]",
+       "c": "The four boxes are the four products."
+      },
+      {
        "w": "$2x^2 - 7x - 15$",
        "r": "Combine the two middle terms."
       }
@@ -416,7 +424,7 @@ window.UNITS.u2={
     {
      "k": "text",
      "h": "Special products",
-     "t": "Three products come up so often that their patterns are worth knowing.\n\n$$(a+b)^2 = a^2 + 2ab + b^2$$\n\n$$(a-b)^2 = a^2 - 2ab + b^2$$\n\n$$(a+b)(a-b) = a^2 - b^2$$\n\nIn the third pattern the two middle terms are opposites, so they cancel."
+     "t": "Three products come up so often that their patterns are worth knowing.\n\n$$(a+b)^2 = a^2 + 2ab + b^2$$\n\n$$(a-b)^2 = a^2 - 2ab + b^2$$\n\n$$(a+b)(a-b) = a^2 - b^2$$\n\n[[area a b | a b | a² ab ; ab b²]]\n\nThis square has side $a + b$. Its four parts are $a^2$, $ab$, $ab$ and $b^2$, which is the first pattern.\n\nIn the third pattern the two middle terms are opposites, so they cancel."
     },
     {
      "k": "ex",
@@ -441,7 +449,7 @@ window.UNITS.u2={
     {
      "k": "trap",
      "h": "Watch out: the middle term",
-     "t": "$(x + 3)^2$ is **not** $x^2 + 9$. It means $(x+3)(x+3)$, which is $x^2 + 6x + 9$. Test $x = 1$: the true value is $16$, not $10$."
+     "t": "$(x + 3)^2$ is **not** $x^2 + 9$. It means $(x+3)(x+3)$, which is $x^2 + 6x + 9$. Test $x = 1$: the true value is $16$, not $10$.\n\n[[area x 3 | x 3 | x² 3x ; 3x 9]]\n\nThe two boxes of $3x$ are the part that $x^2 + 9$ leaves out."
     }
    ],
    "graphs": {},
@@ -834,6 +842,10 @@ window.UNITS.u2={
       {
        "w": "$x = 0$, $x = \\tfrac{7}{2}$, $x = -4$",
        "r": "Solve each one."
+      },
+      {
+       "f": "[[plot -6 6 -40 40 | grid | fn x(2x-7)(x+4) | pt -4,0 nw −4 | pt 0,0 ne 0 | pt 3.5,0 se 7/2]]",
+       "c": "The graph of $y = x(2x - 7)(x + 4)$ meets the $x$-axis at the three solutions."
       }
      ],
      "ans": "$x = 0,\\ \\tfrac{7}{2},\\ -4$"
@@ -870,7 +882,7 @@ window.UNITS.u2={
     {
      "k": "trap",
      "h": "Watch out: do not divide by the variable",
-     "t": "Dividing $x^2 = 4x$ by $x$ gives $x = 4$ and loses the solution $x = 0$. Move everything to one side and factor instead: $x(x - 4) = 0$."
+     "t": "Dividing $x^2 = 4x$ by $x$ gives $x = 4$ and loses the solution $x = 0$. Move everything to one side and factor instead: $x(x - 4) = 0$.\n\n[[plot -2 6 -4 22 | grid | 1,0,0 | dash 4,0 | pt 0,0 se (0, 0) | pt 4,16 nw (4, 16)]]\n\nThe graphs of $y = x^2$ and $y = 4x$ (dashed) meet twice, so there are two solutions."
     }
    ],
    "graphs": {
@@ -1287,6 +1299,10 @@ window.UNITS.u2={
       {
        "w": "$-4$ and $-5$",
        "r": "$(-4)(-5) = 20$ and $-4 + (-5) = -9$."
+      },
+      {
+       "f": "[[area x −5 | x −4 | x² −5x ; −4x 20]]",
+       "c": "The two boxes with $x$ add to $-9x$."
       }
      ],
      "ans": "$(x - 4)(x - 5)$"
@@ -1307,6 +1323,10 @@ window.UNITS.u2={
       {
        "w": "$x = -7$ or $x = 4$",
        "r": "Set each factor to zero."
+      },
+      {
+       "f": "[[plot -10 8 -35 20 | grid | fn (x+7)(x-4) | pt -7,0 sw −7 | pt 4,0 se 4]]",
+       "c": "$y = x^2 + 3x - 28$ crosses the $x$-axis at the solutions."
       }
      ],
      "ans": "$x = -7$ or $x = 4$"
@@ -1693,6 +1713,10 @@ window.UNITS.u2={
       {
        "w": "$(x + 2)(x^2 - 5)$",
        "r": "$(x + 2)$ is common to both, so take it out."
+      },
+      {
+       "f": "[[area x 2 | x² −5 | x³ 2x² ; −5x −10]]",
+       "c": "Each row is one of the pairs."
       }
      ],
      "ans": "$(x + 2)(x^2 - 5)$"
@@ -1722,6 +1746,10 @@ window.UNITS.u2={
       {
        "w": "$(2x + 3)(3x - 1)$",
        "r": "Take out the common bracket."
+      },
+      {
+       "f": "[[area 2x 3 | 3x −1 | 6x² 9x ; −2x −3]]",
+       "c": "The four terms fill the boxes. The factors are along the edges."
       }
      ],
      "ans": "$(2x + 3)(3x - 1)$"
@@ -1750,6 +1778,10 @@ window.UNITS.u2={
       {
        "w": "$x = 3$ or $x = -\\tfrac{1}{2}$",
        "r": "Set each factor equal to zero."
+      },
+      {
+       "f": "[[plot -3 5 -8 10 | grid | fn 2x^2-5x-3 | pt -0.5,0 sw −1/2 | pt 3,0 se 3]]",
+       "c": "$y = 2x^2 - 5x - 3$ crosses the $x$-axis at the solutions."
       }
      ],
      "ans": "$x = 3$ or $x = -\\tfrac{1}{2}$"
@@ -2157,7 +2189,7 @@ window.UNITS.u2={
     {
      "k": "text",
      "h": "The patterns",
-     "t": "These are the special products read backwards.\n\n$$a^2 - b^2 = (a+b)(a-b)$$\n\n$$a^2 + 2ab + b^2 = (a+b)^2$$\n\n$$a^2 - 2ab + b^2 = (a-b)^2$$\n\nA **sum** of squares, such as $x^2 + 9$, does not factor with real numbers."
+     "t": "These are the special products read backwards.\n\n$$a^2 - b^2 = (a+b)(a-b)$$\n\n$$a^2 + 2ab + b^2 = (a+b)^2$$\n\n$$a^2 - 2ab + b^2 = (a-b)^2$$\n\n[[geo -1.2 12.5 -0.9 5.9 | poly 0,0 5,0 5,3 3,3 3,5 0,5 | dash 3,5 5,5 5,3 | dash 3,3 3,0 | name 4,4 b² | side 5,0 0,0 a | side 0,0 0,5 a]]\n\nCut a square of side $b$ from the corner of a square of side $a$. The shaded area is $a^2 - b^2$. Turn the piece on the right, put it on top of the other piece, and it makes a rectangle that is $a + b$ by $a - b$.\n\nA **sum** of squares, such as $x^2 + 9$, does not factor with real numbers."
     },
     {
      "k": "ex",
@@ -2191,6 +2223,10 @@ window.UNITS.u2={
       {
        "w": "$(3x - 5)^2$",
        "r": "The middle term is negative, so use $a^2 - 2ab + b^2 = (a - b)^2$."
+      },
+      {
+       "f": "[[area 3x −5 | 3x −5 | 9x² −15x ; −15x 25]]",
+       "c": "The two middle boxes match, so this is a square."
       }
      ],
      "ans": "$(3x - 5)^2$"
@@ -2215,6 +2251,10 @@ window.UNITS.u2={
       {
        "w": "$x = \\tfrac{9}{2}$ or $x = -\\tfrac{9}{2}$",
        "r": "Divide by $2$."
+      },
+      {
+       "f": "[[plot -7 7 -90 40 | grid | fn 4x^2-81 | pt -4.5,0 sw −9/2 | pt 4.5,0 se 9/2]]",
+       "c": "$y = 4x^2 - 81$ crosses the $x$-axis at the solutions."
       }
      ],
      "ans": "$x = \\tfrac{9}{2}$ or $x = -\\tfrac{9}{2}$"
@@ -2615,6 +2655,10 @@ window.UNITS.u2={
       {
        "w": "$(x-1)(x+1)(x-2)(x+2)$",
        "r": "Each bracket is a difference of squares."
+      },
+      {
+       "f": "[[plot -3 3 -4 8 | grid | fn x^4-5x^2+4 | pt -2,0 sw −2 | pt -1,0 ne −1 | pt 1,0 nw 1 | pt 2,0 se 2]]",
+       "c": "The four factors match the four places where $y = x^4 - 5x^2 + 4$ meets the $x$-axis."
       }
      ],
      "ans": "$(x-1)(x+1)(x-2)(x+2)$"
@@ -3086,6 +3130,10 @@ window.UNITS.u2={
       {
        "w": "$x = 6$ or $x = -6$",
        "r": "Set each factor equal to zero. Both are allowed."
+      },
+      {
+       "f": "[[plot -10 10 -5 5 | grid | line 0.25,0 | fn 9/x ; 0.5 10 | fn 9/x ; -10 -0.5 | pt 6,1.5 n (6, 3/2) | pt -6,-1.5 s (−6, −3/2)]]",
+       "c": "$y = \\dfrac{x}{4}$ and $y = \\dfrac{9}{x}$ are equal at $x = 6$ and $x = -6$."
       }
      ],
      "ans": "$x = 6$ or $x = -6$"
@@ -3114,6 +3162,10 @@ window.UNITS.u2={
       {
        "w": "$x = -6$ or $x = 4$",
        "r": "Set each factor equal to zero. Both are allowed."
+      },
+      {
+       "f": "[[plot -10 10 -5 5 | grid | line 0.33333,0.66667 | fn 8/x ; 0.5 10 | fn 8/x ; -10 -0.5 | pt 4,2 n (4, 2) | dots -6,-1.3333 | tag -6.6,-2.2 s (−6, −4/3)]]",
+       "c": "The two sides are equal at $x = -6$ and $x = 4$."
       }
      ],
      "ans": "$x = -6$ or $x = 4$"
@@ -3485,6 +3537,10 @@ window.UNITS.u2={
       {
        "w": "$x = 2$ or $x = -4$",
        "r": "Subtract $1$: $\\; 3 - 1$ and $-3 - 1$."
+      },
+      {
+       "f": "[[plot -6 4 -20 15 | grid | fn 2(x+1)^2-18 | pt -4,0 sw −4 | pt 2,0 se 2]]",
+       "c": "The solutions are the same distance, $3$, on each side of $x = -1$."
       }
      ],
      "ans": "$x = 2$ or $x = -4$"
@@ -3492,7 +3548,7 @@ window.UNITS.u2={
     {
      "k": "text",
      "h": "Completing the square",
-     "t": "To turn $x^2 + bx$ into a square, add $\\left(\\dfrac{b}{2}\\right)^2$:\n\n$$x^2 + bx + \\left(\\tfrac{b}{2}\\right)^2 = \\left(x + \\tfrac{b}{2}\\right)^2$$\n\nWhatever you add to one side you must add to the other.\n\n[[desmos square]]"
+     "t": "To turn $x^2 + bx$ into a square, add $\\left(\\dfrac{b}{2}\\right)^2$:\n\n$$x^2 + bx + \\left(\\tfrac{b}{2}\\right)^2 = \\left(x + \\tfrac{b}{2}\\right)^2$$\n\nWhatever you add to one side you must add to the other.\n\n[[area x 3 | x 3 | x² 3x ; 3x ~]]\n\nThis shows $x^2 + 6x$. The empty corner is $3$ by $3$, so adding $9$ completes the square: $x^2 + 6x + 9 = (x + 3)^2$.\n\n[[desmos square]]"
     },
     {
      "k": "ex",
@@ -3518,6 +3574,10 @@ window.UNITS.u2={
       {
        "w": "$x = -3 \\pm \\sqrt{11}$",
        "r": "Subtract $3$ from both sides."
+      },
+      {
+       "f": "[[plot -9 3 -14 10 | grid | fn x^2+6x-2 | pt -6.317,0 sw −6.32 | pt 0.317,0 se 0.32]]",
+       "c": "$-3 + \\sqrt{11} \\approx 0.32$ and $-3 - \\sqrt{11} \\approx -6.32$."
       }
      ],
      "ans": "$x = -3 \\pm \\sqrt{11}$"
@@ -3943,7 +4003,7 @@ window.UNITS.u2={
     {
      "k": "text",
      "h": "The formula",
-     "t": "Completing the square on $ax^2 + bx + c = 0$ gives\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\nThe equation must be in the form $ax^2 + bx + c = 0$ before you read $a$, $b$ and $c$.\n\nThe part under the root, $b^2 - 4ac$, is the **discriminant**.\n\n| Discriminant ¦ Real solutions ¦ The graph\n| Positive ¦ Two ¦ Crosses the $x$-axis twice\n| Zero ¦ One ¦ Touches the $x$-axis once\n| Negative ¦ None ¦ Does not reach the $x$-axis\n\n[[desmos disc]]"
+     "t": "Completing the square on $ax^2 + bx + c = 0$ gives\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\nThe equation must be in the form $ax^2 + bx + c = 0$ before you read $a$, $b$ and $c$.\n\nThe part under the root, $b^2 - 4ac$, is the **discriminant**.\n\n| Discriminant ¦ Real solutions ¦ The graph\n| Positive ¦ Two ¦ Crosses the $x$-axis twice\n| Zero ¦ One ¦ Touches the $x$-axis once\n| Negative ¦ None ¦ Does not reach the $x$-axis\n\n[[plot -7 7 -4 8 | noxt | noyt | fn (x+4)^2-2 | fn x^2 | fn (x-4)^2+2 | tag -4,-2.2 s positive | tag 0,-0.2 s zero | tag 4,1.6 s negative]]\n\nThe label under each curve is the sign of its discriminant.\n\n[[desmos disc]]"
     },
     {
      "k": "ex",
@@ -3965,6 +4025,10 @@ window.UNITS.u2={
       {
        "w": "$x = \\dfrac{3 \\pm \\sqrt{41}}{4}$",
        "r": "$41$ has no square factor, so stop here."
+      },
+      {
+       "f": "[[plot -4 5 -8 12 | grid | fn 2x^2-3x-4 | pt -0.851,0 sw −0.85 | pt 2.351,0 se 2.35]]",
+       "c": "As decimals, the solutions are about $2.35$ and $-0.85$."
       }
      ],
      "ans": "$x = \\dfrac{3 \\pm \\sqrt{41}}{4}$"
@@ -3989,6 +4053,10 @@ window.UNITS.u2={
       {
        "w": "$x = \\dfrac{-4 \\pm 2\\sqrt{7}}{2} = -2 \\pm \\sqrt{7}$",
        "r": "Divide **both** terms by $2$."
+      },
+      {
+       "f": "[[plot -7 3 -10 10 | grid | fn x^2+4x-3 | pt -4.646,0 sw −4.65 | pt 0.646,0 se 0.65]]",
+       "c": "As decimals, the solutions are about $0.65$ and $-4.65$."
       }
      ],
      "ans": "$x = -2 \\pm \\sqrt{7}$"
@@ -4460,6 +4528,10 @@ window.UNITS.u2={
        "r": "Multiply each term by each term."
       },
       {
+       "f": "[[area 4 −i | 2 3i | 8 −2i ; 12i −3i²]]",
+       "c": ""
+      },
+      {
        "w": "$8 + 10i - 3(-1)$",
        "r": "Combine $-2i + 12i$, and replace $i^2$ with $-1$."
       },
@@ -4830,6 +4902,10 @@ window.UNITS.u2={
       {
        "w": "$x = 2 \\pm 3i$",
        "r": "Divide both terms by $2$."
+      },
+      {
+       "f": "[[plot -4 8 -4 24 | grid | fn x^2-4x+13 | pt 2,9 s (2, 9)]]",
+       "c": "The lowest point is above the $x$-axis, so no real number is a solution."
       }
      ],
      "ans": "$x = 2 \\pm 3i$"
@@ -4850,6 +4926,10 @@ window.UNITS.u2={
       {
        "w": "$x = -5 \\pm 2\\sqrt{2}\\,i$",
        "r": "Subtract $5$ from both sides."
+      },
+      {
+       "f": "[[plot -11 2 -4 24 | grid | fn (x+5)^2+8 | pt -5,8 s (−5, 8)]]",
+       "c": "$y = (x + 5)^2 + 8$ stays above the $x$-axis, so no real number is a solution."
       }
      ],
      "ans": "$x = -5 \\pm 2\\sqrt{2}\\,i$"
@@ -5279,6 +5359,10 @@ window.UNITS.u2={
       {
        "w": "$x = -13$",
        "r": "Divide both sides by $2$."
+      },
+      {
+       "f": "[[plot -20 10 -5 5 | grid | root 1.26,0.5,0,3 | dash 0,-3 | pt -13,-3 nw (−13, −3)]]",
+       "c": "A cube root graph goes below zero, so it can reach $-3$."
       }
      ],
      "ans": "$x = -13$"
@@ -5303,6 +5387,10 @@ window.UNITS.u2={
       {
        "w": "$\\sqrt{3(5) + 1} - 4 = 4 - 4 = 0$",
        "r": "Check in the original equation."
+      },
+      {
+       "f": "[[plot -2 9 -2 7 | grid | root 1.7320508,-0.3333333,0 | dash 0,4 | pt 5,4 nw (5, 4)]]",
+       "c": "$y = \\sqrt{3x + 1}$ reaches $4$ at $x = 5$."
       }
      ],
      "ans": "$x = 5$"
@@ -5310,7 +5398,7 @@ window.UNITS.u2={
     {
      "k": "trap",
      "h": "Watch out: a square root is never negative",
-     "t": "$\\sqrt{x} = -5$ has no real solution. You can see this before squaring."
+     "t": "$\\sqrt{x} = -5$ has no real solution. You can see this before squaring.\n\n[[plot -2 10 -7 5 | grid | root 1,0,0 | dash 0,-5]]\n\nThe graph of $y = \\sqrt{x}$ never goes below the $x$-axis, so it never meets the line $y = -5$."
     }
    ],
    "graphs": {
@@ -5714,7 +5802,7 @@ window.UNITS.u2={
     {
      "k": "text",
      "h": "The rules",
-     "t": "| Rule ¦ Example\n| $a^m \\cdot a^n = a^{m+n}$ ¦ $x^3 \\cdot x^4 = x^7$\n| $\\dfrac{a^m}{a^n} = a^{m-n}$ ¦ $\\dfrac{x^7}{x^2} = x^5$\n| $(a^m)^n = a^{mn}$ ¦ $(x^3)^4 = x^{12}$\n| $(ab)^n = a^n b^n$ ¦ $(2x)^3 = 8x^3$\n| $a^0 = 1$ ¦ $7^0 = 1$, for $a \\ne 0$\n| $a^{-n} = \\dfrac{1}{a^n}$ ¦ $5^{-2} = \\dfrac{1}{25}$\n\nZero and negative exponents follow from the pattern: each time the exponent drops by 1, you divide by the base once more."
+     "t": "| Rule ¦ Example\n| $a^m \\cdot a^n = a^{m+n}$ ¦ $x^3 \\cdot x^4 = x^7$\n| $\\dfrac{a^m}{a^n} = a^{m-n}$ ¦ $\\dfrac{x^7}{x^2} = x^5$\n| $(a^m)^n = a^{mn}$ ¦ $(x^3)^4 = x^{12}$\n| $(ab)^n = a^n b^n$ ¦ $(2x)^3 = 8x^3$\n| $a^0 = 1$ ¦ $7^0 = 1$, for $a \\ne 0$\n| $a^{-n} = \\dfrac{1}{a^n}$ ¦ $5^{-2} = \\dfrac{1}{25}$\n\nZero and negative exponents follow from the pattern: each time the exponent drops by 1, you divide by the base once more.\n\n[[bars 8 4 2 1 0.5 0.25 0.125 | 2³ 2² 2¹ 2⁰ 2⁻¹ 2⁻² 2⁻³ | yl value | vals]]\n\nEach step to the right divides by $2$. The values get close to zero but stay positive."
     },
     {
      "k": "ex",
@@ -6116,6 +6204,10 @@ window.UNITS.u2={
       {
        "w": "$9$",
        "r": "Square the root."
+      },
+      {
+       "f": "[[solid box 3 3 3 | w 3 | h 3 | d 3 | cap volume 27]]",
+       "c": "A cube with volume $27$ has edges of length $27^{1/3} = 3$. Each face has area $27^{2/3} = 9$."
       }
      ],
      "ans": "$9$"
@@ -6539,6 +6631,10 @@ window.UNITS.u2={
       {
        "w": "$x = 4$",
        "r": "Subtract $1$ from both sides."
+      },
+      {
+       "f": "[[plot -3 6 -5 42 | grid | fn 2^(x+1) | dash 0,32 | pt 4,32 nw (4, 32)]]",
+       "c": "$y = 2^{x + 1}$ reaches $32$ at $x = 4$."
       }
      ],
      "ans": "$x = 4$"
@@ -6587,6 +6683,10 @@ window.UNITS.u2={
       {
        "w": "$x = -\\tfrac{3}{2}$",
        "r": "Divide both sides by $2$."
+      },
+      {
+       "f": "[[plot -4 2 -0.2 1.6 | grid | fn 4^x | dash 0,0.125 | pt -1.5,0.125 nw (−3/2, 1/8)]]",
+       "c": "$y = 4^x$ has the value $\\tfrac{1}{8}$ at $x = -\\tfrac{3}{2}$."
       }
      ],
      "ans": "$x = -\\tfrac{3}{2}$"
