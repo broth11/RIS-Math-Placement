@@ -1,199 +1,185 @@
-@@mcq 1 | Volume
-A cylinder has diameter $16$ cm and height $7$ cm. Its volume is
+@@mcq 1 | Work backward
+A cylinder is $6$ cm tall and has a volume of $384\pi$ cm³. Its diameter is
 
-[[solid cyl 8 7 | d 16 cm | h 7 cm]]
+[[solid cyl 8 6 | d d | h 6 cm]]
 
-* $448\pi$ cm³ :: The radius is $8$ cm, and $\pi (8)^2 (7) = 448\pi$.
-- $1792\pi$ cm³ :: That uses the diameter in place of the radius.
-- $112\pi$ cm³ :: That is $2\pi r h$, the area of the curved surface.
-- $56\pi$ cm³ :: The radius has to be squared.
->> $r = \dfrac{16}{2} = 8$ || Halve the diameter to get the radius.
->> $V = \pi r^2 h = \pi (8)^2 (7)$ || Substitute into the volume formula.
->> $V = 448\pi$ cm³ || Multiply $64$ by $7$.
-?? (16/2)**2*7==448
-@@mcq 2 | Reasoning
-A cone and a cylinder have the same radius and the same volume. The height of the cone is $21$ cm. The height of the cylinder is
+* $16$ cm :: $r^2 = 64$, so $r = 8$ and $d = 16$.
+- $8$ cm :: That is the radius.
+- $64$ cm :: That is $r^2$. Take the square root, then double.
+- $32$ cm :: Take the square root of $64$ before you double.
+>> $384\pi = \pi r^2 (6)$ || Substitute the volume and height into $V = \pi r^2 h$.
+>> $r^2 = 64$, so $r = 8$ || Divide both sides by $6\pi$, then take the square root.
+>> $d = 2 \times 8 = 16$ cm || Double the radius.
+?? pi*8**2*6==384*pi
+@@mcq 2 | Compare solids
+A cone has a base area of $30$ cm² and a height of $7$ cm. Which solid has the same volume as the cone?
 
-[[solid cone 3 9 | r r | h 21 cm | cyl 3 3 | r r | h ?]]
+[[solid cone 3 7 | h 7 cm | cap base 30 cm²]]
 
-* $7$ cm :: A cylinder holds three times as much, so it only needs one third of the height.
-- $63$ cm :: A cylinder needs to be shorter than the cone, not taller.
-- $21$ cm :: With equal heights the cylinder holds three times as much.
-- $14$ cm :: The factor is one third, not two thirds.
-# Method 1: Set the volumes equal
->> $\pi r^2 h = \dfrac13 \pi r^2 (21)$ || Write the cylinder volume equal to the cone volume.
->> $h = \dfrac13 (21)$ || Divide both sides by $\pi r^2$.
->> $h = 7$ cm || Work out one third of $21$.
-# Method 2: Compare the formulas
->> Cylinder volume $= 3 \times$ (cone with the same base and height) || Recall how the two formulas are related.
->> $h = \dfrac{21}{3} = 7$ cm || Make the cylinder one third as tall to hold the same amount.
-?? R(21,3)==7
-@@mcq 3 | Find the radius
-A sphere has a volume of $7776\pi$ cm³. Its radius is
+* a pyramid with base area $30$ cm² and height $7$ cm :: A cone and a pyramid both hold $\dfrac13 \times$ base area $\times$ height.
+- a cuboid with base area $30$ cm² and height $7$ cm :: A cuboid holds three times as much as the cone.
+- a cylinder with base area $30$ cm² and height $7$ cm :: A cylinder holds three times as much as the cone.
+- a pyramid with base area $30$ cm² and height $21$ cm :: That pyramid holds three times as much as the cone.
+>> Cone: $V = \dfrac13 B h = \dfrac13 (30)(7) = 70$ cm³ || The base of a cone is a circle of area $B$.
+>> [[solid pyr 5.48 7 | h 7 cm | cap base 30 cm²]] || A pyramid also holds one third of base area times height.
+>> Pyramid: $V = \dfrac13 B h = \dfrac13 (30)(7) = 70$ cm³ || The same base area and height give the same volume.
+?? R(1,3)*30*7==70
+@@mcq 3 | Which is greater
+A ball has a diameter of $10$ cm. A cube has edges of $8$ cm. Which has the greater volume?
 
-[[solid sph 8 | r r]]
+[[solid sph 5 | d 10 cm | box 8 8 8 | w 8 cm]]
 
-* $18$ cm :: $\dfrac43 \pi (18)^3 = 7776\pi$.
-- $36$ cm :: That is the diameter.
-- $5832$ cm :: That is $r^3$. Take the cube root.
-- $324$ cm :: That is $r^2$ for this radius. The formula needs a cube root.
->> $7776\pi = \dfrac43 \pi r^3$ || Substitute the volume into the sphere formula.
->> $r^3 = 7776 \times \dfrac34 = 5832$ || Divide both sides by $\pi$, then multiply by $\dfrac34$.
->> $r = \sqrt[3]{5832} = 18$ cm || Take the cube root of both sides.
-?? R(4,3)*18**3==7776
+* The ball, by about $12$ cm³ :: The ball holds $523.6$ cm³ and the cube holds $512$ cm³.
+- The ball, by about $3677$ cm³ :: That uses the diameter as the radius.
+- The cube, by about $198$ cm³ :: $4 \pi r^2$ is the surface area of the ball, not its volume.
+- The cube, by about $381$ cm³ :: The sphere formula uses $\dfrac43$, not $\dfrac13$.
+>> Ball: $V = \dfrac43 \pi (5)^3 \approx 523.6$ cm³ || Halve the diameter, then substitute into the sphere formula.
+>> Cube: $V = 8^3 = 512$ cm³ || Multiply the three edges.
+>> $523.6 - 512 = 11.6$ cm³ || Subtract the smaller volume from the larger. This is about $12$ cm³.
+?? abs((R(4,3)*pi*125-512).evalf()-12)<0.5
 @@mcq 4 | Similar solids
-Two similar solids have heights $3$ m and $15$ m. The smaller solid has a surface area of $14$ m². The surface area of the larger solid is
+Two similar solids have surface areas of $18$ m² and $50$ m². The smaller solid is $6$ m tall. The height of the larger solid is
 
-[[solid box 2 2 3 | h 3 m | cap 14 m² | box 10 10 15 | h 15 m | cap ?]]
+[[solid box 3 3 6 | h 6 m | cap 18 m² | box 5 5 10 | h ? | cap 50 m²]]
 
-* $350$ m² :: Areas are multiplied by $k^2 = 25$.
-- $70$ m² :: That multiplies by $k = 5$, which is for lengths.
-- $1750$ m² :: That multiplies by $k^3 = 125$, which is for volumes.
-- $26$ m² :: Similar solids are scaled by a factor, not by adding $12$.
->> $k = \dfrac{15}{3} = 5$ || Divide the matching heights to get the scale factor.
->> $S = 14 \times 5^2$ || Multiply the surface area by the square of the scale factor.
->> $S = 350$ m² || Work out the product.
-?? 14*(R(15,3))**2==350
-@@frq 1 | On-level | Mugs of soup
-A mug is a cylinder with radius $4.5$ cm and height $10$ cm.
+* $10$ m :: The lengths are in the ratio $3 : 5$.
+- $16\dfrac23$ m :: That uses the ratio of the areas as the ratio of the heights.
+- $38$ m :: Similar solids are scaled by a factor, not by adding $32$.
+- $8.4$ m :: A cube root is for volumes. Areas need a square root.
+>> $k^2 = \dfrac{50}{18} = \dfrac{25}{9}$ || Divide the surface areas to get the square of the scale factor.
+>> $k = \dfrac53$ || Take the square root.
+>> $h = 6 \times \dfrac53 = 10$ m || Multiply the small height by the scale factor.
+?? R(5,3)**2==R(50,18) and 6*R(5,3)==10
+@@frq 1 | On-level | Water in a vase
+A vase is a cylinder with radius $6$ cm and height $20$ cm. It contains $1500$ cm³ of water.
 
-[[solid cyl 4.5 10 | r 4.5 cm | h 10 cm]]
+[[solid cyl 6 20 | r 6 cm | h 20 cm | fill .66]]
 
-(a) [2] Find the volume of the mug. Round your answer to the nearest tenth.
->> $V = \pi r^2 h = \pi (4.5)^2 (10)$ || Substitute into the volume formula. || M1
->> $V = 202.5\pi \approx 636.2$ cm³ || Work out the value. || A1
-= $636.2$ cm³
-?? near((pi*R(9,2)**2*10).evalf(),636.2,0.05)
-(b) [2] A pot holds $3000$ cm³ of soup. How many mugs can be filled completely?
-# Method 1: Divide
->> $\dfrac{3000}{202.5\pi} \approx 4.72$ || Divide the soup by the volume of one mug. || M1
->> $4$ mugs || Round down, because the fifth mug is not full. || A1
-# Method 2: Count up
->> $4 \times 636.2 = 2544.8$ and $5 \times 636.2 = 3181.0$ || Find the soup needed for $4$ and for $5$ mugs. || M1
->> $4$ mugs || Choose the largest number that needs no more than $3000$ cm³. || A1
-!> $4.72$ is close to $5$, but there is not enough soup to fill a fifth mug.
-= $4$ mugs
-?? floor((3000/(202.5*pi)).evalf())==4
-@@frq 2 | On-level | A heap of grain
-A heap of grain is a cone $2.4$ m high. It contains $22$ m³ of grain.
+(a) [2] Find the height of the water. Round your answer to the nearest tenth.
+>> $1500 = \pi (6)^2 h$ || Substitute the volume of water into $V = \pi r^2 h$. || M1
+>> $h = \dfrac{1500}{36\pi} \approx 13.3$ cm || Divide both sides by $36\pi$. || A1
+= $13.3$ cm
+?? near((1500/(36*pi)).evalf(),13.3,0.05)
+(b) [2] Can another $1000$ cm³ of water be poured in without overflowing? Explain.
+# Method 1: Find the space left
+>> $\pi (6)^2 (20) - 1500 \approx 2261.9 - 1500 = 761.9$ cm³ || Subtract the water from the volume of the whole vase. || M1
+>> No || There is room for only $761.9$ cm³, which is less than $1000$ cm³. || R1
+# Method 2: Find the new height
+>> $h = \dfrac{2500}{36\pi} \approx 22.1$ cm || Find the height that all $2500$ cm³ of water would reach. || M1
+>> No || The water would need to be $22.1$ cm high, but the vase is only $20$ cm high. || R1
+= No
+?? (pi*36*20-1500).evalf()<1000
+@@frq 2 | On-level | A funnel on a shelf
+A funnel is a cone with a diameter of $12$ cm. It holds $300$ cm³. It has to stand on a shelf where there is $10$ cm of space above.
 
-[[solid cone 3 2.4 | d d | h 2.4 m]]
+[[solid cone 6 8 | d 12 cm | h h]]
 
-(a) [4] Find the diameter of the base. Round your answer to the nearest tenth.
-# Method 1: Substitute, then solve
->> $22 = \dfrac13 \pi r^2 (2.4)$ || Substitute the volume and height into $V = \dfrac13 \pi r^2 h$. || M1
->> $r^2 = \dfrac{66}{2.4\pi} = \dfrac{27.5}{\pi}$ || Multiply by $3$, then divide by $2.4\pi$. || M1
->> $r = \sqrt{\dfrac{27.5}{\pi}} \approx 2.959$ || Take the positive square root. || A1
->> $d = 2r \approx 5.9$ m || Double the radius. || A1
-# Method 2: Rearrange first
->> $r = \sqrt{\dfrac{3V}{\pi h}}$ || Rearrange $V = \dfrac13 \pi r^2 h$ to make $r$ the subject. || M1
->> $r = \sqrt{\dfrac{3(22)}{\pi (2.4)}}$ || Substitute $V = 22$ and $h = 2.4$. || M1
->> $r \approx 2.959$ || Work out the value. || A1
->> $d = 2r \approx 5.9$ m || Double the radius. || A1
-= $5.9$ m
-?? near((2*sqrt(66/(R(12,5)*pi))).evalf(),5.9,0.05)
-@@frq 3,1 | On-level | A globe in a box
-A globe with diameter $26$ cm just fits inside a box shaped like a cube.
+(a) [4] Is the funnel short enough to fit? Show how you know.
+# Method 1: Find the height of the funnel
+>> $r = 12 \div 2 = 6$ and $300 = \dfrac13 \pi (6)^2 h$ || Halve the diameter and substitute into $V = \dfrac13 \pi r^2 h$. || M1
+>> $h = \dfrac{900}{36\pi}$ || Multiply by $3$, then divide by $36\pi$. || M1
+>> $h \approx 8.0$ cm || Work out the value. || A1
+>> Yes, it fits || Its height is less than $10$ cm. || R1
+# Method 2: Find how much a 10 cm cone holds
+>> $r = 12 \div 2 = 6$ and $V = \dfrac13 \pi (6)^2 (10)$ || Find the volume of a cone of the same width that is $10$ cm high. || M1
+>> $V = 120\pi$ || Work out the product. || M1
+>> $V \approx 377$ cm³ || Write the value as a decimal. || A1
+>> Yes, it fits || A $10$ cm cone would hold more than $300$ cm³, so the funnel is shorter than $10$ cm. || R1
+= Yes, it is about $8.0$ cm high
+?? near((900/(36*pi)).evalf(),8.0,0.05)
+@@frq 3,1 | On-level | Tennis balls
+A tube is a cylinder that just holds three tennis balls, one on top of another. Each ball has a diameter of $6.6$ cm.
 
-[[solid box 26 26 26 | w 26 cm | sph 13 | d 26 cm]]
+[[solid cyl 3.3 19.8 | d 6.6 cm | h h | sph 3.3 | d 6.6 cm]]
 
-(a) [2] Find the volume of the globe. Round your answer to the nearest tenth.
->> $V = \dfrac43 \pi r^3 = \dfrac43 \pi (13)^3$ || Halve the diameter to get $r = 13$, then substitute. || M1
->> $V \approx 9202.8$ cm³ || Work out the value. || A1
-= $9202.8$ cm³
-?? near((R(4,3)*pi*13**3).evalf(),9202.8,0.05)
-(b) [2] Find the volume of the box that is not taken up by the globe. Round your answer to the nearest tenth.
->> $26^3 - 9202.77 = 17576 - 9202.77$ || Subtract the volume of the globe from the volume of the cube. || M1
->> $\approx 8373.2$ cm³ || Work out the difference. || A1
-= $8373.2$ cm³
-?? near((26**3-R(4,3)*pi*13**3).evalf(),8373.2,0.05)
-@@frq 4 | Advanced | Two similar candles
-Two similar cone-shaped candles have volumes $32\pi$ cm³ and $108\pi$ cm³. The smaller candle is $8$ cm high.
+(a) [2] Find the total volume of the three balls. Round your answer to the nearest tenth.
+>> $3 \times \dfrac43 \pi (3.3)^3$ || Halve the diameter to get $r = 3.3$, then multiply the volume of one ball by $3$. || M1
+>> $\approx 451.6$ cm³ || Work out the value. || A1
+= $451.6$ cm³
+?? near((4*pi*3.3**3).evalf(),451.6,0.05)
+(b) [2] What fraction of the tube do the balls fill?
+>> Tube: $\pi (3.3)^2 (19.8) \approx 677.4$ cm³ || The tube is as tall as three balls, so $h = 3 \times 6.6 = 19.8$ cm. Substitute into $V = \pi r^2 h$. || M1
+>> $\dfrac{451.6}{677.4} = \dfrac23$ || Divide the volume of the balls by the volume of the tube. || A1
+= $\dfrac23$
+?? abs((4*pi*3.3**3/(pi*3.3**2*19.8)).evalf()-2/3)<0.0001
+@@frq 4 | Advanced | A model statue
+A model of a statue is $12$ cm tall and has a mass of $400$ g. The statue is similar to the model, is made of the same material and is $60$ cm tall.
 
-[[solid cone 3.5 8 | h 8 cm | cap 32π cm³ | cone 5.2 12 | h ? | cap 108π cm³]]
+[[solid cone 4.5 12 | h 12 cm | cap 400 g | cone 22.5 60 | h 60 cm | cap ?]]
 
-(a) [3] Find the height of the larger candle.
->> $k^3 = \dfrac{108\pi}{32\pi} = \dfrac{27}{8}$ || Divide the volumes to get the cube of the scale factor. || M1
->> $k = \sqrt[3]{\dfrac{27}{8}} = \dfrac32$ || Take the cube root. || M1
->> $h = 8 \times \dfrac32 = 12$ cm || Multiply the small height by the scale factor. || A1
-= $12$ cm
-?? R(3,2)**3==R(108,32) and 8*R(3,2)==12
-(b) [2] Write the ratio of the surface area of the smaller candle to that of the larger candle.
->> $\left(\dfrac23\right)^2$ || Square the ratio of the lengths, smaller to larger. || M1
->> $4 : 9$ || Write the ratio. || A1
-= $4 : 9$
-?? R(2,3)**2==R(4,9)
-@@frq 1,2 | Multistage | Juice cups
-A stall sells juice in two cups, both filled to the top. A cylinder cup with radius $5$ cm and height $12$ cm costs $60$ baht. A cone cup with radius $6$ cm and height $20$ cm costs $72$ baht.
+(a) [3] Find the mass of the statue in kilograms.
+>> $k = \dfrac{60}{12} = 5$ || Divide the matching heights to get the scale factor. || M1
+>> $400 \times 5^3 = 50\,000$ g || Mass grows like volume, so multiply by the cube of the scale factor. || M1
+>> $50$ kg || Divide by $1000$. || A1
+= $50$ kg
+?? 400*5**3==50000
+(b) [2] Painting the model took $8$ mL of paint. How much paint does the statue need?
+>> $8 \times 5^2$ || Paint covers the surface, so multiply by the square of the scale factor. || M1
+>> $200$ mL || Work out the product. || A1
+= $200$ mL
+?? 8*25==200
+@@frq 1,2 | Multistage | Selling juice
+A jug is a cylinder with radius $6$ cm. It contains juice to a height of $15$ cm. A seller pours the juice into cone-shaped cups, each with radius $4$ cm and height $9$ cm.
 
-[[solid cyl 5 12 | r 5 cm | h 12 cm | cap 60 baht | cone 6 20 | tip down | r 6 cm | h 20 cm | cap 72 baht]]
+[[solid cyl 6 15 | r 6 cm | h 15 cm | cap jug | cone 4 9 | tip down | r 4 cm | h 9 cm | cap cup]]
 
-(a) [2] Find the volume of the cylinder cup in terms of $\pi$.
->> $V = \pi r^2 h = \pi (5)^2 (12)$ || Substitute into the cylinder formula. || M1
->> $300\pi$ cm³ || Work out the product. || A1
-= $300\pi$ cm³
-?? 25*12==300
-(b) [2] Find the volume of the cone cup in terms of $\pi$.
->> $V = \dfrac13 \pi r^2 h = \dfrac13 \pi (6)^2 (20)$ || Substitute into the cone formula. || M1
->> $240\pi$ cm³ || Work out the product. || A1
-= $240\pi$ cm³
-?? R(1,3)*36*20==240
-(c) [3] Which cup gives more juice for each baht? Show how you know.
-# Method 1: Volume for each baht
->> $\dfrac{300\pi}{60} = 5\pi \approx 15.7$ cm³ || Divide the volume of the cylinder cup by its price. || M1
->> $\dfrac{240\pi}{72} \approx 10.5$ cm³ || Divide the volume of the cone cup by its price. || M1
->> The cylinder cup || It gives more juice for each baht. || R1
-# Method 2: Price for each cm³
->> $\dfrac{60}{300\pi} \approx 0.064$ baht || Divide the price of the cylinder cup by its volume. || M1
->> $\dfrac{72}{240\pi} \approx 0.095$ baht || Divide the price of the cone cup by its volume. || M1
->> The cylinder cup || Each cubic centimeter of juice costs less in it. || R1
-= The cylinder cup
-?? 300/60>240/72
-@@frq 2,3 | Multistage | Will the cup overflow?
-A paper cup is a cone with radius $4$ cm and height $15$ cm. A scoop of shaved ice is a sphere with radius $4$ cm, and it sits on top of the cup.
+(a) [2] Find the volume of juice in the jug in terms of $\pi$.
+>> $V = \pi (6)^2 (15)$ || Substitute into $V = \pi r^2 h$. || M1
+>> $540\pi$ cm³ || Work out the product. || A1
+= $540\pi$ cm³
+?? 36*15==540
+(b) [2] Find the volume of one cup in terms of $\pi$.
+>> $V = \dfrac13 \pi (4)^2 (9)$ || Substitute into $V = \dfrac13 \pi r^2 h$. || M1
+>> $48\pi$ cm³ || Work out the product. || A1
+= $48\pi$ cm³
+?? R(1,3)*16*9==48
+(c) [3] The juice cost $180$ baht. Each full cup sells for $25$ baht. How much profit can the seller make?
+>> $\dfrac{540\pi}{48\pi} = 11.25$ || Divide the volume of juice by the volume of one cup. || M1
+>> $11$ full cups || Round down, because the twelfth cup is not full. || A1
+>> $11 \times 25 - 180 = 95$ baht || Take the cost of the juice from the money for $11$ cups. || A1
+= $95$ baht
+?? 11*25-180==95 and floor(R(540,48))==11
+@@frq 2,3 | Multistage | Recasting metal
+A solid metal ball with radius $6$ cm is melted down. All of the metal is used to make small solid cones, each with radius $3$ cm and height $4$ cm.
 
-[[solid sph 4 | r 4 cm | cone 4 15 | tip down | r 4 cm | h 15 cm]]
+[[solid sph 6 | r 6 cm | cone 3 4 | r 3 cm | h 4 cm]]
 
-(a) [2] Find the volume of the cup in terms of $\pi$.
->> $V = \dfrac13 \pi (4)^2 (15)$ || Substitute into $V = \dfrac13 \pi r^2 h$. || M1
->> $80\pi$ cm³ || Work out the product. || A1
-= $80\pi$ cm³
-?? R(1,3)*16*15==80
-(b) [2] Find the volume of the scoop in terms of $\pi$.
->> $V = \dfrac43 \pi (4)^3$ || Substitute into $V = \dfrac43 \pi r^3$. || M1
->> $\dfrac{256}{3}\pi$ cm³ || Work out the product. || A1
-= $\dfrac{256}{3}\pi$ cm³
-?? R(4,3)*64==R(256,3)
-(c) [2] All of the ice melts into the empty cup, and takes up the same space as before. Does the cup overflow? If so, by how much, to the nearest tenth?
->> $\dfrac{256}{3}\pi - 80\pi = \dfrac{16}{3}\pi$ || Subtract the volume of the cup from the volume of the scoop. || M1
->> Yes, by $\dfrac{16}{3}\pi \approx 16.8$ cm³ || The scoop takes up more space than the cup has. || R1
-= Yes, by $16.8$ cm³
-?? near((R(16,3)*pi).evalf(),16.8,0.05)
-@@frq 4,1 | Multistage | Two tins of soup
-A small tin of soup is a cylinder with radius $2$ cm and height $6$ cm. A large tin is similar to it and has height $15$ cm.
+(a) [2] Find the volume of the ball in terms of $\pi$.
+>> $V = \dfrac43 \pi (6)^3$ || Substitute into $V = \dfrac43 \pi r^3$. || M1
+>> $288\pi$ cm³ || Work out the product. || A1
+= $288\pi$ cm³
+?? R(4,3)*216==288
+(b) [2] Find the volume of one cone in terms of $\pi$.
+>> $V = \dfrac13 \pi (3)^2 (4)$ || Substitute into $V = \dfrac13 \pi r^2 h$. || M1
+>> $12\pi$ cm³ || Work out the product. || A1
+= $12\pi$ cm³
+?? R(1,3)*9*4==12
+(c) [2] How many cones can be made?
+>> $\dfrac{288\pi}{12\pi}$ || Melting keeps the volume the same, so divide the volume of the ball by the volume of one cone. || M1
+>> $24$ cones || Work out the quotient. || A1
+= $24$
+?? R(288,12)==24
+@@frq 4,1 | Multistage | Two water tanks
+A small water tank is a cylinder with radius $0.5$ m and height $1.2$ m. A large tank is similar to it and holds $8$ times as much water.
 
-[[solid cyl 2 6 | r 2 cm | h 6 cm | cap small | cyl 5 15 | r ? | h 15 cm | cap large]]
+[[solid cyl 0.5 1.2 | r 0.5 m | h 1.2 m | cap small | cyl 1 2.4 | r ? | h ? | cap large]]
 
-(a) [2] Find the radius of the large tin.
->> $k = \dfrac{15}{6} = 2.5$ || Divide the matching heights to get the scale factor. || M1
->> $r = 2 \times 2.5 = 5$ cm || Multiply the small radius by the scale factor. || A1
-= $5$ cm
-?? 2*R(15,6)==5
-(b) [2] Find the volume of the large tin. Round your answer to the nearest tenth.
+(a) [2] Find the height of the large tank.
+>> $k = \sqrt[3]{8} = 2$ || Take the cube root of the ratio of the volumes. || M1
+>> $h = 1.2 \times 2 = 2.4$ m || Multiply the small height by the scale factor. || A1
+= $2.4$ m
+?? 2**3==8 and R(6,5)*2==R(12,5)
+(b) [2] Find the volume of the large tank. Round your answer to the nearest tenth.
 # Method 1: Use the formula
->> $V = \pi (5)^2 (15)$ || Substitute the large radius and height into $V = \pi r^2 h$. || M1
->> $V = 375\pi \approx 1178.1$ cm³ || Work out the value. || A1
-# Method 2: Use the scale factor
->> $V = \pi (2)^2 (6) \times 2.5^3$ || Multiply the small volume by the cube of the scale factor. || M1
->> $V = 375\pi \approx 1178.1$ cm³ || Work out the value. || A1
-= $1178.1$ cm³
-?? near((375*pi).evalf(),1178.1,0.05) and 24*R(5,2)**3==375
-(c) [2] The small tin costs $30$ baht and the large tin costs $480$ baht. Which tin is the better value? Explain.
-# Method 1: Scale the price
->> $30 \times 2.5^3 = 468.75$ baht || Find the price of the large tin if soup cost the same as in the small tin. || M1
->> The small tin || The large tin costs $480$ baht, which is more than $468.75$ baht. || R1
-# Method 2: Volume for each baht
->> $\dfrac{24\pi}{30} \approx 2.51$ and $\dfrac{375\pi}{480} \approx 2.45$ || Divide each volume by its price. || M1
->> The small tin || It gives more soup for each baht. || R1
-= The small tin
-?? 30*R(5,2)**3==R(1875,4) and R(24,30)>R(375,480)
+>> $V = \pi (1)^2 (2.4)$ || The large radius is $2 \times 0.5 = 1$ m. Substitute into $V = \pi r^2 h$. || M1
+>> $V \approx 7.5$ m³ || Work out the value. || A1
+# Method 2: Use the small tank
+>> $V = 8 \times \pi (0.5)^2 (1.2)$ || Multiply the small volume by $8$. || M1
+>> $V \approx 7.5$ m³ || Work out the value. || A1
+= $7.5$ m³
+?? near((pi*12/5).evalf(),7.5,0.05)
+(c) [2] The same hose takes $5$ minutes to fill the small tank. How long does it take to fill the large tank?
+>> $5 \times 8$ || The water flows at the same rate, so the time grows like the volume. || M1
+>> $40$ minutes || Work out the product. || A1
+= $40$ minutes
+?? 5*8==40

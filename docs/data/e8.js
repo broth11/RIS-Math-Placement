@@ -1604,42 +1604,42 @@ window.UNITS.e8={
   {
    "id": "e8-b-s-m1",
    "type": "mcq",
-   "kind": "Volume",
-   "stem": "A cylinder has diameter $16$ cm and height $7$ cm. Its volume is\n\n[[solid cyl 8 7 | d 16 cm | h 7 cm]]",
+   "kind": "Work backward",
+   "stem": "A cylinder is $6$ cm tall and has a volume of $384\\pi$ cm³. Its diameter is\n\n[[solid cyl 8 6 | d d | h 6 cm]]",
    "opts": [
     {
-     "t": "$448\\pi$ cm³",
-     "fb": "The radius is $8$ cm, and $\\pi (8)^2 (7) = 448\\pi$.",
+     "t": "$16$ cm",
+     "fb": "$r^2 = 64$, so $r = 8$ and $d = 16$.",
      "ok": true
     },
     {
-     "t": "$112\\pi$ cm³",
-     "fb": "That is $2\\pi r h$, the area of the curved surface.",
+     "t": "$64$ cm",
+     "fb": "That is $r^2$. Take the square root, then double.",
      "ok": false
     },
     {
-     "t": "$56\\pi$ cm³",
-     "fb": "The radius has to be squared.",
+     "t": "$32$ cm",
+     "fb": "Take the square root of $64$ before you double.",
      "ok": false
     },
     {
-     "t": "$1792\\pi$ cm³",
-     "fb": "That uses the diameter in place of the radius.",
+     "t": "$8$ cm",
+     "fb": "That is the radius.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$r = \\dfrac{16}{2} = 8$",
-     "r": "Halve the diameter to get the radius."
+     "w": "$384\\pi = \\pi r^2 (6)$",
+     "r": "Substitute the volume and height into $V = \\pi r^2 h$."
     },
     {
-     "w": "$V = \\pi r^2 h = \\pi (8)^2 (7)$",
-     "r": "Substitute into the volume formula."
+     "w": "$r^2 = 64$, so $r = 8$",
+     "r": "Divide both sides by $6\\pi$, then take the square root."
     },
     {
-     "w": "$V = 448\\pi$ cm³",
-     "r": "Multiply $64$ by $7$."
+     "w": "$d = 2 \\times 8 = 16$ cm",
+     "r": "Double the radius."
     }
    ],
    "marks": 1,
@@ -1651,56 +1651,42 @@ window.UNITS.e8={
   {
    "id": "e8-b-s-m2",
    "type": "mcq",
-   "kind": "Reasoning",
-   "stem": "A cone and a cylinder have the same radius and the same volume. The height of the cone is $21$ cm. The height of the cylinder is\n\n[[solid cone 3 9 | r r | h 21 cm | cyl 3 3 | r r | h ?]]",
+   "kind": "Compare solids",
+   "stem": "A cone has a base area of $30$ cm² and a height of $7$ cm. Which solid has the same volume as the cone?\n\n[[solid cone 3 7 | h 7 cm | cap base 30 cm²]]",
    "opts": [
     {
-     "t": "$7$ cm",
-     "fb": "A cylinder holds three times as much, so it only needs one third of the height.",
+     "t": "a pyramid with base area $30$ cm² and height $7$ cm",
+     "fb": "A cone and a pyramid both hold $\\dfrac13 \\times$ base area $\\times$ height.",
      "ok": true
     },
     {
-     "t": "$21$ cm",
-     "fb": "With equal heights the cylinder holds three times as much.",
+     "t": "a cylinder with base area $30$ cm² and height $7$ cm",
+     "fb": "A cylinder holds three times as much as the cone.",
      "ok": false
     },
     {
-     "t": "$14$ cm",
-     "fb": "The factor is one third, not two thirds.",
+     "t": "a pyramid with base area $30$ cm² and height $21$ cm",
+     "fb": "That pyramid holds three times as much as the cone.",
      "ok": false
     },
     {
-     "t": "$63$ cm",
-     "fb": "A cylinder needs to be shorter than the cone, not taller.",
+     "t": "a cuboid with base area $30$ cm² and height $7$ cm",
+     "fb": "A cuboid holds three times as much as the cone.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "h": "Method 1: Set the volumes equal"
+     "w": "Cone: $V = \\dfrac13 B h = \\dfrac13 (30)(7) = 70$ cm³",
+     "r": "The base of a cone is a circle of area $B$."
     },
     {
-     "w": "$\\pi r^2 h = \\dfrac13 \\pi r^2 (21)$",
-     "r": "Write the cylinder volume equal to the cone volume."
+     "f": "[[solid pyr 5.48 7 | h 7 cm | cap base 30 cm²]]",
+     "c": "A pyramid also holds one third of base area times height."
     },
     {
-     "w": "$h = \\dfrac13 (21)$",
-     "r": "Divide both sides by $\\pi r^2$."
-    },
-    {
-     "w": "$h = 7$ cm",
-     "r": "Work out one third of $21$."
-    },
-    {
-     "h": "Method 2: Compare the formulas"
-    },
-    {
-     "w": "Cylinder volume $= 3 \\times$ (cone with the same base and height)",
-     "r": "Recall how the two formulas are related."
-    },
-    {
-     "w": "$h = \\dfrac{21}{3} = 7$ cm",
-     "r": "Make the cylinder one third as tall to hold the same amount."
+     "w": "Pyramid: $V = \\dfrac13 B h = \\dfrac13 (30)(7) = 70$ cm³",
+     "r": "The same base area and height give the same volume."
     }
    ],
    "marks": 1,
@@ -1712,42 +1698,42 @@ window.UNITS.e8={
   {
    "id": "e8-b-s-m3",
    "type": "mcq",
-   "kind": "Find the radius",
-   "stem": "A sphere has a volume of $7776\\pi$ cm³. Its radius is\n\n[[solid sph 8 | r r]]",
+   "kind": "Which is greater",
+   "stem": "A ball has a diameter of $10$ cm. A cube has edges of $8$ cm. Which has the greater volume?\n\n[[solid sph 5 | d 10 cm | box 8 8 8 | w 8 cm]]",
    "opts": [
     {
-     "t": "$324$ cm",
-     "fb": "That is $r^2$ for this radius. The formula needs a cube root.",
+     "t": "The cube, by about $381$ cm³",
+     "fb": "The sphere formula uses $\\dfrac43$, not $\\dfrac13$.",
      "ok": false
     },
     {
-     "t": "$18$ cm",
-     "fb": "$\\dfrac43 \\pi (18)^3 = 7776\\pi$.",
+     "t": "The ball, by about $12$ cm³",
+     "fb": "The ball holds $523.6$ cm³ and the cube holds $512$ cm³.",
      "ok": true
     },
     {
-     "t": "$36$ cm",
-     "fb": "That is the diameter.",
+     "t": "The ball, by about $3677$ cm³",
+     "fb": "That uses the diameter as the radius.",
      "ok": false
     },
     {
-     "t": "$5832$ cm",
-     "fb": "That is $r^3$. Take the cube root.",
+     "t": "The cube, by about $198$ cm³",
+     "fb": "$4 \\pi r^2$ is the surface area of the ball, not its volume.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$7776\\pi = \\dfrac43 \\pi r^3$",
-     "r": "Substitute the volume into the sphere formula."
+     "w": "Ball: $V = \\dfrac43 \\pi (5)^3 \\approx 523.6$ cm³",
+     "r": "Halve the diameter, then substitute into the sphere formula."
     },
     {
-     "w": "$r^3 = 7776 \\times \\dfrac34 = 5832$",
-     "r": "Divide both sides by $\\pi$, then multiply by $\\dfrac34$."
+     "w": "Cube: $V = 8^3 = 512$ cm³",
+     "r": "Multiply the three edges."
     },
     {
-     "w": "$r = \\sqrt[3]{5832} = 18$ cm",
-     "r": "Take the cube root of both sides."
+     "w": "$523.6 - 512 = 11.6$ cm³",
+     "r": "Subtract the smaller volume from the larger. This is about $12$ cm³."
     }
    ],
    "marks": 1,
@@ -1760,41 +1746,41 @@ window.UNITS.e8={
    "id": "e8-b-s-m4",
    "type": "mcq",
    "kind": "Similar solids",
-   "stem": "Two similar solids have heights $3$ m and $15$ m. The smaller solid has a surface area of $14$ m². The surface area of the larger solid is\n\n[[solid box 2 2 3 | h 3 m | cap 14 m² | box 10 10 15 | h 15 m | cap ?]]",
+   "stem": "Two similar solids have surface areas of $18$ m² and $50$ m². The smaller solid is $6$ m tall. The height of the larger solid is\n\n[[solid box 3 3 6 | h 6 m | cap 18 m² | box 5 5 10 | h ? | cap 50 m²]]",
    "opts": [
     {
-     "t": "$70$ m²",
-     "fb": "That multiplies by $k = 5$, which is for lengths.",
+     "t": "$16\\dfrac23$ m",
+     "fb": "That uses the ratio of the areas as the ratio of the heights.",
      "ok": false
     },
     {
-     "t": "$350$ m²",
-     "fb": "Areas are multiplied by $k^2 = 25$.",
+     "t": "$10$ m",
+     "fb": "The lengths are in the ratio $3 : 5$.",
      "ok": true
     },
     {
-     "t": "$1750$ m²",
-     "fb": "That multiplies by $k^3 = 125$, which is for volumes.",
+     "t": "$38$ m",
+     "fb": "Similar solids are scaled by a factor, not by adding $32$.",
      "ok": false
     },
     {
-     "t": "$26$ m²",
-     "fb": "Similar solids are scaled by a factor, not by adding $12$.",
+     "t": "$8.4$ m",
+     "fb": "A cube root is for volumes. Areas need a square root.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$k = \\dfrac{15}{3} = 5$",
-     "r": "Divide the matching heights to get the scale factor."
+     "w": "$k^2 = \\dfrac{50}{18} = \\dfrac{25}{9}$",
+     "r": "Divide the surface areas to get the square of the scale factor."
     },
     {
-     "w": "$S = 14 \\times 5^2$",
-     "r": "Multiply the surface area by the square of the scale factor."
+     "w": "$k = \\dfrac53$",
+     "r": "Take the square root."
     },
     {
-     "w": "$S = 350$ m²",
-     "r": "Work out the product."
+     "w": "$h = 6 \\times \\dfrac53 = 10$ m",
+     "r": "Multiply the small height by the scale factor."
     }
    ],
    "marks": 1,
@@ -1807,63 +1793,60 @@ window.UNITS.e8={
    "id": "e8-b-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Mugs of soup",
-   "stem": "A mug is a cylinder with radius $4.5$ cm and height $10$ cm.\n\n[[solid cyl 4.5 10 | r 4.5 cm | h 10 cm]]",
+   "title": "Water in a vase",
+   "stem": "A vase is a cylinder with radius $6$ cm and height $20$ cm. It contains $1500$ cm³ of water.\n\n[[solid cyl 6 20 | r 6 cm | h 20 cm | fill .66]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find the volume of the mug. Round your answer to the nearest tenth.",
+     "text": "Find the height of the water. Round your answer to the nearest tenth.",
      "sol": [
       {
-       "w": "$V = \\pi r^2 h = \\pi (4.5)^2 (10)$",
-       "r": "Substitute into the volume formula.",
+       "w": "$1500 = \\pi (6)^2 h$",
+       "r": "Substitute the volume of water into $V = \\pi r^2 h$.",
        "m": "M1"
       },
       {
-       "w": "$V = 202.5\\pi \\approx 636.2$ cm³",
-       "r": "Work out the value.",
+       "w": "$h = \\dfrac{1500}{36\\pi} \\approx 13.3$ cm",
+       "r": "Divide both sides by $36\\pi$.",
        "m": "A1"
       }
      ],
-     "ans": "$636.2$ cm³"
+     "ans": "$13.3$ cm"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "A pot holds $3000$ cm³ of soup. How many mugs can be filled completely?",
+     "text": "Can another $1000$ cm³ of water be poured in without overflowing? Explain.",
      "sol": [
       {
-       "h": "Method 1: Divide"
+       "h": "Method 1: Find the space left"
       },
       {
-       "w": "$\\dfrac{3000}{202.5\\pi} \\approx 4.72$",
-       "r": "Divide the soup by the volume of one mug.",
+       "w": "$\\pi (6)^2 (20) - 1500 \\approx 2261.9 - 1500 = 761.9$ cm³",
+       "r": "Subtract the water from the volume of the whole vase.",
        "m": "M1"
       },
       {
-       "w": "$4$ mugs",
-       "r": "Round down, because the fifth mug is not full.",
-       "m": "A1"
+       "w": "No",
+       "r": "There is room for only $761.9$ cm³, which is less than $1000$ cm³.",
+       "m": "R1"
       },
       {
-       "h": "Method 2: Count up"
+       "h": "Method 2: Find the new height"
       },
       {
-       "w": "$4 \\times 636.2 = 2544.8$ and $5 \\times 636.2 = 3181.0$",
-       "r": "Find the soup needed for $4$ and for $5$ mugs.",
+       "w": "$h = \\dfrac{2500}{36\\pi} \\approx 22.1$ cm",
+       "r": "Find the height that all $2500$ cm³ of water would reach.",
        "m": "M1"
       },
       {
-       "w": "$4$ mugs",
-       "r": "Choose the largest number that needs no more than $3000$ cm³.",
-       "m": "A1"
-      },
-      {
-       "n": "$4.72$ is close to $5$, but there is not enough soup to fill a fifth mug."
+       "w": "No",
+       "r": "The water would need to be $22.1$ cm high, but the vase is only $20$ cm high.",
+       "m": "R1"
       }
      ],
-     "ans": "$4$ mugs"
+     "ans": "No"
     }
    ],
    "marks": 4,
@@ -1876,62 +1859,62 @@ window.UNITS.e8={
    "id": "e8-b-s-f2",
    "type": "frq",
    "level": "On-level",
-   "title": "A heap of grain",
-   "stem": "A heap of grain is a cone $2.4$ m high. It contains $22$ m³ of grain.\n\n[[solid cone 3 2.4 | d d | h 2.4 m]]",
+   "title": "A funnel on a shelf",
+   "stem": "A funnel is a cone with a diameter of $12$ cm. It holds $300$ cm³. It has to stand on a shelf where there is $10$ cm of space above.\n\n[[solid cone 6 8 | d 12 cm | h h]]",
    "parts": [
     {
      "label": "a",
      "marks": 4,
-     "text": "Find the diameter of the base. Round your answer to the nearest tenth.",
+     "text": "Is the funnel short enough to fit? Show how you know.",
      "sol": [
       {
-       "h": "Method 1: Substitute, then solve"
+       "h": "Method 1: Find the height of the funnel"
       },
       {
-       "w": "$22 = \\dfrac13 \\pi r^2 (2.4)$",
-       "r": "Substitute the volume and height into $V = \\dfrac13 \\pi r^2 h$.",
+       "w": "$r = 12 \\div 2 = 6$ and $300 = \\dfrac13 \\pi (6)^2 h$",
+       "r": "Halve the diameter and substitute into $V = \\dfrac13 \\pi r^2 h$.",
        "m": "M1"
       },
       {
-       "w": "$r^2 = \\dfrac{66}{2.4\\pi} = \\dfrac{27.5}{\\pi}$",
-       "r": "Multiply by $3$, then divide by $2.4\\pi$.",
+       "w": "$h = \\dfrac{900}{36\\pi}$",
+       "r": "Multiply by $3$, then divide by $36\\pi$.",
        "m": "M1"
       },
       {
-       "w": "$r = \\sqrt{\\dfrac{27.5}{\\pi}} \\approx 2.959$",
-       "r": "Take the positive square root.",
-       "m": "A1"
-      },
-      {
-       "w": "$d = 2r \\approx 5.9$ m",
-       "r": "Double the radius.",
-       "m": "A1"
-      },
-      {
-       "h": "Method 2: Rearrange first"
-      },
-      {
-       "w": "$r = \\sqrt{\\dfrac{3V}{\\pi h}}$",
-       "r": "Rearrange $V = \\dfrac13 \\pi r^2 h$ to make $r$ the subject.",
-       "m": "M1"
-      },
-      {
-       "w": "$r = \\sqrt{\\dfrac{3(22)}{\\pi (2.4)}}$",
-       "r": "Substitute $V = 22$ and $h = 2.4$.",
-       "m": "M1"
-      },
-      {
-       "w": "$r \\approx 2.959$",
+       "w": "$h \\approx 8.0$ cm",
        "r": "Work out the value.",
        "m": "A1"
       },
       {
-       "w": "$d = 2r \\approx 5.9$ m",
-       "r": "Double the radius.",
+       "w": "Yes, it fits",
+       "r": "Its height is less than $10$ cm.",
+       "m": "R1"
+      },
+      {
+       "h": "Method 2: Find how much a 10 cm cone holds"
+      },
+      {
+       "w": "$r = 12 \\div 2 = 6$ and $V = \\dfrac13 \\pi (6)^2 (10)$",
+       "r": "Find the volume of a cone of the same width that is $10$ cm high.",
+       "m": "M1"
+      },
+      {
+       "w": "$V = 120\\pi$",
+       "r": "Work out the product.",
+       "m": "M1"
+      },
+      {
+       "w": "$V \\approx 377$ cm³",
+       "r": "Write the value as a decimal.",
        "m": "A1"
+      },
+      {
+       "w": "Yes, it fits",
+       "r": "A $10$ cm cone would hold more than $300$ cm³, so the funnel is shorter than $10$ cm.",
+       "m": "R1"
       }
      ],
-     "ans": "$5.9$ m"
+     "ans": "Yes, it is about $8.0$ cm high"
     }
    ],
    "marks": 4,
@@ -1944,44 +1927,44 @@ window.UNITS.e8={
    "id": "e8-b-s-f3",
    "type": "frq",
    "level": "On-level",
-   "title": "A globe in a box",
-   "stem": "A globe with diameter $26$ cm just fits inside a box shaped like a cube.\n\n[[solid box 26 26 26 | w 26 cm | sph 13 | d 26 cm]]",
+   "title": "Tennis balls",
+   "stem": "A tube is a cylinder that just holds three tennis balls, one on top of another. Each ball has a diameter of $6.6$ cm.\n\n[[solid cyl 3.3 19.8 | d 6.6 cm | h h | sph 3.3 | d 6.6 cm]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find the volume of the globe. Round your answer to the nearest tenth.",
+     "text": "Find the total volume of the three balls. Round your answer to the nearest tenth.",
      "sol": [
       {
-       "w": "$V = \\dfrac43 \\pi r^3 = \\dfrac43 \\pi (13)^3$",
-       "r": "Halve the diameter to get $r = 13$, then substitute.",
+       "w": "$3 \\times \\dfrac43 \\pi (3.3)^3$",
+       "r": "Halve the diameter to get $r = 3.3$, then multiply the volume of one ball by $3$.",
        "m": "M1"
       },
       {
-       "w": "$V \\approx 9202.8$ cm³",
+       "w": "$\\approx 451.6$ cm³",
        "r": "Work out the value.",
        "m": "A1"
       }
      ],
-     "ans": "$9202.8$ cm³"
+     "ans": "$451.6$ cm³"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Find the volume of the box that is not taken up by the globe. Round your answer to the nearest tenth.",
+     "text": "What fraction of the tube do the balls fill?",
      "sol": [
       {
-       "w": "$26^3 - 9202.77 = 17576 - 9202.77$",
-       "r": "Subtract the volume of the globe from the volume of the cube.",
+       "w": "Tube: $\\pi (3.3)^2 (19.8) \\approx 677.4$ cm³",
+       "r": "The tube is as tall as three balls, so $h = 3 \\times 6.6 = 19.8$ cm. Substitute into $V = \\pi r^2 h$.",
        "m": "M1"
       },
       {
-       "w": "$\\approx 8373.2$ cm³",
-       "r": "Work out the difference.",
+       "w": "$\\dfrac{451.6}{677.4} = \\dfrac23$",
+       "r": "Divide the volume of the balls by the volume of the tube.",
        "m": "A1"
       }
      ],
-     "ans": "$8373.2$ cm³"
+     "ans": "$\\dfrac23$"
     }
    ],
    "marks": 4,
@@ -1995,49 +1978,49 @@ window.UNITS.e8={
    "id": "e8-b-s-f4",
    "type": "frq",
    "level": "Advanced",
-   "title": "Two similar candles",
-   "stem": "Two similar cone-shaped candles have volumes $32\\pi$ cm³ and $108\\pi$ cm³. The smaller candle is $8$ cm high.\n\n[[solid cone 3.5 8 | h 8 cm | cap 32π cm³ | cone 5.2 12 | h ? | cap 108π cm³]]",
+   "title": "A model statue",
+   "stem": "A model of a statue is $12$ cm tall and has a mass of $400$ g. The statue is similar to the model, is made of the same material and is $60$ cm tall.\n\n[[solid cone 4.5 12 | h 12 cm | cap 400 g | cone 22.5 60 | h 60 cm | cap ?]]",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Find the height of the larger candle.",
+     "text": "Find the mass of the statue in kilograms.",
      "sol": [
       {
-       "w": "$k^3 = \\dfrac{108\\pi}{32\\pi} = \\dfrac{27}{8}$",
-       "r": "Divide the volumes to get the cube of the scale factor.",
+       "w": "$k = \\dfrac{60}{12} = 5$",
+       "r": "Divide the matching heights to get the scale factor.",
        "m": "M1"
       },
       {
-       "w": "$k = \\sqrt[3]{\\dfrac{27}{8}} = \\dfrac32$",
-       "r": "Take the cube root.",
+       "w": "$400 \\times 5^3 = 50\\,000$ g",
+       "r": "Mass grows like volume, so multiply by the cube of the scale factor.",
        "m": "M1"
       },
       {
-       "w": "$h = 8 \\times \\dfrac32 = 12$ cm",
-       "r": "Multiply the small height by the scale factor.",
+       "w": "$50$ kg",
+       "r": "Divide by $1000$.",
        "m": "A1"
       }
      ],
-     "ans": "$12$ cm"
+     "ans": "$50$ kg"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Write the ratio of the surface area of the smaller candle to that of the larger candle.",
+     "text": "Painting the model took $8$ mL of paint. How much paint does the statue need?",
      "sol": [
       {
-       "w": "$\\left(\\dfrac23\\right)^2$",
-       "r": "Square the ratio of the lengths, smaller to larger.",
+       "w": "$8 \\times 5^2$",
+       "r": "Paint covers the surface, so multiply by the square of the scale factor.",
        "m": "M1"
       },
       {
-       "w": "$4 : 9$",
-       "r": "Write the ratio.",
+       "w": "$200$ mL",
+       "r": "Work out the product.",
        "m": "A1"
       }
      ],
-     "ans": "$4 : 9$"
+     "ans": "$200$ mL"
     }
    ],
    "marks": 5,
@@ -2050,88 +2033,67 @@ window.UNITS.e8={
    "id": "e8-b-s-f5",
    "type": "frq",
    "level": "Multistage",
-   "title": "Juice cups",
-   "stem": "A stall sells juice in two cups, both filled to the top. A cylinder cup with radius $5$ cm and height $12$ cm costs $60$ baht. A cone cup with radius $6$ cm and height $20$ cm costs $72$ baht.\n\n[[solid cyl 5 12 | r 5 cm | h 12 cm | cap 60 baht | cone 6 20 | tip down | r 6 cm | h 20 cm | cap 72 baht]]",
+   "title": "Selling juice",
+   "stem": "A jug is a cylinder with radius $6$ cm. It contains juice to a height of $15$ cm. A seller pours the juice into cone-shaped cups, each with radius $4$ cm and height $9$ cm.\n\n[[solid cyl 6 15 | r 6 cm | h 15 cm | cap jug | cone 4 9 | tip down | r 4 cm | h 9 cm | cap cup]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find the volume of the cylinder cup in terms of $\\pi$.",
+     "text": "Find the volume of juice in the jug in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\pi r^2 h = \\pi (5)^2 (12)$",
-       "r": "Substitute into the cylinder formula.",
+       "w": "$V = \\pi (6)^2 (15)$",
+       "r": "Substitute into $V = \\pi r^2 h$.",
        "m": "M1"
       },
       {
-       "w": "$300\\pi$ cm³",
+       "w": "$540\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
       }
      ],
-     "ans": "$300\\pi$ cm³"
+     "ans": "$540\\pi$ cm³"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Find the volume of the cone cup in terms of $\\pi$.",
+     "text": "Find the volume of one cup in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi r^2 h = \\dfrac13 \\pi (6)^2 (20)$",
-       "r": "Substitute into the cone formula.",
+       "w": "$V = \\dfrac13 \\pi (4)^2 (9)$",
+       "r": "Substitute into $V = \\dfrac13 \\pi r^2 h$.",
        "m": "M1"
       },
       {
-       "w": "$240\\pi$ cm³",
+       "w": "$48\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
       }
      ],
-     "ans": "$240\\pi$ cm³"
+     "ans": "$48\\pi$ cm³"
     },
     {
      "label": "c",
      "marks": 3,
-     "text": "Which cup gives more juice for each baht? Show how you know.",
+     "text": "The juice cost $180$ baht. Each full cup sells for $25$ baht. How much profit can the seller make?",
      "sol": [
       {
-       "h": "Method 1: Volume for each baht"
-      },
-      {
-       "w": "$\\dfrac{300\\pi}{60} = 5\\pi \\approx 15.7$ cm³",
-       "r": "Divide the volume of the cylinder cup by its price.",
+       "w": "$\\dfrac{540\\pi}{48\\pi} = 11.25$",
+       "r": "Divide the volume of juice by the volume of one cup.",
        "m": "M1"
       },
       {
-       "w": "$\\dfrac{240\\pi}{72} \\approx 10.5$ cm³",
-       "r": "Divide the volume of the cone cup by its price.",
-       "m": "M1"
+       "w": "$11$ full cups",
+       "r": "Round down, because the twelfth cup is not full.",
+       "m": "A1"
       },
       {
-       "w": "The cylinder cup",
-       "r": "It gives more juice for each baht.",
-       "m": "R1"
-      },
-      {
-       "h": "Method 2: Price for each cm³"
-      },
-      {
-       "w": "$\\dfrac{60}{300\\pi} \\approx 0.064$ baht",
-       "r": "Divide the price of the cylinder cup by its volume.",
-       "m": "M1"
-      },
-      {
-       "w": "$\\dfrac{72}{240\\pi} \\approx 0.095$ baht",
-       "r": "Divide the price of the cone cup by its volume.",
-       "m": "M1"
-      },
-      {
-       "w": "The cylinder cup",
-       "r": "Each cubic centimeter of juice costs less in it.",
-       "m": "R1"
+       "w": "$11 \\times 25 - 180 = 95$ baht",
+       "r": "Take the cost of the juice from the money for $11$ cups.",
+       "m": "A1"
       }
      ],
-     "ans": "The cylinder cup"
+     "ans": "$95$ baht"
     }
    ],
    "marks": 7,
@@ -2145,62 +2107,62 @@ window.UNITS.e8={
    "id": "e8-b-s-f6",
    "type": "frq",
    "level": "Multistage",
-   "title": "Will the cup overflow?",
-   "stem": "A paper cup is a cone with radius $4$ cm and height $15$ cm. A scoop of shaved ice is a sphere with radius $4$ cm, and it sits on top of the cup.\n\n[[solid sph 4 | r 4 cm | cone 4 15 | tip down | r 4 cm | h 15 cm]]",
+   "title": "Recasting metal",
+   "stem": "A solid metal ball with radius $6$ cm is melted down. All of the metal is used to make small solid cones, each with radius $3$ cm and height $4$ cm.\n\n[[solid sph 6 | r 6 cm | cone 3 4 | r 3 cm | h 4 cm]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find the volume of the cup in terms of $\\pi$.",
+     "text": "Find the volume of the ball in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi (4)^2 (15)$",
-       "r": "Substitute into $V = \\dfrac13 \\pi r^2 h$.",
-       "m": "M1"
-      },
-      {
-       "w": "$80\\pi$ cm³",
-       "r": "Work out the product.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$80\\pi$ cm³"
-    },
-    {
-     "label": "b",
-     "marks": 2,
-     "text": "Find the volume of the scoop in terms of $\\pi$.",
-     "sol": [
-      {
-       "w": "$V = \\dfrac43 \\pi (4)^3$",
+       "w": "$V = \\dfrac43 \\pi (6)^3$",
        "r": "Substitute into $V = \\dfrac43 \\pi r^3$.",
        "m": "M1"
       },
       {
-       "w": "$\\dfrac{256}{3}\\pi$ cm³",
+       "w": "$288\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
       }
      ],
-     "ans": "$\\dfrac{256}{3}\\pi$ cm³"
+     "ans": "$288\\pi$ cm³"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the volume of one cone in terms of $\\pi$.",
+     "sol": [
+      {
+       "w": "$V = \\dfrac13 \\pi (3)^2 (4)$",
+       "r": "Substitute into $V = \\dfrac13 \\pi r^2 h$.",
+       "m": "M1"
+      },
+      {
+       "w": "$12\\pi$ cm³",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$12\\pi$ cm³"
     },
     {
      "label": "c",
      "marks": 2,
-     "text": "All of the ice melts into the empty cup, and takes up the same space as before. Does the cup overflow? If so, by how much, to the nearest tenth?",
+     "text": "How many cones can be made?",
      "sol": [
       {
-       "w": "$\\dfrac{256}{3}\\pi - 80\\pi = \\dfrac{16}{3}\\pi$",
-       "r": "Subtract the volume of the cup from the volume of the scoop.",
+       "w": "$\\dfrac{288\\pi}{12\\pi}$",
+       "r": "Melting keeps the volume the same, so divide the volume of the ball by the volume of one cone.",
        "m": "M1"
       },
       {
-       "w": "Yes, by $\\dfrac{16}{3}\\pi \\approx 16.8$ cm³",
-       "r": "The scoop takes up more space than the cup has.",
-       "m": "R1"
+       "w": "$24$ cones",
+       "r": "Work out the quotient.",
+       "m": "A1"
       }
      ],
-     "ans": "Yes, by $16.8$ cm³"
+     "ans": "$24$"
     }
    ],
    "marks": 6,
@@ -2214,94 +2176,78 @@ window.UNITS.e8={
    "id": "e8-b-s-f7",
    "type": "frq",
    "level": "Multistage",
-   "title": "Two tins of soup",
-   "stem": "A small tin of soup is a cylinder with radius $2$ cm and height $6$ cm. A large tin is similar to it and has height $15$ cm.\n\n[[solid cyl 2 6 | r 2 cm | h 6 cm | cap small | cyl 5 15 | r ? | h 15 cm | cap large]]",
+   "title": "Two water tanks",
+   "stem": "A small water tank is a cylinder with radius $0.5$ m and height $1.2$ m. A large tank is similar to it and holds $8$ times as much water.\n\n[[solid cyl 0.5 1.2 | r 0.5 m | h 1.2 m | cap small | cyl 1 2.4 | r ? | h ? | cap large]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find the radius of the large tin.",
+     "text": "Find the height of the large tank.",
      "sol": [
       {
-       "w": "$k = \\dfrac{15}{6} = 2.5$",
-       "r": "Divide the matching heights to get the scale factor.",
+       "w": "$k = \\sqrt[3]{8} = 2$",
+       "r": "Take the cube root of the ratio of the volumes.",
        "m": "M1"
       },
       {
-       "w": "$r = 2 \\times 2.5 = 5$ cm",
-       "r": "Multiply the small radius by the scale factor.",
+       "w": "$h = 1.2 \\times 2 = 2.4$ m",
+       "r": "Multiply the small height by the scale factor.",
        "m": "A1"
       }
      ],
-     "ans": "$5$ cm"
+     "ans": "$2.4$ m"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Find the volume of the large tin. Round your answer to the nearest tenth.",
+     "text": "Find the volume of the large tank. Round your answer to the nearest tenth.",
      "sol": [
       {
        "h": "Method 1: Use the formula"
       },
       {
-       "w": "$V = \\pi (5)^2 (15)$",
-       "r": "Substitute the large radius and height into $V = \\pi r^2 h$.",
+       "w": "$V = \\pi (1)^2 (2.4)$",
+       "r": "The large radius is $2 \\times 0.5 = 1$ m. Substitute into $V = \\pi r^2 h$.",
        "m": "M1"
       },
       {
-       "w": "$V = 375\\pi \\approx 1178.1$ cm³",
+       "w": "$V \\approx 7.5$ m³",
        "r": "Work out the value.",
        "m": "A1"
       },
       {
-       "h": "Method 2: Use the scale factor"
+       "h": "Method 2: Use the small tank"
       },
       {
-       "w": "$V = \\pi (2)^2 (6) \\times 2.5^3$",
-       "r": "Multiply the small volume by the cube of the scale factor.",
+       "w": "$V = 8 \\times \\pi (0.5)^2 (1.2)$",
+       "r": "Multiply the small volume by $8$.",
        "m": "M1"
       },
       {
-       "w": "$V = 375\\pi \\approx 1178.1$ cm³",
+       "w": "$V \\approx 7.5$ m³",
        "r": "Work out the value.",
        "m": "A1"
       }
      ],
-     "ans": "$1178.1$ cm³"
+     "ans": "$7.5$ m³"
     },
     {
      "label": "c",
      "marks": 2,
-     "text": "The small tin costs $30$ baht and the large tin costs $480$ baht. Which tin is the better value? Explain.",
+     "text": "The same hose takes $5$ minutes to fill the small tank. How long does it take to fill the large tank?",
      "sol": [
       {
-       "h": "Method 1: Scale the price"
-      },
-      {
-       "w": "$30 \\times 2.5^3 = 468.75$ baht",
-       "r": "Find the price of the large tin if soup cost the same as in the small tin.",
+       "w": "$5 \\times 8$",
+       "r": "The water flows at the same rate, so the time grows like the volume.",
        "m": "M1"
       },
       {
-       "w": "The small tin",
-       "r": "The large tin costs $480$ baht, which is more than $468.75$ baht.",
-       "m": "R1"
-      },
-      {
-       "h": "Method 2: Volume for each baht"
-      },
-      {
-       "w": "$\\dfrac{24\\pi}{30} \\approx 2.51$ and $\\dfrac{375\\pi}{480} \\approx 2.45$",
-       "r": "Divide each volume by its price.",
-       "m": "M1"
-      },
-      {
-       "w": "The small tin",
-       "r": "It gives more soup for each baht.",
-       "m": "R1"
+       "w": "$40$ minutes",
+       "r": "Work out the product.",
+       "m": "A1"
       }
      ],
-     "ans": "The small tin"
+     "ans": "$40$ minutes"
     }
    ],
    "marks": 6,
