@@ -17,6 +17,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | Date | Batch | Solutions | Found and fixed |
 |---|---|---|---|
 | 2026-12-24 | Five samples: exponent rule, similar solids, parallel and perpendicular lines, arrangements, independence | 10 | Approved by Ben as the standard |
+| 2026-12-24 | AP Precalculus Unit 2, skills 1 to 3 | 25 | Three math-only checks read the same as one another, so each now says what it checks. No mistakes found in the questions. |
 
 ## Corrections to questions or answers
 

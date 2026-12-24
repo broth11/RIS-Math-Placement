@@ -23,7 +23,8 @@ window.UNITS.t2={
       {
        "t": "One, $3$",
        "fb": "$(-3)^4$ is also $81$.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at the positive root. $(-3)^4$ is also $81$, so $-3$ counts as well."
       },
       {
        "t": "Two, $3$ and $-3$",
@@ -33,22 +34,42 @@ window.UNITS.t2={
       {
        "t": "Four",
        "fb": "Only two of the fourth roots are real.",
-       "ok": false
+       "ok": false,
+       "y": "Matched the number of roots to the index $4$. Only two of the four fourth roots are real numbers."
       },
       {
        "t": "None",
        "fb": "$3^4 = 81$, so there are some.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that a whole number works: $3 \\cdot 3 \\cdot 3 \\cdot 3 = 81$."
       }
      ],
      "sol": [
+      {
+       "p": "A fourth root of $81$ is a number whose fourth power is $81$. The power is even, so test both signs."
+      },
+      {
+       "w": "$3^4 = 81$",
+       "r": "Find a positive number whose fourth power is $81$.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 4$, $a = 81$, $b = 3$"
+        ]
+       ]
+      },
+      {
+       "w": "$(-3)^4 = 81$",
+       "r": "Test the negative of that number too.",
+       "y": "A negative number to an even power is positive, because the minus signs cancel in pairs."
+      },
       {
        "f": "[[plot -4 4 -10 100 | fn x^4 | dash 0,81 | pt -3,81 ne x = −3 | pt 3,81 nw x = 3]]",
        "c": "The graph of y = x⁴ reaches 81 at two values of x."
       },
       {
-       "w": "$3^4 = 81$ and $(-3)^4 = 81$",
-       "r": "An even power removes the sign."
+       "k": "$x^4 = 81$ means $x^2 = 9$, since $x^2$ cannot be negative. Then $x^2 = 9$ has two solutions."
       }
      ],
      "marks": 1
@@ -62,12 +83,14 @@ window.UNITS.t2={
       {
        "t": "$-9$",
        "fb": "$-27 \\div 3$ is not the cube root.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by $3$ instead of taking the cube root. $(-9)^3$ is $-729$."
       },
       {
        "t": "$3$",
        "fb": "$3^3 = 27$, not $-27$.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the sign. $3^3 = 27$, not $-27$."
       },
       {
        "t": "$-3$",
@@ -77,17 +100,36 @@ window.UNITS.t2={
       {
        "t": "Not a real number",
        "fb": "Odd roots of negative numbers are real.",
-       "ok": false
+       "ok": false,
+       "y": "Used the rule for even roots. A negative number does have a real cube root."
       }
      ],
      "sol": [
+      {
+       "p": "The index is odd, so a negative number has a real cube root. Look for a number whose cube is $-27$."
+      },
+      {
+       "w": "$(-3)^3 = (-3)(-3)(-3) = -27$",
+       "r": "Cube the negative of $3$, since $3^3 = 27$.",
+       "y": "Three negative factors leave one minus sign over, so an odd power keeps the sign."
+      },
+      {
+       "w": "$\\sqrt[3]{-27} = -3$",
+       "r": "Read the cube root from that line.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 3$, $a = -27$, $b = -3$"
+        ]
+       ]
+      },
       {
        "f": "[[plot -5 5 -40 40 | fn x^3 | dash 0,-27 | pt -3,-27 se (−3, −27)]]",
        "c": "The graph of y = x³ reaches −27 once, at x = −3."
       },
       {
-       "w": "$(-3)(-3)(-3) = -27$",
-       "r": "The cube root of a negative number is negative."
+       "k": "A positive number cubes to a positive number, so the cube root of $-27$ has to be negative."
       }
      ],
      "marks": 1
@@ -101,17 +143,20 @@ window.UNITS.t2={
       {
        "t": "$\\sqrt[3]{-8}$",
        "fb": "This is $-2$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought a negative number inside is always a problem. The index $3$ is odd: $(-2)^3 = -8$."
       },
       {
        "t": "$-\\sqrt[4]{16}$",
        "fb": "This is $-2$.",
-       "ok": false
+       "ok": false,
+       "y": "The minus sign is outside the root. Find $\\sqrt[4]{16} = 2$, then make it negative."
       },
       {
        "t": "$\\sqrt[5]{-1}$",
        "fb": "This is $-1$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated an odd index like an even one. $(-1)^5 = -1$, so the root is real."
       },
       {
        "t": "$\\sqrt[4]{-16}$",
@@ -121,12 +166,30 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "p": "A root is not real only when the index is even and the number inside is negative. Look for both."
+      },
+      {
+       "w": "$\\sqrt[4]{-16} = x$ would need $x^4 = -16$",
+       "r": "Ask what number could be raised to the power $4$ to give $-16$.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 4$, $a = -16$"
+        ]
+       ]
+      },
+      {
+       "w": "$x^4 \\ge 0$ for every real $x$, so no real number works",
+       "r": "Compare the signs of the two sides.",
+       "y": "In an even power the minus signs pair up, so the result is never negative."
+      },
+      {
        "f": "[[plot -3 3 -20 20 | fn x^4 | dash 0,-16]]",
        "c": "The graph of y = x⁴ is never below the x-axis, so it never reaches −16."
       },
       {
-       "w": "$x^4 \\ge 0$ for every real $x$",
-       "r": "So $x^4 = -16$ has no real solution."
+       "k": "The other three options do have real values: $-2$, $-2$ and $-1$."
       }
      ],
      "marks": 1
@@ -144,9 +207,22 @@ window.UNITS.t2={
        "text": "$\\sqrt[3]{125}$",
        "sol": [
         {
-         "w": "$5$",
-         "r": "$5^3 = 125$.",
-         "m": "A1"
+         "p": "Ask which number, cubed, gives $125$."
+        },
+        {
+         "w": "$5^3 = 125$, so $\\sqrt[3]{125} = 5$",
+         "r": "Test small whole numbers by cubing them.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$n = 3$, $a = 125$, $b = 5$"
+          ]
+         ]
+        },
+        {
+         "k": "$125 = 5 \\times 25 = 5 \\times 5 \\times 5$, so there are exactly three factors of $5$."
         }
        ],
        "ans": "$5$"
@@ -157,9 +233,23 @@ window.UNITS.t2={
        "text": "$\\sqrt[4]{256}$",
        "sol": [
         {
-         "w": "$4$",
-         "r": "$4^4 = 256$, and the radical sign means the positive root.",
-         "m": "A1"
+         "p": "The index is even, so the radical sign asks for the positive number whose fourth power is $256$."
+        },
+        {
+         "w": "$4^4 = 256$, so $\\sqrt[4]{256} = 4$",
+         "r": "Test whole numbers to the fourth power.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$n = 4$, $a = 256$, $b = 4$"
+          ]
+         ],
+         "y": "$(-4)^4$ is also $256$, but the sign $\\sqrt[4]{\\;}$ always means the root that is not negative."
+        },
+        {
+         "k": "Two square roots in a row give a fourth root: $\\sqrt{256} = 16$ and $\\sqrt{16} = 4$."
         }
        ],
        "ans": "$4$"
@@ -170,9 +260,22 @@ window.UNITS.t2={
        "text": "$\\sqrt[5]{-32}$",
        "sol": [
         {
-         "w": "$-2$",
-         "r": "$(-2)^5 = -32$.",
-         "m": "A1"
+         "p": "The index $5$ is odd, so the root of a negative number is negative. Find the fifth root of $32$ first."
+        },
+        {
+         "w": "$2^5 = 32$, so $(-2)^5 = -32$ and $\\sqrt[5]{-32} = -2$",
+         "r": "Find the fifth root of $32$, then attach the minus sign.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$n = 5$, $a = -32$, $b = -2$"
+          ]
+         ]
+        },
+        {
+         "k": "Multiply by $-2$ one step at a time: $-2$, $4$, $-8$, $16$, $-32$."
         }
        ],
        "ans": "$-2$"
@@ -193,18 +296,25 @@ window.UNITS.t2={
        "text": "Between which two consecutive integers does $\\sqrt{90}$ lie? Explain.",
        "sol": [
         {
+         "p": "$90$ is not a perfect square, so trap it between the perfect squares on each side."
+        },
+        {
          "w": "$81 < 90 < 100$",
-         "r": "Find the perfect squares on each side.",
+         "r": "List squares until one passes $90$: $81 = 9^2$ and $100 = 10^2$.",
          "m": "M1"
         },
         {
          "w": "$9 < \\sqrt{90} < 10$",
-         "r": "Square roots keep the order.",
-         "m": "R1"
+         "r": "Take the square root of all three numbers.",
+         "m": "R1",
+         "y": "A larger number has a larger square root, so taking roots keeps the order."
         },
         {
          "f": "[[nl 8 11 0.5 | {9.487}]]",
          "c": "√90 is about 9.49."
+        },
+        {
+         "k": "$9.5^2 = 90.25$, so $\\sqrt{90}$ is just below $9.5$, inside the interval."
         }
        ],
        "ans": "Between $9$ and $10$"
@@ -215,18 +325,25 @@ window.UNITS.t2={
        "text": "Between which two consecutive integers does $\\sqrt[3]{-40}$ lie?",
        "sol": [
         {
+         "p": "A negative number has a negative cube root. Trap $-40$ between two perfect cubes."
+        },
+        {
          "w": "$-64 < -40 < -27$",
-         "r": "Find the perfect cubes on each side.",
+         "r": "Find the cubes on each side: $(-4)^3 = -64$ and $(-3)^3 = -27$.",
          "m": "M1"
         },
         {
          "w": "$-4 < \\sqrt[3]{-40} < -3$",
-         "r": "Cube roots keep the order.",
-         "m": "A1"
+         "r": "Take the cube root of all three numbers.",
+         "m": "A1",
+         "y": "Cube roots keep the order, for negative numbers as well as positive ones."
         },
         {
          "f": "[[nl -5 -2 0.5 | {-3.42}]]",
          "c": "The cube root of −40 is about −3.42."
+        },
+        {
+         "k": "$\\sqrt[3]{40}$ is between $3$ and $4$ because $27 < 40 < 64$. Changing the sign gives the same interval."
         }
        ],
        "ans": "Between $-4$ and $-3$"
@@ -247,14 +364,27 @@ window.UNITS.t2={
        "text": "Simplify $\\sqrt{(x - 5)^2}$ when $x < 5$.",
        "sol": [
         {
-         "w": "$\\sqrt{(x - 5)^2} = |x - 5|$",
-         "r": "A square root is never negative.",
-         "m": "M1"
+         "p": "A square root is never negative, so the answer may not be $x - 5$. Use $x < 5$ to find the sign."
         },
         {
-         "w": "$5 - x$",
-         "r": "$x - 5 < 0$, so change its sign.",
+         "w": "$\\sqrt{(x - 5)^2} = |x - 5|$",
+         "r": "Replace the square root of a square with an absolute value.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square root of a square",
+           "$\\sqrt{a^2} = |a|$",
+           "$a = x - 5$"
+          ]
+         ]
+        },
+        {
+         "w": "$|x - 5| = -(x - 5) = 5 - x$",
+         "r": "Change the sign of $x - 5$, because $x < 5$ makes it negative.",
          "m": "A1"
+        },
+        {
+         "k": "Try $x = 2$: $\\sqrt{(2 - 5)^2} = \\sqrt{9} = 3$, and $5 - 2 = 3$."
         }
        ],
        "ans": "$5 - x$"
@@ -265,18 +395,31 @@ window.UNITS.t2={
        "text": "For which real $k$ does $x^6 = k$ have exactly one real solution?",
        "sol": [
         {
-         "w": "$x = \\pm\\sqrt[6]{k}$ when $k > 0$, and there is no real root when $k < 0$",
-         "r": "An even root.",
-         "m": "M1"
+         "p": "The power is even. Count the solutions when $k$ is positive, negative and zero."
         },
         {
-         "w": "Only $k = 0$",
-         "r": "Then $x = 0$ is the single root.",
+         "w": "$x = \\pm\\sqrt[6]{k}$ when $k > 0$, and there is no real root when $k < 0$",
+         "r": "Count the roots for a positive $k$ and for a negative $k$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solving with even powers",
+           "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+           "$n = 6$"
+          ]
+         ]
+        },
+        {
+         "w": "$k = 0$, where $x = 0$ is the only root",
+         "r": "Find where the two roots $\\pm\\sqrt[6]{k}$ become the same number.",
          "m": "A1"
         },
         {
          "f": "[[plot -2 2 -1 6 | fn x^6 | dash 0,3 | pt 0,0 s]]",
          "c": "A line y = k above 0 meets y = x⁶ twice, and y = 0 touches it once."
+        },
+        {
+         "k": "If $x^6 = 0$, six equal factors multiply to $0$, so $x$ itself must be $0$."
         }
        ],
        "ans": "$k = 0$"
@@ -309,7 +452,8 @@ window.UNITS.t2={
       {
        "t": "$\\sqrt[2]{a^3}$",
        "fb": "This is $a^{3/2}$.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the root and the power. This is $a^{3/2}$."
       },
       {
        "t": "$\\left(\\sqrt[3]{a}\\right)^2$",
@@ -319,18 +463,34 @@ window.UNITS.t2={
       {
        "t": "$\\dfrac{2a}{3}$",
        "fb": "This is multiplication, not a power.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by the exponent. An exponent counts repeated multiplication."
       },
       {
        "t": "$\\left(\\sqrt{a}\\right)^3$",
        "fb": "The numbers are swapped.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the two numbers. The denominator $3$ is the root."
       }
      ],
      "sol": [
       {
-       "w": "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
-       "r": "The denominator $n$ gives the root."
+       "p": "The two numbers in a fraction exponent do different jobs: one is a root and one is a power."
+      },
+      {
+       "w": "$a^{2/3} = \\left(\\sqrt[3]{a}\\right)^2$",
+       "r": "Use the denominator as the root index and the numerator as the power.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$m = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/3}\\right)^3$ should be $a^1$, so $a^{1/3}$ is the cube root. Squaring it gives $a^{2/3}$."
+      },
+      {
+       "k": "Test $a = 8$: the value is $4$, and $4^3 = 64 = 8^2$, which is what $\\left(8^{2/3}\\right)^3$ must be."
       }
      ],
      "marks": 1
@@ -344,7 +504,8 @@ window.UNITS.t2={
       {
        "t": "$-\\dfrac14$",
        "fb": "The reciprocal stays positive.",
-       "ok": false
+       "ok": false,
+       "y": "Used the minus sign twice. The reciprocal of $4$ is positive."
       },
       {
        "t": "$\\dfrac{1}{4}$",
@@ -354,18 +515,48 @@ window.UNITS.t2={
       {
        "t": "$4$",
        "fb": "This ignores the minus sign.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the minus sign, which gives $8^{2/3}$."
       },
       {
        "t": "$-4$",
        "fb": "A negative exponent does not make the value negative.",
-       "ok": false
+       "ok": false,
+       "y": "Made the value negative. A negative exponent means a reciprocal, not a negative number."
       }
      ],
      "sol": [
       {
-       "w": "$8^{-2/3} = \\dfrac{1}{\\left(\\sqrt[3]{8}\\right)^2} = \\dfrac{1}{2^2}$",
-       "r": "Use the reciprocal, then the root, then the power."
+       "p": "The exponent holds three instructions: a minus sign, a root and a power. Take them one at a time."
+      },
+      {
+       "w": "$8^{-2/3} = \\dfrac{1}{8^{2/3}}$",
+       "r": "Move the power to the bottom of a fraction to remove the minus sign.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 8$, $n = 2/3$"
+        ]
+       ]
+      },
+      {
+       "w": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4$",
+       "r": "Take the cube root first, then square.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 8$, $m = 2$, $n = 3$"
+        ]
+       ]
+      },
+      {
+       "w": "$8^{-2/3} = \\dfrac14$",
+       "r": "Put this value back under the $1$."
+      },
+      {
+       "k": "A power and its negative multiply to $1$: $\\tfrac14 \\times 4 = 1$."
       }
      ],
      "marks": 1
@@ -379,7 +570,8 @@ window.UNITS.t2={
       {
        "t": "$x^{10}$",
        "fb": "Do not multiply the numbers.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $5$ and $2$. A root divides the exponent."
       },
       {
        "t": "$x^{2/5}$",
@@ -389,18 +581,33 @@ window.UNITS.t2={
       {
        "t": "$x^{5/2}$",
        "fb": "The root goes in the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Put the root index on top. The index $5$ goes in the denominator."
       },
       {
        "t": "$x^{-3}$",
        "fb": "Do not subtract the numbers.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted $5$ from $2$. Subtracting exponents belongs to dividing powers."
       }
      ],
      "sol": [
       {
-       "w": "$\\sqrt[n]{x^m} = x^{m/n}$",
-       "r": "Root index $5$ goes under."
+       "p": "A root and a power can be written as one fraction exponent. Decide which number goes underneath."
+      },
+      {
+       "w": "$\\sqrt[5]{x^2} = x^{2/5}$",
+       "r": "Write the power on top and the root index underneath.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = x$, $m = 2$, $n = 5$"
+        ]
+       ]
+      },
+      {
+       "k": "Raise the answer to the fifth power: $\\left(x^{2/5}\\right)^5 = x^2$, which is what sits under the root."
       }
      ],
      "marks": 1
@@ -418,14 +625,27 @@ window.UNITS.t2={
        "text": "$64^{1/3}$",
        "sol": [
         {
-         "w": "$\\sqrt[3]{64}$",
-         "r": "The exponent $\\tfrac13$ means cube root.",
-         "m": "M1"
+         "p": "An exponent of $\\tfrac13$ names a root, so nothing is multiplied by $\\tfrac13$."
         },
         {
-         "w": "$4$",
-         "r": "$4^3 = 64$.",
+         "w": "$64^{1/3} = \\sqrt[3]{64}$",
+         "r": "Rewrite the exponent $\\tfrac13$ as a cube root.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = 64$, $m = 1$, $n = 3$"
+          ]
+         ]
+        },
+        {
+         "w": "$\\sqrt[3]{64} = 4$",
+         "r": "Find the number whose cube is $64$.",
          "m": "A1"
+        },
+        {
+         "k": "Multiply back: $4 \\times 4 = 16$ and $16 \\times 4 = 64$."
         }
        ],
        "ans": "$4$"
@@ -436,14 +656,27 @@ window.UNITS.t2={
        "text": "$81^{3/4}$",
        "sol": [
         {
-         "w": "$\\left(\\sqrt[4]{81}\\right)^3 = 3^3$",
-         "r": "Take the root first.",
-         "m": "M1"
+         "p": "Take the root before the power. It keeps the numbers small."
         },
         {
-         "w": "$27$",
-         "r": "Cube $3$.",
+         "w": "$81^{3/4} = \\left(\\sqrt[4]{81}\\right)^3 = 3^3$",
+         "r": "Read the $4$ as a fourth root, using $3^4 = 81$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = 81$, $m = 3$, $n = 4$"
+          ]
+         ]
+        },
+        {
+         "w": "$3^3 = 27$",
+         "r": "Cube the root.",
          "m": "A1"
+        },
+        {
+         "k": "$27^4$ and $81^3$ are both $3^{12}$, so $27 = 81^{3/4}$."
         }
        ],
        "ans": "$27$"
@@ -464,19 +697,39 @@ window.UNITS.t2={
        "text": "Evaluate $(-243)^{2/5}$.",
        "sol": [
         {
-         "w": "$\\left(\\sqrt[5]{-243}\\right)^2$",
-         "r": "Take the fifth root first.",
-         "m": "M1"
+         "p": "The base is negative, so first make sure the root exists. The index $5$ is odd, so it does."
+        },
+        {
+         "w": "$(-243)^{2/5} = \\left(\\sqrt[5]{-243}\\right)^2$",
+         "r": "Take the fifth root before squaring.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = -243$, $m = 2$, $n = 5$"
+          ]
+         ]
         },
         {
          "w": "$(-3)^2$",
-         "r": "An odd root of a negative number is negative.",
-         "m": "A1"
+         "r": "Replace the root with $-3$, since $(-3)^5 = -243$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$n = 5$, $a = -243$, $b = -3$"
+          ]
+         ]
         },
         {
          "w": "$9$",
-         "r": "Square $-3$.",
+         "r": "Square $-3$, which removes the sign.",
          "m": "A1"
+        },
+        {
+         "k": "$243 = 3^5$ and $9 = 3^2$: the same base, with $\\tfrac25$ of the exponent."
         }
        ],
        "ans": "$9$"
@@ -487,19 +740,40 @@ window.UNITS.t2={
        "text": "Evaluate $\\left(\\dfrac{16}{25}\\right)^{-3/2}$.",
        "sol": [
         {
-         "w": "$\\left(\\dfrac{25}{16}\\right)^{3/2}$",
-         "r": "A negative exponent takes the reciprocal.",
-         "m": "M1"
+         "p": "Flip the fraction to clear the minus sign first. Then $25$ and $16$ have easy square roots."
         },
         {
-         "w": "$\\left(\\dfrac{5}{4}\\right)^3$",
-         "r": "Take the square root.",
-         "m": "A1"
+         "w": "$\\left(\\dfrac{16}{25}\\right)^{-3/2} = \\left(\\dfrac{25}{16}\\right)^{3/2}$",
+         "r": "Flip the fraction to make the exponent positive.",
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = \\dfrac{16}{25}$, $n = 3/2$"
+          ]
+         ],
+         "y": "A power of $-1$ swaps top and bottom: $1 \\div \\dfrac{16}{25} = \\dfrac{25}{16}$."
+        },
+        {
+         "w": "$\\left(\\sqrt{\\dfrac{25}{16}}\\right)^3 = \\left(\\dfrac54\\right)^3$",
+         "r": "Take the square root of the top and of the bottom.",
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = \\dfrac{25}{16}$, $m = 3$, $n = 2$"
+          ]
+         ]
         },
         {
          "w": "$\\dfrac{125}{64}$",
-         "r": "Cube.",
+         "r": "Cube the top and the bottom.",
          "m": "A1"
+        },
+        {
+         "k": "The base is less than $1$ and the exponent is negative, so the answer should be greater than $1$. It is."
         }
        ],
        "ans": "$\\dfrac{125}{64}$"
@@ -520,19 +794,39 @@ window.UNITS.t2={
        "text": "Evaluate $9^{3/2} + 8^{2/3} - 81^{-1/4}$.",
        "sol": [
         {
-         "w": "$9^{3/2} = 27$ and $8^{2/3} = 4$",
-         "r": "Root, then power.",
-         "m": "M1"
+         "p": "These are three separate powers. Find each value on its own, then add and subtract."
         },
         {
-         "w": "$81^{-1/4} = \\dfrac13$",
-         "r": "Reciprocal of the fourth root.",
-         "m": "A1"
+         "w": "$9^{3/2} = 3^3 = 27$ and $8^{2/3} = 2^2 = 4$",
+         "r": "For each one, take the root and then the power.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$9^{3/2} = \\left(\\sqrt{9}\\right)^3$ and $8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2$"
+          ]
+         ]
+        },
+        {
+         "w": "$81^{-1/4} = \\dfrac{1}{\\sqrt[4]{81}} = \\dfrac13$",
+         "r": "Write a reciprocal for the minus sign, then take the fourth root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = 81$, $n = 1/4$"
+          ]
+         ]
         },
         {
          "w": "$27 + 4 - \\dfrac13 = \\dfrac{92}{3}$",
-         "r": "Add the values.",
+         "r": "Write $31$ as $\\tfrac{93}{3}$ and take away $\\tfrac13$.",
          "m": "A1"
+        },
+        {
+         "k": "The answer should be a little less than $27 + 4 = 31$, and $\\tfrac{92}{3}$ is $30\\tfrac23$."
         }
        ],
        "ans": "$\\dfrac{92}{3}$"
@@ -566,17 +860,20 @@ window.UNITS.t2={
       {
        "t": "No real solution",
        "fb": "$16$ is positive.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the cases. An even power has no solution only when it equals a negative number."
       },
       {
        "t": "$x = \\pm 4$",
        "fb": "$4^4 = 256$.",
-       "ok": false
+       "ok": false,
+       "y": "Took a square root instead of a fourth root. $4^4 = 256$."
       },
       {
        "t": "$x = 2$",
        "fb": "This loses $-2$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave only the positive root. $(-2)^4$ is $16$ as well."
       },
       {
        "t": "$x = \\pm 2$",
@@ -586,12 +883,29 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "p": "The exponent is even, so a positive number and a negative number can both work."
+      },
+      {
+       "w": "$x = \\pm\\sqrt[4]{16}$",
+       "r": "Take the fourth root of both sides and keep both signs.",
+       "rules": [
+        [
+         "Solving with even powers",
+         "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+         "$n = 4$, $k = 16$"
+        ]
+       ]
+      },
+      {
+       "w": "$x = \\pm 2$",
+       "r": "Use $2^4 = 16$."
+      },
+      {
        "f": "[[plot -4 4 -4 25 | fn x^4 | dash 0,16 | pt -2,16 sw x = −2 | pt 2,16 se x = 2]]",
        "c": ""
       },
       {
-       "w": "$x = \\pm\\sqrt[4]{16}$",
-       "r": "An even power needs both signs."
+       "k": "$2^4 = 16$ and $(-2)^4 = 16$, so both satisfy the equation."
       }
      ],
      "marks": 1
@@ -605,7 +919,8 @@ window.UNITS.t2={
       {
        "t": "None",
        "fb": "Odd roots of negatives are real.",
-       "ok": false
+       "ok": false,
+       "y": "Thought a negative number has no odd root. Only even roots have that problem."
       },
       {
        "t": "One",
@@ -615,22 +930,41 @@ window.UNITS.t2={
       {
        "t": "Five",
        "fb": "Only one root is real.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the exponent. The other four fifth roots are not real numbers."
       },
       {
        "t": "Two",
        "fb": "That happens for even powers.",
-       "ok": false
+       "ok": false,
+       "y": "Used the pattern for even powers. A positive number to the power $5$ is positive, so it cannot give $-7$."
       }
      ],
      "sol": [
+      {
+       "p": "The exponent is odd, so $x^5$ has the same sign as $x$. Count how many values can give $-7$."
+      },
+      {
+       "w": "$x = \\sqrt[5]{-7}$",
+       "r": "Take the fifth root of both sides.",
+       "rules": [
+        [
+         "Solving with odd powers",
+         "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
+         "$n = 5$, $k = -7$"
+        ]
+       ]
+      },
+      {
+       "w": "$x \\approx -1.48$, and no other real number works",
+       "r": "Notice that $x^5$ only increases, so it passes $-7$ once."
+      },
       {
        "f": "[[plot -3 3 -15 15 | fn x^5 | dash 0,-7 | pt -1.476,-7 nw]]",
        "c": "The graph of y = x⁵ meets y = −7 once."
       },
       {
-       "w": "$x = \\sqrt[5]{-7}$",
-       "r": "This is a single negative number."
+       "k": "$(-1)^5 = -1$ and $(-2)^5 = -32$, so the solution lies between $-2$ and $-1$."
       }
      ],
      "marks": 1
@@ -644,12 +978,14 @@ window.UNITS.t2={
       {
        "t": "Square both sides",
        "fb": "This raises the power.",
-       "ok": false
+       "ok": false,
+       "y": "Moved further from $x$. Squaring turns the power $3$ into a power $6$."
       },
       {
        "t": "Expand the cube",
        "fb": "This makes the equation harder.",
-       "ok": false
+       "ok": false,
+       "y": "Expanding is allowed, but it leaves a cubic with four terms that is much harder to solve."
       },
       {
        "t": "Take the cube root of both sides",
@@ -659,13 +995,31 @@ window.UNITS.t2={
       {
        "t": "Divide both sides by $3$",
        "fb": "The $3$ is an exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Read the exponent $3$ as a factor. $(x - 1)^3$ is not $3(x - 1)$."
       }
      ],
      "sol": [
       {
+       "p": "The bracket is already alone and cubed. Undo the cube before touching what is inside."
+      },
+      {
        "w": "$x - 1 = \\sqrt[3]{8}$",
-       "r": "Undo the power with the root."
+       "r": "Take the cube root of both sides.",
+       "rules": [
+        [
+         "Solving with odd powers",
+         "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
+         "$n = 3$, $k = 8$"
+        ]
+       ]
+      },
+      {
+       "w": "$x - 1 = 2$, so $x = 3$",
+       "r": "Add $1$ to both sides."
+      },
+      {
+       "k": "Put $x = 3$ into the equation: the bracket is $2$, and $2^3 = 8$."
       }
      ],
      "marks": 1
@@ -683,18 +1037,31 @@ window.UNITS.t2={
        "text": "Solve $5x^4 = 35$.",
        "sol": [
         {
+         "p": "Get $x^4$ alone first. Its even exponent then tells you how many roots to expect."
+        },
+        {
          "w": "$x^4 = 7$",
          "r": "Divide both sides by $5$.",
          "m": "M1"
         },
         {
          "w": "$x = \\pm\\sqrt[4]{7}$",
-         "r": "Take the fourth root with both signs.",
-         "m": "M1A1"
+         "r": "Take the fourth root of both sides with both signs.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Solving with even powers",
+           "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+           "$n = 4$, $k = 7$"
+          ]
+         ]
         },
         {
          "f": "[[plot -3 3 -10 50 | fn 5x^4 | dash 0,35 | pt -1.627,35 sw | pt 1.627,35 se]]",
          "c": ""
+        },
+        {
+         "k": "$\\left(\\pm\\sqrt[4]{7}\\right)^4 = 7$, and $5 \\times 7 = 35$."
         }
        ],
        "ans": "$x = \\pm\\sqrt[4]{7}$"
@@ -715,19 +1082,37 @@ window.UNITS.t2={
        "text": "Solve $2(x + 3)^3 - 1 = -55$.",
        "sol": [
         {
+         "p": "Undo what surrounds the bracket in reverse order: the $-1$, then the $2$, then the cube."
+        },
+        {
+         "w": "$2(x + 3)^3 = -54$",
+         "r": "Add $1$ to both sides.",
+         "m": ""
+        },
+        {
          "w": "$(x + 3)^3 = -27$",
-         "r": "Add $1$, then divide by $2$.",
+         "r": "Divide both sides by $2$.",
          "m": "M1"
         },
         {
-         "w": "$x + 3 = -3$",
-         "r": "Take the cube root.",
-         "m": "M1"
+         "w": "$x + 3 = \\sqrt[3]{-27} = -3$",
+         "r": "Take the cube root. An odd root keeps the negative sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solving with odd powers",
+           "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
+           "$n = 3$, $k = -27$"
+          ]
+         ]
         },
         {
          "w": "$x = -6$",
-         "r": "Subtract $3$.",
+         "r": "Subtract $3$ from both sides.",
          "m": "A1"
+        },
+        {
+         "k": "Substitute $x = -6$: the bracket is $-3$, so the left side is $2(-27) - 1 = -55$."
         }
        ],
        "ans": "$x = -6$"
@@ -738,23 +1123,43 @@ window.UNITS.t2={
        "text": "Solve $(x - 2)^2 = 50$, leaving your answer as a simplified radical.",
        "sol": [
         {
-         "w": "$x - 2 = \\pm\\sqrt{50}$",
-         "r": "Take square roots with both signs.",
-         "m": "M1"
+         "p": "The square is already alone on the left, so take square roots. Expect two answers."
         },
         {
-         "w": "$\\sqrt{50} = 5\\sqrt{2}$",
-         "r": "Take out the square factor $25$.",
-         "m": "A1"
+         "w": "$x - 2 = \\pm\\sqrt{50}$",
+         "r": "Take the square root of both sides with both signs.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solving with even powers",
+           "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+           "$n = 2$, $k = 50$, with $x - 2$ in place of $x$"
+          ]
+         ]
+        },
+        {
+         "w": "$\\sqrt{50} = \\sqrt{25} \\cdot \\sqrt{2} = 5\\sqrt{2}$",
+         "r": "Split $50$ into a square number times $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 25$, $b = 2$"
+          ]
+         ]
         },
         {
          "w": "$x = 2 \\pm 5\\sqrt{2}$",
-         "r": "Add $2$.",
+         "r": "Add $2$ to both sides.",
          "m": "A1"
         },
         {
          "f": "[[plot -7 11 -10 65 | fn (x-2)^2 | dash 0,50 | pt -5.071,50 sw | pt 9.071,50 se]]",
          "c": "The two solutions are the same distance from x = 2."
+        },
+        {
+         "k": "Subtracting $2$ leaves $\\pm 5\\sqrt{2}$, and its square is $25 \\times 2 = 50$."
         }
        ],
        "ans": "$x = 2 \\pm 5\\sqrt{2}$"
@@ -775,19 +1180,39 @@ window.UNITS.t2={
        "text": "Find the radius, in exact form, of a sphere with volume $288\\pi$ cm$^3$.",
        "sol": [
         {
+         "p": "The volume is known and the radius is not. Put $288\\pi$ into the formula, then undo each operation on $r$."
+        },
+        {
          "w": "$\\dfrac43\\pi r^3 = 288\\pi$",
-         "r": "Set the formula equal to the volume.",
-         "m": "M1"
+         "r": "Set the volume formula equal to $288\\pi$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sphere volume",
+           "$V = \\dfrac43\\pi r^3$",
+           "$V = 288\\pi$"
+          ]
+         ]
         },
         {
-         "w": "$r^3 = 216$",
-         "r": "Divide by $\\pi$ and multiply by $\\tfrac34$.",
+         "w": "$r^3 = 288 \\times \\dfrac34 = 216$",
+         "r": "Divide both sides by $\\pi$, then multiply by $\\tfrac34$.",
          "m": "A1"
         },
         {
-         "w": "$r = 6$ cm",
-         "r": "Take the cube root.",
-         "m": "A1"
+         "w": "$r = \\sqrt[3]{216} = 6$ cm",
+         "r": "Take the cube root, which has one real value.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solving with odd powers",
+           "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
+           "$n = 3$, $k = 216$"
+          ]
+         ]
+        },
+        {
+         "k": "Put $r = 6$ back: $6^3 = 216$, and $\\dfrac43$ of $216$ is $288$, giving $288\\pi$ cm$^3$."
         }
        ],
        "ans": "$r = 6$ cm"

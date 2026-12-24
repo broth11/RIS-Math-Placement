@@ -5,9 +5,41 @@
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$
 Power of one | $a^1 = a$
+Product rule | $a^m \cdot a^n = a^{m+n}$
+Power of a power | $(a^m)^n = a^{mn}$
+Power of a product | $(ab)^n = a^n b^n$
+Negative exponent | $a^{-n} = \dfrac{1}{a^n}$
+Rational exponent | $a^{m/n} = \left(\sqrt[n]{a}\right)^m$
+
+# Roots and radicals
+Meaning of an nth root | $\sqrt[n]{a} = b$ when $b^n = a$, with $b \ge 0$ if $n$ is even
+Square root of a square | $\sqrt{a^2} = |a|$
+Solving with even powers | if $x^n = k$, $n$ is even and $k > 0$, then $x = \pm\sqrt[n]{k}$
+Solving with odd powers | if $x^n = k$ and $n$ is odd, then $x = \sqrt[n]{k}$
+Product of roots | $\sqrt[n]{ab} = \sqrt[n]{a} \cdot \sqrt[n]{b}$
+Quotient of roots | $\sqrt[n]{\dfrac{a}{b}} = \dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$
+Like radicals | $p\sqrt[n]{a} + q\sqrt[n]{a} = (p + q)\sqrt[n]{a}$
 
 # Algebra
 Distributive property | $a(b - c) = ab - ac$
+Difference of squares | $(a + b)(a - b) = a^2 - b^2$
+Square of a binomial | $(a + b)^2 = a^2 + 2ab + b^2$
+Cube of a binomial | $(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$
+Zero product property | if $pq = 0$, then $p = 0$ or $q = 0$
+
+# Radical equations and graphs
+Even root domain | an even root needs $\text{radicand} \ge 0$
+Square root graph | $y = a\sqrt{x - h} + k$ starts at $(h, k)$
+Transformations | $y = a\,f(b(x - h)) + k$
+Reflection in the x-axis | $y = -f(x)$
+Sphere volume | $V = \dfrac43\pi r^3$
+
+# Functions and inverses
+Vertical line test | a graph is a function if no vertical line meets it twice
+Horizontal line test | the inverse is a function if no horizontal line meets the graph twice
+Inverse points | $(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$
+Composite function | $(f \circ g)(x) = f(g(x))$
+Inverse functions | $f(g(x)) = x$ and $g(f(x)) = x$
 
 # Lines
 Slope-intercept form | $y = mx + b$
