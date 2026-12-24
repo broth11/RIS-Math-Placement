@@ -4,38 +4,53 @@ The two lines are parallel. The angle marked $?$ measures
 [[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1.834,-2.5 6.031,6.5 | para 8,0 10,0 | para 8,4 10,4 | ang 3,0 10,0 4.865,4 65° | ang 4.865,4 3,0 10,4 ?]]
 
 * $115^\circ$ :: Same-side interior angles add to $180^\circ$.
-- $65^\circ$ :: The two angles are equal only when they are corresponding or alternate angles.
-- $25^\circ$ :: The two angles add to $180^\circ$, not $90^\circ$.
-- $295^\circ$ :: That is $360^\circ - 65^\circ$. The angle is on one side of a straight line.
->> $65 + {?} = 180$ || The two angles are same-side interior angles.
+- $65^\circ$ :: The two angles are equal only when they are corresponding or alternate angles. ::: Treated the pair as equal angles.
+- $25^\circ$ :: The two angles add to $180^\circ$, not $90^\circ$. ::: Used a right angle as the total.
+- $295^\circ$ :: That is $360^\circ - 65^\circ$. The angle is on one side of a straight line. ::: Used a full turn as the total.
+~plan Both angles are between the parallel lines and on the same side of the slanted line.
+>> $65 + {?} = 180$ || Add the pair to a straight angle.
+~rule Same-side interior angles | $65^\circ$ and the unknown angle
 >> ${?} = 115$ || Subtract $65$ from both sides.
+~skip rule: the last step subtracts
+~check The marked angle looks obtuse, and $115^\circ$ is obtuse.
 ?? 180-65==115
 @@mcq 2 | Third angle
 Two angles of a triangle measure $48^\circ$ and $67^\circ$. The third angle measures
 * $65^\circ$ :: $180 - 48 - 67 = 65$.
-- $115^\circ$ :: That is $48 + 67$. Subtract it from $180^\circ$.
-- $245^\circ$ :: The angles of a triangle add to $180^\circ$, not $360^\circ$.
-- $19^\circ$ :: Subtract both angles from $180^\circ$.
+- $115^\circ$ :: That is $48 + 67$. Subtract it from $180^\circ$. ::: Stopped after adding the two angles.
+- $245^\circ$ :: The angles of a triangle add to $180^\circ$, not $360^\circ$. ::: Used $360^\circ$ as the total.
+- $19^\circ$ :: Subtract both angles from $180^\circ$. ::: Found the gap between the two angles.
+~plan Whatever the two known angles use up, the third gets the rest of $180^\circ$.
 >> [[geo auto | poly 0,0 10,0 5.956,6.615 | ang 0,0 5.956,6.615 10,0 48° | ang 10,0 0,0 5.956,6.615 ? | ang 5.956,6.615 10,0 0,0 67°]]
->> $180^\circ - 48^\circ - 67^\circ = 65^\circ$ || The three angles add to $180^\circ$.
+>> $180^\circ - 48^\circ - 67^\circ = 65^\circ$ || Subtract both from the total.
+~rule Angle sum of a triangle | two angles are known
+~check Adding all three back gives $48 + 67 + 65 = 180$.
 ?? 180-48-67==65
 @@mcq 3 | Octagon
 The sum of the interior angles of an octagon is
 * $1080^\circ$ :: $(8 - 2) \cdot 180 = 1080$.
-- $1440^\circ$ :: Subtract $2$ from the number of sides first.
-- $360^\circ$ :: That is the sum of the exterior angles.
-- $135^\circ$ :: That is one angle of a regular octagon.
->> $S = (n - 2) \cdot 180^\circ$ || Write the angle sum rule.
->> $S = (8 - 2) \cdot 180^\circ = 1080^\circ$ || An octagon has $n = 8$ sides.
+- $1440^\circ$ :: Subtract $2$ from the number of sides first. ::: Multiplied $8$ straight by $180$.
+- $360^\circ$ :: That is the sum of the exterior angles. ::: Gave the total of the outside turns.
+- $135^\circ$ :: That is one angle of a regular octagon. ::: Found one corner instead of all eight.
+~plan An octagon has $8$ sides, so count $8 - 2$ triangles.
+>> $S = (n - 2) \cdot 180^\circ$ || Let $S$ be the angle sum and $n$ the number of sides.
+~rule Angle sum of a polygon | the sum for any number of sides
+>> $S = (8 - 2) \cdot 180^\circ = 1080^\circ$ || Put in $n = 8$.
+~skip rule: the last step substitutes
+~check It is $360^\circ$ more than a hexagon's $720^\circ$, for two extra sides.
 ?? (8-2)*180==1080
 @@mcq 4 | Similar or not
 A triangle has angles of $40^\circ$ and $75^\circ$. A triangle with which two angles is similar to it?
 * $75^\circ$ and $65^\circ$ :: Its third angle is $40^\circ$, so two pairs of angles match.
-- $40^\circ$ and $55^\circ$ :: Its third angle is $85^\circ$.
-- $75^\circ$ and $50^\circ$ :: Its third angle is $55^\circ$.
-- $65^\circ$ and $55^\circ$ :: Neither $40^\circ$ nor $75^\circ$ appears.
+- $40^\circ$ and $55^\circ$ :: Its third angle is $85^\circ$. ::: Matched $40^\circ$ only.
+- $75^\circ$ and $50^\circ$ :: Its third angle is $55^\circ$. ::: Matched $75^\circ$ and stopped.
+- $65^\circ$ and $55^\circ$ :: Neither $40^\circ$ nor $75^\circ$ appears. ::: Matched only the third angle.
+~plan Write out all three angles of the first triangle. A similar triangle needs the same three.
 >> $180^\circ - 40^\circ - 75^\circ = 65^\circ$ || Find the third angle of the first triangle.
->> Its angles are $40^\circ$, $65^\circ$ and $75^\circ$ || A similar triangle has the same three angles.
+~rule Angle sum of a triangle | first triangle
+>> Its angles are $40^\circ$, $65^\circ$ and $75^\circ$ || Look for two of these in an option.
+~rule Angle-angle similarity | any two of the three will do
+~check The pair $75^\circ$ and $65^\circ$ leaves $40^\circ$, so all three agree.
 ?? 180-40-75==65
 @@frq 1 | On-level | Alternate angles
 The two lines are parallel.
@@ -43,13 +58,20 @@ The two lines are parallel.
 [[geo auto 300 200 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.33,-2.5 4.742,6.5 | para 8,0 10,0 | para 8,4 10,4 | ang 3,0 10,0 4.072,4 (3x + 15)° | ang 4.072,4 0,4 3,0 (5x − 25)°]]
 
 (a) [3] Find $x$ and the size of the two marked angles.
->> $3x + 15 = 5x - 25$ || Alternate interior angles are equal. || M1
+~plan The marked angles are on opposite sides of the slanted line and between the parallels, so they are equal.
+>> $3x + 15 = 5x - 25$ || Set the two expressions equal. || M1
+~rule Alternate angles | the two marked angles
 >> $40 = 2x$, so $x = 20$ || Subtract $3x$, add $25$, then divide by $2$. || A1
 >> $3(20) + 15 = 75^\circ$ || Put $x = 20$ into one of the angles. || A1
+~skip rule: the later steps solve and substitute
+~check The other expression gives $5(20) - 25 = 75$ too.
 = $x = 20$, both angles $75^\circ$
 ?? 3*20+15==75 and 5*20-25==75
 (b) [1] Find the other angle that makes a straight line with the lower marked angle.
->> $180^\circ - 75^\circ = 105^\circ$ || Angles on a straight line add to $180^\circ$. || A1
+~plan The two angles sit side by side on one straight line.
+>> $180^\circ - 75^\circ = 105^\circ$ || Take $75^\circ$ from the straight line. || A1
+~rule Angles on a straight line | next to $75^\circ$
+~check One angle is acute and its neighbor obtuse, as in the picture.
 = $105^\circ$
 ?? 180-75==105
 @@frq 2 | On-level | Three angles
@@ -58,13 +80,20 @@ The angles of a triangle are $x^\circ$, $(x + 10)^\circ$ and $(2x - 30)^\circ$.
 [[geo auto 320 220 | poly 0,0 10,0 4.679,5.576 | ang 0,0 4.679,5.576 10,0 x° | ang 10,0 0,0 4.679,5.576 (x + 10)° | ang 4.679,5.576 10,0 0,0 (2x − 30)°]]
 
 (a) [3] Find the three angles.
->> $x + (x + 10) + (2x - 30) = 180$ || The angles of a triangle add to $180^\circ$. || M1
+~plan Add the three expressions and set the total equal to $180$.
+>> $x + (x + 10) + (2x - 30) = 180$ || Add the three corners. || M1
+~rule Angle sum of a triangle | three expressions in $x$
 >> $4x - 20 = 180$, so $x = 50$ || Collect like terms, add $20$, then divide by $4$. || A1
 >> $50^\circ$, $60^\circ$, $70^\circ$ || Put $x = 50$ into each angle. || A1
+~skip rule: the later steps solve and substitute
+~check The three sizes total $180^\circ$.
 = $50^\circ$, $60^\circ$, $70^\circ$
 ?? 50+60+70==180
 (b) [1] Is the triangle acute, right or obtuse?
+~plan The largest angle decides which kind of triangle it is.
 >> Acute, because all three angles are less than $90^\circ$ || Compare the largest angle with $90^\circ$. || R1
+~skip rule: this compares with a right angle
+~check The largest is $70^\circ$, which falls short of $90^\circ$.
 = Acute
 ?? 70<90
 @@frq 3 | On-level | Hexagon angles
@@ -73,13 +102,20 @@ Five angles of a hexagon measure $100^\circ$, $105^\circ$, $125^\circ$, $130^\ci
 [[geo auto 240 210 | poly 0,0 5,0 7.5,4 5,8 0,8.5 -2.5,4 | name 2.5,4 6 sides]]
 
 (a) [2] Find the sum of the interior angles of a hexagon.
->> $(6 - 2) \cdot 180^\circ$ || Use $(n - 2) \cdot 180^\circ$ with $n = 6$. || M1
+~plan A hexagon has $6$ sides, which gives $4$ triangles' worth of angle.
+>> $(6 - 2) \cdot 180^\circ$ || Use $6$ sides. || M1
+~rule Angle sum of a polygon | $6$ sides
 >> $720^\circ$ || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check A regular hexagon has six angles of $120^\circ$, which is the same total.
 = $720^\circ$
 ?? (6-2)*180==720
 (b) [2] Find the sixth angle.
+~plan The sixth angle is whatever is left of $720^\circ$.
 >> $720 - (100 + 105 + 125 + 130 + 140)$ || Take the five known angles from the sum. || M1
 >> $720 - 600 = 120^\circ$ || Work out the difference. || A1
+~skip rule: this subtracts from the total found in (a)
+~check Adding $120$ to the other five brings the total back to $720$.
 = $120^\circ$
 ?? 720-(100+105+125+130+140)==120
 @@frq 4 | On-level | Flagpole shadow
@@ -88,13 +124,21 @@ At the same time of day, a $1.5$ m student casts a $2$ m shadow and a flagpole c
 [[geo auto 320 180 | poly 0,0 2,0 2,1.5 | rt 2,0 0,0 2,1.5 | side 2,0 0,0 2 m | side 2,1.5 2,0 1.5 m | poly 5,0 17,0 17,9 | rt 17,0 5,0 17,9 | side 17,0 5,0 12 m | side 17,9 17,0 h]]
 
 (a) [2] Explain why the two triangles are similar.
+~plan Find two pairs of equal angles. The ground gives one and the sunlight gives the other.
 >> Both have a right angle at the ground || Name the first pair of equal angles. || M1
 >> The sun's rays make the same angle with the ground, so two pairs of angles are equal || Name the second pair and conclude. || R1
+~rule Angle-angle similarity | the ground angle and the sun angle
+~skip rule: the first step names one pair
+~check Both slanting sides are drawn with the same steepness.
 = They have two pairs of equal angles
 ?? R(3,2)/2==9*1/R(12,1)
 (b) [2] Find the height of the flagpole.
->> $\dfrac{h}{1.5} = \dfrac{12}{2}$ || Matching sides of similar triangles are in proportion. || M1
+~plan Height pairs with height and shadow pairs with shadow.
+>> $\dfrac{h}{1.5} = \dfrac{12}{2}$ || Let $h$ be the flagpole's height in meters, and compare pole with student. || M1
+~rule Similar figures | flagpole over student for both
 >> $h = 9$ m || Multiply both sides by $1.5$. || A1
+~skip rule: the last step solves the proportion
+~check The pole and its shadow are both $6$ times the student's.
 = $9$ m
 ?? R(3,2)*6==9
 @@frq 1,2 | Multistage | Between parallel lines
@@ -103,18 +147,30 @@ The two horizontal lines are parallel. Two straight paths from point $P$ cross t
 [[geo auto 320 200 | seg 0,0 11,0 | seg 0,4 11,4 | para 10,0 11,0 | para 10,4 11,4 | seg 2.2,0 5,4 | seg 5,4 9,0 | ang 2.2,0 9,0 5,4 55° | ang 9,0 5,4 2.2,0 45° | tag 5,4 n P | tag 2.2,0 s Q | tag 9,0 s R]]
 
 (a) [2] Find the angle between $PQ$ and the upper line, on the left of $P$.
->> It is an alternate interior angle to $\angle PQR$ || Use the transversal $PQ$. || M1
->> $55^\circ$ || Alternate interior angles of parallel lines are equal. || A1
+~plan Treat $PQ$ as a line crossing the two parallel lines.
+>> It is an alternate interior angle to $\angle PQR$ || Use the crossing line $PQ$. || M1
+>> $55^\circ$ || Copy the size of $\angle PQR$. || A1
+~rule Alternate angles | the partner is $\angle PQR$
+~skip rule: the first step names the pair
+~check The angle left of $P$ is the angle at $Q$ turned half way round.
 = $55^\circ$
 ?? 55==55
 (b) [2] Find the angle between $PR$ and the upper line, on the right of $P$.
->> It is an alternate interior angle to $\angle PRQ$ || Use the transversal $PR$. || M1
->> $45^\circ$ || Alternate interior angles of parallel lines are equal. || A1
+~plan Now use the other path, $PR$, as the crossing line.
+>> It is an alternate interior angle to $\angle PRQ$ || Use the crossing line $PR$. || M1
+>> $45^\circ$ || Copy the size of $\angle PRQ$. || A1
+~rule Alternate angles | the partner is $\angle PRQ$
+~skip rule: the first step names the pair
+~check It is the smaller of the two angles at the top, just as $R$ has the smaller angle below.
 = $45^\circ$
 ?? 45==45
 (c) [2] Find $\angle QPR$.
->> $55^\circ + \angle QPR + 45^\circ = 180^\circ$ || The three angles at $P$ make a straight line. || M1
+~plan Three angles at $P$ lie side by side along the upper line.
+>> $55^\circ + \angle QPR + 45^\circ = 180^\circ$ || Add the three angles along the line. || M1
+~rule Angles on a straight line | the upper line through $P$
 >> $\angle QPR = 80^\circ$ || Subtract $55^\circ$ and $45^\circ$ from $180^\circ$. || A1
+~skip rule: the last step subtracts
+~check Triangle $PQR$ then has angles $55^\circ$, $45^\circ$ and $80^\circ$, a full $180^\circ$.
 = $80^\circ$
 ?? 180-55-45==80
 @@frq 2,4 | Multistage | Two triangles
@@ -123,18 +179,30 @@ In triangle $ABC$, $\angle A = 35^\circ$ and $\angle B = 80^\circ$. In triangle 
 [[geo auto 330 200 | poly 0,0 8,0 7.121,4.986 | tag 0,0 sw A | tag 8,0 se B | tag 7.121,4.986 n C | ang 0,0 7.121,4.986 8,0 35° | ang 8,0 0,0 7.121,4.986 80° | poly 11,0 23,0 21.681,7.479 | tag 23,0 se D | tag 21.681,7.479 n E | tag 11,0 sw F | ang 23,0 11,0 21.681,7.479 80° | ang 21.681,7.479 23,0 11,0 65°]]
 
 (a) [2] Find $\angle C$ and $\angle F$.
->> $\angle C = 180 - 35 - 80 = 65^\circ$ || The angles of a triangle add to $180^\circ$. || A1
+~plan Each triangle has two known angles, so each third angle follows.
+>> $\angle C = 180 - 35 - 80 = 65^\circ$ || Complete the first triangle. || A1
+~rule Angle sum of a triangle | triangle $ABC$
 >> $\angle F = 180 - 80 - 65 = 35^\circ$ || Do the same for the second triangle. || A1
+~skip rule: the second step repeats the first
+~check The second triangle's angles are $80^\circ$, $65^\circ$ and $35^\circ$, the same three numbers.
 = $\angle C = 65^\circ$, $\angle F = 35^\circ$
 ?? 180-35-80==65 and 180-80-65==35
 (b) [2] Are the triangles similar? If they are, write down the matching vertices.
+~plan Compare the two sets of angles, then pair the vertices that have equal angles.
 >> Both have angles $35^\circ$, $65^\circ$ and $80^\circ$, so they are similar || Compare the angles. || R1
+~rule Angle-angle similarity | all three pairs match
 >> $A \to F$, $B \to D$, $C \to E$ || Match the equal angles. || A1
+~skip rule: the last step pairs the letters
+~check $A$ and $F$ are $35^\circ$, $B$ and $D$ are $80^\circ$, and $C$ and $E$ are $65^\circ$.
 = Yes: $A$ with $F$, $B$ with $D$, $C$ with $E$
 ?? sorted([35,80,65])==sorted([80,65,35])
 (c) [3] $AB = 8$ cm, $BC = 5$ cm and $FD = 12$ cm. Find $DE$.
+~plan Use the vertex matching from (b) to find which sides pair up.
 >> $AB$ matches $FD$ and $BC$ matches $DE$ || Use the matching vertices. || M1
->> $\dfrac{DE}{5} = \dfrac{12}{8}$ || Matching sides are in proportion. || M1
+>> $\dfrac{DE}{5} = \dfrac{12}{8}$ || Write second triangle over first. || M1
+~rule Similar figures | one ratio for both pairs
 >> $DE = 7.5$ cm || Multiply both sides by $5$. || A1
+~skip rule: the other steps pair sides and solve
+~check Both sides grew by a factor of $1.5$.
 = $7.5$ cm
 ?? 5*R(12,8)==R(15,2)

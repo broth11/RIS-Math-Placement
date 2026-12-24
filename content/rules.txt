@@ -85,7 +85,7 @@ Simple interest | $I = Prt$ | Each year earns the fraction $r$ of the amount $P$
 Celsius to Fahrenheit | $F = \dfrac95 C + 32$ | A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$.
 Area of a trapezoid | $A = \dfrac{h(a + b)}{2}$ | Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$.
 Angle sum of a triangle | $A + B + C = 180^\circ$ | A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line.
-Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
+Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant, so the angles on opposite sides of it match.
 Isosceles triangle altitude | the altitude to the base bisects the base and the top angle | The altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent.
 Rhombus diagonals | the diagonals of a rhombus bisect each other at right angles | All four sides are equal, so each diagonal is a line of symmetry of the rhombus.
 Central angle of a regular polygon | central angle $= \dfrac{360^\circ}{n}$ | The $n$ equal triangles meet at the center, and together their angles there make one full turn.
@@ -139,3 +139,11 @@ Dilation | $(x, y) \to (kx, ky)$, where $k$ is the scale factor | Both distances
 Similar figures | matching angles are equal, and matching sides have one common ratio | One figure is an enlargement of the other, so the same scale factor works on every side.
 Perimeters of similar figures | new perimeter $=$ scale factor $\times$ old perimeter | Every side is multiplied by the scale factor, so their sum is multiplied by it too.
 Areas of similar figures | new area $=$ (scale factor)$^2 \times$ old area | An area has two directions, length and width, and both are multiplied by the scale factor.
+
+# Angles
+Angles on a straight line | angles side by side on a straight line add to $180^\circ$ | A straight line is half of a full turn of $360^\circ$.
+Vertical angles | the opposite angles at a crossing are equal | Each one makes a straight line with the same neighbor, so both are $180^\circ$ minus that neighbor.
+Corresponding angles | parallel lines make equal angles in matching positions | Slide one parallel line onto the other and the two crossings fit exactly on top of each other.
+Same-side interior angles | between parallel lines, on one side of the crossing line, they add to $180^\circ$ | One of them equals an angle that makes a straight line with the other.
+Exterior angle of a triangle | exterior angle $=$ sum of the two interior angles not next to it | The exterior angle and those two angles are each what the third angle needs to make $180^\circ$.
+Exterior angles of a polygon | one at each corner, they add to $360^\circ$ | Walking once round the shape, the turns at the corners make one full turn.

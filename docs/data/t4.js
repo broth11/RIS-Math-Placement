@@ -812,7 +812,8 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "$\\theta = 30^\\circ$, opposite $BD$, adjacent $12$"
           ]
-         ]
+         ],
+         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
         },
         {
          "w": "$CD = 17.138 - 6.928 = 10.2$ cm",
@@ -1975,7 +1976,7 @@ window.UNITS.t4={
            "opposite $60$, adjacent $d_2$"
           ]
          ],
-         "y": "A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.\nTangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         "y": "A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line."
         },
         {
          "w": "$427 - 223.9 = 203$ m",
@@ -2033,7 +2034,7 @@ window.UNITS.t4={
            "opposite $85$, adjacent $a$"
           ]
          ],
-         "y": "A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.\nTangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         "y": "A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line."
         },
         {
          "w": "$b = \\dfrac{85}{\\tan 28^\\circ} = 159.86$ m",
@@ -3051,8 +3052,7 @@ window.UNITS.t4={
            "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
            "the legs are $8$ and $6$"
           ]
-         ],
-         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+         ]
         },
         {
          "w": "$10$ cm",
@@ -3163,7 +3163,8 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "opposite $12$, adjacent $7.07$"
           ]
-         ]
+         ],
+         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
         },
         {
          "w": "$\\theta = 59.5^\\circ$",

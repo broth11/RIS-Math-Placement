@@ -1356,8 +1356,7 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ],
-       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+       ]
       },
       {
        "k": "At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole."
@@ -1929,7 +1928,8 @@ window.UNITS.t3={
            "a factor that cancels leaves a hole where that factor is $0$",
            "the factor is $x - 2$"
           ]
-         ]
+         ],
+         "y": "The original has no value there, but the simplified form agrees with it everywhere else."
         },
         {
          "k": "Just beside the hole, $g(2.01) = \\dfrac{4.01}{3.01} \\approx 1.33$."

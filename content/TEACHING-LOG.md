@@ -28,6 +28,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 10 Regular Unit 1, skill pages and unit set | 163 | All finished, every picture read. Polynomials: new rules for end behavior, factor theorem, repeated factors and the cube patterns; the square and cube of a binomial now cover both signs. One check reworded after reading. No question or answer changed. |
 | 2026-12-24 | Math 8 shared questions, skill pages and unit tests | 237 | All finished; pictures read once for each shared question. New names added for slope, zero exponent, area of a trapezoid and the converse of Pythagoras. Diagrams that lacked a new letter were redrawn with it. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Units 1 and 2, skill pages and unit tests | 146 | All finished, every picture read. New names for congruence, the four moves and similar figures. A map scale and a third rectangle got labelled diagrams. No question or answer changed. |
+| 2026-12-24 | Math 8 Regular Unit 3, skill pages and unit tests | 67 | All finished, every picture read. New names for the angle facts. No question or answer changed. |
 
 ## Corrections to questions or answers
 

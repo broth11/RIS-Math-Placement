@@ -6,10 +6,13 @@ When two parallel lines are cut by a transversal, corresponding angles are
 [[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1,-2.5 8.5,6.875 | para 7,0 10,0 | para 8,4 10,4 | ang 6.2,4 10,4 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]]
 
 * equal :: They sit in matching positions at the two crossings.
-- supplementary :: That is true for same-side interior angles.
-- complementary :: They do not have to add to $90^\circ$.
-- never equal :: With parallel lines they are always equal.
->> Matching positions give equal angles || Recall the parallel lines rule.
+- supplementary :: That is true for same-side interior angles. ::: Used the fact for angles between the lines on one side.
+- complementary :: They do not have to add to $90^\circ$. ::: Expected the two angles to make a right angle.
+- never equal :: With parallel lines they are always equal. ::: Thought the two crossings have to differ.
+~plan The crossing line meets both parallel lines at the same slant, so the two crossings look identical.
+>> Matching positions give equal angles || Recall what parallel lines do to matching angles.
+~rule Corresponding angles | angles $1$ and $2$ are in matching positions
+~check Slide the lower line up onto the upper one and angle $2$ lands on angle $1$.
 @@mcq Key idea
 Lines $r$ and $s$ are parallel.
 
@@ -17,30 +20,44 @@ Lines $r$ and $s$ are parallel.
 
 Which angle is an alternate interior angle with $\angle 3$?
 * $\angle 6$ :: It is between the lines on the other side of the transversal.
-- $\angle 5$ :: This is on the same side as $\angle 3$.
-- $\angle 7$ :: This corresponds to $\angle 3$.
-- $\angle 2$ :: This is at the same crossing.
+- $\angle 5$ :: This is on the same side as $\angle 3$. ::: Chose an angle on the same side of the slanted line.
+- $\angle 7$ :: This corresponds to $\angle 3$. ::: Chose the angle in the matching position.
+- $\angle 2$ :: This is at the same crossing. ::: Stayed at the first crossing.
+~plan Apply two tests: alternate means on opposite sides of the slanted line, and interior means between $r$ and $s$.
 >> Inside the parallel lines, on opposite sides || Use the meaning of alternate interior.
+>> $\angle 6$ || Angle $3$ is left of the slanted line, so its partner is right of it and between the lines.
+~rule Alternate angles | $\angle 3 = \angle 6$ because $r \parallel s$
+~check Trace the Z shape: it holds $\angle 3$ in one corner and $\angle 6$ in the other.
 @@mcq Common mistake
 A student says any two angles formed by a transversal are either equal or add to $180^\circ$, even when the lines are not parallel. What is wrong?
 * Only angles at the same crossing are sure to be related :: The rules linking the two crossings need parallel lines.
-- They are always equal :: Vertical angles are equal but others are not.
-- They always add to $90^\circ$ :: No rule gives this.
-- Nothing is wrong :: Without parallel lines the two crossings are independent.
+- They are always equal :: Vertical angles are equal but others are not. ::: Took the pairs at one crossing to stand for every pair.
+- They always add to $90^\circ$ :: No rule gives this. ::: Named a total that no crossing gives.
+- Nothing is wrong :: Without parallel lines the two crossings are independent. ::: Carried the parallel line facts over to lines that are not parallel.
+~plan Ask which facts come from a single crossing, and which need the two lines to be parallel.
 >> [[geo auto 260 170 | seg 0,0 10,0 | seg 0,3 10,5 | seg 1,-2.5 8.5,6.875 | ang 6.65,4.33 10,5 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]] || These lines are not parallel, so angles 1 and 2 are not equal, and they do not add to 180° either.
->> The crossing rules need $r \parallel s$ || Check the condition before using a rule.
+>> Facts linking the two crossings need parallel lines || Check the condition first.
+~rule Corresponding angles | equal only when the lines are parallel
+~check At one crossing, vertical angles stay equal however the lines are tilted.
 @@frq Basic | One crossing
 Lines $r$ and $s$ are parallel and $\angle 2 = 56^\circ$.
 
 [[plot -6 6 -4.5 4.5 | bare | seg -5,1.5 5,1.5 | seg -5,-1.5 5,-1.5 | seg -2.8,-3.9 2.8,3.9 | name 0.3,1.9 1 | name 1.9,1.9 2 | name 0.3,0.8 3 | name 1.8,0.8 4 | name -1.8,-1.1 5 | name -0.2,-1.1 6 | name -1.9,-2.2 7 | name -0.4,-2.2 8 | name 5.4,1.4 r | name 5.4,-1.6 s]]
 
 (a) [2] Find $\angle 1$ and $\angle 3$.
->> $\angle 1 = 180 - 56 = 124^\circ$ || Angles on a straight line add to $180^\circ$. || A1
->> $\angle 3 = 56^\circ$ || Vertical angles are equal. || A1
+~plan Angles $1$ and $2$ sit side by side on line $r$. Angle $3$ is straight across the crossing from angle $2$.
+>> $\angle 1 = 180 - 56 = 124^\circ$ || Angles $1$ and $2$ make a straight line. || A1
+~rule Angles on a straight line | $\angle 1 + \angle 2 = 180^\circ$
+>> $\angle 3 = 56^\circ$ || Angle $3$ is opposite angle $2$. || A1
+~rule Vertical angles | $\angle 3 = \angle 2$
+~check Angles $1$ and $3$ share a straight line too: $124 + 56 = 180$.
 = $124^\circ$ and $56^\circ$
 ?? 180-56==124
 (b) [1] Find $\angle 6$ and give the reason.
->> $\angle 6 = 56^\circ$, corresponding to $\angle 2$ || Corresponding angles of parallel lines are equal. || A1
+~plan Angle $6$ is at the lower crossing, in the same position as angle $2$.
+>> $\angle 6 = 56^\circ$, corresponding to $\angle 2$ || Carry angle $2$ down to the other crossing. || A1
+~rule Corresponding angles | both are at the upper right
+~check Angle $6$ is also the alternate partner of $\angle 3$, which is $56^\circ$.
 = $56^\circ$
 ?? 56==56
 @@frq On-level | Solve for x
@@ -49,9 +66,13 @@ Lines $r$ and $s$ are parallel. $\angle 3 = (2x + 10)^\circ$ and $\angle 6 = (3x
 [[plot -6 6 -4.5 4.5 | bare | seg -5,1.5 5,1.5 | seg -5,-1.5 5,-1.5 | seg -2.8,-3.9 2.8,3.9 | name 0.3,1.9 1 | name 1.9,1.9 2 | name 0.3,0.8 3 | name 1.8,0.8 4 | name -1.8,-1.1 5 | name -0.2,-1.1 6 | name -1.9,-2.2 7 | name -0.4,-2.2 8 | name 5.4,1.4 r | name 5.4,-1.6 s]]
 
 (a) [3] Find $x$ and $\angle 3$.
->> $2x + 10 = 3x - 14$ || Alternate interior angles are equal. || M1
+~plan Name the pair first: angles $3$ and $6$ are alternate interior angles, so their expressions are equal.
+>> $2x + 10 = 3x - 14$ || Set the two expressions equal. || M1
+~rule Alternate angles | $\angle 3 = \angle 6$
 >> $x = 24$ || Subtract $2x$ and add $14$. || A1
 >> $\angle 3 = 58^\circ$ || Put $x = 24$ into $2x + 10$. || A1
+~skip rule: the later steps solve and substitute
+~check The other expression agrees: $3(24) - 14 = 58$.
 = $x = 24$, $58^\circ$
 ?? 2*24+10==3*24-14==58
 @@frq Advanced | Same side
@@ -60,14 +81,22 @@ Lines $r$ and $s$ are parallel. $\angle 4 = (8y)^\circ$ and $\angle 6 = (5y - 2)
 [[plot -6 6 -4.5 4.5 | bare | seg -5,1.5 5,1.5 | seg -5,-1.5 5,-1.5 | seg -2.8,-3.9 2.8,3.9 | name 0.3,1.9 1 | name 1.9,1.9 2 | name 0.3,0.8 3 | name 1.8,0.8 4 | name -1.8,-1.1 5 | name -0.2,-1.1 6 | name -1.9,-2.2 7 | name -0.4,-2.2 8 | name 5.4,1.4 r | name 5.4,-1.6 s]]
 
 (a) [3] Find $y$.
+~plan Decide whether the pair is equal or adds to $180^\circ$. Both angles are between the lines on the same side.
 >> $\angle 4$ and $\angle 6$ are same-side interior angles, so they add to $180^\circ$ || Name the pair first. || R1
+~rule Same-side interior angles | $\angle 4$ and $\angle 6$
 >> $8y + 5y - 2 = 180$ || Write the equation. || M1
 >> $y = 14$ || Add $2$, then divide by $13$. || A1
+~skip rule: the later steps solve an equation
+~check The angles come to $112^\circ$ and $68^\circ$, which total $180^\circ$.
 = $y = 14$
 ?? 8*14+5*14-2==180
 (b) [2] Find $\angle 1$.
+~plan Angles $1$ and $4$ are straight across a crossing from each other.
 >> $\angle 4 = 112^\circ$ || Put $y = 14$ into $8y$. || M1
->> $\angle 1 = 112^\circ$ || $\angle 1$ and $\angle 4$ are vertical angles. || A1
+>> $\angle 1 = 112^\circ$ || Angle $1$ is opposite angle $4$. || A1
+~rule Vertical angles | $\angle 1 = \angle 4$
+~skip rule: the first step substitutes
+~check Then $\angle 2 = 68^\circ$, which matches $\angle 6$ as corresponding angles should.
 = $112^\circ$
 ?? 8*14==112
 
@@ -76,43 +105,59 @@ Use the $180^\circ$ angle sum and the exterior angle rule.
 @@mcq Key idea
 The angles of a triangle add to
 * $180^\circ$ :: This holds for every triangle.
-- $90^\circ$ :: That is the sum of the two acute angles of a right triangle.
-- $360^\circ$ :: That is for a quadrilateral.
-- a different number for each triangle :: The sum is fixed.
+- $90^\circ$ :: That is the sum of the two acute angles of a right triangle. ::: Left the right angle itself out of the total.
+- $360^\circ$ :: That is for a quadrilateral. ::: Borrowed the total for a shape with four sides.
+- a different number for each triangle :: The sum is fixed. ::: Thought changing the shape changes the total.
+~plan However a triangle is stretched, its three corners fit together into a straight line.
 >> [[geo auto | poly 0,0 8,0 5.264,7.518 | ang 0,0 5.264,7.518 8,0 a | ang 8,0 0,0 5.264,7.518 b | ang 5.264,7.518 8,0 0,0 c]] || a + b + c = 180° in every triangle.
->> Sum of interior angles $= 180^\circ$ || Recall the triangle angle sum.
+>> Sum of interior angles $= 180^\circ$ || Recall the total for a triangle.
+~rule Angle sum of a triangle | true for every triangle
+~check An equilateral triangle has three angles of $60^\circ$.
 @@mcq Definition
 An exterior angle of a triangle equals
 
 [[geo auto | poly 0,0 8,0 4.802,6.858 | seg 8,0 11.5,0 | ang 0,0 8,0 4.802,6.858 1 | ang 4.802,6.858 0,0 8,0 2 | ang 8,0 11.5,0 4.802,6.858 4 | ang 8,0 0,0 4.802,6.858 3]]
 
 * the sum of the two angles that are not next to it :: These are called the remote interior angles.
-- the interior angle next to it :: The two add to $180^\circ$.
-- the sum of all three interior angles :: That is $180^\circ$.
-- half of the angle opposite :: No rule says this.
->> Exterior $=$ sum of the remote interior angles || Recall the exterior angle rule.
+- the interior angle next to it :: The two add to $180^\circ$. ::: Chose its neighbor on the straight line.
+- the sum of all three interior angles :: That is $180^\circ$. ::: Took the whole inside total.
+- half of the angle opposite :: No rule says this. ::: Picked a fraction with nothing to support it.
+~plan Angle $4$ is what angle $3$ needs to reach $180^\circ$, and so is the total of angles $1$ and $2$.
+>> Exterior $=$ sum of the remote interior angles || Compare both with angle $3$.
+~rule Exterior angle of a triangle | $\angle 4 = \angle 1 + \angle 2$
+~check With inside angles $60^\circ$, $70^\circ$ and $50^\circ$, the exterior angle at the last corner is $130^\circ = 60^\circ + 70^\circ$.
 @@mcq Common mistake
 A right triangle has one angle $35^\circ$. A student says the third angle is $145^\circ$. What is wrong?
 
 [[geo auto | poly 0,0 8,0 8,5.602 | rt 8,0 0,0 8,5.602 | ang 0,0 8,5.602 8,0 35° | ang 8,5.602 8,0 0,0 ?]]
 
 * The $90^\circ$ angle must be subtracted too: it is $55^\circ$ :: $180 - 90 - 35 = 55$.
-- The third angle is $90^\circ$ :: The right angle is already counted.
-- The third angle is $35^\circ$ :: Then the sum is only $160^\circ$.
-- Nothing is wrong :: $145 + 90 + 35$ is over $180$.
+- The third angle is $90^\circ$ :: The right angle is already counted. ::: Counted the right angle twice.
+- The third angle is $35^\circ$ :: Then the sum is only $160^\circ$. ::: Copied the angle already given.
+- Nothing is wrong :: $145 + 90 + 35$ is over $180$. ::: Left the right angle out of the total.
+~plan All three angles share the $180^\circ$, and the right angle is one of them.
 >> $180 - 90 - 35 = 55$ || Subtract both known angles.
+~rule Angle sum of a triangle | one angle is $90^\circ$
+~check The two acute angles then add to $35 + 55 = 90$.
 ?? 180-90-35==55
 @@frq Basic | Missing angle
 (a) [2] A triangle has angles $38^\circ$, $117^\circ$ and $x^\circ$. Find $x$.
 
 [[geo auto | poly 0,0 10,0 3.738,2.92 | ang 0,0 3.738,2.92 10,0 38° | ang 10,0 0,0 3.738,2.92 x° | ang 3.738,2.92 10,0 0,0 117°]]
->> $x + 38 + 117 = 180$ || The angles add to $180^\circ$. || M1
+~plan Two corners are known, so the third is whatever is left of $180^\circ$.
+>> $x + 38 + 117 = 180$ || Add all three corners. || M1
+~rule Angle sum of a triangle | $38^\circ$, $117^\circ$ and $x^\circ$
 >> $x = 25$ || Subtract $155$. || A1
+~skip rule: the last step solves an equation
+~check An answer of $25^\circ$ fits the narrow corner in the drawing.
 = $25$
 ?? 180-38-117==25
 (b) [1] An exterior angle is next to the $117^\circ$ angle. Find it.
+~plan The new angle and the $117^\circ$ angle lie along one straight line.
 >> [[geo auto | poly 0,0 10,0 3.738,2.92 | seg 3.738,2.92 5.98,4.672 | ang 3.738,2.92 0,0 10,0 117° | ang 3.738,2.92 10,0 5.98,4.672 ?]] || Extend one side past the 117° corner. The two angles make a straight line.
->> $180 - 117 = 63^\circ$ || Angles on a straight line add to $180^\circ$. || A1
+>> $180 - 117 = 63^\circ$ || Take $117^\circ$ from the straight line. || A1
+~rule Angles on a straight line | next to $117^\circ$
+~check It equals the two far angles too: $38 + 25 = 63$.
 = $63^\circ$
 ?? 38+25==180-117
 @@frq On-level | Exterior angle
@@ -121,22 +166,34 @@ The two remote interior angles of a triangle are $2x^\circ$ and $(3x - 8)^\circ$
 [[geo auto 330 230 | poly 0,0 8,0 4.978,5.932 | seg 8,0 11.5,0 | ang 0,0 8,0 4.978,5.932 2x° | ang 4.978,5.932 0,0 8,0 (3x − 8)° | ang 8,0 11.5,0 4.978,5.932 (4x + 17)°]]
 
 (a) [3] Find $x$ and the exterior angle.
->> $2x + 3x - 8 = 4x + 17$ || The exterior angle is the sum of the remote angles. || M1
+~plan The exterior angle equals the two far angles together, which gives an equation in $x$.
+>> $2x + 3x - 8 = 4x + 17$ || Set the two far angles equal to the exterior angle. || M1
+~rule Exterior angle of a triangle | the far angles are $2x$ and $3x - 8$
 >> $x = 25$ || Subtract $4x$ and add $8$. || A1
 >> $4(25) + 17 = 117^\circ$ || Put $x = 25$ into the exterior angle. || A1
+~skip rule: the later steps solve and substitute
+~check The far angles are $50^\circ$ and $67^\circ$, which make $117^\circ$.
 = $x = 25$, $117^\circ$
 ?? 2*25+3*25-8==4*25+17==117
 @@frq Advanced | A ratio
 (a) [3] The acute angles of a right triangle are in the ratio $4 : 11$. Find the smaller angle.
+~plan A ratio of $4 : 11$ means $4$ equal parts and $11$ of the same parts. Find the size of one part.
 >> [[geo auto | poly 0,0 4.5,0 4.5,10.107 | rt 4.5,0 0,0 4.5,10.107 | ang 0,0 4.5,10.107 4.5,0 11k | ang 4.5,10.107 4.5,0 0,0 4k]] || Call the two acute angles 4k and 11k.
->> $4k + 11k = 90$ || The two acute angles add to $90^\circ$. || M1
+>> $4k + 11k = 90$ || Let $k$ be one part in degrees. || M1
+~rule Angle sum of a triangle | $90^\circ$ is left for the two acute angles
 >> $k = 6$ || Divide by $15$. || M1
 >> $24^\circ$ || Multiply $4$ by $6$. || A1
+~skip rule: the later steps solve and multiply
+~check The acute angles $24^\circ$ and $66^\circ$ are in the ratio $4 : 11$.
 = $24^\circ$
 ?? 4*6+11*6==90
 (b) [2] Can a triangle have two obtuse angles? Explain.
->> Two obtuse angles add to more than $180^\circ$ || Compare with the angle sum. || M1
+~plan An obtuse angle is more than $90^\circ$. See what two of them would add to.
+>> Two obtuse angles add to more than $180^\circ$ || Compare with the total for a triangle. || M1
+~rule Angle sum of a triangle | there is only $180^\circ$ to share
 >> No || The total would already be too large. || R1
+~skip rule: the last step states the result
+~check Even two angles of $91^\circ$ make $182^\circ$, with nothing left for the third corner.
 = No
 ?? 91+91>180
 
@@ -145,41 +202,58 @@ Find interior angle sums and exterior angles of polygons.
 @@mcq Key idea
 The interior angles of a polygon with $n$ sides add to
 * $(n - 2) \cdot 180^\circ$ :: The polygon splits into $n - 2$ triangles.
-- $n \cdot 180^\circ$ :: This counts two triangles too many.
-- $(n - 1) \cdot 180^\circ$ :: This counts one triangle too many.
-- $360^\circ$ :: That is the exterior angle sum.
+- $n \cdot 180^\circ$ :: This counts two triangles too many. ::: Counted one triangle for every side.
+- $(n - 1) \cdot 180^\circ$ :: This counts one triangle too many. ::: Took away one side instead of two.
+- $360^\circ$ :: That is the exterior angle sum. ::: Gave the total of the turns outside the shape.
+~plan Cut the polygon into triangles from one corner and count them.
 >> [[geo auto 200 180 | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash -2.5,-4.33 5,0 | dash -2.5,-4.33 2.5,4.33 | dash -2.5,-4.33 -2.5,4.33]] || A polygon with 6 sides splits into 6 − 2 = 4 triangles from one corner, and each triangle has 180°.
->> $S = (n - 2) \cdot 180^\circ$ || Recall the polygon angle sum.
+>> Sum $= (n - 2) \cdot 180^\circ$ || Count the triangles and give each $180^\circ$.
+~rule Angle sum of a polygon | $n - 2$ triangles
+~check A triangle has $n = 3$, which gives one lot of $180^\circ$.
 @@mcq Conclusion
 A polygon gets more sides. What happens to the sum of its exterior angles?
 * It stays $360^\circ$ :: One exterior angle at each vertex always makes a full turn.
-- It grows by $180^\circ$ each time :: That is the interior sum.
-- It gets smaller :: Each angle may shrink but the total does not.
-- It depends on the side lengths :: Lengths do not change the turn.
+- It grows by $180^\circ$ each time :: That is the interior sum. ::: Mixed up the outside total with the inside one.
+- It gets smaller :: Each angle may shrink but the total does not. ::: Saw each turn shrink but forgot there are more of them.
+- It depends on the side lengths :: Lengths do not change the turn. ::: Thought longer sides turn you further.
+~plan Picture walking all the way round the shape, turning at every corner.
 >> [[geo auto 200 180 | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | dash -2.939,-4.045 -2.303,-6.002 | ang -2.939,-4.045 -2.303,-6.002 2.939,-4.045 | dash 2.939,-4.045 4.996,-4.045 | ang 2.939,-4.045 4.996,-4.045 4.755,1.545 | dash 4.755,1.545 5.391,3.502 | ang 4.755,1.545 5.391,3.502 0,5 | dash 0,5 -1.664,6.209 | ang 0,5 -1.664,6.209 -4.755,1.545 | dash -4.755,1.545 -6.419,0.336 | ang -4.755,1.545 -6.419,0.336 -2.939,-4.045]] || Walking once around the polygon turns you through all the exterior angles: one full turn, 360°.
 >> Exterior angle sum $= 360^\circ$ || Walk once around the polygon.
+~rule Exterior angles of a polygon | true for $5$ sides or $50$
+~check A square turns $90^\circ$ four times, which is one full turn.
 @@mcq Common mistake
 A student says each angle of a regular pentagon is $540^\circ$. What is wrong?
 
 [[geo auto 200 170 | poly -2.939,-4.045 2.939,-4.045 4.755,1.545 0,5 -4.755,1.545 | ang -2.939,-4.045 -4.755,1.545 2.939,-4.045 ? | ang 2.939,-4.045 -2.939,-4.045 4.755,1.545 ? | ang 4.755,1.545 2.939,-4.045 0,5 ? | ang 0,5 4.755,1.545 -4.755,1.545 ? | ang -4.755,1.545 0,5 -2.939,-4.045 ?]]
 
 * $540^\circ$ is the total, so each angle is $108^\circ$ :: Divide by the $5$ equal angles.
-- Each angle is $72^\circ$ :: That is the exterior angle.
-- Each angle is $180^\circ$ :: A pentagon's angles are less than that.
-- Nothing is wrong :: One angle cannot exceed $360^\circ$.
+- Each angle is $72^\circ$ :: That is the exterior angle. ::: Gave the outside turn instead of the inside angle.
+- Each angle is $180^\circ$ :: A pentagon's angles are less than that. ::: Gave each corner a straight line.
+- Nothing is wrong :: One angle cannot exceed $360^\circ$. ::: Took the whole total for one corner.
+~plan The $540^\circ$ belongs to all five corners together. A regular pentagon shares it equally.
 >> $540 \div 5 = 108$ || Divide the sum by the number of angles.
+~rule Angle sum of a polygon | $5$ sides give $540^\circ$
+~check Five angles of $108^\circ$ make $540^\circ$.
 ?? (5-2)*180==540 and 540//5==108
 @@frq Basic | Angle sum
 (a) [2] Find the sum of the interior angles of an octagon.
+~plan An octagon has $8$ sides, so it splits into $6$ triangles from one corner.
 >> [[geo auto 200 180 | poly -1.913,-4.619 1.913,-4.619 4.619,-1.913 4.619,1.913 1.913,4.619 -1.913,4.619 -4.619,1.913 -4.619,-1.913 | dash -1.913,-4.619 4.619,-1.913 | dash -1.913,-4.619 4.619,1.913 | dash -1.913,-4.619 1.913,4.619 | dash -1.913,-4.619 -1.913,4.619 | dash -1.913,-4.619 -4.619,1.913]] || An octagon splits into 8 − 2 = 6 triangles.
->> $S = (8 - 2) \cdot 180$ || Use $n = 8$. || M1
->> $S = 1080^\circ$ || Work out the product. || A1
+>> Sum $= (8 - 2) \cdot 180$ || Use $8$ sides. || M1
+~rule Angle sum of a polygon | $8$ sides
+>> $1080^\circ$ || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check Count them in the picture: six triangles of $180^\circ$ each.
 = $1080^\circ$
 ?? (8-2)*180==1080
 (b) [2] Find one exterior angle of a regular octagon.
+~plan The eight outside turns are equal, and together they make one full turn.
 >> [[geo auto 200 180 | poly -1.913,-4.619 1.913,-4.619 4.619,-1.913 4.619,1.913 1.913,4.619 -1.913,4.619 -4.619,1.913 -4.619,-1.913 | dash 1.913,-4.619 4.974,-4.619 | ang 1.913,-4.619 4.974,-4.619 4.619,-1.913 ?]] || An exterior angle is between one side and the next side extended.
 >> $360 \div 8$ || Share the full turn equally. || M1
+~rule Exterior angles of a polygon | $8$ equal turns
 >> $45^\circ$ || Work out the quotient. || A1
+~skip rule: the last step is arithmetic
+~check The inside angle is then $135^\circ$, and $8 \times 135 = 1080$.
 = $45^\circ$
 ?? 360//8==45
 @@frq On-level | Missing angle
@@ -188,30 +262,44 @@ A hexagon has five angles of $144^\circ$, $90^\circ$, $132^\circ$, $108^\circ$ a
 [[geo auto 280 230 | poly 0,0 5,0 5,3 2.473,5.275 -0.991,3.275 -1.035,0.752 | ang 0,0 -1.035,0.752 5,0 144° | ang 5,0 0,0 5,3 90° | ang 5,3 5,0 2.473,5.275 132° | ang 2.473,5.275 5,3 -0.991,3.275 108° | ang -0.991,3.275 2.473,5.275 -1.035,0.752 121° | ang -1.035,0.752 -0.991,3.275 0,0 ?]]
 
 (a) [3] Find the sixth angle.
->> $S = (6 - 2) \cdot 180 = 720^\circ$ || Find the angle sum first. || M1
+~plan Find what all six angles must add to, then take away the five you know.
+>> Sum $= (6 - 2) \cdot 180 = 720^\circ$ || Find the angle sum first. || M1
+~rule Angle sum of a polygon | $6$ sides
 >> $144 + 90 + 132 + 108 + 121 = 595$ || Add the known angles. || M1
 >> $125^\circ$ || Subtract from $720$. || A1
+~skip rule: the later steps add and subtract
+~check Putting the sixth angle back gives $595 + 125 = 720$.
 = $125^\circ$
 ?? 720-(144+90+132+108+121)==125
 @@frq Advanced | Find the number of sides
 (a) [3] Each interior angle of a regular polygon is $156^\circ$. How many sides does it have?
->> [[geo auto 200 190 | poly -1.04,-4.891 1.04,-4.891 2.939,-4.045 4.33,-2.5 4.973,-0.523 4.755,1.545 3.716,3.346 2.034,4.568 0,5 -2.034,4.568 -3.716,3.346 -4.755,1.545 -4.973,-0.523 -4.33,-2.5 -2.939,-4.045 | ang 1.04,-4.891 -1.04,-4.891 2.939,-4.045 156° | dash 1.04,-4.891 2.912,-4.891 | ang 1.04,-4.891 2.912,-4.891 2.939,-4.045]] || Extend one side. The exterior angle is 180° − 156° = 24°.
+~plan The exterior angle is easy to find, and all of them total $360^\circ$. Method 2 uses the interior sum instead.
+>> [[geo auto 200 190 | poly -1.04,-4.891 1.04,-4.891 2.939,-4.045 4.33,-2.5 4.973,-0.523 4.755,1.545 3.716,3.346 2.034,4.568 0,5 -2.034,4.568 -3.716,3.346 -4.755,1.545 -4.973,-0.523 -4.33,-2.5 -2.939,-4.045 | ang 1.04,-4.891 -1.04,-4.891 2.939,-4.045 156° | dash 1.04,-4.891 2.912,-4.891 | ang 1.04,-4.891 2.912,-4.891 2.939,-4.045 | name 0,0 n sides]] || Extend one side. The exterior angle is 180° − 156° = 24°.
 # Method 1: Exterior angles
 >> Exterior angle $= 24^\circ$ || Subtract $156$ from $180$. || M1
->> $n = \dfrac{360}{24}$ || Exterior angles add to $360^\circ$. || M1
+~rule Angles on a straight line | next to $156^\circ$
+>> $n = \dfrac{360}{24}$ || Let $n$ be the number of sides, and count the turns. || M1
+~rule Exterior angles of a polygon | $n$ turns of $24^\circ$
 >> $n = 15$ || Work out the quotient. || A1
 # Method 2: Interior sum
 >> $(n - 2) \cdot 180 = 156n$ || Write the sum two ways. || M1
+~rule Angle sum of a polygon | $n$ angles of $156^\circ$
 >> $24n = 360$ || Multiply out and collect $n$. || M1
 >> $n = 15$ || Divide by $24$. || A1
+~skip rule: the later steps solve an equation
+~check Fifteen turns of $24^\circ$ make $360^\circ$.
 = $15$
 ?? (15-2)*180==156*15
 (b) [3] The angles of a quadrilateral are $x$, $2x$, $2x$ and $(x + 30)$ degrees. Find the largest.
 
 [[geo auto 260 200 | poly 0,0 6,0 7.71,4.698 4.926,7.035 | ang 0,0 4.926,7.035 6,0 x° | ang 6,0 0,0 7.71,4.698 2x° | ang 7.71,4.698 6,0 4.926,7.035 2x° | ang 4.926,7.035 7.71,4.698 0,0 (x + 30)°]]
->> $6x + 30 = 360$ || A quadrilateral has angle sum $360^\circ$. || M1
+~plan The four corners of a quadrilateral add to $360^\circ$. Solve for $x$, then pick the largest expression.
+>> $6x + 30 = 360$ || Add the four expressions. || M1
+~rule Angle sum of a quadrilateral | $x + 2x + 2x + (x + 30)$
 >> $x = 55$ || Subtract $30$, then divide by $6$. || A1
 >> $110^\circ$ || The largest is $2x$. || A1
+~skip rule: the later steps solve and substitute
+~check The angles $55^\circ, 110^\circ, 110^\circ$ and $85^\circ$ total $360^\circ$.
 = $110^\circ$
 ?? 55+110+110+85==360
 
@@ -220,21 +308,29 @@ Use matching angles to show triangles are similar, then find lengths you cannot 
 @@mcq Key idea
 Two triangles are similar if
 * two angles of one equal two angles of the other :: The third angles must then match too.
-- one angle of one equals one angle of the other :: One pair of angles is not enough.
-- both have a $90^\circ$ angle :: Another pair of angles is needed.
-- they have one equal side :: A single side fixes no shape.
+- one angle of one equals one angle of the other :: One pair of angles is not enough. ::: Stopped after a single pair.
+- both have a $90^\circ$ angle :: Another pair of angles is needed. ::: Treated a shared right angle as enough.
+- they have one equal side :: A single side fixes no shape. ::: Relied on a length, which says nothing about shape.
+~plan Similar means the same shape, and the angles decide the shape. How many pairs must you check?
 >> [[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | ang 0,0 2.962,3.53 5,0 50° | ang 5,0 0,0 2.962,3.53 60° | poly 8,0 16,0 12.739,5.648 | ang 8,0 12.739,5.648 16,0 50° | ang 16,0 8,0 12.739,5.648 60°]] || Two pairs of equal angles, so the triangles have the same shape.
->> Two pairs of equal angles are enough || Recall the angle-angle rule.
+>> Two pairs of equal angles are enough || Recall the shortest test for similar triangles.
+~rule Angle-angle similarity | $50^\circ$ and $60^\circ$ appear in both
+~check The third angles are then both $70^\circ$ without any extra work.
 @@mcq First step
 One triangle has angles $50^\circ$ and $60^\circ$. Another has $60^\circ$ and $70^\circ$. Are they similar?
 
 [[geo auto 320 180 | poly 0,0 7,0 4.147,4.942 | ang 0,0 4.147,4.942 7,0 50° | ang 7,0 0,0 4.147,4.942 60° | poly 10,0 17,0 14.293,7.436 | ang 10,0 14.293,7.436 17,0 60° | ang 17,0 10,0 14.293,7.436 70°]]
 
 * Yes :: The third angle of the first is $70^\circ$.
-- No, the angles listed differ :: Find the third angle of each first.
-- Only if the sides are equal :: Similar triangles can differ in size.
-- Not enough information :: Two angles fix the third.
->> $180 - 50 - 60 = 70$ || Find the missing angle.
+- No, the angles listed differ :: Find the third angle of each first. ::: Compared only the two angles that were written down.
+- Only if the sides are equal :: Similar triangles can differ in size. ::: Asked for congruence.
+- Not enough information :: Two angles fix the third. ::: Forgot that the third angle can be worked out.
+~plan Do not compare the listed angles yet. Complete each set of three first.
+>> $180 - 50 - 60 = 70$ || Find the missing angle of the first triangle.
+~rule Angle sum of a triangle | first triangle
+>> $180 - 60 - 70 = 50$, so both have $50^\circ$, $60^\circ$, $70^\circ$ || Complete the second and compare.
+~rule Angle-angle similarity | the sets match
+~check Both triangles contain $60^\circ$ and $70^\circ$, which already settles it.
 ?? 180-50-60==70
 @@mcq Common mistake
 Triangles have angles $90^\circ, 41^\circ$ and $90^\circ, 48^\circ$. A student says they are similar because both are right triangles. What is wrong?
@@ -242,19 +338,29 @@ Triangles have angles $90^\circ, 41^\circ$ and $90^\circ, 48^\circ$. A student s
 [[geo auto 320 180 | poly 0,0 7,0 7,6.085 | rt 7,0 0,0 7,6.085 | ang 0,0 7,6.085 7,0 41° | poly 11,0 17.5,0 17.5,7.219 | rt 17.5,0 11,0 17.5,7.219 | ang 11,0 17.5,7.219 17.5,0 48°]]
 
 * The acute angles do not match: $41, 49$ against $48, 42$ :: All three angles must match.
-- Right triangles are never similar :: They are when an acute angle matches.
-- The sides must be equal :: Sides only need to be proportional.
-- Nothing is wrong :: One shared angle is not enough.
+- Right triangles are never similar :: They are when an acute angle matches. ::: Overcorrected: many right triangles are similar.
+- The sides must be equal :: Sides only need to be proportional. ::: Asked for equal sides, which is congruence.
+- Nothing is wrong :: One shared angle is not enough. ::: Took one shared angle as proof.
+~plan Complete both triangles, then compare all three angles.
+>> $180 - 90 - 41 = 49$ and $180 - 90 - 48 = 42$ || Find the third angle of each.
+~rule Angle sum of a triangle | both have a $90^\circ$ angle
 >> $49 \ne 48$ || Compare all the angles.
+~rule Angle-angle similarity | only the right angles match
+~check One is $90, 41, 49$ and the other $90, 48, 42$, so there is no second pair.
 @@frq Basic | Check the angles
 Triangle $A$ has angles $34^\circ$ and $79^\circ$. Triangle $B$ has angles $79^\circ$ and $67^\circ$.
 
 [[geo auto 320 180 | poly 0,0 8,0 7.073,4.771 | ang 0,0 7.073,4.771 8,0 34° | ang 8,0 0,0 7.073,4.771 79° | poly 11,0 18,0 15.801,11.311 | ang 11,0 15.801,11.311 18,0 67° | ang 18,0 11,0 15.801,11.311 79° | name 4,-2.6 A | name 14.5,-2.6 B]]
 
 (a) [3] Are the triangles similar? Explain.
->> Third angle of $A$: $180 - 34 - 79 = 67^\circ$ || Use the angle sum. || M1
+~plan Find the missing angle in each triangle before comparing.
+>> Third angle of $A$: $180 - 34 - 79 = 67^\circ$ || Complete triangle $A$. || M1
+~rule Angle sum of a triangle | triangle $A$
 >> Third angle of $B$: $34^\circ$ || Do the same for $B$. || A1
 >> Similar, because all angles match || Two matching pairs are enough. || R1
+~rule Angle-angle similarity | $34^\circ$ and $79^\circ$ are in both
+~skip rule: the second step repeats the first
+~check Both lists read $34^\circ, 67^\circ, 79^\circ$.
 = Similar
 ?? sorted([34,79,180-34-79])==sorted([79,67,180-79-67])
 @@frq On-level | A tree
@@ -263,9 +369,14 @@ A $1.5$ m stick casts a $2$ m shadow. At the same time a tree casts a $14$ m sha
 [[geo auto 320 180 | poly 0,0 3,0 3,2.25 | rt 3,0 0,0 3,2.25 | side 3,0 0,0 2 m | side 3,2.25 3,0 1.5 m | poly 6,0 17,0 17,8.25 | rt 17,0 6,0 17,8.25 | side 17,0 6,0 14 m | side 17,8.25 17,0 h]]
 
 (a) [3] Find the height of the tree.
+~plan Sunlight arrives at the same angle everywhere, so the stick and the tree make triangles of one shape.
 >> The two triangles are similar: each has a right angle and the same sun angle || Explain why a proportion applies. || R1
->> $\dfrac{h}{14} = \dfrac{1.5}{2}$ || Match height with shadow. || M1
+~rule Angle-angle similarity | the right angle and the sun angle
+>> $\dfrac{h}{14} = \dfrac{1.5}{2}$ || Let $h$ be the tree's height in meters, and match height with shadow. || M1
+~rule Similar figures | height over shadow in both
 >> $h = 10.5$ m || Multiply by $14$. || A1
+~skip rule: the last step solves the proportion
+~check Each height is three quarters of its shadow.
 = $10.5$ m
 ?? R(15,10)/2*14==R(105,10)
 @@frq Advanced | Across a river
@@ -274,13 +385,21 @@ A $1.5$ m stick casts a $2$ m shadow. At the same time a tree casts a $14$ m sha
 
 In the diagram, $AB = 40$ m, $BC = 25$ m and $BE = 80$ m. $BC$ and $ED$ are both perpendicular to $AE$.
 (a) [2] Explain why triangles $ABC$ and $AED$ are similar.
+~plan Look for two angles that both triangles have. Point $A$ is a corner of each.
 >> They share $\angle A$ || Look for a common angle. || A1
->> Each has a right angle, so two angle pairs match || Use the angle-angle rule. || R1
+>> Each has a right angle, so two angle pairs match || Count the second pair. || R1
+~rule Angle-angle similarity | $\angle A$ and the right angles
+~skip rule: the first step names one pair
+~check $BC$ and $ED$ both stand upright on $AE$, so the third angles match too.
 = Angle-angle
 ?? True
 (b) [3] Find $ED$.
->> $AE = 40 + 80 = 120$ m || Use the whole base of the larger triangle. || M1
+~plan Use the whole of $AE$ for the large triangle, not just $BE$.
+>> $AE = 40 + 80 = 120$ m || Find the base of the larger triangle. || M1
 >> $\dfrac{ED}{25} = \dfrac{120}{40}$ || Match heights with bases. || M1
+~rule Similar figures | large over small for both
 >> $ED = 75$ m || Multiply by $25$. || A1
+~skip rule: the other steps add and solve
+~check The large triangle is $3$ times the small one, and $3 \times 25 = 75$.
 = $75$ m
 ?? 25*R(120,40)==75

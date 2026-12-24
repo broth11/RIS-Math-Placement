@@ -427,6 +427,7 @@ From a cliff, the depression to a boat is $20^\circ$. What is the angle of eleva
 >> [[geo auto 300 150 | seg 0,0 0,5 | seg 0,0 14,0 | seg 0,5 13.74,0 | dash 0,5 9,5 | ang 0,5 9,5 13.74,0 20° | ang 13.74,0 0,5 0,0 20°]] || The horizontal lines are parallel, so the two angles are alternate angles.
 >> Alternate angles are equal, so the elevation is $20^\circ$ || Copy the angle down to the boat.
 ~rule Alternate angles
+~why A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
 ~check The same straight line must be equally steep seen from either end.
 @@mcq First step
 A tree casts a $15$ m shadow and the sun's elevation is $50^\circ$. Which gives the height?
@@ -466,6 +467,7 @@ A lighthouse top is $60$ m above sea level. The angle of depression of a boat is
 >> [[geo auto 320 170 | seg 0,0 22,0 | bold 0,0 0,7 | seg 0,7 20,0 | dash 0,7 14,7 | ang 0,7 14,7 20,0 8° | ang 20,0 0,7 0,0 8° | dot 20,0 | side 0,7 0,0 60 m | side 20,0 0,0 d | tag 20,0 s boat | tag 11,-4.2 s Not to scale]] || Let $d$ be the horizontal distance. The angle at the boat equals the angle of depression.
 >> The angle at the boat is $8^\circ$ || The horizontal at the top is parallel to the sea, so copy the angle down. || M1
 ~rule Alternate angles
+~why A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
 >> $d = \dfrac{60}{\tan 8^\circ}$ || From the boat, $\tan 8^\circ = \dfrac{60}{d}$. Rearrange for $d$. || M1
 ~rule Tangent ratio | opposite $60$, adjacent $d$
 >> $d = 427$ m || Use the calculator in degree mode. || A1
@@ -477,6 +479,7 @@ A lighthouse top is $60$ m above sea level. The angle of depression of a boat is
 >> [[geo auto 340 190 | seg 0,0 22,0 | bold 0,0 0,8 | seg 0,8 20,0 | seg 0,8 10,0 | dash 0,8 16,8 | ang 20,0 0,8 0,0 8° | ang 10,0 0,8 0,0 15° | dot 20,0 10,0 | side 0,8 0,0 60 m | side 10,0 0,0 d₂ | tag 11,-3.6 s Not to scale]] || Let $d_2$ be the distance to the second boat. Each angle of depression is copied down to its boat.
 >> $d_2 = \dfrac{60}{\tan 15^\circ} = 223.9$ m || Use the $15^\circ$ at the second boat. || M1A1
 ~rule Alternate angles
+~why A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
 ~rule Tangent ratio | opposite $60$, adjacent $d_2$
 >> $427 - 223.9 = 203$ m || Both boats are on the same side, so subtract their distances. || A1
 ~check A steeper depression means a nearer boat, and $223.9 < 427$.
@@ -492,6 +495,7 @@ From the top of an $85$ m building, the angles of depression of two parked cars 
 >> [[geo auto 360 200 | seg 0,0 226,0 | seg 66.4,0 66.4,85 | seg 66.4,85 0,0 | seg 66.4,85 226,0 | dash 0,85 226,85 | rt 66.4,0 226,0 66.4,85 | ang 66.4,85 0,85 0,0 52° | ang 66.4,85 226,0 226,85 28° | ang 0,0 66.4,0 66.4,85 52° | ang 226,0 66.4,85 66.4,0 28° | side 66.4,85 66.4,0 85 m | side 66.4,0 0,0 a | side 226,0 66.4,0 b | tag 66.4,85 n T | tag 0,0 w A | tag 226,0 e B | tag 66.4,0 s F]] || Let $a$ and $b$ be the distances from $F$, the foot of the building, to the cars at $A$ and $B$. The angles at the cars equal the angles of depression.
 >> $a = \dfrac{85}{\tan 52^\circ} = 66.41$ m || In the left triangle, $85$ m faces the $52^\circ$ angle and $a$ touches it. || M1A1
 ~rule Alternate angles | the horizontal at $T$ is parallel to the ground
+~why A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
 ~rule Tangent ratio | opposite $85$, adjacent $a$
 >> $b = \dfrac{85}{\tan 28^\circ} = 159.86$ m || Do the same in the right triangle with $28^\circ$. || A1
 ~rule Tangent ratio | opposite $85$, adjacent $b$
