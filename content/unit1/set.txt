@@ -1,39 +1,53 @@
 @@mcq 1 | Common mistake
 What is the value of $6 - 2(-3)^2$?
 * $-12$ :: Square first to get 9, multiply by 2, then subtract from 6.
-- $24$ :: This squares 3 as $-9$. The brackets mean that $-3$ is squared, which gives $+9$.
-- $36$ :: This subtracts before multiplying. $6 - 2$ comes last, not first.
-- $-30$ :: This squares $2 \times (-3)$ as a whole. The exponent belongs to the bracket only.
->> $6 - 2(9)$ || Exponent first. The brackets show that all of $-3$ is squared: $(-3)(-3) = 9$.
->> $6 - 18$ || Multiply before you subtract.
+- $24$ :: This squares 3 as $-9$. The brackets mean that $-3$ is squared, which gives $+9$. ::: Squared $-3$ to a negative number, but a negative times a negative is positive.
+- $36$ :: This subtracts before multiplying. $6 - 2$ comes last, not first. ::: Subtracted $2$ from $6$ before multiplying.
+- $-30$ :: This squares $2 \times (-3)$ as a whole. The exponent belongs to the bracket only. ::: Multiplied the $2$ into the bracket before squaring.
+~plan Settle the order before calculating: the bracket is squared, then multiplied, and the subtraction waits until last.
+>> $6 - 2(9)$ || Work out the square.
+~rule Order of operations | the power comes first: $(-3)^2 = 9$
+>> $6 - 18$ || Multiply.
+~rule Order of operations | multiply before subtracting
 >> $-12$ || Subtract.
+~check Put the product back: $-12 + 18 = 6$.
 @@mcq 2,3 | Conclusion
 Which number is the largest?
 * $\sqrt{90}$ :: 90 is between 81 and 100, so its root is between 9 and 10.
-- $8.9 \times 10^0$ :: $10^0 = 1$, so this is 8.9, which is less than 9.
-- $\sqrt[3]{125}$ :: This is 5.
-- $9.9 \times 10^{-1}$ :: This is 0.99. A negative exponent makes the number smaller.
+- $8.9 \times 10^0$ :: $10^0 = 1$, so this is 8.9, which is less than 9. ::: Read $10^0$ as making the number bigger, although it equals $1$.
+- $\sqrt[3]{125}$ :: This is 5. ::: Judged by the large number under the root instead of its cube root.
+- $9.9 \times 10^{-1}$ :: This is 0.99. A negative exponent makes the number smaller. ::: Compared the front numbers and ignored the negative power.
+~plan The four numbers are in different forms. Put each one in the same form, as a rough decimal.
 >> [[nl 0 10 1 | {0.99} U {5} U {8.9} U {9.487}]] || In order: 0.99, 5, 8.9 and √90, which is about 9.49.
->> $\sqrt{81} < \sqrt{90} < \sqrt{100}$, so $9 < \sqrt{90} < 10$ || Compare $90$ with the nearest perfect squares.
+>> $\sqrt{81} < \sqrt{90} < \sqrt{100}$, so $9 < \sqrt{90} < 10$ || Trap $\sqrt{90}$ between two whole numbers.
+~rule Roots keep order | $81 < 90 < 100$
 >> $\sqrt{90}$ is the largest || Every other number is less than $9$.
+~check Compare squares instead: $90$ beats $8.9^2 = 79.21$ and $5^2 = 25$, and $0.99^2$ is below $1$.
 @@mcq 4 | Key idea
 For which value of $k$ does $kx + 3 = 4x - 1$ have no solution?
 * $k = 4$ :: The $x$-terms cancel and leave $3 = -1$, which is false.
-- $k = 0$ :: This gives $3 = 4x - 1$, which has the solution $x = 1$.
-- $k = -4$ :: This gives $-4x + 3 = 4x - 1$, which has the solution $x = \frac{1}{2}$.
-- $k = 3$ :: This gives $3x + 3 = 4x - 1$, which has the solution $x = 4$.
+- $k = 0$ :: This gives $3 = 4x - 1$, which has the solution $x = 1$. ::: Thought that removing $x$ from one side removes the solution.
+- $k = -4$ :: This gives $-4x + 3 = 4x - 1$, which has the solution $x = \frac{1}{2}$. ::: Chose the opposite coefficient, which still leaves $x$ in the equation.
+- $k = 3$ :: This gives $3x + 3 = 4x - 1$, which has the solution $x = 4$. ::: Picked the number that stands alone on the left.
+~plan No solution means the two sides are parallel lines: the same number of $x$'s, but different constants.
 >> [[plot -4 4 -7 9 | grid | line 4,3 | dash 4,-1]] || With k = 4 the two lines are parallel.
->> $4x + 3 = 4x - 1$ || The $x$-terms cancel only when their coefficients are equal, so try $k = 4$.
->> $3 = -1$, which is false || Subtract $4x$ from both sides. There is no solution.
+>> $4x + 3 = 4x - 1$ || Make the $x$-terms match by trying $k = 4$.
+>> $3 = -1$, which is false || Subtract $4x$ from both sides.
+~rule Variable cancels out | a false statement is left
+~check With $k = 4$ the left side stays $4$ above the right side, whatever $x$ is.
 @@mcq 5 | First step
 What is the best first step for solving $\dfrac{x - 1}{4} = \dfrac{x}{6} + 1$?
 * Multiply every term by 12 :: 12 is the lowest common denominator, and this clears both fractions.
-- Cross multiply to get $6(x - 1) = 4x + 1$ :: The right side has two terms, so it isn't a proportion.
-- Subtract 1 from both tops :: The 1 on the right is a separate term, not part of a top.
-- Multiply every term by 10 :: 4 and 6 don't both divide into 10.
->> $12 \cdot \frac{x - 1}{4} = 12 \cdot \frac{x}{6} + 12 \cdot 1$ || The lowest common multiple of $4$ and $6$ is $12$. Multiply every term, including the $1$.
+- Cross multiply to get $6(x - 1) = 4x + 1$ :: The right side has two terms, so it isn't a proportion. ::: Cross multiplied although the right side is a sum, and lost the $1$.
+- Subtract 1 from both tops :: The 1 on the right is a separate term, not part of a top. ::: Treated the separate $1$ as part of the numerators.
+- Multiply every term by 10 :: 4 and 6 don't both divide into 10. ::: Added the denominators instead of finding a common multiple.
+~plan The right side has two terms, so clear both denominators by multiplying the whole equation.
+>> $12 \cdot \frac{x - 1}{4} = 12 \cdot \frac{x}{6} + 12 \cdot 1$ || Multiply every term by $12$, including the $1$.
+~rule Least common denominator | $4$ and $6$ both divide into $12$
 >> $3(x - 1) = 2x + 12$ || Cancel the denominators.
 >> $3x - 3 = 2x + 12$, so $x = 15$ || Expand, subtract $2x$, then add $3$.
+~rule Distributive property | $3$ multiplies both $x$ and $-1$
+~check Substituting $15$ gives $3.5$ on the left, matching $2.5$ plus $1$ on the right.
 @@mcq 6,7 | Common mistake
 Which step contains the mistake?
 
@@ -43,224 +57,356 @@ Step 1: $-3x > 12$
 
 Step 2: $x > -4$
 * Step 2, because the sign should flip :: Dividing by $-3$ reverses the order, so $x < -4$.
-- Step 1, because 8 should be added :: Subtracting 8 from both sides is correct.
-- Step 2, because $12 \div (-3)$ is 4 :: A positive divided by a negative is negative.
-- There is no mistake :: Test $x = 0$: $8 > 20$ is false, but 0 is in the final answer.
+- Step 1, because 8 should be added :: Subtracting 8 from both sides is correct. ::: Tried to remove the $8$ by adding it, which would not cancel it.
+- Step 2, because $12 \div (-3)$ is 4 :: A positive divided by a negative is negative. ::: Forgot that a positive divided by a negative is negative.
+- There is no mistake :: Test $x = 0$: $8 > 20$ is false, but 0 is in the final answer. ::: Did not notice that dividing by a negative reverses the order.
+~plan Redo each step yourself and compare. Look closely wherever a negative number divides.
 >> [[nl -10 2 1 | (-oo,-4)]]
->> $-3x > 12$ || Step 1 is correct: subtract $8$ from both sides.
->> $x < -4$ || Divide by $-3$. It is negative, so the sign must flip. Step 2 did not do this.
->> $x = -5$: $\; 8 - 3(-5) = 23 > 20$ || Check with a number below $-4$. It works.
+>> $-3x > 12$ || Subtract $8$ from both sides. This agrees with Step 1.
+~rule Adding to both sides | subtracting $8$ keeps $>$
+>> $x < -4$ || Divide by $-3$. Step 2 failed to turn the sign here.
+~rule Multiplying by a negative number | $c = -3$, so $>$ becomes $<$
+~check The value $-5$ gives $23 > 20$, true. The value $0$ gives $8 > 20$, false, yet Step 2 includes it.
 @@mcq 8,9 | Key idea
 Which compound inequality matches $[-5, 2)$?
 * $x \ge -5$ and $x < 2$ :: One interval is an overlap, which means AND. The square bracket includes $-5$.
-- $x \ge -5$ or $x < 2$ :: OR would cover the whole number line.
-- $x > -5$ and $x \le 2$ :: The endpoints are the wrong way round.
-- $x \le -5$ or $x > 2$ :: This is the part outside.
+- $x \ge -5$ or $x < 2$ :: OR would cover the whole number line. ::: Joined the two with OR, which every number satisfies.
+- $x > -5$ and $x \le 2$ :: The endpoints are the wrong way round. ::: Matched each bracket to the wrong sign.
+- $x \le -5$ or $x > 2$ :: This is the part outside. ::: Described the numbers outside the interval.
+~plan An interval is one unbroken stretch, so both end conditions hold together. Read each bracket for its sign.
 >> [[nl -7 5 1 | [-5,2)]]
 >> Square bracket at $-5$: $\; x \ge -5$. Round bracket at $2$: $\; x < 2$ || Read each end of the interval.
->> $x \ge -5$ and $x < 2$, or $-5 \le x < 2$ || One interval is an overlap, so the joining word is AND.
+~rule Interval notation | $[$ includes $-5$ and $)$ leaves out $2$
+>> $x \ge -5$ and $x < 2$, or $-5 \le x < 2$ || Join the two with AND, since one stretch is an overlap.
+~rule Compound inequality | AND keeps the overlap
+~check The number $-5$ passes both conditions, $2$ fails the second, and $-6$ fails the first.
 @@mcq 10 | Conclusion
 Two conditions are $x > a$ and $x < b$, and together they have no solution. What must be true?
 * $a \ge b$ :: Then no number is above $a$ and below $b$ at once.
-- $a < b$ :: Then every number between $a$ and $b$ works.
-- $a = b$ only :: This gives no solution, but so does any $a$ greater than $b$.
-- $a$ and $b$ are both negative :: Their signs don't matter. Only their order does.
+- $a < b$ :: Then every number between $a$ and $b$ works. ::: Described exactly the case that does have solutions.
+- $a = b$ only :: This gives no solution, but so does any $a$ greater than $b$. ::: Caught the case where the ends meet but missed those farther apart.
+- $a$ and $b$ are both negative :: Their signs don't matter. Only their order does. ::: Let the signs of the numbers decide instead of their order.
+~plan No solution means no number lies above $a$ and also below $b$. Picture where $a$ must sit compared with $b$.
 >> [[nl 0 9 1 | x > 6: (6,oo) | x < 3: (-oo,3) | AND: none]] || An example with a = 6 and b = 3.
->> $a < b$: the numbers between $a$ and $b$ work || There is an overlap only in this case.
->> $a = b$: $\; x > a$ and $x < a$ has no solution || Test the endpoint.
->> $a \ge b$ || No solution means that there is no overlap.
+>> $a < b$: the numbers between $a$ and $b$ work || Rule out this order, which leaves an overlap.
+~rule Compound inequality | AND needs an overlap
+>> $a = b$: $\; x > a$ and $x < a$ has no solution || Test the case where the two ends meet.
+>> $a \ge b$ || Include every order that leaves no overlap.
+~check Take $a = b = 2$: nothing is both above and below $2$. Take $a = 1$, $b = 2$: then $1.5$ fits.
 @@mcq 11 | Definition
 On a number line, the solutions of $|x + 6| = 2$ are the points that are
 * 2 units from $-6$ :: $|x + 6| = |x - (-6)|$, so the center is $-6$.
-- 2 units from 6 :: That would be $|x - 6| = 2$.
-- 6 units from 2 :: The center and the distance are swapped.
-- 6 units from $-2$ :: The number inside gives the center, not the distance.
+- 2 units from 6 :: That would be $|x - 6| = 2$. ::: Took the sign written inside the bars as the sign of the center.
+- 6 units from 2 :: The center and the distance are swapped. ::: Swapped the center and the distance.
+- 6 units from $-2$ :: The number inside gives the center, not the distance. ::: Used the number inside the bars as the distance.
+~plan Rewrite the sum inside the bars as a difference, so that the center can be read off.
 >> [[nl -10 0 1 | {-8} U {-6} U {-4}]]
->> $|x + 6| = |x - (-6)|$ || Write the inside as a subtraction to see the center.
->> $x$ is $2$ units from $-6$ || $|x - a|$ is the distance from $x$ to $a$.
+>> $|x + 6| = |x - (-6)|$ || Write the inside as a subtraction.
+~rule Distance on a number line | $c = -6$
+>> $x$ is $2$ units from $-6$ || Read the equation as a sentence.
 >> $-6 + 2 = -4$ and $-6 - 2 = -8$ || Go $2$ units each way to find the points.
+~check Put the points back: $|-4 + 6|$ is $2$, and so is $|-8 + 6|$.
 @@mcq 12 | First step
 You solve $|x + 1| = 4x - 2$ and get two possible answers. What must you do next?
 * Substitute both into the original equation :: The right side could be negative for one of them, which would make it extraneous.
-- Reject the smaller one :: Size doesn't decide. The check does.
-- Reject any negative one :: A negative $x$ can be a solution. What can't be negative is the right side.
-- Write both as the solution :: One of them may not solve the original equation.
+- Reject the smaller one :: Size doesn't decide. The check does. ::: Chose which answer to drop by its size, without testing.
+- Reject any negative one :: A negative $x$ can be a solution. What can't be negative is the right side. ::: Rejected by the sign of $x$, although it is the right side that matters.
+- Write both as the solution :: One of them may not solve the original equation. ::: Trusted both cases without substituting.
+~plan Ask what an absolute value can never be, and what that means for the right side $4x - 2$.
 >> [[plot -4 5 -5 7 | grid | fn abs(x+1) | dash 4,-2 | pt 1,2 e (1, 2)]] || The graphs meet only once, although the algebra gives two possible answers.
->> $x + 1 = 4x - 2$ gives $x = 1$, and $x + 1 = -(4x - 2)$ gives $x = \frac{1}{5}$ || These are the two possible answers.
->> $x = 1$: $\; |2| = 2$ and $4(1) - 2 = 2$ || The sides are equal, so keep it.
->> $x = \frac{1}{5}$: $\; \frac{6}{5}$ but $\frac{4}{5} - 2 = -\frac{6}{5}$ || The sides are different, so reject it.
+>> $x + 1 = 4x - 2$ gives $x = 1$, and $x + 1 = -(4x - 2)$ gives $x = \frac{1}{5}$ || Find the two possible answers.
+~rule Absolute value equation | $A = x + 1$, $k = 4x - 2$
+>> $x = 1$: $\; |2| = 2$ and $4(1) - 2 = 2$ || Substitute. The sides are equal, so keep it.
+~rule Solution of an equation | substitute $x = 1$
+>> $x = \frac{1}{5}$: $\; \frac{6}{5}$ but $\frac{4}{5} - 2 = -\frac{6}{5}$ || Substitute. The sides differ, so reject it.
+~rule Solution of an equation | substitute $x = \frac15$
+~check The right side must be at least $0$, so a solution needs $x \ge \dfrac12$. Only $1$ does that.
 @@mcq 13,14 | Key idea
 Which inequality has exactly the solutions $-2 < x < 8$?
 * $|x - 3| < 5$ :: The center is 3 and both ends are 5 away.
-- $|x - 3| > 5$ :: This gives the two outer pieces.
-- $|x - 5| < 3$ :: The center and the distance are swapped. This gives $2 < x < 8$.
-- $|x + 3| < 5$ :: This is centered at $-3$, so it gives $-8 < x < 2$.
+- $|x - 3| > 5$ :: This gives the two outer pieces. ::: Chose the pattern that gives the two outer pieces.
+- $|x - 5| < 3$ :: The center and the distance are swapped. This gives $2 < x < 8$. ::: Swapped the center and the reach.
+- $|x + 3| < 5$ :: This is centered at $-3$, so it gives $-8 < x < 2$. ::: Put the center on the wrong side of zero.
+~plan A single stretch between two ends is a "less than" absolute value, so find its middle and its reach.
 >> [[nl -4 10 1 | (-2,8)]] || The middle is 3, and the ends are 5 away from it.
->> Center: $\frac{-2 + 8}{2} = 3$ || The center is halfway between the ends.
->> Distance: $8 - 3 = 5$ || Find how far each end is from the center.
->> $|x - 3| < 5$ || The solution is the part between the ends, so the distance is "less than".
+>> Center: $\frac{-2 + 8}{2} = 3$ || Find the number halfway between the ends.
+~rule Midpoint on a number line | $p = -2$, $q = 8$
+>> Distance: $8 - 3 = 5$ || Measure from the center to an end.
+>> $|x - 3| < 5$ || Keep the numbers nearer than that to the center.
+~rule Absolute value inside a bound | $A = x - 3$, $k = 5$
+~check The center gives $0 < 5$, and the ends $-2$ and $8$ give exactly $5$, so they are left out.
 @@frq 1 | On-level | Fractions
 (a) [3] Evaluate $\dfrac{7}{8} - \dfrac{2}{3} \times \left(\dfrac{1}{2}\right)^2$. Give a simplified fraction.
->> $\dfrac{7}{8} - \dfrac{2}{3} \times \dfrac{1}{4}$ || Exponent first: $\left(\frac{1}{2}\right)^2 = \frac{1}{4}$. || M1
+~plan Three operations compete here. The square goes first, the product second, and the subtraction last.
+>> $\dfrac{7}{8} - \dfrac{2}{3} \times \dfrac{1}{4}$ || Work out the square. || M1
+~rule Order of operations | powers first: $\left(\frac12\right)^2 = \frac14$
 >> $\dfrac{7}{8} - \dfrac{2}{12} = \dfrac{7}{8} - \dfrac{1}{6}$ || Multiply before you subtract. || A1
->> $\dfrac{21}{24} - \dfrac{4}{24} = \dfrac{17}{24}$ || Use the lowest common denominator of $8$ and $6$, which is $24$. || A1
+~rule Multiplying fractions | $\dfrac{2 \times 1}{3 \times 4}$
+>> $\dfrac{21}{24} - \dfrac{4}{24} = \dfrac{17}{24}$ || Rewrite both over $24$ and subtract. || A1
+~rule Equivalent fractions | $k = 3$ for $\dfrac78$ and $k = 4$ for $\dfrac16$
+~rule Adding fractions | $a = 21$, $b = 4$, $c = 24$
+~check Add the part that was removed: $\dfrac{17}{24} + \dfrac{4}{24} = \dfrac{21}{24}$, which is $\dfrac78$.
 = $\dfrac{17}{24}$
 @@frq 2 | On-level | Roots
 (a) [3] Simplify $\sqrt{27} + 2\sqrt{48}$.
->> $\sqrt{27} = \sqrt{9 \times 3} = 3\sqrt{3}$ || Take the largest perfect square out of $27$. || M1
->> $2\sqrt{48} = 2\sqrt{16 \times 3} = 2 \times 4\sqrt{3} = 8\sqrt{3}$ || Do the same with $48$, and multiply by the $2$ outside. || A1
->> $3\sqrt{3} + 8\sqrt{3} = 11\sqrt{3}$ || Both are multiples of $\sqrt{3}$, so combine them. || A1
+~plan The numbers under the roots differ, so look for a square hidden in each. A shared root should appear.
+>> $\sqrt{27} = \sqrt{9 \times 3} = 3\sqrt{3}$ || Take the largest square out of $27$. || M1
+~rule Product of roots | $a = 9$, $b = 3$
+>> $2\sqrt{48} = 2\sqrt{16 \times 3} = 2 \times 4\sqrt{3} = 8\sqrt{3}$ || Do the same with $48$, and keep the $2$ outside. || A1
+~rule Product of roots | $a = 16$, $b = 3$
+>> $3\sqrt{3} + 8\sqrt{3} = 11\sqrt{3}$ || Combine the two multiples of $\sqrt3$. || A1
+~rule Like radicals | $p = 3$, $q = 8$, $a = 3$
+~check In decimals, $5.196 + 2 \times 6.928 = 19.05$, and $11 \times 1.732 = 19.05$.
 = $11\sqrt{3}$
 @@frq 3 | On-level | Water in a reservoir
 A reservoir holds $4.5 \times 10^{7}$ m³ of water. A city uses $1.5 \times 10^{5}$ m³ each day.
 (a) [2] For how many days would the full reservoir last? Give an ordinary number.
->> $\dfrac{4.5 \times 10^7}{1.5 \times 10^5} = \dfrac{4.5}{1.5} \times 10^{7 - 5}$ || Divide the volume by the amount used each day. Divide the front numbers and subtract the exponents. || M1
->> $= 3 \times 10^2 = 300$ days || Write it as an ordinary number. || A1
+~plan Ask how many daily amounts fit into the whole reservoir, which is a division.
+>> $\dfrac{4.5 \times 10^7}{1.5 \times 10^5} = \dfrac{4.5}{1.5} \times 10^{7 - 5}$ || Divide the volume by the amount used each day. || M1
+~rule Quotient rule | $a = 10$, $m = 7$, $n = 5$
+>> $3 \times 10^2 = 300$ days || Write the result as an ordinary number. || A1
+~check Using $150{,}000$ m³ a day for $300$ days takes $45{,}000{,}000$ m³, the whole reservoir.
 = $300$ days
 (b) [1] The city actually uses $148{,}620$ m³ each day. Round this to 3 significant figures.
->> $\mathbf{148}{,}620 \to 149{,}000$ m³ || The third figure is $8$ and the next digit is $6$, so round up. Fill the other places with zeros. || A1
+~plan Three figures reach as far as the thousands, so the hundreds digit decides.
+>> $\mathbf{148}{,}620 \to 149{,}000$ m³ || Round, then fill the other places with zeros. || A1
+~rule Significant figures | the next digit is $6$, so the $8$ goes up to $9$
+~check The daily use is $380$ from $149{,}000$ but $620$ from $148{,}000$.
 = $149{,}000$ m³
 @@frq 4 | On-level | Solve
 (a) [3] Solve $7 - 2(3x - 4) = 3 - 2x$.
->> $7 - 6x + 8 = 3 - 2x$ || Expand. $-2 \times (-4) = +8$. || M1
+~plan Open the bracket before combining anything, since the $-2$ belongs to both terms inside.
+>> $7 - 6x + 8 = 3 - 2x$ || Expand the bracket. || M1
+~rule Distributive property | $-2$ multiplies both $3x$ and $-4$
 >> $15 - 6x = 3 - 2x$ || Combine $7 + 8$. || A1
 >> $12 = 4x$, so $x = 3$ || Add $6x$ and subtract $3$ on both sides, then divide by $4$. || A1
-!> Check: $7 - 2(5) = -3$ and $3 - 2(3) = -3$.
 >> [[plot -1 6 -12 18 | line -6,15 | dash -2,3 | pt 3,-3 ne (3, −3)]] || The graphs of the two sides meet at x = 3.
+~check Each side of the original comes to $-3$ when $x = 3$.
 = $x = 3$
 @@frq 5 | On-level | Clear the fractions
 (a) [4] Solve $\dfrac{3x + 1}{4} - \dfrac{x}{6} = 2$.
->> $12 \cdot \dfrac{3x + 1}{4} - 12 \cdot \dfrac{x}{6} = 12 \cdot 2$, so $3(3x + 1) - 2x = 24$ || The lowest common denominator is $12$. Multiply every term by it. || M1
+~plan Both fractions go at once if every term is multiplied by a number that $4$ and $6$ divide into.
+>> $12 \cdot \dfrac{3x + 1}{4} - 12 \cdot \dfrac{x}{6} = 12 \cdot 2$, so $3(3x + 1) - 2x = 24$ || Multiply every term by $12$. || M1
+~rule Least common denominator | $12$ for $4$ and $6$
 >> $9x + 3 - 2x = 24$ || Expand the bracket. || A1
+~rule Distributive property | $3$ multiplies both $3x$ and $1$
 >> $7x + 3 = 24$ || Combine $9x - 2x$. || A1
+~rule Like terms | $9x$ and $-2x$
 >> $7x = 21$, so $x = 3$ || Subtract $3$, then divide by $7$. || A1
-!> Check: $\frac{10}{4} - \frac{3}{6} = 2.5 - 0.5 = 2$.
+~check With $x = 3$ the two fractions are $2.5$ and $0.5$, which differ by $2$.
 = $x = 3$
 @@frq 6 | Basic | One step at a time
 (a) [2] Solve $-\dfrac{x}{7} \ge 3$, and state one integer that is a solution.
->> $x \le 3 \times (-7)$, so $x \le -21$ || Multiply both sides by $-7$. It is negative, so the sign flips. || M1
->> $x \le -21$, for example $x = -30$ || Any integer that is $-21$ or less is correct. Check: $\frac{30}{7} = 4.29 \ge 3$. || A1
+~plan $x$ is divided by a negative number, so undoing that reverses the inequality.
+>> $x \le 3 \times (-7)$, so $x \le -21$ || Multiply both sides by $-7$. || M1
+~rule Multiplying by a negative number | $c = -7$, so $\ge$ becomes $\le$
+>> $x \le -21$, for example $x = -30$ || Name any integer that is $-21$ or less. || A1
+~rule Solution of an inequality | $\frac{30}{7}$ is about $4.29$, which is at least $3$
 >> [[nl -35 0 5 | (-oo,-21]]]
+~check The boundary $-21$ gives exactly $3$, while $0$ gives $0 \ge 3$, false.
 = $x \le -21$, for example $x = -30$
 @@frq 7 | On-level | Brackets
 (a) [3] Solve $4(x + 2) < 3x - 2(1 - x)$.
->> $4x + 8 < 3x - 2 + 2x$ || Expand both brackets. $-2 \times (-x) = +2x$. || M1
+~plan There are two brackets, one with a minus sign in front. Expand both before gathering terms.
+>> $4x + 8 < 3x - 2 + 2x$ || Expand both brackets. || M1
+~rule Distributive property | $-2$ multiplies both $1$ and $-x$
 >> $4x + 8 < 5x - 2$ || Combine $3x + 2x$. || A1
+~rule Like terms | $3x$ and $2x$
 >> $10 < x$, so $x > 10$ || Subtract $4x$ and add $2$ on both sides, then write $x$ first. || A1
+~rule Adding to both sides | adding and subtracting keep the sign
 >> [[nl 0 20 2 | (10,oo)]]
+~check At $x = 11$ the sides are $52$ and $53$, so the left is smaller. At $x = 10$ both are $48$.
 = $x > 10$
 @@frq 8 | Basic | Three forms
 Here is the graph of a set.
 
 [[nl -5 7 | [-3,4)]]
 (a) [2] Write the set as an inequality and as an interval.
->> $-3 \le x < 4$ || The closed circle includes $-3$. The open circle leaves out $4$. || A1
->> $[-3, 4)$ || A closed circle matches a square bracket, and an open circle matches a round one. || A1
+~plan Read the two circles: one end is kept and the other is not.
+>> $-3 \le x < 4$ || Turn each circle into a sign. || A1
+~rule Circles on a number line | closed at $-3$, open at $4$
+>> $[-3, 4)$ || Turn each circle into a bracket. || A1
+~rule Interval notation | square at $-3$, round at $4$
+~check The point $-3$ is shaded on the graph and $4$ is not, and both forms say the same.
 = $-3 \le x < 4$, or $[-3, 4)$
 @@frq 9 | On-level | Solve and graph
 (a) [4] Solve $-5 < 1 - 3x \le 13$. Show the solution on a number line.
+~plan Work on all three parts at once. The coefficient of $x$ is negative, so both signs will turn.
 >> $-6 < -3x \le 12$ || Subtract $1$ from all three parts. || M1
->> $2 > x \ge -4$ || Divide all three parts by $-3$ and flip **both** signs. || A1
->> $-4 \le x < 2$, or $[-4, 2)$ || Write it from smallest to largest. || A1
+~rule Adding to both sides | subtracting $1$ keeps both signs
+>> $2 > x \ge -4$ || Divide all three parts by $-3$. || A1
+~rule Multiplying by a negative number | $c = -3$, so **both** signs turn
+>> $-4 \le x < 2$, or $[-4, 2)$ || Rewrite it from smallest to largest. || A1
+~rule Interval notation | $-4$ is included and $2$ is not
 >> [[nl -7 5 | [-4,2)]] || Draw a closed circle at $-4$ and an open circle at $2$. || A1
+~check In the original, $x = -4$ gives $13$, which is allowed, and $x = 2$ gives $-5$, which is not.
 = $[-4, 2)$
 @@frq 10 | On-level | Solve and decide
 (a) [3] Solve $2x + 7 < 1$ or $4 - x \le 9$.
->> $2x < -6$, so $x < -3$ || Solve the first one: subtract $7$, then divide by $2$. || A1
->> $-x \le 5$, so $x \ge -5$ || Solve the second one: subtract $4$, then multiply by $-1$ and flip. || A1
+~plan Solve each side of the OR alone, then ask how much of the line the two cover together.
+>> $2x < -6$, so $x < -3$ || Solve the first: subtract $7$, then divide by $2$. || A1
+~rule Multiplying by a positive number | dividing by $c = 2$ keeps $<$
+>> $-x \le 5$, so $x \ge -5$ || Solve the second: subtract $4$, then multiply by $-1$. || A1
+~rule Multiplying by a negative number | $c = -1$, so $\le$ becomes $\ge$
 >> [[nl -9 3 | x < -3: (-oo,-3) | x ≥ -5: [-5,oo) | OR: (-oo,oo)]] All real numbers || OR keeps everything shaded, and the two rows cover the whole line. || A1
+~rule Compound inequality | OR keeps whatever either row covers
+~check The value $-10$ passes the first test, $0$ passes the second, and $-4$ passes both.
 = All real numbers
 @@frq 11 | On-level | Isolate and split
 (a) [4] Solve $\dfrac{|2x - 5|}{3} + 1 = 4$.
+~plan The bars are inside a fraction and a sum. Strip those away before writing two cases.
 >> $\dfrac{|2x - 5|}{3} = 3$ || Subtract $1$ from both sides. || M1
->> $|2x - 5| = 9$ || Multiply both sides by $3$. Now the absolute value is alone. || A1
+>> $|2x - 5| = 9$ || Multiply both sides by $3$. || A1
 >> $2x - 5 = 9$ or $2x - 5 = -9$ || Write the two cases. || M1
+~rule Absolute value equation | $A = 2x - 5$, $k = 9$
 >> $2x = 14$ or $2x = -4$, so $x = 7$ or $x = -2$ || Add $5$ in each case, then divide by $2$. || A1
 >> [[plot -4 9 -2 12 | grid | fn abs(2x-5) | dash 0,9 | pt -2,9 sw −2 | pt 7,9 se 7]] || After isolating, the equation is |2x − 5| = 9.
+~check Both $7$ and $-2$ make the bars equal $9$, and $\dfrac93 + 1 = 4$.
 = $x = 7$ or $x = -2$
 @@frq 12 | Advanced | Solve and check
 (a) [4] Solve $|3x - 2| = x - 6$.
+~plan The right side could be negative, so treat whatever the two cases give as candidates only.
 >> $3x - 2 = x - 6$, so $2x = -4$ and $x = -2$ || First case: subtract $x$ and add $2$, then divide by $2$. || M1
+~rule Absolute value equation | $A = 3x - 2$, $k = x - 6$
 >> $3x - 2 = -x + 6$, so $4x = 8$ and $x = 2$ || Second case: use $-(x - 6)$. Add $x$ and $2$, then divide by $4$. || A1
->> $x = -2$: $\; |-8| = 8$ but $-2 - 6 = -8$ || Check. The sides are different, so reject it. || M1
->> $x = 2$: $\; |4| = 4$ but $2 - 6 = -4$, so there is no solution || Check. Reject this one too. Both answers are extraneous. || A1
+~rule Distributive property | the minus sign changes both terms
+>> $x = -2$: $\; |-8| = 8$ but $-2 - 6 = -8$ || Substitute. The sides differ, so reject it. || M1
+~rule Solution of an equation | substitute $x = -2$
+>> $x = 2$: $\; |4| = 4$ but $2 - 6 = -4$, so there is no solution || Substitute. Reject this one too: both are extraneous. || A1
+~rule Solution of an equation | substitute $x = 2$
 >> [[plot -4 9 -9 10 | grid | fn abs(3x-2) | dash 1,-6]] || The two graphs never meet.
+~check A solution needs $x - 6 \ge 0$, so $x \ge 6$. Neither candidate gets that far.
 = No solution
 @@frq 13 | On-level | Outside the boundary
 (a) [4] Solve $2|x - 3| + 1 \ge 9$. Give your answer as an interval.
+~plan Get $|x - 3|$ alone first. A "greater than or equal" sign then points to two outer pieces.
 >> $2|x - 3| \ge 8$, so $|x - 3| \ge 4$ || Subtract $1$, then divide by $2$. || M1
->> $x - 3 \le -4$ or $x - 3 \ge 4$ || $|A| \ge c$ means $A \le -c$ or $A \ge c$. || M1
->> $x \le -1$ or $x \ge 7$ || Add $3$ in each. || A1
->> $(-\infty, -1] \cup [7, \infty)$ || Both ends are included. || A1
+~rule Multiplying by a positive number | dividing by $c = 2$ keeps $\ge$
+>> $x - 3 \le -4$ or $x - 3 \ge 4$ || Write the two outer pieces. || M1
+~rule Absolute value outside a bound | $A = x - 3$, $k = 4$
+>> $x \le -1$ or $x \ge 7$ || Add $3$ in each piece. || A1
+~rule Adding to both sides | adding $3$ keeps each sign
+>> $(-\infty, -1] \cup [7, \infty)$ || Write the union. || A1
+~rule Interval notation | $-1$ and $7$ are included
 >> [[nl -4 10 1 | (-oo,-1] U [7,oo)]]
+~check The middle value $3$ gives $1 \ge 9$, false, while $8$ gives $11 \ge 9$, true.
 = $(-\infty, -1] \cup [7, \infty)$
 @@frq 14 | On-level | Can a distance do that?
 (a) [3] Solve $8 - 2|x + 6| \ge 8$. Explain your answer.
+~plan The two $8$s cancel, leaving a statement about the bars and zero. Watch the sign when dividing.
 >> $-2|x + 6| \ge 0$ || Subtract $8$ from both sides. || M1
->> $|x + 6| \le 0$ || Divide by $-2$ and flip the sign. || A1
+~rule Adding to both sides | subtracting $8$ keeps $\ge$
+>> $|x + 6| \le 0$ || Divide both sides by $-2$. || A1
+~rule Multiplying by a negative number | $c = -2$, so $\ge$ becomes $\le$
 >> $x + 6 = 0$, so $x = -6$ || A distance cannot be below $0$, so it must be exactly $0$. || R1
+~rule Absolute value is never negative | $A = x + 6$
 >> [[nl -10 -2 1 | {-6}]]
+~check Only $-6$ keeps the left side at $8$. A neighbor such as $-5$ drops it to $6$, which fails.
 = $x = -6$
 @@frq 5,7,9 | Multistage | Printing T-shirts
 Shop A charges 600 baht to set up a design and 120 baht for each T-shirt. Shop B charges no set-up fee and 160 baht for each T-shirt.
 (a) [2] Write an expression for the cost of $n$ shirts at each shop.
->> A: $600 + 120n$ || Add the set-up fee to the cost of $n$ shirts. || A1
->> B: $160n$ || There is no set-up fee. || A1
+~plan Split each cost into a part paid once and a part that grows with every shirt.
+>> A: $600 + 120n$ || Add the set-up fee to the price of $n$ shirts. || A1
+>> B: $160n$ || Count only the price per shirt, as there is no fee. || A1
+~skip rule: building a cost from a fee and a price needs no rule
+~check For a single shirt the expressions give $720$ and $160$ baht, which matches the two price lists.
 = A: $600 + 120n$ and B: $160n$
 (b) [2] For how many shirts do the two shops charge the same?
->> $600 + 120n = 160n$ || Set the two costs equal. || M1
+~plan "Charge the same" is the signal for an equation between the two costs.
+>> $600 + 120n = 160n$ || Set the two expressions equal. || M1
 >> $600 = 40n$, so $n = 15$ shirts || Subtract $120n$, then divide by $40$. || A1
 >> [[plot 0 32 0 5000 | line 120,600 | dash 160,0 | pt 15,2400 nw (15, 2400) | tag 28,3960 se A | tag 27,4320 nw B | xl number of shirts n | yl cost (baht)]]
+~skip rule: balancing both sides needs no rule
+~check For $15$ shirts, shop A takes $600 + 1800$ and shop B takes $2400$ baht.
 = $n = 15$
 (c) [3] A club has between 3,000 and 4,200 baht to spend, inclusive, and it chooses shop A. Write and solve a compound inequality for $n$.
->> $3000 \le 600 + 120n \le 4200$ || The cost at shop A is between the two amounts, and both ends are included. || M1
+~plan A budget with a lowest and a highest amount traps the cost between them, so write one three-part inequality.
+>> $3000 \le 600 + 120n \le 4200$ || Put the cost at shop A between the two amounts. || M1
+~rule Words for inequalities | "inclusive" keeps both ends, so use $\le$
 >> $2400 \le 120n \le 3600$ || Subtract $600$ from all three parts. || A1
+~rule Adding to both sides | subtracting $600$ keeps both signs
 >> $20 \le n \le 30$, so from $20$ to $30$ shirts || Divide all three parts by $120$. || A1
+~rule Multiplying by a positive number | $c = 120$, so both signs stay
 >> [[nl 15 35 5 | [20,30]]]
+~check The ends cost $600 + 2400 = 3000$ and $600 + 3600 = 4200$ baht, exactly the budget limits.
 = From 20 to 30 shirts
 (d) [2] A second club can spend at most 3,000 baht. Which shop lets it buy more shirts, and how many can it buy there?
->> A: $600 + 120n \le 3000$ gives $n \le 20$. $\;$ B: $160n \le 3000$ gives $n \le 18.75$ || "At most" means $\le$. Solve one inequality for each shop. || M1
->> Shop A, with $20$ shirts || Shop B gives only $18$, because the number of shirts must be whole. || A1
+~plan Give each shop the same ceiling and compare the largest whole number of shirts that each allows.
+>> A: $600 + 120n \le 3000$ gives $n \le 20$. $\;$ B: $160n \le 3000$ gives $n \le 18.75$ || Solve one inequality for each shop. || M1
+~rule Words for inequalities | "at most" means $\le$
+~rule Multiplying by a positive number | divide by $120$ and by $160$
+>> Shop A, with $20$ shirts || Round shop B down to $18$, as shirts come whole. || A1
+~check At shop B, $19$ shirts would cost $3040$ baht, over the limit. Shop A sells $20$ for exactly $3000$.
 = Shop A, with 20 shirts
 @@frq 8,9,11,13 | Multistage | Holding a temperature
 A fish tank should be at $26$ °C. The fish are safe when the temperature $T$ is no more than $2.5$ °C away from this.
 (a) [2] Write an absolute value inequality for the safe temperatures.
->> Center $26$, greatest distance $2.5$ || "No more than $2.5$ away" means that the distance is at most $2.5$. || M1
->> $|T - 26| \le 2.5$ || Use $|T - \text{center}| \le \text{distance}$. || A1
+~plan "No more than $2.5$ away from $26$" is distance language, which is what an absolute value records.
+>> Center $26$, greatest distance $2.5$ || Pick out the middle value and the allowed gap. || M1
+>> $|T - 26| \le 2.5$ || Say that the gap between $T$ and $26$ is at most $2.5$. || A1
+~rule Distance on a number line | $c = 26$
+~rule Words for inequalities | "no more than" means $\le$
+~check A reading of $28.5$ °C is exactly $2.5$ away and passes. A reading of $29$ °C does not.
 = $|T - 26| \le 2.5$
 (b) [2] Solve it, and write the safe temperatures as an interval.
->> $-2.5 \le T - 26 \le 2.5$ || $|A| \le c$ means $-c \le A \le c$. || M1
+~plan A distance of at most $2.5$ keeps $T$ between two values.
+>> $-2.5 \le T - 26 \le 2.5$ || Trap the inside. || M1
+~rule Absolute value inside a bound | $A = T - 26$, $k = 2.5$
 >> $23.5 \le T \le 28.5$, or $[23.5, 28.5]$ || Add $26$ to all three parts. || A1
+~rule Adding to both sides | adding $26$ keeps both signs
+~rule Interval notation | both ends are safe
 >> [[nl 22 30 1 | [23.5,28.5]]]
+~check The interval has midpoint $26$, and each end is $2.5$ from it.
 = $[23.5, 28.5]$
 (c) [2] An alarm sounds when the temperature is **not** safe. Write the temperatures that set it off, using interval notation.
->> $T < 23.5$ or $T > 28.5$ || Not safe means outside the interval from part (b). || M1
->> $(-\infty, 23.5) \cup (28.5, \infty)$ || The ends are safe, so leave them out with round brackets. || A1
+~plan "Not safe" is everything outside the interval of safe temperatures.
+>> $T < 23.5$ or $T > 28.5$ || Take the two outer pieces. || M1
+~rule Compound inequality | two separate pieces, joined by OR
+>> $(-\infty, 23.5) \cup (28.5, \infty)$ || Write them as intervals. || A1
+~rule Interval notation | $23.5$ and $28.5$ are safe, so they are left out
 >> [[nl 22 30 1 | (-oo,23.5) U (28.5,oo)]]
+~check No temperature is in both lists: $23.5$ is safe and silent, while $23$ and $29$ set the alarm off.
 = $(-\infty, 23.5) \cup (28.5, \infty)$
 (d) [2] The heater fails when the tank is at $26$ °C, and the temperature falls by $0.4$ °C each hour. After how many hours does the alarm sound?
->> $26 - 0.4h < 23.5$ || After $h$ hours the temperature has fallen by $0.4h$. The alarm sounds below $23.5$. || M1
->> $-0.4h < -2.5$, so $h > \dfrac{2.5}{0.4} = 6.25$ hours || Subtract $26$. Then divide by $-0.4$ and flip the sign. || A1
+~plan Write the temperature after some hours of cooling, then ask when it drops below the safe range.
+>> $26 - 0.4h < 23.5$ || Let $h$ be the number of hours. Subtract the fall from $26$. || M1
+~rule Words for inequalities | "below $23.5$" means $< 23.5$
+>> $-0.4h < -2.5$, so $h > \dfrac{2.5}{0.4} = 6.25$ hours || Subtract $26$, then divide by $-0.4$. || A1
+~rule Multiplying by a negative number | $c = -0.4$, so $<$ becomes $>$
+~check After $6.25$ hours the tank is at $26 - 2.5 = 23.5$ °C, the lowest safe value. Any later is too cold.
 = Just after $6.25$ hours
 @@frq 4,11,12 | Multistage | One equation, three outcomes
 The equation $|2x - 6| = x + k$ contains a constant, $k$.
 (a) [4] Solve the equation when $k = 0$, and check your answers.
+~plan With $k = 0$ the right side is just $x$. Split, then test, because that side could be negative.
 >> $2x - 6 = x$ or $2x - 6 = -x$ || Substitute $k = 0$ and write the two cases. || M1
+~rule Absolute value equation | $A = 2x - 6$, $k$ in the rule is $x$
 >> $x = 6$ || First case: subtract $x$ and add $6$. || A1
 >> $3x = 6$, so $x = 2$ || Second case: add $x$ and $6$, then divide by $3$. || A1
->> $x = 6$: $\; |6| = 6$. $\quad x = 2$: $\; |-2| = 2$ || Check both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$. || A1
+>> $x = 6$: $\; |6| = 6$. $\quad x = 2$: $\; |-2| = 2$ || Test both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$. || A1
+~rule Solution of an equation | substitute $x = 6$, then $x = 2$
 >> [[plot -2 8 -3 9 | grid | fn abs(2x-6) | dash 1,0 | pt 2,2 w (2, 2) | pt 6,6 w (6, 6)]]
+~check On the graph the line $y = x$ crosses the V twice, at exactly these two values.
 = $x = 6$ or $x = 2$
 (b) [2] Find the value of $k$ for which $x = 3$ is a solution.
+~plan A solution makes the equation true, so put $x = 3$ in and solve for the constant.
 >> $|2(3) - 6| = 3 + k$ || Substitute $x = 3$ on both sides. || M1
+~rule Solution of an equation | the value $3$ must satisfy it
 >> $0 = 3 + k$, so $k = -3$ || Work out $|0| = 0$, then subtract $3$. || A1
+~check With $k = -3$ the right side at $x = 3$ is $0$, and so is the left.
 = $k = -3$
 (c) [3] Show that the equation has no solution when $k = -5$.
+~plan To show there is no solution, find every candidate from the two cases and show that each one fails.
 >> $2x - 6 = x - 5$ gives $x = 1$, and $2x - 6 = -x + 5$ gives $x = \dfrac{11}{3}$ || Solve both cases with $k = -5$. || M1
->> $x = 1$: $\; |-4| = 4$ but $1 - 5 = -4$ || Check. The sides are different, so reject it. || A1
->> $x = \dfrac{11}{3}$: $\; \left|\dfrac{4}{3}\right| = \dfrac{4}{3}$ but $\dfrac{11}{3} - 5 = -\dfrac{4}{3}$ || Check. The sides are different, so reject this one too. || A1
->> No solution || Both answers are extraneous. || AG
+~rule Absolute value equation | $A = 2x - 6$, with $x - 5$ on the other side
+>> $x = 1$: $\; |-4| = 4$ but $1 - 5 = -4$ || Substitute. The sides differ, so reject it. || A1
+~rule Solution of an equation | substitute $x = 1$
+>> $x = \dfrac{11}{3}$: $\; \left|\dfrac{4}{3}\right| = \dfrac{4}{3}$ but $\dfrac{11}{3} - 5 = -\dfrac{4}{3}$ || Substitute. The sides differ again. || A1
+~rule Solution of an equation | substitute $x = \dfrac{11}{3}$
+>> No solution || Conclude: both candidates are extraneous. || AG
 >> [[plot -2 8 -7 9 | grid | fn abs(2x-6) | dash 1,-5]] || The line is always below the graph.
+~check A solution would need $x - 5 \ge 0$, so $x \ge 5$. Neither $1$ nor $\dfrac{11}{3}$ is that large.
 = Both answers are extraneous, so there is no solution
 @@frq 1,2,8,9 | Multistage | A square garden
 The side of a square garden is $s$ meters. Its area must be at least $50$ m² and at most $128$ m².
@@ -268,19 +414,35 @@ The side of a square garden is $s$ meters. Its area must be at least $50$ m² an
 [[geo auto 170 130 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 s | side 5,5 5,0 s]]
 
 (a) [1] Write this as a compound inequality in terms of $s$.
->> $50 \le s^2 \le 128$ || The area of a square is $A = s^2$. "At least" and "at most" include the ends. || A1
+~plan The limits are on the area, so write the area using $s$ and place it between them.
+>> $50 \le s^2 \le 128$ || Put the area of the square between the two limits. || A1
+~rule Square | the area is $s^2$
+~rule Words for inequalities | "at least" and "at most" keep both ends
+~check A side of $10$ m gives $100$ m², inside the limits. A side of $7$ m gives $49$ m², just outside.
 = $50 \le s^2 \le 128$
 (b) [3] Find the possible side lengths as an interval, using simplified roots.
->> $\sqrt{50} \le s \le \sqrt{128}$ || Take the positive square root of each part, because a length is positive. || M1
->> $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$ and $\sqrt{128} = \sqrt{64 \times 2} = 8\sqrt{2}$ || Take out the largest perfect squares. || A1
->> $[5\sqrt{2},\ 8\sqrt{2}]$ || Both ends are included. || A1
+~plan Go from areas to sides by taking square roots, which keeps the order for positive numbers.
+>> $\sqrt{50} \le s \le \sqrt{128}$ || Take the positive square root of each part, since a length is positive. || M1
+~rule Roots keep order | $50 \le s^2 \le 128$
+>> $\sqrt{50} = \sqrt{25 \times 2} = 5\sqrt{2}$ and $\sqrt{128} = \sqrt{64 \times 2} = 8\sqrt{2}$ || Take out the largest squares. || A1
+~rule Product of roots | the square factors are $25$ and $64$
+>> $[5\sqrt{2},\ 8\sqrt{2}]$ || Write the interval. || A1
+~rule Interval notation | both ends are included
 >> [[nl 6 12 1 | [7.071,11.314]]] || 5√2 is about 7.07 and 8√2 is about 11.31.
+~check Squaring the ends gives back $25 \times 2 = 50$ and $64 \times 2 = 128$.
 = $[5\sqrt{2},\ 8\sqrt{2}]$
 (c) [2] Find the exact difference in **perimeter** between the largest and smallest gardens.
->> $P = 4s$, so $4(8\sqrt{2}) - 4(5\sqrt{2})$ || Write the formula for the perimeter of a square, then subtract. || M1
->> $= 32\sqrt{2} - 20\sqrt{2} = 12\sqrt{2}$ m || Multiply, then combine the like terms. || A1
+~plan A perimeter is four sides. Take the smallest garden's perimeter away from the largest one's.
+>> $\text{perimeter} = 4s$, so $4(8\sqrt{2}) - 4(5\sqrt{2})$ || Use the longest side, then the shortest. || M1
+~rule Square | the perimeter is $4s$
+>> $32\sqrt{2} - 20\sqrt{2} = 12\sqrt{2}$ m || Multiply, then subtract. || A1
+~rule Like radicals | $p = 32$, $q = -20$, $a = 2$
+~check The sides differ by $3\sqrt2$ m, and four such differences make $12\sqrt2$ m.
 = $12\sqrt{2}$ m
 (d) [2] Which whole-number side lengths are allowed? Show how you know without a calculator.
->> $7^2 = 49 < 50$ and $8^2 = 64 > 50$. $\quad 11^2 = 121 < 128$ and $12^2 = 144 > 128$ || Compare squares with $50$ and $128$, so you do not need decimals. || M1
->> $8$, $9$, $10$ and $11$ meters || These are the whole numbers with squares from $50$ to $128$. || A1
+~plan No calculator, so test whole numbers by squaring them against the two area limits.
+>> $7^2 = 49 < 50$ and $8^2 = 64 > 50$. $\quad 11^2 = 121 < 128$ and $12^2 = 144 > 128$ || Find where the squares enter and leave the range. || M1
+~rule Square | a side of $7$ gives area $7^2$
+>> $8$, $9$, $10$ and $11$ meters || List the whole numbers whose squares lie from $50$ to $128$. || A1
+~check The ends of the side lengths are about $7.07$ and $11.31$ m, and these four integers lie between.
 = $8$, $9$, $10$ and $11$ meters

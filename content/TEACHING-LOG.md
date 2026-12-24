@@ -55,6 +55,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 10 Regular Unit 6 on the site (folder m9r-unit6), forms of a quadratic function | 109 | All finished, every picture read. New names for intercept form, which way a parabola opens and stretching a graph. Where a new factor letter is used on a graph, the solution graph now carries its value. No question or answer changed. |
 | 2026-12-24 | Math 10 Accelerated Unit 1 (folder unit1), pages 1 to 5: arithmetic review and linear equations | 66 | All finished, including the worked examples; every picture read, with the lesson examples opened on the lesson pages. New names for the order of operations, equivalent fractions, reciprocals, roots keeping order, significant figures and rate of work. No question or answer changed. |
 | 2026-12-24 | Math 10 Accelerated Unit 1 (folder unit1), pages 6 to 10: linear and compound inequalities | 64 | All finished, including the worked examples; every picture read. Two word problem graphs now carry the letter for the distance and for the months. No question or answer changed. |
+| 2026-12-24 | Math 10 Accelerated Unit 1 (folder unit1), pages 11 to 14 and the practice set: absolute value equations and inequalities, mixed practice. Unit 1 is now complete (218 of 218). | 88 | All finished, including the worked examples; every picture read. One compound inequality diagram had row labels that ran into its number line; the labels are shorter now. No question or answer changed. |
 
 ## Corrections to questions or answers
 

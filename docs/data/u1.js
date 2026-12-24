@@ -7415,28 +7415,38 @@ window.UNITS.u1={
      "t": "Solve $2|x + 1| - 3 = 7$.",
      "sol": [
       {
+       "p": "The absolute value is buried under a $2$ and a $-3$. Free it first, because only a lone absolute value can be split into two cases."
+      },
+      {
        "w": "$2|x + 1| = 10$",
-       "r": "Add 3."
+       "r": "Add $3$ to both sides."
       },
       {
        "w": "$|x + 1| = 5$",
-       "r": "Divide by 2. Now the absolute value is alone."
+       "r": "Divide both sides by $2$. The absolute value is now alone."
       },
       {
        "w": "$x + 1 = 5$ or $x + 1 = -5$",
-       "r": "Write the two cases."
+       "r": "Write one case for each sign.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x + 1$, $k = 5$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 4$ or $x = -6$",
-       "r": "Solve each one."
-      },
-      {
-       "w": "$2|5| - 3 = 7$ and $2|-5| - 3 = 7$",
-       "r": "Check both."
+       "r": "Subtract $1$ in each case."
       },
       {
        "f": "[[nl -8 6 | {-6} U {-1} U {4}]]",
        "c": "$|x + 1|$ is the distance from $x$ to $-1$. Both solutions are $5$ away from $-1$."
+      },
+      {
+       "k": "Put both back: $2|5| - 3 = 7$ and $2|-5| - 3 = 7$."
       }
      ],
      "ans": "$x = 4$ or $x = -6$"
@@ -7447,16 +7457,34 @@ window.UNITS.u1={
      "t": "Solve $|3x - 6| = 9$.",
      "sol": [
       {
+       "p": "The absolute value already stands alone, so the whole inside must be $9$ or $-9$."
+      },
+      {
        "w": "$3x - 6 = 9$ or $3x - 6 = -9$",
-       "r": "The whole expression inside is 9 or $-9$."
+       "r": "Write the two cases.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 3x - 6$, $k = 9$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$3x = 15$ or $3x = -3$",
-       "r": "Add 6 in both cases."
+       "r": "Add $6$ in both cases."
+      },
+      {
+       "w": "$x = 5$ or $x = -1$",
+       "r": "Divide by $3$ in both cases."
       },
       {
        "f": "[[plot -4 8 -3 14 | grid | fn abs(3x-6) | dash 0,9 | pt -1,9 sw (−1, 9) | pt 5,9 se (5, 9)]]",
        "c": "The graph of $y = |3x - 6|$ has height $9$ at two places."
+      },
+      {
+       "k": "Inside the bars, $x = 5$ gives $9$ and $x = -1$ gives $-9$, and both have absolute value $9$."
       }
      ],
      "ans": "$x = 5$ or $x = -1$"
@@ -7519,12 +7547,14 @@ window.UNITS.u1={
       {
        "t": "$x$ is 5 units away from 3",
        "fb": "The number being subtracted is the center, and the other side is the distance.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the center with the distance."
       },
       {
        "t": "$x$ is 3 units away from $-5$",
        "fb": "That would be $|x + 5| = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the minus sign as if the center were negative."
       },
       {
        "t": "$x$ is 3 units away from 5",
@@ -7534,25 +7564,40 @@ window.UNITS.u1={
       {
        "t": "$x$ is 3 more than 5",
        "fb": "That gives only $x = 8$. It misses the number on the other side of 5.",
-       "ok": false
+       "ok": false,
+       "y": "Measured in one direction only, which finds just one of the two numbers."
       }
      ],
      "sol": [
+      {
+       "p": "An absolute value of a difference measures a gap on the number line. Find what is subtracted from $x$, and what the gap equals."
+      },
       {
        "f": "[[nl 0 10 1 | {2} U {5} U {8}]]",
        "c": "The points 2 and 8 are both 3 units from 5."
       },
       {
-       "w": "$|x - a|$ is the distance from $x$ to $a$",
-       "r": "Compare with $|x - 5|$, so $a = 5$."
+       "w": "$|x - 5|$ is the distance from $x$ to $5$",
+       "r": "Read the expression inside the bars.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 5$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
       },
       {
        "w": "$|x - 5| = 3$: $x$ is $3$ units away from $5$",
-       "r": "Say the equation in words."
+       "r": "Say the whole equation in words."
       },
       {
        "w": "$5 + 3 = 8$ and $5 - 3 = 2$",
-       "r": "Go $3$ units each way to find both solutions."
+       "r": "Go $3$ units each way to find both numbers."
+      },
+      {
+       "k": "Measure the gaps back: $8$ and $2$ each sit exactly $3$ steps from $5$."
       }
      ],
      "marks": 1
@@ -7571,27 +7616,33 @@ window.UNITS.u1={
       {
        "t": "Write $4(x - 2) + 1 = -13$ as a second case",
        "fb": "You can only split once the absolute value is alone.",
-       "ok": false
+       "ok": false,
+       "y": "Split before the absolute value was alone, so the $+1$ got caught up in the cases."
       },
       {
        "t": "Add 2 to both sides",
        "fb": "The 2 is inside the absolute value, so it can't be moved yet.",
-       "ok": false
+       "ok": false,
+       "y": "Moved a number out of the bars as if the bars were not there."
       },
       {
        "t": "Expand to get $|4x - 8|$",
        "fb": "This is possible because 4 is positive, but the $+1$ would still be in the way.",
-       "ok": false
+       "ok": false,
+       "y": "Rearranged inside the bars while the $+1$ outside was still in the way."
       }
      ],
      "sol": [
+      {
+       "p": "Splitting into cases has to wait until the absolute value is alone. Look at what is wrapped around it, outermost first."
+      },
       {
        "f": "[[plot -3 7 -2 7 | grid | fn abs(x-2) | dash 0,3 | pt -1,3 sw −1 | pt 5,3 se 5]]",
        "c": "After isolating, the equation is |x − 2| = 3."
       },
       {
        "w": "$4|x - 2| = 12$",
-       "r": "Subtract $1$ from both sides. The aim is to get the absolute value alone."
+       "r": "Subtract $1$ from both sides."
       },
       {
        "w": "$|x - 2| = 3$",
@@ -7599,11 +7650,22 @@ window.UNITS.u1={
       },
       {
        "w": "$x - 2 = 3$ or $x - 2 = -3$",
-       "r": "Now write the two cases."
+       "r": "Now write the two cases.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x - 2$, $k = 3$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 5$ or $x = -1$",
        "r": "Add $2$ in each case."
+      },
+      {
+       "k": "Substituting, $4|5 - 2| + 1 = 13$ and $4|-1 - 2| + 1 = 13$."
       }
      ],
      "marks": 1
@@ -7622,27 +7684,41 @@ window.UNITS.u1={
       {
        "t": "Nothing, both answers are correct",
        "fb": "Check $x = -4$: $|2(-4) + 1| = 7$, not 9.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed the two answers of an absolute value equation are always opposites."
       },
       {
        "t": "There should be only one solution",
        "fb": "9 is positive, so there are two.",
-       "ok": false
+       "ok": false,
+       "y": "Thought only one answer is possible, although two numbers are $9$ away from zero."
       },
       {
        "t": "The first case should give $x = 5$",
        "fb": "$2(4) + 1 = 9$, so $x = 4$ is correct.",
-       "ok": false
+       "ok": false,
+       "y": "Misread the first case, although $2(4) + 1$ is already $9$."
       }
      ],
      "sol": [
+      {
+       "p": "The two cases belong to the inside of the bars, not to $x$. Write both and compare with the student's answers."
+      },
       {
        "f": "[[plot -7 6 -2 12 | grid | fn abs(2x+1) | dash 0,9 | pt -5,9 sw x = −5 | pt 4,9 se x = 4]]",
        "c": ""
       },
       {
        "w": "$2x + 1 = 9$ or $2x + 1 = -9$",
-       "r": "The whole **inside** is $9$ or $-9$."
+       "r": "Make the whole inside $9$, then $-9$.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 2x + 1$, $k = 9$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$2x = 8$ or $2x = -10$",
@@ -7651,6 +7727,9 @@ window.UNITS.u1={
       {
        "w": "$x = 4$ or $x = -5$",
        "r": "Divide by $2$. The two answers are not opposites."
+      },
+      {
+       "k": "At $-5$ the inside is $-9$, as needed. At the student's $-4$ it is $-7$."
       }
      ],
      "marks": 1
@@ -7664,7 +7743,8 @@ window.UNITS.u1={
       {
        "t": "$|x + 3| = 4$",
        "fb": "This is centered at $-3$. Its solutions are 1 and $-7$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the right middle number with the wrong sign."
       },
       {
        "t": "$|x - 3| = 4$",
@@ -7674,30 +7754,54 @@ window.UNITS.u1={
       {
        "t": "$|x - 4| = 3$",
        "fb": "The center and the distance are swapped. Its solutions are 7 and 1.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the center and the distance."
       },
       {
        "t": "$|x - 7| = 1$",
        "fb": "Its solutions are 6 and 8, the numbers 1 away from 7.",
-       "ok": false
+       "ok": false,
+       "y": "Took one of the two solutions as the center."
       }
      ],
      "sol": [
+      {
+       "p": "Picture the two solutions on a number line. The equation records their middle and how far each is from it."
+      },
       {
        "f": "[[nl -3 9 1 | {-1} U {3} U {7}]]",
        "c": "Both solutions are 4 units from 3."
       },
       {
        "w": "Center: $\\frac{-1 + 7}{2} = 3$",
-       "r": "The center is halfway between the two solutions."
+       "r": "Find the number halfway between the two solutions.",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = -1$, $q = 7$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
       },
       {
        "w": "Distance: $7 - 3 = 4$",
-       "r": "Find how far each solution is from the center."
+       "r": "Measure from the center to a solution."
       },
       {
        "w": "$|x - 3| = 4$",
-       "r": "Use $|x - \\text{center}| = \\text{distance}$."
+       "r": "Write \"distance from the center equals that number\".",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 3$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "Test both: $|-1 - 3| = 4$ and $|7 - 3| = 4$."
       }
      ],
      "marks": 1
@@ -7715,12 +7819,23 @@ window.UNITS.u1={
        "text": "$|x + 4| = 10$",
        "sol": [
         {
+         "p": "The bars are already alone. Either split into two cases, or read the equation as a distance from a center."
+        },
+        {
          "h": "Method 1: Two cases"
         },
         {
          "w": "$x + 4 = 10$ or $x + 4 = -10$",
-         "r": "If $|A| = c$, then $A = c$ or $A = -c$.",
-         "m": "M1"
+         "r": "Write one case for each sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x + 4$, $k = 10$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$x = 6$ or $x = -14$",
@@ -7733,7 +7848,15 @@ window.UNITS.u1={
         {
          "w": "$|x - (-4)| = 10$, so $x$ is $10$ units from $-4$",
          "r": "Write the inside as a subtraction to see the center.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = -4$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
         },
         {
          "w": "$x = -4 + 10 = 6$ or $x = -4 - 10 = -14$",
@@ -7741,8 +7864,14 @@ window.UNITS.u1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -17 9 -3 14 | grid | fn abs(x+4) | dash 0,10 | pt -14,10 sw −14 | pt 6,10 se 6]]",
          "c": ""
+        },
+        {
+         "k": "Both answers sit $10$ from $-4$, one on each side, and their middle is $\\dfrac{6 + (-14)}{2} = -4$."
         }
        ],
        "ans": "$x = 6$ or $x = -14$"
@@ -7753,23 +7882,37 @@ window.UNITS.u1={
        "text": "$3|x| - 5 = 16$",
        "sol": [
         {
+         "p": "Treat $|x|$ as one block and solve for that block first. Only then split it into two values of $x$."
+        },
+        {
          "w": "$3|x| = 21$",
          "r": "Add $5$ to both sides.",
          "m": "M1"
         },
         {
          "w": "$|x| = 7$",
-         "r": "Divide both sides by $3$. Now the absolute value is alone.",
+         "r": "Divide both sides by $3$.",
          "m": "A1"
         },
         {
          "w": "$x = 7$ or $x = -7$",
-         "r": "Two numbers are $7$ units away from zero.",
-         "m": "A1"
+         "r": "Find the two numbers that are $7$ away from zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x$, $k = 7$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "f": "[[plot -10 10 -2 10 | grid | fn abs(x) | dash 0,7 | pt -7,7 sw −7 | pt 7,7 se 7]]",
          "c": "The graph of |x| = 7."
+        },
+        {
+         "k": "With $x = -7$, $3|-7| - 5 = 21 - 5 = 16$, and $x = 7$ gives the same."
         }
        ],
        "ans": "$x = 7$ or $x = -7$"
@@ -7790,6 +7933,9 @@ window.UNITS.u1={
        "text": "Solve $5 - 2|3x - 1| = -9$.",
        "sol": [
         {
+         "p": "The bars sit inside a subtraction and a multiplication. Undo those in turn, watching the negative sign on the $2$."
+        },
+        {
          "w": "$-2|3x - 1| = -14$",
          "r": "Subtract $5$ from both sides.",
          "m": "M1"
@@ -7802,7 +7948,15 @@ window.UNITS.u1={
         {
          "w": "$3x - 1 = 7$ or $3x - 1 = -7$",
          "r": "Write the two cases.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = 3x - 1$, $k = 7$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$3x = 8$ or $3x = -6$, so $x = \\dfrac{8}{3}$ or $x = -2$",
@@ -7810,11 +7964,11 @@ window.UNITS.u1={
          "m": "A1"
         },
         {
-         "n": "Check $x = -2$: $\\; 5 - 2|-7| = 5 - 14 = -9$."
-        },
-        {
          "f": "[[plot -4 5 -2 11 | grid | fn abs(3x-1) | dash 0,7 | pt -2,7 sw −2 | pt 2.667,7 se 8/3]]",
          "c": "After isolating, the equation is |3x − 1| = 7."
+        },
+        {
+         "k": "In the original, $x = -2$ gives $5 - 2|-7| = -9$. So does $x = \\dfrac83$, where the inside is $7$."
         }
        ],
        "ans": "$x = \\dfrac{8}{3}$ or $x = -2$"
@@ -7835,14 +7989,28 @@ window.UNITS.u1={
        "text": "Write an absolute value equation for the heaviest and lightest masses, $m$.",
        "sol": [
         {
+         "p": "Both extreme masses are the same gap from $5$ kg. A gap between two numbers is what an absolute value measures."
+        },
+        {
          "w": "Center $5$, distance $0.08$",
-         "r": "Both masses are the same distance from $5$ kg.",
+         "r": "Pick out the middle value and the gap.",
          "m": "M1"
         },
         {
          "w": "$|m - 5| = 0.08$",
-         "r": "Use $|m - \\text{center}| = \\text{distance}$.",
-         "m": "A1"
+         "r": "Write the gap between $m$ and $5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$x$ is the mass $m$, and $c = 5$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+        },
+        {
+         "k": "The masses $5.08$ and $4.92$ are both $0.08$ from $5$."
         }
        ],
        "ans": "$|m - 5| = 0.08$"
@@ -7853,9 +8021,20 @@ window.UNITS.u1={
        "text": "Solve your equation.",
        "sol": [
         {
+         "p": "The equation has a lone absolute value, so open it into a heavier case and a lighter case."
+        },
+        {
          "w": "$m - 5 = 0.08$ or $m - 5 = -0.08$",
          "r": "Write the two cases.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = m - 5$, $k = 0.08$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$m = 5.08$ kg or $m = 4.92$ kg",
@@ -7865,6 +8044,9 @@ window.UNITS.u1={
         {
          "f": "[[nl 4.88 5.12 0.04 | {4.92} U {5} U {5.08}]]",
          "c": "The two masses are the same distance from 5 kg."
+        },
+        {
+         "k": "The two masses average $\\dfrac{4.92 + 5.08}{2} = 5$ kg, the target."
         }
        ],
        "ans": "$4.92$ kg and $5.08$ kg"
@@ -7875,9 +8057,20 @@ window.UNITS.u1={
        "text": "A second machine accepts bags from $1.85$ kg to $2.05$ kg. Write an absolute value equation whose solutions are these two masses.",
        "sol": [
         {
+         "p": "This runs the other way round: the two answers are known, so find their middle and their distance from it."
+        },
+        {
          "w": "Center: $\\dfrac{1.85 + 2.05}{2} = \\dfrac{3.90}{2} = 1.95$",
-         "r": "The center is halfway between the two masses.",
-         "m": "M1"
+         "r": "Take the mean of the two masses.",
+         "m": "M1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = 1.85$, $q = 2.05$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
         },
         {
          "w": "Distance: $2.05 - 1.95 = 0.10$",
@@ -7886,12 +8079,23 @@ window.UNITS.u1={
         },
         {
          "w": "$|m - 1.95| = 0.1$",
-         "r": "Use $|m - \\text{center}| = \\text{distance}$.",
-         "m": "A1"
+         "r": "Write the gap between $m$ and the center.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = 1.95$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
         },
         {
          "f": "[[nl 1.8 2.1 0.05 | {1.85} U {1.95} U {2.05}]]",
          "c": "The middle of the two masses is 1.95, and each is 0.1 from it."
+        },
+        {
+         "k": "Opening the bars gives $m - 1.95 = \\pm 0.1$, so $m = 2.05$ or $m = 1.85$."
         }
        ],
        "ans": "$|m - 1.95| = 0.1$"
@@ -7924,16 +8128,30 @@ window.UNITS.u1={
      "t": "Solve $|2x - 5| + 8 = 3$.",
      "sol": [
       {
+       "p": "Get the bars alone, then look at the number on the other side before doing anything else."
+      },
+      {
        "w": "$|2x - 5| = -5$",
-       "r": "Subtract 8."
+       "r": "Subtract $8$ from both sides."
       },
       {
        "w": "A distance can't equal $-5$.",
-       "r": "Stop here. Don't split into cases."
+       "r": "Stop here. Don't split into cases.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = 2x - 5$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "f": "[[plot -3 8 -2 16 | grid | abs 2,2.5,8 | dash 0,3 | pt 2.5,8 s (2.5, 8)]]",
        "c": "The lowest point of $y = |2x - 5| + 8$ has height $8$, so it never reaches the line $y = 3$."
+      },
+      {
+       "k": "The left side of the original is at least $0 + 8 = 8$, so it can never come down to $3$."
       }
      ],
      "ans": "No solution"
@@ -7949,8 +8167,19 @@ window.UNITS.u1={
      "t": "Solve $|x - 1| = 2x - 5$.",
      "sol": [
       {
+       "p": "The right side contains $x$, so its sign is unknown. Solve both cases, then test each answer in the original."
+      },
+      {
        "w": "$x - 1 = 2x - 5$ or $x - 1 = -(2x - 5)$",
-       "r": "The second case is the opposite of the **whole** right side."
+       "r": "Write the two cases. The second uses the opposite of the **whole** right side.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x - 1$, $k = 2x - 5$, which must not turn out negative"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 4$ or $3x = 6$",
@@ -7958,11 +8187,30 @@ window.UNITS.u1={
       },
       {
        "w": "$x = 4$: $|3| = 3$ and $2(4) - 5 = 3$",
-       "r": "It works, so keep it."
+       "r": "Test the first answer. It works, so keep it.",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = 4$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "w": "$x = 2$: $|1| = 1$ but $2(2) - 5 = -1$",
-       "r": "It fails, so reject it."
+       "r": "Test the second answer. It fails, so reject it.",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = 2$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+      },
+      {
+       "k": "Every solution needs $2x - 5 \\ge 0$, so $x \\ge 2.5$. Of the two answers, only $4$ passes."
       }
      ],
      "ans": "$x = 4$"
@@ -8029,27 +8277,52 @@ window.UNITS.u1={
       {
        "t": "An answer caused by an arithmetic mistake",
        "fb": "It can appear even when every step is right.",
-       "ok": false
+       "ok": false,
+       "y": "Blamed a slip, although completely correct steps can produce one."
       },
       {
        "t": "Any negative answer",
        "fb": "Negative answers are often correct. Only the check decides.",
-       "ok": false
+       "ok": false,
+       "y": "Judged a solution by its sign instead of substituting it."
       },
       {
        "t": "The second of two answers",
        "fb": "Either one, both or neither may fail the check.",
-       "ok": false
+       "ok": false,
+       "y": "Expected the position of an answer in the list to decide."
       }
      ],
      "sol": [
       {
+       "p": "Think about what splitting into two cases ignores, namely the sign of the other side."
+      },
+      {
        "w": "Correct algebra can give extra answers",
-       "r": "Splitting into two cases does not use the fact that an absolute value is never negative."
+       "r": "Notice that the two cases never ask whether the other side is negative.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "so a negative other side can never match"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "w": "Substitute each answer into the **original** equation",
-       "r": "If the two sides are different, the answer is extraneous. Reject it."
+       "r": "Test them. An answer that gives two different sides is extraneous.",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         ""
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+      },
+      {
+       "k": "Sound algebra on $|x - 1| = 2x - 5$ gives $x = 2$, yet the two sides there are $1$ and $-1$."
       }
      ],
      "marks": 1
@@ -8063,12 +8336,14 @@ window.UNITS.u1={
       {
        "t": "It splits into $4x + 7 = 2$ and $4x + 7 = -2$",
        "fb": "Splitting only makes sense when the other side is zero or positive.",
-       "ok": false
+       "ok": false,
+       "y": "Split into cases without checking that the right side can be a distance."
       },
       {
        "t": "Its only solution is $x = -\\frac{9}{4}$",
        "fb": "Check it: the inside is $-2$, but $|-2| = 2$, not $-2$.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted an answer from one case without substituting it."
       },
       {
        "t": "An absolute value can't be negative",
@@ -8078,21 +8353,36 @@ window.UNITS.u1={
       {
        "t": "The $-2$ can be changed to 2",
        "fb": "That makes a different equation.",
-       "ok": false
+       "ok": false,
+       "y": "Altered the question instead of answering it."
       }
      ],
      "sol": [
+      {
+       "p": "Before splitting any absolute value equation, check the sign of the number it is equal to."
+      },
       {
        "f": "[[plot -6 3 -4 8 | grid | fn abs(4x+7) | dash 0,-2]]",
        "c": "The graph of |4x + 7| is never below the x-axis, so it never meets y = −2."
       },
       {
        "w": "$|4x + 7| \\ge 0$ for every $x$",
-       "r": "An absolute value is a distance, so it is never negative."
+       "r": "Recall what a distance can be.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = 4x + 7$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "w": "$0 > -2$",
-       "r": "The right side is negative, so the two sides can never be equal. There is no solution."
+       "r": "Compare with the right side. The two sides can never be equal, so there is no solution."
+      },
+      {
+       "k": "The left side is smallest at $x = -\\dfrac74$, where it is $0$. Even that is above $-2$."
       }
      ],
      "marks": 1
@@ -8111,35 +8401,52 @@ window.UNITS.u1={
       {
        "t": "$k = -6$",
        "fb": "A distance can't be negative, so this gives none.",
-       "ok": false
+       "ok": false,
+       "y": "Used a negative distance, which gives no solutions at all."
       },
       {
        "t": "$k = 6$",
        "fb": "This gives two solutions, 12 and 0.",
-       "ok": false
+       "ok": false,
+       "y": "Picked the number that is already inside the bars."
       },
       {
        "t": "$k = 1$",
        "fb": "This gives two solutions, 7 and 5.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the value $1$ stands for one solution."
       }
      ],
      "sol": [
+      {
+       "p": "Think of $k$ as a distance from $6$. For which distance do the two points merge into one?"
+      },
       {
        "f": "[[plot 0 12 -2 7 | fn abs(x-6) | grid | pt 6,0 s 6]]",
        "c": "The graph touches the x-axis once. A line above 0 meets it twice."
       },
       {
        "w": "$x - 6 = k$ or $x - 6 = -k$",
-       "r": "Write the two cases."
+       "r": "Write the two cases.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x - 6$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$k = -k$ only when $k = 0$",
-       "r": "There is one solution when both cases are the same equation."
+       "r": "Ask when the two cases become the same equation."
       },
       {
        "w": "$x - 6 = 0$, so $x = 6$",
-       "r": "This is the one solution."
+       "r": "Solve that single equation."
+      },
+      {
+       "k": "With $k = 0$ only $6$ works. With $k = 1$ both $5$ and $7$ work."
       }
      ],
      "marks": 1
@@ -8153,12 +8460,14 @@ window.UNITS.u1={
       {
        "t": "$x = -\\frac{1}{2}$ only",
        "fb": "Substitute both. Only $x = 1$ gives $3 = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the wrong candidate, comparing the sizes of the sides but not their signs."
       },
       {
        "t": "Both values",
        "fb": "Substitute $x = -\\frac{1}{2}$: the left side is $\\frac{3}{2}$ but the right side is $-\\frac{3}{2}$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept every answer that the two cases produced."
       },
       {
        "t": "$x = 1$ only",
@@ -8168,21 +8477,44 @@ window.UNITS.u1={
       {
        "t": "No solution",
        "fb": "Substitute $x = 1$: $|3| = 3$ and $3(1) = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Threw both away without testing $x = 1$ properly."
       }
      ],
      "sol": [
+      {
+       "p": "The algebra gives two candidates, but the right side $3x$ can be negative. Substitute each into the original."
+      },
       {
        "f": "[[plot -5 4 -5 7 | grid | fn abs(x+2) | dash 3,0 | pt 1,3 nw (1, 3) | open -0.5,-1.5]]",
        "c": "The graphs of |x + 2| and 3x meet only at x = 1. At x = −½ the line is below the x-axis."
       },
       {
        "w": "$x = 1$: $\\; |1 + 2| = 3$ and $3(1) = 3$",
-       "r": "Check in the original equation. The sides are equal, so keep it."
+       "r": "Test the first candidate. The sides are equal, so keep it.",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = 1$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "w": "$x = -\\frac{1}{2}$: $\\; |-\\frac{1}{2} + 2| = \\frac{3}{2}$ but $3(-\\frac{1}{2}) = -\\frac{3}{2}$",
-       "r": "The sides are different, so reject it."
+       "r": "Test the second. The sides differ, so reject it.",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = -\\frac12$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+      },
+      {
+       "k": "The left side is never negative, so $3x \\ge 0$. A negative $x$ cannot be a solution."
       }
      ],
      "marks": 1
@@ -8200,9 +8532,20 @@ window.UNITS.u1={
        "text": "$|x + 9| = 0$",
        "sol": [
         {
+         "p": "Only one number has absolute value $0$, so there is no second case to write."
+        },
+        {
          "w": "$x + 9 = 0$",
-         "r": "Only $0$ has the absolute value $0$, so there is just one case.",
-         "m": "M1"
+         "r": "Make the inside equal to $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "it is $0$ only when the inside is $0$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "w": "One solution, $x = -9$",
@@ -8212,6 +8555,9 @@ window.UNITS.u1={
         {
          "f": "[[plot -15 2 -2 8 | fn abs(x+9) | grid | pt -9,0 s −9]]",
          "c": ""
+        },
+        {
+         "k": "At $-9$ the left side is $0$, while the neighbors $-8$ and $-10$ both give $1$."
         }
        ],
        "ans": "One solution, $x = -9$"
@@ -8222,18 +8568,32 @@ window.UNITS.u1={
        "text": "$|3x| + 6 = 2$",
        "sol": [
         {
+         "p": "Move the $6$ away first. What the bars must then equal decides everything."
+        },
+        {
          "w": "$|3x| = -4$",
-         "r": "Subtract $6$ from both sides to get the absolute value alone.",
+         "r": "Subtract $6$ from both sides.",
          "m": "M1"
         },
         {
          "w": "No solution",
-         "r": "An absolute value is a distance, so it cannot be negative. Do not split into cases.",
-         "m": "A1"
+         "r": "Do not split: a distance cannot be $-4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = 3x$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "f": "[[plot -5 5 -6 8 | grid | fn abs(3x) | dash 0,-4]]",
          "c": "After isolating, the equation is |3x| = −4. The graph never reaches y = −4."
+        },
+        {
+         "k": "Whatever $x$ is, $|3x| + 6$ is at least $6$, so it never reaches $2$."
         }
        ],
        "ans": "No solution"
@@ -8254,9 +8614,20 @@ window.UNITS.u1={
        "text": "Solve $|2x + 3| = x + 6$. Check each answer.",
        "sol": [
         {
+         "p": "The right side has an $x$, so a case could produce a false answer. Split, solve, then test both."
+        },
+        {
          "w": "$2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$",
-         "r": "Write the two cases. The second uses the opposite of the **whole** right side.",
-         "m": "M1"
+         "r": "Write the two cases, taking the opposite of the **whole** right side.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = 2x + 3$, $k = x + 6$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$x = 3$",
@@ -8265,13 +8636,29 @@ window.UNITS.u1={
         },
         {
          "w": "$2x + 3 = -x - 6$, so $3x = -9$ and $x = -3$",
-         "r": "Second case: expand, then add $x$, subtract $3$ and divide by $3$.",
-         "m": "A1"
+         "r": "Second case: expand, add $x$, subtract $3$ and divide by $3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "the minus sign changes both terms of $x + 6$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x = 3$: $\\; |9| = 9$ and $3 + 6 = 9$. $\\quad x = -3$: $\\; |-3| = 3$ and $-3 + 6 = 3$",
-         "r": "Check both in the original equation.",
-         "m": "M1"
+         "r": "Substitute both into the original.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "substitute $x = 3$, then $x = -3$"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
         },
         {
          "w": "$x = 3$ or $x = -3$",
@@ -8281,6 +8668,9 @@ window.UNITS.u1={
         {
          "f": "[[plot -8 6 -2 12 | grid | fn abs(2x+3) | dash 1,6 | pt -3,3 w (−3, 3) | pt 3,9 nw (3, 9)]]",
          "c": ""
+        },
+        {
+         "k": "The right side $x + 6$ is $9$ and $3$ at the two answers. Both are positive, as a distance must be."
         }
        ],
        "ans": "$x = 3$ or $x = -3$"
@@ -8301,28 +8691,66 @@ window.UNITS.u1={
        "text": "Solve $|x - 4| = 3x + 2$.",
        "sol": [
         {
+         "p": "A variable on both sides warns of extraneous answers. Write both cases and keep only what survives a test."
+        },
+        {
          "w": "$x - 4 = 3x + 2$, so $-6 = 2x$ and $x = -3$",
          "r": "First case: subtract $x$ and $2$ from both sides, then divide by $2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x - 4$, $k = 3x + 2$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$x - 4 = -3x - 2$, so $4x = 2$ and $x = \\dfrac{1}{2}$",
          "r": "Second case: use $-(3x + 2)$. Add $3x$ and $4$, then divide by $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "the minus sign changes both terms"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x = -3$: $\\; |-7| = 7$ but $3(-3) + 2 = -7$",
-         "r": "Check. The sides are different, so reject $x = -3$.",
-         "m": "M1"
+         "r": "Test the first. The sides differ, so reject $x = -3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "substitute $x = -3$"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
         },
         {
          "w": "$x = \\dfrac{1}{2}$: $\\; \\left|-\\dfrac{7}{2}\\right| = \\dfrac{7}{2}$ and $\\dfrac{3}{2} + 2 = \\dfrac{7}{2}$, so $x = \\dfrac{1}{2}$",
-         "r": "Check. The sides are equal, so keep it.",
-         "m": "A1"
+         "r": "Test the second. The sides are equal, so keep it.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "substitute $x = \\dfrac12$"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
         },
         {
          "f": "[[plot -6 7 -8 9 | grid | fn abs(x-4) | dash 3,2 | pt 0.5,3.5 e (½, 3½) | open -3,-7]]",
          "c": "The line meets the graph only at x = ½. The other answer, −3, belongs to a part of the line below the x-axis."
+        },
+        {
+         "k": "On the graph the line crosses the V just once, on its left arm, between $x = 0$ and $x = 1$."
         }
        ],
        "ans": "$x = \\dfrac{1}{2}$"
@@ -8333,14 +8761,36 @@ window.UNITS.u1={
        "text": "Explain why any solution of this equation must satisfy $x \\ge -\\dfrac{2}{3}$.",
        "sol": [
         {
+         "p": "Compare the signs of the two sides: one of them can never drop below zero."
+        },
+        {
          "w": "$|x - 4| \\ge 0$, so $3x + 2 \\ge 0$",
-         "r": "The two sides are equal, so the right side cannot be negative.",
-         "m": "R1"
+         "r": "The sides are equal, so the right side cannot be negative either.",
+         "m": "R1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = x - 4$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "w": "$3x \\ge -2$, so $x \\ge -\\dfrac{2}{3}$",
          "r": "Subtract $2$, then divide by $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 3$ keeps $\\ge$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
+        },
+        {
+         "k": "At $x = -1$ the right side would be $-1$, and no absolute value can equal that."
         }
        ],
        "ans": "$3x + 2$ can't be negative, so $x \\ge -\\dfrac{2}{3}$"
@@ -8374,20 +8824,50 @@ window.UNITS.u1={
      "t": "Solve $|2x - 3| \\le 7$.",
      "sol": [
       {
+       "p": "\"At most $7$ from zero\" keeps the inside close to zero, trapped between two values."
+      },
+      {
        "w": "$-7 \\le 2x - 3 \\le 7$",
-       "r": "Less than means AND."
+       "r": "Write the inside between $-7$ and $7$.",
+       "rules": [
+        [
+         "Absolute value inside a bound",
+         "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+         "$A = 2x - 3$, $k = 7$"
+        ]
+       ],
+       "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
       },
       {
        "w": "$-4 \\le 2x \\le 10$",
-       "r": "Add 3 to all three parts."
+       "r": "Add $3$ to all three parts.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $3$ keeps both signs"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$-2 \\le x \\le 5$",
-       "r": "Divide by 2."
+       "r": "Divide all three parts by $2$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "$c = 2$, so both signs stay"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "f": "[[nl -5 8 | [-2,5]]]",
        "c": "One piece."
+      },
+      {
+       "k": "Each end gives exactly $7$ inside the bars, while $x = 6$ gives $9$, outside the limit."
       }
      ],
      "ans": "$[-2, 5]$"
@@ -8398,20 +8878,50 @@ window.UNITS.u1={
      "t": "Solve $3|x + 1| - 2 > 10$.",
      "sol": [
       {
+       "p": "First get the bars alone. Then \"greater than\" sends the inside far from zero, in either direction."
+      },
+      {
        "w": "$|x + 1| > 4$",
-       "r": "Isolate first: add 2, then divide by 3."
+       "r": "Add $2$, then divide by $3$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 3$ keeps $>$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "$x + 1 < -4$ or $x + 1 > 4$",
-       "r": "Greater than means OR."
+       "r": "Write the two far-away pieces.",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "$A = x + 1$, $k = 4$"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
       },
       {
        "w": "$x < -5$ or $x > 3$",
-       "r": "Subtract 1 in each."
+       "r": "Subtract $1$ in each piece.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $1$ keeps each sign"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "f": "[[nl -8 6 | (-oo,-5) U (3,oo)]]",
        "c": "Two pieces."
+      },
+      {
+       "k": "The value $-6$ gives $13 > 10$, true, while $0$ gives $1 > 10$, false."
       }
      ],
      "ans": "$(-\\infty, -5) \\cup (3, \\infty)$"
@@ -8478,12 +8988,14 @@ window.UNITS.u1={
       {
        "t": "$x$ is more than 5 away from 2",
        "fb": "That is $|x - 2| > 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Read \"less than\" as \"more than\"."
       },
       {
        "t": "$x$ is less than 2 away from 5",
        "fb": "The number being subtracted is the center, so the center is 2.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the center and the distance."
       },
       {
        "t": "$x$ is less than 5 away from 2",
@@ -8493,25 +9005,56 @@ window.UNITS.u1={
       {
        "t": "$x$ is less than 7",
        "fb": "That is only half of it. $x$ must also be greater than $-3$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the upper end only and forgot the lower one."
       }
      ],
      "sol": [
+      {
+       "p": "Turn the symbols into a sentence about distance: which point is the center, and must the distance be small or large?"
+      },
       {
        "f": "[[nl -5 9 1 | (-3,7)]]",
        "c": "The numbers less than 5 away from 2."
       },
       {
        "w": "$|x - 2|$ is the distance from $x$ to $2$",
-       "r": "Say the inequality in words: this distance is less than $5$."
+       "r": "Say the inequality in words: this distance is less than $5$.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 2$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
       },
       {
        "w": "$-5 < x - 2 < 5$",
-       "r": "\"Less than\" means the part between, so use AND."
+       "r": "Use the pattern for \"less than\".",
+       "rules": [
+        [
+         "Absolute value inside a bound",
+         "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+         "$A = x - 2$, $k = 5$"
+        ]
+       ],
+       "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
       },
       {
        "w": "$-3 < x < 7$",
-       "r": "Add $2$ to all three parts."
+       "r": "Add $2$ to all three parts.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $2$ keeps both signs"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "k": "The number $6$ is $4$ from $2$ and fits. The number $8$ is $6$ from $2$ and does not."
       }
      ],
      "marks": 1
@@ -8525,12 +9068,14 @@ window.UNITS.u1={
       {
        "t": "$3x \\ge 7$",
        "fb": "This keeps only the right-hand piece.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the negative side altogether."
       },
       {
        "t": "$3x + 1 \\ge 8$ or $3x + 1 \\ge -8$",
        "fb": "The sign has to flip in the negative case, because those numbers lie to the left.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the sign facing the same way in the negative case."
       },
       {
        "t": "$3x + 1 \\le -8$ or $3x + 1 \\ge 8$",
@@ -8540,25 +9085,44 @@ window.UNITS.u1={
       {
        "t": "$-8 \\le 3x + 1 \\le 8$",
        "fb": "That is for \"less than or equal to 8 away\".",
-       "ok": false
+       "ok": false,
+       "y": "Used the pattern that belongs to \"less than or equal to\"."
       }
      ],
      "sol": [
+      {
+       "p": "The sign says \"at least this far from zero\", and numbers that far away lie on both sides."
+      },
       {
        "f": "[[plot -6 6 -2 14 | fn abs(3x+1) | grid | dash 0,8 | pt -3,8 sw −3 | pt 2.333,8 se 7/3]]",
        "c": "The graph is on or above y = 8 in two separate parts."
       },
       {
-       "w": "$|A| \\ge c$ gives $A \\le -c$ or $A \\ge c$",
-       "r": "\"At least $8$ from zero\" means far out on either side, so use OR."
-      },
-      {
        "w": "$3x + 1 \\le -8$ or $3x + 1 \\ge 8$",
-       "r": "Use $A = 3x + 1$ and $c = 8$."
+       "r": "Write the left-hand piece and the right-hand piece.",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "$A = 3x + 1$, $k = 8$"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
       },
       {
        "w": "$x \\le -3$ or $x \\ge \\frac{7}{3}$",
-       "r": "Subtract $1$, then divide by $3$ in each piece."
+       "r": "Subtract $1$, then divide by $3$ in each piece.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 3$ keeps each sign"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "k": "The ends $-3$ and $\\dfrac73$ put exactly $8$ inside the bars. At $0$ the left side is only $1$."
       }
      ],
      "marks": 1
@@ -8572,17 +9136,20 @@ window.UNITS.u1={
       {
        "t": "Nothing, OR is right",
        "fb": "Test $x = 10$: $4 - 10 = -6$, which is not at least 1.",
-       "ok": false
+       "ok": false,
+       "y": "Chose OR from the first sign, before the bars were alone."
       },
       {
        "t": "$|x|$ can never be more than 1",
        "fb": "$|x|$ can be any number that isn't negative.",
-       "ok": false
+       "ok": false,
+       "y": "Set a ceiling on $|x|$ that does not exist."
       },
       {
        "t": "OR is only used with $>$, not with $\\ge$",
        "fb": "Both $>$ and $\\ge$ give an OR, once the absolute value is alone.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that $\\ge$ and $>$ lead to different joining words."
       },
       {
        "t": "Isolating $|x|$ flips the sign to $|x| \\le 3$",
@@ -8592,20 +9159,50 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "The bars are not alone yet, so the sign you see is not the one that decides between AND and OR."
+      },
+      {
        "f": "[[nl -6 6 1 | [-3,3]]]",
        "c": "Every solution is at most 3 away from 0."
       },
       {
        "w": "$-|x| \\ge -3$",
-       "r": "Get the absolute value alone first: subtract $4$ from both sides."
+       "r": "Subtract $4$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $4$ keeps $\\ge$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$|x| \\le 3$",
-       "r": "Divide by $-1$ and flip the sign. Now it is \"less than\"."
+       "r": "Divide by $-1$ and flip the sign.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -1$, so $\\ge$ becomes $\\le$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "$-3 \\le x \\le 3$",
-       "r": "\"Less than\" means AND."
+       "r": "Now the sign says \"less than\", so write one middle piece.",
+       "rules": [
+        [
+         "Absolute value inside a bound",
+         "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+         "$A = x$, $k = 3$"
+        ]
+       ],
+       "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
+      },
+      {
+       "k": "Zero gives $4 \\ge 1$, true. Five gives $-1 \\ge 1$, false, so the far parts are not solutions."
       }
      ],
      "marks": 1
@@ -8619,7 +9216,8 @@ window.UNITS.u1={
       {
        "t": "$|x - 7| > 3$",
        "fb": "The center and the distance are swapped. Its endpoints are 4 and 10.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the center and the distance."
       },
       {
        "t": "$|x - 3| > 7$",
@@ -8629,30 +9227,54 @@ window.UNITS.u1={
       {
        "t": "$|x + 3| > 7$",
        "fb": "This is centered at $-3$, so its endpoints are $-10$ and 4.",
-       "ok": false
+       "ok": false,
+       "y": "Put the center on the wrong side of zero."
       },
       {
        "t": "$|x - 3| < 7$",
        "fb": "This gives the part between $-4$ and 10.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the sign that gives the part between the two numbers."
       }
      ],
      "sol": [
+      {
+       "p": "Two outer pieces mean \"farther than\". Find the middle of the gap and how far its ends are from it."
+      },
       {
        "f": "[[nl -7 13 1 | (-oo,-4) U {3} U (10,oo)]]",
        "c": "The middle of −4 and 10 is 3, and both are 7 away from it."
       },
       {
        "w": "Center: $\\frac{-4 + 10}{2} = 3$",
-       "r": "The center is halfway between the two ends."
+       "r": "Find the number halfway between the two ends.",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = -4$, $q = 10$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
       },
       {
        "w": "Distance: $10 - 3 = 7$",
-       "r": "Find how far each end is from the center."
+       "r": "Measure from the center to an end."
       },
       {
        "w": "$|x - 3| > 7$",
-       "r": "There are two outer pieces, so the distance is \"greater than\". The ends are not included."
+       "r": "Ask for numbers farther than that from the center.",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "two outer pieces, with the ends left out"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
+      },
+      {
+       "k": "The number $11$ is $8$ from $3$, so it is in. Zero is $3$ from $3$, so it is out."
       }
      ],
      "marks": 1
@@ -8670,23 +9292,53 @@ window.UNITS.u1={
        "text": "$|x - 6| < 2$",
        "sol": [
         {
+         "p": "A \"less than\" absolute value inequality traps $x$ close to $6$."
+        },
+        {
          "w": "$-2 < x - 6 < 2$",
-         "r": "$|A| < c$ means $-c < A < c$.",
-         "m": "M1"
+         "r": "Write the inside between $-2$ and $2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value inside a bound",
+           "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+           "$A = x - 6$, $k = 2$"
+          ]
+         ],
+         "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
         },
         {
          "w": "$4 < x < 8$",
          "r": "Add $6$ to all three parts.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $6$ keeps both signs"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$(4, 8)$",
-         "r": "Neither end is included, so use round brackets.",
-         "m": "A1"
+         "r": "Write the set as an interval.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "neither end is included"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl 1 11 1 | (4,8)]]",
          "c": ""
+        },
+        {
+         "k": "The middle of $4$ and $8$ is $6$, and each end is $2$ away from it."
         }
        ],
        "ans": "$(4, 8)$"
@@ -8697,23 +9349,53 @@ window.UNITS.u1={
        "text": "$|x + 3| \\ge 5$",
        "sol": [
         {
+         "p": "\"At least $5$ from $-3$\" means going out to the left or out to the right."
+        },
+        {
          "w": "$x + 3 \\le -5$ or $x + 3 \\ge 5$",
-         "r": "$|A| \\ge c$ means $A \\le -c$ or $A \\ge c$.",
-         "m": "M1"
+         "r": "Write the two outer pieces.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value outside a bound",
+           "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+           "$A = x + 3$, $k = 5$"
+          ]
+         ],
+         "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
         },
         {
          "w": "$x \\le -8$ or $x \\ge 2$",
-         "r": "Subtract $3$ in each.",
-         "m": "A1"
+         "r": "Subtract $3$ in each piece.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $3$ keeps each sign"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$(-\\infty, -8] \\cup [2, \\infty)$",
-         "r": "Both ends are included, so use square brackets there.",
-         "m": "A1"
+         "r": "Join the two pieces.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$-8$ and $2$ are included"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl -11 5 1 | (-oo,-8] U [2,oo)]]",
          "c": ""
+        },
+        {
+         "k": "Zero gives $3 \\ge 5$, false, so the middle is left out. At $-10$ it reads $7 \\ge 5$, true."
         }
        ],
        "ans": "$(-\\infty, -8] \\cup [2, \\infty)$"
@@ -8734,29 +9416,67 @@ window.UNITS.u1={
        "text": "Solve $9 - 2|x + 4| > -1$. Show the solution on a number line.",
        "sol": [
         {
+         "p": "Isolate the bars before choosing between AND and OR, because dividing by a negative will turn the sign."
+        },
+        {
          "w": "$-2|x + 4| > -10$",
          "r": "Subtract $9$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $9$ keeps $>$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$|x + 4| < 5$",
-         "r": "Divide by $-2$ and flip the sign.",
-         "m": "A1"
+         "r": "Divide both sides by $-2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -2$, so $>$ becomes $<$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$-5 < x + 4 < 5$",
-         "r": "Now it is \"less than\", so use AND.",
-         "m": "M1"
+         "r": "It now says \"less than\", so trap the inside.",
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value inside a bound",
+           "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+           "$A = x + 4$, $k = 5$"
+          ]
+         ],
+         "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
         },
         {
          "w": "$-9 < x < 1$, or $(-9, 1)$",
          "r": "Subtract $4$ from all three parts.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $4$ keeps both signs"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "[[nl -12 4 2 | (-9,1)]]",
          "r": "Draw open circles at both ends and shade between them.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = -4$ the original reads $9 > -1$, true. At $x = 3$ it reads $-5 > -1$, false."
         }
        ],
        "ans": "$(-9, 1)$"
@@ -8777,24 +9497,62 @@ window.UNITS.u1={
        "text": "Find all $x$ for which $1 < |x - 2| \\le 5$. Give your answer as intervals.",
        "sol": [
         {
+         "p": "One absolute value has two limits. Read it as two conditions that must both hold, then overlap them."
+        },
+        {
          "w": "$|x - 2| \\le 5$: $\\; -5 \\le x - 2 \\le 5$, so $-3 \\le x \\le 7$",
-         "r": "Split the statement in two. This part means \"up to $5$ away from $2$\".",
-         "m": "A1"
+         "r": "Deal with \"up to $5$ away from $2$\".",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value inside a bound",
+           "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+           "$k = 5$"
+          ]
+         ],
+         "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
         },
         {
          "w": "$|x - 2| > 1$: $\\; x - 2 < -1$ or $x - 2 > 1$, so $x < 1$ or $x > 3$",
-         "r": "This part means \"more than $1$ away from $2$\".",
-         "m": "A1"
+         "r": "Deal with \"more than $1$ away from $2$\".",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value outside a bound",
+           "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+           "$k = 1$"
+          ]
+         ],
+         "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
         },
         {
-         "w": "[[nl -5 9 | up to 5 away: [-3,7] | over 1 away: (-oo,1) U (3,oo) | both: [-3,1) U (3,7]]]",
+         "w": "[[nl -5 9 | ≤ 5: [-3,7] | > 1: (-oo,1) U (3,oo) | both: [-3,1) U (3,7]]]",
          "r": "Both conditions must be true, so keep the overlap.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "both conditions, so AND"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "w": "$[-3, 1) \\cup (3, 7]$",
-         "r": "Write both pieces. $-3$ and $7$ are included, but $1$ and $3$ are not.",
-         "m": "A1"
+         "r": "Write both pieces of the overlap.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$-3$ and $7$ are included, $1$ and $3$ are not"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+        },
+        {
+         "k": "Zero is $2$ away from $2$, inside the limits. The number $2$ is too close and $9$ is too far."
         }
        ],
        "ans": "$[-3, 1) \\cup (3, 7]$"
@@ -8805,18 +9563,40 @@ window.UNITS.u1={
        "text": "The solution of $|x - a| \\le b$ is $[-1.5, 6.5]$. Find $a$ and $b$.",
        "sol": [
         {
+         "p": "For a between-type solution, $a$ is the middle of the interval and $b$ reaches from there to either end."
+        },
+        {
          "w": "$a = \\dfrac{-1.5 + 6.5}{2} = \\dfrac{5}{2} = 2.5$",
-         "r": "$a$ is the center, halfway between the ends.",
-         "m": "A1"
+         "r": "Take the mean of the two ends.",
+         "m": "A1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = -1.5$, $q = 6.5$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
         },
         {
          "w": "$b = 6.5 - 2.5 = 4$",
-         "r": "$b$ is the distance from the center to an end.",
-         "m": "A1"
+         "r": "Measure from the center to an end.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "from $a$ to the end $6.5$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
         },
         {
          "f": "[[nl -3 8 1 | [-1.5,6.5]]]",
          "c": ""
+        },
+        {
+         "k": "Solving $|x - 2.5| \\le 4$ gives $-4 \\le x - 2.5 \\le 4$, which is $-1.5 \\le x \\le 6.5$."
         }
        ],
        "ans": "$a = 2.5$ and $b = 4$"
@@ -8850,16 +9630,30 @@ window.UNITS.u1={
      "t": "Solve $|5x - 2| + 7 < 4$.",
      "sol": [
       {
+       "p": "Isolate the bars, then ask whether a distance could possibly be that small."
+      },
+      {
        "w": "$|5x - 2| < -3$",
-       "r": "Subtract 7."
+       "r": "Subtract $7$ from both sides."
       },
       {
        "w": "A distance can't be less than $-3$.",
-       "r": "Stop here."
+       "r": "Stop here. No value of $x$ can work.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = 5x - 2$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "f": "[[plot -3 4 -5 12 | grid | abs 5,0.4,0 | dash 0,-3]]",
        "c": "$y = |5x - 2|$ is never below the line $y = -3$."
+      },
+      {
+       "k": "The left side of the original is smallest at $x = 0.4$, where it is $7$. That is not below $4$."
       }
      ],
      "ans": "No solution"
@@ -8870,20 +9664,50 @@ window.UNITS.u1={
      "t": "Solve $6 - |x + 1| \\le 8$.",
      "sol": [
       {
+       "p": "Get the bars alone, minding the negative sign in front of them, and then compare with zero."
+      },
+      {
        "w": "$-|x + 1| \\le 2$",
-       "r": "Subtract 6."
+       "r": "Subtract $6$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $6$ keeps $\\le$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$|x + 1| \\ge -2$",
-       "r": "Divide by $-1$ and flip."
+       "r": "Divide both sides by $-1$.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -1$, so $\\le$ becomes $\\ge$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "Every distance is at least $-2$.",
-       "r": "So every number works."
+       "r": "Conclude that every number works.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = x + 1$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "f": "[[plot -8 6 -2 10 | grid | abs -1,-1,6 | dash 0,8 | pt -1,6 n (−1, 6)]]",
        "c": "The highest point of $y = 6 - |x + 1|$ has height $6$, so the graph is always below the line $y = 8$."
+      },
+      {
+       "k": "The largest the left side can be is $6 - 0 = 6$, which is always within the limit of $8$."
       }
      ],
      "ans": "All real numbers"
@@ -8943,31 +9767,56 @@ window.UNITS.u1={
       {
        "t": "Say there is no solution because of the $-9$",
        "fb": "The conclusion is right here, but only after isolating. For $|x| - 5 < -1$ the same shortcut would be wrong.",
-       "ok": false
+       "ok": false,
+       "y": "Judged from a number that still had the $-5$ attached to the other side."
       },
       {
        "t": "Write $-9 < x + 8 < 9$",
        "fb": "The absolute value isn't alone yet, and the right side is negative.",
-       "ok": false
+       "ok": false,
+       "y": "Split while the bars were not alone, and kept a negative limit."
       },
       {
        "t": "Flip the sign",
        "fb": "Nothing has been multiplied or divided by a negative number.",
-       "ok": false
+       "ok": false,
+       "y": "Turned the sign without multiplying or dividing by a negative."
       }
      ],
      "sol": [
+      {
+       "p": "A special case can only be judged once the bars stand alone. Clear the $-5$ away."
+      },
       {
        "f": "[[plot -14 0 -6 6 | grid | fn abs(x+8) | dash 0,-4]]",
        "c": "After isolating, the inequality is |x + 8| < −4. The graph is never that low."
       },
       {
        "w": "$|x + 8| < -4$",
-       "r": "Get the absolute value alone: add $5$ to both sides."
+       "r": "Add $5$ to both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $5$ keeps $<$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$|x + 8| \\ge 0$, so it is never below $-4$",
-       "r": "A distance is never negative. There is no solution."
+       "r": "Compare with what a distance can be.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = x + 8$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
+      },
+      {
+       "k": "The smallest value of the original left side is $0 - 5 = -5$, and $-5$ is not below $-9$."
       }
      ],
      "marks": 1
@@ -8981,7 +9830,8 @@ window.UNITS.u1={
       {
        "t": "$|x - 9| < 1$",
        "fb": "This is only true between 8 and 10.",
-       "ok": false
+       "ok": false,
+       "y": "Mistook \"true for some numbers\" for \"true for all\"."
       },
       {
        "t": "$|x - 9| > -1$",
@@ -8991,26 +9841,42 @@ window.UNITS.u1={
       {
        "t": "$|x - 9| \\le 0$",
        "fb": "This is only true at $x = 9$.",
-       "ok": false
+       "ok": false,
+       "y": "Picked the inequality that only the center satisfies."
       },
       {
        "t": "$|x - 9| > 0$",
        "fb": "This fails at $x = 9$, where the distance is exactly 0.",
-       "ok": false
+       "ok": false,
+       "y": "Overlooked the one value where the distance is exactly zero."
       }
      ],
      "sol": [
+      {
+       "p": "Which comparison is satisfied even by the smallest possible distance, zero?"
+      },
       {
        "f": "[[plot -1 16 -3 8 | grid | fn abs(x-9) | dash 0,-1]]",
        "c": "The whole graph is above y = −1."
       },
       {
        "w": "$|x - 9| \\ge 0$ for every $x$",
-       "r": "An absolute value is a distance."
+       "r": "Recall what a distance can be.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = x - 9$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "w": "$0 > -1$, so $|x - 9| > -1$ for every $x$",
-       "r": "Zero or more is always greater than $-1$."
+       "r": "Compare the smallest distance with $-1$."
+      },
+      {
+       "k": "Even at $x = 9$, where the bars give $0$, it holds, and at $x = 100$ it reads $91 > -1$."
       }
      ],
      "marks": 1
@@ -9024,12 +9890,14 @@ window.UNITS.u1={
       {
        "t": "$x \\le 3$",
        "fb": "Test $x = 0$: $|-6| = 6$, which is not at most 0.",
-       "ok": false
+       "ok": false,
+       "y": "Solved as though the bars were ordinary brackets."
       },
       {
        "t": "All real numbers",
        "fb": "Test $x = 0$: $|-6| = 6$, which is not at most 0.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a limit of zero to be satisfied everywhere."
       },
       {
        "t": "$x = 3$",
@@ -9039,21 +9907,36 @@ window.UNITS.u1={
       {
        "t": "No solution",
        "fb": "The sign includes equality. Test $x = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the sign as strictly less than."
       }
      ],
      "sol": [
+      {
+       "p": "The limit is zero itself, so look at the two halves of \"less than or equal\" one at a time."
+      },
       {
        "f": "[[plot -1 7 -2 7 | fn abs(2x-6) | grid | pt 3,0 s 3]]",
        "c": "The graph is never below the x-axis, and it touches the axis only at x = 3."
       },
       {
        "w": "$|2x - 6| \\ge 0$, so $|2x - 6| \\le 0$ needs $|2x - 6| = 0$",
-       "r": "A distance cannot be below $0$. Only the equality can be true."
+       "r": "A distance cannot go below $0$, so only \"equal\" is possible.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = 2x - 6$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "w": "$2x - 6 = 0$, so $x = 3$",
        "r": "Add $6$, then divide by $2$."
+      },
+      {
+       "k": "The value $3$ gives $0 \\le 0$, true, while $2.9$ gives $0.2 \\le 0$, false."
       }
      ],
      "marks": 1
@@ -9067,7 +9950,8 @@ window.UNITS.u1={
       {
        "t": "The answer is wrong; it should be $x > -3$",
        "fb": "Test $x = -10$: $|-10| = 10 > -3$ is true, so numbers below $-3$ work too.",
-       "ok": false
+       "ok": false,
+       "y": "Took the bars away and kept the number as it was."
       },
       {
        "t": "The answer is right, but the rule for splitting needs a positive number",
@@ -9077,26 +9961,50 @@ window.UNITS.u1={
       {
        "t": "The answer is wrong; it should be $x > 3$ or $x < -3$",
        "fb": "That is $|x| > 3$. Test $x = 0$ in the original.",
-       "ok": false
+       "ok": false,
+       "y": "Replaced $-3$ by $3$, which is a different question."
       },
       {
        "t": "The answer is wrong; there is no solution",
        "fb": "Test $x = 0$: $0 > -3$ is true.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a negative limit to make it impossible, whichever way the sign points."
       }
      ],
      "sol": [
+      {
+       "p": "A right answer can come from a wrong method. Check what splitting requires, and what the bars already guarantee."
+      },
       {
        "f": "[[plot -6 6 -5 6 | grid | fn abs(x) | dash 0,-3]]",
        "c": "The whole graph is above y = −3."
       },
       {
        "w": "$|x| \\ge 0 > -3$ for every $x$",
-       "r": "This one line shows that every number is a solution."
+       "r": "Compare the bars with $-3$ directly.",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = x$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
-       "w": "$|A| > c$ splits into $A < -c$ or $A > c$ only for positive $c$",
-       "r": "Here $c = -3$, so the rule for splitting does not apply, although it gave the right answer."
+       "w": "Splitting needs a positive number, and $-3$ is not one",
+       "r": "The two-case rule does not cover this inequality, although it gave the right set.",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "it requires $k > 0$"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
+      },
+      {
+       "k": "Sample the line: $-10$, $0$ and $10$ give $10$, $0$ and $10$, each above $-3$."
       }
      ],
      "marks": 1
@@ -9114,13 +10022,27 @@ window.UNITS.u1={
        "text": "$|x + 5| < -1$",
        "sol": [
         {
+         "p": "Compare the two sides before any algebra: one is a distance and the other is negative."
+        },
+        {
          "w": "$|x + 5| \\ge 0$, so it is never below $-1$: no solution",
-         "r": "A distance is never negative.",
-         "m": "A1"
+         "r": "Decide without splitting.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = x + 5$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "f": "[[plot -11 2 -3 6 | grid | fn abs(x+5) | dash 0,-1]]",
          "c": "The graph is never below y = −1."
+        },
+        {
+         "k": "Even the smallest left side, $0$ at $x = -5$, is not below $-1$."
         }
        ],
        "ans": "No solution"
@@ -9131,9 +10053,23 @@ window.UNITS.u1={
        "text": "$|4x| \\ge -6$",
        "sol": [
         {
+         "p": "Here a distance is asked to be at least a negative number."
+        },
+        {
          "w": "$|4x| \\ge 0 > -6$ for every $x$: all real numbers",
-         "r": "A distance is always at least $0$, so it is always above $-6$.",
-         "m": "A1"
+         "r": "Compare the smallest possible distance with $-6$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = 4x$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
+        },
+        {
+         "k": "At $x = 0$ it reads $0 \\ge -6$, and every other $x$ makes the left side larger still."
         }
        ],
        "ans": "All real numbers"
@@ -9144,13 +10080,27 @@ window.UNITS.u1={
        "text": "$|x - 7| \\le 0$",
        "sol": [
         {
+         "p": "A distance that is at most zero has only one possible value."
+        },
+        {
          "w": "$x - 7 = 0$, so $x = 7$",
-         "r": "A distance cannot be below $0$, so it must be exactly $0$.",
-         "m": "A1"
+         "r": "A distance cannot be below $0$, so make it exactly $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = x - 7$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "f": "[[nl 3 11 1 | {7}]]",
          "c": ""
+        },
+        {
+         "k": "At $8$ it reads $1 \\le 0$, false, and the same happens for any number other than $7$."
         }
        ],
        "ans": "$x = 7$"
@@ -9171,23 +10121,53 @@ window.UNITS.u1={
        "text": "Solve $3|x - 2| + 10 \\le 4$.",
        "sol": [
         {
+         "p": "Peel off the $10$ and the $3$, then look at what the distance is being asked to do."
+        },
+        {
          "w": "$3|x - 2| \\le -6$",
          "r": "Subtract $10$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $10$ keeps $\\le$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$|x - 2| \\le -2$",
          "r": "Divide both sides by $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 3$ keeps $\\le$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "No solution",
-         "r": "A distance is never negative, so it cannot be $-2$ or less.",
-         "m": "R1"
+         "r": "A distance cannot be $-2$ or less.",
+         "m": "R1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = x - 2$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "f": "[[plot -3 7 -4 6 | grid | fn abs(x-2) | dash 0,-2]]",
          "c": "After isolating, the inequality is |x − 2| ≤ −2."
+        },
+        {
+         "k": "The original left side is at least $10$ for every $x$, so it can never be $4$ or less."
         }
        ],
        "ans": "No solution"
@@ -9198,23 +10178,53 @@ window.UNITS.u1={
        "text": "Solve $7 - 4|x + 3| < 7$.",
        "sol": [
         {
+         "p": "The $7$ appears on both sides. Remove it, divide by the negative, and see what the bars must then do."
+        },
+        {
          "w": "$-4|x + 3| < 0$",
          "r": "Subtract $7$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $7$ keeps $<$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$|x + 3| > 0$",
-         "r": "Divide by $-4$ and flip the sign.",
-         "m": "A1"
+         "r": "Divide both sides by $-4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -4$, so $<$ becomes $>$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "All real numbers except $-3$",
-         "r": "Every distance is greater than $0$, unless $x + 3 = 0$.",
-         "m": "A1"
+         "r": "Every distance is above $0$, unless $x + 3 = 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "it is $0$ only at $x = -3$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
         },
         {
          "f": "[[nl -8 2 1 | (-oo,-3) U (-3,oo)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -3$ the left side is exactly $7$, not below it. At $x = 0$ it is $-5$."
         }
        ],
        "ans": "All real numbers except $-3$"
@@ -9235,14 +10245,36 @@ window.UNITS.u1={
        "text": "For which values of $k$ is there no solution?",
        "sol": [
         {
+         "p": "Isolate the bars. With a letter on the other side, ask which of its values make the demand impossible."
+        },
+        {
          "w": "$|x - 5| < 3 - k$",
          "r": "Subtract $k$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $k$ keeps $<$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$3 - k \\le 0$, so $k \\ge 3$",
-         "r": "A distance cannot be less than $0$ or less than a negative number.",
-         "m": "A1"
+         "r": "A distance cannot be less than zero or less than a negative number.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value is never negative",
+           "$|A| \\ge 0$",
+           "$A = x - 5$"
+          ]
+         ],
+         "y": "It is a distance from $0$, and a distance cannot be less than $0$."
+        },
+        {
+         "k": "At $k = 3$ the demand is $|x - 5| < 0$, impossible. At $k = 2$ it is $|x - 5| < 1$, which $5$ satisfies."
         }
        ],
        "ans": "$k \\ge 3$"
@@ -9253,18 +10285,32 @@ window.UNITS.u1={
        "text": "Solve the inequality when $k = -1$.",
        "sol": [
         {
+         "p": "Put the value of $k$ in, and an ordinary \"less than\" inequality remains."
+        },
+        {
          "w": "$|x - 5| < 3 - (-1)$, so $|x - 5| < 4$",
          "r": "Substitute $k = -1$.",
          "m": "M1"
         },
         {
          "w": "$-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$",
-         "r": "\"Less than\" means AND. Add $5$ to all three parts.",
-         "m": "A1"
+         "r": "Trap the inside, then add $5$ to all three parts.",
+         "m": "A1",
+         "rules": [
+          [
+           "Absolute value inside a bound",
+           "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+           "$A = x - 5$, $k = 4$ in the rule"
+          ]
+         ],
+         "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
         },
         {
          "f": "[[nl -1 11 1 | (1,9)]]",
          "c": ""
+        },
+        {
+         "k": "In the original with $k = -1$, the value $5$ gives $-1 < 3$, true, and the end $9$ gives $3 < 3$, false."
         }
        ],
        "ans": "$(1, 9)$"
@@ -9275,9 +10321,25 @@ window.UNITS.u1={
        "text": "Find the value of $k$ for which the solution is $(3, 7)$.",
        "sol": [
         {
+         "p": "Work backwards: rebuild an absolute value inequality from the interval, then match it with the given one."
+        },
+        {
          "w": "Center $5$ and distance $7 - 5 = 2$, so $|x - 5| < 2$",
          "r": "Write the inequality that has the solution $(3, 7)$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = 3$, $q = 7$"
+          ],
+          [
+           "Absolute value inside a bound",
+           "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+           "the part between, so use $<$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average.\nThe numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
         },
         {
          "w": "$3 - k = 2$, so $k = 1$",
@@ -9287,6 +10349,9 @@ window.UNITS.u1={
         {
          "f": "[[nl 0 10 1 | (3,7)]]",
          "c": "The ends 3 and 7 are both 2 away from 5."
+        },
+        {
+         "k": "With $k = 1$ the ends $3$ and $7$ make the left side exactly $3$, so they are the boundaries."
         }
        ],
        "ans": "$k = 1$"
@@ -9314,31 +10379,56 @@ window.UNITS.u1={
     {
      "t": "$24$",
      "fb": "This squares 3 as $-9$. The brackets mean that $-3$ is squared, which gives $+9$.",
-     "ok": false
+     "ok": false,
+     "y": "Squared $-3$ to a negative number, but a negative times a negative is positive."
     },
     {
      "t": "$-30$",
      "fb": "This squares $2 \\times (-3)$ as a whole. The exponent belongs to the bracket only.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied the $2$ into the bracket before squaring."
     },
     {
      "t": "$36$",
      "fb": "This subtracts before multiplying. $6 - 2$ comes last, not first.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted $2$ from $6$ before multiplying."
     }
    ],
    "sol": [
     {
+     "p": "Settle the order before calculating: the bracket is squared, then multiplied, and the subtraction waits until last."
+    },
+    {
      "w": "$6 - 2(9)$",
-     "r": "Exponent first. The brackets show that all of $-3$ is squared: $(-3)(-3) = 9$."
+     "r": "Work out the square.",
+     "rules": [
+      [
+       "Order of operations",
+       "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+       "the power comes first: $(-3)^2 = 9$"
+      ]
+     ],
+     "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
     },
     {
      "w": "$6 - 18$",
-     "r": "Multiply before you subtract."
+     "r": "Multiply.",
+     "rules": [
+      [
+       "Order of operations",
+       "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+       "multiply before subtracting"
+      ]
+     ],
+     "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
     },
     {
      "w": "$-12$",
      "r": "Subtract."
+    },
+    {
+     "k": "Put the product back: $-12 + 18 = 6$."
     }
    ],
    "marks": 1,
@@ -9356,7 +10446,8 @@ window.UNITS.u1={
     {
      "t": "$9.9 \\times 10^{-1}$",
      "fb": "This is 0.99. A negative exponent makes the number smaller.",
-     "ok": false
+     "ok": false,
+     "y": "Compared the front numbers and ignored the negative power."
     },
     {
      "t": "$\\sqrt{90}$",
@@ -9366,26 +10457,42 @@ window.UNITS.u1={
     {
      "t": "$8.9 \\times 10^0$",
      "fb": "$10^0 = 1$, so this is 8.9, which is less than 9.",
-     "ok": false
+     "ok": false,
+     "y": "Read $10^0$ as making the number bigger, although it equals $1$."
     },
     {
      "t": "$\\sqrt[3]{125}$",
      "fb": "This is 5.",
-     "ok": false
+     "ok": false,
+     "y": "Judged by the large number under the root instead of its cube root."
     }
    ],
    "sol": [
+    {
+     "p": "The four numbers are in different forms. Put each one in the same form, as a rough decimal."
+    },
     {
      "f": "[[nl 0 10 1 | {0.99} U {5} U {8.9} U {9.487}]]",
      "c": "In order: 0.99, 5, 8.9 and √90, which is about 9.49."
     },
     {
      "w": "$\\sqrt{81} < \\sqrt{90} < \\sqrt{100}$, so $9 < \\sqrt{90} < 10$",
-     "r": "Compare $90$ with the nearest perfect squares."
+     "r": "Trap $\\sqrt{90}$ between two whole numbers.",
+     "rules": [
+      [
+       "Roots keep order",
+       "if $0 \\le a < b$, then $\\sqrt{a} < \\sqrt{b}$",
+       "$81 < 90 < 100$"
+      ]
+     ],
+     "y": "A square with more area has a longer side."
     },
     {
      "w": "$\\sqrt{90}$ is the largest",
      "r": "Every other number is less than $9$."
+    },
+    {
+     "k": "Compare squares instead: $90$ beats $8.9^2 = 79.21$ and $5^2 = 25$, and $0.99^2$ is below $1$."
     }
    ],
    "marks": 1,
@@ -9404,12 +10511,14 @@ window.UNITS.u1={
     {
      "t": "$k = -4$",
      "fb": "This gives $-4x + 3 = 4x - 1$, which has the solution $x = \\frac{1}{2}$.",
-     "ok": false
+     "ok": false,
+     "y": "Chose the opposite coefficient, which still leaves $x$ in the equation."
     },
     {
      "t": "$k = 0$",
      "fb": "This gives $3 = 4x - 1$, which has the solution $x = 1$.",
-     "ok": false
+     "ok": false,
+     "y": "Thought that removing $x$ from one side removes the solution."
     },
     {
      "t": "$k = 4$",
@@ -9419,21 +10528,36 @@ window.UNITS.u1={
     {
      "t": "$k = 3$",
      "fb": "This gives $3x + 3 = 4x - 1$, which has the solution $x = 4$.",
-     "ok": false
+     "ok": false,
+     "y": "Picked the number that stands alone on the left."
     }
    ],
    "sol": [
+    {
+     "p": "No solution means the two sides are parallel lines: the same number of $x$'s, but different constants."
+    },
     {
      "f": "[[plot -4 4 -7 9 | grid | line 4,3 | dash 4,-1]]",
      "c": "With k = 4 the two lines are parallel."
     },
     {
      "w": "$4x + 3 = 4x - 1$",
-     "r": "The $x$-terms cancel only when their coefficients are equal, so try $k = 4$."
+     "r": "Make the $x$-terms match by trying $k = 4$."
     },
     {
      "w": "$3 = -1$, which is false",
-     "r": "Subtract $4x$ from both sides. There is no solution."
+     "r": "Subtract $4x$ from both sides.",
+     "rules": [
+      [
+       "Variable cancels out",
+       "a true statement left: every real number is a solution; a false one: no solution",
+       "a false statement is left"
+      ]
+     ],
+     "y": "With the variable gone, no choice of it can change whether the statement is true."
+    },
+    {
+     "k": "With $k = 4$ the left side stays $4$ above the right side, whatever $x$ is."
     }
    ],
    "marks": 1,
@@ -9456,23 +10580,37 @@ window.UNITS.u1={
     {
      "t": "Cross multiply to get $6(x - 1) = 4x + 1$",
      "fb": "The right side has two terms, so it isn't a proportion.",
-     "ok": false
+     "ok": false,
+     "y": "Cross multiplied although the right side is a sum, and lost the $1$."
     },
     {
      "t": "Subtract 1 from both tops",
      "fb": "The 1 on the right is a separate term, not part of a top.",
-     "ok": false
+     "ok": false,
+     "y": "Treated the separate $1$ as part of the numerators."
     },
     {
      "t": "Multiply every term by 10",
      "fb": "4 and 6 don't both divide into 10.",
-     "ok": false
+     "ok": false,
+     "y": "Added the denominators instead of finding a common multiple."
     }
    ],
    "sol": [
     {
+     "p": "The right side has two terms, so clear both denominators by multiplying the whole equation."
+    },
+    {
      "w": "$12 \\cdot \\frac{x - 1}{4} = 12 \\cdot \\frac{x}{6} + 12 \\cdot 1$",
-     "r": "The lowest common multiple of $4$ and $6$ is $12$. Multiply every term, including the $1$."
+     "r": "Multiply every term by $12$, including the $1$.",
+     "rules": [
+      [
+       "Least common denominator",
+       "multiply every term by the smallest number that all the denominators divide into",
+       "$4$ and $6$ both divide into $12$"
+      ]
+     ],
+     "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
     },
     {
      "w": "$3(x - 1) = 2x + 12$",
@@ -9480,7 +10618,18 @@ window.UNITS.u1={
     },
     {
      "w": "$3x - 3 = 2x + 12$, so $x = 15$",
-     "r": "Expand, subtract $2x$, then add $3$."
+     "r": "Expand, subtract $2x$, then add $3$.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$3$ multiplies both $x$ and $-1$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "k": "Substituting $15$ gives $3.5$ on the left, matching $2.5$ plus $1$ on the right."
     }
    ],
    "marks": 1,
@@ -9498,17 +10647,20 @@ window.UNITS.u1={
     {
      "t": "Step 2, because $12 \\div (-3)$ is 4",
      "fb": "A positive divided by a negative is negative.",
-     "ok": false
+     "ok": false,
+     "y": "Forgot that a positive divided by a negative is negative."
     },
     {
      "t": "There is no mistake",
      "fb": "Test $x = 0$: $8 > 20$ is false, but 0 is in the final answer.",
-     "ok": false
+     "ok": false,
+     "y": "Did not notice that dividing by a negative reverses the order."
     },
     {
      "t": "Step 1, because 8 should be added",
      "fb": "Subtracting 8 from both sides is correct.",
-     "ok": false
+     "ok": false,
+     "y": "Tried to remove the $8$ by adding it, which would not cancel it."
     },
     {
      "t": "Step 2, because the sign should flip",
@@ -9518,20 +10670,38 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "p": "Redo each step yourself and compare. Look closely wherever a negative number divides."
+    },
+    {
      "f": "[[nl -10 2 1 | (-oo,-4)]]",
      "c": ""
     },
     {
      "w": "$-3x > 12$",
-     "r": "Step 1 is correct: subtract $8$ from both sides."
+     "r": "Subtract $8$ from both sides. This agrees with Step 1.",
+     "rules": [
+      [
+       "Adding to both sides",
+       "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+       "subtracting $8$ keeps $>$"
+      ]
+     ],
+     "y": "Both sides move the same distance along the number line, so their order stays."
     },
     {
      "w": "$x < -4$",
-     "r": "Divide by $-3$. It is negative, so the sign must flip. Step 2 did not do this."
+     "r": "Divide by $-3$. Step 2 failed to turn the sign here.",
+     "rules": [
+      [
+       "Multiplying by a negative number",
+       "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+       "$c = -3$, so $>$ becomes $<$"
+      ]
+     ],
+     "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
     },
     {
-     "w": "$x = -5$: $\\; 8 - 3(-5) = 23 > 20$",
-     "r": "Check with a number below $-4$. It works."
+     "k": "The value $-5$ gives $23 > 20$, true. The value $0$ gives $8 > 20$, false, yet Step 2 includes it."
     }
    ],
    "marks": 1,
@@ -9550,17 +10720,20 @@ window.UNITS.u1={
     {
      "t": "$x \\ge -5$ or $x < 2$",
      "fb": "OR would cover the whole number line.",
-     "ok": false
+     "ok": false,
+     "y": "Joined the two with OR, which every number satisfies."
     },
     {
      "t": "$x > -5$ and $x \\le 2$",
      "fb": "The endpoints are the wrong way round.",
-     "ok": false
+     "ok": false,
+     "y": "Matched each bracket to the wrong sign."
     },
     {
      "t": "$x \\le -5$ or $x > 2$",
      "fb": "This is the part outside.",
-     "ok": false
+     "ok": false,
+     "y": "Described the numbers outside the interval."
     },
     {
      "t": "$x \\ge -5$ and $x < 2$",
@@ -9570,16 +10743,38 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "p": "An interval is one unbroken stretch, so both end conditions hold together. Read each bracket for its sign."
+    },
+    {
      "f": "[[nl -7 5 1 | [-5,2)]]",
      "c": ""
     },
     {
      "w": "Square bracket at $-5$: $\\; x \\ge -5$. Round bracket at $2$: $\\; x < 2$",
-     "r": "Read each end of the interval."
+     "r": "Read each end of the interval.",
+     "rules": [
+      [
+       "Interval notation",
+       "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+       "$[$ includes $-5$ and $)$ leaves out $2$"
+      ]
+     ],
+     "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
     },
     {
      "w": "$x \\ge -5$ and $x < 2$, or $-5 \\le x < 2$",
-     "r": "One interval is an overlap, so the joining word is AND."
+     "r": "Join the two with AND, since one stretch is an overlap.",
+     "rules": [
+      [
+       "Compound inequality",
+       "AND: both statements are true; OR: at least one is true",
+       "AND keeps the overlap"
+      ]
+     ],
+     "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+    },
+    {
+     "k": "The number $-5$ passes both conditions, $2$ fails the second, and $-6$ fails the first."
     }
    ],
    "marks": 1,
@@ -9598,12 +10793,14 @@ window.UNITS.u1={
     {
      "t": "$a$ and $b$ are both negative",
      "fb": "Their signs don't matter. Only their order does.",
-     "ok": false
+     "ok": false,
+     "y": "Let the signs of the numbers decide instead of their order."
     },
     {
      "t": "$a < b$",
      "fb": "Then every number between $a$ and $b$ works.",
-     "ok": false
+     "ok": false,
+     "y": "Described exactly the case that does have solutions."
     },
     {
      "t": "$a \\ge b$",
@@ -9613,25 +10810,40 @@ window.UNITS.u1={
     {
      "t": "$a = b$ only",
      "fb": "This gives no solution, but so does any $a$ greater than $b$.",
-     "ok": false
+     "ok": false,
+     "y": "Caught the case where the ends meet but missed those farther apart."
     }
    ],
    "sol": [
+    {
+     "p": "No solution means no number lies above $a$ and also below $b$. Picture where $a$ must sit compared with $b$."
+    },
     {
      "f": "[[nl 0 9 1 | x > 6: (6,oo) | x < 3: (-oo,3) | AND: none]]",
      "c": "An example with a = 6 and b = 3."
     },
     {
      "w": "$a < b$: the numbers between $a$ and $b$ work",
-     "r": "There is an overlap only in this case."
+     "r": "Rule out this order, which leaves an overlap.",
+     "rules": [
+      [
+       "Compound inequality",
+       "AND: both statements are true; OR: at least one is true",
+       "AND needs an overlap"
+      ]
+     ],
+     "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
     },
     {
      "w": "$a = b$: $\\; x > a$ and $x < a$ has no solution",
-     "r": "Test the endpoint."
+     "r": "Test the case where the two ends meet."
     },
     {
      "w": "$a \\ge b$",
-     "r": "No solution means that there is no overlap."
+     "r": "Include every order that leaves no overlap."
+    },
+    {
+     "k": "Take $a = b = 2$: nothing is both above and below $2$. Take $a = 1$, $b = 2$: then $1.5$ fits."
     }
    ],
    "marks": 1,
@@ -9649,17 +10861,20 @@ window.UNITS.u1={
     {
      "t": "6 units from $-2$",
      "fb": "The number inside gives the center, not the distance.",
-     "ok": false
+     "ok": false,
+     "y": "Used the number inside the bars as the distance."
     },
     {
      "t": "6 units from 2",
      "fb": "The center and the distance are swapped.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the center and the distance."
     },
     {
      "t": "2 units from 6",
      "fb": "That would be $|x - 6| = 2$.",
-     "ok": false
+     "ok": false,
+     "y": "Took the sign written inside the bars as the sign of the center."
     },
     {
      "t": "2 units from $-6$",
@@ -9669,20 +10884,34 @@ window.UNITS.u1={
    ],
    "sol": [
     {
+     "p": "Rewrite the sum inside the bars as a difference, so that the center can be read off."
+    },
+    {
      "f": "[[nl -10 0 1 | {-8} U {-6} U {-4}]]",
      "c": ""
     },
     {
      "w": "$|x + 6| = |x - (-6)|$",
-     "r": "Write the inside as a subtraction to see the center."
+     "r": "Write the inside as a subtraction.",
+     "rules": [
+      [
+       "Distance on a number line",
+       "$|x - c|$ is the distance from $x$ to $c$",
+       "$c = -6$"
+      ]
+     ],
+     "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
     },
     {
      "w": "$x$ is $2$ units from $-6$",
-     "r": "$|x - a|$ is the distance from $x$ to $a$."
+     "r": "Read the equation as a sentence."
     },
     {
      "w": "$-6 + 2 = -4$ and $-6 - 2 = -8$",
      "r": "Go $2$ units each way to find the points."
+    },
+    {
+     "k": "Put the points back: $|-4 + 6|$ is $2$, and so is $|-8 + 6|$."
     }
    ],
    "marks": 1,
@@ -9700,12 +10929,14 @@ window.UNITS.u1={
     {
      "t": "Reject the smaller one",
      "fb": "Size doesn't decide. The check does.",
-     "ok": false
+     "ok": false,
+     "y": "Chose which answer to drop by its size, without testing."
     },
     {
      "t": "Reject any negative one",
      "fb": "A negative $x$ can be a solution. What can't be negative is the right side.",
-     "ok": false
+     "ok": false,
+     "y": "Rejected by the sign of $x$, although it is the right side that matters."
     },
     {
      "t": "Substitute both into the original equation",
@@ -9715,25 +10946,56 @@ window.UNITS.u1={
     {
      "t": "Write both as the solution",
      "fb": "One of them may not solve the original equation.",
-     "ok": false
+     "ok": false,
+     "y": "Trusted both cases without substituting."
     }
    ],
    "sol": [
+    {
+     "p": "Ask what an absolute value can never be, and what that means for the right side $4x - 2$."
+    },
     {
      "f": "[[plot -4 5 -5 7 | grid | fn abs(x+1) | dash 4,-2 | pt 1,2 e (1, 2)]]",
      "c": "The graphs meet only once, although the algebra gives two possible answers."
     },
     {
      "w": "$x + 1 = 4x - 2$ gives $x = 1$, and $x + 1 = -(4x - 2)$ gives $x = \\frac{1}{5}$",
-     "r": "These are the two possible answers."
+     "r": "Find the two possible answers.",
+     "rules": [
+      [
+       "Absolute value equation",
+       "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+       "$A = x + 1$, $k = 4x - 2$"
+      ]
+     ],
+     "y": "Two numbers are $k$ units from zero, one on each side."
     },
     {
      "w": "$x = 1$: $\\; |2| = 2$ and $4(1) - 2 = 2$",
-     "r": "The sides are equal, so keep it."
+     "r": "Substitute. The sides are equal, so keep it.",
+     "rules": [
+      [
+       "Solution of an equation",
+       "a value that makes both sides equal",
+       "substitute $x = 1$"
+      ]
+     ],
+     "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
     },
     {
      "w": "$x = \\frac{1}{5}$: $\\; \\frac{6}{5}$ but $\\frac{4}{5} - 2 = -\\frac{6}{5}$",
-     "r": "The sides are different, so reject it."
+     "r": "Substitute. The sides differ, so reject it.",
+     "rules": [
+      [
+       "Solution of an equation",
+       "a value that makes both sides equal",
+       "substitute $x = \\frac15$"
+      ]
+     ],
+     "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+    },
+    {
+     "k": "The right side must be at least $0$, so a solution needs $x \\ge \\dfrac12$. Only $1$ does that."
     }
    ],
    "marks": 1,
@@ -9756,35 +11018,60 @@ window.UNITS.u1={
     {
      "t": "$|x - 5| < 3$",
      "fb": "The center and the distance are swapped. This gives $2 < x < 8$.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the center and the reach."
     },
     {
      "t": "$|x - 3| > 5$",
      "fb": "This gives the two outer pieces.",
-     "ok": false
+     "ok": false,
+     "y": "Chose the pattern that gives the two outer pieces."
     },
     {
      "t": "$|x + 3| < 5$",
      "fb": "This is centered at $-3$, so it gives $-8 < x < 2$.",
-     "ok": false
+     "ok": false,
+     "y": "Put the center on the wrong side of zero."
     }
    ],
    "sol": [
+    {
+     "p": "A single stretch between two ends is a \"less than\" absolute value, so find its middle and its reach."
+    },
     {
      "f": "[[nl -4 10 1 | (-2,8)]]",
      "c": "The middle is 3, and the ends are 5 away from it."
     },
     {
      "w": "Center: $\\frac{-2 + 8}{2} = 3$",
-     "r": "The center is halfway between the ends."
+     "r": "Find the number halfway between the ends.",
+     "rules": [
+      [
+       "Midpoint on a number line",
+       "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+       "$p = -2$, $q = 8$"
+      ]
+     ],
+     "y": "The point halfway between two numbers is their average."
     },
     {
      "w": "Distance: $8 - 3 = 5$",
-     "r": "Find how far each end is from the center."
+     "r": "Measure from the center to an end."
     },
     {
      "w": "$|x - 3| < 5$",
-     "r": "The solution is the part between the ends, so the distance is \"less than\"."
+     "r": "Keep the numbers nearer than that to the center.",
+     "rules": [
+      [
+       "Absolute value inside a bound",
+       "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+       "$A = x - 3$, $k = 5$"
+      ]
+     ],
+     "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
+    },
+    {
+     "k": "The center gives $0 < 5$, and the ends $-2$ and $8$ give exactly $5$, so they are left out."
     }
    ],
    "marks": 1,
@@ -9807,19 +11094,54 @@ window.UNITS.u1={
      "text": "Evaluate $\\dfrac{7}{8} - \\dfrac{2}{3} \\times \\left(\\dfrac{1}{2}\\right)^2$. Give a simplified fraction.",
      "sol": [
       {
+       "p": "Three operations compete here. The square goes first, the product second, and the subtraction last."
+      },
+      {
        "w": "$\\dfrac{7}{8} - \\dfrac{2}{3} \\times \\dfrac{1}{4}$",
-       "r": "Exponent first: $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$.",
-       "m": "M1"
+       "r": "Work out the square.",
+       "m": "M1",
+       "rules": [
+        [
+         "Order of operations",
+         "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+         "powers first: $\\left(\\frac12\\right)^2 = \\frac14$"
+        ]
+       ],
+       "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
       },
       {
        "w": "$\\dfrac{7}{8} - \\dfrac{2}{12} = \\dfrac{7}{8} - \\dfrac{1}{6}$",
        "r": "Multiply before you subtract.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying fractions",
+         "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+         "$\\dfrac{2 \\times 1}{3 \\times 4}$"
+        ]
+       ],
+       "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
       },
       {
        "w": "$\\dfrac{21}{24} - \\dfrac{4}{24} = \\dfrac{17}{24}$",
-       "r": "Use the lowest common denominator of $8$ and $6$, which is $24$.",
-       "m": "A1"
+       "r": "Rewrite both over $24$ and subtract.",
+       "m": "A1",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$k = 3$ for $\\dfrac78$ and $k = 4$ for $\\dfrac16$"
+        ],
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         "$a = 21$, $b = 4$, $c = 24$"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole.\nThe denominator names the size of the parts, so only the number of parts is added or taken away."
+      },
+      {
+       "k": "Add the part that was removed: $\\dfrac{17}{24} + \\dfrac{4}{24} = \\dfrac{21}{24}$, which is $\\dfrac78$."
       }
      ],
      "ans": "$\\dfrac{17}{24}$"
@@ -9844,19 +11166,49 @@ window.UNITS.u1={
      "text": "Simplify $\\sqrt{27} + 2\\sqrt{48}$.",
      "sol": [
       {
+       "p": "The numbers under the roots differ, so look for a square hidden in each. A shared root should appear."
+      },
+      {
        "w": "$\\sqrt{27} = \\sqrt{9 \\times 3} = 3\\sqrt{3}$",
-       "r": "Take the largest perfect square out of $27$.",
-       "m": "M1"
+       "r": "Take the largest square out of $27$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$a = 9$, $b = 3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$2\\sqrt{48} = 2\\sqrt{16 \\times 3} = 2 \\times 4\\sqrt{3} = 8\\sqrt{3}$",
-       "r": "Do the same with $48$, and multiply by the $2$ outside.",
-       "m": "A1"
+       "r": "Do the same with $48$, and keep the $2$ outside.",
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$a = 16$, $b = 3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$3\\sqrt{3} + 8\\sqrt{3} = 11\\sqrt{3}$",
-       "r": "Both are multiples of $\\sqrt{3}$, so combine them.",
-       "m": "A1"
+       "r": "Combine the two multiples of $\\sqrt3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 3$, $q = 8$, $a = 3$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "In decimals, $5.196 + 2 \\times 6.928 = 19.05$, and $11 \\times 1.732 = 19.05$."
       }
      ],
      "ans": "$11\\sqrt{3}$"
@@ -9881,14 +11233,28 @@ window.UNITS.u1={
      "text": "For how many days would the full reservoir last? Give an ordinary number.",
      "sol": [
       {
-       "w": "$\\dfrac{4.5 \\times 10^7}{1.5 \\times 10^5} = \\dfrac{4.5}{1.5} \\times 10^{7 - 5}$",
-       "r": "Divide the volume by the amount used each day. Divide the front numbers and subtract the exponents.",
-       "m": "M1"
+       "p": "Ask how many daily amounts fit into the whole reservoir, which is a division."
       },
       {
-       "w": "$= 3 \\times 10^2 = 300$ days",
-       "r": "Write it as an ordinary number.",
+       "w": "$\\dfrac{4.5 \\times 10^7}{1.5 \\times 10^5} = \\dfrac{4.5}{1.5} \\times 10^{7 - 5}$",
+       "r": "Divide the volume by the amount used each day.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = 10$, $m = 7$, $n = 5$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "w": "$3 \\times 10^2 = 300$ days",
+       "r": "Write the result as an ordinary number.",
        "m": "A1"
+      },
+      {
+       "k": "Using $150{,}000$ m³ a day for $300$ days takes $45{,}000{,}000$ m³, the whole reservoir."
       }
      ],
      "ans": "$300$ days"
@@ -9899,9 +11265,23 @@ window.UNITS.u1={
      "text": "The city actually uses $148{,}620$ m³ each day. Round this to 3 significant figures.",
      "sol": [
       {
+       "p": "Three figures reach as far as the thousands, so the hundreds digit decides."
+      },
+      {
        "w": "$\\mathbf{148}{,}620 \\to 149{,}000$ m³",
-       "r": "The third figure is $8$ and the next digit is $6$, so round up. Fill the other places with zeros.",
-       "m": "A1"
+       "r": "Round, then fill the other places with zeros.",
+       "m": "A1",
+       "rules": [
+        [
+         "Significant figures",
+         "count from the first digit that is not zero; round up when the next digit is $5$ or more",
+         "the next digit is $6$, so the $8$ goes up to $9$"
+        ]
+       ],
+       "y": "Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value."
+      },
+      {
+       "k": "The daily use is $380$ from $149{,}000$ but $620$ from $148{,}000$."
       }
      ],
      "ans": "$149{,}000$ m³"
@@ -9926,9 +11306,20 @@ window.UNITS.u1={
      "text": "Solve $7 - 2(3x - 4) = 3 - 2x$.",
      "sol": [
       {
+       "p": "Open the bracket before combining anything, since the $-2$ belongs to both terms inside."
+      },
+      {
        "w": "$7 - 6x + 8 = 3 - 2x$",
-       "r": "Expand. $-2 \\times (-4) = +8$.",
-       "m": "M1"
+       "r": "Expand the bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-2$ multiplies both $3x$ and $-4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$15 - 6x = 3 - 2x$",
@@ -9941,11 +11332,11 @@ window.UNITS.u1={
        "m": "A1"
       },
       {
-       "n": "Check: $7 - 2(5) = -3$ and $3 - 2(3) = -3$."
-      },
-      {
        "f": "[[plot -1 6 -12 18 | line -6,15 | dash -2,3 | pt 3,-3 ne (3, −3)]]",
        "c": "The graphs of the two sides meet at x = 3."
+      },
+      {
+       "k": "Each side of the original comes to $-3$ when $x = 3$."
       }
      ],
      "ans": "$x = 3$"
@@ -9970,19 +11361,46 @@ window.UNITS.u1={
      "text": "Solve $\\dfrac{3x + 1}{4} - \\dfrac{x}{6} = 2$.",
      "sol": [
       {
+       "p": "Both fractions go at once if every term is multiplied by a number that $4$ and $6$ divide into."
+      },
+      {
        "w": "$12 \\cdot \\dfrac{3x + 1}{4} - 12 \\cdot \\dfrac{x}{6} = 12 \\cdot 2$, so $3(3x + 1) - 2x = 24$",
-       "r": "The lowest common denominator is $12$. Multiply every term by it.",
-       "m": "M1"
+       "r": "Multiply every term by $12$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "$12$ for $4$ and $6$"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
       },
       {
        "w": "$9x + 3 - 2x = 24$",
        "r": "Expand the bracket.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3$ multiplies both $3x$ and $1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$7x + 3 = 24$",
        "r": "Combine $9x - 2x$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$9x$ and $-2x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
        "w": "$7x = 21$, so $x = 3$",
@@ -9990,7 +11408,7 @@ window.UNITS.u1={
        "m": "A1"
       },
       {
-       "n": "Check: $\\frac{10}{4} - \\frac{3}{6} = 2.5 - 0.5 = 2$."
+       "k": "With $x = 3$ the two fractions are $2.5$ and $0.5$, which differ by $2$."
       }
      ],
      "ans": "$x = 3$"
@@ -10015,18 +11433,40 @@ window.UNITS.u1={
      "text": "Solve $-\\dfrac{x}{7} \\ge 3$, and state one integer that is a solution.",
      "sol": [
       {
+       "p": "$x$ is divided by a negative number, so undoing that reverses the inequality."
+      },
+      {
        "w": "$x \\le 3 \\times (-7)$, so $x \\le -21$",
-       "r": "Multiply both sides by $-7$. It is negative, so the sign flips.",
-       "m": "M1"
+       "r": "Multiply both sides by $-7$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -7$, so $\\ge$ becomes $\\le$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "$x \\le -21$, for example $x = -30$",
-       "r": "Any integer that is $-21$ or less is correct. Check: $\\frac{30}{7} = 4.29 \\ge 3$.",
-       "m": "A1"
+       "r": "Name any integer that is $-21$ or less.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of an inequality",
+         "a value that makes the statement true",
+         "$\\frac{30}{7}$ is about $4.29$, which is at least $3$"
+        ]
+       ],
+       "y": "Substituting the value shows at once whether the statement holds."
       },
       {
        "f": "[[nl -35 0 5 | (-oo,-21]]]",
        "c": ""
+      },
+      {
+       "k": "The boundary $-21$ gives exactly $3$, while $0$ gives $0 \\ge 3$, false."
       }
      ],
      "ans": "$x \\le -21$, for example $x = -30$"
@@ -10051,23 +11491,53 @@ window.UNITS.u1={
      "text": "Solve $4(x + 2) < 3x - 2(1 - x)$.",
      "sol": [
       {
+       "p": "There are two brackets, one with a minus sign in front. Expand both before gathering terms."
+      },
+      {
        "w": "$4x + 8 < 3x - 2 + 2x$",
-       "r": "Expand both brackets. $-2 \\times (-x) = +2x$.",
-       "m": "M1"
+       "r": "Expand both brackets.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-2$ multiplies both $1$ and $-x$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$4x + 8 < 5x - 2$",
        "r": "Combine $3x + 2x$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$3x$ and $2x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
        "w": "$10 < x$, so $x > 10$",
        "r": "Subtract $4x$ and add $2$ on both sides, then write $x$ first.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding and subtracting keep the sign"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "f": "[[nl 0 20 2 | (10,oo)]]",
        "c": ""
+      },
+      {
+       "k": "At $x = 11$ the sides are $52$ and $53$, so the left is smaller. At $x = 10$ both are $48$."
       }
      ],
      "ans": "$x > 10$"
@@ -10092,14 +11562,36 @@ window.UNITS.u1={
      "text": "Write the set as an inequality and as an interval.",
      "sol": [
       {
+       "p": "Read the two circles: one end is kept and the other is not."
+      },
+      {
        "w": "$-3 \\le x < 4$",
-       "r": "The closed circle includes $-3$. The open circle leaves out $4$.",
-       "m": "A1"
+       "r": "Turn each circle into a sign.",
+       "m": "A1",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "closed at $-3$, open at $4$"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution."
       },
       {
        "w": "$[-3, 4)$",
-       "r": "A closed circle matches a square bracket, and an open circle matches a round one.",
-       "m": "A1"
+       "r": "Turn each circle into a bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "square at $-3$, round at $4$"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "The point $-3$ is shaded on the graph and $4$ is not, and both forms say the same."
       }
      ],
      "ans": "$-3 \\le x < 4$, or $[-3, 4)$"
@@ -10124,24 +11616,54 @@ window.UNITS.u1={
      "text": "Solve $-5 < 1 - 3x \\le 13$. Show the solution on a number line.",
      "sol": [
       {
+       "p": "Work on all three parts at once. The coefficient of $x$ is negative, so both signs will turn."
+      },
+      {
        "w": "$-6 < -3x \\le 12$",
        "r": "Subtract $1$ from all three parts.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $1$ keeps both signs"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$2 > x \\ge -4$",
-       "r": "Divide all three parts by $-3$ and flip **both** signs.",
-       "m": "A1"
+       "r": "Divide all three parts by $-3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -3$, so **both** signs turn"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "$-4 \\le x < 2$, or $[-4, 2)$",
-       "r": "Write it from smallest to largest.",
-       "m": "A1"
+       "r": "Rewrite it from smallest to largest.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$-4$ is included and $2$ is not"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "w": "[[nl -7 5 | [-4,2)]]",
        "r": "Draw a closed circle at $-4$ and an open circle at $2$.",
        "m": "A1"
+      },
+      {
+       "k": "In the original, $x = -4$ gives $13$, which is allowed, and $x = 2$ gives $-5$, which is not."
       }
      ],
      "ans": "$[-4, 2)$"
@@ -10166,19 +11688,49 @@ window.UNITS.u1={
      "text": "Solve $2x + 7 < 1$ or $4 - x \\le 9$.",
      "sol": [
       {
+       "p": "Solve each side of the OR alone, then ask how much of the line the two cover together."
+      },
+      {
        "w": "$2x < -6$, so $x < -3$",
-       "r": "Solve the first one: subtract $7$, then divide by $2$.",
-       "m": "A1"
+       "r": "Solve the first: subtract $7$, then divide by $2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 2$ keeps $<$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "$-x \\le 5$, so $x \\ge -5$",
-       "r": "Solve the second one: subtract $4$, then multiply by $-1$ and flip.",
-       "m": "A1"
+       "r": "Solve the second: subtract $4$, then multiply by $-1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -1$, so $\\le$ becomes $\\ge$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "[[nl -9 3 | x < -3: (-oo,-3) | x ≥ -5: [-5,oo) | OR: (-oo,oo)]] All real numbers",
        "r": "OR keeps everything shaded, and the two rows cover the whole line.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps whatever either row covers"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "The value $-10$ passes the first test, $0$ passes the second, and $-4$ passes both."
       }
      ],
      "ans": "All real numbers"
@@ -10203,19 +11755,30 @@ window.UNITS.u1={
      "text": "Solve $\\dfrac{|2x - 5|}{3} + 1 = 4$.",
      "sol": [
       {
+       "p": "The bars are inside a fraction and a sum. Strip those away before writing two cases."
+      },
+      {
        "w": "$\\dfrac{|2x - 5|}{3} = 3$",
        "r": "Subtract $1$ from both sides.",
        "m": "M1"
       },
       {
        "w": "$|2x - 5| = 9$",
-       "r": "Multiply both sides by $3$. Now the absolute value is alone.",
+       "r": "Multiply both sides by $3$.",
        "m": "A1"
       },
       {
        "w": "$2x - 5 = 9$ or $2x - 5 = -9$",
        "r": "Write the two cases.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 2x - 5$, $k = 9$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$2x = 14$ or $2x = -4$, so $x = 7$ or $x = -2$",
@@ -10225,6 +11788,9 @@ window.UNITS.u1={
       {
        "f": "[[plot -4 9 -2 12 | grid | fn abs(2x-5) | dash 0,9 | pt -2,9 sw −2 | pt 7,9 se 7]]",
        "c": "After isolating, the equation is |2x − 5| = 9."
+      },
+      {
+       "k": "Both $7$ and $-2$ make the bars equal $9$, and $\\dfrac93 + 1 = 4$."
       }
      ],
      "ans": "$x = 7$ or $x = -2$"
@@ -10249,28 +11815,66 @@ window.UNITS.u1={
      "text": "Solve $|3x - 2| = x - 6$.",
      "sol": [
       {
+       "p": "The right side could be negative, so treat whatever the two cases give as candidates only."
+      },
+      {
        "w": "$3x - 2 = x - 6$, so $2x = -4$ and $x = -2$",
        "r": "First case: subtract $x$ and add $2$, then divide by $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 3x - 2$, $k = x - 6$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$3x - 2 = -x + 6$, so $4x = 8$ and $x = 2$",
        "r": "Second case: use $-(x - 6)$. Add $x$ and $2$, then divide by $4$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "the minus sign changes both terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = -2$: $\\; |-8| = 8$ but $-2 - 6 = -8$",
-       "r": "Check. The sides are different, so reject it.",
-       "m": "M1"
+       "r": "Substitute. The sides differ, so reject it.",
+       "m": "M1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = -2$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "w": "$x = 2$: $\\; |4| = 4$ but $2 - 6 = -4$, so there is no solution",
-       "r": "Check. Reject this one too. Both answers are extraneous.",
-       "m": "A1"
+       "r": "Substitute. Reject this one too: both are extraneous.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = 2$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "f": "[[plot -4 9 -9 10 | grid | fn abs(3x-2) | dash 1,-6]]",
        "c": "The two graphs never meet."
+      },
+      {
+       "k": "A solution needs $x - 6 \\ge 0$, so $x \\ge 6$. Neither candidate gets that far."
       }
      ],
      "ans": "No solution"
@@ -10295,28 +11899,66 @@ window.UNITS.u1={
      "text": "Solve $2|x - 3| + 1 \\ge 9$. Give your answer as an interval.",
      "sol": [
       {
+       "p": "Get $|x - 3|$ alone first. A \"greater than or equal\" sign then points to two outer pieces."
+      },
+      {
        "w": "$2|x - 3| \\ge 8$, so $|x - 3| \\ge 4$",
        "r": "Subtract $1$, then divide by $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 2$ keeps $\\ge$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "$x - 3 \\le -4$ or $x - 3 \\ge 4$",
-       "r": "$|A| \\ge c$ means $A \\le -c$ or $A \\ge c$.",
-       "m": "M1"
+       "r": "Write the two outer pieces.",
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "$A = x - 3$, $k = 4$"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
       },
       {
        "w": "$x \\le -1$ or $x \\ge 7$",
-       "r": "Add $3$ in each.",
-       "m": "A1"
+       "r": "Add $3$ in each piece.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $3$ keeps each sign"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$(-\\infty, -1] \\cup [7, \\infty)$",
-       "r": "Both ends are included.",
-       "m": "A1"
+       "r": "Write the union.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$-1$ and $7$ are included"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "f": "[[nl -4 10 1 | (-oo,-1] U [7,oo)]]",
        "c": ""
+      },
+      {
+       "k": "The middle value $3$ gives $1 \\ge 9$, false, while $8$ gives $11 \\ge 9$, true."
       }
      ],
      "ans": "$(-\\infty, -1] \\cup [7, \\infty)$"
@@ -10341,23 +11983,53 @@ window.UNITS.u1={
      "text": "Solve $8 - 2|x + 6| \\ge 8$. Explain your answer.",
      "sol": [
       {
+       "p": "The two $8$s cancel, leaving a statement about the bars and zero. Watch the sign when dividing."
+      },
+      {
        "w": "$-2|x + 6| \\ge 0$",
        "r": "Subtract $8$ from both sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $8$ keeps $\\ge$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$|x + 6| \\le 0$",
-       "r": "Divide by $-2$ and flip the sign.",
-       "m": "A1"
+       "r": "Divide both sides by $-2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -2$, so $\\ge$ becomes $\\le$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "$x + 6 = 0$, so $x = -6$",
        "r": "A distance cannot be below $0$, so it must be exactly $0$.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = x + 6$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
       },
       {
        "f": "[[nl -10 -2 1 | {-6}]]",
        "c": ""
+      },
+      {
+       "k": "Only $-6$ keeps the left side at $8$. A neighbor such as $-5$ drops it to $6$, which fails."
       }
      ],
      "ans": "$x = -6$"
@@ -10382,14 +12054,20 @@ window.UNITS.u1={
      "text": "Write an expression for the cost of $n$ shirts at each shop.",
      "sol": [
       {
+       "p": "Split each cost into a part paid once and a part that grows with every shirt."
+      },
+      {
        "w": "A: $600 + 120n$",
-       "r": "Add the set-up fee to the cost of $n$ shirts.",
+       "r": "Add the set-up fee to the price of $n$ shirts.",
        "m": "A1"
       },
       {
        "w": "B: $160n$",
-       "r": "There is no set-up fee.",
+       "r": "Count only the price per shirt, as there is no fee.",
        "m": "A1"
+      },
+      {
+       "k": "For a single shirt the expressions give $720$ and $160$ baht, which matches the two price lists."
       }
      ],
      "ans": "A: $600 + 120n$ and B: $160n$"
@@ -10400,8 +12078,11 @@ window.UNITS.u1={
      "text": "For how many shirts do the two shops charge the same?",
      "sol": [
       {
+       "p": "\"Charge the same\" is the signal for an equation between the two costs."
+      },
+      {
        "w": "$600 + 120n = 160n$",
-       "r": "Set the two costs equal.",
+       "r": "Set the two expressions equal.",
        "m": "M1"
       },
       {
@@ -10412,6 +12093,9 @@ window.UNITS.u1={
       {
        "f": "[[plot 0 32 0 5000 | line 120,600 | dash 160,0 | pt 15,2400 nw (15, 2400) | tag 28,3960 se A | tag 27,4320 nw B | xl number of shirts n | yl cost (baht)]]",
        "c": ""
+      },
+      {
+       "k": "For $15$ shirts, shop A takes $600 + 1800$ and shop B takes $2400$ baht."
       }
      ],
      "ans": "$n = 15$"
@@ -10422,23 +12106,53 @@ window.UNITS.u1={
      "text": "A club has between 3,000 and 4,200 baht to spend, inclusive, and it chooses shop A. Write and solve a compound inequality for $n$.",
      "sol": [
       {
+       "p": "A budget with a lowest and a highest amount traps the cost between them, so write one three-part inequality."
+      },
+      {
        "w": "$3000 \\le 600 + 120n \\le 4200$",
-       "r": "The cost at shop A is between the two amounts, and both ends are included.",
-       "m": "M1"
+       "r": "Put the cost at shop A between the two amounts.",
+       "m": "M1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"inclusive\" keeps both ends, so use $\\le$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
       },
       {
        "w": "$2400 \\le 120n \\le 3600$",
        "r": "Subtract $600$ from all three parts.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $600$ keeps both signs"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$20 \\le n \\le 30$, so from $20$ to $30$ shirts",
        "r": "Divide all three parts by $120$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "$c = 120$, so both signs stay"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "f": "[[nl 15 35 5 | [20,30]]]",
        "c": ""
+      },
+      {
+       "k": "The ends cost $600 + 2400 = 3000$ and $600 + 3600 = 4200$ baht, exactly the budget limits."
       }
      ],
      "ans": "From 20 to 30 shirts"
@@ -10449,14 +12163,33 @@ window.UNITS.u1={
      "text": "A second club can spend at most 3,000 baht. Which shop lets it buy more shirts, and how many can it buy there?",
      "sol": [
       {
+       "p": "Give each shop the same ceiling and compare the largest whole number of shirts that each allows."
+      },
+      {
        "w": "A: $600 + 120n \\le 3000$ gives $n \\le 20$. $\\;$ B: $160n \\le 3000$ gives $n \\le 18.75$",
-       "r": "\"At most\" means $\\le$. Solve one inequality for each shop.",
-       "m": "M1"
+       "r": "Solve one inequality for each shop.",
+       "m": "M1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at most\" means $\\le$"
+        ],
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "divide by $120$ and by $160$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed.\nA positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "Shop A, with $20$ shirts",
-       "r": "Shop B gives only $18$, because the number of shirts must be whole.",
+       "r": "Round shop B down to $18$, as shirts come whole.",
        "m": "A1"
+      },
+      {
+       "k": "At shop B, $19$ shirts would cost $3040$ baht, over the limit. Shop A sells $20$ for exactly $3000$."
       }
      ],
      "ans": "Shop A, with 20 shirts"
@@ -10483,14 +12216,33 @@ window.UNITS.u1={
      "text": "Write an absolute value inequality for the safe temperatures.",
      "sol": [
       {
+       "p": "\"No more than $2.5$ away from $26$\" is distance language, which is what an absolute value records."
+      },
+      {
        "w": "Center $26$, greatest distance $2.5$",
-       "r": "\"No more than $2.5$ away\" means that the distance is at most $2.5$.",
+       "r": "Pick out the middle value and the allowed gap.",
        "m": "M1"
       },
       {
        "w": "$|T - 26| \\le 2.5$",
-       "r": "Use $|T - \\text{center}| \\le \\text{distance}$.",
-       "m": "A1"
+       "r": "Say that the gap between $T$ and $26$ is at most $2.5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 26$"
+        ],
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"no more than\" means $\\le$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction.\nAsk whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "k": "A reading of $28.5$ °C is exactly $2.5$ away and passes. A reading of $29$ °C does not."
       }
      ],
      "ans": "$|T - 26| \\le 2.5$"
@@ -10501,18 +12253,45 @@ window.UNITS.u1={
      "text": "Solve it, and write the safe temperatures as an interval.",
      "sol": [
       {
+       "p": "A distance of at most $2.5$ keeps $T$ between two values."
+      },
+      {
        "w": "$-2.5 \\le T - 26 \\le 2.5$",
-       "r": "$|A| \\le c$ means $-c \\le A \\le c$.",
-       "m": "M1"
+       "r": "Trap the inside.",
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value inside a bound",
+         "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+         "$A = T - 26$, $k = 2.5$"
+        ]
+       ],
+       "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
       },
       {
        "w": "$23.5 \\le T \\le 28.5$, or $[23.5, 28.5]$",
        "r": "Add $26$ to all three parts.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $26$ keeps both signs"
+        ],
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "both ends are safe"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays.\nA square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "f": "[[nl 22 30 1 | [23.5,28.5]]]",
        "c": ""
+      },
+      {
+       "k": "The interval has midpoint $26$, and each end is $2.5$ from it."
       }
      ],
      "ans": "$[23.5, 28.5]$"
@@ -10523,18 +12302,40 @@ window.UNITS.u1={
      "text": "An alarm sounds when the temperature is **not** safe. Write the temperatures that set it off, using interval notation.",
      "sol": [
       {
+       "p": "\"Not safe\" is everything outside the interval of safe temperatures."
+      },
+      {
        "w": "$T < 23.5$ or $T > 28.5$",
-       "r": "Not safe means outside the interval from part (b).",
-       "m": "M1"
+       "r": "Take the two outer pieces.",
+       "m": "M1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "two separate pieces, joined by OR"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "w": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$",
-       "r": "The ends are safe, so leave them out with round brackets.",
-       "m": "A1"
+       "r": "Write them as intervals.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$23.5$ and $28.5$ are safe, so they are left out"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "f": "[[nl 22 30 1 | (-oo,23.5) U (28.5,oo)]]",
        "c": ""
+      },
+      {
+       "k": "No temperature is in both lists: $23.5$ is safe and silent, while $23$ and $29$ set the alarm off."
       }
      ],
      "ans": "$(-\\infty, 23.5) \\cup (28.5, \\infty)$"
@@ -10545,14 +12346,36 @@ window.UNITS.u1={
      "text": "The heater fails when the tank is at $26$ °C, and the temperature falls by $0.4$ °C each hour. After how many hours does the alarm sound?",
      "sol": [
       {
+       "p": "Write the temperature after some hours of cooling, then ask when it drops below the safe range."
+      },
+      {
        "w": "$26 - 0.4h < 23.5$",
-       "r": "After $h$ hours the temperature has fallen by $0.4h$. The alarm sounds below $23.5$.",
-       "m": "M1"
+       "r": "Let $h$ be the number of hours. Subtract the fall from $26$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"below $23.5$\" means $< 23.5$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
       },
       {
        "w": "$-0.4h < -2.5$, so $h > \\dfrac{2.5}{0.4} = 6.25$ hours",
-       "r": "Subtract $26$. Then divide by $-0.4$ and flip the sign.",
-       "m": "A1"
+       "r": "Subtract $26$, then divide by $-0.4$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -0.4$, so $<$ becomes $>$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "k": "After $6.25$ hours the tank is at $26 - 2.5 = 23.5$ °C, the lowest safe value. Any later is too cold."
       }
      ],
      "ans": "Just after $6.25$ hours"
@@ -10580,9 +12403,20 @@ window.UNITS.u1={
      "text": "Solve the equation when $k = 0$, and check your answers.",
      "sol": [
       {
+       "p": "With $k = 0$ the right side is just $x$. Split, then test, because that side could be negative."
+      },
+      {
        "w": "$2x - 6 = x$ or $2x - 6 = -x$",
        "r": "Substitute $k = 0$ and write the two cases.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 2x - 6$, $k$ in the rule is $x$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 6$",
@@ -10596,12 +12430,23 @@ window.UNITS.u1={
       },
       {
        "w": "$x = 6$: $\\; |6| = 6$. $\\quad x = 2$: $\\; |-2| = 2$",
-       "r": "Check both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$.",
-       "m": "A1"
+       "r": "Test both in $|2x - 6| = x$. Both work, so $x = 6$ or $x = 2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = 6$, then $x = 2$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "f": "[[plot -2 8 -3 9 | grid | fn abs(2x-6) | dash 1,0 | pt 2,2 w (2, 2) | pt 6,6 w (6, 6)]]",
        "c": ""
+      },
+      {
+       "k": "On the graph the line $y = x$ crosses the V twice, at exactly these two values."
       }
      ],
      "ans": "$x = 6$ or $x = 2$"
@@ -10612,14 +12457,28 @@ window.UNITS.u1={
      "text": "Find the value of $k$ for which $x = 3$ is a solution.",
      "sol": [
       {
+       "p": "A solution makes the equation true, so put $x = 3$ in and solve for the constant."
+      },
+      {
        "w": "$|2(3) - 6| = 3 + k$",
        "r": "Substitute $x = 3$ on both sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "the value $3$ must satisfy it"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "w": "$0 = 3 + k$, so $k = -3$",
        "r": "Work out $|0| = 0$, then subtract $3$.",
        "m": "A1"
+      },
+      {
+       "k": "With $k = -3$ the right side at $x = 3$ is $0$, and so is the left."
       }
      ],
      "ans": "$k = -3$"
@@ -10630,28 +12489,58 @@ window.UNITS.u1={
      "text": "Show that the equation has no solution when $k = -5$.",
      "sol": [
       {
+       "p": "To show there is no solution, find every candidate from the two cases and show that each one fails."
+      },
+      {
        "w": "$2x - 6 = x - 5$ gives $x = 1$, and $2x - 6 = -x + 5$ gives $x = \\dfrac{11}{3}$",
        "r": "Solve both cases with $k = -5$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 2x - 6$, with $x - 5$ on the other side"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 1$: $\\; |-4| = 4$ but $1 - 5 = -4$",
-       "r": "Check. The sides are different, so reject it.",
-       "m": "A1"
+       "r": "Substitute. The sides differ, so reject it.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = 1$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "w": "$x = \\dfrac{11}{3}$: $\\; \\left|\\dfrac{4}{3}\\right| = \\dfrac{4}{3}$ but $\\dfrac{11}{3} - 5 = -\\dfrac{4}{3}$",
-       "r": "Check. The sides are different, so reject this one too.",
-       "m": "A1"
+       "r": "Substitute. The sides differ again.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "substitute $x = \\dfrac{11}{3}$"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
       },
       {
        "w": "No solution",
-       "r": "Both answers are extraneous.",
+       "r": "Conclude: both candidates are extraneous.",
        "m": "AG"
       },
       {
        "f": "[[plot -2 8 -7 9 | grid | fn abs(2x-6) | dash 1,-5]]",
        "c": "The line is always below the graph."
+      },
+      {
+       "k": "A solution would need $x - 5 \\ge 0$, so $x \\ge 5$. Neither $1$ nor $\\dfrac{11}{3}$ is that large."
       }
      ],
      "ans": "Both answers are extraneous, so there is no solution"
@@ -10678,9 +12567,28 @@ window.UNITS.u1={
      "text": "Write this as a compound inequality in terms of $s$.",
      "sol": [
       {
+       "p": "The limits are on the area, so write the area using $s$ and place it between them."
+      },
+      {
        "w": "$50 \\le s^2 \\le 128$",
-       "r": "The area of a square is $A = s^2$. \"At least\" and \"at most\" include the ends.",
-       "m": "A1"
+       "r": "Put the area of the square between the two limits.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square",
+         "$P = 4s$ and $A = s^2$",
+         "the area is $s^2$"
+        ],
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at least\" and \"at most\" keep both ends"
+        ]
+       ],
+       "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares.\nAsk whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "k": "A side of $10$ m gives $100$ m², inside the limits. A side of $7$ m gives $49$ m², just outside."
       }
      ],
      "ans": "$50 \\le s^2 \\le 128$"
@@ -10691,23 +12599,53 @@ window.UNITS.u1={
      "text": "Find the possible side lengths as an interval, using simplified roots.",
      "sol": [
       {
+       "p": "Go from areas to sides by taking square roots, which keeps the order for positive numbers."
+      },
+      {
        "w": "$\\sqrt{50} \\le s \\le \\sqrt{128}$",
-       "r": "Take the positive square root of each part, because a length is positive.",
-       "m": "M1"
+       "r": "Take the positive square root of each part, since a length is positive.",
+       "m": "M1",
+       "rules": [
+        [
+         "Roots keep order",
+         "if $0 \\le a < b$, then $\\sqrt{a} < \\sqrt{b}$",
+         "$50 \\le s^2 \\le 128$"
+        ]
+       ],
+       "y": "A square with more area has a longer side."
       },
       {
        "w": "$\\sqrt{50} = \\sqrt{25 \\times 2} = 5\\sqrt{2}$ and $\\sqrt{128} = \\sqrt{64 \\times 2} = 8\\sqrt{2}$",
-       "r": "Take out the largest perfect squares.",
-       "m": "A1"
+       "r": "Take out the largest squares.",
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "the square factors are $25$ and $64$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$",
-       "r": "Both ends are included.",
-       "m": "A1"
+       "r": "Write the interval.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "both ends are included"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "f": "[[nl 6 12 1 | [7.071,11.314]]]",
        "c": "5√2 is about 7.07 and 8√2 is about 11.31."
+      },
+      {
+       "k": "Squaring the ends gives back $25 \\times 2 = 50$ and $64 \\times 2 = 128$."
       }
      ],
      "ans": "$[5\\sqrt{2},\\ 8\\sqrt{2}]$"
@@ -10718,14 +12656,36 @@ window.UNITS.u1={
      "text": "Find the exact difference in **perimeter** between the largest and smallest gardens.",
      "sol": [
       {
-       "w": "$P = 4s$, so $4(8\\sqrt{2}) - 4(5\\sqrt{2})$",
-       "r": "Write the formula for the perimeter of a square, then subtract.",
-       "m": "M1"
+       "p": "A perimeter is four sides. Take the smallest garden's perimeter away from the largest one's."
       },
       {
-       "w": "$= 32\\sqrt{2} - 20\\sqrt{2} = 12\\sqrt{2}$ m",
-       "r": "Multiply, then combine the like terms.",
-       "m": "A1"
+       "w": "$\\text{perimeter} = 4s$, so $4(8\\sqrt{2}) - 4(5\\sqrt{2})$",
+       "r": "Use the longest side, then the shortest.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square",
+         "$P = 4s$ and $A = s^2$",
+         "the perimeter is $4s$"
+        ]
+       ],
+       "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+      },
+      {
+       "w": "$32\\sqrt{2} - 20\\sqrt{2} = 12\\sqrt{2}$ m",
+       "r": "Multiply, then subtract.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 32$, $q = -20$, $a = 2$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "The sides differ by $3\\sqrt2$ m, and four such differences make $12\\sqrt2$ m."
       }
      ],
      "ans": "$12\\sqrt{2}$ m"
@@ -10736,14 +12696,28 @@ window.UNITS.u1={
      "text": "Which whole-number side lengths are allowed? Show how you know without a calculator.",
      "sol": [
       {
+       "p": "No calculator, so test whole numbers by squaring them against the two area limits."
+      },
+      {
        "w": "$7^2 = 49 < 50$ and $8^2 = 64 > 50$. $\\quad 11^2 = 121 < 128$ and $12^2 = 144 > 128$",
-       "r": "Compare squares with $50$ and $128$, so you do not need decimals.",
-       "m": "M1"
+       "r": "Find where the squares enter and leave the range.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square",
+         "$P = 4s$ and $A = s^2$",
+         "a side of $7$ gives area $7^2$"
+        ]
+       ],
+       "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
       },
       {
        "w": "$8$, $9$, $10$ and $11$ meters",
-       "r": "These are the whole numbers with squares from $50$ to $128$.",
+       "r": "List the whole numbers whose squares lie from $50$ to $128$.",
        "m": "A1"
+      },
+      {
+       "k": "The ends of the side lengths are about $7.07$ and $11.31$ m, and these four integers lie between."
       }
      ],
      "ans": "$8$, $9$, $10$ and $11$ meters"

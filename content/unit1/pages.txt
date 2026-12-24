@@ -1662,18 +1662,24 @@ $$|A| = c \quad\Rightarrow\quad A = c \ \text{ or } \ A = -c$$
 Before you split into cases, get the absolute value **by itself** on one side.
 @@ex Isolate, then split
 Solve $2|x + 1| - 3 = 7$.
->> $2|x + 1| = 10$ || Add 3.
->> $|x + 1| = 5$ || Divide by 2. Now the absolute value is alone.
->> $x + 1 = 5$ or $x + 1 = -5$ || Write the two cases.
->> $x = 4$ or $x = -6$ || Solve each one.
->> $2|5| - 3 = 7$ and $2|-5| - 3 = 7$ || Check both.
+~plan The absolute value is buried under a $2$ and a $-3$. Free it first, because only a lone absolute value can be split into two cases.
+>> $2|x + 1| = 10$ || Add $3$ to both sides.
+>> $|x + 1| = 5$ || Divide both sides by $2$. The absolute value is now alone.
+>> $x + 1 = 5$ or $x + 1 = -5$ || Write one case for each sign.
+~rule Absolute value equation | $A = x + 1$, $k = 5$
+>> $x = 4$ or $x = -6$ || Subtract $1$ in each case.
 >> [[nl -8 6 | {-6} U {-1} U {4}]] || $|x + 1|$ is the distance from $x$ to $-1$. Both solutions are $5$ away from $-1$.
+~check Put both back: $2|5| - 3 = 7$ and $2|-5| - 3 = 7$.
 = $x = 4$ or $x = -6$
 @@ex A coefficient inside
 Solve $|3x - 6| = 9$.
->> $3x - 6 = 9$ or $3x - 6 = -9$ || The whole expression inside is 9 or $-9$.
->> $3x = 15$ or $3x = -3$ || Add 6 in both cases.
+~plan The absolute value already stands alone, so the whole inside must be $9$ or $-9$.
+>> $3x - 6 = 9$ or $3x - 6 = -9$ || Write the two cases.
+~rule Absolute value equation | $A = 3x - 6$, $k = 9$
+>> $3x = 15$ or $3x = -3$ || Add $6$ in both cases.
+>> $x = 5$ or $x = -1$ || Divide by $3$ in both cases.
 >> [[plot -4 8 -3 14 | grid | fn abs(3x-6) | dash 0,9 | pt -1,9 sw (−1, 9) | pt 5,9 se (5, 9)]] || The graph of $y = |3x - 6|$ has height $9$ at two places.
+~check Inside the bars, $x = 5$ gives $9$ and $x = -1$ gives $-9$, and both have absolute value $9$.
 = $x = 5$ or $x = -1$
 @@text Seeing two solutions
 [[desmos vee]]
@@ -1688,86 +1694,119 @@ In $2|x + 1| - 3 = 7$, writing $2(x + 1) - 3 = 7$ or $2(x + 1) - 3 = -7$ is wron
 @@mcq Definition
 What does $|x - 5| = 3$ say in words?
 * $x$ is 3 units away from 5 :: $|x - 5|$ is the distance between $x$ and 5.
-- $x$ is 5 units away from 3 :: The number being subtracted is the center, and the other side is the distance.
-- $x$ is 3 units away from $-5$ :: That would be $|x + 5| = 3$.
-- $x$ is 3 more than 5 :: That gives only $x = 8$. It misses the number on the other side of 5.
+- $x$ is 5 units away from 3 :: The number being subtracted is the center, and the other side is the distance. ::: Swapped the center with the distance.
+- $x$ is 3 units away from $-5$ :: That would be $|x + 5| = 3$. ::: Read the minus sign as if the center were negative.
+- $x$ is 3 more than 5 :: That gives only $x = 8$. It misses the number on the other side of 5. ::: Measured in one direction only, which finds just one of the two numbers.
+~plan An absolute value of a difference measures a gap on the number line. Find what is subtracted from $x$, and what the gap equals.
 >> [[nl 0 10 1 | {2} U {5} U {8}]] || The points 2 and 8 are both 3 units from 5.
->> $|x - a|$ is the distance from $x$ to $a$ || Compare with $|x - 5|$, so $a = 5$.
->> $|x - 5| = 3$: $x$ is $3$ units away from $5$ || Say the equation in words.
->> $5 + 3 = 8$ and $5 - 3 = 2$ || Go $3$ units each way to find both solutions.
+>> $|x - 5|$ is the distance from $x$ to $5$ || Read the expression inside the bars.
+~rule Distance on a number line | $c = 5$
+>> $|x - 5| = 3$: $x$ is $3$ units away from $5$ || Say the whole equation in words.
+>> $5 + 3 = 8$ and $5 - 3 = 2$ || Go $3$ units each way to find both numbers.
+~check Measure the gaps back: $8$ and $2$ each sit exactly $3$ steps from $5$.
 @@mcq First step
 What should you do first to solve $4|x - 2| + 1 = 13$?
 * Subtract 1 from both sides :: This starts to get the absolute value alone. Dividing by 4 comes next.
-- Write $4(x - 2) + 1 = -13$ as a second case :: You can only split once the absolute value is alone.
-- Expand to get $|4x - 8|$ :: This is possible because 4 is positive, but the $+1$ would still be in the way.
-- Add 2 to both sides :: The 2 is inside the absolute value, so it can't be moved yet.
+- Write $4(x - 2) + 1 = -13$ as a second case :: You can only split once the absolute value is alone. ::: Split before the absolute value was alone, so the $+1$ got caught up in the cases.
+- Expand to get $|4x - 8|$ :: This is possible because 4 is positive, but the $+1$ would still be in the way. ::: Rearranged inside the bars while the $+1$ outside was still in the way.
+- Add 2 to both sides :: The 2 is inside the absolute value, so it can't be moved yet. ::: Moved a number out of the bars as if the bars were not there.
+~plan Splitting into cases has to wait until the absolute value is alone. Look at what is wrapped around it, outermost first.
 >> [[plot -3 7 -2 7 | grid | fn abs(x-2) | dash 0,3 | pt -1,3 sw −1 | pt 5,3 se 5]] || After isolating, the equation is |x − 2| = 3.
->> $4|x - 2| = 12$ || Subtract $1$ from both sides. The aim is to get the absolute value alone.
+>> $4|x - 2| = 12$ || Subtract $1$ from both sides.
 >> $|x - 2| = 3$ || Divide both sides by $4$.
 >> $x - 2 = 3$ or $x - 2 = -3$ || Now write the two cases.
+~rule Absolute value equation | $A = x - 2$, $k = 3$
 >> $x = 5$ or $x = -1$ || Add $2$ in each case.
+~check Substituting, $4|5 - 2| + 1 = 13$ and $4|-1 - 2| + 1 = 13$.
 @@mcq Common mistake
 A student solves $|2x + 1| = 9$ and writes $x = 4$ or $x = -4$. What went wrong?
 * The second case should be $2x + 1 = -9$ :: The two cases make the inside opposite, not the final answers. This gives $x = -5$.
-- The first case should give $x = 5$ :: $2(4) + 1 = 9$, so $x = 4$ is correct.
-- There should be only one solution :: 9 is positive, so there are two.
-- Nothing, both answers are correct :: Check $x = -4$: $|2(-4) + 1| = 7$, not 9.
+- The first case should give $x = 5$ :: $2(4) + 1 = 9$, so $x = 4$ is correct. ::: Misread the first case, although $2(4) + 1$ is already $9$.
+- There should be only one solution :: 9 is positive, so there are two. ::: Thought only one answer is possible, although two numbers are $9$ away from zero.
+- Nothing, both answers are correct :: Check $x = -4$: $|2(-4) + 1| = 7$, not 9. ::: Assumed the two answers of an absolute value equation are always opposites.
+~plan The two cases belong to the inside of the bars, not to $x$. Write both and compare with the student's answers.
 >> [[plot -7 6 -2 12 | grid | fn abs(2x+1) | dash 0,9 | pt -5,9 sw x = −5 | pt 4,9 se x = 4]]
->> $2x + 1 = 9$ or $2x + 1 = -9$ || The whole **inside** is $9$ or $-9$.
+>> $2x + 1 = 9$ or $2x + 1 = -9$ || Make the whole inside $9$, then $-9$.
+~rule Absolute value equation | $A = 2x + 1$, $k = 9$
 >> $2x = 8$ or $2x = -10$ || Subtract $1$ in each case.
 >> $x = 4$ or $x = -5$ || Divide by $2$. The two answers are not opposites.
+~check At $-5$ the inside is $-9$, as needed. At the student's $-4$ it is $-7$.
 @@mcq Key idea
 Which equation has the solutions $x = -1$ and $x = 7$?
 * $|x - 3| = 4$ :: 3 is halfway between $-1$ and 7, and each is 4 away from it.
-- $|x + 3| = 4$ :: This is centered at $-3$. Its solutions are 1 and $-7$.
-- $|x - 4| = 3$ :: The center and the distance are swapped. Its solutions are 7 and 1.
-- $|x - 7| = 1$ :: Its solutions are 6 and 8, the numbers 1 away from 7.
+- $|x + 3| = 4$ :: This is centered at $-3$. Its solutions are 1 and $-7$. ::: Used the right middle number with the wrong sign.
+- $|x - 4| = 3$ :: The center and the distance are swapped. Its solutions are 7 and 1. ::: Swapped the center and the distance.
+- $|x - 7| = 1$ :: Its solutions are 6 and 8, the numbers 1 away from 7. ::: Took one of the two solutions as the center.
+~plan Picture the two solutions on a number line. The equation records their middle and how far each is from it.
 >> [[nl -3 9 1 | {-1} U {3} U {7}]] || Both solutions are 4 units from 3.
->> Center: $\frac{-1 + 7}{2} = 3$ || The center is halfway between the two solutions.
->> Distance: $7 - 3 = 4$ || Find how far each solution is from the center.
->> $|x - 3| = 4$ || Use $|x - \text{center}| = \text{distance}$.
+>> Center: $\frac{-1 + 7}{2} = 3$ || Find the number halfway between the two solutions.
+~rule Midpoint on a number line | $p = -1$, $q = 7$
+>> Distance: $7 - 3 = 4$ || Measure from the center to a solution.
+>> $|x - 3| = 4$ || Write "distance from the center equals that number".
+~rule Distance on a number line | $c = 3$
+~check Test both: $|-1 - 3| = 4$ and $|7 - 3| = 4$.
 @@frq Basic | Two solutions
 Solve each equation.
 (a) [2] $|x + 4| = 10$
+~plan The bars are already alone. Either split into two cases, or read the equation as a distance from a center.
 # Method 1: Two cases
->> $x + 4 = 10$ or $x + 4 = -10$ || If $|A| = c$, then $A = c$ or $A = -c$. || M1
+>> $x + 4 = 10$ or $x + 4 = -10$ || Write one case for each sign. || M1
+~rule Absolute value equation | $A = x + 4$, $k = 10$
 >> $x = 6$ or $x = -14$ || Subtract $4$ in each case. || A1
 # Method 2: Distance
 >> $|x - (-4)| = 10$, so $x$ is $10$ units from $-4$ || Write the inside as a subtraction to see the center. || M1
+~rule Distance on a number line | $c = -4$
 >> $x = -4 + 10 = 6$ or $x = -4 - 10 = -14$ || Go $10$ units each way. || A1
+# Then
 >> [[plot -17 9 -3 14 | grid | fn abs(x+4) | dash 0,10 | pt -14,10 sw −14 | pt 6,10 se 6]]
+~check Both answers sit $10$ from $-4$, one on each side, and their middle is $\dfrac{6 + (-14)}{2} = -4$.
 = $x = 6$ or $x = -14$
 (b) [3] $3|x| - 5 = 16$
+~plan Treat $|x|$ as one block and solve for that block first. Only then split it into two values of $x$.
 >> $3|x| = 21$ || Add $5$ to both sides. || M1
->> $|x| = 7$ || Divide both sides by $3$. Now the absolute value is alone. || A1
->> $x = 7$ or $x = -7$ || Two numbers are $7$ units away from zero. || A1
+>> $|x| = 7$ || Divide both sides by $3$. || A1
+>> $x = 7$ or $x = -7$ || Find the two numbers that are $7$ away from zero. || A1
+~rule Absolute value equation | $A = x$, $k = 7$
 >> [[plot -10 10 -2 10 | grid | fn abs(x) | dash 0,7 | pt -7,7 sw −7 | pt 7,7 se 7]] || The graph of |x| = 7.
+~check With $x = -7$, $3|-7| - 5 = 21 - 5 = 16$, and $x = 7$ gives the same.
 = $x = 7$ or $x = -7$
 @@frq On-level | Isolate first
 (a) [4] Solve $5 - 2|3x - 1| = -9$.
+~plan The bars sit inside a subtraction and a multiplication. Undo those in turn, watching the negative sign on the $2$.
 >> $-2|3x - 1| = -14$ || Subtract $5$ from both sides. || M1
 >> $|3x - 1| = 7$ || Divide both sides by $-2$. || A1
 >> $3x - 1 = 7$ or $3x - 1 = -7$ || Write the two cases. || M1
+~rule Absolute value equation | $A = 3x - 1$, $k = 7$
 >> $3x = 8$ or $3x = -6$, so $x = \dfrac{8}{3}$ or $x = -2$ || Add $1$ in each case, then divide by $3$. || A1
-!> Check $x = -2$: $\; 5 - 2|-7| = 5 - 14 = -9$.
 >> [[plot -4 5 -2 11 | grid | fn abs(3x-1) | dash 0,7 | pt -2,7 sw −2 | pt 2.667,7 se 8/3]] || After isolating, the equation is |3x − 1| = 7.
+~check In the original, $x = -2$ gives $5 - 2|-7| = -9$. So does $x = \dfrac83$, where the inside is $7$.
 = $x = \dfrac{8}{3}$ or $x = -2$
 @@frq Advanced | Build the equation
 A machine fills bags of rice. Each bag should hold $5$ kg, and the heaviest and lightest bags it accepts are both $0.08$ kg from that.
 (a) [2] Write an absolute value equation for the heaviest and lightest masses, $m$.
->> Center $5$, distance $0.08$ || Both masses are the same distance from $5$ kg. || M1
->> $|m - 5| = 0.08$ || Use $|m - \text{center}| = \text{distance}$. || A1
+~plan Both extreme masses are the same gap from $5$ kg. A gap between two numbers is what an absolute value measures.
+>> Center $5$, distance $0.08$ || Pick out the middle value and the gap. || M1
+>> $|m - 5| = 0.08$ || Write the gap between $m$ and $5$. || A1
+~rule Distance on a number line | $x$ is the mass $m$, and $c = 5$
+~check The masses $5.08$ and $4.92$ are both $0.08$ from $5$.
 = $|m - 5| = 0.08$
 (b) [2] Solve your equation.
+~plan The equation has a lone absolute value, so open it into a heavier case and a lighter case.
 >> $m - 5 = 0.08$ or $m - 5 = -0.08$ || Write the two cases. || M1
+~rule Absolute value equation | $A = m - 5$, $k = 0.08$
 >> $m = 5.08$ kg or $m = 4.92$ kg || Add $5$ in each case. || A1
 >> [[nl 4.88 5.12 0.04 | {4.92} U {5} U {5.08}]] || The two masses are the same distance from 5 kg.
+~check The two masses average $\dfrac{4.92 + 5.08}{2} = 5$ kg, the target.
 = $4.92$ kg and $5.08$ kg
 (c) [3] A second machine accepts bags from $1.85$ kg to $2.05$ kg. Write an absolute value equation whose solutions are these two masses.
->> Center: $\dfrac{1.85 + 2.05}{2} = \dfrac{3.90}{2} = 1.95$ || The center is halfway between the two masses. || M1
+~plan This runs the other way round: the two answers are known, so find their middle and their distance from it.
+>> Center: $\dfrac{1.85 + 2.05}{2} = \dfrac{3.90}{2} = 1.95$ || Take the mean of the two masses. || M1
+~rule Midpoint on a number line | $p = 1.85$, $q = 2.05$
 >> Distance: $2.05 - 1.95 = 0.10$ || Subtract the center from the larger mass. || A1
->> $|m - 1.95| = 0.1$ || Use $|m - \text{center}| = \text{distance}$. || A1
+>> $|m - 1.95| = 0.1$ || Write the gap between $m$ and the center. || A1
+~rule Distance on a number line | $c = 1.95$
 >> [[nl 1.8 2.1 0.05 | {1.85} U {1.95} U {2.05}]] || The middle of the two masses is 1.95, and each is 0.1 from it.
+~check Opening the bars gives $m - 1.95 = \pm 0.1$, so $m = 2.05$ or $m = 1.85$.
 = $|m - 1.95| = 0.1$
 
 @@page 12 | Extraneous solutions and special cases | 1.18, 1.19 | 11 | Absolute value equations
@@ -1781,9 +1820,12 @@ An absolute value is a distance, so it is **never negative**. That gives three o
 | $|A| = \text{negative}$ ¦ None ¦ A distance can't be negative.
 @@ex No solution
 Solve $|2x - 5| + 8 = 3$.
->> $|2x - 5| = -5$ || Subtract 8.
+~plan Get the bars alone, then look at the number on the other side before doing anything else.
+>> $|2x - 5| = -5$ || Subtract $8$ from both sides.
 >> A distance can't equal $-5$. || Stop here. Don't split into cases.
+~rule Absolute value is never negative | $A = 2x - 5$
 >> [[plot -3 8 -2 16 | grid | abs 2,2.5,8 | dash 0,3 | pt 2.5,8 s (2.5, 8)]] || The lowest point of $y = |2x - 5| + 8$ has height $8$, so it never reaches the line $y = 3$.
+~check The left side of the original is at least $0 + 8 = 8$, so it can never come down to $3$.
 = No solution
 @@text When there is a variable on both sides
 In $|x - 1| = 2x - 5$, the right side might be positive or negative, depending on $x$. Splitting into cases still finds every possible answer, but it can also produce an answer that makes the right side negative. That is an **extraneous solution**: it came from correct algebra, but it does not solve the original equation.
@@ -1791,10 +1833,15 @@ In $|x - 1| = 2x - 5$, the right side might be positive or negative, depending o
 So with a variable on both sides, checking is part of the method.
 @@ex Find the extraneous solution
 Solve $|x - 1| = 2x - 5$.
->> $x - 1 = 2x - 5$ or $x - 1 = -(2x - 5)$ || The second case is the opposite of the **whole** right side.
+~plan The right side contains $x$, so its sign is unknown. Solve both cases, then test each answer in the original.
+>> $x - 1 = 2x - 5$ or $x - 1 = -(2x - 5)$ || Write the two cases. The second uses the opposite of the **whole** right side.
+~rule Absolute value equation | $A = x - 1$, $k = 2x - 5$, which must not turn out negative
 >> $x = 4$ or $3x = 6$ || Solve each case. The second gives $x = 2$.
->> $x = 4$: $|3| = 3$ and $2(4) - 5 = 3$ || It works, so keep it.
->> $x = 2$: $|1| = 1$ but $2(2) - 5 = -1$ || It fails, so reject it.
+>> $x = 4$: $|3| = 3$ and $2(4) - 5 = 3$ || Test the first answer. It works, so keep it.
+~rule Solution of an equation | substitute $x = 4$
+>> $x = 2$: $|1| = 1$ but $2(2) - 5 = -1$ || Test the second answer. It fails, so reject it.
+~rule Solution of an equation | substitute $x = 2$
+~check Every solution needs $2x - 5 \ge 0$, so $x \ge 2.5$. Of the two answers, only $4$ passes.
 = $x = 4$
 @@text Why the false answer appears
 [[desmos extra]]
@@ -1810,71 +1857,106 @@ Reject a solution because it **fails the check**, not because it is negative. $x
 @@mcq Definition
 What is an extraneous solution?
 * An answer from correct algebra that fails in the original equation :: The steps allow for possibilities that the original equation does not, so checking is needed.
-- Any negative answer :: Negative answers are often correct. Only the check decides.
-- An answer caused by an arithmetic mistake :: It can appear even when every step is right.
-- The second of two answers :: Either one, both or neither may fail the check.
->> Correct algebra can give extra answers || Splitting into two cases does not use the fact that an absolute value is never negative.
->> Substitute each answer into the **original** equation || If the two sides are different, the answer is extraneous. Reject it.
+- Any negative answer :: Negative answers are often correct. Only the check decides. ::: Judged a solution by its sign instead of substituting it.
+- An answer caused by an arithmetic mistake :: It can appear even when every step is right. ::: Blamed a slip, although completely correct steps can produce one.
+- The second of two answers :: Either one, both or neither may fail the check. ::: Expected the position of an answer in the list to decide.
+~plan Think about what splitting into two cases ignores, namely the sign of the other side.
+>> Correct algebra can give extra answers || Notice that the two cases never ask whether the other side is negative.
+~rule Absolute value is never negative | so a negative other side can never match
+>> Substitute each answer into the **original** equation || Test them. An answer that gives two different sides is extraneous.
+~rule Solution of an equation
+~check Sound algebra on $|x - 1| = 2x - 5$ gives $x = 2$, yet the two sides there are $1$ and $-1$.
 @@mcq First step
 What should you notice first about $|4x + 7| = -2$?
 * An absolute value can't be negative :: The left side is a distance, so there is no solution and no need to solve further.
-- It splits into $4x + 7 = 2$ and $4x + 7 = -2$ :: Splitting only makes sense when the other side is zero or positive.
-- The $-2$ can be changed to 2 :: That makes a different equation.
-- Its only solution is $x = -\frac{9}{4}$ :: Check it: the inside is $-2$, but $|-2| = 2$, not $-2$.
+- It splits into $4x + 7 = 2$ and $4x + 7 = -2$ :: Splitting only makes sense when the other side is zero or positive. ::: Split into cases without checking that the right side can be a distance.
+- The $-2$ can be changed to 2 :: That makes a different equation. ::: Altered the question instead of answering it.
+- Its only solution is $x = -\frac{9}{4}$ :: Check it: the inside is $-2$, but $|-2| = 2$, not $-2$. ::: Accepted an answer from one case without substituting it.
+~plan Before splitting any absolute value equation, check the sign of the number it is equal to.
 >> [[plot -6 3 -4 8 | grid | fn abs(4x+7) | dash 0,-2]] || The graph of |4x + 7| is never below the x-axis, so it never meets y = −2.
->> $|4x + 7| \ge 0$ for every $x$ || An absolute value is a distance, so it is never negative.
->> $0 > -2$ || The right side is negative, so the two sides can never be equal. There is no solution.
+>> $|4x + 7| \ge 0$ for every $x$ || Recall what a distance can be.
+~rule Absolute value is never negative | $A = 4x + 7$
+>> $0 > -2$ || Compare with the right side. The two sides can never be equal, so there is no solution.
+~check The left side is smallest at $x = -\dfrac74$, where it is $0$. Even that is above $-2$.
 @@mcq Key idea
 For which value of $k$ does $|x - 6| = k$ have exactly one solution?
 * $k = 0$ :: Only $x = 6$ is a distance of 0 from 6.
-- $k = 6$ :: This gives two solutions, 12 and 0.
-- $k = 1$ :: This gives two solutions, 7 and 5.
-- $k = -6$ :: A distance can't be negative, so this gives none.
+- $k = 6$ :: This gives two solutions, 12 and 0. ::: Picked the number that is already inside the bars.
+- $k = 1$ :: This gives two solutions, 7 and 5. ::: Thought the value $1$ stands for one solution.
+- $k = -6$ :: A distance can't be negative, so this gives none. ::: Used a negative distance, which gives no solutions at all.
+~plan Think of $k$ as a distance from $6$. For which distance do the two points merge into one?
 >> [[plot 0 12 -2 7 | fn abs(x-6) | grid | pt 6,0 s 6]] || The graph touches the x-axis once. A line above 0 meets it twice.
 >> $x - 6 = k$ or $x - 6 = -k$ || Write the two cases.
->> $k = -k$ only when $k = 0$ || There is one solution when both cases are the same equation.
->> $x - 6 = 0$, so $x = 6$ || This is the one solution.
+~rule Absolute value equation | $A = x - 6$
+>> $k = -k$ only when $k = 0$ || Ask when the two cases become the same equation.
+>> $x - 6 = 0$, so $x = 6$ || Solve that single equation.
+~check With $k = 0$ only $6$ works. With $k = 1$ both $5$ and $7$ work.
 @@mcq Conclusion
 The two cases of $|x + 2| = 3x$ give $x = 1$ and $x = -\frac{1}{2}$. What is the solution?
 * $x = 1$ only :: When $x = -\frac{1}{2}$, the right side is negative, but an absolute value can't be.
-- Both values :: Substitute $x = -\frac{1}{2}$: the left side is $\frac{3}{2}$ but the right side is $-\frac{3}{2}$.
-- $x = -\frac{1}{2}$ only :: Substitute both. Only $x = 1$ gives $3 = 3$.
-- No solution :: Substitute $x = 1$: $|3| = 3$ and $3(1) = 3$.
+- Both values :: Substitute $x = -\frac{1}{2}$: the left side is $\frac{3}{2}$ but the right side is $-\frac{3}{2}$. ::: Kept every answer that the two cases produced.
+- $x = -\frac{1}{2}$ only :: Substitute both. Only $x = 1$ gives $3 = 3$. ::: Kept the wrong candidate, comparing the sizes of the sides but not their signs.
+- No solution :: Substitute $x = 1$: $|3| = 3$ and $3(1) = 3$. ::: Threw both away without testing $x = 1$ properly.
+~plan The algebra gives two candidates, but the right side $3x$ can be negative. Substitute each into the original.
 >> [[plot -5 4 -5 7 | grid | fn abs(x+2) | dash 3,0 | pt 1,3 nw (1, 3) | open -0.5,-1.5]] || The graphs of |x + 2| and 3x meet only at x = 1. At x = −½ the line is below the x-axis.
->> $x = 1$: $\; |1 + 2| = 3$ and $3(1) = 3$ || Check in the original equation. The sides are equal, so keep it.
->> $x = -\frac{1}{2}$: $\; |-\frac{1}{2} + 2| = \frac{3}{2}$ but $3(-\frac{1}{2}) = -\frac{3}{2}$ || The sides are different, so reject it.
+>> $x = 1$: $\; |1 + 2| = 3$ and $3(1) = 3$ || Test the first candidate. The sides are equal, so keep it.
+~rule Solution of an equation | substitute $x = 1$
+>> $x = -\frac{1}{2}$: $\; |-\frac{1}{2} + 2| = \frac{3}{2}$ but $3(-\frac{1}{2}) = -\frac{3}{2}$ || Test the second. The sides differ, so reject it.
+~rule Solution of an equation | substitute $x = -\frac12$
+~check The left side is never negative, so $3x \ge 0$. A negative $x$ cannot be a solution.
 @@frq Basic | How many solutions?
 State the number of solutions, then find any that exist.
 (a) [2] $|x + 9| = 0$
->> $x + 9 = 0$ || Only $0$ has the absolute value $0$, so there is just one case. || M1
+~plan Only one number has absolute value $0$, so there is no second case to write.
+>> $x + 9 = 0$ || Make the inside equal to $0$. || M1
+~rule Absolute value is never negative | it is $0$ only when the inside is $0$
 >> One solution, $x = -9$ || Subtract $9$ from both sides. || A1
 >> [[plot -15 2 -2 8 | fn abs(x+9) | grid | pt -9,0 s −9]]
+~check At $-9$ the left side is $0$, while the neighbors $-8$ and $-10$ both give $1$.
 = One solution, $x = -9$
 (b) [2] $|3x| + 6 = 2$
->> $|3x| = -4$ || Subtract $6$ from both sides to get the absolute value alone. || M1
->> No solution || An absolute value is a distance, so it cannot be negative. Do not split into cases. || A1
+~plan Move the $6$ away first. What the bars must then equal decides everything.
+>> $|3x| = -4$ || Subtract $6$ from both sides. || M1
+>> No solution || Do not split: a distance cannot be $-4$. || A1
+~rule Absolute value is never negative | $A = 3x$
 >> [[plot -5 5 -6 8 | grid | fn abs(3x) | dash 0,-4]] || After isolating, the equation is |3x| = −4. The graph never reaches y = −4.
+~check Whatever $x$ is, $|3x| + 6$ is at least $6$, so it never reaches $2$.
 = No solution
 @@frq On-level | Solve and check
 (a) [5] Solve $|2x + 3| = x + 6$. Check each answer.
->> $2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$ || Write the two cases. The second uses the opposite of the **whole** right side. || M1
+~plan The right side has an $x$, so a case could produce a false answer. Split, solve, then test both.
+>> $2x + 3 = x + 6$ or $2x + 3 = -(x + 6)$ || Write the two cases, taking the opposite of the **whole** right side. || M1
+~rule Absolute value equation | $A = 2x + 3$, $k = x + 6$
 >> $x = 3$ || First case: subtract $x$ and $3$ from both sides. || A1
->> $2x + 3 = -x - 6$, so $3x = -9$ and $x = -3$ || Second case: expand, then add $x$, subtract $3$ and divide by $3$. || A1
->> $x = 3$: $\; |9| = 9$ and $3 + 6 = 9$. $\quad x = -3$: $\; |-3| = 3$ and $-3 + 6 = 3$ || Check both in the original equation. || M1
+>> $2x + 3 = -x - 6$, so $3x = -9$ and $x = -3$ || Second case: expand, add $x$, subtract $3$ and divide by $3$. || A1
+~rule Distributive property | the minus sign changes both terms of $x + 6$
+>> $x = 3$: $\; |9| = 9$ and $3 + 6 = 9$. $\quad x = -3$: $\; |-3| = 3$ and $-3 + 6 = 3$ || Substitute both into the original. || M1
+~rule Solution of an equation | substitute $x = 3$, then $x = -3$
 >> $x = 3$ or $x = -3$ || Both work, so neither is extraneous. || A1
 >> [[plot -8 6 -2 12 | grid | fn abs(2x+3) | dash 1,6 | pt -3,3 w (−3, 3) | pt 3,9 nw (3, 9)]]
+~check The right side $x + 6$ is $9$ and $3$ at the two answers. Both are positive, as a distance must be.
 = $x = 3$ or $x = -3$
 @@frq Advanced | When does it fail?
 (a) [4] Solve $|x - 4| = 3x + 2$.
+~plan A variable on both sides warns of extraneous answers. Write both cases and keep only what survives a test.
 >> $x - 4 = 3x + 2$, so $-6 = 2x$ and $x = -3$ || First case: subtract $x$ and $2$ from both sides, then divide by $2$. || M1
+~rule Absolute value equation | $A = x - 4$, $k = 3x + 2$
 >> $x - 4 = -3x - 2$, so $4x = 2$ and $x = \dfrac{1}{2}$ || Second case: use $-(3x + 2)$. Add $3x$ and $4$, then divide by $4$. || A1
->> $x = -3$: $\; |-7| = 7$ but $3(-3) + 2 = -7$ || Check. The sides are different, so reject $x = -3$. || M1
->> $x = \dfrac{1}{2}$: $\; \left|-\dfrac{7}{2}\right| = \dfrac{7}{2}$ and $\dfrac{3}{2} + 2 = \dfrac{7}{2}$, so $x = \dfrac{1}{2}$ || Check. The sides are equal, so keep it. || A1
+~rule Distributive property | the minus sign changes both terms
+>> $x = -3$: $\; |-7| = 7$ but $3(-3) + 2 = -7$ || Test the first. The sides differ, so reject $x = -3$. || M1
+~rule Solution of an equation | substitute $x = -3$
+>> $x = \dfrac{1}{2}$: $\; \left|-\dfrac{7}{2}\right| = \dfrac{7}{2}$ and $\dfrac{3}{2} + 2 = \dfrac{7}{2}$, so $x = \dfrac{1}{2}$ || Test the second. The sides are equal, so keep it. || A1
+~rule Solution of an equation | substitute $x = \dfrac12$
 >> [[plot -6 7 -8 9 | grid | fn abs(x-4) | dash 3,2 | pt 0.5,3.5 e (½, 3½) | open -3,-7]] || The line meets the graph only at x = ½. The other answer, −3, belongs to a part of the line below the x-axis.
+~check On the graph the line crosses the V just once, on its left arm, between $x = 0$ and $x = 1$.
 = $x = \dfrac{1}{2}$
 (b) [2] Explain why any solution of this equation must satisfy $x \ge -\dfrac{2}{3}$.
->> $|x - 4| \ge 0$, so $3x + 2 \ge 0$ || The two sides are equal, so the right side cannot be negative. || R1
+~plan Compare the signs of the two sides: one of them can never drop below zero.
+>> $|x - 4| \ge 0$, so $3x + 2 \ge 0$ || The sides are equal, so the right side cannot be negative either. || R1
+~rule Absolute value is never negative | $A = x - 4$
 >> $3x \ge -2$, so $x \ge -\dfrac{2}{3}$ || Subtract $2$, then divide by $3$. || A1
+~rule Multiplying by a positive number | dividing by $c = 3$ keeps $\ge$
+~check At $x = -1$ the right side would be $-1$, and no absolute value can equal that.
 = $3x + 2$ can't be negative, so $x \ge -\dfrac{2}{3}$
 
 @@page 13 | Absolute value inequalities | 1.20, 1.21 | 9, 11 | Absolute value inequalities
@@ -1894,17 +1976,27 @@ $$|A| < c \ \Rightarrow\ -c < A < c \qquad\qquad |A| > c \ \Rightarrow\ A < -c \
 The same is true with $\le$ and $\ge$, with the endpoints included.
 @@ex Less than: the part between
 Solve $|2x - 3| \le 7$.
->> $-7 \le 2x - 3 \le 7$ || Less than means AND.
->> $-4 \le 2x \le 10$ || Add 3 to all three parts.
->> $-2 \le x \le 5$ || Divide by 2.
+~plan "At most $7$ from zero" keeps the inside close to zero, trapped between two values.
+>> $-7 \le 2x - 3 \le 7$ || Write the inside between $-7$ and $7$.
+~rule Absolute value inside a bound | $A = 2x - 3$, $k = 7$
+>> $-4 \le 2x \le 10$ || Add $3$ to all three parts.
+~rule Adding to both sides | adding $3$ keeps both signs
+>> $-2 \le x \le 5$ || Divide all three parts by $2$.
+~rule Multiplying by a positive number | $c = 2$, so both signs stay
 >> [[nl -5 8 | [-2,5]]] || One piece.
+~check Each end gives exactly $7$ inside the bars, while $x = 6$ gives $9$, outside the limit.
 = $[-2, 5]$
 @@ex Greater than: the outer parts
 Solve $3|x + 1| - 2 > 10$.
->> $|x + 1| > 4$ || Isolate first: add 2, then divide by 3.
->> $x + 1 < -4$ or $x + 1 > 4$ || Greater than means OR.
->> $x < -5$ or $x > 3$ || Subtract 1 in each.
+~plan First get the bars alone. Then "greater than" sends the inside far from zero, in either direction.
+>> $|x + 1| > 4$ || Add $2$, then divide by $3$.
+~rule Multiplying by a positive number | dividing by $c = 3$ keeps $>$
+>> $x + 1 < -4$ or $x + 1 > 4$ || Write the two far-away pieces.
+~rule Absolute value outside a bound | $A = x + 1$, $k = 4$
+>> $x < -5$ or $x > 3$ || Subtract $1$ in each piece.
+~rule Adding to both sides | subtracting $1$ keeps each sign
 >> [[nl -8 6 | (-oo,-5) U (3,oo)]] || Two pieces.
+~check The value $-6$ gives $13 > 10$, true, while $0$ gives $1 > 10$, false.
 = $(-\infty, -5) \cup (3, \infty)$
 @@text See it on a graph
 [[desmos below]]
@@ -1920,76 +2012,119 @@ $5 - |x| > 2$ gives $-|x| > -3$, and dividing by $-1$ gives $|x| < 3$. An inequa
 @@mcq Key idea
 Which statement matches $|x - 2| < 5$?
 * $x$ is less than 5 away from 2 :: So $x$ is between $-3$ and 7.
-- $x$ is less than 2 away from 5 :: The number being subtracted is the center, so the center is 2.
-- $x$ is more than 5 away from 2 :: That is $|x - 2| > 5$.
-- $x$ is less than 7 :: That is only half of it. $x$ must also be greater than $-3$.
+- $x$ is less than 2 away from 5 :: The number being subtracted is the center, so the center is 2. ::: Swapped the center and the distance.
+- $x$ is more than 5 away from 2 :: That is $|x - 2| > 5$. ::: Read "less than" as "more than".
+- $x$ is less than 7 :: That is only half of it. $x$ must also be greater than $-3$. ::: Kept the upper end only and forgot the lower one.
+~plan Turn the symbols into a sentence about distance: which point is the center, and must the distance be small or large?
 >> [[nl -5 9 1 | (-3,7)]] || The numbers less than 5 away from 2.
 >> $|x - 2|$ is the distance from $x$ to $2$ || Say the inequality in words: this distance is less than $5$.
->> $-5 < x - 2 < 5$ || "Less than" means the part between, so use AND.
+~rule Distance on a number line | $c = 2$
+>> $-5 < x - 2 < 5$ || Use the pattern for "less than".
+~rule Absolute value inside a bound | $A = x - 2$, $k = 5$
 >> $-3 < x < 7$ || Add $2$ to all three parts.
+~rule Adding to both sides | adding $2$ keeps both signs
+~check The number $6$ is $4$ from $2$ and fits. The number $8$ is $6$ from $2$ and does not.
 @@mcq First step
 How should $|3x + 1| \ge 8$ be rewritten?
 * $3x + 1 \le -8$ or $3x + 1 \ge 8$ :: At least 8 away from zero means far out on either side.
-- $-8 \le 3x + 1 \le 8$ :: That is for "less than or equal to 8 away".
-- $3x + 1 \ge 8$ or $3x + 1 \ge -8$ :: The sign has to flip in the negative case, because those numbers lie to the left.
-- $3x \ge 7$ :: This keeps only the right-hand piece.
+- $-8 \le 3x + 1 \le 8$ :: That is for "less than or equal to 8 away". ::: Used the pattern that belongs to "less than or equal to".
+- $3x + 1 \ge 8$ or $3x + 1 \ge -8$ :: The sign has to flip in the negative case, because those numbers lie to the left. ::: Kept the sign facing the same way in the negative case.
+- $3x \ge 7$ :: This keeps only the right-hand piece. ::: Dropped the negative side altogether.
+~plan The sign says "at least this far from zero", and numbers that far away lie on both sides.
 >> [[plot -6 6 -2 14 | fn abs(3x+1) | grid | dash 0,8 | pt -3,8 sw −3 | pt 2.333,8 se 7/3]] || The graph is on or above y = 8 in two separate parts.
->> $|A| \ge c$ gives $A \le -c$ or $A \ge c$ || "At least $8$ from zero" means far out on either side, so use OR.
->> $3x + 1 \le -8$ or $3x + 1 \ge 8$ || Use $A = 3x + 1$ and $c = 8$.
+>> $3x + 1 \le -8$ or $3x + 1 \ge 8$ || Write the left-hand piece and the right-hand piece.
+~rule Absolute value outside a bound | $A = 3x + 1$, $k = 8$
 >> $x \le -3$ or $x \ge \frac{7}{3}$ || Subtract $1$, then divide by $3$ in each piece.
+~rule Multiplying by a positive number | dividing by $c = 3$ keeps each sign
+~check The ends $-3$ and $\dfrac73$ put exactly $8$ inside the bars. At $0$ the left side is only $1$.
 @@mcq Common mistake
 A student solves $4 - |x| \ge 1$ and concludes that the solution is an OR, because the sign is $\ge$. What did they miss?
 * Isolating $|x|$ flips the sign to $|x| \le 3$ :: Dividing by $-1$ turns it into "less than", which is an AND.
-- $|x|$ can never be more than 1 :: $|x|$ can be any number that isn't negative.
-- OR is only used with $>$, not with $\ge$ :: Both $>$ and $\ge$ give an OR, once the absolute value is alone.
-- Nothing, OR is right :: Test $x = 10$: $4 - 10 = -6$, which is not at least 1.
+- $|x|$ can never be more than 1 :: $|x|$ can be any number that isn't negative. ::: Set a ceiling on $|x|$ that does not exist.
+- OR is only used with $>$, not with $\ge$ :: Both $>$ and $\ge$ give an OR, once the absolute value is alone. ::: Thought that $\ge$ and $>$ lead to different joining words.
+- Nothing, OR is right :: Test $x = 10$: $4 - 10 = -6$, which is not at least 1. ::: Chose OR from the first sign, before the bars were alone.
+~plan The bars are not alone yet, so the sign you see is not the one that decides between AND and OR.
 >> [[nl -6 6 1 | [-3,3]]] || Every solution is at most 3 away from 0.
->> $-|x| \ge -3$ || Get the absolute value alone first: subtract $4$ from both sides.
->> $|x| \le 3$ || Divide by $-1$ and flip the sign. Now it is "less than".
->> $-3 \le x \le 3$ || "Less than" means AND.
+>> $-|x| \ge -3$ || Subtract $4$ from both sides.
+~rule Adding to both sides | subtracting $4$ keeps $\ge$
+>> $|x| \le 3$ || Divide by $-1$ and flip the sign.
+~rule Multiplying by a negative number | $c = -1$, so $\ge$ becomes $\le$
+>> $-3 \le x \le 3$ || Now the sign says "less than", so write one middle piece.
+~rule Absolute value inside a bound | $A = x$, $k = 3$
+~check Zero gives $4 \ge 1$, true. Five gives $-1 \ge 1$, false, so the far parts are not solutions.
 @@mcq Conclusion
 The solution of an absolute value inequality is $(-\infty, -4) \cup (10, \infty)$. Which inequality is it?
 * $|x - 3| > 7$ :: The center is halfway between $-4$ and 10, and both ends are 7 away.
-- $|x - 3| < 7$ :: This gives the part between $-4$ and 10.
-- $|x + 3| > 7$ :: This is centered at $-3$, so its endpoints are $-10$ and 4.
-- $|x - 7| > 3$ :: The center and the distance are swapped. Its endpoints are 4 and 10.
+- $|x - 3| < 7$ :: This gives the part between $-4$ and 10. ::: Chose the sign that gives the part between the two numbers.
+- $|x + 3| > 7$ :: This is centered at $-3$, so its endpoints are $-10$ and 4. ::: Put the center on the wrong side of zero.
+- $|x - 7| > 3$ :: The center and the distance are swapped. Its endpoints are 4 and 10. ::: Swapped the center and the distance.
+~plan Two outer pieces mean "farther than". Find the middle of the gap and how far its ends are from it.
 >> [[nl -7 13 1 | (-oo,-4) U {3} U (10,oo)]] || The middle of −4 and 10 is 3, and both are 7 away from it.
->> Center: $\frac{-4 + 10}{2} = 3$ || The center is halfway between the two ends.
->> Distance: $10 - 3 = 7$ || Find how far each end is from the center.
->> $|x - 3| > 7$ || There are two outer pieces, so the distance is "greater than". The ends are not included.
+>> Center: $\frac{-4 + 10}{2} = 3$ || Find the number halfway between the two ends.
+~rule Midpoint on a number line | $p = -4$, $q = 10$
+>> Distance: $10 - 3 = 7$ || Measure from the center to an end.
+>> $|x - 3| > 7$ || Ask for numbers farther than that from the center.
+~rule Absolute value outside a bound | two outer pieces, with the ends left out
+~check The number $11$ is $8$ from $3$, so it is in. Zero is $3$ from $3$, so it is out.
 @@frq Basic | Between or outside
 Solve each inequality. Give your answers as intervals.
 (a) [3] $|x - 6| < 2$
->> $-2 < x - 6 < 2$ || $|A| < c$ means $-c < A < c$. || M1
+~plan A "less than" absolute value inequality traps $x$ close to $6$.
+>> $-2 < x - 6 < 2$ || Write the inside between $-2$ and $2$. || M1
+~rule Absolute value inside a bound | $A = x - 6$, $k = 2$
 >> $4 < x < 8$ || Add $6$ to all three parts. || A1
->> $(4, 8)$ || Neither end is included, so use round brackets. || A1
+~rule Adding to both sides | adding $6$ keeps both signs
+>> $(4, 8)$ || Write the set as an interval. || A1
+~rule Interval notation | neither end is included
 >> [[nl 1 11 1 | (4,8)]]
+~check The middle of $4$ and $8$ is $6$, and each end is $2$ away from it.
 = $(4, 8)$
 (b) [3] $|x + 3| \ge 5$
->> $x + 3 \le -5$ or $x + 3 \ge 5$ || $|A| \ge c$ means $A \le -c$ or $A \ge c$. || M1
->> $x \le -8$ or $x \ge 2$ || Subtract $3$ in each. || A1
->> $(-\infty, -8] \cup [2, \infty)$ || Both ends are included, so use square brackets there. || A1
+~plan "At least $5$ from $-3$" means going out to the left or out to the right.
+>> $x + 3 \le -5$ or $x + 3 \ge 5$ || Write the two outer pieces. || M1
+~rule Absolute value outside a bound | $A = x + 3$, $k = 5$
+>> $x \le -8$ or $x \ge 2$ || Subtract $3$ in each piece. || A1
+~rule Adding to both sides | subtracting $3$ keeps each sign
+>> $(-\infty, -8] \cup [2, \infty)$ || Join the two pieces. || A1
+~rule Interval notation | $-8$ and $2$ are included
 >> [[nl -11 5 1 | (-oo,-8] U [2,oo)]]
+~check Zero gives $3 \ge 5$, false, so the middle is left out. At $-10$ it reads $7 \ge 5$, true.
 = $(-\infty, -8] \cup [2, \infty)$
 @@frq On-level | Isolate, then choose
 (a) [5] Solve $9 - 2|x + 4| > -1$. Show the solution on a number line.
+~plan Isolate the bars before choosing between AND and OR, because dividing by a negative will turn the sign.
 >> $-2|x + 4| > -10$ || Subtract $9$ from both sides. || M1
->> $|x + 4| < 5$ || Divide by $-2$ and flip the sign. || A1
->> $-5 < x + 4 < 5$ || Now it is "less than", so use AND. || M1
+~rule Adding to both sides | subtracting $9$ keeps $>$
+>> $|x + 4| < 5$ || Divide both sides by $-2$. || A1
+~rule Multiplying by a negative number | $c = -2$, so $>$ becomes $<$
+>> $-5 < x + 4 < 5$ || It now says "less than", so trap the inside. || M1
+~rule Absolute value inside a bound | $A = x + 4$, $k = 5$
 >> $-9 < x < 1$, or $(-9, 1)$ || Subtract $4$ from all three parts. || A1
+~rule Adding to both sides | subtracting $4$ keeps both signs
 >> [[nl -12 4 2 | (-9,1)]] || Draw open circles at both ends and shade between them. || A1
+~check At $x = -4$ the original reads $9 > -1$, true. At $x = 3$ it reads $-5 > -1$, false.
 = $(-9, 1)$
 @@frq Advanced | Two conditions at once
 (a) [4] Find all $x$ for which $1 < |x - 2| \le 5$. Give your answer as intervals.
->> $|x - 2| \le 5$: $\; -5 \le x - 2 \le 5$, so $-3 \le x \le 7$ || Split the statement in two. This part means "up to $5$ away from $2$". || A1
->> $|x - 2| > 1$: $\; x - 2 < -1$ or $x - 2 > 1$, so $x < 1$ or $x > 3$ || This part means "more than $1$ away from $2$". || A1
->> [[nl -5 9 | up to 5 away: [-3,7] | over 1 away: (-oo,1) U (3,oo) | both: [-3,1) U (3,7]]] || Both conditions must be true, so keep the overlap. || M1
->> $[-3, 1) \cup (3, 7]$ || Write both pieces. $-3$ and $7$ are included, but $1$ and $3$ are not. || A1
+~plan One absolute value has two limits. Read it as two conditions that must both hold, then overlap them.
+>> $|x - 2| \le 5$: $\; -5 \le x - 2 \le 5$, so $-3 \le x \le 7$ || Deal with "up to $5$ away from $2$". || A1
+~rule Absolute value inside a bound | $k = 5$
+>> $|x - 2| > 1$: $\; x - 2 < -1$ or $x - 2 > 1$, so $x < 1$ or $x > 3$ || Deal with "more than $1$ away from $2$". || A1
+~rule Absolute value outside a bound | $k = 1$
+>> [[nl -5 9 | ≤ 5: [-3,7] | > 1: (-oo,1) U (3,oo) | both: [-3,1) U (3,7]]] || Both conditions must be true, so keep the overlap. || M1
+~rule Compound inequality | both conditions, so AND
+>> $[-3, 1) \cup (3, 7]$ || Write both pieces of the overlap. || A1
+~rule Interval notation | $-3$ and $7$ are included, $1$ and $3$ are not
+~check Zero is $2$ away from $2$, inside the limits. The number $2$ is too close and $9$ is too far.
 = $[-3, 1) \cup (3, 7]$
 (b) [2] The solution of $|x - a| \le b$ is $[-1.5, 6.5]$. Find $a$ and $b$.
->> $a = \dfrac{-1.5 + 6.5}{2} = \dfrac{5}{2} = 2.5$ || $a$ is the center, halfway between the ends. || A1
->> $b = 6.5 - 2.5 = 4$ || $b$ is the distance from the center to an end. || A1
+~plan For a between-type solution, $a$ is the middle of the interval and $b$ reaches from there to either end.
+>> $a = \dfrac{-1.5 + 6.5}{2} = \dfrac{5}{2} = 2.5$ || Take the mean of the two ends. || A1
+~rule Midpoint on a number line | $p = -1.5$, $q = 6.5$
+>> $b = 6.5 - 2.5 = 4$ || Measure from the center to an end. || A1
+~rule Distance on a number line | from $a$ to the end $6.5$
 >> [[nl -3 8 1 | [-1.5,6.5]]]
+~check Solving $|x - 2.5| \le 4$ gives $-4 \le x - 2.5 \le 4$, which is $-1.5 \le x \le 6.5$.
 = $a = 2.5$ and $b = 4$
 
 @@page 14 | Absolute value inequality special cases | 1.22 | 10, 13 | Absolute value inequalities
@@ -2006,16 +2141,24 @@ Before you solve, ask one question: **can a distance do that?** An absolute valu
 | $|A| > 0$ ¦ Always, unless the distance is 0. ¦ All real numbers except where $A = 0$
 @@ex Never true
 Solve $|5x - 2| + 7 < 4$.
->> $|5x - 2| < -3$ || Subtract 7.
->> A distance can't be less than $-3$. || Stop here.
+~plan Isolate the bars, then ask whether a distance could possibly be that small.
+>> $|5x - 2| < -3$ || Subtract $7$ from both sides.
+>> A distance can't be less than $-3$. || Stop here. No value of $x$ can work.
+~rule Absolute value is never negative | $A = 5x - 2$
 >> [[plot -3 4 -5 12 | grid | abs 5,0.4,0 | dash 0,-3]] || $y = |5x - 2|$ is never below the line $y = -3$.
+~check The left side of the original is smallest at $x = 0.4$, where it is $7$. That is not below $4$.
 = No solution
 @@ex Always true
 Solve $6 - |x + 1| \le 8$.
->> $-|x + 1| \le 2$ || Subtract 6.
->> $|x + 1| \ge -2$ || Divide by $-1$ and flip.
->> Every distance is at least $-2$. || So every number works.
+~plan Get the bars alone, minding the negative sign in front of them, and then compare with zero.
+>> $-|x + 1| \le 2$ || Subtract $6$ from both sides.
+~rule Adding to both sides | subtracting $6$ keeps $\le$
+>> $|x + 1| \ge -2$ || Divide both sides by $-1$.
+~rule Multiplying by a negative number | $c = -1$, so $\le$ becomes $\ge$
+>> Every distance is at least $-2$. || Conclude that every number works.
+~rule Absolute value is never negative | $A = x + 1$
 >> [[plot -8 6 -2 10 | grid | abs -1,-1,6 | dash 0,8 | pt -1,6 n (−1, 6)]] || The highest point of $y = 6 - |x + 1|$ has height $6$, so the graph is always below the line $y = 8$.
+~check The largest the left side can be is $6 - 0 = 6$, which is always within the limit of $8$.
 = All real numbers
 @@text Move the line below the V
 [[desmos floor]]
@@ -2031,78 +2174,122 @@ $|x - 4| > 0$ is **not** true for every number. When $x = 4$ the distance is exa
 @@mcq First step
 What should you do first with $|x + 8| - 5 < -9$?
 * Add 5 to both sides :: Isolate first. You get $|x + 8| < -4$, which is never true.
-- Say there is no solution because of the $-9$ :: The conclusion is right here, but only after isolating. For $|x| - 5 < -1$ the same shortcut would be wrong.
-- Write $-9 < x + 8 < 9$ :: The absolute value isn't alone yet, and the right side is negative.
-- Flip the sign :: Nothing has been multiplied or divided by a negative number.
+- Say there is no solution because of the $-9$ :: The conclusion is right here, but only after isolating. For $|x| - 5 < -1$ the same shortcut would be wrong. ::: Judged from a number that still had the $-5$ attached to the other side.
+- Write $-9 < x + 8 < 9$ :: The absolute value isn't alone yet, and the right side is negative. ::: Split while the bars were not alone, and kept a negative limit.
+- Flip the sign :: Nothing has been multiplied or divided by a negative number. ::: Turned the sign without multiplying or dividing by a negative.
+~plan A special case can only be judged once the bars stand alone. Clear the $-5$ away.
 >> [[plot -14 0 -6 6 | grid | fn abs(x+8) | dash 0,-4]] || After isolating, the inequality is |x + 8| < −4. The graph is never that low.
->> $|x + 8| < -4$ || Get the absolute value alone: add $5$ to both sides.
->> $|x + 8| \ge 0$, so it is never below $-4$ || A distance is never negative. There is no solution.
+>> $|x + 8| < -4$ || Add $5$ to both sides.
+~rule Adding to both sides | adding $5$ keeps $<$
+>> $|x + 8| \ge 0$, so it is never below $-4$ || Compare with what a distance can be.
+~rule Absolute value is never negative | $A = x + 8$
+~check The smallest value of the original left side is $0 - 5 = -5$, and $-5$ is not below $-9$.
 @@mcq Key idea
 Which inequality is true for every real number?
 * $|x - 9| > -1$ :: Every distance is zero or more, so it is always above $-1$.
-- $|x - 9| > 0$ :: This fails at $x = 9$, where the distance is exactly 0.
-- $|x - 9| < 1$ :: This is only true between 8 and 10.
-- $|x - 9| \le 0$ :: This is only true at $x = 9$.
+- $|x - 9| > 0$ :: This fails at $x = 9$, where the distance is exactly 0. ::: Overlooked the one value where the distance is exactly zero.
+- $|x - 9| < 1$ :: This is only true between 8 and 10. ::: Mistook "true for some numbers" for "true for all".
+- $|x - 9| \le 0$ :: This is only true at $x = 9$. ::: Picked the inequality that only the center satisfies.
+~plan Which comparison is satisfied even by the smallest possible distance, zero?
 >> [[plot -1 16 -3 8 | grid | fn abs(x-9) | dash 0,-1]] || The whole graph is above y = −1.
->> $|x - 9| \ge 0$ for every $x$ || An absolute value is a distance.
->> $0 > -1$, so $|x - 9| > -1$ for every $x$ || Zero or more is always greater than $-1$.
+>> $|x - 9| \ge 0$ for every $x$ || Recall what a distance can be.
+~rule Absolute value is never negative | $A = x - 9$
+>> $0 > -1$, so $|x - 9| > -1$ for every $x$ || Compare the smallest distance with $-1$.
+~check Even at $x = 9$, where the bars give $0$, it holds, and at $x = 100$ it reads $91 > -1$.
 @@mcq Conclusion
 What is the solution of $|2x - 6| \le 0$?
 * $x = 3$ :: A distance can't be below 0, but it can equal 0. That happens when $2x - 6 = 0$.
-- No solution :: The sign includes equality. Test $x = 3$.
-- All real numbers :: Test $x = 0$: $|-6| = 6$, which is not at most 0.
-- $x \le 3$ :: Test $x = 0$: $|-6| = 6$, which is not at most 0.
+- No solution :: The sign includes equality. Test $x = 3$. ::: Read the sign as strictly less than.
+- All real numbers :: Test $x = 0$: $|-6| = 6$, which is not at most 0. ::: Expected a limit of zero to be satisfied everywhere.
+- $x \le 3$ :: Test $x = 0$: $|-6| = 6$, which is not at most 0. ::: Solved as though the bars were ordinary brackets.
+~plan The limit is zero itself, so look at the two halves of "less than or equal" one at a time.
 >> [[plot -1 7 -2 7 | fn abs(2x-6) | grid | pt 3,0 s 3]] || The graph is never below the x-axis, and it touches the axis only at x = 3.
->> $|2x - 6| \ge 0$, so $|2x - 6| \le 0$ needs $|2x - 6| = 0$ || A distance cannot be below $0$. Only the equality can be true.
+>> $|2x - 6| \ge 0$, so $|2x - 6| \le 0$ needs $|2x - 6| = 0$ || A distance cannot go below $0$, so only "equal" is possible.
+~rule Absolute value is never negative | $A = 2x - 6$
 >> $2x - 6 = 0$, so $x = 3$ || Add $6$, then divide by $2$.
+~check The value $3$ gives $0 \le 0$, true, while $2.9$ gives $0.2 \le 0$, false.
 @@mcq Common mistake
 A student solves $|x| > -3$ by writing $x < 3$ or $x > -3$, and concludes "all real numbers". Which comment is best?
 * The answer is right, but the rule for splitting needs a positive number :: The clear reason is that $|x|$ is never negative, so it is always above $-3$.
-- The answer is wrong; there is no solution :: Test $x = 0$: $0 > -3$ is true.
-- The answer is wrong; it should be $x > 3$ or $x < -3$ :: That is $|x| > 3$. Test $x = 0$ in the original.
-- The answer is wrong; it should be $x > -3$ :: Test $x = -10$: $|-10| = 10 > -3$ is true, so numbers below $-3$ work too.
+- The answer is wrong; there is no solution :: Test $x = 0$: $0 > -3$ is true. ::: Expected a negative limit to make it impossible, whichever way the sign points.
+- The answer is wrong; it should be $x > 3$ or $x < -3$ :: That is $|x| > 3$. Test $x = 0$ in the original. ::: Replaced $-3$ by $3$, which is a different question.
+- The answer is wrong; it should be $x > -3$ :: Test $x = -10$: $|-10| = 10 > -3$ is true, so numbers below $-3$ work too. ::: Took the bars away and kept the number as it was.
+~plan A right answer can come from a wrong method. Check what splitting requires, and what the bars already guarantee.
 >> [[plot -6 6 -5 6 | grid | fn abs(x) | dash 0,-3]] || The whole graph is above y = −3.
->> $|x| \ge 0 > -3$ for every $x$ || This one line shows that every number is a solution.
->> $|A| > c$ splits into $A < -c$ or $A > c$ only for positive $c$ || Here $c = -3$, so the rule for splitting does not apply, although it gave the right answer.
+>> $|x| \ge 0 > -3$ for every $x$ || Compare the bars with $-3$ directly.
+~rule Absolute value is never negative | $A = x$
+>> Splitting needs a positive number, and $-3$ is not one || The two-case rule does not cover this inequality, although it gave the right set.
+~rule Absolute value outside a bound | it requires $k > 0$
+~check Sample the line: $-10$, $0$ and $10$ give $10$, $0$ and $10$, each above $-3$.
 @@frq Basic | Can a distance do that?
 Write the solution of each inequality.
 (a) [1] $|x + 5| < -1$
->> $|x + 5| \ge 0$, so it is never below $-1$: no solution || A distance is never negative. || A1
+~plan Compare the two sides before any algebra: one is a distance and the other is negative.
+>> $|x + 5| \ge 0$, so it is never below $-1$: no solution || Decide without splitting. || A1
+~rule Absolute value is never negative | $A = x + 5$
 >> [[plot -11 2 -3 6 | grid | fn abs(x+5) | dash 0,-1]] || The graph is never below y = −1.
+~check Even the smallest left side, $0$ at $x = -5$, is not below $-1$.
 = No solution
 (b) [1] $|4x| \ge -6$
->> $|4x| \ge 0 > -6$ for every $x$: all real numbers || A distance is always at least $0$, so it is always above $-6$. || A1
+~plan Here a distance is asked to be at least a negative number.
+>> $|4x| \ge 0 > -6$ for every $x$: all real numbers || Compare the smallest possible distance with $-6$. || A1
+~rule Absolute value is never negative | $A = 4x$
+~check At $x = 0$ it reads $0 \ge -6$, and every other $x$ makes the left side larger still.
 = All real numbers
 (c) [1] $|x - 7| \le 0$
->> $x - 7 = 0$, so $x = 7$ || A distance cannot be below $0$, so it must be exactly $0$. || A1
+~plan A distance that is at most zero has only one possible value.
+>> $x - 7 = 0$, so $x = 7$ || A distance cannot be below $0$, so make it exactly $0$. || A1
+~rule Absolute value is never negative | $A = x - 7$
 >> [[nl 3 11 1 | {7}]]
+~check At $8$ it reads $1 \le 0$, false, and the same happens for any number other than $7$.
 = $x = 7$
 @@frq On-level | Isolate, then decide
 (a) [3] Solve $3|x - 2| + 10 \le 4$.
+~plan Peel off the $10$ and the $3$, then look at what the distance is being asked to do.
 >> $3|x - 2| \le -6$ || Subtract $10$ from both sides. || M1
+~rule Adding to both sides | subtracting $10$ keeps $\le$
 >> $|x - 2| \le -2$ || Divide both sides by $3$. || A1
->> No solution || A distance is never negative, so it cannot be $-2$ or less. || R1
+~rule Multiplying by a positive number | dividing by $c = 3$ keeps $\le$
+>> No solution || A distance cannot be $-2$ or less. || R1
+~rule Absolute value is never negative | $A = x - 2$
 >> [[plot -3 7 -4 6 | grid | fn abs(x-2) | dash 0,-2]] || After isolating, the inequality is |x − 2| ≤ −2.
+~check The original left side is at least $10$ for every $x$, so it can never be $4$ or less.
 = No solution
 (b) [3] Solve $7 - 4|x + 3| < 7$.
+~plan The $7$ appears on both sides. Remove it, divide by the negative, and see what the bars must then do.
 >> $-4|x + 3| < 0$ || Subtract $7$ from both sides. || M1
->> $|x + 3| > 0$ || Divide by $-4$ and flip the sign. || A1
->> All real numbers except $-3$ || Every distance is greater than $0$, unless $x + 3 = 0$. || A1
+~rule Adding to both sides | subtracting $7$ keeps $<$
+>> $|x + 3| > 0$ || Divide both sides by $-4$. || A1
+~rule Multiplying by a negative number | $c = -4$, so $<$ becomes $>$
+>> All real numbers except $-3$ || Every distance is above $0$, unless $x + 3 = 0$. || A1
+~rule Absolute value is never negative | it is $0$ only at $x = -3$
 >> [[nl -8 2 1 | (-oo,-3) U (-3,oo)]]
+~check At $x = -3$ the left side is exactly $7$, not below it. At $x = 0$ it is $-5$.
 = All real numbers except $-3$
 @@frq Advanced | Control the solution
 Here $k$ is a constant, and the inequality is $|x - 5| + k < 3$.
 (a) [2] For which values of $k$ is there no solution?
+~plan Isolate the bars. With a letter on the other side, ask which of its values make the demand impossible.
 >> $|x - 5| < 3 - k$ || Subtract $k$ from both sides. || M1
->> $3 - k \le 0$, so $k \ge 3$ || A distance cannot be less than $0$ or less than a negative number. || A1
+~rule Adding to both sides | subtracting $k$ keeps $<$
+>> $3 - k \le 0$, so $k \ge 3$ || A distance cannot be less than zero or less than a negative number. || A1
+~rule Absolute value is never negative | $A = x - 5$
+~check At $k = 3$ the demand is $|x - 5| < 0$, impossible. At $k = 2$ it is $|x - 5| < 1$, which $5$ satisfies.
 = $k \ge 3$
 (b) [2] Solve the inequality when $k = -1$.
+~plan Put the value of $k$ in, and an ordinary "less than" inequality remains.
 >> $|x - 5| < 3 - (-1)$, so $|x - 5| < 4$ || Substitute $k = -1$. || M1
->> $-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$ || "Less than" means AND. Add $5$ to all three parts. || A1
+>> $-4 < x - 5 < 4$, so $1 < x < 9$, or $(1, 9)$ || Trap the inside, then add $5$ to all three parts. || A1
+~rule Absolute value inside a bound | $A = x - 5$, $k = 4$ in the rule
 >> [[nl -1 11 1 | (1,9)]]
+~check In the original with $k = -1$, the value $5$ gives $-1 < 3$, true, and the end $9$ gives $3 < 3$, false.
 = $(1, 9)$
 (c) [2] Find the value of $k$ for which the solution is $(3, 7)$.
+~plan Work backwards: rebuild an absolute value inequality from the interval, then match it with the given one.
 >> Center $5$ and distance $7 - 5 = 2$, so $|x - 5| < 2$ || Write the inequality that has the solution $(3, 7)$. || M1
+~rule Midpoint on a number line | $p = 3$, $q = 7$
+~rule Absolute value inside a bound | the part between, so use $<$
 >> $3 - k = 2$, so $k = 1$ || Compare with $|x - 5| < 3 - k$. || A1
 >> [[nl 0 10 1 | (3,7)]] || The ends 3 and 7 are both 2 away from 5.
+~check With $k = 1$ the ends $3$ and $7$ make the left side exactly $3$, so they are the boundaries.
 = $k = 1$
