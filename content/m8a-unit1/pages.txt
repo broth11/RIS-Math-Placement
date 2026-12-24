@@ -4,28 +4,38 @@ Undo operations in the right order, including with fractions and decimals.
 @@mcq Key idea
 What is the solution of $\dfrac{3}{4}x - \dfrac12 = \dfrac14$?
 * $x = 1$ :: $\tfrac34(1) - \tfrac12 = \tfrac14$.
-- $x = \dfrac{9}{16}$ :: Divide by $\tfrac34$, do not multiply.
-- $x = -\dfrac13$ :: Add $\tfrac12$ to both sides first.
-- $x = 3$ :: Divide $\tfrac34$ by $\tfrac34$.
+- $x = \dfrac{9}{16}$ :: Divide by $\tfrac34$, do not multiply. ::: Multiplied by $\tfrac34$ at the last step where a division is needed.
+- $x = -\dfrac13$ :: Add $\tfrac12$ to both sides first. ::: Subtracted a half where it should have been added.
+- $x = 3$ :: Divide $\tfrac34$ by $\tfrac34$. ::: Cleared the denominator but never divided by the $3$.
+~plan Undo the subtraction first, then undo the multiplication by the fraction.
 >> $\dfrac34 x = \dfrac34$ || Add $\tfrac12$ to both sides.
 >> $x = 1$ || Divide both sides by $\tfrac34$.
+~skip rule: these steps undo operations
+~check Three quarters of $1$, less a half, leaves one quarter.
 ?? R(3,4)*1-R(1,2)==R(1,4)
 @@frq Advanced | Fraction and decimal coefficients
 (a) [3] Solve $\dfrac{2}{3}x - \dfrac{5}{6} = \dfrac{1}{2}$.
+~plan Three denominators share a multiple of $6$, so the fractions can be cleared at once or handled as they are.
 # Method 1: Clear the fractions
 >> $4x - 5 = 3$ || Multiply every term by $6$, the least common denominator. || M1
+~rule Distributive property | $6$ multiplies all three terms
 >> $4x = 8$ || Add $5$ to both sides. || M1
 >> $x = 2$ || Divide by $4$. || A1
 # Method 2: Work with fractions
->> $\dfrac23 x = \dfrac12 + \dfrac56 = \dfrac43$ || Add $\tfrac56$ to both sides. || M1
+>> $\dfrac23 x = \dfrac12 + \dfrac56 = \dfrac43$ || Add $\tfrac56$ to both sides, using sixths. || M1
+~rule Adding fractions | $\dfrac36 + \dfrac56 = \dfrac86$
 >> $x = \dfrac43 \times \dfrac32$ || Multiply by the reciprocal of $\tfrac23$. || M1
 >> $x = 2$ || Work out the product. || A1
+~check Two thirds of $2$ is $\tfrac86$, and $\tfrac86 - \tfrac56 = \tfrac12$.
 = $x = 2$
 ?? R(2,3)*2-R(5,6)==R(1,2)
 (b) [3] Solve $0.4y + 1.25 = -0.35$.
+~plan The same two moves work for decimals: clear the added number, then divide by the coefficient.
 >> $0.4y = -1.6$ || Subtract $1.25$ from both sides. || M1
 >> $y = \dfrac{-1.6}{0.4}$ || Divide both sides by $0.4$. || M1
 >> $y = -4$ || Work out the quotient. || A1
+~skip rule: these steps undo operations
+~check Four tenths of $-4$ is $-1.6$, and adding $1.25$ gives $-0.35$.
 = $y = -4$
 ?? abs(0.4*(-4)+1.25-(-0.35))<1e-9
 
@@ -35,23 +45,32 @@ Expand brackets, clear fractions and collect like terms.
 @@mcq Common mistake
 A student solves $\dfrac{x + 3}{2} - \dfrac{x}{5} = 3$ and writes $5(x + 3) - 2x = 3$. What is wrong?
 * The right side must also be multiplied by $10$ :: It should be $5(x + 3) - 2x = 30$.
-- The denominator should be $7$ :: The least common denominator of $2$ and $5$ is $10$.
-- The signs inside the bracket change :: No sign change is needed.
-- Nothing is wrong :: Every term, including $3$, is multiplied by $10$.
->> $10 \cdot 3 = 30$ || Multiply every term by $10$.
+- The denominator should be $7$ :: The least common denominator of $2$ and $5$ is $10$. ::: The common denominator of $2$ and $5$ is their product.
+- The signs inside the bracket change :: No sign change is needed. ::: Multiplying by a positive number leaves every sign as it was.
+- Nothing is wrong :: Every term, including $3$, is multiplied by $10$. ::: Left the $3$ on the right out of the multiplication.
+~plan Clearing fractions means multiplying every term on both sides, so look for a term that was missed.
+>> $10 \cdot 3 = 30$ || Multiply every term by $10$, including the right side.
+~rule Distributive property | $10$ multiplies each term of the equation
 >> $5x + 15 - 2x = 30$, so $x = 5$ || Expand, collect and solve.
+~check At $x = 5$ the left side is $4 - 1 = 3$.
 ?? R(5+3,2)-R(5,5)==3
 @@frq Advanced | Nested brackets and fractions
 (a) [4] Solve $\dfrac{3(x - 2)}{4} + \dfrac{x}{2} = 6$.
+~plan Clear both denominators with $4$, then expand and collect.
 >> $3(x - 2) + 2x = 24$ || Multiply every term by $4$. || M1
 >> $3x - 6 + 2x = 24$ || Multiply out the bracket. || M1
+~rule Distributive property | $3$ multiplies $x$ and $-2$
 >> $5x = 30$ || Collect the terms and add $6$. || A1
 >> $x = 6$ || Divide by $5$. || A1
+~check At $x = 6$ the two terms are $3$ and $3$.
 = $x = 6$
 ?? R(3*(6-2),4)+R(6,2)==6
 (b) [2] Without solving again, explain why $x = 6$ makes $\dfrac{3(x - 2)}{4} = 3$.
+~plan The answer from (a) is known, so substitute it and look at each term.
 >> $\dfrac{3(6 - 2)}{4} = 3$ || Substitute $x = 6$. || M1
->> Then $\tfrac{x}{2} = 3$, and $3 + 3 = 6$ || Check both terms. || R1
+>> Then $\tfrac{x}{2} = 3$, and $3 + 3 = 6$ || Check both terms: the whole equation holds with these values. || R1
+~skip rule: this substitutes a known solution
+~check The second term is $6 - 3 = 3$, as the equation requires.
 = Both terms equal $3$
 ?? R(3*4,4)==3
 
@@ -61,22 +80,31 @@ Collect the variable on one side, including equations with no solution or all nu
 @@mcq Key idea
 For which value of $k$ does $3(kx + 2) = 12x + 6$ have every number as a solution?
 * $k = 4$ :: Then both sides are $12x + 6$.
-- $k = 12$ :: Then the left side is $36x + 6$.
-- $k = 6$ :: The left side becomes $18x + 6$.
-- $k = 3$ :: The left side becomes $9x + 6$.
+- $k = 12$ :: Then the left side is $36x + 6$. ::: Matched $k$ with $12$ before the bracket multiplies it.
+- $k = 6$ :: The left side becomes $18x + 6$. ::: Used the constant $6$ as the value of $k$.
+- $k = 3$ :: The left side becomes $9x + 6$. ::: Used the number outside the bracket as $k$.
+~plan "Every number is a solution" means both sides are the same expression.
 >> $3kx + 6 = 12x + 6$ || Multiply out the bracket.
->> $3k = 12$, so $k = 4$ || Match the $x$ terms.
+~rule Distributive property | $3$ multiplies $kx$ and $2$
+>> $3k = 12$, so $k = 4$ || The constants already agree, so match the $x$ terms.
+~check With $k = 4$, both sides are $18$ at $x = 1$.
 ?? expand(3*(4*x+2))==12*x+6
 @@frq Advanced | Parameter
 The equation is $2(x + a) = 5x - 9$.
 (a) [2] Solve it for $x$ in terms of $a$.
+~plan Treat $a$ as a fixed number and collect every $x$ on one side.
 >> $2x + 2a = 5x - 9$, so $3x = 2a + 9$ || Expand, then collect $x$ on one side. || M1
+~rule Distributive property | $2$ multiplies $x$ and $a$
 >> $x = \dfrac{2a + 9}{3}$ || Divide by $3$. || A1
+~check With $a = 0$ the equation is $2x = 5x - 9$, which gives $x = 3$.
 = $x = \dfrac{2a + 9}{3}$
 ?? solve(2*(x+p)-5*x+9, x)==[(2*p+9)/3]
 (b) [2] For what value of $a$ is $x = 7$?
+~plan Part (a) links $x$ to $a$. Set it equal to $7$ and solve for $a$.
 >> $\dfrac{2a + 9}{3} = 7$ || Set $x = 7$. || M1
 >> $a = 6$ || Multiply by $3$, subtract $9$, divide by $2$. || A1
+~skip rule: these steps undo operations
+~check In the first equation both sides are $26$ when $x = 7$ and $a = 6$.
 = $a = 6$
 ?? R(2*6+9,3)==7
 
@@ -86,22 +114,32 @@ Solve a formula for any letter, including letters that appear twice.
 @@mcq Key idea
 Solve $\dfrac{y - b}{m} = x$ for $y$.
 * $y = mx + b$ :: Multiply by $m$, then add $b$.
-- $y = \dfrac{x}{m} + b$ :: Multiply both sides by $m$, do not divide.
-- $y = m(x + b)$ :: $b$ is added after multiplying.
-- $y = mx - b$ :: $b$ must be added to undo the subtraction.
+- $y = \dfrac{x}{m} + b$ :: Multiply both sides by $m$, do not divide. ::: Divided by $m$ where the step needs a multiplication.
+- $y = m(x + b)$ :: $b$ is added after multiplying. ::: Multiplied $b$ by $m$ as well.
+- $y = mx - b$ :: $b$ must be added to undo the subtraction. ::: Subtracted $b$ where it should be added.
+~plan Undo what is done to $y$ in reverse order: first the division, then the subtraction.
 >> $y - b = mx$ || Multiply both sides by $m$.
->> $y = mx + b$ || Add $b$.
+>> $y = mx + b$ || Add $b$ to both sides.
+~rule Slope-intercept form | the form the result takes
+~check With $m = 2$, $b = 1$ and $x = 3$, both forms give $y = 7$.
 ?? solve((y-p)/k - x, y)==[k*x+p]
 @@frq Advanced | A letter that appears twice
 (a) [3] Solve $A = P + Prt$ for $P$.
+~plan $P$ appears twice. Gather it into one place before dividing.
 >> $A = P(1 + rt)$ || Take $P$ out of both terms. || M1
+~rule Distributive property | read backwards, with $P$ as the common factor
 >> $P = \dfrac{A}{1 + rt}$ || Divide both sides by $1 + rt$. || M1
 >> Valid when $1 + rt \ne 0$ || The divisor cannot be zero. || R1
+~rule Excluded values | the denominator here is $1 + rt$
+~check With $P = 100$, $r = 0.1$ and $t = 2$, $A = 120$ and $\tfrac{120}{1.2} = 100$.
 = $P = \dfrac{A}{1 + rt}$
 ?? simplify(p/(1+k*n)*(1+k*n) - p)==0
 (b) [2] Find $P$ when $A = 1150$, $r = 0.05$ and $t = 3$.
+~plan The formula from (a) already has $P$ alone, so substitute.
 >> $P = \dfrac{1150}{1 + 0.15}$ || Substitute the values. || M1
 >> $P = 1000$ || Work out the division. || A1
+~skip rule: this substitutes into the rearranged form
+~check Three years of $5\%$ on $1000$ is $150$, giving $1150$.
 = $1000$
 ?? near(1150/1.15, 1000)
 
@@ -110,68 +148,97 @@ Use distance from zero to solve equations with $|x|$.
 @@mcq Definition
 What does $|x| = 6$ say?
 * $x$ is $6$ units from $0$ :: So $x = 6$ or $x = -6$.
-- $x$ is $6$ :: $x = -6$ works too.
-- $x$ is greater than $6$ :: This is an inequality, not this equation.
-- $x$ is $-6$ only :: $6$ is also a solution.
+- $x$ is $6$ :: $x = -6$ works too. ::: Kept only the positive side of zero.
+- $x$ is greater than $6$ :: This is an inequality, not this equation. ::: Read an equals sign as an inequality.
+- $x$ is $-6$ only :: $6$ is also a solution. ::: Kept only the negative side of zero.
+~plan Read the bars as a distance, then find every point at that distance.
 >> [[nl -8 8 2 | {-6} U {6}]] || Both −6 and 6 are 6 units from 0.
 >> $|x|$ is the distance from $0$ || Use the meaning of absolute value.
+~rule Distance on a number line | $c = 0$
+~check On the picture, each marked point is $6$ steps from $0$.
 @@mcq Key idea
 How many solutions does $|x - 3| = -2$ have?
 * None :: An absolute value is never negative.
-- One :: No value makes a distance negative.
-- Two :: There is no negative distance.
-- Infinitely many :: There are none.
+- One :: No value makes a distance negative. ::: A value that makes the inside zero gives $0$, not $-2$.
+- Two :: There is no negative distance. ::: Two solutions need a positive number on the right.
+- Infinitely many :: There are none. ::: No value at all gives a negative distance.
+~plan Look at the right side before solving: can a distance be negative?
 >> [[plot -2 8 -4 5 | grid | abs 1,3,0 | dash 0,-2]] || The graph of y = |x − 3| never goes below the x-axis, so it never reaches y = −2.
 >> $|x - 3| \ge 0$ for all $x$ || A distance cannot be negative.
+~rule Distance on a number line | $c = 3$
+~check The smallest value of $|x - 3|$ is $0$, at $x = 3$.
 @@mcq Common mistake
 A student solves $|x + 1| = 7$ and writes $x = 6$ only. What is missing?
 * The case $x + 1 = -7$, so $x = -8$ :: Both $7$ and $-7$ have absolute value $7$.
-- The case $x - 1 = 7$ :: The expression inside stays $x + 1$.
-- The solution $x = 7$ :: $|7 + 1| = 8$.
-- Nothing :: There are two solutions.
+- The case $x - 1 = 7$ :: The expression inside stays $x + 1$. ::: Changed the sign inside the bars, where only the right side splits.
+- The solution $x = 7$ :: $|7 + 1| = 8$. ::: Read the right side as the solution without solving.
+- Nothing :: There are two solutions. ::: Missed that $-7$ also has an absolute value of $7$.
+~plan The inside of the bars can equal $7$ or $-7$, so there are two equations.
 >> [[nl -10 8 2 | {-8} U {6}]] || Both numbers are 7 units from −1.
 >> $x + 1 = 7$ or $x + 1 = -7$ || Write both cases.
+~rule Absolute value equation | $A = x + 1$, $k = 7$
 >> $x = 6$ or $x = -8$ || Subtract $1$ in each case.
+~check The insides are $7$ and $-7$, which are both $7$ from zero.
 ?? abs(6+1)==abs(-8+1)==7
 @@frq Basic | Two cases
 Solve each equation.
 (a) [2] $|x - 5| = 9$
+~plan The bars already stand alone, so split into two cases.
 >> $x - 5 = 9$ or $x - 5 = -9$ || Write the two cases. || M1
+~rule Absolute value equation | $A = x - 5$, $k = 9$
 >> $x = 14$ or $x = -4$ || Add $5$ in each case. || A1
 >> [[nl -6 16 2 | {-4} U {14}]] || Both numbers are 9 units from 5.
+~check The midpoint of $-4$ and $14$ is $5$.
 = $x = 14$ or $x = -4$
 ?? abs(14-5)==abs(-4-5)==9
 (b) [2] $|2x| = 10$
+~plan Split first, then undo the doubling in each case.
 >> $2x = 10$ or $2x = -10$ || Write the two cases. || M1
+~rule Absolute value equation | $A = 2x$, $k = 10$
 >> $x = 5$ or $x = -5$ || Divide by $2$. || A1
 >> [[nl -6 6 1 | {-5} U {5}]]
+~check Both $|2 \times 5|$ and $|2 \times (-5)|$ are $10$.
 = $x = \pm5$
 ?? abs(2*5)==abs(2*(-5))==10
 @@frq On-level | Isolate first
 (a) [3] Solve $3|x + 4| - 5 = 16$.
+~plan Get the absolute value alone before splitting into cases.
 >> $3|x + 4| = 21$, so $|x + 4| = 7$ || Add $5$, then divide by $3$. || M1
 >> $x + 4 = 7$ or $x + 4 = -7$ || Write the two cases. || M1
+~rule Absolute value equation | $A = x + 4$, $k = 7$
 >> $x = 3$ or $x = -11$ || Subtract $4$ in each case. || A1
 >> [[nl -14 6 2 | {-11} U {3}]] || Both numbers are 7 units from −4.
+~check At both answers the left side is $3 \times 7 - 5 = 16$.
 = $x = 3$ or $x = -11$
 ?? 3*abs(3+4)-5==16 and 3*abs(-11+4)-5==16
 (b) [2] Solve $|x - 2| + 8 = 3$.
+~plan Isolate the bars and look at the sign of what is left.
 >> $|x - 2| = -5$ || Subtract $8$. || M1
 >> No solution || An absolute value cannot be negative. || R1
+~skip rule: the right side is negative, so no cases exist
+~check The left side of the first equation is never below $8$, so it cannot be $3$.
 = No solution
 ?? abs(0-2)+8!=3
 @@frq Advanced | Absolute value on both sides
 (a) [4] Solve $|2x - 1| = |x + 4|$.
->> $2x - 1 = x + 4$ or $2x - 1 = -(x + 4)$ || Two expressions with equal size are equal or opposite. || M1
+~plan Two sizes are equal when the insides are equal or opposite.
+>> $2x - 1 = x + 4$ or $2x - 1 = -(x + 4)$ || Write both possibilities. || M1
+~why Numbers with the same distance from zero are either the same number or opposites.
 >> $x = 5$ || Solve the first case. || A1
 >> $2x - 1 = -x - 4$ || Remove the bracket in the second case. || M1
+~rule Distributive property | the minus sign multiplies $x$ and $4$
 >> $x = -1$ || Add $x$ and $1$, then divide by $3$. || A1
 >> [[plot -6 8 -1 11 | grid | fn abs(2x-1) | fd abs(x+4) | pt 5,9 se (5, 9) | pt -1,3 w (−1, 3)]] || The two graphs cross at x = −1 and x = 5.
+~check At $x = -1$ both sides are $3$, and at $x = 5$ both are $9$.
 = $x = 5$ or $x = -1$
 ?? abs(2*5-1)==abs(5+4) and abs(2*(-1)-1)==abs(-1+4)
 (b) [2] Write an absolute value equation whose solutions are $x = 2$ and $x = 10$.
+~plan Work backwards: find the middle of the two solutions and how far each one is from it.
 >> Midpoint $6$, distance $4$ || The solutions are equally far from the middle. || M1
+~rule Midpoint on a number line | $p = 2$, $q = 10$
 >> $|x - 6| = 4$ || Write the distance from $6$. || A1
+~rule Distance on a number line | $c = 6$
 >> [[nl 0 12 1 | {2} U {10}]] || The middle is 6, and each solution is 4 units from it.
+~check Both $|2 - 6|$ and $|10 - 6|$ are $4$.
 = $|x - 6| = 4$
 ?? abs(2-6)==abs(10-6)==4

@@ -322,20 +322,26 @@ window.UNITS.f1={
       {
        "t": "$x = 3$",
        "fb": "Divide $\\tfrac34$ by $\\tfrac34$.",
-       "ok": false
+       "ok": false,
+       "y": "Cleared the denominator but never divided by the $3$."
       },
       {
        "t": "$x = -\\dfrac13$",
        "fb": "Add $\\tfrac12$ to both sides first.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted a half where it should have been added."
       },
       {
        "t": "$x = \\dfrac{9}{16}$",
        "fb": "Divide by $\\tfrac34$, do not multiply.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $\\tfrac34$ at the last step where a division is needed."
       }
      ],
      "sol": [
+      {
+       "p": "Undo the subtraction first, then undo the multiplication by the fraction."
+      },
       {
        "w": "$\\dfrac34 x = \\dfrac34$",
        "r": "Add $\\tfrac12$ to both sides."
@@ -343,6 +349,9 @@ window.UNITS.f1={
       {
        "w": "$x = 1$",
        "r": "Divide both sides by $\\tfrac34$."
+      },
+      {
+       "k": "Three quarters of $1$, less a half, leaves one quarter."
       }
      ],
      "marks": 1
@@ -360,12 +369,23 @@ window.UNITS.f1={
        "text": "Solve $\\dfrac{2}{3}x - \\dfrac{5}{6} = \\dfrac{1}{2}$.",
        "sol": [
         {
+         "p": "Three denominators share a multiple of $6$, so the fractions can be cleared at once or handled as they are."
+        },
+        {
          "h": "Method 1: Clear the fractions"
         },
         {
          "w": "$4x - 5 = 3$",
          "r": "Multiply every term by $6$, the least common denominator.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$6$ multiplies all three terms"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$4x = 8$",
@@ -382,8 +402,16 @@ window.UNITS.f1={
         },
         {
          "w": "$\\dfrac23 x = \\dfrac12 + \\dfrac56 = \\dfrac43$",
-         "r": "Add $\\tfrac56$ to both sides.",
-         "m": "M1"
+         "r": "Add $\\tfrac56$ to both sides, using sixths.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "$\\dfrac36 + \\dfrac56 = \\dfrac86$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
         },
         {
          "w": "$x = \\dfrac43 \\times \\dfrac32$",
@@ -394,6 +422,9 @@ window.UNITS.f1={
          "w": "$x = 2$",
          "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "k": "Two thirds of $2$ is $\\tfrac86$, and $\\tfrac86 - \\tfrac56 = \\tfrac12$."
         }
        ],
        "ans": "$x = 2$"
@@ -403,6 +434,9 @@ window.UNITS.f1={
        "marks": 3,
        "text": "Solve $0.4y + 1.25 = -0.35$.",
        "sol": [
+        {
+         "p": "The same two moves work for decimals: clear the added number, then divide by the coefficient."
+        },
         {
          "w": "$0.4y = -1.6$",
          "r": "Subtract $1.25$ from both sides.",
@@ -417,6 +451,9 @@ window.UNITS.f1={
          "w": "$y = -4$",
          "r": "Work out the quotient.",
          "m": "A1"
+        },
+        {
+         "k": "Four tenths of $-4$ is $-1.6$, and adding $1.25$ gives $-0.35$."
         }
        ],
        "ans": "$y = -4$"
@@ -788,27 +825,44 @@ window.UNITS.f1={
       {
        "t": "The signs inside the bracket change",
        "fb": "No sign change is needed.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplying by a positive number leaves every sign as it was."
       },
       {
        "t": "The denominator should be $7$",
        "fb": "The least common denominator of $2$ and $5$ is $10$.",
-       "ok": false
+       "ok": false,
+       "y": "The common denominator of $2$ and $5$ is their product."
       },
       {
        "t": "Nothing is wrong",
        "fb": "Every term, including $3$, is multiplied by $10$.",
-       "ok": false
+       "ok": false,
+       "y": "Left the $3$ on the right out of the multiplication."
       }
      ],
      "sol": [
       {
+       "p": "Clearing fractions means multiplying every term on both sides, so look for a term that was missed."
+      },
+      {
        "w": "$10 \\cdot 3 = 30$",
-       "r": "Multiply every term by $10$."
+       "r": "Multiply every term by $10$, including the right side.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$10$ multiplies each term of the equation"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$5x + 15 - 2x = 30$, so $x = 5$",
        "r": "Expand, collect and solve."
+      },
+      {
+       "k": "At $x = 5$ the left side is $4 - 1 = 3$."
       }
      ],
      "marks": 1
@@ -826,6 +880,9 @@ window.UNITS.f1={
        "text": "Solve $\\dfrac{3(x - 2)}{4} + \\dfrac{x}{2} = 6$.",
        "sol": [
         {
+         "p": "Clear both denominators with $4$, then expand and collect."
+        },
+        {
          "w": "$3(x - 2) + 2x = 24$",
          "r": "Multiply every term by $4$.",
          "m": "M1"
@@ -833,7 +890,15 @@ window.UNITS.f1={
         {
          "w": "$3x - 6 + 2x = 24$",
          "r": "Multiply out the bracket.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$3$ multiplies $x$ and $-2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5x = 30$",
@@ -844,6 +909,9 @@ window.UNITS.f1={
          "w": "$x = 6$",
          "r": "Divide by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 6$ the two terms are $3$ and $3$."
         }
        ],
        "ans": "$x = 6$"
@@ -854,14 +922,20 @@ window.UNITS.f1={
        "text": "Without solving again, explain why $x = 6$ makes $\\dfrac{3(x - 2)}{4} = 3$.",
        "sol": [
         {
+         "p": "The answer from (a) is known, so substitute it and look at each term."
+        },
+        {
          "w": "$\\dfrac{3(6 - 2)}{4} = 3$",
          "r": "Substitute $x = 6$.",
          "m": "M1"
         },
         {
          "w": "Then $\\tfrac{x}{2} = 3$, and $3 + 3 = 6$",
-         "r": "Check both terms.",
+         "r": "Check both terms: the whole equation holds with these values.",
          "m": "R1"
+        },
+        {
+         "k": "The second term is $6 - 3 = 3$, as the equation requires."
         }
        ],
        "ans": "Both terms equal $3$"
@@ -1184,7 +1258,8 @@ window.UNITS.f1={
       {
        "t": "$k = 3$",
        "fb": "The left side becomes $9x + 6$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the number outside the bracket as $k$."
       },
       {
        "t": "$k = 4$",
@@ -1194,22 +1269,38 @@ window.UNITS.f1={
       {
        "t": "$k = 12$",
        "fb": "Then the left side is $36x + 6$.",
-       "ok": false
+       "ok": false,
+       "y": "Matched $k$ with $12$ before the bracket multiplies it."
       },
       {
        "t": "$k = 6$",
        "fb": "The left side becomes $18x + 6$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the constant $6$ as the value of $k$."
       }
      ],
      "sol": [
       {
+       "p": "\"Every number is a solution\" means both sides are the same expression."
+      },
+      {
        "w": "$3kx + 6 = 12x + 6$",
-       "r": "Multiply out the bracket."
+       "r": "Multiply out the bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3$ multiplies $kx$ and $2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$3k = 12$, so $k = 4$",
-       "r": "Match the $x$ terms."
+       "r": "The constants already agree, so match the $x$ terms."
+      },
+      {
+       "k": "With $k = 4$, both sides are $18$ at $x = 1$."
       }
      ],
      "marks": 1
@@ -1227,14 +1318,28 @@ window.UNITS.f1={
        "text": "Solve it for $x$ in terms of $a$.",
        "sol": [
         {
+         "p": "Treat $a$ as a fixed number and collect every $x$ on one side."
+        },
+        {
          "w": "$2x + 2a = 5x - 9$, so $3x = 2a + 9$",
          "r": "Expand, then collect $x$ on one side.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$2$ multiplies $x$ and $a$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x = \\dfrac{2a + 9}{3}$",
          "r": "Divide by $3$.",
          "m": "A1"
+        },
+        {
+         "k": "With $a = 0$ the equation is $2x = 5x - 9$, which gives $x = 3$."
         }
        ],
        "ans": "$x = \\dfrac{2a + 9}{3}$"
@@ -1245,6 +1350,9 @@ window.UNITS.f1={
        "text": "For what value of $a$ is $x = 7$?",
        "sol": [
         {
+         "p": "Part (a) links $x$ to $a$. Set it equal to $7$ and solve for $a$."
+        },
+        {
          "w": "$\\dfrac{2a + 9}{3} = 7$",
          "r": "Set $x = 7$.",
          "m": "M1"
@@ -1253,6 +1361,9 @@ window.UNITS.f1={
          "w": "$a = 6$",
          "r": "Multiply by $3$, subtract $9$, divide by $2$.",
          "m": "A1"
+        },
+        {
+         "k": "In the first equation both sides are $26$ when $x = 7$ and $a = 6$."
         }
        ],
        "ans": "$a = 6$"
@@ -1556,12 +1667,14 @@ window.UNITS.f1={
       {
        "t": "$y = m(x + b)$",
        "fb": "$b$ is added after multiplying.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $b$ by $m$ as well."
       },
       {
        "t": "$y = mx - b$",
        "fb": "$b$ must be added to undo the subtraction.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted $b$ where it should be added."
       },
       {
        "t": "$y = mx + b$",
@@ -1571,17 +1684,32 @@ window.UNITS.f1={
       {
        "t": "$y = \\dfrac{x}{m} + b$",
        "fb": "Multiply both sides by $m$, do not divide.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by $m$ where the step needs a multiplication."
       }
      ],
      "sol": [
+      {
+       "p": "Undo what is done to $y$ in reverse order: first the division, then the subtraction."
+      },
       {
        "w": "$y - b = mx$",
        "r": "Multiply both sides by $m$."
       },
       {
        "w": "$y = mx + b$",
-       "r": "Add $b$."
+       "r": "Add $b$ to both sides.",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "the form the result takes"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "With $m = 2$, $b = 1$ and $x = 3$, both forms give $y = 7$."
       }
      ],
      "marks": 1
@@ -1599,9 +1727,20 @@ window.UNITS.f1={
        "text": "Solve $A = P + Prt$ for $P$.",
        "sol": [
         {
+         "p": "$P$ appears twice. Gather it into one place before dividing."
+        },
+        {
          "w": "$A = P(1 + rt)$",
          "r": "Take $P$ out of both terms.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "read backwards, with $P$ as the common factor"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$P = \\dfrac{A}{1 + rt}$",
@@ -1611,7 +1750,18 @@ window.UNITS.f1={
         {
          "w": "Valid when $1 + rt \\ne 0$",
          "r": "The divisor cannot be zero.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           "the denominator here is $1 + rt$"
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+        },
+        {
+         "k": "With $P = 100$, $r = 0.1$ and $t = 2$, $A = 120$ and $\\tfrac{120}{1.2} = 100$."
         }
        ],
        "ans": "$P = \\dfrac{A}{1 + rt}$"
@@ -1622,6 +1772,9 @@ window.UNITS.f1={
        "text": "Find $P$ when $A = 1150$, $r = 0.05$ and $t = 3$.",
        "sol": [
         {
+         "p": "The formula from (a) already has $P$ alone, so substitute."
+        },
+        {
          "w": "$P = \\dfrac{1150}{1 + 0.15}$",
          "r": "Substitute the values.",
          "m": "M1"
@@ -1630,6 +1783,9 @@ window.UNITS.f1={
          "w": "$P = 1000$",
          "r": "Work out the division.",
          "m": "A1"
+        },
+        {
+         "k": "Three years of $5\\%$ on $1000$ is $150$, giving $1150$."
         }
        ],
        "ans": "$1000$"
@@ -1667,27 +1823,44 @@ window.UNITS.f1={
       {
        "t": "$x$ is $-6$ only",
        "fb": "$6$ is also a solution.",
-       "ok": false
+       "ok": false,
+       "y": "Kept only the negative side of zero."
       },
       {
        "t": "$x$ is greater than $6$",
        "fb": "This is an inequality, not this equation.",
-       "ok": false
+       "ok": false,
+       "y": "Read an equals sign as an inequality."
       },
       {
        "t": "$x$ is $6$",
        "fb": "$x = -6$ works too.",
-       "ok": false
+       "ok": false,
+       "y": "Kept only the positive side of zero."
       }
      ],
      "sol": [
+      {
+       "p": "Read the bars as a distance, then find every point at that distance."
+      },
       {
        "f": "[[nl -8 8 2 | {-6} U {6}]]",
        "c": "Both −6 and 6 are 6 units from 0."
       },
       {
        "w": "$|x|$ is the distance from $0$",
-       "r": "Use the meaning of absolute value."
+       "r": "Use the meaning of absolute value.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 0$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "On the picture, each marked point is $6$ steps from $0$."
       }
      ],
      "marks": 1
@@ -1701,17 +1874,20 @@ window.UNITS.f1={
       {
        "t": "One",
        "fb": "No value makes a distance negative.",
-       "ok": false
+       "ok": false,
+       "y": "A value that makes the inside zero gives $0$, not $-2$."
       },
       {
        "t": "Infinitely many",
        "fb": "There are none.",
-       "ok": false
+       "ok": false,
+       "y": "No value at all gives a negative distance."
       },
       {
        "t": "Two",
        "fb": "There is no negative distance.",
-       "ok": false
+       "ok": false,
+       "y": "Two solutions need a positive number on the right."
       },
       {
        "t": "None",
@@ -1721,12 +1897,26 @@ window.UNITS.f1={
      ],
      "sol": [
       {
+       "p": "Look at the right side before solving: can a distance be negative?"
+      },
+      {
        "f": "[[plot -2 8 -4 5 | grid | abs 1,3,0 | dash 0,-2]]",
        "c": "The graph of y = |x − 3| never goes below the x-axis, so it never reaches y = −2."
       },
       {
        "w": "$|x - 3| \\ge 0$ for all $x$",
-       "r": "A distance cannot be negative."
+       "r": "A distance cannot be negative.",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 3$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "The smallest value of $|x - 3|$ is $0$, at $x = 3$."
       }
      ],
      "marks": 1
@@ -1740,7 +1930,8 @@ window.UNITS.f1={
       {
        "t": "The solution $x = 7$",
        "fb": "$|7 + 1| = 8$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the right side as the solution without solving."
       },
       {
        "t": "The case $x + 1 = -7$, so $x = -8$",
@@ -1750,26 +1941,42 @@ window.UNITS.f1={
       {
        "t": "The case $x - 1 = 7$",
        "fb": "The expression inside stays $x + 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign inside the bars, where only the right side splits."
       },
       {
        "t": "Nothing",
        "fb": "There are two solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that $-7$ also has an absolute value of $7$."
       }
      ],
      "sol": [
+      {
+       "p": "The inside of the bars can equal $7$ or $-7$, so there are two equations."
+      },
       {
        "f": "[[nl -10 8 2 | {-8} U {6}]]",
        "c": "Both numbers are 7 units from −1."
       },
       {
        "w": "$x + 1 = 7$ or $x + 1 = -7$",
-       "r": "Write both cases."
+       "r": "Write both cases.",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x + 1$, $k = 7$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 6$ or $x = -8$",
        "r": "Subtract $1$ in each case."
+      },
+      {
+       "k": "The insides are $7$ and $-7$, which are both $7$ from zero."
       }
      ],
      "marks": 1
@@ -1787,9 +1994,20 @@ window.UNITS.f1={
        "text": "$|x - 5| = 9$",
        "sol": [
         {
+         "p": "The bars already stand alone, so split into two cases."
+        },
+        {
          "w": "$x - 5 = 9$ or $x - 5 = -9$",
          "r": "Write the two cases.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x - 5$, $k = 9$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$x = 14$ or $x = -4$",
@@ -1799,6 +2017,9 @@ window.UNITS.f1={
         {
          "f": "[[nl -6 16 2 | {-4} U {14}]]",
          "c": "Both numbers are 9 units from 5."
+        },
+        {
+         "k": "The midpoint of $-4$ and $14$ is $5$."
         }
        ],
        "ans": "$x = 14$ or $x = -4$"
@@ -1809,9 +2030,20 @@ window.UNITS.f1={
        "text": "$|2x| = 10$",
        "sol": [
         {
+         "p": "Split first, then undo the doubling in each case."
+        },
+        {
          "w": "$2x = 10$ or $2x = -10$",
          "r": "Write the two cases.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = 2x$, $k = 10$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$x = 5$ or $x = -5$",
@@ -1821,6 +2053,9 @@ window.UNITS.f1={
         {
          "f": "[[nl -6 6 1 | {-5} U {5}]]",
          "c": ""
+        },
+        {
+         "k": "Both $|2 \\times 5|$ and $|2 \\times (-5)|$ are $10$."
         }
        ],
        "ans": "$x = \\pm5$"
@@ -1841,6 +2076,9 @@ window.UNITS.f1={
        "text": "Solve $3|x + 4| - 5 = 16$.",
        "sol": [
         {
+         "p": "Get the absolute value alone before splitting into cases."
+        },
+        {
          "w": "$3|x + 4| = 21$, so $|x + 4| = 7$",
          "r": "Add $5$, then divide by $3$.",
          "m": "M1"
@@ -1848,7 +2086,15 @@ window.UNITS.f1={
         {
          "w": "$x + 4 = 7$ or $x + 4 = -7$",
          "r": "Write the two cases.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Absolute value equation",
+           "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+           "$A = x + 4$, $k = 7$"
+          ]
+         ],
+         "y": "Two numbers are $k$ units from zero, one on each side."
         },
         {
          "w": "$x = 3$ or $x = -11$",
@@ -1858,6 +2104,9 @@ window.UNITS.f1={
         {
          "f": "[[nl -14 6 2 | {-11} U {3}]]",
          "c": "Both numbers are 7 units from −4."
+        },
+        {
+         "k": "At both answers the left side is $3 \\times 7 - 5 = 16$."
         }
        ],
        "ans": "$x = 3$ or $x = -11$"
@@ -1868,6 +2117,9 @@ window.UNITS.f1={
        "text": "Solve $|x - 2| + 8 = 3$.",
        "sol": [
         {
+         "p": "Isolate the bars and look at the sign of what is left."
+        },
+        {
          "w": "$|x - 2| = -5$",
          "r": "Subtract $8$.",
          "m": "M1"
@@ -1876,6 +2128,9 @@ window.UNITS.f1={
          "w": "No solution",
          "r": "An absolute value cannot be negative.",
          "m": "R1"
+        },
+        {
+         "k": "The left side of the first equation is never below $8$, so it cannot be $3$."
         }
        ],
        "ans": "No solution"
@@ -1896,9 +2151,13 @@ window.UNITS.f1={
        "text": "Solve $|2x - 1| = |x + 4|$.",
        "sol": [
         {
+         "p": "Two sizes are equal when the insides are equal or opposite."
+        },
+        {
          "w": "$2x - 1 = x + 4$ or $2x - 1 = -(x + 4)$",
-         "r": "Two expressions with equal size are equal or opposite.",
-         "m": "M1"
+         "r": "Write both possibilities.",
+         "m": "M1",
+         "y": "Numbers with the same distance from zero are either the same number or opposites."
         },
         {
          "w": "$x = 5$",
@@ -1908,7 +2167,15 @@ window.UNITS.f1={
         {
          "w": "$2x - 1 = -x - 4$",
          "r": "Remove the bracket in the second case.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "the minus sign multiplies $x$ and $4$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x = -1$",
@@ -1918,6 +2185,9 @@ window.UNITS.f1={
         {
          "f": "[[plot -6 8 -1 11 | grid | fn abs(2x-1) | fd abs(x+4) | pt 5,9 se (5, 9) | pt -1,3 w (−1, 3)]]",
          "c": "The two graphs cross at x = −1 and x = 5."
+        },
+        {
+         "k": "At $x = -1$ both sides are $3$, and at $x = 5$ both are $9$."
         }
        ],
        "ans": "$x = 5$ or $x = -1$"
@@ -1928,18 +2198,40 @@ window.UNITS.f1={
        "text": "Write an absolute value equation whose solutions are $x = 2$ and $x = 10$.",
        "sol": [
         {
+         "p": "Work backwards: find the middle of the two solutions and how far each one is from it."
+        },
+        {
          "w": "Midpoint $6$, distance $4$",
          "r": "The solutions are equally far from the middle.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Midpoint on a number line",
+           "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+           "$p = 2$, $q = 10$"
+          ]
+         ],
+         "y": "The point halfway between two numbers is their average."
         },
         {
          "w": "$|x - 6| = 4$",
          "r": "Write the distance from $6$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distance on a number line",
+           "$|x - c|$ is the distance from $x$ to $c$",
+           "$c = 6$"
+          ]
+         ],
+         "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
         },
         {
          "f": "[[nl 0 12 1 | {2} U {10}]]",
          "c": "The middle is 6, and each solution is 4 units from it."
+        },
+        {
+         "k": "Both $|2 - 6|$ and $|10 - 6|$ are $4$."
         }
        ],
        "ans": "$|x - 6| = 4$"
@@ -2186,7 +2478,8 @@ window.UNITS.f1={
     {
      "t": "$|x - 4| = 3$",
      "fb": "Its solutions are $1$ and $7$.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the center and the distance."
     },
     {
      "t": "$|x - 3| = 4$",
@@ -2196,22 +2489,46 @@ window.UNITS.f1={
     {
      "t": "$|x| = 7$",
      "fb": "Its solutions are $-7$ and $7$.",
-     "ok": false
+     "ok": false,
+     "y": "Used the larger point as the distance from $0$."
     },
     {
      "t": "$|x + 3| = 4$",
      "fb": "Its solutions are $1$ and $-7$.",
-     "ok": false
+     "ok": false,
+     "y": "Got the sign of the center wrong."
     }
    ],
    "sol": [
     {
-     "w": "Midpoint of $-1$ and $7$: $\\dfrac{-1 + 7}{2} = 3$",
-     "r": "The solutions are the same distance from a center."
+     "p": "An equation $|x - c| = k$ has a center and a distance. Read both from the picture."
     },
     {
-     "w": "Distance from the center: $7 - 3 = 4$, so $|x - 3| = 4$",
-     "r": "Write the distance from $3$ as an absolute value."
+     "w": "$\\dfrac{-1 + 7}{2} = 3$",
+     "r": "Find the center, halfway between the two marked points.",
+     "rules": [
+      [
+       "Midpoint on a number line",
+       "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+       "$p = -1$, $q = 7$"
+      ]
+     ],
+     "y": "The point halfway between two numbers is their average."
+    },
+    {
+     "w": "$|x - 3| = 4$",
+     "r": "Each point is $7 - 3 = 4$ from the center, so write that distance.",
+     "rules": [
+      [
+       "Distance on a number line",
+       "$|x - c|$ is the distance from $x$ to $c$",
+       "$c = 3$"
+      ]
+     ],
+     "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+    },
+    {
+     "k": "The left point also works: $|-1 - 3| = 4$."
     }
    ],
    "marks": 1,
@@ -2233,12 +2550,23 @@ window.UNITS.f1={
      "text": "Solve $\\dfrac34 x - \\dfrac52 = 2$.",
      "sol": [
       {
+       "p": "Clear the fractions, or move the constant first and then multiply by a reciprocal."
+      },
+      {
        "h": "Method 1: Clear the fractions"
       },
       {
        "w": "$3x - 10 = 8$",
        "r": "Multiply every term by $4$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$4$ multiplies all three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 6$",
@@ -2257,6 +2585,9 @@ window.UNITS.f1={
        "w": "$x = \\dfrac92 \\times \\dfrac43 = 6$",
        "r": "Multiply both sides by $\\dfrac43$.",
        "m": "A1"
+      },
+      {
+       "k": "Three quarters of $6$ is $4.5$, and $4.5 - 2.5 = 2$."
       }
      ],
      "ans": "$x = 6$"
@@ -2267,14 +2598,20 @@ window.UNITS.f1={
      "text": "A tank holds $90$ liters and is leaking $2.5$ liters each hour. After how many hours are $62.5$ liters left?",
      "sol": [
       {
+       "p": "The tank starts full and loses the same amount each hour."
+      },
+      {
        "w": "$90 - 2.5h = 62.5$",
-       "r": "Subtract the water lost in $h$ hours from $90$.",
+       "r": "Let $h$ be the hours, and subtract the water lost from $90$.",
        "m": "M1"
       },
       {
        "w": "$h = \\dfrac{27.5}{2.5} = 11$",
        "r": "Rearrange to $2.5h = 27.5$ and divide by $2.5$.",
        "m": "A1"
+      },
+      {
+       "k": "In $11$ hours it loses $27.5$ liters, and $90 - 27.5 = 62.5$."
       }
      ],
      "ans": "$11$ hours"
@@ -2299,6 +2636,9 @@ window.UNITS.f1={
      "text": "Solve $\\dfrac{2(x + 1)}{3} - \\dfrac{x}{4} = 4$.",
      "sol": [
       {
+       "p": "One common denominator, $12$, clears both fractions in a single step."
+      },
+      {
        "w": "$8(x + 1) - 3x = 48$",
        "r": "Multiply every term by $12$, the lowest common denominator.",
        "m": "M1"
@@ -2306,12 +2646,23 @@ window.UNITS.f1={
       {
        "w": "$8x + 8 - 3x = 48$, so $5x = 40$",
        "r": "Multiply out the bracket and collect like terms.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$8$ multiplies $x$ and $1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 8$",
        "r": "Divide both sides by $5$.",
        "m": "A1"
+      },
+      {
+       "k": "The two fractions are then $6$ and $2$, and their difference is $4$."
       }
      ],
      "ans": "$x = 8$"
@@ -2322,9 +2673,15 @@ window.UNITS.f1={
      "text": "Show that your answer is correct.",
      "sol": [
       {
+       "p": "Put the answer into the left side and see that it gives the right side."
+      },
+      {
        "w": "$\\dfrac{2(9)}{3} - \\dfrac84 = 6 - 2 = 4$",
        "r": "Substitute $x = 8$ into the left side.",
        "m": "R1"
+      },
+      {
+       "k": "The right side of the equation is also $4$."
       }
      ],
      "ans": "Both sides equal $4$"
@@ -2349,9 +2706,20 @@ window.UNITS.f1={
      "text": "Solve $\\dfrac12 (6x - 4) = \\dfrac23 x + 5$.",
      "sol": [
       {
+       "p": "Expand the left side, then clear the remaining fraction."
+      },
+      {
        "w": "$3x - 2 = \\dfrac23 x + 5$",
        "r": "Multiply out the bracket.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$\\dfrac12$ multiplies $6x$ and $-4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$9x - 6 = 2x + 15$",
@@ -2362,6 +2730,9 @@ window.UNITS.f1={
        "w": "$x = 3$",
        "r": "Subtract $2x$, add $6$, then divide by $7$.",
        "m": "A1"
+      },
+      {
+       "k": "Half of $14$ is $7$, matching the right side $2 + 5$."
       }
      ],
      "ans": "$x = 3$"
@@ -2372,9 +2743,23 @@ window.UNITS.f1={
      "text": "For which value of $a$ is $ax + 1 = \\dfrac13 (9x + 3)$ true for every $x$?",
      "sol": [
       {
+       "p": "\"True for every $x$\" means the two sides simplify to the same expression."
+      },
+      {
        "w": "$\\dfrac13 (9x + 3) = 3x + 1$, so $a = 3$",
-       "r": "The two sides must be the same expression.",
-       "m": "A1"
+       "r": "Expand the right side and match the $x$ terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$\\dfrac13$ multiplies $9x$ and $3$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "With $a = 3$, both sides are $7$ when $x = 2$."
       }
      ],
      "ans": "$a = 3$"
@@ -2399,6 +2784,9 @@ window.UNITS.f1={
      "text": "Solve $ax + 7 = bx - 2$ for $x$, where $a \\ne b$.",
      "sol": [
       {
+       "p": "$x$ is on both sides. Collect it, then take it out as a factor."
+      },
+      {
        "w": "$ax - bx = -2 - 7$",
        "r": "Collect the terms with $x$ on one side.",
        "m": "M1"
@@ -2406,15 +2794,34 @@ window.UNITS.f1={
       {
        "w": "$x(a - b) = -9$",
        "r": "Take $x$ out as a common factor.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "read backwards, with $x$ as the common factor"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = \\dfrac{-9}{a - b}$",
-       "r": "Divide both sides by $a - b$.",
-       "m": "A1"
+       "r": "Divide both sides by $a - b$, which is not zero since $a \\ne b$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "the denominator here is $a - b$"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
       },
       {
        "n": "$x = \\dfrac{9}{b - a}$ is the same answer."
+      },
+      {
+       "k": "With $a = 1$ and $b = 2$, both $x + 7$ and $2x - 2$ equal $16$ at $x = 9$."
       }
      ],
      "ans": "$x = \\dfrac{9}{b - a}$"
@@ -2425,9 +2832,15 @@ window.UNITS.f1={
      "text": "Find $x$ when $a = 2$ and $b = 5$.",
      "sol": [
       {
+       "p": "The formula from (a) does the work, so substitute the two values."
+      },
+      {
        "w": "$x = \\dfrac{9}{5 - 2} = 3$",
-       "r": "Substitute into the formula for $x$.",
+       "r": "Substitute into the expression for $x$.",
        "m": "A1"
+      },
+      {
+       "k": "With $x = 3$ the original equation reads $13 = 13$."
       }
      ],
      "ans": "$x = 3$"
@@ -2452,6 +2865,9 @@ window.UNITS.f1={
      "text": "Solve $2|x - 1| + 3 = 15$.",
      "sol": [
       {
+       "p": "Isolate the absolute value, then split it."
+      },
+      {
        "w": "$|x - 1| = 6$",
        "r": "Subtract $3$, then divide by $2$.",
        "m": "M1"
@@ -2459,7 +2875,18 @@ window.UNITS.f1={
       {
        "w": "$x = 7$ or $x = -5$",
        "r": "Solve $x - 1 = 6$ and $x - 1 = -6$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x - 1$, $k = 6$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
+      },
+      {
+       "k": "Both answers are $6$ units from $1$, and $2 \\times 6 + 3 = 15$."
       }
      ],
      "ans": "$x = 7$ or $x = -5$"
@@ -2470,14 +2897,28 @@ window.UNITS.f1={
      "text": "A metal rod should be $40$ mm long. It can differ by up to $0.3$ mm. Write an absolute value equation for the two limits and solve it.",
      "sol": [
       {
+       "p": "The limits are the lengths exactly $0.3$ mm away from $40$ mm."
+      },
+      {
        "w": "$|x - 40| = 0.3$",
-       "r": "The distance from $40$ is $0.3$ at the limits.",
-       "m": "M1"
+       "r": "Let $x$ be the length in mm, and write its distance from $40$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 40$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
       },
       {
        "w": "$39.7$ mm and $40.3$ mm",
        "r": "Solve $x - 40 = \\pm 0.3$.",
        "m": "A1"
+      },
+      {
+       "k": "The middle of the two limits is $40$ mm."
       }
      ],
      "ans": "$39.7$ mm and $40.3$ mm"
@@ -2502,9 +2943,20 @@ window.UNITS.f1={
      "text": "Solve the formula for $a$.",
      "sol": [
       {
+       "p": "Peel away what is done to $a$: first the division, then the factor $h$, then the added $b$."
+      },
+      {
        "w": "$2A = h(a + b)$",
        "r": "Multiply both sides by $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a trapezoid",
+         "$A = \\dfrac{h(a + b)}{2}$",
+         "the formula being rearranged"
+        ]
+       ],
+       "y": "Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$."
       },
       {
        "w": "$\\dfrac{2A}{h} = a + b$",
@@ -2515,6 +2967,9 @@ window.UNITS.f1={
        "w": "$a = \\dfrac{2A}{h} - b$",
        "r": "Subtract $b$ from both sides.",
        "m": "A1"
+      },
+      {
+       "k": "With $h = 2$, $a = 3$, $b = 5$ the area is $8$, and $\\tfrac{16}{2} - 5 = 3$."
       }
      ],
      "ans": "$a = \\dfrac{2A}{h} - b$"
@@ -2525,9 +2980,20 @@ window.UNITS.f1={
      "text": "A trapezoid has parallel sides $x$ cm and $(2x + 1)$ cm, height $6$ cm and area $39$ cm². Find $x$.\n\n[[geo auto 240 150 | poly 0,0 9,0 6,6 2,6 | dash 2,6 2,0 | rt 2,0 9,0 2,6 | side 2,6 6,6 x | side 9,0 0,0 2x + 1 | side 2,6 2,0 6 cm]]",
      "sol": [
       {
+       "p": "Read the height and the two parallel sides from the figure, and put them into the area formula."
+      },
+      {
        "w": "$39 = \\dfrac{6(x + 2x + 1)}{2}$",
        "r": "Substitute into the area formula.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a trapezoid",
+         "$A = \\dfrac{h(a + b)}{2}$",
+         "$h = 6$, and the parallel sides are $x$ and $2x + 1$"
+        ]
+       ],
+       "y": "Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$."
       },
       {
        "w": "$39 = 9x + 3$",
@@ -2538,6 +3004,9 @@ window.UNITS.f1={
        "w": "$x = 4$",
        "r": "Subtract $3$, then divide by $9$.",
        "m": "A1"
+      },
+      {
+       "k": "Sides $4$ and $9$ with height $6$ give an area of $39$ cm²."
       }
      ],
      "ans": "$x = 4$"
@@ -2563,6 +3032,9 @@ window.UNITS.f1={
      "text": "Solve $|x - 2| = |x - 10|$.",
      "sol": [
       {
+       "p": "The equation says that $X$ is equally far from $P$ and from $Q$. Solve by cases or by distance."
+      },
+      {
        "h": "Method 1: Two cases"
       },
       {
@@ -2586,7 +3058,15 @@ window.UNITS.f1={
       {
        "w": "$X$ is the same distance from $2$ and from $10$",
        "r": "$|x - 2|$ is the distance from $X$ to $P$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 2$ for $P$, and $c = 10$ for $Q$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
       },
       {
        "w": "So $X$ is halfway between them",
@@ -2596,7 +3076,18 @@ window.UNITS.f1={
       {
        "w": "$x = \\dfrac{2 + 10}{2} = 6$",
        "r": "Find the midpoint.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 2$, $q = 10$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "k": "From $6$, both points are $4$ units away."
       }
      ],
      "ans": "$x = 6$"
@@ -2607,19 +3098,34 @@ window.UNITS.f1={
      "text": "Solve $|x - 2| = 3|x - 10|$.",
      "sol": [
       {
+       "p": "Now $X$ is three times as far from $P$ as from $Q$. Two cases cover both sides of $Q$."
+      },
+      {
        "w": "$x - 2 = 3(x - 10)$ or $x - 2 = -3(x - 10)$",
        "r": "Write the two cases.",
-       "m": "M1"
+       "m": "M1",
+       "y": "Two expressions with the same size are equal or opposite."
       },
       {
        "w": "$x = 14$",
        "r": "The first gives $28 = 2x$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3$ multiplies $x$ and $-10$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 8$",
        "r": "The second gives $4x = 32$.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 8$ the distances are $6$ and $2$, and at $x = 14$ they are $12$ and $4$."
       }
      ],
      "ans": "$x = 14$ or $x = 8$"
@@ -2863,12 +3369,14 @@ window.UNITS.f1={
     {
      "t": "infinitely many",
      "fb": "No value of $x$ works.",
-     "ok": false
+     "ok": false,
+     "y": "Read an impossible equation as one that is always true."
     },
     {
      "t": "two",
      "fb": "There are two only when the absolute value equals a positive number.",
-     "ok": false
+     "ok": false,
+     "y": "Split into two cases without noticing the right side is negative."
     },
     {
      "t": "none",
@@ -2878,10 +3386,14 @@ window.UNITS.f1={
     {
      "t": "one",
      "fb": "A negative value is not possible at all.",
-     "ok": false
+     "ok": false,
+     "y": "Kept a negative value and solved only one case."
     }
    ],
    "sol": [
+    {
+     "p": "Get the absolute value alone, then look at the sign of the other side."
+    },
     {
      "w": "$|3x + 2| = 1 - 5 = -4$",
      "r": "Subtract $5$ from both sides."
@@ -2889,6 +3401,9 @@ window.UNITS.f1={
     {
      "w": "No solution",
      "r": "An absolute value is a distance, so it cannot be negative."
+    },
+    {
+     "k": "The left side of the first equation is always at least $5$, never $1$."
     }
    ],
    "marks": 1,
@@ -2910,6 +3425,9 @@ window.UNITS.f1={
      "text": "Solve $2.5 - \\dfrac23 t = -\\dfrac32$.",
      "sol": [
       {
+       "p": "Move the decimal across first, then deal with the negative fraction."
+      },
+      {
        "w": "$-\\dfrac23 t = -4$",
        "r": "Subtract $2.5$ from both sides.",
        "m": "M1"
@@ -2918,6 +3436,9 @@ window.UNITS.f1={
        "w": "$t = 6$",
        "r": "Multiply both sides by $-\\dfrac32$.",
        "m": "A1"
+      },
+      {
+       "k": "Since $t = 6$ takes $4$ away from $2.5$, the result is $-1.5$."
       }
      ],
      "ans": "$t = 6$"
@@ -2928,14 +3449,20 @@ window.UNITS.f1={
      "text": "Two thirds of a number, less $5$, is $9$. Find the number.",
      "sol": [
       {
+       "p": "\"Two thirds of\" means multiply and \"less $5$\" means subtract."
+      },
+      {
        "w": "$\\dfrac23 n - 5 = 9$",
-       "r": "Write the sentence as an equation.",
+       "r": "Let $n$ be the number, and write the sentence as an equation.",
        "m": "M1"
       },
       {
        "w": "$n = 14 \\times \\dfrac32 = 21$",
        "r": "Add $5$, then multiply by $\\dfrac32$.",
        "m": "A1"
+      },
+      {
+       "k": "Two thirds of $21$ is $14$, and $14 - 5 = 9$."
       }
      ],
      "ans": "$21$"
@@ -2960,6 +3487,9 @@ window.UNITS.f1={
      "text": "Find $x$.",
      "sol": [
       {
+       "p": "The perimeter is the sum of the three sides, which gives one equation."
+      },
+      {
        "w": "$x + \\dfrac{x + 3}{2} + \\dfrac{2x}{3} = 21$",
        "r": "Add the sides and set the sum equal to the perimeter.",
        "m": "M1"
@@ -2967,12 +3497,23 @@ window.UNITS.f1={
       {
        "w": "$6x + 3(x + 3) + 4x = 126$",
        "r": "Multiply every term by $6$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$6$ multiplies each of the four terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 9$",
        "r": "Collect to $13x + 9 = 126$, then solve.",
        "m": "A1"
+      },
+      {
+       "k": "The sides are $9$, $6$ and $6$ cm, which add to $21$ cm."
       }
      ],
      "ans": "$x = 9$"
@@ -2983,9 +3524,15 @@ window.UNITS.f1={
      "text": "What kind of triangle is it?",
      "sol": [
       {
+       "p": "Work out all three sides from (a) and compare them."
+      },
+      {
        "w": "Sides $9$, $6$ and $6$, so it is isosceles",
        "r": "Two sides are equal.",
        "m": "A1"
+      },
+      {
+       "k": "The longest side $9$ is less than $6 + 6$, so the triangle exists."
       }
      ],
      "ans": "Isosceles"
@@ -3010,9 +3557,20 @@ window.UNITS.f1={
      "text": "Solve $0.6(x - 5) = 0.25x + 0.5$.",
      "sol": [
       {
+       "p": "Expand the bracket, then collect the decimal terms on opposite sides."
+      },
+      {
        "w": "$0.6x - 3 = 0.25x + 0.5$",
        "r": "Multiply out the bracket.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$0.6$ multiplies $x$ and $-5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$0.35x = 3.5$",
@@ -3023,6 +3581,9 @@ window.UNITS.f1={
        "w": "$x = 10$",
        "r": "Divide both sides by $0.35$.",
        "m": "A1"
+      },
+      {
+       "k": "The left side is $0.6 \\times 5$, the same as $2.5 + 0.5$."
       }
      ],
      "ans": "$x = 10$"
@@ -3033,9 +3594,23 @@ window.UNITS.f1={
      "text": "For which value of $c$ is $4(x + c) = 4x + 10$ true for every $x$?",
      "sol": [
       {
+       "p": "Both sides already have $4x$, so only the constants need to agree."
+      },
+      {
        "w": "$4x + 4c = 4x + 10$, so $c = 2.5$",
-       "r": "The constants must match.",
-       "m": "A1"
+       "r": "Expand, then match the constants.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$4$ multiplies $x$ and $c$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "With $c = 2.5$, both sides are $14$ when $x = 1$."
       }
      ],
      "ans": "$c = 2.5$"
@@ -3060,14 +3635,28 @@ window.UNITS.f1={
      "text": "Solve the formula for $h$.",
      "sol": [
       {
+       "p": "Only one term contains $h$. Move the other term away, then divide by everything beside $h$."
+      },
+      {
        "w": "$S - 2\\pi r^2 = 2\\pi r h$",
        "r": "Subtract $2\\pi r^2$ from both sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder surface area",
+         "$S = 2\\pi r^2 + 2\\pi r h$",
+         "the formula being rearranged"
+        ]
+       ],
+       "y": "Two circles make the ends, and the curved side unrolls to a rectangle $2\\pi r$ wide."
       },
       {
        "w": "$h = \\dfrac{S - 2\\pi r^2}{2\\pi r}$",
        "r": "Divide both sides by $2\\pi r$.",
        "m": "A1"
+      },
+      {
+       "k": "Putting it back gives $2\\pi r h = S - 2\\pi r^2$."
       }
      ],
      "ans": "$h = \\dfrac{S - 2\\pi r^2}{2\\pi r}$"
@@ -3078,6 +3667,9 @@ window.UNITS.f1={
      "text": "A cylinder has $S = 96\\pi$ and $r = 4$. Find $h$.",
      "sol": [
       {
+       "p": "Substitute into the formula from (a), keeping $\\pi$ until it cancels."
+      },
+      {
        "w": "$h = \\dfrac{96\\pi - 32\\pi}{8\\pi}$",
        "r": "Substitute $S = 96\\pi$ and $r = 4$.",
        "m": "M1"
@@ -3086,6 +3678,9 @@ window.UNITS.f1={
        "w": "$h = 8$",
        "r": "Simplify the fraction $\\dfrac{64\\pi}{8\\pi}$.",
        "m": "A1"
+      },
+      {
+       "k": "The ends give $32\\pi$ and the side $2\\pi \\times 4 \\times 8 = 64\\pi$."
       }
      ],
      "ans": "$h = 8$"
@@ -3110,14 +3705,36 @@ window.UNITS.f1={
      "text": "Write an absolute value equation whose solutions are $1$ and $6$.",
      "sol": [
       {
-       "w": "Center $\\dfrac{1 + 6}{2} = 3.5$ and distance $2.5$",
-       "r": "Find the midpoint and the distance to each end.",
-       "m": "M1"
+       "p": "The two values are equally far from a center, so find the center and the distance."
+      },
+      {
+       "w": "$\\dfrac{1 + 6}{2} = 3.5$",
+       "r": "Find the center. Each limit is $2.5$ from it.",
+       "m": "M1",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 1$, $q = 6$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
       },
       {
        "w": "$|t - 3.5| = 2.5$",
-       "r": "Write the distance from the center as an absolute value.",
-       "m": "A1"
+       "r": "Let $t$ be the temperature, and write its distance from the center.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 3.5$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "Both $1$ and $6$ are $2.5$ from $3.5$."
       }
      ],
      "ans": "$|t - 3.5| = 2.5$"
@@ -3128,14 +3745,28 @@ window.UNITS.f1={
      "text": "Solve $|2x - 5| = x + 1$.",
      "sol": [
       {
+       "p": "The inside equals $x + 1$ or its opposite. Then test that $x + 1$ is not negative."
+      },
+      {
        "w": "$2x - 5 = x + 1$ or $2x - 5 = -(x + 1)$",
-       "r": "The inside equals $x + 1$ or its opposite.",
-       "m": "M1"
+       "r": "Write the two cases.",
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = 2x - 5$, $k = x + 1$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$x = 6$ or $x = \\dfrac43$",
        "r": "Solve both equations. Both make $x + 1$ positive.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 6$ both sides are $7$."
       }
      ],
      "ans": "$x = 6$ or $x = \\dfrac43$"
@@ -3160,19 +3791,33 @@ window.UNITS.f1={
      "text": "Find the number.",
      "sol": [
       {
+       "p": "Write each phrase as an expression in the unknown number, then set them equal."
+      },
+      {
        "w": "$\\dfrac12 n + 4 = \\dfrac13 n + 7$",
-       "r": "Write the sentence as an equation.",
+       "r": "Let $n$ be the number, and write the sentence as an equation.",
        "m": "M1"
       },
       {
        "w": "$3n + 24 = 2n + 42$",
        "r": "Multiply every term by $6$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$6$ multiplies all four terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$n = 18$",
        "r": "Subtract $2n$ and $24$.",
        "m": "A1"
+      },
+      {
+       "k": "Half of $18$ plus $4$ and a third of $18$ plus $7$ are both $13$."
       }
      ],
      "ans": "$18$"
@@ -3183,14 +3828,28 @@ window.UNITS.f1={
      "text": "Another number $m$ satisfies $\\dfrac12 m + 4 = \\dfrac12 (m + 8)$. What can $m$ be? Explain.",
      "sol": [
       {
+       "p": "Expand the right side and compare it with the left."
+      },
+      {
        "w": "$\\dfrac12 m + 4 = \\dfrac12 m + 4$",
        "r": "Multiply out the bracket on the right side.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$\\dfrac12$ multiplies $m$ and $8$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "Any number",
        "r": "Both sides are the same expression.",
        "m": "R1"
+      },
+      {
+       "k": "At $m = 0$ and at $m = 10$ the two sides agree."
       }
      ],
      "ans": "Any number"
@@ -3201,9 +3860,15 @@ window.UNITS.f1={
      "text": "Is there a number with $\\dfrac12 n + 4 = \\dfrac12 n + 7$?",
      "sol": [
       {
+       "p": "The same term is on both sides. Remove it and read what is left."
+      },
+      {
        "w": "No, because it gives $4 = 7$",
        "r": "Subtract $\\dfrac12 n$ from both sides.",
        "m": "R1"
+      },
+      {
+       "k": "The right side is always $3$ more than the left."
       }
      ],
      "ans": "No"
@@ -3229,14 +3894,28 @@ window.UNITS.f1={
      "text": "Find the two limits in Celsius.",
      "sol": [
       {
+       "p": "The limits are where the distance from $20$ is $1.5$."
+      },
+      {
        "w": "$C - 20 = 1.5$ or $C - 20 = -1.5$",
        "r": "Write the two cases.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = C - 20$, $k = 1.5$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
       },
       {
        "w": "$C = 21.5$ or $C = 18.5$",
        "r": "Add $20$.",
        "m": "A1"
+      },
+      {
+       "k": "The middle of $18.5$ and $21.5$ is $20$."
       }
      ],
      "ans": "$18.5^\\circ$C and $21.5^\\circ$C"
@@ -3247,14 +3926,28 @@ window.UNITS.f1={
      "text": "Change both limits to Fahrenheit.",
      "sol": [
       {
+       "p": "Each Celsius limit converts on its own."
+      },
+      {
        "w": "$F = \\dfrac95 (18.5) + 32$ and $F = \\dfrac95 (21.5) + 32$",
        "r": "Substitute each limit into the formula.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Celsius to Fahrenheit",
+         "$F = \\dfrac95 C + 32$",
+         "$C = 18.5$, then $C = 21.5$"
+        ]
+       ],
+       "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
       },
       {
        "w": "$65.3^\\circ$F and $70.7^\\circ$F",
        "r": "Work out both values.",
        "m": "A1"
+      },
+      {
+       "k": "They differ by $5.4$, which is $\\tfrac95$ of the $3$ degrees in Celsius."
       }
      ],
      "ans": "$65.3^\\circ$F and $70.7^\\circ$F"
@@ -3265,14 +3958,36 @@ window.UNITS.f1={
      "text": "Write an absolute value equation in $F$ for the two limits.",
      "sol": [
       {
-       "w": "Center $68$ and distance $2.7$",
-       "r": "Find the midpoint of $65.3$ and $70.7$, and the distance to each end.",
-       "m": "M1"
+       "p": "Use the same pattern as before: center and distance, now in Fahrenheit."
+      },
+      {
+       "w": "$\\dfrac{65.3 + 70.7}{2} = 68$",
+       "r": "Find the center. Each limit is $2.7$ from it.",
+       "m": "M1",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 65.3$, $q = 70.7$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
       },
       {
        "w": "$|F - 68| = 2.7$",
        "r": "Write the distance from the center.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 68$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "Changing $20^\\circ$C gives $68^\\circ$F, and $\\tfrac95$ of $1.5$ is $2.7$."
       }
      ],
      "ans": "$|F - 68| = 2.7$"

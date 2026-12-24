@@ -187,3 +187,9 @@ Percent increase | $\dfrac{\text{new} - \text{old}}{\text{old}} \times 100$ | A 
 # Scientific notation
 Scientific notation | $a \times 10^n$, where $1 \le a < 10$ and $n$ is an integer | Each factor of $10$ moves the decimal point one place, so the power records how far it moved.
 Combining like powers of ten | $p \times 10^n + q \times 10^n = (p + q) \times 10^n$ | Both amounts count the same unit, $10^n$, so only the counts in front are added.
+
+# Absolute value
+Absolute value equation | $|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$ | Two numbers are $k$ units from zero, one on each side.
+Distance on a number line | $|x - c|$ is the distance from $x$ to $c$ | Subtracting gives the gap between the two points, and the bars drop its direction.
+Midpoint on a number line | $\text{midpoint} = \dfrac{p + q}{2}$ | The point halfway between two numbers is their average.
+Cylinder surface area | $S = 2\pi r^2 + 2\pi r h$ | Two circles make the ends, and the curved side unrolls to a rectangle $2\pi r$ wide.

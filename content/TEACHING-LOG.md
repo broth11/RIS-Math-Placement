@@ -36,6 +36,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 8 Regular Unit 8, volumes, skill pages and unit tests | 63 | All finished, every picture read. New names for the volume formulas and similar solids. Working is written as "Volume =" and "Scale factor =" so no unlabelled letter appears. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 9, data, skill pages and unit tests | 71 | All finished, every picture read. New names for association, outliers, predictions, two-way tables and displays. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 10, exponents, skill pages and unit tests | 31 | All finished, every picture read. New names for scientific notation and combining powers of ten. No question or answer changed. |
+| 2026-12-24 | Math 9 Accelerated Unit 1 on the site (folder m8a-unit1), solving equations | 53 | All finished, every picture read. New names for absolute value equations, distance and midpoint on a number line, and cylinder surface area. No question or answer changed. |
 
 ## Corrections to questions or answers
 

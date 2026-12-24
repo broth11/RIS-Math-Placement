@@ -8,84 +8,125 @@ The solutions of an equation are shown on the number line. The equation is
 [[nl -4 10 1 | [-1,-1] U [7,7] ]]
 
 * $|x - 3| = 4$ :: Both points are $4$ units from $3$.
-- $|x + 3| = 4$ :: Its solutions are $1$ and $-7$.
-- $|x - 4| = 3$ :: Its solutions are $1$ and $7$.
-- $|x| = 7$ :: Its solutions are $-7$ and $7$.
->> Midpoint of $-1$ and $7$: $\dfrac{-1 + 7}{2} = 3$ || The solutions are the same distance from a center.
->> Distance from the center: $7 - 3 = 4$, so $|x - 3| = 4$ || Write the distance from $3$ as an absolute value.
+- $|x + 3| = 4$ :: Its solutions are $1$ and $-7$. ::: Got the sign of the center wrong.
+- $|x - 4| = 3$ :: Its solutions are $1$ and $7$. ::: Swapped the center and the distance.
+- $|x| = 7$ :: Its solutions are $-7$ and $7$. ::: Used the larger point as the distance from $0$.
+~plan An equation $|x - c| = k$ has a center and a distance. Read both from the picture.
+>> $\dfrac{-1 + 7}{2} = 3$ || Find the center, halfway between the two marked points.
+~rule Midpoint on a number line | $p = -1$, $q = 7$
+>> $|x - 3| = 4$ || Each point is $7 - 3 = 4$ from the center, so write that distance.
+~rule Distance on a number line | $c = 3$
+~check The left point also works: $|-1 - 3| = 4$.
 ?? abs(-1-3)==4 and abs(7-3)==4
 @@frq 1 | On-level | A fraction coefficient
 (a) [2] Solve $\dfrac34 x - \dfrac52 = 2$.
+~plan Clear the fractions, or move the constant first and then multiply by a reciprocal.
 # Method 1: Clear the fractions
 >> $3x - 10 = 8$ || Multiply every term by $4$. || M1
+~rule Distributive property | $4$ multiplies all three terms
 >> $x = 6$ || Add $10$, then divide by $3$. || A1
 # Method 2: Work with fractions
 >> $\dfrac34 x = \dfrac92$ || Add $\dfrac52$ to both sides. || M1
 >> $x = \dfrac92 \times \dfrac43 = 6$ || Multiply both sides by $\dfrac43$. || A1
+~check Three quarters of $6$ is $4.5$, and $4.5 - 2.5 = 2$.
 = $x = 6$
 ?? R(3,4)*6-R(5,2)==2
 (b) [2] A tank holds $90$ liters and is leaking $2.5$ liters each hour. After how many hours are $62.5$ liters left?
->> $90 - 2.5h = 62.5$ || Subtract the water lost in $h$ hours from $90$. || M1
+~plan The tank starts full and loses the same amount each hour.
+>> $90 - 2.5h = 62.5$ || Let $h$ be the hours, and subtract the water lost from $90$. || M1
 >> $h = \dfrac{27.5}{2.5} = 11$ || Rearrange to $2.5h = 27.5$ and divide by $2.5$. || A1
+~skip rule: these steps undo operations
+~check In $11$ hours it loses $27.5$ liters, and $90 - 27.5 = 62.5$.
 = $11$ hours
 ?? 90-2.5*11==62.5
 @@frq 2 | On-level | Two fractions
 (a) [3] Solve $\dfrac{2(x + 1)}{3} - \dfrac{x}{4} = 4$.
+~plan One common denominator, $12$, clears both fractions in a single step.
 >> $8(x + 1) - 3x = 48$ || Multiply every term by $12$, the lowest common denominator. || M1
 >> $8x + 8 - 3x = 48$, so $5x = 40$ || Multiply out the bracket and collect like terms. || M1
+~rule Distributive property | $8$ multiplies $x$ and $1$
 >> $x = 8$ || Divide both sides by $5$. || A1
+~check The two fractions are then $6$ and $2$, and their difference is $4$.
 = $x = 8$
 ?? R(2*9,3)-R(8,4)==4
 (b) [1] Show that your answer is correct.
+~plan Put the answer into the left side and see that it gives the right side.
 >> $\dfrac{2(9)}{3} - \dfrac84 = 6 - 2 = 4$ || Substitute $x = 8$ into the left side. || R1
+~skip rule: this substitutes a known solution
+~check The right side of the equation is also $4$.
 = Both sides equal $4$
 @@frq 3 | On-level | Fractions on both sides
 (a) [3] Solve $\dfrac12 (6x - 4) = \dfrac23 x + 5$.
+~plan Expand the left side, then clear the remaining fraction.
 >> $3x - 2 = \dfrac23 x + 5$ || Multiply out the bracket. || M1
+~rule Distributive property | $\dfrac12$ multiplies $6x$ and $-4$
 >> $9x - 6 = 2x + 15$ || Multiply every term by $3$. || M1
 >> $x = 3$ || Subtract $2x$, add $6$, then divide by $7$. || A1
+~check Half of $14$ is $7$, matching the right side $2 + 5$.
 = $x = 3$
 ?? R(1,2)*(18-4)==R(2,3)*3+5
 (b) [1] For which value of $a$ is $ax + 1 = \dfrac13 (9x + 3)$ true for every $x$?
->> $\dfrac13 (9x + 3) = 3x + 1$, so $a = 3$ || The two sides must be the same expression. || A1
+~plan "True for every $x$" means the two sides simplify to the same expression.
+>> $\dfrac13 (9x + 3) = 3x + 1$, so $a = 3$ || Expand the right side and match the $x$ terms. || A1
+~rule Distributive property | $\dfrac13$ multiplies $9x$ and $3$
+~check With $a = 3$, both sides are $7$ when $x = 2$.
 = $a = 3$
 ?? expand(R(1,3)*(9*x+3))==3*x+1
 @@frq 4 | Advanced | A letter on both sides
 (a) [3] Solve $ax + 7 = bx - 2$ for $x$, where $a \ne b$.
+~plan $x$ is on both sides. Collect it, then take it out as a factor.
 >> $ax - bx = -2 - 7$ || Collect the terms with $x$ on one side. || M1
 >> $x(a - b) = -9$ || Take $x$ out as a common factor. || M1
->> $x = \dfrac{-9}{a - b}$ || Divide both sides by $a - b$. || A1
+~rule Distributive property | read backwards, with $x$ as the common factor
+>> $x = \dfrac{-9}{a - b}$ || Divide both sides by $a - b$, which is not zero since $a \ne b$. || A1
+~rule Excluded values | the denominator here is $a - b$
 !> $x = \dfrac{9}{b - a}$ is the same answer.
+~check With $a = 1$ and $b = 2$, both $x + 7$ and $2x - 2$ equal $16$ at $x = 9$.
 = $x = \dfrac{9}{b - a}$
 ?? expand(k*(9/(n-k))+7 - (n*(9/(n-k))-2)).simplify()==0
 (b) [1] Find $x$ when $a = 2$ and $b = 5$.
->> $x = \dfrac{9}{5 - 2} = 3$ || Substitute into the formula for $x$. || A1
+~plan The formula from (a) does the work, so substitute the two values.
+>> $x = \dfrac{9}{5 - 2} = 3$ || Substitute into the expression for $x$. || A1
+~skip rule: this substitutes into the result of (a)
+~check With $x = 3$ the original equation reads $13 = 13$.
 = $x = 3$
 ?? 2*3+7==5*3-2
 @@frq 5 | On-level | Limits
 (a) [2] Solve $2|x - 1| + 3 = 15$.
+~plan Isolate the absolute value, then split it.
 >> $|x - 1| = 6$ || Subtract $3$, then divide by $2$. || M1
 >> $x = 7$ or $x = -5$ || Solve $x - 1 = 6$ and $x - 1 = -6$. || A1
+~rule Absolute value equation | $A = x - 1$, $k = 6$
+~check Both answers are $6$ units from $1$, and $2 \times 6 + 3 = 15$.
 = $x = 7$ or $x = -5$
 ?? 2*abs(7-1)+3==15 and 2*abs(-5-1)+3==15
 (b) [2] A metal rod should be $40$ mm long. It can differ by up to $0.3$ mm. Write an absolute value equation for the two limits and solve it.
->> $|x - 40| = 0.3$ || The distance from $40$ is $0.3$ at the limits. || M1
+~plan The limits are the lengths exactly $0.3$ mm away from $40$ mm.
+>> $|x - 40| = 0.3$ || Let $x$ be the length in mm, and write its distance from $40$. || M1
+~rule Distance on a number line | $c = 40$
 >> $39.7$ mm and $40.3$ mm || Solve $x - 40 = \pm 0.3$. || A1
+~check The middle of the two limits is $40$ mm.
 = $39.7$ mm and $40.3$ mm
 ?? abs(abs(39.7-40)-0.3)<1e-9
 @@frq 2,4 | Multistage | Trapezoid formula
 The area of a trapezoid is $A = \dfrac{h(a + b)}{2}$.
 (a) [3] Solve the formula for $a$.
+~plan Peel away what is done to $a$: first the division, then the factor $h$, then the added $b$.
 >> $2A = h(a + b)$ || Multiply both sides by $2$. || M1
+~rule Area of a trapezoid | the formula being rearranged
 >> $\dfrac{2A}{h} = a + b$ || Divide both sides by $h$. || M1
 >> $a = \dfrac{2A}{h} - b$ || Subtract $b$ from both sides. || A1
+~check With $h = 2$, $a = 3$, $b = 5$ the area is $8$, and $\tfrac{16}{2} - 5 = 3$.
 = $a = \dfrac{2A}{h} - b$
 (b) [3] A trapezoid has parallel sides $x$ cm and $(2x + 1)$ cm, height $6$ cm and area $39$ cm². Find $x$.
 
 [[geo auto 240 150 | poly 0,0 9,0 6,6 2,6 | dash 2,6 2,0 | rt 2,0 9,0 2,6 | side 2,6 6,6 x | side 9,0 0,0 2x + 1 | side 2,6 2,0 6 cm]]
+~plan Read the height and the two parallel sides from the figure, and put them into the area formula.
 >> $39 = \dfrac{6(x + 2x + 1)}{2}$ || Substitute into the area formula. || M1
+~rule Area of a trapezoid | $h = 6$, and the parallel sides are $x$ and $2x + 1$
 >> $39 = 9x + 3$ || Collect like terms and simplify the fraction. || M1
 >> $x = 4$ || Subtract $3$, then divide by $9$. || A1
+~check Sides $4$ and $9$ with height $6$ give an area of $39$ cm².
 = $x = 4$
 ?? R(6*(4+9),2)==39
 @@frq 3,5 | Multistage | Distances on a number line
@@ -94,19 +135,27 @@ Points $P$ and $Q$ are at $2$ and $10$ on a number line. Point $X$ is at $x$.
 [[nl 0 16 2 | [2,2] U [10,10] ]]
 
 (a) [3] Solve $|x - 2| = |x - 10|$.
+~plan The equation says that $X$ is equally far from $P$ and from $Q$. Solve by cases or by distance.
 # Method 1: Two cases
 >> $x - 2 = x - 10$ or $x - 2 = -(x - 10)$ || The two insides are equal or opposite. || M1
 >> The first gives $-2 = -10$, which is impossible || Subtract $x$ from both sides. || M1
 >> $x = 6$ || The second gives $2x = 12$. || A1
 # Method 2: Use distance
 >> $X$ is the same distance from $2$ and from $10$ || $|x - 2|$ is the distance from $X$ to $P$. || M1
+~rule Distance on a number line | $c = 2$ for $P$, and $c = 10$ for $Q$
 >> So $X$ is halfway between them || Only the midpoint is equally far from both. || M1
 >> $x = \dfrac{2 + 10}{2} = 6$ || Find the midpoint. || A1
+~rule Midpoint on a number line | $p = 2$, $q = 10$
+~check From $6$, both points are $4$ units away.
 = $x = 6$
 ?? abs(6-2)==abs(6-10)
 (b) [3] Solve $|x - 2| = 3|x - 10|$.
+~plan Now $X$ is three times as far from $P$ as from $Q$. Two cases cover both sides of $Q$.
 >> $x - 2 = 3(x - 10)$ or $x - 2 = -3(x - 10)$ || Write the two cases. || M1
+~why Two expressions with the same size are equal or opposite.
 >> $x = 14$ || The first gives $28 = 2x$. || A1
+~rule Distributive property | $3$ multiplies $x$ and $-10$
 >> $x = 8$ || The second gives $4x = 32$. || A1
+~check At $x = 8$ the distances are $6$ and $2$, and at $x = 14$ they are $12$ and $4$.
 = $x = 14$ or $x = 8$
 ?? abs(14-2)==3*abs(14-10) and abs(8-2)==3*abs(8-10)

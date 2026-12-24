@@ -5,42 +5,63 @@
 @@mcq 5 | How many
 How many solutions does $|3x + 2| + 5 = 1$ have?
 * none :: It gives $|3x + 2| = -4$, and an absolute value is never negative.
-- one :: A negative value is not possible at all.
-- two :: There are two only when the absolute value equals a positive number.
-- infinitely many :: No value of $x$ works.
+- one :: A negative value is not possible at all. ::: Kept a negative value and solved only one case.
+- two :: There are two only when the absolute value equals a positive number. ::: Split into two cases without noticing the right side is negative.
+- infinitely many :: No value of $x$ works. ::: Read an impossible equation as one that is always true.
+~plan Get the absolute value alone, then look at the sign of the other side.
 >> $|3x + 2| = 1 - 5 = -4$ || Subtract $5$ from both sides.
 >> No solution || An absolute value is a distance, so it cannot be negative.
+~skip rule: the right side is negative, so no cases exist
+~check The left side of the first equation is always at least $5$, never $1$.
 @@frq 1 | On-level | A negative fraction
 (a) [2] Solve $2.5 - \dfrac23 t = -\dfrac32$.
+~plan Move the decimal across first, then deal with the negative fraction.
 >> $-\dfrac23 t = -4$ || Subtract $2.5$ from both sides. || M1
 >> $t = 6$ || Multiply both sides by $-\dfrac32$. || A1
+~skip rule: these steps undo operations
+~check Since $t = 6$ takes $4$ away from $2.5$, the result is $-1.5$.
 = $t = 6$
 ?? R(5,2)-R(2,3)*6==-R(3,2)
 (b) [2] Two thirds of a number, less $5$, is $9$. Find the number.
->> $\dfrac23 n - 5 = 9$ || Write the sentence as an equation. || M1
+~plan "Two thirds of" means multiply and "less $5$" means subtract.
+>> $\dfrac23 n - 5 = 9$ || Let $n$ be the number, and write the sentence as an equation. || M1
 >> $n = 14 \times \dfrac32 = 21$ || Add $5$, then multiply by $\dfrac32$. || A1
+~skip rule: these steps undo operations
+~check Two thirds of $21$ is $14$, and $14 - 5 = 9$.
 = $21$
 ?? R(2,3)*21-5==9
 @@frq 2 | On-level | Sides with fractions
 The sides of a triangle are $x$ cm, $\dfrac{x + 3}{2}$ cm and $\dfrac{2x}{3}$ cm. The perimeter is $21$ cm.
 (a) [3] Find $x$.
+~plan The perimeter is the sum of the three sides, which gives one equation.
 >> $x + \dfrac{x + 3}{2} + \dfrac{2x}{3} = 21$ || Add the sides and set the sum equal to the perimeter. || M1
 >> $6x + 3(x + 3) + 4x = 126$ || Multiply every term by $6$. || M1
+~rule Distributive property | $6$ multiplies each of the four terms
 >> $x = 9$ || Collect to $13x + 9 = 126$, then solve. || A1
+~check The sides are $9$, $6$ and $6$ cm, which add to $21$ cm.
 = $x = 9$
 ?? 9+R(12,2)+R(18,3)==21
 (b) [1] What kind of triangle is it?
+~plan Work out all three sides from (a) and compare them.
 >> Sides $9$, $6$ and $6$, so it is isosceles || Two sides are equal. || A1
+~skip rule: this compares the side lengths
+~check The longest side $9$ is less than $6 + 6$, so the triangle exists.
 = Isosceles
 @@frq 3 | On-level | Decimals on both sides
 (a) [3] Solve $0.6(x - 5) = 0.25x + 0.5$.
+~plan Expand the bracket, then collect the decimal terms on opposite sides.
 >> $0.6x - 3 = 0.25x + 0.5$ || Multiply out the bracket. || M1
+~rule Distributive property | $0.6$ multiplies $x$ and $-5$
 >> $0.35x = 3.5$ || Subtract $0.25x$ and add $3$. || M1
 >> $x = 10$ || Divide both sides by $0.35$. || A1
+~check The left side is $0.6 \times 5$, the same as $2.5 + 0.5$.
 = $x = 10$
 ?? abs(0.6*(10-5)-(0.25*10+0.5))<1e-9
 (b) [1] For which value of $c$ is $4(x + c) = 4x + 10$ true for every $x$?
->> $4x + 4c = 4x + 10$, so $c = 2.5$ || The constants must match. || A1
+~plan Both sides already have $4x$, so only the constants need to agree.
+>> $4x + 4c = 4x + 10$, so $c = 2.5$ || Expand, then match the constants. || A1
+~rule Distributive property | $4$ multiplies $x$ and $c$
+~check With $c = 2.5$, both sides are $14$ when $x = 1$.
 = $c = 2.5$
 ?? 4*R(5,2)==10
 @@frq 4 | Advanced | Surface area of a cylinder
@@ -49,56 +70,88 @@ The surface area of a cylinder is $S = 2\pi r^2 + 2\pi r h$.
 [[solid cyl 4 8 | r r | h h]]
 
 (a) [2] Solve the formula for $h$.
+~plan Only one term contains $h$. Move the other term away, then divide by everything beside $h$.
 >> $S - 2\pi r^2 = 2\pi r h$ || Subtract $2\pi r^2$ from both sides. || M1
+~rule Cylinder surface area | the formula being rearranged
 >> $h = \dfrac{S - 2\pi r^2}{2\pi r}$ || Divide both sides by $2\pi r$. || A1
+~check Putting it back gives $2\pi r h = S - 2\pi r^2$.
 = $h = \dfrac{S - 2\pi r^2}{2\pi r}$
 (b) [2] A cylinder has $S = 96\pi$ and $r = 4$. Find $h$.
+~plan Substitute into the formula from (a), keeping $\pi$ until it cancels.
 >> $h = \dfrac{96\pi - 32\pi}{8\pi}$ || Substitute $S = 96\pi$ and $r = 4$. || M1
 >> $h = 8$ || Simplify the fraction $\dfrac{64\pi}{8\pi}$. || A1
+~skip rule: this substitutes into the result of (a)
+~check The ends give $32\pi$ and the side $2\pi \times 4 \times 8 = 64\pi$.
 = $h = 8$
 ?? 2*16+2*4*8==96
 @@frq 5 | On-level | Fridge temperature
 The temperature in a fridge goes from a low of $1^\circ$C to a high of $6^\circ$C.
 (a) [2] Write an absolute value equation whose solutions are $1$ and $6$.
->> Center $\dfrac{1 + 6}{2} = 3.5$ and distance $2.5$ || Find the midpoint and the distance to each end. || M1
->> $|t - 3.5| = 2.5$ || Write the distance from the center as an absolute value. || A1
+~plan The two values are equally far from a center, so find the center and the distance.
+>> $\dfrac{1 + 6}{2} = 3.5$ || Find the center. Each limit is $2.5$ from it. || M1
+~rule Midpoint on a number line | $p = 1$, $q = 6$
+>> $|t - 3.5| = 2.5$ || Let $t$ be the temperature, and write its distance from the center. || A1
+~rule Distance on a number line | $c = 3.5$
+~check Both $1$ and $6$ are $2.5$ from $3.5$.
 = $|t - 3.5| = 2.5$
 ?? abs(1-3.5)==2.5 and abs(6-3.5)==2.5
 (b) [2] Solve $|2x - 5| = x + 1$.
->> $2x - 5 = x + 1$ or $2x - 5 = -(x + 1)$ || The inside equals $x + 1$ or its opposite. || M1
+~plan The inside equals $x + 1$ or its opposite. Then test that $x + 1$ is not negative.
+>> $2x - 5 = x + 1$ or $2x - 5 = -(x + 1)$ || Write the two cases. || M1
+~rule Absolute value equation | $A = 2x - 5$, $k = x + 1$
 >> $x = 6$ or $x = \dfrac43$ || Solve both equations. Both make $x + 1$ positive. || A1
+~check At $x = 6$ both sides are $7$.
 = $x = 6$ or $x = \dfrac43$
 ?? abs(2*6-5)==7 and abs(2*R(4,3)-5)==R(4,3)+1
 @@frq 1,3 | Multistage | Number puzzle
 Half of a number, plus $4$, is equal to one third of the same number, plus $7$.
 (a) [3] Find the number.
->> $\dfrac12 n + 4 = \dfrac13 n + 7$ || Write the sentence as an equation. || M1
+~plan Write each phrase as an expression in the unknown number, then set them equal.
+>> $\dfrac12 n + 4 = \dfrac13 n + 7$ || Let $n$ be the number, and write the sentence as an equation. || M1
 >> $3n + 24 = 2n + 42$ || Multiply every term by $6$. || M1
+~rule Distributive property | $6$ multiplies all four terms
 >> $n = 18$ || Subtract $2n$ and $24$. || A1
+~check Half of $18$ plus $4$ and a third of $18$ plus $7$ are both $13$.
 = $18$
 ?? R(18,2)+4==R(18,3)+7
 (b) [2] Another number $m$ satisfies $\dfrac12 m + 4 = \dfrac12 (m + 8)$. What can $m$ be? Explain.
+~plan Expand the right side and compare it with the left.
 >> $\dfrac12 m + 4 = \dfrac12 m + 4$ || Multiply out the bracket on the right side. || M1
+~rule Distributive property | $\dfrac12$ multiplies $m$ and $8$
 >> Any number || Both sides are the same expression. || R1
+~check At $m = 0$ and at $m = 10$ the two sides agree.
 = Any number
 ?? expand(R(1,2)*(n+8))==R(1,2)*n+4
 (c) [1] Is there a number with $\dfrac12 n + 4 = \dfrac12 n + 7$?
+~plan The same term is on both sides. Remove it and read what is left.
 >> No, because it gives $4 = 7$ || Subtract $\dfrac12 n$ from both sides. || R1
+~skip rule: this compares the two sides
+~check The right side is always $3$ more than the left.
 = No
 @@frq 4,5 | Multistage | A temperature limit
 A medicine must be kept at a temperature $C$ with $|C - 20| = 1.5$ at its two limits, where $C$ is in degrees Celsius. The temperature in Fahrenheit is $F = \dfrac95 C + 32$.
 (a) [2] Find the two limits in Celsius.
+~plan The limits are where the distance from $20$ is $1.5$.
 >> $C - 20 = 1.5$ or $C - 20 = -1.5$ || Write the two cases. || M1
+~rule Absolute value equation | $A = C - 20$, $k = 1.5$
 >> $C = 21.5$ or $C = 18.5$ || Add $20$. || A1
+~check The middle of $18.5$ and $21.5$ is $20$.
 = $18.5^\circ$C and $21.5^\circ$C
 ?? abs(21.5-20)==1.5 and abs(18.5-20)==1.5
 (b) [2] Change both limits to Fahrenheit.
+~plan Each Celsius limit converts on its own.
 >> $F = \dfrac95 (18.5) + 32$ and $F = \dfrac95 (21.5) + 32$ || Substitute each limit into the formula. || M1
+~rule Celsius to Fahrenheit | $C = 18.5$, then $C = 21.5$
 >> $65.3^\circ$F and $70.7^\circ$F || Work out both values. || A1
+~check They differ by $5.4$, which is $\tfrac95$ of the $3$ degrees in Celsius.
 = $65.3^\circ$F and $70.7^\circ$F
 ?? abs(9/5*18.5+32-65.3)<1e-9 and abs(9/5*21.5+32-70.7)<1e-9
 (c) [2] Write an absolute value equation in $F$ for the two limits.
->> Center $68$ and distance $2.7$ || Find the midpoint of $65.3$ and $70.7$, and the distance to each end. || M1
+~plan Use the same pattern as before: center and distance, now in Fahrenheit.
+>> $\dfrac{65.3 + 70.7}{2} = 68$ || Find the center. Each limit is $2.7$ from it. || M1
+~rule Midpoint on a number line | $p = 65.3$, $q = 70.7$
 >> $|F - 68| = 2.7$ || Write the distance from the center. || A1
+~rule Distance on a number line | $c = 68$
+~check Changing $20^\circ$C gives $68^\circ$F, and $\tfrac95$ of $1.5$ is $2.7$.
 = $|F - 68| = 2.7$
 ?? abs((65.3+70.7)/2-68)<1e-9
