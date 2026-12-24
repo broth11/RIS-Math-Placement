@@ -812,8 +812,7 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "$\\theta = 30^\\circ$, opposite $BD$, adjacent $12$"
           ]
-         ],
-         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         ]
         },
         {
          "w": "$CD = 17.138 - 6.928 = 10.2$ cm",
@@ -3164,8 +3163,7 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "opposite $12$, adjacent $7.07$"
           ]
-         ],
-         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+         ]
         },
         {
          "w": "$\\theta = 59.5^\\circ$",

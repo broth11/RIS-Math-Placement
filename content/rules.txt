@@ -129,3 +129,13 @@ Discriminant | $b^2 - 4ac = 0$ gives one repeated root | The quadratic formula a
 Intersections | $f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values | At a meeting point both graphs have the same height for the same input.
 Interpolation and extrapolation | inside the data range: interpolation. Outside: extrapolation | The data only shows the pattern where it was measured, and nothing promises that it continues.
 
+
+# Congruence, transformations and similarity
+Congruent figures | matching sides are equal, and matching angles are equal | A congruent figure is an exact copy. Moving, turning or flipping it changes no length and no angle.
+Translation rule | $(x, y) \to (x + a, y + b)$, where $a$ is the move across and $b$ the move up | Every point moves $a$ units across and $b$ units up, so the shape, the size and the way it faces all stay the same.
+Reflecting a point | $x$-axis: $(x, y) \to (x, -y)$, $y$-axis: $(x, y) \to (-x, y)$ | The mirror image is the same distance from the mirror on the other side, so only the distance measured from that axis changes sign.
+Rotation rules | $90^\circ$ counterclockwise: $(-y, x)$, $180^\circ$: $(-x, -y)$, $90^\circ$ clockwise: $(y, -x)$ | A turn about the origin keeps each point the same distance from the origin. A quarter turn swaps the two coordinates, and the signs show where the point lands.
+Dilation | $(x, y) \to (kx, ky)$, where $k$ is the scale factor | Both distances from the origin are multiplied by the scale factor $k$, so each point stays on its line from the origin and every length is multiplied by $k$.
+Similar figures | matching angles are equal, and matching sides have one common ratio | One figure is an enlargement of the other, so the same scale factor works on every side.
+Perimeters of similar figures | new perimeter $=$ scale factor $\times$ old perimeter | Every side is multiplied by the scale factor, so their sum is multiplied by it too.
+Areas of similar figures | new area $=$ (scale factor)$^2 \times$ old area | An area has two directions, length and width, and both are multiplied by the scale factor.

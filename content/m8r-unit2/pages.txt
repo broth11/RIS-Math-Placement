@@ -3,30 +3,40 @@ Match the corresponding angles and sides of congruent figures and use them to fi
 @@mcq Definition
 Two figures are congruent when
 * they have the same shape and the same size :: Corresponding sides and angles are equal.
-- they have the same shape only :: That describes similar figures.
-- they have the same area only :: Different shapes can share an area.
-- they face the same direction :: Position and direction do not matter.
+- they have the same shape only :: That describes similar figures. ::: Picked the description where only the size may change.
+- they have the same area only :: Different shapes can share an area. ::: Took equal area to mean that two figures match.
+- they face the same direction :: Position and direction do not matter. ::: Thought a figure must sit the same way to be congruent.
+~plan Congruent comes down to one test: could you pick up one figure and lay it exactly on the other?
 >> Same shape and same size || Recall the meaning of congruent.
+~rule Congruent figures | every pair of matching parts is equal
+~check A figure slid to a new place still fits on the original exactly.
 @@mcq Key idea
 Triangle $ABC$ is congruent to triangle $PQR$. Which side matches $BC$?
 
 [[geo auto 320 180 | poly 0,0 5,0 1.5,3 | tag 0,0 sw A | tag 5,0 e B | tag 1.5,3 n C | poly 8,0 13,0 9.5,3 | tag 8,0 sw P | tag 13,0 e Q | tag 9.5,3 n R]]
 
 * $QR$ :: The letters are in the same order, so $B$ matches $Q$ and $C$ matches $R$.
-- $PQ$ :: $PQ$ matches $AB$.
-- $PR$ :: $PR$ matches $AC$.
-- $BC$ has no partner :: Every side has a partner.
+- $PQ$ :: $PQ$ matches $AB$. ::: Paired the side with the one in the first two positions.
+- $PR$ :: $PR$ matches $AC$. ::: Paired the side with the one in the first and last positions.
+- $BC$ has no partner :: Every side has a partner. ::: Looked for the same letters instead of the same positions.
+~plan The statement lists the vertices in matching order, so use the positions of $B$ and $C$.
 >> $B \to Q$ and $C \to R$ || Read the letters in matching order.
+>> $BC$ matches $QR$ || Matching sides join matching vertices.
+~rule Congruent figures | the order of the letters gives the pairs
+~check The other two pairs are then $AB$ with $PQ$ and $AC$ with $PR$.
 @@mcq Common mistake
 A $3$ by $8$ rectangle and a $4$ by $6$ rectangle both have area $24$. Are they congruent?
 
 [[geo auto 320 180 | poly 0,0 8,0 8,3 0,3 | side 8,0 0,0 8 | side 8,3 8,0 3 | poly 11,0 17,0 17,4 11,4 | side 17,0 11,0 6 | side 17,4 17,0 4]]
 
 * No, their side lengths are different :: Congruent figures have equal corresponding sides.
-- Yes, their areas are equal :: Equal area is not enough.
-- Yes, both are rectangles :: The sizes must match too.
-- No, their perimeters are equal :: Their perimeters are $22$ and $20$.
+- Yes, their areas are equal :: Equal area is not enough. ::: Treated equal area as equal shape.
+- Yes, both are rectangles :: The sizes must match too. ::: Went by the type of shape and ignored its lengths.
+- No, their perimeters are equal :: Their perimeters are $22$ and $20$. ::: Right verdict, but for a reason that is false.
+~plan Area alone cannot decide this. Compare the lengths of the sides.
 >> Sides $3, 8$ and $4, 6$ do not match || Compare the side lengths.
+~rule Congruent figures | the side of length $8$ has no partner in the other rectangle
+~check One rectangle is $8$ long and the other only $6$, so neither can cover the other.
 ?? 3*8==4*6
 @@frq Basic | Matching parts
 Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $AB = 7$ cm and $\angle C = 110^\circ$.
@@ -34,11 +44,17 @@ Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $AB = 7$ cm and $\ang
 [[geo auto 330 180 | poly 0,0 5,0 5.6,2.9 1.686,5.316 | side 5,0 0,0 7 cm | ang 5.6,2.9 5,0 1.686,5.316 110° | tag 0,0 sw A | tag 5,0 se B | tag 5.6,2.9 e C | tag 1.686,5.316 nw D | poly 9,0 14,0 14.6,2.9 10.686,5.316 | tag 9,0 sw E | tag 14,0 se F | tag 14.6,2.9 e G | tag 10.686,5.316 nw H]]
 
 (a) [1] Which side matches $AB$, and how long is it?
->> $EF = 7$ cm || Matching sides of congruent figures are equal. || A1
+~plan Partners sit in the same positions in the names $ABCD$ and $EFGH$.
+>> $EF = 7$ cm || $A$ pairs with $E$ and $B$ with $F$, so $AB$ pairs with $EF$. || A1
+~rule Congruent figures | $EF = AB$
+~check $E$ and $F$ are the first two letters, just as $A$ and $B$ are.
 = $EF = 7$ cm
 ?? 7==7
 (b) [1] What is the measure of $\angle G$?
->> $\angle G = \angle C = 110^\circ$ || $G$ matches $C$. || A1
+~plan Find the partner of $G$ from its place in the name.
+>> $\angle G = \angle C = 110^\circ$ || $G$ is third in $EFGH$ and $C$ is third in $ABCD$. || A1
+~rule Congruent figures | matching angles are equal
+~check In the drawing the angle at $G$ opens as wide as the one at $C$.
 = $110^\circ$
 ?? 110==110
 @@frq On-level | Use the perimeter
@@ -47,20 +63,31 @@ Two kites are congruent. One has sides $y$, $y$, $y + 6$ and $y + 6$, in centime
 [[geo auto 180 200 | poly 0,-3.6 1.9,0 0,1.3 -1.9,0 | side 1.9,0 0,-3.6 y + 6 | side 0,1.3 1.9,0 y | side -1.9,0 0,1.3 y | side 0,-3.6 -1.9,0 y + 6 | tick -1.9,0 0,1.3 1 | tick 0,1.3 1.9,0 1 | tick 0,-3.6 1.9,0 2 | tick -1.9,0 0,-3.6 2]]
 
 (a) [3] The perimeter of the other kite is $40$ cm. Find $y$.
->> $y + y + (y + 6) + (y + 6) = 40$ || Congruent figures have equal perimeters. || M1
+~plan Congruent kites have equal perimeters, so the four sides drawn here add to $40$ cm.
+>> $y + y + (y + 6) + (y + 6) = 40$ || Add the four sides of this kite. || M1
+~rule Congruent figures | both kites have the same perimeter
 >> $4y + 12 = 40$ || Collect like terms. || M1
 >> $y = 7$ || Subtract $12$, then divide by $4$. || A1
+~skip rule: the later steps solve an equation
+~check The sides are $7, 7, 13$ and $13$, which add to $40$.
 = $y = 7$
 ?? 7+7+13+13==40
 @@frq Advanced | Congruent or not
 (a) [2] Triangle $1$ has sides $7, 24, 25$. Triangle $2$ has sides $9, 40, 41$. Are they congruent? Explain.
->> No side of one equals the matching side of the other || Compare the sides from shortest to longest. || M1
->> Not congruent || Corresponding sides must all be equal. || R1
+~plan Congruent triangles have the same three lengths. Put each list in order and compare.
+>> $7 \ne 9$, $24 \ne 40$ and $25 \ne 41$ || Compare shortest with shortest, then middle, then longest. || M1
+>> Not congruent || Every pair of matching sides would have to be equal. || R1
+~rule Congruent figures | matching sides must be equal
+~check The perimeters, $56$ and $90$, differ too.
 = Not congruent
 ?? sorted([7,24,25])!=sorted([9,40,41])
 (b) [2] Two squares each have perimeter $36$ cm. Must they be congruent? Explain.
+~plan A square has only one length to choose. Find it from the perimeter.
 >> Each side is $36 \div 4 = 9$ cm || Divide the perimeter by $4$. || M1
 >> Yes: all squares with side $9$ cm are the same shape and size || A square is fixed by its side length. || R1
+~rule Congruent figures | all sides $9$ cm and all angles $90^\circ$
+~skip rule: the first step splits the perimeter into four equal sides
+~check Lay one such square on another and the four corners land on four corners.
 = Yes
 ?? 36//4==9
 
@@ -69,62 +96,93 @@ Slide figures in the coordinate plane and describe the slide with a rule.
 @@mcq Definition
 A translation
 * slides every point the same distance in the same direction :: The figure does not turn or flip.
-- flips a figure over a line :: That is a reflection.
-- turns a figure about a point :: That is a rotation.
-- makes a figure larger :: That is a dilation.
+- flips a figure over a line :: That is a reflection. ::: Described a mirror image, where the order of the corners reverses.
+- turns a figure about a point :: That is a rotation. ::: Described a turn, where the sides change direction.
+- makes a figure larger :: That is a dilation. ::: Described a change of size, which a slide cannot make.
+~plan Think of sliding a shape across a table without twisting or lifting it.
 >> [[plot -6 6 -4.5 4.5 | grid | poly -5,-3 -2,-3 -5,-1 | image 0,0 3,0 0,2 | arr -5,-1 0,2 | arr -2,-3 3,0]] || Every point moves the same distance in the same direction.
 >> Every point moves by the same amount || Recall the meaning of a translation.
+~rule Translation rule | the same shift for every point
+~check In the picture the two arrows have equal length and the same direction.
 @@mcq Key idea
 $A(2, -1)$ is translated $3$ units left and $5$ units up. What is the image?
 * $(-1, 4)$ :: $2 - 3 = -1$ and $-1 + 5 = 4$.
-- $(5, -6)$ :: Left subtracts from $x$ and up adds to $y$.
-- $(7, -4)$ :: The $3$ changes $x$ and the $5$ changes $y$.
-- $(-1, -6)$ :: Up adds to $y$.
+- $(5, -6)$ :: Left subtracts from $x$ and up adds to $y$. ::: Got the sign of both moves backwards.
+- $(7, -4)$ :: The $3$ changes $x$ and the $5$ changes $y$. ::: Used each distance on the other coordinate.
+- $(-1, -6)$ :: Up adds to $y$. ::: Subtracted for the move up as well.
+~plan Left and right change $x$. Up and down change $y$. Left and down are the subtractions.
 >> [[plot -6 6 -4.5 4.5 | grid | pt 2,-1 se A(2, −1) | guide 2,-1 -1,-1 | guide -1,-1 -1,4 | pt -1,4 w A′(−1, 4)]] || 3 units left, then 5 units up.
->> $(2 - 3, -1 + 5)$ || Change $x$ for left or right and $y$ for up or down.
+>> $(2 - 3, -1 + 5)$ || Subtract $3$ from $x$ for left, and add $5$ to $y$ for up.
+~rule Translation rule | $3$ left and $5$ up
+>> $A' = (-1, 4)$ || Work out each coordinate.
+~skip rule: the last step is arithmetic
+~check From $(-1, 4)$, going $3$ right and $5$ down returns to $(2, -1)$.
 ?? (2-3,-1+5)==(-1,4)
 @@mcq Conclusion
 Is a translated figure congruent to the original?
 * Yes, always :: A slide keeps all lengths and angles.
-- Only if it moves left or right :: Any direction keeps the size.
-- Only if it moves a short way :: The distance does not matter.
-- No, the position changes :: Position does not affect congruence.
+- Only if it moves left or right :: Any direction keeps the size. ::: Thought the direction of a slide matters.
+- Only if it moves a short way :: The distance does not matter. ::: Thought a long slide could stretch the figure.
+- No, the position changes :: Position does not affect congruence. ::: Thought moving a figure changes what it is.
+~plan Ask what a slide can change: the position, the lengths or the angles?
 >> Lengths and angles do not change || A translation is a rigid motion.
+~rule Translation rule | every point gets the same shift, so no distance changes
+~check A side from $(0, 0)$ to $(3, 0)$ slid $4$ right is still $3$ units long.
 @@frq Basic | Move the vertices
 Translate the triangle $4$ units right and $1$ unit down.
 
 [[plot -6 6 -4.5 4.5 | grid | tri -4,1 -1,1 -4,3 | name -4.4,0.6 A | name -0.9,0.6 B | name -4.4,3.2 C]]
 
 (a) [3] Give the coordinates of $A'$, $B'$ and $C'$.
+~plan Write the move as a change to each coordinate, then apply it to one vertex at a time.
 >> $A(-4, 1) \to A'(0, 0)$ || Add $4$ to $x$ and subtract $1$ from $y$. || M1
->> $B(-1, 1) \to B'(3, 0)$ || Apply the same rule. || A1
->> $C(-4, 3) \to C'(0, 2)$ || Apply the same rule. || A1
+~rule Translation rule | $(x + 4, y - 1)$
+>> $B(-1, 1) \to B'(3, 0)$ || Make the same change. || A1
+>> $C(-4, 3) \to C'(0, 2)$ || Make the same change. || A1
+~skip rule: the other vertices repeat the first step
 >> [[plot -6 6 -4.5 4.5 | grid | poly -4,1 -1,1 -4,3 | image 0,0 3,0 0,2 | tag -4,1 sw A | tag -1,1 s B | tag -4,3 n C | tag 0,0 se A′ | tag 3,0 ne B′ | tag 0,2 ne C′]]
+~check Side $A'B'$ is $3$ units long, exactly like $AB$.
 = $(0, 0)$, $(3, 0)$, $(0, 2)$
 ?? [(x+4,y-1) for x,y in [(-4,1),(-1,1),(-4,3)]]==[(0,0),(3,0),(0,2)]
 @@frq On-level | Find the rule
 A point $P(5, -2)$ moves to $P'(-1, 6)$ by a translation.
 (a) [2] Write the rule.
+~plan A translation records how far the point moved: new coordinate minus old coordinate.
 >> [[plot -4 8 -3 7 | grid | pt 5,-2 e P | guide 5,-2 -1,-2 | guide -1,-2 -1,6 | pt -1,6 w P′ | tag 2,-2 n 6 left | tag -1,3 w 8 up]]
 >> $-1 - 5 = -6$ and $6 - (-2) = 8$ || Subtract the old coordinates from the new ones. || M1
->> $(x, y) \to (x - 6, y + 8)$ || Write the changes in $x$ and $y$. || A1
+>> $(x, y) \to (x - 6, y + 8)$ || A negative change in $x$ is left, and a positive change in $y$ is up. || A1
+~rule Translation rule | $6$ left and $8$ up
+~skip rule: the first step finds the two changes
+~check Put $P$ in: $(5 - 6, -2 + 8) = (-1, 6)$, which is $P'$.
 = $(x - 6, y + 8)$
 ?? (5-6,-2+8)==(-1,6)
 (b) [2] The same rule moves $Q$ to $Q'(2, 3)$. Where was $Q$?
->> $x - 6 = 2$ and $y + 8 = 3$ || Set the rule equal to the image. || M1
->> $Q(8, -5)$ || Undo each change. || A1
+~plan This time the image is known, so work the move backwards.
+>> $x - 6 = 2$ and $y + 8 = 3$ || Let $(x, y)$ be the start, and set its image equal to $Q'$. || M1
+~rule Translation rule | the same shift that moved $P$
+>> $Q(8, -5)$ || Add $6$ to $2$, and subtract $8$ from $3$. || A1
+~skip rule: the last step solves the two equations
+~check Moving $Q$ gives $(8 - 6, -5 + 8) = (2, 3)$.
 = $(8, -5)$
 ?? (8-6,-5+8)==(2,3)
 @@frq Advanced | Two slides
 A figure is translated by $(x, y) \to (x + 3, y - 4)$ and then by $(x, y) \to (x - 7, y + 1)$.
 (a) [2] Write one rule for both.
->> $3 - 7 = -4$ and $-4 + 1 = -3$ || Add the changes. || M1
+~plan Two slides in a row make one slide. Add the moves across, then the moves up and down.
+>> $3 - 7 = -4$ and $-4 + 1 = -3$ || Add the changes in $x$, then the changes in $y$. || M1
+~rule Translation rule | each rule's changes, one after the other
 >> $(x, y) \to (x - 4, y - 3)$ || Write the single translation. || A1
+~skip rule: the last step writes the totals as one move
+~check Follow $(0, 0)$: first to $(3, -4)$, then to $(-4, -3)$. The single move agrees.
 = $(x - 4, y - 3)$
 ?? (0+3-7,0-4+1)==(-4,-3)
 (b) [2] What translation takes the final image back to the start?
->> Reverse each change || Undo a slide with the opposite slide. || M1
+~plan To get back, undo the single translation from (a).
+>> $4$ left and $3$ down must become $4$ right and $3$ up || A slide is undone by the opposite slide. || M1
 >> $(x, y) \to (x + 4, y + 3)$ || Change both signs. || A1
+~rule Translation rule | $4$ right and $3$ up
+~skip rule: the first step reverses the directions
+~check Together, $-4 + 4 = 0$ and $-3 + 3 = 0$, so nothing has moved.
 = $(x + 4, y + 3)$
 ?? (-4+4,-3+3)==(0,0)
 
@@ -133,57 +191,83 @@ Reflect figures in the $x$-axis and the $y$-axis and use the coordinate rules.
 @@mcq Key idea
 Reflecting $(x, y)$ in the $x$-axis gives
 * $(x, -y)$ :: The point moves above or below the axis, so only $y$ changes sign.
-- $(-x, y)$ :: That is the reflection in the $y$-axis.
-- $(-x, -y)$ :: That is a turn of $180^\circ$.
-- $(y, x)$ :: That is a reflection in the line $y = x$.
+- $(-x, y)$ :: That is the reflection in the $y$-axis. ::: Used the other axis as the mirror.
+- $(-x, -y)$ :: That is a turn of $180^\circ$. ::: Changed both signs, which is a half turn and not a mirror.
+- $(y, x)$ :: That is a reflection in the line $y = x$. ::: Swapped the coordinates, which mirrors in a slanted line.
+~plan The $x$-axis is flat, so the mirror image is straight above or below the point.
 >> [[plot -6 6 -4.5 4.5 | grid | pt 3,2 n (x, y) | pt 3,-2 s (x, −y) | guide 3,2 3,-2]] || The x-axis is the mirror. Only the y-coordinate changes sign.
 >> The $x$-coordinate stays and $y$ changes sign || Picture the fold along the $x$-axis.
+~rule Reflecting a point | the mirror is the $x$-axis
+~check The point $(3, 2)$ goes to $(3, -2)$, and both are $2$ units from the axis.
 @@mcq First step
 Reflect $(-3, 5)$ in the $y$-axis.
 * $(3, 5)$ :: The $x$-coordinate changes sign.
-- $(-3, -5)$ :: That reflects in the $x$-axis.
-- $(3, -5)$ :: Only one coordinate changes.
-- $(5, -3)$ :: The coordinates do not swap.
+- $(-3, -5)$ :: That reflects in the $x$-axis. ::: Used the $x$-axis as the mirror.
+- $(3, -5)$ :: Only one coordinate changes. ::: Changed both signs when there is only one mirror.
+- $(5, -3)$ :: The coordinates do not swap. ::: Swapped the coordinates.
+~plan The mirror stands upright, so the point jumps to the other side at the same height.
 >> [[plot -6 6 -2 7 | grid | pt -3,5 n (−3, 5) | pt 3,5 n (3, 5) | guide -3,5 3,5]] || The y-axis is the mirror.
 >> $(x, y) \to (-x, y)$ || Change the sign of $x$.
+~rule Reflecting a point | the mirror is the $y$-axis
+>> $(-3, 5) \to (3, 5)$ || The sign of $-3$ changes, and $5$ stays.
+~check Each of the two points is $3$ units from the $y$-axis.
 ?? (-(-3),5)==(3,5)
 @@mcq Common mistake
 A student says a reflection and a translation give the same kind of image. What is different?
 * A reflection flips the figure, a translation does not :: The order of the vertices reverses in a mirror image.
-- A reflection changes the size :: Reflections keep the size.
-- A translation turns the figure :: A translation only slides.
-- Nothing is different :: The orientation differs.
+- A reflection changes the size :: Reflections keep the size. ::: Thought a mirror image could be a different size.
+- A translation turns the figure :: A translation only slides. ::: Mixed up a slide with a turn.
+- Nothing is different :: The orientation differs. ::: Missed that the flipped picture faces the other way.
+~plan Go round the corners in the same order on each shape and see which way you travel.
 >> [[plot -6 6 -4.5 4.5 | grid | poly -5,1 -2,1 -5,3 | image 5,1 2,1 5,3 | image -5,-3.5 -2,-3.5 -5,-1.5]] || The image on the right is a reflection in the y-axis: it is flipped. The image below is a translation: it faces the same way.
 >> A mirror image reverses the orientation || Compare the order of the vertices.
+~rule Reflecting a point | one coordinate changes sign, which flips the figure
+~check Writing seen in a mirror reads backwards. Writing that is only slid does not.
 @@frq Basic | Across an axis
 [[plot -6 6 -4.5 4.5 | grid | tri 1,1 4,1 4,3 | name 0.6,0.6 A | name 4.1,0.6 B | name 4.1,3.2 C]]
 
 (a) [3] Reflect the triangle in the $x$-axis. Give the image of each vertex.
->> $(x, y) \to (x, -y)$ || Use the rule for the $x$-axis. || M1
+~plan Each corner crosses the mirror to the same distance on the other side.
+>> $(x, y) \to (x, -y)$ || Write what a mirror along the $x$-axis does. || M1
+~rule Reflecting a point | the mirror is the $x$-axis
 >> $A'(1, -1)$ and $B'(4, -1)$ || Change the sign of $y$. || A1
 >> $C'(4, -3)$ || Change the sign of $y$. || A1
+~skip rule: these steps use the move from the first line
 >> [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 1,-1 4,-1 4,-3 | tag 1,1 w A | tag 4,1 e B | tag 4,3 n C | tag 1,-1 w A′ | tag 4,-1 e B′ | tag 4,-3 s C′]]
+~check $C$ is $3$ units above the axis and $C'$ is $3$ units below it.
 = $(1, -1)$, $(4, -1)$, $(4, -3)$
 ?? [(x,-y) for x,y in [(1,1),(4,1),(4,3)]]==[(1,-1),(4,-1),(4,-3)]
 @@frq On-level | Reflect then slide
 $R(-2, 4)$ is reflected in the $y$-axis and then translated $3$ units down.
 (a) [3] Find the final image.
+~plan Do the two moves in the order given. The slide starts where the reflection ends.
 >> $(-2, 4) \to (2, 4)$ || Change the sign of $x$. || M1
->> $(2, 4 - 3)$ || Subtract $3$ from $y$. || M1
+~rule Reflecting a point | the mirror is the $y$-axis
+>> $(2, 4 - 3)$ || Moving down subtracts from $y$. || M1
+~rule Translation rule | nothing across and $3$ down
 >> $(2, 1)$ || Write the image. || A1
+~skip rule: the last step is arithmetic
 >> [[plot -6 6 -2 7 | grid | pt -2,4 w R | guide -2,4 2,4 | pt 2,4 e reflected | guide 2,4 2,1 | pt 2,1 e R′ (2, 1)]]
+~check Undo both: $3$ up gives $(2, 4)$, and mirroring that gives $(-2, 4)$.
 = $(2, 1)$
 ?? (2,4-3)==(2,1)
 @@frq Advanced | Which mirror
 (a) [2] Point $(a, b)$ is reflected to $(a, -b)$, then to $(-a, -b)$. Name the two mirror lines.
+~plan Look at which sign changes at each step. A change in $y$ means the mirror runs along the $x$-axis.
 >> [[plot -6 6 -4.5 4.5 | grid | pt 3,2 e (a, b) | pt 3,-2 e (a, −b) | pt -3,-2 w (−a, −b) | guide 3,2 3,-2 | guide 3,-2 -3,-2]]
 >> First the $x$-axis: only $y$ changes || Compare the signs after the first step. || A1
+~rule Reflecting a point | $b$ became $-b$
 >> Then the $y$-axis: only $x$ changes || Compare the signs after the second step. || A1
+~rule Reflecting a point | $a$ became $-a$
+~check With $(3, 2)$ the two mirrors give $(3, -2)$ and then $(-3, -2)$.
 = $x$-axis, then $y$-axis
 ?? True
 (b) [2] A triangle is reflected in the $y$-axis twice. Where does it end up? Explain.
->> $(x, y) \to (-x, y) \to (x, y)$ || Apply the rule twice. || M1
->> Back where it started || Two changes of sign cancel. || R1
+~plan Follow one general point through both reflections.
+>> $(x, y) \to (-x, y) \to (x, y)$ || Mirror in the $y$-axis twice. || M1
+~rule Reflecting a point | the same mirror used two times
+>> Back where it started || The second change of sign cancels the first. || R1
+~check The point $(5, 1)$ goes to $(-5, 1)$ and then back to $(5, 1)$.
 = At the start
 ?? -(-7)==7
 
@@ -192,35 +276,50 @@ Turn figures about the origin by $90^\circ$, $180^\circ$ and $270^\circ$.
 @@mcq Key idea
 Rotating $(x, y)$ by $180^\circ$ about the origin gives
 * $(-x, -y)$ :: Both coordinates change sign.
-- $(x, -y)$ :: That is a reflection in the $x$-axis.
-- $(y, -x)$ :: That is a turn of $90^\circ$ clockwise.
-- $(-y, x)$ :: That is a turn of $90^\circ$ counterclockwise.
+- $(x, -y)$ :: That is a reflection in the $x$-axis. ::: Mirrored in the $x$-axis instead of turning.
+- $(y, -x)$ :: That is a turn of $90^\circ$ clockwise. ::: Used a quarter turn clockwise.
+- $(-y, x)$ :: That is a turn of $90^\circ$ counterclockwise. ::: Used a quarter turn counterclockwise.
+~plan A half turn sends the point straight through the origin to the far side.
 >> [[plot -6 6 -4.5 4.5 | grid | pt 3,2 e (x, y) | pt -3,-2 w (−x, −y) | seg 3,2 -3,-2]] || A half turn takes the point to the other side of the origin, the same distance away.
->> $(x, y) \to (-x, -y)$ || Recall the half-turn rule.
+>> $(x, y) \to (-x, -y)$ || Both distances are now on the opposite side.
+~rule Rotation rules | the $180^\circ$ turn
+~check Turning $(3, 2)$ half way gives $(-3, -2)$, and turning again brings it home.
 @@mcq First step
 Rotate $(4, 1)$ by $90^\circ$ counterclockwise about the origin.
 * $(-1, 4)$ :: Use $(x, y) \to (-y, x)$.
-- $(1, -4)$ :: That is a clockwise turn.
-- $(-4, -1)$ :: That is a half turn.
-- $(-4, 1)$ :: That is a reflection in the $y$-axis.
+- $(1, -4)$ :: That is a clockwise turn. ::: Turned the other way round.
+- $(-4, -1)$ :: That is a half turn. ::: Turned through half a turn.
+- $(-4, 1)$ :: That is a reflection in the $y$-axis. ::: Mirrored the point instead of turning it.
+~plan Turning counterclockwise from the first quadrant reaches the second, so expect $x$ negative and $y$ positive.
 >> [[plot -6 6 -4.5 4.5 | grid | pt 4,1 e (4, 1) | pt -1,4 w (−1, 4) | guide 0,0 4,1 | guide 0,0 -1,4]] || The two dashed lines are equal in length and make a right angle.
->> $(-y, x) = (-1, 4)$ || Apply the counterclockwise rule.
+>> $(-y, x) = (-1, 4)$ || The old $y$ changes sign and comes first.
+~rule Rotation rules | $90^\circ$ counterclockwise
+~check Both points are the same distance from the origin: $4^2 + 1^2 = (-1)^2 + 4^2$.
 ?? (-1,4)==(-1,4)
 @@mcq Common mistake
 A student says turning $90^\circ$ clockwise is the same as turning $90^\circ$ counterclockwise. What is true?
 * $90^\circ$ clockwise matches $270^\circ$ counterclockwise :: The two add to a full turn of $360^\circ$.
-- They give the same image :: They end on opposite sides.
-- Clockwise turns make the figure smaller :: Rotations keep the size.
-- Only half turns have a direction :: A half turn is the one case where direction does not matter.
+- They give the same image :: They end on opposite sides. ::: Ignored the direction of a quarter turn.
+- Clockwise turns make the figure smaller :: Rotations keep the size. ::: Thought a turn could shrink a figure.
+- Only half turns have a direction :: A half turn is the one case where direction does not matter. ::: Mixed up quarter turns with half turns.
+~plan A full turn is $360^\circ$. Two turns in opposite directions meet if their sizes add to $360^\circ$.
 >> $360 - 90 = 270$ || Compare with a full turn.
+>> $90^\circ$ clockwise $= 270^\circ$ counterclockwise || Going back $90^\circ$ ends where going forward $270^\circ$ ends.
+~rule Rotation rules | either way the image is $(y, -x)$
+~skip rule: the first step takes the turn away from a full circle
+~check The point $(1, 0)$ ends at $(0, -1)$ either way.
 @@frq Basic | Half turn
 [[plot -6 6 -4.5 4.5 | grid | tri 2,1 5,1 2,4 | name 1.6,0.6 A | name 5.1,0.6 B | name 1.6,4.1 C]]
 
 (a) [3] Rotate the triangle $180^\circ$ about the origin. Give the image of each vertex.
->> $(x, y) \to (-x, -y)$ || Use the half-turn rule. || M1
+~plan Turn each corner on its own with the half turn, then join them.
+>> $(x, y) \to (-x, -y)$ || Write what a half turn does. || M1
+~rule Rotation rules | the $180^\circ$ turn
 >> $A'(-2, -1)$ and $B'(-5, -1)$ || Change both signs. || A1
 >> $C'(-2, -4)$ || Change both signs. || A1
+~skip rule: these steps use the move from the first line
 >> [[plot -8 8 -6 6 | grid | poly 2,1 5,1 2,4 | image -2,-1 -5,-1 -2,-4 | tag 2,1 sw A | tag 5,1 e B | tag 2,4 n C | tag -2,-1 ne A′ | tag -5,-1 w B′ | tag -2,-4 s C′]]
+~check The image lies opposite the original, and $A'B'$ is still $3$ units long.
 = $(-2, -1)$, $(-5, -1)$, $(-2, -4)$
 ?? [(-x,-y) for x,y in [(2,1),(5,1),(2,4)]]==[(-2,-1),(-5,-1),(-2,-4)]
 @@frq On-level | Quarter turns
@@ -229,27 +328,43 @@ The point is $P(3, -2)$.
 [[plot -6 6 -4.5 4.5 | grid | pt 3,-2 e P(3, −2) | guide 0,0 3,-2]]
 
 (a) [2] Rotate $P$ by $90^\circ$ clockwise about the origin.
->> $(x, y) \to (y, -x)$ || Use the clockwise rule. || M1
->> $(-2, -3)$ || Put $x = 3$ and $y = -2$ into the rule. || A1
+~plan $P$ is below and to the right of the origin. A clockwise turn should take it below and to the left.
+>> $(x, y) \to (y, -x)$ || Write what a quarter turn clockwise does. || M1
+~rule Rotation rules | $90^\circ$ clockwise
+>> $(-2, -3)$ || Put in $x = 3$ and $y = -2$. || A1
+~skip rule: the last step substitutes
 >> [[plot -6 6 -4.5 4.5 | grid | pt 3,-2 e P | guide 0,0 3,-2 | pt -2,-3 w P′(−2, −3) | guide 0,0 -2,-3]]
+~check In the picture the two dashed lines have equal length and meet at a right angle.
 = $(-2, -3)$
 ?? (-2,-3)==(-2,-3)
 (b) [2] Rotate $P$ by $90^\circ$ counterclockwise about the origin.
->> $(x, y) \to (-y, x)$ || Use the counterclockwise rule. || M1
->> $(2, 3)$ || Put the coordinates into the rule. || A1
+~plan Turning the other way, $P$ should move up to the top right.
+>> $(x, y) \to (-y, x)$ || Write what a quarter turn counterclockwise does. || M1
+~rule Rotation rules | $90^\circ$ counterclockwise
+>> $(2, 3)$ || Put the coordinates of $P$ in. || A1
+~skip rule: the last step substitutes
 >> [[plot -6 6 -4.5 4.5 | grid | pt 3,-2 e P | guide 0,0 3,-2 | pt 2,3 e P′(2, 3) | guide 0,0 2,3]]
+~check The answer to (a) is $(-2, -3)$, exactly opposite. Two quarter turns apart is a half turn.
 = $(2, 3)$
 ?? (-(-2),3)==(2,3)
 @@frq Advanced | Two ways
 (a) [3] Show that rotating $(2, 5)$ by $180^\circ$ gives the same point as reflecting it in the $x$-axis and then in the $y$-axis.
+~plan Work out each route separately and show that they end at the same point.
 >> Half turn: $(-2, -5)$ || Change both signs. || M1
->> Two reflections: $(2, -5)$, then $(-2, -5)$ || Apply one reflection at a time. || M1
+~rule Rotation rules | the $180^\circ$ turn
+>> Two reflections: $(2, -5)$, then $(-2, -5)$ || Mirror in the $x$-axis, then in the $y$-axis. || M1
+~rule Reflecting a point | first $y$ changes sign, then $x$
 >> Both give $(-2, -5)$ || Compare the results. || A1
+~skip rule: the last step compares
 >> [[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt 2,-5 e (2, −5) | pt -2,-5 w (−2, −5) | guide 2,5 2,-5 | guide 2,-5 -2,-5 | seg 2,5 -2,-5]] || The half turn (solid) and the two reflections (dashed) end at the same point.
+~check It works for every point, since both routes change both signs.
 = Shown: both give $(-2, -5)$
 ?? (-2,-5)==(-2,-5)
 (b) [1] Which quarter turn takes $(2, 5)$ to $(-5, 2)$?
->> $(x, y) \to (-y, x)$: counterclockwise || Match the rule with the image. || A1
+~plan The two numbers have swapped places and one has changed sign, which points to a quarter turn.
+>> $(x, y) \to (-y, x)$: counterclockwise || Match this pattern to the image. || A1
+~rule Rotation rules | $(2, 5)$ goes to $(-5, 2)$
+~check The point moves from quadrant I to quadrant II, which is counterclockwise.
 = $90^\circ$ counterclockwise
 ?? (-5,2)==(-5,2)
 
@@ -258,26 +373,35 @@ Enlarge and reduce figures from the origin with a scale factor.
 @@mcq Definition
 A dilation with scale factor $k$ about the origin sends $(x, y)$ to
 * $(kx, ky)$ :: Both coordinates are multiplied by $k$.
-- $(x + k, y + k)$ :: Adding slides the figure.
-- $(kx, y)$ :: Both coordinates must change.
-- $(x^k, y^k)$ :: Dilation multiplies, it does not use powers.
->> $(x, y) \to (kx, ky)$ || Recall the rule.
+- $(x + k, y + k)$ :: Adding slides the figure. ::: Added the factor, which slides the figure.
+- $(kx, y)$ :: Both coordinates must change. ::: Stretched in one direction only.
+- $(x^k, y^k)$ :: Dilation multiplies, it does not use powers. ::: Used the factor as a power.
+~plan A dilation multiplies distances from the origin. Think what that does to each coordinate.
+>> $(x, y) \to (kx, ky)$ || Recall what a dilation does.
+~rule Dilation | both coordinates take the same factor
+~check With a factor of $1$ nothing moves, as it should.
 @@mcq Key idea
 A dilation has scale factor $\dfrac13$. It is
 * a reduction :: A factor between $0$ and $1$ makes the figure smaller.
-- an enlargement :: That needs a factor greater than $1$.
-- a translation :: A dilation changes size.
-- neither, the size is unchanged :: Only a factor of $1$ keeps the size.
+- an enlargement :: That needs a factor greater than $1$. ::: Read a factor below $1$ as growth.
+- a translation :: A dilation changes size. ::: Mixed up a change of size with a slide.
+- neither, the size is unchanged :: Only a factor of $1$ keeps the size. ::: Thought only a whole number factor changes the size.
+~plan Compare the factor with $1$: below $1$ shrinks and above $1$ grows.
 >> [[plot -1 7 -1 5.25 | grid | poly 3,3 6,3 3,4.5 | image 1,1 2,1 1,1.5 | guide 0,0 6,3]] || With scale factor ⅓, every length is one third as long.
 >> $0 < \dfrac13 < 1$ || Compare the factor with $1$.
+~rule Dilation | every length is multiplied by $\dfrac13$
+~check A side $3$ units long becomes $1$ unit long.
 @@mcq Common mistake
 A student dilates $(2, 6)$ by $3$ and writes $(5, 9)$. What went wrong?
 * They added $3$ instead of multiplying :: The image is $(6, 18)$.
-- They divided by $3$ :: Dividing gives smaller numbers.
-- They only changed $x$ :: Both numbers changed.
-- Nothing went wrong :: A dilation multiplies.
+- They divided by $3$ :: Dividing gives smaller numbers. ::: Took the student to have divided.
+- They only changed $x$ :: Both numbers changed. ::: Missed that both coordinates were changed.
+- Nothing went wrong :: A dilation multiplies. ::: Accepted adding as if it were multiplying.
+~plan A dilation multiplies. See what the student did to turn $2$ into $5$.
 >> [[plot 0 8 0 20 | guide 0,0 6,18 | pt 2,6 e (2, 6) | pt 6,18 w (6, 18) | pt 5,9 e (5, 9)]] || The image (6, 18) is on the same line from the origin, 3 times as far. The point (5, 9) is not.
 >> $(3 \times 2, 3 \times 6) = (6, 18)$ || Multiply both coordinates.
+~rule Dilation | the factor is $3$
+~check $6 \div 2 = 3$ and $18 \div 6 = 3$, so both coordinates grew by the same factor.
 ?? (3*2,3*6)==(6,18)
 @@frq Basic | Enlarge
 The vertices of a triangle are $A(1, 1)$, $B(3, 1)$ and $C(1, 2)$.
@@ -285,13 +409,20 @@ The vertices of a triangle are $A(1, 1)$, $B(3, 1)$ and $C(1, 2)$.
 [[plot -1 11 -1 8 | grid | poly 1,1 3,1 1,2 | tag 1,1 sw A | tag 3,1 e B | tag 1,2 n C]]
 
 (a) [2] Dilate it by a scale factor of $3$ about the origin.
+~plan Multiply every coordinate by the scale factor, one vertex at a time.
 >> $(x, y) \to (3x, 3y)$ || Multiply both coordinates by $3$. || M1
+~rule Dilation | the factor is $3$
 >> $A'(3, 3)$, $B'(9, 3)$, $C'(3, 6)$ || Work out each image. || A1
+~skip rule: the last step is arithmetic
 >> [[plot -1 11 -1 8 | grid | poly 1,1 3,1 1,2 | image 3,3 9,3 3,6 | guide 0,0 9,3 | guide 0,0 3,6 | tag 3,3 se A′ | tag 9,3 e B′ | tag 3,6 n C′]]
+~check $AB$ is $2$ units and $A'B'$ is $6$ units, which is $3$ times as long.
 = $(3, 3)$, $(9, 3)$, $(3, 6)$
 ?? [(3*x,3*y) for x,y in [(1,1),(3,1),(1,2)]]==[(3,3),(9,3),(3,6)]
 (b) [1] Is this an enlargement or a reduction?
+~plan Only the size of the factor decides which one it is.
 >> $3 > 1$, so an enlargement || Compare the factor with $1$. || A1
+~skip rule: this compares the factor with one
+~check In the picture for (a) the image is the larger triangle.
 = Enlargement
 ?? 3>1
 @@frq On-level | Reduce and reflect
@@ -300,23 +431,36 @@ The vertices are $X(-8, -6)$, $Y(-4, -6)$ and $Z(-4, -2)$.
 [[plot -10 2 -7 2 | grid | poly -8,-6 -4,-6 -4,-2 | tag -8,-6 w X | tag -4,-6 e Y | tag -4,-2 n Z]]
 
 (a) [3] Dilate by $\dfrac12$, then reflect in the $x$-axis.
+~plan Two moves: shrink first, then mirror. Keep the middle points, because the mirror acts on them.
 >> Dilate: $(-4, -3)$, $(-2, -3)$, $(-2, -1)$ || Multiply both coordinates by $\tfrac12$. || M1
->> Reflect: $(x, y) \to (x, -y)$ || Use the rule for the $x$-axis. || M1
+~rule Dilation | the factor is $\dfrac12$
+>> Reflect: $(x, y) \to (x, -y)$ || Mirror in the $x$-axis. || M1
+~rule Reflecting a point | the mirror is the $x$-axis
 >> $(-4, 3)$, $(-2, 3)$, $(-2, 1)$ || Change the sign of each $y$. || A1
+~skip rule: the last step applies the line above
 >> [[plot -10 6 -7 5 | grid | poly -8,-6 -4,-6 -4,-2 | image -4,-3 -2,-3 -2,-1 | image -4,3 -2,3 -2,1 | tag -4,3 w X′ | tag -2,3 e Y′ | tag -2,1 e Z′]] || First the reduction, then its reflection in the x-axis.
+~check The final triangle has sides of $2$ units, half of the original $4$ units.
 = $(-4, 3)$, $(-2, 3)$, $(-2, 1)$
 ?? [(R(x,2),-R(y,2)) for x,y in [(-8,-6),(-4,-6),(-4,-2)]]==[(-4,3),(-2,3),(-2,1)]
 @@frq Advanced | Find the factor
 A dilation about the origin sends $(4, -10)$ to $(6, -15)$.
 (a) [2] Find the scale factor.
->> $k = \dfrac{6}{4} = \dfrac32$ || Divide the image by the original. || M1
+~plan A dilation multiplies both coordinates by one number. Divide an image coordinate by the original to find it.
+>> $k = \dfrac{6}{4} = \dfrac32$ || Let $k$ be the scale factor, and divide image by original. || M1
+~rule Dilation | $6 = k \times 4$
 >> Check: $\dfrac{-15}{-10} = \dfrac32$ || Confirm with the other coordinate. || A1
->> [[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15)]]
+~skip rule: the second line repeats the division
+>> [[plot -4 12 -16 4 | guide 0,0 6,-15 | pt 4,-10 w (4, −10) | pt 6,-15 e (6, −15) | name 8.5,-4 k = 1.5]]
+~check The factor is above $1$, and $(6, -15)$ is farther from the origin than $(4, -10)$.
 = $\dfrac32$
 ?? R(6,4)==R(15,10)
 (b) [2] Which point is sent to $(12, 3)$?
->> $\dfrac32 x = 12$ and $\dfrac32 y = 3$ || Set the rule equal to the image. || M1
+~plan Now the image is known, so undo the multiplication.
+>> $\dfrac32 x = 12$ and $\dfrac32 y = 3$ || Let $(x, y)$ be the point, and set its image equal to $(12, 3)$. || M1
+~rule Dilation | the factor $\dfrac32$ from (a)
 >> $(8, 2)$ || Divide by $\tfrac32$. || A1
+~skip rule: the last step divides
+~check $\tfrac32 \times 8 = 12$ and $\tfrac32 \times 2 = 3$.
 = $(8, 2)$
 ?? (R(3,2)*8,R(3,2)*2)==(12,3)
 
@@ -325,20 +469,28 @@ Recognize similar figures and use proportions to find unknown lengths.
 @@mcq Definition
 Two polygons are similar when
 * matching angles are equal and matching sides are proportional :: Both conditions are needed.
-- matching sides are equal :: That gives congruent figures.
-- only matching angles are equal :: For polygons the sides must be proportional too.
-- they have the same perimeter :: Perimeter does not fix the shape.
+- matching sides are equal :: That gives congruent figures. ::: Gave the test for congruence.
+- only matching angles are equal :: For polygons the sides must be proportional too. ::: Forgot that equal angles alone still let a rectangle stretch.
+- they have the same perimeter :: Perimeter does not fix the shape. ::: Linked the shape to the distance around it.
+~plan Similar means the same shape. Ask what stays fixed when a shape changes size.
 >> Equal angles and proportional sides || Recall the conditions for similarity.
+~rule Similar figures | both conditions together
+~check A photo blown up to poster size keeps square corners and the same proportions.
 @@mcq Key idea
 Is a $5$ by $8$ rectangle similar to a $4$ by $6$ rectangle?
 
 [[geo auto 320 180 | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 8 | side 8,5 8,0 5 | poly 11,0 17,0 17,4 11,4 | side 17,0 11,0 6 | side 17,4 17,0 4]]
 
 * No, $\dfrac{5}{4} \ne \dfrac{8}{6}$ :: The ratios of matching sides differ.
-- Yes, all rectangles are similar :: Only the angles are equal.
-- Yes, both sides grew by about the same amount :: Similarity uses ratios, not differences.
-- No, the areas differ :: Similar figures can have different areas.
+- Yes, all rectangles are similar :: Only the angles are equal. ::: Thought right angles are enough.
+- Yes, both sides grew by about the same amount :: Similarity uses ratios, not differences. ::: Compared how much was added instead of the ratios.
+- No, the areas differ :: Similar figures can have different areas. ::: Treated a difference in area as a difference in shape.
+~plan Every rectangle has right angles, so only the side ratios can decide. Match short with short.
+>> $\dfrac54 = 1.25$ and $\dfrac86 = 1.\overline{3}$ || Divide short side by short side, and long by long.
 >> $1.25 \ne 1.\overline{3}$ || Compare the two ratios.
+~rule Similar figures | the ratios are not equal
+~skip rule: the first line works out the ratios
+~check Short over long is $0.625$ for one and about $0.67$ for the other.
 ?? R(5,4)!=R(8,6)
 @@mcq Common mistake
 A $6$ by $9$ photo is enlarged so the short side is $10$. A student says the long side is $13$. What is wrong?
@@ -346,10 +498,15 @@ A $6$ by $9$ photo is enlarged so the short side is $10$. A student says the lon
 [[geo auto 320 180 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 9 | side 9,6 9,0 6 | poly 13,0 28,0 28,10 13,10 | side 28,0 13,0 ? | side 28,10 28,0 10]]
 
 * The long side is multiplied, not added to: it is $15$ :: The factor is $\tfrac{10}{6} = \tfrac53$.
-- The long side stays $9$ :: Both sides change.
-- The long side is $12$ :: $9 \times \tfrac53 = 15$.
-- Nothing is wrong :: $13$ is not proportional.
->> $9 \times \dfrac{10}{6} = 15$ || Multiply by the scale factor.
+- The long side stays $9$ :: Both sides change. ::: Thought only the side that is mentioned changes.
+- The long side is $12$ :: $9 \times \tfrac53 = 15$. ::: Used a factor that does not come from the short sides.
+- Nothing is wrong :: $13$ is not proportional. ::: Accepted adding the same amount to both sides.
+~plan Enlarging multiplies every length by one factor. Find it from the short sides.
+>> $\dfrac{10}{6} = \dfrac53$ || Divide the new short side by the old one.
+>> $9 \times \dfrac53 = 15$ || Multiply the long side by the same factor.
+~rule Similar figures | one factor works on both sides
+~skip rule: the first line finds the factor
+~check Short over long is $\tfrac23$ before and after: $\tfrac69$ and $\tfrac{10}{15}$.
 ?? 9*R(10,6)==15
 @@frq Basic | Find a side
 Two parallelograms are similar. The first has sides $12$ and $8$. The longer side of the second is $18$.
@@ -357,8 +514,12 @@ Two parallelograms are similar. The first has sides $12$ and $8$. The longer sid
 [[geo auto 320 180 | poly 0,0 12,0 15.2,7.332 3.2,7.332 | side 12,0 0,0 12 | side 15.2,7.332 12,0 8 | poly 20,0 38,0 42.8,10.998 24.8,10.998 | side 38,0 20,0 18 | side 42.8,10.998 38,0 x]]
 
 (a) [2] Find the shorter side $x$ of the second.
->> $\dfrac{x}{8} = \dfrac{18}{12}$ || Set up a proportion with matching sides. || M1
+~plan Pair each side with its partner: long with long and short with short.
+>> $\dfrac{x}{8} = \dfrac{18}{12}$ || Here $x$ pairs with $8$, and $18$ pairs with $12$. || M1
+~rule Similar figures | second shape over first, for both pairs
 >> $x = 12$ || Multiply both sides by $8$. || A1
+~skip rule: the last step solves the proportion
+~check Both sides grew $1.5$ times: $12 \times 1.5 = 18$ and $8 \times 1.5 = 12$.
 = $12$
 ?? R(12,8)==R(18,12)
 @@frq On-level | Similar or not
@@ -367,21 +528,33 @@ Triangle $1$ has sides $4, 6, 8$. Triangle $2$ has sides $6, 9, 12$.
 [[geo auto 320 180 | poly 0,0 8,0 2.75,2.905 | side 8,0 0,0 8 | side 2.75,2.905 8,0 6 | side 0,0 2.75,2.905 4 | poly 12,0 24,0 16.125,4.357 | side 24,0 12,0 12 | side 16.125,4.357 24,0 9 | side 12,0 16.125,4.357 6 | name 4,-2.6 1 | name 18,-2.6 2]]
 
 (a) [3] Are the triangles similar? Show your work.
+~plan Put each set of sides in order, then divide partner by partner. All three ratios must agree.
 >> $\dfrac{6}{4} = \dfrac32$ and $\dfrac{9}{6} = \dfrac32$ || Divide matching sides, smallest with smallest. || M1
 >> $\dfrac{12}{8} = \dfrac32$ || Check the third pair. || M1
 >> Similar, scale factor $\dfrac32$ || All three ratios are equal. || A1
+~rule Similar figures | three ratios of $\dfrac32$
+~skip rule: the first lines work out the ratios
+~check The perimeters, $18$ and $27$, are in the same ratio.
 = Similar, factor $1.5$
 ?? R(6,4)==R(9,6)==R(12,8)
 @@frq Advanced | A map
 The scale on a map is $2$ cm to $75$ km.
 (a) [2] Two cities are $9$ cm apart on the map. How far apart are they really?
->> $\dfrac{d}{9} = \dfrac{75}{2}$ || Set up a proportion. || M1
+~plan A map is similar to the land it shows, so real distance and map distance keep one ratio.
+>> $\dfrac{d}{9} = \dfrac{75}{2}$ || Let $d$ be the real distance in km, and write real over map on both sides. || M1
+~rule Similar figures | one scale for every length on the map
 >> $d = 337.5$ km || Multiply by $9$. || A1
+~skip rule: the last step solves the proportion
+>> [[geo -1 10 -2 2 | seg 0,0 9,0 | pt 0,0 s city | pt 9,0 s city | name 4.5,0.8 9 cm on the map | name 4.5,-0.8 d km on the ground]]
+~check Each map centimeter stands for $37.5$ km, and $9 \times 37.5 = 337.5$.
 = $337.5$ km
 ?? R(75,2)*9==R(675,2)
 (b) [2] A road is $450$ km long. How long is it on the map?
->> $\dfrac{450}{75} \times 2$ || Divide by $75$, then multiply by $2$. || M1
+~plan This goes the other way, from the real length back to the map.
+>> $\dfrac{450}{75} \times 2$ || Count the lots of $75$ km, then allow $2$ cm for each. || M1
 >> $12$ cm || Work out the value. || A1
+~skip rule: this uses the map scale as a rate
+~check $12$ cm is $6$ lots of $2$ cm, standing for $6 \times 75 = 450$ km.
 = $12$ cm
 ?? R(450,75)*2==12
 
@@ -390,30 +563,41 @@ Use the scale factor for lengths and perimeters, and its square for areas.
 @@mcq Key idea
 Two similar figures have side ratio $2 : 5$. What is the ratio of their areas?
 * $4 : 25$ :: Square the ratio of the sides.
-- $2 : 5$ :: That is the ratio of the perimeters.
-- $4 : 10$ :: Square each number, do not double it.
-- $8 : 125$ :: That is for volumes.
+- $2 : 5$ :: That is the ratio of the perimeters. ::: Used the ratio of the lengths for the areas.
+- $4 : 10$ :: Square each number, do not double it. ::: Doubled the numbers instead of squaring them.
+- $8 : 125$ :: That is for volumes. ::: Cubed the ratio, which is how volumes behave.
+~plan An area has a length and a width, and both are scaled.
 >> [[geo auto 280 160 | poly 0,0 2,0 2,2 0,2 | side 2,0 0,0 2 | poly 6,0 11,0 11,5 6,5 | side 11,0 6,0 5 | name 1,1 4 | name 8.5,2.5 25]] || An example with squares. The sides are in the ratio 2 : 5 and the areas are in the ratio 4 : 25.
 >> $2^2 : 5^2 = 4 : 25$ || Square the side ratio.
+~rule Areas of similar figures | the sides are $2 : 5$
+~check Squares with sides $2$ and $5$ have areas $4$ and $25$.
 ?? R(2,5)**2==R(4,25)
 @@mcq Conclusion
 Each side of a square is tripled. What happens to its perimeter and area?
 * Perimeter $\times 3$, area $\times 9$ :: Lengths scale by $k$ and areas by $k^2$.
-- Both $\times 3$ :: Area grows in two directions.
-- Both $\times 9$ :: Perimeter is a length.
-- Perimeter $\times 12$, area $\times 9$ :: Perimeter scales with the side.
->> [[geo auto 260 150 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s]] || The large square holds 9 of the small squares.
->> $k = 3$: perimeter $\times k$, area $\times k^2$ || Compare a length with an area.
+- Both $\times 3$ :: Area grows in two directions. ::: Treated the area like a length.
+- Both $\times 9$ :: Perimeter is a length. ::: Treated the perimeter like an area.
+- Perimeter $\times 12$, area $\times 9$ :: Perimeter scales with the side. ::: Counted the four sides twice over.
+~plan Try it with a square of any side, and compare the measurements before and after.
+>> Perimeter: $4s \to 12s$, which is $\times 3$ || Let $s$ be the side, and let $k = 3$ be the number it is multiplied by.
+~rule Perimeters of similar figures | the factor is $3$
+>> Area: $s^2 \to 9s^2$, which is $\times 9$ || Square the new side: $(3s)^2 = 9s^2$.
+~rule Areas of similar figures | $3^2 = 9$
+>> [[geo auto 260 160 | poly 0,0 2,0 2,2 0,2 | poly 5,0 11,0 11,6 5,6 | dash 7,0 7,6 | dash 9,0 9,6 | dash 5,2 11,2 | dash 5,4 11,4 | side 2,0 0,0 s | side 11,0 5,0 3s | name 8,7 k = 3]]
+~check With a side of $1$, the perimeter goes from $4$ to $12$ and the area from $1$ to $9$.
 @@mcq Common mistake
 The areas of two similar triangles are $9$ and $25$. A student says the side ratio is $9 : 25$. What is it?
 
 [[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | poly 8.5,0 16.833,0 13.437,5.883 | name 2.654,0.977 9 | name 12.923,1.761 25]]
 
 * $3 : 5$ :: Take the square root of the area ratio.
-- $81 : 625$ :: That squares the ratio again.
-- $9 : 25$ :: That is the area ratio.
-- $4.5 : 12.5$ :: Halving does not undo a square.
+- $81 : 625$ :: That squares the ratio again. ::: Squared again instead of undoing the square.
+- $9 : 25$ :: That is the area ratio. ::: Gave the area ratio as the side ratio.
+- $4.5 : 12.5$ :: Halving does not undo a square. ::: Halved the areas instead of taking square roots.
+~plan The area ratio is the side ratio squared, so go backwards with a square root.
 >> $\sqrt9 : \sqrt{25} = 3 : 5$ || Take square roots.
+~rule Areas of similar figures | $9 : 25$ is $3^2 : 5^2$
+~check Squaring $3 : 5$ gives back $9 : 25$.
 ?? sqrt(R(9,25))==R(3,5)
 @@frq Basic | Scale up
 Two similar rectangles have a side ratio of $1 : 4$. The smaller has perimeter $14$ cm and area $12$ cm².
@@ -421,13 +605,21 @@ Two similar rectangles have a side ratio of $1 : 4$. The smaller has perimeter $
 [[geo auto 290 170 | poly 0,0 4,0 4,3 0,3 | poly 6,0 22,0 22,12 6,12 | name 14,6 ?]]
 
 (a) [2] Find the perimeter of the larger one.
->> $14 \times 4$ || Perimeter scales like a length. || M1
+~plan Perimeter is a length, so it changes by the same factor as the sides.
+>> $14 \times 4$ || A ratio of $1 : 4$ means each side is multiplied by $4$. || M1
+~rule Perimeters of similar figures | the factor is $4$
 >> $56$ cm || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check A $4$ by $3$ rectangle has perimeter $14$, and $16$ by $12$ has perimeter $56$.
 = $56$ cm
 ?? 14*4==56
 (b) [2] Find the area of the larger one.
->> $12 \times 4^2$ || Area scales by the square. || M1
+~plan Area is not a length, so it takes the factor twice.
+>> $12 \times 4^2$ || Square the factor before multiplying. || M1
+~rule Areas of similar figures | $4^2 = 16$
 >> $192$ cm² || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check A $4$ by $3$ rectangle has area $12$, and $16 \times 12 = 192$.
 = $192$ cm²
 ?? 12*16==192
 @@frq On-level | Find the smaller area
@@ -436,9 +628,13 @@ Triangles $A$ and $B$ are similar with side ratio $3 : 4$. The area of $B$ is $8
 [[geo auto 320 180 | poly 0,0 5,0 2.962,3.53 | side 5,0 0,0 3 | poly 8.5,0 15.167,0 12.449,4.707 | side 15.167,0 8.5,0 4 | name 2.654,0.977 ? | name 12.039,1.369 80 m²]]
 
 (a) [3] Find the area of $A$.
+~plan Triangle $A$ is the smaller one. Its area is in the ratio of the sides squared.
 >> $\dfrac{\text{Area } A}{80} = \left(\dfrac34\right)^2$ || Square the side ratio. || M1
+~rule Areas of similar figures | the sides are $3 : 4$
 >> $\text{Area } A = 80 \times \dfrac{9}{16}$ || Multiply both sides by $80$. || M1
 >> $45$ m² || Work out the product. || A1
+~skip rule: the later steps solve the proportion
+~check The areas $45$ and $80$ simplify to $9 : 16$.
 = $45$ m²
 ?? 80*R(9,16)==45
 @@frq Advanced | From areas to lengths
@@ -447,12 +643,20 @@ Two similar gardens have areas $50$ m² and $200$ m². The smaller needs $30$ m 
 [[geo auto 320 180 | poly 0,0 5,0 5,3.5 0,3.5 | poly 8,0 18,0 18,7 8,7 | name 2.5,1.75 50 m² | name 13,3.5 200 m²]]
 
 (a) [2] Find the ratio of their side lengths.
+~plan Go backwards from areas to sides: simplify the area ratio, then take its square root.
 >> Area ratio $\dfrac{50}{200} = \dfrac14$ || Simplify the ratio of areas. || M1
 >> Side ratio $1 : 2$ || Take the square root. || A1
+~rule Areas of similar figures | the side ratio squared is $1 : 4$
+~skip rule: the first line simplifies a ratio
+~check Doubling the sides makes the area $4$ times as large, and $4 \times 50 = 200$.
 = $1 : 2$
 ?? sqrt(R(50,200))==R(1,2)
 (b) [2] How much fence does the larger garden need?
->> $30 \times 2$ || Perimeter scales like the sides. || M1
+~plan A fence runs round the edge, so it is a perimeter and grows like a side.
+>> $30 \times 2$ || Multiply by the side ratio, not the area ratio. || M1
+~rule Perimeters of similar figures | the factor is $2$
 >> $60$ m || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check Multiplying by $4$ would be the trap here, since that factor belongs to the area.
 = $60$ m
 ?? 30*2==60

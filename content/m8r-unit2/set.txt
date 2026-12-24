@@ -4,46 +4,66 @@ Triangle $ABC$ is congruent to triangle $DEF$. $AB = 8$ cm and $DE = (3x - 1)$ c
 [[geo auto 320 180 | poly 0,0 8,0 2,5 | side 8,0 0,0 8 cm | tag 0,0 sw A | tag 8,0 se B | tag 2,5 n C | poly 11,0 19,0 13,5 | side 19,0 11,0 (3x − 1) cm | tag 11,0 sw D | tag 19,0 se E | tag 13,5 n F]]
 
 * $3$ :: $AB$ matches $DE$, so $3x - 1 = 8$.
-- $\dfrac73$ :: Add $1$ to both sides before you divide.
-- $8$ :: That is the length of $DE$, not the value of $x$.
-- $9$ :: That is $3x$. Divide by $3$.
+- $\dfrac73$ :: Add $1$ to both sides before you divide. ::: Subtracted $1$ where it needed adding.
+- $8$ :: That is the length of $DE$, not the value of $x$. ::: Gave the matching length itself.
+- $9$ :: That is $3x$. Divide by $3$. ::: Stopped one step early.
+~plan $AB$ and $DE$ use the first two letters of each name, so they match and are equal.
 >> $3x - 1 = 8$ || Matching sides of congruent figures are equal.
+~rule Congruent figures | $DE = AB$
 >> $3x = 9$, so $x = 3$ || Add $1$ to both sides, then divide by $3$.
+~skip rule: the last step solves an equation
+~check With $x = 3$, $DE = 3(3) - 1 = 8$ cm.
 ?? 3*3-1==8
 @@mcq 2 | Move a point
 The point $A(-3, 4)$ is translated by $(x, y) \to (x + 5, y - 6)$. The image is
 * $(2, -2)$ :: $-3 + 5 = 2$ and $4 - 6 = -2$.
-- $(-8, 10)$ :: Add $5$ to $x$ and subtract $6$ from $y$.
-- $(2, 10)$ :: The rule subtracts $6$ from $y$.
-- $(-9, 9)$ :: The $5$ changes $x$ and the $-6$ changes $y$.
+- $(-8, 10)$ :: Add $5$ to $x$ and subtract $6$ from $y$. ::: Used both shifts with the wrong signs.
+- $(2, 10)$ :: The rule subtracts $6$ from $y$. ::: Added $6$ instead of taking it away.
+- $(-9, 9)$ :: The $5$ changes $x$ and the $-6$ changes $y$. ::: Gave each shift to the wrong coordinate.
+~plan Read the rule as two moves: $+5$ is a move right and $-6$ is a move down.
 >> [[plot -6 6 -4.5 4.5 | grid | pt -3,4 w A(−3, 4) | guide -3,4 2,4 | guide 2,4 2,-2 | pt 2,-2 e A′]] || 5 units right, then 6 units down.
->> $(-3 + 5, 4 - 6) = (2, -2)$ || Put the coordinates of $A$ into the rule.
+>> $(-3 + 5, 4 - 6) = (2, -2)$ || Put the coordinates of $A$ in.
+~rule Translation rule | $5$ right and $6$ down
+~check From $(2, -2)$, going $5$ left and $6$ up reaches $(-3, 4)$ again.
 ?? (-3+5,4-6)==(2,-2)
 @@mcq 3 | Reflect a point
 The point $(4, -7)$ is reflected in the $x$-axis. The image is
 * $(4, 7)$ :: Only the sign of $y$ changes.
-- $(-4, -7)$ :: That is the reflection in the $y$-axis.
-- $(-4, 7)$ :: That is a turn of $180^\circ$.
-- $(-7, 4)$ :: The coordinates do not swap.
+- $(-4, -7)$ :: That is the reflection in the $y$-axis. ::: Used the $y$-axis as the mirror.
+- $(-4, 7)$ :: That is a turn of $180^\circ$. ::: Changed both signs.
+- $(-7, 4)$ :: The coordinates do not swap. ::: Swapped the two coordinates.
+~plan The mirror is the $x$-axis, so only the height of the point changes.
 >> $(x, y) \to (x, -y)$ || Keep $x$ and change the sign of $y$.
->> $(4, -7) \to (4, 7)$ || Apply the rule.
+~rule Reflecting a point | the mirror is the $x$-axis
+>> $(4, -7) \to (4, 7)$ || Do this to the point.
+~skip rule: the last step substitutes
+>> [[plot -8 8 -8 8 | grid | pt 4,-7 e (4, −7) | pt 4,7 e (4, 7) | guide 4,-7 4,7]]
+~check The point was $7$ below the axis and its image is $7$ above it.
 ?? (4,-(-7))==(4,7)
 @@mcq 4 | Turn a point
 The point $(2, 5)$ is rotated $90^\circ$ counterclockwise about the origin. The image is
 * $(-5, 2)$ :: A quarter turn counterclockwise gives $(x, y) \to (-y, x)$.
-- $(5, -2)$ :: That is the turn clockwise.
-- $(-2, -5)$ :: That is a turn of $180^\circ$.
-- $(-2, 5)$ :: That is the reflection in the $y$-axis.
->> $(x, y) \to (-y, x)$ || Use the rule for $90^\circ$ counterclockwise.
+- $(5, -2)$ :: That is the turn clockwise. ::: Turned clockwise.
+- $(-2, -5)$ :: That is a turn of $180^\circ$. ::: Turned half way round.
+- $(-2, 5)$ :: That is the reflection in the $y$-axis. ::: Mirrored the point instead of turning it.
+~plan The point starts in quadrant I. A quarter turn counterclockwise carries it to quadrant II.
+>> $(x, y) \to (-y, x)$ || Write what this quarter turn does.
+~rule Rotation rules | $90^\circ$ counterclockwise
 >> [[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt -5,2 w (−5, 2) | seg 0,0 2,5 | seg 0,0 -5,2]] || The segment to the point turns through a right angle.
+>> $(2, 5) \to (-5, 2)$ || Put in $x = 2$ and $y = 5$.
+~skip rule: the last step substitutes
+~check Both points are equally far from the origin, since $2^2 + 5^2 = (-5)^2 + 2^2$.
 ?? 2*(-5)+5*2==0
 @@mcq 5 | Dilate a point
 The point $(6, -4)$ is dilated by a scale factor of $\dfrac12$ about the origin. The image is
 * $(3, -2)$ :: Multiply both coordinates by $\dfrac12$.
-- $(12, -8)$ :: That is a scale factor of $2$.
-- $(5.5, -4.5)$ :: Multiply by the scale factor. Do not add or subtract it.
-- $(3, -4)$ :: Both coordinates are multiplied.
+- $(12, -8)$ :: That is a scale factor of $2$. ::: Used the factor $2$ instead of $\tfrac12$.
+- $(5.5, -4.5)$ :: Multiply by the scale factor. Do not add or subtract it. ::: Took the factor away from each number.
+- $(3, -4)$ :: Both coordinates are multiplied. ::: Scaled only the first coordinate.
+~plan A factor of $\tfrac12$ halves the distance from the origin, so halve both coordinates.
 >> $\left(\dfrac12 \cdot 6, \dfrac12 \cdot (-4)\right) = (3, -2)$ || Multiply each coordinate by the scale factor.
+~rule Dilation | the factor is $\dfrac12$
+~check The point $(3, -2)$ is halfway from the origin to $(6, -4)$.
 ?? (R(6,2),R(-4,2))==(3,-2)
 @@mcq 6 | Missing side
 The two triangles are similar. The value of $x$ is
@@ -51,20 +71,28 @@ The two triangles are similar. The value of $x$ is
 [[geo auto 320 190 | poly 0,0 4,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | poly 7,0 17,0 17,7.5 | side 17,0 7,0 10 | side 17,7.5 17,0 x]]
 
 * $7.5$ :: The scale factor is $\dfrac{10}{4} = 2.5$ and $3 \times 2.5 = 7.5$.
-- $9$ :: Similar figures are scaled by a factor, not by adding $6$.
-- $1.2$ :: Multiply by $2.5$ for the larger triangle.
-- $13\dfrac13$ :: The side $x$ matches the side of length $3$.
->> $\dfrac{x}{3} = \dfrac{10}{4}$ || Matching sides of similar figures are in proportion.
+- $9$ :: Similar figures are scaled by a factor, not by adding $6$. ::: Added the same amount to a side.
+- $1.2$ :: Multiply by $2.5$ for the larger triangle. ::: Divided by the factor where it should multiply.
+- $13\dfrac13$ :: The side $x$ matches the side of length $3$. ::: Paired $x$ with the wrong side.
+~plan The bases match and the upright sides match. Write one ratio for each pair.
+>> $\dfrac{x}{3} = \dfrac{10}{4}$ || Here $x$ pairs with $3$, and $10$ pairs with $4$.
+~rule Similar figures | large over small for both pairs
 >> $x = 3 \times 2.5 = 7.5$ || Multiply both sides by $3$.
+~skip rule: the last step solves the proportion
+~check Both sides grew by $2.5$: $4 \times 2.5 = 10$ and $3 \times 2.5 = 7.5$.
 ?? 3*R(10,4)==R(15,2)
 @@mcq 7 | Area ratio
 Two similar triangles have matching sides in the ratio $3 : 4$. The smaller has an area of $27$ cm². The area of the larger is
 * $48$ cm² :: Areas are in the ratio $9 : 16$.
-- $36$ cm² :: That multiplies by the ratio of the sides, not its square.
-- $64$ cm² :: $\left(\dfrac43\right)^3$ is for volumes.
-- $15.1875$ cm² :: The larger area must be greater than $27$ cm².
->> $\dfrac{27}{A} = \left(\dfrac34\right)^2 = \dfrac{9}{16}$ || The ratio of the areas is the square of the ratio of the sides.
+- $36$ cm² :: That multiplies by the ratio of the sides, not its square. ::: Used the side ratio on an area.
+- $64$ cm² :: $\left(\dfrac43\right)^3$ is for volumes. ::: Cubed the ratio.
+- $15.1875$ cm² :: The larger area must be greater than $27$ cm². ::: Turned the ratio upside down.
+~plan The sides are $3 : 4$, so the areas are $3^2 : 4^2$. The larger area must come out above $27$.
+>> $\dfrac{27}{A} = \left(\dfrac34\right)^2 = \dfrac{9}{16}$ || Let $A$ be the larger area, and square the side ratio.
+~rule Areas of similar figures | the sides are $3 : 4$
 >> $A = 27 \times \dfrac{16}{9} = 48$ cm² || Solve the proportion for $A$.
+~skip rule: the last step solves the proportion
+~check The areas $27$ and $48$ simplify to $9 : 16$.
 ?? 27*R(16,9)==48
 @@frq 1 | On-level | Matching parts
 Triangle $ABC$ is congruent to triangle $PQR$. $AB = 5$ cm, $BC = 8$ cm, $\angle B = 70^\circ$ and $PR = 9$ cm.
@@ -72,14 +100,22 @@ Triangle $ABC$ is congruent to triangle $PQR$. $AB = 5$ cm, $BC = 8$ cm, $\angle
 [[geo auto 320 180 | poly 0,0 8,0 1.6,4.7 | tag 0,0 sw B | tag 8,0 se C | tag 1.6,4.7 n A | side 8,0 0,0 8 cm | side 0,0 1.6,4.7 5 cm | ang 0,0 8,0 1.6,4.7 70° | poly 11,0 19,0 12.6,4.7 | tag 11,0 sw Q | tag 19,0 se R | tag 12.6,4.7 n P | side 12.6,4.7 19,0 9 cm]]
 
 (a) [3] Write down $PQ$, $QR$ and $\angle Q$.
->> $PQ = AB = 5$ cm || $PQ$ matches $AB$. || A1
->> $QR = BC = 8$ cm || $QR$ matches $BC$. || A1
->> $\angle Q = \angle B = 70^\circ$ || $Q$ matches $B$. || A1
+~plan Line up the names: $A$ with $P$, $B$ with $Q$ and $C$ with $R$.
+>> $PQ = AB = 5$ cm || $PQ$ pairs with $AB$. || A1
+~rule Congruent figures | matching sides and angles are equal
+>> $QR = BC = 8$ cm || $QR$ pairs with $BC$. || A1
+>> $\angle Q = \angle B = 70^\circ$ || $Q$ pairs with $B$. || A1
+~skip rule: the other lines use the same matching
+~check In both triangles the $70^\circ$ angle sits between the $5$ cm and $8$ cm sides.
 = $PQ = 5$ cm, $QR = 8$ cm, $\angle Q = 70^\circ$
 ?? 5==5 and 8==8
 (b) [2] Find the perimeter of triangle $ABC$.
->> $AC = PR = 9$ cm || $AC$ matches $PR$. || M1
+~plan The third side of $ABC$ is not given, but its partner $PR$ is.
+>> $AC = PR = 9$ cm || $AC$ pairs with $PR$. || M1
+~rule Congruent figures | matching sides are equal
 >> $5 + 8 + 9 = 22$ cm || Add the three sides. || A1
+~skip rule: the last step adds
+~check Adding the sides of $PQR$ gives the same $5 + 8 + 9$.
 = $22$ cm
 ?? 5+8+9==22
 @@frq 2 | Basic | Slide a triangle
@@ -88,14 +124,21 @@ The triangle is translated $5$ units left and $2$ units up.
 [[plot -6 6 -4.5 4.5 | grid | poly 1,-3 4,-3 4,-1 | tag 1,-3 sw A | tag 4,-3 se B | tag 4,-1 ne C]]
 
 (a) [3] Give the coordinates of $A'$, $B'$ and $C'$.
+~plan Left takes away from $x$ and up adds to $y$. Move one corner at a time.
 >> $A(1, -3) \to A'(-4, -1)$ || Subtract $5$ from $x$ and add $2$ to $y$. || M1
->> $B(4, -3) \to B'(-1, -1)$ || Apply the same rule. || A1
->> $C(4, -1) \to C'(-1, 1)$ || Apply the same rule. || A1
+~rule Translation rule | $5$ left and $2$ up
+>> $B(4, -3) \to B'(-1, -1)$ || Make the same change. || A1
+>> $C(4, -1) \to C'(-1, 1)$ || Make the same change. || A1
+~skip rule: the other corners repeat the first step
 >> [[plot -6 6 -4.5 4.5 | grid | poly 1,-3 4,-3 4,-1 | image -4,-1 -1,-1 -1,1 | tag -4,-1 sw A′ | tag -1,-1 se B′ | tag -1,1 ne C′]]
+~check $A'B'$ runs from $x = -4$ to $x = -1$, so it is $3$ long, like $AB$.
 = $(-4, -1)$, $(-1, -1)$, $(-1, 1)$
 ?? [(x-5,y+2) for x,y in [(1,-3),(4,-3),(4,-1)]]==[(-4,-1),(-1,-1),(-1,1)]
 (b) [1] Are the two triangles congruent? Explain.
+~plan A slide is a rigid motion, so think about what it leaves alone.
 >> Yes, a translation does not change lengths or angles || State what a translation keeps. || R1
+~rule Congruent figures | every length and angle is unchanged
+~check The two flat sides are both $3$ long and the two upright sides are both $2$.
 = Yes
 ?? 4-1==-1-(-4)
 @@frq 3 | On-level | Mirror image
@@ -104,14 +147,21 @@ Triangle $PQR$ has vertices $P(-5, 1)$, $Q(-1, 1)$ and $R(-2, 4)$.
 [[plot -6 6 -4.5 4.5 | grid | poly -5,1 -1,1 -2,4 | tag -5,1 sw P | tag -1,1 se Q | tag -2,4 n R]]
 
 (a) [3] Give the vertices of its reflection in the $y$-axis.
+~plan The mirror is the $y$-axis, so each corner jumps across it and keeps its height.
 >> $(x, y) \to (-x, y)$ || Change the sign of each $x$-coordinate. || M1
->> $P'(5, 1)$ and $Q'(1, 1)$ || Apply the rule to $P$ and $Q$. || A1
->> $R'(2, 4)$ || Apply the rule to $R$. || A1
+~rule Reflecting a point | the mirror is the $y$-axis
+>> $P'(5, 1)$ and $Q'(1, 1)$ || Do this to $P$ and $Q$. || A1
+>> $R'(2, 4)$ || Do this to $R$. || A1
+~skip rule: these lines use the move from the first one
 >> [[plot -6 6 -4.5 4.5 | grid | poly -5,1 -1,1 -2,4 | image 5,1 1,1 2,4 | tag 5,1 se P′ | tag 1,1 sw Q′ | tag 2,4 n R′]]
+~check $P$ is $5$ left of the axis and $P'$ is $5$ right of it.
 = $P'(5, 1)$, $Q'(1, 1)$, $R'(2, 4)$
 ?? [(-x,y) for x,y in [(-5,1),(-1,1),(-2,4)]]==[(5,1),(1,1),(2,4)]
 (b) [1] How far is $R$ from its image $R'$?
+~plan $R$ and $R'$ are level with each other, so only their $x$-coordinates differ.
 >> $2 - (-2) = 4$ units || Both points have $y = 4$, so subtract the $x$-coordinates. || A1
+~skip rule: this subtracts coordinates
+~check $R$ is $2$ units from the mirror on one side and $R'$ is $2$ on the other.
 = $4$ units
 ?? 2-(-2)==4
 @@frq 4 | On-level | A quarter turn
@@ -120,14 +170,21 @@ The triangle is rotated $90^\circ$ clockwise about the origin.
 [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | tag 1,1 sw A | tag 4,1 se B | tag 4,3 ne C]]
 
 (a) [3] Give the coordinates of $A'$, $B'$ and $C'$.
->> $(x, y) \to (y, -x)$ || Use the rule for $90^\circ$ clockwise. || M1
->> $A'(1, -1)$ and $B'(1, -4)$ || Apply the rule to $A$ and $B$. || A1
->> $C'(3, -4)$ || Apply the rule to $C$. || A1
+~plan The triangle is in quadrant I. A quarter turn clockwise moves it to quadrant IV.
+>> $(x, y) \to (y, -x)$ || Write what a quarter turn clockwise does. || M1
+~rule Rotation rules | $90^\circ$ clockwise
+>> $A'(1, -1)$ and $B'(1, -4)$ || Do this to $A$ and $B$. || A1
+>> $C'(3, -4)$ || Do this to $C$. || A1
+~skip rule: these lines use the move from the first one
 >> [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 1,-1 1,-4 3,-4 | tag 1,-1 w A′ | tag 1,-4 sw B′ | tag 3,-4 se C′]]
+~check Side $AB$ is flat and $3$ long, so $A'B'$ should be upright and $3$ long.
 = $(1, -1)$, $(1, -4)$, $(3, -4)$
 ?? [(y,-x) for x,y in [(1,1),(4,1),(4,3)]]==[(1,-1),(1,-4),(3,-4)]
 (b) [1] Describe one rotation that takes the image back to the start.
->> $90^\circ$ counterclockwise about the origin || Turn the same amount the opposite way. || A1
+~plan Undo a turn with an equal turn the opposite way.
+>> $90^\circ$ counterclockwise about the origin || Turn the same amount the other way. || A1
+~rule Rotation rules | $90^\circ$ counterclockwise
+~check It sends $A'(1, -1)$ back to $(1, 1)$.
 = $90^\circ$ counterclockwise about the origin
 ?? [(-b,a) for a,b in [(1,-1),(1,-4),(3,-4)]]==[(1,1),(4,1),(4,3)]
 @@frq 5 | On-level | Make it bigger
@@ -136,14 +193,21 @@ The triangle is dilated by a scale factor of $1.5$ about the origin.
 [[plot -1 11 -1 8 | grid | poly 2,2 6,2 2,4 | tag 2,2 sw A | tag 6,2 se B | tag 2,4 nw C]]
 
 (a) [3] Find the coordinates of the image.
+~plan The center is the origin, so every coordinate is multiplied by $1.5$.
 >> $(x, y) \to (1.5x, 1.5y)$ || Multiply each coordinate by $1.5$. || M1
->> $A'(3, 3)$ and $B'(9, 3)$ || Apply the rule to $A$ and $B$. || A1
->> $C'(3, 6)$ || Apply the rule to $C$. || A1
+~rule Dilation | the factor is $1.5$
+>> $A'(3, 3)$ and $B'(9, 3)$ || Do this to $A$ and $B$. || A1
+>> $C'(3, 6)$ || Do this to $C$. || A1
+~skip rule: these lines use the move from the first one
 >> [[plot -1 11 -1 8 | grid | poly 2,2 6,2 2,4 | image 3,3 9,3 3,6 | guide 0,0 9,3 | guide 0,0 3,6]]
+~check $AB$ grows from $4$ units to $6$, which is $4 \times 1.5$.
 = $(3, 3)$, $(9, 3)$, $(3, 6)$
 ?? [(R(3,2)*x,R(3,2)*y) for x,y in [(2,2),(6,2),(2,4)]]==[(3,3),(9,3),(3,6)]
 (b) [1] Is this an enlargement or a reduction? Give a reason.
+~plan Ask whether the factor makes lengths longer or shorter.
 >> Enlargement, because the scale factor is greater than $1$ || Compare the scale factor with $1$. || R1
+~skip rule: this compares the factor with one
+~check In the picture for (a) the image is bigger and farther from the origin.
 = Enlargement
 ?? R(3,2)>1
 @@frq 6 | On-level | Two rectangles
@@ -152,13 +216,22 @@ Rectangle $1$ is $6$ cm by $9$ cm. Rectangle $2$ is $10$ cm by $15$ cm.
 [[geo auto 320 210 | poly 0,0 6,0 6,9 0,9 | side 6,0 0,0 6 cm | side 6,9 6,0 9 cm | poly 11,0 21,0 21,15 11,15 | side 21,0 11,0 10 cm | side 21,15 21,0 15 cm]]
 
 (a) [2] Are the rectangles similar? Show why.
->> $\dfrac{6}{10} = \dfrac35$ and $\dfrac{9}{15} = \dfrac35$ || Compare the ratios of the matching sides. || M1
+~plan Rectangles already have equal angles, so only the side ratios need testing.
+>> $\dfrac{6}{10} = \dfrac35$ and $\dfrac{9}{15} = \dfrac35$ || Compare short with short and long with long. || M1
+~rule Similar figures | both ratios are $\dfrac35$
 >> Yes, the ratios are equal and all angles are $90^\circ$ || State the conclusion. || R1
+~skip rule: the last step states the result
+~check Multiplying $6$ and $9$ by $\tfrac53$ gives $10$ and $15$ exactly.
 = Yes
 ?? R(6,10)==R(9,15)
 (b) [2] A third rectangle is similar to Rectangle $1$. Its shorter side is $14$ cm. Find its longer side.
->> $\dfrac{y}{9} = \dfrac{14}{6}$ || Set up a proportion with matching sides. || M1
+~plan The shorter side $14$ cm pairs with the shorter side $6$ cm of Rectangle $1$.
+>> $\dfrac{y}{9} = \dfrac{14}{6}$ || Let $y$ be the longer side in cm, and pair long with long. || M1
+~rule Similar figures | one ratio for both pairs
 >> $y = 21$ cm || Multiply both sides by $9$. || A1
+~skip rule: the last step solves the proportion
+>> [[geo auto 200 200 | poly 0,0 14,0 14,21 0,21 | side 14,0 0,0 14 cm | side 14,21 14,0 y cm | name 7,10.5 third]]
+~check Both $14 : 21$ and $6 : 9$ simplify to $2 : 3$.
 = $21$ cm
 ?? 9*R(14,6)==21
 @@frq 7 | On-level | Similar pentagons
@@ -167,13 +240,21 @@ Two pentagons are similar. A side of the small one is $5$ cm and the matching si
 [[geo auto 320 180 | poly 1,0 4,0 5,2.6 2.5,4.4 0,2.6 | side 4,0 1,0 5 cm | name 2.5,2.2 35 cm² | poly 9,0 18,0 21,7.8 13.5,13.2 6,7.8 | side 18,0 9,0 15 cm]]
 
 (a) [2] Find the perimeter of the large pentagon.
->> $k = \dfrac{15}{5} = 3$ || Divide the matching sides to get the scale factor. || M1
->> $22 \times 3 = 66$ cm || Perimeter is multiplied by the scale factor. || A1
+~plan Find how many times longer the large sides are, then use that on the perimeter.
+>> Scale factor $= \dfrac{15}{5} = 3$ || Divide the matching sides. || M1
+~rule Similar figures | one factor for every side
+>> $22 \times 3 = 66$ cm || Multiply the perimeter by the factor. || A1
+~rule Perimeters of similar figures | the factor is $3$
+~check The perimeter tripled from $22$, just as the side tripled from $5$.
 = $66$ cm
 ?? 22*3==66
 (b) [2] Find the area of the large pentagon.
->> $35 \times 3^2$ || Area is multiplied by the square of the scale factor. || M1
+~plan Area is not a length, so the factor $3$ is needed twice.
+>> $35 \times 3^2$ || Multiply the area by the square of the factor. || M1
+~rule Areas of similar figures | $3^2 = 9$
 >> $315$ cm² || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check $315 \div 35 = 9$, not $3$.
 = $315$ cm²
 ?? 35*9==315
 @@frq 1,2,3 | Multistage | Flip, then slide
@@ -182,19 +263,31 @@ Triangle $ABC$ is reflected in the $y$-axis. The image is then translated $4$ un
 [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | tag 1,1 sw A | tag 4,1 se B | tag 4,3 ne C]]
 
 (a) [2] Find the vertices after the reflection.
+~plan Do the reflection first, because the slide acts on its result.
 >> $(x, y) \to (-x, y)$ || Change the sign of each $x$-coordinate. || M1
->> $(-1, 1)$, $(-4, 1)$, $(-4, 3)$ || Apply the rule to the three vertices. || A1
+~rule Reflecting a point | the mirror is the $y$-axis
+>> $(-1, 1)$, $(-4, 1)$, $(-4, 3)$ || Do this to the three vertices. || A1
+~skip rule: the last step uses the move above
+~check All three new points have negative $x$, so they are left of the $y$-axis.
 = $(-1, 1)$, $(-4, 1)$, $(-4, 3)$
 ?? [(-x,y) for x,y in [(1,1),(4,1),(4,3)]]==[(-1,1),(-4,1),(-4,3)]
 (b) [2] Find the vertices of the final image.
+~plan Start from the points in (a). A move down changes only $y$.
 >> $(x, y) \to (x, y - 4)$ || Subtract $4$ from each $y$-coordinate. || M1
->> $(-1, -3)$, $(-4, -3)$, $(-4, -1)$ || Apply the rule to the reflected vertices. || A1
+~rule Translation rule | $4$ down
+>> $(-1, -3)$, $(-4, -3)$, $(-4, -1)$ || Do this to the reflected vertices. || A1
+~skip rule: the last step uses the move above
 >> [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image -1,-3 -4,-3 -4,-1]]
+~check The corner $(4, 1)$ is mirrored to $(-4, 1)$ and then dropped to $(-4, -3)$.
 = $(-1, -3)$, $(-4, -3)$, $(-4, -1)$
 ?? [(x,y-4) for x,y in [(-1,1),(-4,1),(-4,3)]]==[(-1,-3),(-4,-3),(-4,-1)]
 (c) [2] Is the final image congruent to triangle $ABC$? Explain.
+~plan Take the two moves one at a time: does either change a length or an angle?
 >> A reflection and a translation keep all lengths and angles || Say what each move keeps. || M1
 >> Yes, they are congruent || A sequence of rigid motions gives a congruent figure. || R1
+~rule Congruent figures | nothing about the shape or size has changed
+~skip rule: the first step describes the moves
+~check The first and final triangles both have legs of $3$ and $2$ units.
 = Yes
 ?? 4-1==-1-(-4) and 3-1==-1-(-3)
 @@frq 5,6,7 | Multistage | Enlarge a rectangle
@@ -203,19 +296,31 @@ A rectangle has vertices $(1, 1)$, $(3, 1)$, $(3, 2)$ and $(1, 2)$. It is dilate
 [[plot -1 11 -1 8 | grid | poly 1,1 3,1 3,2 1,2]]
 
 (a) [2] Find the vertices of the image.
+~plan Dilating from the origin triples every coordinate.
 >> $(x, y) \to (3x, 3y)$ || Multiply each coordinate by $3$. || M1
->> $(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$ || Apply the rule to the four vertices. || A1
+~rule Dilation | the factor is $3$
+>> $(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$ || Do this to the four vertices. || A1
+~skip rule: the last step uses the move above
 >> [[plot -1 11 -1 8 | grid | poly 1,1 3,1 3,2 1,2 | image 3,3 9,3 9,6 3,6 | guide 0,0 9,6]]
+~check The bottom side goes from $2$ units long to $6$ units long.
 = $(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$
 ?? [(3*x,3*y) for x,y in [(1,1),(3,1),(3,2),(1,2)]]==[(3,3),(9,3),(9,6),(3,6)]
 (b) [2] Find the perimeter of each rectangle.
+~plan Perimeter is the distance round, so add two lengths and two widths.
 >> $2(2 + 1) = 6$ units || The first rectangle is $2$ by $1$. || A1
+~rule Perimeter of a rectangle | $l = 2$ and $w = 1$
 >> $2(6 + 3) = 18$ units || The image is $6$ by $3$. || A1
+~rule Perimeter of a rectangle | $l = 6$ and $w = 3$
+~check $18 = 3 \times 6$, the scale factor times the old perimeter.
 = $6$ units and $18$ units
 ?? 2*(2+1)==6 and 2*(6+3)==18
 (c) [3] Find the ratio of the areas, and explain why it is not $3 : 1$.
+~plan Find both areas and compare them, then see what happened to each direction.
 >> $2 \times 1 = 2$ and $6 \times 3 = 18$ || Find both areas. || M1
 >> $18 : 2 = 9 : 1$ || Simplify the ratio. || A1
 >> Both the length and the width are multiplied by $3$ || So the area is multiplied by $3^2 = 9$. || R1
+~rule Areas of similar figures | the factor $3$ is used twice
+~skip rule: the first two lines find and compare areas
+~check Nine of the small rectangles would tile the large one.
 = $9 : 1$
 ?? R(18,2)==3**2

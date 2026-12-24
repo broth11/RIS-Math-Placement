@@ -4,47 +4,65 @@ Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $\angle C = 100^\circ
 [[geo auto 320 180 | poly 0,0 6,0 5,4 1.5,3 | tag 0,0 sw A | tag 6,0 se B | tag 5,4 n C | tag 1.5,3 nw D | ang 5,4 6,0 1.5,3 100° | poly 9,0 15,0 14,4 10.5,3 | tag 9,0 sw E | tag 15,0 se F | tag 14,4 n G | tag 10.5,3 nw H | ang 14,4 15,0 10.5,3 (2x + 30)°]]
 
 * $35$ :: $C$ matches $G$, so $2x + 30 = 100$.
-- $65$ :: Subtract $30$ before you divide by $2$.
-- $25$ :: The angles are equal. They do not add up to $180^\circ$.
-- $100$ :: That is the size of $\angle G$, not the value of $x$.
+- $65$ :: Subtract $30$ before you divide by $2$. ::: Added $30$ where it should be taken away.
+- $25$ :: The angles are equal. They do not add up to $180^\circ$. ::: Made the two angles add to $180^\circ$.
+- $100$ :: That is the size of $\angle G$, not the value of $x$. ::: Gave the angle instead of $x$.
+~plan $C$ is third in $ABCD$ and $G$ is third in $EFGH$, so these two angles match.
 >> $2x + 30 = 100$ || Matching angles of congruent figures are equal.
+~rule Congruent figures | $\angle G = \angle C$
 >> $2x = 70$, so $x = 35$ || Subtract $30$, then divide by $2$.
+~skip rule: the last step solves an equation
+~check With $x = 35$, $\angle G = 70 + 30 = 100^\circ$.
 ?? 2*35+30==100
 @@mcq 2 | Find the start
 After the translation $(x, y) \to (x - 4, y + 2)$, a point is at $(1, -3)$. Where did it start?
 * $(5, -5)$ :: Undo the slide: add $4$ to $x$ and subtract $2$ from $y$.
-- $(-3, -1)$ :: That applies the rule again instead of undoing it.
-- $(5, -1)$ :: The $y$-coordinate must go back down by $2$.
-- $(-3, -5)$ :: The $x$-coordinate must go back right by $4$.
+- $(-3, -1)$ :: That applies the rule again instead of undoing it. ::: Made the same move again instead of undoing it.
+- $(5, -1)$ :: The $y$-coordinate must go back down by $2$. ::: Undid only the sideways move.
+- $(-3, -5)$ :: The $x$-coordinate must go back right by $4$. ::: Undid only the move up.
+~plan The point we know is the image. Go backwards: $4$ right and $2$ down.
 >> [[plot -3 9 -7 2 | grid | pt 1,-3 n image | guide 1,-3 5,-3 | guide 5,-3 5,-5 | pt 5,-5 s start]] || Go back the way the point came.
->> $x - 4 = 1$ and $y + 2 = -3$ || Set the rule equal to the image.
+>> $x - 4 = 1$ and $y + 2 = -3$ || Let $(x, y)$ be the start, and set its image equal to $(1, -3)$.
+~rule Translation rule | the image is $4$ left and $2$ up from the start
 >> $x = 5$ and $y = -5$ || Add $4$, and subtract $2$.
+~skip rule: the last step solves the two equations
+~check Move $(5, -5)$ forward again: $(5 - 4, -5 + 2) = (1, -3)$.
 ?? (5-4,-5+2)==(1,-3)
 @@mcq 3 | Stays put
 Which point does not move when it is reflected in the $y$-axis?
 * $(0, 6)$ :: It is on the mirror line.
-- $(6, 0)$ :: It moves to $(-6, 0)$.
-- $(6, 6)$ :: It moves to $(-6, 6)$.
-- $(-6, 6)$ :: It moves to $(6, 6)$.
+- $(6, 0)$ :: It moves to $(-6, 0)$. ::: Chose a point on the $x$-axis, which is not the mirror.
+- $(6, 6)$ :: It moves to $(-6, 6)$. ::: Thought equal coordinates hold a point still.
+- $(-6, 6)$ :: It moves to $(6, 6)$. ::: Thought opposite coordinates hold a point still.
+~plan A point stays put only if it already lies on the mirror.
 >> $(x, y) \to (-x, y)$ || A point stays put only when $-x = x$.
+~rule Reflecting a point | the mirror is the $y$-axis
 >> $x = 0$ || So the point is on the $y$-axis.
+~skip rule: the last step solves for the coordinate
+~check Changing the sign of $0$ leaves $0$, so $(0, 6)$ stays where it is.
 ?? -0==0
 @@mcq 4 | Name the turn
 A rotation about the origin takes $(3, 4)$ to $(4, -3)$. The rotation is
 * $90^\circ$ clockwise :: The rule $(x, y) \to (y, -x)$ gives $(4, -3)$.
-- $90^\circ$ counterclockwise :: That gives $(-4, 3)$.
-- $180^\circ$ :: That gives $(-3, -4)$.
-- $270^\circ$ clockwise :: That is the same as $90^\circ$ counterclockwise.
+- $90^\circ$ counterclockwise :: That gives $(-4, 3)$. ::: Turned the wrong way.
+- $180^\circ$ :: That gives $(-3, -4)$. ::: Used a half turn.
+- $270^\circ$ clockwise :: That is the same as $90^\circ$ counterclockwise. ::: Named a turn that matches $90^\circ$ counterclockwise.
+~plan The point goes from quadrant I to quadrant IV, which looks like one quarter turn with the clock.
 >> [[plot -8 8 -6 6 | grid | pt 3,4 n (3, 4) | pt 4,-3 s (4, −3) | seg 0,0 3,4 | seg 0,0 4,-3]] || The point turns a quarter turn in the direction of the clock hands.
->> $(3, 4) \to (4, -3)$ matches $(x, y) \to (y, -x)$ || Compare with the rotation rules.
+>> $(3, 4) \to (4, -3)$ matches $(x, y) \to (y, -x)$ || Compare with the three turns.
+~rule Rotation rules | $90^\circ$ clockwise
+~check Put $x = 3$ and $y = 4$ into $(y, -x)$ to get $(4, -3)$.
 ?? 3*4+4*(-3)==0
 @@mcq 5 | Find the factor
 A dilation about the origin takes $(2, 3)$ to $(8, 12)$. The scale factor is
 * $4$ :: $8 \div 2 = 4$ and $12 \div 3 = 4$.
-- $\dfrac14$ :: That takes the image back to the start.
-- $6$ :: Divide the coordinates. Do not subtract them.
-- $9$ :: That is $12 - 3$. Divide instead.
->> $k = \dfrac{8}{2} = \dfrac{12}{3} = 4$ || Divide an image coordinate by the matching original coordinate.
+- $\dfrac14$ :: That takes the image back to the start. ::: Divided the original by the image.
+- $6$ :: Divide the coordinates. Do not subtract them. ::: Took the difference of the $x$-coordinates.
+- $9$ :: That is $12 - 3$. Divide instead. ::: Took the difference of the $y$-coordinates.
+~plan Divide an image coordinate by the matching original one. Both pairs should give the same number.
+>> $k = \dfrac{8}{2} = \dfrac{12}{3} = 4$ || Let $k$ be the scale factor, and divide image by original.
+~rule Dilation | both coordinates share one factor
+~check Multiplying $(2, 3)$ by $4$ gives $(8, 12)$.
 ?? (4*2,4*3)==(8,12)
 @@mcq 6 | Same shape
 Which rectangle is similar to a $4$ cm by $10$ cm rectangle?
@@ -52,20 +70,28 @@ Which rectangle is similar to a $4$ cm by $10$ cm rectangle?
 [[geo auto 160 210 | poly 0,0 4,0 4,10 0,10 | side 4,0 0,0 4 cm | side 4,10 4,0 10 cm]]
 
 * $6$ cm by $15$ cm :: $\dfrac64 = \dfrac{15}{10} = 1.5$.
-- $6$ cm by $12$ cm :: Adding $2$ to each side changes the shape.
-- $8$ cm by $14$ cm :: Adding $4$ to each side changes the shape.
-- $10$ cm by $20$ cm :: $\dfrac{10}{4} = 2.5$ but $\dfrac{20}{10} = 2$.
+- $6$ cm by $12$ cm :: Adding $2$ to each side changes the shape. ::: Made both sides longer by $2$ cm.
+- $8$ cm by $14$ cm :: Adding $4$ to each side changes the shape. ::: Added again, this time $4$ cm to each side.
+- $10$ cm by $20$ cm :: $\dfrac{10}{4} = 2.5$ but $\dfrac{20}{10} = 2$. ::: Used a different multiplier for each side.
+~plan Similar rectangles have the same short to long ratio. Work it out for the original first.
 >> $\dfrac{4}{10} = 0.4$ || Find the ratio of short side to long side.
 >> $\dfrac{6}{15} = 0.4$ || The similar rectangle has the same ratio.
+~rule Similar figures | equal ratios of sides
+~skip rule: the first line finds a ratio
+~check One factor serves both sides: $4 \times 1.5 = 6$ and $10 \times 1.5 = 15$.
 ?? R(4,10)==R(6,15) and R(6,12)!=R(2,5) and R(8,14)!=R(2,5) and R(10,20)!=R(2,5)
 @@mcq 7 | Perimeter ratio
 Two similar hexagons have areas of $16$ cm² and $81$ cm². The ratio of their perimeters is
 * $4 : 9$ :: Take the square root of each area.
-- $16 : 81$ :: That is the ratio of the areas.
-- $8 : 40.5$ :: Halving the areas does not give the side ratio.
-- $2 : 3$ :: Take the square root once, not twice.
->> $\left(\dfrac{a}{b}\right)^2 = \dfrac{16}{81}$ || The ratio of the areas is the square of the ratio of the sides.
->> $\dfrac{a}{b} = \dfrac49$ || Take the square root. Perimeters have the same ratio as sides.
+- $16 : 81$ :: That is the ratio of the areas. ::: Left the area ratio as it was.
+- $8 : 40.5$ :: Halving the areas does not give the side ratio. ::: Halved where a square root was needed.
+- $2 : 3$ :: Take the square root once, not twice. ::: Took two square roots.
+~plan Areas follow the side ratio squared, while perimeters follow the side ratio itself.
+>> $\left(\dfrac{a}{b}\right)^2 = \dfrac{16}{81}$ || Let $a$ and $b$ be a pair of matching sides, and square their ratio.
+~rule Areas of similar figures | small over large
+>> $\dfrac{a}{b} = \dfrac49$ || Take the square root to get the ratio of the sides.
+~rule Perimeters of similar figures | the same ratio as the sides
+~check Squaring $4 : 9$ gives back $16 : 81$.
 ?? R(4,9)**2==R(16,81)
 @@frq 1 | On-level | Floor tiles
 Two floor tiles are congruent. One has sides of $20$ cm, $20$ cm, $35$ cm and $x$ cm. The perimeter of the other is $110$ cm.
@@ -73,14 +99,22 @@ Two floor tiles are congruent. One has sides of $20$ cm, $20$ cm, $35$ cm and $x
 [[geo auto 200 190 | poly 0,-3.5 2,0 0,2 -2,0 | side 2,0 0,-3.5 35 cm | side 0,2 2,0 20 cm | side -2,0 0,2 20 cm | side 0,-3.5 -2,0 x cm]]
 
 (a) [3] Find $x$.
->> $20 + 20 + 35 + x = 110$ || Congruent figures have equal perimeters. || M1
+~plan Congruent tiles have equal perimeters, so the sides of this tile add to $110$ cm.
+>> $20 + 20 + 35 + x = 110$ || Add the four sides of this tile. || M1
+~rule Congruent figures | equal perimeters
 >> $75 + x = 110$ || Collect the known lengths. || M1
 >> $x = 35$ || Subtract $75$ from both sides. || A1
+~skip rule: the later steps solve an equation
+~check The four sides $20, 20, 35$ and $35$ add to $110$.
 = $x = 35$
 ?? 20+20+35+35==110
 (b) [2] A third tile has the same four side lengths in the same order. Must it be congruent to the others? Explain.
+~plan Picture four sticks joined at the corners. Can the shape still be pushed into another one?
 >> No, its angles can be different || Four sides can be joined at different angles. || M1
 >> Congruent figures need equal sides and equal angles || Matching sides alone do not fix a quadrilateral. || R1
+~rule Congruent figures | angles must match as well as sides
+~skip rule: the first step gives the idea
+~check A rectangle can be pushed into a slanted shape without changing any side length.
 = No
 ?? 2*(20+35)==110
 @@frq 2 | On-level | Find the slide
@@ -89,13 +123,21 @@ Triangle $ABC$ is translated to triangle $A'B'C'$.
 [[plot -8 8 -6 6 | grid | poly -5,2 -3,2 -5,5 | image 1,-1 3,-1 1,2 | tag -5,2 sw A | tag -3,2 se B | tag -5,5 n C | tag 1,-1 sw A′ | tag 3,-1 se B′ | tag 1,2 n C′]]
 
 (a) [2] Write the rule for the translation.
+~plan Pick one corner and its image, and see how far it moved.
 >> $1 - (-5) = 6$ and $-1 - 2 = -3$ || Subtract the coordinates of $A$ from those of $A'$. || M1
 >> $(x, y) \to (x + 6, y - 3)$ || Write the changes in $x$ and $y$. || A1
+~rule Translation rule | $6$ right and $3$ down
+~skip rule: the first step finds the two changes
+~check Try $B(-3, 2)$: $(-3 + 6, 2 - 3) = (3, -1)$, which is $B'$.
 = $(x + 6, y - 3)$
 ?? [(x+6,y-3) for x,y in [(-5,2),(-3,2),(-5,5)]]==[(1,-1),(3,-1),(1,2)]
 (b) [2] The same translation moves point $D$ to $D'(4, -4)$. Where was $D$?
->> $x + 6 = 4$ and $y - 3 = -4$ || Set the rule equal to the image. || M1
+~plan The point $D'$ is where $D$ ended up, so undo the move.
+>> $x + 6 = 4$ and $y - 3 = -4$ || Let $(x, y)$ be $D$, and set its image equal to $D'$. || M1
+~rule Translation rule | the same move as in (a)
 >> $D(-2, -1)$ || Undo each change. || A1
+~skip rule: the last step solves the two equations
+~check Moving $(-2, -1)$ gives $(-2 + 6, -1 - 3) = (4, -4)$.
 = $(-2, -1)$
 ?? (-2+6,-1-3)==(4,-4)
 @@frq 3 | On-level | Half a kite
@@ -104,14 +146,22 @@ The diagram shows half of a kite. The other half is its reflection in the $y$-ax
 [[plot -8 8 -6 6 | grid | poly 0,4 3,1 0,-5 | tag 0,4 ne (0, 4) | tag 3,1 e (3, 1) | tag 0,-5 se (0, −5)]]
 
 (a) [2] Find the fourth vertex of the kite.
->> $(x, y) \to (-x, y)$ || Change the sign of $x$ for a reflection in the $y$-axis. || M1
->> $(-3, 1)$ || Apply the rule to $(3, 1)$. || A1
+~plan Two corners lie on the mirror and stay put. Only $(3, 1)$ needs a new partner.
+>> $(x, y) \to (-x, y)$ || Change the sign of $x$. || M1
+~rule Reflecting a point | the mirror is the $y$-axis
+>> $(-3, 1)$ || Do this to $(3, 1)$. || A1
+~skip rule: the last step substitutes
 >> [[plot -8 8 -6 6 | grid | poly 0,4 3,1 0,-5 | image 0,4 -3,1 0,-5 | tag -3,1 w (−3, 1)]]
+~check The two side corners are each $3$ units from the axis.
 = $(-3, 1)$
 ?? (-(3),1)==(-3,1)
 (b) [2] Find the area of the whole kite, in square units.
->> $2 \times \left(\dfrac12 \times 9 \times 3\right)$ || Each half is a triangle with base $9$ along the $y$-axis and height $3$. || M1
+~plan The kite is made of two equal triangles, so find one and double it.
+>> $2 \times \left(\dfrac12 \times 9 \times 3\right)$ || Each half has base $9$ along the $y$-axis and height $3$. || M1
+~rule Area of a triangle | $b = 9$ and $h = 3$
 >> $27$ square units || Work out the value. || A1
+~skip rule: the last step is arithmetic
+~check The kite is $6$ wide and $9$ tall, and it fills half of that box: $\tfrac12 \times 54 = 27$.
 = $27$
 ?? 2*R(9*3,2)==27
 @@frq 4 | On-level | Before the turn
@@ -120,14 +170,21 @@ A triangle is rotated $180^\circ$ about the origin. The diagram shows the image.
 [[plot -6 6 -4.5 4.5 | grid | image -1,-2 -4,-2 -1,-4 | tag -1,-2 ne P′ | tag -4,-2 nw Q′ | tag -1,-4 se R′]]
 
 (a) [3] Find the vertices $P$, $Q$ and $R$ of the original triangle.
->> $(x, y) \to (-x, -y)$ || A second half turn brings each point back. || M1
->> $P(1, 2)$ and $Q(4, 2)$ || Apply the rule to $P'$ and $Q'$. || A1
->> $R(1, 4)$ || Apply the rule to $R'$. || A1
+~plan We have the image. A second half turn completes a full turn and brings it back.
+>> $(x, y) \to (-x, -y)$ || Write what a half turn does. || M1
+~rule Rotation rules | the $180^\circ$ turn
+>> $P(1, 2)$ and $Q(4, 2)$ || Do this to $P'$ and $Q'$. || A1
+>> $R(1, 4)$ || Do this to $R'$. || A1
+~skip rule: these lines use the move from the first one
 >> [[plot -6 6 -4.5 4.5 | grid | poly 1,2 4,2 1,4 | image -1,-2 -4,-2 -1,-4 | tag 1,2 sw P | tag 4,2 se Q | tag 1,4 n R]]
+~check Turning $P(1, 2)$ half way gives $(-1, -2)$, which is $P'$.
 = $P(1, 2)$, $Q(4, 2)$, $R(1, 4)$
 ?? [(-x,-y) for x,y in [(1,2),(4,2),(1,4)]]==[(-1,-2),(-4,-2),(-1,-4)]
 (b) [1] Name two reflections that together do the same as a $180^\circ$ rotation.
+~plan A half turn changes both signs. Each mirror changes one of them.
 >> Reflect in the $x$-axis, then in the $y$-axis || Each reflection changes one sign. || A1
+~rule Reflecting a point | first $y$ changes sign, then $x$
+~check $(1, 2)$ goes to $(1, -2)$ and then to $(-1, -2)$.
 = The $x$-axis and the $y$-axis
 ?? (-(1),-(2))==(-1,-2)
 @@frq 5 | On-level | Resize a logo
@@ -136,13 +193,21 @@ A design program dilates a logo about the origin. The point $(8, 12)$ moves to $
 [[plot -1 14 -1 14 | grid | pt 8,12 e (8, 12) | pt 6,9 w (6, 9) | guide 0,0 8,12]]
 
 (a) [2] Find the scale factor.
->> $k = \dfrac{6}{8}$ || Divide the image coordinate by the original coordinate. || M1
->> $k = \dfrac34$ || Simplify the fraction. || A1
+~plan A dilation multiplies the coordinates by the factor, so divide the new one by the old one.
+>> Scale factor $= \dfrac{6}{8}$ || Divide the image coordinate by the original coordinate. || M1
+~rule Dilation | $8$ times the factor is $6$
+>> $\dfrac34$ || Simplify the fraction. || A1
+~skip rule: the last step simplifies
+~check The other coordinate agrees: $12 \times \tfrac34 = 9$.
 = $\dfrac34$
 ?? R(6,8)==R(9,12)
 (b) [2] The logo was $20$ cm wide. Find its new width, and say whether the new logo is an enlargement or a reduction.
+~plan A width is a length, so it is scaled by the same factor as the coordinates.
 >> $20 \times \dfrac34 = 15$ cm || Multiply the width by the scale factor. || A1
+~rule Dilation | every length takes the factor
 >> Reduction, because $\dfrac34 < 1$ || Compare the scale factor with $1$. || R1
+~skip rule: the last step compares the factor with one
+~check $15$ cm is less than $20$ cm, as a reduction should be.
 = $15$ cm, a reduction
 ?? 20*R(3,4)==15
 @@frq 6 | On-level | Photo to poster
@@ -151,13 +216,22 @@ A photo is $10$ cm wide and $15$ cm tall. It is enlarged to a similar poster tha
 [[geo auto 320 220 | poly 0,0 10,0 10,15 0,15 | side 10,0 0,0 10 cm | side 0,0 0,15 15 cm | poly 18,0 58,0 58,60 18,60 | side 58,0 18,0 40 cm | side 58,60 58,0 h]]
 
 (a) [2] Find the height of the poster.
->> $\dfrac{h}{15} = \dfrac{40}{10}$ || Set up a proportion with matching sides. || M1
+~plan The photo and poster are similar, so width pairs with width and height with height.
+>> $\dfrac{h}{15} = \dfrac{40}{10}$ || Let $h$ be the poster's height in cm, and compare poster with photo. || M1
+~rule Similar figures | one ratio for both pairs
 >> $h = 60$ cm || Multiply both sides by $15$. || A1
+~skip rule: the last step solves the proportion
+>> [[geo auto 200 220 | poly 0,0 40,0 40,60 0,60 | side 40,0 0,0 40 cm | side 40,60 40,0 h = 60 cm]]
+~check Each side of the poster is $4$ times the matching side of the photo.
 = $60$ cm
 ?? 15*R(40,10)==60
 (b) [2] Can the whole photo be printed to fill an $8$ cm by $10$ cm frame exactly, without cutting or stretching it? Explain.
+~plan The frame can be filled exactly only if its shape matches the shape of the photo.
 >> $\dfrac{10}{15} = \dfrac23$ and $\dfrac{8}{10} = \dfrac45$ || Compare the ratios of width to height. || M1
+~rule Similar figures | width over height for each
 >> No, the two rectangles are not similar || The ratios are different. || R1
+~skip rule: the last step states the result
+~check A width of $8$ cm would need a height of $12$ cm, not $10$ cm.
 = No
 ?? R(10,15)!=R(8,10)
 @@frq 7 | On-level | Two rugs
@@ -166,13 +240,21 @@ Two rugs are similar rectangles with areas of $6$ m² and $13.5$ m².
 [[geo auto 320 170 | poly 0,0 3,0 3,2 0,2 | name 1.5,1 6 m² | poly 6,0 10.5,0 10.5,3 6,3 | name 8.25,1.5 13.5 m²]]
 
 (a) [2] Find the scale factor from the small rug to the large one.
->> $k^2 = \dfrac{13.5}{6} = \dfrac94$ || Divide the areas to get the square of the scale factor. || M1
->> $k = \dfrac32$ || Take the square root. || A1
+~plan Areas give the square of the scale factor, so finish with a square root.
+>> $(\text{scale factor})^2 = \dfrac{13.5}{6} = \dfrac94$ || Divide the large area by the small one. || M1
+~rule Areas of similar figures | large over small
+>> Scale factor $= \dfrac32$ || Take the square root. || A1
+~skip rule: the last step takes a square root
+~check $6 \times \tfrac94 = 13.5$.
 = $\dfrac32$
 ?? R(3,2)**2==R(27,12)
 (b) [2] The border of the small rug is $10$ m long. Find the length of the border of the large rug.
->> $10 \times \dfrac32$ || Perimeter is multiplied by the scale factor. || M1
+~plan The border is a perimeter, so use the factor without squaring it.
+>> $10 \times \dfrac32$ || Multiply the small border by the factor. || M1
+~rule Perimeters of similar figures | the factor is $\dfrac32$
 >> $15$ m || Work out the product. || A1
+~skip rule: the last step is arithmetic
+~check The larger rug has the longer border, since $15 > 10$.
 = $15$ m
 ?? 10*R(3,2)==15
 @@frq 1,2,4 | Multistage | Find the moves
@@ -181,18 +263,29 @@ Triangle $1$ has vertices $(1, 1)$, $(4, 1)$ and $(4, 3)$. Triangle $2$ has vert
 [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 4,-1 1,-1 1,-3 | name 3,1.7 1 | name 2,-1.7 2]]
 
 (a) [3] Describe a rotation followed by a translation that takes Triangle $1$ to Triangle $2$.
+~plan Triangle $2$ is upside down compared with Triangle $1$. Try a half turn, then see what slide is left.
 >> Rotate $180^\circ$ about the origin || The triangle is turned upside down. || M1
 >> This gives $(-1, -1)$, $(-4, -1)$, $(-4, -3)$ || Use $(x, y) \to (-x, -y)$. || A1
+~rule Rotation rules | the $180^\circ$ turn
 >> Then translate $5$ units right || Compare $(-1, -1)$ with $(4, -1)$. || A1
+~skip rule: the other lines describe the moves
+~check Follow $(4, 1)$: it turns to $(-4, -1)$ and slides to $(1, -1)$, a corner of Triangle $2$.
 = Rotate $180^\circ$ about the origin, then translate $5$ units right
 ?? [(-x+5,-y) for x,y in [(1,1),(4,1),(4,3)]]==[(4,-1),(1,-1),(1,-3)]
 (b) [1] Are the two triangles congruent? Give a reason.
+~plan Look at which kinds of move were used.
 >> Yes, one is the image of the other after rigid motions || Rotations and translations keep size and shape. || R1
+~rule Congruent figures | every side and angle has a partner of the same size
+~check The legs measure $3$ and $2$ units in each triangle.
 = Yes
 ?? 4-1==4-1
 (c) [2] The same two moves are applied to the point $(2, 2)$. Where does it end up?
+~plan Use the same two moves in the same order.
 >> $(2, 2) \to (-2, -2)$ || Rotate first. || M1
+~rule Rotation rules | the $180^\circ$ turn
 >> $(3, -2)$ || Add $5$ to the $x$-coordinate. || A1
+~skip rule: the last step makes the slide
+~check Work backwards: $5$ left gives $(-2, -2)$, and a half turn gives $(2, 2)$.
 = $(3, -2)$
 ?? (-2+5,-2)==(3,-2)
 @@frq 5,6,7 | Multistage | A garden plan
@@ -201,18 +294,29 @@ On a plan, a garden is a right triangle with sides $3$ cm, $4$ cm and $5$ cm. In
 [[geo auto 320 190 | poly 0,0 4,0 0,3 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm | name 2,-1.6 plan | poly 7,0 15,0 7,6 | rt 7,0 15,0 7,6 | side 7,0 7,6 12 m | name 11,-1.6 garden]]
 
 (a) [2] Find the lengths of the other two sides of the garden.
+~plan The plan and the garden are similar, so one number turns every plan length into a real length.
 >> $\dfrac{12 \text{ m}}{3 \text{ cm}} = 4$ m for each cm || Compare the matching shortest sides. || M1
+~rule Similar figures | the shortest sides match
 >> $16$ m and $20$ m || Multiply $4$ and $5$ by $4$. || A1
+~skip rule: the last step uses the scale
+~check The sides $12, 16$ and $20$ are $3, 4$ and $5$ times $4$.
 = $16$ m and $20$ m
 ?? 4*4==16 and 5*4==20
 (b) [2] A fence around the garden costs $150$ baht per meter. Find the cost.
+~plan A fence goes round the edge: find the perimeter first, then the cost.
 >> $12 + 16 + 20 = 48$ m || Add the three sides. || M1
 >> $48 \times 150 = 7200$ baht || Multiply by the cost per meter. || A1
+~skip rule: this finds a perimeter and then a cost
+~check The plan's perimeter is $12$ cm, and $12 \times 4 = 48$ m.
 = $7200$ baht
 ?? (12+16+20)*150==7200
 (c) [3] One bag of grass seed covers $20$ m². How many bags are needed for the whole garden?
+~plan Find the area of the real garden, share it between bags, then round up.
 >> $\dfrac12 \times 12 \times 16 = 96$ m² || Use the two sides that meet at the right angle. || M1
+~rule Area of a triangle | the legs are the base and height
 >> $96 \div 20 = 4.8$ || Divide by the area that one bag covers. || A1
 >> $5$ bags || Round up, because $4$ bags are not enough. || A1
+~skip rule: the later steps divide and round
+~check Five bags cover $100$ m², but four cover only $80$ m².
 = $5$ bags
 ?? R(12*16,2)==96 and ceiling(R(96,20))==5

@@ -1929,8 +1929,7 @@ window.UNITS.t3={
            "a factor that cancels leaves a hole where that factor is $0$",
            "the factor is $x - 2$"
           ]
-         ],
-         "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+         ]
         },
         {
          "k": "Just beside the hole, $g(2.01) = \\dfrac{4.01}{3.01} \\approx 1.33$."
@@ -2794,7 +2793,8 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "the factors are $x + 2$ and $x + 5$"
           ]
-         ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne \\pm2, -4, -5$",
