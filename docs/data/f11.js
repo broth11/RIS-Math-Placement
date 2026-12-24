@@ -1935,40 +1935,36 @@ window.UNITS.f11={
  ],
  "set": [
   {
-   "id": "f11-s-m1",
+   "id": "f11-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "The pair $(x, y)$ satisfies $xy = 36$. Then $y$",
+   "kind": "Direct variation",
+   "stem": "$y$ varies directly with $x$, and $y = 18$ when $x = 6$. The equation is",
    "opts": [
     {
-     "t": "is linear in $x$",
-     "fb": "The graph is a curve.",
+     "t": "$y = \\dfrac{108}{x}$",
+     "fb": "That is inverse variation.",
      "ok": false
     },
     {
-     "t": "varies directly with $x$",
-     "fb": "That needs a constant ratio.",
-     "ok": false
-    },
-    {
-     "t": "varies inversely with $x$",
-     "fb": "The product is constant.",
+     "t": "$y = 3x$",
+     "fb": "$k = \\dfrac{18}{6} = 3$.",
      "ok": true
     },
     {
-     "t": "does not depend on $x$",
-     "fb": "$y$ changes as $x$ does.",
+     "t": "$y = \\dfrac13 x$",
+     "fb": "$k$ is $y$ divided by $x$.",
+     "ok": false
+    },
+    {
+     "t": "$y = x + 12$",
+     "fb": "Direct variation has the form $y = kx$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot 0 14 0 14 | fn 36/x ; 2.5 14 | dots 3,12 4,9 6,6 9,4 12,3]]",
-     "c": ""
-    },
-    {
-     "w": "$y = \\dfrac{36}{x}$",
-     "r": "Solve for $y$."
+     "w": "$k = \\dfrac{y}{x} = \\dfrac{18}{6} = 3$",
+     "r": "Divide $y$ by $x$ to find the constant."
     }
    ],
    "marks": 1,
@@ -1978,36 +1974,122 @@ window.UNITS.f11={
    "calc": true
   },
   {
-   "id": "f11-s-m2",
+   "id": "f11-a-s-m2",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "Which value must be excluded from $\\dfrac{x + 2}{x - 8}$?",
+   "kind": "Asymptotes",
+   "stem": "The asymptotes of $y = \\dfrac{1}{x - 3} + 2$ are",
    "opts": [
     {
-     "t": "$-2$",
-     "fb": "That makes the top zero, which is allowed.",
-     "ok": false
-    },
-    {
-     "t": "$-8$",
-     "fb": "$-8 - 8 = -16$, which is fine.",
-     "ok": false
-    },
-    {
-     "t": "$8$",
-     "fb": "The denominator is zero there.",
+     "t": "$x = 3$ and $y = 2$",
+     "fb": "The denominator is zero at $x = 3$ and the graph levels off at $2$.",
      "ok": true
     },
     {
-     "t": "$2$",
-     "fb": "The denominator is $-6$.",
+     "t": "$x = 3$ and $y = 0$",
+     "fb": "The $+2$ moves the graph up.",
+     "ok": false
+    },
+    {
+     "t": "$x = -3$ and $y = 2$",
+     "fb": "Solve $x - 3 = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$x = 2$ and $y = 3$",
+     "fb": "The two numbers are swapped.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$x - 8 = 0$",
-     "r": "Set the denominator to zero."
+     "f": "[[plot -3 9 -4 8 | grid | rat 1,3,2]]",
+     "c": "The dashed lines are the asymptotes."
+    },
+    {
+     "w": "$x - 3 = 0$ gives $x = 3$, and $y = 2$",
+     "r": "Read the shifts from the equation."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-m3",
+   "type": "mcq",
+   "kind": "Find the inverse",
+   "stem": "The inverse of $y = 3x + 6$ is",
+   "opts": [
+    {
+     "t": "$y = -3x - 6$",
+     "fb": "That changes the signs, not the inverse.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac{x}{3} - 6$",
+     "fb": "Divide the $6$ by $3$ too.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac{x}{3} - 2$",
+     "fb": "Swap $x$ and $y$, then solve for $y$.",
+     "ok": true
+    },
+    {
+     "t": "$y = \\dfrac{1}{3x + 6}$",
+     "fb": "That is the reciprocal.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = 3y + 6$",
+     "r": "Swap $x$ and $y$."
+    },
+    {
+     "w": "$y = \\dfrac{x - 6}{3} = \\dfrac{x}{3} - 2$",
+     "r": "Subtract $6$, then divide by $3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-m4",
+   "type": "mcq",
+   "kind": "Simplify",
+   "stem": "$\\dfrac{6x^4}{15x}$ simplifies to",
+   "opts": [
+    {
+     "t": "$\\dfrac{x^3}{9}$",
+     "fb": "Divide $6$ and $15$ by $3$. Do not subtract.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{2x^3}{5}$",
+     "fb": "Divide the numbers by $3$ and subtract the exponents.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{2x^5}{5}$",
+     "fb": "Subtract the exponents. Do not add them.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{2x^4}{5}$",
+     "fb": "One factor of $x$ cancels too.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{6}{15} = \\dfrac25$ and $\\dfrac{x^4}{x} = x^3$",
+     "r": "Simplify the numbers and the powers separately."
     }
    ],
    "marks": 1,
@@ -2017,38 +2099,239 @@ window.UNITS.f11={
    "calc": true
   },
   {
-   "id": "f11-s-f1",
+   "id": "f11-a-s-m5",
+   "type": "mcq",
+   "kind": "Multiply",
+   "stem": "$\\dfrac{x}{4} \\cdot \\dfrac{8}{x^3}$ equals",
+   "opts": [
+    {
+     "t": "$\\dfrac{8 + x}{4 + x^3}$",
+     "fb": "Multiply fractions. Do not add.",
+     "ok": false
+    },
+    {
+     "t": "$2x^2$",
+     "fb": "There are more factors of $x$ on the bottom.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{x^4}{32}$",
+     "fb": "That multiplies by the reciprocal.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{2}{x^2}$",
+     "fb": "$\\dfrac{8x}{4x^3} = \\dfrac{2}{x^2}$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{8x}{4x^3} = \\dfrac{2}{x^2}$",
+     "r": "Multiply, then cancel common factors."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-m6",
+   "type": "mcq",
+   "kind": "Divide",
+   "stem": "$(x^2 + 7x + 12) \\div (x + 3)$ equals",
+   "opts": [
+    {
+     "t": "$x^2 + 6x + 9$",
+     "fb": "Divide, do not subtract.",
+     "ok": false
+    },
+    {
+     "t": "$x + 9$",
+     "fb": "Factor the top first.",
+     "ok": false
+    },
+    {
+     "t": "$x - 4$",
+     "fb": "The signs of the factors are positive.",
+     "ok": false
+    },
+    {
+     "t": "$x + 4$",
+     "fb": "$(x + 3)(x + 4) = x^2 + 7x + 12$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{(x + 3)(x + 4)}{x + 3} = x + 4$",
+     "r": "Factor and cancel."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-m7",
+   "type": "mcq",
+   "kind": "Same denominator",
+   "stem": "$\\dfrac{5}{x} + \\dfrac{2}{x}$ equals",
+   "opts": [
+    {
+     "t": "$\\dfrac{7}{x}$",
+     "fb": "Add the numerators and keep the denominator.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{7}{x^2}$",
+     "fb": "The denominator stays $x$.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{7}{2x}$",
+     "fb": "The denominator does not double.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac{10}{x}$",
+     "fb": "Add the numerators. Do not multiply.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{5 + 2}{x}$",
+     "r": "The denominators are already the same."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-m8",
+   "type": "mcq",
+   "kind": "Solve a proportion",
+   "stem": "The solution of $\\dfrac{4}{x} = \\dfrac25$ is",
+   "opts": [
+    {
+     "t": "$x = 7$",
+     "fb": "Use multiplication, not addition.",
+     "ok": false
+    },
+    {
+     "t": "$x = 10$",
+     "fb": "$2x = 20$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 2.5$",
+     "fb": "That is $\\frac{5}{2}$. Multiply by $4$.",
+     "ok": false
+    },
+    {
+     "t": "$x = \\dfrac85$",
+     "fb": "Cross multiply: $2x = 4 \\cdot 5$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4 \\cdot 5 = 2x$",
+     "r": "Cross multiply."
+    },
+    {
+     "w": "$x = 10$",
+     "r": "Divide by $2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Asymptotes",
+   "title": "Inverse variation",
+   "stem": "$y$ varies inversely with $x$, and $y = 8$ when $x = 3$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the equation.",
+     "sol": [
+      {
+       "w": "$k = xy = 3 \\cdot 8 = 24$",
+       "r": "Multiply the given values.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = \\dfrac{24}{x}$",
+       "r": "Put $k$ into $y = \\dfrac{k}{x}$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = \\dfrac{24}{x}$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find $y$ when $x = 12$.",
+     "sol": [
+      {
+       "w": "$y = \\dfrac{24}{12} = 2$",
+       "r": "Substitute $x = 12$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Graph it",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "For $y = \\dfrac{1}{x - 4} - 3$, give both asymptotes and the value of $y$ at $x = 5$.",
+     "text": "Graph $y = \\dfrac{2}{x} - 1$. State the asymptotes.",
      "sol": [
       {
-       "w": "$x = 4$",
-       "r": "The denominator is zero there.",
+       "w": "Asymptotes $x = 0$ and $y = -1$",
+       "r": "Read them from the form $y = \\dfrac{a}{x - h} + k$.",
        "m": "A1"
       },
       {
-       "w": "$y = -3$",
-       "r": "The fraction tends to zero.",
-       "m": "A1"
+       "w": "Points $(1, 1)$, $(2, 0)$, $(-1, -3)$, $(-2, -2)$",
+       "r": "Make a table on both sides of $x = 0$.",
+       "m": "M1"
       },
       {
-       "w": "$y = -2$ at $x = 5$",
-       "r": "Put $x = 5$ into the rule.",
+       "w": "[[plot -6 6 -6 5 | grid | rat 2,0,-1 | pt 1,1 e (1, 1) | pt -2,-2 w (−2, −2)]]",
+       "r": "Draw both branches.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -2 10 -8 2 | grid | rat 1,4,-3 | pt 5,-2 ne (5, −2)]]",
-       "c": ""
       }
      ],
-     "ans": "$x = 4$, $y = -3$, $-2$"
+     "ans": "$x = 0$ and $y = -1$"
     }
    ],
    "marks": 3,
@@ -2058,38 +2341,42 @@ window.UNITS.f11={
    "calc": true
   },
   {
-   "id": "f11-s-f2",
+   "id": "f11-a-s-f3",
    "type": "frq",
    "level": "On-level",
-   "title": "Undo a rule",
-   "stem": "",
+   "title": "Undo the function",
+   "stem": "Let $f(x) = 5x - 10$.",
    "parts": [
     {
      "label": "a",
-     "marks": 3,
-     "text": "Find the inverse of $f(x) = \\dfrac{x - 1}{4}$.",
+     "marks": 2,
+     "text": "Find $f^{-1}(x)$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{y - 1}{4}$",
-       "r": "Swap the two variables.",
+       "w": "$x = 5y - 10$",
+       "r": "Swap $x$ and $y$.",
        "m": "M1"
       },
       {
-       "w": "$4x = y - 1$",
-       "r": "Multiply both sides by $4$.",
-       "m": "M1"
-      },
-      {
-       "w": "$f^{-1}(x) = 4x + 1$",
-       "r": "Solve for $y$.",
+       "w": "$f^{-1}(x) = \\dfrac{x}{5} + 2$",
+       "r": "Add $10$, then divide by $5$.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -4 12 -4 8 | grid | line 0.25,-0.25 | dash 4,1 | fd x]]",
-       "c": "f (solid) and its inverse (steeper dashed line) are reflections in y = x."
       }
      ],
-     "ans": "$4x + 1$"
+     "ans": "$\\dfrac{x}{5} + 2$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Check that $f(f^{-1}(x)) = x$.",
+     "sol": [
+      {
+       "w": "$5\\left(\\dfrac{x}{5} + 2\\right) - 10 = x$",
+       "r": "Put $f^{-1}(x)$ into $f$ and expand.",
+       "m": "A1"
+      }
+     ],
+     "ans": "AG"
     }
    ],
    "marks": 3,
@@ -2099,99 +2386,1090 @@ window.UNITS.f11={
    "calc": true
   },
   {
-   "id": "f11-s-f3",
+   "id": "f11-a-s-f4",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Simplify",
+   "level": "On-level",
+   "title": "Cancel factors",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Simplify $\\dfrac{x^2 - 25}{3x} \\div \\dfrac{x + 5}{x^2}$.",
+     "text": "Simplify $\\dfrac{x^2 - 9}{x^2 + 5x + 6}$ and state the excluded values.",
      "sol": [
       {
-       "w": "$\\dfrac{(x - 5)(x + 5)}{3x} \\cdot \\dfrac{x^2}{x + 5}$",
-       "r": "Factor and flip the divisor.",
+       "w": "$\\dfrac{(x - 3)(x + 3)}{(x + 2)(x + 3)}$",
+       "r": "Factor the top and the bottom.",
        "m": "M1"
       },
       {
-       "w": "$\\dfrac{(x - 5) x^2}{3x}$",
-       "r": "Cancel the common bracket.",
-       "m": "M1"
+       "w": "$\\dfrac{x - 3}{x + 2}$",
+       "r": "Cancel the common factor.",
+       "m": "A1"
       },
       {
-       "w": "$\\dfrac{x(x - 5)}{3}$",
-       "r": "Cancel one $x$.",
+       "w": "$x \\ne -2$ and $x \\ne -3$",
+       "r": "Use the zeros of the original denominator.",
        "m": "A1"
       }
      ],
-     "ans": "$\\dfrac{x(x-5)}{3}$"
-    },
-    {
-     "label": "b",
-     "marks": 3,
-     "text": "Divide $x^2 + 5x + 9$ by $x + 2$.",
-     "sol": [
-      {
-       "w": "$x(x + 2) = x^2 + 2x$, leaving $3x + 9$",
-       "r": "Start the long division.",
-       "m": "M1"
-      },
-      {
-       "w": "$3(x + 2) = 3x + 6$, leaving $3$",
-       "r": "Take the next step.",
-       "m": "M1"
-      },
-      {
-       "w": "$x + 3 + \\dfrac{3}{x + 2}$",
-       "r": "Write the quotient and remainder.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$x + 3 + \\dfrac{3}{x+2}$"
+     "ans": "$\\dfrac{x - 3}{x + 2}$, $x \\ne -2, -3$"
     }
    ],
-   "marks": 6,
+   "marks": 3,
    "pages": [
-    4,
-    5,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Divide fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{x + 5}{3x} \\div \\dfrac{x^2 - 25}{6x^2}$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{x + 5}{3x} \\cdot \\dfrac{6x^2}{x^2 - 25}$",
+       "r": "Multiply by the reciprocal.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{x + 5}{3x} \\cdot \\dfrac{6x^2}{(x - 5)(x + 5)}$",
+       "r": "Factor the difference of squares.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{2x}{x - 5}$",
+       "r": "Cancel the common factors.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{2x}{x - 5}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "With a remainder",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Divide $x^2 - 5x + 11$ by $x - 2$.",
+     "sol": [
+      {
+       "w": "$x^2 - 5x + 11 = x(x - 2) - 3x + 11$",
+       "r": "Divide the first term by $x$ and subtract.",
+       "m": "M1"
+      },
+      {
+       "w": "$-3x + 11 = -3(x - 2) + 5$",
+       "r": "Repeat with the new first term.",
+       "m": "M1"
+      },
+      {
+       "w": "$x - 3 + \\dfrac{5}{x - 2}$",
+       "r": "Write quotient plus remainder over divisor.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x - 3 + \\dfrac{5}{x - 2}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
     6
    ],
    "calc": true
   },
   {
-   "id": "f11-s-f4",
+   "id": "f11-a-s-f7",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Add and solve",
+   "level": "On-level",
+   "title": "Unlike denominators",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Solve $\\dfrac{1}{x} + \\dfrac{1}{2x} = \\dfrac{3}{8}$.",
+     "text": "Add $\\dfrac{3}{x - 1} + \\dfrac{2}{x + 1}$.",
      "sol": [
       {
-       "w": "$\\dfrac{3}{2x} = \\dfrac{3}{8}$",
-       "r": "Add over the denominator $2x$.",
+       "w": "$\\dfrac{3(x + 1)}{(x - 1)(x + 1)} + \\dfrac{2(x - 1)}{(x - 1)(x + 1)}$",
+       "r": "Write both over the common denominator.",
        "m": "M1"
       },
       {
-       "w": "$2x = 8$",
-       "r": "Compare the denominators.",
+       "w": "$\\dfrac{3x + 3 + 2x - 2}{(x - 1)(x + 1)}$",
+       "r": "Add the numerators.",
        "m": "M1"
       },
       {
-       "w": "$x = 4$, and $x \\ne 0$",
-       "r": "Solve and check the value.",
+       "w": "$\\dfrac{5x + 1}{x^2 - 1}$",
+       "r": "Combine the like terms.",
        "m": "A1"
       }
      ],
-     "ans": "$4$"
+     "ans": "$\\dfrac{5x + 1}{x^2 - 1}$"
     }
    ],
    "marks": 3,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A rational equation",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\dfrac{x}{x + 6} = \\dfrac{2}{x + 1}$.",
+     "sol": [
+      {
+       "w": "$x(x + 1) = 2(x + 6)$",
+       "r": "Cross multiply.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - x - 12 = 0$, so $(x - 4)(x + 3) = 0$",
+       "r": "Expand, collect and factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 4$ or $x = -3$, and neither is excluded",
+       "r": "Check that no denominator is zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 4$ or $x = -3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Sharing a bus",
+   "stem": "A bus costs $6000$ baht. The cost is shared equally by $n$ students.\n\n[[plot 0 110 0 320 | fn 6000/x ; 20 105 | xl students n | yl cost each (baht)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the cost $c$ for each student and find it when $n = 40$.",
+     "sol": [
+      {
+       "w": "$c = \\dfrac{6000}{n}$",
+       "r": "The product $cn$ is always $6000$.",
+       "m": "M1"
+      },
+      {
+       "w": "$150$ baht",
+       "r": "Put $n = 40$ into the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$c = \\dfrac{6000}{n}$, $150$ baht"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Each student can pay at most $120$ baht. What is the fewest number of students?",
+     "sol": [
+      {
+       "w": "$\\dfrac{6000}{n} \\le 120$, so $n \\ge 50$",
+       "r": "Multiply by $n$ and divide by $120$.",
+       "m": "M1"
+      },
+      {
+       "w": "$50$ students",
+       "r": "Give the smallest whole number.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$50$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Can the cost for each student ever be $0$ baht? Explain.",
+     "sol": [
+      {
+       "w": "$\\dfrac{6000}{n}$ is never zero, because the top is not zero",
+       "r": "Look at the fraction.",
+       "m": "M1"
+      },
+      {
+       "w": "No, $c = 0$ is an asymptote",
+       "r": "The cost gets close to $0$ but never reaches it.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-a-s-f10",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Filling a tank",
+   "stem": "Pipe A fills a tank in $4$ hours. Pipe B fills it in $12$ hours.\n\n[[geo auto 260 190 | poly 0,0 8,0 8,5 0,5 | name 4,2.5 tank | arr -2,6 1,4.6 | arr 10,6 7,4.6 | name -2.4,6.4 A | name 10.4,6.4 B]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "What fraction of the tank do both pipes fill in one hour?",
+     "sol": [
+      {
+       "w": "$\\dfrac14 + \\dfrac1{12}$",
+       "r": "Add the two rates.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac13$ of the tank",
+       "r": "Write over $12$ and simplify.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac13$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How long do both pipes take to fill the tank?",
+     "sol": [
+      {
+       "w": "$\\dfrac13 t = 1$",
+       "r": "The fraction filled must be the whole tank.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 3$ hours",
+       "r": "Multiply by $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ hours"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Pipe A and another pipe C together take $2.4$ hours. How long does pipe C take alone?",
+     "sol": [
+      {
+       "w": "$\\dfrac14 + \\dfrac1c = \\dfrac{5}{12}$",
+       "r": "The joint rate is $1 \\div 2.4 = \\dfrac{5}{12}$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac1c = \\dfrac16$, so $c = 6$ hours",
+       "r": "Subtract $\\dfrac14$ and take the reciprocal.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ hours"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    7,
+    8
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f11-b-s-m1",
+   "type": "mcq",
+   "kind": "Which table",
+   "stem": "Which table shows $y$ varying inversely with $x$?",
+   "opts": [
+    {
+     "t": "$x$: $2, 3, 6$ and $y$: $4, 9, 36$",
+     "fb": "Here $y = x^2$.",
+     "ok": false
+    },
+    {
+     "t": "$x$: $2, 3, 6$ and $y$: $12, 11, 8$",
+     "fb": "The products are $24$, $33$ and $48$.",
+     "ok": false
+    },
+    {
+     "t": "$x$: $2, 3, 6$ and $y$: $6, 9, 18$",
+     "fb": "Here $y = 3x$, which is direct variation.",
+     "ok": false
+    },
+    {
+     "t": "$x$: $2, 3, 6$ and $y$: $12, 8, 4$",
+     "fb": "Each product $xy$ is $24$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2 \\cdot 12 = 3 \\cdot 8 = 6 \\cdot 4 = 24$",
+     "r": "Inverse variation has a constant product."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m2",
+   "type": "mcq",
+   "kind": "Match the asymptotes",
+   "stem": "Which function has asymptotes $x = -2$ and $y = 1$?",
+   "opts": [
+    {
+     "t": "$y = \\dfrac{1}{x + 2} + 1$",
+     "fb": "The denominator is zero at $x = -2$ and the graph is raised by $1$.",
+     "ok": true
+    },
+    {
+     "t": "$y = \\dfrac{1}{x - 2} + 1$",
+     "fb": "Its vertical asymptote is $x = 2$.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac{1}{x + 1} - 2$",
+     "fb": "The two numbers are swapped.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac{1}{x + 2} - 1$",
+     "fb": "Its horizontal asymptote is $y = -1$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -8 4 -5 7 | grid | rat 1,-2,1]]",
+     "c": "The dashed lines are the asymptotes."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m3",
+   "type": "mcq",
+   "kind": "A point on the inverse",
+   "stem": "The point $(2, 7)$ is on the graph of $f$. Which point is on the graph of $f^{-1}$?",
+   "opts": [
+    {
+     "t": "$(-7, 2)$",
+     "fb": "Only the order swaps.",
+     "ok": false
+    },
+    {
+     "t": "$(-2, -7)$",
+     "fb": "That changes both signs.",
+     "ok": false
+    },
+    {
+     "t": "$(7, 2)$",
+     "fb": "An inverse swaps the inputs and outputs.",
+     "ok": true
+    },
+    {
+     "t": "$(2, \\frac17)$",
+     "fb": "That takes a reciprocal.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -1 9 -1 9 | grid | dash 1,0 | pt 2,7 w (2, 7) | pt 7,2 s (7, 2)]]",
+     "c": "The two points mirror each other in y = x."
+    },
+    {
+     "w": "$f(2) = 7$ means $f^{-1}(7) = 2$",
+     "r": "Swap the coordinates."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m4",
+   "type": "mcq",
+   "kind": "Undefined values",
+   "stem": "Which values of $x$ make $\\dfrac{x + 1}{x^2 - 4x}$ undefined?",
+   "opts": [
+    {
+     "t": "$4$ only",
+     "fb": "The factor $x$ also gives zero.",
+     "ok": false
+    },
+    {
+     "t": "$0$ and $4$",
+     "fb": "$x^2 - 4x = x(x - 4)$.",
+     "ok": true
+    },
+    {
+     "t": "$2$ and $-2$",
+     "fb": "That is for $x^2 - 4$.",
+     "ok": false
+    },
+    {
+     "t": "$-1$",
+     "fb": "That makes the numerator zero, which is allowed.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x(x - 4) = 0$",
+     "r": "Set the denominator equal to zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m5",
+   "type": "mcq",
+   "kind": "Divide",
+   "stem": "$\\dfrac{x^2}{x + 2} \\div \\dfrac{x}{x + 2}$ equals",
+   "opts": [
+    {
+     "t": "$x^2$",
+     "fb": "One factor of $x$ cancels.",
+     "ok": false
+    },
+    {
+     "t": "$x$",
+     "fb": "The factors $x + 2$ cancel and one $x$ cancels.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{x^3}{(x + 2)^2}$",
+     "fb": "That multiplies without taking the reciprocal.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac1x$",
+     "fb": "The reciprocal is used the wrong way round.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{x^2}{x + 2} \\cdot \\dfrac{x + 2}{x} = x$",
+     "r": "Multiply by the reciprocal and cancel."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m6",
+   "type": "mcq",
+   "kind": "The remainder",
+   "stem": "The remainder when $x^2 + 3x + 5$ is divided by $x + 1$ is",
+   "opts": [
+    {
+     "t": "$9$",
+     "fb": "Put $x = -1$, not $x = 1$.",
+     "ok": false
+    },
+    {
+     "t": "$3$",
+     "fb": "$(x + 1)(x + 2) = x^2 + 3x + 2$, and $5 - 2 = 3$.",
+     "ok": true
+    },
+    {
+     "t": "$5$",
+     "fb": "The constant in the product must be taken off.",
+     "ok": false
+    },
+    {
+     "t": "$2$",
+     "fb": "That is the constant in $(x + 1)(x + 2)$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x^2 + 3x + 5 = (x + 1)(x + 2) + 3$",
+     "r": "Divide and collect what is left over."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m7",
+   "type": "mcq",
+   "kind": "Common denominator",
+   "stem": "The least common denominator of $\\dfrac{1}{6x}$ and $\\dfrac{1}{4x^2}$ is",
+   "opts": [
+    {
+     "t": "$2x$",
+     "fb": "That is the greatest common factor.",
+     "ok": false
+    },
+    {
+     "t": "$24x^3$",
+     "fb": "It works but is not the least.",
+     "ok": false
+    },
+    {
+     "t": "$10x^3$",
+     "fb": "Do not add the numbers.",
+     "ok": false
+    },
+    {
+     "t": "$12x^2$",
+     "fb": "It is the smallest multiple of both $6x$ and $4x^2$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "LCM of $6$ and $4$ is $12$, and the highest power is $x^2$",
+     "r": "Treat numbers and powers separately."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-m8",
+   "type": "mcq",
+   "kind": "Check the answer",
+   "stem": "How many solutions does $\\dfrac{x}{x - 3} = \\dfrac{3}{x - 3}$ have?",
+   "opts": [
+    {
+     "t": "every number",
+     "fb": "Test $x = 4$: $4 \\ne 3$.",
+     "ok": false
+    },
+    {
+     "t": "one, $x = 0$",
+     "fb": "The left side is $0$ and the right side is $-1$.",
+     "ok": false
+    },
+    {
+     "t": "none",
+     "fb": "The only candidate, $x = 3$, makes the denominators zero.",
+     "ok": true
+    },
+    {
+     "t": "one, $x = 3$",
+     "fb": "$x = 3$ is not allowed.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = 3$ after multiplying by $x - 3$",
+     "r": "Solve, then check the denominators."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Buying rice",
+   "stem": "The cost $y$ baht of rice varies directly with the mass $x$ kg. $5$ kg costs $175$ baht.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the equation.",
+     "sol": [
+      {
+       "w": "$k = \\dfrac{175}{5} = 35$",
+       "r": "Divide the cost by the mass.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 35x$",
+       "r": "Put $k$ into $y = kx$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = 35x$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find the cost of $12$ kg.",
+     "sol": [
+      {
+       "w": "$y = 35 \\cdot 12 = 420$ baht",
+       "r": "Substitute $x = 12$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$420$ baht"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Read the graph",
+   "stem": "The graph has the form $y = \\dfrac{1}{x - h} + k$.\n\n[[plot -4 8 -5 7 | grid | rat 1,2,1 | pt 3,2 ne (3, 2)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Give the two asymptotes.",
+     "sol": [
+      {
+       "w": "$x = 2$",
+       "r": "The graph never crosses this vertical line.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 1$",
+       "r": "The graph levels off toward this height.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 2$ and $y = 1$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Write the equation.",
+     "sol": [
+      {
+       "w": "$y = \\dfrac{1}{x - 2} + 1$",
+       "r": "Put $h = 2$ and $k = 1$. Check with $(3, 2)$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = \\dfrac{1}{x - 2} + 1$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Undo a square",
+   "stem": "Let $f(x) = x^2 + 3$ for $x \\ge 0$.\n\n[[plot 0 8 0 10 | fn x^2+3 ; 0 2.65 | pt 0,3 e (0, 3)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $f^{-1}(x)$ and state its domain.",
+     "sol": [
+      {
+       "w": "$x = y^2 + 3$",
+       "r": "Swap $x$ and $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$f^{-1}(x) = \\sqrt{x - 3}$",
+       "r": "Subtract $3$ and take the positive square root, since $y \\ge 0$.",
+       "m": "A1"
+      },
+      {
+       "w": "Domain $x \\ge 3$",
+       "r": "The domain of the inverse is the range of $f$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\sqrt{x - 3}$, $x \\ge 3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Factor both",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{2x^2 - 8x}{x^2 - 16}$ and state the excluded values.",
+     "sol": [
+      {
+       "w": "$\\dfrac{2x(x - 4)}{(x - 4)(x + 4)}$",
+       "r": "Factor the top and the bottom.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{2x}{x + 4}$",
+       "r": "Cancel the common factor.",
+       "m": "A1"
+      },
+      {
+       "w": "$x \\ne 4$ and $x \\ne -4$",
+       "r": "Use the zeros of the original denominator.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{2x}{x + 4}$, $x \\ne \\pm 4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Multiply fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{x^2 - 4}{x} \\cdot \\dfrac{3x^2}{x + 2}$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{(x - 2)(x + 2)}{x} \\cdot \\dfrac{3x^2}{x + 2}$",
+       "r": "Factor the difference of squares.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{3x^2 (x - 2)(x + 2)}{x(x + 2)}$",
+       "r": "Multiply the tops and the bottoms.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x(x - 2)$",
+       "r": "Cancel the common factors.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3x(x - 2)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "No remainder",
+   "stem": "$x^2 + 4x + k$ is divided by $x + 1$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the value of $k$ that leaves no remainder.",
+     "sol": [
+      {
+       "w": "$x^2 + 4x + k = x(x + 1) + 3x + k$",
+       "r": "Divide the first term by $x$ and subtract.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x + k = 3(x + 1) + (k - 3)$",
+       "r": "Repeat with the new first term.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = 3$",
+       "r": "Set the remainder $k - 3$ equal to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$k = 3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Perimeter",
+   "stem": "A rectangle has sides $\\dfrac{4}{x}$ m and $\\dfrac{3}{x + 2}$ m.\n\n[[geo auto 300 160 | poly 0,0 9,0 9,4 0,4 | side 9,0 0,0 4 ÷ x | side 9,4 9,0 3 ÷ (x + 2)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write its perimeter as a single fraction.",
+     "sol": [
+      {
+       "w": "$2\\left(\\dfrac{4}{x} + \\dfrac{3}{x + 2}\\right)$",
+       "r": "Double the sum of the two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$2 \\cdot \\dfrac{4(x + 2) + 3x}{x(x + 2)}$",
+       "r": "Write both over the common denominator.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{14x + 16}{x(x + 2)}$",
+       "r": "Collect like terms and multiply by $2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{14x + 16}{x(x + 2)}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Clear the fractions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\dfrac1x + \\dfrac14 = \\dfrac{5}{2x}$.",
+     "sol": [
+      {
+       "w": "Multiply every term by $4x$",
+       "r": "Use the least common denominator.",
+       "m": "M1"
+      },
+      {
+       "w": "$4 + x = 10$",
+       "r": "Simplify each term.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 6$, which is not excluded",
+       "r": "Subtract $4$ and check.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 6$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A road trip",
+   "stem": "A town is $240$ km away. The travel time is $t$ hours at a speed of $s$ km/h.\n\n[[plot 0 130 0 12 | fn 240/x ; 22 125 | xl speed s (km/h) | yl time t (h)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $t$ in terms of $s$ and find the time at $60$ km/h.",
+     "sol": [
+      {
+       "w": "$t = \\dfrac{240}{s}$",
+       "r": "Time is distance divided by speed.",
+       "m": "M1"
+      },
+      {
+       "w": "$4$ hours",
+       "r": "Put $s = 60$ into the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$t = \\dfrac{240}{s}$, $4$ hours"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What speed gets there in $3$ hours?",
+     "sol": [
+      {
+       "w": "$3 = \\dfrac{240}{s}$",
+       "r": "Put $t = 3$ into the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$80$ km/h",
+       "r": "Multiply by $s$ and divide by $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$80$ km/h"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Can the travel time ever be $0$ hours? Explain.",
+     "sol": [
+      {
+       "w": "$\\dfrac{240}{s}$ is never zero, because the top is not zero",
+       "r": "Look at the fraction.",
+       "m": "M1"
+      },
+      {
+       "w": "No, the graph only gets close to $t = 0$",
+       "r": "State the conclusion.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f11-b-s-f10",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two printers",
+   "stem": "Printer A prints a report in $10$ minutes. With printer B as well, it takes $6$ minutes.\n\n[[geo auto 300 150 | poly 0,0 4,0 4,3 0,3 | name 2,1.5 A | poly 7,0 11,0 11,3 7,3 | name 9,1.5 B]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an equation for the time $b$ that printer B takes alone.",
+     "sol": [
+      {
+       "w": "$\\dfrac{1}{10} + \\dfrac1b$",
+       "r": "Add the parts of the report done each minute.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{1}{10} + \\dfrac1b = \\dfrac16$",
+       "r": "Set it equal to the joint rate.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{1}{10} + \\dfrac1b = \\dfrac16$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $b$.",
+     "sol": [
+      {
+       "w": "$\\dfrac1b = \\dfrac16 - \\dfrac{1}{10} = \\dfrac{1}{15}$",
+       "r": "Subtract over the denominator $30$.",
+       "m": "M1"
+      },
+      {
+       "w": "$b = 15$ minutes",
+       "r": "Take the reciprocal.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$15$ minutes"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "When they work together, what fraction of the report does printer A print?",
+     "sol": [
+      {
+       "w": "$\\dfrac{1}{10} \\cdot 6$",
+       "r": "Multiply its rate by the time worked.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac35$",
+       "r": "Simplify the fraction.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac35$"
+    }
+   ],
+   "marks": 6,
    "pages": [
     7,
     8

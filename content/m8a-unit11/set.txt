@@ -1,52 +1,171 @@
-@@mcq 1 | Key idea
-The pair $(x, y)$ satisfies $xy = 36$. Then $y$
-* varies inversely with $x$ :: The product is constant.
-- varies directly with $x$ :: That needs a constant ratio.
-- does not depend on $x$ :: $y$ changes as $x$ does.
-- is linear in $x$ :: The graph is a curve.
->> [[plot 0 14 0 14 | fn 36/x ; 2.5 14 | dots 3,12 4,9 6,6 9,4 12,3]]
->> $y = \dfrac{36}{x}$ || Solve for $y$.
-@@mcq 4 | Common mistake
-Which value must be excluded from $\dfrac{x + 2}{x - 8}$?
-* $8$ :: The denominator is zero there.
-- $-2$ :: That makes the top zero, which is allowed.
-- $-8$ :: $-8 - 8 = -16$, which is fine.
-- $2$ :: The denominator is $-6$.
->> $x - 8 = 0$ || Set the denominator to zero.
-?? 8-8==0
-@@frq 2 | On-level | Asymptotes
-(a) [3] For $y = \dfrac{1}{x - 4} - 3$, give both asymptotes and the value of $y$ at $x = 5$.
->> $x = 4$ || The denominator is zero there. || A1
->> $y = -3$ || The fraction tends to zero. || A1
->> $y = -2$ at $x = 5$ || Put $x = 5$ into the rule. || A1
->> [[plot -2 10 -8 2 | grid | rat 1,4,-3 | pt 5,-2 ne (5, −2)]]
-= $x = 4$, $y = -3$, $-2$
-?? R(1,5-4)-3==-2
-@@frq 3 | On-level | Undo a rule
-(a) [3] Find the inverse of $f(x) = \dfrac{x - 1}{4}$.
->> $x = \dfrac{y - 1}{4}$ || Swap the two variables. || M1
->> $4x = y - 1$ || Multiply both sides by $4$. || M1
->> $f^{-1}(x) = 4x + 1$ || Solve for $y$. || A1
->> [[plot -4 12 -4 8 | grid | line 0.25,-0.25 | dash 4,1 | fd x]] || f (solid) and its inverse (steeper dashed line) are reflections in y = x.
-= $4x + 1$
-?? R(4*7+1-1,4)==7
-@@frq 4,5,6 | Advanced | Simplify
-(a) [3] Simplify $\dfrac{x^2 - 25}{3x} \div \dfrac{x + 5}{x^2}$.
->> $\dfrac{(x - 5)(x + 5)}{3x} \cdot \dfrac{x^2}{x + 5}$ || Factor and flip the divisor. || M1
->> $\dfrac{(x - 5) x^2}{3x}$ || Cancel the common bracket. || M1
->> $\dfrac{x(x - 5)}{3}$ || Cancel one $x$. || A1
-= $\dfrac{x(x-5)}{3}$
-?? simplify((x**2-25)/(3*x)/((x+5)/x**2)-x*(x-5)/3)==0
-(b) [3] Divide $x^2 + 5x + 9$ by $x + 2$.
->> $x(x + 2) = x^2 + 2x$, leaving $3x + 9$ || Start the long division. || M1
->> $3(x + 2) = 3x + 6$, leaving $3$ || Take the next step. || M1
->> $x + 3 + \dfrac{3}{x + 2}$ || Write the quotient and remainder. || A1
-= $x + 3 + \dfrac{3}{x+2}$
-?? expand((x+3)*(x+2)+3)==x**2+5*x+9
-@@frq 7,8 | Advanced | Add and solve
-(a) [3] Solve $\dfrac{1}{x} + \dfrac{1}{2x} = \dfrac{3}{8}$.
->> $\dfrac{3}{2x} = \dfrac{3}{8}$ || Add over the denominator $2x$. || M1
->> $2x = 8$ || Compare the denominators. || M1
->> $x = 4$, and $x \ne 0$ || Solve and check the value. || A1
-= $4$
-?? R(1,4)+R(1,8)==R(3,8)
+@@mcq 1 | Direct variation
+$y$ varies directly with $x$, and $y = 18$ when $x = 6$. The equation is
+* $y = 3x$ :: $k = \dfrac{18}{6} = 3$.
+- $y = \dfrac{108}{x}$ :: That is inverse variation.
+- $y = x + 12$ :: Direct variation has the form $y = kx$.
+- $y = \dfrac13 x$ :: $k$ is $y$ divided by $x$.
+>> $k = \dfrac{y}{x} = \dfrac{18}{6} = 3$ || Divide $y$ by $x$ to find the constant.
+?? R(18,6)==3
+@@mcq 2 | Asymptotes
+The asymptotes of $y = \dfrac{1}{x - 3} + 2$ are
+* $x = 3$ and $y = 2$ :: The denominator is zero at $x = 3$ and the graph levels off at $2$.
+- $x = -3$ and $y = 2$ :: Solve $x - 3 = 0$.
+- $x = 2$ and $y = 3$ :: The two numbers are swapped.
+- $x = 3$ and $y = 0$ :: The $+2$ moves the graph up.
+>> [[plot -3 9 -4 8 | grid | rat 1,3,2]] || The dashed lines are the asymptotes.
+>> $x - 3 = 0$ gives $x = 3$, and $y = 2$ || Read the shifts from the equation.
+?? 3-3==0
+@@mcq 3 | Find the inverse
+The inverse of $y = 3x + 6$ is
+* $y = \dfrac{x}{3} - 2$ :: Swap $x$ and $y$, then solve for $y$.
+- $y = \dfrac{x}{3} - 6$ :: Divide the $6$ by $3$ too.
+- $y = -3x - 6$ :: That changes the signs, not the inverse.
+- $y = \dfrac{1}{3x + 6}$ :: That is the reciprocal.
+>> $x = 3y + 6$ || Swap $x$ and $y$.
+>> $y = \dfrac{x - 6}{3} = \dfrac{x}{3} - 2$ || Subtract $6$, then divide by $3$.
+?? 3*(R(9,3)-2)+6==9
+@@mcq 4 | Simplify
+$\dfrac{6x^4}{15x}$ simplifies to
+* $\dfrac{2x^3}{5}$ :: Divide the numbers by $3$ and subtract the exponents.
+- $\dfrac{2x^4}{5}$ :: One factor of $x$ cancels too.
+- $\dfrac{2x^5}{5}$ :: Subtract the exponents. Do not add them.
+- $\dfrac{x^3}{9}$ :: Divide $6$ and $15$ by $3$. Do not subtract.
+>> $\dfrac{6}{15} = \dfrac25$ and $\dfrac{x^4}{x} = x^3$ || Simplify the numbers and the powers separately.
+?? simplify(6*x**4/(15*x)-2*x**3/5)==0
+@@mcq 5 | Multiply
+$\dfrac{x}{4} \cdot \dfrac{8}{x^3}$ equals
+* $\dfrac{2}{x^2}$ :: $\dfrac{8x}{4x^3} = \dfrac{2}{x^2}$.
+- $2x^2$ :: There are more factors of $x$ on the bottom.
+- $\dfrac{x^4}{32}$ :: That multiplies by the reciprocal.
+- $\dfrac{8 + x}{4 + x^3}$ :: Multiply fractions. Do not add.
+>> $\dfrac{8x}{4x^3} = \dfrac{2}{x^2}$ || Multiply, then cancel common factors.
+?? simplify(x/4*8/x**3-2/x**2)==0
+@@mcq 6 | Divide
+$(x^2 + 7x + 12) \div (x + 3)$ equals
+* $x + 4$ :: $(x + 3)(x + 4) = x^2 + 7x + 12$.
+- $x + 9$ :: Factor the top first.
+- $x - 4$ :: The signs of the factors are positive.
+- $x^2 + 6x + 9$ :: Divide, do not subtract.
+>> $\dfrac{(x + 3)(x + 4)}{x + 3} = x + 4$ || Factor and cancel.
+?? expand((x+3)*(x+4)-(x**2+7*x+12))==0
+@@mcq 7 | Same denominator
+$\dfrac{5}{x} + \dfrac{2}{x}$ equals
+* $\dfrac{7}{x}$ :: Add the numerators and keep the denominator.
+- $\dfrac{7}{2x}$ :: The denominator does not double.
+- $\dfrac{10}{x}$ :: Add the numerators. Do not multiply.
+- $\dfrac{7}{x^2}$ :: The denominator stays $x$.
+>> $\dfrac{5 + 2}{x}$ || The denominators are already the same.
+?? simplify(5/x+2/x-7/x)==0
+@@mcq 8 | Solve a proportion
+The solution of $\dfrac{4}{x} = \dfrac25$ is
+* $x = 10$ :: $2x = 20$.
+- $x = 2.5$ :: That is $\frac{5}{2}$. Multiply by $4$.
+- $x = \dfrac85$ :: Cross multiply: $2x = 4 \cdot 5$.
+- $x = 7$ :: Use multiplication, not addition.
+>> $4 \cdot 5 = 2x$ || Cross multiply.
+>> $x = 10$ || Divide by $2$.
+?? R(4,10)==R(2,5)
+@@frq 1 | On-level | Inverse variation
+$y$ varies inversely with $x$, and $y = 8$ when $x = 3$.
+(a) [2] Write the equation.
+>> $k = xy = 3 \cdot 8 = 24$ || Multiply the given values. || M1
+>> $y = \dfrac{24}{x}$ || Put $k$ into $y = \dfrac{k}{x}$. || A1
+= $y = \dfrac{24}{x}$
+?? R(24,3)==8
+(b) [1] Find $y$ when $x = 12$.
+>> $y = \dfrac{24}{12} = 2$ || Substitute $x = 12$. || A1
+= $2$
+?? R(24,12)==2
+@@frq 2 | On-level | Graph it
+(a) [3] Graph $y = \dfrac{2}{x} - 1$. State the asymptotes.
+>> Asymptotes $x = 0$ and $y = -1$ || Read them from the form $y = \dfrac{a}{x - h} + k$. || A1
+>> Points $(1, 1)$, $(2, 0)$, $(-1, -3)$, $(-2, -2)$ || Make a table on both sides of $x = 0$. || M1
+>> [[plot -6 6 -6 5 | grid | rat 2,0,-1 | pt 1,1 e (1, 1) | pt -2,-2 w (−2, −2)]] || Draw both branches. || A1
+= $x = 0$ and $y = -1$
+?? R(2,1)-1==1 and R(2,-2)-1==-2
+@@frq 3 | On-level | Undo the function
+Let $f(x) = 5x - 10$.
+(a) [2] Find $f^{-1}(x)$.
+>> $x = 5y - 10$ || Swap $x$ and $y$. || M1
+>> $f^{-1}(x) = \dfrac{x}{5} + 2$ || Add $10$, then divide by $5$. || A1
+= $\dfrac{x}{5} + 2$
+?? simplify((x+10)/5-(x/5+2))==0
+(b) [1] Check that $f(f^{-1}(x)) = x$.
+>> $5\left(\dfrac{x}{5} + 2\right) - 10 = x$ || Put $f^{-1}(x)$ into $f$ and expand. || A1
+= AG
+?? expand(5*(x/5+2)-10-x)==0
+@@frq 4 | On-level | Cancel factors
+(a) [3] Simplify $\dfrac{x^2 - 9}{x^2 + 5x + 6}$ and state the excluded values.
+>> $\dfrac{(x - 3)(x + 3)}{(x + 2)(x + 3)}$ || Factor the top and the bottom. || M1
+>> $\dfrac{x - 3}{x + 2}$ || Cancel the common factor. || A1
+>> $x \ne -2$ and $x \ne -3$ || Use the zeros of the original denominator. || A1
+= $\dfrac{x - 3}{x + 2}$, $x \ne -2, -3$
+?? simplify((x**2-9)/(x**2+5*x+6)-(x-3)/(x+2))==0
+@@frq 5 | On-level | Divide fractions
+(a) [3] Simplify $\dfrac{x + 5}{3x} \div \dfrac{x^2 - 25}{6x^2}$.
+>> $\dfrac{x + 5}{3x} \cdot \dfrac{6x^2}{x^2 - 25}$ || Multiply by the reciprocal. || M1
+>> $\dfrac{x + 5}{3x} \cdot \dfrac{6x^2}{(x - 5)(x + 5)}$ || Factor the difference of squares. || M1
+>> $\dfrac{2x}{x - 5}$ || Cancel the common factors. || A1
+= $\dfrac{2x}{x - 5}$
+?? simplify((x+5)/(3*x)/((x**2-25)/(6*x**2))-2*x/(x-5))==0
+@@frq 6 | On-level | With a remainder
+(a) [3] Divide $x^2 - 5x + 11$ by $x - 2$.
+>> $x^2 - 5x + 11 = x(x - 2) - 3x + 11$ || Divide the first term by $x$ and subtract. || M1
+>> $-3x + 11 = -3(x - 2) + 5$ || Repeat with the new first term. || M1
+>> $x - 3 + \dfrac{5}{x - 2}$ || Write quotient plus remainder over divisor. || A1
+= $x - 3 + \dfrac{5}{x - 2}$
+?? expand((x-2)*(x-3)+5-(x**2-5*x+11))==0
+@@frq 7 | On-level | Unlike denominators
+(a) [3] Add $\dfrac{3}{x - 1} + \dfrac{2}{x + 1}$.
+>> $\dfrac{3(x + 1)}{(x - 1)(x + 1)} + \dfrac{2(x - 1)}{(x - 1)(x + 1)}$ || Write both over the common denominator. || M1
+>> $\dfrac{3x + 3 + 2x - 2}{(x - 1)(x + 1)}$ || Add the numerators. || M1
+>> $\dfrac{5x + 1}{x^2 - 1}$ || Combine the like terms. || A1
+= $\dfrac{5x + 1}{x^2 - 1}$
+?? simplify(3/(x-1)+2/(x+1)-(5*x+1)/(x**2-1))==0
+@@frq 8 | On-level | A rational equation
+(a) [3] Solve $\dfrac{x}{x + 6} = \dfrac{2}{x + 1}$.
+>> $x(x + 1) = 2(x + 6)$ || Cross multiply. || M1
+>> $x^2 - x - 12 = 0$, so $(x - 4)(x + 3) = 0$ || Expand, collect and factor. || M1
+>> $x = 4$ or $x = -3$, and neither is excluded || Check that no denominator is zero. || A1
+= $x = 4$ or $x = -3$
+?? R(4,10)==R(2,5) and R(-3,3)==R(2,-2)
+@@frq 1,2 | Multistage | Sharing a bus
+A bus costs $6000$ baht. The cost is shared equally by $n$ students.
+
+[[plot 0 110 0 320 | fn 6000/x ; 20 105 | xl students n | yl cost each (baht)]]
+
+(a) [2] Write the cost $c$ for each student and find it when $n = 40$.
+>> $c = \dfrac{6000}{n}$ || The product $cn$ is always $6000$. || M1
+>> $150$ baht || Put $n = 40$ into the equation. || A1
+= $c = \dfrac{6000}{n}$, $150$ baht
+?? R(6000,40)==150
+(b) [2] Each student can pay at most $120$ baht. What is the fewest number of students?
+>> $\dfrac{6000}{n} \le 120$, so $n \ge 50$ || Multiply by $n$ and divide by $120$. || M1
+>> $50$ students || Give the smallest whole number. || A1
+= $50$
+?? R(6000,50)==120
+(c) [2] Can the cost for each student ever be $0$ baht? Explain.
+>> $\dfrac{6000}{n}$ is never zero, because the top is not zero || Look at the fraction. || M1
+>> No, $c = 0$ is an asymptote || The cost gets close to $0$ but never reaches it. || R1
+= No
+?? R(6000,1000000)>0
+@@frq 7,8 | Multistage | Filling a tank
+Pipe A fills a tank in $4$ hours. Pipe B fills it in $12$ hours.
+
+[[geo auto 260 190 | poly 0,0 8,0 8,5 0,5 | name 4,2.5 tank | arr -2,6 1,4.6 | arr 10,6 7,4.6 | name -2.4,6.4 A | name 10.4,6.4 B]]
+
+(a) [2] What fraction of the tank do both pipes fill in one hour?
+>> $\dfrac14 + \dfrac1{12}$ || Add the two rates. || M1
+>> $\dfrac13$ of the tank || Write over $12$ and simplify. || A1
+= $\dfrac13$
+?? R(1,4)+R(1,12)==R(1,3)
+(b) [2] How long do both pipes take to fill the tank?
+>> $\dfrac13 t = 1$ || The fraction filled must be the whole tank. || M1
+>> $t = 3$ hours || Multiply by $3$. || A1
+= $3$ hours
+?? R(1,3)*3==1
+(c) [2] Pipe A and another pipe C together take $2.4$ hours. How long does pipe C take alone?
+>> $\dfrac14 + \dfrac1c = \dfrac{5}{12}$ || The joint rate is $1 \div 2.4 = \dfrac{5}{12}$. || M1
+>> $\dfrac1c = \dfrac16$, so $c = 6$ hours || Subtract $\dfrac14$ and take the reciprocal. || A1
+= $6$ hours
+?? R(1,4)+R(1,6)==R(5,12)
