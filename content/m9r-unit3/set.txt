@@ -1,192 +1,286 @@
 @@mcq 1 | Key idea
 The lines $y = x + 4$ and $y = -x + 2$ are graphed. Which point do they share?
 * $(-1, 3)$ :: $-1 + 4 = 3$ and $-(-1) + 2 = 3$.
-- $(1, 5)$ :: This is on the first line only.
-- $(3, -1)$ :: This is on the second line only.
-- $(0, 3)$ :: This is halfway between the $y$-intercepts, but on neither line.
+- $(1, 5)$ :: This is on the first line only. ::: Checked the point in the first equation only.
+- $(3, -1)$ :: This is on the second line only. ::: Checked the point in the second equation only.
+- $(0, 3)$ :: This is halfway between the $y$-intercepts, but on neither line. ::: Took the point midway between the two $y$-intercepts without testing it.
+~plan Where two lines meet they have the same height, so set the right sides equal.
 >> [[plot -6 4 -2 7 | grid | line 1,4 | dash -1,2 | pt -1,3 n (−1, 3)]]
->> $x + 4 = -x + 2$ || At the shared point the heights are equal.
+>> $x + 4 = -x + 2$ || Set the two heights equal.
+~rule Substitution | $y$ is replaced by $x + 4$
 >> $2x = -2$, so $x = -1$ and $y = 3$ || Add $x$, subtract $4$, then divide by $2$.
+~check Both lines give height $3$ there: $-1 + 4$ and $1 + 2$.
 ?? solve(x+4+x-2,x)==[-1]
 @@mcq 2 | First step
 Which substitution is correct for $x = 5 - 2y$ and $3x + y = 0$?
 * $3(5 - 2y) + y = 0$ :: The whole expression for $x$ goes in a bracket.
-- $3(5 - 2y) + x = 0$ :: Replace $x$, and leave $y$ as it is.
-- $15 - 2y + y = 0$ :: The $3$ must multiply both terms.
-- $5 - 2y + y = 0$ :: The $3$ is missing.
+- $3(5 - 2y) + x = 0$ :: Replace $x$, and leave $y$ as it is. ::: Replaced $x$ and then left an $x$ behind in place of $y$.
+- $15 - 2y + y = 0$ :: The $3$ must multiply both terms. ::: Multiplied only the first term of the bracket by $3$.
+- $5 - 2y + y = 0$ :: The $3$ is missing. ::: Dropped the $3$ that stood in front of $x$.
+~plan The whole expression for $x$ goes where $x$ stood, and everything else stays.
 >> $3(5 - 2y) + y = 0$ || Put $5 - 2y$ in place of $x$.
+~rule Substitution | $x$ is replaced by $5 - 2y$
 >> $15 - 5y = 0$, so $y = 3$ and $x = -1$ || Expand, solve, then substitute back.
+~rule Distributive property | $3(5 - 2y) = 15 - 6y$
+~check The pair $(-1, 3)$ satisfies $3x + y = 0$: $-3 + 3 = 0$.
 ?? solve([x-5+2*y,3*x+y],[x,y])=={x:-1,y:3}
 @@mcq 3 | Common mistake
 A student subtracts $2x - 5y = 4$ from $2x + y = 10$ and gets $-4y = 6$. What is wrong?
 * $y - (-5y)$ is $6y$ :: Subtracting a negative term adds it, so $6y = 6$.
-- They should have added the equations :: Adding gives $4x - 4y = 14$, which removes nothing.
-- $10 - 4$ is not $6$ :: The right side is correct.
-- The $x$-terms do not cancel :: $2x - 2x = 0$.
+- They should have added the equations :: Adding gives $4x - 4y = 14$, which removes nothing. ::: Changed to addition, which keeps both variables.
+- $10 - 4$ is not $6$ :: The right side is correct. ::: Blamed the right side, although $10 - 4 = 6$ is correct.
+- The $x$-terms do not cancel :: $2x - 2x = 0$. ::: Thought the matching $x$-terms stay after subtracting.
+~plan Subtract term by term, keeping the second equation in brackets.
 >> $(2x + y) - (2x - 5y) = 10 - 4$ || Use brackets when you subtract an equation.
->> $y + 5y = 6$, so $y = 1$ || $-(-5y) = +5y$.
+~rule Adding equations | with every sign of the second equation changed
+>> $y + 5y = 6$, so $y = 1$ || Note that $-(-5y) = +5y$.
 >> $2x + 1 = 10$, so $x = \dfrac{9}{2}$ || Substitute back.
+~check With $x = \dfrac92$ and $y = 1$, the other equation gives $9 - 5 = 4$.
 ?? solve([2*x-5*y-4,2*x+y-10],[x,y])=={x:R(9,2),y:1}
 @@mcq 4 | Conclusion
 Which description fits two lines with different slopes?
 * One solution: consistent and independent :: Lines with different slopes always cross once.
-- No solution: inconsistent :: This needs equal slopes and different intercepts.
-- Infinitely many solutions: dependent :: This needs the same line twice.
-- It depends on the $y$-intercepts :: Intercepts matter only when the slopes are equal.
+- No solution: inconsistent :: This needs equal slopes and different intercepts. ::: Gave parallel lines the property of lines that cross.
+- Infinitely many solutions: dependent :: This needs the same line twice. ::: Gave one line written twice the property of crossing lines.
+- It depends on the $y$-intercepts :: Intercepts matter only when the slopes are equal. ::: Looked at the intercepts although the slopes already decide it.
+~plan Different slopes mean the lines lean differently. Ask how often they can meet.
 >> [[plot -4 6 -3 6 | grid | line 1,1 | dash -0.5,3 | pt 1.333,2.333 e one solution]]
 >> Different slopes mean that the lines are not parallel || So they cross at exactly one point.
->> Consistent and independent || There is a solution, and the lines are different.
+~rule Number of solutions of a system | different slopes
+>> Consistent and independent || Name it: there is a solution, and the lines are different.
+~rule Names for systems
+~check For $y = x + 1$ and $y = -x + 1$, both cross the $y$-axis at $1$ and still meet just once.
 @@mcq 5 | First step
 A rope of $50$ m is cut into two pieces. One piece is $8$ m longer than the other. Which system is correct?
 * $x + y = 50$ and $x = y + 8$ :: The pieces add to $50$, and $x$ is the longer one.
-- $x + y = 50$ and $x = 8y$ :: "$8$ m longer" is an addition.
-- $x - y = 50$ and $x + y = 8$ :: The sum and the difference are swapped.
-- $x + y = 58$ and $x = y$ :: The pieces are not equal.
->> Sum: $x + y = 50$ || The two pieces make the whole rope.
+- $x + y = 50$ and $x = 8y$ :: "$8$ m longer" is an addition. ::: Read "$8$ m longer" as "$8$ times as long".
+- $x - y = 50$ and $x + y = 8$ :: The sum and the difference are swapped. ::: Gave the total to the difference and the difference to the total.
+- $x + y = 58$ and $x = y$ :: The pieces are not equal. ::: Added the extra $8$ to the total and made the pieces equal.
+~plan Turn each of the two facts about the rope into its own equation.
+>> Sum: $x + y = 50$ || Join the two pieces to make the whole rope.
 >> Difference: $x = y + 8$ || Start with the shorter piece and add $8$.
->> $y = 21$ and $x = 29$ || Substitute: $2y + 8 = 50$.
+>> $y = 21$ and $x = 29$ || Solve, using $2y + 8 = 50$.
+~rule Substitution | $x$ is replaced by $y + 8$
+~check The two pieces, $29$ m and $21$ m, use the whole rope and differ by $8$ m.
 ?? 21+29==50
 @@mcq 6 | Key idea
 Which inequality has this graph?
 
 [[plot -8 8 -6 6 | grid | half 2,-1 >]]
 * $y > 2x - 1$ :: The line is dashed and the shading is above.
-- $y \ge 2x - 1$ :: This needs a solid line.
-- $y < 2x - 1$ :: This shades below the line.
-- $y > -x + 2$ :: The slope is $2$ and the $y$-intercept is $-1$.
+- $y \ge 2x - 1$ :: This needs a solid line. ::: Used a symbol that includes the line, although the line is dashed.
+- $y < 2x - 1$ :: This shades below the line. ::: Picked the symbol for the side below the line.
+- $y > -x + 2$ :: The slope is $2$ and the $y$-intercept is $-1$. ::: Misread the slope and the intercept of the dashed line.
+~plan Read the boundary first, then its line style and the shaded side.
 >> Boundary: $y = 2x - 1$ || Read the $y$-intercept, $-1$, and the slope, $2$.
+~rule Slope-intercept form | $m = 2$ and $b = -1$
 >> $(0, 0)$ is shaded: $0 > -1$ is true || Test a point to check the symbol.
+~rule Test point | $(0, 0)$
+~check An unshaded point such as $(3, 0)$ gives $0 > 5$, which is false.
 @@mcq 7 | Definition
 Which system describes "$x$ and $y$ are positive and their sum is less than $10$"?
 * $x > 0$, $y > 0$ and $x + y < 10$ :: Each condition is one inequality.
-- $x \ge 0$, $y \ge 0$ and $x + y < 10$ :: Zero is not positive.
-- $x > 0$, $y > 0$ and $x + y \le 10$ :: "Less than" does not include $10$.
-- $xy > 0$ and $x + y < 10$ :: $xy > 0$ also allows two negative numbers.
+- $x \ge 0$, $y \ge 0$ and $x + y < 10$ :: Zero is not positive. ::: Allowed $0$, which is not a positive number.
+- $x > 0$, $y > 0$ and $x + y \le 10$ :: "Less than" does not include $10$. ::: Allowed the sum to equal $10$, which is not "less than".
+- $xy > 0$ and $x + y < 10$ :: $xy > 0$ also allows two negative numbers. ::: Used a product that two negative numbers would also pass.
+~plan Translate the sentence one condition at a time and watch whether the ends count.
 >> [[plot -3 12 -3 12 | grid | tri 0,0 10,0 0,10 | dash -1,10]] || The region is inside the triangle. Its edges are not included.
->> Positive: $x > 0$ and $y > 0$ || Translate one condition at a time.
->> Sum less than $10$: $x + y < 10$ || All three must be true together.
+>> Positive: $x > 0$ and $y > 0$ || Translate the first condition.
+~rule Words for inequalities | positive means more than $0$
+>> Sum less than $10$: $x + y < 10$ || Require all three together.
+~rule System of inequalities
+~check The point $(5, 4)$ passes all three, while $(0, 4)$ and $(6, 4)$ each fail one.
 @@frq 1 | On-level | Graph a system
 (a) [4] Solve by graphing: $x - y = -3$ and $x + 3y = -3$.
+~plan Rewrite both equations with $y$ alone, then draw the two lines.
 >> $y = x + 3$ || Write the first equation in slope-intercept form. || A1
+~rule Slope-intercept form | $m = 1$ and $b = 3$
 >> $y = -\dfrac{1}{3}x - 1$ || Do the same with the second. || A1
+~rule Slope-intercept form | $m = -\frac13$ and $b = -1$
 >> [[plot -7 5 -4 6 | grid | line 1,3 | dash -0.333,-1 | pt -3,0 n (−3, 0)]] || Draw both lines. || M1
->> $(-3, 0)$ || Check: $-3 - 0 = -3$ and $-3 + 0 = -3$. || A1
+>> $(-3, 0)$ || Read the meeting point. || A1
+~rule Solution of a system
+~check $-3 - 0 = -3$ and $-3 + 3(0) = -3$, so both originals hold.
 = $(-3, 0)$
 ?? solve([x-y+3,x+3*y+3],[x,y])=={x:-3,y:0}
 @@frq 2 | On-level | Substitute
 (a) [4] Solve $5x + y = -4$ and $3x - 2y = -18$ by substitution.
+~plan The $y$ in $5x + y = -4$ has coefficient $1$, so isolate it.
 >> $y = -5x - 4$ || Solve the first equation for $y$. || M1
 >> $3x - 2(-5x - 4) = -18$ || Substitute into the second equation, with brackets. || M1
+~rule Substitution | $y$ is replaced by $-5x - 4$
 >> $13x + 8 = -18$, so $x = -2$ || Expand, subtract $8$, then divide by $13$. || A1
+~rule Distributive property | $-2(-5x - 4) = 10x + 8$
 >> $y = -5(-2) - 4 = 6$, so $(-2, 6)$ || Substitute back. || A1
 >> [[plot -6 3 -5 10 | grid | line -5,-4 | dash 1.5,9 | pt -2,6 e (−2, 6)]]
+~check Both originals hold: $-10 + 6 = -4$ and $-6 - 12 = -18$.
 = $(-2, 6)$
 ?? solve([5*x+y+4,3*x-2*y+18],[x,y])=={x:-2,y:6}
 @@frq 3 | On-level | Eliminate
 (a) [4] Solve $2x + 3y = 9$ and $5x + 4y = 5$ by elimination.
+~plan Neither variable cancels yet, so scale both equations to give $12y$ in each.
 >> $8x + 12y = 36$ and $15x + 12y = 15$ || Multiply the first equation by $4$ and the second by $3$. || M1
+~rule Scaling an equation | by $4$ and by $3$
 >> $7x = -21$, so $x = -3$ || Subtract the first from the second, then divide by $7$. || A1
+~rule Adding equations | with every sign of the subtracted equation changed
 >> $2(-3) + 3y = 9$ || Substitute $x = -3$ into the first equation. || M1
 >> $3y = 15$, so $y = 5$ and the solution is $(-3, 5)$ || Add $6$, then divide by $3$. || A1
 >> [[plot -7 5 -3 9 | grid | line -0.667,3 | dash -1.25,1.25 | pt -3,5 ne (−3, 5)]]
+~check The second original equation gives $5(-3) + 4(5) = 5$.
 = $(-3, 5)$
 ?? solve([2*x+3*y-9,5*x+4*y-5],[x,y])=={x:-3,y:5}
 @@frq 4 | On-level | Classify
 Say how many solutions each system has, and if it is consistent.
 (a) [2] $y = \dfrac{2}{3}x - 1$ and $2x - 3y = 6$
+~plan Write both lines in the same form and compare slopes and intercepts.
 >> $-3y = -2x + 6$, so $y = \dfrac{2}{3}x - 2$ || Write the second equation in slope-intercept form. || M1
->> No solution; inconsistent || Equal slopes and different intercepts give parallel lines. || A1
+~rule Slope-intercept form | $m = \frac23$ and $b = -2$
+>> No solution; inconsistent || Note the equal slopes and different intercepts: the lines are parallel. || A1
+~rule Number of solutions of a system | same slope, different intercepts
 >> [[plot -4 6 -5 4 | grid | line 0.667,-1 | dash 0.6667,-2]]
+~check Putting $y = \dfrac23x - 1$ into $2x - 3y = 6$ gives $3 = 6$, which is false.
 = No solution, inconsistent
 ?? solve([y-R(2,3)*x+1,2*x-3*y-6],[x,y])==[]
 (b) [2] $x + 5y = 4$ and $-3x - 15y = -12$
->> $-3(x + 5y) = -3(4)$ gives $-3x - 15y = -12$ || The second equation is $-3$ times the first. || M1
->> Infinitely many solutions; consistent || Both equations give the same line. || A1
+~plan Look for one equation being a multiple of the other.
+>> $-3(x + 5y) = -3(4)$ gives $-3x - 15y = -12$ || Multiply the first equation by $-3$ and compare. || M1
+~rule Scaling an equation | by $-3$
+>> Infinitely many solutions; consistent || Conclude: both equations give the same line. || A1
+~rule Names for systems
+~check The points $(4, 0)$ and $(-1, 1)$ satisfy both equations.
 = Infinitely many, consistent
 ?? expand(-3*(x+5*y-4)-(-3*x-15*y+12))==0
 @@frq 5 | On-level | Theater seats
 A theater has $420$ seats. A seat at the front costs $250$ baht and a seat at the back costs $150$ baht. A full theater earns $77\,000$ baht.
 (a) [2] Write a system of equations.
+~plan One equation counts the seats and the other counts the money.
 >> $f + b = 420$ || Let $f$ and $b$ be the numbers of front and back seats. || A1
 >> $250f + 150b = 77\,000$ || Multiply each number of seats by its price. || A1
+~skip rule: translating the two totals uses no named rule
+~check The first equation is in seats and the second in baht, so each side has matching units.
 = $f + b = 420$ and $250f + 150b = 77\,000$
 ?? 250*140+150*280==77000
 (b) [3] How many seats of each kind are there?
+~plan Scale the seat equation by $150$ so that the back seats cancel.
 >> $150f + 150b = 63\,000$ || Multiply the first equation by $150$. || M1
+~rule Scaling an equation | by $150$
 >> $100f = 14\,000$, so $f = 140$ || Subtract this from the second equation. || A1
+~rule Adding equations | with every sign of the subtracted equation changed
 >> $b = 420 - 140 = 280$ || Substitute back. || A1
+~check Front seats bring $35\,000$ baht and back seats $42\,000$, which fills the $77\,000$.
 = $140$ front seats and $280$ back seats
 ?? solve([x+y-420,250*x+150*y-77000],[x,y])=={x:140,y:280}
 @@frq 6 | On-level | Shade the side
 (a) [4] Graph $2x + 5y \le 10$.
+~plan Draw the boundary from its two intercepts, then test one point to choose the side.
 >> $(5, 0)$ and $(0, 2)$ || Find the intercepts of the boundary, $2x + 5y = 10$. || M1
->> Solid line || $\le$ includes the line. || A1
->> $2(0) + 5(0) = 0 \le 10$ is true, so shade the side with $(0, 0)$ || Test a point. || M1
+~rule Intercepts | one variable is $0$ at each
+>> Solid line || Include the line, because of $\le$. || A1
+~rule Boundary line | $\le$
+>> $2(0) + 5(0) = 0 \le 10$ is true || Shade the side with $(0, 0)$. || M1
+~rule Test point | $(0, 0)$
 >> [[plot -4 8 -3 5 | grid | half -0.4,2 <= | pt 5,0 ne (5, 0) | pt 0,2 ne (0, 2)]] || Shade the whole side. || A1
+~check The point $(5, 2)$, above the line, gives $20 \le 10$, which is false.
 = Solid line through $(5, 0)$ and $(0, 2)$, shaded below
 ?? 2*5==10 and 5*2==10
 @@frq 7 | On-level | Find the region
 (a) [3] Graph the system $y < x + 2$ and $y \ge -\dfrac{1}{4}x - 3$.
->> Dashed line $y = x + 2$, shaded below || $<$ does not include the line. || A1
->> Solid line $y = -\dfrac{1}{4}x - 3$, shaded above || $\ge$ includes the line. || A1
+~plan Take the two inequalities one at a time, then keep the overlap.
+>> Dashed line $y = x + 2$, shaded below || Use a dashed line, because $<$ leaves it out. || A1
+~rule Shading above or below | $<$
+>> Solid line $y = -\dfrac{1}{4}x - 3$, shaded above || Use a solid line, because $\ge$ includes it. || A1
+~rule Shading above or below | $\ge$
 >> [[plot -8 8 -6 6 | grid | half 1,2 < | half -0.25,-3 >=]] || The darker region is the solution. || A1
+~rule System of inequalities
+~check The point $(0, 0)$ lies in it: $0 < 2$ and $0 \ge -3$.
 = The region on the right, below $y = x + 2$ and on or above $y = -\dfrac{1}{4}x - 3$
 ?? 0<2 and 0>=-3
 (b) [2] Show that $(-4, -2)$ is the point where the lines meet, and say if it is a solution.
+~plan A meeting point must lie on both boundaries, and a solution must also pass both inequalities.
 >> $-4 + 2 = -2$ and $-\dfrac{1}{4}(-4) - 3 = -2$ || Substitute $x = -4$ into both boundaries. || M1
->> It is not a solution, because $-2 < -2$ is false || The point is on the dashed line. || R1
+~rule Point on a line | on both boundaries
+>> It is not a solution, because $-2 < -2$ is false || Check the first inequality: the point is on the dashed line. || R1
+~rule Boundary line | $<$ leaves the line out
+~why On a dashed line the two sides are equal, and $<$ or $>$ does not allow that.
 >> [[plot -8 8 -6 6 | grid | half 1,2 < | half -0.25,-3 >= | pt -4,-2 w (−4, −2)]]
+~check Solving $x + 2 = -\dfrac14x - 3$ gives $\dfrac54x = -5$, so $x = -4$.
 = The lines meet there, but it is not a solution.
 ?? -4+2==-2 and 1-3==-2
 @@frq 1,2,4,5 | Multistage | Two gyms
 Gym A costs $500$ baht to join and $900$ baht a month. Gym B costs $1700$ baht to join and $700$ baht a month.
 (a) [2] Write the total cost, $y$, of each gym after $x$ months.
->> $y = 900x + 500$ || The monthly cost is the slope and the joining fee is the intercept. || A1
+~plan Each gym has a fixed fee and the same charge every month.
+>> $y = 900x + 500$ || Use the monthly charge as the slope and the joining fee as the intercept. || A1
+~rule Slope-intercept form | $m = 900$ and $b = 500$
 >> $y = 700x + 1700$ || Do the same for Gym B. || A1
+~check After one month the gyms have charged $1400$ and $2400$ baht, fee included.
 = $y = 900x + 500$ and $y = 700x + 1700$
 ?? True
 (b) [3] When is the total cost the same, and what is it?
->> $900x + 500 = 700x + 1700$ || Both expressions equal $y$. || M1
+~plan "The same cost" means the two expressions for $y$ are equal.
+>> $900x + 500 = 700x + 1700$ || Set the two costs equal. || M1
+~rule Substitution | $y$ is replaced by $900x + 500$
 >> $200x = 1200$, so $x = 6$ months || Subtract $700x$ and $500$, then divide by $200$. || A1
 >> $y = 900(6) + 500 = 5900$ baht || Substitute back. || A1
 >> [[plot 0 10 0 10000 | fn 900x+500 | fd 700x+1700 | pt 6,5900 nw (6, 5900) | xl months | yl total cost (baht)]] || Gym A is the solid line and Gym B is the dashed line.
+~check Gym B gives the same total: $700(6) + 1700 = 5900$.
 = After $6$ months, at $5900$ baht
 ?? solve([y-900*x-500,y-700*x-1700],[x,y])=={x:6,y:5900}
 (c) [2] Which gym is cheaper for one year? Give the difference.
->> $A = 900(12) + 500 = 11\,300$ and $B = 700(12) + 1700 = 10\,100$ || Substitute $x = 12$. || M1
+~plan One year is $12$ months, so work out both totals there.
+>> Gym A: $900(12) + 500 = 11\,300$. Gym B: $700(12) + 1700 = 10\,100$ || Substitute $x = 12$. || M1
+~skip rule: putting a number into each cost expression uses no named rule
 >> Gym B, by $1200$ baht || Subtract. || A1
+~check After month $6$, B gains $200$ baht a month on A, and six months of that is $1200$.
 = Gym B, by $1200$ baht
 ?? 900*12+500-(700*12+1700)==1200
 (d) [3] Gym B changes its monthly price to $p$ baht, and now the total costs are never equal, even over many months. Find $p$ and explain.
->> $900x + 500 = px + 1700$ has no solution || The two lines must be parallel. || M1
->> $p = 900$ || Parallel lines have equal slopes. || A1
->> Gym B is then always $1200$ baht more || The slopes are equal and the intercepts, $500$ and $1700$, are different. || R1
+~plan The totals are never equal if the two cost lines never meet for any number of months.
+>> $900x + 500 = px + 1700$ has no solution || Choose $p$ to make the lines parallel. || M1
+~rule Number of solutions of a system | same slope, different intercepts
+>> $p = 900$ || Copy Gym A's slope. || A1
+~rule Parallel lines | $m_2 = 900$
+>> Gym B is then always $1200$ baht more || Compare the intercepts, $500$ and $1700$. || R1
 !> A price above $900$ also gives no meeting point for $x \ge 0$, because Gym B would start higher and rise faster.
+~check With $p = 900$ the equation becomes $500 = 1700$, which is false for every $x$.
 = $p = 900$ (or any higher price)
 ?? solve(900*x+500-900*x-1700,x)==[]
 @@frq 3,6,7 | Multistage | A triangle of solutions
 A region is given by $x \ge -2$, $y \ge x - 1$ and $x + 2y \le 10$.
 (a) [2] Find where $x = -2$ meets each of the other two boundary lines.
+~plan Each meeting point has $x = -2$, so only the two heights are needed.
 >> $y = -2 - 1 = -3$, so $(-2, -3)$ || Put $x = -2$ into $y = x - 1$. || A1
+~rule Substitution | $x$ is replaced by $-2$
 >> $-2 + 2y = 10$, so $y = 6$ and the point is $(-2, 6)$ || Put $x = -2$ into $x + 2y = 10$. || A1
+~check Both points are on the vertical line, $9$ units apart.
 = $(-2, -3)$ and $(-2, 6)$
 ?? -2+12==10
 (b) [3] Find where $y = x - 1$ and $x + 2y = 10$ meet.
+~plan One boundary already gives $y$, so substitute it into the other.
 >> $x + 2(x - 1) = 10$ || Substitute for $y$. || M1
+~rule Substitution | $y$ is replaced by $x - 1$
 >> $3x = 12$, so $x = 4$ || Expand, add $2$, then divide by $3$. || A1
+~rule Distributive property | $2(x - 1) = 2x - 2$
 >> $y = 4 - 1 = 3$, so $(4, 3)$ || Substitute back. || A1
 >> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt -2,-3 e (−2, −3) | pt -2,6 ne (−2, 6) | pt 4,3 e (4, 3)]]
+~check $(4, 3)$ fits the slanted boundary: $4 + 6 = 10$.
 = $(4, 3)$
 ?? solve([y-x+1,x+2*y-10],[x,y])=={x:4,y:3}
 (c) [2] Is $(1, 5)$ in the region?
+~plan A point is in the region only if all three inequalities hold.
 >> $1 \ge -2$ and $5 \ge 0$ are true, but $1 + 2(5) = 11$ || Test each inequality. || M1
->> $11 \le 10$ is false, so it is not in the region || All three must be true. || A1
+~rule System of inequalities | all three must be true
+>> $11 \le 10$ is false, so it is not in the region || Judge the third test. || A1
 >> [[plot -5 8 -5 8 | grid | tri -2,-3 4,3 -2,6 | vl -2 | line 1,-1 | line -0.5,5 | pt 1,5 ne (1, 5)]]
+~check On the line $x = 1$ the region stops at height $4.5$, below $5$.
 = No
 ?? 1+10>10
 (d) [3] Find the area of the region.
->> Base: $6 - (-3) = 9$, along $x = -2$ || The region is a triangle. Two corners are on the vertical line. || M1
+~plan Two corners share $x = -2$, so take that side as the base.
+>> Base: $6 - (-3) = 9$, along $x = -2$ || Measure between the two corners on the vertical line. || M1
 >> Height: $4 - (-2) = 6$ || Measure across from the line $x = -2$ to the third corner. || A1
->> Area $= \dfrac{1}{2}(9)(6) = 27$ square units || Use $A = \tfrac12 bh$. || A1
+>> Area $= \dfrac{1}{2}(9)(6) = 27$ square units || Take half of base times height. || A1
+~rule Area of a triangle | $b = 9$ and $h = 6$
+~check The rectangle from $x = -2$ to $4$ and $y = -3$ to $6$ has area $54$, twice the triangle.
 = $27$ square units
 ?? R(1,2)*9*6==27

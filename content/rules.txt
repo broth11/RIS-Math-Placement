@@ -25,6 +25,9 @@ Parallelogram test | if both pairs of opposite sides are parallel, the shape is 
 Rectangle test | a parallelogram with one right angle is a rectangle | Opposite angles of a parallelogram are equal and neighbors add to $180^\circ$, so all four become $90^\circ$.
 Points on one line | equal slopes through a shared point put all the points on one line | Leaving the shared point with the same steepness, both pieces follow the same path.
 Steepness of a line | the line with the greater $|m|$ is steeper | The size of the slope is the rise for each step across. The sign only says whether the line goes up or down.
+Names for systems | consistent: at least one solution; inconsistent: none; dependent: both equations give the same line; independent: different lines | Consistent asks whether the equations can be true together. Dependent asks whether the second one adds anything new.
+Shading above or below | with $y$ alone on the left, $>$ and $\ge$ shade above the line, and $<$ and $\le$ shade below | A point above the line has a greater $y$-value than the line has at the same $x$.
+Speed with a current | with the current the two speeds add; against it the current is subtracted | The water carries the boat, helping one way and holding it back the other.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
