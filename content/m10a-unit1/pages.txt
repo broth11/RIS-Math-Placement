@@ -699,78 +699,114 @@ The graph of $y = f(x)$ is shown.
 
 Where is $f(x) < 0$?
 * $-2 < x < 3$ :: The graph is below the $x$-axis between its intercepts.
-- $x < -2$ or $x > 3$ :: There the graph is above the axis, so $f(x) > 0$.
-- $x < 0$ :: The question asks where the output $f(x)$ is negative, not where $x$ is.
-- $x < 3$ :: To the left of $x = -2$ the graph is above the axis again.
+- $x < -2$ or $x > 3$ :: There the graph is above the axis, so $f(x) > 0$. ::: Chose the parts of the graph above the axis.
+- $x < 0$ :: The question asks where the output $f(x)$ is negative, not where $x$ is. ::: Looked at the sign of $x$ instead of the sign of the height.
+- $x < 3$ :: To the left of $x = -2$ the graph is above the axis again. ::: Used only one of the two places where the graph crosses the axis.
+~plan $f(x) < 0$ is about height: find the part of the graph that is below the $x$-axis.
 >> [[plot -4 5 -8 6 | fn x^2-x-6 | under x^2-x-6 ; -2 3 | pt -2,0 sw −2 | pt 3,0 se 3]] || The shaded part is below the x-axis.
 >> $f(x) < 0$ means the graph is below the $x$-axis || Turn the inequality into a statement about height.
+~rule Zeros of a function | the graph drawn is $y = f(x)$
 >> The graph is below the axis between $x = -2$ and $x = 3$ || Read the two $x$-intercepts.
->> $-2 < x < 3$ || At the intercepts $f(x) = 0$, which is not less than $0$, so they are not included.
+>> $-2 < x < 3$ || At the intercepts $f(x) = 0$, which is not less than $0$, so they are left out.
+~rule Words for inequalities | "less than" means $<$
+~check A value inside works: at $x = 0$ the graph has height $-6$, which is negative.
 @@mcq First step
 What is the best first step to solve $x^2 > 4x + 12$?
 * Rewrite it as $x^2 - 4x - 12 > 0$ :: With $0$ on one side you can use roots and signs.
-- Take the square root of both sides :: The right side is not a number, and roots of inequalities need care with signs.
-- Divide both sides by $x$ :: $x$ could be negative, which would reverse the inequality.
-- Solve $x^2 = 12$ :: The $4x$ term cannot be dropped.
+- Take the square root of both sides :: The right side is not a number, and roots of inequalities need care with signs. ::: Took a root of both sides, although the right side still contains $x$.
+- Divide both sides by $x$ :: $x$ could be negative, which would reverse the inequality. ::: Divided by $x$ without knowing its sign.
+- Solve $x^2 = 12$ :: The $4x$ term cannot be dropped. ::: Dropped the $4x$ term and solved a different problem.
+~plan Signs are easiest to judge against $0$. Move every term to one side before doing anything else.
 >> [[plot -5 9 -18 16 | fn x^2-4x-12 | under x^2-4x-12 ; -5 -2 | under x^2-4x-12 ; 6 9 | pt -2,0 sw −2 | pt 6,0 se 6]] || With 0 on one side, you only need to see where the graph is above the x-axis.
->> $x^2 - 4x - 12 > 0$ || Subtract $4x$ and $12$ from both sides, so that one side is $0$.
+>> $x^2 - 4x - 12 > 0$ || Subtract $4x$ and $12$ from both sides.
+~rule Adding to both sides | the amount taken from both sides is $4x + 12$
 >> $(x - 6)(x + 2) > 0$ || Factor: $-6 \times 2 = -12$ and $-6 + 2 = -4$.
->> $x < -2$ or $x > 6$ || The parabola opens upward, so it is above the axis outside the roots $-2$ and $6$.
+~rule Factoring a trinomial | $p = -6$, $q = 2$
+>> $x < -2$ or $x > 6$ || The parabola opens upward, so it is above the axis outside the roots.
+~rule Sign of a quadratic | $a = 1$, roots $-2$ and $6$
+~check At $x = 7$, $49 > 40$ is true. At $x = 0$, $0 > 12$ is false.
 ?? expand((x-6)*(x+2))==x**2-4*x-12
 @@mcq Common mistake
 A student solves $x^2 > 25$ and writes $x > \pm 5$. What is the correct answer?
 * $x < -5$ or $x > 5$ :: Large negative numbers also have a square greater than $25$.
-- $x > 5$ :: Test $x = -6$: $36 > 25$, so it is a solution too.
-- $-5 < x < 5$ :: This solves $x^2 < 25$.
-- $x > -5$ :: Test $x = 0$: $0 > 25$ is false.
+- $x > 5$ :: Test $x = -6$: $36 > 25$, so it is a solution too. ::: Kept only the positive side and lost the negative numbers.
+- $-5 < x < 5$ :: This solves $x^2 < 25$. ::: Chose the numbers whose squares are less than $25$.
+- $x > -5$ :: Test $x = 0$: $0 > 25$ is false. ::: Turned $\pm$ into one inequality that includes numbers near $0$.
+~plan Squaring hides the sign of $x$, so negative numbers can work too. Make one side $0$ and find where the graph is positive.
 >> [[nl -8 8 1 | (-oo,-5) U (5,oo)]] || Both parts are more than 5 away from 0.
 >> $x^2 - 25 > 0$, so $(x - 5)(x + 5) > 0$ || Subtract $25$, then factor. The roots are $-5$ and $5$.
->> $(-6)^2 = 36 > 25$ and $0^2 = 0 < 25$ || Test a value outside the roots and a value between them.
->> $x < -5$ or $x > 5$ || Only the outside parts work.
+~rule Difference of squares | $a = x$, $b = 5$
+>> $x < -5$ or $x > 5$ || The graph opens upward, so it is positive outside the roots.
+~rule Sign of a quadratic | $a = 1$, roots $-5$ and $5$
+~check Test $x = -6$, $0$ and $6$: the squares are $36$, $0$ and $36$, so only the outer two exceed $25$.
 @@mcq Conclusion
 A quadratic $f$ has a negative leading coefficient and **no** real roots. What is the solution of $f(x) < 0$?
 * All real numbers :: The graph opens downward and never touches the axis, so it is always below it.
-- No solution :: That is the solution of $f(x) > 0$.
-- Only the $x$-value of the vertex :: The whole graph is below the axis, not one point.
-- It cannot be found without the equation :: The direction and the lack of roots are enough.
+- No solution :: That is the solution of $f(x) > 0$. ::: Solved the opposite inequality, $f(x) > 0$.
+- Only the $x$-value of the vertex :: The whole graph is below the axis, not one point. ::: Thought that only the turning point lies below the axis.
+- It cannot be found without the equation :: The direction and the lack of roots are enough. ::: Looked for numbers when the shape of the graph is enough.
+~plan No equation is given, so picture the graph. Its direction and its number of roots are enough.
 >> [[plot -4 6 -10 3 | fn -0.5(x-1)^2-1]] || An example. The whole graph is below the x-axis.
->> $a < 0$, so the parabola opens downward || Use the sign of the leading coefficient.
+>> The parabola opens downward || Use the sign of the leading coefficient.
+~rule Which way a parabola opens | the leading coefficient is negative
 >> No real roots, so it never meets the $x$-axis || The whole graph is on one side of the axis.
->> $f(x) < 0$ for all real $x$ || A parabola that opens downward and never meets the axis is entirely below it.
+~rule Zeros of a function | there are no real zeros
+>> $f(x) < 0$ for all real $x$ || A graph that opens downward and never meets the axis is entirely below it.
+~check An example: $-x^2 - 1$ has values $-1$, $-2$ and $-5$ at $x = 0$, $1$ and $2$.
 @@frq Basic | Solve and show
 Solve $x^2 - 2x - 15 \le 0$.
 (a) [3] Give the solution as an inequality.
+~plan Find where the expression equals $0$. Those values cut the number line into parts, and the graph shows which part is not positive.
 # Method 1: Sketch the graph
->> $x^2 - 2x - 15 = 0$, so $(x - 5)(x + 3) = 0$ || First solve the equation. Find two numbers with product $-15$ and sum $-2$: they are $-5$ and $3$. || M1
+>> $x^2 - 2x - 15 = 0$, so $(x - 5)(x + 3) = 0$ || Solve the equation first. The numbers $-5$ and $3$ have product $-15$ and sum $-2$. || M1
+~rule Factoring a trinomial | $p = -5$, $q = 3$
 >> $x = 5$ and $x = -3$ || These are the $x$-intercepts of the graph. || A1
->> $-3 \le x \le 5$ || The graph opens upward because $a = 1 > 0$, so it is on or below the axis between the intercepts. || A1
+~rule Zero product property | the factors are $x - 5$ and $x + 3$
+>> $-3 \le x \le 5$ || The graph opens upward, so it is on or below the axis between the intercepts. || A1
+~rule Sign of a quadratic | $a = 1$, roots $-3$ and $5$
 # Method 2: Test each interval
 >> $(x - 5)(x + 3) \le 0$, with roots $-3$ and $5$ || Factor. The roots split the number line into three intervals. || M1
->> $x = -4$ gives $9$, $\; x = 0$ gives $-15$, $\; x = 6$ gives $9$ || Substitute one value from each interval into $x^2 - 2x - 15$. || A1
+~rule Factoring a trinomial | $p = -5$, $q = 3$
+>> $x = -4$ gives $9$, $\; x = 0$ gives $-15$, $\; x = 6$ gives $9$ || Substitute one value from each interval. || A1
+~rule Sign between zeros | the zeros are $-3$ and $5$
 >> $-3 \le x \le 5$ || Only the middle interval is negative. The roots are included because of $\le$. || A1
+# Then
 >> [[plot -5 7 -18 10 | fn x^2-2x-15 | under x^2-2x-15 ; -3 5 | pt -3,0 ne −3 | pt 5,0 nw 5]]
+~check The endpoints give exactly $0$: $25 - 10 - 15 = 0$ and $9 + 6 - 15 = 0$.
 = $-3 \le x \le 5$
 ?? solveset(x**2-2*x-15<=0,x,S.Reals)==Interval(-3,5)
 (b) [1] Show the solution on a number line.
+~plan Draw exactly what part (a) says: the two ends, and everything between them.
 >> [[nl -6 8 2 | [-3,5] ]] || Mark $-3$ and $5$ with closed circles, because $\le$ includes them. Shade between them. || A1
+~rule Circles on a number line | the sign is $\le$, so both circles are closed
+~check The number $0$ is shaded, and $0 - 0 - 15 \le 0$ is true. The number $7$ is not, and $49 - 14 - 15 > 0$.
 = Closed circles at $-3$ and $5$, shaded between them
 ?? True
 @@frq On-level | Negative leading coefficient
 Solve $-2x^2 + 7x + 4 < 0$.
 () [4]
+~plan The $x^2$ term is negative. Either change every sign, turning the inequality round, or keep it and picture a graph that opens downward.
 # Method 1: Make the leading coefficient positive
 >> $2x^2 - 7x - 4 > 0$ || Multiply every term by $-1$ and reverse the inequality sign. || M1
->> $2x^2 - 8x + x - 4 > 0$ || Split the middle term. The numbers $-8$ and $1$ have product $2 \times (-4) = -8$ and sum $-7$.
+~rule Multiplying by a negative number | the number is $-1$
+>> $2x^2 - 8x + x - 4 > 0$ || Split the middle term. The numbers $-8$ and $1$ have product $-8$ and sum $-7$.
+~rule Splitting the middle term | $a = 2$, $b = -7$, $c = -4$, $p = -8$, $q = 1$
 >> $2x(x - 4) + 1(x - 4) > 0$, so $(2x + 1)(x - 4) > 0$ || Factor each pair, then take out $x - 4$. || A1
+~rule Factoring by grouping | the common bracket is $x - 4$
 >> Roots $x = -\tfrac12$ and $x = 4$ || Solve $2x + 1 = 0$ and $x - 4 = 0$. || A1
 >> $x < -\tfrac12$ or $x > 4$ || This parabola opens upward, so it is above the axis outside the roots. || A1
+~rule Sign of a quadratic | $a = 2$, roots $-\tfrac12$ and $4$
 # Method 2: Keep the negative coefficient
->> $x = \dfrac{-7 \pm \sqrt{7^2 - 4(-2)(4)}}{2(-2)}$ || Solve $-2x^2 + 7x + 4 = 0$ with the formula, using $a = -2$, $b = 7$ and $c = 4$. || M1
+>> $x = \dfrac{-7 \pm \sqrt{7^2 - 4(-2)(4)}}{2(-2)}$ || Solve $-2x^2 + 7x + 4 = 0$. || M1
+~rule Quadratic formula | $a = -2$, $b = 7$, $c = 4$
 >> $x = \dfrac{-7 \pm \sqrt{81}}{-4} = \dfrac{-7 \pm 9}{-4}$ || Work out $49 + 32 = 81$. || A1
->> Roots $x = -\tfrac12$ and $x = 4$ || $\tfrac{2}{-4} = -\tfrac12$ and $\tfrac{-16}{-4} = 4$. || A1
+>> Roots $x = -\tfrac12$ and $x = 4$ || Divide $2$ and $-16$ by $-4$. || A1
 >> $x < -\tfrac12$ or $x > 4$ || This parabola opens downward, so it is below the axis outside the roots. || A1
+~rule Sign of a quadratic | $a = -2$, roots $-\tfrac12$ and $4$
+# Then
 !> Do not write $4 < x < -\tfrac12$. No number is both greater than $4$ and less than $-\tfrac12$.
 >> [[plot -3 6 -10 14 | fn -2x^2+7x+4 | under -2x^2+7x+4 ; -3 -0.5 | under -2x^2+7x+4 ; 4 6 | pt -0.5,0 nw −½ | pt 4,0 ne 4]] || The shaded parts are below the x-axis.
+~check In the original, $x = 5$ gives $-11 < 0$, true, and $x = 0$ gives $4 < 0$, false.
 = $x < -\tfrac12$ or $x > 4$
 ?? solveset(-2*x**2+7*x+4<0,x,S.Reals)==Union(Interval.open(-oo,-R(1,2)),Interval.open(4,oo))
 @@frq Advanced | Two conditions
@@ -779,24 +815,37 @@ A rectangle has width $x$ cm and length $x + 4$ cm. Its area is at least $45$ cm
 [[geo auto 180 170 | poly 0,0 6,0 6,9 0,9 | side 6,0 0,0 x cm | side 6,9 6,0 x + 4 cm]]
 
 (a) [3] Solve $x(x + 4) \ge 45$ for the possible widths.
+~plan "At least $45$" gives an inequality in $x$. Solve it like any quadratic, then remember that a width cannot be negative.
 >> $x^2 + 4x - 45 \ge 0$ || Expand the left side and subtract $45$ from both sides. || M1
+~rule Area of a rectangle | the sides are $x + 4$ and $x$
 >> $(x + 9)(x - 5) \ge 0$ || Find two numbers with product $-45$ and sum $4$: they are $9$ and $-5$.
+~rule Factoring a trinomial | $p = 9$, $q = -5$
 >> $x \le -9$ or $x \ge 5$ || The parabola opens upward, so it is on or above the axis outside the roots. || A1
+~rule Sign of a quadratic | $a = 1$, roots $-9$ and $5$
 >> $x \ge 5$ || A width is positive, so reject $x \le -9$. || A1
+~check A width of $5$ cm gives sides $5$ cm and $9$ cm, an area of exactly $45$ cm².
 = $x \ge 5$
 ?? solveset(x*(x+4)>=45,x,Interval.open(0,oo))==Interval(5,oo)
 (b) [2] Solve $x(x + 4) \le 96$ for the possible widths.
->> $x^2 + 4x - 96 \le 0$, so $(x + 12)(x - 8) \le 0$ || Expand, subtract $96$, then factor with $12 \times (-8) = -96$ and $12 + (-8) = 4$. || M1
+~plan This is the other limit on the same area. The inequality turns the other way, so the solutions lie between the roots.
+>> $x^2 + 4x - 96 \le 0$, so $(x + 12)(x - 8) \le 0$ || Expand, subtract $96$, then factor: $12$ and $-8$ have product $-96$ and sum $4$. || M1
+~rule Factoring a trinomial | $p = 12$, $q = -8$
 >> $-12 \le x \le 8$ || The parabola is on or below the axis between the roots.
+~rule Sign of a quadratic | $a = 1$, roots $-12$ and $8$
 >> $0 < x \le 8$ || A width is positive, so keep only the positive values. || A1
 >> [[nl 0 10 1 | x ≥ 5: [5,oo) | x ≤ 8: (0,8] | both: [5,8]]] || The width must satisfy both conditions.
+~check A width of $8$ cm gives sides $8$ cm and $12$ cm, an area of exactly $96$ cm².
 = $0 < x \le 8$
 ?? solveset(x*(x+4)<=96,x,Interval.open(0,oo))==Interval.Lopen(0,8)
 (c) [2] Find all possible **perimeters**.
+~plan Both area limits must hold, so overlap the two ranges of widths first. Then turn widths into perimeters.
 >> $5 \le x \le 8$ || Both conditions must be true, so combine $x \ge 5$ with $0 < x \le 8$.
->> $P = 2x + 2(x + 4) = 4x + 8$ || Add two widths and two lengths. || M1
->> $4(5) + 8 = 28$ and $4(8) + 8 = 40$ || $P$ increases as $x$ increases, so substitute the smallest and greatest widths.
->> $28 \le P \le 40$ || The perimeter is from $28$ cm to $40$ cm. || A1
+~rule Compound inequality | this is an AND, so keep the overlap
+>> Perimeter $= 2x + 2(x + 4) = 4x + 8$ || Add two widths and two lengths. || M1
+~rule Perimeter of a rectangle | the sides are $x + 4$ and $x$
+>> $4(5) + 8 = 28$ and $4(8) + 8 = 40$ || The perimeter grows with $x$, so use the smallest and greatest widths.
+>> From $28$ cm to $40$ cm || State the range. || A1
+~check The rectangles $5$ by $9$ and $8$ by $12$ have perimeters $28$ cm and $40$ cm.
 = From $28$ cm to $40$ cm
 ?? 4*5+8==28 and 4*8+8==40
 
@@ -805,95 +854,133 @@ Use $b^2 - 4ac$ to count real solutions and to find unknown coefficients.
 @@mcq Definition
 What is the discriminant of $2x^2 - 3x + 5 = 0$?
 * $-31$ :: $(-3)^2 - 4(2)(5) = 9 - 40$.
-- $49$ :: The formula subtracts $4ac$. This value adds it.
-- $-49$ :: $(-3)^2$ is $+9$, not $-9$.
-- $\sqrt{-31}$ :: The discriminant is the number under the root, without the root sign.
->> $\Delta = b^2 - 4ac$ || Write the formula for the discriminant.
->> $\Delta = (-3)^2 - 4(2)(5)$ || Substitute $a = 2$, $b = -3$ and $c = 5$.
->> $\Delta = 9 - 40 = -31$ || It is negative, so the equation has no real solutions.
+- $49$ :: The formula subtracts $4ac$. This value adds it. ::: Added $4ac$ instead of taking it away.
+- $-49$ :: $(-3)^2$ is $+9$, not $-9$. ::: Squared $-3$ and kept the minus sign.
+- $\sqrt{-31}$ :: The discriminant is the number under the root, without the root sign. ::: Included the square root sign from the quadratic formula.
+~plan The discriminant is the part of the quadratic formula under the root. Read the three coefficients with their signs.
+>> $\Delta = (-3)^2 - 4(2)(5)$ || Substitute into $b^2 - 4ac$.
+~rule Discriminant test | $a = 2$, $b = -3$, $c = 5$
+>> $\Delta = 9 - 40 = -31$ || Work out the square and the product.
+~check The parabola $y = 2x^2 - 3x + 5$ has its lowest point above the axis, so a negative value is expected.
 ?? discriminant(2*x**2-3*x+5,x)==-31
 @@mcq Key idea
 The parabola $y = ax^2 + bx + c$ touches the $x$-axis at exactly one point. What must be true?
 * $b^2 - 4ac = 0$ :: The two solutions are equal, so the graph touches the axis once.
-- $b^2 - 4ac > 0$ :: Then the graph crosses the axis twice.
-- $b^2 - 4ac = 1$ :: A positive discriminant always means two intercepts.
-- $c = 0$ :: This makes the graph pass through the origin, which does not fix the number of intercepts.
+- $b^2 - 4ac > 0$ :: Then the graph crosses the axis twice. ::: Chose the condition for two crossing points.
+- $b^2 - 4ac = 1$ :: A positive discriminant always means two intercepts. ::: Took "exactly one" to mean a discriminant of $1$.
+- $c = 0$ :: This makes the graph pass through the origin, which does not fix the number of intercepts. ::: Set the constant to zero, which only fixes where the graph meets the $y$-axis.
+~plan Touching once means the two solutions have merged into one. Ask when the quadratic formula gives one value.
 >> [[plot -3 9 -3 8 | fn x^2 | fn (x-3)^2+2 | fn (x-6)^2-2]] || From left to right, the discriminant is zero, negative and positive.
 >> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ || The $x$-intercepts come from the quadratic formula.
+~rule Quadratic formula | the equation is $ax^2 + bx + c = 0$
 >> $b^2 - 4ac = 0$ gives $x = \dfrac{-b \pm 0}{2a} = -\dfrac{b}{2a}$ || With $0$ under the root, both signs give the same value.
+~rule Discriminant | the graph touches the axis, so there is one repeated root
 >> One intercept, at the vertex || The parabola touches the axis there and turns back.
+~check For $y = x^2 - 4x + 4$, which touches at $x = 2$, $16 - 4(1)(4) = 0$.
 @@mcq First step
 For which condition does $x^2 + kx + 16 = 0$ have no real solutions?
 * $k^2 - 64 < 0$ :: The discriminant must be negative.
-- $k^2 - 64 > 0$ :: This gives two real solutions.
-- $k^2 - 16 < 0$ :: $4ac$ is $4(1)(16) = 64$.
-- $k - 64 < 0$ :: The formula uses $b^2$, so $k$ is squared.
->> $b^2 - 4ac < 0$ || No real solutions means a negative discriminant.
->> $k^2 - 4(1)(16) < 0$ || Substitute $a = 1$, $b = k$ and $c = 16$.
+- $k^2 - 64 > 0$ :: This gives two real solutions. ::: Chose the sign that gives two solutions.
+- $k^2 - 16 < 0$ :: $4ac$ is $4(1)(16) = 64$. ::: Left the $4$ out of $4ac$, or the $16$.
+- $k - 64 < 0$ :: The formula uses $b^2$, so $k$ is squared. ::: Forgot to square $b$.
+~plan "No real solutions" is a statement about the sign of the discriminant. Write it with $k$ in place.
+>> $k^2 - 4(1)(16) < 0$ || Substitute into $b^2 - 4ac$ and make it negative.
+~rule Discriminant test | $a = 1$, $b = k$, $c = 16$
 >> $k^2 - 64 < 0$ || Multiply. This is true for $-8 < k < 8$.
+~check Take $k = 0$: $x^2 + 16 = 0$ has no real solutions, and $0 - 64 < 0$ is true.
 @@mcq Conclusion
 The discriminant of a quadratic with integer coefficients is $49$. What does this tell you?
 * It has two rational solutions, so it factors with integers :: $\sqrt{49} = 7$ is an integer, so the formula gives no root sign.
-- It has two irrational solutions :: The square root of $49$ is a whole number.
-- It has $49$ solutions :: The discriminant's sign gives the number of real solutions, which is at most two.
-- It has one solution, $x = 7$ :: Only a discriminant of $0$ gives one solution.
->> $x = \dfrac{-b \pm \sqrt{49}}{2a} = \dfrac{-b \pm 7}{2a}$ || Substitute the discriminant into the quadratic formula.
->> $-b + 7$, $-b - 7$ and $2a$ are integers || $a$ and $b$ are integers, so both solutions are fractions of integers.
+- It has two irrational solutions :: The square root of $49$ is a whole number. ::: Treated a perfect square as if its root were irrational.
+- It has $49$ solutions :: The discriminant's sign gives the number of real solutions, which is at most two. ::: Read the value of the discriminant as a number of solutions.
+- It has one solution, $x = 7$ :: Only a discriminant of $0$ gives one solution. ::: Confused a discriminant of $49$ with one of $0$.
+~plan Look at what the root of the discriminant does inside the quadratic formula. Here $49$ is a perfect square.
+>> $x = \dfrac{-b \pm \sqrt{49}}{2a} = \dfrac{-b \pm 7}{2a}$ || Put the discriminant into the quadratic formula.
+~rule Quadratic formula | $b^2 - 4ac = 49$
+>> $-b + 7$, $-b - 7$ and $2a$ are integers || The coefficients are integers, so both solutions are fractions of integers.
 >> Two different rational solutions || Rational solutions give factors with integer coefficients.
+~rule Discriminant test | $49 > 0$, so there are two
+~check An example: $x^2 - 7x = 0$ has discriminant $49$, factors as $x(x - 7)$ and has two solutions.
 @@frq Basic | Count the solutions
 Without solving, state how many real solutions each equation has.
 (a) [2] $4x^2 - 12x + 9 = 0$
->> $\Delta = b^2 - 4ac = (-12)^2 - 4(4)(9) = 144 - 144 = 0$ || Substitute $a = 4$, $b = -12$ and $c = 9$. || M1
+~plan "Without solving" means that only the number of solutions is wanted. The sign of the discriminant gives it.
+>> $\Delta = (-12)^2 - 4(4)(9) = 144 - 144 = 0$ || Substitute into $b^2 - 4ac$. || M1
+~rule Discriminant test | $a = 4$, $b = -12$, $c = 9$
 >> One real solution || A discriminant of $0$ means one repeated solution. || A1
 >> [[plot -1 4 -2 8 | fn 4x^2-12x+9 | pt 1.5,0 s 3/2]]
+~check The expression is a square, $(2x - 3)^2$, which is $0$ only at $x = 1.5$.
 = One
 ?? discriminant(4*x**2-12*x+9,x)==0
 (b) [2] $x^2 + 3x = 6$
->> $x^2 + 3x - 6 = 0$ || Subtract $6$ from both sides to get standard form, so $a = 1$, $b = 3$ and $c = -6$.
->> $\Delta = b^2 - 4ac = 3^2 - 4(1)(-6) = 9 + 24 = 33$ || Substitute into the discriminant. || M1
+~plan The equation is not yet equal to $0$. Rearrange it before reading any coefficient.
+>> $x^2 + 3x - 6 = 0$ || Subtract $6$ from both sides to get standard form.
+>> $\Delta = 3^2 - 4(1)(-6) = 9 + 24 = 33$ || Substitute into the discriminant. || M1
+~rule Discriminant test | $a = 1$, $b = 3$, $c = -6$
 >> Two real solutions || The discriminant is positive. || A1
 !> Using $c = 6$ gives $-15$ and the wrong conclusion. Always write the equation as $\ldots = 0$ first.
 >> [[plot -6 3 -9 8 | fn x^2+3x-6 | pt -4.372,0 sw | pt 1.372,0 se]]
+~check The expression is $-6$ at $x = 0$ and $4$ at $x = 2$, so it has a root between them, and another on the negative side.
 = Two
 ?? discriminant(x**2+3*x-6,x)==33
 @@frq On-level | Find the parameter
 The equation $kx^2 - 6x + (k + 8) = 0$ has exactly one real solution, and $k \ne 0$.
 (a) [4] Find the possible values of $k$.
->> $\Delta = b^2 - 4ac = 0$ || Exactly one real solution means a discriminant of $0$.
->> $(-6)^2 - 4(k)(k + 8) = 0$ || Substitute $a = k$, $b = -6$ and $c = k + 8$. || M1
+~plan "Exactly one real solution" means that the discriminant is $0$. That gives a new equation in $k$.
+>> $\Delta = 0$ || One solution means a discriminant of $0$.
+~rule Discriminant | $a = k$, $b = -6$, $c = k + 8$
+>> $(-6)^2 - 4(k)(k + 8) = 0$ || Put the three coefficients into the discriminant. || M1
 >> $36 - 4k^2 - 32k = 0$ || Expand $-4k(k + 8)$. || A1
+~rule Distributive property | $-4k$ multiplies both $k$ and $8$
 >> $k^2 + 8k - 9 = 0$ || Divide every term by $-4$ and put the terms in order.
->> $(k + 9)(k - 1) = 0$ || Find two numbers with product $-9$ and sum $8$: they are $9$ and $-1$. || M1
+>> $(k + 9)(k - 1) = 0$ || The numbers $9$ and $-1$ have product $-9$ and sum $8$. || M1
+~rule Factoring a trinomial | $p = 9$, $q = -1$
 >> $k = -9$ or $k = 1$ || Set each factor equal to $0$. || A1
+~rule Zero product property | the factors are $k + 9$ and $k - 1$
+~check With $k = -9$ the equation is $-9x^2 - 6x - 1 = 0$, which is $-(3x + 1)^2 = 0$.
 = $k = -9$ or $k = 1$
 ?? set(solve(36-4*k*(k+8),k))=={-9,1}
 (b) [2] Solve the equation for the positive value of $k$.
->> $(1)x^2 - 6x + (1 + 8) = 0$, so $x^2 - 6x + 9 = 0$ || Substitute the positive value, $k = 1$. || M1
->> $(x - 3)^2 = 0$ || This is a perfect square, as expected for one solution.
+~plan "The positive value" picks one of the two answers from part (a). Put it back into the equation.
+>> $(1)x^2 - 6x + (1 + 8) = 0$, so $x^2 - 6x + 9 = 0$ || Substitute $k = 1$. || M1
+>> $(x - 3)^2 = 0$ || Write it as a square, as expected for one solution.
+~rule Square of a binomial | $a = x$, $b = 3$, with the minus sign
 >> $x = 3$ || Take the square root of both sides, then add $3$. || A1
 >> [[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]] || For k = 1 the graph touches the x-axis once.
+~check Substituting, $9 - 18 + 9 = 0$.
 = $x = 3$
 ?? solve(x**2-6*x+9,x)==[3]
 @@frq Advanced | A line and a parabola
 The line $y = mx - 5$ and the parabola $y = x^2 - 2x + 4$ are drawn on the same axes.
 (a) [2] Show that they meet where $x^2 - (m + 2)x + 9 = 0$.
+~plan At a meeting point the line and the parabola have the same height, so set the two expressions equal.
 >> $x^2 - 2x + 4 = mx - 5$ || At a meeting point the $y$-values are equal. || M1
+~rule Intersections | $f(x) = x^2 - 2x + 4$, $g(x) = mx - 5$
 >> $x^2 - 2x - mx + 4 + 5 = 0$ || Subtract $mx$ from both sides and add $5$ to both sides. || A1
 >> $x^2 - (m + 2)x + 9 = 0$ || Take $-x$ out of the two middle terms: $-2x - mx = -(m + 2)x$. || AG
+~check Put $m = 4$ and $x = 3$ into both graphs: $9 - 6 + 4 = 7$ and $12 - 5 = 7$.
 = $x^2 - (m + 2)x + 9 = 0$, as required
 ?? expand(x**2-2*x+4-(m*x-5)-(x**2-(m+2)*x+9))==0
 (b) [3] Find the values of $m$ for which the line touches the parabola once.
->> $\Delta = \big(-(m + 2)\big)^2 - 4(1)(9) = 0$ || The line touches the parabola when the equation in part (a) has one solution, so set $b^2 - 4ac = 0$. || M1
+~plan Touching once means that the equation in part (a) has exactly one solution. Use its discriminant.
+>> $\Delta = \big(-(m + 2)\big)^2 - 4(1)(9) = 0$ || Set the discriminant of that equation to $0$. || M1
+~rule Discriminant | $a = 1$, $b = -(m + 2)$, $c = 9$
 >> $(m + 2)^2 = 36$ || Add $36$ to both sides. || A1
 >> $m + 2 = \pm 6$ || Take both square roots.
+~rule Square roots of a number | $x$ is $m + 2$ here, and $a = 36$
 >> $m = 4$ or $m = -8$ || Subtract $2$: $6 - 2 = 4$ and $-6 - 2 = -8$. || A1
+~check With $m = 4$ the equation is $(x - 3)^2 = 0$, and with $m = -8$ it is $(x + 3)^2 = 0$.
 = $m = 4$ or $m = -8$
 ?? set(solve((m+2)**2-36,m))=={4,-8}
 (c) [2] For which values of $m$ do they not meet?
->> $(m + 2)^2 - 36 < 0$ || They do not meet when the equation has no real solutions, so $\Delta < 0$. || M1
+~plan Not meeting means no real solutions, so the same discriminant must now be negative.
+>> $(m + 2)^2 - 36 < 0$ || No real solutions means a negative discriminant. || M1
+~rule Discriminant test | $a = 1$, $b = -(m + 2)$, $c = 9$
 >> $-6 < m + 2 < 6$ || A square is less than $36$ when the number is between $-6$ and $6$.
+~rule Absolute value inside a bound | $A = m + 2$, $k = 6$
 >> $-8 < m < 4$ || Subtract $2$ from all three parts. || A1
 >> [[plot -6 7 -8 26 | fn x^2-2x+4 | dash 4,-5 | dash -8,-5 | pt 3,7 e m = 4 | pt -3,19 e m = −8 | pt 0,-5 e (0, −5)]] || Lines through (0, −5) between these two do not meet the parabola.
+~check Try $m = 0$: the line $y = -5$ stays below the parabola, whose lowest height is $3$.
 = $-8 < m < 4$
 ?? solveset((m+2)**2<36,m,S.Reals)==Interval.open(-8,4)
 
@@ -902,110 +989,160 @@ Describe and apply translations, reflections, stretches and shrinks to a parabol
 @@mcq Key idea
 How is the graph of $y = (x + 5)^2 - 2$ obtained from $y = x^2$?
 * Shift left $5$ and down $2$ :: The square is $0$ at $x = -5$, so the vertex moves to $(-5, -2)$.
-- Shift right $5$ and down $2$ :: A plus sign inside the bracket moves the graph left.
-- Shift left $5$ and up $2$ :: Subtracting $2$ outside lowers every point.
-- Shift right $5$ and up $2$ :: Both directions are reversed.
+- Shift right $5$ and down $2$ :: A plus sign inside the bracket moves the graph left. ::: Read a plus inside the bracket as a move to the right.
+- Shift left $5$ and up $2$ :: Subtracting $2$ outside lowers every point. ::: Read the $-2$ outside as a move upward.
+- Shift right $5$ and up $2$ :: Both directions are reversed. ::: Reversed both directions.
+~plan Compare the equation with $y = x^2$. One change is inside the bracket and one is outside.
 >> [[plot -10 5 -4 9 | fd x^2 | fn (x+5)^2-2 | arr 0,0 -4.8,-1.9 | pt -5,-2 s (−5, −2)]] || The dashed graph is y = x².
->> $y = (x - h)^2 + k$ moves $y = x^2$ right $h$ and up $k$ || Compare with the general form.
->> $y = \big(x - (-5)\big)^2 + (-2)$ || Here $h = -5$ and $k = -2$.
->> Left $5$ and down $2$ || A negative $h$ means left, and a negative $k$ means down. The vertex moves from $(0, 0)$ to $(-5, -2)$.
+>> $y = \big(x - (-5)\big)^2 + (-2)$ || Write the equation as a shift of $f(x) = x^2$.
+~rule Shifting a graph | $h = -5$, $k = -2$
+>> Left $5$ and down $2$ || A negative $h$ means left, and a negative $k$ means down.
+~check The vertex should be where the square is $0$: at $x = -5$ the value is $-2$.
 @@mcq Common mistake
 The graph of $y = f(x)$ is changed to $y = f(2x)$. What happens to it?
 * It shrinks horizontally by a factor of $\tfrac12$ :: Each output now happens at half the original $x$-value.
-- It stretches horizontally by a factor of $2$ :: Multiplying inside the function has the opposite effect.
-- It stretches vertically by a factor of $2$ :: That is $y = 2f(x)$.
-- It shifts left $2$ :: That is $y = f(x + 2)$.
+- It stretches horizontally by a factor of $2$ :: Multiplying inside the function has the opposite effect. ::: Expected a bigger number inside to make the graph wider.
+- It stretches vertically by a factor of $2$ :: That is $y = 2f(x)$. ::: Confused a change to the input with a change to the output.
+- It shifts left $2$ :: That is $y = f(x + 2)$. ::: Read a multiplication as an addition.
+~plan The change is inside the function, so it acts on the inputs. Ask which $x$ now gives an old output.
 >> [[plot -6 6 -5 5 | fd x^2-4 | fn (2x)^2-4]] || An example with f(x) = x² − 4. The solid graph y = f(2x) is half as wide.
->> $y = f(qx)$ is a horizontal stretch by a factor of $\tfrac1q$ || Changes inside the function act on $x$, in the opposite way to what you may expect.
->> $q = 2$ gives a factor of $\tfrac12$ || The input $2x$ reaches each value twice as fast.
->> $(a, b)$ moves to $\left(\tfrac{a}{2}, b\right)$ || When $x = \tfrac{a}{2}$, the input is $2 \cdot \tfrac{a}{2} = a$, so the output is still $b$.
+>> $2x$ reaches each value twice as fast || Each output now happens at half the old input.
+~rule Transformations | inside $f$ the number is $2$, and nothing changes outside
+>> $(a, b)$ moves to $\left(\tfrac{a}{2}, b\right)$ || When $x = \tfrac{a}{2}$, the input of $f$ is $2 \cdot \tfrac{a}{2} = a$, so the output is still $b$.
+>> A horizontal shrink by a factor of $\tfrac12$ || The heights stay, and every $x$-value is halved.
+~check With $f(x) = x - 4$, the zero is at $x = 4$, and $f(2x) = 2x - 4$ has its zero at $x = 2$.
 @@mcq Definition
 Which equation reflects the graph of $y = f(x)$ in the $y$-axis?
 * $y = f(-x)$ :: The point $(a, b)$ moves to $(-a, b)$.
-- $y = -f(x)$ :: This changes the sign of the outputs, so it reflects in the $x$-axis.
-- $y = f(x) - 1$ :: This shifts the graph down $1$.
-- $y = -f(-x)$ :: This reflects in both axes.
+- $y = -f(x)$ :: This changes the sign of the outputs, so it reflects in the $x$-axis. ::: Changed the sign of the outputs.
+- $y = f(x) - 1$ :: This shifts the graph down $1$. ::: Moved the graph down instead of reflecting it.
+- $y = -f(-x)$ :: This reflects in both axes. ::: Reflected twice, in both axes.
+~plan A reflection in the $y$-axis swaps left and right. Decide which letter's sign has to change.
 >> [[plot -6 6 -2 4 | fd sqrt(x) ; 0 6 | fn sqrt(-x) ; -6 0]] || An example. The dashed graph is y = √x and the solid graph is y = √(−x).
 >> $(a, b)$ moves to $(-a, b)$ || A reflection in the $y$-axis changes the sign of $x$ and keeps $y$.
->> $y = f(-x)$ || To get output $b$ at $x = -a$, the input must be $-(-a) = a$. So replace $x$ with $-x$.
+~rule Reflecting a point | the mirror is the $y$-axis
+>> $y = f(-x)$ || To get the output $b$ at $x = -a$, the input of $f$ must be $a$.
+~rule Transformations | the number inside $f$ is $-1$
 !> $y = -f(x)$ changes the sign of $y$ instead. That is a reflection in the $x$-axis.
+~check With $f(x) = x + 1$, the point $(1, 2)$ moves to $(-1, 2)$, and $f(-(-1)) = 2$.
 @@mcq Conclusion
 The graph of $y = x^2$ is stretched vertically by a factor of $3$ and **then** shifted up $4$. What is the new equation?
 * $y = 3x^2 + 4$ :: Multiply the outputs by $3$, then add $4$.
-- $y = 3(x^2 + 4)$ :: This shifts first, so the $4$ is stretched to $12$.
-- $y = (3x)^2 + 4$ :: This is a horizontal shrink. It equals $9x^2 + 4$.
-- $y = 3(x + 4)^2$ :: Adding $4$ inside the bracket shifts the graph left.
+- $y = 3(x^2 + 4)$ :: This shifts first, so the $4$ is stretched to $12$. ::: Shifted first, so the $4$ was stretched too.
+- $y = (3x)^2 + 4$ :: This is a horizontal shrink. It equals $9x^2 + 4$. ::: Put the $3$ inside the square.
+- $y = 3(x + 4)^2$ :: Adding $4$ inside the bracket shifts the graph left. ::: Put the $4$ inside the bracket, which moves the graph sideways.
+~plan The word "then" fixes the order. Apply one change at a time to the equation.
 >> [[plot -4 4 -1 11 | fd x^2 | fn 3x^2+4 | pt 0,4 se (0, 4)]] || The dashed graph is y = x².
 >> $y = 3x^2$ || Stretch first: multiply every output by $3$.
+~rule Stretching a graph | $a = 3$
 >> $y = 3x^2 + 4$ || Then shift up: add $4$ to every output.
+~rule Shifting a graph | $k = 4$
 !> In the other order you would get $3(x^2 + 4) = 3x^2 + 12$, so the order matters.
+~check Follow the point $(1, 1)$: stretched to $(1, 3)$, then moved to $(1, 7)$, and $3 + 4 = 7$.
 @@frq Basic | Move the vertex
 The graph of $f(x) = x^2$ is reflected in the $x$-axis, then shifted right $3$ and up $5$ to give $g$.
 (a) [2] Write the equation of $g$.
+~plan Apply the three changes to $y = x^2$ one at a time, in the order given.
 >> $y = -x^2$ || Reflect in the $x$-axis: multiply the output by $-1$. || M1
+~rule Reflection in the x-axis | $f(x) = x^2$
 >> $y = -(x - 3)^2$ || Shift right $3$: replace $x$ with $x - 3$.
+~rule Shifting a graph | $h = 3$
 >> $g(x) = -(x - 3)^2 + 5$ || Shift up $5$: add $5$ to the output. || A1
 !> The expanded form $g(x) = -x^2 + 6x - 4$ is also correct.
+~check The point $(1, 1)$ goes to $(1, -1)$, then to $(4, 4)$, and $g(4) = -1 + 5 = 4$.
 = $g(x) = -(x - 3)^2 + 5$
 ?? (-(x-3)**2+5).subs(x,3)==5
 (b) [2] State the vertex of $g$ and whether it is a maximum or a minimum.
->> Vertex $(3, 5)$ || In $a(x - h)^2 + k$ the vertex is $(h, k)$. You can also move $(0, 0)$ right $3$ and up $5$. || A1
->> Maximum || $a = -1$ is negative, so the parabola opens downward and the vertex is the highest point. || A1
+~plan The form from part (a) shows the vertex, and its sign shows which way the parabola opens.
+>> Vertex $(3, 5)$ || You can also move $(0, 0)$ right $3$ and up $5$. || A1
+~rule Vertex form | $a = -1$, $h = 3$, $k = 5$
+>> Maximum || The parabola opens downward, so the vertex is the highest point. || A1
+~rule Which way a parabola opens | $a = -1$
 >> [[plot -4 8 -5 8 | grid | fd x^2 | fn -(x-3)^2+5 | pt 3,5 n (3, 5)]] || The dashed graph is f and the solid graph is g.
+~check A step to each side is lower: $g(2) = 4$ and $g(4) = 4$.
 = $(3, 5)$, a maximum
 ?? maximum(-(x-3)**2+5,x)==5
 @@frq On-level | Follow a point
 The point $(6, -4)$ is on the graph of $y = f(x)$. Find the matching point on each graph.
 (a) [1] $y = f(x - 2) + 1$
->> $x$: $6 + 2 = 8$, $\; y$: $-4 + 1 = -3$ || $f(x - 2)$ shifts right $2$, and $+1$ shifts up $1$.
+~plan Work out which input makes $f$ receive $6$, the only input you know. Then change the output.
+>> $x = 6 + 2 = 8$, and $y = -4 + 1 = -3$ || $f(x - 2)$ shifts right $2$, and $+1$ shifts up $1$.
+~rule Shifting a graph | $h = 2$, $k = 1$
 >> $(8, -3)$ || Write the new point. || A1
+~check At $x = 8$ the new function is $f(6) + 1 = -4 + 1 = -3$.
 = $(8, -3)$
 ?? 6+2==8 and -4+1==-3
 (b) [2] $y = -3f(x)$
->> $x = 6$ is unchanged || The multiplication is outside the function, so it acts only on $y$. || M1
+~plan The $-3$ is outside $f$, so it changes only the height of the point.
+>> $x = 6$ is unchanged || The multiplication acts on the output alone. || M1
 >> $y = -3f(6) = -3(-4) = 12$, so the point is $(6, 12)$ || Multiply the $y$-coordinate by $-3$. || A1
+~rule Transformations | the number outside $f$ is $-3$
+~check The height was below the axis and the factor is negative, so it should now be above, three times as far.
 = $(6, 12)$
 ?? -3*-4==12
 (c) [3] $y = 2f(3x) - 5$
->> $3x = 6$ || The point tells you only that $f(6) = -4$, so the input of $f$ must be $6$. || M1
+~plan The point tells you only $f(6) = -4$. So first choose $x$ to make the input of $f$ equal to $6$.
+>> $3x = 6$ || Make the input of $f$ equal to $6$. || M1
+~rule Transformations | inside $f$ the number is $3$
 >> $x = 2$ || Divide both sides by $3$. || A1
 >> $y = 2f(3 \times 2) - 5 = 2f(6) - 5$ || Substitute $x = 2$ into the new function.
 >> $y = 2(-4) - 5 = -8 - 5 = -13$, so the point is $(2, -13)$ || Use $f(6) = -4$. Multiply before you subtract. || A1
+~rule Order of operations | $2 \times (-4)$ comes before taking away $5$
 !> The $x$-coordinate is divided by $3$, not multiplied by $3$.
 >> [[plot -1 10 -15 14 | pt 6,-4 s (6, −4) | pt 8,-3 ne a | pt 6,12 ne b | pt 2,-13 e c | arr 6,-4 7.8,-3.1 | arr 6,-4 6,11.3 | arr 6,-4 2.2,-12.6]] || The point (6, −4) and its image in each part.
+~check Undo the changes: $(-13 + 5) \div 2 = -4$, and $3 \times 2 = 6$, the original point.
 = $(2, -13)$
 ?? 2*-4-5==-13
 @@frq Advanced | Work backward
 The function $f(x) = 2x^2 - 12x + 11$ is given.
 (a) [3] Write $f(x)$ in vertex form.
+~plan Vertex form has $x$ inside one square. The $2$ in front must come out of the $x$-terms first.
 # Method 1: Complete the square
 >> $f(x) = 2(x^2 - 6x) + 11$ || Take $2$ out of the first two terms. || M1
+~rule Distributive property | read from right to left, with $2$ outside
 >> $f(x) = 2(x^2 - 6x + 9 - 9) + 11$ || Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$ inside the bracket.
+~rule Completing the square | $b = -6$
 >> $f(x) = 2(x - 3)^2 - 18 + 11$ || Move $-9$ out of the bracket. It is multiplied by $2$. || A1
 >> $f(x) = 2(x - 3)^2 - 7$ || Combine $-18 + 11$. || A1
 # Method 2: Find the vertex first
->> $h = -\dfrac{b}{2a} = -\dfrac{-12}{2(2)} = 3$ || Substitute $a = 2$ and $b = -12$ into the axis of symmetry formula. || M1
+>> $h = -\dfrac{-12}{2(2)} = 3$ || Find the axis of symmetry. || M1
+~rule Axis of symmetry | $a = 2$, $b = -12$, and $h$ is its $x$-value
 >> $k = f(3) = 2(3)^2 - 12(3) + 11 = 18 - 36 + 11 = -7$ || Substitute $x = 3$ to find $k$. || A1
->> $f(x) = 2(x - 3)^2 - 7$ || Write $a(x - h)^2 + k$ with $a = 2$. || A1
+>> $f(x) = 2(x - 3)^2 - 7$ || Put the values into the form. || A1
+~rule Vertex form | $a = 2$, $h = 3$, $k = -7$
+# Then
+~check At $x = 0$ the new form gives $2(9) - 7 = 11$, the constant term of the original.
 = $f(x) = 2(x - 3)^2 - 7$
 ?? expand(2*(x-3)**2-7)==2*x**2-12*x+11
 (b) [3] Describe, in order, transformations that change $y = x^2$ into $y = f(x)$.
->> Vertical stretch by a factor of $2$: $\; y = 2x^2$ || Compare $f(x) = 2(x - 3)^2 - 7$ with $a(x - h)^2 + k$. The $2$ multiplies the output. || A1
->> Shift right $3$: $\; y = 2(x - 3)^2$ || $x$ is replaced by $x - 3$. || A1
->> Shift down $7$: $\; y = 2(x - 3)^2 - 7$ || $7$ is subtracted from the output. || A1
+~plan Each number in the vertex form is one change to $y = x^2$. Deal with the multiplication before the shift down.
+>> Vertical stretch by a factor of $2$: $\; y = 2x^2$ || The $2$ multiplies the output. || A1
+~rule Stretching a graph | $a = 2$
+>> Shift right $3$: $\; y = 2(x - 3)^2$ || Replace $x$ with $x - 3$. || A1
+~rule Shifting a graph | $h = 3$
+>> Shift down $7$: $\; y = 2(x - 3)^2 - 7$ || Subtract $7$ from the output. || A1
+~rule Shifting a graph | $k = -7$
 !> The shift down must come after the stretch. Otherwise the $7$ would be doubled too.
 >> [[plot -3 7 -9 11 | fd x^2 | fn 2(x-3)^2-7 | pt 0,0 sw | pt 3,-7 s (3, −7)]] || The dashed graph is y = x².
+~check The point $(1, 1)$ goes to $(1, 2)$, then $(4, 2)$, then $(4, -5)$, and $f(4) = -5$.
 = Vertical stretch by $2$, then right $3$ and down $7$
 ?? True
 (c) [2] The graph of $f$ is shrunk horizontally by a factor of $\tfrac12$ to give $h$. Find the vertex of $h$.
+~plan A horizontal shrink changes only $x$-values. Either move the vertex, or rewrite the equation.
 # Method 1: Move the vertex
 >> The vertex of $f$ is $(3, -7)$ || Use the vertex form from part (a).
->> $\left(\tfrac12 \times 3, \; -7\right)$ || A horizontal shrink by a factor of $\tfrac12$ multiplies each $x$-coordinate by $\tfrac12$ and keeps $y$. || M1
+~rule Vertex form | $a = 2$, $h = 3$, $k = -7$
+>> $\left(\tfrac12 \times 3, \; -7\right)$ || Multiply the $x$-coordinate by $\tfrac12$ and keep $y$. || M1
+~rule Transformations | inside the function the number is $2$
 >> $\left(\tfrac32, -7\right)$ || Write the coordinates. || A1
-# Method 2: Find the equation of $h$
->> $h(x) = f(2x) = 2(2x - 3)^2 - 7$ || Replace $x$ with $2x$. || M1
+# Method 2: Find the new equation
+>> $f(2x) = 2(2x - 3)^2 - 7$ || Replace $x$ with $2x$. || M1
+~rule Transformations | inside the function the number is $2$
 >> $2x - 3 = 0$ gives $x = \tfrac32$, so the vertex is $\left(\tfrac32, -7\right)$ || The square is $0$ at the vertex. || A1
+~rule A square is never negative | $u = 2x - 3$
+# Then
 >> [[plot -2 7 -9 11 | fd 2(x-3)^2-7 | fn 2(2x-3)^2-7 | pt 1.5,-7 s (3/2, −7)]] || The dashed graph is f and the solid graph is h.
+~check At $x = \tfrac32$ the value is $f(3) = -7$, the old lowest value.
 = $\left(\tfrac32, -7\right)$
 ?? minimum(2*(2*x-3)**2-7,x)==-7 and (2*(2*x-3)**2-7).subs(x,R(3,2))==-7
 
@@ -1017,91 +1154,133 @@ The functions $f$ and $g$ are defined for $0 \le x \le 4$, and the graph of $f$ 
 [[plot -1 5 -2 9 | fn -0.5x^2+2x+5 ; 0 4 | fn 0.4x^2-1.4x+2 ; 0 4 | dots 0,5 4,5 0,2 4,2.8 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]
 
 * $f(x) - g(x)$ :: Subtract the lower height from the upper height.
-- $g(x) - f(x)$ :: This is negative on the interval, and a distance is not negative.
-- $f(x) + g(x)$ :: Adding heights does not measure the gap between them.
-- $f(4) - f(0)$ :: This compares two points on the same graph.
->> Upper height $= f(x)$ and lower height $= g(x)$ || On $0 \le x \le 4$ the graph of $f$ is above the graph of $g$.
->> $d(x) = f(x) - g(x)$ || Subtract the lower height from the upper height at the same $x$. The result is positive.
+- $g(x) - f(x)$ :: This is negative on the interval, and a distance is not negative. ::: Subtracted in the wrong order, which gives a negative value.
+- $f(x) + g(x)$ :: Adding heights does not measure the gap between them. ::: Added the two heights instead of finding the gap.
+- $f(4) - f(0)$ :: This compares two points on the same graph. ::: Compared two points of one graph, not the two graphs.
+~plan A distance between two graphs is measured straight up and down. Decide which height is the larger one.
+>> $d(x) = f(x) - g(x)$ || Subtract the lower height from the upper height at the same $x$.
+~rule Vertical distance | the upper graph is $f$ and the lower one is $g$
+~check In the picture at $x = 0$ the heights are $5$ and $2$, and $5 - 2 = 3$ is positive.
 @@mcq Key idea
 Two parabolas meet at $x = 1$ and $x = 7$, and the distance between them is a quadratic function of $x$. Where is the vertical distance greatest on $1 \le x \le 7$?
 * $x = 4$ :: The distance is $0$ at both ends, so its vertex is halfway between them.
-- $x = 7$ :: The graphs meet there, so the distance is $0$.
-- At the vertex of the upper parabola :: The lower graph is changing too, so the gap can be greatest somewhere else.
-- $x = 3$ :: That is half of the width $6$. Start from $x = 1$ and add $3$.
+- $x = 7$ :: The graphs meet there, so the distance is $0$. ::: Chose an end, where the two graphs meet.
+- At the vertex of the upper parabola :: The lower graph is changing too, so the gap can be greatest somewhere else. ::: Looked at one graph only instead of the gap.
+- $x = 3$ :: That is half of the width $6$. Start from $x = 1$ and add $3$. ::: Took half of the width without adding it to where the interval starts.
+~plan The graphs meet at both ends, so the distance is $0$ there. A quadratic is symmetric about the point halfway between its zeros.
 >> [[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 ; 1 7 | fn 0.5(x-4)^2+2.9 ; 1 7 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]] || An example. The greatest distance is halfway between the two meeting points.
->> $d(1) = 0$ and $d(7) = 0$ || The graphs meet at these points, so the distance is $0$ there. They are the roots of $d$.
->> $x = \dfrac{1 + 7}{2} = 4$ || The vertex of a quadratic is halfway between its roots.
+>> $d(1) = 0$ and $d(7) = 0$ || The graphs meet at these points. They are the roots of $d$.
+~rule Vertical distance | it is $0$ where the graphs meet
+>> $x = \dfrac{1 + 7}{2} = 4$ || The greatest value is at the vertex, halfway between the roots.
+~rule Symmetry of a parabola | $p = 1$, $q = 7$
+~check With $d(x) = (x - 1)(7 - x)$, the values at $3$, $4$ and $5$ are $8$, $9$ and $8$.
 @@mcq Common mistake
 $f(x) = 10 - x^2$ and $g(x) = x^2 - 4x$. Which is the distance $d(x) = f(x) - g(x)$?
 * $-2x^2 + 4x + 10$ :: Subtracting $-4x$ gives $+4x$.
-- $-2x^2 - 4x + 10$ :: Change the sign of every term of $g$.
-- $-4x + 10$ :: $-x^2 - x^2 = -2x^2$, so the squares do not cancel.
-- $2x^2 - 4x - 10$ :: This is $g(x) - f(x)$.
+- $-2x^2 - 4x + 10$ :: Change the sign of every term of $g$. ::: Kept the minus sign on $4x$ after subtracting.
+- $-4x + 10$ :: $-x^2 - x^2 = -2x^2$, so the squares do not cancel. ::: Lost the sign change on the $x^2$ term, so the squares cancelled.
+- $2x^2 - 4x - 10$ :: This is $g(x) - f(x)$. ::: Subtracted in the other order.
+~plan Subtract the whole of $g$. Brackets make sure that the minus sign reaches both of its terms.
 >> $d(x) = (10 - x^2) - (x^2 - 4x)$ || Write each function in brackets.
->> $d(x) = 10 - x^2 - x^2 + 4x$ || Subtracting changes the sign of both terms of $g$.
+>> $d(x) = 10 - x^2 - x^2 + 4x$ || The minus sign changes both signs inside the second bracket.
+~rule Distributive property | the bracket is multiplied by $-1$
 >> $d(x) = -2x^2 + 4x + 10$ || Combine like terms.
+~rule Like terms | $p = -1$ and $q = -1$, with $x^2$
+~check At $x = 1$: $f(1) - g(1) = 9 - (-3) = 12$, and $-2 + 4 + 10 = 12$.
 ?? expand(10-x**2-(x**2-4*x))==-2*x**2+4*x+10
 @@mcq Conclusion
 The vertical distance between two graphs is $d(x) = -x^2 + 10x - 16$ for $2 \le x \le 4$. Where is it greatest?
 * At $x = 4$ :: The vertex is at $x = 5$, which is outside the domain. The distance is still increasing up to $x = 4$.
-- At $x = 5$ :: This is the vertex, but it is not in the domain $2 \le x \le 4$.
-- At $x = 3$ :: This is the middle of the domain, not the vertex.
-- At $x = 2$ :: $d(2) = 0$.
+- At $x = 5$ :: This is the vertex, but it is not in the domain $2 \le x \le 4$. ::: Used the vertex although it is outside the domain.
+- At $x = 3$ :: This is the middle of the domain, not the vertex. ::: Took the middle of the domain as the answer.
+- At $x = 2$ :: $d(2) = 0$. ::: Chose the end where the distance is $0$.
+~plan Find the vertex, then check whether it is inside the domain. If it is not, look at the two ends.
 >> [[plot 0 9 0 11 | fd -x^2+10x-16 ; 2 8 | fn -x^2+10x-16 ; 2 4 | pt 4,8 nw (4, 8) | pt 5,9 n (5, 9) | xl x | yl d(x)]] || The solid part is the allowed domain. The vertex at x = 5 is outside it.
->> $x = -\dfrac{b}{2a} = -\dfrac{10}{2(-1)} = 5$ || Find the vertex. It is outside the domain $2 \le x \le 4$.
->> $d(2) = -4 + 20 - 16 = 0$ and $d(4) = -16 + 40 - 16 = 8$ || The greatest value must then be at an endpoint, so find both.
+>> $x = -\dfrac{10}{2(-1)} = 5$ || Find the vertex. It is outside $2 \le x \le 4$.
+~rule Axis of symmetry | $a = -1$, $b = 10$
+>> $d(2) = -4 + 20 - 16 = 0$ and $d(4) = -16 + 40 - 16 = 8$ || The greatest value must then be at an end, so find both.
 >> $x = 4$ || The distance increases all the way to $x = 4$.
+~rule Increasing and decreasing | it rises up to the vertex at $x = 5$
+~check A point between gives less: $d(3) = 5$, below $8$.
 ?? [(-x**2+10*x-16).subs(x,i) for i in (2,3,4)]==[0,5,8]
 @@frq Basic | A line above a parabola
 Let $f(x) = x + 6$ and $g(x) = x^2$.
 (a) [2] Find the $x$-values where the graphs meet.
+~plan The graphs meet where both functions give the same height, so set them equal.
 # Method 1: Factor
->> $x^2 = x + 6$, so $x^2 - x - 6 = 0$ || At a meeting point $g(x) = f(x)$. Move every term to one side. || M1
->> $(x - 3)(x + 2) = 0$ || Find two numbers with product $-6$ and sum $-1$: they are $-3$ and $2$.
+>> $x^2 = x + 6$, so $x^2 - x - 6 = 0$ || Move every term to one side. || M1
+~rule Intersections | $f(x) = x + 6$, $g(x) = x^2$
+>> $(x - 3)(x + 2) = 0$ || The numbers $-3$ and $2$ have product $-6$ and sum $-1$.
+~rule Factoring a trinomial | $p = -3$, $q = 2$
 >> $x = -2$ and $x = 3$ || Set each factor equal to $0$. || A1
+~rule Zero product property | the factors are $x - 3$ and $x + 2$
 # Method 2: Graphing calculator
 >> $y_1 = x + 6$ and $y_2 = x^2$ || Graph both functions. || M1
+~rule Intersections | $f(x) = x + 6$, $g(x) = x^2$
 >> $x = -2$ and $x = 3$ || Use G-Solv, then INTSECT, for each point. || A1
+# Then
+~check Both graphs give $4$ at $x = -2$ and $9$ at $x = 3$.
 = $x = -2$ and $x = 3$
 ?? set(solve(x**2-x-6,x))=={-2,3}
 (b) [3] Find the greatest vertical distance between the graphs for $-2 \le x \le 3$.
->> $d(x) = f(x) - g(x) = x + 6 - x^2$ || The line is above the parabola here: at $x = 0$ the heights are $6$ and $0$. Subtract lower from upper. || M1
+~plan Write the gap as one function, upper minus lower. Its greatest value is at the vertex of a parabola that opens downward.
+>> $d(x) = x + 6 - x^2$ || The line is above here: at $x = 0$ the heights are $6$ and $0$. || M1
+~rule Vertical distance | upper $x + 6$, lower $x^2$
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{1}{2(-1)} = 0.5$ || Substitute $a = -1$ and $b = 1$. The vertex is inside the domain. || A1
+>> $x = -\dfrac{1}{2(-1)} = 0.5$ || Find the vertex. It is inside the domain. || A1
+~rule Axis of symmetry | $a = -1$, $b = 1$
 >> $d(0.5) = 0.5 + 6 - 0.5^2 = 6.25$ || Substitute to find the greatest distance. || A1
 # Method 2: Complete the square
 >> $d(x) = -(x^2 - x) + 6 = -\left(x - \tfrac12\right)^2 + \tfrac14 + 6$ || Take out $-1$, then halve $-1$ and square it: $\tfrac14$. || A1
+~rule Completing the square | $b = -1$
 >> Greatest distance $6.25$, at $x = 0.5$ || The squared term is $0$ at best. || A1
+~rule A square is never negative | $u = x - \tfrac12$, and here it is subtracted
 # Method 3: Graphing calculator
 >> Maximum at $x = 0.5$ || Graph $y = x + 6 - x^2$ and use G-Solv, then MAX. || A1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest distance $6.25$ || Read the $y$-coordinate. || A1
+# Then
 !> The question asks for the distance, $6.25$, not the value of $x$.
 >> [[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
+~check Nearby gaps are smaller: $d(0) = 6$ and $d(1) = 6$.
 = $6.25$
 ?? maximum(x+6-x**2,x)==R(25,4)
 @@frq On-level | Two parabolas
 Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 (a) [2] Find the $x$-values where the graphs meet.
+~plan The graphs meet where the two functions are equal. Set them equal and simplify before factoring.
 # Method 1: Factor
 >> $-x^2 + 6x + 1 = x^2 - 4x + 9$ || Set $f(x) = g(x)$. || M1
+~rule Intersections | $f(x) = -x^2 + 6x + 1$, $g(x) = x^2 - 4x + 9$
 >> $-2x^2 + 10x - 8 = 0$ || Move every term to the left side.
 >> $x^2 - 5x + 4 = 0$, so $(x - 1)(x - 4) = 0$ || Divide by $-2$, then factor.
+~rule Factoring a trinomial | $p = -1$, $q = -4$
 >> $x = 1$ and $x = 4$ || Set each factor equal to $0$. || A1
+~rule Zero product property | the factors are $x - 1$ and $x - 4$
 # Method 2: Graphing calculator
 >> $y_1 = -x^2 + 6x + 1$ and $y_2 = x^2 - 4x + 9$ || Graph both functions. || M1
+~rule Intersections | $f(x) = -x^2 + 6x + 1$, $g(x) = x^2 - 4x + 9$
 >> $x = 1$ and $x = 4$ || Use G-Solv, then INTSECT, for each point. || A1
+# Then
+~check Both functions give $6$ at $x = 1$ and $9$ at $x = 4$.
 = $x = 1$ and $x = 4$
 ?? set(solve(-x**2+6*x+1-(x**2-4*x+9),x))=={1,4}
 (b) [3] Find the greatest vertical distance between the graphs for $1 \le x \le 4$.
->> $f(2) = 9$ and $g(2) = 5$ || Test a value between $1$ and $4$ to see which graph is above. Here it is $f$.
+~plan First find which graph is on top. Then subtract to get one quadratic, and find its highest point.
+>> $f(2) = 9$ and $g(2) = 5$ || Test a value between $1$ and $4$. Here $f$ is above.
 >> $d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$ || Subtract the lower function in brackets. || M1
+~rule Vertical distance | upper $f(x)$, lower $g(x)$
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{10}{2(-2)} = 2.5$ || Substitute $a = -2$ and $b = 10$. This is halfway between $1$ and $4$, as expected. || A1
+>> $x = -\dfrac{10}{2(-2)} = 2.5$ || Find the vertex. It is halfway between $1$ and $4$. || A1
+~rule Axis of symmetry | $a = -2$, $b = 10$
 >> $d(2.5) = -2(6.25) + 25 - 8 = 4.5$ || Substitute $x = 2.5$. || A1
 # Method 2: Graphing calculator
 >> Maximum at $x = 2.5$ || Graph $y = -2x^2 + 10x - 8$ and use G-Solv, then MAX. || A1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest distance $4.5$ || Read the $y$-coordinate. || A1
+# Then
 >> [[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
+~check The gap at $x = 2$ and at $x = 3$ is $4$, a little less than $4.5$.
 = $4.5$
 ?? maximum(-2*x**2+10*x-8,x)==R(9,2)
 @@frq Advanced | A restricted domain
@@ -1110,30 +1289,46 @@ A road follows $y = 0.1x^2$ and a cable above it follows $y = 0.02x^2 + 0.4x + 6
 [[plot 0 11 0 14 | fn 0.02x^2+0.4x+6 ; 0 10 | fn 0.1x^2 ; 0 10 | seg 4,7.92 4,1.6 cc | tag 4,4.76 e d(x) | tag 8,10.5 nw cable | tag 8,6.4 se road | xl x (m) | yl height y (m)]]
 
 (a) [2] Write the vertical distance $d(x)$ from the road to the cable.
->> $d(x) = (0.02x^2 + 0.4x + 6) - 0.1x^2$ || The cable is above the road, so subtract the road from the cable. || M1
+~plan The distance is measured straight up, from the lower curve to the higher one. The cable is the higher one.
+>> $d(x) = (0.02x^2 + 0.4x + 6) - 0.1x^2$ || Subtract the road from the cable. || M1
+~rule Vertical distance | the cable is above the road
 >> $d(x) = -0.08x^2 + 0.4x + 6$ || Combine $0.02x^2 - 0.1x^2$. || A1
+~rule Like terms | $p = 0.02$ and $q = -0.1$, with $x^2$
+~check At $x = 0$ the road is at $0$ m and the cable at $6$ m, and $d(0) = 6$.
 = $d(x) = -0.08x^2 + 0.4x + 6$
 ?? expand(R(2,100)*x**2+R(4,10)*x+6-x**2/10-(-R(8,100)*x**2+R(4,10)*x+6))==0
 (b) [2] Find the greatest distance.
+~plan The distance is a parabola that opens downward, so its greatest value is at the vertex, if that lies in $0 \le x \le 10$.
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{0.4}{2(-0.08)} = 2.5$ || Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \le x \le 10$. || M1
+>> $x = -\dfrac{0.4}{2(-0.08)} = 2.5$ || Find the vertex. It is inside $0 \le x \le 10$. || M1
+~rule Axis of symmetry | $a = -0.08$, $b = 0.4$
 >> $d(2.5) = -0.08(6.25) + 0.4(2.5) + 6 = -0.5 + 1 + 6 = 6.5$ m || Substitute $x = 2.5$. || A1
 # Method 2: Graphing calculator
 >> $y = -0.08x^2 + 0.4x + 6$ for $0 \le x \le 10$ || Graph the distance function and use G-Solv, then MAX. || M1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> $6.5$ m || Read the $y$-coordinate of the maximum $(2.5, 6.5)$. || A1
+# Then
+~check The distance is less at both ends: $d(0) = 6$ and $d(10) = 2$.
 = $6.5$ m
 ?? maximum(-R(8,100)*x**2+R(4,10)*x+6,x)==R(13,2)
 (c) [3] A truck is $4$ m high. For what values of $x$ is there **not** enough space under the cable?
->> $-0.08x^2 + 0.4x + 6 < 4$ || There is not enough space when the distance is less than the height of the truck. || M1
+~plan The truck fits only where the gap is at least its height. So solve "gap less than $4$", inside the road's domain.
+>> $-0.08x^2 + 0.4x + 6 < 4$ || Not enough space means a distance below $4$ m. || M1
+~rule Words for inequalities | "less than" means $<$
 # Method 1: Quadratic formula
 >> $-0.08x^2 + 0.4x + 2 = 0$ || Find where the distance is exactly $4$: subtract $4$ from both sides.
->> $x = \dfrac{-0.4 \pm \sqrt{0.4^2 - 4(-0.08)(2)}}{2(-0.08)} = \dfrac{-0.4 \pm \sqrt{0.8}}{-0.16}$ || Substitute $a = -0.08$, $b = 0.4$ and $c = 2$.
->> $x = 8.09 \; (8.09016\ldots)$ or $x = -3.09$ || Evaluate. Reject the negative value, because $0 \le x \le 10$. || A1
->> $8.09 < x \le 10$ || The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 10$. || A1
+>> $x = \dfrac{-0.4 \pm \sqrt{0.4^2 - 4(-0.08)(2)}}{2(-0.08)} = \dfrac{-0.4 \pm \sqrt{0.8}}{-0.16}$ || Substitute into the formula.
+~rule Quadratic formula | $a = -0.08$, $b = 0.4$, $c = 2$
+>> $x = 8.09 \; (8.09016\ldots)$ or $x = -3.09$ || Reject the negative value, because $0 \le x \le 10$. || A1
+>> $8.09 < x \le 10$ || The distance is below $4$ m after this point, up to the end of the road. || A1
+~rule Sign of a quadratic | $a = -0.08$, so it is negative outside its roots
 # Method 2: Graphing calculator
 >> $x = 8.09 \; (8.09016\ldots)$ || Graph $y_1 = d(x)$ and $y_2 = 4$, and use G-Solv, then INTSECT. || A1
+~rule Intersections | $f(x) = d(x)$, $g(x) = 4$
 >> $8.09 < x \le 10$ || The graph of $d$ is below the line $y = 4$ to the right of this point. || A1
+# Then
 >> [[plot 0 11 0 8 | fd -0.08x^2+0.4x+6 ; 0 10 | fn -0.08x^2+0.4x+6 ; 8.09 10 | ha 4 | pt 2.5,6.5 n (2.5, 6.5) | pt 8.09,4 ne x = 8.09 | xl x (m) | yl gap d (m)]] || The solid part of the graph is below 4 m.
+~check At the end of the road $d(10) = 2$ m, too low for the truck, while $d(8) = 4.08$ m is just enough.
 = $8.09 < x \le 10$
 ?? near(max(solve(-R(8,100)*x**2+R(4,10)*x+2,x)),8.09)
 

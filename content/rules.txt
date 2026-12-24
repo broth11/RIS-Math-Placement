@@ -67,6 +67,7 @@ Cubing both sides | $A = B$ exactly when $A^3 = B^3$ | Each number has only one 
 # Math 10 Accelerated Units 1 and 2: quadratics and complex numbers
 Sum and product of solutions | if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\dfrac{b}{a}$ and $rs = \dfrac{c}{a}$ | $a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$.
 Sign of a quadratic | with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them | The parabola can move from one side of the $x$-axis to the other only at a root.
+Vertical distance | $d(x) = \text{upper height} - \text{lower height}$, taken at the same $x$ | Both points are straight above one another, so their gap is the difference of their $y$-values.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

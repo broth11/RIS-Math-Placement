@@ -61,6 +61,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 10 Accelerated Unit 2 on the site (folder unit2), the rest of the lesson pages: complex numbers, radical equations, exponents and exponential equations | 75 | All finished, every picture read. Rules for complex numbers and for squaring and cubing both sides were added to content/rules.txt. No question or answer changed. |
 | 2026-12-24 | IB HL Unit 1 on the site (folder m10a-unit1), skills 1 to 4: graphing, factoring, completing the square, quadratic formula | 44 | All finished, every picture read. New names for the sum and product of solutions and the sign of a quadratic. No question or answer changed. |
 | 2026-12-24 | Math 10 Accelerated Unit 2 on the site (folder unit2), the practice set. This completes Math 10 Accelerated. | 43 | All finished, every picture read. No question or answer changed. |
+| 2026-12-24 | IB HL Unit 1 on the site (folder m10a-unit1), skills 5 to 8: quadratic inequalities, discriminant, transformations, greatest distance | 56 | All finished; pictures read. A new name for vertical distance. No question or answer changed. |
 
 ## Corrections to questions or answers
 

@@ -3240,17 +3240,20 @@ window.UNITS.a1={
       {
        "t": "$x < 0$",
        "fb": "The question asks where the output $f(x)$ is negative, not where $x$ is.",
-       "ok": false
+       "ok": false,
+       "y": "Looked at the sign of $x$ instead of the sign of the height."
       },
       {
        "t": "$x < 3$",
        "fb": "To the left of $x = -2$ the graph is above the axis again.",
-       "ok": false
+       "ok": false,
+       "y": "Used only one of the two places where the graph crosses the axis."
       },
       {
        "t": "$x < -2$ or $x > 3$",
        "fb": "There the graph is above the axis, so $f(x) > 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the parts of the graph above the axis."
       },
       {
        "t": "$-2 < x < 3$",
@@ -3260,12 +3263,23 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "$f(x) < 0$ is about height: find the part of the graph that is below the $x$-axis."
+      },
+      {
        "f": "[[plot -4 5 -8 6 | fn x^2-x-6 | under x^2-x-6 ; -2 3 | pt -2,0 sw −2 | pt 3,0 se 3]]",
        "c": "The shaded part is below the x-axis."
       },
       {
        "w": "$f(x) < 0$ means the graph is below the $x$-axis",
-       "r": "Turn the inequality into a statement about height."
+       "r": "Turn the inequality into a statement about height.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "the graph drawn is $y = f(x)$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "The graph is below the axis between $x = -2$ and $x = 3$",
@@ -3273,7 +3287,18 @@ window.UNITS.a1={
       },
       {
        "w": "$-2 < x < 3$",
-       "r": "At the intercepts $f(x) = 0$, which is not less than $0$, so they are not included."
+       "r": "At the intercepts $f(x) = 0$, which is not less than $0$, so they are left out.",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"less than\" means $<$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "k": "A value inside works: at $x = 0$ the graph has height $-6$, which is negative."
       }
      ],
      "marks": 1
@@ -3287,12 +3312,14 @@ window.UNITS.a1={
       {
        "t": "Take the square root of both sides",
        "fb": "The right side is not a number, and roots of inequalities need care with signs.",
-       "ok": false
+       "ok": false,
+       "y": "Took a root of both sides, although the right side still contains $x$."
       },
       {
        "t": "Solve $x^2 = 12$",
        "fb": "The $4x$ term cannot be dropped.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the $4x$ term and solved a different problem."
       },
       {
        "t": "Rewrite it as $x^2 - 4x - 12 > 0$",
@@ -3302,25 +3329,56 @@ window.UNITS.a1={
       {
        "t": "Divide both sides by $x$",
        "fb": "$x$ could be negative, which would reverse the inequality.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by $x$ without knowing its sign."
       }
      ],
      "sol": [
+      {
+       "p": "Signs are easiest to judge against $0$. Move every term to one side before doing anything else."
+      },
       {
        "f": "[[plot -5 9 -18 16 | fn x^2-4x-12 | under x^2-4x-12 ; -5 -2 | under x^2-4x-12 ; 6 9 | pt -2,0 sw −2 | pt 6,0 se 6]]",
        "c": "With 0 on one side, you only need to see where the graph is above the x-axis."
       },
       {
        "w": "$x^2 - 4x - 12 > 0$",
-       "r": "Subtract $4x$ and $12$ from both sides, so that one side is $0$."
+       "r": "Subtract $4x$ and $12$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "the amount taken from both sides is $4x + 12$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$(x - 6)(x + 2) > 0$",
-       "r": "Factor: $-6 \\times 2 = -12$ and $-6 + 2 = -4$."
+       "r": "Factor: $-6 \\times 2 = -12$ and $-6 + 2 = -4$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -6$, $q = 2$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x < -2$ or $x > 6$",
-       "r": "The parabola opens upward, so it is above the axis outside the roots $-2$ and $6$."
+       "r": "The parabola opens upward, so it is above the axis outside the roots.",
+       "rules": [
+        [
+         "Sign of a quadratic",
+         "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+         "$a = 1$, roots $-2$ and $6$"
+        ]
+       ],
+       "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+      },
+      {
+       "k": "At $x = 7$, $49 > 40$ is true. At $x = 0$, $0 > 12$ is false."
       }
      ],
      "marks": 1
@@ -3334,12 +3392,14 @@ window.UNITS.a1={
       {
        "t": "$x > -5$",
        "fb": "Test $x = 0$: $0 > 25$ is false.",
-       "ok": false
+       "ok": false,
+       "y": "Turned $\\pm$ into one inequality that includes numbers near $0$."
       },
       {
        "t": "$-5 < x < 5$",
        "fb": "This solves $x^2 < 25$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the numbers whose squares are less than $25$."
       },
       {
        "t": "$x < -5$ or $x > 5$",
@@ -3349,25 +3409,44 @@ window.UNITS.a1={
       {
        "t": "$x > 5$",
        "fb": "Test $x = -6$: $36 > 25$, so it is a solution too.",
-       "ok": false
+       "ok": false,
+       "y": "Kept only the positive side and lost the negative numbers."
       }
      ],
      "sol": [
+      {
+       "p": "Squaring hides the sign of $x$, so negative numbers can work too. Make one side $0$ and find where the graph is positive."
+      },
       {
        "f": "[[nl -8 8 1 | (-oo,-5) U (5,oo)]]",
        "c": "Both parts are more than 5 away from 0."
       },
       {
        "w": "$x^2 - 25 > 0$, so $(x - 5)(x + 5) > 0$",
-       "r": "Subtract $25$, then factor. The roots are $-5$ and $5$."
-      },
-      {
-       "w": "$(-6)^2 = 36 > 25$ and $0^2 = 0 < 25$",
-       "r": "Test a value outside the roots and a value between them."
+       "r": "Subtract $25$, then factor. The roots are $-5$ and $5$.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 5$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
        "w": "$x < -5$ or $x > 5$",
-       "r": "Only the outside parts work."
+       "r": "The graph opens upward, so it is positive outside the roots.",
+       "rules": [
+        [
+         "Sign of a quadratic",
+         "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+         "$a = 1$, roots $-5$ and $5$"
+        ]
+       ],
+       "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+      },
+      {
+       "k": "Test $x = -6$, $0$ and $6$: the squares are $36$, $0$ and $36$, so only the outer two exceed $25$."
       }
      ],
      "marks": 1
@@ -3386,35 +3465,60 @@ window.UNITS.a1={
       {
        "t": "Only the $x$-value of the vertex",
        "fb": "The whole graph is below the axis, not one point.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that only the turning point lies below the axis."
       },
       {
        "t": "It cannot be found without the equation",
        "fb": "The direction and the lack of roots are enough.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for numbers when the shape of the graph is enough."
       },
       {
        "t": "No solution",
        "fb": "That is the solution of $f(x) > 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Solved the opposite inequality, $f(x) > 0$."
       }
      ],
      "sol": [
+      {
+       "p": "No equation is given, so picture the graph. Its direction and its number of roots are enough."
+      },
       {
        "f": "[[plot -4 6 -10 3 | fn -0.5(x-1)^2-1]]",
        "c": "An example. The whole graph is below the x-axis."
       },
       {
-       "w": "$a < 0$, so the parabola opens downward",
-       "r": "Use the sign of the leading coefficient."
+       "w": "The parabola opens downward",
+       "r": "Use the sign of the leading coefficient.",
+       "rules": [
+        [
+         "Which way a parabola opens",
+         "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+         "the leading coefficient is negative"
+        ]
+       ],
+       "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
       },
       {
        "w": "No real roots, so it never meets the $x$-axis",
-       "r": "The whole graph is on one side of the axis."
+       "r": "The whole graph is on one side of the axis.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "there are no real zeros"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "$f(x) < 0$ for all real $x$",
-       "r": "A parabola that opens downward and never meets the axis is entirely below it."
+       "r": "A graph that opens downward and never meets the axis is entirely below it."
+      },
+      {
+       "k": "An example: $-x^2 - 1$ has values $-1$, $-2$ and $-5$ at $x = 0$, $1$ and $2$."
       }
      ],
      "marks": 1
@@ -3432,22 +3536,49 @@ window.UNITS.a1={
        "text": "Give the solution as an inequality.",
        "sol": [
         {
+         "p": "Find where the expression equals $0$. Those values cut the number line into parts, and the graph shows which part is not positive."
+        },
+        {
          "h": "Method 1: Sketch the graph"
         },
         {
          "w": "$x^2 - 2x - 15 = 0$, so $(x - 5)(x + 3) = 0$",
-         "r": "First solve the equation. Find two numbers with product $-15$ and sum $-2$: they are $-5$ and $3$.",
-         "m": "M1"
+         "r": "Solve the equation first. The numbers $-5$ and $3$ have product $-15$ and sum $-2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -5$, $q = 3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 5$ and $x = -3$",
          "r": "These are the $x$-intercepts of the graph.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $x - 5$ and $x + 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$-3 \\le x \\le 5$",
-         "r": "The graph opens upward because $a = 1 > 0$, so it is on or below the axis between the intercepts.",
-         "m": "A1"
+         "r": "The graph opens upward, so it is on or below the axis between the intercepts.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = 1$, roots $-3$ and $5$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
          "h": "Method 2: Test each interval"
@@ -3455,12 +3586,28 @@ window.UNITS.a1={
         {
          "w": "$(x - 5)(x + 3) \\le 0$, with roots $-3$ and $5$",
          "r": "Factor. The roots split the number line into three intervals.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -5$, $q = 3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = -4$ gives $9$, $\\; x = 0$ gives $-15$, $\\; x = 6$ gives $9$",
-         "r": "Substitute one value from each interval into $x^2 - 2x - 15$.",
-         "m": "A1"
+         "r": "Substitute one value from each interval.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sign between zeros",
+           "a polynomial can only change sign at a zero",
+           "the zeros are $-3$ and $5$"
+          ]
+         ],
+         "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
         },
         {
          "w": "$-3 \\le x \\le 5$",
@@ -3468,8 +3615,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -5 7 -18 10 | fn x^2-2x-15 | under x^2-2x-15 ; -3 5 | pt -3,0 ne −3 | pt 5,0 nw 5]]",
          "c": ""
+        },
+        {
+         "k": "The endpoints give exactly $0$: $25 - 10 - 15 = 0$ and $9 + 6 - 15 = 0$."
         }
        ],
        "ans": "$-3 \\le x \\le 5$"
@@ -3480,9 +3633,23 @@ window.UNITS.a1={
        "text": "Show the solution on a number line.",
        "sol": [
         {
+         "p": "Draw exactly what part (a) says: the two ends, and everything between them."
+        },
+        {
          "w": "[[nl -6 8 2 | [-3,5] ]]",
          "r": "Mark $-3$ and $5$ with closed circles, because $\\le$ includes them. Shade between them.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Circles on a number line",
+           "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+           "the sign is $\\le$, so both circles are closed"
+          ]
+         ],
+         "y": "A closed circle marks an end value that is itself a solution."
+        },
+        {
+         "k": "The number $0$ is shaded, and $0 - 0 - 15 \\le 0$ is true. The number $7$ is not, and $49 - 14 - 15 > 0$."
         }
        ],
        "ans": "Closed circles at $-3$ and $5$, shaded between them"
@@ -3503,22 +3670,49 @@ window.UNITS.a1={
        "text": "",
        "sol": [
         {
+         "p": "The $x^2$ term is negative. Either change every sign, turning the inequality round, or keep it and picture a graph that opens downward."
+        },
+        {
          "h": "Method 1: Make the leading coefficient positive"
         },
         {
          "w": "$2x^2 - 7x - 4 > 0$",
          "r": "Multiply every term by $-1$ and reverse the inequality sign.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "the number is $-1$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$2x^2 - 8x + x - 4 > 0$",
-         "r": "Split the middle term. The numbers $-8$ and $1$ have product $2 \\times (-4) = -8$ and sum $-7$.",
-         "m": ""
+         "r": "Split the middle term. The numbers $-8$ and $1$ have product $-8$ and sum $-7$.",
+         "m": "",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$a = 2$, $b = -7$, $c = -4$, $p = -8$, $q = 1$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$2x(x - 4) + 1(x - 4) > 0$, so $(2x + 1)(x - 4) > 0$",
          "r": "Factor each pair, then take out $x - 4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the common bracket is $x - 4$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "w": "Roots $x = -\\tfrac12$ and $x = 4$",
@@ -3528,15 +3722,31 @@ window.UNITS.a1={
         {
          "w": "$x < -\\tfrac12$ or $x > 4$",
          "r": "This parabola opens upward, so it is above the axis outside the roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = 2$, roots $-\\tfrac12$ and $4$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
          "h": "Method 2: Keep the negative coefficient"
         },
         {
          "w": "$x = \\dfrac{-7 \\pm \\sqrt{7^2 - 4(-2)(4)}}{2(-2)}$",
-         "r": "Solve $-2x^2 + 7x + 4 = 0$ with the formula, using $a = -2$, $b = 7$ and $c = 4$.",
-         "m": "M1"
+         "r": "Solve $-2x^2 + 7x + 4 = 0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -2$, $b = 7$, $c = 4$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-7 \\pm \\sqrt{81}}{-4} = \\dfrac{-7 \\pm 9}{-4}$",
@@ -3545,13 +3755,24 @@ window.UNITS.a1={
         },
         {
          "w": "Roots $x = -\\tfrac12$ and $x = 4$",
-         "r": "$\\tfrac{2}{-4} = -\\tfrac12$ and $\\tfrac{-16}{-4} = 4$.",
+         "r": "Divide $2$ and $-16$ by $-4$.",
          "m": "A1"
         },
         {
          "w": "$x < -\\tfrac12$ or $x > 4$",
          "r": "This parabola opens downward, so it is below the axis outside the roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = -2$, roots $-\\tfrac12$ and $4$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+        },
+        {
+         "h": "Then"
         },
         {
          "n": "Do not write $4 < x < -\\tfrac12$. No number is both greater than $4$ and less than $-\\tfrac12$."
@@ -3559,6 +3780,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -3 6 -10 14 | fn -2x^2+7x+4 | under -2x^2+7x+4 ; -3 -0.5 | under -2x^2+7x+4 ; 4 6 | pt -0.5,0 nw −½ | pt 4,0 ne 4]]",
          "c": "The shaded parts are below the x-axis."
+        },
+        {
+         "k": "In the original, $x = 5$ gives $-11 < 0$, true, and $x = 0$ gives $4 < 0$, false."
         }
        ],
        "ans": "$x < -\\tfrac12$ or $x > 4$"
@@ -3579,24 +3803,54 @@ window.UNITS.a1={
        "text": "Solve $x(x + 4) \\ge 45$ for the possible widths.",
        "sol": [
         {
+         "p": "\"At least $45$\" gives an inequality in $x$. Solve it like any quadratic, then remember that a width cannot be negative."
+        },
+        {
          "w": "$x^2 + 4x - 45 \\ge 0$",
          "r": "Expand the left side and subtract $45$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "the sides are $x + 4$ and $x$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$(x + 9)(x - 5) \\ge 0$",
          "r": "Find two numbers with product $-45$ and sum $4$: they are $9$ and $-5$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 9$, $q = -5$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x \\le -9$ or $x \\ge 5$",
          "r": "The parabola opens upward, so it is on or above the axis outside the roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = 1$, roots $-9$ and $5$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
          "w": "$x \\ge 5$",
          "r": "A width is positive, so reject $x \\le -9$.",
          "m": "A1"
+        },
+        {
+         "k": "A width of $5$ cm gives sides $5$ cm and $9$ cm, an area of exactly $45$ cm²."
         }
        ],
        "ans": "$x \\ge 5$"
@@ -3607,14 +3861,33 @@ window.UNITS.a1={
        "text": "Solve $x(x + 4) \\le 96$ for the possible widths.",
        "sol": [
         {
+         "p": "This is the other limit on the same area. The inequality turns the other way, so the solutions lie between the roots."
+        },
+        {
          "w": "$x^2 + 4x - 96 \\le 0$, so $(x + 12)(x - 8) \\le 0$",
-         "r": "Expand, subtract $96$, then factor with $12 \\times (-8) = -96$ and $12 + (-8) = 4$.",
-         "m": "M1"
+         "r": "Expand, subtract $96$, then factor: $12$ and $-8$ have product $-96$ and sum $4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 12$, $q = -8$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$-12 \\le x \\le 8$",
          "r": "The parabola is on or below the axis between the roots.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = 1$, roots $-12$ and $8$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
          "w": "$0 < x \\le 8$",
@@ -3624,6 +3897,9 @@ window.UNITS.a1={
         {
          "f": "[[nl 0 10 1 | x ≥ 5: [5,oo) | x ≤ 8: (0,8] | both: [5,8]]]",
          "c": "The width must satisfy both conditions."
+        },
+        {
+         "k": "A width of $8$ cm gives sides $8$ cm and $12$ cm, an area of exactly $96$ cm²."
         }
        ],
        "ans": "$0 < x \\le 8$"
@@ -3634,24 +3910,46 @@ window.UNITS.a1={
        "text": "Find all possible **perimeters**.",
        "sol": [
         {
-         "w": "$5 \\le x \\le 8$",
-         "r": "Both conditions must be true, so combine $x \\ge 5$ with $0 < x \\le 8$.",
-         "m": ""
+         "p": "Both area limits must hold, so overlap the two ranges of widths first. Then turn widths into perimeters."
         },
         {
-         "w": "$P = 2x + 2(x + 4) = 4x + 8$",
+         "w": "$5 \\le x \\le 8$",
+         "r": "Both conditions must be true, so combine $x \\ge 5$ with $0 < x \\le 8$.",
+         "m": "",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "this is an AND, so keep the overlap"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "w": "Perimeter $= 2x + 2(x + 4) = 4x + 8$",
          "r": "Add two widths and two lengths.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Perimeter of a rectangle",
+           "$P = 2(l + w)$",
+           "the sides are $x + 4$ and $x$"
+          ]
+         ],
+         "y": "Going once round the rectangle passes two lengths and two widths."
         },
         {
          "w": "$4(5) + 8 = 28$ and $4(8) + 8 = 40$",
-         "r": "$P$ increases as $x$ increases, so substitute the smallest and greatest widths.",
+         "r": "The perimeter grows with $x$, so use the smallest and greatest widths.",
          "m": ""
         },
         {
-         "w": "$28 \\le P \\le 40$",
-         "r": "The perimeter is from $28$ cm to $40$ cm.",
+         "w": "From $28$ cm to $40$ cm",
+         "r": "State the range.",
          "m": "A1"
+        },
+        {
+         "k": "The rectangles $5$ by $9$ and $8$ by $12$ have perimeters $28$ cm and $40$ cm."
         }
        ],
        "ans": "From $28$ cm to $40$ cm"
@@ -3685,12 +3983,14 @@ window.UNITS.a1={
       {
        "t": "$-49$",
        "fb": "$(-3)^2$ is $+9$, not $-9$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared $-3$ and kept the minus sign."
       },
       {
        "t": "$49$",
        "fb": "The formula subtracts $4ac$. This value adds it.",
-       "ok": false
+       "ok": false,
+       "y": "Added $4ac$ instead of taking it away."
       },
       {
        "t": "$-31$",
@@ -3700,21 +4000,32 @@ window.UNITS.a1={
       {
        "t": "$\\sqrt{-31}$",
        "fb": "The discriminant is the number under the root, without the root sign.",
-       "ok": false
+       "ok": false,
+       "y": "Included the square root sign from the quadratic formula."
       }
      ],
      "sol": [
       {
-       "w": "$\\Delta = b^2 - 4ac$",
-       "r": "Write the formula for the discriminant."
+       "p": "The discriminant is the part of the quadratic formula under the root. Read the three coefficients with their signs."
       },
       {
        "w": "$\\Delta = (-3)^2 - 4(2)(5)$",
-       "r": "Substitute $a = 2$, $b = -3$ and $c = 5$."
+       "r": "Substitute into $b^2 - 4ac$.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 2$, $b = -3$, $c = 5$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
        "w": "$\\Delta = 9 - 40 = -31$",
-       "r": "It is negative, so the equation has no real solutions."
+       "r": "Work out the square and the product."
+      },
+      {
+       "k": "The parabola $y = 2x^2 - 3x + 5$ has its lowest point above the axis, so a negative value is expected."
       }
      ],
      "marks": 1
@@ -3728,17 +4039,20 @@ window.UNITS.a1={
       {
        "t": "$b^2 - 4ac = 1$",
        "fb": "A positive discriminant always means two intercepts.",
-       "ok": false
+       "ok": false,
+       "y": "Took \"exactly one\" to mean a discriminant of $1$."
       },
       {
        "t": "$c = 0$",
        "fb": "This makes the graph pass through the origin, which does not fix the number of intercepts.",
-       "ok": false
+       "ok": false,
+       "y": "Set the constant to zero, which only fixes where the graph meets the $y$-axis."
       },
       {
        "t": "$b^2 - 4ac > 0$",
        "fb": "Then the graph crosses the axis twice.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the condition for two crossing points."
       },
       {
        "t": "$b^2 - 4ac = 0$",
@@ -3748,20 +4062,42 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Touching once means the two solutions have merged into one. Ask when the quadratic formula gives one value."
+      },
+      {
        "f": "[[plot -3 9 -3 8 | fn x^2 | fn (x-3)^2+2 | fn (x-6)^2-2]]",
        "c": "From left to right, the discriminant is zero, negative and positive."
       },
       {
        "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
-       "r": "The $x$-intercepts come from the quadratic formula."
+       "r": "The $x$-intercepts come from the quadratic formula.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "the equation is $ax^2 + bx + c = 0$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$b^2 - 4ac = 0$ gives $x = \\dfrac{-b \\pm 0}{2a} = -\\dfrac{b}{2a}$",
-       "r": "With $0$ under the root, both signs give the same value."
+       "r": "With $0$ under the root, both signs give the same value.",
+       "rules": [
+        [
+         "Discriminant",
+         "$b^2 - 4ac = 0$ gives one repeated root",
+         "the graph touches the axis, so there is one repeated root"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts $\\sqrt{b^2 - 4ac}$. If that is $0$, both roots are the same."
       },
       {
        "w": "One intercept, at the vertex",
        "r": "The parabola touches the axis there and turns back."
+      },
+      {
+       "k": "For $y = x^2 - 4x + 4$, which touches at $x = 2$, $16 - 4(1)(4) = 0$."
       }
      ],
      "marks": 1
@@ -3775,17 +4111,20 @@ window.UNITS.a1={
       {
        "t": "$k^2 - 64 > 0$",
        "fb": "This gives two real solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the sign that gives two solutions."
       },
       {
        "t": "$k^2 - 16 < 0$",
        "fb": "$4ac$ is $4(1)(16) = 64$.",
-       "ok": false
+       "ok": false,
+       "y": "Left the $4$ out of $4ac$, or the $16$."
       },
       {
        "t": "$k - 64 < 0$",
        "fb": "The formula uses $b^2$, so $k$ is squared.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot to square $b$."
       },
       {
        "t": "$k^2 - 64 < 0$",
@@ -3795,16 +4134,26 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac < 0$",
-       "r": "No real solutions means a negative discriminant."
+       "p": "\"No real solutions\" is a statement about the sign of the discriminant. Write it with $k$ in place."
       },
       {
        "w": "$k^2 - 4(1)(16) < 0$",
-       "r": "Substitute $a = 1$, $b = k$ and $c = 16$."
+       "r": "Substitute into $b^2 - 4ac$ and make it negative.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 1$, $b = k$, $c = 16$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
        "w": "$k^2 - 64 < 0$",
        "r": "Multiply. This is true for $-8 < k < 8$."
+      },
+      {
+       "k": "Take $k = 0$: $x^2 + 16 = 0$ has no real solutions, and $0 - 64 < 0$ is true."
       }
      ],
      "marks": 1
@@ -3818,7 +4167,8 @@ window.UNITS.a1={
       {
        "t": "It has $49$ solutions",
        "fb": "The discriminant's sign gives the number of real solutions, which is at most two.",
-       "ok": false
+       "ok": false,
+       "y": "Read the value of the discriminant as a number of solutions."
       },
       {
        "t": "It has two rational solutions, so it factors with integers",
@@ -3828,26 +4178,50 @@ window.UNITS.a1={
       {
        "t": "It has one solution, $x = 7$",
        "fb": "Only a discriminant of $0$ gives one solution.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a discriminant of $49$ with one of $0$."
       },
       {
        "t": "It has two irrational solutions",
        "fb": "The square root of $49$ is a whole number.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a perfect square as if its root were irrational."
       }
      ],
      "sol": [
       {
+       "p": "Look at what the root of the discriminant does inside the quadratic formula. Here $49$ is a perfect square."
+      },
+      {
        "w": "$x = \\dfrac{-b \\pm \\sqrt{49}}{2a} = \\dfrac{-b \\pm 7}{2a}$",
-       "r": "Substitute the discriminant into the quadratic formula."
+       "r": "Put the discriminant into the quadratic formula.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$b^2 - 4ac = 49$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$-b + 7$, $-b - 7$ and $2a$ are integers",
-       "r": "$a$ and $b$ are integers, so both solutions are fractions of integers."
+       "r": "The coefficients are integers, so both solutions are fractions of integers."
       },
       {
        "w": "Two different rational solutions",
-       "r": "Rational solutions give factors with integer coefficients."
+       "r": "Rational solutions give factors with integer coefficients.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$49 > 0$, so there are two"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "k": "An example: $x^2 - 7x = 0$ has discriminant $49$, factors as $x(x - 7)$ and has two solutions."
       }
      ],
      "marks": 1
@@ -3865,9 +4239,20 @@ window.UNITS.a1={
        "text": "$4x^2 - 12x + 9 = 0$",
        "sol": [
         {
-         "w": "$\\Delta = b^2 - 4ac = (-12)^2 - 4(4)(9) = 144 - 144 = 0$",
-         "r": "Substitute $a = 4$, $b = -12$ and $c = 9$.",
-         "m": "M1"
+         "p": "\"Without solving\" means that only the number of solutions is wanted. The sign of the discriminant gives it."
+        },
+        {
+         "w": "$\\Delta = (-12)^2 - 4(4)(9) = 144 - 144 = 0$",
+         "r": "Substitute into $b^2 - 4ac$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 4$, $b = -12$, $c = 9$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "One real solution",
@@ -3877,6 +4262,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -1 4 -2 8 | fn 4x^2-12x+9 | pt 1.5,0 s 3/2]]",
          "c": ""
+        },
+        {
+         "k": "The expression is a square, $(2x - 3)^2$, which is $0$ only at $x = 1.5$."
         }
        ],
        "ans": "One"
@@ -3887,14 +4275,25 @@ window.UNITS.a1={
        "text": "$x^2 + 3x = 6$",
        "sol": [
         {
+         "p": "The equation is not yet equal to $0$. Rearrange it before reading any coefficient."
+        },
+        {
          "w": "$x^2 + 3x - 6 = 0$",
-         "r": "Subtract $6$ from both sides to get standard form, so $a = 1$, $b = 3$ and $c = -6$.",
+         "r": "Subtract $6$ from both sides to get standard form.",
          "m": ""
         },
         {
-         "w": "$\\Delta = b^2 - 4ac = 3^2 - 4(1)(-6) = 9 + 24 = 33$",
+         "w": "$\\Delta = 3^2 - 4(1)(-6) = 9 + 24 = 33$",
          "r": "Substitute into the discriminant.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 1$, $b = 3$, $c = -6$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "Two real solutions",
@@ -3907,6 +4306,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -6 3 -9 8 | fn x^2+3x-6 | pt -4.372,0 sw | pt 1.372,0 se]]",
          "c": ""
+        },
+        {
+         "k": "The expression is $-6$ at $x = 0$ and $4$ at $x = 2$, so it has a root between them, and another on the negative side."
         }
        ],
        "ans": "Two"
@@ -3927,19 +4329,38 @@ window.UNITS.a1={
        "text": "Find the possible values of $k$.",
        "sol": [
         {
-         "w": "$\\Delta = b^2 - 4ac = 0$",
-         "r": "Exactly one real solution means a discriminant of $0$.",
-         "m": ""
+         "p": "\"Exactly one real solution\" means that the discriminant is $0$. That gives a new equation in $k$."
+        },
+        {
+         "w": "$\\Delta = 0$",
+         "r": "One solution means a discriminant of $0$.",
+         "m": "",
+         "rules": [
+          [
+           "Discriminant",
+           "$b^2 - 4ac = 0$ gives one repeated root",
+           "$a = k$, $b = -6$, $c = k + 8$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts $\\sqrt{b^2 - 4ac}$. If that is $0$, both roots are the same."
         },
         {
          "w": "$(-6)^2 - 4(k)(k + 8) = 0$",
-         "r": "Substitute $a = k$, $b = -6$ and $c = k + 8$.",
+         "r": "Put the three coefficients into the discriminant.",
          "m": "M1"
         },
         {
          "w": "$36 - 4k^2 - 32k = 0$",
          "r": "Expand $-4k(k + 8)$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-4k$ multiplies both $k$ and $8$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$k^2 + 8k - 9 = 0$",
@@ -3948,13 +4369,32 @@ window.UNITS.a1={
         },
         {
          "w": "$(k + 9)(k - 1) = 0$",
-         "r": "Find two numbers with product $-9$ and sum $8$: they are $9$ and $-1$.",
-         "m": "M1"
+         "r": "The numbers $9$ and $-1$ have product $-9$ and sum $8$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 9$, $q = -1$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$k = -9$ or $k = 1$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $k + 9$ and $k - 1$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "With $k = -9$ the equation is $-9x^2 - 6x - 1 = 0$, which is $-(3x + 1)^2 = 0$."
         }
        ],
        "ans": "$k = -9$ or $k = 1$"
@@ -3965,14 +4405,25 @@ window.UNITS.a1={
        "text": "Solve the equation for the positive value of $k$.",
        "sol": [
         {
+         "p": "\"The positive value\" picks one of the two answers from part (a). Put it back into the equation."
+        },
+        {
          "w": "$(1)x^2 - 6x + (1 + 8) = 0$, so $x^2 - 6x + 9 = 0$",
-         "r": "Substitute the positive value, $k = 1$.",
+         "r": "Substitute $k = 1$.",
          "m": "M1"
         },
         {
          "w": "$(x - 3)^2 = 0$",
-         "r": "This is a perfect square, as expected for one solution.",
-         "m": ""
+         "r": "Write it as a square, as expected for one solution.",
+         "m": "",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = x$, $b = 3$, with the minus sign"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$x = 3$",
@@ -3982,6 +4433,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -1 7 -2 10 | fn x^2-6x+9 | pt 3,0 s 3]]",
          "c": "For k = 1 the graph touches the x-axis once."
+        },
+        {
+         "k": "Substituting, $9 - 18 + 9 = 0$."
         }
        ],
        "ans": "$x = 3$"
@@ -4002,9 +4456,20 @@ window.UNITS.a1={
        "text": "Show that they meet where $x^2 - (m + 2)x + 9 = 0$.",
        "sol": [
         {
+         "p": "At a meeting point the line and the parabola have the same height, so set the two expressions equal."
+        },
+        {
          "w": "$x^2 - 2x + 4 = mx - 5$",
          "r": "At a meeting point the $y$-values are equal.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = x^2 - 2x + 4$, $g(x) = mx - 5$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$x^2 - 2x - mx + 4 + 5 = 0$",
@@ -4015,6 +4480,9 @@ window.UNITS.a1={
          "w": "$x^2 - (m + 2)x + 9 = 0$",
          "r": "Take $-x$ out of the two middle terms: $-2x - mx = -(m + 2)x$.",
          "m": "AG"
+        },
+        {
+         "k": "Put $m = 4$ and $x = 3$ into both graphs: $9 - 6 + 4 = 7$ and $12 - 5 = 7$."
         }
        ],
        "ans": "$x^2 - (m + 2)x + 9 = 0$, as required"
@@ -4025,9 +4493,20 @@ window.UNITS.a1={
        "text": "Find the values of $m$ for which the line touches the parabola once.",
        "sol": [
         {
+         "p": "Touching once means that the equation in part (a) has exactly one solution. Use its discriminant."
+        },
+        {
          "w": "$\\Delta = \\big(-(m + 2)\\big)^2 - 4(1)(9) = 0$",
-         "r": "The line touches the parabola when the equation in part (a) has one solution, so set $b^2 - 4ac = 0$.",
-         "m": "M1"
+         "r": "Set the discriminant of that equation to $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant",
+           "$b^2 - 4ac = 0$ gives one repeated root",
+           "$a = 1$, $b = -(m + 2)$, $c = 9$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts $\\sqrt{b^2 - 4ac}$. If that is $0$, both roots are the same."
         },
         {
          "w": "$(m + 2)^2 = 36$",
@@ -4037,12 +4516,23 @@ window.UNITS.a1={
         {
          "w": "$m + 2 = \\pm 6$",
          "r": "Take both square roots.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$x$ is $m + 2$ here, and $a = 36$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$m = 4$ or $m = -8$",
          "r": "Subtract $2$: $6 - 2 = 4$ and $-6 - 2 = -8$.",
          "m": "A1"
+        },
+        {
+         "k": "With $m = 4$ the equation is $(x - 3)^2 = 0$, and with $m = -8$ it is $(x + 3)^2 = 0$."
         }
        ],
        "ans": "$m = 4$ or $m = -8$"
@@ -4053,14 +4543,33 @@ window.UNITS.a1={
        "text": "For which values of $m$ do they not meet?",
        "sol": [
         {
+         "p": "Not meeting means no real solutions, so the same discriminant must now be negative."
+        },
+        {
          "w": "$(m + 2)^2 - 36 < 0$",
-         "r": "They do not meet when the equation has no real solutions, so $\\Delta < 0$.",
-         "m": "M1"
+         "r": "No real solutions means a negative discriminant.",
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 1$, $b = -(m + 2)$, $c = 9$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "$-6 < m + 2 < 6$",
          "r": "A square is less than $36$ when the number is between $-6$ and $6$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Absolute value inside a bound",
+           "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+           "$A = m + 2$, $k = 6$"
+          ]
+         ],
+         "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
         },
         {
          "w": "$-8 < m < 4$",
@@ -4070,6 +4579,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -6 7 -8 26 | fn x^2-2x+4 | dash 4,-5 | dash -8,-5 | pt 3,7 e m = 4 | pt -3,19 e m = −8 | pt 0,-5 e (0, −5)]]",
          "c": "Lines through (0, −5) between these two do not meet the parabola."
+        },
+        {
+         "k": "Try $m = 0$: the line $y = -5$ stays below the parabola, whose lowest height is $3$."
         }
        ],
        "ans": "$-8 < m < 4$"
@@ -4107,35 +4619,48 @@ window.UNITS.a1={
       {
        "t": "Shift left $5$ and up $2$",
        "fb": "Subtracting $2$ outside lowers every point.",
-       "ok": false
+       "ok": false,
+       "y": "Read the $-2$ outside as a move upward."
       },
       {
        "t": "Shift right $5$ and down $2$",
        "fb": "A plus sign inside the bracket moves the graph left.",
-       "ok": false
+       "ok": false,
+       "y": "Read a plus inside the bracket as a move to the right."
       },
       {
        "t": "Shift right $5$ and up $2$",
        "fb": "Both directions are reversed.",
-       "ok": false
+       "ok": false,
+       "y": "Reversed both directions."
       }
      ],
      "sol": [
+      {
+       "p": "Compare the equation with $y = x^2$. One change is inside the bracket and one is outside."
+      },
       {
        "f": "[[plot -10 5 -4 9 | fd x^2 | fn (x+5)^2-2 | arr 0,0 -4.8,-1.9 | pt -5,-2 s (−5, −2)]]",
        "c": "The dashed graph is y = x²."
       },
       {
-       "w": "$y = (x - h)^2 + k$ moves $y = x^2$ right $h$ and up $k$",
-       "r": "Compare with the general form."
-      },
-      {
        "w": "$y = \\big(x - (-5)\\big)^2 + (-2)$",
-       "r": "Here $h = -5$ and $k = -2$."
+       "r": "Write the equation as a shift of $f(x) = x^2$.",
+       "rules": [
+        [
+         "Shifting a graph",
+         "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+         "$h = -5$, $k = -2$"
+        ]
+       ],
+       "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
       },
       {
        "w": "Left $5$ and down $2$",
-       "r": "A negative $h$ means left, and a negative $k$ means down. The vertex moves from $(0, 0)$ to $(-5, -2)$."
+       "r": "A negative $h$ means left, and a negative $k$ means down."
+      },
+      {
+       "k": "The vertex should be where the square is $0$: at $x = -5$ the value is $-2$."
       }
      ],
      "marks": 1
@@ -4149,7 +4674,8 @@ window.UNITS.a1={
       {
        "t": "It shifts left $2$",
        "fb": "That is $y = f(x + 2)$.",
-       "ok": false
+       "ok": false,
+       "y": "Read a multiplication as an addition."
       },
       {
        "t": "It shrinks horizontally by a factor of $\\tfrac12$",
@@ -4159,30 +4685,46 @@ window.UNITS.a1={
       {
        "t": "It stretches horizontally by a factor of $2$",
        "fb": "Multiplying inside the function has the opposite effect.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a bigger number inside to make the graph wider."
       },
       {
        "t": "It stretches vertically by a factor of $2$",
        "fb": "That is $y = 2f(x)$.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a change to the input with a change to the output."
       }
      ],
      "sol": [
+      {
+       "p": "The change is inside the function, so it acts on the inputs. Ask which $x$ now gives an old output."
+      },
       {
        "f": "[[plot -6 6 -5 5 | fd x^2-4 | fn (2x)^2-4]]",
        "c": "An example with f(x) = x² − 4. The solid graph y = f(2x) is half as wide."
       },
       {
-       "w": "$y = f(qx)$ is a horizontal stretch by a factor of $\\tfrac1q$",
-       "r": "Changes inside the function act on $x$, in the opposite way to what you may expect."
-      },
-      {
-       "w": "$q = 2$ gives a factor of $\\tfrac12$",
-       "r": "The input $2x$ reaches each value twice as fast."
+       "w": "$2x$ reaches each value twice as fast",
+       "r": "Each output now happens at half the old input.",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "inside $f$ the number is $2$, and nothing changes outside"
+        ]
+       ],
+       "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
       },
       {
        "w": "$(a, b)$ moves to $\\left(\\tfrac{a}{2}, b\\right)$",
-       "r": "When $x = \\tfrac{a}{2}$, the input is $2 \\cdot \\tfrac{a}{2} = a$, so the output is still $b$."
+       "r": "When $x = \\tfrac{a}{2}$, the input of $f$ is $2 \\cdot \\tfrac{a}{2} = a$, so the output is still $b$."
+      },
+      {
+       "w": "A horizontal shrink by a factor of $\\tfrac12$",
+       "r": "The heights stay, and every $x$-value is halved."
+      },
+      {
+       "k": "With $f(x) = x - 4$, the zero is at $x = 4$, and $f(2x) = 2x - 4$ has its zero at $x = 2$."
       }
      ],
      "marks": 1
@@ -4196,12 +4738,14 @@ window.UNITS.a1={
       {
        "t": "$y = -f(x)$",
        "fb": "This changes the sign of the outputs, so it reflects in the $x$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the outputs."
       },
       {
        "t": "$y = f(x) - 1$",
        "fb": "This shifts the graph down $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved the graph down instead of reflecting it."
       },
       {
        "t": "$y = f(-x)$",
@@ -4211,24 +4755,47 @@ window.UNITS.a1={
       {
        "t": "$y = -f(-x)$",
        "fb": "This reflects in both axes.",
-       "ok": false
+       "ok": false,
+       "y": "Reflected twice, in both axes."
       }
      ],
      "sol": [
+      {
+       "p": "A reflection in the $y$-axis swaps left and right. Decide which letter's sign has to change."
+      },
       {
        "f": "[[plot -6 6 -2 4 | fd sqrt(x) ; 0 6 | fn sqrt(-x) ; -6 0]]",
        "c": "An example. The dashed graph is y = √x and the solid graph is y = √(−x)."
       },
       {
        "w": "$(a, b)$ moves to $(-a, b)$",
-       "r": "A reflection in the $y$-axis changes the sign of $x$ and keeps $y$."
+       "r": "A reflection in the $y$-axis changes the sign of $x$ and keeps $y$.",
+       "rules": [
+        [
+         "Reflecting a point",
+         "$x$-axis: $(x, y) \\to (x, -y)$, $y$-axis: $(x, y) \\to (-x, y)$",
+         "the mirror is the $y$-axis"
+        ]
+       ],
+       "y": "The mirror image is the same distance from the mirror on the other side, so only the distance measured from that axis changes sign."
       },
       {
        "w": "$y = f(-x)$",
-       "r": "To get output $b$ at $x = -a$, the input must be $-(-a) = a$. So replace $x$ with $-x$."
+       "r": "To get the output $b$ at $x = -a$, the input of $f$ must be $a$.",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "the number inside $f$ is $-1$"
+        ]
+       ],
+       "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
       },
       {
        "n": "$y = -f(x)$ changes the sign of $y$ instead. That is a reflection in the $x$-axis."
+      },
+      {
+       "k": "With $f(x) = x + 1$, the point $(1, 2)$ moves to $(-1, 2)$, and $f(-(-1)) = 2$."
       }
      ],
      "marks": 1
@@ -4242,7 +4809,8 @@ window.UNITS.a1={
       {
        "t": "$y = 3(x^2 + 4)$",
        "fb": "This shifts first, so the $4$ is stretched to $12$.",
-       "ok": false
+       "ok": false,
+       "y": "Shifted first, so the $4$ was stretched too."
       },
       {
        "t": "$y = 3x^2 + 4$",
@@ -4252,29 +4820,53 @@ window.UNITS.a1={
       {
        "t": "$y = 3(x + 4)^2$",
        "fb": "Adding $4$ inside the bracket shifts the graph left.",
-       "ok": false
+       "ok": false,
+       "y": "Put the $4$ inside the bracket, which moves the graph sideways."
       },
       {
        "t": "$y = (3x)^2 + 4$",
        "fb": "This is a horizontal shrink. It equals $9x^2 + 4$.",
-       "ok": false
+       "ok": false,
+       "y": "Put the $3$ inside the square."
       }
      ],
      "sol": [
+      {
+       "p": "The word \"then\" fixes the order. Apply one change at a time to the equation."
+      },
       {
        "f": "[[plot -4 4 -1 11 | fd x^2 | fn 3x^2+4 | pt 0,4 se (0, 4)]]",
        "c": "The dashed graph is y = x²."
       },
       {
        "w": "$y = 3x^2$",
-       "r": "Stretch first: multiply every output by $3$."
+       "r": "Stretch first: multiply every output by $3$.",
+       "rules": [
+        [
+         "Stretching a graph",
+         "$y = a\\,f(x)$: $|a| > 1$ stretches it, $0 < |a| < 1$ flattens it",
+         "$a = 3$"
+        ]
+       ],
+       "y": "Every height is multiplied by $a$ while the inputs stay where they are."
       },
       {
        "w": "$y = 3x^2 + 4$",
-       "r": "Then shift up: add $4$ to every output."
+       "r": "Then shift up: add $4$ to every output.",
+       "rules": [
+        [
+         "Shifting a graph",
+         "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+         "$k = 4$"
+        ]
+       ],
+       "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
       },
       {
        "n": "In the other order you would get $3(x^2 + 4) = 3x^2 + 12$, so the order matters."
+      },
+      {
+       "k": "Follow the point $(1, 1)$: stretched to $(1, 3)$, then moved to $(1, 7)$, and $3 + 4 = 7$."
       }
      ],
      "marks": 1
@@ -4292,14 +4884,33 @@ window.UNITS.a1={
        "text": "Write the equation of $g$.",
        "sol": [
         {
+         "p": "Apply the three changes to $y = x^2$ one at a time, in the order given."
+        },
+        {
          "w": "$y = -x^2$",
          "r": "Reflect in the $x$-axis: multiply the output by $-1$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Reflection in the x-axis",
+           "$y = -f(x)$",
+           "$f(x) = x^2$"
+          ]
+         ],
+         "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
         },
         {
          "w": "$y = -(x - 3)^2$",
          "r": "Shift right $3$: replace $x$ with $x - 3$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "$h = 3$"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
          "w": "$g(x) = -(x - 3)^2 + 5$",
@@ -4308,6 +4919,9 @@ window.UNITS.a1={
         },
         {
          "n": "The expanded form $g(x) = -x^2 + 6x - 4$ is also correct."
+        },
+        {
+         "k": "The point $(1, 1)$ goes to $(1, -1)$, then to $(4, 4)$, and $g(4) = -1 + 5 = 4$."
         }
        ],
        "ans": "$g(x) = -(x - 3)^2 + 5$"
@@ -4318,18 +4932,40 @@ window.UNITS.a1={
        "text": "State the vertex of $g$ and whether it is a maximum or a minimum.",
        "sol": [
         {
+         "p": "The form from part (a) shows the vertex, and its sign shows which way the parabola opens."
+        },
+        {
          "w": "Vertex $(3, 5)$",
-         "r": "In $a(x - h)^2 + k$ the vertex is $(h, k)$. You can also move $(0, 0)$ right $3$ and up $5$.",
-         "m": "A1"
+         "r": "You can also move $(0, 0)$ right $3$ and up $5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = -1$, $h = 3$, $k = 5$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "w": "Maximum",
-         "r": "$a = -1$ is negative, so the parabola opens downward and the vertex is the highest point.",
-         "m": "A1"
+         "r": "The parabola opens downward, so the vertex is the highest point.",
+         "m": "A1",
+         "rules": [
+          [
+           "Which way a parabola opens",
+           "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+           "$a = -1$"
+          ]
+         ],
+         "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
         },
         {
          "f": "[[plot -4 8 -5 8 | grid | fd x^2 | fn -(x-3)^2+5 | pt 3,5 n (3, 5)]]",
          "c": "The dashed graph is f and the solid graph is g."
+        },
+        {
+         "k": "A step to each side is lower: $g(2) = 4$ and $g(4) = 4$."
         }
        ],
        "ans": "$(3, 5)$, a maximum"
@@ -4350,14 +4986,28 @@ window.UNITS.a1={
        "text": "$y = f(x - 2) + 1$",
        "sol": [
         {
-         "w": "$x$: $6 + 2 = 8$, $\\; y$: $-4 + 1 = -3$",
+         "p": "Work out which input makes $f$ receive $6$, the only input you know. Then change the output."
+        },
+        {
+         "w": "$x = 6 + 2 = 8$, and $y = -4 + 1 = -3$",
          "r": "$f(x - 2)$ shifts right $2$, and $+1$ shifts up $1$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "$h = 2$, $k = 1$"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
          "w": "$(8, -3)$",
          "r": "Write the new point.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 8$ the new function is $f(6) + 1 = -4 + 1 = -3$."
         }
        ],
        "ans": "$(8, -3)$"
@@ -4368,14 +5018,28 @@ window.UNITS.a1={
        "text": "$y = -3f(x)$",
        "sol": [
         {
+         "p": "The $-3$ is outside $f$, so it changes only the height of the point."
+        },
+        {
          "w": "$x = 6$ is unchanged",
-         "r": "The multiplication is outside the function, so it acts only on $y$.",
+         "r": "The multiplication acts on the output alone.",
          "m": "M1"
         },
         {
          "w": "$y = -3f(6) = -3(-4) = 12$, so the point is $(6, 12)$",
          "r": "Multiply the $y$-coordinate by $-3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "the number outside $f$ is $-3$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+        },
+        {
+         "k": "The height was below the axis and the factor is negative, so it should now be above, three times as far."
         }
        ],
        "ans": "$(6, 12)$"
@@ -4386,9 +5050,20 @@ window.UNITS.a1={
        "text": "$y = 2f(3x) - 5$",
        "sol": [
         {
+         "p": "The point tells you only $f(6) = -4$. So first choose $x$ to make the input of $f$ equal to $6$."
+        },
+        {
          "w": "$3x = 6$",
-         "r": "The point tells you only that $f(6) = -4$, so the input of $f$ must be $6$.",
-         "m": "M1"
+         "r": "Make the input of $f$ equal to $6$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "inside $f$ the number is $3$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "$x = 2$",
@@ -4403,7 +5078,15 @@ window.UNITS.a1={
         {
          "w": "$y = 2(-4) - 5 = -8 - 5 = -13$, so the point is $(2, -13)$",
          "r": "Use $f(6) = -4$. Multiply before you subtract.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "$2 \\times (-4)$ comes before taking away $5$"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
         },
         {
          "n": "The $x$-coordinate is divided by $3$, not multiplied by $3$."
@@ -4411,6 +5094,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -1 10 -15 14 | pt 6,-4 s (6, −4) | pt 8,-3 ne a | pt 6,12 ne b | pt 2,-13 e c | arr 6,-4 7.8,-3.1 | arr 6,-4 6,11.3 | arr 6,-4 2.2,-12.6]]",
          "c": "The point (6, −4) and its image in each part."
+        },
+        {
+         "k": "Undo the changes: $(-13 + 5) \\div 2 = -4$, and $3 \\times 2 = 6$, the original point."
         }
        ],
        "ans": "$(2, -13)$"
@@ -4431,17 +5117,36 @@ window.UNITS.a1={
        "text": "Write $f(x)$ in vertex form.",
        "sol": [
         {
+         "p": "Vertex form has $x$ inside one square. The $2$ in front must come out of the $x$-terms first."
+        },
+        {
          "h": "Method 1: Complete the square"
         },
         {
          "w": "$f(x) = 2(x^2 - 6x) + 11$",
          "r": "Take $2$ out of the first two terms.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "read from right to left, with $2$ outside"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$f(x) = 2(x^2 - 6x + 9 - 9) + 11$",
          "r": "Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$ inside the bracket.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -6$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$f(x) = 2(x - 3)^2 - 18 + 11$",
@@ -4457,9 +5162,17 @@ window.UNITS.a1={
          "h": "Method 2: Find the vertex first"
         },
         {
-         "w": "$h = -\\dfrac{b}{2a} = -\\dfrac{-12}{2(2)} = 3$",
-         "r": "Substitute $a = 2$ and $b = -12$ into the axis of symmetry formula.",
-         "m": "M1"
+         "w": "$h = -\\dfrac{-12}{2(2)} = 3$",
+         "r": "Find the axis of symmetry.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = 2$, $b = -12$, and $h$ is its $x$-value"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$k = f(3) = 2(3)^2 - 12(3) + 11 = 18 - 36 + 11 = -7$",
@@ -4468,8 +5181,22 @@ window.UNITS.a1={
         },
         {
          "w": "$f(x) = 2(x - 3)^2 - 7$",
-         "r": "Write $a(x - h)^2 + k$ with $a = 2$.",
-         "m": "A1"
+         "r": "Put the values into the form.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = 2$, $h = 3$, $k = -7$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "At $x = 0$ the new form gives $2(9) - 7 = 11$, the constant term of the original."
         }
        ],
        "ans": "$f(x) = 2(x - 3)^2 - 7$"
@@ -4480,19 +5207,46 @@ window.UNITS.a1={
        "text": "Describe, in order, transformations that change $y = x^2$ into $y = f(x)$.",
        "sol": [
         {
+         "p": "Each number in the vertex form is one change to $y = x^2$. Deal with the multiplication before the shift down."
+        },
+        {
          "w": "Vertical stretch by a factor of $2$: $\\; y = 2x^2$",
-         "r": "Compare $f(x) = 2(x - 3)^2 - 7$ with $a(x - h)^2 + k$. The $2$ multiplies the output.",
-         "m": "A1"
+         "r": "The $2$ multiplies the output.",
+         "m": "A1",
+         "rules": [
+          [
+           "Stretching a graph",
+           "$y = a\\,f(x)$: $|a| > 1$ stretches it, $0 < |a| < 1$ flattens it",
+           "$a = 2$"
+          ]
+         ],
+         "y": "Every height is multiplied by $a$ while the inputs stay where they are."
         },
         {
          "w": "Shift right $3$: $\\; y = 2(x - 3)^2$",
-         "r": "$x$ is replaced by $x - 3$.",
-         "m": "A1"
+         "r": "Replace $x$ with $x - 3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "$h = 3$"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
          "w": "Shift down $7$: $\\; y = 2(x - 3)^2 - 7$",
-         "r": "$7$ is subtracted from the output.",
-         "m": "A1"
+         "r": "Subtract $7$ from the output.",
+         "m": "A1",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "$k = -7$"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
          "n": "The shift down must come after the stretch. Otherwise the $7$ would be doubled too."
@@ -4500,6 +5254,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -3 7 -9 11 | fd x^2 | fn 2(x-3)^2-7 | pt 0,0 sw | pt 3,-7 s (3, −7)]]",
          "c": "The dashed graph is y = x²."
+        },
+        {
+         "k": "The point $(1, 1)$ goes to $(1, 2)$, then $(4, 2)$, then $(4, -5)$, and $f(4) = -5$."
         }
        ],
        "ans": "Vertical stretch by $2$, then right $3$ and down $7$"
@@ -4510,17 +5267,36 @@ window.UNITS.a1={
        "text": "The graph of $f$ is shrunk horizontally by a factor of $\\tfrac12$ to give $h$. Find the vertex of $h$.",
        "sol": [
         {
+         "p": "A horizontal shrink changes only $x$-values. Either move the vertex, or rewrite the equation."
+        },
+        {
          "h": "Method 1: Move the vertex"
         },
         {
          "w": "The vertex of $f$ is $(3, -7)$",
          "r": "Use the vertex form from part (a).",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = 2$, $h = 3$, $k = -7$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "w": "$\\left(\\tfrac12 \\times 3, \\; -7\\right)$",
-         "r": "A horizontal shrink by a factor of $\\tfrac12$ multiplies each $x$-coordinate by $\\tfrac12$ and keeps $y$.",
-         "m": "M1"
+         "r": "Multiply the $x$-coordinate by $\\tfrac12$ and keep $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "inside the function the number is $2$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "$\\left(\\tfrac32, -7\\right)$",
@@ -4528,21 +5304,43 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "h": "Method 2: Find the equation of $h$"
+         "h": "Method 2: Find the new equation"
         },
         {
-         "w": "$h(x) = f(2x) = 2(2x - 3)^2 - 7$",
+         "w": "$f(2x) = 2(2x - 3)^2 - 7$",
          "r": "Replace $x$ with $2x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "inside the function the number is $2$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "$2x - 3 = 0$ gives $x = \\tfrac32$, so the vertex is $\\left(\\tfrac32, -7\\right)$",
          "r": "The square is $0$ at the vertex.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = 2x - 3$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
+        },
+        {
+         "h": "Then"
         },
         {
          "f": "[[plot -2 7 -9 11 | fd 2(x-3)^2-7 | fn 2(2x-3)^2-7 | pt 1.5,-7 s (3/2, −7)]]",
          "c": "The dashed graph is f and the solid graph is h."
+        },
+        {
+         "k": "At $x = \\tfrac32$ the value is $f(3) = -7$, the old lowest value."
         }
        ],
        "ans": "$\\left(\\tfrac32, -7\\right)$"
@@ -4576,17 +5374,20 @@ window.UNITS.a1={
       {
        "t": "$g(x) - f(x)$",
        "fb": "This is negative on the interval, and a distance is not negative.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted in the wrong order, which gives a negative value."
       },
       {
        "t": "$f(x) + g(x)$",
        "fb": "Adding heights does not measure the gap between them.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two heights instead of finding the gap."
       },
       {
        "t": "$f(4) - f(0)$",
        "fb": "This compares two points on the same graph.",
-       "ok": false
+       "ok": false,
+       "y": "Compared two points of one graph, not the two graphs."
       },
       {
        "t": "$f(x) - g(x)$",
@@ -4596,12 +5397,22 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "w": "Upper height $= f(x)$ and lower height $= g(x)$",
-       "r": "On $0 \\le x \\le 4$ the graph of $f$ is above the graph of $g$."
+       "p": "A distance between two graphs is measured straight up and down. Decide which height is the larger one."
       },
       {
        "w": "$d(x) = f(x) - g(x)$",
-       "r": "Subtract the lower height from the upper height at the same $x$. The result is positive."
+       "r": "Subtract the lower height from the upper height at the same $x$.",
+       "rules": [
+        [
+         "Vertical distance",
+         "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+         "the upper graph is $f$ and the lower one is $g$"
+        ]
+       ],
+       "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
+      },
+      {
+       "k": "In the picture at $x = 0$ the heights are $5$ and $2$, and $5 - 2 = 3$ is positive."
       }
      ],
      "marks": 1
@@ -4620,31 +5431,56 @@ window.UNITS.a1={
       {
        "t": "At the vertex of the upper parabola",
        "fb": "The lower graph is changing too, so the gap can be greatest somewhere else.",
-       "ok": false
+       "ok": false,
+       "y": "Looked at one graph only instead of the gap."
       },
       {
        "t": "$x = 3$",
        "fb": "That is half of the width $6$. Start from $x = 1$ and add $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Took half of the width without adding it to where the interval starts."
       },
       {
        "t": "$x = 7$",
        "fb": "The graphs meet there, so the distance is $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose an end, where the two graphs meet."
       }
      ],
      "sol": [
+      {
+       "p": "The graphs meet at both ends, so the distance is $0$ there. A quadratic is symmetric about the point halfway between its zeros."
+      },
       {
        "f": "[[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 ; 1 7 | fn 0.5(x-4)^2+2.9 ; 1 7 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]]",
        "c": "An example. The greatest distance is halfway between the two meeting points."
       },
       {
        "w": "$d(1) = 0$ and $d(7) = 0$",
-       "r": "The graphs meet at these points, so the distance is $0$ there. They are the roots of $d$."
+       "r": "The graphs meet at these points. They are the roots of $d$.",
+       "rules": [
+        [
+         "Vertical distance",
+         "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+         "it is $0$ where the graphs meet"
+        ]
+       ],
+       "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
       },
       {
        "w": "$x = \\dfrac{1 + 7}{2} = 4$",
-       "r": "The vertex of a quadratic is halfway between its roots."
+       "r": "The greatest value is at the vertex, halfway between the roots.",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = 1$, $q = 7$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+      },
+      {
+       "k": "With $d(x) = (x - 1)(7 - x)$, the values at $3$, $4$ and $5$ are $8$, $9$ and $8$."
       }
      ],
      "marks": 1
@@ -4658,12 +5494,14 @@ window.UNITS.a1={
       {
        "t": "$-2x^2 - 4x + 10$",
        "fb": "Change the sign of every term of $g$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the minus sign on $4x$ after subtracting."
       },
       {
        "t": "$-4x + 10$",
        "fb": "$-x^2 - x^2 = -2x^2$, so the squares do not cancel.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the sign change on the $x^2$ term, so the squares cancelled."
       },
       {
        "t": "$-2x^2 + 4x + 10$",
@@ -4673,21 +5511,44 @@ window.UNITS.a1={
       {
        "t": "$2x^2 - 4x - 10$",
        "fb": "This is $g(x) - f(x)$.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted in the other order."
       }
      ],
      "sol": [
+      {
+       "p": "Subtract the whole of $g$. Brackets make sure that the minus sign reaches both of its terms."
+      },
       {
        "w": "$d(x) = (10 - x^2) - (x^2 - 4x)$",
        "r": "Write each function in brackets."
       },
       {
        "w": "$d(x) = 10 - x^2 - x^2 + 4x$",
-       "r": "Subtracting changes the sign of both terms of $g$."
+       "r": "The minus sign changes both signs inside the second bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "the bracket is multiplied by $-1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$d(x) = -2x^2 + 4x + 10$",
-       "r": "Combine like terms."
+       "r": "Combine like terms.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$p = -1$ and $q = -1$, with $x^2$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 1$: $f(1) - g(1) = 9 - (-3) = 12$, and $-2 + 4 + 10 = 12$."
       }
      ],
      "marks": 1
@@ -4701,7 +5562,8 @@ window.UNITS.a1={
       {
        "t": "At $x = 3$",
        "fb": "This is the middle of the domain, not the vertex.",
-       "ok": false
+       "ok": false,
+       "y": "Took the middle of the domain as the answer."
       },
       {
        "t": "At $x = 4$",
@@ -4711,30 +5573,54 @@ window.UNITS.a1={
       {
        "t": "At $x = 5$",
        "fb": "This is the vertex, but it is not in the domain $2 \\le x \\le 4$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the vertex although it is outside the domain."
       },
       {
        "t": "At $x = 2$",
        "fb": "$d(2) = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the end where the distance is $0$."
       }
      ],
      "sol": [
+      {
+       "p": "Find the vertex, then check whether it is inside the domain. If it is not, look at the two ends."
+      },
       {
        "f": "[[plot 0 9 0 11 | fd -x^2+10x-16 ; 2 8 | fn -x^2+10x-16 ; 2 4 | pt 4,8 nw (4, 8) | pt 5,9 n (5, 9) | xl x | yl d(x)]]",
        "c": "The solid part is the allowed domain. The vertex at x = 5 is outside it."
       },
       {
-       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-1)} = 5$",
-       "r": "Find the vertex. It is outside the domain $2 \\le x \\le 4$."
+       "w": "$x = -\\dfrac{10}{2(-1)} = 5$",
+       "r": "Find the vertex. It is outside $2 \\le x \\le 4$.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -1$, $b = 10$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
       },
       {
        "w": "$d(2) = -4 + 20 - 16 = 0$ and $d(4) = -16 + 40 - 16 = 8$",
-       "r": "The greatest value must then be at an endpoint, so find both."
+       "r": "The greatest value must then be at an end, so find both."
       },
       {
        "w": "$x = 4$",
-       "r": "The distance increases all the way to $x = 4$."
+       "r": "The distance increases all the way to $x = 4$.",
+       "rules": [
+        [
+         "Increasing and decreasing",
+         "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+         "it rises up to the vertex at $x = 5$"
+        ]
+       ],
+       "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+      },
+      {
+       "k": "A point between gives less: $d(3) = 5$, below $8$."
       }
      ],
      "marks": 1
@@ -4752,22 +5638,49 @@ window.UNITS.a1={
        "text": "Find the $x$-values where the graphs meet.",
        "sol": [
         {
+         "p": "The graphs meet where both functions give the same height, so set them equal."
+        },
+        {
          "h": "Method 1: Factor"
         },
         {
          "w": "$x^2 = x + 6$, so $x^2 - x - 6 = 0$",
-         "r": "At a meeting point $g(x) = f(x)$. Move every term to one side.",
-         "m": "M1"
+         "r": "Move every term to one side.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = x + 6$, $g(x) = x^2$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$(x - 3)(x + 2) = 0$",
-         "r": "Find two numbers with product $-6$ and sum $-1$: they are $-3$ and $2$.",
-         "m": ""
+         "r": "The numbers $-3$ and $2$ have product $-6$ and sum $-1$.",
+         "m": "",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -3$, $q = 2$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = -2$ and $x = 3$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $x - 3$ and $x + 2$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "h": "Method 2: Graphing calculator"
@@ -4775,12 +5688,26 @@ window.UNITS.a1={
         {
          "w": "$y_1 = x + 6$ and $y_2 = x^2$",
          "r": "Graph both functions.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = x + 6$, $g(x) = x^2$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$x = -2$ and $x = 3$",
          "r": "Use G-Solv, then INTSECT, for each point.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Both graphs give $4$ at $x = -2$ and $9$ at $x = 3$."
         }
        ],
        "ans": "$x = -2$ and $x = 3$"
@@ -4791,17 +5718,36 @@ window.UNITS.a1={
        "text": "Find the greatest vertical distance between the graphs for $-2 \\le x \\le 3$.",
        "sol": [
         {
-         "w": "$d(x) = f(x) - g(x) = x + 6 - x^2$",
-         "r": "The line is above the parabola here: at $x = 0$ the heights are $6$ and $0$. Subtract lower from upper.",
-         "m": "M1"
+         "p": "Write the gap as one function, upper minus lower. Its greatest value is at the vertex of a parabola that opens downward."
+        },
+        {
+         "w": "$d(x) = x + 6 - x^2$",
+         "r": "The line is above here: at $x = 0$ the heights are $6$ and $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Vertical distance",
+           "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+           "upper $x + 6$, lower $x^2$"
+          ]
+         ],
+         "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
         },
         {
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{1}{2(-1)} = 0.5$",
-         "r": "Substitute $a = -1$ and $b = 1$. The vertex is inside the domain.",
-         "m": "A1"
+         "w": "$x = -\\dfrac{1}{2(-1)} = 0.5$",
+         "r": "Find the vertex. It is inside the domain.",
+         "m": "A1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -1$, $b = 1$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$d(0.5) = 0.5 + 6 - 0.5^2 = 6.25$",
@@ -4814,12 +5760,28 @@ window.UNITS.a1={
         {
          "w": "$d(x) = -(x^2 - x) + 6 = -\\left(x - \\tfrac12\\right)^2 + \\tfrac14 + 6$",
          "r": "Take out $-1$, then halve $-1$ and square it: $\\tfrac14$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -1$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "Greatest distance $6.25$, at $x = 0.5$",
          "r": "The squared term is $0$ at best.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = x - \\tfrac12$, and here it is subtracted"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "h": "Method 3: Graphing calculator"
@@ -4827,7 +5789,15 @@ window.UNITS.a1={
         {
          "w": "Maximum at $x = 0.5$",
          "r": "Graph $y = x + 6 - x^2$ and use G-Solv, then MAX.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward, so look for the maximum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "Greatest distance $6.25$",
@@ -4835,11 +5805,17 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "n": "The question asks for the distance, $6.25$, not the value of $x$."
         },
         {
          "f": "[[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
          "c": ""
+        },
+        {
+         "k": "Nearby gaps are smaller: $d(0) = 6$ and $d(1) = 6$."
         }
        ],
        "ans": "$6.25$"
@@ -4860,12 +5836,23 @@ window.UNITS.a1={
        "text": "Find the $x$-values where the graphs meet.",
        "sol": [
         {
+         "p": "The graphs meet where the two functions are equal. Set them equal and simplify before factoring."
+        },
+        {
          "h": "Method 1: Factor"
         },
         {
          "w": "$-x^2 + 6x + 1 = x^2 - 4x + 9$",
          "r": "Set $f(x) = g(x)$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = -x^2 + 6x + 1$, $g(x) = x^2 - 4x + 9$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$-2x^2 + 10x - 8 = 0$",
@@ -4875,12 +5862,28 @@ window.UNITS.a1={
         {
          "w": "$x^2 - 5x + 4 = 0$, so $(x - 1)(x - 4) = 0$",
          "r": "Divide by $-2$, then factor.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -1$, $q = -4$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 1$ and $x = 4$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $x - 1$ and $x - 4$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "h": "Method 2: Graphing calculator"
@@ -4888,12 +5891,26 @@ window.UNITS.a1={
         {
          "w": "$y_1 = -x^2 + 6x + 1$ and $y_2 = x^2 - 4x + 9$",
          "r": "Graph both functions.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = -x^2 + 6x + 1$, $g(x) = x^2 - 4x + 9$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$x = 1$ and $x = 4$",
          "r": "Use G-Solv, then INTSECT, for each point.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Both functions give $6$ at $x = 1$ and $9$ at $x = 4$."
         }
        ],
        "ans": "$x = 1$ and $x = 4$"
@@ -4904,22 +5921,41 @@ window.UNITS.a1={
        "text": "Find the greatest vertical distance between the graphs for $1 \\le x \\le 4$.",
        "sol": [
         {
+         "p": "First find which graph is on top. Then subtract to get one quadratic, and find its highest point."
+        },
+        {
          "w": "$f(2) = 9$ and $g(2) = 5$",
-         "r": "Test a value between $1$ and $4$ to see which graph is above. Here it is $f$.",
+         "r": "Test a value between $1$ and $4$. Here $f$ is above.",
          "m": ""
         },
         {
          "w": "$d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$",
          "r": "Subtract the lower function in brackets.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Vertical distance",
+           "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+           "upper $f(x)$, lower $g(x)$"
+          ]
+         ],
+         "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
         },
         {
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-2)} = 2.5$",
-         "r": "Substitute $a = -2$ and $b = 10$. This is halfway between $1$ and $4$, as expected.",
-         "m": "A1"
+         "w": "$x = -\\dfrac{10}{2(-2)} = 2.5$",
+         "r": "Find the vertex. It is halfway between $1$ and $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -2$, $b = 10$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$d(2.5) = -2(6.25) + 25 - 8 = 4.5$",
@@ -4932,7 +5968,15 @@ window.UNITS.a1={
         {
          "w": "Maximum at $x = 2.5$",
          "r": "Graph $y = -2x^2 + 10x - 8$ and use G-Solv, then MAX.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward, so look for the maximum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "Greatest distance $4.5$",
@@ -4940,8 +5984,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
          "c": ""
+        },
+        {
+         "k": "The gap at $x = 2$ and at $x = 3$ is $4$, a little less than $4.5$."
         }
        ],
        "ans": "$4.5$"
@@ -4962,14 +6012,36 @@ window.UNITS.a1={
        "text": "Write the vertical distance $d(x)$ from the road to the cable.",
        "sol": [
         {
+         "p": "The distance is measured straight up, from the lower curve to the higher one. The cable is the higher one."
+        },
+        {
          "w": "$d(x) = (0.02x^2 + 0.4x + 6) - 0.1x^2$",
-         "r": "The cable is above the road, so subtract the road from the cable.",
-         "m": "M1"
+         "r": "Subtract the road from the cable.",
+         "m": "M1",
+         "rules": [
+          [
+           "Vertical distance",
+           "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+           "the cable is above the road"
+          ]
+         ],
+         "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
         },
         {
          "w": "$d(x) = -0.08x^2 + 0.4x + 6$",
          "r": "Combine $0.02x^2 - 0.1x^2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$p = 0.02$ and $q = -0.1$, with $x^2$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "At $x = 0$ the road is at $0$ m and the cable at $6$ m, and $d(0) = 6$."
         }
        ],
        "ans": "$d(x) = -0.08x^2 + 0.4x + 6$"
@@ -4980,12 +6052,23 @@ window.UNITS.a1={
        "text": "Find the greatest distance.",
        "sol": [
         {
+         "p": "The distance is a parabola that opens downward, so its greatest value is at the vertex, if that lies in $0 \\le x \\le 10$."
+        },
+        {
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{0.4}{2(-0.08)} = 2.5$",
-         "r": "Substitute $a = -0.08$ and $b = 0.4$. It is inside $0 \\le x \\le 10$.",
-         "m": "M1"
+         "w": "$x = -\\dfrac{0.4}{2(-0.08)} = 2.5$",
+         "r": "Find the vertex. It is inside $0 \\le x \\le 10$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -0.08$, $b = 0.4$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$d(2.5) = -0.08(6.25) + 0.4(2.5) + 6 = -0.5 + 1 + 6 = 6.5$ m",
@@ -4998,12 +6081,26 @@ window.UNITS.a1={
         {
          "w": "$y = -0.08x^2 + 0.4x + 6$ for $0 \\le x \\le 10$",
          "r": "Graph the distance function and use G-Solv, then MAX.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward, so look for the maximum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "$6.5$ m",
          "r": "Read the $y$-coordinate of the maximum $(2.5, 6.5)$.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "The distance is less at both ends: $d(0) = 6$ and $d(10) = 2$."
         }
        ],
        "ans": "$6.5$ m"
@@ -5014,9 +6111,20 @@ window.UNITS.a1={
        "text": "A truck is $4$ m high. For what values of $x$ is there **not** enough space under the cable?",
        "sol": [
         {
+         "p": "The truck fits only where the gap is at least its height. So solve \"gap less than $4$\", inside the road's domain."
+        },
+        {
          "w": "$-0.08x^2 + 0.4x + 6 < 4$",
-         "r": "There is not enough space when the distance is less than the height of the truck.",
-         "m": "M1"
+         "r": "Not enough space means a distance below $4$ m.",
+         "m": "M1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"less than\" means $<$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
         },
         {
          "h": "Method 1: Quadratic formula"
@@ -5028,18 +6136,34 @@ window.UNITS.a1={
         },
         {
          "w": "$x = \\dfrac{-0.4 \\pm \\sqrt{0.4^2 - 4(-0.08)(2)}}{2(-0.08)} = \\dfrac{-0.4 \\pm \\sqrt{0.8}}{-0.16}$",
-         "r": "Substitute $a = -0.08$, $b = 0.4$ and $c = 2$.",
-         "m": ""
+         "r": "Substitute into the formula.",
+         "m": "",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -0.08$, $b = 0.4$, $c = 2$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = 8.09$ $(8.09016\\ldots)$ or $x = -3.09$",
-         "r": "Evaluate. Reject the negative value, because $0 \\le x \\le 10$.",
+         "r": "Reject the negative value, because $0 \\le x \\le 10$.",
          "m": "A1"
         },
         {
          "w": "$8.09 < x \\le 10$",
-         "r": "The parabola opens downward, so the distance is below $4$ m after this point. The road ends at $x = 10$.",
-         "m": "A1"
+         "r": "The distance is below $4$ m after this point, up to the end of the road.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "$a = -0.08$, so it is negative outside its roots"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
          "h": "Method 2: Graphing calculator"
@@ -5047,7 +6171,15 @@ window.UNITS.a1={
         {
          "w": "$x = 8.09$ $(8.09016\\ldots)$",
          "r": "Graph $y_1 = d(x)$ and $y_2 = 4$, and use G-Solv, then INTSECT.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = d(x)$, $g(x) = 4$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$8.09 < x \\le 10$",
@@ -5055,8 +6187,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot 0 11 0 8 | fd -0.08x^2+0.4x+6 ; 0 10 | fn -0.08x^2+0.4x+6 ; 8.09 10 | ha 4 | pt 2.5,6.5 n (2.5, 6.5) | pt 8.09,4 ne x = 8.09 | xl x (m) | yl gap d (m)]]",
          "c": "The solid part of the graph is below 4 m."
+        },
+        {
+         "k": "At the end of the road $d(10) = 2$ m, too low for the truck, while $d(8) = 4.08$ m is just enough."
         }
        ],
        "ans": "$8.09 < x \\le 10$"
