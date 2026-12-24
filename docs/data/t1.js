@@ -1829,8 +1829,7 @@ window.UNITS.t1={
          "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
          ""
         ]
-       ],
-       "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+       ]
       },
       {
        "k": "$f(-3) = 5$ and $f(-1) = -3$: moving right, the value goes down."

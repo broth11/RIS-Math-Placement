@@ -359,12 +359,14 @@ window.UNITS.e10={
       {
        "t": "$9x^5$",
        "fb": "Multiply the exponents, and $3^3 = 27$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $3$ by $3$ and added the exponents."
       },
       {
        "t": "$3x^6$",
        "fb": "The $3$ is raised to the power too.",
-       "ok": false
+       "ok": false,
+       "y": "Raised only the variable part and left the $3$ alone."
       },
       {
        "t": "$27x^6$",
@@ -374,13 +376,33 @@ window.UNITS.e10={
       {
        "t": "$27x^5$",
        "fb": "A power of a power multiplies the exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Added the exponents where a power of a power multiplies them."
       }
      ],
      "sol": [
       {
+       "p": "The outside exponent belongs to every factor inside the bracket."
+      },
+      {
        "w": "$(3x^2)^3 = 3^3 \\cdot x^{2 \\cdot 3} = 27x^6$",
-       "r": "Raise each factor to the power."
+       "r": "Raise each factor to the power.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "the factors are $3$ and $x^2$"
+        ],
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(x^2)^3 = x^6$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\n$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "At $x = 1$ the bracket is $3$, and $3$ cubed is $27$."
       }
      ],
      "marks": 1
@@ -398,19 +420,41 @@ window.UNITS.e10={
        "text": "Simplify $(2x^2)^3 \\cdot x$.",
        "sol": [
         {
+         "p": "Deal with the bracket first, then combine the two powers of $x$."
+        },
+        {
          "w": "$(2x^2)^3 = 8x^6$",
          "r": "Raise each factor to the power $3$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$2^3 = 8$ and $(x^2)^3 = x^6$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "w": "$8x^6 \\cdot x = 8x^{6+1}$",
          "r": "Add the exponents of $x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "a lone $x$ is $x^1$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$8x^7$",
          "r": "Write the single power.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 1$ both the start and the answer equal $8$."
         }
        ],
        "ans": "$8x^7$"
@@ -421,6 +465,9 @@ window.UNITS.e10={
        "text": "Which is larger, $2^5$ or $5^2$?",
        "sol": [
         {
+         "p": "Swapping base and exponent changes the value, so work out both."
+        },
+        {
          "w": "$2^5 = 32$ and $5^2 = 25$",
          "r": "Work out both.",
          "m": "M1"
@@ -429,6 +476,9 @@ window.UNITS.e10={
          "w": "$2^5$",
          "r": "Compare.",
          "m": "A1"
+        },
+        {
+         "k": "Five $2$s are multiplied on one side, two $5$s on the other."
         }
        ],
        "ans": "$2^5$"
@@ -819,19 +869,49 @@ window.UNITS.e10={
        "text": "Simplify $\\dfrac{4^5 \\cdot 4^{-2}}{4^4}$ and write it as a fraction.",
        "sol": [
         {
+         "p": "Simplify the top to one power of $4$, then divide by the bottom."
+        },
+        {
          "w": "$4^5 \\cdot 4^{-2} = 4^3$",
          "r": "Add the exponents on top.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$5 + (-2) = 3$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$\\dfrac{4^3}{4^4} = 4^{-1}$",
          "r": "Subtract the exponents.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$3 - 4 = -1$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$\\dfrac14$",
          "r": "Write a positive exponent.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$4^{-1} = \\dfrac14$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "k": "The bottom has one more factor of $4$ than the top."
         }
        ],
        "ans": "$\\dfrac14$"
@@ -842,14 +922,33 @@ window.UNITS.e10={
        "text": "Order $3^{-2}$, $3^0$ and $2^{-3}$ from smallest.",
        "sol": [
         {
+         "p": "Turn each power into an ordinary number so they can be compared."
+        },
+        {
          "w": "$3^{-2} = \\tfrac19$, $3^0 = 1$, $2^{-3} = \\tfrac18$",
          "r": "Evaluate each.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$3^{-2}$ and $2^{-3}$ are fractions"
+          ],
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           "$3^0 = 1$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$.\n$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
         },
         {
          "w": "$3^{-2}, 2^{-3}, 3^0$",
          "r": "Compare the values.",
          "m": "A1"
+        },
+        {
+         "k": "A ninth is a smaller share than an eighth."
         }
        ],
        "ans": "$3^{-2}, 2^{-3}, 3^0$"
@@ -882,12 +981,14 @@ window.UNITS.e10={
       {
        "t": "$0.47 \\times 10^6$",
        "fb": "$0.47$ is less than $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Let the first number drop below $1$."
       },
       {
        "t": "$47 \\times 10^4$",
        "fb": "$47$ is not less than $10$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept two digits before the decimal point."
       },
       {
        "t": "$4.7 \\times 10^5$",
@@ -897,13 +998,28 @@ window.UNITS.e10={
       {
        "t": "$4.7 \\times 5^{10}$",
        "fb": "The base must be $10$.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the base $10$ for another number."
       }
      ],
      "sol": [
       {
+       "p": "Check two things: the size of the number in front, and the base of the power."
+      },
+      {
        "w": "$1 \\le 4.7 < 10$ with base $10$",
-       "r": "Check both conditions."
+       "r": "Check both conditions.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$a = 4.7$ and $n = 5$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "All of the first three equal $470\\,000$, but only one is in the agreed form."
       }
      ],
      "marks": 1
@@ -917,17 +1033,20 @@ window.UNITS.e10={
       {
        "t": "$5.2 \\times 10^{-3}$",
        "fb": "That is $0.0052$.",
-       "ok": false
+       "ok": false,
+       "y": "Counted one place too few."
       },
       {
        "t": "$5.2 \\times 10^4$",
        "fb": "A small number has a negative exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the exponent the wrong sign."
       },
       {
        "t": "$52 \\times 10^{-5}$",
        "fb": "$52$ is not less than $10$.",
-       "ok": false
+       "ok": false,
+       "y": "Left two digits in front of the point."
       },
       {
        "t": "$5.2 \\times 10^{-4}$",
@@ -937,8 +1056,22 @@ window.UNITS.e10={
      ],
      "sol": [
       {
+       "p": "Move the decimal point until one nonzero digit stands in front of it, counting the places."
+      },
+      {
        "w": "$0.00052 = 5.2 \\times 10^{-4}$",
-       "r": "Count the places the point moves."
+       "r": "Count the places the point moves.",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "four places, and the number is small"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "Dividing $5.2$ by $10\\,000$ gives $0.00052$."
       }
      ],
      "marks": 1
@@ -952,12 +1085,14 @@ window.UNITS.e10={
       {
        "t": "Add the exponents and the numbers",
        "fb": "Exponents add only when multiplying.",
-       "ok": false
+       "ok": false,
+       "y": "Added the exponents as well as the front numbers."
       },
       {
        "t": "Multiply the front numbers",
        "fb": "This is for multiplication.",
-       "ok": false
+       "ok": false,
+       "y": "Applied the method for multiplying to a sum."
       },
       {
        "t": "Add the front numbers and keep the power: $7 \\times 10^6$",
@@ -967,13 +1102,28 @@ window.UNITS.e10={
       {
        "t": "Nothing is wrong",
        "fb": "$7 \\times 10^{12}$ is far too large.",
-       "ok": false
+       "ok": false,
+       "y": "Did not test the claim against ordinary numbers."
       }
      ],
      "sol": [
       {
+       "p": "Write both numbers in full and add them."
+      },
+      {
        "w": "$4000000 + 3000000 = 7000000$",
-       "r": "Write the numbers out to check."
+       "r": "Write the numbers out to check.",
+       "rules": [
+        [
+         "Combining like powers of ten",
+         "$p \\times 10^n + q \\times 10^n = (p + q) \\times 10^n$",
+         "four millions and three millions make seven millions"
+        ]
+       ],
+       "y": "Both amounts count the same unit, $10^n$, so only the counts in front are added."
+      },
+      {
+       "k": "The student's answer is a million times too large."
       }
      ],
      "marks": 1
@@ -991,9 +1141,23 @@ window.UNITS.e10={
        "text": "Write $36{,}000$ in scientific notation.",
        "sol": [
         {
+         "p": "Put the point after the first digit and count how far it moved."
+        },
+        {
          "w": "$3.6 \\times 10^4$",
          "r": "Move the point four places left.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$36\\,000$ is $3.6$ ten thousands"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "Ten thousand is $10^4$, and $3.6$ of them make $36\\,000$."
         }
        ],
        "ans": "$3.6 \\times 10^4$"
@@ -1004,9 +1168,23 @@ window.UNITS.e10={
        "text": "Write $2.08 \\times 10^{-3}$ in standard form.",
        "sol": [
         {
+         "p": "A negative exponent means divide by that power of ten."
+        },
+        {
          "w": "$0.00208$",
          "r": "Move the point three places left.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$10^{-3} = \\dfrac{1}{1000}$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "k": "$2.08 \\div 1000$ is two thousandths and a bit."
         }
        ],
        "ans": "$0.00208$"
@@ -1017,14 +1195,28 @@ window.UNITS.e10={
        "text": "Order $7 \\times 10^{-3}$, $2 \\times 10^{-2}$ and $9 \\times 10^{-4}$ from smallest.",
        "sol": [
         {
+         "p": "With one digit in front of the point in each, the power of ten decides the size first."
+        },
+        {
          "w": "Compare the powers of $10$ first",
          "r": "The smaller the exponent, the smaller the number.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "exponents are $-3$, $-2$ and $-4$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
         },
         {
          "w": "$9 \\times 10^{-4}, 7 \\times 10^{-3}, 2 \\times 10^{-2}$",
          "r": "Arrange by exponent.",
          "m": "A1"
+        },
+        {
+         "k": "As decimals they are $0.0009$, $0.007$ and $0.02$."
         }
        ],
        "ans": "$9 \\times 10^{-4}, 7 \\times 10^{-3}, 2 \\times 10^{-2}$"
@@ -1045,9 +1237,20 @@ window.UNITS.e10={
        "text": "Work out $(4 \\times 10^3)(5 \\times 10^6)$ in scientific notation.",
        "sol": [
         {
+         "p": "Multiply the front numbers and the powers separately, then tidy the result."
+        },
+        {
          "w": "$4 \\times 5 = 20$ and $10^3 \\cdot 10^6 = 10^9$",
          "r": "Multiply the numbers and the powers.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$3 + 6 = 9$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$20 \\times 10^9$",
@@ -1057,7 +1260,18 @@ window.UNITS.e10={
         {
          "w": "$2 \\times 10^{10}$",
          "r": "Move the point so the first number is below $10$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$20 = 2 \\times 10^1$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "Four thousand times five million is twenty billion."
         }
        ],
        "ans": "$2 \\times 10^{10}$"
@@ -1068,6 +1282,9 @@ window.UNITS.e10={
        "text": "A school uses $3 \\times 10^5$ sheets of paper in a year of $2 \\times 10^2$ school days. How many per day?",
        "sol": [
         {
+         "p": "Sheets per day means the year's sheets shared out among the school days."
+        },
+        {
          "w": "$\\dfrac{3 \\times 10^5}{2 \\times 10^2}$",
          "r": "Divide the sheets by the days.",
          "m": "M1"
@@ -1075,12 +1292,23 @@ window.UNITS.e10={
         {
          "w": "$1.5 \\times 10^3$",
          "r": "Divide the numbers and subtract the exponents.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$5 - 2 = 3$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$1500$ sheets",
          "r": "Write in standard form.",
          "m": "A1"
+        },
+        {
+         "k": "$1500$ sheets on each of $200$ days is $300\\,000$."
         }
        ],
        "ans": "$1500$"
@@ -1101,6 +1329,9 @@ window.UNITS.e10={
        "text": "How many times wider is the grain than the cell?",
        "sol": [
         {
+         "p": "\"How many times wider\" means divide the larger width by the smaller."
+        },
+        {
          "w": "$\\dfrac{6 \\times 10^{-4}}{2.4 \\times 10^{-5}}$",
          "r": "Divide the larger by the smaller.",
          "m": "M1"
@@ -1108,12 +1339,23 @@ window.UNITS.e10={
         {
          "w": "$2.5 \\times 10^{1}$",
          "r": "Divide the numbers and subtract the exponents.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$-4 - (-5) = 1$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$25$ times",
          "r": "Write the number.",
          "m": "A1"
+        },
+        {
+         "k": "Twenty-five widths of $0.000024$ m make $0.0006$ m."
         }
        ],
        "ans": "$25$ times"
@@ -1124,14 +1366,36 @@ window.UNITS.e10={
        "text": "Write the sum $6 \\times 10^{-4} + 2.4 \\times 10^{-5}$ in scientific notation.",
        "sol": [
         {
+         "p": "Numbers can be added directly only when their powers of ten match."
+        },
+        {
          "w": "$60 \\times 10^{-5} + 2.4 \\times 10^{-5}$",
          "r": "Write both with the same power.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Combining like powers of ten",
+           "$p \\times 10^n + q \\times 10^n = (p + q) \\times 10^n$",
+           "both now count $10^{-5}$"
+          ]
+         ],
+         "y": "Both amounts count the same unit, $10^n$, so only the counts in front are added."
         },
         {
          "w": "$6.24 \\times 10^{-4}$",
          "r": "Add, then adjust.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Scientific notation",
+           "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+           "$62.4 \\times 10^{-5} = 6.24 \\times 10^{-4}$"
+          ]
+         ],
+         "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+        },
+        {
+         "k": "Adding a small cell to a grain barely changes the grain's width."
         }
        ],
        "ans": "$6.24 \\times 10^{-4}$"
@@ -1271,23 +1535,40 @@ window.UNITS.e10={
     {
      "t": "$-52\\,000$",
      "fb": "The exponent sign is not the sign of the number.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the number a minus sign because the exponent has one."
     },
     {
      "t": "$52\\,000$",
      "fb": "A negative exponent gives a small number.",
-     "ok": false
+     "ok": false,
+     "y": "Read the negative exponent as making the number large."
     },
     {
      "t": "$0.000052$",
      "fb": "Move only $4$ places.",
-     "ok": false
+     "ok": false,
+     "y": "Moved the point one place too far."
     }
    ],
    "sol": [
     {
+     "p": "A negative power of ten makes the number smaller, not negative."
+    },
+    {
      "w": "$5.2 \\div 10^4 = 0.00052$",
-     "r": "A negative exponent divides by a power of $10$."
+     "r": "A negative exponent divides by a power of $10$.",
+     "rules": [
+      [
+       "Negative exponent",
+       "$a^{-n} = \\dfrac{1}{a^n}$",
+       "$10^{-4} = \\dfrac{1}{10^4}$"
+      ]
+     ],
+     "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+    },
+    {
+     "k": "Multiplying $0.00052$ by $10\\,000$ brings back $5.2$."
     }
    ],
    "marks": 1,
@@ -1486,6 +1767,9 @@ window.UNITS.e10={
      "text": "A river carries $47\\,000\\,000$ liters in a day. Write it in scientific notation.",
      "sol": [
       {
+       "p": "Move the point until the number in front lies between $1$ and $10$."
+      },
+      {
        "w": "Move the point $7$ places to get $4.7$",
        "r": "The first number must be between $1$ and $10$.",
        "m": "M1"
@@ -1493,7 +1777,18 @@ window.UNITS.e10={
       {
        "w": "$4.7 \\times 10^7$",
        "r": "Count the places moved.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$47\\,000\\,000$ is $4.7$ ten millions"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "Ten million is $10^7$, and $4.7$ of them is $47$ million."
       }
      ],
      "ans": "$4.7 \\times 10^7$"
@@ -1504,14 +1799,28 @@ window.UNITS.e10={
      "text": "Which is greater, $6.1 \\times 10^5$ or $8.4 \\times 10^4$, and by how much?",
      "sol": [
       {
+       "p": "Write both numbers out in full, then subtract."
+      },
+      {
        "w": "$6.1 \\times 10^5 = 610\\,000$ and $8.4 \\times 10^4 = 84\\,000$",
        "r": "Write both in standard form.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "the powers move the point $5$ and $4$ places"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
       },
       {
        "w": "$6.1 \\times 10^5$, by $526\\,000$",
        "r": "Subtract.",
        "m": "A1"
+      },
+      {
+       "k": "The larger power wins even though $8.4$ is greater than $6.1$."
       }
      ],
      "ans": "$6.1 \\times 10^5$, by $5.26 \\times 10^5$"
@@ -1536,6 +1845,9 @@ window.UNITS.e10={
      "text": "Write its volume as one power of $2$.",
      "sol": [
       {
+       "p": "A cube's volume is its edge used three times, so raise the edge to the power $3$."
+      },
+      {
        "w": "$(2^4)^3$",
        "r": "Volume is edge cubed.",
        "m": "M1"
@@ -1543,7 +1855,18 @@ window.UNITS.e10={
       {
        "w": "$2^{12}$ mm³",
        "r": "Multiply the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$4 \\times 3 = 12$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "The edge is $16$ mm, and $16^3 = 4096 = 2^{12}$."
       }
      ],
      "ans": "$2^{12}$"
@@ -1554,14 +1877,36 @@ window.UNITS.e10={
      "text": "The cube is cut into small cubes of edge $2^2$ mm. How many are there?",
      "sol": [
       {
+       "p": "Divide the big volume by the volume of one small cube."
+      },
+      {
        "w": "$\\dfrac{2^{12}}{(2^2)^3} = \\dfrac{2^{12}}{2^6}$",
        "r": "Divide the big volume by the small volume.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(2^2)^3 = 2^6$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
       },
       {
        "w": "$2^6 = 64$",
        "r": "Subtract the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$12 - 6 = 6$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "k": "Four small cubes fit along each edge, and $4^3 = 64$."
       }
      ],
      "ans": "$64$"
@@ -1572,14 +1917,36 @@ window.UNITS.e10={
      "text": "How many times greater is the surface area of the big cube than of one small cube?",
      "sol": [
       {
+       "p": "Each cube has six square faces, so write both surface areas and divide."
+      },
+      {
        "w": "$\\dfrac{6 (2^4)^2}{6 (2^2)^2} = \\dfrac{2^8}{2^4}$",
        "r": "Write each surface area.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(2^4)^2 = 2^8$ and $(2^2)^2 = 2^4$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
       },
       {
        "w": "$2^4 = 16$",
        "r": "Subtract the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$8 - 4 = 4$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "k": "The edge ratio is $4$, and areas grow by $4^2$."
       }
      ],
      "ans": "$16$"
@@ -1605,6 +1972,9 @@ window.UNITS.e10={
      "text": "How far does it travel in $500$ seconds? Write it in scientific notation.",
      "sol": [
       {
+       "p": "Distance is speed multiplied by time, with both numbers in scientific notation."
+      },
+      {
        "w": "$3 \\times 10^8 \\times 5 \\times 10^2$",
        "r": "Multiply speed by time.",
        "m": "M1"
@@ -1612,7 +1982,23 @@ window.UNITS.e10={
       {
        "w": "$1.5 \\times 10^{11}$ m",
        "r": "$15 \\times 10^{10} = 1.5 \\times 10^{11}$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$8 + 2 = 10$"
+        ],
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$15 = 1.5 \\times 10^1$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$.\nEach factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "Five hundred lots of three hundred million is $150$ billion."
       }
      ],
      "ans": "$1.5 \\times 10^{11}$ m"
@@ -1623,6 +2009,9 @@ window.UNITS.e10={
      "text": "Sound travels about $3 \\times 10^2$ m each second. How many times faster is light?",
      "sol": [
       {
+       "p": "Compare the two speeds by dividing."
+      },
+      {
        "w": "$\\dfrac{3 \\times 10^8}{3 \\times 10^2}$",
        "r": "Divide the two speeds.",
        "m": "M1"
@@ -1630,7 +2019,18 @@ window.UNITS.e10={
       {
        "w": "$10^6$",
        "r": "Divide the numbers and subtract the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$8 - 2 = 6$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "k": "A million times $300$ m per second is $300$ million m per second."
       }
      ],
      "ans": "$10^6$ times"
@@ -1766,7 +2166,8 @@ window.UNITS.e10={
     {
      "t": "$0.704 \\times 10^7$",
      "fb": "$0.704$ is less than $1$.",
-     "ok": false
+     "ok": false,
+     "y": "Let the front number fall below $1$."
     },
     {
      "t": "$7.04 \\times 10^6$",
@@ -1776,18 +2177,34 @@ window.UNITS.e10={
     {
      "t": "$7.04 \\cdot 6^{10}$",
      "fb": "The power must be of $10$.",
-     "ok": false
+     "ok": false,
+     "y": "Used a base that is not $10$."
     },
     {
      "t": "$70.4 \\times 10^5$",
      "fb": "$70.4$ is greater than $10$.",
-     "ok": false
+     "ok": false,
+     "y": "Left the front number as large as $70$."
     }
    ],
    "sol": [
     {
+     "p": "Test each choice for the size of the front number and the base of the power."
+    },
+    {
      "w": "$1 \\le 7.04 < 10$ and the power is of $10$",
-     "r": "Check both conditions."
+     "r": "Check both conditions.",
+     "rules": [
+      [
+       "Scientific notation",
+       "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+       "$a = 7.04$ and $n = 6$"
+      ]
+     ],
+     "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+    },
+    {
+     "k": "It stands for $7\\,040\\,000$."
     }
    ],
    "marks": 1,
@@ -1965,6 +2382,9 @@ window.UNITS.e10={
      "text": "A cell is $0.000075$ m wide. Write this in scientific notation.",
      "sol": [
       {
+       "p": "The number is small, so the point moves right and the exponent is negative."
+      },
+      {
        "w": "Move the point $5$ places to get $7.5$",
        "r": "The first number is between $1$ and $10$.",
        "m": "M1"
@@ -1972,7 +2392,18 @@ window.UNITS.e10={
       {
        "w": "$7.5 \\times 10^{-5}$ m",
        "r": "A small number has a negative exponent.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "five places for a number below $1$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "Counting back, the point in $7.5$ moves five places left to give the width."
       }
      ],
      "ans": "$7.5 \\times 10^{-5}$"
@@ -1983,6 +2414,9 @@ window.UNITS.e10={
      "text": "A hair is $9 \\times 10^{-5}$ m wide. Which is wider, the hair or the cell, and by how much?",
      "sol": [
       {
+       "p": "The two widths already share a power of ten, so compare the front numbers."
+      },
+      {
        "w": "$9 \\times 10^{-5} - 7.5 \\times 10^{-5}$",
        "r": "Both use the same power of $10$.",
        "m": "M1"
@@ -1990,7 +2424,18 @@ window.UNITS.e10={
       {
        "w": "The hair, by $1.5 \\times 10^{-5}$ m",
        "r": "Subtract the numbers in front.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Combining like powers of ten",
+         "$p \\times 10^n + q \\times 10^n = (p + q) \\times 10^n$",
+         "$9 - 7.5 = 1.5$"
+        ]
+       ],
+       "y": "Both amounts count the same unit, $10^n$, so only the counts in front are added."
+      },
+      {
+       "k": "Adding $0.000015$ to $0.000075$ gives $0.00009$."
       }
      ],
      "ans": "the hair, by $1.5 \\times 10^{-5}$ m"
@@ -2015,6 +2460,9 @@ window.UNITS.e10={
      "text": "How many times as many layers are there after $9$ folds as after $5$ folds?",
      "sol": [
       {
+       "p": "\"How many times as many\" is a division of the two counts."
+      },
+      {
        "w": "$\\dfrac{2^9}{2^5}$",
        "r": "Divide the two numbers of layers.",
        "m": "M1"
@@ -2022,7 +2470,18 @@ window.UNITS.e10={
       {
        "w": "$2^4 = 16$",
        "r": "Subtract the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$9 - 5 = 4$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "k": "Four more folds double the layers four times."
       }
      ],
      "ans": "$16$"
@@ -2033,6 +2492,9 @@ window.UNITS.e10={
      "text": "Each layer is $2^{-4}$ mm thick. How thick is the paper after $7$ folds?",
      "sol": [
       {
+       "p": "Total thickness is the number of layers times the thickness of one."
+      },
+      {
        "w": "$2^7 \\times 2^{-4}$",
        "r": "Multiply the layers by the thickness.",
        "m": "M1"
@@ -2040,7 +2502,18 @@ window.UNITS.e10={
       {
        "w": "$2^3 = 8$ mm",
        "r": "Add the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$7 + (-4) = 3$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "That is $128$ layers, each a sixteenth of a millimeter."
       }
      ],
      "ans": "$8$ mm"
@@ -2051,14 +2524,28 @@ window.UNITS.e10={
      "text": "Why is $2^{-4}$ not negative?",
      "sol": [
       {
+       "p": "Look at what a negative exponent actually means."
+      },
+      {
        "w": "$2^{-4} = \\dfrac{1}{16}$",
        "r": "Write the negative exponent as a fraction.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 2$ and $n = 4$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "It is one over a positive number, so it is positive",
        "r": "The minus sign is on the exponent, not the number.",
        "m": "R1"
+      },
+      {
+       "k": "Halving $1$ four times never goes below zero."
       }
      ],
      "ans": "it equals $\\dfrac1{16}$"
@@ -2084,6 +2571,9 @@ window.UNITS.e10={
      "text": "How many photos fit on the card?",
      "sol": [
       {
+       "p": "See how many times the size of one photo goes into the card."
+      },
+      {
        "w": "$\\dfrac{3.2 \\times 10^{10}}{4 \\times 10^6}$",
        "r": "Divide the card size by the photo size.",
        "m": "M1"
@@ -2091,7 +2581,18 @@ window.UNITS.e10={
       {
        "w": "$8 \\times 10^3 = 8000$",
        "r": "Divide the numbers and subtract the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$10 - 6 = 4$, then $0.8 \\times 10^4$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "k": "$8000$ photos of $4$ million bytes fill $32$ billion bytes."
       }
      ],
      "ans": "$8000$"
@@ -2102,14 +2603,36 @@ window.UNITS.e10={
      "text": "Each video takes $5 \\times 10^2$ times as much space as a photo. Write the video size in scientific notation.",
      "sol": [
       {
+       "p": "\"Times as much\" means multiply the photo size by the factor."
+      },
+      {
        "w": "$4 \\times 10^6 \\times 5 \\times 10^2 = 20 \\times 10^8$",
        "r": "Multiply the numbers and add the exponents.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$6 + 2 = 8$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$2 \\times 10^9$ bytes",
        "r": "Write the first number between $1$ and $10$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Scientific notation",
+         "$a \\times 10^n$, where $1 \\le a < 10$ and $n$ is an integer",
+         "$20 = 2 \\times 10^1$"
+        ]
+       ],
+       "y": "Each factor of $10$ moves the decimal point one place, so the power records how far it moved."
+      },
+      {
+       "k": "Five hundred photos of $4$ million bytes make $2$ billion bytes."
       }
      ],
      "ans": "$2 \\times 10^9$"

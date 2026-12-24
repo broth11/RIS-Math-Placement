@@ -1198,8 +1198,7 @@ window.UNITS.f4={
          "$m_2 = m_1$",
          "$m_1 = m_2 = 2$"
         ]
-       ],
-       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+       ]
       },
       {
        "k": "Setting them equal gives $3 = -1$, which is never true."

@@ -3151,7 +3151,8 @@ window.UNITS.t4={
            "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
            "the legs are both $10$"
           ]
-         ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$\\tan\\theta = \\dfrac{12}{7.07}$",

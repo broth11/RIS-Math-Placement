@@ -3,50 +3,76 @@
 @@mcq 3 | Which is scientific
 Which number is written in scientific notation?
 * $7.04 \times 10^6$ :: The first number is between $1$ and $10$.
-- $70.4 \times 10^5$ :: $70.4$ is greater than $10$.
-- $0.704 \times 10^7$ :: $0.704$ is less than $1$.
-- $7.04 \cdot 6^{10}$ :: The power must be of $10$.
+- $70.4 \times 10^5$ :: $70.4$ is greater than $10$. ::: Left the front number as large as $70$.
+- $0.704 \times 10^7$ :: $0.704$ is less than $1$. ::: Let the front number fall below $1$.
+- $7.04 \cdot 6^{10}$ :: The power must be of $10$. ::: Used a base that is not $10$.
+~plan Test each choice for the size of the front number and the base of the power.
 >> $1 \le 7.04 < 10$ and the power is of $10$ || Check both conditions.
+~rule Scientific notation | $a = 7.04$ and $n = 6$
+~check It stands for $7\,040\,000$.
 ?? 1<=7.04<10
 @@shared 1 | b-expp-f
 @@shared 2 | b-quot-f
 @@frq 3 | On-level | Small lengths
 (a) [2] A cell is $0.000075$ m wide. Write this in scientific notation.
+~plan The number is small, so the point moves right and the exponent is negative.
 >> Move the point $5$ places to get $7.5$ || The first number is between $1$ and $10$. || M1
 >> $7.5 \times 10^{-5}$ m || A small number has a negative exponent. || A1
+~rule Scientific notation | five places for a number below $1$
+~check Counting back, the point in $7.5$ moves five places left to give the width.
 = $7.5 \times 10^{-5}$
 ?? abs(7.5e-5-0.000075)<1e-12
 (b) [2] A hair is $9 \times 10^{-5}$ m wide. Which is wider, the hair or the cell, and by how much?
+~plan The two widths already share a power of ten, so compare the front numbers.
 >> $9 \times 10^{-5} - 7.5 \times 10^{-5}$ || Both use the same power of $10$. || M1
 >> The hair, by $1.5 \times 10^{-5}$ m || Subtract the numbers in front. || A1
+~rule Combining like powers of ten | $9 - 7.5 = 1.5$
+~check Adding $0.000015$ to $0.000075$ gives $0.00009$.
 = the hair, by $1.5 \times 10^{-5}$ m
 ?? abs(9e-5-7.5e-5-1.5e-5)<1e-12
 @@frq 1,2 | Multistage | Paper folding
 A sheet of paper is folded in half again and again. After $n$ folds there are $2^n$ layers.
 (a) [2] How many times as many layers are there after $9$ folds as after $5$ folds?
+~plan "How many times as many" is a division of the two counts.
 >> $\dfrac{2^9}{2^5}$ || Divide the two numbers of layers. || M1
 >> $2^4 = 16$ || Subtract the exponents. || A1
+~rule Quotient rule | $9 - 5 = 4$
+~check Four more folds double the layers four times.
 = $16$
 ?? 2**9//2**5==16
 (b) [2] Each layer is $2^{-4}$ mm thick. How thick is the paper after $7$ folds?
+~plan Total thickness is the number of layers times the thickness of one.
 >> $2^7 \times 2^{-4}$ || Multiply the layers by the thickness. || M1
 >> $2^3 = 8$ mm || Add the exponents. || A1
+~rule Product rule | $7 + (-4) = 3$
+~check That is $128$ layers, each a sixteenth of a millimeter.
 = $8$ mm
 ?? 2**7*R(1,16)==8
 (c) [2] Why is $2^{-4}$ not negative?
+~plan Look at what a negative exponent actually means.
 >> $2^{-4} = \dfrac{1}{16}$ || Write the negative exponent as a fraction. || M1
+~rule Negative exponent | $a = 2$ and $n = 4$
 >> It is one over a positive number, so it is positive || The minus sign is on the exponent, not the number. || R1
+~skip rule: the second step explains the sign
+~check Halving $1$ four times never goes below zero.
 = it equals $\dfrac1{16}$
 ?? R(2)**-4==R(1,16)
 @@frq 3,1 | Multistage | Data storage
 A photo takes $4 \times 10^6$ bytes. A memory card holds $3.2 \times 10^{10}$ bytes.
 (a) [2] How many photos fit on the card?
+~plan See how many times the size of one photo goes into the card.
 >> $\dfrac{3.2 \times 10^{10}}{4 \times 10^6}$ || Divide the card size by the photo size. || M1
 >> $8 \times 10^3 = 8000$ || Divide the numbers and subtract the exponents. || A1
+~rule Quotient rule | $10 - 6 = 4$, then $0.8 \times 10^4$
+~check $8000$ photos of $4$ million bytes fill $32$ billion bytes.
 = $8000$
 ?? 32*10**9//(4*10**6)==8000
 (b) [2] Each video takes $5 \times 10^2$ times as much space as a photo. Write the video size in scientific notation.
+~plan "Times as much" means multiply the photo size by the factor.
 >> $4 \times 10^6 \times 5 \times 10^2 = 20 \times 10^8$ || Multiply the numbers and add the exponents. || M1
+~rule Product rule | $6 + 2 = 8$
 >> $2 \times 10^9$ bytes || Write the first number between $1$ and $10$. || A1
+~rule Scientific notation | $20 = 2 \times 10^1$
+~check Five hundred photos of $4$ million bytes make $2$ billion bytes.
 = $2 \times 10^9$
 ?? 4*10**6*500==2*10**9

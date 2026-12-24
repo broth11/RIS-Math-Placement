@@ -546,7 +546,8 @@ window.UNITS.f2={
          "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
          "the top of the fraction is $0$"
         ]
-       ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "k": "Two of its points, $(0, 4)$ and $(5, 4)$, are at the same height."

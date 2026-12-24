@@ -183,3 +183,7 @@ Two-way table totals | each row total and column total is the sum of its cells, 
 Choosing a display | parts of a whole: circle graph; change over time: line graph; two numbers for each item: scatter plot | Each graph makes one kind of comparison easy to see, so match it to the question.
 Fair bar graph | the axis starts at $0$ and the bars have equal widths | The eye compares the sizes of bars, so the sizes must be in step with the amounts.
 Percent increase | $\dfrac{\text{new} - \text{old}}{\text{old}} \times 100$ | A change means more or less depending on the size it started from.
+
+# Scientific notation
+Scientific notation | $a \times 10^n$, where $1 \le a < 10$ and $n$ is an integer | Each factor of $10$ moves the decimal point one place, so the power records how far it moved.
+Combining like powers of ten | $p \times 10^n + q \times 10^n = (p + q) \times 10^n$ | Both amounts count the same unit, $10^n$, so only the counts in front are added.

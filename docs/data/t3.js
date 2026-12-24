@@ -1356,8 +1356,7 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ],
-       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+       ]
       },
       {
        "k": "At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole."
@@ -2338,7 +2337,8 @@ window.UNITS.t3={
            "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
            "$p = -7$, $q = 4$"
           ]
-         ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$\\dfrac{x}{x - 7}$",
@@ -4503,7 +4503,8 @@ window.UNITS.t3={
        "a factor that cancels leaves a hole where that factor is $0$",
        "the factor is $x - 1$"
       ]
-     ]
+     ],
+     "y": "The original has no value there, but the simplified form agrees with it everywhere else."
     },
     {
      "k": "At $x = 1.01$ the function gives $3.01$, close to $3$."
