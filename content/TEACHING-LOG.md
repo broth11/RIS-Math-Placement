@@ -33,6 +33,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 8 Regular Unit 5, skill pages and unit tests | 31 | All finished, every picture read. One new name, for the solution of a system. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 6, skill pages and unit tests | 52 | All finished, every picture read. New names for functions, linear functions and the shape of a graph. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 7, skill pages and unit tests | 31 | All finished, every picture read. New names for square roots of a number, irrational numbers and repeating decimals. Diagrams added or relabelled so each new letter is marked. No question or answer changed. |
+| 2026-12-24 | Math 8 Regular Unit 8, volumes, skill pages and unit tests | 63 | All finished, every picture read. New names for the volume formulas and similar solids. Working is written as "Volume =" and "Scale factor =" so no unlabelled letter appears. No question or answer changed. |
 
 ## Corrections to questions or answers
 

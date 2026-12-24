@@ -23,12 +23,14 @@ window.UNITS.e8={
       {
        "t": "$\\dfrac13 \\pi r^2 h$",
        "fb": "That is a cone.",
-       "ok": false
+       "ok": false,
+       "y": "Used the factor that belongs to a pointed solid."
       },
       {
        "t": "$\\pi r^2$",
        "fb": "That is the area of one base.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at the base and never used the height."
       },
       {
        "t": "$\\pi r^2 h$",
@@ -38,13 +40,28 @@ window.UNITS.e8={
       {
        "t": "$2\\pi r h$",
        "fb": "That is the curved surface area.",
-       "ok": false
+       "ok": false,
+       "y": "Found the area of the label wrapped round the side."
       }
      ],
      "sol": [
       {
-       "w": "$V = (\\text{base area}) \\times h = \\pi r^2 h$",
-       "r": "Multiply the base area by the height."
+       "p": "A cylinder has the same cross-section all the way up, so volume is base area times height."
+      },
+      {
+       "w": "Volume $=$ base area $\\times\\, h = \\pi r^2 h$",
+       "r": "Multiply the base area by the height.",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "the base is a circle of radius $r$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "k": "The answer multiplies three lengths, as a volume must."
       }
      ],
      "marks": 1
@@ -58,12 +75,14 @@ window.UNITS.e8={
       {
        "t": "$1$",
        "fb": "A wider cylinder holds more.",
-       "ok": false
+       "ok": false,
+       "y": "Expected no change because the height is the same."
       },
       {
        "t": "$8$",
        "fb": "Only two lengths change.",
-       "ok": false
+       "ok": false,
+       "y": "Added a third doubling, for a height that did not change."
       },
       {
        "t": "$4$",
@@ -73,13 +92,28 @@ window.UNITS.e8={
       {
        "t": "$2$",
        "fb": "The radius appears squared.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the radius is squared."
       }
      ],
      "sol": [
       {
+       "p": "Only the radius changes, and the radius is squared in the volume."
+      },
+      {
        "w": "$\\pi (2r)^2 h = 4 \\pi r^2 h$",
-       "r": "Replace $r$ with $2r$."
+       "r": "Replace $r$ with $2r$.",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "the new radius is $2r$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "k": "With $r = 1$ and $h = 1$ the volume goes from $\\pi$ to $4\\pi$."
       }
      ],
      "marks": 1
@@ -93,12 +127,14 @@ window.UNITS.e8={
       {
        "t": "The height should be squared",
        "fb": "Only the radius is squared.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the height needs squaring as well as the radius."
       },
       {
        "t": "Nothing is wrong",
        "fb": "The formula uses the radius.",
-       "ok": false
+       "ok": false,
+       "y": "Did not spot that a diameter was given."
       },
       {
        "t": "The radius is $5$, not $10$",
@@ -108,17 +144,32 @@ window.UNITS.e8={
       {
        "t": "The $\\pi$ should be left out",
        "fb": "A circle needs $\\pi$.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the base is a circle."
       }
      ],
      "sol": [
+      {
+       "p": "The formula asks for a radius, and the question gives a diameter."
+      },
       {
        "f": "[[solid cyl 5 3 | r 5 cm | h 3 cm]]",
        "c": "The radius goes from the center to the edge, so it is half of the diameter."
       },
       {
-       "w": "$r = 10 \\div 2 = 5$, so $V = 75\\pi$",
-       "r": "Find the radius first."
+       "w": "Radius $= 10 \\div 2 = 5$, so the volume is $75\\pi$",
+       "r": "Find the radius first.",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "radius $5$ and height $3$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "k": "The student's $300\\pi$ is four times too big, as doubling a radius would do."
       }
      ],
      "marks": 1
@@ -136,14 +187,28 @@ window.UNITS.e8={
        "text": "Find its volume. Round to the nearest tenth.",
        "sol": [
         {
-         "w": "$V = \\pi (4)^2 (9)$",
-         "r": "Substitute into $V = \\pi r^2 h$.",
-         "m": "M1"
+         "p": "Both the radius and the height are given, so substitute them straight in."
         },
         {
-         "w": "$V = 144\\pi \\approx 452.4$ cm³",
+         "w": "Volume $= \\pi (4)^2 (9)$",
+         "r": "Substitute into $V = \\pi r^2 h$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 4$ and $h = 9$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+        },
+        {
+         "w": "$144\\pi \\approx 452.4$ cm³",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "k": "Roughly, $3 \\times 16 \\times 9 = 432$, a little below the answer."
         }
        ],
        "ans": "$452.4$ cm³"
@@ -164,9 +229,20 @@ window.UNITS.e8={
        "text": "Find its height to the nearest tenth.",
        "sol": [
         {
+         "p": "The volume is known and the height is not. Substitute, then solve."
+        },
+        {
          "w": "$500 = \\pi (4)^2 h$",
          "r": "Substitute into the volume formula.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$V = 500$ and $r = 4$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
         },
         {
          "w": "$h = \\dfrac{500}{16\\pi}$",
@@ -177,6 +253,9 @@ window.UNITS.e8={
          "w": "$h \\approx 9.9$ cm",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "k": "The base is about $50$ cm², and ten layers of that hold about $500$ cm³."
         }
        ],
        "ans": "$9.9$ cm"
@@ -197,19 +276,41 @@ window.UNITS.e8={
        "text": "Find the volume of concrete in terms of $\\pi$.",
        "sol": [
         {
+         "p": "The concrete is what is left when the hole is taken out of a solid cylinder."
+        },
+        {
          "w": "Outer: $\\pi (6)^2 (3) = 108\\pi$",
          "r": "Find the volume of the whole cylinder.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 6$ and $h = 3$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
         },
         {
          "w": "Inner: $\\pi (2)^2 (3) = 12\\pi$",
          "r": "Find the volume of the hole.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 2$ and the same height"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
         },
         {
          "w": "$96\\pi$ m³",
          "r": "Subtract.",
          "m": "A1"
+        },
+        {
+         "k": "The ring-shaped end has area $36\\pi - 4\\pi = 32\\pi$, and $3$ m of it gives $96\\pi$."
         }
        ],
        "ans": "$96\\pi$ m³"
@@ -242,12 +343,14 @@ window.UNITS.e8={
       {
        "t": "$180$ cm³",
        "fb": "The cone is smaller than the cylinder.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $3$ where it should divide."
       },
       {
        "t": "$30$ cm³",
        "fb": "The factor is one third, not one half.",
-       "ok": false
+       "ok": false,
+       "y": "Halved, as if a cone were half of a cylinder."
       },
       {
        "t": "$20$ cm³",
@@ -257,13 +360,28 @@ window.UNITS.e8={
       {
        "t": "$60$ cm³",
        "fb": "The cone tapers to a point.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the two shapes as holding the same amount."
       }
      ],
      "sol": [
       {
+       "p": "Same base and same height means the cone is a fixed fraction of the cylinder."
+      },
+      {
        "w": "$\\dfrac13 \\times 60 = 20$",
-       "r": "Take one third."
+       "r": "Take one third.",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "a third of the matching cylinder's $60$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+      },
+      {
+       "k": "Three such cones of $20$ cm³ refill the cylinder."
       }
      ],
      "marks": 1
@@ -277,12 +395,14 @@ window.UNITS.e8={
       {
        "t": "divide the volume by the height",
        "fb": "The height is unknown.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by a length that is exactly what is being looked for."
       },
       {
        "t": "double the radius",
        "fb": "The formula uses the radius.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the radius, which the question already gives."
       },
       {
        "t": "substitute into $V = \\dfrac13 \\pi r^2 h$",
@@ -292,13 +412,28 @@ window.UNITS.e8={
       {
        "t": "take the square root of the volume",
        "fb": "There is no square root for $h$.",
-       "ok": false
+       "ok": false,
+       "y": "Took a root, though $h$ appears only to the first power."
       }
      ],
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi r^2 h$, then solve for $h$",
-       "r": "Start from the formula."
+       "p": "Decide which formula links volume, radius and height, then see what is unknown in it."
+      },
+      {
+       "w": "Volume $= \\dfrac13 \\pi r^2 h$, then solve for $h$",
+       "r": "Start from the formula.",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "the volume and $r$ are known"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+      },
+      {
+       "k": "Once the two known numbers are in, the equation has only one unknown."
       }
      ],
      "marks": 1
@@ -312,17 +447,20 @@ window.UNITS.e8={
       {
        "t": "The radius should not be squared",
        "fb": "The base is a circle of area $\\pi r^2$.",
-       "ok": false
+       "ok": false,
+       "y": "Did not think the formula squares the radius."
       },
       {
        "t": "The height should be squared",
        "fb": "Only the radius is squared.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the wrong measurement."
       },
       {
        "t": "Nothing is wrong",
        "fb": "That is the cylinder.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted the cylinder volume for a cone."
       },
       {
        "t": "The factor $\\dfrac13$ is missing: $V = 15\\pi$",
@@ -332,8 +470,22 @@ window.UNITS.e8={
      ],
      "sol": [
       {
+       "p": "Compare the student's number with what the cone formula gives."
+      },
+      {
        "w": "$\\dfrac13 \\pi (3)^2 (5) = 15\\pi$",
-       "r": "Include the one third."
+       "r": "Include the one third.",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "$r = 3$ and $h = 5$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+      },
+      {
+       "k": "The student's $45\\pi$ is exactly three times as large."
       }
      ],
      "marks": 1
@@ -351,14 +503,28 @@ window.UNITS.e8={
        "text": "Find its volume. Round to the nearest tenth.",
        "sol": [
         {
-         "w": "$V = \\dfrac13 \\pi (6)^2 (7)$",
-         "r": "Substitute into the cone formula.",
-         "m": "M1"
+         "p": "Substitute the radius and height into the cone formula."
         },
         {
-         "w": "$V = 84\\pi \\approx 263.9$ cm³",
+         "w": "Volume $= \\dfrac13 \\pi (6)^2 (7)$",
+         "r": "Substitute into the cone formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cone volume",
+           "$V = \\dfrac13 \\pi r^2 h$",
+           "$r = 6$ and $h = 7$"
+          ]
+         ],
+         "y": "Three full cones of water exactly fill the cylinder with the same base and height."
+        },
+        {
+         "w": "$84\\pi \\approx 263.9$ cm³",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "k": "A cylinder of this size would hold $252\\pi$, three times as much."
         }
        ],
        "ans": "$263.9$ cm³"
@@ -379,9 +545,20 @@ window.UNITS.e8={
        "text": "Find its height.",
        "sol": [
         {
+         "p": "Everything except the height is known, so form an equation for $h$."
+        },
+        {
          "w": "$50\\pi = \\dfrac13 \\pi (25) h$",
          "r": "Substitute into the cone formula.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cone volume",
+           "$V = \\dfrac13 \\pi r^2 h$",
+           "$r = 5$ and the volume is $50\\pi$"
+          ]
+         ],
+         "y": "Three full cones of water exactly fill the cylinder with the same base and height."
         },
         {
          "w": "$150 = 25h$",
@@ -392,6 +569,9 @@ window.UNITS.e8={
          "w": "$h = 6$ in",
          "r": "Divide by $25$.",
          "m": "A1"
+        },
+        {
+         "k": "A third of $25\\pi \\times 6$ is $50\\pi$ again."
         }
        ],
        "ans": "$6$ in"
@@ -412,23 +592,45 @@ window.UNITS.e8={
        "text": "The full cone is poured into the cylinder. How high does the water reach?",
        "sol": [
         {
-         "f": "[[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm | fill .4444]]",
+         "p": "The water keeps its volume when it is poured. Find that volume, then fit it into the cylinder."
+        },
+        {
+         "f": "[[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm | fill .4444 | cap water height h]]",
          "c": "The same volume of water fills the cone and the bottom part of the cylinder."
         },
         {
          "w": "Cone: $\\dfrac13 \\pi (16)(12) = 64\\pi$ cm³",
          "r": "Find the volume of water.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cone volume",
+           "$V = \\dfrac13 \\pi r^2 h$",
+           "$r = 4$ and $h = 12$"
+          ]
+         ],
+         "y": "Three full cones of water exactly fill the cylinder with the same base and height."
         },
         {
          "w": "$64\\pi = \\pi (16) h$",
-         "r": "Set it equal to the cylinder's volume.",
-         "m": "M1"
+         "r": "Let $h$ be the height of the water in the cylinder.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "the water is a cylinder of height $h$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
         },
         {
          "w": "$h = 4$ cm",
          "r": "Divide by $16\\pi$.",
          "m": "A1"
+        },
+        {
+         "k": "With equal radii, the water stands a third as high as in the cone."
         }
        ],
        "ans": "$4$ cm"
@@ -461,12 +663,14 @@ window.UNITS.e8={
       {
        "t": "$\\dfrac43 \\pi r^2$",
        "fb": "A volume needs a cubed length.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the radius, which gives an area."
       },
       {
        "t": "$4 \\pi r^2$",
        "fb": "That is the surface area.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the area of the skin of the sphere."
       },
       {
        "t": "$\\dfrac43 \\pi r^3$",
@@ -476,13 +680,28 @@ window.UNITS.e8={
       {
        "t": "$\\dfrac13 \\pi r^3$",
        "fb": "The factor is four thirds.",
-       "ok": false
+       "ok": false,
+       "y": "Used the fraction from the cone formula."
       }
      ],
      "sol": [
       {
-       "w": "$V = \\dfrac43 \\pi r^3$",
-       "r": "Recall the sphere formula."
+       "p": "A volume formula has a cubed length. Among those, pick the right fraction."
+      },
+      {
+       "w": "Volume $= \\dfrac43 \\pi r^3$",
+       "r": "Recall the sphere formula.",
+       "rules": [
+        [
+         "Sphere volume",
+         "$V = \\dfrac43\\pi r^3$",
+         "radius $r$"
+        ]
+       ],
+       "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+      },
+      {
+       "k": "For $r = 3$ this gives $36\\pi$, two thirds of the cylinder that just holds it."
       }
      ],
      "marks": 1
@@ -496,7 +715,8 @@ window.UNITS.e8={
       {
        "t": "cube the diameter",
        "fb": "That gives eight times too much.",
-       "ok": false
+       "ok": false,
+       "y": "Cubed $12$, the measurement right across."
       },
       {
        "t": "halve the diameter to get $r = 6$",
@@ -506,22 +726,38 @@ window.UNITS.e8={
       {
        "t": "double the diameter",
        "fb": "The radius is smaller than the diameter.",
-       "ok": false
+       "ok": false,
+       "y": "Went the wrong way between diameter and radius."
       },
       {
        "t": "use $\\pi = 12$",
        "fb": "$\\pi$ is a constant.",
-       "ok": false
+       "ok": false,
+       "y": "Gave a new value to a fixed constant."
       }
      ],
      "sol": [
+      {
+       "p": "Check which measurement the formula uses."
+      },
       {
        "f": "[[solid sph 6 | r 6 cm]]",
        "c": ""
       },
       {
-       "w": "$r = 12 \\div 2 = 6$",
-       "r": "Find the radius."
+       "w": "Radius $= 12 \\div 2 = 6$",
+       "r": "Find the radius.",
+       "rules": [
+        [
+         "Diameter and radius",
+         "$r = \\dfrac{d}{2}$, where $d$ is the diameter",
+         "$d = 12$"
+        ]
+       ],
+       "y": "A diameter runs right across through the center, so it is two radii end to end."
+      },
+      {
+       "k": "Twice $6$ cm reaches right across the ball."
       }
      ],
      "marks": 1
@@ -540,23 +776,40 @@ window.UNITS.e8={
       {
        "t": "$3$",
        "fb": "Volume grows with the cube of the length.",
-       "ok": false
+       "ok": false,
+       "y": "Tripled once, as if volume were a length."
       },
       {
        "t": "$81$",
        "fb": "The radius is cubed, not raised to the fourth power.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the radius four times."
       },
       {
        "t": "$9$",
        "fb": "That is how area grows.",
-       "ok": false
+       "ok": false,
+       "y": "Used the factor for area."
       }
      ],
      "sol": [
       {
+       "p": "The volume depends on the radius cubed, so the factor of $3$ is cubed too."
+      },
+      {
        "w": "$(3r)^3 = 27 r^3$",
-       "r": "Cube the new radius."
+       "r": "Cube the new radius.",
+       "rules": [
+        [
+         "Sphere volume",
+         "$V = \\dfrac43\\pi r^3$",
+         "the new radius is $3r$"
+        ]
+       ],
+       "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+      },
+      {
+       "k": "With radius $1$ and then $3$, the volumes are $\\dfrac43 \\pi$ and $36\\pi$."
       }
      ],
      "marks": 1
@@ -574,14 +827,28 @@ window.UNITS.e8={
        "text": "Find its volume. Round to the nearest tenth.",
        "sol": [
         {
-         "w": "$V = \\dfrac43 \\pi (6)^3$",
-         "r": "Substitute into the sphere formula.",
-         "m": "M1"
+         "p": "The radius is given, so substitute it into the sphere formula."
         },
         {
-         "w": "$V = 288\\pi \\approx 904.8$ cm³",
+         "w": "Volume $= \\dfrac43 \\pi (6)^3$",
+         "r": "Substitute into the sphere formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sphere volume",
+           "$V = \\dfrac43\\pi r^3$",
+           "$r = 6$"
+          ]
+         ],
+         "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+        },
+        {
+         "w": "$288\\pi \\approx 904.8$ cm³",
          "r": "Work out the value.",
          "m": "A1"
+        },
+        {
+         "k": "With $\\pi$ taken as about $3$, expect a little over $4 \\times 216 = 864$ cm³."
         }
        ],
        "ans": "$904.8$ cm³"
@@ -602,9 +869,20 @@ window.UNITS.e8={
        "text": "Find its radius.",
        "sol": [
         {
+         "p": "Put the volume into the formula, isolate $r^3$, then take the cube root."
+        },
+        {
          "w": "$972\\pi = \\dfrac43 \\pi r^3$",
          "r": "Substitute into the formula.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Sphere volume",
+           "$V = \\dfrac43\\pi r^3$",
+           "the volume is $972\\pi$"
+          ]
+         ],
+         "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
         },
         {
          "w": "$r^3 = 729$",
@@ -614,7 +892,18 @@ window.UNITS.e8={
         {
          "w": "$r = 9$ m",
          "r": "Take the cube root.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$9^3 = 729$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "$\\dfrac43 \\times 729 = 972$, as given."
         }
        ],
        "ans": "$9$ m"
@@ -635,6 +924,9 @@ window.UNITS.e8={
        "text": "Find the volume in terms of $\\pi$.",
        "sol": [
         {
+         "p": "Split the capsule into a cylinder in the middle and two half spheres, which make one sphere."
+        },
+        {
          "f": "[[solid caps 3 16 | l 16 cm | h 10 cm | r 3 cm]]",
          "c": "The two half spheres take up 3 cm at each end."
         },
@@ -646,12 +938,28 @@ window.UNITS.e8={
         {
          "w": "$\\pi (9)(10) + \\dfrac43 \\pi (27)$",
          "r": "Add the cylinder and one whole sphere.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cylinder volume",
+           "$V = \\pi r^2 h$",
+           "$r = 3$ and length $10$"
+          ],
+          [
+           "Sphere volume",
+           "$V = \\dfrac43\\pi r^3$",
+           "$r = 3$"
+          ]
+         ],
+         "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$.\nA sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
         },
         {
          "w": "$126\\pi$ cm³",
          "r": "Work out the sum.",
          "m": "A1"
+        },
+        {
+         "k": "The cylinder gives $90\\pi$ and the ends give $36\\pi$."
         }
        ],
        "ans": "$126\\pi$ cm³"
@@ -690,23 +998,40 @@ window.UNITS.e8={
       {
        "t": "$4 : 9$",
        "fb": "That is the ratio of surface areas.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the ratio, which is for areas."
       },
       {
        "t": "$6 : 9$",
        "fb": "Cube each number, do not triple it.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied each number by $3$ in place of cubing."
       },
       {
        "t": "$2 : 3$",
        "fb": "That is the ratio of lengths.",
-       "ok": false
+       "ok": false,
+       "y": "Treated volume as changing in step with length."
       }
      ],
      "sol": [
       {
+       "p": "Volume is built from three lengths, so the length ratio is used three times."
+      },
+      {
        "w": "$2^3 : 3^3 = 8 : 27$",
-       "r": "Cube the ratio."
+       "r": "Cube the ratio.",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "the scale factor is $\\dfrac32$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
+      },
+      {
+       "k": "Going from $8$ to $27$ multiplies by $3.375$, which is $1.5^3$."
       }
      ],
      "marks": 1
@@ -720,17 +1045,20 @@ window.UNITS.e8={
       {
        "t": "they have equal radii",
        "fb": "The heights must match in ratio too.",
-       "ok": false
+       "ok": false,
+       "y": "Matched one length and ignored the others."
       },
       {
        "t": "they have equal volumes",
        "fb": "Different shapes can hold the same amount.",
-       "ok": false
+       "ok": false,
+       "y": "Judged by how much they hold, not by their shape."
       },
       {
        "t": "both are cylinders",
        "fb": "Cylinders can be tall or flat.",
-       "ok": false
+       "ok": false,
+       "y": "Took the same type of solid to mean the same shape."
       },
       {
        "t": "their radii and heights are in the same ratio",
@@ -740,12 +1068,26 @@ window.UNITS.e8={
      ],
      "sol": [
       {
-       "f": "[[solid cyl 2 3 | r 2 | h 3 | cyl 4 6 | r 4 | h 6]]",
+       "p": "Similar means one shape at two sizes, so every matching length must scale alike."
+      },
+      {
+       "f": "[[solid cyl 2 3 | r r₁ = 2 | h h₁ = 3 | cyl 4 6 | r r₂ = 4 | h h₂ = 6]]",
        "c": "An example: both the radius and the height are multiplied by 2."
       },
       {
        "w": "$\\dfrac{r_1}{r_2} = \\dfrac{h_1}{h_2}$",
-       "r": "Compare matching lengths."
+       "r": "Let $r_1$ and $h_1$ be the small radius and height, and $r_2$ and $h_2$ the large.",
+       "rules": [
+        [
+         "Similar solids",
+         "all matching lengths are multiplied by one scale factor $k$",
+         "radius and height share one factor"
+        ]
+       ],
+       "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
+      },
+      {
+       "k": "In the example both fractions equal $\\dfrac12$."
       }
      ],
      "marks": 1
@@ -759,12 +1101,14 @@ window.UNITS.e8={
       {
        "t": "$\\dfrac{1}{12}$",
        "fb": "Cube the factor, do not multiply by $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the factor by $3$ instead of cubing it."
       },
       {
        "t": "$\\dfrac14$",
        "fb": "That is how lengths scale.",
-       "ok": false
+       "ok": false,
+       "y": "Let mass shrink by the same factor as height."
       },
       {
        "t": "$\\dfrac{1}{64}$",
@@ -774,17 +1118,32 @@ window.UNITS.e8={
       {
        "t": "$\\dfrac{1}{16}$",
        "fb": "That is how surface area scales.",
-       "ok": false
+       "ok": false,
+       "y": "Used the factor that applies to surface area."
       }
      ],
      "sol": [
+      {
+       "p": "With the same material, mass is in step with volume, not with height."
+      },
       {
        "f": "[[solid box 1 1 1 | h 1 | box 4 4 4 | h 4]]",
        "c": "A cube with 4 times the height holds 4 × 4 × 4 = 64 of the small cubes."
       },
       {
        "w": "$\\left(\\dfrac14\\right)^3 = \\dfrac{1}{64}$",
-       "r": "Cube the length ratio."
+       "r": "Cube the length ratio.",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "$k = \\dfrac14$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
+      },
+      {
+       "k": "Sixty-four of the small statues would be needed to match the mass of the large one."
       }
      ],
      "marks": 1
@@ -802,14 +1161,28 @@ window.UNITS.e8={
        "text": "Are they similar? Explain.",
        "sol": [
         {
+         "p": "Compare the radii, then the heights, and see whether the two ratios agree."
+        },
+        {
          "w": "$\\dfrac{3}{6} = \\dfrac12$ and $\\dfrac{8}{16} = \\dfrac12$",
          "r": "Compare both pairs of lengths.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Similar solids",
+           "all matching lengths are multiplied by one scale factor $k$",
+           "test the radius and the height"
+          ]
+         ],
+         "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
         },
         {
          "w": "Similar",
          "r": "The two ratios are equal.",
          "m": "A1"
+        },
+        {
+         "k": "Cylinder $B$ is cylinder $A$ with each length doubled."
         }
        ],
        "ans": "Similar"
@@ -830,19 +1203,41 @@ window.UNITS.e8={
        "text": "Find the volume of the larger one.",
        "sol": [
         {
-         "w": "Length ratio $\\dfrac{9}{6} = \\dfrac32$",
-         "r": "Divide the matching lengths.",
-         "m": "M1"
+         "p": "Get the length scale factor from the heights, then cube it for volume."
         },
         {
-         "w": "$V = 200 \\times \\left(\\dfrac32\\right)^3$",
+         "w": "Length ratio $\\dfrac{9}{6} = \\dfrac32$",
+         "r": "Divide the matching lengths.",
+         "m": "M1",
+         "rules": [
+          [
+           "Similar solids",
+           "all matching lengths are multiplied by one scale factor $k$",
+           "the heights $6$ and $9$ match"
+          ]
+         ],
+         "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
+        },
+        {
+         "w": "Volume $= 200 \\times \\left(\\dfrac32\\right)^3$",
          "r": "Cube the ratio.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Volumes of similar solids",
+           "$V_2 = V_1 \\times k^3$",
+           "$V_1 = 200$, $k = \\dfrac32$"
+          ]
+         ],
+         "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
         },
         {
          "w": "$675$ ft³",
          "r": "Work out the product.",
          "m": "A1"
+        },
+        {
+         "k": "The answer is a bit more than three times $200$, matching $k^3 = 3.375$."
         }
        ],
        "ans": "$675$ ft³"
@@ -939,12 +1334,14 @@ window.UNITS.e8={
     {
      "t": "$980\\pi$ cm³",
      "fb": "That uses the diameter in place of the radius.",
-     "ok": false
+     "ok": false,
+     "y": "Put the measurement across the circle into the radius place."
     },
     {
      "t": "$70\\pi$ cm³",
      "fb": "That is $2\\pi r h$, the area of the curved surface.",
-     "ok": false
+     "ok": false,
+     "y": "Found the area of the curved side, not the space inside."
     },
     {
      "t": "$245\\pi$ cm³",
@@ -954,21 +1351,44 @@ window.UNITS.e8={
     {
      "t": "$35\\pi$ cm³",
      "fb": "The radius has to be squared.",
-     "ok": false
+     "ok": false,
+     "y": "Used the radius once where it must be squared."
     }
    ],
    "sol": [
     {
-     "w": "$r = \\dfrac{14}{2} = 7$",
-     "r": "Halve the diameter to get the radius."
+     "p": "The formula needs the radius, so halve the diameter first."
     },
     {
-     "w": "$V = \\pi r^2 h = \\pi (7)^2 (5)$",
-     "r": "Substitute into the volume formula."
+     "w": "Radius $= \\dfrac{14}{2} = 7$",
+     "r": "Halve the diameter to get the radius.",
+     "rules": [
+      [
+       "Diameter and radius",
+       "$r = \\dfrac{d}{2}$, where $d$ is the diameter",
+       "$d = 14$"
+      ]
+     ],
+     "y": "A diameter runs right across through the center, so it is two radii end to end."
     },
     {
-     "w": "$V = 245\\pi$ cm³",
+     "w": "Volume $= \\pi (7)^2 (5)$",
+     "r": "Substitute into the volume formula.",
+     "rules": [
+      [
+       "Cylinder volume",
+       "$V = \\pi r^2 h$",
+       "$r = 7$ and $h = 5$"
+      ]
+     ],
+     "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+    },
+    {
+     "w": "$245\\pi$ cm³",
      "r": "Multiply $49$ by $5$."
+    },
+    {
+     "k": "The circle holds $49\\pi$ cm², and $5$ cm of it gives $245\\pi$."
     }
    ],
    "marks": 1,
@@ -986,17 +1406,20 @@ window.UNITS.e8={
     {
      "t": "$5$ cm",
      "fb": "With equal heights the cone holds only one third as much.",
-     "ok": false
+     "ok": false,
+     "y": "Assumed equal volumes need equal heights."
     },
     {
      "t": "$10$ cm",
      "fb": "The factor is $3$, not $2$.",
-     "ok": false
+     "ok": false,
+     "y": "Doubled, using the wrong factor between cone and cylinder."
     },
     {
      "t": "$\\dfrac53$ cm",
      "fb": "A cone needs to be taller than the cylinder, not shorter.",
-     "ok": false
+     "ok": false,
+     "y": "Divided by $3$, which makes the cone shorter instead of taller."
     },
     {
      "t": "$15$ cm",
@@ -1006,11 +1429,31 @@ window.UNITS.e8={
    ],
    "sol": [
     {
+     "p": "For the same radius, a cone needs extra height to make up for being pointed."
+    },
+    {
      "h": "Method 1: Set the volumes equal"
     },
     {
+     "f": "[[solid cyl 3 3 | r r | h 5 cm | cone 3 9 | r r | h h]]",
+     "c": "Equal radius and equal volume. The cone has to be taller."
+    },
+    {
      "w": "$\\dfrac13 \\pi r^2 h = \\pi r^2 (5)$",
-     "r": "Write the cone volume equal to the cylinder volume."
+     "r": "Let $h$ be the cone's height, and set the two volumes equal.",
+     "rules": [
+      [
+       "Cone volume",
+       "$V = \\dfrac13 \\pi r^2 h$",
+       "the cone's side"
+      ],
+      [
+       "Cylinder volume",
+       "$V = \\pi r^2 h$",
+       "the cylinder's side, height $5$"
+      ]
+     ],
+     "y": "Three full cones of water exactly fill the cylinder with the same base and height.\nA cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
     },
     {
      "w": "$\\dfrac13 h = 5$",
@@ -1025,11 +1468,22 @@ window.UNITS.e8={
     },
     {
      "w": "Cone volume $= \\dfrac13 \\times$ (cylinder with the same base and height)",
-     "r": "Recall how the two formulas are related."
+     "r": "Recall how the two formulas are related.",
+     "rules": [
+      [
+       "Cone volume",
+       "$V = \\dfrac13 \\pi r^2 h$",
+       "a third of $\\pi r^2 h$"
+      ]
+     ],
+     "y": "Three full cones of water exactly fill the cylinder with the same base and height."
     },
     {
      "w": "$h = 3 \\times 5 = 15$ cm",
      "r": "Make the cone three times as tall to hold the same amount."
+    },
+    {
+     "k": "A $15$ cm cylinder would hold three times as much, and a third of that is the original."
     }
    ],
    "marks": 1,
@@ -1052,23 +1506,37 @@ window.UNITS.e8={
     {
      "t": "$1728$ cm",
      "fb": "That is $r^3$. Take the cube root.",
-     "ok": false
+     "ok": false,
+     "y": "Stopped one step early, before the root."
     },
     {
      "t": "$24$ cm",
      "fb": "That is the diameter.",
-     "ok": false
+     "ok": false,
+     "y": "Doubled the radius and answered with the distance right across."
     },
     {
      "t": "$48$ cm",
      "fb": "Take the cube root of $r^3$, do not divide it by a number.",
-     "ok": false
+     "ok": false,
+     "y": "Divided $r^3$ by a number to get the radius."
     }
    ],
    "sol": [
     {
+     "p": "Substitute the volume, isolate $r^3$, then undo the cube."
+    },
+    {
      "w": "$2304\\pi = \\dfrac43 \\pi r^3$",
-     "r": "Substitute the volume into the sphere formula."
+     "r": "Substitute the volume into the sphere formula.",
+     "rules": [
+      [
+       "Sphere volume",
+       "$V = \\dfrac43\\pi r^3$",
+       "the volume is $2304\\pi$"
+      ]
+     ],
+     "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
     },
     {
      "w": "$r^3 = 2304 \\times \\dfrac34 = 1728$",
@@ -1076,7 +1544,18 @@ window.UNITS.e8={
     },
     {
      "w": "$r = \\sqrt[3]{1728} = 12$ cm",
-     "r": "Take the cube root of both sides."
+     "r": "Take the cube root of both sides.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$12^3 = 1728$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "k": "Cubing $12$ gives $1728$, and putting that back gives the $2304\\pi$ we started with."
     }
    ],
    "marks": 1,
@@ -1094,7 +1573,8 @@ window.UNITS.e8={
     {
      "t": "$945$ m²",
      "fb": "That multiplies by $k^3 = 27$, which is for volumes.",
-     "ok": false
+     "ok": false,
+     "y": "Scaled the area as if it were a volume."
     },
     {
      "t": "$315$ m²",
@@ -1104,26 +1584,50 @@ window.UNITS.e8={
     {
      "t": "$43$ m²",
      "fb": "Similar solids are scaled by a factor, not by adding $8$.",
-     "ok": false
+     "ok": false,
+     "y": "Added the difference in height to the area."
     },
     {
      "t": "$105$ m²",
      "fb": "That multiplies by $k = 3$, which is for lengths.",
-     "ok": false
+     "ok": false,
+     "y": "Scaled the area by the factor that belongs to lengths."
     }
    ],
    "sol": [
     {
-     "w": "$k = \\dfrac{12}{4} = 3$",
-     "r": "Divide the matching heights to get the scale factor."
+     "p": "Find how the heights compare, then use that factor twice, because area has two directions."
     },
     {
-     "w": "$S = 35 \\times 3^2$",
-     "r": "Multiply the surface area by the square of the scale factor."
+     "w": "Scale factor $= \\dfrac{12}{4} = 3$",
+     "r": "Divide the matching heights to get the scale factor.",
+     "rules": [
+      [
+       "Similar solids",
+       "all matching lengths are multiplied by one scale factor $k$",
+       "heights $4$ and $12$"
+      ]
+     ],
+     "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
     },
     {
-     "w": "$S = 315$ m²",
+     "w": "Surface area $= 35 \\times 3^2$",
+     "r": "Multiply the surface area by the square of the scale factor.",
+     "rules": [
+      [
+       "Areas of similar solids",
+       "$\\dfrac{A_2}{A_1} = k^2$",
+       "$k = 3$"
+      ]
+     ],
+     "y": "Every face is scaled by $k$ in two directions, so each area is multiplied by $k \\times k$."
+    },
+    {
+     "w": "$315$ m²",
      "r": "Work out the product."
+    },
+    {
+     "k": "Each small face becomes a face nine times as large."
     }
    ],
    "marks": 1,
@@ -1145,14 +1649,28 @@ window.UNITS.e8={
      "text": "Find the volume of the glass. Round your answer to the nearest tenth.",
      "sol": [
       {
-       "w": "$V = \\pi r^2 h = \\pi (3.5)^2 (12)$",
-       "r": "Substitute into the volume formula.",
-       "m": "M1"
+       "p": "The glass is a cylinder with both measurements given."
       },
       {
-       "w": "$V = 147\\pi \\approx 461.8$ cm³",
+       "w": "Volume $= \\pi (3.5)^2 (12)$",
+       "r": "Substitute into the volume formula.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 3.5$ and $h = 12$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
+      },
+      {
+       "w": "$147\\pi \\approx 461.8$ cm³",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "With $\\pi$ near $3$, the glass holds about $3 \\times 12 \\times 12 = 432$ cm³."
       }
      ],
      "ans": "$461.8$ cm³"
@@ -1162,6 +1680,9 @@ window.UNITS.e8={
      "marks": 2,
      "text": "A jug holds $2000$ cm³ of juice. How many glasses can be filled completely?",
      "sol": [
+      {
+       "p": "See how many times one glassful fits into the jug, and count only full glasses."
+      },
       {
        "h": "Method 1: Divide"
       },
@@ -1190,6 +1711,9 @@ window.UNITS.e8={
       },
       {
        "n": "Rounding $4.33$ up to $5$ is wrong, since there is not enough juice."
+      },
+      {
+       "k": "After four glasses about $153$ cm³ is left, less than one glass."
       }
      ],
      "ans": "$4$ glasses"
@@ -1214,12 +1738,27 @@ window.UNITS.e8={
      "text": "Find the diameter of the base. Round your answer to the nearest tenth.",
      "sol": [
       {
+       "p": "The volume and height are known. Find the radius first, then double it."
+      },
+      {
        "h": "Method 1: Substitute, then solve"
       },
       {
+       "f": "[[solid cone 3.4 2.5 | r r | h 2.5 m]]",
+       "c": "The radius of the base is half of the diameter d."
+      },
+      {
        "w": "$30 = \\dfrac13 \\pi r^2 (2.5)$",
-       "r": "Substitute the volume and height into $V = \\dfrac13 \\pi r^2 h$.",
-       "m": "M1"
+       "r": "Let $r$ be the base radius, and substitute into $V = \\dfrac13 \\pi r^2 h$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "volume $30$ and height $2.5$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$r^2 = \\dfrac{90}{2.5\\pi} = \\dfrac{36}{\\pi}$",
@@ -1234,19 +1773,35 @@ window.UNITS.e8={
       {
        "w": "$d = 2r \\approx 6.8$ m",
        "r": "Double the radius.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Diameter and radius",
+         "$r = \\dfrac{d}{2}$, where $d$ is the diameter",
+         "$d = 2r$"
+        ]
+       ],
+       "y": "A diameter runs right across through the center, so it is two radii end to end."
       },
       {
        "h": "Method 2: Rearrange first"
       },
       {
-       "w": "$r = \\sqrt{\\dfrac{3V}{\\pi h}}$",
+       "w": "$r = \\sqrt{\\dfrac{3 \\times \\text{volume}}{\\pi \\times \\text{height}}}$",
        "r": "Rearrange $V = \\dfrac13 \\pi r^2 h$ to make $r$ the subject.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "solved for $r$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$r = \\sqrt{\\dfrac{3(30)}{\\pi (2.5)}}$",
-       "r": "Substitute $V = 30$ and $h = 2.5$.",
+       "r": "Substitute the volume $30$ and the height $2.5$.",
        "m": "M1"
       },
       {
@@ -1257,7 +1812,18 @@ window.UNITS.e8={
       {
        "w": "$d = 2r \\approx 6.8$ m",
        "r": "Double the radius.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Diameter and radius",
+         "$r = \\dfrac{d}{2}$, where $d$ is the diameter",
+         "again $d = 2r$"
+        ]
+       ],
+       "y": "A diameter runs right across through the center, so it is two radii end to end."
+      },
+      {
+       "k": "A cone of radius $3.4$ and height $2.5$ holds about $30$ m³."
       }
      ],
      "ans": "$6.8$ m"
@@ -1282,14 +1848,28 @@ window.UNITS.e8={
      "text": "Find the volume of the ball. Round your answer to the nearest tenth.",
      "sol": [
       {
-       "w": "$V = \\dfrac43 \\pi r^3 = \\dfrac43 \\pi (11)^3$",
-       "r": "Halve the diameter to get $r = 11$, then substitute.",
-       "m": "M1"
+       "p": "The diameter of the ball is given, so halve it before using the sphere formula."
       },
       {
-       "w": "$V \\approx 5575.3$ cm³",
+       "w": "Volume $= \\dfrac43 \\pi (11)^3$",
+       "r": "Halve the diameter to get the radius $11$, then substitute.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sphere volume",
+         "$V = \\dfrac43\\pi r^3$",
+         "$r = 11$"
+        ]
+       ],
+       "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+      },
+      {
+       "w": "$\\approx 5575.3$ cm³",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "The ball holds about half of the $10648$ cm³ box."
       }
      ],
      "ans": "$5575.3$ cm³"
@@ -1300,14 +1880,28 @@ window.UNITS.e8={
      "text": "Find the volume of the box that is not taken up by the ball. Round your answer to the nearest tenth.",
      "sol": [
       {
+       "p": "The empty space is the whole cube with the ball taken away."
+      },
+      {
        "w": "$22^3 - 5575.28 = 10648 - 5575.28$",
        "r": "Subtract the volume of the ball from the volume of the cube.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "a cube of edge $22$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
       },
       {
        "w": "$\\approx 5072.7$ cm³",
        "r": "Work out the difference.",
        "m": "A1"
+      },
+      {
+       "k": "The ball and the empty space add back to $10648$ cm³."
       }
      ],
      "ans": "$5072.7$ cm³"
@@ -1333,19 +1927,49 @@ window.UNITS.e8={
      "text": "Find the height of the larger cone.",
      "sol": [
       {
-       "w": "$k^3 = \\dfrac{250\\pi}{54\\pi} = \\dfrac{125}{27}$",
+       "p": "The volumes give the cube of the scale factor, and a cube root turns that into a length factor."
+      },
+      {
+       "w": "$\\dfrac{250\\pi}{54\\pi} = \\dfrac{125}{27}$",
        "r": "Divide the volumes to get the cube of the scale factor.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "the volumes are $54\\pi$ and $250\\pi$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
       },
       {
-       "w": "$k = \\sqrt[3]{\\dfrac{125}{27}} = \\dfrac53$",
+       "w": "Scale factor $= \\sqrt[3]{\\dfrac{125}{27}} = \\dfrac53$",
        "r": "Take the cube root.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$5^3 = 125$ and $3^3 = 27$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
-       "w": "$h = 9 \\times \\dfrac53 = 15$ cm",
+       "w": "Height $= 9 \\times \\dfrac53 = 15$ cm",
        "r": "Multiply the small height by the scale factor.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Similar solids",
+         "all matching lengths are multiplied by one scale factor $k$",
+         "heights share the factor $\\dfrac53$"
+        ]
+       ],
+       "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
+      },
+      {
+       "k": "The larger cone should be taller than $9$ cm, and it is."
       }
      ],
      "ans": "$15$ cm"
@@ -1356,14 +1980,28 @@ window.UNITS.e8={
      "text": "Write the ratio of the surface area of the smaller cone to that of the larger cone.",
      "sol": [
       {
+       "p": "Areas compare as the squares of matching lengths."
+      },
+      {
        "w": "$\\left(\\dfrac35\\right)^2$",
        "r": "Square the ratio of the lengths, smaller to larger.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Areas of similar solids",
+         "$\\dfrac{A_2}{A_1} = k^2$",
+         "small to large is $\\dfrac35$"
+        ]
+       ],
+       "y": "Every face is scaled by $k$ in two directions, so each area is multiplied by $k \\times k$."
       },
       {
        "w": "$9 : 25$",
        "r": "Write the ratio.",
        "m": "A1"
+      },
+      {
+       "k": "The smaller cone's area is the smaller number, as it should be."
       }
      ],
      "ans": "$9 : 25$"
@@ -1388,14 +2026,28 @@ window.UNITS.e8={
      "text": "Find the volume of the cylinder tub in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\pi r^2 h = \\pi (8)^2 (15)$",
+       "p": "The tub is a cylinder, so base area times height."
+      },
+      {
+       "w": "Volume $= \\pi (8)^2 (15)$",
        "r": "Substitute into the cylinder formula.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 8$ and $h = 15$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
        "w": "$960\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "The base area is about $200$ cm², and $15$ layers give about $3000$ cm³."
       }
      ],
      "ans": "$960\\pi$ cm³"
@@ -1406,14 +2058,28 @@ window.UNITS.e8={
      "text": "Find the volume of the cone in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi r^2 h = \\dfrac13 \\pi (10)^2 (24)$",
+       "p": "The second container is a cone, so the factor of one third is needed."
+      },
+      {
+       "w": "Volume $= \\dfrac13 \\pi (10)^2 (24)$",
        "r": "Substitute into the cone formula.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "$r = 10$ and $h = 24$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$800\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "Without the $\\dfrac13$ this would be $2400\\pi$, the cylinder around the cone."
       }
      ],
      "ans": "$800\\pi$ cm³"
@@ -1423,6 +2089,9 @@ window.UNITS.e8={
      "marks": 3,
      "text": "Which container gives more popcorn for each baht? Show how you know.",
      "sol": [
+      {
+       "p": "Compare on equal terms: either popcorn for one baht, or the price of one cubic centimeter."
+      },
       {
        "h": "Method 1: Volume for each baht"
       },
@@ -1458,6 +2127,9 @@ window.UNITS.e8={
        "w": "The cone",
        "r": "Each cubic centimeter of popcorn costs less in it.",
        "m": "R1"
+      },
+      {
+       "k": "The bigger tub is not the better buy here."
       }
      ],
      "ans": "The cone"
@@ -1483,14 +2155,28 @@ window.UNITS.e8={
      "text": "Find the volume of the cone in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi (3)^2 (11)$",
+       "p": "Use the cone formula with the radius and height of the ice cream cone."
+      },
+      {
+       "w": "Volume $= \\dfrac13 \\pi (3)^2 (11)$",
        "r": "Substitute into $V = \\dfrac13 \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "$r = 3$ and $h = 11$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$33\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "The pointed shape holds much less than the $99\\pi$ cm³ of a cylinder around it."
       }
      ],
      "ans": "$33\\pi$ cm³"
@@ -1501,14 +2187,28 @@ window.UNITS.e8={
      "text": "Find the volume of the scoop in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac43 \\pi (3)^3$",
+       "p": "The scoop is a sphere of radius $3$ cm."
+      },
+      {
+       "w": "Volume $= \\dfrac43 \\pi (3)^3$",
        "r": "Substitute into $V = \\dfrac43 \\pi r^3$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Sphere volume",
+         "$V = \\dfrac43\\pi r^3$",
+         "$r = 3$"
+        ]
+       ],
+       "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
       },
       {
        "w": "$36\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "The scoop holds four times as much as a cone of radius $3$ cm and height $3$ cm."
       }
      ],
      "ans": "$36\\pi$ cm³"
@@ -1519,6 +2219,9 @@ window.UNITS.e8={
      "text": "All of the ice cream melts into the empty cone. Does the cone overflow? If so, by how much, to the nearest tenth?",
      "sol": [
       {
+       "p": "Melted ice cream keeps its volume, so compare it with what the cone can hold."
+      },
+      {
        "w": "$36\\pi - 33\\pi = 3\\pi$",
        "r": "Subtract the volume of the cone from the volume of ice cream.",
        "m": "M1"
@@ -1527,6 +2230,9 @@ window.UNITS.e8={
        "w": "Yes, by $3\\pi \\approx 9.4$ cm³",
        "r": "The ice cream takes up more space than the cone has.",
        "m": "R1"
+      },
+      {
+       "k": "The whole scoop must fit inside the cone here, not only the lower half of it."
       }
      ],
      "ans": "Yes, by $9.4$ cm³"
@@ -1552,14 +2258,28 @@ window.UNITS.e8={
      "text": "Find the radius of the large can.",
      "sol": [
       {
-       "w": "$k = \\dfrac{25}{10} = 2.5$",
-       "r": "Divide the matching heights to get the scale factor.",
-       "m": "M1"
+       "p": "Similar cans share one scale factor, found from the two heights."
       },
       {
-       "w": "$r = 3 \\times 2.5 = 7.5$ cm",
+       "w": "Scale factor $= \\dfrac{25}{10} = 2.5$",
+       "r": "Divide the matching heights.",
+       "m": "M1",
+       "rules": [
+        [
+         "Similar solids",
+         "all matching lengths are multiplied by one scale factor $k$",
+         "heights $10$ and $25$"
+        ]
+       ],
+       "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
+      },
+      {
+       "w": "$3 \\times 2.5 = 7.5$ cm",
        "r": "Multiply the small radius by the scale factor.",
        "m": "A1"
+      },
+      {
+       "k": "In both cans the height is $\\dfrac{10}{3}$ times the radius."
       }
      ],
      "ans": "$7.5$ cm"
@@ -1570,15 +2290,26 @@ window.UNITS.e8={
      "text": "Find the volume of the large can. Round your answer to the nearest tenth.",
      "sol": [
       {
+       "p": "With the large radius known, use the cylinder formula, or scale the small volume."
+      },
+      {
        "h": "Method 1: Use the formula"
       },
       {
-       "w": "$V = \\pi (7.5)^2 (25)$",
+       "w": "Volume $= \\pi (7.5)^2 (25)$",
        "r": "Substitute the large radius and height into $V = \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 7.5$ and $h = 25$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
-       "w": "$V = 1406.25\\pi \\approx 4417.9$ cm³",
+       "w": "$1406.25\\pi \\approx 4417.9$ cm³",
        "r": "Work out the value.",
        "m": "A1"
       },
@@ -1586,14 +2317,25 @@ window.UNITS.e8={
        "h": "Method 2: Use the scale factor"
       },
       {
-       "w": "$V = \\pi (3)^2 (10) \\times 2.5^3$",
+       "w": "Volume $= \\pi (3)^2 (10) \\times 2.5^3$",
        "r": "Multiply the small volume by the cube of the scale factor.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "$k = 2.5$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
       },
       {
-       "w": "$V = 1406.25\\pi \\approx 4417.9$ cm³",
+       "w": "$1406.25\\pi \\approx 4417.9$ cm³",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "The small can holds $90\\pi$ cm³, and $15.625$ times that is $1406.25\\pi$."
       }
      ],
      "ans": "$4417.9$ cm³"
@@ -1604,12 +2346,23 @@ window.UNITS.e8={
      "text": "The small can costs $40$ baht and the large can costs $500$ baht. Which can is the better value? Explain.",
      "sol": [
       {
+       "p": "Find what the large can would cost at the small can's rate, or compare paint for each baht."
+      },
+      {
        "h": "Method 1: Scale the price"
       },
       {
        "w": "$40 \\times 2.5^3 = 625$ baht",
        "r": "Find the price of the large can if paint cost the same as in the small can.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "the paint grows by $2.5^3$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
       },
       {
        "w": "The large can",
@@ -1628,6 +2381,9 @@ window.UNITS.e8={
        "w": "The large can",
        "r": "It gives more paint for each baht.",
        "m": "R1"
+      },
+      {
+       "k": "The price grows $12.5$ times while the paint grows $15.625$ times."
       }
      ],
      "ans": "The large can"
@@ -1656,23 +2412,41 @@ window.UNITS.e8={
     {
      "t": "$64$ cm",
      "fb": "That is $r^2$. Take the square root, then double.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the value of $r^2$ as if it were the diameter."
     },
     {
      "t": "$32$ cm",
      "fb": "Take the square root of $64$ before you double.",
-     "ok": false
+     "ok": false,
+     "y": "Doubled before taking the square root."
     },
     {
      "t": "$8$ cm",
      "fb": "That is the radius.",
-     "ok": false
+     "ok": false,
+     "y": "Stopped at half of the answer: that is the radius."
     }
    ],
    "sol": [
     {
+     "p": "Work back from the volume to the radius, then double it."
+    },
+    {
+     "f": "[[solid cyl 8 6 | r r | h 6 cm]]",
+     "c": "The radius r is half of the diameter that is asked for."
+    },
+    {
      "w": "$384\\pi = \\pi r^2 (6)$",
-     "r": "Substitute the volume and height into $V = \\pi r^2 h$."
+     "r": "Let $r$ be the radius, and substitute into $V = \\pi r^2 h$.",
+     "rules": [
+      [
+       "Cylinder volume",
+       "$V = \\pi r^2 h$",
+       "volume $384\\pi$ and height $6$"
+      ]
+     ],
+     "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
     },
     {
      "w": "$r^2 = 64$, so $r = 8$",
@@ -1680,7 +2454,18 @@ window.UNITS.e8={
     },
     {
      "w": "$d = 2 \\times 8 = 16$ cm",
-     "r": "Double the radius."
+     "r": "Double the radius.",
+     "rules": [
+      [
+       "Diameter and radius",
+       "$r = \\dfrac{d}{2}$, where $d$ is the diameter",
+       "$r = 8$"
+      ]
+     ],
+     "y": "A diameter runs right across through the center, so it is two radii end to end."
+    },
+    {
+     "k": "A circle of radius $8$ has area $64\\pi$, and six layers give $384\\pi$."
     }
    ],
    "marks": 1,
@@ -1703,31 +2488,56 @@ window.UNITS.e8={
     {
      "t": "a cylinder with base area $30$ cm² and height $7$ cm",
      "fb": "A cylinder holds three times as much as the cone.",
-     "ok": false
+     "ok": false,
+     "y": "Treated a round solid with flat ends as matching the cone."
     },
     {
      "t": "a pyramid with base area $30$ cm² and height $21$ cm",
      "fb": "That pyramid holds three times as much as the cone.",
-     "ok": false
+     "ok": false,
+     "y": "Tripled the height, which triples the volume."
     },
     {
      "t": "a cuboid with base area $30$ cm² and height $7$ cm",
      "fb": "A cuboid holds three times as much as the cone.",
-     "ok": false
+     "ok": false,
+     "y": "Kept the height and base but left out the one third."
     }
    ],
    "sol": [
     {
-     "w": "Cone: $V = \\dfrac13 B h = \\dfrac13 (30)(7) = 70$ cm³",
-     "r": "The base of a cone is a circle of area $B$."
+     "p": "Cones and pyramids share a formula, so look for the same base area and height."
+    },
+    {
+     "w": "Cone: $\\dfrac13 (30)(7) = 70$ cm³",
+     "r": "The base of a cone is a circle, here of area $30$ cm².",
+     "rules": [
+      [
+       "Cone volume",
+       "$V = \\dfrac13 \\pi r^2 h$",
+       "base area $30$ and height $7$"
+      ]
+     ],
+     "y": "Three full cones of water exactly fill the cylinder with the same base and height."
     },
     {
      "f": "[[solid pyr 5.48 7 | h 7 cm | cap base 30 cm²]]",
      "c": "A pyramid also holds one third of base area times height."
     },
     {
-     "w": "Pyramid: $V = \\dfrac13 B h = \\dfrac13 (30)(7) = 70$ cm³",
-     "r": "The same base area and height give the same volume."
+     "w": "Pyramid: $\\dfrac13 (30)(7) = 70$ cm³",
+     "r": "The same base area and height give the same volume.",
+     "rules": [
+      [
+       "Pyramid volume",
+       "$V = \\dfrac13 \\times \\text{base area} \\times h$",
+       "base area $30$ and height $7$"
+      ]
+     ],
+     "y": "Like a cone, a pyramid narrows to a point and holds a third of the prism with the same base and height."
+    },
+    {
+     "k": "A cuboid or cylinder of these sizes would hold $210$ cm³."
     }
    ],
    "marks": 1,
@@ -1745,7 +2555,8 @@ window.UNITS.e8={
     {
      "t": "The cube, by about $381$ cm³",
      "fb": "The sphere formula uses $\\dfrac43$, not $\\dfrac13$.",
-     "ok": false
+     "ok": false,
+     "y": "Used the cone's fraction for the ball."
     },
     {
      "t": "The ball, by about $12$ cm³",
@@ -1755,26 +2566,50 @@ window.UNITS.e8={
     {
      "t": "The ball, by about $3677$ cm³",
      "fb": "That uses the diameter as the radius.",
-     "ok": false
+     "ok": false,
+     "y": "Halved nothing and cubed $10$ as if it were the radius."
     },
     {
      "t": "The cube, by about $198$ cm³",
      "fb": "$4 \\pi r^2$ is the surface area of the ball, not its volume.",
-     "ok": false
+     "ok": false,
+     "y": "Found the area of the ball's surface and compared that."
     }
    ],
    "sol": [
     {
-     "w": "Ball: $V = \\dfrac43 \\pi (5)^3 \\approx 523.6$ cm³",
-     "r": "Halve the diameter, then substitute into the sphere formula."
+     "p": "Work out both volumes and subtract. Only the ball needs its diameter halved."
     },
     {
-     "w": "Cube: $V = 8^3 = 512$ cm³",
-     "r": "Multiply the three edges."
+     "w": "$\\dfrac43 \\pi (5)^3 \\approx 523.6$ cm³",
+     "r": "Halve the diameter, then substitute into the sphere formula.",
+     "rules": [
+      [
+       "Sphere volume",
+       "$V = \\dfrac43\\pi r^3$",
+       "the ball has $r = 5$"
+      ]
+     ],
+     "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
+    },
+    {
+     "w": "$8^3 = 512$ cm³",
+     "r": "Multiply the three edges of the cube.",
+     "rules": [
+      [
+       "Box volume",
+       "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+       "all edges are $8$"
+      ]
+     ],
+     "y": "One layer of unit cubes covers the base, and the height counts the layers."
     },
     {
      "w": "$523.6 - 512 = 11.6$ cm³",
      "r": "Subtract the smaller volume from the larger. This is about $12$ cm³."
+    },
+    {
+     "k": "Two solids of nearly the same size fit the small difference."
     }
    ],
    "marks": 1,
@@ -1792,7 +2627,8 @@ window.UNITS.e8={
     {
      "t": "$16\\dfrac23$ m",
      "fb": "That uses the ratio of the areas as the ratio of the heights.",
-     "ok": false
+     "ok": false,
+     "y": "Used the ratio of the areas as the ratio of the heights."
     },
     {
      "t": "$10$ m",
@@ -1802,26 +2638,58 @@ window.UNITS.e8={
     {
      "t": "$38$ m",
      "fb": "Similar solids are scaled by a factor, not by adding $32$.",
-     "ok": false
+     "ok": false,
+     "y": "Added the difference of the areas to the height."
     },
     {
      "t": "$8.4$ m",
      "fb": "A cube root is for volumes. Areas need a square root.",
-     "ok": false
+     "ok": false,
+     "y": "Took a cube root, which belongs to volumes."
     }
    ],
    "sol": [
     {
-     "w": "$k^2 = \\dfrac{50}{18} = \\dfrac{25}{9}$",
-     "r": "Divide the surface areas to get the square of the scale factor."
+     "p": "The areas give the square of the scale factor. A square root turns it into a length factor."
     },
     {
-     "w": "$k = \\dfrac53$",
-     "r": "Take the square root."
+     "w": "$\\dfrac{50}{18} = \\dfrac{25}{9}$",
+     "r": "Divide the surface areas to get the square of the scale factor.",
+     "rules": [
+      [
+       "Areas of similar solids",
+       "$\\dfrac{A_2}{A_1} = k^2$",
+       "areas $18$ and $50$"
+      ]
+     ],
+     "y": "Every face is scaled by $k$ in two directions, so each area is multiplied by $k \\times k$."
     },
     {
-     "w": "$h = 6 \\times \\dfrac53 = 10$ m",
-     "r": "Multiply the small height by the scale factor."
+     "w": "Scale factor $= \\dfrac53$",
+     "r": "Take the square root.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$5^2 = 25$ and $3^2 = 9$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "w": "Height $= 6 \\times \\dfrac53 = 10$ m",
+     "r": "Multiply the small height by the scale factor.",
+     "rules": [
+      [
+       "Similar solids",
+       "all matching lengths are multiplied by one scale factor $k$",
+       "heights grow by $\\dfrac53$"
+      ]
+     ],
+     "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
+    },
+    {
+     "k": "From $6$ to $10$ is a factor of $\\dfrac53$, and its square takes $18$ to $50$."
     }
    ],
    "marks": 1,
@@ -1843,14 +2711,32 @@ window.UNITS.e8={
      "text": "Find the height of the water. Round your answer to the nearest tenth.",
      "sol": [
       {
+       "p": "The water takes the shape of a cylinder with the vase's radius and an unknown height."
+      },
+      {
+       "f": "[[solid cyl 6 20 | r 6 cm | cap water height h | fill .66]]",
+       "c": "The water is a shorter cylinder inside the vase."
+      },
+      {
        "w": "$1500 = \\pi (6)^2 h$",
-       "r": "Substitute the volume of water into $V = \\pi r^2 h$.",
-       "m": "M1"
+       "r": "Let $h$ be the height of the water, and substitute.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "volume $1500$ and $r = 6$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
        "w": "$h = \\dfrac{1500}{36\\pi} \\approx 13.3$ cm",
        "r": "Divide both sides by $36\\pi$.",
        "m": "A1"
+      },
+      {
+       "k": "The water is below the top of the $20$ cm vase."
       }
      ],
      "ans": "$13.3$ cm"
@@ -1861,12 +2747,23 @@ window.UNITS.e8={
      "text": "Can another $1000$ cm³ of water be poured in without overflowing? Explain.",
      "sol": [
       {
+       "p": "Compare the water there would be with what the vase can hold, as a volume or as a height."
+      },
+      {
        "h": "Method 1: Find the space left"
       },
       {
        "w": "$\\pi (6)^2 (20) - 1500 \\approx 2261.9 - 1500 = 761.9$ cm³",
        "r": "Subtract the water from the volume of the whole vase.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "the full vase has $h = 20$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
        "w": "No",
@@ -1885,6 +2782,9 @@ window.UNITS.e8={
        "w": "No",
        "r": "The water would need to be $22.1$ cm high, but the vase is only $20$ cm high.",
        "m": "R1"
+      },
+      {
+       "k": "About $238$ cm³ would spill."
       }
      ],
      "ans": "No"
@@ -1909,12 +2809,23 @@ window.UNITS.e8={
      "text": "Is the funnel short enough to fit? Show how you know.",
      "sol": [
       {
+       "p": "Find how tall a cone of this width and volume is, or how much a $10$ cm cone would hold."
+      },
+      {
        "h": "Method 1: Find the height of the funnel"
       },
       {
-       "w": "$r = 12 \\div 2 = 6$ and $300 = \\dfrac13 \\pi (6)^2 h$",
+       "w": "Radius $= 6$ cm, and $300 = \\dfrac13 \\pi (6)^2 h$",
        "r": "Halve the diameter and substitute into $V = \\dfrac13 \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "volume $300$ and radius $6$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$h = \\dfrac{900}{36\\pi}$",
@@ -1935,17 +2846,25 @@ window.UNITS.e8={
        "h": "Method 2: Find how much a 10 cm cone holds"
       },
       {
-       "w": "$r = 12 \\div 2 = 6$ and $V = \\dfrac13 \\pi (6)^2 (10)$",
-       "r": "Find the volume of a cone of the same width that is $10$ cm high.",
-       "m": "M1"
+       "w": "Volume $= \\dfrac13 \\pi (6)^2 (10)$",
+       "r": "The radius is $6$ cm. Take a cone of this width that is $10$ cm high.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "the test cone has $h = 10$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
-       "w": "$V = 120\\pi$",
+       "w": "Volume $= 120\\pi$",
        "r": "Work out the product.",
        "m": "M1"
       },
       {
-       "w": "$V \\approx 377$ cm³",
+       "w": "Volume $\\approx 377$ cm³",
        "r": "Write the value as a decimal.",
        "m": "A1"
       },
@@ -1953,6 +2872,9 @@ window.UNITS.e8={
        "w": "Yes, it fits",
        "r": "A $10$ cm cone would hold more than $300$ cm³, so the funnel is shorter than $10$ cm.",
        "m": "R1"
+      },
+      {
+       "k": "There are about $2$ cm to spare above the funnel."
       }
      ],
      "ans": "Yes, it is about $8.0$ cm high"
@@ -1977,14 +2899,28 @@ window.UNITS.e8={
      "text": "Find the total volume of the three balls. Round your answer to the nearest tenth.",
      "sol": [
       {
+       "p": "Find one ball's volume from its radius and take three of them."
+      },
+      {
        "w": "$3 \\times \\dfrac43 \\pi (3.3)^3$",
-       "r": "Halve the diameter to get $r = 3.3$, then multiply the volume of one ball by $3$.",
-       "m": "M1"
+       "r": "Halve the diameter to get the radius $3.3$, then multiply one ball by $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sphere volume",
+         "$V = \\dfrac43\\pi r^3$",
+         "$r = 3.3$"
+        ]
+       ],
+       "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
       },
       {
        "w": "$\\approx 451.6$ cm³",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Three times four thirds is $4$, so the total is $4\\pi (3.3)^3$."
       }
      ],
      "ans": "$451.6$ cm³"
@@ -1995,14 +2931,28 @@ window.UNITS.e8={
      "text": "What fraction of the tube do the balls fill?",
      "sol": [
       {
+       "p": "The tube is as tall as the three balls stacked. Divide the balls' volume by the tube's."
+      },
+      {
        "w": "Tube: $\\pi (3.3)^2 (19.8) \\approx 677.4$ cm³",
-       "r": "The tube is as tall as three balls, so $h = 3 \\times 6.6 = 19.8$ cm. Substitute into $V = \\pi r^2 h$.",
-       "m": "M1"
+       "r": "The height is $3 \\times 6.6 = 19.8$ cm.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 3.3$ and $h = 19.8$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
        "w": "$\\dfrac{451.6}{677.4} = \\dfrac23$",
        "r": "Divide the volume of the balls by the volume of the tube.",
        "m": "A1"
+      },
+      {
+       "k": "A single ball in its own short cylinder also fills two thirds."
       }
      ],
      "ans": "$\\dfrac23$"
@@ -2028,19 +2978,41 @@ window.UNITS.e8={
      "text": "Find the mass of the statue in kilograms.",
      "sol": [
       {
-       "w": "$k = \\dfrac{60}{12} = 5$",
-       "r": "Divide the matching heights to get the scale factor.",
-       "m": "M1"
+       "p": "The heights give the scale factor. Mass goes with volume, so use the factor three times."
+      },
+      {
+       "w": "Scale factor $= \\dfrac{60}{12} = 5$",
+       "r": "Divide the matching heights.",
+       "m": "M1",
+       "rules": [
+        [
+         "Similar solids",
+         "all matching lengths are multiplied by one scale factor $k$",
+         "heights $12$ and $60$"
+        ]
+       ],
+       "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
       },
       {
        "w": "$400 \\times 5^3 = 50\\,000$ g",
        "r": "Mass grows like volume, so multiply by the cube of the scale factor.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "$k = 5$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
       },
       {
        "w": "$50$ kg",
        "r": "Divide by $1000$.",
        "m": "A1"
+      },
+      {
+       "k": "A factor of $125$ on $400$ g gives fifty thousand grams."
       }
      ],
      "ans": "$50$ kg"
@@ -2051,14 +3023,28 @@ window.UNITS.e8={
      "text": "Painting the model took $8$ mL of paint. How much paint does the statue need?",
      "sol": [
       {
+       "p": "Paint covers the surface, so it goes with area."
+      },
+      {
        "w": "$8 \\times 5^2$",
        "r": "Paint covers the surface, so multiply by the square of the scale factor.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Areas of similar solids",
+         "$\\dfrac{A_2}{A_1} = k^2$",
+         "$k = 5$"
+        ]
+       ],
+       "y": "Every face is scaled by $k$ in two directions, so each area is multiplied by $k \\times k$."
       },
       {
        "w": "$200$ mL",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "The paint grows $25$ times, much less than the mass."
       }
      ],
      "ans": "$200$ mL"
@@ -2083,14 +3069,28 @@ window.UNITS.e8={
      "text": "Find the volume of juice in the jug in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\pi (6)^2 (15)$",
+       "p": "The juice forms a cylinder of height $15$ cm."
+      },
+      {
+       "w": "Volume $= \\pi (6)^2 (15)$",
        "r": "Substitute into $V = \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 6$ and $h = 15$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
        "w": "$540\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "The juice comes to about $1700$ cm³, or $1.7$ liters."
       }
      ],
      "ans": "$540\\pi$ cm³"
@@ -2101,14 +3101,28 @@ window.UNITS.e8={
      "text": "Find the volume of one cup in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi (4)^2 (9)$",
+       "p": "Each cup is a cone."
+      },
+      {
+       "w": "Volume $= \\dfrac13 \\pi (4)^2 (9)$",
        "r": "Substitute into $V = \\dfrac13 \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "$r = 4$ and $h = 9$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$48\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "Three of these cups would exactly fill a $9$ cm cylinder of radius $4$ cm."
       }
      ],
      "ans": "$48\\pi$ cm³"
@@ -2118,6 +3132,9 @@ window.UNITS.e8={
      "marks": 3,
      "text": "The juice cost $180$ baht. Each full cup sells for $25$ baht. How much profit can the seller make?",
      "sol": [
+      {
+       "p": "Count the full cups first, then take the cost away from the money received."
+      },
       {
        "w": "$\\dfrac{540\\pi}{48\\pi} = 11.25$",
        "r": "Divide the volume of juice by the volume of one cup.",
@@ -2132,6 +3149,9 @@ window.UNITS.e8={
        "w": "$11 \\times 25 - 180 = 95$ baht",
        "r": "Take the cost of the juice from the money for $11$ cups.",
        "m": "A1"
+      },
+      {
+       "k": "The $11$ cups use $528\\pi$ cm³, leaving $12\\pi$ in the jug."
       }
      ],
      "ans": "$95$ baht"
@@ -2157,14 +3177,28 @@ window.UNITS.e8={
      "text": "Find the volume of the ball in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac43 \\pi (6)^3$",
+       "p": "Use the sphere formula on the ball before it is melted."
+      },
+      {
+       "w": "Volume $= \\dfrac43 \\pi (6)^3$",
        "r": "Substitute into $V = \\dfrac43 \\pi r^3$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Sphere volume",
+         "$V = \\dfrac43\\pi r^3$",
+         "$r = 6$"
+        ]
+       ],
+       "y": "A sphere fills two thirds of the cylinder that just holds it, and $\\tfrac23 \\cdot \\pi r^2 \\cdot 2r = \\tfrac43 \\pi r^3$."
       },
       {
        "w": "$288\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "$216 \\div 3 = 72$, and four of those make $288$."
       }
      ],
      "ans": "$288\\pi$ cm³"
@@ -2175,14 +3209,28 @@ window.UNITS.e8={
      "text": "Find the volume of one cone in terms of $\\pi$.",
      "sol": [
       {
-       "w": "$V = \\dfrac13 \\pi (3)^2 (4)$",
+       "p": "One small cone needs the cone formula."
+      },
+      {
+       "w": "Volume $= \\dfrac13 \\pi (3)^2 (4)$",
        "r": "Substitute into $V = \\dfrac13 \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cone volume",
+         "$V = \\dfrac13 \\pi r^2 h$",
+         "$r = 3$ and $h = 4$"
+        ]
+       ],
+       "y": "Three full cones of water exactly fill the cylinder with the same base and height."
       },
       {
        "w": "$12\\pi$ cm³",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "The matching cylinder would hold $36\\pi$ cm³, which is three of these cones."
       }
      ],
      "ans": "$12\\pi$ cm³"
@@ -2193,14 +3241,20 @@ window.UNITS.e8={
      "text": "How many cones can be made?",
      "sol": [
       {
+       "p": "No metal is lost, so the ball's volume is shared out among the cones."
+      },
+      {
        "w": "$\\dfrac{288\\pi}{12\\pi}$",
-       "r": "Melting keeps the volume the same, so divide the volume of the ball by the volume of one cone.",
+       "r": "Melting keeps the volume the same, so divide the ball by one cone.",
        "m": "M1"
       },
       {
        "w": "$24$ cones",
        "r": "Work out the quotient.",
        "m": "A1"
+      },
+      {
+       "k": "$24$ cones of $12\\pi$ cm³ use all $288\\pi$ cm³."
       }
      ],
      "ans": "$24$"
@@ -2226,14 +3280,36 @@ window.UNITS.e8={
      "text": "Find the height of the large tank.",
      "sol": [
       {
-       "w": "$k = \\sqrt[3]{8} = 2$",
-       "r": "Take the cube root of the ratio of the volumes.",
-       "m": "M1"
+       "p": "The volume factor is given. Its cube root is the length factor."
       },
       {
-       "w": "$h = 1.2 \\times 2 = 2.4$ m",
+       "w": "Scale factor $= \\sqrt[3]{8} = 2$",
+       "r": "Take the cube root of the ratio of the volumes.",
+       "m": "M1",
+       "rules": [
+        [
+         "Volumes of similar solids",
+         "$V_2 = V_1 \\times k^3$",
+         "$k^3 = 8$"
+        ]
+       ],
+       "y": "A volume is scaled by $k$ in three directions, so it is multiplied by $k \\times k \\times k$."
+      },
+      {
+       "w": "Height $= 1.2 \\times 2 = 2.4$ m",
        "r": "Multiply the small height by the scale factor.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Similar solids",
+         "all matching lengths are multiplied by one scale factor $k$",
+         "each length doubles"
+        ]
+       ],
+       "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
+      },
+      {
+       "k": "Doubling every length gives $2 \\times 2 \\times 2 = 8$ times the water."
       }
      ],
      "ans": "$2.4$ m"
@@ -2244,15 +3320,26 @@ window.UNITS.e8={
      "text": "Find the volume of the large tank. Round your answer to the nearest tenth.",
      "sol": [
       {
+       "p": "Use the large measurements, or multiply the small volume by $8$."
+      },
+      {
        "h": "Method 1: Use the formula"
       },
       {
-       "w": "$V = \\pi (1)^2 (2.4)$",
+       "w": "Volume $= \\pi (1)^2 (2.4)$",
        "r": "The large radius is $2 \\times 0.5 = 1$ m. Substitute into $V = \\pi r^2 h$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "$r = 1$ and $h = 2.4$"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
-       "w": "$V \\approx 7.5$ m³",
+       "w": "Volume $\\approx 7.5$ m³",
        "r": "Work out the value.",
        "m": "A1"
       },
@@ -2260,14 +3347,25 @@ window.UNITS.e8={
        "h": "Method 2: Use the small tank"
       },
       {
-       "w": "$V = 8 \\times \\pi (0.5)^2 (1.2)$",
+       "w": "Volume $= 8 \\times \\pi (0.5)^2 (1.2)$",
        "r": "Multiply the small volume by $8$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Cylinder volume",
+         "$V = \\pi r^2 h$",
+         "the small tank, $8$ times over"
+        ]
+       ],
+       "y": "A cylinder is a stack of identical circles: the base area $\\pi r^2$, repeated up through the height $h$."
       },
       {
-       "w": "$V \\approx 7.5$ m³",
+       "w": "Volume $\\approx 7.5$ m³",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "The small tank holds about $0.94$ m³, and eight of those make $7.5$."
       }
      ],
      "ans": "$7.5$ m³"
@@ -2278,14 +3376,28 @@ window.UNITS.e8={
      "text": "The same hose takes $5$ minutes to fill the small tank. How long does it take to fill the large tank?",
      "sol": [
       {
+       "p": "At a steady flow, filling time is in step with volume."
+      },
+      {
        "w": "$5 \\times 8$",
        "r": "The water flows at the same rate, so the time grows like the volume.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Similar solids",
+         "all matching lengths are multiplied by one scale factor $k$",
+         "the volume is $8$ times as large"
+        ]
+       ],
+       "y": "Similar solids have exactly the same shape, so one stretch changes every length together."
       },
       {
        "w": "$40$ minutes",
        "r": "Work out the product.",
        "m": "A1"
+      },
+      {
+       "k": "It is longer than $10$ minutes, the answer that scaling by the height would give."
       }
      ],
      "ans": "$40$ minutes"

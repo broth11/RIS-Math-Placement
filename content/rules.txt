@@ -164,3 +164,11 @@ Square | $P = 4s$ and $A = s^2$ | A square has four equal sides, and its inside 
 Square roots of a number | $x^2 = a$ with $a > 0$ gives $x = \pm\sqrt{a}$ | A negative number squared is positive, so both signs give back $a$.
 Irrational number | cannot be written as a fraction of whole numbers: its decimal never ends and never repeats | A fraction's long division has only so many remainders, so its decimal must stop or repeat.
 Repeating decimal | if a block of $n$ digits repeats, $10^n x - x$ is a whole number | Moving one full block lines up the endless tails, so subtracting removes them.
+
+# Volume
+Cylinder volume | $V = \pi r^2 h$ | A cylinder is a stack of identical circles: the base area $\pi r^2$, repeated up through the height $h$.
+Cone volume | $V = \dfrac13 \pi r^2 h$ | Three full cones of water exactly fill the cylinder with the same base and height.
+Pyramid volume | $V = \dfrac13 \times \text{base area} \times h$ | Like a cone, a pyramid narrows to a point and holds a third of the prism with the same base and height.
+Box volume | $V = \text{length} \times \text{width} \times \text{height}$ | One layer of unit cubes covers the base, and the height counts the layers.
+Diameter and radius | $r = \dfrac{d}{2}$, where $d$ is the diameter | A diameter runs right across through the center, so it is two radii end to end.
+Similar solids | all matching lengths are multiplied by one scale factor $k$ | Similar solids have exactly the same shape, so one stretch changes every length together.

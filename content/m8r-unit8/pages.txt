@@ -6,20 +6,26 @@ The volume of a cylinder with radius $r$ and height $h$ is
 [[solid cyl 3 5 | r r | h h]]
 
 * $\pi r^2 h$ :: Base area times height.
-- $2\pi r h$ :: That is the curved surface area.
-- $\pi r^2$ :: That is the area of one base.
-- $\dfrac13 \pi r^2 h$ :: That is a cone.
->> $V = (\text{base area}) \times h = \pi r^2 h$ || Multiply the base area by the height.
+- $2\pi r h$ :: That is the curved surface area. ::: Found the area of the label wrapped round the side.
+- $\pi r^2$ :: That is the area of one base. ::: Stopped at the base and never used the height.
+- $\dfrac13 \pi r^2 h$ :: That is a cone. ::: Used the factor that belongs to a pointed solid.
+~plan A cylinder has the same cross-section all the way up, so volume is base area times height.
+>> Volume $=$ base area $\times\, h = \pi r^2 h$ || Multiply the base area by the height.
+~rule Cylinder volume | the base is a circle of radius $r$
+~check The answer multiplies three lengths, as a volume must.
 @@mcq Conclusion
 The radius of a cylinder is doubled and the height stays the same. The volume is multiplied by
 
 [[solid cyl 2 4 | r r | h h | cyl 4 4 | r 2r | h h]]
 
 * $4$ :: The radius is squared, so $2^2 = 4$.
-- $2$ :: The radius appears squared.
-- $8$ :: Only two lengths change.
-- $1$ :: A wider cylinder holds more.
+- $2$ :: The radius appears squared. ::: Forgot that the radius is squared.
+- $8$ :: Only two lengths change. ::: Added a third doubling, for a height that did not change.
+- $1$ :: A wider cylinder holds more. ::: Expected no change because the height is the same.
+~plan Only the radius changes, and the radius is squared in the volume.
 >> $\pi (2r)^2 h = 4 \pi r^2 h$ || Replace $r$ with $2r$.
+~rule Cylinder volume | the new radius is $2r$
+~check With $r = 1$ and $h = 1$ the volume goes from $\pi$ to $4\pi$.
 ?? (2*7)**2==4*7**2
 @@mcq Common mistake
 A cylinder has diameter $10$ cm and height $3$ cm. A student writes $V = \pi (10)^2 (3)$. What is wrong?
@@ -27,11 +33,14 @@ A cylinder has diameter $10$ cm and height $3$ cm. A student writes $V = \pi (10
 [[solid cyl 5 3 | d 10 cm | h 3 cm]]
 
 * The radius is $5$, not $10$ :: Halve the diameter before squaring.
-- The height should be squared :: Only the radius is squared.
-- The $\pi$ should be left out :: A circle needs $\pi$.
-- Nothing is wrong :: The formula uses the radius.
+- The height should be squared :: Only the radius is squared. ::: Thought the height needs squaring as well as the radius.
+- The $\pi$ should be left out :: A circle needs $\pi$. ::: Forgot that the base is a circle.
+- Nothing is wrong :: The formula uses the radius. ::: Did not spot that a diameter was given.
+~plan The formula asks for a radius, and the question gives a diameter.
 >> [[solid cyl 5 3 | r 5 cm | h 3 cm]] || The radius goes from the center to the edge, so it is half of the diameter.
->> $r = 10 \div 2 = 5$, so $V = 75\pi$ || Find the radius first.
+>> Radius $= 10 \div 2 = 5$, so the volume is $75\pi$ || Find the radius first.
+~rule Cylinder volume | radius $5$ and height $3$
+~check The student's $300\pi$ is four times too big, as doubling a radius would do.
 ?? pi*5**2*3==75*pi
 @@frq Basic | Find the volume
 A cylinder has radius $4$ cm and height $9$ cm.
@@ -39,8 +48,12 @@ A cylinder has radius $4$ cm and height $9$ cm.
 [[solid cyl 4 9 | r 4 cm | h 9 cm]]
 
 (a) [2] Find its volume. Round to the nearest tenth.
->> $V = \pi (4)^2 (9)$ || Substitute into $V = \pi r^2 h$. || M1
->> $V = 144\pi \approx 452.4$ cm³ || Work out the value. || A1
+~plan Both the radius and the height are given, so substitute them straight in.
+>> Volume $= \pi (4)^2 (9)$ || Substitute into $V = \pi r^2 h$. || M1
+~rule Cylinder volume | $r = 4$ and $h = 9$
+>> $144\pi \approx 452.4$ cm³ || Work out the value. || A1
+~skip rule: this works out the product
+~check Roughly, $3 \times 16 \times 9 = 432$, a little below the answer.
 = $452.4$ cm³
 ?? near((pi*16*9).evalf(),452.4)
 @@frq On-level | Find the height
@@ -49,9 +62,13 @@ A can holds $500$ cm³ and has radius $4$ cm.
 [[solid cyl 4 9.9 | r 4 cm | h h]]
 
 (a) [3] Find its height to the nearest tenth.
+~plan The volume is known and the height is not. Substitute, then solve.
 >> $500 = \pi (4)^2 h$ || Substitute into the volume formula. || M1
+~rule Cylinder volume | $V = 500$ and $r = 4$
 >> $h = \dfrac{500}{16\pi}$ || Divide both sides by $16\pi$. || M1
 >> $h \approx 9.9$ cm || Work out the value. || A1
+~skip rule: these solve for $h$
+~check The base is about $50$ cm², and ten layers of that hold about $500$ cm³.
 = $9.9$ cm
 ?? abs((500/(16*pi)).evalf()-9.9)<0.05
 @@frq Advanced | A hollow pipe
@@ -60,9 +77,14 @@ A concrete pipe is $3$ m long. Its outer radius is $6$ m and its inner radius is
 [[solid pipe 6 2 3 | R 6 m | r 2 m | h 3 m]]
 
 (a) [3] Find the volume of concrete in terms of $\pi$.
+~plan The concrete is what is left when the hole is taken out of a solid cylinder.
 >> Outer: $\pi (6)^2 (3) = 108\pi$ || Find the volume of the whole cylinder. || M1
+~rule Cylinder volume | $r = 6$ and $h = 3$
 >> Inner: $\pi (2)^2 (3) = 12\pi$ || Find the volume of the hole. || M1
+~rule Cylinder volume | $r = 2$ and the same height
 >> $96\pi$ m³ || Subtract. || A1
+~skip rule: this subtracts the hole
+~check The ring-shaped end has area $36\pi - 4\pi = 32\pi$, and $3$ m of it gives $96\pi$.
 = $96\pi$ m³
 ?? 36*3-4*3==96
 
@@ -74,30 +96,39 @@ A cone and a cylinder have the same radius and height. The cylinder holds $60$ c
 [[solid cyl 3 6 | r r | h h | cone 3 6 | r r | h h]]
 
 * $20$ cm³ :: A cone is one third of the cylinder.
-- $30$ cm³ :: The factor is one third, not one half.
-- $180$ cm³ :: The cone is smaller than the cylinder.
-- $60$ cm³ :: The cone tapers to a point.
+- $30$ cm³ :: The factor is one third, not one half. ::: Halved, as if a cone were half of a cylinder.
+- $180$ cm³ :: The cone is smaller than the cylinder. ::: Multiplied by $3$ where it should divide.
+- $60$ cm³ :: The cone tapers to a point. ::: Treated the two shapes as holding the same amount.
+~plan Same base and same height means the cone is a fixed fraction of the cylinder.
 >> $\dfrac13 \times 60 = 20$ || Take one third.
+~rule Cone volume | a third of the matching cylinder's $60$
+~check Three such cones of $20$ cm³ refill the cylinder.
 @@mcq First step
 To find the height of a cone from its volume and radius, you first
 
 [[solid cone 4 6 | r r | h h]]
 
 * substitute into $V = \dfrac13 \pi r^2 h$ :: Then solve the equation for $h$.
-- divide the volume by the height :: The height is unknown.
-- double the radius :: The formula uses the radius.
-- take the square root of the volume :: There is no square root for $h$.
->> $V = \dfrac13 \pi r^2 h$, then solve for $h$ || Start from the formula.
+- divide the volume by the height :: The height is unknown. ::: Divided by a length that is exactly what is being looked for.
+- double the radius :: The formula uses the radius. ::: Changed the radius, which the question already gives.
+- take the square root of the volume :: There is no square root for $h$. ::: Took a root, though $h$ appears only to the first power.
+~plan Decide which formula links volume, radius and height, then see what is unknown in it.
+>> Volume $= \dfrac13 \pi r^2 h$, then solve for $h$ || Start from the formula.
+~rule Cone volume | the volume and $r$ are known
+~check Once the two known numbers are in, the equation has only one unknown.
 @@mcq Common mistake
 A cone has radius $3$ and height $5$. A student says $V = 45\pi$. What is wrong?
 
 [[solid cone 3 5 | r 3 | h 5]]
 
 * The factor $\dfrac13$ is missing: $V = 15\pi$ :: $\tfrac13 \pi (9)(5) = 15\pi$.
-- The radius should not be squared :: The base is a circle of area $\pi r^2$.
-- The height should be squared :: Only the radius is squared.
-- Nothing is wrong :: That is the cylinder.
+- The radius should not be squared :: The base is a circle of area $\pi r^2$. ::: Did not think the formula squares the radius.
+- The height should be squared :: Only the radius is squared. ::: Squared the wrong measurement.
+- Nothing is wrong :: That is the cylinder. ::: Accepted the cylinder volume for a cone.
+~plan Compare the student's number with what the cone formula gives.
 >> $\dfrac13 \pi (3)^2 (5) = 15\pi$ || Include the one third.
+~rule Cone volume | $r = 3$ and $h = 5$
+~check The student's $45\pi$ is exactly three times as large.
 ?? R(1,3)*9*5==15
 @@frq Basic | Find the volume
 A cone has radius $6$ cm and height $7$ cm.
@@ -105,8 +136,12 @@ A cone has radius $6$ cm and height $7$ cm.
 [[solid cone 6 7 | r 6 cm | h 7 cm]]
 
 (a) [2] Find its volume. Round to the nearest tenth.
->> $V = \dfrac13 \pi (6)^2 (7)$ || Substitute into the cone formula. || M1
->> $V = 84\pi \approx 263.9$ cm³ || Work out the value. || A1
+~plan Substitute the radius and height into the cone formula.
+>> Volume $= \dfrac13 \pi (6)^2 (7)$ || Substitute into the cone formula. || M1
+~rule Cone volume | $r = 6$ and $h = 7$
+>> $84\pi \approx 263.9$ cm³ || Work out the value. || A1
+~skip rule: this works out the product
+~check A cylinder of this size would hold $252\pi$, three times as much.
 = $263.9$ cm³
 ?? near((84*pi).evalf(),263.9)
 @@frq On-level | Find the height
@@ -115,9 +150,13 @@ A cone has volume $50\pi$ in³ and radius $5$ in.
 [[solid cone 5 6 | r 5 in | h h]]
 
 (a) [3] Find its height.
+~plan Everything except the height is known, so form an equation for $h$.
 >> $50\pi = \dfrac13 \pi (25) h$ || Substitute into the cone formula. || M1
+~rule Cone volume | $r = 5$ and the volume is $50\pi$
 >> $150 = 25h$ || Multiply by $3$ and divide by $\pi$. || M1
 >> $h = 6$ in || Divide by $25$. || A1
+~skip rule: these solve for $h$
+~check A third of $25\pi \times 6$ is $50\pi$ again.
 = $6$ in
 ?? R(1,3)*25*6==50
 @@frq Advanced | Two containers
@@ -126,10 +165,15 @@ A cone-shaped cup has radius $4$ cm and height $12$ cm. A cylinder has radius $4
 [[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm]]
 
 (a) [3] The full cone is poured into the cylinder. How high does the water reach?
->> [[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm | fill .4444]] || The same volume of water fills the cone and the bottom part of the cylinder.
+~plan The water keeps its volume when it is poured. Find that volume, then fit it into the cylinder.
+>> [[solid cone 4 12 | tip down | r 4 cm | h 12 cm | cyl 4 9 | r 4 cm | fill .4444 | cap water height h]] || The same volume of water fills the cone and the bottom part of the cylinder.
 >> Cone: $\dfrac13 \pi (16)(12) = 64\pi$ cm³ || Find the volume of water. || M1
->> $64\pi = \pi (16) h$ || Set it equal to the cylinder's volume. || M1
+~rule Cone volume | $r = 4$ and $h = 12$
+>> $64\pi = \pi (16) h$ || Let $h$ be the height of the water in the cylinder. || M1
+~rule Cylinder volume | the water is a cylinder of height $h$
 >> $h = 4$ cm || Divide by $16\pi$. || A1
+~skip rule: this solves for $h$
+~check With equal radii, the water stands a third as high as in the cone.
 = $4$ cm
 ?? R(1,3)*16*12==16*4
 
@@ -141,31 +185,40 @@ The volume of a sphere with radius $r$ is
 [[solid sph 5 | r r]]
 
 * $\dfrac43 \pi r^3$ :: The radius is cubed.
-- $4 \pi r^2$ :: That is the surface area.
-- $\dfrac13 \pi r^3$ :: The factor is four thirds.
-- $\dfrac43 \pi r^2$ :: A volume needs a cubed length.
->> $V = \dfrac43 \pi r^3$ || Recall the sphere formula.
+- $4 \pi r^2$ :: That is the surface area. ::: Gave the area of the skin of the sphere.
+- $\dfrac13 \pi r^3$ :: The factor is four thirds. ::: Used the fraction from the cone formula.
+- $\dfrac43 \pi r^2$ :: A volume needs a cubed length. ::: Squared the radius, which gives an area.
+~plan A volume formula has a cubed length. Among those, pick the right fraction.
+>> Volume $= \dfrac43 \pi r^3$ || Recall the sphere formula.
+~rule Sphere volume | radius $r$
+~check For $r = 3$ this gives $36\pi$, two thirds of the cylinder that just holds it.
 @@mcq First step
 A sphere has diameter $12$ cm. Before using the formula you should
 
 [[solid sph 6 | d 12 cm]]
 
 * halve the diameter to get $r = 6$ :: The formula needs the radius.
-- cube the diameter :: That gives eight times too much.
-- double the diameter :: The radius is smaller than the diameter.
-- use $\pi = 12$ :: $\pi$ is a constant.
+- cube the diameter :: That gives eight times too much. ::: Cubed $12$, the measurement right across.
+- double the diameter :: The radius is smaller than the diameter. ::: Went the wrong way between diameter and radius.
+- use $\pi = 12$ :: $\pi$ is a constant. ::: Gave a new value to a fixed constant.
+~plan Check which measurement the formula uses.
 >> [[solid sph 6 | r 6 cm]]
->> $r = 12 \div 2 = 6$ || Find the radius.
+>> Radius $= 12 \div 2 = 6$ || Find the radius.
+~rule Diameter and radius | $d = 12$
+~check Twice $6$ cm reaches right across the ball.
 @@mcq Key idea
 The radius of a sphere is tripled. The volume is multiplied by
 
 [[solid sph 2 | d 2r | sph 6 | d 6r]]
 
 * $27$ :: $3^3 = 27$.
-- $3$ :: Volume grows with the cube of the length.
-- $9$ :: That is how area grows.
-- $81$ :: The radius is cubed, not raised to the fourth power.
+- $3$ :: Volume grows with the cube of the length. ::: Tripled once, as if volume were a length.
+- $9$ :: That is how area grows. ::: Used the factor for area.
+- $81$ :: The radius is cubed, not raised to the fourth power. ::: Counted the radius four times.
+~plan The volume depends on the radius cubed, so the factor of $3$ is cubed too.
 >> $(3r)^3 = 27 r^3$ || Cube the new radius.
+~rule Sphere volume | the new radius is $3r$
+~check With radius $1$ and then $3$, the volumes are $\dfrac43 \pi$ and $36\pi$.
 ?? (3*5)**3==27*5**3
 @@frq Basic | Find the volume
 A ball has radius $6$ cm.
@@ -173,8 +226,12 @@ A ball has radius $6$ cm.
 [[solid sph 6 | r 6 cm]]
 
 (a) [2] Find its volume. Round to the nearest tenth.
->> $V = \dfrac43 \pi (6)^3$ || Substitute into the sphere formula. || M1
->> $V = 288\pi \approx 904.8$ cm³ || Work out the value. || A1
+~plan The radius is given, so substitute it into the sphere formula.
+>> Volume $= \dfrac43 \pi (6)^3$ || Substitute into the sphere formula. || M1
+~rule Sphere volume | $r = 6$
+>> $288\pi \approx 904.8$ cm³ || Work out the value. || A1
+~skip rule: this works out the value
+~check With $\pi$ taken as about $3$, expect a little over $4 \times 216 = 864$ cm³.
 = $904.8$ cm³
 ?? near((288*pi).evalf(),904.8)
 @@frq On-level | Find the radius
@@ -183,9 +240,13 @@ A sphere has volume $972\pi$ m³.
 [[solid sph 9 | r r]]
 
 (a) [3] Find its radius.
+~plan Put the volume into the formula, isolate $r^3$, then take the cube root.
 >> $972\pi = \dfrac43 \pi r^3$ || Substitute into the formula. || M1
+~rule Sphere volume | the volume is $972\pi$
 >> $r^3 = 729$ || Divide by $\pi$ and multiply by $\dfrac34$. || M1
 >> $r = 9$ m || Take the cube root. || A1
+~rule Meaning of an nth root | $9^3 = 729$
+~check $\dfrac43 \times 729 = 972$, as given.
 = $9$ m
 ?? R(4,3)*9**3==972
 @@frq Advanced | A capsule
@@ -194,10 +255,15 @@ A capsule is a cylinder with a half sphere on each end. The radius is $3$ cm and
 [[solid caps 3 16 | l 16 cm | r 3 cm]]
 
 (a) [3] Find the volume in terms of $\pi$.
+~plan Split the capsule into a cylinder in the middle and two half spheres, which make one sphere.
 >> [[solid caps 3 16 | l 16 cm | h 10 cm | r 3 cm]] || The two half spheres take up 3 cm at each end.
 >> Cylinder length $16 - 2(3) = 10$ cm || Remove the two half spheres from the length. || M1
 >> $\pi (9)(10) + \dfrac43 \pi (27)$ || Add the cylinder and one whole sphere. || M1
+~rule Cylinder volume | $r = 3$ and length $10$
+~rule Sphere volume | $r = 3$
 >> $126\pi$ cm³ || Work out the sum. || A1
+~skip rule: this adds the two parts
+~check The cylinder gives $90\pi$ and the ends give $36\pi$.
 = $126\pi$ cm³
 ?? 9*10+R(4,3)*27==126
 
@@ -209,27 +275,36 @@ Two similar solids have a length ratio of $2 : 3$. The ratio of their volumes is
 [[solid cone 1.6 4 | h 2 | cone 2.4 6 | h 3]]
 
 * $8 : 27$ :: Cube the length ratio.
-- $4 : 9$ :: That is the ratio of surface areas.
-- $2 : 3$ :: That is the ratio of lengths.
-- $6 : 9$ :: Cube each number, do not triple it.
+- $4 : 9$ :: That is the ratio of surface areas. ::: Squared the ratio, which is for areas.
+- $2 : 3$ :: That is the ratio of lengths. ::: Treated volume as changing in step with length.
+- $6 : 9$ :: Cube each number, do not triple it. ::: Multiplied each number by $3$ in place of cubing.
+~plan Volume is built from three lengths, so the length ratio is used three times.
 >> $2^3 : 3^3 = 8 : 27$ || Cube the ratio.
+~rule Volumes of similar solids | the scale factor is $\dfrac32$
+~check Going from $8$ to $27$ multiplies by $3.375$, which is $1.5^3$.
 ?? R(2,3)**3==R(8,27)
 @@mcq Definition
 Two cylinders are similar when
 * their radii and heights are in the same ratio :: All matching lengths must be proportional.
-- they have equal radii :: The heights must match in ratio too.
-- they have equal volumes :: Different shapes can hold the same amount.
-- both are cylinders :: Cylinders can be tall or flat.
->> [[solid cyl 2 3 | r 2 | h 3 | cyl 4 6 | r 4 | h 6]] || An example: both the radius and the height are multiplied by 2.
->> $\dfrac{r_1}{r_2} = \dfrac{h_1}{h_2}$ || Compare matching lengths.
+- they have equal radii :: The heights must match in ratio too. ::: Matched one length and ignored the others.
+- they have equal volumes :: Different shapes can hold the same amount. ::: Judged by how much they hold, not by their shape.
+- both are cylinders :: Cylinders can be tall or flat. ::: Took the same type of solid to mean the same shape.
+~plan Similar means one shape at two sizes, so every matching length must scale alike.
+>> [[solid cyl 2 3 | r r₁ = 2 | h h₁ = 3 | cyl 4 6 | r r₂ = 4 | h h₂ = 6]] || An example: both the radius and the height are multiplied by 2.
+>> $\dfrac{r_1}{r_2} = \dfrac{h_1}{h_2}$ || Let $r_1$ and $h_1$ be the small radius and height, and $r_2$ and $h_2$ the large.
+~rule Similar solids | radius and height share one factor
+~check In the example both fractions equal $\dfrac12$.
 @@mcq Common mistake
 A small statue is $\dfrac14$ the height of a large one made of the same material. A student says it has $\dfrac14$ of the mass. What is it?
 * $\dfrac{1}{64}$ :: Mass follows volume, which scales by $k^3$.
-- $\dfrac{1}{16}$ :: That is how surface area scales.
-- $\dfrac14$ :: That is how lengths scale.
-- $\dfrac{1}{12}$ :: Cube the factor, do not multiply by $3$.
+- $\dfrac{1}{16}$ :: That is how surface area scales. ::: Used the factor that applies to surface area.
+- $\dfrac14$ :: That is how lengths scale. ::: Let mass shrink by the same factor as height.
+- $\dfrac{1}{12}$ :: Cube the factor, do not multiply by $3$. ::: Multiplied the factor by $3$ instead of cubing it.
+~plan With the same material, mass is in step with volume, not with height.
 >> [[solid box 1 1 1 | h 1 | box 4 4 4 | h 4]] || A cube with 4 times the height holds 4 × 4 × 4 = 64 of the small cubes.
 >> $\left(\dfrac14\right)^3 = \dfrac{1}{64}$ || Cube the length ratio.
+~rule Volumes of similar solids | $k = \dfrac14$
+~check Sixty-four of the small statues would be needed to match the mass of the large one.
 ?? R(1,4)**3==R(1,64)
 @@frq Basic | Similar or not
 Cylinder $A$ has radius $3$ cm and height $8$ cm. Cylinder $B$ has radius $6$ cm and height $16$ cm.
@@ -237,8 +312,12 @@ Cylinder $A$ has radius $3$ cm and height $8$ cm. Cylinder $B$ has radius $6$ cm
 [[solid cyl 3 8 | r 3 cm | h 8 cm | cap A | cyl 6 16 | r 6 cm | h 16 cm | cap B]]
 
 (a) [2] Are they similar? Explain.
+~plan Compare the radii, then the heights, and see whether the two ratios agree.
 >> $\dfrac{3}{6} = \dfrac12$ and $\dfrac{8}{16} = \dfrac12$ || Compare both pairs of lengths. || M1
+~rule Similar solids | test the radius and the height
 >> Similar || The two ratios are equal. || A1
+~skip rule: the second step concludes
+~check Cylinder $B$ is cylinder $A$ with each length doubled.
 = Similar
 ?? R(3,6)==R(8,16)
 @@frq On-level | Find the larger volume
@@ -247,9 +326,14 @@ Two similar prisms have heights $6$ ft and $9$ ft. The smaller has volume $200$ 
 [[solid box 3 2.5 6 | h 6 ft | cap 200 ft³ | box 4.5 3.75 9 | h 9 ft | cap ?]]
 
 (a) [3] Find the volume of the larger one.
+~plan Get the length scale factor from the heights, then cube it for volume.
 >> Length ratio $\dfrac{9}{6} = \dfrac32$ || Divide the matching lengths. || M1
->> $V = 200 \times \left(\dfrac32\right)^3$ || Cube the ratio. || M1
+~rule Similar solids | the heights $6$ and $9$ match
+>> Volume $= 200 \times \left(\dfrac32\right)^3$ || Cube the ratio. || M1
+~rule Volumes of similar solids | $V_1 = 200$, $k = \dfrac32$
 >> $675$ ft³ || Work out the product. || A1
+~skip rule: this works out the product
+~check The answer is a bit more than three times $200$, matching $k^3 = 3.375$.
 = $675$ ft³
 ?? 200*R(27,8)==675
 @@frq Advanced | From area to volume

@@ -4,12 +4,17 @@ A cylinder has diameter $14$ cm and height $5$ cm. Its volume is
 [[solid cyl 7 5 | d 14 cm | h 5 cm]]
 
 * $245\pi$ cm³ :: The radius is $7$ cm, and $\pi (7)^2 (5) = 245\pi$.
-- $980\pi$ cm³ :: That uses the diameter in place of the radius.
-- $70\pi$ cm³ :: That is $2\pi r h$, the area of the curved surface.
-- $35\pi$ cm³ :: The radius has to be squared.
->> $r = \dfrac{14}{2} = 7$ || Halve the diameter to get the radius.
->> $V = \pi r^2 h = \pi (7)^2 (5)$ || Substitute into the volume formula.
->> $V = 245\pi$ cm³ || Multiply $49$ by $5$.
+- $980\pi$ cm³ :: That uses the diameter in place of the radius. ::: Put the measurement across the circle into the radius place.
+- $70\pi$ cm³ :: That is $2\pi r h$, the area of the curved surface. ::: Found the area of the curved side, not the space inside.
+- $35\pi$ cm³ :: The radius has to be squared. ::: Used the radius once where it must be squared.
+~plan The formula needs the radius, so halve the diameter first.
+>> Radius $= \dfrac{14}{2} = 7$ || Halve the diameter to get the radius.
+~rule Diameter and radius | $d = 14$
+>> Volume $= \pi (7)^2 (5)$ || Substitute into the volume formula.
+~rule Cylinder volume | $r = 7$ and $h = 5$
+>> $245\pi$ cm³ || Multiply $49$ by $5$.
+~skip rule: this is the product
+~check The circle holds $49\pi$ cm², and $5$ cm of it gives $245\pi$.
 ?? (14/2)**2*5==245
 @@mcq 2 | Reasoning
 A cylinder and a cone have the same radius and the same volume. The height of the cylinder is $5$ cm. The height of the cone is
@@ -17,16 +22,22 @@ A cylinder and a cone have the same radius and the same volume. The height of th
 [[solid cyl 3 3 | r r | h 5 cm | cone 3 9 | r r | h ?]]
 
 * $15$ cm :: A cone holds one third as much, so it must be three times as tall.
-- $\dfrac53$ cm :: A cone needs to be taller than the cylinder, not shorter.
-- $5$ cm :: With equal heights the cone holds only one third as much.
-- $10$ cm :: The factor is $3$, not $2$.
+- $\dfrac53$ cm :: A cone needs to be taller than the cylinder, not shorter. ::: Divided by $3$, which makes the cone shorter instead of taller.
+- $5$ cm :: With equal heights the cone holds only one third as much. ::: Assumed equal volumes need equal heights.
+- $10$ cm :: The factor is $3$, not $2$. ::: Doubled, using the wrong factor between cone and cylinder.
+~plan For the same radius, a cone needs extra height to make up for being pointed.
 # Method 1: Set the volumes equal
->> $\dfrac13 \pi r^2 h = \pi r^2 (5)$ || Write the cone volume equal to the cylinder volume.
+>> [[solid cyl 3 3 | r r | h 5 cm | cone 3 9 | r r | h h]] || Equal radius and equal volume. The cone has to be taller.
+>> $\dfrac13 \pi r^2 h = \pi r^2 (5)$ || Let $h$ be the cone's height, and set the two volumes equal.
+~rule Cone volume | the cone's side
+~rule Cylinder volume | the cylinder's side, height $5$
 >> $\dfrac13 h = 5$ || Divide both sides by $\pi r^2$.
 >> $h = 15$ cm || Multiply both sides by $3$.
 # Method 2: Compare the formulas
 >> Cone volume $= \dfrac13 \times$ (cylinder with the same base and height) || Recall how the two formulas are related.
+~rule Cone volume | a third of $\pi r^2 h$
 >> $h = 3 \times 5 = 15$ cm || Make the cone three times as tall to hold the same amount.
+~check A $15$ cm cylinder would hold three times as much, and a third of that is the original.
 ?? R(1,3)*15==5
 @@mcq 3 | Find the radius
 A sphere has a volume of $2304\pi$ cm³. Its radius is
@@ -34,12 +45,16 @@ A sphere has a volume of $2304\pi$ cm³. Its radius is
 [[solid sph 8 | r r]]
 
 * $12$ cm :: $\dfrac43 \pi (12)^3 = 2304\pi$.
-- $24$ cm :: That is the diameter.
-- $1728$ cm :: That is $r^3$. Take the cube root.
-- $48$ cm :: Take the cube root of $r^3$, do not divide it by a number.
+- $24$ cm :: That is the diameter. ::: Doubled the radius and answered with the distance right across.
+- $1728$ cm :: That is $r^3$. Take the cube root. ::: Stopped one step early, before the root.
+- $48$ cm :: Take the cube root of $r^3$, do not divide it by a number. ::: Divided $r^3$ by a number to get the radius.
+~plan Substitute the volume, isolate $r^3$, then undo the cube.
 >> $2304\pi = \dfrac43 \pi r^3$ || Substitute the volume into the sphere formula.
+~rule Sphere volume | the volume is $2304\pi$
 >> $r^3 = 2304 \times \dfrac34 = 1728$ || Divide both sides by $\pi$, then multiply by $\dfrac34$.
 >> $r = \sqrt[3]{1728} = 12$ cm || Take the cube root of both sides.
+~rule Meaning of an nth root | $12^3 = 1728$
+~check Cubing $12$ gives $1728$, and putting that back gives the $2304\pi$ we started with.
 ?? R(4,3)*12**3==2304
 @@mcq 4 | Similar solids
 Two similar solids have heights $4$ m and $12$ m. The smaller solid has a surface area of $35$ m². The surface area of the larger solid is
@@ -47,12 +62,17 @@ Two similar solids have heights $4$ m and $12$ m. The smaller solid has a surfac
 [[solid box 3 2 4 | h 4 m | cap 35 m² | box 9 6 12 | h 12 m | cap ?]]
 
 * $315$ m² :: Areas are multiplied by $k^2 = 9$.
-- $105$ m² :: That multiplies by $k = 3$, which is for lengths.
-- $945$ m² :: That multiplies by $k^3 = 27$, which is for volumes.
-- $43$ m² :: Similar solids are scaled by a factor, not by adding $8$.
->> $k = \dfrac{12}{4} = 3$ || Divide the matching heights to get the scale factor.
->> $S = 35 \times 3^2$ || Multiply the surface area by the square of the scale factor.
->> $S = 315$ m² || Work out the product.
+- $105$ m² :: That multiplies by $k = 3$, which is for lengths. ::: Scaled the area by the factor that belongs to lengths.
+- $945$ m² :: That multiplies by $k^3 = 27$, which is for volumes. ::: Scaled the area as if it were a volume.
+- $43$ m² :: Similar solids are scaled by a factor, not by adding $8$. ::: Added the difference in height to the area.
+~plan Find how the heights compare, then use that factor twice, because area has two directions.
+>> Scale factor $= \dfrac{12}{4} = 3$ || Divide the matching heights to get the scale factor.
+~rule Similar solids | heights $4$ and $12$
+>> Surface area $= 35 \times 3^2$ || Multiply the surface area by the square of the scale factor.
+~rule Areas of similar solids | $k = 3$
+>> $315$ m² || Work out the product.
+~skip rule: this is the product
+~check Each small face becomes a face nine times as large.
 ?? 35*(R(12,4))**2==315
 @@frq 1 | On-level | Glasses of juice
 A glass is a cylinder with radius $3.5$ cm and height $12$ cm.
@@ -60,18 +80,25 @@ A glass is a cylinder with radius $3.5$ cm and height $12$ cm.
 [[solid cyl 3.5 12 | r 3.5 cm | h 12 cm]]
 
 (a) [2] Find the volume of the glass. Round your answer to the nearest tenth.
->> $V = \pi r^2 h = \pi (3.5)^2 (12)$ || Substitute into the volume formula. || M1
->> $V = 147\pi \approx 461.8$ cm³ || Work out the value. || A1
+~plan The glass is a cylinder with both measurements given.
+>> Volume $= \pi (3.5)^2 (12)$ || Substitute into the volume formula. || M1
+~rule Cylinder volume | $r = 3.5$ and $h = 12$
+>> $147\pi \approx 461.8$ cm³ || Work out the value. || A1
+~skip rule: this works out the value
+~check With $\pi$ near $3$, the glass holds about $3 \times 12 \times 12 = 432$ cm³.
 = $461.8$ cm³
 ?? near((pi*R(7,2)**2*12).evalf(),461.8,0.05)
 (b) [2] A jug holds $2000$ cm³ of juice. How many glasses can be filled completely?
+~plan See how many times one glassful fits into the jug, and count only full glasses.
 # Method 1: Divide
 >> $\dfrac{2000}{147\pi} \approx 4.33$ || Divide the juice by the volume of one glass. || M1
 >> $4$ glasses || Round down, because the fifth glass is not full. || A1
 # Method 2: Count up
 >> $4 \times 461.8 = 1847.2$ and $5 \times 461.8 = 2309.0$ || Find the juice needed for $4$ and for $5$ glasses. || M1
 >> $4$ glasses || Choose the largest number that needs no more than $2000$ cm³. || A1
+~skip rule: these divide or count
 !> Rounding $4.33$ up to $5$ is wrong, since there is not enough juice.
+~check After four glasses about $153$ cm³ is left, less than one glass.
 = $4$ glasses
 ?? floor((2000/(147*pi)).evalf())==4
 @@frq 2 | On-level | A pile of sand
@@ -80,16 +107,23 @@ A pile of sand is a cone $2.5$ m high. It contains $30$ m³ of sand.
 [[solid cone 3.4 2.5 | d d | h 2.5 m]]
 
 (a) [4] Find the diameter of the base. Round your answer to the nearest tenth.
+~plan The volume and height are known. Find the radius first, then double it.
 # Method 1: Substitute, then solve
->> $30 = \dfrac13 \pi r^2 (2.5)$ || Substitute the volume and height into $V = \dfrac13 \pi r^2 h$. || M1
+>> [[solid cone 3.4 2.5 | r r | h 2.5 m]] || The radius of the base is half of the diameter d.
+>> $30 = \dfrac13 \pi r^2 (2.5)$ || Let $r$ be the base radius, and substitute into $V = \dfrac13 \pi r^2 h$. || M1
+~rule Cone volume | volume $30$ and height $2.5$
 >> $r^2 = \dfrac{90}{2.5\pi} = \dfrac{36}{\pi}$ || Multiply by $3$, then divide by $2.5\pi$. || M1
 >> $r = \sqrt{\dfrac{36}{\pi}} \approx 3.385$ || Take the positive square root. || A1
 >> $d = 2r \approx 6.8$ m || Double the radius. || A1
+~rule Diameter and radius | $d = 2r$
 # Method 2: Rearrange first
->> $r = \sqrt{\dfrac{3V}{\pi h}}$ || Rearrange $V = \dfrac13 \pi r^2 h$ to make $r$ the subject. || M1
->> $r = \sqrt{\dfrac{3(30)}{\pi (2.5)}}$ || Substitute $V = 30$ and $h = 2.5$. || M1
+>> $r = \sqrt{\dfrac{3 \times \text{volume}}{\pi \times \text{height}}}$ || Rearrange $V = \dfrac13 \pi r^2 h$ to make $r$ the subject. || M1
+~rule Cone volume | solved for $r$
+>> $r = \sqrt{\dfrac{3(30)}{\pi (2.5)}}$ || Substitute the volume $30$ and the height $2.5$. || M1
 >> $r \approx 3.385$ || Work out the value. || A1
 >> $d = 2r \approx 6.8$ m || Double the radius. || A1
+~rule Diameter and radius | again $d = 2r$
+~check A cone of radius $3.4$ and height $2.5$ holds about $30$ m³.
 = $6.8$ m
 ?? near((2*sqrt(90/(R(5,2)*pi))).evalf(),6.8,0.05)
 @@frq 3,1 | On-level | A ball in a box
@@ -98,13 +132,21 @@ A ball with diameter $22$ cm just fits inside a box shaped like a cube.
 [[solid box 22 22 22 | w 22 cm | sph 11 | d 22 cm]]
 
 (a) [2] Find the volume of the ball. Round your answer to the nearest tenth.
->> $V = \dfrac43 \pi r^3 = \dfrac43 \pi (11)^3$ || Halve the diameter to get $r = 11$, then substitute. || M1
->> $V \approx 5575.3$ cm³ || Work out the value. || A1
+~plan The diameter of the ball is given, so halve it before using the sphere formula.
+>> Volume $= \dfrac43 \pi (11)^3$ || Halve the diameter to get the radius $11$, then substitute. || M1
+~rule Sphere volume | $r = 11$
+>> $\approx 5575.3$ cm³ || Work out the value. || A1
+~skip rule: this works out the value
+~check The ball holds about half of the $10648$ cm³ box.
 = $5575.3$ cm³
 ?? near((R(4,3)*pi*11**3).evalf(),5575.3,0.05)
 (b) [2] Find the volume of the box that is not taken up by the ball. Round your answer to the nearest tenth.
+~plan The empty space is the whole cube with the ball taken away.
 >> $22^3 - 5575.28 = 10648 - 5575.28$ || Subtract the volume of the ball from the volume of the cube. || M1
+~rule Box volume | a cube of edge $22$
 >> $\approx 5072.7$ cm³ || Work out the difference. || A1
+~skip rule: this is the subtraction
+~check The ball and the empty space add back to $10648$ cm³.
 = $5072.7$ cm³
 ?? near((22**3-R(4,3)*pi*11**3).evalf(),5072.7,0.05)
 @@frq 4 | Advanced | Two similar cones
@@ -113,14 +155,23 @@ Two similar cones have volumes $54\pi$ cm³ and $250\pi$ cm³. The smaller cone 
 [[solid cone 4.2 9 | h 9 cm | cap 54π cm³ | cone 7 15 | h ? | cap 250π cm³]]
 
 (a) [3] Find the height of the larger cone.
->> $k^3 = \dfrac{250\pi}{54\pi} = \dfrac{125}{27}$ || Divide the volumes to get the cube of the scale factor. || M1
->> $k = \sqrt[3]{\dfrac{125}{27}} = \dfrac53$ || Take the cube root. || M1
->> $h = 9 \times \dfrac53 = 15$ cm || Multiply the small height by the scale factor. || A1
+~plan The volumes give the cube of the scale factor, and a cube root turns that into a length factor.
+>> $\dfrac{250\pi}{54\pi} = \dfrac{125}{27}$ || Divide the volumes to get the cube of the scale factor. || M1
+~rule Volumes of similar solids | the volumes are $54\pi$ and $250\pi$
+>> Scale factor $= \sqrt[3]{\dfrac{125}{27}} = \dfrac53$ || Take the cube root. || M1
+~rule Meaning of an nth root | $5^3 = 125$ and $3^3 = 27$
+>> Height $= 9 \times \dfrac53 = 15$ cm || Multiply the small height by the scale factor. || A1
+~rule Similar solids | heights share the factor $\dfrac53$
+~check The larger cone should be taller than $9$ cm, and it is.
 = $15$ cm
 ?? R(5,3)**3==R(250,54) and 9*R(5,3)==15
 (b) [2] Write the ratio of the surface area of the smaller cone to that of the larger cone.
+~plan Areas compare as the squares of matching lengths.
 >> $\left(\dfrac35\right)^2$ || Square the ratio of the lengths, smaller to larger. || M1
+~rule Areas of similar solids | small to large is $\dfrac35$
 >> $9 : 25$ || Write the ratio. || A1
+~skip rule: this writes the ratio
+~check The smaller cone's area is the smaller number, as it should be.
 = $9 : 25$
 ?? R(3,5)**2==R(9,25)
 @@frq 1,2 | Multistage | Popcorn
@@ -129,16 +180,25 @@ A cinema sells popcorn in two containers, both filled level with the top. A cyli
 [[solid cyl 8 15 | r 8 cm | h 15 cm | cap 120 baht | cone 10 24 | tip down | r 10 cm | h 24 cm | cap 90 baht]]
 
 (a) [2] Find the volume of the cylinder tub in terms of $\pi$.
->> $V = \pi r^2 h = \pi (8)^2 (15)$ || Substitute into the cylinder formula. || M1
+~plan The tub is a cylinder, so base area times height.
+>> Volume $= \pi (8)^2 (15)$ || Substitute into the cylinder formula. || M1
+~rule Cylinder volume | $r = 8$ and $h = 15$
 >> $960\pi$ cm³ || Work out the product. || A1
+~skip rule: this is the product
+~check The base area is about $200$ cm², and $15$ layers give about $3000$ cm³.
 = $960\pi$ cm³
 ?? 64*15==960
 (b) [2] Find the volume of the cone in terms of $\pi$.
->> $V = \dfrac13 \pi r^2 h = \dfrac13 \pi (10)^2 (24)$ || Substitute into the cone formula. || M1
+~plan The second container is a cone, so the factor of one third is needed.
+>> Volume $= \dfrac13 \pi (10)^2 (24)$ || Substitute into the cone formula. || M1
+~rule Cone volume | $r = 10$ and $h = 24$
 >> $800\pi$ cm³ || Work out the product. || A1
+~skip rule: this is the product
+~check Without the $\dfrac13$ this would be $2400\pi$, the cylinder around the cone.
 = $800\pi$ cm³
 ?? R(1,3)*100*24==800
 (c) [3] Which container gives more popcorn for each baht? Show how you know.
+~plan Compare on equal terms: either popcorn for one baht, or the price of one cubic centimeter.
 # Method 1: Volume for each baht
 >> $\dfrac{960\pi}{120} = 8\pi \approx 25.1$ cm³ || Divide the volume of the tub by its price. || M1
 >> $\dfrac{800\pi}{90} \approx 27.9$ cm³ || Divide the volume of the cone by its price. || M1
@@ -147,6 +207,8 @@ A cinema sells popcorn in two containers, both filled level with the top. A cyli
 >> $\dfrac{120}{960\pi} \approx 0.0398$ baht || Divide the price of the tub by its volume. || M1
 >> $\dfrac{90}{800\pi} \approx 0.0358$ baht || Divide the price of the cone by its volume. || M1
 >> The cone || Each cubic centimeter of popcorn costs less in it. || R1
+~skip rule: these compare unit rates
+~check The bigger tub is not the better buy here.
 = The cone
 ?? 800/90>960/120
 @@frq 2,3 | Multistage | Will it overflow?
@@ -155,18 +217,29 @@ An ice cream cone has radius $3$ cm and height $11$ cm. A scoop of ice cream is 
 [[solid sph 3 | r 3 cm | cone 3 11 | tip down | r 3 cm | h 11 cm]]
 
 (a) [2] Find the volume of the cone in terms of $\pi$.
->> $V = \dfrac13 \pi (3)^2 (11)$ || Substitute into $V = \dfrac13 \pi r^2 h$. || M1
+~plan Use the cone formula with the radius and height of the ice cream cone.
+>> Volume $= \dfrac13 \pi (3)^2 (11)$ || Substitute into $V = \dfrac13 \pi r^2 h$. || M1
+~rule Cone volume | $r = 3$ and $h = 11$
 >> $33\pi$ cm³ || Work out the product. || A1
+~skip rule: this is the product
+~check The pointed shape holds much less than the $99\pi$ cm³ of a cylinder around it.
 = $33\pi$ cm³
 ?? R(1,3)*9*11==33
 (b) [2] Find the volume of the scoop in terms of $\pi$.
->> $V = \dfrac43 \pi (3)^3$ || Substitute into $V = \dfrac43 \pi r^3$. || M1
+~plan The scoop is a sphere of radius $3$ cm.
+>> Volume $= \dfrac43 \pi (3)^3$ || Substitute into $V = \dfrac43 \pi r^3$. || M1
+~rule Sphere volume | $r = 3$
 >> $36\pi$ cm³ || Work out the product. || A1
+~skip rule: this is the product
+~check The scoop holds four times as much as a cone of radius $3$ cm and height $3$ cm.
 = $36\pi$ cm³
 ?? R(4,3)*27==36
 (c) [2] All of the ice cream melts into the empty cone. Does the cone overflow? If so, by how much, to the nearest tenth?
+~plan Melted ice cream keeps its volume, so compare it with what the cone can hold.
 >> $36\pi - 33\pi = 3\pi$ || Subtract the volume of the cone from the volume of ice cream. || M1
 >> Yes, by $3\pi \approx 9.4$ cm³ || The ice cream takes up more space than the cone has. || R1
+~skip rule: these subtract and conclude
+~check The whole scoop must fit inside the cone here, not only the lower half of it.
 = Yes, by $9.4$ cm³
 ?? near((3*pi).evalf(),9.4,0.05)
 @@frq 4,1 | Multistage | Two cans of paint
@@ -175,25 +248,37 @@ A small can of paint is a cylinder with radius $3$ cm and height $10$ cm. A larg
 [[solid cyl 3 10 | r 3 cm | h 10 cm | cap small | cyl 7.5 25 | r ? | h 25 cm | cap large]]
 
 (a) [2] Find the radius of the large can.
->> $k = \dfrac{25}{10} = 2.5$ || Divide the matching heights to get the scale factor. || M1
->> $r = 3 \times 2.5 = 7.5$ cm || Multiply the small radius by the scale factor. || A1
+~plan Similar cans share one scale factor, found from the two heights.
+>> Scale factor $= \dfrac{25}{10} = 2.5$ || Divide the matching heights. || M1
+~rule Similar solids | heights $10$ and $25$
+>> $3 \times 2.5 = 7.5$ cm || Multiply the small radius by the scale factor. || A1
+~skip rule: this applies the factor
+~check In both cans the height is $\dfrac{10}{3}$ times the radius.
 = $7.5$ cm
 ?? 3*R(25,10)==R(15,2)
 (b) [2] Find the volume of the large can. Round your answer to the nearest tenth.
+~plan With the large radius known, use the cylinder formula, or scale the small volume.
 # Method 1: Use the formula
->> $V = \pi (7.5)^2 (25)$ || Substitute the large radius and height into $V = \pi r^2 h$. || M1
->> $V = 1406.25\pi \approx 4417.9$ cm³ || Work out the value. || A1
+>> Volume $= \pi (7.5)^2 (25)$ || Substitute the large radius and height into $V = \pi r^2 h$. || M1
+~rule Cylinder volume | $r = 7.5$ and $h = 25$
+>> $1406.25\pi \approx 4417.9$ cm³ || Work out the value. || A1
 # Method 2: Use the scale factor
->> $V = \pi (3)^2 (10) \times 2.5^3$ || Multiply the small volume by the cube of the scale factor. || M1
->> $V = 1406.25\pi \approx 4417.9$ cm³ || Work out the value. || A1
+>> Volume $= \pi (3)^2 (10) \times 2.5^3$ || Multiply the small volume by the cube of the scale factor. || M1
+~rule Volumes of similar solids | $k = 2.5$
+>> $1406.25\pi \approx 4417.9$ cm³ || Work out the value. || A1
+~check The small can holds $90\pi$ cm³, and $15.625$ times that is $1406.25\pi$.
 = $4417.9$ cm³
 ?? near((pi*R(15,2)**2*25).evalf(),4417.9,0.05)
 (c) [2] The small can costs $40$ baht and the large can costs $500$ baht. Which can is the better value? Explain.
+~plan Find what the large can would cost at the small can's rate, or compare paint for each baht.
 # Method 1: Scale the price
 >> $40 \times 2.5^3 = 625$ baht || Find the price of the large can if paint cost the same as in the small can. || M1
+~rule Volumes of similar solids | the paint grows by $2.5^3$
 >> The large can || It costs $500$ baht, which is less than $625$ baht. || R1
 # Method 2: Volume for each baht
 >> $\dfrac{90\pi}{40} \approx 7.07$ and $\dfrac{1406.25\pi}{500} \approx 8.84$ || Divide each volume by its price. || M1
 >> The large can || It gives more paint for each baht. || R1
+~skip rule: these compare the rates
+~check The price grows $12.5$ times while the paint grows $15.625$ times.
 = The large can
 ?? 40*R(5,2)**3==625 and 1406.25/500>90/40
