@@ -21,7 +21,8 @@ Approved by Ben on 24 December 2026. The solution should show how to think, not 
 
 | Part | When | What it says |
 |---|---|---|
-| **Plan** | At the top of every solution, once for each part of an FRQ | One or two sentences: what to notice in the question, and why that suggests the method. Do not give the answer or list the steps. |
+| **Answer** | First and last in every solution, once for each part of an FRQ | The final answer. The first one lets a student check at once. The last one ends the working. Write it once in the content file; the page shows it in both places. |
+| **Plan** | Straight after the first answer, once for each part of an FRQ | One or two sentences: what to notice in the question, and why that suggests the method. Do not give the answer or list the steps. |
 | **Rule** | On **every** step that uses a formula or rule, even if an earlier step used the same one | The rule's name, its general form, and "Here:" with the value of each letter. It goes between the instruction and the working. |
 | **Check** | At the end of the working | A quick test of the answer, by a different route if there is one: multiply back, substitute the point, count another way. |
 | **Why this works** | Hidden until clicked, the first time a rule is used, if the reason is short | Why the rule is true, in one to three sentences, often with a small number example. |
@@ -36,6 +37,8 @@ Approved by Ben on 24 December 2026. The solution should show how to think, not 
 
 Example, for "Simplify $\dfrac{5^{7/4}}{5^{3/4}}$":
 
+> **Answer:** D, $5$
+>
 > **Plan:** The top and bottom have the same base, $5$. So keep the base and work only with the exponents.
 >
 > Subtract the bottom exponent from the top exponent.
@@ -56,7 +59,7 @@ Example, for "Simplify $\dfrac{5^{7/4}}{5^{3/4}}$":
 >
 > *What the wrong options show:* A ($1^1$) divided the bases too. B ($5^{5/2}$) added the exponents, which is the rule for multiplying. C ($5^{7/3}$) divided the exponents.
 
-**Not built yet:** the format below and `tools/build.py` have no lines for these parts, and the solutions already on the site do not have them. Do not invent a line type for them in a content file. Until they are added, put the rule and its values in the step's words and working.
+**Not built yet:** the format below and `tools/build.py` have no lines for these parts, the page shows the answer only at the end, and the solutions already on the site do not have the new parts. Do not invent a line type for them in a content file. Until they are added, put the rule and its values in the step's words and working.
 
 ## Mark codes
 
