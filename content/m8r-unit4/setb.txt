@@ -6,10 +6,13 @@ The graph shows the cost of apples. What is the price of one kilogram?
 [[plot 0 6 0 300 | seg 0,0 6,270 cc | pt 2,90 nw (2, 90) | pt 4,180 nw (4, 180) | xl apples (kg) | yl cost (baht)]]
 
 * $45$ baht :: $\dfrac{90}{2} = 45$.
-- $90$ baht :: That is the price of $2$ kg.
-- $180$ baht :: That is the price of $4$ kg.
-- $2$ baht :: That is the number of kilograms.
+- $90$ baht :: That is the price of $2$ kg. ::: Read a cost without dividing by the mass.
+- $180$ baht :: That is the price of $4$ kg. ::: Read the higher point without dividing.
+- $2$ baht :: That is the number of kilograms. ::: Gave a mass where a price was asked.
+~plan On a graph through the origin, any marked point gives the price of one kilogram.
 >> $\dfrac{90}{2} = \dfrac{180}{4} = 45$ baht per kg || Divide the cost by the mass at either point.
+~rule Proportional relationship | cost $=$ price $\times$ mass
+~check Four kilograms at $45$ baht each come to $180$ baht.
 ?? R(90,2)==45
 @@shared 4 | b-si-m
 @@shared 5 | b-std-m
@@ -24,13 +27,21 @@ Road A rises $12$ m for every $150$ m of horizontal distance. Road B has these m
 | Height (m) ¦ $0$ ¦ $4.5$ ¦ $9$ |
 
 (a) [3] Which road is steeper? Show how you know.
+~plan Steepness is rise divided by run. Find that number for each road.
 >> Road A: $\dfrac{12}{150} = 0.08$ || Divide the rise by the run. || M1
+~rule Slope | rise over run for Road A
 >> Road B: $\dfrac{4.5}{50} = 0.09$ || Use two columns of the table. || M1
+~rule Slope | between the first two columns
 >> Road B || It has the larger slope. || R1
+~skip rule: the last step compares
+~check Over $300$ m across, A climbs $24$ m and B climbs $27$ m.
 = Road B
 ?? R(12,150)<R(9,100)
 (b) [1] How high is Road B after $400$ m of horizontal distance?
+~plan Road B gains $0.09$ m in height for each meter across.
 >> $0.09 \times 400 = 36$ m || Multiply the slope by the distance. || A1
+~rule Proportional relationship | height $=$ slope $\times$ distance
+~check The distance is $4$ lots of $100$ m, and each lot rises $9$ m.
 = $36$ m
 ?? R(9,100)*400==36
 @@frq 3 | On-level | Two shops
@@ -40,13 +51,20 @@ Shop P sells apples as shown in the table. Shop Q's prices are $y = 42x$, with $
 | Cost (baht) ¦ $90$ ¦ $225$ |
 
 (a) [2] Which shop is cheaper for each kilogram?
+~plan Compare the price of one kilogram at each shop.
 >> Shop P: $\dfrac{90}{2} = 45$ baht per kg || Divide cost by mass. Shop Q charges $42$ per kg. || M1
+~rule Proportional relationship | Shop P is $y = 45x$
 >> Shop Q || $42$ is less than $45$. || R1
+~skip rule: the last step compares two prices
+~check Five kilograms cost $225$ baht at P but only $210$ baht at Q.
 = Shop Q
 ?? 42<R(90,2)
 (b) [2] How much is saved by buying $6$ kg at the cheaper shop?
+~plan Work out both bills for $6$ kg.
 >> $6 \times 45 - 6 \times 42$ || Find both costs and subtract. || M1
 >> $18$ baht || Work out the difference. || A1
+~skip rule: this finds two costs and subtracts
+~check Each kilogram saves $3$ baht, and there are $6$ of them.
 = $18$ baht
 ?? 6*45-6*42==18
 @@shared 4 | b-si-f
@@ -54,13 +72,21 @@ Shop P sells apples as shown in the table. Shop Q's prices are $y = 42x$, with $
 @@frq 6 | On-level | Gym fees
 A gym member has paid $2100$ baht in total after $3$ months and $4600$ baht after $8$ months. The cost grows by the same amount each month.
 (a) [3] Write an equation for the total cost $y$ after $x$ months.
->> $m = \dfrac{4600 - 2100}{8 - 3} = 500$ || Find the cost per month. || M1
->> $2100 = 500(3) + b$ || Substitute one point into $y = mx + b$. || M1
+~plan The cost grows by the same amount each month, so the graph is a straight line through two points.
+>> $m = \dfrac{4600 - 2100}{8 - 3} = 500$ || Let $m$ be the cost for each month. || M1
+~rule Slope | months across and baht up
+>> $2100 = 500(3) + b$ || Let $b$ be the cost at $0$ months, and put in one point. || M1
+~rule Slope-intercept form | $m = 500$
 >> $y = 500x + 600$ || Solve for $b = 600$. || A1
+~skip rule: the last step solves for the intercept
+~check After $8$ months the equation gives $4000 + 600$ baht.
 = $y = 500x + 600$
 ?? 500*8+600==4600
 (b) [1] What does the $y$-intercept mean?
+~plan The $y$-intercept is what has been paid before any month passes.
 >> A joining fee of $600$ baht || It is the cost at $0$ months. || R1
+~rule Slope-intercept form | $b = 600$
+~check Three months add $1500$ baht to the fee, giving $2100$.
 = A $600$ baht joining fee
 @@shared 7 | b-ps-f
 @@frq 8 | On-level | A right angle
@@ -69,13 +95,21 @@ A triangle has corners $A(0, 0)$, $B(6, 2)$ and $C(5, 5)$.
 [[plot -1 8 -1 7 | grid | seg 0,0 6,2 cc | seg 6,2 5,5 cc | seg 0,0 5,5 cc | pt 0,0 sw A | pt 6,2 e B | pt 5,5 n C]]
 
 (a) [2] Find the slopes of $AB$ and $BC$.
->> Slope of $AB$: $\dfrac{2}{6} = \dfrac13$ || Use the slope formula. || A1
->> Slope of $BC$: $\dfrac{5 - 2}{5 - 6} = -3$ || Use the slope formula. || A1
+~plan Find the slope of each side from its end points.
+>> Slope of $AB$: $\dfrac{2}{6} = \dfrac13$ || Go from $A$ to $B$. || A1
+~rule Slope | the points $A$ and $B$
+>> Slope of $BC$: $\dfrac{5 - 2}{5 - 6} = -3$ || Go from $B$ to $C$. || A1
+~rule Slope | the points $B$ and $C$
+~check $AB$ rises gently and $BC$ falls steeply, just as drawn.
 = $\dfrac13$ and $-3$
 ?? R(2,6)==R(1,3) and R(3,-1)==-3
 (b) [2] Show that the triangle has a right angle at $B$.
+~plan Two sides meet at a right angle if their slopes multiply to $-1$.
 >> $\dfrac13 \times (-3) = -1$ || Multiply the two slopes. || M1
 >> So $AB$ and $BC$ are perpendicular, giving a right angle at $B$ || A product of $-1$ means the lines are perpendicular. || R1
+~rule Perpendicular lines | $\dfrac13$ and $-3$
+~skip rule: the first step multiplies
+~check One slope is the other turned upside down with its sign changed.
 = AG
 ?? R(1,3)*-3==-1
 @@frq 2,4 | Multistage | Two seedlings
@@ -85,33 +119,55 @@ Seedling A is $6$ cm tall and grows $1.5$ cm each week. Seedling B's height is i
 | Height (cm) ¦ $2$ ¦ $7$ ¦ $12$ |
 
 (a) [2] Which seedling grows faster?
+~plan Find how many centimeters each seedling grows in one week.
 >> B grows $\dfrac{7 - 2}{2} = 2.5$ cm each week || Find the slope from the table. || M1
+~rule Slope | weeks across and height up
 >> Seedling B || $2.5$ is more than $1.5$. || A1
+~skip rule: the last step compares
+~check In $4$ weeks B gains $10$ cm while A gains only $6$ cm.
 = B
 ?? R(5,2)>R(3,2)
 (b) [2] Write an equation for each height $h$ after $t$ weeks.
->> $h_A = 1.5t + 6$ || Use the start height and growth rate. || A1
->> $h_B = 2.5t + 2$ || Use the start height and growth rate. || A1
+~plan Each height is the starting height plus the weekly growth times the number of weeks.
+>> $h_A = 1.5t + 6$ || Let $h_A$ be the height of seedling $A$ after $t$ weeks. || A1
+~rule Slope-intercept form | A starts at $6$
+>> $h_B = 2.5t + 2$ || Let $h_B$ be the height of seedling $B$ after $t$ weeks. || A1
+~rule Slope-intercept form | B starts at $2$
+~check Setting $t = 0$ gives back the starting heights, $6$ cm and $2$ cm.
 = $h_A = 1.5t + 6$, $h_B = 2.5t + 2$
 (c) [2] After how many weeks are they the same height?
+~plan Equal heights means equal expressions.
 >> $1.5t + 6 = 2.5t + 2$ || Set the two heights equal. || M1
 >> $t = 4$ weeks || Solve the equation. || A1
+~skip rule: these set the heights equal and solve
+~check Each seedling is then $12$ cm tall.
 = $4$ weeks
 ?? 1.5*4+6==2.5*4+2
 @@frq 7,5 | Multistage | A parallel line
 A line passes through $(4, 5)$ and is parallel to $y = -\dfrac12 x + 3$.
 (a) [2] Write its equation in slope-intercept form.
->> $y - 5 = -\dfrac12 (x - 4)$ || Use the same slope in point-slope form. || M1
+~plan A parallel line keeps the slope $-\dfrac12$, so only the point is new.
+>> $y - 5 = -\dfrac12 (x - 4)$ || Use the same slope with the given point. || M1
+~rule Point-slope form | the point is $(4, 5)$
 >> $y = -\dfrac12 x + 7$ || Multiply out and add $5$. || A1
+~skip rule: the last step expands and collects
+~check Putting in $x = 4$ gives $-2 + 7 = 5$.
 = $y = -\dfrac12 x + 7$
 ?? -R(1,2)*4+7==5
 (b) [2] Find where it crosses each axis.
+~plan On each axis one of the coordinates is zero.
 >> $y = 0$ gives $x = 14$ || Solve $0 = -\dfrac12 x + 7$. || A1
 >> $x = 0$ gives $y = 7$ || Read the constant term. || A1
+~skip rule: these substitute zero into the equation
+~check From $(0, 7)$, a slope of $-\dfrac12$ takes $14$ steps to fall to $0$.
 = $(14, 0)$ and $(0, 7)$
 ?? -R(1,2)*14+7==0
 (c) [2] Find the area of the triangle this line makes with the axes.
+~plan The intercepts give the two sides that meet at the origin.
 >> $\dfrac12 \times 14 \times 7$ || Use half of base times height. || M1
+~rule Area of a triangle | base $14$ and height $7$
 >> $49$ square units || Work out the value. || A1
+~skip rule: the last step is arithmetic
+~check It is half of $98$, the area of the surrounding rectangle.
 = $49$
 ?? R(1,2)*14*7==49

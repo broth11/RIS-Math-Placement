@@ -3052,7 +3052,8 @@ window.UNITS.t4={
            "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
            "the legs are $8$ and $6$"
           ]
-         ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$10$ cm",
@@ -3802,8 +3803,7 @@ window.UNITS.t4={
          "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
          "adjacent $b$, hypotenuse $16$"
         ]
-       ],
-       "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+       ]
       },
       {
        "k": "The legs fit the hypotenuse: $8.95^2 + 13.26^2$ is about $256 = 16^2$."

@@ -1590,8 +1590,7 @@ window.UNITS.t1={
            "even degree: both ends go the same way. Odd degree: opposite ways",
            "degree $3$ is odd, coefficient $-1$"
           ]
-         ],
-         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+         ]
         },
         {
          "w": "[[plot -4 4 -16 16 | fn -x^3+4x | grid | pt -2,0 ne −2 | pt 0,0 se | pt 2,0 ne 2 | pt -3,15 e (−3, 15) | pt 3,-15 w (3, −15)]]",
@@ -1885,7 +1884,8 @@ window.UNITS.t1={
          "a polynomial can only change sign at a zero",
          ""
         ]
-       ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
       },
       {
        "w": "$f(0) = -4 < 0$",
@@ -1966,8 +1966,7 @@ window.UNITS.t1={
            "$x = -\\dfrac{b}{2a}$",
            "halfway: $x = \\dfrac{-1 + 3}{2}$"
           ]
-         ],
-         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+         ]
         },
         {
          "w": "Decreasing on $(-\\infty, 1)$, increasing on $(1, \\infty)$",

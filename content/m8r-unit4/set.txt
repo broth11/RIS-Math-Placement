@@ -3,10 +3,13 @@
 @@mcq 3 | Spot proportion
 Which table shows $y$ proportional to $x$?
 * $x = 2, 4, 5$ and $y = 7, 14, 17.5$ :: Every $\dfrac{y}{x}$ equals $3.5$.
-- $x = 1, 2, 3$ and $y = 5, 7, 9$ :: The ratios $\dfrac{y}{x}$ are not equal.
-- $x = 2, 4, 6$ and $y = 12, 10, 8$ :: $y$ goes down, but the ratios change.
-- $x = 1, 3, 4$ and $y = 1, 9, 16$ :: This is $y = x^2$.
+- $x = 1, 2, 3$ and $y = 5, 7, 9$ :: The ratios $\dfrac{y}{x}$ are not equal. ::: Saw a steady rise and stopped there.
+- $x = 2, 4, 6$ and $y = 12, 10, 8$ :: $y$ goes down, but the ratios change. ::: Thought that any steady pattern counts.
+- $x = 1, 3, 4$ and $y = 1, 9, 16$ :: This is $y = x^2$. ::: Overlooked that the ratios keep growing.
+~plan In a proportional table, $y \div x$ gives the same number in every column.
 >> $\dfrac72 = \dfrac{14}{4} = \dfrac{17.5}{5} = 3.5$ || A proportional relationship has the same ratio in every column.
+~rule Proportional relationship | $y = 3.5x$
+~check Multiplying each $x$ by $3.5$ rebuilds the row $7, 14, 17.5$.
 ?? R(7,2)==R(14,4)
 @@shared 4 | a-si-m
 @@shared 5 | a-std-m
@@ -20,25 +23,40 @@ The line below passes through two marked points.
 [[plot -1 7 -1 9 | grid | line 2,-1 | @ 1,1 4,7]]
 
 (a) [2] Find its slope.
->> $m = \dfrac{7 - 1}{4 - 1}$ || Divide the change in $y$ by the change in $x$. || M1
->> $m = 2$ || Work out the value. || A1
+~plan Read the two marked points from the graph, then divide the rise by the run.
+>> Slope $= \dfrac{7 - 1}{4 - 1}$ || Divide the change in $y$ by the change in $x$. || M1
+~rule Slope | the points $(1, 1)$ and $(4, 7)$
+>> Slope $= 2$ || Work out the value. || A1
+~skip rule: the last step is arithmetic
+~check On the graph, each step right goes two steps up.
 = $2$
 ?? R(6,3)==2
 (b) [2] A line through $(2, 3)$ and $(6, k)$ has the same slope. Find $k$.
+~plan The words "same slope" turn into an equation for $k$.
 >> $\dfrac{k - 3}{6 - 2} = 2$ || Set the slope between the points equal to $2$. || M1
+~rule Slope | the points $(2, 3)$ and $(6, k)$
 >> $k = 11$ || Multiply by $4$ and add $3$. || A1
+~skip rule: the last step solves the equation
+~check From $(2, 3)$, four across at slope $2$ means eight up, to $11$.
 = $k = 11$
 ?? R(11-3,4)==2
 @@frq 3 | On-level | Paint
 The area $y$ m² that paint covers is proportional to the volume $x$ liters. $12$ liters cover $96$ m².
 (a) [2] Write an equation for $y$.
->> $k = \dfrac{96}{12} = 8$ || Divide the area by the volume to get the constant. || M1
+~plan The area is proportional to the volume, so one pair of values gives the constant.
+>> $k = \dfrac{96}{12} = 8$ || Let $k$ be the area in m² that one liter covers. || M1
+~rule Proportional relationship | $96 = k \times 12$
 >> $y = 8x$ || Write $y = kx$. || A1
+~skip rule: the last step writes the equation
+~check Twelve liters at $8$ m² each cover $96$ m².
 = $y = 8x$
 ?? R(96,12)==8
 (b) [2] How much paint covers $200$ m²?
+~plan This time the area is known and the volume is wanted.
 >> $200 = 8x$ || Substitute $y = 200$. || M1
 >> $x = 25$ liters || Divide both sides by $8$. || A1
+~skip rule: these substitute and solve
+~check At $8$ m² a liter, $25$ liters cover exactly $200$ m².
 = $25$ liters
 ?? 8*25==200
 @@shared 4 | a-si-f
@@ -46,45 +64,73 @@ The area $y$ m² that paint covers is proportional to the volume $x$ liters. $12
 @@frq 6 | On-level | Two points
 A line passes through $(3, 1)$ and $(7, 9)$.
 (a) [3] Write its equation in slope-intercept form.
->> $m = \dfrac{9 - 1}{7 - 3} = 2$ || Use the slope formula. || M1
->> $1 = 2(3) + b$ || Substitute the slope and the point $(3, 1)$ into $y = mx + b$. || M1
+~plan Get the slope from the two points first, then use one point to find the intercept.
+>> $m = \dfrac{9 - 1}{7 - 3} = 2$ || Let $m$ be the slope. || M1
+~rule Slope | the points $(3, 1)$ and $(7, 9)$
+>> $1 = 2(3) + b$ || Let $b$ be the $y$-intercept, and put in the point $(3, 1)$. || M1
+~rule Slope-intercept form | $m = 2$
 >> $y = 2x - 5$ || Solve for $b = -5$. || A1
+~skip rule: the last step solves for the intercept
+~check Testing the other point: $2(7) - 5 = 9$.
 = $y = 2x - 5$
 ?? 2*7-5==9
 (b) [1] Find $y$ when $x = 10$.
+~plan The equation from (a) gives $y$ for any $x$.
 >> $y = 2(10) - 5 = 15$ || Substitute $x = 10$. || A1
+~skip rule: this substitutes into the equation from (a)
+~check $10$ is $3$ past $7$, so $y$ is $6$ more than $9$.
 = $15$
 ?? 2*10-5==15
 @@shared 7 | a-ps-f
 @@frq 8 | On-level | Perpendicular
 Line $L$ is $y = 3x - 4$.
 (a) [1] Write the slope of a line perpendicular to $L$.
+~plan Perpendicular slopes multiply to $-1$.
 >> $-\dfrac13$ || Take the negative reciprocal of $3$. || A1
+~rule Perpendicular lines | $3 \times \left(-\dfrac13\right) = -1$
+~check One line rises steeply and the other falls gently, as a right angle needs.
 = $-\dfrac13$
 ?? 3*R(-1,3)==-1
 (b) [3] Find the equation of the line perpendicular to $L$ through $(6, 2)$.
->> $y - 2 = -\dfrac13 (x - 6)$ || Substitute the slope and point into point-slope form. || M1
+~plan A point and a slope are exactly what the point-slope form takes.
+>> $y - 2 = -\dfrac13 (x - 6)$ || Substitute the slope and the point. || M1
+~rule Point-slope form | the point is $(6, 2)$
 >> $y - 2 = -\dfrac13 x + 2$ || Multiply out the bracket. || M1
 >> $y = -\dfrac13 x + 4$ || Add $2$ to both sides. || A1
+~skip rule: the later steps expand and collect
+~check At $x = 6$ this gives $-2 + 4 = 2$, the given point.
 = $y = -\dfrac13 x + 4$
 ?? -R(1,3)*6+4==2
 @@frq 6,3 | Multistage | A delivery company
 The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.
 
-[[plot 0 8 0 180 | seg 0,30 8,190 cc | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | xl distance x (km) | yl cost y (baht)]]
+[[plot 0 8 0 180 | seg 0,30 7.5,180 | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | xl distance x (km) | yl cost y (baht)]]
 
 (a) [3] Write an equation for $y$.
->> $m = \dfrac{150 - 70}{6 - 2} = 20$ || Use the slope formula. || M1
->> $70 = 20(2) + b$ || Substitute a point into $y = mx + b$. || M1
+~plan The graph is a straight line with two marked points, which is enough for its equation.
+>> $m = \dfrac{150 - 70}{6 - 2} = 20$ || Let $m$ be the slope. || M1
+~rule Slope | the points $(2, 70)$ and $(6, 150)$
+>> $70 = 20(2) + b$ || Let $b$ be the cost at $0$ km, and put in a point. || M1
+~rule Slope-intercept form | $m = 20$
 >> $y = 20x + 30$ || Solve for $b = 30$. || A1
+~skip rule: the last step solves for the intercept
+>> [[plot 0 8 0 180 | seg 0,30 7.5,180 | slope 2,70 6,150 | pt 0,30 se b = 30 | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | name 6,60 m = 20 | xl distance x (km) | yl cost y (baht)]]
+~check At $x = 6$ the equation gives $150$, the second point.
 = $y = 20x + 30$
 ?? 20*6+30==150
 (b) [2] What do the slope and $y$-intercept mean?
+~plan Match each number in $y = 20x + 30$ to something that happens in the story.
 >> Each kilometer adds $20$ baht || The slope is the change in cost per kilometer. || A1
 >> There is a fixed fee of $30$ baht || The intercept is the cost at $0$ km. || A1
+~rule Slope-intercept form | slope $20$ and intercept $30$
+~skip rule: the first step reads the slope
+~check A delivery of $1$ km costs $50$ baht: the fee and one kilometer.
 = $20$ baht per km, fixed fee $30$ baht
 (c) [1] Is the cost proportional to the distance? Explain.
+~plan A proportional graph is a straight line through the origin. Test that.
 >> No, because the line does not pass through $(0, 0)$ || A proportional graph starts at the origin. || R1
+~rule Proportional relationship | $x = 0$ would have to give $y = 0$
+~check Three times the distance, from $2$ to $6$ km, does not triple the cost.
 = No
 @@frq 5,8 | Multistage | A triangle with the axes
 Line $L$ has equation $2x + y = 10$.
@@ -92,17 +138,28 @@ Line $L$ has equation $2x + y = 10$.
 [[plot -2 8 -2 12 | grid | line -2,10 | @ 0,10 5,0]]
 
 (a) [2] Find the two intercepts of $L$.
+~plan Make one coordinate $0$ to land on an axis.
 >> $y = 0$ gives $x = 5$; $x = 0$ gives $y = 10$ || Put one letter equal to $0$ each time. || M1
 >> $(5, 0)$ and $(0, 10)$ || Write them as points. || A1
+~skip rule: these substitute zero into the equation
+~check The drawn line meets the axes at exactly these two marks.
 = $(5, 0)$ and $(0, 10)$
 ?? 2*5+0==10 and 0+10==10
 (b) [2] Find the area of the triangle that $L$ makes with the axes.
+~plan The two intercepts are the base and the height of a right triangle.
 >> $\dfrac12 \times 5 \times 10$ || Use half of base times height. || M1
+~rule Area of a triangle | base $5$ and height $10$
 >> $25$ square units || Work out the value. || A1
+~skip rule: the last step is arithmetic
+~check A $5$ by $10$ rectangle holds two such triangles.
 = $25$
 ?? R(1,2)*50==25
 (c) [2] Write the equation of the line through $(0, 0)$ perpendicular to $L$.
+~plan First find the slope of $L$ by writing it with $y$ on its own.
 >> $L$ is $y = -2x + 10$, so the new slope is $\dfrac12$ || Rearrange $L$ and take the negative reciprocal. || M1
->> $y = \dfrac12 x$ || The line passes through the origin, so $b = 0$. || A1
+~rule Perpendicular lines | $-2 \times \dfrac12 = -1$
+>> $y = \dfrac12 x$ || The line passes through the origin, so nothing is added. || A1
+~skip rule: the last step writes the equation
+~check The point $(4, 2)$ lies on the new line and on $L$ as well.
 = $y = \dfrac12 x$
 ?? -2*R(1,2)==-1

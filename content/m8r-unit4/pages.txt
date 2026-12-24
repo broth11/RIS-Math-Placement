@@ -3,15 +3,21 @@ Draw and read the graph of a linear equation.
 @@shared lin-graph
 @@frq Advanced | Two lines
 (a) [3] The lines $y = 3$ and $x = 5$ and the two axes make a rectangle. Sketch it and find its area.
+~plan An equation with only one letter is a line parallel to an axis. Two of them close a box with the axes.
 >> [[plot -2 8 -1 6.5 | grid | poly 0,0 5,0 5,3 0,3 | line 0,3 | vl 5 | tag 1.5,3 n y = 3 | tag 5,5 e x = 5]]
 >> $y = 3$ is horizontal and $x = 5$ is vertical || Identify each line. || M1
 >> Sides $5$ and $3$ || Read the lengths from the origin. || A1
 >> Area $= 5 \times 3 = 15$ || Multiply the sides. || A1
+~skip rule: these identify the lines and multiply two sides
+~check Counting squares in the picture gives $3$ rows of $5$.
 = $15$ square units
 ?? 5*3==15
 (b) [2] Is $(-2, 11)$ on the line $y = -4x + 3$?
+~plan A point is on a line when its coordinates make the equation true.
 >> $-4(-2) + 3 = 11$ || Substitute $x = -2$. || M1
 >> Yes, because the result equals $11$ || Compare with the $y$-coordinate. || A1
+~skip rule: this substitutes into the equation
+~check From $(0, 3)$, two steps left raise the line by $8$, to $11$.
 = Yes
 ?? -4*(-2)+3==11
 
@@ -20,15 +26,23 @@ Measure how steep a line is from two points or from a graph.
 @@shared slope
 @@frq Advanced | A missing coordinate
 (a) [3] The line through $(1, 4)$ and $(5, k)$ has slope $2$. Find $k$.
->> $\dfrac{k - 4}{5 - 1} = 2$ || Write the slope formula with the unknown $k$. || M1
+~plan The slope between any two points of the line is the same. Write it with these two.
+>> $\dfrac{k - 4}{5 - 1} = 2$ || Put the unknown $k$ in as a coordinate. || M1
+~rule Slope | the points $(1, 4)$ and $(5, k)$
 >> $k - 4 = 8$ || Multiply both sides by $4$. || M1
 >> $k = 12$ || Add $4$. || A1
+~skip rule: the later steps solve the equation
 >> [[plot 0 10 0 22 | line 2,2 | slope 1,4 5,12 | pt 1,4 nw (1, 4) | pt 5,12 nw (5, k)]]
+~check From $(1, 4)$, going $4$ right at slope $2$ climbs $8$, to $12$.
 = $k = 12$
 ?? R(12-4,4)==2
 (b) [2] Is the point $(9, 20)$ on the same line?
+~plan Move on from a known point by the slope, and see whether you land on $(9, 20)$.
 >> From $(5, 12)$, run $4$ gives rise $8$, so $(9, 20)$ || Use the slope $2$ to move from a known point. || M1
+~rule Slope | rise $=$ slope $\times$ run
 >> Yes || The point matches. || A1
+~skip rule: the last step states the result
+~check Back from $(9, 20)$ to $(1, 4)$, the rise is $16$ over a run of $8$.
 = Yes
 ?? 12+2*4==20
 
@@ -37,51 +51,75 @@ Recognize a relationship $y = kx$ and compare unit rates.
 @@mcq Definition
 Which equation shows $y$ proportional to $x$?
 * $y = 4x$ :: It has the form $y = kx$.
-- $y = 4x + 1$ :: The line does not pass through the origin.
-- $y = \dfrac{4}{x}$ :: This is inverse, not proportional.
-- $y = x^2$ :: This is not a line.
+- $y = 4x + 1$ :: The line does not pass through the origin. ::: Chose a straight line that misses the origin.
+- $y = \dfrac{4}{x}$ :: This is inverse, not proportional. ::: Chose a rule where one value shrinks as the other grows.
+- $y = x^2$ :: This is not a line. ::: Chose a rule that multiplies $x$ by itself.
+~plan Proportional means $y$ is always the same multiple of $x$, with nothing added.
 >> [[plot -1 4 -2 12 | line 4,0 | pt 0,0 se (0, 0) | pt 2,8 nw (2, 8)]] || y = 4x is a line through the origin.
->> $y = kx$ with $k = 4$ || Compare with the form $y = kx$.
+>> $y = 4x$ is $4$ times $x$, with nothing added || Compare with the form of a proportional relationship.
+~rule Proportional relationship | the constant is $4$
+~check Doubling $x$ doubles $4x$, but it does not double $4x + 1$.
 @@mcq Key idea
 The graph of a proportional relationship always
 * is a line through the origin :: When $x = 0$, $y = 0$.
-- is a horizontal line :: Then $y$ would not change with $x$.
-- crosses the $y$-axis at $1$ :: It crosses at $0$.
-- curves upward :: It is a straight line.
+- is a horizontal line :: Then $y$ would not change with $x$. ::: Pictured a value that never changes.
+- crosses the $y$-axis at $1$ :: It crosses at $0$. ::: Allowed a fixed amount to be added.
+- curves upward :: It is a straight line. ::: Expected the rate itself to keep changing.
+~plan Put $x = 0$ into a proportional relationship and see where the graph must start.
 >> [[plot -1 4 -2 12 | line 3,0 | dash 3,3 | pt 0,0 se (0, 0)]] || The solid line passes through the origin, so it is proportional. The dashed line is not.
->> $y = k(0) = 0$ || Substitute $x = 0$.
+>> At $x = 0$, $y$ is a number times $0$, so $y = 0$ || Substitute $x = 0$.
+~rule Proportional relationship | no constant is added
+~check Buying $0$ kg of fruit costs $0$ baht, so a cost graph starts in the corner.
 @@mcq Common mistake
 A table shows $x = 2, 4, 6$ and $y = 9, 18, 27$. A student says $y = x + 7$. What is wrong?
 * The ratio $\dfrac{y}{x}$ is constant, so $y = 4.5x$ :: Check: $4.5(4) = 18$.
-- The rule should be $y = 9x$ :: $9(2) = 18$, not $9$.
-- The data are not proportional :: $\dfrac92 = \dfrac{18}{4} = \dfrac{27}{6}$.
-- Nothing is wrong :: $4 + 7 = 11$, not $18$.
+- The rule should be $y = 9x$ :: $9(2) = 18$, not $9$. ::: Took the first $y$ value for the rate.
+- The data are not proportional :: $\dfrac92 = \dfrac{18}{4} = \dfrac{27}{6}$. ::: Judged by the differences instead of the ratios.
+- Nothing is wrong :: $4 + 7 = 11$, not $18$. ::: Tested the rule on the first pair only.
+~plan A rule must work for every pair. Look at $y \div x$ as well as at the student's idea.
 >> [[plot 0 8 0 30 | line 4.5,0 | dots 2,9 4,18 6,27]] || The points are on a line through the origin.
 >> $\dfrac{9}{2} = \dfrac{18}{4} = \dfrac{27}{6} = 4.5$ || Divide each $y$ by its $x$.
+~rule Proportional relationship | $y = 4.5x$
+~check At $x = 6$, $4.5 \times 6 = 27$, as in the table.
 ?? R(9,2)==R(18,4)==R(27,6)
 @@frq Basic | Find the constant
 $y$ is proportional to $x$, and $y = 18$ when $x = 6$.
 (a) [2] Write the equation.
->> $k = \dfrac{18}{6} = 3$ || Divide $y$ by $x$ to find the constant. || M1
+~plan Proportional means $y = kx$, so one known pair fixes the constant $k$.
+>> $k = \dfrac{18}{6} = 3$ || Let $k$ be the constant rate, and divide $y$ by $x$. || M1
+~rule Proportional relationship | $18 = k \times 6$
 >> $y = 3x$ || Write $y = kx$. || A1
->> [[plot 0 12 0 36 | line 3,0 | pt 6,18 nw (6, 18)]]
+~skip rule: the last step writes the equation
+>> [[plot 0 12 0 36 | line 3,0 | pt 6,18 nw (6, 18) | name 9,12 k = 3]]
+~check Putting $x = 6$ into $3x$ gives the known $18$.
 = $y = 3x$
 ?? 3*6==18
 (b) [1] Find $y$ when $x = 11$.
+~plan The equation from (a) works for any value of $x$.
 >> $y = 3(11) = 33$ || Substitute $x = 11$. || A1
+~skip rule: this substitutes into the equation from (a)
+~check $11$ is $5$ more than $6$, so $y$ is $15$ more than $18$.
 = $33$
 ?? 3*11==33
 @@frq On-level | Unit rates
 Printer A prints $90$ pages in $6$ minutes. Printer B is described by $y = 18x$, with $y$ pages in $x$ minutes.
 (a) [2] Find the unit rate of Printer A.
+~plan A unit rate is the amount for one minute.
 >> $\dfrac{90}{6}$ || Divide pages by minutes. || M1
 >> $15$ pages per minute || Work out the division. || A1
+~rule Proportional relationship | pages $=$ rate $\times$ minutes
+~skip rule: the first step is a division
+~check At $15$ pages each minute, $6$ minutes give $90$ pages.
 = $15$ pages per minute
 ?? R(90,6)==15
 (b) [2] Which printer is faster, and by how many pages in $10$ minutes?
+~plan Read Printer B's rate from its equation, then compare the two over $10$ minutes.
 >> B prints $18$ pages per minute, which is faster || Read the slope of $y = 18x$. || A1
+~rule Proportional relationship | the number in front of $x$ is the rate
 >> $10(18 - 15) = 30$ pages || Multiply the difference in rates by $10$. || A1
+~skip rule: the last step multiplies
 >> [[plot 0 12 0 200 | line 15,0 | dash 18,0 | pt 10,150 se A: 150 | pt 10,180 nw B: 180 | xl minutes | yl pages]]
+~check Separately, the printers manage $180$ and $150$ pages in $10$ minutes.
 = Printer B, by $30$ pages
 ?? 10*(18-15)==30
 @@frq Advanced | From a graph
@@ -90,14 +128,22 @@ The graph shows the cost $y$ baht of $x$ kilograms of rice.
 [[plot 0 6 0 200 | xl rice x (kg) | yl cost y (baht) | 35,0 | @ 2,70 4,140]]
 
 (a) [2] Find the price of one kilogram.
+~plan Pick a marked point, so that both coordinates can be read exactly.
 >> $\dfrac{70}{2}$ || Divide the cost at a marked point by the mass. || M1
 >> $35$ baht per kg || Work out the division. || A1
+~rule Proportional relationship | cost $=$ price $\times$ mass
+~skip rule: the first step is a division
+~check The other marked point agrees: $140 \div 4 = 35$.
 = $35$ baht
 ?? R(70,2)==35
 (b) [3] A shop sells $5$ kg for $160$ baht. Is it cheaper than the graph shows? How much is saved?
+~plan Find what the graph's price would charge for $5$ kg, then compare.
 >> Graph price: $5 \times 35 = 175$ baht || Use $y = 35x$ with $x = 5$. || M1
+~rule Proportional relationship | $y = 35x$
 >> $175 - 160 = 15$ || Subtract the shop price. || A1
 >> Yes, it saves $15$ baht || State the conclusion. || R1
+~skip rule: the later steps subtract and conclude
+~check The shop charges $32$ baht a kilogram, which is below $35$.
 = Yes, $15$ baht
 ?? 5*35-160==15
 
@@ -107,15 +153,22 @@ Read the slope and $y$-intercept from $y = mx + b$ and use them to graph.
 @@frq Advanced | Meet in the middle
 Tank A holds $50$ L and fills at $4$ L per minute. Tank B holds $110$ L and drains at $2$ L per minute.
 (a) [2] Write an equation for each volume $V$ after $t$ minutes.
->> $V_A = 4t + 50$ || Use the start value and the rate for Tank A. || A1
->> $V_B = -2t + 110$ || A draining rate is negative. || A1
+~plan Each volume is the starting amount plus the rate times the minutes.
+>> $V_A = 4t + 50$ || Let $V_A$ be the volume in Tank $A$, and use its start value and rate. || A1
+~rule Slope-intercept form | the rate is the slope and the start is the intercept
+>> $V_B = -2t + 110$ || Let $V_B$ be the volume in Tank $B$. A draining rate is negative. || A1
+~rule Slope-intercept form | Tank B loses $2$ L each minute
+~check At $t = 0$ these give the starting volumes, $50$ L and $110$ L.
 = $V_A = 4t + 50$, $V_B = 110 - 2t$
 ?? 4*0+50==50 and 110-2*0==110
 (b) [3] When do the tanks hold the same amount, and how much?
+~plan The same amount means the two expressions for the volume are equal.
 >> $4t + 50 = 110 - 2t$ || Set the two volumes equal. || M1
 >> $t = 10$ || Add $2t$, subtract $50$, then divide by $6$. || A1
 >> $V = 4(10) + 50 = 90$ L || Substitute $t = 10$. || A1
+~skip rule: these set the volumes equal and solve
 >> [[plot 0 20 0 140 | line 4,50 | dash -2,110 | pt 10,90 n (10, 90) | xl minutes | yl volume (L)]] || Tank A is the solid line and Tank B is the dashed line.
+~check Tank B at $t = 10$ holds $110 - 20 = 90$ L as well.
 = After $10$ minutes, $90$ L
 ?? 4*10+50==110-2*10==90
 
@@ -125,14 +178,21 @@ Find intercepts and graph a line written as $Ax + By = C$.
 @@frq Advanced | Triangle under a line
 The line $3x + 4y = 24$ and the two axes make a triangle.
 (a) [2] Find the intercepts.
+~plan An intercept is where the line meets an axis, so the other coordinate is $0$.
 >> $y = 0$: $x = 8$ || Set $y = 0$. || A1
 >> $x = 0$: $y = 6$ || Set $x = 0$. || A1
+~skip rule: these substitute zero into the equation
+~check Both points satisfy the equation, since $3 \times 8$ and $4 \times 6$ are each $24$.
 = $(8, 0)$ and $(0, 6)$
 ?? 3*8==24 and 4*6==24
 (b) [2] Find the area of the triangle.
+~plan The axes meet at a right angle, so the intercepts are a base and a height.
 >> [[plot -2 10 -1 8 | grid | tri 0,0 8,0 0,6 | line -0.75,6 | pt 8,0 ne (8, 0) | pt 0,6 ne (0, 6)]]
 >> $\dfrac12 \times 8 \times 6$ || Use the intercepts as the base and the height. || M1
+~rule Area of a triangle | base $8$ and height $6$
 >> $24$ square units || Multiply. || A1
+~skip rule: the last step is arithmetic
+~check It is half of the $8$ by $6$ rectangle.
 = $24$
 ?? R(1,2)*8*6==24
 
@@ -142,14 +202,21 @@ Write the equation of a line from its slope, a point or two points.
 @@frq Advanced | A table with a gap
 A line passes through $(2, 1)$ and $(6, 9)$.
 (a) [2] Write its equation.
->> $m = \dfrac{9 - 1}{6 - 2} = 2$ || Find the slope from the two points. || M1
->> $y = 2x - 3$ || Use $(2, 1)$: $1 = 2(2) + b$, so $b = -3$. || A1
->> [[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9)]]
+~plan Two points give the slope. One of them then shows where the line crosses the $y$-axis.
+>> $m = \dfrac{9 - 1}{6 - 2} = 2$ || Let $m$ be the slope, found from the two points. || M1
+~rule Slope | the points $(2, 1)$ and $(6, 9)$
+>> $y = 2x - 3$ || Let $b$ be the $y$-intercept: $1 = 2(2) + b$ gives $b = -3$. || A1
+~rule Slope-intercept form | $m = 2$ and $b = -3$
+>> [[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9) | pt 0,-3 e b = −3 | name 8,5 m = 2]]
+~check The other point fits too: $2(6) - 3 = 9$.
 = $y = 2x - 3$
 ?? 2*6-3==9
 (b) [2] Find $x$ when $y = 17$.
+~plan Now $y$ is known, so solve the equation from (a) for $x$.
 >> $17 = 2x - 3$ || Substitute $y = 17$. || M1
 >> $x = 10$ || Add $3$, then divide by $2$. || A1
+~skip rule: these substitute and solve
+~check Putting $10$ back gives $20 - 3$, which is $17$.
 = $x = 10$
 ?? 2*10-3==17
 
@@ -159,14 +226,21 @@ Write a line from any point on it and its slope.
 @@frq Advanced | Parallel to a given line
 A line passes through $(4, -2)$ and is parallel to $y = 3x + 1$.
 (a) [2] Write it in point-slope form.
+~plan Parallel lines share a slope, so you already know it. Add the given point.
 >> Slope $3$ || Parallel lines have equal slopes. || A1
+~rule Parallel lines | the slope of $y = 3x + 1$ is $3$
 >> $y + 2 = 3(x - 4)$ || Substitute the point. || A1
+~rule Point-slope form | the point is $(4, -2)$
 >> [[plot -4 8 -8 8 | grid | line 3,-14 | dash 3,1 | pt 4,-2 e (4, −2)]] || The two lines have the same slope, 3.
+~check At $x = 4$ the right side is $0$, which leaves $y = -2$.
 = $y + 2 = 3(x - 4)$
 ?? 3*(4-4)-2==-2
 (b) [2] Find its $y$-intercept.
+~plan The $y$-intercept is the value of $y$ when $x$ is $0$.
 >> $y + 2 = 3(0 - 4)$ || Set $x = 0$. || M1
 >> $y = -14$ || Subtract $2$ from $-12$. || A1
+~skip rule: these substitute and solve
+~check From $(4, -2)$, going $4$ left at slope $3$ drops $12$, to $-14$.
 = $(0, -14)$
 ?? 3*(-4)-2==-14
 
@@ -179,15 +253,24 @@ Line $L$ is $y = 2x + 1$. Line $M$ is parallel to $L$ and passes through $(0, -4
 [[plot -8 12 -5 10 | grid | line 2,1 | tag 3,7.5 e L | pt 0,-4 e (0, −4) | pt 4,9 e (4, 9)]]
 
 (a) [2] Write the equation of $M$.
+~plan Parallel lines are equally steep. Only the place where they cross the axis differs.
 >> Slope $2$ || A parallel line has the same slope. || M1
+~rule Parallel lines | $L$ has slope $2$
 >> $y = 2x - 4$ || Use the $y$-intercept $-4$. || A1
+~rule Slope-intercept form | the intercept is $-4$
+~check In the picture $M$ stays $5$ units below $L$ all the way along.
 = $y = 2x - 4$
 ?? 2*0-4==-4
 (b) [3] Line $N$ is perpendicular to $L$ and passes through $(4, 9)$. Find its equation.
+~plan A perpendicular line turns the slope upside down and changes its sign. Then use the point.
 >> Slope $-\dfrac12$ || Take the negative reciprocal of $2$. || M1
->> $9 = -\dfrac12 (4) + b$, so $b = 11$ || Substitute the point. || M1
+~rule Perpendicular lines | $2 \times \left(-\dfrac12\right) = -1$
+>> $9 = -\dfrac12 (4) + b$, so $b = 11$ || Let $b$ be the $y$-intercept of $N$, and substitute the point. || M1
+~rule Slope-intercept form | slope $-\dfrac12$
 >> $y = -\dfrac12 x + 11$ || Write the equation. || A1
->> [[plot -8 12 -5 10 | grid | line 2,1 | line 2,-4 | dash -0.5,11 | tag 1,3 w L | tag 6.6,9 e M | tag 10,5.8 n N | pt 0,-4 e (0, −4) | pt 4,9 w (4, 9)]]
+~skip rule: the last step writes the equation
+>> [[plot -8 12 -5 13 | grid | line 2,1 | line 2,-4 | dash -0.5,11 | tag 2.5,6 w L | tag 6.6,9 e M | tag 10,6 n N | pt 0,-4 e (0, −4) | pt 4,9 w (4, 9) | pt 0,11 ne b = 11]]
+~check At $x = 4$ the new line gives $-2 + 11 = 9$.
 = $y = -\dfrac12 x + 11$
 ?? -R(1,2)*4+11==9
 

@@ -147,3 +147,6 @@ Corresponding angles | parallel lines make equal angles in matching positions | 
 Same-side interior angles | between parallel lines, on one side of the crossing line, they add to $180^\circ$ | One of them equals an angle that makes a straight line with the other.
 Exterior angle of a triangle | exterior angle $=$ sum of the two interior angles not next to it | The exterior angle and those two angles are each what the third angle needs to make $180^\circ$.
 Exterior angles of a polygon | one at each corner, they add to $360^\circ$ | Walking once round the shape, the turns at the corners make one full turn.
+
+# Proportional relationships
+Proportional relationship | $y = kx$, where $k$ is the constant rate | Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin.

@@ -29,6 +29,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 8 shared questions, skill pages and unit tests | 237 | All finished; pictures read once for each shared question. New names added for slope, zero exponent, area of a trapezoid and the converse of Pythagoras. Diagrams that lacked a new letter were redrawn with it. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Units 1 and 2, skill pages and unit tests | 146 | All finished, every picture read. New names for congruence, the four moves and similar figures. A map scale and a third rectangle got labelled diagrams. No question or answer changed. |
 | 2026-12-24 | Math 8 Regular Unit 3, skill pages and unit tests | 67 | All finished, every picture read. New names for the angle facts. No question or answer changed. |
+| 2026-12-24 | Math 8 Regular Unit 4, skill pages and unit tests | 53 | All finished, every picture read. A new name for proportional relationships. One test graph had a dot drawn outside it, which is removed. No question or answer changed. |
 
 ## Corrections to questions or answers
 

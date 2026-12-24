@@ -290,6 +290,9 @@ window.UNITS.e4={
        "text": "The lines $y = 3$ and $x = 5$ and the two axes make a rectangle. Sketch it and find its area.",
        "sol": [
         {
+         "p": "An equation with only one letter is a line parallel to an axis. Two of them close a box with the axes."
+        },
+        {
          "f": "[[plot -2 8 -1 6.5 | grid | poly 0,0 5,0 5,3 0,3 | line 0,3 | vl 5 | tag 1.5,3 n y = 3 | tag 5,5 e x = 5]]",
          "c": ""
         },
@@ -307,6 +310,9 @@ window.UNITS.e4={
          "w": "Area $= 5 \\times 3 = 15$",
          "r": "Multiply the sides.",
          "m": "A1"
+        },
+        {
+         "k": "Counting squares in the picture gives $3$ rows of $5$."
         }
        ],
        "ans": "$15$ square units"
@@ -317,6 +323,9 @@ window.UNITS.e4={
        "text": "Is $(-2, 11)$ on the line $y = -4x + 3$?",
        "sol": [
         {
+         "p": "A point is on a line when its coordinates make the equation true."
+        },
+        {
          "w": "$-4(-2) + 3 = 11$",
          "r": "Substitute $x = -2$.",
          "m": "M1"
@@ -325,6 +334,9 @@ window.UNITS.e4={
          "w": "Yes, because the result equals $11$",
          "r": "Compare with the $y$-coordinate.",
          "m": "A1"
+        },
+        {
+         "k": "From $(0, 3)$, two steps left raise the line by $8$, to $11$."
         }
        ],
        "ans": "Yes"
@@ -685,9 +697,20 @@ window.UNITS.e4={
        "text": "The line through $(1, 4)$ and $(5, k)$ has slope $2$. Find $k$.",
        "sol": [
         {
+         "p": "The slope between any two points of the line is the same. Write it with these two."
+        },
+        {
          "w": "$\\dfrac{k - 4}{5 - 1} = 2$",
-         "r": "Write the slope formula with the unknown $k$.",
-         "m": "M1"
+         "r": "Put the unknown $k$ in as a coordinate.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "the points $(1, 4)$ and $(5, k)$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
         },
         {
          "w": "$k - 4 = 8$",
@@ -702,6 +725,9 @@ window.UNITS.e4={
         {
          "f": "[[plot 0 10 0 22 | line 2,2 | slope 1,4 5,12 | pt 1,4 nw (1, 4) | pt 5,12 nw (5, k)]]",
          "c": ""
+        },
+        {
+         "k": "From $(1, 4)$, going $4$ right at slope $2$ climbs $8$, to $12$."
         }
        ],
        "ans": "$k = 12$"
@@ -712,14 +738,28 @@ window.UNITS.e4={
        "text": "Is the point $(9, 20)$ on the same line?",
        "sol": [
         {
+         "p": "Move on from a known point by the slope, and see whether you land on $(9, 20)$."
+        },
+        {
          "w": "From $(5, 12)$, run $4$ gives rise $8$, so $(9, 20)$",
          "r": "Use the slope $2$ to move from a known point.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "rise $=$ slope $\\times$ run"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
         },
         {
          "w": "Yes",
          "r": "The point matches.",
          "m": "A1"
+        },
+        {
+         "k": "Back from $(9, 20)$ to $(1, 4)$, the rise is $16$ over a run of $8$."
         }
        ],
        "ans": "Yes"
@@ -752,7 +792,8 @@ window.UNITS.e4={
       {
        "t": "$y = \\dfrac{4}{x}$",
        "fb": "This is inverse, not proportional.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a rule where one value shrinks as the other grows."
       },
       {
        "t": "$y = 4x$",
@@ -762,22 +803,38 @@ window.UNITS.e4={
       {
        "t": "$y = x^2$",
        "fb": "This is not a line.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a rule that multiplies $x$ by itself."
       },
       {
        "t": "$y = 4x + 1$",
        "fb": "The line does not pass through the origin.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a straight line that misses the origin."
       }
      ],
      "sol": [
+      {
+       "p": "Proportional means $y$ is always the same multiple of $x$, with nothing added."
+      },
       {
        "f": "[[plot -1 4 -2 12 | line 4,0 | pt 0,0 se (0, 0) | pt 2,8 nw (2, 8)]]",
        "c": "y = 4x is a line through the origin."
       },
       {
-       "w": "$y = kx$ with $k = 4$",
-       "r": "Compare with the form $y = kx$."
+       "w": "$y = 4x$ is $4$ times $x$, with nothing added",
+       "r": "Compare with the form of a proportional relationship.",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "the constant is $4$"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+      },
+      {
+       "k": "Doubling $x$ doubles $4x$, but it does not double $4x + 1$."
       }
      ],
      "marks": 1
@@ -791,17 +848,20 @@ window.UNITS.e4={
       {
        "t": "curves upward",
        "fb": "It is a straight line.",
-       "ok": false
+       "ok": false,
+       "y": "Expected the rate itself to keep changing."
       },
       {
        "t": "is a horizontal line",
        "fb": "Then $y$ would not change with $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Pictured a value that never changes."
       },
       {
        "t": "crosses the $y$-axis at $1$",
        "fb": "It crosses at $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Allowed a fixed amount to be added."
       },
       {
        "t": "is a line through the origin",
@@ -811,12 +871,26 @@ window.UNITS.e4={
      ],
      "sol": [
       {
+       "p": "Put $x = 0$ into a proportional relationship and see where the graph must start."
+      },
+      {
        "f": "[[plot -1 4 -2 12 | line 3,0 | dash 3,3 | pt 0,0 se (0, 0)]]",
        "c": "The solid line passes through the origin, so it is proportional. The dashed line is not."
       },
       {
-       "w": "$y = k(0) = 0$",
-       "r": "Substitute $x = 0$."
+       "w": "At $x = 0$, $y$ is a number times $0$, so $y = 0$",
+       "r": "Substitute $x = 0$.",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "no constant is added"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+      },
+      {
+       "k": "Buying $0$ kg of fruit costs $0$ baht, so a cost graph starts in the corner."
       }
      ],
      "marks": 1
@@ -830,7 +904,8 @@ window.UNITS.e4={
       {
        "t": "The data are not proportional",
        "fb": "$\\dfrac92 = \\dfrac{18}{4} = \\dfrac{27}{6}$.",
-       "ok": false
+       "ok": false,
+       "y": "Judged by the differences instead of the ratios."
       },
       {
        "t": "The ratio $\\dfrac{y}{x}$ is constant, so $y = 4.5x$",
@@ -840,22 +915,38 @@ window.UNITS.e4={
       {
        "t": "Nothing is wrong",
        "fb": "$4 + 7 = 11$, not $18$.",
-       "ok": false
+       "ok": false,
+       "y": "Tested the rule on the first pair only."
       },
       {
        "t": "The rule should be $y = 9x$",
        "fb": "$9(2) = 18$, not $9$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the first $y$ value for the rate."
       }
      ],
      "sol": [
+      {
+       "p": "A rule must work for every pair. Look at $y \\div x$ as well as at the student's idea."
+      },
       {
        "f": "[[plot 0 8 0 30 | line 4.5,0 | dots 2,9 4,18 6,27]]",
        "c": "The points are on a line through the origin."
       },
       {
        "w": "$\\dfrac{9}{2} = \\dfrac{18}{4} = \\dfrac{27}{6} = 4.5$",
-       "r": "Divide each $y$ by its $x$."
+       "r": "Divide each $y$ by its $x$.",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "$y = 4.5x$"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+      },
+      {
+       "k": "At $x = 6$, $4.5 \\times 6 = 27$, as in the table."
       }
      ],
      "marks": 1
@@ -873,9 +964,20 @@ window.UNITS.e4={
        "text": "Write the equation.",
        "sol": [
         {
+         "p": "Proportional means $y = kx$, so one known pair fixes the constant $k$."
+        },
+        {
          "w": "$k = \\dfrac{18}{6} = 3$",
-         "r": "Divide $y$ by $x$ to find the constant.",
-         "m": "M1"
+         "r": "Let $k$ be the constant rate, and divide $y$ by $x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Proportional relationship",
+           "$y = kx$, where $k$ is the constant rate",
+           "$18 = k \\times 6$"
+          ]
+         ],
+         "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
         },
         {
          "w": "$y = 3x$",
@@ -883,8 +985,11 @@ window.UNITS.e4={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 12 0 36 | line 3,0 | pt 6,18 nw (6, 18)]]",
+         "f": "[[plot 0 12 0 36 | line 3,0 | pt 6,18 nw (6, 18) | name 9,12 k = 3]]",
          "c": ""
+        },
+        {
+         "k": "Putting $x = 6$ into $3x$ gives the known $18$."
         }
        ],
        "ans": "$y = 3x$"
@@ -895,9 +1000,15 @@ window.UNITS.e4={
        "text": "Find $y$ when $x = 11$.",
        "sol": [
         {
+         "p": "The equation from (a) works for any value of $x$."
+        },
+        {
          "w": "$y = 3(11) = 33$",
          "r": "Substitute $x = 11$.",
          "m": "A1"
+        },
+        {
+         "k": "$11$ is $5$ more than $6$, so $y$ is $15$ more than $18$."
         }
        ],
        "ans": "$33$"
@@ -918,6 +1029,9 @@ window.UNITS.e4={
        "text": "Find the unit rate of Printer A.",
        "sol": [
         {
+         "p": "A unit rate is the amount for one minute."
+        },
+        {
          "w": "$\\dfrac{90}{6}$",
          "r": "Divide pages by minutes.",
          "m": "M1"
@@ -925,7 +1039,18 @@ window.UNITS.e4={
         {
          "w": "$15$ pages per minute",
          "r": "Work out the division.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Proportional relationship",
+           "$y = kx$, where $k$ is the constant rate",
+           "pages $=$ rate $\\times$ minutes"
+          ]
+         ],
+         "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+        },
+        {
+         "k": "At $15$ pages each minute, $6$ minutes give $90$ pages."
         }
        ],
        "ans": "$15$ pages per minute"
@@ -936,9 +1061,20 @@ window.UNITS.e4={
        "text": "Which printer is faster, and by how many pages in $10$ minutes?",
        "sol": [
         {
+         "p": "Read Printer B's rate from its equation, then compare the two over $10$ minutes."
+        },
+        {
          "w": "B prints $18$ pages per minute, which is faster",
          "r": "Read the slope of $y = 18x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Proportional relationship",
+           "$y = kx$, where $k$ is the constant rate",
+           "the number in front of $x$ is the rate"
+          ]
+         ],
+         "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
         },
         {
          "w": "$10(18 - 15) = 30$ pages",
@@ -948,6 +1084,9 @@ window.UNITS.e4={
         {
          "f": "[[plot 0 12 0 200 | line 15,0 | dash 18,0 | pt 10,150 se A: 150 | pt 10,180 nw B: 180 | xl minutes | yl pages]]",
          "c": ""
+        },
+        {
+         "k": "Separately, the printers manage $180$ and $150$ pages in $10$ minutes."
         }
        ],
        "ans": "Printer B, by $30$ pages"
@@ -968,6 +1107,9 @@ window.UNITS.e4={
        "text": "Find the price of one kilogram.",
        "sol": [
         {
+         "p": "Pick a marked point, so that both coordinates can be read exactly."
+        },
+        {
          "w": "$\\dfrac{70}{2}$",
          "r": "Divide the cost at a marked point by the mass.",
          "m": "M1"
@@ -975,7 +1117,18 @@ window.UNITS.e4={
         {
          "w": "$35$ baht per kg",
          "r": "Work out the division.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Proportional relationship",
+           "$y = kx$, where $k$ is the constant rate",
+           "cost $=$ price $\\times$ mass"
+          ]
+         ],
+         "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+        },
+        {
+         "k": "The other marked point agrees: $140 \\div 4 = 35$."
         }
        ],
        "ans": "$35$ baht"
@@ -986,9 +1139,20 @@ window.UNITS.e4={
        "text": "A shop sells $5$ kg for $160$ baht. Is it cheaper than the graph shows? How much is saved?",
        "sol": [
         {
+         "p": "Find what the graph's price would charge for $5$ kg, then compare."
+        },
+        {
          "w": "Graph price: $5 \\times 35 = 175$ baht",
          "r": "Use $y = 35x$ with $x = 5$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Proportional relationship",
+           "$y = kx$, where $k$ is the constant rate",
+           "$y = 35x$"
+          ]
+         ],
+         "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
         },
         {
          "w": "$175 - 160 = 15$",
@@ -999,6 +1163,9 @@ window.UNITS.e4={
          "w": "Yes, it saves $15$ baht",
          "r": "State the conclusion.",
          "m": "R1"
+        },
+        {
+         "k": "The shop charges $32$ baht a kilogram, which is below $35$."
         }
        ],
        "ans": "Yes, $15$ baht"
@@ -1343,14 +1510,36 @@ window.UNITS.e4={
        "text": "Write an equation for each volume $V$ after $t$ minutes.",
        "sol": [
         {
+         "p": "Each volume is the starting amount plus the rate times the minutes."
+        },
+        {
          "w": "$V_A = 4t + 50$",
-         "r": "Use the start value and the rate for Tank A.",
-         "m": "A1"
+         "r": "Let $V_A$ be the volume in Tank $A$, and use its start value and rate.",
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "the rate is the slope and the start is the intercept"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "w": "$V_B = -2t + 110$",
-         "r": "A draining rate is negative.",
-         "m": "A1"
+         "r": "Let $V_B$ be the volume in Tank $B$. A draining rate is negative.",
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "Tank B loses $2$ L each minute"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+        },
+        {
+         "k": "At $t = 0$ these give the starting volumes, $50$ L and $110$ L."
         }
        ],
        "ans": "$V_A = 4t + 50$, $V_B = 110 - 2t$"
@@ -1360,6 +1549,9 @@ window.UNITS.e4={
        "marks": 3,
        "text": "When do the tanks hold the same amount, and how much?",
        "sol": [
+        {
+         "p": "The same amount means the two expressions for the volume are equal."
+        },
         {
          "w": "$4t + 50 = 110 - 2t$",
          "r": "Set the two volumes equal.",
@@ -1378,6 +1570,9 @@ window.UNITS.e4={
         {
          "f": "[[plot 0 20 0 140 | line 4,50 | dash -2,110 | pt 10,90 n (10, 90) | xl minutes | yl volume (L)]]",
          "c": "Tank A is the solid line and Tank B is the dashed line."
+        },
+        {
+         "k": "Tank B at $t = 10$ holds $110 - 20 = 90$ L as well."
         }
        ],
        "ans": "After $10$ minutes, $90$ L"
@@ -1699,6 +1894,9 @@ window.UNITS.e4={
        "text": "Find the intercepts.",
        "sol": [
         {
+         "p": "An intercept is where the line meets an axis, so the other coordinate is $0$."
+        },
+        {
          "w": "$y = 0$: $x = 8$",
          "r": "Set $y = 0$.",
          "m": "A1"
@@ -1707,6 +1905,9 @@ window.UNITS.e4={
          "w": "$x = 0$: $y = 6$",
          "r": "Set $x = 0$.",
          "m": "A1"
+        },
+        {
+         "k": "Both points satisfy the equation, since $3 \\times 8$ and $4 \\times 6$ are each $24$."
         }
        ],
        "ans": "$(8, 0)$ and $(0, 6)$"
@@ -1717,18 +1918,32 @@ window.UNITS.e4={
        "text": "Find the area of the triangle.",
        "sol": [
         {
+         "p": "The axes meet at a right angle, so the intercepts are a base and a height."
+        },
+        {
          "f": "[[plot -2 10 -1 8 | grid | tri 0,0 8,0 0,6 | line -0.75,6 | pt 8,0 ne (8, 0) | pt 0,6 ne (0, 6)]]",
          "c": ""
         },
         {
          "w": "$\\dfrac12 \\times 8 \\times 6$",
          "r": "Use the intercepts as the base and the height.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a triangle",
+           "$A = \\dfrac12 bh$",
+           "base $8$ and height $6$"
+          ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
         },
         {
          "w": "$24$ square units",
          "r": "Multiply.",
          "m": "A1"
+        },
+        {
+         "k": "It is half of the $8$ by $6$ rectangle."
         }
        ],
        "ans": "$24$"
@@ -2125,18 +2340,40 @@ window.UNITS.e4={
        "text": "Write its equation.",
        "sol": [
         {
+         "p": "Two points give the slope. One of them then shows where the line crosses the $y$-axis."
+        },
+        {
          "w": "$m = \\dfrac{9 - 1}{6 - 2} = 2$",
-         "r": "Find the slope from the two points.",
-         "m": "M1"
+         "r": "Let $m$ be the slope, found from the two points.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "the points $(2, 1)$ and $(6, 9)$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
         },
         {
          "w": "$y = 2x - 3$",
-         "r": "Use $(2, 1)$: $1 = 2(2) + b$, so $b = -3$.",
-         "m": "A1"
+         "r": "Let $b$ be the $y$-intercept: $1 = 2(2) + b$ gives $b = -3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = 2$ and $b = -3$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
-         "f": "[[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9)]]",
+         "f": "[[plot -2 10 -4 12 | line 2,-3 | slope 2,1 6,9 | pt 2,1 nw (2, 1) | pt 6,9 nw (6, 9) | pt 0,-3 e b = −3 | name 8,5 m = 2]]",
          "c": ""
+        },
+        {
+         "k": "The other point fits too: $2(6) - 3 = 9$."
         }
        ],
        "ans": "$y = 2x - 3$"
@@ -2147,6 +2384,9 @@ window.UNITS.e4={
        "text": "Find $x$ when $y = 17$.",
        "sol": [
         {
+         "p": "Now $y$ is known, so solve the equation from (a) for $x$."
+        },
+        {
          "w": "$17 = 2x - 3$",
          "r": "Substitute $y = 17$.",
          "m": "M1"
@@ -2155,6 +2395,9 @@ window.UNITS.e4={
          "w": "$x = 10$",
          "r": "Add $3$, then divide by $2$.",
          "m": "A1"
+        },
+        {
+         "k": "Putting $10$ back gives $20 - 3$, which is $17$."
         }
        ],
        "ans": "$x = 10$"
@@ -2518,18 +2761,40 @@ window.UNITS.e4={
        "text": "Write it in point-slope form.",
        "sol": [
         {
+         "p": "Parallel lines share a slope, so you already know it. Add the given point."
+        },
+        {
          "w": "Slope $3$",
          "r": "Parallel lines have equal slopes.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Parallel lines",
+           "$m_2 = m_1$",
+           "the slope of $y = 3x + 1$ is $3$"
+          ]
+         ],
+         "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
         },
         {
          "w": "$y + 2 = 3(x - 4)$",
          "r": "Substitute the point.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Point-slope form",
+           "$y - y_1 = m(x - x_1)$",
+           "the point is $(4, -2)$"
+          ]
+         ],
+         "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
         },
         {
          "f": "[[plot -4 8 -8 8 | grid | line 3,-14 | dash 3,1 | pt 4,-2 e (4, −2)]]",
          "c": "The two lines have the same slope, 3."
+        },
+        {
+         "k": "At $x = 4$ the right side is $0$, which leaves $y = -2$."
         }
        ],
        "ans": "$y + 2 = 3(x - 4)$"
@@ -2540,6 +2805,9 @@ window.UNITS.e4={
        "text": "Find its $y$-intercept.",
        "sol": [
         {
+         "p": "The $y$-intercept is the value of $y$ when $x$ is $0$."
+        },
+        {
          "w": "$y + 2 = 3(0 - 4)$",
          "r": "Set $x = 0$.",
          "m": "M1"
@@ -2548,6 +2816,9 @@ window.UNITS.e4={
          "w": "$y = -14$",
          "r": "Subtract $2$ from $-12$.",
          "m": "A1"
+        },
+        {
+         "k": "From $(4, -2)$, going $4$ left at slope $3$ drops $12$, to $-14$."
         }
        ],
        "ans": "$(0, -14)$"
@@ -2985,14 +3256,36 @@ window.UNITS.e4={
        "text": "Write the equation of $M$.",
        "sol": [
         {
+         "p": "Parallel lines are equally steep. Only the place where they cross the axis differs."
+        },
+        {
          "w": "Slope $2$",
          "r": "A parallel line has the same slope.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Parallel lines",
+           "$m_2 = m_1$",
+           "$L$ has slope $2$"
+          ]
+         ],
+         "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
         },
         {
          "w": "$y = 2x - 4$",
          "r": "Use the $y$-intercept $-4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "the intercept is $-4$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+        },
+        {
+         "k": "In the picture $M$ stays $5$ units below $L$ all the way along."
         }
        ],
        "ans": "$y = 2x - 4$"
@@ -3003,14 +3296,33 @@ window.UNITS.e4={
        "text": "Line $N$ is perpendicular to $L$ and passes through $(4, 9)$. Find its equation.",
        "sol": [
         {
+         "p": "A perpendicular line turns the slope upside down and changes its sign. Then use the point."
+        },
+        {
          "w": "Slope $-\\dfrac12$",
          "r": "Take the negative reciprocal of $2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Perpendicular lines",
+           "$m_1 \\times m_2 = -1$",
+           "$2 \\times \\left(-\\dfrac12\\right) = -1$"
+          ]
+         ],
+         "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
         },
         {
          "w": "$9 = -\\dfrac12 (4) + b$, so $b = 11$",
-         "r": "Substitute the point.",
-         "m": "M1"
+         "r": "Let $b$ be the $y$-intercept of $N$, and substitute the point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "slope $-\\dfrac12$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "w": "$y = -\\dfrac12 x + 11$",
@@ -3018,8 +3330,11 @@ window.UNITS.e4={
          "m": "A1"
         },
         {
-         "f": "[[plot -8 12 -5 10 | grid | line 2,1 | line 2,-4 | dash -0.5,11 | tag 1,3 w L | tag 6.6,9 e M | tag 10,5.8 n N | pt 0,-4 e (0, −4) | pt 4,9 w (4, 9)]]",
+         "f": "[[plot -8 12 -5 13 | grid | line 2,1 | line 2,-4 | dash -0.5,11 | tag 2.5,6 w L | tag 6.6,9 e M | tag 10,6 n N | pt 0,-4 e (0, −4) | pt 4,9 w (4, 9) | pt 0,11 ne b = 11]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 4$ the new line gives $-2 + 11 = 9$."
         }
        ],
        "ans": "$y = -\\dfrac12 x + 11$"
@@ -3146,12 +3461,14 @@ window.UNITS.e4={
     {
      "t": "$x = 1, 3, 4$ and $y = 1, 9, 16$",
      "fb": "This is $y = x^2$.",
-     "ok": false
+     "ok": false,
+     "y": "Overlooked that the ratios keep growing."
     },
     {
      "t": "$x = 2, 4, 6$ and $y = 12, 10, 8$",
      "fb": "$y$ goes down, but the ratios change.",
-     "ok": false
+     "ok": false,
+     "y": "Thought that any steady pattern counts."
     },
     {
      "t": "$x = 2, 4, 5$ and $y = 7, 14, 17.5$",
@@ -3161,13 +3478,28 @@ window.UNITS.e4={
     {
      "t": "$x = 1, 2, 3$ and $y = 5, 7, 9$",
      "fb": "The ratios $\\dfrac{y}{x}$ are not equal.",
-     "ok": false
+     "ok": false,
+     "y": "Saw a steady rise and stopped there."
     }
    ],
    "sol": [
     {
+     "p": "In a proportional table, $y \\div x$ gives the same number in every column."
+    },
+    {
      "w": "$\\dfrac72 = \\dfrac{14}{4} = \\dfrac{17.5}{5} = 3.5$",
-     "r": "A proportional relationship has the same ratio in every column."
+     "r": "A proportional relationship has the same ratio in every column.",
+     "rules": [
+      [
+       "Proportional relationship",
+       "$y = kx$, where $k$ is the constant rate",
+       "$y = 3.5x$"
+      ]
+     ],
+     "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+    },
+    {
+     "k": "Multiplying each $x$ by $3.5$ rebuilds the row $7, 14, 17.5$."
     }
    ],
    "marks": 1,
@@ -3523,14 +3855,28 @@ window.UNITS.e4={
      "text": "Find its slope.",
      "sol": [
       {
-       "w": "$m = \\dfrac{7 - 1}{4 - 1}$",
-       "r": "Divide the change in $y$ by the change in $x$.",
-       "m": "M1"
+       "p": "Read the two marked points from the graph, then divide the rise by the run."
       },
       {
-       "w": "$m = 2$",
+       "w": "Slope $= \\dfrac{7 - 1}{4 - 1}$",
+       "r": "Divide the change in $y$ by the change in $x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $(1, 1)$ and $(4, 7)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "Slope $= 2$",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "On the graph, each step right goes two steps up."
       }
      ],
      "ans": "$2$"
@@ -3541,14 +3887,28 @@ window.UNITS.e4={
      "text": "A line through $(2, 3)$ and $(6, k)$ has the same slope. Find $k$.",
      "sol": [
       {
+       "p": "The words \"same slope\" turn into an equation for $k$."
+      },
+      {
        "w": "$\\dfrac{k - 3}{6 - 2} = 2$",
        "r": "Set the slope between the points equal to $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $(2, 3)$ and $(6, k)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "$k = 11$",
        "r": "Multiply by $4$ and add $3$.",
        "m": "A1"
+      },
+      {
+       "k": "From $(2, 3)$, four across at slope $2$ means eight up, to $11$."
       }
      ],
      "ans": "$k = 11$"
@@ -3573,14 +3933,28 @@ window.UNITS.e4={
      "text": "Write an equation for $y$.",
      "sol": [
       {
+       "p": "The area is proportional to the volume, so one pair of values gives the constant."
+      },
+      {
        "w": "$k = \\dfrac{96}{12} = 8$",
-       "r": "Divide the area by the volume to get the constant.",
-       "m": "M1"
+       "r": "Let $k$ be the area in m² that one liter covers.",
+       "m": "M1",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "$96 = k \\times 12$"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
       },
       {
        "w": "$y = 8x$",
        "r": "Write $y = kx$.",
        "m": "A1"
+      },
+      {
+       "k": "Twelve liters at $8$ m² each cover $96$ m²."
       }
      ],
      "ans": "$y = 8x$"
@@ -3591,6 +3965,9 @@ window.UNITS.e4={
      "text": "How much paint covers $200$ m²?",
      "sol": [
       {
+       "p": "This time the area is known and the volume is wanted."
+      },
+      {
        "w": "$200 = 8x$",
        "r": "Substitute $y = 200$.",
        "m": "M1"
@@ -3599,6 +3976,9 @@ window.UNITS.e4={
        "w": "$x = 25$ liters",
        "r": "Divide both sides by $8$.",
        "m": "A1"
+      },
+      {
+       "k": "At $8$ m² a liter, $25$ liters cover exactly $200$ m²."
       }
      ],
      "ans": "$25$ liters"
@@ -3755,19 +4135,41 @@ window.UNITS.e4={
      "text": "Write its equation in slope-intercept form.",
      "sol": [
       {
+       "p": "Get the slope from the two points first, then use one point to find the intercept."
+      },
+      {
        "w": "$m = \\dfrac{9 - 1}{7 - 3} = 2$",
-       "r": "Use the slope formula.",
-       "m": "M1"
+       "r": "Let $m$ be the slope.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $(3, 1)$ and $(7, 9)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "$1 = 2(3) + b$",
-       "r": "Substitute the slope and the point $(3, 1)$ into $y = mx + b$.",
-       "m": "M1"
+       "r": "Let $b$ be the $y$-intercept, and put in the point $(3, 1)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = 2$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$y = 2x - 5$",
        "r": "Solve for $b = -5$.",
        "m": "A1"
+      },
+      {
+       "k": "Testing the other point: $2(7) - 5 = 9$."
       }
      ],
      "ans": "$y = 2x - 5$"
@@ -3778,9 +4180,15 @@ window.UNITS.e4={
      "text": "Find $y$ when $x = 10$.",
      "sol": [
       {
+       "p": "The equation from (a) gives $y$ for any $x$."
+      },
+      {
        "w": "$y = 2(10) - 5 = 15$",
        "r": "Substitute $x = 10$.",
        "m": "A1"
+      },
+      {
+       "k": "$10$ is $3$ past $7$, so $y$ is $6$ more than $9$."
       }
      ],
      "ans": "$15$"
@@ -3883,9 +4291,23 @@ window.UNITS.e4={
      "text": "Write the slope of a line perpendicular to $L$.",
      "sol": [
       {
+       "p": "Perpendicular slopes multiply to $-1$."
+      },
+      {
        "w": "$-\\dfrac13$",
        "r": "Take the negative reciprocal of $3$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Perpendicular lines",
+         "$m_1 \\times m_2 = -1$",
+         "$3 \\times \\left(-\\dfrac13\\right) = -1$"
+        ]
+       ],
+       "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
+      },
+      {
+       "k": "One line rises steeply and the other falls gently, as a right angle needs."
       }
      ],
      "ans": "$-\\dfrac13$"
@@ -3896,9 +4318,20 @@ window.UNITS.e4={
      "text": "Find the equation of the line perpendicular to $L$ through $(6, 2)$.",
      "sol": [
       {
+       "p": "A point and a slope are exactly what the point-slope form takes."
+      },
+      {
        "w": "$y - 2 = -\\dfrac13 (x - 6)$",
-       "r": "Substitute the slope and point into point-slope form.",
-       "m": "M1"
+       "r": "Substitute the slope and the point.",
+       "m": "M1",
+       "rules": [
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "the point is $(6, 2)$"
+        ]
+       ],
+       "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
       },
       {
        "w": "$y - 2 = -\\dfrac13 x + 2$",
@@ -3909,6 +4342,9 @@ window.UNITS.e4={
        "w": "$y = -\\dfrac13 x + 4$",
        "r": "Add $2$ to both sides.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 6$ this gives $-2 + 4 = 2$, the given point."
       }
      ],
      "ans": "$y = -\\dfrac13 x + 4$"
@@ -3925,7 +4361,7 @@ window.UNITS.e4={
    "type": "frq",
    "level": "Multistage",
    "title": "A delivery company",
-   "stem": "The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.\n\n[[plot 0 8 0 180 | seg 0,30 8,190 cc | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | xl distance x (km) | yl cost y (baht)]]",
+   "stem": "The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.\n\n[[plot 0 8 0 180 | seg 0,30 7.5,180 | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | xl distance x (km) | yl cost y (baht)]]",
    "parts": [
     {
      "label": "a",
@@ -3933,19 +4369,45 @@ window.UNITS.e4={
      "text": "Write an equation for $y$.",
      "sol": [
       {
+       "p": "The graph is a straight line with two marked points, which is enough for its equation."
+      },
+      {
        "w": "$m = \\dfrac{150 - 70}{6 - 2} = 20$",
-       "r": "Use the slope formula.",
-       "m": "M1"
+       "r": "Let $m$ be the slope.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $(2, 70)$ and $(6, 150)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "$70 = 20(2) + b$",
-       "r": "Substitute a point into $y = mx + b$.",
-       "m": "M1"
+       "r": "Let $b$ be the cost at $0$ km, and put in a point.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = 20$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$y = 20x + 30$",
        "r": "Solve for $b = 30$.",
        "m": "A1"
+      },
+      {
+       "f": "[[plot 0 8 0 180 | seg 0,30 7.5,180 | slope 2,70 6,150 | pt 0,30 se b = 30 | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | name 6,60 m = 20 | xl distance x (km) | yl cost y (baht)]]",
+       "c": ""
+      },
+      {
+       "k": "At $x = 6$ the equation gives $150$, the second point."
       }
      ],
      "ans": "$y = 20x + 30$"
@@ -3956,6 +4418,9 @@ window.UNITS.e4={
      "text": "What do the slope and $y$-intercept mean?",
      "sol": [
       {
+       "p": "Match each number in $y = 20x + 30$ to something that happens in the story."
+      },
+      {
        "w": "Each kilometer adds $20$ baht",
        "r": "The slope is the change in cost per kilometer.",
        "m": "A1"
@@ -3963,7 +4428,18 @@ window.UNITS.e4={
       {
        "w": "There is a fixed fee of $30$ baht",
        "r": "The intercept is the cost at $0$ km.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "slope $20$ and intercept $30$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "A delivery of $1$ km costs $50$ baht: the fee and one kilometer."
       }
      ],
      "ans": "$20$ baht per km, fixed fee $30$ baht"
@@ -3974,9 +4450,23 @@ window.UNITS.e4={
      "text": "Is the cost proportional to the distance? Explain.",
      "sol": [
       {
+       "p": "A proportional graph is a straight line through the origin. Test that."
+      },
+      {
        "w": "No, because the line does not pass through $(0, 0)$",
        "r": "A proportional graph starts at the origin.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "$x = 0$ would have to give $y = 0$"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+      },
+      {
+       "k": "Three times the distance, from $2$ to $6$ km, does not triple the cost."
       }
      ],
      "ans": "No"
@@ -4002,6 +4492,9 @@ window.UNITS.e4={
      "text": "Find the two intercepts of $L$.",
      "sol": [
       {
+       "p": "Make one coordinate $0$ to land on an axis."
+      },
+      {
        "w": "$y = 0$ gives $x = 5$; $x = 0$ gives $y = 10$",
        "r": "Put one letter equal to $0$ each time.",
        "m": "M1"
@@ -4010,6 +4503,9 @@ window.UNITS.e4={
        "w": "$(5, 0)$ and $(0, 10)$",
        "r": "Write them as points.",
        "m": "A1"
+      },
+      {
+       "k": "The drawn line meets the axes at exactly these two marks."
       }
      ],
      "ans": "$(5, 0)$ and $(0, 10)$"
@@ -4020,14 +4516,28 @@ window.UNITS.e4={
      "text": "Find the area of the triangle that $L$ makes with the axes.",
      "sol": [
       {
+       "p": "The two intercepts are the base and the height of a right triangle."
+      },
+      {
        "w": "$\\dfrac12 \\times 5 \\times 10$",
        "r": "Use half of base times height.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "base $5$ and height $10$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
       },
       {
        "w": "$25$ square units",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "A $5$ by $10$ rectangle holds two such triangles."
       }
      ],
      "ans": "$25$"
@@ -4038,14 +4548,28 @@ window.UNITS.e4={
      "text": "Write the equation of the line through $(0, 0)$ perpendicular to $L$.",
      "sol": [
       {
+       "p": "First find the slope of $L$ by writing it with $y$ on its own."
+      },
+      {
        "w": "$L$ is $y = -2x + 10$, so the new slope is $\\dfrac12$",
        "r": "Rearrange $L$ and take the negative reciprocal.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Perpendicular lines",
+         "$m_1 \\times m_2 = -1$",
+         "$-2 \\times \\dfrac12 = -1$"
+        ]
+       ],
+       "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
       },
       {
        "w": "$y = \\dfrac12 x$",
-       "r": "The line passes through the origin, so $b = 0$.",
+       "r": "The line passes through the origin, so nothing is added.",
        "m": "A1"
+      },
+      {
+       "k": "The point $(4, 2)$ lies on the new line and on $L$ as well."
       }
      ],
      "ans": "$y = \\dfrac12 x$"
@@ -4186,7 +4710,8 @@ window.UNITS.e4={
     {
      "t": "$180$ baht",
      "fb": "That is the price of $4$ kg.",
-     "ok": false
+     "ok": false,
+     "y": "Read the higher point without dividing."
     },
     {
      "t": "$45$ baht",
@@ -4196,18 +4721,34 @@ window.UNITS.e4={
     {
      "t": "$90$ baht",
      "fb": "That is the price of $2$ kg.",
-     "ok": false
+     "ok": false,
+     "y": "Read a cost without dividing by the mass."
     },
     {
      "t": "$2$ baht",
      "fb": "That is the number of kilograms.",
-     "ok": false
+     "ok": false,
+     "y": "Gave a mass where a price was asked."
     }
    ],
    "sol": [
     {
+     "p": "On a graph through the origin, any marked point gives the price of one kilogram."
+    },
+    {
      "w": "$\\dfrac{90}{2} = \\dfrac{180}{4} = 45$ baht per kg",
-     "r": "Divide the cost by the mass at either point."
+     "r": "Divide the cost by the mass at either point.",
+     "rules": [
+      [
+       "Proportional relationship",
+       "$y = kx$, where $k$ is the constant rate",
+       "cost $=$ price $\\times$ mass"
+      ]
+     ],
+     "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+    },
+    {
+     "k": "Four kilograms at $45$ baht each come to $180$ baht."
     }
    ],
    "marks": 1,
@@ -4567,19 +5108,41 @@ window.UNITS.e4={
      "text": "Which road is steeper? Show how you know.",
      "sol": [
       {
+       "p": "Steepness is rise divided by run. Find that number for each road."
+      },
+      {
        "w": "Road A: $\\dfrac{12}{150} = 0.08$",
        "r": "Divide the rise by the run.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "rise over run for Road A"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "Road B: $\\dfrac{4.5}{50} = 0.09$",
        "r": "Use two columns of the table.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "between the first two columns"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "Road B",
        "r": "It has the larger slope.",
        "m": "R1"
+      },
+      {
+       "k": "Over $300$ m across, A climbs $24$ m and B climbs $27$ m."
       }
      ],
      "ans": "Road B"
@@ -4590,9 +5153,23 @@ window.UNITS.e4={
      "text": "How high is Road B after $400$ m of horizontal distance?",
      "sol": [
       {
+       "p": "Road B gains $0.09$ m in height for each meter across."
+      },
+      {
        "w": "$0.09 \\times 400 = 36$ m",
        "r": "Multiply the slope by the distance.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "height $=$ slope $\\times$ distance"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
+      },
+      {
+       "k": "The distance is $4$ lots of $100$ m, and each lot rises $9$ m."
       }
      ],
      "ans": "$36$ m"
@@ -4617,14 +5194,28 @@ window.UNITS.e4={
      "text": "Which shop is cheaper for each kilogram?",
      "sol": [
       {
+       "p": "Compare the price of one kilogram at each shop."
+      },
+      {
        "w": "Shop P: $\\dfrac{90}{2} = 45$ baht per kg",
        "r": "Divide cost by mass. Shop Q charges $42$ per kg.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Proportional relationship",
+         "$y = kx$, where $k$ is the constant rate",
+         "Shop P is $y = 45x$"
+        ]
+       ],
+       "y": "Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin."
       },
       {
        "w": "Shop Q",
        "r": "$42$ is less than $45$.",
        "m": "R1"
+      },
+      {
+       "k": "Five kilograms cost $225$ baht at P but only $210$ baht at Q."
       }
      ],
      "ans": "Shop Q"
@@ -4635,6 +5226,9 @@ window.UNITS.e4={
      "text": "How much is saved by buying $6$ kg at the cheaper shop?",
      "sol": [
       {
+       "p": "Work out both bills for $6$ kg."
+      },
+      {
        "w": "$6 \\times 45 - 6 \\times 42$",
        "r": "Find both costs and subtract.",
        "m": "M1"
@@ -4643,6 +5237,9 @@ window.UNITS.e4={
        "w": "$18$ baht",
        "r": "Work out the difference.",
        "m": "A1"
+      },
+      {
+       "k": "Each kilogram saves $3$ baht, and there are $6$ of them."
       }
      ],
      "ans": "$18$ baht"
@@ -4812,19 +5409,41 @@ window.UNITS.e4={
      "text": "Write an equation for the total cost $y$ after $x$ months.",
      "sol": [
       {
+       "p": "The cost grows by the same amount each month, so the graph is a straight line through two points."
+      },
+      {
        "w": "$m = \\dfrac{4600 - 2100}{8 - 3} = 500$",
-       "r": "Find the cost per month.",
-       "m": "M1"
+       "r": "Let $m$ be the cost for each month.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "months across and baht up"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "$2100 = 500(3) + b$",
-       "r": "Substitute one point into $y = mx + b$.",
-       "m": "M1"
+       "r": "Let $b$ be the cost at $0$ months, and put in one point.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = 500$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$y = 500x + 600$",
        "r": "Solve for $b = 600$.",
        "m": "A1"
+      },
+      {
+       "k": "After $8$ months the equation gives $4000 + 600$ baht."
       }
      ],
      "ans": "$y = 500x + 600$"
@@ -4835,9 +5454,23 @@ window.UNITS.e4={
      "text": "What does the $y$-intercept mean?",
      "sol": [
       {
+       "p": "The $y$-intercept is what has been paid before any month passes."
+      },
+      {
        "w": "A joining fee of $600$ baht",
        "r": "It is the cost at $0$ months.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$b = 600$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "Three months add $1500$ baht to the fee, giving $2100$."
       }
      ],
      "ans": "A $600$ baht joining fee"
@@ -4932,14 +5565,36 @@ window.UNITS.e4={
      "text": "Find the slopes of $AB$ and $BC$.",
      "sol": [
       {
+       "p": "Find the slope of each side from its end points."
+      },
+      {
        "w": "Slope of $AB$: $\\dfrac{2}{6} = \\dfrac13$",
-       "r": "Use the slope formula.",
-       "m": "A1"
+       "r": "Go from $A$ to $B$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $A$ and $B$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "Slope of $BC$: $\\dfrac{5 - 2}{5 - 6} = -3$",
-       "r": "Use the slope formula.",
-       "m": "A1"
+       "r": "Go from $B$ to $C$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $B$ and $C$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "k": "$AB$ rises gently and $BC$ falls steeply, just as drawn."
       }
      ],
      "ans": "$\\dfrac13$ and $-3$"
@@ -4950,6 +5605,9 @@ window.UNITS.e4={
      "text": "Show that the triangle has a right angle at $B$.",
      "sol": [
       {
+       "p": "Two sides meet at a right angle if their slopes multiply to $-1$."
+      },
+      {
        "w": "$\\dfrac13 \\times (-3) = -1$",
        "r": "Multiply the two slopes.",
        "m": "M1"
@@ -4957,7 +5615,18 @@ window.UNITS.e4={
       {
        "w": "So $AB$ and $BC$ are perpendicular, giving a right angle at $B$",
        "r": "A product of $-1$ means the lines are perpendicular.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Perpendicular lines",
+         "$m_1 \\times m_2 = -1$",
+         "$\\dfrac13$ and $-3$"
+        ]
+       ],
+       "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
+      },
+      {
+       "k": "One slope is the other turned upside down with its sign changed."
       }
      ],
      "ans": "AG"
@@ -4982,14 +5651,28 @@ window.UNITS.e4={
      "text": "Which seedling grows faster?",
      "sol": [
       {
+       "p": "Find how many centimeters each seedling grows in one week."
+      },
+      {
        "w": "B grows $\\dfrac{7 - 2}{2} = 2.5$ cm each week",
        "r": "Find the slope from the table.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "weeks across and height up"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "Seedling B",
        "r": "$2.5$ is more than $1.5$.",
        "m": "A1"
+      },
+      {
+       "k": "In $4$ weeks B gains $10$ cm while A gains only $6$ cm."
       }
      ],
      "ans": "B"
@@ -5000,14 +5683,36 @@ window.UNITS.e4={
      "text": "Write an equation for each height $h$ after $t$ weeks.",
      "sol": [
       {
+       "p": "Each height is the starting height plus the weekly growth times the number of weeks."
+      },
+      {
        "w": "$h_A = 1.5t + 6$",
-       "r": "Use the start height and growth rate.",
-       "m": "A1"
+       "r": "Let $h_A$ be the height of seedling $A$ after $t$ weeks.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "A starts at $6$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$h_B = 2.5t + 2$",
-       "r": "Use the start height and growth rate.",
-       "m": "A1"
+       "r": "Let $h_B$ be the height of seedling $B$ after $t$ weeks.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "B starts at $2$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "Setting $t = 0$ gives back the starting heights, $6$ cm and $2$ cm."
       }
      ],
      "ans": "$h_A = 1.5t + 6$, $h_B = 2.5t + 2$"
@@ -5018,6 +5723,9 @@ window.UNITS.e4={
      "text": "After how many weeks are they the same height?",
      "sol": [
       {
+       "p": "Equal heights means equal expressions."
+      },
+      {
        "w": "$1.5t + 6 = 2.5t + 2$",
        "r": "Set the two heights equal.",
        "m": "M1"
@@ -5026,6 +5734,9 @@ window.UNITS.e4={
        "w": "$t = 4$ weeks",
        "r": "Solve the equation.",
        "m": "A1"
+      },
+      {
+       "k": "Each seedling is then $12$ cm tall."
       }
      ],
      "ans": "$4$ weeks"
@@ -5051,14 +5762,28 @@ window.UNITS.e4={
      "text": "Write its equation in slope-intercept form.",
      "sol": [
       {
+       "p": "A parallel line keeps the slope $-\\dfrac12$, so only the point is new."
+      },
+      {
        "w": "$y - 5 = -\\dfrac12 (x - 4)$",
-       "r": "Use the same slope in point-slope form.",
-       "m": "M1"
+       "r": "Use the same slope with the given point.",
+       "m": "M1",
+       "rules": [
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "the point is $(4, 5)$"
+        ]
+       ],
+       "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
       },
       {
        "w": "$y = -\\dfrac12 x + 7$",
        "r": "Multiply out and add $5$.",
        "m": "A1"
+      },
+      {
+       "k": "Putting in $x = 4$ gives $-2 + 7 = 5$."
       }
      ],
      "ans": "$y = -\\dfrac12 x + 7$"
@@ -5069,6 +5794,9 @@ window.UNITS.e4={
      "text": "Find where it crosses each axis.",
      "sol": [
       {
+       "p": "On each axis one of the coordinates is zero."
+      },
+      {
        "w": "$y = 0$ gives $x = 14$",
        "r": "Solve $0 = -\\dfrac12 x + 7$.",
        "m": "A1"
@@ -5077,6 +5805,9 @@ window.UNITS.e4={
        "w": "$x = 0$ gives $y = 7$",
        "r": "Read the constant term.",
        "m": "A1"
+      },
+      {
+       "k": "From $(0, 7)$, a slope of $-\\dfrac12$ takes $14$ steps to fall to $0$."
       }
      ],
      "ans": "$(14, 0)$ and $(0, 7)$"
@@ -5087,14 +5818,28 @@ window.UNITS.e4={
      "text": "Find the area of the triangle this line makes with the axes.",
      "sol": [
       {
+       "p": "The intercepts give the two sides that meet at the origin."
+      },
+      {
        "w": "$\\dfrac12 \\times 14 \\times 7$",
        "r": "Use half of base times height.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "base $14$ and height $7$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
       },
       {
        "w": "$49$ square units",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "It is half of $98$, the area of the surrounding rectangle."
       }
      ],
      "ans": "$49$"
