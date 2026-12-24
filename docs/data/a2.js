@@ -5094,17 +5094,20 @@ window.UNITS.a2={
       {
        "t": "Take the cube root of both sides",
        "fb": "The left side has several terms.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the sum on the left as a single cube."
       },
       {
        "t": "Factor by grouping",
        "fb": "$x^2(x + 6)$ and $3x - 10$ share no bracket.",
-       "ok": false
+       "ok": false,
+       "y": "Tried grouping without checking for a common bracket."
       },
       {
        "t": "Use the quadratic formula",
        "fb": "It works only for degree $2$.",
-       "ok": false
+       "ok": false,
+       "y": "Used a tool that only applies to quadratics."
       },
       {
        "t": "Test the factors of $10$, starting with $x = 1$",
@@ -5114,16 +5117,46 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "The constant $-10$ has few factors. Testing them is the fastest way in."
+      },
+      {
        "w": "$P(1) = 1 + 6 + 3 - 10 = 0$",
-       "r": "Test the factors of $10$, easiest first. So $x - 1$ is a factor."
+       "r": "Let $P$ be the left side, written $P(x)$. Test the factors of $10$, easiest first. So $x - 1$ is a factor.",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$r = 1$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
       },
       {
        "w": "$(x - 1)(x^2 + 7x + 10) = 0$",
-       "r": "Divide by $x - 1$."
+       "r": "Divide by $x - 1$.",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$r = 1$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
       },
       {
        "w": "$(x - 1)(x + 2)(x + 5) = 0$",
-       "r": "Factor the quadratic. The solutions are $1$, $-2$ and $-5$."
+       "r": "Factor the quadratic. The solutions are $1$, $-2$ and $-5$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 2$, $q = 5$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "k": "The solutions add to $-6$, the opposite of the coefficient of $x^2$."
       }
      ],
      "marks": 1
@@ -5137,12 +5170,14 @@ window.UNITS.a2={
       {
        "t": "A quadratic equation",
        "fb": "You need two linear factors, or one quadratic factor, for this.",
-       "ok": false
+       "ok": false,
+       "y": "Lowered the degree by two after removing one linear factor."
       },
       {
        "t": "Nothing, because one zero is enough",
        "fb": "A quartic has four zeros, counting repeats.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that finding one zero solves the whole equation."
       },
       {
        "t": "A cubic equation",
@@ -5152,17 +5187,40 @@ window.UNITS.a2={
       {
        "t": "The same quartic",
        "fb": "Use the quotient, which has a lower degree.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot to move on to the quotient."
       }
      ],
      "sol": [
       {
+       "p": "Each linear factor you divide out lowers the degree by one."
+      },
+      {
        "w": "$P(x) = (x - r)Q(x)$",
-       "r": "Write the quartic with the factor you found."
+       "r": "Let $P$ be the quartic and let $Q$ be the quotient.",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$r$ is the zero you found"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
       },
       {
        "w": "Degree of $Q$: $\\; 4 - 1 = 3$",
-       "r": "The degrees of the factors add to $4$, so $Q(x) = 0$ is a cubic equation."
+       "r": "So $Q(x) = 0$ is a cubic equation.",
+       "rules": [
+        [
+         "Degree of a product",
+         "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+         "$1 + 3 = 4$"
+        ]
+       ],
+       "y": "The highest power of the product comes from multiplying the highest power of each factor."
+      },
+      {
+       "k": "Dividing $x^4 - 1$ by $x - 1$ leaves $x^3 + x^2 + x + 1$, a cubic."
       }
      ],
      "marks": 1
@@ -5181,20 +5239,26 @@ window.UNITS.a2={
       {
        "t": "Two imaginary solutions",
        "fb": "The three solutions of this cubic are all real.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that the missing solution had to be imaginary, without factoring."
       },
       {
        "t": "$x = 4$",
        "fb": "$64 \\ne 16$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the $4$ in $4x$ to be a solution without testing it."
       },
       {
        "t": "Nothing",
        "fb": "A cubic has three zeros, and only two are given.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted the two solutions left after dividing by the variable."
       }
      ],
      "sol": [
+      {
+       "p": "Dividing by $x$ is only safe when $x$ cannot be $0$. Move everything to one side."
+      },
       {
        "f": "[[plot -4 4 -14 14 | fn x^3 | dash 4,0 | pt -2,-8 e | pt 0,0 se | pt 2,8 w]]",
        "c": "The graphs of y = x³ and y = 4x meet three times, including at x = 0."
@@ -5205,11 +5269,30 @@ window.UNITS.a2={
       },
       {
        "w": "$x(x^2 - 4) = x(x - 2)(x + 2) = 0$",
-       "r": "Take out $x$, then use the difference of squares."
+       "r": "Take out $x$, then split the bracket.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 2$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
        "w": "$x = 0$, $x = 2$ or $x = -2$",
-       "r": "Set each factor equal to $0$."
+       "r": "Set each factor equal to $0$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "three factors"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = 0$ both sides are $0$, so it really is a solution."
       }
      ],
      "marks": 1
@@ -5223,17 +5306,20 @@ window.UNITS.a2={
       {
        "t": "One real and no others",
        "fb": "A cubic has three complex zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Counted only the zero that can be seen on a graph."
       },
       {
        "t": "Three real",
        "fb": "The quadratic factor has no real zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that every factor gives real zeros."
       },
       {
        "t": "Two real and one imaginary",
        "fb": "Imaginary zeros come in pairs for real coefficients.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that an imaginary zero can come alone."
       },
       {
        "t": "One real and two imaginary",
@@ -5243,20 +5329,50 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "One factor is linear. Test the quadratic with its discriminant."
+      },
+      {
        "f": "[[plot -6 4 -30 20 | fn (x-2)(x^2+4x+7) | pt 2,0 nw 2]]",
        "c": "There is one real zero."
       },
       {
        "w": "$x - 2 = 0$ gives $x = 2$",
-       "r": "The first factor gives one real zero."
+       "r": "The first factor gives one real zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "one factor must be $0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$\\Delta = 4^2 - 4(1)(7) = -12$",
-       "r": "The discriminant of the quadratic is negative, so its zeros are imaginary."
+       "r": "The discriminant of the quadratic is negative, so its zeros are imaginary.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$\\Delta < 0$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
        "w": "$x = \\dfrac{-4 \\pm \\sqrt{-12}}{2} = -2 \\pm i\\sqrt3$",
-       "r": "Use the quadratic formula, with $\\sqrt{-12} = 2\\sqrt3\\,i$."
+       "r": "Solve the quadratic, using $\\sqrt{-12} = 2\\sqrt3\\,i$.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = 4$, $c = 7$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "k": "The quadratic is $(x + 2)^2 + 3$, which is positive for every real $x$."
       }
      ],
      "marks": 1
@@ -5274,19 +5390,46 @@ window.UNITS.a2={
        "text": "Factor $x^3 - 3x^2 - 10x + 24$ completely, and state its zeros.",
        "sol": [
         {
+         "p": "Find one zero among the factors of $24$, divide, then factor the quadratic."
+        },
+        {
          "w": "$P(2) = 8 - 12 - 20 + 24 = 0$, so $x - 2$ is a factor",
-         "r": "Test the factors of $24$. ($P(1) = 12$, so $1$ is not a zero.)",
-         "m": "M1"
+         "r": "Let $P$ be the cubic, written $P(x)$. Note that $P(1) = 12$, so $1$ is not a zero.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 2$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$\\begin{array}{r|rrrr} 2 & 1 & -3 & -10 & 24 \\\\ & & 2 & -2 & -24 \\\\ \\hline & 1 & -1 & -12 & 0 \\end{array}$, so $(x - 2)(x^2 - x - 12)$",
          "r": "Divide by $x - 2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 2$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$(x - 2)(x - 4)(x + 3)$",
          "r": "Two numbers with product $-12$ and sum $-1$ are $-4$ and $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -4$, $q = 3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 2$, $x = 4$ and $x = -3$",
@@ -5294,8 +5437,11 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "f": "[[plot -5 6 -15 40 | fn x^3-3x^2-10x+24 | pt -3,0 nw −3 | pt 2,0 sw 2 | pt 4,0 se 4]]",
+         "f": "[[plot -5 6 -15 40 | fn x^3-3x^2-10x+24 | pt -3,0 nw −3 | pt 2,0 sw 2 | pt 4,0 se 4 | tag -4.6,32 e y = P(x)]]",
          "c": ""
+        },
+        {
+         "k": "The zeros add to $3$, the opposite of the coefficient of $x^2$."
         }
        ],
        "ans": "$(x - 2)(x - 4)(x + 3)$, with zeros $2$, $4$, $-3$"
@@ -5316,14 +5462,33 @@ window.UNITS.a2={
        "text": "Find all zeros of $P(x) = x^4 - x^3 - 7x^2 + 13x - 6$.",
        "sol": [
         {
+         "p": "Find zeros one at a time. A zero can work twice, so test it again."
+        },
+        {
          "w": "$P(1) = 1 - 1 - 7 + 13 - 6 = 0$, so $x - 1$ is a factor",
          "r": "Test the factors of $6$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 1$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$\\begin{array}{r|rrrrr} 1 & 1 & -1 & -7 & 13 & -6 \\\\ & & 1 & 0 & -7 & 6 \\\\ \\hline & 1 & 0 & -7 & 6 & 0 \\end{array}$, so $(x - 1)(x^3 - 7x + 6)$",
          "r": "Divide by $x - 1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 1$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$1 - 7 + 6 = 0$, so $x - 1$ is a factor of the cubic too",
@@ -5338,16 +5503,35 @@ window.UNITS.a2={
         {
          "w": "$(x - 1)^2(x - 2)(x + 3)$",
          "r": "Two numbers with product $-6$ and sum $1$ are $3$ and $-2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -2$, $q = 3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 1$ (twice), $x = 2$ and $x = -3$",
-         "r": "Set each factor equal to $0$. There are four zeros, counting the repeat.",
-         "m": "A1"
+         "r": "There are four zeros, counting the repeat.",
+         "m": "A1",
+         "rules": [
+          [
+           "Fundamental theorem of algebra",
+           "a polynomial of degree $n \\ge 1$ has exactly $n$ complex zeros, counting repeats",
+           "degree $4$, four zeros"
+          ]
+         ],
+         "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
         },
         {
          "f": "[[plot -4 3 -40 12 | fn x^4-x^3-7x^2+13x-6 | pt -3,0 ne −3 | pt 1,0 n 1 | pt 2,0 se 2]]",
          "c": "The graph touches the axis at 1, the repeated zero."
+        },
+        {
+         "k": "The four zeros $1$, $1$, $2$, $-3$ multiply to $-6$, the constant term."
         }
        ],
        "ans": "$1$ (twice), $2$, $-3$"
@@ -5368,19 +5552,33 @@ window.UNITS.a2={
        "text": "Show that $x - 3$ is a factor.",
        "sol": [
         {
-         "w": "$P(3) = 2(81) - 5(27) + 5(9) - 20(3) - 12 = 162 - 135 + 45 - 60 - 12$",
+         "p": "A factor gives a zero, so evaluate at $3$."
+        },
+        {
+         "w": "$P(3) = 2(81) - 5(27) + 5(9) - 20(3) - 12$",
          "r": "Substitute $x = 3$.",
          "m": "M1"
         },
         {
-         "w": "$P(3) = 0$",
+         "w": "$P(3) = 162 - 135 + 45 - 60 - 12 = 0$",
          "r": "Add the terms.",
          "m": "A1"
         },
         {
          "w": "$x - 3$ is a factor",
-         "r": "This follows from the factor theorem.",
-         "m": "AG"
+         "r": "A zero of $P$ gives a factor.",
+         "m": "AG",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 3$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+        },
+        {
+         "k": "Dividing the constant $-12$ by $-3$ gives the whole number $4$, as a factor would."
         }
        ],
        "ans": "$P(3) = 0$, as required"
@@ -5391,24 +5589,54 @@ window.UNITS.a2={
        "text": "Find all zeros of $P$.",
        "sol": [
         {
+         "p": "Divide out $x - 3$. The cubic left over can be grouped."
+        },
+        {
          "w": "$\\begin{array}{r|rrrrr} 3 & 2 & -5 & 5 & -20 & -12 \\\\ & & 6 & 3 & 24 & 12 \\\\ \\hline & 2 & 1 & 8 & 4 & 0 \\end{array}$, so $P(x) = (x - 3)(2x^3 + x^2 + 8x + 4)$",
          "r": "Divide by $x - 3$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 3$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$2x^3 + x^2 + 8x + 4 = x^2(2x + 1) + 4(2x + 1)$",
          "r": "Group the cubic in pairs.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the common bracket is $2x + 1$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "w": "$P(x) = (x - 3)(2x + 1)(x^2 + 4)$",
-         "r": "Take out the common bracket $2x + 1$.",
+         "r": "Take out the common bracket.",
          "m": "A1"
         },
         {
          "w": "$x = 3$, $x = -\\tfrac12$ and $x = \\pm 2i$",
          "r": "Set each factor equal to $0$. From $x^2 = -4$, $x = \\pm 2i$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 4$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "The imaginary zeros form a conjugate pair, as real coefficients require."
         }
        ],
        "ans": "$3$, $-\\tfrac12$, $2i$, $-2i$"
@@ -5419,18 +5647,40 @@ window.UNITS.a2={
        "text": "Solve $P(x) < 0$ for real $x$.",
        "sol": [
         {
+         "p": "One factor is always positive, so it cannot change the sign."
+        },
+        {
          "w": "$x^2 + 4 > 0$ for all real $x$, so $(x - 3)(2x + 1) < 0$",
-         "r": "The factor $x^2 + 4$ never changes the sign of $P(x)$.",
-         "m": "M1"
+         "r": "Divide both sides by the positive factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$x^2 + 4$ is at least $4$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "w": "$-\\tfrac12 < x < 3$",
-         "r": "$(x - 3)(2x + 1)$ is a parabola that opens upward, so it is negative between its zeros.",
-         "m": "A1"
+         "r": "The parabola $(x - 3)(2x + 1)$ opens upward, so it is negative between its zeros.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a quadratic",
+           "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+           "zeros $-\\tfrac12$ and $3$"
+          ]
+         ],
+         "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
         },
         {
          "f": "[[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 0$ the value of $P$ is $-12$, and at $x = 4$ it is $180$."
         }
        ],
        "ans": "$-\\tfrac12 < x < 3$"
@@ -5469,35 +5719,60 @@ window.UNITS.a2={
       {
        "t": "$(x + 2)^2$",
        "fb": "This is $0$ at $x = -2$.",
-       "ok": false
+       "ok": false,
+       "y": "Got the sign inside the factor wrong."
       },
       {
        "t": "$(x - 2)^3$",
        "fb": "An odd power changes sign, so the graph crosses.",
-       "ok": false
+       "ok": false,
+       "y": "Took a higher power to behave like a square."
       },
       {
        "t": "$(x - 2)$",
        "fb": "A single factor makes the graph cross the axis.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a factor that changes sign."
       }
      ],
      "sol": [
+      {
+       "p": "Touching means that the sign stays the same on both sides. Which powers do that?"
+      },
       {
        "f": "[[plot -1 5 -2 8 | fn (x-2)^2 | pt 2,0 s 2]]",
        "c": "The simplest example, y = (x − 2)²."
       },
       {
        "w": "$(x - 2)^2 \\ge 0$ on both sides of $2$",
-       "r": "A square is never negative, so this factor does not change sign."
+       "r": "A square is never negative, so this factor does not change sign.",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "the square of $x - 2$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
       },
       {
        "w": "The graph stays on one side of the axis",
-       "r": "It touches at $x = 2$ and turns back. The zero has multiplicity $2$."
+       "r": "It touches at $x = 2$ and turns back. The zero has multiplicity $2$.",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "the power is even"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
       },
       {
        "w": "$(x - 2)^1$ changes sign at $2$",
        "r": "A single factor would make the graph cross."
+      },
+      {
+       "k": "Just left and right of $2$, such as $1.9$ and $2.1$, the square is $0.01$ both times."
       }
      ],
      "marks": 1
@@ -5511,17 +5786,20 @@ window.UNITS.a2={
       {
        "t": "$y = a(x - 2)(x - 1)(x + 2)$",
        "fb": "The intercept $-1$ gives the factor $x + 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Took an intercept's sign straight into the factor."
       },
       {
        "t": "$y = (x + 2)(x + 1)(x - 2) - 4$",
        "fb": "Subtracting $4$ would move the intercepts.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted the $y$-intercept instead of scaling."
       },
       {
        "t": "$y = a(x + 2)(x - 2)$",
        "fb": "This leaves out the intercept $-1$.",
-       "ok": false
+       "ok": false,
+       "y": "Skipped one of the three crossings."
       },
       {
        "t": "$y = a(x + 2)(x + 1)(x - 2)$",
@@ -5531,16 +5809,38 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "Each crossing gives a factor. A constant in front is fixed by one more point."
+      },
+      {
        "w": "$x$-intercepts $-2$, $-1$ and $2$",
-       "r": "Read them from the graph. Each intercept $r$ gives a factor $x - r$."
+       "r": "Read them from the graph. Each intercept $r$ gives a factor $x - r$.",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$r = -2$, $-1$, $2$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
       },
       {
        "w": "$y = a(x + 2)(x + 1)(x - 2)$",
-       "r": "Include $a$, because many cubics have these intercepts."
+       "r": "Call the constant in front $a$, because many cubics have these intercepts."
       },
       {
        "w": "$a(2)(1)(-2) = -4$, so $a = 1$",
-       "r": "Substitute the point $(0, -4)$."
+       "r": "Substitute the point $(0, -4)$.",
+       "rules": [
+        [
+         "Point on a line",
+         "a point is on a line when its coordinates make the equation true",
+         "the point is on the curve"
+        ]
+       ],
+       "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+      },
+      {
+       "k": "With $a = 1$, the value at $x = 1$ is $-6$, which agrees with a point below the axis there."
       }
      ],
      "marks": 1
@@ -5559,35 +5859,60 @@ window.UNITS.a2={
       {
        "t": "$x > -1$",
        "fb": "Test $x = 0$: $f(0) = -3$.",
-       "ok": false
+       "ok": false,
+       "y": "Looked only at the first factor."
       },
       {
        "t": "$-1 < x < 3$",
        "fb": "Test $x = 0$: $f(0) = -3$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the interval between the zeros, where the graph is below."
       },
       {
        "t": "$x < -1$ or $x > 3$",
        "fb": "The graph does not change sign at $x = -1$. For $x < -1$ it is negative.",
-       "ok": false
+       "ok": false,
+       "y": "Let the graph change sign at the double zero."
       }
      ],
      "sol": [
+      {
+       "p": "Find which factor can change sign. The squared one cannot."
+      },
       {
        "f": "[[plot -3 5 -12 10 | fn (x+1)^2(x-3) | under (x+1)^2(x-3) ; 3 5 | pt -1,0 n −1 | pt 3,0 nw 3]]",
        "c": ""
       },
       {
        "w": "$(x + 1)^2 \\ge 0$ for every $x$",
-       "r": "A square is never negative, so it does not decide the sign."
+       "r": "A square is never negative, so it does not decide the sign.",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "the square of $x + 1$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
       },
       {
        "w": "$f(x) > 0$ when $x - 3 > 0$",
-       "r": "The sign of $f$ is the sign of $x - 3$."
+       "r": "The sign of $f$ is the sign of $x - 3$.",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "no sign change at $-1$"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
       },
       {
        "w": "$f(-2) = -5$, $\\;f(0) = -3$, $\\;f(4) = 25$",
        "r": "Check one value in each interval."
+      },
+      {
+       "k": "Only the value taken to the right of $3$ came out positive."
       }
      ],
      "marks": 1
@@ -5601,7 +5926,8 @@ window.UNITS.a2={
       {
        "t": "$2$",
        "fb": "There are three different zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the three intercepts as two."
       },
       {
        "t": "$4$",
@@ -5611,22 +5937,35 @@ window.UNITS.a2={
       {
        "t": "$5$",
        "fb": "Degree $5$ is not possible here without another factor. The least is $4$.",
-       "ok": false
+       "ok": false,
+       "y": "Added a factor that nothing in the description calls for."
       },
       {
        "t": "$3$",
        "fb": "The point where it touches counts at least twice.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the touching point once."
       }
      ],
      "sol": [
+      {
+       "p": "Each intercept uses up at least one degree. Touching uses at least two."
+      },
       {
        "f": "[[plot -5 6 -40 60 | fn (x+3)(x-1)(x-4)^2/3 | pt -3,0 sw −3 | pt 1,0 se 1 | pt 4,0 s 4]]",
        "c": "An example of degree 4: (x + 3)(x − 1)(x − 4)², multiplied by a constant."
       },
       {
        "w": "Crosses at $-3$ and at $1$: $\\;(x + 3)(x - 1)$",
-       "r": "Crossing needs an odd multiplicity, which is at least $1$."
+       "r": "Crossing needs an odd multiplicity, which is at least $1$.",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "odd powers cross, even powers touch"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
       },
       {
        "w": "Touches at $4$: $\\;(x - 4)^2$",
@@ -5634,7 +5973,18 @@ window.UNITS.a2={
       },
       {
        "w": "$1 + 1 + 2 = 4$",
-       "r": "Add the multiplicities to get the degree."
+       "r": "Add the multiplicities to get the degree.",
+       "rules": [
+        [
+         "Degree of a product",
+         "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+         "degrees add"
+        ]
+       ],
+       "y": "The highest power of the product comes from multiplying the highest power of each factor."
+      },
+      {
+       "k": "Degree $3$ would leave only one for the point where the graph touches."
       }
      ],
      "marks": 1
@@ -5652,14 +6002,36 @@ window.UNITS.a2={
        "text": "State the $x$-intercepts, and say whether the graph crosses or touches the axis at each one.",
        "sol": [
         {
-         "w": "$x + 2 = 0$ gives $x = -2$, a single factor, so the graph crosses",
-         "r": "An odd multiplicity means that the sign changes.",
-         "m": "A1"
+         "p": "Each factor gives an intercept, and its exponent tells you what happens there."
         },
         {
-         "w": "$(x - 1)^2 = 0$ gives $x = 1$, a squared factor, so the graph touches",
-         "r": "An even multiplicity means that the sign does not change.",
-         "m": "A1"
+         "w": "$x = -2$ from a single factor, so the graph crosses",
+         "r": "Set $x + 2 = 0$. An odd multiplicity means that the sign changes.",
+         "m": "A1",
+         "rules": [
+          [
+           "Repeated factor",
+           "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+           "the power is $1$"
+          ]
+         ],
+         "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+        },
+        {
+         "w": "$x = 1$ from a squared factor, so the graph touches",
+         "r": "Set $(x - 1)^2 = 0$. An even multiplicity means that the sign does not change.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f(x) = 0$ at $-2$ and $1$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+        },
+        {
+         "k": "Values are $-48$ at $-3$, $6$ at $0$ and $12$ at $2$: one sign change."
         }
        ],
        "ans": "Crosses at $-2$, touches at $1$"
@@ -5670,14 +6042,36 @@ window.UNITS.a2={
        "text": "State the $y$-intercept and the degree.",
        "sol": [
         {
-         "w": "$f(0) = 3(0 + 2)(0 - 1)^2 = 3(2)(1) = 6$",
-         "r": "The $y$-intercept is where $x = 0$.",
-         "m": "A1"
+         "p": "Put $x = 0$ for the intercept, and add the exponents for the degree."
+        },
+        {
+         "w": "$f(0) = 3(2)(1) = 6$",
+         "r": "Substitute $x = 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Intercepts",
+           "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+           "the $y$-intercept is $f(0)$"
+          ]
+         ],
+         "y": "Every point on an axis has no distance from that axis."
         },
         {
          "w": "$1 + 2 = 3$, so the degree is $3$",
          "r": "Add the multiplicities of the factors.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Degree of a product",
+           "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+           "$x^1 \\cdot x^2 = x^3$"
+          ]
+         ],
+         "y": "The highest power of the product comes from multiplying the highest power of each factor."
+        },
+        {
+         "k": "The leading term is $3x \\cdot x^2 = 3x^3$."
         }
        ],
        "ans": "$y$-intercept $6$, degree $3$"
@@ -5688,18 +6082,32 @@ window.UNITS.a2={
        "text": "For which $x$ is $f(x) > 0$?",
        "sol": [
         {
+         "p": "Only the factor with an odd power can change the sign. Watch the point where $f$ is zero."
+        },
+        {
          "w": "$3(x - 1)^2 \\ge 0$, so $f(x) > 0$ needs $x + 2 > 0$",
-         "r": "Only the factor $x + 2$ changes sign.",
-         "m": "M1"
+         "r": "The other factor never turns negative.",
+         "m": "M1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "the square of $x - 1$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "w": "$x > -2$, $x \\ne 1$",
-         "r": "Leave out $x = 1$, because $f(1) = 0$, which is not greater than $0$.",
+         "r": "Leave out $x = 1$, because $f(1) = 0$ is not greater than $0$.",
          "m": "A1"
         },
         {
          "f": "[[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -3$ the value is negative, and at $x = 0$ and $x = 2$ it is positive."
         }
        ],
        "ans": "$x > -2$, $x \\ne 1$"
@@ -5720,14 +6128,36 @@ window.UNITS.a2={
        "text": "The quartic has the factor $x + 2$. Write its equation with an unknown constant $a$.",
        "sol": [
         {
+         "p": "Build one factor for each intercept, squared where the graph touches."
+        },
+        {
          "w": "$(x + 1)^2$, $\\;(x - 3)$ and $(x + 2)$",
          "r": "The graph touches at $-1$, so that factor is squared. It crosses at $3$ and at $-2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Repeated factor",
+           "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+           "touching needs an even power"
+          ]
+         ],
+         "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
         },
         {
          "w": "$y = a(x + 1)^2(x - 3)(x + 2)$",
-         "r": "Multiply by an unknown constant. The degree is $2 + 1 + 1 = 4$.",
-         "m": "A1"
+         "r": "Multiply by the unknown constant.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "each zero gives a factor"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+        },
+        {
+         "k": "The degree is $2 + 1 + 1$, which is $4$, a quartic."
         }
        ],
        "ans": "$y = a(x + 1)^2(x - 3)(x + 2)$"
@@ -5738,9 +6168,20 @@ window.UNITS.a2={
        "text": "Find $a$ and write the $y$-value when $x = 1$.",
        "sol": [
         {
-         "w": "$-3 = a(0 + 1)^2(0 - 3)(0 + 2) = -6a$",
+         "p": "Use the $y$-intercept to find $a$, then substitute $x = 1$."
+        },
+        {
+         "w": "$-3 = a(1)^2(-3)(2) = -6a$",
          "r": "Substitute the point $(0, -3)$ from the graph.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Point on a line",
+           "a point is on a line when its coordinates make the equation true",
+           "the point is on the curve"
+          ]
+         ],
+         "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
         },
         {
          "w": "$a = \\tfrac12$",
@@ -5748,13 +6189,16 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "w": "$y = \\tfrac12(1 + 1)^2(1 - 3)(1 + 2) = \\tfrac12(4)(-2)(3) = -12$",
+         "w": "$y = \\tfrac12(2)^2(-2)(3) = -12$",
          "r": "Substitute $x = 1$.",
          "m": "A1"
         },
         {
          "f": "[[plot -4 4 -20 8 | 0.5,0.5,-3.5,-6.5,-3 | pt -2,0 sw −2 | pt -1,0 n −1 | pt 3,0 nw 3 | pt 1,-12 w (1, −12)]]",
          "c": ""
+        },
+        {
+         "k": "The leading term $\\tfrac12 x^4$ rises at both ends, as the graph shows."
         }
        ],
        "ans": "$a = \\tfrac12$, and $y = -12$"
@@ -5775,24 +6219,46 @@ window.UNITS.a2={
        "text": "Find $a$ and $k$.",
        "sol": [
         {
-         "w": "$a(0 - 2)^2(0 - k) = 12$, so $-4ak = 12$ and $ak = -3$",
-         "r": "Substitute the point $(0, 12)$.",
-         "m": "M1"
+         "p": "Two points give two equations. Look for the product $ak$ in both."
         },
         {
-         "w": "$a(1 - 2)^2(1 - k) = 2$, so $a - ak = 2$",
+         "w": "$a(-2)^2(0 - k) = 12$, so $ak = -3$",
+         "r": "Substitute the point $(0, 12)$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Point on a line",
+           "a point is on a line when its coordinates make the equation true",
+           "both points are on the curve"
+          ]
+         ],
+         "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+        },
+        {
+         "w": "$a(-1)^2(1 - k) = 2$, so $a - ak = 2$",
          "r": "Substitute the point $(1, 2)$ and expand.",
          "m": "A1"
         },
         {
-         "w": "$a - (-3) = 2$, so $a = -1$",
+         "w": "$a + 3 = 2$, so $a = -1$",
          "r": "Replace $ak$ with $-3$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Substitution",
+           "if two expressions are equal, one can replace the other",
+           "the value of $ak$ goes into the second equation"
+          ]
+         ],
+         "y": "Equal things have the same value, so swapping them changes nothing."
         },
         {
-         "w": "$-k = -3$, so $k = 3$",
+         "w": "$k = 3$",
          "r": "Substitute $a = -1$ into $ak = -3$.",
          "m": "A1"
+        },
+        {
+         "k": "With these values $P(x) = -(x - 2)^2(x - 3)$ gives $12$ at $0$ and $2$ at $1$."
         }
        ],
        "ans": "$a = -1$, $k = 3$"
@@ -5803,18 +6269,40 @@ window.UNITS.a2={
        "text": "Describe the graph at each $x$-intercept and at its ends.",
        "sol": [
         {
+         "p": "Read the multiplicities for the intercepts and the leading term for the ends."
+        },
+        {
          "w": "$P(x) = -(x - 2)^2(x - 3)$, so it touches at $x = 2$ and crosses at $x = 3$",
          "r": "The multiplicities are $2$ (even) and $1$ (odd).",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Repeated factor",
+           "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+           "$(x - 2)^2$ is an even power"
+          ]
+         ],
+         "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
         },
         {
          "w": "Leading term $-x^3$, so up on the left and down on the right",
          "r": "The degree is odd and the leading coefficient is negative.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "odd degree"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
          "f": "[[plot -1 5 -6 14 | fn -(x-2)^2(x-3) | grid | pt 0,12 e (0, 12) | pt 1,2 w (1, 2) | pt 2,0 s 2 | pt 3,0 ne 3]]",
          "c": ""
+        },
+        {
+         "k": "The values at $-1$ and at $4$ are $36$ and $-4$, matching the two ends."
         }
        ],
        "ans": "Touches at $2$, crosses at $3$, falls from left to right at the ends"
@@ -5825,14 +6313,36 @@ window.UNITS.a2={
        "text": "Solve $P(x) \\ge 0$.",
        "sol": [
         {
-         "w": "$(x - 2)^2 \\ge 0$, so $P(x) \\ge 0$ needs $-(x - 3) \\ge 0$, or $x = 2$",
-         "r": "Only the factor $-(x - 3)$ changes sign. At $x = 2$, $P$ is $0$.",
-         "m": "M1"
+         "p": "The squared factor is never negative, so only $-(x - 3)$ decides the sign."
         },
         {
-         "w": "$x - 3 \\le 0$, so $x \\le 3$",
-         "r": "Multiply by $-1$ and reverse the inequality. This already includes $x = 2$.",
-         "m": "A1"
+         "w": "$-(x - 3) \\ge 0$, or $x = 2$",
+         "r": "Where the square is positive, the other factor must not be negative. At $x = 2$, $P$ is $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Repeated factor",
+           "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+           "no sign change at $2$"
+          ]
+         ],
+         "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+        },
+        {
+         "w": "$x \\le 3$",
+         "r": "Multiply $-(x - 3) \\ge 0$ by $-1$ and reverse the inequality. This includes $x = 2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "the sign turns round"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+        },
+        {
+         "k": "At $x = 0$ the value is $12$, and at $x = 5$ it is $-18$."
         }
        ],
        "ans": "$x \\le 3$"

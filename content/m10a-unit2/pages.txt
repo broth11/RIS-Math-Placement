@@ -1062,82 +1062,123 @@ Choose and combine the theorems to find every zero of a polynomial.
 @@mcq First step
 What is a good first step to solve $x^3 + 6x^2 + 3x - 10 = 0$ by hand?
 * Test the factors of $10$, starting with $x = 1$ :: $1 + 6 + 3 - 10 = 0$, so $x = 1$ works immediately.
-- Use the quadratic formula :: It works only for degree $2$.
-- Take the cube root of both sides :: The left side has several terms.
-- Factor by grouping :: $x^2(x + 6)$ and $3x - 10$ share no bracket.
->> $P(1) = 1 + 6 + 3 - 10 = 0$ || Test the factors of $10$, easiest first. So $x - 1$ is a factor.
+- Use the quadratic formula :: It works only for degree $2$. ::: Used a tool that only applies to quadratics.
+- Take the cube root of both sides :: The left side has several terms. ::: Treated the sum on the left as a single cube.
+- Factor by grouping :: $x^2(x + 6)$ and $3x - 10$ share no bracket. ::: Tried grouping without checking for a common bracket.
+~plan The constant $-10$ has few factors. Testing them is the fastest way in.
+>> $P(1) = 1 + 6 + 3 - 10 = 0$ || Let $P$ be the left side, written $P(x)$. Test the factors of $10$, easiest first. So $x - 1$ is a factor.
+~rule Factor theorem | $r = 1$
 >> $(x - 1)(x^2 + 7x + 10) = 0$ || Divide by $x - 1$.
+~rule Synthetic division | $r = 1$
 >> $(x - 1)(x + 2)(x + 5) = 0$ || Factor the quadratic. The solutions are $1$, $-2$ and $-5$.
+~rule Factoring a trinomial | $p = 2$, $q = 5$
+~check The solutions add to $-6$, the opposite of the coefficient of $x^2$.
 ?? expand((x-1)*(x**2+7*x+10))==x**3+6*x**2+3*x-10
 @@mcq Key idea
 You found one zero of a quartic and divided by its factor. What do you have left to solve?
 * A cubic equation :: Dividing by a linear factor lowers the degree by one.
-- A quadratic equation :: You need two linear factors, or one quadratic factor, for this.
-- The same quartic :: Use the quotient, which has a lower degree.
-- Nothing, because one zero is enough :: A quartic has four zeros, counting repeats.
->> $P(x) = (x - r)Q(x)$ || Write the quartic with the factor you found.
->> Degree of $Q$: $\; 4 - 1 = 3$ || The degrees of the factors add to $4$, so $Q(x) = 0$ is a cubic equation.
+- A quadratic equation :: You need two linear factors, or one quadratic factor, for this. ::: Lowered the degree by two after removing one linear factor.
+- The same quartic :: Use the quotient, which has a lower degree. ::: Forgot to move on to the quotient.
+- Nothing, because one zero is enough :: A quartic has four zeros, counting repeats. ::: Thought that finding one zero solves the whole equation.
+~plan Each linear factor you divide out lowers the degree by one.
+>> $P(x) = (x - r)Q(x)$ || Let $P$ be the quartic and let $Q$ be the quotient.
+~rule Factor theorem | $r$ is the zero you found
+>> Degree of $Q$: $\; 4 - 1 = 3$ || So $Q(x) = 0$ is a cubic equation.
+~rule Degree of a product | $1 + 3 = 4$
+~check Dividing $x^4 - 1$ by $x - 1$ leaves $x^3 + x^2 + x + 1$, a cubic.
 @@mcq Common mistake
 A student solves $x^3 = 4x$ and writes $x^2 = 4$, so $x = \pm2$. What is missing?
 * $x = 0$ :: Dividing by $x$ removed a solution.
-- $x = 4$ :: $64 \ne 16$.
-- Two imaginary solutions :: The three solutions of this cubic are all real.
-- Nothing :: A cubic has three zeros, and only two are given.
+- $x = 4$ :: $64 \ne 16$. ::: Took the $4$ in $4x$ to be a solution without testing it.
+- Two imaginary solutions :: The three solutions of this cubic are all real. ::: Thought that the missing solution had to be imaginary, without factoring.
+- Nothing :: A cubic has three zeros, and only two are given. ::: Accepted the two solutions left after dividing by the variable.
+~plan Dividing by $x$ is only safe when $x$ cannot be $0$. Move everything to one side.
 >> [[plot -4 4 -14 14 | fn x^3 | dash 4,0 | pt -2,-8 e | pt 0,0 se | pt 2,8 w]] || The graphs of y = x³ and y = 4x meet three times, including at x = 0.
 >> $x^3 - 4x = 0$ || Move every term to one side. Do not divide by $x$, because $x$ could be $0$.
->> $x(x^2 - 4) = x(x - 2)(x + 2) = 0$ || Take out $x$, then use the difference of squares.
+>> $x(x^2 - 4) = x(x - 2)(x + 2) = 0$ || Take out $x$, then split the bracket.
+~rule Difference of squares | $a = x$, $b = 2$
 >> $x = 0$, $x = 2$ or $x = -2$ || Set each factor equal to $0$.
+~rule Zero product property | three factors
+~check At $x = 0$ both sides are $0$, so it really is a solution.
 ?? set(solve(x**3-4*x,x))=={0,2,-2}
 @@mcq Conclusion
 $P(x) = (x - 2)(x^2 + 4x + 7)$. Which describes the zeros of $P$?
 * One real and two imaginary :: The discriminant of the quadratic is $16 - 28 = -12$.
-- Three real :: The quadratic factor has no real zeros.
-- One real and no others :: A cubic has three complex zeros.
-- Two real and one imaginary :: Imaginary zeros come in pairs for real coefficients.
+- Three real :: The quadratic factor has no real zeros. ::: Assumed that every factor gives real zeros.
+- One real and no others :: A cubic has three complex zeros. ::: Counted only the zero that can be seen on a graph.
+- Two real and one imaginary :: Imaginary zeros come in pairs for real coefficients. ::: Thought that an imaginary zero can come alone.
+~plan One factor is linear. Test the quadratic with its discriminant.
 >> [[plot -6 4 -30 20 | fn (x-2)(x^2+4x+7) | pt 2,0 nw 2]] || There is one real zero.
 >> $x - 2 = 0$ gives $x = 2$ || The first factor gives one real zero.
+~rule Zero product property | one factor must be $0$
 >> $\Delta = 4^2 - 4(1)(7) = -12$ || The discriminant of the quadratic is negative, so its zeros are imaginary.
->> $x = \dfrac{-4 \pm \sqrt{-12}}{2} = -2 \pm i\sqrt3$ || Use the quadratic formula, with $\sqrt{-12} = 2\sqrt3\,i$.
+~rule Discriminant test | $\Delta < 0$
+>> $x = \dfrac{-4 \pm \sqrt{-12}}{2} = -2 \pm i\sqrt3$ || Solve the quadratic, using $\sqrt{-12} = 2\sqrt3\,i$.
+~rule Quadratic formula | $a = 1$, $b = 4$, $c = 7$
+~check The quadratic is $(x + 2)^2 + 3$, which is positive for every real $x$.
 ?? same_set(solve(x**2+4*x+7,x),[-2+sqrt(3)*I,-2-sqrt(3)*I])
 @@frq Basic | A cubic with integer zeros
 () [4] Factor $x^3 - 3x^2 - 10x + 24$ completely, and state its zeros.
->> $P(2) = 8 - 12 - 20 + 24 = 0$, so $x - 2$ is a factor || Test the factors of $24$. ($P(1) = 12$, so $1$ is not a zero.) || M1
+~plan Find one zero among the factors of $24$, divide, then factor the quadratic.
+>> $P(2) = 8 - 12 - 20 + 24 = 0$, so $x - 2$ is a factor || Let $P$ be the cubic, written $P(x)$. Note that $P(1) = 12$, so $1$ is not a zero. || M1
+~rule Factor theorem | $r = 2$
 >> $\begin{array}{r|rrrr} 2 & 1 & -3 & -10 & 24 \\ & & 2 & -2 & -24 \\ \hline & 1 & -1 & -12 & 0 \end{array}$, so $(x - 2)(x^2 - x - 12)$ || Divide by $x - 2$. || A1
+~rule Synthetic division | $r = 2$
 >> $(x - 2)(x - 4)(x + 3)$ || Two numbers with product $-12$ and sum $-1$ are $-4$ and $3$. || A1
+~rule Factoring a trinomial | $p = -4$, $q = 3$
 >> $x = 2$, $x = 4$ and $x = -3$ || Set each factor equal to $0$. || A1
->> [[plot -5 6 -15 40 | fn x^3-3x^2-10x+24 | pt -3,0 nw −3 | pt 2,0 sw 2 | pt 4,0 se 4]]
+>> [[plot -5 6 -15 40 | fn x^3-3x^2-10x+24 | pt -3,0 nw −3 | pt 2,0 sw 2 | pt 4,0 se 4 | tag -4.6,32 e y = P(x)]]
+~check The zeros add to $3$, the opposite of the coefficient of $x^2$.
 = $(x - 2)(x - 4)(x + 3)$, with zeros $2$, $4$, $-3$
 ?? set(solve(x**3-3*x**2-10*x+24,x))=={2,4,-3}
 @@frq On-level | A quartic
 () [6] Find all zeros of $P(x) = x^4 - x^3 - 7x^2 + 13x - 6$.
+~plan Find zeros one at a time. A zero can work twice, so test it again.
 >> $P(1) = 1 - 1 - 7 + 13 - 6 = 0$, so $x - 1$ is a factor || Test the factors of $6$. || M1
+~rule Factor theorem | $r = 1$
 >> $\begin{array}{r|rrrrr} 1 & 1 & -1 & -7 & 13 & -6 \\ & & 1 & 0 & -7 & 6 \\ \hline & 1 & 0 & -7 & 6 & 0 \end{array}$, so $(x - 1)(x^3 - 7x + 6)$ || Divide by $x - 1$. || A1
+~rule Synthetic division | $r = 1$
 >> $1 - 7 + 6 = 0$, so $x - 1$ is a factor of the cubic too || Test $x = 1$ again in $x^3 - 7x + 6$. || M1
 >> $\begin{array}{r|rrrr} 1 & 1 & 0 & -7 & 6 \\ & & 1 & 1 & -6 \\ \hline & 1 & 1 & -6 & 0 \end{array}$, so $(x - 1)^2(x^2 + x - 6)$ || Divide again. Keep a $0$ for the missing $x^2$ term. || A1
 >> $(x - 1)^2(x - 2)(x + 3)$ || Two numbers with product $-6$ and sum $1$ are $3$ and $-2$. || A1
->> $x = 1$ (twice), $x = 2$ and $x = -3$ || Set each factor equal to $0$. There are four zeros, counting the repeat. || A1
+~rule Factoring a trinomial | $p = -2$, $q = 3$
+>> $x = 1$ (twice), $x = 2$ and $x = -3$ || There are four zeros, counting the repeat. || A1
+~rule Fundamental theorem of algebra | degree $4$, four zeros
 >> [[plot -4 3 -40 12 | fn x^4-x^3-7x^2+13x-6 | pt -3,0 ne −3 | pt 1,0 n 1 | pt 2,0 se 2]] || The graph touches the axis at 1, the repeated zero.
+~check The four zeros $1$, $1$, $2$, $-3$ multiply to $-6$, the constant term.
 = $1$ (twice), $2$, $-3$
 ?? expand((x-1)**2*(x-2)*(x+3))==x**4-x**3-7*x**2+13*x-6
 @@frq Advanced | Real and imaginary zeros
 Let $P(x) = 2x^4 - 5x^3 + 5x^2 - 20x - 12$.
 (a) [2] Show that $x - 3$ is a factor.
->> $P(3) = 2(81) - 5(27) + 5(9) - 20(3) - 12 = 162 - 135 + 45 - 60 - 12$ || Substitute $x = 3$. || M1
->> $P(3) = 0$ || Add the terms. || A1
->> $x - 3$ is a factor || This follows from the factor theorem. || AG
+~plan A factor gives a zero, so evaluate at $3$.
+>> $P(3) = 2(81) - 5(27) + 5(9) - 20(3) - 12$ || Substitute $x = 3$. || M1
+>> $P(3) = 162 - 135 + 45 - 60 - 12 = 0$ || Add the terms. || A1
+>> $x - 3$ is a factor || A zero of $P$ gives a factor. || AG
+~rule Factor theorem | $r = 3$
+~check Dividing the constant $-12$ by $-3$ gives the whole number $4$, as a factor would.
 = $P(3) = 0$, as required
 ?? (2*x**4-5*x**3+5*x**2-20*x-12).subs(x,3)==0
 (b) [4] Find all zeros of $P$.
+~plan Divide out $x - 3$. The cubic left over can be grouped.
 >> $\begin{array}{r|rrrrr} 3 & 2 & -5 & 5 & -20 & -12 \\ & & 6 & 3 & 24 & 12 \\ \hline & 2 & 1 & 8 & 4 & 0 \end{array}$, so $P(x) = (x - 3)(2x^3 + x^2 + 8x + 4)$ || Divide by $x - 3$. || M1
+~rule Synthetic division | $r = 3$
 >> $2x^3 + x^2 + 8x + 4 = x^2(2x + 1) + 4(2x + 1)$ || Group the cubic in pairs. || M1
->> $P(x) = (x - 3)(2x + 1)(x^2 + 4)$ || Take out the common bracket $2x + 1$. || A1
+~rule Factoring by grouping | the common bracket is $2x + 1$
+>> $P(x) = (x - 3)(2x + 1)(x^2 + 4)$ || Take out the common bracket. || A1
 >> $x = 3$, $x = -\tfrac12$ and $x = \pm 2i$ || Set each factor equal to $0$. From $x^2 = -4$, $x = \pm 2i$. || A1
+~rule Roots of a negative number | $k = 4$
+~check The imaginary zeros form a conjugate pair, as real coefficients require.
 = $3$, $-\tfrac12$, $2i$, $-2i$
 ?? expand((x-3)*(2*x+1)*(x**2+4))==2*x**4-5*x**3+5*x**2-20*x-12
 (c) [2] Solve $P(x) < 0$ for real $x$.
->> $x^2 + 4 > 0$ for all real $x$, so $(x - 3)(2x + 1) < 0$ || The factor $x^2 + 4$ never changes the sign of $P(x)$. || M1
->> $-\tfrac12 < x < 3$ || $(x - 3)(2x + 1)$ is a parabola that opens upward, so it is negative between its zeros. || A1
+~plan One factor is always positive, so it cannot change the sign.
+>> $x^2 + 4 > 0$ for all real $x$, so $(x - 3)(2x + 1) < 0$ || Divide both sides by the positive factor. || M1
+~rule A square is never negative | $x^2 + 4$ is at least $4$
+>> $-\tfrac12 < x < 3$ || The parabola $(x - 3)(2x + 1)$ opens upward, so it is negative between its zeros. || A1
+~rule Sign of a quadratic | zeros $-\tfrac12$ and $3$
 >> [[plot -2 4 -50 30 | fn 2x^4-5x^3+5x^2-20x-12 | under 2x^4-5x^3+5x^2-20x-12 ; -0.5 3 | pt -0.5,0 sw −½ | pt 3,0 nw 3]]
+~check At $x = 0$ the value of $P$ is $-12$, and at $x = 4$ it is $180$.
 = $-\tfrac12 < x < 3$
 ?? solveset((x-3)*(2*x+1)<0,x,S.Reals)==Interval.open(-R(1,2),3)
 
@@ -1146,13 +1187,17 @@ Connect factors with the shape of a graph, and write a polynomial from its graph
 @@mcq Key idea
 The graph of a polynomial **touches** the $x$-axis at $x = 2$ and turns back. Which factor could the polynomial have?
 * $(x - 2)^2$ :: An even power does not change sign, so the graph stays on one side.
-- $(x - 2)$ :: A single factor makes the graph cross the axis.
-- $(x + 2)^2$ :: This is $0$ at $x = -2$.
-- $(x - 2)^3$ :: An odd power changes sign, so the graph crosses.
+- $(x - 2)$ :: A single factor makes the graph cross the axis. ::: Chose a factor that changes sign.
+- $(x + 2)^2$ :: This is $0$ at $x = -2$. ::: Got the sign inside the factor wrong.
+- $(x - 2)^3$ :: An odd power changes sign, so the graph crosses. ::: Took a higher power to behave like a square.
+~plan Touching means that the sign stays the same on both sides. Which powers do that?
 >> [[plot -1 5 -2 8 | fn (x-2)^2 | pt 2,0 s 2]] || The simplest example, y = (x − 2)².
 >> $(x - 2)^2 \ge 0$ on both sides of $2$ || A square is never negative, so this factor does not change sign.
+~rule A square is never negative | the square of $x - 2$
 >> The graph stays on one side of the axis || It touches at $x = 2$ and turns back. The zero has multiplicity $2$.
+~rule Repeated factor | the power is even
 >> $(x - 2)^1$ changes sign at $2$ || A single factor would make the graph cross.
+~check Just left and right of $2$, such as $1.9$ and $2.1$, the square is $0.01$ both times.
 @@mcq First step
 The graph shows a cubic polynomial.
 
@@ -1160,50 +1205,73 @@ The graph shows a cubic polynomial.
 
 Which form should you start with to find its equation?
 * $y = a(x + 2)(x + 1)(x - 2)$ :: Each $x$-intercept $r$ gives a factor $x - r$. The point $(0, -4)$ then gives $a$.
-- $y = a(x - 2)(x - 1)(x + 2)$ :: The intercept $-1$ gives the factor $x + 1$.
-- $y = (x + 2)(x + 1)(x - 2) - 4$ :: Subtracting $4$ would move the intercepts.
-- $y = a(x + 2)(x - 2)$ :: This leaves out the intercept $-1$.
+- $y = a(x - 2)(x - 1)(x + 2)$ :: The intercept $-1$ gives the factor $x + 1$. ::: Took an intercept's sign straight into the factor.
+- $y = (x + 2)(x + 1)(x - 2) - 4$ :: Subtracting $4$ would move the intercepts. ::: Subtracted the $y$-intercept instead of scaling.
+- $y = a(x + 2)(x - 2)$ :: This leaves out the intercept $-1$. ::: Skipped one of the three crossings.
+~plan Each crossing gives a factor. A constant in front is fixed by one more point.
 >> $x$-intercepts $-2$, $-1$ and $2$ || Read them from the graph. Each intercept $r$ gives a factor $x - r$.
->> $y = a(x + 2)(x + 1)(x - 2)$ || Include $a$, because many cubics have these intercepts.
+~rule Factor theorem | $r = -2$, $-1$, $2$
+>> $y = a(x + 2)(x + 1)(x - 2)$ || Call the constant in front $a$, because many cubics have these intercepts.
 >> $a(2)(1)(-2) = -4$, so $a = 1$ || Substitute the point $(0, -4)$.
+~rule Point on a line | the point is on the curve
+~check With $a = 1$, the value at $x = 1$ is $-6$, which agrees with a point below the axis there.
 ?? expand((x+2)*(x+1)*(x-2))==x**3+x**2-4*x-4
 @@mcq Common mistake
 $f(x) = (x + 1)^2(x - 3)$. For which values of $x$ is $f(x) > 0$?
 * $x > 3$ :: $(x + 1)^2$ is never negative, so the sign depends on $x - 3$.
-- $x < -1$ or $x > 3$ :: The graph does not change sign at $x = -1$. For $x < -1$ it is negative.
-- $-1 < x < 3$ :: Test $x = 0$: $f(0) = -3$.
-- $x > -1$ :: Test $x = 0$: $f(0) = -3$.
+- $x < -1$ or $x > 3$ :: The graph does not change sign at $x = -1$. For $x < -1$ it is negative. ::: Let the graph change sign at the double zero.
+- $-1 < x < 3$ :: Test $x = 0$: $f(0) = -3$. ::: Chose the interval between the zeros, where the graph is below.
+- $x > -1$ :: Test $x = 0$: $f(0) = -3$. ::: Looked only at the first factor.
+~plan Find which factor can change sign. The squared one cannot.
 >> [[plot -3 5 -12 10 | fn (x+1)^2(x-3) | under (x+1)^2(x-3) ; 3 5 | pt -1,0 n −1 | pt 3,0 nw 3]]
 >> $(x + 1)^2 \ge 0$ for every $x$ || A square is never negative, so it does not decide the sign.
+~rule A square is never negative | the square of $x + 1$
 >> $f(x) > 0$ when $x - 3 > 0$ || The sign of $f$ is the sign of $x - 3$.
+~rule Repeated factor | no sign change at $-1$
 >> $f(-2) = -5$, $\;f(0) = -3$, $\;f(4) = 25$ || Check one value in each interval.
+~check Only the value taken to the right of $3$ came out positive.
 ?? [((x+1)**2*(x-3)).subs(x,i) for i in (-2,0,4)]==[-5,-3,25]
 @@mcq Conclusion
 A graph crosses the $x$-axis at $x = -3$ and $x = 1$, touches it at $x = 4$, and has no other $x$-intercepts. What is the least possible degree?
 * $4$ :: Two single factors and one squared factor give $1 + 1 + 2$.
-- $3$ :: The point where it touches counts at least twice.
-- $5$ :: Degree $5$ is not possible here without another factor. The least is $4$.
-- $2$ :: There are three different zeros.
+- $3$ :: The point where it touches counts at least twice. ::: Counted the touching point once.
+- $5$ :: Degree $5$ is not possible here without another factor. The least is $4$. ::: Added a factor that nothing in the description calls for.
+- $2$ :: There are three different zeros. ::: Counted the three intercepts as two.
+~plan Each intercept uses up at least one degree. Touching uses at least two.
 >> [[plot -5 6 -40 60 | fn (x+3)(x-1)(x-4)^2/3 | pt -3,0 sw −3 | pt 1,0 se 1 | pt 4,0 s 4]] || An example of degree 4: (x + 3)(x − 1)(x − 4)², multiplied by a constant.
 >> Crosses at $-3$ and at $1$: $\;(x + 3)(x - 1)$ || Crossing needs an odd multiplicity, which is at least $1$.
+~rule Repeated factor | odd powers cross, even powers touch
 >> Touches at $4$: $\;(x - 4)^2$ || Touching needs an even multiplicity, which is at least $2$.
 >> $1 + 1 + 2 = 4$ || Add the multiplicities to get the degree.
+~rule Degree of a product | degrees add
+~check Degree $3$ would leave only one for the point where the graph touches.
 @@frq Basic | Read a factored form
 Let $f(x) = 3(x + 2)(x - 1)^2$.
 (a) [2] State the $x$-intercepts, and say whether the graph crosses or touches the axis at each one.
->> $x + 2 = 0$ gives $x = -2$, a single factor, so the graph crosses || An odd multiplicity means that the sign changes. || A1
->> $(x - 1)^2 = 0$ gives $x = 1$, a squared factor, so the graph touches || An even multiplicity means that the sign does not change. || A1
+~plan Each factor gives an intercept, and its exponent tells you what happens there.
+>> $x = -2$ from a single factor, so the graph crosses || Set $x + 2 = 0$. An odd multiplicity means that the sign changes. || A1
+~rule Repeated factor | the power is $1$
+>> $x = 1$ from a squared factor, so the graph touches || Set $(x - 1)^2 = 0$. An even multiplicity means that the sign does not change. || A1
+~rule Zeros of a function | $f(x) = 0$ at $-2$ and $1$
+~check Values are $-48$ at $-3$, $6$ at $0$ and $12$ at $2$: one sign change.
 = Crosses at $-2$, touches at $1$
 ?? True
 (b) [2] State the $y$-intercept and the degree.
->> $f(0) = 3(0 + 2)(0 - 1)^2 = 3(2)(1) = 6$ || The $y$-intercept is where $x = 0$. || A1
+~plan Put $x = 0$ for the intercept, and add the exponents for the degree.
+>> $f(0) = 3(2)(1) = 6$ || Substitute $x = 0$. || A1
+~rule Intercepts | the $y$-intercept is $f(0)$
 >> $1 + 2 = 3$, so the degree is $3$ || Add the multiplicities of the factors. || A1
+~rule Degree of a product | $x^1 \cdot x^2 = x^3$
+~check The leading term is $3x \cdot x^2 = 3x^3$.
 = $y$-intercept $6$, degree $3$
 ?? (3*(x+2)*(x-1)**2).subs(x,0)==6
 (c) [2] For which $x$ is $f(x) > 0$?
->> $3(x - 1)^2 \ge 0$, so $f(x) > 0$ needs $x + 2 > 0$ || Only the factor $x + 2$ changes sign. || M1
->> $x > -2$, $x \ne 1$ || Leave out $x = 1$, because $f(1) = 0$, which is not greater than $0$. || A1
+~plan Only the factor with an odd power can change the sign. Watch the point where $f$ is zero.
+>> $3(x - 1)^2 \ge 0$, so $f(x) > 0$ needs $x + 2 > 0$ || The other factor never turns negative. || M1
+~rule A square is never negative | the square of $x - 1$
+>> $x > -2$, $x \ne 1$ || Leave out $x = 1$, because $f(1) = 0$ is not greater than $0$. || A1
 >> [[plot -4 4 -14 24 | fn 3(x+2)(x-1)^2 | under 3(x+2)(x-1)^2 ; -2 4 | pt -2,0 nw −2 | pt 1,0 s 1 | pt 0,6 w (0, 6)]]
+~check At $x = -3$ the value is negative, and at $x = 0$ and $x = 2$ it is positive.
 = $x > -2$, $x \ne 1$
 ?? (3*(x+2)*(x-1)**2).subs(x,1)==0
 @@frq On-level | Write the equation
@@ -1213,35 +1281,54 @@ The graph shows a quartic polynomial. It touches the $x$-axis at $x = -1$.
 
 It crosses the $x$-axis at $x = 3$ and at one other point.
 (a) [2] The quartic has the factor $x + 2$. Write its equation with an unknown constant $a$.
+~plan Build one factor for each intercept, squared where the graph touches.
 >> $(x + 1)^2$, $\;(x - 3)$ and $(x + 2)$ || The graph touches at $-1$, so that factor is squared. It crosses at $3$ and at $-2$. || M1
->> $y = a(x + 1)^2(x - 3)(x + 2)$ || Multiply by an unknown constant. The degree is $2 + 1 + 1 = 4$. || A1
+~rule Repeated factor | touching needs an even power
+>> $y = a(x + 1)^2(x - 3)(x + 2)$ || Multiply by the unknown constant. || A1
+~rule Factor theorem | each zero gives a factor
+~check The degree is $2 + 1 + 1$, which is $4$, a quartic.
 = $y = a(x + 1)^2(x - 3)(x + 2)$
 ?? True
 (b) [3] Find $a$ and write the $y$-value when $x = 1$.
->> $-3 = a(0 + 1)^2(0 - 3)(0 + 2) = -6a$ || Substitute the point $(0, -3)$ from the graph. || M1
+~plan Use the $y$-intercept to find $a$, then substitute $x = 1$.
+>> $-3 = a(1)^2(-3)(2) = -6a$ || Substitute the point $(0, -3)$ from the graph. || M1
+~rule Point on a line | the point is on the curve
 >> $a = \tfrac12$ || Divide both sides by $-6$. || A1
->> $y = \tfrac12(1 + 1)^2(1 - 3)(1 + 2) = \tfrac12(4)(-2)(3) = -12$ || Substitute $x = 1$. || A1
+>> $y = \tfrac12(2)^2(-2)(3) = -12$ || Substitute $x = 1$. || A1
 >> [[plot -4 4 -20 8 | 0.5,0.5,-3.5,-6.5,-3 | pt -2,0 sw −2 | pt -1,0 n −1 | pt 3,0 nw 3 | pt 1,-12 w (1, −12)]]
+~check The leading term $\tfrac12 x^4$ rises at both ends, as the graph shows.
 = $a = \tfrac12$, and $y = -12$
 ?? (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,0)==-3 and (R(1,2)*(x+1)**2*(x-3)*(x+2)).subs(x,1)==-12
 @@frq Advanced | Work with an unknown intercept
 A cubic $P(x) = a(x - 2)^2(x - k)$ passes through $(0, 12)$ and $(1, 2)$.
 (a) [4] Find $a$ and $k$.
->> $a(0 - 2)^2(0 - k) = 12$, so $-4ak = 12$ and $ak = -3$ || Substitute the point $(0, 12)$. || M1
->> $a(1 - 2)^2(1 - k) = 2$, so $a - ak = 2$ || Substitute the point $(1, 2)$ and expand. || A1
->> $a - (-3) = 2$, so $a = -1$ || Replace $ak$ with $-3$. || M1
->> $-k = -3$, so $k = 3$ || Substitute $a = -1$ into $ak = -3$. || A1
+~plan Two points give two equations. Look for the product $ak$ in both.
+>> $a(-2)^2(0 - k) = 12$, so $ak = -3$ || Substitute the point $(0, 12)$. || M1
+~rule Point on a line | both points are on the curve
+>> $a(-1)^2(1 - k) = 2$, so $a - ak = 2$ || Substitute the point $(1, 2)$ and expand. || A1
+>> $a + 3 = 2$, so $a = -1$ || Replace $ak$ with $-3$. || M1
+~rule Substitution | the value of $ak$ goes into the second equation
+>> $k = 3$ || Substitute $a = -1$ into $ak = -3$. || A1
+~check With these values $P(x) = -(x - 2)^2(x - 3)$ gives $12$ at $0$ and $2$ at $1$.
 = $a = -1$, $k = 3$
 ?? (-(x-2)**2*(x-3)).subs(x,0)==12 and (-(x-2)**2*(x-3)).subs(x,1)==2
 (b) [2] Describe the graph at each $x$-intercept and at its ends.
+~plan Read the multiplicities for the intercepts and the leading term for the ends.
 >> $P(x) = -(x - 2)^2(x - 3)$, so it touches at $x = 2$ and crosses at $x = 3$ || The multiplicities are $2$ (even) and $1$ (odd). || A1
+~rule Repeated factor | $(x - 2)^2$ is an even power
 >> Leading term $-x^3$, so up on the left and down on the right || The degree is odd and the leading coefficient is negative. || A1
+~rule End behavior | odd degree
 >> [[plot -1 5 -6 14 | fn -(x-2)^2(x-3) | grid | pt 0,12 e (0, 12) | pt 1,2 w (1, 2) | pt 2,0 s 2 | pt 3,0 ne 3]]
+~check The values at $-1$ and at $4$ are $36$ and $-4$, matching the two ends.
 = Touches at $2$, crosses at $3$, falls from left to right at the ends
 ?? True
 (c) [2] Solve $P(x) \ge 0$.
->> $(x - 2)^2 \ge 0$, so $P(x) \ge 0$ needs $-(x - 3) \ge 0$, or $x = 2$ || Only the factor $-(x - 3)$ changes sign. At $x = 2$, $P$ is $0$. || M1
->> $x - 3 \le 0$, so $x \le 3$ || Multiply by $-1$ and reverse the inequality. This already includes $x = 2$. || A1
+~plan The squared factor is never negative, so only $-(x - 3)$ decides the sign.
+>> $-(x - 3) \ge 0$, or $x = 2$ || Where the square is positive, the other factor must not be negative. At $x = 2$, $P$ is $0$. || M1
+~rule Repeated factor | no sign change at $2$
+>> $x \le 3$ || Multiply $-(x - 3) \ge 0$ by $-1$ and reverse the inequality. This includes $x = 2$. || A1
+~rule Multiplying by a negative number | the sign turns round
+~check At $x = 0$ the value is $12$, and at $x = 5$ it is $-18$.
 = $x \le 3$
 ?? solveset(-(x-2)**2*(x-3)>=0,x,S.Reals)==Interval(-oo,3)
 
