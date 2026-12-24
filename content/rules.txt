@@ -135,9 +135,29 @@ Multiplication principle | $a$ ways, then $b$ ways, gives $a \times b$ ways | Ea
 
 # Probability
 Probability | $P(A) = \dfrac{n(A)}{n(\text{total})}$ | When all outcomes are equally likely, the chance is the share of outcomes that count.
-Conditional probability | $P(A \mid B) = \dfrac{n(A \cap B)}{n(B)}$ | Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$.
+Conditional probability | $P(A \mid B) = \dfrac{P(A \cap B)}{P(B)} = \dfrac{n(A \cap B)}{n(B)}$ | Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$.
 Test for independence | $P(A \mid B) = P(A)$ | Independent means that knowing $B$ happened does not change the chance of $A$.
 Expected number | $n \times P(A)$ | In the long run, $A$ happens in the fraction $P(A)$ of all trials.
+Permutations | ${}^{n}P_{r} = \dfrac{n!}{(n - r)!}$ | There are $n$ choices for the first place, one fewer for each next place, and the division cuts the product off after $r$ places.
+Choosing what to leave | $\dbinom{n}{r} = \dbinom{n}{n - r}$ | Each choice of objects to take settles which objects stay behind, so the two counts match.
+Addition principle | $a$ ways or $b$ ways, with no overlap, give $a + b$ ways | Separate cases share nothing, so no result is counted twice.
+Counting the opposite | wanted $=$ all $-$ unwanted | Every result is either wanted or not wanted, never both.
+Complement rule | $P(\text{not } A) = 1 - P(A)$ | $A$ either happens or it does not, so the two chances add to $1$.
+Addition rule | $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ | Adding $P(A)$ and $P(B)$ counts the overlap twice, so take it away once.
+Independent events | $P(A \cap B) = P(A) \times P(B)$ | When $A$ has no effect on $B$, the same share of the cases with $A$ also have $B$.
+Mutually exclusive events | $P(A \cap B) = 0$ | The two events cannot happen in the same trial, so there is nothing in the overlap.
+Tree diagram paths | multiply along a path, then add the paths that count | Along one path every step happens. Two different paths can never happen together.
+Bayes' formula | $P(C \mid R) = \dfrac{P(C)\,P(R \mid C)}{P(R)}$ | $P(C \cap R)$ can be built from either end, so divide by the chance of what you already know.
+Probabilities add to one | $\sum P(X = x) = 1$ | Exactly one of the listed values happens every time.
+Expected value | $E(X) = \sum x\,P(X = x)$ | Each value is weighted by the share of the time it happens in the long run.
+Binomial probability | $P(X = r) = \dbinom{n}{r}p^r(1 - p)^{n - r}$ | $p^r(1 - p)^{n - r}$ is the chance of one order, and $\dbinom{n}{r}$ counts the orders.
+Area under a density curve | $P(a < X < b)$ is the area between $a$ and $b$ | The whole area is $1$, so each slice of area is a share of all the results.
+Normal curve symmetry | $P(X < \mu - d) = P(X > \mu + d)$ | The curve is a mirror image on the two sides of the mean $\mu$.
+One standard deviation | about $68\%$ of normal values lie within $\sigma$ of $\mu$ | Every normal curve is a stretched and shifted copy of the same shape, so the share is always the same.
+Standard score | $z = \dfrac{x - \mu}{\sigma}$ | It counts how many standard deviations $x$ lies from the mean.
+Variance | $\sigma^2$ is the variance and $\sigma = \sqrt{\sigma^2}$ | The variance averages squared distances, so its root brings back the original units.
+Interquartile range | $\text{IQR} = Q_3 - Q_1$ | The quartiles cut off the lowest and highest quarters, leaving the middle half.
+Power law of logarithms | $\log a^n = n \log a$ | A logarithm counts factors, and $n$ copies of $a$ carry $n$ times as many.
 
 # Quadratics
 Focus of a parabola | $y = \dfrac{1}{4p}x^2$ has its focus at $(0, p)$ | Each point of the curve is as far from the focus as from the line $y = -p$, and squaring that condition gives this equation.

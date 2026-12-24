@@ -1,371 +1,549 @@
 @@mcq 4 | Common mistake
 A spinner lands on red with probability $0.4$. It is spun twice. What is the probability of **exactly one** red?
 * $0.48$ :: There are two paths, red then not red, and not red then red: $2(0.4)(0.6)$.
-- $0.24$ :: This is only one of the two orders.
-- $0.16$ :: This is two reds.
-- $0.8$ :: Multiply along a path instead of adding $0.4 + 0.4$.
+- $0.24$ :: This is only one of the two orders. ::: Stopped after one order, although the red can come on either spin.
+- $0.16$ :: This is two reds. ::: Found the chance that both spins land on red.
+- $0.8$ :: Multiply along a path instead of adding $0.4 + 0.4$. ::: Added the chance of red for the two spins.
+~plan One red can arrive on the first spin or on the second, so count both orders.
 >> [[tree R 0.4 > R 0.4, R' 0.6 | R' 0.6 > R 0.4, R' 0.6]] || Two paths give exactly one red.
->> $P(R \cap R') = 0.4 \times 0.6 = 0.24$ || Find the path "red, then not red".
->> $P(R' \cap R) = 0.6 \times 0.4 = 0.24$ || Find the path "not red, then red".
->> $0.24 + 0.24 = 0.48$ || Add the two paths.
+>> $0.4 \times 0.6 = 0.24$ || Follow "red, then not red".
+~rule Independent events | the spins do not affect each other
+>> $0.6 \times 0.4 = 0.24$ || Follow "not red, then red".
+>> $0.24 + 0.24 = 0.48$ || Add the two orders.
+~rule Tree diagram paths
+~check With no red at $0.36$ and two reds at $0.16$, what remains is $0.48$.
 ?? near(2*0.4*0.6,0.48)
 @@mcq 5 | Key idea
 In a class, every student who studies French also studies history. What is $P(\text{history} \mid \text{French})$?
 * $1$ :: Everyone in the French group studies history.
-- $0$ :: This would mean that nobody studies both.
-- $P(\text{history})$ :: This would mean that the events are independent.
-- It cannot be found without numbers :: The statement gives it directly.
->> $P(H \mid F) = \dfrac{P(H \cap F)}{P(F)}$ || Write the formula.
->> $P(H \cap F) = P(F)$ || Every French student is in the history circle, so the overlap is all of French.
->> $P(H \mid F) = \dfrac{P(F)}{P(F)} = 1$ || Substitute and cancel.
+- $0$ :: This would mean that nobody studies both. ::: That describes two subjects that never share a student.
+- $P(\text{history})$ :: This would mean that the events are independent. ::: Ignored that knowing about French settles the history question.
+- It cannot be found without numbers :: The statement gives it directly. ::: Missed that the sentence itself fixes the overlap.
+~plan Restrict attention to the French students and ask how many of them study history.
+>> $P(H \mid F) = \dfrac{P(H \cap F)}{P(F)}$ || Let $F$ be French and $H$ be history.
+~rule Conditional probability
+>> $P(H \cap F) = P(F)$ || Every French student is also in the history group.
+>> $P(H \mid F) = \dfrac{P(F)}{P(F)} = 1$ || Cancel the matching parts.
+~rule Cancelling a common factor | the factor is $P(F)$
+~check Picture $10$ French students: all $10$ take history, so the share is $10$ out of $10$.
 @@mcq 6 | Conclusion
 $P(A) = 0.5$, $P(B) = 0.6$ and $P(A \cup B) = 0.8$. Which is true?
 * $A$ and $B$ are independent :: $P(A \cap B) = 0.3 = 0.5 \times 0.6$.
-- $A$ and $B$ are mutually exclusive :: The overlap is $0.3$, not $0$.
-- $A$ and $B$ are dependent :: The product rule holds.
-- $P(A \mid B) = 0.6$ :: $P(A \mid B) = \tfrac{0.3}{0.6} = 0.5$.
+- $A$ and $B$ are mutually exclusive :: The overlap is $0.3$, not $0$. ::: The overlap is not empty, so both events can happen together.
+- $A$ and $B$ are dependent :: The product rule holds. ::: The product test comes out equal, which rules out dependence.
+- $P(A \mid B) = 0.6$ :: $P(A \mid B) = \tfrac{0.3}{0.6} = 0.5$. ::: Divided by the wrong event when testing the condition.
+~plan Find the overlap first, then compare it with the product.
 >> [[venn A B | 0.2 | 0.3 | 0.3 | 0.2]] || The overlap is 0.3, and 0.5 × 0.6 = 0.3.
->> $P(A \cap B) = P(A) + P(B) - P(A \cup B) = 0.5 + 0.6 - 0.8 = 0.3$ || Rearrange the addition rule to find the overlap.
->> $P(A) \cdot P(B) = 0.5 \times 0.6 = 0.3$ || Find the product.
->> $P(A \cap B) = P(A) \cdot P(B)$ || They are equal, so the events are independent.
+>> $0.5 + 0.6 - 0.8 = 0.3$ || Rearrange the rule to get the overlap.
+~rule Addition rule
+>> $0.5 \times 0.6 = 0.3$ || Multiply the two chances.
+>> The two values match, so $A$ and $B$ are independent || Apply the test.
+~rule Independent events
+~check The four regions, $0.2$, $0.3$, $0.3$ and $0.2$, total $1$.
 ?? near(0.5+0.6-0.8,0.3)
 @@mcq 1,2 | First step
 Eight people sit in a row of $8$ chairs. Two of them, Mia and Leo, must sit at the two ends. How do you count the arrangements?
 * $2! \times 6!$ :: Two orders for the ends, then the other six people in the middle.
-- $8! - 2!$ :: The condition is not a small number of cases to subtract.
-- $7! \times 2!$ :: This is for sitting next to each other.
-- $6!$ :: Mia and Leo can swap ends.
+- $8! - 2!$ :: The condition is not a small number of cases to subtract. ::: Removed a tiny number that counts nothing in the row.
+- $7! \times 2!$ :: This is for sitting next to each other. ::: Treated the two as neighbors, which is a different condition.
+- $6!$ :: Mia and Leo can swap ends. ::: Seated the other six but forgot that the two ends can be swapped.
+~plan Seat the two restricted people first, since they have the fewest choices.
 >> [[geo auto 330 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 2 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 6 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 5 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 4 | poly 5,0 6,0 6,1 5,1 | name 5.5,0.5 3 | poly 6.25,0 7.25,0 7.25,1 6.25,1 | name 6.75,0.5 2 | poly 7.5,0 8.5,0 8.5,1 7.5,1 | name 8,0.5 1 | poly 8.75,0 9.75,0 9.75,1 8.75,1 | name 9.25,0.5 1 | tag 0.5,0 s end | tag 9.25,0 s end]] || The number of choices for each chair.
->> $2! = 2$ || Fill the restricted places first. Mia and Leo can sit at the ends in $2$ orders.
->> $6! = 720$ || Arrange the other six people in the middle.
->> $2 \times 720 = 1440$ || Multiply the two results.
+>> $2! = 2$ || Put Mia and Leo on the two ends.
+~rule Factorial
+>> $6! = 720$ || Fill the middle with the other six.
+~rule Factorial
+>> $2 \times 720 = 1440$ || Join the two stages.
+~rule Multiplication principle | ends first, then the middle
+~check Of all $28$ pairs of chairs, only one pair is the two ends, and $40\,320 \div 28 = 1440$.
 ?? 2*factorial(6)==1440
 @@mcq 3 | Key idea
 A pizza shop has $9$ toppings. How many different pizzas have exactly $3$ different toppings?
 * $\dbinom93 = 84$ :: The order of the toppings does not matter.
-- ${}^9P_3 = 504$ :: This counts each pizza $6$ times.
-- $9^3 = 729$ :: This allows repeats and counts different orders.
-- $27$ :: This is $9 \times 3$. The number of choices goes down each time.
->> $\dbinom93 = \dfrac{9!}{3!\,6!}$ || The order of the toppings does not matter, so use a combination.
->> $= \dfrac{9 \times 8 \times 7}{3 \times 2 \times 1} = 84$ || Cancel $6!$, then divide.
+- ${}^9P_3 = 504$ :: This counts each pizza $6$ times. ::: Counted a different order of the same toppings as a new pizza.
+- $9^3 = 729$ :: This allows repeats and counts different orders. ::: Let one topping be picked more than once.
+- $27$ :: This is $9 \times 3$. The number of choices goes down each time. ::: Multiplied the number of toppings by the number chosen.
+~plan Toppings on a pizza have no order.
+>> $\dbinom93 = \dfrac{9!}{3!\,6!}$ || Choose $3$ toppings from $9$.
+~rule Combinations | $n = 9$, $r = 3$
+>> $= \dfrac{9 \times 8 \times 7}{3 \times 2 \times 1} = 84$ || Cancel $6!$ and divide.
+~rule Cancelling a common factor | the factor is $6!$
+~check Ordered picks number $504$, and each set of three appears $6$ times.
 ?? binomial(9,3)==84
 @@mcq 7 | First step
 A tree diagram shows the causes $A$, $B$ and $C$, then the result $R$. How do you find $P(B \mid R)$?
 * Divide the $B$-then-$R$ path by the sum of all paths that end in $R$ :: This is Bayes' formula.
-- Read it from the branch from $B$ to $R$ :: That branch is $P(R \mid B)$.
-- Multiply all the branches that end in $R$ :: Paths to the same result are added.
-- Divide $P(B)$ by $P(R)$ :: The numerator must be $P(B \cap R)$.
+- Read it from the branch from $B$ to $R$ :: That branch is $P(R \mid B)$. ::: Read the arrow forwards, from the cause to the result.
+- Multiply all the branches that end in $R$ :: Paths to the same result are added. ::: Combined separate routes as if they all happened together.
+- Divide $P(B)$ by $P(R)$ :: The numerator must be $P(B \cap R)$. ::: Put the whole cause on top, including cases without the result.
+~plan The result is known, so compare the route through $B$ with every route to $R$.
 >> [[tree A p > R a, R' 1−a | B q > R b, R' 1−b | C r > R c, R' 1−c]] || Three paths end in R. The path you want goes through B.
->> $P(R) = P(A)P(R \mid A) + P(B)P(R \mid B) + P(C)P(R \mid C)$ || Add all paths that end in $R$. This is the denominator.
->> $P(B \mid R) = \dfrac{P(B)P(R \mid B)}{P(R)}$ || Divide the path through $B$ by this total.
+>> $P(A)P(R \mid A) + P(B)P(R \mid B) + P(C)P(R \mid C)$ || Add every path that ends in $R$. The sum is $P(R)$.
+~rule Tree diagram paths
+>> $P(B \mid R) = \dfrac{P(B)\,P(R \mid B)}{P(R)}$ || Put the path through $B$ over that total.
+~rule Bayes' formula
+~check Doing the same for $A$ and $C$ gives three shares that add to $1$.
 @@mcq 8 | Definition
 Which statement about a discrete probability distribution is always true?
 * The probabilities add to $1$ :: One of the listed values must happen.
-- The expected value is one of the possible values :: The mean score on a die is $3.5$.
-- All the values have the same probability :: This is true only for a uniform distribution.
-- The values are whole numbers :: Shoe sizes can include halves.
->> $\sum P(X = x) = 1$ || Exactly one of the listed values must happen.
->> For example, $0.2 + 0.5 + k = 1$ gives $k = 0.3$ || You can use this to find an unknown probability.
+- The expected value is one of the possible values :: The mean score on a die is $3.5$. ::: An average need not be a value that can actually occur.
+- All the values have the same probability :: This is true only for a uniform distribution. ::: Unequal chances are perfectly allowed.
+- The values are whole numbers :: Shoe sizes can include halves. ::: A discrete list may contain fractions, as long as it has gaps.
+~plan Look for the property that every distribution shares.
+>> $\sum P(X = x) = 1$ || One of the listed values has to occur.
+~rule Probabilities add to one
+>> $0.2 + 0.5 + k = 1$ gives $k = 0.3$ || An example of using it, where $k$ is the unknown chance.
+~check A distribution whose entries total $0.9$ would leave some outcome unlisted.
 @@mcq 9,10 | Common mistake
 $X \sim B(12, 0.25)$. Which is $P(\text{more than } 3)$?
 * $1 - P(X \le 3)$ :: "More than $3$" is $4, 5, \ldots, 12$.
-- $1 - P(X \le 2)$ :: This is "$3$ or more".
-- $1 - P(X \le 4)$ :: This leaves out $X = 4$.
-- $P(X \le 3)$ :: This is "at most $3$".
+- $1 - P(X \le 2)$ :: This is "$3$ or more". ::: Kept the value three, which is not more than three.
+- $1 - P(X \le 4)$ :: This leaves out $X = 4$. ::: Removed four as well, although four is more than three.
+- $P(X \le 3)$ :: This is "at most $3$". ::: Found the part to be thrown away instead of the part wanted.
+~plan List the wanted values, then remove the others from $1$.
 >> [[bars 0.0317 0.1267 0.2323 0.2581 0.1936 0.1032 0.0401 0.0115 0.0024 0.0004 | 0 1 2 3 4 5 6 7 8 9 | xl number of successes | yl probability | hl 5,6,7,8,9,10]] || The darker bars show X > 3. The lighter bars are P(X ≤ 3).
->> More than $3$: $\; 4, 5, \ldots, 12$ || Write the list of values.
->> $P(X > 3) = 1 - P(X \le 3)$ || The rest of the list is $0, 1, 2, 3$.
->> $= 1 - 0.648778\ldots = 0.351$ || Use Bcd for $P(X \le 3)$.
+>> More than $3$ means $4, 5, \ldots, 12$ || Write the values out.
+>> $P(X > 3) = 1 - P(X \le 3)$ || The other values are $0$ to $3$.
+~rule Complement rule | the event is "at most $3$"
+>> $= 1 - 0.648778\ldots = 0.351$ || Use Bcd for the cumulative value.
+~check The mean is $3$, so landing above it should happen less than half the time.
 ?? near(1-bcdf(12,0.25,3),0.351) and near(bcdf(12,0.25,3),0.649)
 @@mcq 11 | Key idea
 $X$ is normal with mean $80$, and $P(X < 74) = 0.2$. What is $P(80 < X < 86)$?
 * $0.3$ :: $74$ and $86$ are the same distance from the mean, so $0.2$ is above $86$, and $0.5 - 0.2 = 0.3$.
-- $0.2$ :: This is the area above $86$.
-- $0.6$ :: This is the area between $74$ and $86$.
-- $0.8$ :: This is the area below $86$.
+- $0.2$ :: This is the area above $86$. ::: Gave the upper tail, not the band next to the center.
+- $0.6$ :: This is the area between $74$ and $86$. ::: Gave the whole band on both sides of the mean.
+- $0.8$ :: This is the area below $86$. ::: Gave everything below the upper value.
+~plan Notice that $74$ and $86$ sit at equal distances from $80$.
 >> [[normal 80 7.129 | 80 86 | in 0.3]] || 86 is as far above the mean as 74 is below it.
->> $80 - 74 = 6$ and $86 - 80 = 6$ || Both values are the same distance from the mean.
->> $P(X > 86) = P(X < 74) = 0.2$ || The curve is symmetric about the mean.
->> $P(80 < X < 86) = 0.5 - 0.2 = 0.3$ || Half of the area is above the mean.
+>> $80 - 74 = 6$ and $86 - 80 = 6$ || Compare the distances from the mean.
+>> $P(X > 86) = P(X < 74) = 0.2$ || The two tails match.
+~rule Normal curve symmetry | $d = 6$
+>> $P(80 < X < 86) = 0.5 - 0.2 = 0.3$ || Take the tail from the upper half.
+~rule Area under a density curve
+~check The band from $74$ to $86$ is then $0.6$, and $0.6 + 0.2 + 0.2 = 1$.
 @@mcq 12 | Conclusion
 Ana's score has the $z$-score $1.2$ in math and $0.8$ in science. What can you conclude?
 * Compared with each group, Ana did better in math :: A higher $z$-score is further above the mean, in standard deviations.
-- Ana's math mark is higher than the science mark :: The two tests can have different means and spreads.
-- Ana got $120\%$ in math :: A $z$-score is not a percentage.
-- Ana was below average in science :: A positive $z$-score is above the mean.
+- Ana's math mark is higher than the science mark :: The two tests can have different means and spreads. ::: Compared raw marks, which the scores do not give.
+- Ana got $120\%$ in math :: A $z$-score is not a percentage. ::: Read the score as a percentage mark.
+- Ana was below average in science :: A positive $z$-score is above the mean. ::: Read a positive score as a result under the average.
+~plan Each score measures a result against its own group.
 >> [[normal 0 1 | 0.7 1.6 | lab sci. math | mean mean]] || Ana's math score is further above its mean, measured in standard deviations.
->> $z = \dfrac{x - \mu}{\sigma}$ || A $z$-score counts standard deviations above the mean.
->> $1.2 > 0.8$ || Ana is further above the mean in math, so the math result is better compared with the group.
+>> $z = \dfrac{x - \mu}{\sigma}$ || The score counts standard deviations above the mean.
+~rule Standard score
+>> $1.2 > 0.8$ || The math result is further above its mean.
+~check A class with mean $90$ could still give Ana a higher science mark than math mark.
 @@frq 1 | On-level | Simplify and solve
 (a) [2] Simplify $\dfrac{n! + (n - 1)!}{(n - 1)!}$.
->> $\dfrac{n(n - 1)! + (n - 1)!}{(n - 1)!} = \dfrac{(n - 1)!\,(n + 1)}{(n - 1)!}$ || Write $n! = n(n - 1)!$, then take out the common factor $(n - 1)!$. || M1
->> $= n + 1$ || Cancel $(n - 1)!$. || A1
+~plan Write the bigger factorial in terms of the smaller, then factor it out.
+>> $\dfrac{n(n - 1)! + (n - 1)!}{(n - 1)!} = \dfrac{(n - 1)!\,(n + 1)}{(n - 1)!}$ || Take out the common factor. || M1
+~rule Factorial
+~rule Distributive property | $(n - 1)!$ is the shared factor
+>> $= n + 1$ || Cancel. || A1
+~rule Cancelling a common factor | the factor is $(n - 1)!$
+~check At $n = 3$ the fraction is $(6 + 2) \div 2 = 4$.
 = $n + 1$
 ?? [(factorial(i)+factorial(i-1))/factorial(i-1)-(i+1) for i in (3,6)]==[0,0]
 (b) [3] Solve $\dfrac{(n + 2)!}{n!} = 90$.
->> $\dfrac{(n + 2)(n + 1)\,n!}{n!} = (n + 2)(n + 1) = 90$ || Write the larger factorial until you reach $n!$, then cancel. || M1
->> $n^2 + 3n + 2 = 90$, so $n^2 + 3n - 88 = 0$ || Expand, then subtract $90$ from both sides. || A1
->> $(n - 8)(n + 11) = 0$, so $n = 8$ || Reject $n = -11$, because $n!$ needs $n \ge 0$. || A1
+~plan Cancel down to two neighboring factors, then solve the quadratic.
+>> $\dfrac{(n + 2)(n + 1)\,n!}{n!} = (n + 2)(n + 1) = 90$ || Unfold as far as $n!$ and cancel. || M1
+~rule Factorial
+>> $n^2 + 3n - 88 = 0$ || Expand and subtract $90$. || A1
+>> $(n - 8)(n + 11) = 0$, so $n = 8$ || Drop $-11$, since a factorial needs $n \ge 0$. || A1
+~rule Zero product property | one bracket equals zero
+~check Then $10! \div 8! = 10 \times 9 = 90$.
 = $n = 8$
 ?? set(solve((n+2)*(n+1)-90,n))=={8,-11}
 @@frq 2 | On-level | Even numbers
 The digits $1, 2, 3, 4, 5, 6, 7$ are used to make $4$-digit numbers. No digit is repeated.
 (a) [2] How many of the numbers are even?
->> Last digit: $3$ choices ($2$, $4$ or $6$) || Fill the restricted place first. An even number ends in an even digit. || M1
->> $3 \times 6 \times 5 \times 4 = 360$ || Then fill the other three places from the $6$, $5$ and $4$ digits that are left. || A1
+~plan Evenness is decided by the last digit, so fill that place first.
+>> Last digit: $3$ choices ($2$, $4$ or $6$) || Only an even digit can end the number. || M1
+>> $3 \times 6 \times 5 \times 4 = 360$ || Fill the other three places from what is left. || A1
+~rule Multiplication principle | last place, then the other three
 >> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 4 | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 5 | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 6 | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 3 | tag 0.5,0 s 1st | tag 1.75,0 s 2nd | tag 3,0 s 3rd | tag 4.25,0 s last]] || Choose the last digit first: 2, 4 or 6.
+~check All $4$-digit numbers total $840$, and $\tfrac37$ of them end in an even digit.
 = $360$
 ?? sum(1 for w in permutations(range(1,8),4) if w[-1]%2==0)==360
 (b) [3] How many of the even numbers are greater than $5000$?
->> First digit $5$ or $7$: $\; 2 \times 3 \times 5 \times 4 = 120$ || The first digit is odd, so all three even digits are free for the last place. Then fill the two middle places. || M1
->> First digit $6$: $\; 1 \times 2 \times 5 \times 4 = 40$ || Now $6$ is used, so only $2$ and $4$ can be last. || M1
->> $120 + 40 = 160$ || The cases are separate, so add them. || A1
+~plan The first digit affects how many even digits remain for the end, so use two cases.
+>> First digit $5$ or $7$: $\; 2 \times 3 \times 5 \times 4 = 120$ || All three even digits stay free. || M1
+~rule Multiplication principle | first, last, then the middle
+>> First digit $6$: $\; 1 \times 2 \times 5 \times 4 = 40$ || Only $2$ or $4$ can end it now. || M1
+>> $120 + 40 = 160$ || Add the separate cases. || A1
+~rule Addition principle | the first digit is in one case only
+~check This is a little under half of the $360$ even numbers, as three high digits out of seven suggests.
 = $160$
 ?? sum(1 for w in permutations(range(1,8),4) if w[-1]%2==0 and w[0]>=5)==160
 @@frq 3 | On-level | Playlists
 A playlist of $6$ songs is chosen from $9$ pop songs and $7$ rock songs. The order does not matter.
 (a) [2] How many playlists have the same number of each type?
->> $\dbinom93 \times \dbinom73$ || The same number of each type means $3$ pop **and** $3$ rock. || M1
->> $= 84 \times 35 = 2940$ || Multiply. || A1
+~plan Equal numbers means three of each type.
+>> $\dbinom93 \times \dbinom73$ || Pick three pop songs and three rock songs. || M1
+~rule Combinations | $3$ from $9$, and $3$ from $7$
+>> $= 84 \times 35 = 2940$ || Multiply the two counts. || A1
+~rule Multiplication principle | both picks are made
+~check All playlists number $\dbinom{16}{6} = 8008$, so this is a believable share.
 = $2940$
 ?? binomial(9,3)*binomial(7,3)==2940
 (b) [3] How many have more pop songs than rock songs?
->> $4$ pop, $2$ rock: $\dbinom94\dbinom72 = 126 \times 21 = 2646$ || More pop than rock means $4$, $5$ or $6$ pop songs. || M1
->> $5$ pop, $1$ rock: $\dbinom95\dbinom71 = 882$, $\;6$ pop: $\dbinom96 = 84$ || Count the other two cases. || A1
->> $2646 + 882 + 84 = 3612$ || The cases are separate, so add them. || A1
+~plan With six songs, "more pop" means four, five or six pop songs.
+>> $\dbinom94\dbinom72 = 126 \times 21 = 2646$ || Count the case with four pop songs. || M1
+~rule Combinations | four pop and two rock
+>> $\dbinom95\dbinom71 = 882$ and $\dbinom96 = 84$ || Count five and six pop songs. || A1
+>> $2646 + 882 + 84 = 3612$ || Add the three cases. || A1
+~rule Addition principle | a playlist has one pop total
+~check Equal and pop-heavy playlists give $6552$, leaving $1456$ rock-heavy ones out of $8008$.
 = $3612$
 ?? binomial(9,4)*binomial(7,2)+binomial(9,5)*7+binomial(9,6)==3612
 @@frq 4 | On-level | Three circles into two
 In a group of $90$ people, $48$ have a cat, $39$ have a dog and $17$ have neither.
 (a) [2] How many have both?
->> $n(C \cup D) = 90 - 17 = 73$ || Remove the people who have neither. || M1
->> $n(C \cap D) = 48 + 39 - 73 = 14$ || Use $n(C \cup D) = n(C) + n(D) - n(C \cap D)$. || A1
+~plan Find how many own at least one pet, then see how much the two totals overshoot.
+>> $90 - 17 = 73$ || Remove the people with no pet. || M1
+~rule Counting the opposite | all $90$, unwanted $17$
+>> $48 + 39 - 73 = 14$ || The excess over $73$ was counted twice. || A1
 >> [[venn C D | 34 | 14 | 25 | 17]]
+~check The four regions, $34 + 14 + 25 + 17$, give $90$.
 = $14$
 ?? 48+39-73==14
 (b) [3] Two people are chosen at random. Find the probability that both have exactly one of the two pets.
->> $73 - 14 = 59$ people || Count those in exactly one circle. || M1
->> $\dfrac{59}{90} \times \dfrac{58}{89}$ || After the first person, $58$ of the $89$ people left have exactly one pet. || M1
->> $= 0.427 \; (0.427215\ldots)$ || Multiply. || A1
+~plan "Exactly one" is the two outer parts of the circles. The second pick is from one person fewer.
+>> $73 - 14 = 59$ || Count those with exactly one pet. || M1
+>> $\dfrac{59}{90} \times \dfrac{58}{89}$ || After one such person, $58$ remain among $89$. || M1
+~rule Tree diagram paths | without replacement
+>> $= 0.427 \; (0.427215\ldots)$ || Multiply the fractions. || A1
+~check It is close to $\left(\tfrac{59}{90}\right)^2 = 0.43$, as expected for a large group.
 = $0.427$
 ?? near(59/90*58/89,0.427)
 @@frq 5 | On-level | Given that
 $P(A) = 0.6$, $P(B \mid A) = 0.35$ and $P(B \mid A') = 0.5$.
 (a) [2] Find $P(B)$.
+~plan $B$ can happen with $A$ or without it, so add both routes.
 >> [[tree A 0.6 > B 0.35, B' 0.65 | A' 0.4 > B 0.5, B' 0.5]]
->> $P(B) = P(A)P(B \mid A) + P(A')P(B \mid A') = 0.6(0.35) + 0.4(0.5)$ || Add the two paths that end in $B$. || M1
->> $= 0.21 + 0.20 = 0.41$ || Multiply, then add. || A1
+>> $0.6(0.35) + 0.4(0.5)$ || Follow both branches that end in $B$. || M1
+~rule Tree diagram paths
+>> $= 0.21 + 0.20 = 0.41$ || Add the products. || A1
+~check The result lies between the two conditional values, $0.35$ and $0.5$.
 = $0.41$
 ?? near(0.6*0.35+0.4*0.5,0.41)
 (b) [2] Find $P(A \cup B)$.
->> $P(A \cap B) = P(A)P(B \mid A) = 0.21$, so $P(A \cup B) = 0.6 + 0.41 - 0.21$ || Use the addition rule. The overlap is the first path from part (a). || M1
+~plan The union needs the overlap, which is the first path of the tree.
+>> $0.6 + 0.41 - 0.21$ || The overlap is $0.6 \times 0.35 = 0.21$. || M1
+~rule Addition rule
 >> $= 0.8$ || Add and subtract. || A1
+~check The only outcomes left out are neither: $0.4 \times 0.5 = 0.2$.
 = $0.8$
 ?? near(0.6+0.41-0.21,0.8)
 @@frq 6 | On-level | Two alarms
 Two smoke alarms work independently. The first detects smoke with probability $0.9$ and the second with probability $0.85$.
 (a) [2] Find the probability that at least one alarm detects smoke.
+~plan Failing to detect smoke needs both alarms to fail.
 >> [[tree 1 0.9 > 2 0.85, 2' 0.15 | 1' 0.1 > 2 0.85, 2' 0.15]] || 1 and 2 mean that the first or second alarm detects smoke.
->> $1 - P(\text{both fail}) = 1 - (1 - 0.9)(1 - 0.85)$ || Use the complement for "at least one". The alarms are independent, so multiply. || M1
+>> $1 - (1 - 0.9)(1 - 0.85)$ || Take the double failure from $1$. || M1
+~rule Complement rule | the event is "both fail"
+~rule Independent events | the alarms work separately
 >> $= 1 - 0.1 \times 0.15 = 0.985$ || Multiply, then subtract. || A1
+~check Two alarms should do better than the best single one, and $0.985 > 0.9$.
 = $0.985$
 ?? near(1-0.015,0.985)
 (b) [3] At least one alarm detected smoke. Find the probability that only the second one did.
->> $P(\text{only the second}) = 0.1 \times 0.85 = 0.085$ || The first fails **and** the second works. || A1
->> $P(\text{only second} \mid \text{at least one}) = \dfrac{0.085}{0.985}$ || Use $P(A \mid B) = \tfrac{P(A \cap B)}{P(B)}$. "Only the second" is inside "at least one". || M1
->> $= 0.0863 \; (0.0862944\ldots)$ || Divide the numerator by the denominator. || A1
+~plan Among all the times smoke was detected, find the share where only the second alarm did it.
+>> $0.1 \times 0.85 = 0.085$ || The first fails and the second works. || A1
+~rule Independent events | multiply the two outcomes
+>> $\dfrac{0.085}{0.985}$ || That case lies inside "at least one". || M1
+~rule Conditional probability
+>> $= 0.0863 \; (0.0862944\ldots)$ || Divide the two decimals. || A1
+~check It is small, because the first alarm rarely misses.
 = $0.0863$
 ?? near(0.085/0.985,0.0863)
 @@frq 7 | On-level | Email filter
 Of all emails to an office, $35\%$ are spam. The word "prize" is in $24\%$ of spam and in $1\%$ of other emails.
 (a) [2] Find the probability that an email contains "prize".
+~plan The word can arrive in spam or in other mail.
 >> [[tree S 0.35 > P 0.24, P' 0.76 | S' 0.65 > P 0.01, P' 0.99]] || S is spam and P means that the email contains “prize”.
->> $P(W) = P(S)P(W \mid S) + P(S')P(W \mid S') = 0.35(0.24) + 0.65(0.01)$ || Add the two paths that end in "contains prize". || M1
->> $= 0.084 + 0.0065 = 0.0905$ || Multiply, then add. || A1
+>> $0.35(0.24) + 0.65(0.01)$ || Add both routes to the word. Let $W$ mean the word appears. || M1
+~rule Tree diagram paths
+>> $= 0.084 + 0.0065 = 0.0905$ || Add the products. || A1
+~check About $9$ emails in $100$ carry the word.
 = $0.0905$
 ?? near(0.084+0.0065,0.0905)
 (b) [2] An email contains "prize". Find the probability that it is spam.
->> $P(S \mid W) = \dfrac{P(S)\,P(W \mid S)}{P(W)} = \dfrac{0.084}{0.0905}$ || Use Bayes' formula: the spam path divided by both paths. || M1
->> $= 0.928 \; (0.928176\ldots)$ || Divide the numerator by the denominator. || A1
+~plan The word has been seen, so work out what share of such emails is spam.
+>> $\dfrac{0.084}{0.0905}$ || Put the spam route over both routes. || M1
+~rule Bayes' formula
+>> $= 0.928 \; (0.928176\ldots)$ || Divide the two decimals. || A1
+~check In $10\,000$ emails, $840$ spam and $65$ other messages contain the word.
 = $0.928$
 ?? near(0.084/0.0905,0.928)
 @@frq 8 | On-level | Find two unknowns
 $X$ takes the values $1, 2, 3, 4$ with probabilities $0.2$, $a$, $b$ and $0.1$. Its expected value is $2.3$.
 (a) [4] Find $a$ and $b$.
->> $0.2 + a + b + 0.1 = 1$, so $a + b = 0.7$ || The probabilities add to $1$. || M1
->> $E(X) = 1(0.2) + 2a + 3b + 4(0.1) = 2.3$, so $2a + 3b = 1.7$ || Use $E(X) = \sum x\,P(X = x)$, then subtract $0.6$. || M1
->> $(2a + 3b) - 2(a + b) = 1.7 - 1.4$, so $b = 0.3$ || Subtract twice the first equation to remove $a$. || A1
->> $a = 0.7 - 0.3 = 0.4$ || Substitute $b = 0.3$ into the first equation. || A1
+~plan Two unknowns need two equations: the total and the expected value.
+>> $0.2 + a + b + 0.1 = 1$, so $a + b = 0.7$ || Use the total of the chances. || M1
+~rule Probabilities add to one
+>> $0.2 + 2a + 3b + 0.4 = 2.3$, so $2a + 3b = 1.7$ || Weight each value by its chance. || M1
+~rule Expected value
+>> $1.7 - 2 \times 0.7 = 0.3$, so $b = 0.3$ || Subtract twice the first equation. || A1
+>> $a = 0.7 - 0.3 = 0.4$ || Put $b$ back. || A1
 >> [[bars 0.2 0.4 0.3 0.1 | 1 2 3 4 | xl x | yl P(X = x) | vals]]
+~check Then $0.2 + 0.8 + 0.9 + 0.4$ is $2.3$.
 = $a = 0.4$, $b = 0.3$
 ?? near(0.2+0.8+0.9+0.4,2.3)
 (b) [1] Is $X$ discrete or continuous?
->> Discrete || $X$ takes only four separate values. || A1
+~plan Look at which values the variable can take.
+~skip rule: this names the type of variable
+>> Discrete || Only the four values $1, 2, 3, 4$ can happen. || A1
+~check Nothing between $2$ and $3$ is possible.
 = Discrete
 ?? True
 @@frq 9 | On-level | Exactly
 A goalkeeper saves a penalty with probability $0.22$. There are $9$ penalties, and they are independent.
 (a) [2] Find the probability of exactly $2$ saves.
+~plan Count saves as successes in $9$ independent penalties.
 # Method 1: Formula
->> $X \sim B(9, 0.22)$, $\; P(X = 2) = \dbinom92(0.22)^2(0.78)^7$ || Use $\dbinom{n}{r}p^r(1 - p)^{n - r}$ with $n = 9$, $r = 2$ and $p = 0.22$. || M1
->> $= 0.306 \; (0.306062\ldots)$ || Work out the value on the calculator. || A1
+>> $\dbinom92(0.22)^2(0.78)^7$ || Use two saves and seven goals. || M1
+~rule Binomial probability | $n = 9$, $r = 2$, $p = 0.22$
+>> $= 0.306 \; (0.306062\ldots)$ || Evaluate on the calculator. || A1
 # Method 2: Calculator distribution
->> $X \sim B(9, 0.22)$, Bpd with $x = 2$, $n = 9$, $p = 0.22$ || Write the distribution, then use Bpd for an exact number. || M1
->> $P(X = 2) = 0.306$ || Read the value of $p$. || A1
+>> Bpd with $x = 2$, $n = 9$, $p = 0.22$ || Choose Bpd for one exact number. || M1
+>> $0.306$ || Read the probability from the screen. || A1
 >> [[bars 0.1069 0.2713 0.3061 0.2014 0.0852 0.0240 0.0045 0.0005 0.0000 | 0 1 2 3 4 5 6 7 8 | xl number of saves | yl probability | hl 3]]
+~check About $2$ saves are expected from $9$ penalties, so this is the likeliest kind of result.
 = $0.306$
 ?? near(bpdf(9,0.22,2),0.306)
 (b) [2] Find the probability that the **only** saves are the first and the last penalty.
->> $0.22 \times (0.78)^7 \times 0.22$ || This is one particular order: a save, seven goals, then a save. There is no $\dbinom92$. || M1
+~plan The positions are named, so there is only one order to count.
+>> $0.22 \times (0.78)^7 \times 0.22$ || Save, seven misses by the keeper, then save. || M1
+~rule Independent events | multiply penalty by penalty
 >> $= 0.00850 \; (0.00850173\ldots)$ || Multiply. || A1
+~check Multiplying by the $36$ possible pairs of positions returns $0.306$.
 = $0.00850$
 ?? near(0.22**2*0.78**7,0.00850)
 @@frq 10 | On-level | A quality check
 $6\%$ of the tiles from a factory are chipped. A box has $25$ tiles. A box is returned if it has more than $3$ chipped tiles.
 (a) [2] Find the expected number of chipped tiles in a box.
->> $X \sim B(25, 0.06)$, $\; E(X) = np = 25(0.06)$ || Write the distribution and the formula for the mean. || M1
+~plan The mean number of chipped tiles is trials times chance.
+>> $X \sim B(25, 0.06)$, $\; E(X) = 25(0.06)$ || Let $X$ be the chipped tiles. $B$ is for binomial, $E$ for expected. || M1
+~rule Expected number | $n = 25$, $P = 0.06$
 >> $= 1.5$ || Multiply. || A1
+~check Six percent of $25$ tiles is one and a half.
 = $1.5$
 ?? near(25*0.06,1.5)
 (b) [2] Find the probability that a box is returned.
->> $P(X > 3) = 1 - P(X \le 3) = 1 - 0.940243\ldots$ || Use the complement and Bcd, or enter lower $4$ and upper $25$. || M1
+~plan A box goes back with $4$ or more chipped tiles.
+>> $1 - P(X \le 3) = 1 - 0.940243\ldots$ || Remove $0$ to $3$ using Bcd. || M1
+~rule Complement rule | the event is keeping the box
 >> $= 0.0598 \; (0.0597567\ldots)$ || Subtract. || A1
 >> [[bars 0.2129 0.3398 0.2602 0.1273 0.0447 0.0120 0.0026 0.0004 0.0001 | 0 1 2 3 4 5 6 7 8 | xl chipped tiles in a box | yl probability | hl 5,6,7,8,9]] || The darker bars show more than 3 chipped tiles.
+~check With only $1.5$ expected, four or more should be rare.
 = $0.0598$
 ?? near(1-bcdf(25,0.06,3),0.0598)
 @@frq 11 | On-level | Reaction times
 Reaction times are normal with mean $0.28$ s and standard deviation $0.04$ s.
 (a) [2] Find the probability that a time is between $0.25$ s and $0.35$ s.
->> $X \sim N(0.28, 0.04^2)$, $\; P(0.25 < X < 0.35)$ || Write the distribution and the probability. || M1
->> $= 0.733 \; (0.733313\ldots)$ || Use Ncd with lower $0.25$, upper $0.35$, $\sigma = 0.04$ and $\mu = 0.28$. || A1
+~plan Shade the times between the two limits.
+>> $X \sim N(0.28, 0.04^2)$, $\; P(0.25 < X < 0.35)$ || Let $X$ be the time in seconds. $N$ stands for normal. || M1
+>> $= 0.733 \; (0.733313\ldots)$ || Use Ncd from $0.25$ to $0.35$ with $\sigma = 0.04$, $\mu = 0.28$. || A1
+~rule Area under a density curve
 >> [[normal 0.28 0.04 | 0.25 0.35 | in 0.733 | xl time (s)]]
+~check The limits are under one deviation below and nearly two above, so most times fit.
 = $0.733$
 ?? near(ncdf(0.25,0.35,0.28,0.04),0.733)
 (b) [2] Of $300$ people, about how many have a time under $0.22$ s?
->> $P(X < 0.22) = 0.0668 \; (0.0668072\ldots)$ || Use Ncd with lower $-10^{99}$ and upper $0.22$. || M1
->> $300 \times 0.0668072\ldots = 20.0$, so about $20$ people || Multiply the number of people by the probability. || A1
+~plan Find the chance for one person, then scale up.
+>> $P(X < 0.22) = 0.0668 \; (0.0668072\ldots)$ || Use Ncd from $-10^{99}$ to $0.22$. || M1
+~rule Area under a density curve
+>> $300 \times 0.0668072\ldots = 20.0$, so about $20$ people || Multiply by the number of people. || A1
+~rule Expected number | $n = 300$
 >> [[normal 0.28 0.04 | -oo 0.22 | in 0.0668 | xl time (s)]]
+~check The time $0.22$ is $1.5$ standard deviations low, a thin tail.
 = About $20$
 ?? near(ncdf(-oo,0.22,0.28,0.04),0.0668) and round(300*float(ncdf(-oo,0.22,0.28,0.04)))==20
 @@frq 12 | On-level | Set the limit
 The life of a phone battery is normal with standard deviation $1.6$ hours. $97\%$ of batteries last at least $15$ hours.
 (a) [3] Find the mean battery life.
+~plan Convert the percentage to a $z$-score, then work back to the mean.
 >> [[normal 18 1.6 | 15 oo | mean μ | in 97% | xl battery life (hours)]]
->> $P(X < 15) = 1 - 0.97 = 0.03$, so $z = -1.88079\ldots$ || Find the left area, then use InvN with $\sigma = 1$ and $\mu = 0$. || M1
->> $z = \dfrac{x - \mu}{\sigma}$, so $\dfrac{15 - \mu}{1.6} = -1.88079\ldots$ || Substitute $x = 15$ and $\sigma = 1.6$. || M1
->> $\mu = 15 + 1.6(1.88079\ldots) = 18.0 \; (18.0092\ldots)$ hours || Multiply by $1.6$, then solve for $\mu$. || A1
+>> $P(X < 15) = 0.03$, so $z = -1.88079\ldots$ || Let $X$ be the life. Use InvN with $\mu = 0$, $\sigma = 1$. || M1
+~rule Complement rule | $97\%$ lie above $15$
+>> $\dfrac{15 - \mu}{1.6} = -1.88079\ldots$ || Put the value into the score formula. || M1
+~rule Standard score | $x = 15$, $\sigma = 1.6$
+>> $\mu = 15 + 1.6(1.88079\ldots) = 18.0 \; (18.0092\ldots)$ hours || Solve for $\mu$. || A1
+~check Nearly all batteries beat $15$ hours, so the mean must be well above it.
 = $18.0$ hours
 ?? near(15-1.6*invn(0.03,0,1),18.0)
 (b) [2] Find the life that only $10\%$ of batteries reach.
->> $P(X > k) = 0.10$, so $P(X < k) = 0.90$ || Only $10\%$ last longer than $k$, so find the area on the left. || M1
+~plan Only a tenth last longer, so nine tenths lie below the value.
+>> $P(X < k) = 0.90$ || Let $k$ be the life that is wanted. || M1
 >> $k = 20.1 \; (20.0597\ldots)$ hours || Use InvN with area $0.9$, $\sigma = 1.6$ and the unrounded mean. || A1
 >> [[normal 18 1.6 | 20.1 oo | in 10% | xl battery life (hours)]]
+~rule Area under a density curve
+~check It is $1.28$ standard deviations above $18.0$, matching the usual value for a top tenth.
 = $20.1$ hours
 ?? near(invn(0.9,15-1.6*float(invn(0.03,0,1)),1.6),20.1)
 @@frq 4,5,6 | Multistage | A school survey
 In a survey of $150$ students, $66$ study in the library ($L$), $90$ study with music ($M$), and $30$ do neither.
 (a) [3] Find the number in each part of a Venn diagram.
->> $n(L \cup M) = 150 - 30 = 120$ || Remove those who do neither. || M1
->> $n(L \cap M) = 66 + 90 - 120 = 36$ || Use $n(L \cup M) = n(L) + n(M) - n(L \cap M)$. || A1
->> $L$ only: $66 - 36 = 30$, $\; M$ only: $90 - 36 = 54$ || Subtract the overlap from each circle. || A1
+~plan Work out the overlap first, then the rest of each circle.
+>> $150 - 30 = 120$ || Count those who do at least one. || M1
+~rule Counting the opposite | all $150$, unwanted $30$
+>> $66 + 90 - 120 = 36$ || The excess is the overlap. || A1
+>> $66 - 36 = 30$ and $90 - 36 = 54$ || Remove the overlap from each total. || A1
 >> [[venn L M | 30 | 36 | 54 | 30]]
+~check The four regions add to $150$.
 = $L$ only $30$, both $36$, $M$ only $54$, neither $30$
 ?? 30+36+54+30==150
 (b) [2] Find $P(M \mid L)$.
->> $P(M \mid L) = \dfrac{n(M \cap L)}{n(L)} = \dfrac{36}{66}$ || The condition is $L$, so only the $66$ library students count. || M1
->> $= \dfrac{6}{11} = 0.545 \; (0.545454\ldots)$ || Simplify the fraction. || A1
+~plan "Given $L$" means only library students are counted.
+>> $P(M \mid L) = \dfrac{36}{66}$ || Put the overlap over the library total. || M1
+~rule Conditional probability
+>> $= \dfrac{6}{11} = 0.545 \; (0.545454\ldots)$ || Reduce the fraction. || A1
+~check A little over half of the $66$ is $36$.
 = $\dfrac{6}{11}$
 ?? R(36,66)==R(6,11)
 (c) [2] Are $L$ and $M$ independent? Explain.
->> $P(M) = \dfrac{90}{150} = 0.6$ || Independence needs $P(M \mid L) = P(M)$. || M1
->> $0.545 \ne 0.6$, so they are not independent || Compare with part (b). || R1
+~plan Independence means that being in the library does not change the chance of music.
+>> $P(M) = \dfrac{90}{150} = 0.6$ || Find the overall chance of music. || M1
+~rule Probability | favorable $90$, total $150$
+>> $0.545 \ne 0.6$, so they are not independent || Set it against part (b). || R1
+~rule Independent events | the test fails
+~check The product $0.44 \times 0.6 = 0.264$ also differs from $\tfrac{36}{150} = 0.24$.
 = No
 ?? R(6,11)!=R(3,5)
 (d) [3] Two of the $150$ students are chosen at random. Find the probability that one studies in the library and the other does not.
->> $\dfrac{66}{150} \times \dfrac{84}{149}$ || First $L$, then not $L$. There are $150 - 66 = 84$ students who are not in $L$. || M1
->> $2 \times \dfrac{66}{150} \times \dfrac{84}{149}$ || The other order, not $L$ and then $L$, has the same probability. || M1
+~plan One of each can happen in two orders, and nobody is picked twice.
+>> $\dfrac{66}{150} \times \dfrac{84}{149}$ || First a library student, then one of the $84$ others. || M1
+~rule Tree diagram paths | without replacement
+>> $2 \times \dfrac{66}{150} \times \dfrac{84}{149}$ || The reverse order has the same value. || M1
+~rule Addition principle | the two orders are separate
 >> $= 0.496 \; (0.496107\ldots)$ || Multiply. || A1
+~check With groups of $44\%$ and $56\%$, a mixed pair should be close to half.
 = $0.496$
 ?? near(2*66*84/150/149,0.496)
 @@frq 1,2,3 | Multistage | A chess club
 A club has $7$ girls and $5$ boys.
 (a) [2] In how many ways can a president, a secretary and a treasurer be chosen? They must be different people.
->> $12 \times 11 \times 10$ || The jobs are different, so the order matters. This is ${}^{12}P_{3}$. || M1
+~plan The three jobs are different, so the order of picking matters.
+>> $12 \times 11 \times 10$ || Fill one job at a time from the $12$ members. || M1
+~rule Permutations | $n = 12$, $r = 3$
 >> $= 1320$ || Multiply. || A1
+~check Each group of three people can share the jobs in $6$ ways, and $220 \times 6 = 1320$.
 = $1320$
 ?? perm(12,3)==1320
 (b) [2] In how many ways can a team of $4$ be chosen with two girls and two boys?
->> $\dbinom72 \times \dbinom52$ || Choose $2$ of $7$ girls **and** $2$ of $5$ boys. The order does not matter. || M1
+~plan A team has no order, so choose the girls and the boys separately.
+>> $\dbinom72 \times \dbinom52$ || Take two of the $7$ girls and two of the $5$ boys. || M1
+~rule Combinations | $2$ from $7$, and $2$ from $5$
 >> $= 21 \times 10 = 210$ || Multiply. || A1
+~rule Multiplication principle | both choices are needed
+~check Every team of four from $12$ numbers $495$, and $210$ is under half.
 = $210$
 ?? binomial(7,2)*binomial(5,2)==210
 (c) [3] One of the girls is Kim. How many teams of $4$ include Kim and at least one boy?
+~plan Kim takes one place, leaving three to fill from eleven people.
 # Method 1: Use the complement
->> $\dbinom{11}{3} = 165$ || Kim is on the team, so choose the other $3$ from $11$ people. || M1
->> $\dbinom63 = 20$ || Count the teams with no boys: the other $3$ come from the $6$ other girls. || M1
->> $165 - 20 = 145$ || Subtract the teams with no boys. || A1
+>> $\dbinom{11}{3} = 165$ || Count every team with Kim. || M1
+~rule Combinations | $3$ from $11$
+>> $\dbinom63 = 20$ || Count those where the other three are all girls. || M1
+>> $165 - 20 = 145$ || Remove them. || A1
+~rule Counting the opposite | unwanted teams have no boy
 # Method 2: Add the cases
->> $\dbinom51\dbinom62 + \dbinom52\dbinom61 + \dbinom53\dbinom60$ || Kim is on the team. The other three places have $1$, $2$ or $3$ boys. || M1
->> $= 75 + 60 + 10$ || Evaluate each case. || M1
->> $= 145$ || Add the cases. || A1
+>> $\dbinom51\dbinom62 + \dbinom52\dbinom61 + \dbinom53\dbinom60$ || Fill the three places with one, two or three boys. || M1
+>> $= 75 + 60 + 10$ || Work out each case. || M1
+>> $= 145$ || Add them. || A1
+~rule Addition principle | the boy totals differ
+~check Both routes agree, and $145$ is under $165$.
 = $145$
 ?? binomial(11,3)-binomial(6,3)==145
 (d) [3] The team of two girls and two boys sits in a row. In how many ways can they sit so that girls and boys alternate, for one chosen team?
->> G B G B or B G B G: $\; 2$ patterns || Either a girl or a boy can be first. || M1
->> $2! \times 2! = 4$ || In each pattern, arrange the two girls and then the two boys. || M1
->> $2 \times 4 = 8$ || Multiply. || A1
+~plan Fix which kind sits first, then order each pair.
+>> G B G B or B G B G: $\; 2$ patterns || A girl or a boy leads. || M1
+>> $2! \times 2! = 4$ || Order the two girls and the two boys in their seats. || M1
+~rule Factorial
+>> $2 \times 4 = 8$ || Combine patterns and orders. || A1
+~rule Multiplication principle | pattern, girls, boys
 >> [[geo auto 230 90 | poly 0,0 1,0 1,1 0,1 | name 0.5,0.5 G | poly 1.25,0 2.25,0 2.25,1 1.25,1 | name 1.75,0.5 B | poly 2.5,0 3.5,0 3.5,1 2.5,1 | name 3,0.5 G | poly 3.75,0 4.75,0 4.75,1 3.75,1 | name 4.25,0.5 B]] || One of the two patterns. The other starts with a boy.
+~check Of the $24$ ways to seat four people, one third alternate.
 = $8$
 ?? 2*2*2==8
 @@frq 7,9,10 | Multistage | Two suppliers
 A shop buys $65\%$ of its light bulbs from supplier A and $35\%$ from supplier B. Of the bulbs, $3\%$ from A and $8\%$ from B are faulty.
 (a) [2] Find the probability that a random bulb is faulty.
+~plan A faulty bulb comes from one supplier or the other.
 >> [[tree A 0.65 > F 0.03, F' 0.97 | B 0.35 > F 0.08, F' 0.92]] || F means faulty.
->> $P(F) = P(A)P(F \mid A) + P(B)P(F \mid B) = 0.65(0.03) + 0.35(0.08)$ || Add the two paths that end in "faulty". || M1
->> $= 0.0195 + 0.028 = 0.0475$ || Multiply, then add. || A1
+>> $0.65(0.03) + 0.35(0.08)$ || Add the two routes that end in F, for faulty. || M1
+~rule Tree diagram paths
+>> $= 0.0195 + 0.028 = 0.0475$ || Add the products. || A1
+~check The overall rate falls between $3\%$ and $8\%$, nearer to that of the larger supplier.
 = $0.0475$
 ?? near(0.0195+0.028,0.0475)
 (b) [2] A bulb is faulty. Find the probability that it came from B.
->> $P(B \mid F) = \dfrac{P(B)\,P(F \mid B)}{P(F)} = \dfrac{0.028}{0.0475}$ || Use Bayes' formula: the B path divided by both paths. || M1
->> $= 0.589 \; (0.589473\ldots)$ || Divide the numerator by the denominator. || A1
+~plan Among faulty bulbs only, find the share that B supplied.
+>> $\dfrac{0.028}{0.0475}$ || Put B's route over the faulty total. || M1
+~rule Bayes' formula
+>> $= 0.589 \; (0.589473\ldots)$ || Divide the two decimals. || A1
+~check B sells only $35\%$ of bulbs but supplies most faults, because its rate is higher.
 = $0.589$
 ?? near(0.028/0.0475,0.589)
 (c) [2] A customer buys $20$ random bulbs. Find the probability that exactly one is faulty.
->> $X \sim B(20, 0.0475)$, $\; P(X = 1) = \dbinom{20}{1}(0.0475)^1(0.9525)^{19}$ || Use the probability from part (a) as $p$. Use the formula, or Bpd with $x = 1$. || M1
->> $= 0.377 \; (0.376841\ldots)$ || Work out the value on the calculator. || A1
+~plan The answer to part (a) is now the chance of success for each bulb.
+>> $\dbinom{20}{1}(0.0475)(0.9525)^{19}$ || One faulty bulb and nineteen good ones. Bpd also works. || M1
+~rule Binomial probability | $n = 20$, $r = 1$, $p = 0.0475$
+>> $= 0.377 \; (0.376841\ldots)$ || Evaluate on the calculator. || A1
+~check Since $20 \times 0.0475 = 0.95$, about one fault is expected, so exactly one is likely.
 = $0.377$
 ?? near(bpdf(20,0.0475,1),0.377)
 (d) [3] Find the greatest number of bulbs a customer can buy so that the probability of **no** faulty bulbs is still at least $0.5$.
->> $(1 - 0.0475)^n = 0.9525^n \ge 0.5$ || No faulty bulbs means that all $n$ bulbs work. || M1
+~plan Every bulb must be good, and each extra bulb lowers that chance.
+>> $0.9525^n \ge 0.5$ || All $n$ bulbs work, each with chance $1 - 0.0475$. || M1
+~rule Complement rule | a bulb is faulty or not
+~rule Independent events | $n$ good bulbs together
 # Method 1: Test values
->> $0.9525^{14} = 0.506$ and $0.9525^{15} = 0.482$ || Use a table of $y = 0.9525^x$ around the boundary. || A1
->> $n = 14$ || This is the last whole number that works. || A1
+>> $0.9525^{14} = 0.506$ and $0.9525^{15} = 0.482$ || Tabulate around the boundary. || A1
+>> $n = 14$ || Fourteen is the last number that still works. || A1
 # Method 2: Logarithms
->> $n \log 0.9525 \ge \log 0.5$, so $n \le \dfrac{\log 0.5}{\log 0.9525} = 14.2 \; (14.2431\ldots)$ || Take logarithms. Dividing by $\log 0.9525$, which is negative, reverses the inequality. || A1
->> $n = 14$ || Round down, because $n$ is a whole number that is at most $14.2$. || A1
+>> $n \le \dfrac{\log 0.5}{\log 0.9525} = 14.2 \; (14.2431\ldots)$ || Dividing by a negative logarithm turns the inequality around. || A1
+~rule Power law of logarithms | the power $n$ comes to the front
+>> $n = 14$ || Round down to a whole number. || A1
+~check Buying $15$ already pushes the chance below one half.
 = $14$
 ?? near(0.9525**14,0.506) and near(0.9525**15,0.482)
 @@frq 8,10,11,12 | Multistage | Sorting oranges
 The diameter of an orange is normal with mean $7.4$ cm and standard deviation $0.5$ cm. Oranges with a diameter under $6.6$ cm are "small".
 (a) [1] Is the diameter discrete or continuous?
->> Continuous || Diameter is measured, and any value in an interval is possible. || A1
+~plan Ask whether a diameter is counted or measured.
+~skip rule: this names the type of variable
+>> Continuous || A diameter is measured, so any value in a range can occur. || A1
+~check Between $7.41$ cm and $7.42$ cm there are still other sizes.
 = Continuous
 ?? True
 (b) [2] Find the probability that an orange is small.
->> $X \sim N(7.4, 0.5^2)$, $\; P(X < 6.6)$ || Write the distribution and the probability. || M1
->> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd with lower $-10^{99}$, upper $6.6$, $\sigma = 0.5$ and $\mu = 7.4$. || A1
+~plan "Small" is the left tail below $6.6$ cm.
+>> $X \sim N(7.4, 0.5^2)$, $\; P(X < 6.6)$ || Let $X$ be the diameter. $N$ stands for normal. || M1
+>> $= 0.0548 \; (0.0547992\ldots)$ || Use Ncd from $-10^{99}$ to $6.6$ with $\sigma = 0.5$, $\mu = 7.4$. || A1
 >> [[normal 7.4 0.5 | -oo 6.6 | in 0.0548 | xl diameter (cm)]]
+~rule Area under a density curve
+~check The cut is $1.6$ standard deviations low, which leaves only a few percent.
 = $0.0548$
 ?? near(ncdf(-oo,6.6,7.4,0.5),0.0548)
 (c) [2] The largest $15\%$ of oranges are "extra large". Find the least diameter of an extra large orange.
->> $P(X > d) = 0.15$, so $P(X < d) = 0.85$ || The largest $15\%$ is on the right, so find the area on the left. || M1
->> $d = 7.92 \; (7.91821\ldots)$ cm || Use InvN with area $0.85$, $\sigma = 0.5$ and $\mu = 7.4$. || A1
+~plan The largest $15\%$ lie to the right, so $85\%$ lie to the left.
+>> $P(X < d) = 0.85$ || Let $d$ be the cut-off diameter. || M1
+~rule Complement rule | the event is being extra large
+>> $d = 7.92 \; (7.91821\ldots)$ cm || Use InvN with area $0.85$, $\sigma = 0.5$, $\mu = 7.4$. || A1
 >> [[normal 7.4 0.5 | 7.92 oo | in 15% | xl diameter (cm)]]
+~check The cut sits about one standard deviation above the mean.
 = $7.92$ cm
 ?? near(invn(0.85,7.4,0.5),7.92)
 (d) [3] A bag has $12$ random oranges. Find the probability that at least $3$ are extra large.
->> $Y \sim B(12, 0.15)$ || Now you count oranges. Each orange is one trial, and "extra large" is a success. || M1
->> $P(Y \ge 3) = 1 - P(Y \le 2) = 1 - 0.735818\ldots$ || Use the complement and Bcd. || M1
+~plan Each orange is a trial with a $0.15$ chance of being extra large.
+>> $Y \sim B(12, 0.15)$ || Let $Y$ count the extra large oranges. $B$ stands for binomial. || M1
+~rule Binomial probability | $n = 12$, $p = 0.15$
+>> $1 - P(Y \le 2) = 1 - 0.735818\ldots$ || Remove $0$, $1$ and $2$ using Bcd. || M1
+~rule Complement rule | the event is "at most $2$"
 >> $= 0.264 \; (0.264181\ldots)$ || Subtract. || A1
+~check With $1.8$ expected, three or more happens now and then, not usually.
 = $0.264$
 ?? near(1-bcdf(12,0.15,2),0.264)
