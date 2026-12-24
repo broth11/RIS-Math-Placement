@@ -114,6 +114,9 @@ Test for independence | $P(A \mid B) = P(A)$ | Independent means that knowing $B
 Expected number | $n \times P(A)$ | In the long run, $A$ happens in the fraction $P(A)$ of all trials.
 
 # Quadratics
+Focus of a parabola | $y = \dfrac{1}{4p}x^2$ has its focus at $(0, p)$ | Each point of the curve is as far from the focus as from the line $y = -p$, and squaring that condition gives this equation.
+Second differences | for equal steps in $x$, constant second differences mean a quadratic | In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before.
+Average rate of change | from $x = p$ to $x = q$: $\dfrac{f(q) - f(p)}{q - p}$ | It is the slope of the straight line that joins the two points of the graph.
 Axis of symmetry | $x = -\dfrac{b}{2a}$ | The two roots in the quadratic formula sit equally far on each side of $x = -\dfrac{b}{2a}$.
 Vertex form | $y = a(x - h)^2 + k$, with vertex $(h, k)$ | $(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there.
 

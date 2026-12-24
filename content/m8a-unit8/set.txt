@@ -1,95 +1,137 @@
 @@mcq 1 | Compare shapes
 Compared with the graph of $y = x^2$, the graph of $y = -3x^2$
 * is narrower and opens downward :: $|{-3}| > 1$ makes it narrower and the minus sign turns it over.
-- is wider and opens downward :: A wider graph needs $|a| < 1$.
-- is narrower and opens upward :: A negative $a$ opens downward.
-- moves down $3$ units :: Multiplying changes the shape, not the position of the vertex.
+- is wider and opens downward :: A wider graph needs $|a| < 1$. ::: Reasoned that a larger number spreads the curve, but it stretches it away from the axis.
+- is narrower and opens upward :: A negative $a$ opens downward. ::: Overlooked that the multiplier is negative.
+- moves down $3$ units :: Multiplying changes the shape, not the position of the vertex. ::: Treated multiplying by $-3$ like subtracting $3$.
+~plan Split the $-3$ into its size, $3$, and its sign.
 >> [[plot -4 4 -10 10 | 1,0,0 | -3,0,0]] || The dashed curve is y = −3x².
 >> $|a| = 3 > 1$ and $a < 0$ || Read the size and the sign of $a$.
+~rule Stretching a graph | size $3$ takes each point three times as far from the $x$-axis
+~rule Which way a parabola opens | the sign is negative, so it opens downward
+~check The point $(2, 4)$ on $y = x^2$ moves to $(2, -12)$.
 ?? abs(-3)>1
 @@mcq 2 | Find the focus
 The focus of $y = \dfrac{1}{12}x^2$ is
 * $(0, 3)$ :: $4p = 12$, so $p = 3$.
-- $(0, 12)$ :: $12$ is $4p$, not $p$.
-- $(3, 0)$ :: The focus is on the axis of symmetry, which is the $y$-axis.
-- $(0, \frac{1}{12})$ :: That is the value of $a$.
+- $(0, 12)$ :: $12$ is $4p$, not $p$. ::: Stopped at $4p$ without dividing by $4$.
+- $(3, 0)$ :: The focus is on the axis of symmetry, which is the $y$-axis. ::: Placed the focus on the $x$-axis, which is not this curve's axis of symmetry.
+- $(0, \frac{1}{12})$ :: That is the value of $a$. ::: The multiplier is $\dfrac{1}{4p}$, so it is not the height of the focus.
+~plan Call the height of the focus $p$. The number under $x^2$ is four times $p$.
 >> $y = \dfrac{1}{4p}x^2$, so $4p = 12$ || Compare with the standard form.
+~rule Focus of a parabola | $\dfrac{1}{4p} = \dfrac{1}{12}$
 >> $p = 3$, focus $(0, 3)$ || Divide by $4$.
+~check At $x = 6$ the curve is at height $3$, level with the focus and twice $3$ from the axis.
 ?? R(12,4)==3
 @@mcq 3 | Vertex
 The vertex of $y = 2x^2 - 7$ is
 * $(0, -7)$ :: The constant moves the vertex down $7$.
-- $(0, 7)$ :: The sign of the constant matters.
-- $(2, -7)$ :: The $2$ changes the width, not the vertex.
-- $(-7, 0)$ :: The constant moves the graph up or down.
+- $(0, 7)$ :: The sign of the constant matters. ::: Changed the sign of the constant.
+- $(2, -7)$ :: The $2$ changes the width, not the vertex. ::: The $2$ stretches the curve but leaves the vertex on the $y$-axis.
+- $(-7, 0)$ :: The constant moves the graph up or down. ::: Wrote the height as an $x$-coordinate.
+~plan Here $a$ is the multiplier $2$ and $c$ is the constant $-7$. The $x^2$ part is smallest at $x = 0$.
 >> $y = ax^2 + c$ has vertex $(0, c)$ || Read $c = -7$.
+~rule Shifting a graph | the $-7$ moves $y = 2x^2$ down $7$
+~check At $x = \pm 1$ the height is $-5$, above $-7$ on both sides.
 ?? 2*0**2-7==-7
 @@mcq 4 | Shift down
 The graph of $y = x^2 + 5$ is moved down $8$ units. The new equation is
 * $y = x^2 - 3$ :: $5 - 8 = -3$.
-- $y = x^2 + 13$ :: That moves the graph up.
-- $y = (x - 8)^2 + 5$ :: That moves the graph sideways.
-- $y = -8x^2 + 5$ :: That changes the shape.
+- $y = x^2 + 13$ :: That moves the graph up. ::: Added $8$, which lifts the graph.
+- $y = (x - 8)^2 + 5$ :: That moves the graph sideways. ::: Put the $8$ inside a bracket, which slides the graph to the right.
+- $y = -8x^2 + 5$ :: That changes the shape. ::: Multiplied by the size of the shift, which stretches and flips the graph.
+~plan Moving down takes the same amount off every output.
 >> $y = x^2 + 5 - 8 = x^2 - 3$ || Subtract $8$ from the output.
+~rule Shifting a graph | $f(x) - 8$ is $8$ lower than $f(x)$
+~check The vertex goes from height $5$ to height $-3$, a drop of $8$.
 ?? 5-8==-3
 @@mcq 5 | Axis of symmetry
 The axis of symmetry of $y = 3x^2 - 12x + 1$ is
 * $x = 2$ :: $-\dfrac{-12}{2(3)} = 2$.
-- $x = -2$ :: There is a minus sign in the formula and $b$ is negative.
-- $x = 4$ :: Divide by $2a = 6$.
-- $x = 1$ :: That is the constant term.
+- $x = -2$ :: There is a minus sign in the formula and $b$ is negative. ::: Used $\dfrac{b}{2a}$ and left out the minus sign of the formula.
+- $x = 4$ :: Divide by $2a = 6$. ::: Divided $12$ by $a$ only.
+- $x = 1$ :: That is the constant term. ::: Read the constant, which only raises or lowers the curve.
+~plan Only the coefficients of $x^2$ and $x$ place the axis.
 >> $x = -\dfrac{b}{2a} = -\dfrac{-12}{2(3)} = 2$ || Substitute $a = 3$ and $b = -12$.
+~rule Axis of symmetry | $a = 3$, $b = -12$
+~check The inputs $0$ and $4$ both give $1$, and $2$ is halfway between them.
 ?? R(12,6)==2
 @@mcq 6 | Which model
 For $x = 1, 2, 3, 4$ the values of $y$ are $5, 10, 20, 40$. The best model is
 * exponential :: Each value is twice the one before.
-- linear :: The differences $5, 10, 20$ are not constant.
-- quadratic :: The second differences $5, 10$ are not constant.
-- none of these :: There is a constant ratio.
+- linear :: The differences $5, 10, 20$ are not constant. ::: A straight line needs equal differences.
+- quadratic :: The second differences $5, 10$ are not constant. ::: Second differences that keep changing rule out a parabola.
+- none of these :: There is a constant ratio. ::: The table doubles at each step, which is a very regular pattern.
+~plan Try ratios when the differences grow along with the values.
 >> [[plot 0 5 0 45 | dots 1,5 2,10 3,20 4,40]] || The curve climbs faster and faster.
 >> $\dfrac{10}{5} = \dfrac{20}{10} = \dfrac{40}{20} = 2$ || Check the ratios of the values.
+~rule Exponential function | the multiplier is $2$
+~check The formula $2.5 \cdot 2^x$ gives $5$ at $x = 1$ and $40$ at $x = 4$.
 ?? R(10,5)==R(20,10)==R(40,20)
 @@frq 1 | Basic | Graph a parabola
 (a) [3] Graph $y = \dfrac12 x^2$ and compare it with $y = x^2$.
+~plan Use even inputs, so that halving their squares gives whole numbers.
 >> Points $(0, 0)$, $(\pm 2, 2)$, $(\pm 4, 8)$ || Make a table of values. || M1
 >> [[plot -5 5 -1 10 | 0.5,0,0 | 1,0,0 | pt 4,8 e (4, 8) | pt -4,8 w (−4, 8)]] || Draw a smooth curve through the points. The dashed curve is y = x². || A1
 >> It is wider than $y = x^2$, with the same vertex and direction || Compare the two curves. || A1
+~rule Stretching a graph | the $\dfrac12$ halves every height
+~check At $x = 4$ the old curve would be at $16$, double the new height of $8$.
 = Wider than $y = x^2$
 ?? R(1,2)*16==8
 @@frq 2 | On-level | From the focus
 (a) [3] A parabola has its vertex at the origin and focus $(0, -5)$. Write its equation and say which way it opens.
+~plan The focus is $(0, p)$, so $p$ is its height, which is negative here. Its sign also gives the direction.
 >> $p = -5$ || Read $p$ from the focus. || M1
 >> $y = -\dfrac{1}{20}x^2$ || Use $y = \dfrac{1}{4p}x^2$. || A1
+~rule Focus of a parabola | $4p = 4(-5) = -20$
 >> It opens downward, because the focus is below the vertex || Compare the focus with the vertex. || A1
->> [[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus]]
+~rule Which way a parabola opens | the multiplier is negative
+>> [[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus (0, p), p = −5]]
+~check The point $(10, -5)$ is on the curve, $10$ from the focus and $10$ below the line $y = 5$.
 = $y = -\dfrac{1}{20}x^2$, opening downward
 ?? 4*(-5)==-20
 @@frq 3 | On-level | Move it down
 (a) [3] Graph $y = x^2 - 4$ and give its zeros.
+~plan Draw the basic parabola moved down, then read where it meets the $x$-axis.
 >> Move the graph of $y = x^2$ down $4$ units || Use the constant $-4$. || M1
+~rule Shifting a graph | $x^2 - 4$ is $x^2$ lowered by $4$
 >> [[plot -5 5 -5 6 | 1,0,-4 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0) | pt 0,-4 se (0, −4)]] || The vertex is (0, −4). || A1
 >> Zeros $x = -2$ and $x = 2$ || Read where the graph meets the $x$-axis. || A1
+~rule Zeros of a function | they are the $x$-intercepts
+~check Algebra agrees, since $x^2 - 4 = (x - 2)(x + 2)$.
 = $x = -2$ and $x = 2$
 ?? 2**2-4==0 and (-2)**2-4==0
 @@frq 4 | On-level | Reflect and shift
 (a) [3] Describe how to get $y = -x^2 + 6$ from $y = x^2$, and give the range.
+~plan Deal with the sign first and the constant second, in the order the formula applies them.
 >> Reflect in the $x$-axis || The minus sign turns the graph over. || A1
+~rule Reflection in the x-axis | $x^2$ becomes $-x^2$
 >> Then move up $6$ units || The constant shifts the graph. || A1
+~rule Shifting a graph | adding $6$ lifts every point
 >> Range $y \le 6$ || The vertex $(0, 6)$ is the highest point. || A1
+~rule A square is never negative | so $6 - x^2$ is at most $6$
 >> [[plot -5 5 -6 8 | -1,0,6 | 1,0,0 | pt 0,6 ne (0, 6)]] || The dashed curve is y = x².
+~check Follow $(3, 9)$ on $y = x^2$: flipped it is at $-9$, lifted it is at $-3$, and $-3^2 + 6 = -3$.
 = Reflect in the $x$-axis, move up $6$; $y \le 6$
 ?? -0+6==6
 @@frq 5 | On-level | Key features
 Let $y = x^2 - 6x + 5$.
 (a) [2] Find the axis of symmetry and the vertex.
+~plan Use the coefficients for the axis, then evaluate there to get the vertex.
 >> $x = -\dfrac{b}{2a} = -\dfrac{-6}{2(1)} = 3$ || Substitute $a = 1$ and $b = -6$. || M1
+~rule Axis of symmetry | $a = 1$, $b = -6$
 >> $9 - 18 + 5 = -4$, vertex $(3, -4)$ || Put $x = 3$ into the equation. || A1
+~check Rewritten as $(x - 3)^2 - 4$, the vertex can be read straight off.
 = $x = 3$, $(3, -4)$
 ?? 9-18+5==-4
 (b) [2] Give the $y$-intercept and the range.
+~plan The $y$-intercept is the constant, and the range starts at the height of the vertex.
 >> $y$-intercept $5$ || Put $x = 0$ into the equation. || A1
+~rule Intercepts | on the $y$-axis $x = 0$
 >> Range $y \ge -4$ || The parabola opens upward. || A1
+~rule Which way a parabola opens | $a = 1$ is positive, so the vertex is the lowest point
 >> [[plot -1 7 -5 7 | 1,-6,5 | pt 3,-4 s (3, −4) | pt 0,5 e (0, 5)]]
+~check No input can go under $-4$, because $(x - 3)^2 - 4$ only adds a square to it.
 = $5$ and $y \ge -4$
 ?? 0-0+5==5
 @@frq 6 | On-level | Spot the model
@@ -97,12 +139,18 @@ Let $y = x^2 - 6x + 5$.
 | $y$ ¦ 3 ¦ 12 ¦ 27 ¦ 48
 
 (a) [2] Is the function linear, exponential or quadratic? Explain.
+~plan Subtract neighbors twice and see which row stays fixed.
 >> Differences $9, 15, 21$, second differences $6, 6$ || Take differences twice. || M1
 >> Quadratic, because the second differences are constant || Name the model. || R1
+~rule Second differences | they stay at $6$
+~check The ratios are $4$, $2.25$ and about $1.8$, so they are unequal and the table is not exponential.
 = Quadratic
 ?? 12-3==9 and 27-12==15 and 48-27==21
 (b) [1] Write its equation.
+~plan One column fixes the multiplier in $y = ax^2$, and another tests it.
 >> $y = 3x^2$ || Check $3 = a(1)^2$ gives $a = 3$. || A1
+~skip rule: fitting one number to the form $ax^2$
+~check The last column fits too, since $3 \times 4^2 = 48$.
 = $y = 3x^2$
 ?? [3*n**2 for n in [1,2,3,4]]==[3,12,27,48]
 @@frq 3,5 | Multistage | A water jet
@@ -111,18 +159,27 @@ The height $y$ m of water from a fountain, $x$ m from the nozzle, is $y = -0.5x^
 [[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | xl x (m) | yl y (m)]]
 
 (a) [2] Find the axis of symmetry.
->> $x = -\dfrac{b}{2a} = -\dfrac{3}{2(-0.5)}$ || Substitute $a = -0.5$ and $b = 3$. || M1
+~plan The axis comes straight from the two coefficients, even when one is a decimal.
+>> $x = -\dfrac{3}{2(-0.5)}$ || Substitute $a = -0.5$ and $b = 3$. || M1
+~rule Axis of symmetry | $a = -0.5$, $b = 3$
 >> $x = 3$ || Work out the value. || A1
+~check The water is $4$ m high at both $x = 2$ and $x = 4$.
 = $x = 3$
 ?? -3/(2*(-0.5))==3
 (b) [2] Find the greatest height of the water.
+~plan The water is highest on the axis of symmetry, so find the height at $x = 3$.
 >> $y = -0.5(3)^2 + 3(3)$ || Put $x = 3$ into the equation. || M1
+~rule Vertex of a parabola | it opens downward, so the vertex is the top
 >> $4.5$ m || Work out the value. || A1
+~check This beats the $4$ m reached one meter to either side.
 = $4.5$ m
 ?? -R(1,2)*9+9==R(9,2)
 (c) [2] How far from the nozzle does the water land?
+~plan Landing means height $0$, and factoring shows both places where that happens.
 >> $-0.5x(x - 6) = 0$ || The height is zero at the ground. Factor. || M1
+~rule Zero product property | $x = 0$ or $x - 6 = 0$
 >> $6$ m || The other root, $x = 0$, is the nozzle. || A1
+~check The zeros $0$ and $6$ have the axis $x = 3$ exactly halfway between them.
 = $6$ m
 ?? -R(1,2)*36+18==0
 @@frq 1,2 | Multistage | A satellite dish
@@ -131,17 +188,27 @@ The cross-section of a dish is the parabola $y = \dfrac{1}{40}x^2$, in centimete
 [[plot -35 35 -4 28 | fn x^2/40 ; -30 30 | seg -30,22.5 30,22.5 | tag 0,23 n 60 cm]]
 
 (a) [2] Find the focus, where the receiver is placed.
->> $4p = 40$, so $p = 10$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
->> Focus $(0, 10)$ || The focus is $p$ units above the vertex. || A1
+~plan The receiver goes at the focus, and the number under $x^2$ is four times the focus height.
+>> $4 \times (\text{focus height}) = 40$, so it is $10$ || Compare with the focus form. || M1
+~rule Focus of a parabola | $\dfrac{1}{40}$ is $1$ divided by $4$ times the focus height
+>> Focus $(0, 10)$ || The focus is $10$ units above the vertex. || A1
+~check At $x = 20$ the curve reaches height $10$, level with the focus and twice $10$ from the axis.
 = $(0, 10)$
 ?? R(40,4)==10
 (b) [2] How deep is the dish?
+~plan The rim is $30$ cm from the middle, which is half of the $60$ cm width.
 >> $y = \dfrac{1}{40}(30)^2$ || The rim is $30$ cm each side of the middle. || M1
+~rule Symmetry of a parabola | the axis halves the width
 >> $22.5$ cm || Work out the value. || A1
+~check Dividing $900$ by $40$ gives $22$ with $20$ left over, which is half of $40$.
 = $22.5$ cm
 ?? R(900,40)==R(45,2)
 (c) [2] How far below the rim is the receiver?
+~plan Both heights are measured from the bottom of the dish, so subtract them.
 >> $22.5 - 10$ || Subtract the height of the focus from the depth. || M1
 >> $12.5$ cm || Work out the difference. || A1
+>> [[plot -35 35 -4 28 | fn x^2/40 ; -30 30 | seg -30,22.5 30,22.5 | pt 0,10 e focus (0, 10) | tag 0,23 n rim at 22.5 cm]] || The receiver is inside the dish, below the rim.
+~skip rule: one subtraction of two heights
+~check The receiver's $10$ cm plus the $12.5$ cm gap brings you back to the rim at $22.5$ cm.
 = $12.5$ cm
 ?? R(45,2)-10==R(25,2)

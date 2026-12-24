@@ -3,38 +3,54 @@ See how the number $a$ changes the shape and direction of a parabola.
 @@mcq Definition
 The graph of $y = x^2$ is a
 * parabola with vertex $(0, 0)$ :: It is symmetric about the $y$-axis.
-- line through the origin :: A squared term gives a curve.
-- V shape :: That is $y = |x|$.
-- curve that is always falling :: It falls, then rises.
+- line through the origin :: A squared term gives a curve. ::: A line needs equal rises for equal steps, and squares do not give that.
+- V shape :: That is $y = |x|$. ::: A V has two straight arms and a sharp corner, while this curve is rounded.
+- curve that is always falling :: It falls, then rises. ::: It falls only to the left of the vertex and climbs on the right.
+~plan A few points show the shape, because opposite inputs have the same square.
 >> [[plot -4 4 -1 9 | fn x^2 | pt 0,0 se (0, 0)]]
 >> Vertex $(0,0)$, axis $x = 0$ || Recall the basic parabola.
+~skip rule: this is the name and shape of a graph to know
+~check $(-3)^2$ and $3^2$ are both $9$, so the two sides mirror each other.
 @@mcq Key idea
 Compared with $y = x^2$, the graph of $y = -3x^2$ is
 * narrower and opens downward :: $|a| = 3 > 1$ and $a < 0$.
-- wider and opens downward :: A larger $|a|$ makes it narrower.
-- narrower and opens upward :: A negative $a$ opens downward.
-- shifted down $3$ :: That is $y = x^2 - 3$.
+- wider and opens downward :: A larger $|a|$ makes it narrower. ::: Thought a bigger number spreads the curve, when it makes it drop faster.
+- narrower and opens upward :: A negative $a$ opens downward. ::: Ignored the minus sign, which turns every height negative.
+- shifted down $3$ :: That is $y = x^2 - 3$. ::: Treated the multiplier $-3$ as a number taken away.
+~plan The number in front of $x^2$ does two jobs: its size sets the width and its sign sets the direction.
 >> [[plot -4 4 -9 9 | fn -3x^2 | fd x^2]] || The dashed curve is y = x².
 >> $|a| > 1$: narrower; $a < 0$: down || Look at the size and sign of $a$.
+~rule Stretching a graph | $|-3| = 3 > 1$, so each height is three times as far from the axis
+~rule Which way a parabola opens | $a = -3$ is negative
+~check At $x = 1$ the new graph is at $-3$: below the axis, and three times as far from it as $y = x^2$.
 @@mcq Common mistake
 A student says $y = \dfrac13 x^2$ is narrower than $y = x^2$ because of the fraction. What is true?
 * It is wider :: At $x = 3$: $3$ compared with $9$.
-- It is narrower :: Its $y$-values are smaller.
-- It is the same shape :: The factor changes the shape.
-- It opens downward :: $\tfrac13$ is positive.
+- It is narrower :: Its $y$-values are smaller. ::: Small outputs give a low, spread-out curve, not a tight one.
+- It is the same shape :: The factor changes the shape. ::: Any multiplier other than $1$ or $-1$ changes how fast the curve rises.
+- It opens downward :: $\tfrac13$ is positive. ::: Read the fraction as if it were negative, but only a minus sign turns a parabola over.
+~plan Test one input in both graphs, then decide what a lower height does to the width.
 >> [[plot -5 5 -1 9 | fn 1/3*x^2 | fd x^2]] || The solid curve, y = ⅓x², is wider than the dashed curve, y = x².
 >> $\dfrac13 (3)^2 = 3 < 9$ || Compare the values at one $x$.
+~rule Stretching a graph | $0 < \dfrac13 < 1$, so every height shrinks to a third
+~check To reach height $3$, $y = x^2$ needs $x$ of only about $1.7$, but this graph needs $x = 3$.
 ?? R(1,3)*9<9
 @@frq Basic | Table and graph
 Let $y = 2x^2$.
 (a) [2] Complete a table for $x = -2, -1, 0, 1, 2$.
+~plan Follow the order of operations for each input: square first, then double.
 >> $8, 2, 0$ || Square $x$ first, then double. || M1
 >> $2, 8$ || Use the symmetry. || A1
+~rule Symmetry of a parabola | inputs $-1$ and $1$ give equal heights, and so do $-2$ and $2$
 >> [[plot -4 4 -1 10 | fn 2x^2 | dots -2,8 -1,2 0,0 1,2 2,8]]
+~check Moving out from the middle, the values climb by $2$ and then by $6$. A line would climb by equal steps.
 = $8, 2, 0, 2, 8$
 ?? [2*x*x for x in [-2,-1,0,1,2]]==[8,2,0,2,8]
 (b) [1] Does it open up or down?
+~plan The sign of the number on $x^2$ decides the direction.
 >> Up, since $a = 2 > 0$ || Read the sign of $a$. || A1
+~rule Which way a parabola opens | $a = 2$ is positive
+~check The table agrees, since both end values, $8$, are higher than the middle value $0$.
 = Up
 ?? 2>0
 @@frq On-level | Find a
@@ -42,26 +58,39 @@ Let $y = 2x^2$.
 [[plot -5 5 -2 10 | 0.5,0,0 | @ 0,0 4,8]]
 
 (a) [2] The graph is $y = ax^2$. Find $a$.
+~plan One point on the curve is enough, because $a$ is the only unknown.
 >> $8 = a(4)^2$ || Substitute the marked point. || M1
 >> $a = \dfrac12$ || Divide by $16$. || A1
+~skip rule: a point on a graph satisfies its equation
+~check The sign is positive, as an upward curve requires, and $\dfrac12 \times 16$ gives back $8$.
 = $a = \tfrac12$
 ?? R(1,2)*16==8
 (b) [2] Find $y$ when $x = -6$.
+~plan Use the value of $a$ from part (a) and keep the negative input in brackets.
 >> $y = \dfrac12 (-6)^2$ || Substitute, keeping the brackets. || M1
 >> $18$ || Work out the value. || A1
+~skip rule: substitution into the equation just found
+~check The input $6$ is $1.5$ times $4$, so the height should be $1.5^2 = 2.25$ times $8$, which is $18$.
 = $18$
 ?? R(1,2)*36==18
 @@frq Advanced | Compare
 (a) [3] The graph of $y = ax^2$ passes through $(-3, -6)$. Find $a$ and describe the graph compared with $y = x^2$.
+~plan Find $a$ from the point, then read two things from it: its sign and its size.
 >> $-6 = 9a$, so $a = -\dfrac23$ || Substitute the point. || M1
 >> Opens downward || Since $a < 0$. || A1
+~rule Which way a parabola opens | $a = -\dfrac23$ is negative
 >> Wider, since $|a| < 1$ || Compare the size of $a$ with $1$. || R1
+~rule Stretching a graph | $|a| = \dfrac23$ flattens the curve
 >> [[plot -5 5 -9 6 | fn -2/3*x^2 | fd x^2 | pt -3,-6 w (−3, −6)]] || The dashed curve is y = x².
+~check The graph of $y = x^2$ is $9$ from the axis at $x = -3$, while this one is only $6$ from it, on the other side.
 = $a = -\tfrac23$
 ?? R(-2,3)*9==-6
 (b) [2] Find the average rate of change of $y = ax^2$ from $x = 0$ to $x = 3$.
+~plan A rate of change compares how far $y$ moves with how far $x$ moves. By symmetry, $x = 3$ has the same height as $x = -3$.
 >> $\dfrac{-6 - 0}{3 - 0}$ || Divide the change in $y$ by the change in $x$. || M1
+~rule Average rate of change | the heights are $-6$ at $x = 3$ and $0$ at $x = 0$
 >> $-2$ || Work out. || A1
+~check Three steps of $-2$ from the vertex reach $-6$, the height of the curve at $x = 3$.
 = $-2$
 ?? R(-6,3)==-2
 
@@ -73,40 +102,56 @@ A parabola with vertex $(0, 0)$ and focus $(0, p)$ has equation
 [[plot -6 6 -3 6 | noxt | noyt | fn x^2/8 | pt 0,2 ne focus (0, p) | tag 0,0 se vertex]]
 
 * $y = \dfrac{1}{4p} x^2$ :: The focus and $a$ are linked by $a = \tfrac{1}{4p}$.
-- $y = 4p x^2$ :: The $4p$ goes in the denominator.
-- $y = p x^2$ :: There is a factor of $4$.
-- $y = x^2 + p$ :: That shifts the vertex.
+- $y = 4p x^2$ :: The $4p$ goes in the denominator. ::: Put $4p$ on top, so the curve would get narrower as the focus moved away.
+- $y = p x^2$ :: There is a factor of $4$. ::: Used $p$ itself as the multiplier and lost the $4$.
+- $y = x^2 + p$ :: That shifts the vertex. ::: Added $p$ to the output, which moves the vertex off the origin.
+~plan The focus sits on the axis, and its height $p$ fixes how wide the bowl is.
 >> $a = \dfrac{1}{4p}$ || Recall the focus formula.
+~rule Focus of a parabola | in $y = ax^2$ the multiplier is $a = \dfrac{1}{4p}$
+~check At height $y = p$ the equation gives $x = \pm 2p$, and such a point is $2p$ from both the focus and the line $y = -p$.
 @@mcq Key idea
 Where is the focus of $y = \dfrac{1}{8} x^2$?
 * $(0, 2)$ :: $\tfrac{1}{4p} = \tfrac18$ gives $p = 2$.
-- $(0, 8)$ :: Solve $4p = 8$.
-- $(0, \tfrac18)$ :: That is $a$, not $p$.
-- $(2, 0)$ :: The focus is on the $y$-axis.
+- $(0, 8)$ :: Solve $4p = 8$. ::: Took $8$ to be $p$, but $8$ is $4p$.
+- $(0, \tfrac18)$ :: That is $a$, not $p$. ::: Copied the multiplier, although the focus height has to be worked out from it.
+- $(2, 0)$ :: The focus is on the $y$-axis. ::: Put the focus sideways, off the axis of symmetry.
+~plan Match $\dfrac18$ with $\dfrac{1}{4p}$ and solve for the focus height $p$.
 >> [[plot -8 8 -3 9 | fn x^2/8 | pt 0,2 ne (0, 2)]] || The focus is inside the curve, 2 units above the vertex.
 >> $4p = 8$, so $p = 2$ || Match the formula.
+~rule Focus of a parabola | $\dfrac{1}{4p} = \dfrac18$
+~check The point $(4, 2)$ is on the curve: it is $4$ from $(0, 2)$ and $4$ above the line $y = -2$.
 ?? R(1,4*2)==R(1,8)
 @@mcq Conclusion
 The focus of a parabola moves farther from the vertex. The parabola becomes
 * wider :: $a = \tfrac{1}{4p}$ gets smaller.
-- narrower :: A larger $p$ gives a smaller $a$.
-- a line :: It stays a parabola.
-- turned downward :: The focus is still above.
+- narrower :: A larger $p$ gives a smaller $a$. ::: Got the link backwards, since $p$ is in the denominator of $\dfrac{1}{4p}$.
+- a line :: It stays a parabola. ::: However far the focus goes, the equation still has a squared term.
+- turned downward :: The focus is still above. ::: A focus above the vertex always goes with a curve that opens upward.
+~plan Follow what happens to $a = \dfrac{1}{4p}$ as the focus height $p$ grows.
 >> [[plot -6 6 -1 8 | fn x^2/4 | fd x^2/12 | pt 0,1 e | pt 0,3 e]] || The solid curve has focus (0, 1). The dashed curve has focus (0, 3) and is wider.
 >> Larger $p$ means smaller $a$ || Link $p$ and $a$.
+~rule Focus of a parabola | $p$ is in the denominator of $a$
+~rule Stretching a graph | a smaller positive $a$ flattens the curve
+~check Moving the focus from height $1$ to height $3$ lowers the curve at $x = 6$ from $9$ to $3$.
 @@frq Basic | Write the equation
 (a) [2] Write the parabola with vertex $(0,0)$ and focus $(0, 6)$.
->> $a = \dfrac{1}{4(6)}$ || Use $a = \tfrac{1}{4p}$. || M1
+~plan The focus gives its height $p$ at once, and $p$ gives the multiplier of $x^2$.
+>> Number on $x^2$: $\dfrac{1}{4(6)}$ || Use $a = \tfrac{1}{4p}$. || M1
+~rule Focus of a parabola | $p = 6$
 >> $y = \dfrac{1}{24} x^2$ || Write the equation. || A1
 >> [[plot -14 14 -3 11 | fn x^2/24 | pt 0,6 ne (0, 6)]]
+~check At height $6$ the equation gives $x^2 = 144$, so the curve is $12$ from the axis, twice the focus height.
 = $y = \tfrac{1}{24}x^2$
 ?? R(1,4*6)==R(1,24)
 @@frq On-level | Find the focus
 (a) [3] Find the focus of $y = \dfrac{5}{12} x^2$.
+~plan Call the height of the focus $p$. The multiplier is a fraction, so flip both sides to free $p$.
 >> $\dfrac{1}{4p} = \dfrac{5}{12}$ || Match the coefficient. || M1
+~rule Focus of a parabola | the multiplier of $x^2$ is $\dfrac{5}{12}$
 >> $4p = \dfrac{12}{5}$ || Take reciprocals. || M1
 >> Focus $\left(0, \dfrac35\right)$ || Divide by $4$. || A1
->> [[plot -4 4 -1 5 | fn 5/12*x^2 | pt 0,0.6 ne (0, ⅗)]]
+>> [[plot -4 4 -1 5 | fn 5/12*x^2 | pt 0,0.6 ne (0, p) = (0, ⅗)]]
+~check Put $p = \dfrac35$ back: $4p = 2.4$ and $\dfrac{1}{2.4} = \dfrac{5}{12}$.
 = $(0, \tfrac35)$
 ?? R(1,4)/R(3,5)==R(5,12)
 @@frq Advanced | A solar cooker
@@ -115,15 +160,21 @@ A solar cooker is a parabolic bowl with vertex at the origin. The pot sits at th
 [[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot (0, 25) | xl x (cm) | yl y (cm)]]
 
 (a) [2] Write the equation of the bowl.
->> $a = \dfrac{1}{4(25)} = \dfrac{1}{100}$ || Use $a = \tfrac{1}{4p}$. || M1
+~plan The pot is at the focus, so its height of $25$ cm fixes the shape of the bowl.
+>> Number on $x^2$: $\dfrac{1}{4(25)} = \dfrac{1}{100}$ || Use the focus height in the focus formula. || M1
+~rule Focus of a parabola | the distance from the vertex to the focus is $25$
 >> $y = \dfrac{1}{100} x^2$ || Write the equation. || A1
+~check At the pot's height, $y = 25$, the equation gives $x = \pm 50$, which is twice the focus distance.
 = $y = \tfrac{1}{100}x^2$
 ?? R(1,100)==R(1,4*25)
 (b) [3] The bowl is $80$ cm wide. How deep is it?
+~plan The depth is the height of the rim, and the rim is half the width from the axis.
 >> Half the width is $40$ cm || The bowl is symmetric. || M1
+~rule Symmetry of a parabola | the axis runs down the middle of the bowl
 >> $y = \dfrac{1600}{100}$ || Substitute $x = 40$. || M1
 >> $16$ cm || Work out the value. || A1
 >> [[plot -50 50 -5 35 | fn x^2/100 ; -40 40 | pt 0,25 e pot | guide -40,16 40,16 | pt 40,16 ne (40, 16) | xl x (cm) | yl y (cm)]] || The edge of the bowl is 40 cm from the axis.
+~check A bowl $16$ cm deep has its rim below the pot, which sits at $25$ cm, as the picture shows.
 = $16$ cm
 ?? R(1600,100)==16
 
@@ -132,62 +183,89 @@ Shift a parabola up or down and find where it crosses the axes.
 @@mcq Key idea
 How does the graph of $y = x^2 - 7$ compare with $y = x^2$?
 * It is shifted down $7$ :: Every $y$-value is $7$ less.
-- It is shifted up $7$ :: Subtracting lowers it.
-- It is shifted right $7$ :: The change is to the output.
-- It is narrower :: $a$ is still $1$.
+- It is shifted up $7$ :: Subtracting lowers it. ::: Taking $7$ from an output lowers the point instead of raising it.
+- It is shifted right $7$ :: The change is to the output. ::: A sideways move needs the change inside the square, as in $(x - 7)^2$.
+- It is narrower :: $a$ is still $1$. ::: Only a number that multiplies $x^2$ can change the width.
+~plan The $-7$ is applied after squaring, so it acts on the height only.
 >> [[plot -5 5 -8 6 | fn x^2-7 | fd x^2 | arr 0,0 0,-6.6]] || Every point of the dashed curve y = x² moves down 7.
->> $c = -7$ moves the graph down || Look at the constant.
+>> The constant $-7$ moves the graph down || Look at the constant.
+~rule Shifting a graph | every output of $x^2$ has $7$ taken off
+~check The vertex drops from $(0, 0)$ to $(0, -7)$, and $(2, 4)$ drops to $(2, -3)$.
 @@mcq First step
 To find the $x$-intercepts of $y = x^2 - 9$,
 * set $y = 0$ and solve $x^2 = 9$ :: Then $x = \pm 3$.
-- set $x = 0$ :: That gives the $y$-intercept.
-- halve $9$ :: A square root is needed.
-- add $9$ to $x$ :: Solve $x^2 = 9$.
+- set $x = 0$ :: That gives the $y$-intercept. ::: $x = 0$ is the $y$-axis, so that finds where the curve crosses it.
+- halve $9$ :: A square root is needed. ::: Halving undoes doubling, not squaring.
+- add $9$ to $x$ :: Solve $x^2 = 9$. ::: The $9$ is added to both sides of the equation, not to $x$ itself.
+~plan A point on the $x$-axis has height $0$, so put $y = 0$.
 >> [[plot -5 5 -10 6 | fn x^2-9 | pt -3,0 ne (−3, 0) | pt 3,0 nw (3, 0)]]
 >> $x^2 - 9 = 0$ || Set the output to zero.
+~rule Intercepts | on the $x$-axis $y = 0$
+~check Both $3^2 - 9$ and $(-3)^2 - 9$ come to $0$.
 ?? 3**2-9==0 and (-3)**2-9==0
 @@mcq Common mistake
 A student says $y = -x^2 - 1$ crosses the $x$-axis twice. What is true?
 * It never crosses: its highest point is $(0, -1)$ :: $-x^2 - 1 < 0$ for all $x$.
-- It crosses once :: The vertex is below the axis.
-- It crosses at $\pm 1$ :: At $x = 1$, $y = -2$.
-- It crosses at $0$ :: At $x = 0$, $y = -1$.
+- It crosses once :: The vertex is below the axis. ::: A single touch needs the vertex on the axis, and this vertex is at height $-1$.
+- It crosses at $\pm 1$ :: At $x = 1$, $y = -2$. ::: At $x = 1$ and $x = -1$ the height is $-2$, not $0$.
+- It crosses at $0$ :: At $x = 0$, $y = -1$. ::: Putting $x = 0$ gives the crossing with the other axis.
+~plan Find the greatest height the curve reaches and compare it with the $x$-axis.
 >> [[plot -4 4 -8 3 | fn -x^2-1 | tag 0.1,-1 n (0, −1)]]
 >> $-x^2 - 1 \le -1$ || Find the largest value.
+~rule A square is never negative | so $-x^2$ is never positive
+~check Setting $y = 0$ would need $x^2 = -1$, which no real number satisfies.
 @@frq Basic | Vertex and intercept
 Let $y = x^2 + 3$.
 (a) [2] Give the vertex and the $y$-intercept.
+~plan With no $x$ term, the curve is $y = x^2$ moved straight up or down.
 >> Vertex $(0, 3)$ || A parabola $ax^2 + c$ has vertex $(0, c)$. || A1
+~rule Shifting a graph | $x^2 + 3$ lifts $y = x^2$ by $3$
 >> $y$-intercept $3$ || Set $x = 0$. || A1
+~rule Intercepts | on the $y$-axis $x = 0$
 >> [[plot -4 4 -1 11 | fn x^2+3 | pt 0,3 se (0, 3)]]
+~check Other inputs give more than $3$, for example $y = 4$ at $x = 1$, so $(0, 3)$ is the lowest point.
 = $(0, 3)$, $3$
 ?? 0**2+3==3
 @@frq On-level | Zeros
 Let $y = -2x^2 + 8$.
 (a) [3] Find the $x$-intercepts.
+~plan The $x$-intercepts are where the height is $0$. Get $x^2$ alone before taking roots.
 >> $-2x^2 + 8 = 0$ || Set $y = 0$. || M1
+~rule Intercepts | on the $x$-axis $y = 0$
 >> $x^2 = 4$ || Subtract $8$ and divide by $-2$. || M1
 >> $x = \pm 2$ || Take both square roots. || A1
+~rule Solving with even powers | $x^2 = 4$ has a positive and a negative root
+~check Factored, $-2(x - 2)(x + 2)$ is zero at exactly these two inputs.
 = $x = \pm 2$
 ?? -2*4+8==0
 (b) [2] State the maximum value and the range.
+~plan The curve opens downward, so its vertex is the top and no output goes higher.
 >> Maximum $8$ at $x = 0$ || The graph opens downward. || A1
+~rule Which way a parabola opens | $a = -2$ is negative
 >> $y \le 8$ || All outputs are at most $8$. || A1
+~rule Domain and range | the range lists the outputs
 >> [[plot -4 4 -6 10 | fn -2x^2+8 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0) | pt 0,8 ne (0, 8)]]
+~check The values at $x = 1$ and $x = 3$ are $6$ and $-10$, both under the top.
 = $8$, $y \le 8$
 ?? -2*0+8==8
 @@frq Advanced | A dropped ball
 A ball is dropped from $80$ m. Its height after $t$ seconds is $h = 80 - 5t^2$.
 (a) [2] When does it hit the ground?
+~plan The ground is height $0$, so find the time at which $h = 0$.
 >> $80 - 5t^2 = 0$, so $t^2 = 16$ || Set $h = 0$. || M1
 >> $t = 4$ s || Time is positive. || A1
+~rule Solving with even powers | $t = \pm 4$, and only the positive time fits
+~check The distance fallen in $4$ seconds is $5 \times 16 = 80$ m, the whole starting height.
 = $4$ s
 ?? 80-5*16==0
 (b) [3] Find the domain and range that make sense.
+~plan The formula accepts any $t$, but the story only runs from the drop to the landing.
 >> $0 \le t \le 4$ || From release to landing. || A1
+~rule Domain and range | the domain is the set of times that happen
 >> $0 \le h \le 80$ || From the ground to the start. || A1
 >> Negative times and heights have no meaning here || Explain the limits. || R1
 >> [[plot 0 5 0 90 | fn 80-5x^2 ; 0 4 | pt 0,80 ne (0, 80) | pt 4,0 ne (4, 0) | xl time (s) | yl height (m)]]
+~check Past the landing, at $t = 5$, the formula would give $-45$ m, a position under the ground.
 = $0 \le t \le 4$, $0 \le h \le 80$
 ?? 80-5*0==80
 
@@ -196,58 +274,84 @@ Read the vertex from $y = a(x - h)^2 + k$.
 @@mcq Definition
 The vertex of $y = a(x - h)^2 + k$ is
 * $(h, k)$ :: The square is zero when $x = h$.
-- $(-h, k)$ :: The sign inside the bracket flips.
-- $(k, h)$ :: The coordinates are swapped.
-- $(a, k)$ :: $a$ sets the shape only.
+- $(-h, k)$ :: The sign inside the bracket flips. ::: Copied the minus sign from the bracket into the coordinate.
+- $(k, h)$ :: The coordinates are swapped. ::: Gave the height first, although the $x$-coordinate comes first.
+- $(a, k)$ :: $a$ sets the shape only. ::: $a$ multiplies the square, so it shapes the curve but does not place it.
+~plan Find the input that makes the bracket vanish. The height there is whatever remains.
 >> $(x - h)^2 = 0$ at $x = h$ || Find where the square is zero.
+~rule Vertex form | at $x = h$ the equation leaves $y = k$
+~check Try numbers: $y = (x - 2)^2 + 1$ equals $1$ at $x = 2$, and $2$ at both $x = 1$ and $x = 3$.
 @@mcq Key idea
 What is the vertex of $y = (x + 6)^2$?
 * $(-6, 0)$ :: $x + 6 = 0$ at $x = -6$.
-- $(6, 0)$ :: The graph moves left, not right.
-- $(0, 6)$ :: That is $x^2 + 6$.
-- $(0, 36)$ :: That is the $y$-intercept.
+- $(6, 0)$ :: The graph moves left, not right. ::: Read $+6$ as a move to the right.
+- $(0, 6)$ :: That is $x^2 + 6$. ::: A number added outside the square moves the curve up, but this $6$ is inside.
+- $(0, 36)$ :: That is the $y$-intercept. ::: That point is where the curve crosses the $y$-axis, not where it is lowest.
+~plan The vertex is where the squared bracket is smallest, which is $0$.
 >> [[plot -10 3 -2 9 | fn (x+6)^2 | fd x^2 | pt -6,0 sw (−6, 0)]] || The dashed curve y = x² moves 6 units left.
 >> $x + 6 = 0$ || Set the bracket to zero.
+~rule Vertex form | $h = -6$ and $k = 0$, since $x + 6 = x - (-6)$
+~check One step either side, at $x = -7$ and $x = -5$, the height is $1$ both times.
 ?? (-6+6)**2==0
 @@mcq Conclusion
 $y = -(x - 5)^2 + 3$ has
 * a maximum value of $3$ at $x = 5$ :: It opens downward.
-- a minimum value of $3$ at $x = 5$ :: A negative leading sign opens it downward.
-- a maximum value of $5$ at $x = 3$ :: The coordinates are swapped.
-- a minimum value of $-5$ :: The vertex is $(5, 3)$.
+- a minimum value of $3$ at $x = 5$ :: A negative leading sign opens it downward. ::: A minus sign in front makes the vertex the top, not the bottom.
+- a maximum value of $5$ at $x = 3$ :: The coordinates are swapped. ::: Swapped the input with the output.
+- a minimum value of $-5$ :: The vertex is $(5, 3)$. ::: The $-5$ inside the bracket places the axis, so it is not a height.
+~plan The sign in front tells which kind of turning point it is, and the two numbers tell where.
 >> [[plot -1 10 -7 5 | fn -(x-5)^2+3 | pt 5,3 n (5, 3)]]
 >> $-(x-5)^2 \le 0$ || The squared term can only lower $y$.
+~rule A square is never negative | so $-(x - 5)^2$ is at most $0$
+~check Neighbors of the turning point, $x = 4$ and $x = 6$, give $2$, one below $3$.
 @@frq Basic | Read the vertex
 (a) [2] Give the vertex and axis of symmetry of $y = (x - 4)^2 - 7$.
+~plan The equation is already in vertex form, so read it and mind the sign in the bracket.
 >> $(4, -7)$ || Read $h$ and $k$. || A1
+~rule Vertex form | $h = 4$ and $k = -7$
 >> $x = 4$ || The axis passes through the vertex. || A1
 >> [[plot -1 9 -8 5 | fn (x-4)^2-7 | va 4 | pt 4,-7 se (4, −7)]]
+~check Inputs $3$ and $5$ both give $-6$, a matching pair either side of $x = 4$.
 = $(4, -7)$, $x = 4$
 ?? (4-4)**2-7==-7
 @@frq On-level | Describe the change
 (a) [3] Describe how to get $y = -2(x + 1)^2 + 5$ from $y = x^2$.
+~plan Read each number in turn: the multiplier, then the bracket, then the constant.
 >> Reflect in the $x$-axis and stretch by $2$ || Read $a = -2$. || A1
+~rule Reflection in the x-axis | the minus sign changes the sign of every height
+~rule Stretching a graph | the $2$ doubles every height
 >> Shift left $1$ || Read $x + 1$. || A1
 >> Shift up $5$ || Read $+5$. || A1
+~rule Shifting a graph | left by $1$, then up by $5$
 >> [[plot -5 4 -5 9 | fn -2(x+1)^2+5 | fd x^2 | pt -1,5 ne (−1, 5)]]
+~check The point $(1, 1)$ on $y = x^2$ should land at $x = 0$ with height $-2(1) + 5 = 3$, and the new equation gives $3$ there.
 = Reflect, stretch $2$, left $1$, up $5$
 ?? -2*(-1+1)**2+5==5
 (b) [2] Find the $y$-intercept.
+~plan The graph meets the $y$-axis where the input is $0$.
 >> $y = -2(0 + 1)^2 + 5$ || Set $x = 0$. || M1
+~rule Intercepts | on the $y$-axis $x = 0$
 >> $3$ || Work out the value. || A1
+~check Expanded, the equation is $y = -2x^2 - 4x + 3$, and its constant term is $3$.
 = $3$
 ?? -2*1+5==3
 @@frq Advanced | Write the equation
 (a) [3] A parabola has vertex $(2, -3)$ and passes through $(4, 5)$. Write its equation.
+~plan The vertex supplies two of the three numbers, and the extra point finds the third.
 >> $y = a(x - 2)^2 - 3$ || Use the vertex form. || M1
+~rule Vertex form | $h = 2$ and $k = -3$, with $a$ still unknown
 >> $5 = 4a - 3$, so $a = 2$ || Substitute the point. || M1
 >> $y = 2(x - 2)^2 - 3$ || Write the equation. || A1
+~check Going $2$ across from the vertex should climb $2 \times 2^2 = 8$, and $-3 + 8 = 5$.
 = $y = 2(x - 2)^2 - 3$
 ?? 2*(4-2)**2-3==5
 (b) [2] Find another point on it with $y = 5$.
+~plan Heights repeat on the two sides of the axis, so step as far left of it as $(4, 5)$ is right.
 >> By symmetry, $x = 2 - 2$ || Reflect in the axis $x = 2$. || M1
+~rule Symmetry of a parabola | $(4, 5)$ is $2$ units to the right of the axis
 >> $(0, 5)$ || Write the point. || A1
 >> [[plot -2 6 -4 8 | fn 2(x-2)^2-3 | va 2 | pt 2,-3 se (2, −3) | pt 4,5 e (4, 5) | pt 0,5 w (0, 5)]] || The two points at y = 5 are the same distance from the axis of symmetry.
+~check The new point works, because $2(0 - 2)^2 - 3$ comes to $8 - 3 = 5$.
 = $(0, 5)$
 ?? 2*(0-2)**2-3==5
 
@@ -256,48 +360,67 @@ Find the axis of symmetry, the vertex and the intercepts from standard form.
 @@mcq First step
 The axis of symmetry of $y = ax^2 + bx + c$ is
 * $x = -\dfrac{b}{2a}$ :: It is halfway between the zeros.
-- $x = \dfrac{b}{2a}$ :: The sign is negative.
-- $x = -\dfrac{b}{a}$ :: Divide by $2a$.
-- $x = c$ :: $c$ is the $y$-intercept.
+- $x = \dfrac{b}{2a}$ :: The sign is negative. ::: Dropped the minus sign at the front of the formula.
+- $x = -\dfrac{b}{a}$ :: Divide by $2a$. ::: Divided by $a$ alone, which gives the sum of the zeros instead of their midpoint.
+- $x = c$ :: $c$ is the $y$-intercept. ::: The constant only moves the curve up or down, so it cannot place the axis.
+~plan The axis lies midway between the two roots given by the quadratic formula.
 >> $x = -\dfrac{b}{2a}$ || Recall the axis formula.
+~rule Axis of symmetry | it is the part before $\pm$ in the quadratic formula
+~check For $y = x^2 - 6x + 8$ the zeros are $2$ and $4$, and the formula gives their middle, $3$.
 @@mcq Key idea
 What is the $y$-intercept of $y = -3x^2 + 12x - 7$?
 * $-7$ :: Set $x = 0$.
-- $12$ :: That is $b$.
-- $7$ :: The sign stays with the term.
-- $-3$ :: That is $a$.
->> $y(0) = -7$ || Substitute $x = 0$.
+- $12$ :: That is $b$. ::: $12$ multiplies $x$, so that term disappears when $x = 0$.
+- $7$ :: The sign stays with the term. ::: Lost the minus sign that belongs to the constant.
+- $-3$ :: That is $a$. ::: $-3$ multiplies $x^2$, which is $0$ on the $y$-axis.
+~plan On the $y$-axis $x = 0$, so only the constant survives.
+>> $y = -7$ when $x = 0$ || Substitute $x = 0$.
+~rule Intercepts | on the $y$-axis $x = 0$
+~check Just beside the axis the value is still close: at $x = 0.1$ it is $-5.83$.
 ?? -3*0+12*0-7==-7
 @@mcq Common mistake
 For $y = x^2 - 4x - 3$, a student finds the axis $x = -2$. What went wrong?
 * The sign: $x = -\dfrac{-4}{2} = 2$ :: $b$ is $-4$.
-- They should use $c$ :: $c$ does not set the axis.
-- The axis is $x = 4$ :: Divide by $2a$.
-- Nothing is wrong :: $-\tfrac{b}{2a}$ is $+2$.
+- They should use $c$ :: $c$ does not set the axis. ::: The constant sets where the curve meets the $y$-axis, not where its axis is.
+- The axis is $x = 4$ :: Divide by $2a$. ::: Used $-\dfrac{b}{a}$ and forgot the $2$ in $2a$.
+- Nothing is wrong :: $-\tfrac{b}{2a}$ is $+2$. ::: With $b = -4$, the two minus signs make the value positive.
+~plan Put $b$ into the formula with its own sign, after the minus sign that is already there.
 >> [[plot -3 7 -8 5 | fn x^2-4x-3 | va 2 | pt 2,-7 se (2, −7)]]
 >> $-\dfrac{b}{2a} = -\dfrac{-4}{2(1)} = 2$ || Substitute $b$ with its sign.
+~rule Axis of symmetry | $a = 1$, $b = -4$
+~check The function equals $-6$ at both $x = 1$ and $x = 3$, which sit either side of $2$.
 ?? -R(-4,2)==2
 @@frq Basic | Vertex
 Let $y = x^2 - 6x + 5$.
 (a) [3] Find the axis of symmetry and the vertex.
+~plan Find the axis first. The vertex is the point of the curve on that line.
 >> $x = -\dfrac{-6}{2} = 3$ || Use $x = -\tfrac{b}{2a}$. || M1
->> $y = 9 - 18 + 5 = -4$ || Put $x = 3$ into the rule. || M1
+~rule Axis of symmetry | $a = 1$, $b = -6$
+>> $y = 9 - 18 + 5 = -4$ || Put $x = 3$ into the function. || M1
 >> Vertex $(3, -4)$ || Write the point. || A1
 >> [[plot -2 8 -5 8 | fn x^2-6x+5 | va 3 | pt 3,-4 se (3, −4)]]
+~check Factored, $(x - 1)(x - 5)$ has zeros $1$ and $5$, centered on $3$.
 = $x = 3$, $(3, -4)$
 ?? 9-18+5==-4
 @@frq On-level | Key features
 Let $y = -2x^2 + 8x - 3$.
 (a) [3] Find the vertex and say whether it is a maximum or minimum.
+~plan Locate the axis, take the height there, then let the sign of $a$ say what kind of point it is.
 >> $x = -\dfrac{8}{2(-2)} = 2$ || Use the axis formula. || M1
+~rule Axis of symmetry | $a = -2$, $b = 8$
 >> $y = -8 + 16 - 3 = 5$ || Substitute $x = 2$. || M1
 >> $(2, 5)$, a maximum || Since $a < 0$. || A1
+~rule Which way a parabola opens | it opens downward, so the vertex is the top
 >> [[plot -1 6 -5 7 | fn -2x^2+8x-3 | va 2 | pt 2,5 ne (2, 5)]]
+~check Completing the square gives $5 - 2(x - 2)^2$, which can never exceed $5$.
 = Maximum $(2, 5)$
 ?? -2*4+16-3==5
 (b) [2] State the domain and range.
+~plan Any number can be squared, but the outputs stop at the top of the curve.
 >> Domain: all real numbers || Every $x$ can be used. || A1
+~rule Domain and range | no input causes division by zero or a root of a negative
 >> Range: $y \le 5$ || The maximum is $5$. || A1
+~check Far from the axis the values fall without limit, for example $-45$ at $x = 7$.
 = All reals, $y \le 5$
 ?? -2*0+0-3<=5
 @@frq Advanced | A basketball
@@ -306,15 +429,21 @@ A ball's height in meters after $t$ seconds is $h = -5t^2 + 12t + 2$.
 [[geo auto 260 130 | seg -2,0 26,0 | bold 0,2 0.9,3.15 1.8,4.2 2.7,5.15 3.6,6 4.5,6.75 5.4,7.4 6.3,7.95 7.2,8.4 8.1,8.75 9,9 9.9,9.15 10.8,9.2 11.7,9.15 12.6,9 13.5,8.75 14.4,8.4 15.3,7.95 16.2,7.4 17.1,6.75 18,6 18.9,5.15 19.8,4.2 20.7,3.15 21.6,2 | seg 0,0 0,2 | dot 0,2 21.6,2 | side 0,2 0,0 2 m | dash 21.6,0 21.6,2 | side 21.6,2 21.6,0 2 m]]
 
 (a) [3] Find the greatest height.
+~plan The greatest height is at the vertex, so find the time there first.
 >> $t = -\dfrac{12}{2(-5)} = 1.2$ || Use the axis formula. || M1
+~rule Axis of symmetry | the input is $t$, with $a = -5$ and $b = 12$
 >> $h = -5(1.44) + 12(1.2) + 2$ || Substitute $t = 1.2$. || M1
 >> $9.2$ m || Work out the value. || A1
+~check The height is $9$ m at both $t = 1$ and $t = 1.4$, just under the top.
 = $9.2$ m
 ?? near(-5*1.44+12*1.2+2,9.2)
 (b) [2] When is it at height $2$ m again?
+~plan The ball starts at $2$ m, so solving $h = 2$ gives that moment and the later one.
 >> $-5t^2 + 12t = 0$ || Set $h = 2$ and subtract $2$. || M1
 >> $t = 2.4$ s || Factor $t(12 - 5t) = 0$. || A1
+~rule Zero product property | $t = 0$ is the start, so take $12 - 5t = 0$
 >> [[plot 0 3 0 11 | fn -5x^2+12x+2 ; 0 2.557 | guide 0,2 2.4,2 | pt 1.2,9.2 n (1.2, 9.2) | pt 2.4,2 ne (2.4, 2) | xl time (s) | yl height (m)]]
+~check $2.4$ s is twice the $1.2$ s taken to reach the top, as symmetry requires.
 = $2.4$ s
 ?? near(-5*2.4**2+12*2.4+2,2)
 
@@ -323,40 +452,55 @@ Use differences and ratios to choose a model for a table.
 @@mcq Key idea
 For equally spaced $x$, a quadratic table has
 * constant second differences :: The differences of the differences are equal.
-- constant first differences :: That is linear.
-- constant ratios :: That is exponential.
-- no pattern :: There is a clear one.
+- constant first differences :: That is linear. ::: Equal first differences mean the same step every time, which is a straight line.
+- constant ratios :: That is exponential. ::: A constant multiplier is the mark of an exponential.
+- no pattern :: There is a clear one. ::: The first differences change, but they change by a fixed amount.
+~plan Subtract neighboring values, then subtract those results again.
 >> Second differences constant || Recall the three tests.
+~rule Second differences | this is the test for a quadratic table
+~check The squares $1, 4, 9, 16$ have gaps $3, 5, 7$, and those go up by $2$ every time.
 @@mcq First step
 Which model fits $3, 9, 27, 81$?
 * exponential :: Each term is $3$ times the one before.
-- linear :: The differences are $6, 18, 54$.
-- quadratic :: The second differences are not constant.
-- none :: The ratio is constant.
+- linear :: The differences are $6, 18, 54$. ::: A line needs one fixed difference, and these differences keep growing.
+- quadratic :: The second differences are not constant. ::: The differences $6, 18, 54$ go up by $12$ and then $36$, so no second difference is fixed.
+- none :: The ratio is constant. ::: Each term is exactly $3$ times the last, which is a clear pattern.
+~plan Compare neighbors by dividing as well as by subtracting.
 >> $\dfrac{9}{3} = \dfrac{27}{9} = 3$ || Check the ratios.
+~rule Exponential function | the multiplier is the constant ratio $3$
+~check The four terms are $3^1$, $3^2$, $3^3$ and $3^4$.
 ?? R(9,3)==R(27,9)==R(81,27)
 @@mcq Conclusion
 For large $x$, which grows fastest: $100x$, $x^2$ or $2^x$?
 * $2^x$ :: Exponential growth passes any line or parabola.
-- $100x$ :: It is ahead only for small $x$.
-- $x^2$ :: It is passed by $2^x$.
-- they are equal :: Their growth differs.
+- $100x$ :: It is ahead only for small $x$. ::: By $x = 200$ the parabola has already overtaken the line.
+- $x^2$ :: It is passed by $2^x$. ::: At $x = 20$, $x^2$ is $400$ while $2^x$ is over a million.
+- they are equal :: Their growth differs. ::: They grow in different ways: by equal steps, by growing steps, and by doubling.
+~plan Test an input far to the right, where the long-run winner has had time to pull ahead.
 >> [[plot 0 12 0 1500 | fn 100x | fd x^2 | fn 2^x ; 0 10.6 | tag 10.2,1300 w 2ˣ | tag 11,1000 s 100x | tag 11,130 n x²]] || The exponential curve is slow at first, then passes the others.
 >> $2^{20} > 100(20)$ and $20^2$ || Test a large value.
+~rule Exponential function | in $2^x$ the multiplier is $2$
+~check Going from $x = 20$ to $x = 21$ adds over a million to $2^x$ but only $41$ to $x^2$.
 ?? 2**20>100*20 and 2**20>20**2
 @@frq Basic | Which type
 | $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4 ¦ 5
 | $y$ ¦ 3 ¦ 12 ¦ 27 ¦ 48 ¦ 75
 
 (a) [2] Is the table linear, exponential or quadratic?
+~plan Take differences, and if they are not constant, take differences again.
 >> Differences $9, 15, 21, 27$, second differences $6$ || Find first and second differences. || M1
 >> Quadratic || Constant second differences. || A1
+~rule Second differences | all of them equal $6$
+~check Continuing the pattern gives $75 + 33 = 108$ next, which is $3 \times 6^2$.
 = Quadratic
 ?? [12-3,27-12,48-27,75-48]==[9,15,21,27]
 (b) [2] Write its rule.
+~plan The values look like multiples of the squares, so try $y = ax^2$, where $a$ is a number to find.
 >> $y = ax^2$ with $3 = a(1)^2$ || Test the form $ax^2$. || M1
 >> $y = 3x^2$ || Check: $3(5)^2 = 75$. || A1
->> [[plot 0 6 0 80 | dots 1,3 2,12 3,27 4,48 5,75 | fd 3x^2]]
+>> [[plot 0 6 0 80 | dots 1,3 2,12 3,27 4,48 5,75 | fd 3x^2 | tag 1.2,62 e y = ax², a = 3]]
+~skip rule: fitting one number to the form $ax^2$
+~check Each $y$ divided by its $x^2$ gives $3$, for instance $48 \div 16$.
 = $y = 3x^2$
 ?? [3*x*x for x in [1,2,3,4,5]]==[3,12,27,48,75]
 @@frq On-level | Model and predict
@@ -364,23 +508,33 @@ For large $x$, which grows fastest: $100x$, $x^2$ or $2^x$?
 | $d$ ¦ 2.5 ¦ 10 ¦ 22.5 ¦ 40
 
 (a) [3] Write a rule for $d$ and predict $d$ when $w = 6$.
+~plan Identify the type from the differences, then use the first column to find the multiplier.
 >> Second differences $5$, so quadratic || Find the differences. || M1
+~rule Second differences | the first differences are $7.5$, $12.5$ and $17.5$
 >> $d = 2.5w^2$ || Use $d(1) = 2.5$. || A1
 >> $d(6) = 90$ || Substitute $w = 6$. || A1
 >> [[plot 0 7 0 100 | dots 1,2.5 2,10 3,22.5 4,40 | fd 2.5x^2 | pt 6,90 w (6, 90) | xl w | yl d]]
+~check Extending the differences gives $40 + 22.5 = 62.5$ and then $62.5 + 27.5 = 90$.
 = $d = 2.5w^2$, $90$
 ?? near(2.5*36,90) and near(2.5*16,40)
 @@frq Advanced | Choose between two
 Offer A pays $1000$ baht per week. Offer B pays $2^{w}$ baht in week $w$.
 (a) [2] Write the type of each pattern.
+~plan Ask how each amount changes from one week to the next: by adding or by multiplying.
 >> A: the total is linear || A constant amount is added. || A1
+~rule Linear function | the total grows by $1000$ baht each week
 >> B: the weekly pay is exponential || It doubles each week. || A1
+~rule Exponential function | $2^w$ has multiplier $2$
+~check After $3$ weeks A's total is $3000$ baht, while B's weekly pay has gone $2, 4, 8$.
 = Linear and exponential
 ?? 2**3==8
 (b) [3] In which week does B's weekly pay first pass A's?
+~plan A pays the same every week, so find the first power of $2$ above $1000$.
 >> $2^9 = 512$ and $2^{10} = 1024$ || Test powers of $2$. || M1
 >> $1024 > 1000$ || Compare with A. || M1
 >> Week $10$ || The first week above $1000$. || A1
 >> [[plot 0 11 0 2200 | dots 1,1000 2,1000 3,1000 4,1000 5,1000 6,1000 7,1000 8,1000 9,1000 10,1000 11,1000 | open 1,2 2,4 3,8 4,16 5,32 6,64 7,128 8,256 9,512 10,1024 11,2048 | xl week | yl weekly pay (baht)]] || Offer B (open circles) is first above Offer A (filled) in week 10.
+~skip rule: testing powers and comparing them
+~check In week $9$, B pays about half of what A pays, so one more doubling is just enough.
 = Week $10$
 ?? 2**9<1000<2**10

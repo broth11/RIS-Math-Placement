@@ -4,52 +4,71 @@ Which equation matches the graph?
 [[plot -4 4 -1 10 | 4,0,0 | pt 1,4 e (1, 4)]]
 
 * $y = 4x^2$ :: $4 = a(1)^2$ gives $a = 4$.
-- $y = \dfrac14 x^2$ :: That passes through $(1, \frac14)$.
-- $y = x^2 + 4$ :: That has its vertex at $(0, 4)$.
-- $y = -4x^2$ :: That opens downward.
->> $y = ax^2$ through $(1, 4)$ gives $a = 4$ || Put the point into the equation.
+- $y = \dfrac14 x^2$ :: That passes through $(1, \frac14)$. ::: Divided the wrong way round: the multiplier is $4 \div 1$, not $1 \div 4$.
+- $y = x^2 + 4$ :: That has its vertex at $(0, 4)$. ::: Passes through $(0, 4)$, but the curve shown goes through the origin.
+- $y = -4x^2$ :: That opens downward. ::: Would hang below the axis, while the curve shown rises.
+~plan The vertex is at the origin, so only the number on $x^2$ is in question. Test the marked point.
+>> Through $(1, 4)$: the number on $x^2$ is $4 \div 1^2 = 4$ || Put the point into the equation.
+~skip rule: a point on the curve must satisfy its equation
+~check The left branch agrees, since $x = -1$ also gives $4$.
 ?? 4*1**2==4
 @@mcq 2 | From the focus
 A parabola has its vertex at the origin and focus $(0, -2)$. Its equation is
 * $y = -\dfrac18 x^2$ :: $p = -2$, so $\dfrac{1}{4p} = -\dfrac18$.
-- $y = \dfrac18 x^2$ :: The focus is below the vertex, so $a$ is negative.
-- $y = -2x^2$ :: $-2$ is $p$, not $a$.
-- $y = -\dfrac12 x^2$ :: Use $\dfrac{1}{4p}$, not $\dfrac{1}{p}$.
+- $y = \dfrac18 x^2$ :: The focus is below the vertex, so $a$ is negative. ::: Dropped the negative sign of the focus height.
+- $y = -2x^2$ :: $-2$ is $p$, not $a$. ::: Used the focus height as the multiplier.
+- $y = -\dfrac12 x^2$ :: Use $\dfrac{1}{4p}$, not $\dfrac{1}{p}$. ::: Left out the $4$ in $4p$.
+~plan The focus is $(0, p)$, so read $p$ and put it into the focus form.
 >> $y = \dfrac{1}{4p}x^2$ with $p = -2$ || Substitute into the standard form.
+~rule Focus of a parabola | $4p = -8$
+~check The point $(4, -2)$ lies on it, $4$ from the focus and $4$ under the line $y = 2$.
 ?? R(1,4*(-2))==-R(1,8)
 @@mcq 3 | Read two features
 Which function has $y$-intercept $4$ and opens downward?
 * $y = -x^2 + 4$ :: $a < 0$ and $c = 4$.
-- $y = x^2 + 4$ :: It opens upward.
-- $y = -4x^2$ :: Its $y$-intercept is $0$.
-- $y = -x^2 - 4$ :: Its $y$-intercept is $-4$.
+- $y = x^2 + 4$ :: It opens upward. ::: Has the right intercept but a positive squared term.
+- $y = -4x^2$ :: Its $y$-intercept is $0$. ::: The $4$ is a multiplier there, so the curve passes through the origin.
+- $y = -x^2 - 4$ :: Its $y$-intercept is $-4$. ::: Opens downward but crosses the $y$-axis below the origin.
+~plan Test the two conditions one at a time: the sign in front of $x^2$, then the constant.
 >> $y = ax^2 + c$ opens downward when $a < 0$ and crosses at $(0, c)$ || Check the sign of $a$ and the value of $c$.
+~rule Which way a parabola opens | $a$ must be negative
+~rule Intercepts | at $x = 0$ only $c$ remains
+~check The winner, $-x^2 + 4$, is $4$ at $x = 0$ and has dropped to $0$ by $x = 2$.
 ?? -0+4==4
 @@mcq 4 | Flip it
 The graph of $y = x^2 + 3$ is reflected in the $x$-axis. The new equation is
 * $y = -x^2 - 3$ :: Every output changes sign.
-- $y = -x^2 + 3$ :: The $3$ changes sign too.
-- $y = x^2 - 3$ :: That is a shift down, not a reflection.
-- $y = (-x)^2 + 3$ :: That reflects in the $y$-axis and gives the same graph.
+- $y = -x^2 + 3$ :: The $3$ changes sign too. ::: Flipped only the squared term and kept the constant.
+- $y = x^2 - 3$ :: That is a shift down, not a reflection. ::: Moved the graph down without turning it over.
+- $y = (-x)^2 + 3$ :: That reflects in the $y$-axis and gives the same graph. ::: Changed the sign of the input, which mirrors left to right.
+~plan Reflecting in the $x$-axis changes the sign of the whole output.
 >> $y = -(x^2 + 3) = -x^2 - 3$ || Multiply the whole output by $-1$.
+~rule Reflection in the x-axis | the output here is $x^2 + 3$
 >> [[plot -4 4 -10 10 | 1,0,3 | -1,0,-3]] || The dashed curve is the reflection.
+~check The point $(1, 4)$ goes to $(1, -4)$, and $-1 - 3 = -4$.
 ?? -(2**2+3)==-2**2-3
 @@mcq 5 | Which axis
 Which function has axis of symmetry $x = -1$?
 * $y = x^2 + 2x + 5$ :: $-\dfrac{2}{2(1)} = -1$.
-- $y = x^2 - 2x + 5$ :: Its axis is $x = 1$.
-- $y = x^2 + x + 5$ :: Its axis is $x = -\frac12$.
-- $y = x^2 - 1$ :: Its axis is $x = 0$.
+- $y = x^2 - 2x + 5$ :: Its axis is $x = 1$. ::: The formula flips the sign of $b$, which puts this axis on the right.
+- $y = x^2 + x + 5$ :: Its axis is $x = -\frac12$. ::: With $b = 1$ the axis is only half a unit from the $y$-axis.
+- $y = x^2 - 1$ :: Its axis is $x = 0$. ::: Has no $x$ term, so the $y$-axis is its axis.
+~plan Work backwards: an axis at $x = -1$ with $a = 1$ needs one particular $b$.
 >> $x = -\dfrac{b}{2a}$, so $b = 2a$ is needed || Use the axis formula.
+~rule Axis of symmetry | set $-\dfrac{b}{2a} = -1$
+~check For $x^2 + 2x + 5$ the inputs $-2$ and $0$ both give $5$.
 ?? -R(2,2)==-1
 @@mcq 6 | Linear situation
 Which situation is modeled by a linear function?
 * a taxi fare with a fixed fee and a price for each kilometer :: It rises by the same amount each kilometer.
-- savings that double each year :: That has a constant ratio, so it is exponential.
-- the area of a square as its side grows :: The area is $s^2$, which is quadratic.
-- the height of a ball thrown into the air :: It rises and then falls.
+- savings that double each year :: That has a constant ratio, so it is exponential. ::: Doubling multiplies the amount, so the yearly increase keeps getting bigger.
+- the area of a square as its side grows :: The area is $s^2$, which is quadratic. ::: Each extra unit of side adds a larger strip than the one before.
+- the height of a ball thrown into the air :: It rises and then falls. ::: A ball's height goes up and then comes down, so no single slope fits.
+~plan A linear model has the same change for every equal step.
 >> [[plot 0 8 0 60 | line 6,10 | xl distance (km) | yl fare]] || Equal steps in distance give equal steps in fare.
 >> A constant amount of change gives a linear function || Look at how the value changes.
+~rule Linear function | equal steps in distance give equal changes in the fare
+~check Going from $2$ to $3$ km costs the same extra as going from $20$ to $21$ km.
 ?? (10+6*2)-(10+6)==6
 @@frq 1 | Basic | Find the value of a
 The graph of $y = ax^2$ passes through $(2, -12)$.
@@ -57,24 +76,37 @@ The graph of $y = ax^2$ passes through $(2, -12)$.
 [[plot -4 4 -18 3 | -3,0,0 | pt 2,-12 e (2, −12)]]
 
 (a) [2] Find $a$.
+~plan Substitute the marked point, since $a$ is the only unknown.
 >> $-12 = a(2)^2$ || Put the point into the equation. || M1
 >> $a = -3$ || Divide by $4$. || A1
+~skip rule: solving one equation for $a$
+~check A negative answer fits the picture, where the curve hangs below the $x$-axis.
 = $a = -3$
 ?? -3*4==-12
 (b) [1] Describe the shape compared with $y = x^2$.
+~plan Read the width from the size of $a$ and the direction from its sign.
 >> Narrower and opening downward || $|a| = 3$ and $a < 0$. || A1
+~rule Stretching a graph | the size is $3 > 1$
+~rule Which way a parabola opens | the sign is negative, since $-3 < 0$
+~check At $x = 1$ this graph is $3$ from the axis, where $y = x^2$ is only $1$.
 = Narrower, opening downward
 ?? abs(-3)>1
 @@frq 2 | On-level | Level with the focus
 A parabola has equation $y = \dfrac{1}{16}x^2$.
 (a) [2] Find its focus.
+~plan Match the number under $x^2$ with $4p$, where $p$ is the height of the focus.
 >> $4p = 16$, so $p = 4$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
+~rule Focus of a parabola | $\dfrac{1}{4p} = \dfrac{1}{16}$
 >> Focus $(0, 4)$ || The focus is $p$ units above the vertex. || A1
+~check Putting $p = 4$ back gives the multiplier $\dfrac{1}{16}$ in the question.
 = $(0, 4)$
 ?? R(16,4)==4
 (b) [1] Show that the point $(8, 4)$ is on the parabola, level with the focus.
+~plan A point is on the curve if its coordinates satisfy the equation.
 >> $\dfrac{1}{16}(8)^2 = 4$ || Put $x = 8$ into the equation. The result matches the height of the focus. || A1
 >> [[plot -12 12 -2 9 | fn x^2/16 | pt 0,4 nw focus | pt 8,4 e (8, 4) | guide 0,4 8,4]]
+~skip rule: substituting a point into an equation
+~check The point is $8$ from the focus and also $8$ above the line $y = -4$.
 = AG
 ?? R(64,16)==4
 @@frq 3 | On-level | A dropped ball
@@ -83,12 +115,18 @@ A ball is dropped from a tower. Its height in meters after $t$ seconds is $h = -
 [[plot 0 4 0 50 | fn -5*x^2+45 ; 0 3 | xl t (s) | yl h (m)]]
 
 (a) [1] From what height is it dropped?
+~plan The starting height is the value at time $0$.
 >> $45$ m || Put $t = 0$ into the function. || A1
+~rule Intercepts | at $t = 0$ only the constant is left
+~check The graph begins on the vertical axis at $45$.
 = $45$ m
 ?? -5*0+45==45
 (b) [2] When does it hit the ground?
+~plan The ball lands when $h = 0$. Keep only a time after the drop.
 >> $-5t^2 + 45 = 0$, so $t^2 = 9$ || The height is zero on the ground. || M1
 >> $t = 3$ s || Time cannot be negative. || A1
+~rule Solving with even powers | $t = \pm 3$, and only $3$ fits
+~check In $3$ seconds the ball drops $5 \times 9 = 45$ m, which uses up the tower.
 = After $3$ s
 ?? -5*9+45==0
 @@frq 4 | On-level | Write from the graph
@@ -97,25 +135,39 @@ The graph is $y = x^2$ reflected and moved.
 [[plot -4 4 -6 6 | -1,0,4 | pt 0,4 ne (0, 4) | pt 2,0 ne (2, 0)]]
 
 (a) [2] Write its equation.
->> $y = -x^2 + c$ with $c = 4$ || The graph opens downward with vertex $(0, 4)$. || M1
+~plan Turning the curve over gives $-x^2$, and the height of the vertex gives the number added.
+>> $y = -x^2 + (\text{vertex height}) = -x^2 + 4$ || The graph opens downward with vertex $(0, 4)$. || M1
+~rule Shifting a graph | $y = -x^2$ lifted by $4$
 >> $y = -x^2 + 4$ || Check with $(2, 0)$: $-4 + 4 = 0$. || A1
+~check The equation also gives $0$ at $x = -2$, the mirror point on the left.
 = $y = -x^2 + 4$
 ?? -2**2+4==0
 (b) [1] Give the range.
+~plan A curve that opens downward has no output above its vertex.
 >> $y \le 4$ || The vertex is the highest point. || A1
+~rule Vertex of a parabola | it opens downward, so $(0, 4)$ is the top
+~check Taking a square away from $4$ can only lower it.
 = $y \le 4$
 ?? -0+4==4
 @@frq 5 | On-level | Highest point
 Let $y = -2x^2 + 8x$.
 (a) [2] Find the zeros.
+~plan Both terms share $-2x$, so factor it out and set each factor to zero.
 >> $-2x(x - 4) = 0$ || Factor out $-2x$. || M1
+~rule Greatest common factor | $-2x$ goes into both $-2x^2$ and $8x$
 >> $x = 0$ and $x = 4$ || Set each factor equal to zero. || A1
+~rule Zero product property | $-2x = 0$ or $x - 4 = 0$
+~check At $x = 4$ the two terms are $-32$ and $32$, which cancel.
 = $x = 0$ and $x = 4$
 ?? -2*16+32==0
 (b) [2] Find the vertex and the range.
+~plan The axis is midway between the zeros, which is quicker than using the formula.
 >> $x = \dfrac{0 + 4}{2} = 2$, $y = 8$ || The vertex is halfway between the zeros. || A1
+~rule Symmetry of a parabola | $x = 0$ and $x = 4$ are at the same height
 >> Range $y \le 8$ || The parabola opens downward. || A1
+~rule Which way a parabola opens | $a = -2$ is negative
 >> [[plot -1 5 -3 10 | -2,8,0 | pt 2,8 n (2, 8)]]
+~check The formula route agrees: $-\dfrac{8}{2(-2)} = 2$.
 = $(2, 8)$ and $y \le 8$
 ?? -2*4+16==8
 @@frq 6 | On-level | A steady pattern
@@ -123,12 +175,19 @@ Let $y = -2x^2 + 8x$.
 | $y$ ¦ 6 ¦ 10 ¦ 14 ¦ 18
 
 (a) [2] Which kind of function is this? Write its equation.
+~plan Equal differences point to a line, whose slope is that difference.
 >> Linear, because the differences are all $4$ || Take the differences. || M1
+~rule Linear function | the value rises by $4$ for each step of $1$
 >> $y = 4x + 2$ || Use slope $4$ and the point $(1, 6)$. || A1
+~rule Slope-intercept form | one step back from $(1, 6)$ gives the $y$-intercept $6 - 4 = 2$
+~check The equation gives $18$ at $x = 4$, matching the last column.
 = $y = 4x + 2$
 ?? [4*n+2 for n in [1,2,3,4]]==[6,10,14,18]
 (b) [1] For which $x$ is $y = 50$?
+~plan This time the output is known and the input is wanted.
 >> $x = 12$ || Solve $4x + 2 = 50$. || A1
+~skip rule: a two-step linear equation
+~check From $18$ at $x = 4$, eight more steps of $4$ reach $50$.
 = $x = 12$
 ?? 4*12+2==50
 @@frq 3,5 | Multistage | A boat under a bridge
@@ -137,18 +196,27 @@ The arch of a bridge is $y = -\dfrac18 x^2 + x$, where $x$ and $y$ are in meters
 [[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | xl x (m) | yl y (m)]]
 
 (a) [2] Find how wide the arch is at water level.
+~plan The water is $y = 0$, so the width is the distance between the two zeros.
 >> $-\dfrac18 x(x - 8) = 0$ || The height is zero at the water. Factor. || M1
+~rule Zero product property | $x = 0$ or $x - 8 = 0$
 >> $8$ m || The zeros are $x = 0$ and $x = 8$. || A1
+~check The far foot of the arch works, because $-8 + 8 = 0$ there.
 = $8$ m
 ?? -R(64,8)+8==0
 (b) [2] Find the greatest height of the arch.
+~plan The highest point is on the axis, halfway between the two feet of the arch.
 >> $x = 4$ || The axis of symmetry is halfway between the zeros. || M1
+~rule Symmetry of a parabola | $\dfrac{0 + 8}{2} = 4$
 >> $y = -2 + 4 = 2$ m || Put $x = 4$ into the equation. || A1
+~check A meter off center, at $x = 3$, the arch is slightly lower, at $1.875$ m.
 = $2$ m
 ?? -R(16,8)+4==2
 (c) [2] A flat boat stands $1.5$ m above the water. What is the widest it can be to pass through?
+~plan The boat fits where the arch is at least $1.5$ m high, so find where it is exactly that high.
 >> $-\dfrac18 x^2 + x = 1.5$, so $x^2 - 8x + 12 = 0$ || Set the height equal to $1.5$ and multiply by $-8$. || M1
 >> $x = 2$ and $x = 6$, so just under $4$ m || Factor and subtract the positions. || A1
+~rule Factoring a trinomial | $(x - 2)(x - 6) = 0$
+~check Midway between $2$ and $6$ is $4$, where the arch is $2$ m high and the boat has room to spare.
 = $4$ m
 ?? -R(4,8)+2==R(3,2) and -R(36,8)+6==R(3,2)
 @@frq 1,2 | Multistage | A torch reflector
@@ -157,17 +225,27 @@ The cross-section of a reflector is $y = ax^2$. Its rim is $12$ cm wide and it i
 [[plot -8 8 -1 5 | fn x^2/12 ; -6 6 | seg -6,3 6,3 | tag 0,3.2 n 12 cm | pt 6,3 e (6, 3)]]
 
 (a) [2] Find $a$.
+~plan One rim point is known: half the width across and the full depth up.
 >> $3 = a(6)^2$ || The point $(6, 3)$ is on the rim. || M1
+~rule Symmetry of a parabola | each side of the axis takes half of the $12$ cm
 >> $a = \dfrac{1}{12}$ || Divide by $36$. || A1
+~check The other end of the rim, $x = -6$, gives a height of $3$ too.
 = $\dfrac{1}{12}$
 ?? R(36,12)==3
 (b) [2] The bulb goes at the focus. Find the focus.
->> $4p = 12$, so $p = 3$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
->> Focus $(0, 3)$ || The focus is $p$ units above the vertex. || A1
+~plan Compare the multiplier with the focus form to get the height of the focus.
+>> $4 \times (\text{focus height}) = 12$, so it is $3$ || Compare with the focus form. || M1
+~rule Focus of a parabola | $\dfrac{1}{12}$ is $1$ divided by $4$ times the focus height
+>> Focus $(0, 3)$ || The focus is $3$ units above the vertex. || A1
+~check With the focus at height $3$, the point level with it is $6$ across, which is twice $3$.
 = $(0, 3)$
 ?? R(12,4)==3
 (c) [2] Does the bulb stick out past the rim? Explain.
+~plan To stick out, the bulb would have to be higher than the rim.
 >> The rim is at height $3$ and so is the focus || Compare the two heights. || M1
 >> No, it sits level with the rim || State the conclusion. || R1
+>> [[plot -8 8 -1 5 | fn x^2/12 ; -6 6 | seg -6,3 6,3 | pt 0,3 n bulb (0, 3)]]
+~skip rule: comparing two heights
+~check The depth was given and the focus height was worked out, and both come to $3$ cm.
 = No, it is level with the rim
 ?? R(36,12)==R(12,4)
