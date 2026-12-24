@@ -679,8 +679,7 @@ window.UNITS.t2={
            "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
            "$a = 81$, $m = 3$, $n = 4$"
           ]
-         ],
-         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+         ]
         },
         {
          "w": "$3^3 = 27$",
@@ -4040,8 +4039,7 @@ window.UNITS.t2={
            "if $pq = 0$, then $p = 0$ or $q = 0$",
            "$p = x - 1$, $q = x - 6$, so $x = 1$ or $x = 6$"
           ]
-         ],
-         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+         ]
         },
         {
          "w": "$x = 6$ only, because $x = 1$ gives $2 = -2$",

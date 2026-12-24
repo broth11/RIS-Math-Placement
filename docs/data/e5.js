@@ -293,17 +293,20 @@ window.UNITS.e5={
       {
        "t": "$y = 2x + 1 - 7 - x$ and read the $y$-intercept",
        "fb": "The solution is not a $y$-intercept.",
-       "ok": false
+       "ok": false,
+       "y": "Folded the equation into one line and then looked in the wrong place."
       },
       {
        "t": "both lines, then read the $y$-value where they cross",
        "fb": "The equation asks for $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the height of the crossing instead of the input."
       },
       {
        "t": "only $y = 2x + 1$",
        "fb": "Both sides are needed.",
-       "ok": false
+       "ok": false,
+       "y": "Drew one side and left nothing to compare it with."
       },
       {
        "t": "$y = 2x + 1$ and $y = 7 - x$, then read the $x$-value where they cross",
@@ -313,12 +316,26 @@ window.UNITS.e5={
      ],
      "sol": [
       {
+       "p": "Each side of the equation can be drawn as its own line. Where the lines cross, the sides are equal."
+      },
+      {
        "f": "[[plot -2 6 -1 8 | grid | line 2,1 | dash -1,7 | pt 2,5 e (2, 5)]]",
        "c": "The lines cross where x = 2."
       },
       {
        "w": "The lines cross at $(2, 5)$, so $x = 2$",
-       "r": "Graph each side and read the $x$-coordinate."
+       "r": "Graph each side and read the $x$-coordinate.",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "both lines pass through $(2, 5)$"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
+      },
+      {
+       "k": "At $x = 2$ each side of the equation is worth $5$."
       }
      ],
      "marks": 1
@@ -336,9 +353,20 @@ window.UNITS.e5={
        "text": "Find the crossing point of the two lines, without a graph, and check it.",
        "sol": [
         {
+         "p": "Where the lines cross they have the same $y$, so set the two expressions equal."
+        },
+        {
          "w": "$2x + 1 = x + 4$",
          "r": "At the crossing both $y$-values are equal.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Solution of a system",
+           "the values that make both equations true at once",
+           "one point on both lines"
+          ]
+         ],
+         "y": "On a graph those values are a point on both lines, which is where the lines cross."
         },
         {
          "w": "$x = 3$",
@@ -349,6 +377,9 @@ window.UNITS.e5={
          "w": "$y = 7$, and $3 + 4 = 7$",
          "r": "Substitute into both equations.",
          "m": "A1"
+        },
+        {
+         "k": "Both plans give $7$ when $x$ is $3$."
         }
        ],
        "ans": "$(3, 7)$"
@@ -358,6 +389,9 @@ window.UNITS.e5={
        "marks": 2,
        "text": "For which values of $x$ is Plan B greater than Plan A?",
        "sol": [
+        {
+         "p": "The crossing divides the graph in two, and on each side one line is above the other."
+        },
         {
          "w": "$x + 4 > 2x + 1$ means $x < 3$",
          "r": "Compare the lines on each side of the crossing.",
@@ -371,6 +405,9 @@ window.UNITS.e5={
         {
          "f": "[[plot -2 7 0 14 | line 2,1 | dash 1,4 | pt 3,7 se (3, 7) | tag 6,13 w A | tag 6.4,10.2 s B]]",
          "c": "Before x = 3, the dashed line (Plan B) is higher."
+        },
+        {
+         "k": "Try $x = 0$: Plan B gives $4$ and Plan A only $1$."
         }
        ],
        "ans": "$x < 3$"
@@ -671,6 +708,9 @@ window.UNITS.e5={
        "text": "Write two equations with $a$ adults and $c$ children.",
        "sol": [
         {
+         "p": "There are two facts, the number of tickets and the money, so write one equation for each."
+        },
+        {
          "w": "$a + c = 120$",
          "r": "Count the tickets.",
          "m": "A1"
@@ -679,6 +719,9 @@ window.UNITS.e5={
          "w": "$200a + 80c = 16800$",
          "r": "Add the money from each kind of ticket.",
          "m": "A1"
+        },
+        {
+         "k": "The money equation uses each price once, $200$ for an adult and $80$ for a child."
         }
        ],
        "ans": "$a + c = 120$, $200a + 80c = 16800$"
@@ -688,6 +731,9 @@ window.UNITS.e5={
        "marks": 3,
        "text": "Solve by substitution.",
        "sol": [
+        {
+         "p": "The first equation is easy to solve for one letter. Put that into the second."
+        },
         {
          "w": "$c = 120 - a$",
          "r": "Solve the first equation for $c$.",
@@ -702,6 +748,9 @@ window.UNITS.e5={
          "w": "$a = 60$, $c = 60$",
          "r": "Divide by $120$, then find $c$.",
          "m": "A1"
+        },
+        {
+         "k": "Sixty tickets of each kind bring in $12000 + 4800 = 16800$ baht."
         }
        ],
        "ans": "$60$ adults and $60$ children"
@@ -1010,14 +1059,20 @@ window.UNITS.e5={
        "text": "Write the system.",
        "sol": [
         {
+         "p": "Each purchase gives one equation, with the two prices as the unknowns."
+        },
+        {
          "w": "$3m + 2p = 165$",
-         "r": "Write the first purchase.",
+         "r": "Let $m$ be the price of a mango and $p$ of a papaya, in baht.",
          "m": "A1"
         },
         {
          "w": "$5m + 4p = 295$",
          "r": "Write the second purchase.",
          "m": "A1"
+        },
+        {
+         "k": "Each equation counts fruit on the left and money on the right."
         }
        ],
        "ans": "$3m + 2p = 165$ and $5m + 4p = 295$"
@@ -1027,6 +1082,9 @@ window.UNITS.e5={
        "marks": 4,
        "text": "Find the price of each fruit.",
        "sol": [
+        {
+         "p": "Doubling the first equation makes the $p$ terms match, so subtracting removes them."
+        },
         {
          "w": "$6m + 4p = 330$",
          "r": "Multiply the first equation by $2$.",
@@ -1046,6 +1104,9 @@ window.UNITS.e5={
          "w": "$p = 30$",
          "r": "Divide by $2$.",
          "m": "A1"
+        },
+        {
+         "k": "The second purchase works too: $5 \\times 35 + 4 \\times 30 = 295$."
         }
        ],
        "ans": "Mango $35$ baht, papaya $30$ baht"
@@ -1404,9 +1465,20 @@ window.UNITS.e5={
        "text": "Choose $a$ and $b$ so that there is no solution.",
        "sol": [
         {
+         "p": "No solution means the two lines never meet, so they must be parallel and not the same."
+        },
+        {
          "w": "$a = 2$, so the slopes match",
          "r": "Parallel lines have equal slopes.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Parallel lines",
+           "$m_2 = m_1$",
+           "both slopes are $2$"
+          ]
+         ],
+         "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
         },
         {
          "w": "$b$ is any number except $3$, for example $b = 1$",
@@ -1416,6 +1488,9 @@ window.UNITS.e5={
         {
          "f": "[[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]]",
          "c": "An example with a = 2 and b = −1: the lines are parallel."
+        },
+        {
+         "k": "Subtracting the two equations would leave $0$ equal to a number that is not $0$."
         }
        ],
        "ans": "$a = 2$, $b \\ne 3$"
@@ -1426,6 +1501,9 @@ window.UNITS.e5={
        "text": "Choose $a$ and $b$ so that there is exactly one solution.",
        "sol": [
         {
+         "p": "Two lines with different slopes must cross exactly once."
+        },
+        {
          "w": "$a \\ne 2$, for example $a = 5$",
          "r": "Different slopes make the lines cross once.",
          "m": "A1"
@@ -1433,11 +1511,22 @@ window.UNITS.e5={
         {
          "w": "$b$ can be any number",
          "r": "The intercepts do not matter.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "Solution of a system",
+           "the values that make both equations true at once",
+           "a single crossing means one pair of values"
+          ]
+         ],
+         "y": "On a graph those values are a point on both lines, which is where the lines cross."
         },
         {
          "f": "[[plot -6 6 -4 8 | grid | line 2,3 | dash -1,3]]",
          "c": "An example with a = −1: the slopes are different, so the lines cross once."
+        },
+        {
+         "k": "In the picture, with $a = -1$ and $b = 3$, the lines meet at $(0, 3)$ and nowhere else."
         }
        ],
        "ans": "$a \\ne 2$"
@@ -1668,6 +1757,9 @@ window.UNITS.e5={
      "text": "Draw both lines on the same axes.",
      "sol": [
       {
+       "p": "Two points are enough to draw each line. Choose easy values of $x$."
+      },
+      {
        "w": "Points for $y = x + 1$: $(0, 1)$, $(3, 4)$. For $y = -2x + 7$: $(0, 7)$, $(3, 1)$.",
        "r": "Find two points on each line.",
        "m": "M1"
@@ -1676,6 +1768,9 @@ window.UNITS.e5={
        "w": "[[plot -2 6 -2 9 | grid | line 1,1 | line -2,7 | pt 2,3 e (2, 3)]]",
        "r": "Draw both lines through their points.",
        "m": "A1"
+      },
+      {
+       "k": "A third point fits each line: $(1, 2)$ on the first and $(1, 5)$ on the second."
       }
      ],
      "ans": "two lines crossing at $(2, 3)$"
@@ -1686,6 +1781,9 @@ window.UNITS.e5={
      "text": "Write the solution and check it in both equations.",
      "sol": [
       {
+       "p": "The solution is the point that both lines share."
+      },
+      {
        "w": "$(2, 3)$",
        "r": "Read the point where the lines cross.",
        "m": "A1"
@@ -1693,7 +1791,18 @@ window.UNITS.e5={
       {
        "w": "$3 = 2 + 1$ and $3 = -2(2) + 7$",
        "r": "Substitute $x = 2$, $y = 3$ into each equation.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "true in both equations"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
+      },
+      {
+       "k": "The point is exactly where the two lines were drawn crossing in (a)."
       }
      ],
      "ans": "$(2, 3)$"
@@ -1718,6 +1827,9 @@ window.UNITS.e5={
      "text": "Solve $y = 2x - 3$ and $3x + 2y = 15$.",
      "sol": [
       {
+       "p": "One equation already has $y$ on its own, so substitute it into the other."
+      },
+      {
        "w": "$3x + 2(2x - 3) = 15$",
        "r": "Substitute $2x - 3$ for $y$.",
        "m": "M1"
@@ -1736,6 +1848,9 @@ window.UNITS.e5={
        "w": "$(3, 3)$",
        "r": "Write both values as a point.",
        "m": "A1"
+      },
+      {
+       "k": "In the second equation, three $3$s and two $3$s make $15$."
       }
      ],
      "ans": "$(3, 3)$"
@@ -1760,6 +1875,9 @@ window.UNITS.e5={
      "text": "Solve $2x + 3y = 16$ and $4x - 3y = 14$.",
      "sol": [
       {
+       "p": "The $y$ terms are $+3y$ and $-3y$, so adding the equations removes them."
+      },
+      {
        "w": "$6x = 30$",
        "r": "Add the two equations, so that the $y$ terms cancel.",
        "m": "M1"
@@ -1778,6 +1896,9 @@ window.UNITS.e5={
        "w": "$y = 2$",
        "r": "Solve for $y$.",
        "m": "A1"
+      },
+      {
+       "k": "The second equation agrees: $4(5) - 3(2) = 14$."
       }
      ],
      "ans": "$(5, 2)$"
@@ -1802,6 +1923,9 @@ window.UNITS.e5={
      "text": "How many solutions do $4x - 2y = 6$ and $y = 2x - 3$ have? Explain.",
      "sol": [
       {
+       "p": "Put both equations in the same form and compare them."
+      },
+      {
        "w": "$4x - 2y = 6$ gives $y = 2x - 3$",
        "r": "Solve the first equation for $y$.",
        "m": "M1"
@@ -1809,7 +1933,18 @@ window.UNITS.e5={
       {
        "w": "Infinitely many",
        "r": "The two equations are the same line.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "every point of the line works in both"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
+      },
+      {
+       "k": "The points $(0, -3)$ and $(2, 1)$ each satisfy both equations."
       }
      ],
      "ans": "Infinitely many"
@@ -1820,14 +1955,28 @@ window.UNITS.e5={
      "text": "Change one number in $y = 2x - 3$ so that there is no solution.",
      "sol": [
       {
+       "p": "No solution needs parallel lines: the same slope and a different crossing on the $y$-axis."
+      },
+      {
        "w": "Keep the slope $2$ and change the constant",
        "r": "Parallel lines have equal slopes and different intercepts.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "both slopes stay $2$"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
       },
       {
        "w": "For example, $y = 2x + 1$",
        "r": "Any constant other than $-3$ works.",
        "m": "A1"
+      },
+      {
+       "k": "The two lines stay $4$ units apart at every value of $x$."
       }
      ],
      "ans": "For example, $y = 2x + 1$"
@@ -1852,14 +2001,28 @@ window.UNITS.e5={
      "text": "Write a system for the smaller angle $x$ and the larger angle $y$.",
      "sol": [
       {
+       "p": "The word supplementary gives one equation, and the sentence about the larger angle gives the other."
+      },
+      {
        "w": "$x + y = 180$",
        "r": "The two angles make a straight line.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Angles on a straight line",
+         "angles side by side on a straight line add to $180^\\circ$",
+         "$x + y = 180$"
+        ]
+       ],
+       "y": "A straight line is half of a full turn of $360^\\circ$."
       },
       {
        "w": "$y = 3x - 20$",
        "r": "Write \"three times the smaller, less $20$\".",
        "m": "A1"
+      },
+      {
+       "k": "The second equation reads as the sentence does: triple the smaller, then take $20$."
       }
      ],
      "ans": "$x + y = 180$, $y = 3x - 20$"
@@ -1869,6 +2032,9 @@ window.UNITS.e5={
      "marks": 3,
      "text": "Find both angles.",
      "sol": [
+      {
+       "p": "The letter $y$ is already on its own, so substitute for it."
+      },
       {
        "w": "$x + (3x - 20) = 180$",
        "r": "Substitute the second equation into the first.",
@@ -1883,6 +2049,9 @@ window.UNITS.e5={
        "w": "$y = 130$",
        "r": "Substitute back into $y = 3x - 20$.",
        "m": "A1"
+      },
+      {
+       "k": "Side by side, $50^\\circ$ and $130^\\circ$ fill the straight line in the picture."
       }
      ],
      "ans": "$50^\\circ$ and $130^\\circ$"
@@ -1908,6 +2077,9 @@ window.UNITS.e5={
      "text": "Write the distance $d$ from the start line after $t$ seconds for each person.",
      "sol": [
       {
+       "p": "Distance from the start line is the head start plus speed times time."
+      },
+      {
        "w": "$d = 4t + 20$ for Lin",
        "r": "Use speed times time plus the head start.",
        "m": "A1"
@@ -1915,7 +2087,18 @@ window.UNITS.e5={
       {
        "w": "$d = 6t$ for Tom",
        "r": "Tom starts at $0$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "speed is the slope and head start the intercept"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "At $t = 0$ Lin is at $20$ m and Tom at $0$ m."
       }
      ],
      "ans": "$d = 4t + 20$, $d = 6t$"
@@ -1926,6 +2109,9 @@ window.UNITS.e5={
      "text": "When does Tom catch Lin?",
      "sol": [
       {
+       "p": "Tom catches Lin when both are the same distance from the start."
+      },
+      {
        "w": "$6t = 4t + 20$",
        "r": "Set the two distances equal.",
        "m": "M1"
@@ -1933,7 +2119,18 @@ window.UNITS.e5={
       {
        "w": "$t = 10$ seconds",
        "r": "Solve the equation.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "one time and one distance for both"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
+      },
+      {
+       "k": "After $10$ s each of them is $60$ m from the start."
       }
      ],
      "ans": "$10$ s"
@@ -1944,14 +2141,28 @@ window.UNITS.e5={
      "text": "If Lin ran at $6$ meters each second, would Tom ever catch Lin? Explain.",
      "sol": [
       {
+       "p": "Compare the two equations if the speeds were equal."
+      },
+      {
        "w": "The lines $d = 6t + 20$ and $d = 6t$ are parallel",
        "r": "They have the same slope and different intercepts.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "both slopes are $6$"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
       },
       {
        "w": "No",
        "r": "Parallel lines never meet.",
        "m": "R1"
+      },
+      {
+       "k": "The gap between them stays $20$ m at every moment."
       }
      ],
      "ans": "No"
@@ -2203,14 +2414,36 @@ window.UNITS.e5={
      "text": "Write the equation of each line.",
      "sol": [
       {
+       "p": "For each line, read where it crosses the $y$-axis and how far it climbs for each step right."
+      },
+      {
        "w": "$L$: $y = \\dfrac12 x + 1$",
        "r": "Read the intercept and count the rise over run.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$L$ starts at $1$ and rises $\\dfrac12$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
       },
       {
        "w": "$M$: $y = -x + 4$",
        "r": "Read the intercept and count the rise over run.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$M$ starts at $4$ and falls $1$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "Line $L$ climbs and line $M$ falls, matching the signs of the slopes."
       }
      ],
      "ans": "$y = \\dfrac12 x + 1$ and $y = -x + 4$"
@@ -2221,14 +2454,28 @@ window.UNITS.e5={
      "text": "Find the solution of the system.",
      "sol": [
       {
+       "p": "The solution is where the two lines cross. Test it in both equations."
+      },
+      {
        "w": "The lines cross at $(2, 2)$",
        "r": "Read the point of intersection.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "the shared point"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
       },
       {
        "w": "Check: $\\dfrac12 (2) + 1 = 2$ and $-2 + 4 = 2$",
        "r": "Substitute into both equations.",
        "m": "A1"
+      },
+      {
+       "k": "The crossing in the picture is $2$ across and $2$ up."
       }
      ],
      "ans": "$(2, 2)$"
@@ -2253,8 +2500,11 @@ window.UNITS.e5={
      "text": "Find the two numbers using a system.",
      "sol": [
       {
+       "p": "Name the two numbers, then write one equation for each sentence."
+      },
+      {
        "w": "$y = 2x + 3$",
-       "r": "Write the first sentence with $x$ for the smaller number.",
+       "r": "Let $x$ be the smaller number and $y$ the larger.",
        "m": "M1"
       },
       {
@@ -2271,6 +2521,9 @@ window.UNITS.e5={
        "w": "$y = 19$",
        "r": "Substitute $x = 8$ into $y = 2x + 3$.",
        "m": "A1"
+      },
+      {
+       "k": "Twice $8$ is $16$, and $19$ is $3$ more than that."
       }
      ],
      "ans": "$8$ and $19$"
@@ -2295,8 +2548,11 @@ window.UNITS.e5={
      "text": "Find the price of one coffee and of one cake.",
      "sol": [
       {
+       "p": "Both orders have two cakes, so subtracting one order from the other removes the cakes."
+      },
+      {
        "w": "$3c + 2k = 255$ and $5c + 2k = 365$",
-       "r": "Write one equation for each order.",
+       "r": "Let $c$ be the price of a coffee and $k$ of a cake, in baht.",
        "m": "M1"
       },
       {
@@ -2313,6 +2569,9 @@ window.UNITS.e5={
        "w": "$k = 45$ baht",
        "r": "Solve for $k$.",
        "m": "A1"
+      },
+      {
+       "k": "The dearer order costs $5 \\times 55 + 2 \\times 45 = 365$ baht."
       }
      ],
      "ans": "coffee $55$ baht, cake $45$ baht"
@@ -2337,14 +2596,28 @@ window.UNITS.e5={
      "text": "Do the two plans ever cost the same? Explain.",
      "sol": [
       {
+       "p": "Compare the fixed fee and the price per minute of the two plans."
+      },
+      {
        "w": "Same slope $5$, different fixed fees",
        "r": "Compare the two expressions.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "both slopes are $5$"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
       },
       {
        "w": "No",
        "r": "The lines are parallel, so plan B is always $50$ baht cheaper.",
        "m": "R1"
+      },
+      {
+       "k": "After $100$ minutes the bills are $700$ and $650$ baht, still $50$ apart."
       }
      ],
      "ans": "No"
@@ -2355,14 +2628,20 @@ window.UNITS.e5={
      "text": "Plan B changes its price per minute so that the plans cost the same after $25$ minutes. What is the new price per minute?",
      "sol": [
       {
+       "p": "The new price per minute is unknown, but the two costs must agree at $25$ minutes."
+      },
+      {
        "w": "$150 + 25k = 200 + 5(25)$",
-       "r": "Set the costs equal at $x = 25$.",
+       "r": "Let $k$ be plan B's new price per minute.",
        "m": "M1"
       },
       {
        "w": "$k = 7$ baht",
        "r": "Solve $25k = 175$.",
        "m": "A1"
+      },
+      {
+       "k": "At $25$ minutes each plan now costs $325$ baht."
       }
      ],
      "ans": "$7$ baht"
@@ -2387,14 +2666,28 @@ window.UNITS.e5={
      "text": "Write a system for the length $l$ and width $w$.",
      "sol": [
       {
+       "p": "Use the perimeter for one equation and the sentence about the length for the other."
+      },
+      {
        "w": "$2l + 2w = 46$",
        "r": "Use the perimeter.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Perimeter of a rectangle",
+         "$P = 2(l + w)$",
+         "$P = 46$"
+        ]
+       ],
+       "y": "Going once round the rectangle passes two lengths and two widths."
       },
       {
        "w": "$l = 2w + 5$",
        "r": "Write the second sentence.",
        "m": "A1"
+      },
+      {
+       "k": "The picture shows $l$ as the longer side, which the second equation requires."
       }
      ],
      "ans": "$2l + 2w = 46$, $l = 2w + 5$"
@@ -2404,6 +2697,9 @@ window.UNITS.e5={
      "marks": 3,
      "text": "Find the area of the rectangle.",
      "sol": [
+      {
+       "p": "The area needs both sides, so solve the system first."
+      },
       {
        "w": "$2(2w + 5) + 2w = 46$",
        "r": "Substitute the second equation into the first.",
@@ -2418,6 +2714,9 @@ window.UNITS.e5={
        "w": "Area $= 17 \\times 6 = 102$ cm²",
        "r": "Multiply length by width.",
        "m": "A1"
+      },
+      {
+       "k": "The sides give a perimeter of $2 \\times 23 = 46$ cm."
       }
      ],
      "ans": "$102$ cm²"
@@ -2443,6 +2742,9 @@ window.UNITS.e5={
      "text": "Write a system for the number of adult tickets $a$ and student tickets $s$.",
      "sol": [
       {
+       "p": "One equation counts the tickets and the other counts the money."
+      },
+      {
        "w": "$a + s = 150$",
        "r": "Count the tickets.",
        "m": "A1"
@@ -2451,6 +2753,9 @@ window.UNITS.e5={
        "w": "$120a + 80s = 14800$",
        "r": "Add the money.",
        "m": "A1"
+      },
+      {
+       "k": "Both equations use the same two unknowns, $a$ and $s$."
       }
      ],
      "ans": "$a + s = 150$, $120a + 80s = 14800$"
@@ -2460,6 +2765,9 @@ window.UNITS.e5={
      "marks": 3,
      "text": "How many of each kind were sold?",
      "sol": [
+      {
+       "p": "Make the $s$ terms match, then subtract."
+      },
       {
        "w": "$80a + 80s = 12000$",
        "r": "Multiply the first equation by $80$.",
@@ -2474,6 +2782,9 @@ window.UNITS.e5={
        "w": "$s = 80$",
        "r": "Use $a + s = 150$.",
        "m": "A1"
+      },
+      {
+       "k": "Money taken: $70 \\times 120 + 80 \\times 80 = 14800$ baht."
       }
      ],
      "ans": "$70$ adult, $80$ student"
@@ -2484,9 +2795,15 @@ window.UNITS.e5={
      "text": "Could $150$ tickets ever bring in $19000$ baht? Explain.",
      "sol": [
       {
+       "p": "Find the most that $150$ tickets could possibly bring in."
+      },
+      {
        "w": "No, because $150$ adult tickets bring in only $18000$ baht",
        "r": "The most possible is when every ticket is an adult ticket.",
        "m": "R1"
+      },
+      {
+       "k": "The target of $19000$ baht is $1000$ more than that."
       }
      ],
      "ans": "No"

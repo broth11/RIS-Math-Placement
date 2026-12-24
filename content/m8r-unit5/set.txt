@@ -5,40 +5,61 @@
 @@frq 1 | On-level | Draw and solve
 The system is $y = x + 1$ and $y = -2x + 7$.
 (a) [2] Draw both lines on the same axes.
+~plan Two points are enough to draw each line. Choose easy values of $x$.
 >> Points for $y = x + 1$: $(0, 1)$, $(3, 4)$. For $y = -2x + 7$: $(0, 7)$, $(3, 1)$. || Find two points on each line. || M1
 >> [[plot -2 6 -2 9 | grid | line 1,1 | line -2,7 | pt 2,3 e (2, 3)]] || Draw both lines through their points. || A1
+~skip rule: these plot points and join them
+~check A third point fits each line: $(1, 2)$ on the first and $(1, 5)$ on the second.
 = two lines crossing at $(2, 3)$
 ?? -2*2+7==2+1
 (b) [2] Write the solution and check it in both equations.
+~plan The solution is the point that both lines share.
 >> $(2, 3)$ || Read the point where the lines cross. || A1
 >> $3 = 2 + 1$ and $3 = -2(2) + 7$ || Substitute $x = 2$, $y = 3$ into each equation. || R1
+~rule Solution of a system | true in both equations
+~skip rule: the first step reads the graph
+~check The point is exactly where the two lines were drawn crossing in (a).
 = $(2, 3)$
 ?? 2+1==3 and -4+7==3
 @@frq 2 | On-level | Substitute
 (a) [4] Solve $y = 2x - 3$ and $3x + 2y = 15$.
+~plan One equation already has $y$ on its own, so substitute it into the other.
 >> $3x + 2(2x - 3) = 15$ || Substitute $2x - 3$ for $y$. || M1
 >> $7x - 6 = 15$, so $x = 3$ || Multiply out, collect like terms and solve. || M1
 >> $y = 2(3) - 3 = 3$ || Substitute $x = 3$ back into the first equation. || A1
 >> $(3, 3)$ || Write both values as a point. || A1
+~skip rule: these substitute and solve
+~check In the second equation, three $3$s and two $3$s make $15$.
 = $(3, 3)$
 ?? 3*3+2*3==15 and 2*3-3==3
 @@frq 3 | On-level | Eliminate
 (a) [4] Solve $2x + 3y = 16$ and $4x - 3y = 14$.
+~plan The $y$ terms are $+3y$ and $-3y$, so adding the equations removes them.
 >> $6x = 30$ || Add the two equations, so that the $y$ terms cancel. || M1
 >> $x = 5$ || Divide both sides by $6$. || A1
 >> $2(5) + 3y = 16$ || Substitute $x = 5$ into the first equation. || M1
 >> $y = 2$ || Solve for $y$. || A1
+~skip rule: these add the equations and substitute
+~check The second equation agrees: $4(5) - 3(2) = 14$.
 = $(5, 2)$
 ?? 10+6==16 and 20-6==14
 @@frq 4 | On-level | How many solutions
 (a) [2] How many solutions do $4x - 2y = 6$ and $y = 2x - 3$ have? Explain.
+~plan Put both equations in the same form and compare them.
 >> $4x - 2y = 6$ gives $y = 2x - 3$ || Solve the first equation for $y$. || M1
 >> Infinitely many || The two equations are the same line. || R1
+~rule Solution of a system | every point of the line works in both
+~skip rule: the first step rearranges
+~check The points $(0, -3)$ and $(2, 1)$ each satisfy both equations.
 = Infinitely many
 ?? expand(4*x-2*(2*x-3))==6
 (b) [2] Change one number in $y = 2x - 3$ so that there is no solution.
+~plan No solution needs parallel lines: the same slope and a different crossing on the $y$-axis.
 >> Keep the slope $2$ and change the constant || Parallel lines have equal slopes and different intercepts. || M1
+~rule Parallel lines | both slopes stay $2$
 >> For example, $y = 2x + 1$ || Any constant other than $-3$ works. || A1
+~skip rule: the second step gives one choice
+~check The two lines stay $4$ units apart at every value of $x$.
 = For example, $y = 2x + 1$
 ?? 1!=-3
 @@frq 2,3 | Multistage | Two angles
@@ -47,13 +68,20 @@ Two angles are supplementary, so they add to $180^\circ$. The larger angle is $2
 [[geo auto 260 140 | seg -6,0 6,0 | seg 0,0 3.2,3.8 | name 2,0.8 x° | name -2,0.8 y°]]
 
 (a) [2] Write a system for the smaller angle $x$ and the larger angle $y$.
+~plan The word supplementary gives one equation, and the sentence about the larger angle gives the other.
 >> $x + y = 180$ || The two angles make a straight line. || A1
+~rule Angles on a straight line | $x + y = 180$
 >> $y = 3x - 20$ || Write "three times the smaller, less $20$". || A1
+~skip rule: the second step translates a sentence
+~check The second equation reads as the sentence does: triple the smaller, then take $20$.
 = $x + y = 180$, $y = 3x - 20$
 (b) [3] Find both angles.
+~plan The letter $y$ is already on its own, so substitute for it.
 >> $x + (3x - 20) = 180$ || Substitute the second equation into the first. || M1
 >> $x = 50$ || Solve $4x = 200$. || A1
 >> $y = 130$ || Substitute back into $y = 3x - 20$. || A1
+~skip rule: these substitute and solve
+~check Side by side, $50^\circ$ and $130^\circ$ fill the straight line in the picture.
 = $50^\circ$ and $130^\circ$
 ?? 50+130==180 and 3*50-20==130
 @@frq 1,4 | Multistage | A head start
@@ -62,16 +90,28 @@ Lin walks $4$ meters each second and starts $20$ meters ahead. Tom runs $6$ mete
 [[plot 0 16 0 100 | seg 0,20 16,84 cc | seg 0,0 16,96 cc | name 12,62 Lin | name 12,82 Tom | xl time (s) | yl distance (m)]]
 
 (a) [2] Write the distance $d$ from the start line after $t$ seconds for each person.
+~plan Distance from the start line is the head start plus speed times time.
 >> $d = 4t + 20$ for Lin || Use speed times time plus the head start. || A1
 >> $d = 6t$ for Tom || Tom starts at $0$. || A1
+~rule Slope-intercept form | speed is the slope and head start the intercept
+~skip rule: the first step builds Lin's equation
+~check At $t = 0$ Lin is at $20$ m and Tom at $0$ m.
 = $d = 4t + 20$, $d = 6t$
 (b) [2] When does Tom catch Lin?
+~plan Tom catches Lin when both are the same distance from the start.
 >> $6t = 4t + 20$ || Set the two distances equal. || M1
 >> $t = 10$ seconds || Solve the equation. || A1
+~rule Solution of a system | one time and one distance for both
+~skip rule: the first step equates the distances
+~check After $10$ s each of them is $60$ m from the start.
 = $10$ s
 ?? 6*10==4*10+20
 (c) [2] If Lin ran at $6$ meters each second, would Tom ever catch Lin? Explain.
+~plan Compare the two equations if the speeds were equal.
 >> The lines $d = 6t + 20$ and $d = 6t$ are parallel || They have the same slope and different intercepts. || M1
+~rule Parallel lines | both slopes are $6$
 >> No || Parallel lines never meet. || R1
+~skip rule: the last step concludes
+~check The gap between them stays $20$ m at every moment.
 = No
 ?? 20!=0

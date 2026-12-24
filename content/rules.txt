@@ -150,3 +150,6 @@ Exterior angles of a polygon | one at each corner, they add to $360^\circ$ | Wal
 
 # Proportional relationships
 Proportional relationship | $y = kx$, where $k$ is the constant rate | Every value of $y$ is the same multiple of $x$, and $x = 0$ gives $y = 0$, so the graph goes through the origin.
+
+# Systems of equations
+Solution of a system | the values that make both equations true at once | On a graph those values are a point on both lines, which is where the lines cross.

@@ -4,24 +4,34 @@ Find where two lines cross.
 @@mcq Solving by graphing
 To solve $2x + 1 = 7 - x$ with graphs, you graph
 * $y = 2x + 1$ and $y = 7 - x$, then read the $x$-value where they cross :: Each side of the equation is one line.
-- $y = 2x + 1 - 7 - x$ and read the $y$-intercept :: The solution is not a $y$-intercept.
-- only $y = 2x + 1$ :: Both sides are needed.
-- both lines, then read the $y$-value where they cross :: The equation asks for $x$.
+- $y = 2x + 1 - 7 - x$ and read the $y$-intercept :: The solution is not a $y$-intercept. ::: Folded the equation into one line and then looked in the wrong place.
+- only $y = 2x + 1$ :: Both sides are needed. ::: Drew one side and left nothing to compare it with.
+- both lines, then read the $y$-value where they cross :: The equation asks for $x$. ::: Gave the height of the crossing instead of the input.
+~plan Each side of the equation can be drawn as its own line. Where the lines cross, the sides are equal.
 >> [[plot -2 6 -1 8 | grid | line 2,1 | dash -1,7 | pt 2,5 e (2, 5)]] || The lines cross where x = 2.
 >> The lines cross at $(2, 5)$, so $x = 2$ || Graph each side and read the $x$-coordinate.
+~rule Solution of a system | both lines pass through $(2, 5)$
+~check At $x = 2$ each side of the equation is worth $5$.
 ?? 2*2+1==7-2
 @@frq Advanced | Two plans
 Plan A: $y = 2x + 1$. Plan B: $y = x + 4$.
 (a) [3] Find the crossing point of the two lines, without a graph, and check it.
+~plan Where the lines cross they have the same $y$, so set the two expressions equal.
 >> $2x + 1 = x + 4$ || At the crossing both $y$-values are equal. || M1
+~rule Solution of a system | one point on both lines
 >> $x = 3$ || Subtract $x$ and $1$ from both sides. || A1
 >> $y = 7$, and $3 + 4 = 7$ || Substitute into both equations. || A1
+~skip rule: the later steps solve and substitute
+~check Both plans give $7$ when $x$ is $3$.
 = $(3, 7)$
 ?? 2*3+1==3+4==7
 (b) [2] For which values of $x$ is Plan B greater than Plan A?
+~plan The crossing divides the graph in two, and on each side one line is above the other.
 >> $x + 4 > 2x + 1$ means $x < 3$ || Compare the lines on each side of the crossing. || M1
 >> Plan B is greater when $x < 3$ || B starts higher and A grows faster. || R1
+~skip rule: these solve an inequality and state it
 >> [[plot -2 7 0 14 | line 2,1 | dash 1,4 | pt 3,7 se (3, 7) | tag 6,13 w A | tag 6.4,10.2 s B]] || Before x = 3, the dashed line (Plan B) is higher.
+~check Try $x = 0$: Plan B gives $4$ and Plan A only $1$.
 = $x < 3$
 ?? 0+4>2*0+1 and 4+4<2*4+1
 
@@ -31,14 +41,20 @@ Replace one variable using the other equation.
 @@frq Advanced | Ticket sales
 A show sold $120$ tickets. Adult tickets cost $200$ baht and child tickets cost $80$ baht. The total was $16{,}800$ baht.
 (a) [2] Write two equations with $a$ adults and $c$ children.
+~plan There are two facts, the number of tickets and the money, so write one equation for each.
 >> $a + c = 120$ || Count the tickets. || A1
 >> $200a + 80c = 16800$ || Add the money from each kind of ticket. || A1
+~skip rule: these turn the two facts into equations
+~check The money equation uses each price once, $200$ for an adult and $80$ for a child.
 = $a + c = 120$, $200a + 80c = 16800$
 ?? 200*60+80*60==16800
 (b) [3] Solve by substitution.
+~plan The first equation is easy to solve for one letter. Put that into the second.
 >> $c = 120 - a$ || Solve the first equation for $c$. || M1
 >> $200a + 80(120 - a) = 16800$, so $120a = 7200$ || Substitute, expand and collect. || M1
 >> $a = 60$, $c = 60$ || Divide by $120$, then find $c$. || A1
+~skip rule: these substitute and solve
+~check Sixty tickets of each kind bring in $12000 + 4800 = 16800$ baht.
 = $60$ adults and $60$ children
 ?? 60+60==120 and 200*60+80*60==16800
 
@@ -48,15 +64,21 @@ Add or subtract the equations to remove one variable.
 @@frq Advanced | Fruit prices
 Three mangoes and two papayas cost $165$ baht. Five mangoes and four papayas cost $295$ baht.
 (a) [2] Write the system.
->> $3m + 2p = 165$ || Write the first purchase. || A1
+~plan Each purchase gives one equation, with the two prices as the unknowns.
+>> $3m + 2p = 165$ || Let $m$ be the price of a mango and $p$ of a papaya, in baht. || A1
 >> $5m + 4p = 295$ || Write the second purchase. || A1
+~skip rule: these turn the two purchases into equations
+~check Each equation counts fruit on the left and money on the right.
 = $3m + 2p = 165$ and $5m + 4p = 295$
 ?? 3*35+2*30==165 and 5*35+4*30==295
 (b) [4] Find the price of each fruit.
+~plan Doubling the first equation makes the $p$ terms match, so subtracting removes them.
 >> $6m + 4p = 330$ || Multiply the first equation by $2$. || M1
 >> $m = 35$ || Subtract the second equation from this. || M1
 >> $3(35) + 2p = 165$, so $2p = 60$ || Substitute into the first equation. || A1
 >> $p = 30$ || Divide by $2$. || A1
+~skip rule: these eliminate one letter and substitute
+~check The second purchase works too: $5 \times 35 + 4 \times 30 = 295$.
 = Mango $35$ baht, papaya $30$ baht
 ?? 3*35+2*30==165
 
@@ -66,14 +88,22 @@ Recognize systems with no solution or infinitely many.
 @@frq Advanced | Choose the number
 The system is $y = 2x + 3$ and $y = ax + b$.
 (a) [2] Choose $a$ and $b$ so that there is no solution.
+~plan No solution means the two lines never meet, so they must be parallel and not the same.
 >> $a = 2$, so the slopes match || Parallel lines have equal slopes. || A1
+~rule Parallel lines | both slopes are $2$
 >> $b$ is any number except $3$, for example $b = 1$ || The intercepts must differ. || A1
+~skip rule: the second step keeps the lines apart
 >> [[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]] || An example with a = 2 and b = −1: the lines are parallel.
+~check Subtracting the two equations would leave $0$ equal to a number that is not $0$.
 = $a = 2$, $b \ne 3$
 ?? 2==2 and 1!=3
 (b) [2] Choose $a$ and $b$ so that there is exactly one solution.
+~plan Two lines with different slopes must cross exactly once.
 >> $a \ne 2$, for example $a = 5$ || Different slopes make the lines cross once. || A1
 >> $b$ can be any number || The intercepts do not matter. || R1
+~rule Solution of a system | a single crossing means one pair of values
+~skip rule: the first step chooses the slope
 >> [[plot -6 6 -4 8 | grid | line 2,3 | dash -1,3]] || An example with a = −1: the slopes are different, so the lines cross once.
+~check In the picture, with $a = -1$ and $b = 3$, the lines meet at $(0, 3)$ and nowhere else.
 = $a \ne 2$
 ?? 5!=2
