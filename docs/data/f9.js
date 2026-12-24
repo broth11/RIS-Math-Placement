@@ -1305,10 +1305,127 @@ window.UNITS.f9={
  ],
  "set": [
   {
-   "id": "f9-s-m1",
+   "id": "f9-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "How many real solutions does $x^2 - 10x + 25 = 0$ have?",
+   "kind": "Read the graph",
+   "stem": "The graph of $y = x^2 - 2x - 8$ is shown. The solutions of $x^2 - 2x - 8 = 0$ are\n\n[[plot -5 7 -10 6 | grid | 1,-2,-8]]",
+   "opts": [
+    {
+     "t": "$x = -8$",
+     "fb": "That is the $y$-intercept.",
+     "ok": false
+    },
+    {
+     "t": "$x = 1$",
+     "fb": "That is the axis of symmetry.",
+     "ok": false
+    },
+    {
+     "t": "$x = -2$ and $x = 4$",
+     "fb": "The graph crosses the $x$-axis there.",
+     "ok": true
+    },
+    {
+     "t": "$x = 2$ and $x = -4$",
+     "fb": "The signs are swapped.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -5 7 -10 6 | grid | 1,-2,-8 | pt -2,0 nw (−2, 0) | pt 4,0 ne (4, 0)]]",
+     "c": "Read the x-intercepts."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-m2",
+   "type": "mcq",
+   "kind": "Square roots",
+   "stem": "The solutions of $x^2 = 81$ are",
+   "opts": [
+    {
+     "t": "$x = 9$ and $x = -9$",
+     "fb": "Both numbers have a square of $81$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 40.5$",
+     "fb": "Take the square root. Do not halve.",
+     "ok": false
+    },
+    {
+     "t": "$x = 9$ only",
+     "fb": "$(-9)^2$ is also $81$.",
+     "ok": false
+    },
+    {
+     "t": "there are none",
+     "fb": "$81$ is positive, so there are two.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = \\pm\\sqrt{81} = \\pm 9$",
+     "r": "Take both square roots."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-m3",
+   "type": "mcq",
+   "kind": "Complete the square",
+   "stem": "Which number must be added to $x^2 + 14x$ to make a perfect square trinomial?",
+   "opts": [
+    {
+     "t": "$49$",
+     "fb": "$\\left(\\dfrac{14}{2}\\right)^2 = 49$.",
+     "ok": true
+    },
+    {
+     "t": "$196$",
+     "fb": "Halve $14$ before you square.",
+     "ok": false
+    },
+    {
+     "t": "$7$",
+     "fb": "Square the $7$.",
+     "ok": false
+    },
+    {
+     "t": "$14$",
+     "fb": "Halve the coefficient of $x$, then square.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\left(\\dfrac{14}{2}\\right)^2 = 7^2 = 49$",
+     "r": "Halve $14$ and square the result."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-m4",
+   "type": "mcq",
+   "kind": "The discriminant",
+   "stem": "How many real solutions does $x^2 + 2x + 7 = 0$ have?",
    "opts": [
     {
      "t": "three",
@@ -1316,29 +1433,25 @@ window.UNITS.f9={
      "ok": false
     },
     {
-     "t": "one",
-     "fb": "The discriminant is $0$.",
+     "t": "none",
+     "fb": "$b^2 - 4ac = -24$, which is negative.",
      "ok": true
     },
     {
      "t": "two",
-     "fb": "That needs a positive discriminant.",
+     "fb": "That needs $b^2 - 4ac > 0$.",
      "ok": false
     },
     {
-     "t": "none",
-     "fb": "That needs a negative discriminant.",
+     "t": "one",
+     "fb": "That needs $b^2 - 4ac = 0$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -1 11 -2 16 | fn x^2-10x+25 | pt 5,0 n (5, 0)]]",
-     "c": "The graph touches the x-axis once."
-    },
-    {
-     "w": "$100 - 100 = 0$",
-     "r": "Find the discriminant."
+     "w": "$b^2 - 4ac = 2^2 - 4(1)(7) = -24$",
+     "r": "Substitute $a = 1$, $b = 2$ and $c = 7$."
     }
    ],
    "marks": 1,
@@ -1348,199 +1461,908 @@ window.UNITS.f9={
    "calc": true
   },
   {
-   "id": "f9-s-m2",
+   "id": "f9-a-s-m5",
    "type": "mcq",
-   "kind": "First step",
-   "stem": "To solve $(x - 7)^2 = 20$, first",
+   "kind": "Count the meetings",
+   "stem": "How many solutions does the system $y = x^2$ and $y = 2x - 1$ have?",
    "opts": [
     {
-     "t": "take both square roots of each side",
-     "fb": "The square is already alone.",
+     "t": "infinitely many",
+     "fb": "A line and a parabola meet at most twice.",
+     "ok": false
+    },
+    {
+     "t": "exactly one",
+     "fb": "$x^2 - 2x + 1 = 0$ has a repeated root.",
      "ok": true
     },
     {
-     "t": "add $7$ to $20$ before taking roots",
-     "fb": "Undo the square first.",
+     "t": "two",
+     "fb": "The line only touches the parabola.",
      "ok": false
     },
     {
-     "t": "expand and then divide by $x$",
-     "fb": "That is not needed and loses solutions.",
-     "ok": false
-    },
-    {
-     "t": "divide both sides by $7$",
-     "fb": "The $7$ is inside the bracket.",
+     "t": "none",
+     "fb": "The two graphs meet at $(1, 1)$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$x - 7 = \\pm\\sqrt{20}$",
-     "r": "Take the square root of both sides."
+     "w": "$x^2 = 2x - 1$, so $(x - 1)^2 = 0$",
+     "r": "Set the two expressions equal."
+    },
+    {
+     "f": "[[plot -3 4 -2 8 | 1,0,0 | line 2,-1 | pt 1,1 e (1, 1)]]",
+     "c": "The line touches the parabola once."
     }
    ],
    "marks": 1,
    "pages": [
-    1,
-    2
+    5
    ],
    "calc": true
   },
   {
-   "id": "f9-s-f1",
+   "id": "f9-a-s-f1",
    "type": "frq",
-   "level": "On-level",
-   "title": "Square roots",
+   "level": "Basic",
+   "title": "Solve by graphing",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Solve $3(x + 1)^2 = 48$.",
+     "text": "Solve $x^2 + 2x - 3 = 0$ by graphing.",
      "sol": [
       {
-       "w": "$(x + 1)^2 = 16$",
-       "r": "Divide both sides by $3$.",
+       "w": "Axis $x = -1$, vertex $(-1, -4)$, $y$-intercept $-3$",
+       "r": "Find the key points of $y = x^2 + 2x - 3$.",
        "m": "M1"
       },
       {
-       "w": "$x + 1 = \\pm 4$",
-       "r": "Take both square roots.",
-       "m": "M1"
+       "w": "[[plot -5 4 -5 6 | grid | 1,2,-3 | pt -3,0 nw (−3, 0) | pt 1,0 ne (1, 0) | pt -1,-4 s (−1, −4)]]",
+       "r": "Draw the parabola.",
+       "m": "A1"
       },
       {
-       "w": "$x = 3$ or $x = -5$",
-       "r": "Subtract $1$ from each.",
+       "w": "$x = -3$ and $x = 1$",
+       "r": "Read the $x$-intercepts.",
        "m": "A1"
       }
      ],
-     "ans": "$x = 3, -5$"
+     "ans": "$x = -3$ and $x = 1$"
     }
    ],
    "marks": 3,
    "pages": [
-    1,
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Undo the square",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $2(x - 3)^2 = 50$.",
+     "sol": [
+      {
+       "w": "$(x - 3)^2 = 25$",
+       "r": "Divide both sides by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x - 3 = \\pm 5$",
+       "r": "Take both square roots.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 8$ or $x = -2$",
+       "r": "Add $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 8$ or $x = -2$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
     2
    ],
    "calc": true
   },
   {
-   "id": "f9-s-f2",
+   "id": "f9-a-s-f3",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Two methods",
+   "level": "On-level",
+   "title": "Make a square",
    "stem": "",
    "parts": [
     {
      "label": "a",
-     "marks": 4,
-     "text": "Solve $x^2 + 4x - 3 = 0$ and give exact answers.",
+     "marks": 3,
+     "text": "Solve $x^2 + 10x = 11$ by completing the square.",
      "sol": [
       {
-       "h": "Method 1: Completing the square"
-      },
-      {
-       "w": "$x^2 + 4x = 3$",
-       "r": "Move the constant across.",
+       "w": "$x^2 + 10x + 25 = 11 + 25$",
+       "r": "Add the square of half of $10$ to both sides.",
        "m": "M1"
       },
       {
-       "w": "$(x + 2)^2 = 7$",
-       "r": "Add $4$ to both sides.",
+       "w": "$(x + 5)^2 = 36$",
+       "r": "Write the left side as a square.",
        "m": "M1"
       },
       {
-       "w": "$x + 2 = \\pm\\sqrt7$",
-       "r": "Take both square roots.",
+       "w": "$x = 1$ or $x = -11$",
+       "r": "Take both square roots and subtract $5$.",
        "m": "A1"
-      },
-      {
-       "w": "$x = -2 \\pm \\sqrt7$",
-       "r": "Subtract $2$ from each.",
-       "m": "A1"
-      },
-      {
-       "h": "Method 2: The quadratic formula"
-      },
-      {
-       "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 + 12}}{2}$",
-       "r": "Put the values into the formula.",
-       "m": "M1"
-      },
-      {
-       "w": "$x = \\dfrac{-4 \\pm \\sqrt{28}}{2}$",
-       "r": "Work under the root.",
-       "m": "M1"
-      },
-      {
-       "w": "$\\sqrt{28} = 2\\sqrt7$",
-       "r": "Simplify the radical.",
-       "m": "A1"
-      },
-      {
-       "w": "$x = -2 \\pm \\sqrt7$",
-       "r": "Divide both terms by $2$.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot -7 3 -8 6 | fn x^2+4x-3 | pt -4.646,0 nw −2 − √7 | pt 0.646,0 ne −2 + √7]]",
-       "c": ""
       }
      ],
-     "ans": "$-2 \\pm \\sqrt7$"
+     "ans": "$x = 1$ or $x = -11$"
     }
    ],
-   "marks": 4,
+   "marks": 3,
    "pages": [
-    3,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Use the formula",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $2x^2 - 5x - 1 = 0$. Give answers to two decimal places.",
+     "sol": [
+      {
+       "w": "$x = \\dfrac{-(-5) \\pm \\sqrt{(-5)^2 - 4(2)(-1)}}{2(2)}$",
+       "r": "Substitute $a = 2$, $b = -5$ and $c = -1$ into the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{5 \\pm \\sqrt{33}}{4}$",
+       "r": "Simplify under the root.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 2.69$ or $x = -0.19$",
+       "r": "Work out both values.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 2.69$ or $x = -0.19$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
     4
    ],
    "calc": true
   },
   {
-   "id": "f9-s-f3",
+   "id": "f9-a-s-f5",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Line and parabola",
+   "level": "On-level",
+   "title": "Where they meet",
    "stem": "",
    "parts": [
     {
      "label": "a",
-     "marks": 4,
-     "text": "Solve $y = x^2 + 1$ and $y = 4x - 2$.",
+     "marks": 3,
+     "text": "Solve the system $y = x^2 - 4$ and $y = 3x$.",
      "sol": [
       {
-       "w": "$x^2 + 1 = 4x - 2$",
-       "r": "Set the two rules equal.",
+       "w": "$x^2 - 3x - 4 = 0$",
+       "r": "Set the two expressions equal and make one side zero.",
        "m": "M1"
       },
       {
-       "w": "$x^2 - 4x + 3 = 0$",
-       "r": "Collect on one side.",
-       "m": "M1"
-      },
-      {
-       "w": "$x = 1$ or $x = 3$",
-       "r": "Factor and solve.",
+       "w": "$x = 4$ or $x = -1$",
+       "r": "Factor as $(x - 4)(x + 1)$.",
        "m": "A1"
       },
       {
-       "w": "$(1, 2)$ and $(3, 10)$",
-       "r": "Use the line for each height.",
+       "w": "$(4, 12)$ and $(-1, -3)$",
+       "r": "Put each $x$ into $y = 3x$.",
        "m": "A1"
       },
       {
-       "f": "[[plot -4 6 -3 13 | fn x^2+1 | dash 4,-2 | pt 1,2 se (1, 2) | pt 3,10 se (3, 10)]]",
+       "f": "[[plot -5 6 -6 16 | 1,0,-4 | line 3,0 | pt 4,12 w (4, 12) | pt -1,-3 e (−1, −3)]]",
        "c": ""
       }
      ],
-     "ans": "$(1, 2)$, $(3, 10)$"
+     "ans": "$(4, 12)$ and $(-1, -3)$"
     }
    ],
-   "marks": 4,
+   "marks": 3,
    "pages": [
     5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A thrown ball",
+   "stem": "The height in meters of a ball after $t$ seconds is $h = -5t^2 + 10t + 15$.\n\n[[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | xl t (s) | yl h (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "When does the ball hit the ground?",
+     "sol": [
+      {
+       "w": "$-5(t - 3)(t + 1) = 0$",
+       "r": "Set $h = 0$ and factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 3$ s",
+       "r": "Time cannot be negative.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $3$ s"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the greatest height.",
+     "sol": [
+      {
+       "w": "$t = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-5)} = 1$",
+       "r": "Find the axis of symmetry.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = -5 + 10 + 15 = 20$ m",
+       "r": "Put $t = 1$ into the function.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$20$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "When is the ball $10$ m high? Round to two decimal places.",
+     "sol": [
+      {
+       "w": "$t^2 - 2t - 1 = 0$, so $t = \\dfrac{2 \\pm \\sqrt{8}}{2}$",
+       "r": "Set $h = 10$, divide by $-5$ and use the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 2.41$ s",
+       "r": "Reject the negative value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $2.41$ s"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-a-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A garden bed",
+   "stem": "A rectangular bed is $x$ m wide and $(x + 6)$ m long. Its area is $40$ m².\n\n[[geo auto 300 170 | poly 0,0 10,0 10,4 0,4 | side 10,0 0,0 x + 6 | side 10,4 10,0 x | name 5,2 40 m²]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an equation for $x$.",
+     "sol": [
+      {
+       "w": "$x(x + 6) = 40$",
+       "r": "Area is width times length.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 + 6x = 40$",
+       "r": "Expand the bracket.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x^2 + 6x = 40$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve the equation by completing the square.",
+     "sol": [
+      {
+       "w": "$x^2 + 6x + 9 = 49$",
+       "r": "Add $9$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + 3 = \\pm 7$",
+       "r": "Take both square roots.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 4$ or $x = -10$",
+       "r": "Subtract $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 4$ or $x = -10$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "Give the dimensions of the bed.",
+     "sol": [
+      {
+       "w": "$4$ m by $10$ m, since a length cannot be negative",
+       "r": "Reject $-10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$ m by $10$ m"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    2
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f9-b-s-m1",
+   "type": "mcq",
+   "kind": "No crossing",
+   "stem": "The graph of $y = x^2 + 2x + 3$ is shown. How many real solutions does $x^2 + 2x + 3 = 0$ have?\n\n[[plot -5 3 -1 9 | grid | 1,2,3]]",
+   "opts": [
+    {
+     "t": "three",
+     "fb": "A quadratic has at most two.",
+     "ok": false
+    },
+    {
+     "t": "none",
+     "fb": "The graph never meets the $x$-axis.",
+     "ok": true
+    },
+    {
+     "t": "two",
+     "fb": "The graph would have to cross the axis twice.",
+     "ok": false
+    },
+    {
+     "t": "one",
+     "fb": "The vertex would have to be on the axis.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "The vertex $(-1, 2)$ is above the axis and the graph opens upward",
+     "r": "Read the graph."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-m2",
+   "type": "mcq",
+   "kind": "One solution",
+   "stem": "Which equation has exactly one real solution?",
+   "opts": [
+    {
+     "t": "$x^2 = 25$",
+     "fb": "It has $x = 5$ and $x = -5$.",
+     "ok": false
+    },
+    {
+     "t": "$(x - 5)^2 = 0$",
+     "fb": "Only $x = 5$ makes it true.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 + 25 = 0$",
+     "fb": "It has none.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 - 5 = 0$",
+     "fb": "It has $x = \\pm\\sqrt5$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x - 5 = 0$",
+     "r": "Only zero has a square of zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-m3",
+   "type": "mcq",
+   "kind": "Rewrite it",
+   "stem": "Completing the square turns $x^2 + 8x - 5 = 0$ into",
+   "opts": [
+    {
+     "t": "$(x + 8)^2 = 69$",
+     "fb": "Halve $8$ first.",
+     "ok": false
+    },
+    {
+     "t": "$(x + 4)^2 = 5$",
+     "fb": "Add $16$ to both sides.",
+     "ok": false
+    },
+    {
+     "t": "$(x + 4)^2 = 21$",
+     "fb": "$x^2 + 8x + 16 = 5 + 16$.",
+     "ok": true
+    },
+    {
+     "t": "$(x + 4)^2 = -11$",
+     "fb": "Move $-5$ across as $+5$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x^2 + 8x + 16 = 5 + 16$",
+     "r": "Move the constant and add $16$ to both sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-m4",
+   "type": "mcq",
+   "kind": "Match the roots",
+   "stem": "Which equation has the solutions $x = \\dfrac{-3 \\pm \\sqrt{17}}{2}$?",
+   "opts": [
+    {
+     "t": "$2x^2 + 3x - 1 = 0$",
+     "fb": "The denominator would be $4$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 + 3x - 2 = 0$",
+     "fb": "$b^2 - 4ac = 9 + 8 = 17$.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 - 3x - 2 = 0$",
+     "fb": "That gives $\\dfrac{3 \\pm \\sqrt{17}}{2}$.",
+     "ok": false
+    },
+    {
+     "t": "$x^2 + 3x + 2 = 0$",
+     "fb": "$9 - 8 = 1$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-b = -3$, $b^2 - 4ac = 17$ and $2a = 2$",
+     "r": "Read $a$, $b$ and $c$ from the formula."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-m5",
+   "type": "mcq",
+   "kind": "Check a solution",
+   "stem": "Which point is a solution of the system $y = x^2$ and $y = x + 6$?",
+   "opts": [
+    {
+     "t": "$(-3, 9)$",
+     "fb": "$9 \\ne -3 + 6$.",
+     "ok": false
+    },
+    {
+     "t": "$(6, 36)$",
+     "fb": "$36 \\ne 6 + 6$.",
+     "ok": false
+    },
+    {
+     "t": "$(2, 4)$",
+     "fb": "$4 \\ne 2 + 6$.",
+     "ok": false
+    },
+    {
+     "t": "$(3, 9)$",
+     "fb": "$9 = 3^2$ and $9 = 3 + 6$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3^2 = 9$ and $3 + 6 = 9$",
+     "r": "Check the point in both equations."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f1",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Use the graph",
+   "stem": "The graph of $y = -x^2 + 4x$ is shown.\n\n[[plot -1 5 -2 6 | grid | -1,4,0]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Use the graph to solve $-x^2 + 4x = 3$.",
+     "sol": [
+      {
+       "w": "Draw the line $y = 3$",
+       "r": "The solutions are where the graph has height $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "[[plot -1 5 -2 6 | grid | -1,4,0 | line 0,3 | pt 1,3 nw (1, 3) | pt 3,3 ne (3, 3)]]",
+       "r": "Read the two meeting points.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 1$ and $x = 3$",
+       "r": "Give the $x$-coordinates.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 1$ and $x = 3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A falling stone",
+   "stem": "A stone is dropped from $80$ m. Its height after $t$ seconds is $h = 80 - 5t^2$.\n\n[[plot 0 5 0 90 | fn 80-5*x^2 ; 0 4 | xl t (s) | yl h (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "When is the stone $35$ m above the ground?",
+     "sol": [
+      {
+       "w": "$80 - 5t^2 = 35$",
+       "r": "Set the height equal to $35$.",
+       "m": "M1"
+      },
+      {
+       "w": "$t^2 = 9$",
+       "r": "Subtract $80$, then divide by $-5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 3$ s",
+       "r": "Time cannot be negative.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $3$ s"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A rug",
+   "stem": "A rug is $8$ dm longer than it is wide. Its area is $33$ dm².\n\n[[geo auto 320 150 | poly 0,0 11,0 11,3 0,3 | side 11,0 0,0 w + 8 | side 11,3 11,0 w | name 5.5,1.5 33 dm²]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the width by completing the square.",
+     "sol": [
+      {
+       "w": "$w^2 + 8w + 16 = 33 + 16$",
+       "r": "Write $w(w + 8) = 33$ and add $16$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(w + 4)^2 = 49$",
+       "r": "Write the left side as a square.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = 3$ dm, since $w = -11$ is not a width",
+       "r": "Take both roots and reject the negative one.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ dm"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the errors",
+   "stem": "A student solves $x^2 - 4x - 7 = 0$ and writes $x = \\dfrac{-4 \\pm \\sqrt{16 - 28}}{2}$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "Name the two sign errors.",
+     "sol": [
+      {
+       "w": "$-b$ should be $4$, and $-4ac$ should be $+28$",
+       "r": "Here $b = -4$ and $c = -7$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$-b = 4$ and $-4ac = +28$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve the equation correctly.",
+     "sol": [
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{44}}{2}$",
+       "r": "Substitute with the correct signs.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 2 \\pm \\sqrt{11}$",
+       "r": "Simplify $\\sqrt{44} = 2\\sqrt{11}$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 2 \\pm \\sqrt{11}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Read and check",
+   "stem": "The graphs of $y = x^2 - 2x$ and $y = x + 4$ are shown.\n\n[[plot -3 6 -3 10 | grid | 1,-2,0 | line 1,4]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write down the two solutions of the system.",
+     "sol": [
+      {
+       "w": "$(-1, 3)$",
+       "r": "Read the first meeting point.",
+       "m": "A1"
+      },
+      {
+       "w": "$(4, 8)$",
+       "r": "Read the second meeting point.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(-1, 3)$ and $(4, 8)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Check $(4, 8)$ in both equations.",
+     "sol": [
+      {
+       "w": "$4^2 - 2(4) = 8$ and $4 + 4 = 8$",
+       "r": "Put $x = 4$ into each equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Both give $8$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A water jet",
+   "stem": "The height in meters of a jet of water, $x$ m from the nozzle, is $h = -x^2 + 4x + 1$.\n\n[[plot 0 5 0 7 | fn -x^2+4*x+1 ; 0 4.236 | xl x (m) | yl h (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the greatest height.",
+     "sol": [
+      {
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{4}{2(-1)} = 2$",
+       "r": "Find the axis of symmetry.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = -4 + 8 + 1 = 5$ m",
+       "r": "Put $x = 2$ into the function.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How far away does the water land? Round to two decimal places.",
+     "sol": [
+      {
+       "w": "$x = \\dfrac{-4 \\pm \\sqrt{16 + 4}}{-2}$",
+       "r": "Set $h = 0$ and use the formula.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 4.24$ m",
+       "r": "Reject the negative value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4.24$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "At what distances is the water $4$ m high?",
+     "sol": [
+      {
+       "w": "$x^2 - 4x + 3 = 0$",
+       "r": "Set $h = 4$ and make one side zero.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 1$ m and $x = 3$ m",
+       "r": "Factor as $(x - 1)(x - 3)$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$1$ m and $3$ m"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f9-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A path around a lawn",
+   "stem": "A lawn is $10$ m by $6$ m. A path $x$ m wide goes all around it. The lawn and path together cover $140$ m².\n\n[[geo auto 320 220 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | name 7,5 lawn | side 12,2 2,2 10 | side 12,8 12,2 6 | dim 0,5 2,5 x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an equation for $x$.",
+     "sol": [
+      {
+       "w": "$(10 + 2x)(6 + 2x)$",
+       "r": "The path adds $x$ on both sides of each length.",
+       "m": "M1"
+      },
+      {
+       "w": "$(10 + 2x)(6 + 2x) = 140$",
+       "r": "Set the product equal to the total area.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(10 + 2x)(6 + 2x) = 140$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve it by completing the square.",
+     "sol": [
+      {
+       "w": "$x^2 + 8x = 20$",
+       "r": "Expand to $4x^2 + 32x + 60 = 140$, subtract $60$ and divide by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x + 4)^2 = 36$",
+       "r": "Add $16$ to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 2$ or $x = -10$",
+       "r": "Take both square roots and subtract $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 2$ or $x = -10$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "How wide is the path?",
+     "sol": [
+      {
+       "w": "$2$ m, since a width cannot be negative",
+       "r": "Reject $-10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2$ m"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    2
    ],
    "calc": true
   }
