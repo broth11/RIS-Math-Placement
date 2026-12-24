@@ -94,7 +94,7 @@ const steps = (L, marks) => `<ol class="steps">${L.map(s => s.p ? label('Plan', 
 const isValue = a => /\$|\d/.test(a) && !a.includes('[[') && (a.replace(/\$[^$]*\$/g, ' ').match(/[A-Za-z]{2,}/g) || []).length <= 3;
 const solution = (a, name, body, pin) => `<div class="flow"><div class="phead${pin ? ' pin' : ''}"><b>${name ? `Part (${name})` : 'Answer'}</b><span>${name ? '<small>Answer</small>' : ''}${a}</span></div>${body}</div><p class="ans"${name ? ` data-part="${name}"` : ''}>${a}</p>`;
 const right = q => q.opts.find(o => o.ok).t;
-const mcAnswer = q => { const t = right(q), short = !t.includes('[[') && t.replace(/\$[^$]*\$/g, 'x').trim().split(/\s+/).length <= 9; return 'ABCD'[q.opts.findIndex(o => o.ok)] + (short ? `, ${inline(t)}` : ''); };
+const mcAnswer = q => { const t = right(q), short = !t.includes('[[') && t.replace(/\$[^$]*\$/g, 'x').trim().split(/\s+/).length <= 14; return 'ABCD'[q.opts.findIndex(o => o.ok)] + (short ? `, ${inline(t)}` : ''); };
 const wrongs = q => q.opts.some(o => o.y) ? `<div class="wrongs">${more('What the wrong options show', `<ul>${q.opts.map((o, k) => o.y ? `<li><b>${'ABCD'[k]}</b><span>${inline(o.y)}</span></li>` : '').join('')}</ul>`)}</div>` : '';
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});

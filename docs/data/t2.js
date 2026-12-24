@@ -3706,23 +3706,32 @@ window.UNITS.t2={
       {
        "t": "Divide by $2$",
        "fb": "The $2$ is inside the root.",
-       "ok": false
+       "ok": false,
+       "y": "The $2$ is locked inside the root until the root has been removed."
       },
       {
        "t": "Add $1$",
        "fb": "The $1$ is also inside.",
-       "ok": false
+       "ok": false,
+       "y": "Adding $1$ cannot reach inside the root either."
       },
       {
        "t": "Square both sides now",
        "fb": "This leaves a middle term with a root.",
-       "ok": false
+       "ok": false,
+       "y": "Squaring now is allowed, but squaring $\\sqrt{2x - 1} + 3$ still leaves a middle term with a root."
       }
      ],
      "sol": [
       {
+       "p": "The goal is to free $x$ from inside a square root. Deal with whatever is outside the root first."
+      },
+      {
        "w": "$\\sqrt{2x - 1} = 5$",
-       "r": "Isolate the root."
+       "r": "Subtract $3$ from both sides."
+      },
+      {
+       "k": "Carry on to the end: $2x - 1 = 25$ gives $x = 13$, and $\\sqrt{25} + 3 = 8$."
       }
      ],
      "marks": 1
@@ -3736,7 +3745,8 @@ window.UNITS.t2={
       {
        "t": "The calculator may be wrong",
        "fb": "The issue is in the algebra.",
-       "ok": false
+       "ok": false,
+       "y": "Extra solutions come from the algebra itself, even with a perfect calculator."
       },
       {
        "t": "Squaring can create solutions that do not satisfy the original",
@@ -3746,18 +3756,27 @@ window.UNITS.t2={
       {
        "t": "Squaring loses solutions",
        "fb": "It adds them instead.",
-       "ok": false
+       "ok": false,
+       "y": "Every true solution stays true after squaring, so none are lost."
       },
       {
        "t": "Roots are always negative",
        "fb": "The principal root is never negative.",
-       "ok": false
+       "ok": false,
+       "y": "The radical sign always means the root that is zero or more."
       }
      ],
      "sol": [
       {
-       "w": "$3 = -3$ is false, but $9 = 9$",
-       "r": "Squaring hides the sign."
+       "p": "Think about what squaring does to a sign. Two different numbers can have the same square."
+      },
+      {
+       "w": "$3 = -3$ is false, but $9 = 9$ is true",
+       "r": "Square both sides of a false statement and see what happens.",
+       "y": "$a^2 = b^2$ is true when $a = b$, and also when $a = -b$."
+      },
+      {
+       "k": "A real case: $\\sqrt{x} = -2$ has no solution, yet squaring gives $x = 4$, and $\\sqrt4$ is $2$."
       }
      ],
      "marks": 1
@@ -3771,7 +3790,8 @@ window.UNITS.t2={
       {
        "t": "All $x \\ge -2$",
        "fb": "The equation is never true.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up where the root exists with where the equation is true."
       },
       {
        "t": "None",
@@ -3781,22 +3801,41 @@ window.UNITS.t2={
       {
        "t": "One, $x = 14$",
        "fb": "$\\sqrt{16} = 4$, not $-4$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared without checking. $\\sqrt{16}$ is $4$, not $-4$."
       },
       {
        "t": "Two",
        "fb": "A root has one value.",
-       "ok": false
+       "ok": false,
+       "y": "A square root has a single value, and it is never negative."
       }
      ],
      "sol": [
+      {
+       "p": "Look at the right side before doing any algebra. Ask which values a square root can produce."
+      },
+      {
+       "w": "$\\sqrt{x + 2} \\ge 0$",
+       "r": "Note that the left side is never negative.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 2$, so the root is not negative"
+        ]
+       ]
+      },
+      {
+       "w": "No solution, because the left side cannot equal $-4$",
+       "r": "Compare this with the right side."
+      },
       {
        "f": "[[plot -4 10 -6 5 | root 1,-2,0 | dash 0,-4]]",
        "c": "A square root is never negative, so the graph never reaches y = −4."
       },
       {
-       "w": "$\\sqrt{x+2} \\ge 0$",
-       "r": "The left side cannot equal a negative number."
+       "k": "Squaring anyway gives $x = 14$, but $\\sqrt{16} = 4$, not $-4$."
       }
      ],
      "marks": 1
@@ -3814,8 +3853,11 @@ window.UNITS.t2={
        "text": "Solve $3\\sqrt{x + 5} - 2 = 10$.",
        "sol": [
         {
+         "p": "There is one root. Get it alone by undoing the $-2$ and the $3$, then square."
+        },
+        {
          "w": "$\\sqrt{x + 5} = 4$",
-         "r": "Add $2$ and divide by $3$.",
+         "r": "Add $2$ to both sides, then divide by $3$.",
          "m": "M1"
         },
         {
@@ -3824,13 +3866,16 @@ window.UNITS.t2={
          "m": "M1"
         },
         {
-         "w": "$x = 11$, which checks: $3(4) - 2 = 10$",
-         "r": "Substitute back.",
+         "w": "$x = 11$",
+         "r": "Subtract $5$ from both sides.",
          "m": "A1"
         },
         {
          "f": "[[plot -7 16 -4 14 | root 3,-5,-2 | dash 0,10 | pt 11,10 n (11, 10)]]",
          "c": ""
+        },
+        {
+         "k": "Substitute it back: $3\\sqrt{16} - 2 = 12 - 2 = 10$."
         }
        ],
        "ans": "$x = 11$"
@@ -3841,19 +3886,32 @@ window.UNITS.t2={
        "text": "Solve $\\sqrt[3]{2x - 7} + 8 = 11$.",
        "sol": [
         {
+         "p": "This is a cube root, so cubing will remove it. Move the $+8$ away first."
+        },
+        {
          "w": "$\\sqrt[3]{2x - 7} = 3$",
-         "r": "Subtract $8$.",
+         "r": "Subtract $8$ from both sides.",
          "m": "M1"
         },
         {
          "w": "$2x - 7 = 27$",
          "r": "Cube both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$n = 3$, $a = 2x - 7$, $b = 3$"
+          ]
+         ]
         },
         {
          "w": "$x = 17$",
          "r": "Add $7$, then halve.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 17$ the root is $\\sqrt[3]{27} = 3$, and $3 + 8 = 11$."
         }
        ],
        "ans": "$x = 17$"
@@ -3874,23 +3932,43 @@ window.UNITS.t2={
        "text": "Solve $\\sqrt{x + 3} = x - 3$.",
        "sol": [
         {
+         "p": "A root equals $x - 3$. Squaring gives a quadratic, so expect two candidates and test both."
+        },
+        {
          "w": "$x + 3 = x^2 - 6x + 9$",
-         "r": "Square both sides.",
-         "m": "M1"
+         "r": "Square both sides and expand $(x - 3)^2$ in full.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$a = x$, $b = -3$"
+          ]
+         ]
         },
         {
          "w": "$x^2 - 7x + 6 = 0$, so $(x - 1)(x - 6) = 0$",
-         "r": "Move every term to one side and factor.",
-         "m": "M1A1"
+         "r": "Move every term to one side, then factor.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 1$, $q = x - 6$, so $x = 1$ or $x = 6$"
+          ]
+         ]
         },
         {
-         "w": "$x = 6$ only; $x = 1$ gives $2 = -2$",
-         "r": "Check both in the original.",
+         "w": "$x = 6$ only, because $x = 1$ gives $2 = -2$",
+         "r": "Test both values in the original equation.",
          "m": "R1"
         },
         {
          "f": "[[plot -4 9 -4 5 | grid | root 1,-3,0 | dash 1,-3 | pt 6,3 se (6, 3) | open 1,-2]]",
          "c": "The curve and the line meet only at x = 6. At x = 1 the line is below the x-axis, so x = 1 is not a solution."
+        },
+        {
+         "k": "At $x = 6$ both sides equal $3$."
         }
        ],
        "ans": "$x = 6$"
@@ -3911,33 +3989,53 @@ window.UNITS.t2={
        "text": "Solve $\\sqrt{2x + 3} - \\sqrt{x + 1} = 1$.",
        "sol": [
         {
+         "p": "There are two roots, and one squaring cannot remove both. Put one root alone on each side first."
+        },
+        {
          "w": "$2x + 3 = 1 + 2\\sqrt{x + 1} + x + 1$",
-         "r": "Write $\\sqrt{2x+3} = 1 + \\sqrt{x+1}$, then square.",
-         "m": "M1"
+         "r": "Write $\\sqrt{2x + 3} = 1 + \\sqrt{x + 1}$, then square both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$a = 1$, $b = \\sqrt{x + 1}$"
+          ]
+         ]
         },
         {
          "w": "$x + 1 = 2\\sqrt{x + 1}$",
-         "r": "Collect the other terms.",
+         "r": "Subtract $x + 2$ from both sides to leave the root alone.",
          "m": "M1"
         },
         {
          "w": "$(x + 1)^2 = 4(x + 1)$",
-         "r": "Square again.",
+         "r": "Square both sides a second time.",
          "m": "M1"
         },
         {
          "w": "$(x + 1)(x - 3) = 0$",
-         "r": "Factor out $x + 1$.",
-         "m": "A1"
+         "r": "Subtract $4(x + 1)$ and take out the common factor.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x + 1$, $q = x - 3$"
+          ]
+         ]
         },
         {
-         "w": "$x = -1$ and $x = 3$ both check",
-         "r": "Substitute each into the original.",
+         "w": "$x = -1$ and $x = 3$ both work",
+         "r": "Substitute each one into the original equation.",
          "m": "A1"
         },
         {
          "f": "[[plot -3 8 -1 3 | grid | fn sqrt(2x+3)-sqrt(x+1) ; -1 8 | dash 0,1 | pt -1,1 nw x = −1 | pt 3,1 n x = 3]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -1$ the left side is $1 - 0 = 1$. At $x = 3$ it is $3 - 2 = 1$."
         }
        ],
        "ans": "$x = -1$ or $x = 3$"
@@ -3970,7 +4068,8 @@ window.UNITS.t2={
       {
        "t": "That $x$ is positive",
        "fb": "Only $x - 3 \\ge 0$ matters.",
-       "ok": false
+       "ok": false,
+       "y": "Being positive is not enough. The expression $x - 3$ must be zero or more."
       },
       {
        "t": "The domain $x \\ge 3$",
@@ -3980,22 +4079,41 @@ window.UNITS.t2={
       {
        "t": "Nothing",
        "fb": "The domain limits the answer.",
-       "ok": false
+       "ok": false,
+       "y": "Without the domain, values where the root does not exist would be counted."
       },
       {
        "t": "That $x < 5$",
        "fb": "The root equals less than $5$, not $x$.",
-       "ok": false
+       "ok": false,
+       "y": "The $5$ limits the value of the root, not $x$ itself."
       }
      ],
      "sol": [
+      {
+       "p": "An inequality with a root has a hidden condition. Ask which values of $x$ let the root exist at all."
+      },
+      {
+       "w": "$x - 3 \\ge 0$",
+       "r": "Set the radicand to be at least $0$ before squaring anything.",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x - 3$"
+        ]
+       ]
+      },
+      {
+       "w": "$x \\ge 3$",
+       "r": "Add $3$ to both sides."
+      },
       {
        "f": "[[plot 0 32 -1 7 | root 1,3,0 | dash 0,5 | va 3 | pt 28,5 n (28, 5)]]",
        "c": "The graph starts at x = 3 and stays below y = 5 until x = 28."
       },
       {
-       "w": "$x - 3 \\ge 0$",
-       "r": "Domain first."
+       "k": "$x = 0$ fits $x < 28$, but $\\sqrt{-3}$ is not real, so the extra condition is needed."
       }
      ],
      "marks": 1
@@ -4009,12 +4127,14 @@ window.UNITS.t2={
       {
        "t": "$x \\ge 3$",
        "fb": "This ignores the inequality.",
-       "ok": false
+       "ok": false,
+       "y": "Gave only the domain and never used the $5$."
       },
       {
        "t": "$x < 8$",
        "fb": "The $5$ must be squared.",
-       "ok": false
+       "ok": false,
+       "y": "Added $3$ to $5$ without squaring the $5$ first."
       },
       {
        "t": "$3 \\le x < 28$",
@@ -4024,17 +4144,36 @@ window.UNITS.t2={
       {
        "t": "$x < 28$",
        "fb": "This includes values where the root is undefined.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot the domain. At $x = 0$ the radicand is $-3$."
       }
      ],
      "sol": [
+      {
+       "p": "Two conditions must hold together: the root must exist, and it must be less than $5$."
+      },
+      {
+       "w": "$0 \\le x - 3 < 25$",
+       "r": "Square the inequality and keep $x - 3$ at least $0$.",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x - 3$"
+        ]
+       ],
+       "y": "Both sides are zero or more, so squaring keeps the order."
+      },
+      {
+       "w": "$3 \\le x < 28$",
+       "r": "Add $3$ to all three parts."
+      },
       {
        "f": "[[nl 0 32 4 | [3,28)]]",
        "c": ""
       },
       {
-       "w": "$0 \\le x - 3 < 25$",
-       "r": "Combine the domain and the squared inequality."
+       "k": "$x = 19$ gives $\\sqrt{16} = 4$, which is less than $5$, but $x = 28$ gives exactly $5$."
       }
      ],
      "marks": 1
@@ -4048,12 +4187,14 @@ window.UNITS.t2={
       {
        "t": "No solution",
        "fb": "Roots are never negative, so all qualify.",
-       "ok": false
+       "ok": false,
+       "y": "Thought a negative right side means nothing works."
       },
       {
        "t": "$x > 1$",
        "fb": "Do not square a negative right side.",
-       "ok": false
+       "ok": false,
+       "y": "Squared both sides, which is not allowed when one side is negative."
       },
       {
        "t": "$x \\ge 0$",
@@ -4063,17 +4204,35 @@ window.UNITS.t2={
       {
        "t": "All real $x$",
        "fb": "Negative $x$ is not in the domain.",
-       "ok": false
+       "ok": false,
+       "y": "Negative numbers have no real square root, so they cannot be included."
       }
      ],
      "sol": [
+      {
+       "p": "The right side is negative, so do not square. Compare what a square root can be with $-1$."
+      },
+      {
+       "w": "$\\sqrt{x} \\ge 0 > -1$",
+       "r": "Note that every value of $\\sqrt{x}$ is above $-1$."
+      },
+      {
+       "w": "$x \\ge 0$",
+       "r": "Keep every $x$ for which the root exists.",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x$"
+        ]
+       ]
+      },
       {
        "f": "[[plot -3 9 -3 4 | grid | root 1,0,0 | dash 0,-1]]",
        "c": "The whole graph is above y = −1, and it starts at x = 0."
       },
       {
-       "w": "$\\sqrt{x} \\ge 0 > -1$",
-       "r": "True on the whole domain."
+       "k": "$x = 0$ gives $0 > -1$, which is true, while $x = -4$ has no real root."
       }
      ],
      "marks": 1
@@ -4091,23 +4250,36 @@ window.UNITS.t2={
        "text": "Solve $5\\sqrt{x + 2} > 20$.",
        "sol": [
         {
+         "p": "Get the root alone. The other side is then positive, so both sides can be squared."
+        },
+        {
          "w": "$\\sqrt{x + 2} > 4$",
-         "r": "Divide by $5$.",
+         "r": "Divide both sides by $5$.",
          "m": "M1"
         },
         {
          "w": "$x + 2 > 16$",
-         "r": "Square both sides; both are positive.",
+         "r": "Square both sides, as both are positive.",
          "m": "M1"
         },
         {
          "w": "$x > 14$",
-         "r": "This also satisfies $x \\ge -2$.",
-         "m": "A1"
+         "r": "Subtract $2$. This already lies inside $x \\ge -2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "the radicand is $x + 2$"
+          ]
+         ]
         },
         {
          "f": "[[nl 8 20 1 | (14,oo)]]",
          "c": ""
+        },
+        {
+         "k": "$x = 23$ gives $5 \\times 5 = 25 > 20$, while $x = 14$ gives exactly $20$."
         }
        ],
        "ans": "$x > 14$"
@@ -4128,23 +4300,36 @@ window.UNITS.t2={
        "text": "Solve $2\\sqrt{x + 6} \\le 10$.",
        "sol": [
         {
+         "p": "The sign is \"at most\". Expect an upper limit from the inequality and a lower limit from the domain."
+        },
+        {
          "w": "$\\sqrt{x + 6} \\le 5$",
-         "r": "Divide by $2$.",
+         "r": "Divide both sides by $2$.",
          "m": "M1"
         },
         {
          "w": "$x \\le 19$",
-         "r": "Square: $x + 6 \\le 25$.",
+         "r": "Square both sides to get $x + 6 \\le 25$.",
          "m": "A1"
         },
         {
          "w": "$-6 \\le x \\le 19$",
-         "r": "Include the domain $x \\ge -6$.",
-         "m": "A1"
+         "r": "Add the lower limit that keeps the root real.",
+         "m": "A1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "the radicand is $x + 6$"
+          ]
+         ]
         },
         {
          "f": "[[nl -10 22 4 | [-6,19]]]",
          "c": ""
+        },
+        {
+         "k": "At the two ends the left side is $2(0) = 0$ and $2(5) = 10$, and both are allowed."
         }
        ],
        "ans": "$-6 \\le x \\le 19$"
@@ -4155,18 +4340,31 @@ window.UNITS.t2={
        "text": "Use a calculator graph to solve $\\sqrt{2x + 1} \\ge x - 1$.",
        "sol": [
         {
-         "w": "Graph $y = \\sqrt{2x + 1}$ and $y = x - 1$ and find the intersection",
-         "r": "They meet at $x = 4$.",
+         "p": "A calculator is allowed. Graph each side and find where the root curve is on or above the line."
+        },
+        {
+         "w": "Graph $y = \\sqrt{2x + 1}$ and $y = x - 1$; they meet at $x = 4$",
+         "r": "In Graph mode, enter both sides, then use G-Solv and INTSECT.",
          "m": "M1"
         },
         {
-         "w": "The root graph is above on $-\\tfrac12 \\le x \\le 4$",
-         "r": "Include the start of the domain.",
-         "m": "A1A1"
+         "w": "The curve is on or above the line for $-\\dfrac12 \\le x \\le 4$",
+         "r": "Include the start of the curve, where $2x + 1 = 0$.",
+         "m": "A1A1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "the radicand is $2x + 1$"
+          ]
+         ]
         },
         {
          "f": "[[plot -2 7 -3 5 | grid | root 1.4142,-0.5,0 | dash 1,-1 | pt -0.5,0 nw (−½, 0) | pt 4,3 n (4, 3)]]",
          "c": "The curve is on or above the line from x = −½ to x = 4."
+        },
+        {
+         "k": "$x = 0$ gives $1 \\ge -1$, which is true, but $x = 5$ gives $\\sqrt{11} \\ge 4$, which is false."
         }
        ],
        "ans": "$-\\dfrac12 \\le x \\le 4$"
@@ -4187,9 +4385,13 @@ window.UNITS.t2={
        "text": "Solve $\\sqrt[3]{x + 2} \\ge -3$ and $\\sqrt[3]{x+2} < 2$ together.",
        "sol": [
         {
+         "p": "A cube root has no domain limit and keeps the order, so cube each inequality and then combine."
+        },
+        {
          "w": "$x + 2 \\ge -27$",
-         "r": "Cube the first inequality; the order stays.",
-         "m": "M1"
+         "r": "Cube both sides of the first inequality.",
+         "m": "M1",
+         "y": "A larger number has a larger cube, even when the numbers are negative."
         },
         {
          "w": "$x \\ge -29$",
@@ -4198,17 +4400,20 @@ window.UNITS.t2={
         },
         {
          "w": "$x + 2 < 8$, so $x < 6$",
-         "r": "Cube the second inequality.",
+         "r": "Cube the second inequality, then subtract $2$.",
          "m": "M1"
         },
         {
          "w": "$-29 \\le x < 6$",
-         "r": "Combine the two.",
+         "r": "Keep the values that satisfy both.",
          "m": "A1"
         },
         {
          "f": "[[nl -32 12 4 | [-29,6)]]",
          "c": ""
+        },
+        {
+         "k": "$x = -29$ gives $\\sqrt[3]{-27} = -3$, which is allowed. $x = 6$ gives $\\sqrt[3]{8} = 2$, which is not."
         }
        ],
        "ans": "$-29 \\le x < 6$"
@@ -4244,27 +4449,43 @@ window.UNITS.t2={
       {
        "t": "Whether it is continuous",
        "fb": "Continuity is something else.",
-       "ok": false
+       "ok": false,
+       "y": "A graph with a jump in it can still be a function."
       },
       {
        "t": "Whether it is increasing",
        "fb": "A test line cannot show that.",
-       "ok": false
+       "ok": false,
+       "y": "A falling graph also passes, so direction is not what the test checks."
       },
       {
        "t": "Whether it has an inverse function",
        "fb": "That is the horizontal line test.",
-       "ok": false
+       "ok": false,
+       "y": "That is the job of the horizontal line test, which looks for repeated outputs."
       }
      ],
      "sol": [
+      {
+       "p": "A vertical line picks out one input. Ask what it would mean if that line met the graph twice."
+      },
+      {
+       "w": "One $x$, one $y$",
+       "r": "A function gives each input one output, so a vertical line may meet the graph only once.",
+       "rules": [
+        [
+         "Vertical line test",
+         "a graph is a function if no vertical line meets it twice",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -6 6 -4 6 | fn x^2/3-2 | va 2]]",
        "c": "Each vertical line meets the graph of a function at most once."
       },
       {
-       "w": "One $x$, one $y$",
-       "r": "A vertical line must not meet the graph twice."
+       "k": "A circle fails: the line $x = 0$ meets $x^2 + y^2 = 1$ at two points."
       }
      ],
      "marks": 1
@@ -4278,12 +4499,14 @@ window.UNITS.t2={
       {
        "t": "$y = 4$",
        "fb": "Every input gives the same output.",
-       "ok": false
+       "ok": false,
+       "y": "A flat line lies along one horizontal line, so that output repeats everywhere."
       },
       {
        "t": "$y = x^2$",
        "fb": "$2$ and $-2$ give the same output.",
-       "ok": false
+       "ok": false,
+       "y": "$x^2$ gives $4$ at both $x = 2$ and $x = -2$."
       },
       {
        "t": "$y = x^3$",
@@ -4293,17 +4516,31 @@ window.UNITS.t2={
       {
        "t": "$y = |x|$",
        "fb": "Two inputs give each positive output.",
-       "ok": false
+       "ok": false,
+       "y": "$|x|$ gives $4$ at both $x = 4$ and $x = -4$."
       }
      ],
      "sol": [
+      {
+       "p": "The test fails when two inputs share an output. Look for a graph that never turns back."
+      },
+      {
+       "w": "$x^3$ always increases",
+       "r": "Check each graph for a height it reaches twice.",
+       "rules": [
+        [
+         "Horizontal line test",
+         "the inverse is a function if no horizontal line meets the graph twice",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -3 3 -8 8 | fn x^3 | ha 4]]",
        "c": "Each horizontal line meets y = x³ once."
       },
       {
-       "w": "$x^3$ always increases",
-       "r": "So no horizontal line meets it twice."
+       "k": "Solving $x^3 = c$ gives one cube root for every $c$, so no height repeats."
       }
      ],
      "marks": 1
@@ -4317,12 +4554,14 @@ window.UNITS.t2={
       {
        "t": "It is not a function",
        "fb": "It may still pass the vertical test.",
-       "ok": false
+       "ok": false,
+       "y": "It was already called a function. This test says nothing against that."
       },
       {
        "t": "It is linear",
        "fb": "Non-horizontal lines pass.",
-       "ok": false
+       "ok": false,
+       "y": "A sloping straight line passes the horizontal line test."
       },
       {
        "t": "Its inverse is not a function",
@@ -4332,17 +4571,42 @@ window.UNITS.t2={
       {
        "t": "It has no inverse relation",
        "fb": "The relation can always be swapped.",
-       "ok": false
+       "ok": false,
+       "y": "Swapping the pairs always gives a relation, even when it is not a function."
       }
      ],
      "sol": [
+      {
+       "p": "An inverse swaps inputs and outputs. See what happens to two inputs that shared an output."
+      },
+      {
+       "w": "Two inputs share an output",
+       "r": "Say what a failed horizontal line test shows.",
+       "rules": [
+        [
+         "Horizontal line test",
+         "the inverse is a function if no horizontal line meets the graph twice",
+         ""
+        ]
+       ]
+      },
+      {
+       "w": "After swapping, one input has two outputs",
+       "r": "Reverse each of the two pairs.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -4 4 -3 8 | fn x^2 | ha 4 | pt -2,4 nw (−2, 4) | pt 2,4 ne (2, 4)]]",
        "c": "An example: two inputs give the output 4, so the inverse would send 4 to both −2 and 2."
       },
       {
-       "w": "Two inputs share an output",
-       "r": "The reversed relation is not single valued."
+       "k": "With $y = x^2$, the points $(2, 4)$ and $(-2, 4)$ swap to $(4, 2)$ and $(4, -2)$."
       }
      ],
      "marks": 1
@@ -4360,18 +4624,38 @@ window.UNITS.t2={
        "text": "Is it a function? Is its inverse a function? Explain.",
        "sol": [
         {
+         "p": "Use two different lines on the graph: a vertical one for the function and a horizontal one for the inverse."
+        },
+        {
          "w": "Yes, it passes the vertical line test",
-         "r": "No vertical line meets the graph twice.",
-         "m": "R1"
+         "r": "Check whether any vertical line meets the graph twice.",
+         "m": "R1",
+         "rules": [
+          [
+           "Vertical line test",
+           "a graph is a function if no vertical line meets it twice",
+           ""
+          ]
+         ]
         },
         {
          "w": "The inverse is not a function",
-         "r": "Some horizontal lines meet it twice.",
-         "m": "R1"
+         "r": "Check whether any horizontal line meets the graph twice.",
+         "m": "R1",
+         "rules": [
+          [
+           "Horizontal line test",
+           "the inverse is a function if no horizontal line meets the graph twice",
+           ""
+          ]
+         ]
         },
         {
          "f": "[[plot -5 5 -6 8 | 1,0,-4 | ha 3 | pt -2.646,3 nw | pt 2.646,3 ne]]",
          "c": "A horizontal line meets the graph twice."
+        },
+        {
+         "k": "$x = 3$ and $x = -3$ both give $y = 5$, so the swapped relation sends $5$ to two values."
         }
        ],
        "ans": "Function, but the inverse is not a function"
@@ -4392,14 +4676,27 @@ window.UNITS.t2={
        "text": "Is $R$ a function? Is its inverse a function?",
        "sol": [
         {
+         "p": "A function needs each $x$ once. Its inverse needs each $y$ once, so look along both lists."
+        },
+        {
          "w": "$R$ is a function",
-         "r": "No $x$-value repeats.",
+         "r": "See that no $x$-value is listed twice.",
          "m": "R1"
         },
         {
-         "w": "The inverse is not",
-         "r": "The $y$-value $4$ appears twice.",
-         "m": "R1"
+         "w": "The inverse is not a function",
+         "r": "See that the $y$-value $4$ appears twice.",
+         "m": "R1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "Swapped, the pairs are $(4, 1)$, $(5, 2)$, $(4, 3)$ and $(7, 4)$: $4$ goes to both $1$ and $3$."
         }
        ],
        "ans": "$R$ is a function; its inverse is not"
@@ -4410,14 +4707,20 @@ window.UNITS.t2={
        "text": "Remove one pair so that the inverse is also a function.",
        "sol": [
         {
+         "p": "Find the output that repeats. Removing either one of its pairs fixes the problem."
+        },
+        {
          "w": "Remove $(1, 4)$",
-         "r": "The two pairs with output $4$ cannot both stay.",
+         "r": "Take away one of the two pairs with output $4$.",
          "m": "M1"
         },
         {
          "w": "$\\{(2, 5), (3, 4), (4, 7)\\}$",
-         "r": "Every output is now different.",
+         "r": "List what is left and confirm that every output is different.",
          "m": "A1"
+        },
+        {
+         "k": "The inverse is now $(5, 2)$, $(4, 3)$, $(7, 4)$, with no first value repeated."
         }
        ],
        "ans": "Remove $(1,4)$ or $(3,4)$"
@@ -4438,19 +4741,32 @@ window.UNITS.t2={
        "text": "For which values of $k$ is $f(x) = kx + 3$ one-to-one? Explain.",
        "sol": [
         {
+         "p": "The value of $k$ changes the shape of the graph. Treat a sloping line and a flat line separately."
+        },
+        {
          "w": "If $k \\ne 0$, the graph is a sloping line",
-         "r": "It meets each horizontal line once.",
-         "m": "M1"
+         "r": "Check that a sloping line meets each horizontal line exactly once.",
+         "m": "M1",
+         "rules": [
+          [
+           "Horizontal line test",
+           "the inverse is a function if no horizontal line meets the graph twice",
+           ""
+          ]
+         ]
         },
         {
          "w": "If $k = 0$, $f(x) = 3$ for every $x$",
-         "r": "It fails the horizontal line test.",
+         "r": "See that the flat line fails the test.",
          "m": "M1"
         },
         {
          "w": "$k \\ne 0$",
-         "r": "State the condition.",
+         "r": "State the condition on $k$.",
          "m": "A1"
+        },
+        {
+         "k": "Algebra agrees: $kx + 3 = y$ gives $x = \\dfrac{y - 3}{k}$, one value for each $y$, only when $k$ is not $0$."
         }
        ],
        "ans": "All $k \\ne 0$"
@@ -4484,7 +4800,8 @@ window.UNITS.t2={
       {
        "t": "Solve $2x - 5 = 0$",
        "fb": "That gives a zero, not an inverse.",
-       "ok": false
+       "ok": false,
+       "y": "Solving $2x - 5 = 0$ only finds where the graph crosses the $x$-axis."
       },
       {
        "t": "Swap $x$ and $y$",
@@ -4494,18 +4811,37 @@ window.UNITS.t2={
       {
        "t": "Change the signs",
        "fb": "That gives $-f(x)$.",
-       "ok": false
+       "ok": false,
+       "y": "Changing the signs reflects the graph in the $x$-axis."
       },
       {
        "t": "Take $\\dfrac{1}{2x - 5}$",
        "fb": "That is the reciprocal.",
-       "ok": false
+       "ok": false,
+       "y": "A reciprocal divides $1$ by the value. It does not reverse the process."
       }
      ],
      "sol": [
       {
+       "p": "An inverse reverses what goes in and what comes out. Ask which step makes that reversal."
+      },
+      {
        "w": "$x = 2y - 5$",
-       "r": "Swap, then solve for $y$."
+       "r": "Swap $x$ and $y$, so the old output becomes the new input.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
+      {
+       "w": "$y = \\dfrac{x + 5}{2}$",
+       "r": "Finish by adding $5$, then dividing by $2$."
+      },
+      {
+       "k": "$(4, 3)$ is on $y = 2x - 5$, and $(3, 4)$ is on the inverse, since $(3 + 5) \\div 2 = 4$."
       }
      ],
      "marks": 1
@@ -4524,27 +4860,47 @@ window.UNITS.t2={
       {
        "t": "$f^{-1}(x) = -x - 7$",
        "fb": "That negates $f$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the whole function, which reflects it."
       },
       {
        "t": "$f^{-1}(x) = 7 - x$",
        "fb": "The order of subtraction matters.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted in the wrong order, which makes $x$ negative."
       },
       {
        "t": "$f^{-1}(x) = \\dfrac{1}{x + 7}$",
        "fb": "$f^{-1}$ is not a reciprocal.",
-       "ok": false
+       "ok": false,
+       "y": "Read $f^{-1}$ as a reciprocal. Here the $-1$ means inverse."
       }
      ],
      "sol": [
+      {
+       "p": "The function adds $7$. Its inverse has to undo exactly that."
+      },
+      {
+       "w": "$x = y + 7$",
+       "r": "Swap $x$ and $y$ in $y = x + 7$.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
+      {
+       "w": "$f^{-1}(x) = x - 7$",
+       "r": "Subtract $7$ from both sides."
+      },
       {
        "f": "[[plot -10 10 -9 9 | grid | line 1,7 | line 1,-7 | dash 1,0]]",
        "c": "The two graphs are reflections in the dashed line y = x."
       },
       {
-       "w": "$f(f^{-1}(x)) = (x - 7) + 7 = x$",
-       "r": "Check by composing."
+       "k": "Put the inverse into $f$: $(x - 7) + 7 = x$."
       }
      ],
      "marks": 1
@@ -4558,7 +4914,8 @@ window.UNITS.t2={
       {
        "t": "They are unrelated",
        "fb": "The inverse reverses the pairs.",
-       "ok": false
+       "ok": false,
+       "y": "The inverse is built from the pairs of $f$, so the two are closely linked."
       },
       {
        "t": "They are equal",
@@ -4568,18 +4925,37 @@ window.UNITS.t2={
       {
        "t": "They are opposites",
        "fb": "Signs are not involved.",
-       "ok": false
+       "ok": false,
+       "y": "No signs change when coordinates swap."
       },
       {
        "t": "The range is always bigger",
        "fb": "They are the same set.",
-       "ok": false
+       "ok": false,
+       "y": "Each input of $f$ is an output of $f^{-1}$ and nothing extra is added."
       }
      ],
      "sol": [
       {
+       "p": "Follow one point from $f$ to its inverse and see where the $x$-value goes."
+      },
+      {
        "w": "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
-       "r": "Coordinates swap."
+       "r": "Swap the coordinates of a point.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
+      {
+       "w": "The input $a$ of $f$ becomes an output of $f^{-1}$",
+       "r": "Read where $a$ ends up."
+      },
+      {
+       "k": "$\\sqrt{x - 5}$ has domain $x \\ge 5$. Its inverse, $x^2 + 5$ with $x \\ge 0$, has range $y \\ge 5$."
       }
      ],
      "marks": 1
@@ -4597,23 +4973,36 @@ window.UNITS.t2={
        "text": "Find the inverse of $f(x) = \\dfrac{3x - 4}{2}$.",
        "sol": [
         {
+         "p": "The function multiplies by $3$, subtracts $4$ and halves. Swap, then undo these in reverse order."
+        },
+        {
          "w": "$x = \\dfrac{3y - 4}{2}$",
          "r": "Swap $x$ and $y$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$2x = 3y - 4$",
-         "r": "Multiply by $2$.",
+         "r": "Multiply both sides by $2$.",
          "m": "M1"
         },
         {
          "w": "$f^{-1}(x) = \\dfrac{2x + 4}{3}$",
-         "r": "Solve for $y$.",
+         "r": "Add $4$, then divide by $3$.",
          "m": "A1"
         },
         {
          "f": "[[plot -6 8 -6 7 | grid | line 1.5,-2 | line 0.667,1.333 | dash 1,0 | pt 4,4 nw (4, 4)]]",
          "c": "The graphs are reflections in the dashed line y = x."
+        },
+        {
+         "k": "$f(2) = 1$, and the inverse sends $1$ back: $(2 + 4) \\div 3 = 2$."
         }
        ],
        "ans": "$f^{-1}(x) = \\dfrac{2x+4}{3}$"
@@ -4634,9 +5023,19 @@ window.UNITS.t2={
        "text": "Find $f^{-1}(x)$.",
        "sol": [
         {
+         "p": "Swap and solve for $y$. The range of $f$ becomes the domain of the inverse, so state it."
+        },
+        {
          "w": "$x = \\sqrt{y - 5}$",
-         "r": "Swap.",
-         "m": "M1"
+         "r": "Swap $x$ and $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$x^2 = y - 5$",
@@ -4645,8 +5044,11 @@ window.UNITS.t2={
         },
         {
          "w": "$f^{-1}(x) = x^2 + 5$, $x \\ge 0$",
-         "r": "The domain is the range of $f$.",
+         "r": "Add $5$, and give the range of $f$ as the domain.",
          "m": "A1"
+        },
+        {
+         "k": "A round trip returns the start: $f(9) = 2$, then $f^{-1}(2) = 4 + 5 = 9$."
         }
        ],
        "ans": "$f^{-1}(x) = x^2 + 5$, $x \\ge 0$"
@@ -4657,18 +5059,31 @@ window.UNITS.t2={
        "text": "Write down the range of $f$ and of $f^{-1}$.",
        "sol": [
         {
+         "p": "The range of $f$ comes from the square root. An inverse swaps domain and range."
+        },
+        {
          "w": "Range of $f$: $y \\ge 0$",
-         "r": "A square root is never negative.",
+         "r": "Use the fact that a square root is never negative.",
          "m": "A1"
         },
         {
          "w": "Range of $f^{-1}$: $y \\ge 5$",
-         "r": "It is the domain of $f$.",
-         "m": "A1"
+         "r": "Copy the domain of $f$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "f": "[[plot -1 12 -1 12 | grid | root 1,5,0 | fn x^2+5 ; 0 12 | dash 1,0 | pt 5,0 se (5, 0) | pt 0,5 se (0, 5)]]",
          "c": "The graphs are reflections in the dashed line y = x."
+        },
+        {
+         "k": "The end point $(5, 0)$ of $f$ swaps to $(0, 5)$, the lowest point of the inverse."
         }
        ],
        "ans": "$y \\ge 0$ and $y \\ge 5$"
@@ -4689,18 +5104,31 @@ window.UNITS.t2={
        "text": "Explain why $g$ has no inverse function on all real numbers, and give a restriction.",
        "sol": [
         {
+         "p": "A parabola gives the same height on both sides of its vertex. Keep only one side."
+        },
+        {
          "w": "$g(1) = g(3) = 2$",
-         "r": "Two inputs share an output.",
-         "m": "R1"
+         "r": "Find two inputs that share an output.",
+         "m": "R1",
+         "rules": [
+          [
+           "Horizontal line test",
+           "the inverse is a function if no horizontal line meets the graph twice",
+           ""
+          ]
+         ]
         },
         {
          "w": "Restrict to $x \\ge 2$",
-         "r": "This keeps one side of the vertex.",
+         "r": "Cut the parabola at the vertex and keep the right side.",
          "m": "A1"
         },
         {
          "f": "[[plot -2 6 -1 9 | fd (x-2)^2+1 ; -2 2 | fn (x-2)^2+1 ; 2 6 | pt 2,1 s (2, 1)]]",
          "c": "The solid half, with x ≥ 2, passes the horizontal line test."
+        },
+        {
+         "k": "On $x \\ge 2$ the values $g(2) = 1$, $g(3) = 2$, $g(4) = 5$ only increase."
         }
        ],
        "ans": "Not one-to-one; take $x \\ge 2$"
@@ -4711,23 +5139,36 @@ window.UNITS.t2={
        "text": "Find the inverse for your restriction.",
        "sol": [
         {
+         "p": "With the domain cut at the vertex, only one square root fits. Swap and solve."
+        },
+        {
          "w": "$x = (y - 2)^2 + 1$",
-         "r": "Swap.",
-         "m": "M1"
+         "r": "Swap $x$ and $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$y - 2 = \\sqrt{x - 1}$",
-         "r": "Take the positive root since $y \\ge 2$.",
+         "r": "Subtract $1$, then take the positive root, because $y \\ge 2$.",
          "m": "M1"
         },
         {
          "w": "$g^{-1}(x) = 2 + \\sqrt{x - 1}$, $x \\ge 1$",
-         "r": "Add $2$.",
+         "r": "Add $2$, and take the domain from the range of $g$.",
          "m": "A1"
         },
         {
          "f": "[[plot -1 9 -1 9 | grid | fn (x-2)^2+1 ; 2 9 | root 1,1,2 | dash 1,0]]",
          "c": "The restricted g and its inverse are reflections in y = x."
+        },
+        {
+         "k": "Send $4$ through both: $g$ gives $5$, and $g^{-1}$ brings it back as $2 + \\sqrt4 = 4$."
         }
        ],
        "ans": "$g^{-1}(x) = 2 + \\sqrt{x-1}$"
@@ -4761,12 +5202,14 @@ window.UNITS.t2={
       {
        "t": "$y = -x$",
        "fb": "That swaps and negates.",
-       "ok": false
+       "ok": false,
+       "y": "Reflection in $y = -x$ swaps the coordinates and also changes both signs."
       },
       {
        "t": "The $x$-axis",
        "fb": "That changes the sign of $y$.",
-       "ok": false
+       "ok": false,
+       "y": "Reflection in the $x$-axis only changes the sign of $y$."
       },
       {
        "t": "$y = x$",
@@ -4776,17 +5219,31 @@ window.UNITS.t2={
       {
        "t": "The $y$-axis",
        "fb": "That changes the sign of $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Reflection in the $y$-axis only changes the sign of $x$."
       }
      ],
      "sol": [
+      {
+       "p": "An inverse swaps the coordinates of every point. Find the mirror line that does that."
+      },
+      {
+       "w": "$(a, b) \\to (b, a)$",
+       "r": "Swap the coordinates of a general point.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0]]",
        "c": "An example with a line and its inverse."
       },
       {
-       "w": "$(a, b) \\to (b, a)$",
-       "r": "Swapping coordinates."
+       "k": "$(1, 3)$ and $(3, 1)$ have midpoint $(2, 2)$, which lies on $y = x$."
       }
      ],
      "marks": 1
@@ -4800,7 +5257,8 @@ window.UNITS.t2={
       {
        "t": "$\\left(\\tfrac12, -\\tfrac15\\right)$",
        "fb": "These are reciprocals.",
-       "ok": false
+       "ok": false,
+       "y": "Took reciprocals. The $-1$ in $f^{-1}$ means inverse."
       },
       {
        "t": "$(-5, 2)$",
@@ -4810,22 +5268,37 @@ window.UNITS.t2={
       {
        "t": "$(-2, 5)$",
        "fb": "Signs do not change.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the signs, which is a half turn and not a swap."
       },
       {
        "t": "$(5, -2)$",
        "fb": "This negates the swapped pair.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the numbers and then also changed both signs."
       }
      ],
      "sol": [
+      {
+       "p": "The inverse runs $f$ backwards: what $f$ gave out, the inverse takes in."
+      },
+      {
+       "w": "$f(2) = -5$, so $f^{-1}(-5) = 2$",
+       "r": "Exchange the input and the output.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -7 7 -7 7 | grid | dash 1,0 | pt 2,-5 e (2, −5) | pt -5,2 n (−5, 2) | guide 2,-5 -5,2]]",
        "c": ""
       },
       {
-       "w": "$f(2) = -5$ so $f^{-1}(-5) = 2$",
-       "r": "Swap."
+       "k": "Reflecting $(-5, 2)$ in the line $y = x$ returns $(2, -5)$."
       }
      ],
      "marks": 1
@@ -4844,23 +5317,39 @@ window.UNITS.t2={
       {
        "t": "At the $y$-axis",
        "fb": "Only special cases.",
-       "ok": false
+       "ok": false,
+       "y": "A point on the $y$-axis reflects to the $x$-axis, so only the origin would stay."
       },
       {
        "t": "They never meet",
        "fb": "Lines like $2x - 4$ show they can.",
-       "ok": false
+       "ok": false,
+       "y": "Many functions meet their inverses, as $2x - 4$ does at $(4, 4)$."
       },
       {
        "t": "At $(0, 0)$ only",
        "fb": "Other points are possible.",
-       "ok": false
+       "ok": false,
+       "y": "$2x - 4$ meets its inverse at $(4, 4)$, so the origin is not the only place."
       }
      ],
      "sol": [
       {
+       "p": "A point shared by $f$ and its mirror image is often one that the mirror does not move."
+      },
+      {
        "w": "$f(a) = a$ means $f^{-1}(a) = a$",
-       "r": "Fixed points lie on $y = x$."
+       "r": "Look for a point that reflects onto itself.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "$2x - 4$ and its inverse $\\tfrac12 x + 2$ both pass through $(4, 4)$."
       }
      ],
      "marks": 1
@@ -4878,18 +5367,31 @@ window.UNITS.t2={
        "text": "Write four points on $f^{-1}$.",
        "sol": [
         {
+         "p": "The question gives points, not a rule. Each point of the inverse is a swapped point of $f$."
+        },
+        {
          "w": "Swap each pair",
-         "r": "Reverse the coordinates.",
-         "m": "M1"
+         "r": "Reverse the two coordinates of every point.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$(9, -4)$, $(2, 0)$, $(0, 2)$, $(-2, 5)$",
-         "r": "The new points.",
+         "r": "Write the new points.",
          "m": "A1"
         },
         {
          "f": "[[plot -5 10 -5 10 | grid | dash 1,0 | dots -4,9 0,2 2,0 5,-2 | open 9,-4 2,0 0,2 -2,5]]",
          "c": "Filled points are on f and open points are on its inverse. The points (0, 2) and (2, 0) are on both."
+        },
+        {
+         "k": "Swapping a second time gives back the four original points."
         }
        ],
        "ans": "$(9,-4)$, $(2,0)$, $(0,2)$, $(-2,5)$"
@@ -4900,14 +5402,34 @@ window.UNITS.t2={
        "text": "Find $f^{-1}(0)$ and $f(f^{-1}(9))$.",
        "sol": [
         {
+         "p": "$f^{-1}(0)$ asks which input gives $0$. $f(f^{-1}(9))$ undoes a step and then does it again."
+        },
+        {
          "w": "$f^{-1}(0) = 2$",
-         "r": "$f(2) = 0$.",
-         "m": "A1"
+         "r": "Find the point of $f$ with output $0$, which is $(2, 0)$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$f(f^{-1}(9)) = 9$",
-         "r": "A function undoes its inverse.",
-         "m": "A1"
+         "r": "Find the input for $9$, then send it back through $f$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse functions",
+           "$f(g(x)) = x$ and $g(f(x)) = x$",
+           ""
+          ]
+         ]
+        },
+        {
+         "k": "The long way agrees: $f^{-1}(9) = -4$, and $f(-4) = 9$."
         }
        ],
        "ans": "$2$ and $9$"
@@ -4928,19 +5450,32 @@ window.UNITS.t2={
        "text": "Sketch $f(x) = 2x - 4$ and its inverse on the same axes.\n\n[[plot -6 8 -6 8 | grid]]",
        "sol": [
         {
+         "p": "A line needs only two points. Swap them to get two points on the inverse."
+        },
+        {
          "w": "$f$ goes through $(0, -4)$ and $(2, 0)$",
-         "r": "Plot two points.",
+         "r": "Find where $f$ crosses the axes.",
          "m": "M1"
         },
         {
          "w": "$f^{-1}$ goes through $(-4, 0)$ and $(0, 2)$",
-         "r": "Swap coordinates.",
-         "m": "M1"
+         "r": "Swap the coordinates of those points.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "[[plot -6 8 -6 8 | grid | line 2,-4 | line 0.5,2 | dash 1,0 | pt 4,4 se (4, 4)]]",
          "r": "The dashed line is $y = x$.",
          "m": "A1"
+        },
+        {
+         "k": "The two lines should cross on $y = x$, and both pass through $(4, 4)$."
         }
        ],
        "ans": "Lines $y = 2x - 4$ and $y = \\tfrac12x + 2$, meeting at $(4, 4)$"
@@ -4961,23 +5496,36 @@ window.UNITS.t2={
        "text": "Sketch $f$ and $f^{-1}$, and state the domain of $f^{-1}$.\n\n[[plot -1 8 -1 8 | grid]]",
        "sol": [
         {
+         "p": "Plot a few points of $f$, swap them for the inverse, and read the domain of $f^{-1}$ from the range of $f$."
+        },
+        {
          "w": "$f$ starts at $(1, 0)$ and passes through $(5, 2)$",
-         "r": "Plot points of $f$.",
+         "r": "Choose $x$ values that make $x - 1$ a square.",
          "m": "M1"
         },
         {
          "w": "$f^{-1}(x) = x^2 + 1$ for $x \\ge 0$",
-         "r": "Its points are $(0, 1)$ and $(2, 5)$.",
-         "m": "M1A1"
+         "r": "Swap, solve, and confirm the points $(0, 1)$ and $(2, 5)$.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "Domain $x \\ge 0$",
-         "r": "It is the range of $f$.",
+         "r": "Use the range of $f$.",
          "m": "A1"
         },
         {
          "f": "[[plot -1 8 -1 8 | grid | root 1,1,0 | fn x^2+1 ; 0 8 | dash 1,0 | pt 1,0 se (1, 0) | pt 0,1 nw (0, 1)]]",
          "c": ""
+        },
+        {
+         "k": "A further pair agrees: $f(10) = 3$, and $f^{-1}(3) = 10$."
         }
        ],
        "ans": "$f^{-1}(x) = x^2 + 1$ on $x \\ge 0$"
@@ -5015,23 +5563,39 @@ window.UNITS.t2={
       {
        "t": "$g(f(x))$",
        "fb": "This is $g \\circ f$.",
-       "ok": false
+       "ok": false,
+       "y": "This applies $f$ first, which is $g \\circ f$."
       },
       {
        "t": "$f(x) \\cdot g(x)$",
        "fb": "A circle is not multiplication.",
-       "ok": false
+       "ok": false,
+       "y": "The small circle does not mean multiply."
       },
       {
        "t": "$f(x) + g(x)$",
        "fb": "This is a sum.",
-       "ok": false
+       "ok": false,
+       "y": "Nothing is added. One output is fed into the other function."
       }
      ],
      "sol": [
       {
+       "p": "The small circle chains two functions. Work out which one acts on $x$ first."
+      },
+      {
        "w": "$(f \\circ g)(x) = f(g(x))$",
-       "r": "Work from the inside out."
+       "r": "Apply $g$ to $x$ first, then apply $f$ to that result.",
+       "rules": [
+        [
+         "Composite function",
+         "$(f \\circ g)(x) = f(g(x))$",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "With $f(x) = x + 1$ and $g(x) = x^2$, $f(g(3)) = 10$ but $g(f(3)) = 16$, so order matters."
       }
      ],
      "marks": 1
@@ -5045,17 +5609,20 @@ window.UNITS.t2={
       {
        "t": "$12$",
        "fb": "This multiplies the two.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $f(2)$ by $g(2)$ instead of feeding one into the other."
       },
       {
        "t": "$5$",
        "fb": "This is $f(g(2))$.",
-       "ok": false
+       "ok": false,
+       "y": "Applied $g$ first, which gives $f(g(2))$."
       },
       {
        "t": "$7$",
        "fb": "This adds them.",
-       "ok": false
+       "ok": false,
+       "y": "Added $f(2)$ and $g(2)$ instead of composing them."
       },
       {
        "t": "$9$",
@@ -5065,8 +5632,25 @@ window.UNITS.t2={
      ],
      "sol": [
       {
-       "w": "$g(3) = 9$",
-       "r": "Inside first."
+       "p": "Work from the inside out: find $f(2)$ first, then use that number as the input of $g$."
+      },
+      {
+       "w": "$f(2) = 2 + 1 = 3$",
+       "r": "Put $2$ into $f$."
+      },
+      {
+       "w": "$g(3) = 3^2 = 9$",
+       "r": "Put that result into $g$.",
+       "rules": [
+        [
+         "Composite function",
+         "$(f \\circ g)(x) = f(g(x))$",
+         "$g$ is outside and $f$ is inside"
+        ]
+       ]
+      },
+      {
+       "k": "As a single rule, $g(f(x)) = (x + 1)^2$, and $(2 + 1)^2 = 9$."
       }
      ],
      "marks": 1
@@ -5080,12 +5664,14 @@ window.UNITS.t2={
       {
        "t": "Show $f(x) + g(x) = 0$",
        "fb": "That tests opposites.",
-       "ok": false
+       "ok": false,
+       "y": "A sum of $0$ shows that two values are opposites."
       },
       {
        "t": "Show $f(x) g(x) = 1$",
        "fb": "That tests reciprocals.",
-       "ok": false
+       "ok": false,
+       "y": "A product of $1$ shows that two values are reciprocals."
       },
       {
        "t": "Show $f(g(x)) = x$ and $g(f(x)) = x$",
@@ -5095,17 +5681,31 @@ window.UNITS.t2={
       {
        "t": "Show $f(0) = g(0)$",
        "fb": "One value proves nothing.",
-       "ok": false
+       "ok": false,
+       "y": "Matching at one input says nothing about undoing."
       }
      ],
      "sol": [
+      {
+       "p": "Inverses undo each other. Find the test that shows undoing in both directions."
+      },
+      {
+       "w": "Both composites give $x$",
+       "r": "Feed each function into the other and see whether $x$ comes back.",
+       "rules": [
+        [
+         "Inverse functions",
+         "$f(g(x)) = x$ and $g(f(x)) = x$",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -6 6 -5 5 | grid | line 3,-1 | line 0.333,0.333 | dash 1,0]]",
        "c": "An example of a function and its inverse, reflections in y = x."
       },
       {
-       "w": "Both composites give $x$",
-       "r": "This is the identity function."
+       "k": "Try $3x - 1$ with $\\dfrac{x + 1}{3}$: both $f(g(2))$ and $g(f(2))$ return $2$."
       }
      ],
      "marks": 1
@@ -5123,14 +5723,27 @@ window.UNITS.t2={
        "text": "Find $g(-2)$ and $g(1)$.",
        "sol": [
         {
+         "p": "Substitute each number for $x$, remembering that a negative number squared is positive."
+        },
+        {
          "w": "$g(-2) = \\sqrt{8} = 2\\sqrt2$",
-         "r": "Square first.",
-         "m": "A1"
+         "r": "Square $-2$, add $4$, then simplify the root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$\\sqrt{8} = \\sqrt4 \\cdot \\sqrt2$"
+          ]
+         ]
         },
         {
          "w": "$g(1) = \\sqrt{5}$",
-         "r": "$1 + 4 = 5$.",
+         "r": "Square $1$, add $4$, and take the root.",
          "m": "A1"
+        },
+        {
+         "k": "Squaring each answer gives back the radicand: $8 = (-2)^2 + 4$ and $5 = 1^2 + 4$."
         }
        ],
        "ans": "$2\\sqrt2$ and $\\sqrt{5}$"
@@ -5141,14 +5754,27 @@ window.UNITS.t2={
        "text": "Find $g(2x)$.",
        "sol": [
         {
+         "p": "The input is now $2x$. Write all of it, in brackets, wherever $x$ appears."
+        },
+        {
          "w": "$\\sqrt{(2x)^2 + 4}$",
          "r": "Replace $x$ with $2x$.",
          "m": "M1"
         },
         {
          "w": "$2\\sqrt{x^2 + 1}$",
-         "r": "$4x^2 + 4 = 4(x^2 + 1)$.",
-         "m": "A1"
+         "r": "Factor $4$ out of $4x^2 + 4$, then take its root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 4$, $b = x^2 + 1$"
+          ]
+         ]
+        },
+        {
+         "k": "Test $x = 1$: $g(2) = \\sqrt8$, and $2\\sqrt2 = \\sqrt8$."
         }
        ],
        "ans": "$2\\sqrt{x^2+1}$"
@@ -5159,14 +5785,27 @@ window.UNITS.t2={
        "text": "Find $g(x - 3)$.",
        "sol": [
         {
+         "p": "Put $x - 3$ in brackets in place of $x$, then expand the square."
+        },
+        {
          "w": "$\\sqrt{(x - 3)^2 + 4}$",
          "r": "Replace $x$ with $x - 3$.",
          "m": "M1"
         },
         {
          "w": "$\\sqrt{x^2 - 6x + 13}$",
-         "r": "Expand the square.",
-         "m": "A1"
+         "r": "Expand the square and add the $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$a = x$, $b = -3$"
+          ]
+         ]
+        },
+        {
+         "k": "Test $x = 3$: the question gives $g(0) = 2$, and $\\sqrt{9 - 18 + 13} = 2$."
         }
        ],
        "ans": "$\\sqrt{x^2-6x+13}$"
@@ -5187,14 +5826,27 @@ window.UNITS.t2={
        "text": "Find $f(1)$ and $g(f(1))$.",
        "sol": [
         {
+         "p": "There is no equation, so each value is looked up. Find $f(1)$ first and feed it into $g$."
+        },
+        {
          "w": "$f(1) = 3$",
-         "r": "Read the table.",
+         "r": "Find $x = 1$ in the table and read row $f$.",
          "m": "A1"
         },
         {
          "w": "$g(3) = 6$",
-         "r": "Feed the output into $g$.",
-         "m": "A1"
+         "r": "Use that output as the input of $g$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "$g$ is outside and $f$ is inside"
+          ]
+         ]
+        },
+        {
+         "k": "Follow the columns again: $f$ takes $1$ to $3$, and $g$ takes $3$ to $6$."
         }
        ],
        "ans": "$3$ and $6$"
@@ -5205,14 +5857,27 @@ window.UNITS.t2={
        "text": "Find $g^{-1}(4)$ and $f(g^{-1}(1))$.",
        "sol": [
         {
+         "p": "An inverse reads a row backwards: find the value in row $g$, then look up to its $x$."
+        },
+        {
          "w": "$g^{-1}(4) = 1$",
-         "r": "Read $g$ backwards: $g(1) = 4$.",
-         "m": "A1"
+         "r": "Find $4$ in row $g$ and read the $x$ above it.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$f(g^{-1}(1)) = f(-3) = 6$",
-         "r": "$g(-3) = 1$, so $g^{-1}(1) = -3$.",
+         "r": "Row $g$ shows $1$ under $x = -3$, so then find $f(-3)$.",
          "m": "A1"
+        },
+        {
+         "k": "Reading forwards confirms both: $g(1) = 4$ and $g(-3) = 1$."
         }
        ],
        "ans": "$1$ and $6$"
@@ -5233,13 +5898,23 @@ window.UNITS.t2={
        "text": "Use composition to show that $f$ and $g$ are inverses.",
        "sol": [
         {
+         "p": "Proving that two functions are inverses needs both composites. Each one must simplify to $x$."
+        },
+        {
          "w": "$f(g(x)) = 3\\left(\\dfrac{x + 5}{3}\\right) - 5$",
          "r": "Put $g(x)$ into $f$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse functions",
+           "$f(g(x)) = x$ and $g(f(x)) = x$",
+           ""
+          ]
+         ]
         },
         {
          "w": "$= x + 5 - 5 = x$",
-         "r": "The $3$ cancels.",
+         "r": "Cancel the $3$, then the $5$s.",
          "m": "A1"
         },
         {
@@ -5249,12 +5924,15 @@ window.UNITS.t2={
         },
         {
          "w": "$= x$, so $f$ and $g$ are inverses",
-         "r": "Both composites are the identity.",
+         "r": "Cancel again and state the conclusion.",
          "m": "R1"
         },
         {
          "f": "[[plot -5 8 -5 7 | grid | line 3,-5 | line 0.333,1.667 | dash 1,0]]",
          "c": "The graphs are reflections in the dashed line y = x."
+        },
+        {
+         "k": "Test a number: $f(2) = 1$, and $g(1) = 2$."
         }
        ],
        "ans": "$f(g(x)) = g(f(x)) = x$"
@@ -5277,12 +5955,14 @@ window.UNITS.t2={
     {
      "t": "$-8$",
      "fb": "$-8$ squared is $64$, not cubed.",
-     "ok": false
+     "ok": false,
+     "y": "Confused cubing with squaring. $(-8)^2 = 64$, but $(-8)^3 = -512$."
     },
     {
      "t": "$4$",
      "fb": "That cubes to $+64$.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the number whose cube is $+64$. The sign has to match."
     },
     {
      "t": "$-4$",
@@ -5292,13 +5972,27 @@ window.UNITS.t2={
     {
      "t": "Not real",
      "fb": "Odd roots of negatives are real.",
-     "ok": false
+     "ok": false,
+     "y": "Used the rule for even roots. A cube root of a negative number is real."
     }
    ],
    "sol": [
     {
+     "p": "The index is odd, so a negative number has a real cube root. Find the number whose cube is $-64$."
+    },
+    {
      "w": "$(-4)^3 = -64$",
-     "r": "Check by cubing."
+     "r": "Test a negative number by cubing it.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$n = 3$, $a = -64$, $b = -4$"
+      ]
+     ]
+    },
+    {
+     "k": "Divide step by step: $-64 \\div (-4) = 16$, and $16 \\div (-4) = -4$, so there are three equal factors."
     }
    ],
    "marks": 1,
@@ -5316,7 +6010,8 @@ window.UNITS.t2={
     {
      "t": "$37.5$",
      "fb": "This multiplies by $\\tfrac32$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied $25$ by $\\tfrac32$. An exponent is not a multiplier."
     },
     {
      "t": "$125$",
@@ -5326,18 +6021,37 @@ window.UNITS.t2={
     {
      "t": "$50$",
      "fb": "This doubles.",
-     "ok": false
+     "ok": false,
+     "y": "Doubled $25$. The exponent $\\tfrac32$ means a square root, then a cube."
     },
     {
      "t": "$15$",
      "fb": "$5 \\times 3$ is not $5^3$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied $5$ by $3$. Cubing means $5 \\cdot 5 \\cdot 5$."
     }
    ],
    "sol": [
     {
+     "p": "The exponent $\\tfrac32$ holds two steps. Do the square root first, because $25$ is a square."
+    },
+    {
+     "w": "$25^{3/2} = \\left(\\sqrt{25}\\right)^3 = 5^3$",
+     "r": "Use the $2$ as a square root and keep the $3$ as a power.",
+     "rules": [
+      [
+       "Rational exponent",
+       "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+       "$a = 25$, $m = 3$, $n = 2$"
+      ]
+     ]
+    },
+    {
      "w": "$5^3 = 125$",
-     "r": "Root then power."
+     "r": "Cube the root."
+    },
+    {
+     "k": "Since $25 = 5^2$, the expression is $5^{2 \\times 3/2} = 5^3$."
     }
    ],
    "marks": 1,
@@ -5355,17 +6069,20 @@ window.UNITS.t2={
     {
      "t": "$3$",
      "fb": "The $\\sqrt2$ remains.",
-     "ok": false
+     "ok": false,
+     "y": "Dropped the $\\sqrt2$, which stays in every term."
     },
     {
      "t": "$7\\sqrt{2}$",
      "fb": "This adds.",
-     "ok": false
+     "ok": false,
+     "y": "Added the numbers in front instead of subtracting."
     },
     {
      "t": "$\\sqrt{42}$",
      "fb": "Roots do not subtract under one sign.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted under one root. $\\sqrt{a} - \\sqrt{b}$ is not $\\sqrt{a - b}$."
     },
     {
      "t": "$3\\sqrt{2}$",
@@ -5375,8 +6092,32 @@ window.UNITS.t2={
    ],
    "sol": [
     {
-     "w": "$5\\sqrt2 - 2\\sqrt2 = 3\\sqrt2$",
-     "r": "Simplify then subtract."
+     "p": "Both $50$ and $8$ are a square number times $2$, so simplify before subtracting."
+    },
+    {
+     "w": "$\\sqrt{50} - \\sqrt{8} = 5\\sqrt2 - 2\\sqrt2$",
+     "r": "Take out the square factors $25$ and $4$.",
+     "rules": [
+      [
+       "Product of roots",
+       "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+       "$50 = 25 \\cdot 2$ and $8 = 4 \\cdot 2$"
+      ]
+     ]
+    },
+    {
+     "w": "$3\\sqrt2$",
+     "r": "Subtract the numbers in front.",
+     "rules": [
+      [
+       "Like radicals",
+       "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+       "$p = 5$, $q = -2$, $a = 2$"
+      ]
+     ]
+    },
+    {
+     "k": "As decimals, $7.07 - 2.83 = 4.24$, and $3\\sqrt2 \\approx 4.24$."
     }
    ],
    "marks": 1,
@@ -5394,12 +6135,14 @@ window.UNITS.t2={
     {
      "t": "$y \\le -2$",
      "fb": "The root increases.",
-     "ok": false
+     "ok": false,
+     "y": "Got the direction wrong. A square root graph rises from its start."
     },
     {
      "t": "$y \\ge 0$",
      "fb": "The graph is shifted down.",
-     "ok": false
+     "ok": false,
+     "y": "Used the range of $\\sqrt{x}$ and forgot the shift down."
     },
     {
      "t": "$y \\ge -2$",
@@ -5409,17 +6152,35 @@ window.UNITS.t2={
     {
      "t": "All real $y$",
      "fb": "It starts at $-2$.",
-     "ok": false
+     "ok": false,
+     "y": "A root graph cannot go below its starting height."
     }
    ],
    "sol": [
+    {
+     "p": "Find the lowest value of $\\sqrt{x}$ first, then apply the shift."
+    },
+    {
+     "w": "$\\sqrt{x} \\ge 0$",
+     "r": "Note the smallest value of the root.",
+     "rules": [
+      [
+       "Square root graph",
+       "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+       "$h = 0$, $k = -2$"
+      ]
+     ]
+    },
+    {
+     "w": "$\\sqrt{x} - 2 \\ge -2$, so $y \\ge -2$",
+     "r": "Subtract $2$ from both sides."
+    },
     {
      "f": "[[plot -1 10 -3 3 | grid | root 1,0,-2 | pt 0,-2 e (0, −2)]]",
      "c": "The lowest point is (0, −2)."
     },
     {
-     "w": "$\\sqrt{x} \\ge 0$, so $y \\ge -2$",
-     "r": "Shift the range."
+     "k": "The graph begins at $(0, -2)$ and rises without limit."
     }
    ],
    "marks": 1,
@@ -5437,12 +6198,14 @@ window.UNITS.t2={
     {
      "t": "$y = |x - 1|$",
      "fb": "It fails the horizontal test.",
-     "ok": false
+     "ok": false,
+     "y": "The absolute value graph is a V, so most heights are reached twice."
     },
     {
      "t": "$y = 7$",
      "fb": "Every input gives $7$.",
-     "ok": false
+     "ok": false,
+     "y": "A horizontal line lies along $y = 7$, so every input shares one output."
     },
     {
      "t": "$y = 3x + 1$",
@@ -5452,17 +6215,31 @@ window.UNITS.t2={
     {
      "t": "$y = x^2$",
      "fb": "Two inputs give the same output.",
-     "ok": false
+     "ok": false,
+     "y": "$x^2$ takes the value $4$ at both $2$ and $-2$."
     }
    ],
    "sol": [
+    {
+     "p": "A relation has an inverse function only if no output repeats. Look for the graph that never turns or goes flat."
+    },
+    {
+     "w": "A sloping line is one-to-one",
+     "r": "Ask which graph meets each horizontal line once.",
+     "rules": [
+      [
+       "Horizontal line test",
+       "the inverse is a function if no horizontal line meets the graph twice",
+       ""
+      ]
+     ]
+    },
     {
      "f": "[[plot -4 4 -5 8 | grid | line 3,1 | ha 4]]",
      "c": "Each horizontal line meets y = 3x + 1 once."
     },
     {
-     "w": "A sloping line is one-to-one",
-     "r": "No output repeats."
+     "k": "Solving $3x + 1 = c$ gives the single value $x = \\dfrac{c - 1}{3}$."
     }
    ],
    "marks": 1,
@@ -5480,12 +6257,14 @@ window.UNITS.t2={
     {
      "t": "$4x + 1$",
      "fb": "The $1$ must also be multiplied by $4$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied $x$ by $4$ but not the $1$."
     },
     {
      "t": "$\\dfrac{4}{x} + 1$",
      "fb": "That takes a reciprocal.",
-     "ok": false
+     "ok": false,
+     "y": "Read $f^{-1}$ as a reciprocal."
     },
     {
      "t": "$4x + 4$",
@@ -5495,13 +6274,31 @@ window.UNITS.t2={
     {
      "t": "$4x - 1$",
      "fb": "Add $1$ before multiplying by $4$.",
-     "ok": false
+     "ok": false,
+     "y": "Undid the steps in the wrong order: adding $1$ comes before multiplying by $4$."
     }
    ],
    "sol": [
     {
+     "p": "The function divides by $4$, then subtracts $1$. Undo these in reverse order."
+    },
+    {
+     "w": "$x = \\dfrac{y}{4} - 1$",
+     "r": "Swap $x$ and $y$.",
+     "rules": [
+      [
+       "Inverse points",
+       "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+       ""
+      ]
+     ]
+    },
+    {
      "w": "$x + 1 = \\dfrac{y}{4}$, so $y = 4x + 4$",
-     "r": "Add $1$, then multiply by $4$."
+     "r": "Add $1$, then multiply every term by $4$."
+    },
+    {
+     "k": "Run it both ways: $f$ sends $8$ to $1$, and $4x + 4$ sends $1$ back to $8$."
     }
    ],
    "marks": 1,
@@ -5524,23 +6321,43 @@ window.UNITS.t2={
     {
      "t": "$20$",
      "fb": "This multiplies.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied $f(5) = 10$ by $g(5) = 2$."
     },
     {
      "t": "$12$",
      "fb": "This adds.",
-     "ok": false
+     "ok": false,
+     "y": "Added $f(5) = 10$ and $g(5) = 2$."
     },
     {
      "t": "$7$",
      "fb": "This is $g(f(5))$.",
-     "ok": false
+     "ok": false,
+     "y": "Applied $f$ first, which gives $g(f(5))$."
     }
    ],
    "sol": [
     {
-     "w": "$f(2) = 4$",
-     "r": "Inside first."
+     "p": "The function written inside acts first, so start with $g(5)$."
+    },
+    {
+     "w": "$g(5) = 5 - 3 = 2$",
+     "r": "Put $5$ into the inside function."
+    },
+    {
+     "w": "$f(2) = 2(2) = 4$",
+     "r": "Put that result into the outside function.",
+     "rules": [
+      [
+       "Composite function",
+       "$(f \\circ g)(x) = f(g(x))$",
+       "$f$ is outside and $g$ is inside"
+      ]
+     ]
+    },
+    {
+     "k": "As one rule, $f(g(x)) = 2(x - 3)$, and $2(5 - 3) = 4$."
     }
    ],
    "marks": 1,
@@ -5562,19 +6379,39 @@ window.UNITS.t2={
      "text": "Evaluate $8^{2/3} \\cdot 4^{-1/2}$.",
      "sol": [
       {
-       "w": "$8^{2/3} = 4$",
-       "r": "Cube root then square.",
-       "m": "M1"
+       "p": "Two different bases, each with a fraction exponent. Find each value separately, then multiply."
       },
       {
-       "w": "$4^{-1/2} = \\dfrac12$",
-       "r": "Reciprocal of the root.",
+       "w": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 4$",
+       "r": "Take the cube root first, then square.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 8$, $m = 2$, $n = 3$"
+        ]
+       ]
+      },
+      {
+       "w": "$4^{-1/2} = \\dfrac{1}{\\sqrt{4}} = \\dfrac12$",
+       "r": "Turn the minus sign into a reciprocal.",
+       "m": "M1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 4$, $n = 1/2$"
+        ]
+       ]
+      },
+      {
+       "w": "$4 \\times \\dfrac12 = 2$",
+       "r": "Multiply the two values.",
        "m": "A1"
       },
       {
-       "w": "$2$",
-       "r": "Multiply.",
-       "m": "A1"
+       "k": "Write both as powers of $2$: $2^2 \\cdot 2^{-1} = 2^1 = 2$."
       }
      ],
      "ans": "$2$"
@@ -5585,19 +6422,46 @@ window.UNITS.t2={
      "text": "Simplify $\\dfrac{x^{3/4}\\, x^{1/2}}{x^{1/4}}$, $x > 0$.",
      "sol": [
       {
-       "w": "$x^{3/4 + 1/2}$",
-       "r": "Add exponents in the top.",
-       "m": "M1"
+       "p": "Every factor has the base $x$, so only the exponents need working out: add on top, subtract below."
       },
       {
-       "w": "$x^{5/4 - 1/4}$",
-       "r": "Subtract exponents.",
-       "m": "M1"
+       "w": "$x^{3/4 + 1/2} = x^{5/4}$",
+       "r": "Add the exponents in the top.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = x$, $m = 3/4$, $n = 1/2$"
+        ]
+       ]
+      },
+      {
+       "w": "$x^{5/4 - 1/4} = x^{4/4}$",
+       "r": "Subtract the bottom exponent.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$a = x$, $m = 5/4$, $n = 1/4$"
+        ]
+       ]
       },
       {
        "w": "$x$",
-       "r": "$\\tfrac44 = 1$.",
-       "m": "A1"
+       "r": "Simplify the exponent $\\tfrac44$ to $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Power of one",
+         "$a^1 = a$",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "Test $x = 16$: $8 \\times 4 \\div 2 = 16$."
       }
      ],
      "ans": "$x$"
@@ -5623,19 +6487,32 @@ window.UNITS.t2={
      "text": "Simplify $\\sqrt{12} \\cdot \\sqrt{27} - \\sqrt{20} \\cdot \\sqrt{5}$.",
      "sol": [
       {
+       "p": "Each product can go under one root, and both turn out to be perfect squares."
+      },
+      {
        "w": "$\\sqrt{324} - \\sqrt{100}$",
-       "r": "Multiply under one root.",
-       "m": "M1"
+       "r": "Multiply the numbers under each root.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$12 \\times 27 = 324$ and $20 \\times 5 = 100$"
+        ]
+       ]
       },
       {
        "w": "$18 - 10$",
-       "r": "Take the roots.",
+       "r": "Take both square roots.",
        "m": "A1"
       },
       {
        "w": "$8$",
        "r": "Subtract.",
        "m": "A1"
+      },
+      {
+       "k": "Simplify first instead: $2\\sqrt3 \\cdot 3\\sqrt3 = 18$ and $2\\sqrt5 \\cdot \\sqrt5 = 10$."
       }
      ],
      "ans": "$8$"
@@ -5646,19 +6523,32 @@ window.UNITS.t2={
      "text": "Rationalize $\\dfrac{12}{5 - \\sqrt{7}}$.",
      "sol": [
       {
+       "p": "The bottom is a number minus a root, so its conjugate will clear the root."
+      },
+      {
        "w": "$\\dfrac{12}{5 - \\sqrt7} \\cdot \\dfrac{5 + \\sqrt7}{5 + \\sqrt7}$",
-       "r": "Use the conjugate.",
+       "r": "Multiply top and bottom by $5 + \\sqrt7$.",
        "m": "M1"
       },
       {
        "w": "$\\dfrac{12(5 + \\sqrt7)}{25 - 7}$",
-       "r": "Difference of squares.",
-       "m": "M1A1"
+       "r": "Multiply out the bottom.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 5$, $b = \\sqrt7$"
+        ]
+       ]
       },
       {
        "w": "$\\dfrac{10 + 2\\sqrt{7}}{3}$",
-       "r": "Divide $12$ and $18$ by $6$.",
+       "r": "Cancel a factor of $6$ from $12$ and $18$.",
        "m": "A1"
+      },
+      {
+       "k": "Both $12 \\div (5 - 2.646)$ and $(10 + 5.292) \\div 3$ are about $5.10$."
       }
      ],
      "ans": "$\\dfrac{10 + 2\\sqrt7}{3}$"
@@ -5684,14 +6574,27 @@ window.UNITS.t2={
      "text": "State the domain and range.",
      "sol": [
       {
+       "p": "The domain comes from the radicand, and the minus in front of the root decides the range."
+      },
+      {
        "w": "Domain $x \\ge 2$",
-       "r": "Radicand at least $0$.",
-       "m": "A1"
+       "r": "Require $x - 2 \\ge 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x - 2$"
+        ]
+       ]
       },
       {
        "w": "Range $y \\le 3$",
-       "r": "The root is subtracted.",
+       "r": "Take away a root that is $0$ or more from $3$.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 6$ the value is $-2 + 3 = 1$, which is below $3$."
       }
      ],
      "ans": "$x \\ge 2$, $y \\le 3$"
@@ -5702,14 +6605,27 @@ window.UNITS.t2={
      "text": "Sketch $g$.\n\n[[plot 0 12 -2 5 | grid]]",
      "sol": [
       {
+       "p": "A minus in front flips the square root graph, so from its start it falls to the right."
+      },
+      {
        "w": "Start at $(2, 3)$ and go down to the right",
-       "r": "Reflected root.",
-       "m": "M1"
+       "r": "Find where the radicand is zero.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square root graph",
+         "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+         "$a = -1$, $h = 2$, $k = 3$"
+        ]
+       ]
       },
       {
        "w": "[[plot 0 12 -2 5 | grid | root -1,2,3 | pt 2,3 ne (2, 3) | pt 6,1 ne (6, 1)]]",
        "r": "Pass through $(3, 2)$, $(6, 1)$, $(11, 0)$.",
        "m": "A1"
+      },
+      {
+       "k": "The curve falls $1$ by $x = 3$, $2$ by $x = 6$ and $3$ by $x = 11$, so it flattens."
       }
      ],
      "ans": "Curve from $(2,3)$ through $(6,1)$"
@@ -5735,23 +6651,36 @@ window.UNITS.t2={
      "text": "Solve $\\sqrt{3x + 4} = x$.",
      "sol": [
       {
+       "p": "The root is already alone. Squaring gives a quadratic, so one candidate may be false."
+      },
+      {
        "w": "$3x + 4 = x^2$",
-       "r": "Square.",
+       "r": "Square both sides.",
        "m": "M1"
       },
       {
        "w": "$(x - 4)(x + 1) = 0$",
-       "r": "Rearrange and factor.",
-       "m": "M1A1"
+       "r": "Move every term to one side, then factor.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 4$, $q = x + 1$"
+        ]
+       ]
       },
       {
        "w": "$x = 4$; reject $x = -1$ since $\\sqrt{1} \\ne -1$",
-       "r": "Check each.",
+       "r": "Test each value in the original equation.",
        "m": "R1"
       },
       {
        "f": "[[plot -3 8 -3 7 | grid | root 1.7321,-1.3333,0 | dash 1,0 | pt 4,4 se (4, 4) | open -1,-1]]",
        "c": "The curve meets y = x only at x = 4."
+      },
+      {
+       "k": "At $x = 4$ both sides equal $4$."
       }
      ],
      "ans": "$x = 4$"
@@ -5776,14 +6705,27 @@ window.UNITS.t2={
      "text": "Find $f^{-1}(x)$.",
      "sol": [
       {
+       "p": "The function multiplies by $3$, then subtracts $6$. The inverse undoes these in reverse."
+      },
+      {
        "w": "$x = 3y - 6$",
-       "r": "Swap.",
-       "m": "M1"
+       "r": "Swap $x$ and $y$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
       },
       {
        "w": "$f^{-1}(x) = \\dfrac{x + 6}{3}$",
-       "r": "Solve for $y$.",
+       "r": "Add $6$, then divide by $3$.",
        "m": "A1"
+      },
+      {
+       "k": "Test a round trip: $f(5) = 9$, and $(9 + 6) \\div 3 = 5$."
       }
      ],
      "ans": "$f^{-1}(x) = \\dfrac{x+6}{3}$"
@@ -5794,18 +6736,31 @@ window.UNITS.t2={
      "text": "Where do the graphs of $f$ and $f^{-1}$ meet?",
      "sol": [
       {
+       "p": "The two graphs mirror each other in $y = x$. Here they meet on that line."
+      },
+      {
        "w": "$3x - 6 = x$",
-       "r": "They meet on $y = x$.",
-       "m": "M1"
+       "r": "Set $f(x)$ equal to $x$ instead of to $f^{-1}(x)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
       },
       {
        "w": "$(3, 3)$",
-       "r": "$2x = 6$.",
+       "r": "Solve $2x = 6$ and write the point.",
        "m": "A1"
       },
       {
        "f": "[[plot -5 8 -7 7 | grid | line 3,-6 | line 0.333,2 | dash 1,0 | pt 3,3 se (3, 3)]]",
        "c": ""
+      },
+      {
+       "k": "Both $f(3) = 3$ and $f^{-1}(3) = 3$."
       }
      ],
      "ans": "$(3, 3)$"
@@ -5831,23 +6786,36 @@ window.UNITS.t2={
      "text": "Solve $\\sqrt{5 - x} \\ge 2$.",
      "sol": [
       {
+       "p": "Both sides are zero or more, so squaring is safe. Then check the answer against the domain."
+      },
+      {
        "w": "$5 - x \\ge 4$",
        "r": "Square both sides.",
        "m": "M1"
       },
       {
        "w": "$x \\le 1$",
-       "r": "Subtract $5$ and divide by $-1$.",
+       "r": "Subtract $5$, then divide by $-1$ and reverse the sign.",
        "m": "A1"
       },
       {
        "w": "This lies inside the domain $x \\le 5$",
-       "r": "Check the domain.",
-       "m": "R1"
+       "r": "Confirm that every answer keeps the root real.",
+       "m": "R1",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $5 - x$"
+        ]
+       ]
       },
       {
        "f": "[[plot -7 7 -1 5 | grid | fn sqrt(5-x) ; -7 5 | dash 0,2 | pt 1,2 ne (1, 2)]]",
        "c": "The curve is on or above y = 2 for x ≤ 1."
+      },
+      {
+       "k": "$x = -4$ gives $\\sqrt9 = 3 \\ge 2$, while $x = 4$ gives $\\sqrt1 = 1$, which is too small."
       }
      ],
      "ans": "$x \\le 1$"
@@ -5873,14 +6841,27 @@ window.UNITS.t2={
      "text": "Find $f(9)$ and $f(-7)$.",
      "sol": [
       {
+       "p": "Substitute each input. Both leave a perfect cube under the root."
+      },
+      {
        "w": "$f(9) = 2$",
-       "r": "$\\sqrt[3]{8} = 2$.",
-       "m": "A1"
+       "r": "Use $\\sqrt[3]{8} = 2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 3$"
+        ]
+       ]
       },
       {
        "w": "$f(-7) = -2$",
-       "r": "$\\sqrt[3]{-8} = -2$.",
+       "r": "Use $\\sqrt[3]{-8} = -2$.",
        "m": "A1"
+      },
+      {
+       "k": "Cube the outputs and add $1$: $8 + 1 = 9$ and $-8 + 1 = -7$."
       }
      ],
      "ans": "$2$ and $-2$"
@@ -5891,9 +6872,19 @@ window.UNITS.t2={
      "text": "Find $f^{-1}(x)$.",
      "sol": [
       {
+       "p": "The function subtracts $1$, then takes a cube root. The inverse cubes first, then adds $1$."
+      },
+      {
        "w": "$x = \\sqrt[3]{y - 1}$",
-       "r": "Swap.",
-       "m": "M1"
+       "r": "Swap $x$ and $y$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
       },
       {
        "w": "$x^3 = y - 1$",
@@ -5902,12 +6893,15 @@ window.UNITS.t2={
       },
       {
        "w": "$f^{-1}(x) = x^3 + 1$",
-       "r": "Add $1$.",
+       "r": "Add $1$ to both sides.",
        "m": "A1"
       },
       {
        "f": "[[plot -8 10 -8 10 | grid | root 1,1,0,3 | fn x^3+1 | dash 1,0]]",
        "c": "The graphs are reflections in the dashed line y = x."
+      },
+      {
+       "k": "Put it into $f$: $\\sqrt[3]{(x^3 + 1) - 1} = x$."
       }
      ],
      "ans": "$f^{-1}(x) = x^3 + 1$"
@@ -5918,14 +6912,27 @@ window.UNITS.t2={
      "text": "Find $f^{-1}(2)$ and explain its link with part (a).",
      "sol": [
       {
+       "p": "Use the inverse just found, then compare the two numbers with part (a)."
+      },
+      {
        "w": "$f^{-1}(2) = 9$",
-       "r": "$2^3 + 1$.",
+       "r": "Cube $2$ and add $1$.",
        "m": "A1"
       },
       {
        "w": "It matches $f(9) = 2$",
-       "r": "The inverse reverses the pair.",
-       "m": "R1"
+       "r": "Notice the input and output have traded places.",
+       "m": "R1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "The graphs of part (b) show it: $(9, 2)$ on $f$ mirrors $(2, 9)$ on $f^{-1}$."
       }
      ],
      "ans": "$9$"
@@ -5952,14 +6959,27 @@ window.UNITS.t2={
      "text": "Find $s$ when $d = 54$.",
      "sol": [
       {
+       "p": "The length is given, so put it into the model and simplify."
+      },
+      {
        "w": "$s = \\sqrt{24 \\times 54} = \\sqrt{1296}$",
        "r": "Put $d = 54$ into the formula.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 2$, $a = 1296$"
+        ]
+       ]
       },
       {
        "w": "$36$ mph",
-       "r": "Take the root.",
+       "r": "Take the square root, using $36^2 = 1296$.",
        "m": "A1"
+      },
+      {
+       "k": "Split it up: $\\sqrt{144 \\times 9} = 12 \\times 3 = 36$."
       }
      ],
      "ans": "$36$ mph"
@@ -5970,8 +6990,11 @@ window.UNITS.t2={
      "text": "Find $d$ when $s = 60$.",
      "sol": [
       {
+       "p": "Now the speed is known and the length is under the root, so square to free it."
+      },
+      {
        "w": "$60 = \\sqrt{24d}$",
-       "r": "Set the speed.",
+       "r": "Set the speed equal to $60$.",
        "m": "M1"
       },
       {
@@ -5981,8 +7004,11 @@ window.UNITS.t2={
       },
       {
        "w": "$d = 150$ feet",
-       "r": "Divide by $24$.",
+       "r": "Divide both sides by $24$.",
        "m": "A1"
+      },
+      {
+       "k": "With $d = 150$, the speed is $\\sqrt{3600} = 60$."
       }
      ],
      "ans": "$150$ feet"
@@ -5993,18 +7019,31 @@ window.UNITS.t2={
      "text": "Explain how doubling $d$ changes $s$.",
      "sol": [
       {
+       "p": "\"Explain how\" asks for a comparison. Put $2d$ in place of $d$ and look for the old speed inside the result."
+      },
+      {
        "w": "$\\sqrt{24 \\cdot 2d} = \\sqrt{2}\\sqrt{24d}$",
-       "r": "Factor out the $2$.",
-       "m": "M1"
+       "r": "Split off the factor $2$ under the root.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$a = 2$, $b = 24d$"
+        ]
+       ]
       },
       {
        "w": "$s$ is multiplied by $\\sqrt{2}$",
-       "r": "Not doubled.",
+       "r": "Compare with the old speed: it is not doubled.",
        "m": "R1"
       },
       {
        "f": "[[plot 0 220 0 80 | root 4.899,0,0 | pt 54,36 se (54, 36) | pt 150,60 se (150, 60) | xl skid length d (feet) | yl speed s (mph)]]",
        "c": ""
+      },
+      {
+       "k": "With $d = 54$ the speed is $36$, and at $d = 108$ it is about $50.9 = 36\\sqrt2$."
       }
      ],
      "ans": "Multiplied by $\\sqrt2$"

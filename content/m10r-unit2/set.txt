@@ -1,163 +1,241 @@
 @@mcq 1 | Key idea
 Which is $\sqrt[3]{-64}$?
 * $-4$ :: $(-4)^3 = -64$.
-- $4$ :: That cubes to $+64$.
-- $-8$ :: $-8$ squared is $64$, not cubed.
-- Not real :: Odd roots of negatives are real.
->> $(-4)^3 = -64$ || Check by cubing.
+- $4$ :: That cubes to $+64$. ::: Gave the number whose cube is $+64$. The sign has to match.
+- $-8$ :: $-8$ squared is $64$, not cubed. ::: Confused cubing with squaring. $(-8)^2 = 64$, but $(-8)^3 = -512$.
+- Not real :: Odd roots of negatives are real. ::: Used the rule for even roots. A cube root of a negative number is real.
+~plan The index is odd, so a negative number has a real cube root. Find the number whose cube is $-64$.
+>> $(-4)^3 = -64$ || Test a negative number by cubing it.
+~rule Meaning of an nth root | $n = 3$, $a = -64$, $b = -4$
+~check Divide step by step: $-64 \div (-4) = 16$, and $16 \div (-4) = -4$, so there are three equal factors.
 ?? (-4)**3==-64
 @@mcq 2 | Common mistake
 What is $25^{3/2}$?
 * $125$ :: $(\sqrt{25})^3 = 5^3$.
-- $37.5$ :: This multiplies by $\tfrac32$.
-- $15$ :: $5 \times 3$ is not $5^3$.
-- $50$ :: This doubles.
->> $5^3 = 125$ || Root then power.
+- $37.5$ :: This multiplies by $\tfrac32$. ::: Multiplied $25$ by $\tfrac32$. An exponent is not a multiplier.
+- $15$ :: $5 \times 3$ is not $5^3$. ::: Multiplied $5$ by $3$. Cubing means $5 \cdot 5 \cdot 5$.
+- $50$ :: This doubles. ::: Doubled $25$. The exponent $\tfrac32$ means a square root, then a cube.
+~plan The exponent $\tfrac32$ holds two steps. Do the square root first, because $25$ is a square.
+>> $25^{3/2} = \left(\sqrt{25}\right)^3 = 5^3$ || Use the $2$ as a square root and keep the $3$ as a power.
+~rule Rational exponent | $a = 25$, $m = 3$, $n = 2$
+>> $5^3 = 125$ || Cube the root.
+~check Since $25 = 5^2$, the expression is $5^{2 \times 3/2} = 5^3$.
 ?? 25**R(3,2)==125
 @@mcq 6 | Conclusion
 Which is equal to $\sqrt{50} - \sqrt{8}$?
 * $3\sqrt{2}$ :: $5\sqrt2 - 2\sqrt2$.
-- $\sqrt{42}$ :: Roots do not subtract under one sign.
-- $7\sqrt{2}$ :: This adds.
-- $3$ :: The $\sqrt2$ remains.
->> $5\sqrt2 - 2\sqrt2 = 3\sqrt2$ || Simplify then subtract.
+- $\sqrt{42}$ :: Roots do not subtract under one sign. ::: Subtracted under one root. $\sqrt{a} - \sqrt{b}$ is not $\sqrt{a - b}$.
+- $7\sqrt{2}$ :: This adds. ::: Added the numbers in front instead of subtracting.
+- $3$ :: The $\sqrt2$ remains. ::: Dropped the $\sqrt2$, which stays in every term.
+~plan Both $50$ and $8$ are a square number times $2$, so simplify before subtracting.
+>> $\sqrt{50} - \sqrt{8} = 5\sqrt2 - 2\sqrt2$ || Take out the square factors $25$ and $4$.
+~rule Product of roots | $50 = 25 \cdot 2$ and $8 = 4 \cdot 2$
+>> $3\sqrt2$ || Subtract the numbers in front.
+~rule Like radicals | $p = 5$, $q = -2$, $a = 2$
+~check As decimals, $7.07 - 2.83 = 4.24$, and $3\sqrt2 \approx 4.24$.
 ?? sqrt(50)-sqrt(8)==3*sqrt(2)
 @@mcq 7 | First step
 What is the range of $y = \sqrt{x} - 2$?
 * $y \ge -2$ :: The smallest value of $\sqrt x$ is $0$.
-- $y \ge 0$ :: The graph is shifted down.
-- $y \le -2$ :: The root increases.
-- All real $y$ :: It starts at $-2$.
+- $y \ge 0$ :: The graph is shifted down. ::: Used the range of $\sqrt{x}$ and forgot the shift down.
+- $y \le -2$ :: The root increases. ::: Got the direction wrong. A square root graph rises from its start.
+- All real $y$ :: It starts at $-2$. ::: A root graph cannot go below its starting height.
+~plan Find the lowest value of $\sqrt{x}$ first, then apply the shift.
+>> $\sqrt{x} \ge 0$ || Note the smallest value of the root.
+~rule Square root graph | $h = 0$, $k = -2$
+>> $\sqrt{x} - 2 \ge -2$, so $y \ge -2$ || Subtract $2$ from both sides.
 >> [[plot -1 10 -3 3 | grid | root 1,0,-2 | pt 0,-2 e (0, −2)]] || The lowest point is (0, −2).
->> $\sqrt{x} \ge 0$, so $y \ge -2$ || Shift the range.
+~check The graph begins at $(0, -2)$ and rises without limit.
 @@mcq 12 | Key idea
 Which relation has an inverse that is a function?
 * $y = 3x + 1$ :: It passes the horizontal line test.
-- $y = x^2$ :: Two inputs give the same output.
-- $y = |x - 1|$ :: It fails the horizontal test.
-- $y = 7$ :: Every input gives $7$.
+- $y = x^2$ :: Two inputs give the same output. ::: $x^2$ takes the value $4$ at both $2$ and $-2$.
+- $y = |x - 1|$ :: It fails the horizontal test. ::: The absolute value graph is a V, so most heights are reached twice.
+- $y = 7$ :: Every input gives $7$. ::: A horizontal line lies along $y = 7$, so every input shares one output.
+~plan A relation has an inverse function only if no output repeats. Look for the graph that never turns or goes flat.
+>> A sloping line is one-to-one || Ask which graph meets each horizontal line once.
+~rule Horizontal line test
 >> [[plot -4 4 -5 8 | grid | line 3,1 | ha 4]] || Each horizontal line meets y = 3x + 1 once.
->> A sloping line is one-to-one || No output repeats.
+~check Solving $3x + 1 = c$ gives the single value $x = \dfrac{c - 1}{3}$.
 @@mcq 13 | Common mistake
 $f(x) = \dfrac{x}{4} - 1$. What is $f^{-1}(x)$?
 * $4x + 4$ :: Swap: $x = \tfrac y4 - 1$, so $y = 4(x + 1)$.
-- $4x - 1$ :: Add $1$ before multiplying by $4$.
-- $\dfrac{4}{x} + 1$ :: That takes a reciprocal.
-- $4x + 1$ :: The $1$ must also be multiplied by $4$.
->> $x + 1 = \dfrac{y}{4}$, so $y = 4x + 4$ || Add $1$, then multiply by $4$.
+- $4x - 1$ :: Add $1$ before multiplying by $4$. ::: Undid the steps in the wrong order: adding $1$ comes before multiplying by $4$.
+- $\dfrac{4}{x} + 1$ :: That takes a reciprocal. ::: Read $f^{-1}$ as a reciprocal.
+- $4x + 1$ :: The $1$ must also be multiplied by $4$. ::: Multiplied $x$ by $4$ but not the $1$.
+~plan The function divides by $4$, then subtracts $1$. Undo these in reverse order.
+>> $x = \dfrac{y}{4} - 1$ || Swap $x$ and $y$.
+~rule Inverse points
+>> $x + 1 = \dfrac{y}{4}$, so $y = 4x + 4$ || Add $1$, then multiply every term by $4$.
+~check Run it both ways: $f$ sends $8$ to $1$, and $4x + 4$ sends $1$ back to $8$.
 ?? simplify((4*x+4)/4-1-x)==0
 @@mcq 15 | Conclusion
 $f(x) = 2x$ and $g(x) = x - 3$. What is $f(g(5))$?
 * $4$ :: $g(5) = 2$, then $f(2) = 4$.
-- $7$ :: This is $g(f(5))$.
-- $20$ :: This multiplies.
-- $12$ :: This adds.
->> $f(2) = 4$ || Inside first.
+- $7$ :: This is $g(f(5))$. ::: Applied $f$ first, which gives $g(f(5))$.
+- $20$ :: This multiplies. ::: Multiplied $f(5) = 10$ by $g(5) = 2$.
+- $12$ :: This adds. ::: Added $f(5) = 10$ and $g(5) = 2$.
+~plan The function written inside acts first, so start with $g(5)$.
+>> $g(5) = 5 - 3 = 2$ || Put $5$ into the inside function.
+>> $f(2) = 2(2) = 4$ || Put that result into the outside function.
+~rule Composite function | $f$ is outside and $g$ is inside
+~check As one rule, $f(g(x)) = 2(x - 3)$, and $2(5 - 3) = 4$.
 ?? 2*(5-3)==4
 @@frq 2,4 | On-level | Rational exponents
 (a) [3] Evaluate $8^{2/3} \cdot 4^{-1/2}$.
->> $8^{2/3} = 4$ || Cube root then square. || M1
->> $4^{-1/2} = \dfrac12$ || Reciprocal of the root. || A1
->> $2$ || Multiply. || A1
+~plan Two different bases, each with a fraction exponent. Find each value separately, then multiply.
+>> $8^{2/3} = \left(\sqrt[3]{8}\right)^2 = 4$ || Take the cube root first, then square. || M1
+~rule Rational exponent | $a = 8$, $m = 2$, $n = 3$
+>> $4^{-1/2} = \dfrac{1}{\sqrt{4}} = \dfrac12$ || Turn the minus sign into a reciprocal. || M1
+~rule Negative exponent | $a = 4$, $n = 1/2$
+>> $4 \times \dfrac12 = 2$ || Multiply the two values. || A1
+~check Write both as powers of $2$: $2^2 \cdot 2^{-1} = 2^1 = 2$.
 = $2$
 ?? 8**R(2,3)*4**R(-1,2)==2
 (b) [3] Simplify $\dfrac{x^{3/4}\, x^{1/2}}{x^{1/4}}$, $x > 0$.
->> $x^{3/4 + 1/2}$ || Add exponents in the top. || M1
->> $x^{5/4 - 1/4}$ || Subtract exponents. || M1
->> $x$ || $\tfrac44 = 1$. || A1
+~plan Every factor has the base $x$, so only the exponents need working out: add on top, subtract below.
+>> $x^{3/4 + 1/2} = x^{5/4}$ || Add the exponents in the top. || M1
+~rule Product rule | $a = x$, $m = 3/4$, $n = 1/2$
+>> $x^{5/4 - 1/4} = x^{4/4}$ || Subtract the bottom exponent. || M1
+~rule Quotient rule | $a = x$, $m = 5/4$, $n = 1/4$
+>> $x$ || Simplify the exponent $\tfrac44$ to $1$. || A1
+~rule Power of one
+~check Test $x = 16$: $8 \times 4 \div 2 = 16$.
 = $x$
 ?? R(3,4)+R(1,2)-R(1,4)==1
 @@frq 5,6 | On-level | Radicals
 (a) [3] Simplify $\sqrt{12} \cdot \sqrt{27} - \sqrt{20} \cdot \sqrt{5}$.
->> $\sqrt{324} - \sqrt{100}$ || Multiply under one root. || M1
->> $18 - 10$ || Take the roots. || A1
+~plan Each product can go under one root, and both turn out to be perfect squares.
+>> $\sqrt{324} - \sqrt{100}$ || Multiply the numbers under each root. || M1
+~rule Product of roots | $12 \times 27 = 324$ and $20 \times 5 = 100$
+>> $18 - 10$ || Take both square roots. || A1
 >> $8$ || Subtract. || A1
+~check Simplify first instead: $2\sqrt3 \cdot 3\sqrt3 = 18$ and $2\sqrt5 \cdot \sqrt5 = 10$.
 = $8$
 ?? sqrt(12)*sqrt(27)-sqrt(20)*sqrt(5)==8
 (b) [4] Rationalize $\dfrac{12}{5 - \sqrt{7}}$.
->> $\dfrac{12}{5 - \sqrt7} \cdot \dfrac{5 + \sqrt7}{5 + \sqrt7}$ || Use the conjugate. || M1
->> $\dfrac{12(5 + \sqrt7)}{25 - 7}$ || Difference of squares. || M1A1
->> $\dfrac{10 + 2\sqrt{7}}{3}$ || Divide $12$ and $18$ by $6$. || A1
+~plan The bottom is a number minus a root, so its conjugate will clear the root.
+>> $\dfrac{12}{5 - \sqrt7} \cdot \dfrac{5 + \sqrt7}{5 + \sqrt7}$ || Multiply top and bottom by $5 + \sqrt7$. || M1
+>> $\dfrac{12(5 + \sqrt7)}{25 - 7}$ || Multiply out the bottom. || M1A1
+~rule Difference of squares | $a = 5$, $b = \sqrt7$
+>> $\dfrac{10 + 2\sqrt{7}}{3}$ || Cancel a factor of $6$ from $12$ and $18$. || A1
+~check Both $12 \div (5 - 2.646)$ and $(10 + 5.292) \div 3$ are about $5.10$.
 = $\dfrac{10 + 2\sqrt7}{3}$
 ?? abs(N(12/(5-sqrt(7))-(10+2*sqrt(7))/3))<1e-12
 @@frq 7,8 | On-level | A transformed root
 $g(x) = -\sqrt{x - 2} + 3$
 (a) [2] State the domain and range.
->> Domain $x \ge 2$ || Radicand at least $0$. || A1
->> Range $y \le 3$ || The root is subtracted. || A1
+~plan The domain comes from the radicand, and the minus in front of the root decides the range.
+>> Domain $x \ge 2$ || Require $x - 2 \ge 0$. || A1
+~rule Even root domain | the radicand is $x - 2$
+>> Range $y \le 3$ || Take away a root that is $0$ or more from $3$. || A1
+~check At $x = 6$ the value is $-2 + 3 = 1$, which is below $3$.
 = $x \ge 2$, $y \le 3$
 ?? -sqrt(2-2)+3==3
 (b) [2] Sketch $g$.
 
 [[plot 0 12 -2 5 | grid]]
->> Start at $(2, 3)$ and go down to the right || Reflected root. || M1
+~plan A minus in front flips the square root graph, so from its start it falls to the right.
+>> Start at $(2, 3)$ and go down to the right || Find where the radicand is zero. || M1
+~rule Square root graph | $a = -1$, $h = 2$, $k = 3$
 >> [[plot 0 12 -2 5 | grid | root -1,2,3 | pt 2,3 ne (2, 3) | pt 6,1 ne (6, 1)]] || Pass through $(3, 2)$, $(6, 1)$, $(11, 0)$. || A1
+~check The curve falls $1$ by $x = 3$, $2$ by $x = 6$ and $3$ by $x = 11$, so it flattens.
 = Curve from $(2,3)$ through $(6,1)$
 ?? -sqrt(11-2)+3==0
 @@frq 10 | On-level | A radical equation
 (a) [4] Solve $\sqrt{3x + 4} = x$.
->> $3x + 4 = x^2$ || Square. || M1
->> $(x - 4)(x + 1) = 0$ || Rearrange and factor. || M1A1
->> $x = 4$; reject $x = -1$ since $\sqrt{1} \ne -1$ || Check each. || R1
+~plan The root is already alone. Squaring gives a quadratic, so one candidate may be false.
+>> $3x + 4 = x^2$ || Square both sides. || M1
+>> $(x - 4)(x + 1) = 0$ || Move every term to one side, then factor. || M1A1
+~rule Zero product property | $p = x - 4$, $q = x + 1$
+>> $x = 4$; reject $x = -1$ since $\sqrt{1} \ne -1$ || Test each value in the original equation. || R1
 >> [[plot -3 8 -3 7 | grid | root 1.7321,-1.3333,0 | dash 1,0 | pt 4,4 se (4, 4) | open -1,-1]] || The curve meets y = x only at x = 4.
+~check At $x = 4$ both sides equal $4$.
 = $x = 4$
 ?? solve(sqrt(3*x+4)-x,x)==[4]
 @@frq 13,14 | On-level | An inverse
 $f(x) = 3x - 6$
 (a) [2] Find $f^{-1}(x)$.
->> $x = 3y - 6$ || Swap. || M1
->> $f^{-1}(x) = \dfrac{x + 6}{3}$ || Solve for $y$. || A1
+~plan The function multiplies by $3$, then subtracts $6$. The inverse undoes these in reverse.
+>> $x = 3y - 6$ || Swap $x$ and $y$. || M1
+~rule Inverse points
+>> $f^{-1}(x) = \dfrac{x + 6}{3}$ || Add $6$, then divide by $3$. || A1
+~check Test a round trip: $f(5) = 9$, and $(9 + 6) \div 3 = 5$.
 = $f^{-1}(x) = \dfrac{x+6}{3}$
 ?? simplify(3*(x+6)/3-6-x)==0
 (b) [2] Where do the graphs of $f$ and $f^{-1}$ meet?
->> $3x - 6 = x$ || They meet on $y = x$. || M1
->> $(3, 3)$ || $2x = 6$. || A1
+~plan The two graphs mirror each other in $y = x$. Here they meet on that line.
+>> $3x - 6 = x$ || Set $f(x)$ equal to $x$ instead of to $f^{-1}(x)$. || M1
+~rule Inverse points
+>> $(3, 3)$ || Solve $2x = 6$ and write the point. || A1
 >> [[plot -5 8 -7 7 | grid | line 3,-6 | line 0.333,2 | dash 1,0 | pt 3,3 se (3, 3)]]
+~check Both $f(3) = 3$ and $f^{-1}(3) = 3$.
 = $(3, 3)$
 ?? solve(3*x-6-x,x)==[3]
 @@frq 10,11 | On-level | Root inequality
 (a) [3] Solve $\sqrt{5 - x} \ge 2$.
+~plan Both sides are zero or more, so squaring is safe. Then check the answer against the domain.
 >> $5 - x \ge 4$ || Square both sides. || M1
->> $x \le 1$ || Subtract $5$ and divide by $-1$. || A1
->> This lies inside the domain $x \le 5$ || Check the domain. || R1
+>> $x \le 1$ || Subtract $5$, then divide by $-1$ and reverse the sign. || A1
+>> This lies inside the domain $x \le 5$ || Confirm that every answer keeps the root real. || R1
+~rule Even root domain | the radicand is $5 - x$
 >> [[plot -7 7 -1 5 | grid | fn sqrt(5-x) ; -7 5 | dash 0,2 | pt 1,2 ne (1, 2)]] || The curve is on or above y = 2 for x ≤ 1.
+~check $x = -4$ gives $\sqrt9 = 3 \ge 2$, while $x = 4$ gives $\sqrt1 = 1$, which is too small.
 = $x \le 1$
 ?? sqrt(5-1)==2
 @@frq 1,9,13 | Multistage | A cube root function
 $f(x) = \sqrt[3]{x - 1}$
 (a) [2] Find $f(9)$ and $f(-7)$.
->> $f(9) = 2$ || $\sqrt[3]{8} = 2$. || A1
->> $f(-7) = -2$ || $\sqrt[3]{-8} = -2$. || A1
+~plan Substitute each input. Both leave a perfect cube under the root.
+>> $f(9) = 2$ || Use $\sqrt[3]{8} = 2$. || A1
+~rule Meaning of an nth root | $n = 3$
+>> $f(-7) = -2$ || Use $\sqrt[3]{-8} = -2$. || A1
+~check Cube the outputs and add $1$: $8 + 1 = 9$ and $-8 + 1 = -7$.
 = $2$ and $-2$
 ?? root(8,3)==2 and (-2)**3==-8
 (b) [3] Find $f^{-1}(x)$.
->> $x = \sqrt[3]{y - 1}$ || Swap. || M1
+~plan The function subtracts $1$, then takes a cube root. The inverse cubes first, then adds $1$.
+>> $x = \sqrt[3]{y - 1}$ || Swap $x$ and $y$. || M1
+~rule Inverse points
 >> $x^3 = y - 1$ || Cube both sides. || M1
->> $f^{-1}(x) = x^3 + 1$ || Add $1$. || A1
+>> $f^{-1}(x) = x^3 + 1$ || Add $1$ to both sides. || A1
 >> [[plot -8 10 -8 10 | grid | root 1,1,0,3 | fn x^3+1 | dash 1,0]] || The graphs are reflections in the dashed line y = x.
+~check Put it into $f$: $\sqrt[3]{(x^3 + 1) - 1} = x$.
 = $f^{-1}(x) = x^3 + 1$
 ?? root(2**3+1-1,3)==2
 (c) [2] Find $f^{-1}(2)$ and explain its link with part (a).
->> $f^{-1}(2) = 9$ || $2^3 + 1$. || A1
->> It matches $f(9) = 2$ || The inverse reverses the pair. || R1
+~plan Use the inverse just found, then compare the two numbers with part (a).
+>> $f^{-1}(2) = 9$ || Cube $2$ and add $1$. || A1
+>> It matches $f(9) = 2$ || Notice the input and output have traded places. || R1
+~rule Inverse points
+~check The graphs of part (b) show it: $(9, 2)$ on $f$ mirrors $(2, 9)$ on $f^{-1}$.
 = $9$
 ?? 2**3+1==9
 @@frq 5,8,15 | Multistage | A skid length
 The speed $s$ (mph) of a car from a skid of length $d$ (feet) is $s = \sqrt{24d}$.
 (a) [2] Find $s$ when $d = 54$.
+~plan The length is given, so put it into the model and simplify.
 >> $s = \sqrt{24 \times 54} = \sqrt{1296}$ || Put $d = 54$ into the formula. || M1
->> $36$ mph || Take the root. || A1
+~rule Meaning of an nth root | $n = 2$, $a = 1296$
+>> $36$ mph || Take the square root, using $36^2 = 1296$. || A1
+~check Split it up: $\sqrt{144 \times 9} = 12 \times 3 = 36$.
 = $36$ mph
 ?? sqrt(24*54)==36
 (b) [3] Find $d$ when $s = 60$.
->> $60 = \sqrt{24d}$ || Set the speed. || M1
+~plan Now the speed is known and the length is under the root, so square to free it.
+>> $60 = \sqrt{24d}$ || Set the speed equal to $60$. || M1
 >> $3600 = 24d$ || Square both sides. || M1
->> $d = 150$ feet || Divide by $24$. || A1
+>> $d = 150$ feet || Divide both sides by $24$. || A1
+~check With $d = 150$, the speed is $\sqrt{3600} = 60$.
+~skip rule: squaring both sides needs no named rule
 = $150$ feet
 ?? sqrt(24*150)==60
 (c) [2] Explain how doubling $d$ changes $s$.
->> $\sqrt{24 \cdot 2d} = \sqrt{2}\sqrt{24d}$ || Factor out the $2$. || M1
->> $s$ is multiplied by $\sqrt{2}$ || Not doubled. || R1
+~plan "Explain how" asks for a comparison. Put $2d$ in place of $d$ and look for the old speed inside the result.
+>> $\sqrt{24 \cdot 2d} = \sqrt{2}\sqrt{24d}$ || Split off the factor $2$ under the root. || M1
+~rule Product of roots | $a = 2$, $b = 24d$
+>> $s$ is multiplied by $\sqrt{2}$ || Compare with the old speed: it is not doubled. || R1
 >> [[plot 0 220 0 80 | root 4.899,0,0 | pt 54,36 se (54, 36) | pt 150,60 se (150, 60) | xl skid length d (feet) | yl speed s (mph)]]
+~check With $d = 54$ the speed is $36$, and at $d = 108$ it is about $50.9 = 36\sqrt2$.
 = Multiplied by $\sqrt2$
 ?? sqrt(48)==sqrt(2)*sqrt(24)
