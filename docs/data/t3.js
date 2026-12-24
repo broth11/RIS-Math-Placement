@@ -2424,7 +2424,8 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "$c = x - 3$"
           ]
-         ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 3, -4$",
@@ -2793,8 +2794,7 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "the factors are $x + 2$ and $x + 5$"
           ]
-         ],
-         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+         ]
         },
         {
          "w": "$x \\ne \\pm2, -4, -5$",

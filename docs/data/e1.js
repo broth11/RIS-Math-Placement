@@ -317,7 +317,8 @@ window.UNITS.e1={
       {
        "t": "$x = 0.3$",
        "fb": "Check the place value: $0.4 \\times 0.3 = 0.12$.",
-       "ok": false
+       "ok": false,
+       "y": "Placed the decimal point one place wrongly."
       },
       {
        "t": "$x = 3$",
@@ -327,18 +328,26 @@ window.UNITS.e1={
       {
        "t": "$x = 0.48$",
        "fb": "Divide by $0.4$, do not multiply.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by the coefficient instead of dividing."
       },
       {
        "t": "$x = 0.8$",
        "fb": "Subtracting does not undo multiplying.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted a number that is multiplying."
       }
      ],
      "sol": [
       {
+       "p": "Here $x$ is multiplied by a decimal. Undo that with a division."
+      },
+      {
        "w": "$x = \\dfrac{1.2}{0.4} = 3$",
        "r": "Divide both sides by $0.4$."
+      },
+      {
+       "k": "Four tenths of $3$ is $1.2$."
       }
      ],
      "marks": 1
@@ -356,8 +365,11 @@ window.UNITS.e1={
        "text": "I think of a number, divide it by $3$, then subtract $7$. The result is $-2$. Write an equation and find the number.",
        "sol": [
         {
+         "p": "Turn the puzzle into an equation in the order it is told, then undo the steps from the end."
+        },
+        {
          "w": "$\\dfrac{n}{3} - 7 = -2$",
-         "r": "Write each step of the puzzle in order.",
+         "r": "Let $n$ be the number, and write each step of the puzzle.",
          "m": "M1"
         },
         {
@@ -369,6 +381,9 @@ window.UNITS.e1={
          "w": "$n = 15$",
          "r": "Multiply both sides by $3$.",
          "m": "A1"
+        },
+        {
+         "k": "A third of $15$ is $5$, and $5 - 7 = -2$."
         }
        ],
        "ans": "$n = 15$"
@@ -379,6 +394,9 @@ window.UNITS.e1={
        "text": "For what value of $k$ is $x = 6$ a solution of $kx - 4 = 20$?",
        "sol": [
         {
+         "p": "This time $x$ is known and $k$ is not. Put the value of $x$ in first."
+        },
+        {
          "w": "$6k - 4 = 20$",
          "r": "Substitute $x = 6$ into the equation.",
          "m": "M1"
@@ -387,6 +405,9 @@ window.UNITS.e1={
          "w": "$k = 4$",
          "r": "Add $4$ to both sides, then divide by $6$.",
          "m": "A1"
+        },
+        {
+         "k": "The equation $4x - 4 = 20$ does have the solution $6$."
         }
        ],
        "ans": "$k = 4$"
@@ -753,17 +774,20 @@ window.UNITS.e1={
       {
        "t": "$x = 32$",
        "fb": "Multiply every term by $4$: $2x - 16 = x$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $4$ and then lost the sign."
       },
       {
        "t": "$x = 8$",
        "fb": "The left side is then $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped where one side is zero and the other is not."
       },
       {
        "t": "$x = \\dfrac{32}{3}$",
        "fb": "Subtract the $x$ terms, do not add them.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two $x$ terms when one had to be subtracted."
       },
       {
        "t": "$x = 16$",
@@ -773,12 +797,26 @@ window.UNITS.e1={
      ],
      "sol": [
       {
+       "p": "Clear the fractions first by multiplying every term by the larger denominator."
+      },
+      {
        "w": "$2(x - 8) = x$",
        "r": "Multiply both sides by $4$."
       },
       {
        "w": "$x = 16$",
-       "r": "Multiply out and collect $x$."
+       "r": "Multiply out and collect the $x$ terms.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2$ multiplies $x$ and $-8$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "Half of $8$ and a quarter of $16$ are both $4$."
       }
      ],
      "marks": 1
@@ -796,9 +834,20 @@ window.UNITS.e1={
        "text": "Its perimeter is $46$ cm. Find its width.",
        "sol": [
         {
+         "p": "The perimeter goes round all four sides. The labels give each side in terms of $w$."
+        },
+        {
          "w": "$2w + 2(w + 5) = 46$",
-         "r": "Write the perimeter with $w$ for the width.",
-         "m": "M1"
+         "r": "Let $w$ be the width, and write the perimeter.",
+         "m": "M1",
+         "rules": [
+          [
+           "Perimeter of a rectangle",
+           "$P = 2(l + w)$",
+           "$l = w + 5$"
+          ]
+         ],
+         "y": "Going once round the rectangle passes two lengths and two widths."
         },
         {
          "w": "$4w + 10 = 46$, so $4w = 36$",
@@ -809,6 +858,9 @@ window.UNITS.e1={
          "w": "$w = 9$ cm",
          "r": "Divide by $4$.",
          "m": "A1"
+        },
+        {
+         "k": "The sides $9$ and $14$ give a perimeter of $46$ cm."
         }
        ],
        "ans": "$9$ cm"
@@ -819,6 +871,9 @@ window.UNITS.e1={
        "text": "A second rectangle has the same perimeter but is a square. Find its area.",
        "sol": [
         {
+         "p": "A square has four equal sides, so the perimeter gives the side."
+        },
+        {
          "w": "Side $= \\dfrac{46}{4} = 11.5$ cm",
          "r": "Divide the perimeter by $4$.",
          "m": "M1"
@@ -827,6 +882,9 @@ window.UNITS.e1={
          "w": "Area $= 11.5^2 = 132.25$ cm²",
          "r": "Square the side.",
          "m": "A1"
+        },
+        {
+         "k": "It is a little more than the rectangle's $9 \\times 14 = 126$ cm²."
         }
        ],
        "ans": "$132.25$ cm²"
@@ -1149,17 +1207,20 @@ window.UNITS.e1={
       {
        "t": "$w = \\dfrac{18}{7}$",
        "fb": "The $w$ terms are subtracted, not added.",
-       "ok": false
+       "ok": false,
+       "y": "Added the $w$ terms instead of subtracting."
       },
       {
        "t": "$w = 2$",
        "fb": "Subtract the fractions: $\\tfrac53 - \\tfrac23 = 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted the fractions wrongly."
       },
       {
        "t": "$w = -6$",
        "fb": "Add $6$ to both sides.",
-       "ok": false
+       "ok": false,
+       "y": "Added $6$ on one side only."
       },
       {
        "t": "$w = 6$",
@@ -1169,12 +1230,18 @@ window.UNITS.e1={
      ],
      "sol": [
       {
+       "p": "Bring both $w$ terms to the same side. Their fractions have the same denominator."
+      },
+      {
        "w": "$w - 6 = 0$",
        "r": "Subtract $\\dfrac23 w$ from both sides."
       },
       {
        "w": "$w = 6$",
        "r": "Add $6$."
+      },
+      {
+       "k": "At $w = 6$ both sides equal $4$."
       }
      ],
      "marks": 1
@@ -1192,9 +1259,20 @@ window.UNITS.e1={
        "text": "Solve $5(x - 2) + 4 = 5x - 6$. How many solutions are there?",
        "sol": [
         {
+         "p": "Simplify the left side fully, then compare it with the right side."
+        },
+        {
          "w": "$5x - 10 + 4 = 5x - 6$",
          "r": "Multiply out the bracket.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$5$ multiplies $x$ and $-2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5x - 6 = 5x - 6$",
@@ -1205,6 +1283,9 @@ window.UNITS.e1={
          "w": "Infinitely many solutions",
          "r": "The two sides are identical.",
          "m": "R1"
+        },
+        {
+         "k": "At $x = 0$ and at $x = 2$ the two sides agree."
         }
        ],
        "ans": "All real numbers"
@@ -1215,7 +1296,10 @@ window.UNITS.e1={
        "text": "Change one number on the right side so that the equation has no solution.",
        "sol": [
         {
-         "w": "Keep $5x$ and change the $-6$ to another number, for example $5x - 1$",
+         "p": "No solution means the $x$ terms cancel and leave a false statement."
+        },
+        {
+         "w": "Keep $5x$ and change the $-6$, for example to $5x - 1$",
          "r": "The $x$ terms must match and the numbers must differ.",
          "m": "M1"
         },
@@ -1223,6 +1307,9 @@ window.UNITS.e1={
          "w": "$-6 = -1$ is false, so there is no solution",
          "r": "Subtract $5x$ from both sides to check.",
          "m": "R1"
+        },
+        {
+         "k": "The left side is then always $5$ less than the right."
         }
        ],
        "ans": "For example, $5x - 1$"
@@ -1530,9 +1617,20 @@ window.UNITS.e1={
        "text": "Solve the formula for $C$.",
        "sol": [
         {
+         "p": "Peel away what is done to $C$, starting with the last operation."
+        },
+        {
          "w": "$F - 32 = \\dfrac95 C$",
          "r": "Subtract $32$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Celsius to Fahrenheit",
+           "$F = \\dfrac95 C + 32$",
+           "the formula being rearranged"
+          ]
+         ],
+         "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
         },
         {
          "w": "$5(F - 32) = 9C$",
@@ -1543,6 +1641,9 @@ window.UNITS.e1={
          "w": "$C = \\dfrac59(F - 32)$",
          "r": "Divide both sides by $9$.",
          "m": "A1"
+        },
+        {
+         "k": "With $F = 32$ this gives $C = 0$, the freezing point."
         }
        ],
        "ans": "$C = \\dfrac59(F - 32)$"
@@ -1553,14 +1654,28 @@ window.UNITS.e1={
        "text": "Find $C$ when $F = 68$.",
        "sol": [
         {
+         "p": "Use the rearranged form from (a), so no solving is needed."
+        },
+        {
          "w": "$C = \\dfrac59(68 - 32)$",
          "r": "Substitute $F = 68$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Celsius to Fahrenheit",
+           "$F = \\dfrac95 C + 32$",
+           "solved for $C$"
+          ]
+         ],
+         "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
         },
         {
          "w": "$C = 20$",
-         "r": "$\\tfrac59 \\times 36 = 20$.",
+         "r": "Work out $\\tfrac59 \\times 36$.",
          "m": "A1"
+        },
+        {
+         "k": "Going back, $\\tfrac95 (20) + 32 = 68$."
         }
        ],
        "ans": "$20^\\circ$C"
@@ -1811,6 +1926,9 @@ window.UNITS.e1={
      "text": "Write an equation for the number of minutes, $m$.",
      "sol": [
       {
+       "p": "The bill has one fixed part and one part that grows with the minutes."
+      },
+      {
        "w": "Cost of calls $= 3m$",
        "r": "Multiply the price of one minute by the number of minutes.",
        "m": "M1"
@@ -1819,6 +1937,9 @@ window.UNITS.e1={
        "w": "$250 + 3m = 520$",
        "r": "Add the monthly fee and set the total equal to the bill.",
        "m": "A1"
+      },
+      {
+       "k": "With no calls the bill would be $250$ baht, the monthly fee."
       }
      ],
      "ans": "$250 + 3m = 520$"
@@ -1829,6 +1950,9 @@ window.UNITS.e1={
      "text": "Solve the equation.",
      "sol": [
       {
+       "p": "Remove the fixed fee first, then share out what is left."
+      },
+      {
        "w": "$3m = 270$",
        "r": "Subtract $250$ from both sides.",
        "m": "M1"
@@ -1837,6 +1961,9 @@ window.UNITS.e1={
        "w": "$m = 90$",
        "r": "Divide both sides by $3$.",
        "m": "A1"
+      },
+      {
+       "k": "Ninety minutes cost $270$ baht, and the fee brings it to $520$."
       }
      ],
      "ans": "$90$ minutes"
@@ -1861,6 +1988,9 @@ window.UNITS.e1={
      "text": "Find $x$.",
      "sol": [
       {
+       "p": "The perimeter is the sum of the three sides shown."
+      },
+      {
        "w": "$x + (2x - 1) + (x + 5) = 40$",
        "r": "Add the three sides and set the sum equal to the perimeter.",
        "m": "M1"
@@ -1868,12 +1998,23 @@ window.UNITS.e1={
       {
        "w": "$4x + 4 = 40$",
        "r": "Collect the like terms.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$x + 2x + x = 4x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
        "w": "$x = 9$",
        "r": "Subtract $4$, then divide by $4$.",
        "m": "A1"
+      },
+      {
+       "k": "The sides $9$, $17$ and $14$ add to $40$."
       }
      ],
      "ans": "$x = 9$"
@@ -1884,9 +2025,15 @@ window.UNITS.e1={
      "text": "Find the length of the longest side.",
      "sol": [
       {
+       "p": "Turn each expression into a length before comparing."
+      },
+      {
        "w": "$9$, $17$ and $14$, so the longest side is $17$ cm",
        "r": "Put $x = 9$ into each side.",
        "m": "A1"
+      },
+      {
+       "k": "Seventeen is less than $9 + 14$, so the triangle can be drawn."
       }
      ],
      "ans": "$17$ cm"
@@ -1911,8 +2058,11 @@ window.UNITS.e1={
      "text": "For how many GB do the two plans cost the same?",
      "sol": [
       {
+       "p": "Each plan's cost is a fixed fee plus a price per GB. Set the two costs equal."
+      },
+      {
        "w": "$199 + 2g = 99 + 12g$",
-       "r": "Write both costs with $g$ for the number of GB and set them equal.",
+       "r": "Let $g$ be the number of GB, and set the costs equal.",
        "m": "M1"
       },
       {
@@ -1926,8 +2076,11 @@ window.UNITS.e1={
        "m": "A1"
       },
       {
-       "f": "[[plot 0 16 0 300 | fn 199+2*x | fd 99+12*x | pt 10,219 se (10, 219) | xl data (GB) | yl cost (baht)]]",
+       "f": "[[plot 0 16 0 300 | fn 199+2*x | fd 99+12*x | pt 10,219 se (10, 219) | xl g, data (GB) | yl cost (baht)]]",
        "c": "Plan A is the solid line and Plan B is the dashed line."
+      },
+      {
+       "k": "At $10$ GB both plans charge $219$ baht."
       }
      ],
      "ans": "$10$ GB"
@@ -1938,9 +2091,15 @@ window.UNITS.e1={
      "text": "Which plan is cheaper for $14$ GB?",
      "sol": [
       {
+       "p": "Work out both bills for the same amount of data."
+      },
+      {
        "w": "Plan A: $199 + 2(14) = 227$. Plan B: $99 + 12(14) = 267$. Plan A is cheaper.",
        "r": "Substitute $g = 14$ into both costs.",
        "m": "A1"
+      },
+      {
+       "k": "Past $10$ GB the flatter line, Plan A, stays below."
       }
      ],
      "ans": "Plan A"
@@ -1965,12 +2124,23 @@ window.UNITS.e1={
      "text": "Solve the formula for $w$.",
      "sol": [
       {
+       "p": "The letter $w$ is inside a bracket that is doubled. Undo the doubling, or multiply out."
+      },
+      {
        "h": "Method 1: Divide first"
       },
       {
        "w": "$\\dfrac{P}{2} = l + w$",
        "r": "Divide both sides by $2$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Perimeter of a rectangle",
+         "$P = 2(l + w)$",
+         "the formula being rearranged"
+        ]
+       ],
+       "y": "Going once round the rectangle passes two lengths and two widths."
       },
       {
        "w": "$w = \\dfrac{P}{2} - l$",
@@ -1983,12 +2153,23 @@ window.UNITS.e1={
       {
        "w": "$P - 2l = 2w$",
        "r": "Multiply out the bracket, then subtract $2l$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2(l + w) = 2l + 2w$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$w = \\dfrac{P - 2l}{2}$",
        "r": "Divide both sides by $2$.",
        "m": "A1"
+      },
+      {
+       "k": "A $5$ by $3$ rectangle has $P = 16$, and $8 - 5 = 3$."
       }
      ],
      "ans": "$w = \\dfrac{P}{2} - l$"
@@ -1999,14 +2180,28 @@ window.UNITS.e1={
      "text": "A rectangle has perimeter $54$ cm and length $16$ cm. Find its width.",
      "sol": [
       {
+       "p": "Use the result of (a) with the numbers given."
+      },
+      {
        "w": "$w = \\dfrac{54}{2} - 16$",
        "r": "Substitute $P = 54$ and $l = 16$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Perimeter of a rectangle",
+         "$P = 2(l + w)$",
+         "solved for $w$"
+        ]
+       ],
+       "y": "Going once round the rectangle passes two lengths and two widths."
       },
       {
        "w": "$w = 11$ cm",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Twice $16 + 11$ is $54$ cm."
       }
      ],
      "ans": "$11$ cm"
@@ -2031,14 +2226,28 @@ window.UNITS.e1={
      "text": "Find $x$. The angles of a quadrilateral add to $360^\\circ$.",
      "sol": [
       {
+       "p": "One fact about quadrilaterals turns the four angles into an equation."
+      },
+      {
        "w": "$x + 2x + (x + 20) + 100 = 360$",
        "r": "Set the sum of the angles equal to $360$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Angle sum of a quadrilateral",
+         "$A + B + C + D = 360^\\circ$",
+         "angles $x$, $2x$, $x + 20$ and $100$ degrees"
+        ]
+       ],
+       "y": "One diagonal cuts the shape into two triangles, and each holds $180^\\circ$."
       },
       {
        "w": "$4x = 240$, so $x = 60$",
        "r": "Collect like terms, subtract $120$, then divide by $4$.",
        "m": "A1"
+      },
+      {
+       "k": "The angles $60$, $120$, $80$ and $100$ total $360$."
       }
      ],
      "ans": "$x = 60$"
@@ -2049,9 +2258,15 @@ window.UNITS.e1={
      "text": "Find the largest angle.",
      "sol": [
       {
+       "p": "Evaluate every angle that contains $x$ before picking the biggest."
+      },
+      {
        "w": "$2x = 120^\\circ$",
        "r": "The angles are $60^\\circ$, $120^\\circ$, $80^\\circ$ and $100^\\circ$.",
        "m": "A1"
+      },
+      {
+       "k": "No other angle passes $100^\\circ$."
       }
      ],
      "ans": "$120^\\circ$"
@@ -2062,9 +2277,20 @@ window.UNITS.e1={
      "text": "The angles of a polygon with $n$ sides add to $S = 180(n - 2)$ degrees. Solve for $n$, then find $n$ when $S = 1260$.",
      "sol": [
       {
+       "p": "Treat $S$ as known and peel away what surrounds $n$."
+      },
+      {
        "w": "$\\dfrac{S}{180} = n - 2$",
        "r": "Divide both sides by $180$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Angle sum of a polygon",
+         "$S = 180^\\circ (n - 2)$",
+         "the formula being rearranged"
+        ]
+       ],
+       "y": "Diagonals from one corner cut a shape with $n$ sides into $n - 2$ triangles."
       },
       {
        "w": "$n = \\dfrac{S}{180} + 2$",
@@ -2075,6 +2301,9 @@ window.UNITS.e1={
        "w": "$n = \\dfrac{1260}{180} + 2 = 9$",
        "r": "Substitute $S = 1260$.",
        "m": "A1"
+      },
+      {
+       "k": "Nine sides make $7$ triangles, and $7 \\times 180 = 1260$."
       }
      ],
      "ans": "$n = \\dfrac{S}{180} + 2$; $9$ sides"
@@ -2100,8 +2329,11 @@ window.UNITS.e1={
      "text": "After how many hours do the two shops cost the same?",
      "sol": [
       {
+       "p": "Write each shop's charge in terms of the hours, then find when they match."
+      },
+      {
        "w": "$150 + 40h = 60h$",
-       "r": "Write both costs with $h$ for the number of hours and set them equal.",
+       "r": "Let $h$ be the number of hours, and set the costs equal.",
        "m": "M1"
       },
       {
@@ -2113,6 +2345,9 @@ window.UNITS.e1={
        "w": "$h = 7.5$",
        "r": "Divide both sides by $20$.",
        "m": "A1"
+      },
+      {
+       "k": "Both shops charge $450$ baht for $7.5$ hours."
       }
      ],
      "ans": "$7.5$ hours"
@@ -2123,9 +2358,15 @@ window.UNITS.e1={
      "text": "Which shop is cheaper for a $5$ hour rental?",
      "sol": [
       {
+       "p": "Compare the two totals for five hours."
+      },
+      {
        "w": "Shop A: $150 + 40(5) = 350$. Shop B: $60(5) = 300$. Shop B is cheaper.",
        "r": "Substitute $h = 5$ into both costs.",
        "m": "A1"
+      },
+      {
+       "k": "Five hours is short of $7.5$, where the fixed fee has not yet paid off."
       }
      ],
      "ans": "Shop B"
@@ -2136,6 +2377,9 @@ window.UNITS.e1={
      "text": "You have $510$ baht. Which shop lets you rent for longer, and for how long?",
      "sol": [
       {
+       "p": "The money is fixed now, so solve each cost equation for the hours."
+      },
+      {
        "w": "A: $150 + 40h = 510$ gives $h = 9$. B: $60h = 510$ gives $h = 8.5$.",
        "r": "Set each cost equal to $510$ and solve.",
        "m": "M1"
@@ -2144,6 +2388,9 @@ window.UNITS.e1={
        "w": "Shop A, for $9$ hours",
        "r": "$9$ hours is longer than $8.5$ hours.",
        "m": "A1"
+      },
+      {
+       "k": "Nine hours at Shop B would cost $540$ baht, more than you have."
       }
      ],
      "ans": "Shop A, $9$ hours"
@@ -2391,6 +2638,9 @@ window.UNITS.e1={
      "text": "Which line is wrong? Explain the mistake.",
      "sol": [
       {
+       "p": "Check each line against the one before it."
+      },
+      {
        "w": "Line 2 is wrong",
        "r": "Line 1 comes from subtracting $5$ from both sides, which is correct.",
        "m": "A1"
@@ -2399,6 +2649,9 @@ window.UNITS.e1={
        "w": "Both sides must be multiplied by $-3$, not by $3$",
        "r": "The fraction has a minus sign in front of it.",
        "m": "R1"
+      },
+      {
+       "k": "With $x = 18$ the left side would be $-1$, not $11$."
       }
      ],
      "ans": "Line 2"
@@ -2409,6 +2662,9 @@ window.UNITS.e1={
      "text": "Find the correct solution and check it.",
      "sol": [
       {
+       "p": "Start again from the correct line and multiply by the right number."
+      },
+      {
        "w": "$x = 6 \\times (-3) = -18$",
        "r": "Multiply both sides of line 1 by $-3$.",
        "m": "A1"
@@ -2417,6 +2673,9 @@ window.UNITS.e1={
        "w": "$5 - \\dfrac{-18}{3} = 5 + 6 = 11$",
        "r": "Substitute $x = -18$ into the equation to check it.",
        "m": "R1"
+      },
+      {
+       "k": "The sign is right, because taking away a negative quantity raises $5$."
       }
      ],
      "ans": "$x = -18$"
@@ -2441,19 +2700,41 @@ window.UNITS.e1={
      "text": "Find $x$.",
      "sol": [
       {
+       "p": "The mean is the total divided by how many numbers there are."
+      },
+      {
        "w": "$\\dfrac{(x + 2) + 3x + 2(x + 2)}{3} = 12$",
        "r": "Add the three numbers and divide by $3$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Mean",
+         "$\\text{mean} = \\dfrac{\\text{sum of the values}}{\\text{number of values}}$",
+         "three values"
+        ]
+       ],
+       "y": "The mean is the share each value would get if the total were split equally."
       },
       {
        "w": "$6x + 6 = 36$",
        "r": "Multiply both sides by $3$, then collect like terms.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2(x + 2) = 2x + 4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 5$",
        "r": "Subtract $6$, then divide by $6$.",
        "m": "A1"
+      },
+      {
+       "k": "The numbers $7$, $15$, $14$ total $36$, and a third of that is $12$."
       }
      ],
      "ans": "$x = 5$"
@@ -2464,9 +2745,15 @@ window.UNITS.e1={
      "text": "Write the largest of the three numbers.",
      "sol": [
       {
+       "p": "Work out all three numbers first."
+      },
+      {
        "w": "$7$, $15$ and $14$, so the largest is $15$",
        "r": "Put $x = 5$ into each expression.",
        "m": "A1"
+      },
+      {
+       "k": "A largest value above the mean of $12$ makes sense."
       }
      ],
      "ans": "$15$"
@@ -2491,11 +2778,14 @@ window.UNITS.e1={
      "text": "After how many weeks do they have the same amount?",
      "sol": [
       {
+       "p": "One saves and one spends, so the gap between them closes every week."
+      },
+      {
        "h": "Method 1: Solve an equation"
       },
       {
        "w": "$600 + 50w = 1200 - 25w$",
-       "r": "Write each amount after $w$ weeks and set them equal.",
+       "r": "Let $w$ be the number of weeks, and set the amounts equal.",
        "m": "M1"
       },
       {
@@ -2525,6 +2815,9 @@ window.UNITS.e1={
        "w": "$\\dfrac{600}{75} = 8$ weeks",
        "r": "Divide the gap by the change each week.",
        "m": "A1"
+      },
+      {
+       "k": "After $8$ weeks Mia has gained $400$ and Nate has lost $200$, and both hold $1000$ baht."
       }
      ],
      "ans": "$8$ weeks"
@@ -2535,9 +2828,15 @@ window.UNITS.e1={
      "text": "How much does each have then?",
      "sol": [
       {
+       "p": "Put the number of weeks into either person's amount."
+      },
+      {
        "w": "$600 + 50(8) = 1000$ baht",
        "r": "Substitute $w = 8$.",
        "m": "A1"
+      },
+      {
+       "k": "Nate's side agrees: $1200 - 25(8) = 1000$."
       }
      ],
      "ans": "$1000$ baht"
@@ -2562,14 +2861,28 @@ window.UNITS.e1={
      "text": "Solve the formula for $t$.",
      "sol": [
       {
+       "p": "In $I = Prt$ the letter $t$ is multiplied by both $P$ and $r$."
+      },
+      {
        "w": "$\\dfrac{I}{Pr} = t$",
        "r": "Divide both sides by $Pr$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Simple interest",
+         "$I = Prt$",
+         "the formula being rearranged"
+        ]
+       ],
+       "y": "Each year earns the fraction $r$ of the amount $P$, and there are $t$ equal years."
       },
       {
        "w": "$t = \\dfrac{I}{Pr}$",
        "r": "Write $t$ on the left.",
        "m": "A1"
+      },
+      {
+       "k": "Multiplying the result by $Pr$ gives back $I$."
       }
      ],
      "ans": "$t = \\dfrac{I}{Pr}$"
@@ -2580,14 +2893,28 @@ window.UNITS.e1={
      "text": "An amount of $3000$ baht earns $360$ baht of interest at $4\\%$ a year. For how many years?",
      "sol": [
       {
+       "p": "Write the percentage as a decimal, then use the result of (a)."
+      },
+      {
        "w": "$t = \\dfrac{360}{3000 \\times 0.04}$",
        "r": "Substitute $I = 360$, $P = 3000$ and $r = 0.04$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Simple interest",
+         "$I = Prt$",
+         "solved for $t$"
+        ]
+       ],
+       "y": "Each year earns the fraction $r$ of the amount $P$, and there are $t$ equal years."
       },
       {
        "w": "$t = 3$ years",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Each year earns $120$ baht, and three years earn $360$."
       }
      ],
      "ans": "$3$ years"
@@ -2612,19 +2939,41 @@ window.UNITS.e1={
      "text": "Find $x$.",
      "sol": [
       {
+       "p": "Each perimeter can be written with $x$. Equal perimeters give the equation."
+      },
+      {
        "w": "$4(x + 3) = 2(2x + x)$",
        "r": "Write both perimeters and set them equal.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Perimeter of a rectangle",
+         "$P = 2(l + w)$",
+         "$l = 2x$ and $w = x$"
+        ]
+       ],
+       "y": "Going once round the rectangle passes two lengths and two widths."
       },
       {
        "w": "$4x + 12 = 6x$",
        "r": "Multiply out the brackets.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$4(x + 3) = 4x + 12$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 6$",
        "r": "Subtract $4x$ from both sides, then divide by $2$.",
        "m": "A1"
+      },
+      {
+       "k": "The square has side $9$ and perimeter $36$, and so does the $12$ by $6$ rectangle."
       }
      ],
      "ans": "$x = 6$"
@@ -2634,6 +2983,9 @@ window.UNITS.e1={
      "marks": 3,
      "text": "Which shape has the greater area, and by how much?",
      "sol": [
+      {
+       "p": "The perimeters match but the shapes differ, so work out each area."
+      },
       {
        "w": "Square: $(6 + 3)^2 = 81$ cm²",
        "r": "Multiply the side by itself.",
@@ -2648,6 +3000,9 @@ window.UNITS.e1={
        "w": "The square, by $9$ cm²",
        "r": "Subtract the smaller area from the larger.",
        "m": "A1"
+      },
+      {
+       "k": "For a fixed perimeter the square encloses the most, so it should win."
       }
      ],
      "ans": "The square, by $9$ cm²"
@@ -2673,14 +3028,28 @@ window.UNITS.e1={
      "text": "Solve the formula for $C$.",
      "sol": [
       {
+       "p": "Undo the addition and then the multiplication that act on $C$."
+      },
+      {
        "w": "$F - 32 = \\dfrac95 C$",
        "r": "Subtract $32$ from both sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Celsius to Fahrenheit",
+         "$F = \\dfrac95 C + 32$",
+         "the formula being rearranged"
+        ]
+       ],
+       "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
       },
       {
        "w": "$C = \\dfrac59 (F - 32)$",
        "r": "Multiply both sides by $\\dfrac59$.",
        "m": "A1"
+      },
+      {
+       "k": "At $F = 212$ it gives $C = 100$, the boiling point."
       }
      ],
      "ans": "$C = \\dfrac59 (F - 32)$"
@@ -2691,9 +3060,23 @@ window.UNITS.e1={
      "text": "Find $C$ when $F = 77$.",
      "sol": [
       {
+       "p": "The rearranged formula gives $C$ directly."
+      },
+      {
        "w": "$C = \\dfrac59 (77 - 32) = 25$",
        "r": "Substitute $F = 77$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Celsius to Fahrenheit",
+         "$F = \\dfrac95 C + 32$",
+         "solved for $C$"
+        ]
+       ],
+       "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
+      },
+      {
+       "k": "Converting back, $\\tfrac95 (25) + 32 = 77$."
       }
      ],
      "ans": "$25$"
@@ -2704,9 +3087,20 @@ window.UNITS.e1={
      "text": "At one temperature the number in Fahrenheit is twice the number in Celsius. Find that temperature in Celsius.",
      "sol": [
       {
+       "p": "\"Twice\" means $F = 2C$. That leaves a single unknown."
+      },
+      {
        "w": "$2C = \\dfrac95 C + 32$",
        "r": "Replace $F$ with $2C$ in the formula.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Celsius to Fahrenheit",
+         "$F = \\dfrac95 C + 32$",
+         "with $F = 2C$"
+        ]
+       ],
+       "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
       },
       {
        "w": "$\\dfrac15 C = 32$",
@@ -2717,6 +3111,9 @@ window.UNITS.e1={
        "w": "$C = 160$",
        "r": "Multiply both sides by $5$.",
        "m": "A1"
+      },
+      {
+       "k": "At $160$ degrees Celsius the Fahrenheit value is $320$, exactly double."
       }
      ],
      "ans": "$160^\\circ$C"

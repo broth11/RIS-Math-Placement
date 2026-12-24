@@ -77,6 +77,12 @@ Cosine ratio | $\cos\theta = \dfrac{\text{adjacent}}{\text{hypotenuse}}$ | Enlar
 Tangent ratio | $\tan\theta = \dfrac{\text{opposite}}{\text{adjacent}}$ | Tangent measures the steepness of a line at angle $\theta$: rise over run. Every right triangle with that angle has the same steepness.
 Inverse trigonometric ratio | if $\sin\theta = k$, then $\theta = \sin^{-1}k$, and the same for $\cos$ and $\tan$ | The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it.
 Pythagorean theorem | $a^2 + b^2 = c^2$, where $c$ is the hypotenuse | The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$.
+Perimeter of a rectangle | $P = 2(l + w)$ | Going once round the rectangle passes two lengths and two widths.
+Angle sum of a quadrilateral | $A + B + C + D = 360^\circ$ | One diagonal cuts the shape into two triangles, and each holds $180^\circ$.
+Angle sum of a polygon | $S = 180^\circ (n - 2)$ | Diagonals from one corner cut a shape with $n$ sides into $n - 2$ triangles.
+Mean | $\text{mean} = \dfrac{\text{sum of the values}}{\text{number of values}}$ | The mean is the share each value would get if the total were split equally.
+Simple interest | $I = Prt$ | Each year earns the fraction $r$ of the amount $P$, and there are $t$ equal years.
+Celsius to Fahrenheit | $F = \dfrac95 C + 32$ | A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$.
 Area of a trapezoid | $A = \dfrac{h(a + b)}{2}$ | Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$.
 Angle sum of a triangle | $A + B + C = 180^\circ$ | A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line.
 Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.

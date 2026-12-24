@@ -3655,7 +3655,8 @@ window.UNITS.t1={
          "$a(b \\pm c) = ab \\pm ac$",
          "read backwards, with $a = 2x$"
         ]
-       ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "k": "Multiply back: $2x \\cdot 2x^2 = 4x^3$ and $2x \\cdot 1 = 2x$."
@@ -7791,7 +7792,8 @@ window.UNITS.t1={
        "$(a + b)(a - b) = a^2 - b^2$",
        "$a = x$, $b = 3$"
       ]
-     ]
+     ],
+     "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there.\nMultiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
     },
     {
      "k": "Substituting $3$ gives $27 - 27 = 0$."

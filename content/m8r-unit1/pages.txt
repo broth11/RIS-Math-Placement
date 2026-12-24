@@ -4,21 +4,30 @@ Undo operations in the right order to solve an equation.
 @@mcq Decimals
 What is the solution of $0.4x = 1.2$?
 * $x = 3$ :: $0.4 \times 3 = 1.2$.
-- $x = 0.48$ :: Divide by $0.4$, do not multiply.
-- $x = 0.8$ :: Subtracting does not undo multiplying.
-- $x = 0.3$ :: Check the place value: $0.4 \times 0.3 = 0.12$.
+- $x = 0.48$ :: Divide by $0.4$, do not multiply. ::: Multiplied by the coefficient instead of dividing.
+- $x = 0.8$ :: Subtracting does not undo multiplying. ::: Subtracted a number that is multiplying.
+- $x = 0.3$ :: Check the place value: $0.4 \times 0.3 = 0.12$. ::: Placed the decimal point one place wrongly.
+~plan Here $x$ is multiplied by a decimal. Undo that with a division.
 >> $x = \dfrac{1.2}{0.4} = 3$ || Divide both sides by $0.4$.
+~skip rule: this undoes one operation
+~check Four tenths of $3$ is $1.2$.
 ?? R(12,10)/R(4,10)==3
 @@frq Advanced | A number puzzle
 (a) [3] I think of a number, divide it by $3$, then subtract $7$. The result is $-2$. Write an equation and find the number.
->> $\dfrac{n}{3} - 7 = -2$ || Write each step of the puzzle in order. || M1
+~plan Turn the puzzle into an equation in the order it is told, then undo the steps from the end.
+>> $\dfrac{n}{3} - 7 = -2$ || Let $n$ be the number, and write each step of the puzzle. || M1
 >> $\dfrac{n}{3} = 5$ || Add $7$ to both sides. || M1
 >> $n = 15$ || Multiply both sides by $3$. || A1
+~skip rule: these steps undo operations
+~check A third of $15$ is $5$, and $5 - 7 = -2$.
 = $n = 15$
 ?? R(15,3)-7==-2
 (b) [2] For what value of $k$ is $x = 6$ a solution of $kx - 4 = 20$?
+~plan This time $x$ is known and $k$ is not. Put the value of $x$ in first.
 >> $6k - 4 = 20$ || Substitute $x = 6$ into the equation. || M1
 >> $k = 4$ || Add $4$ to both sides, then divide by $6$. || A1
+~skip rule: this substitutes and then solves
+~check The equation $4x - 4 = 20$ does have the solution $6$.
 = $k = 4$
 ?? 4*6-4==20
 
@@ -28,11 +37,15 @@ Expand brackets and collect like terms before solving.
 @@mcq Fractions
 What is the solution of $\dfrac{1}{2}(x - 8) = \dfrac{1}{4}x$?
 * $x = 16$ :: $\tfrac12(8) = 4$ and $\tfrac14(16) = 4$.
-- $x = 8$ :: The left side is then $0$.
-- $x = \dfrac{32}{3}$ :: Subtract the $x$ terms, do not add them.
-- $x = 32$ :: Multiply every term by $4$: $2x - 16 = x$.
+- $x = 8$ :: The left side is then $0$. ::: Stopped where one side is zero and the other is not.
+- $x = \dfrac{32}{3}$ :: Subtract the $x$ terms, do not add them. ::: Added the two $x$ terms when one had to be subtracted.
+- $x = 32$ :: Multiply every term by $4$: $2x - 16 = x$. ::: Multiplied by $4$ and then lost the sign.
+~plan Clear the fractions first by multiplying every term by the larger denominator.
 >> $2(x - 8) = x$ || Multiply both sides by $4$.
->> $x = 16$ || Multiply out and collect $x$.
+~skip rule: this multiplies both sides
+>> $x = 16$ || Multiply out and collect the $x$ terms.
+~rule Distributive property | $2$ multiplies $x$ and $-8$
+~check Half of $8$ and a quarter of $16$ are both $4$.
 ?? R(1,2)*(16-8)==R(16,4)
 @@frq Advanced | A perimeter
 A rectangle is $5$ cm longer than it is wide.
@@ -40,14 +53,20 @@ A rectangle is $5$ cm longer than it is wide.
 [[geo auto | poly 0,0 14,0 14,9 0,9 | side 14,0 0,0 w + 5 | side 14,9 14,0 w]]
 
 (a) [3] Its perimeter is $46$ cm. Find its width.
->> $2w + 2(w + 5) = 46$ || Write the perimeter with $w$ for the width. || M1
+~plan The perimeter goes round all four sides. The labels give each side in terms of $w$.
+>> $2w + 2(w + 5) = 46$ || Let $w$ be the width, and write the perimeter. || M1
+~rule Perimeter of a rectangle | $l = w + 5$
 >> $4w + 10 = 46$, so $4w = 36$ || Expand, collect like terms and subtract $10$. || M1
 >> $w = 9$ cm || Divide by $4$. || A1
+~check The sides $9$ and $14$ give a perimeter of $46$ cm.
 = $9$ cm
 ?? 2*9+2*14==46
 (b) [2] A second rectangle has the same perimeter but is a square. Find its area.
+~plan A square has four equal sides, so the perimeter gives the side.
 >> Side $= \dfrac{46}{4} = 11.5$ cm || Divide the perimeter by $4$. || M1
 >> Area $= 11.5^2 = 132.25$ cm² || Square the side. || A1
+~skip rule: these are the perimeter and area of a square
+~check It is a little more than the rectangle's $9 \times 14 = 126$ cm².
 = $132.25$ cm²
 ?? near(11.5**2, 132.25)
 
@@ -57,22 +76,31 @@ Move the variable to one side, and spot equations with no solution or with every
 @@mcq Fractions on both sides
 What is the solution of $\dfrac{5}{3}w - 6 = \dfrac{2}{3}w$?
 * $w = 6$ :: $\tfrac53 w - \tfrac23 w = w$.
-- $w = -6$ :: Add $6$ to both sides.
-- $w = 2$ :: Subtract the fractions: $\tfrac53 - \tfrac23 = 1$.
-- $w = \dfrac{18}{7}$ :: The $w$ terms are subtracted, not added.
+- $w = -6$ :: Add $6$ to both sides. ::: Added $6$ on one side only.
+- $w = 2$ :: Subtract the fractions: $\tfrac53 - \tfrac23 = 1$. ::: Subtracted the fractions wrongly.
+- $w = \dfrac{18}{7}$ :: The $w$ terms are subtracted, not added. ::: Added the $w$ terms instead of subtracting.
+~plan Bring both $w$ terms to the same side. Their fractions have the same denominator.
 >> $w - 6 = 0$ || Subtract $\dfrac23 w$ from both sides.
 >> $w = 6$ || Add $6$.
+~skip rule: these steps undo operations
+~check At $w = 6$ both sides equal $4$.
 ?? R(5,3)*6-6==R(2,3)*6
 @@frq Advanced | How many solutions
 (a) [3] Solve $5(x - 2) + 4 = 5x - 6$. How many solutions are there?
+~plan Simplify the left side fully, then compare it with the right side.
 >> $5x - 10 + 4 = 5x - 6$ || Multiply out the bracket. || M1
+~rule Distributive property | $5$ multiplies $x$ and $-2$
 >> $5x - 6 = 5x - 6$ || Combine $-10 + 4$. || M1
 >> Infinitely many solutions || The two sides are identical. || R1
+~check At $x = 0$ and at $x = 2$ the two sides agree.
 = All real numbers
 ?? expand(5*(x-2)+4-(5*x-6))==0
 (b) [2] Change one number on the right side so that the equation has no solution.
->> Keep $5x$ and change the $-6$ to another number, for example $5x - 1$ || The $x$ terms must match and the numbers must differ. || M1
+~plan No solution means the $x$ terms cancel and leave a false statement.
+>> Keep $5x$ and change the $-6$, for example to $5x - 1$ || The $x$ terms must match and the numbers must differ. || M1
 >> $-6 = -1$ is false, so there is no solution || Subtract $5x$ from both sides to check. || R1
+~skip rule: this compares the two sides
+~check The left side is then always $5$ less than the right.
 = For example, $5x - 1$
 ?? expand(5*(x-2)+4-(5*x-1))!=0
 
@@ -82,13 +110,19 @@ Solve a formula for any one of its letters.
 @@frq Advanced | Temperature formula
 The formula $F = \dfrac{9}{5}C + 32$ converts Celsius to Fahrenheit.
 (a) [3] Solve the formula for $C$.
+~plan Peel away what is done to $C$, starting with the last operation.
 >> $F - 32 = \dfrac95 C$ || Subtract $32$ from both sides. || M1
+~rule Celsius to Fahrenheit | the formula being rearranged
 >> $5(F - 32) = 9C$ || Multiply both sides by $5$. || M1
 >> $C = \dfrac59(F - 32)$ || Divide both sides by $9$. || A1
+~check With $F = 32$ this gives $C = 0$, the freezing point.
 = $C = \dfrac59(F - 32)$
 ?? solve(R(9,5)*c+32-p, c)==[R(5,9)*p-R(160,9)]
 (b) [2] Find $C$ when $F = 68$.
+~plan Use the rearranged form from (a), so no solving is needed.
 >> $C = \dfrac59(68 - 32)$ || Substitute $F = 68$. || M1
->> $C = 20$ || $\tfrac59 \times 36 = 20$. || A1
+~rule Celsius to Fahrenheit | solved for $C$
+>> $C = 20$ || Work out $\tfrac59 \times 36$. || A1
+~check Going back, $\tfrac95 (20) + 32 = 68$.
 = $20^\circ$C
 ?? R(5,9)*(68-32)==20
