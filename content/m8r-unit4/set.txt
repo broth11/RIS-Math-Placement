@@ -71,7 +71,7 @@ Line $L$ is $y = 3x - 4$.
 @@frq 6,3 | Multistage | A delivery company
 The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.
 
-[[plot 0 8 0 180 | seg 0,30 8,190 cc | @ 2,70 6,150 | xl distance x (km) | yl cost y (baht)]]
+[[plot 0 8 0 180 | seg 0,30 8,190 cc | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | xl distance x (km) | yl cost y (baht)]]
 
 (a) [3] Write an equation for $y$.
 >> $m = \dfrac{150 - 70}{6 - 2} = 20$ || Use the slope formula. || M1

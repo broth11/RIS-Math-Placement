@@ -22,7 +22,7 @@ How many solutions does $\sqrt{x - 3} = -4$ have?
 @@frq 1 | On-level | Read a graph
 The graph shows $f(x) = \sqrt{x} - 2$.
 
-[[plot -1 17 -3 3 | grid | fn x**0.5-2 ; 0 16 | @ 0,-2 4,0 16,2]]
+[[plot -1 17 -3 3 | grid | fn x^0.5-2 ; 0 16 | pt 0,-2 e (0, −2) | pt 4,0 nw (4, 0) | pt 16,2 n (16, 2)]]
 
 (a) [2] Write the domain and range.
 >> $x \ge 0$ || The inside of the root cannot be negative. || A1
@@ -50,7 +50,7 @@ The graph shows $f(x) = \sqrt{x} - 2$.
 @@frq 1,2 | Multistage | A swinging pendulum
 The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $T = 2\sqrt{L}$.
 
-[[plot 0 10 0 7 | fn 2*x**0.5 ; 0 9 | xl length L (m) | yl time T (s)]]
+[[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | xl length L (m) | yl time T (s)]]
 
 (a) [2] Find $T$ when $L = 2.25$.
 >> $T = 2\sqrt{2.25}$ || Substitute $L = 2.25$. || M1

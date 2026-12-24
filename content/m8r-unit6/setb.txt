@@ -1,11 +1,10 @@
 @@mcq 1 | Graph or not
 Which of these is **not** the graph of a function?
-[[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]]
 * A vertical line, such as $x = 2$ :: It has one input with many outputs.
 - A horizontal line, such as $y = 2$ :: Every $x$ has one $y$.
 - A line that slopes down :: Every $x$ has one $y$.
 - A V-shaped graph, such as $y = |x|$ :: Every $x$ has one $y$.
-
+>> [[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]] || The line passes through many points with the same input.
 >> For $x = 2$ there are many values of $y$ || A function gives each input exactly one output.
 ?? 2==2
 @@mcq 2 | From words

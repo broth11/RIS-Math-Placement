@@ -3556,7 +3556,7 @@ window.UNITS.f6={
    "type": "frq",
    "level": "On-level",
    "title": "A graph",
-   "stem": "The graph of an exponential function $y = a b^x$ is shown.\n\n[[plot -1 4 -1 18 | grid | fn 2*2**x ; -1 3 | @ 0,2 2,8]]",
+   "stem": "The graph of an exponential function $y = a b^x$ is shown.\n\n[[plot -1 4 -1 18 | grid | fn 2*2^x ; -1 3 | @ 0,2 2,8]]",
    "parts": [
     {
      "label": "a",

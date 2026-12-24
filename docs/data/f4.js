@@ -1707,7 +1707,7 @@ window.UNITS.f4={
        "m": "M1"
       },
       {
-       "w": "[[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 ne (4, 1)]]",
+       "w": "[[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 s (4, 1)]]",
        "r": "Draw both lines through their points.",
        "m": "A1"
       }

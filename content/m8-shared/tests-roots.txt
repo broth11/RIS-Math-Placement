@@ -53,7 +53,7 @@ A square garden has an area of $196$ m².
 @@mcq Hypotenuse
 A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is
 
-[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 40 cm | side 0,3 0,0 9 cm | side 8,0 0,3 c]]
+[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 40 cm | side 0,0 0,3 9 cm | side 0,3 8,0 c]]
 
 * $41$ cm :: $81 + 1600 = 1681 = 41^2$.
 - $49$ cm :: The legs are not added.
@@ -66,7 +66,7 @@ A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is
 @@mcq Missing leg
 A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is
 
-[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 x | side 0,3 0,0 7 cm | side 8,0 0,3 25 cm]]
+[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 x | side 0,0 0,3 7 cm | side 0,3 8,0 25 cm]]
 
 * $24$ cm :: $625 - 49 = 576 = 24^2$.
 - $26$ cm :: The hypotenuse is the longest side.
@@ -108,7 +108,7 @@ The points $A(-2, 1)$ and $B(4, 9)$ are on a coordinate plane.
 @@mcq Ladder
 A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?
 
-[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 0,0 2,0 1.4 m | side 2,0 0,7 5 m | side 0,7 0,0 h]]
+[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 2,0 0,0 1.4 m | side 0,7 2,0 5 m | side 0,0 0,7 h]]
 
 * $4.8$ m :: $25 - 1.96 = 23.04 = 4.8^2$.
 - $3.6$ m :: The sides are not subtracted.

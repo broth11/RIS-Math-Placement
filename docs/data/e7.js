@@ -1253,7 +1253,7 @@ window.UNITS.e7={
    "id": "e7-a-s-m3",
    "type": "mcq",
    "kind": "Hypotenuse",
-   "stem": "A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 40 cm | side 0,3 0,0 9 cm | side 8,0 0,3 c]]",
+   "stem": "A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 40 cm | side 0,0 0,3 9 cm | side 0,3 8,0 c]]",
    "opts": [
     {
      "t": "$31$ cm",
@@ -1296,7 +1296,7 @@ window.UNITS.e7={
    "id": "e7-a-s-m4",
    "type": "mcq",
    "kind": "Ladder",
-   "stem": "A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?\n\n[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 0,0 2,0 1.4 m | side 2,0 0,7 5 m | side 0,7 0,0 h]]",
+   "stem": "A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?\n\n[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 2,0 0,0 1.4 m | side 0,7 2,0 5 m | side 0,0 0,7 h]]",
    "opts": [
     {
      "t": "$23.04$ m",
@@ -1735,7 +1735,7 @@ window.UNITS.e7={
    "id": "e7-b-s-m3",
    "type": "mcq",
    "kind": "Missing leg",
-   "stem": "A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 x | side 0,3 0,0 7 cm | side 8,0 0,3 25 cm]]",
+   "stem": "A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 x | side 0,0 0,3 7 cm | side 0,3 8,0 25 cm]]",
    "opts": [
     {
      "t": "$26$ cm",

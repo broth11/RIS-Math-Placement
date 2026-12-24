@@ -14,7 +14,7 @@ Which point is a solution of both $y > x$ and $y \le 4$?
 The system is $y = \dfrac12 x - 1$ and $y = -x + 5$.
 (a) [2] Draw both lines on the same axes.
 >> Points for $y = \dfrac12 x - 1$: $(0, -1)$, $(4, 1)$. For $y = -x + 5$: $(0, 5)$, $(5, 0)$. || Find two points on each line. || M1
->> [[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 ne (4, 1)]] || Draw both lines through their points. || A1
+>> [[plot -2 8 -3 7 | grid | line 0.5,-1 | line -1,5 | pt 4,1 s (4, 1)]] || Draw both lines through their points. || A1
 = two lines crossing at $(4, 1)$
 ?? R(1,2)*4-1==1
 (b) [2] Write the solution and check it.

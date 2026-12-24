@@ -3113,7 +3113,7 @@ window.UNITS.f2={
    "id": "f2-b-s-m2",
    "type": "mcq",
    "kind": "Slope of a ramp",
-   "stem": "A ramp rises $45$ cm over a horizontal distance of $360$ cm. Its slope is\n\n[[geo auto | poly 0,0 8,0 8,1 | rt 8,0 0,0 8,1 | side 0,0 8,0 360 cm | side 8,0 8,1 45 cm]]",
+   "stem": "A ramp rises $45$ cm over a horizontal distance of $360$ cm. Its slope is\n\n[[geo auto | poly 0,0 8,0 8,1 | rt 8,0 0,0 8,1 | side 8,0 0,0 360 cm | side 8,1 8,0 45 cm]]",
    "opts": [
     {
      "t": "$8$",
@@ -3152,7 +3152,7 @@ window.UNITS.f2={
    "id": "f2-b-s-m3",
    "type": "mcq",
    "kind": "Match the graph",
-   "stem": "Which equation has this graph?\n\n[[plot -3 8 -5 4 | grid | line 0.5,-2 | @ 0,-2 4,0]]",
+   "stem": "Which equation has this graph?\n\n[[plot -3 8 -5 4 | grid | line 0.5,-2 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0)]]",
    "opts": [
     {
      "t": "$y = \\dfrac12 x - 2$",
@@ -3498,7 +3498,7 @@ window.UNITS.f2={
    "type": "frq",
    "level": "On-level",
    "title": "From a graph to standard form",
-   "stem": "The line below shows the choices of $x$ pens and $y$ notebooks that use all of a budget.\n\n[[plot 0 14 0 10 | seg 0,8 12,0 cc | @ 0,8 12,0 | xl pens x | yl notebooks y]]",
+   "stem": "The line below shows the choices of $x$ pens and $y$ notebooks that use all of a budget.\n\n[[plot 0 14 0 10 | seg 0,8 12,0 cc | pt 0,8 ne (0, 8) | pt 12,0 ne (12, 0) | xl pens x | yl notebooks y]]",
    "parts": [
     {
      "label": "a",

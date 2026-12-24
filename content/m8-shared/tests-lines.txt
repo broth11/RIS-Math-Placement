@@ -64,7 +64,7 @@ What is the slope of the line through $(-2, 5)$ and $(4, -7)$?
 @@mcq Slope of a ramp
 A ramp rises $45$ cm over a horizontal distance of $360$ cm. Its slope is
 
-[[geo auto | poly 0,0 8,0 8,1 | rt 8,0 0,0 8,1 | side 0,0 8,0 360 cm | side 8,0 8,1 45 cm]]
+[[geo auto | poly 0,0 8,0 8,1 | rt 8,0 0,0 8,1 | side 8,0 0,0 360 cm | side 8,1 8,0 45 cm]]
 
 * $\dfrac18$ :: $\dfrac{45}{360} = \dfrac18$.
 - $8$ :: That is run divided by rise.
@@ -85,7 +85,7 @@ For the line $y = 5 - 3x$, the slope and $y$-intercept are
 @@mcq Match the graph
 Which equation has this graph?
 
-[[plot -3 8 -5 4 | grid | line 0.5,-2 | @ 0,-2 4,0]]
+[[plot -3 8 -5 4 | grid | line 0.5,-2 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0)]]
 
 * $y = \dfrac12 x - 2$ :: It crosses at $-2$ and rises $1$ for every $2$ across.
 - $y = 2x - 2$ :: This rises $2$ for every $1$ across.
@@ -152,7 +152,7 @@ Adult tickets cost $80$ baht and child tickets cost $50$ baht. A group spends ex
 @@frq On-level | From a graph to standard form
 The line below shows the choices of $x$ pens and $y$ notebooks that use all of a budget.
 
-[[plot 0 14 0 10 | seg 0,8 12,0 cc | @ 0,8 12,0 | xl pens x | yl notebooks y]]
+[[plot 0 14 0 10 | seg 0,8 12,0 cc | pt 0,8 ne (0, 8) | pt 12,0 ne (12, 0) | xl pens x | yl notebooks y]]
 
 (a) [2] Write its equation in standard form, $Ax + By = C$, with whole numbers.
 >> $y = -\dfrac23 x + 8$ || Find the slope $\dfrac{-8}{12}$ and use the $y$-intercept $8$. || M1

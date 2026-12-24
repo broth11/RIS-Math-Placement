@@ -1589,7 +1589,7 @@ window.UNITS.e6={
    "id": "e6-b-s-m1",
    "type": "mcq",
    "kind": "Graph or not",
-   "stem": "Which of these is **not** the graph of a function?\n[[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]]",
+   "stem": "Which of these is **not** the graph of a function?",
    "opts": [
     {
      "t": "A V-shaped graph, such as $y = |x|$",
@@ -1613,6 +1613,10 @@ window.UNITS.e6={
     }
    ],
    "sol": [
+    {
+     "f": "[[plot -4 5 -4 5 | grid | vl 2 | tag 2,3.5 e x = 2]]",
+     "c": "The line passes through many points with the same input."
+    },
     {
      "w": "For $x = 2$ there are many values of $y$",
      "r": "A function gives each input exactly one output."

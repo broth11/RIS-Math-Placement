@@ -3,7 +3,7 @@
 @@mcq 3 | Unit rate
 The graph shows the cost of apples. What is the price of one kilogram?
 
-[[plot 0 6 0 300 | seg 0,0 6,270 cc | @ 2,90 4,180 | xl apples (kg) | yl cost (baht)]]
+[[plot 0 6 0 300 | seg 0,0 6,270 cc | pt 2,90 nw (2, 90) | pt 4,180 nw (4, 180) | xl apples (kg) | yl cost (baht)]]
 
 * $45$ baht :: $\dfrac{90}{2} = 45$.
 - $90$ baht :: That is the price of $2$ kg.

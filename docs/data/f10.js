@@ -1178,7 +1178,7 @@ window.UNITS.f10={
    "id": "f10-a-s-m3",
    "type": "mcq",
    "kind": "Hypotenuse",
-   "stem": "A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 40 cm | side 0,3 0,0 9 cm | side 8,0 0,3 c]]",
+   "stem": "A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 40 cm | side 0,0 0,3 9 cm | side 0,3 8,0 c]]",
    "opts": [
     {
      "t": "$41$ cm",
@@ -1221,7 +1221,7 @@ window.UNITS.f10={
    "id": "f10-a-s-m4",
    "type": "mcq",
    "kind": "Ladder",
-   "stem": "A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?\n\n[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 0,0 2,0 1.4 m | side 2,0 0,7 5 m | side 0,7 0,0 h]]",
+   "stem": "A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?\n\n[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 2,0 0,0 1.4 m | side 0,7 2,0 5 m | side 0,0 0,7 h]]",
    "opts": [
     {
      "t": "$5.2$ m",
@@ -1291,7 +1291,7 @@ window.UNITS.f10={
      "text": "Sketch the graph and give its range.",
      "sol": [
       {
-       "w": "[[plot -4 9 -2 5 | grid | root 1,-2,0 | @ -2,0 -1,1 2,2 7,3]]",
+       "w": "[[plot -4 9 -2 5 | grid | root 1,-2,0 | pt -2,0 s (−2, 0) | pt -1,1 nw (−1, 1) | pt 2,2 n (2, 2) | pt 7,3 n (7, 3)]]",
        "r": "Plot the points and join them with a curve.",
        "m": "M1"
       },
@@ -1465,7 +1465,7 @@ window.UNITS.f10={
    "type": "frq",
    "level": "Multistage",
    "title": "A falling object",
-   "stem": "The time $t$ seconds for a ball to fall $h$ meters is $t = \\sqrt{\\dfrac{h}{5}}$.\n\n[[plot 0 100 0 6 | fn (x/5)**0.5 ; 0 100 | xl height h (m) | yl time t (s)]]",
+   "stem": "The time $t$ seconds for a ball to fall $h$ meters is $t = \\sqrt{\\dfrac{h}{5}}$.\n\n[[plot 0 100 0 6 | fn (x/5)^0.5 ; 0 100 | xl height h (m) | yl time t (s)]]",
    "parts": [
     {
      "label": "a",
@@ -1682,7 +1682,7 @@ window.UNITS.f10={
    "id": "f10-b-s-m3",
    "type": "mcq",
    "kind": "Missing leg",
-   "stem": "A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 x | side 0,3 0,0 7 cm | side 8,0 0,3 25 cm]]",
+   "stem": "A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 8,0 0,0 x | side 0,0 0,3 7 cm | side 0,3 8,0 25 cm]]",
    "opts": [
     {
      "t": "$576$ cm",
@@ -1765,7 +1765,7 @@ window.UNITS.f10={
    "type": "frq",
    "level": "On-level",
    "title": "Read a graph",
-   "stem": "The graph shows $f(x) = \\sqrt{x} - 2$.\n\n[[plot -1 17 -3 3 | grid | fn x**0.5-2 ; 0 16 | @ 0,-2 4,0 16,2]]",
+   "stem": "The graph shows $f(x) = \\sqrt{x} - 2$.\n\n[[plot -1 17 -3 3 | grid | fn x^0.5-2 ; 0 16 | pt 0,-2 e (0, −2) | pt 4,0 nw (4, 0) | pt 16,2 n (16, 2)]]",
    "parts": [
     {
      "label": "a",
@@ -1965,7 +1965,7 @@ window.UNITS.f10={
    "type": "frq",
    "level": "Multistage",
    "title": "A swinging pendulum",
-   "stem": "The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $T = 2\\sqrt{L}$.\n\n[[plot 0 10 0 7 | fn 2*x**0.5 ; 0 9 | xl length L (m) | yl time T (s)]]",
+   "stem": "The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $T = 2\\sqrt{L}$.\n\n[[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | xl length L (m) | yl time T (s)]]",
    "parts": [
     {
      "label": "a",

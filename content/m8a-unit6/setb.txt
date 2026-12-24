@@ -103,7 +103,7 @@ A cube has side $3a^2$.
 @@frq 5 | On-level | A graph
 The graph of an exponential function $y = a b^x$ is shown.
 
-[[plot -1 4 -1 18 | grid | fn 2*2**x ; -1 3 | @ 0,2 2,8]]
+[[plot -1 4 -1 18 | grid | fn 2*2^x ; -1 3 | @ 0,2 2,8]]
 
 (a) [2] Find $a$ and $b$.
 >> $a = 2$ from $(0, 2)$ || The value at $x = 0$ is $a$. || A1

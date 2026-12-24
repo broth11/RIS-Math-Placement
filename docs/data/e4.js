@@ -3015,7 +3015,7 @@ window.UNITS.e4={
    "type": "frq",
    "level": "Multistage",
    "title": "A delivery company",
-   "stem": "The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.\n\n[[plot 0 8 0 180 | seg 0,30 8,190 cc | @ 2,70 6,150 | xl distance x (km) | yl cost y (baht)]]",
+   "stem": "The cost $y$ baht of a delivery of $x$ km is a straight line through $(2, 70)$ and $(6, 150)$.\n\n[[plot 0 8 0 180 | seg 0,30 8,190 cc | pt 2,70 nw (2, 70) | pt 6,150 nw (6, 150) | xl distance x (km) | yl cost y (baht)]]",
    "parts": [
     {
      "label": "a",
@@ -3193,7 +3193,7 @@ window.UNITS.e4={
    "id": "e4-b-s-m2",
    "type": "mcq",
    "kind": "Slope of a ramp",
-   "stem": "A ramp rises $45$ cm over a horizontal distance of $360$ cm. Its slope is\n\n[[geo auto | poly 0,0 8,0 8,1 | rt 8,0 0,0 8,1 | side 0,0 8,0 360 cm | side 8,0 8,1 45 cm]]",
+   "stem": "A ramp rises $45$ cm over a horizontal distance of $360$ cm. Its slope is\n\n[[geo auto | poly 0,0 8,0 8,1 | rt 8,0 0,0 8,1 | side 8,0 0,0 360 cm | side 8,1 8,0 45 cm]]",
    "opts": [
     {
      "t": "$\\dfrac19$",
@@ -3232,7 +3232,7 @@ window.UNITS.e4={
    "id": "e4-b-s-m3",
    "type": "mcq",
    "kind": "Unit rate",
-   "stem": "The graph shows the cost of apples. What is the price of one kilogram?\n\n[[plot 0 6 0 300 | seg 0,0 6,270 cc | @ 2,90 4,180 | xl apples (kg) | yl cost (baht)]]",
+   "stem": "The graph shows the cost of apples. What is the price of one kilogram?\n\n[[plot 0 6 0 300 | seg 0,0 6,270 cc | pt 2,90 nw (2, 90) | pt 4,180 nw (4, 180) | xl apples (kg) | yl cost (baht)]]",
    "opts": [
     {
      "t": "$180$ baht",
@@ -3271,7 +3271,7 @@ window.UNITS.e4={
    "id": "e4-b-s-m4",
    "type": "mcq",
    "kind": "Match the graph",
-   "stem": "Which equation has this graph?\n\n[[plot -3 8 -5 4 | grid | line 0.5,-2 | @ 0,-2 4,0]]",
+   "stem": "Which equation has this graph?\n\n[[plot -3 8 -5 4 | grid | line 0.5,-2 | pt 0,-2 se (0, −2) | pt 4,0 se (4, 0)]]",
    "opts": [
     {
      "t": "$y = \\dfrac12 x + 4$",
@@ -3667,7 +3667,7 @@ window.UNITS.e4={
    "type": "frq",
    "level": "On-level",
    "title": "From a graph to standard form",
-   "stem": "The line below shows the choices of $x$ pens and $y$ notebooks that use all of a budget.\n\n[[plot 0 14 0 10 | seg 0,8 12,0 cc | @ 0,8 12,0 | xl pens x | yl notebooks y]]",
+   "stem": "The line below shows the choices of $x$ pens and $y$ notebooks that use all of a budget.\n\n[[plot 0 14 0 10 | seg 0,8 12,0 cc | pt 0,8 ne (0, 8) | pt 12,0 ne (12, 0) | xl pens x | yl notebooks y]]",
    "parts": [
     {
      "label": "a",
