@@ -130,7 +130,7 @@ function flip() {
 }
 
 const top = extra => `<header class="bar">${extra || ''}<a class="brand" href="#home">RIS Math Placement Practice</a><span class="draft">Draft</span><span class="sp"></span>${themeBtn()}</header>`;
-const count = p => p.qs.filter(q => isDone(q.id)).length;
+const count = p => doneIn(p.qs);
 
 /* ---------- choosing a class ---------- */
 function home() {
@@ -139,65 +139,85 @@ function home() {
   <div class="classes">${CLASSES.map(c => COURSES[c] ? `<a class="cls" href="#${c}"><b>${COURSES[c].name}</b><span>Based on ${COURSES[c].based}</span></a>` : `<div class="cls"><b>${c}</b><span>Coming later</span></div>`).join('')}</div></main>`;
 }
 
-/* ---------- course page: units on the left, the chosen skill on the right ---------- */
-// The panel is drawn once for each course and then only updated, so it keeps its place and its scroll position.
+/* ---------- course pages: course, unit and skill dropdowns in the top bar, with the page below ---------- */
+// The place in the address: "u1-p3", "u1-set" or "e8-setb", whichever screen of it is showing.
+const here = () => location.hash.split('/')[1]?.replace(/(-practice|-test|-mark|-results)$/, '') || '';
+const doneIn = qs => qs.filter(q => isDone(q.id)).length;
+// The skills of one unit as links, with progress. The dropdown and the course overview both use it.
+function skillLinks(c, id) {
+  const u = view(c, id); let last;
+  const link = (key, no, name, qs) => {
+    const n = doneIn(qs), all = n === qs.length;
+    return `<li><a class="sk" href="#${c}/${id}-${key}"${c === C && here() === `${id}-${key}` ? ' aria-current="page"' : ''}><span class="n">${no}</span><span>${name}</span><span class="d${all ? ' all' : ''}"${n ? ` aria-label="${n} of ${qs.length} questions done"` : ''}>${all ? '✓' : n ? `${n}/${qs.length}` : ''}</span></a></li>`;
+  };
+  return `<ul>${u.pages.map(p => (p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : '') + link('p' + p.n, p.no, inline(p.title), p.qs)).join('')}
+    ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(([sp, name, qs]) => link(sp, '★', name, qs)).join('')}` : ''}</ul>`;
+}
+const laterUnits = c => COURSES[c].later.map((t, i) => `<p class="soon">${COURSES[c].only ? '' : `<b>Unit ${COURSES[c].first + i}</b>`}${t}<small>Coming later</small></p>`).join('');
 function shell(cls) {
-  if (app.firstElementChild?.dataset.c !== C) {
-    const c = COURSES[C];
-    app.innerHTML = `<div class="shell" data-c="${C}">${top('<button id="menu" aria-expanded="true" aria-controls="side">Units</button>')}
-    <nav class="side" id="side" aria-label="Units and skills"><a class="back" href="#home">← All classes</a><a class="cname" href="#${C}">${c.name}</a>
-    ${c.units.map(id => { const u = view(C, id); let last; return `<div class="u" data-u="${id}"><button class="uh" aria-expanded="false" aria-controls="l-${id}"><span><b>Unit ${unitNo(u)}</b>${u.title}</span></button><ul id="l-${id}" hidden>
-      ${u.pages.map(p => { const t = p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : ''; return `${t}<li><a class="sk" data-p="${id}-p${p.n}" href="${to(u, 'p' + p.n)}"><span class="n">${p.no}</span><span>${inline(p.title)}</span><span class="d"></span></a></li>`; }).join('')}
-      ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(([sp, name]) => `<li><a class="sk" data-p="${id}-${sp}" href="${to(u, sp)}"><span class="n">★</span><span>${name}</span><span class="d"></span></a></li>`).join('')}` : ''}</ul></div>`; }).join('')}
-    ${c.later.map((t, i) => `<div class="soon">${c.only ? '' : `<b>Unit ${c.first + i}</b>`}${t}<small>Coming later</small></div>`).join('')}</nav>
-    <main class="pane"></main></div>`;
-    typeset($('.side'));
-    menu(D.menu !== false);
-  }
-  $('.shell').classList.toggle('root', cls === 'overview');
-  if (innerWidth <= 900) menu(false);
-  const pane = $('.pane');
-  pane.className = 'pane ' + cls; pane.innerHTML = '';
-  // Open the unit that holds the current skill.
-  if (cls !== 'overview') openUnit(U.id);
-  const now = location.hash.split('/')[1]?.replace(/(-practice|-results)$/, '');
-  document.querySelectorAll('.sk').forEach(a => a.dataset.p === now ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  $('.sk[aria-current]')?.scrollIntoView({block: 'nearest'});
-  sideCounts();
-  return pane;
+  F = null;
+  const at = here(), p = at && PAGE[+at.split('-p')[1]];
+  const drop = (l, name) => `<button data-l="${l}" aria-expanded="false"><span>${name}</span></button>`;
+  app.innerHTML = `<div class="shell">${top(`<a class="btn" href="#home">Courses</a><nav class="crumbs" aria-label="Course, unit and skill">${drop(0, COURSES[C].name)}${at ? drop(1, `Unit ${unitNo(U)}`) + drop(2, p ? `${p.no}. ${inline(p.title)}` : tests(U).find(([sp]) => sp === U.sp)[1]) : drop(1, 'Choose a unit')}</nav>`)}<main class="pane ${cls}"></main></div>`;
+  typeset($('.crumbs'));
+  return $('.pane');
 }
-function menu(on) {
-  $('.shell').classList.toggle('closed', !on);
-  $('#menu').setAttribute('aria-expanded', on);
+// The open dropdown: l is the button it hangs from (0 course, 1 unit, 2 skill), c and u are the course and unit picked in it.
+// Each pick opens the next column to the right. On a phone the next column takes the place of the last one.
+let F = null;
+function openFly(l) {
+  const same = F?.l === l;
+  closeFly();
+  if (same) return;
+  F = {l, c: l ? C : null, u: l === 2 ? U.id : null};
+  $('.shell>.bar').insertAdjacentHTML('beforeend', '<div class="fly"></div>');
+  $(`.crumbs [data-l="${l}"]`).setAttribute('aria-expanded', true);
+  drawFly();
+  $('.fly [aria-current]')?.scrollIntoView({block: 'nearest'});
 }
-function openUnit(id) {
-  document.querySelectorAll('.u').forEach(d => {
-    const on = d.dataset.u === id;
-    $('.uh', d).setAttribute('aria-expanded', on); $('ul', d).hidden = !on;
-  });
+function closeFly() {
+  if (!F) return;
+  $(`.crumbs [data-l="${F.l}"]`)?.setAttribute('aria-expanded', false);
+  $('.fly')?.remove(); F = null;
 }
-function sideCounts() {
-  if (!$('.side')) return;
-  for (const id of COURSES[C].units) {
-    const u = view(C, id);
-    for (const [key, qs] of [...u.pages.map(p => [`${id}-p${p.n}`, p.qs]), ...tests(u).map(([sp, , qs]) => [`${id}-${sp}`, qs])]) {
-      const n = qs.filter(q => isDone(q.id)).length, e = $(`.sk[data-p="${key}"] .d`);
-      e.textContent = n === qs.length ? '✓' : n ? `${n}/${qs.length}` : '';
-      e.classList.toggle('all', n === qs.length);
-      e.setAttribute('aria-label', n ? `${n} of ${qs.length} questions done` : '');
-    }
-  }
+function drawFly() {
+  const f = $('.fly'), {l, c, u} = F, at = here().split('-')[0], old = [...f.children].map(e => e.scrollTop);
+  const back = (k, name) => `<button class="up" data-up="${k}">← ${name}</button>`;
+  f.innerHTML = (l === 0 ? `<div class="col">${CLASSES.map(k => COURSES[k] ? `<button class="pick${k === C ? ' now' : ''}" data-fc="${k}" aria-expanded="${k === c}">${COURSES[k].name}</button>` : `<p class="soon">${k}<small>Coming later</small></p>`).join('')}</div>` : '')
+    + (c && l < 2 ? `<div class="col units">${l === 0 ? back('c', 'All courses') : ''}<a class="btn" href="#${c}">${COURSES[c].name} overview</a>${COURSES[c].units.map(id => `<button class="pick${c === C && id === at ? ' now' : ''}" data-fu="${id}" aria-expanded="${id === u}"><span><b>Unit ${unitNo(view(c, id))}</b>${view(c, id).title}</span></button>`).join('')}${laterUnits(c)}</div>` : '')
+    + (u ? `<div class="col skills">${l < 2 ? back('u', `${COURSES[c].name} units`) : ''}${skillLinks(c, u)}</div>` : '');
+  typeset(f);
+  [...f.children].forEach((e, i) => { e.scrollTop = old[i] || 0; });
+  // Hang below the button, but stay on the screen.
+  const x = $(`.crumbs [data-l="${l}"]`).getBoundingClientRect().left;
+  f.style.left = Math.max(8, Math.min(x, document.documentElement.clientWidth - f.offsetWidth - 8)) + 'px';
+  f.scrollLeft = f.scrollWidth;
 }
+function pickFly(b) {
+  if (b.dataset.l) return openFly(+b.dataset.l);
+  if (b.dataset.fc) { F.c = b.dataset.fc; F.u = null; }
+  else if (b.dataset.fu) F.u = b.dataset.fu;
+  else if (b.dataset.up === 'c') F.c = F.u = null;
+  else F.u = null;
+  const {fc, fu, up} = b.dataset;
+  drawFly();
+  // The columns were drawn again, so put the keyboard back where it was. On a phone that column is gone: use the new one.
+  const to = $(fc ? `[data-fc="${fc}"]` : fu ? `[data-fu="${fu}"]` : '.fly .pick');
+  (to.offsetParent ? to : $(`.fly .col:last-child :is(button,a)`)).focus({preventScroll: up === undefined});
+}
+addEventListener('click', e => {
+  // A link to the page already showing does not change the address, so close the list here.
+  if (F && (e.target.closest('.fly a') || (e.target.isConnected && !e.target.closest('.fly,.crumbs')))) closeFly();
+});
 function course() {
   const c = COURSES[C], us = c.units.map(id => view(C, id)), all = us.flatMap(u => u.pages.map(p => [u, p]));
   const next = all.find(([, p]) => count(p) < p.qs.length), begun = all.some(([, p]) => count(p));
-  const pane = shell('overview'), lessons = all.some(([, p]) => p.blocks.length);
-  openUnit(next ? next[0].id : us[0].id);
+  const pane = shell('overview'), lessons = all.some(([, p]) => p.blocks.length), later = laterUnits(C);
   pane.innerHTML = `<div class="wrap"><h1>Entering ${c.name}</h1>
   <p class="lede">This practice is based on ${c.based}. Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
   ${c.note ? `<p class="uses">${c.note}</p>` : ''}
   ${next ? `<p><a class="btn primary" href="${to(next[0], 'p' + next[1].n)}">${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</a></p>` : ''}
-  <table class="res"><tr><th>Unit</th><th>Skills</th><th>Questions done</th></tr>${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])]; return `<tr><td>Unit ${unitNo(u)}: ${u.title}</td><td>${u.pages.length}</td><td>${qs.filter(q => isDone(q.id)).length} of ${qs.length}</td></tr>`; }).join('')}</table></div>`;
+  <h2>Units and skills</h2><div class="map">${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])]; return `<section class="mu"><h3><b>Unit ${unitNo(u)}</b>${u.title}<small>${doneIn(qs)} of ${qs.length} questions done</small></h3>${skillLinks(C, u.id)}</section>`; }).join('')}${later ? `<section class="mu">${later}</section>` : ''}</div></div>`;
   typeset(pane);
 }
 
@@ -237,13 +257,12 @@ const T = () => D.tests[U.key];
 function practice(qs, name, back, mode, end) {
   S = {qs, i: 0, mode, end, tried: {}};
   if (mode === 'test') S.i = Math.min(T().i || 0, qs.length - 1);
-  // Practice fills the right pane. The timed test and its marking take the whole screen.
+  // Practice keeps the top bar, which names the skill. The timed test and its marking take the whole screen.
   const nav = '<nav class="stops" aria-label="Questions"></nav>', full = mode !== 'practice';
   if (full) app.innerHTML = `<div class="prac"><header class="bar"><a class="btn" href="${back}">← <span>Back</span></a><span class="setname">${inline(name)}</span>${nav}${mode === 'test' ? '<span id="clock" role="timer"></span><button class="primary" id="finish">Finish</button>' : ''}${themeBtn()}</header><main class="work"></main></div>`;
   else {
     const pane = shell('prac');
-    pane.innerHTML = `<div class="bar sub"><span class="setname">${inline(name)}</span>${back ? `<a class="btn" href="${back[1]}">${back[0]}</a>` : ''}${nav}</div><div class="work"></div>`;
-    typeset($('.sub', pane));
+    pane.innerHTML = `<div class="bar sub">${back ? `<a class="btn" href="${back[1]}">${back[0]}</a>` : ''}${nav}</div><div class="work"></div>`;
   }
   clearInterval(tick);
   if (mode === 'test') { clock(); tick = setInterval(clock, 1000); }
@@ -300,7 +319,6 @@ function show(i) {
   ws.addEventListener('scroll', () => requestAnimationFrame(syncStem), {passive: true});
   fitter.disconnect();
   [ws, ...ws.querySelectorAll('.ask')].forEach(e => fitter.observe(e));
-  sideCounts();
 }
 
 /* ---------- scrolling: each question part stays beside its own solution, and the figure stays in view ---------- */
@@ -370,7 +388,7 @@ function answer(k) {
   const ok = q.opts[k].ok;
   document.querySelectorAll('.opt').forEach(b => b.classList.remove('no'));
   paint(q, k); typeset($('#fb'));
-  D.q[q.id] = {s: ok ? 'right' : isDone(q.id) ? 'right' : 'wrong'}; save(); stops(); sideCounts();
+  D.q[q.id] = {s: ok ? 'right' : isDone(q.id) ? 'right' : 'wrong'}; save(); stops();
 }
 function finish() {
   const n = S.qs.filter(q => q.type === 'mcq' && T().a[q.id] == null).length;
@@ -436,8 +454,7 @@ addEventListener('hashchange', route);
 app.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.id === 'theme') return flip();
-  if (b.id === 'menu') { const on = $('.shell').classList.contains('closed'); menu(on); if (innerWidth > 900) { D.menu = on; save(); } return; }
-  if (b.classList.contains('uh')) return openUnit(b.getAttribute('aria-expanded') === 'true' ? null : b.parentNode.dataset.u);
+  if (b.closest('.crumbs,.fly')) return pickFly(b);
   if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, U.sp + '-test'); return; }
   if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); return; }
   if (!S) return;
@@ -449,14 +466,15 @@ app.addEventListener('click', e => {
   else if (b.id === 'sol') setOpen(!$('.work').classList.contains('open'));
   else if (b.id === 'finish' || b.id === 'finish2') finish();
   else if (b.id === 'results') location.hash = to(U, U.sp + '-results');
-  else if (b.dataset.rate) { D.q[q.id] = {s: b.dataset.rate}; save(); stops(); sideCounts(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+  else if (b.dataset.rate) { D.q[q.id] = {s: b.dataset.rate}; save(); stops(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
   else if (b.dataset.d) {
     const k = +b.dataset.p, m = T().m[q.id] ||= q.parts.map(() => 0);
     m[k] = Math.max(0, Math.min(q.parts[k].marks, m[k] + +b.dataset.d)); $('#mk' + k).textContent = m[k]; save(); stops();
   }
 });
 addEventListener('keydown', e => {
-  if (!S || e.altKey || e.ctrlKey || e.metaKey) return;
+  if (F && e.key === 'Escape') { const l = F.l; closeFly(); return $(`.crumbs [data-l="${l}"]`).focus(); }
+  if (!S || F || e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.key === 'ArrowRight' && S.i < S.qs.length - 1) show(S.i + 1);
   if (e.key === 'ArrowLeft' && S.i) show(S.i - 1);
   if (e.key.toLowerCase() === 'm') setOpen(!$('.work').classList.contains('open'));
