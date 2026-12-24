@@ -64,6 +64,10 @@ Conjugate roots | when the coefficients are real, a root $p + qi$ brings the roo
 Squaring both sides | $A = B$ leads to $A^2 = B^2$, but not the other way round | Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them.
 Cubing both sides | $A = B$ exactly when $A^3 = B^3$ | Each number has only one cube, and cubing keeps the sign, so no false answers appear.
 
+# Math 10 Accelerated Units 1 and 2: quadratics and complex numbers
+Sum and product of solutions | if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\dfrac{b}{a}$ and $rs = \dfrac{c}{a}$ | $a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$.
+Sign of a quadratic | with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them | The parabola can move from one side of the $x$-axis to the other only at a root.
+
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
 Power of one | $a^1 = a$ | An exponent counts the factors of the base, so $a^1$ is just one factor of $a$.

@@ -23,17 +23,20 @@ window.UNITS.a1={
       {
        "t": "$x = -4$",
        "fb": "That is the lowest $y$-value.",
-       "ok": false
+       "ok": false,
+       "y": "Took a height from the $y$-axis as a solution."
       },
       {
        "t": "$x = 1$",
        "fb": "That is the $x$-coordinate of the lowest point. The graph is at $y = -4$ there, not at $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the $x$-coordinate of the turning point instead of an intercept."
       },
       {
        "t": "$x = -3$",
        "fb": "That is the $y$-intercept, where $x = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the point where the graph crosses the other axis."
       },
       {
        "t": "$x = -1$ and $x = 3$",
@@ -43,8 +46,19 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "$f(x) = 0$ asks where the height of the graph is $0$. So the answer can be read straight from the $x$-axis."
+      },
+      {
        "w": "$f(x) = 0$ means $y = 0$",
-       "r": "Solutions of $f(x) = 0$ are the points where the graph has height $0$, so look on the $x$-axis."
+       "r": "Look for the points of the graph that are on the $x$-axis.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "the graph drawn is $y = f(x)$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "$f(-1) = 0$ and $f(3) = 0$",
@@ -53,6 +67,9 @@ window.UNITS.a1={
       {
        "w": "$x = -1$ and $x = 3$",
        "r": "Write the $x$-coordinates."
+      },
+      {
+       "k": "The two points are the same distance, $2$, from the lowest point at $x = 1$."
       }
      ],
      "marks": 1
@@ -66,17 +83,20 @@ window.UNITS.a1={
       {
        "t": "$y = x^2 + 3x$ and $y = -7$",
        "fb": "This would solve $x^2 + 3x = -7$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of $7$ without moving it to the other side."
       },
       {
        "t": "$y = x^2 + 3x + 7$ and $y = 0$",
        "fb": "Moving $7$ to the left side changes its sign, so it should be $x^2 + 3x - 7$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved $7$ across the equals sign but kept it positive."
       },
       {
        "t": "$y = x^2$ and $y = 3x + 7$",
        "fb": "Moving $3x$ to the right side changes its sign, so it should be $-3x + 7$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved $3x$ across the equals sign but kept it positive."
       },
       {
        "t": "$y = x^2 + 3x$ and $y = 7$",
@@ -86,19 +106,30 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "\"Directly\" means each side of the equation can be graphed just as it is written."
+      },
+      {
        "f": "[[plot -6 4 -4 12 | fn x^2+3x | dash 0,7 | pt -4.541,7 sw −4.54 | pt 1.541,7 se 1.54]]",
        "c": "The x-coordinates where the graphs meet are the solutions."
       },
       {
        "w": "$\\underbrace{x^2 + 3x}_{y_1} = \\underbrace{7}_{y_2}$",
-       "r": "Graph each side of the equation as its own function."
+       "r": "Graph each side of the equation as its own function.",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$f(x) = x^2 + 3x$, $g(x) = 7$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
       },
       {
        "w": "$y_1 = x^2 + 3x$ and $y_2 = 7$",
-       "r": "Where the graphs meet, both sides have the same value, so the $x$-coordinate is a solution."
+       "r": "At a meeting point both sides have the same value, so its $x$-coordinate is a solution."
       },
       {
-       "n": "You could also move $7$ across and find where $y = x^2 + 3x - 7$ meets the $x$-axis."
+       "k": "At $x = 1.54$ the curve has height about $1.54^2 + 3(1.54) = 6.99$, which is the line $y = 7$."
       }
      ],
      "marks": 1
@@ -112,7 +143,8 @@ window.UNITS.a1={
       {
        "t": "It has two real solutions",
        "fb": "The graph opens upward from a point that is already above the axis.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that every parabola crosses the $x$-axis twice."
       },
       {
        "t": "It has no real solutions",
@@ -122,30 +154,50 @@ window.UNITS.a1={
       {
        "t": "Its solutions are $x = 3$ and $x = 2$",
        "fb": "These are the coordinates of the lowest point, not two $x$-intercepts.",
-       "ok": false
+       "ok": false,
+       "y": "Read the coordinates of the vertex as two solutions."
       },
       {
        "t": "Its only solution is $x = 3$",
        "fb": "That would need the lowest point to be on the $x$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the vertex as if it were on the $x$-axis."
       }
      ],
      "sol": [
+      {
+       "p": "The lowest point tells you every height the graph can have. Compare that height with $0$."
+      },
       {
        "f": "[[plot -1 7 -2 10 | fn x^2-6x+11 | pt 3,2 s (3, 2)]]",
        "c": "The lowest point is above the x-axis, so the graph never reaches y = 0."
       },
       {
        "w": "$y \\ge 2$ for every $x$",
-       "r": "The parabola opens upward, so its lowest point $(3, 2)$ gives the least value."
+       "r": "The parabola opens upward, so no point is lower than $(3, 2)$.",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "the vertex is $(3, 2)$"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
       },
       {
        "w": "$x^2 - 6x + 11 = 0$ needs $y = 0$",
-       "r": "But $0 < 2$, so the graph never reaches the $x$-axis."
+       "r": "Compare: $0 < 2$, so the graph never reaches the $x$-axis.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "$f(x) = x^2 - 6x + 11$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
-       "w": "$b^2 - 4ac = (-6)^2 - 4(1)(11) = 36 - 44 = -8$",
-       "r": "Check with the discriminant. It is negative, so there are no real solutions."
+       "k": "The discriminant is $(-6)^2 - 4(1)(11) = -8$. It is negative, so there are no real solutions."
       }
      ],
      "marks": 1
@@ -159,17 +211,20 @@ window.UNITS.a1={
       {
        "t": "The student should read the $y$-intercept instead",
        "fb": "Solutions of $y = 0$ are $x$-intercepts.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for solutions on the wrong axis."
       },
       {
        "t": "A quadratic always has two solutions, so $x = -5$ is the other one",
        "fb": "The intercepts are symmetric about $x = 10$, not about $x = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Mirrored the intercept in the $y$-axis instead of the parabola's own axis."
       },
       {
        "t": "Nothing, because the graph touches the axis there",
        "fb": "The graph crosses the axis at $x = 5$, so it must come back.",
-       "ok": false
+       "ok": false,
+       "y": "Did not notice that a crossing point needs the graph to come back."
       },
       {
        "t": "The second intercept, $x = 15$, is outside the window",
@@ -179,20 +234,38 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "A parabola is symmetric, so one intercept should have a partner. Find the axis of symmetry and look on its other side."
+      },
+      {
        "f": "[[plot -2 20 -60 60 | fn 2x^2-40x+150 | pt 5,0 ne 5 | pt 15,0 nw 15]]",
        "c": "In a wider window, both intercepts can be seen."
       },
       {
-       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-40}{2(2)} = 10$",
-       "r": "Find the axis of symmetry. It is at the very edge of the window, so half of the graph is hidden."
+       "w": "$x = -\\dfrac{-40}{2(2)} = 10$",
+       "r": "Find the axis of symmetry. It is at the very edge of the window, so half of the graph is hidden.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = 2$, $b = -40$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
       },
       {
        "w": "$10 - 5 = 5$ and $10 + 5 = 15$",
-       "r": "The known intercept is $5$ units left of the axis, so the other is $5$ units right of it."
+       "r": "The known intercept is $5$ units left of the axis, so the other is $5$ units right of it.",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = 5$, axis $x = 10$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
       },
       {
-       "w": "$2(x - 5)(x - 15) = 2(x^2 - 20x + 75) = 2x^2 - 40x + 150$",
-       "r": "Check by expanding."
+       "k": "At $x = 15$ the terms are $450$, $-600$ and $150$, which add to $0$."
       }
      ],
      "marks": 1
@@ -210,12 +283,23 @@ window.UNITS.a1={
        "text": "$x^2 - 4x - 3 = 0$",
        "sol": [
         {
+         "p": "The equation does not factor with whole numbers, so graph it, or use the quadratic formula."
+        },
+        {
          "h": "Method 1: Graphing calculator"
         },
         {
          "w": "$y = x^2 - 4x - 3$",
          "r": "Enter the left side as a function. The solutions are where $y = 0$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f(x) = x^2 - 4x - 3$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "$x = -0.646$ $(-0.645751\\ldots)$ or $x = 4.65$ $(4.64575\\ldots)$",
@@ -226,9 +310,17 @@ window.UNITS.a1={
          "h": "Method 2: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-3)}}{2(1)}$",
-         "r": "Substitute $a = 1$, $b = -4$ and $c = -3$ into the formula.",
-         "m": "M1"
+         "w": "$x = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-3)}}{2(1)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = -4$, $c = -3$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{4 \\pm \\sqrt{28}}{2}$",
@@ -241,11 +333,17 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "n": "Both solutions are needed for the A1."
         },
         {
          "f": "[[plot -3 7 -8 8 | fn x^2-4x-3 | pt -0.646,0 sw −0.646 | pt 4.646,0 se 4.65]]",
          "c": ""
+        },
+        {
+         "k": "The two roots should add to $4$: $-0.646 + 4.646 = 4$."
         }
        ],
        "ans": "$x = -0.646$ or $x = 4.65$"
@@ -256,12 +354,23 @@ window.UNITS.a1={
        "text": "$-0.5x^2 + 3x + 1 = 0$",
        "sol": [
         {
+         "p": "The coefficient of $x^2$ is negative, so the graph opens downward. Make sure the window shows both crossings."
+        },
+        {
          "h": "Method 1: Graphing calculator"
         },
         {
          "w": "$y = -0.5x^2 + 3x + 1$",
-         "r": "Enter the left side as a function. It opens downward, so make sure the window shows both intercepts.",
-         "m": "M1"
+         "r": "Enter the left side as a function.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f(x) = -0.5x^2 + 3x + 1$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "$x = -0.317$ $(-0.316624\\ldots)$ or $x = 6.32$ $(6.31662\\ldots)$",
@@ -272,9 +381,17 @@ window.UNITS.a1={
          "h": "Method 2: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-3 \\pm \\sqrt{3^2 - 4(-0.5)(1)}}{2(-0.5)}$",
-         "r": "Substitute $a = -0.5$, $b = 3$ and $c = 1$ into the formula.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-3 \\pm \\sqrt{3^2 - 4(-0.5)(1)}}{2(-0.5)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -0.5$, $b = 3$, $c = 1$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-3 \\pm \\sqrt{11}}{-1} = 3 \\mp \\sqrt{11}$",
@@ -287,8 +404,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -2 8 -4 7 | fn -0.5x^2+3x+1 | pt -0.317,0 nw −0.317 | pt 6.317,0 ne 6.32]]",
          "c": ""
+        },
+        {
+         "k": "The roots sit evenly around the axis $x = 3$: $3 - 3.317$ and $3 + 3.317$."
         }
        ],
        "ans": "$x = -0.317$ or $x = 6.32$"
@@ -309,12 +432,23 @@ window.UNITS.a1={
        "text": "Find the coordinates of the points where the graphs meet. Give values to 3 significant figures.",
        "sol": [
         {
+         "p": "Where two graphs meet, both functions give the same output. Graph both, or set the two expressions equal."
+        },
+        {
          "h": "Method 1: Graphing calculator"
         },
         {
          "w": "$y_1 = x^2 - 5x + 2$ and $y_2 = 2x - 6$",
-         "r": "Graph both functions. The meeting points have $f(x) = g(x)$.",
-         "m": "M1"
+         "r": "Graph both functions.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = x^2 - 5x + 2$, $g(x) = 2x - 6$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$(1.44, -3.12)$ $(1.43844\\ldots, -3.12310\\ldots)$",
@@ -332,12 +466,28 @@ window.UNITS.a1={
         {
          "w": "$x^2 - 5x + 2 = 2x - 6$, so $x^2 - 7x + 8 = 0$",
          "r": "Set $f(x) = g(x)$ and move every term to one side.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = x^2 - 5x + 2$, $g(x) = 2x - 6$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$x = \\dfrac{7 \\pm \\sqrt{(-7)^2 - 4(1)(8)}}{2(1)} = \\dfrac{7 \\pm \\sqrt{17}}{2}$",
-         "r": "Use the quadratic formula with $a = 1$, $b = -7$ and $c = 8$.",
-         "m": ""
+         "r": "Solve this quadratic.",
+         "m": "",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = -7$, $c = 8$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = 1.44$ or $x = 5.56$",
@@ -350,11 +500,17 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "n": "Do not round $x$ before you find $y$. Using $x = 1.44$ gives $y = -3.12$ here, but in other questions early rounding changes the answer."
         },
         {
          "f": "[[plot -2 8 -8 10 | fn x^2-5x+2 | line 2,-6 | pt 1.438,-3.123 w (1.44, −3.12) | pt 5.562,5.123 w (5.56, 5.12)]]",
          "c": ""
+        },
+        {
+         "k": "At the second point, $f(5.56155)$ works out to $5.123$, the same height as the line."
         }
        ],
        "ans": "$(1.44, -3.12)$ and $(5.56, 5.12)$"
@@ -365,9 +521,20 @@ window.UNITS.a1={
        "text": "Write one quadratic equation, with $0$ on one side, that has these $x$-values as its solutions.",
        "sol": [
         {
+         "p": "The $x$-values are where $f(x)$ equals $g(x)$. Write that equation, then bring everything to one side."
+        },
+        {
          "w": "$x^2 - 5x + 2 = 2x - 6$",
          "r": "At a meeting point the outputs are equal, so set $f(x) = g(x)$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$f(x) = x^2 - 5x + 2$, $g(x) = 2x - 6$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$x^2 - 5x - 2x + 2 + 6 = 0$",
@@ -377,10 +544,21 @@ window.UNITS.a1={
         {
          "w": "$x^2 - 7x + 8 = 0$",
          "r": "Combine like terms.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$p = -5$ and $q = -2$, with the power $x$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "n": "Any multiple is also correct, such as $2x^2 - 14x + 16 = 0$."
+        },
+        {
+         "k": "At $x = 5.562$, $5.562^2 - 7(5.562) + 8 = 0.002$, which is $0$ apart from rounding."
         }
        ],
        "ans": "$x^2 - 7x + 8 = 0$"
@@ -401,12 +579,23 @@ window.UNITS.a1={
        "text": "Find the coordinates of the lowest point of the graph.",
        "sol": [
         {
+         "p": "The graph is a parabola that opens upward, so its lowest point is the vertex. The vertex is on the axis of symmetry."
+        },
+        {
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-8}{2(1)} = 4$",
-         "r": "The lowest point is on the axis of symmetry. Substitute $a = 1$ and $b = -8$.",
-         "m": "M1"
+         "w": "$x = -\\dfrac{-8}{2(1)} = 4$",
+         "r": "Find the axis of symmetry.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = 1$, $b = -8$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$f(4) = 4^2 - 8(4) + 10 = 16 - 32 + 10 = -6$",
@@ -424,7 +613,15 @@ window.UNITS.a1={
         {
          "w": "$f(x) = x^2 - 8x + 16 - 16 + 10$",
          "r": "Halve $-8$ and square it: $(-4)^2 = 16$. Add and subtract $16$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -8$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$f(x) = (x - 4)^2 - 6$",
@@ -433,8 +630,16 @@ window.UNITS.a1={
         },
         {
          "w": "Lowest point $(4, -6)$",
-         "r": "The vertex of $y = a(x - h)^2 + k$ is $(h, k)$.",
-         "m": "A1"
+         "r": "Read the vertex.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = 1$, $h = 4$, $k = -6$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "h": "Method 3: Graphing calculator"
@@ -442,7 +647,15 @@ window.UNITS.a1={
         {
          "w": "$y = x^2 - 8x + 10$",
          "r": "Graph the function and use G-Solv, then MIN.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens upward, so look for the minimum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "Lowest point $(4, -6)$",
@@ -450,7 +663,13 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "n": "The sign inside the bracket changes: $(x - 4)^2$ gives $x = 4$, not $x = -4$."
+        },
+        {
+         "k": "The points one step to each side are higher: $f(3) = -5$ and $f(5) = -5$."
         }
        ],
        "ans": "$(4, -6)$"
@@ -461,17 +680,36 @@ window.UNITS.a1={
        "text": "The equation $f(x) = c$ has exactly one solution. Find $c$ and the solution.",
        "sol": [
         {
+         "p": "Picture $f(x) = c$ as a horizontal line meeting the parabola. Exactly one solution means the line only touches it."
+        },
+        {
          "h": "Method 1: Think about the graph"
         },
         {
          "w": "$y = f(x)$ and $y = c$",
-         "r": "Solutions of $f(x) = c$ are where the horizontal line $y = c$ meets the parabola. One solution means the line touches it once.",
-         "m": "M1"
+         "r": "Solutions of $f(x) = c$ are where the line $y = c$ meets the parabola. One solution means it touches once.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$g(x) = c$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$c = -6$",
-         "r": "The line touches only at the lowest point $(4, -6)$ from part (a), so $c$ is its $y$-coordinate.",
-         "m": "A1"
+         "r": "The line touches only at the lowest point $(4, -6)$, so $c$ is its $y$-coordinate.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "the lowest point is $(4, -6)$"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "$x = 4$",
@@ -482,14 +720,22 @@ window.UNITS.a1={
          "h": "Method 2: Discriminant"
         },
         {
-         "w": "$x^2 - 8x + (10 - c) = 0$ has $b^2 - 4ac = 0$",
-         "r": "Move $c$ to the left side. Exactly one solution means a discriminant of $0$.",
+         "w": "$x^2 - 8x + (10 - c) = 0$",
+         "r": "Move $c$ to the left side.",
          "m": "M1"
         },
         {
          "w": "$(-8)^2 - 4(1)(10 - c) = 0$",
-         "r": "Substitute $a = 1$, $b = -8$ and constant term $10 - c$.",
-         "m": ""
+         "r": "Exactly one solution means that the discriminant is $0$.",
+         "m": "",
+         "rules": [
+          [
+           "Discriminant",
+           "$b^2 - 4ac = 0$ gives one repeated root",
+           "$a = 1$, $b = -8$, and the constant term is $10 - c$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts $\\sqrt{b^2 - 4ac}$. If that is $0$, both roots are the same."
         },
         {
          "w": "$64 - 40 + 4c = 0$, so $4c = -24$ and $c = -6$",
@@ -499,7 +745,21 @@ window.UNITS.a1={
         {
          "w": "$x^2 - 8x + 16 = 0$, so $(x - 4)^2 = 0$ and $x = 4$",
          "r": "Substitute $c = -6$ and factor.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = x$, $b = 4$, with the minus sign"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Putting $x = 4$ back, $f(4) = 16 - 32 + 10 = -6$, the value of $c$."
         }
        ],
        "ans": "$c = -6$, $x = 4$"
@@ -510,17 +770,36 @@ window.UNITS.a1={
        "text": "For which values of $c$ does $f(x) = c$ have two solutions that are both positive?",
        "sol": [
         {
+         "p": "Keep the picture of a horizontal line. Two solutions need it above the vertex, and positive solutions need both crossings right of the $y$-axis."
+        },
+        {
          "h": "Method 1: Think about the graph"
         },
         {
          "w": "$c > -6$",
          "r": "Two solutions need the line $y = c$ to be above the lowest point.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "the lowest point is $(4, -6)$"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "$f(0) = 0^2 - 8(0) + 10 = 10$",
          "r": "The smaller solution is $0$ when the line passes through the $y$-intercept, so find $f(0)$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Constant term",
+           "$f(0)$ is the constant term",
+           "the constant term is $10$"
+          ]
+         ],
+         "y": "Every other term has a factor of $x$, so it is $0$ when $x = 0$."
         },
         {
          "w": "$-6 < c < 10$",
@@ -533,11 +812,19 @@ window.UNITS.a1={
         {
          "w": "$(x - 4)^2 - 6 = c$, so $x = 4 \\pm \\sqrt{c + 6}$",
          "r": "Use the vertex form and solve for $x$. Two solutions need $c + 6 > 0$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "the number under the root is $c + 6$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$4 - \\sqrt{c + 6} > 0$, so $\\sqrt{c + 6} < 4$",
-         "r": "The smaller solution must be positive.",
+         "r": "Make the smaller solution positive.",
          "m": ""
         },
         {
@@ -546,8 +833,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -1 9 -8 14 | fn x^2-8x+10 | ha 10 | ha -6 | pt 0,10 ne (0, 10) | pt 4,-6 s (4, −6)]]",
          "c": "Lines between y = −6 and y = 10 meet the graph at two positive x-values."
+        },
+        {
+         "k": "Try $c = 3$: $x^2 - 8x + 7 = 0$ gives $x = 1$ and $x = 7$, two positive solutions."
         }
        ],
        "ans": "$-6 < c < 10$"
@@ -580,12 +873,14 @@ window.UNITS.a1={
       {
        "t": "Both factors must be $0$ at the same time",
        "fb": "One factor is enough. They cannot both be $0$ for the same $x$ here.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that both factors must be $0$ together."
       },
       {
        "t": "You can always split an equation at the brackets",
        "fb": "This fails for other numbers. For example, $(x-4)(2x+1) = 6$ cannot be split.",
-       "ok": false
+       "ok": false,
+       "y": "Split an equation by its brackets without using the $0$."
       },
       {
        "t": "A product is $0$ only when at least one factor is $0$",
@@ -595,17 +890,29 @@ window.UNITS.a1={
       {
        "t": "The factors are equal to each other",
        "fb": "Nothing says that $x - 4 = 2x + 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Set the factors equal to each other instead of to $0$."
       }
      ],
      "sol": [
+      {
+       "p": "The right side is $0$, and that number is special for products. Ask how a product can be $0$."
+      },
       {
        "f": "[[plot -2 6 -12 8 | fn (x-4)(2x+1) | pt -0.5,0 sw −½ | pt 4,0 se 4]]",
        "c": "The graph is at height 0 exactly where one factor is 0."
       },
       {
-       "w": "$A \\cdot B = 0$ means $A = 0$ or $B = 0$",
-       "r": "This is the zero-product property."
+       "w": "A product is $0$ only if a factor is $0$",
+       "r": "This is what makes the split allowed.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 4$, $q = 2x + 1$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x - 4 = 0$ or $2x + 1 = 0$",
@@ -616,7 +923,10 @@ window.UNITS.a1={
        "r": "Solve each linear equation."
       },
       {
-       "n": "It works only for $0$. If $AB = 6$, neither factor has to be $6$."
+       "n": "It works only for $0$. If a product is $6$, neither factor has to be $6$."
+      },
+      {
+       "k": "At $x = 4$ the product is $0 \\times 9 = 0$, and at $x = -\\tfrac12$ it is $-4.5 \\times 0 = 0$."
       }
      ],
      "marks": 1
@@ -630,7 +940,8 @@ window.UNITS.a1={
       {
        "t": "Nothing is wrong",
        "fb": "Check $x = 0$: both sides are $0$, so it is also a solution.",
-       "ok": false
+       "ok": false,
+       "y": "Did not test $x = 0$, which the division had removed."
       },
       {
        "t": "The solution $x = 0$ was lost",
@@ -640,15 +951,20 @@ window.UNITS.a1={
       {
        "t": "The answer should be $x = -5$",
        "fb": "$25 = -25$ is false.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the answer, which makes the two sides opposites."
       },
       {
        "t": "They should have taken a square root first",
        "fb": "That gives $x = \\pm\\sqrt{5x}$, which does not help.",
-       "ok": false
+       "ok": false,
+       "y": "Took a root of a side that still contains $x$."
       }
      ],
      "sol": [
+      {
+       "p": "Dividing by $x$ is only allowed if $x$ is not $0$. Ask whether $x = 0$ solves the equation."
+      },
       {
        "f": "[[plot -3 8 -5 32 | fn x^2 | dash 5,0 | pt 0,0 se x = 0 | pt 5,25 e x = 5]]",
        "c": "The graphs of y = x² and y = 5x meet twice."
@@ -659,11 +975,30 @@ window.UNITS.a1={
       },
       {
        "w": "$x(x - 5) = 0$",
-       "r": "Take out the common factor $x$."
+       "r": "Take out the common factor $x$.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "the factor is $x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$x = 0$ or $x = 5$",
-       "r": "Set each factor equal to $0$. Both values work in $x^2 = 5x$."
+       "r": "Set each factor equal to $0$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x$, $q = x - 5$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "Both work in the original: $0^2 = 5(0)$, and $5^2 = 25 = 5(5)$."
       }
      ],
      "marks": 1
@@ -682,23 +1017,37 @@ window.UNITS.a1={
       {
        "t": "Set $x - 3 = 14$ and $x + 2 = 14$",
        "fb": "A product of $14$ does not mean that a factor is $14$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the zero product idea on a product that equals $14$."
       },
       {
        "t": "Divide both sides by $x - 3$",
        "fb": "This puts the variable in a denominator and does not isolate $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by an expression that contains $x$."
       },
       {
        "t": "Set $x - 3 = 2$ and $x + 2 = 7$",
        "fb": "Many pairs of numbers multiply to $14$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose one pair of numbers with product $14$, without checking that $x$ is the same in both."
       }
      ],
      "sol": [
       {
+       "p": "Factoring needs $0$ on one side, and here there is $14$. Get rid of the $14$ first."
+      },
+      {
        "w": "$x^2 + 2x - 3x - 6 = 14$",
-       "r": "Expand the left side."
+       "r": "Expand the left side.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of one bracket times each term of the other"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x^2 - x - 20 = 0$",
@@ -706,11 +1055,30 @@ window.UNITS.a1={
       },
       {
        "w": "$(x - 5)(x + 4) = 0$",
-       "r": "Find two numbers with product $-20$ and sum $-1$: they are $-5$ and $4$."
+       "r": "Find two numbers with product $-20$ and sum $-1$: they are $-5$ and $4$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -5$, $q = 4$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x = 5$ or $x = -4$",
-       "r": "Set each factor equal to $0$."
+       "r": "Set each factor equal to $0$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 5$, $q = x + 4$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "In the original, $(5 - 3)(5 + 2) = 14$ and $(-4 - 3)(-4 + 2) = 14$."
       }
      ],
      "marks": 1
@@ -729,23 +1097,29 @@ window.UNITS.a1={
       {
        "t": "$(3x + 2)(x - 5) = 0$",
        "fb": "The signs are reversed: this gives $x = -\\tfrac23$ and $x = 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the signs of the solutions inside the brackets."
       },
       {
        "t": "$(3x - 2)(x - 5) = 0$",
        "fb": "The second factor gives $x = 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign for one solution and not for the other."
       },
       {
        "t": "$(2x - 3)(x + 5) = 0$",
        "fb": "$2x - 3 = 0$ gives $x = \\tfrac32$.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the $2$ and the $3$, which gives $\\tfrac32$."
       }
      ],
      "sol": [
       {
-       "w": "$x = \\tfrac23$, so $3x = 2$ and $3x - 2 = 0$",
-       "r": "Turn each solution into a factor. Multiply by $3$ first to clear the fraction."
+       "p": "Work backwards. Each solution comes from one factor that is $0$ there."
+      },
+      {
+       "w": "$x = \\tfrac23$, so $3x - 2 = 0$",
+       "r": "Multiply by $3$ to clear the fraction, then subtract $2$."
       },
       {
        "w": "$x = -5$, so $x + 5 = 0$",
@@ -753,7 +1127,18 @@ window.UNITS.a1={
       },
       {
        "w": "$(3x - 2)(x + 5) = 0$",
-       "r": "Multiply the factors."
+       "r": "Multiply the factors.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = 3x - 2$, $q = x + 5$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "Putting $x = \\tfrac23$ in gives $3x - 2 = 0$, and $x = -5$ gives $x + 5 = 0$."
       }
      ],
      "marks": 1
@@ -771,6 +1156,9 @@ window.UNITS.a1={
        "text": "$x^2 + 3x - 28 = 0$",
        "sol": [
         {
+         "p": "The coefficient of $x^2$ is $1$, so look for two numbers that multiply to the last term and add to the middle one."
+        },
+        {
          "w": "$7 \\times (-4) = -28$ and $7 + (-4) = 3$",
          "r": "Find two numbers with product $-28$ and sum $3$.",
          "m": ""
@@ -778,12 +1166,28 @@ window.UNITS.a1={
         {
          "w": "$(x + 7)(x - 4) = 0$",
          "r": "Use them to write the two factors.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 7$, $q = -4$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x + 7 = 0$ or $x - 4 = 0$",
          "r": "Set each factor equal to $0$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x + 7$, $q = x - 4$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = -7$ or $x = 4$",
@@ -796,6 +1200,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -10 8 -35 20 | fn x^2+3x-28 | pt -7,0 ne −7 | pt 4,0 nw 4]]",
          "c": ""
+        },
+        {
+         "k": "Substituting, $49 - 21 - 28 = 0$ and $16 + 12 - 28 = 0$."
         }
        ],
        "ans": "$x = -7$ or $x = 4$"
@@ -806,6 +1213,9 @@ window.UNITS.a1={
        "text": "$6x^2 = 15x$",
        "sol": [
         {
+         "p": "Both sides contain $x$. Do not divide by it: move everything to one side and take out what the terms share."
+        },
+        {
          "w": "$6x^2 - 15x = 0$",
          "r": "Subtract $15x$ from both sides so that one side is $0$.",
          "m": ""
@@ -813,12 +1223,28 @@ window.UNITS.a1={
         {
          "w": "$3x(2x - 5) = 0$",
          "r": "Take out the greatest common factor, $3x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$3$ with $x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$3x = 0$ or $2x - 5 = 0$",
          "r": "Set each factor equal to $0$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 3x$, $q = 2x - 5$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = 0$ or $x = \\tfrac52$",
@@ -827,6 +1253,9 @@ window.UNITS.a1={
         },
         {
          "n": "Dividing both sides by $x$ loses the solution $x = 0$."
+        },
+        {
+         "k": "At $x = \\tfrac52$ the sides are $6 \\times \\tfrac{25}{4} = 37.5$ and $15 \\times \\tfrac52 = 37.5$."
         }
        ],
        "ans": "$x = 0$ or $x = \\tfrac52$"
@@ -847,17 +1276,28 @@ window.UNITS.a1={
        "text": "Solve $6x^2 - 7x - 3 = 0$.",
        "sol": [
         {
+         "p": "The coefficient of $x^2$ is not $1$. Split the middle term so that the four terms factor in pairs, or use the quadratic formula."
+        },
+        {
          "h": "Method 1: Split the middle term"
         },
         {
          "w": "$6 \\times (-3) = -18$",
-         "r": "Multiply $a$ and $c$. Find two numbers with product $-18$ and sum $-7$: they are $-9$ and $2$.",
+         "r": "Multiply $6$ by $-3$. Find two numbers with product $-18$ and sum $-7$: they are $-9$ and $2$.",
          "m": ""
         },
         {
          "w": "$6x^2 - 9x + 2x - 3 = 0$",
          "r": "Replace $-7x$ with $-9x + 2x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$a = 6$, $b = -7$, $c = -3$, $p = -9$, $q = 2$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$3x(2x - 3) + 1(2x - 3) = 0$",
@@ -867,20 +1307,44 @@ window.UNITS.a1={
         {
          "w": "$(3x + 1)(2x - 3) = 0$",
          "r": "Take out the common bracket $2x - 3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the common bracket is $2x - 3$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "w": "$x = -\\tfrac13$ or $x = \\tfrac32$",
          "r": "Solve $3x + 1 = 0$ and $2x - 3 = 0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 3x + 1$, $q = 2x - 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "h": "Method 2: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{7 \\pm \\sqrt{(-7)^2 - 4(6)(-3)}}{2(6)}$",
-         "r": "Substitute $a = 6$, $b = -7$ and $c = -3$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{7 \\pm \\sqrt{(-7)^2 - 4(6)(-3)}}{2(6)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 6$, $b = -7$, $c = -3$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{7 \\pm \\sqrt{121}}{12} = \\dfrac{7 \\pm 11}{12}$",
@@ -893,8 +1357,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -2 3 -7 7 | fn 6x^2-7x-3 | pt -0.333,0 sw −⅓ | pt 1.5,0 se 3/2]]",
          "c": ""
+        },
+        {
+         "k": "The product of the solutions is $-\\tfrac13 \\times \\tfrac32 = -\\tfrac12$, the same as $\\tfrac{-3}{6}$."
         }
        ],
        "ans": "$x = -\\tfrac13$ or $x = \\tfrac32$"
@@ -905,9 +1375,20 @@ window.UNITS.a1={
        "text": "Solve $(x - 1)(x + 6) = 18$.",
        "sol": [
         {
+         "p": "The brackets multiply to $18$, not $0$. Expand, make one side $0$, and only then factor."
+        },
+        {
          "w": "$x^2 + 6x - x - 6 = 18$",
-         "r": "Expand the left side. The right side is not $0$, so the factors cannot be used yet.",
-         "m": ""
+         "r": "Expand the left side.",
+         "m": "",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each term of one bracket times each term of the other"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x^2 + 5x - 24 = 0$",
@@ -917,19 +1398,38 @@ window.UNITS.a1={
         {
          "w": "$(x + 8)(x - 3) = 0$",
          "r": "Find two numbers with product $-24$ and sum $5$: they are $8$ and $-3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 8$, $q = -3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = -8$ or $x = 3$",
          "r": "Set each factor equal to $0$ and solve.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x + 8$, $q = x - 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
-         "n": "Setting $x - 1 = 18$ and $x + 6 = 18$ is a common error. The zero-product property needs $0$ on one side."
+         "n": "Setting $x - 1 = 18$ and $x + 6 = 18$ is a common error. The zero product property needs $0$ on one side."
         },
         {
          "f": "[[plot -11 6 -16 24 | fn (x-1)(x+6) | dash 0,18 | pt -8,18 sw −8 | pt 3,18 se 3]]",
          "c": ""
+        },
+        {
+         "k": "In the original, $(-9)(-2) = 18$ and $(2)(9) = 18$."
         }
        ],
        "ans": "$x = -8$ or $x = 3$"
@@ -950,9 +1450,20 @@ window.UNITS.a1={
        "text": "Find $k$.",
        "sol": [
         {
+         "p": "\"Solution\" means that $x = 4$ makes the equation true. Put it in, and only $k$ is left unknown."
+        },
+        {
          "w": "$2(4)^2 + k(4) - 12 = 0$",
-         "r": "A solution makes the equation true, so substitute $x = 4$.",
-         "m": "M1"
+         "r": "Substitute $x = 4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "the value is $x = 4$"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
         },
         {
          "w": "$32 + 4k - 12 = 0$",
@@ -968,6 +1479,9 @@ window.UNITS.a1={
          "w": "$k = -5$",
          "r": "Divide both sides by $4$.",
          "m": "A1"
+        },
+        {
+         "k": "With $k = -5$ the left side at $x = 4$ is $32 - 20 - 12 = 0$."
         }
        ],
        "ans": "$k = -5$"
@@ -978,30 +1492,63 @@ window.UNITS.a1={
        "text": "Find the other solution.",
        "sol": [
         {
+         "p": "One solution is known, so one factor is known. The other factor, or the product of the solutions, gives the rest."
+        },
+        {
          "h": "Method 1: Factor"
         },
         {
          "w": "$2x^2 - 5x - 12 = (x - 4)(2x + 3)$",
-         "r": "$x = 4$ is a solution, so $x - 4$ is a factor. The other factor must start with $2x$ and end with $-12 \\div (-4) = 3$.",
-         "m": "M1"
+         "r": "$x = 4$ is a solution, so $x - 4$ is a factor. The other factor starts with $2x$ and ends with $-12 \\div (-4) = 3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 4$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$2x + 3 = 0$, so $x = -\\tfrac32$",
          "r": "Set the other factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 4$, $q = 2x + 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
-         "h": "Method 2: Product of the roots"
+         "h": "Method 2: Product of the solutions"
         },
         {
-         "w": "$4 \\times r = \\dfrac{c}{a} = \\dfrac{-12}{2} = -6$",
-         "r": "The solutions of $ax^2 + bx + c = 0$ multiply to $\\tfrac{c}{a}$. Call the other solution $r$.",
-         "m": "M1"
+         "w": "$4 \\times r = \\dfrac{-12}{2} = -6$",
+         "r": "Call the other solution $r$. The product of the two solutions is fixed by the equation.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "$a = 2$, $c = -12$, and one solution is $4$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
         },
         {
          "w": "$r = \\dfrac{-6}{4} = -\\tfrac32$",
          "r": "Divide by $4$.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Substituting, $2\\left(\\tfrac94\\right) - 5\\left(-\\tfrac32\\right) - 12 = 4.5 + 7.5 - 12 = 0$."
         }
        ],
        "ans": "$x = -\\tfrac32$"
@@ -1012,24 +1559,46 @@ window.UNITS.a1={
        "text": "Hence solve $2(y^2)^2 - 5y^2 - 12 = 0$ for real $y$.",
        "sol": [
         {
+         "p": "\"Hence\" means use the work above. This is the same quadratic with $y^2$ standing where $x$ stood."
+        },
+        {
          "w": "$2x^2 - 5x - 12 = 0$ with $x = y^2$",
-         "r": "\"Hence\" means use the earlier parts. The new equation is the same quadratic with $y^2$ in place of $x$.",
+         "r": "Put $x$ for $y^2$.",
          "m": "M1"
         },
         {
          "w": "$y^2 = 4$ or $y^2 = -\\tfrac32$",
-         "r": "Put $y^2$ equal to each solution from part (b).",
+         "r": "Set $y^2$ equal to each solution of that quadratic.",
          "m": ""
         },
         {
          "w": "$y^2 = -\\tfrac32$ has no real solution",
-         "r": "The square of a real number is never negative.",
-         "m": "R1"
+         "r": "Reject this one.",
+         "m": "R1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = y$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "w": "$y = \\pm\\sqrt4 = \\pm 2$",
          "r": "Take both square roots of $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$x$ is $y$ here, and $a = 4$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "k": "Both values give $2(16) - 5(4) - 12 = 0$, because $(\\pm 2)^4 = 16$."
         }
        ],
        "ans": "$y = \\pm 2$"
@@ -1062,17 +1631,20 @@ window.UNITS.a1={
       {
        "t": "$5$",
        "fb": "Square the half as well: $5^2 = 25$.",
-       "ok": false
+       "ok": false,
+       "y": "Halved the coefficient but did not square the half."
       },
       {
        "t": "$-25$",
        "fb": "A square is never negative: $(-5)^2 = 25$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept a minus sign after squaring a negative number."
       },
       {
        "t": "$100$",
        "fb": "Halve the coefficient before you square it.",
-       "ok": false
+       "ok": false,
+       "y": "Squared $-10$ without halving it first."
       },
       {
        "t": "$25$",
@@ -1082,20 +1654,30 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Completing the square means finding the number that turns $x^2 - 10x$ into a bracket squared. It comes from the number in front of $x$."
+      },
+      {
        "f": "[[area x −5 | x −5 | x² −5x ; −5x 25]]",
        "c": "The missing corner of the square is (−5)² = 25."
       },
       {
        "w": "$\\dfrac{-10}{2} = -5$ and $(-5)^2 = 25$",
-       "r": "Halve the coefficient of $x$, then square it."
+       "r": "Halve the coefficient of $x$, then square it.",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = -10$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
       },
       {
        "w": "$x^2 - 10x + 25 = (x - 5)^2$",
        "r": "Add $25$. The half, $-5$, goes inside the bracket."
       },
       {
-       "w": "$(x - 5)^2 = x^2 - 5x - 5x + 25$",
-       "r": "Check by expanding."
+       "k": "Expanding, $(x - 5)^2 = x^2 - 10x + 25$, which starts with $x^2 - 10x$."
       }
      ],
      "marks": 1
@@ -1109,12 +1691,14 @@ window.UNITS.a1={
       {
        "t": "$(-6, 7)$",
        "fb": "The $-2$ stretches and reflects the graph. It does not move the vertex.",
-       "ok": false
+       "ok": false,
+       "y": "Used $a$ to change the $x$-coordinate."
       },
       {
        "t": "$(-3, -7)$",
        "fb": "The number added outside the square is $+7$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the number outside the square as well."
       },
       {
        "t": "$(-3, 7)$",
@@ -1124,25 +1708,36 @@ window.UNITS.a1={
       {
        "t": "$(3, 7)$",
        "fb": "$x + 3 = 0$ when $x = -3$.",
-       "ok": false
+       "ok": false,
+       "y": "Read $x + 3$ as if the zero were at $3$."
       }
      ],
      "sol": [
+      {
+       "p": "The equation is already in vertex form. The work is in reading the sign inside the bracket correctly."
+      },
       {
        "f": "[[plot -6 2 -8 9 | fn -2(x+3)^2+7 | grid | pt -3,7 n (−3, 7)]]",
        "c": ""
       },
       {
-       "w": "$y = a(x - h)^2 + k$ has vertex $(h, k)$",
-       "r": "Compare the equation with vertex form."
-      },
-      {
        "w": "$y = -2\\big(x - (-3)\\big)^2 + 7$",
-       "r": "Write $x + 3$ as $x - (-3)$, so $h = -3$ and $k = 7$."
+       "r": "Write $x + 3$ as $x - (-3)$.",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$a = -2$, $h = -3$, $k = 7$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
       },
       {
        "w": "Vertex $(-3, 7)$",
        "r": "Write the coordinates."
+      },
+      {
+       "k": "At $x = -3$ the value is $7$, while $x = -2$ and $x = -4$ both give $5$."
       }
      ],
      "marks": 1
@@ -1161,31 +1756,56 @@ window.UNITS.a1={
       {
        "t": "The number inside should be $64$",
        "fb": "Half of $8$ is $4$, and $4^2 = 16$.",
-       "ok": false
+       "ok": false,
+       "y": "Halved $8$ wrongly before squaring."
       },
       {
        "t": "They should add $16$, not subtract it",
        "fb": "Adding $48$ inside must be balanced by subtracting $48$ outside.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the sign was wrong, when the amount to take away is what needs changing."
       },
       {
        "t": "The $7$ should also be divided by $3$",
        "fb": "The $7$ was left outside the bracket, so it does not change.",
-       "ok": false
+       "ok": false,
+       "y": "Divided a term that was never put inside the bracket."
       }
      ],
      "sol": [
       {
+       "p": "Watch the $3$ outside the bracket: whatever is added inside is multiplied by it."
+      },
+      {
        "w": "$3x^2 + 24x + 7 = 3(x^2 + 8x) + 7$",
-       "r": "Take $3$ out of the first two terms."
+       "r": "Take $3$ out of the first two terms.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$3$, taken from the $x$-terms only"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$3(x^2 + 8x + 16) + 7 - 3(16)$",
-       "r": "Adding $16$ inside the bracket adds $3 \\times 16 = 48$ in total, so subtract $48$."
+       "r": "Adding $16$ inside adds $3 \\times 16 = 48$ in total, so subtract $48$.",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = 8$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
       },
       {
        "w": "$3(x + 4)^2 - 41$",
        "r": "Write the square and combine $7 - 48 = -41$."
+      },
+      {
+       "k": "At $x = 0$ the result is $3(16) - 41 = 7$, the same as the original."
       }
      ],
      "marks": 1
@@ -1199,12 +1819,14 @@ window.UNITS.a1={
       {
        "t": "$f(x) = 0$ has two real solutions",
        "fb": "The least value is $4$, so $f$ never reaches $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that a least value of $4$ keeps the graph above the axis."
       },
       {
        "t": "The least value of $f$ is $2$",
        "fb": "$2$ is the $x$-value where the least value happens.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the input where the minimum happens instead of the minimum."
       },
       {
        "t": "The least value of $f$ is $4$",
@@ -1214,17 +1836,29 @@ window.UNITS.a1={
       {
        "t": "The greatest value of $f$ is $4$",
        "fb": "The coefficient $3$ is positive, so the graph opens upward.",
-       "ok": false
+       "ok": false,
+       "y": "Took the vertex to be a highest point although the parabola opens upward."
       }
      ],
      "sol": [
+      {
+       "p": "In this form the squared part can never be negative. That tells you the smallest or largest value straight away."
+      },
       {
        "f": "[[plot -1 5 -2 14 | fn 3(x-2)^2+4 | pt 2,4 s (2, 4)]]",
        "c": "The lowest point has height 4."
       },
       {
        "w": "$(x - 2)^2 \\ge 0$",
-       "r": "A square is never negative."
+       "r": "A square is never negative.",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "$u = x - 2$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
       },
       {
        "w": "$3(x - 2)^2 + 4 \\ge 4$",
@@ -1232,7 +1866,18 @@ window.UNITS.a1={
       },
       {
        "w": "$f(2) = 3(0)^2 + 4 = 4$",
-       "r": "The least value, $4$, happens at the vertex, where $x = 2$."
+       "r": "The least value, $4$, happens where $x = 2$.",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$a = 3$, $h = 2$, $k = 4$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "A step either side of $x = 2$ is higher: $f(1) = 7$ and $f(3) = 7$."
       }
      ],
      "marks": 1
@@ -1250,18 +1895,29 @@ window.UNITS.a1={
        "text": "Solve $x^2 + 8x + 5 = 0$. Give exact answers.",
        "sol": [
         {
+         "p": "\"Exact\" rules out decimals, and no whole numbers multiply to $5$ and add to $8$. Make the left side a perfect square."
+        },
+        {
          "f": "[[area x 4 | x 4 | x² 4x ; 4x 16]]",
          "c": "x² + 8x needs 16 more to be a complete square."
         },
         {
          "w": "$x^2 + 8x = -5$",
-         "r": "Subtract $5$ from both sides, so only the $x$-terms are on the left.",
+         "r": "Subtract $5$ from both sides.",
          "m": ""
         },
         {
          "w": "$x^2 + 8x + 16 = -5 + 16$",
          "r": "Halve $8$ and square it: $4^2 = 16$. Add $16$ to **both** sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 8$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$(x + 4)^2 = 11$",
@@ -1270,8 +1926,16 @@ window.UNITS.a1={
         },
         {
          "w": "$x + 4 = \\pm\\sqrt{11}$",
-         "r": "Take the square root of both sides. Include both signs.",
-         "m": ""
+         "r": "Take the square root of both sides.",
+         "m": "",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$x$ is $x + 4$ here, and $a = 11$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = -4 \\pm \\sqrt{11}$",
@@ -1280,6 +1944,9 @@ window.UNITS.a1={
         },
         {
          "n": "The answer must be exact. Decimals such as $-0.683$ do not earn the final A1."
+        },
+        {
+         "k": "The two solutions add to $-8$, which is what the $8x$ term requires."
         }
        ],
        "ans": "$x = -4 \\pm \\sqrt{11}$"
@@ -1290,25 +1957,52 @@ window.UNITS.a1={
        "text": "Write down the vertex of $y = x^2 + 8x + 5$.",
        "sol": [
         {
+         "p": "\"Write down\" means that little work is needed: part (a) already made the square."
+        },
+        {
          "h": "Method 1: Vertex form"
         },
         {
          "w": "$y = x^2 + 8x + 16 - 16 + 5 = (x + 4)^2 - 11$",
-         "r": "Complete the square as in part (a), and keep every term on the same side.",
-         "m": ""
+         "r": "Add and subtract $16$ on the same side.",
+         "m": "",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 8$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "Vertex $(-4, -11)$",
-         "r": "In $y = (x - h)^2 + k$ the vertex is $(h, k)$.",
-         "m": "A1"
+         "r": "Read the vertex from the completed square.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = 1$, $h = -4$, $k = -11$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "h": "Method 2: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{8}{2(1)} = -4$",
-         "r": "Find the $x$-coordinate with $a = 1$ and $b = 8$.",
-         "m": ""
+         "w": "$x = -\\dfrac{8}{2(1)} = -4$",
+         "r": "Find the $x$-coordinate.",
+         "m": "",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = 1$, $b = 8$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$y = (-4)^2 + 8(-4) + 5 = 16 - 32 + 5 = -11$, so the vertex is $(-4, -11)$",
@@ -1316,8 +2010,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -10 2 -13 8 | fn x^2+8x+5 | pt -4,-11 s (−4, −11)]]",
          "c": ""
+        },
+        {
+         "k": "A step to each side is higher than $-11$: at $x = -3$ and at $x = -5$ the value is $-10$."
         }
        ],
        "ans": "$(-4, -11)$"
@@ -1338,17 +2038,36 @@ window.UNITS.a1={
        "text": "Write $f(x)$ in the form $a(x - h)^2 + k$.",
        "sol": [
         {
+         "p": "The form asked for has a square with nothing but $x$ inside, so first take the $-3$ out of the $x$-terms."
+        },
+        {
          "h": "Method 1: Complete the square"
         },
         {
          "w": "$f(x) = -3(x^2 - 6x) - 20$",
          "r": "Take $-3$ out of the first two terms only.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "read from right to left, with $-3$ outside"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$f(x) = -3(x^2 - 6x + 9 - 9) - 20$",
          "r": "Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$ inside the bracket.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -6$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$f(x) = -3(x - 3)^2 + 27 - 20$",
@@ -1364,9 +2083,17 @@ window.UNITS.a1={
          "h": "Method 2: Find the vertex first"
         },
         {
-         "w": "$h = -\\dfrac{b}{2a} = -\\dfrac{18}{2(-3)} = 3$",
-         "r": "The vertex $(h, k)$ is on the axis of symmetry. Substitute $a = -3$ and $b = 18$.",
-         "m": "M1"
+         "w": "$h = -\\dfrac{18}{2(-3)} = 3$",
+         "r": "The vertex $(h, k)$ is on the axis of symmetry.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -3$, $b = 18$, and $h$ is its $x$-value"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$k = f(3) = -3(3)^2 + 18(3) - 20 = -27 + 54 - 20 = 7$",
@@ -1375,8 +2102,22 @@ window.UNITS.a1={
         },
         {
          "w": "$f(x) = -3(x - 3)^2 + 7$",
-         "r": "Write $a(x - h)^2 + k$. The value of $a$ is the same in both forms.",
-         "m": "A1"
+         "r": "Put the values into the form. The number in front stays $-3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = -3$, $h = 3$, $k = 7$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "At $x = 0$ the new form gives $-3(9) + 7 = -20$, which matches the original."
         }
        ],
        "ans": "$f(x) = -3(x - 3)^2 + 7$"
@@ -1387,14 +2128,33 @@ window.UNITS.a1={
        "text": "State the range of $f$.",
        "sol": [
         {
-         "w": "$a = -3 < 0$, so the vertex $(3, 7)$ is the highest point",
+         "p": "The range is the set of outputs. For a parabola it starts or stops at the vertex, so ask which way it opens."
+        },
+        {
+         "w": "$-3 < 0$, so the vertex $(3, 7)$ is the highest point",
          "r": "The graph opens downward.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Which way a parabola opens",
+           "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+           "$a = -3$"
+          ]
+         ],
+         "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
         },
         {
          "w": "$f(x) \\le 7$",
          "r": "Every output is $7$ or less.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "the range is about the outputs $f(x)$"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
         },
         {
          "n": "$y \\le 7$ is also accepted."
@@ -1402,6 +2162,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -1 7 -10 9 | fn -3(x-3)^2+7 | pt 3,7 n (3, 7)]]",
          "c": "The graph is never above y = 7."
+        },
+        {
+         "k": "Two sample outputs are below the limit: $f(0) = -20$ and $f(5) = -5$."
         }
        ],
        "ans": "$f(x) \\le 7$"
@@ -1411,6 +2174,9 @@ window.UNITS.a1={
        "marks": 2,
        "text": "Solve $f(x) = 0$. Give exact answers.",
        "sol": [
+        {
+         "p": "Part (a) gives $x$ only once in $f(x)$, so it can be undone step by step. \"Exact\" means keep the root."
+        },
         {
          "h": "Method 1: Use the vertex form"
         },
@@ -1422,7 +2188,15 @@ window.UNITS.a1={
         {
          "w": "$x - 3 = \\pm\\sqrt{\\tfrac73}$",
          "r": "Take both square roots.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$x$ is $x - 3$ here, and $a = \\tfrac73$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = 3 \\pm \\sqrt{\\tfrac73}$",
@@ -1434,16 +2208,38 @@ window.UNITS.a1={
         },
         {
          "w": "$x = \\dfrac{-18 \\pm \\sqrt{18^2 - 4(-3)(-20)}}{2(-3)} = \\dfrac{-18 \\pm \\sqrt{84}}{-6}$",
-         "r": "Substitute $a = -3$, $b = 18$ and $c = -20$. Here $324 - 240 = 84$.",
-         "m": "M1"
+         "r": "Substitute. Here $324 - 240 = 84$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -3$, $b = 18$, $c = -20$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-18 \\pm 2\\sqrt{21}}{-6} = 3 \\mp \\dfrac{\\sqrt{21}}{3}$",
          "r": "Use $\\sqrt{84} = 2\\sqrt{21}$, then divide both terms by $-6$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$\\sqrt{84} = \\sqrt4 \\cdot \\sqrt{21}$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "h": "Then"
         },
         {
          "n": "The two answers are equal: $\\sqrt{\\tfrac73} = \\sqrt{\\tfrac{21}{9}} = \\tfrac{\\sqrt{21}}{3}$."
+        },
+        {
+         "k": "The solutions add to $6$, twice the axis value $3$."
         }
        ],
        "ans": "$x = 3 \\pm \\sqrt{\\tfrac73}$, which is $3 \\pm \\tfrac{\\sqrt{21}}{3}$"
@@ -1464,12 +2260,23 @@ window.UNITS.a1={
        "text": "Find the vertex in terms of $p$.",
        "sol": [
         {
+         "p": "Treat $p$ as a fixed number and complete the square, or use the axis of symmetry. The answer will contain $p$."
+        },
+        {
          "h": "Method 1: Complete the square"
         },
         {
          "w": "$f(x) = x^2 - 2px + p^2 - p^2 + p + 6$",
          "r": "Half of $-2p$ is $-p$, and $(-p)^2 = p^2$. Add and subtract $p^2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -2p$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$f(x) = (x - p)^2 - p^2 + p + 6$",
@@ -1478,16 +2285,32 @@ window.UNITS.a1={
         },
         {
          "w": "Vertex $(p, \\; -p^2 + p + 6)$",
-         "r": "Compare with $(x - h)^2 + k$.",
-         "m": "A1"
+         "r": "Read the vertex.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex form",
+           "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+           "$a = 1$, $h = p$, $k = -p^2 + p + 6$"
+          ]
+         ],
+         "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
         },
         {
          "h": "Method 2: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-2p}{2(1)} = p$",
-         "r": "Substitute $a = 1$ and $b = -2p$.",
-         "m": "M1"
+         "w": "$x = -\\dfrac{-2p}{2(1)} = p$",
+         "r": "Find the axis of symmetry.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = 1$, $b = -2p$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$f(p) = p^2 - 2p(p) + p + 6 = -p^2 + p + 6$",
@@ -1498,6 +2321,12 @@ window.UNITS.a1={
          "w": "Vertex $(p, \\; -p^2 + p + 6)$",
          "r": "Write both coordinates.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "With $p = 1$ the function is $x^2 - 2x + 7 = (x - 1)^2 + 6$, and the formula gives $(1, 6)$."
         }
        ],
        "ans": "$(p, \\; -p^2 + p + 6)$"
@@ -1508,30 +2337,65 @@ window.UNITS.a1={
        "text": "Find the values of $p$ for which the vertex is on the $x$-axis.",
        "sol": [
         {
+         "p": "A point is on the $x$-axis when its height is $0$. Use the $y$-coordinate found in part (a)."
+        },
+        {
          "h": "Method 1: Use the vertex"
         },
         {
          "w": "$-p^2 + p + 6 = 0$",
-         "r": "A point on the $x$-axis has $y$-coordinate $0$.",
-         "m": "M1"
+         "r": "Set the $y$-coordinate of the vertex to $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Intercepts",
+           "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+           "on the $x$-axis the height is $0$"
+          ]
+         ],
+         "y": "Every point on an axis has no distance from that axis."
         },
         {
          "w": "$p^2 - p - 6 = 0$, so $(p - 3)(p + 2) = 0$",
          "r": "Multiply both sides by $-1$, then factor.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "the numbers are $-3$ and $2$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$p = 3$ or $p = -2$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $p - 3$ and $p + 2$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "h": "Method 2: Discriminant"
         },
         {
          "w": "$(-2p)^2 - 4(1)(p + 6) = 0$",
-         "r": "The vertex is on the $x$-axis when $f(x) = 0$ has one repeated solution, so $b^2 - 4ac = 0$.",
-         "m": "M1"
+         "r": "The vertex is on the $x$-axis when $f(x) = 0$ has one repeated solution.",
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant",
+           "$b^2 - 4ac = 0$ gives one repeated root",
+           "$a = 1$, $b = -2p$, and the constant term is $p + 6$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts $\\sqrt{b^2 - 4ac}$. If that is $0$, both roots are the same."
         },
         {
          "w": "$4p^2 - 4p - 24 = 0$, so $p^2 - p - 6 = 0$",
@@ -1544,8 +2408,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -6 7 -2 10 | fn (x-3)^2 | fd (x+2)^2 | pt 3,0 s (3, 0) | pt -2,0 s (−2, 0)]]",
          "c": "The graphs for p = 3 (solid) and p = −2 (dashed)."
+        },
+        {
+         "k": "With $p = 3$ the function is $x^2 - 6x + 9$, and with $p = -2$ it is $x^2 + 4x + 4$. Both are perfect squares."
         }
        ],
        "ans": "$p = 3$ or $p = -2$"
@@ -1556,30 +2426,63 @@ window.UNITS.a1={
        "text": "As $p$ changes, what is the greatest possible $y$-coordinate of the vertex?",
        "sol": [
         {
+         "p": "The height of the vertex, $-p^2 + p + 6$, is itself a quadratic in $p$ that opens downward. Find its highest point."
+        },
+        {
          "h": "Method 1: Complete the square in $p$"
         },
         {
          "w": "$-(p^2 - p) + 6 = -\\left(p - \\tfrac12\\right)^2 + \\tfrac14 + 6$",
-         "r": "The $y$-coordinate $-p^2 + p + 6$ is a quadratic in $p$. Halve $-1$ and square it: $\\tfrac14$.",
-         "m": "M1"
+         "r": "Halve $-1$ and square it: $\\tfrac14$. Keep the minus sign outside.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -1$, with $p$ as the variable"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "Greatest value $\\tfrac{25}{4}$, when $p = \\tfrac12$",
          "r": "The squared term is $0$ at best, which leaves $\\tfrac14 + 6$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = p - \\tfrac12$, and here it is subtracted"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "h": "Method 2: Axis of symmetry"
         },
         {
-         "w": "$p = -\\dfrac{b}{2a} = -\\dfrac{1}{2(-1)} = \\tfrac12$",
-         "r": "The quadratic in $p$ opens downward, so its greatest value is at its vertex.",
-         "m": "M1"
+         "w": "$p = -\\dfrac{1}{2(-1)} = \\tfrac12$",
+         "r": "The greatest value is at the vertex of this parabola.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -1$, $b = 1$, with $p$ as the variable"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$-\\left(\\tfrac12\\right)^2 + \\tfrac12 + 6 = -\\tfrac14 + \\tfrac24 + \\tfrac{24}{4} = \\tfrac{25}{4}$",
          "r": "Substitute $p = \\tfrac12$.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Nearby values give less: $p = 0$ and $p = 1$ both give a height of $6$, below $6.25$."
         }
        ],
        "ans": "$\\tfrac{25}{4}$"
@@ -1612,12 +2515,14 @@ window.UNITS.a1={
       {
        "t": "$a = 3$, $b = -2$, $c = 5$",
        "fb": "These are read before moving the terms. Both signs change when they cross over.",
-       "ok": false
+       "ok": false,
+       "y": "Read the values before moving the terms to one side."
       },
       {
        "t": "$a = 3$, $b = 5$, $c = -2$",
        "fb": "$b$ is the coefficient of $x$, not the first number on the right.",
-       "ok": false
+       "ok": false,
+       "y": "Gave $b$ and $c$ the values that belong to each other."
       },
       {
        "t": "$a = 3$, $b = 2$, $c = -5$",
@@ -1627,13 +2532,17 @@ window.UNITS.a1={
       {
        "t": "$a = 3$, $b = 2$, $c = 5$",
        "fb": "Moving $5$ to the left side makes it $-5$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved $5$ across without changing its sign."
       }
      ],
      "sol": [
       {
+       "p": "The formula only works when one side is $0$. Rearrange first, then read the numbers with their signs."
+      },
+      {
        "w": "$3x^2 = 5 - 2x$",
-       "r": "The formula needs the form $ax^2 + bx + c = 0$."
+       "r": "The equation is not yet in standard form."
       },
       {
        "w": "$3x^2 + 2x - 5 = 0$",
@@ -1641,7 +2550,18 @@ window.UNITS.a1={
       },
       {
        "w": "$a = 3$, $b = 2$, $c = -5$",
-       "r": "Read each coefficient with its sign."
+       "r": "Read each coefficient with its sign.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "match $3x^2 + 2x - 5$ with $ax^2 + bx + c$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "k": "The value $x = 1$ solves both forms: $3 = 5 - 2$, and $3 + 2 - 5 = 0$."
       }
      ],
      "marks": 1
@@ -1660,31 +2580,52 @@ window.UNITS.a1={
       {
        "t": "$36 - 16$ should be $36 + 16$",
        "fb": "$4ac = 4(1)(4) = 16$, and the formula subtracts it.",
-       "ok": false
+       "ok": false,
+       "y": "Changed a correct subtraction into an addition."
       },
       {
        "t": "The denominator should be $1$",
        "fb": "The denominator is $2a = 2$.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the denominator is $2a$, not $a$."
       },
       {
        "t": "$36$ should be $-36$",
        "fb": "$(-6)^2 = 36$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that squaring a negative number gives a negative one."
       }
      ],
      "sol": [
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ with $a = 1$, $b = -6$, $c = 4$",
-       "r": "Write the formula and the values first."
+       "p": "Write out the substitution with brackets and compare it piece by piece with what the student wrote."
       },
       {
        "w": "$x = \\dfrac{-(-6) \\pm \\sqrt{(-6)^2 - 4(1)(4)}}{2(1)} = \\dfrac{6 \\pm \\sqrt{20}}{2}$",
-       "r": "Substitute with brackets. The opposite of $-6$ is $+6$."
+       "r": "Substitute with brackets. The opposite of $-6$ is $+6$.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -6$, $c = 4$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$x = \\dfrac{6 \\pm 2\\sqrt5}{2} = 3 \\pm \\sqrt5$",
-       "r": "Use $\\sqrt{20} = 2\\sqrt5$, then divide both terms by $2$."
+       "r": "Use $\\sqrt{20} = 2\\sqrt5$, then divide both terms by $2$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt{20} = \\sqrt4 \\cdot \\sqrt5$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "The two correct solutions add to $6$, while the student's two would add to $-6$."
       }
      ],
      "marks": 1
@@ -1698,12 +2639,14 @@ window.UNITS.a1={
       {
        "t": "$x = \\tfrac{\\sqrt{10}}{3}$",
        "fb": "This is the distance from the axis to each solution.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the distance from the axis instead of the axis."
       },
       {
        "t": "$x = 4$",
        "fb": "The whole numerator is divided by $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the first number on top without dividing it by $3$."
       },
       {
        "t": "$x = \\tfrac43$",
@@ -1713,25 +2656,44 @@ window.UNITS.a1={
       {
        "t": "$x = -\\tfrac43$",
        "fb": "The value in front of $\\pm$ is $+\\tfrac43$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the value in front of $\\pm$."
       }
      ],
      "sol": [
+      {
+       "p": "The formula is the axis of symmetry plus or minus a distance. Split the given solutions the same way."
+      },
       {
        "f": "[[plot -1 4 -5 6 | fn 3x^2-8x+2 | va 1.3333 | tag 1.3333,5 e x = 4/3 | pt 0.279,0 sw | pt 2.387,0 se]]",
        "c": "The two roots are the same distance from the line x = 4/3."
       },
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = -\\dfrac{b}{2a} \\pm \\dfrac{\\sqrt{b^2 - 4ac}}{2a}$",
-       "r": "Split the formula into two fractions. The first is the axis of symmetry."
-      },
-      {
-       "w": "$x = \\tfrac43 \\pm \\tfrac{\\sqrt{10}}{3}$",
-       "r": "Split the given solutions in the same way."
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{10}}{3} = \\tfrac43 \\pm \\tfrac{\\sqrt{10}}{3}$",
+       "r": "Split the fraction into two parts.",
+       "rules": [
+        [
+         "Splitting a fraction",
+         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         "$p = 4$, the other term is $\\pm\\sqrt{10}$, and $r = 3$"
+        ]
+       ],
+       "y": "Dividing a sum by a number divides each part of the sum by it."
       },
       {
        "w": "$x = \\tfrac43$",
-       "r": "The solutions are the same distance on each side of this line."
+       "r": "Keep the part in front of $\\pm$. The solutions are the same distance on each side of it.",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "it is the part of the quadratic formula in front of $\\pm$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "k": "The average of the two solutions is $\\tfrac43$, because the two root terms cancel."
       }
      ],
      "marks": 1
@@ -1750,31 +2712,48 @@ window.UNITS.a1={
       {
        "t": "$4x^2 - 11x = 0$",
        "fb": "Take out the common factor $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that both terms contain $x$."
       },
       {
        "t": "$(x + 2)^2 = 13$",
        "fb": "Take square roots of both sides.",
-       "ok": false
+       "ok": false,
+       "y": "Did not see that the square is already made."
       },
       {
        "t": "$x^2 - 9x + 20 = 0$",
        "fb": "This factors quickly as $(x-4)(x-5)$.",
-       "ok": false
+       "ok": false,
+       "y": "Did not look for two numbers with product $20$ and sum $-9$."
       }
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = (-7)^2 - 4(5)(-4) = 49 + 80 = 129$",
-       "r": "Find the discriminant of $5x^2 - 7x - 4 = 0$."
+       "p": "Test each equation for a quick route: a common factor, a square already made, or whole-number factors."
+      },
+      {
+       "w": "$(-7)^2 - 4(5)(-4) = 49 + 80 = 129$",
+       "r": "Find the discriminant of $5x^2 - 7x - 4 = 0$.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 5$, $b = -7$, $c = -4$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$11^2 = 121$ and $12^2 = 144$",
-       "r": "$129$ is not a perfect square, so the quadratic does not factor with integers."
+       "r": "$129$ is not a perfect square, so there are no factors with whole numbers."
       },
       {
        "w": "$x = \\dfrac{7 \\pm \\sqrt{129}}{10}$",
-       "r": "The formula gives the exact solutions in one step."
+       "r": "Using it gives the exact solutions in one step."
+      },
+      {
+       "k": "The other three each have a shortcut: two factors, a square root on both sides, and a common factor."
       }
      ],
      "marks": 1
@@ -1792,12 +2771,23 @@ window.UNITS.a1={
        "text": "$x^2 + 5x + 2 = 0$",
        "sol": [
         {
+         "p": "No whole numbers multiply to $2$ and add to $5$, so factoring fails. Use the quadratic formula or complete the square."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
          "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ with $a = 1$, $b = 5$, $c = 2$",
          "r": "Write the formula and read the coefficients.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = 5$, $c = 2$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-5 \\pm \\sqrt{5^2 - 4(1)(2)}}{2(1)}$",
@@ -1806,7 +2796,7 @@ window.UNITS.a1={
         },
         {
          "w": "$x = \\dfrac{-5 \\pm \\sqrt{25 - 8}}{2} = \\dfrac{-5 \\pm \\sqrt{17}}{2}$",
-         "r": "Work out the number under the root. $17$ has no square factor, so the root cannot be simplified.",
+         "r": "Work out the number under the root. $17$ has no square factor.",
          "m": "A1"
         },
         {
@@ -1814,8 +2804,16 @@ window.UNITS.a1={
         },
         {
          "w": "$x^2 + 5x + \\tfrac{25}{4} = -2 + \\tfrac{25}{4}$",
-         "r": "Subtract $2$, then add $\\left(\\tfrac52\\right)^2 = \\tfrac{25}{4}$ to both sides.",
-         "m": "M1"
+         "r": "Subtract $2$, then add $\\left(\\tfrac52\\right)^2$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 5$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$\\left(x + \\tfrac52\\right)^2 = \\tfrac{17}{4}$",
@@ -1824,8 +2822,22 @@ window.UNITS.a1={
         },
         {
          "w": "$x = -\\tfrac52 \\pm \\tfrac{\\sqrt{17}}{2}$",
-         "r": "Take both square roots, with $\\sqrt4 = 2$, then subtract $\\tfrac52$.",
-         "m": "A1"
+         "r": "Take both square roots, then subtract $\\tfrac52$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$\\sqrt{\\tfrac{17}{4}} = \\dfrac{\\sqrt{17}}{\\sqrt4}$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "The two solutions add to $-5$, as $x^2 + 5x + 2$ requires."
         }
        ],
        "ans": "$x = \\dfrac{-5 \\pm \\sqrt{17}}{2}$"
@@ -1836,12 +2848,23 @@ window.UNITS.a1={
        "text": "$2x^2 - 4x - 5 = 0$",
        "sol": [
         {
+         "p": "This does not factor with whole numbers either. Keep the signs of $-4$ and $-5$ with their numbers."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-(-4) \\pm \\sqrt{(-4)^2 - 4(2)(-5)}}{2(2)}$",
-         "r": "Substitute $a = 2$, $b = -4$ and $c = -5$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-(-4) \\pm \\sqrt{(-4)^2 - 4(2)(-5)}}{2(2)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 2$, $b = -4$, $c = -5$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{4 \\pm \\sqrt{16 + 40}}{4} = \\dfrac{4 \\pm \\sqrt{56}}{4}$",
@@ -1851,7 +2874,15 @@ window.UNITS.a1={
         {
          "w": "$x = \\dfrac{4 \\pm 2\\sqrt{14}}{4}$",
          "r": "Take the square factor out: $\\sqrt{56} = \\sqrt4\\sqrt{14}$.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$56 = 4 \\times 14$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$x = \\dfrac{2 \\pm \\sqrt{14}}{2}$",
@@ -1869,12 +2900,23 @@ window.UNITS.a1={
         {
          "w": "$x^2 - 2x + 1 = \\tfrac52 + 1$, so $(x - 1)^2 = \\tfrac72$",
          "r": "Add $(-1)^2 = 1$ to both sides.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -2$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$x = 1 \\pm \\sqrt{\\tfrac72} = 1 \\pm \\tfrac{\\sqrt{14}}{2}$",
-         "r": "Take both square roots. Multiply the top and bottom of $\\tfrac72$ by $2$ to get $\\tfrac{14}{4}$.",
+         "r": "Take both square roots. Multiply top and bottom of $\\tfrac72$ by $2$ to get $\\tfrac{14}{4}$.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
         },
         {
          "n": "Divide **every** term of the numerator. $\\tfrac{4 \\pm 2\\sqrt{14}}{4}$ is not $1 \\pm 2\\sqrt{14}$."
@@ -1882,6 +2924,9 @@ window.UNITS.a1={
         {
          "f": "[[plot -2 4 -8 8 | fn 2x^2-4x-5 | pt -0.871,0 sw −0.871 | pt 2.871,0 se 2.87]]",
          "c": ""
+        },
+        {
+         "k": "The decimals $-0.871$ and $2.871$ multiply to $-2.5$, the same as $-5 \\div 2$."
         }
        ],
        "ans": "$x = \\dfrac{2 \\pm \\sqrt{14}}{2}$"
@@ -1902,9 +2947,20 @@ window.UNITS.a1={
        "text": "",
        "sol": [
         {
+         "p": "The unknown is in two denominators. Clear both at once, and the equation turns into a quadratic."
+        },
+        {
          "w": "$x(x + 2) \\cdot \\dfrac1x + x(x + 2) \\cdot \\dfrac{1}{x + 2} = 3x(x + 2)$",
          "r": "Multiply every term by the common denominator $x(x + 2)$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Least common denominator",
+           "multiply every term by the smallest number that all the denominators divide into",
+           "the denominators are $x$ and $x + 2$"
+          ]
+         ],
+         "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
         },
         {
          "w": "$(x + 2) + x = 3x^2 + 6x$",
@@ -1917,9 +2973,17 @@ window.UNITS.a1={
          "m": ""
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(3)(-2)}}{2(3)}$",
-         "r": "Substitute $a = 3$, $b = 4$ and $c = -2$ into the quadratic formula.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-4 \\pm \\sqrt{4^2 - 4(3)(-2)}}{2(3)}$",
+         "r": "Substitute into the quadratic formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 3$, $b = 4$, $c = -2$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-4 \\pm \\sqrt{40}}{6} = \\dfrac{-4 \\pm 2\\sqrt{10}}{6}$",
@@ -1933,8 +2997,19 @@ window.UNITS.a1={
         },
         {
          "w": "Neither value is $0$ or $-2$, so both are valid",
-         "r": "$x = 0$ and $x = -2$ would make a denominator $0$, so check for them.",
-         "m": "R1"
+         "r": "Compare with the values that make a denominator $0$.",
+         "m": "R1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           "$x = 0$ and $x = -2$"
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+        },
+        {
+         "k": "With $x = 0.387$, $\\dfrac{1}{0.387} + \\dfrac{1}{2.387} = 3.00$ to 3 significant figures."
         }
        ],
        "ans": "$x = \\dfrac{-2 \\pm \\sqrt{10}}{3}$"
@@ -1955,6 +3030,9 @@ window.UNITS.a1={
        "text": "Show that $r + s = -\\dfrac{b}{a}$.",
        "sol": [
         {
+         "p": "The two solutions differ only in the sign of the root. Adding them should make the roots cancel."
+        },
+        {
          "w": "$r + s = \\dfrac{-b + \\sqrt{b^2 - 4ac}}{2a} + \\dfrac{-b - \\sqrt{b^2 - 4ac}}{2a}$",
          "r": "Write the sum of the two solutions.",
          "m": "M1"
@@ -1962,7 +3040,15 @@ window.UNITS.a1={
         {
          "w": "$= \\dfrac{-b + \\sqrt{b^2 - 4ac} - b - \\sqrt{b^2 - 4ac}}{2a}$",
          "r": "Add the numerators over the common denominator.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "the common denominator is $2a$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
         },
         {
          "w": "$= \\dfrac{-2b}{2a}$",
@@ -1973,6 +3059,9 @@ window.UNITS.a1={
          "w": "$= -\\dfrac{b}{a}$",
          "r": "Divide the top and bottom by $2$.",
          "m": "AG"
+        },
+        {
+         "k": "For $x^2 - 5x + 6 = 0$ the solutions $2$ and $3$ add to $5$, which is $-\\tfrac{-5}{1}$."
         }
        ],
        "ans": "$r + s = -\\dfrac{b}{a}$, as required"
@@ -1983,17 +3072,36 @@ window.UNITS.a1={
        "text": "Show that $rs = \\dfrac{c}{a}$.",
        "sol": [
         {
+         "p": "The two numerators have the form of a sum times a difference. That pattern removes the square roots."
+        },
+        {
          "h": "Method 1: Multiply the solutions"
         },
         {
          "w": "$rs = \\dfrac{\\left(-b + \\sqrt{b^2 - 4ac}\\right)\\left(-b - \\sqrt{b^2 - 4ac}\\right)}{(2a)(2a)}$",
          "r": "Multiply the numerators and the denominators.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying fractions",
+           "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+           "the two solutions are the two fractions"
+          ]
+         ],
+         "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them."
         },
         {
          "w": "$= \\dfrac{(-b)^2 - \\left(\\sqrt{b^2 - 4ac}\\right)^2}{4a^2}$",
-         "r": "Use $(m + n)(m - n) = m^2 - n^2$.",
-         "m": "A1"
+         "r": "Multiply the two numerators.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a$ here is $-b$, and $b$ here is $\\sqrt{b^2 - 4ac}$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$= \\dfrac{b^2 - (b^2 - 4ac)}{4a^2} = \\dfrac{4ac}{4a^2}$",
@@ -2010,8 +3118,16 @@ window.UNITS.a1={
         },
         {
          "w": "$ax^2 + bx + c = a(x - r)(x - s)$",
-         "r": "$r$ and $s$ are the solutions, so the quadratic has these factors.",
-         "m": "M1"
+         "r": "The quadratic has a factor for each solution.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "the zeros are $r$ and $s$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$= a\\left(x^2 - (r + s)x + rs\\right)$",
@@ -2027,6 +3143,12 @@ window.UNITS.a1={
          "w": "$rs = \\dfrac{c}{a}$",
          "r": "Divide both sides by $a$.",
          "m": "AG"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "For $x^2 - 5x + 6 = 0$ the solutions $2$ and $3$ multiply to $6$, which is $\\tfrac61$."
         }
        ],
        "ans": "$rs = \\dfrac{c}{a}$, as required"
@@ -2037,24 +3159,54 @@ window.UNITS.a1={
        "text": "Without solving $3x^2 - 12x + 5 = 0$, find $\\dfrac1r + \\dfrac1s$.",
        "sol": [
         {
+         "p": "\"Without solving\" points to parts (a) and (b). Rewrite the expression so that it uses only the sum and the product."
+        },
+        {
          "w": "$\\dfrac1r + \\dfrac1s = \\dfrac{s}{rs} + \\dfrac{r}{rs} = \\dfrac{r + s}{rs}$",
          "r": "Add the fractions over the common denominator $rs$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "the first is multiplied by $s$ and the second by $r$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
-         "w": "$r + s = -\\dfrac{b}{a} = -\\dfrac{-12}{3} = 4$",
-         "r": "Use part (a) with $a = 3$ and $b = -12$.",
-         "m": ""
+         "w": "$r + s = -\\dfrac{-12}{3} = 4$",
+         "r": "Find the sum of the solutions.",
+         "m": "",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "$a = 3$, $b = -12$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
         },
         {
-         "w": "$rs = \\dfrac{c}{a} = \\dfrac53$",
-         "r": "Use part (b) with $c = 5$.",
+         "w": "$rs = \\dfrac53$",
+         "r": "Find the product of the solutions, with $c = 5$.",
          "m": ""
         },
         {
          "w": "$\\dfrac{4}{5/3} = 4 \\times \\dfrac35 = \\dfrac{12}{5}$",
-         "r": "Dividing by a fraction is multiplying by its reciprocal.",
-         "m": "A1"
+         "r": "Divide the sum by the product.",
+         "m": "A1",
+         "rules": [
+          [
+           "Dividing fractions",
+           "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+           "divide $4$ by $\\tfrac53$"
+          ]
+         ],
+         "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
+        },
+        {
+         "k": "The solutions are about $0.473$ and $3.528$, and $\\tfrac{1}{0.473} + \\tfrac{1}{3.528} = 2.40$."
         }
        ],
        "ans": "$\\dfrac{12}{5}$"
