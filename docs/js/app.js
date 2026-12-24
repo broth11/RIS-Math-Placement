@@ -93,7 +93,8 @@ const steps = (L, marks) => `<ol class="steps">${L.map(s => s.p ? label('Plan', 
 // Each part of a solution opens with its answer. An answer that is a value stays in view while the working scrolls. Words, such as a reason, do not.
 const isValue = a => /\$|\d/.test(a) && !a.includes('[[') && (a.replace(/\$[^$]*\$/g, ' ').match(/[A-Za-z]{2,}/g) || []).length <= 3;
 const solution = (a, name, body, pin) => `<div class="flow"><div class="phead${pin ? ' pin' : ''}"><b>${name ? `Part (${name})` : 'Answer'}</b><span>${name ? '<small>Answer</small>' : ''}${a}</span></div>${body}</div><p class="ans"${name ? ` data-part="${name}"` : ''}>${a}</p>`;
-const mcAnswer = q => { const k = q.opts.findIndex(o => o.ok), t = q.opts[k].t; return 'ABCD'[k] + (isValue(t) ? `, ${inline(t)}` : ''); };
+const right = q => q.opts.find(o => o.ok).t;
+const mcAnswer = q => { const t = right(q), short = !t.includes('[[') && t.replace(/\$[^$]*\$/g, 'x').trim().split(/\s+/).length <= 9; return 'ABCD'[q.opts.findIndex(o => o.ok)] + (short ? `, ${inline(t)}` : ''); };
 const wrongs = q => q.opts.some(o => o.y) ? `<div class="wrongs">${more('What the wrong options show', `<ul>${q.opts.map((o, k) => o.y ? `<li><b>${'ABCD'[k]}</b><span>${inline(o.y)}</span></li>` : '').join('')}</ul>`)}</div>` : '';
 const typeset = r => {
   renderMathInElement(r, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false});
@@ -316,7 +317,7 @@ function show(i) {
   <section class="ws" tabindex="0" aria-label="${mc ? 'Options' : 'Parts'}${t ? '' : ' and solution'}">
    <div class="acts"><span class="tag">${mc ? q.kind : q.level}</span>${q.calc == null ? '' : `<span class="muted">${q.calc ? 'Calculator allowed' : 'No calculator'}</span>`}<span class="muted">${q.calc == null ? '' : '· '}${mc ? marks : `${q.parts.length} part${q.parts.length > 1 ? 's' : ''} · ${marks}`}${t && !mc ? '. Work on paper. You will mark it at the end.' : ''}</span><span class="sp"></span>${t || mc ? '' : `<span class="info key"><button id="key" aria-expanded="false" aria-controls="keytext" aria-label="What the mark letters mean">i</button><span id="keytext" hidden>The letters beside a step show what it earns.<span><b>M</b> method</span><span><b>A</b> answer</span><span><b>R</b> reason</span><span><b>AG</b> answer given in the question</span></span></span>`}${t || mk ? '' : '<button class="primary" id="sol" aria-expanded="false">Show solution</button>'}</div>
    ${mc ? row(0, 'Options', `<div class="ask"><div class="opts" role="group" aria-label="Options">${q.opts.map((o, k) => `<button class="opt" data-k="${k}" aria-pressed="false"><span class="l">${'ABCD'[k]}</span><span class="txt">${html(o.t)}</span></button>`).join('')}</div><div aria-live="polite" id="fb"></div></div>`,
-       solution(mcAnswer(q), '', steps(q.sol), true) + wrongs(q))
+       solution(mcAnswer(q), '', steps(q.sol), isValue(right(q))) + wrongs(q))
      : q.parts.map((p, k) => row(k, p.label ? `Part ${p.label}` : 'Question', `<div class="ask part"><span class="pl">${p.label ? `${p.label})` : ''}</span><div class="txt">${partText(p.text)}</div><span class="pm">[${p.marks}]</span></div>`,
          `${solution(inline(p.ans), p.label, steps(p.sol, true), isValue(p.ans))}${mk ? stepper(q, k) : ''}`)).join('')
        + (t || mk ? '' : `<div class="rate"><p>How did it go?</p>${[['right', 'Got it'], ['wrong', 'Not yet']].map(([k, n]) => `<button data-rate="${k}" aria-pressed="${D.q[q.id]?.s === k}">${n}</button>`).join('')}</div>`)}

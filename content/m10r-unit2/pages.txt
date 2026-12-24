@@ -285,18 +285,26 @@ Multiply, divide and raise powers when the exponents are fractions.
 @@mcq Common mistake
 What is $x^{1/2} \cdot x^{1/3}$?
 * $x^{5/6}$ :: Add the exponents: $\tfrac12 + \tfrac13 = \tfrac56$.
-- $x^{1/6}$ :: This multiplies the exponents.
-- $x^{2/5}$ :: Fractions need a common denominator.
-- $x^{2/6}$ :: This is not the sum of the fractions.
->> $\dfrac12 + \dfrac13 = \dfrac36 + \dfrac26$ || Same base, so add the exponents.
+- $x^{1/6}$ :: This multiplies the exponents. ::: Multiplied the exponents. Exponents are multiplied for a power of a power, not for a product.
+- $x^{2/5}$ :: Fractions need a common denominator. ::: Added the tops and the bottoms. Fractions need a common denominator first.
+- $x^{2/6}$ :: This is not the sum of the fractions. ::: Added the tops but multiplied the bottoms. The sum is $\tfrac36 + \tfrac26 = \tfrac56$.
+~plan Both factors have the base $x$ and are being multiplied, so only the exponents need combining.
+>> $x^{1/2} \cdot x^{1/3} = x^{1/2 + 1/3}$ || Keep the base and add the exponents.
+~rule Product rule | $a = x$, $m = 1/2$, $n = 1/3$
+~why $x^2 \cdot x^3$ is five factors of $x$, which is $x^5$. Fraction exponents follow the same rule.
+>> $x^{3/6 + 2/6} = x^{5/6}$ || Write both fractions over $6$, then add the numerators.
+~check Test $x = 64$: $\sqrt{64} \cdot \sqrt[3]{64} = 8 \times 4 = 32 = 2^5$, and $64^{5/6} = 2^5$.
 ?? R(1,2)+R(1,3)==R(5,6)
 @@mcq Key idea
 Which rule gives $(a^{m})^{n}$?
 * $a^{mn}$ :: A power of a power multiplies the exponents.
-- $a^{m+n}$ :: That is for $a^m \cdot a^n$.
-- $a^{m-n}$ :: That is for division.
-- $a^{m^n}$ :: The exponents do not stack this way.
->> $(a^m)^n = a^{mn}$ || Power of a power.
+- $a^{m+n}$ :: That is for $a^m \cdot a^n$. ::: Used the product case. $a^{m+n}$ is what $a^m \cdot a^n$ gives.
+- $a^{m-n}$ :: That is for division. ::: Used the quotient case. $a^{m-n}$ is what $a^m \div a^n$ gives.
+- $a^{m^n}$ :: The exponents do not stack this way. ::: Stacked the exponents. $(a^m)^n$ means $n$ copies of $a^m$, not $a$ to the power $m^n$.
+~plan Read $(a^m)^n$ as $n$ copies of $a^m$ multiplied together, then count the factors of $a$.
+>> $(a^m)^n = a^{mn}$ || Count $m$ factors of $a$ in each of the $n$ copies.
+~rule Power of a power
+~check Test small numbers: $(2^3)^2 = 8^2 = 64$, and $2^{3 \times 2} = 2^6 = 64$.
 @@mcq Conclusion
 Simplify $\dfrac{5^{7/4}}{5^{3/4}}$.
 * $5$ :: $\tfrac74 - \tfrac34 = 1$.
@@ -315,39 +323,65 @@ Simplify $\dfrac{5^{7/4}}{5^{3/4}}$.
 @@frq Basic | One rule at a time
 Simplify.
 (a) [2] $\dfrac{7^{1/3}}{7}$
->> $7^{1/3 - 1}$ || Subtract the exponents. || M1
->> $7^{-2/3} = \dfrac{1}{7^{2/3}}$ || Write with a positive exponent. || A1
+~plan The top and bottom share the base $7$. Remember that the bottom $7$ has a hidden exponent of $1$.
+>> $\dfrac{7^{1/3}}{7^1} = 7^{1/3 - 1}$ || Subtract the bottom exponent from the top one. || M1
+~rule Quotient rule | $a = 7$, $m = 1/3$, $n = 1$
+>> $7^{-2/3} = \dfrac{1}{7^{2/3}}$ || Move the power to the bottom to make the exponent positive. || A1
+~rule Negative exponent | $a = 7$, $n = 2/3$
+~check Multiply back: $\dfrac{1}{7^{2/3}} \times 7 = 7^{1 - 2/3} = 7^{1/3}$, the original top.
 = $\dfrac{1}{7^{2/3}}$
 ?? 7**R(1,3)/7==7**R(-2,3)
 (b) [2] $(9^{3/4})^{2/3}$
->> $9^{3/4 \times 2/3} = 9^{1/2}$ || Multiply the exponents. || M1
->> $3$ || Square root of $9$. || A1
+~plan One power sits inside another. Combine the two exponents before working out any root.
+>> $(9^{3/4})^{2/3} = 9^{3/4 \times 2/3} = 9^{1/2}$ || Multiply the exponents. || M1
+~rule Power of a power | $a = 9$, $m = 3/4$, $n = 2/3$
+>> $9^{1/2} = \sqrt{9} = 3$ || Read the exponent $\tfrac12$ as a square root. || A1
+~rule Rational exponent | $a = 9$, $m = 1$, $n = 2$
+~check Raise the answer to the power $\tfrac32$: $3^{3/2}$ and $9^{3/4}$ both equal $\sqrt{27}$.
 = $3$
 ?? (9**R(3,4))**R(2,3)==3
 @@frq On-level | Several rules
 (a) [3] Simplify $\dfrac{2^{2/3} \cdot 16^{2/3}}{4^{2/3}}$.
->> $2^{2/3} \cdot 2^{8/3}$ in the top, $2^{4/3}$ in the bottom || Write $16 = 2^4$ and $4 = 2^2$. || M1
->> $2^{10/3} \div 2^{4/3}$ || Add the exponents in the top. || M1
->> $2^2 = 4$ || Subtract the exponents. || A1
+~plan $16$ and $4$ are both powers of $2$. Rewrite them so every part has the same base.
+>> $16^{2/3} = 2^{8/3}$ and $4^{2/3} = 2^{4/3}$ || Write $16 = 2^4$ and $4 = 2^2$, then multiply the exponents. || M1
+~rule Power of a power | $(2^4)^{2/3}$ and $(2^2)^{2/3}$
+>> $2^{2/3} \cdot 2^{8/3} = 2^{10/3}$ || Add the exponents in the top. || M1
+~rule Product rule | $a = 2$, $m = 2/3$, $n = 8/3$
+>> $\dfrac{2^{10/3}}{2^{4/3}} = 2^2 = 4$ || Subtract the bottom exponent. || A1
+~rule Quotient rule | $a = 2$, $m = 10/3$, $n = 4/3$
+~check All three powers are the same, so combine the bases: $2 \times 16 \div 4 = 8$, and $8^{2/3} = 4$.
 = $4$
 ?? 2**R(2,3)*16**R(2,3)/4**R(2,3)==4
 (b) [3] Simplify $\left(27a^9b^{-6}\right)^{1/3}$ with no negative exponents. Assume $a, b > 0$.
->> $27^{1/3} a^{3} b^{-2}$ || Apply the power to each factor. || M1
->> $3a^3b^{-2}$ || $27^{1/3} = 3$. || A1
->> $\dfrac{3a^3}{b^2}$ || Move $b$ to the bottom. || A1
+~plan The outside exponent $\tfrac13$ applies to every factor inside the bracket: the number, $a^9$ and $b^{-6}$.
+>> $27^{1/3} \cdot (a^9)^{1/3} \cdot (b^{-6})^{1/3} = 27^{1/3} a^{3} b^{-2}$ || Give each factor the power $\tfrac13$. || M1
+~rule Power of a product | $n = 1/3$
+~rule Power of a power | $9 \times \tfrac13 = 3$ and $-6 \times \tfrac13 = -2$
+>> $3a^3b^{-2}$ || Take the cube root of $27$. || A1
+>> $\dfrac{3a^3}{b^2}$ || Move $b^{-2}$ to the bottom to make its exponent positive. || A1
+~rule Negative exponent | $a = b$, $n = 2$
+~check Cube the answer: $\left(\dfrac{3a^3}{b^2}\right)^3 = \dfrac{27a^9}{b^6}$, which is the expression inside the bracket.
 = $\dfrac{3a^3}{b^2}$
 ?? abs(float((27*2**9*3**-6)**(1/3)-3*8/9))<1e-9
 @@frq Advanced | Change the base
 (a) [3] Write $\dfrac{27^{m}}{9^{n}}$ as a single power of $3$.
->> $\dfrac{(3^3)^m}{(3^2)^n}$ || Write both bases as powers of $3$. || M1
->> $\dfrac{3^{3m}}{3^{2n}}$ || Multiply the exponents. || A1
->> $3^{3m - 2n}$ || Subtract the exponents. || A1
+~plan "A single power of $3$" is the clue: $27$ and $9$ are both powers of $3$.
+>> $\dfrac{27^m}{9^n} = \dfrac{(3^3)^m}{(3^2)^n}$ || Write both bases as powers of $3$. || M1
+>> $\dfrac{3^{3m}}{3^{2n}}$ || Multiply the exponents in the top and in the bottom. || A1
+~rule Power of a power | $(3^3)^m = 3^{3m}$ and $(3^2)^n = 3^{2n}$
+>> $3^{3m - 2n}$ || Subtract the bottom exponent from the top one. || A1
+~rule Quotient rule | $a = 3$, $m$ becomes $3m$, $n$ becomes $2n$
+~check Try $m = n = 1$: $\dfrac{27}{9} = 3$, and $3^{3 - 2} = 3$.
 = $3^{3m-2n}$
 ?? R(27**4,9**2)==3**(3*4-2*2)
 (b) [3] Simplify $\dfrac{(9k^6)^{3/2}}{3k^{-2}}$ with positive exponents, $k > 0$.
->> $9^{3/2} k^{9} = 27k^9$ || Raise each factor to the power. || M1
->> $\dfrac{27k^9}{3k^{-2}}$ || Keep the bottom as it is. || M1
->> $9k^{11}$ || Divide and subtract exponents: $9 - (-2) = 11$. || A1
+~plan The top is a power of a product, so expand it first. Then there is one number and one power of $k$ on each level.
+>> $(9k^6)^{3/2} = 9^{3/2} k^{9} = 27k^9$ || Give both factors the power $\tfrac32$. || M1
+~rule Power of a product | $a = 9$, $b = k^6$, $n = 3/2$
+>> $\dfrac{27k^9}{3k^{-2}}$ || Put this over the bottom, which is already simple. || M1
+>> $9k^{11}$ || Divide $27$ by $3$, and subtract the exponents: $9 - (-2) = 11$. || A1
+~rule Quotient rule | $a = k$, $m = 9$, $n = -2$
+~check Put $k = 1$ into the question and the answer: $9^{3/2} \div 3 = 27 \div 3 = 9$, and $9(1)^{11} = 9$.
 = $9k^{11}$
 ?? abs(float((9*1.5**6)**1.5/(3*1.5**-2)-9*1.5**11))<1e-6
 
@@ -356,56 +390,83 @@ Take out perfect powers and remove roots from denominators.
 @@mcq First step
 How should you start to simplify $\sqrt[3]{54}$?
 * Write $54 = 27 \times 2$ :: $27$ is a perfect cube.
-- Write $54 = 9 \times 6$ :: $9$ is a square, not a cube.
-- Divide $54$ by $3$ :: A root is not division.
-- Write $\sqrt[3]{54} = \sqrt{18}$ :: The index must stay $3$.
->> $\sqrt[3]{27 \cdot 2} = 3\sqrt[3]{2}$ || Look for the largest perfect cube.
+- Write $54 = 9 \times 6$ :: $9$ is a square, not a cube. ::: Chose a square factor. A cube root needs a factor that is a perfect cube.
+- Divide $54$ by $3$ :: A root is not division. ::: Divided by the index. Taking a cube root is not dividing by $3$.
+- Write $\sqrt[3]{54} = \sqrt{18}$ :: The index must stay $3$. ::: Changed the index. A cube root cannot be turned into a square root.
+~plan It is a cube root, so look inside $54$ for a factor that is a perfect cube.
+>> $54 = 27 \times 2$ || Split $54$ using $27 = 3^3$.
+>> $\sqrt[3]{27 \cdot 2} = \sqrt[3]{27} \cdot \sqrt[3]{2} = 3\sqrt[3]{2}$ || Take the root of each factor.
+~rule Product of roots | $n = 3$, $a = 27$, $b = 2$
+~check Cube the result: $\left(3\sqrt[3]{2}\right)^3 = 27 \times 2 = 54$.
 ?? cbrt(54)==3*cbrt(2)
 @@mcq Common mistake
 Simplify $\dfrac{1}{\sqrt{3}}$.
 * $\dfrac{\sqrt{3}}{3}$ :: Multiply top and bottom by $\sqrt3$.
-- $\dfrac{1}{3}$ :: Squaring only the bottom changes the value.
-- $\sqrt{3}$ :: That is three times too big.
-- $\dfrac{3}{\sqrt3}$ :: A radical is still in the denominator.
->> $\dfrac{1}{\sqrt3} \cdot \dfrac{\sqrt3}{\sqrt3} = \dfrac{\sqrt3}{3}$ || Multiply by a form of $1$.
+- $\dfrac{1}{3}$ :: Squaring only the bottom changes the value. ::: Squared only the bottom. That changes the value.
+- $\sqrt{3}$ :: That is three times too big. ::: Kept just $\sqrt{3}$, which is three times the correct value.
+- $\dfrac{3}{\sqrt3}$ :: A radical is still in the denominator. ::: Its value is $\sqrt{3}$, not $\dfrac{1}{\sqrt3}$, and there is still a root underneath.
+~plan A root in the bottom can be removed by multiplying top and bottom by that same root.
+>> $\dfrac{1}{\sqrt3} \cdot \dfrac{\sqrt3}{\sqrt3} = \dfrac{\sqrt3}{3}$ || Multiply by $\sqrt3$ over $\sqrt3$, which equals $1$.
+~why $\sqrt3 \cdot \sqrt3 = 3$, so the bottom loses its root while the value stays the same.
+~check Compare decimals: $\sqrt3 \approx 1.732$, and $1 \div 1.732$ and $1.732 \div 3$ are both about $0.577$.
+~skip rule: the step multiplies by a form of one
 ?? simplify(1/sqrt(3)-sqrt(3)/3)==0
 @@mcq Key idea
 What is the conjugate of $2 + \sqrt{7}$?
 * $2 - \sqrt{7}$ :: The product is a whole number.
-- $-2 - \sqrt{7}$ :: Both signs changed.
-- $\sqrt{7} + 2$ :: This is the same number.
-- $\dfrac{1}{2 + \sqrt7}$ :: This is the reciprocal.
->> $(2 + \sqrt7)(2 - \sqrt7) = 4 - 7 = -3$ || The difference of squares removes the root.
+- $-2 - \sqrt{7}$ :: Both signs changed. ::: Changed both signs. A conjugate changes only the sign between the two terms.
+- $\sqrt{7} + 2$ :: This is the same number. ::: Only swapped the order. Addition in either order is the same number.
+- $\dfrac{1}{2 + \sqrt7}$ :: This is the reciprocal. ::: Wrote the reciprocal, which is a different idea from a conjugate.
+~plan A conjugate is chosen so that multiplying removes the root. Keep both terms and change the sign between them.
+>> $2 - \sqrt7$ || Change the middle sign of $2 + \sqrt7$.
+>> $(2 + \sqrt7)(2 - \sqrt7) = 4 - 7 = -3$ || Multiply the pair to see that no root is left.
+~rule Difference of squares | $a = 2$, $b = \sqrt7$
+~skip check: the product in the last step is the test
 ?? expand((2+sqrt(7))*(2-sqrt(7)))==-3
 @@frq Basic | Take out squares
 (a) [2] Simplify $\sqrt{180}$.
->> $\sqrt{36 \times 5}$ || $36$ is the greatest square factor. || M1
->> $6\sqrt{5}$ || $\sqrt{36} = 6$. || A1
+~plan Look for the largest square number that divides $180$.
+>> $\sqrt{180} = \sqrt{36 \times 5}$ || Split off $36$, the largest square factor. || M1
+>> $\sqrt{36} \cdot \sqrt{5} = 6\sqrt{5}$ || Take the root of each factor. || A1
+~rule Product of roots | $a = 36$, $b = 5$
+~check Square the answer: $\left(6\sqrt5\right)^2 = 36 \times 5 = 180$.
 = $6\sqrt{5}$
 ?? sqrt(180)==6*sqrt(5)
 (b) [3] Simplify $\dfrac{7}{\sqrt{20}}$ with a rational denominator.
->> $\sqrt{20} = 2\sqrt{5}$ || Simplify the denominator first. || M1
->> $\dfrac{7}{2\sqrt5} \cdot \dfrac{\sqrt5}{\sqrt5}$ || Multiply by $\sqrt5$ over $\sqrt5$. || M1
->> $\dfrac{7\sqrt{5}}{10}$ || The bottom is $2 \times 5$. || A1
+~plan First simplify $\sqrt{20}$. That makes the number needed to clear the root smaller.
+>> $\sqrt{20} = \sqrt{4} \cdot \sqrt{5} = 2\sqrt{5}$ || Take the square factor $4$ out of the denominator. || M1
+~rule Product of roots | $a = 4$, $b = 5$
+>> $\dfrac{7}{2\sqrt5} \cdot \dfrac{\sqrt5}{\sqrt5}$ || Multiply top and bottom by $\sqrt5$. || M1
+>> $\dfrac{7\sqrt{5}}{10}$ || Multiply out the bottom: $2 \times 5 = 10$. || A1
+~check Both forms are about $1.57$: $7 \div 4.47$ and $7 \times 2.236 \div 10$.
 = $\dfrac{7\sqrt5}{10}$
 ?? simplify(7/sqrt(20)-7*sqrt(5)/10)==0
 @@frq On-level | Variables
 (a) [3] Simplify $\sqrt{72a^5b^8c^3}$. All variables are positive.
->> $\sqrt{36 \cdot a^4 \cdot b^8 \cdot c^2 \cdot 2ac}$ || Split off the perfect squares. || M1
->> $6a^2b^4c\sqrt{2ac}$ || Take the root of each square. || M1A1
+~plan Split the number and each variable into the largest even powers, which have exact square roots, and what is left.
+>> $\sqrt{36 \cdot a^4 \cdot b^8 \cdot c^2 \cdot 2ac}$ || Collect the perfect squares and leave $2ac$ together. || M1
+>> $\sqrt{36} \cdot \sqrt{a^4} \cdot \sqrt{b^8} \cdot \sqrt{c^2} \cdot \sqrt{2ac} = 6a^2b^4c\sqrt{2ac}$ || Take the square root of each square, halving its exponent. || M1A1
+~rule Product of roots | $n = 2$, one factor for each square
+~check Square the answer: $36a^4b^8c^2 \cdot 2ac = 72a^5b^8c^3$.
 = $6a^2b^4c\sqrt{2ac}$
 ?? abs(float(sqrt(72*2**5*3**8*5**3)-6*4*81*5*sqrt(2*2*5)))<1e-6
 (b) [3] Simplify $\sqrt[3]{\dfrac{5}{49}}$ with a rational denominator.
->> $\dfrac{\sqrt[3]{5}}{\sqrt[3]{49}}$ || Root the top and bottom. || M1
->> Multiply by $\dfrac{\sqrt[3]{7}}{\sqrt[3]{7}}$ || $49 \times 7 = 343$ is a cube. || M1
->> $\dfrac{\sqrt[3]{35}}{7}$ || Write the new top and bottom. || A1
+~plan The index is $3$, so the bottom needs to become a perfect cube. $49 = 7^2$ is one factor of $7$ short.
+>> $\sqrt[3]{\dfrac{5}{49}} = \dfrac{\sqrt[3]{5}}{\sqrt[3]{49}}$ || Take the cube root of the top and of the bottom. || M1
+~rule Quotient of roots | $n = 3$, $a = 5$, $b = 49$
+>> $\dfrac{\sqrt[3]{5}}{\sqrt[3]{49}} \cdot \dfrac{\sqrt[3]{7}}{\sqrt[3]{7}}$ || Multiply by $\sqrt[3]{7}$, because $49 \times 7 = 343 = 7^3$. || M1
+>> $\dfrac{\sqrt[3]{35}}{7}$ || Multiply the tops, and take the cube root of $343$. || A1
+~check Cube the answer: $\dfrac{35}{343} = \dfrac{5}{49}$.
 = $\dfrac{\sqrt[3]{35}}{7}$
 ?? abs(float(cbrt(R(5,49))-cbrt(35)/7))<1e-12
 @@frq Advanced | Conjugates
 (a) [4] Simplify $\dfrac{10}{3 + \sqrt{11}}$ with a rational denominator.
->> $\dfrac{10}{3 + \sqrt{11}} \cdot \dfrac{3 - \sqrt{11}}{3 - \sqrt{11}}$ || Multiply by the conjugate over itself. || M1
->> $\dfrac{10(3 - \sqrt{11})}{9 - 11}$ || Use the difference of squares. || M1A1
->> $-15 + 5\sqrt{11}$ || Divide by $-2$. || A1
+~plan The bottom is a number plus a root. Multiplying by its conjugate removes the root in one move.
+>> $\dfrac{10}{3 + \sqrt{11}} \cdot \dfrac{3 - \sqrt{11}}{3 - \sqrt{11}}$ || Multiply top and bottom by the conjugate, $3 - \sqrt{11}$. || M1
+>> $\dfrac{10(3 - \sqrt{11})}{9 - 11}$ || Multiply out the bottom, where the middle terms cancel. || M1A1
+~rule Difference of squares | $a = 3$, $b = \sqrt{11}$
+>> $-5(3 - \sqrt{11}) = -15 + 5\sqrt{11}$ || Divide $10$ by $-2$, then expand. || A1
+~check Both $10 \div (3 + 3.317)$ and $5(3.317) - 15$ are about $1.58$.
 = $5\sqrt{11} - 15$
 ?? abs(N(10/(3+sqrt(11))-(5*sqrt(11)-15)))<1e-12
 
@@ -414,58 +475,89 @@ Combine like radicals after simplifying them, and multiply radical expressions.
 @@mcq Key idea
 Which can be added into one term?
 * $2\sqrt{5} + 7\sqrt{5}$ :: The roots match, so add $2$ and $7$.
-- $\sqrt{2} + \sqrt{3}$ :: The radicands differ.
-- $\sqrt{5} + \sqrt[3]{5}$ :: The indexes differ.
-- $2 + \sqrt{2}$ :: A number and a root are not like terms.
->> $2\sqrt5 + 7\sqrt5 = 9\sqrt5$ || Add the coefficients.
+- $\sqrt{2} + \sqrt{3}$ :: The radicands differ. ::: The numbers under the roots differ, so these are not like radicals.
+- $\sqrt{5} + \sqrt[3]{5}$ :: The indexes differ. ::: The radicands match but the indexes differ, so these are not like radicals.
+- $2 + \sqrt{2}$ :: A number and a root are not like terms. ::: $2$ has no root part, so there is nothing to combine it with.
+~plan Terms add into one only when they have the same index and the same number under the root.
+>> $2\sqrt5 + 7\sqrt5 = 9\sqrt5$ || Add the numbers in front and keep the root.
+~rule Like radicals | $p = 2$, $q = 7$, $a = 5$, $n = 2$
+~why It is the same as $2$ apples plus $7$ apples: the root is the thing being counted.
+~check As decimals, $2(2.236) + 7(2.236) \approx 20.12$, and $9(2.236) \approx 20.12$.
 @@mcq Common mistake
 What is $\sqrt{8} + \sqrt{18}$?
 * $5\sqrt{2}$ :: $2\sqrt2 + 3\sqrt2$.
-- $\sqrt{26}$ :: Radicals do not add under one sign.
-- $5\sqrt{4}$ :: The radicand stays $2$.
-- $6\sqrt{2}$ :: $2 + 3 = 5$.
->> $2\sqrt2 + 3\sqrt2 = 5\sqrt2$ || Simplify first, then combine.
+- $\sqrt{26}$ :: Radicals do not add under one sign. ::: Added the numbers under the roots. $\sqrt{a} + \sqrt{b}$ is not $\sqrt{a + b}$.
+- $5\sqrt{4}$ :: The radicand stays $2$. ::: Added the radicands of the simplified roots. Only the numbers in front are added.
+- $6\sqrt{2}$ :: $2 + 3 = 5$. ::: Multiplied $2$ and $3$. Adding like radicals adds the numbers in front.
+~plan The roots look different, but both $8$ and $18$ are a square number times $2$. Simplify first.
+>> $\sqrt8 = 2\sqrt2$ and $\sqrt{18} = 3\sqrt2$ || Take out the square factors $4$ and $9$.
+~rule Product of roots | $8 = 4 \times 2$ and $18 = 9 \times 2$
+>> $2\sqrt2 + 3\sqrt2 = 5\sqrt2$ || Add the like terms.
+~rule Like radicals | $p = 2$, $q = 3$, $a = 2$
+~check Estimate: $\sqrt8 + \sqrt{18} \approx 2.83 + 4.24 = 7.07$, and $5\sqrt2 \approx 7.07$.
 ?? sqrt(8)+sqrt(18)==5*sqrt(2)
 @@mcq Conclusion
 What is $\sqrt{27} \cdot \sqrt{12}$?
 * $18$ :: $\sqrt{324} = 18$.
-- $\sqrt{39}$ :: Multiply, do not add.
-- $324$ :: Take the square root of $324$.
-- $5\sqrt{3}$ :: This adds $3\sqrt3$ and $2\sqrt3$.
->> $\sqrt{27 \times 12} = \sqrt{324}$ || Use $\sqrt a \sqrt b = \sqrt{ab}$.
+- $\sqrt{39}$ :: Multiply, do not add. ::: Added under one root. Multiplying two square roots multiplies the numbers inside.
+- $324$ :: Take the square root of $324$. ::: Multiplied but forgot to take the square root at the end.
+- $5\sqrt{3}$ :: This adds $3\sqrt3$ and $2\sqrt3$. ::: Added $3\sqrt3$ and $2\sqrt3$ instead of multiplying them.
+~plan A product of square roots can go under one root. Look for a perfect square afterwards.
+>> $\sqrt{27} \cdot \sqrt{12} = \sqrt{27 \times 12} = \sqrt{324}$ || Multiply the numbers under a single root.
+~rule Product of roots | $a = 27$, $b = 12$
+>> $\sqrt{324} = 18$ || Take the square root, using $18^2 = 324$.
+~check Simplify first instead: $3\sqrt3 \times 2\sqrt3 = 6 \times 3 = 18$.
 ?? sqrt(27)*sqrt(12)==18
 @@frq Basic | Like radicals
 (a) [3] Simplify $5\sqrt{27} - 11\sqrt{3}$.
->> $\sqrt{27} = 3\sqrt3$ || Simplify the first radical. || M1
->> $15\sqrt3 - 11\sqrt3$ || Multiply by $5$. || M1
->> $4\sqrt{3}$ || Subtract the coefficients. || A1
+~plan The two radicands differ, but $27$ contains $3$. Simplify $\sqrt{27}$ and look for like radicals.
+>> $\sqrt{27} = \sqrt9 \cdot \sqrt3 = 3\sqrt3$ || Take the square factor $9$ out of $27$. || M1
+~rule Product of roots | $a = 9$, $b = 3$
+>> $5 \times 3\sqrt3 - 11\sqrt3 = 15\sqrt3 - 11\sqrt3$ || Multiply the new $3$ by the $5$ in front. || M1
+>> $4\sqrt{3}$ || Subtract the numbers in front. || A1
+~rule Like radicals | $p = 15$, $q = -11$, $a = 3$
+~check With $\sqrt3 \approx 1.732$: $5(5.196) - 11(1.732) \approx 6.93 = 4(1.732)$.
 = $4\sqrt3$
 ?? 5*sqrt(27)-11*sqrt(3)==4*sqrt(3)
 @@frq On-level | Cube and fourth roots
 (a) [3] Simplify $\sqrt[3]{16} \cdot \sqrt[3]{4}$.
->> $\sqrt[3]{64}$ || Multiply under one root. || M1A1
->> $4$ || $4^3 = 64$. || A1
+~plan Both are cube roots, so they can be multiplied under one root. Then look for a perfect cube.
+>> $\sqrt[3]{16} \cdot \sqrt[3]{4} = \sqrt[3]{64}$ || Multiply $16$ by $4$ under one cube root. || M1A1
+~rule Product of roots | $n = 3$, $a = 16$, $b = 4$
+>> $4$ || Read the cube root, since $4^3 = 64$. || A1
+~check Write both as powers of $2$: $2^{4/3} \cdot 2^{2/3} = 2^2 = 4$.
 = $4$
 ?? simplify(cbrt(16)*cbrt(4)-4)==0
 (b) [4] Simplify $3a\sqrt[4]{32a^5} + a^2\sqrt[4]{162a}$, $a > 0$.
->> $\sqrt[4]{32a^5} = 2a\sqrt[4]{2a}$ || $32 = 16 \cdot 2$. || M1
->> $\sqrt[4]{162a} = 3\sqrt[4]{2a}$ || $162 = 81 \cdot 2$. || M1
->> $6a^2\sqrt[4]{2a} + 3a^2\sqrt[4]{2a}$ || Multiply by the outside factors. || A1
->> $9a^2\sqrt[4]{2a}$ || Combine like radicals. || A1
+~plan The two roots have the same index but look unlike. Take fourth powers out of each until the same radical appears.
+>> $\sqrt[4]{32a^5} = \sqrt[4]{16a^4} \cdot \sqrt[4]{2a} = 2a\sqrt[4]{2a}$ || Take out $16a^4$, since $32 = 16 \cdot 2$. || M1
+~rule Product of roots | $n = 4$, one factor a fourth power
+>> $\sqrt[4]{162a} = 3\sqrt[4]{2a}$ || Take out $81$, since $162 = 81 \cdot 2$. || M1
+>> $6a^2\sqrt[4]{2a} + 3a^2\sqrt[4]{2a}$ || Multiply by the factors in front, $3a$ and $a^2$. || A1
+>> $9a^2\sqrt[4]{2a}$ || Add the like radicals. || A1
+~rule Like radicals | $p = 6a^2$, $q = 3a^2$, $n = 4$
+~check Test $a = 8$, where $\sqrt[4]{2a} = 2$: the question gives $768 + 384 = 1152$, and $9(64)(2) = 1152$.
 = $9a^2\sqrt[4]{2a}$
 ?? abs(float(3*5*root(32*5**5,4)+25*root(162*5,4)-9*25*root(10,4)))<1e-9
 @@frq Advanced | Brackets
 (a) [3] Expand and simplify $(3 + \sqrt{5})^2$.
->> $9 + 6\sqrt5 + 5$ || Square the binomial. || M1A1
+~plan This is a sum of two terms, squared. There is a middle term, so it is not just $9 + 5$.
+>> $(3 + \sqrt5)^2 = 9 + 6\sqrt5 + 5$ || Square the first term, double the product, and square the second. || M1A1
+~rule Square of a binomial | $a = 3$, $b = \sqrt5$
 >> $14 + 6\sqrt{5}$ || Add the whole numbers. || A1
+~check With $\sqrt5 \approx 2.236$: $5.236^2 \approx 27.42$, and $14 + 6(2.236) \approx 27.42$.
 = $14 + 6\sqrt5$
 ?? expand((3+sqrt(5))**2)==14+6*sqrt(5)
 (b) [3] A rectangle has sides $\sqrt{12} + 1$ and $\sqrt{3}$. Find the area and perimeter in simplest form.
 
 [[geo auto 220 100 | poly 0,0 8,0 8,3.1 0,3.1 | side 8,0 0,0 √12 + 1 | side 8,3.1 8,0 √3]]
->> $\sqrt{12} = 2\sqrt3$ || Simplify first. || M1
->> Area $= \sqrt3(2\sqrt3 + 1) = 6 + \sqrt3$ || Multiply both terms. || A1
->> Perimeter $= 2(2\sqrt3 + 1 + \sqrt3) = 2 + 6\sqrt3$ || Double the sum of the sides. || A1
+~plan Area multiplies the two sides and perimeter adds them. Simplify $\sqrt{12}$ first so both use $\sqrt3$.
+>> $\sqrt{12} = \sqrt4 \cdot \sqrt3 = 2\sqrt3$ || Simplify the long side first. || M1
+~rule Product of roots | $a = 4$, $b = 3$
+>> Area $= \sqrt3(2\sqrt3 + 1) = 6 + \sqrt3$ || Multiply the width by both terms of the length. || A1
+~rule Distributive property | $a = \sqrt3$
+>> Perimeter $= 2(2\sqrt3 + 1 + \sqrt3) = 2 + 6\sqrt3$ || Add one length and one width, then double. || A1
+~check Sides of about $4.46$ and $1.73$ give area $7.73$ and perimeter $12.39$, matching both answers.
 = Area $6 + \sqrt3$; perimeter $2 + 6\sqrt3$
 ?? expand(sqrt(3)*(sqrt(12)+1))==6+sqrt(3) and expand(2*(sqrt(12)+1+sqrt(3)))==2+6*sqrt(3)
 
@@ -474,72 +566,105 @@ Plot the key points and state the domain and range.
 @@mcq Key idea
 What is the domain of $f(x) = \sqrt{x - 4}$?
 * $x \ge 4$ :: The radicand must not be negative.
-- $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$.
-- $x > 4$ :: $x = 4$ is allowed, since $\sqrt0 = 0$.
-- All real numbers :: A square root of a negative number is not real.
+- $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$. ::: Got the sign of $4$ wrong. At $x = 0$ the number under the root is $-4$.
+- $x > 4$ :: $x = 4$ is allowed, since $\sqrt0 = 0$. ::: Left out the end value. $\sqrt0 = 0$ is a real number, so $x = 4$ is allowed.
+- All real numbers :: A square root of a negative number is not real. ::: Forgot that a square root limits what can go inside it.
+~plan A square root accepts only a radicand that is zero or more. Apply that to everything under the root.
+>> $x - 4 \ge 0$ || Require the radicand to be at least $0$.
+~rule Even root domain | the radicand is $x - 4$
+>> $x \ge 4$ || Add $4$ to both sides.
 >> [[plot -1 12 -2 4 | grid | root 1,4,0 | pt 4,0 nw (4, 0)]] || The graph starts at x = 4.
->> $x - 4 \ge 0$ || Set the radicand to be at least $0$.
+~check $x = 4$ gives $\sqrt{0} = 0$, which works, but $x = 3$ gives $\sqrt{-1}$, which does not.
 @@mcq Common mistake
 What is the domain of $g(x) = \sqrt[3]{x + 2}$?
 * All real numbers :: Cube roots accept negative inputs.
-- $x \ge -2$ :: That is the rule for square roots.
-- $x \ge 2$ :: Neither the sign nor the rule is right.
-- $x > 0$ :: Negative inputs are fine.
+- $x \ge -2$ :: That is the rule for square roots. ::: Used the square root condition. An odd root does not need a radicand of $0$ or more.
+- $x \ge 2$ :: Neither the sign nor the rule is right. ::: Used the square root condition and also got the sign of $2$ wrong.
+- $x > 0$ :: Negative inputs are fine. ::: Ruled out negative inputs, but $x = -10$ gives $\sqrt[3]{-8} = -2$.
+~plan Look at the index first. This is a cube root, so ask whether any number is forbidden inside it.
+>> $\sqrt[3]{-10 + 2} = \sqrt[3]{-8} = -2$ || Test a negative radicand, using $x = -10$.
+~rule Meaning of an nth root | $n = 3$, $a = -8$, $b = -2$
+>> All real numbers || Conclude that no value of $x$ is ruled out.
 >> [[plot -10 8 -4 4 | grid | root 1,-2,0,3 | pt -2,0 nw (−2, 0)]] || The graph goes on forever in both directions.
->> $\sqrt[3]{-8} = -2$ || Every real number has a cube root.
+~check Pick any number $c$. Then $x = c - 2$ puts $c$ under the root, and $c$ has a cube root.
 @@mcq Conclusion
 Which graph starts at $(-1, 2)$ and rises to the right?
 * $y = \sqrt{x + 1} + 2$ :: The start is where the radicand is $0$.
-- $y = \sqrt{x - 1} + 2$ :: It starts at $(1, 2)$.
-- $y = \sqrt{x + 2} - 1$ :: It starts at $(-2, -1)$.
-- $y = -\sqrt{x + 1} + 2$ :: It falls to the right.
+- $y = \sqrt{x - 1} + 2$ :: It starts at $(1, 2)$. ::: Read the sign inside backwards, which puts the start at $(1, 2)$.
+- $y = \sqrt{x + 2} - 1$ :: It starts at $(-2, -1)$. ::: Swapped the two shifts. The inside number moves across and the outside number moves up.
+- $y = -\sqrt{x + 1} + 2$ :: It falls to the right. ::: Has the right start, but the minus sign in front makes the graph fall.
+~plan A square root graph starts where the radicand is zero, and the sign in front of the root says whether it rises.
+>> $x + 1 = 0$ gives $x = -1$, and then $y = 2$ || Find the starting point of $y = \sqrt{x + 1} + 2$.
+~rule Square root graph | $h = -1$, $k = 2$
+>> The number in front of the root is $+1$, so the graph rises || Check the direction of the curve.
 >> [[plot -3 9 -1 7 | grid | root 1,-1,2 | pt -1,2 w (−1, 2)]]
->> $x + 1 = 0$ gives $x = -1$, $y = 2$ || Find the starting point.
+~check At $x = 3$ the value is $\sqrt4 + 2 = 4$, to the right of the start and higher.
 @@frq Basic | Table and graph
 $f(x) = 2\sqrt{x + 5} - 3$
 (a) [2] Complete a table for $x = -5, -4, -1, 4$.
->> $f(-5) = -3$, $f(-4) = -1$ || Substitute into $2\sqrt{x+5} - 3$. || M1
->> $f(-1) = 1$, $f(4) = 3$ || $\sqrt4 = 2$ and $\sqrt9 = 3$. || A1
+~plan Each given $x$ makes $x + 5$ a square number, so every square root comes out exactly.
+>> $f(-5) = 2\sqrt0 - 3 = -3$ and $f(-4) = 2\sqrt1 - 3 = -1$ || Add $5$, take the root, double it and subtract $3$. || M1
+>> $f(-1) = 2\sqrt4 - 3 = 1$ and $f(4) = 2\sqrt9 - 3 = 3$ || Do the same for the other two values. || A1
+~check The outputs go up in $2$s, matching roots $0, 1, 2, 3$ that are each doubled.
+~skip rule: this is substitution into the given function
 = $-3, -1, 1, 3$
 ?? [2*sqrt(t+5)-3 for t in (-5,-4,-1,4)]==[-3,-1,1,3]
 (b) [2] Sketch the graph.
 
 [[plot -6 6 -4 5 | grid]]
->> Start at $(-5, -3)$ and rise, getting flatter || This is a square root shape. || M1
+~plan Use the starting point and the table from part (a), then draw a smooth curve that flattens.
+>> Start at $(-5, -3)$ and rise, getting flatter || Mark where the radicand is zero and picture the square root shape. || M1
+~rule Square root graph | $h = -5$, $k = -3$
 >> [[plot -6 6 -4 5 | grid | root 2,-5,-3 | pt -5,-3 e (−5, −3) | pt -4,-1 e (−4, −1) | pt -1,1 nw (−1, 1) | pt 4,3 nw (4, 3)]] || Draw through the table points. || A1
+~check Each rise of $2$ takes a longer step across, $1$, then $3$, then $5$, so the curve flattens.
 = A root curve from $(-5,-3)$ through $(-4,-1)$, $(-1,1)$, $(4,3)$
 ?? 2*sqrt(4+5)-3==3
 (c) [2] State the domain and range.
->> Domain $x \ge -5$ || The radicand must not be negative. || A1
->> Range $y \ge -3$ || The graph starts at its lowest point. || A1
+~plan The domain comes from the radicand. The range starts at the smallest value a square root can take.
+>> Domain $x \ge -5$ || Require $x + 5 \ge 0$. || A1
+~rule Even root domain | the radicand is $x + 5$
+>> Range $y \ge -3$ || Use $\sqrt{x + 5} \ge 0$, so the lowest output is $2(0) - 3$. || A1
+~check The sketch begins at $(-5, -3)$ and only goes right and up from there.
 = Domain $x \ge -5$, range $y \ge -3$
 ?? 2*sqrt(0)-3==-3
 @@frq On-level | A cube root
 $g(x) = 2\sqrt[3]{x - 1}$
 (a) [2] Complete a table for $x = -7, 0, 1, 2, 9$.
->> $g(-7) = -4$, $g(0) = -2$, $g(1) = 0$ || Cube roots of $-8$, $-1$, $0$. || M1
->> $g(2) = 2$, $g(9) = 4$ || Cube roots of $1$ and $8$. || A1
+~plan The given $x$ values make $x - 1$ a perfect cube, so each cube root is a whole number.
+>> $g(-7) = 2\sqrt[3]{-8} = -4$, $g(0) = 2\sqrt[3]{-1} = -2$ and $g(1) = 0$ || Subtract $1$, take the cube root, then double. || M1
+~rule Meaning of an nth root | $n = 3$
+>> $g(2) = 2\sqrt[3]{1} = 2$ and $g(9) = 2\sqrt[3]{8} = 4$ || Do the same for the inputs above $1$. || A1
+~check The values match in pairs about $x = 1$: $-4$ with $4$, and $-2$ with $2$.
 = $-4, -2, 0, 2, 4$
 ?? 2*(-2)==-4 and 2*root(8,3)==4
 (b) [2] State the domain and range, and sketch the graph.
 
 [[plot -8 10 -6 6 | grid]]
->> All real $x$ and all real $y$ || A cube root accepts and gives every real number. || A1
+~plan An odd root has no restriction. Plot the points from part (a) and join them in an S shape.
+>> All real $x$ and all real $y$ || Note that a cube root accepts and gives every real number. || A1
 >> [[plot -8 10 -6 6 | grid | root 2,1,0,3 | pt -7,-4 se (−7, −4) | pt 0,-2 e (0, −2) | pt 1,0 se (1, 0) | pt 2,2 nw (2, 2) | pt 9,4 nw (9, 4)]] || Join the points with an S-shaped curve. || A1
+~check A half turn about the middle point $(1, 0)$ should leave the curve looking the same.
+~skip rule: no restriction applies to an odd root
 = Domain and range all real numbers
 ?? 2*root(1,3)==2
 @@frq Advanced | Reflect and shift
 $h(x) = -\sqrt{4 - x} + 1$
 (a) [3] Find the domain, range and starting point.
->> $4 - x \ge 0$ gives $x \le 4$ || Divide by $-1$ reverses the sign. || M1
->> Starting point $(4, 1)$ || The radicand is zero at $x = 4$. || A1
->> Range $y \le 1$ || The root is subtracted from $1$. || A1
+~plan The $x$ inside has a minus sign, so expect the graph to run to the left. The minus in front flips it downwards.
+>> $4 - x \ge 0$ gives $x \le 4$ || Require the radicand to be $0$ or more. Dividing by $-1$ reverses the sign. || M1
+~rule Even root domain | the radicand is $4 - x$
+>> Starting point $(4, 1)$ || Put $x = 4$, where the radicand is zero, into $h$. || A1
+>> Range $y \le 1$ || Taking away a root that is $0$ or more can only lower the $1$. || A1
+~check Try $x = 0$: $h(0) = -2 + 1 = -1$, which is left of $4$ and below $1$.
 = Domain $x \le 4$, range $y \le 1$, start $(4, 1)$
 ?? -sqrt(4-4)+1==1 and -sqrt(4-0)+1==-1
 (b) [2] Find the $x$-intercept.
->> $\sqrt{4 - x} = 1$ || Set $h(x) = 0$. || M1
->> $x = 3$ || Square both sides: $4 - x = 1$. || A1
+~plan An $x$-intercept is where the output is zero. Get the root alone before squaring.
+>> $\sqrt{4 - x} = 1$ || Set $h(x) = 0$ and move the root to the other side. || M1
+>> $x = 3$ || Square both sides to get $4 - x = 1$. || A1
 >> [[plot -8 6 -4 4 | grid | fn 1-sqrt(4-x) ; -8 4 | pt 4,1 n (4, 1) | pt 3,0 se (3, 0)]]
+~check Substitute back: $h(3) = -\sqrt{1} + 1 = 0$.
+~skip rule: squaring both sides needs no named rule
 = $(3, 0)$
 ?? solve(-sqrt(4-x)+1,x)==[3]
 
@@ -548,65 +673,92 @@ Read a, b, h and k in $y = a f(b(x - h)) + k$ and describe each change.
 @@mcq Key idea
 In $y = f(x - 3) + 2$, how is the graph of $f$ moved?
 * $3$ right and $2$ up :: $x - h$ shifts right by $h$.
-- $3$ left and $2$ up :: The inside sign is opposite to the direction.
-- $3$ right and $2$ down :: The outside $+2$ moves up.
-- $2$ right and $3$ up :: The numbers are swapped.
+- $3$ left and $2$ up :: The inside sign is opposite to the direction. ::: Took the sign inside at face value. $x - 3$ moves the graph right.
+- $3$ right and $2$ down :: The outside $+2$ moves up. ::: Read the outside $+2$ as a move down.
+- $2$ right and $3$ up :: The numbers are swapped. ::: Swapped which number is the sideways move.
+~plan The number inside the bracket moves the graph across, and the number outside moves it up or down.
+>> $h = 3$ and $k = 2$ || Match the equation with $y = f(x - h) + k$.
+~rule Transformations | $a = 1$, $b = 1$, $h = 3$, $k = 2$
+~why At $x = 3$ the bracket is $0$, so what happened at $0$ now happens $3$ to the right.
 >> [[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s]] || An example with f(x) = x². The dashed graph moves 3 right and 2 up.
->> $h = 3$ and $k = 2$ || $y = f(x - h) + k$.
+~check With $f(x) = x^2$, the lowest point moves from $(0, 0)$ to $(3, 2)$.
 @@mcq Common mistake
 What does $y = f(2x)$ do to the graph of $y = f(x)$?
 * Horizontal shrink by factor $\tfrac12$ :: The inside factor works in reverse.
-- Horizontal stretch by factor $2$ :: A larger $b$ compresses.
-- Vertical stretch by factor $2$ :: The $2$ is inside the function.
-- Shift right $2$ :: Shifts use addition.
+- Horizontal stretch by factor $2$ :: A larger $b$ compresses. ::: Expected a larger number to stretch. Inside the function it squeezes.
+- Vertical stretch by factor $2$ :: The $2$ is inside the function. ::: Treated the inside factor as outside. $y = 2f(x)$ stretches vertically.
+- Shift right $2$ :: Shifts use addition. ::: Confused multiplying with adding. $f(x - 2)$ is a shift right by $2$.
+~plan The $2$ acts on $x$ before $f$ does, so it changes the graph sideways, in the opposite way to how it looks.
+>> The point at $x = a$ moves to $x = \dfrac{a}{2}$ || Find which input of the new graph gives the old value $f(a)$.
+~rule Transformations | $b = 2$
+~why $f\left(2 \cdot \dfrac a2\right) = f(a)$, so each height appears at half the old $x$ value.
 >> [[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x]] || An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x).
->> The point at $x = a$ moves to $x = \tfrac a2$ || Inputs are reached twice as fast.
+~check If $f(x) = x - 4$, the zero is at $4$, while $f(2x) = 2x - 4$ has its zero at $2$.
 @@mcq Conclusion
 Which transformation reflects a graph in the $x$-axis?
 * $y = -f(x)$ :: Every output changes sign.
-- $y = f(-x)$ :: That reflects in the $y$-axis.
-- $y = f(x) - 1$ :: That shifts down.
-- $y = |f(x)|$ :: That folds only the negative part.
+- $y = f(-x)$ :: That reflects in the $y$-axis. ::: Changed the sign of the input, which reflects in the $y$-axis.
+- $y = f(x) - 1$ :: That shifts down. ::: Subtracted $1$, which moves the graph down without flipping it.
+- $y = |f(x)|$ :: That folds only the negative part. ::: Flips only the parts below the axis. Parts above it stay where they are.
+~plan A reflection in the $x$-axis turns each height upside down and leaves $x$ alone.
+>> $(x, y) \to (x, -y)$ || Change the sign of every output and keep every input.
+~rule Reflection in the x-axis
 >> [[plot -3 6 -5 5 | fd (x-2)^2/2+1 | fn -(x-2)^2/2-1]] || An example. The dashed graph y = f(x) is reflected in the x-axis.
->> $(x, y) \to (x, -y)$ || Outputs change sign.
+~check A point such as $(2, 3)$ goes to $(2, -3)$, the same distance below the axis.
 @@frq Basic | Describe
 $f(x) = \sqrt{x}$ and $g(x) = -3\sqrt{x - 4} + 2$
 (a) [4] Describe the transformations that take the graph of $f$ to $g$.
->> Reflection in the $x$-axis || The coefficient is negative. || A1
->> Vertical stretch by factor $3$ || $|a| = 3$. || A1
->> Shift $4$ right || $x - 4$ moves right. || A1
->> Shift $2$ up || $k = 2$. || A1
+~plan Compare $g$ with $a\,f(x - h) + k$. The value of $a$ gives the flip and stretch, and $h$ and $k$ give the shifts.
+>> Reflection in the $x$-axis || Look at the sign of $a = -3$, which is negative. || A1
+~rule Transformations | $a = -3$, $h = 4$, $k = 2$
+>> Vertical stretch by factor $3$ || Use the size of $a$ without its sign. || A1
+>> Shift $4$ right || Read $h$ from $x - 4$. || A1
+>> Shift $2$ up || Read $k$ from the $+2$ outside the root. || A1
 >> [[plot -1 12 -8 5 | grid | fd sqrt(x) | root -3,4,2 | pt 4,2 ne (4, 2)]] || The dashed graph is f and the solid graph is g.
+~check The point $(1, 1)$ on $f$ should land at $(5, -1)$, and $g(5) = -3 + 2 = -1$.
 = Reflect in $x$-axis, stretch by $3$, move $4$ right and $2$ up
 ?? -3*sqrt(5-4)+2==-1
 @@frq On-level | Image points
 The point $(9, 4)$ is on the graph of $y = f(x)$.
 (a) [3] Find its image on $g(x) = -3f(x + 2) + 1$.
->> New $x = 9 - 2 = 7$ || The inside shift moves $2$ left. || M1
->> New $y = -3(4) + 1 = -11$ || Apply the outside changes to $y$. || M1
->> $(7, -11)$ || Write the point. || A1
+~plan The input given to $f$ must still be $9$. Find the new $x$ from that, then change the old $y$.
+>> $x + 2 = 9$ gives $x = 7$ || Make the inside of $f$ equal to the old input. || M1
+>> $y = -3(4) + 1 = -11$ || Multiply the old $y$ by $-3$, then add $1$. || M1
+~rule Transformations | $a = -3$, $h = -2$, $k = 1$
+>> $(7, -11)$ || Write the new point. || A1
 >> [[plot -2 12 -13 7 | grid | pt 9,4 ne (9, 4) | pt 7,-11 w (7, −11) | arr 9,4 7.05,-10.6]]
+~check Substitute $x = 7$: $g(7) = -3f(9) + 1 = -3(4) + 1 = -11$.
 = $(7, -11)$
 ?? -3*4+1==-11 and 9-2==7
 (b) [3] Describe the transformations from $f(x) = \sqrt[3]{x}$ to $g(x) = \sqrt[3]{-3(x - 5)}$.
->> Reflection in the $y$-axis || $b$ is negative. || A1
->> Horizontal shrink by factor $\tfrac13$ || $|b| = 3$. || A1
->> Shift $5$ right || $h = 5$. || A1
+~plan The inside is already written as $b(x - h)$. Anything inside the root changes the graph sideways.
+>> Reflection in the $y$-axis || Look at the sign of $b = -3$, which is negative. || A1
+~rule Transformations | $b = -3$, $h = 5$
+>> Horizontal shrink by factor $\tfrac13$ || Use the reciprocal of the size of $b$. || A1
+>> Shift $5$ right || Read $h$ from $x - 5$. || A1
 >> [[plot -6 12 -4 4 | grid | root 1,0,0,3 | root -1.4422,5,0,3 | pt 5,0 ne (5, 0) | pt 0,0 nw]] || The graph of f passes through (0, 0) and the graph of g passes through (5, 0).
+~check $g(4) = \sqrt[3]{3}$ is positive although $4$ is left of the center at $5$, which shows the reflection.
 = Reflect in $y$-axis, shrink horizontally by $\tfrac13$, move $5$ right
 ?? root(3*9,3)==3
 @@frq Advanced | Polynomial transformations
 $f(x) = x^3 - 4$
 (a) [3] Translate the graph $3$ units left, then reflect it in the $y$-axis. Find the new function $g(x)$.
->> Translated: $(x + 3)^3 - 4$ || Replace $x$ with $x + 3$. || M1
->> Reflected: $(-x + 3)^3 - 4$ || Replace $x$ with $-x$. || M1
->> $g(x) = -(x - 3)^3 - 4$ || $(-x + 3)^3 = -(x - 3)^3$. || A1
+~plan Apply the two changes in the order given. Each one replaces the $x$ in the current function.
+>> Translated: $(x + 3)^3 - 4$ || Move $3$ left by writing $x + 3$ in place of $x$. || M1
+>> Reflected: $(-x + 3)^3 - 4$ || Reflect in the $y$-axis by writing $-x$ in place of $x$. || M1
+>> $g(x) = -(x - 3)^3 - 4$ || Take a factor of $-1$ out of the bracket. || A1
+~why $(-1)^3 = -1$, so with an odd power the minus sign comes out in front.
 >> [[plot -6 7 -16 10 | fd x^3-4 | fn -(x-3)^3-4 | pt 0,-4 w (0, −4) | pt 3,-4 n (3, −4)]] || The dashed graph is f and the solid graph is g.
+~check The point $(0, -4)$ moves to $(-3, -4)$ and reflects to $(3, -4)$, and $g(3) = -4$.
+~skip rule: each step replaces x exactly as described
 = $g(x) = -(x - 3)^3 - 4$
 ?? expand((-x+3)**3-4+(x-3)**3+4)==0
 (b) [2] Write $g(x)$ in standard form.
->> $-(x^3 - 9x^2 + 27x - 27) - 4$ || Expand the cube. || M1
->> $-x^3 + 9x^2 - 27x + 23$ || Change the signs and combine the constants. || A1
+~plan Standard form means expanding the cube and then collecting like terms.
+>> $-(x^3 - 9x^2 + 27x - 27) - 4$ || Expand the cubed bracket, keeping the minus sign outside. || M1
+~rule Cube of a binomial | $a = x$, $b = 3$
+>> $-x^3 + 9x^2 - 27x + 23$ || Change every sign inside, then combine $27$ and $-4$. || A1
+~check Both forms should agree at $x = 0$: the new one gives $23$, and $-(-3)^3 - 4 = 23$.
 = $-x^3 + 9x^2 - 27x + 23$
 ?? expand(-(x-3)**3-4)==-x**3+9*x**2-27*x+23
 
@@ -615,32 +767,47 @@ Turn a graph or a description into an equation.
 @@mcq First step
 To write the equation of a shifted square root graph, what do you find first?
 * The starting point $(h, k)$ :: It gives the two shifts.
-- The $y$-intercept :: It may not exist.
-- The slope :: A root curve has no single slope.
-- The domain length :: The domain has no end.
->> $y = a\sqrt{x - h} + k$ || The curve starts at $(h, k)$.
+- The $y$-intercept :: It may not exist. ::: A curve that starts right of the $y$-axis never crosses it, so this may not exist.
+- The slope :: A root curve has no single slope. ::: A single slope belongs to a straight line. This curve keeps getting flatter.
+- The domain length :: The domain has no end. ::: The domain goes on forever, so it has no length to measure.
+~plan The equation has two shifts and one stretch. Ask which feature of the graph gives away the shifts.
+>> $y = a\sqrt{x - h} + k$ || Write the general equation for a shifted square root.
+~rule Square root graph
+>> Read the start of the curve for $h$ and $k$, then use another point for $a$ || Decide the order of work.
+~check Once $h$ and $k$ are known, one more point leaves a single unknown, so $a$ can be found.
 @@mcq Key idea
 $\sqrt{x}$ is shifted $5$ down and reflected in the $x$-axis, in that order. What results?
 * $y = -\sqrt{x} + 5$ :: Reflect $\sqrt x - 5$: every sign changes.
-- $y = -\sqrt{x} - 5$ :: The reflection also flips the shift.
-- $y = \sqrt{-x} - 5$ :: That reflects in the $y$-axis.
-- $y = \sqrt{x} + 5$ :: The reflection was not applied to the root.
+- $y = -\sqrt{x} - 5$ :: The reflection also flips the shift. ::: Reflected the root term but not the $-5$. A reflection changes the sign of every term.
+- $y = \sqrt{-x} - 5$ :: That reflects in the $y$-axis. ::: Put the minus sign inside the root, which reflects in the $y$-axis.
+- $y = \sqrt{x} + 5$ :: The reflection was not applied to the root. ::: Flipped the sign of the shift but not of the root.
+~plan Make the two changes in order, and let the reflection act on the whole of the shifted function.
+>> $\sqrt{x} - 5$ || Shift down by subtracting $5$.
+>> $-(\sqrt x - 5) = -\sqrt x + 5$ || Reflect by multiplying the whole function by $-1$.
+~rule Reflection in the x-axis
 >> [[plot -1 10 -7 7 | grid | fd sqrt(x) | root -1,0,5 | pt 0,5 e (0, 5)]] || The dashed graph is y = √x.
->> $-(\sqrt x - 5) = -\sqrt x + 5$ || Reflect the whole function.
+~check At $x = 0$ the shifted graph is at $-5$, and the reflection puts it at $5$.
 @@mcq Conclusion
 A curve starts at $(0, 0)$ and passes through $(4, 6)$. Which fits?
 * $y = 3\sqrt{x}$ :: $3 \times 2 = 6$.
-- $y = \sqrt{x} + 4$ :: It starts at $(0, 4)$.
-- $y = 2\sqrt{x}$ :: It gives $4$ at $x = 4$.
-- $y = 6\sqrt{x}$ :: It gives $12$.
+- $y = \sqrt{x} + 4$ :: It starts at $(0, 4)$. ::: Passes through $(4, 6)$, but it starts at $(0, 4)$ instead of the origin.
+- $y = 2\sqrt{x}$ :: It gives $4$ at $x = 4$. ::: Gives only $4$ at $x = 4$, because the stretch is too small.
+- $y = 6\sqrt{x}$ :: It gives $12$. ::: Used the height $6$ as the stretch and forgot that $\sqrt4 = 2$.
+~plan The curve starts at the origin, so there are no shifts. Only the stretch is unknown, and the other point gives it.
+>> $6 = a\sqrt4$ || Substitute $(4, 6)$ into $y = a\sqrt{x}$.
+~rule Square root graph | $h = 0$, $k = 0$
+>> $6 = 2a$, so $a = 3$ || Replace $\sqrt4$ with $2$ and divide by $2$.
 >> [[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se]]
->> $6 = a\sqrt4$, so $a = 3$ || Use the point to find $a$.
+~check The equation $y = 3\sqrt{x}$ gives $0$ at $x = 0$ and $6$ at $x = 4$.
 @@frq Basic | From a description
 (a) [3] The graph of $f(x) = \sqrt{x}$ is stretched vertically by $4$, then moved $2$ right and $3$ down. Write $g(x)$.
->> $4\sqrt{x}$ after the stretch || Multiply the outputs by $4$. || M1
->> $4\sqrt{x - 2}$ after the shift right || Replace $x$ by $x - 2$. || M1
->> $g(x) = 4\sqrt{x - 2} - 3$ || Subtract $3$. || A1
+~plan Build the new function one change at a time, in the order the question gives.
+>> $4\sqrt{x}$ after the stretch || Multiply every output by $4$. || M1
+>> $4\sqrt{x - 2}$ after the shift right || Write $x - 2$ in place of $x$. || M1
+>> $g(x) = 4\sqrt{x - 2} - 3$ || Shift down by subtracting $3$ from the output. || A1
+~rule Transformations | $a = 4$, $h = 2$, $k = -3$
 >> [[plot -1 12 -4 10 | grid | root 4,2,-3 | pt 2,-3 e (2, −3)]]
+~check Follow the point $(1, 1)$: it goes to $(1, 4)$, then $(3, 4)$, then $(3, 1)$, and $g(3) = 1$.
 = $g(x) = 4\sqrt{x-2} - 3$
 ?? 4*sqrt(6-2)-3==5
 @@frq On-level | From a graph
@@ -648,18 +815,24 @@ The graph of $g$, a transformation of $f(x) = \sqrt{x}$, is shown.
 
 [[plot -5 6 -2 6 | root 1,-3,0 | @ -3,0 -2,1 1,2]]
 (a) [3] Write a rule for $g$.
->> Start point $(-3, 0)$ gives $h = -3$, $k = 0$ || Read the start of the curve. || M1
->> $1 = a\sqrt{-2 + 3}$, so $a = 1$ || Use the point $(-2, 1)$. || M1
->> $g(x) = \sqrt{x + 3}$ || Write the rule. || A1
+~plan The start of the curve gives both shifts. A marked point then fixes the stretch.
+>> Start point $(-3, 0)$ gives $h = -3$ and $k = 0$ || Read where the curve begins. || M1
+~rule Square root graph | $h = -3$, $k = 0$
+>> $1 = a\sqrt{-2 + 3}$, so $a = 1$ || Substitute the point $(-2, 1)$. || M1
+>> $g(x) = \sqrt{x + 3}$ || Put $a$, $h$ and $k$ into the equation. || A1
+~check The third marked point fits: $\sqrt{1 + 3} = 2$, and $(1, 2)$ is on the graph.
 = $g(x) = \sqrt{x+3}$
 ?? sqrt(1+3)==2
 (b) [3] The graph of $k$, a transformation of $\sqrt[3]{x}$, passes through $(-1, -4)$, $(0, 0)$ and $(1, 4)$. Write a rule for $k$.
 
 [[plot -4 4 -6 6 | grid | dots -1,-4 0,0 1,4]]
->> Center $(0, 0)$, so no shifts || The S-shape is symmetric about the origin. || M1
->> $4 = a\sqrt[3]{1}$ || Use $(1, 4)$. || M1
->> $k(x) = 4\sqrt[3]{x}$ || $a = 4$. || A1
+~plan The three points are symmetric about the origin, which is where an unshifted cube root has its center.
+>> Center $(0, 0)$, so there are no shifts || Find the middle of the S shape. || M1
+>> $4 = a\sqrt[3]{1}$ || Substitute $(1, 4)$ into $k(x) = a\sqrt[3]{x}$. || M1
+>> $k(x) = 4\sqrt[3]{x}$ || Use $\sqrt[3]{1} = 1$, so $a = 4$. || A1
 >> [[plot -4 4 -6 6 | grid | root 4,0,0,3 | dots -1,-4 0,0 1,4]]
+~check Test the third point: $k(-1) = 4(-1) = -4$.
+~skip rule: the form is a stretched cube root
 = $k(x) = 4\sqrt[3]{x}$
 ?? 4*root(1,3)==4
 @@frq Advanced | Reflected curve
@@ -668,9 +841,12 @@ The graph of $p$ starts at $(4, 3)$, goes left and down, and passes through $(0,
 [[plot -6 6 -4 5 | grid | fn 3-2sqrt(4-x) ; -6 4 | pt 4,3 n (4, 3) | pt 0,-1 e (0, −1)]]
 
 (a) [4] Find $p(x)$.
->> $h = 4$, $k = 3$ || Read the start point. || M1A1
->> $-1 = a\sqrt{-(0 - 4)} + 3$ || Substitute $(0, -1)$. || M1
->> $p(x) = -2\sqrt{4 - x} + 3$ || $2a = -4$. || A1
+~plan The starting point gives $h$ and $k$, and $b$ is given. That leaves only $a$, so use the other labeled point.
+>> $h = 4$ and $k = 3$ || Read the starting point $(4, 3)$. || M1A1
+~rule Transformations | $f(x) = \sqrt{x}$ with $b = -1$, $h = 4$, $k = 3$
+>> $-1 = a\sqrt{-(0 - 4)} + 3$ || Substitute the point $(0, -1)$. || M1
+>> $p(x) = -2\sqrt{4 - x} + 3$ || Use $\sqrt4 = 2$, so $2a = -4$ and $a = -2$. Write the equation. || A1
+~check At $x = 3$ the value is $-2 + 3 = 1$, between the ends $-1$ and $3$, as the graph shows.
 = $p(x) = -2\sqrt{4-x}+3$
 ?? -2*sqrt(4)+3==-1
 

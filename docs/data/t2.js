@@ -1245,12 +1245,14 @@ window.UNITS.t2={
       {
        "t": "$x^{2/6}$",
        "fb": "This is not the sum of the fractions.",
-       "ok": false
+       "ok": false,
+       "y": "Added the tops but multiplied the bottoms. The sum is $\\tfrac36 + \\tfrac26 = \\tfrac56$."
       },
       {
        "t": "$x^{1/6}$",
        "fb": "This multiplies the exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the exponents. Exponents are multiplied for a power of a power, not for a product."
       },
       {
        "t": "$x^{5/6}$",
@@ -1260,13 +1262,32 @@ window.UNITS.t2={
       {
        "t": "$x^{2/5}$",
        "fb": "Fractions need a common denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Added the tops and the bottoms. Fractions need a common denominator first."
       }
      ],
      "sol": [
       {
-       "w": "$\\dfrac12 + \\dfrac13 = \\dfrac36 + \\dfrac26$",
-       "r": "Same base, so add the exponents."
+       "p": "Both factors have the base $x$ and are being multiplied, so only the exponents need combining."
+      },
+      {
+       "w": "$x^{1/2} \\cdot x^{1/3} = x^{1/2 + 1/3}$",
+       "r": "Keep the base and add the exponents.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = x$, $m = 1/2$, $n = 1/3$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is five factors of $x$, which is $x^5$. Fraction exponents follow the same rule."
+      },
+      {
+       "w": "$x^{3/6 + 2/6} = x^{5/6}$",
+       "r": "Write both fractions over $6$, then add the numerators."
+      },
+      {
+       "k": "Test $x = 64$: $\\sqrt{64} \\cdot \\sqrt[3]{64} = 8 \\times 4 = 32 = 2^5$, and $64^{5/6} = 2^5$."
       }
      ],
      "marks": 1
@@ -1280,12 +1301,14 @@ window.UNITS.t2={
       {
        "t": "$a^{m^n}$",
        "fb": "The exponents do not stack this way.",
-       "ok": false
+       "ok": false,
+       "y": "Stacked the exponents. $(a^m)^n$ means $n$ copies of $a^m$, not $a$ to the power $m^n$."
       },
       {
        "t": "$a^{m-n}$",
        "fb": "That is for division.",
-       "ok": false
+       "ok": false,
+       "y": "Used the quotient case. $a^{m-n}$ is what $a^m \\div a^n$ gives."
       },
       {
        "t": "$a^{mn}$",
@@ -1295,13 +1318,27 @@ window.UNITS.t2={
       {
        "t": "$a^{m+n}$",
        "fb": "That is for $a^m \\cdot a^n$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the product case. $a^{m+n}$ is what $a^m \\cdot a^n$ gives."
       }
      ],
      "sol": [
       {
+       "p": "Read $(a^m)^n$ as $n$ copies of $a^m$ multiplied together, then count the factors of $a$."
+      },
+      {
        "w": "$(a^m)^n = a^{mn}$",
-       "r": "Power of a power."
+       "r": "Count $m$ factors of $a$ in each of the $n$ copies.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         ""
+        ]
+       ]
+      },
+      {
+       "k": "Test small numbers: $(2^3)^2 = 8^2 = 64$, and $2^{3 \\times 2} = 2^6 = 64$."
       }
      ],
      "marks": 1
@@ -1386,14 +1423,34 @@ window.UNITS.t2={
        "text": "$\\dfrac{7^{1/3}}{7}$",
        "sol": [
         {
-         "w": "$7^{1/3 - 1}$",
-         "r": "Subtract the exponents.",
-         "m": "M1"
+         "p": "The top and bottom share the base $7$. Remember that the bottom $7$ has a hidden exponent of $1$."
+        },
+        {
+         "w": "$\\dfrac{7^{1/3}}{7^1} = 7^{1/3 - 1}$",
+         "r": "Subtract the bottom exponent from the top one.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$a = 7$, $m = 1/3$, $n = 1$"
+          ]
+         ]
         },
         {
          "w": "$7^{-2/3} = \\dfrac{1}{7^{2/3}}$",
-         "r": "Write with a positive exponent.",
-         "m": "A1"
+         "r": "Move the power to the bottom to make the exponent positive.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = 7$, $n = 2/3$"
+          ]
+         ]
+        },
+        {
+         "k": "Multiply back: $\\dfrac{1}{7^{2/3}} \\times 7 = 7^{1 - 2/3} = 7^{1/3}$, the original top."
         }
        ],
        "ans": "$\\dfrac{1}{7^{2/3}}$"
@@ -1404,14 +1461,34 @@ window.UNITS.t2={
        "text": "$(9^{3/4})^{2/3}$",
        "sol": [
         {
-         "w": "$9^{3/4 \\times 2/3} = 9^{1/2}$",
-         "r": "Multiply the exponents.",
-         "m": "M1"
+         "p": "One power sits inside another. Combine the two exponents before working out any root."
         },
         {
-         "w": "$3$",
-         "r": "Square root of $9$.",
-         "m": "A1"
+         "w": "$(9^{3/4})^{2/3} = 9^{3/4 \\times 2/3} = 9^{1/2}$",
+         "r": "Multiply the exponents.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$a = 9$, $m = 3/4$, $n = 2/3$"
+          ]
+         ]
+        },
+        {
+         "w": "$9^{1/2} = \\sqrt{9} = 3$",
+         "r": "Read the exponent $\\tfrac12$ as a square root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = 9$, $m = 1$, $n = 2$"
+          ]
+         ]
+        },
+        {
+         "k": "Raise the answer to the power $\\tfrac32$: $3^{3/2}$ and $9^{3/4}$ both equal $\\sqrt{27}$."
         }
        ],
        "ans": "$3$"
@@ -1432,19 +1509,46 @@ window.UNITS.t2={
        "text": "Simplify $\\dfrac{2^{2/3} \\cdot 16^{2/3}}{4^{2/3}}$.",
        "sol": [
         {
-         "w": "$2^{2/3} \\cdot 2^{8/3}$ in the top, $2^{4/3}$ in the bottom",
-         "r": "Write $16 = 2^4$ and $4 = 2^2$.",
-         "m": "M1"
+         "p": "$16$ and $4$ are both powers of $2$. Rewrite them so every part has the same base."
         },
         {
-         "w": "$2^{10/3} \\div 2^{4/3}$",
+         "w": "$16^{2/3} = 2^{8/3}$ and $4^{2/3} = 2^{4/3}$",
+         "r": "Write $16 = 2^4$ and $4 = 2^2$, then multiply the exponents.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$(2^4)^{2/3}$ and $(2^2)^{2/3}$"
+          ]
+         ]
+        },
+        {
+         "w": "$2^{2/3} \\cdot 2^{8/3} = 2^{10/3}$",
          "r": "Add the exponents in the top.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$a = 2$, $m = 2/3$, $n = 8/3$"
+          ]
+         ]
         },
         {
-         "w": "$2^2 = 4$",
-         "r": "Subtract the exponents.",
-         "m": "A1"
+         "w": "$\\dfrac{2^{10/3}}{2^{4/3}} = 2^2 = 4$",
+         "r": "Subtract the bottom exponent.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$a = 2$, $m = 10/3$, $n = 4/3$"
+          ]
+         ]
+        },
+        {
+         "k": "All three powers are the same, so combine the bases: $2 \\times 16 \\div 4 = 8$, and $8^{2/3} = 4$."
         }
        ],
        "ans": "$4$"
@@ -1455,19 +1559,44 @@ window.UNITS.t2={
        "text": "Simplify $\\left(27a^9b^{-6}\\right)^{1/3}$ with no negative exponents. Assume $a, b > 0$.",
        "sol": [
         {
-         "w": "$27^{1/3} a^{3} b^{-2}$",
-         "r": "Apply the power to each factor.",
-         "m": "M1"
+         "p": "The outside exponent $\\tfrac13$ applies to every factor inside the bracket: the number, $a^9$ and $b^{-6}$."
+        },
+        {
+         "w": "$27^{1/3} \\cdot (a^9)^{1/3} \\cdot (b^{-6})^{1/3} = 27^{1/3} a^{3} b^{-2}$",
+         "r": "Give each factor the power $\\tfrac13$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$n = 1/3$"
+          ],
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$9 \\times \\tfrac13 = 3$ and $-6 \\times \\tfrac13 = -2$"
+          ]
+         ]
         },
         {
          "w": "$3a^3b^{-2}$",
-         "r": "$27^{1/3} = 3$.",
+         "r": "Take the cube root of $27$.",
          "m": "A1"
         },
         {
          "w": "$\\dfrac{3a^3}{b^2}$",
-         "r": "Move $b$ to the bottom.",
-         "m": "A1"
+         "r": "Move $b^{-2}$ to the bottom to make its exponent positive.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = b$, $n = 2$"
+          ]
+         ]
+        },
+        {
+         "k": "Cube the answer: $\\left(\\dfrac{3a^3}{b^2}\\right)^3 = \\dfrac{27a^9}{b^6}$, which is the expression inside the bracket."
         }
        ],
        "ans": "$\\dfrac{3a^3}{b^2}$"
@@ -1488,19 +1617,39 @@ window.UNITS.t2={
        "text": "Write $\\dfrac{27^{m}}{9^{n}}$ as a single power of $3$.",
        "sol": [
         {
-         "w": "$\\dfrac{(3^3)^m}{(3^2)^n}$",
+         "p": "\"A single power of $3$\" is the clue: $27$ and $9$ are both powers of $3$."
+        },
+        {
+         "w": "$\\dfrac{27^m}{9^n} = \\dfrac{(3^3)^m}{(3^2)^n}$",
          "r": "Write both bases as powers of $3$.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{3^{3m}}{3^{2n}}$",
-         "r": "Multiply the exponents.",
-         "m": "A1"
+         "r": "Multiply the exponents in the top and in the bottom.",
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$(3^3)^m = 3^{3m}$ and $(3^2)^n = 3^{2n}$"
+          ]
+         ]
         },
         {
          "w": "$3^{3m - 2n}$",
-         "r": "Subtract the exponents.",
-         "m": "A1"
+         "r": "Subtract the bottom exponent from the top one.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$a = 3$, $m$ becomes $3m$, $n$ becomes $2n$"
+          ]
+         ]
+        },
+        {
+         "k": "Try $m = n = 1$: $\\dfrac{27}{9} = 3$, and $3^{3 - 2} = 3$."
         }
        ],
        "ans": "$3^{3m-2n}$"
@@ -1511,19 +1660,39 @@ window.UNITS.t2={
        "text": "Simplify $\\dfrac{(9k^6)^{3/2}}{3k^{-2}}$ with positive exponents, $k > 0$.",
        "sol": [
         {
-         "w": "$9^{3/2} k^{9} = 27k^9$",
-         "r": "Raise each factor to the power.",
-         "m": "M1"
+         "p": "The top is a power of a product, so expand it first. Then there is one number and one power of $k$ on each level."
+        },
+        {
+         "w": "$(9k^6)^{3/2} = 9^{3/2} k^{9} = 27k^9$",
+         "r": "Give both factors the power $\\tfrac32$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$a = 9$, $b = k^6$, $n = 3/2$"
+          ]
+         ]
         },
         {
          "w": "$\\dfrac{27k^9}{3k^{-2}}$",
-         "r": "Keep the bottom as it is.",
+         "r": "Put this over the bottom, which is already simple.",
          "m": "M1"
         },
         {
          "w": "$9k^{11}$",
-         "r": "Divide and subtract exponents: $9 - (-2) = 11$.",
-         "m": "A1"
+         "r": "Divide $27$ by $3$, and subtract the exponents: $9 - (-2) = 11$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$a = k$, $m = 9$, $n = -2$"
+          ]
+         ]
+        },
+        {
+         "k": "Put $k = 1$ into the question and the answer: $9^{3/2} \\div 3 = 27 \\div 3 = 9$, and $9(1)^{11} = 9$."
         }
        ],
        "ans": "$9k^{11}$"
@@ -1561,23 +1730,43 @@ window.UNITS.t2={
       {
        "t": "Divide $54$ by $3$",
        "fb": "A root is not division.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by the index. Taking a cube root is not dividing by $3$."
       },
       {
        "t": "Write $\\sqrt[3]{54} = \\sqrt{18}$",
        "fb": "The index must stay $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the index. A cube root cannot be turned into a square root."
       },
       {
        "t": "Write $54 = 9 \\times 6$",
        "fb": "$9$ is a square, not a cube.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a square factor. A cube root needs a factor that is a perfect cube."
       }
      ],
      "sol": [
       {
-       "w": "$\\sqrt[3]{27 \\cdot 2} = 3\\sqrt[3]{2}$",
-       "r": "Look for the largest perfect cube."
+       "p": "It is a cube root, so look inside $54$ for a factor that is a perfect cube."
+      },
+      {
+       "w": "$54 = 27 \\times 2$",
+       "r": "Split $54$ using $27 = 3^3$."
+      },
+      {
+       "w": "$\\sqrt[3]{27 \\cdot 2} = \\sqrt[3]{27} \\cdot \\sqrt[3]{2} = 3\\sqrt[3]{2}$",
+       "r": "Take the root of each factor.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 3$, $a = 27$, $b = 2$"
+        ]
+       ]
+      },
+      {
+       "k": "Cube the result: $\\left(3\\sqrt[3]{2}\\right)^3 = 27 \\times 2 = 54$."
       }
      ],
      "marks": 1
@@ -1591,12 +1780,14 @@ window.UNITS.t2={
       {
        "t": "$\\dfrac{3}{\\sqrt3}$",
        "fb": "A radical is still in the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Its value is $\\sqrt{3}$, not $\\dfrac{1}{\\sqrt3}$, and there is still a root underneath."
       },
       {
        "t": "$\\dfrac{1}{3}$",
        "fb": "Squaring only the bottom changes the value.",
-       "ok": false
+       "ok": false,
+       "y": "Squared only the bottom. That changes the value."
       },
       {
        "t": "$\\dfrac{\\sqrt{3}}{3}$",
@@ -1606,13 +1797,21 @@ window.UNITS.t2={
       {
        "t": "$\\sqrt{3}$",
        "fb": "That is three times too big.",
-       "ok": false
+       "ok": false,
+       "y": "Kept just $\\sqrt{3}$, which is three times the correct value."
       }
      ],
      "sol": [
       {
+       "p": "A root in the bottom can be removed by multiplying top and bottom by that same root."
+      },
+      {
        "w": "$\\dfrac{1}{\\sqrt3} \\cdot \\dfrac{\\sqrt3}{\\sqrt3} = \\dfrac{\\sqrt3}{3}$",
-       "r": "Multiply by a form of $1$."
+       "r": "Multiply by $\\sqrt3$ over $\\sqrt3$, which equals $1$.",
+       "y": "$\\sqrt3 \\cdot \\sqrt3 = 3$, so the bottom loses its root while the value stays the same."
+      },
+      {
+       "k": "Compare decimals: $\\sqrt3 \\approx 1.732$, and $1 \\div 1.732$ and $1.732 \\div 3$ are both about $0.577$."
       }
      ],
      "marks": 1
@@ -1631,23 +1830,40 @@ window.UNITS.t2={
       {
        "t": "$\\sqrt{7} + 2$",
        "fb": "This is the same number.",
-       "ok": false
+       "ok": false,
+       "y": "Only swapped the order. Addition in either order is the same number."
       },
       {
        "t": "$-2 - \\sqrt{7}$",
        "fb": "Both signs changed.",
-       "ok": false
+       "ok": false,
+       "y": "Changed both signs. A conjugate changes only the sign between the two terms."
       },
       {
        "t": "$\\dfrac{1}{2 + \\sqrt7}$",
        "fb": "This is the reciprocal.",
-       "ok": false
+       "ok": false,
+       "y": "Wrote the reciprocal, which is a different idea from a conjugate."
       }
      ],
      "sol": [
       {
+       "p": "A conjugate is chosen so that multiplying removes the root. Keep both terms and change the sign between them."
+      },
+      {
+       "w": "$2 - \\sqrt7$",
+       "r": "Change the middle sign of $2 + \\sqrt7$."
+      },
+      {
        "w": "$(2 + \\sqrt7)(2 - \\sqrt7) = 4 - 7 = -3$",
-       "r": "The difference of squares removes the root."
+       "r": "Multiply the pair to see that no root is left.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 2$, $b = \\sqrt7$"
+        ]
+       ]
       }
      ],
      "marks": 1
@@ -1665,14 +1881,27 @@ window.UNITS.t2={
        "text": "Simplify $\\sqrt{180}$.",
        "sol": [
         {
-         "w": "$\\sqrt{36 \\times 5}$",
-         "r": "$36$ is the greatest square factor.",
+         "p": "Look for the largest square number that divides $180$."
+        },
+        {
+         "w": "$\\sqrt{180} = \\sqrt{36 \\times 5}$",
+         "r": "Split off $36$, the largest square factor.",
          "m": "M1"
         },
         {
-         "w": "$6\\sqrt{5}$",
-         "r": "$\\sqrt{36} = 6$.",
-         "m": "A1"
+         "w": "$\\sqrt{36} \\cdot \\sqrt{5} = 6\\sqrt{5}$",
+         "r": "Take the root of each factor.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 36$, $b = 5$"
+          ]
+         ]
+        },
+        {
+         "k": "Square the answer: $\\left(6\\sqrt5\\right)^2 = 36 \\times 5 = 180$."
         }
        ],
        "ans": "$6\\sqrt{5}$"
@@ -1683,19 +1912,32 @@ window.UNITS.t2={
        "text": "Simplify $\\dfrac{7}{\\sqrt{20}}$ with a rational denominator.",
        "sol": [
         {
-         "w": "$\\sqrt{20} = 2\\sqrt{5}$",
-         "r": "Simplify the denominator first.",
-         "m": "M1"
+         "p": "First simplify $\\sqrt{20}$. That makes the number needed to clear the root smaller."
+        },
+        {
+         "w": "$\\sqrt{20} = \\sqrt{4} \\cdot \\sqrt{5} = 2\\sqrt{5}$",
+         "r": "Take the square factor $4$ out of the denominator.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 4$, $b = 5$"
+          ]
+         ]
         },
         {
          "w": "$\\dfrac{7}{2\\sqrt5} \\cdot \\dfrac{\\sqrt5}{\\sqrt5}$",
-         "r": "Multiply by $\\sqrt5$ over $\\sqrt5$.",
+         "r": "Multiply top and bottom by $\\sqrt5$.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{7\\sqrt{5}}{10}$",
-         "r": "The bottom is $2 \\times 5$.",
+         "r": "Multiply out the bottom: $2 \\times 5 = 10$.",
          "m": "A1"
+        },
+        {
+         "k": "Both forms are about $1.57$: $7 \\div 4.47$ and $7 \\times 2.236 \\div 10$."
         }
        ],
        "ans": "$\\dfrac{7\\sqrt5}{10}$"
@@ -1716,14 +1958,27 @@ window.UNITS.t2={
        "text": "Simplify $\\sqrt{72a^5b^8c^3}$. All variables are positive.",
        "sol": [
         {
+         "p": "Split the number and each variable into the largest even powers, which have exact square roots, and what is left."
+        },
+        {
          "w": "$\\sqrt{36 \\cdot a^4 \\cdot b^8 \\cdot c^2 \\cdot 2ac}$",
-         "r": "Split off the perfect squares.",
+         "r": "Collect the perfect squares and leave $2ac$ together.",
          "m": "M1"
         },
         {
-         "w": "$6a^2b^4c\\sqrt{2ac}$",
-         "r": "Take the root of each square.",
-         "m": "M1A1"
+         "w": "$\\sqrt{36} \\cdot \\sqrt{a^4} \\cdot \\sqrt{b^8} \\cdot \\sqrt{c^2} \\cdot \\sqrt{2ac} = 6a^2b^4c\\sqrt{2ac}$",
+         "r": "Take the square root of each square, halving its exponent.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, one factor for each square"
+          ]
+         ]
+        },
+        {
+         "k": "Square the answer: $36a^4b^8c^2 \\cdot 2ac = 72a^5b^8c^3$."
         }
        ],
        "ans": "$6a^2b^4c\\sqrt{2ac}$"
@@ -1734,19 +1989,32 @@ window.UNITS.t2={
        "text": "Simplify $\\sqrt[3]{\\dfrac{5}{49}}$ with a rational denominator.",
        "sol": [
         {
-         "w": "$\\dfrac{\\sqrt[3]{5}}{\\sqrt[3]{49}}$",
-         "r": "Root the top and bottom.",
-         "m": "M1"
+         "p": "The index is $3$, so the bottom needs to become a perfect cube. $49 = 7^2$ is one factor of $7$ short."
         },
         {
-         "w": "Multiply by $\\dfrac{\\sqrt[3]{7}}{\\sqrt[3]{7}}$",
-         "r": "$49 \\times 7 = 343$ is a cube.",
+         "w": "$\\sqrt[3]{\\dfrac{5}{49}} = \\dfrac{\\sqrt[3]{5}}{\\sqrt[3]{49}}$",
+         "r": "Take the cube root of the top and of the bottom.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$n = 3$, $a = 5$, $b = 49$"
+          ]
+         ]
+        },
+        {
+         "w": "$\\dfrac{\\sqrt[3]{5}}{\\sqrt[3]{49}} \\cdot \\dfrac{\\sqrt[3]{7}}{\\sqrt[3]{7}}$",
+         "r": "Multiply by $\\sqrt[3]{7}$, because $49 \\times 7 = 343 = 7^3$.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{\\sqrt[3]{35}}{7}$",
-         "r": "Write the new top and bottom.",
+         "r": "Multiply the tops, and take the cube root of $343$.",
          "m": "A1"
+        },
+        {
+         "k": "Cube the answer: $\\dfrac{35}{343} = \\dfrac{5}{49}$."
         }
        ],
        "ans": "$\\dfrac{\\sqrt[3]{35}}{7}$"
@@ -1767,19 +2035,32 @@ window.UNITS.t2={
        "text": "Simplify $\\dfrac{10}{3 + \\sqrt{11}}$ with a rational denominator.",
        "sol": [
         {
+         "p": "The bottom is a number plus a root. Multiplying by its conjugate removes the root in one move."
+        },
+        {
          "w": "$\\dfrac{10}{3 + \\sqrt{11}} \\cdot \\dfrac{3 - \\sqrt{11}}{3 - \\sqrt{11}}$",
-         "r": "Multiply by the conjugate over itself.",
+         "r": "Multiply top and bottom by the conjugate, $3 - \\sqrt{11}$.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{10(3 - \\sqrt{11})}{9 - 11}$",
-         "r": "Use the difference of squares.",
-         "m": "M1A1"
+         "r": "Multiply out the bottom, where the middle terms cancel.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = 3$, $b = \\sqrt{11}$"
+          ]
+         ]
         },
         {
-         "w": "$-15 + 5\\sqrt{11}$",
-         "r": "Divide by $-2$.",
+         "w": "$-5(3 - \\sqrt{11}) = -15 + 5\\sqrt{11}$",
+         "r": "Divide $10$ by $-2$, then expand.",
          "m": "A1"
+        },
+        {
+         "k": "Both $10 \\div (3 + 3.317)$ and $5(3.317) - 15$ are about $1.58$."
         }
        ],
        "ans": "$5\\sqrt{11} - 15$"
@@ -1812,17 +2093,20 @@ window.UNITS.t2={
       {
        "t": "$\\sqrt{2} + \\sqrt{3}$",
        "fb": "The radicands differ.",
-       "ok": false
+       "ok": false,
+       "y": "The numbers under the roots differ, so these are not like radicals."
       },
       {
        "t": "$2 + \\sqrt{2}$",
        "fb": "A number and a root are not like terms.",
-       "ok": false
+       "ok": false,
+       "y": "$2$ has no root part, so there is nothing to combine it with."
       },
       {
        "t": "$\\sqrt{5} + \\sqrt[3]{5}$",
        "fb": "The indexes differ.",
-       "ok": false
+       "ok": false,
+       "y": "The radicands match but the indexes differ, so these are not like radicals."
       },
       {
        "t": "$2\\sqrt{5} + 7\\sqrt{5}$",
@@ -1832,8 +2116,22 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "p": "Terms add into one only when they have the same index and the same number under the root."
+      },
+      {
        "w": "$2\\sqrt5 + 7\\sqrt5 = 9\\sqrt5$",
-       "r": "Add the coefficients."
+       "r": "Add the numbers in front and keep the root.",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 2$, $q = 7$, $a = 5$, $n = 2$"
+        ]
+       ],
+       "y": "It is the same as $2$ apples plus $7$ apples: the root is the thing being counted."
+      },
+      {
+       "k": "As decimals, $2(2.236) + 7(2.236) \\approx 20.12$, and $9(2.236) \\approx 20.12$."
       }
      ],
      "marks": 1
@@ -1847,17 +2145,20 @@ window.UNITS.t2={
       {
        "t": "$6\\sqrt{2}$",
        "fb": "$2 + 3 = 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $2$ and $3$. Adding like radicals adds the numbers in front."
       },
       {
        "t": "$\\sqrt{26}$",
        "fb": "Radicals do not add under one sign.",
-       "ok": false
+       "ok": false,
+       "y": "Added the numbers under the roots. $\\sqrt{a} + \\sqrt{b}$ is not $\\sqrt{a + b}$."
       },
       {
        "t": "$5\\sqrt{4}$",
        "fb": "The radicand stays $2$.",
-       "ok": false
+       "ok": false,
+       "y": "Added the radicands of the simplified roots. Only the numbers in front are added."
       },
       {
        "t": "$5\\sqrt{2}$",
@@ -1867,8 +2168,32 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "p": "The roots look different, but both $8$ and $18$ are a square number times $2$. Simplify first."
+      },
+      {
+       "w": "$\\sqrt8 = 2\\sqrt2$ and $\\sqrt{18} = 3\\sqrt2$",
+       "r": "Take out the square factors $4$ and $9$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$8 = 4 \\times 2$ and $18 = 9 \\times 2$"
+        ]
+       ]
+      },
+      {
        "w": "$2\\sqrt2 + 3\\sqrt2 = 5\\sqrt2$",
-       "r": "Simplify first, then combine."
+       "r": "Add the like terms.",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 2$, $q = 3$, $a = 2$"
+        ]
+       ]
+      },
+      {
+       "k": "Estimate: $\\sqrt8 + \\sqrt{18} \\approx 2.83 + 4.24 = 7.07$, and $5\\sqrt2 \\approx 7.07$."
       }
      ],
      "marks": 1
@@ -1882,12 +2207,14 @@ window.UNITS.t2={
       {
        "t": "$5\\sqrt{3}$",
        "fb": "This adds $3\\sqrt3$ and $2\\sqrt3$.",
-       "ok": false
+       "ok": false,
+       "y": "Added $3\\sqrt3$ and $2\\sqrt3$ instead of multiplying them."
       },
       {
        "t": "$\\sqrt{39}$",
        "fb": "Multiply, do not add.",
-       "ok": false
+       "ok": false,
+       "y": "Added under one root. Multiplying two square roots multiplies the numbers inside."
       },
       {
        "t": "$18$",
@@ -1897,13 +2224,31 @@ window.UNITS.t2={
       {
        "t": "$324$",
        "fb": "Take the square root of $324$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied but forgot to take the square root at the end."
       }
      ],
      "sol": [
       {
-       "w": "$\\sqrt{27 \\times 12} = \\sqrt{324}$",
-       "r": "Use $\\sqrt a \\sqrt b = \\sqrt{ab}$."
+       "p": "A product of square roots can go under one root. Look for a perfect square afterwards."
+      },
+      {
+       "w": "$\\sqrt{27} \\cdot \\sqrt{12} = \\sqrt{27 \\times 12} = \\sqrt{324}$",
+       "r": "Multiply the numbers under a single root.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$a = 27$, $b = 12$"
+        ]
+       ]
+      },
+      {
+       "w": "$\\sqrt{324} = 18$",
+       "r": "Take the square root, using $18^2 = 324$."
+      },
+      {
+       "k": "Simplify first instead: $3\\sqrt3 \\times 2\\sqrt3 = 6 \\times 3 = 18$."
       }
      ],
      "marks": 1
@@ -1921,19 +2266,39 @@ window.UNITS.t2={
        "text": "Simplify $5\\sqrt{27} - 11\\sqrt{3}$.",
        "sol": [
         {
-         "w": "$\\sqrt{27} = 3\\sqrt3$",
-         "r": "Simplify the first radical.",
-         "m": "M1"
+         "p": "The two radicands differ, but $27$ contains $3$. Simplify $\\sqrt{27}$ and look for like radicals."
         },
         {
-         "w": "$15\\sqrt3 - 11\\sqrt3$",
-         "r": "Multiply by $5$.",
+         "w": "$\\sqrt{27} = \\sqrt9 \\cdot \\sqrt3 = 3\\sqrt3$",
+         "r": "Take the square factor $9$ out of $27$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 9$, $b = 3$"
+          ]
+         ]
+        },
+        {
+         "w": "$5 \\times 3\\sqrt3 - 11\\sqrt3 = 15\\sqrt3 - 11\\sqrt3$",
+         "r": "Multiply the new $3$ by the $5$ in front.",
          "m": "M1"
         },
         {
          "w": "$4\\sqrt{3}$",
-         "r": "Subtract the coefficients.",
-         "m": "A1"
+         "r": "Subtract the numbers in front.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 15$, $q = -11$, $a = 3$"
+          ]
+         ]
+        },
+        {
+         "k": "With $\\sqrt3 \\approx 1.732$: $5(5.196) - 11(1.732) \\approx 6.93 = 4(1.732)$."
         }
        ],
        "ans": "$4\\sqrt3$"
@@ -1954,14 +2319,27 @@ window.UNITS.t2={
        "text": "Simplify $\\sqrt[3]{16} \\cdot \\sqrt[3]{4}$.",
        "sol": [
         {
-         "w": "$\\sqrt[3]{64}$",
-         "r": "Multiply under one root.",
-         "m": "M1A1"
+         "p": "Both are cube roots, so they can be multiplied under one root. Then look for a perfect cube."
+        },
+        {
+         "w": "$\\sqrt[3]{16} \\cdot \\sqrt[3]{4} = \\sqrt[3]{64}$",
+         "r": "Multiply $16$ by $4$ under one cube root.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 3$, $a = 16$, $b = 4$"
+          ]
+         ]
         },
         {
          "w": "$4$",
-         "r": "$4^3 = 64$.",
+         "r": "Read the cube root, since $4^3 = 64$.",
          "m": "A1"
+        },
+        {
+         "k": "Write both as powers of $2$: $2^{4/3} \\cdot 2^{2/3} = 2^2 = 4$."
         }
        ],
        "ans": "$4$"
@@ -1972,24 +2350,44 @@ window.UNITS.t2={
        "text": "Simplify $3a\\sqrt[4]{32a^5} + a^2\\sqrt[4]{162a}$, $a > 0$.",
        "sol": [
         {
-         "w": "$\\sqrt[4]{32a^5} = 2a\\sqrt[4]{2a}$",
-         "r": "$32 = 16 \\cdot 2$.",
-         "m": "M1"
+         "p": "The two roots have the same index but look unlike. Take fourth powers out of each until the same radical appears."
+        },
+        {
+         "w": "$\\sqrt[4]{32a^5} = \\sqrt[4]{16a^4} \\cdot \\sqrt[4]{2a} = 2a\\sqrt[4]{2a}$",
+         "r": "Take out $16a^4$, since $32 = 16 \\cdot 2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 4$, one factor a fourth power"
+          ]
+         ]
         },
         {
          "w": "$\\sqrt[4]{162a} = 3\\sqrt[4]{2a}$",
-         "r": "$162 = 81 \\cdot 2$.",
+         "r": "Take out $81$, since $162 = 81 \\cdot 2$.",
          "m": "M1"
         },
         {
          "w": "$6a^2\\sqrt[4]{2a} + 3a^2\\sqrt[4]{2a}$",
-         "r": "Multiply by the outside factors.",
+         "r": "Multiply by the factors in front, $3a$ and $a^2$.",
          "m": "A1"
         },
         {
          "w": "$9a^2\\sqrt[4]{2a}$",
-         "r": "Combine like radicals.",
-         "m": "A1"
+         "r": "Add the like radicals.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 6a^2$, $q = 3a^2$, $n = 4$"
+          ]
+         ]
+        },
+        {
+         "k": "Test $a = 8$, where $\\sqrt[4]{2a} = 2$: the question gives $768 + 384 = 1152$, and $9(64)(2) = 1152$."
         }
        ],
        "ans": "$9a^2\\sqrt[4]{2a}$"
@@ -2010,14 +2408,27 @@ window.UNITS.t2={
        "text": "Expand and simplify $(3 + \\sqrt{5})^2$.",
        "sol": [
         {
-         "w": "$9 + 6\\sqrt5 + 5$",
-         "r": "Square the binomial.",
-         "m": "M1A1"
+         "p": "This is a sum of two terms, squared. There is a middle term, so it is not just $9 + 5$."
+        },
+        {
+         "w": "$(3 + \\sqrt5)^2 = 9 + 6\\sqrt5 + 5$",
+         "r": "Square the first term, double the product, and square the second.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$a = 3$, $b = \\sqrt5$"
+          ]
+         ]
         },
         {
          "w": "$14 + 6\\sqrt{5}$",
          "r": "Add the whole numbers.",
          "m": "A1"
+        },
+        {
+         "k": "With $\\sqrt5 \\approx 2.236$: $5.236^2 \\approx 27.42$, and $14 + 6(2.236) \\approx 27.42$."
         }
        ],
        "ans": "$14 + 6\\sqrt5$"
@@ -2028,19 +2439,39 @@ window.UNITS.t2={
        "text": "A rectangle has sides $\\sqrt{12} + 1$ and $\\sqrt{3}$. Find the area and perimeter in simplest form.\n\n[[geo auto 220 100 | poly 0,0 8,0 8,3.1 0,3.1 | side 8,0 0,0 √12 + 1 | side 8,3.1 8,0 √3]]",
        "sol": [
         {
-         "w": "$\\sqrt{12} = 2\\sqrt3$",
-         "r": "Simplify first.",
-         "m": "M1"
+         "p": "Area multiplies the two sides and perimeter adds them. Simplify $\\sqrt{12}$ first so both use $\\sqrt3$."
+        },
+        {
+         "w": "$\\sqrt{12} = \\sqrt4 \\cdot \\sqrt3 = 2\\sqrt3$",
+         "r": "Simplify the long side first.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 4$, $b = 3$"
+          ]
+         ]
         },
         {
          "w": "Area $= \\sqrt3(2\\sqrt3 + 1) = 6 + \\sqrt3$",
-         "r": "Multiply both terms.",
-         "m": "A1"
+         "r": "Multiply the width by both terms of the length.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = \\sqrt3$"
+          ]
+         ]
         },
         {
          "w": "Perimeter $= 2(2\\sqrt3 + 1 + \\sqrt3) = 2 + 6\\sqrt3$",
-         "r": "Double the sum of the sides.",
+         "r": "Add one length and one width, then double.",
          "m": "A1"
+        },
+        {
+         "k": "Sides of about $4.46$ and $1.73$ give area $7.73$ and perimeter $12.39$, matching both answers."
         }
        ],
        "ans": "Area $6 + \\sqrt3$; perimeter $2 + 6\\sqrt3$"
@@ -2074,7 +2505,8 @@ window.UNITS.t2={
       {
        "t": "$x > 4$",
        "fb": "$x = 4$ is allowed, since $\\sqrt0 = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Left out the end value. $\\sqrt0 = 0$ is a real number, so $x = 4$ is allowed."
       },
       {
        "t": "$x \\ge 4$",
@@ -2084,22 +2516,41 @@ window.UNITS.t2={
       {
        "t": "All real numbers",
        "fb": "A square root of a negative number is not real.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that a square root limits what can go inside it."
       },
       {
        "t": "$x \\ge -4$",
        "fb": "$x - 4 \\ge 0$ gives $x \\ge 4$.",
-       "ok": false
+       "ok": false,
+       "y": "Got the sign of $4$ wrong. At $x = 0$ the number under the root is $-4$."
       }
      ],
      "sol": [
+      {
+       "p": "A square root accepts only a radicand that is zero or more. Apply that to everything under the root."
+      },
+      {
+       "w": "$x - 4 \\ge 0$",
+       "r": "Require the radicand to be at least $0$.",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x - 4$"
+        ]
+       ]
+      },
+      {
+       "w": "$x \\ge 4$",
+       "r": "Add $4$ to both sides."
+      },
       {
        "f": "[[plot -1 12 -2 4 | grid | root 1,4,0 | pt 4,0 nw (4, 0)]]",
        "c": "The graph starts at x = 4."
       },
       {
-       "w": "$x - 4 \\ge 0$",
-       "r": "Set the radicand to be at least $0$."
+       "k": "$x = 4$ gives $\\sqrt{0} = 0$, which works, but $x = 3$ gives $\\sqrt{-1}$, which does not."
       }
      ],
      "marks": 1
@@ -2113,12 +2564,14 @@ window.UNITS.t2={
       {
        "t": "$x \\ge 2$",
        "fb": "Neither the sign nor the rule is right.",
-       "ok": false
+       "ok": false,
+       "y": "Used the square root condition and also got the sign of $2$ wrong."
       },
       {
        "t": "$x > 0$",
        "fb": "Negative inputs are fine.",
-       "ok": false
+       "ok": false,
+       "y": "Ruled out negative inputs, but $x = -10$ gives $\\sqrt[3]{-8} = -2$."
       },
       {
        "t": "All real numbers",
@@ -2128,17 +2581,35 @@ window.UNITS.t2={
       {
        "t": "$x \\ge -2$",
        "fb": "That is the rule for square roots.",
-       "ok": false
+       "ok": false,
+       "y": "Used the square root condition. An odd root does not need a radicand of $0$ or more."
       }
      ],
      "sol": [
+      {
+       "p": "Look at the index first. This is a cube root, so ask whether any number is forbidden inside it."
+      },
+      {
+       "w": "$\\sqrt[3]{-10 + 2} = \\sqrt[3]{-8} = -2$",
+       "r": "Test a negative radicand, using $x = -10$.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 3$, $a = -8$, $b = -2$"
+        ]
+       ]
+      },
+      {
+       "w": "All real numbers",
+       "r": "Conclude that no value of $x$ is ruled out."
+      },
       {
        "f": "[[plot -10 8 -4 4 | grid | root 1,-2,0,3 | pt -2,0 nw (−2, 0)]]",
        "c": "The graph goes on forever in both directions."
       },
       {
-       "w": "$\\sqrt[3]{-8} = -2$",
-       "r": "Every real number has a cube root."
+       "k": "Pick any number $c$. Then $x = c - 2$ puts $c$ under the root, and $c$ has a cube root."
       }
      ],
      "marks": 1
@@ -2152,12 +2623,14 @@ window.UNITS.t2={
       {
        "t": "$y = \\sqrt{x + 2} - 1$",
        "fb": "It starts at $(-2, -1)$.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the two shifts. The inside number moves across and the outside number moves up."
       },
       {
        "t": "$y = -\\sqrt{x + 1} + 2$",
        "fb": "It falls to the right.",
-       "ok": false
+       "ok": false,
+       "y": "Has the right start, but the minus sign in front makes the graph fall."
       },
       {
        "t": "$y = \\sqrt{x + 1} + 2$",
@@ -2167,17 +2640,35 @@ window.UNITS.t2={
       {
        "t": "$y = \\sqrt{x - 1} + 2$",
        "fb": "It starts at $(1, 2)$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the sign inside backwards, which puts the start at $(1, 2)$."
       }
      ],
      "sol": [
+      {
+       "p": "A square root graph starts where the radicand is zero, and the sign in front of the root says whether it rises."
+      },
+      {
+       "w": "$x + 1 = 0$ gives $x = -1$, and then $y = 2$",
+       "r": "Find the starting point of $y = \\sqrt{x + 1} + 2$.",
+       "rules": [
+        [
+         "Square root graph",
+         "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+         "$h = -1$, $k = 2$"
+        ]
+       ]
+      },
+      {
+       "w": "The number in front of the root is $+1$, so the graph rises",
+       "r": "Check the direction of the curve."
+      },
       {
        "f": "[[plot -3 9 -1 7 | grid | root 1,-1,2 | pt -1,2 w (−1, 2)]]",
        "c": ""
       },
       {
-       "w": "$x + 1 = 0$ gives $x = -1$, $y = 2$",
-       "r": "Find the starting point."
+       "k": "At $x = 3$ the value is $\\sqrt4 + 2 = 4$, to the right of the start and higher."
       }
      ],
      "marks": 1
@@ -2195,14 +2686,20 @@ window.UNITS.t2={
        "text": "Complete a table for $x = -5, -4, -1, 4$.",
        "sol": [
         {
-         "w": "$f(-5) = -3$, $f(-4) = -1$",
-         "r": "Substitute into $2\\sqrt{x+5} - 3$.",
+         "p": "Each given $x$ makes $x + 5$ a square number, so every square root comes out exactly."
+        },
+        {
+         "w": "$f(-5) = 2\\sqrt0 - 3 = -3$ and $f(-4) = 2\\sqrt1 - 3 = -1$",
+         "r": "Add $5$, take the root, double it and subtract $3$.",
          "m": "M1"
         },
         {
-         "w": "$f(-1) = 1$, $f(4) = 3$",
-         "r": "$\\sqrt4 = 2$ and $\\sqrt9 = 3$.",
+         "w": "$f(-1) = 2\\sqrt4 - 3 = 1$ and $f(4) = 2\\sqrt9 - 3 = 3$",
+         "r": "Do the same for the other two values.",
          "m": "A1"
+        },
+        {
+         "k": "The outputs go up in $2$s, matching roots $0, 1, 2, 3$ that are each doubled."
         }
        ],
        "ans": "$-3, -1, 1, 3$"
@@ -2213,14 +2710,27 @@ window.UNITS.t2={
        "text": "Sketch the graph.\n\n[[plot -6 6 -4 5 | grid]]",
        "sol": [
         {
+         "p": "Use the starting point and the table from part (a), then draw a smooth curve that flattens."
+        },
+        {
          "w": "Start at $(-5, -3)$ and rise, getting flatter",
-         "r": "This is a square root shape.",
-         "m": "M1"
+         "r": "Mark where the radicand is zero and picture the square root shape.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square root graph",
+           "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+           "$h = -5$, $k = -3$"
+          ]
+         ]
         },
         {
          "w": "[[plot -6 6 -4 5 | grid | root 2,-5,-3 | pt -5,-3 e (−5, −3) | pt -4,-1 e (−4, −1) | pt -1,1 nw (−1, 1) | pt 4,3 nw (4, 3)]]",
          "r": "Draw through the table points.",
          "m": "A1"
+        },
+        {
+         "k": "Each rise of $2$ takes a longer step across, $1$, then $3$, then $5$, so the curve flattens."
         }
        ],
        "ans": "A root curve from $(-5,-3)$ through $(-4,-1)$, $(-1,1)$, $(4,3)$"
@@ -2231,14 +2741,27 @@ window.UNITS.t2={
        "text": "State the domain and range.",
        "sol": [
         {
+         "p": "The domain comes from the radicand. The range starts at the smallest value a square root can take."
+        },
+        {
          "w": "Domain $x \\ge -5$",
-         "r": "The radicand must not be negative.",
-         "m": "A1"
+         "r": "Require $x + 5 \\ge 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "the radicand is $x + 5$"
+          ]
+         ]
         },
         {
          "w": "Range $y \\ge -3$",
-         "r": "The graph starts at its lowest point.",
+         "r": "Use $\\sqrt{x + 5} \\ge 0$, so the lowest output is $2(0) - 3$.",
          "m": "A1"
+        },
+        {
+         "k": "The sketch begins at $(-5, -3)$ and only goes right and up from there."
         }
        ],
        "ans": "Domain $x \\ge -5$, range $y \\ge -3$"
@@ -2259,14 +2782,27 @@ window.UNITS.t2={
        "text": "Complete a table for $x = -7, 0, 1, 2, 9$.",
        "sol": [
         {
-         "w": "$g(-7) = -4$, $g(0) = -2$, $g(1) = 0$",
-         "r": "Cube roots of $-8$, $-1$, $0$.",
-         "m": "M1"
+         "p": "The given $x$ values make $x - 1$ a perfect cube, so each cube root is a whole number."
         },
         {
-         "w": "$g(2) = 2$, $g(9) = 4$",
-         "r": "Cube roots of $1$ and $8$.",
+         "w": "$g(-7) = 2\\sqrt[3]{-8} = -4$, $g(0) = 2\\sqrt[3]{-1} = -2$ and $g(1) = 0$",
+         "r": "Subtract $1$, take the cube root, then double.",
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$n = 3$"
+          ]
+         ]
+        },
+        {
+         "w": "$g(2) = 2\\sqrt[3]{1} = 2$ and $g(9) = 2\\sqrt[3]{8} = 4$",
+         "r": "Do the same for the inputs above $1$.",
          "m": "A1"
+        },
+        {
+         "k": "The values match in pairs about $x = 1$: $-4$ with $4$, and $-2$ with $2$."
         }
        ],
        "ans": "$-4, -2, 0, 2, 4$"
@@ -2277,14 +2813,20 @@ window.UNITS.t2={
        "text": "State the domain and range, and sketch the graph.\n\n[[plot -8 10 -6 6 | grid]]",
        "sol": [
         {
+         "p": "An odd root has no restriction. Plot the points from part (a) and join them in an S shape."
+        },
+        {
          "w": "All real $x$ and all real $y$",
-         "r": "A cube root accepts and gives every real number.",
+         "r": "Note that a cube root accepts and gives every real number.",
          "m": "A1"
         },
         {
          "w": "[[plot -8 10 -6 6 | grid | root 2,1,0,3 | pt -7,-4 se (−7, −4) | pt 0,-2 e (0, −2) | pt 1,0 se (1, 0) | pt 2,2 nw (2, 2) | pt 9,4 nw (9, 4)]]",
          "r": "Join the points with an S-shaped curve.",
          "m": "A1"
+        },
+        {
+         "k": "A half turn about the middle point $(1, 0)$ should leave the curve looking the same."
         }
        ],
        "ans": "Domain and range all real numbers"
@@ -2305,19 +2847,32 @@ window.UNITS.t2={
        "text": "Find the domain, range and starting point.",
        "sol": [
         {
+         "p": "The $x$ inside has a minus sign, so expect the graph to run to the left. The minus in front flips it downwards."
+        },
+        {
          "w": "$4 - x \\ge 0$ gives $x \\le 4$",
-         "r": "Divide by $-1$ reverses the sign.",
-         "m": "M1"
+         "r": "Require the radicand to be $0$ or more. Dividing by $-1$ reverses the sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "the radicand is $4 - x$"
+          ]
+         ]
         },
         {
          "w": "Starting point $(4, 1)$",
-         "r": "The radicand is zero at $x = 4$.",
+         "r": "Put $x = 4$, where the radicand is zero, into $h$.",
          "m": "A1"
         },
         {
          "w": "Range $y \\le 1$",
-         "r": "The root is subtracted from $1$.",
+         "r": "Taking away a root that is $0$ or more can only lower the $1$.",
          "m": "A1"
+        },
+        {
+         "k": "Try $x = 0$: $h(0) = -2 + 1 = -1$, which is left of $4$ and below $1$."
         }
        ],
        "ans": "Domain $x \\le 4$, range $y \\le 1$, start $(4, 1)$"
@@ -2328,18 +2883,24 @@ window.UNITS.t2={
        "text": "Find the $x$-intercept.",
        "sol": [
         {
+         "p": "An $x$-intercept is where the output is zero. Get the root alone before squaring."
+        },
+        {
          "w": "$\\sqrt{4 - x} = 1$",
-         "r": "Set $h(x) = 0$.",
+         "r": "Set $h(x) = 0$ and move the root to the other side.",
          "m": "M1"
         },
         {
          "w": "$x = 3$",
-         "r": "Square both sides: $4 - x = 1$.",
+         "r": "Square both sides to get $4 - x = 1$.",
          "m": "A1"
         },
         {
          "f": "[[plot -8 6 -4 4 | grid | fn 1-sqrt(4-x) ; -8 4 | pt 4,1 n (4, 1) | pt 3,0 se (3, 0)]]",
          "c": ""
+        },
+        {
+         "k": "Substitute back: $h(3) = -\\sqrt{1} + 1 = 0$."
         }
        ],
        "ans": "$(3, 0)$"
@@ -2372,17 +2933,20 @@ window.UNITS.t2={
       {
        "t": "$3$ right and $2$ down",
        "fb": "The outside $+2$ moves up.",
-       "ok": false
+       "ok": false,
+       "y": "Read the outside $+2$ as a move down."
       },
       {
        "t": "$3$ left and $2$ up",
        "fb": "The inside sign is opposite to the direction.",
-       "ok": false
+       "ok": false,
+       "y": "Took the sign inside at face value. $x - 3$ moves the graph right."
       },
       {
        "t": "$2$ right and $3$ up",
        "fb": "The numbers are swapped.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped which number is the sideways move."
       },
       {
        "t": "$3$ right and $2$ up",
@@ -2392,12 +2956,26 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "p": "The number inside the bracket moves the graph across, and the number outside moves it up or down."
+      },
+      {
+       "w": "$h = 3$ and $k = 2$",
+       "r": "Match the equation with $y = f(x - h) + k$.",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "$a = 1$, $b = 1$, $h = 3$, $k = 2$"
+        ]
+       ],
+       "y": "At $x = 3$ the bracket is $0$, so what happened at $0$ now happens $3$ to the right."
+      },
+      {
        "f": "[[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s]]",
        "c": "An example with f(x) = x². The dashed graph moves 3 right and 2 up."
       },
       {
-       "w": "$h = 3$ and $k = 2$",
-       "r": "$y = f(x - h) + k$."
+       "k": "With $f(x) = x^2$, the lowest point moves from $(0, 0)$ to $(3, 2)$."
       }
      ],
      "marks": 1
@@ -2411,12 +2989,14 @@ window.UNITS.t2={
       {
        "t": "Shift right $2$",
        "fb": "Shifts use addition.",
-       "ok": false
+       "ok": false,
+       "y": "Confused multiplying with adding. $f(x - 2)$ is a shift right by $2$."
       },
       {
        "t": "Horizontal stretch by factor $2$",
        "fb": "A larger $b$ compresses.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a larger number to stretch. Inside the function it squeezes."
       },
       {
        "t": "Horizontal shrink by factor $\\tfrac12$",
@@ -2426,17 +3006,32 @@ window.UNITS.t2={
       {
        "t": "Vertical stretch by factor $2$",
        "fb": "The $2$ is inside the function.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the inside factor as outside. $y = 2f(x)$ stretches vertically."
       }
      ],
      "sol": [
+      {
+       "p": "The $2$ acts on $x$ before $f$ does, so it changes the graph sideways, in the opposite way to how it looks."
+      },
+      {
+       "w": "The point at $x = a$ moves to $x = \\dfrac{a}{2}$",
+       "r": "Find which input of the new graph gives the old value $f(a)$.",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "$b = 2$"
+        ]
+       ],
+       "y": "$f\\left(2 \\cdot \\dfrac a2\\right) = f(a)$, so each height appears at half the old $x$ value."
+      },
       {
        "f": "[[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x]]",
        "c": "An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x)."
       },
       {
-       "w": "The point at $x = a$ moves to $x = \\tfrac a2$",
-       "r": "Inputs are reached twice as fast."
+       "k": "If $f(x) = x - 4$, the zero is at $4$, while $f(2x) = 2x - 4$ has its zero at $2$."
       }
      ],
      "marks": 1
@@ -2455,27 +3050,43 @@ window.UNITS.t2={
       {
        "t": "$y = f(x) - 1$",
        "fb": "That shifts down.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted $1$, which moves the graph down without flipping it."
       },
       {
        "t": "$y = |f(x)|$",
        "fb": "That folds only the negative part.",
-       "ok": false
+       "ok": false,
+       "y": "Flips only the parts below the axis. Parts above it stay where they are."
       },
       {
        "t": "$y = f(-x)$",
        "fb": "That reflects in the $y$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the input, which reflects in the $y$-axis."
       }
      ],
      "sol": [
+      {
+       "p": "A reflection in the $x$-axis turns each height upside down and leaves $x$ alone."
+      },
+      {
+       "w": "$(x, y) \\to (x, -y)$",
+       "r": "Change the sign of every output and keep every input.",
+       "rules": [
+        [
+         "Reflection in the x-axis",
+         "$y = -f(x)$",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -3 6 -5 5 | fd (x-2)^2/2+1 | fn -(x-2)^2/2-1]]",
        "c": "An example. The dashed graph y = f(x) is reflected in the x-axis."
       },
       {
-       "w": "$(x, y) \\to (x, -y)$",
-       "r": "Outputs change sign."
+       "k": "A point such as $(2, 3)$ goes to $(2, -3)$, the same distance below the axis."
       }
      ],
      "marks": 1
@@ -2493,28 +3104,41 @@ window.UNITS.t2={
        "text": "Describe the transformations that take the graph of $f$ to $g$.",
        "sol": [
         {
+         "p": "Compare $g$ with $a\\,f(x - h) + k$. The value of $a$ gives the flip and stretch, and $h$ and $k$ give the shifts."
+        },
+        {
          "w": "Reflection in the $x$-axis",
-         "r": "The coefficient is negative.",
-         "m": "A1"
+         "r": "Look at the sign of $a = -3$, which is negative.",
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = -3$, $h = 4$, $k = 2$"
+          ]
+         ]
         },
         {
          "w": "Vertical stretch by factor $3$",
-         "r": "$|a| = 3$.",
+         "r": "Use the size of $a$ without its sign.",
          "m": "A1"
         },
         {
          "w": "Shift $4$ right",
-         "r": "$x - 4$ moves right.",
+         "r": "Read $h$ from $x - 4$.",
          "m": "A1"
         },
         {
          "w": "Shift $2$ up",
-         "r": "$k = 2$.",
+         "r": "Read $k$ from the $+2$ outside the root.",
          "m": "A1"
         },
         {
          "f": "[[plot -1 12 -8 5 | grid | fd sqrt(x) | root -3,4,2 | pt 4,2 ne (4, 2)]]",
          "c": "The dashed graph is f and the solid graph is g."
+        },
+        {
+         "k": "The point $(1, 1)$ on $f$ should land at $(5, -1)$, and $g(5) = -3 + 2 = -1$."
         }
        ],
        "ans": "Reflect in $x$-axis, stretch by $3$, move $4$ right and $2$ up"
@@ -2535,23 +3159,36 @@ window.UNITS.t2={
        "text": "Find its image on $g(x) = -3f(x + 2) + 1$.",
        "sol": [
         {
-         "w": "New $x = 9 - 2 = 7$",
-         "r": "The inside shift moves $2$ left.",
+         "p": "The input given to $f$ must still be $9$. Find the new $x$ from that, then change the old $y$."
+        },
+        {
+         "w": "$x + 2 = 9$ gives $x = 7$",
+         "r": "Make the inside of $f$ equal to the old input.",
          "m": "M1"
         },
         {
-         "w": "New $y = -3(4) + 1 = -11$",
-         "r": "Apply the outside changes to $y$.",
-         "m": "M1"
+         "w": "$y = -3(4) + 1 = -11$",
+         "r": "Multiply the old $y$ by $-3$, then add $1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = -3$, $h = -2$, $k = 1$"
+          ]
+         ]
         },
         {
          "w": "$(7, -11)$",
-         "r": "Write the point.",
+         "r": "Write the new point.",
          "m": "A1"
         },
         {
          "f": "[[plot -2 12 -13 7 | grid | pt 9,4 ne (9, 4) | pt 7,-11 w (7, −11) | arr 9,4 7.05,-10.6]]",
          "c": ""
+        },
+        {
+         "k": "Substitute $x = 7$: $g(7) = -3f(9) + 1 = -3(4) + 1 = -11$."
         }
        ],
        "ans": "$(7, -11)$"
@@ -2562,23 +3199,36 @@ window.UNITS.t2={
        "text": "Describe the transformations from $f(x) = \\sqrt[3]{x}$ to $g(x) = \\sqrt[3]{-3(x - 5)}$.",
        "sol": [
         {
+         "p": "The inside is already written as $b(x - h)$. Anything inside the root changes the graph sideways."
+        },
+        {
          "w": "Reflection in the $y$-axis",
-         "r": "$b$ is negative.",
-         "m": "A1"
+         "r": "Look at the sign of $b = -3$, which is negative.",
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$b = -3$, $h = 5$"
+          ]
+         ]
         },
         {
          "w": "Horizontal shrink by factor $\\tfrac13$",
-         "r": "$|b| = 3$.",
+         "r": "Use the reciprocal of the size of $b$.",
          "m": "A1"
         },
         {
          "w": "Shift $5$ right",
-         "r": "$h = 5$.",
+         "r": "Read $h$ from $x - 5$.",
          "m": "A1"
         },
         {
          "f": "[[plot -6 12 -4 4 | grid | root 1,0,0,3 | root -1.4422,5,0,3 | pt 5,0 ne (5, 0) | pt 0,0 nw]]",
          "c": "The graph of f passes through (0, 0) and the graph of g passes through (5, 0)."
+        },
+        {
+         "k": "$g(4) = \\sqrt[3]{3}$ is positive although $4$ is left of the center at $5$, which shows the reflection."
         }
        ],
        "ans": "Reflect in $y$-axis, shrink horizontally by $\\tfrac13$, move $5$ right"
@@ -2599,23 +3249,30 @@ window.UNITS.t2={
        "text": "Translate the graph $3$ units left, then reflect it in the $y$-axis. Find the new function $g(x)$.",
        "sol": [
         {
+         "p": "Apply the two changes in the order given. Each one replaces the $x$ in the current function."
+        },
+        {
          "w": "Translated: $(x + 3)^3 - 4$",
-         "r": "Replace $x$ with $x + 3$.",
+         "r": "Move $3$ left by writing $x + 3$ in place of $x$.",
          "m": "M1"
         },
         {
          "w": "Reflected: $(-x + 3)^3 - 4$",
-         "r": "Replace $x$ with $-x$.",
+         "r": "Reflect in the $y$-axis by writing $-x$ in place of $x$.",
          "m": "M1"
         },
         {
          "w": "$g(x) = -(x - 3)^3 - 4$",
-         "r": "$(-x + 3)^3 = -(x - 3)^3$.",
-         "m": "A1"
+         "r": "Take a factor of $-1$ out of the bracket.",
+         "m": "A1",
+         "y": "$(-1)^3 = -1$, so with an odd power the minus sign comes out in front."
         },
         {
          "f": "[[plot -6 7 -16 10 | fd x^3-4 | fn -(x-3)^3-4 | pt 0,-4 w (0, −4) | pt 3,-4 n (3, −4)]]",
          "c": "The dashed graph is f and the solid graph is g."
+        },
+        {
+         "k": "The point $(0, -4)$ moves to $(-3, -4)$ and reflects to $(3, -4)$, and $g(3) = -4$."
         }
        ],
        "ans": "$g(x) = -(x - 3)^3 - 4$"
@@ -2626,14 +3283,27 @@ window.UNITS.t2={
        "text": "Write $g(x)$ in standard form.",
        "sol": [
         {
+         "p": "Standard form means expanding the cube and then collecting like terms."
+        },
+        {
          "w": "$-(x^3 - 9x^2 + 27x - 27) - 4$",
-         "r": "Expand the cube.",
-         "m": "M1"
+         "r": "Expand the cubed bracket, keeping the minus sign outside.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cube of a binomial",
+           "$(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$",
+           "$a = x$, $b = 3$"
+          ]
+         ]
         },
         {
          "w": "$-x^3 + 9x^2 - 27x + 23$",
-         "r": "Change the signs and combine the constants.",
+         "r": "Change every sign inside, then combine $27$ and $-4$.",
          "m": "A1"
+        },
+        {
+         "k": "Both forms should agree at $x = 0$: the new one gives $23$, and $-(-3)^3 - 4 = 23$."
         }
        ],
        "ans": "$-x^3 + 9x^2 - 27x + 23$"
@@ -2666,12 +3336,14 @@ window.UNITS.t2={
       {
        "t": "The slope",
        "fb": "A root curve has no single slope.",
-       "ok": false
+       "ok": false,
+       "y": "A single slope belongs to a straight line. This curve keeps getting flatter."
       },
       {
        "t": "The $y$-intercept",
        "fb": "It may not exist.",
-       "ok": false
+       "ok": false,
+       "y": "A curve that starts right of the $y$-axis never crosses it, so this may not exist."
       },
       {
        "t": "The starting point $(h, k)$",
@@ -2681,13 +3353,31 @@ window.UNITS.t2={
       {
        "t": "The domain length",
        "fb": "The domain has no end.",
-       "ok": false
+       "ok": false,
+       "y": "The domain goes on forever, so it has no length to measure."
       }
      ],
      "sol": [
       {
+       "p": "The equation has two shifts and one stretch. Ask which feature of the graph gives away the shifts."
+      },
+      {
        "w": "$y = a\\sqrt{x - h} + k$",
-       "r": "The curve starts at $(h, k)$."
+       "r": "Write the general equation for a shifted square root.",
+       "rules": [
+        [
+         "Square root graph",
+         "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+         ""
+        ]
+       ]
+      },
+      {
+       "w": "Read the start of the curve for $h$ and $k$, then use another point for $a$",
+       "r": "Decide the order of work."
+      },
+      {
+       "k": "Once $h$ and $k$ are known, one more point leaves a single unknown, so $a$ can be found."
       }
      ],
      "marks": 1
@@ -2701,7 +3391,8 @@ window.UNITS.t2={
       {
        "t": "$y = \\sqrt{-x} - 5$",
        "fb": "That reflects in the $y$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Put the minus sign inside the root, which reflects in the $y$-axis."
       },
       {
        "t": "$y = -\\sqrt{x} + 5$",
@@ -2711,22 +3402,41 @@ window.UNITS.t2={
       {
        "t": "$y = \\sqrt{x} + 5$",
        "fb": "The reflection was not applied to the root.",
-       "ok": false
+       "ok": false,
+       "y": "Flipped the sign of the shift but not of the root."
       },
       {
        "t": "$y = -\\sqrt{x} - 5$",
        "fb": "The reflection also flips the shift.",
-       "ok": false
+       "ok": false,
+       "y": "Reflected the root term but not the $-5$. A reflection changes the sign of every term."
       }
      ],
      "sol": [
+      {
+       "p": "Make the two changes in order, and let the reflection act on the whole of the shifted function."
+      },
+      {
+       "w": "$\\sqrt{x} - 5$",
+       "r": "Shift down by subtracting $5$."
+      },
+      {
+       "w": "$-(\\sqrt x - 5) = -\\sqrt x + 5$",
+       "r": "Reflect by multiplying the whole function by $-1$.",
+       "rules": [
+        [
+         "Reflection in the x-axis",
+         "$y = -f(x)$",
+         ""
+        ]
+       ]
+      },
       {
        "f": "[[plot -1 10 -7 7 | grid | fd sqrt(x) | root -1,0,5 | pt 0,5 e (0, 5)]]",
        "c": "The dashed graph is y = √x."
       },
       {
-       "w": "$-(\\sqrt x - 5) = -\\sqrt x + 5$",
-       "r": "Reflect the whole function."
+       "k": "At $x = 0$ the shifted graph is at $-5$, and the reflection puts it at $5$."
       }
      ],
      "marks": 1
@@ -2740,17 +3450,20 @@ window.UNITS.t2={
       {
        "t": "$y = 6\\sqrt{x}$",
        "fb": "It gives $12$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the height $6$ as the stretch and forgot that $\\sqrt4 = 2$."
       },
       {
        "t": "$y = 2\\sqrt{x}$",
        "fb": "It gives $4$ at $x = 4$.",
-       "ok": false
+       "ok": false,
+       "y": "Gives only $4$ at $x = 4$, because the stretch is too small."
       },
       {
        "t": "$y = \\sqrt{x} + 4$",
        "fb": "It starts at $(0, 4)$.",
-       "ok": false
+       "ok": false,
+       "y": "Passes through $(4, 6)$, but it starts at $(0, 4)$ instead of the origin."
       },
       {
        "t": "$y = 3\\sqrt{x}$",
@@ -2760,12 +3473,29 @@ window.UNITS.t2={
      ],
      "sol": [
       {
+       "p": "The curve starts at the origin, so there are no shifts. Only the stretch is unknown, and the other point gives it."
+      },
+      {
+       "w": "$6 = a\\sqrt4$",
+       "r": "Substitute $(4, 6)$ into $y = a\\sqrt{x}$.",
+       "rules": [
+        [
+         "Square root graph",
+         "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+         "$h = 0$, $k = 0$"
+        ]
+       ]
+      },
+      {
+       "w": "$6 = 2a$, so $a = 3$",
+       "r": "Replace $\\sqrt4$ with $2$ and divide by $2$."
+      },
+      {
        "f": "[[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se]]",
        "c": ""
       },
       {
-       "w": "$6 = a\\sqrt4$, so $a = 3$",
-       "r": "Use the point to find $a$."
+       "k": "The equation $y = 3\\sqrt{x}$ gives $0$ at $x = 0$ and $6$ at $x = 4$."
       }
      ],
      "marks": 1
@@ -2783,23 +3513,36 @@ window.UNITS.t2={
        "text": "The graph of $f(x) = \\sqrt{x}$ is stretched vertically by $4$, then moved $2$ right and $3$ down. Write $g(x)$.",
        "sol": [
         {
+         "p": "Build the new function one change at a time, in the order the question gives."
+        },
+        {
          "w": "$4\\sqrt{x}$ after the stretch",
-         "r": "Multiply the outputs by $4$.",
+         "r": "Multiply every output by $4$.",
          "m": "M1"
         },
         {
          "w": "$4\\sqrt{x - 2}$ after the shift right",
-         "r": "Replace $x$ by $x - 2$.",
+         "r": "Write $x - 2$ in place of $x$.",
          "m": "M1"
         },
         {
          "w": "$g(x) = 4\\sqrt{x - 2} - 3$",
-         "r": "Subtract $3$.",
-         "m": "A1"
+         "r": "Shift down by subtracting $3$ from the output.",
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = 4$, $h = 2$, $k = -3$"
+          ]
+         ]
         },
         {
          "f": "[[plot -1 12 -4 10 | grid | root 4,2,-3 | pt 2,-3 e (2, −3)]]",
          "c": ""
+        },
+        {
+         "k": "Follow the point $(1, 1)$: it goes to $(1, 4)$, then $(3, 4)$, then $(3, 1)$, and $g(3) = 1$."
         }
        ],
        "ans": "$g(x) = 4\\sqrt{x-2} - 3$"
@@ -2820,19 +3563,32 @@ window.UNITS.t2={
        "text": "Write a rule for $g$.",
        "sol": [
         {
-         "w": "Start point $(-3, 0)$ gives $h = -3$, $k = 0$",
-         "r": "Read the start of the curve.",
-         "m": "M1"
+         "p": "The start of the curve gives both shifts. A marked point then fixes the stretch."
+        },
+        {
+         "w": "Start point $(-3, 0)$ gives $h = -3$ and $k = 0$",
+         "r": "Read where the curve begins.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square root graph",
+           "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+           "$h = -3$, $k = 0$"
+          ]
+         ]
         },
         {
          "w": "$1 = a\\sqrt{-2 + 3}$, so $a = 1$",
-         "r": "Use the point $(-2, 1)$.",
+         "r": "Substitute the point $(-2, 1)$.",
          "m": "M1"
         },
         {
          "w": "$g(x) = \\sqrt{x + 3}$",
-         "r": "Write the rule.",
+         "r": "Put $a$, $h$ and $k$ into the equation.",
          "m": "A1"
+        },
+        {
+         "k": "The third marked point fits: $\\sqrt{1 + 3} = 2$, and $(1, 2)$ is on the graph."
         }
        ],
        "ans": "$g(x) = \\sqrt{x+3}$"
@@ -2843,23 +3599,29 @@ window.UNITS.t2={
        "text": "The graph of $k$, a transformation of $\\sqrt[3]{x}$, passes through $(-1, -4)$, $(0, 0)$ and $(1, 4)$. Write a rule for $k$.\n\n[[plot -4 4 -6 6 | grid | dots -1,-4 0,0 1,4]]",
        "sol": [
         {
-         "w": "Center $(0, 0)$, so no shifts",
-         "r": "The S-shape is symmetric about the origin.",
+         "p": "The three points are symmetric about the origin, which is where an unshifted cube root has its center."
+        },
+        {
+         "w": "Center $(0, 0)$, so there are no shifts",
+         "r": "Find the middle of the S shape.",
          "m": "M1"
         },
         {
          "w": "$4 = a\\sqrt[3]{1}$",
-         "r": "Use $(1, 4)$.",
+         "r": "Substitute $(1, 4)$ into $k(x) = a\\sqrt[3]{x}$.",
          "m": "M1"
         },
         {
          "w": "$k(x) = 4\\sqrt[3]{x}$",
-         "r": "$a = 4$.",
+         "r": "Use $\\sqrt[3]{1} = 1$, so $a = 4$.",
          "m": "A1"
         },
         {
          "f": "[[plot -4 4 -6 6 | grid | root 4,0,0,3 | dots -1,-4 0,0 1,4]]",
          "c": ""
+        },
+        {
+         "k": "Test the third point: $k(-1) = 4(-1) = -4$."
         }
        ],
        "ans": "$k(x) = 4\\sqrt[3]{x}$"
@@ -2880,19 +3642,32 @@ window.UNITS.t2={
        "text": "Find $p(x)$.",
        "sol": [
         {
-         "w": "$h = 4$, $k = 3$",
-         "r": "Read the start point.",
-         "m": "M1A1"
+         "p": "The starting point gives $h$ and $k$, and $b$ is given. That leaves only $a$, so use the other labeled point."
+        },
+        {
+         "w": "$h = 4$ and $k = 3$",
+         "r": "Read the starting point $(4, 3)$.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$f(x) = \\sqrt{x}$ with $b = -1$, $h = 4$, $k = 3$"
+          ]
+         ]
         },
         {
          "w": "$-1 = a\\sqrt{-(0 - 4)} + 3$",
-         "r": "Substitute $(0, -1)$.",
+         "r": "Substitute the point $(0, -1)$.",
          "m": "M1"
         },
         {
          "w": "$p(x) = -2\\sqrt{4 - x} + 3$",
-         "r": "$2a = -4$.",
+         "r": "Use $\\sqrt4 = 2$, so $2a = -4$ and $a = -2$. Write the equation.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 3$ the value is $-2 + 3 = 1$, between the ends $-1$ and $3$, as the graph shows."
         }
        ],
        "ans": "$p(x) = -2\\sqrt{4-x}+3$"

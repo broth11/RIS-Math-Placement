@@ -18,6 +18,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 |---|---|---|---|
 | 2026-12-24 | Five samples: exponent rule, similar solids, parallel and perpendicular lines, arrangements, independence | 10 | Approved by Ben as the standard |
 | 2026-12-24 | AP Precalculus Unit 2, skills 1 to 3 | 25 | Three math-only checks read the same as one another, so each now says what it checks. No mistakes found in the questions. |
+| 2026-12-24 | AP Precalculus Unit 2, skills 4 to 9 | 49 | A multiple choice answer in words now shows its words beside the letter. The distributive property is written for a sum and a difference. No mistakes found in the questions. |
 
 ## Corrections to questions or answers
 
