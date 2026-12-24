@@ -2473,11 +2473,11 @@ window.UNITS.t2={
          "rules": [
           [
            "Square of a binomial",
-           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
            "$a = 3$, $b = \\sqrt5$"
           ]
          ],
-         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$14 + 6\\sqrt{5}$",
@@ -3362,11 +3362,11 @@ window.UNITS.t2={
          "rules": [
           [
            "Cube of a binomial",
-           "$(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$",
+           "$(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$",
            "$a = x$, $b = 3$"
           ]
          ],
-         "y": "Multiply $(a - b)^2 = a^2 - 2ab + b^2$ by $(a - b)$ once more and collect like terms."
+         "y": "Multiply $(a \\pm b)^2$ by $(a \\pm b)$ once more. Each middle term then appears three times."
         },
         {
          "w": "$-x^3 + 9x^2 - 27x + 23$",
@@ -4024,11 +4024,11 @@ window.UNITS.t2={
          "rules": [
           [
            "Square of a binomial",
-           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
            "$a = x$, $b = -3$"
           ]
          ],
-         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$x^2 - 7x + 6 = 0$, so $(x - 1)(x - 6) = 0$",
@@ -4083,11 +4083,11 @@ window.UNITS.t2={
          "rules": [
           [
            "Square of a binomial",
-           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
            "$a = 1$, $b = \\sqrt{x + 1}$"
           ]
          ],
-         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$x + 1 = 2\\sqrt{x + 1}$",
@@ -5920,11 +5920,11 @@ window.UNITS.t2={
          "rules": [
           [
            "Square of a binomial",
-           "$(a + b)^2 = a^2 + 2ab + b^2$",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
            "$a = x$, $b = -3$"
           ]
          ],
-         "y": "$(a + b)(a + b)$ has four products: $a^2$, $ab$, $ab$ and $b^2$."
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "k": "Test $x = 3$: the question gives $g(0) = 2$, and $\\sqrt{9 - 18 + 13} = 2$."

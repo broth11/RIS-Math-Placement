@@ -1150,8 +1150,7 @@ window.UNITS.t3={
            "$y = a\\,f(b(x - h)) + k$",
            "$a = -5$, $b = 1$, $h = -2$, $k = -3$"
           ]
-         ],
-         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+         ]
         },
         {
          "w": "Vertical stretch by factor $5$",
@@ -2721,8 +2720,7 @@ window.UNITS.t3={
            "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
            "the factors are $3x$, $x - 3$ and $x + 4$"
           ]
-         ],
-         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+         ]
         },
         {
          "w": "$x \\ne 0, 3, \\pm4$",
@@ -3086,7 +3084,8 @@ window.UNITS.t3={
            "$a(b \\pm c) = ab \\pm ac$",
            "$a = -2$"
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x \\ne \\pm5$",
@@ -3242,7 +3241,8 @@ window.UNITS.t3={
          "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
          "read backwards: multiplying both parts by $3x$ keeps the value"
         ]
-       ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
       },
       {
        "k": "Compare the two at $x = 3$: the original is $3 \\div \\dfrac83$, and the new fraction is $\\dfrac{27}{24}$. Each is $\\dfrac98$."
@@ -5347,8 +5347,7 @@ window.UNITS.t3={
          "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
          ""
         ]
-       ],
-       "y": "The inverse runs the function backwards, so what went in now comes out."
+       ]
       },
       {
        "w": "It gives the distance at which the brightness is $I$",

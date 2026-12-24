@@ -1,148 +1,217 @@
 @@mcq 1 | Key idea
 What is the degree of $(x^2 + 1)(x^3 - 2)$?
 * $5$ :: Degrees add when polynomials are multiplied.
-- $6$ :: Degrees do not multiply.
-- $3$ :: This is only the larger degree.
-- $2$ :: This is only the first factor.
+- $6$ :: Degrees do not multiply. ::: Multiplied the two degrees instead of adding them.
+- $3$ :: This is only the larger degree. ::: Took only the larger degree.
+- $2$ :: This is only the first factor. ::: Looked at the first factor alone.
+~plan The degree of a product comes from the leading terms of its factors.
 >> $x^2 \cdot x^3 = x^5$ || Multiply the leading terms.
+~rule Degree of a product | $2 + 3 = 5$
+~check Expanded, $x^5 + x^3 - 2x^2 - 2$ has highest power $5$.
 ?? degree((x**2+1)*(x**3-2),x)==5
 @@mcq 3 | Conclusion
 A polynomial graph falls on the left and rises on the right. Which is possible?
 * $f(x) = 2x^3 - x$ :: Odd degree with a positive leading coefficient.
-- $f(x) = -x^3$ :: This rises on the left.
-- $f(x) = x^4$ :: This rises on both sides.
-- $f(x) = -x^4$ :: This falls on both sides.
+- $f(x) = -x^3$ :: This rises on the left. ::: A negative leading coefficient makes the left end rise.
+- $f(x) = x^4$ :: This rises on both sides. ::: An even degree makes both ends go the same way.
+- $f(x) = -x^4$ :: This falls on both sides. ::: Both ends fall for this one.
+~plan Opposite ends point to one kind of degree, and the direction on the right gives the sign.
 >> [[plot -3 3 -6 6 | fn 2x^3-x]] || The graph of f(x) = 2x³ − x.
->> Odd degree, $a > 0$ || The ends point in opposite directions, up on the right.
+>> Odd degree with a positive leading coefficient || Read the two ends: opposite directions, rising on the right.
+~rule End behavior
+~check $f(-2) = -14$ is low and $f(2) = 14$ is high.
 @@mcq 5 | Common mistake
 A graph is above the $x$-axis and falling at $x = 2$. Which is true there?
 * $f(2) > 0$ and $f$ is decreasing :: Position and direction are separate facts.
-- $f(2) < 0$ and $f$ is decreasing :: Above the axis means positive.
-- $f(2) > 0$ and $f$ is increasing :: Falling means decreasing.
-- $f(2) = 0$ :: It is above the axis, not on it.
+- $f(2) < 0$ and $f$ is decreasing :: Above the axis means positive. ::: Above the axis means that the value is positive.
+- $f(2) > 0$ and $f$ is increasing :: Falling means decreasing. ::: A falling graph is decreasing.
+- $f(2) = 0$ :: It is above the axis, not on it. ::: A value of $0$ would put the point on the axis.
+~plan Treat the two facts separately: one is about the value and the other about the direction.
 >> [[plot -1 5 -3 6 | fn (x-3)^2-0.5 | pt 2,0.5 ne x = 2]] || An example: at x = 2 the graph is above the axis and going down.
 >> Above the axis: $f(2) > 0$. Falling: decreasing. || Read each property separately.
+~rule Increasing and decreasing
+~check A curve can be high up and still going down, as this example shows at $x = 2$.
 @@mcq 8 | Common mistake
 Which is $(x - 6)^2$?
 * $x^2 - 12x + 36$ :: The middle term is $2(x)(-6)$.
-- $x^2 - 36$ :: This is $(x - 6)(x + 6)$.
-- $x^2 + 36$ :: The middle term is missing.
-- $x^2 - 6x + 36$ :: The middle term is doubled.
+- $x^2 - 36$ :: This is $(x - 6)(x + 6)$. ::: That is the product $(x - 6)(x + 6)$.
+- $x^2 + 36$ :: The middle term is missing. ::: Squared each part and lost the middle term.
+- $x^2 - 6x + 36$ :: The middle term is doubled. ::: Took the product of the two parts once instead of twice.
+~plan Squaring a bracket gives a middle term, twice the product of its two parts.
 >> [[area x −6 | x −6 | x² −6x ; −6x 36]]
->> $x^2 - 2(6x) + 36$ || Use the square of a difference.
+>> $x^2 - 2(6x) + 36$ || Write the square of a difference.
+~rule Square of a binomial | $a = x$, $b = 6$
+>> $x^2 - 12x + 36$ || Work out the middle term.
+~check At $x = 6$ both the square and the expansion are $0$.
 ?? expand((x-6)**2)==x**2-12*x+36
 @@mcq 11 | Key idea
 Which has $(x + 1)$ as a factor?
 * $x^3 + 1$ :: $x^3 + 1 = (x + 1)(x^2 - x + 1)$.
-- $x^3 - 1$ :: Its factor is $x - 1$.
-- $x^2 + 1$ :: It has no real zero.
-- $x^3 + x + 1$ :: It is not $0$ at $x = -1$.
->> $(-1)^3 + 1 = 0$ || A factor $x + 1$ means $x = -1$ is a zero.
+- $x^3 - 1$ :: Its factor is $x - 1$. ::: At $x = -1$ it gives $-2$, not $0$.
+- $x^2 + 1$ :: It has no real zero. ::: At $x = -1$ it gives $2$, not $0$.
+- $x^3 + x + 1$ :: It is not $0$ at $x = -1$. ::: At $x = -1$ it gives $-1$, not $0$.
+~plan A polynomial has the factor $x + 1$ exactly when it equals zero at $x = -1$.
+>> $(-1)^3 + 1 = 0$ || Substitute $x = -1$.
+~rule Factor theorem | $r = -1$
+~check The sum of cubes confirms it: $x^3 + 1 = (x + 1)(x^2 - x + 1)$.
 ?? factor(x**3+1)==(x+1)*(x**2-x+1)
 @@mcq 14 | Conclusion
 How many different real solutions does $x^4 + 5x^2 + 4 = 0$ have?
 * $0$ :: Every term is positive or zero, and $4 > 0$.
-- $2$ :: $x^2 = -1$ and $x^2 = -4$ have no real roots.
-- $4$ :: That would need positive values of $x^2$.
-- $1$ :: $x = 0$ gives $4$, not $0$.
+- $2$ :: $x^2 = -1$ and $x^2 = -4$ have no real roots. ::: Each value of $x^2$ would have to be negative.
+- $4$ :: That would need positive values of $x^2$. ::: Four real roots would need two positive values of $x^2$.
+- $1$ :: $x = 0$ gives $4$, not $0$. ::: At $x = 0$ the value is $4$, so that is not a root.
+~plan Factor in $x^2$, then ask whether a square can take the values needed.
 >> [[plot -3 3 -2 14 | fn x^4+5x^2+4]] || The graph of y = x⁴ + 5x² + 4 never meets the x-axis.
->> $(x^2 + 1)(x^2 + 4) = 0$ || Neither factor can be zero for real $x$.
+>> $(x^2 + 1)(x^2 + 4) = 0$ || Factor, and note that neither bracket can be zero for a real $x$.
+~rule Factoring a trinomial | in $x^2$, with $p = 1$ and $q = 4$
+~check The smallest value of the left side is $4$, reached at $x = 0$.
 ?? [r for r in Poly(x**4+5*x**2+4,x).all_roots() if r.is_real]==[]
 @@mcq 17 | First step
 Which cubic has zeros $0$, $3$ and $-3$?
 * $x^3 - 9x$ :: It is $x(x - 3)(x + 3)$.
-- $x^3 + 9x$ :: Its only real zero is $0$.
-- $x^3 - 3x$ :: Its zeros are $0$ and $\pm\sqrt3$.
-- $x^2 - 9$ :: It does not have $0$ as a zero.
+- $x^3 + 9x$ :: Its only real zero is $0$. ::: Its second bracket is never zero.
+- $x^3 - 3x$ :: Its zeros are $0$ and $\pm\sqrt3$. ::: Its other zeros are $\pm\sqrt3$, not $\pm3$.
+- $x^2 - 9$ :: It does not have $0$ as a zero. ::: It has no factor $x$, so $0$ is not a zero.
+~plan Each zero gives one factor. Build the product, then compare.
 >> [[plot -5 5 -14 14 | fn x^3-9x | pt -3,0 nw −3 | pt 0,0 ne | pt 3,0 se 3]]
->> $x(x - 3)(x + 3) = x^3 - 9x$ || Multiply the factors.
+>> $x(x - 3)(x + 3) = x^3 - 9x$ || Multiply the three factors.
+~rule Factor theorem
+~rule Difference of squares | $a = x$, $b = 3$
+~check Substituting $3$ gives $27 - 27 = 0$.
 ?? set(solve(x**3-9*x,x))=={0,3,-3}
 @@frq 3,5 | On-level | Read a polynomial
 $f(x) = -(x + 3)(x - 1)(x - 4)$
 
 [[plot -5 6 -20 20 | -1,2,11,-12 | @ -3,0 1,0 4,0]]
 (a) [2] State the end behavior.
+~plan The leading term decides both ends. Multiply the $x$ from each bracket.
 >> Leading term $-x^3$ || Multiply the leading terms. || M1
->> $f(x) \to \infty$ as $x \to -\infty$, and $f(x) \to -\infty$ as $x \to \infty$ || Odd degree, negative coefficient. || A1
+~rule Degree of a product | $1 + 1 + 1 = 3$
+>> $f(x) \to \infty$ as $x \to -\infty$, and $f(x) \to -\infty$ as $x \to \infty$ || Read an odd degree with a negative coefficient. || A1
+~rule End behavior
+~check $f(-5) = 108$ is high on the left and $f(6) = -90$ is low on the right.
 = Up on the left, down on the right
 ?? limit(-(x+3)*(x-1)*(x-4),x,oo)==-oo
 (b) [2] State where $f(x) \ge 0$.
+~plan The sign "$\ge 0$" means on or above the axis, so the zeros themselves are included.
 >> Zeros $-3, 1, 4$ || Split the line at the zeros. || M1
->> $(-\infty, -3] \cup [1, 4]$ || The graph is on or above the axis there. || A1
+~rule Sign between zeros
+>> $(-\infty, -3] \cup [1, 4]$ || Pick the pieces on or above the axis, with square brackets at the zeros. || A1
 >> [[plot -5 6 -20 20 | -1,2,11,-12 | under -(x+3)(x-1)(x-4) ; -5 -3 | under -(x+3)(x-1)(x-4) ; 1 4 | pt -3,0 ne −3 | pt 1,0 nw 1 | pt 4,0 ne 4]] || The shaded parts are above the x-axis.
+~check $f(2) = 10$ is positive inside the answer and $f(0) = -12$ is negative outside it.
 = $(-\infty, -3] \cup [1, 4]$
 ?? -(-4+3)*(-4-1)*(-4-4)>0 and -(2+3)*(2-1)*(2-4)>0
 @@frq 7,8 | On-level | Expand
 (a) [3] Expand and simplify $(x - 3)^2(x + 2)$.
+~plan Deal with the square first, then multiply by the other bracket.
 >> $(x^2 - 6x + 9)(x + 2)$ || Square the binomial first. || M1
+~rule Square of a binomial | $a = x$, $b = -3$
 >> $x^3 + 2x^2 - 6x^2 - 12x + 9x + 18$ || Multiply each term. || M1
->> $x^3 - 4x^2 - 3x + 18$ || Collect like terms. || A1
+~rule Distributive property
+>> $x^3 - 4x^2 - 3x + 18$ || Collect the matching terms. || A1
+~rule Like terms
+~check The answer must be $0$ at $x = 3$: $27 - 36 - 9 + 18 = 0$.
 = $x^3 - 4x^2 - 3x + 18$
 ?? expand((x-3)**2*(x+2))==x**3-4*x**2-3*x+18
 @@frq 9,11 | On-level | Factor with cubes
 (a) [3] Factor completely $5x^4 + 40x$.
+~plan Take out everything shared, then see whether the bracket is one of the cube patterns.
 >> $5x(x^3 + 8)$ || Take out $5x$. || M1
->> $5x(x + 2)(x^2 - 2x + 4)$ || Use the sum of cubes. || M1A1
+~rule Distributive property | read backwards, with $a = 5x$
+>> $5x(x + 2)(x^2 - 2x + 4)$ || Factor the sum of two cubes. || M1A1
+~rule Sum of cubes | $a = x$, $b = 2$
+~check At $x = 1$ the question gives $45$ and the answer gives $5 \cdot 3 \cdot 3 = 45$.
 = $5x(x + 2)(x^2 - 2x + 4)$
 ?? expand(5*x*(x+2)*(x**2-2*x+4))==5*x**4+40*x
 @@frq 10,14 | On-level | Group and solve
 (a) [4] Solve $2x^3 + 3x^2 - 8x - 12 = 0$.
+~plan This is an equation with four terms: group to factor, then use each factor.
 >> $x^2(2x + 3) - 4(2x + 3) = 0$ || Factor in pairs. || M1
+~rule Distributive property | read backwards in each pair
 >> $(2x + 3)(x^2 - 4) = 0$ || Take out the common bracket. || A1
->> $(2x + 3)(x - 2)(x + 2) = 0$ || Difference of squares. || A1
+>> $(2x + 3)(x - 2)(x + 2) = 0$ || Factor the second bracket. || A1
+~rule Difference of squares | $a = x$, $b = 2$
 >> $x = -\tfrac32, 2, -2$ || Set each factor to zero. || A1
+~rule Zero product property
 >> [[plot -3 3 -16 8 | fn 2x^3+3x^2-8x-12 | pt -2,0 nw −2 | pt -1.5,0 ne −3/2 | pt 2,0 nw 2]]
+~check Substituting $2$ gives $16 + 12 - 16 - 12 = 0$.
 = $x = -2, -\dfrac32, 2$
 ?? set(solve(2*x**3+3*x**2-8*x-12,x))=={R(-3,2),2,-2}
 @@frq 12,14 | On-level | Quadratic form
 (a) [4] Solve $x^4 - 3x^2 - 4 = 0$ for real $x$.
->> $(x^2 - 4)(x^2 + 1) = 0$ || Factor with $u = x^2$. || M1
+~plan It is a quadratic in $x^2$. After finding $x^2$, ask which values a square can actually take.
+>> $(x^2 - 4)(x^2 + 1) = 0$ || Let $u$ stand for $x^2$, and factor $u^2 - 3u - 4$. || M1
+~rule Factoring a trinomial | $p = -4$, $q = 1$
 >> $x^2 = 4$ or $x^2 = -1$ || Set each factor to zero. || A1
->> $x^2 = -1$ has no real solution || A square cannot be negative. || R1
->> $x = \pm 2$ || Take both square roots of $4$. || A1
+~rule Zero product property
+>> $x^2 = -1$ has no real solution || Reject it, since a square cannot be negative. || R1
+>> $x = \pm2$ || Take both square roots of $4$. || A1
+~rule Solving with even powers | $n = 2$, $k = 4$
 >> [[plot -3 3 -8 12 | fn x^4-3x^2-4 | pt -2,0 ne −2 | pt 2,0 nw 2]]
+~check Both signs give $16 - 12 - 4 = 0$.
 = $x = \pm 2$
 ?? [r for r in solve(x**4-3*x**2-4,x) if r.is_real]==[-2,2]
 @@frq 17 | On-level | Build a function
 (a) [3] A cubic has zeros $-2$, $0$ and $5$ and passes through $(1, -24)$. Find it in factored form.
->> $f(x) = ax(x + 2)(x - 5)$ || Write one factor for each zero. || M1
+~plan Three zeros give three factors. The point then decides the number in front.
+>> $f(x) = ax(x + 2)(x - 5)$ || Call the cubic $f$, let $a$ be its leading coefficient, and write one factor for each zero. || M1
+~rule Factor theorem | zeros $-2$, $0$ and $5$
 >> $-24 = a(1)(3)(-4)$ || Substitute $(1, -24)$. || M1
->> $f(x) = 2x(x + 2)(x - 5)$ || $-12a = -24$. || A1
->> [[plot -4 7 -45 30 | fn 2x(x+2)(x-5) | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 5,0 se 5 | pt 1,-24 e (1, −24)]]
+>> $f(x) = 2x(x + 2)(x - 5)$ || Use $-12a = -24$, so $a = 2$. || A1
+>> [[plot -4 7 -45 30 | fn 2x(x+2)(x-5) | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 5,0 se 5 | pt 1,-24 e (1, −24), with a = 2 | yl f(x)]]
+~check At $x = 1$ the function is $2 \cdot 1 \cdot 3 \cdot (-4)$, which is $-24$.
 = $f(x) = 2x(x + 2)(x - 5)$
 ?? 2*1*3*(-4)==-24
 @@frq 4,15 | On-level | Sketch a double root
 (a) [4] Sketch $y = (x - 1)^2(x + 3)$, showing all intercepts.
 
 [[plot -5 4 -4 12 | grid]]
+~plan Read the intercepts and powers from the factors, then join them with the right ends.
 >> $x$-intercepts $1$ (touch) and $-3$ (cross) || Read the factors and their powers. || M1A1
->> $y$-intercept $3$ || $(-1)^2(3) = 3$. || A1
+~rule Repeated factor | $x - 1$ is squared and $x + 3$ is not
+>> $y$-intercept $3$ || Put in $x = 0$: $(-1)^2(3) = 3$. || A1
+~rule Constant term | the value at $x = 0$
 >> [[plot -5 4 -4 12 | fn (x-1)^2(x+3) | grid | pt -3,0 nw −3 | pt 1,0 s 1 | pt 0,3 e (0, 3)]] || Leading term $x^3$: down on the left, up on the right. || A1
+~check $y(-1) = 8$ is above the axis, as the curve between $-3$ and $1$ should be.
 = Crosses at $(-3,0)$, touches at $(1,0)$, passes through $(0,3)$
 ?? expand((x-1)**2*(x+3))==x**3+x**2-5*x+3
 @@frq 13,14,17 | Multistage | One polynomial, four ways
 $p(x) = x^3 - x^2 - 6x$
 (a) [3] Factor $p(x)$ completely.
+~plan Every term has an $x$, so start there and then factor the trinomial.
 >> $x(x^2 - x - 6)$ || Take out $x$. || M1
->> $x(x - 3)(x + 2)$ || Numbers with product $-6$ and sum $-1$. || M1A1
+~rule Distributive property | read backwards, with $a = x$
+>> $x(x - 3)(x + 2)$ || Find the numbers with product $-6$ and sum $-1$. || M1A1
+~rule Factoring a trinomial | $p = -3$, $q = 2$
+~check The factor $x - 3$ says $p(3)$ is zero, and $27 - 9 - 18 = 0$.
 = $x(x - 3)(x + 2)$
 ?? factor(x**3-x**2-6*x)==x*(x-3)*(x+2)
 (b) [2] Solve $p(x) = 0$.
->> $x = 0$, $x - 3 = 0$ or $x + 2 = 0$ || Zero-product property. || M1
+~plan Use the factored form from (a): a product is zero when one of its factors is.
+>> $x = 0$, $x - 3 = 0$ or $x + 2 = 0$ || Set each factor equal to zero. || M1
+~rule Zero product property
 >> $x = -2, 0, 3$ || Solve each. || A1
+~check The negative root works in the original: $-8 - 4 + 12 = 0$.
 = $-2, 0, 3$
 ?? set(solve(x**3-x**2-6*x,x))=={-2,0,3}
 (c) [2] State where $p(x) > 0$.
+~plan The three zeros cut the line into four pieces. Test numbers to find the signs.
 >> $p(-1) = 4 > 0$ and $p(1) = -6 < 0$ || Test between the zeros. || M1
->> $(-2, 0) \cup (3, \infty)$ || Positive on the first middle interval and to the right of $3$. || A1
+~rule Sign between zeros
+>> $(-2, 0) \cup (3, \infty)$ || Keep the first middle interval and the part to the right of $3$. || A1
 >> [[plot -4 5 -10 8 | fn x^3-x^2-6x | under x^3-x^2-6x ; -2 0 | under x^3-x^2-6x ; 3 5]] || The shaded parts are above the x-axis.
+~check $p(4) = 24$ is positive and $p(-3) = -18$ is negative, as the intervals say.
 = $(-2, 0) \cup (3, \infty)$
 ?? (-1)-1+6>0 and 1-1-6<0
 (d) [2] Sketch $y = p(x)$.
 
 [[plot -4 5 -10 8 | grid]]
+~plan The earlier parts give the intercepts and signs, and the leading term confirms the ends.
 >> Down on the left, up on the right, through $-2$, $0$, $3$ || Use the leading term $x^3$. || M1
+~rule End behavior | degree $3$, coefficient $1$
 >> [[plot -4 5 -10 8 | fn x^3-x^2-6x | grid | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 3,0 se 3]] || Draw a smooth curve. || A1
+~check The curve is above the axis exactly where part (c) found $p(x) > 0$.
 = A cubic through $(-2,0)$, $(0,0)$, $(3,0)$
 ?? limit(x**3-x**2-6*x,x,oo)==oo
 @@frq 7,9,16 | Multistage | An open box
@@ -151,20 +220,30 @@ Squares of side $x$ cm are cut from the corners of a $16$ cm by $10$ cm sheet, a
 [[geo auto 290 210 | poly 2.2,0 13.8,0 13.8,2.2 16,2.2 16,7.8 13.8,7.8 13.8,10 2.2,10 2.2,7.8 0,7.8 0,2.2 2.2,2.2 | dash 2.2,2.2 13.8,2.2 | dash 13.8,2.2 13.8,7.8 | dash 13.8,7.8 2.2,7.8 | dash 2.2,7.8 2.2,2.2 | dash 0,0 2.2,0 | dash 0,0 0,2.2 | dash 13.8,10 16,10 | dash 16,10 16,7.8 | dash 13.8,0 16,0 | dash 16,0 16,2.2 | dash 0,10 2.2,10 | dash 0,10 0,7.8 | side 16,-1.2 0,-1.2 16 cm | dim 0,-1.2 16,-1.2 | side 17.28,10 17.28,0 10 cm | dim 17.28,0 17.28,10 | side 0,7.8 0,10 x]]
 
 (a) [2] Write the volume $V(x)$ in factored form and state the possible values of $x$.
->> $V(x) = x(16 - 2x)(10 - 2x)$ || Length, width and height. || A1
->> $0 < x < 5$ || Every side must be positive. || A1
+~plan Each cut removes $x$ from both ends of a side, and the height is the size of the cut.
+>> $V(x) = x(16 - 2x)(10 - 2x)$ || Multiply length, width and height. || A1
+>> $0 < x < 5$ || Require every side to be positive. || A1
 >> [[solid box 9 5 2.2 | w 16 − 2x | d 10 − 2x | h x]] || The open box after folding.
+~skip rule: this is length times width times height
+~check With $x = 2$ the sides are $12$, $6$ and $2$, all positive.
 = $V = x(16 - 2x)(10 - 2x)$, $0 < x < 5$
 ?? (16-2*2)*(10-2*2)*2==144
 (b) [3] Expand $V(x)$.
+~plan Multiply the two brackets first and bring in the $x$ at the end.
 >> $(16 - 2x)(10 - 2x) = 160 - 52x + 4x^2$ || Multiply the two brackets. || M1
->> $x(4x^2 - 52x + 160)$ || Multiply by $x$. || M1
+~rule Distributive property
+>> $x(4x^2 - 52x + 160)$ || Bring back the factor $x$. || M1
 >> $V(x) = 4x^3 - 52x^2 + 160x$ || Write in standard form. || A1
+~rule Standard form
+~check Both the factored and the expanded form give $144$ at $x = 2$.
 = $4x^3 - 52x^2 + 160x$
 ?? expand(x*(16-2*x)*(10-2*x))==4*x**3-52*x**2+160*x
 (c) [2] Use a calculator to find the greatest volume.
+~plan The greatest volume is the highest point of $V$ on the interval found in (a).
 >> G-Solv MAX on $y = V(x)$ for $0 < x < 5$ || Graph the volume. || M1
 >> $x \approx 2$, $V = 144$ cm$^3$ || Read the maximum. || A1
 >> [[plot 0 6 0 170 | fn x(16-2x)(10-2x) ; 0 5 | pt 2,144 n (2, 144) | xl x (cm) | yl volume (cm³)]]
+~skip rule: this reads a maximum from the graph
+~check Cuts on each side give less: $V(1.5) = 136.5$ and $V(2.5) = 137.5$.
 = $144$ cm$^3$ at $x = 2$
 ?? solve(diff(4*x**3-52*x**2+160*x,x),x)[0]==2

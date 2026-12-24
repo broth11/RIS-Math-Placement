@@ -1414,8 +1414,7 @@ window.UNITS.t4={
          "central angle $= \\dfrac{360^\\circ}{n}$",
          "$n = 6$"
         ]
-       ],
-       "y": "The $n$ equal triangles meet at the center, and together their angles there make one full turn."
+       ]
       },
       {
        "k": "Six angles of $60^\\circ$ make $360^\\circ$, and each triangle is then equilateral."
