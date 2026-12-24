@@ -229,7 +229,7 @@ The graph of $f(x) = x^2 - 4$ is changed to $g(x) = -f(x + 1)$.
 # Method 2: Graphing calculator
 >> $y = -2x^2 + 6x$ for $0 \le x \le 3$ || Graph the distance and use G-Solv, then MAX. || M1
 >> Greatest distance $4.5$ || Read the $y$-coordinate of $(1.5, 4.5)$. || A1
->> [[plot -1 5 -6 8 | fn 5-x^2 | fn x^2-6x+5 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]
+>> [[plot -1 5 -6 8 | fn 5-x^2 ; 0 3 | fn x^2-6x+5 ; 0 3 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]
 = $4.5$
 ?? maximum(5-x**2-(x**2-6*x+5),x)==R(9,2)
 @@frq 9 | On-level | Largest rectangle
@@ -434,7 +434,7 @@ Let $f(x) = x^2 - 6x + c$, where $c$ is real.
 @@frq 8,9,10 | Multistage | A greenhouse
 The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.
 
-[[plot -4 4 -1 10 | -1,0,9 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]
+[[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]
 
 (a) [2] Find the width of the floor.
 >> $9 - x^2 = 0$, so $x^2 = 9$ and $x = \pm 3$ || The roof meets the floor where $y = 0$. || M1
@@ -458,7 +458,7 @@ The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are i
 >> $d(x) = (9 - x^2) - (2x + 1) = -x^2 - 2x + 8$ || The roof is above the pipe. Subtract the pipe in brackets. || M1
 >> $x = -\dfrac{b}{2a} = -\dfrac{-2}{2(-1)} = -1$ || Find the vertex. It is outside the domain $0 \le x \le 2$, so check the endpoints. || A1
 >> $d(0) = 8$ and $d(2) = -4 - 4 + 8 = 0$, so the greatest distance is $8$ m || Compare the endpoints. || A1
->> [[plot -4 4 -1 10 | -1,0,9 | dash 2,1 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]
+>> [[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | fd 2x+1 ; 0 2 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]
 = $8$ m, at $x = 0$
 ?? [(8-2*x-x**2).subs(x,i) for i in (0,2)]==[8,0]
 @@frq 13,14,15,16 | Multistage | A conjugate pair

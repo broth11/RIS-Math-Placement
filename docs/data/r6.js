@@ -2194,8 +2194,8 @@ window.UNITS.r6={
      ],
      "sol": [
       {
-       "f": "[[plot -2 11 -20 110 | fn -4.4(x+0.5)(x-9) | pt -0.5,0 nw −0.5 | pt 9,0 ne 9]]",
-       "c": "Only the part with t ≥ 0 describes the rocket."
+       "f": "[[plot -2 11 -20 110 | fd -4.4(x+0.5)(x-9) ; -0.5 0 | fn -4.4(x+0.5)(x-9) ; 0 9 | pt -0.5,0 nw −0.5 | pt 9,0 ne 9]]",
+       "c": "The solid part, with t ≥ 0, describes the rocket."
       },
       {
        "w": "Domain: $t \\ge 0$",

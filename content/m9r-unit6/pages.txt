@@ -515,7 +515,7 @@ A model for the height of a rocket gives $h(t) = 0$ at $t = -0.5$ and $t = 9$. W
 - The rocket is launched at $t = -0.5$ :: The model starts at $t = 0$.
 - The rocket is in the air for $9.5$ seconds :: The time before $t = 0$ does not count.
 - The model is wrong :: A model can have values outside its domain.
->> [[plot -2 11 -20 110 | fn -4.4(x+0.5)(x-9) | pt -0.5,0 nw −0.5 | pt 9,0 ne 9]] || Only the part with t ≥ 0 describes the rocket.
+>> [[plot -2 11 -20 110 | fd -4.4(x+0.5)(x-9) ; -0.5 0 | fn -4.4(x+0.5)(x-9) ; 0 9 | pt -0.5,0 nw −0.5 | pt 9,0 ne 9]] || The solid part, with t ≥ 0, describes the rocket.
 >> Domain: $t \ge 0$ || Negative times are before the launch.
 >> $t = 9$ || At this time the height is $0$ again.
 @@frq Basic | A jump

@@ -3419,7 +3419,7 @@ window.UNITS.a1={
      "id": "a1-p8-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "On $0 \\le x \\le 4$ the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?\n\n[[plot -1 5 -2 9 | fn -0.5x^2+2x+5 | fn 0.4x^2-1.4x+2 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]",
+     "stem": "The functions $f$ and $g$ are defined for $0 \\le x \\le 4$, and the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?\n\n[[plot -1 5 -2 9 | fn -0.5x^2+2x+5 ; 0 4 | fn 0.4x^2-1.4x+2 ; 0 4 | dots 0,5 4,5 0,2 4,2.8 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]",
      "opts": [
       {
        "t": "$g(x) - f(x)$",
@@ -3445,7 +3445,7 @@ window.UNITS.a1={
      "sol": [
       {
        "w": "Upper height $= f(x)$ and lower height $= g(x)$",
-       "r": "On this interval the graph of $f$ is above the graph of $g$."
+       "r": "On $0 \\le x \\le 4$ the graph of $f$ is above the graph of $g$."
       },
       {
        "w": "$d(x) = f(x) - g(x)$",
@@ -3483,7 +3483,7 @@ window.UNITS.a1={
      ],
      "sol": [
       {
-       "f": "[[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 | fn 0.5(x-4)^2+2.9 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]]",
+       "f": "[[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 ; 1 7 | fn 0.5(x-4)^2+2.9 ; 1 7 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]]",
        "c": "An example. The greatest distance is halfway between the two meeting points."
       },
       {
@@ -3686,7 +3686,7 @@ window.UNITS.a1={
          "n": "The question asks for the distance, $6.25$, not the value of $x$."
         },
         {
-         "f": "[[plot -4 5 -1 12 | fn x+6 | fn x^2 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
+         "f": "[[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
          "c": ""
         }
        ],
@@ -3788,7 +3788,7 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 | fn x^2-4x+9 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
+         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
          "c": ""
         }
        ],
@@ -8440,7 +8440,7 @@ window.UNITS.a1={
        "m": "A1"
       },
       {
-       "f": "[[plot -1 5 -6 8 | fn 5-x^2 | fn x^2-6x+5 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]",
+       "f": "[[plot -1 5 -6 8 | fn 5-x^2 ; 0 3 | fn x^2-6x+5 ; 0 3 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]",
        "c": ""
       }
      ],
@@ -9251,7 +9251,7 @@ window.UNITS.a1={
    "type": "frq",
    "level": "Multistage",
    "title": "A greenhouse",
-   "stem": "The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.\n\n[[plot -4 4 -1 10 | -1,0,9 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]",
+   "stem": "The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are in meters. The floor is the $x$-axis.\n\n[[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]",
    "parts": [
     {
      "label": "a",
@@ -9342,7 +9342,7 @@ window.UNITS.a1={
        "m": "A1"
       },
       {
-       "f": "[[plot -4 4 -1 10 | -1,0,9 | dash 2,1 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]",
+       "f": "[[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | fd 2x+1 ; 0 2 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]",
        "c": ""
       }
      ],

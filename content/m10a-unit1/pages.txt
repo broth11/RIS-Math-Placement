@@ -812,15 +812,15 @@ The function $f(x) = 2x^2 - 12x + 11$ is given.
 @@page 8 | Greatest distance between two graphs | 1.07 | 1, 3 | Optimization and modeling | C
 Write the vertical distance between two graphs as a function, then find its greatest value.
 @@mcq First step
-On $0 \le x \le 4$ the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?
+The functions $f$ and $g$ are defined for $0 \le x \le 4$, and the graph of $f$ is above the graph of $g$. Which expression is the vertical distance between them?
 
-[[plot -1 5 -2 9 | fn -0.5x^2+2x+5 | fn 0.4x^2-1.4x+2 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]
+[[plot -1 5 -2 9 | fn -0.5x^2+2x+5 ; 0 4 | fn 0.4x^2-1.4x+2 ; 0 4 | dots 0,5 4,5 0,2 4,2.8 | seg 2.6,6.82 2.6,1.064 cc | tag 2.6,3.942 e d | tag 1,6.5 nw f | tag 0.5,1.4 s g]]
 
 * $f(x) - g(x)$ :: Subtract the lower height from the upper height.
 - $g(x) - f(x)$ :: This is negative on the interval, and a distance is not negative.
 - $f(x) + g(x)$ :: Adding heights does not measure the gap between them.
 - $f(4) - f(0)$ :: This compares two points on the same graph.
->> Upper height $= f(x)$ and lower height $= g(x)$ || On this interval the graph of $f$ is above the graph of $g$.
+>> Upper height $= f(x)$ and lower height $= g(x)$ || On $0 \le x \le 4$ the graph of $f$ is above the graph of $g$.
 >> $d(x) = f(x) - g(x)$ || Subtract the lower height from the upper height at the same $x$. The result is positive.
 @@mcq Key idea
 Two parabolas meet at $x = 1$ and $x = 7$, and the distance between them is a quadratic function of $x$. Where is the vertical distance greatest on $1 \le x \le 7$?
@@ -828,7 +828,7 @@ Two parabolas meet at $x = 1$ and $x = 7$, and the distance between them is a qu
 - $x = 7$ :: The graphs meet there, so the distance is $0$.
 - At the vertex of the upper parabola :: The lower graph is changing too, so the gap can be greatest somewhere else.
 - $x = 3$ :: That is half of the width $6$. Start from $x = 1$ and add $3$.
->> [[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 | fn 0.5(x-4)^2+2.9 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]] || An example. The greatest distance is halfway between the two meeting points.
+>> [[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 ; 1 7 | fn 0.5(x-4)^2+2.9 ; 1 7 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]] || An example. The greatest distance is halfway between the two meeting points.
 >> $d(1) = 0$ and $d(7) = 0$ || The graphs meet at these points, so the distance is $0$ there. They are the roots of $d$.
 >> $x = \dfrac{1 + 7}{2} = 4$ || The vertex of a quadratic is halfway between its roots.
 @@mcq Common mistake
@@ -876,7 +876,7 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 >> Maximum at $x = 0.5$ || Graph $y = x + 6 - x^2$ and use G-Solv, then MAX. || A1
 >> Greatest distance $6.25$ || Read the $y$-coordinate. || A1
 !> The question asks for the distance, $6.25$, not the value of $x$.
->> [[plot -4 5 -1 12 | fn x+6 | fn x^2 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
+>> [[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
 = $6.25$
 ?? maximum(x+6-x**2,x)==R(25,4)
 @@frq On-level | Two parabolas
@@ -901,7 +901,7 @@ Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 # Method 2: Graphing calculator
 >> Maximum at $x = 2.5$ || Graph $y = -2x^2 + 10x - 8$ and use G-Solv, then MAX. || A1
 >> Greatest distance $4.5$ || Read the $y$-coordinate. || A1
->> [[plot -1 7 -1 13 | fn -x^2+6x+1 | fn x^2-4x+9 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
+>> [[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
 = $4.5$
 ?? maximum(-2*x**2+10*x-8,x)==R(9,2)
 @@frq Advanced | A restricted domain

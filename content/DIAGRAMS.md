@@ -21,6 +21,7 @@ Include a supporting diagram wherever it helps, in the question and in the solut
 ## Accuracy
 
 - The numbers in the diagram must match the question and the answer. Draw shapes in proportion. If you cannot, add "Not to scale".
+- If the question gives a domain, draw the graph only on that domain: `fn x^2 ; 0 4`. Draw more of the curve only when the question is about what lies outside the domain. Then make that part dashed (`fd`) and say so in the caption.
 - Choose a window that shows every feature the question asks about: intercepts, turning points, asymptotes, points of intersection.
 - A model must make sense across its whole domain. Drawing the graph is a good way to find a question that does not.
 
