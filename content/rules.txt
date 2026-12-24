@@ -37,6 +37,15 @@ Factoring by grouping | $ax + ay + bx + by = (a + b)(x + y)$ | Each pair gives t
 Area of a rectangle | $A = lw$ | The unit squares fit in $w$ rows of $l$ squares each.
 Even and odd numbers | every even number is $2n$ and every odd number is $2n + 1$, for a whole number $n$ | Even numbers split into two equal groups, and odd numbers have one left over.
 Prime trinomial | $x^2 + bx + c$ factors with integers only if two integers have product $c$ and sum $b$ | Expanding $(x + p)(x + q)$ always gives the product $pq$ and the sum $p + q$.
+Rationalizing a denominator | $\dfrac{a}{\sqrt{b}} \times \dfrac{\sqrt{b}}{\sqrt{b}} = \dfrac{a\sqrt{b}}{b}$ | The new factor equals $1$, so the value stays, and $\sqrt{b} \times \sqrt{b} = b$ clears the root from the bottom.
+Simplest radical form | no square factor under a root, no fraction under a root and no root in a denominator | With one agreed way to write a number, equal values look alike and like roots are easy to spot.
+Zeros of a function | the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$ | The height of the graph is the output, and it is $0$ exactly on the $x$-axis.
+Symmetry of a parabola | points at the same height are equally far from the axis, so the axis is $x = \dfrac{p + q}{2}$ | A parabola folds onto itself along its axis, so each point has a partner straight across.
+Vertex of a parabola | opens upward: the vertex is the lowest point; opens downward: the highest | A parabola turns only once, and it turns at its vertex.
+A square is never negative | $u^2 \ge 0$ for every real number $u$ | A positive times a positive is positive, and so is a negative times a negative.
+Completing the square | $x^2 + bx + \left(\dfrac{b}{2}\right)^2 = \left(x + \dfrac{b}{2}\right)^2$ | A square of side $x + \tfrac b2$ is made of $x^2$, two strips of $\tfrac b2$ by $x$, and a corner square of side $\tfrac b2$.
+Quadratic formula | if $ax^2 + bx + c = 0$ and $a \ne 0$, then $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ | It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$.
+Discriminant test | $b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none | The solutions use $\pm\sqrt{b^2 - 4ac}$, and a negative number has no real square root.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

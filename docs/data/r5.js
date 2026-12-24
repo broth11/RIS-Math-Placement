@@ -23,17 +23,20 @@ window.UNITS.r5={
       {
        "t": "Write it as $\\sqrt{8 \\times 9}$ and stop at $3\\sqrt{8}$",
        "fb": "$8$ still contains the square factor $4$.",
-       "ok": false
+       "ok": false,
+       "y": "Took out a square factor, but not the greatest one, so a square is still left under the root."
       },
       {
        "t": "Write it as $\\sqrt{70} + \\sqrt{2}$",
        "fb": "A root cannot be split over addition.",
-       "ok": false
+       "ok": false,
+       "y": "Split the number into a sum, although only a product can be split."
       },
       {
        "t": "Divide $72$ by $2$",
        "fb": "A square root is not half of a number.",
-       "ok": false
+       "ok": false,
+       "y": "Treated taking a square root like halving the number."
       },
       {
        "t": "Write it as $\\sqrt{36 \\times 2}$",
@@ -43,16 +46,30 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "p": "A first step should pull out a perfect square, so look for the greatest square that divides $72$."
+      },
+      {
        "w": "$\\sqrt{72} = \\sqrt{36 \\times 2}$",
-       "r": "Look for the greatest perfect square factor."
+       "r": "Write $72$ with its greatest square factor."
       },
       {
        "w": "$= \\sqrt{36} \\times \\sqrt{2}$",
-       "r": "Use $\\sqrt{ab} = \\sqrt{a}\\sqrt{b}$."
+       "r": "Split the root of the product.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, $a = 36$ and $b = 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$= 6\\sqrt{2}$",
-       "r": "$\\sqrt{36} = 6$."
+       "r": "Put in $\\sqrt{36} = 6$."
+      },
+      {
+       "k": "Squaring the result gives $36 \\times 2 = 72$, the number we started with."
       }
      ],
      "marks": 1
@@ -66,17 +83,20 @@ window.UNITS.r5={
       {
        "t": "The answer should be $\\sqrt{7}$",
        "fb": "Add the numbers under the root first.",
-       "ok": false
+       "ok": false,
+       "y": "Added $3$ and $4$, then took a root again, which mixes two different methods."
       },
       {
        "t": "Nothing is wrong",
        "fb": "$7^2 = 49$, but $9 + 16 = 25$.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted splitting a root over a plus sign."
       },
       {
        "t": "$\\sqrt{9}$ is not $3$",
        "fb": "$\\sqrt9 = 3$ is right.",
-       "ok": false
+       "ok": false,
+       "y": "Doubted a square root that is correct, and missed the step that is wrong."
       },
       {
        "t": "A root cannot be split over a sum",
@@ -86,12 +106,26 @@ window.UNITS.r5={
      ],
      "sol": [
       {
-       "w": "$\\sqrt{9 + 16} = \\sqrt{25}$",
-       "r": "Work out the sum under the root first."
+       "p": "The student took the root of each term. Compare that with doing the addition under the root first."
       },
       {
-       "w": "$= 5$",
-       "r": "The rule $\\sqrt{ab} = \\sqrt{a}\\sqrt{b}$ is for products only."
+       "w": "$\\sqrt{9 + 16} = \\sqrt{25}$",
+       "r": "Add under the root first."
+      },
+      {
+       "w": "$= 5$, not $3 + 4 = 7$",
+       "r": "Take the root of the total.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "it splits a product $ab$, never a sum such as $9 + 16$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "The squares disagree: $5^2 = 25$ matches $9 + 16$, but $7^2 = 49$ does not."
       }
      ],
      "marks": 1
@@ -105,7 +139,8 @@ window.UNITS.r5={
       {
        "t": "$\\sqrt{\\dfrac{3}{4}}$",
        "fb": "A simplified radical has no fraction under the root. This is $\\tfrac{\\sqrt3}{2}$.",
-       "ok": false
+       "ok": false,
+       "y": "Left a fraction under the root."
       },
       {
        "t": "$5\\sqrt{6}$",
@@ -115,22 +150,42 @@ window.UNITS.r5={
       {
        "t": "$2\\sqrt{12}$",
        "fb": "$12 = 4 \\times 3$, so this is $4\\sqrt3$.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped while $12$ still had the square factor $4$ under the root."
       },
       {
        "t": "$\\sqrt{45}$",
        "fb": "$45 = 9 \\times 5$, so this is $3\\sqrt5$.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that $45$ contains the square factor $9$."
       }
      ],
      "sol": [
       {
-       "w": "$6 = 2 \\times 3$",
-       "r": "No prime appears twice, so $6$ has no perfect square factor."
+       "p": "Test each choice for a square factor under the root, or a fraction under it."
       },
       {
-       "w": "$5\\sqrt{6}$",
-       "r": "There is also no fraction under the root and no root in a denominator."
+       "w": "$6 = 2 \\times 3$",
+       "r": "Factor the number under the root of $5\\sqrt6$."
+      },
+      {
+       "w": "No square factor, no fraction, no root below",
+       "r": "Test the three conditions.",
+       "rules": [
+        [
+         "Simplest radical form",
+         "no square factor under a root, no fraction under a root and no root in a denominator",
+         ""
+        ]
+       ],
+       "y": "With one agreed way to write a number, equal values look alike and like roots are easy to spot."
+      },
+      {
+       "w": "$5\\sqrt{6}$ is in simplest form",
+       "r": "The other three each fail one condition."
+      },
+      {
+       "k": "The only square between $2$ and $6$ is $4$, and $4$ does not divide $6$."
       }
      ],
      "marks": 1
@@ -148,14 +203,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{50}$",
        "sol": [
         {
+         "p": "$50$ is not a square, but it has a square factor. Find the greatest one."
+        },
+        {
          "w": "$\\sqrt{25 \\times 2}$",
-         "r": "$25$ is the greatest square that divides $50$.",
+         "r": "Write $50$ with its greatest square factor.",
          "m": "M1"
         },
         {
          "w": "$5\\sqrt{2}$",
-         "r": "$\\sqrt{25} = 5$.",
-         "m": "A1"
+         "r": "Take the root of $25$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 25$ and $b = 2$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "On a calculator both $\\sqrt{50}$ and $5\\sqrt2$ are $7.071$."
         }
        ],
        "ans": "$5\\sqrt{2}$"
@@ -166,14 +235,28 @@ window.UNITS.r5={
        "text": "$3\\sqrt{48}$",
        "sol": [
         {
-         "w": "$3\\sqrt{16 \\times 3} = 3 \\times 4\\sqrt{3}$",
-         "r": "$16$ is the greatest square that divides $48$.",
+         "p": "Simplify the root alone, and keep the $3$ waiting in front."
+        },
+        {
+         "w": "$3\\sqrt{16 \\times 3}$",
+         "r": "Write $48$ with its greatest square factor.",
          "m": "M1"
         },
         {
-         "w": "$12\\sqrt{3}$",
-         "r": "Multiply the numbers outside the root.",
-         "m": "A1"
+         "w": "$3 \\times 4\\sqrt{3} = 12\\sqrt{3}$",
+         "r": "Take the root of $16$, then multiply the numbers outside.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 16$ and $b = 3$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "Square both forms: $9 \\times 48 = 432$ and $144 \\times 3 = 432$."
         }
        ],
        "ans": "$12\\sqrt{3}$"
@@ -184,14 +267,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{\\dfrac{7}{16}}$",
        "sol": [
         {
+         "p": "The root of a fraction can be split into a root on top and a root below, and $16$ is a square."
+        },
+        {
          "w": "$\\dfrac{\\sqrt{7}}{\\sqrt{16}}$",
-         "r": "Use $\\sqrt{\\tfrac{a}{b}} = \\tfrac{\\sqrt a}{\\sqrt b}$.",
-         "m": "M1"
+         "r": "Take the root of the top and of the bottom.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$n = 2$, $a = 7$ and $b = 16$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$\\dfrac{\\sqrt{7}}{4}$",
-         "r": "$\\sqrt{16} = 4$, and $\\sqrt7$ is already simple.",
+         "r": "Put in $\\sqrt{16} = 4$.",
          "m": "A1"
+        },
+        {
+         "k": "Squaring $\\tfrac{\\sqrt7}{4}$ gives $\\tfrac{7}{16}$, the fraction under the root."
         }
        ],
        "ans": "$\\dfrac{\\sqrt{7}}{4}$"
@@ -212,14 +309,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{20x^2y}$",
        "sol": [
         {
+         "p": "Look for squares in the number and in each letter separately."
+        },
+        {
          "w": "$\\sqrt{4 \\times 5 \\times x^2 \\times y}$",
-         "r": "Look for square factors in the number and in the variables.",
+         "r": "Sort the factors into squares and the rest.",
          "m": "M1"
         },
         {
          "w": "$2x\\sqrt{5y}$",
-         "r": "$\\sqrt4 = 2$ and $\\sqrt{x^2} = x$.",
-         "m": "A1"
+         "r": "Take out $\\sqrt4 = 2$ and $\\sqrt{x^2} = x$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, with the squares $4$ and $x^2$ and the rest $5y$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "With $x = 3$ and $y = 7$, both forms are about $35.5$."
         }
        ],
        "ans": "$2x\\sqrt{5y}$"
@@ -230,19 +341,33 @@ window.UNITS.r5={
        "text": "$\\sqrt{98a^3}$",
        "sol": [
         {
+         "p": "Odd powers hide a square: $a^3$ is $a^2$ times $a$."
+        },
+        {
          "w": "$\\sqrt{49 \\times 2 \\times a^2 \\times a}$",
-         "r": "$98 = 49 \\times 2$ and $a^3 = a^2 \\times a$.",
+         "r": "Write $98$ and $a^3$ with their square factors.",
          "m": "M1"
         },
         {
          "w": "$\\sqrt{49} \\times \\sqrt{a^2} \\times \\sqrt{2a}$",
-         "r": "Separate the square factors.",
-         "m": "M1"
+         "r": "Give each square its own root.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, with factors $49$, $a^2$ and $2a$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$7a\\sqrt{2a}$",
          "r": "Take the root of each square.",
          "m": "A1"
+        },
+        {
+         "k": "Multiplying $7a\\sqrt{2a}$ by itself gives $49a^2 \\times 2a = 98a^3$."
         }
        ],
        "ans": "$7a\\sqrt{2a}$"
@@ -253,14 +378,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{\\dfrac{5x}{45x^3}}$",
        "sol": [
         {
+         "p": "Cancel inside the root first, because $5x$ divides both parts."
+        },
+        {
          "w": "$\\sqrt{\\dfrac{1}{9x^2}}$",
-         "r": "Simplify the fraction under the root first.",
+         "r": "Divide the top and the bottom by $5x$.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{1}{3x}$",
          "r": "Take the root of the top and of the bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$n = 2$, $a = 1$ and $b = 9x^2$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
+        },
+        {
+         "k": "At $x = 2$ the fraction is $\\tfrac{10}{360} = \\tfrac{1}{36}$, and its root $\\tfrac16$ equals $\\tfrac{1}{3x}$."
         }
        ],
        "ans": "$\\dfrac{1}{3x}$"
@@ -281,14 +420,33 @@ window.UNITS.r5={
        "text": "Put $4\\sqrt{3}$, $\\; 7$ and $3\\sqrt{5}$ in order, from least to greatest, without a calculator.",
        "sol": [
         {
-         "w": "$4\\sqrt{3} = \\sqrt{16 \\times 3} = \\sqrt{48}$, $\\; 7 = \\sqrt{49}$, $\\; 3\\sqrt{5} = \\sqrt{45}$",
-         "r": "Write each number as one square root.",
-         "m": "M1"
+         "p": "Roots are hard to compare, so move each number completely under one root."
         },
         {
-         "w": "$3\\sqrt{5} < 4\\sqrt{3} < 7$",
-         "r": "$45 < 48 < 49$.",
+         "w": "$4\\sqrt{3} = \\sqrt{16 \\times 3} = \\sqrt{48}$",
+         "r": "Square the $4$ to take it under the root.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 16$ and $b = 3$, read from right to left"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "w": "$7 = \\sqrt{49}$ and $3\\sqrt{5} = \\sqrt{45}$",
+         "r": "Write the other two numbers in the same way.",
+         "m": ""
+        },
+        {
+         "w": "$\\sqrt{45} < \\sqrt{48} < \\sqrt{49}$, so $3\\sqrt{5} < 4\\sqrt{3} < 7$",
+         "r": "Order the numbers under the roots.",
          "m": "A1"
+        },
+        {
+         "k": "Estimates agree: $3\\sqrt5 \\approx 6.71$, $4\\sqrt3 \\approx 6.93$, then $7$."
         }
        ],
        "ans": "$3\\sqrt{5}$, $4\\sqrt{3}$, $7$"
@@ -299,14 +457,36 @@ window.UNITS.r5={
        "text": "The area of a square is $108$ cm$^2$. Find its perimeter in simplest radical form.\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 108 cm²]]",
        "sol": [
         {
-         "w": "Side $= \\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$ cm",
-         "r": "The side is the square root of the area.",
-         "m": "M1"
+         "p": "The area of a square gives its side by a square root. The perimeter is four of those sides."
         },
         {
-         "w": "$P = 4 \\times 6\\sqrt{3} = 24\\sqrt{3}$ cm",
-         "r": "Multiply the side by $4$.",
-         "m": "A1"
+         "w": "Side $= \\sqrt{108} = \\sqrt{36 \\times 3} = 6\\sqrt{3}$ cm",
+         "r": "Take the square root of the area.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square",
+           "$P = 4s$ and $A = s^2$",
+           "the area is $108$, so the side is $\\sqrt{108}$"
+          ]
+         ],
+         "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+        },
+        {
+         "w": "Perimeter $= 4 \\times 6\\sqrt{3} = 24\\sqrt{3}$ cm",
+         "r": "Add the four equal sides.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square",
+           "$P = 4s$ and $A = s^2$",
+           "the side $s$ is $6\\sqrt3$"
+          ]
+         ],
+         "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+        },
+        {
+         "k": "The side is about $10.39$ cm, and $10.39^2$ is close to $108$."
         }
        ],
        "ans": "$24\\sqrt{3}$ cm"
@@ -317,19 +497,33 @@ window.UNITS.r5={
        "text": "Find the smallest whole number $n > 1$ for which $\\sqrt{18n}$ is a whole number, and the next one.",
        "sol": [
         {
+         "p": "First strip the square factor from $18n$, then ask what is still missing to complete a square."
+        },
+        {
          "w": "$18n = 9 \\times 2n$, so $\\sqrt{18n} = 3\\sqrt{2n}$",
-         "r": "Take out the square factor.",
-         "m": "M1"
+         "r": "Take out the square factor $9$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 9$ and $b$ is twice the unknown number"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
-         "w": "$2n$ must be a perfect square: $n = 2$ gives $\\sqrt{36} = 6$",
-         "r": "$2 \\times 2 = 4$ is a square.",
+         "w": "$2n = 4$ gives $n = 2$, with $\\sqrt{36} = 6$",
+         "r": "Make $2n$ a perfect square.",
          "m": "A1"
         },
         {
-         "w": "$n = 8$ gives $\\sqrt{144} = 12$",
-         "r": "The next even square is $16 = 2 \\times 8$.",
+         "w": "$2n = 16$ gives $n = 8$, with $\\sqrt{144} = 12$",
+         "r": "Use the next even square.",
          "m": "A1"
+        },
+        {
+         "k": "No value from $3$ to $7$ works, since $54$, $72$, $90$, $108$ and $126$ are not squares."
         }
        ],
        "ans": "$n = 2$, then $n = 8$"
@@ -362,17 +556,20 @@ window.UNITS.r5={
       {
        "t": "$5\\sqrt{3} + 2\\sqrt{5}$",
        "fb": "The roots are different and already simple.",
-       "ok": false
+       "ok": false,
+       "y": "Added roots of different numbers as if they were like terms."
       },
       {
        "t": "$5 + 2\\sqrt{3}$",
        "fb": "A whole number and a root are not like terms.",
-       "ok": false
+       "ok": false,
+       "y": "Added a plain number to a root term, although their parts differ."
       },
       {
        "t": "$\\sqrt{3} + \\sqrt{7}$",
        "fb": "This is not $\\sqrt{10}$.",
-       "ok": false
+       "ok": false,
+       "y": "Added the numbers under the two roots."
       },
       {
        "t": "$5\\sqrt{3} + 2\\sqrt{3}$",
@@ -382,12 +579,26 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "p": "Terms can be joined only when the root part is exactly the same."
+      },
+      {
        "w": "$5\\sqrt{3} + 2\\sqrt{3} = (5 + 2)\\sqrt{3}$",
-       "r": "Treat $\\sqrt3$ like a variable."
+       "r": "Count the copies of $\\sqrt3$.",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 5$, $q = 2$ and $a = 3$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
       },
       {
        "w": "$7\\sqrt{3}$",
-       "r": "Only like radicals combine."
+       "r": "Add the numbers in front."
+      },
+      {
+       "k": "Using $\\sqrt3 \\approx 1.732$, five of them plus two of them make $8.66 + 3.464$, the same as seven."
       }
      ],
      "marks": 1
@@ -401,7 +612,8 @@ window.UNITS.r5={
       {
        "t": "$\\dfrac{4}{4}$",
        "fb": "This does not remove the root.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the fraction built from the numerator, which contains no root."
       },
       {
        "t": "$\\dfrac{\\sqrt{6}}{\\sqrt{6}}$",
@@ -411,22 +623,38 @@ window.UNITS.r5={
       {
        "t": "$\\dfrac{6}{6}$",
        "fb": "The root would stay in the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $1$ in a form that leaves the root below."
       },
       {
        "t": "$\\sqrt{6}$",
        "fb": "Multiplying only the top changes the value.",
-       "ok": false
+       "ok": false,
+       "y": "Changed only the denominator or only the numerator, which gives a different number."
       }
      ],
      "sol": [
       {
+       "p": "The root sits in the denominator, so multiply by a form of $1$ that turns it into a whole number there."
+      },
+      {
        "w": "$\\dfrac{4}{\\sqrt{6}} \\times \\dfrac{\\sqrt{6}}{\\sqrt{6}} = \\dfrac{4\\sqrt{6}}{6}$",
-       "r": "Multiply the top and the bottom by the same root."
+       "r": "Multiply the top and the bottom by the root below.",
+       "rules": [
+        [
+         "Rationalizing a denominator",
+         "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+         "$a = 4$ and $b = 6$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
       },
       {
        "w": "$\\dfrac{2\\sqrt{6}}{3}$",
        "r": "Divide $4$ and $6$ by $2$."
+      },
+      {
+       "k": "Before and after, the value is about $1.633$."
       }
      ],
      "marks": 1
@@ -440,12 +668,14 @@ window.UNITS.r5={
       {
        "t": "$4$",
        "fb": "This is $\\sqrt8 \\times \\sqrt2$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the two roots instead of adding them."
       },
       {
        "t": "$\\sqrt{10}$",
        "fb": "Roots do not add in this way.",
-       "ok": false
+       "ok": false,
+       "y": "Added the numbers under two different roots."
       },
       {
        "t": "$3\\sqrt{2}$",
@@ -455,17 +685,40 @@ window.UNITS.r5={
       {
        "t": "$5\\sqrt{2}$",
        "fb": "$\\sqrt8$ is $2\\sqrt2$, not $4\\sqrt2$.",
-       "ok": false
+       "ok": false,
+       "y": "Simplified $\\sqrt8$ with the wrong number in front."
       }
      ],
      "sol": [
       {
+       "p": "The roots look different, but one of them may hide the other. Simplify before adding."
+      },
+      {
        "w": "$\\sqrt{8} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$",
-       "r": "Simplify first. The roots may become the same."
+       "r": "Take the square factor out of $8$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, $a = 4$ and $b = 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$2\\sqrt{2} + \\sqrt{2} = 3\\sqrt{2}$",
-       "r": "Combine like radicals."
+       "r": "Combine the two terms.",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 2$, $q = 1$ and $a = 2$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "Decimals give $2.828 + 1.414 = 4.243$, while $\\sqrt{10}$ is only $3.16$."
       }
      ],
      "marks": 1
@@ -483,14 +736,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{27} + 4\\sqrt{3}$",
        "sol": [
         {
+         "p": "$\\sqrt{27}$ can be simplified, and it then matches $\\sqrt3$."
+        },
+        {
          "w": "$\\sqrt{9 \\times 3} + 4\\sqrt{3} = 3\\sqrt{3} + 4\\sqrt{3}$",
-         "r": "Simplify $\\sqrt{27}$ first.",
+         "r": "Simplify the first root.",
          "m": "M1"
         },
         {
          "w": "$7\\sqrt{3}$",
-         "r": "Combine like radicals.",
-         "m": "A1"
+         "r": "Combine the two terms.",
+         "m": "A1",
+         "rules": [
+          [
+           "Like radicals",
+           "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+           "$p = 3$, $q = 4$ and $a = 3$"
+          ]
+         ],
+         "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+        },
+        {
+         "k": "Numerically $5.196 + 6.928 = 12.124$, which is $7 \\times 1.732$."
         }
        ],
        "ans": "$7\\sqrt{3}$"
@@ -501,14 +768,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{6} \\times \\sqrt{10}$",
        "sol": [
         {
+         "p": "For a product of roots, put everything under one root and then look for a square."
+        },
+        {
          "w": "$\\sqrt{60} = \\sqrt{4 \\times 15}$",
-         "r": "Use $\\sqrt{a}\\sqrt{b} = \\sqrt{ab}$, then look for a square factor.",
-         "m": "M1"
+         "r": "Multiply under one root, then find a square factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 6$ and $b = 10$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$2\\sqrt{15}$",
-         "r": "$\\sqrt4 = 2$.",
+         "r": "Take the root of $4$.",
          "m": "A1"
+        },
+        {
+         "k": "Squaring gives $4 \\times 15 = 60$, the same as $6 \\times 10$."
         }
        ],
        "ans": "$2\\sqrt{15}$"
@@ -529,14 +810,28 @@ window.UNITS.r5={
        "text": "$\\dfrac{10}{\\sqrt{5}}$",
        "sol": [
         {
+         "p": "A root below the line is removed by multiplying by it on top and bottom."
+        },
+        {
          "w": "$\\dfrac{10}{\\sqrt{5}} \\times \\dfrac{\\sqrt{5}}{\\sqrt{5}} = \\dfrac{10\\sqrt{5}}{5}$",
          "r": "Multiply the top and the bottom by $\\sqrt5$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing a denominator",
+           "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+           "$a = 10$ and $b = 5$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
         },
         {
          "w": "$2\\sqrt{5}$",
          "r": "Divide $10$ by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "Multiplying back, $2\\sqrt5 \\times \\sqrt5 = 10$, the original numerator."
         }
        ],
        "ans": "$2\\sqrt{5}$"
@@ -547,19 +842,41 @@ window.UNITS.r5={
        "text": "$\\sqrt{\\dfrac{9}{8}}$",
        "sol": [
         {
+         "p": "Split the root over the fraction, then clear the root that is left below."
+        },
+        {
          "w": "$\\dfrac{\\sqrt{9}}{\\sqrt{8}} = \\dfrac{3}{2\\sqrt{2}}$",
-         "r": "Take the root of the top and of the bottom, and simplify.",
-         "m": "M1"
+         "r": "Take the root of each part and simplify.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$n = 2$, $a = 9$ and $b = 8$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$\\dfrac{3}{2\\sqrt{2}} \\times \\dfrac{\\sqrt{2}}{\\sqrt{2}}$",
-         "r": "Multiply by $\\tfrac{\\sqrt2}{\\sqrt2}$ to remove the root from the bottom.",
-         "m": "M1"
+         "r": "Multiply by $\\tfrac{\\sqrt2}{\\sqrt2}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rationalizing a denominator",
+           "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+           "$a = \\tfrac32$ and $b = 2$"
+          ]
+         ],
+         "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
         },
         {
          "w": "$\\dfrac{3\\sqrt{2}}{4}$",
-         "r": "$2 \\times 2 = 4$ on the bottom.",
+         "r": "Use $2\\sqrt2 \\times \\sqrt2 = 4$ on the bottom.",
          "m": "A1"
+        },
+        {
+         "k": "Running it backward, the square of $\\tfrac{3\\sqrt2}{4}$ is $\\tfrac{18}{16} = \\tfrac98$."
         }
        ],
        "ans": "$\\dfrac{3\\sqrt{2}}{4}$"
@@ -570,14 +887,28 @@ window.UNITS.r5={
        "text": "$\\sqrt{2}\\left(5 - \\sqrt{8}\\right)$",
        "sol": [
         {
+         "p": "Multiply the outer root into both terms, then see whether either product simplifies."
+        },
+        {
          "w": "$5\\sqrt{2} - \\sqrt{16}$",
          "r": "Multiply both terms by $\\sqrt2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "with $\\sqrt2$ outside"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5\\sqrt{2} - 4$",
-         "r": "$\\sqrt{16} = 4$. The two terms are not like terms.",
+         "r": "Take the root of $16$.",
          "m": "A1"
+        },
+        {
+         "k": "Estimated, $1.414 \\times (5 - 2.828) = 3.07$, and $7.07 - 4 = 3.07$."
         }
        ],
        "ans": "$5\\sqrt{2} - 4$"
@@ -598,14 +929,28 @@ window.UNITS.r5={
        "text": "Expand and simplify $(3 + \\sqrt{7})(3 - \\sqrt{7})$.",
        "sol": [
         {
+         "p": "The two brackets differ only in the sign, so the root terms will cancel."
+        },
+        {
          "w": "$3^2 - (\\sqrt{7})^2$",
-         "r": "Use $(a + b)(a - b) = a^2 - b^2$.",
-         "m": "M1"
+         "r": "Square the two terms and subtract.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = 3$ and $b = \\sqrt7$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$9 - 7 = 2$",
-         "r": "The answer has no root.",
+         "r": "Work out each square.",
          "m": "A1"
+        },
+        {
+         "k": "Expanding term by term gives $9 - 3\\sqrt7 + 3\\sqrt7 - 7$, which is $2$."
         }
        ],
        "ans": "$2$"
@@ -616,19 +961,33 @@ window.UNITS.r5={
        "text": "Use part (a) to rationalize the denominator of $\\dfrac{4}{3 + \\sqrt{7}}$.",
        "sol": [
         {
+         "p": "Part (a) showed that $(3 + \\sqrt7)(3 - \\sqrt7)$ is a whole number, so multiply by the partner bracket."
+        },
+        {
          "w": "$\\dfrac{4}{3 + \\sqrt{7}} \\times \\dfrac{3 - \\sqrt{7}}{3 - \\sqrt{7}}$",
-         "r": "Multiply the top and the bottom by the bracket with the other sign.",
+         "r": "Multiply the top and the bottom by $3 - \\sqrt7$.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{4(3 - \\sqrt{7})}{2}$",
-         "r": "The denominator is $2$, from part (a).",
+         "r": "Put the value $2$ from part (a) in the denominator.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = 3$ and $b = \\sqrt7$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "$2(3 - \\sqrt{7}) = 6 - 2\\sqrt{7}$",
+         "r": "Divide by $2$, then expand.",
          "m": "A1"
         },
         {
-         "w": "$6 - 2\\sqrt{7}$",
-         "r": "Divide $4$ by $2$, then expand.",
-         "m": "A1"
+         "k": "Both the fraction and $6 - 2\\sqrt7$ are about $0.708$."
         }
        ],
        "ans": "$6 - 2\\sqrt{7}$"
@@ -639,19 +998,41 @@ window.UNITS.r5={
        "text": "A rectangle has sides $(\\sqrt{12} + 1)$ cm and $(\\sqrt{12} - 1)$ cm. Find its area and its perimeter.\n\n[[geo auto 220 120 | poly 0,0 8,0 8,4.6 0,4.6 | side 8,0 0,0 √12 + 1 | side 8,4.6 8,0 √12 − 1]]",
        "sol": [
         {
-         "w": "Area $= (\\sqrt{12})^2 - 1^2 = 11$ cm$^2$",
-         "r": "Use the difference of squares pattern.",
-         "m": "A1"
+         "p": "The sides are partner brackets, so the area simplifies neatly. The perimeter is two of each side."
         },
         {
-         "w": "$P = 2(\\sqrt{12} + 1) + 2(\\sqrt{12} - 1) = 4\\sqrt{12}$",
-         "r": "Add two of each side. The $+2$ and $-2$ cancel.",
-         "m": "M1"
+         "w": "Area $= (\\sqrt{12} + 1)(\\sqrt{12} - 1) = 12 - 1 = 11$ cm$^2$",
+         "r": "Multiply the two sides.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = \\sqrt{12}$ and $b = 1$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+        },
+        {
+         "w": "Perimeter $= 2(\\sqrt{12} + 1) + 2(\\sqrt{12} - 1) = 4\\sqrt{12}$",
+         "r": "Add two of each side, so $+2$ and $-2$ cancel.",
+         "m": "M1",
+         "rules": [
+          [
+           "Perimeter of a rectangle",
+           "$P = 2(l + w)$",
+           "$l = \\sqrt{12} + 1$ and $w = \\sqrt{12} - 1$"
+          ]
+         ],
+         "y": "Going once round the rectangle passes two lengths and two widths."
         },
         {
          "w": "$4\\sqrt{12} = 4 \\times 2\\sqrt{3} = 8\\sqrt{3}$ cm",
          "r": "Simplify the root.",
          "m": "A1"
+        },
+        {
+         "k": "The sides are about $4.46$ and $2.46$. Their product is near $11$ and twice their sum is near $13.9$."
         }
        ],
        "ans": "Area $11$ cm$^2$, perimeter $8\\sqrt{3}$ cm"
@@ -689,31 +1070,48 @@ window.UNITS.r5={
       {
        "t": "The axis of symmetry",
        "fb": "This is the vertical line through the vertex.",
-       "ok": false
+       "ok": false,
+       "y": "Named a line that runs through the middle of the graph."
       },
       {
        "t": "The vertex of $f$",
        "fb": "The vertex is the highest or lowest point.",
-       "ok": false
+       "ok": false,
+       "y": "Named the turning point, which is not where the graph crosses the axis."
       },
       {
        "t": "The maximum values of $f$",
        "fb": "These are $y$-values.",
-       "ok": false
+       "ok": false,
+       "y": "Confused inputs with output values."
       }
      ],
      "sol": [
+      {
+       "p": "Ask what is true about every point on the $x$-axis, and put that into $y = f(x)$."
+      },
       {
        "f": "[[plot -4 6 -6 7 | fn x^2-2x-3 | pt -1,0 sw zero | pt 3,0 se zero]]",
        "c": "An example. The zeros are where the graph crosses the x-axis."
       },
       {
-       "w": "On the $x$-axis, $y = 0$",
-       "r": "So $f(x) = 0$ at each $x$-intercept."
+       "w": "On the $x$-axis, $y = 0$, so $f(x) = 0$ there",
+       "r": "Write what a point on the axis means.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         ""
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
-       "w": "Zeros, roots, solutions of $f(x) = 0$",
-       "r": "These words all describe the same $x$-values."
+       "w": "Zeros, roots, or solutions of $f(x) = 0$",
+       "r": "Collect the usual names for these $x$-values."
+      },
+      {
+       "k": "In the example graph, $x^2 - 2x - 3$ is $0$ at $-1$ and at $3$."
       }
      ],
      "marks": 1
@@ -732,31 +1130,48 @@ window.UNITS.r5={
       {
        "t": "$x = 4$",
        "fb": "This is half of the distance between the zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Took the distance between the intercepts and halved it, but did not move to the middle point."
       },
       {
        "t": "$x = 0$",
        "fb": "The zeros are not the same distance from $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed the axis is the $y$-axis."
       },
       {
        "t": "$y = 2$",
        "fb": "The axis of symmetry is a vertical line.",
-       "ok": false
+       "ok": false,
+       "y": "Wrote the line as horizontal, but the axis of a parabola like this is vertical."
       }
      ],
      "sol": [
+      {
+       "p": "Both intercepts have height $0$, so the axis lies exactly between them."
+      },
       {
        "f": "[[plot -4 8 -10 6 | fn 0.5(x+2)(x-6) | va 2 | pt -2,0 nw −2 | pt 6,0 ne 6]]",
        "c": "The axis is halfway between the x-intercepts."
       },
       {
        "w": "$x = \\dfrac{-2 + 6}{2} = 2$",
-       "r": "The axis is halfway between two points at the same height."
+       "r": "Average the two intercepts.",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = -2$ and $q = 6$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
       },
       {
-       "w": "The vertex is on the line $x = 2$",
-       "r": "Write the axis as an equation."
+       "w": "The axis is the line $x = 2$",
+       "r": "Write it as an equation of a vertical line."
+      },
+      {
+       "k": "The line $x = 2$ is $4$ units from each intercept."
       }
      ],
      "marks": 1
@@ -770,12 +1185,14 @@ window.UNITS.r5={
       {
        "t": "One",
        "fb": "The vertex would have to be on the $x$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Counted a graph that only touches the axis, which would need the vertex at height $0$."
       },
       {
        "t": "Two",
        "fb": "The graph would have to go below the $x$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Pictured a parabola that opens downward."
       },
       {
        "t": "None",
@@ -785,21 +1202,44 @@ window.UNITS.r5={
       {
        "t": "Five",
        "fb": "$5$ is the least value of $f$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the least value as the number of solutions."
       }
      ],
      "sol": [
+      {
+       "p": "Picture where the lowest point is compared with the $x$-axis."
+      },
       {
        "f": "[[plot -1 7 -2 11 | fn (x-3)^2+5 | pt 3,5 s (3, 5)]]",
        "c": "The whole graph is above the x-axis."
       },
       {
-       "w": "Least value of $f$ is $5$",
-       "r": "The parabola opens upward, so the vertex is the lowest point."
+       "w": "The least value of $f$ is $5$",
+       "r": "Read the height of the vertex, since it opens upward.",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "it opens upward, so $(3, 5)$ is the lowest point"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
       },
       {
-       "w": "$5 > 0$, so $f(x)$ is never $0$",
-       "r": "The graph does not meet the $x$-axis."
+       "w": "$f(x)$ is never $0$, so there are no solutions",
+       "r": "Compare $5$ with $0$.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "a solution would need a point at height $0$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+      },
+      {
+       "k": "An example, $(x - 3)^2 + 5 = 0$, needs a square equal to $-5$, which cannot happen."
       }
      ],
      "marks": 1
@@ -817,23 +1257,53 @@ window.UNITS.r5={
        "text": "Write the $x$-intercepts, the $y$-intercept and the vertex.",
        "sol": [
         {
+         "p": "Each feature is a special point on the graph, so read where it crosses the axes and where it turns."
+        },
+        {
          "w": "$(-1, 0)$ and $(3, 0)$",
          "r": "Read where the graph meets the $x$-axis.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Intercepts",
+           "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+           "on the $x$-axis $y = 0$"
+          ]
+         ],
+         "y": "Every point on an axis has no distance from that axis."
         },
         {
          "w": "$(0, -3)$",
          "r": "Read where the graph meets the $y$-axis.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Intercepts",
+           "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+           "on the $y$-axis $x = 0$"
+          ]
+         ],
+         "y": "Every point on an axis has no distance from that axis."
         },
         {
          "w": "$(1, -4)$",
          "r": "Read the lowest point.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens upward"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "f": "[[plot -8 8 -6 6 | grid | 1,-2,-3 | pt -1,0 sw (−1, 0) | pt 3,0 se (3, 0) | pt 0,-3 w (0, −3) | pt 1,-4 s (1, −4)]]",
          "c": ""
+        },
+        {
+         "k": "The axis halfway between $-1$ and $3$ is $x = 1$, which passes through $(1, -4)$."
         }
        ],
        "ans": "$(-1, 0)$, $(3, 0)$; $(0, -3)$; $(1, -4)$"
@@ -844,14 +1314,36 @@ window.UNITS.r5={
        "text": "State the solutions of $f(x) = 0$ and the minimum value of $f$.",
        "sol": [
         {
+         "p": "Solutions of $f(x) = 0$ come from the $x$-axis, and the least value comes from the lowest point."
+        },
+        {
          "w": "$x = -1$ and $x = 3$",
-         "r": "The solutions are the $x$-coordinates of the $x$-intercepts.",
-         "m": "A1"
+         "r": "Use the $x$-coordinates of the crossing points.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           ""
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "Minimum value $-4$",
-         "r": "It is the $y$-coordinate of the vertex.",
-         "m": "A1"
+         "r": "Use the $y$-coordinate of the vertex.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "the graph opens upward"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
+        },
+        {
+         "k": "No grid point of the curve lies below $-4$, and the curve is at $-3$ on both sides of the vertex."
         }
        ],
        "ans": "$x = -1$, $x = 3$; minimum $-4$"
@@ -872,14 +1364,28 @@ window.UNITS.r5={
        "text": "Write the vertex and say if it is a maximum or a minimum.",
        "sol": [
         {
+         "p": "The graph turns at its top, so the turning point is a greatest value."
+        },
+        {
          "w": "$(-2, 5)$",
          "r": "Read the highest point.",
          "m": "A1"
         },
         {
          "w": "Maximum",
-         "r": "The parabola opens downward.",
-         "m": "A1"
+         "r": "Look at which way the parabola opens.",
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
+        },
+        {
+         "k": "At $x = -3$ and $x = -1$ the height is $4$, lower than $5$ on both sides."
         }
        ],
        "ans": "$(-2, 5)$, a maximum"
@@ -890,18 +1396,32 @@ window.UNITS.r5={
        "text": "Solve $g(x) = 4$ from the graph.",
        "sol": [
         {
+         "p": "The number $4$ is an output, so look along the horizontal line at that height."
+        },
+        {
          "w": "Draw the line $y = 4$",
-         "r": "$4$ is an output, so look at that height.",
+         "r": "Mark height $4$ on the graph.",
          "m": "M1"
         },
         {
          "w": "$x = -3$ and $x = -1$",
-         "r": "The line meets the graph at $(-3, 4)$ and $(-1, 4)$.",
-         "m": "A1"
+         "r": "Read where the line meets the graph, at $(-3, 4)$ and $(-1, 4)$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$g(x) = 4$ where the parabola meets the line $y = 4$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "f": "[[plot -8 8 -6 6 | grid | -1,-4,1 | ha 4 | pt -3,4 nw (−3, 4) | pt -1,4 ne (−1, 4)]]",
          "c": ""
+        },
+        {
+         "k": "The two points are the same distance from the axis $x = -2$, as they should be."
         }
        ],
        "ans": "$x = -3$ and $x = -1$"
@@ -912,30 +1432,52 @@ window.UNITS.r5={
        "text": "The rule is $g(x) = -x^2 - 4x + 1$. Use a calculator to solve $g(x) = 0$ to $2$ decimal places.",
        "sol": [
         {
+         "p": "The crossings are not on grid lines, so use technology or solve exactly, then round."
+        },
+        {
          "h": "Method 1: Graphing calculator"
         },
         {
          "w": "$y = -x^2 - 4x + 1$",
-         "r": "Enter the rule and draw the graph.",
+         "r": "Enter the function and draw the graph.",
          "m": "M1"
         },
         {
          "w": "$x = -4.24$ $(-4.2360\\ldots)$ and $x = 0.24$ $(0.23606\\ldots)$",
          "r": "Use G-Solv, then ROOT, for each intercept.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "the roots are the $x$-intercepts"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "h": "Method 2: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(-1)(1)}}{2(-1)} = \\dfrac{4 \\pm \\sqrt{20}}{-2}$",
-         "r": "Substitute $a = -1$, $b = -4$ and $c = 1$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-(-4) \\pm \\sqrt{(-4)^2 - 4(-1)(1)}}{2(-1)} = \\dfrac{4 \\pm \\sqrt{20}}{-2}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -1$, $b = -4$ and $c = 1$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = -4.24$ and $x = 0.24$",
          "r": "Evaluate both values.",
          "m": "A1"
+        },
+        {
+         "k": "The two roots average to $-2$, the axis of symmetry seen on the graph."
         }
        ],
        "ans": "$x = -4.24$ and $x = 0.24$"
@@ -956,18 +1498,32 @@ window.UNITS.r5={
        "text": "Find the other $x$-intercept.",
        "sol": [
         {
+         "p": "An $x$-intercept has a partner on the other side of the axis of symmetry, the same distance away."
+        },
+        {
          "w": "$4 - 1 = 3$",
-         "r": "The known intercept is $3$ units left of the axis of symmetry, $x = 4$.",
+         "r": "Measure from the known intercept to the axis $x = 4$.",
          "m": "M1"
         },
         {
          "w": "$4 + 3 = 7$, so $(7, 0)$",
-         "r": "The other one is $3$ units to the right.",
-         "m": "A1"
+         "r": "Step the same distance past the axis.",
+         "m": "A1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "$p = 1$ and the axis is $x = 4$"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
         },
         {
          "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | va 4 | pt 4,-9 se (4, −9) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
          "c": "The two x-intercepts are the same distance from the axis, x = 4."
+        },
+        {
+         "k": "The average of $1$ and $7$ is $4$, the $x$-coordinate of the vertex."
         }
        ],
        "ans": "$(7, 0)$"
@@ -978,14 +1534,33 @@ window.UNITS.r5={
        "text": "For which values of $k$ does $f(x) = k$ have two solutions, one solution and no solution?",
        "sol": [
         {
+         "p": "A line $y = k$ meets the parabola twice, once or not at all, depending on its height compared with the vertex."
+        },
+        {
+         "w": "The vertex is the lowest point",
+         "r": "The vertex is below the intercepts, so the graph opens upward.",
+         "m": "",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens upward and the lowest height is $-9$"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
+        },
+        {
          "w": "Two: $k > -9$. One: $k = -9$.",
-         "r": "The parabola opens upward, because the vertex is below its $x$-intercepts.",
+         "r": "Compare the height $k$ with $-9$.",
          "m": "A1"
         },
         {
          "w": "None: $k < -9$",
          "r": "The graph never goes below $-9$.",
          "m": "A1"
+        },
+        {
+         "k": "For example $k = 0$ gives the two intercepts, and $k = -10$ gives no point."
         }
        ],
        "ans": "Two for $k > -9$, one for $k = -9$, none for $k < -9$"
@@ -996,13 +1571,24 @@ window.UNITS.r5={
        "text": "$f(0) = 7$. Find another point with the same height, then solve $f(x) \\le 0$.",
        "sol": [
         {
+         "p": "$(0, 7)$ is on the graph, so use symmetry to find its partner. The sign of $f$ changes only at the intercepts."
+        },
+        {
          "w": "$(8, 7)$",
-         "r": "$0$ is $4$ units left of the axis, so go $4$ units right of it.",
-         "m": "A1"
+         "r": "Go $4$ units right of the axis, as $0$ is $4$ units left of it.",
+         "m": "A1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "$p = 0$ and the axis is $x = 4$"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
         },
         {
          "w": "The graph is on or below the $x$-axis between the intercepts",
-         "r": "The vertex, at $x = 4$, is below the axis.",
+         "r": "Note that the vertex, at $x = 4$, is below the axis.",
          "m": "M1"
         },
         {
@@ -1013,6 +1599,9 @@ window.UNITS.r5={
         {
          "f": "[[plot -1 10 -11 9 | fn (x-1)(x-7) | ha 7 | pt 0,7 ne (0, 7) | pt 8,7 nw (8, 7) | pt 1,0 ne (1, 0) | pt 7,0 nw (7, 0)]]",
          "c": ""
+        },
+        {
+         "k": "Test values: $x = 4$ gives $-9 \\le 0$, while $x = 0$ gives $7$, which is not allowed."
         }
        ],
        "ans": "$(8, 7)$; $1 \\le x \\le 7$"
@@ -1051,31 +1640,48 @@ window.UNITS.r5={
       {
        "t": "$x = 0$",
        "fb": "$0^2 = 0$, not $49$.",
-       "ok": false
+       "ok": false,
+       "y": "Included a number that does not square to $49$."
       },
       {
        "t": "Nothing is missing",
        "fb": "$\\sqrt{49} = 7$, but the equation has two solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Found the positive root only and did not think of negative numbers."
       },
       {
        "t": "$x = 24.5$",
        "fb": "A square root is not half.",
-       "ok": false
+       "ok": false,
+       "y": "Read the square root as halving $49$."
       }
      ],
      "sol": [
+      {
+       "p": "Ask how many numbers have the square $49$, keeping negatives in mind."
+      },
       {
        "f": "[[plot -10 10 -10 65 | fn x^2 | dash 0,49 | pt -7,49 ne (−7, 49) | pt 7,49 nw (7, 49)]]",
        "c": ""
       },
       {
        "w": "$x = \\pm\\sqrt{49}$",
-       "r": "Both a positive and a negative number have the square $49$."
+       "r": "Take both square roots.",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 49$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
        "w": "$x = 7$ or $x = -7$",
        "r": "Write both."
+      },
+      {
+       "k": "Putting $-7$ back gives $(-7) \\times (-7) = 49$."
       }
      ],
      "marks": 1
@@ -1089,12 +1695,14 @@ window.UNITS.r5={
       {
        "t": "Take the square root of both sides",
        "fb": "The $3$ would then become $\\sqrt3$, which is harder.",
-       "ok": false
+       "ok": false,
+       "y": "Took the root while the $3$ was still attached, which gives awkward roots."
       },
       {
        "t": "Add $2$ to both sides",
        "fb": "The $2$ is inside the square.",
-       "ok": false
+       "ok": false,
+       "y": "Moved a number that is locked inside the bracket."
       },
       {
        "t": "Divide both sides by $3$",
@@ -1104,21 +1712,36 @@ window.UNITS.r5={
       {
        "t": "Expand the bracket",
        "fb": "This works, but it is longer.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a long route when the bracket can stay together."
       }
      ],
      "sol": [
+      {
+       "p": "The equation has one squared bracket, so try to get that bracket alone."
+      },
       {
        "w": "$(x - 2)^2 = 16$",
        "r": "Divide both sides by $3$."
       },
       {
        "w": "$x - 2 = \\pm 4$",
-       "r": "Take both square roots."
+       "r": "Take both square roots.",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "the squared quantity is $x - 2$ and $a = 16$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
        "w": "$x = 6$ or $x = -2$",
        "r": "Add $2$ in each case."
+      },
+      {
+       "k": "Both values give $3 \\times 16 = 48$."
       }
      ],
      "marks": 1
@@ -1137,20 +1760,26 @@ window.UNITS.r5={
       {
        "t": "One",
        "fb": "This happens when $x^2 = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought of $x^2 = 0$, but the right side is not zero here."
       },
       {
        "t": "Two, $x = \\pm\\sqrt{7}$",
        "fb": "$(\\sqrt7)^2 + 10 = 17$, not $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Put the root of $7$ back, forgetting that the sign of $-7$ was negative."
       },
       {
        "t": "Two",
        "fb": "This needs $x^2$ to equal a positive number.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a positive number after moving the $10$."
       }
      ],
      "sol": [
+      {
+       "p": "Isolate $x^2$ first and look at the sign of what is left."
+      },
       {
        "f": "[[plot -5 5 -1 30 | fn x^2+10 | dash 0,3]]",
        "c": "The graph of y = x² + 10 never reaches y = 3."
@@ -1160,8 +1789,19 @@ window.UNITS.r5={
        "r": "Subtract $10$ from both sides."
       },
       {
-       "w": "$x^2 \\ge 0$ for every real $x$",
-       "r": "So there is no real solution."
+       "w": "No real solution",
+       "r": "Compare $-7$ with what a square can be.",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "$u = x$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
+      },
+      {
+       "k": "The least value of $x^2 + 10$ is $10$, so it can never equal $3$."
       }
      ],
      "marks": 1
@@ -1179,6 +1819,9 @@ window.UNITS.r5={
        "text": "$x^2 - 121 = 0$",
        "sol": [
         {
+         "p": "There is no single $x$ term, so get $x^2$ alone and take roots."
+        },
+        {
          "w": "$x^2 = 121$",
          "r": "Add $121$ to both sides.",
          "m": "M1"
@@ -1186,11 +1829,22 @@ window.UNITS.r5={
         {
          "w": "$x = \\pm 11$",
          "r": "Take both square roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 121$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "f": "[[plot -14 14 -140 40 | fn x^2-121 | pt -11,0 ne (−11, 0) | pt 11,0 nw (11, 0)]]",
          "c": ""
+        },
+        {
+         "k": "Factored, the left side is $(x - 11)(x + 11)$, which is $0$ at the two values."
         }
        ],
        "ans": "$x = 11$ or $x = -11$"
@@ -1201,6 +1855,9 @@ window.UNITS.r5={
        "text": "$4x^2 - 5 = 67$",
        "sol": [
         {
+         "p": "Undo the $-5$, then the $4$, so that $x^2$ stands alone before the roots."
+        },
+        {
          "w": "$4x^2 = 72$, so $x^2 = 18$",
          "r": "Add $5$, then divide by $4$.",
          "m": "M1"
@@ -1208,12 +1865,23 @@ window.UNITS.r5={
         {
          "w": "$x = \\pm\\sqrt{18}$",
          "r": "Take both square roots.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 18$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = \\pm 3\\sqrt{2}$",
-         "r": "$18 = 9 \\times 2$.",
+         "r": "Simplify with $18 = 9 \\times 2$.",
          "m": "A1"
+        },
+        {
+         "k": "Since $x^2 = 18$, the left side is $72 - 5 = 67$."
         }
        ],
        "ans": "$x = \\pm 3\\sqrt{2}$"
@@ -1234,19 +1902,33 @@ window.UNITS.r5={
        "text": "$(x + 5)^2 = 12$. Give exact answers.",
        "sol": [
         {
+         "p": "The square is already alone, so take both roots of $12$ and only then move the $5$."
+        },
+        {
          "w": "$x + 5 = \\pm\\sqrt{12}$",
          "r": "Take both square roots.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "the squared quantity is $x + 5$ and $a = 12$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x + 5 = \\pm 2\\sqrt{3}$",
-         "r": "$12 = 4 \\times 3$.",
+         "r": "Simplify with $12 = 4 \\times 3$.",
          "m": "A1"
         },
         {
          "w": "$x = -5 \\pm 2\\sqrt{3}$",
          "r": "Subtract $5$ from both sides.",
          "m": "A1"
+        },
+        {
+         "k": "Adding $5$ back and squaring gives $(\\pm 2\\sqrt3)^2 = 12$."
         }
        ],
        "ans": "$x = -5 \\pm 2\\sqrt{3}$"
@@ -1257,6 +1939,9 @@ window.UNITS.r5={
        "text": "$2(3x - 1)^2 - 7 = 43$",
        "sol": [
         {
+         "p": "Peel off the $-7$ and the $2$ to leave the squared bracket alone."
+        },
+        {
          "w": "$2(3x - 1)^2 = 50$, so $(3x - 1)^2 = 25$",
          "r": "Add $7$, then divide by $2$.",
          "m": "M1"
@@ -1264,12 +1949,23 @@ window.UNITS.r5={
         {
          "w": "$3x - 1 = 5$ or $3x - 1 = -5$",
          "r": "Take both square roots.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "the squared quantity is $3x - 1$ and $a = 25$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = 2$ or $x = -\\dfrac{4}{3}$",
          "r": "Add $1$, then divide by $3$.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 2$: $2 \\times 25 - 7 = 43$. At $x = -\\tfrac43$ the bracket is $-5$, so the same result follows."
         }
        ],
        "ans": "$x = 2$ or $x = -\\dfrac{4}{3}$"
@@ -1280,18 +1976,32 @@ window.UNITS.r5={
        "text": "$(x - 4)^2 + 9 = 0$",
        "sol": [
         {
+         "p": "Move the $9$ first and check the sign of what the square must equal."
+        },
+        {
          "w": "$(x - 4)^2 = -9$",
          "r": "Subtract $9$ from both sides.",
          "m": "M1"
         },
         {
          "w": "No real solution",
-         "r": "A square is never negative.",
-         "m": "R1"
+         "r": "Ask which real number could square to $-9$.",
+         "m": "R1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = x - 4$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "f": "[[plot 0 8 -1 20 | fn (x-4)^2+9 | pt 4,9 s (4, 9)]]",
          "c": "The graph of y = (x − 4)² + 9 never meets the x-axis."
+        },
+        {
+         "k": "The smallest possible value of the left side is $9$, not $0$."
         }
        ],
        "ans": "No real solution"
@@ -1312,6 +2022,9 @@ window.UNITS.r5={
        "text": "A stone falls from a bridge. Its height after $t$ seconds is $h = 45 - 4.9t^2$ meters. When does it reach the water, at $h = 0$? Give your answer to $2$ decimal places.",
        "sol": [
         {
+         "p": "Reaching the water means height $0$. Only the squared term has the time in it."
+        },
+        {
          "h": "Method 1: Square roots"
         },
         {
@@ -1322,11 +2035,19 @@ window.UNITS.r5={
         {
          "w": "$t = \\pm\\sqrt{\\dfrac{45}{4.9}} = \\pm 3.03$ $(3.0304\\ldots)$",
          "r": "Take both square roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = \\tfrac{45}{4.9}$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$t = 3.03$ s",
-         "r": "Time is positive, so reject the negative value.",
+         "r": "Reject the negative value, because time is positive.",
          "m": "R1"
         },
         {
@@ -1340,16 +2061,27 @@ window.UNITS.r5={
         {
          "w": "$x = 3.03$ $(3.0304\\ldots)$",
          "r": "Use G-Solv, then ROOT, and move to the positive root.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "the roots are where the height is $0$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "$t = 3.03$ s",
-         "r": "The other root is negative, and time is positive.",
+         "r": "Ignore the negative root, as time is positive.",
          "m": "R1"
         },
         {
          "f": "[[plot 0 4 0 50 | fn 45-4.9x^2 ; 0 3.0305 | pt 0,45 ne (0, 45) | pt 3.03,0 ne (3.03, 0) | xl time (s) | yl height (m)]]",
          "c": ""
+        },
+        {
+         "k": "After $3$ s the stone is at $45 - 44.1 = 0.9$ m, so it lands just after."
         }
        ],
        "ans": "$3.03$ seconds"
@@ -1360,24 +2092,46 @@ window.UNITS.r5={
        "text": "A square garden is made $3$ m longer on every side. The new garden has an area of $200$ m$^2$. Find the side of the first garden, exactly and to $3$ significant figures.\n\n[[geo auto 180 180 | poly 0,0 9,0 9,9 0,9 | part 0,3 6,3 6,9 0,9 | name 3,6 s by s | side 6,9 9,9 3 m | side 0,0 0,3 3 m]]",
        "sol": [
         {
-         "w": "$(x + 3)^2 = 200$",
-         "r": "Let $x$ m be the first side. The new side is $x + 3$.",
-         "m": "M1"
+         "p": "The new side is $3$ m more than the first side, and squaring it gives the area."
         },
         {
-         "w": "$x + 3 = \\pm\\sqrt{200} = \\pm 10\\sqrt{2}$",
-         "r": "Take both square roots. $200 = 100 \\times 2$.",
+         "w": "$(s + 3)^2 = 200$",
+         "r": "Use $s$, the side of the first garden in meters, from the diagram. The new side is $s + 3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square",
+           "$P = 4s$ and $A = s^2$",
+           "the new side $s + 3$ has area $200$"
+          ]
+         ],
+         "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+        },
+        {
+         "w": "$s + 3 = \\pm\\sqrt{200} = \\pm 10\\sqrt{2}$",
+         "r": "Take both square roots, using $200 = 100 \\times 2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 200$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "w": "$s = 10\\sqrt{2} - 3$",
+         "r": "Subtract $3$, and reject the negative value.",
          "m": "A1"
         },
         {
-         "w": "$x = 10\\sqrt{2} - 3$",
-         "r": "Subtract $3$. The other value is negative, so reject it.",
-         "m": "A1"
-        },
-        {
-         "w": "$x = 11.1$ $(11.142\\ldots)$ m",
+         "w": "$s = 11.1$ $(11.142\\ldots)$ m",
          "r": "Evaluate and round.",
          "m": "A1"
+        },
+        {
+         "k": "Adding the $3$ m gives about $14.14$ m, and $14.14^2 \\approx 200$."
         }
        ],
        "ans": "$10\\sqrt{2} - 3 \\approx 11.1$ m"
@@ -1411,12 +2165,14 @@ window.UNITS.r5={
       {
        "t": "So that the equation is shorter",
        "fb": "The length does not matter.",
-       "ok": false
+       "ok": false,
+       "y": "Gave a reason about length, which plays no part in solving."
       },
       {
        "t": "So that you can divide by $x$",
        "fb": "Dividing by $x$ can lose a solution.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that zero on one side lets you cancel $x$."
       },
       {
        "t": "If a product is $0$, at least one factor is $0$",
@@ -1426,17 +2182,32 @@ window.UNITS.r5={
       {
        "t": "Because every quadratic has the solution $0$",
        "fb": "Most do not.",
-       "ok": false
+       "ok": false,
+       "y": "Believed that $0$ always solves a quadratic."
       }
      ],
      "sol": [
       {
-       "w": "$AB = 0$ means $A = 0$ or $B = 0$",
-       "r": "This is the zero-product property."
+       "p": "Compare what is known about two factors when their product is $0$ and when it is another number."
       },
       {
-       "w": "$AB = 6$ could be $1 \\times 6$, $2 \\times 3$, $\\tfrac12 \\times 12, \\ldots$",
-       "r": "For other numbers there are too many possibilities."
+       "w": "$AB = 0$ means $A = 0$ or $B = 0$",
+       "r": "Let $A$ and $B$ be any two factors, and state what a zero product tells us.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = A$ and $q = B$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$AB = 6$ could be $1 \\times 6$, $2 \\times 3$, $\\tfrac12 \\times 12$, and so on",
+       "r": "Note how many pairs there are for a nonzero product."
+      },
+      {
+       "k": "For example $(-2)(-3) = 6$ too, so a product of $6$ does not fix either factor."
       }
      ],
      "marks": 1
@@ -1450,12 +2221,14 @@ window.UNITS.r5={
       {
        "t": "Divide both sides by $8$",
        "fb": "The right side would be $1$, not $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by $8$, which changes the right side to $1$, not to $0$."
       },
       {
        "t": "Take the square root of both sides",
        "fb": "The left side is not a square.",
-       "ok": false
+       "ok": false,
+       "y": "Took roots of a left side that is not a square."
       },
       {
        "t": "Expand and subtract $8$ from both sides",
@@ -1465,13 +2238,25 @@ window.UNITS.r5={
       {
        "t": "Write $x - 2 = 0$ or $x + 5 = 0$",
        "fb": "The product is $8$, not $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Used a zero product when the product is $8$."
       }
      ],
      "sol": [
       {
+       "p": "The right side is $8$, not $0$, so factors cannot be read off yet."
+      },
+      {
        "w": "$x^2 + 3x - 10 = 8$",
-       "r": "Expand the left side."
+       "r": "Expand the left side.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of one bracket takes both of the other"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x^2 + 3x - 18 = 0$",
@@ -1479,7 +2264,18 @@ window.UNITS.r5={
       },
       {
        "w": "$(x + 6)(x - 3) = 0$, so $x = -6$ or $x = 3$",
-       "r": "Factor, then set each factor equal to $0$."
+       "r": "Factor, then set each factor to $0$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x + 6$ and $q = x - 3$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = 3$ the product is $1 \\times 8 = 8$, and at $x = -6$ it is $(-8)(-1) = 8$."
       }
      ],
      "marks": 1
@@ -1498,31 +2294,56 @@ window.UNITS.r5={
       {
        "t": "$x^2 + 3x - 4 = 0$",
        "fb": "Its solutions are $-4$ and $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Put the solutions into the factors with the same sign instead of the opposite one."
       },
       {
        "t": "$x^2 - 4x - 1 = 0$",
        "fb": "The solutions are not the coefficients.",
-       "ok": false
+       "ok": false,
+       "y": "Put the solutions straight into the coefficients."
       },
       {
        "t": "$x^2 - 5x + 4 = 0$",
        "fb": "Its solutions are $4$ and $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Built the factors for $4$ and $1$, losing the minus sign."
       }
      ],
      "sol": [
+      {
+       "p": "Work backwards: each solution must make one factor equal to $0$."
+      },
       {
        "f": "[[plot -3 6 -8 8 | fn x^2-3x-4 | pt 4,0 nw (4, 0) | pt -1,0 ne (−1, 0)]]",
        "c": ""
       },
       {
        "w": "$(x - 4)(x + 1) = 0$",
-       "r": "Each solution gives a factor with the opposite sign."
+       "r": "Write a factor that is $0$ at each solution.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 4$ and $q = x + 1$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
-       "w": "$x^2 + x - 4x - 4 = x^2 - 3x - 4$",
-       "r": "Expand and combine."
+       "w": "$x^2 - 3x - 4 = 0$",
+       "r": "Expand and combine.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "with $x$, then with $-4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "The sum of the solutions is $3$ and the product is $-4$, matching $-3x$ and $-4$."
       }
      ],
      "marks": 1
@@ -1540,18 +2361,40 @@ window.UNITS.r5={
        "text": "$x^2 - 9x + 20 = 0$",
        "sol": [
         {
+         "p": "The right side is already $0$, so look for two numbers for the factors."
+        },
+        {
          "w": "$(x - 4)(x - 5) = 0$",
-         "r": "Two numbers with product $20$ and sum $-9$ are $-4$ and $-5$.",
-         "m": "M1"
+         "r": "Find two numbers with product $20$ and sum $-9$, namely $-4$ and $-5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -4$ and $q = -5$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 4$ or $x = 5$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 4$ and $q = x - 5$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot -1 9 -3 9 | fn x^2-9x+20 | pt 4,0 sw 4 | pt 5,0 se 5]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 5$: $25 - 45 + 20 = 0$, and $4$ works the same way."
         }
        ],
        "ans": "$x = 4$ or $x = 5$"
@@ -1562,14 +2405,33 @@ window.UNITS.r5={
        "text": "$3x^2 + 12x = 0$",
        "sol": [
         {
+         "p": "There is no constant term, so both terms share $x$."
+        },
+        {
          "w": "$3x(x + 4) = 0$",
-         "r": "Take out the GCF, $3x$.",
-         "m": "M1"
+         "r": "Take out the greatest common factor, $3x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$3x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$x = 0$ or $x = -4$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 3x$ and $q = x + 4$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "n": "Dividing by $x$ loses the solution $x = 0$."
@@ -1577,6 +2439,9 @@ window.UNITS.r5={
         {
          "f": "[[plot -6 2 -14 8 | fn 3x^2+12x | pt -4,0 sw (−4, 0) | pt 0,0 se (0, 0)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -4$: $48 - 48 = 0$, and $x = 0$ gives $0 + 0$."
         }
        ],
        "ans": "$x = 0$ or $x = -4$"
@@ -1597,23 +2462,45 @@ window.UNITS.r5={
        "text": "$x^2 = 2x + 35$",
        "sol": [
         {
+         "p": "One side must be $0$ before factoring, so move everything to the left."
+        },
+        {
          "w": "$x^2 - 2x - 35 = 0$",
          "r": "Subtract $2x$ and $35$ from both sides.",
          "m": "M1"
         },
         {
          "w": "$(x - 7)(x + 5) = 0$",
-         "r": "Two numbers with product $-35$ and sum $-2$ are $-7$ and $5$.",
-         "m": "A1"
+         "r": "Find two numbers with product $-35$ and sum $-2$, namely $-7$ and $5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -7$ and $q = 5$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 7$ or $x = -5$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 7$ and $q = x + 5$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot -8 9 -10 65 | fn x^2 | dash 2,35 | pt 7,49 nw (7, 49) | pt -5,25 n (−5, 25)]]",
          "c": "The solutions are where y = x² meets y = 2x + 35."
+        },
+        {
+         "k": "At $7$: both sides are $49$. At $-5$: both sides are $25$."
         }
        ],
        "ans": "$x = 7$ or $x = -5$"
@@ -1624,24 +2511,54 @@ window.UNITS.r5={
        "text": "$3x^2 + 10x = 8$",
        "sol": [
         {
+         "p": "Make the right side $0$. The leading coefficient is $3$, so split the middle term."
+        },
+        {
          "w": "$3x^2 + 10x - 8 = 0$",
          "r": "Subtract $8$ from both sides.",
          "m": "M1"
         },
         {
          "w": "$3x^2 + 12x - 2x - 8 = 3x(x + 4) - 2(x + 4)$",
-         "r": "$12 \\times (-2) = -24 = ac$ and $12 + (-2) = 10$.",
-         "m": "M1"
+         "r": "Split $10x$ using $12 \\times (-2) = -24$ and $12 - 2 = 10$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$a = 3$, $b = 10$ and $c = -8$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$(3x - 2)(x + 4) = 0$",
          "r": "Take out the common bracket.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           ""
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "w": "$x = \\dfrac{2}{3}$ or $x = -4$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 3x - 2$ and $q = x + 4$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "At $x = -4$: $48 - 40 = 8$, as the original equation requires."
         }
        ],
        "ans": "$x = \\dfrac{2}{3}$ or $x = -4$"
@@ -1662,19 +2579,41 @@ window.UNITS.r5={
        "text": "The product of two consecutive positive odd numbers is $143$. Find them.",
        "sol": [
         {
+         "p": "Consecutive odd numbers differ by $2$, so one letter describes both."
+        },
+        {
          "w": "$n(n + 2) = 143$",
-         "r": "Let $n$ be the smaller number.",
-         "m": "M1"
+         "r": "Let $n$ be the smaller number, and write the product.",
+         "m": "M1",
+         "rules": [
+          [
+           "Consecutive numbers",
+           "integers: $n$, $n+1$, $n+2$; odd or even: $n$, $n+2$, $n+4$",
+           "odd numbers are $2$ apart"
+          ]
+         ],
+         "y": "Neighboring integers are $1$ apart. Odd numbers skip the even ones, so they are $2$ apart, and even numbers are too."
         },
         {
          "w": "$n^2 + 2n - 143 = 0$, so $(n + 13)(n - 11) = 0$",
-         "r": "Make one side $0$. $13 \\times (-11) = -143$ and $13 - 11 = 2$.",
-         "m": "M1A1"
+         "r": "Make one side $0$ and factor, using $13 \\times (-11) = -143$.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 13$ and $q = -11$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$n = 11$, so the numbers are $11$ and $13$",
-         "r": "Reject $n = -13$, because the numbers are positive.",
+         "r": "Reject $-13$, because the numbers are positive.",
          "m": "A1"
+        },
+        {
+         "k": "$11 \\times 13 = 143$, and both numbers are odd and next to each other."
         }
        ],
        "ans": "$11$ and $13$"
@@ -1685,9 +2624,20 @@ window.UNITS.r5={
        "text": "A picture is $8$ cm by $5$ cm. A frame of equal width $x$ cm goes all around it. The total area of the picture and frame is $88$ cm$^2$. Find $x$.\n\n[[geo auto 250 180 | poly 0,0 11,0 11,8 0,8 | part 1.5,1.5 9.5,1.5 9.5,6.5 1.5,6.5 | side 1.5,1.5 9.5,1.5 8 cm | side 9.5,1.5 9.5,6.5 5 cm | name 5.5,0.75 x | name 5.5,4 picture]]",
        "sol": [
         {
+         "p": "The frame adds its width at both ends, so both sides of the picture grow by $2x$."
+        },
+        {
          "w": "$(8 + 2x)(5 + 2x) = 88$",
-         "r": "The frame adds $x$ at both ends of each side.",
-         "m": "M1"
+         "r": "Write the total area of picture and frame.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "$l = 8 + 2x$ and $w = 5 + 2x$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$4x^2 + 26x + 40 = 88$, so $4x^2 + 26x - 48 = 0$",
@@ -1695,14 +2645,33 @@ window.UNITS.r5={
          "m": "A1"
         },
         {
-         "w": "$2(2x^2 + 13x - 24) = 2(2x - 3)(x + 8) = 0$",
+         "w": "$2(2x - 3)(x + 8) = 0$",
          "r": "Take out $2$, then factor.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$a = 2$, $b = 13$ and $c = -24$, after $2$ is taken out"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$x = \\dfrac{3}{2}$",
-         "r": "Reject $x = -8$, because a width is positive. Check: $11 \\times 8 = 88$.",
-         "m": "A1"
+         "r": "Reject $x = -8$, because a width is positive.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 2x - 3$ and $q = x + 8$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "With $x = 1.5$ the outside is $11$ cm by $8$ cm, an area of $88$ cm$^2$."
         }
        ],
        "ans": "$x = 1.5$ cm"
@@ -1735,7 +2704,8 @@ window.UNITS.r5={
       {
        "t": "$7$",
        "fb": "Square the half as well.",
-       "ok": false
+       "ok": false,
+       "y": "Used half of $14$ but did not square it."
       },
       {
        "t": "$49$",
@@ -1745,15 +2715,20 @@ window.UNITS.r5={
       {
        "t": "$196$",
        "fb": "Halve $14$ before you square it.",
-       "ok": false
+       "ok": false,
+       "y": "Squared $14$ without halving it first."
       },
       {
        "t": "$28$",
        "fb": "Halve and square. Do not double.",
-       "ok": false
+       "ok": false,
+       "y": "Doubled $14$ instead of halving and squaring."
       }
      ],
      "sol": [
+      {
+       "p": "A square trinomial splits its $x$ term into two equal strips. Find the missing corner."
+      },
       {
        "f": "[[area x 7 | x 7 | x² 7x ; 7x 49]]",
        "c": "Half of 14 goes on each side. The missing corner is 7 × 7 = 49."
@@ -1764,7 +2739,18 @@ window.UNITS.r5={
       },
       {
        "w": "$7^2 = 49$, so $x^2 + 14x + 49 = (x + 7)^2$",
-       "r": "Square the half."
+       "r": "Square the half.",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = 14$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "k": "Expanding $(x + 7)^2$ gives a middle term $14x$ and the constant $49$."
       }
      ],
      "marks": 1
@@ -1783,27 +2769,41 @@ window.UNITS.r5={
       {
        "t": "$9$ should be $-9$",
        "fb": "$(-3)^2 = 9$ is positive.",
-       "ok": false
+       "ok": false,
+       "y": "Misread the sign of the square of a negative half."
       },
       {
        "t": "Nothing is wrong",
        "fb": "The left side went up by $9$, so the equation is no longer balanced.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that changing one side only breaks the equation."
       },
       {
        "t": "$9$ should be $36$",
        "fb": "Halve $-6$ before you square it.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the whole $-6$ instead of its half."
       }
      ],
      "sol": [
+      {
+       "p": "Watch both sides: what was added to the left but not to the right?"
+      },
       {
        "f": "[[area x −3 | x −3 | x² −3x ; −3x 9]]",
        "c": ""
       },
       {
        "w": "$x^2 - 6x + 9 = 2 + 9$",
-       "r": "Do the same to both sides."
+       "r": "Add $9$ to both sides.",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = -6$, so the corner is $9$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
       },
       {
        "w": "$(x - 3)^2 = 11$",
@@ -1811,7 +2811,18 @@ window.UNITS.r5={
       },
       {
        "w": "$x = 3 \\pm \\sqrt{11}$",
-       "r": "Take both roots, then add $3$."
+       "r": "Take both roots, then add $3$.",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "the squared quantity is $x - 3$ and $a = 11$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "k": "The sum of these two roots is $6$, as $x^2 - 6x - 2 = 0$ requires."
       }
      ],
      "marks": 1
@@ -1825,17 +2836,20 @@ window.UNITS.r5={
       {
        "t": "$(x + 4)^2 = 5$",
        "fb": "The $16$ must be added on the right too.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot to add the completing number to the right side."
       },
       {
        "t": "$(x + 4)^2 = 11$",
        "fb": "$5 + 16 = 21$, not $16 - 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted $5$ from $16$ instead of adding the two."
       },
       {
        "t": "$(x + 8)^2 = 69$",
        "fb": "Halve $8$ first.",
-       "ok": false
+       "ok": false,
+       "y": "Used $8$ inside the bracket without halving it."
       },
       {
        "t": "$(x + 4)^2 = 21$",
@@ -1844,6 +2858,9 @@ window.UNITS.r5={
       }
      ],
      "sol": [
+      {
+       "p": "Move the constant across, then add the number that completes the square on both sides."
+      },
       {
        "f": "[[area x 4 | x 4 | x² 4x ; 4x 16]]",
        "c": "The corner that completes the square is 16, and 5 + 16 = 21."
@@ -1854,11 +2871,22 @@ window.UNITS.r5={
       },
       {
        "w": "$x^2 + 8x + 16 = 21$",
-       "r": "Add $4^2 = 16$ to both sides."
+       "r": "Add $4^2 = 16$ to both sides.",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = 8$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
       },
       {
        "w": "$(x + 4)^2 = 21$",
        "r": "Write the left side as a square."
+      },
+      {
+       "k": "Expanding gives $x^2 + 8x + 16 - 21$, the original left side $x^2 + 8x - 5$."
       }
      ],
      "marks": 1
@@ -1876,18 +2904,32 @@ window.UNITS.r5={
        "text": "Find $c$ so that $x^2 - 18x + c$ is a perfect square, and factor it.",
        "sol": [
         {
+         "p": "The number needed is the square of half the $x$ coefficient, and the half goes in the bracket."
+        },
+        {
          "w": "$c = \\left(\\dfrac{-18}{2}\\right)^2 = 81$",
          "r": "Halve $-18$ and square it.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -18$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$x^2 - 18x + 81 = (x - 9)^2$",
-         "r": "The half, $-9$, goes in the bracket.",
+         "r": "Put the half, $-9$, in the bracket.",
          "m": "A1"
         },
         {
          "f": "[[area x −9 | x −9 | x² −9x ; −9x 81]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 9$ the trinomial is $81 - 162 + 81 = 0$, so $(x - 9)$ is a repeated factor."
         }
        ],
        "ans": "$c = 81$, $(x - 9)^2$"
@@ -1898,13 +2940,24 @@ window.UNITS.r5={
        "text": "Solve $x^2 + 4x = 21$ by completing the square.",
        "sol": [
         {
+         "p": "The left side has $x^2 + 4x$, so complete it to a square on both sides."
+        },
+        {
          "f": "[[area x 2 | x 2 | x² 2x ; 2x 4]]",
          "c": ""
         },
         {
          "w": "$x^2 + 4x + 4 = 21 + 4$",
-         "r": "Halve $4$ and square it. Add $4$ to both sides.",
-         "m": "M1"
+         "r": "Add $\\left(\\tfrac42\\right)^2 = 4$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 4$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$(x + 2)^2 = 25$",
@@ -1914,7 +2967,18 @@ window.UNITS.r5={
         {
          "w": "$x + 2 = \\pm 5$, so $x = 3$ or $x = -7$",
          "r": "Take both square roots, then subtract $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 25$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "k": "Factoring agrees: $x^2 + 4x - 21 = (x - 3)(x + 7)$."
         }
        ],
        "ans": "$x = 3$ or $x = -7$"
@@ -1935,14 +2999,25 @@ window.UNITS.r5={
        "text": "$x^2 - 10x + 7 = 0$",
        "sol": [
         {
+         "p": "This does not factor with whole numbers, so move the constant and complete the square."
+        },
+        {
          "w": "$x^2 - 10x = -7$",
          "r": "Subtract $7$ from both sides.",
          "m": "M1"
         },
         {
          "w": "$x^2 - 10x + 25 = -7 + 25$",
-         "r": "Halve $-10$ and square it. Add $25$ to both sides.",
-         "m": "M1"
+         "r": "Halve $-10$, square it, and add $25$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -10$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$(x - 5)^2 = 18$",
@@ -1952,11 +3027,22 @@ window.UNITS.r5={
         {
          "w": "$x = 5 \\pm \\sqrt{18} = 5 \\pm 3\\sqrt{2}$",
          "r": "Take both roots, add $5$, and simplify.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 18$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "f": "[[plot -2 12 -20 12 | fn x^2-10x+7 | pt 0.757,0 ne 5 − 3√2 | pt 9.243,0 se 5 + 3√2]]",
          "c": ""
+        },
+        {
+         "k": "The two solutions add to $10$ and multiply to $25 - 18 = 7$, matching the equation."
         }
        ],
        "ans": "$x = 5 \\pm 3\\sqrt{2}$"
@@ -1967,14 +3053,25 @@ window.UNITS.r5={
        "text": "$2x^2 + 12x - 8 = 0$",
        "sol": [
         {
+         "p": "The leading coefficient is $2$, so divide it out before completing the square."
+        },
+        {
          "w": "$x^2 + 6x - 4 = 0$, so $x^2 + 6x = 4$",
          "r": "Divide every term by $2$, then add $4$.",
          "m": "M1"
         },
         {
          "w": "$x^2 + 6x + 9 = 4 + 9$",
-         "r": "Halve $6$ and square it. Add $9$ to both sides.",
-         "m": "M1"
+         "r": "Halve $6$, square it, and add $9$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 6$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$(x + 3)^2 = 13$",
@@ -1984,7 +3081,18 @@ window.UNITS.r5={
         {
          "w": "$x = -3 \\pm \\sqrt{13}$",
          "r": "Take both roots, then subtract $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 13$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "k": "Their product is $9 - 13 = -4$, the constant after dividing by $2$."
         }
        ],
        "ans": "$x = -3 \\pm \\sqrt{13}$"
@@ -2005,24 +3113,46 @@ window.UNITS.r5={
        "text": "Solve $x^2 + 5x + 1 = 0$ by completing the square.",
        "sol": [
         {
+         "p": "The $x$ coefficient is odd, so the completing number is a fraction. The method is unchanged."
+        },
+        {
          "w": "$x^2 + 5x = -1$",
          "r": "Subtract $1$ from both sides.",
          "m": "M1"
         },
         {
          "w": "$x^2 + 5x + \\dfrac{25}{4} = -1 + \\dfrac{25}{4}$",
-         "r": "Half of $5$ is $\\tfrac52$, and $\\left(\\tfrac52\\right)^2 = \\tfrac{25}{4}$.",
-         "m": "M1"
+         "r": "Add the square of half of $5$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 5$, so $\\left(\\tfrac52\\right)^2 = \\tfrac{25}{4}$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$\\left(x + \\dfrac{5}{2}\\right)^2 = \\dfrac{21}{4}$",
-         "r": "$-1 = -\\tfrac44$.",
+         "r": "Combine the right side, using $-1 = -\\tfrac44$.",
          "m": "A1"
         },
         {
          "w": "$x = -\\dfrac{5}{2} \\pm \\dfrac{\\sqrt{21}}{2} = \\dfrac{-5 \\pm \\sqrt{21}}{2}$",
-         "r": "Take both roots. $\\sqrt{\\tfrac{21}{4}} = \\tfrac{\\sqrt{21}}{2}$.",
-         "m": "A1"
+         "r": "Take both roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$n = 2$, $a = 21$ and $b = 4$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
+        },
+        {
+         "k": "Adding the two solutions gives $-5$, and multiplying them gives $\\tfrac{25 - 21}{4} = 1$."
         }
        ],
        "ans": "$x = \\dfrac{-5 \\pm \\sqrt{21}}{2}$"
@@ -2033,9 +3163,20 @@ window.UNITS.r5={
        "text": "Show that $x^2 - 8x + 20$ is never less than $4$.",
        "sol": [
         {
+         "p": "\"Never less than\" asks for a least value, which the completed square shows."
+        },
+        {
          "w": "$x^2 - 8x + 16 - 16 + 20$",
-         "r": "Halve $-8$ and square it. Add and subtract $16$, because there is only one side.",
-         "m": "M1"
+         "r": "Add and subtract $16$, because there is only one side.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -8$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$= (x - 4)^2 + 4$",
@@ -2044,12 +3185,23 @@ window.UNITS.r5={
         },
         {
          "w": "$(x - 4)^2 \\ge 0$, so $(x - 4)^2 + 4 \\ge 4$",
-         "r": "A square is never negative.",
-         "m": "R1"
+         "r": "Use what is known about a square.",
+         "m": "R1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = x - 4$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "f": "[[plot -1 9 -1 14 | fn (x-4)^2+4 | pt 4,4 s (4, 4)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 4$ the expression is $16 - 32 + 20 = 4$, the least value."
         }
        ],
        "ans": "$(x - 4)^2 + 4 \\ge 4$ (AG)"
@@ -2060,18 +3212,40 @@ window.UNITS.r5={
        "text": "For which values of $c$ does $x^2 + 2x = c$ have real solutions?",
        "sol": [
         {
+         "p": "Completing the square turns the question into whether a square can equal a given number."
+        },
+        {
          "w": "$(x + 1)^2 = c + 1$",
-         "r": "Add $1$ to both sides to complete the square.",
-         "m": "M1"
+         "r": "Add $1$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 2$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$c + 1 \\ge 0$, so $c \\ge -1$",
-         "r": "A square equals a number that is not negative.",
-         "m": "A1"
+         "r": "Require the right side not to be negative.",
+         "m": "A1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = x + 1$"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "f": "[[plot -5 3 -4 6 | fn x^2+2x | dash 0,-1 | pt -1,-1 s (−1, −1)]]",
          "c": "A horizontal line y = c meets the graph only when c ≥ −1."
+        },
+        {
+         "k": "The lowest point of $y = x^2 + 2x$ is $(-1, -1)$, so only heights from $-1$ up are reached."
         }
        ],
        "ans": "$c \\ge -1$"
@@ -2110,27 +3284,44 @@ window.UNITS.r5={
       {
        "t": "$a = -2$, $b = -7$, $c = 3$",
        "fb": "If $a = -2$, then $b = 7$ and $c = -3$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of $a$ without changing the signs of $b$ and $c$ as well."
       },
       {
        "t": "$a = 2$, $b = 7$, $c = -3$",
        "fb": "Move all the terms to one side first.",
-       "ok": false
+       "ok": false,
+       "y": "Read the numbers without first moving every term to one side."
       },
       {
        "t": "$a = 2$, $b = -7$, $c = -3$",
        "fb": "Adding $3$ to both sides gives $+3$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved $3$ but kept its old sign."
       }
      ],
      "sol": [
       {
+       "p": "The formula needs the form $ax^2 + bx + c = 0$, so rearrange first."
+      },
+      {
        "w": "$2x^2 - 7x + 3 = 0$",
-       "r": "Subtract $7x$ and add $3$, so that one side is $0$."
+       "r": "Subtract $7x$ and add $3$ on both sides."
       },
       {
        "w": "$a = 2$, $b = -7$, $c = 3$",
-       "r": "Read the coefficients with their signs."
+       "r": "Read each coefficient with its sign.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 2$, $b = -7$ and $c = 3$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "k": "Multiplying through by $-1$ gives $a = -2$, $b = 7$, $c = -3$, the same equation."
       }
      ],
      "marks": 1
@@ -2144,7 +3335,8 @@ window.UNITS.r5={
       {
        "t": "The $+4$ should be $-4$",
        "fb": "$-4(1)(-1) = +4$ is right.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of a term that was already correct."
       },
       {
        "t": "$-b$ should be $+4$",
@@ -2154,22 +3346,38 @@ window.UNITS.r5={
       {
        "t": "The denominator should be $1$",
        "fb": "$2a = 2$ is right.",
-       "ok": false
+       "ok": false,
+       "y": "Questioned the denominator, which is correct here."
       },
       {
        "t": "The $16$ should be $-16$",
        "fb": "$(-4)^2 = 16$ is right.",
-       "ok": false
+       "ok": false,
+       "y": "Saw a problem with $16$, but the square of a negative number is positive."
       }
      ],
      "sol": [
       {
+       "p": "Compare the written numbers with $-b$, $b^2 - 4ac$ and $2a$, one at a time."
+      },
+      {
        "w": "$x = \\dfrac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(-1)}}{2(1)}$",
-       "r": "Put $b$ in brackets, with its sign."
+       "r": "Put each value in brackets with its sign.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -4$ and $c = -1$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$x = \\dfrac{4 \\pm \\sqrt{20}}{2} = 2 \\pm \\sqrt{5}$",
-       "r": "$\\sqrt{20} = 2\\sqrt5$, then divide both terms by $2$."
+       "r": "Simplify $\\sqrt{20}$, then divide both terms by $2$."
+      },
+      {
+       "k": "The two roots add to $4$ and multiply to $-1$, matching $x^2 - 4x - 1 = 0$."
       }
      ],
      "marks": 1
@@ -2183,17 +3391,20 @@ window.UNITS.r5={
       {
        "t": "The solution is $x = 0$",
        "fb": "The solution is $-\\tfrac{b}{2a}$, which is $0$ only when $b = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the discriminant to be the solution itself."
       },
       {
        "t": "There are two real solutions",
        "fb": "This needs a positive discriminant.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a zero discriminant with a positive one."
       },
       {
        "t": "There is no real solution",
        "fb": "This needs a negative discriminant.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a zero discriminant with a negative one."
       },
       {
        "t": "There is exactly one real solution",
@@ -2203,16 +3414,30 @@ window.UNITS.r5={
      ],
      "sol": [
       {
+       "p": "The discriminant sits under the root, after the $\\pm$ sign. See what $\\pm$ does with it."
+      },
+      {
        "f": "[[plot -2 6 -1 8 | fn (x-2)^2 | pt 2,0 se (2, 0)]]",
        "c": "An example. The graph touches the x-axis once."
       },
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{0}}{2a} = -\\dfrac{b}{2a}$",
-       "r": "Both signs give the same value."
+       "w": "$\\pm\\sqrt{0} = \\pm 0$",
+       "r": "Look at the part after the $\\pm$ sign."
       },
       {
-       "w": "The parabola touches the $x$-axis at its vertex",
-       "r": "One solution, one $x$-intercept."
+       "w": "Both signs give the same value, so there is one solution",
+       "r": "Compare the two answers.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "the discriminant is $0$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "k": "The example $(x - 2)^2 = 0$ has only the solution $2$, and its graph touches once."
       }
      ],
      "marks": 1
@@ -2230,23 +3455,37 @@ window.UNITS.r5={
        "text": "Solve $3x^2 + 7x + 2 = 0$ with the quadratic formula.",
        "sol": [
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-7 \\pm \\sqrt{7^2 - 4(3)(2)}}{2(3)}$",
-         "r": "Substitute $a = 3$, $b = 7$ and $c = 2$.",
-         "m": "M1"
+         "p": "The equation is already in standard form, so read $a$, $b$ and $c$ and substitute."
+        },
+        {
+         "w": "$x = \\dfrac{-7 \\pm \\sqrt{7^2 - 4(3)(2)}}{2(3)}$",
+         "r": "Put the three numbers into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 3$, $b = 7$ and $c = 2$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-7 \\pm \\sqrt{25}}{6} = \\dfrac{-7 \\pm 5}{6}$",
-         "r": "$49 - 24 = 25$.",
+         "r": "Work out $49 - 24 = 25$.",
          "m": "A1"
         },
         {
          "w": "$x = -\\dfrac{1}{3}$ or $x = -2$",
-         "r": "Use $+$, then $-$.",
+         "r": "Take $+$, then $-$.",
          "m": "A1"
         },
         {
          "f": "[[plot -4 2 -4 6 | fn 3x^2+7x+2 | pt -2,0 nw −2 | pt -0.333,0 sw −⅓]]",
          "c": ""
+        },
+        {
+         "k": "Factored, the left side is $(3x + 1)(x + 2)$, which gives the same two values."
         }
        ],
        "ans": "$x = -\\dfrac{1}{3}$ or $x = -2$"
@@ -2257,18 +3496,32 @@ window.UNITS.r5={
        "text": "Find the discriminant of $5x^2 - 2x + 1 = 0$. How many real solutions are there?",
        "sol": [
         {
-         "w": "$b^2 - 4ac = (-2)^2 - 4(5)(1) = 4 - 20 = -16$",
-         "r": "Substitute $a = 5$, $b = -2$ and $c = 1$.",
-         "m": "A1"
+         "p": "Only the number under the root is needed, because its sign gives the count."
+        },
+        {
+         "w": "$(-2)^2 - 4(5)(1) = 4 - 20 = -16$",
+         "r": "Work out the discriminant.",
+         "m": "A1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 5$, $b = -2$ and $c = 1$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "$-16 < 0$, so there are no real solutions",
-         "r": "A negative number has no real square root.",
+         "r": "Compare it with $0$.",
          "m": "A1"
         },
         {
          "f": "[[plot -2 3 -1 8 | fn 5x^2-2x+1]]",
          "c": "The graph never meets the x-axis."
+        },
+        {
+         "k": "Completing the square gives $5(x - 0.2)^2 + 0.8$, which is always positive."
         }
        ],
        "ans": "$-16$; none"
@@ -2289,17 +3542,36 @@ window.UNITS.r5={
        "text": "Solve $2x^2 - 6x - 5 = 0$. Give exact answers and answers to $3$ significant figures.",
        "sol": [
         {
+         "p": "The discriminant is not a square, so the roots are irrational. Keep them exact, then round."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(2)(-5)}}{2(2)}$",
-         "r": "Substitute $a = 2$, $b = -6$ and $c = -5$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{6 \\pm \\sqrt{(-6)^2 - 4(2)(-5)}}{2(2)}$",
+         "r": "Substitute the three coefficients.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 2$, $b = -6$ and $c = -5$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{6 \\pm \\sqrt{76}}{4} = \\dfrac{6 \\pm 2\\sqrt{19}}{4}$",
-         "r": "$36 + 40 = 76 = 4 \\times 19$.",
-         "m": "A1"
+         "r": "Use $76 = 4 \\times 19$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$n = 2$, $a = 4$ and $b = 19$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$x = \\dfrac{3 \\pm \\sqrt{19}}{2}$",
@@ -2316,27 +3588,46 @@ window.UNITS.r5={
         },
         {
          "w": "$x^2 - 3x = \\dfrac{5}{2}$, so $\\left(x - \\dfrac{3}{2}\\right)^2 = \\dfrac{5}{2} + \\dfrac{9}{4}$",
-         "r": "Divide by $2$, then add $\\left(\\tfrac32\\right)^2 = \\tfrac94$ to both sides.",
-         "m": "M1"
+         "r": "Divide by $2$, then add $\\tfrac94$ to both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -3$, so the corner is $\\tfrac94$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$\\left(x - \\dfrac{3}{2}\\right)^2 = \\dfrac{19}{4}$",
-         "r": "$\\tfrac52 = \\tfrac{10}{4}$.",
+         "r": "Add the fractions.",
          "m": "A1"
         },
         {
          "w": "$x = \\dfrac{3 \\pm \\sqrt{19}}{2}$",
          "r": "Take both roots, then add $\\tfrac32$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = \\tfrac{19}{4}$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = 3.68$ or $x = -0.679$",
-         "r": "Evaluate each value. You can check with G-Solv, then ROOT.",
+         "r": "Evaluate each value, or check with G-Solv, then ROOT.",
          "m": "A1"
         },
         {
          "f": "[[plot -2 5 -11 6 | fn 2x^2-6x-5 | pt 3.679,0 nw 3.68 | pt -0.679,0 ne −0.679]]",
          "c": ""
+        },
+        {
+         "k": "The roots add to $3.68 - 0.68 = 3$, which matches $\\tfrac62$ from the coefficients."
         }
        ],
        "ans": "$x = \\dfrac{3 \\pm \\sqrt{19}}{2}$, so $x \\approx 3.68$ or $x \\approx -0.679$"
@@ -2347,23 +3638,53 @@ window.UNITS.r5={
        "text": "Solve $x(x + 6) = -9$, and check the number of solutions with the discriminant.",
        "sol": [
         {
+         "p": "Expand and move $-9$ across before testing, because the formula needs one side to be $0$."
+        },
+        {
          "w": "$x^2 + 6x + 9 = 0$",
          "r": "Expand, then add $9$ to both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "with $x$ outside"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
-         "w": "$b^2 - 4ac = 6^2 - 4(1)(9) = 0$, so there is one solution",
-         "r": "Substitute $a = 1$, $b = 6$ and $c = 9$.",
-         "m": "A1"
+         "w": "$6^2 - 4(1)(9) = 0$, so there is one solution",
+         "r": "Work out the discriminant.",
+         "m": "A1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 1$, $b = 6$ and $c = 9$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{6}{2} = -3$",
-         "r": "The $\\pm$ part is $0$.",
-         "m": "A1"
+         "w": "$x = -\\dfrac{6}{2} = -3$",
+         "r": "Note that the $\\pm$ part is $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "the square root part is $0$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "f": "[[plot -7 1 -2 9 | fn x^2+6x+9 | pt -3,0 s (−3, 0)]]",
          "c": ""
+        },
+        {
+         "k": "Putting $-3$ into the original: $-3 \\times 3 = -9$."
         }
        ],
        "ans": "$x = -3$"
@@ -2384,9 +3705,20 @@ window.UNITS.r5={
        "text": "Find the values of $k$ for which $x^2 + kx + 16 = 0$ has exactly one real solution.",
        "sol": [
         {
-         "w": "$b^2 - 4ac = k^2 - 4(1)(16) = 0$",
-         "r": "One solution means that the discriminant is $0$.",
-         "m": "M1"
+         "p": "\"Exactly one real solution\" fixes the discriminant at $0$, giving an equation for $k$."
+        },
+        {
+         "w": "$k^2 - 4(1)(16) = 0$",
+         "r": "Set the discriminant equal to $0$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 1$, $b = k$ and $c = 16$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "$k^2 = 64$",
@@ -2396,7 +3728,18 @@ window.UNITS.r5={
         {
          "w": "$k = 8$ or $k = -8$",
          "r": "Take both square roots.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "the squared quantity is $k$ and $a = 64$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "k": "With $k = 8$ the equation is $(x + 4)^2 = 0$, and with $-8$ it is $(x - 4)^2 = 0$."
         }
        ],
        "ans": "$k = \\pm 8$"
@@ -2407,9 +3750,20 @@ window.UNITS.r5={
        "text": "For which values of $m$ does $3x^2 - 6x + m = 0$ have two real solutions?",
        "sol": [
         {
+         "p": "Two real solutions means a positive discriminant, which turns into an inequality for $m$."
+        },
+        {
          "w": "$(-6)^2 - 4(3)(m) > 0$",
-         "r": "Two solutions need a positive discriminant.",
-         "m": "M1"
+         "r": "Require the discriminant to be positive.",
+         "m": "M1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 3$, $b = -6$ and $c = m$"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
         },
         {
          "w": "$36 - 12m > 0$",
@@ -2418,12 +3772,23 @@ window.UNITS.r5={
         },
         {
          "w": "$-12m > -36$, so $m < 3$",
-         "r": "Divide by $-12$ and reverse the symbol.",
-         "m": "A1"
+         "r": "Subtract $36$, then divide by $-12$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "dividing by $-12$ turns $>$ into $<$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "f": "[[plot -2 4 -5 9 | fn 3x^2-6x | fd 3x^2-6x+3 | fd 3x^2-6x+6]]",
          "c": "The solid graph has m = 0. The dashed graphs have m = 3 and m = 6. Only values of m less than 3 give two x-intercepts."
+        },
+        {
+         "k": "A value below $3$, such as $m = 0$, gives $3x^2 - 6x = 0$ with roots $0$ and $2$."
         }
        ],
        "ans": "$m < 3$"
@@ -2434,14 +3799,28 @@ window.UNITS.r5={
        "text": "Explain why $x^2 + bx - 7 = 0$ has two real solutions for every value of $b$.",
        "sol": [
         {
+         "p": "Here the constant is negative, so look at what that does to $b^2 - 4ac$ for any $b$."
+        },
+        {
          "w": "$b^2 - 4(1)(-7) = b^2 + 28$",
          "r": "Find the discriminant.",
          "m": "M1"
         },
         {
          "w": "$b^2 \\ge 0$, so $b^2 + 28 > 0$",
-         "r": "A square is never negative, so the discriminant is always positive.",
-         "m": "R1"
+         "r": "Use that a square is never negative.",
+         "m": "R1",
+         "rules": [
+          [
+           "Discriminant test",
+           "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+           "$a = 1$ and $c = -7$, and the discriminant is always positive"
+          ]
+         ],
+         "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+        },
+        {
+         "k": "Even the smallest case, $b = 0$, gives $x^2 = 7$ with two solutions."
         }
        ],
        "ans": "The discriminant, $b^2 + 28$, is always positive."
@@ -2477,12 +3856,14 @@ window.UNITS.r5={
       {
        "t": "Complete the square",
        "fb": "The square is already complete.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a finished square as unfinished."
       },
       {
        "t": "Use the quadratic formula",
        "fb": "This works, but you must expand first.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a general method that first needs the bracket expanded."
       },
       {
        "t": "Take square roots",
@@ -2492,17 +3873,32 @@ window.UNITS.r5={
       {
        "t": "Factor",
        "fb": "You would have to expand, and $x^2 - 18x + 61$ does not factor.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a method that would undo the square that is already there."
       }
      ],
      "sol": [
       {
+       "p": "Look at the shape of the equation before picking a method."
+      },
+      {
        "w": "$x - 9 = \\pm\\sqrt{20}$",
-       "r": "Take both square roots."
+       "r": "Take both square roots.",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "the squared quantity is $x - 9$ and $a = 20$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
        "w": "$x = 9 \\pm 2\\sqrt{5}$",
-       "r": "Add $9$. $\\sqrt{20} = 2\\sqrt5$."
+       "r": "Add $9$ and simplify the root."
+      },
+      {
+       "k": "Expanding first gives $x^2 - 18x + 61 = 0$, whose discriminant $80$ is not a square."
       }
      ],
      "marks": 1
@@ -2521,27 +3917,52 @@ window.UNITS.r5={
       {
        "t": "Factoring is quickest",
        "fb": "Factoring needs a discriminant that is a perfect square.",
-       "ok": false
+       "ok": false,
+       "y": "Expected factors with whole numbers from a discriminant that is not a square."
       },
       {
        "t": "There is no solution",
        "fb": "$89$ is positive, so there are two real solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Read a positive discriminant as having no real roots."
       },
       {
        "t": "Square roots alone are enough",
        "fb": "There is an $x$-term.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the $3x$ term, which square roots cannot handle alone."
       }
      ],
      "sol": [
       {
-       "w": "$b^2 - 4ac = 3^2 - 4(5)(-4) = 9 + 80 = 89$",
-       "r": "Find the discriminant first."
+       "p": "Work out whether $89$ is a perfect square, since that decides whether whole-number factors exist."
       },
       {
-       "w": "$\\sqrt{89}$ is not a whole number",
-       "r": "So the solutions are irrational, and the formula gives them exactly."
+       "w": "$3^2 - 4(5)(-4) = 9 + 80 = 89$",
+       "r": "Confirm the discriminant.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 5$, $b = 3$ and $c = -4$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "w": "$\\sqrt{89}$ is not a whole number, so use the quadratic formula",
+       "r": "Test whether $89$ is a square.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 5$, $b = 3$ and $c = -4$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "k": "The squares near $89$ are $81$ and $100$, so it is not a square."
       }
      ],
      "marks": 1
@@ -2555,7 +3976,8 @@ window.UNITS.r5={
       {
        "t": "Both $2$ and $-15$",
        "fb": "Both solve the equation, but only one fits the situation.",
-       "ok": false
+       "ok": false,
+       "y": "Kept both values without asking what a width can be."
       },
       {
        "t": "$2$ only",
@@ -2565,22 +3987,30 @@ window.UNITS.r5={
       {
        "t": "$-15$ only",
        "fb": "This is the value to reject.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the value that makes no sense as a length."
       },
       {
        "t": "$2$ and $15$",
        "fb": "You cannot change the sign of a solution.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of a solution to get a second value."
       }
      ],
      "sol": [
       {
-       "w": "Width $> 0$",
-       "r": "Compare each solution with the situation."
+       "p": "The solutions solve the equation, but only some of them may make sense as a width."
       },
       {
-       "w": "$x = 2$",
-       "r": "Reject $x = -15$ and give the reason."
+       "w": "A width must be positive",
+       "r": "Compare each value with what it measures."
+      },
+      {
+       "w": "$x = 2$, and $x = -15$ is rejected",
+       "r": "Keep only the positive value, and say why."
+      },
+      {
+       "k": "A path $-15$ wide cannot be drawn, while one $2$ wide can."
       }
      ],
      "marks": 1
@@ -2598,18 +4028,40 @@ window.UNITS.r5={
        "text": "$x^2 - 5x = 0$",
        "sol": [
         {
+         "p": "There is no constant term, so both terms share $x$."
+        },
+        {
          "w": "$x(x - 5) = 0$",
-         "r": "Factor, because there is no constant term.",
-         "m": "M1"
+         "r": "Take out the common factor $x$, so factoring is quickest.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$x = 0$ or $x = 5$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x$ and $q = x - 5$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot -2 7 -8 8 | fn x^2-5x | pt 0,0 ne (0, 0) | pt 5,0 nw (5, 0)]]",
          "c": ""
+        },
+        {
+         "k": "At $5$: $25 - 25 = 0$, and at $0$ both terms vanish."
         }
        ],
        "ans": "$x = 0$ or $x = 5$"
@@ -2620,14 +4072,28 @@ window.UNITS.r5={
        "text": "$2x^2 = 90$",
        "sol": [
         {
+         "p": "There is no $x$ term, so isolate $x^2$ and use square roots."
+        },
+        {
          "w": "$x^2 = 45$",
-         "r": "Isolate the square and use square roots, because there is no $x$-term.",
+         "r": "Divide both sides by $2$.",
          "m": "M1"
         },
         {
          "w": "$x = \\pm\\sqrt{45} = \\pm 3\\sqrt{5}$",
          "r": "Take both square roots and simplify.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 45$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "k": "Each value squared is $45$, and $2 \\times 45 = 90$."
         }
        ],
        "ans": "$x = \\pm 3\\sqrt{5}$"
@@ -2638,16 +4104,27 @@ window.UNITS.r5={
        "text": "$x^2 + 3x - 5 = 0$. Give answers to $2$ decimal places.",
        "sol": [
         {
+         "p": "No two whole numbers have product $-5$ and sum $3$, so factoring fails. Decimals are wanted, so solve with the formula or a graph."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-3 \\pm \\sqrt{3^2 - 4(1)(-5)}}{2(1)}$",
-         "r": "No two whole numbers have product $-5$ and sum $3$, so use the formula.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-3 \\pm \\sqrt{3^2 - 4(1)(-5)}}{2(1)}$",
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = 3$ and $c = -5$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-3 \\pm \\sqrt{29}}{2}$",
-         "r": "$9 + 20 = 29$.",
+         "r": "Work out $9 + 20 = 29$.",
          "m": "A1"
         },
         {
@@ -2671,11 +4148,22 @@ window.UNITS.r5={
         {
          "w": "$x = -4.19$ $(-4.1925\\ldots)$",
          "r": "Move to the other root.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "each root is a solution"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "f": "[[plot -6 3 -9 7 | fn x^2+3x-5 | pt 1.193,0 se 1.19 | pt -4.193,0 sw −4.19]]",
          "c": ""
+        },
+        {
+         "k": "The two roots add to $1.19 - 4.19 = -3$, the negative of the $x$ coefficient."
         }
        ],
        "ans": "$x = 1.19$ or $x = -4.19$"
@@ -2696,9 +4184,23 @@ window.UNITS.r5={
        "text": "What is its height when it is thrown?",
        "sol": [
         {
+         "p": "\"When it is thrown\" means the time is zero."
+        },
+        {
          "w": "$h(0) = 2$ m",
-         "r": "At the start, $t = 0$.",
-         "m": "A1"
+         "r": "Substitute $t = 0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Function notation",
+           "$f(a)$ is the output when the input is $a$",
+           "$h(0)$ is the height at time $0$"
+          ]
+         ],
+         "y": "The brackets name what goes into the rule."
+        },
+        {
+         "k": "Every other term has a factor $t$, so only the constant $2$ is left."
         }
        ],
        "ans": "$2$ m"
@@ -2709,16 +4211,27 @@ window.UNITS.r5={
        "text": "When does it hit the ground? Give your answer to $3$ significant figures.",
        "sol": [
         {
+         "p": "On the ground the height is $0$, and the quadratic does not factor nicely."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$t = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-18 \\pm \\sqrt{18^2 - 4(-5)(2)}}{2(-5)}$",
-         "r": "On the ground $h = 0$. Substitute $a = -5$, $b = 18$ and $c = 2$.",
-         "m": "M1"
+         "w": "$t = \\dfrac{-18 \\pm \\sqrt{18^2 - 4(-5)(2)}}{2(-5)}$",
+         "r": "Set $h = 0$, then substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -5$, $b = 18$ and $c = 2$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$t = 3.71$ $(3.7078\\ldots)$ or $t = -0.108$ $(-0.10787\\ldots)$",
-         "r": "$324 + 40 = 364$. Evaluate both values.",
+         "r": "Use $\\sqrt{364}$ and evaluate both values.",
          "m": "A1"
         },
         {
@@ -2737,12 +4250,23 @@ window.UNITS.r5={
         {
          "w": "$x = 3.71$ $(3.7078\\ldots)$",
          "r": "Use G-Solv, then ROOT.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "the ball is at height $0$ there"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "$t = 3.71$ s",
          "r": "Use the positive root, because time is positive.",
          "m": "R1"
+        },
+        {
+         "k": "At $t = 3.7$ the height is $0.15$ m, just above the ground, so landing comes slightly later."
         }
        ],
        "ans": "$3.71$ seconds"
@@ -2753,23 +4277,45 @@ window.UNITS.r5={
        "text": "At what times is the ball $15$ m above the ground?",
        "sol": [
         {
+         "p": "Set the height equal to $15$. A ball passes most heights twice, so expect two times."
+        },
+        {
          "w": "$-5t^2 + 18t + 2 = 15$, so $5t^2 - 18t + 13 = 0$",
          "r": "Set $h = 15$, then move all the terms to one side.",
          "m": "M1"
         },
         {
          "w": "$(5t - 13)(t - 1) = 0$",
-         "r": "$-13 \\times (-5) = 65 = ac$ and $-13 - 5 = -18$.",
-         "m": "M1"
+         "r": "Split the middle term, using $-13 \\times (-5) = 65$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$a = 5$, $b = -18$ and $c = 13$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$t = 1$ s and $t = 2.6$ s",
-         "r": "The ball passes this height going up and coming down.",
-         "m": "A1"
+         "r": "Set each factor equal to $0$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 5t - 13$ and $q = t - 1$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot 0 4.5 0 21 | fn -5x^2+18x+2 ; 0 3.708 | ha 15 | pt 1,15 nw (1, 15) | pt 2.6,15 ne (2.6, 15) | pt 0,2 e (0, 2) | pt 3.708,0 ne (3.71, 0) | xl time (s) | yl height (m)]]",
          "c": ""
+        },
+        {
+         "k": "The midpoint time $1.8$ s is when the ball is highest, exactly halfway between $1$ and $2.6$."
         }
        ],
        "ans": "$t = 1$ s and $t = 2.6$ s"
@@ -2790,24 +4336,54 @@ window.UNITS.r5={
        "text": "The length of a rectangle is $4$ m more than its width. Its area is $50$ m$^2$. Find the width, exactly and to $3$ significant figures.\n\n[[geo auto 220 130 | poly 0,0 9.35,0 9.35,5.35 0,5.35 | side 9.35,0 0,0 w + 4 | side 9.35,5.35 9.35,0 w | name 4.7,2.7 50 m²]]",
        "sol": [
         {
+         "p": "The diagram gives the sides as $w$ and $w + 4$, so their product is the area."
+        },
+        {
          "w": "$w(w + 4) = 50$",
-         "r": "Let $w$ m be the width.",
-         "m": "M1"
+         "r": "Write the area, with $w$ the width in meters as in the diagram.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "$l = w + 4$ and $w$ is the width"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$w^2 + 4w + 4 = 54$, so $(w + 2)^2 = 54$",
-         "r": "The coefficient of $w$ is even, so completing the square is quick. Add $4$ to both sides.",
-         "m": "M1"
+         "r": "Add $4$ to both sides, since the coefficient of $w$ is even.",
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "the $x$ is $w$ and $b = 4$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$w = -2 \\pm \\sqrt{54} = -2 \\pm 3\\sqrt{6}$",
          "r": "Take both roots, then subtract $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 54$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$w = 3\\sqrt{6} - 2 = 5.35$ $(5.3484\\ldots)$ m",
          "r": "Reject the negative value.",
          "m": "A1"
+        },
+        {
+         "k": "The other side is about $9.35$ m, and $5.35 \\times 9.35$ is close to $50$."
         }
        ],
        "ans": "$3\\sqrt{6} - 2 \\approx 5.35$ m"
@@ -2818,24 +4394,62 @@ window.UNITS.r5={
        "text": "The sides of a right triangle are $x$, $x + 7$ and $x + 8$. Find $x$.\n\n[[geo auto 170 200 | poly 0,0 5,0 5,12 | rt 5,0 0,0 5,12 | side 5,0 0,0 x | side 5,12 5,0 x + 7 | side 0,0 5,12 x + 8]]",
        "sol": [
         {
+         "p": "The triangle is right-angled and $x + 8$ is the longest side, so the Pythagorean theorem gives an equation."
+        },
+        {
          "w": "$x^2 + (x + 7)^2 = (x + 8)^2$",
-         "r": "Use the Pythagorean theorem. The longest side is $x + 8$.",
-         "m": "M1"
+         "r": "Put the sides into the Pythagorean theorem.",
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $x$ and $x + 7$, and $c = x + 8$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$2x^2 + 14x + 49 = x^2 + 16x + 64$, so $x^2 - 2x - 15 = 0$",
          "r": "Expand both sides, then make one side $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$b = 7$ on the left and $b = 8$ on the right"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$(x - 5)(x + 3) = 0$",
-         "r": "Two numbers with product $-15$ and sum $-2$ are $-5$ and $3$.",
-         "m": "M1"
+         "r": "Find two numbers with product $-15$ and sum $-2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -5$ and $q = 3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 5$",
-         "r": "Reject $-3$, because a length is positive. Check: $5^2 + 12^2 = 13^2$.",
-         "m": "A1"
+         "r": "Reject $-3$, because a length is positive.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 5$ and $q = x + 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "The sides are $5$, $12$ and $13$, and $25 + 144 = 169$."
         }
        ],
        "ans": "$x = 5$"
@@ -2858,7 +4472,8 @@ window.UNITS.r5={
     {
      "t": "$\\sqrt{49}$",
      "fb": "This is $7$.",
-     "ok": false
+     "ok": false,
+     "y": "Simplified the product into the root of the square of $7$."
     },
     {
      "t": "$\\sqrt{28}$",
@@ -2868,22 +4483,38 @@ window.UNITS.r5={
     {
      "t": "$\\sqrt{9}$",
      "fb": "Do not add the numbers.",
-     "ok": false
+     "ok": false,
+     "y": "Added the $2$ to the $7$."
     },
     {
      "t": "$\\sqrt{14}$",
      "fb": "The $2$ must be squared before it goes under the root.",
-     "ok": false
+     "ok": false,
+     "y": "Moved the $2$ under the root without squaring it."
     }
    ],
    "sol": [
     {
+     "p": "To compare, move the whole number in front under the root."
+    },
+    {
      "w": "$2 = \\sqrt{4}$",
-     "r": "Write the $2$ as a square root."
+     "r": "Write $2$ as a square root."
     },
     {
      "w": "$\\sqrt{4} \\times \\sqrt{7} = \\sqrt{28}$",
-     "r": "Multiply under one root."
+     "r": "Multiply under one root.",
+     "rules": [
+      [
+       "Product of roots",
+       "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+       "$n = 2$, $a = 4$ and $b = 7$"
+      ]
+     ],
+     "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+    },
+    {
+     "k": "Squaring $2\\sqrt7$ gives $4 \\times 7 = 28$."
     }
    ],
    "marks": 1,
@@ -2901,12 +4532,14 @@ window.UNITS.r5={
     {
      "t": "$3\\sqrt{2}$",
      "fb": "$\\sqrt3 \\times \\sqrt3 = 3$, so the root left on top is $\\sqrt3$.",
-     "ok": false
+     "ok": false,
+     "y": "Simplified with a different root on top than the one that appears."
     },
     {
      "t": "$2$",
      "fb": "This divides by $3$, not by $\\sqrt3$.",
-     "ok": false
+     "ok": false,
+     "y": "Cancelled the root as if it were not there."
     },
     {
      "t": "$2\\sqrt{3}$",
@@ -2916,17 +4549,32 @@ window.UNITS.r5={
     {
      "t": "$\\sqrt{2}$",
      "fb": "$6$ is not $\\sqrt6$, so you cannot divide the numbers like this.",
-     "ok": false
+     "ok": false,
+     "y": "Divided $6$ by the number under the root."
     }
    ],
    "sol": [
     {
+     "p": "The student treated $\\sqrt3$ like $3$. Clear the root from the bottom properly."
+    },
+    {
      "w": "$\\dfrac{6}{\\sqrt{3}} \\times \\dfrac{\\sqrt{3}}{\\sqrt{3}} = \\dfrac{6\\sqrt{3}}{3}$",
-     "r": "Rationalize the denominator."
+     "r": "Multiply the top and the bottom by $\\sqrt3$.",
+     "rules": [
+      [
+       "Rationalizing a denominator",
+       "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+       "$a = 6$ and $b = 3$"
+      ]
+     ],
+     "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
     },
     {
      "w": "$2\\sqrt{3}$",
      "r": "Divide $6$ by $3$."
+    },
+    {
+     "k": "Multiplying back, $2\\sqrt3 \\times \\sqrt3 = 6$."
     }
    ],
    "marks": 1,
@@ -2944,12 +4592,14 @@ window.UNITS.r5={
     {
      "t": "Three",
      "fb": "A line meets a parabola at most twice.",
-     "ok": false
+     "ok": false,
+     "y": "Expected more crossings than a parabola can give."
     },
     {
      "t": "Two",
      "fb": "This is true for heights below $4$.",
-     "ok": false
+     "ok": false,
+     "y": "Counted the two crossings that lines below the top have."
     },
     {
      "t": "One",
@@ -2959,10 +4609,14 @@ window.UNITS.r5={
     {
      "t": "None",
      "fb": "The graph reaches the height $4$.",
-     "ok": false
+     "ok": false,
+     "y": "Read the highest value as out of reach."
     }
    ],
    "sol": [
+    {
+     "p": "Draw the horizontal line at height $4$ and compare it with the top of the graph."
+    },
     {
      "f": "[[plot -8 8 -6 6 | grid | -1,2,3 | ha 4 | pt 1,4 n (1, 4)]]",
      "c": "The line y = 4 touches the graph only at the vertex."
@@ -2972,8 +4626,19 @@ window.UNITS.r5={
      "r": "Read the highest point."
     },
     {
-     "w": "$y = 4$ touches the graph only at $x = 1$",
-     "r": "So there is one solution."
+     "w": "$y = 4$ meets the graph only at $x = 1$, so one solution",
+     "r": "Count the common points.",
+     "rules": [
+      [
+       "Intersections",
+       "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+       "$f(x) = 4$ where the graph meets $y = 4$"
+      ]
+     ],
+     "y": "At a meeting point both graphs have the same height for the same input."
+    },
+    {
+     "k": "At heights just below $4$ there are two crossings, and they merge into one at $x = 1$."
     }
    ],
    "marks": 1,
@@ -2991,7 +4656,8 @@ window.UNITS.r5={
     {
      "t": "Divide only $5x^2$ by $5$",
      "fb": "Every term must be divided.",
-     "ok": false
+     "ok": false,
+     "y": "Divided one term but not the others."
     },
     {
      "t": "Subtract $2$ from both sides",
@@ -3001,22 +4667,38 @@ window.UNITS.r5={
     {
      "t": "Take the square root of every term",
      "fb": "A root cannot be split over a sum.",
-     "ok": false
+     "ok": false,
+     "y": "Tried to take the root of each term separately."
     },
     {
      "t": "Subtract $5$ from both sides",
      "fb": "The $5$ multiplies $x^2$.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted the number that multiplies $x^2$."
     }
    ],
    "sol": [
+    {
+     "p": "The goal is to get $x^2$ alone, so remove what is added first."
+    },
     {
      "w": "$5x^2 = 45$, so $x^2 = 9$",
      "r": "Subtract $2$, then divide by $5$."
     },
     {
      "w": "$x = \\pm 3$",
-     "r": "Take both square roots."
+     "r": "Take both square roots.",
+     "rules": [
+      [
+       "Square roots of a number",
+       "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+       "$a = 9$"
+      ]
+     ],
+     "y": "A negative number squared is positive, so both signs give back $a$."
+    },
+    {
+     "k": "With $x^2 = 9$ the left side is $45 + 2$, which is the $47$ we need."
     }
    ],
    "marks": 1,
@@ -3039,23 +4721,29 @@ window.UNITS.r5={
     {
      "t": "$x = 6$",
      "fb": "Dividing by $x + 2$ loses a solution.",
-     "ok": false
+     "ok": false,
+     "y": "Divided by $x + 2$ and lost the second solution."
     },
     {
      "t": "$x = 0$ or $x = -2$",
      "fb": "The right side is not $0$.",
-     "ok": false
+     "ok": false,
+     "y": "Set each side's factor to zero, although the right side is not $0$."
     },
     {
      "t": "$x = -6$ or $x = 2$",
      "fb": "The signs are reversed.",
-     "ok": false
+     "ok": false,
+     "y": "Gave factors with the signs swapped."
     }
    ],
    "sol": [
     {
+     "p": "Both sides share $x + 2$. Move everything to one side instead of dividing by it."
+    },
+    {
      "f": "[[plot -4 8 -10 65 | fn x(x+2) | dash 6,12 | pt 6,48 nw (6, 48) | pt -2,0 s (−2, 0)]]",
-     "c": ""
+     "c": "The graphs y = x(x + 2) and y = 6(x + 2) meet at two points."
     },
     {
      "w": "$x(x + 2) - 6(x + 2) = 0$",
@@ -3063,11 +4751,30 @@ window.UNITS.r5={
     },
     {
      "w": "$(x + 2)(x - 6) = 0$",
-     "r": "Take out the common bracket."
+     "r": "Take out the common bracket.",
+     "rules": [
+      [
+       "Factoring by grouping",
+       "$ax + ay + bx + by = (a + b)(x + y)$",
+       ""
+      ]
+     ],
+     "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
     },
     {
      "w": "$x = -2$ or $x = 6$",
-     "r": "Set each factor equal to $0$."
+     "r": "Set each factor equal to $0$.",
+     "rules": [
+      [
+       "Zero product property",
+       "if $pq = 0$, then $p = 0$ or $q = 0$",
+       "$p = x + 2$ and $q = x - 6$"
+      ]
+     ],
+     "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+    },
+    {
+     "k": "At $6$ both sides are $48$, and at $-2$ both sides are $0$."
     }
    ],
    "marks": 1,
@@ -3085,7 +4792,8 @@ window.UNITS.r5={
     {
      "t": "$(x - 2)^2 = 12$",
      "fb": "Halve $-2$ first.",
-     "ok": false
+     "ok": false,
+     "y": "Used $2$ in the bracket without halving it."
     },
     {
      "t": "$(x - 1)^2 = 9$",
@@ -3095,26 +4803,42 @@ window.UNITS.r5={
     {
      "t": "$(x + 1)^2 = 9$",
      "fb": "Half of $-2$ is $-1$.",
-     "ok": false
+     "ok": false,
+     "y": "Halved $-2$ but lost the minus sign."
     },
     {
      "t": "$(x - 1)^2 = 8$",
      "fb": "The $1$ must be added on the right too.",
-     "ok": false
+     "ok": false,
+     "y": "Added $1$ on the left only."
     }
    ],
    "sol": [
+    {
+     "p": "Move the constant across, then add the number that completes the square on both sides."
+    },
     {
      "f": "[[area x −1 | x −1 | x² −x ; −x 1]]",
      "c": ""
     },
     {
      "w": "$x^2 - 2x + 1 = 8 + 1$",
-     "r": "Halve $-2$ and square it."
+     "r": "Add $8$, then add $1$ to both sides.",
+     "rules": [
+      [
+       "Completing the square",
+       "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+       "$b = -2$"
+      ]
+     ],
+     "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
     },
     {
      "w": "$(x - 1)^2 = 9$",
      "r": "Write the left side as a square."
+    },
+    {
+     "k": "Expanding gives $x^2 - 2x - 8 = 0$ again."
     }
    ],
    "marks": 1,
@@ -3137,27 +4861,44 @@ window.UNITS.r5={
     {
      "t": "$x^2 + 3x + 4 = 0$",
      "fb": "$9 - 16 = -7$ is negative.",
-     "ok": false
+     "ok": false,
+     "y": "Picked a negative discriminant."
     },
     {
      "t": "$x^2 + 5 = 0$",
      "fb": "$0 - 20 = -20$ is negative.",
-     "ok": false
+     "ok": false,
+     "y": "Missed that a negative number cannot be the square in $x^2 = -5$."
     },
     {
      "t": "$x^2 + 6x + 9 = 0$",
      "fb": "$36 - 36 = 0$, so there is one solution.",
-     "ok": false
+     "ok": false,
+     "y": "Picked an equation with a repeated root."
     }
    ],
    "sol": [
     {
-     "w": "$b^2 - 4ac = 3^2 - 4(1)(-1) = 13$",
-     "r": "Find the discriminant."
+     "p": "Two real solutions means a positive discriminant, so test each equation."
+    },
+    {
+     "w": "$3^2 - 4(1)(-1) = 13$",
+     "r": "Find the discriminant of $x^2 + 3x - 1 = 0$.",
+     "rules": [
+      [
+       "Discriminant test",
+       "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+       "$a = 1$, $b = 3$ and $c = -1$"
+      ]
+     ],
+     "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
     },
     {
      "w": "$13 > 0$, so there are two real solutions",
-     "r": "A positive discriminant gives two values."
+     "r": "Compare with $0$."
+    },
+    {
+     "k": "The graph of $x^2 + 3x - 1$ opens upward and is at $-1$ when $x = 0$, so it crosses the axis twice."
     }
    ],
    "marks": 1,
@@ -3179,14 +4920,28 @@ window.UNITS.r5={
      "text": "$\\sqrt{75x^2}$",
      "sol": [
       {
+       "p": "Split $75x^2$ into a square part and what is left."
+      },
+      {
        "w": "$\\sqrt{25 \\times 3 \\times x^2}$",
        "r": "Find the square factors.",
        "m": "M1"
       },
       {
        "w": "$5x\\sqrt{3}$",
-       "r": "$\\sqrt{25} = 5$ and $\\sqrt{x^2} = x$.",
-       "m": "A1"
+       "r": "Take out $\\sqrt{25} = 5$ and $\\sqrt{x^2} = x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, with the squares $25$ and $x^2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "With $x = 2$ both forms are about $17.32$."
       }
      ],
      "ans": "$5x\\sqrt{3}$"
@@ -3197,14 +4952,28 @@ window.UNITS.r5={
      "text": "$\\sqrt{\\dfrac{32}{49}}$",
      "sol": [
       {
+       "p": "The bottom is a square, so split the root and simplify the top."
+      },
+      {
        "w": "$\\dfrac{\\sqrt{16 \\times 2}}{\\sqrt{49}}$",
        "r": "Take the root of the top and of the bottom.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient of roots",
+         "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+         "$n = 2$, $a = 32$ and $b = 49$"
+        ]
+       ],
+       "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
       },
       {
        "w": "$\\dfrac{4\\sqrt{2}}{7}$",
-       "r": "$\\sqrt{16} = 4$ and $\\sqrt{49} = 7$.",
+       "r": "Put in $\\sqrt{16} = 4$ and $\\sqrt{49} = 7$.",
        "m": "A1"
+      },
+      {
+       "k": "Square it: $\\tfrac{16 \\times 2}{49} = \\tfrac{32}{49}$."
       }
      ],
      "ans": "$\\dfrac{4\\sqrt{2}}{7}$"
@@ -3229,14 +4998,36 @@ window.UNITS.r5={
      "text": "$3\\sqrt{20} - \\sqrt{45} + \\sqrt{5}$",
      "sol": [
       {
+       "p": "Simplify every root until they match, then add the numbers in front."
+      },
+      {
        "w": "$3 \\times 2\\sqrt{5} - 3\\sqrt{5} + \\sqrt{5}$",
-       "r": "$20 = 4 \\times 5$ and $45 = 9 \\times 5$.",
-       "m": "M1A1"
+       "r": "Use $20 = 4 \\times 5$ and $45 = 9 \\times 5$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$n = 2$, with square factors $4$ and $9$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$6\\sqrt{5} - 3\\sqrt{5} + \\sqrt{5} = 4\\sqrt{5}$",
-       "r": "Combine like radicals: $6 - 3 + 1 = 4$.",
-       "m": "A1"
+       "r": "Count the copies: $6 - 3 + 1 = 4$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "the common root is $\\sqrt5$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "In decimals, $13.416 - 6.708 + 2.236 = 8.944$, equal to $4\\sqrt5$."
       }
      ],
      "ans": "$4\\sqrt{5}$"
@@ -3247,14 +5038,28 @@ window.UNITS.r5={
      "text": "$\\dfrac{\\sqrt{3}}{\\sqrt{10}}$",
      "sol": [
       {
+       "p": "The root in the denominator goes away when multiplied by itself."
+      },
+      {
        "w": "$\\dfrac{\\sqrt{3}}{\\sqrt{10}} \\times \\dfrac{\\sqrt{10}}{\\sqrt{10}}$",
        "r": "Multiply the top and the bottom by $\\sqrt{10}$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rationalizing a denominator",
+         "$\\dfrac{a}{\\sqrt{b}} \\times \\dfrac{\\sqrt{b}}{\\sqrt{b}} = \\dfrac{a\\sqrt{b}}{b}$",
+         "$a = \\sqrt3$ and $b = 10$"
+        ]
+       ],
+       "y": "The new factor equals $1$, so the value stays, and $\\sqrt{b} \\times \\sqrt{b} = b$ clears the root from the bottom."
       },
       {
        "w": "$\\dfrac{\\sqrt{30}}{10}$",
-       "r": "$3 \\times 10 = 30$ has no square factor.",
+       "r": "Multiply the roots on top, and note that $30$ has no square factor.",
        "m": "A1"
+      },
+      {
+       "k": "Squared, the answer is $\\tfrac{30}{100} = \\tfrac{3}{10}$, the fraction we started with."
       }
      ],
      "ans": "$\\dfrac{\\sqrt{30}}{10}$"
@@ -3279,19 +5084,49 @@ window.UNITS.r5={
      "text": "Write the zeros, the axis of symmetry and the minimum value.",
      "sol": [
       {
+       "p": "Read where the graph crosses the $x$-axis, then use symmetry and the lowest point."
+      },
+      {
        "w": "$x = -5$ and $x = 1$",
        "r": "Read the $x$-intercepts.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         ""
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "$x = -2$",
-       "r": "The axis is halfway between the zeros: $\\tfrac{-5 + 1}{2} = -2$.",
-       "m": "A1"
+       "r": "Average the two zeros.",
+       "m": "A1",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = -5$ and $q = 1$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
       },
       {
        "w": "$-4.5$",
-       "r": "The vertex is halfway between $-4$ and $-5$ on the $y$-axis.",
-       "m": "A1"
+       "r": "Read the height of the vertex, halfway between $-4$ and $-5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "it opens upward, so this is the least value"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
+      },
+      {
+       "k": "The graph's formula $\\tfrac12 x^2 + 2x - \\tfrac52$ gives $2 - 4 - 2.5 = -4.5$ at $x = -2$."
       }
      ],
      "ans": "$-5$ and $1$; $x = -2$; $-4.5$"
@@ -3302,18 +5137,32 @@ window.UNITS.r5={
      "text": "For which values of $k$ does $f(x) = k$ have no solution?",
      "sol": [
       {
+       "p": "A line $y = k$ misses the graph only when it lies under the lowest point."
+      },
+      {
        "w": "The least value of $f$ is $-4.5$",
-       "r": "The line $y = k$ must be below the vertex.",
-       "m": "M1"
+       "r": "Compare the line $y = k$ with the vertex.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "the graph opens upward"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
       },
       {
        "w": "$k < -4.5$",
-       "r": "At $k = -4.5$ there is one solution.",
+       "r": "At $k = -4.5$ there is still one solution.",
        "m": "A1"
       },
       {
        "f": "[[plot -8 8 -6 6 | grid | 0.5,2,-2.5 | pt -5,0 sw (−5, 0) | pt 1,0 se (1, 0) | pt -2,-4.5 s (−2, −4.5)]]",
        "c": ""
+      },
+      {
+       "k": "For instance $k = -5$ lies under the whole curve, while $k = -4$ cuts it twice."
       }
      ],
      "ans": "$k < -4.5$"
@@ -3338,6 +5187,9 @@ window.UNITS.r5={
      "text": "Solve $3(x + 1)^2 = 60$. Give exact answers.",
      "sol": [
       {
+       "p": "Get the squared bracket alone, then take both square roots."
+      },
+      {
        "w": "$(x + 1)^2 = 20$",
        "r": "Divide both sides by $3$.",
        "m": "M1"
@@ -3345,12 +5197,23 @@ window.UNITS.r5={
       {
        "w": "$x + 1 = \\pm\\sqrt{20} = \\pm 2\\sqrt{5}$",
        "r": "Take both square roots and simplify.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "the squared quantity is $x + 1$ and $a = 20$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
       },
       {
        "w": "$x = -1 \\pm 2\\sqrt{5}$",
        "r": "Subtract $1$ from both sides.",
        "m": "A1"
+      },
+      {
+       "k": "Since $(\\pm 2\\sqrt5)^2 = 20$, the left side is $3 \\times 20 = 60$."
       }
      ],
      "ans": "$x = -1 \\pm 2\\sqrt{5}$"
@@ -3361,9 +5224,15 @@ window.UNITS.r5={
      "text": "Write the greater solution to $1$ decimal place.",
      "sol": [
       {
+       "p": "The greater value comes from adding the positive root."
+      },
+      {
        "w": "$-1 + 2\\sqrt{5} = 3.5$ $(3.4721\\ldots)$",
-       "r": "Evaluate the value with $+$.",
+       "r": "Evaluate with the plus sign.",
        "m": "A1"
+      },
+      {
+       "k": "$3 \\times 4.4721^2$ is close to $60$, so the value fits."
       }
      ],
      "ans": "$3.5$"
@@ -3388,18 +5257,40 @@ window.UNITS.r5={
      "text": "$x^2 + 6x = 27$",
      "sol": [
       {
+       "p": "The equation is not yet equal to $0$, so move $27$ across."
+      },
+      {
        "w": "$x^2 + 6x - 27 = 0$, so $(x + 9)(x - 3) = 0$",
-       "r": "Make one side $0$. $9 \\times (-3) = -27$ and $9 - 3 = 6$.",
-       "m": "M1"
+       "r": "Make one side $0$, using $9 \\times (-3) = -27$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 9$ and $q = -3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x = -9$ or $x = 3$",
        "r": "Set each factor equal to $0$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x + 9$ and $q = x - 3$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "f": "[[plot -11 5 -40 12 | fn x^2+6x-27 | pt -9,0 ne (−9, 0) | pt 3,0 nw (3, 0)]]",
        "c": ""
+      },
+      {
+       "k": "Substituting into $x^2 + 6x$ gives $27$ both times: $9 + 18$, and $81 - 54$."
       }
      ],
      "ans": "$x = -9$ or $x = 3$"
@@ -3410,19 +5301,49 @@ window.UNITS.r5={
      "text": "$4x^2 - 12x + 5 = 0$",
      "sol": [
       {
+       "p": "The leading coefficient is $4$, so split the middle term into two parts."
+      },
+      {
        "w": "$4x^2 - 2x - 10x + 5 = 2x(2x - 1) - 5(2x - 1)$",
-       "r": "$-2 \\times (-10) = 20 = ac$ and $-2 - 10 = -12$.",
-       "m": "M1"
+       "r": "Split $-12x$ using $-2$ and $-10$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "$a = 4$, $b = -12$ and $c = 5$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
       },
       {
        "w": "$(2x - 5)(2x - 1) = 0$",
        "r": "Take out the common bracket.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         ""
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
       },
       {
        "w": "$x = \\dfrac{5}{2}$ or $x = \\dfrac{1}{2}$",
        "r": "Set each factor equal to $0$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = 2x - 5$ and $q = 2x - 1$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "The two solutions add to $3$, which is $\\tfrac{12}{4}$."
       }
      ],
      "ans": "$x = \\dfrac{5}{2}$ or $x = \\dfrac{1}{2}$"
@@ -3447,6 +5368,9 @@ window.UNITS.r5={
      "text": "Solve $x^2 + 12x + 8 = 0$ by completing the square.",
      "sol": [
       {
+       "p": "Half of $12$ is a whole number, so completing the square is neat."
+      },
+      {
        "f": "[[area x 6 | x 6 | x² 6x ; 6x 36]]",
        "c": ""
       },
@@ -3457,8 +5381,16 @@ window.UNITS.r5={
       },
       {
        "w": "$x^2 + 12x + 36 = -8 + 36$",
-       "r": "Halve $12$ and square it. Add $36$ to both sides.",
-       "m": "M1"
+       "r": "Add the square of half of $12$ to both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = 12$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
       },
       {
        "w": "$(x + 6)^2 = 28$",
@@ -3468,7 +5400,18 @@ window.UNITS.r5={
       {
        "w": "$x = -6 \\pm \\sqrt{28} = -6 \\pm 2\\sqrt{7}$",
        "r": "Take both roots, subtract $6$, and simplify.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 28$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "k": "Their product is $36 - 28 = 8$, the constant term."
       }
      ],
      "ans": "$x = -6 \\pm 2\\sqrt{7}$"
@@ -3493,26 +5436,37 @@ window.UNITS.r5={
      "text": "Solve $4x^2 + 5x - 3 = 0$ to $3$ significant figures.",
      "sol": [
       {
+       "p": "The answers are wanted as decimals and the trinomial does not factor, so use the formula or a graph."
+      },
+      {
        "h": "Method 1: Quadratic formula"
       },
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-5 \\pm \\sqrt{5^2 - 4(4)(-3)}}{2(4)}$",
-       "r": "Substitute $a = 4$, $b = 5$ and $c = -3$.",
-       "m": "M1"
+       "w": "$x = \\dfrac{-5 \\pm \\sqrt{5^2 - 4(4)(-3)}}{2(4)}$",
+       "r": "Substitute into the formula.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 4$, $b = 5$ and $c = -3$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$x = \\dfrac{-5 \\pm \\sqrt{73}}{8}$",
-       "r": "$25 + 48 = 73$.",
+       "r": "Work out $25 + 48 = 73$.",
        "m": "A1"
       },
       {
        "w": "$x = 0.443$ $(0.44300\\ldots)$",
-       "r": "Use $+$.",
+       "r": "Use the plus sign.",
        "m": "A1"
       },
       {
        "w": "$x = -1.69$ $(-1.6930\\ldots)$",
-       "r": "Use $-$.",
+       "r": "Use the minus sign.",
        "m": "A1"
       },
       {
@@ -3525,8 +5479,16 @@ window.UNITS.r5={
       },
       {
        "w": "G-Solv, then ROOT",
-       "r": "The roots are the $x$-intercepts.",
-       "m": "M1"
+       "r": "Find where the graph meets the $x$-axis.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "each $x$-intercept is a solution"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "$x = -1.69$ $(-1.6930\\ldots)$",
@@ -3541,6 +5503,9 @@ window.UNITS.r5={
       {
        "f": "[[plot -3 2 -6 6 | fn 4x^2+5x-3 | pt 0.443,0 se 0.443 | pt -1.693,0 sw −1.69]]",
        "c": ""
+      },
+      {
+       "k": "The roots add to about $-1.25$, which is $-\\tfrac54$."
       }
      ],
      "ans": "$x = 0.443$ or $x = -1.69$"
@@ -3565,14 +5530,39 @@ window.UNITS.r5={
      "text": "Write an equation for $x$ in the form $ax^2 + bx + c = 0$.",
      "sol": [
       {
+       "p": "The path adds its width to both ends of each side of the field."
+      },
+      {
        "w": "$(80 + 2x)(50 + 2x) = 4600$",
-       "r": "The path adds $x$ at both ends of each side.",
-       "m": "M1"
+       "r": "Write the area of the larger rectangle.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 80 + 2x$ and $w = 50 + 2x$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
       },
       {
        "w": "$4x^2 + 260x - 600 = 0$",
-       "r": "Expand to $4x^2 + 260x + 4000$, then subtract $4600$. $x^2 + 65x - 150 = 0$ is also correct.",
-       "m": "A1"
+       "r": "Expand, then subtract $4600$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of one bracket takes both of the other"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "n": "Dividing by $4$ gives $x^2 + 65x - 150 = 0$, which is also correct."
+      },
+      {
+       "k": "At $x = 0$ the outer area is $4000$, and $-600$ is how far that is below $4600$."
       }
      ],
      "ans": "$4x^2 + 260x - 600 = 0$"
@@ -3583,16 +5573,27 @@ window.UNITS.r5={
      "text": "Find the width of the path to $3$ significant figures.",
      "sol": [
       {
+       "p": "The equation has large numbers, so divide by $4$ first and then solve."
+      },
+      {
        "h": "Method 1: Quadratic formula"
       },
       {
        "w": "$x = \\dfrac{-65 \\pm \\sqrt{65^2 - 4(1)(-150)}}{2(1)}$",
-       "r": "Divide by $4$ first, then use $a = 1$, $b = 65$ and $c = -150$.",
-       "m": "M1"
+       "r": "Divide by $4$, then substitute.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = 65$ and $c = -150$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$x = \\dfrac{-65 \\pm \\sqrt{4825}}{2}$",
-       "r": "$4225 + 600 = 4825$.",
+       "r": "Work out $4225 + 600 = 4825$.",
        "m": "A1"
       },
       {
@@ -3611,12 +5612,23 @@ window.UNITS.r5={
       {
        "w": "$x = 2.23$ $(2.2311\\ldots)$",
        "r": "Use G-Solv, then ROOT.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "the positive $x$-intercept is the width"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "Width $2.23$ m",
-       "r": "The other root is negative.",
+       "r": "Ignore the negative root.",
        "m": "A1"
+      },
+      {
+       "k": "The outside is about $84.46$ by $54.46$ m, an area close to $4600$ m$^2$."
       }
      ],
      "ans": "$2.23$ m"
@@ -3641,14 +5653,36 @@ window.UNITS.r5={
      "text": "Solve it when $k = 5$ by factoring.",
      "sol": [
       {
+       "p": "With $k = 5$, the trinomial factors with whole numbers."
+      },
+      {
        "w": "$(x - 1)(x - 5) = 0$",
-       "r": "Two numbers with product $5$ and sum $-6$ are $-1$ and $-5$.",
-       "m": "M1"
+       "r": "Find two numbers with product $5$ and sum $-6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -1$ and $q = -5$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x = 1$ or $x = 5$",
        "r": "Set each factor equal to $0$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 1$ and $q = x - 5$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = 1$: $1 - 6 + 5 = 0$, and at $5$: $25 - 30 + 5 = 0$."
       }
      ],
      "ans": "$x = 1$ or $x = 5$"
@@ -3659,9 +5693,20 @@ window.UNITS.r5={
      "text": "Solve it when $k = 1$ by completing the square.",
      "sol": [
       {
+       "p": "With $k = 1$ there are no whole-number factors, but half of $-6$ is neat."
+      },
+      {
        "w": "$x^2 - 6x + 9 = -1 + 9$",
        "r": "Subtract $1$, then add $9$ to both sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$b = -6$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
       },
       {
        "w": "$(x - 3)^2 = 8$",
@@ -3671,7 +5716,18 @@ window.UNITS.r5={
       {
        "w": "$x = 3 \\pm \\sqrt{8} = 3 \\pm 2\\sqrt{2}$",
        "r": "Take both roots, add $3$, and simplify.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 8$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "k": "The two roots add to $6$ and multiply to $9 - 8 = 1$."
       }
      ],
      "ans": "$x = 3 \\pm 2\\sqrt{2}$"
@@ -3682,23 +5738,37 @@ window.UNITS.r5={
      "text": "For which values of $k$ are there two, one and no real solutions?",
      "sol": [
       {
-       "w": "$b^2 - 4ac = (-6)^2 - 4(1)(k) = 36 - 4k$",
+       "p": "The number of solutions depends on the sign of the discriminant, which now contains $k$."
+      },
+      {
+       "w": "$(-6)^2 - 4(1)(k) = 36 - 4k$",
        "r": "Find the discriminant.",
        "m": "M1"
       },
       {
        "w": "Two solutions if $36 - 4k > 0$, so $k < 9$",
-       "r": "Solve for $k$. Reverse the symbol when you divide by $-4$.",
-       "m": "A1"
+       "r": "Solve for $k$, turning the symbol when you divide by $-4$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 1$, $b = -6$ and $c = k$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
        "w": "One if $k = 9$, and none if $k > 9$",
-       "r": "The discriminant is $0$, then negative.",
+       "r": "Use zero and negative values of the discriminant.",
        "m": "A1"
       },
       {
        "f": "[[plot -1 7 -6 10 | fn x^2-6x+5 | fd x^2-6x+9 | fd x^2-6x+13 | tag 3,-4 s k = 5 | tag 3,0 n k = 9 | tag 3,4 n k = 13]]",
        "c": ""
+      },
+      {
+       "k": "The graph $y = x^2 - 6x + k$ has its lowest point at height $k - 9$, so this agrees."
       }
      ],
      "ans": "Two for $k < 9$, one for $k = 9$, none for $k > 9$"
@@ -3709,14 +5779,28 @@ window.UNITS.r5={
      "text": "Show that the two solutions always add to $6$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{6 \\pm \\sqrt{36 - 4k}}{2} = 3 \\pm \\dfrac{\\sqrt{36 - 4k}}{2}$",
-       "r": "Use the quadratic formula with $a = 1$, $b = -6$ and $c = k$.",
-       "m": "M1"
+       "p": "Write both solutions with the $\\pm$ sign and add them, so the root parts can cancel."
       },
       {
-       "w": "The $\\pm$ parts cancel in the sum, so it is $3 + 3 = 6$",
-       "r": "Add the solution with $+$ and the solution with $-$.",
+       "w": "$x = \\dfrac{6 \\pm \\sqrt{36 - 4k}}{2} = 3 \\pm \\dfrac{\\sqrt{36 - 4k}}{2}$",
+       "r": "Solve in general.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -6$ and $c = k$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "Sum $= 3 + 3 = 6$",
+       "r": "Add the $+$ solution and the $-$ solution.",
        "m": "A1"
+      },
+      {
+       "k": "Parts (a) and (b) agree: $1 + 5 = 6$, and $(3 + 2\\sqrt2) + (3 - 2\\sqrt2) = 6$."
       }
      ],
      "ans": "$3 + 3 = 6$ (AG)"
@@ -3744,18 +5828,32 @@ window.UNITS.r5={
      "text": "Show that the area is $A = 28x - 2x^2$.",
      "sol": [
       {
+       "p": "Two of the fence sides are $x$, so the rest of the $28$ m goes to the third side."
+      },
+      {
        "f": "[[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x | side 14,0 0,0 28 − 2x]]",
        "c": "The third side uses the rest of the fence."
       },
       {
        "w": "The third side is $28 - 2x$",
-       "r": "Two sides of $x$ m use $2x$ m of fence.",
+       "r": "Subtract the two sides of length $x$ from $28$.",
        "m": "M1"
       },
       {
        "w": "$A = x(28 - 2x) = 28x - 2x^2$",
-       "r": "Area is length times width.",
-       "m": "A1"
+       "r": "Multiply the two sides of the rectangle.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 28 - 2x$ and $w = x$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "k": "With $x = 1$ the sides are $1$ and $26$, and both forms give $26$."
       }
      ],
      "ans": "$A = 28x - 2x^2$ (AG)"
@@ -3766,19 +5864,41 @@ window.UNITS.r5={
      "text": "Find the values of $x$ that give an area of $90$ m$^2$.",
      "sol": [
       {
+       "p": "Set the area equal to $90$ and bring all terms to one side."
+      },
+      {
        "w": "$28x - 2x^2 = 90$, so $x^2 - 14x + 45 = 0$",
        "r": "Move all the terms to one side, then divide by $2$.",
        "m": "M1"
       },
       {
        "w": "$(x - 5)(x - 9) = 0$",
-       "r": "Two numbers with product $45$ and sum $-14$ are $-5$ and $-9$.",
-       "m": "A1"
+       "r": "Find two numbers with product $45$ and sum $-14$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -5$ and $q = -9$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x = 5$ or $x = 9$",
-       "r": "Both work: the third side is $18$ m or $10$ m.",
-       "m": "A1"
+       "r": "Keep both, as each leaves a positive third side.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 5$ and $q = x - 9$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "The sides $5$ by $18$ and $9$ by $10$ both give $90$ m$^2$."
       }
      ],
      "ans": "$x = 5$ or $x = 9$"
@@ -3789,9 +5909,20 @@ window.UNITS.r5={
      "text": "Use symmetry to find the greatest area.",
      "sol": [
       {
+       "p": "The graph is a parabola opening downward, and two equal areas sit on either side of its top."
+      },
+      {
        "w": "$x = \\dfrac{5 + 9}{2} = 7$",
-       "r": "The two values have the same area, so the axis of symmetry is halfway between them.",
-       "m": "M1"
+       "r": "Take the middle of the two values with area $90$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "$p = 5$ and $q = 9$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
       },
       {
        "w": "$A = 28(7) - 2(7)^2 = 196 - 98$",
@@ -3800,12 +5931,23 @@ window.UNITS.r5={
       },
       {
        "w": "$98$ m$^2$",
-       "r": "The graph opens downward, so the vertex is a maximum.",
-       "m": "A1"
+       "r": "Note that the parabola opens downward, so this is a maximum.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "it opens downward, so the vertex is the highest point"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
       },
       {
        "f": "[[plot 0 16 0 120 | fn 28x-2x^2 ; 0 14 | ha 90 | pt 5,90 nw (5, 90) | pt 9,90 ne (9, 90) | pt 7,98 n (7, 98) | xl x (m) | yl area (m²)]]",
        "c": ""
+      },
+      {
+       "k": "At $x = 6$ and $x = 8$ the area is $96$, a bit less than $98$."
       }
      ],
      "ans": "$98$ m$^2$"
@@ -3816,14 +5958,28 @@ window.UNITS.r5={
      "text": "Can the area be $100$ m$^2$? Use the discriminant.",
      "sol": [
       {
-       "w": "$x^2 - 14x + 50 = 0$ has $b^2 - 4ac = 196 - 200 = -4$",
-       "r": "Set the area equal to $100$ and simplify.",
+       "p": "The greatest area found was $98$, but confirm with the discriminant as asked."
+      },
+      {
+       "w": "$x^2 - 14x + 50 = 0$",
+       "r": "Set the area equal to $100$ and divide by $-2$.",
        "m": "M1"
       },
       {
-       "w": "$-4 < 0$, so it is not possible",
-       "r": "There is no real solution. This agrees with part (c).",
-       "m": "R1"
+       "w": "$(-14)^2 - 4(1)(50) = -4 < 0$, so it is not possible",
+       "r": "Find the discriminant and compare with $0$.",
+       "m": "R1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 1$, $b = -14$ and $c = 50$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "k": "This agrees with part (c), where the greatest area is $98$ m$^2$."
       }
      ],
      "ans": "No"

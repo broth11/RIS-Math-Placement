@@ -1,94 +1,129 @@
 @@mcq 1 | Key idea
 Which is equal to $2\sqrt{7}$?
 * $\sqrt{28}$ :: $2\sqrt7 = \sqrt4 \times \sqrt7$.
-- $\sqrt{14}$ :: The $2$ must be squared before it goes under the root.
-- $\sqrt{49}$ :: This is $7$.
-- $\sqrt{9}$ :: Do not add the numbers.
->> $2 = \sqrt{4}$ || Write the $2$ as a square root.
+- $\sqrt{14}$ :: The $2$ must be squared before it goes under the root. ::: Moved the $2$ under the root without squaring it.
+- $\sqrt{49}$ :: This is $7$. ::: Simplified the product into the root of the square of $7$.
+- $\sqrt{9}$ :: Do not add the numbers. ::: Added the $2$ to the $7$.
+~plan To compare, move the whole number in front under the root.
+>> $2 = \sqrt{4}$ || Write $2$ as a square root.
 >> $\sqrt{4} \times \sqrt{7} = \sqrt{28}$ || Multiply under one root.
+~rule Product of roots | $n = 2$, $a = 4$ and $b = 7$
+~check Squaring $2\sqrt7$ gives $4 \times 7 = 28$.
 ?? sqrt(28)==2*sqrt(7)
 @@mcq 2 | Common mistake
 A student says $\dfrac{6}{\sqrt{3}} = \sqrt{2}$. What is the correct value?
 * $2\sqrt{3}$ :: Multiply the top and the bottom by $\sqrt3$: $\tfrac{6\sqrt3}{3}$.
-- $\sqrt{2}$ :: $6$ is not $\sqrt6$, so you cannot divide the numbers like this.
-- $2$ :: This divides by $3$, not by $\sqrt3$.
-- $3\sqrt{2}$ :: $\sqrt3 \times \sqrt3 = 3$, so the root left on top is $\sqrt3$.
->> $\dfrac{6}{\sqrt{3}} \times \dfrac{\sqrt{3}}{\sqrt{3}} = \dfrac{6\sqrt{3}}{3}$ || Rationalize the denominator.
+- $\sqrt{2}$ :: $6$ is not $\sqrt6$, so you cannot divide the numbers like this. ::: Divided $6$ by the number under the root.
+- $2$ :: This divides by $3$, not by $\sqrt3$. ::: Cancelled the root as if it were not there.
+- $3\sqrt{2}$ :: $\sqrt3 \times \sqrt3 = 3$, so the root left on top is $\sqrt3$. ::: Simplified with a different root on top than the one that appears.
+~plan The student treated $\sqrt3$ like $3$. Clear the root from the bottom properly.
+>> $\dfrac{6}{\sqrt{3}} \times \dfrac{\sqrt{3}}{\sqrt{3}} = \dfrac{6\sqrt{3}}{3}$ || Multiply the top and the bottom by $\sqrt3$.
+~rule Rationalizing a denominator | $a = 6$ and $b = 3$
 >> $2\sqrt{3}$ || Divide $6$ by $3$.
+~check Multiplying back, $2\sqrt3 \times \sqrt3 = 6$.
 ?? simplify(6/sqrt(3)-2*sqrt(3))==0
 @@mcq 3 | Conclusion
 The graph shows $y = f(x)$. How many solutions does $f(x) = 4$ have?
 
 [[plot -8 8 -6 6 | grid | -1,2,3]]
 * One :: The highest point is $(1, 4)$, so the line $y = 4$ touches the graph once.
-- Two :: This is true for heights below $4$.
-- None :: The graph reaches the height $4$.
-- Three :: A line meets a parabola at most twice.
+- Two :: This is true for heights below $4$. ::: Counted the two crossings that lines below the top have.
+- None :: The graph reaches the height $4$. ::: Read the highest value as out of reach.
+- Three :: A line meets a parabola at most twice. ::: Expected more crossings than a parabola can give.
+~plan Draw the horizontal line at height $4$ and compare it with the top of the graph.
 >> [[plot -8 8 -6 6 | grid | -1,2,3 | ha 4 | pt 1,4 n (1, 4)]] || The line y = 4 touches the graph only at the vertex.
 >> Vertex $(1, 4)$ || Read the highest point.
->> $y = 4$ touches the graph only at $x = 1$ || So there is one solution.
+>> $y = 4$ meets the graph only at $x = 1$, so one solution || Count the common points.
+~rule Intersections | $f(x) = 4$ where the graph meets $y = 4$
+~check At heights just below $4$ there are two crossings, and they merge into one at $x = 1$.
 ?? solve(-x**2+2*x+3-4,x)==[1]
 @@mcq 4 | First step
 What is the first step to solve $5x^2 + 2 = 47$ with square roots?
 * Subtract $2$ from both sides :: Then divide by $5$ to isolate $x^2$.
-- Take the square root of every term :: A root cannot be split over a sum.
-- Divide only $5x^2$ by $5$ :: Every term must be divided.
-- Subtract $5$ from both sides :: The $5$ multiplies $x^2$.
+- Take the square root of every term :: A root cannot be split over a sum. ::: Tried to take the root of each term separately.
+- Divide only $5x^2$ by $5$ :: Every term must be divided. ::: Divided one term but not the others.
+- Subtract $5$ from both sides :: The $5$ multiplies $x^2$. ::: Subtracted the number that multiplies $x^2$.
+~plan The goal is to get $x^2$ alone, so remove what is added first.
 >> $5x^2 = 45$, so $x^2 = 9$ || Subtract $2$, then divide by $5$.
 >> $x = \pm 3$ || Take both square roots.
+~rule Square roots of a number | $a = 9$
+~check With $x^2 = 9$ the left side is $45 + 2$, which is the $47$ we need.
 ?? set(solve(5*x**2+2-47,x))=={3,-3}
 @@mcq 5 | Common mistake
 Which is the complete solution of $x(x + 2) = 6(x + 2)$?
 * $x = 6$ or $x = -2$ :: Move everything to one side: $(x + 2)(x - 6) = 0$.
-- $x = 6$ :: Dividing by $x + 2$ loses a solution.
-- $x = 0$ or $x = -2$ :: The right side is not $0$.
-- $x = -6$ or $x = 2$ :: The signs are reversed.
->> [[plot -4 8 -10 65 | fn x(x+2) | dash 6,12 | pt 6,48 nw (6, 48) | pt -2,0 s (−2, 0)]]
+- $x = 6$ :: Dividing by $x + 2$ loses a solution. ::: Divided by $x + 2$ and lost the second solution.
+- $x = 0$ or $x = -2$ :: The right side is not $0$. ::: Set each side's factor to zero, although the right side is not $0$.
+- $x = -6$ or $x = 2$ :: The signs are reversed. ::: Gave factors with the signs swapped.
+~plan Both sides share $x + 2$. Move everything to one side instead of dividing by it.
+>> [[plot -4 8 -10 65 | fn x(x+2) | dash 6,12 | pt 6,48 nw (6, 48) | pt -2,0 s (−2, 0)]] || The graphs y = x(x + 2) and y = 6(x + 2) meet at two points.
 >> $x(x + 2) - 6(x + 2) = 0$ || Subtract $6(x + 2)$ from both sides.
 >> $(x + 2)(x - 6) = 0$ || Take out the common bracket.
+~rule Factoring by grouping
 >> $x = -2$ or $x = 6$ || Set each factor equal to $0$.
+~rule Zero product property | $p = x + 2$ and $q = x - 6$
+~check At $6$ both sides are $48$, and at $-2$ both sides are $0$.
 ?? set(solve(x*(x+2)-6*(x+2),x))=={6,-2}
 @@mcq 6 | Key idea
 Completing the square turns $x^2 - 2x - 8 = 0$ into which equation?
 * $(x - 1)^2 = 9$ :: Add $8$, then add $1$ to both sides.
-- $(x - 1)^2 = 8$ :: The $1$ must be added on the right too.
-- $(x - 2)^2 = 12$ :: Halve $-2$ first.
-- $(x + 1)^2 = 9$ :: Half of $-2$ is $-1$.
+- $(x - 1)^2 = 8$ :: The $1$ must be added on the right too. ::: Added $1$ on the left only.
+- $(x - 2)^2 = 12$ :: Halve $-2$ first. ::: Used $2$ in the bracket without halving it.
+- $(x + 1)^2 = 9$ :: Half of $-2$ is $-1$. ::: Halved $-2$ but lost the minus sign.
+~plan Move the constant across, then add the number that completes the square on both sides.
 >> [[area x −1 | x −1 | x² −x ; −x 1]]
->> $x^2 - 2x + 1 = 8 + 1$ || Halve $-2$ and square it.
+>> $x^2 - 2x + 1 = 8 + 1$ || Add $8$, then add $1$ to both sides.
+~rule Completing the square | $b = -2$
 >> $(x - 1)^2 = 9$ || Write the left side as a square.
+~check Expanding gives $x^2 - 2x - 8 = 0$ again.
 ?? expand((x-1)**2-9)==x**2-2*x-8
 @@mcq 7 | Conclusion
 Which equation has two real solutions?
 * $x^2 + 3x - 1 = 0$ :: $9 + 4 = 13$ is positive.
-- $x^2 + 3x + 4 = 0$ :: $9 - 16 = -7$ is negative.
-- $x^2 + 6x + 9 = 0$ :: $36 - 36 = 0$, so there is one solution.
-- $x^2 + 5 = 0$ :: $0 - 20 = -20$ is negative.
->> $b^2 - 4ac = 3^2 - 4(1)(-1) = 13$ || Find the discriminant.
->> $13 > 0$, so there are two real solutions || A positive discriminant gives two values.
+- $x^2 + 3x + 4 = 0$ :: $9 - 16 = -7$ is negative. ::: Picked a negative discriminant.
+- $x^2 + 6x + 9 = 0$ :: $36 - 36 = 0$, so there is one solution. ::: Picked an equation with a repeated root.
+- $x^2 + 5 = 0$ :: $0 - 20 = -20$ is negative. ::: Missed that a negative number cannot be the square in $x^2 = -5$.
+~plan Two real solutions means a positive discriminant, so test each equation.
+>> $3^2 - 4(1)(-1) = 13$ || Find the discriminant of $x^2 + 3x - 1 = 0$.
+~rule Discriminant test | $a = 1$, $b = 3$ and $c = -1$
+>> $13 > 0$, so there are two real solutions || Compare with $0$.
+~check The graph of $x^2 + 3x - 1$ opens upward and is at $-1$ when $x = 0$, so it crosses the axis twice.
 ?? discriminant(x**2+3*x-1,x)==13
 @@frq 1 | On-level | Simplify
 Simplify. $x$ is positive.
 (a) [2] $\sqrt{75x^2}$
+~plan Split $75x^2$ into a square part and what is left.
 >> $\sqrt{25 \times 3 \times x^2}$ || Find the square factors. || M1
->> $5x\sqrt{3}$ || $\sqrt{25} = 5$ and $\sqrt{x^2} = x$. || A1
+>> $5x\sqrt{3}$ || Take out $\sqrt{25} = 5$ and $\sqrt{x^2} = x$. || A1
+~rule Product of roots | $n = 2$, with the squares $25$ and $x^2$
+~check With $x = 2$ both forms are about $17.32$.
 = $5x\sqrt{3}$
 ?? abs(float(sqrt(75*4)-10*sqrt(3)))<1e-9
 (b) [2] $\sqrt{\dfrac{32}{49}}$
+~plan The bottom is a square, so split the root and simplify the top.
 >> $\dfrac{\sqrt{16 \times 2}}{\sqrt{49}}$ || Take the root of the top and of the bottom. || M1
->> $\dfrac{4\sqrt{2}}{7}$ || $\sqrt{16} = 4$ and $\sqrt{49} = 7$. || A1
+~rule Quotient of roots | $n = 2$, $a = 32$ and $b = 49$
+>> $\dfrac{4\sqrt{2}}{7}$ || Put in $\sqrt{16} = 4$ and $\sqrt{49} = 7$. || A1
+~check Square it: $\tfrac{16 \times 2}{49} = \tfrac{32}{49}$.
 = $\dfrac{4\sqrt{2}}{7}$
 ?? simplify(sqrt(R(32,49))-4*sqrt(2)/7)==0
 @@frq 2 | On-level | Combine and rationalize
 Simplify.
 (a) [3] $3\sqrt{20} - \sqrt{45} + \sqrt{5}$
->> $3 \times 2\sqrt{5} - 3\sqrt{5} + \sqrt{5}$ || $20 = 4 \times 5$ and $45 = 9 \times 5$. || M1A1
->> $6\sqrt{5} - 3\sqrt{5} + \sqrt{5} = 4\sqrt{5}$ || Combine like radicals: $6 - 3 + 1 = 4$. || A1
+~plan Simplify every root until they match, then add the numbers in front.
+>> $3 \times 2\sqrt{5} - 3\sqrt{5} + \sqrt{5}$ || Use $20 = 4 \times 5$ and $45 = 9 \times 5$. || M1A1
+~rule Product of roots | $n = 2$, with square factors $4$ and $9$
+>> $6\sqrt{5} - 3\sqrt{5} + \sqrt{5} = 4\sqrt{5}$ || Count the copies: $6 - 3 + 1 = 4$. || A1
+~rule Like radicals | the common root is $\sqrt5$
+~check In decimals, $13.416 - 6.708 + 2.236 = 8.944$, equal to $4\sqrt5$.
 = $4\sqrt{5}$
 ?? 3*sqrt(20)-sqrt(45)+sqrt(5)==4*sqrt(5)
 (b) [2] $\dfrac{\sqrt{3}}{\sqrt{10}}$
+~plan The root in the denominator goes away when multiplied by itself.
 >> $\dfrac{\sqrt{3}}{\sqrt{10}} \times \dfrac{\sqrt{10}}{\sqrt{10}}$ || Multiply the top and the bottom by $\sqrt{10}$. || M1
->> $\dfrac{\sqrt{30}}{10}$ || $3 \times 10 = 30$ has no square factor. || A1
+~rule Rationalizing a denominator | $a = \sqrt3$ and $b = 10$
+>> $\dfrac{\sqrt{30}}{10}$ || Multiply the roots on top, and note that $30$ has no square factor. || A1
+~check Squared, the answer is $\tfrac{30}{100} = \tfrac{3}{10}$, the fraction we started with.
 = $\dfrac{\sqrt{30}}{10}$
 ?? simplify(sqrt(3)/sqrt(10)-sqrt(30)/10)==0
 @@frq 3 | On-level | From a graph
@@ -96,64 +131,95 @@ The graph shows $y = f(x)$.
 
 [[plot -8 8 -6 6 | grid | 0.5,2,-2.5]]
 (a) [3] Write the zeros, the axis of symmetry and the minimum value.
+~plan Read where the graph crosses the $x$-axis, then use symmetry and the lowest point.
 >> $x = -5$ and $x = 1$ || Read the $x$-intercepts. || A1
->> $x = -2$ || The axis is halfway between the zeros: $\tfrac{-5 + 1}{2} = -2$. || A1
->> $-4.5$ || The vertex is halfway between $-4$ and $-5$ on the $y$-axis. || A1
+~rule Zeros of a function
+>> $x = -2$ || Average the two zeros. || A1
+~rule Symmetry of a parabola | $p = -5$ and $q = 1$
+>> $-4.5$ || Read the height of the vertex, halfway between $-4$ and $-5$. || A1
+~rule Vertex of a parabola | it opens upward, so this is the least value
+~check The graph's formula $\tfrac12 x^2 + 2x - \tfrac52$ gives $2 - 4 - 2.5 = -4.5$ at $x = -2$.
 = $-5$ and $1$; $x = -2$; $-4.5$
 ?? set(solve(x**2/2+2*x-R(5,2),x))=={-5,1} and (x**2/2+2*x-R(5,2)).subs(x,-2)==-R(9,2)
 (b) [2] For which values of $k$ does $f(x) = k$ have no solution?
->> The least value of $f$ is $-4.5$ || The line $y = k$ must be below the vertex. || M1
->> $k < -4.5$ || At $k = -4.5$ there is one solution. || A1
+~plan A line $y = k$ misses the graph only when it lies under the lowest point.
+>> The least value of $f$ is $-4.5$ || Compare the line $y = k$ with the vertex. || M1
+~rule Vertex of a parabola | the graph opens upward
+>> $k < -4.5$ || At $k = -4.5$ there is still one solution. || A1
 >> [[plot -8 8 -6 6 | grid | 0.5,2,-2.5 | pt -5,0 sw (−5, 0) | pt 1,0 se (1, 0) | pt -2,-4.5 s (−2, −4.5)]]
+~check For instance $k = -5$ lies under the whole curve, while $k = -4$ cuts it twice.
 = $k < -4.5$
 ?? True
 @@frq 4 | On-level | Square roots
 (a) [3] Solve $3(x + 1)^2 = 60$. Give exact answers.
+~plan Get the squared bracket alone, then take both square roots.
 >> $(x + 1)^2 = 20$ || Divide both sides by $3$. || M1
 >> $x + 1 = \pm\sqrt{20} = \pm 2\sqrt{5}$ || Take both square roots and simplify. || M1
+~rule Square roots of a number | the squared quantity is $x + 1$ and $a = 20$
 >> $x = -1 \pm 2\sqrt{5}$ || Subtract $1$ from both sides. || A1
+~check Since $(\pm 2\sqrt5)^2 = 20$, the left side is $3 \times 20 = 60$.
 = $x = -1 \pm 2\sqrt{5}$
 ?? set(solve(3*(x+1)**2-60,x))=={-1+2*sqrt(5),-1-2*sqrt(5)}
 (b) [1] Write the greater solution to $1$ decimal place.
->> $-1 + 2\sqrt{5} = 3.5 \; (3.4721\ldots)$ || Evaluate the value with $+$. || A1
+~plan The greater value comes from adding the positive root.
+>> $-1 + 2\sqrt{5} = 3.5 \; (3.4721\ldots)$ || Evaluate with the plus sign. || A1
+~skip rule: evaluating the chosen root uses no named rule
+~check $3 \times 4.4721^2$ is close to $60$, so the value fits.
 = $3.5$
 ?? abs(float(-1+2*sqrt(5))-3.4721)<.0001
 @@frq 5 | On-level | Factor
 Solve each equation by factoring.
 (a) [2] $x^2 + 6x = 27$
->> $x^2 + 6x - 27 = 0$, so $(x + 9)(x - 3) = 0$ || Make one side $0$. $9 \times (-3) = -27$ and $9 - 3 = 6$. || M1
+~plan The equation is not yet equal to $0$, so move $27$ across.
+>> $x^2 + 6x - 27 = 0$, so $(x + 9)(x - 3) = 0$ || Make one side $0$, using $9 \times (-3) = -27$. || M1
+~rule Factoring a trinomial | $p = 9$ and $q = -3$
 >> $x = -9$ or $x = 3$ || Set each factor equal to $0$. || A1
+~rule Zero product property | $p = x + 9$ and $q = x - 3$
 >> [[plot -11 5 -40 12 | fn x^2+6x-27 | pt -9,0 ne (−9, 0) | pt 3,0 nw (3, 0)]]
+~check Substituting into $x^2 + 6x$ gives $27$ both times: $9 + 18$, and $81 - 54$.
 = $x = -9$ or $x = 3$
 ?? set(solve(x**2+6*x-27,x))=={-9,3}
 (b) [3] $4x^2 - 12x + 5 = 0$
->> $4x^2 - 2x - 10x + 5 = 2x(2x - 1) - 5(2x - 1)$ || $-2 \times (-10) = 20 = ac$ and $-2 - 10 = -12$. || M1
+~plan The leading coefficient is $4$, so split the middle term into two parts.
+>> $4x^2 - 2x - 10x + 5 = 2x(2x - 1) - 5(2x - 1)$ || Split $-12x$ using $-2$ and $-10$. || M1
+~rule Splitting the middle term | $a = 4$, $b = -12$ and $c = 5$
 >> $(2x - 5)(2x - 1) = 0$ || Take out the common bracket. || A1
+~rule Factoring by grouping
 >> $x = \dfrac{5}{2}$ or $x = \dfrac{1}{2}$ || Set each factor equal to $0$. || A1
+~rule Zero product property | $p = 2x - 5$ and $q = 2x - 1$
+~check The two solutions add to $3$, which is $\tfrac{12}{4}$.
 = $x = \dfrac{5}{2}$ or $x = \dfrac{1}{2}$
 ?? set(solve(4*x**2-12*x+5,x))=={R(5,2),R(1,2)}
 @@frq 6 | On-level | Complete the square
 (a) [4] Solve $x^2 + 12x + 8 = 0$ by completing the square.
+~plan Half of $12$ is a whole number, so completing the square is neat.
 >> [[area x 6 | x 6 | x² 6x ; 6x 36]]
 >> $x^2 + 12x = -8$ || Subtract $8$ from both sides. || M1
->> $x^2 + 12x + 36 = -8 + 36$ || Halve $12$ and square it. Add $36$ to both sides. || M1
+>> $x^2 + 12x + 36 = -8 + 36$ || Add the square of half of $12$ to both sides. || M1
+~rule Completing the square | $b = 12$
 >> $(x + 6)^2 = 28$ || Write the left side as a square. || A1
 >> $x = -6 \pm \sqrt{28} = -6 \pm 2\sqrt{7}$ || Take both roots, subtract $6$, and simplify. || A1
+~rule Square roots of a number | $a = 28$
+~check Their product is $36 - 28 = 8$, the constant term.
 = $x = -6 \pm 2\sqrt{7}$
 ?? set(solve(x**2+12*x+8,x))=={-6+2*sqrt(7),-6-2*sqrt(7)}
 @@frq 7 | On-level | The formula
 (a) [4] Solve $4x^2 + 5x - 3 = 0$ to $3$ significant figures.
+~plan The answers are wanted as decimals and the trinomial does not factor, so use the formula or a graph.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{-5 \pm \sqrt{5^2 - 4(4)(-3)}}{2(4)}$ || Substitute $a = 4$, $b = 5$ and $c = -3$. || M1
->> $x = \dfrac{-5 \pm \sqrt{73}}{8}$ || $25 + 48 = 73$. || A1
->> $x = 0.443 \; (0.44300\ldots)$ || Use $+$. || A1
->> $x = -1.69 \; (-1.6930\ldots)$ || Use $-$. || A1
+>> $x = \dfrac{-5 \pm \sqrt{5^2 - 4(4)(-3)}}{2(4)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 4$, $b = 5$ and $c = -3$
+>> $x = \dfrac{-5 \pm \sqrt{73}}{8}$ || Work out $25 + 48 = 73$. || A1
+>> $x = 0.443 \; (0.44300\ldots)$ || Use the plus sign. || A1
+>> $x = -1.69 \; (-1.6930\ldots)$ || Use the minus sign. || A1
 # Method 2: Graphing calculator
 >> $y = 4x^2 + 5x - 3$ || Graph the left side. || M1
->> G-Solv, then ROOT || The roots are the $x$-intercepts. || M1
+>> G-Solv, then ROOT || Find where the graph meets the $x$-axis. || M1
+~rule Zeros of a function | each $x$-intercept is a solution
 >> $x = -1.69 \; (-1.6930\ldots)$ || Read the first root. || A1
 >> $x = 0.443 \; (0.44300\ldots)$ || Move right to the second root. || A1
 >> [[plot -3 2 -6 6 | fn 4x^2+5x-3 | pt 0.443,0 se 0.443 | pt -1.693,0 sw −1.69]]
+~check The roots add to about $-1.25$, which is $-\tfrac54$.
 = $x = 0.443$ or $x = -1.69$
 ?? near(solve(4*x**2+5*x-3,x),[0.443,-1.69])
 @@frq 8 | On-level | A sports field
@@ -162,44 +228,67 @@ A field is $80$ m by $50$ m. A path of equal width $x$ m is built all around the
 [[geo auto 280 190 | poly 0,0 90,0 90,60 0,60 | part 5,5 85,5 85,55 5,55 | side 5,5 85,5 80 m | side 85,5 85,55 50 m | name 45,2.5 x | name 45,30 field]]
 
 (a) [2] Write an equation for $x$ in the form $ax^2 + bx + c = 0$.
->> $(80 + 2x)(50 + 2x) = 4600$ || The path adds $x$ at both ends of each side. || M1
->> $4x^2 + 260x - 600 = 0$ || Expand to $4x^2 + 260x + 4000$, then subtract $4600$. $x^2 + 65x - 150 = 0$ is also correct. || A1
+~plan The path adds its width to both ends of each side of the field.
+>> $(80 + 2x)(50 + 2x) = 4600$ || Write the area of the larger rectangle. || M1
+~rule Area of a rectangle | $l = 80 + 2x$ and $w = 50 + 2x$
+>> $4x^2 + 260x - 600 = 0$ || Expand, then subtract $4600$. || A1
+~rule Distributive property | each term of one bracket takes both of the other
+!> Dividing by $4$ gives $x^2 + 65x - 150 = 0$, which is also correct.
+~check At $x = 0$ the outer area is $4000$, and $-600$ is how far that is below $4600$.
 = $4x^2 + 260x - 600 = 0$
 ?? expand((80+2*x)*(50+2*x)-4600)==4*x**2+260*x-600
 (b) [3] Find the width of the path to $3$ significant figures.
+~plan The equation has large numbers, so divide by $4$ first and then solve.
 # Method 1: Quadratic formula
->> $x = \dfrac{-65 \pm \sqrt{65^2 - 4(1)(-150)}}{2(1)}$ || Divide by $4$ first, then use $a = 1$, $b = 65$ and $c = -150$. || M1
->> $x = \dfrac{-65 \pm \sqrt{4825}}{2}$ || $4225 + 600 = 4825$. || A1
+>> $x = \dfrac{-65 \pm \sqrt{65^2 - 4(1)(-150)}}{2(1)}$ || Divide by $4$, then substitute. || M1
+~rule Quadratic formula | $a = 1$, $b = 65$ and $c = -150$
+>> $x = \dfrac{-65 \pm \sqrt{4825}}{2}$ || Work out $4225 + 600 = 4825$. || A1
 >> $x = 2.23 \; (2.2311\ldots)$ m || Reject the negative value, because a width is positive. || A1
 # Method 2: Graphing calculator
 >> $y = x^2 + 65x - 150$ || Graph the left side near $x = 0$. || M1
 >> $x = 2.23 \; (2.2311\ldots)$ || Use G-Solv, then ROOT. || A1
->> Width $2.23$ m || The other root is negative. || A1
+~rule Zeros of a function | the positive $x$-intercept is the width
+>> Width $2.23$ m || Ignore the negative root. || A1
+~check The outside is about $84.46$ by $54.46$ m, an area close to $4600$ m$^2$.
 = $2.23$ m
 ?? near(max(solve(x**2+65*x-150,x)),2.23)
 @@frq 1,4,6,7 | Multistage | One equation, three methods
 Consider $x^2 - 6x + k = 0$.
 (a) [2] Solve it when $k = 5$ by factoring.
->> $(x - 1)(x - 5) = 0$ || Two numbers with product $5$ and sum $-6$ are $-1$ and $-5$. || M1
+~plan With $k = 5$, the trinomial factors with whole numbers.
+>> $(x - 1)(x - 5) = 0$ || Find two numbers with product $5$ and sum $-6$. || M1
+~rule Factoring a trinomial | $p = -1$ and $q = -5$
 >> $x = 1$ or $x = 5$ || Set each factor equal to $0$. || A1
+~rule Zero product property | $p = x - 1$ and $q = x - 5$
+~check At $x = 1$: $1 - 6 + 5 = 0$, and at $5$: $25 - 30 + 5 = 0$.
 = $x = 1$ or $x = 5$
 ?? set(solve(x**2-6*x+5,x))=={1,5}
 (b) [3] Solve it when $k = 1$ by completing the square.
+~plan With $k = 1$ there are no whole-number factors, but half of $-6$ is neat.
 >> $x^2 - 6x + 9 = -1 + 9$ || Subtract $1$, then add $9$ to both sides. || M1
+~rule Completing the square | $b = -6$
 >> $(x - 3)^2 = 8$ || Write the left side as a square. || A1
 >> $x = 3 \pm \sqrt{8} = 3 \pm 2\sqrt{2}$ || Take both roots, add $3$, and simplify. || A1
+~rule Square roots of a number | $a = 8$
+~check The two roots add to $6$ and multiply to $9 - 8 = 1$.
 = $x = 3 \pm 2\sqrt{2}$
 ?? set(solve(x**2-6*x+1,x))=={3+2*sqrt(2),3-2*sqrt(2)}
 (c) [3] For which values of $k$ are there two, one and no real solutions?
->> $b^2 - 4ac = (-6)^2 - 4(1)(k) = 36 - 4k$ || Find the discriminant. || M1
->> Two solutions if $36 - 4k > 0$, so $k < 9$ || Solve for $k$. Reverse the symbol when you divide by $-4$. || A1
->> One if $k = 9$, and none if $k > 9$ || The discriminant is $0$, then negative. || A1
+~plan The number of solutions depends on the sign of the discriminant, which now contains $k$.
+>> $(-6)^2 - 4(1)(k) = 36 - 4k$ || Find the discriminant. || M1
+>> Two solutions if $36 - 4k > 0$, so $k < 9$ || Solve for $k$, turning the symbol when you divide by $-4$. || A1
+~rule Discriminant test | $a = 1$, $b = -6$ and $c = k$
+>> One if $k = 9$, and none if $k > 9$ || Use zero and negative values of the discriminant. || A1
 >> [[plot -1 7 -6 10 | fn x^2-6x+5 | fd x^2-6x+9 | fd x^2-6x+13 | tag 3,-4 s k = 5 | tag 3,0 n k = 9 | tag 3,4 n k = 13]]
+~check The graph $y = x^2 - 6x + k$ has its lowest point at height $k - 9$, so this agrees.
 = Two for $k < 9$, one for $k = 9$, none for $k > 9$
 ?? discriminant(x**2-6*x+9,x)==0
 (d) [2] Show that the two solutions always add to $6$.
->> $x = \dfrac{6 \pm \sqrt{36 - 4k}}{2} = 3 \pm \dfrac{\sqrt{36 - 4k}}{2}$ || Use the quadratic formula with $a = 1$, $b = -6$ and $c = k$. || M1
->> The $\pm$ parts cancel in the sum, so it is $3 + 3 = 6$ || Add the solution with $+$ and the solution with $-$. || A1
+~plan Write both solutions with the $\pm$ sign and add them, so the root parts can cancel.
+>> $x = \dfrac{6 \pm \sqrt{36 - 4k}}{2} = 3 \pm \dfrac{\sqrt{36 - 4k}}{2}$ || Solve in general. || M1
+~rule Quadratic formula | $a = 1$, $b = -6$ and $c = k$
+>> Sum $= 3 + 3 = 6$ || Add the $+$ solution and the $-$ solution. || A1
+~check Parts (a) and (b) agree: $1 + 5 = 6$, and $(3 + 2\sqrt2) + (3 - 2\sqrt2) = 6$.
 = $3 + 3 = 6$ (AG)
 ?? expand(sum(solve(x**2-6*x+2,x)))==6
 @@frq 3,5,8 | Multistage | A garden by a wall
@@ -208,26 +297,40 @@ A gardener has $28$ m of fence for three sides of a rectangular garden. The four
 [[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x]]
 
 (a) [2] Show that the area is $A = 28x - 2x^2$.
+~plan Two of the fence sides are $x$, so the rest of the $28$ m goes to the third side.
 >> [[geo auto 260 160 | poly 0,0 14,0 14,7 0,7 | bold -1.5,7 15.5,7 | name 7,3.5 garden | tag 7,7 n wall | side 0,0 0,7 x | side 14,7 14,0 x | side 14,0 0,0 28 − 2x]] || The third side uses the rest of the fence.
->> The third side is $28 - 2x$ || Two sides of $x$ m use $2x$ m of fence. || M1
->> $A = x(28 - 2x) = 28x - 2x^2$ || Area is length times width. || A1
+>> The third side is $28 - 2x$ || Subtract the two sides of length $x$ from $28$. || M1
+>> $A = x(28 - 2x) = 28x - 2x^2$ || Multiply the two sides of the rectangle. || A1
+~rule Area of a rectangle | $l = 28 - 2x$ and $w = x$
+~check With $x = 1$ the sides are $1$ and $26$, and both forms give $26$.
 = $A = 28x - 2x^2$ (AG)
 ?? expand(x*(28-2*x))==28*x-2*x**2
 (b) [3] Find the values of $x$ that give an area of $90$ m$^2$.
+~plan Set the area equal to $90$ and bring all terms to one side.
 >> $28x - 2x^2 = 90$, so $x^2 - 14x + 45 = 0$ || Move all the terms to one side, then divide by $2$. || M1
->> $(x - 5)(x - 9) = 0$ || Two numbers with product $45$ and sum $-14$ are $-5$ and $-9$. || A1
->> $x = 5$ or $x = 9$ || Both work: the third side is $18$ m or $10$ m. || A1
+>> $(x - 5)(x - 9) = 0$ || Find two numbers with product $45$ and sum $-14$. || A1
+~rule Factoring a trinomial | $p = -5$ and $q = -9$
+>> $x = 5$ or $x = 9$ || Keep both, as each leaves a positive third side. || A1
+~rule Zero product property | $p = x - 5$ and $q = x - 9$
+~check The sides $5$ by $18$ and $9$ by $10$ both give $90$ m$^2$.
 = $x = 5$ or $x = 9$
 ?? set(solve(28*x-2*x**2-90,x))=={5,9}
 (c) [3] Use symmetry to find the greatest area.
->> $x = \dfrac{5 + 9}{2} = 7$ || The two values have the same area, so the axis of symmetry is halfway between them. || M1
+~plan The graph is a parabola opening downward, and two equal areas sit on either side of its top.
+>> $x = \dfrac{5 + 9}{2} = 7$ || Take the middle of the two values with area $90$. || M1
+~rule Symmetry of a parabola | $p = 5$ and $q = 9$
 >> $A = 28(7) - 2(7)^2 = 196 - 98$ || Substitute $x = 7$. || M1
->> $98$ m$^2$ || The graph opens downward, so the vertex is a maximum. || A1
+>> $98$ m$^2$ || Note that the parabola opens downward, so this is a maximum. || A1
+~rule Vertex of a parabola | it opens downward, so the vertex is the highest point
 >> [[plot 0 16 0 120 | fn 28x-2x^2 ; 0 14 | ha 90 | pt 5,90 nw (5, 90) | pt 9,90 ne (9, 90) | pt 7,98 n (7, 98) | xl x (m) | yl area (m²)]]
+~check At $x = 6$ and $x = 8$ the area is $96$, a bit less than $98$.
 = $98$ m$^2$
 ?? 28*7-2*49==98
 (d) [2] Can the area be $100$ m$^2$? Use the discriminant.
->> $x^2 - 14x + 50 = 0$ has $b^2 - 4ac = 196 - 200 = -4$ || Set the area equal to $100$ and simplify. || M1
->> $-4 < 0$, so it is not possible || There is no real solution. This agrees with part (c). || R1
+~plan The greatest area found was $98$, but confirm with the discriminant as asked.
+>> $x^2 - 14x + 50 = 0$ || Set the area equal to $100$ and divide by $-2$. || M1
+>> $(-14)^2 - 4(1)(50) = -4 < 0$, so it is not possible || Find the discriminant and compare with $0$. || R1
+~rule Discriminant test | $a = 1$, $b = -14$ and $c = 50$
+~check This agrees with part (c), where the greatest area is $98$ m$^2$.
 = No
 ?? discriminant(x**2-14*x+50,x)==-4
