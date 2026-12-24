@@ -269,3 +269,11 @@ Discrete or continuous | separate values only: discrete; every value in an inter
 Function notation | $f(a)$ is the output when the input is $a$ | The brackets name what goes into the rule.
 Shifting a graph | $f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$ | Adding outside changes each output; taking from $x$ makes the same output happen later.
 Arithmetic sequence | $a_n = a_1 + (n - 1)d$, where $d$ is the common difference | Reaching term $n$ from term $1$ takes $n - 1$ equal steps.
+
+# Exponential functions and geometric sequences
+Exponential function | $y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier | Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start.
+Exponential growth | $y = a(1 + r)^t$, where $r$ is the rate as a decimal | Keeping $100\%$ and adding the rate multiplies the amount by $1 + r$ in every period.
+Exponential decay | $y = a(1 - r)^t$, where $r$ is the rate as a decimal | Losing the fraction $r$ leaves $1 - r$ of the amount after each period.
+Geometric sequence | $a_n = a_1 r^{n-1}$, where $r$ is the common ratio | Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$.
+Matching exponents | if $b^m = b^n$ with $b > 0$ and $b \ne 1$, then $m = n$ | Powers of such a base never repeat a value, so equal powers need equal exponents.
+Power of a quotient | $\left(\dfrac{a}{b}\right)^n = \dfrac{a^n}{b^n}$ | The fraction is used as a factor $n$ times, so the tops multiply together and so do the bottoms.

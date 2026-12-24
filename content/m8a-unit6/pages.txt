@@ -4,21 +4,32 @@ Find square roots, then simplify radicals with the product and quotient properti
 @@mcq Simplify
 What is $\sqrt{150}$ in simplest form?
 * $5\sqrt6$ :: $150 = 25 \times 6$.
-- $25\sqrt6$ :: Take the root of $25$.
-- $6\sqrt5$ :: $36 \times 5$ is $180$.
-- $75$ :: A square root is not half.
+- $25\sqrt6$ :: Take the root of $25$. ::: Moved $25$ outside without taking its root.
+- $6\sqrt5$ :: $36 \times 5$ is $180$. ::: Used $36 \times 5$, which is $180$, not $150$.
+- $75$ :: A square root is not half. ::: Halved $150$ instead of taking a root.
+~plan A radical simplifies when the number inside has a square factor, so look for the largest one.
 >> $\sqrt{150} = \sqrt{25} \cdot \sqrt6 = 5\sqrt6$ || Use the largest square factor.
+~rule Product of roots | $150 = 25 \times 6$
+~check Squaring goes back: $(5\sqrt6)^2 = 25 \times 6 = 150$.
 ?? sqrt(150)==5*sqrt(6)
 @@frq Advanced | Simplify radicals
 (a) [2] Simplify $\sqrt{\dfrac{11}{49}}$ and $\sqrt{45x^2}$ for $x \ge 0$.
+~plan A root of a fraction splits into top and bottom, and a square factor inside a product can come out.
 >> $\dfrac{\sqrt{11}}{7}$ || Take the root of top and bottom. || A1
+~rule Quotient of roots | $a = 11$, $b = 49$
 >> $3x\sqrt5$ || Split $45x^2$ as $9x^2 \cdot 5$. || A1
+~rule Product of roots | $45x^2 = 9x^2 \cdot 5$
+~check At $x = 2$: $\sqrt{180}$ and $6\sqrt5$ are both about $13.4$.
 = $\dfrac{\sqrt{11}}{7}$, $3x\sqrt5$
 ?? sqrt(R(11,49))==sqrt(11)/7 and sqrt(45*9)==3*3*sqrt(5)
 (b) [3] Simplify $\dfrac{-12 - \sqrt{72}}{6}$.
+~plan The radical hides a square factor. Pull it out first, so that the whole fraction can be reduced.
 >> $\sqrt{72} = 6\sqrt2$ || Pull out the square factor $36$. || M1
+~rule Product of roots | $72 = 36 \times 2$
 >> $\dfrac{-12 - 6\sqrt2}{6}$ || Substitute the simpler radical. || M1
 >> $-2 - \sqrt2$ || Divide both terms by $6$. || A1
+~rule Splitting a fraction | both terms on top are divided by $6$
+~check As decimals, $(-12 - 8.485) \div 6$ and $-2 - 1.414$ are both about $-3.41$.
 = $-2 - \sqrt2$
 ?? simplify((-12-sqrt(72))/6-(-2-sqrt(2)))==0
 
@@ -28,22 +39,33 @@ Multiply, divide and raise powers, including zero and negative exponents.
 @@mcq Negative exponents
 Which equals $(5k)^{-2}$ with a positive exponent?
 * $\dfrac{1}{25k^2}$ :: The whole bracket goes to the denominator and is squared.
-- $\dfrac{5}{k^2}$ :: The $5$ is inside the bracket too.
-- $-25k^2$ :: A negative exponent does not make a negative number.
-- $\dfrac{1}{5k^2}$ :: Square the $5$ as well.
+- $\dfrac{5}{k^2}$ :: The $5$ is inside the bracket too. ::: Left the $5$ on top, outside the reciprocal.
+- $-25k^2$ :: A negative exponent does not make a negative number. ::: Read the minus sign in the exponent as a negative number.
+- $\dfrac{1}{5k^2}$ :: Square the $5$ as well. ::: Squared the $k$ but not the $5$.
+~plan The negative exponent belongs to the whole bracket, so turn the bracket over before squaring.
 >> $(5k)^{-2} = \dfrac{1}{(5k)^2} = \dfrac{1}{25k^2}$ || Turn the negative exponent into a reciprocal.
+~rule Negative exponent | $a = 5k$, $n = 2$
+~check At $k = 1$ both sides give $\dfrac{1}{25}$.
 ?? R(1,(5*3)**2)==R(1,25*9)
 @@frq Advanced | Fraction bases
 (a) [3] Simplify $\left(\dfrac{2a^3}{b}\right)^4$.
+~plan A power outside a fraction reaches every factor on the top and on the bottom.
 >> $\dfrac{(2a^3)^4}{b^4}$ || Raise top and bottom to the power $4$. || M1
+~rule Power of a quotient | the top is $2a^3$, the bottom is $b$, and $n = 4$
 >> $\dfrac{16a^{12}}{b^4}$ || Raise each factor on top. || A1
+~rule Power of a power | $(a^3)^4 = a^{12}$, and $2^4 = 16$
 >> Valid for $b \ne 0$ || The denominator cannot be zero. || R1
+~check At $a = 1$, $b = 2$ the question and the answer both equal $1$.
 = $\dfrac{16a^{12}}{b^4}$
 ?? expand((2*x**3)**4)==16*x**12
 (b) [3] Simplify $\dfrac{14x^5y^2}{7x^2y^6}$ with positive exponents.
+~plan Deal with the numbers, the powers of $x$ and the powers of $y$ separately.
 >> $2 x^{5-2} y^{2-6}$ || Divide the numbers and subtract the exponents. || M1
+~rule Quotient rule | for $x$: $5 - 2$; for $y$: $2 - 6$
 >> $2x^3 y^{-4}$ || Work out the exponents. || M1
 >> $\dfrac{2x^3}{y^4}$ || Move the negative exponent down. || A1
+~rule Negative exponent | $y^{-4} = \dfrac{1}{y^4}$
+~check With $x = 1$ and $y = 2$, the question gives $\dfrac{56}{448} = \dfrac18$ and so does $\dfrac{2}{16}$.
 = $\dfrac{2x^3}{y^4}$
 ?? R(14*2**5*3**2,7*2**2*3**6)==R(2*2**3,3**4)
 
@@ -52,14 +74,22 @@ Divide powers and give meaning to zero and negative exponents.
 @@shared exp-quotient
 @@frq Advanced | Evaluate
 (a) [3] Evaluate $5^{-2} \cdot 5^{0} \cdot 5^{4}$.
+~plan All three powers share the base $5$, so combine the exponents before doing any arithmetic.
 >> $5^{-2 + 0 + 4} = 5^2$ || Add the exponents. || M1
+~rule Product rule | $a = 5$, exponents $-2$, $0$ and $4$
 >> $25$ || Work out the square. || A1
->> $5^0 = 1$ does not change the value || State the zero exponent rule. || R1
+>> $5^0 = 1$ does not change the value || State what the zero exponent does. || R1
+~rule Zero exponent | $a = 5$
+~check One at a time: $\dfrac{1}{25} \times 1 \times 625 = 25$.
 = $25$
 ?? R(5**4,5**2)==25
 (b) [2] Find $n$ if $\dfrac{3^{n}}{3^{4}} = \dfrac19$.
+~plan Write both sides with base $3$. Then only the exponents need to agree.
 >> $3^{n - 4} = 3^{-2}$ || Write both sides as powers of $3$. || M1
+~rule Quotient rule | $a = 3$, with exponents $n$ and $4$
 >> $n = 2$ || Match the exponents. || A1
+~rule Matching exponents | $n - 4 = -2$
+~check With $n = 2$ the left side is $\dfrac{9}{81}$, which is $\dfrac19$.
 = $n = 2$
 ?? R(3**2,3**4)==R(1,9)
 
@@ -68,46 +98,69 @@ Write roots as fraction exponents and evaluate them.
 @@mcq Definition
 $a^{1/n}$ means
 * the $n$th root of $a$ :: Since $(a^{1/n})^n = a$.
-- $a$ divided by $n$ :: An exponent is not a division.
-- $\dfrac{1}{a^n}$ :: That is $a^{-n}$.
-- $a$ to the power $n$ :: That is $a^n$.
+- $a$ divided by $n$ :: An exponent is not a division. ::: Treated the exponent as a divisor.
+- $\dfrac{1}{a^n}$ :: That is $a^{-n}$. ::: Confused a fraction exponent with a negative one.
+- $a$ to the power $n$ :: That is $a^n$. ::: Dropped the fraction and kept $n$ as the exponent.
+~plan Ask what happens when $a^{1/n}$ is raised to the power $n$.
 >> $(a^{1/n})^n = a^1$ || Use the power of a power rule.
+~rule Power of a power | the exponents are $\dfrac1n$ and $n$
+~check With $n = 2$: $9^{1/2} = 3$, the square root of $9$.
 @@mcq Key idea
 What is $81^{3/4}$?
 * $27$ :: $81^{1/4} = 3$ and $3^3 = 27$.
-- $9$ :: That is $81^{1/2}$.
-- $243$ :: Take the fourth root first.
-- $60.75$ :: Cube the root, do not multiply by $3$.
+- $9$ :: That is $81^{1/2}$. ::: Took $81^{1/2}$ in place of $81^{3/4}$.
+- $243$ :: Take the fourth root first. ::: Multiplied $81$ by $3$ without taking a root.
+- $60.75$ :: Cube the root, do not multiply by $3$. ::: Multiplied $81$ by $\tfrac34$.
+~plan In $\tfrac34$ the $4$ names a root and the $3$ a power. Taking the root first keeps the numbers small.
 >> $(\sqrt[4]{81})^3 = 3^3 = 27$ || Take the root, then the power.
+~rule Rational exponent | $a = 81$, $m = 3$, $n = 4$
+~check Raising $27$ to the fourth power and $81$ to the third both give $531441$.
 ?? 81**R(3,4)==27
 @@mcq Common mistake
 A student says $125^{1/3} = \dfrac{125}{3}$. What is wrong?
 * The exponent $\tfrac13$ means the cube root, so it is $5$ :: $5^3 = 125$.
-- It means $125 - 3$ :: Exponents do not subtract.
-- It means $3 \times 125$ :: Exponents do not multiply that way.
-- Nothing is wrong :: Check: $\left(\tfrac{125}{3}\right)^3 \ne 125$.
+- It means $125 - 3$ :: Exponents do not subtract. ::: Read the exponent as a subtraction.
+- It means $3 \times 125$ :: Exponents do not multiply that way. ::: Read the exponent as a multiplication.
+- Nothing is wrong :: Check: $\left(\tfrac{125}{3}\right)^3 \ne 125$. ::: Accepted dividing by $3$ as if it were a cube root.
+~plan A fraction exponent is a root, so find the number that cubes to $125$.
 >> $\sqrt[3]{125} = 5$ || Read the fraction as a root.
+~rule Rational exponent | $a = 125$, $m = 1$, $n = 3$
+~check Cubing goes back: $5^3 = 125$.
 ?? 125**R(1,3)==5
 @@frq Basic | Evaluate
 (a) [2] Evaluate $144^{1/2}$ and $1296^{1/4}$.
+~plan Each fraction exponent names a root: $\tfrac12$ a square root and $\tfrac14$ a fourth root.
 >> $12$ || Square root of $144$. || A1
+~rule Rational exponent | $144^{1/2} = \sqrt{144}$
 >> $6$ || Fourth root of $1296$. || A1
+~rule Meaning of an nth root | $6^4 = 1296$
+~check Squaring goes back: $12^2 = 144$, and $(6^2)^2 = 36^2 = 1296$.
 = $12$ and $6$
 ?? 144**R(1,2)==12 and 1296**R(1,4)==6
 (b) [1] Write $\sqrt[3]{x}$ with a rational exponent.
+~plan Turn the root into a power: the index of the root goes underneath.
 >> $x^{1/3}$ || The index becomes the denominator. || A1
+~rule Rational exponent | $m = 1$, $n = 3$
+~check Cubing gives back $x$: $(x^{1/3})^3 = x$.
 = $x^{1/3}$
 ?? 8**R(1,3)==2
 @@frq On-level | Root then power
 (a) [2] Evaluate $4^{5/2}$.
+~plan The $2$ underneath is a square root, which is easy to take first. Then raise to the fifth power.
 >> $(\sqrt4)^5 = 2^5$ || Take the square root first. || M1
+~rule Rational exponent | $a = 4$, $m = 5$, $n = 2$
 >> $32$ || Work out the power. || A1
+~check Squaring the answer gives $1024$, which is $4^5$.
 = $32$
 ?? 4**R(5,2)==32
 (b) [3] Evaluate $\left(\dfrac{8}{27}\right)^{-2/3}$.
+~plan Read the exponent in three moves: the minus sign, then the $3$ underneath, then the $2$ on top.
 >> $\left(\dfrac{27}{8}\right)^{2/3}$ || A negative exponent takes the reciprocal. || M1
+~rule Negative exponent | $a = \dfrac{8}{27}$, $n = \dfrac23$
 >> $\left(\dfrac{3}{2}\right)^2$ || Take the cube root of top and bottom. || M1
+~rule Quotient of roots | $\sqrt[3]{27} = 3$ and $\sqrt[3]{8} = 2$
 >> $\dfrac94$ || Square the result. || A1
+~check Cubing $\dfrac94$ gives $\dfrac{729}{64}$, which is $\left(\dfrac{27}{8}\right)^2$.
 = $\dfrac94$
 ?? R(8,27)**R(-2,3)==R(9,4)
 @@frq Advanced | A cube
@@ -116,14 +169,20 @@ The side length of a cube with surface area $A$ is $s = \left(\dfrac{A}{6}\right
 [[solid box 5 5 5 | w s]]
 
 (a) [3] Find $s$ when $A = 294$ cm².
+~plan The side is given in terms of the surface area. Substitute, then read the power $\tfrac12$ as a square root.
 >> $\dfrac{294}{6} = 49$ || Substitute and divide. || M1
 >> $s = 49^{1/2}$ || Write it as a root. || M1
+~rule Rational exponent | $49^{1/2} = \sqrt{49}$
 >> $s = 7$ cm || Since $7^2 = 49$. || A1
+~check Six faces of $49$ cm² make $294$ cm².
 = $7$ cm
 ?? R(294,6)==49 and 7**2==49
 (b) [2] Simplify $x^{1/2} \cdot x^{3/2}$ for $x > 0$.
+~plan The bases match, so add the two fraction exponents.
 >> $x^{1/2 + 3/2}$ || Add the exponents. || M1
+~rule Product rule | $a = x$, exponents $\dfrac12$ and $\dfrac32$
 >> $x^2$ || Work out the sum. || A1
+~check At $x = 4$: $2 \times 8 = 16$, which is $4^2$.
 = $x^2$
 ?? R(1,2)+R(3,2)==2
 
@@ -132,39 +191,54 @@ In $y = ab^x$ the output is multiplied by the same factor at every step.
 @@mcq Definition
 In $y = a b^x$, the number $a$ is
 * the value when $x = 0$ :: Since $b^0 = 1$.
-- the growth factor :: That is $b$.
-- the slope :: Exponential graphs are curves.
-- the $x$-intercept :: The graph never reaches $y = 0$.
+- the growth factor :: That is $b$. ::: Named $b$ in place of $a$.
+- the slope :: Exponential graphs are curves. ::: Borrowed the idea of slope from lines.
+- the $x$-intercept :: The graph never reaches $y = 0$. ::: Mixed up the two intercepts.
+~plan Put $x = 0$ into the form and see what is left.
 >> [[plot -3 4 -1 13 | fn 3*1.5^x | pt 0,3 se (0, 3)]] || An example with a = 3: the graph crosses the y-axis at 3.
 >> $y(0) = a b^0 = a$ || Put $x = 0$.
+~rule Exponential function | at $x = 0$
+~check In $y = 3 \cdot 1.5^x$ the value at $x = 0$ is $3$.
 @@mcq Key idea
 Which table is exponential?
 * $3, 6, 12, 24$ :: Each term is twice the one before.
-- $3, 6, 9, 12$ :: The differences are constant, so it is linear.
-- $1, 4, 9, 16$ :: These are squares.
-- $5, 5, 5, 5$ :: This is constant.
+- $3, 6, 9, 12$ :: The differences are constant, so it is linear. ::: Chose equal differences, which make a line.
+- $1, 4, 9, 16$ :: These are squares. ::: Chose square numbers, whose ratios change.
+- $5, 5, 5, 5$ :: This is constant. ::: Chose a constant list, where nothing grows.
+~plan Exponential means multiplying by the same number each step, so compare neighbors by dividing.
 >> [[plot 0 5 0 26 | dots 1,3 2,6 3,12 4,24 | fd 1.5*2^x]] || Each value is twice the one before.
 >> Ratios $2, 2, 2$ || Compare consecutive terms by dividing.
+~rule Exponential function | the multiplier is $b = 2$
+~check Starting at $3$ and doubling three times gives $24$.
 ?? [R(6,3),R(12,6),R(24,12)]==[2,2,2]
 @@mcq Common mistake
 A student says $2 \cdot 3^x$ equals $6^x$. What is wrong?
 * The power applies to $3$ only, not to $2$ :: At $x = 2$: $2 \cdot 9 = 18$ but $6^2 = 36$.
-- They are equal when $x$ is positive :: At $x = 2$ they differ.
-- It should be $5^x$ :: Adding the bases is not a rule.
-- Nothing is wrong :: The order of operations does the power first.
+- They are equal when $x$ is positive :: At $x = 2$ they differ. ::: Assumed they agree without testing a value such as $x = 2$.
+- It should be $5^x$ :: Adding the bases is not a rule. ::: Added the bases, which no exponent rule allows.
+- Nothing is wrong :: The order of operations does the power first. ::: Multiplied $2$ by $3$ before taking the power.
+~plan One test value is enough to show that two expressions differ.
 >> [[plot -2 3 -1 20 | fn 2*3^x | fd 6^x | pt 1,6 e (1, 6)]] || The two graphs meet only at x = 1. The solid curve is 2 · 3ˣ.
 >> $2 \cdot 3^2 = 18 \ne 36$ || Test a value.
+~skip rule: a single substitution needs no rule
+~check At $x = 1$ both give $6$, so a second value was needed.
 ?? 2*3**2!=6**2
 @@frq Basic | Evaluate
 Let $f(x) = 3 \cdot 2^x$.
 (a) [2] Find $f(0)$ and $f(4)$.
+~plan Substitute each input, taking the power before multiplying by $3$.
 >> $f(0) = 3$ || Since $2^0 = 1$. || A1
+~rule Zero exponent | $a = 2$
 >> $f(4) = 3 \cdot 16 = 48$ || Work out the power first. || A1
+~check Doubling $3$ four times gives $6, 12, 24, 48$.
 = $3$ and $48$
 ?? 3*2**0==3 and 3*2**4==48
 (b) [1] Find $f(-1)$.
+~plan A negative input gives a negative exponent, which means one over the power.
 >> $3 \cdot \dfrac12 = \dfrac32$ || Use the negative exponent rule. || A1
+~rule Negative exponent | $2^{-1} = \dfrac12$
 >> [[plot -3 5 -4 52 | fn 3*2^x | pt -1,1.5 nw (−1, 1.5) | pt 0,3 e (0, 3) | pt 4,48 w (4, 48)]]
+~check Doubling $\dfrac32$ gives back $f(0) = 3$.
 = $\dfrac32$
 ?? 3*R(1,2)==R(3,2)
 @@frq On-level | Write the rule
@@ -174,23 +248,33 @@ An exponential function has the table below.
 | $y$ ¦ 80 ¦ 40 ¦ 20 ¦ 10
 
 (a) [3] Write the rule and find $y$ at $x = 5$.
->> $a = 80$ and $b = \dfrac{40}{80} = \dfrac12$ || Read the start and the ratio. || M1
+~plan The first column gives the start, and dividing neighboring $y$-values gives the multiplier.
+>> $a = 80$ and $b = \dfrac{40}{80} = \dfrac12$ || Let $a$ be the starting value and $b$ the multiplier in $y = ab^x$. || M1
+~rule Exponential function | $a$ is $y$ at $x = 0$
 >> $y = 80 \left(\dfrac12\right)^x$ || Write the function. || A1
->> $y = 2.5$ || Put $x = 5$ into the rule. || A1
->> [[plot 0 6 0 90 | fd 80*0.5^x | dots 0,80 1,40 2,20 3,10 | pt 5,2.5 ne (5, 2.5)]]
+>> $y = 2.5$ || Put $x = 5$ into the function. || A1
+>> [[plot 0 6 0 90 | fd 80*0.5^x | dots 0,80 1,40 2,20 3,10 | pt 0,80 e a = 80 | pt 1,40 ne times b = ½ | pt 5,2.5 ne (5, 2.5)]]
+~check Halving $10$ twice more gives $5$ and then $2.5$.
 = $y = 80(\tfrac12)^x$, $2.5$
 ?? 80*R(1,2)**5==R(5,2)
 @@frq Advanced | From two points
 (a) [3] An exponential function $y = ab^x$ with $b > 0$ passes through $(1, 12)$ and $(3, 108)$. Find $a$ and $b$.
+~plan Each point gives an equation in $a$ and $b$. Dividing one by the other removes $a$.
 >> $ab = 12$ and $ab^3 = 108$ || Substitute both points. || M1
+~rule Exponential function | $(x, y)$ is $(1, 12)$, then $(3, 108)$
 >> $b^2 = 9$, so $b = 3$ || Divide the equations. || A1
+~rule Quotient rule | $\dfrac{b^3}{b^1} = b^2$
 >> $a = 4$ || Put $b = 3$ into $ab = 12$. || A1
 >> [[plot 0 4 0 120 | fn 4*3^x | pt 1,12 nw (1, 12) | pt 3,108 w (3, 108)]]
+~check Substituting back, $x = 1$ gives $4 \cdot 3 = 12$ and $x = 3$ gives $4 \cdot 27 = 108$.
 = $a = 4$, $b = 3$
 ?? 4*3==12 and 4*3**3==108
 (b) [2] Which is larger at $x = 10$: $4 \cdot 3^x$ or $1000x$?
+~plan Exponential and linear growth cannot be compared by eye, so work out both at $x = 10$.
 >> $4 \cdot 3^{10} = 236196$ and $1000(10) = 10000$ || Work out both. || M1
 >> $4 \cdot 3^x$ || Compare the values. || A1
+~skip rule: two direct substitutions need no rule
+~check Even $3^{10}$, about $59\,000$, is already larger than $10\,000$.
 = The exponential
 ?? 4*3**10>1000*10
 
@@ -199,24 +283,33 @@ Model quantities that rise by the same percentage each step.
 @@mcq Key idea
 A quantity grows by $6\%$ each year. The growth factor is
 * $1.06$ :: Keep $100\%$ and add $6\%$.
-- $0.06$ :: That is only the increase.
-- $1.6$ :: $6\%$ is $0.06$.
-- $6$ :: That would multiply by six.
->> $b = 1 + r = 1.06$ || Add the rate to $1$.
+- $0.06$ :: That is only the increase. ::: Kept only the increase and lost the original amount.
+- $1.6$ :: $6\%$ is $0.06$. ::: Wrote $6\%$ as $0.6$.
+- $6$ :: That would multiply by six. ::: Used the percent itself as the multiplier.
+~plan The new amount is all of the old amount plus $6\%$ of it.
+>> $b = 1 + r = 1.06$ || Call the growth factor $b$ and the rate $r$, then add the rate to $1$.
+~rule Exponential growth | $r = 0.06$
+~check On $100$ baht, a $6\%$ rise gives $106$ baht.
 @@mcq First step
 To model $500$ baht earning $4\%$ interest each year, first write
 * $y = 500(1.04)^t$ :: Start times growth factor to the power of time.
-- $y = 500 + 4t$ :: That adds a fixed amount.
-- $y = 500(0.04)^t$ :: That keeps only the interest.
-- $y = 500(4)^t$ :: $4\%$ is $0.04$.
->> $y = a(1 + r)^t$ || Use the growth model.
+- $y = 500 + 4t$ :: That adds a fixed amount. ::: Added $4$ baht each year instead of $4$ percent.
+- $y = 500(0.04)^t$ :: That keeps only the interest. ::: Left out the $100\%$ that stays.
+- $y = 500(4)^t$ :: $4\%$ is $0.04$. ::: Used $4$ as the multiplier instead of $1.04$.
+~plan Interest on interest is repeated multiplying, so build the start times a factor to the power of the years.
+>> $y = 500(1.04)^t$ || Let $y$ be the baht after $t$ years, with start $500$ and factor $1.04$.
+~rule Exponential growth | $a = 500$, $r = 0.04$
+~check At $t = 1$ this gives $520$, which is $500$ plus $4\%$.
 @@mcq Common mistake
 A student says a $10\%$ rise for two years is a $20\%$ rise. What is true?
 * It is $21\%$, since $1.1^2 = 1.21$ :: The second rise acts on the larger amount.
-- It is exactly $20\%$ :: The second $10\%$ is of a bigger number.
-- It is $100\%$ :: $1.1^2$ is $1.21$.
-- It is $11\%$ :: Both rises count.
+- It is exactly $20\%$ :: The second $10\%$ is of a bigger number. ::: Added the percents, as if both rises used the first amount.
+- It is $100\%$ :: $1.1^2$ is $1.21$. ::: Read the factor $1.21$ as doubling.
+- It is $11\%$ :: Both rises count. ::: Counted one rise of $10\%$ and only $1\%$ for the other.
+~plan The second $10\%$ is taken on the new, larger amount, so multiply the factors.
 >> $1.1 \times 1.1 = 1.21$ || Multiply the factors.
+~rule Exponential growth | $r = 0.1$ for $t = 2$ years
+~check Start with $100$: it becomes $110$ and then $121$.
 ?? R(11,10)**2==R(121,100)
 @@frq Basic | Read the model
 The number of members is $M = 120(1.25)^t$ after $t$ years.
@@ -224,34 +317,50 @@ The number of members is $M = 120(1.25)^t$ after $t$ years.
 [[plot 0 6 0 500 | fn 120*1.25^x | xl years | yl members]]
 
 (a) [2] State the starting number and the yearly percent increase.
+~plan Compare the model with a start times a factor to the power of the time.
 >> $120$ members || The start is the value at $t = 0$. || A1
+~rule Zero exponent | $1.25^0 = 1$
 >> $25\%$ || Subtract $1$ from the factor. || A1
+~rule Exponential growth | $1.25 = 1 + 0.25$
+~check A quarter of $120$ is $30$, so after one year there are $150$ members.
 = $120$, $25\%$
 ?? R(125,100)-1==R(1,4)
 (b) [1] Find $M$ after $2$ years.
+~plan The time is given, so substitute it into the model.
 >> $120(1.25)^2 = 187.5$, about $188$ || Put $t = 2$ into the model. || A1
+~skip rule: substituting into the given model needs no rule
+~check Grow one year at a time: $120$, then $150$, then $187.5$.
 = About $188$
 ?? 120*1.25**2==187.5
 @@frq On-level | Savings
 $8000$ baht earns $5\%$ compound interest each year.
 (a) [3] Write a model and find the amount after $3$ years.
->> $A = 8000(1.05)^t$ || Use start times growth factor. || M1
+~plan Compound interest multiplies the amount by the same factor every year.
+>> $A = 8000(1.05)^t$ || Let $A$ be the baht after $t$ years. Use start times growth factor. || M1
+~rule Exponential growth | $a = 8000$, $r = 0.05$
 >> $A = 8000(1.05)^3$ || Put $t = 3$. || M1
 >> $9261$ baht || Work out the value. || A1
->> [[plot 0 6 0 12000 | fn 8000*1.05^x | pt 0,8000 se (0, 8000) | pt 3,9261 se (3, 9261) | xl years | yl amount (baht)]]
+>> [[plot 0 6 0 12000 | fn 8000*1.05^x | pt 0,8000 se (0, 8000) | pt 3,9261 se (3, 9261) | xl t (years) | yl A (baht)]]
+~check Year by year: $8400$, $8820$, $9261$.
 = $9261$ baht
 ?? 8000*R(105,100)**3==9261
 @@frq Advanced | Doubling
 A colony starts with $50$ cells and doubles every $3$ hours.
 (a) [2] Write the number $N$ after $t$ hours.
+~plan Doubling every $3$ hours means the exponent counts how many $3$-hour periods have passed.
 >> $N = 50 \cdot 2^{t/3}$ || The exponent counts the doubling periods. || A1
+~rule Exponential function | $a = 50$, $b = 2$, exponent $\dfrac{t}{3}$
 >> Check: $t = 3$ gives $100$ || Test one period. || A1
+~check At $t = 6$ it gives $200$, which is two doublings of $50$.
 = $N = 50 \cdot 2^{t/3}$
 ?? 50*2**R(3,3)==100
 (b) [2] How long until there are $1600$ cells?
+~plan Set the number of cells equal to $1600$ and write both sides as powers of $2$.
 >> $2^{t/3} = 32 = 2^5$ || Divide by $50$ and write as a power of $2$. || M1
 >> $t = 15$ hours || Match the exponents. || A1
+~rule Matching exponents | $\dfrac{t}{3} = 5$
 >> [[plot 0 18 0 2000 | fn 50*2^(x/3) | dots 0,50 3,100 6,200 9,400 12,800 | pt 15,1600 w (15, 1600) | xl hours | yl cells]]
+~check Five doublings give $100, 200, 400, 800, 1600$, and take $5 \times 3$ hours.
 = $15$ hours
 ?? 50*2**5==1600
 
@@ -260,62 +369,87 @@ Model quantities that fall by the same percentage each step.
 @@mcq Key idea
 A car loses $15\%$ of its value each year. The decay factor is
 * $0.85$ :: $100\% - 15\% = 85\%$ remains.
-- $0.15$ :: That is the part lost.
-- $1.15$ :: That is growth.
-- $-0.15$ :: A factor is positive.
->> $b = 1 - r = 0.85$ || Subtract the rate from $1$.
+- $0.15$ :: That is the part lost. ::: Used the part lost, not the part kept.
+- $1.15$ :: That is growth. ::: Added the rate, which makes the value grow.
+- $-0.15$ :: A factor is positive. ::: Put a minus sign on the rate to show a loss.
+~plan The factor describes what is left, not what is lost.
+>> $b = 1 - r = 0.85$ || Call the decay factor $b$ and the rate $r$, then subtract the rate from $1$.
+~rule Exponential decay | $r = 0.15$
+~check Something worth $100$ baht loses $15$ baht and is worth $85$ baht.
 ?? 1-R(15,100)==R(85,100)
 @@mcq Definition
 $y = a b^t$ with $a > 0$ shows decay when
 * $0 < b < 1$ :: Each step keeps only a part.
-- $b > 1$ :: That is growth.
-- $b < 0$ :: The base of an exponential function is positive.
-- $a < 1$ :: The start value does not decide growth or decay.
+- $b > 1$ :: That is growth. ::: Chose the case that grows.
+- $b < 0$ :: The base of an exponential function is positive. ::: Allowed a negative base, which an exponential function cannot have.
+- $a < 1$ :: The start value does not decide growth or decay. ::: Looked at the start value instead of the multiplier.
+~plan The base multiplies at every step, so ask when multiplying makes a positive value smaller.
 >> [[plot 0 6 0 10 | fn 8*0.6^x | fd 2*1.3^x]] || The solid curve has b = 0.6 and falls. The dashed curve has b = 1.3 and rises.
 >> Multiplying by a number below $1$ shrinks || Look at the base.
+~rule Exponential function | decay needs $0 < b < 1$
+~check With $a = 8$ and $b = 0.6$ the values are $8$, $4.8$, $2.88$.
 @@mcq Conclusion
 The value $y = 900(0.5)^t$ halves each year. Will it ever be $0$?
 * No, it gets closer to $0$ but stays positive :: Half of a positive number is positive.
-- Yes, after $2$ years :: After $2$ years it is $225$.
-- Yes, after $900$ years :: It is still positive then.
-- Yes, when $t = 0$ :: At $t = 0$ it is $900$.
+- Yes, after $2$ years :: After $2$ years it is $225$. ::: Took $450$ away twice instead of halving.
+- Yes, after $900$ years :: It is still positive then. ::: Took $1$ away each year instead of halving.
+- Yes, when $t = 0$ :: At $t = 0$ it is $900$. ::: Mixed up the start of the graph with a value of $0$.
+~plan Think about what one step does to a positive number: halving always leaves something.
 >> [[plot 0 8 0 1000 | fn 900*0.5^x | dots 0,900 1,450 2,225 3,112.5 4,56.25]] || The curve gets closer to the horizontal axis but never touches it.
 >> $900(0.5)^t > 0$ || Each step keeps half.
+~rule Exponential decay | $a = 900$, $r = 0.5$
+~check After ten years there is still $900 \div 1024$, about $0.88$.
 @@frq Basic | Read the model
 A phone's value is $V = 24000(0.8)^t$ baht.
 
 [[plot 0 10 0 26000 | fn 24000*0.8^x | xl years | yl value (baht)]]
 
 (a) [2] State the starting value and the yearly percent decrease.
+~plan The number in front is the start, and the number being raised tells what is kept each year.
 >> $24000$ baht || Read the value at $t = 0$. || A1
+~rule Zero exponent | $0.8^0 = 1$
 >> $20\%$ || Subtract the factor from $1$. || A1
+~rule Exponential decay | $0.8 = 1 - 0.2$
+~check A $20\%$ loss on $24000$ is $4800$, leaving $19200$ baht after a year.
 = $24000$ baht, $20\%$
 ?? 1-R(8,10)==R(1,5)
 (b) [1] Find the value after $2$ years.
+~plan The model already gives the value, so only the number of years is needed.
 >> $24000(0.8)^2 = 15360$ || Put $t = 2$ into the model. || A1
+~skip rule: substituting into the given model needs no rule
+~check One year at a time: $19200$, then $15360$.
 = $15360$ baht
 ?? 24000*R(8,10)**2==15360
 @@frq On-level | Medicine
 A body clears $30\%$ of a $200$ mg dose each hour.
 (a) [3] Write a model and find the amount after $3$ hours.
->> $m = 200(0.7)^t$ || $70\%$ remains each hour. || M1
+~plan The multiplier is what stays in the body each hour, not what leaves.
+>> $m = 200(0.7)^t$ || Let $m$ be the mg left after $t$ hours. $70\%$ remains each hour. || M1
+~rule Exponential decay | $a = 200$, $r = 0.3$
 >> $m = 200(0.7)^3$ || Put $t = 3$. || M1
 >> $68.6$ mg || Work out the value. || A1
->> [[plot 0 8 0 220 | fn 200*0.7^x | pt 0,200 ne (0, 200) | pt 3,68.6 ne (3, 68.6) | xl hours | yl amount (mg)]]
+>> [[plot 0 8 0 220 | fn 200*0.7^x | pt 0,200 ne (0, 200) | pt 3,68.6 ne (3, 68.6) | xl t (hours) | yl m (mg)]]
+~check Hour by hour the amount is $140$, $98$, $68.6$.
 = $68.6$ mg
 ?? 200*R(7,10)**3==R(686,10)
 @@frq Advanced | Half-life
 A sample of $96$ g halves every $5$ days.
 (a) [2] Write the mass after $d$ days.
->> $m = 96 \left(\dfrac12\right)^{d/5}$ || The exponent counts the half-lives. || A1
+~plan Every $5$ days is one halving, so the exponent counts the halvings.
+>> $m = 96 \left(\dfrac12\right)^{d/5}$ || Let $m$ be the grams left. The exponent counts the half-lives. || A1
+~rule Exponential function | $a = 96$, $b = \dfrac12$, exponent $\dfrac{d}{5}$
 >> Check: $d = 5$ gives $48$ g || Test one half-life. || A1
+~check Ten days is two halvings, taking $96$ g to $24$ g.
 = $m = 96(\tfrac12)^{d/5}$
 ?? 96*R(1,2)==48
 (b) [3] After how many days is the mass $6$ g?
+~plan Set the mass equal to $6$ and write the fraction you get as a power of one half.
 >> $\left(\dfrac12\right)^{d/5} = \dfrac{1}{16}$ || Divide by $96$. || M1
 >> $\dfrac{d}{5} = 4$ || Write $\tfrac{1}{16}$ as $\left(\tfrac12\right)^4$. || M1
+~rule Matching exponents | both sides have base $\dfrac12$
 >> $d = 20$ days || Multiply by $5$. || A1
->> [[plot 0 25 0 100 | fn 96*0.5^(x/5) | dots 0,96 5,48 10,24 15,12 | pt 20,6 ne (20, 6) | xl days | yl mass (g)]]
+>> [[plot 0 25 0 100 | fn 96*0.5^(x/5) | dots 0,96 5,48 10,24 15,12 | pt 20,6 ne (20, 6) | xl d (days) | yl m (g)]]
+~check Four halvings give $48, 24, 12, 6$.
 = $20$ days
 ?? 96*R(1,2)**4==6
 
@@ -324,56 +458,80 @@ A sequence with a common ratio behaves like an exponential function of the term 
 @@mcq Definition
 A sequence is geometric when
 * each term is the previous one times the same number :: That number is the common ratio.
-- each term differs by the same amount :: That is arithmetic.
-- every term is a square :: That is a different pattern.
-- the terms increase :: They may decrease or change sign.
->> $\dfrac{a_n}{a_{n-1}} = r$ || Recall the definition.
+- each term differs by the same amount :: That is arithmetic. ::: Described an arithmetic sequence.
+- every term is a square :: That is a different pattern. ::: Confused a pattern of squares with a constant multiplier.
+- the terms increase :: They may decrease or change sign. ::: Assumed a geometric sequence has to go up.
+~plan Geometric is about multiplying, in the way that arithmetic is about adding.
+>> $\dfrac{a_n}{a_{n-1}} = r$ || Call the $n$th term $a_n$ and the common ratio $r$.
+~rule Geometric sequence | the same $r$ at every step
+~check In $2, 6, 18$ each term is $3$ times the one before.
 @@mcq Key idea
 What is the common ratio of $81, -27, 9, -3$?
 * $-\dfrac13$ :: $-27 \div 81 = -\tfrac13$.
-- $-3$ :: Divide a term by the one before it.
-- $\dfrac13$ :: The signs alternate, so the ratio is negative.
-- $-54$ :: That is a difference.
->> $r = \dfrac{-27}{81} = -\dfrac13$ || Divide consecutive terms.
+- $-3$ :: Divide a term by the one before it. ::: Divided a term by the one after it.
+- $\dfrac13$ :: The signs alternate, so the ratio is negative. ::: Dropped the change of sign.
+- $-54$ :: That is a difference. ::: Subtracted instead of dividing.
+~plan Divide a term by the one before it, and keep the sign.
+>> $r = \dfrac{-27}{81} = -\dfrac13$ || Divide consecutive terms to get the ratio $r$.
+~rule Geometric sequence | $r = \dfrac{a_2}{a_1}$
+~check Going on from $9$, a factor of $-\dfrac13$ gives the last term, $-3$.
 ?? R(-27,81)==R(-1,3)
 @@mcq Common mistake
 For $3, 6, 12, \ldots$ a student writes $a_n = 3 \cdot 2^n$. What is wrong?
 * Then $a_1 = 6$; it should be $a_n = 3 \cdot 2^{n-1}$ :: The first term has no multiplications by $2$.
-- The ratio is $3$ :: The ratio is $2$.
-- It should be $3 + 2n$ :: That is arithmetic.
-- Nothing is wrong :: Test $n = 1$.
->> $a_n = a_1 r^{n-1}$ || Use the general term.
+- The ratio is $3$ :: The ratio is $2$. ::: Took the first term to be the ratio.
+- It should be $3 + 2n$ :: That is arithmetic. ::: Used adding in place of multiplying.
+- Nothing is wrong :: Test $n = 1$. ::: Did not test $n = 1$ in the student's expression.
+~plan Test the student's expression at $n = 1$. It should give the first term.
+>> $a_n = a_1 r^{n-1}$ || Use the general term, where $r$ is the ratio.
+~rule Geometric sequence | $a_1 = 3$, $r = 2$
+~check For $n = 1, 2, 3$ the expression $3 \cdot 2^{n-1}$ gives $3, 6, 12$.
 ?? 3*2**0==3
 @@frq Basic | Next terms
 The sequence is $4, 12, 36, \ldots$
 (a) [1] Find the common ratio.
->> $r = 3$ || Divide consecutive terms. || A1
+~plan Divide a term by the one before it.
+>> $r = 3$ || Divide consecutive terms. Call the common ratio $r$. || A1
+~rule Geometric sequence | $r = \dfrac{12}{4}$
+~check The third term over the second, $36 \div 12$, is also $3$.
 = $3$
 ?? R(12,4)==3
 (b) [2] Write the next two terms.
+~plan Keep multiplying by the common ratio.
 >> $108$ || Multiply $36$ by $3$. || A1
+~rule Geometric sequence | each term is $3$ times the one before
 >> $324$ || Multiply again. || A1
+~check Four steps from the first term: $4 \cdot 3^4 = 324$.
 = $108, 324$
 ?? 36*3==108 and 108*3==324
 @@frq On-level | The nth term
 The sequence is $160, 80, 40, \ldots$
 (a) [3] Write $a_n$ and find $a_7$.
->> $r = \dfrac12$ || Divide consecutive terms. || A1
+~plan Find the ratio, then use the general term with first term $160$.
+>> $r = \dfrac12$ || Divide consecutive terms. Call the common ratio $r$. || A1
 >> $a_n = 160 \left(\dfrac12\right)^{n-1}$ || Use $a_1 r^{n-1}$. || M1
+~rule Geometric sequence | $a_1 = 160$, $r = \dfrac12$
 >> $a_7 = 2.5$ || Put $n = 7$. || A1
->> [[plot 0 8 0 170 | dots 1,160 2,80 3,40 4,20 5,10 6,5 7,2.5 | xl n | yl term]] || Each term is half of the one before.
+>> [[plot 0 8 0 170 | dots 1,160 2,80 3,40 4,20 5,10 6,5 7,2.5 | pt 2,80 ne times r = ½ | xl n | yl term]] || Each term is half of the one before.
+~check Halving $160$ six times gives $80, 40, 20, 10, 5, 2.5$.
 = $a_n = 160(\tfrac12)^{n-1}$, $2.5$
 ?? 160*R(1,2)**6==R(5,2)
 @@frq Advanced | Find the ratio
 A geometric sequence with positive terms has $a_2 = 10$ and $a_4 = 90$.
 (a) [3] Find $r$ and $a_1$.
->> $r^2 = \dfrac{90}{10} = 9$ || Two steps separate the terms. || M1
+~plan Going from the second term to the fourth multiplies by the ratio twice.
+>> $r^2 = \dfrac{90}{10} = 9$ || Let $r$ be the common ratio. Two steps separate the terms. || M1
+~rule Geometric sequence | $a_4 = a_2 r^2$
 >> $r = 3$ || Take the positive root. || A1
 >> $a_1 = \dfrac{10}{3}$ || Step back once. || A1
+~check Three steps forward from $\dfrac{10}{3}$ give $\dfrac{10}{3} \times 27 = 90$.
 = $r = 3$, $a_1 = \tfrac{10}{3}$
 ?? R(10,3)*3==10 and R(10,3)*27==90
 (b) [2] Which is the first term above $500$?
+~plan The terms only grow, so carry on until one passes $500$.
 >> $a_5 = 270$ and $a_6 = 810$ || Continue the sequence. || M1
 >> The $6$th term || First value above $500$. || A1
+~skip rule: multiplying on by the ratio needs no new rule
+~check The fifth term, $270$, is still below $500$, so no earlier term can work.
 = $a_6 = 810$
 ?? R(10,3)*3**5==810

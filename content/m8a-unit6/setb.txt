@@ -1,20 +1,26 @@
 @@mcq 1 | Which equals
 Which is equal to $3\sqrt5$?
 * $\sqrt{45}$ :: $3\sqrt5 = \sqrt{9 \cdot 5}$.
-- $\sqrt{15}$ :: The $3$ has to be squared when it goes inside.
-- $\sqrt{35}$ :: The numbers are not put side by side.
-- $\sqrt{75}$ :: $75 = 25 \cdot 3$, so it is $5\sqrt3$.
+- $\sqrt{15}$ :: The $3$ has to be squared when it goes inside. ::: Took $\sqrt{15}$, which puts $3$ inside without squaring it.
+- $\sqrt{35}$ :: The numbers are not put side by side. ::: Wrote the two numbers side by side.
+- $\sqrt{75}$ :: $75 = 25 \cdot 3$, so it is $5\sqrt3$. ::: Squared the $5$ instead of the $3$.
+~plan To move a number inside a square root, it has to go in as its square.
 >> $3\sqrt5 = \sqrt{9}\sqrt5 = \sqrt{45}$ || Put the number inside as its square.
+~rule Product of roots | $3 = \sqrt9$
+~check On a calculator, $3$ times $2.236$ is $6.708$, and $\sqrt{45}$ gives the same.
 ?? 3*sqrt(5)==sqrt(45)
 @@shared 2 | b-expp-m
 @@shared 3 | b-quot-m
 @@mcq 4 | Radical form
 Which is $16^{-1/2}$?
 * $\dfrac14$ :: $16^{1/2} = 4$, and the minus sign gives one over it.
-- $-4$ :: A negative exponent does not make it negative.
-- $-8$ :: That is $16 \times (-\dfrac12)$.
-- $4$ :: The minus sign has been ignored.
+- $-4$ :: A negative exponent does not make it negative. ::: Made the answer negative.
+- $-8$ :: That is $16 \times (-\dfrac12)$. ::: Multiplied $16$ by $-\tfrac12$.
+- $4$ :: The minus sign has been ignored. ::: Took the root but ignored the minus sign.
+~plan Read the exponent in two parts: the minus sign means one over, and the half means square root.
 >> $16^{-1/2} = \dfrac{1}{\sqrt{16}} = \dfrac14$ || The negative sign means one over.
+~rule Negative exponent | $a = 16$, $n = \dfrac12$
+~check Multiplying by $16^{1/2} = 4$ gives $\dfrac14 \times 4 = 1$, as it should.
 ?? R(16)**R(-1,2)==R(1,4)
 @@mcq 5 | From a table
 Which function matches the table?
@@ -23,34 +29,46 @@ Which function matches the table?
 | $y$ ¦ $5$ ¦ $10$ ¦ $20$ |
 
 * $y = 5 \cdot 2^x$ :: It starts at $5$ and doubles.
-- $y = 2 \cdot 5^x$ :: This gives $2$ when $x = 0$.
-- $y = 5x + 5$ :: This gives $15$ when $x = 2$.
-- $y = 10^x$ :: This gives $1$ when $x = 0$.
->> $a = 5$ and $b = \dfrac{10}{5} = 2$ || Read the start and the multiplier.
+- $y = 2 \cdot 5^x$ :: This gives $2$ when $x = 0$. ::: Swapped the start value and the multiplier.
+- $y = 5x + 5$ :: This gives $15$ when $x = 2$. ::: Fitted a line to the first two columns.
+- $y = 10^x$ :: This gives $1$ when $x = 0$. ::: Used the second value as the base.
+~plan The value at $x = 0$ is the start, and neighboring values give the multiplier.
+>> $a = 5$ and $b = \dfrac{10}{5} = 2$ || Read the start $a$ and the multiplier $b$ in $y = ab^x$.
+~rule Exponential function | $a = 5$, $b = 2$
+~check The third column fits: $5 \cdot 2^2 = 20$.
 ?? 5*2**2==20
 @@mcq 6 | Percent growth
 A town's population follows $P = 4500(1.03)^t$. The yearly growth rate is
 * $3\%$ :: $1.03 - 1 = 0.03$.
-- $103\%$ :: The $1$ is the old amount.
-- $30\%$ :: $0.03$ is $3\%$.
-- $4500\%$ :: That is the starting population.
+- $103\%$ :: The $1$ is the old amount. ::: Gave the whole factor, not the increase.
+- $30\%$ :: $0.03$ is $3\%$. ::: Read $0.03$ as $30$ percent.
+- $4500\%$ :: That is the starting population. ::: Gave the starting number as a rate.
+~plan The factor is $1$ plus the rate, so look at what is above $1$.
 >> $1.03 = 1 + 0.03$ || The rate is the part above $1$.
+~rule Exponential growth | $1 + r = 1.03$
+~check In the first year $4500$ people gain $135$, which is $3\%$.
 ?? abs(1.03-1-0.03)<1e-12
 @@mcq 7 | Percent decay
 $y = 900(0.94)^t$ shows a yearly
 * decrease of $6\%$ :: $1 - 0.94 = 0.06$.
-- decrease of $94\%$ :: $94\%$ is what stays.
-- increase of $94\%$ :: The base is less than $1$.
-- decrease of $0.6\%$ :: $0.06$ is $6\%$.
+- decrease of $94\%$ :: $94\%$ is what stays. ::: Read the part kept as the part lost.
+- increase of $94\%$ :: The base is less than $1$. ::: Took a base below $1$ to mean growth.
+- decrease of $0.6\%$ :: $0.06$ is $6\%$. ::: Wrote $0.06$ as $0.6$ percent.
+~plan A base below $1$ means a loss, and its distance from $1$ is the rate.
 >> $1 - 0.94 = 0.06$ || The rate is what is taken from $1$.
+~rule Exponential decay | $1 - r = 0.94$
+~check In one year $900$ falls to $846$, a loss of $54$, which is $6\%$.
 ?? abs(1-0.94-0.06)<1e-12
 @@mcq 8 | Next term
 The next term of $2, -6, 18, -54, \ldots$ is
 * $162$ :: The ratio is $-3$.
-- $-162$ :: A negative times a negative is positive.
-- $108$ :: The ratio is $-3$, not $-2$.
-- $-90$ :: This adds the difference.
+- $-162$ :: A negative times a negative is positive. ::: Lost the change of sign that a negative ratio makes.
+- $108$ :: The ratio is $-3$, not $-2$. ::: Multiplied by $-2$ instead of $-3$.
+- $-90$ :: This adds the difference. ::: Added a difference instead of multiplying.
+~plan Find the ratio, then multiply the last term by it.
 >> $-54 \times (-3) = 162$ || Multiply by the common ratio.
+~rule Geometric sequence | $r = \dfrac{-6}{2} = -3$
+~check The signs alternate, so the term after $-54$ is positive.
 ?? -54*-3==162
 @@frq 1 | On-level | A rectangle
 A rectangle is $\sqrt{27}$ cm by $\sqrt{12}$ cm.
@@ -58,46 +76,73 @@ A rectangle is $\sqrt{27}$ cm by $\sqrt{12}$ cm.
 [[geo auto 220 130 | poly 0,0 5.2,0 5.2,3.46 0,3.46 | side 5.2,0 0,0 √27 | side 0,3.46 0,0 √12]]
 
 (a) [2] Find its perimeter in simplest radical form.
+~plan Simplify the two sides first. They turn out to be like radicals.
 >> $2(3\sqrt3 + 2\sqrt3)$ || Simplify both radicals. || M1
+~rule Product of roots | $27 = 9 \cdot 3$ and $12 = 4 \cdot 3$
 >> $10\sqrt3$ cm || Add like radicals and double. || A1
+~rule Like radicals | $p = 3$, $q = 2$
+~check The sides are about $5.20$ and $3.46$ cm, giving about $17.3$ cm around.
 = $10\sqrt3$ cm
 ?? abs(2*(sqrt(27)+sqrt(12))-10*sqrt(3))<1e-9
 (b) [2] Find its area.
+~plan Area is length times width, and the two roots can share one root.
 >> $\sqrt{27} \times \sqrt{12} = \sqrt{324}$ || Multiply the sides. || M1
+~rule Product of roots | $27 \times 12 = 324$
 >> $18$ cm² || Take the square root. || A1
+~check With the simpler sides, $3\sqrt3 \times 2\sqrt3 = 6 \times 3 = 18$.
 = $18$ cm²
 ?? sqrt(27)*sqrt(12)==18
 @@frq 2 | On-level | Volume of a box
 A cube has side $3a^2$.
 (a) [2] Write its volume.
+~plan A cube's volume uses its side three times.
 >> $(3a^2)^3$ || Volume is side cubed. || M1
+~rule Box volume | length, width and height are all $3a^2$
 >> $27a^6$ || Raise each factor to the power. || A1
+~rule Power of a product | $3^3 = 27$ and $(a^2)^3 = a^6$
+~check At $a = 1$ the side is $3$ and the volume is $27$.
 = $27a^6$
 ?? expand((3*x**2)**3)==27*x**6
 (b) [2] For what $a$ is the volume $27 \times 2^6$?
+~plan Set your volume equal to the given one and compare the powers.
 >> $27a^6 = 27 \times 2^6$ || Set the volume equal. || M1
 >> $a = 2$ || Divide by $27$; both sides are sixth powers. || A1
+~rule Solving with even powers | the sixth power gives $\pm 2$, and a side is positive
+~check With $a = 2$ the side is $12$, and $12^3 = 1728 = 27 \times 64$.
 = $a = 2$
 ?? 27*2**6==27*2**6
 @@frq 3 | On-level | Fraction of a power
 (a) [3] Simplify $\dfrac{(2m)^{-2} m^5}{m^{-1}}$ with positive exponents.
+~plan Clear the negative power on the bracket first, then collect the powers of $m$.
 >> $(2m)^{-2} = \dfrac{1}{4m^2}$ || Move the negative power to the bottom. || M1
+~rule Negative exponent | $a = 2m$, $n = 2$
 >> $\dfrac14 m^{-2 + 5 + 1}$ || Add and subtract the exponents. || A1
+~rule Quotient rule | dividing by $m^{-1}$ subtracts $-1$
 >> $\dfrac{m^4}{4}$ || Work out the exponent. || A1
+~check Try $m = 2$: the top is $\dfrac{1}{16} \times 32 = 2$, and $2 \div \dfrac12 = 4$, which is $\dfrac{2^4}{4}$.
 = $\dfrac{m^4}{4}$
 ?? expand((2*x)**-2*x**5/x**-1 - x**4/4)==0
 (b) [1] Write $\dfrac{1}{49}$ as a power of $7$.
+~plan $49$ is a power of $7$, and one over a power has a negative exponent.
 >> $7^{-2}$ || $49 = 7^2$. || A1
+~rule Negative exponent | $a = 7$, $n = 2$
+~check Since $7^2$ is $49$, the answer times $49$ comes to $1$.
 = $7^{-2}$
 ?? R(7)**-2==R(1,49)
 @@frq 4 | On-level | A rule with radicals
 (a) [2] Write $y^{2/3}$ in radical form.
+~plan The $3$ underneath becomes the root, and the $2$ on top stays a power.
 >> The bottom is the root and the top is the power || Use $a^{m/n} = \sqrt[n]{a^m}$. || M1
+~rule Rational exponent | $a = y$, $m = 2$, $n = 3$
 >> $\sqrt[3]{y^2}$ || Write it. || A1
+~check Take $y = 8$: squaring the cube root gives $2^2 = 4$, and $\sqrt[3]{64} = 4$ too.
 = $\sqrt[3]{y^2}$
 (b) [2] Find $y^{2/3}$ when $y = 125$.
+~plan Take the cube root first and then square, to keep the numbers small.
 >> $(\sqrt[3]{125})^2 = 5^2$ || Take the cube root, then square. || M1
+~rule Rational exponent | $a = 125$, $m = 2$, $n = 3$
 >> $25$ || Work out the power. || A1
+~check Going the other way, $25^{3/2} = 5^3 = 125$.
 = $25$
 ?? R(125)**R(2,3)==25
 @@frq 5 | On-level | A graph
@@ -106,74 +151,115 @@ The graph of an exponential function $y = a b^x$ is shown.
 [[plot -1 4 -1 18 | grid | fn 2*2^x ; -1 3 | @ 0,2 2,8]]
 
 (a) [2] Find $a$ and $b$.
+~plan Two marked points are enough, and the one at $x = 0$ gives $a$ directly.
 >> $a = 2$ from $(0, 2)$ || The value at $x = 0$ is $a$. || A1
+~rule Exponential function | $x = 0$ gives $y = a$
 >> $b^2 = \dfrac{8}{2} = 4$, so $b = 2$ || Use the point $(2, 8)$. || A1
+~check At $x = 1$ this gives $4$, which lies on the curve between the two marked points.
 = $a = 2$, $b = 2$
 ?? 2*2**2==8
 (b) [2] Find $y$ when $x = 5$.
+~plan Put the value of $x$ into the function you found.
 >> $2 \cdot 2^5$ || Substitute $x = 5$. || M1
 >> $64$ || Work out the value. || A1
+~rule Product rule | $2^1 \cdot 2^5 = 2^6$
+~check Keep doubling from $(2, 8)$: $16$, $32$, $64$.
 = $64$
 ?? 2*2**5==64
 @@frq 6 | On-level | Followers
 A page has $600$ followers and grows by $50\%$ each month.
 (a) [2] Write the number of followers after $m$ months.
+~plan A $50\%$ rise each month is the same multiplier every time.
 >> Multiplier $1.5$ || $100\% + 50\%$. || M1
->> $F = 600 (1.5)^m$ || Use the growth model. || A1
+>> $F = 600 (1.5)^m$ || Let $F$ be the number of followers after $m$ months. || A1
+~rule Exponential growth | $a = 600$, $r = 0.5$, with time $m$ months
+~check After one month there are $600 + 300 = 900$.
 = $F = 600(1.5)^m$
 (b) [2] After how many whole months is it more than $2000$?
+~plan Only whole months count, so test values until the total passes $2000$.
 >> $600(1.5)^3 = 2025$ || Test values of $m$. || M1
 >> $3$ months || $m = 2$ gives only $1350$. || A1
+~skip rule: testing whole values needs no rule
+~check Month by month the followers are $900$, $1350$, $2025$.
 = $3$ months
 ?? 600*1.5**3==2025 and 600*1.5**2==1350
 @@frq 7 | On-level | A medicine
 A dose of $80$ mg of medicine in the body halves every $4$ hours.
 (a) [2] Write the amount $A$ after $p$ four-hour periods.
+~plan One period is one halving, so the exponent is the number of periods.
 >> Each period multiplies by $\dfrac12$ || Halving means factor $0.5$. || M1
 >> $A = 80 \left(\dfrac12\right)^p$ || Use $y = a b^x$. || A1
+~rule Exponential function | $a = 80$, $b = \dfrac12$
+~check After one period, $p = 1$, there is $40$ mg.
 = $A = 80 (0.5)^p$
 (b) [2] How much is left after $16$ hours?
+~plan Turn the hours into periods before substituting.
 >> $p = 16 \div 4 = 4$ || Count the periods. || M1
 >> $80 \times \dfrac{1}{16} = 5$ mg || Substitute $p = 4$. || A1
+~skip rule: substituting into the model needs no rule
+~check Halving four times gives $40, 20, 10, 5$.
 = $5$ mg
 ?? 80*R(1,2)**4==5
 @@frq 8 | On-level | A sequence term
 A geometric sequence has $a_2 = 20$ and $a_4 = 5$, with positive terms.
 (a) [2] Find the common ratio.
->> $\dfrac{a_4}{a_2} = r^2 = \dfrac14$ || Two steps from $a_2$ to $a_4$. || M1
+~plan Two steps of the ratio take the second term to the fourth.
+>> $\dfrac{a_4}{a_2} = r^2 = \dfrac14$ || Let $r$ be the common ratio. It is used twice from $a_2$ to $a_4$. || M1
+~rule Geometric sequence | $a_4 = a_2 r^2$
 >> $r = \dfrac12$ || Terms are positive. || A1
+~check Halving twice takes $20$ to $10$ and then $5$.
 = $r = \dfrac12$
 ?? R(1,2)**2==R(5,20)
 (b) [2] Find $a_1$ and $a_6$.
+~plan Divide by the ratio to go back, and multiply by it to go forward.
 >> $a_1 = 20 \div \dfrac12 = 40$ || Go one step back. || A1
+~rule Geometric sequence | $a_1 = a_2 \div r$
 >> $a_6 = 5 \times \dfrac14 = \dfrac54$ || Go two steps on from $a_4$. || A1
+~check Five halvings of $40$ give $\dfrac{40}{32} = \dfrac54$.
 = $40$ and $\dfrac54$
 ?? 40*R(1,2)**5==R(5,4)
 @@frq 5,7 | Multistage | A used car
 A car costs $600\,000$ baht. Its value falls by $10\%$ each year.
 (a) [2] Write the value after $t$ years.
->> $V = 600000 (0.9)^t$ || Ninety percent remains each year. || M1
->> model written || $a = 600000$, $b = 0.9$. || A1
+~plan A $10\%$ loss each year leaves $90\%$, and that is the multiplier.
+>> $V = 600000 (0.9)^t$ || Let $V$ be the value in baht after $t$ years. $90\%$ remains each year. || M1
+~rule Exponential decay | $a = 600000$, $r = 0.1$
+>> Start $600000$, multiplier $0.9$ || Name the two numbers in the model. || A1
+~check At $t = 1$ the car is worth $540\,000$ baht.
 = $V = 600000(0.9)^t$
 (b) [2] Find the value after $3$ years.
+~plan Three years means three multiplications by the same factor.
 >> $600000 \times 0.729$ || $0.9^3 = 0.729$. || M1
 >> $437\,400$ baht || Multiply. || A1
+~skip rule: substituting into the model needs no rule
+~check Take off a tenth each time: $60\,000$, then $54\,000$, then $48\,600$, leaving $437\,400$.
 = $437\,400$ baht
 ?? abs(600000*0.9**3-437400)<1e-6
 (c) [2] A second model says the value falls by $60\,000$ each year. Which model gives the higher value after $5$ years?
+~plan Work out both models at $t = 5$ and compare.
 >> Exponential $\approx 354\,294$, linear $300\,000$ || Work out both at $t = 5$. || M1
 >> The exponential model || Its yearly fall gets smaller. || R1
+~skip rule: substituting into two models needs no rule
+~check In year $5$ the exponential model loses about $39\,000$ baht, well under $60\,000$.
 = the exponential model
 ?? abs(600000*0.9**5-354294)<1
 @@frq 4,2 | Multistage | Cube side
 A cube has a volume of $2^{9}$ cm³.
 (a) [2] Find its side length.
+~plan The side is the cube root of the volume, and with a power of $2$ that is easy.
+>> [[solid box 3 3 3 | w s]] || Let $s$ be the side length in cm.
 >> $s = (2^9)^{1/3}$ || Cube root of the volume. || M1
+~rule Rational exponent | $a^{1/3} = \sqrt[3]{a}$
 >> $s = 2^3 = 8$ cm || Multiply the exponents. || A1
+~rule Power of a power | $9 \times \dfrac13 = 3$
+~check A cube $8$ cm on each edge holds $512$ cm³, which is $2^9$.
 = $8$ cm
 ?? (2**9)**R(1,3)==8
 (b) [2] Find its total surface area as a power of $2$ times $3$.
+~plan A cube has six equal square faces.
 >> $6 \times (2^3)^2$ || Six square faces. || M1
 >> $3 \times 2^7$ cm² || $6 = 3 \times 2$. || A1
+~rule Product rule | $2^1 \cdot 2^6 = 2^7$
+~check As numbers, $6 \times 64$ and $3 \times 128$ are both $384$.
 = $3 \times 2^7$
 ?? 6*64==3*2**7

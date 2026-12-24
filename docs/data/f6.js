@@ -330,7 +330,8 @@ window.UNITS.f6={
       {
        "t": "$75$",
        "fb": "A square root is not half.",
-       "ok": false
+       "ok": false,
+       "y": "Halved $150$ instead of taking a root."
       },
       {
        "t": "$5\\sqrt6$",
@@ -340,18 +341,34 @@ window.UNITS.f6={
       {
        "t": "$25\\sqrt6$",
        "fb": "Take the root of $25$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved $25$ outside without taking its root."
       },
       {
        "t": "$6\\sqrt5$",
        "fb": "$36 \\times 5$ is $180$.",
-       "ok": false
+       "ok": false,
+       "y": "Used $36 \\times 5$, which is $180$, not $150$."
       }
      ],
      "sol": [
       {
+       "p": "A radical simplifies when the number inside has a square factor, so look for the largest one."
+      },
+      {
        "w": "$\\sqrt{150} = \\sqrt{25} \\cdot \\sqrt6 = 5\\sqrt6$",
-       "r": "Use the largest square factor."
+       "r": "Use the largest square factor.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$150 = 25 \\times 6$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "Squaring goes back: $(5\\sqrt6)^2 = 25 \\times 6 = 150$."
       }
      ],
      "marks": 1
@@ -369,14 +386,36 @@ window.UNITS.f6={
        "text": "Simplify $\\sqrt{\\dfrac{11}{49}}$ and $\\sqrt{45x^2}$ for $x \\ge 0$.",
        "sol": [
         {
+         "p": "A root of a fraction splits into top and bottom, and a square factor inside a product can come out."
+        },
+        {
          "w": "$\\dfrac{\\sqrt{11}}{7}$",
          "r": "Take the root of top and bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$a = 11$, $b = 49$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$3x\\sqrt5$",
          "r": "Split $45x^2$ as $9x^2 \\cdot 5$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$45x^2 = 9x^2 \\cdot 5$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "At $x = 2$: $\\sqrt{180}$ and $6\\sqrt5$ are both about $13.4$."
         }
        ],
        "ans": "$\\dfrac{\\sqrt{11}}{7}$, $3x\\sqrt5$"
@@ -387,9 +426,20 @@ window.UNITS.f6={
        "text": "Simplify $\\dfrac{-12 - \\sqrt{72}}{6}$.",
        "sol": [
         {
+         "p": "The radical hides a square factor. Pull it out first, so that the whole fraction can be reduced."
+        },
+        {
          "w": "$\\sqrt{72} = 6\\sqrt2$",
          "r": "Pull out the square factor $36$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$72 = 36 \\times 2$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$\\dfrac{-12 - 6\\sqrt2}{6}$",
@@ -399,7 +449,18 @@ window.UNITS.f6={
         {
          "w": "$-2 - \\sqrt2$",
          "r": "Divide both terms by $6$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting a fraction",
+           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+           "both terms on top are divided by $6$"
+          ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
+        },
+        {
+         "k": "As decimals, $(-12 - 8.485) \\div 6$ and $-2 - 1.414$ are both about $-3.41$."
         }
        ],
        "ans": "$-2 - \\sqrt2$"
@@ -766,7 +827,8 @@ window.UNITS.f6={
       {
        "t": "$\\dfrac{5}{k^2}$",
        "fb": "The $5$ is inside the bracket too.",
-       "ok": false
+       "ok": false,
+       "y": "Left the $5$ on top, outside the reciprocal."
       },
       {
        "t": "$\\dfrac{1}{25k^2}$",
@@ -776,18 +838,34 @@ window.UNITS.f6={
       {
        "t": "$\\dfrac{1}{5k^2}$",
        "fb": "Square the $5$ as well.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the $k$ but not the $5$."
       },
       {
        "t": "$-25k^2$",
        "fb": "A negative exponent does not make a negative number.",
-       "ok": false
+       "ok": false,
+       "y": "Read the minus sign in the exponent as a negative number."
       }
      ],
      "sol": [
       {
+       "p": "The negative exponent belongs to the whole bracket, so turn the bracket over before squaring."
+      },
+      {
        "w": "$(5k)^{-2} = \\dfrac{1}{(5k)^2} = \\dfrac{1}{25k^2}$",
-       "r": "Turn the negative exponent into a reciprocal."
+       "r": "Turn the negative exponent into a reciprocal.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 5k$, $n = 2$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "At $k = 1$ both sides give $\\dfrac{1}{25}$."
       }
      ],
      "marks": 1
@@ -805,19 +883,41 @@ window.UNITS.f6={
        "text": "Simplify $\\left(\\dfrac{2a^3}{b}\\right)^4$.",
        "sol": [
         {
+         "p": "A power outside a fraction reaches every factor on the top and on the bottom."
+        },
+        {
          "w": "$\\dfrac{(2a^3)^4}{b^4}$",
          "r": "Raise top and bottom to the power $4$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a quotient",
+           "$\\left(\\dfrac{a}{b}\\right)^n = \\dfrac{a^n}{b^n}$",
+           "the top is $2a^3$, the bottom is $b$, and $n = 4$"
+          ]
+         ],
+         "y": "The fraction is used as a factor $n$ times, so the tops multiply together and so do the bottoms."
         },
         {
          "w": "$\\dfrac{16a^{12}}{b^4}$",
          "r": "Raise each factor on top.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$(a^3)^4 = a^{12}$, and $2^4 = 16$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "Valid for $b \\ne 0$",
          "r": "The denominator cannot be zero.",
          "m": "R1"
+        },
+        {
+         "k": "At $a = 1$, $b = 2$ the question and the answer both equal $1$."
         }
        ],
        "ans": "$\\dfrac{16a^{12}}{b^4}$"
@@ -828,9 +928,20 @@ window.UNITS.f6={
        "text": "Simplify $\\dfrac{14x^5y^2}{7x^2y^6}$ with positive exponents.",
        "sol": [
         {
+         "p": "Deal with the numbers, the powers of $x$ and the powers of $y$ separately."
+        },
+        {
          "w": "$2 x^{5-2} y^{2-6}$",
          "r": "Divide the numbers and subtract the exponents.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "for $x$: $5 - 2$; for $y$: $2 - 6$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$2x^3 y^{-4}$",
@@ -840,7 +951,18 @@ window.UNITS.f6={
         {
          "w": "$\\dfrac{2x^3}{y^4}$",
          "r": "Move the negative exponent down.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$y^{-4} = \\dfrac{1}{y^4}$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "k": "With $x = 1$ and $y = 2$, the question gives $\\dfrac{56}{448} = \\dfrac18$ and so does $\\dfrac{2}{16}$."
         }
        ],
        "ans": "$\\dfrac{2x^3}{y^4}$"
@@ -1231,9 +1353,20 @@ window.UNITS.f6={
        "text": "Evaluate $5^{-2} \\cdot 5^{0} \\cdot 5^{4}$.",
        "sol": [
         {
+         "p": "All three powers share the base $5$, so combine the exponents before doing any arithmetic."
+        },
+        {
          "w": "$5^{-2 + 0 + 4} = 5^2$",
          "r": "Add the exponents.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$a = 5$, exponents $-2$, $0$ and $4$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$25$",
@@ -1242,8 +1375,19 @@ window.UNITS.f6={
         },
         {
          "w": "$5^0 = 1$ does not change the value",
-         "r": "State the zero exponent rule.",
-         "m": "R1"
+         "r": "State what the zero exponent does.",
+         "m": "R1",
+         "rules": [
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           "$a = 5$"
+          ]
+         ],
+         "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+        },
+        {
+         "k": "One at a time: $\\dfrac{1}{25} \\times 1 \\times 625 = 25$."
         }
        ],
        "ans": "$25$"
@@ -1254,14 +1398,36 @@ window.UNITS.f6={
        "text": "Find $n$ if $\\dfrac{3^{n}}{3^{4}} = \\dfrac19$.",
        "sol": [
         {
+         "p": "Write both sides with base $3$. Then only the exponents need to agree."
+        },
+        {
          "w": "$3^{n - 4} = 3^{-2}$",
          "r": "Write both sides as powers of $3$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$a = 3$, with exponents $n$ and $4$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$n = 2$",
          "r": "Match the exponents.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "$n - 4 = -2$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "k": "With $n = 2$ the left side is $\\dfrac{9}{81}$, which is $\\dfrac19$."
         }
        ],
        "ans": "$n = 2$"
@@ -1294,17 +1460,20 @@ window.UNITS.f6={
       {
        "t": "$a$ divided by $n$",
        "fb": "An exponent is not a division.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the exponent as a divisor."
       },
       {
        "t": "$a$ to the power $n$",
        "fb": "That is $a^n$.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the fraction and kept $n$ as the exponent."
       },
       {
        "t": "$\\dfrac{1}{a^n}$",
        "fb": "That is $a^{-n}$.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a fraction exponent with a negative one."
       },
       {
        "t": "the $n$th root of $a$",
@@ -1314,8 +1483,22 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "p": "Ask what happens when $a^{1/n}$ is raised to the power $n$."
+      },
+      {
        "w": "$(a^{1/n})^n = a^1$",
-       "r": "Use the power of a power rule."
+       "r": "Use the power of a power rule.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "the exponents are $\\dfrac1n$ and $n$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "With $n = 2$: $9^{1/2} = 3$, the square root of $9$."
       }
      ],
      "marks": 1
@@ -1334,23 +1517,40 @@ window.UNITS.f6={
       {
        "t": "$9$",
        "fb": "That is $81^{1/2}$.",
-       "ok": false
+       "ok": false,
+       "y": "Took $81^{1/2}$ in place of $81^{3/4}$."
       },
       {
        "t": "$60.75$",
        "fb": "Cube the root, do not multiply by $3$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $81$ by $\\tfrac34$."
       },
       {
        "t": "$243$",
        "fb": "Take the fourth root first.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $81$ by $3$ without taking a root."
       }
      ],
      "sol": [
       {
+       "p": "In $\\tfrac34$ the $4$ names a root and the $3$ a power. Taking the root first keeps the numbers small."
+      },
+      {
        "w": "$(\\sqrt[4]{81})^3 = 3^3 = 27$",
-       "r": "Take the root, then the power."
+       "r": "Take the root, then the power.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 81$, $m = 3$, $n = 4$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "k": "Raising $27$ to the fourth power and $81$ to the third both give $531441$."
       }
      ],
      "marks": 1
@@ -1364,17 +1564,20 @@ window.UNITS.f6={
       {
        "t": "It means $3 \\times 125$",
        "fb": "Exponents do not multiply that way.",
-       "ok": false
+       "ok": false,
+       "y": "Read the exponent as a multiplication."
       },
       {
        "t": "It means $125 - 3$",
        "fb": "Exponents do not subtract.",
-       "ok": false
+       "ok": false,
+       "y": "Read the exponent as a subtraction."
       },
       {
        "t": "Nothing is wrong",
        "fb": "Check: $\\left(\\tfrac{125}{3}\\right)^3 \\ne 125$.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted dividing by $3$ as if it were a cube root."
       },
       {
        "t": "The exponent $\\tfrac13$ means the cube root, so it is $5$",
@@ -1384,8 +1587,22 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "p": "A fraction exponent is a root, so find the number that cubes to $125$."
+      },
+      {
        "w": "$\\sqrt[3]{125} = 5$",
-       "r": "Read the fraction as a root."
+       "r": "Read the fraction as a root.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 125$, $m = 1$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "k": "Cubing goes back: $5^3 = 125$."
       }
      ],
      "marks": 1
@@ -1403,14 +1620,36 @@ window.UNITS.f6={
        "text": "Evaluate $144^{1/2}$ and $1296^{1/4}$.",
        "sol": [
         {
+         "p": "Each fraction exponent names a root: $\\tfrac12$ a square root and $\\tfrac14$ a fourth root."
+        },
+        {
          "w": "$12$",
          "r": "Square root of $144$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$144^{1/2} = \\sqrt{144}$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$6$",
          "r": "Fourth root of $1296$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$6^4 = 1296$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "Squaring goes back: $12^2 = 144$, and $(6^2)^2 = 36^2 = 1296$."
         }
        ],
        "ans": "$12$ and $6$"
@@ -1421,9 +1660,23 @@ window.UNITS.f6={
        "text": "Write $\\sqrt[3]{x}$ with a rational exponent.",
        "sol": [
         {
+         "p": "Turn the root into a power: the index of the root goes underneath."
+        },
+        {
          "w": "$x^{1/3}$",
          "r": "The index becomes the denominator.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$m = 1$, $n = 3$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+        },
+        {
+         "k": "Cubing gives back $x$: $(x^{1/3})^3 = x$."
         }
        ],
        "ans": "$x^{1/3}$"
@@ -1444,14 +1697,28 @@ window.UNITS.f6={
        "text": "Evaluate $4^{5/2}$.",
        "sol": [
         {
+         "p": "The $2$ underneath is a square root, which is easy to take first. Then raise to the fifth power."
+        },
+        {
          "w": "$(\\sqrt4)^5 = 2^5$",
          "r": "Take the square root first.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = 4$, $m = 5$, $n = 2$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$32$",
          "r": "Work out the power.",
          "m": "A1"
+        },
+        {
+         "k": "Squaring the answer gives $1024$, which is $4^5$."
         }
        ],
        "ans": "$32$"
@@ -1462,19 +1729,41 @@ window.UNITS.f6={
        "text": "Evaluate $\\left(\\dfrac{8}{27}\\right)^{-2/3}$.",
        "sol": [
         {
+         "p": "Read the exponent in three moves: the minus sign, then the $3$ underneath, then the $2$ on top."
+        },
+        {
          "w": "$\\left(\\dfrac{27}{8}\\right)^{2/3}$",
          "r": "A negative exponent takes the reciprocal.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = \\dfrac{8}{27}$, $n = \\dfrac23$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "w": "$\\left(\\dfrac{3}{2}\\right)^2$",
          "r": "Take the cube root of top and bottom.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$\\sqrt[3]{27} = 3$ and $\\sqrt[3]{8} = 2$"
+          ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$\\dfrac94$",
          "r": "Square the result.",
          "m": "A1"
+        },
+        {
+         "k": "Cubing $\\dfrac94$ gives $\\dfrac{729}{64}$, which is $\\left(\\dfrac{27}{8}\\right)^2$."
         }
        ],
        "ans": "$\\dfrac94$"
@@ -1495,6 +1784,9 @@ window.UNITS.f6={
        "text": "Find $s$ when $A = 294$ cm².",
        "sol": [
         {
+         "p": "The side is given in terms of the surface area. Substitute, then read the power $\\tfrac12$ as a square root."
+        },
+        {
          "w": "$\\dfrac{294}{6} = 49$",
          "r": "Substitute and divide.",
          "m": "M1"
@@ -1502,12 +1794,23 @@ window.UNITS.f6={
         {
          "w": "$s = 49^{1/2}$",
          "r": "Write it as a root.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$49^{1/2} = \\sqrt{49}$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$s = 7$ cm",
          "r": "Since $7^2 = 49$.",
          "m": "A1"
+        },
+        {
+         "k": "Six faces of $49$ cm² make $294$ cm²."
         }
        ],
        "ans": "$7$ cm"
@@ -1518,14 +1821,28 @@ window.UNITS.f6={
        "text": "Simplify $x^{1/2} \\cdot x^{3/2}$ for $x > 0$.",
        "sol": [
         {
+         "p": "The bases match, so add the two fraction exponents."
+        },
+        {
          "w": "$x^{1/2 + 3/2}$",
          "r": "Add the exponents.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$a = x$, exponents $\\dfrac12$ and $\\dfrac32$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$x^2$",
          "r": "Work out the sum.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 4$: $2 \\times 8 = 16$, which is $4^2$."
         }
        ],
        "ans": "$x^2$"
@@ -1559,12 +1876,14 @@ window.UNITS.f6={
       {
        "t": "the slope",
        "fb": "Exponential graphs are curves.",
-       "ok": false
+       "ok": false,
+       "y": "Borrowed the idea of slope from lines."
       },
       {
        "t": "the $x$-intercept",
        "fb": "The graph never reaches $y = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the two intercepts."
       },
       {
        "t": "the value when $x = 0$",
@@ -1574,17 +1893,32 @@ window.UNITS.f6={
       {
        "t": "the growth factor",
        "fb": "That is $b$.",
-       "ok": false
+       "ok": false,
+       "y": "Named $b$ in place of $a$."
       }
      ],
      "sol": [
+      {
+       "p": "Put $x = 0$ into the form and see what is left."
+      },
       {
        "f": "[[plot -3 4 -1 13 | fn 3*1.5^x | pt 0,3 se (0, 3)]]",
        "c": "An example with a = 3: the graph crosses the y-axis at 3."
       },
       {
        "w": "$y(0) = a b^0 = a$",
-       "r": "Put $x = 0$."
+       "r": "Put $x = 0$.",
+       "rules": [
+        [
+         "Exponential function",
+         "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+         "at $x = 0$"
+        ]
+       ],
+       "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+      },
+      {
+       "k": "In $y = 3 \\cdot 1.5^x$ the value at $x = 0$ is $3$."
       }
      ],
      "marks": 1
@@ -1598,7 +1932,8 @@ window.UNITS.f6={
       {
        "t": "$5, 5, 5, 5$",
        "fb": "This is constant.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a constant list, where nothing grows."
       },
       {
        "t": "$3, 6, 12, 24$",
@@ -1608,22 +1943,38 @@ window.UNITS.f6={
       {
        "t": "$3, 6, 9, 12$",
        "fb": "The differences are constant, so it is linear.",
-       "ok": false
+       "ok": false,
+       "y": "Chose equal differences, which make a line."
       },
       {
        "t": "$1, 4, 9, 16$",
        "fb": "These are squares.",
-       "ok": false
+       "ok": false,
+       "y": "Chose square numbers, whose ratios change."
       }
      ],
      "sol": [
+      {
+       "p": "Exponential means multiplying by the same number each step, so compare neighbors by dividing."
+      },
       {
        "f": "[[plot 0 5 0 26 | dots 1,3 2,6 3,12 4,24 | fd 1.5*2^x]]",
        "c": "Each value is twice the one before."
       },
       {
        "w": "Ratios $2, 2, 2$",
-       "r": "Compare consecutive terms by dividing."
+       "r": "Compare consecutive terms by dividing.",
+       "rules": [
+        [
+         "Exponential function",
+         "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+         "the multiplier is $b = 2$"
+        ]
+       ],
+       "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+      },
+      {
+       "k": "Starting at $3$ and doubling three times gives $24$."
       }
      ],
      "marks": 1
@@ -1637,12 +1988,14 @@ window.UNITS.f6={
       {
        "t": "They are equal when $x$ is positive",
        "fb": "At $x = 2$ they differ.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed they agree without testing a value such as $x = 2$."
       },
       {
        "t": "It should be $5^x$",
        "fb": "Adding the bases is not a rule.",
-       "ok": false
+       "ok": false,
+       "y": "Added the bases, which no exponent rule allows."
       },
       {
        "t": "The power applies to $3$ only, not to $2$",
@@ -1652,10 +2005,14 @@ window.UNITS.f6={
       {
        "t": "Nothing is wrong",
        "fb": "The order of operations does the power first.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $2$ by $3$ before taking the power."
       }
      ],
      "sol": [
+      {
+       "p": "One test value is enough to show that two expressions differ."
+      },
       {
        "f": "[[plot -2 3 -1 20 | fn 2*3^x | fd 6^x | pt 1,6 e (1, 6)]]",
        "c": "The two graphs meet only at x = 1. The solid curve is 2 · 3ˣ."
@@ -1663,6 +2020,9 @@ window.UNITS.f6={
       {
        "w": "$2 \\cdot 3^2 = 18 \\ne 36$",
        "r": "Test a value."
+      },
+      {
+       "k": "At $x = 1$ both give $6$, so a second value was needed."
       }
      ],
      "marks": 1
@@ -1680,14 +2040,28 @@ window.UNITS.f6={
        "text": "Find $f(0)$ and $f(4)$.",
        "sol": [
         {
+         "p": "Substitute each input, taking the power before multiplying by $3$."
+        },
+        {
          "w": "$f(0) = 3$",
          "r": "Since $2^0 = 1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           "$a = 2$"
+          ]
+         ],
+         "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
         },
         {
          "w": "$f(4) = 3 \\cdot 16 = 48$",
          "r": "Work out the power first.",
          "m": "A1"
+        },
+        {
+         "k": "Doubling $3$ four times gives $6, 12, 24, 48$."
         }
        ],
        "ans": "$3$ and $48$"
@@ -1698,13 +2072,27 @@ window.UNITS.f6={
        "text": "Find $f(-1)$.",
        "sol": [
         {
+         "p": "A negative input gives a negative exponent, which means one over the power."
+        },
+        {
          "w": "$3 \\cdot \\dfrac12 = \\dfrac32$",
          "r": "Use the negative exponent rule.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$2^{-1} = \\dfrac12$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "f": "[[plot -3 5 -4 52 | fn 3*2^x | pt -1,1.5 nw (−1, 1.5) | pt 0,3 e (0, 3) | pt 4,48 w (4, 48)]]",
          "c": ""
+        },
+        {
+         "k": "Doubling $\\dfrac32$ gives back $f(0) = 3$."
         }
        ],
        "ans": "$\\dfrac32$"
@@ -1725,9 +2113,20 @@ window.UNITS.f6={
        "text": "Write the rule and find $y$ at $x = 5$.",
        "sol": [
         {
+         "p": "The first column gives the start, and dividing neighboring $y$-values gives the multiplier."
+        },
+        {
          "w": "$a = 80$ and $b = \\dfrac{40}{80} = \\dfrac12$",
-         "r": "Read the start and the ratio.",
-         "m": "M1"
+         "r": "Let $a$ be the starting value and $b$ the multiplier in $y = ab^x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential function",
+           "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+           "$a$ is $y$ at $x = 0$"
+          ]
+         ],
+         "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
         },
         {
          "w": "$y = 80 \\left(\\dfrac12\\right)^x$",
@@ -1736,12 +2135,15 @@ window.UNITS.f6={
         },
         {
          "w": "$y = 2.5$",
-         "r": "Put $x = 5$ into the rule.",
+         "r": "Put $x = 5$ into the function.",
          "m": "A1"
         },
         {
-         "f": "[[plot 0 6 0 90 | fd 80*0.5^x | dots 0,80 1,40 2,20 3,10 | pt 5,2.5 ne (5, 2.5)]]",
+         "f": "[[plot 0 6 0 90 | fd 80*0.5^x | dots 0,80 1,40 2,20 3,10 | pt 0,80 e a = 80 | pt 1,40 ne times b = ½ | pt 5,2.5 ne (5, 2.5)]]",
          "c": ""
+        },
+        {
+         "k": "Halving $10$ twice more gives $5$ and then $2.5$."
         }
        ],
        "ans": "$y = 80(\\tfrac12)^x$, $2.5$"
@@ -1762,14 +2164,33 @@ window.UNITS.f6={
        "text": "An exponential function $y = ab^x$ with $b > 0$ passes through $(1, 12)$ and $(3, 108)$. Find $a$ and $b$.",
        "sol": [
         {
+         "p": "Each point gives an equation in $a$ and $b$. Dividing one by the other removes $a$."
+        },
+        {
          "w": "$ab = 12$ and $ab^3 = 108$",
          "r": "Substitute both points.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential function",
+           "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+           "$(x, y)$ is $(1, 12)$, then $(3, 108)$"
+          ]
+         ],
+         "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
         },
         {
          "w": "$b^2 = 9$, so $b = 3$",
          "r": "Divide the equations.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$\\dfrac{b^3}{b^1} = b^2$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$a = 4$",
@@ -1779,6 +2200,9 @@ window.UNITS.f6={
         {
          "f": "[[plot 0 4 0 120 | fn 4*3^x | pt 1,12 nw (1, 12) | pt 3,108 w (3, 108)]]",
          "c": ""
+        },
+        {
+         "k": "Substituting back, $x = 1$ gives $4 \\cdot 3 = 12$ and $x = 3$ gives $4 \\cdot 27 = 108$."
         }
        ],
        "ans": "$a = 4$, $b = 3$"
@@ -1789,6 +2213,9 @@ window.UNITS.f6={
        "text": "Which is larger at $x = 10$: $4 \\cdot 3^x$ or $1000x$?",
        "sol": [
         {
+         "p": "Exponential and linear growth cannot be compared by eye, so work out both at $x = 10$."
+        },
+        {
          "w": "$4 \\cdot 3^{10} = 236196$ and $1000(10) = 10000$",
          "r": "Work out both.",
          "m": "M1"
@@ -1797,6 +2224,9 @@ window.UNITS.f6={
          "w": "$4 \\cdot 3^x$",
          "r": "Compare the values.",
          "m": "A1"
+        },
+        {
+         "k": "Even $3^{10}$, about $59\\,000$, is already larger than $10\\,000$."
         }
        ],
        "ans": "The exponential"
@@ -1834,23 +2264,40 @@ window.UNITS.f6={
       {
        "t": "$6$",
        "fb": "That would multiply by six.",
-       "ok": false
+       "ok": false,
+       "y": "Used the percent itself as the multiplier."
       },
       {
        "t": "$1.6$",
        "fb": "$6\\%$ is $0.06$.",
-       "ok": false
+       "ok": false,
+       "y": "Wrote $6\\%$ as $0.6$."
       },
       {
        "t": "$0.06$",
        "fb": "That is only the increase.",
-       "ok": false
+       "ok": false,
+       "y": "Kept only the increase and lost the original amount."
       }
      ],
      "sol": [
       {
+       "p": "The new amount is all of the old amount plus $6\\%$ of it."
+      },
+      {
        "w": "$b = 1 + r = 1.06$",
-       "r": "Add the rate to $1$."
+       "r": "Call the growth factor $b$ and the rate $r$, then add the rate to $1$.",
+       "rules": [
+        [
+         "Exponential growth",
+         "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+         "$r = 0.06$"
+        ]
+       ],
+       "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+      },
+      {
+       "k": "On $100$ baht, a $6\\%$ rise gives $106$ baht."
       }
      ],
      "marks": 1
@@ -1864,12 +2311,14 @@ window.UNITS.f6={
       {
        "t": "$y = 500(0.04)^t$",
        "fb": "That keeps only the interest.",
-       "ok": false
+       "ok": false,
+       "y": "Left out the $100\\%$ that stays."
       },
       {
        "t": "$y = 500 + 4t$",
        "fb": "That adds a fixed amount.",
-       "ok": false
+       "ok": false,
+       "y": "Added $4$ baht each year instead of $4$ percent."
       },
       {
        "t": "$y = 500(1.04)^t$",
@@ -1879,13 +2328,28 @@ window.UNITS.f6={
       {
        "t": "$y = 500(4)^t$",
        "fb": "$4\\%$ is $0.04$.",
-       "ok": false
+       "ok": false,
+       "y": "Used $4$ as the multiplier instead of $1.04$."
       }
      ],
      "sol": [
       {
-       "w": "$y = a(1 + r)^t$",
-       "r": "Use the growth model."
+       "p": "Interest on interest is repeated multiplying, so build the start times a factor to the power of the years."
+      },
+      {
+       "w": "$y = 500(1.04)^t$",
+       "r": "Let $y$ be the baht after $t$ years, with start $500$ and factor $1.04$.",
+       "rules": [
+        [
+         "Exponential growth",
+         "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+         "$a = 500$, $r = 0.04$"
+        ]
+       ],
+       "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+      },
+      {
+       "k": "At $t = 1$ this gives $520$, which is $500$ plus $4\\%$."
       }
      ],
      "marks": 1
@@ -1899,17 +2363,20 @@ window.UNITS.f6={
       {
        "t": "It is $100\\%$",
        "fb": "$1.1^2$ is $1.21$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the factor $1.21$ as doubling."
       },
       {
        "t": "It is $11\\%$",
        "fb": "Both rises count.",
-       "ok": false
+       "ok": false,
+       "y": "Counted one rise of $10\\%$ and only $1\\%$ for the other."
       },
       {
        "t": "It is exactly $20\\%$",
        "fb": "The second $10\\%$ is of a bigger number.",
-       "ok": false
+       "ok": false,
+       "y": "Added the percents, as if both rises used the first amount."
       },
       {
        "t": "It is $21\\%$, since $1.1^2 = 1.21$",
@@ -1919,8 +2386,22 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "p": "The second $10\\%$ is taken on the new, larger amount, so multiply the factors."
+      },
+      {
        "w": "$1.1 \\times 1.1 = 1.21$",
-       "r": "Multiply the factors."
+       "r": "Multiply the factors.",
+       "rules": [
+        [
+         "Exponential growth",
+         "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+         "$r = 0.1$ for $t = 2$ years"
+        ]
+       ],
+       "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+      },
+      {
+       "k": "Start with $100$: it becomes $110$ and then $121$."
       }
      ],
      "marks": 1
@@ -1938,14 +2419,36 @@ window.UNITS.f6={
        "text": "State the starting number and the yearly percent increase.",
        "sol": [
         {
+         "p": "Compare the model with a start times a factor to the power of the time."
+        },
+        {
          "w": "$120$ members",
          "r": "The start is the value at $t = 0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           "$1.25^0 = 1$"
+          ]
+         ],
+         "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
         },
         {
          "w": "$25\\%$",
          "r": "Subtract $1$ from the factor.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Exponential growth",
+           "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+           "$1.25 = 1 + 0.25$"
+          ]
+         ],
+         "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+        },
+        {
+         "k": "A quarter of $120$ is $30$, so after one year there are $150$ members."
         }
        ],
        "ans": "$120$, $25\\%$"
@@ -1956,9 +2459,15 @@ window.UNITS.f6={
        "text": "Find $M$ after $2$ years.",
        "sol": [
         {
+         "p": "The time is given, so substitute it into the model."
+        },
+        {
          "w": "$120(1.25)^2 = 187.5$, about $188$",
          "r": "Put $t = 2$ into the model.",
          "m": "A1"
+        },
+        {
+         "k": "Grow one year at a time: $120$, then $150$, then $187.5$."
         }
        ],
        "ans": "About $188$"
@@ -1979,9 +2488,20 @@ window.UNITS.f6={
        "text": "Write a model and find the amount after $3$ years.",
        "sol": [
         {
+         "p": "Compound interest multiplies the amount by the same factor every year."
+        },
+        {
          "w": "$A = 8000(1.05)^t$",
-         "r": "Use start times growth factor.",
-         "m": "M1"
+         "r": "Let $A$ be the baht after $t$ years. Use start times growth factor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential growth",
+           "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+           "$a = 8000$, $r = 0.05$"
+          ]
+         ],
+         "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
         },
         {
          "w": "$A = 8000(1.05)^3$",
@@ -1994,8 +2514,11 @@ window.UNITS.f6={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 6 0 12000 | fn 8000*1.05^x | pt 0,8000 se (0, 8000) | pt 3,9261 se (3, 9261) | xl years | yl amount (baht)]]",
+         "f": "[[plot 0 6 0 12000 | fn 8000*1.05^x | pt 0,8000 se (0, 8000) | pt 3,9261 se (3, 9261) | xl t (years) | yl A (baht)]]",
          "c": ""
+        },
+        {
+         "k": "Year by year: $8400$, $8820$, $9261$."
         }
        ],
        "ans": "$9261$ baht"
@@ -2016,14 +2539,28 @@ window.UNITS.f6={
        "text": "Write the number $N$ after $t$ hours.",
        "sol": [
         {
+         "p": "Doubling every $3$ hours means the exponent counts how many $3$-hour periods have passed."
+        },
+        {
          "w": "$N = 50 \\cdot 2^{t/3}$",
          "r": "The exponent counts the doubling periods.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Exponential function",
+           "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+           "$a = 50$, $b = 2$, exponent $\\dfrac{t}{3}$"
+          ]
+         ],
+         "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
         },
         {
          "w": "Check: $t = 3$ gives $100$",
          "r": "Test one period.",
          "m": "A1"
+        },
+        {
+         "k": "At $t = 6$ it gives $200$, which is two doublings of $50$."
         }
        ],
        "ans": "$N = 50 \\cdot 2^{t/3}$"
@@ -2034,6 +2571,9 @@ window.UNITS.f6={
        "text": "How long until there are $1600$ cells?",
        "sol": [
         {
+         "p": "Set the number of cells equal to $1600$ and write both sides as powers of $2$."
+        },
+        {
          "w": "$2^{t/3} = 32 = 2^5$",
          "r": "Divide by $50$ and write as a power of $2$.",
          "m": "M1"
@@ -2041,11 +2581,22 @@ window.UNITS.f6={
         {
          "w": "$t = 15$ hours",
          "r": "Match the exponents.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "$\\dfrac{t}{3} = 5$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
          "f": "[[plot 0 18 0 2000 | fn 50*2^(x/3) | dots 0,50 3,100 6,200 9,400 12,800 | pt 15,1600 w (15, 1600) | xl hours | yl cells]]",
          "c": ""
+        },
+        {
+         "k": "Five doublings give $100, 200, 400, 800, 1600$, and take $5 \\times 3$ hours."
         }
        ],
        "ans": "$15$ hours"
@@ -2078,12 +2629,14 @@ window.UNITS.f6={
       {
        "t": "$0.15$",
        "fb": "That is the part lost.",
-       "ok": false
+       "ok": false,
+       "y": "Used the part lost, not the part kept."
       },
       {
        "t": "$-0.15$",
        "fb": "A factor is positive.",
-       "ok": false
+       "ok": false,
+       "y": "Put a minus sign on the rate to show a loss."
       },
       {
        "t": "$0.85$",
@@ -2093,13 +2646,28 @@ window.UNITS.f6={
       {
        "t": "$1.15$",
        "fb": "That is growth.",
-       "ok": false
+       "ok": false,
+       "y": "Added the rate, which makes the value grow."
       }
      ],
      "sol": [
       {
+       "p": "The factor describes what is left, not what is lost."
+      },
+      {
        "w": "$b = 1 - r = 0.85$",
-       "r": "Subtract the rate from $1$."
+       "r": "Call the decay factor $b$ and the rate $r$, then subtract the rate from $1$.",
+       "rules": [
+        [
+         "Exponential decay",
+         "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+         "$r = 0.15$"
+        ]
+       ],
+       "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+      },
+      {
+       "k": "Something worth $100$ baht loses $15$ baht and is worth $85$ baht."
       }
      ],
      "marks": 1
@@ -2113,17 +2681,20 @@ window.UNITS.f6={
       {
        "t": "$b < 0$",
        "fb": "The base of an exponential function is positive.",
-       "ok": false
+       "ok": false,
+       "y": "Allowed a negative base, which an exponential function cannot have."
       },
       {
        "t": "$a < 1$",
        "fb": "The start value does not decide growth or decay.",
-       "ok": false
+       "ok": false,
+       "y": "Looked at the start value instead of the multiplier."
       },
       {
        "t": "$b > 1$",
        "fb": "That is growth.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the case that grows."
       },
       {
        "t": "$0 < b < 1$",
@@ -2133,12 +2704,26 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "p": "The base multiplies at every step, so ask when multiplying makes a positive value smaller."
+      },
+      {
        "f": "[[plot 0 6 0 10 | fn 8*0.6^x | fd 2*1.3^x]]",
        "c": "The solid curve has b = 0.6 and falls. The dashed curve has b = 1.3 and rises."
       },
       {
        "w": "Multiplying by a number below $1$ shrinks",
-       "r": "Look at the base."
+       "r": "Look at the base.",
+       "rules": [
+        [
+         "Exponential function",
+         "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+         "decay needs $0 < b < 1$"
+        ]
+       ],
+       "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+      },
+      {
+       "k": "With $a = 8$ and $b = 0.6$ the values are $8$, $4.8$, $2.88$."
       }
      ],
      "marks": 1
@@ -2157,27 +2742,44 @@ window.UNITS.f6={
       {
        "t": "Yes, after $2$ years",
        "fb": "After $2$ years it is $225$.",
-       "ok": false
+       "ok": false,
+       "y": "Took $450$ away twice instead of halving."
       },
       {
        "t": "Yes, after $900$ years",
        "fb": "It is still positive then.",
-       "ok": false
+       "ok": false,
+       "y": "Took $1$ away each year instead of halving."
       },
       {
        "t": "Yes, when $t = 0$",
        "fb": "At $t = 0$ it is $900$.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the start of the graph with a value of $0$."
       }
      ],
      "sol": [
+      {
+       "p": "Think about what one step does to a positive number: halving always leaves something."
+      },
       {
        "f": "[[plot 0 8 0 1000 | fn 900*0.5^x | dots 0,900 1,450 2,225 3,112.5 4,56.25]]",
        "c": "The curve gets closer to the horizontal axis but never touches it."
       },
       {
        "w": "$900(0.5)^t > 0$",
-       "r": "Each step keeps half."
+       "r": "Each step keeps half.",
+       "rules": [
+        [
+         "Exponential decay",
+         "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+         "$a = 900$, $r = 0.5$"
+        ]
+       ],
+       "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+      },
+      {
+       "k": "After ten years there is still $900 \\div 1024$, about $0.88$."
       }
      ],
      "marks": 1
@@ -2195,14 +2797,36 @@ window.UNITS.f6={
        "text": "State the starting value and the yearly percent decrease.",
        "sol": [
         {
+         "p": "The number in front is the start, and the number being raised tells what is kept each year."
+        },
+        {
          "w": "$24000$ baht",
          "r": "Read the value at $t = 0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero exponent",
+           "$a^0 = 1$ when $a \\ne 0$",
+           "$0.8^0 = 1$"
+          ]
+         ],
+         "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
         },
         {
          "w": "$20\\%$",
          "r": "Subtract the factor from $1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Exponential decay",
+           "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+           "$0.8 = 1 - 0.2$"
+          ]
+         ],
+         "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+        },
+        {
+         "k": "A $20\\%$ loss on $24000$ is $4800$, leaving $19200$ baht after a year."
         }
        ],
        "ans": "$24000$ baht, $20\\%$"
@@ -2213,9 +2837,15 @@ window.UNITS.f6={
        "text": "Find the value after $2$ years.",
        "sol": [
         {
+         "p": "The model already gives the value, so only the number of years is needed."
+        },
+        {
          "w": "$24000(0.8)^2 = 15360$",
          "r": "Put $t = 2$ into the model.",
          "m": "A1"
+        },
+        {
+         "k": "One year at a time: $19200$, then $15360$."
         }
        ],
        "ans": "$15360$ baht"
@@ -2236,9 +2866,20 @@ window.UNITS.f6={
        "text": "Write a model and find the amount after $3$ hours.",
        "sol": [
         {
+         "p": "The multiplier is what stays in the body each hour, not what leaves."
+        },
+        {
          "w": "$m = 200(0.7)^t$",
-         "r": "$70\\%$ remains each hour.",
-         "m": "M1"
+         "r": "Let $m$ be the mg left after $t$ hours. $70\\%$ remains each hour.",
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential decay",
+           "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+           "$a = 200$, $r = 0.3$"
+          ]
+         ],
+         "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
         },
         {
          "w": "$m = 200(0.7)^3$",
@@ -2251,8 +2892,11 @@ window.UNITS.f6={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 8 0 220 | fn 200*0.7^x | pt 0,200 ne (0, 200) | pt 3,68.6 ne (3, 68.6) | xl hours | yl amount (mg)]]",
+         "f": "[[plot 0 8 0 220 | fn 200*0.7^x | pt 0,200 ne (0, 200) | pt 3,68.6 ne (3, 68.6) | xl t (hours) | yl m (mg)]]",
          "c": ""
+        },
+        {
+         "k": "Hour by hour the amount is $140$, $98$, $68.6$."
         }
        ],
        "ans": "$68.6$ mg"
@@ -2273,14 +2917,28 @@ window.UNITS.f6={
        "text": "Write the mass after $d$ days.",
        "sol": [
         {
+         "p": "Every $5$ days is one halving, so the exponent counts the halvings."
+        },
+        {
          "w": "$m = 96 \\left(\\dfrac12\\right)^{d/5}$",
-         "r": "The exponent counts the half-lives.",
-         "m": "A1"
+         "r": "Let $m$ be the grams left. The exponent counts the half-lives.",
+         "m": "A1",
+         "rules": [
+          [
+           "Exponential function",
+           "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+           "$a = 96$, $b = \\dfrac12$, exponent $\\dfrac{d}{5}$"
+          ]
+         ],
+         "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
         },
         {
          "w": "Check: $d = 5$ gives $48$ g",
          "r": "Test one half-life.",
          "m": "A1"
+        },
+        {
+         "k": "Ten days is two halvings, taking $96$ g to $24$ g."
         }
        ],
        "ans": "$m = 96(\\tfrac12)^{d/5}$"
@@ -2291,6 +2949,9 @@ window.UNITS.f6={
        "text": "After how many days is the mass $6$ g?",
        "sol": [
         {
+         "p": "Set the mass equal to $6$ and write the fraction you get as a power of one half."
+        },
+        {
          "w": "$\\left(\\dfrac12\\right)^{d/5} = \\dfrac{1}{16}$",
          "r": "Divide by $96$.",
          "m": "M1"
@@ -2298,7 +2959,15 @@ window.UNITS.f6={
         {
          "w": "$\\dfrac{d}{5} = 4$",
          "r": "Write $\\tfrac{1}{16}$ as $\\left(\\tfrac12\\right)^4$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "both sides have base $\\dfrac12$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
          "w": "$d = 20$ days",
@@ -2306,8 +2975,11 @@ window.UNITS.f6={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 25 0 100 | fn 96*0.5^(x/5) | dots 0,96 5,48 10,24 15,12 | pt 20,6 ne (20, 6) | xl days | yl mass (g)]]",
+         "f": "[[plot 0 25 0 100 | fn 96*0.5^(x/5) | dots 0,96 5,48 10,24 15,12 | pt 20,6 ne (20, 6) | xl d (days) | yl m (g)]]",
          "c": ""
+        },
+        {
+         "k": "Four halvings give $48, 24, 12, 6$."
         }
        ],
        "ans": "$20$ days"
@@ -2341,17 +3013,20 @@ window.UNITS.f6={
       {
        "t": "the terms increase",
        "fb": "They may decrease or change sign.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed a geometric sequence has to go up."
       },
       {
        "t": "every term is a square",
        "fb": "That is a different pattern.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a pattern of squares with a constant multiplier."
       },
       {
        "t": "each term differs by the same amount",
        "fb": "That is arithmetic.",
-       "ok": false
+       "ok": false,
+       "y": "Described an arithmetic sequence."
       },
       {
        "t": "each term is the previous one times the same number",
@@ -2361,8 +3036,22 @@ window.UNITS.f6={
      ],
      "sol": [
       {
+       "p": "Geometric is about multiplying, in the way that arithmetic is about adding."
+      },
+      {
        "w": "$\\dfrac{a_n}{a_{n-1}} = r$",
-       "r": "Recall the definition."
+       "r": "Call the $n$th term $a_n$ and the common ratio $r$.",
+       "rules": [
+        [
+         "Geometric sequence",
+         "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+         "the same $r$ at every step"
+        ]
+       ],
+       "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+      },
+      {
+       "k": "In $2, 6, 18$ each term is $3$ times the one before."
       }
      ],
      "marks": 1
@@ -2381,23 +3070,40 @@ window.UNITS.f6={
       {
        "t": "$-3$",
        "fb": "Divide a term by the one before it.",
-       "ok": false
+       "ok": false,
+       "y": "Divided a term by the one after it."
       },
       {
        "t": "$-54$",
        "fb": "That is a difference.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted instead of dividing."
       },
       {
        "t": "$\\dfrac13$",
        "fb": "The signs alternate, so the ratio is negative.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the change of sign."
       }
      ],
      "sol": [
       {
+       "p": "Divide a term by the one before it, and keep the sign."
+      },
+      {
        "w": "$r = \\dfrac{-27}{81} = -\\dfrac13$",
-       "r": "Divide consecutive terms."
+       "r": "Divide consecutive terms to get the ratio $r$.",
+       "rules": [
+        [
+         "Geometric sequence",
+         "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+         "$r = \\dfrac{a_2}{a_1}$"
+        ]
+       ],
+       "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+      },
+      {
+       "k": "Going on from $9$, a factor of $-\\dfrac13$ gives the last term, $-3$."
       }
      ],
      "marks": 1
@@ -2411,12 +3117,14 @@ window.UNITS.f6={
       {
        "t": "It should be $3 + 2n$",
        "fb": "That is arithmetic.",
-       "ok": false
+       "ok": false,
+       "y": "Used adding in place of multiplying."
       },
       {
        "t": "Nothing is wrong",
        "fb": "Test $n = 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Did not test $n = 1$ in the student's expression."
       },
       {
        "t": "Then $a_1 = 6$; it should be $a_n = 3 \\cdot 2^{n-1}$",
@@ -2426,13 +3134,28 @@ window.UNITS.f6={
       {
        "t": "The ratio is $3$",
        "fb": "The ratio is $2$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the first term to be the ratio."
       }
      ],
      "sol": [
       {
+       "p": "Test the student's expression at $n = 1$. It should give the first term."
+      },
+      {
        "w": "$a_n = a_1 r^{n-1}$",
-       "r": "Use the general term."
+       "r": "Use the general term, where $r$ is the ratio.",
+       "rules": [
+        [
+         "Geometric sequence",
+         "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+         "$a_1 = 3$, $r = 2$"
+        ]
+       ],
+       "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+      },
+      {
+       "k": "For $n = 1, 2, 3$ the expression $3 \\cdot 2^{n-1}$ gives $3, 6, 12$."
       }
      ],
      "marks": 1
@@ -2450,9 +3173,23 @@ window.UNITS.f6={
        "text": "Find the common ratio.",
        "sol": [
         {
+         "p": "Divide a term by the one before it."
+        },
+        {
          "w": "$r = 3$",
-         "r": "Divide consecutive terms.",
-         "m": "A1"
+         "r": "Divide consecutive terms. Call the common ratio $r$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Geometric sequence",
+           "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+           "$r = \\dfrac{12}{4}$"
+          ]
+         ],
+         "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+        },
+        {
+         "k": "The third term over the second, $36 \\div 12$, is also $3$."
         }
        ],
        "ans": "$3$"
@@ -2463,14 +3200,28 @@ window.UNITS.f6={
        "text": "Write the next two terms.",
        "sol": [
         {
+         "p": "Keep multiplying by the common ratio."
+        },
+        {
          "w": "$108$",
          "r": "Multiply $36$ by $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Geometric sequence",
+           "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+           "each term is $3$ times the one before"
+          ]
+         ],
+         "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
         },
         {
          "w": "$324$",
          "r": "Multiply again.",
          "m": "A1"
+        },
+        {
+         "k": "Four steps from the first term: $4 \\cdot 3^4 = 324$."
         }
        ],
        "ans": "$108, 324$"
@@ -2491,14 +3242,25 @@ window.UNITS.f6={
        "text": "Write $a_n$ and find $a_7$.",
        "sol": [
         {
+         "p": "Find the ratio, then use the general term with first term $160$."
+        },
+        {
          "w": "$r = \\dfrac12$",
-         "r": "Divide consecutive terms.",
+         "r": "Divide consecutive terms. Call the common ratio $r$.",
          "m": "A1"
         },
         {
          "w": "$a_n = 160 \\left(\\dfrac12\\right)^{n-1}$",
          "r": "Use $a_1 r^{n-1}$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Geometric sequence",
+           "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+           "$a_1 = 160$, $r = \\dfrac12$"
+          ]
+         ],
+         "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
         },
         {
          "w": "$a_7 = 2.5$",
@@ -2506,8 +3268,11 @@ window.UNITS.f6={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 8 0 170 | dots 1,160 2,80 3,40 4,20 5,10 6,5 7,2.5 | xl n | yl term]]",
+         "f": "[[plot 0 8 0 170 | dots 1,160 2,80 3,40 4,20 5,10 6,5 7,2.5 | pt 2,80 ne times r = ½ | xl n | yl term]]",
          "c": "Each term is half of the one before."
+        },
+        {
+         "k": "Halving $160$ six times gives $80, 40, 20, 10, 5, 2.5$."
         }
        ],
        "ans": "$a_n = 160(\\tfrac12)^{n-1}$, $2.5$"
@@ -2528,9 +3293,20 @@ window.UNITS.f6={
        "text": "Find $r$ and $a_1$.",
        "sol": [
         {
+         "p": "Going from the second term to the fourth multiplies by the ratio twice."
+        },
+        {
          "w": "$r^2 = \\dfrac{90}{10} = 9$",
-         "r": "Two steps separate the terms.",
-         "m": "M1"
+         "r": "Let $r$ be the common ratio. Two steps separate the terms.",
+         "m": "M1",
+         "rules": [
+          [
+           "Geometric sequence",
+           "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+           "$a_4 = a_2 r^2$"
+          ]
+         ],
+         "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
         },
         {
          "w": "$r = 3$",
@@ -2541,6 +3317,9 @@ window.UNITS.f6={
          "w": "$a_1 = \\dfrac{10}{3}$",
          "r": "Step back once.",
          "m": "A1"
+        },
+        {
+         "k": "Three steps forward from $\\dfrac{10}{3}$ give $\\dfrac{10}{3} \\times 27 = 90$."
         }
        ],
        "ans": "$r = 3$, $a_1 = \\tfrac{10}{3}$"
@@ -2551,6 +3330,9 @@ window.UNITS.f6={
        "text": "Which is the first term above $500$?",
        "sol": [
         {
+         "p": "The terms only grow, so carry on until one passes $500$."
+        },
+        {
          "w": "$a_5 = 270$ and $a_6 = 810$",
          "r": "Continue the sequence.",
          "m": "M1"
@@ -2559,6 +3341,9 @@ window.UNITS.f6={
          "w": "The $6$th term",
          "r": "First value above $500$.",
          "m": "A1"
+        },
+        {
+         "k": "The fifth term, $270$, is still below $500$, so no earlier term can work."
         }
        ],
        "ans": "$a_6 = 810$"
@@ -2586,23 +3371,40 @@ window.UNITS.f6={
     {
      "t": "$8\\sqrt{3}$",
      "fb": "$(8\\sqrt3)^2 = 192$.",
-     "ok": false
+     "ok": false,
+     "y": "Gave a form whose square is $192$, not $72$."
     },
     {
      "t": "$36\\sqrt2$",
      "fb": "Take the square root of $36$.",
-     "ok": false
+     "ok": false,
+     "y": "Moved $36$ outside without taking its root."
     },
     {
      "t": "$2\\sqrt{18}$",
      "fb": "$18$ still has a square factor.",
-     "ok": false
+     "ok": false,
+     "y": "Stopped before finding the largest square factor."
     }
    ],
    "sol": [
     {
+     "p": "Find the largest square that divides $72$."
+    },
+    {
      "w": "$\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt2$",
-     "r": "Take out the largest square factor."
+     "r": "Take out the largest square factor.",
+     "rules": [
+      [
+       "Product of roots",
+       "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+       "$72 = 36 \\times 2$"
+      ]
+     ],
+     "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+    },
+    {
+     "k": "Squaring goes back: $(6\\sqrt2)^2 = 36 \\times 2 = 72$."
     }
    ],
    "marks": 1,
@@ -2732,17 +3534,20 @@ window.UNITS.f6={
     {
      "t": "$3$",
      "fb": "Square the cube root.",
-     "ok": false
+     "ok": false,
+     "y": "Took the cube root but did not square."
     },
     {
      "t": "$243$",
      "fb": "The $3$ in the denominator is a root.",
-     "ok": false
+     "ok": false,
+     "y": "Used $3$ as a power instead of a root."
     },
     {
      "t": "$18$",
      "fb": "That is $27 \\times \\dfrac23$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied $27$ by $\\tfrac23$."
     },
     {
      "t": "$9$",
@@ -2752,8 +3557,22 @@ window.UNITS.f6={
    ],
    "sol": [
     {
+     "p": "The $3$ underneath is a cube root and the $2$ on top is a square."
+    },
+    {
      "w": "$27^{2/3} = (\\sqrt[3]{27})^2 = 9$",
-     "r": "Root first, then power."
+     "r": "Root first, then power.",
+     "rules": [
+      [
+       "Rational exponent",
+       "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+       "$a = 27$, $m = 2$, $n = 3$"
+      ]
+     ],
+     "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+    },
+    {
+     "k": "Cubing the answer gives $729$, which is $27$ squared."
     }
    ],
    "marks": 1,
@@ -2776,23 +3595,40 @@ window.UNITS.f6={
     {
      "t": "$y = 3x^2$",
      "fb": "This is quadratic.",
-     "ok": false
+     "ok": false,
+     "y": "Took a power of $x$ for an exponential."
     },
     {
      "t": "$y = 3x + 2$",
      "fb": "This is linear.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a linear function."
     },
     {
      "t": "$y = \\dfrac3x$",
      "fb": "This is inverse variation.",
-     "ok": false
+     "ok": false,
+     "y": "Chose inverse variation."
     }
    ],
    "sol": [
     {
+     "p": "Look at where the variable sits: in the exponent or not."
+    },
+    {
      "w": "The variable is the exponent in $y = a b^x$",
-     "r": "Compare with the form $y = ab^x$."
+     "r": "Compare with the form $y = ab^x$.",
+     "rules": [
+      [
+       "Exponential function",
+       "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+       "$a = 3$, $b = 2$"
+      ]
+     ],
+     "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+    },
+    {
+     "k": "Each step of $1$ in $x$ doubles $3 \\cdot 2^x$."
     }
    ],
    "marks": 1,
@@ -2810,7 +3646,8 @@ window.UNITS.f6={
     {
      "t": "$0.07$",
      "fb": "That is only the increase.",
-     "ok": false
+     "ok": false,
+     "y": "Kept only the increase."
     },
     {
      "t": "$1.07$",
@@ -2820,18 +3657,34 @@ window.UNITS.f6={
     {
      "t": "$7$",
      "fb": "That is a factor of seven.",
-     "ok": false
+     "ok": false,
+     "y": "Used the percent number itself as the multiplier."
     },
     {
      "t": "$1.7$",
      "fb": "$7\\%$ is $0.07$, not $0.7$.",
-     "ok": false
+     "ok": false,
+     "y": "Wrote $7\\%$ as $0.7$."
     }
    ],
    "sol": [
     {
+     "p": "The factor covers the whole old amount plus the increase."
+    },
+    {
      "w": "$1 + 0.07 = 1.07$",
-     "r": "Add the rate to $1$."
+     "r": "Add the rate to $1$.",
+     "rules": [
+      [
+       "Exponential growth",
+       "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+       "$r = 0.07$"
+      ]
+     ],
+     "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+    },
+    {
+     "k": "A town of $200$ grows by $14$ to $214$, which is $200 \\times 1.07$."
     }
    ],
    "marks": 1,
@@ -2849,17 +3702,20 @@ window.UNITS.f6={
     {
      "t": "$y = 8^t$",
      "fb": "The base is greater than $1$.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a base above $1$, which grows."
     },
     {
      "t": "$y = 0.8(1.5)^t$",
      "fb": "The base is greater than $1$.",
-     "ok": false
+     "ok": false,
+     "y": "Looked at the number in front instead of the base."
     },
     {
      "t": "$y = 200 - 0.8t$",
      "fb": "This is linear.",
-     "ok": false
+     "ok": false,
+     "y": "Chose a falling line, which is not exponential decay."
     },
     {
      "t": "$y = 200(0.8)^t$",
@@ -2869,8 +3725,22 @@ window.UNITS.f6={
    ],
    "sol": [
     {
+     "p": "Decay needs the variable in the exponent and a base between $0$ and $1$."
+    },
+    {
      "w": "$0 < 0.8 < 1$",
-     "r": "Decay means the base is less than $1$."
+     "r": "Decay means the base is less than $1$.",
+     "rules": [
+      [
+       "Exponential function",
+       "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+       "$b = 0.8$ in $y = ab^t$"
+      ]
+     ],
+     "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+    },
+    {
+     "k": "The values $200$, $160$, $128$ get smaller each year."
     }
    ],
    "marks": 1,
@@ -2888,17 +3758,20 @@ window.UNITS.f6={
     {
      "t": "$-40$",
      "fb": "That is a difference, not a ratio.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the difference between two terms."
     },
     {
      "t": "$40$",
      "fb": "A ratio is a multiplier.",
-     "ok": false
+     "ok": false,
+     "y": "Took the second gap as a multiplier."
     },
     {
      "t": "$2$",
      "fb": "The terms get smaller.",
-     "ok": false
+     "ok": false,
+     "y": "Divided a term by the one after it."
     },
     {
      "t": "$\\dfrac12$",
@@ -2908,8 +3781,22 @@ window.UNITS.f6={
    ],
    "sol": [
     {
+     "p": "A ratio is what you multiply by, so divide a term by the one before it."
+    },
+    {
      "w": "$\\dfrac{40}{80} = \\dfrac12$",
-     "r": "Divide a term by the one before it."
+     "r": "Divide a term by the one before it.",
+     "rules": [
+      [
+       "Geometric sequence",
+       "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+       "the ratio is $r = \\dfrac{a_2}{a_1}$"
+      ]
+     ],
+     "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+    },
+    {
+     "k": "The next step agrees: $40 \\times \\dfrac12 = 20$."
     }
    ],
    "marks": 1,
@@ -2931,14 +3818,36 @@ window.UNITS.f6={
      "text": "Simplify $\\sqrt{50} + \\sqrt{8}$.",
      "sol": [
       {
+       "p": "Unlike radicals cannot be added yet, so simplify each one first."
+      },
+      {
        "w": "$5\\sqrt2 + 2\\sqrt2$",
        "r": "Simplify each radical by taking out square factors.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$50 = 25 \\cdot 2$ and $8 = 4 \\cdot 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$7\\sqrt2$",
        "r": "Add like radicals.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 5$, $q = 2$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "As decimals, $7.07 + 2.83$ and $7\\sqrt2$ are both about $9.90$."
       }
      ],
      "ans": "$7\\sqrt2$"
@@ -2949,14 +3858,28 @@ window.UNITS.f6={
      "text": "Simplify $\\dfrac{\\sqrt{98}}{\\sqrt{2}}$.",
      "sol": [
       {
+       "p": "A quotient of roots can be worked inside a single root."
+      },
+      {
        "w": "$\\sqrt{\\dfrac{98}{2}} = \\sqrt{49}$",
        "r": "Use the quotient property.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient of roots",
+         "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+         "$a = 98$, $b = 2$"
+        ]
+       ],
+       "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
       },
       {
        "w": "$7$",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "Since $\\sqrt{98} = 7\\sqrt2$, dividing by $\\sqrt2$ leaves $7$."
       }
      ],
      "ans": "$7$"
@@ -2981,14 +3904,36 @@ window.UNITS.f6={
      "text": "Simplify $(2x^3 y)^4$.",
      "sol": [
       {
+       "p": "Everything inside the bracket gets the power $4$."
+      },
+      {
        "w": "$2^4 (x^3)^4 y^4$",
        "r": "Raise each factor to the power.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$n = 4$ on $2$, $x^3$ and $y$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
       },
       {
        "w": "$16x^{12}y^4$",
        "r": "Multiply the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(x^3)^4 = x^{12}$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "Try $x = 1$ and $y = 2$: the bracket is $4$, and $4^4 = 256 = 16 \\times 16$."
       }
      ],
      "ans": "$16x^{12}y^4$"
@@ -2999,14 +3944,36 @@ window.UNITS.f6={
      "text": "Find $k$ if $5^{3} \\cdot 5^k = (5^2)^4$.",
      "sol": [
       {
+       "p": "Write each side as a single power of $5$, then compare the exponents."
+      },
+      {
        "w": "$5^{3+k} = 5^8$",
        "r": "Add exponents on the left, multiply on the right.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "on the left, the exponents are $3$ and $k$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$k = 5$",
        "r": "Match the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "$3 + k = 8$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Count the factors of $5$: three and five make eight, the same as $(5^2)^4$."
       }
      ],
      "ans": "$k = 5$"
@@ -3031,9 +3998,20 @@ window.UNITS.f6={
      "text": "Simplify $\\dfrac{18 a^2 b^{-3}}{6 a^{-4} b^2}$ with positive exponents.",
      "sol": [
       {
+       "p": "Handle the numbers first, then each letter on its own, watching the signs."
+      },
+      {
        "w": "$3 \\cdot a^{2-(-4)} \\cdot b^{-3-2}$",
        "r": "Divide the numbers and subtract the exponents.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "for $a$: $2 - (-4)$; for $b$: $-3 - 2$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "$3a^6 b^{-5}$",
@@ -3043,7 +4021,18 @@ window.UNITS.f6={
       {
        "w": "$\\dfrac{3a^6}{b^5}$",
        "r": "Move the negative power to the bottom.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$b^{-5} = \\dfrac{1}{b^5}$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "Putting $a = 1$ and $b = 2$ into the question and into the answer gives $\\dfrac{3}{32}$ each time."
       }
      ],
      "ans": "$\\dfrac{3a^6}{b^5}$"
@@ -3054,9 +4043,23 @@ window.UNITS.f6={
      "text": "Write $\\dfrac{1}{100\\,000}$ as a power of $10$.",
      "sol": [
       {
+       "p": "Count the factors of $10$. Being underneath makes the exponent negative."
+      },
+      {
        "w": "$10^{-5}$",
        "r": "$100\\,000 = 10^5$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 10$, $n = 5$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "As a decimal, $10^{-5}$ is $0.00001$."
       }
      ],
      "ans": "$10^{-5}$"
@@ -3081,14 +4084,28 @@ window.UNITS.f6={
      "text": "Write $\\sqrt[4]{x^3}$ with a rational exponent.",
      "sol": [
       {
+       "p": "The index of the root goes underneath, and the power inside goes on top."
+      },
+      {
        "w": "The index $4$ is the bottom and the power $3$ is the top",
        "r": "Use $\\sqrt[n]{a^m} = a^{m/n}$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$m = 3$, $n = 4$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$x^{3/4}$",
        "r": "Write it.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 16$: $\\sqrt[4]{4096}$ and $16^{3/4}$ are both $8$."
       }
      ],
      "ans": "$x^{3/4}$"
@@ -3099,14 +4116,28 @@ window.UNITS.f6={
      "text": "Evaluate $32^{3/5}$.",
      "sol": [
       {
+       "p": "Take the fifth root first, so the numbers stay small."
+      },
+      {
        "w": "$(\\sqrt[5]{32})^3 = 2^3$",
        "r": "Take the fifth root, then cube.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 32$, $m = 3$, $n = 5$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$8$",
        "r": "Work out the power.",
        "m": "A1"
+      },
+      {
+       "k": "Raise $8$ to the power $5$ and $32$ to the power $3$: each gives $32768$."
       }
      ],
      "ans": "$8$"
@@ -3131,14 +4162,28 @@ window.UNITS.f6={
      "text": "Write $f(x)$.",
      "sol": [
       {
+       "p": "The value at $0$ is the start, and dividing the next value by it gives the multiplier."
+      },
+      {
        "w": "$a = 4$ and $b = \\dfrac{12}{4} = 3$",
-       "r": "The start value is $f(0)$ and $b$ is the multiplier.",
-       "m": "M1"
+       "r": "In $f(x) = ab^x$, $a$ is the start and $b$ is the multiplier.",
+       "m": "M1",
+       "rules": [
+        [
+         "Exponential function",
+         "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+         "$a = f(0)$ and $b = \\dfrac{f(1)}{f(0)}$"
+        ]
+       ],
+       "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
       },
       {
        "w": "$f(x) = 4 \\cdot 3^x$",
        "r": "Put them in $y = ab^x$.",
        "m": "A1"
+      },
+      {
+       "k": "Test the second value: $4 \\cdot 3^1 = 12$."
       }
      ],
      "ans": "$f(x) = 4 \\cdot 3^x$"
@@ -3149,6 +4194,9 @@ window.UNITS.f6={
      "text": "Find $f(3)$.",
      "sol": [
       {
+       "p": "Substitute $3$ for $x$, taking the power first."
+      },
+      {
        "w": "$4 \\cdot 3^3$",
        "r": "Substitute $x = 3$.",
        "m": "M1"
@@ -3157,6 +4205,9 @@ window.UNITS.f6={
        "w": "$108$",
        "r": "Work out the power first.",
        "m": "A1"
+      },
+      {
+       "k": "One step at a time: $4, 12, 36, 108$."
       }
      ],
      "ans": "$108$"
@@ -3181,6 +4232,9 @@ window.UNITS.f6={
      "text": "Write the value $V$ after $t$ years.",
      "sol": [
       {
+       "p": "Interest added each year earns interest too, so the value is multiplied by the same factor every year."
+      },
+      {
        "w": "The multiplier is $1.04$",
        "r": "Add $4\\%$ to $1$.",
        "m": "M1"
@@ -3188,7 +4242,18 @@ window.UNITS.f6={
       {
        "w": "$V = 8000 (1.04)^t$",
        "r": "Use $y = a(1+r)^t$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Exponential growth",
+         "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+         "$a = 8000$, $r = 0.04$"
+        ]
+       ],
+       "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+      },
+      {
+       "k": "At $t = 1$ the value is $8320$ baht, which is $4\\%$ more."
       }
      ],
      "ans": "$V = 8000(1.04)^t$"
@@ -3199,6 +4264,9 @@ window.UNITS.f6={
      "text": "Find the value after $3$ years, to the nearest baht.",
      "sol": [
       {
+       "p": "Substitute the time into the model and round only at the end."
+      },
+      {
        "w": "$V = 8000 (1.04)^3$",
        "r": "Substitute $t = 3$.",
        "m": "M1"
@@ -3207,6 +4275,9 @@ window.UNITS.f6={
        "w": "$V \\approx 8999$ baht",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Adding interest one year at a time gives $8320$, then $8652.80$, then $8998.91$."
       }
      ],
      "ans": "$8999$ baht"
@@ -3231,6 +4302,9 @@ window.UNITS.f6={
      "text": "Write the value $V$ after $t$ years.",
      "sol": [
       {
+       "p": "Losing $15\\%$ leaves $85\\%$ each year, and that is the multiplier."
+      },
+      {
        "w": "$1 - 0.15 = 0.85$",
        "r": "Subtract the rate from $1$.",
        "m": "M1"
@@ -3238,7 +4312,18 @@ window.UNITS.f6={
       {
        "w": "$V = 24000 (0.85)^t$",
        "r": "Use $y = a(1-r)^t$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Exponential decay",
+         "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+         "$a = 24000$, $r = 0.15$"
+        ]
+       ],
+       "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+      },
+      {
+       "k": "At $t = 1$ the loss is $3600$, leaving $20\\,400$ baht."
       }
      ],
      "ans": "$V = 24000(0.85)^t$"
@@ -3249,6 +4334,9 @@ window.UNITS.f6={
      "text": "Find the value after $2$ years.",
      "sol": [
       {
+       "p": "Two years have passed, so the multiplier is used twice."
+      },
+      {
        "w": "$24000 \\times 0.85^2$",
        "r": "Substitute $t = 2$.",
        "m": "M1"
@@ -3257,6 +4345,9 @@ window.UNITS.f6={
        "w": "$17\\,340$ baht",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "Year by year: $20\\,400$, then $17\\,340$."
       }
      ],
      "ans": "$17\\,340$ baht"
@@ -3281,14 +4372,28 @@ window.UNITS.f6={
      "text": "Write a rule for the $n$th term.",
      "sol": [
       {
+       "p": "Read the first term and the number that each term is multiplied by."
+      },
+      {
        "w": "$a_1 = 3$ and $r = 2$",
-       "r": "Read the first term and the ratio.",
+       "r": "Call the first term $a_1$ and the common ratio $r$.",
        "m": "M1"
       },
       {
        "w": "$a_n = 3 \\cdot 2^{n-1}$",
        "r": "Use $a_n = a_1 r^{n-1}$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Geometric sequence",
+         "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+         "$a_1 = 3$, $r = 2$"
+        ]
+       ],
+       "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+      },
+      {
+       "k": "At $n = 4$ this gives $3 \\cdot 2^3 = 24$, the fourth term."
       }
      ],
      "ans": "$a_n = 3 \\cdot 2^{n-1}$"
@@ -3299,14 +4404,28 @@ window.UNITS.f6={
      "text": "Which term equals $192$?",
      "sol": [
       {
+       "p": "Set the $n$th term equal to $192$ and match powers of $2$."
+      },
+      {
        "w": "$3 \\cdot 2^{n-1} = 192$, so $2^{n-1} = 64$",
-       "r": "Set the rule equal to $192$ and divide by $3$.",
+       "r": "Set the $n$th term equal to $192$ and divide by $3$.",
        "m": "M1"
       },
       {
        "w": "$n = 7$",
        "r": "$64 = 2^6$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "$n - 1 = 6$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Carry on from $24$: the terms $48$, $96$, $192$ are numbers $5$, $6$, $7$."
       }
      ],
      "ans": "the $7$th term"
@@ -3331,14 +4450,28 @@ window.UNITS.f6={
      "text": "Write a function for each after $m$ months.",
      "sol": [
       {
+       "p": "One plan adds the same amount each month, and the other multiplies by the same factor."
+      },
+      {
        "w": "$A = 1000 + 300m$",
-       "r": "A constant amount each month.",
+       "r": "Let $A$ be the baht in Plan A after $m$ months. It adds a constant amount.",
        "m": "A1"
       },
       {
        "w": "$B = 1000 (1.2)^m$",
-       "r": "A constant percentage each month.",
-       "m": "A1"
+       "r": "Let $B$ be the baht in Plan B. It grows by a constant percentage.",
+       "m": "A1",
+       "rules": [
+        [
+         "Exponential growth",
+         "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+         "$a = 1000$, $r = 0.2$, with time $m$ months"
+        ]
+       ],
+       "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+      },
+      {
+       "k": "After one month Plan A has $1300$ baht and Plan B has $1200$."
       }
      ],
      "ans": "$A = 1000 + 300m$, $B = 1000(1.2)^m$"
@@ -3349,6 +4482,9 @@ window.UNITS.f6={
      "text": "Which is bigger after $3$ months, and by how much?",
      "sol": [
       {
+       "p": "Work out both plans at $m = 3$ and compare."
+      },
+      {
        "w": "$A = 1900$ and $B = 1728$",
        "r": "Substitute $m = 3$.",
        "m": "M1"
@@ -3357,6 +4493,9 @@ window.UNITS.f6={
        "w": "A, by $172$ baht",
        "r": "Subtract.",
        "m": "A1"
+      },
+      {
+       "k": "Plan B month by month: $1200$, $1440$, $1728$."
       }
      ],
      "ans": "A, by $172$ baht"
@@ -3367,6 +4506,9 @@ window.UNITS.f6={
      "text": "Which is bigger after $10$ months? Explain why.",
      "sol": [
       {
+       "p": "Work out the same two functions much later, when repeated multiplying has had time to build up."
+      },
+      {
        "w": "$A = 4000$ and $B \\approx 6192$",
        "r": "Substitute $m = 10$.",
        "m": "M1"
@@ -3375,6 +4517,9 @@ window.UNITS.f6={
        "w": "B",
        "r": "Exponential growth eventually overtakes linear growth.",
        "m": "R1"
+      },
+      {
+       "k": "In month $10$ Plan B gains over $1000$ baht, while Plan A still gains $300$."
       }
      ],
      "ans": "B"
@@ -3400,14 +4545,36 @@ window.UNITS.f6={
      "text": "Write the side length $s$ as a power of $250$ and in simplest radical form.",
      "sol": [
       {
+       "p": "The side cubed is the volume, so undo the cube with a cube root."
+      },
+      {
        "w": "$s = 250^{1/3}$",
        "r": "Take the cube root of the volume.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a^{1/3} = \\sqrt[3]{a}$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$s = \\sqrt[3]{125 \\cdot 2} = 5\\sqrt[3]{2}$ cm",
        "r": "Take out the cube factor.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$250 = 125 \\cdot 2$, and $\\sqrt[3]{125} = 5$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "A cube of side $5\\sqrt[3]{2}$ cm holds $125 \\times 2 = 250$ cm³."
       }
      ],
      "ans": "$5\\sqrt[3]{2}$ cm"
@@ -3418,6 +4585,9 @@ window.UNITS.f6={
      "text": "Find the area of one face, in the form $a\\sqrt[3]{4}$.",
      "sol": [
       {
+       "p": "A face is a square with side $s$, so square the side."
+      },
+      {
        "w": "$s^2 = (5\\sqrt[3]{2})^2$",
        "r": "A face is $s$ times $s$.",
        "m": "M1"
@@ -3425,7 +4595,18 @@ window.UNITS.f6={
       {
        "w": "$25\\sqrt[3]{4}$ cm²",
        "r": "Square each factor.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$5^2 = 25$ and $(\\sqrt[3]{2})^2 = \\sqrt[3]{4}$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+      },
+      {
+       "k": "The side is about $6.30$ cm, and $6.30^2$ is about $39.7$, matching $25\\sqrt[3]{4}$."
       }
      ],
      "ans": "$25\\sqrt[3]{4}$"
@@ -3454,23 +4635,40 @@ window.UNITS.f6={
     {
      "t": "$\\sqrt{35}$",
      "fb": "The numbers are not put side by side.",
-     "ok": false
+     "ok": false,
+     "y": "Wrote the two numbers side by side."
     },
     {
      "t": "$\\sqrt{15}$",
      "fb": "The $3$ has to be squared when it goes inside.",
-     "ok": false
+     "ok": false,
+     "y": "Took $\\sqrt{15}$, which puts $3$ inside without squaring it."
     },
     {
      "t": "$\\sqrt{75}$",
      "fb": "$75 = 25 \\cdot 3$, so it is $5\\sqrt3$.",
-     "ok": false
+     "ok": false,
+     "y": "Squared the $5$ instead of the $3$."
     }
    ],
    "sol": [
     {
+     "p": "To move a number inside a square root, it has to go in as its square."
+    },
+    {
      "w": "$3\\sqrt5 = \\sqrt{9}\\sqrt5 = \\sqrt{45}$",
-     "r": "Put the number inside as its square."
+     "r": "Put the number inside as its square.",
+     "rules": [
+      [
+       "Product of roots",
+       "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+       "$3 = \\sqrt9$"
+      ]
+     ],
+     "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+    },
+    {
+     "k": "On a calculator, $3$ times $2.236$ is $6.708$, and $\\sqrt{45}$ gives the same."
     }
    ],
    "marks": 1,
@@ -3600,7 +4798,8 @@ window.UNITS.f6={
     {
      "t": "$-8$",
      "fb": "That is $16 \\times (-\\dfrac12)$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied $16$ by $-\\tfrac12$."
     },
     {
      "t": "$\\dfrac14$",
@@ -3610,18 +4809,34 @@ window.UNITS.f6={
     {
      "t": "$-4$",
      "fb": "A negative exponent does not make it negative.",
-     "ok": false
+     "ok": false,
+     "y": "Made the answer negative."
     },
     {
      "t": "$4$",
      "fb": "The minus sign has been ignored.",
-     "ok": false
+     "ok": false,
+     "y": "Took the root but ignored the minus sign."
     }
    ],
    "sol": [
     {
+     "p": "Read the exponent in two parts: the minus sign means one over, and the half means square root."
+    },
+    {
      "w": "$16^{-1/2} = \\dfrac{1}{\\sqrt{16}} = \\dfrac14$",
-     "r": "The negative sign means one over."
+     "r": "The negative sign means one over.",
+     "rules": [
+      [
+       "Negative exponent",
+       "$a^{-n} = \\dfrac{1}{a^n}$",
+       "$a = 16$, $n = \\dfrac12$"
+      ]
+     ],
+     "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+    },
+    {
+     "k": "Multiplying by $16^{1/2} = 4$ gives $\\dfrac14 \\times 4 = 1$, as it should."
     }
    ],
    "marks": 1,
@@ -3644,23 +4859,40 @@ window.UNITS.f6={
     {
      "t": "$y = 5x + 5$",
      "fb": "This gives $15$ when $x = 2$.",
-     "ok": false
+     "ok": false,
+     "y": "Fitted a line to the first two columns."
     },
     {
      "t": "$y = 10^x$",
      "fb": "This gives $1$ when $x = 0$.",
-     "ok": false
+     "ok": false,
+     "y": "Used the second value as the base."
     },
     {
      "t": "$y = 2 \\cdot 5^x$",
      "fb": "This gives $2$ when $x = 0$.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the start value and the multiplier."
     }
    ],
    "sol": [
     {
+     "p": "The value at $x = 0$ is the start, and neighboring values give the multiplier."
+    },
+    {
      "w": "$a = 5$ and $b = \\dfrac{10}{5} = 2$",
-     "r": "Read the start and the multiplier."
+     "r": "Read the start $a$ and the multiplier $b$ in $y = ab^x$.",
+     "rules": [
+      [
+       "Exponential function",
+       "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+       "$a = 5$, $b = 2$"
+      ]
+     ],
+     "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+    },
+    {
+     "k": "The third column fits: $5 \\cdot 2^2 = 20$."
     }
    ],
    "marks": 1,
@@ -3678,12 +4910,14 @@ window.UNITS.f6={
     {
      "t": "$103\\%$",
      "fb": "The $1$ is the old amount.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the whole factor, not the increase."
     },
     {
      "t": "$4500\\%$",
      "fb": "That is the starting population.",
-     "ok": false
+     "ok": false,
+     "y": "Gave the starting number as a rate."
     },
     {
      "t": "$3\\%$",
@@ -3693,13 +4927,28 @@ window.UNITS.f6={
     {
      "t": "$30\\%$",
      "fb": "$0.03$ is $3\\%$.",
-     "ok": false
+     "ok": false,
+     "y": "Read $0.03$ as $30$ percent."
     }
    ],
    "sol": [
     {
+     "p": "The factor is $1$ plus the rate, so look at what is above $1$."
+    },
+    {
      "w": "$1.03 = 1 + 0.03$",
-     "r": "The rate is the part above $1$."
+     "r": "The rate is the part above $1$.",
+     "rules": [
+      [
+       "Exponential growth",
+       "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+       "$1 + r = 1.03$"
+      ]
+     ],
+     "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+    },
+    {
+     "k": "In the first year $4500$ people gain $135$, which is $3\\%$."
     }
    ],
    "marks": 1,
@@ -3717,12 +4966,14 @@ window.UNITS.f6={
     {
      "t": "decrease of $0.6\\%$",
      "fb": "$0.06$ is $6\\%$.",
-     "ok": false
+     "ok": false,
+     "y": "Wrote $0.06$ as $0.6$ percent."
     },
     {
      "t": "increase of $94\\%$",
      "fb": "The base is less than $1$.",
-     "ok": false
+     "ok": false,
+     "y": "Took a base below $1$ to mean growth."
     },
     {
      "t": "decrease of $6\\%$",
@@ -3732,13 +4983,28 @@ window.UNITS.f6={
     {
      "t": "decrease of $94\\%$",
      "fb": "$94\\%$ is what stays.",
-     "ok": false
+     "ok": false,
+     "y": "Read the part kept as the part lost."
     }
    ],
    "sol": [
     {
+     "p": "A base below $1$ means a loss, and its distance from $1$ is the rate."
+    },
+    {
      "w": "$1 - 0.94 = 0.06$",
-     "r": "The rate is what is taken from $1$."
+     "r": "The rate is what is taken from $1$.",
+     "rules": [
+      [
+       "Exponential decay",
+       "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+       "$1 - r = 0.94$"
+      ]
+     ],
+     "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+    },
+    {
+     "k": "In one year $900$ falls to $846$, a loss of $54$, which is $6\\%$."
     }
    ],
    "marks": 1,
@@ -3761,23 +5027,40 @@ window.UNITS.f6={
     {
      "t": "$-90$",
      "fb": "This adds the difference.",
-     "ok": false
+     "ok": false,
+     "y": "Added a difference instead of multiplying."
     },
     {
      "t": "$-162$",
      "fb": "A negative times a negative is positive.",
-     "ok": false
+     "ok": false,
+     "y": "Lost the change of sign that a negative ratio makes."
     },
     {
      "t": "$108$",
      "fb": "The ratio is $-3$, not $-2$.",
-     "ok": false
+     "ok": false,
+     "y": "Multiplied by $-2$ instead of $-3$."
     }
    ],
    "sol": [
     {
+     "p": "Find the ratio, then multiply the last term by it."
+    },
+    {
      "w": "$-54 \\times (-3) = 162$",
-     "r": "Multiply by the common ratio."
+     "r": "Multiply by the common ratio.",
+     "rules": [
+      [
+       "Geometric sequence",
+       "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+       "$r = \\dfrac{-6}{2} = -3$"
+      ]
+     ],
+     "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
+    },
+    {
+     "k": "The signs alternate, so the term after $-54$ is positive."
     }
    ],
    "marks": 1,
@@ -3799,14 +5082,36 @@ window.UNITS.f6={
      "text": "Find its perimeter in simplest radical form.",
      "sol": [
       {
+       "p": "Simplify the two sides first. They turn out to be like radicals."
+      },
+      {
        "w": "$2(3\\sqrt3 + 2\\sqrt3)$",
        "r": "Simplify both radicals.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$27 = 9 \\cdot 3$ and $12 = 4 \\cdot 3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$10\\sqrt3$ cm",
        "r": "Add like radicals and double.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$p = 3$, $q = 2$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "The sides are about $5.20$ and $3.46$ cm, giving about $17.3$ cm around."
       }
      ],
      "ans": "$10\\sqrt3$ cm"
@@ -3817,14 +5122,28 @@ window.UNITS.f6={
      "text": "Find its area.",
      "sol": [
       {
+       "p": "Area is length times width, and the two roots can share one root."
+      },
+      {
        "w": "$\\sqrt{27} \\times \\sqrt{12} = \\sqrt{324}$",
        "r": "Multiply the sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$27 \\times 12 = 324$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$18$ cm²",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "With the simpler sides, $3\\sqrt3 \\times 2\\sqrt3 = 6 \\times 3 = 18$."
       }
      ],
      "ans": "$18$ cm²"
@@ -3849,14 +5168,36 @@ window.UNITS.f6={
      "text": "Write its volume.",
      "sol": [
       {
+       "p": "A cube's volume uses its side three times."
+      },
+      {
        "w": "$(3a^2)^3$",
        "r": "Volume is side cubed.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length, width and height are all $3a^2$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
       },
       {
        "w": "$27a^6$",
        "r": "Raise each factor to the power.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$3^3 = 27$ and $(a^2)^3 = a^6$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+      },
+      {
+       "k": "At $a = 1$ the side is $3$ and the volume is $27$."
       }
      ],
      "ans": "$27a^6$"
@@ -3867,6 +5208,9 @@ window.UNITS.f6={
      "text": "For what $a$ is the volume $27 \\times 2^6$?",
      "sol": [
       {
+       "p": "Set your volume equal to the given one and compare the powers."
+      },
+      {
        "w": "$27a^6 = 27 \\times 2^6$",
        "r": "Set the volume equal.",
        "m": "M1"
@@ -3874,7 +5218,18 @@ window.UNITS.f6={
       {
        "w": "$a = 2$",
        "r": "Divide by $27$; both sides are sixth powers.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Solving with even powers",
+         "if $x^n = k$, $n$ is even and $k > 0$, then $x = \\pm\\sqrt[n]{k}$",
+         "the sixth power gives $\\pm 2$, and a side is positive"
+        ]
+       ],
+       "y": "An even power removes the sign, so a positive and a negative number both give $k$."
+      },
+      {
+       "k": "With $a = 2$ the side is $12$, and $12^3 = 1728 = 27 \\times 64$."
       }
      ],
      "ans": "$a = 2$"
@@ -3899,19 +5254,41 @@ window.UNITS.f6={
      "text": "Simplify $\\dfrac{(2m)^{-2} m^5}{m^{-1}}$ with positive exponents.",
      "sol": [
       {
+       "p": "Clear the negative power on the bracket first, then collect the powers of $m$."
+      },
+      {
        "w": "$(2m)^{-2} = \\dfrac{1}{4m^2}$",
        "r": "Move the negative power to the bottom.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 2m$, $n = 2$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$\\dfrac14 m^{-2 + 5 + 1}$",
        "r": "Add and subtract the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "dividing by $m^{-1}$ subtracts $-1$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "$\\dfrac{m^4}{4}$",
        "r": "Work out the exponent.",
        "m": "A1"
+      },
+      {
+       "k": "Try $m = 2$: the top is $\\dfrac{1}{16} \\times 32 = 2$, and $2 \\div \\dfrac12 = 4$, which is $\\dfrac{2^4}{4}$."
       }
      ],
      "ans": "$\\dfrac{m^4}{4}$"
@@ -3922,9 +5299,23 @@ window.UNITS.f6={
      "text": "Write $\\dfrac{1}{49}$ as a power of $7$.",
      "sol": [
       {
+       "p": "$49$ is a power of $7$, and one over a power has a negative exponent."
+      },
+      {
        "w": "$7^{-2}$",
        "r": "$49 = 7^2$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 7$, $n = 2$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "Since $7^2$ is $49$, the answer times $49$ comes to $1$."
       }
      ],
      "ans": "$7^{-2}$"
@@ -3949,14 +5340,28 @@ window.UNITS.f6={
      "text": "Write $y^{2/3}$ in radical form.",
      "sol": [
       {
+       "p": "The $3$ underneath becomes the root, and the $2$ on top stays a power."
+      },
+      {
        "w": "The bottom is the root and the top is the power",
        "r": "Use $a^{m/n} = \\sqrt[n]{a^m}$.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = y$, $m = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$\\sqrt[3]{y^2}$",
        "r": "Write it.",
        "m": "A1"
+      },
+      {
+       "k": "Take $y = 8$: squaring the cube root gives $2^2 = 4$, and $\\sqrt[3]{64} = 4$ too."
       }
      ],
      "ans": "$\\sqrt[3]{y^2}$"
@@ -3967,14 +5372,28 @@ window.UNITS.f6={
      "text": "Find $y^{2/3}$ when $y = 125$.",
      "sol": [
       {
+       "p": "Take the cube root first and then square, to keep the numbers small."
+      },
+      {
        "w": "$(\\sqrt[3]{125})^2 = 5^2$",
        "r": "Take the cube root, then square.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 125$, $m = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$25$",
        "r": "Work out the power.",
        "m": "A1"
+      },
+      {
+       "k": "Going the other way, $25^{3/2} = 5^3 = 125$."
       }
      ],
      "ans": "$25$"
@@ -3999,14 +5418,28 @@ window.UNITS.f6={
      "text": "Find $a$ and $b$.",
      "sol": [
       {
+       "p": "Two marked points are enough, and the one at $x = 0$ gives $a$ directly."
+      },
+      {
        "w": "$a = 2$ from $(0, 2)$",
        "r": "The value at $x = 0$ is $a$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Exponential function",
+         "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+         "$x = 0$ gives $y = a$"
+        ]
+       ],
+       "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
       },
       {
        "w": "$b^2 = \\dfrac{8}{2} = 4$, so $b = 2$",
        "r": "Use the point $(2, 8)$.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 1$ this gives $4$, which lies on the curve between the two marked points."
       }
      ],
      "ans": "$a = 2$, $b = 2$"
@@ -4017,6 +5450,9 @@ window.UNITS.f6={
      "text": "Find $y$ when $x = 5$.",
      "sol": [
       {
+       "p": "Put the value of $x$ into the function you found."
+      },
+      {
        "w": "$2 \\cdot 2^5$",
        "r": "Substitute $x = 5$.",
        "m": "M1"
@@ -4024,7 +5460,18 @@ window.UNITS.f6={
       {
        "w": "$64$",
        "r": "Work out the value.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$2^1 \\cdot 2^5 = 2^6$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "Keep doubling from $(2, 8)$: $16$, $32$, $64$."
       }
      ],
      "ans": "$64$"
@@ -4049,14 +5496,28 @@ window.UNITS.f6={
      "text": "Write the number of followers after $m$ months.",
      "sol": [
       {
+       "p": "A $50\\%$ rise each month is the same multiplier every time."
+      },
+      {
        "w": "Multiplier $1.5$",
        "r": "$100\\% + 50\\%$.",
        "m": "M1"
       },
       {
        "w": "$F = 600 (1.5)^m$",
-       "r": "Use the growth model.",
-       "m": "A1"
+       "r": "Let $F$ be the number of followers after $m$ months.",
+       "m": "A1",
+       "rules": [
+        [
+         "Exponential growth",
+         "$y = a(1 + r)^t$, where $r$ is the rate as a decimal",
+         "$a = 600$, $r = 0.5$, with time $m$ months"
+        ]
+       ],
+       "y": "Keeping $100\\%$ and adding the rate multiplies the amount by $1 + r$ in every period."
+      },
+      {
+       "k": "After one month there are $600 + 300 = 900$."
       }
      ],
      "ans": "$F = 600(1.5)^m$"
@@ -4067,6 +5528,9 @@ window.UNITS.f6={
      "text": "After how many whole months is it more than $2000$?",
      "sol": [
       {
+       "p": "Only whole months count, so test values until the total passes $2000$."
+      },
+      {
        "w": "$600(1.5)^3 = 2025$",
        "r": "Test values of $m$.",
        "m": "M1"
@@ -4075,6 +5539,9 @@ window.UNITS.f6={
        "w": "$3$ months",
        "r": "$m = 2$ gives only $1350$.",
        "m": "A1"
+      },
+      {
+       "k": "Month by month the followers are $900$, $1350$, $2025$."
       }
      ],
      "ans": "$3$ months"
@@ -4099,6 +5566,9 @@ window.UNITS.f6={
      "text": "Write the amount $A$ after $p$ four-hour periods.",
      "sol": [
       {
+       "p": "One period is one halving, so the exponent is the number of periods."
+      },
+      {
        "w": "Each period multiplies by $\\dfrac12$",
        "r": "Halving means factor $0.5$.",
        "m": "M1"
@@ -4106,7 +5576,18 @@ window.UNITS.f6={
       {
        "w": "$A = 80 \\left(\\dfrac12\\right)^p$",
        "r": "Use $y = a b^x$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Exponential function",
+         "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+         "$a = 80$, $b = \\dfrac12$"
+        ]
+       ],
+       "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
+      },
+      {
+       "k": "After one period, $p = 1$, there is $40$ mg."
       }
      ],
      "ans": "$A = 80 (0.5)^p$"
@@ -4117,6 +5598,9 @@ window.UNITS.f6={
      "text": "How much is left after $16$ hours?",
      "sol": [
       {
+       "p": "Turn the hours into periods before substituting."
+      },
+      {
        "w": "$p = 16 \\div 4 = 4$",
        "r": "Count the periods.",
        "m": "M1"
@@ -4125,6 +5609,9 @@ window.UNITS.f6={
        "w": "$80 \\times \\dfrac{1}{16} = 5$ mg",
        "r": "Substitute $p = 4$.",
        "m": "A1"
+      },
+      {
+       "k": "Halving four times gives $40, 20, 10, 5$."
       }
      ],
      "ans": "$5$ mg"
@@ -4149,14 +5636,28 @@ window.UNITS.f6={
      "text": "Find the common ratio.",
      "sol": [
       {
+       "p": "Two steps of the ratio take the second term to the fourth."
+      },
+      {
        "w": "$\\dfrac{a_4}{a_2} = r^2 = \\dfrac14$",
-       "r": "Two steps from $a_2$ to $a_4$.",
-       "m": "M1"
+       "r": "Let $r$ be the common ratio. It is used twice from $a_2$ to $a_4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Geometric sequence",
+         "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+         "$a_4 = a_2 r^2$"
+        ]
+       ],
+       "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
       },
       {
        "w": "$r = \\dfrac12$",
        "r": "Terms are positive.",
        "m": "A1"
+      },
+      {
+       "k": "Halving twice takes $20$ to $10$ and then $5$."
       }
      ],
      "ans": "$r = \\dfrac12$"
@@ -4167,14 +5668,28 @@ window.UNITS.f6={
      "text": "Find $a_1$ and $a_6$.",
      "sol": [
       {
+       "p": "Divide by the ratio to go back, and multiply by it to go forward."
+      },
+      {
        "w": "$a_1 = 20 \\div \\dfrac12 = 40$",
        "r": "Go one step back.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Geometric sequence",
+         "$a_n = a_1 r^{n-1}$, where $r$ is the common ratio",
+         "$a_1 = a_2 \\div r$"
+        ]
+       ],
+       "y": "Reaching term $n$ from term $1$ takes $n - 1$ multiplications by $r$."
       },
       {
        "w": "$a_6 = 5 \\times \\dfrac14 = \\dfrac54$",
        "r": "Go two steps on from $a_4$.",
        "m": "A1"
+      },
+      {
+       "k": "Five halvings of $40$ give $\\dfrac{40}{32} = \\dfrac54$."
       }
      ],
      "ans": "$40$ and $\\dfrac54$"
@@ -4199,14 +5714,28 @@ window.UNITS.f6={
      "text": "Write the value after $t$ years.",
      "sol": [
       {
-       "w": "$V = 600000 (0.9)^t$",
-       "r": "Ninety percent remains each year.",
-       "m": "M1"
+       "p": "A $10\\%$ loss each year leaves $90\\%$, and that is the multiplier."
       },
       {
-       "w": "model written",
-       "r": "$a = 600000$, $b = 0.9$.",
+       "w": "$V = 600000 (0.9)^t$",
+       "r": "Let $V$ be the value in baht after $t$ years. $90\\%$ remains each year.",
+       "m": "M1",
+       "rules": [
+        [
+         "Exponential decay",
+         "$y = a(1 - r)^t$, where $r$ is the rate as a decimal",
+         "$a = 600000$, $r = 0.1$"
+        ]
+       ],
+       "y": "Losing the fraction $r$ leaves $1 - r$ of the amount after each period."
+      },
+      {
+       "w": "Start $600000$, multiplier $0.9$",
+       "r": "Name the two numbers in the model.",
        "m": "A1"
+      },
+      {
+       "k": "At $t = 1$ the car is worth $540\\,000$ baht."
       }
      ],
      "ans": "$V = 600000(0.9)^t$"
@@ -4217,6 +5746,9 @@ window.UNITS.f6={
      "text": "Find the value after $3$ years.",
      "sol": [
       {
+       "p": "Three years means three multiplications by the same factor."
+      },
+      {
        "w": "$600000 \\times 0.729$",
        "r": "$0.9^3 = 0.729$.",
        "m": "M1"
@@ -4225,6 +5757,9 @@ window.UNITS.f6={
        "w": "$437\\,400$ baht",
        "r": "Multiply.",
        "m": "A1"
+      },
+      {
+       "k": "Take off a tenth each time: $60\\,000$, then $54\\,000$, then $48\\,600$, leaving $437\\,400$."
       }
      ],
      "ans": "$437\\,400$ baht"
@@ -4235,6 +5770,9 @@ window.UNITS.f6={
      "text": "A second model says the value falls by $60\\,000$ each year. Which model gives the higher value after $5$ years?",
      "sol": [
       {
+       "p": "Work out both models at $t = 5$ and compare."
+      },
+      {
        "w": "Exponential $\\approx 354\\,294$, linear $300\\,000$",
        "r": "Work out both at $t = 5$.",
        "m": "M1"
@@ -4243,6 +5781,9 @@ window.UNITS.f6={
        "w": "The exponential model",
        "r": "Its yearly fall gets smaller.",
        "m": "R1"
+      },
+      {
+       "k": "In year $5$ the exponential model loses about $39\\,000$ baht, well under $60\\,000$."
       }
      ],
      "ans": "the exponential model"
@@ -4268,14 +5809,40 @@ window.UNITS.f6={
      "text": "Find its side length.",
      "sol": [
       {
+       "p": "The side is the cube root of the volume, and with a power of $2$ that is easy."
+      },
+      {
+       "f": "[[solid box 3 3 3 | w s]]",
+       "c": "Let $s$ be the side length in cm."
+      },
+      {
        "w": "$s = (2^9)^{1/3}$",
        "r": "Cube root of the volume.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a^{1/3} = \\sqrt[3]{a}$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$s = 2^3 = 8$ cm",
        "r": "Multiply the exponents.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$9 \\times \\dfrac13 = 3$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "A cube $8$ cm on each edge holds $512$ cm³, which is $2^9$."
       }
      ],
      "ans": "$8$ cm"
@@ -4286,6 +5853,9 @@ window.UNITS.f6={
      "text": "Find its total surface area as a power of $2$ times $3$.",
      "sol": [
       {
+       "p": "A cube has six equal square faces."
+      },
+      {
        "w": "$6 \\times (2^3)^2$",
        "r": "Six square faces.",
        "m": "M1"
@@ -4293,7 +5863,18 @@ window.UNITS.f6={
       {
        "w": "$3 \\times 2^7$ cm²",
        "r": "$6 = 3 \\times 2$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$2^1 \\cdot 2^6 = 2^7$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "As numbers, $6 \\times 64$ and $3 \\times 128$ are both $384$."
       }
      ],
      "ans": "$3 \\times 2^7$"
