@@ -1463,7 +1463,7 @@ Solve $x^2 + 4x - 3 = 0$.
 @@trap Watch out: the whole top is divided
 In $\dfrac{-4 \pm 2\sqrt{7}}{2}$ both terms are divided by 2. It is not $-4 \pm \sqrt{7}$.
 @@mcq First step
-Before using the formula on $3x^2 = 5x - 1$, what should you write?
+Before using the quadratic formula on $3x^2 = 5x - 1$, what should you write?
 * $3x^2 - 5x + 1 = 0$ :: Then $a = 3$, $b = -5$, $c = 1$.
 - $3x^2 + 5x - 1 = 0$ :: Signs change when terms cross the equals sign. ::: Moved terms across without changing their signs.
 - $3x^2 - 5x - 1 = 0$ :: The $-1$ becomes $+1$. ::: Changed one sign and left the other.
@@ -1510,7 +1510,7 @@ For which $k$ does $x^2 - 8x + k = 0$ have exactly one solution?
 >> $4k = 64$, so $k = 16$ || Add $4k$ to both sides, then divide by $4$.
 ~check With $k = 16$ the left side is $(x - 4)^2$, which has one root.
 @@frq Basic | Two clean roots
-(a) [3] Use the formula to solve $x^2 + 5x + 4 = 0$.
+(a) [3] Use the quadratic formula to solve $x^2 + 5x + 4 = 0$.
 ~plan Use the formula with care. A perfect square under the root will signal tidy answers.
 >> $x = \dfrac{-5 \pm \sqrt{5^2 - 4(1)(4)}}{2(1)}$ || Substitute the three coefficients into the formula. || M1
 ~rule Quadratic formula | $a = 1$, $b = 5$, $c = 4$

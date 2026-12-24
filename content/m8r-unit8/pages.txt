@@ -193,7 +193,7 @@ The volume of a sphere with radius $r$ is
 ~rule Sphere volume | radius $r$
 ~check For $r = 3$ this gives $36\pi$, two thirds of the cylinder that just holds it.
 @@mcq First step
-A sphere has diameter $12$ cm. Before using the formula you should
+A sphere has diameter $12$ cm. Before using the formula for its volume, you should
 
 [[solid sph 6 | d 12 cm]]
 

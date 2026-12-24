@@ -6563,7 +6563,7 @@ window.UNITS.u2={
      "id": "u2-p10-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "Before using the formula on $3x^2 = 5x - 1$, what should you write?",
+     "stem": "Before using the quadratic formula on $3x^2 = 5x - 1$, what should you write?",
      "opts": [
       {
        "t": "$3x^2 + 5x + 1 = 0$",
@@ -6797,7 +6797,7 @@ window.UNITS.u2={
       {
        "label": "a",
        "marks": 3,
-       "text": "Use the formula to solve $x^2 + 5x + 4 = 0$.",
+       "text": "Use the quadratic formula to solve $x^2 + 5x + 4 = 0$.",
        "sol": [
         {
          "p": "Use the formula with care. A perfect square under the root will signal tidy answers."

@@ -3330,7 +3330,7 @@ window.UNITS.r5={
      "id": "r5-p7-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student uses the formula for $x^2 - 4x - 1 = 0$ and writes $x = \\dfrac{-4 \\pm \\sqrt{16 + 4}}{2}$. What is wrong?",
+     "stem": "A student uses the quadratic formula for $x^2 - 4x - 1 = 0$ and writes $x = \\dfrac{-4 \\pm \\sqrt{16 + 4}}{2}$. What is wrong?",
      "opts": [
       {
        "t": "The $+4$ should be $-4$",
@@ -3907,7 +3907,7 @@ window.UNITS.r5={
      "id": "r5-p8-m2",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "For $5x^2 + 3x - 4 = 0$ the discriminant is $89$. What does this tell you about the method?",
+     "stem": "For $5x^2 + 3x - 4 = 0$ the discriminant is $89$. What does this tell you about which method to use?",
      "opts": [
       {
        "t": "Factoring with whole numbers will not work, so use the formula",

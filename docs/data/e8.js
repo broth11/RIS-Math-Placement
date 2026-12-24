@@ -710,7 +710,7 @@ window.UNITS.e8={
      "id": "e8-p3-m2",
      "type": "mcq",
      "kind": "First step",
-     "stem": "A sphere has diameter $12$ cm. Before using the formula you should\n\n[[solid sph 6 | d 12 cm]]",
+     "stem": "A sphere has diameter $12$ cm. Before using the formula for its volume, you should\n\n[[solid sph 6 | d 12 cm]]",
      "opts": [
       {
        "t": "cube the diameter",
