@@ -1,11 +1,16 @@
 @@mcq 1 | Key idea
 Which equals $\sin 30^\circ$?
 * $\dfrac12$ :: The side opposite $30^\circ$ is half the hypotenuse.
-- $\dfrac{\sqrt3}{2}$ :: That is $\cos 30^\circ$.
-- $\dfrac{1}{\sqrt3}$ :: That is $\tan 30^\circ$.
-- $1$ :: That is $\sin 90^\circ$.
+- $\dfrac{\sqrt3}{2}$ :: That is $\cos 30^\circ$. ::: That is the other leg over the hypotenuse, which is $\cos 30^\circ$.
+- $\dfrac{1}{\sqrt3}$ :: That is $\tan 30^\circ$. ::: That is the short leg over the long leg, which is $\tan 30^\circ$.
+- $1$ :: That is $\sin 90^\circ$. ::: A sine of $1$ needs the opposite side to be the hypotenuse, which happens at $90^\circ$.
+~plan Find a triangle with a $30^\circ$ angle whose sides you know: half of an equilateral triangle.
 >> [[geo auto | poly 0,0 4,0 2,3.464 | dash 2,3.464 2,0 | rt 2,0 2,3.464 4,0 | side 2,3.464 4,0 2 | side 4,0 2,0 1 | ang 2,3.464 2,0 4,0 30°]] || Half of an equilateral triangle with side 2.
->> Triangle with sides $1$, $\sqrt3$, $2$ || Opposite is $1$, hypotenuse $2$.
+>> Triangle with sides $1$, $\sqrt3$, $2$ || Half of an equilateral triangle of side $2$ has these sides.
+~rule Isosceles triangle altitude
+>> $\sin 30^\circ = \dfrac12$ || The side facing $30^\circ$ is $1$, and the hypotenuse is $2$.
+~rule Sine ratio | opposite $1$, hypotenuse $2$
+~check The calculator in degree mode also gives $0.5$.
 ?? sin(pi/6)==R(1,2)
 @@mcq 2 | Common mistake
 A leg next to a $25^\circ$ angle is $7$. Which is the opposite leg?
@@ -13,17 +18,24 @@ A leg next to a $25^\circ$ angle is $7$. Which is the opposite leg?
 [[geo auto | poly 0,0 9,0 9,4.197 | rt 9,0 0,0 9,4.197 | side 9,0 0,0 7 | side 9,4.197 9,0 ? | ang 0,0 9,4.197 9,0 25°]]
 
 * $7\tan 25^\circ$ :: Opposite $=$ adjacent $\times \tan$.
-- $\dfrac{7}{\tan 25^\circ}$ :: That divides by tangent.
-- $7\sin 25^\circ$ :: That needs the hypotenuse.
-- $7\cos 25^\circ$ :: That gives an adjacent side from a hypotenuse.
->> $\tan 25^\circ = \dfrac{x}{7}$ || Multiply by $7$.
+- $\dfrac{7}{\tan 25^\circ}$ :: That divides by tangent. ::: Divided by the tangent, which is how to find the adjacent leg from the opposite one.
+- $7\sin 25^\circ$ :: That needs the hypotenuse. ::: Sine needs the hypotenuse, and $7$ is a leg.
+- $7\cos 25^\circ$ :: That gives an adjacent side from a hypotenuse. ::: Cosine links the hypotenuse to the adjacent leg, and there is no hypotenuse here.
+~plan Both sides in play are legs, so the ratio is tangent.
+>> [[geo auto | poly 0,0 9,0 9,4.197 | rt 9,0 0,0 9,4.197 | side 9,0 0,0 7 | side 9,4.197 9,0 x | ang 0,0 9,4.197 9,0 25°]] || Let $x$ be the opposite leg.
+>> $\tan 25^\circ = \dfrac{x}{7}$, so $x = 7\tan 25^\circ$ || Write the ratio, then multiply both sides by $7$.
+~rule Tangent ratio | opposite $x$, adjacent $7$
+~check $25^\circ$ is below $45^\circ$, so the opposite leg is shorter than $7$. It is about $3.26$.
 @@mcq 3 | Conclusion
 If $\sin\theta = 0.5$ and $\theta$ is acute, then $\theta =$
 * $30^\circ$ :: $\sin^{-1}(0.5)$.
-- $60^\circ$ :: That is $\sin^{-1}(0.866)$.
-- $45^\circ$ :: $\sin 45^\circ = 0.707$.
-- $50^\circ$ :: The ratio is not the angle.
->> $\theta = \sin^{-1}(0.5)$ || Use the inverse.
+- $60^\circ$ :: That is $\sin^{-1}(0.866)$. ::: $\sin 60^\circ$ is about $0.866$. It is $\cos 60^\circ$ that equals $0.5$.
+- $45^\circ$ :: $\sin 45^\circ = 0.707$. ::: $\sin 45^\circ$ is about $0.707$, which is too big.
+- $50^\circ$ :: The ratio is not the angle. ::: Read the ratio as a share of $100$. The sine does not grow in step with the angle.
+~plan The ratio is known and the angle is wanted, so undo the sine.
+>> $\theta = \sin^{-1}(0.5) = 30^\circ$ || Use the inverse sine.
+~rule Inverse trigonometric ratio | the ratio is $\sin\theta = 0.5$
+~check Going forwards, $\sin 30^\circ = \dfrac12$.
 ?? asin(R(1,2))==pi/6
 @@mcq 5 | First step
 An angle of elevation is $40^\circ$ from $20$ m away. The height is
@@ -31,44 +43,62 @@ An angle of elevation is $40^\circ$ from $20$ m away. The height is
 [[geo auto | poly 0,0 20,0 20,16.782 | rt 20,0 0,0 20,16.782 | side 20,0 0,0 20 m | side 20,16.782 20,0 h | ang 0,0 20,16.782 20,0 40°]]
 
 * $20\tan 40^\circ$ :: Height over distance.
-- $20\sin 40^\circ$ :: The distance is not the hypotenuse.
-- $\dfrac{20}{\tan 40^\circ}$ :: The ratio is inverted.
-- $20\cos 40^\circ$ :: This is not the height.
->> $\tan 40^\circ = \dfrac{h}{20}$ || Opposite over adjacent.
+- $20\sin 40^\circ$ :: The distance is not the hypotenuse. ::: Sine needs the hypotenuse, and the $20$ m is along the ground.
+- $\dfrac{20}{\tan 40^\circ}$ :: The ratio is inverted. ::: Divided. The height is on top of the ratio, so multiply.
+- $20\cos 40^\circ$ :: This is not the height. ::: Cosine gives a side next to the angle, not the height facing it.
+~plan The $20$ m is next to the angle and the height faces it, so use tangent.
+>> $\tan 40^\circ = \dfrac{h}{20}$, so $h = 20\tan 40^\circ$ || Write the ratio, then multiply both sides by $20$.
+~rule Tangent ratio | opposite $h$, adjacent $20$
+~check Below $45^\circ$ the height is less than the distance: $20\tan 40^\circ \approx 16.8$.
 @@mcq 7 | Key idea
 The bearing due west is
 * $270^\circ$ :: Three quarters of a turn clockwise.
-- $090^\circ$ :: That is east.
-- $180^\circ$ :: That is south.
-- $360^\circ$ :: That is north.
+- $090^\circ$ :: That is east. ::: $090^\circ$ is a quarter turn, which faces east.
+- $180^\circ$ :: That is south. ::: $180^\circ$ is half a turn, which faces south.
+- $360^\circ$ :: That is north. ::: $360^\circ$ is a full turn, back to north.
+~plan Count clockwise from north in quarter turns.
 >> [[geo auto | north 0,0 5 | arr 0,0 -6,0 | dash 0,0 0,-3 | bear 0,0 270 270°]]
->> Clockwise from north || $270^\circ$.
+>> Clockwise from north: east $090^\circ$, south $180^\circ$, west $270^\circ$ || Turn three quarters of the way round.
+~check One more quarter turn gives $360^\circ$, back at north.
+~skip rule: this uses only the meaning of a bearing
 @@mcq 4 | Common mistake
 In an isosceles triangle with legs $9$ and vertex angle $50^\circ$, the half base is
 
 [[geo auto | poly -3.804,0 3.804,0 0,8.157 | side 0,8.157 3.804,0 9 | side -3.804,0 0,8.157 9 | ang 0,8.157 3.804,0 -3.804,0 50°]]
 
 * $9\sin 25^\circ$ :: The altitude halves the angle.
-- $9\sin 50^\circ$ :: The angle must be halved.
-- $9\cos 25^\circ$ :: That gives the height.
-- $18\sin 25^\circ$ :: That is the full base.
->> [[geo auto | poly -3.804,0 3.804,0 0,8.157 | side 0,8.157 3.804,0 9 | side -3.804,0 0,8.157 9 | dash 0,0 0,8.157 | rt 0,0 0,8 3,0 | ang 0,8.157 0,0 3.804,0 25°]]
->> $\sin 25^\circ = \dfrac{x}{9}$ || Right triangle.
+- $9\sin 50^\circ$ :: The angle must be halved. ::: Used the whole $50^\circ$. The altitude cuts it into two angles of $25^\circ$.
+- $9\cos 25^\circ$ :: That gives the height. ::: That is the height, the leg that touches the $25^\circ$ angle.
+- $18\sin 25^\circ$ :: That is the full base. ::: That is the whole base, twice what was asked.
+~plan The ratios need a right angle, so draw the altitude. It halves both the $50^\circ$ and the base.
+>> [[geo auto | poly -3.804,0 3.804,0 0,8.157 | side 0,8.157 3.804,0 9 | side -3.804,0 0,8.157 9 | dash 0,0 0,8.157 | rt 0,0 0,8 3,0 | ang 0,8.157 0,0 3.804,0 25° | side 3.804,0 0,0 x]] || Let $x$ be half of the base.
+>> $\sin 25^\circ = \dfrac{x}{9}$, so $x = 9\sin 25^\circ$ || In one half, $x$ faces $25^\circ$ and $9$ is the hypotenuse.
+~rule Isosceles triangle altitude
+~rule Sine ratio | opposite $x$, hypotenuse $9$
+~check The whole base is then about $7.6$, shorter than the equal sides, as expected for a top angle under $60^\circ$.
 @@mcq 8 | Conclusion
 The angle between a vertical pole and level ground is
 * $90^\circ$ :: A vertical line is perpendicular to the plane.
-- $0^\circ$ :: That is a line in the plane.
-- $45^\circ$ :: This is not vertical.
-- $180^\circ$ :: That is a straight line.
->> Perpendicular to the plane || Projection is a point.
+- $0^\circ$ :: That is a line in the plane. ::: $0^\circ$ would mean the pole lies flat on the ground.
+- $45^\circ$ :: This is not vertical. ::: $45^\circ$ is a pole leaning halfway over.
+- $180^\circ$ :: That is a straight line. ::: $180^\circ$ is a straight line, with no turn up from the ground.
+~plan A vertical line meets level ground square, whichever direction you measure from.
+>> Perpendicular to the ground, so $90^\circ$ || Take the angle between the pole and any line on the ground through its foot.
+~check Seen from the east, the north or anywhere else, a pole that does not lean looks square to the ground.
+~skip rule: this is a definition
 @@frq 1,2 | On-level | Solve with one angle
 A right triangle has an angle of $34^\circ$ and hypotenuse $16$.
 
 [[geo auto | poly 0,0 13.265,0 13.265,8.947 | rt 13.265,0 0,0 13.265,8.947 | side 0,0 13.265,8.947 16 | ang 0,0 13.265,8.947 13.265,0 34°]]
 
 (a) [4] Find both legs.
->> $a = 16\sin 34^\circ = 8.95$ || Opposite side. || M1A1
->> $b = 16\cos 34^\circ = 13.3$ || Adjacent side. || M1A1
+~plan With the hypotenuse known, sine gives the leg facing the angle and cosine the leg touching it.
+>> [[geo auto | poly 0,0 13.265,0 13.265,8.947 | rt 13.265,0 0,0 13.265,8.947 | side 0,0 13.265,8.947 16 | side 13.265,8.947 13.265,0 a | side 13.265,0 0,0 b | ang 0,0 13.265,8.947 13.265,0 34°]] || Let $a$ be the leg facing $34^\circ$ and $b$ the leg next to it.
+>> $a = 16\sin 34^\circ = 8.95$ || Find the opposite leg. || M1A1
+~rule Sine ratio | opposite $a$, hypotenuse $16$
+>> $b = 16\cos 34^\circ = 13.3$ || Find the adjacent leg. || M1A1
+~rule Cosine ratio | adjacent $b$, hypotenuse $16$
+~check The legs fit the hypotenuse: $8.95^2 + 13.26^2$ is about $256 = 16^2$.
 = $8.95$ and $13.3$
 ?? near(16*sin(rad(34)),8.95) and near(16*cos(rad(34)),13.3)
 @@frq 1,3 | On-level | Find angles
@@ -77,8 +107,14 @@ A right triangle has legs $5$ and $12$.
 [[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 12 | side 12,5 12,0 5]]
 
 (a) [4] Find the hypotenuse and the smallest angle.
->> $\sqrt{25 + 144} = 13$ || Pythagoras. || M1A1
->> $\tan^{-1}\left(\dfrac{5}{12}\right) = 22.6^\circ$ || Smallest angle is opposite $5$. || M1A1
+~plan Two legs give the third side. The smallest angle is the one facing the shortest side.
+>> [[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,0 0,0 12 | side 12,5 12,0 5 | ang 0,0 12,5 12,0 θ]] || Let $\theta$ be the angle facing the side $5$.
+>> $\sqrt{25 + 144} = 13$ || Find the hypotenuse. || M1A1
+~rule Pythagorean theorem | the legs are $5$ and $12$
+>> $\theta = \tan^{-1}\left(\dfrac{5}{12}\right) = 22.6^\circ$ || Use the two legs to find the angle. || M1A1
+~rule Tangent ratio | opposite $5$, adjacent $12$
+~rule Inverse trigonometric ratio
+~check The other acute angle is $90^\circ - 22.6^\circ = 67.4^\circ$, which is bigger, so $22.6^\circ$ is the smallest.
 = $13$ and $22.6^\circ$
 ?? near(deg(atan(R(5,12))),22.6)
 @@frq 4 | On-level | A rhombus
@@ -87,9 +123,15 @@ A rhombus has diagonals $16$ cm and $12$ cm.
 [[geo auto | poly 0,-6 8,0 0,6 -8,0 | dash -8,0 8,0 | dash 0,-6 0,6 | tag 4,0 s 16 cm | tag 0,-3 w 12 cm]]
 
 (a) [4] Find a side and an interior angle.
+~plan The diagonals cross at right angles and halve each other, so a quarter of the rhombus is a right triangle.
 >> [[geo auto | poly 0,0 8,0 8,6 | rt 8,0 0,0 8,6 | side 8,0 0,0 8 | side 8,6 8,0 6 | side 0,0 8,6 side]] || The diagonals bisect each other at right angles, so each half diagonal is a leg.
->> $\sqrt{8^2 + 6^2} = 10$ cm || Half diagonals form a right triangle. || M1A1
->> $2\tan^{-1}\left(\dfrac{6}{8}\right) = 73.7^\circ$ || Diagonals bisect the angles. || M1A1
+>> $\sqrt{8^2 + 6^2} = 10$ cm || The half diagonals $8$ and $6$ are the legs, and the side is the hypotenuse. || M1A1
+~rule Rhombus diagonals
+~rule Pythagorean theorem | the legs are $8$ and $6$
+>> $2\tan^{-1}\left(\dfrac{6}{8}\right) = 73.7^\circ$ || Find the angle in one triangle and double it, as the diagonal halves the corner. || M1A1
+~rule Tangent ratio | opposite $6$, adjacent $8$
+~rule Inverse trigonometric ratio
+~check The other corner is $2\tan^{-1}\left(\dfrac86\right) = 106.3^\circ$, and $73.7 + 106.3 = 180$.
 = $10$ cm, $73.7^\circ$
 ?? near(2*deg(atan(R(6,8))),73.7)
 @@frq 5,6 | On-level | A kite
@@ -98,18 +140,27 @@ A kite string is $70$ m long and makes $48^\circ$ with the ground. The hand hold
 [[geo auto 250 230 | seg 0,0 46.839,52.02 | dash 0,0 46.839,0 | dash 46.839,52.02 46.839,0 | seg -8,-7 60,-7 | seg 0,-7 0,0 | side 0,0 46.839,52.02 70 m | ang 0,0 46.839,0 46.839,52.02 48° | side 0,0 0,-7 1.2 m | dot 46.839,52.02]]
 
 (a) [3] Find the height of the kite.
->> $70\sin 48^\circ = 52.02$ m above the hand || Right triangle. || M1
->> $52.02 + 1.2$ || Add the hand height. || M1
->> $53.2$ m || Round. || A1
+~plan The string is the hypotenuse of a triangle that starts at the hand, not the ground. Find the rise, then add the hand's height.
+>> $70\sin 48^\circ = 52.02$ m above the hand || The height above the hand faces the $48^\circ$. || M1
+~rule Sine ratio | opposite is the rise, hypotenuse $70$
+>> $52.02 + 1.2$ || Add the height of the hand. || M1
+>> $53.2$ m || Round to $3$ significant figures. || A1
+~check The kite cannot be higher than the string plus the hand, and $53.2 < 71.2$.
 = $53.2$ m
 ?? near(70*sin(rad(48))+1.2,53.2)
 @@frq 3,7 | On-level | A bearing
 A plane flies $90$ km east and then $40$ km south.
 (a) [4] Find its distance and bearing from the start.
->> $\sqrt{90^2 + 40^2} = 98.5$ km || Pythagoras. || M1A1
->> $\tan\theta = \dfrac{40}{90}$, $\theta = 24.0^\circ$ south of east || Angle from the east direction. || M1
->> Bearing $090 + 24 = 114^\circ$ || Measure clockwise from north. || A1
+~plan East and then south make a right angle. A bearing starts at north, so the angle found from east needs $90^\circ$ added.
+>> [[geo auto 310 220 | north 0,0 35 | seg 0,0 90,0 | seg 90,0 90,-40 | seg 0,0 90,-40 | rt 90,0 0,0 90,-40 | side 0,0 90,0 90 km | side 90,0 90,-40 40 km | ang 0,0 90,0 90,-40 θ]] || Let $\theta$ be the angle of the direct path below due east.
+>> $\sqrt{90^2 + 40^2} = 98.5$ km || Find the direct distance. || M1A1
+~rule Pythagorean theorem | the legs are $90$ and $40$
+>> $\tan\theta = \dfrac{40}{90}$, $\theta = 24.0^\circ$ south of east || Use the two legs. || M1
+~rule Tangent ratio | opposite $40$, adjacent $90$
+~rule Inverse trigonometric ratio
+>> Bearing $090 + 24 = 114^\circ$ || Turn $90^\circ$ from north to east, then $24^\circ$ more. || A1
 >> [[geo auto 310 220 | north 0,0 35 | seg 0,0 90,0 | seg 90,0 90,-40 | seg 0,0 90,-40 | rt 90,0 0,0 90,-40 | side 0,0 90,0 90 km | side 90,0 90,-40 40 km | side 90,-40 0,0 98.5 km | ang 0,0 90,0 90,-40 24° | bear 0,0 114]] || The bearing is 90° + 24° = 114°.
+~check $114^\circ$ is a little past east towards south, which matches far east and not so far south.
 = $98.5$ km, $114^\circ$
 ?? near(sqrt(9700),98.5) and near(90+deg(atan(R(4,9))),114)
 @@frq 8 | On-level | A cuboid
@@ -118,9 +169,14 @@ A cuboid is $12$ cm by $5$ cm by $9$ cm high.
 [[solid box 12 5 9 | w 12 cm | d 5 cm | h 9 cm]]
 
 (a) [4] Find the angle between the space diagonal and the base.
->> Base diagonal $\sqrt{144 + 25} = 13$ cm || Pythagoras in the base. || M1A1
->> $\tan\theta = \dfrac{9}{13}$ so $\theta = 34.7^\circ$ || Height over base diagonal. || M1A1
->> [[geo auto | poly 0,0 13,0 13,9 | rt 13,0 0,0 13,9 | side 13,0 0,0 13 cm | side 13,9 13,0 9 cm | ang 0,0 13,9 13,0 34.7°]]
+~plan The angle is between the space diagonal and its shadow, the base diagonal. Find that diagonal first.
+>> [[geo auto | poly 0,0 13,0 13,9 | rt 13,0 0,0 13,9 | side 13,0 0,0 base diagonal | side 13,9 13,0 9 cm | ang 0,0 13,9 13,0 θ]] || Let $\theta$ be the angle between the space diagonal and the base.
+>> Base diagonal $\sqrt{144 + 25} = 13$ cm || Use the $12$ cm and $5$ cm edges of the base. || M1A1
+~rule Pythagorean theorem | the legs are $12$ and $5$
+>> $\tan\theta = \dfrac{9}{13}$ so $\theta = 34.7^\circ$ || Divide the height by the base diagonal. || M1A1
+~rule Tangent ratio | opposite $9$, adjacent $13$
+~rule Inverse trigonometric ratio
+~check The height $9$ is less than the base diagonal $13$, so the angle is below $45^\circ$.
 = $34.7^\circ$
 ?? near(deg(atan(R(9,13))),34.7)
 @@frq 2,3,6 | Multistage | A ramp
@@ -129,20 +185,32 @@ A ramp of length $6$ m rises to a door $0.9$ m above the ground.
 [[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m]]
 
 (a) [2] Find the angle of the ramp.
->> $\sin\theta = \dfrac{0.9}{6}$ || Opposite over hypotenuse. || M1
->> $\theta = 8.63^\circ$ || Use inverse sine. || A1
+~plan The ramp is the hypotenuse and the rise faces the angle, so use sine.
+>> [[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 θ]] || Let $\theta$ be the angle of the ramp.
+>> $\sin\theta = \dfrac{0.9}{6}$ || Divide the rise by the length of the ramp. || M1
+~rule Sine ratio | opposite $0.9$, hypotenuse $6$
+>> $\theta = 8.63^\circ$ || Undo the sine. || A1
+~rule Inverse trigonometric ratio
+~check Going forwards, $6\sin 8.63^\circ \approx 0.90$ m, the rise.
 = $8.63^\circ$
 ?? near(deg(asin(0.15)),8.63)
 (b) [2] Find the horizontal length.
->> $\sqrt{6^2 - 0.9^2}$ || Pythagoras. || M1
->> $5.93$ m || Work this out with the calculator in degree mode. || A1
+~plan Two sides of the right triangle are known and no angle is needed for the third.
+>> $\sqrt{6^2 - 0.9^2}$ || Set up the missing leg. || M1
+~rule Pythagorean theorem | $c = 6$ and one leg is $0.9$
+>> $5.93$ m || Work out the square root. || A1
 >> [[geo auto | poly 0,0 8,0 8,1.6 | rt 8,0 0,0 8,1.6 | side 8,0 0,0 5.93 m | side 8,1.6 8,0 0.9 m | side 0,0 8,1.6 6 m | ang 0,0 8,1.6 8,0 8.63°]] || Not to scale
+~check A leg is shorter than the hypotenuse, and $5.93 < 6$, only just, because the ramp is gentle.
 = $5.93$ m
 ?? near(sqrt(36-0.81),5.93)
 (c) [3] A rule says the angle must be at most $5^\circ$. Find the length needed.
->> $\sin 5^\circ = \dfrac{0.9}{L}$ || Use the maximum angle. || M1
->> $L = \dfrac{0.9}{\sin 5^\circ}$ || Swap the unknown length and the trig ratio. || M1
->> $10.3$ m || Work this out with the calculator in degree mode. || A1
+~plan The rise stays $0.9$ m and the angle is now $5^\circ$. The ramp length is an unknown hypotenuse.
+>> [[geo auto | poly 0,0 10,0 10,1.5 | rt 10,0 0,0 10,1.5 | side 10,1.5 10,0 0.9 m | side 0,0 10,1.5 L | ang 0,0 10,1.5 10,0 5° | tag 5,0 s Not to scale]] || Let $L$ be the length of ramp needed.
+>> $\sin 5^\circ = \dfrac{0.9}{L}$ || Write the sine with the largest angle allowed. || M1
+~rule Sine ratio | opposite $0.9$, hypotenuse $L$
+>> $L = \dfrac{0.9}{\sin 5^\circ}$ || Multiply both sides by $L$, then divide by $\sin 5^\circ$. || M1
+>> $10.3$ m || Use the calculator in degree mode. || A1
+~check A gentler ramp has to be longer than the $6$ m one, and $10.3 > 6$.
 = $10.3$ m
 ?? near(0.9/sin(rad(5)),10.3)
 @@frq 4,5,6 | Multistage | A regular hexagon
@@ -151,16 +219,25 @@ A regular hexagonal garden has sides $6$ m.
 [[geo auto | poly -3,-5.196 3,-5.196 6,0 3,5.196 -3,5.196 -6,0 | side 3,-5.196 -3,-5.196 6 m]]
 
 (a) [3] Find the area.
+~plan A regular hexagon is six equal triangles round the center. Find the area of one and multiply.
 >> [[geo auto | poly -3,-5.196 3,-5.196 6,0 3,5.196 -3,5.196 -6,0 | part 0,0 -3,-5.196 3,-5.196 | dash 0,0 -3,-5.196 | dash 0,0 3,-5.196 | dash 0,0 6,0 | dash 0,0 3,5.196 | dash 0,0 -3,5.196 | dash 0,0 -6,0 | side 3,-5.196 -3,-5.196 6 m]] || Six equilateral triangles with side 6 m.
->> Six equilateral triangles of side $6$ || Central angle $60^\circ$. || M1
->> One area $\dfrac12(6)(6\sin 60^\circ) = 15.59$ m$^2$ || Height $6\sin60^\circ$. || A1
->> Total $93.5$ m$^2$ || Multiply by $6$. || A1
+>> Six equilateral triangles of side $6$ || Each central angle is $60^\circ$ and the two sides from the center are equal. || M1
+~rule Central angle of a regular polygon | $n = 6$
+>> One area $\dfrac12(6)(6\sin 60^\circ) = 15.59$ m$^2$ || The height of one triangle is $6\sin 60^\circ$. || A1
+~rule Sine ratio | opposite is the height, hypotenuse $6$
+~rule Area of a triangle | $b = 6$, and the height is $6\sin 60^\circ$
+>> Total $93.5$ m$^2$ || Multiply the unrounded area by $6$. || A1
+~check The hexagon fits inside a circle of radius $6$, area about $113$ m$^2$, so $93.5$ is sensible.
 = $93.5$ m$^2$
 ?? near(6*R(1,2)*6*6*sin(pi/3),93.5)
 (b) [3] A pole at the center is $4$ m high. Find the angle of elevation of its top from a corner.
->> [[geo auto | poly 0,0 6,0 6,4 | rt 6,0 0,0 6,4 | side 6,0 0,0 6 m | side 6,4 6,0 4 m | ang 0,0 6,4 6,0 ?]] || The distance from the center to a corner is also 6 m.
->> Distance from center to corner is $6$ m || Equilateral triangle. || M1
->> $\tan\theta = \dfrac46$ || Height over distance. || M1
->> $\theta = 33.7^\circ$ || Work this out with the calculator in degree mode. || A1
+~plan The triangles are equilateral, so a corner is $6$ m from the center. The pole stands square to the ground there.
+>> [[geo auto | poly 0,0 6,0 6,4 | rt 6,0 0,0 6,4 | side 6,0 0,0 6 m | side 6,4 6,0 4 m | ang 0,0 6,4 6,0 θ]] || Let $\theta$ be the angle of elevation of the top of the pole from a corner.
+>> Distance from center to corner is $6$ m || Use a side of the equilateral triangle. || M1
+>> $\tan\theta = \dfrac46$ || Divide the height of the pole by the distance to it. || M1
+~rule Tangent ratio | opposite $4$, adjacent $6$
+>> $\theta = 33.7^\circ$ || Use the calculator in degree mode. || A1
+~rule Inverse trigonometric ratio
+~check The pole is shorter than the distance to it, so the angle is below $45^\circ$.
 = $33.7^\circ$
 ?? near(deg(atan(R(4,6))),33.7)

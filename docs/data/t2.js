@@ -1031,7 +1031,8 @@ window.UNITS.t2={
          "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
          "$n = 3$, $k = 8$"
         ]
-       ]
+       ],
+       "y": "An odd power keeps the sign and always increases, so it reaches each value exactly once."
       },
       {
        "w": "$x - 1 = 2$, so $x = 3$",
@@ -1611,7 +1612,7 @@ window.UNITS.t2={
            "$9 \\times \\tfrac13 = 3$ and $-6 \\times \\tfrac13 = -2$"
           ]
          ],
-         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$. $(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\n$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$3a^3b^{-2}$",
@@ -1904,8 +1905,7 @@ window.UNITS.t2={
          "$(a + b)(a - b) = a^2 - b^2$",
          "$a = 2$, $b = \\sqrt7$"
         ]
-       ],
-       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+       ]
       }
      ],
      "marks": 1

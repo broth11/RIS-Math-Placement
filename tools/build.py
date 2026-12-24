@@ -110,7 +110,7 @@ def teach(line, sol, where):
         else:
             formula, why = rules()[name]
             last.setdefault("rules", []).append([name, formula, here])
-            if id(last) not in OWN and why not in last.get("y", ""): last["y"] = f"{last.get('y', '')} {why}".strip()
+            if id(last) not in OWN and why not in last.get("y", ""): last["y"] = f"{last.get('y', '')}\n{why}".strip()
     elif word == "why": last["y"] = rest; OWN.add(id(last))
     else: err(where, f"unknown line ~{word}")
     if not rest: err(where, f"~{word} is empty")

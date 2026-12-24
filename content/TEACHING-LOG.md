@@ -26,3 +26,4 @@ Do not change a question, an option, an answer or a mark during the pass, except
 ## Corrections to questions or answers
 
 None yet.
+| 2026-12-24 | Math 10 Regular Unit 4, skill pages and unit set | 76 | All finished, every picture read. Diagrams were redrawn with each new letter on them, angles of depression are copied down to the object with the reason, and each part has its own plan and check. No question or answer changed. |

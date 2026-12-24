@@ -7,6 +7,7 @@ A patch is a list of blocks. '== p3-m2' is the second multiple choice question o
 the first written question, and '== m4' or '== f2a' the same in a unit set file. Under it:
   W: text    'what this wrong option shows', one line for each wrong option, in the order of the file
   @1         the first diagram step of the old solution, copied as it is (@2 the second, and so on)
+  @-1        drops that diagram on purpose, because a redrawn one replaces it
   anything else is a solution line, and together they replace the old solution.
 """
 import re, sys
@@ -58,8 +59,10 @@ def main(target, patch):
         drawings = [lines[i] for i in at if lines[i].startswith(">> [[")]
         body, used = [], set()
         for l in p["sol"]:
-            m = re.fullmatch(r"@(\d+)", l)
-            if m: used.add(int(m[1])); body.append(drawings[int(m[1]) - 1])
+            m = re.fullmatch(r"@(-?)(\d+)", l)
+            if m:
+                used.add(int(m[2]))
+                if not m[1]: body.append(drawings[int(m[2]) - 1])
             else: body.append(l)
         if len(used) != len(drawings): sys.exit(f"{key}: has {len(drawings)} diagrams, the patch keeps {len(used)}")
         if p["wrong"]:

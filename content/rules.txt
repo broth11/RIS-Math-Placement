@@ -67,3 +67,18 @@ Expected number | $n \times P(A)$ | In the long run, $A$ happens in the fraction
 # Quadratics
 Axis of symmetry | $x = -\dfrac{b}{2a}$ | The two roots in the quadratic formula sit equally far on each side of $x = -\dfrac{b}{2a}$.
 Vertex form | $y = a(x - h)^2 + k$, with vertex $(h, k)$ | $(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there.
+
+# Triangles and trigonometry
+Sine ratio | $\sin\theta = \dfrac{\text{opposite}}{\text{hypotenuse}}$ | Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size.
+Cosine ratio | $\cos\theta = \dfrac{\text{adjacent}}{\text{hypotenuse}}$ | Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change.
+Tangent ratio | $\tan\theta = \dfrac{\text{opposite}}{\text{adjacent}}$ | Tangent measures the steepness of a line at angle $\theta$: rise over run. Every right triangle with that angle has the same steepness.
+Inverse trigonometric ratio | if $\sin\theta = k$, then $\theta = \sin^{-1}k$, and the same for $\cos$ and $\tan$ | The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it.
+Pythagorean theorem | $a^2 + b^2 = c^2$, where $c$ is the hypotenuse | The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$.
+Angle sum of a triangle | $A + B + C = 180^\circ$ | A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line.
+Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
+Isosceles triangle altitude | the altitude to the base bisects the base and the top angle | The altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent.
+Rhombus diagonals | the diagonals of a rhombus bisect each other at right angles | All four sides are equal, so each diagonal is a line of symmetry of the rhombus.
+Central angle of a regular polygon | central angle $= \dfrac{360^\circ}{n}$ | The $n$ equal triangles meet at the center, and together their angles there make one full turn.
+Area of a triangle | $A = \dfrac12 bh$ | A triangle is half of a rectangle with the same base and height.
+Angle-angle similarity | two pairs of equal angles make two triangles similar | The third angles must then be equal too, so one triangle is an enlargement of the other.
+Back bearing | back bearing $=$ bearing $\pm 180^\circ$ | Turning round is half a turn, and north points the same way at both ends.

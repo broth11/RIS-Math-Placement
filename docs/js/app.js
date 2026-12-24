@@ -84,7 +84,7 @@ function html(t, P) {
 }
 // One line of working: what to do, the rule it uses, the working, its mark, and why the rule works (behind a click).
 const more = (name, body) => `<details><summary>${name}</summary><div>${body}</div></details>`;
-const line = (s, marks) => `<li class="teach">${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${(s.rules || []).map(([name, formula, here]) => `<div class="rule"><b>${name}</b><span class="f">${inline(formula)}</span>${here ? `<span class="here">${inline(here)}</span>` : ''}</div>`).join('')}<div class="txt">${html(s.w)}</div>${marks && s.m ? `<span class="mk">${s.m}</span>` : ''}${s.y ? more('Why this works', inline(s.y)) : ''}</li>`;
+const line = (s, marks) => `<li class="teach">${s.r ? `<div class="r">${inline(s.r)}</div>` : ''}${(s.rules || []).map(([name, formula, here]) => `<div class="rule"><b>${name}</b><span class="f">${inline(formula)}</span>${here ? `<span class="here">${inline(here)}</span>` : ''}</div>`).join('')}<div class="txt">${html(s.w)}</div>${marks && s.m ? `<span class="mk">${s.m}</span>` : ''}${s.y ? more('Why this works', s.y.split('\n').map(inline).join('<br>')) : ''}</li>`;
 // A chain under the plan: places and the links between them take turns.
 const chain = L => `<div class="chain">${L.map((t, i) => { const [a, b] = t.split(' = '); return i % 2 ? `<span class="arrow"><small>${inline(t)}</small></span>` : `<span class="link"><small>${inline(a)}</small>${b ? inline(b) : ''}</span>`; }).join('')}</div>`;
 const label = (name, cls, body) => `<li class="lab ${cls}"><b>${name}</b><div>${body}</div></li>`;
