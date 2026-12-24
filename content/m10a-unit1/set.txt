@@ -1,235 +1,345 @@
 @@mcq 1 | Conclusion
 A calculator shows that $y = f(x)$ and $y = 5$ meet at $x = -1.2$ and $x = 4.7$. What do these values solve?
 * $f(x) = 5$ :: At a meeting point both graphs have the same output.
-- $f(x) = 0$ :: That needs the graph of $f$ to meet the $x$-axis.
-- $f(5) = x$ :: The $5$ is an output here, not an input.
-- $f(x) > 5$ :: The meeting points give equality only.
+- $f(x) = 0$ :: That needs the graph of $f$ to meet the $x$-axis. ::: Confused meeting the line $y = 5$ with meeting the $x$-axis.
+- $f(5) = x$ :: The $5$ is an output here, not an input. ::: Put the output $5$ in the place of the input.
+- $f(x) > 5$ :: The meeting points give equality only. ::: Read a meeting point as a whole region.
+~plan The two graphs meet where their heights are equal. Write that as an equation.
 >> [[plot -4 7 -6 12 | fn 0.8(x+1.2)(x-4.7)+5 | dash 0,5 | pt -1.2,5 sw −1.2 | pt 4.7,5 se 4.7]] || An example. The graphs meet where f(x) = 5.
 >> $y = f(x)$ and $y = 5$ meet, so $f(x) = 5$ || At a meeting point both graphs have the same height.
->> $f(-1.2) = 5$ and $f(4.7) = 5$ || The $x$-coordinates are the solutions of this equation.
+~rule Intersections | $g(x) = 5$
+>> $f(-1.2) = 5$ and $f(4.7) = 5$ || The $x$-coordinates are the solutions.
+~check In the sketch, the dashed line at height $5$ cuts the curve at exactly those two places.
 @@mcq 2 | Common mistake
 Which is the complete solution of $x(x - 3) = 2(x - 3)$?
 * $x = 3$ or $x = 2$ :: Move everything to one side: $(x - 3)(x - 2) = 0$.
-- $x = 2$ :: Dividing by $x - 3$ loses the solution $x = 3$.
-- $x = 0$ or $x = 3$ :: The right side is not $0$.
-- $x = -3$ or $x = -2$ :: $x - 3 = 0$ gives $x = 3$.
+- $x = 2$ :: Dividing by $x - 3$ loses the solution $x = 3$. ::: Divided by a factor that can be zero.
+- $x = 0$ or $x = 3$ :: The right side is not $0$. ::: Set the factors of the left side to zero although the right side is not zero.
+- $x = -3$ or $x = -2$ :: $x - 3 = 0$ gives $x = 3$. ::: Changed the signs when reading the roots from the factors.
+~plan The factor $x - 3$ is on both sides. Do not divide by it, because it might be $0$. Move everything to one side.
 >> [[plot -2 5 -6 9 | fn x(x-3) | dash 2,-6 | pt 2,-2 e x = 2 | pt 3,0 se x = 3]] || The graphs of y = x(x − 3) and y = 2(x − 3) meet twice.
->> $x(x - 3) - 2(x - 3) = 0$ || Subtract $2(x - 3)$ from both sides. Do not divide by $x - 3$, because it could be $0$.
+>> $x(x - 3) - 2(x - 3) = 0$ || Subtract $2(x - 3)$ from both sides.
 >> $(x - 3)(x - 2) = 0$ || Take out the common factor $x - 3$.
+~rule Factoring by grouping | the common bracket is $x - 3$
 >> $x = 3$ or $x = 2$ || Set each factor equal to $0$.
+~rule Zero product property | $p = x - 3$, $q = x - 2$
+~check At $x = 3$ both sides are $0$, and at $x = 2$ both sides are $-2$.
 ?? set(solve(x*(x-3)-2*(x-3),x))=={3,2}
 @@mcq 5 | Key idea
 Which inequality has the solution $x \le -1$ or $x \ge 6$?
 * $x^2 - 5x - 6 \ge 0$ :: $(x + 1)(x - 6)$ is positive or zero outside the roots.
-- $x^2 - 5x - 6 \le 0$ :: This gives the values between the roots.
-- $x^2 + 5x - 6 \ge 0$ :: This has the roots $-6$ and $1$.
-- $-x^2 + 5x + 6 \ge 0$ :: A negative leading coefficient makes this true between the roots.
+- $x^2 - 5x - 6 \le 0$ :: This gives the values between the roots. ::: Chose the sign that gives the middle interval.
+- $x^2 + 5x - 6 \ge 0$ :: This has the roots $-6$ and $1$. ::: Swapped the signs of the two roots.
+- $-x^2 + 5x + 6 \ge 0$ :: A negative leading coefficient makes this true between the roots. ::: Ignored that the negative $x^2$ term turns the parabola over.
+~plan The solution lies outside two numbers. Those numbers are the roots, and the graph must be above the axis out there.
 >> [[plot -4 9 -15 12 | fn x^2-5x-6 | under x^2-5x-6 ; -4 -1 | under x^2-5x-6 ; 6 9 | pt -1,0 sw −1 | pt 6,0 se 6]]
->> Roots $x = -1$ and $x = 6$, so the factors are $(x + 1)(x - 6)$ || Work backward from the ends of the solution.
->> $(x + 1)(x - 6) = x^2 - 6x + x - 6 = x^2 - 5x - 6$ || Expand the brackets and combine like terms.
->> $x^2 - 5x - 6 \ge 0$ || This parabola opens upward, so it is on or above the axis **outside** the roots. That matches the given solution.
+>> The factors are $(x + 1)(x - 6)$ || Work backward from the ends, $-1$ and $6$.
+~rule Factor theorem | the zeros are $-1$ and $6$
+>> $(x + 1)(x - 6) = x^2 - 5x - 6$ || Expand and combine like terms.
+~rule Distributive property | each term of one bracket times each term of the other
+>> $x^2 - 5x - 6 \ge 0$ || This parabola opens upward, so it is on or above the axis outside the roots.
+~rule Sign of a quadratic | $a = 1$, roots $-1$ and $6$
+~check At $x = 7$ the value is $8$, which is not negative. At $x = 0$ it is $-6$.
 ?? solveset(x**2-5*x-6>=0,x,S.Reals)==Union(Interval(-oo,-1),Interval(6,oo))
 @@mcq 7 | First step
 The graph of $y = x^2$ has been transformed. The new parabola has the vertex $(2, -3)$ and passes through $(3, -7)$. What is its equation?
 * $y = -4(x - 2)^2 - 3$ :: Moving $1$ from the vertex changes the height by $a = -4$.
-- $y = 4(x - 2)^2 - 3$ :: The graph goes down from the vertex, so $a$ is negative.
-- $y = -4(x + 2)^2 - 3$ :: The vertex would be at $x = -2$.
-- $y = -7(x - 2)^2 - 3$ :: At $x = 3$ this gives $-10$.
+- $y = 4(x - 2)^2 - 3$ :: The graph goes down from the vertex, so $a$ is negative. ::: Chose a positive number in front, so the graph would open upward.
+- $y = -4(x + 2)^2 - 3$ :: The vertex would be at $x = -2$. ::: Changed the sign of the $x$-coordinate of the vertex.
+- $y = -7(x - 2)^2 - 3$ :: At $x = 3$ this gives $-10$. ::: Used the height of the point as the number in front.
+~plan The vertex and one more point fix a parabola. Start with vertex form.
 >> [[plot -1 5 -12 2 | fn -4(x-2)^2-3 | grid | pt 2,-3 n (2, −3) | pt 3,-7 e (3, −7)]]
->> $y = a(x - 2)^2 - 3$ || Use $y = a(x - h)^2 + k$ with the vertex $(2, -3)$.
+>> $y = a(x - 2)^2 - 3$ || Call the number in front $a$, and put in the vertex.
+~rule Vertex form | $h = 2$, $k = -3$
 >> $-7 = a(3 - 2)^2 - 3$ || Substitute the point $(3, -7)$.
+~rule Point on a line | the point $(3, -7)$ is on the curve
 >> $a = -4$, so $y = -4(x - 2)^2 - 3$ || Add $3$ to both sides.
+~check At $x = 1$, on the other side of the vertex, the value is also $-7$.
 ?? (-4*(x-2)**2-3).subs(x,3)==-7
 @@mcq 3,6 | Key idea
 A quadratic is $f(x) = (x - 5)^2 + m$. For which $m$ does $f(x) = 0$ have two real solutions?
 * $m < 0$ :: The vertex $(5, m)$ must be below the $x$-axis.
-- $m > 0$ :: Then the graph stays above the axis.
-- $m = 0$ :: Then there is one repeated solution.
-- $m < 5$ :: Compare the height of the vertex with $0$, not with $5$.
+- $m > 0$ :: Then the graph stays above the axis. ::: Chose the side where the vertex is above the axis.
+- $m = 0$ :: Then there is one repeated solution. ::: Chose the case with one repeated root.
+- $m < 5$ :: Compare the height of the vertex with $0$, not with $5$. ::: Compared with the $5$ instead of with $0$.
+~plan Move $m$ to the other side. Then ask when a square root gives two different numbers.
 >> [[plot 0 10 -6 9 | fn (x-5)^2-4 | fd (x-5)^2+3 | pt 3,0 sw | pt 7,0 se]] || The vertex must be below the x-axis. The solid graph has m = −4 and the dashed graph has m = 3.
->> $(x - 5)^2 + m = 0$, so $(x - 5)^2 = -m$ || Subtract $m$ from both sides.
->> $x = 5 \pm \sqrt{-m}$ || There are two real solutions only if the number under the root is positive.
->> $-m > 0$, so $m < 0$ || Multiply by $-1$ and reverse the inequality.
+>> $(x - 5)^2 = -m$ || Set $f(x) = 0$ and subtract $m$ from both sides.
+>> $x = 5 \pm \sqrt{-m}$ || Take both square roots.
+~rule Square roots of a number | $x$ is $x - 5$ here, and $a = -m$
+>> $-m > 0$, so $m < 0$ || The number under the root must be positive.
+~rule Multiplying by a negative number | the sign turns round
+~check With $m = -4$ the solutions are $3$ and $7$. With $m = 3$ there are none.
 @@mcq 4,15 | Definition
 The solutions of $ax^2 + bx + c = 0$ are $\dfrac{-3 \pm \sqrt{-20}}{4}$. Which form is correct?
 * $-\tfrac34 \pm \tfrac{\sqrt5}{2}i$ :: $\sqrt{-20} = 2i\sqrt5$, then divide by $4$.
-- $-\tfrac34 \pm \tfrac{\sqrt{20}}{4}$ :: The minus sign under the root cannot be dropped.
-- $-\tfrac34 \pm 5i$ :: $\sqrt{20}$ is $2\sqrt5$, not $20$.
-- $-3 \pm \tfrac{\sqrt5}{2}i$ :: The $-3$ is divided by $4$ too.
->> $\sqrt{-20} = \sqrt{4 \times 5} \times \sqrt{-1} = 2\sqrt5\,i$ || Take out the square factor and $i$.
+- $-\tfrac34 \pm \tfrac{\sqrt{20}}{4}$ :: The minus sign under the root cannot be dropped. ::: Lost the minus sign under the root, and with it the $i$.
+- $-\tfrac34 \pm 5i$ :: $\sqrt{20}$ is $2\sqrt5$, not $20$. ::: Did not take the root of $20$.
+- $-3 \pm \tfrac{\sqrt5}{2}i$ :: The $-3$ is divided by $4$ too. ::: Divided only one of the two terms by $4$.
+~plan A negative number under the root gives an imaginary part. Take out $i$, then divide both terms.
+>> $\sqrt{-20} = 2\sqrt5\,i$ || Take out the square factor $4$ and the $i$.
+~rule Imaginary unit | $k = 20$
 >> $\dfrac{-3 \pm 2\sqrt5\,i}{4} = -\dfrac34 \pm \dfrac{2\sqrt5}{4}i$ || Divide both terms by $4$.
+~rule Splitting a fraction | the denominator is $4$
 >> $-\tfrac34 \pm \tfrac{\sqrt5}{2}i$ || Write $\tfrac24$ as $\tfrac12$.
+~check Both forms are about $-0.75 \pm 1.118i$.
 ?? simplify(2*sqrt(5)/4-sqrt(5)/2)==0
 @@mcq 11 | Common mistake
 A table has $x = 0, 2, 4, 6$ and constant second differences of $8$. What is the coefficient of $x^2$?
 * $1$ :: For a step of $h$, the second difference is $2ah^2$. Here $8a = 8$.
-- $4$ :: $2a = 8$ is true only for a step of $1$.
-- $2$ :: Dividing by the step once is not enough. Use $h^2 = 4$.
-- $8$ :: This is the second difference itself.
+- $4$ :: $2a = 8$ is true only for a step of $1$. ::: Used the rule for a step of $1$.
+- $2$ :: Dividing by the step once is not enough. Use $h^2 = 4$. ::: Divided by the step only once.
+- $8$ :: This is the second difference itself. ::: Took the second difference to be the coefficient.
+~plan The rule for second differences depends on the step in $x$. Here the step is $2$, not $1$.
 >> $x^2$ at $0, 2, 4, 6$ gives $0, 4, 16, 36$ || See what $y = x^2$ does with a step of $2$.
->> First differences $4, 12, 20$, second differences $8, 8$ || So $a = 1$ gives a second difference of $8$.
->> $2ah^2 = 2a(2)^2 = 8a = 8$, so $a = 1$ || In general, for a step of $h$ the second difference is $2ah^2$.
+>> First differences $4, 12, 20$, second differences $8, 8$ || So a number $1$ in front of $x^2$ gives a second difference of $8$.
+~rule Second differences | the step is $2$, so the value is $4$ times as large
+>> The coefficient is $1$ || In general, for a step of $h$ the second difference is $2ah^2$, where $a$ is the number in front of $x^2$.
+~check With $a = 4$ the outputs would be $0, 16, 64$, whose second difference is $32$, not $8$.
 ?? [i*i for i in (0,2,4,6)]==[0,4,16,36] and 16-4-4==8
 @@mcq 12,13 | Conclusion
 $z$ is an imaginary number of the form $bi$, where $b$ is a nonzero integer. What kind of number is $z^2$?
 * A negative integer :: $(bi)^2 = -b^2$.
-- A positive integer :: $i^2 = -1$ makes it negative.
-- Imaginary :: The square of $i$ is real.
-- Irrational :: $b^2$ is an integer.
+- A positive integer :: $i^2 = -1$ makes it negative. ::: Forgot the minus sign that $i^2$ brings.
+- Imaginary :: The square of $i$ is real. ::: Thought that squaring keeps a number imaginary.
+- Irrational :: $b^2$ is an integer. ::: Thought that an integer squared could be irrational.
+~plan Write $z$ as $bi$ and square it. The square of $i$ decides the sign.
 >> $z^2 = (bi)^2 = b^2 i^2$ || Square both factors.
->> $z^2 = -b^2$ || Use $i^2 = -1$.
->> Negative integer || $b$ is a nonzero integer, so $b^2$ is a positive integer.
+~rule Power of a product | $(bi)^2$ with the factors $b$ and $i$
+>> $z^2 = -b^2$ || Replace $i^2$.
+~rule Imaginary unit | $i^2 = -1$
+>> A negative integer || $b$ is a nonzero integer, so $b^2$ is a positive integer.
+~check With $z = 3i$ the square is $-9$.
 @@mcq 14 | Key idea
 Which is always true for a complex number $z = a + bi$ with $a$ and $b$ real?
 * $z\,\overline{z} = |z|^2$ :: Both sides equal $a^2 + b^2$.
-- $z\,\overline{z} = z^2$ :: This is true only for real $z$.
-- $z + \overline{z} = 0$ :: The sum is $2a$.
-- $|z| = a + b$ :: The modulus is $\sqrt{a^2 + b^2}$.
->> $z\overline{z} = (a + bi)(a - bi) = a^2 - b^2i^2 = a^2 + b^2$ || Multiply $z$ by its conjugate.
->> $|z|^2 = \left(\sqrt{a^2 + b^2}\right)^2 = a^2 + b^2$ || Square the modulus. The two results are the same.
+- $z\,\overline{z} = z^2$ :: This is true only for real $z$. ::: Forgot that the conjugate differs from the number itself.
+- $z + \overline{z} = 0$ :: The sum is $2a$. ::: Thought that the real parts cancel too, but only the imaginary parts do.
+- $|z| = a + b$ :: The modulus is $\sqrt{a^2 + b^2}$. ::: Added the parts instead of using the Pythagorean theorem.
+~plan Both options use the conjugate. Write $z$ with its two parts and compute each side.
+>> $z\overline{z} = (a + bi)(a - bi) = a^2 + b^2$ || Multiply $z$ by its conjugate.
+~rule Conjugate product | the parts are $a$ and $b$
+>> $|z|^2 = a^2 + b^2$ || Square the modulus. The two results are the same.
+~rule Modulus | squaring removes the root
+~check With $z = 3 + 4i$, both sides are $25$.
 @@mcq 8,9 | First step
 You want the greatest value of a quadratic $A(x)$ on a domain $p \le x \le q$. What must you check after finding the vertex?
 * Whether the vertex is inside the domain :: If it is outside, the greatest value is at an endpoint.
-- Whether $A(0)$ is positive :: This does not affect where the greatest value is.
-- Whether the roots are integers :: Roots do not have to be integers.
-- Nothing, because the vertex always gives the greatest value :: This is false for an upward parabola, or when the vertex is outside the domain.
+- Whether $A(0)$ is positive :: This does not affect where the greatest value is. ::: Looked at a value that may not even be in the domain.
+- Whether the roots are integers :: Roots do not have to be integers. ::: Worried about the roots, which do not decide the greatest value.
+- Nothing, because the vertex always gives the greatest value :: This is false for an upward parabola, or when the vertex is outside the domain. ::: Assumed that every vertex is a highest point inside the domain.
+~plan The vertex is only the answer if it is allowed. Compare its position with the ends of the domain.
 >> [[plot 0 9 0 11 | fd -0.4(x-6)^2+9 | fn -0.4(x-6)^2+9 ; 2 4 | va 2 | va 4 | tag 2,0 ne p | tag 4,0 ne q | noxt | noyt]] || Here the vertex is outside the domain, so the greatest value is at an endpoint.
->> $x = -\dfrac{b}{2a}$ || Find the $x$-coordinate of the vertex.
->> Is $p \le -\dfrac{b}{2a} \le q$? || If yes, and the parabola opens downward, the greatest value is at the vertex.
->> If not, compare $A(p)$ and $A(q)$ || The greatest value is then at an endpoint.
+>> Find the $x$-coordinate of the vertex || It is $-\dfrac{b}{2a}$ for a quadratic with coefficients $a$ and $b$.
+~rule Axis of symmetry | the vertex is on this line
+>> Is it between $p$ and $q$? || If it is, and the parabola opens downward, the greatest value is there.
+>> If not, compare $A(p)$ and $A(q)$ || The greatest value is then at an end.
+~rule Increasing and decreasing | on one side of the vertex the values only rise or only fall
+~check For $A(x) = 10x - x^2$ on $1 \le x \le 3$, the vertex $x = 5$ is outside, and the largest value is $A(3) = 21$.
 @@frq 1 | On-level | Graph and solve
 Use a graphing calculator. Let $f(x) = 0.4x^2 - 1.5x - 3$.
 (a) [2] Solve $f(x) = 0$ to 3 significant figures.
+~plan "To 3 significant figures" points to a calculator or the formula, since the roots will not be neat.
 # Method 1: Graphing calculator
 >> $x = -1.44 \; (-1.44397\ldots)$ || Graph $y = 0.4x^2 - 1.5x - 3$ and use G-Solv, then ROOT. || A1
+~rule Zeros of a function | $f(x) = 0.4x^2 - 1.5x - 3$
 >> $x = 5.19 \; (5.19397\ldots)$ || Move right to the second root. || A1
 # Method 2: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{1.5 \pm \sqrt{(-1.5)^2 - 4(0.4)(-3)}}{2(0.4)}$ || Substitute $a = 0.4$, $b = -1.5$ and $c = -3$. || M1
->> $x = \dfrac{1.5 \pm \sqrt{7.05}}{0.8}$, so $x = -1.44$ or $x = 5.19$ || Work out $2.25 + 4.8 = 7.05$, then evaluate both values. || A1
+>> $x = \dfrac{1.5 \pm \sqrt{(-1.5)^2 - 4(0.4)(-3)}}{2(0.4)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 0.4$, $b = -1.5$, $c = -3$
+>> $x = \dfrac{1.5 \pm \sqrt{7.05}}{0.8}$, so $x = -1.44$ or $x = 5.19$ || Work out $2.25 + 4.8 = 7.05$, then evaluate. || A1
+# Then
 >> [[plot -4 8 -6 9 | fn 0.4x^2-1.5x-3 | pt -1.443,0 sw −1.44 | pt 5.193,0 se 5.19]]
+~check The two roots add to $3.75$, which is $1.5 \div 0.4$.
 = $x = -1.44$ or $x = 5.19$
 ?? near(solve(R(4,10)*x**2-R(3,2)*x-3,x),[-1.44,5.19])
 (b) [2] Solve $f(x) = 2x - 7$ to 3 significant figures.
+~plan This asks where the parabola meets a line. Graph both, or move everything to one side.
 # Method 1: Graphing calculator
 >> $y_1 = 0.4x^2 - 1.5x - 3$ and $y_2 = 2x - 7$ || Graph both sides of the equation. || M1
+~rule Intersections | $g(x) = 2x - 7$
 >> $x = 1.35 \; (1.35165\ldots)$ or $x = 7.40 \; (7.39834\ldots)$ || Use G-Solv, then INTSECT, for each point. || A1
 # Method 2: Quadratic formula
 >> $0.4x^2 - 3.5x + 4 = 0$ || Subtract $2x$ and add $7$ on both sides. || M1
->> $x = \dfrac{3.5 \pm \sqrt{(-3.5)^2 - 4(0.4)(4)}}{2(0.4)} = \dfrac{3.5 \pm \sqrt{5.85}}{0.8}$ || Substitute $a = 0.4$, $b = -3.5$ and $c = 4$.
+>> $x = \dfrac{3.5 \pm \sqrt{(-3.5)^2 - 4(0.4)(4)}}{2(0.4)} = \dfrac{3.5 \pm \sqrt{5.85}}{0.8}$ || Substitute into the formula.
+~rule Quadratic formula | $a = 0.4$, $b = -3.5$, $c = 4$
 >> $x = 1.35$ or $x = 7.40$ || Evaluate both values. || A1
+# Then
 >> [[plot -3 10 -9 14 | fn 0.4x^2-1.5x-3 | dash 2,-7 | pt 1.35,-4.296 s x = 1.35 | pt 7.4,7.805 nw x = 7.40]]
+~check The roots add to $8.75$, which is $3.5 \div 0.4$.
 = $x = 1.35$ or $x = 7.40$
 ?? near(solve(R(4,10)*x**2-R(7,2)*x+4,x),[1.35,7.40])
 @@frq 2 | On-level | Factor first
 Solve each equation.
 (a) [3] $10x^2 + 11x - 6 = 0$
+~plan The coefficient of $x^2$ is $10$. Split the middle term, or use the quadratic formula.
 # Method 1: Split the middle term
->> $10 \times (-6) = -60$ || Multiply $a$ and $c$. Two numbers with product $-60$ and sum $11$ are $15$ and $-4$.
+>> $10 \times (-6) = -60$ || Multiply $10$ by $-6$. Two numbers with product $-60$ and sum $11$ are $15$ and $-4$.
 >> $10x^2 + 15x - 4x - 6 = 0$ || Replace $11x$ with $15x - 4x$. || M1
+~rule Splitting the middle term | $a = 10$, $b = 11$, $c = -6$, $p = 15$, $q = -4$
 >> $5x(2x + 3) - 2(2x + 3) = 0$, so $(2x + 3)(5x - 2) = 0$ || Factor each pair, then take out $2x + 3$. || A1
+~rule Factoring by grouping | the common bracket is $2x + 3$
 >> $x = -\tfrac32$ or $x = \tfrac25$ || Solve $2x + 3 = 0$ and $5x - 2 = 0$. || A1
+~rule Zero product property | $p = 2x + 3$, $q = 5x - 2$
 # Method 2: Quadratic formula
->> $x = \dfrac{-11 \pm \sqrt{11^2 - 4(10)(-6)}}{2(10)}$ || Substitute $a = 10$, $b = 11$ and $c = -6$ into $x = \tfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$. || M1
+>> $x = \dfrac{-11 \pm \sqrt{11^2 - 4(10)(-6)}}{2(10)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 10$, $b = 11$, $c = -6$
 >> $x = \dfrac{-11 \pm \sqrt{361}}{20} = \dfrac{-11 \pm 19}{20}$ || Work out $121 + 240 = 361 = 19^2$. || A1
->> $x = -\tfrac{30}{20} = -\tfrac32$ or $x = \tfrac{8}{20} = \tfrac25$ || Use $-$ and then $+$. || A1
+>> $x = -\tfrac32$ or $x = \tfrac25$ || Use $-$ and then $+$. || A1
+# Then
+~check The product of the roots is $-\tfrac35$, the same as $-6 \div 10$.
 = $x = -\tfrac32$ or $x = \tfrac25$
 ?? set(solve(10*x**2+11*x-6,x))=={-R(3,2),R(2,5)}
 (b) [2] $(x + 4)^2 = 3(x + 4)$
+~plan Both sides contain $x + 4$. Treat it as one block and do not divide by it.
 # Method 1: Take out the common factor
->> $(x + 4)^2 - 3(x + 4) = 0$, so $(x + 4)(x + 4 - 3) = 0$ || Move every term to one side, then take out $x + 4$. || M1
->> $(x + 4)(x + 1) = 0$, so $x = -4$ or $x = -1$ || Set each factor equal to $0$. || A1
+>> $(x + 4)^2 - 3(x + 4) = 0$, so $(x + 4)(x + 1) = 0$ || Move every term to one side, then take out $x + 4$. || M1
+~rule Greatest common factor | the factor is $x + 4$
+>> $x = -4$ or $x = -1$ || Set each factor equal to $0$. || A1
+~rule Zero product property | $p = x + 4$, $q = x + 1$
 # Method 2: Expand
 >> $x^2 + 8x + 16 = 3x + 12$, so $x^2 + 5x + 4 = 0$ || Expand both sides, then move every term to the left. || M1
->> $(x + 4)(x + 1) = 0$, so $x = -4$ or $x = -1$ || Two numbers with product $4$ and sum $5$ are $4$ and $1$. || A1
+~rule Square of a binomial | $a = x$, $b = 4$
+>> $(x + 4)(x + 1) = 0$, so $x = -4$ or $x = -1$ || The numbers $4$ and $1$ have product $4$ and sum $5$. || A1
+~rule Factoring a trinomial | $p = 4$, $q = 1$
+# Then
 !> Dividing both sides by $x + 4$ loses the solution $x = -4$.
+~check Put each value back: $x = -4$ gives $0 = 0$, and $x = -1$ gives $9 = 9$.
 = $x = -4$ or $x = -1$
 ?? set(solve((x+4)**2-3*(x+4),x))=={-4,-1}
 @@frq 3 | On-level | Least value
 Let $f(x) = 4x^2 - 24x + 41$.
 (a) [3] Write $f(x)$ in vertex form.
+~plan Vertex form has $x$ in one square. Take the $4$ out of the $x$ terms first.
 # Method 1: Complete the square
 >> $f(x) = 4(x^2 - 6x) + 41$ || Take $4$ out of the first two terms. || M1
->> $f(x) = 4(x^2 - 6x + 9 - 9) + 41 = 4(x - 3)^2 - 36 + 41$ || Halve $-6$ and square it: $9$. When $-9$ leaves the bracket it is multiplied by $4$. || A1
+~rule Distributive property | read from right to left, with $4$ outside
+>> $f(x) = 4(x^2 - 6x + 9 - 9) + 41 = 4(x - 3)^2 - 36 + 41$ || Add and subtract $9$. Outside the bracket, $-9$ is multiplied by $4$. || A1
+~rule Completing the square | $b = -6$
 >> $f(x) = 4(x - 3)^2 + 5$ || Combine $-36 + 41$. || A1
 # Method 2: Find the vertex first
->> $h = -\dfrac{b}{2a} = -\dfrac{-24}{2(4)} = 3$ || Substitute $a = 4$ and $b = -24$. || M1
->> $k = f(3) = 4(9) - 24(3) + 41 = 36 - 72 + 41 = 5$ || Substitute $x = 3$. || A1
->> $f(x) = 4(x - 3)^2 + 5$ || Write $a(x - h)^2 + k$. || A1
+>> $-\dfrac{-24}{2(4)} = 3$ || Find the axis of symmetry. || M1
+~rule Axis of symmetry | $a = 4$, $b = -24$
+>> $f(3) = 4(9) - 24(3) + 41 = 36 - 72 + 41 = 5$ || Substitute $x = 3$. || A1
+>> $f(x) = 4(x - 3)^2 + 5$ || Put the vertex $(3, 5)$ into vertex form. || A1
+~rule Vertex form | $a = 4$, $h = 3$, $k = 5$
+# Then
 >> [[plot -1 7 -2 22 | fn 4(x-3)^2+5 | pt 3,5 s (3, 5)]]
+~check At $x = 0$ the new form gives $36 + 5 = 41$, the constant of the original.
 = $4(x - 3)^2 + 5$
 ?? expand(4*(x-3)**2+5)==4*x**2-24*x+41
 (b) [2] Find the greatest value of $\dfrac{10}{f(x)}$.
->> $f(x) \ge 5$ || From part (a), the least value of $f$ is $5$. A fraction with a positive denominator is greatest when the denominator is least. || M1
->> $\dfrac{10}{f(3)} = \dfrac{10}{5} = 2$ || Substitute the least value, which happens at $x = 3$. || A1
+~plan A fraction with a positive top is largest when its bottom is smallest. Part (a) gives the smallest bottom.
+>> $f(x) \ge 5$ || The least value of $f$ is $5$, so the denominator is never below $5$. || M1
+~rule A square is never negative | $u = x - 3$
+>> $\dfrac{10}{f(3)} = \dfrac{10}{5} = 2$ || Use the least value, at $x = 3$. || A1
+~check At $x = 2$ the fraction is $\tfrac{10}{9}$, which is smaller than $2$.
 = $2$
 ?? 10/minimum(4*x**2-24*x+41,x)==2
 @@frq 4 | On-level | Exact solutions
 () [4] Solve $\dfrac{x}{x - 1} = \dfrac{x + 4}{3}$. Give exact answers.
+~plan The unknown is on both sides, under a fraction. Clear the denominators first.
 >> $3x = (x + 4)(x - 1)$ || Multiply both sides by $3(x - 1)$. || M1
->> $3x = x^2 - x + 4x - 4$ || Expand the right side.
->> $x^2 - 4 = 0$ || Subtract $3x$ from both sides. The $x$-terms cancel. || A1
->> $x^2 = 4$, so $x = \pm 2$ || Take both square roots. || A1
->> $x \ne 1$, so both solutions are valid || $x = 1$ would make the denominator $x - 1$ equal to $0$. || R1
+~rule Cross multiplication | $a = x$, $b = x - 1$, $c = x + 4$, $d = 3$
+>> $3x = x^2 + 3x - 4$ || Expand the right side.
+~rule Distributive property | each term of one bracket times each term of the other
+>> $x^2 - 4 = 0$ || Subtract $3x$ from both sides. || A1
+>> $x = \pm 2$ || Take both square roots. || A1
+~rule Square roots of a number | $a = 4$
+>> $x \ne 1$, so both solutions are valid || The denominator $x - 1$ is $0$ only at $x = 1$. || R1
+~rule Excluded values | $x = 1$
+~check At $x = -2$ the sides are $\tfrac{-2}{-3}$ and $\tfrac23$, which agree.
 = $x = 2$ or $x = -2$
 ?? set(solve(x/(x-1)-(x+4)/3,x))=={2,-2}
 @@frq 5 | Advanced | A domain
 The function $g(x) = \sqrt{10 + 3x - x^2}$ gives real values only when the expression under the root is not negative.
 () [4] Find the domain of $g$.
->> $10 + 3x - x^2 \ge 0$ || The number under a square root cannot be negative. || M1
+~plan A square root needs a number that is not negative underneath. That is a quadratic inequality.
+>> $10 + 3x - x^2 \ge 0$ || The number under the root cannot be negative. || M1
+~rule Even root domain | the radicand is $10 + 3x - x^2$
 >> $x^2 - 3x - 10 \le 0$ || Multiply every term by $-1$ and reverse the inequality.
->> $(x - 5)(x + 2) \le 0$ || Two numbers with product $-10$ and sum $-3$ are $-5$ and $2$. || A1
+~rule Multiplying by a negative number | the sign turns round
+>> $(x - 5)(x + 2) \le 0$ || The numbers $-5$ and $2$ have product $-10$ and sum $-3$. || A1
+~rule Factoring a trinomial | $p = -5$, $q = 2$
 >> Roots $x = -2$ and $x = 5$ || Set each factor equal to $0$. || A1
 >> $-2 \le x \le 5$ || The parabola opens upward, so it is on or below the axis between the roots. || A1
+~rule Sign of a quadratic | $a = 1$, roots $-2$ and $5$
 !> Interval notation, $[-2, 5]$, is also accepted.
 >> [[plot -4 7 -8 14 | fn 10+3x-x^2 | under 10+3x-x^2 ; -2 5 | pt -2,0 nw −2 | pt 5,0 ne 5]] || The expression under the root is not negative between −2 and 5.
+~check At $x = 0$ the number under the root is $10$, but at $x = 6$ it is $-8$.
 = $-2 \le x \le 5$
 ?? solveset(10+3*x-x**2>=0,x,S.Reals)==Interval(-2,5)
 @@frq 6 | Advanced | Always positive
 () [4] Find the values of $k$ for which $x^2 + 2kx + (5k + 6) > 0$ for every real $x$.
+~plan "Positive for every $x$" means that the graph never reaches the axis. Its discriminant must be negative.
 # Method 1: Discriminant
->> $\Delta = b^2 - 4ac < 0$ || The parabola opens upward. It is always above the axis if it has no real roots. || M1
->> $(2k)^2 - 4(1)(5k + 6) < 0$, so $4k^2 - 20k - 24 < 0$ || Substitute $a = 1$, $b = 2k$ and $c = 5k + 6$, then expand. || A1
->> $k^2 - 5k - 6 < 0$, so $(k - 6)(k + 1) < 0$ || Divide by $4$, then factor. || A1
->> $-1 < k < 6$ || This quadratic in $k$ opens upward, so it is negative between its roots. || A1
+>> $\Delta < 0$ || The parabola opens upward, so it stays above the axis if it has no real roots. || M1
+~rule Discriminant test | the equation has no real roots
+>> $(2k)^2 - 4(1)(5k + 6) < 0$, so $4k^2 - 20k - 24 < 0$ || Substitute the coefficients into $b^2 - 4ac$ and expand. || A1
+>> $(k - 6)(k + 1) < 0$ || Divide by $4$, then factor. || A1
+~rule Factoring a trinomial | the variable is $k$, with $p = -6$, $q = 1$
+>> $-1 < k < 6$ || This quadratic in $k$ is negative between its roots. || A1
+~rule Sign of a quadratic | $a = 1$, roots $-1$ and $6$
 # Method 2: Complete the square
 >> $x^2 + 2kx + 5k + 6 = (x + k)^2 - k^2 + 5k + 6$ || Half of $2k$ is $k$. Add and subtract $k^2$. || M1
+~rule Completing the square | $b = 2k$
 >> $-k^2 + 5k + 6 > 0$ || The least value, at $x = -k$, must be positive. || A1
->> $k^2 - 5k - 6 < 0$, so $(k - 6)(k + 1) < 0$ || Multiply by $-1$, reverse the inequality, and factor. || A1
+~rule A square is never negative | $u = x + k$
+>> $(k - 6)(k + 1) < 0$ || Multiply by $-1$, reverse the inequality, and factor. || A1
 >> $-1 < k < 6$ || The quadratic in $k$ is negative between its roots. || A1
+# Then
+~check With $k = 0$ the expression is $x^2 + 6$, always positive. With $k = 7$ it is $-8$ at $x = -7$.
 = $-1 < k < 6$
 ?? solveset(k**2-5*k-6<0,k,S.Reals)==Interval.open(-1,6)
 @@frq 7 | On-level | Two transformations
 The graph of $f(x) = x^2 - 4$ is changed to $g(x) = -f(x + 1)$.
 (a) [2] Describe the two transformations.
->> Shift left $1$ || $x$ is replaced by $x + 1 = x - (-1)$, which moves the graph in the negative $x$-direction. || A1
+~plan Compare $g$ with $f$: one change is inside the bracket and one is outside.
+>> Shift left $1$ || Here $x$ is replaced by $x + 1$, which moves the graph in the negative $x$ direction. || A1
+~rule Shifting a graph | $h = -1$
 >> Reflection in the $x$-axis || The minus sign is outside the function, so every output changes sign. || A1
+~rule Reflection in the x-axis | $y = -f(x + 1)$
 >> [[plot -5 5 -6 6 | grid | fd x^2-4 | fn -(x+1)^2+4]] || The dashed graph is f and the solid graph is g.
+~check The point $(2, 0)$ of $f$ goes to $(1, 0)$, and $g(1) = -f(2) = 0$.
 = Left $1$, and a reflection in the $x$-axis
 ?? True
 (b) [3] Find the vertex and the $x$-intercepts of $g$.
+~plan Move the key points of $f$ with the two changes, or find the new equation.
 # Method 1: Move the points
->> $(0, -4)$ moves to $(-1, -4)$, then to $(-1, 4)$ || The vertex of $f$ is $(0, -4)$. Subtract $1$ from $x$, then change the sign of $y$. || A1
+>> $(0, -4)$ moves to $(-1, -4)$, then to $(-1, 4)$ || Start from the vertex of $f$. Subtract $1$ from $x$, then change the sign of $y$. || A1
+~rule Reflecting a point | the mirror is the $x$-axis
 >> $x^2 - 4 = 0$ gives $x = \pm 2$ || Find the $x$-intercepts of $f$. || M1
->> $x = -2 - 1 = -3$ and $x = 2 - 1 = 1$ || Shift each intercept left $1$. The reflection does not move points on the $x$-axis. || A1
-# Method 2: Find the equation of $g$
->> $g(x) = -\big((x + 1)^2 - 4\big) = -(x + 1)^2 + 4$ || Substitute $x + 1$ into $f$, then multiply by $-1$. || M1
->> Vertex $(-1, 4)$ || Compare with $a(x - h)^2 + k$. || A1
->> $(x + 1)^2 = 4$, so $x + 1 = \pm 2$ and $x = -3$ or $x = 1$ || Set $g(x) = 0$ and solve. || A1
+>> $x = -3$ and $x = 1$ || Shift each intercept left $1$. The reflection does not move them. || A1
+# Method 2: Find the equation of g
+>> $g(x) = -(x + 1)^2 + 4$ || Substitute $x + 1$ into $f$, then multiply by $-1$. || M1
+~rule Transformations | the number in front is $-1$, and $x$ becomes $x + 1$
+>> Vertex $(-1, 4)$ || Read it from the vertex form. || A1
+~rule Vertex form | $a = -1$, $h = -1$, $k = 4$
+>> $(x + 1)^2 = 4$, so $x = -3$ or $x = 1$ || Set $g(x) = 0$ and solve. || A1
+# Then
 >> [[plot -5 5 -6 6 | fn -(x+1)^2+4 | grid | pt -1,4 n (−1, 4) | pt -3,0 nw −3 | pt 1,0 ne 1]]
+~check The vertex is halfway between the intercepts: $(-3 + 1) \div 2 = -1$.
 = Vertex $(-1, 4)$, intercepts $x = -3$ and $x = 1$
 ?? set(solve(-((x+1)**2-4),x))=={-3,1} and maximum(-((x+1)**2-4),x)==4
 @@frq 8 | On-level | The widest gap
 () [4] Find the greatest vertical distance between $y = 5 - x^2$ and $y = x^2 - 6x + 5$ for $0 \le x \le 3$.
->> $5 - 1^2 = 4$ and $1^2 - 6(1) + 5 = 0$ || Test $x = 1$ to see which graph is above. It is $y = 5 - x^2$.
->> $d(x) = (5 - x^2) - (x^2 - 6x + 5)$ || Subtract the lower function in brackets. || M1
+~plan First decide which curve is on top. Then the gap is one quadratic, and its greatest value is at the vertex.
+>> At $x = 1$ the heights are $4$ and $0$ || Test a value. The curve $y = 5 - x^2$ is above.
+>> $d(x) = (5 - x^2) - (x^2 - 6x + 5)$ || Let $d$ be the gap, written $d(x)$. Subtract the lower curve. || M1
+~rule Vertical distance | upper $5 - x^2$, lower $x^2 - 6x + 5$
 >> $d(x) = -2x^2 + 6x$ || Combine like terms. || A1
+~rule Like terms | $-x^2$ with $-x^2$, and $5$ with $-5$
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{6}{2(-2)} = 1.5$ || Substitute $a = -2$ and $b = 6$. It is inside $0 \le x \le 3$. || M1
+>> $x = -\dfrac{6}{2(-2)} = 1.5$ || Find the vertex. It is inside $0 \le x \le 3$. || M1
+~rule Axis of symmetry | $a = -2$, $b = 6$
 >> $d(1.5) = -2(2.25) + 6(1.5) = -4.5 + 9 = 4.5$ || Substitute $x = 1.5$. || A1
 # Method 2: Graphing calculator
 >> $y = -2x^2 + 6x$ for $0 \le x \le 3$ || Graph the distance and use G-Solv, then MAX. || M1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest distance $4.5$ || Read the $y$-coordinate of $(1.5, 4.5)$. || A1
->> [[plot -1 5 -6 8 | fn 5-x^2 ; 0 3 | fn x^2-6x+5 ; 0 3 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]]
+# Then
+>> [[plot -1 5 -6 8 | fn 5-x^2 ; 0 3 | fn x^2-6x+5 ; 0 3 | seg 1.5,2.75 1.5,-1.75 cc | tag 1.5,0.5 e d = 4.5 | pt 0,5 ne (0, 5) | pt 3,-4 se (3, −4)]] || The widest gap d is at x = 1.5.
+~check The gap is $4$ at both $x = 1$ and $x = 2$, a little less than $4.5$.
 = $4.5$
 ?? maximum(5-x**2-(x**2-6*x+5),x)==R(9,2)
 @@frq 9 | On-level | Largest rectangle
@@ -238,11 +348,15 @@ A rectangle has its base on the $x$-axis and its two upper corners on $y = 6 - 0
 [[plot -4.5 4.5 -1 8 | -0.5,0,6 | box -2.6 2.6 2.62 | pt 2.6,0 s x]]
 
 () [4] Find the greatest possible area.
->> Width $= 2x$ and height $= 6 - 0.5x^2$ || The curve is symmetric about the $y$-axis. Let the right side be at $x$. || M1
->> $A(x) = 2x(6 - 0.5x^2) = 12x - x^3$ || Multiply width by height, then expand. || A1
->> $y = 12x - x^3$ for $0 < x < \sqrt{12}$ || Graph the area where both dimensions are positive, and use G-Solv, then MAX. || M1
->> Greatest area $16$, at $x = 2$ || Read the maximum point $(2, 16)$. Check: $12(2) - 2^3 = 16$. || A1
+~plan Both sides of the rectangle depend on where its right side is. Write the area with one letter, then maximize it.
+>> Width $= 2x$ and height $= 6 - 0.5x^2$ || The curve is symmetric, so the base goes from $-x$ to $x$. || M1
+~rule Symmetry of a parabola | the axis is $x = 0$
+>> $A(x) = 2x(6 - 0.5x^2) = 12x - x^3$ || Let $A$ be the area, written $A(x)$. Multiply width by height. || A1
+~rule Area of a rectangle | $l = 2x$, $w = 6 - 0.5x^2$
+>> $y = 12x - x^3$ for $0 < x < \sqrt{12}$ || Graph the area where both sides are positive, and use G-Solv, then MAX. || M1
+>> Greatest area $16$, at $x = 2$ || Read the maximum point $(2, 16)$. || A1
 >> [[plot 0 4 0 20 | fn 2x(6-0.5x^2) ; 0 3.464 | pt 2,16 n (2, 16) | xl x | yl area A(x)]]
+~check The sides are then $4$ and $4$, so the area is $16$. At $x = 1$ it is only $11$.
 = $16$
 ?? diff(12*x-x**3,x).subs(x,2)==0 and (12*x-x**3).subs(x,2)==16
 @@frq 10 | On-level | Two trains
@@ -251,21 +365,31 @@ Two trains leave the same station at the same time. One travels north at $x$ km/
 [[geo auto 250 170 | poly 0,0 8,0 0,6 | rt 0,0 0,6 8,0 | side 8,0 0,0 2(x + 20) | side 0,6 8,0 200 km | side 0,0 0,6 2x | tag 0,0 sw station]]
 
 (a) [3] Show that $x^2 + 20x - 4800 = 0$.
+~plan The two trains move at right angles, so their distances and the gap make a right triangle.
 >> Distances $2x$ and $2(x + 20)$ || Distance is speed times time, and the time is $2$ hours.
->> $(2x)^2 + \big(2(x + 20)\big)^2 = 200^2$ || North and east are perpendicular, so use the Pythagorean theorem. || M1
+~rule Speed | distance $=$ speed $\times$ time
+>> $(2x)^2 + \big(2(x + 20)\big)^2 = 200^2$ || North and east are perpendicular. || M1
+~rule Pythagorean theorem | the legs are $2x$ and $2(x + 20)$, and the hypotenuse is $200$
 >> $4x^2 + 4(x^2 + 40x + 400) = 40000$ || Square each term. || A1
->> $x^2 + x^2 + 40x + 400 = 10000$ || Divide every term by $4$.
->> $2x^2 + 40x - 9600 = 0$ || Combine like terms and subtract $10000$. || A1
+~rule Square of a binomial | $a = x$, $b = 20$
+>> $2x^2 + 40x - 9600 = 0$ || Divide by $4$, combine like terms and subtract $10000$. || A1
 >> $x^2 + 20x - 4800 = 0$ || Divide every term by $2$. || AG
+~check At $x = 60$ the distances are $120$ and $160$ km, and the gap is $200$ km.
 = $x^2 + 20x - 4800 = 0$, as required
 ?? expand((4*x**2+4*(x+20)**2-40000)/8)==x**2+20*x-4800
 (b) [2] Find the speed of each train.
+~plan Solve the equation from part (a), then keep only the value that can be a speed.
 # Method 1: Factor
->> $(x - 60)(x + 80) = 0$ || Two numbers with product $-4800$ and sum $20$ are $80$ and $-60$. || M1
->> $x = 60$, so the speeds are $60$ km/h and $80$ km/h || Reject $x = -80$, because a speed is positive. The other train is $20$ km/h faster. || A1
+>> $(x - 60)(x + 80) = 0$ || The numbers $80$ and $-60$ have product $-4800$ and sum $20$. || M1
+~rule Factoring a trinomial | $p = -60$, $q = 80$
+>> $x = 60$, so the speeds are $60$ km/h and $80$ km/h || Reject $x = -80$. The other train is $20$ km/h faster. || A1
+~rule Zero product property | the factors are $x - 60$ and $x + 80$
 # Method 2: Quadratic formula
->> $x = \dfrac{-20 \pm \sqrt{20^2 - 4(1)(-4800)}}{2(1)} = \dfrac{-20 \pm 140}{2}$ || Substitute $a = 1$, $b = 20$ and $c = -4800$. Here $\sqrt{19600} = 140$. || M1
->> $x = 60$, so the speeds are $60$ km/h and $80$ km/h || Reject $x = -80$, then add $20$ for the other train. || A1
+>> $x = \dfrac{-20 \pm \sqrt{20^2 - 4(1)(-4800)}}{2(1)} = \dfrac{-20 \pm 140}{2}$ || Substitute into the formula. Here $\sqrt{19600} = 140$. || M1
+~rule Quadratic formula | $a = 1$, $b = 20$, $c = -4800$
+>> $x = 60$, so the speeds are $60$ km/h and $80$ km/h || Reject $x = -80$, then add $20$. || A1
+# Then
+~check The distances $120$, $160$ and $200$ are $40$ times $3$, $4$ and $5$.
 = $60$ km/h and $80$ km/h
 ?? set(solve(x**2+20*x-4800,x))=={60,-80}
 @@frq 11 | On-level | Handshakes
@@ -274,91 +398,147 @@ In a group, each person shakes hands once with every other person. For $1, 2, 3,
 [[geo auto 170 160 | seg -1.763,-2.427 1.763,-2.427 | seg -1.763,-2.427 2.853,0.927 | seg -1.763,-2.427 0,3 | seg -1.763,-2.427 -2.853,0.927 | seg 1.763,-2.427 2.853,0.927 | seg 1.763,-2.427 0,3 | seg 1.763,-2.427 -2.853,0.927 | seg 2.853,0.927 0,3 | seg 2.853,0.927 -2.853,0.927 | seg 0,3 -2.853,0.927 | dot -1.763,-2.427 | dot 1.763,-2.427 | dot 2.853,0.927 | dot 0,3 | dot -2.853,0.927]]
 
 (a) [2] Use differences to explain why the model is quadratic.
->> $1 - 0, \; 3 - 1, \; 6 - 3, \; 10 - 6$ gives $1, 2, 3, 4$ || Subtract neighboring values. The number of people goes up by $1$. || M1
->> $2 - 1, \; 3 - 2, \; 4 - 3$ gives $1, 1, 1$ || Subtract again. Constant second differences mean a quadratic model. || R1
+~plan The numbers of people go up by $1$. Look at the differences twice.
+>> $1 - 0, \; 3 - 1, \; 6 - 3, \; 10 - 6$ gives $1, 2, 3, 4$ || Subtract neighboring values. || M1
+>> $2 - 1, \; 3 - 2, \; 4 - 3$ gives $1, 1, 1$ || Subtract again. The second differences are constant. || R1
+~rule Second differences | they are all $1$
+~check The first differences go up by exactly $1$: a new person shakes one more hand than the last one did.
 = The second differences are all $1$
 ?? [i*(i-1)//2 for i in range(1,6)]==[0,1,3,6,10]
 (b) [3] Find a formula for the number of handshakes $H$ between $n$ people.
+~plan Constant second differences mean $H = an^2 + bn + c$. You can also count the handshakes directly.
 # Method 1: Use the differences
->> $2a = 1$, so $a = 0.5$ || For a step of $1$, the second difference is $2a$. || A1
+>> $2a = 1$, so $a = 0.5$ || Let $a$, $b$ and $c$ be the three constants. For a step of $1$, the second difference is $2a$. || A1
+~rule Second differences | the second difference is $1$
 >> $0.5 + b + c = 0$ and $0.5(4) + 2b + c = 1$ || Substitute $n = 1$, $H = 0$ and $n = 2$, $H = 1$ into $H = an^2 + bn + c$. || M1
+~rule Solution of an equation | each row of the data must satisfy the formula
 >> $b + c = -0.5$ and $2b + c = -1$, so $b = -0.5$ and $c = 0$ || Subtract the first equation from the second.
->> $H = 0.5n^2 - 0.5n$ || Write the formula. Check with $n = 5$: $12.5 - 2.5 = 10$. || A1
+~rule Adding equations | here they are subtracted
+>> $H = 0.5n^2 - 0.5n$ || Put the three values in. || A1
 # Method 2: Count the handshakes
 >> $n(n - 1)$ || Each of the $n$ people shakes hands with $n - 1$ others. || M1
+~rule Multiplication principle | $n$ choices for one person, then $n - 1$ for the other
 >> $H = \dfrac{n(n - 1)}{2}$ || This counts every handshake twice, once for each person, so divide by $2$. || A1
 >> $H = 0.5n^2 - 0.5n$ || Expand the brackets and combine like terms. || A1
+# Then
+>> [[plot 0 6 -1 11 | fn 0.5x^2-0.5x ; 0.5 5.5 | dots 1,0 2,1 3,3 4,6 5,10 | tag 0.4,9 e a = 0.5, b = −0.5, c = 0 | xl n | yl H]] || The five counts lie on the parabola.
+~check For six people the formula gives $15$, which is the number of pairs you can choose from six.
 = $H = 0.5n^2 - 0.5n$
 ?? True
 @@frq 12 | Basic | Name the sets
 Give the smallest set that contains each number. Choose from natural, integer, rational, irrational and imaginary.
 (a) [1] $\sqrt{\tfrac{4}{9}}$
->> $\sqrt{\tfrac49} = \dfrac{\sqrt4}{\sqrt9} = \tfrac23$, so rational || Take the root of the top and the bottom. The result is a fraction of integers, but not an integer. || A1
+~plan Take the root first, then decide which family the result belongs to.
+>> $\sqrt{\tfrac49} = \dfrac{\sqrt4}{\sqrt9} = \tfrac23$ || Take the root of the top and of the bottom. || A1
+~rule Quotient of roots | $a = 4$, $b = 9$
+>> Rational || A fraction of two integers that is not a whole number.
+~rule Rational number | $p = 2$, $q = 3$
+~check Multiplying $\tfrac23$ by itself returns the number under the root, $\tfrac49$.
 = Rational
 ?? sqrt(R(4,9))==R(2,3)
 (b) [1] $\sqrt{18}$
->> $\sqrt{18} = \sqrt{9 \times 2} = 3\sqrt2$, so irrational || A root is left, because $2$ is not a perfect square. || A1
+~plan Take out the largest square factor, then see whether a root remains.
+>> $\sqrt{18} = \sqrt{9 \times 2} = 3\sqrt2$ || Split off the square factor $9$. || A1
+~rule Product of roots | $a = 9$, $b = 2$
+>> Irrational || The number $2$ is not a perfect square, so the decimals never end or repeat.
+~rule Irrational number | $\sqrt2$ is irrational
+~check On a calculator it is $4.2426\ldots$, with no repeating block.
 = Irrational
 ?? True
 (c) [1] $i^6 - 2$
->> $i^6 - 2 = i^4 \times i^2 - 2 = 1 \times (-1) - 2 = -3$, so integer || Use $i^4 = 1$ and $i^2 = -1$. The result is negative, so it is not natural. || A1
+~plan Simplify the power of $i$ before you name the number.
+>> $i^6 = i^4 \times i^2 = 1 \times (-1) = -1$ || Split the power into $i^4$ and $i^2$.
+~rule Imaginary unit | $i^2 = -1$, so $i^4 = 1$
+>> $i^6 - 2 = -3$, an integer || It is a whole number below zero, so it is not natural. || A1
+~rule Number sets | $-3$ is in the integers but not in the natural numbers
+~check Another route: $i^6 = (i^2)^3 = (-1)^3 = -1$.
 = Integer
 ?? I**6-2==-3
 @@frq 13 | On-level | Real or not?
 Let $z = 1 + ki$ and $w = 4 - 2i$, where $k$ is real.
 (a) [3] Write $zw$ in the form $a + bi$.
+~plan Multiply the two brackets as usual, then replace $i^2$.
 >> $(1 + ki)(4 - 2i) = 4 - 2i + 4ki - 2ki^2$ || Multiply each term by each term. || M1
+~rule Distributive property | four products in all
 >> $= 4 - 2i + 4ki + 2k$ || Replace $i^2$ with $-1$. || A1
+~rule Imaginary unit | $-2ki^2 = 2k$
 >> $= (4 + 2k) + (4k - 2)i$ || Group the real parts and the imaginary parts. || A1
+~rule Adding complex numbers | real with real, imaginary with imaginary
+~check With $k = 0$ the product is $4 - 2i$, which is just $w$.
 = $(4 + 2k) + (4k - 2)i$
 ?? expand((1+k*I)*(4-2*I)-((4+2*k)+(4*k-2)*I))==0
 (b) [2] Find $k$ if $zw$ is real, and find $zw$ in that case.
->> $4k - 2 = 0$, so $k = \tfrac12$ || A number is real when its imaginary part is $0$. || M1
+~plan A real number has no imaginary part. Set that part of part (a) to zero.
+>> $4k - 2 = 0$, so $k = \tfrac12$ || The imaginary part must vanish. || M1
+~rule Equal complex numbers | the imaginary parts of $zw$ and of a real number are both $0$
 >> $zw = 4 + 2\left(\tfrac12\right) = 5$ || Substitute $k = \tfrac12$ into the real part. || A1
 >> [[plot -2 7 -3 3 | grid | arr 0,0 5,0 | pt 5,0 n zw = 5 | xl real part | yl imaginary part]] || A real number lies on the horizontal axis.
+~check Multiplying out $\left(1 + \tfrac12 i\right)(4 - 2i)$ gives $4 - 2i + 2i + 1 = 5$.
 = $k = \tfrac12$, $zw = 5$
 ?? expand((1+I/2)*(4-2*I))==5
 @@frq 14 | On-level | Quotient and modulus
 Let $z = \dfrac{10}{3 - 4i}$.
 (a) [3] Write $z$ in the form $a + bi$.
+~plan An $i$ in the denominator is removed with the conjugate.
 >> $z = \dfrac{10}{3 - 4i} \times \dfrac{3 + 4i}{3 + 4i}$ || Multiply the top and bottom by the conjugate of the denominator. || M1
->> $z = \dfrac{30 + 40i}{9 - 16i^2} = \dfrac{30 + 40i}{25}$ || Expand, and use $-16i^2 = 16$. || A1
+~rule Complex conjugate | the conjugate of $3 - 4i$ is $3 + 4i$
+>> $z = \dfrac{30 + 40i}{25}$ || The bottom is $3^2 + 4^2$, and it is real. || A1
+~rule Conjugate product | $a = 3$, $b = 4$
 >> $z = \tfrac65 + \tfrac85 i$ || Divide both parts by $25$ and simplify the fractions. || A1
+~rule Splitting a fraction | the denominator is $25$
 >> [[plot -1 4 -1 3 | grid | arr 0,0 1.2,1.6 | pt 1.2,1.6 e 6/5 + 8/5 i | xl real part | yl imaginary part]]
+~check Multiplying back, $\left(\tfrac65 + \tfrac85 i\right)(3 - 4i)$ gives $\tfrac{18 + 32}{5} = 10$.
 = $\tfrac65 + \tfrac85 i$
 ?? simplify(10/(3-4*I)-(R(6,5)+R(8,5)*I))==0
 (b) [2] Find $|z|$.
+~plan The modulus is the distance from the origin. Use your two parts, or divide the moduli.
 # Method 1: Modulus formula
->> $|z| = \sqrt{\left(\tfrac65\right)^2 + \left(\tfrac85\right)^2} = \sqrt{\tfrac{36 + 64}{25}}$ || Substitute into $|a + bi| = \sqrt{a^2 + b^2}$. || M1
->> $= \sqrt{\tfrac{100}{25}} = \sqrt4 = 2$ || Add, then take the root. || A1
+>> $|z| = \sqrt{\left(\tfrac65\right)^2 + \left(\tfrac85\right)^2} = \sqrt{\tfrac{36 + 64}{25}}$ || Substitute the two parts. || M1
+~rule Modulus | $a = \tfrac65$, $b = \tfrac85$
+>> $= \sqrt4 = 2$ || The fraction is $\tfrac{100}{25} = 4$. || A1
 # Method 2: Divide the moduli
->> $|z| = \dfrac{|10|}{|3 - 4i|} = \dfrac{10}{\sqrt{3^2 + (-4)^2}}$ || The modulus of a quotient is the quotient of the moduli. || M1
+>> $|z| = \dfrac{|10|}{|3 - 4i|} = \dfrac{10}{\sqrt{3^2 + (-4)^2}}$ || Take the size of the top and of the bottom separately. || M1
+~rule Modulus of a quotient | the top is $10$ and the bottom is $3 - 4i$
 >> $= \dfrac{10}{5} = 2$ || Work out $\sqrt{25} = 5$. || A1
+# Then
+~check The point is $(1.2, 1.6)$, a $3$-$4$-$5$ triangle scaled by $0.4$, so its long side is $2$.
 = $2$
 ?? Abs(R(6,5)+R(8,5)*I)==2
 @@frq 15 | On-level | Imaginary roots
 () [4] Solve $5x^2 - 2x + 1 = 0$ in the form $a + bi$.
+~plan This does not factor with real numbers, so use the formula or complete the square.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{2 \pm \sqrt{(-2)^2 - 4(5)(1)}}{2(5)}$ || Substitute $a = 5$, $b = -2$ and $c = 1$. || M1
+>> $x = \dfrac{2 \pm \sqrt{(-2)^2 - 4(5)(1)}}{2(5)}$ || Substitute the coefficients into the formula. || M1
+~rule Quadratic formula | $a = 5$, $b = -2$, $c = 1$
 >> $x = \dfrac{2 \pm \sqrt{-16}}{10}$ || Work out $4 - 20 = -16$. || A1
->> $x = \dfrac{2 \pm 4i}{10}$ || Use $\sqrt{-16} = 4i$. || A1
+>> $x = \dfrac{2 \pm 4i}{10}$ || Take the root of $16$ and put $i$ beside it. || A1
+~rule Imaginary unit | $k = 16$
 >> $x = \tfrac15 \pm \tfrac25 i$ || Divide both terms by $10$. || A1
 # Method 2: Complete the square
 >> $x^2 - \tfrac25 x = -\tfrac15$ || Subtract $1$, then divide every term by $5$. || M1
->> $\left(x - \tfrac15\right)^2 = -\tfrac15 + \tfrac{1}{25} = -\tfrac{4}{25}$ || Halve $-\tfrac25$ and square it. Add $\tfrac{1}{25}$ to both sides. || A1
+>> $\left(x - \tfrac15\right)^2 = -\tfrac{4}{25}$ || Add $\tfrac{1}{25}$ to both sides. On the right, $-\tfrac15 + \tfrac1{25} = -\tfrac4{25}$. || A1
+~rule Completing the square | $b = -\tfrac25$
 >> $x - \tfrac15 = \pm\tfrac25 i$ || Take both square roots. || A1
+~rule Roots of a negative number | $k = \tfrac{4}{25}$
 >> $x = \tfrac15 \pm \tfrac25 i$ || Add $\tfrac15$ to both sides. || A1
+# Then
 >> [[plot -1.5 2 -1 6 | fn 5x^2-2x+1 | pt 0.2,0.8 s]] || The graph does not meet the x-axis.
+~check The two roots add to $\tfrac25$ and multiply to $\tfrac1{25} + \tfrac4{25} = \tfrac15$, matching $x^2 - \tfrac25 x + \tfrac15$.
 = $x = \tfrac15 \pm \tfrac25 i$
 ?? set(expand(r) for r in solve(5*x**2-2*x+1,x))=={R(1,5)+2*I/5,R(1,5)-2*I/5}
 @@frq 16 | On-level | From root to equation
 () [4] A parabola with real coefficients has the root $5 - 2i$ and passes through $(3, -16)$. Find its equation in the form $y = ax^2 + bx + c$.
->> Sum $= (5 - 2i) + (5 + 2i) = 10$ and product $= 25 - 4i^2 = 29$ || The coefficients are real, so the other root is the conjugate, $5 + 2i$.
->> $y = a(x^2 - 10x + 29)$ || Use $x^2 - (\text{sum})x + \text{product}$, with an unknown constant $a$. || M1
+~plan Real coefficients mean that complex roots come in pairs. Two roots give the quadratic up to a constant.
+>> Sum $= (5 - 2i) + (5 + 2i) = 10$ and product $= 25 - 4i^2 = 29$ || The other root is $5 + 2i$.
+~rule Conjugate roots | $p = 5$, $q = 2$
+>> $y = a(x^2 - 10x + 29)$ || Build the quadratic from the sum and the product, with a constant $a$ in front. || M1
+~rule Sum and product of solutions | a sum of $10$ and a product of $29$
 >> $-16 = a(3^2 - 10(3) + 29)$ || Substitute the point $(3, -16)$. || M1
+~rule Point on a line | the point is on the curve
 >> $8a = -16$, so $a = -2$ || Work out $9 - 30 + 29 = 8$. || A1
 >> $y = -2x^2 + 20x - 58$ || Multiply each term by $-2$. || A1
 >> [[plot 0 10 -24 2 | fn -2(x-5)^2-8 | pt 5,-8 n (5, −8) | pt 3,-16 w (3, −16)]]
+~check The new equation gives $-18 + 60 - 58 = -16$ at $x = 3$, and its discriminant $400 - 464$ is negative, as it must be.
 = $y = -2x^2 + 20x - 58$
 ?? (-2*x**2+20*x-58).subs(x,3)==-16 and set(solve(-2*x**2+20*x-58,x))=={5+2*I,5-2*I}
 @@frq 1,5,7 | Multistage | A bridge arch
@@ -367,68 +547,109 @@ The arch of a bridge is modeled by $y = -0.05(x - 20)^2 + 20$, where $x$ and $y$
 [[plot 0 44 0 24 | fn -0.05(x-20)^2+20 ; 0 40 | xl x (m) | yl height y (m)]]
 
 (a) [2] Describe how $y = -0.05x^2$ is moved to give this graph.
+~plan Compare with vertex form: the number with $x$ moves sideways, the number added moves up or down.
 >> Right $20$ || $x$ is replaced by $x - 20$. || A1
->> Up $20$ || $20$ is added to the output. The vertex moves from $(0, 0)$ to $(20, 20)$. || A1
+~rule Shifting a graph | $h = 20$
+>> Up $20$ || $20$ is added to the output. || A1
+~rule Shifting a graph | $k = 20$
+~check The vertex moves from $(0, 0)$ to $(20, 20)$, the top of the arch in the sketch.
 = Right $20$ and up $20$
 ?? True
 (b) [2] How wide is the arch at road level?
->> $-0.05(x - 20)^2 + 20 = 0$, so $(x - 20)^2 = 400$ || The road is at $y = 0$. Subtract $20$, then divide by $-0.05$. || M1
->> $x - 20 = \pm 20$, so $x = 0$ or $x = 40$, and the width is $40 - 0 = 40$ m || Take both square roots, then subtract the two ends. || A1
+~plan The road is at height zero, so the width is the distance between the two zeros.
+>> $-0.05(x - 20)^2 + 20 = 0$, so $(x - 20)^2 = 400$ || Subtract $20$, then divide by $-0.05$. || M1
+~rule Zeros of a function | the arch meets the road where $y = 0$
+>> $x - 20 = \pm 20$, so $x = 0$ or $x = 40$ || Take both square roots.
+~rule Square roots of a number | $a = 400$
+>> Width $= 40 - 0 = 40$ m || Subtract the left end from the right end. || A1
+~check The two ends are each $20$ m from the axis $x = 20$.
 = $40$ m
 ?? set(solve(-R(1,20)*(x-20)**2+20,x))=={0,40}
 (c) [3] For which values of $x$ is the arch at least $15$ m high?
->> $-0.05(x - 20)^2 + 20 \ge 15$ || "At least $15$ m" means $y \ge 15$. || M1
->> $-0.05(x - 20)^2 \ge -5$, so $(x - 20)^2 \le 100$ || Subtract $20$. Then divide by $-0.05$, which reverses the inequality. || A1
->> $-10 \le x - 20 \le 10$, so $10 \le x \le 30$ || A square is at most $100$ when the number is from $-10$ to $10$. Then add $20$. || A1
+~plan "At least" means that the height is $15$ or more. Solve the inequality.
+>> $-0.05(x - 20)^2 + 20 \ge 15$ || Write the condition on $y$. || M1
+~rule Words for inequalities | at least $15$ means $y \ge 15$
+>> $(x - 20)^2 \le 100$ || Subtract $20$, then divide by $-0.05$. || A1
+~rule Multiplying by a negative number | the sign turns round
+>> $-10 \le x - 20 \le 10$ || A square is at most $100$ when the number is from $-10$ to $10$.
+~rule Absolute value inside a bound | the number is $x - 20$ and the bound is $10$
+>> $10 \le x \le 30$ || Add $20$ to all three parts. || A1
 >> [[plot 0 44 0 24 | fn -0.05(x-20)^2+20 ; 0 40 | ha 15 | pt 10,15 nw 10 | pt 30,15 ne 30 | xl x (m) | yl height y (m)]]
+~check At the middle, $x = 20$, the height is $20$ m. At $x = 5$ it is only $8.75$ m.
 = $10 \le x \le 30$
 ?? solveset(-R(1,20)*(x-20)**2+20>=15,x,S.Reals)==Interval(10,30)
 (d) [2] A second arch has half the width and the same height. Write its equation, if it also starts at $x = 0$.
+~plan Half the width at the same height is a horizontal squeeze. You can also build the new arch from its vertex.
 # Method 1: Horizontal shrink
->> $y = f(2x)$, where $f$ is the first arch || Half the width with the same height is a horizontal shrink by a factor of $\tfrac12$. || M1
->> $y = -0.05(2x - 20)^2 + 20$ || Replace $x$ with $2x$. || A1
+>> $y = f(2x)$ || Let $f$ be the function of the first arch. The factor is $\tfrac12$. || M1
+~rule Transformations | $b = 2$, so every width is halved
+>> $y = -0.05(2x - 20)^2 + 20$ || Put $2x$ where $x$ was. || A1
 # Method 2: Use the new vertex
->> $y = a(x - 10)^2 + 20$ and $0 = a(0 - 10)^2 + 20$ || The new arch goes from $0$ to $20$, so its vertex is $(10, 20)$. It passes through $(0, 0)$. || M1
->> $100a = -20$, so $a = -0.2$ and $y = -0.2(x - 10)^2 + 20$ || Solve for $a$. || A1
+>> $y = a(x - 10)^2 + 20$ and $0 = a(0 - 10)^2 + 20$ || Call the number in front $a$. The new arch runs from $0$ to $20$, so the top is at $(10, 20)$. || M1
+~rule Vertex form | $h = 10$, $k = 20$
+>> $100a = -20$, so $a = -0.2$ and $y = -0.2(x - 10)^2 + 20$ || Solve for the number in front. || A1
+# Then
 !> The two forms are equal, because $(2x - 20)^2 = 4(x - 10)^2$ and $-0.05 \times 4 = -0.2$.
->> [[plot 0 44 0 24 | fd -0.05(x-20)^2+20 ; 0 40 | fn -0.2(x-10)^2+20 ; 0 20 | pt 10,20 n (10, 20) | xl x (m) | yl height y (m)]]
+>> [[plot 0 44 0 24 | fd -0.05(x-20)^2+20 ; 0 40 | fn -0.2(x-10)^2+20 ; 0 20 | pt 10,20 n (10, 20) | tag 23,8 e f | tag 3,3 e a = −0.2 | xl x (m) | yl height y (m)]] || The first arch f is dashed, and the new arch is solid.
+~check At $x = 5$ the new height is $15$ m, the same as the first arch at $x = 10$.
 = $y = -0.05(2x - 20)^2 + 20$, which is $y = -0.2(x - 10)^2 + 20$
 ?? set(solve(-R(1,20)*(2*x-20)**2+20,x))=={0,20} and expand(-R(1,20)*(2*x-20)**2-(-R(1,5)*(x-10)**2))==0
 @@frq 3,4,6 | Multistage | One parameter
 Let $f(x) = x^2 - 6x + c$, where $c$ is real.
 (a) [2] Write $f(x)$ in vertex form.
->> $f(x) = x^2 - 6x + 9 - 9 + c$ || Halve $-6$ and square it: $(-3)^2 = 9$. Add and subtract $9$. || M1
+~plan Halve the number with $x$ to build a perfect square.
+>> $f(x) = x^2 - 6x + 9 - 9 + c$ || Add and subtract $9$. || M1
+~rule Completing the square | $b = -6$
 >> $f(x) = (x - 3)^2 + c - 9$ || Write the first three terms as a square. || A1
+~rule Square of a binomial | read from right to left, with $x - 3$
+~check At $x = 0$ this gives $9 + c - 9 = c$, the constant term.
 = $f(x) = (x - 3)^2 + c - 9$
 ?? expand((x-3)**2+c-9)==x**2-6*x+c
 (b) [2] For which values of $c$ does $f(x) = 0$ have two different real solutions?
+~plan Two different real solutions means the discriminant is positive, or the vertex is below the axis.
 # Method 1: Discriminant
->> $\Delta = b^2 - 4ac = (-6)^2 - 4(1)(c) > 0$ || Two different real solutions need a positive discriminant. || M1
+>> $(-6)^2 - 4(1)(c) > 0$ || Substitute into $\Delta = b^2 - 4ac$. || M1
+~rule Discriminant test | there are two distinct real roots
 >> $36 > 4c$, so $c < 9$ || Add $4c$ to both sides, then divide by $4$. || A1
 # Method 2: Use the vertex
->> $c - 9 < 0$ || The parabola opens upward, so its vertex $(3, c - 9)$ must be below the $x$-axis. || M1
+>> $c - 9 < 0$ || The graph opens upward, so its vertex $(3, c - 9)$ must lie below the $x$-axis. || M1
+~rule Which way a parabola opens | the number in front of $x^2$ is $1$
 >> $c < 9$ || Add $9$ to both sides. || A1
+# Then
+~check With $c = 9$ there is only the double root $3$, and with $c = 10$ there is none.
 = $c < 9$
 ?? solveset(36-4*c>0,c,S.Reals)==Interval.open(-oo,9)
 (c) [2] Solve $f(x) = 0$ exactly when $c = 2$.
+~plan The vertex form from part (a) needs only a square root.
 # Method 1: Use the vertex form
->> $(x - 3)^2 + 2 - 9 = 0$, so $(x - 3)^2 = 7$ || Substitute $c = 2$ into part (a), then add $7$ to both sides. || M1
->> $x - 3 = \pm\sqrt7$, so $x = 3 \pm \sqrt7$ || Take both square roots, then add $3$. || A1
+>> $(x - 3)^2 = 7$ || Substitute $c = 2$ and add $7$ to both sides. || M1
+>> $x = 3 \pm \sqrt7$ || Take both square roots, then add $3$. || A1
+~rule Square roots of a number | $a = 7$
 # Method 2: Quadratic formula
->> $x = \dfrac{6 \pm \sqrt{(-6)^2 - 4(1)(2)}}{2} = \dfrac{6 \pm \sqrt{28}}{2}$ || Substitute $a = 1$, $b = -6$ and $c = 2$. || M1
->> $x = \dfrac{6 \pm 2\sqrt7}{2} = 3 \pm \sqrt7$ || Use $\sqrt{28} = 2\sqrt7$, then divide both terms by $2$. || A1
+>> $x = \dfrac{6 \pm \sqrt{(-6)^2 - 4(1)(2)}}{2} = \dfrac{6 \pm \sqrt{28}}{2}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = -6$, $c = 2$
+>> $x = 3 \pm \sqrt7$ || Use $\sqrt{28} = 2\sqrt7$, then divide both terms by $2$. || A1
+~rule Product of roots | $a = 4$, $b = 7$
+# Then
+~check Their sum is $6$ and their product is $9 - 7 = 2$, as $x^2 - 6x + 2$ requires.
 = $x = 3 \pm \sqrt7$
 ?? set(solve(x**2-6*x+2,x))=={3+sqrt(7),3-sqrt(7)}
 (d) [3] The solutions of $f(x) = 0$ differ by $4$. Find $c$.
+~plan The two roots sit the same distance on each side of the axis. A gap of $4$ fixes them.
 # Method 1: Use the vertex form
 >> $x = 3 \pm \sqrt{9 - c}$ || Solve $(x - 3)^2 = 9 - c$. || M1
->> $\left(3 + \sqrt{9 - c}\right) - \left(3 - \sqrt{9 - c}\right) = 2\sqrt{9 - c} = 4$ || Subtract the solutions and set the difference equal to $4$. || A1
->> $\sqrt{9 - c} = 2$, so $9 - c = 4$ and $c = 5$ || Divide by $2$, then square both sides. || A1
+>> $2\sqrt{9 - c} = 4$ || Subtract the smaller solution from the larger one. || A1
+>> $9 - c = 4$, so $c = 5$ || Divide by $2$, then square both sides. || A1
+~rule Squaring both sides | the sides are $\sqrt{9 - c}$ and $2$
 # Method 2: Use symmetry
->> $x = 3 - 2 = 1$ and $x = 3 + 2 = 5$ || The axis of symmetry is $x = 3$. The solutions are $4$ apart, so each is $2$ from the axis. || M1
+>> $x = 3 - 2 = 1$ and $x = 3 + 2 = 5$ || Each root is $2$ from the axis. || M1
+~rule Symmetry of a parabola | the axis is $x = 3$
 >> $(x - 1)(x - 5) = x^2 - 6x + 5$ || Multiply the factors. || A1
+~rule Factor theorem | the zeros are $1$ and $5$
 >> $c = 5$ || Compare with $x^2 - 6x + c$. || A1
+# Then
 >> [[plot -1 7 -6 8 | fn x^2-6x+5 | pt 1,0 sw 1 | pt 5,0 se 5]] || With c = 5 the solutions are 1 and 5, which differ by 4.
+~check The value $5$ is below $9$, so the two roots are real and different, and $5 - 1 = 4$.
 = $c = 5$
 ?? set(solve(x**2-6*x+5,x))=={1,5}
 @@frq 8,9,10 | Multistage | A greenhouse
@@ -437,58 +658,91 @@ The cross section of a greenhouse roof is $y = 9 - x^2$, where $x$ and $y$ are i
 [[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | box -1.2 1.2 7.56 | noyt | xl x (m) | yl height y (m)]]
 
 (a) [2] Find the width of the floor.
->> $9 - x^2 = 0$, so $x^2 = 9$ and $x = \pm 3$ || The roof meets the floor where $y = 0$. || M1
+~plan The floor meets the roof where the height is zero.
+>> $9 - x^2 = 0$, so $x = \pm 3$ || Move $x^2$ across and take both square roots. || M1
+~rule Zeros of a function | $y = 0$ on the floor
 >> $3 - (-3) = 6$ m || Subtract the left end from the right end. || A1
+~check The roof is symmetric, so the width is twice the distance $3$ from the middle.
 = $6$ m
 ?? set(solve(9-x**2,x))=={3,-3}
 (b) [3] A rectangular door has its base on the floor and its upper corners on the roof. It must be $2.4$ m wide. Find its height and area.
->> $x = \dfrac{2.4}{2} = 1.2$ || The roof is symmetric about the $y$-axis, so the door goes from $-1.2$ to $1.2$. || M1
->> Height $= 9 - 1.2^2 = 9 - 1.44 = 7.56$ m || Substitute $x = 1.2$ into the roof equation. || A1
+~plan The door is centered, so its corners are half a width from the middle.
+>> $x = \dfrac{2.4}{2} = 1.2$ || The door goes from $-1.2$ to $1.2$. || M1
+~rule Symmetry of a parabola | the axis is the $y$-axis
+>> Height $= 9 - 1.2^2 = 7.56$ m || Substitute $x = 1.2$ into the roof equation. || A1
 >> Area $= 2.4 \times 7.56 = 18.1 \; (18.144)$ m² || Multiply width by height. || A1
+~rule Area of a rectangle | $l = 2.4$, $w = 7.56$
+~check The left corner $x = -1.2$ gives the same height, so both corners touch the roof.
 = Height $7.56$ m, area $18.1$ m²
 ?? near(9-1.2**2,7.56) and near(2.4*7.56,18.1)
 (c) [3] Find the greatest possible area of such a door, and its width.
->> $A(x) = 2x(9 - x^2) = 18x - 2x^3$ || Width $2x$ times height $9 - x^2$. || M1
->> Greatest area $20.8 \; (20.7846\ldots)$ m² || Graph $y = 18x - 2x^3$ for $0 < x < 3$ and use G-Solv, then MAX. || A1
->> Width $= 2 \times 1.73205\ldots = 3.46$ m || The maximum is at $x = 1.73205\ldots$, which is half of the width. || A1
->> [[plot 0 3.5 0 25 | fn 18x-2x^3 ; 0 3 | pt 1.732,20.78 n (1.73, 20.8) | xl x | yl area (m²)]]
+~plan Let one corner move. The width and height both follow from it, and then the area can be maximized.
+>> $A(x) = 2x(9 - x^2) = 18x - 2x^3$ || Let $A$ be the area, written $A(x)$, with $x$ the right corner. || M1
+~rule Area of a rectangle | $l = 2x$, $w = 9 - x^2$
+>> Greatest area $20.8 \; (20.7846\ldots)$ m² || Graph the area for $0 < x < 3$ and use G-Solv, then MAX. || A1
+>> Width $= 2 \times 1.73205\ldots = 3.46$ m || The maximum is at half the width. || A1
+>> [[plot 0 3.5 0 25 | fn 18x-2x^3 ; 0 3 | pt 1.732,20.78 n (1.73, 20.8) | xl x | yl area A(x) (m²)]]
+~check The door in part (b) had area $18.1$ m², and this larger door beats it.
 = $20.8$ m², with width $3.46$ m
 ?? near(2*sqrt(3)*6,20.8) and near(2*sqrt(3),3.46)
 (d) [3] A pipe follows $y = 2x + 1$ inside the greenhouse. Find the greatest vertical distance from the pipe to the roof for $0 \le x \le 2$.
->> $d(x) = (9 - x^2) - (2x + 1) = -x^2 - 2x + 8$ || The roof is above the pipe. Subtract the pipe in brackets. || M1
->> $x = -\dfrac{b}{2a} = -\dfrac{-2}{2(-1)} = -1$ || Find the vertex. It is outside the domain $0 \le x \le 2$, so check the endpoints. || A1
->> $d(0) = 8$ and $d(2) = -4 - 4 + 8 = 0$, so the greatest distance is $8$ m || Compare the endpoints. || A1
->> [[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | fd 2x+1 ; 0 2 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]]
+~plan The vertical gap is the top minus the bottom. Find where it is largest, inside the allowed values.
+>> $d(x) = (9 - x^2) - (2x + 1) = -x^2 - 2x + 8$ || Let $d$ be the gap, written $d(x)$. Subtract the pipe from the roof. || M1
+~rule Vertical distance | upper $9 - x^2$, lower $2x + 1$
+>> The vertex is at $x = -\dfrac{-2}{2(-1)} = -1$ || It lies outside $0 \le x \le 2$, so check the ends. || A1
+~rule Axis of symmetry | the coefficients are $-1$ and $-2$
+>> $d(0) = 8$ and $d(2) = 0$, so the greatest distance is $8$ m || Compare the two ends. || A1
+~rule Increasing and decreasing | the gap only falls to the right of its vertex
+>> [[plot -4 4 -1 10 | fn 9-x^2 ; -3 3 | fd 2x+1 ; 0 2 | seg 0,1 0,9 cc | tag 0.1,6 e d = 8 | pt 0,1 e (0, 1) | pt 0,9 ne (0, 9) | pt 2,5 ne (2, 5)]] || The widest gap d is at x = 0.
+~check At $x = 1$ the roof is at $8$ and the pipe at $3$, a gap of $5$, which is smaller.
 = $8$ m, at $x = 0$
 ?? [(8-2*x-x**2).subs(x,i) for i in (0,2)]==[8,0]
 @@frq 13,14,15,16 | Multistage | A conjugate pair
 The equation $x^2 - 4x + 20 = 0$ has the roots $z$ and $\overline{z}$, where $z$ has a positive imaginary part.
 (a) [3] Find $z$.
+~plan The roots are not real, so expect a conjugate pair. Choose the one above the real axis.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{4 \pm \sqrt{(-4)^2 - 4(1)(20)}}{2(1)}$ || Substitute $a = 1$, $b = -4$ and $c = 20$. || M1
->> $x = \dfrac{4 \pm \sqrt{-64}}{2} = \dfrac{4 \pm 8i}{2}$ || Work out $16 - 80 = -64$, and use $\sqrt{-64} = 8i$. || A1
->> $z = 2 + 4i$ || Divide both terms by $2$, and take the root with the positive imaginary part. || A1
+>> $x = \dfrac{4 \pm \sqrt{(-4)^2 - 4(1)(20)}}{2(1)} = \dfrac{4 \pm \sqrt{-64}}{2}$ || Substitute into the formula. Here $16 - 80 = -64$. || M1
+~rule Quadratic formula | $a = 1$, $b = -4$, $c = 20$
+>> $x = \dfrac{4 \pm 8i}{2}$ || The root of $-64$ is $8i$. || A1
+~rule Imaginary unit | $k = 64$
+>> $z = 2 + 4i$ || Divide both terms by $2$ and take the root with the positive imaginary part. || A1
 # Method 2: Complete the square
->> $x^2 - 4x + 4 = -20 + 4$ || Subtract $20$, then add $(-2)^2 = 4$ to both sides. || M1
+>> $x^2 - 4x + 4 = -20 + 4$ || Subtract $20$, then add $4$ to both sides. || M1
+~rule Completing the square | $b = -4$
 >> $(x - 2)^2 = -16$ || Write the left side as a square. || A1
->> $x = 2 \pm 4i$, so $z = 2 + 4i$ || Take both square roots, then choose the positive imaginary part. || A1
+>> $x = 2 \pm 4i$, so $z = 2 + 4i$ || Take both square roots. || A1
+~rule Roots of a negative number | $k = 16$
+# Then
 >> [[plot -2 5 -5 5 | grid | arr 0,0 2,4 | arr 0,0 2,-4 | pt 2,4 e z = 2 + 4i | pt 2,-4 e 2 − 4i | xl real part | yl imaginary part]]
+~check The roots add to $4$ and multiply to $4 + 16 = 20$.
 = $z = 2 + 4i$
 ?? set(solve(x**2-4*x+20,x))=={2+4*I,2-4*I}
 (b) [2] Find $|z|$ in simplest form.
->> $|z| = \sqrt{a^2 + b^2} = \sqrt{2^2 + 4^2} = \sqrt{20}$ || Substitute $a = 2$ and $b = 4$ into the modulus formula. || M1
->> $= \sqrt{4 \times 5} = 2\sqrt5$ || Take out the square factor $4$. || A1
+~plan The modulus is the length of the arrow to $z$.
+>> $|z| = \sqrt{2^2 + 4^2} = \sqrt{20}$ || Substitute the two parts of $z$. || M1
+~rule Modulus | the real part is $2$ and the imaginary part is $4$
+>> $= 2\sqrt5$ || Take out the square factor $4$. || A1
+~rule Product of roots | $a = 4$, $b = 5$
+~check Since $z \overline{z} = 20$ is the product of the roots, $|z|^2 = 20$.
 = $2\sqrt5$
 ?? Abs(2+4*I)==2*sqrt(5)
 (c) [3] Write $\dfrac{z}{\overline{z}}$ in the form $a + bi$.
->> $\dfrac{2 + 4i}{2 - 4i} \times \dfrac{2 + 4i}{2 + 4i}$ || Multiply the top and bottom by the conjugate of the denominator. || M1
->> $= \dfrac{4 + 8i + 8i + 16i^2}{4 - 16i^2} = \dfrac{-12 + 16i}{20}$ || Expand, and use $i^2 = -1$. || A1
+~plan Dividing by a complex number: multiply top and bottom by the conjugate of the bottom.
+>> $\dfrac{2 + 4i}{2 - 4i} \times \dfrac{2 + 4i}{2 + 4i}$ || Here the conjugate of the bottom is $z$ itself. || M1
+~rule Complex conjugate | the conjugate of $2 - 4i$ is $2 + 4i$
+>> $= \dfrac{-12 + 16i}{20}$ || The top is $(2 + 4i)^2$ and the bottom is $4 + 16$. || A1
+~rule Conjugate product | $a = 2$, $b = 4$
 >> $= -\tfrac35 + \tfrac45 i$ || Divide both parts by $20$ and simplify the fractions. || A1
+~check The size of the answer is $1$, as it should be when the top and bottom have equal size.
 = $-\tfrac35 + \tfrac45 i$
 ?? simplify((2+4*I)/(2-4*I)-(-R(3,5)+4*I/5))==0
 (d) [2] A parabola has the same roots and passes through $(0, 5)$. Find its equation.
->> $y = a(x^2 - 4x + 20)$ and $5 = a(20)$ || The same roots give the same quadratic times a constant $a$. Substitute $(0, 5)$. || M1
->> $a = \tfrac14$, so $y = \tfrac14 x^2 - x + 5$ || Divide by $20$, then multiply each term by $\tfrac14$. || A1
->> [[plot -4 8 -1 16 | fn 0.25x^2-x+5 | pt 0,5 w (0, 5) | pt 2,4 s (2, 4)]]
+~plan The same roots give the same quadratic, times a constant. The point fixes the constant.
+>> $y = a(x^2 - 4x + 20)$ and $5 = a(20)$ || Call the constant in front $a$, and substitute $(0, 5)$. || M1
+~rule Factor theorem | the same two zeros give the same factors
+>> $a = \tfrac14$, so $y = \tfrac14 x^2 - x + 5$ || Divide by $20$, then multiply each term by the result. || A1
+>> [[plot -4 8 -1 16 | fn 0.25x^2-x+5 | pt 0,5 w (0, 5) | pt 2,4 s (2, 4) | tag -2,14 e a = 1/4]] || The graph passes through (0, 5) and never meets the x-axis.
+~check Its vertex is at height $4$, above the axis, so it has no real zeros.
 = $y = \tfrac14 x^2 - x + 5$
 ?? set(solve(x**2/4-x+5,x))=={2+4*I,2-4*I}

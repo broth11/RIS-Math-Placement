@@ -76,6 +76,7 @@ Adding complex numbers | $(a + bi) \pm (c + di) = (a \pm c) + (b \pm d)i$ | Real
 Conjugate product | $(a + bi)(a - bi) = a^2 + b^2$ | It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$.
 Modulus | $|a + bi| = \sqrt{a^2 + b^2}$ | It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem.
 Complex conjugate | the conjugate of $a + bi$ is $a - bi$ | The pair are mirror images in the real axis, so only the imaginary part changes sign.
+Modulus of a quotient | $\left|\dfrac{z}{w}\right| = \dfrac{|z|}{|w|}$ | Since $\dfrac zw \times w = z$ and sizes multiply, $\left|\dfrac zw\right| \times |w| = |z|$.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

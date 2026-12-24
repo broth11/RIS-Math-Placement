@@ -65,6 +65,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | IB HL Unit 1 on the site (folder m10a-unit1), skills 9 to 11: area under a curve, practical problems, finite differences | 33 | All finished; pictures read. New names for third differences and revenue, and labelled solution diagrams where a new letter needed one. No question or answer changed. |
 | 2026-12-24 | IB HL Unit 3, counting and probability, skill pages and unit set (folder m10a-unit3) | 193 | All finished, every picture read. No question or answer changed. |
 | 2026-12-24 | IB HL Unit 1 on the site (folder m10a-unit1), skills 12 to 16: number sets and complex numbers | 55 | All finished; pictures read. New names for number sets, rational numbers, adding, conjugate, conjugate product and modulus. No question or answer changed. |
+| 2026-12-24 | IB HL Unit 1 unit set, which completes Unit 1 | 52 | Each solution opens with a plan and ends with a check. |
 
 ## Corrections to questions or answers
 
