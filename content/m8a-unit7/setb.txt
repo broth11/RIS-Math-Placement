@@ -1,18 +1,24 @@
 @@mcq 1 | Is it one
 Which expression is a polynomial?
 * $4x^2 - x + 2$ :: Every exponent of $x$ is a whole number.
-- $\dfrac{3}{x} + 1$ :: Dividing by $x$ gives the exponent $-1$.
-- $2^x + 5$ :: The variable is in the exponent.
-- $\sqrt{x} + 1$ :: A square root gives the exponent $\frac12$.
+- $\dfrac{3}{x} + 1$ :: Dividing by $x$ gives the exponent $-1$. ::: Allowed a variable in a denominator.
+- $2^x + 5$ :: The variable is in the exponent. ::: Read a variable exponent as an ordinary power.
+- $\sqrt{x} + 1$ :: A square root gives the exponent $\frac12$. ::: Allowed a square root of the variable.
+~plan A polynomial never divides by the variable, takes its root, or puts it in an exponent.
 >> A polynomial has only whole number exponents on its variable || Check each exponent.
+~rule Polynomial | the exponents in $4x^2 - x + 2$ are $2$, $1$ and $0$
+~check The other three hide exponents of $-1$, $x$ and $\tfrac12$.
 ?? 4*4-2+2==16
 @@mcq 2 | Missing addend
 What must be added to $2x^2 + 5x$ to get $7x^2 - x$?
 * $5x^2 - 6x$ :: Subtract $2x^2 + 5x$ from $7x^2 - x$.
-- $5x^2 + 4x$ :: $-x - 5x = -6x$.
-- $9x^2 + 4x$ :: That adds the two polynomials.
-- $-5x^2 + 6x$ :: The subtraction is in the wrong order.
+- $5x^2 + 4x$ :: $-x - 5x = -6x$. ::: Combined $-x$ and $5x$ wrongly.
+- $9x^2 + 4x$ :: That adds the two polynomials. ::: Added the two expressions instead of subtracting.
+- $-5x^2 + 6x$ :: The subtraction is in the wrong order. ::: Subtracted in the opposite order.
+~plan The missing part is the result minus what you started with.
 >> $(7x^2 - x) - (2x^2 + 5x) = 5x^2 - 6x$ || Take the start away from the result.
+~rule Like terms | $7x^2 - 2x^2$ and $-x - 5x$
+~check Adding gives the target: $(2x^2 + 5x) + (5x^2 - 6x) = 7x^2 - x$.
 ?? expand((2*x**2+5*x)+(5*x**2-6*x)-(7*x**2-x))==0
 @@mcq 3 | Read the area model
 Which product does the area model show?
@@ -20,65 +26,90 @@ Which product does the area model show?
 [[area x 7 | x 2 | x² 7x ; 2x 14]]
 
 * $(x + 7)(x + 2)$ :: The side lengths are the labels along the top and the side.
-- $(x + 7)(x + 14)$ :: $14$ is an area, not a side.
-- $(7x)(2x)$ :: Those are two of the areas.
-- $(x + 9)(x + 14)$ :: Add the areas, not the side labels.
+- $(x + 7)(x + 14)$ :: $14$ is an area, not a side. ::: Used the area $14$ as a side length.
+- $(7x)(2x)$ :: Those are two of the areas. ::: Multiplied two of the areas together.
+- $(x + 9)(x + 14)$ :: Add the areas, not the side labels. ::: Added labels and used the totals as sides.
+~plan The sides of the model are the factors, and the boxes inside are their products.
 >> $x^2 + 7x + 2x + 14 = x^2 + 9x + 14$ || The four areas add to the product.
+~rule Distributive property | the sides are $x + 7$ and $x + 2$
+~check Count squares with $x = 1$: the sides $8$ and $3$ hold $24$, the total of the four boxes.
 ?? expand((x+7)*(x+2)-(x**2+9*x+14))==0
 @@mcq 4 | Missing term
 In $(x - 5)^2 = x^2 + \boxed{\phantom{00}} + 25$, the missing term is
 * $-10x$ :: It is twice the product of $x$ and $-5$.
-- $-5x$ :: There are two middle products.
-- $10x$ :: The sign of $-5$ matters.
-- $-25x$ :: Multiply $x$ by $-5$, then double.
+- $-5x$ :: There are two middle products. ::: Counted only one of the two middle products.
+- $10x$ :: The sign of $-5$ matters. ::: Lost the minus sign on the $5$.
+- $-25x$ :: Multiply $x$ by $-5$, then double. ::: Put the squared number into the middle term.
+~plan The missing term is the middle one: twice the product of the two terms in the bracket.
 >> $2 \cdot x \cdot (-5) = -10x$ || Use $(a + b)^2 = a^2 + 2ab + b^2$.
+~rule Square of a binomial | $a = x$, $b = 5$, with a minus sign
+~check At $x = 5$: $25 - 50 + 25 = 0$, matching $(5 - 5)^2$.
 ?? expand((x-5)**2-(x**2-10*x+25))==0
 @@mcq 5 | Build the equation
 Which equation has the solutions $3$ and $-4$?
 * $(x - 3)(x + 4) = 0$ :: Each factor is zero at one solution.
-- $(x + 3)(x - 4) = 0$ :: That has solutions $-3$ and $4$.
-- $(x - 3)(x - 4) = 0$ :: That has solutions $3$ and $4$.
-- $x^2 = 3x - 4$ :: Test $x = 3$: $9 \ne 5$.
+- $(x + 3)(x - 4) = 0$ :: That has solutions $-3$ and $4$. ::: Put the solutions into the brackets without changing signs.
+- $(x - 3)(x - 4) = 0$ :: That has solutions $3$ and $4$. ::: Gave the $4$ the wrong sign.
+- $x^2 = 3x - 4$ :: Test $x = 3$: $9 \ne 5$. ::: Built an equation from the numbers without testing it.
+~plan Work backwards: each solution comes from a factor that is zero there.
 >> $x - 3 = 0$ and $x + 4 = 0$ || Turn each solution into a factor.
+~rule Zero product property | the factors are $x - 3$ and $x + 4$
+~check At $x = -4$ the second bracket is $0$, and at $x = 3$ the first.
 ?? (3-3)*(3+4)==0 and (-4-3)*(-4+4)==0
 @@mcq 6 | Name the GCF
 The GCF of $24x^5$ and $40x^2$ is
 * $8x^2$ :: $8$ is the largest common number and $x^2$ the lowest power.
-- $8x^5$ :: $40x^2$ has only two factors of $x$.
-- $4x^2$ :: $8$ also divides both numbers.
-- $120x^5$ :: That is a common multiple.
+- $8x^5$ :: $40x^2$ has only two factors of $x$. ::: Used the higher power of $x$.
+- $4x^2$ :: $8$ also divides both numbers. ::: Stopped at $4$, although $8$ divides both.
+- $120x^5$ :: That is a common multiple. ::: Found a common multiple instead of a factor.
+~plan Take the largest shared number, then the lower power of $x$.
 >> GCF of $24$ and $40$ is $8$, and the lowest power is $x^2$ || Treat the numbers and the powers separately.
+~rule Greatest common factor | $24 = 8 \cdot 3$ and $40 = 8 \cdot 5$
+~check Dividing leaves $3x^3$ and $5$, with nothing left in common.
 ?? gcd(24,40)==8
 @@mcq 7 | Find b
 $x^2 + bx + 24$ factors as $(x - 3)(x - 8)$. The value of $b$ is
 * $-11$ :: $-3x - 8x = -11x$.
-- $11$ :: Both numbers are negative.
-- $-5$ :: Add $-3$ and $-8$. Do not find their difference.
-- $24$ :: That is the constant term.
+- $11$ :: Both numbers are negative. ::: Lost the minus signs when adding.
+- $-5$ :: Add $-3$ and $-8$. Do not find their difference. ::: Found the difference of the numbers, not the sum.
+- $24$ :: That is the constant term. ::: Gave the constant term.
+~plan Expanding the brackets shows that $b$ is the sum of the two numbers.
 >> $(x - 3)(x - 8) = x^2 - 11x + 24$ || Expand and compare.
+~rule Factoring a trinomial | $p = -3$, $q = -8$, so $b = p + q$
+~check Since $x = 3$ makes one bracket zero, the trinomial must vanish too: $9 - 33 + 24 = 0$.
 ?? expand((x-3)*(x-8)-(x**2-11*x+24))==0
 @@mcq 8 | Which is a factor
 Which is a factor of $3x^2 - 10x - 8$?
 * $x - 4$ :: $3x^2 - 10x - 8 = (x - 4)(3x + 2)$.
-- $x + 4$ :: $3(16) - 10(-4) - 8 = 80$, not $0$.
-- $3x - 2$ :: The other factor is $3x + 2$.
-- $x - 8$ :: $3(64) - 10(8) - 8 = 104$, not $0$.
+- $x + 4$ :: $3(16) - 10(-4) - 8 = 80$, not $0$. ::: Got the sign of the root backwards.
+- $3x - 2$ :: The other factor is $3x + 2$. ::: Changed the sign inside the other factor.
+- $x - 8$ :: $3(64) - 10(8) - 8 = 104$, not $0$. ::: Took the constant term to be a root.
+~plan Factor the whole expression, then see which bracket appears among the options.
 >> $(x - 4)(3x + 2)$ || Factor, then check by multiplying out.
+~rule Splitting the middle term | $ac = -24$ and $b = -10$: use $-12$ and $2$
+~check The factor $x - 4$ means $4$ must be a root: $48 - 40 - 8$ comes to nothing.
 ?? expand((x-4)*(3*x+2)-(3*x**2-10*x-8))==0
 @@mcq 9 | Perfect square
 Which is a perfect square trinomial?
 * $x^2 + 16x + 64$ :: It equals $(x + 8)^2$.
-- $x^2 + 8x + 64$ :: The middle term would need to be $16x$.
-- $x^2 + 16x - 64$ :: The last term of a square is positive.
-- $x^2 + 64$ :: It has no middle term.
+- $x^2 + 8x + 64$ :: The middle term would need to be $16x$. ::: Matched the end terms without testing the middle.
+- $x^2 + 16x - 64$ :: The last term of a square is positive. ::: Allowed a negative last term.
+- $x^2 + 64$ :: It has no middle term. ::: Took two squares with no middle term.
+~plan A perfect square has squares at both ends and twice the product of their roots in the middle.
 >> $x^2 + 2(8)x + 8^2 = (x + 8)^2$ || The middle term is twice the product of the roots.
+~rule Square of a binomial | $a = x$, $b = 8$
+~check The root $-8$ should give zero, and it does: $64 - 128 + 64 = 0$.
 ?? expand((x+8)**2-(x**2+16*x+64))==0
 @@frq 1 | Basic | Sort by degree
 Look at $5x^2 - 1$, $7$ and $x^3 + x - 9$.
 (a) [3] For each, state the degree and whether it is a monomial, binomial or trinomial.
+~plan For each one, the highest power gives the degree and the number of parts gives the name.
 >> $5x^2 - 1$: degree $2$, binomial || Read the highest exponent and count the terms. || A1
+~rule Degree of a polynomial | the highest power is $x^2$
 >> $7$: degree $0$, monomial || A number alone has degree zero. || A1
 >> $x^3 + x - 9$: degree $3$, trinomial || Do the same for the third. || A1
+~rule Names by number of terms | $x^3$, $x$ and $-9$ are three terms
+~check The degrees $2$, $0$ and $3$ match the highest powers $x^2$, $x^0$ and $x^3$.
 = $2$ binomial, $0$ monomial, $3$ trinomial
 ?? 2+0+3==5
 @@frq 2 | On-level | Perimeter
@@ -87,9 +118,13 @@ The sides of a triangle are $x^2 + 2x$, $3x - 4$ and $x^2 + 9$ centimeters.
 [[geo auto 300 200 | poly 0,0 8,0 3,5 | side 8,0 0,0 x² + 2x | side 0,0 3,5 3x − 4 | side 3,5 8,0 x² + 9]]
 
 (a) [3] Write the perimeter as a polynomial in standard form.
+~plan Perimeter is the three sides added, then tidied into standard form.
 >> $(x^2 + 2x) + (3x - 4) + (x^2 + 9)$ || Add the three sides. || M1
 >> $(x^2 + x^2) + (2x + 3x) + (-4 + 9)$ || Group the like terms. || M1
+~rule Like terms | one group for $x^2$, one for $x$ and one for the numbers
 >> $2x^2 + 5x + 5$ || Combine them. || A1
+~rule Standard form | powers $2$, $1$ and $0$
+~check At $x = 2$ the sides are $8$, $2$ and $13$, a total of $23 = 8 + 10 + 5$.
 = $2x^2 + 5x + 5$
 ?? expand((x**2+2*x)+(3*x-4)+(x**2+9)-(2*x**2+5*x+5))==0
 @@frq 3 | On-level | Area of a field
@@ -98,9 +133,13 @@ A field is $(x^2 + 2x + 4)$ m long and $(x - 2)$ m wide.
 [[geo auto 320 160 | poly 0,0 12,0 12,5 0,5 | side 12,0 0,0 x² + 2x + 4 | side 12,5 12,0 x − 2]]
 
 (a) [3] Write its area as a polynomial.
+~plan Multiply the three-term side by each of the two terms, and watch for terms that cancel.
 >> $(x - 2)(x^2 + 2x + 4)$ || Multiply the length by the width. || M1
+~rule Area of a rectangle | $l = x^2 + 2x + 4$, $w = x - 2$
 >> $x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$ || Multiply the trinomial by $x$ and by $-2$. || A1
+~rule Distributive property | $x$ and $-2$ each multiply all three terms
 >> $x^3 - 8$ || Combine the like terms. || A1
+~check A length of $19$ and width of $1$, from $x = 3$, give area $19 = 27 - 8$.
 = $x^3 - 8$
 ?? expand((x-2)*(x**2+2*x+4)-(x**3-8))==0
 @@frq 4 | On-level | A square tile
@@ -109,8 +148,11 @@ A square tile has sides $(2x - 7)$ cm.
 [[geo auto 200 180 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 2x − 7]]
 
 (a) [2] Write its area in standard form.
+~plan The area of a square is its side squared.
 >> $(2x - 7)^2 = (2x)^2 - 2(2x)(7) + 7^2$ || Use $(a - b)^2 = a^2 - 2ab + b^2$. || M1
+~rule Square of a binomial | $a = 2x$, $b = 7$, with a minus sign
 >> $4x^2 - 28x + 49$ || Work out each term. || A1
+~check At $x = 5$ the side is $3$, and $100 - 140 + 49 = 9$.
 = $4x^2 - 28x + 49$
 ?? expand((2*x-7)**2-(4*x**2-28*x+49))==0
 @@frq 5 | On-level | An arch
@@ -119,9 +161,12 @@ The height of an arch in meters is $y = -(x - 1)(x - 9)$, where $x$ is measured 
 [[plot 0 10 0 18 | fn -x^2+10*x-9 ; 1 9 | xl x (m) | yl y (m)]]
 
 (a) [3] Find the width of the arch at ground level.
+~plan The arch meets the ground where its height is zero.
 >> $-(x - 1)(x - 9) = 0$ || The height is zero on the ground. || M1
 >> $x = 1$ or $x = 9$ || Set each factor equal to zero. || A1
+~rule Zero product property | the factors are $x - 1$ and $x - 9$
 >> $9 - 1 = 8$ m || Subtract the two positions. || A1
+~check Each foot of the arch is $4$ m from the middle at $x = 5$.
 = $8$ m
 ?? -(1-1)*(1-9)==0 and -(9-1)*(9-9)==0
 @@frq 6 | On-level | A missing side
@@ -130,9 +175,13 @@ The area of a rectangle is $8x^2 + 20x$ and one side is $4x$.
 [[geo auto 300 170 | poly 0,0 9,0 9,4 0,4 | side 9,0 0,0 ? | side 9,4 9,0 4x | name 4.5,2 8x² + 20x]]
 
 (a) [3] Find the other side and the perimeter.
+~plan The area is the product of two sides, so factoring out the known side leaves the other.
 >> $8x^2 + 20x = 4x(2x + 5)$ || Factor out the GCF. || M1
+~rule Greatest common factor | $4x$ divides $8x^2$ and $20x$
 >> Other side $2x + 5$ || Read the second factor. || A1
 >> Perimeter $2(4x + 2x + 5) = 12x + 10$ || Add the sides and double. || A1
+~rule Perimeter of a rectangle | the sides are $4x$ and $2x + 5$
+~check At $x = 1$ the sides are $4$ and $7$: the area is $28$ and the perimeter $22$.
 = $2x + 5$ and $12x + 10$
 ?? expand(4*x*(2*x+5)-(8*x**2+20*x))==0 and expand(2*(4*x+2*x+5)-(12*x+10))==0
 @@frq 7 | On-level | Find the width
@@ -141,16 +190,25 @@ A rectangle has an area of $54$ m². Its length is $3$ m more than its width $w$
 [[geo auto 300 170 | poly 0,0 9,0 9,6 0,6 | side 9,0 0,0 w + 3 | side 9,6 9,0 w | name 4.5,3 54 m²]]
 
 (a) [3] Find the width.
+~plan Length times width equals the area, which gives a quadratic in $w$.
 >> $w(w + 3) = 54$, so $w^2 + 3w - 54 = 0$ || Write the area equation with one side zero. || M1
+~rule Area of a rectangle | $l = w + 3$, with width $w$
 >> $(w + 9)(w - 6) = 0$ || Use two numbers with product $-54$ and sum $3$. || M1
+~rule Factoring a trinomial | the numbers are $9$ and $-6$
 >> $w = 6$ m, since a width cannot be $-9$ || Reject the negative solution. || A1
+~rule Zero product property | $w = -9$ or $w = 6$
+~check Sides of $6$ m and $9$ m give $54$ m².
 = $6$ m
 ?? 6*9==54
 @@frq 8 | On-level | Solve with a leading number
 (a) [3] Solve $4x^2 + 4x - 3 = 0$.
+~plan A leading $4$ means working from the product $ac$ and then splitting the middle term.
 >> Product $4 \cdot (-3) = -12$, sum $4$: use $6$ and $-2$ || Find two numbers with that product and sum. || M1
 >> $(2x + 3)(2x - 1) = 0$ || Split the middle term and group. || M1
+~rule Factoring by grouping | $2x(2x + 3) - 1(2x + 3)$
 >> $x = -\dfrac32$ or $x = \dfrac12$ || Set each factor equal to zero. || A1
+~rule Zero product property | the factors are $2x + 3$ and $2x - 1$
+~check Test the positive root: $4 \cdot \dfrac14 + 4 \cdot \dfrac12 - 3$ leaves nothing.
 = $x = -\dfrac32$ or $x = \dfrac12$
 ?? 4*R(9,4)+4*R(-3,2)-3==0 and 4*R(1,4)+2-3==0
 @@frq 9 | On-level | Side from area
@@ -159,8 +217,11 @@ A square has an area of $9x^2 + 12x + 4$, with $x > 0$.
 [[geo auto 200 180 | poly 0,0 5,0 5,5 0,5 | side 5,0 0,0 ? | name 2.5,2.5 9x² + 12x + 4]]
 
 (a) [2] Find its side length.
+~plan A square's area is a perfect square, so factor it as one.
 >> $(3x)^2 + 2(3x)(2) + 2^2$ || Check for the pattern $a^2 + 2ab + b^2$. || M1
 >> Side $3x + 2$ || The area is $(3x + 2)^2$. || A1
+~rule Square of a binomial | $a = 3x$, $b = 2$
+~check At $x = 1$ the area is $25$ and the side is $5$.
 = $3x + 2$
 ?? expand((3*x+2)**2-(9*x**2+12*x+4))==0
 @@frq 2,3,4 | Multistage | A picture frame
@@ -169,18 +230,27 @@ A square photo has side $x$ cm. A frame $2$ cm wide goes all around it.
 [[geo auto 240 220 | poly 0,0 10,0 10,10 0,10 | part 2,2 8,2 8,8 2,8 | name 5,5 photo | side 8,2 2,2 x | dim 0,5 2,5 2]]
 
 (a) [2] Write the area of the photo and frame together as a polynomial.
+~plan The frame lies on both sides of the photo, so each side of the square grows twice over.
 >> $(x + 4)^2$ || The frame adds $2$ cm on both sides. || M1
 >> $x^2 + 8x + 16$ || Expand the square. || A1
+~rule Square of a binomial | $a = x$, $b = 4$
+~check At $x = 1$ the outer side is $5$ cm, and $1 + 8 + 16 = 25$.
 = $x^2 + 8x + 16$
 ?? expand((x+4)**2-(x**2+8*x+16))==0
 (b) [2] Write the area of the frame alone.
+~plan The frame is the large square with the photo taken away.
 >> $(x^2 + 8x + 16) - x^2$ || Subtract the area of the photo. || M1
 >> $8x + 16$ || Combine like terms. || A1
+~rule Like terms | $x^2 - x^2$ is $0$
+~check In pieces, four strips of $2$ by $x$ and four corners of $2$ by $2$ make $8x + 16$.
 = $8x + 16$
 ?? expand((x+4)**2-x**2-(8*x+16))==0
 (c) [2] The frame has an area of $96$ cm². Find $x$.
+~plan The expression for the frame is known, so set it equal to the given area.
 >> $8x + 16 = 96$ || Set the frame area equal to $96$. || M1
 >> $x = 10$ || Subtract $16$, then divide by $8$. || A1
+~skip rule: a two-step linear equation needs no rule
+~check A $14$ cm square less a $10$ cm square is $196 - 100 = 96$ cm².
 = $x = 10$
 ?? 8*10+16==96
 @@frq 5,6,7 | Multistage | A dive
@@ -189,17 +259,28 @@ The height in meters of a diver $t$ seconds after jumping from a board is $h = -
 [[plot 0 3 0 14 | fn -5*x^2+5*x+10 ; 0 2 | pt 0,10 se (0, 10) | xl t (s) | yl h (m)]]
 
 (a) [2] Factor $-5t^2 + 5t + 10$ completely.
+~plan Take out the common $-5$ first. What is left is an easy trinomial.
 >> $-5(t^2 - t - 2)$ || Take out the common factor. || M1
+~rule Greatest common factor | $-5$ divides all three terms
 >> $-5(t - 2)(t + 1)$ || Factor the trinomial. || A1
+~rule Factoring a trinomial | the numbers are $-2$ and $1$
+~check At $t = 0$: $-5(-2)(1) = 10$, the starting height.
 = $-5(t - 2)(t + 1)$
 ?? expand(-5*(x-2)*(x+1)-(-5*x**2+5*x+10))==0
 (b) [2] When does the diver reach the water?
+~plan Reaching the water means that the height is zero.
 >> $(t - 2)(t + 1) = 0$ || The height is zero at the water. || M1
+~rule Zero product property | $-5$ is not $0$, so a bracket is $0$
 >> $t = 2$ s, since time cannot be $-1$ || Reject the negative solution. || A1
+~check Substituting: $-5(4) + 5(2) + 10 = 0$.
 = After $2$ s
 ?? -5*4+10+10==0
 (c) [2] After jumping, when is the diver level with the board again?
+~plan The board is at the starting height of $10$ m, so set the height equal to that.
 >> $-5t^2 + 5t + 10 = 10$, so $-5t(t - 1) = 0$ || Set the height equal to $10$ and factor. || M1
+~rule Greatest common factor | $-5t$ divides $-5t^2$ and $5t$
 >> $t = 1$ s || The other root, $t = 0$, is the jump. || A1
+~rule Zero product property | $-5t = 0$ or $t - 1 = 0$
+~check At $t = 1$ the height is $-5 + 5 + 10 = 10$ m.
 = After $1$ s
 ?? -5+5+10==10

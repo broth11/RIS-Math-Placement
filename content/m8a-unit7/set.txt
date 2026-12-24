@@ -1,140 +1,202 @@
 @@mcq 1 | Standard form
 Which is $6x^2 - x^4 + 1$ written in standard form?
 * $-x^4 + 6x^2 + 1$ :: The terms go from the highest degree to the lowest.
-- $6x^2 - x^4 + 1$ :: The term of degree $4$ must come first.
-- $1 + 6x^2 - x^4$ :: That goes from the lowest degree to the highest.
-- $x^4 + 6x^2 + 1$ :: The sign of $x^4$ moves with the term.
+- $6x^2 - x^4 + 1$ :: The term of degree $4$ must come first. ::: Left the terms in the order given.
+- $1 + 6x^2 - x^4$ :: That goes from the lowest degree to the highest. ::: Listed the powers from lowest to highest.
+- $x^4 + 6x^2 + 1$ :: The sign of $x^4$ moves with the term. ::: Lost the minus sign on the first term.
+~plan Put the highest power first, and let each term keep its sign when it moves.
 >> Degrees $4$, $2$, $0$ || Order the terms by exponent, keeping each sign.
+~rule Standard form | the constant $1$ has degree $0$
+~check Test $x = 1$: the question gives $6 - 1 + 1 = 6$, and the new order gives the same total.
 ?? -2**4+6*2**2+1==6*2**2-2**4+1
 @@mcq 2 | Add
 $(3x^2 + 2x) + (x^2 - 5x)$ equals
 * $4x^2 - 3x$ :: Combine the like terms.
-- $4x^2 + 7x$ :: $2x - 5x = -3x$.
-- $4x^4 - 3x^2$ :: Adding does not change the exponents.
-- $x^2$ :: Only like terms combine.
+- $4x^2 + 7x$ :: $2x - 5x = -3x$. ::: Added $5x$ instead of subtracting it.
+- $4x^4 - 3x^2$ :: Adding does not change the exponents. ::: Added the exponents along with the coefficients.
+- $x^2$ :: Only like terms combine. ::: Combined terms with different powers.
+~plan Add the squared terms together and the terms in $x$ together.
 >> $(3x^2 + x^2) + (2x - 5x) = 4x^2 - 3x$ || Group the like terms and add their coefficients.
+~rule Like terms | the pair in $x^2$ and the pair in $x$
+~check Letting $x = 1$, the two brackets are $5$ and $-4$, whose total matches $4 - 3$.
 ?? expand((3*x**2+2*x)+(x**2-5*x)-(4*x**2-3*x))==0
 @@mcq 3 | Multiply
 $(x + 4)(x - 9)$ equals
 * $x^2 - 5x - 36$ :: The middle terms are $-9x + 4x$.
-- $x^2 - 36$ :: The middle terms do not cancel.
-- $x^2 + 5x - 36$ :: $-9x + 4x = -5x$.
-- $x^2 - 5x + 36$ :: $4 \cdot (-9) = -36$.
+- $x^2 - 36$ :: The middle terms do not cancel. ::: Left out the two middle products.
+- $x^2 + 5x - 36$ :: $-9x + 4x = -5x$. ::: Got the sign of the middle term backwards.
+- $x^2 - 5x + 36$ :: $4 \cdot (-9) = -36$. ::: Made $4$ times $-9$ positive.
+~plan There are four products, and the two middle ones combine.
 >> [[area x 4 | x −9 | x² 4x ; −9x −36]] || Add the four parts.
 >> $x^2 - 9x + 4x - 36 = x^2 - 5x - 36$ || Multiply each term by each term and combine.
+~rule Distributive property | $x$ and $4$ each multiply $x - 9$
+~check At $x = 9$ the second bracket is $0$, and $81 - 45 - 36 = 0$.
 ?? expand((x+4)*(x-9)-(x**2-5*x-36))==0
 @@mcq 4 | Special product
 $(x + 6)(x - 6)$ equals
 * $x^2 - 36$ :: The middle terms cancel.
-- $x^2 + 36$ :: $6 \cdot (-6) = -36$.
-- $x^2 - 12x - 36$ :: $-6x + 6x = 0$.
-- $x^2 - 12$ :: Multiply $6$ by $-6$.
->> $(a + b)(a - b) = a^2 - b^2$ || Use the sum and difference pattern.
+- $x^2 + 36$ :: $6 \cdot (-6) = -36$. ::: Made $6$ times $-6$ positive.
+- $x^2 - 12x - 36$ :: $-6x + 6x = 0$. ::: Gave both middle products a minus sign.
+- $x^2 - 12$ :: Multiply $6$ by $-6$. ::: Added the two sixes instead of multiplying.
+~plan This is a sum times a difference of the same two terms, so the middle cancels.
+>> $(x + 6)(x - 6) = x^2 - 36$ || Use the sum and difference pattern.
+~rule Difference of squares | $a = x$, $b = 6$
+~check At $x = 6$ the product is $0$, and so is $36 - 36$.
 ?? expand((x+6)*(x-6)-(x**2-36))==0
 @@mcq 5 | Zero product
 The solutions of $(x - 2)(x + 7) = 0$ are
 * $x = 2$ and $x = -7$ :: Each factor is set to zero.
-- $x = -2$ and $x = 7$ :: Solve $x - 2 = 0$ and $x + 7 = 0$.
-- $x = 2$ and $x = 7$ :: $x + 7 = 0$ gives $x = -7$.
-- $x = -14$ :: That is the constant term.
+- $x = -2$ and $x = 7$ :: Solve $x - 2 = 0$ and $x + 7 = 0$. ::: Read the numbers with their signs unchanged.
+- $x = 2$ and $x = 7$ :: $x + 7 = 0$ gives $x = -7$. ::: Changed one sign but not the other.
+- $x = -14$ :: That is the constant term. ::: Multiplied the constants instead of solving.
+~plan A zero product means that one of the two brackets is zero.
 >> $x - 2 = 0$ or $x + 7 = 0$ || A product is zero only when a factor is zero.
+~rule Zero product property | the factors are $x - 2$ and $x + 7$
+~check $x = -7$ makes the second bracket $0$, and $x = 2$ the first.
 ?? (2-2)*(2+7)==0 and (-7-2)*(-7+7)==0
 @@mcq 6 | Greatest factor
 $12x^3 + 18x^2$ factored using the GCF is
 * $6x^2(2x + 3)$ :: $6x^2$ is the greatest common factor.
-- $6x(2x^2 + 3x)$ :: There is still a factor $x$ inside.
-- $3x^2(4x + 6)$ :: There is still a factor $2$ inside.
-- $6x^2(2x + 18)$ :: Divide both terms by $6x^2$.
+- $6x(2x^2 + 3x)$ :: There is still a factor $x$ inside. ::: Took out only one factor of $x$.
+- $3x^2(4x + 6)$ :: There is still a factor $2$ inside. ::: Took out $3$, although $6$ divides both numbers.
+- $6x^2(2x + 18)$ :: Divide both terms by $6x^2$. ::: Left the second coefficient undivided.
+~plan Find the largest number and the highest power that both terms contain.
 >> GCF of $12x^3$ and $18x^2$ is $6x^2$ || Take the largest number and the lowest power.
+~rule Greatest common factor | the numbers are $12$ and $18$, the powers $x^3$ and $x^2$
 >> $6x^2(2x + 3)$ || Divide each term by $6x^2$.
+~check The product $6x^2(2x + 3)$ has terms $12x^3$ and $18x^2$, as the question does.
 ?? expand(6*x**2*(2*x+3)-(12*x**3+18*x**2))==0
 @@mcq 7 | Trinomial
 $x^2 + 9x + 20$ factors as
 * $(x + 4)(x + 5)$ :: $4 \cdot 5 = 20$ and $4 + 5 = 9$.
-- $(x + 2)(x + 10)$ :: $2 + 10 = 12$.
-- $(x + 1)(x + 20)$ :: $1 + 20 = 21$.
-- $(x - 4)(x - 5)$ :: The middle term would be $-9x$.
+- $(x + 2)(x + 10)$ :: $2 + 10 = 12$. ::: Chose factors of $20$ that add to $12$.
+- $(x + 1)(x + 20)$ :: $1 + 20 = 21$. ::: Chose factors of $20$ that add to $21$.
+- $(x - 4)(x - 5)$ :: The middle term would be $-9x$. ::: Used negative numbers, which reverse the middle term.
+~plan Look for two numbers with the constant as product and the middle coefficient as sum.
 >> $4 \cdot 5 = 20$ and $4 + 5 = 9$ || Find two numbers with product $20$ and sum $9$.
+~rule Factoring a trinomial | $p = 4$, $q = 5$
+~check Because $x + 4$ is a factor, putting in $-4$ must give zero: $16 - 36 + 20$.
 ?? expand((x+4)*(x+5)-(x**2+9*x+20))==0
 @@mcq 8 | Leading coefficient
 $2x^2 + 7x + 3$ factors as
 * $(2x + 1)(x + 3)$ :: The middle term is $6x + x = 7x$.
-- $(2x + 3)(x + 1)$ :: The middle term is $5x$.
-- $(x + 7)(2x + 3)$ :: The constant would be $21$.
-- $2(x + 1)(x + 3)$ :: That has $2x^2 + 8x + 6$.
+- $(2x + 3)(x + 1)$ :: The middle term is $5x$. ::: Swapped the constants, giving a middle term of $5x$.
+- $(x + 7)(2x + 3)$ :: The constant would be $21$. ::: Used the middle coefficient as a number in a bracket.
+- $2(x + 1)(x + 3)$ :: That has $2x^2 + 8x + 6$. ::: Took out a $2$ that does not divide every term.
+~plan The first terms must make $2x^2$ and the constants $3$. The middle term settles the order.
 >> $(2x + 1)(x + 3) = 2x^2 + 7x + 3$ || Check by multiplying out.
+~rule Distributive property | the middle term is $6x + x = 7x$
+~check One factor vanishes at $-3$, and the original does as well, since $18 - 21 + 3 = 0$.
 ?? expand((2*x+1)*(x+3)-(2*x**2+7*x+3))==0
 @@mcq 9 | Difference of squares
 $x^2 - 49$ factors as
 * $(x - 7)(x + 7)$ :: It is $x^2 - 7^2$.
-- $(x - 7)^2$ :: That gives $x^2 - 14x + 49$.
-- $(x + 7)^2$ :: That gives $x^2 + 14x + 49$.
-- $(x - 49)(x + 1)$ :: That gives a middle term.
+- $(x - 7)^2$ :: That gives $x^2 - 14x + 49$. ::: Used the square of a difference.
+- $(x + 7)^2$ :: That gives $x^2 + 14x + 49$. ::: Used the square of a sum.
+- $(x - 49)(x + 1)$ :: That gives a middle term. ::: Split $49$ into factors and created a middle term.
+~plan There is no term in $x$, and both parts are squares.
 >> $a^2 - b^2 = (a - b)(a + b)$ with $b = 7$ || Use the difference of squares.
+~rule Difference of squares | $a = x$, $b = 7$
+~check The factor $x - 7$ predicts a zero at $7$, confirmed by $49 - 49$.
 ?? expand((x-7)*(x+7)-(x**2-49))==0
 @@frq 1 | Basic | Name the polynomial
 The expression is $4 - 3x^2 + 2x^3 - x$.
 (a) [1] Write it in standard form.
+~plan Find the highest power and work downwards.
 >> $2x^3 - 3x^2 - x + 4$ || Order the terms from the highest degree to the lowest. || A1
+~rule Standard form | powers $3$, $2$, $1$ and $0$
+~check At $x = 1$ the question and the answer both give $2$.
 = $2x^3 - 3x^2 - x + 4$
 ?? expand(4-3*x**2+2*x**3-x-(2*x**3-3*x**2-x+4))==0
 (b) [2] State its degree and its number of terms.
+~plan The first term of the standard form gives the degree. Then count the terms.
 >> Degree $3$ || Read the highest exponent. || A1
+~rule Degree of a polynomial | the highest power is $x^3$
 >> $4$ terms || Count the terms. || A1
+~check Powers $3$, $2$, $1$ and $0$ each appear once, which makes four terms.
 = Degree $3$, four terms
 ?? 3+1==4
 @@frq 2 | On-level | Subtract
 (a) [3] Subtract $2x^2 + 3x - 6$ from $5x^2 - 4x + 1$.
+~plan "Subtract from" sets the order, so start with the second expression named.
 >> $(5x^2 - 4x + 1) - (2x^2 + 3x - 6)$ || Write the subtraction in the right order. || M1
 >> $5x^2 - 4x + 1 - 2x^2 - 3x + 6$ || Change the sign of every term being subtracted. || M1
+~rule Distributive property | $-1$ multiplies all three terms
 >> $3x^2 - 7x + 7$ || Combine the like terms. || A1
+~rule Like terms | $5 - 2$, then $-4 - 3$, then $1 + 6$
+~check Addition undoes subtraction, so add the answer to $2x^2 + 3x - 6$. It returns $5x^2 - 4x + 1$.
 = $3x^2 - 7x + 7$
 ?? expand((5*x**2-4*x+1)-(2*x**2+3*x-6)-(3*x**2-7*x+7))==0
 @@frq 3 | On-level | Three terms by two
 (a) [3] Expand $(2x - 1)(x^2 + 3x - 5)$.
+~plan Each of the two terms in the first bracket multiplies all three in the second.
 >> $2x(x^2 + 3x - 5) - 1(x^2 + 3x - 5)$ || Multiply the trinomial by each term. || M1
+~rule Distributive property | $2x$ and $-1$ each multiply $x^2 + 3x - 5$
 >> $2x^3 + 6x^2 - 10x - x^2 - 3x + 5$ || Expand both brackets. || A1
 >> $2x^3 + 5x^2 - 13x + 5$ || Combine the like terms. || A1
+~rule Like terms | $6x^2 - x^2$ and $-10x - 3x$
+~check Numbers confirm it: at $x = 1$ the product is $-1$, as is $2 + 5 - 13 + 5$.
 = $2x^3 + 5x^2 - 13x + 5$
 ?? expand((2*x-1)*(x**2+3*x-5)-(2*x**3+5*x**2-13*x+5))==0
 @@frq 4 | On-level | Square a binomial
 (a) [2] Expand $(3x + 4)^2$.
+~plan A squared bracket has a middle term, so use the three-term pattern.
 >> $(3x)^2 + 2(3x)(4) + 4^2$ || Use $(a + b)^2 = a^2 + 2ab + b^2$. || M1
+~rule Square of a binomial | $a = 3x$, $b = 4$
 >> $9x^2 + 24x + 16$ || Work out each term. || A1
+~check One test value: $7^2$ and $9 + 24 + 16$ are both $49$ when $x$ is $1$.
 = $9x^2 + 24x + 16$
 ?? expand((3*x+4)**2-(9*x**2+24*x+16))==0
 @@frq 5 | On-level | Factored form
 (a) [3] Solve $(3x - 6)(x + 8) = 0$.
+~plan One side is already zero, so treat each bracket separately.
 >> $3x - 6 = 0$ or $x + 8 = 0$ || Set each factor equal to zero. || M1
+~rule Zero product property | the factors are $3x - 6$ and $x + 8$
 >> $x = 2$ || Solve the first equation. || A1
 >> $x = -8$ || Solve the second equation. || A1
+~check Put each root into its bracket: $3(2) - 6$ vanishes, and so does $-8 + 8$.
 = $x = 2$ or $x = -8$
 ?? (3*2-6)*(2+8)==0 and (3*(-8)-6)*(-8+8)==0
 @@frq 6 | On-level | Keep both roots
 (a) [3] Solve $5x^2 = 30x$.
+~plan The variable is on both sides. Factor rather than divide, so that no solution is lost.
 >> $5x^2 - 30x = 0$ || Bring every term to one side. Do not divide by $x$. || M1
 >> $5x(x - 6) = 0$ || Factor out the GCF. || M1
+~rule Greatest common factor | $5x$ divides $5x^2$ and $30x$
 >> $x = 0$ or $x = 6$ || Set each factor equal to zero. || A1
+~rule Zero product property | the factors are $5x$ and $x - 6$
+~check At $x = 6$ both sides of the question are $180$.
 = $x = 0$ or $x = 6$
 ?? 5*0==30*0 and 5*36==30*6
 @@frq 7 | On-level | Solve a trinomial
 (a) [3] Solve $x^2 - 3x = 40$.
+~plan Move the $40$ across before factoring.
 >> $x^2 - 3x - 40 = 0$ || Make one side zero. || M1
 >> $(x - 8)(x + 5) = 0$ || Use two numbers with product $-40$ and sum $-3$. || M1
+~rule Factoring a trinomial | the numbers are $-8$ and $5$
 >> $x = 8$ or $x = -5$ || Set each factor equal to zero. || A1
+~rule Zero product property | the factors are $x - 8$ and $x + 5$
+~check In the question, $64 - 24 = 40$ and $25 + 15 = 40$.
 = $x = 8$ or $x = -5$
 ?? 64-24==40 and 25+15==40
 @@frq 8 | On-level | Factor
 (a) [3] Factor $5x^2 - 13x - 6$.
+~plan The leading coefficient is not $1$, so use the product $ac$ and the sum $b$, then group.
 >> Product $5 \cdot (-6) = -30$, sum $-13$: use $-15$ and $2$ || Find two numbers with that product and sum. || M1
 >> $5x^2 - 15x + 2x - 6 = 5x(x - 3) + 2(x - 3)$ || Split the middle term and group. || M1
+~rule Splitting the middle term | $ac = -30$ and $b = -13$
 >> $(x - 3)(5x + 2)$ || Factor out the common bracket. || A1
+~rule Factoring by grouping | the common bracket is $x - 3$
+~check Substitute the root $3$: the three terms are $45$, $-39$ and $-6$, adding to zero.
 = $(x - 3)(5x + 2)$
 ?? expand((x-3)*(5*x+2)-(5*x**2-13*x-6))==0
 @@frq 9 | On-level | A perfect square
 (a) [2] Factor $4x^2 - 20x + 25$.
+~plan The first and last terms are squares, so test the middle against the square pattern.
 >> $(2x)^2 - 2(2x)(5) + 5^2$ || Check for the pattern $a^2 - 2ab + b^2$. || M1
 >> $(2x - 5)^2$ || Write as a square. || A1
+~rule Square of a binomial | $a = 2x$, $b = 5$
+~check Put $x = 1$ into both: the trinomial gives $9$, matching $(-3)^2$ from the square.
 = $(2x - 5)^2$
 ?? expand((2*x-5)**2-(4*x**2-20*x+25))==0
 @@frq 2,3,4 | Multistage | Garden and pond
@@ -143,18 +205,28 @@ A rectangular garden is $(x + 9)$ m by $(x + 3)$ m. It has a square pond with si
 [[geo auto 320 220 | poly 0,0 13,0 13,7 0,7 | part 1,1 5,1 5,5 1,5 | name 3,3 pond | side 13,0 0,0 x + 9 | side 13,7 13,0 x + 3 | side 5,5 1,5 x]]
 
 (a) [2] Write the area of the whole garden as a polynomial.
+~plan Area is length times width, and both are given as brackets.
 >> $(x + 9)(x + 3)$ || Multiply the length by the width. || M1
+~rule Area of a rectangle | $l = x + 9$, $w = x + 3$
 >> $x^2 + 12x + 27$ || Expand and combine. || A1
+~rule Distributive property | $x$ and $9$ each multiply $x + 3$
+~check Picture $x = 1$: a $10$ by $4$ garden has area $40$, which the polynomial reproduces.
 = $x^2 + 12x + 27$
 ?? expand((x+9)*(x+3)-(x**2+12*x+27))==0
 (b) [2] Write the area of the garden without the pond.
+~plan Take the area of the square pond out of the garden.
 >> $(x^2 + 12x + 27) - x^2$ || Subtract the area of the pond. || M1
 >> $12x + 27$ || Combine like terms. || A1
+~rule Like terms | $x^2 - x^2$ is $0$
+~check At $x = 2$ the garden is $55$ m² and the pond $4$ m², leaving $51$ m².
 = $12x + 27$
 ?? expand((x+9)*(x+3)-x**2-(12*x+27))==0
 (c) [2] Find that area when $x = 6$.
+~plan The polynomial for the area is known, so substitute the value of $x$.
 >> $12(6) + 27$ || Put $x = 6$ into the polynomial. || M1
 >> $99$ m² || Work out the value. || A1
+~skip rule: substituting needs no rule
+~check From the picture: $15 \times 9 - 6^2 = 135 - 36 = 99$.
 = $99$ m²
 ?? 12*6+27==99 and 15*9-36==99
 @@frq 5,6,7 | Multistage | A kicked ball
@@ -163,17 +235,26 @@ The height in meters of a kicked ball after $t$ seconds is $h = -5t^2 + 20t$.
 [[plot 0 5 0 25 | fn -5*x^2+20*x ; 0 4 | xl t (s) | yl h (m)]]
 
 (a) [2] Factor $-5t^2 + 20t$ completely.
+~plan Both terms contain $t$ and a multiple of $5$. Taking out a negative factor makes the bracket start positive.
 >> The GCF is $-5t$ || Take out the common factor. || M1
+~rule Greatest common factor | $-5t$ divides $-5t^2$ and $20t$
 >> $-5t(t - 4)$ || Divide each term by $-5t$. || A1
+~check One second after the kick, the factored form and the original both give $15$ m.
 = $-5t(t - 4)$
 ?? expand(-5*x*(x-4)-(-5*x**2+20*x))==0
 (b) [2] When does the ball land?
+~plan The ball is on the ground when its height is zero.
 >> $-5t(t - 4) = 0$ || The height is zero on the ground. || M1
+~rule Zero product property | $-5t = 0$ or $t - 4 = 0$
 >> $t = 4$ s, since $t = 0$ is the kick || Choose the later time. || A1
+~check The graph meets the horizontal axis at $0$ and at $4$.
 = After $4$ s
 ?? -5*16+20*4==0
 (c) [2] When is the ball $15$ m high?
+~plan Set the height equal to $15$, then rearrange so that one side is zero.
 >> $-5t^2 + 20t = 15$, so $t^2 - 4t + 3 = 0$ || Divide every term by $-5$ after moving $15$ across. || M1
 >> $(t - 1)(t - 3) = 0$, so $t = 1$ or $t = 3$ || Factor and solve. || A1
+~rule Factoring a trinomial | the numbers are $-1$ and $-3$
+~check The two times are equally far from the top of the flight at $t = 2$.
 = At $1$ s and at $3$ s
 ?? -5+20==15 and -45+60==15
