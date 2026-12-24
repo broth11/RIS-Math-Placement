@@ -1051,76 +1051,161 @@ window.UNITS.e9={
  ],
  "set": [
   {
-   "id": "e9-s-m1",
+   "id": "e9-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "A scatter plot of age of a car against its value falls from left to right. The association is\n\n[[plot 0 10 0 10 | dots 1,9 2,8.2 3,8.4 4,6.5 5,6 6,5.2 7,3.6 8,3.4 9,1.8 | noxt | noyt | xl age of car | yl value]]",
+   "kind": "Outlier",
+   "stem": "Which point on the scatter plot is an outlier?\n\n[[plot 0 10 0 10 | dots 1,2 2,3 3,3.5 4,5 5,5.5 6,1 7,7.5 8,8]]",
    "opts": [
     {
-     "t": "none",
-     "fb": "There is a clear pattern.",
+     "t": "$(8, 8)$",
+     "fb": "It is the highest point, but it follows the pattern.",
      "ok": false
     },
     {
-     "t": "positive",
-     "fb": "That rises from left to right.",
-     "ok": false
-    },
-    {
-     "t": "negative",
-     "fb": "As one goes up, the other goes down.",
+     "t": "$(6, 1)$",
+     "fb": "It lies far below the pattern of the other points.",
      "ok": true
     },
     {
-     "t": "impossible to describe",
-     "fb": "The direction shows it.",
+     "t": "$(1, 2)$",
+     "fb": "It is the first point, but it follows the pattern.",
+     "ok": false
+    },
+    {
+     "t": "$(4, 5)$",
+     "fb": "It sits in the middle of the pattern.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Falling pattern",
-     "r": "Read the direction of the points."
+     "f": "[[plot 0 10 0 10 | dots 1,2 2,3 3,3.5 4,5 5,5.5 6,1 7,7.5 8,8 | pt 6,1 e (6, 1)]]",
+     "c": "Seven points rise together. One does not."
+    },
+    {
+     "w": "$(6, 1)$ is far from the other points",
+     "r": "An outlier is a point that does not follow the pattern."
     }
    ],
    "marks": 1,
    "pages": [
-    1,
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-a-s-m2",
+   "type": "mcq",
+   "kind": "Predict",
+   "stem": "A line of fit is $y = 3x + 10$. The value of $y$ it predicts when $x = 8$ is",
+   "opts": [
+    {
+     "t": "$24$",
+     "fb": "Add the $10$.",
+     "ok": false
+    },
+    {
+     "t": "$34$",
+     "fb": "$3 \\cdot 8 + 10 = 34$.",
+     "ok": true
+    },
+    {
+     "t": "$54$",
+     "fb": "Multiply before you add.",
+     "ok": false
+    },
+    {
+     "t": "$21$",
+     "fb": "Multiply $8$ by $3$. Do not add $3$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = 3(8) + 10 = 34$",
+     "r": "Put $x = 8$ into the equation."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     2
    ],
    "calc": true
   },
   {
-   "id": "e9-s-m2",
+   "id": "e9-a-s-m3",
    "type": "mcq",
-   "kind": "First step",
-   "stem": "Which display best shows how a whole budget is split into parts?",
+   "kind": "Read the table",
+   "stem": "How many of the students surveyed chose music?\n\n| ¦ Art ¦ Music\n| Grade 7 ¦ 26 ¦ 14\n| Grade 8 ¦ 19 ¦ 31",
    "opts": [
     {
-     "t": "a circle graph",
-     "fb": "Each slice is a share of the whole.",
+     "t": "$50$",
+     "fb": "That is the Grade 8 total.",
+     "ok": false
+    },
+    {
+     "t": "$31$",
+     "fb": "That is Grade 8 only.",
+     "ok": false
+    },
+    {
+     "t": "$45$",
+     "fb": "Add the music column: $14 + 31$.",
      "ok": true
     },
     {
-     "t": "a stem-and-leaf plot",
-     "fb": "That lists number data.",
-     "ok": false
-    },
-    {
-     "t": "a line graph",
-     "fb": "That shows change over time.",
-     "ok": false
-    },
-    {
-     "t": "a scatter plot",
-     "fb": "That compares two number variables.",
+     "t": "$90$",
+     "fb": "That is everyone surveyed.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Parts of a whole",
-     "r": "Match the display to the purpose."
+     "w": "$14 + 31 = 45$",
+     "r": "Add both values in the music column."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-a-s-m4",
+   "type": "mcq",
+   "kind": "Choose a display",
+   "stem": "Which display best shows how the temperature changes over one week?",
+   "opts": [
+    {
+     "t": "a two-way table",
+     "fb": "It counts two categories.",
+     "ok": false
+    },
+    {
+     "t": "a circle graph",
+     "fb": "It shows parts of a whole.",
+     "ok": false
+    },
+    {
+     "t": "a line graph",
+     "fb": "It joins values in time order.",
+     "ok": true
+    },
+    {
+     "t": "a histogram",
+     "fb": "It groups numbers into intervals and loses the order of the days.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot 0 8 0 40 | seg 1,28 2,30 | seg 2,30 3,27 | seg 3,27 4,31 | seg 4,31 5,33 | seg 5,33 6,32 | seg 6,32 7,29 | xl day | yl temperature (°C)]]",
+     "c": "A line graph shows rises and falls."
+    },
+    {
+     "w": "Data that change over time suit a line graph",
+     "r": "Match the display to the data."
     }
    ],
    "marks": 1,
@@ -1130,50 +1215,285 @@ window.UNITS.e9={
    "calc": true
   },
   {
-   "id": "e9-s-f1",
+   "id": "e9-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "A line of fit",
-   "stem": "A line of fit for temperature $x$ in degrees and drinks sold $y$ is $y = 6x - 90$.\n\n[[plot 0 40 0 160 | fn 6*x-90 ; 15 40 | xl temperature (°C) | yl drinks sold]]",
+   "title": "Screen time and sleep",
+   "stem": "Six students record their hours of screen time and of sleep one night.\n\n| Screen time $x$ (h) ¦ 1 ¦ 2 ¦ 3 ¦ 4 ¦ 5 ¦ 6\n| Sleep $y$ (h) ¦ 9.5 ¦ 9 ¦ 8.5 ¦ 8 ¦ 7 ¦ 6.5",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Predict the sales at $32$ degrees.",
+     "text": "Make a scatter plot of the data.",
      "sol": [
       {
-       "w": "$y = 6(32) - 90$",
-       "r": "Put the temperature into the rule.",
+       "w": "Label the axes: screen time across and sleep up",
+       "r": "Choose a scale that fits all the values.",
        "m": "M1"
       },
       {
-       "w": "$102$ drinks",
-       "r": "Work out the value.",
+       "w": "[[plot 0 7 0 11 | dots 1,9.5 2,9 3,8.5 4,8 5,7 6,6.5 | xl screen time (h) | yl sleep (h)]]",
+       "r": "Plot the six points.",
        "m": "A1"
       }
      ],
-     "ans": "$102$"
+     "ans": "Six points falling from left to right"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "What does the slope mean?",
+     "text": "Describe the relationship between screen time and sleep.",
      "sol": [
       {
-       "w": "About $6$ more drinks are sold",
-       "r": "Say what changes in $y$.",
+       "w": "As screen time goes up, sleep goes down",
+       "r": "Compare how the two values change.",
        "m": "M1"
       },
       {
-       "w": "for each degree warmer",
-       "r": "Say what changes in $x$.",
-       "m": "R1"
+       "w": "Negative, linear association",
+       "r": "Name the direction and the shape.",
+       "m": "A1"
       }
      ],
-     "ans": "$6$ more drinks per degree"
+     "ans": "Negative linear association"
     }
    ],
    "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Write a line of fit",
+   "stem": "A line of fit for practice hours $x$ and score $y$ passes through $(2, 50)$ and $(6, 70)$.\n\n[[plot 0 10 0 100 | fn 5*x+40 ; 0 9 | pt 2,50 nw (2, 50) | pt 6,70 nw (6, 70) | xl practice (h) | yl score]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the equation of the line.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{70 - 50}{6 - 2} = 5$",
+       "r": "Find the slope from the two points.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 5x + 40$",
+       "r": "Use $50 = 5(2) + b$ to find $b = 40$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = 5x + 40$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Predict the score after $9$ hours of practice.",
+     "sol": [
+      {
+       "w": "$y = 5(9) + 40 = 85$",
+       "r": "Put $x = 9$ into the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$85$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "What does the slope mean?",
+     "sol": [
+      {
+       "w": "Each extra hour of practice adds about $5$ points",
+       "r": "The slope is the change in score for one hour.",
+       "m": "R1"
+      }
+     ],
+     "ans": "About $5$ more points per hour"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Complete the table",
+   "stem": "A class was asked whether they have a pet. Some values are missing.\n\n| ¦ Pet ¦ No pet ¦ Total\n| Boys ¦ 12 ¦ ¦ 20\n| Girls ¦ ¦ 6 ¦\n| Total ¦ 26 ¦ ¦ 40",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Complete the table.",
+     "sol": [
+      {
+       "w": "Boys with no pet: $20 - 12 = 8$",
+       "r": "Subtract within the boys' row.",
+       "m": "M1"
+      },
+      {
+       "w": "Girls with a pet: $26 - 12 = 14$ and girls in total: $14 + 6 = 20$",
+       "r": "Use the column total, then the row.",
+       "m": "A1"
+      },
+      {
+       "w": "No pet in total: $8 + 6 = 14$",
+       "r": "Add the column.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Missing values: $8$, $14$, $20$, $14$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What percent of the girls have a pet?",
+     "sol": [
+      {
+       "w": "$\\dfrac{14}{20} = 0.7$",
+       "r": "Divide by the number of girls, not by the whole class.",
+       "m": "M1"
+      },
+      {
+       "w": "$70\\%$",
+       "r": "Write the fraction as a percent.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$70\\%$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A sales graph",
+   "stem": "A shop's graph compares its sales with those of another shop.\n\n[[bars 520 540 | Ours Theirs | from 500 | yl sales]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Which display would fairly show each shop's sales, and what must its axis do?",
+     "sol": [
+      {
+       "w": "A bar graph",
+       "r": "The data compare amounts for two groups.",
+       "m": "A1"
+      },
+      {
+       "w": "Its axis must start at $0$",
+       "r": "The bar heights then match the amounts.",
+       "m": "R1"
+      },
+      {
+       "f": "[[bars 520 540 | Ours Theirs | top 600 | yl sales | vals]]",
+       "c": ""
+      }
+     ],
+     "ans": "A bar graph starting at $0$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Explain why the graph above is misleading.",
+     "sol": [
+      {
+       "w": "The axis starts at $500$, not $0$",
+       "r": "Look at the scale.",
+       "m": "M1"
+      },
+      {
+       "w": "One bar looks twice as tall although its sales are only about $4\\%$ higher",
+       "r": "Compare the look with the numbers.",
+       "m": "R1"
+      }
+     ],
+     "ans": "The broken axis exaggerates the difference"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A growing plant",
+   "stem": "A plant's height $y$ cm is measured after $x$ weeks. A line of fit passes through $(1, 8)$ and $(5, 20)$.\n\n[[plot 0 7 0 28 | fn 3*x+5 ; 0 6 | dots 1,8 2,11.4 3,13.5 4,17.3 5,20 | xl weeks | yl height (cm)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the equation of the line.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{20 - 8}{5 - 1} = 3$",
+       "r": "Find the slope from the two points.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 3x + 5$",
+       "r": "Use $8 = 3(1) + b$ to find $b = 5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = 3x + 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What do the slope and the $y$-intercept tell you about the plant?",
+     "sol": [
+      {
+       "w": "It grows about $3$ cm each week",
+       "r": "Explain the slope.",
+       "m": "A1"
+      },
+      {
+       "w": "It was about $5$ cm tall at the start",
+       "r": "Explain the value at $x = 0$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ cm per week, starting near $5$ cm"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The line predicts $161$ cm after $52$ weeks. Should you trust this? Explain.",
+     "sol": [
+      {
+       "w": "$52$ weeks is far beyond the data, which stop at $5$ weeks",
+       "r": "Compare with the data you have.",
+       "m": "M1"
+      },
+      {
+       "w": "No, the plant may not keep growing at the same rate",
+       "r": "State why the prediction is weak.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
    "pages": [
     1,
     2
@@ -1181,87 +1501,591 @@ window.UNITS.e9={
    "calc": true
   },
   {
-   "id": "e9-s-f2",
+   "id": "e9-a-s-f6",
    "type": "frq",
-   "level": "On-level",
-   "title": "Survey",
-   "stem": "| ¦ Walks ¦ Rides\n| Grade 7 ¦ 18 ¦ 42\n| Grade 8 ¦ 24 ¦ 36",
+   "level": "Multistage",
+   "title": "Sport and sleep",
+   "stem": "A survey asked students whether they play a sport and whether they sleep at least $8$ hours.\n\n| ¦ 8 h or more ¦ Under 8 h ¦ Total\n| Sport ¦ 36 ¦ 12 ¦ 48\n| No sport ¦ 14 ¦ 18 ¦ 32",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "What fraction of Grade 8 students walk?",
+     "text": "For each row, find the percent who sleep at least $8$ hours. Round to the nearest percent.",
      "sol": [
       {
-       "w": "$\\dfrac{24}{24 + 36}$",
-       "r": "Use the Grade 8 row only.",
-       "m": "M1"
+       "w": "Sport: $\\dfrac{36}{48} = 75\\%$",
+       "r": "Divide by the row total.",
+       "m": "A1"
       },
       {
-       "w": "$\\dfrac25$",
-       "r": "Simplify the fraction.",
+       "w": "No sport: $\\dfrac{14}{32} \\approx 44\\%$",
+       "r": "Do the same for the second row.",
        "m": "A1"
       }
      ],
-     "ans": "$\\dfrac25$"
+     "ans": "$75\\%$ and $44\\%$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Which grade has the larger share of walkers?",
+     "text": "Is there an association between playing a sport and sleep? Explain.",
      "sol": [
       {
-       "w": "Grade 7: $\\dfrac{18}{60} = 0.3$",
-       "r": "Find the other share.",
+       "w": "The two percents are very different",
+       "r": "Compare the rows.",
        "m": "M1"
       },
       {
-       "w": "Grade 8, since $0.4 > 0.3$",
-       "r": "Compare the two shares.",
-       "m": "A1"
+       "w": "Yes, students who play a sport are more likely to sleep at least $8$ hours",
+       "r": "State the association, not a cause.",
+       "m": "R1"
       }
      ],
-     "ans": "Grade 8"
+     "ans": "Yes"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Name a display to compare the two percents, and say why it suits them.",
+     "sol": [
+      {
+       "w": "A bar graph",
+       "r": "It shows one bar for each group.",
+       "m": "A1"
+      },
+      {
+       "w": "The heights can be compared directly",
+       "r": "Say what the display makes easy.",
+       "m": "R1"
+      },
+      {
+       "f": "[[bars 75 44 | Sport No_sport | yl sleep 8 h or more (%) | top 100 | vals]]",
+       "c": ""
+      }
+     ],
+     "ans": "A bar graph"
     }
    ],
-   "marks": 4,
+   "marks": 6,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "e9-b-s-m1",
+   "type": "mcq",
+   "kind": "Clusters and gaps",
+   "stem": "Which statement describes the scatter plot?\n\n[[plot 0 10 0 10 | dots 1,2 1.5,2.8 2,2.2 2.4,3.1 7,7.8 7.6,8.6 8.2,7.6 8.8,8.4]]",
+   "opts": [
+    {
+     "t": "It has no pattern at all",
+     "fb": "The two groups are a clear pattern.",
+     "ok": false
+    },
+    {
+     "t": "It shows a negative association",
+     "fb": "The values rise from left to right.",
+     "ok": false
+    },
+    {
+     "t": "It has two clusters with a gap between them",
+     "fb": "The points form two separate groups.",
+     "ok": true
+    },
+    {
+     "t": "It has one outlier",
+     "fb": "No single point stands alone.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Four points lie near $x = 2$ and four near $x = 8$",
+     "r": "Look for groups."
+    },
+    {
+     "w": "No points lie between $x = 3$ and $x = 7$",
+     "r": "That empty space is a gap."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-m2",
+   "type": "mcq",
+   "kind": "Work backwards",
+   "stem": "A line of fit is $y = -2x + 30$. For which $x$ does it predict $y = 12$?",
+   "opts": [
+    {
+     "t": "$9$",
+     "fb": "$-2 \\cdot 9 + 30 = 12$.",
+     "ok": true
+    },
+    {
+     "t": "$21$",
+     "fb": "Divide by $-2$, not by $-1$.",
+     "ok": false
+    },
+    {
+     "t": "$-9$",
+     "fb": "A negative divided by a negative is positive.",
+     "ok": false
+    },
+    {
+     "t": "$6$",
+     "fb": "That is $12 \\div 2$. Subtract $30$ first.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-2x + 30 = 12$",
+     "r": "Set the line equal to $12$."
+    },
+    {
+     "w": "$-2x = -18$, so $x = 9$",
+     "r": "Subtract $30$, then divide by $-2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-m3",
+   "type": "mcq",
+   "kind": "Missing value",
+   "stem": "The table shows $80$ students. One value is missing.\n\n| ¦ Bus ¦ Car\n| Grade 7 ¦ 23 ¦ 17\n| Grade 8 ¦ ? ¦ 12",
+   "opts": [
+    {
+     "t": "$18$",
+     "fb": "Subtract all three known values from $80$.",
+     "ok": false
+    },
+    {
+     "t": "$40$",
+     "fb": "That is the Grade 7 total.",
+     "ok": false
+    },
+    {
+     "t": "$68$",
+     "fb": "That is every value except the car column of Grade 8.",
+     "ok": false
+    },
+    {
+     "t": "$28$",
+     "fb": "$80 - 23 - 17 - 12 = 28$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$80 - (23 + 17 + 12) = 28$",
+     "r": "Take the known values from the total."
+    }
+   ],
+   "marks": 1,
    "pages": [
     3
    ],
    "calc": true
   },
   {
-   "id": "e9-s-f3",
+   "id": "e9-b-s-m4",
+   "type": "mcq",
+   "kind": "Wrong choice",
+   "stem": "A circle graph is a poor choice for which of these?",
+   "opts": [
+    {
+     "t": "the fraction of a day spent on each activity",
+     "fb": "These are parts of one day.",
+     "ok": false
+    },
+    {
+     "t": "the share of students who choose each sport",
+     "fb": "These are parts of one group.",
+     "ok": false
+    },
+    {
+     "t": "the temperature at noon on each day of a week",
+     "fb": "These values are not parts of one whole.",
+     "ok": true
+    },
+    {
+     "t": "how a monthly budget is spent",
+     "fb": "These are parts of one budget.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot 0 8 0 40 | dots 1,28 2,30 3,27 4,31 5,33 6,32 7,29 | xl day | yl temperature (°C)]]",
+     "c": "Each value is separate. They do not add to a meaningful total."
+    },
+    {
+     "w": "A circle graph needs parts of one whole",
+     "r": "Ask whether the values add to one total."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-f1",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Which display",
-   "stem": "A class records the heights of $30$ students.",
+   "level": "On-level",
+   "title": "Read the plot",
+   "stem": "The scatter plot shows the age $x$ of $8$ phones and their resale value $y$, in thousands of baht.\n\n[[plot 0 8 0 20 | dots 1,17 2,14.5 2,15.5 3,12 4,10 5,8 6,6.5 6,17 | xl age (years) | yl value (thousand baht)]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Name a suitable display and say why.",
+     "text": "One phone does not follow the pattern. Give its age and value, and say what kind of point it is.",
      "sol": [
       {
-       "w": "A histogram",
-       "r": "Choose a display for grouped number data.",
+       "w": "$6$ years old, worth $17\\,000$ baht",
+       "r": "Find the point far from the others.",
        "m": "A1"
       },
       {
-       "w": "It shows how many heights fall in each interval",
-       "r": "Give the reason.",
+       "w": "It is an outlier",
+       "r": "Name the point.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(6, 17)$, an outlier"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Describe the association shown by the other seven phones.",
+     "sol": [
+      {
+       "w": "As the age goes up, the value goes down",
+       "r": "Ignore the outlier and compare the two values.",
+       "m": "M1"
+      },
+      {
+       "w": "Negative, linear association",
+       "r": "Name the direction and the shape.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Negative linear association"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Phone battery",
+   "stem": "A line of fit for the hours $x$ of video watched and the battery charge $y$ percent is $y = -8x + 96$.\n\n[[plot 0 12 0 100 | fn -8*x+96 | dots 1,89 2,79 4,65 5,55 7,41 9,23 | xl hours of video | yl battery (%)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "What do the slope and the $y$-intercept mean?",
+     "sol": [
+      {
+       "w": "The charge falls about $8\\%$ each hour",
+       "r": "Explain the slope.",
+       "m": "A1"
+      },
+      {
+       "w": "The battery started at about $96\\%$",
+       "r": "Explain the value at $x = 0$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Falls $8\\%$ per hour from $96\\%$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "After how many hours does the line predict a charge of $20\\%$?",
+     "sol": [
+      {
+       "w": "$-8x + 96 = 20$",
+       "r": "Set the line equal to $20$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 9.5$ hours",
+       "r": "Subtract $96$, then divide by $-8$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9.5$ hours"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Make the table",
+   "stem": "In a group of $50$ students, $30$ play an instrument. Of those, $21$ sing in a choir. Of the others, $5$ sing in a choir.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Make a two-way table with totals.",
+     "sol": [
+      {
+       "w": "Instrument and choir: $21$; instrument and no choir: $30 - 21 = 9$",
+       "r": "Fill in the players.",
+       "m": "M1"
+      },
+      {
+       "w": "No instrument and choir: $5$; neither: $20 - 5 = 15$",
+       "r": "There are $50 - 30 = 20$ others.",
+       "m": "A1"
+      },
+      {
+       "w": "Choir total $26$, no choir total $24$",
+       "r": "Add the columns.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$21, 9, 5, 15$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Is singing in a choir associated with playing an instrument? Explain.",
+     "sol": [
+      {
+       "w": "$\\dfrac{21}{30} = 70\\%$ and $\\dfrac{5}{20} = 25\\%$",
+       "r": "Compare the percent in choir for each group.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes, students who play are much more likely to sing in a choir",
+       "r": "State the association.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Unequal intervals",
+   "stem": "A histogram shows the ages of members of a club.\n\n[[bars 6 8 24 | 10–14 15–19 20–39 | yl members]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Which kind of display is this, and why does it suit ages?",
+     "sol": [
+      {
+       "w": "A histogram",
+       "r": "It counts values in intervals.",
+       "m": "A1"
+      },
+      {
+       "w": "Ages are numbers that can be grouped into ranges",
+       "r": "Say why grouping suits them.",
+       "m": "R1"
+      }
+     ],
+     "ans": "A histogram"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Explain why this one is misleading.",
+     "sol": [
+      {
+       "w": "The last interval covers $20$ years but the others cover $5$",
+       "r": "Compare the widths of the intervals.",
+       "m": "M1"
+      },
+      {
+       "w": "It makes the older group look much larger than it would with equal intervals",
+       "r": "Say what the reader may think.",
+       "m": "R1"
+      }
+     ],
+     "ans": "The intervals are not equal"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Saving money",
+   "stem": "Noor's savings $y$ baht after $x$ weeks are shown with a line of fit.\n\n[[plot 0 10 0 200 | fn 15*x+30 ; 0 8 | dots 1,47 2,58 3,76 4,88 5,107 6,120 | pt 0,30 se (0, 30) | pt 6,120 nw (6, 120) | xl weeks | yl savings (baht)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Use the two labeled points to write the equation of the line.",
+     "sol": [
+      {
+       "w": "$m = \\dfrac{120 - 30}{6 - 0} = 15$",
+       "r": "Find the slope from the two points.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 15x + 30$",
+       "r": "The $y$-intercept is $30$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = 15x + 30$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "After how many weeks does the line predict savings of $165$ baht?",
+     "sol": [
+      {
+       "w": "$15x + 30 = 165$",
+       "r": "Set the line equal to $165$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 9$",
+       "r": "Subtract $30$, then divide by $15$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9$ weeks"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Why is a prediction for week $4.5$ safer than one for week $40$?",
+     "sol": [
+      {
+       "w": "Week $4.5$ lies inside the data, but week $40$ is far outside",
+       "r": "Compare with the weeks measured.",
+       "m": "M1"
+      },
+      {
+       "w": "The saving pattern may change over a long time",
+       "r": "Say what could go wrong.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Week $4.5$ is within the data"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e9-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Getting to school",
+   "stem": "A school asks $200$ students how they travel. $60\\%$ take the bus and the rest walk. Of the bus riders, $30$ were late at least once. Of the walkers, $4$ were late at least once.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Make a two-way table of travel and lateness.",
+     "sol": [
+      {
+       "w": "Bus: $0.6 \\times 200 = 120$, so walk: $80$",
+       "r": "Turn the percent into students.",
+       "m": "M1"
+      },
+      {
+       "w": "Bus: $30$ late and $90$ not late",
+       "r": "Subtract within the bus riders.",
+       "m": "A1"
+      },
+      {
+       "w": "Walk: $4$ late and $76$ not late",
+       "r": "Subtract within the walkers.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Bus $30, 90$; walk $4, 76$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "What percent of bus riders were late?",
+     "sol": [
+      {
+       "w": "$\\dfrac{30}{120} = 25\\%$",
+       "r": "Divide by the number of bus riders.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$25\\%$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Name a display that shows the split between bus and walking, and say why.",
+     "sol": [
+      {
+       "w": "A circle graph",
+       "r": "It shows parts of one whole.",
+       "m": "A1"
+      },
+      {
+       "w": "The two groups together make up all $200$ students",
+       "r": "Explain why it fits.",
        "m": "R1"
       },
       {
-       "f": "[[bars hist 3 7 11 6 3 | 140 145 150 155 160 165 | xl height (cm) | yl students]]",
-       "c": "An example of a histogram for 30 heights."
+       "f": "[[bars 120 80 | Bus Walk | yl students | vals]]",
+       "c": "A bar graph of the two counts would also work."
       }
      ],
-     "ans": "Histogram"
+     "ans": "A circle graph or a bar graph"
     }
    ],
-   "marks": 2,
+   "marks": 6,
    "pages": [
+    3,
     4
    ],
    "calc": true
