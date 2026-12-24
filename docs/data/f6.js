@@ -304,8 +304,7 @@ window.UNITS.f6={
            "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
            "$n = 3$, $k = 27$"
           ]
-         ],
-         "y": "An odd power keeps the sign and always increases, so it reaches each value exactly once."
+         ]
         },
         {
          "w": "$x = 3$",

@@ -1470,7 +1470,8 @@ window.UNITS.t4={
            "$A = \\dfrac12 bh$",
            "$b = 12$, and the height is $8$"
           ]
-         ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
         },
         {
          "w": "$\\theta = \\cos^{-1}(0.6) = 53.1^\\circ$",
@@ -3150,8 +3151,7 @@ window.UNITS.t4={
            "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
            "the legs are both $10$"
           ]
-         ],
-         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+         ]
         },
         {
          "w": "$\\tan\\theta = \\dfrac{12}{7.07}$",

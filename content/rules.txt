@@ -172,3 +172,14 @@ Pyramid volume | $V = \dfrac13 \times \text{base area} \times h$ | Like a cone, 
 Box volume | $V = \text{length} \times \text{width} \times \text{height}$ | One layer of unit cubes covers the base, and the height counts the layers.
 Diameter and radius | $r = \dfrac{d}{2}$, where $d$ is the diameter | A diameter runs right across through the center, so it is two radii end to end.
 Similar solids | all matching lengths are multiplied by one scale factor $k$ | Similar solids have exactly the same shape, so one stretch changes every length together.
+
+# Data and relationships
+Association | positive: $y$ tends to rise as $x$ rises; negative: $y$ tends to fall | Reading the cloud of points from left to right shows which way the second quantity drifts.
+Outlier | a point that lies far from the pattern of the others | One unusual point can be spotted only by comparing it with where the rest lie.
+Association and cause | an association alone does not show that one quantity causes the other | A third thing can push both quantities the same way, with no link between the two themselves.
+Line of fit predictions | trust them inside the range of the data; far outside it the trend may change | The line is built only from what was measured, so beyond that nothing supports it.
+Relative frequency | $\text{percent} = \dfrac{\text{part}}{\text{group total}} \times 100$ | Counting per $100$ puts groups of different sizes on equal terms.
+Two-way table totals | each row total and column total is the sum of its cells, and both sets of totals add to the grand total | Every person sits in exactly one cell, so counting by rows or by columns counts everyone once.
+Choosing a display | parts of a whole: circle graph; change over time: line graph; two numbers for each item: scatter plot | Each graph makes one kind of comparison easy to see, so match it to the question.
+Fair bar graph | the axis starts at $0$ and the bars have equal widths | The eye compares the sizes of bars, so the sizes must be in step with the amounts.
+Percent increase | $\dfrac{\text{new} - \text{old}}{\text{old}} \times 100$ | A change means more or less depending on the size it started from.

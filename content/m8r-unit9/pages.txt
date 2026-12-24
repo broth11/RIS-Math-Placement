@@ -3,40 +3,56 @@ Plot two quantities and describe the relationship, including outliers, gaps and 
 @@mcq Definition
 In a positive linear relationship,
 * as $x$ increases, $y$ tends to increase :: The points rise from left to right.
-- as $x$ increases, $y$ tends to decrease :: That is a negative relationship.
-- all values of $y$ are positive :: The word describes the direction, not the sign.
-- the points form a circle :: That shows no linear relationship.
+- as $x$ increases, $y$ tends to decrease :: That is a negative relationship. ::: Gave the pattern of a falling trend.
+- all values of $y$ are positive :: The word describes the direction, not the sign. ::: Took "positive" to be about the signs of the numbers.
+- the points form a circle :: That shows no linear relationship. ::: Chose a shape that has no direction.
+~plan The word "positive" describes which way the points drift from left to right.
 >> [[plot 0 10 0 10 | dots 1,1.5 2,3 3,2.6 4,4.2 5,5.6 6,5.4 7,7 8,7.4 9,9 | noxt | noyt]] || A positive linear relationship: the points rise from left to right.
 >> Points rise from left to right || Read the direction of the cloud.
+~rule Association | this is the positive case
+~check In the picture the last point is far higher than the first.
 @@mcq Key idea
 A point lies far away from all the others. It is called
 
 [[plot 0 10 0 10 | dots 1,2 2,2.6 3,4 4,4.4 5,5.5 6,6.4 7,7.1 8,8.3 7.5,1.6 | noxt | noyt]]
 
 * an outlier :: It does not fit the pattern of the rest.
-- a cluster :: A cluster is a group of points close together.
-- a gap :: A gap is a space with no points.
-- an intercept :: That is where a line meets an axis.
+- a cluster :: A cluster is a group of points close together. ::: Confused one isolated point with a group.
+- a gap :: A gap is a space with no points. ::: Named the empty space instead of the point in it.
+- an intercept :: That is where a line meets an axis. ::: Used a word that belongs to graphs of lines.
+~plan Match the description, one point on its own, with the vocabulary for scatter plots.
 >> Far from the pattern means outlier || Recall the vocabulary.
+~rule Outlier | the single point sits well below the rest
+~check Without that point the other eight lie close to one line.
 @@mcq Conclusion
 Ice cream sales and sunburns both rise on hot days. A student says ice cream causes sunburn. What is wrong?
 * A relationship does not show that one causes the other :: Hot weather affects both.
-- The relationship must be negative :: Both rise together.
-- Sunburn causes the sales :: Neither causes the other.
-- Nothing is wrong :: A third factor explains both.
+- The relationship must be negative :: Both rise together. ::: Thought one rising quantity must mean the other falls.
+- Sunburn causes the sales :: Neither causes the other. ::: Swapped the cause round but kept the idea of a cause.
+- Nothing is wrong :: A third factor explains both. ::: Accepted a cause without looking for another explanation.
+~plan Ask whether something else could make both numbers go up together.
 >> Correlation is not causation || Look for a third factor.
+~rule Association and cause | hot days raise both
+~check On hot days people buy ice cream and also spend time in the sun.
 @@frq Basic | Read a scatter plot
 The plot shows hours studied and quiz score.
 
 [[plot 0 9 0 110 | xl hours studied | yl quiz score | dots 1,45 2,55 3,60 4,70 5,72 6,85 7,88]]
 
 (a) [1] What was the score of the student who studied $4$ hours?
+~plan Find $4$ on the horizontal axis and go up to the point.
 >> $70$ || Read the point above $4$. || A1
+~skip rule: this reads a value from the plot
+~check It lies between the scores for $3$ hours and $5$ hours.
 = $70$
 ?? 70==70
 (b) [2] Describe the relationship.
+~plan Look at the direction and shape of the points, then say it in words about study.
 >> Positive, close to linear || The points rise steadily. || A1
+~rule Association | scores rise with hours
 >> More study goes with higher scores || Say what it means here. || A1
+~skip rule: the second step puts it in context
+~check From $1$ hour to $7$ hours the score climbs from $45$ to $88$.
 = Positive linear
 ?? 88>45
 @@frq On-level | Outliers and clusters
@@ -45,25 +61,38 @@ The points are $(2,8)$, $(3,9)$, $(3,10)$, $(4,9)$, $(10,22)$, $(11,23)$, $(11,2
 [[plot -1 13 -3 27 | dots 2,8 3,9 3,10 4,9 10,22 11,23 11,21 5,24]]
 
 (a) [2] Name the outlier.
+~plan Most points fall into two groups. Look for the one that belongs to neither.
 >> $(5, 24)$ || Find the point away from the pattern. || A1
+~rule Outlier | it is apart from both groups
 >> It has a small $x$ but the largest $y$ || Say why it stands out. || R1
+~skip rule: the second step gives the reason
+~check Its neighbors along the horizontal axis all have $y$ near $9$.
 = $(5, 24)$
 ?? max([8,9,10,9,22,23,21,24])==24
 (b) [2] Describe any clusters or gaps.
+~plan Look along the horizontal axis for points that bunch and for an empty stretch.
 >> Two clusters, near $x = 3$ and $x = 11$ || Look for groups of points. || A1
 >> A gap between $x = 5$ and $x = 10$ || Look for an empty interval. || A1
+~skip rule: these read the plot
+~check Four points sit in the left group and three in the right one.
 = Two clusters and a gap
 ?? 10-5>1
 @@frq Advanced | Predict the direction
 (a) [2] Say whether you expect a positive, negative or no relationship: a car's age and its resale price.
+~plan Think about what normally happens to price as a car gets older.
 >> Older cars usually sell for less || Think about what happens as age increases. || M1
 >> Negative || Price falls as age rises. || A1
+~rule Association | one goes up while the other goes down
 >> [[plot 0 10 0 10 | dots 1,9 2,8.2 3,8.4 4,6.5 5,6 6,5.2 7,3.6 8,3.4 9,1.8 | xl age of car | yl resale price | noxt | noyt]] || The points fall from left to right.
+~check A new car of the same model costs more than one ten years old.
 = Negative
 ?? True
 (b) [2] Do the same for a student's shoe size and their favorite number, and explain.
+~plan Ask whether there is any reason for one of these to change with the other.
 >> Neither quantity affects the other || Look for a reason for a link. || M1
 >> No relationship || The points would be scattered. || R1
+~rule Association | neither rising nor falling
+~check Knowing a shoe size gives no help in guessing the number.
 = No relationship
 ?? True
 
@@ -72,41 +101,56 @@ Draw a line through the trend, write its equation and use it to predict.
 @@mcq First step
 To write the equation of a line of fit, first
 * choose two points on the line and find the slope :: The points need not be data points.
-- join every data point :: A line of fit is a single straight line.
-- average all the $x$-values only :: One number does not give a line.
-- choose the first and last data points always :: They may not follow the trend.
+- join every data point :: A line of fit is a single straight line. ::: Drew a zigzag through the points instead of one line.
+- average all the $x$-values only :: One number does not give a line. ::: Used only one of the two quantities.
+- choose the first and last data points always :: They may not follow the trend. ::: Trusted two particular points that may be unusual.
+~plan A line is fixed by a slope and one point, and both come from the line you drew.
 >> Find the slope from two points on the line || Use the line, not every data point.
+~rule Slope | pick two points that are far apart on the line
+~check Two points far apart give a steadier slope than two close together.
 @@mcq Key idea
 A line of fit is $y = 2.5x + 12$, where $x$ is weeks and $y$ is plant height in cm. What does $2.5$ mean?
 
 [[plot 0 10 0 40 | fn 2.5*x+12 | dots 1,15 2,16 3,21 4,21 5,26 6,26 7,30 8,31.5 | xl weeks | yl height (cm)]]
 
 * The plant grows about $2.5$ cm each week :: The slope is the rate of change.
-- The plant starts at $2.5$ cm :: The start is $12$ cm.
-- The plant grows for $2.5$ weeks :: $2.5$ is a rate.
-- The plant is $2.5$ cm after $12$ weeks :: Put $x = 12$ to find that height.
+- The plant starts at $2.5$ cm :: The start is $12$ cm. ::: Read the slope as the starting height.
+- The plant grows for $2.5$ weeks :: $2.5$ is a rate. ::: Read a rate as a length of time.
+- The plant is $2.5$ cm after $12$ weeks :: Put $x = 12$ to find that height. ::: Mixed up the slope with a height at one time.
+~plan The number that multiplies $x$ is the slope, so it is a change per unit of $x$.
 >> Slope $=$ change in height per week || Read the units of the slope.
+~rule Slope-intercept form | $m = 2.5$ cm each week
+~check From week $1$ to week $2$ the line rises from $14.5$ cm to $17$ cm.
 @@mcq Common mistake
 A student uses a line of fit built from weeks $1$ to $6$ to predict week $200$. What is the problem?
 * The trend may not continue that far :: Predictions far outside the data are unreliable.
-- Lines of fit cannot predict at all :: They can predict near the data.
-- The slope changes sign at week $7$ :: The data says nothing about this.
-- Nothing is wrong :: A plant cannot keep growing like that.
+- Lines of fit cannot predict at all :: They can predict near the data. ::: Said lines can never be used to predict.
+- The slope changes sign at week $7$ :: The data says nothing about this. ::: Invented a change that nothing in the data shows.
+- Nothing is wrong :: A plant cannot keep growing like that. ::: Did not ask how far beyond the data week $200$ lies.
+~plan Compare the week being predicted with the weeks that were measured.
 >> [[plot 0 220 0 600 | fn 2.5*x+12 ; 0 6 | fd 2.5*x+12 ; 6 220 | pt 200,512 nw prediction? | xl weeks | yl height (cm)]] || The data cover only the short solid part at the start. The dashed part is a guess.
 >> Week $200$ is far outside the data || Compare with the range of the data.
+~rule Line of fit predictions | the data end at week $6$
+~check The line would give a seedling over $5$ m tall, which is not believable.
 @@frq Basic | Use the line
 A line of fit for the height $y$ cm of a seedling after $x$ days is $y = 1.5x + 4$.
 
 [[plot 0 14 0 28 | fn 1.5*x+4 | xl days | yl height (cm)]]
 
 (a) [2] Predict the height after $12$ days.
+~plan Put the number of days into the equation of the line.
 >> [[plot 0 14 0 28 | fn 1.5*x+4 | guide 12,0 12,22 | guide 0,22 12,22 | pt 12,22 nw (12, 22) | pt 0,4 se (0, 4) | xl days | yl height (cm)]]
 >> $y = 1.5(12) + 4$ || Substitute $x = 12$. || M1
 >> $22$ cm || Work out the value. || A1
+~skip rule: these substitute and add
+~check The graph passes through a height of $22$ cm above day $12$.
 = $22$ cm
 ?? 1.5*12+4==22
 (b) [1] What does the $4$ mean?
+~plan The number on its own is the value when no days have passed.
 >> The height at the start, $4$ cm || The intercept is the value at $x = 0$. || A1
+~rule Slope-intercept form | $b = 4$
+~check The line meets the height axis at $4$.
 = Starting height
 ?? 1.5*0+4==4
 @@frq On-level | Write the line
@@ -115,14 +159,21 @@ A line of fit passes through $(2, 34)$ and $(7, 19)$.
 [[plot 0 10 0 50 | fn -3*x+40 | dots 1,39 3,29.5 4,30 5,23 6,24 8,14.5 | pt 2,34 ne (2, 34) | pt 7,19 ne (7, 19)]]
 
 (a) [3] Write its equation.
->> $m = \dfrac{19 - 34}{7 - 2} = -3$ || Find the slope. || M1
->> $34 = -3(2) + b$, so $b = 40$ || Substitute a point. || M1
+~plan Two points give the slope, and then either point gives the intercept.
+>> Slope $= \dfrac{19 - 34}{7 - 2} = -3$ || Find the slope. || M1
+~rule Slope | points $(2, 34)$ and $(7, 19)$
+>> $y$-intercept: $34 + 3(2) = 40$ || Go back $2$ steps from the first point. || M1
 >> $y = -3x + 40$ || Write the equation. || A1
+~rule Slope-intercept form | slope $-3$, intercept $40$
+~check The other point fits: $-3(7) + 40 = 19$.
 = $y = -3x + 40$
 ?? -3*7+40==19
 (b) [2] Predict $y$ when $x = 9$.
+~plan Use the equation just found.
 >> $y = -3(9) + 40$ || Substitute $x = 9$. || M1
 >> $13$ || Work out the value. || A1
+~skip rule: these substitute and simplify
+~check It is $2$ more steps of $-3$ after the point $(7, 19)$.
 = $13$
 ?? -3*9+40==13
 @@frq Advanced | Predict both ways
@@ -134,15 +185,22 @@ The table shows the temperature $x$ in degrees Celsius and the number $y$ of hot
 [[plot 0 40 0 100 | dots 10,82 15,71 20,58 25,49 30,36 | xl temperature (°C) | yl hot drinks sold]]
 
 (a) [3] Use the first and last points to write a line of fit.
->> $m = \dfrac{36 - 82}{30 - 10} = -2.3$ || Find the slope. || M1
->> $82 = -2.3(10) + b$, so $b = 105$ || Substitute the first point. || M1
+~plan Take the two end rows of the table as points, then find the slope and the intercept.
+>> Slope $= \dfrac{36 - 82}{30 - 10} = -2.3$ || Find the slope. || M1
+~rule Slope | points $(10, 82)$ and $(30, 36)$
+>> $y$-intercept: $82 + 2.3(10) = 105$ || Go back $10$ degrees from the first point. || M1
 >> $y = -2.3x + 105$ || Write the equation. || A1
+~rule Slope-intercept form | slope $-2.3$, intercept $105$
 >> [[plot 0 40 0 100 | dots 10,82 15,71 20,58 25,49 30,36 | fn -2.3*x+105 | xl temperature (°C) | yl hot drinks sold]] || The line through the first and last points passes close to the others.
+~check At $20$ degrees the line gives $59$, close to the $58$ in the table.
 = $y = -2.3x + 105$
 ?? near(-2.3*30+105,36)
 (b) [2] At what temperature would you expect $26$ drinks?
+~plan This time the number of drinks is known, so solve for the temperature.
 >> $26 = -2.3x + 105$ || Set $y = 26$. || M1
 >> $x \approx 34$ degrees || Subtract $105$, then divide by $-2.3$. || A1
+~skip rule: these solve the equation
+~check This is just past the last reading of $30$ degrees, so treat it as an estimate.
 = About $34$ degrees
 ?? abs(R(105-26,1)/R(23,10)-34)<0.5
 
@@ -151,25 +209,34 @@ Organize two categories in a table and read frequencies and percentages.
 @@mcq Definition
 A marginal frequency is
 * a total of a row or a column :: It sits in the margin of the table.
-- a single cell inside the table :: That is a joint frequency.
-- the largest number in the table :: Size does not define it.
-- a percentage only :: It is a count, though it can be turned into a percentage.
+- a single cell inside the table :: That is a joint frequency. ::: Picked a count from inside the table.
+- the largest number in the table :: Size does not define it. ::: Chose by size rather than by position.
+- a percentage only :: It is a count, though it can be turned into a percentage. ::: Thought it must be written as a percent.
+~plan "Marginal" points to the edge of the table.
 >> Row and column totals are marginal frequencies || Recall the meaning.
+~rule Two-way table totals | totals sit at the edges
+~check In a printed table these numbers are in the last row and last column.
 @@mcq Key idea
 Of $40$ students who play an instrument, $28$ like jazz. What percent of the instrument players like jazz?
 * $70\%$ :: $28 \div 40 = 0.7$.
-- $28\%$ :: Divide by the group total, which is $40$.
-- $40\%$ :: That is the size of the group.
-- $12\%$ :: That counts the students who do not.
+- $28\%$ :: Divide by the group total, which is $40$. ::: Read the count itself as a percent.
+- $40\%$ :: That is the size of the group. ::: Used the size of the group as the answer.
+- $12\%$ :: That counts the students who do not. ::: Found how many do not like jazz and stopped there.
+~plan A percent compares a part with its own group, here the instrument players.
 >> $\dfrac{28}{40} = 70\%$ || Divide by the total of that group.
+~rule Relative frequency | part $28$, group $40$
+~check One tenth of $40$ is $4$, and seven tenths is $28$.
 ?? R(28,40)==R(70,100)
 @@mcq Common mistake
 A table shows $20$ of $50$ boys and $18$ of $30$ girls cycle to school. A student says boys are more likely to cycle because $20 > 18$. What is wrong?
 * Compare percentages: $40\%$ of boys and $60\%$ of girls :: The groups have different sizes.
-- Compare the students who do not cycle instead :: Counts still mislead.
-- Add the two counts :: A sum does not compare groups.
-- Nothing is wrong :: The girls have the higher rate.
+- Compare the students who do not cycle instead :: Counts still mislead. ::: Switched to the other group but still compared counts.
+- Add the two counts :: A sum does not compare groups. ::: Combined the groups, which removes the comparison.
+- Nothing is wrong :: The girls have the higher rate. ::: Agreed without working out either rate.
+~plan The groups have different sizes, so compare the fraction of each group.
 >> $\dfrac{20}{50} = 0.4$ and $\dfrac{18}{30} = 0.6$ || Divide by each group's size.
+~rule Relative frequency | $50$ boys and $30$ girls
+~check Out of every ten, $4$ boys cycle but $6$ girls do.
 ?? R(20,50)<R(18,30)
 @@frq Basic | Fill the table
 | ¦ Has a pet ¦ No pet ¦ Total
@@ -178,31 +245,45 @@ A table shows $20$ of $50$ boys and $18$ of $30$ girls cycle to school. A studen
 | Total ¦ ¦ ¦ 
 
 (a) [3] Find all the totals.
+~plan Add along the rows, then down the columns, then see that both routes agree.
 >> Rows: $50$ and $50$ || Add across each row. || A1
 >> Columns: $57$ and $43$ || Add down each column. || A1
 >> Grand total: $100$ || Check that rows and columns agree. || A1
+~rule Two-way table totals | four cells, five totals
+~check All four cells together: $32 + 18 + 25 + 25 = 100$.
 = $50, 50, 57, 43, 100$
 ?? 32+18==50 and 25+25==50 and 32+25==57 and 18+25==43
 @@frq On-level | Make the table
 In a survey, $35$ boys and $41$ girls like math. $25$ boys and $19$ girls do not.
 (a) [3] Make a two-way table with totals.
+~plan Use one row for boys and one for girls, with the two answers as columns.
 >> Boys: $35, 25$, total $60$ || Put each group in a row. || A1
 >> Girls: $41, 19$, total $60$ || Fill the second row. || A1
 >> Columns: like $76$, do not $44$, grand total $120$ || Add down the columns. || A1
+~rule Two-way table totals | rows $60$ and $60$, columns $76$ and $44$
+~check The column totals also add to the $120$ students.
 = Totals $60, 60, 76, 44, 120$
 ?? 35+41==76 and 25+19==44 and 76+44==120
 (b) [2] What percent of the girls like math? Round to the nearest whole percent.
+~plan The question is about girls only, so the girls are the whole.
 >> $\dfrac{41}{60}$ || Divide by the number of girls. || M1
+~rule Relative frequency | part $41$, group $60$
 >> $68\%$ || Convert to a percentage. || A1
+~skip rule: this converts to a percent
+~check Two thirds of $60$ is $40$, so a little over $67\%$ is right.
 = $68\%$
 ?? round(41/60*100)==68
 @@frq Advanced | Is there a link
 Of $80$ students who sleep at least $8$ hours, $64$ passed a test. Of $50$ who sleep less, $26$ passed.
 (a) [3] Compare the pass rates and draw a conclusion.
+~plan The groups differ in size, so turn each count of passes into a percent.
 >> $\dfrac{64}{80} = 80\%$ || Find the rate for the first group. || M1
+~rule Relative frequency | $64$ of $80$ passed
 >> $\dfrac{26}{50} = 52\%$ || Find the rate for the second group. || M1
 >> Students who slept longer passed more often, which shows a link but not a cause || Say what the data can show. || R1
+~rule Association and cause | a survey cannot show that sleep alone did it
 >> [[bars 80 52 | At_least_8_hours Less_than_8_hours | yl passed (%) | top 100 | vals]]
+~check The gap between the two rates is $28$ percentage points.
 = $80\%$ and $52\%$
 ?? R(64,80)==R(80,100) and R(26,50)==R(52,100)
 
@@ -211,38 +292,55 @@ Choose a graph that fits the data and spot displays that mislead.
 @@mcq Key idea
 Which display best shows how the parts of a budget compare with the whole?
 * A circle graph :: Each sector is a share of the whole.
-- A scatter plot :: That compares two numerical quantities.
-- A line graph :: That shows change over time.
-- A stem-and-leaf plot :: That lists numerical values.
+- A scatter plot :: That compares two numerical quantities. ::: Chose a graph for pairs of measurements.
+- A line graph :: That shows change over time. ::: Chose a graph for how something changes.
+- A stem-and-leaf plot :: That lists numerical values. ::: Chose a list of values, which shows no shares.
+~plan Decide what is being compared: here, shares of one total.
 >> Parts of a whole call for a circle graph || Match the display to the question.
+~rule Choosing a display | the budget is one whole
+~check The sectors add to the full circle, just as the parts add to the budget.
 @@mcq Definition
 Which display is made to show a change over time?
 * A line graph :: Time goes along the horizontal axis.
-- A circle graph :: That shows parts of one whole.
-- A pictograph of favorite foods :: That compares categories.
-- A Venn diagram :: That shows overlapping groups.
+- A circle graph :: That shows parts of one whole. ::: Chose a graph of shares.
+- A pictograph of favorite foods :: That compares categories. ::: Chose a graph that has no time order.
+- A Venn diagram :: That shows overlapping groups. ::: Chose a diagram for sorting things into sets.
+~plan A change over time needs a graph that keeps the times in order.
 >> Change over time calls for a line graph || Match the display to the question.
+~rule Choosing a display | time runs along the bottom
+~check A rising or falling segment shows the change at a glance.
 @@mcq Common mistake
 A bar graph of sales starts its vertical axis at $950$ instead of $0$. What is the effect?
 
 [[bars 962 971 985 | A B C | from 950 | xl shop | yl sales]]
 
 * Small differences look very large :: The bar heights no longer match the amounts.
-- The values become wrong :: The labels are still correct.
-- The graph shows parts of a whole :: It is still a bar graph.
-- There is no effect :: Cutting the axis changes the picture.
+- The values become wrong :: The labels are still correct. ::: Believed cutting the axis alters the numbers themselves.
+- The graph shows parts of a whole :: It is still a bar graph. ::: Thought the kind of graph had changed.
+- There is no effect :: Cutting the axis changes the picture. ::: Missed that the bar heights depend on where the axis starts.
+~plan Compare the heights of the bars with the sizes of the numbers they stand for.
 >> [[bars 962 971 985 | A B C | xl shop | yl sales]] || The same sales with the axis starting at 0. The bars are almost equal.
 >> A broken axis exaggerates differences || Read where the axis starts.
+~rule Fair bar graph | this axis starts at $950$
+~check From $950$, the bar for $985$ is nearly three times as tall as the bar for $962$.
 @@frq Basic | Choose a display
 Choose a display for each and give a reason.
 (a) [2] The temperature in a town each day for a month.
+~plan Look at what was recorded: one value on each day, in time order.
 >> A line graph || The data change over time. || A1
+~rule Choosing a display | temperature over a month
 >> It shows rises and falls from day to day || Explain the choice. || R1
+~skip rule: the second step gives the reason
+~check Thirty points joined in date order would show warm and cool spells.
 = Line graph
 ?? True
 (b) [2] The ages and heights of $20$ children.
+~plan Each child gives two numbers, and the question is how they go together.
 >> A scatter plot || There are two numerical quantities for each child. || A1
+~rule Choosing a display | age and height for each child
 >> It shows how height changes with age || Explain the choice. || R1
+~skip rule: the second step gives the reason
+~check The plot would have $20$ points, one for each child.
 = Scatter plot
 ?? True
 @@frq On-level | Misleading picture
@@ -251,13 +349,21 @@ A poster shows two bottles of juice. Brand B sells twice as much as brand A, and
 [[geo auto 200 200 | poly 0,0 2,0 2,4 0,4 | poly 4,0 8,0 8,8 4,8 | name 1,-.9 A | name 6,-.9 B | side 2,4 2,0 h | side 8,8 8,0 2h]]
 
 (a) [2] How many times larger in area is bottle B's picture?
+~plan Both the width and the height have been doubled, and area multiplies them.
 >> $2 \times 2$ || Multiply the two length factors. || M1
+~rule Areas of similar figures | scale factor $2$
 >> $4$ times || Work out the product. || A1
+~skip rule: this is the product
+~check Four copies of bottle A's rectangle fit inside bottle B's.
 = $4$ times
 ?? 2*2==4
 (b) [2] Why is the poster misleading, and how would you fix it?
+~plan Say what the eye sees, then change the picture so that it matches the sales.
 >> The area suggests $4$ times the sales, not $2$ || Compare the picture with the data. || R1
+~rule Fair bar graph | only the height should show the amount
 >> Use bars of the same width, one twice as tall || Change only one dimension. || A1
+~skip rule: the second step repairs the graph
+~check With equal widths, twice the height is twice the area.
 = Keep the width the same
 ?? 4!=2
 @@frq Advanced | Compare the scales
@@ -266,13 +372,21 @@ Sales were $980$ in June and $1020$ in July.
 [[bars 980 1020 | June July | from 960 | yl sales | vals]]
 
 (a) [2] A graph starts its axis at $960$. How many times taller is the July bar than the June bar?
+~plan On this graph the visible bar is only the amount above $960$.
 >> $\dfrac{1020 - 960}{980 - 960}$ || Measure each bar from where the axis starts. || M1
+~rule Fair bar graph | this one starts at $960$, so it is not fair
 >> $3$ times || Work out the quotient. || A1
+~skip rule: this divides
+~check The visible bars are $60$ and $20$ tall.
 = $3$ times
 ?? R(1020-960,980-960)==3
 (b) [2] What is the true percentage increase? Round to the nearest tenth.
+~plan Compare the increase with the June sales, which is where it started.
 >> [[bars 980 1020 | June July | yl sales | vals]] || With the axis starting at 0, the bars show the true size of the change.
 >> $\dfrac{40}{980} \times 100$ || Divide the increase by the June value. || M1
+~rule Percent increase | old $980$, new $1020$
 >> $4.1\%$ || Work out the value. || A1
+~skip rule: this works out the value
+~check One percent of $980$ is $9.8$, and about four of those make $40$.
 = $4.1\%$
 ?? abs(40/980*100-4.1)<0.05

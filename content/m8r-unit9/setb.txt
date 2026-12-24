@@ -4,20 +4,26 @@ Which statement describes the scatter plot?
 [[plot 0 10 0 10 | dots 1,2 1.5,2.8 2,2.2 2.4,3.1 7,7.8 7.6,8.6 8.2,7.6 8.8,8.4]]
 
 * It has two clusters with a gap between them :: The points form two separate groups.
-- It has one outlier :: No single point stands alone.
-- It shows a negative association :: The values rise from left to right.
-- It has no pattern at all :: The two groups are a clear pattern.
+- It has one outlier :: No single point stands alone. ::: Looked for a lone point where there are none.
+- It shows a negative association :: The values rise from left to right. ::: Read a falling trend where the values go up.
+- It has no pattern at all :: The two groups are a clear pattern. ::: Saw two groups and concluded there was no pattern.
+~plan Look for bunches of points and for empty space between them.
 >> Four points lie near $x = 2$ and four near $x = 8$ || Look for groups.
 >> No points lie between $x = 3$ and $x = 7$ || That empty space is a gap.
+~skip rule: these read the plot
+~check The two groups hold $4 + 4$ points, which is all of them.
 ?? 7-2.4>4
 @@mcq 2 | Work backwards
 A line of fit is $y = -2x + 30$. For which $x$ does it predict $y = 12$?
 * $9$ :: $-2 \cdot 9 + 30 = 12$.
-- $6$ :: That is $12 \div 2$. Subtract $30$ first.
-- $21$ :: Divide by $-2$, not by $-1$.
-- $-9$ :: A negative divided by a negative is positive.
+- $6$ :: That is $12 \div 2$. Subtract $30$ first. ::: Divided $12$ by $2$ without removing the $30$ first.
+- $21$ :: Divide by $-2$, not by $-1$. ::: Dropped the $2$ and kept only the sign change.
+- $-9$ :: A negative divided by a negative is positive. ::: Lost a minus sign when dividing.
+~plan Now $y$ is given. Undo the adding, then the multiplying.
 >> $-2x + 30 = 12$ || Set the line equal to $12$.
 >> $-2x = -18$, so $x = 9$ || Subtract $30$, then divide by $-2$.
+~skip rule: these solve the equation
+~check Start at $30$ and take away $2$ nine times.
 ?? -2*9+30==12
 @@mcq 3 | Missing value
 The table shows $80$ students. One value is missing.
@@ -27,32 +33,44 @@ The table shows $80$ students. One value is missing.
 | Grade 8 ¦ ? ¦ 12
 
 * $28$ :: $80 - 23 - 17 - 12 = 28$.
-- $40$ :: That is the Grade 7 total.
-- $68$ :: That is every value except the car column of Grade 8.
-- $18$ :: Subtract all three known values from $80$.
+- $40$ :: That is the Grade 7 total. ::: Added a row and gave that total.
+- $68$ :: That is every value except the car column of Grade 8. ::: Stopped before taking the sum away from $80$.
+- $18$ :: Subtract all three known values from $80$. ::: Left one known value out of the subtraction.
+~plan The four cells make up all $80$ students.
 >> $80 - (23 + 17 + 12) = 28$ || Take the known values from the total.
+~rule Two-way table totals | grand total $80$
+~check With $28$ in place, the rows are $40$ and $40$.
 ?? 80-23-17-12==28
 @@mcq 4 | Wrong choice
 A circle graph is a poor choice for which of these?
 * the temperature at noon on each day of a week :: These values are not parts of one whole.
-- how a monthly budget is spent :: These are parts of one budget.
-- the share of students who choose each sport :: These are parts of one group.
-- the fraction of a day spent on each activity :: These are parts of one day.
+- how a monthly budget is spent :: These are parts of one budget. ::: Treated the parts of a budget as if they were not one total.
+- the share of students who choose each sport :: These are parts of one group. ::: Missed that each student's choice is a share of one group.
+- the fraction of a day spent on each activity :: These are parts of one day. ::: Missed that the hours of a day form one whole.
+~plan A circle graph needs values that add to one meaningful total. Find the set that does not.
 >> [[plot 0 8 0 40 | dots 1,28 2,30 3,27 4,31 5,33 6,32 7,29 | xl day | yl temperature (°C)]] || Each value is separate. They do not add to a meaningful total.
 >> A circle graph needs parts of one whole || Ask whether the values add to one total.
+~rule Choosing a display | adding noon temperatures means nothing
+~check A sum of seven temperatures is not a quantity anyone uses.
 @@frq 1 | On-level | Read the plot
 The scatter plot shows the age $x$ of $8$ phones and their resale value $y$, in thousands of baht.
 
 [[plot 0 8 0 20 | dots 1,17 2,14.5 2,15.5 3,12 4,10 5,8 6,6.5 6,17 | xl age (years) | yl value (thousand baht)]]
 
 (a) [2] One phone does not follow the pattern. Give its age and value, and say what kind of point it is.
+~plan Find the point that sits apart from the falling trend and read both coordinates.
 >> $6$ years old, worth $17\,000$ baht || Find the point far from the others. || A1
 >> It is an outlier || Name the point. || A1
+~rule Outlier | high value for its age
+~check The other six-year-old phone is worth only $6500$ baht.
 = $(6, 17)$, an outlier
 ?? 17>6.5
 (b) [2] Describe the association shown by the other seven phones.
+~plan Set the outlier aside and follow the other points from left to right.
 >> As the age goes up, the value goes down || Ignore the outlier and compare the two values. || M1
 >> Negative, linear association || Name the direction and the shape. || A1
+~rule Association | value falls as age rises
+~check From $1$ year to $6$ years the value drops from $17$ to $6.5$ thousand.
 = Negative linear association
 ?? 17>6.5
 @@frq 2 | On-level | Phone battery
@@ -61,26 +79,39 @@ A line of fit for the hours $x$ of video watched and the battery charge $y$ perc
 [[plot 0 12 0 100 | fn -8*x+96 | dots 1,89 2,79 4,65 5,55 7,41 9,23 | xl hours of video | yl battery (%)]]
 
 (a) [2] What do the slope and the $y$-intercept mean?
+~plan The slope is the change each hour, and the intercept is the charge before watching starts.
 >> The charge falls about $8\%$ each hour || Explain the slope. || A1
 >> The battery started at about $96\%$ || Explain the value at $x = 0$. || A1
+~rule Slope-intercept form | slope $-8$, intercept $96$
+~check After $2$ hours the line gives $80\%$, near the point at $79\%$.
 = Falls $8\%$ per hour from $96\%$
 ?? -8*0+96==96
 (b) [2] After how many hours does the line predict a charge of $20\%$?
+~plan The charge is given, so solve for the hours.
 >> $-8x + 96 = 20$ || Set the line equal to $20$. || M1
 >> $x = 9.5$ hours || Subtract $96$, then divide by $-8$. || A1
+~skip rule: these solve the equation
+~check $9.5$ hours at $8\%$ an hour uses $76\%$ of the battery.
 = $9.5$ hours
 ?? -8*R(19,2)+96==20
 @@frq 3 | On-level | Make the table
 In a group of $50$ students, $30$ play an instrument. Of those, $21$ sing in a choir. Of the others, $5$ sing in a choir.
 (a) [3] Make a two-way table with totals.
+~plan Split the $50$ students by instrument first, then by choir.
 >> Instrument and choir: $21$; instrument and no choir: $30 - 21 = 9$ || Fill in the players. || M1
 >> No instrument and choir: $5$; neither: $20 - 5 = 15$ || There are $50 - 30 = 20$ others. || A1
 >> Choir total $26$, no choir total $24$ || Add the columns. || A1
+~rule Two-way table totals | rows of $30$ and $20$
+~check The two column totals give $26 + 24 = 50$.
 = $21, 9, 5, 15$
 ?? 30-21==9 and 20-5==15 and 21+5==26 and 9+15==24
 (b) [2] Is singing in a choir associated with playing an instrument? Explain.
+~plan Compare the choir percent for players with the choir percent for the others.
 >> $\dfrac{21}{30} = 70\%$ and $\dfrac{5}{20} = 25\%$ || Compare the percent in choir for each group. || M1
+~rule Relative frequency | group totals $30$ and $20$
 >> Yes, students who play are much more likely to sing in a choir || State the association. || R1
+~rule Association and cause | this does not say which leads to which
+~check A difference of $45$ percentage points is large.
 = Yes
 ?? R(21,30)==R(7,10) and R(5,20)==R(1,4)
 @@frq 4 | On-level | Unequal intervals
@@ -89,13 +120,19 @@ A histogram shows the ages of members of a club.
 [[bars 6 8 24 | 10–14 15–19 20–39 | yl members]]
 
 (a) [2] Which kind of display is this, and why does it suit ages?
+~plan The bars cover ranges of ages rather than single values.
 >> A histogram || It counts values in intervals. || A1
 >> Ages are numbers that can be grouped into ranges || Say why grouping suits them. || R1
+~skip rule: these name the display
+~check The labels are ranges such as $10$ to $14$.
 = A histogram
 ?? 6+8+24==38
 (b) [2] Explain why this one is misleading.
+~plan Compare how many ages each bar covers.
 >> The last interval covers $20$ years but the others cover $5$ || Compare the widths of the intervals. || M1
 >> It makes the older group look much larger than it would with equal intervals || Say what the reader may think. || R1
+~rule Fair bar graph | bars of equal width stand for equal ranges
+~check Split into four ranges, those $24$ members would average $6$ in each.
 = The intervals are not equal
 ?? 39-20+1==20 and 14-10+1==5
 @@frq 1,2 | Multistage | Saving money
@@ -104,35 +141,55 @@ Noor's savings $y$ baht after $x$ weeks are shown with a line of fit.
 [[plot 0 10 0 200 | fn 15*x+30 ; 0 8 | dots 1,47 2,58 3,76 4,88 5,107 6,120 | pt 0,30 se (0, 30) | pt 6,120 nw (6, 120) | xl weeks | yl savings (baht)]]
 
 (a) [2] Use the two labeled points to write the equation of the line.
->> $m = \dfrac{120 - 30}{6 - 0} = 15$ || Find the slope from the two points. || M1
+~plan Both points are labelled, and one of them is on the vertical axis.
+>> Slope $= \dfrac{120 - 30}{6 - 0} = 15$ || Find the slope from the two points. || M1
+~rule Slope | points $(0, 30)$ and $(6, 120)$
 >> $y = 15x + 30$ || The $y$-intercept is $30$. || A1
+~rule Slope-intercept form | slope $15$, intercept $30$
+~check Six weeks of $15$ baht added to $30$ baht makes $120$.
 = $y = 15x + 30$
 ?? 15*6+30==120
 (b) [2] After how many weeks does the line predict savings of $165$ baht?
+~plan Set the savings equal to $165$ and solve for the weeks.
 >> $15x + 30 = 165$ || Set the line equal to $165$. || M1
 >> $x = 9$ || Subtract $30$, then divide by $15$. || A1
+~skip rule: these solve the equation
+~check Week $9$ is three weeks after $120$ baht, and $120 + 45 = 165$.
 = $9$ weeks
 ?? 15*9+30==165
 (c) [2] Why is a prediction for week $4.5$ safer than one for week $40$?
+~plan One week is among those measured and the other is far beyond them.
 >> Week $4.5$ lies inside the data, but week $40$ is far outside || Compare with the weeks measured. || M1
 >> The saving pattern may change over a long time || Say what could go wrong. || R1
+~rule Line of fit predictions | the data run from week $1$ to week $6$
+~check Week $40$ assumes that Noor saves without a break for most of a year.
 = Week $4.5$ is within the data
 ?? 1<4.5<6<40
 @@frq 3,4 | Multistage | Getting to school
 A school asks $200$ students how they travel. $60\%$ take the bus and the rest walk. Of the bus riders, $30$ were late at least once. Of the walkers, $4$ were late at least once.
 (a) [3] Make a two-way table of travel and lateness.
+~plan Turn the percent into a number of students, then split each travel group by lateness.
 >> Bus: $0.6 \times 200 = 120$, so walk: $80$ || Turn the percent into students. || M1
+~rule Relative frequency | $60\%$ of $200$
 >> Bus: $30$ late and $90$ not late || Subtract within the bus riders. || A1
 >> Walk: $4$ late and $76$ not late || Subtract within the walkers. || A1
+~rule Two-way table totals | rows of $120$ and $80$
+~check The four cells add to $30 + 90 + 4 + 76 = 200$.
 = Bus $30, 90$; walk $4, 76$
 ?? R(6,10)*200==120 and 120-30==90 and 80-4==76
 (b) [1] What percent of bus riders were late?
+~plan The group is the bus riders only.
 >> $\dfrac{30}{120} = 25\%$ || Divide by the number of bus riders. || A1
+~rule Relative frequency | part $30$, group $120$
+~check One rider in every four was late.
 = $25\%$
 ?? R(30,120)==R(1,4)
 (c) [2] Name a display that shows the split between bus and walking, and say why.
+~plan Ask what the split is: two parts that together make everyone.
 >> A circle graph || It shows parts of one whole. || A1
+~rule Choosing a display | bus and walk make up the school sample
 >> The two groups together make up all $200$ students || Explain why it fits. || R1
 >> [[bars 120 80 | Bus Walk | yl students | vals]] || A bar graph of the two counts would also work.
+~check In a circle graph the bus sector would be a bit more than half.
 = A circle graph or a bar graph
 ?? 120+80==200

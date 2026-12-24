@@ -4,18 +4,24 @@ Which point on the scatter plot is an outlier?
 [[plot 0 10 0 10 | dots 1,2 2,3 3,3.5 4,5 5,5.5 6,1 7,7.5 8,8]]
 
 * $(6, 1)$ :: It lies far below the pattern of the other points.
-- $(1, 2)$ :: It is the first point, but it follows the pattern.
-- $(8, 8)$ :: It is the highest point, but it follows the pattern.
-- $(4, 5)$ :: It sits in the middle of the pattern.
+- $(1, 2)$ :: It is the first point, but it follows the pattern. ::: Took the first point listed to be the unusual one.
+- $(8, 8)$ :: It is the highest point, but it follows the pattern. ::: Took the largest value to be an outlier.
+- $(4, 5)$ :: It sits in the middle of the pattern. ::: Picked a point from the middle of the trend.
+~plan An outlier breaks the pattern. See which point does not follow the rise.
 >> [[plot 0 10 0 10 | dots 1,2 2,3 3,3.5 4,5 5,5.5 6,1 7,7.5 8,8 | pt 6,1 e (6, 1)]] || Seven points rise together. One does not.
 >> $(6, 1)$ is far from the other points || An outlier is a point that does not follow the pattern.
+~rule Outlier | it is low while its neighbors are high
+~check The points on each side of it have values of $5.5$ and $7.5$.
 @@mcq 2 | Predict
 A line of fit is $y = 3x + 10$. The value of $y$ it predicts when $x = 8$ is
 * $34$ :: $3 \cdot 8 + 10 = 34$.
-- $21$ :: Multiply $8$ by $3$. Do not add $3$.
-- $54$ :: Multiply before you add.
-- $24$ :: Add the $10$.
+- $21$ :: Multiply $8$ by $3$. Do not add $3$. ::: Added all three numbers instead of multiplying first.
+- $54$ :: Multiply before you add. ::: Added before multiplying.
+- $24$ :: Add the $10$. ::: Left off the constant term.
+~plan Predicting means putting the value of $x$ into the equation.
 >> $y = 3(8) + 10 = 34$ || Put $x = 8$ into the equation.
+~rule Slope-intercept form | slope $3$, intercept $10$
+~check Start at $10$ and take eight steps of $3$.
 ?? 3*8+10==34
 @@mcq 3 | Read the table
 How many of the students surveyed chose music?
@@ -25,19 +31,25 @@ How many of the students surveyed chose music?
 | Grade 8 ¦ 19 ¦ 31
 
 * $45$ :: Add the music column: $14 + 31$.
-- $31$ :: That is Grade 8 only.
-- $50$ :: That is the Grade 8 total.
-- $90$ :: That is everyone surveyed.
+- $31$ :: That is Grade 8 only. ::: Read one cell in place of the whole column.
+- $50$ :: That is the Grade 8 total. ::: Added along a row instead of down the column.
+- $90$ :: That is everyone surveyed. ::: Added every cell in the table.
+~plan Music is a column, so add the numbers under that heading.
 >> $14 + 31 = 45$ || Add both values in the music column.
+~rule Two-way table totals | one column total
+~check Everyone is $90$, and the art column holds the other $45$.
 ?? 14+31==45
 @@mcq 4 | Choose a display
 Which display best shows how the temperature changes over one week?
 * a line graph :: It joins values in time order.
-- a circle graph :: It shows parts of a whole.
-- a histogram :: It groups numbers into intervals and loses the order of the days.
-- a two-way table :: It counts two categories.
+- a circle graph :: It shows parts of a whole. ::: Chose a graph of shares for values that are not shares.
+- a histogram :: It groups numbers into intervals and loses the order of the days. ::: Chose a graph that groups values and drops the dates.
+- a two-way table :: It counts two categories. ::: Chose a table meant for counting two categories.
+~plan The data are one temperature for each day, and the order of the days matters.
 >> [[plot 0 8 0 40 | seg 1,28 2,30 | seg 2,30 3,27 | seg 3,27 4,31 | seg 4,31 5,33 | seg 5,33 6,32 | seg 6,32 7,29 | xl day | yl temperature (°C)]] || A line graph shows rises and falls.
 >> Data that change over time suit a line graph || Match the display to the data.
+~rule Choosing a display | a week of temperatures
+~check Each day of the week appears once, from left to right.
 @@frq 1 | On-level | Screen time and sleep
 Six students record their hours of screen time and of sleep one night.
 
@@ -45,13 +57,19 @@ Six students record their hours of screen time and of sleep one night.
 | Sleep $y$ (h) ¦ 9.5 ¦ 9 ¦ 8.5 ¦ 8 ¦ 7 ¦ 6.5
 
 (a) [2] Make a scatter plot of the data.
+~plan Screen time goes on the horizontal axis, sleep on the vertical axis. Then plot one point per student.
 >> Label the axes: screen time across and sleep up || Choose a scale that fits all the values. || M1
 >> [[plot 0 7 0 11 | dots 1,9.5 2,9 3,8.5 4,8 5,7 6,6.5 | xl screen time (h) | yl sleep (h)]] || Plot the six points. || A1
+~skip rule: these set up and plot
+~check There are six columns in the table and six points on the plot.
 = Six points falling from left to right
 ?? 9.5>6.5
 (b) [2] Describe the relationship between screen time and sleep.
+~plan Read the points from left to right.
 >> As screen time goes up, sleep goes down || Compare how the two values change. || M1
 >> Negative, linear association || Name the direction and the shape. || A1
+~rule Association | the negative case
+~check Sleep drops by $3$ hours as screen time goes from $1$ to $6$ hours.
 = Negative linear association
 ?? 6.5<9.5
 @@frq 2 | On-level | Write a line of fit
@@ -60,16 +78,26 @@ A line of fit for practice hours $x$ and score $y$ passes through $(2, 50)$ and 
 [[plot 0 10 0 100 | fn 5*x+40 ; 0 9 | pt 2,50 nw (2, 50) | pt 6,70 nw (6, 70) | xl practice (h) | yl score]]
 
 (a) [2] Write the equation of the line.
->> $m = \dfrac{70 - 50}{6 - 2} = 5$ || Find the slope from the two points. || M1
->> $y = 5x + 40$ || Use $50 = 5(2) + b$ to find $b = 40$. || A1
+~plan Find the slope from the two marked points, then work out where the line starts.
+>> Slope $= \dfrac{70 - 50}{6 - 2} = 5$ || Find the slope from the two points. || M1
+~rule Slope | points $(2, 50)$ and $(6, 70)$
+>> $y = 5x + 40$ || The $y$-intercept is $50 - 5(2) = 40$. || A1
+~rule Slope-intercept form | slope $5$, intercept $40$
+~check Putting in $6$ hours gives $70$, the second point.
 = $y = 5x + 40$
 ?? 5*2+40==50 and 5*6+40==70
 (b) [1] Predict the score after $9$ hours of practice.
+~plan Use the line with $9$ hours.
 >> $y = 5(9) + 40 = 85$ || Put $x = 9$ into the equation. || A1
+~skip rule: this substitutes
+~check It is three hours past $(6, 70)$, so $15$ points more.
 = $85$
 ?? 5*9+40==85
 (c) [1] What does the slope mean?
+~plan The slope is the change in score for one more hour.
 >> Each extra hour of practice adds about $5$ points || The slope is the change in score for one hour. || R1
+~rule Slope | rise of $20$ over $4$ hours
+~check Four extra hours took the score from $50$ to $70$.
 = About $5$ more points per hour
 ?? 5*3-5*2==5
 @@frq 3 | On-level | Complete the table
@@ -81,14 +109,22 @@ A class was asked whether they have a pet. Some values are missing.
 | Total ¦ 26 ¦ ¦ 40
 
 (a) [3] Complete the table.
+~plan Fill one missing cell at a time, wherever a row or column has only one gap.
 >> Boys with no pet: $20 - 12 = 8$ || Subtract within the boys' row. || M1
+~rule Two-way table totals | boys total $20$
 >> Girls with a pet: $26 - 12 = 14$ and girls in total: $14 + 6 = 20$ || Use the column total, then the row. || A1
 >> No pet in total: $8 + 6 = 14$ || Add the column. || A1
+~skip rule: these use the same totals rule
+~check The row totals $20 + 20$ and the column totals $26 + 14$ both give $40$.
 = Missing values: $8$, $14$, $20$, $14$
 ?? 20-12==8 and 26-12==14 and 14+6==20 and 26+14==40
 (b) [2] What percent of the girls have a pet?
+~plan The group asked about is the girls, so divide by the number of girls.
 >> $\dfrac{14}{20} = 0.7$ || Divide by the number of girls, not by the whole class. || M1
+~rule Relative frequency | part $14$, group $20$
 >> $70\%$ || Write the fraction as a percent. || A1
+~skip rule: this converts
+~check Each girl is $5\%$ of the group, and there are $14$ with a pet.
 = $70\%$
 ?? R(14,20)*100==70
 @@frq 4 | On-level | A sales graph
@@ -97,14 +133,20 @@ A shop's graph compares its sales with those of another shop.
 [[bars 520 540 | Ours Theirs | from 500 | yl sales]]
 
 (a) [2] Which display would fairly show each shop's sales, and what must its axis do?
+~plan Two shops are two separate amounts, so use bars that start at zero.
 >> A bar graph || The data compare amounts for two groups. || A1
 >> Its axis must start at $0$ || The bar heights then match the amounts. || R1
+~rule Fair bar graph | start the sales axis at $0$
 >> [[bars 520 540 | Ours Theirs | top 600 | yl sales | vals]]
+~check In the fair graph the two bars look nearly the same height.
 = A bar graph starting at $0$
 ?? 540-520==20
 (b) [2] Explain why the graph above is misleading.
+~plan Compare how different the bars look with how different the numbers are.
 >> The axis starts at $500$, not $0$ || Look at the scale. || M1
 >> One bar looks twice as tall although its sales are only about $4\%$ higher || Compare the look with the numbers. || R1
+~rule Percent increase | from $520$ to $540$
+~check Above $500$ the bars show $20$ and $40$.
 = The broken axis exaggerates the difference
 ?? near((540-520)/520*100,4,0.2)
 @@frq 1,2 | Multistage | A growing plant
@@ -113,18 +155,28 @@ A plant's height $y$ cm is measured after $x$ weeks. A line of fit passes throug
 [[plot 0 7 0 28 | fn 3*x+5 ; 0 6 | dots 1,8 2,11.4 3,13.5 4,17.3 5,20 | xl weeks | yl height (cm)]]
 
 (a) [2] Write the equation of the line.
->> $m = \dfrac{20 - 8}{5 - 1} = 3$ || Find the slope from the two points. || M1
->> $y = 3x + 5$ || Use $8 = 3(1) + b$ to find $b = 5$. || A1
+~plan Two points on the line give the slope, and then the intercept.
+>> Slope $= \dfrac{20 - 8}{5 - 1} = 3$ || Find the slope from the two points. || M1
+~rule Slope | points $(1, 8)$ and $(5, 20)$
+>> $y = 3x + 5$ || The $y$-intercept is $8 - 3(1) = 5$. || A1
+~rule Slope-intercept form | slope $3$, intercept $5$
+~check At week $5$ the equation gives $20$ cm.
 = $y = 3x + 5$
 ?? 3*1+5==8 and 3*5+5==20
 (b) [2] What do the slope and the $y$-intercept tell you about the plant?
+~plan The slope is a change per week, and the intercept is the value before any weeks pass.
 >> It grows about $3$ cm each week || Explain the slope. || A1
 >> It was about $5$ cm tall at the start || Explain the value at $x = 0$. || A1
+~rule Slope-intercept form | $3$ is the rate and $5$ the start
+~check After $2$ weeks that gives $11$ cm, near the measured $11.4$ cm.
 = $3$ cm per week, starting near $5$ cm
 ?? 3*0+5==5
 (c) [2] The line predicts $161$ cm after $52$ weeks. Should you trust this? Explain.
+~plan Compare the week asked about with the weeks that were measured.
 >> $52$ weeks is far beyond the data, which stop at $5$ weeks || Compare with the data you have. || M1
 >> No, the plant may not keep growing at the same rate || State why the prediction is weak. || R1
+~rule Line of fit predictions | $52$ is more than ten times $5$
+~check A young plant often slows down as it matures.
 = No
 ?? 3*52+5==161
 @@frq 3,4 | Multistage | Sport and sleep
@@ -135,18 +187,28 @@ A survey asked students whether they play a sport and whether they sleep at leas
 | No sport ¦ 14 ¦ 18 ¦ 32
 
 (a) [2] For each row, find the percent who sleep at least $8$ hours. Round to the nearest percent.
+~plan Each row is its own group, so divide by the row total.
 >> Sport: $\dfrac{36}{48} = 75\%$ || Divide by the row total. || A1
+~rule Relative frequency | $36$ of the $48$ sport students
 >> No sport: $\dfrac{14}{32} \approx 44\%$ || Do the same for the second row. || A1
+~skip rule: the second step repeats the first
+~check Three quarters of $48$ is $36$, and half of $32$ would be $16$.
 = $75\%$ and $44\%$
 ?? R(36,48)==R(3,4) and near(14/32*100,44,0.5)
 (b) [2] Is there an association between playing a sport and sleep? Explain.
+~plan An association shows when the two groups have clearly different percents.
 >> The two percents are very different || Compare the rows. || M1
 >> Yes, students who play a sport are more likely to sleep at least $8$ hours || State the association, not a cause. || R1
+~rule Association and cause | say "more likely", not "because"
+~check With no association both rows would show about the same percent.
 = Yes
 ?? R(36,48)>R(14,32)
 (c) [2] Name a display to compare the two percents, and say why it suits them.
+~plan Pick a graph that puts two percents side by side.
 >> A bar graph || It shows one bar for each group. || A1
+~rule Fair bar graph | both bars are measured from $0$
 >> The heights can be compared directly || Say what the display makes easy. || R1
 >> [[bars 75 44 | Sport No_sport | yl sleep 8 h or more (%) | top 100 | vals]]
+~check A circle graph would not work, because $75\%$ and $44\%$ are not parts of one total.
 = A bar graph
 ?? 75>44
