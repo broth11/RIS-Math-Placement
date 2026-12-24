@@ -4,78 +4,111 @@ The graph of $y = x^2 - 2x - 8$ is shown. The solutions of $x^2 - 2x - 8 = 0$ ar
 [[plot -5 7 -10 6 | grid | 1,-2,-8]]
 
 * $x = -2$ and $x = 4$ :: The graph crosses the $x$-axis there.
-- $x = 2$ and $x = -4$ :: The signs are swapped.
-- $x = -8$ :: That is the $y$-intercept.
-- $x = 1$ :: That is the axis of symmetry.
+- $x = 2$ and $x = -4$ :: The signs are swapped. ::: Changed both signs, but the graph crosses at $4$ on the right and $-2$ on the left.
+- $x = -8$ :: That is the $y$-intercept. ::: That is the height where the curve meets the $y$-axis.
+- $x = 1$ :: That is the axis of symmetry. ::: That is the $x$-value halfway between the two solutions.
+~plan The solutions of the equation are where the graph has height $0$.
 >> [[plot -5 7 -10 6 | grid | 1,-2,-8 | pt -2,0 nw (−2, 0) | pt 4,0 ne (4, 0)]] || Read the x-intercepts.
+>> $y = 0$ at $x = -2$ and at $x = 4$ || These are the two places on the axis.
+~rule Zeros of a function | the curve meets the axis at $-2$ and $4$
+~check Substituting $4$ gives $16 - 8 - 8$, and substituting $-2$ gives $4 + 4 - 8$, both zero.
 ?? 4-8*0==4 and (-2)**2+4-8==0 and 16-8-8==0
 @@mcq 2 | Square roots
 The solutions of $x^2 = 81$ are
 * $x = 9$ and $x = -9$ :: Both numbers have a square of $81$.
-- $x = 9$ only :: $(-9)^2$ is also $81$.
-- $x = 40.5$ :: Take the square root. Do not halve.
-- there are none :: $81$ is positive, so there are two.
+- $x = 9$ only :: $(-9)^2$ is also $81$. ::: Forgot that a negative number squared is positive.
+- $x = 40.5$ :: Take the square root. Do not halve. ::: Divided by $2$ as though the square meant times two.
+- there are none :: $81$ is positive, so there are two. ::: Mixed up this equation with $x^2 = -81$.
+~plan Two numbers, one positive and one negative, have the same square.
 >> $x = \pm\sqrt{81} = \pm 9$ || Take both square roots.
+~rule Solving with even powers | $81$ is greater than $0$
+~check Multiplying $-9$ by itself gives $81$, so the negative root is genuine.
 ?? 9**2==81 and (-9)**2==81
 @@mcq 3 | Complete the square
 Which number must be added to $x^2 + 14x$ to make a perfect square trinomial?
 * $49$ :: $\left(\dfrac{14}{2}\right)^2 = 49$.
-- $14$ :: Halve the coefficient of $x$, then square.
-- $7$ :: Square the $7$.
-- $196$ :: Halve $14$ before you square.
+- $14$ :: Halve the coefficient of $x$, then square. ::: Added the coefficient as it stands.
+- $7$ :: Square the $7$. ::: Stopped after halving, before squaring.
+- $196$ :: Halve $14$ before you square. ::: Squared $14$ without halving it.
+~plan Halve the coefficient of $x$, then square that half.
 >> $\left(\dfrac{14}{2}\right)^2 = 7^2 = 49$ || Halve $14$ and square the result.
+~rule Completing the square | the number on $x$ is $14$
+~check Expanding $(x + 7)^2$ gives back $x^2 + 14x + 49$.
 ?? expand((x+7)**2-(x**2+14*x+49))==0
 @@mcq 4 | The discriminant
 How many real solutions does $x^2 + 2x + 7 = 0$ have?
 * none :: $b^2 - 4ac = -24$, which is negative.
-- one :: That needs $b^2 - 4ac = 0$.
-- two :: That needs $b^2 - 4ac > 0$.
-- three :: A quadratic has at most two.
+- one :: That needs $b^2 - 4ac = 0$. ::: A repeated root needs the discriminant to be exactly $0$.
+- two :: That needs $b^2 - 4ac > 0$. ::: A positive discriminant would be needed, and this one is $-24$.
+- three :: A quadratic has at most two. ::: A quadratic never has three roots.
+~plan Find the sign of the discriminant. No solving is needed.
 >> $b^2 - 4ac = 2^2 - 4(1)(7) = -24$ || Substitute $a = 1$, $b = 2$ and $c = 7$.
+~rule Discriminant test | the value is negative
+~check The function equals $(x + 1)^2 + 6$, which is never below $6$.
 ?? 4-28==-24
 @@mcq 5 | Count the meetings
 How many solutions does the system $y = x^2$ and $y = 2x - 1$ have?
 * exactly one :: $x^2 - 2x + 1 = 0$ has a repeated root.
-- two :: The line only touches the parabola.
-- none :: The two graphs meet at $(1, 1)$.
-- infinitely many :: A line and a parabola meet at most twice.
+- two :: The line only touches the parabola. ::: A second point would need a second, different root.
+- none :: The two graphs meet at $(1, 1)$. ::: The point $(1, 1)$ satisfies both equations, so they do meet.
+- infinitely many :: A line and a parabola meet at most twice. ::: A curve and a line share endless points only if they are the same graph.
+~plan Set the two expressions equal and count the different roots.
 >> $x^2 = 2x - 1$, so $(x - 1)^2 = 0$ || Set the two expressions equal.
+~rule Substitution | $x^2$ and $2x - 1$ are both $y$
 >> [[plot -3 4 -2 8 | 1,0,0 | line 2,-1 | pt 1,1 e (1, 1)]] || The line touches the parabola once.
+~check The difference $x^2 - (2x - 1)$ is a perfect square, so it vanishes only once.
 ?? expand((x-1)**2-(x**2-2*x+1))==0
 @@frq 1 | Basic | Solve by graphing
 (a) [3] Solve $x^2 + 2x - 3 = 0$ by graphing.
+~plan A few key points draw the parabola, and its crossings give the solutions.
 >> Axis $x = -1$, vertex $(-1, -4)$, $y$-intercept $-3$ || Find the key points of $y = x^2 + 2x - 3$. || M1
+~rule Axis of symmetry | $a = 1$, $b = 2$
 >> [[plot -5 4 -5 6 | grid | 1,2,-3 | pt -3,0 nw (−3, 0) | pt 1,0 ne (1, 0) | pt -1,-4 s (−1, −4)]] || Draw the parabola. || A1
 >> $x = -3$ and $x = 1$ || Read the $x$-intercepts. || A1
+~rule Zeros of a function | the crossings solve the equation
+~check Factored, $(x + 3)(x - 1)$ expands to the same expression.
 = $x = -3$ and $x = 1$
 ?? 9-6-3==0 and 1+2-3==0
 @@frq 2 | On-level | Undo the square
 (a) [3] Solve $2(x - 3)^2 = 50$.
+~plan Clear the $2$ so that the squared bracket stands alone.
 >> $(x - 3)^2 = 25$ || Divide both sides by $2$. || M1
 >> $x - 3 = \pm 5$ || Take both square roots. || M1
+~rule Solving with even powers | the bracket is the squared quantity
 >> $x = 8$ or $x = -2$ || Add $3$. || A1
+~check Each answer sits $5$ away from $3$ on the number line.
 = $x = 8$ or $x = -2$
 ?? 2*25==50
 @@frq 3 | On-level | Make a square
 (a) [3] Solve $x^2 + 10x = 11$ by completing the square.
+~plan The number on $x^2$ is already $1$, so add the square of half of $10$.
 >> $x^2 + 10x + 25 = 11 + 25$ || Add the square of half of $10$ to both sides. || M1
+~rule Completing the square | the number on $x$ is $10$
 >> $(x + 5)^2 = 36$ || Write the left side as a square. || M1
 >> $x = 1$ or $x = -11$ || Take both square roots and subtract $5$. || A1
+~check Going back with $x = -11$, the left side is $121 - 110 = 11$.
 = $x = 1$ or $x = -11$
 ?? 1+10==11 and 121-110==11
 @@frq 4 | On-level | Use the formula
 (a) [3] Solve $2x^2 - 5x - 1 = 0$. Give answers to two decimal places.
+~plan The answers are asked as decimals, so the formula is the right tool.
 >> $x = \dfrac{-(-5) \pm \sqrt{(-5)^2 - 4(2)(-1)}}{2(2)}$ || Substitute $a = 2$, $b = -5$ and $c = -1$ into the formula. || M1
+~rule Quadratic formula | $a = 2$, $b = -5$, $c = -1$
 >> $x = \dfrac{5 \pm \sqrt{33}}{4}$ || Simplify under the root. || A1
 >> $x = 2.69$ or $x = -0.19$ || Work out both values. || A1
+~check The two answers add to $2.5$, which is $5$ divided by $2$.
 = $x = 2.69$ or $x = -0.19$
 ?? near(((5+sqrt(33))/4).evalf(),2.69) and near(((5-sqrt(33))/4).evalf(),-0.186)
 @@frq 5 | On-level | Where they meet
 (a) [3] Solve the system $y = x^2 - 4$ and $y = 3x$.
+~plan Set the curve equal to the line, factor, then attach a $y$ to each $x$.
 >> $x^2 - 3x - 4 = 0$ || Set the two expressions equal and make one side zero. || M1
+~rule Substitution | $x^2 - 4 = 3x$
 >> $x = 4$ or $x = -1$ || Factor as $(x - 4)(x + 1)$. || A1
+~rule Zero product property | one bracket must be $0$
 >> $(4, 12)$ and $(-1, -3)$ || Put each $x$ into $y = 3x$. || A1
 >> [[plot -5 6 -6 16 | 1,0,-4 | line 3,0 | pt 4,12 w (4, 12) | pt -1,-3 e (−1, −3)]]
+~check Both points fit the curve too, because $16 - 4 = 12$ and $1 - 4 = -3$.
 = $(4, 12)$ and $(-1, -3)$
 ?? 16-4==12 and 1-4==-3
 @@frq 1,4 | Multistage | A thrown ball
@@ -84,18 +117,27 @@ The height in meters of a ball after $t$ seconds is $h = -5t^2 + 10t + 15$.
 [[plot 0 4 0 25 | fn -5*x^2+10*x+15 ; 0 3 | xl t (s) | yl h (m)]]
 
 (a) [2] When does the ball hit the ground?
+~plan Ground level is $h = 0$, and a common factor makes the equation easy.
 >> $-5(t - 3)(t + 1) = 0$ || Set $h = 0$ and factor. || M1
+~rule Zero product property | $t = 3$ or $t = -1$
 >> $t = 3$ s || Time cannot be negative. || A1
+~check Substituting $t = 3$ gives $-45 + 30 + 15$, which is $0$.
 = After $3$ s
 ?? -45+30+15==0
 (b) [2] Find the greatest height.
->> $t = -\dfrac{b}{2a} = -\dfrac{10}{2(-5)} = 1$ || Find the axis of symmetry. || M1
+~plan The highest point is the vertex, found from the axis.
+>> $t = -\dfrac{10}{2(-5)} = 1$ || Find the axis of symmetry. || M1
+~rule Axis of symmetry | $a = -5$, $b = 10$
 >> $h = -5 + 10 + 15 = 20$ m || Put $t = 1$ into the function. || A1
+~check The roots $-1$ and $3$ of the height are centered on $1$.
 = $20$ m
 ?? -5+10+15==20
 (c) [2] When is the ball $10$ m high? Round to two decimal places.
+~plan Set the height to $10$ and tidy the equation before using the formula.
 >> $t^2 - 2t - 1 = 0$, so $t = \dfrac{2 \pm \sqrt{8}}{2}$ || Set $h = 10$, divide by $-5$ and use the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = -2$, $c = -1$
 >> $t = 2.41$ s || Reject the negative value. || A1
+~check Putting $2.41$ back gives a height within a few centimeters of $10$ m.
 = After $2.41$ s
 ?? near((1+sqrt(2)).evalf(),2.41,0.005)
 @@frq 3,2 | Multistage | A garden bed
@@ -104,17 +146,27 @@ A rectangular bed is $x$ m wide and $(x + 6)$ m long. Its area is $40$ m².
 [[geo auto 300 170 | poly 0,0 10,0 10,4 0,4 | side 10,0 0,0 x + 6 | side 10,4 10,0 x | name 5,2 40 m²]]
 
 (a) [2] Write an equation for $x$.
+~plan A rectangle's area is width times length, so write both using $x$.
 >> $x(x + 6) = 40$ || Area is width times length. || M1
+~rule Area of a rectangle | the width is $x$ and the length is $x + 6$
 >> $x^2 + 6x = 40$ || Expand the bracket. || A1
+~rule Distributive property | $x$ multiplies both terms
+~check A width of $4$ and a length of $10$ do give $40$.
 = $x^2 + 6x = 40$
 ?? 4*10==40
 (b) [3] Solve the equation by completing the square.
+~plan Add the corner that makes the left side a square.
 >> $x^2 + 6x + 9 = 49$ || Add $9$ to both sides. || M1
+~rule Completing the square | the number on $x$ is $6$
 >> $x + 3 = \pm 7$ || Take both square roots. || M1
 >> $x = 4$ or $x = -10$ || Subtract $3$. || A1
+~check The two roots sum to $-6$, as the coefficient predicts.
 = $x = 4$ or $x = -10$
 ?? 16+24==40 and 100-60==40
 (c) [1] Give the dimensions of the bed.
+~plan A length must be positive, so only one root can be used.
 >> $4$ m by $10$ m, since a length cannot be negative || Reject $-10$. || A1
+~skip rule: choosing the root that makes sense
+~check The longer side exceeds the shorter by $6$ m, as the question states.
 = $4$ m by $10$ m
 ?? 4*10==40
