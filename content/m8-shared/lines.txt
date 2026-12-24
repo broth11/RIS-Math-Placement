@@ -2,40 +2,55 @@
 @@mcq Key idea
 Which point is on the graph of $y = 2x - 3$?
 * $(4, 5)$ :: $2(4) - 3 = 5$.
-- $(5, 4)$ :: The coordinates are reversed. $x = 5$ gives $y = 7$.
-- $(0, 3)$ :: $x = 0$ gives $y = -3$.
-- $(-1, -1)$ :: $x = -1$ gives $y = -5$.
+- $(5, 4)$ :: The coordinates are reversed. $x = 5$ gives $y = 7$. ::: Read the pair as $(y, x)$.
+- $(0, 3)$ :: $x = 0$ gives $y = -3$. ::: Took the constant as positive.
+- $(-1, -1)$ :: $x = -1$ gives $y = -5$. ::: Lost track of the signs after substituting.
+~plan A point is on a graph when its two coordinates make the equation true.
 >> [[plot -2 7 -5 8 | grid | line 2,-3 | pt 4,5 w (4, 5)]]
 >> $x = 4$: $y = 2(4) - 3 = 5$ || Substitute the $x$-value and compare with the $y$-value.
+~skip rule: this substitutes into the equation
+~check The other three pairs give a different $y$ from the one listed.
 ?? 2*4-3==5
 @@mcq Definition
 What does the graph of $x = -2$ look like?
 * A vertical line through $(-2, 0)$ :: Every point on it has $x = -2$.
-- A horizontal line through $(0, -2)$ :: That is $y = -2$.
-- A line through the origin with slope $-2$ :: That is $y = -2x$.
-- A single point $(-2, 0)$ :: The equation allows any value of $y$.
+- A horizontal line through $(0, -2)$ :: That is $y = -2$. ::: Swapped the roles of $x$ and $y$.
+- A line through the origin with slope $-2$ :: That is $y = -2x$. ::: Took a number in the equation to be a slope.
+- A single point $(-2, 0)$ :: The equation allows any value of $y$. ::: Thought an equation in one letter names one point.
+~plan The equation fixes one coordinate and says nothing about the other. Ask which points are allowed.
 >> [[plot -6 6 -4.5 4.5 | grid | vl -2 | pt -2,0 nw (−2, 0)]] || Every point with x = −2 is on this vertical line.
 >> $x$ is always $-2$, $y$ can be any number || Read what the equation fixes.
+~skip rule: this reads the meaning of the equation
+~check The points $(-2, 0)$, $(-2, 3)$ and $(-2, -5)$ all stack above one another.
 @@mcq Common mistake
 To graph $y = -x + 4$, a student plots $(0, 4)$ and $(1, 5)$. What is wrong?
 * At $x = 1$, $y$ should be $3$ :: $-1 + 4 = 3$.
-- $(0, 4)$ should be $(0, -4)$ :: $-0 + 4 = 4$.
-- Two points are not enough to draw a line :: Two correct points are enough.
-- Nothing is wrong :: $-1 + 4$ is not $5$.
+- $(0, 4)$ should be $(0, -4)$ :: $-0 + 4 = 4$. ::: Changed the sign of a point that was already right.
+- Two points are not enough to draw a line :: Two correct points are enough. ::: Thought a straight line needs a third point to exist.
+- Nothing is wrong :: $-1 + 4$ is not $5$. ::: Did not test the second point.
+~plan Test each of the student's points in the equation.
 >> [[plot -2 6 -1 6 | grid | line -1,4 | pt 0,4 ne (0, 4) | pt 1,3 ne (1, 3)]]
 >> $y = -(1) + 4 = 3$ || Substitute $x = 1$.
 >> The second point is $(1, 3)$ || Plot the corrected point.
+~skip rule: this substitutes into the equation
+~check The slope is $-1$, so one step right must go one down, from $4$ to $3$.
 ?? -1+4==3
 @@frq Basic | Make a table
 For $y = 2x + 1$:
 (a) [2] Find $y$ when $x = -1$, $0$ and $2$.
+~plan Each value of $x$ goes into the equation and produces one value of $y$.
 >> $y = 2(-1) + 1 = -1$ and $y = 2(0) + 1 = 1$ || Substitute each value of $x$. || M1
 >> $y = 2(2) + 1 = 5$ || Do the same for $x = 2$. || A1
+~skip rule: this substitutes values
+~check Going from $x = 0$ to $x = 2$ adds $4$, two steps of $2$.
 = $-1$, $1$ and $5$
 ?? [2*(-1)+1, 1, 2*2+1]==[-1,1,5]
 (b) [1] Is the point $(3, 6)$ on the line? Explain.
+~plan Find the height of the line at $x = 3$ and compare it with the point.
 >> $2(3) + 1 = 7 \ne 6$, so no || Substitute $x = 3$ and compare with $6$. || R1
 >> [[plot -3 6 -3 9 | grid | line 2,1 | dots -1,-1 0,1 2,5 | pt 3,6 se (3, 6)]] || (3, 6) is just below the line. The line passes through (3, 7).
+~skip rule: this substitutes into the equation
+~check The point sits $1$ unit below the line.
 = No
 ?? 2*3+1!=6
 @@frq On-level | Read a graph
@@ -44,13 +59,19 @@ The graph shows a line.
 [[plot -4 6 -4 8 | grid | 2,-2 | @ 0,-2 3,4]]
 
 (a) [2] Which equation matches the graph: $y = 2x - 2$, $y = x - 2$ or $y = -2x + 2$? Explain.
+~plan Take two clear points from the graph. The right equation must work for both of them.
 >> Points $(0, -2)$ and $(3, 4)$ || Read two points from the graph. || M1
 >> $y = 2x - 2$, because $2(3) - 2 = 4$ and $2(0) - 2 = -2$ || Check both points in the equation. || A1
+~skip rule: this tests points in an equation
+~check The other two choices give $1$ and $-4$ at $x = 3$, not $4$.
 = $y = 2x - 2$
 ?? 2*3-2==4
 (b) [2] Find the value of $x$ where the line crosses the $x$-axis.
+~plan Every point on the $x$-axis has height zero, so set $y$ to $0$.
 >> $0 = 2x - 2$ || On the $x$-axis, $y = 0$. || M1
 >> $x = 1$ || Add $2$ to both sides, then divide by $2$. || A1
+~skip rule: this solves for an intercept
+~check The graph crosses the axis halfway between $0$ and $2$.
 = $x = 1$
 ?? 2*1-2==0
 
@@ -58,40 +79,55 @@ The graph shows a line.
 @@mcq Definition
 The slope of a line is
 * the change in $y$ divided by the change in $x$ :: Rise over run.
-- the change in $x$ divided by the change in $y$ :: This is run over rise.
-- the point where the line crosses the $y$-axis :: That is the $y$-intercept.
-- the change in $y$ plus the change in $x$ :: Slope is a ratio, not a sum.
->> [[plot -1 7 -1 6 | grid | line 0.6,1 | slope 0,1 5,4]] || Here the slope is 3 ÷ 5.
->> $m = \dfrac{y_2 - y_1}{x_2 - x_1}$ || Recall the slope formula.
+- the change in $x$ divided by the change in $y$ :: This is run over rise. ::: Turned the ratio upside down.
+- the point where the line crosses the $y$-axis :: That is the $y$-intercept. ::: Described one point, not how steep the line is.
+- the change in $y$ plus the change in $x$ :: Slope is a ratio, not a sum. ::: Added the changes instead of comparing them.
+~plan Slope measures steepness: how far up for each step across.
+>> [[plot -1 7 -1 6 | grid | line 0.6,1 | slope 0,1 5,4 | tag 2.5,2.5 nw m = 0.6]] || Here the slope is 3 ÷ 5.
+>> $m = \dfrac{y_2 - y_1}{x_2 - x_1}$ || Let $m$ be the slope, the change in $y$ over the change in $x$.
+~rule Slope
+~check A flat line has no change on top, and its steepness is indeed zero.
 @@mcq Common mistake
 For $(2, 3)$ and $(6, 11)$ a student writes $m = \dfrac{6 - 2}{11 - 3} = \dfrac12$. What is wrong?
 * The fraction is upside down :: The change in $y$ goes on top: $\dfrac{8}{4} = 2$.
-- The points must be swapped :: Either order works if it is used for both top and bottom.
-- Slope uses a sum, not a difference :: It uses differences.
-- Nothing is wrong :: The change in $y$ is $8$, not $4$.
+- The points must be swapped :: Either order works if it is used for both top and bottom. ::: Thought the order of the points decides the answer.
+- Slope uses a sum, not a difference :: It uses differences. ::: Added coordinates, which is not how change is measured.
+- Nothing is wrong :: The change in $y$ is $8$, not $4$. ::: Computed the right numbers but put the run on top.
+~plan Work out how much each coordinate changes, then see where the student put them.
 >> [[plot 0 8 0 13 | line 2,-1 | slope 2,3 6,11 | pt 2,3 nw (2, 3) | pt 6,11 nw (6, 11)]] || The rise is 8 and the run is 4, so the slope is 2.
->> $m = \dfrac{11 - 3}{6 - 2} = 2$ || Put the change in $y$ on top.
+>> $m = \dfrac{11 - 3}{6 - 2} = 2$ || Let $m$ be the slope, with the change in $y$ on top.
+~rule Slope | the points $(2, 3)$ and $(6, 11)$
+~check From $(2, 3)$, going $4$ right at slope $2$ rises $8$, reaching $11$.
 ?? (11-3)/(6-2)==2
 @@mcq Key idea
 Which line has slope $0$?
 * $y = 4$ :: It is horizontal, so $y$ never changes.
-- $x = 4$ :: A vertical line has no slope (undefined).
-- $y = x$ :: Its slope is $1$.
-- $y = 4x$ :: Its slope is $4$.
+- $x = 4$ :: A vertical line has no slope (undefined). ::: Confused a vertical line with a horizontal one.
+- $y = x$ :: Its slope is $1$. ::: Chose the line through the origin that rises one for one.
+- $y = 4x$ :: Its slope is $4$. ::: Took the $4$ as making the line flat.
+~plan A slope of zero means no rise at all. Which line stays level?
 >> [[plot -6 6 -2 7 | grid | line 0,4 | tag 3,4 n y = 4]] || A horizontal line does not rise, so its slope is 0.
 >> $y = 4$ has the same $y$ everywhere || The change in $y$ is $0$, so the slope is $0$.
+~rule Slope | the top of the fraction is $0$
+~check Two of its points, $(0, 4)$ and $(5, 4)$, are at the same height.
 @@frq Basic | From two points
 Find the slope of the line through each pair of points.
 (a) [2] $(1, 2)$ and $(5, 14)$
->> $m = \dfrac{14 - 2}{5 - 1}$ || Use the change in $y$ over the change in $x$. || M1
+~plan Compare how far the second point is above the first with how far it is to the right.
+>> $m = \dfrac{14 - 2}{5 - 1}$ || Let $m$ be the slope, change in $y$ over change in $x$. || M1
+~rule Slope | the points $(1, 2)$ and $(5, 14)$
 >> $m = 3$ || Divide $12$ by $4$. || A1
->> [[plot 0 7 0 16 | line 3,-1 | slope 1,2 5,14 | pt 1,2 w (1, 2) | pt 5,14 w (5, 14)]]
+>> [[plot 0 7 0 16 | line 3,-1 | slope 1,2 5,14 | pt 1,2 w (1, 2) | pt 5,14 w (5, 14) | tag 4,11 w m = 3]]
+~check Four steps of $3$ from a height of $2$ reach $14$.
 = $3$
 ?? (14-2)/(5-1)==3
 (b) [2] $(-3, 5)$ and $(1, -3)$
->> $m = \dfrac{-3 - 5}{1 - (-3)}$ || Subtract in the same order on top and bottom. || M1
+~plan The line may fall, so keep the signs and subtract in the same order twice.
+>> $m = \dfrac{-3 - 5}{1 - (-3)}$ || Let $m$ be the slope, and take the second point minus the first. || M1
+~rule Slope | the points $(-3, 5)$ and $(1, -3)$
 >> $m = \dfrac{-8}{4} = -2$ || Carry out the division. || A1
 >> [[plot -5 3 -5 7 | grid | line -2,-1 | slope -3,5 1,-3 | pt -3,5 e (−3, 5) | pt 1,-3 e (1, −3)]] || The line falls 8 units over a run of 4.
+~check A negative result suits a line that drops from left to right.
 = $-2$
 ?? (-3-5)/(1+3)==-2
 @@frq On-level | Slope from a graph
@@ -99,15 +135,21 @@ Find the slope of the line through each pair of points.
 [[plot -2 8 -2 8 | grid | 0.5,2 | @ 0,2 4,4]]
 
 (a) [2] Find the slope of the line.
+~plan Choose two points where the line passes exactly through grid corners.
 >> Points $(0, 2)$ and $(4, 4)$ || Read two points on grid corners. || M1
->> $m = \dfrac{4 - 2}{4 - 0} = \dfrac12$ || Divide the rise by the run. || A1
+>> $\dfrac{4 - 2}{4 - 0} = \dfrac12$ || Divide the rise by the run. || A1
+~rule Slope | rise $2$ over run $4$
+~check The line climbs gently, one up for every two across.
 = $\dfrac12$
 ?? R(4-2,4)==R(1,2)
 (b) [2] A ramp rises $2$ m over a run of $10$ m. A second ramp rises $1.5$ m over a run of $6$ m. Which is steeper?
 
 [[geo auto 340 120 | poly 0,0 10,0 10,2 | poly 14,0 20,0 20,1.5 | side 10,0 0,0 10 m | side 10,2 10,0 2 m | side 20,0 14,0 6 m | side 20,1.5 20,0 1.5 m]]
+~plan Steepness compares rise with run, so a shorter ramp can still be steeper.
 >> $\dfrac{2}{10} = 0.2$ and $\dfrac{1.5}{6} = 0.25$ || Find each slope as rise over run. || M1
+~rule Slope | $2$ over $10$, and $1.5$ over $6$
 >> The second ramp is steeper, because $0.25 > 0.2$ || Compare the two slopes. || R1
+~check Over a shared run of $30$ m they would rise $6$ m and $7.5$ m.
 = The second ramp
 ?? 1.5/6 > 2/10
 
@@ -115,51 +157,72 @@ Find the slope of the line through each pair of points.
 @@mcq Definition
 In $y = mx + b$, what is $b$?
 * The $y$-intercept :: The value of $y$ when $x = 0$.
-- The slope :: The slope is $m$.
-- The $x$-intercept :: That is where $y = 0$.
-- The change in $y$ :: The change in $y$ per step is $m$.
+- The slope :: The slope is $m$. ::: Named the number that multiplies $x$.
+- The $x$-intercept :: That is where $y = 0$. ::: Confused the two intercepts.
+- The change in $y$ :: The change in $y$ per step is $m$. ::: Described the slope instead of the constant.
+~plan Put $x = 0$ into the equation and see what is left.
 >> $x = 0$ gives $y = m(0) + b = b$ || Substitute $x = 0$.
+~rule Slope-intercept form | $b$ is the constant term
+~check In $y = 2x + 7$ the graph crosses the vertical axis at $7$.
 @@mcq Key idea
 What are the slope and $y$-intercept of $y = -3x + 5$?
 * Slope $-3$, $y$-intercept $5$ :: Read $m$ and $b$ from $y = mx + b$.
-- Slope $5$, $y$-intercept $-3$ :: The two numbers are swapped.
-- Slope $3$, $y$-intercept $5$ :: The minus sign belongs to the slope.
-- Slope $-3$, $y$-intercept $-5$ :: The sign of $5$ is positive.
+- Slope $5$, $y$-intercept $-3$ :: The two numbers are swapped. ::: Swapped the slope with the intercept.
+- Slope $3$, $y$-intercept $5$ :: The minus sign belongs to the slope. ::: Dropped the sign in front of the $x$ term.
+- Slope $-3$, $y$-intercept $-5$ :: The sign of $5$ is positive. ::: Attached the minus sign to both numbers.
+~plan Match the equation with $y = mx + b$, keeping each number with its sign.
 >> [[plot -3 5 -4 8 | grid | line -3,5 | slope 0,5 2,-1 | pt 0,5 ne (0, 5)]]
->> $m = -3$, $b = 5$ || Compare with $y = mx + b$.
+>> $m = -3$, $b = 5$ || Compare the equation with the general form.
+~rule Slope-intercept form | $-3$ multiplies $x$, and $5$ stands alone
+~check At $x = 1$ the value is $2$, which is $3$ below $5$.
 @@mcq First step
 To graph $y = 2x - 4$ from the equation, what should you plot first?
 * The point $(0, -4)$ :: The $y$-intercept is the easiest start, then use the slope.
-- The point $(-4, 0)$ :: $-4$ is the $y$-intercept, not the $x$-intercept.
-- The point $(2, 0)$ first, then use slope $-4$ :: The slope is $2$, not $-4$.
-- The point $(0, 2)$ :: $2$ is the slope.
->> [[plot -3 6 -5 4 | grid | line 2,-4 | pt 0,-4 se (0, −4) | guide 0,-4 1,-4 | guide 1,-4 1,-2 | pt 1,-2 e (1, −2)]] || Start at (0, −4). The slope tells you to go 1 right and 2 up.
->> $b = -4$, so plot $(0, -4)$ || Start at the $y$-intercept.
+- The point $(-4, 0)$ :: $-4$ is the $y$-intercept, not the $x$-intercept. ::: Placed the intercept on the wrong axis.
+- The point $(2, 0)$ first, then use slope $-4$ :: The slope is $2$, not $-4$. ::: Used the two numbers the wrong way round.
+- The point $(0, 2)$ :: $2$ is the slope. ::: Plotted the slope as if it were a height.
+~plan Start from the point that can be read straight off the equation.
+>> [[plot -3 6 -5 4 | grid | line 2,-4 | pt 0,-4 se (0, −4) | guide 0,-4 1,-4 | guide 1,-4 1,-2 | pt 1,-2 e (1, −2) | tag -1,-4 n b = −4]] || Start at (0, −4). The slope tells you to go 1 right and 2 up.
+>> $b = -4$, so plot $(0, -4)$ || Let $b$ be the $y$-intercept, and start there.
+~rule Slope-intercept form | $m = 2$, $b = -4$
 >> From there, go right $1$ and up $2$ || Use the slope $2$.
+~check The second point $(1, -2)$ satisfies the equation.
 @@frq Basic | Read the form
 For $y = 4x - 8$:
 (a) [2] State the slope and the $y$-intercept.
+~plan The equation is already in slope-intercept form, so both values can be read off.
 >> Slope $4$ || Read the number in front of $x$. || A1
+~rule Slope-intercept form | $m = 4$, $b = -8$
 >> $y$-intercept $-8$ || Read the constant term with its sign. || A1
+~check At $x = 0$ the equation gives $-8$, and at $x = 1$ it gives $-4$.
 = slope $4$, $y$-intercept $-8$
 ?? (4*0-8)==-8
 (b) [2] Find the $x$-intercept.
+~plan The $x$-intercept is where the line has height zero.
 >> $0 = 4x - 8$ || Set $y = 0$. || M1
 >> $x = 2$ || Add $8$ to both sides, then divide by $4$. || A1
 >> [[plot -3 5 -10 6 | line 4,-8 | pt 0,-8 se (0, −8) | pt 2,0 se (2, 0)]]
+~skip rule: this solves for an intercept
+~check Substituting, $4(2) - 8 = 0$.
 = $(2, 0)$
 ?? 4*2-8==0
 @@frq On-level | Build the line
 A candle is $24$ cm tall. It burns down $3$ cm each hour.
 (a) [2] Write an equation for the height $h$ cm after $t$ hours.
+~plan The candle's starting height and burning rate are the two numbers a line needs.
 >> Start height $24$, rate $-3$ || The starting value is the $y$-intercept and the rate of change is the slope. || M1
->> $h = -3t + 24$ || Put them in slope-intercept form. || A1
+>> $h = -3t + 24$ || Put them into the form of a line. || A1
+~rule Slope-intercept form | $m = -3$, $b = 24$
+~check After $1$ hour the height is $21$ cm, which is $3$ cm shorter.
 = $h = -3t + 24$
 ?? (-3*0+24)==24
 (b) [2] When is the candle $9$ cm tall?
+~plan The height is known this time and the hours are not. Solve for $t$.
 >> $9 = -3t + 24$ || Substitute $h = 9$. || M1
 >> $t = 5$ hours || Subtract $24$ from both sides, then divide by $-3$. || A1
 >> [[plot 0 10 0 28 | fn 24-3*x ; 0 8 | ha 9 | pt 5,9 ne (5, 9) | xl time (hours) | yl height (cm)]]
+~skip rule: this solves a two-step equation
+~check In $5$ hours it burns $15$ cm, leaving $9$ cm.
 = $5$ hours
 ?? -3*5+24==9
 
@@ -167,56 +230,77 @@ A candle is $24$ cm tall. It burns down $3$ cm each hour.
 @@mcq Key idea
 What is the $x$-intercept of $2x + 3y = 12$?
 * $(6, 0)$ :: Set $y = 0$: $2x = 12$.
-- $(0, 4)$ :: This is the $y$-intercept.
-- $(4, 0)$ :: $12 \div 2 = 6$, not $4$.
-- $(12, 0)$ :: Divide by the coefficient of $x$.
+- $(0, 4)$ :: This is the $y$-intercept. ::: Found where the line meets the other axis.
+- $(4, 0)$ :: $12 \div 2 = 6$, not $4$. ::: Used the coefficient of $y$ to find an $x$ value.
+- $(12, 0)$ :: Divide by the coefficient of $x$. ::: Kept the constant without dividing by anything.
+~plan On the $x$-axis the value of $y$ is zero.
 >> [[plot -2 8 -2 6 | grid | seg -2,5.333 8,-1.333 | pt 6,0 ne (6, 0) | pt 0,4 ne (0, 4)]] || The x-intercept has y = 0. The point (0, 4) is the y-intercept.
 >> $2x + 3(0) = 12$ || Set $y = 0$.
 >> $x = 6$ || Divide both sides by $2$.
+~skip rule: this solves for an intercept
+~check The pair $(6, 0)$ gives $12 + 0 = 12$.
 ?? 2*6==12
 @@mcq First step
 To find the $y$-intercept of $5x - 2y = 10$, what should you do?
 * Set $x = 0$ :: The $y$-axis is where $x = 0$.
-- Set $y = 0$ :: That gives the $x$-intercept.
-- Set $x = y$ :: That finds where the line meets $y = x$.
-- Set $5x = 10$ :: This gives the $x$-intercept.
+- Set $y = 0$ :: That gives the $x$-intercept. ::: Set up the other intercept instead.
+- Set $x = y$ :: That finds where the line meets $y = x$. ::: Chose a condition that has nothing to do with either axis.
+- Set $5x = 10$ :: This gives the $x$-intercept. ::: Solved for the point on the horizontal axis.
+~plan Ask what every point on the $y$-axis has in common.
 >> [[plot -4 6 -7 3 | grid | line 2.5,-5 | pt 0,-5 e (0, −5)]] || Every point on the y-axis has x = 0.
 >> $-2y = 10$ || Set $x = 0$.
 >> $y = -5$ || Divide both sides by $-2$.
+~skip rule: this solves for an intercept
+~check The pair $(0, -5)$ gives $0 - 2(-5) = 10$.
 ?? -2*(-5)==10
 @@mcq Common mistake
 A student rewrites $3x + y = 6$ as $y = 3x + 6$. What is wrong?
 * The slope should be $-3$ :: Subtracting $3x$ from both sides gives $-3x$.
-- The constant should be $-6$ :: $6$ keeps its sign.
-- The $x$ and $y$ should be swapped :: They stay where they are.
-- Nothing is wrong :: Check $x = 1$: $y$ should be $3$, not $9$.
+- The constant should be $-6$ :: $6$ keeps its sign. ::: Changed the sign of a term that did not move.
+- The $x$ and $y$ should be swapped :: They stay where they are. ::: Swapped the letters, which changes the line.
+- Nothing is wrong :: Check $x = 1$: $y$ should be $3$, not $9$. ::: Kept the sign of a term that crossed over.
+~plan Solve for $y$ by moving the $x$ term, and watch its sign.
 >> $y = -3x + 6$ || Subtract $3x$ from both sides.
+~skip rule: this rearranges by subtraction
+~check At $x = 1$, the original gives $y = 3$, as does the corrected line.
 ?? (-3*1+6)==3
 @@frq Basic | Intercepts
 For $4x + 2y = 8$:
 (a) [2] Find both intercepts.
+~plan Each intercept is found by making the other letter zero.
 >> $y = 0$: $4x = 8$, so $x = 2$ || Set $y = 0$ to find the $x$-intercept. || A1
 >> $x = 0$: $2y = 8$, so $y = 4$ || Set $x = 0$ to find the $y$-intercept. || A1
+~skip rule: this solves for intercepts
+~check Both $(2, 0)$ and $(0, 4)$ give a left side of $8$.
 = $(2, 0)$ and $(0, 4)$
 ?? 4*2==8 and 2*4==8
 (b) [2] Write the equation in slope-intercept form.
+~plan Get $y$ alone on one side. The other side then shows slope and intercept.
 >> $2y = -4x + 8$ || Subtract $4x$ from both sides. || M1
 >> $y = -2x + 4$ || Divide every term by $2$. || A1
+~rule Slope-intercept form | $m = -2$, $b = 4$
 >> [[plot -3 5 -3 6 | grid | line -2,4 | pt 2,0 ne (2, 0) | pt 0,4 ne (0, 4)]]
+~check The intercept $4$ agrees with part (a).
 = $y = -2x + 4$
 ?? 4*1+2*(-2*1+4)==8
 @@frq On-level | A budget line
 Pens cost $15$ baht and notebooks cost $45$ baht. Nina spends exactly $180$ baht.
 (a) [2] Write an equation using $p$ pens and $n$ notebooks.
+~plan The money comes from two kinds of item. Add the cost of each to get the total spent.
 >> $15p + 45n = 180$ || The pen cost plus the notebook cost is the total. || A1
 >> Also $p + 3n = 12$ || Divide every term by $15$ to simplify the equation. || A1
+~skip rule: the equation comes from the story
+~check For $3$ pens and $3$ notebooks, $45 + 135 = 180$.
 = $15p + 45n = 180$
 ?? 15*3+45*3==180
 (b) [3] Find both intercepts and explain what each means.
+~plan An intercept is a purchase with none of one item.
 >> $n = 0$: $p = 12$ || Set $n = 0$ in $p + 3n = 12$. || M1
 >> $p = 0$: $n = 4$ || Set $p = 0$. || A1
 >> Nina can buy $12$ pens and no notebooks, or $4$ notebooks and no pens || Read each intercept as a purchase. || R1
 >> [[plot 0 14 0 5 | seg 0,4 12,0 | pt 12,0 ne (12, 0) | pt 0,4 ne (0, 4) | dots 3,3 6,2 9,1 | xl pens | yl notebooks]] || Whole numbers of pens and notebooks that cost exactly 180 baht are marked.
+~skip rule: this solves for intercepts
+~check Twelve pens at $15$ baht and four notebooks at $45$ baht each cost $180$ baht.
 = $12$ pens only, or $4$ notebooks only
 ?? 12+0==12 and 0+3*4==12
 
@@ -224,53 +308,79 @@ Pens cost $15$ baht and notebooks cost $45$ baht. Nina spends exactly $180$ baht
 @@mcq Key idea
 A line has slope $2$ and $y$-intercept $-7$. Which is its equation?
 * $y = 2x - 7$ :: $m = 2$, $b = -7$.
-- $y = -7x + 2$ :: The slope and intercept are swapped.
-- $y = 2x + 7$ :: The intercept is negative.
-- $y = -2x - 7$ :: The slope is positive.
+- $y = -7x + 2$ :: The slope and intercept are swapped. ::: Exchanged the slope and the intercept.
+- $y = 2x + 7$ :: The intercept is negative. ::: Lost the sign of the intercept.
+- $y = -2x - 7$ :: The slope is positive. ::: Gave the slope a sign it does not have.
+~plan Each given number has its own place in $y = mx + b$.
 >> $y = mx + b$ with $m = 2$, $b = -7$ || Substitute the values.
+~rule Slope-intercept form | $m = 2$, $b = -7$
+~check At $x = 0$ this gives $-7$, the required intercept.
 @@mcq First step
 To write the line through $(0, 3)$ and $(2, 9)$, what should you find first?
 * The slope :: Then use $(0, 3)$ for the intercept.
-- The $x$-intercept :: It is not needed for this form.
-- The midpoint of the points :: It does not give the slope.
-- The distance between the points :: It does not give the slope.
->> [[plot -2 6 0 12 | line 3,3 | slope 0,3 2,9 | pt 0,3 nw (0, 3) | pt 2,9 nw (2, 9)]]
->> $m = \dfrac{9 - 3}{2 - 0} = 3$ || Find the slope.
+- The $x$-intercept :: It is not needed for this form. ::: Looked for a crossing that the form does not use.
+- The midpoint of the points :: It does not give the slope. ::: Found the middle, which says nothing about steepness.
+- The distance between the points :: It does not give the slope. ::: Measured a length instead of a steepness.
+~plan A line in slope-intercept form needs two numbers. One point already gives one of them.
+>> [[plot -2 6 0 12 | line 3,3 | slope 0,3 2,9 | pt 0,3 nw (0, 3) | pt 2,9 nw (2, 9) | tag 1.2,6.6 nw m = 3]]
+>> $m = \dfrac{9 - 3}{2 - 0} = 3$ || Let $m$ be the slope.
+~rule Slope | the points $(0, 3)$ and $(2, 9)$
 >> $y = 3x + 3$ || The point $(0, 3)$ gives the intercept.
+~rule Slope-intercept form | $m = 3$, $b = 3$
+~check At $x = 2$ the line gives $9$.
 ?? (9-3)/2==3
 @@mcq Common mistake
 A line has slope $4$ and passes through $(1, 6)$. A student writes $y = 4x + 6$. What is wrong?
 * $6$ is not the $y$-intercept :: The point $(1, 6)$ is not on the $y$-axis. $b = 2$.
-- The slope should be $-4$ :: The slope is given as $4$.
-- The equation should be $y = 6x + 4$ :: The slope is $4$.
-- Nothing is wrong :: $x = 1$ would give $y = 10$.
+- The slope should be $-4$ :: The slope is given as $4$. ::: Changed a slope that was given.
+- The equation should be $y = 6x + 4$ :: The slope is $4$. ::: Put the point's height where the slope belongs.
+- Nothing is wrong :: $x = 1$ would give $y = 10$. ::: Did not test the point in the equation.
+~plan The number added at the end is the height at $x = 0$. Is the given point there?
 >> [[plot -2 5 -1 11 | line 4,2 | pt 1,6 nw (1, 6) | pt 0,2 se (0, 2)]] || The line passes through (1, 6), but it crosses the y-axis at (0, 2).
->> $6 = 4(1) + b$, so $b = 2$ || Substitute the point to find $b$.
+>> $6 = 4(1) + b$, so $b = 2$ || Let $b$ be the $y$-intercept, and substitute the point.
+~rule Slope-intercept form | $m = 4$, through $(1, 6)$
+~check With $y = 4x + 2$, $x = 1$ gives $6$.
 ?? 6-4==2
 @@frq Basic | From slope and intercept
 (a) [1] Write the line with slope $-5$ and $y$-intercept $2$.
+~plan Both numbers are given, so place each where it belongs.
 >> $y = -5x + 2$ || Put the values into $y = mx + b$. || A1
+~rule Slope-intercept form | $m = -5$, $b = 2$
+~check At $x = 0$ the value is $2$, and at $x = 1$ it is $-3$.
 = $y = -5x + 2$
 ?? (-5*0+2)==2
 (b) [2] Write the line through $(0, -1)$ and $(3, 8)$.
->> $m = \dfrac{8 - (-1)}{3 - 0} = 3$ || Find the slope. || M1
+~plan One of the points lies on the $y$-axis, so only the slope needs work.
+>> $m = \dfrac{8 - (-1)}{3 - 0} = 3$ || Let $m$ be the slope. || M1
+~rule Slope | the points $(0, -1)$ and $(3, 8)$
 >> $y = 3x - 1$ || The point $(0, -1)$ gives $b = -1$. || A1
+~rule Slope-intercept form | $m = 3$, $b = -1$
 >> [[plot -2 5 -4 10 | line 3,-1 | slope 0,-1 3,8 | pt 0,-1 w (0, −1) | pt 3,8 nw (3, 8)]]
+~check Substituting $x = 3$ gives $8$.
 = $y = 3x - 1$
 ?? 3*3-1==8
 @@frq On-level | Neither point on the axis
 (a) [3] Write the line through $(2, 7)$ and $(5, 16)$ in slope-intercept form.
->> $m = \dfrac{16 - 7}{5 - 2} = 3$ || Find the slope. || M1
->> $7 = 3(2) + b$, so $b = 1$ || Substitute $(2, 7)$ to find the intercept. || M1
+~plan Neither point is on the $y$-axis. Find the slope first, then use a point to find the intercept.
+>> $m = \dfrac{16 - 7}{5 - 2} = 3$ || Let $m$ be the slope. || M1
+~rule Slope | the points $(2, 7)$ and $(5, 16)$
+>> $7 = 3(2) + b$, so $b = 1$ || Let $b$ be the $y$-intercept, and substitute $(2, 7)$. || M1
 >> $y = 3x + 1$ || Write the equation. || A1
->> [[plot 0 8 0 20 | line 3,1 | slope 2,7 5,16 | pt 2,7 nw (2, 7) | pt 5,16 nw (5, 16)]]
+~rule Slope-intercept form | $m = 3$, $b = 1$
+>> [[plot 0 8 0 20 | line 3,1 | slope 2,7 5,16 | pt 2,7 nw (2, 7) | pt 5,16 nw (5, 16) | tag 4,13 nw m = 3 | pt 0,1 e b = 1]]
+~check The unused point agrees: $3(5) + 1 = 16$.
 = $y = 3x + 1$
 ?? 3*5+1==16
 (b) [2] A plant is $11$ cm tall after $2$ weeks and $20$ cm after $5$ weeks. It grows at a constant rate. Write the height $h$ after $w$ weeks.
 
 [[plot 0 8 0 28 | dots 2,11 5,20 | xl weeks | yl height (cm)]]
->> $m = \dfrac{20 - 11}{5 - 2} = 3$ || Find the growth per week. || M1
->> $h = 3w + 5$ || Use $(2, 11)$: $11 = 3(2) + b$, so $b = 5$. || A1
+~plan Steady growth means a line. The two measurements are two points on it.
+>> $m = \dfrac{20 - 11}{5 - 2} = 3$ || Let $m$ be the growth per week. || M1
+~rule Slope | the points $(2, 11)$ and $(5, 20)$
+>> $h = 3w + 5$ || Let $b$ be the starting height. Then $11 = 3(2) + b$ gives $b = 5$. || A1
+~rule Slope-intercept form | $m = 3$, $b = 5$
+>> [[plot 0 8 0 28 | line 3,5 | pt 2,11 se (2, 11) | pt 5,20 se (5, 20) | tag 3,14 nw m = 3 | pt 0,5 se b = 5 | xl weeks | yl height (cm)]] || The line starts at 5 cm and rises 3 cm a week.
+~check At week $5$ the height is $15 + 5 = 20$ cm.
 = $h = 3w + 5$
 ?? 3*5+5==20
 
@@ -278,36 +388,51 @@ A line has slope $4$ and passes through $(1, 6)$. A student writes $y = 4x + 6$.
 @@mcq Definition
 Which is the point-slope form of the line with slope $m$ through $(x_1, y_1)$?
 * $y - y_1 = m(x - x_1)$ :: This is point-slope form.
-- $y + y_1 = m(x + x_1)$ :: The signs are reversed.
-- $y = mx_1 + y_1$ :: This gives one number, not a line.
-- $x - x_1 = m(y - y_1)$ :: $x$ and $y$ are swapped.
->> $\dfrac{y - y_1}{x - x_1} = m$ || The slope between a general point and the known point is $m$.
+- $y + y_1 = m(x + x_1)$ :: The signs are reversed. ::: Added the coordinates instead of subtracting them.
+- $y = mx_1 + y_1$ :: This gives one number, not a line. ::: Multiplied the slope by a coordinate, which leaves no variable.
+- $x - x_1 = m(y - y_1)$ :: $x$ and $y$ are swapped. ::: Put each letter on the wrong side.
+~plan This form says that the slope from the known point to any other point stays the same.
+>> $\dfrac{y - y_1}{x - x_1} = m$ || Write the slope from the known point to a general point, then multiply across.
+~rule Point-slope form
+~check At $(x_1, y_1)$ both sides of the form are zero.
 @@mcq Key idea
 Which line has slope $3$ and passes through $(-2, 5)$?
 * $y - 5 = 3(x + 2)$ :: $x - (-2) = x + 2$.
-- $y - 5 = 3(x - 2)$ :: The $x$-coordinate is $-2$.
-- $y + 5 = 3(x - 2)$ :: Both signs are reversed.
-- $y - 2 = 3(x + 5)$ :: The coordinates are swapped.
+- $y - 5 = 3(x - 2)$ :: The $x$-coordinate is $-2$. ::: Subtracted $2$ although the coordinate is $-2$.
+- $y + 5 = 3(x - 2)$ :: Both signs are reversed. ::: Flipped the signs of both coordinates.
+- $y - 2 = 3(x + 5)$ :: The coordinates are swapped. ::: Placed each coordinate with the wrong letter.
+~plan Substitute the point into the form, and be careful with its negative coordinate.
 >> [[plot -6 4 -2 12 | line 3,11 | slope -2,5 0,11 | pt -2,5 nw (−2, 5)]]
 >> $y - 5 = 3(x - (-2))$ || Substitute $m = 3$ and $(-2, 5)$.
+~rule Point-slope form | $m = 3$, $x_1 = -2$, $y_1 = 5$
+~check Putting $x = -2$ makes the right side zero, so $y = 5$.
 @@mcq Conclusion
 What is one point on the line $y + 4 = -2(x - 1)$?
 * $(1, -4)$ :: Read $(x_1, y_1)$ with the signs reversed.
-- $(-1, 4)$ :: Both signs are reversed wrongly.
-- $(1, 4)$ :: $y + 4 = y - (-4)$.
-- $(-4, 1)$ :: The coordinates are swapped.
+- $(-1, 4)$ :: Both signs are reversed wrongly. ::: Reversed both signs incorrectly.
+- $(1, 4)$ :: $y + 4 = y - (-4)$. ::: Missed that $y + 4$ means $y - (-4)$.
+- $(-4, 1)$ :: The coordinates are swapped. ::: Listed $y$ before $x$.
+~plan The form subtracts the coordinates of a known point. Rewrite the plus as a subtraction.
 >> [[plot -3 5 -8 4 | grid | line -2,-2 | pt 1,-4 ne (1, −4)]]
->> $y - (-4) = -2(x - 1)$ || Compare with $y - y_1 = m(x - x_1)$.
+>> $y - (-4) = -2(x - 1)$ || Compare with the general form.
+~rule Point-slope form | $x_1 = 1$, $y_1 = -4$
+~check At $(1, -4)$ both sides equal $0$.
 @@frq Basic | Use the form
 (a) [2] Write the line with slope $4$ through $(3, -1)$ in point-slope form.
+~plan A slope and a point are exactly what point-slope form asks for.
 >> $y - (-1) = 4(x - 3)$ || Substitute $m = 4$ and the point. || M1
+~rule Point-slope form | $m = 4$, $x_1 = 3$, $y_1 = -1$
 >> $y + 1 = 4(x - 3)$ || Write $-(-1)$ as $+1$. || A1
+~check The point $(3, -1)$ makes both sides zero.
 = $y + 1 = 4(x - 3)$
 ?? (4*(3-3)-1)==-1
 (b) [2] Rewrite your equation in slope-intercept form.
+~plan Expand the bracket, then leave $y$ on its own.
 >> $y + 1 = 4x - 12$ || Multiply out the bracket. || M1
+~rule Distributive property | $4$ multiplies $x$ and $-3$
 >> $y = 4x - 13$ || Subtract $1$ from both sides. || A1
 >> [[plot -2 6 -14 6 | line 4,-13 | pt 3,-1 se (3, −1) | pt 0,-13 ne (0, −13)]]
+~check At $x = 3$ the new form still gives $-1$.
 = $y = 4x - 13$
 ?? 4*3-13==-1
 @@frq On-level | Two points
@@ -316,15 +441,23 @@ The line goes through $(-1, 8)$ and $(3, 0)$.
 [[plot -4 6 -2 10 | grid | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0)]]
 
 (a) [2] Write it in point-slope form.
->> $m = \dfrac{0 - 8}{3 - (-1)} = -2$ || Find the slope. || M1
+~plan Point-slope form needs a slope, and the two points supply it.
+>> $m = \dfrac{0 - 8}{3 - (-1)} = -2$ || Let $m$ be the slope. || M1
+~rule Slope | the points $(-1, 8)$ and $(3, 0)$
 >> $y - 0 = -2(x - 3)$ || Use the point $(3, 0)$. || A1
+~rule Point-slope form | $m = -2$, $x_1 = 3$, $y_1 = 0$
 !> Using $(-1, 8)$ gives $y - 8 = -2(x + 1)$, which is the same line.
+>> [[plot -4 6 -2 10 | grid | line -2,6 | slope -1,8 3,0 | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0) | tag 1,4 ne m = −2]] || The line falls 8 over a run of 4.
+~check The other point fits: $-2(-1 - 3) = 8$.
 = $y = -2(x - 3)$
 ?? -2*(-1-3)==8
 (b) [2] Find where the line crosses the $y$-axis.
+~plan On the $y$-axis the value of $x$ is zero.
 >> $y = -2(0 - 3)$ || Set $x = 0$. || M1
 >> $y = 6$, so $(0, 6)$ || Multiply. || A1
 >> [[plot -4 6 -2 10 | grid | line -2,6 | pt -1,8 ne (−1, 8) | pt 3,0 ne (3, 0) | pt 0,6 ne (0, 6)]]
+~skip rule: this substitutes into the line
+~check From $(3, 0)$, three steps left at slope $-2$ rise $6$.
 = $(0, 6)$
 ?? -2*(0-3)==6
 
@@ -332,37 +465,53 @@ The line goes through $(-1, 8)$ and $(3, 0)$.
 @@mcq Definition
 Two lines are perpendicular when their slopes
 * multiply to $-1$ :: One slope is the negative reciprocal of the other.
-- are equal :: Equal slopes mean parallel lines.
-- add to $0$ :: This is a reflection, not a right angle.
-- multiply to $1$ :: The product must be negative.
->> $m_1 m_2 = -1$ || Recall the perpendicular slope rule.
+- are equal :: Equal slopes mean parallel lines. ::: That describes lines that never meet.
+- add to $0$ :: This is a reflection, not a right angle. ::: Opposite slopes mirror each other without making a right angle.
+- multiply to $1$ :: The product must be negative. ::: Kept the sign positive, which cannot give a quarter turn.
+~plan A right angle turns a rise into a run. Think of what that does to the fraction.
+>> $m_1 m_2 = -1$ || Let $m_1$ and $m_2$ be the two slopes.
+~rule Perpendicular lines
+~check Slopes $2$ and $-\tfrac12$ multiply to $-1$.
 @@mcq Key idea
 Which line is parallel to $y = 3x - 4$?
 * $y = 3x + 7$ :: The slopes are equal.
-- $y = -3x - 4$ :: The slope has the opposite sign.
-- $y = \dfrac13 x - 4$ :: This is the reciprocal.
-- $y = -\dfrac13 x + 1$ :: This is perpendicular.
+- $y = -3x - 4$ :: The slope has the opposite sign. ::: Changed the sign, which tilts the line the other way.
+- $y = \dfrac13 x - 4$ :: This is the reciprocal. ::: Took the reciprocal, which changes the steepness.
+- $y = -\dfrac13 x + 1$ :: This is perpendicular. ::: That slope gives a right angle, not parallel lines.
+~plan Parallel lines are equally steep. Compare only the numbers in front of $x$.
 >> [[plot -6 6 -9 9 | line 3,-4 | dash 3,7 | tag -2.2,2.5 w y = 3x + 7 | tag 2,1 e y = 3x − 4]] || Equal slopes, so the lines never meet.
 >> Both slopes are $3$ || Compare the slopes.
+~rule Parallel lines | both are $3$
+~check The two lines stay $11$ units apart vertically at every $x$.
 @@mcq Common mistake
 A student says the line perpendicular to $y = 2x + 1$ has slope $\dfrac12$. What is wrong?
 * The sign must change too: $-\dfrac12$ :: $2 \times \left(-\tfrac12\right) = -1$.
-- The slope should be $-2$ :: Take the reciprocal as well.
-- The slope stays $2$ :: That is parallel.
-- Nothing is wrong :: $2 \times \tfrac12 = 1$, not $-1$.
+- The slope should be $-2$ :: Take the reciprocal as well. ::: Changed the sign but forgot to flip the number.
+- The slope stays $2$ :: That is parallel. ::: Kept the slope, which gives parallel lines.
+- Nothing is wrong :: $2 \times \tfrac12 = 1$, not $-1$. ::: Flipped the fraction and left the sign alone.
+~plan Test the student's slope: what should a pair of perpendicular slopes multiply to?
 >> [[plot -6 6 -4.5 4.5 | grid | line 2,1 | dash -0.5,1]] || The solid line has slope 2. The perpendicular dashed line falls, so its slope is −½.
->> $2 \times \left(-\dfrac12\right) = -1$ || Check the product.
+>> $2 \times \left(-\dfrac12\right) = -1$ || Check the product with the sign changed.
+~rule Perpendicular lines | $m_1 = 2$
+~check The student's pair multiplies to $+1$, so both lines would rise.
 ?? 2*R(-1,2)==-1
 @@frq Basic | Slopes
 (a) [2] A line has slope $4$. Give the slope of a parallel and of a perpendicular line.
+~plan One slope is copied for the parallel line, and flipped and negated for the perpendicular one.
 >> Parallel: $4$ || Parallel lines have equal slopes. || A1
+~rule Parallel lines | $m = 4$
 >> Perpendicular: $-\dfrac14$ || Take the negative reciprocal. || A1
+~rule Perpendicular lines | $m_1 = 4$
+~check Multiplying, $4 \times \left(-\tfrac14\right) = -1$.
 = $4$ and $-\dfrac14$
 ?? 4*R(-1,4)==-1
 (b) [2] Are $y = \dfrac23 x + 1$ and $y = -\dfrac32 x + 4$ perpendicular?
+~plan Multiply the two slopes and see whether the product is $-1$.
 >> $\dfrac23 \times \left(-\dfrac32\right) = -1$ || Multiply the slopes. || M1
+~rule Perpendicular lines | $m_1 = 2/3$, $m_2 = -3/2$
 >> Yes || A product of $-1$ means perpendicular. || A1
 >> [[plot -6 6 -3 6 | grid | line 0.6667,1 | dash -1.5,4]]
+~check One line rises and the other falls, as two crossing at right angles here must.
 = Yes
 ?? R(2,3)*R(-3,2)==-1
 @@frq On-level | Write a line

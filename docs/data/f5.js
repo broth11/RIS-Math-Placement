@@ -807,12 +807,14 @@ window.UNITS.f5={
       {
        "t": "$7$",
        "fb": "This is the starting value.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the value at $x = 0$, not how fast it grows."
       },
       {
        "t": "$3$",
        "fb": "This is the change in $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the change in $x$ instead of the rate."
       },
       {
        "t": "$2$",
@@ -822,13 +824,28 @@ window.UNITS.f5={
       {
        "t": "$6$",
        "fb": "Divide the change in $y$ by the change in $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at the change in $y$ without dividing."
       }
      ],
      "sol": [
       {
+       "p": "Rate of change says how much $f$ grows for each step of $1$ in $x$."
+      },
+      {
        "w": "$\\dfrac{13 - 7}{3 - 0} = 2$",
-       "r": "Use change in $y$ over change in $x$."
+       "r": "Divide the change in $f$ by the change in $x$.",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the points $(0, 7)$ and $(3, 13)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "k": "Three steps of $2$ from $7$ land on $13$."
       }
      ],
      "marks": 1
@@ -842,17 +859,20 @@ window.UNITS.f5={
       {
        "t": "the first value listed in a table",
        "fb": "It is the start only when $x = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed every table begins at $x = 0$."
       },
       {
        "t": "the value of $x$ when $y = 0$",
        "fb": "That is the $x$-intercept.",
-       "ok": false
+       "ok": false,
+       "y": "Described where the line meets the other axis."
       },
       {
        "t": "$m$, the rate of change",
        "fb": "That is the slope.",
-       "ok": false
+       "ok": false,
+       "y": "Named the slope instead of the starting value."
       },
       {
        "t": "$b$, the value when $x = 0$",
@@ -862,8 +882,22 @@ window.UNITS.f5={
      ],
      "sol": [
       {
+       "p": "\"Starting\" refers to the moment before $x$ has changed at all."
+      },
+      {
        "w": "$x = 0$ gives $y = b$",
-       "r": "Read the value at zero."
+       "r": "Put zero in for $x$.",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "at $x = 0$ the $mx$ term vanishes"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "In $y = 4x + 9$, putting $x = 0$ leaves $9$."
       }
      ],
      "marks": 1
@@ -877,17 +911,20 @@ window.UNITS.f5={
       {
        "t": "The $y$ value at $x = 2$ as the intercept",
        "fb": "$x = 2$ is not $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Read a value at $x = 2$ as if it were at $x = 0$."
       },
       {
        "t": "The sum of the $y$ values",
        "fb": "A sum is not used.",
-       "ok": false
+       "ok": false,
+       "y": "Added the outputs, which tells nothing about the rate."
       },
       {
        "t": "The average of the $x$ values",
        "fb": "It is not needed.",
-       "ok": false
+       "ok": false,
+       "y": "Averaged the inputs, which a linear rule never needs."
       },
       {
        "t": "The change in $y$ for each step of $x$",
@@ -897,12 +934,34 @@ window.UNITS.f5={
      ],
      "sol": [
       {
+       "p": "A linear rule needs a slope and a starting value. Ask which one the table shows directly."
+      },
+      {
        "w": "$13 - 9 = 4$, so $m = 4$",
-       "r": "Find the slope."
+       "r": "Find the slope from one step of $1$.",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "rise $4$ over a step of $1$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "$9 = 4(2) + b$, so $b = 1$",
-       "r": "Then find the intercept."
+       "r": "Then use one point to find the intercept.",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$y = 9$ when $x = 2$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "The rule $y = 4x + 1$ gives $9$, $13$ and $17$."
       }
      ],
      "marks": 1
@@ -920,23 +979,45 @@ window.UNITS.f5={
        "text": "Write the function.",
        "sol": [
         {
+         "p": "Find how much $y$ grows per step, then find where it starts."
+        },
+        {
          "w": "Change in $y$: $3$ each step",
          "r": "Find the rate of change.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "rise $3$ over a step of $1$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
         },
         {
          "w": "$b = 5$",
-         "r": "Read $y$ at $x = 0$.",
+         "r": "Let $b$ be the value of $y$ at $x = 0$, and read it from the table.",
          "m": "A1"
         },
         {
          "w": "$y = 3x + 5$",
-         "r": "Write the function.",
-         "m": "A1"
+         "r": "Put both numbers into the form of a line.",
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = 3$, $b = 5$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
-         "f": "[[plot 0 4 0 16 | dots 0,5 1,8 2,11 3,14 | fd 3*x+5]]",
+         "f": "[[plot 0 4 0 16 | dots 0,5 1,8 2,11 3,14 | fd 3*x+5 | pt 0,5 se b = 5]]",
          "c": ""
+        },
+        {
+         "k": "At the last column, $3(3) + 5 = 14$."
         }
        ],
        "ans": "$y = 3x + 5$"
@@ -957,14 +1038,36 @@ window.UNITS.f5={
        "text": "Write $w$ as a function of $t$.",
        "sol": [
         {
-         "w": "Start $80$, rate $\\dfrac{20 - 80}{6 - 0} = -10$",
+         "p": "Read the starting amount on the vertical axis, then find how fast the water level falls."
+        },
+        {
+         "w": "$\\dfrac{20 - 80}{6 - 0} = -10$, start $80$",
          "r": "Read two points and find the slope.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "the points $(0, 80)$ and $(6, 20)$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
         },
         {
          "w": "$w = 80 - 10t$",
          "r": "Put the start value and the rate in.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = -10$, $b = 80$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+        },
+        {
+         "k": "At $t = 6$ this gives $20$ liters, matching the second point."
         }
        ],
        "ans": "$w = 80 - 10t$"
@@ -975,6 +1078,9 @@ window.UNITS.f5={
        "text": "When is the tank empty?",
        "sol": [
         {
+         "p": "An empty tank holds no water. Put that into the function and solve for the time."
+        },
+        {
          "w": "$0 = 80 - 10t$",
          "r": "Set $w = 0$.",
          "m": "M1"
@@ -983,6 +1089,9 @@ window.UNITS.f5={
          "w": "$t = 8$ minutes",
          "r": "Add $10t$ to both sides, then divide.",
          "m": "A1"
+        },
+        {
+         "k": "Losing $10$ liters a minute, $80$ liters last $8$ minutes."
         }
        ],
        "ans": "$8$ minutes"
@@ -1070,7 +1179,8 @@ window.UNITS.f5={
       {
        "t": "$y = 3x - 7$",
        "fb": "This has the form $mx + b$.",
-       "ok": false
+       "ok": false,
+       "y": "Took a fraction in front of $x$ to mean the graph bends."
       },
       {
        "t": "$y = x^2 + 1$",
@@ -1080,22 +1190,38 @@ window.UNITS.f5={
       {
        "t": "$y = \\dfrac{x}{4} + 2$",
        "fb": "This has slope $\\tfrac14$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated any equation not starting with $y =$ as nonlinear."
       },
       {
        "t": "$2x + y = 9$",
        "fb": "This is $y = -2x + 9$.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that this is already in the form of a line."
       }
      ],
      "sol": [
+      {
+       "p": "Look at the power of $x$ in each equation. A line needs $x$ to the first power only."
+      },
       {
        "f": "[[plot -3 3 -1 8 | fn x^2+1]]",
        "c": "The graph of y = x² + 1 is a curve."
       },
       {
        "w": "$x^2$ gives a curve",
-       "r": "A linear function has $x$ to the first power only."
+       "r": "Find the equation where $x$ is squared.",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "the form every linear function can be written in"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "From $x = 0$ to $1$ this $y$ rises by $1$, but from $1$ to $2$ it rises by $3$."
       }
      ],
      "marks": 1
@@ -1114,27 +1240,36 @@ window.UNITS.f5={
       {
        "t": "linear, because $x$ goes up by $1$",
        "fb": "The change in $y$ must be constant too.",
-       "ok": false
+       "ok": false,
+       "y": "Looked at $x$ alone, without watching how $y$ changes."
       },
       {
        "t": "nonlinear, because $y$ is not equal to $x$",
        "fb": "Linear does not mean $y = x$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that a linear function must be $y = x$."
       },
       {
        "t": "nonlinear, because $y$ does not start at $0$",
        "fb": "A line can start anywhere.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that a line must pass through zero."
       }
      ],
      "sol": [
+      {
+       "p": "A function is linear when $y$ changes by the same amount for equal steps in $x$."
+      },
       {
        "f": "[[plot 0 6 0 14 | dots 1,2 2,5 3,8 4,11 | dash 3,-1]]",
        "c": "The points are on one line."
       },
       {
        "w": "$5 - 2 = 8 - 5 = 11 - 8 = 3$",
-       "r": "Check the change in $y$."
+       "r": "Subtract each $y$ value from the next one."
+      },
+      {
+       "k": "Plotted, the four points fall on one straight line."
       }
      ],
      "marks": 1
@@ -1148,12 +1283,14 @@ window.UNITS.f5={
       {
        "t": "The changes in $y$ should be multiplied",
        "fb": "Rate is change in $y$ over change in $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied changes where a rate needs a division."
       },
       {
        "t": "Nothing is wrong",
        "fb": "The rate is constant.",
-       "ok": false
+       "ok": false,
+       "y": "Compared changes in $y$ without checking the steps in $x$."
       },
       {
        "t": "The changes in $x$ are not equal, so compare rates",
@@ -1163,17 +1300,32 @@ window.UNITS.f5={
       {
        "t": "Only the first two rows matter",
        "fb": "All rows must fit.",
-       "ok": false
+       "ok": false,
+       "y": "Judged the whole table from part of it."
       }
      ],
      "sol": [
+      {
+       "p": "The steps in $x$ are not all the same size. Compare each change in $y$ with its own step."
+      },
       {
        "f": "[[plot 0 6 0 16 | dots 1,4 2,7 4,13 | dash 3,1]]",
        "c": "All three points are on one line, with slope 3."
       },
       {
        "w": "$\\dfrac{7 - 4}{2 - 1} = 3$ and $\\dfrac{13 - 7}{4 - 2} = 3$",
-       "r": "Divide each change in $y$ by the change in $x$."
+       "r": "Divide each change in $y$ by its change in $x$.",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "first $(1, 4)$ to $(2, 7)$, then $(2, 7)$ to $(4, 13)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "k": "The line $y = 3x + 1$ passes through all three points."
       }
      ],
      "marks": 1
@@ -1191,14 +1343,28 @@ window.UNITS.f5={
        "text": "$y = 5 - 2x$",
        "sol": [
         {
-         "w": "It has the form $y = mx + b$ with $m = -2$",
-         "r": "Rewrite as $y = -2x + 5$.",
-         "m": "M1"
+         "p": "Compare the equation with the shape every line can take."
+        },
+        {
+         "w": "$y = -2x + 5$",
+         "r": "Rearrange so that the $x$ term comes first.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = -2$, $b = 5$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "w": "Linear",
          "r": "The power of $x$ is $1$.",
          "m": "A1"
+        },
+        {
+         "k": "The values $5, 3, 1$ at $x = 0, 1, 2$ drop by the same amount."
         }
        ],
        "ans": "Linear"
@@ -1208,6 +1374,9 @@ window.UNITS.f5={
        "marks": 2,
        "text": "$x = 1, 2, 3$ and $y = 1, 4, 9$",
        "sol": [
+        {
+         "p": "The $x$ values go up by $1$ each time, so the changes in $y$ can be compared directly."
+        },
         {
          "w": "Changes in $y$: $3$, then $5$",
          "r": "Find the differences.",
@@ -1221,6 +1390,9 @@ window.UNITS.f5={
         {
          "f": "[[plot 0 4 0 10 | dots 1,1 2,4 3,9 | fd x^2]]",
          "c": "The points do not lie on a line."
+        },
+        {
+         "k": "A line through the first two points would reach $7$ at $x = 3$, not $9$."
         }
        ],
        "ans": "Nonlinear"
@@ -1241,14 +1413,28 @@ window.UNITS.f5={
        "text": "Is Plan Q linear? Explain.",
        "sol": [
         {
+         "p": "A plan is linear if its cost grows at a steady rate. Test each step in the table."
+        },
+        {
          "w": "Changes: $30$ for every $2$ months",
          "r": "Find the change in cost for each step of $n$.",
          "m": "M1"
         },
         {
          "w": "Linear, with rate $15$",
-         "r": "The rate of change is constant.",
-         "m": "R1"
+         "r": "Divide: $\\dfrac{30}{2} = 15$ at every step.",
+         "m": "R1",
+         "rules": [
+          [
+           "Slope",
+           "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+           "rise $30$ over a step of $2$"
+          ]
+         ],
+         "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+        },
+        {
+         "k": "Starting at $20$, three steps of $30$ reach $110$, the last entry."
         }
        ],
        "ans": "Linear"
@@ -1259,13 +1445,24 @@ window.UNITS.f5={
        "text": "Which plan costs less for $n = 8$?",
        "sol": [
         {
+         "p": "Write a cost equation for Plan Q, then work out both costs for the same number of months."
+        },
+        {
          "w": "Q: $c = 20 + 15n$",
-         "r": "The rate is $15$ and the start is $20$.",
-         "m": "M1"
+         "r": "Use the start value $20$ and the rate $15$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Slope-intercept form",
+           "$y = mx + b$",
+           "$m = 15$, $b = 20$"
+          ]
+         ],
+         "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
         },
         {
          "w": "$P = 40 + 10(8) = 120$ and $Q = 20 + 15(8) = 140$",
-         "r": "Substitute $n = 8$ into each.",
+         "r": "Let $P$ and $Q$ be the two costs, and substitute $n = 8$.",
          "m": "A1"
         },
         {
@@ -1276,6 +1473,9 @@ window.UNITS.f5={
         {
          "f": "[[plot 0 10 0 160 | fn 40+10*x | fd 20+15*x | pt 4,80 nw (4, 80) | tag 9,130 s P | tag 9,155 w Q | xl n | yl cost]]",
          "c": "Plan P is the solid line and Plan Q is the dashed line. After n = 4, Plan P is lower."
+        },
+        {
+         "k": "The plans are equal at $n = 4$, and after that Q grows faster."
         }
        ],
        "ans": "Plan P"

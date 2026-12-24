@@ -2,58 +2,85 @@
 @@mcq First step
 What is the first step to solve $\dfrac{x}{4} = -12$?
 * Multiply both sides by $4$ :: $x$ is divided by $4$, so multiplying by $4$ undoes it.
-- Divide both sides by $4$ :: This gives $\dfrac{x}{16}$, which moves further from $x$.
-- Add $4$ to both sides :: Addition does not undo a division.
-- Multiply both sides by $-12$ :: This does not get $x$ alone.
+- Divide both sides by $4$ :: This gives $\dfrac{x}{16}$, which moves further from $x$. ::: Divided again when the division needs to be undone.
+- Add $4$ to both sides :: Addition does not undo a division. ::: Used addition to undo a division.
+- Multiply both sides by $-12$ :: This does not get $x$ alone. ::: Picked up the number on the right instead of the number attached to $x$.
+~plan Ask what is being done to $x$. The first step is the operation that undoes it.
 >> $\dfrac{x}{4} \cdot 4 = -12 \cdot 4$ || Multiply both sides by $4$.
->> $x = -48$ || Write the value of $x$.
+>> $x = -48$ || Simplify each side.
+~skip rule: this undoes one operation
+~check A quarter of $-48$ is $-12$.
 @@mcq Common mistake
 A student solves $x - 9 = -2$ and writes $x = -11$. What went wrong?
 * They subtracted $9$ instead of adding it :: To undo $-9$, add $9$ to both sides.
-- They should have multiplied by $9$ :: $9$ is subtracted, not divided.
-- The sign of $-2$ should change to $+2$ :: A number keeps its sign unless an operation changes it.
-- Nothing is wrong :: $-11 - 9 = -20$, not $-2$.
+- They should have multiplied by $9$ :: $9$ is subtracted, not divided. ::: Treated a subtraction as if it were a multiplication.
+- The sign of $-2$ should change to $+2$ :: A number keeps its sign unless an operation changes it. ::: Changed the sign of a term that was not being moved.
+- Nothing is wrong :: $-11 - 9 = -20$, not $-2$. ::: Did not put the value back into the equation.
+~plan Solve it correctly first, then compare with what the student wrote.
 >> $x - 9 + 9 = -2 + 9$ || Add $9$ to both sides.
->> $x = 7$ || Check: $7 - 9 = -2$.
+>> $x = 7$ || Simplify, and compare with $-11$.
+~skip rule: this undoes one operation
+~check Putting it back gives $7 - 9 = -2$, while $-11 - 9 = -20$.
 ?? 7-9==-2
 @@mcq Key idea
 Which equation has the solution $x = -5$?
 * $-3x = 15$ :: $-3(-5) = 15$.
-- $x + 5 = 10$ :: This gives $x = 5$.
-- $\dfrac{x}{5} = 1$ :: This gives $x = 5$.
-- $x - 5 = 0$ :: This gives $x = 5$.
->> $-3(-5) = 15$ || Substitute $x = -5$. A solution makes the equation true.
+- $x + 5 = 10$ :: This gives $x = 5$. ::: Found the solution of $x - 5 = 0$ or missed the sign.
+- $\dfrac{x}{5} = 1$ :: This gives $x = 5$. ::: Took the sign of the $5$ on the left without moving it across.
+- $x - 5 = 0$ :: This gives $x = 5$. ::: Undid the division but lost the sign.
+~plan A solution is a value that makes the equation true. Try $x = -5$ in each one.
+>> $-3(-5) = 15$ || Substitute $x = -5$.
+~skip rule: this substitutes into each equation
+~check The other three give $0$, $-1$ and $-10$ on the left, which miss their right sides.
 ?? -3*(-5)==15
 @@frq Basic | One step
 Solve each equation.
 (a) [1] $y + 7 = -4$
+~plan $7$ is added to $y$, so subtract it from both sides.
 >> $y = -4 - 7 = -11$ || Subtract $7$ from both sides. || A1
+~skip rule: this undoes one operation
+~check Putting it back, $-11 + 7 = -4$.
 = $y = -11$
 ?? -11+7==-4
 (b) [1] $-6k = 42$
+~plan The unknown is multiplied by $-6$, and division undoes that.
 >> $k = \dfrac{42}{-6} = -7$ || Divide both sides by $-6$. || A1
+~skip rule: this undoes one operation
+~check Two negatives multiply to a positive: $-6 \times (-7) = 42$.
 = $k = -7$
 ?? -6*(-7)==42
 (c) [1] $\dfrac{m}{3} = 8$
+~plan Here $m$ is divided by $3$, so multiply both sides by $3$.
 >> $m = 8 \times 3 = 24$ || Multiply both sides by $3$. || A1
+~skip rule: this undoes one operation
+~check A third of $24$ is $8$.
 = $m = 24$
 ?? 24/3==8
 @@frq On-level | Two steps
 Solve each equation.
 (a) [2] $4n - 9 = 27$
+~plan Undo the operations in reverse order. The $9$ was taken away last, so it is dealt with first.
 >> $4n = 36$ || Add $9$ to both sides. || M1
 >> $n = 9$ || Divide both sides by $4$. || A1
+~skip rule: these steps undo operations
+~check With $n = 9$ the left side is $36 - 9 = 27$.
 = $n = 9$
 ?? 4*9-9==27
 (b) [2] $\dfrac{p}{5} + 6 = 2$
+~plan Clear the added number first, so that the fraction stands alone.
 >> $\dfrac{p}{5} = -4$ || Subtract $6$ from both sides. || M1
 >> $p = -20$ || Multiply both sides by $5$. || A1
+~skip rule: these steps undo operations
+~check A fifth of $-20$ is $-4$, and $-4 + 6 = 2$.
 = $p = -20$
 ?? -20/5+6==2
 (c) [3] A taxi ride costs a fixed fee of $40$ baht plus $8$ baht for each kilometer. A ride costs $136$ baht. How far was it?
->> $40 + 8d = 136$ || Write an equation with $d$ for the distance in kilometers. || M1
+~plan The fee is paid once and the other charge repeats for each kilometer. Build the total from those two.
+>> $40 + 8d = 136$ || Let $d$ be the distance in kilometers, and write the cost of the ride. || M1
 >> $8d = 96$ || Subtract $40$ from both sides. || M1
 >> $d = 12$ || Divide both sides by $8$. The ride was $12$ km. || A1
+~skip rule: the equation comes from the story
+~check Twelve kilometers cost $96$ baht, and the fee brings it to $136$ baht.
 = $12$ km
 ?? 40+8*12==136
 
@@ -61,58 +88,77 @@ Solve each equation.
 @@mcq First step
 Which is a correct first step for $3(x + 4) - x = 20$?
 * $3x + 12 - x = 20$ :: The $3$ multiplies both terms in the bracket.
-- $3x + 4 - x = 20$ :: The $3$ must multiply the $4$ as well.
-- $2x(x + 4) = 20$ :: The $-x$ cannot join the $3$ outside the bracket.
-- $x + 4 - x = 17$ :: $3$ multiplies the bracket, so it cannot be subtracted.
+- $3x + 4 - x = 20$ :: The $3$ must multiply the $4$ as well. ::: Multiplied only the first term in the bracket.
+- $2x(x + 4) = 20$ :: The $-x$ cannot join the $3$ outside the bracket. ::: Combined a term outside the bracket with the number in front of it.
+- $x + 4 - x = 17$ :: $3$ multiplies the bracket, so it cannot be subtracted. ::: Removed the multiplier as if it were something that had been added.
+~plan The number in front of the bracket multiplies everything inside. Look for the line that does that.
 >> $3x + 12 - x = 20$ || Multiply each term in the bracket by $3$.
->> $2x + 12 = 20$, so $x = 4$ || Collect the $x$ terms, then undo the addition and the multiplication.
+~rule Distributive property | $a = 3$, $b = x$, $c = 4$
+>> $2x + 12 = 20$, so $x = 4$ || Collect the $x$ terms, then solve.
+~check In the original, $3(4 + 4) - 4 = 20$.
 ?? 3*(4+4)-4==20
 @@mcq Common mistake
 A student writes $-2(x - 5) = -2x - 10$. What is wrong?
 * The second term should be $+10$ :: $-2 \times (-5) = +10$.
-- The first term should be $+2x$ :: $-2 \times x = -2x$ is correct.
-- The bracket should be removed with no change :: Each term must be multiplied by $-2$.
-- Nothing is wrong :: Try $x = 0$: the left side is $10$, the right side is $-10$.
+- The first term should be $+2x$ :: $-2 \times x = -2x$ is correct. ::: Changed a term that was already correct.
+- The bracket should be removed with no change :: Each term must be multiplied by $-2$. ::: Dropped the multiplier altogether.
+- Nothing is wrong :: Try $x = 0$: the left side is $10$, the right side is $-10$. ::: Accepted the line without testing it with a number.
+~plan Expand the bracket yourself, watching the signs, and compare term by term.
 >> $-2(x - 5) = -2x + 10$ || Multiply both terms by $-2$.
->> $x = 0$: $-2(-5) = 10$ || Check with a number.
+~rule Distributive property | $a = -2$, $b = x$, $c = 5$
+~check At $x = 0$ the left side is $10$, so the constant must be $+10$.
 ?? expand(-2*(x-5))==-2*x+10
 @@mcq Key idea
 Which equation is the same as $5x - 2x + 7 = 22$?
 * $3x + 7 = 22$ :: $5x - 2x = 3x$.
-- $7x + 7 = 22$ :: The $2x$ is subtracted, not added.
-- $10x = 22$ :: $x$ terms and numbers cannot be combined.
-- $3x = 29$ :: $7$ must be subtracted from both sides, not added.
->> $5x - 2x = 3x$ || Collect the like terms.
->> $3x + 7 = 22$ || Keep the $+7$ and the $22$.
+- $7x + 7 = 22$ :: The $2x$ is subtracted, not added. ::: Added the $x$ terms when one of them is subtracted.
+- $10x = 22$ :: $x$ terms and numbers cannot be combined. ::: Combined terms that are not alike.
+- $3x = 29$ :: $7$ must be subtracted from both sides, not added. ::: Moved $7$ across without changing what is done to it.
+~plan Tidy the left side before moving anything. Which terms can be combined?
+>> $3x + 7 = 22$ || Combine the two $x$ terms.
+~rule Like terms | $5x - 2x = 3x$
+~check Both equations give $x = 5$.
 @@frq Basic | Expand and collect
 Solve each equation.
 (a) [2] $2(x + 6) = 30$
+~plan The bracket is multiplied by $2$. You can expand it, or divide both sides by $2$ first.
 # Method 1: Expand
 >> $2x + 12 = 30$ || Multiply each term by $2$. || M1
+~rule Distributive property | $a = 2$, $b = x$, $c = 6$
 >> $2x = 18$, so $x = 9$ || Subtract $12$ from both sides, then divide by $2$. || A1
 # Method 2: Divide first
 >> $x + 6 = 15$ || Divide both sides by $2$. || M1
 >> $x = 9$ || Subtract $6$ from both sides. || A1
+~check Twice the bracket is $2 \times 15 = 30$.
 = $x = 9$
 ?? 2*(9+6)==30
 (b) [2] $7a + 3a - 4 = 46$
->> $10a - 4 = 46$ || Collect the $a$ terms. || M1
+~plan Collect the two $a$ terms first, which leaves an ordinary two-step equation.
+>> $10a - 4 = 46$ || Combine the $a$ terms. || M1
+~rule Like terms | $7a + 3a = 10a$
 >> $10a = 50$, so $a = 5$ || Add $4$ to both sides, then divide by $10$. || A1
+~check Back in the question, $35 + 15 - 4 = 46$.
 = $a = 5$
 ?? 7*5+3*5-4==46
 @@frq On-level | Brackets and like terms
 (a) [3] Solve $4(2y - 1) - 3y = 31$.
+~plan Remove the bracket first, so that the $y$ terms can be collected.
 >> $8y - 4 - 3y = 31$ || Multiply each term in the bracket by $4$. || M1
+~rule Distributive property | $a = 4$, $b = 2y$, $c = 1$
 >> $5y - 4 = 31$, so $5y = 35$ || Collect the $y$ terms, then add $4$ to both sides. || M1
 >> $y = 7$ || Divide both sides by $5$. || A1
+~check The bracket is then $13$, and $4 \times 13 - 21 = 31$.
 = $y = 7$
 ?? 4*(2*7-1)-3*7==31
 (b) [3] The angles of a triangle are $x^\circ$, $2x^\circ$ and $(x + 20)^\circ$. Find $x$ and the largest angle.
 
 [[geo auto 300 230 | poly 0,0 8,0 6.969,5.848 | ang 0,0 6.969,5.848 8,0 x° | ang 8,0 0,0 6.969,5.848 2x° | ang 6.969,5.848 8,0 0,0 (x + 20)°]]
->> $x + 2x + (x + 20) = 180$ || The angles of a triangle add to $180^\circ$. || M1
+~plan A fact about triangles turns the three labels into one equation.
+>> $x + 2x + (x + 20) = 180$ || Add the three angles and set the total equal to $180$. || M1
+~rule Angle sum of a triangle | the angles are $x$, $2x$ and $x + 20$ degrees
 >> $4x + 20 = 180$, so $x = 40$ || Collect like terms, subtract $20$, then divide by $4$. || A1
 >> Largest angle: $2x = 80^\circ$ || Compare $40^\circ$, $80^\circ$ and $60^\circ$. || A1
+~check The three angles $40^\circ$, $80^\circ$ and $60^\circ$ total $180^\circ$.
 = $x = 40$; largest angle $80^\circ$
 ?? 40+80+60==180
 
@@ -120,53 +166,74 @@ Solve each equation.
 @@mcq First step
 What is a good first step for $8x - 3 = 5x + 12$?
 * Subtract $5x$ from both sides :: This puts the variable on one side only.
-- Divide both sides by $8x$ :: Dividing by the variable loses information and does not isolate $x$.
-- Add $3x$ to both sides :: This makes more terms, not fewer.
-- Subtract $8$ from both sides :: $8$ is a coefficient, not a separate term.
+- Divide both sides by $8x$ :: Dividing by the variable loses information and does not isolate $x$. ::: Divided by the unknown, which leaves it on both sides.
+- Add $3x$ to both sides :: This makes more terms, not fewer. ::: Moved a variable term the wrong way, which adds more of it.
+- Subtract $8$ from both sides :: $8$ is a coefficient, not a separate term. ::: Treated a coefficient as if it were added.
+~plan With the unknown on both sides, the first aim is to get it onto one side only.
 >> $3x - 3 = 12$ || Subtract $5x$ from both sides.
 >> $x = 5$ || Add $3$, then divide by $3$.
+~skip rule: these steps undo operations
+~check Both sides of the original equal $37$ when $x = 5$.
 ?? 8*5-3==5*5+12
 @@mcq Conclusion
 Solving $4x + 1 = 4x - 3$ gives $1 = -3$. What does this mean?
 * There is no solution :: The statement is false for every $x$.
-- The solution is $x = -3$ :: There is no $x$ left to give a value.
-- Every number is a solution :: That happens when the statement is true, such as $1 = 1$.
-- The solution is $x = 1$ :: There is no $x$ left to give a value.
+- The solution is $x = -3$ :: There is no $x$ left to give a value. ::: Read a leftover number as the value of $x$.
+- Every number is a solution :: That happens when the statement is true, such as $1 = 1$. ::: Mixed up a false statement with one that is always true.
+- The solution is $x = 1$ :: There is no $x$ left to give a value. ::: Took the $1$ on the left to be the value of $x$.
+~plan Watch what happens to $x$. Then ask whether the statement left behind is true.
 >> $4x + 1 - 4x = 4x - 3 - 4x$ || Subtract $4x$ from both sides.
->> $1 = -3$ is false || No value of $x$ can make it true.
+>> $1 = -3$ is false || The variable has gone, so no value can repair it.
+~skip rule: this simplifies both sides
+~check Adding $1$ and subtracting $3$ from the same number can never give equal results.
 @@mcq Key idea
 Which equation is true for every value of $x$?
 * $2(x + 5) = 2x + 10$ :: Both sides are the same expression.
-- $2(x + 5) = 2x + 5$ :: This has no solution.
-- $2x + 5 = x + 5$ :: This has only $x = 0$.
-- $x + 2 = 2x$ :: This has only $x = 2$.
+- $2(x + 5) = 2x + 5$ :: This has no solution. ::: Expanded only one of the terms in the bracket.
+- $2x + 5 = x + 5$ :: This has only $x = 0$. ::: An equation with a single solution was taken to be always true.
+- $x + 2 = 2x$ :: This has only $x = 2$. ::: Picked an equation that holds at just one value.
+~plan An equation is true for every value when the two sides are the same expression.
 >> $2(x + 5) = 2x + 10$ || Multiply out the left side.
->> All real numbers are solutions || Both sides match for every $x$.
+~rule Distributive property | $a = 2$, $b = x$, $c = 5$
+>> All real numbers are solutions || Both sides match term for term.
+~check Try $x = 0$ and $x = 3$: the sides give $10$ and $10$, then $16$ and $16$.
 ?? expand(2*(x+5))==2*x+10
 @@frq Basic | Collect the variable
 Solve each equation.
 (a) [2] $6x = 2x + 28$
+~plan Move the variable terms together on one side, then divide.
 >> $4x = 28$ || Subtract $2x$ from both sides. || M1
 >> $x = 7$ || Divide both sides by $4$. || A1
+~skip rule: these steps undo operations
+~check Each side comes to $42$.
 = $x = 7$
 ?? 6*7==2*7+28
 (b) [2] $9w - 5 = 4w + 25$
+~plan Keep the variable on the side with more of it, so that its coefficient stays positive.
 >> $5w - 5 = 25$ || Subtract $4w$ from both sides. || M1
 >> $5w = 30$, so $w = 6$ || Add $5$ to both sides, then divide by $5$. || A1
+~skip rule: these steps undo operations
+~check The left side is $54 - 5$ and the right side is $24 + 25$, both $49$.
 = $w = 6$
 ?? 9*6-5==4*6+25
 @@frq On-level | Brackets on both sides
 (a) [3] Solve $3(2t + 1) = 4(t - 2) + 1$.
+~plan Clear both brackets first. Then gather the variable on one side and the numbers on the other.
 >> $6t + 3 = 4t - 7$ || Multiply out both brackets, then combine $-8 + 1$. || M1
+~rule Distributive property | $3$ into $2t + 1$, and $4$ into $t - 2$
 >> $2t = -10$ || Subtract $4t$ and $3$ from both sides. || M1
 >> $t = -5$ || Divide both sides by $2$. || A1
+~check With $t = -5$, the two sides are $3 \times (-9)$ and $4 \times (-7) + 1$, both $-27$.
 = $t = -5$
 ?? 3*(2*(-5)+1)==4*(-5-2)+1
 (b) [3] Gym A charges $300$ baht to join and $120$ baht a visit. Gym B charges $600$ baht to join and $70$ baht a visit. After how many visits do they cost the same?
->> $300 + 120v = 600 + 70v$ || Write both costs with $v$ for the number of visits, and set them equal. || M1
+~plan Write each gym's cost as an expression. The costs are the same when the two expressions are equal.
+>> $300 + 120v = 600 + 70v$ || Let $v$ be the number of visits, and set the costs equal. || M1
 >> $50v = 300$ || Subtract $70v$ and $300$ from both sides. || M1
 >> $v = 6$ || Divide both sides by $50$. || A1
->> [[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl visits | yl cost (baht)]] || Gym A is the solid line and Gym B is the dashed line.
+>> [[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl v (visits) | yl cost (baht)]] || Gym A is the solid line and Gym B is the dashed line.
+~skip rule: the equation comes from the story
+~check At $6$ visits each gym has charged $1020$ baht.
 = $6$ visits
 ?? 300+120*6==600+70*6
 
@@ -174,37 +241,52 @@ Solve each equation.
 @@mcq First step
 To solve $y = mx + b$ for $x$, what is the first step?
 * Subtract $b$ from both sides :: Undo the addition before the multiplication.
-- Divide both sides by $y$ :: $y$ is not attached to $x$.
-- Subtract $m$ from both sides :: $m$ multiplies $x$, it is not added.
-- Multiply both sides by $b$ :: $b$ is added, not divided.
+- Divide both sides by $y$ :: $y$ is not attached to $x$. ::: Moved the wrong letter off the right side.
+- Subtract $m$ from both sides :: $m$ multiplies $x$, it is not added. ::: Treated the multiplier of $x$ as if it were added.
+- Multiply both sides by $b$ :: $b$ is added, not divided. ::: Treated the added term as a divisor.
+~plan Work out what is done to $x$, then undo the last operation first.
 >> $y - b = mx$ || Subtract $b$ from both sides.
 >> $x = \dfrac{y - b}{m}$ || Divide both sides by $m$.
+~skip rule: these steps undo operations
+~check With $m = 2$, $b = 1$ and $x = 3$ we get $y = 7$, and $\dfrac{7 - 1}{2} = 3$.
 @@mcq Common mistake
 A student solves $P = 2l + 2w$ for $l$ and writes $l = P - 2w$. What is missing?
 
 [[geo auto | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 l | side 8,5 8,0 w]]
 
 * Divide the whole right side by $2$ :: $2l = P - 2w$, so $l = \dfrac{P - 2w}{2}$.
-- Add $2w$ instead of subtracting :: $2w$ is added to $2l$, so subtract it.
-- Divide only $P$ by $2$ :: Both terms must be divided by $2$.
-- Nothing is missing :: $l$ still has a coefficient of $2$ before this step.
+- Add $2w$ instead of subtracting :: $2w$ is added to $2l$, so subtract it. ::: Added a term that should be removed by subtraction.
+- Divide only $P$ by $2$ :: Both terms must be divided by $2$. ::: Divided just one of the two terms on the right.
+- Nothing is missing :: $l$ still has a coefficient of $2$ before this step. ::: Stopped one step early.
+~plan Solve for $l$ yourself and set your result beside the student's.
 >> $P - 2w = 2l$ || Subtract $2w$ from both sides.
 >> $l = \dfrac{P - 2w}{2}$ || Divide every term by $2$.
+~skip rule: these steps undo operations
+~check A $5$ by $3$ rectangle has $P = 16$, and $\dfrac{16 - 6}{2} = 5$.
 @@mcq Key idea
 Which formula is $d = rt$ solved for $t$?
 * $t = \dfrac{d}{r}$ :: Divide both sides by $r$.
-- $t = dr$ :: This multiplies instead of dividing.
-- $t = \dfrac{r}{d}$ :: The fraction is upside down.
-- $t = d - r$ :: $r$ multiplies $t$, so divide.
+- $t = dr$ :: This multiplies instead of dividing. ::: Multiplied by $r$ instead of dividing.
+- $t = \dfrac{r}{d}$ :: The fraction is upside down. ::: Divided the letters the wrong way round.
+- $t = d - r$ :: $r$ multiplies $t$, so divide. ::: Subtracted a letter that is multiplying.
+~plan In $d = rt$ the letter $t$ is multiplied by $r$. Undo that.
 >> $\dfrac{d}{r} = t$ || Divide both sides by $r$.
+~skip rule: this undoes one operation
+~check A trip of $120$ km at $60$ km per hour takes $\dfrac{120}{60} = 2$ hours.
 @@frq Basic | Solve for one letter
 (a) [1] Solve $A = lw$ for $w$.
+~plan The letter wanted is multiplied by $l$, so divide by $l$.
 >> $w = \dfrac{A}{l}$ || Divide both sides by $l$. || A1
+~skip rule: this undoes one operation
+~check Multiplying the result by $l$ gives back $A$.
 = $w = \dfrac{A}{l}$
 ?? solve(x*c - p, c)==[p/x]
 (b) [2] Solve $3x + y = 10$ for $y$, then find $y$ when $x = -2$.
+~plan First get $y$ on its own. Then the value of $x$ can go straight in.
 >> $y = 10 - 3x$ || Subtract $3x$ from both sides. || M1
 >> $y = 10 - 3(-2) = 16$ || Substitute $x = -2$. || A1
+~skip rule: this rearranges and substitutes
+~check In the original, $3(-2) + 16 = 10$.
 = $y = 10 - 3x$; $y = 16$
 ?? 10-3*(-2)==16
 @@frq On-level | Use a formula backwards
@@ -213,13 +295,19 @@ The area of a trapezoid is $A = \dfrac{h(a + b)}{2}$.
 [[geo auto 240 150 | poly 0,0 8,0 6.2,5 1.2,5 | dash 1.2,5 1.2,0 | rt 1.2,0 8,0 1.2,5 | side 1.2,5 6.2,5 a | side 8,0 0,0 b | side 1.2,5 1.2,0 h]]
 
 (a) [2] Solve the formula for $h$.
+~plan $h$ sits inside a product that is divided by $2$. Undo the division, then the multiplication.
 >> $2A = h(a + b)$ || Multiply both sides by $2$. || M1
+~rule Area of a trapezoid | the formula being rearranged
 >> $h = \dfrac{2A}{a + b}$ || Divide both sides by $a + b$. || A1
+~check Put this $h$ back and $\dfrac{h(a + b)}{2}$ simplifies to $A$.
 = $h = \dfrac{2A}{a + b}$
 ?? (2*p/(k+n))*(k+n)/2 == p
 (b) [2] A trapezoid has area $54$ cm², with parallel sides $8$ cm and $10$ cm. Find its height.
+~plan Use the rearranged result from (a), since the height is the unknown this time.
 >> [[geo auto 240 150 | poly 0,0 10,0 8.8,6 0.8,6 | dash 0.8,6 0.8,0 | rt 0.8,0 10,0 0.8,6 | side 0.8,6 8.8,6 8 cm | side 10,0 0,0 10 cm | side 0.8,6 0.8,0 h | name 6.2,3 54 cm²]]
->> $h = \dfrac{2(54)}{8 + 10}$ || Substitute $A = 54$, $a = 8$ and $b = 10$ into the formula. || M1
+>> $h = \dfrac{2(54)}{8 + 10}$ || Substitute $A = 54$, $a = 8$ and $b = 10$. || M1
+~rule Area of a trapezoid | solved for $h$
 >> $h = \dfrac{108}{18} = 6$ cm || Carry out the division. || A1
+~check The average of $8$ and $10$ is $9$, and $9 \times 6 = 54$ cm².
 = $h = 6$ cm
 ?? 6*(8+10)/2==54

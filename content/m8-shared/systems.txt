@@ -2,40 +2,55 @@
 @@mcq Definition
 The solution of a system of two linear equations, seen on a graph, is
 * the point where the lines cross :: It satisfies both equations.
-- the $y$-intercept of the first line :: That satisfies only one equation.
-- every point on either line :: A solution must satisfy both.
-- the slope of the lines :: A slope is not a point.
+- the $y$-intercept of the first line :: That satisfies only one equation. ::: Looked at only one of the two lines.
+- every point on either line :: A solution must satisfy both. ::: Thought that lying on either line is enough.
+- the slope of the lines :: A slope is not a point. ::: Confused how steep a line is with a point on it.
+~plan A solution has to make both equations true. Think about where on a graph that happens.
 >> [[plot -2 6 -1 6 | grid | line 1,0 | dash -1,4 | pt 2,2 e solution]]
 >> A point on both lines satisfies both equations || Use the meaning of a graph.
+~skip rule: this is the meaning of a graph
+~check Each line alone has endless solutions, but only the shared point serves both.
 @@mcq Key idea
 Which point solves $y = x + 2$ and $y = 2x - 1$?
 * $(3, 5)$ :: $3 + 2 = 5$ and $2(3) - 1 = 5$.
-- $(2, 4)$ :: $2x - 1 = 3$ at $x = 2$.
-- $(1, 3)$ :: $2x - 1 = 1$ at $x = 1$.
-- $(5, 3)$ :: The coordinates are swapped.
+- $(2, 4)$ :: $2x - 1 = 3$ at $x = 2$. ::: Tested only the first equation.
+- $(1, 3)$ :: $2x - 1 = 1$ at $x = 1$. ::: Stopped after one equation worked.
+- $(5, 3)$ :: The coordinates are swapped. ::: Read the pair in the wrong order.
+~plan Put each pair into both equations. The answer must pass both tests.
 >> [[plot -3 6 -3 8 | grid | line 1,2 | dash 2,-1 | pt 3,5 se (3, 5)]]
 >> $x = 3$: $x + 2 = 5$ and $2x - 1 = 5$ || Test the point in both equations.
+~skip rule: this substitutes into each equation
+~check On the graph the two lines meet exactly there.
 ?? 3+2==2*3-1==5
 @@mcq Common mistake
 A student says $(1, 4)$ solves $y = 3x + 1$ and $y = x + 5$ because it satisfies the first equation. What is wrong?
 * It must satisfy both equations :: $1 + 5 = 6$, not $4$.
-- The point is not on the first line :: $3(1) + 1 = 4$, so it is.
-- Systems can only be solved by graphing :: A check by substitution is valid.
-- Nothing is wrong :: One equation is not enough.
+- The point is not on the first line :: $3(1) + 1 = 4$, so it is. ::: Doubted a check that was actually correct.
+- Systems can only be solved by graphing :: A check by substitution is valid. ::: Thought that substitution cannot test a point.
+- Nothing is wrong :: One equation is not enough. ::: Accepted one true equation as enough.
+~plan The student tested one equation. Test the other one.
 >> [[plot -2 5 -1 11 | line 3,1 | dash 1,5 | pt 1,4 se (1, 4) | pt 2,7 se (2, 7)]] || (1, 4) is on the first line only. The lines cross at (2, 7).
->> $x + 5 = 6 \ne 4$ || Substitute into the second equation too.
+>> $x + 5 = 6 \ne 4$ || Substitute into the second equation.
+~skip rule: this substitutes into one equation
+~check The lines do meet, but at $(2, 7)$, where both give $7$.
 ?? 1+5!=4
 @@frq Basic | Check a solution
 (a) [2] Is $(2, 3)$ a solution of $x + y = 5$ and $2x - y = 1$?
+~plan Try the pair in each equation in turn.
 >> $2 + 3 = 5$ || Substitute into the first equation. || M1
 >> $2(2) - 3 = 1$, so yes || Substitute into the second equation. Both are true. || A1
 >> [[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 2,3 e (2, 3)]]
+~skip rule: this substitutes into each equation
+~check The two graphs pass through the same point.
 = Yes
 ?? 2+3==5 and 4-3==1
 (b) [2] Is $(4, 1)$ a solution of the same system?
+~plan Use the same test. One failure is enough to reject the pair.
 >> $4 + 1 = 5$, but $2(4) - 1 = 7$ || Test both equations. || M1
 >> No, because the second equation is false || A solution must make both true. || R1
 >> [[plot -2 7 -2 6 | grid | line -1,5 | dash 2,-1 | pt 4,1 ne (4, 1)]] || (4, 1) is on the solid line only.
+~skip rule: this substitutes into each equation
+~check The second equation needs $1$ on the right, and $7$ is far from it.
 = No
 ?? 8-1!=1
 @@frq On-level | Read the crossing
@@ -44,13 +59,19 @@ A student says $(1, 4)$ solves $y = 3x + 1$ and $y = x + 5$ because it satisfies
 
 The solid line is $y = x + 1$ and the dashed line is $y = -x + 5$.
 (a) [2] Use the graph to solve the system.
+~plan On a graph the solution is the point that both lines share.
 >> The lines cross at $(2, 3)$ || Read the crossing point. || M1
 >> $x = 2$, $y = 3$ || Write both values. || A1
+~skip rule: this reads a graph
+~check At $x = 2$ the two equations give $3$ and $3$.
 = $(2, 3)$
 ?? 2+1==3 and -2+5==3
 (b) [2] Check your answer in both equations.
+~plan A reading from a graph can be slightly off, so test it with the equations.
 >> $2 + 1 = 3$ || Substitute into $y = x + 1$. || M1
 >> $-2 + 5 = 3$ || Substitute into $y = -x + 5$. || A1
+~skip rule: this substitutes into each equation
+~check Both sides match, so the point is on the two lines.
 = Both are true
 ?? -2+5==3
 
@@ -58,48 +79,66 @@ The solid line is $y = x + 1$ and the dashed line is $y = -x + 5$.
 @@mcq First step
 For $y = 2x + 1$ and $x + y = 10$, what is the first step of substitution?
 * Write $x + (2x + 1) = 10$ :: Replace $y$ in the second equation.
-- Write $x + 2x = 10$ :: The $+1$ must be kept.
-- Write $y + 1 = 10$ :: This removes the wrong variable.
-- Write $2x + 1 = 10$ :: The $x$ in $x + y$ is lost.
->> $x + (2x + 1) = 10$ || Substitute $2x + 1$ for $y$.
+- Write $x + 2x = 10$ :: The $+1$ must be kept. ::: Lost the constant while substituting.
+- Write $y + 1 = 10$ :: This removes the wrong variable. ::: Put the number from one equation into the wrong place.
+- Write $2x + 1 = 10$ :: The $x$ in $x + y$ is lost. ::: Removed the second $x$ along with $y$.
+~plan One equation says what $y$ equals. Use that expression wherever $y$ appears in the other.
+>> $x + (2x + 1) = 10$ || Put $2x + 1$ where $y$ was.
 >> $3x + 1 = 10$, so $x = 3$ || Collect the terms and solve.
+~skip rule: this is substitution of an expression
+~check Then $y = 7$, and $3 + 7 = 10$.
 ?? 3+(2*3+1)==10
 @@mcq Common mistake
 After finding $x = 3$ in a system, a student stops. What is still needed?
 * Find $y$ by substituting $x = 3$ into an equation :: A solution is an ordered pair.
-- Find a second value of $x$ :: A linear system with one solution has one $x$.
-- Graph both equations :: This is not needed.
-- Nothing :: The pair needs a $y$-value.
->> $y = 2(3) + 1 = 7$ || Substitute back, then state $(3, 7)$.
+- Find a second value of $x$ :: A linear system with one solution has one $x$. ::: Expected a second solution, although the lines meet only once.
+- Graph both equations :: This is not needed. ::: Thought a graph is needed to finish.
+- Nothing :: The pair needs a $y$-value. ::: Gave a single number as the answer to a system.
+~plan Think about what a solution of a system looks like on a graph.
+>> $y = 2(3) + 1 = 7$ || Put $x = 3$ back and write the pair $(3, 7)$.
+~skip rule: this substitutes back
+~check A point has two coordinates, so one number cannot describe it.
 @@mcq Key idea
 Which equation is easiest to substitute from?
 * $x = 4y - 3$ :: $x$ is already alone.
-- $3x + 5y = 7$ :: Both letters have coefficients.
-- $2x - 6y = 1$ :: Dividing gives fractions.
-- $7x + 2y = 9$ :: Isolating a letter gives fractions.
->> $x = 4y - 3$ already has $x$ alone || Choose an equation with a variable on its own.
+- $3x + 5y = 7$ :: Both letters have coefficients. ::: Chose an equation where both letters are tied up with coefficients.
+- $2x - 6y = 1$ :: Dividing gives fractions. ::: Would need to divide, which brings in fractions.
+- $7x + 2y = 9$ :: Isolating a letter gives fractions. ::: Also needs a division before anything can be substituted.
+~plan Substitution is easiest when a letter already stands alone.
+>> $x = 4y - 3$ already has $x$ alone || Look for a variable on its own.
+~skip rule: this is a choice of method
+~check It can go straight into the other equation with no rearranging.
 @@frq Basic | Variable already alone
 Solve by substitution.
 (a) [3] $y = x + 4$ and $x + y = 12$
+~plan $y$ is already alone, so its expression can replace $y$ in the second equation.
 >> $x + (x + 4) = 12$ || Replace $y$ with $x + 4$. || M1
 >> $2x = 8$, so $x = 4$ || Subtract $4$, then divide by $2$. || A1
 >> $y = 8$ || Substitute $x = 4$ into $y = x + 4$. || A1
 >> [[plot -2 10 0 14 | line 1,4 | dash -1,12 | pt 4,8 e (4, 8)]]
+~skip rule: this is substitution of an expression
+~check In the other equation, $4 + 8 = 12$.
 = $(4, 8)$
 ?? 4+8==12 and 4+4==8
 (b) [3] $x = 3y$ and $x - y = 8$
+~plan This time $x$ is the letter on its own, so substitute for $x$.
 >> $3y - y = 8$ || Replace $x$ with $3y$. || M1
 >> $y = 4$ || Divide $2y = 8$ by $2$. || A1
 >> $x = 12$ || Substitute into $x = 3y$. || A1
+~skip rule: this is substitution of an expression
+~check The difference $12 - 4$ is $8$.
 = $(12, 4)$
 ?? 12-4==8 and 12==3*4
 @@frq On-level | Isolate first
 (a) [4] Solve $2x + y = 11$ and $3x - 2y = 6$ by substitution.
+~plan No letter is alone yet. In the first equation $y$ has coefficient $1$, so it is the easiest to isolate.
 >> $y = 11 - 2x$ || Solve the first equation for $y$. || M1
 >> $3x - 2(11 - 2x) = 6$ || Substitute into the second equation. || M1
 >> $7x - 22 = 6$, so $x = 4$ || Expand, collect the terms and divide. || A1
+~rule Distributive property | $-2$ multiplies $11$ and $-2x$
 >> $y = 3$ || Substitute $x = 4$ into $y = 11 - 2x$. || A1
 >> [[plot -2 8 -4 12 | line -2,11 | dash 1.5,-3 | pt 4,3 e (4, 3)]]
+~check In the second equation, $12 - 6 = 6$.
 = $(4, 3)$
 ?? 2*4+3==11 and 3*4-2*3==6
 
@@ -107,49 +146,67 @@ Solve by substitution.
 @@mcq First step
 For $3x + 2y = 16$ and $5x - 2y = 8$, what is the best first step?
 * Add the equations :: The $y$ terms cancel.
-- Subtract the equations :: $2y - (-2y) = 4y$, so $y$ stays.
-- Multiply the first by $5$ :: This works, but it is more work.
-- Divide both by $2$ :: This does not remove a variable.
+- Subtract the equations :: $2y - (-2y) = 4y$, so $y$ stays. ::: Picked the operation that keeps $y$ in play.
+- Multiply the first by $5$ :: This works, but it is more work. ::: Chose a longer route when the terms already match.
+- Divide both by $2$ :: This does not remove a variable. ::: Scaled the equations without removing a letter.
+~plan Look at the $y$ terms. They are the same size with opposite signs.
 >> $8x = 24$ || Add the equations, so $2y$ and $-2y$ cancel.
 >> $x = 3$ || Divide by $8$.
+~skip rule: this is elimination by adding
+~check Then $y = 3.5$ works in both: $9 + 7 = 16$ and $15 - 7 = 8$.
 ?? 8*3==24
 @@mcq Common mistake
 A student subtracts $x + y = 2$ from $3x + y = 10$ and gets $2x = 12$. What is wrong?
 * $10 - 2 = 8$, so $2x = 8$ :: The right sides must be subtracted too.
-- The $x$ terms should add to $4x$ :: They are subtracted, $3x - x = 2x$.
-- The $y$ terms do not cancel :: $y - y = 0$.
-- Nothing is wrong :: $10 - 2 = 8$, not $12$.
+- The $x$ terms should add to $4x$ :: They are subtracted, $3x - x = 2x$. ::: Added terms that are being subtracted.
+- The $y$ terms do not cancel :: $y - y = 0$. ::: Missed that subtracting equal terms removes them.
+- Nothing is wrong :: $10 - 2 = 8$, not $12$. ::: Did not notice the slip on the right side.
+~plan Subtracting equations means subtracting every part, on both sides.
 >> $(3x - x) + (y - y) = 10 - 2$ || Subtract each side.
+~skip rule: this is elimination by subtracting
+~check With $x = 4$ and $y = -2$, both original equations hold.
 ?? 10-2==8
 @@mcq Key idea
 Which multiplication helps eliminate $x$ from $x + 3y = 7$ and $4x + 5y = 14$?
 * Multiply the first equation by $4$ :: Then both have $4x$.
-- Multiply the second equation by $4$ :: This gives $16x$.
-- Multiply the first equation by $5$ :: This helps with $y$ only after more work.
-- Add the equations as they are :: $x + 4x$ does not cancel.
+- Multiply the second equation by $4$ :: This gives $16x$. ::: Scaled the equation that already has the larger coefficient.
+- Multiply the first equation by $5$ :: This helps with $y$ only after more work. ::: Made coefficients that still do not match.
+- Add the equations as they are :: $x + 4x$ does not cancel. ::: Added before the $x$ terms could cancel.
+~plan To remove $x$, both equations need the same number of $x$ in them.
 >> $4x + 12y = 28$ || Multiply every term of the first equation by $4$.
+~rule Distributive property | $4$ multiplies $x$, $3y$ and $7$
+~check Subtracting the second equation now removes $x$, leaving $7y = 14$.
 @@frq Basic | Add or subtract
 Solve by elimination.
 (a) [3] $x + y = 9$ and $x - y = 3$
+~plan One equation has $+y$ and the other $-y$, so adding removes $y$.
 >> $2x = 12$, so $x = 6$ || Add the equations so that $y$ cancels. || M1
 >> $6 + y = 9$ || Substitute $x = 6$ into the first equation. || M1
 >> $y = 3$ || Subtract $6$. || A1
 >> [[plot -1 11 -3 10 | line -1,9 | dash 1,-3 | pt 6,3 e (6, 3)]]
+~skip rule: this is elimination by adding
+~check In the second equation, $6 - 3 = 3$.
 = $(6, 3)$
 ?? 6+3==9 and 6-3==3
 (b) [3] $5x + 2y = 24$ and $3x + 2y = 16$
+~plan Both equations contain $+2y$, so subtracting one from the other removes it.
 >> $2x = 8$, so $x = 4$ || Subtract the second equation from the first. || M1
 >> $3(4) + 2y = 16$ || Substitute $x = 4$. || M1
 >> $y = 2$ || Subtract $12$, then divide by $2$. || A1
+~skip rule: this is elimination by subtracting
+~check The first equation gives $20 + 4 = 24$.
 = $(4, 2)$
 ?? 5*4+2*2==24 and 3*4+2*2==16
 @@frq On-level | Multiply first
 (a) [4] Solve $2x + 3y = 13$ and $4x - y = 5$.
+~plan No pair of terms matches yet. Scale one equation so that the $y$ terms become opposites.
 >> $12x - 3y = 15$ || Multiply the second equation by $3$. || M1
+~rule Distributive property | $3$ multiplies $4x$, $-y$ and $5$
 >> $14x = 28$, so $x = 2$ || Add it to the first equation and divide. || M1
 >> $2(2) + 3y = 13$ || Substitute $x = 2$. || A1
 >> $y = 3$ || Subtract $4$, then divide by $3$. || A1
 >> [[plot -2 6 -5 6 | grid | line -0.6667,4.3333 | dash 4,-5 | pt 2,3 ne (2, 3)]]
+~check The second equation gives $8 - 3 = 5$.
 = $(2, 3)$
 ?? 2*2+3*3==13 and 4*2-3==5
 
@@ -157,50 +214,72 @@ Solve by elimination.
 @@mcq Definition
 A system whose lines are parallel and different has
 * no solution :: The lines never meet.
-- one solution :: That needs different slopes.
-- infinitely many solutions :: That needs the same line twice.
-- two solutions :: Two lines cannot cross twice.
+- one solution :: That needs different slopes. ::: Parallel lines cannot give even one shared point.
+- infinitely many solutions :: That needs the same line twice. ::: Confused different lines with two copies of one line.
+- two solutions :: Two lines cannot cross twice. ::: Expected straight lines to be able to cross again.
+~plan A solution is a shared point. Picture whether parallel lines can have one.
 >> [[plot -6 6 -4.5 4.5 | grid | line 1,2 | dash 1,-1]] || Parallel lines have no point in common.
->> Parallel lines have the same slope and different intercepts || They never cross.
+>> Same slope, different intercepts || Describe what makes lines parallel and different.
+~rule Parallel lines | equal slopes, so the gap between them never closes
+~check For instance $y = x + 2$ and $y = x - 1$ stay $3$ apart for every $x$.
 @@mcq Key idea
 How many solutions has $y = 2x + 3$ and $y = 2x - 1$?
 * None :: Same slope, different intercepts.
-- One :: The slopes are equal, so the lines do not cross.
-- Infinitely many :: The intercepts differ.
-- Two :: This is not possible for lines.
+- One :: The slopes are equal, so the lines do not cross. ::: Expected a crossing although the slopes match.
+- Infinitely many :: The intercepts differ. ::: Ignored the different intercepts.
+- Two :: This is not possible for lines. ::: Thought two straight lines can meet twice.
+~plan Both equations are already in the same form, so compare the two numbers in each.
 >> [[plot -6 6 -4 8 | grid | line 2,3 | dash 2,-1]] || Both lines have slope 2, so they never meet.
 >> Both slopes are $2$, intercepts are $3$ and $-1$ || Compare the slopes and intercepts.
+~rule Parallel lines | $m_1 = m_2 = 2$
+~check Setting them equal gives $3 = -1$, which is never true.
 @@mcq Conclusion
 Solving a system leads to $0 = 0$. What does this mean?
 * Infinitely many solutions :: The two equations describe the same line.
-- No solution :: That gives a false statement, such as $0 = 5$.
-- The solution is $(0, 0)$ :: The statement has no variables.
-- One solution :: A single solution gives a value of $x$.
->> $0 = 0$ is always true || Every point on the line works.
+- No solution :: That gives a false statement, such as $0 = 5$. ::: Mixed up a true statement with a false one.
+- The solution is $(0, 0)$ :: The statement has no variables. ::: Read the zeros as coordinates.
+- One solution :: A single solution gives a value of $x$. ::: Took the loss of the letters to mean one answer.
+~plan The variables have vanished. Ask whether what remains is true or false.
+>> $0 = 0$ is always true || Nothing restricts the value of $x$.
+~skip rule: this reads what is left after solving
+~check The same happens with $y = x$ and $2y = 2x$, which draw one line.
 @@frq Basic | Compare slopes
 State the number of solutions.
 (a) [2] $y = -x + 4$ and $y = -x + 4$
+~plan Compare the two slopes first, then the two intercepts.
 >> Same slope and intercept || Compare the equations. || M1
 >> Infinitely many solutions || The two lines are the same. || A1
+~skip rule: this compares two equations
+~check Every point on $y = -x + 4$ satisfies both.
 = Infinitely many
 ?? expand((-x+4)-(-x+4))==0
 (b) [2] $y = 3x + 2$ and $y = -3x + 2$
+~plan Lines with different slopes must cross exactly once.
 >> Slopes $3$ and $-3$ are different || Compare the slopes. || M1
->> One solution, $(0, 2)$ || The lines share only their intercept. || A1
+>> One solution, $(0, 2)$ || The lines share their intercept. || A1
 >> [[plot -6 6 -4 8 | grid | line 3,2 | dash -3,2 | pt 0,2 e (0, 2)]]
+~rule Slope-intercept form | both have $b = 2$
+~check Away from $x = 0$, for example at $x = 1$, the values are $5$ and $-1$.
 = One
 ?? 3*0+2==-3*0+2
 @@frq On-level | Rewrite first
 (a) [3] How many solutions has $2x + y = 5$ and $4x + 2y = 10$? Explain.
->> $y = -2x + 5$ and $y = -2x + 5$ || Write each equation in slope-intercept form. || M1
+~plan Write both equations in the same form, so that slopes and intercepts can be compared.
+>> $y = -2x + 5$ and $y = -2x + 5$ || Solve each equation for $y$. || M1
+~rule Slope-intercept form | $m = -2$, $b = 5$ in both
 >> Same slope and same intercept || Compare the two forms. || A1
 >> Infinitely many solutions || The second equation is $2$ times the first. || R1
+~check The point $(1, 3)$ satisfies both, and so does $(2, 1)$.
 = Infinitely many
 ?? expand(2*(2*x+y-5)-(4*x+2*y-10))==0
 (b) [3] How many solutions has $x - y = 1$ and $3x - 3y = 6$?
+~plan Try to make the left sides identical, then see whether the right sides agree.
 >> $3x - 3y = 3$ || Multiply the first equation by $3$. || M1
+~rule Distributive property | $3$ multiplies $x$, $-y$ and $1$
 >> $3x - 3y$ cannot equal both $3$ and $6$ || Compare with the second equation. || R1
 >> No solution || The lines are parallel. || A1
 >> [[plot -6 6 -4.5 4.5 | grid | line 1,-1 | dash 1,-2]] || The same slope and different intercepts.
+~rule Parallel lines | both have slope $1$
+~check Solved for $y$, they are $y = x - 1$ and $y = x - 2$.
 = No solution
 ?? 3*1!=6

@@ -669,8 +669,7 @@ window.UNITS.t3={
            "$y = kx$, so $\\dfrac{y}{x} = k$",
            "$x = 4$, $y = 52$, so $k = 13$"
           ]
-         ],
-         "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
+         ]
         },
         {
          "w": "$y = 13 \\times 30 = 390$",
@@ -1001,7 +1000,8 @@ window.UNITS.t3={
            "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
            "$a = 3$, $h = 1$, $k = -2$"
           ]
-         ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
         },
         {
          "w": "$y = -2$",
@@ -1394,7 +1394,8 @@ window.UNITS.t3={
            "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
            ""
           ]
-         ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
          "w": "$f(x) = 3 + \\dfrac{1}{x + 2}$",

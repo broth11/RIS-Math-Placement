@@ -44,6 +44,7 @@ Composite function | $(f \circ g)(x) = f(g(x))$ | The inside function runs first
 Inverse functions | $f(g(x)) = x$ and $g(f(x)) = x$ | Each function undoes the other, so doing both brings back the starting number.
 
 # Lines
+Slope | $m = \dfrac{y_2 - y_1}{x_2 - x_1}$ | Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$.
 Slope-intercept form | $y = mx + b$ | At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$.
 Point-slope form | $y - y_1 = m(x - x_1)$ | The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\dfrac{y - y_1}{x - x_1} = m$. Multiply across.
 Parallel lines | $m_2 = m_1$ | Parallel lines rise by the same amount for each step across, so they never get closer or farther apart.
@@ -76,6 +77,7 @@ Cosine ratio | $\cos\theta = \dfrac{\text{adjacent}}{\text{hypotenuse}}$ | Enlar
 Tangent ratio | $\tan\theta = \dfrac{\text{opposite}}{\text{adjacent}}$ | Tangent measures the steepness of a line at angle $\theta$: rise over run. Every right triangle with that angle has the same steepness.
 Inverse trigonometric ratio | if $\sin\theta = k$, then $\theta = \sin^{-1}k$, and the same for $\cos$ and $\tan$ | The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it.
 Pythagorean theorem | $a^2 + b^2 = c^2$, where $c$ is the hypotenuse | The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$.
+Area of a trapezoid | $A = \dfrac{h(a + b)}{2}$ | Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$.
 Angle sum of a triangle | $A + B + C = 180^\circ$ | A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line.
 Alternate angles | a line crossing two parallel lines makes equal alternate angles | A straight line meets two parallels at the same slant. So an angle of depression equals the angle of elevation back up the same line.
 Isosceles triangle altitude | the altitude to the base bisects the base and the top angle | The altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent.

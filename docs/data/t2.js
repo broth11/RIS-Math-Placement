@@ -2047,7 +2047,8 @@ window.UNITS.t2={
            "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
            "$n = 3$, $a = 5$, $b = 49$"
           ]
-         ]
+         ],
+         "y": "Raise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$\\dfrac{\\sqrt[3]{5}}{\\sqrt[3]{49}} \\cdot \\dfrac{\\sqrt[3]{7}}{\\sqrt[3]{7}}$",

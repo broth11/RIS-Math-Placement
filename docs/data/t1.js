@@ -7870,8 +7870,7 @@ window.UNITS.t1={
          "a polynomial can only change sign at a zero",
          ""
         ]
-       ],
-       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+       ]
       },
       {
        "w": "$(-\\infty, -3] \\cup [1, 4]$",

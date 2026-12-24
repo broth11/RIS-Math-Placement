@@ -23,12 +23,14 @@ window.UNITS.e1={
       {
        "t": "Divide both sides by $4$",
        "fb": "This gives $\\dfrac{x}{16}$, which moves further from $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided again when the division needs to be undone."
       },
       {
        "t": "Add $4$ to both sides",
        "fb": "Addition does not undo a division.",
-       "ok": false
+       "ok": false,
+       "y": "Used addition to undo a division."
       },
       {
        "t": "Multiply both sides by $4$",
@@ -38,17 +40,24 @@ window.UNITS.e1={
       {
        "t": "Multiply both sides by $-12$",
        "fb": "This does not get $x$ alone.",
-       "ok": false
+       "ok": false,
+       "y": "Picked up the number on the right instead of the number attached to $x$."
       }
      ],
      "sol": [
+      {
+       "p": "Ask what is being done to $x$. The first step is the operation that undoes it."
+      },
       {
        "w": "$\\dfrac{x}{4} \\cdot 4 = -12 \\cdot 4$",
        "r": "Multiply both sides by $4$."
       },
       {
        "w": "$x = -48$",
-       "r": "Write the value of $x$."
+       "r": "Simplify each side."
+      },
+      {
+       "k": "A quarter of $-48$ is $-12$."
       }
      ],
      "marks": 1
@@ -62,17 +71,20 @@ window.UNITS.e1={
       {
        "t": "They should have multiplied by $9$",
        "fb": "$9$ is subtracted, not divided.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a subtraction as if it were a multiplication."
       },
       {
        "t": "Nothing is wrong",
        "fb": "$-11 - 9 = -20$, not $-2$.",
-       "ok": false
+       "ok": false,
+       "y": "Did not put the value back into the equation."
       },
       {
        "t": "The sign of $-2$ should change to $+2$",
        "fb": "A number keeps its sign unless an operation changes it.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of a term that was not being moved."
       },
       {
        "t": "They subtracted $9$ instead of adding it",
@@ -82,12 +94,18 @@ window.UNITS.e1={
      ],
      "sol": [
       {
+       "p": "Solve it correctly first, then compare with what the student wrote."
+      },
+      {
        "w": "$x - 9 + 9 = -2 + 9$",
        "r": "Add $9$ to both sides."
       },
       {
        "w": "$x = 7$",
-       "r": "Check: $7 - 9 = -2$."
+       "r": "Simplify, and compare with $-11$."
+      },
+      {
+       "k": "Putting it back gives $7 - 9 = -2$, while $-11 - 9 = -20$."
       }
      ],
      "marks": 1
@@ -106,23 +124,32 @@ window.UNITS.e1={
       {
        "t": "$x - 5 = 0$",
        "fb": "This gives $x = 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Undid the division but lost the sign."
       },
       {
        "t": "$x + 5 = 10$",
        "fb": "This gives $x = 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Found the solution of $x - 5 = 0$ or missed the sign."
       },
       {
        "t": "$\\dfrac{x}{5} = 1$",
        "fb": "This gives $x = 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the sign of the $5$ on the left without moving it across."
       }
      ],
      "sol": [
       {
+       "p": "A solution is a value that makes the equation true. Try $x = -5$ in each one."
+      },
+      {
        "w": "$-3(-5) = 15$",
-       "r": "Substitute $x = -5$. A solution makes the equation true."
+       "r": "Substitute $x = -5$."
+      },
+      {
+       "k": "The other three give $0$, $-1$ and $-10$ on the left, which miss their right sides."
       }
      ],
      "marks": 1
@@ -140,9 +167,15 @@ window.UNITS.e1={
        "text": "$y + 7 = -4$",
        "sol": [
         {
+         "p": "$7$ is added to $y$, so subtract it from both sides."
+        },
+        {
          "w": "$y = -4 - 7 = -11$",
          "r": "Subtract $7$ from both sides.",
          "m": "A1"
+        },
+        {
+         "k": "Putting it back, $-11 + 7 = -4$."
         }
        ],
        "ans": "$y = -11$"
@@ -153,9 +186,15 @@ window.UNITS.e1={
        "text": "$-6k = 42$",
        "sol": [
         {
+         "p": "The unknown is multiplied by $-6$, and division undoes that."
+        },
+        {
          "w": "$k = \\dfrac{42}{-6} = -7$",
          "r": "Divide both sides by $-6$.",
          "m": "A1"
+        },
+        {
+         "k": "Two negatives multiply to a positive: $-6 \\times (-7) = 42$."
         }
        ],
        "ans": "$k = -7$"
@@ -166,9 +205,15 @@ window.UNITS.e1={
        "text": "$\\dfrac{m}{3} = 8$",
        "sol": [
         {
+         "p": "Here $m$ is divided by $3$, so multiply both sides by $3$."
+        },
+        {
          "w": "$m = 8 \\times 3 = 24$",
          "r": "Multiply both sides by $3$.",
          "m": "A1"
+        },
+        {
+         "k": "A third of $24$ is $8$."
         }
        ],
        "ans": "$m = 24$"
@@ -189,6 +234,9 @@ window.UNITS.e1={
        "text": "$4n - 9 = 27$",
        "sol": [
         {
+         "p": "Undo the operations in reverse order. The $9$ was taken away last, so it is dealt with first."
+        },
+        {
          "w": "$4n = 36$",
          "r": "Add $9$ to both sides.",
          "m": "M1"
@@ -197,6 +245,9 @@ window.UNITS.e1={
          "w": "$n = 9$",
          "r": "Divide both sides by $4$.",
          "m": "A1"
+        },
+        {
+         "k": "With $n = 9$ the left side is $36 - 9 = 27$."
         }
        ],
        "ans": "$n = 9$"
@@ -207,6 +258,9 @@ window.UNITS.e1={
        "text": "$\\dfrac{p}{5} + 6 = 2$",
        "sol": [
         {
+         "p": "Clear the added number first, so that the fraction stands alone."
+        },
+        {
          "w": "$\\dfrac{p}{5} = -4$",
          "r": "Subtract $6$ from both sides.",
          "m": "M1"
@@ -215,6 +269,9 @@ window.UNITS.e1={
          "w": "$p = -20$",
          "r": "Multiply both sides by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "A fifth of $-20$ is $-4$, and $-4 + 6 = 2$."
         }
        ],
        "ans": "$p = -20$"
@@ -225,8 +282,11 @@ window.UNITS.e1={
        "text": "A taxi ride costs a fixed fee of $40$ baht plus $8$ baht for each kilometer. A ride costs $136$ baht. How far was it?",
        "sol": [
         {
+         "p": "The fee is paid once and the other charge repeats for each kilometer. Build the total from those two."
+        },
+        {
          "w": "$40 + 8d = 136$",
-         "r": "Write an equation with $d$ for the distance in kilometers.",
+         "r": "Let $d$ be the distance in kilometers, and write the cost of the ride.",
          "m": "M1"
         },
         {
@@ -238,6 +298,9 @@ window.UNITS.e1={
          "w": "$d = 12$",
          "r": "Divide both sides by $8$. The ride was $12$ km.",
          "m": "A1"
+        },
+        {
+         "k": "Twelve kilometers cost $96$ baht, and the fee brings it to $136$ baht."
         }
        ],
        "ans": "$12$ km"
@@ -356,7 +419,8 @@ window.UNITS.e1={
       {
        "t": "$2x(x + 4) = 20$",
        "fb": "The $-x$ cannot join the $3$ outside the bracket.",
-       "ok": false
+       "ok": false,
+       "y": "Combined a term outside the bracket with the number in front of it."
       },
       {
        "t": "$3x + 12 - x = 20$",
@@ -366,22 +430,38 @@ window.UNITS.e1={
       {
        "t": "$x + 4 - x = 17$",
        "fb": "$3$ multiplies the bracket, so it cannot be subtracted.",
-       "ok": false
+       "ok": false,
+       "y": "Removed the multiplier as if it were something that had been added."
       },
       {
        "t": "$3x + 4 - x = 20$",
        "fb": "The $3$ must multiply the $4$ as well.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied only the first term in the bracket."
       }
      ],
      "sol": [
       {
+       "p": "The number in front of the bracket multiplies everything inside. Look for the line that does that."
+      },
+      {
        "w": "$3x + 12 - x = 20$",
-       "r": "Multiply each term in the bracket by $3$."
+       "r": "Multiply each term in the bracket by $3$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 3$, $b = x$, $c = 4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$2x + 12 = 20$, so $x = 4$",
-       "r": "Collect the $x$ terms, then undo the addition and the multiplication."
+       "r": "Collect the $x$ terms, then solve."
+      },
+      {
+       "k": "In the original, $3(4 + 4) - 4 = 20$."
       }
      ],
      "marks": 1
@@ -395,17 +475,20 @@ window.UNITS.e1={
       {
        "t": "The bracket should be removed with no change",
        "fb": "Each term must be multiplied by $-2$.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the multiplier altogether."
       },
       {
        "t": "Nothing is wrong",
        "fb": "Try $x = 0$: the left side is $10$, the right side is $-10$.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted the line without testing it with a number."
       },
       {
        "t": "The first term should be $+2x$",
        "fb": "$-2 \\times x = -2x$ is correct.",
-       "ok": false
+       "ok": false,
+       "y": "Changed a term that was already correct."
       },
       {
        "t": "The second term should be $+10$",
@@ -415,12 +498,22 @@ window.UNITS.e1={
      ],
      "sol": [
       {
-       "w": "$-2(x - 5) = -2x + 10$",
-       "r": "Multiply both terms by $-2$."
+       "p": "Expand the bracket yourself, watching the signs, and compare term by term."
       },
       {
-       "w": "$x = 0$: $-2(-5) = 10$",
-       "r": "Check with a number."
+       "w": "$-2(x - 5) = -2x + 10$",
+       "r": "Multiply both terms by $-2$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = -2$, $b = x$, $c = 5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "At $x = 0$ the left side is $10$, so the constant must be $+10$."
       }
      ],
      "marks": 1
@@ -434,12 +527,14 @@ window.UNITS.e1={
       {
        "t": "$10x = 22$",
        "fb": "$x$ terms and numbers cannot be combined.",
-       "ok": false
+       "ok": false,
+       "y": "Combined terms that are not alike."
       },
       {
        "t": "$7x + 7 = 22$",
        "fb": "The $2x$ is subtracted, not added.",
-       "ok": false
+       "ok": false,
+       "y": "Added the $x$ terms when one of them is subtracted."
       },
       {
        "t": "$3x + 7 = 22$",
@@ -449,17 +544,28 @@ window.UNITS.e1={
       {
        "t": "$3x = 29$",
        "fb": "$7$ must be subtracted from both sides, not added.",
-       "ok": false
+       "ok": false,
+       "y": "Moved $7$ across without changing what is done to it."
       }
      ],
      "sol": [
       {
-       "w": "$5x - 2x = 3x$",
-       "r": "Collect the like terms."
+       "p": "Tidy the left side before moving anything. Which terms can be combined?"
       },
       {
        "w": "$3x + 7 = 22$",
-       "r": "Keep the $+7$ and the $22$."
+       "r": "Combine the two $x$ terms.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$5x - 2x = 3x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Both equations give $x = 5$."
       }
      ],
      "marks": 1
@@ -477,12 +583,23 @@ window.UNITS.e1={
        "text": "$2(x + 6) = 30$",
        "sol": [
         {
+         "p": "The bracket is multiplied by $2$. You can expand it, or divide both sides by $2$ first."
+        },
+        {
          "h": "Method 1: Expand"
         },
         {
          "w": "$2x + 12 = 30$",
          "r": "Multiply each term by $2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 2$, $b = x$, $c = 6$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$2x = 18$, so $x = 9$",
@@ -501,6 +618,9 @@ window.UNITS.e1={
          "w": "$x = 9$",
          "r": "Subtract $6$ from both sides.",
          "m": "A1"
+        },
+        {
+         "k": "Twice the bracket is $2 \\times 15 = 30$."
         }
        ],
        "ans": "$x = 9$"
@@ -511,14 +631,28 @@ window.UNITS.e1={
        "text": "$7a + 3a - 4 = 46$",
        "sol": [
         {
+         "p": "Collect the two $a$ terms first, which leaves an ordinary two-step equation."
+        },
+        {
          "w": "$10a - 4 = 46$",
-         "r": "Collect the $a$ terms.",
-         "m": "M1"
+         "r": "Combine the $a$ terms.",
+         "m": "M1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$7a + 3a = 10a$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "w": "$10a = 50$, so $a = 5$",
          "r": "Add $4$ to both sides, then divide by $10$.",
          "m": "A1"
+        },
+        {
+         "k": "Back in the question, $35 + 15 - 4 = 46$."
         }
        ],
        "ans": "$a = 5$"
@@ -539,9 +673,20 @@ window.UNITS.e1={
        "text": "Solve $4(2y - 1) - 3y = 31$.",
        "sol": [
         {
+         "p": "Remove the bracket first, so that the $y$ terms can be collected."
+        },
+        {
          "w": "$8y - 4 - 3y = 31$",
          "r": "Multiply each term in the bracket by $4$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 4$, $b = 2y$, $c = 1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$5y - 4 = 31$, so $5y = 35$",
@@ -552,6 +697,9 @@ window.UNITS.e1={
          "w": "$y = 7$",
          "r": "Divide both sides by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "The bracket is then $13$, and $4 \\times 13 - 21 = 31$."
         }
        ],
        "ans": "$y = 7$"
@@ -562,9 +710,20 @@ window.UNITS.e1={
        "text": "The angles of a triangle are $x^\\circ$, $2x^\\circ$ and $(x + 20)^\\circ$. Find $x$ and the largest angle.\n\n[[geo auto 300 230 | poly 0,0 8,0 6.969,5.848 | ang 0,0 6.969,5.848 8,0 x° | ang 8,0 0,0 6.969,5.848 2x° | ang 6.969,5.848 8,0 0,0 (x + 20)°]]",
        "sol": [
         {
+         "p": "A fact about triangles turns the three labels into one equation."
+        },
+        {
          "w": "$x + 2x + (x + 20) = 180$",
-         "r": "The angles of a triangle add to $180^\\circ$.",
-         "m": "M1"
+         "r": "Add the three angles and set the total equal to $180$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Angle sum of a triangle",
+           "$A + B + C = 180^\\circ$",
+           "the angles are $x$, $2x$ and $x + 20$ degrees"
+          ]
+         ],
+         "y": "A line through one corner, parallel to the opposite side, shows the three angles fitting together into a straight line."
         },
         {
          "w": "$4x + 20 = 180$, so $x = 40$",
@@ -575,6 +734,9 @@ window.UNITS.e1={
          "w": "Largest angle: $2x = 80^\\circ$",
          "r": "Compare $40^\\circ$, $80^\\circ$ and $60^\\circ$.",
          "m": "A1"
+        },
+        {
+         "k": "The three angles $40^\\circ$, $80^\\circ$ and $60^\\circ$ total $180^\\circ$."
         }
        ],
        "ans": "$x = 40$; largest angle $80^\\circ$"
@@ -697,7 +859,8 @@ window.UNITS.e1={
       {
        "t": "Add $3x$ to both sides",
        "fb": "This makes more terms, not fewer.",
-       "ok": false
+       "ok": false,
+       "y": "Moved a variable term the wrong way, which adds more of it."
       },
       {
        "t": "Subtract $5x$ from both sides",
@@ -707,15 +870,20 @@ window.UNITS.e1={
       {
        "t": "Subtract $8$ from both sides",
        "fb": "$8$ is a coefficient, not a separate term.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a coefficient as if it were added."
       },
       {
        "t": "Divide both sides by $8x$",
        "fb": "Dividing by the variable loses information and does not isolate $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by the unknown, which leaves it on both sides."
       }
      ],
      "sol": [
+      {
+       "p": "With the unknown on both sides, the first aim is to get it onto one side only."
+      },
       {
        "w": "$3x - 3 = 12$",
        "r": "Subtract $5x$ from both sides."
@@ -723,6 +891,9 @@ window.UNITS.e1={
       {
        "w": "$x = 5$",
        "r": "Add $3$, then divide by $3$."
+      },
+      {
+       "k": "Both sides of the original equal $37$ when $x = 5$."
       }
      ],
      "marks": 1
@@ -736,7 +907,8 @@ window.UNITS.e1={
       {
        "t": "Every number is a solution",
        "fb": "That happens when the statement is true, such as $1 = 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up a false statement with one that is always true."
       },
       {
        "t": "There is no solution",
@@ -746,22 +918,30 @@ window.UNITS.e1={
       {
        "t": "The solution is $x = 1$",
        "fb": "There is no $x$ left to give a value.",
-       "ok": false
+       "ok": false,
+       "y": "Took the $1$ on the left to be the value of $x$."
       },
       {
        "t": "The solution is $x = -3$",
        "fb": "There is no $x$ left to give a value.",
-       "ok": false
+       "ok": false,
+       "y": "Read a leftover number as the value of $x$."
       }
      ],
      "sol": [
+      {
+       "p": "Watch what happens to $x$. Then ask whether the statement left behind is true."
+      },
       {
        "w": "$4x + 1 - 4x = 4x - 3 - 4x$",
        "r": "Subtract $4x$ from both sides."
       },
       {
        "w": "$1 = -3$ is false",
-       "r": "No value of $x$ can make it true."
+       "r": "The variable has gone, so no value can repair it."
+      },
+      {
+       "k": "Adding $1$ and subtracting $3$ from the same number can never give equal results."
       }
      ],
      "marks": 1
@@ -780,27 +960,44 @@ window.UNITS.e1={
       {
        "t": "$x + 2 = 2x$",
        "fb": "This has only $x = 2$.",
-       "ok": false
+       "ok": false,
+       "y": "Picked an equation that holds at just one value."
       },
       {
        "t": "$2(x + 5) = 2x + 5$",
        "fb": "This has no solution.",
-       "ok": false
+       "ok": false,
+       "y": "Expanded only one of the terms in the bracket."
       },
       {
        "t": "$2x + 5 = x + 5$",
        "fb": "This has only $x = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "An equation with a single solution was taken to be always true."
       }
      ],
      "sol": [
       {
+       "p": "An equation is true for every value when the two sides are the same expression."
+      },
+      {
        "w": "$2(x + 5) = 2x + 10$",
-       "r": "Multiply out the left side."
+       "r": "Multiply out the left side.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 2$, $b = x$, $c = 5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "All real numbers are solutions",
-       "r": "Both sides match for every $x$."
+       "r": "Both sides match term for term."
+      },
+      {
+       "k": "Try $x = 0$ and $x = 3$: the sides give $10$ and $10$, then $16$ and $16$."
       }
      ],
      "marks": 1
@@ -818,6 +1015,9 @@ window.UNITS.e1={
        "text": "$6x = 2x + 28$",
        "sol": [
         {
+         "p": "Move the variable terms together on one side, then divide."
+        },
+        {
          "w": "$4x = 28$",
          "r": "Subtract $2x$ from both sides.",
          "m": "M1"
@@ -826,6 +1026,9 @@ window.UNITS.e1={
          "w": "$x = 7$",
          "r": "Divide both sides by $4$.",
          "m": "A1"
+        },
+        {
+         "k": "Each side comes to $42$."
         }
        ],
        "ans": "$x = 7$"
@@ -836,6 +1039,9 @@ window.UNITS.e1={
        "text": "$9w - 5 = 4w + 25$",
        "sol": [
         {
+         "p": "Keep the variable on the side with more of it, so that its coefficient stays positive."
+        },
+        {
          "w": "$5w - 5 = 25$",
          "r": "Subtract $4w$ from both sides.",
          "m": "M1"
@@ -844,6 +1050,9 @@ window.UNITS.e1={
          "w": "$5w = 30$, so $w = 6$",
          "r": "Add $5$ to both sides, then divide by $5$.",
          "m": "A1"
+        },
+        {
+         "k": "The left side is $54 - 5$ and the right side is $24 + 25$, both $49$."
         }
        ],
        "ans": "$w = 6$"
@@ -864,9 +1073,20 @@ window.UNITS.e1={
        "text": "Solve $3(2t + 1) = 4(t - 2) + 1$.",
        "sol": [
         {
+         "p": "Clear both brackets first. Then gather the variable on one side and the numbers on the other."
+        },
+        {
          "w": "$6t + 3 = 4t - 7$",
          "r": "Multiply out both brackets, then combine $-8 + 1$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$3$ into $2t + 1$, and $4$ into $t - 2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$2t = -10$",
@@ -877,6 +1097,9 @@ window.UNITS.e1={
          "w": "$t = -5$",
          "r": "Divide both sides by $2$.",
          "m": "A1"
+        },
+        {
+         "k": "With $t = -5$, the two sides are $3 \\times (-9)$ and $4 \\times (-7) + 1$, both $-27$."
         }
        ],
        "ans": "$t = -5$"
@@ -887,8 +1110,11 @@ window.UNITS.e1={
        "text": "Gym A charges $300$ baht to join and $120$ baht a visit. Gym B charges $600$ baht to join and $70$ baht a visit. After how many visits do they cost the same?",
        "sol": [
         {
+         "p": "Write each gym's cost as an expression. The costs are the same when the two expressions are equal."
+        },
+        {
          "w": "$300 + 120v = 600 + 70v$",
-         "r": "Write both costs with $v$ for the number of visits, and set them equal.",
+         "r": "Let $v$ be the number of visits, and set the costs equal.",
          "m": "M1"
         },
         {
@@ -902,8 +1128,11 @@ window.UNITS.e1={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl visits | yl cost (baht)]]",
+         "f": "[[plot 0 9 0 1500 | fn 300+120*x | fd 600+70*x | pt 6,1020 se (6, 1020) | xl v (visits) | yl cost (baht)]]",
          "c": "Gym A is the solid line and Gym B is the dashed line."
+        },
+        {
+         "k": "At $6$ visits each gym has charged $1020$ baht."
         }
        ],
        "ans": "$6$ visits"
@@ -1026,12 +1255,14 @@ window.UNITS.e1={
       {
        "t": "Multiply both sides by $b$",
        "fb": "$b$ is added, not divided.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the added term as a divisor."
       },
       {
        "t": "Divide both sides by $y$",
        "fb": "$y$ is not attached to $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved the wrong letter off the right side."
       },
       {
        "t": "Subtract $b$ from both sides",
@@ -1041,10 +1272,14 @@ window.UNITS.e1={
       {
        "t": "Subtract $m$ from both sides",
        "fb": "$m$ multiplies $x$, it is not added.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the multiplier of $x$ as if it were added."
       }
      ],
      "sol": [
+      {
+       "p": "Work out what is done to $x$, then undo the last operation first."
+      },
       {
        "w": "$y - b = mx$",
        "r": "Subtract $b$ from both sides."
@@ -1052,6 +1287,9 @@ window.UNITS.e1={
       {
        "w": "$x = \\dfrac{y - b}{m}$",
        "r": "Divide both sides by $m$."
+      },
+      {
+       "k": "With $m = 2$, $b = 1$ and $x = 3$ we get $y = 7$, and $\\dfrac{7 - 1}{2} = 3$."
       }
      ],
      "marks": 1
@@ -1070,20 +1308,26 @@ window.UNITS.e1={
       {
        "t": "Divide only $P$ by $2$",
        "fb": "Both terms must be divided by $2$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided just one of the two terms on the right."
       },
       {
        "t": "Nothing is missing",
        "fb": "$l$ still has a coefficient of $2$ before this step.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped one step early."
       },
       {
        "t": "Add $2w$ instead of subtracting",
        "fb": "$2w$ is added to $2l$, so subtract it.",
-       "ok": false
+       "ok": false,
+       "y": "Added a term that should be removed by subtraction."
       }
      ],
      "sol": [
+      {
+       "p": "Solve for $l$ yourself and set your result beside the student's."
+      },
       {
        "w": "$P - 2w = 2l$",
        "r": "Subtract $2w$ from both sides."
@@ -1091,6 +1335,9 @@ window.UNITS.e1={
       {
        "w": "$l = \\dfrac{P - 2w}{2}$",
        "r": "Divide every term by $2$."
+      },
+      {
+       "k": "A $5$ by $3$ rectangle has $P = 16$, and $\\dfrac{16 - 6}{2} = 5$."
       }
      ],
      "marks": 1
@@ -1104,7 +1351,8 @@ window.UNITS.e1={
       {
        "t": "$t = \\dfrac{r}{d}$",
        "fb": "The fraction is upside down.",
-       "ok": false
+       "ok": false,
+       "y": "Divided the letters the wrong way round."
       },
       {
        "t": "$t = \\dfrac{d}{r}$",
@@ -1114,18 +1362,26 @@ window.UNITS.e1={
       {
        "t": "$t = dr$",
        "fb": "This multiplies instead of dividing.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $r$ instead of dividing."
       },
       {
        "t": "$t = d - r$",
        "fb": "$r$ multiplies $t$, so divide.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted a letter that is multiplying."
       }
      ],
      "sol": [
       {
+       "p": "In $d = rt$ the letter $t$ is multiplied by $r$. Undo that."
+      },
+      {
        "w": "$\\dfrac{d}{r} = t$",
        "r": "Divide both sides by $r$."
+      },
+      {
+       "k": "A trip of $120$ km at $60$ km per hour takes $\\dfrac{120}{60} = 2$ hours."
       }
      ],
      "marks": 1
@@ -1143,9 +1399,15 @@ window.UNITS.e1={
        "text": "Solve $A = lw$ for $w$.",
        "sol": [
         {
+         "p": "The letter wanted is multiplied by $l$, so divide by $l$."
+        },
+        {
          "w": "$w = \\dfrac{A}{l}$",
          "r": "Divide both sides by $l$.",
          "m": "A1"
+        },
+        {
+         "k": "Multiplying the result by $l$ gives back $A$."
         }
        ],
        "ans": "$w = \\dfrac{A}{l}$"
@@ -1156,6 +1418,9 @@ window.UNITS.e1={
        "text": "Solve $3x + y = 10$ for $y$, then find $y$ when $x = -2$.",
        "sol": [
         {
+         "p": "First get $y$ on its own. Then the value of $x$ can go straight in."
+        },
+        {
          "w": "$y = 10 - 3x$",
          "r": "Subtract $3x$ from both sides.",
          "m": "M1"
@@ -1164,6 +1429,9 @@ window.UNITS.e1={
          "w": "$y = 10 - 3(-2) = 16$",
          "r": "Substitute $x = -2$.",
          "m": "A1"
+        },
+        {
+         "k": "In the original, $3(-2) + 16 = 10$."
         }
        ],
        "ans": "$y = 10 - 3x$; $y = 16$"
@@ -1184,14 +1452,28 @@ window.UNITS.e1={
        "text": "Solve the formula for $h$.",
        "sol": [
         {
+         "p": "$h$ sits inside a product that is divided by $2$. Undo the division, then the multiplication."
+        },
+        {
          "w": "$2A = h(a + b)$",
          "r": "Multiply both sides by $2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a trapezoid",
+           "$A = \\dfrac{h(a + b)}{2}$",
+           "the formula being rearranged"
+          ]
+         ],
+         "y": "Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$."
         },
         {
          "w": "$h = \\dfrac{2A}{a + b}$",
          "r": "Divide both sides by $a + b$.",
          "m": "A1"
+        },
+        {
+         "k": "Put this $h$ back and $\\dfrac{h(a + b)}{2}$ simplifies to $A$."
         }
        ],
        "ans": "$h = \\dfrac{2A}{a + b}$"
@@ -1202,18 +1484,32 @@ window.UNITS.e1={
        "text": "A trapezoid has area $54$ cm², with parallel sides $8$ cm and $10$ cm. Find its height.",
        "sol": [
         {
+         "p": "Use the rearranged result from (a), since the height is the unknown this time."
+        },
+        {
          "f": "[[geo auto 240 150 | poly 0,0 10,0 8.8,6 0.8,6 | dash 0.8,6 0.8,0 | rt 0.8,0 10,0 0.8,6 | side 0.8,6 8.8,6 8 cm | side 10,0 0,0 10 cm | side 0.8,6 0.8,0 h | name 6.2,3 54 cm²]]",
          "c": ""
         },
         {
          "w": "$h = \\dfrac{2(54)}{8 + 10}$",
-         "r": "Substitute $A = 54$, $a = 8$ and $b = 10$ into the formula.",
-         "m": "M1"
+         "r": "Substitute $A = 54$, $a = 8$ and $b = 10$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a trapezoid",
+           "$A = \\dfrac{h(a + b)}{2}$",
+           "solved for $h$"
+          ]
+         ],
+         "y": "Two copies, one turned upside down, make a parallelogram with base $a + b$ and height $h$."
         },
         {
          "w": "$h = \\dfrac{108}{18} = 6$ cm",
          "r": "Carry out the division.",
          "m": "A1"
+        },
+        {
+         "k": "The average of $8$ and $10$ is $9$, and $9 \\times 6 = 54$ cm²."
         }
        ],
        "ans": "$h = 6$ cm"
