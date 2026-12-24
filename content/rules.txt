@@ -46,6 +46,9 @@ A square is never negative | $u^2 \ge 0$ for every real number $u$ | A positive 
 Completing the square | $x^2 + bx + \left(\dfrac{b}{2}\right)^2 = \left(x + \dfrac{b}{2}\right)^2$ | A square of side $x + \tfrac b2$ is made of $x^2$, two strips of $\tfrac b2$ by $x$, and a corner square of side $\tfrac b2$.
 Quadratic formula | if $ax^2 + bx + c = 0$ and $a \ne 0$, then $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ | It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$.
 Discriminant test | $b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none | The solutions use $\pm\sqrt{b^2 - 4ac}$, and a negative number has no real square root.
+Intercept form | $y = a(x - p)(x - q)$ has $x$-intercepts $p$ and $q$ | Each factor is $0$ at one of these values, so the whole product is $0$ there.
+Which way a parabola opens | $y = ax^2 + \cdots$: $a > 0$ opens upward, $a < 0$ opens downward | Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends.
+Stretching a graph | $y = a\,f(x)$: $|a| > 1$ stretches it, $0 < |a| < 1$ flattens it | Every height is multiplied by $a$ while the inputs stay where they are.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
