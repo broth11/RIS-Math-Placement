@@ -30,27 +30,44 @@ window.UNITS.f10={
       {
        "t": "$y \\ge 0$",
        "fb": "That is the range.",
-       "ok": false
+       "ok": false,
+       "y": "Described the outputs, while the domain is about inputs."
       },
       {
        "t": "$x > 0$",
        "fb": "$\\sqrt0 = 0$ is allowed.",
-       "ok": false
+       "ok": false,
+       "y": "Left out $0$, although its square root exists."
       },
       {
        "t": "all real numbers",
        "fb": "Negative inputs do not work.",
-       "ok": false
+       "ok": false,
+       "y": "Allowing negative inputs would need a real number whose square is negative."
       }
      ],
      "sol": [
+      {
+       "p": "Ask which numbers are allowed under the square root."
+      },
       {
        "f": "[[plot -3 10 -1 4 | grid | root 1,0,0 | pt 0,0 se (0, 0)]]",
        "c": "The graph starts at x = 0 and has no points to the left."
       },
       {
        "w": "The number under the root cannot be negative",
-       "r": "State the restriction."
+       "r": "State the restriction.",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x$ itself"
+        ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
+      },
+      {
+       "k": "The inputs $0$ and $9$ give $0$ and $3$, while $-1$ has no real value."
       }
      ],
      "marks": 1
@@ -69,27 +86,44 @@ window.UNITS.f10={
       {
        "t": "$x \\ge 0$",
        "fb": "The inside must be nonnegative.",
-       "ok": false
+       "ok": false,
+       "y": "Applied the condition to $x$ alone and forgot the $-5$."
       },
       {
        "t": "$x \\ge -5$",
        "fb": "The inside is $x - 5$.",
-       "ok": false
+       "ok": false,
+       "y": "Flipped the sign of the shift."
       },
       {
        "t": "$x \\le 5$",
        "fb": "Larger $x$ works.",
-       "ok": false
+       "ok": false,
+       "y": "Pointed the inequality the wrong way."
       }
      ],
      "sol": [
+      {
+       "p": "The whole expression under the root, not just $x$, must be $0$ or more."
+      },
       {
        "f": "[[plot -1 15 -1 4 | grid | root 1,5,0 | pt 5,0 nw (5, 0)]]",
        "c": "The graph starts at x = 5."
       },
       {
        "w": "$x - 5 \\ge 0$",
-       "r": "Set the inside at least $0$."
+       "r": "Set the inside at least $0$.",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x - 5$"
+        ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
+      },
+      {
+       "k": "At $x = 4$ the radicand would be $-1$, so $4$ is rightly left out."
       }
      ],
      "marks": 1
@@ -103,7 +137,8 @@ window.UNITS.f10={
       {
        "t": "Nothing is wrong",
        "fb": "At $x = 9$, $y = 1$.",
-       "ok": false
+       "ok": false,
+       "y": "At $x = 9$ the output is $1$, which is not at least $4$."
       },
       {
        "t": "The range is $y \\le 4$",
@@ -113,22 +148,38 @@ window.UNITS.f10={
       {
        "t": "The range is all real numbers",
        "fb": "It never goes above $4$.",
-       "ok": false
+       "ok": false,
+       "y": "Nothing above $4$ is ever reached, so the range has a top."
       },
       {
        "t": "The range is $y \\ge 0$",
        "fb": "The graph goes below the axis.",
-       "ok": false
+       "ok": false,
+       "y": "The graph keeps falling past the axis, so negative outputs occur too."
       }
      ],
      "sol": [
+      {
+       "p": "Find the largest output first, then see which way the graph goes from there."
+      },
       {
        "f": "[[plot -1 12 -1 6 | grid | root -1,0,4 | pt 0,4 ne (0, 4)]]",
        "c": "The highest point is (0, 4)."
       },
       {
        "w": "$-\\sqrt{x} \\le 0$, so $y \\le 4$",
-       "r": "Think about the sign of the root."
+       "r": "Think about the sign of the root.",
+       "rules": [
+        [
+         "Reflection in the x-axis",
+         "$y = -f(x)$",
+         "$\\sqrt x$ is turned into $-\\sqrt x$, then raised by $4$"
+        ]
+       ],
+       "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
+      },
+      {
+       "k": "At $x = 25$ the output is $-1$, well below $4$."
       }
      ],
      "marks": 1
@@ -146,6 +197,9 @@ window.UNITS.f10={
        "text": "Find $y$ for $x = 0, 4, 25$.",
        "sol": [
         {
+         "p": "A square root asks which number, zero or positive, has that square."
+        },
+        {
          "w": "$0$ and $2$",
          "r": "Take the square root.",
          "m": "A1"
@@ -153,11 +207,22 @@ window.UNITS.f10={
         {
          "w": "$5$",
          "r": "Take the square root of $25$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$\\sqrt{25} = 5$ because $5^2 = 25$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "f": "[[plot 0 30 0 7 | root 1,0,0 | pt 4,2 se (4, 2) | pt 25,5 se (25, 5)]]",
          "c": ""
+        },
+        {
+         "k": "Squaring $0$, $2$ and $5$ returns the inputs $0$, $4$ and $25$."
         }
        ],
        "ans": "$0, 2, 5$"
@@ -168,9 +233,23 @@ window.UNITS.f10={
        "text": "State the range.",
        "sol": [
         {
+         "p": "The outputs are square roots, which have a fixed sign."
+        },
+        {
          "w": "$y \\ge 0$",
          "r": "A square root is never negative.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "with an even root the result is zero or positive"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "The value $0$ occurs at $x = 0$, and very large inputs give very large outputs."
         }
        ],
        "ans": "$y \\ge 0$"
@@ -191,9 +270,20 @@ window.UNITS.f10={
        "text": "State the domain and range and find $y$ at $x = 11$.",
        "sol": [
         {
+         "p": "Read the domain from the inside and the range from the multiplier, then substitute."
+        },
+        {
          "w": "$x \\ge -5$",
          "r": "The inside is at least $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "$x + 5 \\ge 0$"
+          ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "w": "$y \\le 0$",
@@ -202,12 +292,15 @@ window.UNITS.f10={
         },
         {
          "w": "$y = -8$",
-         "r": "Put $x = 11$ into the rule.",
+         "r": "Put $x = 11$ into the function.",
          "m": "A1"
         },
         {
          "f": "[[plot -8 14 -10 3 | root -2,-5,0 | pt -5,0 ne (−5, 0) | pt 11,-8 ne (11, −8)]]",
          "c": ""
+        },
+        {
+         "k": "The point found, $(11, -8)$, agrees with both the domain and the range."
         }
        ],
        "ans": "$x \\ge -5$, $y \\le 0$, $-8$"
@@ -228,19 +321,49 @@ window.UNITS.f10={
        "text": "The graph of $y = \\sqrt{x}$ is moved $3$ units left and $2$ units down. Write the new rule and its range.",
        "sol": [
         {
+         "p": "A sideways move changes what is under the root, and a vertical move changes what is outside it."
+        },
+        {
          "w": "$y = \\sqrt{x + 3} - 2$",
          "r": "Left adds inside; down subtracts outside.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Shifting a graph",
+           "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+           "left $3$ is $x + 3$, and down $2$ is $-2$"
+          ]
+         ],
+         "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
         },
         {
          "w": "Domain $x \\ge -3$",
          "r": "The inside must be at least $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Even root domain",
+           "an even root needs $\\text{radicand} \\ge 0$",
+           "$x + 3 \\ge 0$"
+          ]
+         ],
+         "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
         },
         {
          "w": "Range $y \\ge -2$",
          "r": "The lowest output moves down by $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square root graph",
+           "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+           "the start point is $(-3, -2)$"
+          ]
+         ],
+         "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
+        },
+        {
+         "k": "The starting point $(0, 0)$ of the basic root graph has moved to $(-3, -2)$."
         }
        ],
        "ans": "$y = \\sqrt{x+3} - 2$, $y \\ge -2$"
@@ -251,6 +374,9 @@ window.UNITS.f10={
        "text": "Where does it cross the $x$-axis?",
        "sol": [
         {
+         "p": "The graph is on the $x$-axis when $y = 0$, so get the root alone."
+        },
+        {
          "w": "$\\sqrt{x + 3} = 2$",
          "r": "Set $y = 0$.",
          "m": "M1"
@@ -258,11 +384,22 @@ window.UNITS.f10={
         {
          "w": "$x = 1$",
          "r": "Square both sides and subtract $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Intercepts",
+           "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+           "on the $x$-axis $y = 0$"
+          ]
+         ],
+         "y": "Every point on an axis has no distance from that axis."
         },
         {
          "f": "[[plot -5 8 -3 4 | grid | root 1,-3,-2 | fd sqrt(x) | pt -3,-2 e (−3, −2) | pt 1,0 n (1, 0)]]",
          "c": "The dashed curve is y = √x."
+        },
+        {
+         "k": "The height at $x = 1$ is $2 - 2$, which is zero."
         }
        ],
        "ans": "$(1, 0)$"
@@ -296,17 +433,20 @@ window.UNITS.f10={
       {
        "t": "add $5$ to the right side first",
        "fb": "The $-5$ is under the root.",
-       "ok": false
+       "ok": false,
+       "y": "The $-5$ is trapped under the root until both sides are squared."
       },
       {
        "t": "take the square root of $4$",
        "fb": "The root is already there.",
-       "ok": false
+       "ok": false,
+       "y": "Taking a second root goes in the wrong direction."
       },
       {
        "t": "square only the left side",
        "fb": "Both sides must change.",
-       "ok": false
+       "ok": false,
+       "y": "Squaring one side alone breaks the equality."
       },
       {
        "t": "square both sides",
@@ -316,8 +456,22 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "p": "Squaring undoes a square root, and it must be done to both sides."
+      },
+      {
        "w": "$x - 5 = 16$",
-       "r": "Square both sides."
+       "r": "Square both sides.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$\\sqrt{x - 5} = 4$ means $x - 5 = 4^2$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "This gives $x = 21$, and the root of $16$ is indeed $4$."
       }
      ],
      "marks": 1
@@ -331,17 +485,20 @@ window.UNITS.f10={
       {
        "t": "one, $x = -16$",
        "fb": "$\\sqrt{-16}$ is not real.",
-       "ok": false
+       "ok": false,
+       "y": "A negative number under the root has no real value."
       },
       {
        "t": "one, $x = 16$",
        "fb": "$\\sqrt{16} = 4$, not $-4$.",
-       "ok": false
+       "ok": false,
+       "y": "The square root of $16$ is $+4$, not $-4$."
       },
       {
        "t": "two",
        "fb": "No value works.",
-       "ok": false
+       "ok": false,
+       "y": "A single square root gives one value, and never a negative one."
       },
       {
        "t": "none",
@@ -351,12 +508,26 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "p": "Look at the sign of the left side before doing any algebra."
+      },
+      {
        "f": "[[plot -2 18 -6 6 | root 1,0,0 | dash 0,-4]]",
        "c": "The graph of y = √x never reaches y = −4."
       },
       {
        "w": "$\\sqrt{x} \\ge 0$",
-       "r": "Compare the signs."
+       "r": "Compare the signs.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "a square root is never negative"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Squaring would give $x = 16$, but putting it back gives $4$, not $-4$."
       }
      ],
      "marks": 1
@@ -370,17 +541,20 @@ window.UNITS.f10={
       {
        "t": "Both work",
        "fb": "$\\sqrt{1}$ is not $-1$.",
-       "ok": false
+       "ok": false,
+       "y": "At $x = -1$ the left side is $+1$ and the right side is $-1$."
       },
       {
        "t": "Neither works",
        "fb": "$3$ works.",
-       "ok": false
+       "ok": false,
+       "y": "One of the two values does satisfy the equation."
       },
       {
        "t": "$x = 3$ fails",
        "fb": "$\\sqrt9 = 3$.",
-       "ok": false
+       "ok": false,
+       "y": "The value $3$ gives $3$ on both sides, so it is fine."
       },
       {
        "t": "$x = -1$ fails: $\\sqrt1 = 1 \\ne -1$",
@@ -390,12 +564,18 @@ window.UNITS.f10={
      ],
      "sol": [
       {
+       "p": "Squaring can invent solutions, so test each value in the original equation."
+      },
+      {
        "f": "[[plot -3 6 -3 5 | grid | root 1.4142,-1.5,0 | dash 1,0 | pt 3,3 se (3, 3) | open -1,-1]]",
        "c": "The curve and the line meet only at x = 3. At x = −1 the curve is above the x-axis and the line is below it."
       },
       {
        "w": "$\\sqrt{2(-1) + 3} = 1 \\ne -1$",
        "r": "Put each value back."
+      },
+      {
+       "k": "The other value is genuine, since $\\sqrt{2(3) + 3}$ equals $3$."
       }
      ],
      "marks": 1
@@ -413,6 +593,9 @@ window.UNITS.f10={
        "text": "Solve $\\sqrt{x} = 12$.",
        "sol": [
         {
+         "p": "Square both sides to remove the root."
+        },
+        {
          "w": "$x = 12^2$",
          "r": "Square both sides.",
          "m": "M1"
@@ -420,7 +603,18 @@ window.UNITS.f10={
         {
          "w": "$x = 144$",
          "r": "Work out the square.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$\\sqrt x = 12$ means $x = 12^2$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "Taking the root of $144$ returns $12$."
         }
        ],
        "ans": "$144$"
@@ -441,6 +635,9 @@ window.UNITS.f10={
        "text": "Solve $\\sqrt{x - 4} + 2 = 8$.",
        "sol": [
         {
+         "p": "Get the root alone before squaring, or squaring will not remove it."
+        },
+        {
          "w": "$\\sqrt{x - 4} = 6$",
          "r": "Subtract $2$.",
          "m": "M1"
@@ -448,12 +645,23 @@ window.UNITS.f10={
         {
          "w": "$x - 4 = 36$",
          "r": "Square both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$\\sqrt{x - 4} = 6$ means $x - 4 = 6^2$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
         },
         {
          "w": "$x = 40$",
          "r": "Add $4$.",
          "m": "A1"
+        },
+        {
+         "k": "Putting $40$ back, $\\sqrt{36} + 2$ makes $8$."
         }
        ],
        "ans": "$40$"
@@ -464,6 +672,9 @@ window.UNITS.f10={
        "text": "Solve $-3\\sqrt{x} + 10 = 4$.",
        "sol": [
         {
+         "p": "Undo the $+10$, then the $-3$, and only then square."
+        },
+        {
          "w": "$\\sqrt{x} = 2$",
          "r": "Subtract $10$ and divide by $-3$.",
          "m": "M1"
@@ -472,6 +683,9 @@ window.UNITS.f10={
          "w": "$x = 4$",
          "r": "Square both sides.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 4$ the left side is $-6 + 10$, giving $4$."
         }
        ],
        "ans": "$4$"
@@ -492,6 +706,9 @@ window.UNITS.f10={
        "text": "Solve $\\sqrt{2x + 8} = x$.",
        "sol": [
         {
+         "p": "Square to get a quadratic, then test both of its roots in the original."
+        },
+        {
          "w": "$2x + 8 = x^2$",
          "r": "Square both sides.",
          "m": "M1"
@@ -499,7 +716,20 @@ window.UNITS.f10={
         {
          "w": "$x^2 - 2x - 8 = 0$, so $x = 4$ or $x = -2$",
          "r": "Rearrange and factor.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$(x - 4)(x + 2) = 0$"
+          ],
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x - 4 = 0$ or $x + 2 = 0$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nTwo numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "Check: $\\sqrt{16} = 4$ works; $\\sqrt{4} = 2 \\ne -2$",
@@ -514,6 +744,9 @@ window.UNITS.f10={
         {
          "f": "[[plot -5 8 -4 7 | grid | root 1.4142,-4,0 | dash 1,0 | pt 4,4 se (4, 4)]]",
          "c": "The curve meets the line y = x only at x = 4."
+        },
+        {
+         "k": "The curve meets the line $y = x$ just once, which matches one solution."
         }
        ],
        "ans": "$x = 4$"
@@ -523,6 +756,9 @@ window.UNITS.f10={
        "marks": 2,
        "text": "Solve $\\sqrt{3x - 1} = \\sqrt{x + 7}$.",
        "sol": [
+        {
+         "p": "Two equal roots mean that the numbers under them are equal."
+        },
         {
          "w": "$3x - 1 = x + 7$",
          "r": "Square both sides.",
@@ -536,6 +772,9 @@ window.UNITS.f10={
         {
          "f": "[[plot -8 10 -1 6 | grid | root 1.7321,0.3333,0 | root 1,-7,0 | pt 4,3.3166 se x = 4]]",
          "c": ""
+        },
+        {
+         "k": "Both radicands are $11$ at $x = 4$, so neither is negative."
         }
        ],
        "ans": "$4$"
@@ -892,23 +1131,45 @@ window.UNITS.f10={
        "text": "Find the length of the longest diagonal.",
        "sol": [
         {
-         "f": "[[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 ?]]",
-         "c": "The diagonal of the 2 by 3 base is √13 cm. It makes a right angle with the 6 cm edge."
+         "p": "Work in two right triangles. Let $d$ be the diagonal of the base and $D$ be the long diagonal of the box."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 d = √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 D]]",
+         "c": "The base diagonal d makes a right angle with the 6 cm edge, and D is the hypotenuse."
         },
         {
          "w": "Base diagonal $d^2 = 2^2 + 3^2 = 13$",
          "r": "Use the two base sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $2$ and $3$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$D^2 = 13 + 6^2 = 49$",
          "r": "Use $d$ and the height as legs.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the legs are $d$ and $6$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$D = 7$ cm",
          "r": "Take the square root.",
          "m": "A1"
+        },
+        {
+         "k": "The long diagonal is longer than every edge but shorter than the $11$ cm path along three edges."
         }
        ],
        "ans": "$7$ cm"
@@ -919,18 +1180,40 @@ window.UNITS.f10={
        "text": "A right triangle has legs $\\sqrt{8}$ and $6$. Find the hypotenuse.",
        "sol": [
         {
-         "f": "[[geo auto | poly 0,0 6,0 6,2.828 | rt 6,0 0,0 6,2.828 | side 6,0 0,0 6 | side 6,2.828 6,0 √8 | side 0,0 6,2.828 ?]]",
+         "p": "Let $c$ be the hypotenuse. Squaring the root leg gives a whole number straight away."
+        },
+        {
+         "f": "[[geo auto | poly 0,0 6,0 6,2.828 | rt 6,0 0,0 6,2.828 | side 6,0 0,0 6 | side 6,2.828 6,0 √8 | side 0,0 6,2.828 c]]",
          "c": ""
         },
         {
          "w": "$c^2 = 8 + 36 = 44$",
          "r": "Square the legs.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pythagorean theorem",
+           "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+           "the squares of the legs are $8$ and $36$"
+          ]
+         ],
+         "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
         },
         {
          "w": "$c = 2\\sqrt{11}$",
          "r": "Simplify the root.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$\\sqrt{44} = \\sqrt4\\,\\sqrt{11}$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "Squaring $2\\sqrt{11}$ gives $4 \\times 11$, back to $44$."
         }
        ],
        "ans": "$2\\sqrt{11}$"
@@ -1264,9 +1547,20 @@ window.UNITS.f10={
        "text": "Find the three side lengths exactly.",
        "sol": [
         {
+         "p": "Each side is the hypotenuse of a right triangle whose legs are the differences in $x$ and $y$."
+        },
+        {
          "w": "$AB = \\sqrt{9 + 36} = \\sqrt{45}$",
          "r": "Use the distance formula.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distance formula",
+           "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+           "the differences are $3$ and $6$"
+          ]
+         ],
+         "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
         },
         {
          "w": "$AC = \\sqrt{25 + 144} = 13$",
@@ -1277,6 +1571,9 @@ window.UNITS.f10={
          "w": "$BC = \\sqrt{4 + 324} = \\sqrt{328}$",
          "r": "Do the same for $BC$.",
          "m": "A1"
+        },
+        {
+         "k": "Each side is longer than either of its legs, for instance $13 > 12$."
         }
        ],
        "ans": "$\\sqrt{45}$, $13$, $\\sqrt{328}$"
@@ -1287,6 +1584,9 @@ window.UNITS.f10={
        "text": "Is it a right triangle?",
        "sol": [
         {
+         "p": "Compare the sum of the two smaller squares with the largest square."
+        },
+        {
          "w": "$45 + 169 = 214 \\ne 328$",
          "r": "Test the two shorter sides against the longest.",
          "m": "M1"
@@ -1294,7 +1594,18 @@ window.UNITS.f10={
         {
          "w": "No",
          "r": "The converse of the theorem fails.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Pythagorean converse",
+           "if $a^2 + b^2 = c^2$ for the longest side $c$, the triangle has a right angle",
+           "the longest side is $BC$, and the squares do not balance"
+          ]
+         ],
+         "y": "Only a right angle makes the squares balance. A wider angle makes $c^2$ too big and a sharper one too small."
+        },
+        {
+         "k": "The longest square is bigger by $114$, so the angle opposite that side is obtuse."
         }
        ],
        "ans": "No"
@@ -1317,17 +1628,20 @@ window.UNITS.f10={
     {
      "t": "$x \\ge 1$",
      "fb": "The $1$ outside moves the graph up.",
-     "ok": false
+     "ok": false,
+     "y": "The added $1$ lifts the graph and has no effect on which inputs work."
     },
     {
      "t": "$x \\ge -4$",
      "fb": "$x - 4 \\ge 0$ gives $x \\ge 4$.",
-     "ok": false
+     "ok": false,
+     "y": "Set $x + 4 \\ge 0$ instead of $x - 4 \\ge 0$."
     },
     {
      "t": "all real numbers",
      "fb": "A square root needs $x - 4 \\ge 0$.",
-     "ok": false
+     "ok": false,
+     "y": "Inputs below $4$ put a negative number under the root."
     },
     {
      "t": "$x \\ge 4$",
@@ -1337,8 +1651,22 @@ window.UNITS.f10={
    ],
    "sol": [
     {
+     "p": "Only the expression under the root limits the inputs."
+    },
+    {
      "w": "$x - 4 \\ge 0$, so $x \\ge 4$",
-     "r": "The inside must be zero or more."
+     "r": "The inside must be zero or more.",
+     "rules": [
+      [
+       "Even root domain",
+       "an even root needs $\\text{radicand} \\ge 0$",
+       "the radicand is $x - 4$"
+      ]
+     ],
+     "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
+    },
+    {
+     "k": "The smallest allowed input, $4$, gives the output $1$."
     }
    ],
    "marks": 1,
@@ -1356,12 +1684,14 @@ window.UNITS.f10={
     {
      "t": "$x = 41$",
      "fb": "Subtract $5$ after squaring.",
-     "ok": false
+     "ok": false,
+     "y": "Added $5$ after squaring instead of subtracting it."
     },
     {
      "t": "$x = 7$",
      "fb": "The square of $6$ is $36$.",
-     "ok": false
+     "ok": false,
+     "y": "Doubled $6$ instead of squaring it."
     },
     {
      "t": "$x = 31$",
@@ -1371,13 +1701,28 @@ window.UNITS.f10={
     {
      "t": "$x = 1$",
      "fb": "Square both sides first.",
-     "ok": false
+     "ok": false,
+     "y": "Subtracted before squaring, as though the root were not there."
     }
    ],
    "sol": [
     {
+     "p": "Square first to free the $+5$, then subtract."
+    },
+    {
      "w": "$x + 5 = 36$, so $x = 31$",
-     "r": "Square both sides, then subtract $5$."
+     "r": "Square both sides, then subtract $5$.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$\\sqrt{x + 5} = 6$ means $x + 5 = 6^2$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "k": "Substituting $31$ puts $36$ under the root, and its root is $6$."
     }
    ],
    "marks": 1,
@@ -1519,14 +1864,28 @@ window.UNITS.f10={
      "text": "Complete a table for $x = -2, -1, 2, 7$.",
      "sol": [
       {
+       "p": "Add $2$ to each input first, then take the root."
+      },
+      {
        "w": "$\\sqrt0, \\sqrt1, \\sqrt4, \\sqrt9$",
-       "r": "Substitute each $x$ into the rule.",
+       "r": "Substitute each $x$ into the function.",
        "m": "M1"
       },
       {
        "w": "$0, 1, 2, 3$",
        "r": "Take the square roots.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "for example $\\sqrt9 = 3$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "The inputs were chosen so that every number under the root is a perfect square."
       }
      ],
      "ans": "$0, 1, 2, 3$"
@@ -1537,6 +1896,9 @@ window.UNITS.f10={
      "text": "Sketch the graph and give its range.",
      "sol": [
       {
+       "p": "Join the table points with a smooth curve from its starting point."
+      },
+      {
        "w": "[[plot -4 9 -2 5 | grid | root 1,-2,0 | pt -2,0 s (−2, 0) | pt -1,1 nw (−1, 1) | pt 2,2 n (2, 2) | pt 7,3 n (7, 3)]]",
        "r": "Plot the points and join them with a curve.",
        "m": "M1"
@@ -1544,7 +1906,18 @@ window.UNITS.f10={
       {
        "w": "$y \\ge 0$",
        "r": "A square root is never negative.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Square root graph",
+         "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+         "it starts at $(-2, 0)$"
+        ]
+       ],
+       "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
+      },
+      {
+       "k": "The curve keeps climbing, but more and more slowly."
       }
      ],
      "ans": "$y \\ge 0$"
@@ -1569,6 +1942,9 @@ window.UNITS.f10={
      "text": "Solve $\\sqrt{2x + 3} = x$.",
      "sol": [
       {
+       "p": "Square, solve the quadratic, then reject any root that fails the original."
+      },
+      {
        "w": "$2x + 3 = x^2$",
        "r": "Square both sides.",
        "m": "M1"
@@ -1576,12 +1952,23 @@ window.UNITS.f10={
       {
        "w": "$x^2 - 2x - 3 = 0$, so $x = 3$ or $x = -1$",
        "r": "Factor the equation.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$(x - 3)(x + 1) = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x = 3$ only",
        "r": "$\\sqrt1 = 1$, not $-1$, so $x = -1$ fails.",
        "m": "A1"
+      },
+      {
+       "k": "At the value kept, both sides equal $3$."
       }
      ],
      "ans": "$x = 3$"
@@ -1592,9 +1979,23 @@ window.UNITS.f10={
      "text": "Explain why $\\sqrt{x} = -2$ has no solution.",
      "sol": [
       {
+       "p": "Compare the signs of the two sides."
+      },
+      {
        "w": "A square root is never negative",
        "r": "The left side is $0$ or more.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$\\sqrt x$ stands for a number that is zero or positive"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Even the natural guess, $x = 4$, gives $+2$ and not $-2$."
       }
      ],
      "ans": "no solution"
@@ -1779,6 +2180,9 @@ window.UNITS.f10={
      "text": "How long does a ball take to fall $80$ m?",
      "sol": [
       {
+       "p": "Substitute the height, simplify under the root, then take the root."
+      },
+      {
        "w": "$t = \\sqrt{\\dfrac{80}{5}} = \\sqrt{16}$",
        "r": "Substitute $h = 80$.",
        "m": "M1"
@@ -1787,6 +2191,9 @@ window.UNITS.f10={
        "w": "$4$ seconds",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "Working backwards, $5 \\times 4^2$ is $80$."
       }
      ],
      "ans": "$4$ s"
@@ -1797,14 +2204,28 @@ window.UNITS.f10={
      "text": "From what height does it take $3$ seconds?",
      "sol": [
       {
+       "p": "The time is known, so square both sides to free $h$."
+      },
+      {
        "w": "$3 = \\sqrt{\\dfrac h5}$, so $9 = \\dfrac h5$",
        "r": "Square both sides.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "if $3$ is the root, then $\\dfrac h5 = 3^2$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$h = 45$ m",
        "r": "Multiply by $5$.",
        "m": "A1"
+      },
+      {
+       "k": "A shorter time than $4$ s should mean a lower height than $80$ m, and $45$ m is lower."
       }
      ],
      "ans": "$45$ m"
@@ -1815,14 +2236,28 @@ window.UNITS.f10={
      "text": "How many times greater must the height be to double the time?",
      "sol": [
       {
-       "w": "$\\sqrt{\\dfrac{kh}{5}} = 2 \\sqrt{\\dfrac h5}$",
-       "r": "Put the factor inside the root.",
-       "m": "M1"
+       "p": "Multiply the height by an unknown factor and ask for the time to double."
       },
       {
-       "w": "$k = 4$ times",
+       "w": "$\\sqrt{\\dfrac{\\text{factor} \\times h}{5}} = 2 \\sqrt{\\dfrac h5}$",
+       "r": "Put the factor inside the root.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$2 = \\sqrt4$, so $2\\sqrt{\\dfrac h5} = \\sqrt{\\dfrac{4h}{5}}$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "w": "The factor is $4$",
        "r": "Square both sides.",
        "m": "A1"
+      },
+      {
+       "k": "For instance, $20$ m takes $2$ s, and $80$ m, four times as high, takes $4$ s."
       }
      ],
      "ans": "$4$ times"
@@ -1848,14 +2283,36 @@ window.UNITS.f10={
      "text": "Find the length of the path as a radical.",
      "sol": [
       {
-       "w": "$d^2 = 12^2 + 12^2 = 288$",
-       "r": "The diagonal is the hypotenuse.",
-       "m": "M1"
+       "p": "The path cuts the square into two right triangles with legs of $12$ m."
       },
       {
-       "w": "$d = 12\\sqrt2$ m",
+       "w": "$(\\text{path})^2 = 12^2 + 12^2 = 288$",
+       "r": "The diagonal is the hypotenuse.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "both legs are $12$ m"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "w": "$\\text{path} = 12\\sqrt2$ m",
        "r": "Simplify $\\sqrt{288} = \\sqrt{144 \\cdot 2}$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt{144 \\cdot 2} = 12\\sqrt2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "The path is about $17$ m: longer than one side and shorter than two."
       }
      ],
      "ans": "$12\\sqrt2$ m"
@@ -1866,6 +2323,9 @@ window.UNITS.f10={
      "text": "How much shorter is it than walking along two sides? Round to the nearest tenth.",
      "sol": [
       {
+       "p": "Walking along two sides is $24$ m, so subtract the diagonal from that."
+      },
+      {
        "w": "$24 - 12\\sqrt2$",
        "r": "Subtract the path from the two sides.",
        "m": "M1"
@@ -1874,6 +2334,9 @@ window.UNITS.f10={
        "w": "$7.0$ m",
        "r": "Work out the value.",
        "m": "A1"
+      },
+      {
+       "k": "The path of about $17$ m plus the $7$ m saved makes $24$ m."
       }
      ],
      "ans": "$7.0$ m"
@@ -1884,14 +2347,28 @@ window.UNITS.f10={
      "text": "A second square has a diagonal of $20$ m. What is its area?",
      "sol": [
       {
-       "w": "$2s^2 = 400$",
-       "r": "Use $s^2 + s^2 = d^2$.",
-       "m": "M1"
+       "p": "This is a diagonal with two equal sides again. The area is a side squared, so the side itself is not needed."
+      },
+      {
+       "w": "$2 \\times \\text{side}^2 = 400$",
+       "r": "Both legs are a side of the square.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "the hypotenuse is $20$ m"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$200$ m²",
-       "r": "The area is $s^2$.",
+       "r": "The area is the side squared.",
        "m": "A1"
+      },
+      {
+       "k": "A square's area is half the square of its diagonal."
       }
      ],
      "ans": "$200$ m²"
@@ -1920,23 +2397,40 @@ window.UNITS.f10={
     {
      "t": "A graph that starts at $(1, -2)$",
      "fb": "$+2$ moves up.",
-     "ok": false
+     "ok": false,
+     "y": "Turned the $+2$ into a move downward."
     },
     {
      "t": "A graph that starts at $(-1, 2)$",
      "fb": "$x - 1$ moves right, not left.",
-     "ok": false
+     "ok": false,
+     "y": "Moved left for $x - 1$."
     },
     {
      "t": "A graph that starts at $(2, 1)$",
      "fb": "The $1$ is horizontal and the $2$ is vertical.",
-     "ok": false
+     "ok": false,
+     "y": "Swapped the horizontal and vertical moves."
     }
    ],
    "sol": [
     {
+     "p": "Find where the expression under the root is $0$, because the curve begins there."
+    },
+    {
      "w": "Start point is $(1, 2)$",
-     "r": "At $x = 1$ the square root is zero."
+     "r": "At $x = 1$ the square root is zero.",
+     "rules": [
+      [
+       "Square root graph",
+       "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+       "$h = 1$ and $k = 2$"
+      ]
+     ],
+     "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
+    },
+    {
+     "k": "Further along, at $x = 5$, the value is $\\sqrt4 + 2 = 4$."
     }
    ],
    "marks": 1,
@@ -1959,23 +2453,40 @@ window.UNITS.f10={
     {
      "t": "two",
      "fb": "A square root gives one value.",
-     "ok": false
+     "ok": false,
+     "y": "A square root stands for exactly one number."
     },
     {
      "t": "one, $x = -13$",
      "fb": "The inside cannot be negative.",
-     "ok": false
+     "ok": false,
+     "y": "Putting $-13$ back leaves $-16$ under the root."
     },
     {
      "t": "one, $x = 19$",
      "fb": "$\\sqrt{16} = 4$, not $-4$.",
-     "ok": false
+     "ok": false,
+     "y": "Putting $19$ back gives $+4$, not $-4$."
     }
    ],
    "sol": [
     {
+     "p": "A root cannot equal a negative number, so no algebra is needed."
+    },
+    {
      "w": "A square root is at least $0$",
-     "r": "The left side cannot be $-4$."
+     "r": "The left side cannot be $-4$.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "the symbol means the root that is not negative"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "k": "Squaring blindly gives $19$, and that value fails the original."
     }
    ],
    "marks": 1,
@@ -2113,14 +2624,36 @@ window.UNITS.f10={
      "text": "Write the domain and range.",
      "sol": [
       {
+       "p": "Read which inputs are allowed, then find the lowest output."
+      },
+      {
        "w": "$x \\ge 0$",
        "r": "The inside of the root cannot be negative.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x$"
+        ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
       },
       {
        "w": "$y \\ge -2$",
        "r": "The smallest value is $-2$ at $x = 0$.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Shifting a graph",
+         "$f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$",
+         "the root graph is lowered by $2$"
+        ]
+       ],
+       "y": "Adding outside changes each output; taking from $x$ makes the same output happen later."
+      },
+      {
+       "k": "The graph begins at $(0, -2)$ and only rises."
       }
      ],
      "ans": "$x \\ge 0$, $y \\ge -2$"
@@ -2131,6 +2664,9 @@ window.UNITS.f10={
      "text": "Solve $\\sqrt x - 2 = 3$.",
      "sol": [
       {
+       "p": "Get the root alone and then square."
+      },
+      {
        "w": "$\\sqrt x = 5$",
        "r": "Add $2$.",
        "m": "M1"
@@ -2139,6 +2675,9 @@ window.UNITS.f10={
        "w": "$x = 25$",
        "r": "Square both sides.",
        "m": "A1"
+      },
+      {
+       "k": "The graph reaches height $2$ at $x = 16$, so height $3$ should come further right."
       }
      ],
      "ans": "$x = 25$"
@@ -2163,6 +2702,9 @@ window.UNITS.f10={
      "text": "Solve $\\sqrt{3x - 2} = \\sqrt{x + 8}$.",
      "sol": [
       {
+       "p": "Equal square roots come from equal numbers underneath."
+      },
+      {
        "w": "$3x - 2 = x + 8$",
        "r": "Square both sides.",
        "m": "M1"
@@ -2175,7 +2717,18 @@ window.UNITS.f10={
       {
        "w": "$\\sqrt{13} = \\sqrt{13}$",
        "r": "Check that both insides are not negative.",
-       "m": "R1"
+       "m": "R1",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "both radicands equal $13$"
+        ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
+      },
+      {
+       "k": "The two insides are $15 - 2$ and $5 + 8$."
       }
      ],
      "ans": "$x = 5$"
@@ -2186,9 +2739,15 @@ window.UNITS.f10={
      "text": "Find the value of $\\sqrt{3x - 2}$ when $x = 6$.",
      "sol": [
       {
+       "p": "Put the given input under the root and evaluate."
+      },
+      {
        "w": "$\\sqrt{16} = 4$",
        "r": "Substitute $x = 6$.",
        "m": "A1"
+      },
+      {
+       "k": "Under the root there is $3 \\times 6 - 2 = 16$, which is the square of $4$."
       }
      ],
      "ans": "$4$"
@@ -2357,6 +2916,9 @@ window.UNITS.f10={
      "text": "Find $T$ when $L = 2.25$.",
      "sol": [
       {
+       "p": "Substitute the length and take the root before doubling."
+      },
+      {
        "w": "$T = 2\\sqrt{2.25}$",
        "r": "Substitute $L = 2.25$.",
        "m": "M1"
@@ -2365,6 +2927,9 @@ window.UNITS.f10={
        "w": "$3$ seconds",
        "r": "$\\sqrt{2.25} = 1.5$.",
        "m": "A1"
+      },
+      {
+       "k": "The root used is right, since $1.5 \\times 1.5 = 2.25$."
       }
      ],
      "ans": "$3$ s"
@@ -2375,6 +2940,9 @@ window.UNITS.f10={
      "text": "What length gives $T = 5$?",
      "sol": [
       {
+       "p": "Undo the doubling first, then square."
+      },
+      {
        "w": "$\\sqrt L = 2.5$",
        "r": "Divide by $2$.",
        "m": "M1"
@@ -2382,7 +2950,18 @@ window.UNITS.f10={
       {
        "w": "$L = 6.25$ m",
        "r": "Square both sides.",
-       "m": "A1"
+       "m": "A1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$\\sqrt L = 2.5$ means $L = 2.5^2$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "A longer swing needs a longer pendulum, and $6.25$ is more than $2.25$."
       }
      ],
      "ans": "$6.25$ m"
@@ -2393,14 +2972,28 @@ window.UNITS.f10={
      "text": "If $L$ is made $9$ times longer, how does $T$ change?",
      "sol": [
       {
+       "p": "Replace the length by $9$ times the length and see what comes out of the root."
+      },
+      {
        "w": "$2\\sqrt{9L} = 3 \\cdot 2\\sqrt L$",
        "r": "Take the $9$ out of the root.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt{9L} = \\sqrt9\\,\\sqrt L = 3\\sqrt L$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$T$ becomes $3$ times longer",
        "r": "The factor is the square root of $9$.",
        "m": "A1"
+      },
+      {
+       "k": "With $L = 1$ the time is $2$ s, and with $L = 9$ it is $6$ s."
       }
      ],
      "ans": "$3$ times"
@@ -2426,14 +3019,28 @@ window.UNITS.f10={
      "text": "Find the length of the ramp to the nearest tenth.",
      "sol": [
       {
-       "w": "$c^2 = 8^2 + 1.5^2 = 66.25$",
-       "r": "Use the Pythagorean theorem.",
-       "m": "M1"
+       "p": "The ramp is the hypotenuse above a horizontal leg and beside a vertical one."
       },
       {
-       "w": "$c \\approx 8.1$ m",
+       "w": "$(\\text{ramp})^2 = 8^2 + 1.5^2 = 66.25$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "the legs are $8$ m and $1.5$ m"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "w": "$\\text{ramp} \\approx 8.1$ m",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "It is only a little longer than the $8$ m run, as a gentle slope should be."
       }
      ],
      "ans": "$8.1$ m"
@@ -2444,14 +3051,28 @@ window.UNITS.f10={
      "text": "A second ramp is $10$ m long and rises $1.5$ m. How far does it go horizontally?",
      "sol": [
       {
+       "p": "Now the hypotenuse is known, so subtract squares to find a leg. Let $x$ be the horizontal distance."
+      },
+      {
        "w": "$x^2 = 10^2 - 1.5^2 = 97.75$",
        "r": "Subtract the rise squared.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$x^2 + 1.5^2 = 10^2$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
       },
       {
        "w": "$x \\approx 9.9$ m",
        "r": "Take the square root.",
        "m": "A1"
+      },
+      {
+       "k": "A leg must be shorter than the $10$ m ramp, and this one is."
       }
      ],
      "ans": "$9.9$ m"
@@ -2462,14 +3083,28 @@ window.UNITS.f10={
      "text": "A safe ramp rises at most $1$ m for every $12$ m of horizontal distance. Is the first ramp safe?",
      "sol": [
       {
+       "p": "Compare the rise for each meter of run with the limit."
+      },
+      {
        "w": "$\\dfrac{1.5}{8} \\approx 0.19$ and $\\dfrac1{12} \\approx 0.08$",
        "r": "Compare the slopes.",
-       "m": "M1"
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "rise divided by run"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
       },
       {
        "w": "No",
        "r": "The ramp is steeper than allowed.",
        "m": "R1"
+      },
+      {
+       "k": "At the limit, a $1.5$ m rise would need $18$ m of run, far more than $8$ m."
       }
      ],
      "ans": "No"

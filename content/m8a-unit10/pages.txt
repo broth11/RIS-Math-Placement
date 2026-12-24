@@ -3,61 +3,87 @@ Find the domain and range and describe how the graph of $y = \sqrt{x}$ is moved.
 @@mcq Definition
 The domain of $y = \sqrt{x}$ is
 * $x \ge 0$ :: A negative number has no real square root.
-- all real numbers :: Negative inputs do not work.
-- $x > 0$ :: $\sqrt0 = 0$ is allowed.
-- $y \ge 0$ :: That is the range.
+- all real numbers :: Negative inputs do not work. ::: Allowing negative inputs would need a real number whose square is negative.
+- $x > 0$ :: $\sqrt0 = 0$ is allowed. ::: Left out $0$, although its square root exists.
+- $y \ge 0$ :: That is the range. ::: Described the outputs, while the domain is about inputs.
+~plan Ask which numbers are allowed under the square root.
 >> [[plot -3 10 -1 4 | grid | root 1,0,0 | pt 0,0 se (0, 0)]] || The graph starts at x = 0 and has no points to the left.
 >> The number under the root cannot be negative || State the restriction.
+~rule Even root domain | the radicand is $x$ itself
+~check The inputs $0$ and $9$ give $0$ and $3$, while $-1$ has no real value.
 @@mcq Key idea
 What is the domain of $y = \sqrt{x - 5}$?
 * $x \ge 5$ :: $x - 5 \ge 0$.
-- $x \ge -5$ :: The inside is $x - 5$.
-- $x \ge 0$ :: The inside must be nonnegative.
-- $x \le 5$ :: Larger $x$ works.
+- $x \ge -5$ :: The inside is $x - 5$. ::: Flipped the sign of the shift.
+- $x \ge 0$ :: The inside must be nonnegative. ::: Applied the condition to $x$ alone and forgot the $-5$.
+- $x \le 5$ :: Larger $x$ works. ::: Pointed the inequality the wrong way.
+~plan The whole expression under the root, not just $x$, must be $0$ or more.
 >> [[plot -1 15 -1 4 | grid | root 1,5,0 | pt 5,0 nw (5, 0)]] || The graph starts at x = 5.
 >> $x - 5 \ge 0$ || Set the inside at least $0$.
+~rule Even root domain | the radicand is $x - 5$
+~check At $x = 4$ the radicand would be $-1$, so $4$ is rightly left out.
 ?? 5-5>=0
 @@mcq Common mistake
 A student says $y = -\sqrt{x} + 4$ has range $y \ge 4$. What is true?
 * The range is $y \le 4$ :: The minus sign reflects the graph downward.
-- The range is $y \ge 0$ :: The graph goes below the axis.
-- The range is all real numbers :: It never goes above $4$.
-- Nothing is wrong :: At $x = 9$, $y = 1$.
+- The range is $y \ge 0$ :: The graph goes below the axis. ::: The graph keeps falling past the axis, so negative outputs occur too.
+- The range is all real numbers :: It never goes above $4$. ::: Nothing above $4$ is ever reached, so the range has a top.
+- Nothing is wrong :: At $x = 9$, $y = 1$. ::: At $x = 9$ the output is $1$, which is not at least $4$.
+~plan Find the largest output first, then see which way the graph goes from there.
 >> [[plot -1 12 -1 6 | grid | root -1,0,4 | pt 0,4 ne (0, 4)]] || The highest point is (0, 4).
 >> $-\sqrt{x} \le 0$, so $y \le 4$ || Think about the sign of the root.
+~rule Reflection in the x-axis | $\sqrt x$ is turned into $-\sqrt x$, then raised by $4$
+~check At $x = 25$ the output is $-1$, well below $4$.
 ?? -sqrt(9)+4==1
 @@frq Basic | Values
 Let $y = \sqrt{x}$.
 (a) [2] Find $y$ for $x = 0, 4, 25$.
+~plan A square root asks which number, zero or positive, has that square.
 >> $0$ and $2$ || Take the square root. || A1
 >> $5$ || Take the square root of $25$. || A1
+~rule Meaning of an nth root | $\sqrt{25} = 5$ because $5^2 = 25$
 >> [[plot 0 30 0 7 | root 1,0,0 | pt 4,2 se (4, 2) | pt 25,5 se (25, 5)]]
+~check Squaring $0$, $2$ and $5$ returns the inputs $0$, $4$ and $25$.
 = $0, 2, 5$
 ?? [sqrt(0),sqrt(4),sqrt(25)]==[0,2,5]
 (b) [1] State the range.
+~plan The outputs are square roots, which have a fixed sign.
 >> $y \ge 0$ || A square root is never negative. || A1
+~rule Meaning of an nth root | with an even root the result is zero or positive
+~check The value $0$ occurs at $x = 0$, and very large inputs give very large outputs.
 = $y \ge 0$
 ?? sqrt(9)>=0
 @@frq On-level | Shifted graph
 Let $y = -2\sqrt{x + 5}$.
 (a) [3] State the domain and range and find $y$ at $x = 11$.
+~plan Read the domain from the inside and the range from the multiplier, then substitute.
 >> $x \ge -5$ || The inside is at least $0$. || A1
+~rule Even root domain | $x + 5 \ge 0$
 >> $y \le 0$ || The factor $-2$ makes outputs zero or negative. || A1
->> $y = -8$ || Put $x = 11$ into the rule. || A1
+>> $y = -8$ || Put $x = 11$ into the function. || A1
 >> [[plot -8 14 -10 3 | root -2,-5,0 | pt -5,0 ne (−5, 0) | pt 11,-8 ne (11, −8)]]
+~check The point found, $(11, -8)$, agrees with both the domain and the range.
 = $x \ge -5$, $y \le 0$, $-8$
 ?? -2*sqrt(11+5)==-8
 @@frq Advanced | Two moves
 (a) [3] The graph of $y = \sqrt{x}$ is moved $3$ units left and $2$ units down. Write the new rule and its range.
+~plan A sideways move changes what is under the root, and a vertical move changes what is outside it.
 >> $y = \sqrt{x + 3} - 2$ || Left adds inside; down subtracts outside. || M1
+~rule Shifting a graph | left $3$ is $x + 3$, and down $2$ is $-2$
 >> Domain $x \ge -3$ || The inside must be at least $0$. || A1
+~rule Even root domain | $x + 3 \ge 0$
 >> Range $y \ge -2$ || The lowest output moves down by $2$. || A1
+~rule Square root graph | the start point is $(-3, -2)$
+~check The starting point $(0, 0)$ of the basic root graph has moved to $(-3, -2)$.
 = $y = \sqrt{x+3} - 2$, $y \ge -2$
 ?? sqrt(-3+3)-2==-2
 (b) [2] Where does it cross the $x$-axis?
+~plan The graph is on the $x$-axis when $y = 0$, so get the root alone.
 >> $\sqrt{x + 3} = 2$ || Set $y = 0$. || M1
 >> $x = 1$ || Square both sides and subtract $3$. || A1
+~rule Intercepts | on the $x$-axis $y = 0$
 >> [[plot -5 8 -3 4 | grid | root 1,-3,-2 | fd sqrt(x) | pt -3,-2 e (−3, −2) | pt 1,0 n (1, 0)]] || The dashed curve is y = √x.
+~check The height at $x = 1$ is $2 - 2$, which is zero.
 = $(1, 0)$
 ?? sqrt(1+3)-2==0
 
@@ -66,60 +92,85 @@ Isolate the root, square both sides and check for false solutions.
 @@mcq First step
 To solve $\sqrt{x - 5} = 4$,
 * square both sides :: This removes the root.
-- square only the left side :: Both sides must change.
-- take the square root of $4$ :: The root is already there.
-- add $5$ to the right side first :: The $-5$ is under the root.
+- square only the left side :: Both sides must change. ::: Squaring one side alone breaks the equality.
+- take the square root of $4$ :: The root is already there. ::: Taking a second root goes in the wrong direction.
+- add $5$ to the right side first :: The $-5$ is under the root. ::: The $-5$ is trapped under the root until both sides are squared.
+~plan Squaring undoes a square root, and it must be done to both sides.
 >> $x - 5 = 16$ || Square both sides.
+~rule Meaning of an nth root | $\sqrt{x - 5} = 4$ means $x - 5 = 4^2$
+~check This gives $x = 21$, and the root of $16$ is indeed $4$.
 ?? sqrt(21-5)==4
 @@mcq Key idea
 How many real solutions does $\sqrt{x} = -4$ have?
 * none :: A square root is never negative.
-- one, $x = 16$ :: $\sqrt{16} = 4$, not $-4$.
-- two :: No value works.
-- one, $x = -16$ :: $\sqrt{-16}$ is not real.
+- one, $x = 16$ :: $\sqrt{16} = 4$, not $-4$. ::: The square root of $16$ is $+4$, not $-4$.
+- two :: No value works. ::: A single square root gives one value, and never a negative one.
+- one, $x = -16$ :: $\sqrt{-16}$ is not real. ::: A negative number under the root has no real value.
+~plan Look at the sign of the left side before doing any algebra.
 >> [[plot -2 18 -6 6 | root 1,0,0 | dash 0,-4]] || The graph of y = √x never reaches y = −4.
 >> $\sqrt{x} \ge 0$ || Compare the signs.
+~rule Meaning of an nth root | a square root is never negative
+~check Squaring would give $x = 16$, but putting it back gives $4$, not $-4$.
 ?? sqrt(16)!=-4
 @@mcq Common mistake
 A student solves $\sqrt{2x + 3} = x$ and gets $x = 3$ and $x = -1$. What should be checked?
 * $x = -1$ fails: $\sqrt1 = 1 \ne -1$ :: Squaring can create a false solution.
-- Both work :: $\sqrt{1}$ is not $-1$.
-- $x = 3$ fails :: $\sqrt9 = 3$.
-- Neither works :: $3$ works.
+- Both work :: $\sqrt{1}$ is not $-1$. ::: At $x = -1$ the left side is $+1$ and the right side is $-1$.
+- $x = 3$ fails :: $\sqrt9 = 3$. ::: The value $3$ gives $3$ on both sides, so it is fine.
+- Neither works :: $3$ works. ::: One of the two values does satisfy the equation.
+~plan Squaring can invent solutions, so test each value in the original equation.
 >> [[plot -3 6 -3 5 | grid | root 1.4142,-1.5,0 | dash 1,0 | pt 3,3 se (3, 3) | open -1,-1]] || The curve and the line meet only at x = 3. At x = −1 the curve is above the x-axis and the line is below it.
 >> $\sqrt{2(-1) + 3} = 1 \ne -1$ || Put each value back.
+~skip rule: testing a value in the equation
+~check The other value is genuine, since $\sqrt{2(3) + 3}$ equals $3$.
 ?? sqrt(9)==3 and sqrt(1)!=-1
 @@frq Basic | One step
 (a) [2] Solve $\sqrt{x} = 12$.
+~plan Square both sides to remove the root.
 >> $x = 12^2$ || Square both sides. || M1
 >> $x = 144$ || Work out the square. || A1
+~rule Meaning of an nth root | $\sqrt x = 12$ means $x = 12^2$
+~check Taking the root of $144$ returns $12$.
 = $144$
 ?? sqrt(144)==12
 @@frq On-level | Isolate first
 (a) [3] Solve $\sqrt{x - 4} + 2 = 8$.
+~plan Get the root alone before squaring, or squaring will not remove it.
 >> $\sqrt{x - 4} = 6$ || Subtract $2$. || M1
 >> $x - 4 = 36$ || Square both sides. || M1
+~rule Meaning of an nth root | $\sqrt{x - 4} = 6$ means $x - 4 = 6^2$
 >> $x = 40$ || Add $4$. || A1
+~check Putting $40$ back, $\sqrt{36} + 2$ makes $8$.
 = $40$
 ?? sqrt(40-4)+2==8
 (b) [2] Solve $-3\sqrt{x} + 10 = 4$.
+~plan Undo the $+10$, then the $-3$, and only then square.
 >> $\sqrt{x} = 2$ || Subtract $10$ and divide by $-3$. || M1
 >> $x = 4$ || Square both sides. || A1
+~skip rule: undoing one operation at a time
+~check With $x = 4$ the left side is $-6 + 10$, giving $4$.
 = $4$
 ?? -3*sqrt(4)+10==4
 @@frq Advanced | Check solutions
 (a) [4] Solve $\sqrt{2x + 8} = x$.
+~plan Square to get a quadratic, then test both of its roots in the original.
 >> $2x + 8 = x^2$ || Square both sides. || M1
 >> $x^2 - 2x - 8 = 0$, so $x = 4$ or $x = -2$ || Rearrange and factor. || M1
+~rule Factoring a trinomial | $(x - 4)(x + 2) = 0$
+~rule Zero product property | $x - 4 = 0$ or $x + 2 = 0$
 >> Check: $\sqrt{16} = 4$ works; $\sqrt{4} = 2 \ne -2$ || Put both back in. || R1
 >> $x = 4$ || Keep only the true solution. || A1
 >> [[plot -5 8 -4 7 | grid | root 1.4142,-4,0 | dash 1,0 | pt 4,4 se (4, 4)]] || The curve meets the line y = x only at x = 4.
+~check The curve meets the line $y = x$ just once, which matches one solution.
 = $x = 4$
 ?? sqrt(2*4+8)==4 and sqrt(2*(-2)+8)!=-2
 (b) [2] Solve $\sqrt{3x - 1} = \sqrt{x + 7}$.
+~plan Two equal roots mean that the numbers under them are equal.
 >> $3x - 1 = x + 7$ || Square both sides. || M1
 >> $x = 4$, which gives $\sqrt{11}$ on both sides || Solve and check. || A1
+~skip rule: squaring both sides and solving a linear equation
 >> [[plot -8 10 -1 6 | grid | root 1.7321,0.3333,0 | root 1,-7,0 | pt 4,3.3166 se x = 4]]
+~check Both radicands are $11$ at $x = 4$, so neither is negative.
 = $4$
 ?? sqrt(3*4-1)==sqrt(4+7)
 
@@ -132,16 +183,24 @@ A box is $2$ cm by $3$ cm by $6$ cm.
 [[solid box 5 4 7 | w 2 cm | d 3 cm | h 6 cm]]
 
 (a) [3] Find the length of the longest diagonal.
->> [[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 ?]] || The diagonal of the 2 by 3 base is √13 cm. It makes a right angle with the 6 cm edge.
+~plan Work in two right triangles. Let $d$ be the diagonal of the base and $D$ be the long diagonal of the box.
+>> [[geo auto | poly 0,0 3.606,0 3.606,6 | rt 3.606,0 0,0 3.606,6 | side 3.606,0 0,0 d = √13 cm | side 3.606,6 3.606,0 6 cm | side 0,0 3.606,6 D]] || The base diagonal d makes a right angle with the 6 cm edge, and D is the hypotenuse.
 >> Base diagonal $d^2 = 2^2 + 3^2 = 13$ || Use the two base sides. || M1
+~rule Pythagorean theorem | the legs are $2$ and $3$
 >> $D^2 = 13 + 6^2 = 49$ || Use $d$ and the height as legs. || M1
+~rule Pythagorean theorem | the legs are $d$ and $6$
 >> $D = 7$ cm || Take the square root. || A1
+~check The long diagonal is longer than every edge but shorter than the $11$ cm path along three edges.
 = $7$ cm
 ?? 4+9+36==49
 (b) [2] A right triangle has legs $\sqrt{8}$ and $6$. Find the hypotenuse.
->> [[geo auto | poly 0,0 6,0 6,2.828 | rt 6,0 0,0 6,2.828 | side 6,0 0,0 6 | side 6,2.828 6,0 √8 | side 0,0 6,2.828 ?]]
+~plan Let $c$ be the hypotenuse. Squaring the root leg gives a whole number straight away.
+>> [[geo auto | poly 0,0 6,0 6,2.828 | rt 6,0 0,0 6,2.828 | side 6,0 0,0 6 | side 6,2.828 6,0 √8 | side 0,0 6,2.828 c]]
 >> $c^2 = 8 + 36 = 44$ || Square the legs. || M1
+~rule Pythagorean theorem | the squares of the legs are $8$ and $36$
 >> $c = 2\sqrt{11}$ || Simplify the root. || A1
+~rule Product of roots | $\sqrt{44} = \sqrt4\,\sqrt{11}$
+~check Squaring $2\sqrt{11}$ gives $4 \times 11$, back to $44$.
 = $2\sqrt{11}$
 ?? sqrt(44)==2*sqrt(11)
 
@@ -154,13 +213,19 @@ The points are $A(1, 7)$, $B(4, 13)$ and $C(6, -5)$.
 [[plot -9 17 -6 14 | poly 1,7 4,13 6,-5 | pt 1,7 w A(1, 7) | pt 4,13 e B(4, 13) | pt 6,-5 e C(6, −5)]]
 
 (a) [3] Find the three side lengths exactly.
+~plan Each side is the hypotenuse of a right triangle whose legs are the differences in $x$ and $y$.
 >> $AB = \sqrt{9 + 36} = \sqrt{45}$ || Use the distance formula. || M1
+~rule Distance formula | the differences are $3$ and $6$
 >> $AC = \sqrt{25 + 144} = 13$ || Do the same for $AC$. || A1
 >> $BC = \sqrt{4 + 324} = \sqrt{328}$ || Do the same for $BC$. || A1
+~check Each side is longer than either of its legs, for instance $13 > 12$.
 = $\sqrt{45}$, $13$, $\sqrt{328}$
 ?? 9+36==45 and 25+144==169 and 4+324==328
 (b) [2] Is it a right triangle?
+~plan Compare the sum of the two smaller squares with the largest square.
 >> $45 + 169 = 214 \ne 328$ || Test the two shorter sides against the longest. || M1
 >> No || The converse of the theorem fails. || A1
+~rule Pythagorean converse | the longest side is $BC$, and the squares do not balance
+~check The longest square is bigger by $114$, so the angle opposite that side is obtuse.
 = No
 ?? 45+169!=328

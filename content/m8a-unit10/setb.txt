@@ -4,18 +4,24 @@ Which graph is $y = \sqrt{x - 1} + 2$?
 [[plot -2 8 -1 7 | grid | root 1,1,2 | @ 1,2 5,4]]
 
 * The graph shown, which starts at $(1, 2)$ :: The graph of $\sqrt x$ moves $1$ right and $2$ up.
-- A graph that starts at $(-1, 2)$ :: $x - 1$ moves right, not left.
-- A graph that starts at $(2, 1)$ :: The $1$ is horizontal and the $2$ is vertical.
-- A graph that starts at $(1, -2)$ :: $+2$ moves up.
+- A graph that starts at $(-1, 2)$ :: $x - 1$ moves right, not left. ::: Moved left for $x - 1$.
+- A graph that starts at $(2, 1)$ :: The $1$ is horizontal and the $2$ is vertical. ::: Swapped the horizontal and vertical moves.
+- A graph that starts at $(1, -2)$ :: $+2$ moves up. ::: Turned the $+2$ into a move downward.
+~plan Find where the expression under the root is $0$, because the curve begins there.
 >> Start point is $(1, 2)$ || At $x = 1$ the square root is zero.
+~rule Square root graph | $h = 1$ and $k = 2$
+~check Further along, at $x = 5$, the value is $\sqrt4 + 2 = 4$.
 ?? sqrt(1-1)+2==2
 @@mcq 2 | Extra solution
 How many solutions does $\sqrt{x - 3} = -4$ have?
 * none :: A square root is never negative.
-- one, $x = 19$ :: $\sqrt{16} = 4$, not $-4$.
-- one, $x = -13$ :: The inside cannot be negative.
-- two :: A square root gives one value.
+- one, $x = 19$ :: $\sqrt{16} = 4$, not $-4$. ::: Putting $19$ back gives $+4$, not $-4$.
+- one, $x = -13$ :: The inside cannot be negative. ::: Putting $-13$ back leaves $-16$ under the root.
+- two :: A square root gives one value. ::: A square root stands for exactly one number.
+~plan A root cannot equal a negative number, so no algebra is needed.
 >> A square root is at least $0$ || The left side cannot be $-4$.
+~rule Meaning of an nth root | the symbol means the root that is not negative
+~check Squaring blindly gives $19$, and that value fails the original.
 ?? 1==1
 @@shared 3 | b-pyth-m
 @@shared 4 | b-use-m
@@ -25,24 +31,37 @@ The graph shows $f(x) = \sqrt{x} - 2$.
 [[plot -1 17 -3 3 | grid | fn x^0.5-2 ; 0 16 | pt 0,-2 e (0, −2) | pt 4,0 nw (4, 0) | pt 16,2 n (16, 2)]]
 
 (a) [2] Write the domain and range.
+~plan Read which inputs are allowed, then find the lowest output.
 >> $x \ge 0$ || The inside of the root cannot be negative. || A1
+~rule Even root domain | the radicand is $x$
 >> $y \ge -2$ || The smallest value is $-2$ at $x = 0$. || A1
+~rule Shifting a graph | the root graph is lowered by $2$
+~check The graph begins at $(0, -2)$ and only rises.
 = $x \ge 0$, $y \ge -2$
 ?? sqrt(0)-2==-2
 (b) [2] Solve $\sqrt x - 2 = 3$.
+~plan Get the root alone and then square.
 >> $\sqrt x = 5$ || Add $2$. || M1
 >> $x = 25$ || Square both sides. || A1
+~skip rule: adding and then squaring
+~check The graph reaches height $2$ at $x = 16$, so height $3$ should come further right.
 = $x = 25$
 ?? sqrt(25)-2==3
 @@frq 2 | On-level | Two roots
 (a) [3] Solve $\sqrt{3x - 2} = \sqrt{x + 8}$.
+~plan Equal square roots come from equal numbers underneath.
 >> $3x - 2 = x + 8$ || Square both sides. || M1
 >> $x = 5$ || Solve the linear equation. || A1
 >> $\sqrt{13} = \sqrt{13}$ || Check that both insides are not negative. || R1
+~rule Even root domain | both radicands equal $13$
+~check The two insides are $15 - 2$ and $5 + 8$.
 = $x = 5$
 ?? 3*5-2==5+8
 (b) [1] Find the value of $\sqrt{3x - 2}$ when $x = 6$.
+~plan Put the given input under the root and evaluate.
 >> $\sqrt{16} = 4$ || Substitute $x = 6$. || A1
+~skip rule: substitution
+~check Under the root there is $3 \times 6 - 2 = 16$, which is the square of $4$.
 = $4$
 ?? sqrt(3*6-2)==4
 @@shared 3 | b-pyth-f
@@ -53,18 +72,27 @@ The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $
 [[plot 0 10 0 7 | fn 2*x^0.5 ; 0 9 | xl length L (m) | yl time T (s)]]
 
 (a) [2] Find $T$ when $L = 2.25$.
+~plan Substitute the length and take the root before doubling.
 >> $T = 2\sqrt{2.25}$ || Substitute $L = 2.25$. || M1
 >> $3$ seconds || $\sqrt{2.25} = 1.5$. || A1
+~skip rule: substituting into the given formula
+~check The root used is right, since $1.5 \times 1.5 = 2.25$.
 = $3$ s
 ?? 2*sqrt(R(9,4))==3
 (b) [2] What length gives $T = 5$?
+~plan Undo the doubling first, then square.
 >> $\sqrt L = 2.5$ || Divide by $2$. || M1
 >> $L = 6.25$ m || Square both sides. || A1
+~rule Meaning of an nth root | $\sqrt L = 2.5$ means $L = 2.5^2$
+~check A longer swing needs a longer pendulum, and $6.25$ is more than $2.25$.
 = $6.25$ m
 ?? 2*sqrt(R(25,4))==5
 (c) [2] If $L$ is made $9$ times longer, how does $T$ change?
+~plan Replace the length by $9$ times the length and see what comes out of the root.
 >> $2\sqrt{9L} = 3 \cdot 2\sqrt L$ || Take the $9$ out of the root. || M1
+~rule Product of roots | $\sqrt{9L} = \sqrt9\,\sqrt L = 3\sqrt L$
 >> $T$ becomes $3$ times longer || The factor is the square root of $9$. || A1
+~check With $L = 1$ the time is $2$ s, and with $L = 9$ it is $6$ s.
 = $3$ times
 ?? sqrt(9)==3
 @@frq 3,4 | Multistage | A ramp
@@ -73,17 +101,26 @@ A ramp rises $1.5$ m over a horizontal distance of $8$ m.
 [[geo auto 240 130 | poly 0,0 8,0 8,1.5 | rt 8,0 0,0 8,1.5 | side 0,0 8,0 8 m | side 8,0 8,1.5 1.5 m]]
 
 (a) [2] Find the length of the ramp to the nearest tenth.
->> $c^2 = 8^2 + 1.5^2 = 66.25$ || Use the Pythagorean theorem. || M1
->> $c \approx 8.1$ m || Take the square root. || A1
+~plan The ramp is the hypotenuse above a horizontal leg and beside a vertical one.
+>> $(\text{ramp})^2 = 8^2 + 1.5^2 = 66.25$ || Use the Pythagorean theorem. || M1
+~rule Pythagorean theorem | the legs are $8$ m and $1.5$ m
+>> $\text{ramp} \approx 8.1$ m || Take the square root. || A1
+~check It is only a little longer than the $8$ m run, as a gentle slope should be.
 = $8.1$ m
 ?? abs(sqrt(66.25)-8.1)<0.05
 (b) [2] A second ramp is $10$ m long and rises $1.5$ m. How far does it go horizontally?
+~plan Now the hypotenuse is known, so subtract squares to find a leg. Let $x$ be the horizontal distance.
 >> $x^2 = 10^2 - 1.5^2 = 97.75$ || Subtract the rise squared. || M1
+~rule Pythagorean theorem | $x^2 + 1.5^2 = 10^2$
 >> $x \approx 9.9$ m || Take the square root. || A1
+~check A leg must be shorter than the $10$ m ramp, and this one is.
 = $9.9$ m
 ?? abs(sqrt(97.75)-9.9)<0.05
 (c) [2] A safe ramp rises at most $1$ m for every $12$ m of horizontal distance. Is the first ramp safe?
+~plan Compare the rise for each meter of run with the limit.
 >> $\dfrac{1.5}{8} \approx 0.19$ and $\dfrac1{12} \approx 0.08$ || Compare the slopes. || M1
+~rule Slope | rise divided by run
 >> No || The ramp is steeper than allowed. || R1
+~check At the limit, a $1.5$ m rise would need $18$ m of run, far more than $8$ m.
 = No
 ?? 1.5/8>1/12

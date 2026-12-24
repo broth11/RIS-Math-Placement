@@ -1,41 +1,59 @@
 @@mcq 1 | Domain
 What is the domain of $y = \sqrt{x - 4} + 1$?
 * $x \ge 4$ :: The inside of a square root cannot be negative.
-- $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$.
-- $x \ge 1$ :: The $1$ outside moves the graph up.
-- all real numbers :: A square root needs $x - 4 \ge 0$.
+- $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$. ::: Set $x + 4 \ge 0$ instead of $x - 4 \ge 0$.
+- $x \ge 1$ :: The $1$ outside moves the graph up. ::: The added $1$ lifts the graph and has no effect on which inputs work.
+- all real numbers :: A square root needs $x - 4 \ge 0$. ::: Inputs below $4$ put a negative number under the root.
+~plan Only the expression under the root limits the inputs.
 >> $x - 4 \ge 0$, so $x \ge 4$ || The inside must be zero or more.
+~rule Even root domain | the radicand is $x - 4$
+~check The smallest allowed input, $4$, gives the output $1$.
 ?? 4-4>=0
 @@mcq 2 | Solve
 What is the solution of $\sqrt{x + 5} = 6$?
 * $x = 31$ :: $\sqrt{36} = 6$.
-- $x = 1$ :: Square both sides first.
-- $x = 41$ :: Subtract $5$ after squaring.
-- $x = 7$ :: The square of $6$ is $36$.
+- $x = 1$ :: Square both sides first. ::: Subtracted before squaring, as though the root were not there.
+- $x = 41$ :: Subtract $5$ after squaring. ::: Added $5$ after squaring instead of subtracting it.
+- $x = 7$ :: The square of $6$ is $36$. ::: Doubled $6$ instead of squaring it.
+~plan Square first to free the $+5$, then subtract.
 >> $x + 5 = 36$, so $x = 31$ || Square both sides, then subtract $5$.
+~rule Meaning of an nth root | $\sqrt{x + 5} = 6$ means $x + 5 = 6^2$
+~check Substituting $31$ puts $36$ under the root, and its root is $6$.
 ?? sqrt(31+5)==6
 @@shared 3 | a-pyth-m
 @@shared 4 | a-use-m
 @@frq 1 | On-level | Graph a root
 The function is $f(x) = \sqrt{x + 2}$.
 (a) [2] Complete a table for $x = -2, -1, 2, 7$.
->> $\sqrt0, \sqrt1, \sqrt4, \sqrt9$ || Substitute each $x$ into the rule. || M1
+~plan Add $2$ to each input first, then take the root.
+>> $\sqrt0, \sqrt1, \sqrt4, \sqrt9$ || Substitute each $x$ into the function. || M1
 >> $0, 1, 2, 3$ || Take the square roots. || A1
+~rule Meaning of an nth root | for example $\sqrt9 = 3$
+~check The inputs were chosen so that every number under the root is a perfect square.
 = $0, 1, 2, 3$
 ?? sqrt(7+2)==3
 (b) [2] Sketch the graph and give its range.
+~plan Join the table points with a smooth curve from its starting point.
 >> [[plot -4 9 -2 5 | grid | root 1,-2,0 | pt -2,0 s (−2, 0) | pt -1,1 nw (−1, 1) | pt 2,2 n (2, 2) | pt 7,3 n (7, 3)]] || Plot the points and join them with a curve. || M1
 >> $y \ge 0$ || A square root is never negative. || A1
+~rule Square root graph | it starts at $(-2, 0)$
+~check The curve keeps climbing, but more and more slowly.
 = $y \ge 0$
 @@frq 2 | On-level | Check the answers
 (a) [3] Solve $\sqrt{2x + 3} = x$.
+~plan Square, solve the quadratic, then reject any root that fails the original.
 >> $2x + 3 = x^2$ || Square both sides. || M1
 >> $x^2 - 2x - 3 = 0$, so $x = 3$ or $x = -1$ || Factor the equation. || A1
+~rule Zero product property | $(x - 3)(x + 1) = 0$
 >> $x = 3$ only || $\sqrt1 = 1$, not $-1$, so $x = -1$ fails. || A1
+~check At the value kept, both sides equal $3$.
 = $x = 3$
 ?? sqrt(2*3+3)==3 and sqrt(2*-1+3)!=-1
 (b) [1] Explain why $\sqrt{x} = -2$ has no solution.
+~plan Compare the signs of the two sides.
 >> A square root is never negative || The left side is $0$ or more. || R1
+~rule Meaning of an nth root | $\sqrt x$ stands for a number that is zero or positive
+~check Even the natural guess, $x = 4$, gives $+2$ and not $-2$.
 = no solution
 @@shared 3 | a-pyth-f
 @@shared 4 | a-use-f
@@ -45,18 +63,27 @@ The time $t$ seconds for a ball to fall $h$ meters is $t = \sqrt{\dfrac{h}{5}}$.
 [[plot 0 100 0 6 | fn (x/5)^0.5 ; 0 100 | xl height h (m) | yl time t (s)]]
 
 (a) [2] How long does a ball take to fall $80$ m?
+~plan Substitute the height, simplify under the root, then take the root.
 >> $t = \sqrt{\dfrac{80}{5}} = \sqrt{16}$ || Substitute $h = 80$. || M1
 >> $4$ seconds || Take the square root. || A1
+~skip rule: substituting into the given formula
+~check Working backwards, $5 \times 4^2$ is $80$.
 = $4$ s
 ?? sqrt(R(80,5))==4
 (b) [2] From what height does it take $3$ seconds?
+~plan The time is known, so square both sides to free $h$.
 >> $3 = \sqrt{\dfrac h5}$, so $9 = \dfrac h5$ || Square both sides. || M1
+~rule Meaning of an nth root | if $3$ is the root, then $\dfrac h5 = 3^2$
 >> $h = 45$ m || Multiply by $5$. || A1
+~check A shorter time than $4$ s should mean a lower height than $80$ m, and $45$ m is lower.
 = $45$ m
 ?? sqrt(R(45,5))==3
 (c) [2] How many times greater must the height be to double the time?
->> $\sqrt{\dfrac{kh}{5}} = 2 \sqrt{\dfrac h5}$ || Put the factor inside the root. || M1
->> $k = 4$ times || Square both sides. || A1
+~plan Multiply the height by an unknown factor and ask for the time to double.
+>> $\sqrt{\dfrac{\text{factor} \times h}{5}} = 2 \sqrt{\dfrac h5}$ || Put the factor inside the root. || M1
+~rule Product of roots | $2 = \sqrt4$, so $2\sqrt{\dfrac h5} = \sqrt{\dfrac{4h}{5}}$
+>> The factor is $4$ || Square both sides. || A1
+~check For instance, $20$ m takes $2$ s, and $80$ m, four times as high, takes $4$ s.
 = $4$ times
 ?? sqrt(4)==2
 @@frq 3,4 | Multistage | A path round a pond
@@ -65,17 +92,27 @@ A square pond has sides of $12$ m. A path goes straight across from one corner t
 [[geo auto 180 160 | poly 0,0 6,0 6,6 0,6 | dash 0,0 6,6 | side 6,0 0,0 12 m]]
 
 (a) [2] Find the length of the path as a radical.
->> $d^2 = 12^2 + 12^2 = 288$ || The diagonal is the hypotenuse. || M1
->> $d = 12\sqrt2$ m || Simplify $\sqrt{288} = \sqrt{144 \cdot 2}$. || A1
+~plan The path cuts the square into two right triangles with legs of $12$ m.
+>> $(\text{path})^2 = 12^2 + 12^2 = 288$ || The diagonal is the hypotenuse. || M1
+~rule Pythagorean theorem | both legs are $12$ m
+>> $\text{path} = 12\sqrt2$ m || Simplify $\sqrt{288} = \sqrt{144 \cdot 2}$. || A1
+~rule Product of roots | $\sqrt{144 \cdot 2} = 12\sqrt2$
+~check The path is about $17$ m: longer than one side and shorter than two.
 = $12\sqrt2$ m
 ?? sqrt(288)==12*sqrt(2)
 (b) [2] How much shorter is it than walking along two sides? Round to the nearest tenth.
+~plan Walking along two sides is $24$ m, so subtract the diagonal from that.
 >> $24 - 12\sqrt2$ || Subtract the path from the two sides. || M1
 >> $7.0$ m || Work out the value. || A1
+~skip rule: subtracting one distance from another
+~check The path of about $17$ m plus the $7$ m saved makes $24$ m.
 = $7.0$ m
 ?? abs(24-12*sqrt(2)-7.0)<0.05
 (c) [2] A second square has a diagonal of $20$ m. What is its area?
->> $2s^2 = 400$ || Use $s^2 + s^2 = d^2$. || M1
->> $200$ m² || The area is $s^2$. || A1
+~plan This is a diagonal with two equal sides again. The area is a side squared, so the side itself is not needed.
+>> $2 \times \text{side}^2 = 400$ || Both legs are a side of the square. || M1
+~rule Pythagorean theorem | the hypotenuse is $20$ m
+>> $200$ m² || The area is the side squared. || A1
+~check A square's area is half the square of its diagonal.
 = $200$ m²
 ?? 20**2//2==200
