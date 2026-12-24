@@ -1008,7 +1008,7 @@ The graph of $y = f(x)$ is changed to $y = f(2x)$. What happens to it?
 >> [[plot -6 6 -5 5 | fd x^2-4 | fn (2x)^2-4]] || An example with f(x) = x² − 4. The solid graph y = f(2x) is half as wide.
 >> $2x$ reaches each value twice as fast || Each output now happens at half the old input.
 ~rule Transformations | inside $f$ the number is $2$, and nothing changes outside
->> $(a, b)$ moves to $\left(\tfrac{a}{2}, b\right)$ || When $x = \tfrac{a}{2}$, the input of $f$ is $2 \cdot \tfrac{a}{2} = a$, so the output is still $b$.
+>> Every point moves to half its old $x$-value || At half the old input, the input of $f$ is what it was before, so the height is the same.
 >> A horizontal shrink by a factor of $\tfrac12$ || The heights stay, and every $x$-value is halved.
 ~check With $f(x) = x - 4$, the zero is at $x = 4$, and $f(2x) = 2x - 4$ has its zero at $x = 2$.
 @@mcq Definition
@@ -1169,7 +1169,7 @@ Two parabolas meet at $x = 1$ and $x = 7$, and the distance between them is a qu
 - $x = 3$ :: That is half of the width $6$. Start from $x = 1$ and add $3$. ::: Took half of the width without adding it to where the interval starts.
 ~plan The graphs meet at both ends, so the distance is $0$ there. A quadratic is symmetric about the point halfway between its zeros.
 >> [[plot -1 9 -3 14 | fn -0.4(x-4)^2+11 ; 1 7 | fn 0.5(x-4)^2+2.9 ; 1 7 | seg 4,11 4,2.9 cc | tag 4,6.95 e d | pt 1,7.4 w 1 | pt 7,7.4 e 7]] || An example. The greatest distance is halfway between the two meeting points.
->> $d(1) = 0$ and $d(7) = 0$ || The graphs meet at these points. They are the roots of $d$.
+>> $d(1) = 0$ and $d(7) = 0$ || Let $d$ be the distance, written $d(x)$. The graphs meet at these points, so these are its roots.
 ~rule Vertical distance | it is $0$ where the graphs meet
 >> $x = \dfrac{1 + 7}{2} = 4$ || The greatest value is at the vertex, halfway between the roots.
 ~rule Symmetry of a parabola | $p = 1$, $q = 7$
@@ -1224,7 +1224,7 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 ?? set(solve(x**2-x-6,x))=={-2,3}
 (b) [3] Find the greatest vertical distance between the graphs for $-2 \le x \le 3$.
 ~plan Write the gap as one function, upper minus lower. Its greatest value is at the vertex of a parabola that opens downward.
->> $d(x) = x + 6 - x^2$ || The line is above here: at $x = 0$ the heights are $6$ and $0$. || M1
+>> $d(x) = x + 6 - x^2$ || Let $d$ be the gap, written $d(x)$. The line is above here: at $x = 0$ the heights are $6$ and $0$. || M1
 ~rule Vertical distance | upper $x + 6$, lower $x^2$
 # Method 1: Axis of symmetry
 >> $x = -\dfrac{1}{2(-1)} = 0.5$ || Find the vertex. It is inside the domain. || A1
@@ -1241,7 +1241,7 @@ Let $f(x) = x + 6$ and $g(x) = x^2$.
 >> Greatest distance $6.25$ || Read the $y$-coordinate. || A1
 # Then
 !> The question asks for the distance, $6.25$, not the value of $x$.
->> [[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
+>> [[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e d = 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]
 ~check Nearby gaps are smaller: $d(0) = 6$ and $d(1) = 6$.
 = $6.25$
 ?? maximum(x+6-x**2,x)==R(25,4)
@@ -1268,7 +1268,7 @@ Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 (b) [3] Find the greatest vertical distance between the graphs for $1 \le x \le 4$.
 ~plan First find which graph is on top. Then subtract to get one quadratic, and find its highest point.
 >> $f(2) = 9$ and $g(2) = 5$ || Test a value between $1$ and $4$. Here $f$ is above.
->> $d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$ || Subtract the lower function in brackets. || M1
+>> $d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$ || Let $d$ be the gap, written $d(x)$. Subtract the lower function in brackets. || M1
 ~rule Vertical distance | upper $f(x)$, lower $g(x)$
 # Method 1: Axis of symmetry
 >> $x = -\dfrac{10}{2(-2)} = 2.5$ || Find the vertex. It is halfway between $1$ and $4$. || A1
@@ -1279,7 +1279,7 @@ Let $f(x) = -x^2 + 6x + 1$ and $g(x) = x^2 - 4x + 9$.
 ~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest distance $4.5$ || Read the $y$-coordinate. || A1
 # Then
->> [[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
+>> [[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e d = 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]
 ~check The gap at $x = 2$ and at $x = 3$ is $4$, a little less than $4.5$.
 = $4.5$
 ?? maximum(-2*x**2+10*x-8,x)==R(9,2)
@@ -1341,41 +1341,52 @@ A rectangle has two corners on the $x$-axis and two corners on $y = 9 - x^2$, as
 
 What is the width of the rectangle?
 * $2x$ :: The graph is symmetric, so the rectangle goes from $-x$ to $x$.
-- $x$ :: This is only the distance from the $y$-axis to the right side.
-- $9 - x^2$ :: This is the height.
-- $x^2$ :: The width is a distance along the $x$-axis: $x - (-x)$.
->> Left end $-x$ and right end $x$ || $y = 9 - x^2$ is symmetric about the $y$-axis, so the rectangle is too.
+- $x$ :: This is only the distance from the $y$-axis to the right side. ::: Measured only from the $y$-axis to the right side.
+- $9 - x^2$ :: This is the height. ::: Gave the height of the rectangle.
+- $x^2$ :: The width is a distance along the $x$-axis: $x - (-x)$. ::: Multiplied $x$ by itself instead of doubling it.
+~plan The width is a distance along the $x$-axis. Ask where the left side of the rectangle is.
+>> [[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt -1.5,0 s −x | pt 1.5,0 s x]] || The curve is symmetric, so the left side is at −x.
 >> Width $= x - (-x) = 2x$ || Subtract the left end from the right end.
+~rule Symmetry of a parabola | the axis is $x = 0$, so the two ends are $-x$ and $x$
+~check At $x = 1$ the sides are at $-1$ and $1$, which are $2$ apart.
 @@mcq Key idea
 Which function gives the area of a rectangle with width $2x$ and height $9 - x^2$?
 * $A(x) = 18x - 2x^3$ :: Multiply the width by the height.
-- $A(x) = 9x - x^3$ :: This uses half of the width.
-- $A(x) = 2x + 9 - x^2$ :: Area is a product, not a sum.
-- $A(x) = 18x - x^3$ :: The $2x$ must multiply both terms.
+- $A(x) = 9x - x^3$ :: This uses half of the width. ::: Used only half of the width.
+- $A(x) = 2x + 9 - x^2$ :: Area is a product, not a sum. ::: Added the two sides instead of multiplying them.
+- $A(x) = 18x - x^3$ :: The $2x$ must multiply both terms. ::: Multiplied only one term of the bracket by $2x$.
+~plan Area is width times height, and both are already written in terms of $x$.
 >> [[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt 1.5,6.75 ne (x, 9 − x²)]] || The width is 2x and the height is 9 − x².
->> Area $=$ width $\times$ height || Write the formula.
->> $A(x) = 2x(9 - x^2)$ || Substitute the two expressions.
+>> $A(x) = 2x(9 - x^2)$ || Multiply the width $2x$ by the height $9 - x^2$.
+~rule Area of a rectangle | $l = 2x$, $w = 9 - x^2$
 >> $A(x) = 18x - 2x^3$ || Multiply $2x$ by each term.
+~rule Distributive property | $2x$ multiplies both $9$ and $-x^2$
+~check At $x = 1$ the rectangle is $2$ by $8$, area $16$, and $18 - 2 = 16$.
 @@mcq Conclusion
 For that rectangle under $y = 9 - x^2$, what values can $x$ take?
 * $0 < x < 3$ :: The width and the height must both be positive.
-- $-3 < x < 3$ :: A negative $x$ would give a negative width $2x$.
-- $x > 0$ :: For $x > 3$ the height $9 - x^2$ is negative.
-- $0 < x < 9$ :: The graph meets the $x$-axis at $x = 3$, not $x = 9$.
+- $-3 < x < 3$ :: A negative $x$ would give a negative width $2x$. ::: Allowed a negative width.
+- $x > 0$ :: For $x > 3$ the height $9 - x^2$ is negative. ::: Forgot that the height becomes negative further right.
+- $0 < x < 9$ :: The graph meets the $x$-axis at $x = 3$, not $x = 9$. ::: Took the number under the square as the intercept.
+~plan A real rectangle needs a positive width and a positive height. Turn each into an inequality.
 >> $2x > 0$, so $x > 0$ || The width must be positive.
->> $9 - x^2 > 0$, so $x^2 < 9$ and $-3 < x < 3$ || The height must be positive.
+>> $9 - x^2 > 0$, so $-3 < x < 3$ || The height must be positive.
+~rule Sign of a quadratic | $-x^2 + 9$ is positive between its roots $-3$ and $3$
 >> $0 < x < 3$ || Both conditions must be true.
+~rule Compound inequality | this is an AND, so keep the overlap
+~check At $x = 2$ the sides are $4$ and $5$, but at $x = 4$ the height would be $-7$.
 @@mcq Common mistake
 A student finds that the area $A(x)$ has its maximum point at $(1.73, 20.8)$. The question asks for the **dimensions** of the largest rectangle, with width $2x$ and height $9 - x^2$. What is the answer?
 * $3.46$ by $6$ :: Substitute $x = 1.73$ into the width and the height.
-- $1.73$ by $20.8$ :: $20.8$ is the greatest area, not a side.
-- $1.73$ by $6$ :: The width is $2x$, not $x$.
-- $20.8$ :: This is the area. The question asks for two lengths.
+- $1.73$ by $20.8$ :: $20.8$ is the greatest area, not a side. ::: Read the maximum point as two side lengths.
+- $1.73$ by $6$ :: The width is $2x$, not $x$. ::: Used $x$ as the whole width.
+- $20.8$ :: This is the area. The question asks for two lengths. ::: Gave the area when two lengths were asked for.
+~plan The maximum point gives $x$ and the area. "Dimensions" asks for the two side lengths, so put that $x$ into each side.
 >> [[plot -4 4 -1 10 | -1,0,9 | box -1.732 1.732 6 | pt 1.732,6 ne (1.73, 6)]] || The largest rectangle is 3.46 wide and 6 high.
->> $x = 1.73$ and $A = 20.8$ || The maximum point gives the value of $x$ and the area, not the dimensions.
->> Width $= 2x = 2(1.7320\ldots) = 3.46$ || Substitute into the width.
+>> Width $= 2x = 2(1.7320\ldots) = 3.46$ || Substitute the unrounded $x$ into the width.
 >> Height $= 9 - x^2 = 9 - 3 = 6$ || Substitute into the height, using $x = \sqrt3$.
->> $3.4641\ldots \times 6 = 20.8$ || Check that the product is the area.
+~rule Area of a rectangle | the sides are $2x$ and $9 - x^2$
+~check Multiply the sides: $3.4641 \times 6 = 20.8$, the greatest area.
 ?? near(2*sqrt(3),3.46) and near(12*sqrt(3),20.8)
 @@frq Basic | Under a line
 A rectangle has one corner at the origin, two sides along the axes, and its opposite corner $(x, y)$ on the line $y = 10 - 2x$, with $0 < x < 5$.
@@ -1383,21 +1394,33 @@ A rectangle has one corner at the origin, two sides along the axes, and its oppo
 [[plot -1 7 -1 11 | line -2,10 | box 0 2 6 | pt 2,6 ne (x, y)]]
 
 (a) [2] Write its area as a function of $x$.
->> Area $=$ width $\times$ height $= x \cdot y$ || The rectangle goes from the origin to $(x, y)$. || M1
+~plan The corner on the line gives both sides of the rectangle. Use the line to write one side in terms of the other.
+>> [[plot -1 7 -1 11 | line -2,10 | box 0 2 6 | pt 2,6 ne (x, y) | name 1,3 A]] || The area A has sides x and y.
+>> Area $= x \cdot y$ || Let $A$ be the area. The rectangle goes from the origin to $(x, y)$, so its sides are $x$ and $y$. || M1
+~rule Area of a rectangle | $l = x$, $w = y$
 >> $A(x) = x(10 - 2x) = 10x - 2x^2$ || The corner is on the line, so substitute $y = 10 - 2x$ and expand. || A1
+~rule Point on a line | the corner $(x, y)$ is on $y = 10 - 2x$
+~check At $x = 2$ the height is $6$, the area is $12$, and $20 - 8 = 12$.
 = $A(x) = 10x - 2x^2$
 ?? expand(x*(10-2*x))==10*x-2*x**2
 (b) [2] Find the greatest area.
+~plan The area is a quadratic with a negative $x^2$ term, so its greatest value is at the vertex.
 # Method 1: Axis of symmetry
->> $x = -\dfrac{b}{2a} = -\dfrac{10}{2(-2)} = 2.5$ || $A$ is a quadratic that opens downward. Substitute $a = -2$ and $b = 10$. || M1
+>> $x = -\dfrac{10}{2(-2)} = 2.5$ || Find the $x$-value of the vertex. || M1
+~rule Axis of symmetry | $a = -2$, $b = 10$
 >> $A(2.5) = 10(2.5) - 2(2.5)^2 = 25 - 12.5 = 12.5$ || Substitute $x = 2.5$ into the area. || A1
 # Method 2: Complete the square
 >> $A(x) = -2(x^2 - 5x) = -2(x - 2.5)^2 + 12.5$ || Take out $-2$. Halve $-5$ and square it: $6.25$, and $2 \times 6.25 = 12.5$. || M1
+~rule Completing the square | $b = -5$
 >> Greatest area $12.5$ || The squared term is $0$ at best, when $x = 2.5$. || A1
+~rule A square is never negative | $u = x - 2.5$, and here it is subtracted
 # Method 3: Graphing calculator
 >> $y = 10x - 2x^2$ for $0 < x < 5$ || Graph the area function and use G-Solv, then MAX. || M1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest area $12.5$ || Read the $y$-coordinate of $(2.5, 12.5)$. || A1
+# Then
 >> [[plot 0 6 0 15 | fn 10x-2x^2 ; 0 5 | pt 2.5,12.5 n (2.5, 12.5) | xl x | yl area A(x)]]
+~check The areas at $x = 2$ and $x = 3$ are both $12$, just under $12.5$.
 = $12.5$
 ?? maximum(10*x-2*x**2,x)==R(25,2)
 @@frq On-level | Under a parabola
@@ -1406,18 +1429,25 @@ A rectangle has its base on the $x$-axis and its two upper corners on $y = 16 - 
 [[plot -5 5 -2 18 | -1,0,16 | box -1.8 1.8 12.76 | pt 1.8,0 s x]]
 
 (a) [2] Show that its area is $A(x) = 32x - 2x^3$.
->> Width $= x - (-x) = 2x$ || The graph is symmetric about the $y$-axis, so the base goes from $-x$ to $x$. || M1
+~plan "Show that" means building the given result from the picture. Write the width and the height in terms of $x$, then multiply.
+>> Width $= x - (-x) = 2x$ || The graph is symmetric, so the base goes from $-x$ to $x$. || M1
+~rule Symmetry of a parabola | the axis is $x = 0$
 >> Height $= 16 - x^2$ || The upper corner is on the curve, so the height is its $y$-coordinate.
 >> $A(x) = 2x(16 - x^2)$ || Multiply width by height. || A1
+~rule Area of a rectangle | $l = 2x$, $w = 16 - x^2$
 >> $A(x) = 32x - 2x^3$ || Expand the bracket. || AG
+~check At $x = 1$ the rectangle is $2$ by $15$, area $30$, and $32 - 2 = 30$.
 = $A(x) = 32x - 2x^3$, as required
 ?? expand(2*x*(16-x**2))==32*x-2*x**3
 (b) [3] Find the greatest area and the dimensions of that rectangle, to 3 significant figures.
->> $y = 32x - 2x^3$ for $0 < x < 4$ || Graph the area function. It is a cubic, so the axis of symmetry formula does not apply. || M1
+~plan This area is a cubic, so there is no axis of symmetry to use. Let the calculator find the highest point on $0 < x < 4$.
+>> $y = 32x - 2x^3$ for $0 < x < 4$ || Graph the area function. || M1
 >> Greatest area $49.3 \; (49.2672\ldots)$, at $x = 2.30940\ldots$ || Use G-Solv, then MAX, and read both coordinates. || A1
 >> Width $= 2(2.30940\ldots) = 4.62$ and height $= 16 - (2.30940\ldots)^2 = 10.7$ || Substitute the unrounded $x$ into the width and the height. || A1
-!> Keep $x$ unrounded until the end. Check: $4.6188 \times 10.6667 = 49.267$.
+~rule Area of a rectangle | the sides are $2x$ and $16 - x^2$
+!> Keep $x$ unrounded until the end.
 >> [[plot 0 5 0 60 | fn 32x-2x^3 ; 0 4 | pt 2.309,49.27 n (2.31, 49.3) | xl x | yl area A(x)]]
+~check The sides multiply back to the area: $4.6188 \times 10.6667 = 49.267$.
 = $49.3$, with dimensions $4.62$ by $10.7$
 ?? near(2*4/sqrt(3),4.62) and near(16-R(16,3),10.7) and near((32*x-2*x**3).subs(x,4/sqrt(3)),49.3)
 @@frq Advanced | A triangle
@@ -1425,20 +1455,30 @@ The points $O(0, 0)$, $P(x, 0)$ and $Q(x, y)$ form a triangle, where $Q$ is on $
 
 [[plot -1 9 -2 18 | -1,8,0 | tri 0,0 5,0 5,15]]
 (a) [2] Write the area of the triangle as a function of $x$.
->> $A = \tfrac12 \times$ base $\times$ height $= \tfrac12 xy$ || The right angle is at $P$, so $OP = x$ is the base and $PQ = y$ is the height. || M1
+~plan The points make a right angle at $P$. So the two sides there are the base and the height.
+>> [[plot -1 9 -2 18 | -1,8,0 | tri 0,0 5,0 5,15 | name 3.6,4 A]] || The area A has base OP and height PQ.
+>> $A = \tfrac12 xy$ || Let $A$ be the area. The right angle is at $P$, so $OP = x$ is the base and $PQ = y$ is the height. || M1
+~rule Area of a triangle | $b = x$, $h = y$
 >> $A(x) = \tfrac12 x(8x - x^2) = 4x^2 - \tfrac12 x^3$ || $Q$ is on the curve, so substitute $y = 8x - x^2$ and expand. || A1
+~check At $x = 2$ the height is $12$, so the area is $12$, and $16 - 4 = 12$.
 = $A(x) = 4x^2 - \tfrac12 x^3$
 ?? expand(x*(8*x-x**2)/2)==4*x**2-x**3/2
 (b) [3] Find the greatest area, and the coordinates of $Q$ when it happens. Give values to 3 significant figures.
+~plan The area is a cubic in $x$. Graph it to find its maximum, then go back to the curve for the height of $Q$.
 >> $y = 4x^2 - \tfrac12 x^3$ for $0 < x < 8$ || Graph the area function and use G-Solv, then MAX. || M1
 >> Greatest area $37.9 \; (37.9259\ldots)$, at $x = 5.33333\ldots$ || Read both coordinates of the maximum point. || A1
 >> $y = 8(5.33333\ldots) - (5.33333\ldots)^2 = 14.2 \; (14.2222\ldots)$, so $Q = (5.33, 14.2)$ || Substitute the unrounded $x$ into the curve, not into the area. || A1
+~rule Point on a line | here the point $Q$ is on the curve $y = 8x - x^2$
 >> [[plot 0 9 0 45 | fn 4x^2-0.5x^3 ; 0 8 | pt 4,32 se (4, 32) | pt 5.333,37.93 n (5.33, 37.9) | xl x | yl area A(x)]]
+~check Half of base times height, $\tfrac12 \times 5.333 \times 14.222$, is $37.9$.
 = Area $37.9$, with $Q = (5.33, 14.2)$
 ?? near((4*x**2-x**3/2).subs(x,R(16,3)),37.9) and near((8*x-x**2).subs(x,R(16,3)),14.2) and diff(4*x**2-x**3/2,x).subs(x,R(16,3))==0
 (c) [2] A student says the greatest area must happen at $x = 4$, because the curve is highest there. Explain why this is not correct.
+~plan The claim looks only at the height. Area depends on two lengths, so compare the two areas.
 >> $A = \tfrac12 \times$ base $\times$ height, and both change with $x$ || The height is greatest at $x = 4$, but the base is still growing there. || R1
->> $A(4) = 4(4)^2 - \tfrac12(4)^3 = 64 - 32 = 32$, and $32 < 37.9$ || Compare the area at $x = 4$ with the greatest area from part (b). || A1
+~rule Area of a triangle | the base is $x$ and the height is $y$
+>> $A(4) = 4(4)^2 - \tfrac12(4)^3 = 64 - 32 = 32$, and $32 < 37.9$ || Compare the area at $x = 4$ with the greatest area. || A1
+~check At $x = 5$ the area is $100 - 62.5 = 37.5$, already more than at $x = 4$.
 = The base also changes, and $A(4) = 32$ is smaller
 ?? (4*x**2-x**3/2).subs(x,4)==32
 
@@ -1450,83 +1490,115 @@ A farmer has $60$ m of fence for three sides of a rectangular pen. A wall is the
 [[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 ?]]
 
 * $60 - 2x$ :: Two sides of length $x$ are taken from the $60$ m.
-- $60 - x$ :: There are two sides of length $x$.
-- $30 - x$ :: This is for a fence on all four sides.
-- $\dfrac{60}{x}$ :: The fence length is a sum of sides, not a product.
+- $60 - x$ :: There are two sides of length $x$. ::: Took away only one of the two sides of length $x$.
+- $30 - x$ :: This is for a fence on all four sides. ::: Fenced all four sides, although the wall is one of them.
+- $\dfrac{60}{x}$ :: The fence length is a sum of sides, not a product. ::: Treated the fence length as an area.
+~plan The wall replaces one side, so the fence makes only three sides. Subtract the two you know.
 >> [[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 60 − 2x]] || The two sides next to the wall use 2x meters of the fence.
->> $x + x + L = 60$ || The fence covers two sides of length $x$ and the opposite side, $L$. The wall needs no fence.
->> $L = 60 - 2x$ || Subtract $2x$ from both sides.
+>> $x + x + \text{opposite side} = 60$ || Add the three fenced sides.
+>> $\text{opposite side} = 60 - 2x$ || Subtract $2x$ from both sides.
+~skip rule: the step only adds the three fenced sides
+~check With $x = 10$ the opposite side is $40$, and $10 + 40 + 10 = 60$.
 @@mcq Key idea
 A ball has height $h(t) = -5t^2 + 20t + 2$ meters after $t$ seconds. What does the $2$ represent?
 * The height when it was thrown :: $h(0) = 2$.
-- The time when it lands :: That is the positive solution of $h(t) = 0$.
-- The greatest height :: That is $h(2) = 22$, the value at the vertex.
-- Its starting speed :: That is linked to the coefficient of $t$.
+- The time when it lands :: That is the positive solution of $h(t) = 0$. ::: Confused the start with the time of landing.
+- The greatest height :: That is $h(2) = 22$, the value at the vertex. ::: Confused the constant term with the value at the vertex.
+- Its starting speed :: That is linked to the coefficient of $t$. ::: Linked the constant term to the speed.
+~plan The $2$ is the term without $t$. Ask at what time it is the only thing left.
 >> [[plot 0 5 0 26 | fn -5x^2+20x+2 ; 0 4.098 | pt 0,2 ne (0, 2) | pt 2,22 n | xl time t (s) | yl height (m)]] || At t = 0 the height is 2 m.
->> $h(0) = -5(0)^2 + 20(0) + 2 = 2$ || The ball is thrown at $t = 0$, so substitute $t = 0$.
->> $2$ is the height at the start || The constant term of $h$ is its value at $t = 0$.
+>> $h(0) = -5(0)^2 + 20(0) + 2 = 2$ || The ball is thrown at $t = 0$, so substitute it.
+~rule Constant term | $f$ is $h$
+>> $2$ is the height at the start || It is in meters.
+~check The graph starts at the point $(0, 2)$, above the ground.
 ?? maximum(-5*x**2+20*x+2,x)==22
 @@mcq Conclusion
 Solving a problem about the width of a garden gives $w = -14$ or $w = 9$. What should you conclude?
 * The width is $9$ :: A width cannot be negative, so reject $-14$.
-- The width is $-14$ or $9$ :: The equation has two solutions, but the problem allows only one.
-- The width is $14$ or $9$ :: You cannot change the sign of a solution.
-- The problem has no answer :: One of the two values fits the situation.
->> $w > 0$ || The context gives a condition: a width is a positive length.
+- The width is $-14$ or $9$ :: The equation has two solutions, but the problem allows only one. ::: Kept a solution that cannot be a length.
+- The width is $14$ or $9$ :: You cannot change the sign of a solution. ::: Changed the sign of a solution to make it fit.
+- The problem has no answer :: One of the two values fits the situation. ::: Gave up although one value works.
+~plan Solving the equation is not the last step. Test each value against what $w$ stands for.
+>> $w > 0$ || A width is a positive length.
 >> $w = -14$ is rejected, so $w = 9$ || Only one solution meets the condition.
+~rule Words for inequalities | a width is more than $0$
+~check A garden can be $9$ units wide. It cannot be $-14$ units wide.
 @@mcq Common mistake
 A shop sells $80$ mugs a week at $10$ dollars each. For each increase of $1$ dollar in the price it sells $4$ fewer. Which function gives the weekly revenue after $n$ increases?
 * $R = (10 + n)(80 - 4n)$ :: The price goes up by $n$ and the sales go down by $4n$.
-- $R = (10 + n)(80 - n)$ :: Each increase loses $4$ sales, not $1$.
-- $R = (10 + 4n)(80 - n)$ :: The $4$ belongs with the sales, not the price.
-- $R = 10n(80 - 4n)$ :: The price is $10 + n$, not $10n$.
->> Revenue $=$ price $\times$ number sold || Write the formula in words.
->> Price $= 10 + 1n$ and number sold $= 80 - 4n$ || Write each quantity after $n$ increases.
->> $R = (10 + n)(80 - 4n)$ || Multiply.
+- $R = (10 + n)(80 - n)$ :: Each increase loses $4$ sales, not $1$. ::: Lost one sale for each increase instead of four.
+- $R = (10 + 4n)(80 - n)$ :: The $4$ belongs with the sales, not the price. ::: Put the $4$ on the price instead of on the sales.
+- $R = 10n(80 - 4n)$ :: The price is $10 + n$, not $10n$. ::: Wrote the new price as $10$ times $n$.
+~plan Revenue is price times number sold. Write each of the two after $n$ increases.
+>> Price $= 10 + n$ and number sold $= 80 - 4n$ || Each increase adds $1$ dollar and loses $4$ sales.
+>> $R = (10 + n)(80 - 4n)$ || Multiply price by number sold.
+~rule Revenue | price $10 + n$, number sold $80 - 4n$
+~check With $n = 1$, $11$ dollars times $76$ mugs is $836$, and the formula agrees.
 @@frq Basic | A thrown ball
 A ball is thrown from a balcony. Its height is $h(t) = -4.9t^2 + 12t + 8$ meters after $t$ seconds.
 (a) [2] Find the greatest height and when it happens.
+~plan The height is a quadratic that opens downward, so the greatest height is at its vertex.
 # Method 1: Axis of symmetry
->> $t = -\dfrac{b}{2a} = -\dfrac{12}{2(-4.9)} = 1.22 \; (1.22448\ldots)$ s || The greatest height is at the vertex. Substitute $a = -4.9$ and $b = 12$. || A1
+>> $t = -\dfrac{12}{2(-4.9)} = 1.22 \; (1.22448\ldots)$ s || Find the time at the vertex. || A1
+~rule Axis of symmetry | $a = -4.9$, $b = 12$, with $t$ as the variable
 >> $h(1.22448\ldots) = -4.9(1.22448\ldots)^2 + 12(1.22448\ldots) + 8 = 15.3 \; (15.3469\ldots)$ m || Substitute the unrounded time into $h$. || A1
 # Method 2: Graphing calculator
 >> $t = 1.22 \; (1.22448\ldots)$ s || Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then MAX. The $x$-coordinate is the time. || A1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Greatest height $15.3 \; (15.3469\ldots)$ m || The $y$-coordinate is the height. || A1
+# Then
 >> [[plot 0 3.5 0 18 | fn -4.9x^2+12x+8 ; 0 2.99 | pt 0,8 se (0, 8) | pt 1.224,15.35 n (1.22, 15.3) | pt 2.99,0 ne 2.99 | xl time t (s) | yl height (m)]]
+~check At $t = 1$ and $t = 1.5$ the heights are about $15.1$ and $15.0$, both lower than $15.3$.
 = $15.3$ m, at $t = 1.22$ s
 ?? near(maximum(-R(49,10)*x**2+12*x+8,x),15.3) and near(12/9.8,1.22)
 (b) [2] When does the ball hit the ground?
+~plan "Hits the ground" is a statement about height. Set the height to $0$ and keep only a time after the throw.
 >> $-4.9t^2 + 12t + 8 = 0$ || At the ground the height is $0$. || M1
+~rule Zeros of a function | $f$ is $h$
 # Method 1: Quadratic formula
->> $t = \dfrac{-12 \pm \sqrt{12^2 - 4(-4.9)(8)}}{2(-4.9)} = \dfrac{-12 \pm \sqrt{300.8}}{-9.8}$ || Substitute $a = -4.9$, $b = 12$ and $c = 8$.
+>> $t = \dfrac{-12 \pm \sqrt{12^2 - 4(-4.9)(8)}}{2(-4.9)} = \dfrac{-12 \pm \sqrt{300.8}}{-9.8}$ || Substitute into the formula.
+~rule Quadratic formula | $a = -4.9$, $b = 12$, $c = 8$
 >> $t = 2.99 \; (2.99424\ldots)$ s || Reject $t = -0.545$, because the ball is thrown at $t = 0$. || A1
 # Method 2: Graphing calculator
 >> $t = 2.99 \; (2.99424\ldots)$ s || Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then ROOT. Take the positive root. || A1
+# Then
+~check The height changes sign from $h(2.9) = 1.59$ to $h(3) = -0.1$, so the landing is just before $3$ s.
 = $2.99$ s
 ?? near(max(solve(-R(49,10)*x**2+12*x+8,x)),2.99)
 @@frq On-level | Raise the price
 A cinema sells $200$ tickets a night at $12$ dollars each. For each increase of $0.50$ dollars in the price it sells $5$ fewer tickets. Let $n$ be the number of increases.
 (a) [2] Write the revenue $R$ as a function of $n$.
+~plan Revenue is price times tickets. Each of the two changes by a fixed amount for every increase.
 >> Price $= 12 + 0.5n$ and tickets $= 200 - 5n$ || Each increase adds $0.50$ dollars and loses $5$ tickets. || M1
->> $R(n) = (12 + 0.5n)(200 - 5n)$ || Revenue is price times number of tickets. || A1
+>> $R(n) = (12 + 0.5n)(200 - 5n)$ || Multiply price by number of tickets. || A1
+~rule Revenue | price $12 + 0.5n$, number sold $200 - 5n$
+~check With $n = 2$ the price is $13$ dollars and $190$ tickets sell, giving $2470$.
 = $R(n) = (12 + 0.5n)(200 - 5n)$
 ?? True
 (b) [3] Find the ticket price that gives the greatest revenue, and that revenue.
+~plan The revenue is a quadratic in $n$ that opens downward. Its factors show the zeros, and the vertex is halfway between them.
 # Method 1: Halfway between the zeros
->> $12 + 0.5n = 0$ gives $n = -24$, $\;200 - 5n = 0$ gives $n = 40$ || Find the zeros of $R$. The vertex is halfway between them.
+>> $12 + 0.5n = 0$ gives $n = -24$, $\;200 - 5n = 0$ gives $n = 40$ || Find the zeros of $R$.
+~rule Zero product property | $p = 12 + 0.5n$, $q = 200 - 5n$
 >> $n = \dfrac{-24 + 40}{2} = 8$ || Find the midpoint. || M1
->> Price $= 12 + 0.5(8) = 16$ dollars || Convert the number of increases into a price. || A1
+~rule Symmetry of a parabola | $p = -24$, $q = 40$
+>> Price $= 12 + 0.5(8) = 16$ dollars || Turn the number of increases into a price. || A1
 >> $R(8) = 16 \times (200 - 40) = 16 \times 160 = 2560$ dollars || Substitute $n = 8$ into the revenue. || A1
 # Method 2: Axis of symmetry
 >> $R(n) = 2400 - 60n + 100n - 2.5n^2 = -2.5n^2 + 40n + 2400$ || Expand the brackets.
->> $n = -\dfrac{b}{2a} = -\dfrac{40}{2(-2.5)} = 8$ || Substitute $a = -2.5$ and $b = 40$. || M1
->> Price $= 12 + 0.5(8) = 16$ dollars || Convert $n$ into a price. || A1
+~rule Distributive property | each term of one bracket times each term of the other
+>> $n = -\dfrac{40}{2(-2.5)} = 8$ || Find the vertex. || M1
+~rule Axis of symmetry | $a = -2.5$, $b = 40$
+>> Price $= 12 + 0.5(8) = 16$ dollars || Turn $n$ into a price. || A1
 >> $R(8) = -2.5(64) + 40(8) + 2400 = 2560$ dollars || Substitute $n = 8$. || A1
 # Method 3: Graphing calculator
 >> Maximum at $(8, 2560)$ || Graph $y = (12 + 0.5x)(200 - 5x)$ and use G-Solv, then MAX. || M1
+~rule Vertex of a parabola | it opens downward, so look for the maximum
 >> Price $= 12 + 0.5(8) = 16$ dollars || The $x$-coordinate is $n$, not the price. || A1
 >> Revenue $2560$ dollars || Read the $y$-coordinate. || A1
+# Then
 >> [[plot 0 42 0 3000 | fn (12+0.5x)(200-5x) ; 0 40 | pt 8,2560 n (8, 2560) | xl number of increases n | yl revenue (dollars)]]
+~check Prices of $15.50$ and $16.50$ dollars each give $2557.50$, a little less.
 = Price $16$ dollars, revenue $2560$ dollars
 ?? maximum((12+x/2)*(200-5*x),x)==2560 and (12+x/2).subs(x,8)==16
 @@frq Advanced | A path around a pool
@@ -1535,28 +1607,42 @@ A rectangular pool is $12$ m by $8$ m. A path of the same width $x$ m goes all t
 [[geo auto 270 190 | poly 0,0 17,0 17,13 0,13 | part 2.7,2.7 14.3,2.7 14.3,10.3 2.7,10.3 | side 2.7,10.3 14.3,10.3 12 m | side 14.3,10.3 14.3,2.7 8 m | name 8.5,5.9 pool | seg 8.5,0 8.5,2.7 | tag 8.5,1.35 e x]]
 
 (a) [2] Show that $4x^2 + 40x - 69 = 0$.
+~plan The path's area is what is left when the pool is taken from the large outside rectangle.
 >> Outside length $12 + 2x$ and outside width $8 + 2x$ || The path adds $x$ at both ends of each side.
->> $(12 + 2x)(8 + 2x) - 12 \times 8 = 69$ || Path area is the total area minus the pool area. || M1
+>> $(12 + 2x)(8 + 2x) - 12 \times 8 = 69$ || Subtract the pool area from the total area. || M1
+~rule Area of a rectangle | the outside one is $12 + 2x$ by $8 + 2x$
 >> $96 + 24x + 16x + 4x^2 - 96 = 69$ || Expand the brackets. || A1
+~rule Distributive property | each term of one bracket times each term of the other
 >> $4x^2 + 40x - 69 = 0$ || Combine like terms and subtract $69$ from both sides. || AG
+~check At $x = 1$ the path is $14 \times 10 - 96 = 44$, and $4 + 40 = 44$.
 = $4x^2 + 40x - 69 = 0$, as required
 ?? expand((12+2*x)*(8+2*x)-96-69)==4*x**2+40*x-69
 (b) [2] Find the width of the path.
+~plan The equation is given, so solve it and keep the value that can be a width.
 # Method 1: Quadratic formula
->> $x = \dfrac{-40 \pm \sqrt{40^2 - 4(4)(-69)}}{2(4)} = \dfrac{-40 \pm \sqrt{2704}}{8} = \dfrac{-40 \pm 52}{8}$ || Substitute $a = 4$, $b = 40$ and $c = -69$. || M1
+>> $x = \dfrac{-40 \pm \sqrt{40^2 - 4(4)(-69)}}{2(4)} = \dfrac{-40 \pm \sqrt{2704}}{8} = \dfrac{-40 \pm 52}{8}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 4$, $b = 40$, $c = -69$
 >> $x = 1.5$ m || Reject $x = -11.5$, because a width is positive. || A1
 # Method 2: Factor
->> $(2x - 3)(2x + 23) = 0$ || Check by expanding: $4x^2 + 46x - 6x - 69$. || M1
->> $x = 1.5$ m || $2x - 3 = 0$ gives $1.5$. Reject $x = -11.5$, because a width is positive. || A1
+>> $(2x - 3)(2x + 23) = 0$ || Find factors: expanding gives $4x^2 + 46x - 6x - 69$. || M1
+>> $x = 1.5$ m || $2x - 3 = 0$ gives $1.5$. Reject $x = -11.5$. || A1
+~rule Zero product property | $p = 2x - 3$, $q = 2x + 23$
 # Method 3: Graphing calculator
 >> $y = 4x^2 + 40x - 69$ || Graph the function and use G-Solv, then ROOT. || M1
+~rule Zeros of a function | $f(x) = 4x^2 + 40x - 69$
 >> $x = 1.5$ m || Take the positive root. || A1
+# Then
+~check A $1.5$ m path makes the outside $15$ m by $11$ m, and $165 - 96 = 69$.
 = $1.5$ m
 ?? set(solve(4*x**2+40*x-69,x))=={R(3,2),-R(23,2)}
 (c) [3] Tile for up to $100$ m² is available. Find the greatest path width that is a multiple of $0.1$ m.
->> $4x^2 + 40x \le 100$ || From part (a), the path area is $4x^2 + 40x$. It can be at most $100$ m². || M1
->> $x = \dfrac{-40 + \sqrt{40^2 - 4(4)(-100)}}{2(4)} = 2.07 \; (2.07106\ldots)$ || Solve $4x^2 + 40x - 100 = 0$ for the positive value, with the formula or G-Solv, then ROOT. || A1
->> $x = 2.0$ m || Round **down**. At $2.0$ m the area is $96$ m², but at $2.1$ m it is $101.64$ m², which is too much. || A1
+~plan "Up to $100$ m²" is an inequality. Solve it, then round the width so that the limit still holds.
+>> $4x^2 + 40x \le 100$ || The path area is $4x^2 + 40x$, and it can be at most $100$ m². || M1
+~rule Words for inequalities | "up to" means $\le$
+>> $x = \dfrac{-40 + \sqrt{40^2 - 4(4)(-100)}}{2(4)} = 2.07 \; (2.07106\ldots)$ || Solve $4x^2 + 40x - 100 = 0$ for the positive value. || A1
+~rule Quadratic formula | $a = 4$, $b = 40$, $c = -100$
+>> $x = 2.0$ m || Round **down** to a multiple of $0.1$. || A1
+~check At $2.0$ m the path is $96$ m², but at $2.1$ m it is $101.64$ m².
 = $2.0$ m
 ?? near(max(solve(4*x**2+40*x-100,x)),2.07) and 4*2.1**2+84>100
 
@@ -1565,22 +1651,28 @@ Use differences in a table to recognize a quadratic or cubic model and to find i
 @@mcq Definition
 In a table with equally spaced $x$-values, the **second** differences are constant and not $0$. What kind of model fits exactly?
 * Quadratic :: A degree $2$ polynomial has constant second differences.
-- Linear :: A linear model has constant first differences.
-- Cubic :: A cubic needs constant third differences.
-- Exponential :: An exponential has a constant ratio, not a constant difference.
+- Linear :: A linear model has constant first differences. ::: Took the first difference level for the second.
+- Cubic :: A cubic needs constant third differences. ::: Chose the model that needs third differences.
+- Exponential :: An exponential has a constant ratio, not a constant difference. ::: Confused a constant difference with a constant ratio.
+~plan Each time the differences are taken again, the degree of the pattern drops by one. Count how many times it takes.
 >> Degree $1$: first differences are constant || Start with the pattern for a linear function.
+~rule Linear function | equal steps in $x$ give equal changes
 >> Degree $2$: second differences are constant || Each extra degree needs one more level of differences.
->> Quadratic || The second differences are constant and not $0$.
+~rule Second differences | the second differences are constant and not $0$
+~check For $y = x^2$ the outputs $0, 1, 4, 9$ have second differences $2, 2$.
 @@mcq Key idea
 The $x$-values go up by $1$, and the constant second difference is $6$. What is $a$ in $y = ax^2 + bx + c$?
 * $3$ :: For a step of $1$ the second difference is $2a$.
-- $6$ :: The second difference is $2a$, not $a$.
-- $12$ :: Divide by $2$ instead of multiplying.
-- $1$ :: Dividing by $6$ is for a cubic, where the third difference is $6a$.
->> $y$: $\; c, \; a + b + c, \; 4a + 2b + c$ || Write the outputs of $y = ax^2 + bx + c$ at $x = 0, 1, 2$.
+- $6$ :: The second difference is $2a$, not $a$. ::: Took the second difference to be $a$ itself.
+- $12$ :: Divide by $2$ instead of multiplying. ::: Multiplied by $2$ instead of dividing.
+- $1$ :: Dividing by $6$ is for a cubic, where the third difference is $6a$. ::: Used the rule for third differences.
+~plan For steps of $1$, the second difference is linked to $a$ alone. Find that link with the general quadratic.
+>> $y$: $\; c, \; a + b + c, \; 4a + 2b + c$ || Write the outputs at $x = 0, 1, 2$.
 >> First differences: $a + b$ and $3a + b$ || Subtract neighboring outputs.
->> Second difference: $(3a + b) - (a + b) = 2a$ || Subtract again. This is always $2a$ when the step is $1$.
+>> Second difference: $(3a + b) - (a + b) = 2a$ || Subtract again.
+~rule Second differences | the step in $x$ is $1$
 >> $2a = 6$, so $a = 3$ || Set it equal to the given value.
+~check For $y = 3x^2$ the outputs $0, 3, 12$ have differences $3$ and $9$, which differ by $6$.
 @@mcq Common mistake
 Look at this table.
 
@@ -1589,47 +1681,62 @@ Look at this table.
 
 A student finds the first differences $2, 6, 24$ and says that no quadratic can fit. What did they miss?
 * The $x$-values are not equally spaced :: Differences can be compared only when the step in $x$ is constant. Here $x = 3$ is missing.
-- The differences should be divided by $y$ :: Dividing outputs tests an exponential model.
-- A quadratic must pass through the origin :: The constant term can be any number.
-- Three differences are always enough to decide :: They are, but only for equally spaced $x$-values.
->> Steps in $x$: $1, 1, 2$ || Check the spacing first. The last step is $2$, because $x = 3$ is missing.
->> $c = 1$, $\;a + b + 1 = 3$ and $4a + 2b + 1 = 9$ || Try $y = ax^2 + bx + c$ with the first three points.
->> $a + b = 2$ and $2a + b = 4$, so $a = 2$ and $b = 0$ || Divide the second equation by $2$ and subtract.
->> $2(4)^2 + 1 = 33$ || The rule $y = 2x^2 + 1$ also fits the last point, so a quadratic does fit.
+- The differences should be divided by $y$ :: Dividing outputs tests an exponential model. ::: Suggested dividing, which tests an exponential model.
+- A quadratic must pass through the origin :: The constant term can be any number. ::: Thought a quadratic cannot have a constant term.
+- Three differences are always enough to decide :: They are, but only for equally spaced $x$-values. ::: Trusted the differences without checking the spacing.
+~plan Differences are only meaningful when the $x$-steps are equal. Look at the top row of the table.
+>> Steps in $x$: $1, 1, 2$ || The last step is $2$, because $x = 3$ is missing.
+~rule Second differences | it needs equal steps, and these are not equal
+>> $c = 1$, $\;a + b + 1 = 3$ and $4a + 2b + 1 = 9$ || Call the unknown numbers $a$, $b$ and $c$ in $y = ax^2 + bx + c$. Use the first three points.
+>> $a + b = 2$ and $2a + b = 4$, so $a = 2$ and $b = 0$ || Divide the second equation by $2$, then subtract.
+>> $2(4)^2 + 1 = 33$ || The model $y = 2x^2 + 1$ also fits the last point.
+~check At $x = 3$ the model gives $19$, and then the differences $2, 6, 10, 14$ rise steadily.
 ?? [(2*x**2+1).subs(x,i) for i in (0,1,2,4)]==[1,3,9,33]
 @@mcq Conclusion
 For $x = 1, 2, 3, 4, 5, 6$ the outputs are $2, 9, 28, 65, 126, 217$. What do the differences show?
 * A cubic model, because the third differences are all $6$ :: First: $7, 19, 37, 61, 91$. Second: $12, 18, 24, 30$. Third: $6, 6, 6$.
-- A quadratic model, because the second differences go up evenly :: They would have to be constant, and here they are not.
-- An exponential model, because the outputs grow quickly :: The ratios $4.5, 3.1, 2.3, \ldots$ are not constant.
-- No polynomial model :: The third differences are constant.
+- A quadratic model, because the second differences go up evenly :: They would have to be constant, and here they are not. ::: Stopped at the second differences because they grow evenly.
+- An exponential model, because the outputs grow quickly :: The ratios $4.5, 3.1, 2.3, \ldots$ are not constant. ::: Judged the model by how fast the outputs grow.
+- No polynomial model :: The third differences are constant. ::: Did not take the third differences.
+~plan Take differences again and again until one row is constant. The number of rows gives the degree.
 >> First differences: $7, 19, 37, 61, 91$ || Subtract neighboring outputs.
 >> Second differences: $12, 18, 24, 30$ || Subtract again. They are not constant.
->> Third differences: $6, 6, 6$ || Subtract again. They are constant, so the model is cubic.
+>> Third differences: $6, 6, 6$ || Subtract again. They are constant.
+~rule Third differences | the constant value is $6$
+~check The outputs are one more than the cubes: $1^3 + 1 = 2$, $2^3 + 1 = 9$.
 ?? [i**3+1 for i in range(1,7)]==[2,9,28,65,126,217]
 @@frq Basic | Which model?
 | $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$
 | $y$ ¦ $5$ ¦ $6$ ¦ $11$ ¦ $20$ ¦ $33$
 (a) [2] Show that a quadratic model fits.
->> $6 - 5, \; 11 - 6, \; 20 - 11, \; 33 - 20$ gives $1, 5, 9, 13$ || The $x$-values go up by $1$ each time, so differences can be used. Subtract neighboring outputs. || M1
->> $5 - 1, \; 9 - 5, \; 13 - 9$ gives $4, 4, 4$ || Subtract again. The second differences are constant, so a quadratic fits. || R1
+~plan The $x$-steps are equal, so differences can be used. A quadratic is shown by constant second differences.
+>> $6 - 5, \; 11 - 6, \; 20 - 11, \; 33 - 20$ gives $1, 5, 9, 13$ || Subtract neighboring outputs. || M1
+>> $5 - 1, \; 9 - 5, \; 13 - 9$ gives $4, 4, 4$ || Subtract again. || R1
+~rule Second differences | they are all $4$
+~check The first differences rise by the same $4$ each time, so no other value can appear.
 = The second differences are all $4$
 ?? [(2*x**2-x+5).subs(x,i) for i in range(5)]==[5,6,11,20,33]
 (b) [3] Find the equation.
+~plan The second difference gives the number on $x^2$ and the first table value gives the constant. One more point gives the rest.
 # Method 1: Use the differences
->> $2a = 4$, so $a = 2$ || For a step of $1$, the second difference is $2a$. || A1
->> $c = 5$ || $c$ is the output at $x = 0$.
+>> $2a = 4$, so $a = 2$ || Call the unknown numbers $a$, $b$ and $c$ in $y = ax^2 + bx + c$. || A1
+~rule Second differences | the second difference is $4$, and it equals $2a$
+>> $c = 5$ || It is the output at $x = 0$.
+~rule Constant term | the output at $x = 0$ is $5$
 >> $2(1)^2 + b(1) + 5 = 6$, so $b = -1$ || Substitute the point $(1, 6)$. || M1
->> $y = 2x^2 - x + 5$ || Write the equation. Check with $(2, 11)$: $8 - 2 + 5 = 11$. || A1
+>> $y = 2x^2 - x + 5$ || Write the equation. || A1
 # Method 2: Use three points
->> $c = 5$, $\; a + b + 5 = 6$ and $4a + 2b + 5 = 11$ || Substitute $(0, 5)$, $(1, 6)$ and $(2, 11)$ into $y = ax^2 + bx + c$. || M1
+>> $c = 5$, $\; a + b + 5 = 6$ and $4a + 2b + 5 = 11$ || Call the unknown numbers $a$, $b$ and $c$. Substitute $(0, 5)$, $(1, 6)$ and $(2, 11)$. || M1
+~rule Point on a line | each point is on the curve, so it satisfies the equation
 >> $a + b = 1$ and $2a + b = 3$, so $a = 2$ and $b = -1$ || Divide the second equation by $2$, then subtract the first. || A1
 >> $y = 2x^2 - x + 5$ || Write the equation. || A1
 # Method 3: Quadratic regression
 >> Enter $x$ in List 1 and $y$ in List 2 || Use the Statistics menu: CALC, then REG, then X². || M1
->> $a = 2$, $b = -1$, $c = 5$ || Read the coefficients. $R^2 = 1$ shows an exact fit. || A1
+>> $a = 2$, $b = -1$, $c = 5$ || Read the coefficients. A value $R^2 = 1$ shows an exact fit. || A1
 >> $y = 2x^2 - x + 5$ || Write the equation. || A1
->> [[plot -1 5 -2 35 | fn 2x^2-x+5 | dots 0,5 1,6 2,11 3,20 4,33]] || The curve goes through every point in the table.
+# Then
+>> [[plot -1 5 -2 35 | fn 2x^2-x+5 | dots 0,5 1,6 2,11 3,20 4,33 | tag 0,28 e a = 2, b = −1, c = 5]] || The curve goes through every point in the table.
+~check At $x = 4$, a value not used in Method 2, the equation gives $32 - 4 + 5 = 33$.
 = $y = 2x^2 - x + 5$
 ?? True
 @@frq On-level | A matchstick pattern
@@ -1638,47 +1745,66 @@ The first four figures in a pattern use $3$, $9$, $18$ and $30$ matchsticks. The
 [[geo auto 380 150 | seg 1.2,0 0.7,-0.866 | seg 1.2,0 1.7,-0.866 | seg 0.7,-0.866 1.7,-0.866 | seg 3.4,0 2.9,-0.866 | seg 3.4,0 3.9,-0.866 | seg 2.9,-0.866 3.9,-0.866 | seg 2.9,-0.866 2.4,-1.732 | seg 2.9,-0.866 3.4,-1.732 | seg 3.9,-0.866 3.4,-1.732 | seg 3.9,-0.866 4.4,-1.732 | seg 2.4,-1.732 3.4,-1.732 | seg 3.4,-1.732 4.4,-1.732 | seg 6.6,0 6.1,-0.866 | seg 6.6,0 7.1,-0.866 | seg 6.1,-0.866 7.1,-0.866 | seg 6.1,-0.866 5.6,-1.732 | seg 6.1,-0.866 6.6,-1.732 | seg 7.1,-0.866 6.6,-1.732 | seg 7.1,-0.866 7.6,-1.732 | seg 5.6,-1.732 6.6,-1.732 | seg 5.6,-1.732 5.1,-2.598 | seg 5.6,-1.732 6.1,-2.598 | seg 6.6,-1.732 7.6,-1.732 | seg 6.6,-1.732 6.1,-2.598 | seg 6.6,-1.732 7.1,-2.598 | seg 7.6,-1.732 7.1,-2.598 | seg 7.6,-1.732 8.1,-2.598 | seg 5.1,-2.598 6.1,-2.598 | seg 6.1,-2.598 7.1,-2.598 | seg 7.1,-2.598 8.1,-2.598 | seg 10.8,0 10.3,-0.866 | seg 10.8,0 11.3,-0.866 | seg 10.3,-0.866 11.3,-0.866 | seg 10.3,-0.866 9.8,-1.732 | seg 10.3,-0.866 10.8,-1.732 | seg 11.3,-0.866 10.8,-1.732 | seg 11.3,-0.866 11.8,-1.732 | seg 9.8,-1.732 10.8,-1.732 | seg 9.8,-1.732 9.3,-2.598 | seg 9.8,-1.732 10.3,-2.598 | seg 10.8,-1.732 11.8,-1.732 | seg 10.8,-1.732 10.3,-2.598 | seg 10.8,-1.732 11.3,-2.598 | seg 11.8,-1.732 11.3,-2.598 | seg 11.8,-1.732 12.3,-2.598 | seg 9.3,-2.598 10.3,-2.598 | seg 9.3,-2.598 8.8,-3.464 | seg 9.3,-2.598 9.8,-3.464 | seg 10.3,-2.598 11.3,-2.598 | seg 10.3,-2.598 9.8,-3.464 | seg 10.3,-2.598 10.8,-3.464 | seg 11.3,-2.598 12.3,-2.598 | seg 11.3,-2.598 10.8,-3.464 | seg 11.3,-2.598 11.8,-3.464 | seg 12.3,-2.598 11.8,-3.464 | seg 12.3,-2.598 12.8,-3.464 | seg 8.8,-3.464 9.8,-3.464 | seg 9.8,-3.464 10.8,-3.464 | seg 10.8,-3.464 11.8,-3.464 | seg 11.8,-3.464 12.8,-3.464 | tag 1.2,-0.866 s figure 1 | tag 3.4,-1.732 s figure 2 | tag 6.6,-2.598 s figure 3 | tag 10.8,-3.464 s figure 4]]
 
 (a) [2] Show that these four values fit a quadratic model.
->> $9 - 3, \; 18 - 9, \; 30 - 18$ gives $6, 9, 12$ || Subtract neighboring values. The figure numbers go up by $1$. || M1
->> $9 - 6, \; 12 - 9$ gives $3, 3$ || Subtract again. The second differences are constant, so a quadratic fits. || R1
+~plan The figure numbers go up by $1$, so take differences twice and see whether they settle.
+>> $9 - 3, \; 18 - 9, \; 30 - 18$ gives $6, 9, 12$ || Subtract neighboring values. || M1
+>> $9 - 6, \; 12 - 9$ gives $3, 3$ || Subtract again. || R1
+~rule Second differences | they are both $3$
+~check Continuing the pattern, the next difference is $15$, so figure $5$ would use $45$ matchsticks.
 = The second differences are both $3$
 ?? [R(3,2)*i*(i+1) for i in (1,2,3,4)]==[3,9,18,30]
 (b) [3] Find a formula for the number of matchsticks $L$ in figure $n$.
->> $2a = 3$, so $a = 1.5$ || For a step of $1$, the second difference is $2a$. || A1
->> $1.5 + b + c = 3$, so $b + c = 1.5$ || Substitute $n = 1$ and $L = 3$ into $L = an^2 + bn + c$. || M1
+~plan A quadratic has three unknown numbers. The second difference gives one, and two figures give the other two.
+>> $2a = 3$, so $a = 1.5$ || Call the unknown numbers $a$, $b$ and $c$ in $L = an^2 + bn + c$. || A1
+~rule Second differences | the second difference is $3$, and it equals $2a$
+>> $1.5 + b + c = 3$, so $b + c = 1.5$ || Substitute $n = 1$ and $L = 3$. || M1
 >> $1.5(4) + 2b + c = 9$, so $2b + c = 3$ || Substitute $n = 2$ and $L = 9$.
 >> $b = 3 - 1.5 = 1.5$ and $c = 0$ || Subtract the first equation from the second, then find $c$.
->> $L = 1.5n^2 + 1.5n$ || Write the formula. Check with $n = 3$: $13.5 + 4.5 = 18$. || A1
+>> $L = 1.5n^2 + 1.5n$ || Write the model. || A1
+>> [[plot -0.5 5 -4 36 | fn 1.5x^2+1.5x ; 0 4.5 | dots 1,3 2,9 3,18 4,30 | tag 0.2,30 e a = 1.5, b = 1.5, c = 0 | xl n | yl L]] || The curve goes through all four figures.
+~check Figures $3$ and $4$ were not used: $13.5 + 4.5 = 18$ and $24 + 6 = 30$.
 = $L = 1.5n^2 + 1.5n$
 ?? True
 (c) [2] Which figure uses $360$ matchsticks?
->> $1.5n^2 + 1.5n = 360$ || Set the formula equal to $360$. || M1
->> $n^2 + n - 240 = 0$, so $(n + 16)(n - 15) = 0$ || Divide by $1.5$ and subtract $240$. Two numbers with product $-240$ and sum $1$ are $16$ and $-15$.
+~plan The number of matchsticks is known and the figure number is not. Set the formula equal to $360$.
+>> $1.5n^2 + 1.5n = 360$ || Set the expression for $L$ equal to $360$. || M1
+>> $n^2 + n - 240 = 0$, so $(n + 16)(n - 15) = 0$ || Divide by $1.5$ and subtract $240$. Then $16$ and $-15$ have product $-240$ and sum $1$.
+~rule Factoring a trinomial | $p = 16$, $q = -15$
 >> $n = 15$, so figure $15$ || Reject $n = -16$, because a figure number is positive. || A1
+~rule Zero product property | the factors are $n + 16$ and $n - 15$
+~check $1.5 \times 225 + 1.5 \times 15 = 337.5 + 22.5 = 360$.
 = Figure $15$
 ?? set(solve(R(3,2)*n*(n+1)-360,n))=={15,-16}
 @@frq Advanced | A cubic model
 | $x$ ¦ $0$ ¦ $1$ ¦ $2$ ¦ $3$ ¦ $4$ ¦ $5$
 | $y$ ¦ $-3$ ¦ $0$ ¦ $11$ ¦ $42$ ¦ $105$ ¦ $212$
 (a) [3] Show that a cubic model fits.
->> First differences: $3, 11, 31, 63, 107$ || The $x$-values go up by $1$. Subtract neighboring outputs, starting with $0 - (-3) = 3$. || M1
+~plan The steps in $x$ are equal. A cubic needs constant third differences, so take differences three times.
+>> First differences: $3, 11, 31, 63, 107$ || Subtract neighboring outputs, starting with $0 - (-3) = 3$. || M1
 >> Second differences: $8, 20, 32, 44$ || Subtract again. They are not constant, so the model is not quadratic. || A1
->> Third differences: $12, 12, 12$ || Subtract again. They are constant, so a cubic fits. || R1
+>> Third differences: $12, 12, 12$ || Subtract again. || R1
+~rule Third differences | they are all $12$
+~check The second differences rise by exactly $12$ each time: $8 + 12 = 20$, $20 + 12 = 32$.
 = The third differences are all $12$
 ?? [(2*x**3-2*x**2+3*x-3).subs(x,i) for i in range(6)]==[-3,0,11,42,105,212]
 (b) [4] Find the equation $y = ax^3 + bx^2 + cx + d$.
+~plan A cubic has four unknown numbers. The third difference and the value at $x = 0$ give two at once.
 # Method 1: Use the differences
->> $6a = 12$, so $a = 2$ || For a cubic and a step of $1$, the third difference is $6a$. || A1
->> $d = -3$ || $d$ is the output at $x = 0$.
+>> $6a = 12$, so $a = 2$ || The constant third difference equals $6a$. || A1
+~rule Third differences | the third difference is $12$
+>> $d = -3$ || It is the output at $x = 0$.
+~rule Constant term | the output at $x = 0$ is $-3$
 >> $2 + b + c - 3 = 0$, so $b + c = 1$ || Substitute the point $(1, 0)$. || M1
 >> $16 + 4b + 2c - 3 = 11$, so $2b + c = -1$ || Substitute the point $(2, 11)$, then divide by $2$. || A1
 >> $b = -1 - 1 = -2$ and $c = 1 - (-2) = 3$ || Subtract the first equation from the second, then find $c$.
->> $y = 2x^3 - 2x^2 + 3x - 3$ || Write the equation. Check with $(3, 42)$: $54 - 18 + 9 - 3 = 42$. || A1
+>> $y = 2x^3 - 2x^2 + 3x - 3$ || Write the equation. || A1
 # Method 2: Cubic regression
 >> Enter $x$ in List 1 and $y$ in List 2 || Use the Statistics menu: CALC, then REG, then X³. || M1
 >> $a = 2$ and $b = -2$ || Read the first two coefficients. || A1
->> $c = 3$ and $d = -3$ || Read the last two. $R^2 = 1$ shows an exact fit. || A1
+>> $c = 3$ and $d = -3$ || Read the last two. A value $R^2 = 1$ shows an exact fit. || A1
 >> $y = 2x^3 - 2x^2 + 3x - 3$ || Write the equation. || A1
+# Then
 >> [[plot -1 6 -20 230 | fn 2x^3-2x^2+3x-3 | dots 0,-3 1,0 2,11 3,42 4,105 5,212]] || The curve goes through every point in the table.
+~check At $x = 5$ the equation gives $250 - 50 + 15 - 3 = 212$, the last table value.
 = $y = 2x^3 - 2x^2 + 3x - 3$
 ?? True
 

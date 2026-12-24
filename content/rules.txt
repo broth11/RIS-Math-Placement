@@ -68,6 +68,13 @@ Cubing both sides | $A = B$ exactly when $A^3 = B^3$ | Each number has only one 
 Sum and product of solutions | if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\dfrac{b}{a}$ and $rs = \dfrac{c}{a}$ | $a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$.
 Sign of a quadratic | with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them | The parabola can move from one side of the $x$-axis to the other only at a root.
 Vertical distance | $d(x) = \text{upper height} - \text{lower height}$, taken at the same $x$ | Both points are straight above one another, so their gap is the difference of their $y$-values.
+Third differences | for equal steps in $x$, constant third differences mean a cubic | In $ax^3 + bx^2 + cx + d$ with steps of $1$, the third difference is always $6a$.
+Revenue | revenue $=$ price $\times$ number sold | Every item sold brings in the price once.
+Number sets | natural $\subset$ integer $\subset$ rational $\subset$ real $\subset$ complex | Each set is built by adding new numbers to the one before it, so nothing is lost on the way.
+Rational number | can be written as $\dfrac{p}{q}$ with integers $p$ and $q$, $q \ne 0$ | A rational number is a ratio of whole amounts. Its decimal ends or repeats.
+Adding complex numbers | $(a + bi) \pm (c + di) = (a \pm c) + (b \pm d)i$ | Real parts and imaginary parts are like terms, so each kind is collected on its own.
+Conjugate product | $(a + bi)(a - bi) = a^2 + b^2$ | It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$.
+Modulus | $|a + bi| = \sqrt{a^2 + b^2}$ | It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

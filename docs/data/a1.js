@@ -4716,8 +4716,8 @@ window.UNITS.a1={
        "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
       },
       {
-       "w": "$(a, b)$ moves to $\\left(\\tfrac{a}{2}, b\\right)$",
-       "r": "When $x = \\tfrac{a}{2}$, the input of $f$ is $2 \\cdot \\tfrac{a}{2} = a$, so the output is still $b$."
+       "w": "Every point moves to half its old $x$-value",
+       "r": "At half the old input, the input of $f$ is what it was before, so the height is the same."
       },
       {
        "w": "A horizontal shrink by a factor of $\\tfrac12$",
@@ -5457,7 +5457,7 @@ window.UNITS.a1={
       },
       {
        "w": "$d(1) = 0$ and $d(7) = 0$",
-       "r": "The graphs meet at these points. They are the roots of $d$.",
+       "r": "Let $d$ be the distance, written $d(x)$. The graphs meet at these points, so these are its roots.",
        "rules": [
         [
          "Vertical distance",
@@ -5722,7 +5722,7 @@ window.UNITS.a1={
         },
         {
          "w": "$d(x) = x + 6 - x^2$",
-         "r": "The line is above here: at $x = 0$ the heights are $6$ and $0$.",
+         "r": "Let $d$ be the gap, written $d(x)$. The line is above here: at $x = 0$ the heights are $6$ and $0$.",
          "m": "M1",
          "rules": [
           [
@@ -5811,7 +5811,7 @@ window.UNITS.a1={
          "n": "The question asks for the distance, $6.25$, not the value of $x$."
         },
         {
-         "f": "[[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
+         "f": "[[plot -4 5 -1 12 | fn x+6 ; -2 3 | fn x^2 ; -2 3 | seg 0.5,6.5 0.5,0.25 cc | tag 0.5,3.375 e d = 6.25 | pt -2,4 nw (−2, 4) | pt 3,9 se (3, 9)]]",
          "c": ""
         },
         {
@@ -5930,7 +5930,7 @@ window.UNITS.a1={
         },
         {
          "w": "$d(x) = (-x^2 + 6x + 1) - (x^2 - 4x + 9) = -2x^2 + 10x - 8$",
-         "r": "Subtract the lower function in brackets.",
+         "r": "Let $d$ be the gap, written $d(x)$. Subtract the lower function in brackets.",
          "m": "M1",
          "rules": [
           [
@@ -5987,7 +5987,7 @@ window.UNITS.a1={
          "h": "Then"
         },
         {
-         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
+         "f": "[[plot -1 7 -1 13 | fn -x^2+6x+1 ; 1 4 | fn x^2-4x+9 ; 1 4 | seg 2.5,9.75 2.5,5.25 cc | tag 2.5,7.5 e d = 4.5 | pt 1,6 w (1, 6) | pt 4,9 e (4, 9)]]",
          "c": ""
         },
         {
@@ -6228,12 +6228,14 @@ window.UNITS.a1={
       {
        "t": "$9 - x^2$",
        "fb": "This is the height.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the height of the rectangle."
       },
       {
        "t": "$x^2$",
        "fb": "The width is a distance along the $x$-axis: $x - (-x)$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $x$ by itself instead of doubling it."
       },
       {
        "t": "$2x$",
@@ -6243,17 +6245,32 @@ window.UNITS.a1={
       {
        "t": "$x$",
        "fb": "This is only the distance from the $y$-axis to the right side.",
-       "ok": false
+       "ok": false,
+       "y": "Measured only from the $y$-axis to the right side."
       }
      ],
      "sol": [
       {
-       "w": "Left end $-x$ and right end $x$",
-       "r": "$y = 9 - x^2$ is symmetric about the $y$-axis, so the rectangle is too."
+       "p": "The width is a distance along the $x$-axis. Ask where the left side of the rectangle is."
+      },
+      {
+       "f": "[[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt -1.5,0 s −x | pt 1.5,0 s x]]",
+       "c": "The curve is symmetric, so the left side is at −x."
       },
       {
        "w": "Width $= x - (-x) = 2x$",
-       "r": "Subtract the left end from the right end."
+       "r": "Subtract the left end from the right end.",
+       "rules": [
+        [
+         "Symmetry of a parabola",
+         "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+         "the axis is $x = 0$, so the two ends are $-x$ and $x$"
+        ]
+       ],
+       "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
+      },
+      {
+       "k": "At $x = 1$ the sides are at $-1$ and $1$, which are $2$ apart."
       }
      ],
      "marks": 1
@@ -6267,17 +6284,20 @@ window.UNITS.a1={
       {
        "t": "$A(x) = 18x - x^3$",
        "fb": "The $2x$ must multiply both terms.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied only one term of the bracket by $2x$."
       },
       {
        "t": "$A(x) = 2x + 9 - x^2$",
        "fb": "Area is a product, not a sum.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two sides instead of multiplying them."
       },
       {
        "t": "$A(x) = 9x - x^3$",
        "fb": "This uses half of the width.",
-       "ok": false
+       "ok": false,
+       "y": "Used only half of the width."
       },
       {
        "t": "$A(x) = 18x - 2x^3$",
@@ -6287,20 +6307,38 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Area is width times height, and both are already written in terms of $x$."
+      },
+      {
        "f": "[[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt 1.5,6.75 ne (x, 9 − x²)]]",
        "c": "The width is 2x and the height is 9 − x²."
       },
       {
-       "w": "Area $=$ width $\\times$ height",
-       "r": "Write the formula."
-      },
-      {
        "w": "$A(x) = 2x(9 - x^2)$",
-       "r": "Substitute the two expressions."
+       "r": "Multiply the width $2x$ by the height $9 - x^2$.",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 2x$, $w = 9 - x^2$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
       },
       {
        "w": "$A(x) = 18x - 2x^3$",
-       "r": "Multiply $2x$ by each term."
+       "r": "Multiply $2x$ by each term.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2x$ multiplies both $9$ and $-x^2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "At $x = 1$ the rectangle is $2$ by $8$, area $16$, and $18 - 2 = 16$."
       }
      ],
      "marks": 1
@@ -6319,31 +6357,56 @@ window.UNITS.a1={
       {
        "t": "$0 < x < 9$",
        "fb": "The graph meets the $x$-axis at $x = 3$, not $x = 9$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the number under the square as the intercept."
       },
       {
        "t": "$x > 0$",
        "fb": "For $x > 3$ the height $9 - x^2$ is negative.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the height becomes negative further right."
       },
       {
        "t": "$-3 < x < 3$",
        "fb": "A negative $x$ would give a negative width $2x$.",
-       "ok": false
+       "ok": false,
+       "y": "Allowed a negative width."
       }
      ],
      "sol": [
+      {
+       "p": "A real rectangle needs a positive width and a positive height. Turn each into an inequality."
+      },
       {
        "w": "$2x > 0$, so $x > 0$",
        "r": "The width must be positive."
       },
       {
-       "w": "$9 - x^2 > 0$, so $x^2 < 9$ and $-3 < x < 3$",
-       "r": "The height must be positive."
+       "w": "$9 - x^2 > 0$, so $-3 < x < 3$",
+       "r": "The height must be positive.",
+       "rules": [
+        [
+         "Sign of a quadratic",
+         "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+         "$-x^2 + 9$ is positive between its roots $-3$ and $3$"
+        ]
+       ],
+       "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
       },
       {
        "w": "$0 < x < 3$",
-       "r": "Both conditions must be true."
+       "r": "Both conditions must be true.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "this is an AND, so keep the overlap"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "At $x = 2$ the sides are $4$ and $5$, but at $x = 4$ the height would be $-7$."
       }
      ],
      "marks": 1
@@ -6357,12 +6420,14 @@ window.UNITS.a1={
       {
        "t": "$1.73$ by $20.8$",
        "fb": "$20.8$ is the greatest area, not a side.",
-       "ok": false
+       "ok": false,
+       "y": "Read the maximum point as two side lengths."
       },
       {
        "t": "$20.8$",
        "fb": "This is the area. The question asks for two lengths.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the area when two lengths were asked for."
       },
       {
        "t": "$3.46$ by $6$",
@@ -6372,29 +6437,36 @@ window.UNITS.a1={
       {
        "t": "$1.73$ by $6$",
        "fb": "The width is $2x$, not $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Used $x$ as the whole width."
       }
      ],
      "sol": [
+      {
+       "p": "The maximum point gives $x$ and the area. \"Dimensions\" asks for the two side lengths, so put that $x$ into each side."
+      },
       {
        "f": "[[plot -4 4 -1 10 | -1,0,9 | box -1.732 1.732 6 | pt 1.732,6 ne (1.73, 6)]]",
        "c": "The largest rectangle is 3.46 wide and 6 high."
       },
       {
-       "w": "$x = 1.73$ and $A = 20.8$",
-       "r": "The maximum point gives the value of $x$ and the area, not the dimensions."
-      },
-      {
        "w": "Width $= 2x = 2(1.7320\\ldots) = 3.46$",
-       "r": "Substitute into the width."
+       "r": "Substitute the unrounded $x$ into the width."
       },
       {
        "w": "Height $= 9 - x^2 = 9 - 3 = 6$",
-       "r": "Substitute into the height, using $x = \\sqrt3$."
+       "r": "Substitute into the height, using $x = \\sqrt3$.",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "the sides are $2x$ and $9 - x^2$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
       },
       {
-       "w": "$3.4641\\ldots \\times 6 = 20.8$",
-       "r": "Check that the product is the area."
+       "k": "Multiply the sides: $3.4641 \\times 6 = 20.8$, the greatest area."
       }
      ],
      "marks": 1
@@ -6412,14 +6484,40 @@ window.UNITS.a1={
        "text": "Write its area as a function of $x$.",
        "sol": [
         {
-         "w": "Area $=$ width $\\times$ height $= x \\cdot y$",
-         "r": "The rectangle goes from the origin to $(x, y)$.",
-         "m": "M1"
+         "p": "The corner on the line gives both sides of the rectangle. Use the line to write one side in terms of the other."
+        },
+        {
+         "f": "[[plot -1 7 -1 11 | line -2,10 | box 0 2 6 | pt 2,6 ne (x, y) | name 1,3 A]]",
+         "c": "The area A has sides x and y."
+        },
+        {
+         "w": "Area $= x \\cdot y$",
+         "r": "Let $A$ be the area. The rectangle goes from the origin to $(x, y)$, so its sides are $x$ and $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "$l = x$, $w = y$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$A(x) = x(10 - 2x) = 10x - 2x^2$",
          "r": "The corner is on the line, so substitute $y = 10 - 2x$ and expand.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Point on a line",
+           "a point is on a line when its coordinates make the equation true",
+           "the corner $(x, y)$ is on $y = 10 - 2x$"
+          ]
+         ],
+         "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+        },
+        {
+         "k": "At $x = 2$ the height is $6$, the area is $12$, and $20 - 8 = 12$."
         }
        ],
        "ans": "$A(x) = 10x - 2x^2$"
@@ -6430,12 +6528,23 @@ window.UNITS.a1={
        "text": "Find the greatest area.",
        "sol": [
         {
+         "p": "The area is a quadratic with a negative $x^2$ term, so its greatest value is at the vertex."
+        },
+        {
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{10}{2(-2)} = 2.5$",
-         "r": "$A$ is a quadratic that opens downward. Substitute $a = -2$ and $b = 10$.",
-         "m": "M1"
+         "w": "$x = -\\dfrac{10}{2(-2)} = 2.5$",
+         "r": "Find the $x$-value of the vertex.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -2$, $b = 10$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$A(2.5) = 10(2.5) - 2(2.5)^2 = 25 - 12.5 = 12.5$",
@@ -6448,12 +6557,28 @@ window.UNITS.a1={
         {
          "w": "$A(x) = -2(x^2 - 5x) = -2(x - 2.5)^2 + 12.5$",
          "r": "Take out $-2$. Halve $-5$ and square it: $6.25$, and $2 \\times 6.25 = 12.5$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = -5$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "Greatest area $12.5$",
          "r": "The squared term is $0$ at best, when $x = 2.5$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "A square is never negative",
+           "$u^2 \\ge 0$ for every real number $u$",
+           "$u = x - 2.5$, and here it is subtracted"
+          ]
+         ],
+         "y": "A positive times a positive is positive, and so is a negative times a negative."
         },
         {
          "h": "Method 3: Graphing calculator"
@@ -6461,7 +6586,15 @@ window.UNITS.a1={
         {
          "w": "$y = 10x - 2x^2$ for $0 < x < 5$",
          "r": "Graph the area function and use G-Solv, then MAX.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward, so look for the maximum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "Greatest area $12.5$",
@@ -6469,8 +6602,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot 0 6 0 15 | fn 10x-2x^2 ; 0 5 | pt 2.5,12.5 n (2.5, 12.5) | xl x | yl area A(x)]]",
          "c": ""
+        },
+        {
+         "k": "The areas at $x = 2$ and $x = 3$ are both $12$, just under $12.5$."
         }
        ],
        "ans": "$12.5$"
@@ -6491,9 +6630,20 @@ window.UNITS.a1={
        "text": "Show that its area is $A(x) = 32x - 2x^3$.",
        "sol": [
         {
+         "p": "\"Show that\" means building the given result from the picture. Write the width and the height in terms of $x$, then multiply."
+        },
+        {
          "w": "Width $= x - (-x) = 2x$",
-         "r": "The graph is symmetric about the $y$-axis, so the base goes from $-x$ to $x$.",
-         "m": "M1"
+         "r": "The graph is symmetric, so the base goes from $-x$ to $x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "the axis is $x = 0$"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
         },
         {
          "w": "Height $= 16 - x^2$",
@@ -6503,12 +6653,23 @@ window.UNITS.a1={
         {
          "w": "$A(x) = 2x(16 - x^2)$",
          "r": "Multiply width by height.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "$l = 2x$, $w = 16 - x^2$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$A(x) = 32x - 2x^3$",
          "r": "Expand the bracket.",
          "m": "AG"
+        },
+        {
+         "k": "At $x = 1$ the rectangle is $2$ by $15$, area $30$, and $32 - 2 = 30$."
         }
        ],
        "ans": "$A(x) = 32x - 2x^3$, as required"
@@ -6519,8 +6680,11 @@ window.UNITS.a1={
        "text": "Find the greatest area and the dimensions of that rectangle, to 3 significant figures.",
        "sol": [
         {
+         "p": "This area is a cubic, so there is no axis of symmetry to use. Let the calculator find the highest point on $0 < x < 4$."
+        },
+        {
          "w": "$y = 32x - 2x^3$ for $0 < x < 4$",
-         "r": "Graph the area function. It is a cubic, so the axis of symmetry formula does not apply.",
+         "r": "Graph the area function.",
          "m": "M1"
         },
         {
@@ -6531,14 +6695,25 @@ window.UNITS.a1={
         {
          "w": "Width $= 2(2.30940\\ldots) = 4.62$ and height $= 16 - (2.30940\\ldots)^2 = 10.7$",
          "r": "Substitute the unrounded $x$ into the width and the height.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "the sides are $2x$ and $16 - x^2$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
-         "n": "Keep $x$ unrounded until the end. Check: $4.6188 \\times 10.6667 = 49.267$."
+         "n": "Keep $x$ unrounded until the end."
         },
         {
          "f": "[[plot 0 5 0 60 | fn 32x-2x^3 ; 0 4 | pt 2.309,49.27 n (2.31, 49.3) | xl x | yl area A(x)]]",
          "c": ""
+        },
+        {
+         "k": "The sides multiply back to the area: $4.6188 \\times 10.6667 = 49.267$."
         }
        ],
        "ans": "$49.3$, with dimensions $4.62$ by $10.7$"
@@ -6559,14 +6734,32 @@ window.UNITS.a1={
        "text": "Write the area of the triangle as a function of $x$.",
        "sol": [
         {
-         "w": "$A = \\tfrac12 \\times$ base $\\times$ height $= \\tfrac12 xy$",
-         "r": "The right angle is at $P$, so $OP = x$ is the base and $PQ = y$ is the height.",
-         "m": "M1"
+         "p": "The points make a right angle at $P$. So the two sides there are the base and the height."
+        },
+        {
+         "f": "[[plot -1 9 -2 18 | -1,8,0 | tri 0,0 5,0 5,15 | name 3.6,4 A]]",
+         "c": "The area A has base OP and height PQ."
+        },
+        {
+         "w": "$A = \\tfrac12 xy$",
+         "r": "Let $A$ be the area. The right angle is at $P$, so $OP = x$ is the base and $PQ = y$ is the height.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a triangle",
+           "$A = \\dfrac12 bh$",
+           "$b = x$, $h = y$"
+          ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
         },
         {
          "w": "$A(x) = \\tfrac12 x(8x - x^2) = 4x^2 - \\tfrac12 x^3$",
          "r": "$Q$ is on the curve, so substitute $y = 8x - x^2$ and expand.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 2$ the height is $12$, so the area is $12$, and $16 - 4 = 12$."
         }
        ],
        "ans": "$A(x) = 4x^2 - \\tfrac12 x^3$"
@@ -6576,6 +6769,9 @@ window.UNITS.a1={
        "marks": 3,
        "text": "Find the greatest area, and the coordinates of $Q$ when it happens. Give values to 3 significant figures.",
        "sol": [
+        {
+         "p": "The area is a cubic in $x$. Graph it to find its maximum, then go back to the curve for the height of $Q$."
+        },
         {
          "w": "$y = 4x^2 - \\tfrac12 x^3$ for $0 < x < 8$",
          "r": "Graph the area function and use G-Solv, then MAX.",
@@ -6589,11 +6785,22 @@ window.UNITS.a1={
         {
          "w": "$y = 8(5.33333\\ldots) - (5.33333\\ldots)^2 = 14.2$ $(14.2222\\ldots)$, so $Q = (5.33, 14.2)$",
          "r": "Substitute the unrounded $x$ into the curve, not into the area.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Point on a line",
+           "a point is on a line when its coordinates make the equation true",
+           "here the point $Q$ is on the curve $y = 8x - x^2$"
+          ]
+         ],
+         "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
         },
         {
          "f": "[[plot 0 9 0 45 | fn 4x^2-0.5x^3 ; 0 8 | pt 4,32 se (4, 32) | pt 5.333,37.93 n (5.33, 37.9) | xl x | yl area A(x)]]",
          "c": ""
+        },
+        {
+         "k": "Half of base times height, $\\tfrac12 \\times 5.333 \\times 14.222$, is $37.9$."
         }
        ],
        "ans": "Area $37.9$, with $Q = (5.33, 14.2)$"
@@ -6604,14 +6811,28 @@ window.UNITS.a1={
        "text": "A student says the greatest area must happen at $x = 4$, because the curve is highest there. Explain why this is not correct.",
        "sol": [
         {
+         "p": "The claim looks only at the height. Area depends on two lengths, so compare the two areas."
+        },
+        {
          "w": "$A = \\tfrac12 \\times$ base $\\times$ height, and both change with $x$",
          "r": "The height is greatest at $x = 4$, but the base is still growing there.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "Area of a triangle",
+           "$A = \\dfrac12 bh$",
+           "the base is $x$ and the height is $y$"
+          ]
+         ],
+         "y": "A triangle is half of a rectangle with the same base and height."
         },
         {
          "w": "$A(4) = 4(4)^2 - \\tfrac12(4)^3 = 64 - 32 = 32$, and $32 < 37.9$",
-         "r": "Compare the area at $x = 4$ with the greatest area from part (b).",
+         "r": "Compare the area at $x = 4$ with the greatest area.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 5$ the area is $100 - 62.5 = 37.5$, already more than at $x = 4$."
         }
        ],
        "ans": "The base also changes, and $A(4) = 32$ is smaller"
@@ -6646,17 +6867,20 @@ window.UNITS.a1={
       {
        "t": "$60 - x$",
        "fb": "There are two sides of length $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Took away only one of the two sides of length $x$."
       },
       {
        "t": "$30 - x$",
        "fb": "This is for a fence on all four sides.",
-       "ok": false
+       "ok": false,
+       "y": "Fenced all four sides, although the wall is one of them."
       },
       {
        "t": "$\\dfrac{60}{x}$",
        "fb": "The fence length is a sum of sides, not a product.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the fence length as an area."
       },
       {
        "t": "$60 - 2x$",
@@ -6666,16 +6890,22 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "The wall replaces one side, so the fence makes only three sides. Subtract the two you know."
+      },
+      {
        "f": "[[geo auto 250 150 | poly 0,0 12,0 12,6 0,6 | bold -1.5,6 13.5,6 | tag 6,6 n wall | side 0,0 0,6 x | side 12,6 12,0 x | side 12,0 0,0 60 − 2x]]",
        "c": "The two sides next to the wall use 2x meters of the fence."
       },
       {
-       "w": "$x + x + L = 60$",
-       "r": "The fence covers two sides of length $x$ and the opposite side, $L$. The wall needs no fence."
+       "w": "$x + x + \\text{opposite side} = 60$",
+       "r": "Add the three fenced sides."
       },
       {
-       "w": "$L = 60 - 2x$",
+       "w": "$\\text{opposite side} = 60 - 2x$",
        "r": "Subtract $2x$ from both sides."
+      },
+      {
+       "k": "With $x = 10$ the opposite side is $40$, and $10 + 40 + 10 = 60$."
       }
      ],
      "marks": 1
@@ -6689,7 +6919,8 @@ window.UNITS.a1={
       {
        "t": "The time when it lands",
        "fb": "That is the positive solution of $h(t) = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Confused the start with the time of landing."
       },
       {
        "t": "The height when it was thrown",
@@ -6699,26 +6930,42 @@ window.UNITS.a1={
       {
        "t": "The greatest height",
        "fb": "That is $h(2) = 22$, the value at the vertex.",
-       "ok": false
+       "ok": false,
+       "y": "Confused the constant term with the value at the vertex."
       },
       {
        "t": "Its starting speed",
        "fb": "That is linked to the coefficient of $t$.",
-       "ok": false
+       "ok": false,
+       "y": "Linked the constant term to the speed."
       }
      ],
      "sol": [
+      {
+       "p": "The $2$ is the term without $t$. Ask at what time it is the only thing left."
+      },
       {
        "f": "[[plot 0 5 0 26 | fn -5x^2+20x+2 ; 0 4.098 | pt 0,2 ne (0, 2) | pt 2,22 n | xl time t (s) | yl height (m)]]",
        "c": "At t = 0 the height is 2 m."
       },
       {
        "w": "$h(0) = -5(0)^2 + 20(0) + 2 = 2$",
-       "r": "The ball is thrown at $t = 0$, so substitute $t = 0$."
+       "r": "The ball is thrown at $t = 0$, so substitute it.",
+       "rules": [
+        [
+         "Constant term",
+         "$f(0)$ is the constant term",
+         "$f$ is $h$"
+        ]
+       ],
+       "y": "Every other term has a factor of $x$, so it is $0$ when $x = 0$."
       },
       {
        "w": "$2$ is the height at the start",
-       "r": "The constant term of $h$ is its value at $t = 0$."
+       "r": "It is in meters."
+      },
+      {
+       "k": "The graph starts at the point $(0, 2)$, above the ground."
       }
      ],
      "marks": 1
@@ -6737,27 +6984,44 @@ window.UNITS.a1={
       {
        "t": "The width is $14$ or $9$",
        "fb": "You cannot change the sign of a solution.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of a solution to make it fit."
       },
       {
        "t": "The problem has no answer",
        "fb": "One of the two values fits the situation.",
-       "ok": false
+       "ok": false,
+       "y": "Gave up although one value works."
       },
       {
        "t": "The width is $-14$ or $9$",
        "fb": "The equation has two solutions, but the problem allows only one.",
-       "ok": false
+       "ok": false,
+       "y": "Kept a solution that cannot be a length."
       }
      ],
      "sol": [
       {
+       "p": "Solving the equation is not the last step. Test each value against what $w$ stands for."
+      },
+      {
        "w": "$w > 0$",
-       "r": "The context gives a condition: a width is a positive length."
+       "r": "A width is a positive length."
       },
       {
        "w": "$w = -14$ is rejected, so $w = 9$",
-       "r": "Only one solution meets the condition."
+       "r": "Only one solution meets the condition.",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "a width is more than $0$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "k": "A garden can be $9$ units wide. It cannot be $-14$ units wide."
       }
      ],
      "marks": 1
@@ -6771,7 +7035,8 @@ window.UNITS.a1={
       {
        "t": "$R = 10n(80 - 4n)$",
        "fb": "The price is $10 + n$, not $10n$.",
-       "ok": false
+       "ok": false,
+       "y": "Wrote the new price as $10$ times $n$."
       },
       {
        "t": "$R = (10 + n)(80 - 4n)$",
@@ -6781,26 +7046,38 @@ window.UNITS.a1={
       {
        "t": "$R = (10 + 4n)(80 - n)$",
        "fb": "The $4$ belongs with the sales, not the price.",
-       "ok": false
+       "ok": false,
+       "y": "Put the $4$ on the price instead of on the sales."
       },
       {
        "t": "$R = (10 + n)(80 - n)$",
        "fb": "Each increase loses $4$ sales, not $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Lost one sale for each increase instead of four."
       }
      ],
      "sol": [
       {
-       "w": "Revenue $=$ price $\\times$ number sold",
-       "r": "Write the formula in words."
+       "p": "Revenue is price times number sold. Write each of the two after $n$ increases."
       },
       {
-       "w": "Price $= 10 + 1n$ and number sold $= 80 - 4n$",
-       "r": "Write each quantity after $n$ increases."
+       "w": "Price $= 10 + n$ and number sold $= 80 - 4n$",
+       "r": "Each increase adds $1$ dollar and loses $4$ sales."
       },
       {
        "w": "$R = (10 + n)(80 - 4n)$",
-       "r": "Multiply."
+       "r": "Multiply price by number sold.",
+       "rules": [
+        [
+         "Revenue",
+         "revenue $=$ price $\\times$ number sold",
+         "price $10 + n$, number sold $80 - 4n$"
+        ]
+       ],
+       "y": "Every item sold brings in the price once."
+      },
+      {
+       "k": "With $n = 1$, $11$ dollars times $76$ mugs is $836$, and the formula agrees."
       }
      ],
      "marks": 1
@@ -6818,12 +7095,23 @@ window.UNITS.a1={
        "text": "Find the greatest height and when it happens.",
        "sol": [
         {
+         "p": "The height is a quadratic that opens downward, so the greatest height is at its vertex."
+        },
+        {
          "h": "Method 1: Axis of symmetry"
         },
         {
-         "w": "$t = -\\dfrac{b}{2a} = -\\dfrac{12}{2(-4.9)} = 1.22$ $(1.22448\\ldots)$ s",
-         "r": "The greatest height is at the vertex. Substitute $a = -4.9$ and $b = 12$.",
-         "m": "A1"
+         "w": "$t = -\\dfrac{12}{2(-4.9)} = 1.22$ $(1.22448\\ldots)$ s",
+         "r": "Find the time at the vertex.",
+         "m": "A1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -4.9$, $b = 12$, with $t$ as the variable"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "$h(1.22448\\ldots) = -4.9(1.22448\\ldots)^2 + 12(1.22448\\ldots) + 8 = 15.3$ $(15.3469\\ldots)$ m",
@@ -6836,7 +7124,15 @@ window.UNITS.a1={
         {
          "w": "$t = 1.22$ $(1.22448\\ldots)$ s",
          "r": "Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then MAX. The $x$-coordinate is the time.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward, so look for the maximum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "Greatest height $15.3$ $(15.3469\\ldots)$ m",
@@ -6844,8 +7140,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot 0 3.5 0 18 | fn -4.9x^2+12x+8 ; 0 2.99 | pt 0,8 se (0, 8) | pt 1.224,15.35 n (1.22, 15.3) | pt 2.99,0 ne 2.99 | xl time t (s) | yl height (m)]]",
          "c": ""
+        },
+        {
+         "k": "At $t = 1$ and $t = 1.5$ the heights are about $15.1$ and $15.0$, both lower than $15.3$."
         }
        ],
        "ans": "$15.3$ m, at $t = 1.22$ s"
@@ -6856,17 +7158,36 @@ window.UNITS.a1={
        "text": "When does the ball hit the ground?",
        "sol": [
         {
+         "p": "\"Hits the ground\" is a statement about height. Set the height to $0$ and keep only a time after the throw."
+        },
+        {
          "w": "$-4.9t^2 + 12t + 8 = 0$",
          "r": "At the ground the height is $0$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f$ is $h$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "h": "Method 1: Quadratic formula"
         },
         {
          "w": "$t = \\dfrac{-12 \\pm \\sqrt{12^2 - 4(-4.9)(8)}}{2(-4.9)} = \\dfrac{-12 \\pm \\sqrt{300.8}}{-9.8}$",
-         "r": "Substitute $a = -4.9$, $b = 12$ and $c = 8$.",
-         "m": ""
+         "r": "Substitute into the formula.",
+         "m": "",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = -4.9$, $b = 12$, $c = 8$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$t = 2.99$ $(2.99424\\ldots)$ s",
@@ -6880,6 +7201,12 @@ window.UNITS.a1={
          "w": "$t = 2.99$ $(2.99424\\ldots)$ s",
          "r": "Graph $y = -4.9x^2 + 12x + 8$ and use G-Solv, then ROOT. Take the positive root.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "The height changes sign from $h(2.9) = 1.59$ to $h(3) = -0.1$, so the landing is just before $3$ s."
         }
        ],
        "ans": "$2.99$ s"
@@ -6900,14 +7227,28 @@ window.UNITS.a1={
        "text": "Write the revenue $R$ as a function of $n$.",
        "sol": [
         {
+         "p": "Revenue is price times tickets. Each of the two changes by a fixed amount for every increase."
+        },
+        {
          "w": "Price $= 12 + 0.5n$ and tickets $= 200 - 5n$",
          "r": "Each increase adds $0.50$ dollars and loses $5$ tickets.",
          "m": "M1"
         },
         {
          "w": "$R(n) = (12 + 0.5n)(200 - 5n)$",
-         "r": "Revenue is price times number of tickets.",
-         "m": "A1"
+         "r": "Multiply price by number of tickets.",
+         "m": "A1",
+         "rules": [
+          [
+           "Revenue",
+           "revenue $=$ price $\\times$ number sold",
+           "price $12 + 0.5n$, number sold $200 - 5n$"
+          ]
+         ],
+         "y": "Every item sold brings in the price once."
+        },
+        {
+         "k": "With $n = 2$ the price is $13$ dollars and $190$ tickets sell, giving $2470$."
         }
        ],
        "ans": "$R(n) = (12 + 0.5n)(200 - 5n)$"
@@ -6918,21 +7259,40 @@ window.UNITS.a1={
        "text": "Find the ticket price that gives the greatest revenue, and that revenue.",
        "sol": [
         {
+         "p": "The revenue is a quadratic in $n$ that opens downward. Its factors show the zeros, and the vertex is halfway between them."
+        },
+        {
          "h": "Method 1: Halfway between the zeros"
         },
         {
          "w": "$12 + 0.5n = 0$ gives $n = -24$, $\\;200 - 5n = 0$ gives $n = 40$",
-         "r": "Find the zeros of $R$. The vertex is halfway between them.",
-         "m": ""
+         "r": "Find the zeros of $R$.",
+         "m": "",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 12 + 0.5n$, $q = 200 - 5n$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$n = \\dfrac{-24 + 40}{2} = 8$",
          "r": "Find the midpoint.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Symmetry of a parabola",
+           "points at the same height are equally far from the axis, so the axis is $x = \\dfrac{p + q}{2}$",
+           "$p = -24$, $q = 40$"
+          ]
+         ],
+         "y": "A parabola folds onto itself along its axis, so each point has a partner straight across."
         },
         {
          "w": "Price $= 12 + 0.5(8) = 16$ dollars",
-         "r": "Convert the number of increases into a price.",
+         "r": "Turn the number of increases into a price.",
          "m": "A1"
         },
         {
@@ -6946,16 +7306,32 @@ window.UNITS.a1={
         {
          "w": "$R(n) = 2400 - 60n + 100n - 2.5n^2 = -2.5n^2 + 40n + 2400$",
          "r": "Expand the brackets.",
-         "m": ""
+         "m": "",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each term of one bracket times each term of the other"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
-         "w": "$n = -\\dfrac{b}{2a} = -\\dfrac{40}{2(-2.5)} = 8$",
-         "r": "Substitute $a = -2.5$ and $b = 40$.",
-         "m": "M1"
+         "w": "$n = -\\dfrac{40}{2(-2.5)} = 8$",
+         "r": "Find the vertex.",
+         "m": "M1",
+         "rules": [
+          [
+           "Axis of symmetry",
+           "$x = -\\dfrac{b}{2a}$",
+           "$a = -2.5$, $b = 40$"
+          ]
+         ],
+         "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
         },
         {
          "w": "Price $= 12 + 0.5(8) = 16$ dollars",
-         "r": "Convert $n$ into a price.",
+         "r": "Turn $n$ into a price.",
          "m": "A1"
         },
         {
@@ -6969,7 +7345,15 @@ window.UNITS.a1={
         {
          "w": "Maximum at $(8, 2560)$",
          "r": "Graph $y = (12 + 0.5x)(200 - 5x)$ and use G-Solv, then MAX.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Vertex of a parabola",
+           "opens upward: the vertex is the lowest point; opens downward: the highest",
+           "it opens downward, so look for the maximum"
+          ]
+         ],
+         "y": "A parabola turns only once, and it turns at its vertex."
         },
         {
          "w": "Price $= 12 + 0.5(8) = 16$ dollars",
@@ -6982,8 +7366,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot 0 42 0 3000 | fn (12+0.5x)(200-5x) ; 0 40 | pt 8,2560 n (8, 2560) | xl number of increases n | yl revenue (dollars)]]",
          "c": ""
+        },
+        {
+         "k": "Prices of $15.50$ and $16.50$ dollars each give $2557.50$, a little less."
         }
        ],
        "ans": "Price $16$ dollars, revenue $2560$ dollars"
@@ -7004,24 +7394,46 @@ window.UNITS.a1={
        "text": "Show that $4x^2 + 40x - 69 = 0$.",
        "sol": [
         {
+         "p": "The path's area is what is left when the pool is taken from the large outside rectangle."
+        },
+        {
          "w": "Outside length $12 + 2x$ and outside width $8 + 2x$",
          "r": "The path adds $x$ at both ends of each side.",
          "m": ""
         },
         {
          "w": "$(12 + 2x)(8 + 2x) - 12 \\times 8 = 69$",
-         "r": "Path area is the total area minus the pool area.",
-         "m": "M1"
+         "r": "Subtract the pool area from the total area.",
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "the outside one is $12 + 2x$ by $8 + 2x$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$96 + 24x + 16x + 4x^2 - 96 = 69$",
          "r": "Expand the brackets.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each term of one bracket times each term of the other"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$4x^2 + 40x - 69 = 0$",
          "r": "Combine like terms and subtract $69$ from both sides.",
          "m": "AG"
+        },
+        {
+         "k": "At $x = 1$ the path is $14 \\times 10 - 96 = 44$, and $4 + 40 = 44$."
         }
        ],
        "ans": "$4x^2 + 40x - 69 = 0$, as required"
@@ -7032,12 +7444,23 @@ window.UNITS.a1={
        "text": "Find the width of the path.",
        "sol": [
         {
+         "p": "The equation is given, so solve it and keep the value that can be a width."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
          "w": "$x = \\dfrac{-40 \\pm \\sqrt{40^2 - 4(4)(-69)}}{2(4)} = \\dfrac{-40 \\pm \\sqrt{2704}}{8} = \\dfrac{-40 \\pm 52}{8}$",
-         "r": "Substitute $a = 4$, $b = 40$ and $c = -69$.",
-         "m": "M1"
+         "r": "Substitute into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 4$, $b = 40$, $c = -69$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = 1.5$ m",
@@ -7049,13 +7472,21 @@ window.UNITS.a1={
         },
         {
          "w": "$(2x - 3)(2x + 23) = 0$",
-         "r": "Check by expanding: $4x^2 + 46x - 6x - 69$.",
+         "r": "Find factors: expanding gives $4x^2 + 46x - 6x - 69$.",
          "m": "M1"
         },
         {
          "w": "$x = 1.5$ m",
-         "r": "$2x - 3 = 0$ gives $1.5$. Reject $x = -11.5$, because a width is positive.",
-         "m": "A1"
+         "r": "$2x - 3 = 0$ gives $1.5$. Reject $x = -11.5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 2x - 3$, $q = 2x + 23$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "h": "Method 3: Graphing calculator"
@@ -7063,12 +7494,26 @@ window.UNITS.a1={
         {
          "w": "$y = 4x^2 + 40x - 69$",
          "r": "Graph the function and use G-Solv, then ROOT.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f(x) = 4x^2 + 40x - 69$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
         },
         {
          "w": "$x = 1.5$ m",
          "r": "Take the positive root.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "A $1.5$ m path makes the outside $15$ m by $11$ m, and $165 - 96 = 69$."
         }
        ],
        "ans": "$1.5$ m"
@@ -7079,19 +7524,41 @@ window.UNITS.a1={
        "text": "Tile for up to $100$ m² is available. Find the greatest path width that is a multiple of $0.1$ m.",
        "sol": [
         {
+         "p": "\"Up to $100$ m²\" is an inequality. Solve it, then round the width so that the limit still holds."
+        },
+        {
          "w": "$4x^2 + 40x \\le 100$",
-         "r": "From part (a), the path area is $4x^2 + 40x$. It can be at most $100$ m².",
-         "m": "M1"
+         "r": "The path area is $4x^2 + 40x$, and it can be at most $100$ m².",
+         "m": "M1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"up to\" means $\\le$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
         },
         {
          "w": "$x = \\dfrac{-40 + \\sqrt{40^2 - 4(4)(-100)}}{2(4)} = 2.07$ $(2.07106\\ldots)$",
-         "r": "Solve $4x^2 + 40x - 100 = 0$ for the positive value, with the formula or G-Solv, then ROOT.",
-         "m": "A1"
+         "r": "Solve $4x^2 + 40x - 100 = 0$ for the positive value.",
+         "m": "A1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 4$, $b = 40$, $c = -100$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = 2.0$ m",
-         "r": "Round **down**. At $2.0$ m the area is $96$ m², but at $2.1$ m it is $101.64$ m², which is too much.",
+         "r": "Round **down** to a multiple of $0.1$.",
          "m": "A1"
+        },
+        {
+         "k": "At $2.0$ m the path is $96$ m², but at $2.1$ m it is $101.64$ m²."
         }
        ],
        "ans": "$2.0$ m"
@@ -7129,31 +7596,52 @@ window.UNITS.a1={
       {
        "t": "Exponential",
        "fb": "An exponential has a constant ratio, not a constant difference.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a constant difference with a constant ratio."
       },
       {
        "t": "Linear",
        "fb": "A linear model has constant first differences.",
-       "ok": false
+       "ok": false,
+       "y": "Took the first difference level for the second."
       },
       {
        "t": "Cubic",
        "fb": "A cubic needs constant third differences.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the model that needs third differences."
       }
      ],
      "sol": [
       {
+       "p": "Each time the differences are taken again, the degree of the pattern drops by one. Count how many times it takes."
+      },
+      {
        "w": "Degree $1$: first differences are constant",
-       "r": "Start with the pattern for a linear function."
+       "r": "Start with the pattern for a linear function.",
+       "rules": [
+        [
+         "Linear function",
+         "equal steps in $x$ give equal changes in $y$, so $y = mx + b$",
+         "equal steps in $x$ give equal changes"
+        ]
+       ],
+       "y": "Each step of $1$ across adds the same $m$, which keeps every point on one straight line."
       },
       {
        "w": "Degree $2$: second differences are constant",
-       "r": "Each extra degree needs one more level of differences."
+       "r": "Each extra degree needs one more level of differences.",
+       "rules": [
+        [
+         "Second differences",
+         "for equal steps in $x$, constant second differences mean a quadratic",
+         "the second differences are constant and not $0$"
+        ]
+       ],
+       "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
       },
       {
-       "w": "Quadratic",
-       "r": "The second differences are constant and not $0$."
+       "k": "For $y = x^2$ the outputs $0, 1, 4, 9$ have second differences $2, 2$."
       }
      ],
      "marks": 1
@@ -7167,7 +7655,8 @@ window.UNITS.a1={
       {
        "t": "$6$",
        "fb": "The second difference is $2a$, not $a$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the second difference to be $a$ itself."
       },
       {
        "t": "$3$",
@@ -7177,18 +7666,23 @@ window.UNITS.a1={
       {
        "t": "$12$",
        "fb": "Divide by $2$ instead of multiplying.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $2$ instead of dividing."
       },
       {
        "t": "$1$",
        "fb": "Dividing by $6$ is for a cubic, where the third difference is $6a$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the rule for third differences."
       }
      ],
      "sol": [
       {
+       "p": "For steps of $1$, the second difference is linked to $a$ alone. Find that link with the general quadratic."
+      },
+      {
        "w": "$y$: $\\; c, \\; a + b + c, \\; 4a + 2b + c$",
-       "r": "Write the outputs of $y = ax^2 + bx + c$ at $x = 0, 1, 2$."
+       "r": "Write the outputs at $x = 0, 1, 2$."
       },
       {
        "w": "First differences: $a + b$ and $3a + b$",
@@ -7196,11 +7690,22 @@ window.UNITS.a1={
       },
       {
        "w": "Second difference: $(3a + b) - (a + b) = 2a$",
-       "r": "Subtract again. This is always $2a$ when the step is $1$."
+       "r": "Subtract again.",
+       "rules": [
+        [
+         "Second differences",
+         "for equal steps in $x$, constant second differences mean a quadratic",
+         "the step in $x$ is $1$"
+        ]
+       ],
+       "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
       },
       {
        "w": "$2a = 6$, so $a = 3$",
        "r": "Set it equal to the given value."
+      },
+      {
+       "k": "For $y = 3x^2$ the outputs $0, 3, 12$ have differences $3$ and $9$, which differ by $6$."
       }
      ],
      "marks": 1
@@ -7214,17 +7719,20 @@ window.UNITS.a1={
       {
        "t": "Three differences are always enough to decide",
        "fb": "They are, but only for equally spaced $x$-values.",
-       "ok": false
+       "ok": false,
+       "y": "Trusted the differences without checking the spacing."
       },
       {
        "t": "A quadratic must pass through the origin",
        "fb": "The constant term can be any number.",
-       "ok": false
+       "ok": false,
+       "y": "Thought a quadratic cannot have a constant term."
       },
       {
        "t": "The differences should be divided by $y$",
        "fb": "Dividing outputs tests an exponential model.",
-       "ok": false
+       "ok": false,
+       "y": "Suggested dividing, which tests an exponential model."
       },
       {
        "t": "The $x$-values are not equally spaced",
@@ -7234,20 +7742,34 @@ window.UNITS.a1={
      ],
      "sol": [
       {
+       "p": "Differences are only meaningful when the $x$-steps are equal. Look at the top row of the table."
+      },
+      {
        "w": "Steps in $x$: $1, 1, 2$",
-       "r": "Check the spacing first. The last step is $2$, because $x = 3$ is missing."
+       "r": "The last step is $2$, because $x = 3$ is missing.",
+       "rules": [
+        [
+         "Second differences",
+         "for equal steps in $x$, constant second differences mean a quadratic",
+         "it needs equal steps, and these are not equal"
+        ]
+       ],
+       "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
       },
       {
        "w": "$c = 1$, $\\;a + b + 1 = 3$ and $4a + 2b + 1 = 9$",
-       "r": "Try $y = ax^2 + bx + c$ with the first three points."
+       "r": "Call the unknown numbers $a$, $b$ and $c$ in $y = ax^2 + bx + c$. Use the first three points."
       },
       {
        "w": "$a + b = 2$ and $2a + b = 4$, so $a = 2$ and $b = 0$",
-       "r": "Divide the second equation by $2$ and subtract."
+       "r": "Divide the second equation by $2$, then subtract."
       },
       {
        "w": "$2(4)^2 + 1 = 33$",
-       "r": "The rule $y = 2x^2 + 1$ also fits the last point, so a quadratic does fit."
+       "r": "The model $y = 2x^2 + 1$ also fits the last point."
+      },
+      {
+       "k": "At $x = 3$ the model gives $19$, and then the differences $2, 6, 10, 14$ rise steadily."
       }
      ],
      "marks": 1
@@ -7266,20 +7788,26 @@ window.UNITS.a1={
       {
        "t": "An exponential model, because the outputs grow quickly",
        "fb": "The ratios $4.5, 3.1, 2.3, \\ldots$ are not constant.",
-       "ok": false
+       "ok": false,
+       "y": "Judged the model by how fast the outputs grow."
       },
       {
        "t": "A quadratic model, because the second differences go up evenly",
        "fb": "They would have to be constant, and here they are not.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at the second differences because they grow evenly."
       },
       {
        "t": "No polynomial model",
        "fb": "The third differences are constant.",
-       "ok": false
+       "ok": false,
+       "y": "Did not take the third differences."
       }
      ],
      "sol": [
+      {
+       "p": "Take differences again and again until one row is constant. The number of rows gives the degree."
+      },
       {
        "w": "First differences: $7, 19, 37, 61, 91$",
        "r": "Subtract neighboring outputs."
@@ -7290,7 +7818,18 @@ window.UNITS.a1={
       },
       {
        "w": "Third differences: $6, 6, 6$",
-       "r": "Subtract again. They are constant, so the model is cubic."
+       "r": "Subtract again. They are constant.",
+       "rules": [
+        [
+         "Third differences",
+         "for equal steps in $x$, constant third differences mean a cubic",
+         "the constant value is $6$"
+        ]
+       ],
+       "y": "In $ax^3 + bx^2 + cx + d$ with steps of $1$, the third difference is always $6a$."
+      },
+      {
+       "k": "The outputs are one more than the cubes: $1^3 + 1 = 2$, $2^3 + 1 = 9$."
       }
      ],
      "marks": 1
@@ -7308,14 +7847,28 @@ window.UNITS.a1={
        "text": "Show that a quadratic model fits.",
        "sol": [
         {
+         "p": "The $x$-steps are equal, so differences can be used. A quadratic is shown by constant second differences."
+        },
+        {
          "w": "$6 - 5, \\; 11 - 6, \\; 20 - 11, \\; 33 - 20$ gives $1, 5, 9, 13$",
-         "r": "The $x$-values go up by $1$ each time, so differences can be used. Subtract neighboring outputs.",
+         "r": "Subtract neighboring outputs.",
          "m": "M1"
         },
         {
          "w": "$5 - 1, \\; 9 - 5, \\; 13 - 9$ gives $4, 4, 4$",
-         "r": "Subtract again. The second differences are constant, so a quadratic fits.",
-         "m": "R1"
+         "r": "Subtract again.",
+         "m": "R1",
+         "rules": [
+          [
+           "Second differences",
+           "for equal steps in $x$, constant second differences mean a quadratic",
+           "they are all $4$"
+          ]
+         ],
+         "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+        },
+        {
+         "k": "The first differences rise by the same $4$ each time, so no other value can appear."
         }
        ],
        "ans": "The second differences are all $4$"
@@ -7326,17 +7879,36 @@ window.UNITS.a1={
        "text": "Find the equation.",
        "sol": [
         {
+         "p": "The second difference gives the number on $x^2$ and the first table value gives the constant. One more point gives the rest."
+        },
+        {
          "h": "Method 1: Use the differences"
         },
         {
          "w": "$2a = 4$, so $a = 2$",
-         "r": "For a step of $1$, the second difference is $2a$.",
-         "m": "A1"
+         "r": "Call the unknown numbers $a$, $b$ and $c$ in $y = ax^2 + bx + c$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Second differences",
+           "for equal steps in $x$, constant second differences mean a quadratic",
+           "the second difference is $4$, and it equals $2a$"
+          ]
+         ],
+         "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
         },
         {
          "w": "$c = 5$",
-         "r": "$c$ is the output at $x = 0$.",
-         "m": ""
+         "r": "It is the output at $x = 0$.",
+         "m": "",
+         "rules": [
+          [
+           "Constant term",
+           "$f(0)$ is the constant term",
+           "the output at $x = 0$ is $5$"
+          ]
+         ],
+         "y": "Every other term has a factor of $x$, so it is $0$ when $x = 0$."
         },
         {
          "w": "$2(1)^2 + b(1) + 5 = 6$, so $b = -1$",
@@ -7345,7 +7917,7 @@ window.UNITS.a1={
         },
         {
          "w": "$y = 2x^2 - x + 5$",
-         "r": "Write the equation. Check with $(2, 11)$: $8 - 2 + 5 = 11$.",
+         "r": "Write the equation.",
          "m": "A1"
         },
         {
@@ -7353,8 +7925,16 @@ window.UNITS.a1={
         },
         {
          "w": "$c = 5$, $\\; a + b + 5 = 6$ and $4a + 2b + 5 = 11$",
-         "r": "Substitute $(0, 5)$, $(1, 6)$ and $(2, 11)$ into $y = ax^2 + bx + c$.",
-         "m": "M1"
+         "r": "Call the unknown numbers $a$, $b$ and $c$. Substitute $(0, 5)$, $(1, 6)$ and $(2, 11)$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Point on a line",
+           "a point is on a line when its coordinates make the equation true",
+           "each point is on the curve, so it satisfies the equation"
+          ]
+         ],
+         "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
         },
         {
          "w": "$a + b = 1$ and $2a + b = 3$, so $a = 2$ and $b = -1$",
@@ -7376,7 +7956,7 @@ window.UNITS.a1={
         },
         {
          "w": "$a = 2$, $b = -1$, $c = 5$",
-         "r": "Read the coefficients. $R^2 = 1$ shows an exact fit.",
+         "r": "Read the coefficients. A value $R^2 = 1$ shows an exact fit.",
          "m": "A1"
         },
         {
@@ -7385,8 +7965,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
-         "f": "[[plot -1 5 -2 35 | fn 2x^2-x+5 | dots 0,5 1,6 2,11 3,20 4,33]]",
+         "h": "Then"
+        },
+        {
+         "f": "[[plot -1 5 -2 35 | fn 2x^2-x+5 | dots 0,5 1,6 2,11 3,20 4,33 | tag 0,28 e a = 2, b = −1, c = 5]]",
          "c": "The curve goes through every point in the table."
+        },
+        {
+         "k": "At $x = 4$, a value not used in Method 2, the equation gives $32 - 4 + 5 = 33$."
         }
        ],
        "ans": "$y = 2x^2 - x + 5$"
@@ -7407,14 +7993,28 @@ window.UNITS.a1={
        "text": "Show that these four values fit a quadratic model.",
        "sol": [
         {
+         "p": "The figure numbers go up by $1$, so take differences twice and see whether they settle."
+        },
+        {
          "w": "$9 - 3, \\; 18 - 9, \\; 30 - 18$ gives $6, 9, 12$",
-         "r": "Subtract neighboring values. The figure numbers go up by $1$.",
+         "r": "Subtract neighboring values.",
          "m": "M1"
         },
         {
          "w": "$9 - 6, \\; 12 - 9$ gives $3, 3$",
-         "r": "Subtract again. The second differences are constant, so a quadratic fits.",
-         "m": "R1"
+         "r": "Subtract again.",
+         "m": "R1",
+         "rules": [
+          [
+           "Second differences",
+           "for equal steps in $x$, constant second differences mean a quadratic",
+           "they are both $3$"
+          ]
+         ],
+         "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+        },
+        {
+         "k": "Continuing the pattern, the next difference is $15$, so figure $5$ would use $45$ matchsticks."
         }
        ],
        "ans": "The second differences are both $3$"
@@ -7425,13 +8025,24 @@ window.UNITS.a1={
        "text": "Find a formula for the number of matchsticks $L$ in figure $n$.",
        "sol": [
         {
+         "p": "A quadratic has three unknown numbers. The second difference gives one, and two figures give the other two."
+        },
+        {
          "w": "$2a = 3$, so $a = 1.5$",
-         "r": "For a step of $1$, the second difference is $2a$.",
-         "m": "A1"
+         "r": "Call the unknown numbers $a$, $b$ and $c$ in $L = an^2 + bn + c$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Second differences",
+           "for equal steps in $x$, constant second differences mean a quadratic",
+           "the second difference is $3$, and it equals $2a$"
+          ]
+         ],
+         "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
         },
         {
          "w": "$1.5 + b + c = 3$, so $b + c = 1.5$",
-         "r": "Substitute $n = 1$ and $L = 3$ into $L = an^2 + bn + c$.",
+         "r": "Substitute $n = 1$ and $L = 3$.",
          "m": "M1"
         },
         {
@@ -7446,8 +8057,15 @@ window.UNITS.a1={
         },
         {
          "w": "$L = 1.5n^2 + 1.5n$",
-         "r": "Write the formula. Check with $n = 3$: $13.5 + 4.5 = 18$.",
+         "r": "Write the model.",
          "m": "A1"
+        },
+        {
+         "f": "[[plot -0.5 5 -4 36 | fn 1.5x^2+1.5x ; 0 4.5 | dots 1,3 2,9 3,18 4,30 | tag 0.2,30 e a = 1.5, b = 1.5, c = 0 | xl n | yl L]]",
+         "c": "The curve goes through all four figures."
+        },
+        {
+         "k": "Figures $3$ and $4$ were not used: $13.5 + 4.5 = 18$ and $24 + 6 = 30$."
         }
        ],
        "ans": "$L = 1.5n^2 + 1.5n$"
@@ -7458,19 +8076,41 @@ window.UNITS.a1={
        "text": "Which figure uses $360$ matchsticks?",
        "sol": [
         {
+         "p": "The number of matchsticks is known and the figure number is not. Set the formula equal to $360$."
+        },
+        {
          "w": "$1.5n^2 + 1.5n = 360$",
-         "r": "Set the formula equal to $360$.",
+         "r": "Set the expression for $L$ equal to $360$.",
          "m": "M1"
         },
         {
          "w": "$n^2 + n - 240 = 0$, so $(n + 16)(n - 15) = 0$",
-         "r": "Divide by $1.5$ and subtract $240$. Two numbers with product $-240$ and sum $1$ are $16$ and $-15$.",
-         "m": ""
+         "r": "Divide by $1.5$ and subtract $240$. Then $16$ and $-15$ have product $-240$ and sum $1$.",
+         "m": "",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 16$, $q = -15$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$n = 15$, so figure $15$",
          "r": "Reject $n = -16$, because a figure number is positive.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "the factors are $n + 16$ and $n - 15$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "$1.5 \\times 225 + 1.5 \\times 15 = 337.5 + 22.5 = 360$."
         }
        ],
        "ans": "Figure $15$"
@@ -7491,8 +8131,11 @@ window.UNITS.a1={
        "text": "Show that a cubic model fits.",
        "sol": [
         {
+         "p": "The steps in $x$ are equal. A cubic needs constant third differences, so take differences three times."
+        },
+        {
          "w": "First differences: $3, 11, 31, 63, 107$",
-         "r": "The $x$-values go up by $1$. Subtract neighboring outputs, starting with $0 - (-3) = 3$.",
+         "r": "Subtract neighboring outputs, starting with $0 - (-3) = 3$.",
          "m": "M1"
         },
         {
@@ -7502,8 +8145,19 @@ window.UNITS.a1={
         },
         {
          "w": "Third differences: $12, 12, 12$",
-         "r": "Subtract again. They are constant, so a cubic fits.",
-         "m": "R1"
+         "r": "Subtract again.",
+         "m": "R1",
+         "rules": [
+          [
+           "Third differences",
+           "for equal steps in $x$, constant third differences mean a cubic",
+           "they are all $12$"
+          ]
+         ],
+         "y": "In $ax^3 + bx^2 + cx + d$ with steps of $1$, the third difference is always $6a$."
+        },
+        {
+         "k": "The second differences rise by exactly $12$ each time: $8 + 12 = 20$, $20 + 12 = 32$."
         }
        ],
        "ans": "The third differences are all $12$"
@@ -7514,17 +8168,36 @@ window.UNITS.a1={
        "text": "Find the equation $y = ax^3 + bx^2 + cx + d$.",
        "sol": [
         {
+         "p": "A cubic has four unknown numbers. The third difference and the value at $x = 0$ give two at once."
+        },
+        {
          "h": "Method 1: Use the differences"
         },
         {
          "w": "$6a = 12$, so $a = 2$",
-         "r": "For a cubic and a step of $1$, the third difference is $6a$.",
-         "m": "A1"
+         "r": "The constant third difference equals $6a$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Third differences",
+           "for equal steps in $x$, constant third differences mean a cubic",
+           "the third difference is $12$"
+          ]
+         ],
+         "y": "In $ax^3 + bx^2 + cx + d$ with steps of $1$, the third difference is always $6a$."
         },
         {
          "w": "$d = -3$",
-         "r": "$d$ is the output at $x = 0$.",
-         "m": ""
+         "r": "It is the output at $x = 0$.",
+         "m": "",
+         "rules": [
+          [
+           "Constant term",
+           "$f(0)$ is the constant term",
+           "the output at $x = 0$ is $-3$"
+          ]
+         ],
+         "y": "Every other term has a factor of $x$, so it is $0$ when $x = 0$."
         },
         {
          "w": "$2 + b + c - 3 = 0$, so $b + c = 1$",
@@ -7543,7 +8216,7 @@ window.UNITS.a1={
         },
         {
          "w": "$y = 2x^3 - 2x^2 + 3x - 3$",
-         "r": "Write the equation. Check with $(3, 42)$: $54 - 18 + 9 - 3 = 42$.",
+         "r": "Write the equation.",
          "m": "A1"
         },
         {
@@ -7561,7 +8234,7 @@ window.UNITS.a1={
         },
         {
          "w": "$c = 3$ and $d = -3$",
-         "r": "Read the last two. $R^2 = 1$ shows an exact fit.",
+         "r": "Read the last two. A value $R^2 = 1$ shows an exact fit.",
          "m": "A1"
         },
         {
@@ -7570,8 +8243,14 @@ window.UNITS.a1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -1 6 -20 230 | fn 2x^3-2x^2+3x-3 | dots 0,-3 1,0 2,11 3,42 4,105 5,212]]",
          "c": "The curve goes through every point in the table."
+        },
+        {
+         "k": "At $x = 5$ the equation gives $250 - 50 + 15 - 3 = 212$, the last table value."
         }
        ],
        "ans": "$y = 2x^3 - 2x^2 + 3x - 3$"
