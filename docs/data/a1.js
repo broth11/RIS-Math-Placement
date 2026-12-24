@@ -11651,17 +11651,11 @@ window.UNITS.a1={
  ],
  "set": [
   {
-   "id": "a1-s-m1",
+   "id": "a1-a-s-m1",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A calculator shows that $y = f(x)$ and $y = 5$ meet at $x = -1.2$ and $x = 4.7$. What do these values solve?",
    "opts": [
-    {
-     "t": "$f(x) > 5$",
-     "fb": "The meeting points give equality only.",
-     "ok": false,
-     "y": "Read a meeting point as a whole region."
-    },
     {
      "t": "$f(x) = 5$",
      "fb": "At a meeting point both graphs have the same output.",
@@ -11672,6 +11666,12 @@ window.UNITS.a1={
      "fb": "That needs the graph of $f$ to meet the $x$-axis.",
      "ok": false,
      "y": "Confused meeting the line $y = 5$ with meeting the $x$-axis."
+    },
+    {
+     "t": "$f(x) > 5$",
+     "fb": "The meeting points give equality only.",
+     "ok": false,
+     "y": "Read a meeting point as a whole region."
     },
     {
      "t": "$f(5) = x$",
@@ -11715,22 +11715,22 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-m2",
+   "id": "a1-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Which is the complete solution of $x(x - 3) = 2(x - 3)$?",
    "opts": [
     {
-     "t": "$x = 0$ or $x = 3$",
-     "fb": "The right side is not $0$.",
-     "ok": false,
-     "y": "Set the factors of the left side to zero although the right side is not zero."
-    },
-    {
      "t": "$x = -3$ or $x = -2$",
      "fb": "$x - 3 = 0$ gives $x = 3$.",
      "ok": false,
      "y": "Changed the signs when reading the roots from the factors."
+    },
+    {
+     "t": "$x = 0$ or $x = 3$",
+     "fb": "The right side is not $0$.",
+     "ok": false,
+     "y": "Set the factors of the left side to zero although the right side is not zero."
     },
     {
      "t": "$x = 3$ or $x = 2$",
@@ -11791,11 +11791,17 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m3",
+   "id": "a1-a-s-m3",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which inequality has the solution $x \\le -1$ or $x \\ge 6$?",
    "opts": [
+    {
+     "t": "$-x^2 + 5x + 6 \\ge 0$",
+     "fb": "A negative leading coefficient makes this true between the roots.",
+     "ok": false,
+     "y": "Ignored that the negative $x^2$ term turns the parabola over."
+    },
     {
      "t": "$x^2 - 5x - 6 \\le 0$",
      "fb": "This gives the values between the roots.",
@@ -11812,12 +11818,6 @@ window.UNITS.a1={
      "fb": "This has the roots $-6$ and $1$.",
      "ok": false,
      "y": "Swapped the signs of the two roots."
-    },
-    {
-     "t": "$-x^2 + 5x + 6 \\ge 0$",
-     "fb": "A negative leading coefficient makes this true between the roots.",
-     "ok": false,
-     "y": "Ignored that the negative $x^2$ term turns the parabola over."
     }
    ],
    "sol": [
@@ -11875,17 +11875,11 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m4",
+   "id": "a1-a-s-m4",
    "type": "mcq",
    "kind": "First step",
    "stem": "The graph of $y = x^2$ has been transformed. The new parabola has the vertex $(2, -3)$ and passes through $(3, -7)$. What is its equation?",
    "opts": [
-    {
-     "t": "$y = -7(x - 2)^2 - 3$",
-     "fb": "At $x = 3$ this gives $-10$.",
-     "ok": false,
-     "y": "Used the height of the point as the number in front."
-    },
     {
      "t": "$y = 4(x - 2)^2 - 3$",
      "fb": "The graph goes down from the vertex, so $a$ is negative.",
@@ -11896,6 +11890,12 @@ window.UNITS.a1={
      "t": "$y = -4(x - 2)^2 - 3$",
      "fb": "Moving $1$ from the vertex changes the height by $a = -4$.",
      "ok": true
+    },
+    {
+     "t": "$y = -7(x - 2)^2 - 3$",
+     "fb": "At $x = 3$ this gives $-10$.",
+     "ok": false,
+     "y": "Used the height of the point as the number in front."
     },
     {
      "t": "$y = -4(x + 2)^2 - 3$",
@@ -11951,11 +11951,22 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m5",
+   "id": "a1-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "A quadratic is $f(x) = (x - 5)^2 + m$. For which $m$ does $f(x) = 0$ have two real solutions?",
    "opts": [
+    {
+     "t": "$m = 0$",
+     "fb": "Then there is one repeated solution.",
+     "ok": false,
+     "y": "Chose the case with one repeated root."
+    },
+    {
+     "t": "$m < 0$",
+     "fb": "The vertex $(5, m)$ must be below the $x$-axis.",
+     "ok": true
+    },
     {
      "t": "$m > 0$",
      "fb": "Then the graph stays above the axis.",
@@ -11967,17 +11978,6 @@ window.UNITS.a1={
      "fb": "Compare the height of the vertex with $0$, not with $5$.",
      "ok": false,
      "y": "Compared with the $5$ instead of with $0$."
-    },
-    {
-     "t": "$m < 0$",
-     "fb": "The vertex $(5, m)$ must be below the $x$-axis.",
-     "ok": true
-    },
-    {
-     "t": "$m = 0$",
-     "fb": "Then there is one repeated solution.",
-     "ok": false,
-     "y": "Chose the case with one repeated root."
     }
    ],
    "sol": [
@@ -12028,7 +12028,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m6",
+   "id": "a1-a-s-m6",
    "type": "mcq",
    "kind": "Definition",
    "stem": "The solutions of $ax^2 + bx + c = 0$ are $\\dfrac{-3 \\pm \\sqrt{-20}}{4}$. Which form is correct?",
@@ -12046,15 +12046,15 @@ window.UNITS.a1={
      "y": "Did not take the root of $20$."
     },
     {
+     "t": "$-\\tfrac34 \\pm \\tfrac{\\sqrt5}{2}i$",
+     "fb": "$\\sqrt{-20} = 2i\\sqrt5$, then divide by $4$.",
+     "ok": true
+    },
+    {
      "t": "$-3 \\pm \\tfrac{\\sqrt5}{2}i$",
      "fb": "The $-3$ is divided by $4$ too.",
      "ok": false,
      "y": "Divided only one of the two terms by $4$."
-    },
-    {
-     "t": "$-\\tfrac34 \\pm \\tfrac{\\sqrt5}{2}i$",
-     "fb": "$\\sqrt{-20} = 2i\\sqrt5$, then divide by $4$.",
-     "ok": true
     }
    ],
    "sol": [
@@ -12101,7 +12101,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m7",
+   "id": "a1-a-s-m7",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A table has $x = 0, 2, 4, 6$ and constant second differences of $8$. What is the coefficient of $x^2$?",
@@ -12165,23 +12165,11 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-m8",
+   "id": "a1-a-s-m8",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "$z$ is an imaginary number of the form $bi$, where $b$ is a nonzero integer. What kind of number is $z^2$?",
    "opts": [
-    {
-     "t": "Irrational",
-     "fb": "$b^2$ is an integer.",
-     "ok": false,
-     "y": "Thought that an integer squared could be irrational."
-    },
-    {
-     "t": "Imaginary",
-     "fb": "The square of $i$ is real.",
-     "ok": false,
-     "y": "Thought that squaring keeps a number imaginary."
-    },
     {
      "t": "A negative integer",
      "fb": "$(bi)^2 = -b^2$.",
@@ -12192,6 +12180,18 @@ window.UNITS.a1={
      "fb": "$i^2 = -1$ makes it negative.",
      "ok": false,
      "y": "Forgot the minus sign that $i^2$ brings."
+    },
+    {
+     "t": "Imaginary",
+     "fb": "The square of $i$ is real.",
+     "ok": false,
+     "y": "Thought that squaring keeps a number imaginary."
+    },
+    {
+     "t": "Irrational",
+     "fb": "$b^2$ is an integer.",
+     "ok": false,
+     "y": "Thought that an integer squared could be irrational."
     }
    ],
    "sol": [
@@ -12238,15 +12238,16 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m9",
+   "id": "a1-a-s-m9",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which is always true for a complex number $z = a + bi$ with $a$ and $b$ real?",
    "opts": [
     {
-     "t": "$z\\,\\overline{z} = |z|^2$",
-     "fb": "Both sides equal $a^2 + b^2$.",
-     "ok": true
+     "t": "$z + \\overline{z} = 0$",
+     "fb": "The sum is $2a$.",
+     "ok": false,
+     "y": "Thought that the real parts cancel too, but only the imaginary parts do."
     },
     {
      "t": "$|z| = a + b$",
@@ -12255,16 +12256,15 @@ window.UNITS.a1={
      "y": "Added the parts instead of using the Pythagorean theorem."
     },
     {
+     "t": "$z\\,\\overline{z} = |z|^2$",
+     "fb": "Both sides equal $a^2 + b^2$.",
+     "ok": true
+    },
+    {
      "t": "$z\\,\\overline{z} = z^2$",
      "fb": "This is true only for real $z$.",
      "ok": false,
      "y": "Forgot that the conjugate differs from the number itself."
-    },
-    {
-     "t": "$z + \\overline{z} = 0$",
-     "fb": "The sum is $2a$.",
-     "ok": false,
-     "y": "Thought that the real parts cancel too, but only the imaginary parts do."
     }
    ],
    "sol": [
@@ -12306,7 +12306,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-m10",
+   "id": "a1-a-s-m10",
    "type": "mcq",
    "kind": "First step",
    "stem": "You want the greatest value of a quadratic $A(x)$ on a domain $p \\le x \\le q$. What must you check after finding the vertex?",
@@ -12383,7 +12383,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f1",
+   "id": "a1-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Graph and solve",
@@ -12528,7 +12528,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f2",
+   "id": "a1-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Factor first",
@@ -12710,7 +12710,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f3",
+   "id": "a1-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Least value",
@@ -12845,7 +12845,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f4",
+   "id": "a1-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Exact solutions",
@@ -12930,7 +12930,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f5",
+   "id": "a1-a-s-f5",
    "type": "frq",
    "level": "Advanced",
    "title": "A domain",
@@ -13022,7 +13022,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f6",
+   "id": "a1-a-s-f6",
    "type": "frq",
    "level": "Advanced",
    "title": "Always positive",
@@ -13139,7 +13139,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f7",
+   "id": "a1-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Two transformations",
@@ -13278,7 +13278,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f8",
+   "id": "a1-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "The widest gap",
@@ -13386,7 +13386,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f9",
+   "id": "a1-a-s-f9",
    "type": "frq",
    "level": "On-level",
    "title": "Largest rectangle",
@@ -13454,7 +13454,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f10",
+   "id": "a1-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "Two trains",
@@ -13598,7 +13598,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f11",
+   "id": "a1-a-s-f11",
    "type": "frq",
    "level": "On-level",
    "title": "Handshakes",
@@ -13738,7 +13738,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f12",
+   "id": "a1-a-s-f12",
    "type": "frq",
    "level": "Basic",
    "title": "Name the sets",
@@ -13872,7 +13872,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f13",
+   "id": "a1-a-s-f13",
    "type": "frq",
    "level": "On-level",
    "title": "Real or not?",
@@ -13975,7 +13975,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f14",
+   "id": "a1-a-s-f14",
    "type": "frq",
    "level": "On-level",
    "title": "Quotient and modulus",
@@ -14105,7 +14105,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f15",
+   "id": "a1-a-s-f15",
    "type": "frq",
    "level": "On-level",
    "title": "Imaginary roots",
@@ -14218,7 +14218,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f16",
+   "id": "a1-a-s-f16",
    "type": "frq",
    "level": "On-level",
    "title": "From root to equation",
@@ -14299,7 +14299,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f17",
+   "id": "a1-a-s-f17",
    "type": "frq",
    "level": "Multistage",
    "title": "A bridge arch",
@@ -14528,7 +14528,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f18",
+   "id": "a1-a-s-f18",
    "type": "frq",
    "level": "Multistage",
    "title": "One parameter",
@@ -14791,7 +14791,7 @@ window.UNITS.a1={
    "calc": false
   },
   {
-   "id": "a1-s-f19",
+   "id": "a1-a-s-f19",
    "type": "frq",
    "level": "Multistage",
    "title": "A greenhouse",
@@ -14982,7 +14982,7 @@ window.UNITS.a1={
    "calc": true
   },
   {
-   "id": "a1-s-f20",
+   "id": "a1-a-s-f20",
    "type": "frq",
    "level": "Multistage",
    "title": "A conjugate pair",
@@ -15197,6 +15197,2753 @@ window.UNITS.a1={
       }
      ],
      "ans": "$y = \\tfrac14 x^2 - x + 5$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "a1-b-s-m1",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The graphs of $f(x) = x^2 - 2x - 3$ and $g(x) = x + 1$ are shown. What are the solutions of $f(x) = g(x)$?\n\n[[plot -3 6 -5 8 | grid | fn x^2-2x-3 | fn x+1 | pt -1,0 nw | pt 4,5 e | tag 4.6,6.8 e f | tag 2,3 nw g]]",
+   "opts": [
+    {
+     "t": "$x = -1$ and $x = 3$",
+     "fb": "Which equation do the $x$-intercepts of $f$ solve?",
+     "ok": false,
+     "y": "These solve $f(x) = 0$. The line $g$ was not used."
+    },
+    {
+     "t": "$x = 0$ and $x = 5$",
+     "fb": "Is a solution an input or an output here?",
+     "ok": false,
+     "y": "Gave the heights of the meeting points instead of the $x$-values."
+    },
+    {
+     "t": "$x = -1$ and $x = 4$",
+     "fb": "The graphs meet at $(-1, 0)$ and $(4, 5)$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 1$",
+     "fb": "Does the vertex of $f$ lie on $g$?",
+     "ok": false,
+     "y": "Gave the axis of symmetry of the parabola."
+    }
+   ],
+   "sol": [
+    {
+     "p": "An equation of the form $f(x) = g(x)$ asks where the two graphs have the same height."
+    },
+    {
+     "w": "The graphs meet at $(-1, 0)$ and $(4, 5)$",
+     "r": "Read both meeting points from the graph.",
+     "rules": [
+      [
+       "Intersections",
+       "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+       "$f(x) = g(x)$"
+      ]
+     ],
+     "y": "At a meeting point both graphs have the same height for the same input."
+    },
+    {
+     "w": "$x = -1$ and $x = 4$",
+     "r": "Keep the $x$-coordinates. They are the inputs that work."
+    },
+    {
+     "k": "$f(4) = 16 - 8 - 3 = 5$ and $g(4) = 5$. Also $f(-1) = 1 + 2 - 3 = 0 = g(-1)$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The equation $x^2 + bx - 18 = 0$ has the solution $x = 9$. What is the other solution?",
+   "opts": [
+    {
+     "t": "$x = -9$",
+     "fb": "Is there a term in $x$?",
+     "ok": false,
+     "y": "Used a pair $\\pm 9$. That happens only when $b = 0$ and the constant is $-81$."
+    },
+    {
+     "t": "$x = -2$",
+     "fb": "The two solutions multiply to $-18$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 2$",
+     "fb": "What sign must the product of the solutions have?",
+     "ok": false,
+     "y": "Ignored the minus sign in $-18$."
+    },
+    {
+     "t": "$x = -27$",
+     "fb": "Does this pair give the product $-18$?",
+     "ok": false,
+     "y": "Subtracted $9$ from $-18$ instead of dividing."
+    }
+   ],
+   "sol": [
+    {
+     "p": "One solution gives one factor. The constant term then forces the other factor, so $b$ is not needed."
+    },
+    {
+     "w": "$x^2 + bx - 18 = (x - 9)(x + 2)$",
+     "r": "Use the factor $x - 9$. The constants must multiply to $-18$.",
+     "rules": [
+      [
+       "Factoring a trinomial",
+       "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+       "product $-18$"
+      ]
+     ],
+     "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+    },
+    {
+     "w": "$x + 2 = 0$, so $x = -2$",
+     "r": "Set the second factor equal to $0$.",
+     "rules": [
+      [
+       "Zero product property",
+       "if $pq = 0$, then $p = 0$ or $q = 0$",
+       "$x - 9 = 0$ or $x + 2 = 0$"
+      ]
+     ],
+     "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+    },
+    {
+     "k": "Expanding gives $x^2 - 7x - 18$, and both $81 - 63 - 18$ and $4 + 14 - 18$ are $0$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m3",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "How many integers satisfy $x^2 - x - 12 < 0$?",
+   "opts": [
+    {
+     "t": "$8$",
+     "fb": "Is the inequality true at $x = -3$ and $x = 4$?",
+     "ok": false,
+     "y": "Counted the two zeros, where the expression is equal to $0$."
+    },
+    {
+     "t": "Infinitely many",
+     "fb": "Is the expression negative outside the zeros or between them?",
+     "ok": false,
+     "y": "Took $x < -3$ or $x > 4$, which is where the expression is positive."
+    },
+    {
+     "t": "$6$",
+     "fb": "The integers are $-2, -1, 0, 1, 2, 3$.",
+     "ok": true
+    },
+    {
+     "t": "$7$",
+     "fb": "List the integers between the zeros.",
+     "ok": false,
+     "y": "Subtracted, $4 - (-3) = 7$. That is the length of the interval, not the number of integers."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find where the expression is $0$ first. The parabola opens upward, so decide which side of the zeros is negative."
+    },
+    {
+     "w": "$(x - 4)(x + 3) < 0$",
+     "r": "Factor the left side.",
+     "rules": [
+      [
+       "Factoring a trinomial",
+       "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+       "product $-12$, sum $-1$"
+      ]
+     ],
+     "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+    },
+    {
+     "w": "$-3 < x < 4$",
+     "r": "The parabola is below the axis between its zeros.",
+     "rules": [
+      [
+       "Sign of a quadratic",
+       "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+       "zeros $-3$ and $4$, opens upward"
+      ]
+     ],
+     "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+    },
+    {
+     "w": "$-2, -1, 0, 1, 2, 3$",
+     "r": "List the integers and leave out the ends."
+    },
+    {
+     "f": "[[nl -5 6 1 | (-3,4)]]",
+     "c": ""
+    },
+    {
+     "k": "The largest one gives $9 - 3 - 12 = -6$, and the next integer gives $16 - 4 - 12 = 0$, which is not negative."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m4",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "The vertex of $y = f(x)$ is $(4, -6)$. What is the vertex of $y = 2f(x - 3)$?",
+   "opts": [
+    {
+     "t": "$(8, -9)$",
+     "fb": "Which number changes the heights?",
+     "ok": false,
+     "y": "Swapped the roles: doubled the $x$-value and took $3$ from the $y$-value."
+    },
+    {
+     "t": "$(7, -3)$",
+     "fb": "What does a factor of $2$ outside do to a height?",
+     "ok": false,
+     "y": "Halved the height. That is what a factor of $\\tfrac12$ would do."
+    },
+    {
+     "t": "$(7, -12)$",
+     "fb": "The graph moves right $3$, and every height is doubled.",
+     "ok": true
+    },
+    {
+     "t": "$(1, -12)$",
+     "fb": "Which input now gives the old input $4$?",
+     "ok": false,
+     "y": "Moved left. Subtracting inside the bracket moves the graph to the right."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The number inside the bracket changes the $x$-coordinate. The number outside changes the $y$-coordinate."
+    },
+    {
+     "w": "$x - 3 = 4$, so $x = 7$",
+     "r": "Find the input that sends $4$ into $f$.",
+     "rules": [
+      [
+       "Transformations",
+       "$y = a\\,f(b(x - h)) + k$",
+       "right $3$"
+      ]
+     ],
+     "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+    },
+    {
+     "w": "$y = 2 \\times (-6) = -12$",
+     "r": "Multiply the old height by $2$.",
+     "rules": [
+      [
+       "Transformations",
+       "$y = a\\,f(b(x - h)) + k$",
+       "vertical stretch by a factor of $2$"
+      ]
+     ],
+     "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+    },
+    {
+     "k": "Put $x = 7$ into the new rule: $2f(7 - 3) = 2f(4) = -12$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m5",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The parabola $y = ax^2 + bx + c$ has its vertex at $(4, -2)$ and passes through $(0, 6)$. What do you know about $b^2 - 4ac$?",
+   "opts": [
+    {
+     "t": "It cannot be known without the equation",
+     "fb": "Sketch the two points.",
+     "ok": false,
+     "y": "The picture is enough to count the crossings."
+    },
+    {
+     "t": "It is negative",
+     "fb": "How many times does the graph cross the $x$-axis?",
+     "ok": false,
+     "y": "Used the sign of the vertex height. The discriminant counts the crossings."
+    },
+    {
+     "t": "It is zero",
+     "fb": "Is the vertex on the $x$-axis?",
+     "ok": false,
+     "y": "This would need the vertex to be on the $x$-axis."
+    },
+    {
+     "t": "It is positive",
+     "fb": "The parabola opens upward from a point below the $x$-axis.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The discriminant tells how many times the graph meets the $x$-axis. A quick sketch can show the same thing."
+    },
+    {
+     "w": "The point $(0, 6)$ is above the vertex $(4, -2)$, so the parabola opens upward",
+     "r": "Compare the two heights.",
+     "rules": [
+      [
+       "Which way a parabola opens",
+       "$y = ax^2 + \\cdots$: $a > 0$ opens upward, $a < 0$ opens downward",
+       "the vertex is the lowest point"
+      ]
+     ],
+     "y": "Far from the axis the $x^2$ term outweighs the others, so its sign sets the direction of both ends."
+    },
+    {
+     "w": "It crosses the $x$-axis twice, so $b^2 - 4ac > 0$",
+     "r": "It starts below the axis and rises on both sides.",
+     "rules": [
+      [
+       "Discriminant test",
+       "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+       "two real solutions"
+      ]
+     ],
+     "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+    },
+    {
+     "f": "[[plot -2 10 -4 8 | noyt | fn 0.5(x-4)^2-2 | pt 4,-2 s (4, −2) | pt 0,6 ne (0, 6)]]",
+     "c": ""
+    },
+    {
+     "k": "The equation is $y = \\tfrac12(x - 4)^2 - 2 = \\tfrac12x^2 - 4x + 6$, and $16 - 12 = 4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The quadratic formula gives $x = \\dfrac{-6 \\pm \\sqrt{36 - 40}}{2}$. Which equation was solved?",
+   "opts": [
+    {
+     "t": "$2x^2 + 6x + 5 = 0$",
+     "fb": "What does the bottom of the formula contain?",
+     "ok": false,
+     "y": "Matched $36 - 40$ but not the bottom, which would be $2a = 4$."
+    },
+    {
+     "t": "$x^2 + 6x + 10 = 0$",
+     "fb": "$a = 1$, $b = 6$ and $c = 10$.",
+     "ok": true
+    },
+    {
+     "t": "$x^2 + 6x - 10 = 0$",
+     "fb": "What is $-4ac$ when $c$ is negative?",
+     "ok": false,
+     "y": "With $c = -10$ the root would contain $36 + 40$."
+    },
+    {
+     "t": "$x^2 - 6x + 10 = 0$",
+     "fb": "The formula starts with $-b$.",
+     "ok": false,
+     "y": "Read $-6$ as $b$. Here $-b = -6$, so $b = 6$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Match each place in the formula. The bottom gives $a$, then the first number gives $b$, then the root gives $c$."
+    },
+    {
+     "w": "$2a = 2$ and $-b = -6$, so $a = 1$ and $b = 6$",
+     "r": "Read the bottom and the first number on the top.",
+     "rules": [
+      [
+       "Quadratic formula",
+       "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+       "$2a = 2$, $-b = -6$"
+      ]
+     ],
+     "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+    },
+    {
+     "w": "$4ac = 40$, so $c = 10$",
+     "r": "Compare with $b^2 - 4ac$ under the root.",
+     "rules": [
+      [
+       "Discriminant",
+       "$b^2 - 4ac = 0$ gives one repeated root",
+       "$b^2 = 36$, $4ac = 40$"
+      ]
+     ],
+     "y": "The quadratic formula adds and subtracts $\\sqrt{b^2 - 4ac}$. If that is $0$, both roots are the same."
+    },
+    {
+     "k": "Completing the square gives $(x + 3)^2 = -1$, so $x = -3 \\pm i$, the same as $\\tfrac{-6 \\pm 2i}{2}$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4,
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m7",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "A quadratic model fits this table exactly. What is the missing value?\n\n| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |\n| $y$ | $4$ | $7$ | $14$ | $25$ | ? |",
+   "opts": [
+    {
+     "t": "$29$",
+     "fb": "What does the constant $4$ tell you to add it to?",
+     "ok": false,
+     "y": "Added the second difference, $4$, straight to $25$."
+    },
+    {
+     "t": "$50$",
+     "fb": "Compare $4$ with $7$. Do the values double?",
+     "ok": false,
+     "y": "Doubled the last value, as in an exponential pattern."
+    },
+    {
+     "t": "$36$",
+     "fb": "Are the first differences constant?",
+     "ok": false,
+     "y": "Added $11$ again. In a quadratic the first differences keep changing."
+    },
+    {
+     "t": "$40$",
+     "fb": "The first differences are $3, 7, 11$, so the next one is $15$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "A quadratic has constant second differences. Find that constant, then work back up to the missing value."
+    },
+    {
+     "w": "First differences: $3, 7, 11$",
+     "r": "Subtract neighbors in the $y$ row."
+    },
+    {
+     "w": "The second differences are $4$, so the next first difference is $15$",
+     "r": "Continue the pattern $3, 7, 11$.",
+     "rules": [
+      [
+       "Second differences",
+       "for equal steps in $x$, constant second differences mean a quadratic",
+       "constant and equal to $4$"
+      ]
+     ],
+     "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+    },
+    {
+     "w": "$25 + 15 = 40$",
+     "r": "Add it to the last value."
+    },
+    {
+     "k": "The model $y = 2x^2 - 3x + 5$ gives $4$, $7$, $14$, $25$ and then $50 - 15 + 5 = 40$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-m8",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which of these is an integer?",
+   "opts": [
+    {
+     "t": "$(3 + 2i)(3 - 2i)$",
+     "fb": "$9 - 4i^2 = 9 + 4 = 13$.",
+     "ok": true
+    },
+    {
+     "t": "$\\sqrt2 \\cdot \\sqrt3$",
+     "fb": "Is $6$ a perfect square?",
+     "ok": false,
+     "y": "This is $\\sqrt6$, an irrational number."
+    },
+    {
+     "t": "$(1 + i)^2$",
+     "fb": "Expand and use $i^2 = -1$.",
+     "ok": false,
+     "y": "This is $1 + 2i - 1 = 2i$, an imaginary number."
+    },
+    {
+     "t": "$i^5$",
+     "fb": "$i^4 = 1$, so what is left?",
+     "ok": false,
+     "y": "This is $i$. Only even powers of $i$ are real."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Work out each number before naming its set. Look for the product in which the $i$ terms cancel."
+    },
+    {
+     "w": "$(3 + 2i)(3 - 2i) = 9 - 4i^2$",
+     "r": "Multiply. The terms $-6i$ and $6i$ cancel.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = 3$, $b = 2i$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "w": "$= 9 + 4 = 13$",
+     "r": "Replace $i^2$ with $-1$.",
+     "rules": [
+      [
+       "Imaginary unit",
+       "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+       "$i^2 = -1$"
+      ]
+     ],
+     "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+    },
+    {
+     "k": "The others are $2i$, $i$ and $\\sqrt6 \\approx 2.45$. None of them is an integer."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12,
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m9",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which complex number has the same modulus as $7 + i$?",
+   "opts": [
+    {
+     "t": "$5 - 5i$",
+     "fb": "$5^2 + (-5)^2 = 50$, and $7^2 + 1^2 = 50$.",
+     "ok": true
+    },
+    {
+     "t": "$-7 + 7i$",
+     "fb": "Work out $(-7)^2 + 7^2$.",
+     "ok": false,
+     "y": "Matched only the size of the real part."
+    },
+    {
+     "t": "$4 + 4i$",
+     "fb": "Is the modulus the sum of the two parts?",
+     "ok": false,
+     "y": "Kept the sum $7 + 1 = 8$ the same."
+    },
+    {
+     "t": "$4\\sqrt3$",
+     "fb": "What is the square of the coefficient of $i$?",
+     "ok": false,
+     "y": "Used $i^2 = -1$ in the modulus and got $49 - 1 = 48$. The modulus uses the coefficient $1$, not $i$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The modulus uses only the squares of the two parts. So compare the sums of squares, with no roots needed."
+    },
+    {
+     "w": "$7^2 + 1^2 = 50$",
+     "r": "Square the two parts of $7 + i$ and add.",
+     "rules": [
+      [
+       "Modulus",
+       "$|a + bi| = \\sqrt{a^2 + b^2}$",
+       "$a = 7$, $b = 1$"
+      ]
+     ],
+     "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
+    },
+    {
+     "w": "$5^2 + (-5)^2 = 50$",
+     "r": "Find the option with the same sum.",
+     "rules": [
+      [
+       "Modulus",
+       "$|a + bi| = \\sqrt{a^2 + b^2}$",
+       "$a = 5$, $b = -5$"
+      ]
+     ],
+     "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
+    },
+    {
+     "k": "Both moduli are $\\sqrt{50} \\approx 7.07$. The others are $5.66$, $9.90$ and $6.93$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-m10",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A vertical segment is drawn at $x$, from the line $y = 2x$ up to the curve $y = 8x - x^2$. For which $x$ is the segment longest?\n\n[[plot -1 9 -2 18 | fn 8x-x^2 ; 0 8 | fn 2x ; 0 7 | seg 2,4 2,12 cc]]",
+   "opts": [
+    {
+     "t": "$x = 3$",
+     "fb": "The length is $6x - x^2$, with its vertex at $x = 3$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 6$",
+     "fb": "How long is the segment there?",
+     "ok": false,
+     "y": "This is where the graphs meet, so the length is $0$."
+    },
+    {
+     "t": "$x = 4$",
+     "fb": "Is the bottom end of the segment always at the same height?",
+     "ok": false,
+     "y": "Used the vertex of the parabola. The line also rises, so the longest segment is not there."
+    },
+    {
+     "t": "$x = 5$",
+     "fb": "Compare the lengths at $x = 3$ and $x = 5$.",
+     "ok": false,
+     "y": "The length there is $5$, but it is $9$ at $x = 3$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The length changes at both ends. Write it as one function of $x$ before looking for the greatest value."
+    },
+    {
+     "w": "$(8x - x^2) - 2x = 6x - x^2$",
+     "r": "Subtract the lower graph from the upper graph.",
+     "rules": [
+      [
+       "Vertical distance",
+       "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+       "upper $8x - x^2$, lower $2x$"
+      ]
+     ],
+     "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
+    },
+    {
+     "w": "$x = -\\dfrac{6}{2(-1)} = 3$",
+     "r": "Find the vertex of the length function.",
+     "rules": [
+      [
+       "Axis of symmetry",
+       "$x = -\\dfrac{b}{2a}$",
+       "$a = -1$, $b = 6$"
+      ]
+     ],
+     "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+    },
+    {
+     "k": "The graphs meet at $x = 0$ and $x = 6$, and $3$ is halfway between them."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8,
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A curve that opens downward",
+   "stem": "Use a graphing calculator. Let $g(x) = -0.3x^2 + 2x + 4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve $g(x) = 6$ to 3 significant figures.",
+     "sol": [
+      {
+       "p": "The right side is not $0$, so draw a second graph at that height and look for the meeting points."
+      },
+      {
+       "w": "[[plot -4 10 -4 9 | fn -0.3x^2+2x+4 | fn 6 | pt 1.225,6 nw (1.23, 6) | pt 5.442,6 ne (5.44, 6)]]",
+       "r": "Graph $y = g(x)$ and $y = 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$g(x) = 6$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$x = 1.23$ or $x = 5.44$",
+       "r": "Use G-Solv, then ISCT, for both points.",
+       "m": "A1"
+      },
+      {
+       "k": "The axis of symmetry is $x = \\tfrac{2}{0.6} = 3.33$, halfway between $1.23$ and $5.44$."
+      }
+     ],
+     "ans": "$x = 1.23$ or $x = 5.44$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $g(x) = x$ to 3 significant figures.",
+     "sol": [
+      {
+       "p": "This time the second graph is a sloping line. Zoom out until both meeting points can be seen."
+      },
+      {
+       "w": "[[plot -5 10 -5 9 | fn -0.3x^2+2x+4 | fn x | pt -2.347,-2.347 se (−2.35, −2.35) | pt 5.681,5.681 se (5.68, 5.68)]]",
+       "r": "Graph $y = g(x)$ and $y = x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$g(x) = x$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$x = -2.35$ or $x = 5.68$",
+       "r": "Read the $x$-values of both points.",
+       "m": "A1"
+      },
+      {
+       "k": "With the formula, $-0.3x^2 + x + 4 = 0$ gives $\\dfrac{1 \\pm \\sqrt{5.8}}{0.6}$, the same values."
+      }
+     ],
+     "ans": "$x = -2.35$ or $x = 5.68$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From equation to solutions and back",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $8x^2 + 2x = 15$ by factoring.",
+     "sol": [
+      {
+       "p": "Factoring helps only when one side is $0$. Move the $15$ first."
+      },
+      {
+       "w": "$8x^2 + 2x - 15 = 0$",
+       "r": "Subtract $15$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$(4x - 5)(2x + 3) = 0$",
+       "r": "Split $2x$ into $12x - 10x$ and factor by grouping.",
+       "m": "A1",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "product $8 \\times (-15) = -120$, sum $2$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+      },
+      {
+       "w": "$x = \\tfrac54$ or $x = -\\tfrac32$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$4x - 5 = 0$ or $2x + 3 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "Put $\\tfrac54$ into the left side to get $12.5 + 2.5$, and $-\\tfrac32$ to get $18 - 3$. Both make $15$."
+      }
+     ],
+     "ans": "$x = \\tfrac54$ or $x = -\\tfrac32$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write a quadratic equation with integer coefficients that has the solutions $x = 0$ and $x = -\\tfrac53$.",
+     "sol": [
+      {
+       "p": "Go backward: turn each solution into a factor. Clear the fraction so that the coefficients are integers."
+      },
+      {
+       "w": "$x = -\\tfrac53$ comes from $3x + 5 = 0$",
+       "r": "Multiply by $3$ and add $5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x(3x + 5) = 0$, so $3x^2 + 5x = 0$",
+       "r": "Multiply the two factors. The solution $0$ comes from the factor $x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "factors $x$ and $3x + 5$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "$3 \\times \\tfrac{25}{9} - \\tfrac{25}{3} = 0$. Any integer multiple of this equation is also correct."
+      }
+     ],
+     "ans": "$3x^2 + 5x = 0$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Greatest value",
+   "stem": "Let $f(x) = -2x^2 - 16x - 21$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write $f(x)$ in vertex form.",
+     "sol": [
+      {
+       "p": "The coefficient of $x^2$ is not $1$. Take $-2$ out of the first two terms and leave $-21$ alone."
+      },
+      {
+       "w": "$-2(x^2 + 8x) - 21$",
+       "r": "Factor $-2$ out of the terms with $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$-2(x^2 + 8x + 16) - 21 + 32$",
+       "r": "Add $16$ inside. That takes away $32$ outside, so add $32$ back.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "half of $8$ is $4$, and $4^2 = 16$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "w": "$-2(x + 4)^2 + 11$",
+       "r": "Write the bracket as a square and add the numbers.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = -4$, $k = 11$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "The axis is $x = -\\tfrac{-16}{-4} = -4$, and $f(-4) = -32 + 64 - 21 = 11$."
+      }
+     ],
+     "ans": "$-2(x + 4)^2 + 11$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For which values of $c$ does $f(x) = c$ have no real solutions?",
+     "sol": [
+      {
+       "p": "Think of $c$ as a horizontal line. It must miss the parabola, so its highest point matters."
+      },
+      {
+       "w": "The greatest value of $f$ is $f(-4) = 11$",
+       "r": "Use the vertex. The parabola opens downward.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertex of a parabola",
+         "opens upward: the vertex is the lowest point; opens downward: the highest",
+         "$x = -4$"
+        ]
+       ],
+       "y": "A parabola turns only once, and it turns at its vertex."
+      },
+      {
+       "w": "$c > 11$",
+       "r": "A line above the vertex never meets the graph.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -8 1 -22 18 | noyt | fn -2(x+4)^2+11 | dash 0,14 | tag 0,14 ne c | pt -4,11 n (−4, 11)]]",
+       "c": ""
+      },
+      {
+       "k": "$-2x^2 - 16x - 21 = c$ has the discriminant $256 - 8(21 + c) = 88 - 8c$, negative when $c > 11$."
+      }
+     ],
+     "ans": "$c > 11$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A number and its reciprocal",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "A positive number is $4$ more than its reciprocal. Find the exact value of the number.",
+     "sol": [
+      {
+       "p": "Write the sentence as an equation. Clear the fraction, and a quadratic appears that does not factor."
+      },
+      {
+       "w": "$x = \\dfrac1x + 4$",
+       "r": "Let $x$ be the number. Its reciprocal is $\\tfrac1x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Reciprocal",
+         "the reciprocal of $\\dfrac{a}{b}$ is $\\dfrac{b}{a}$, and their product is $1$",
+         "$x \\ne 0$"
+        ]
+       ],
+       "y": "$\\dfrac{a}{b} \\cdot \\dfrac{b}{a} = \\dfrac{ab}{ab}$, and a number over itself is $1$."
+      },
+      {
+       "w": "$x^2 - 4x - 1 = 0$",
+       "r": "Multiply every term by $x$ and collect the terms on one side.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 1: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{16 + 4}}{2} = 2 \\pm \\sqrt5$",
+       "r": "Substitute, then use $\\sqrt{20} = 2\\sqrt5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -4$, $c = -1$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "$x = 2 + \\sqrt5$",
+       "r": "Reject $2 - \\sqrt5$, because it is negative.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Complete the square"
+      },
+      {
+       "w": "$(x - 2)^2 = 5$",
+       "r": "Add $1$, then add $4$ to both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "half of $-4$ is $-2$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "w": "$x = 2 + \\sqrt5$",
+       "r": "Take the positive root only, because $2 - \\sqrt5 < 0$.",
+       "m": "A1"
+      },
+      {
+       "k": "$x \\approx 4.236$ and $\\tfrac1x \\approx 0.236$, which differ by $4$."
+      }
+     ],
+     "ans": "$2 + \\sqrt5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f5",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "From solution to inequality",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "The solution of $-x^2 + bx + c \\ge 0$ is $-3 \\le x \\le 7$. Find $b$ and $c$.",
+     "sol": [
+      {
+       "p": "The ends of the solution are the zeros of the quadratic. The leading coefficient is already known."
+      },
+      {
+       "w": "The zeros are $x = -3$ and $x = 7$",
+       "r": "The expression is $0$ at the ends of the interval.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a quadratic",
+         "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+         "it opens downward, so it is positive between the zeros"
+        ]
+       ],
+       "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+      },
+      {
+       "w": "$-x^2 + bx + c = -(x + 3)(x - 7)$",
+       "r": "Write the factors and keep the leading coefficient $-1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "$-3$ and $7$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+      },
+      {
+       "w": "$= -(x^2 - 4x - 21) = -x^2 + 4x + 21$",
+       "r": "Expand, then change every sign.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "the factor $-1$ multiplies all three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$b = 4$ and $c = 21$",
+       "r": "Compare the coefficients.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -5 9 -10 28 | noyt | fn -x^2+4x+21 | pt -3,0 nw (−3, 0) | pt 7,0 ne (7, 0)]]",
+       "c": ""
+      },
+      {
+       "k": "At $x = 0$, inside the interval, the value is $21 \\ge 0$. At $x = 8$ it is $-64 + 32 + 21 = -11$."
+      }
+     ],
+     "ans": "$b = 4$, $c = 21$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f6",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Two different solutions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "Find the values of $k$ for which $kx^2 + 4x + (k - 3) = 0$ has two different real solutions.",
+     "sol": [
+      {
+       "p": "The number of solutions depends on the discriminant. It becomes a second quadratic, this time in $k$. Look also at the coefficient of $x^2$."
+      },
+      {
+       "w": "$16 - 4k(k - 3) > 0$",
+       "r": "Two different real solutions need a positive discriminant.",
+       "m": "M1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = k$, $b = 4$, $c = k - 3$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "w": "$k^2 - 3k - 4 < 0$, so $(k - 4)(k + 1) < 0$",
+       "r": "Expand, divide by $-4$ and flip the sign, then factor.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-4$, sum $-3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$-1 < k < 4$",
+       "r": "The graph in $k$ opens upward, so it is negative between its zeros.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sign of a quadratic",
+         "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+         "zeros $-1$ and $4$"
+        ]
+       ],
+       "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+      },
+      {
+       "w": "$k \\ne 0$",
+       "r": "For $k = 0$ the equation is $4x - 3 = 0$, which has only one solution.",
+       "m": "R1"
+      },
+      {
+       "k": "$k = 1$ gives $x^2 + 4x - 2 = 0$ with the discriminant $24$. $k = 5$ gives $16 - 40$, which is negative."
+      }
+     ],
+     "ans": "$-1 < k < 4$, $k \\ne 0$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the stretch",
+   "stem": "The graph of $g(x) = a(x + 3)^2 + 4$ passes through $(-1, 2)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $a$.",
+     "sol": [
+      {
+       "p": "Only one number is unknown, so one point on the graph is enough to find it."
+      },
+      {
+       "w": "$a(-1 + 3)^2 + 4 = 2$",
+       "r": "Put in $x = -1$ and $g(x) = 2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "the input $-1$ gives the output $2$"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "$4a = -2$, so $a = -\\tfrac12$",
+       "r": "Subtract $4$, then divide by $4$.",
+       "m": "A1"
+      },
+      {
+       "k": "The point is below the vertex $(-3, 4)$, so the parabola opens downward and $a$ must be negative."
+      }
+     ],
+     "ans": "$a = -\\tfrac12$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Describe, in order, transformations that change $y = x^2$ into $y = -\\tfrac12(x + 3)^2 + 4$.",
+     "sol": [
+      {
+       "p": "Read the numbers from the inside to the outside. Do the shift up last, so that it is not stretched."
+      },
+      {
+       "w": "Shift left $3$",
+       "r": "$x + 3$ is inside the square, so the graph moves in the negative direction.",
+       "m": "A1",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "$x^2 \\to (x + 3)^2$"
+        ]
+       ],
+       "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+      },
+      {
+       "w": "Shrink vertically by a factor of $\\tfrac12$ and reflect in the $x$-axis",
+       "r": "The factor $-\\tfrac12$ halves each height and changes its sign.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reflection in the x-axis",
+         "$y = -f(x)$",
+         "$(x + 3)^2 \\to -\\tfrac12(x + 3)^2$"
+        ]
+       ],
+       "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
+      },
+      {
+       "w": "Shift up $4$",
+       "r": "The $4$ is added at the end.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -8 4 -5 8 | grid | fd x^2 | fn -0.5(x+3)^2+4 | pt -3,4 n (−3, 4) | pt -1,2 ne (−1, 2)]]",
+       "c": ""
+      },
+      {
+       "k": "Follow the point $(2, 4)$ on $y = x^2$: it goes to $(-1, 4)$, then $(-1, -2)$, then $(-1, 2)$, which is on the graph."
+      }
+     ],
+     "ans": "Left $3$; vertical shrink by $\\tfrac12$ and reflection in the $x$-axis; up $4$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Work back from the gap",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "For $0 \\le x \\le 3$, the greatest vertical distance between $y = k - x^2$ and $y = x^2 - 4x$ is $10$, and the first graph is above the second. Find $k$.",
+     "sol": [
+      {
+       "p": "Write the distance as usual, with $k$ still in it. Its vertex does not depend on $k$, so find that first."
+      },
+      {
+       "w": "$(k - x^2) - (x^2 - 4x) = -2x^2 + 4x + k$",
+       "r": "Subtract the lower graph from the upper graph.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertical distance",
+         "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+         "upper $k - x^2$, lower $x^2 - 4x$"
+        ]
+       ],
+       "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
+      },
+      {
+       "w": "The vertex is at $x = -\\dfrac{4}{2(-2)} = 1$",
+       "r": "This is inside $0 \\le x \\le 3$, and the parabola opens downward.",
+       "m": "A1",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -2$, $b = 4$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$-2 + 4 + k = 10$",
+       "r": "Put $x = 1$ into the distance and set it equal to $10$.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = 8$",
+       "r": "Subtract $2$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 4 -5 10 | fn 8-x^2 ; 0 3 | fn x^2-4x ; 0 3 | seg 1,-3 1,7 cc | tag 1,2 e 10 | pt 1,7 ne (1, 7) | pt 1,-3 s (1, −3)]]",
+       "c": ""
+      },
+      {
+       "k": "With $k = 8$ the heights at $x = 1$ are $7$ and $-3$. At the ends the gaps are $8$ and $2$, both smaller."
+      }
+     ],
+     "ans": "$k = 8$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A rectangle above a curve",
+   "stem": "A rectangle has its top side on the line $y = 12$ and its two lower corners on $y = x^2$.\n\n[[plot -4.5 4.5 -1 14 | fn x^2 | fn 12 | seg -2.5,6.25 2.5,6.25 cc | seg 2.5,6.25 2.5,12 cc | seg -2.5,12 -2.5,6.25 cc | pt 2.5,6.25 e (x, x²)]]",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "Find the greatest possible area.",
+     "sol": [
+      {
+       "p": "Call the $x$-value of the right corner $x$. The height goes from the curve up to the line, not down to the axis."
+      },
+      {
+       "w": "Width $2x$, height $12 - x^2$",
+       "r": "Use symmetry for the width, and subtract the curve from the line for the height.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertical distance",
+         "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+         "upper $12$, lower $x^2$"
+        ]
+       ],
+       "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
+      },
+      {
+       "w": "$A(x) = 2x(12 - x^2)$",
+       "r": "Let $A$ be the area, written $A(x)$, for $0 < x < \\sqrt{12}$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 2x$, $w = 12 - x^2$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "The maximum point is $(2, 32)$",
+       "r": "Graph $A$ and use G-Solv, then MAX.",
+       "m": "M1"
+      },
+      {
+       "f": "[[plot 0 4 0 40 | fn 24x-2x^3 ; 0 3.464 | pt 2,32 n (2, 32) | xl x | yl area A(x)]]",
+       "c": ""
+      },
+      {
+       "w": "The greatest area is $32$",
+       "r": "Read the second coordinate.",
+       "m": "A1"
+      },
+      {
+       "k": "At $x = 2$ the rectangle is $4$ by $8$. Nearby, $x = 1.9$ gives $31.9$ and $x = 2.1$ gives $31.9$."
+      }
+     ],
+     "ans": "$32$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An open box",
+   "stem": "A rectangular sheet of card is $30$ cm by $20$ cm. A square of side $x$ cm is cut from each corner, and the sides are folded up to make a box. The base of the box has area $264$ cm².\n\n[[geo auto 260 190 | poly 0,0 30,0 30,20 0,20 | plain 4,4 26,4 26,16 4,16 | dash 4,0 4,4 | dash 0,4 4,4 | dash 26,0 26,4 | dash 26,4 30,4 | dash 26,16 30,16 | dash 26,16 26,20 | dash 4,16 4,20 | dash 0,16 4,16 | side 30,0 0,0 30 cm | side 30,20 30,0 20 cm | tag 0,18 w x | name 15,10 base]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Show that $x^2 - 25x + 84 = 0$.",
+     "sol": [
+      {
+       "p": "Each side of the sheet loses a square at both ends. Write the base from that, then use its area."
+      },
+      {
+       "w": "The base is $30 - 2x$ by $20 - 2x$",
+       "r": "Take away two squares from each side.",
+       "m": "M1"
+      },
+      {
+       "w": "$(30 - 2x)(20 - 2x) = 264$",
+       "r": "Multiply the length by the width.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 30 - 2x$, $w = 20 - 2x$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$4x^2 - 100x + 600 = 264$, so $x^2 - 25x + 84 = 0$",
+       "r": "Expand, subtract $264$, then divide every term by $4$.",
+       "m": "AG"
+      },
+      {
+       "w": "The division gives $\\dfrac{336}{4} = 84$ and $\\dfrac{100}{4} = 25$",
+       "r": "Show how the coefficients come out.",
+       "m": "A1"
+      },
+      {
+       "k": "For $x = 0$ the base would be the whole sheet, $600$ cm², which matches the constant before subtracting."
+      }
+     ],
+     "ans": "$x^2 - 25x + 84 = 0$, as required"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "p": "Solve, then test both answers against the size of the sheet."
+      },
+      {
+       "w": "$(x - 21)(x - 4) = 0$, so $x = 21$ or $x = 4$",
+       "r": "Find two numbers that multiply to $84$ and add to $-25$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $84$, sum $-25$"
+        ],
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 21 = 0$ or $x - 4 = 0$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nTwo numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$x = 4$",
+       "r": "Reject $21$. Two squares of $21$ cm do not fit on a $20$ cm side.",
+       "m": "A1"
+      },
+      {
+       "k": "The base is $22$ by $12$, and $22 \\times 12 = 264$."
+      }
+     ],
+     "ans": "$x = 4$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Stopping distance",
+   "stem": "The table shows the stopping distance $y$ meters of a car at a speed of $x$ km/h.\n\n| $x$ | $0$ | $10$ | $20$ | $30$ | $40$ |\n| $y$ | $0$ | $8$ | $26$ | $54$ | $92$ |",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Explain why a quadratic model fits the data.",
+     "sol": [
+      {
+       "p": "The speeds are equally spaced, so differences can be used. Go down two rows."
+      },
+      {
+       "w": "First differences: $8, 18, 28, 38$",
+       "r": "Subtract neighbors.",
+       "m": "M1"
+      },
+      {
+       "w": "The second differences are all $10$",
+       "r": "Subtract again. They are constant and not zero, so the model is quadratic.",
+       "m": "R1",
+       "rules": [
+        [
+         "Second differences",
+         "for equal steps in $x$, constant second differences mean a quadratic",
+         "equal steps of $10$ in $x$"
+        ]
+       ],
+       "y": "In $ax^2 + bx + c$ with steps of $1$, each change is $2a$ more than the one before."
+      },
+      {
+       "k": "The first differences rise steadily, so the model is not linear."
+      }
+     ],
+     "ans": "The second differences are all $10$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the model in the form $y = ax^2 + bx + c$.",
+     "sol": [
+      {
+       "p": "The step in $x$ is $10$, not $1$. It is safer to use three points than the shortcut for steps of $1$."
+      },
+      {
+       "w": "$c = 0$, because $y = 0$ when $x = 0$",
+       "r": "Use the first column.",
+       "m": "A1"
+      },
+      {
+       "w": "$100a + 10b = 8$ and $400a + 20b = 26$",
+       "r": "Put in $(10, 8)$ and $(20, 26)$.",
+       "m": "M1"
+      },
+      {
+       "w": "$200a = 10$, so $a = 0.05$ and $b = 0.3$",
+       "r": "Subtract twice the first equation from the second, then find $b$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "the first equation is multiplied by $-2$"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
+      },
+      {
+       "w": "$y = 0.05x^2 + 0.3x$",
+       "r": "Write the model.",
+       "m": ""
+      },
+      {
+       "k": "The unused point $(40, 92)$ fits: $0.05 \\times 1600 + 12 = 80 + 12 = 92$."
+      }
+     ],
+     "ans": "$y = 0.05x^2 + 0.3x$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f12",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Give an example",
+   "stem": "Write down one number that fits each description.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "A rational number between $-2$ and $-1$",
+     "sol": [
+      {
+       "p": "A rational number can be a fraction. Choose one that is not a whole number."
+      },
+      {
+       "w": "$-\\tfrac32$",
+       "r": "It is a fraction of two integers, and $-2 < -1.5 < -1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Rational number",
+         "can be written as $\\dfrac{p}{q}$ with integers $p$ and $q$, $q \\ne 0$",
+         "$p = -3$, $q = 2$"
+        ]
+       ],
+       "y": "A rational number is a ratio of whole amounts. Its decimal ends or repeats."
+      }
+     ],
+     "ans": "For example, $-\\tfrac32$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "An irrational number between $4$ and $5$",
+     "sol": [
+      {
+       "p": "Roots of numbers that are not perfect squares are irrational. Square both ends to see which roots fit."
+      },
+      {
+       "w": "$\\sqrt{17}$",
+       "r": "$17$ is between $16$ and $25$, and it is not a perfect square.",
+       "m": "A1",
+       "rules": [
+        [
+         "Irrational number",
+         "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+         "the root of any whole number from $17$ to $24$ works"
+        ]
+       ],
+       "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
+      },
+      {
+       "k": "$\\sqrt{17} \\approx 4.123$, and its decimals do not end or repeat."
+      }
+     ],
+     "ans": "For example, $\\sqrt{17}$"
+    },
+    {
+     "label": "c",
+     "marks": 1,
+     "text": "An imaginary number whose square is $-9$",
+     "sol": [
+      {
+       "p": "No real number has a negative square, so $i$ must be part of the answer."
+      },
+      {
+       "w": "$3i$",
+       "r": "$(3i)^2 = 9i^2 = -9$",
+       "m": "A1",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "k": "$-3i$ also works, because $(-3i)^2 = 9i^2$."
+      }
+     ],
+     "ans": "$3i$ or $-3i$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f13",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Powers and unknowns",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Let $z = 3 - 2i$. Write $z^2 - 6z$ in the form $a + bi$.",
+     "sol": [
+      {
+       "p": "Work out the square and the multiple separately, then combine the real parts and the imaginary parts."
+      },
+      {
+       "w": "$z^2 = 9 - 12i + 4i^2 = 5 - 12i$",
+       "r": "Square the bracket and use $i^2 = -1$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 3$, $b = 2i$"
+        ],
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$4i^2 = -4$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$.\nThe number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "$z^2 - 6z = 5 - 12i - 18 + 12i = -13$",
+       "r": "Subtract $6z = 18 - 12i$. The imaginary parts cancel.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding complex numbers",
+         "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+         "real parts $5 - 18$, imaginary parts $-12 + 12$"
+        ]
+       ],
+       "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
+      },
+      {
+       "k": "Factor first instead: $z(z - 6)$ is $(3 - 2i)(-3 - 2i)$, which also gives $-9 - 4 = -13$."
+      }
+     ],
+     "ans": "$-13$, which is $-13 + 0i$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The real numbers $p$ and $q$ satisfy $p(1 + i) + q(2 - i) = 7 + i$. Find $p$ and $q$.",
+     "sol": [
+      {
+       "p": "Two complex numbers are equal only when both parts match. That gives two equations for two unknowns."
+      },
+      {
+       "w": "$p + 2q = 7$ and $p - q = 1$",
+       "r": "Compare the real parts, then the imaginary parts.",
+       "m": "M1",
+       "rules": [
+        [
+         "Equal complex numbers",
+         "$a + bi = c + di$ only when $a = c$ and $b = d$",
+         "real part $7$, imaginary part $1$"
+        ]
+       ],
+       "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
+      },
+      {
+       "w": "$3q = 6$, so $q = 2$ and $p = 3$",
+       "r": "Subtract the second equation from the first.",
+       "m": "A1"
+      },
+      {
+       "k": "With these values the left side is $3 + 3i$ plus $4 - 2i$, which is $7 + i$."
+      }
+     ],
+     "ans": "$p = 3$, $q = 2$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f14",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve, then measure",
+   "stem": "The complex number $z$ satisfies $(2 + i)z = 9 - 3i$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write $z$ in the form $a + bi$.",
+     "sol": [
+      {
+       "p": "Get $z$ alone by dividing. Then make the bottom real with the conjugate."
+      },
+      {
+       "w": "$z = \\dfrac{9 - 3i}{2 + i} \\cdot \\dfrac{2 - i}{2 - i}$",
+       "r": "Divide by $2 + i$, then multiply the top and bottom by its conjugate.",
+       "m": "M1",
+       "rules": [
+        [
+         "Complex conjugate",
+         "the conjugate of $a + bi$ is $a - bi$",
+         "the conjugate of $2 + i$ is $2 - i$"
+        ]
+       ],
+       "y": "The pair are mirror images in the real axis, so only the imaginary part changes sign."
+      },
+      {
+       "w": "$= \\dfrac{18 - 9i - 6i + 3i^2}{4 + 1} = \\dfrac{15 - 15i}{5}$",
+       "r": "Multiply out and use $i^2 = -1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = 2$, $b = 1$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "$= 3 - 3i$",
+       "r": "Divide both parts by $5$.",
+       "m": "A1"
+      },
+      {
+       "k": "Multiply the answer by $2 + i$: the products $6$, $-6i$, $3i$ and $3$ add to $9 - 3i$."
+      }
+     ],
+     "ans": "$3 - 3i$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $|z|$ in simplest form.",
+     "sol": [
+      {
+       "p": "There is no need for the answer to part (a). The modulus of a quotient is the quotient of the moduli."
+      },
+      {
+       "h": "Method 1: From the equation"
+      },
+      {
+       "w": "$|z| = \\dfrac{|9 - 3i|}{|2 + i|} = \\dfrac{\\sqrt{90}}{\\sqrt5}$",
+       "r": "Find the modulus of each number.",
+       "m": "M1",
+       "rules": [
+        [
+         "Modulus of a quotient",
+         "$\\left|\\dfrac{z}{w}\\right| = \\dfrac{|z|}{|w|}$",
+         "$9 - 3i$ over $2 + i$"
+        ],
+        [
+         "Modulus",
+         "$|a + bi| = \\sqrt{a^2 + b^2}$",
+         "$81 + 9 = 90$ and $4 + 1 = 5$"
+        ]
+       ],
+       "y": "Since $\\dfrac zw \\times w = z$ and sizes multiply, $\\left|\\dfrac zw\\right| \\times |w| = |z|$.\nIt is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
+      },
+      {
+       "w": "$= \\sqrt{18} = 3\\sqrt2$",
+       "r": "Divide under one root and take out $\\sqrt9$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: From $z = 3 - 3i$"
+      },
+      {
+       "w": "$|z| = \\sqrt{3^2 + (-3)^2} = \\sqrt{18}$",
+       "r": "Square the two parts and add.",
+       "m": "M1",
+       "rules": [
+        [
+         "Modulus",
+         "$|a + bi| = \\sqrt{a^2 + b^2}$",
+         "$a = 3$, $b = -3$"
+        ]
+       ],
+       "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
+      },
+      {
+       "w": "$= 3\\sqrt2$",
+       "r": "Use $18 = 9 \\times 2$.",
+       "m": "A1"
+      },
+      {
+       "k": "$3\\sqrt2 \\approx 4.24$, a little more than $3$, the size of each part."
+      }
+     ],
+     "ans": "$3\\sqrt2$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f15",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Can the ball reach it?",
+   "stem": "The height of a ball is $h = 20t - 5t^2$ meters after $t$ seconds.",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "Solve $20t - 5t^2 = 25$ in the form $a + bi$. What does your answer say about the ball?",
+     "sol": [
+      {
+       "p": "Set the equation up with $0$ on one side. The kind of solutions will tell you whether the height is reached."
+      },
+      {
+       "w": "$t^2 - 4t + 5 = 0$",
+       "r": "Move all the terms to one side and divide by $5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = \\dfrac{4 \\pm \\sqrt{16 - 20}}{2} = \\dfrac{4 \\pm 2i}{2}$",
+       "r": "Substitute into the formula, with $\\sqrt{-4} = 2i$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -4$, $c = 5$"
+        ],
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$k = 4$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$.\nThe number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "$t = 2 \\pm i$",
+       "r": "Divide both terms by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "No real time gives $25$ m, so the ball never reaches that height",
+       "r": "A time must be a real number.",
+       "m": "R1"
+      },
+      {
+       "f": "[[plot 0 5 0 30 | fn 20x-5x^2 ; 0 4 | dash 0,25 | pt 2,20 s (2, 20) | xl t (s) | yl h (m)]]",
+       "c": ""
+      },
+      {
+       "k": "The greatest height is at $t = 2$: $40 - 20 = 20$ m, which is less than $25$ m."
+      }
+     ],
+     "ans": "$t = 2 \\pm i$; the ball never reaches $25$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f16",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Roots and a least value",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "A parabola with real coefficients has the roots $4 \\pm 3i$, and its least value is $18$. Find its equation in the form $y = ax^2 + bx + c$.",
+     "sol": [
+      {
+       "p": "The roots fix everything except the stretch. The least value is at the vertex, which is halfway between the roots."
+      },
+      {
+       "w": "$(x - 4)^2 + 9 = x^2 - 8x + 25$",
+       "r": "Build the quadratic with these roots: $x - 4 = \\pm 3i$, so $(x - 4)^2 = -9$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$(3i)^2 = -9$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "$y = a\\left((x - 4)^2 + 9\\right)$ has its vertex at $(4, 9a)$",
+       "r": "Put the stretch in front. The square is $0$ at $x = 4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = 4$, $k = 9a$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "w": "$9a = 18$, so $a = 2$",
+       "r": "Use the least value.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 2x^2 - 16x + 50$",
+       "r": "Multiply $x^2 - 8x + 25$ by $2$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 9 -5 50 | fn 2x^2-16x+50 | pt 4,18 s (4, 18)]]",
+       "c": ""
+      },
+      {
+       "k": "The sum of the roots is $\\tfrac{16}{2} = 8$ and the product is $\\tfrac{50}{2} = 25 = 4^2 + 3^2$."
+      }
+     ],
+     "ans": "$y = 2x^2 - 16x + 50$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f17",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A cold night",
+   "stem": "The temperature on a mountain is modeled by $T = 0.5(x - 6)^2 - 8$, where $T$ is in °C and $x$ is the number of hours after midnight, for $0 \\le x \\le 12$.\n\n[[plot 0 13 -10 12 | fn 0.5(x-6)^2-8 ; 0 12 | xl x (hours) | yl T (°C) | step 2 5]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the two times when the temperature is $0$ °C.",
+     "sol": [
+      {
+       "p": "These are the $x$-intercepts of the graph. The equation is already a square and a number, so undo it."
+      },
+      {
+       "w": "$0.5(x - 6)^2 = 8$, so $(x - 6)^2 = 16$",
+       "r": "Set $T = 0$, add $8$, then multiply by $2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "$T = 0$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+      },
+      {
+       "w": "$x = 6 \\pm 4$, so $x = 2$ and $x = 10$",
+       "r": "Take both square roots. The times are 2 a.m. and 10 a.m.",
+       "m": "A1"
+      },
+      {
+       "k": "On the graph the curve crosses the $x$-axis at $2$ and at $10$, the same distance from $6$."
+      }
+     ],
+     "ans": "$x = 2$ (2 a.m.) and $x = 10$ (10 a.m.)"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Describe how $y = 0.5x^2$ is moved to give this graph, and state the lowest temperature.",
+     "sol": [
+      {
+       "p": "The stretch is the same, so only shifts are needed. The vertex moves with them."
+      },
+      {
+       "w": "Right $6$ and down $8$",
+       "r": "Read the numbers inside and outside the square.",
+       "m": "A1",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "$(0, 0) \\to (6, -8)$"
+        ]
+       ],
+       "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+      },
+      {
+       "w": "The lowest temperature is $-8$ °C",
+       "r": "The vertex is the lowest point of a parabola that opens upward.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = 6$, $k = -8$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "Any other time adds a positive number to $-8$, because a square is not negative."
+      }
+     ],
+     "ans": "Right $6$ and down $8$; $-8$ °C"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "For which values of $x$ is the temperature at most $-3.5$ °C?",
+     "sol": [
+      {
+       "p": "\"At most\" means that the graph is at or below a horizontal line. Find where they meet, then choose inside or outside."
+      },
+      {
+       "w": "$0.5(x - 6)^2 - 8 \\le -3.5$, so $(x - 6)^2 \\le 9$",
+       "r": "Add $8$ and multiply by $2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "at most means $\\le$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+      },
+      {
+       "w": "The ends are $x = 6 \\pm 3$, which are $3$ and $9$",
+       "r": "Solve the matching equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$3 \\le x \\le 9$",
+       "r": "The graph opens upward, so it is below the line between the ends.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sign of a quadratic",
+         "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+         "zeros $3$ and $9$"
+        ]
+       ],
+       "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+      },
+      {
+       "k": "At $x = 6$, inside, the temperature is $-8$. At $x = 10$, outside, it is $0$, which is too warm."
+      }
+     ],
+     "ans": "$3 \\le x \\le 9$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "On the next night, every temperature comes $2$ hours later and is $3$ °C warmer. Write the equation for that night.",
+     "sol": [
+      {
+       "p": "\"Later\" changes the input and \"warmer\" changes the output. Move the vertex and keep the stretch."
+      },
+      {
+       "w": "The vertex moves from $(6, -8)$ to $(8, -5)$",
+       "r": "Add $2$ to the time and $3$ to the temperature.",
+       "m": "M1",
+       "rules": [
+        [
+         "Translation rule",
+         "$(x, y) \\to (x + a, y + b)$, where $a$ is the move across and $b$ the move up",
+         "right $2$, up $3$"
+        ]
+       ],
+       "y": "Every point moves $a$ units across and $b$ units up, so the shape, the size and the way it faces all stay the same."
+      },
+      {
+       "w": "$T = 0.5(x - 8)^2 - 5$",
+       "r": "Write the new vertex in the equation.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$a = 0.5$, $h = 8$, $k = -5$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "On the first night $T = 0$ at $x = 10$. The new equation gives $0.5 \\times 16 - 5 = 3$ at $x = 12$."
+      }
+     ],
+     "ans": "$T = 0.5(x - 8)^2 - 5$"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    1,
+    5,
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f18",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A missing coefficient",
+   "stem": "Let $f(x) = 2x^2 + bx + 8$, where $b$ is real.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "For which values of $b$ does $f(x) = 0$ have exactly one real solution?",
+     "sol": [
+      {
+       "p": "\"Exactly one\" is a condition on the discriminant. The unknown is squared there, so expect two values."
+      },
+      {
+       "w": "$b^2 - 4(2)(8) = 0$",
+       "r": "Set the discriminant equal to $0$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 2$, $c = 8$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "w": "$b^2 = 64$, so $b = \\pm 8$",
+       "r": "Take both square roots.",
+       "m": "A1"
+      },
+      {
+       "k": "For $b = 8$: $2x^2 + 8x + 8 = 2(x + 2)^2$. For $b = -8$ it is $2(x - 2)^2$. Each has one zero."
+      }
+     ],
+     "ans": "$b = 8$ or $b = -8$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $f(x)$ in vertex form when $b = -12$.",
+     "sol": [
+      {
+       "p": "Take the $2$ out of the first two terms, then complete the square inside the bracket."
+      },
+      {
+       "w": "$2(x^2 - 6x) + 8 = 2(x^2 - 6x + 9) + 8 - 18$",
+       "r": "Add $9$ inside. That adds $18$, so subtract $18$ outside.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "half of $-6$ is $-3$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "w": "$= 2(x - 3)^2 - 10$",
+       "r": "Write the square and add the numbers.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = 3$, $k = -10$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "Put $x = 0$ into the answer: $2 \\times 9 - 10 = 8$, the constant term."
+      }
+     ],
+     "ans": "$2(x - 3)^2 - 10$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Solve $f(x) = 0$ exactly when $b = -12$.",
+     "sol": [
+      {
+       "p": "Every coefficient of $2x^2 - 12x + 8$ is even. Make the numbers smaller before using the formula."
+      },
+      {
+       "w": "$x^2 - 6x + 4 = 0$, so $x = \\dfrac{6 \\pm \\sqrt{36 - 16}}{2}$",
+       "r": "Divide by $2$, then substitute.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -6$, $c = 4$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "$x = 3 \\pm \\sqrt5$",
+       "r": "Use $\\sqrt{20} = 2\\sqrt5$ and divide both terms by $2$.",
+       "m": "A1"
+      },
+      {
+       "k": "The sum of the solutions is $6$ and the product is $9 - 5 = 4$, as in $x^2 - 6x + 4$."
+      }
+     ],
+     "ans": "$x = 3 \\pm \\sqrt5$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "The line $y = mx$ meets the graph of $y = 2x^2 - 12x + 8$ at exactly one point. Find the possible values of $m$.",
+     "sol": [
+      {
+       "p": "Set the two expressions equal. One meeting point means that the new quadratic has one solution."
+      },
+      {
+       "w": "$2x^2 - (12 + m)x + 8 = 0$",
+       "r": "Set $2x^2 - 12x + 8 = mx$ and collect the terms with $x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$2x^2 - 12x + 8 = mx$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$(12 + m)^2 - 64 = 0$",
+       "r": "Set the discriminant equal to $0$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 2$, $b = -(12 + m)$, $c = 8$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "w": "$12 + m = \\pm 8$, so $m = -4$ or $m = -20$",
+       "r": "Take both roots, then subtract $12$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -4 7 -45 45 | noyt | fn 2x^2-12x+8 | fn -4x | fn -20x ; -2.2 2.2 | pt 2,-8 ne | pt -2,40 ne]]",
+       "c": ""
+      },
+      {
+       "k": "For $m = -4$: $2x^2 - 8x + 8 = 2(x - 2)^2$, one solution. For $m = -20$: $2x^2 + 8x + 8 = 2(x + 2)^2$."
+      }
+     ],
+     "ans": "$m = -4$ or $m = -20$"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    3,
+    4,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "a1-b-s-f19",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Price, revenue and profit",
+   "stem": "A workshop sells $x$ chairs a week when the price of each chair is $60 - 2x$ dollars. The graph shows this price. A rectangle is drawn under it.\n\n[[plot 0 34 0 70 | fn 60-2x ; 0 30 | box 0 10 40 | pt 10,40 ne (x, 60 − 2x) | xl x (chairs) | yl price (dollars) | step 5 10]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Explain why the area of the rectangle is the weekly revenue, and write the revenue $R(x)$.",
+     "sol": [
+      {
+       "p": "Look at what each side of the rectangle measures, then multiply."
+      },
+      {
+       "w": "The width is the number of chairs and the height is the price of each, so the area is chairs times price",
+       "r": "Name each side in the context.",
+       "m": "R1",
+       "rules": [
+        [
+         "Revenue",
+         "revenue $=$ price $\\times$ number sold",
+         "$x$ chairs at $60 - 2x$ dollars"
+        ]
+       ],
+       "y": "Every item sold brings in the price once."
+      },
+      {
+       "w": "$R(x) = x(60 - 2x) = 60x - 2x^2$",
+       "r": "Multiply the two sides.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = x$, $w = 60 - 2x$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "k": "For $x = 10$ the price is $40$ dollars, and $R(10) = 600 - 200 = 400 = 10 \\times 40$."
+      }
+     ],
+     "ans": "$R(x) = 60x - 2x^2$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the greatest weekly revenue and the price that gives it.",
+     "sol": [
+      {
+       "p": "The revenue is a parabola that opens downward. Its vertex gives the number of chairs, not yet the price."
+      },
+      {
+       "w": "$x = -\\dfrac{60}{2(-2)} = 15$",
+       "r": "Find the axis of symmetry of $60x - 2x^2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -2$, $b = 60$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$900 - 450 = 450$ dollars",
+       "r": "Put $x = 15$ into the revenue.",
+       "m": "A1"
+      },
+      {
+       "w": "The price is $60 - 2(15) = 30$ dollars",
+       "r": "Go back to the price for $15$ chairs.",
+       "m": "A1"
+      },
+      {
+       "k": "$15 \\times 30 = 450$. With $14$ or $16$ chairs the revenue is $448$ dollars, a little less."
+      }
+     ],
+     "ans": "$450$ dollars, at a price of $30$ dollars"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "The weekly cost of making $x$ chairs is $12x + 160$ dollars. For which numbers of chairs is the revenue equal to the cost?",
+     "sol": [
+      {
+       "p": "Equal revenue and cost means that two graphs meet. Set the two expressions equal."
+      },
+      {
+       "w": "$60x - 2x^2 = 12x + 160$",
+       "r": "Use the revenue $x(60 - 2x)$ and the given cost.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "revenue and cost"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$x^2 - 24x + 80 = 0$",
+       "r": "Collect the terms on one side and divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$(x - 4)(x - 20) = 0$, so $x = 4$ or $x = 20$",
+       "r": "Factor. Both values are possible numbers of chairs.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 4 = 0$ or $x - 20 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "For $4$ chairs both are $208$ dollars. For $20$ chairs both are $400$ dollars."
+      }
+     ],
+     "ans": "$4$ chairs and $20$ chairs"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "Find the greatest weekly profit. Profit is revenue minus cost.",
+     "sol": [
+      {
+       "p": "On a graph the profit is the vertical distance from the cost line up to the revenue curve."
+      },
+      {
+       "w": "$(60x - 2x^2) - (12x + 160) = -2x^2 + 48x - 160$",
+       "r": "Subtract the whole cost, in a bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertical distance",
+         "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+         "upper $60x - 2x^2$, lower $12x + 160$"
+        ]
+       ],
+       "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
+      },
+      {
+       "w": "$x = -\\dfrac{48}{2(-2)} = 12$",
+       "r": "Find the axis of symmetry of the profit.",
+       "m": "A1",
+       "rules": [
+        [
+         "Axis of symmetry",
+         "$x = -\\dfrac{b}{2a}$",
+         "$a = -2$, $b = 48$"
+        ]
+       ],
+       "y": "The two roots in the quadratic formula sit equally far on each side of $x = -\\dfrac{b}{2a}$."
+      },
+      {
+       "w": "$-288 + 576 - 160 = 128$ dollars",
+       "r": "Put in $x = 12$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot 0 30 0 550 | fn 60x-2x^2 ; 0 30 | fn 12x+160 ; 0 28 | seg 12,304 12,432 cc | tag 12,365 e 128 | xl x (chairs) | yl dollars | step 5 100]]",
+       "c": ""
+      },
+      {
+       "k": "The revenue is $432$ and the cost is $304$, a difference of $128$. And $12$ is halfway between $4$ and $20$."
+      }
+     ],
+     "ans": "$128$ dollars, with $12$ chairs"
+    }
+   ],
+   "marks": 11,
+   "pages": [
+    8,
+    9,
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "a1-b-s-f20",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "One root, many uses",
+   "stem": "Let $z = 1 + 3i$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Show that $z$ is a solution of $x^2 - 2x + 10 = 0$.",
+     "sol": [
+      {
+       "p": "Put the number into the left side and see whether it becomes $0$. Do the square first."
+      },
+      {
+       "w": "$z^2 = 1 + 6i + 9i^2 = -8 + 6i$",
+       "r": "Square the bracket and use $i^2 = -1$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 1$, $b = 3i$"
+        ],
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$9i^2 = -9$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$.\nThe number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "$-8 + 6i - 2 - 6i + 10$",
+       "r": "Subtract $2z = 2 + 6i$ and add $10$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding complex numbers",
+         "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+         "real parts $-8 - 2 + 10$, imaginary parts $6 - 6$"
+        ]
+       ],
+       "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
+      },
+      {
+       "w": "$= 0$, so $z$ is a solution",
+       "r": "The left side equals the right side.",
+       "m": "AG"
+      },
+      {
+       "k": "The formula gives $\\dfrac{2 \\pm \\sqrt{4 - 40}}{2} = 1 \\pm 3i$."
+      }
+     ],
+     "ans": "$z^2 - 2z + 10 = 0$, as required"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write down the other solution of $x^2 - 2x + 10 = 0$, and find $|z|$.",
+     "sol": [
+      {
+       "p": "The coefficients are real, so the second solution needs no new working."
+      },
+      {
+       "w": "The other solution is $1 - 3i$",
+       "r": "Change the sign of the imaginary part.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$1 + 3i$ and $1 - 3i$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "w": "$|z| = \\sqrt{1^2 + 3^2} = \\sqrt{10}$",
+       "r": "Square the two parts and add.",
+       "m": "A1",
+       "rules": [
+        [
+         "Modulus",
+         "$|a + bi| = \\sqrt{a^2 + b^2}$",
+         "$a = 1$, $b = 3$"
+        ]
+       ],
+       "y": "It is the distance from $0$ to the point $(a, b)$, by the Pythagorean theorem."
+      },
+      {
+       "k": "The product of the solutions is the constant term, $10$, and it is also $|z|^2$."
+      }
+     ],
+     "ans": "$1 - 3i$, and $|z| = \\sqrt{10}$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Write $\\dfrac{7 + i}{z}$ in the form $a + bi$.",
+     "sol": [
+      {
+       "p": "The bottom is $1 + 3i$. Multiply by its conjugate, so that the bottom becomes a real number."
+      },
+      {
+       "w": "$\\dfrac{7 + i}{1 + 3i} \\cdot \\dfrac{1 - 3i}{1 - 3i}$",
+       "r": "Multiply the top and bottom by $1 - 3i$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Complex conjugate",
+         "the conjugate of $a + bi$ is $a - bi$",
+         "the conjugate of $1 + 3i$ is $1 - 3i$"
+        ]
+       ],
+       "y": "The pair are mirror images in the real axis, so only the imaginary part changes sign."
+      },
+      {
+       "w": "$= \\dfrac{7 - 21i + i - 3i^2}{1 + 9} = \\dfrac{10 - 20i}{10}$",
+       "r": "Expand and use $-3i^2 = 3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = 1$, $b = 3$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "$= 1 - 2i$",
+       "r": "Divide both parts by $10$.",
+       "m": "A1"
+      },
+      {
+       "k": "Undo the division: $1 - 2i$ times $z$ gives $1 + 3i - 2i + 6$, which is $7 + i$."
+      }
+     ],
+     "ans": "$1 - 2i$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "A parabola with real coefficients has $z$ as a root, and its vertex is $(1, -18)$. Find its equation.",
+     "sol": [
+      {
+       "p": "The roots give $x^2 - 2x + 10$ up to a factor. The vertex decides the factor."
+      },
+      {
+       "w": "$1 - 2 + 10 = 9$, and $\\dfrac{-18}{9} = -2$",
+       "r": "Find the height of $x^2 - 2x + 10$ at $x = 1$, then compare it with $-18$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Stretching a graph",
+         "$y = a\\,f(x)$: $|a| > 1$ stretches it, $0 < |a| < 1$ flattens it",
+         "the factor is $-2$"
+        ]
+       ],
+       "y": "Every height is multiplied by $a$ while the inputs stay where they are."
+      },
+      {
+       "w": "$y = -2(x^2 - 2x + 10) = -2x^2 + 4x - 20$",
+       "r": "Multiply all three terms by $-2$.",
+       "m": "A1"
+      },
+      {
+       "k": "In vertex form it is $-2(x - 1)^2 - 18$. It opens downward from below the axis, so it has no real zeros."
+      }
+     ],
+     "ans": "$y = -2x^2 + 4x - 20$"
     }
    ],
    "marks": 10,

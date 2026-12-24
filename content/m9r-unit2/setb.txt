@@ -1,0 +1,385 @@
+@@mcq 1 | Key idea
+The relation $\{(1, 5), (2, 3), (2, 8), (4, 5)\}$ is not a function. Which point can you remove to make it a function?
+* $(2, 8)$ :: Then every input appears once.
+- $(1, 5)$ :: The input $2$ still has two outputs. ::: Looked at the output $5$, which appears twice. Outputs may repeat.
+- $(4, 5)$ :: The input $2$ still has two outputs. ::: Looked at the output $5$, which appears twice. Only a repeated input breaks the rule.
+- It cannot be made a function :: Look for the input that repeats. ::: One input causes the problem, so removing one of its two points is enough.
+~plan Something breaks the rule for a function here. Look down the $x$-values for the one that causes it.
+>> The input $2$ goes to $3$ and to $8$ || Find the input that has two outputs.
+~rule Function | the input $2$ has two outputs
+>> $\{(1, 5), (2, 3), (4, 5)\}$ || Remove one of the two points with $x = 2$.
+~check The inputs left are $1$, $2$ and $4$, each used once.
+?? len({1,2,4})==3
+@@mcq 2 | Key idea
+For which function is $f(x + 1) = 2x + 5$?
+* $f(x) = 2x + 3$ :: $2(x + 1) + 3 = 2x + 5$.
+- $f(x) = 2x + 4$ :: Work out $f(x + 1)$ for this function. ::: Subtracted $1$ from the constant. The $1$ is inside the bracket, so the $2$ multiplies it.
+- $f(x) = 2x + 5$ :: Here the input is $x$, not $x + 1$. ::: Kept the same expression, but a different input should change it.
+- $f(x) = 2x + 7$ :: Work out $f(x + 1)$ for this function. ::: Found the expression for the next input again, instead of going back.
+~plan Each option can be tested: put $x + 1$ where $x$ stands and compare with the target.
+>> $f(x + 1) = 2(x + 1) + 3$ || Test $f(x) = 2x + 3$ by replacing $x$ with $x + 1$.
+~rule Function notation | the input is $x + 1$
+>> $= 2x + 2 + 3 = 2x + 5$ || Expand the bracket and add the constants.
+~rule Distributive property | $2$ multiplies $x + 1$
+~check Use one number: for $x = 0$ the target is $5$, and $f(1) = 2 + 3 = 5$.
+?? expand(2*(x+1)+3-2*x-5)==0
+@@mcq 3 | Key idea
+The range of $f(x) = 4 - x$ is $\{1, 3, 6\}$. What is its domain?
+* $\{-2, 1, 3\}$ :: $f(-2) = 6$, $f(1) = 3$ and $f(3) = 1$.
+- $\{1, 3, 6\}$ :: Those are the outputs. ::: Repeated the range. The domain holds the inputs.
+- $\{-2, 1, 4\}$ :: Work out $f(4)$. ::: Two of these are right, but $f(4) = 0$, which is not in the range.
+- $\{-3, -1, 2\}$ :: Work out $f(-3)$. ::: Subtracted the wrong way round, output minus $4$, so every sign is changed.
+~plan The outputs are known, so work backwards: set the rule equal to each number in the range.
+>> $4 - x = 1$, $4 - x = 3$ and $4 - x = 6$ || Write one equation for each output.
+~rule Domain and range | the range gives the outputs, and the domain is wanted
+>> $x = 3$, $x = 1$ and $x = -2$ || Solve each one: $x$ is $4$ minus the output.
+~check Three different outputs of a line need three different inputs, and there are three.
+?? sorted([4-1,4-3,4-6])==[-2,1,3]
+@@mcq 4 | Conclusion
+Which pair of points lies on a line with slope $0$?
+* $(3, -2)$ and $(8, -2)$ :: The height does not change.
+- $(-2, 3)$ and $(-2, 8)$ :: Work out the run. ::: The run is $0$ here, so this line is vertical and its slope is undefined.
+- $(3, -3)$ and $(8, -8)$ :: Work out the rise. ::: The rise is $-5$ and the run is $5$, so the slope is $-1$.
+- $(0, 0)$ and $(5, 5)$ :: Passing through the origin does not make a slope zero. ::: This line rises $5$ for $5$ across, so its slope is $1$.
+~plan A fraction is $0$ when its top is $0$. For slope, the top is the change in $y$.
+>> $m = \dfrac{-2 - (-2)}{8 - 3} = \dfrac{0}{5} = 0$ || Find the slope through $(3, -2)$ and $(8, -2)$.
+~rule Slope | the rise is $0$ and the run is $5$
+~check Both points are at height $-2$, so the line through them is horizontal.
+?? R(-2+2,8-3)==0
+@@mcq 6 | Key idea
+Which line has the intercepts $(6, 0)$ and $(0, -4)$?
+* $2x - 3y = 12$ :: Both points make it true.
+- $2x + 3y = 12$ :: Test $(0, -4)$. ::: Its $y$-intercept is $(0, 4)$. The sign of the $y$-term is wrong.
+- $3x - 2y = 12$ :: Test $(6, 0)$. ::: The coefficients are swapped, so the intercepts are $(4, 0)$ and $(0, -6)$.
+- $6x - 4y = 0$ :: Test $(6, 0)$. ::: Used the intercepts as coefficients. This line goes through the origin.
+~plan You do not need to draw the lines. A point is on a line when it makes the equation true, so test both points.
+>> $2(6) - 3(0) = 12$ || Test $(6, 0)$ in $2x - 3y = 12$.
+~rule Point on a line | $x = 6$, $y = 0$
+>> $2(0) - 3(-4) = 12$ || Test $(0, -4)$ in the same equation.
+~rule Intercepts | $y = 0$ at the first point and $x = 0$ at the second
+~check In the form $y = \tfrac23x - 4$ the line starts at $-4$ and climbs $4$ in $6$ steps, so it reaches $0$ at $x = 6$.
+?? 2*6-3*0==12 and 2*0-3*(-4)==12
+@@mcq 8 | Key idea
+Line $p$ passes through $(0, 1)$ and $(3, 7)$. Which line is parallel to $p$?
+* $y = 2x - 5$ :: Both slopes are $2$.
+- $y = -\dfrac{1}{2}x + 1$ :: Compare the slopes. ::: This slope makes a right angle with $p$, because $2 \times \left(-\tfrac12\right) = -1$.
+- $y = \dfrac{1}{2}x - 5$ :: Slope is rise over run. ::: Divided the run by the rise when finding the slope of $p$.
+- $y = 6x + 1$ :: The rise of $6$ happens over $3$ steps. ::: Used the rise, $6$, as the slope and forgot to divide by the run.
+~plan Parallel is about slope only, so find the slope of $p$ first and ignore the intercepts.
+>> $m = \dfrac{7 - 1}{3 - 0} = 2$ || Find the slope of $p$.
+~rule Slope | $(x_1, y_1) = (0, 1)$ and $(x_2, y_2) = (3, 7)$
+>> $y = 2x - 5$ also has slope $2$ || Look for the same slope.
+~rule Parallel lines | $m_1 = 2$ and $m_2 = 2$
+~check The two lines have the $y$-intercepts $1$ and $-5$, so they are different lines that never meet.
+?? R(7-1,3)==2
+@@mcq 9 | Key idea
+Which point is $5$ units from $(1, 2)$?
+* $(-2, 6)$ :: The changes are $-3$ and $4$, and $\sqrt{9 + 16} = 5$.
+- $(6, 7)$ :: Use the distance formula. ::: Moved $5$ across and $5$ up. The straight distance is $\sqrt{50}$, about $7.07$.
+- $(3, 5)$ :: The two changes are not added. ::: The changes $2$ and $3$ add to $5$, but the straight distance is $\sqrt{13}$.
+- $(5, 3)$ :: The two changes are not added. ::: The changes $4$ and $1$ add to $5$, but the straight distance is $\sqrt{17}$.
+~plan The changes in $x$ and $y$ are the legs of a right triangle, and the distance is its hypotenuse. Test that, not their sum.
+>> $d = \sqrt{(-2 - 1)^2 + (6 - 2)^2}$ || Let $d$ be the distance. Substitute $(1, 2)$ and $(-2, 6)$.
+~rule Distance formula | $(x_1, y_1) = (1, 2)$, $(x_2, y_2) = (-2, 6)$
+>> $= \sqrt{9 + 16} = \sqrt{25} = 5$ || Square the changes, add, then take the root.
+>> [[plot -4 4 0 8 | grid | seg 1,2 -2,6 cc | guide 1,2 -2,2 | guide -2,2 -2,6 | tag 1,2 e (1, 2) | tag -2,6 w (−2, 6) | name -0.2,4.6 d | tag -0.5,2 s 3 | tag -2,4 w 4]]
+~check The legs $3$ and $4$ belong to the well-known right triangle with sides $3$, $4$ and $5$.
+?? sqrt((-2-1)**2+(6-2)**2)==5
+@@mcq 10 | Key idea
+Which equation has this graph?
+
+[[plot -5 9 -7 5 | grid | abs -1,3,2 | pt 3,2 n (3, 2)]]
+
+* $y = -|x - 3| + 2$ :: It opens downward from $(3, 2)$.
+- $y = -|x + 3| + 2$ :: Find the $x$-value that makes the bars $0$. ::: This vertex is at $(-3, 2)$. The sign inside the bars is the opposite of the coordinate.
+- $y = |x - 3| + 2$ :: Look at which way the graph opens. ::: This has the right vertex but opens upward.
+- $y = -|x - 2| + 3$ :: Which coordinate belongs inside the bars? ::: Swapped the two coordinates of the vertex.
+~plan Read two things from the graph: the vertex and the direction it opens.
+>> The vertex is $(3, 2)$, so the ending is $|x - 3| + 2$ || Subtract the $x$-coordinate inside the bars and add the $y$-coordinate outside.
+~rule Absolute value graph | $h = 3$, $k = 2$
+>> $y = -|x - 3| + 2$ || Put a minus sign in front, because the graph falls $1$ for each step away from the vertex.
+~rule Reflection in the x-axis | the opening is turned downward
+~check At $x = 5$ the graph is at height $0$, and $-|5 - 3| + 2 = 0$.
+?? -Abs(5-3)+2==0
+@@frq 1 | On-level | Arrows and cars
+(a) [2] Does this mapping diagram show a function? Explain.
+
+[[map 1 2 3 | 4 5 | 1>4 1>5 2>5 3>4 | Input ; Output]]
+
+~plan Follow the arrows that leave each input. The arrows that arrive at an output do not matter.
+>> Two arrows leave the input $1$, to $4$ and to $5$ || Count the arrows from each input. || M1
+~rule Function | the input $1$ has two outputs
+>> It is not a function. || Give the conclusion with this reason. || R1
+~check Without the arrow from $1$ to $5$, each input would have one arrow, so that arrow is the problem.
+= No
+?? True
+(b) [2] A relation pairs each car in a parking lot with its number of doors. Is it always a function? Explain.
+~plan Decide what the input is, then ask if one input could ever have two different outputs.
+>> The input is a car, and the output is its number of doors || Name the input and the output. || M1
+>> Each car has exactly one number of doors, so it is a function. || Give the reason and the conclusion. || R1
+~rule Function | one car, one number of doors
+~check Many cars have $4$ doors, but that only repeats an output, which is allowed.
+= Yes
+?? True
+@@frq 2 | On-level | Filling a fish tank
+The depth of the water in a fish tank, in centimeters, after $t$ minutes is $D(t) = 15 + 2.5t$.
+(a) [2] Solve $D(t) = 40$ and explain what the answer means.
+~plan The number $40$ stands where the output is, so it is a depth. The time is what you are looking for.
+>> $15 + 2.5t = 40$, so $2.5t = 25$ || Write the rule equal to $40$. Subtract $15$. || M1
+~rule Function notation | the output is $40$ and the input is wanted
+>> $t = 10$. The water is $40$ cm deep after $10$ minutes. || Divide by $2.5$ and use the units. || A1
+~check In $10$ minutes the depth grows by $25$ cm, from $15$ cm to $40$ cm.
+= $t = 10$; the water is $40$ cm deep after $10$ minutes
+?? near(15+2.5*10,40)
+(b) [2] Find $D(12) - D(8)$ and explain what it means.
+~plan Each value is a depth at one time, so their difference tells how the depth changed between the two times.
+>> $D(12) - D(8) = 45 - 35 = 10$ || Put in $t = 12$ and $t = 8$, then subtract. || A1
+~rule Function notation | $D(12) = 15 + 30$ and $D(8) = 15 + 20$
+>> The water rises $10$ cm from minute $8$ to minute $12$. || Say what the difference measures. || R1
+~check The depth grows $2.5$ cm each minute, and $4 \times 2.5 = 10$.
+= $10$; the water rises $10$ cm between $8$ and $12$ minutes
+?? near((15+2.5*12)-(15+2.5*8),10)
+@@frq 3 | On-level | A curve with two ends
+(a) [3] The whole graph of a function is shown. Find its domain and its range.
+
+[[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | open -4,-0.5 | pt 3,-4 e (3, −4) | tag -1,4 n (−1, 4) | tag -4,-0.5 w (−4, −0.5)]]
+
+~plan Look across for the domain and up for the range. The ends give the domain, but the greatest height is not at an end.
+>> Domain: $(-4, 3]$ || Read across from the open circle at $x = -4$ to the closed point at $x = 3$. || A1
+~rule Domain and range | the inputs run from $-4$ to $3$
+>> The lowest height is $-4$ and the highest is $4$ || Look for the lowest and highest points of the whole graph. || M1
+>> Range: $[-4, 4]$ || Include both heights, because the graph reaches each of them. || A1
+~rule Interval notation | both $-4$ and $4$ are reached
+~check The height $-0.5$ at the open end is no problem for the range, because the curve passes that height again near $x = 2$.
+!> The range does not come from the two ends. The top of the curve is higher than both.
+= Domain $(-4, 3]$, range $[-4, 4]$
+?? -R(1,2)*(3+1)**2+4==-4
+@@frq 4 | On-level | Two trails
+The height of a trail, $y$ meters, depends on the distance walked across the map, $x$ meters. Trail $A$ is a line through $(200, 140)$ and $(800, 230)$. Trail $B$ is the line $3x - 25y = -2000$.
+(a) [2] Find the slope of trail $A$ and say what it means.
+~plan Two points are given, so compare the change in height with the change in distance.
+>> $m = \dfrac{230 - 140}{800 - 200} = \dfrac{90}{600} = 0.15$ || Substitute the two points. || A1
+~rule Slope | $(x_1, y_1) = (200, 140)$, $(x_2, y_2) = (800, 230)$
+>> The trail climbs $0.15$ m for each meter across. || Use the units: meters up for each meter across. || R1
+~check In $600$ m across, the climb is $600 \times 0.15 = 90$ m.
+= $0.15$; the trail rises $0.15$ m for every $1$ m across
+?? R(230-140,800-200)==R(15,100)
+(b) [3] Which trail is steeper?
+~plan The equation of $B$ hides its slope. Get $y$ alone, then compare the two slopes.
+>> $-25y = -3x - 2000$ || Subtract $3x$ from both sides. || M1
+>> $y = \dfrac{3}{25}x + 80$, so the slope of $B$ is $0.12$ || Divide every term by $-25$. || A1
+~rule Slope-intercept form | $m = \tfrac{3}{25} = 0.12$ and $b = 80$
+>> $0.15 > 0.12$, so trail $A$ is steeper || Compare the sizes of the slopes. || R1
+~rule Steepness of a line | $0.15$ and $0.12$
+~check Over $100$ m across, trail $A$ climbs $15$ m and trail $B$ climbs only $12$ m.
+= Trail $A$
+?? R(3,25)<R(15,100)
+@@frq 5 | On-level | From a graph to an equation
+The graph shows a line with two marked points.
+
+[[plot -5 7 -3 7 | grid | line -0.6667,3.3333 | pt -1,4 ne (−1, 4) | pt 2,2 ne (2, 2)]]
+
+(a) [2] Write the equation of the line in point-slope form.
+~plan Point-slope form needs one point and the slope. Count the slope from one marked point to the other.
+>> Slope: $\dfrac{2 - 4}{2 - (-1)} = -\dfrac{2}{3}$ || Go down $2$ and right $3$ from $(-1, 4)$ to $(2, 2)$. || M1
+~rule Slope | $(x_1, y_1) = (-1, 4)$, $(x_2, y_2) = (2, 2)$
+>> $y - 4 = -\dfrac{2}{3}(x + 1)$ || Put the slope and the point $(-1, 4)$ into the form. || A1
+~rule Point-slope form | $m = -\tfrac23$, $x_1 = -1$, $y_1 = 4$
+~check At $x = 2$ the right side is $-2$, so $y = 2$, the other marked point.
+!> Using the other point gives $y - 2 = -\dfrac{2}{3}(x - 2)$, which is the same line.
+= $y - 4 = -\dfrac{2}{3}(x + 1)$
+?? 4-R(2,3)*(2+1)==2
+(b) [2] Find the $x$-intercept of the line.
+~plan The line meets the $x$-axis where the height is $0$.
+>> $0 - 4 = -\dfrac{2}{3}(x + 1)$ || Put $y = 0$ into the equation. || M1
+~rule Intercepts | on the $x$-axis $y = 0$
+>> $x + 1 = 6$, so $x = 5$ || Multiply both sides by $-\tfrac32$, then subtract $1$. || A1
+~rule Scaling an equation | $-4 \times \left(-\tfrac32\right) = 6$
+~check From $(2, 2)$, one more move of right $3$ and down $2$ lands on $(5, 0)$.
+= $(5, 0)$
+?? 4-R(2,3)*(5+1)==0
+@@frq 6 | On-level | Intercepts and a missing coordinate
+A line has the equation $4x - 5y = -20$.
+(a) [2] Find both intercepts and draw the line.
+~plan In standard form each intercept takes one short step, and two points are enough to draw a line.
+>> $y = 0$ gives $x = -5$, and $x = 0$ gives $y = 4$ || Put each variable equal to $0$ in turn. || M1
+~rule Intercepts | $4x = -20$ and $-5y = -20$
+>> [[plot -8 4 -3 8 | grid | line 0.8,4 | pt -5,0 se (−5, 0) | pt 0,4 se (0, 4)]] || Draw the line through both intercepts. || A1
+~check The slope from the drawing is $\tfrac45$, and $y = \tfrac45x + 4$ has the same slope.
+= $(-5, 0)$ and $(0, 4)$
+?? 4*(-5)==-20 and -5*4==-20
+(b) [2] The point $(k, 8)$ is on the line. Find $k$.
+~plan The coordinates of a point on the line fit its equation, so put both of them in.
+>> $4k - 5(8) = -20$ || Substitute $x = k$ and $y = 8$. || M1
+~rule Point on a line | $x = k$, $y = 8$
+>> $4k = 20$, so $k = 5$ || Add $40$ to both sides, then divide by $4$. || A1
+~check From $(0, 4)$, going right $5$ at slope $\tfrac45$ climbs $4$, to height $8$.
+= $k = 5$
+?? 4*5-5*8==-20
+@@frq 7 | On-level | An intercept and a point
+A line has the $x$-intercept $6$ and passes through $(-2, 4)$.
+(a) [3] Find its equation in slope-intercept form.
+~plan An $x$-intercept is a point as well, so two points are known.
+>> $m = \dfrac{4 - 0}{-2 - 6} = -\dfrac{1}{2}$ || Use the points $(6, 0)$ and $(-2, 4)$. || M1
+~rule Slope | $(x_1, y_1) = (6, 0)$, $(x_2, y_2) = (-2, 4)$
+>> $0 = -\dfrac{1}{2}(6) + b$, so $b = 3$ || Put $(6, 0)$ into $y = mx + b$. || M1
+~rule Slope-intercept form | $m = -\tfrac12$, $x = 6$, $y = 0$
+>> $y = -\dfrac{1}{2}x + 3$ || Write the equation. || A1
+~check The other point fits too: $-\tfrac12(-2) + 3 = 4$.
+= $y = -\dfrac{1}{2}x + 3$
+?? -R(1,2)*(-2)+3==4 and -R(1,2)*6+3==0
+(b) [2] The point $(c, -5)$ is on this line. Find $c$.
+~plan The height is given and the $x$-value is missing, so put $-5$ in place of $y$ and solve.
+>> $-5 = -\dfrac{1}{2}c + 3$ || Substitute $x = c$ and $y = -5$. || M1
+~rule Point on a line | $x = c$, $y = -5$
+>> $-8 = -\dfrac{1}{2}c$, so $c = 16$ || Subtract $3$, then multiply both sides by $-2$. || A1
+~check From $(6, 0)$ to $(16, -5)$ the line goes right $10$ and down $5$, which is slope $-\tfrac12$.
+= $c = 16$
+?? -R(1,2)*16+3==-5
+@@frq 8 | On-level | Compare, then write
+Line $p$ is $y = \dfrac{2}{5}x + 1$, and line $q$ is $5x + 2y = 8$.
+(a) [2] Show that $p$ and $q$ are perpendicular.
+~plan Perpendicular lines are recognized by their slopes. The slope of $p$ can be read, and $q$ needs $y$ alone.
+>> $2y = -5x + 8$, so $y = -\dfrac{5}{2}x + 4$ || Subtract $5x$, then divide every term by $2$. || M1
+~rule Slope-intercept form | the slope of $q$ is $-\tfrac52$
+>> $\dfrac{2}{5} \times \left(-\dfrac{5}{2}\right) = -1$, so $p \perp q$ || Multiply the slopes. || A1
+~rule Perpendicular lines | $m_1 = \tfrac25$, $m_2 = -\tfrac52$
+~check The rise and run are swapped, $2$ over $5$ and $5$ over $2$, and one sign is different.
+= The product of the slopes is $-1$ (AG)
+?? R(2,5)*(-R(5,2))==-1
+(b) [3] Find the equation of the line parallel to $q$ through $(4, -3)$.
+~plan Parallel to $q$ means that the slope is copied. The point then fixes the height.
+>> Slope of $q$: $-\dfrac{5}{2}$, so $m = -\dfrac{5}{2}$ || Use the same slope as $5x + 2y = 8$, which is $y = -\tfrac52x + 4$. || M1
+~rule Parallel lines | $m_1 = m_2 = -\tfrac52$
+>> $-3 = -\dfrac{5}{2}(4) + b$ || Put $(4, -3)$ into $y = mx + b$. || M1
+~rule Slope-intercept form | $x = 4$, $y = -3$
+>> $b = 7$, so $y = -\dfrac{5}{2}x + 7$ || Add $10$ to both sides. || A1
+~check In the form of $q$ this is $5x + 2y = 14$, and $5(4) + 2(-3) = 14$.
+= $y = -\dfrac{5}{2}x + 7$
+?? -R(5,2)*4+7==-3
+@@frq 9 | On-level | A path with a fountain
+A straight path goes from $P(-5, 6)$ to $Q$. A fountain, $M(1, -2)$, is exactly in the middle of the path. The units are meters.
+
+[[plot -8 10 -12 8 | seg -5,6 1,-2 cc | pt -5,6 ne P(−5, 6) | pt 1,-2 ne M(1, −2) | step 2 2]]
+
+(a) [2] Find the coordinates of $Q$.
+~plan From $P$ to $M$ is half of the path, so the same move again leads from $M$ to $Q$.
+>> From $P$ to $M$: right $6$ and down $8$ || Subtract the coordinates of $P$ from those of $M$. || M1
+>> $Q = (1 + 6, -2 - 8) = (7, -10)$ || Make the same move from $M$. || A1
+~rule Midpoint formula | $M = (1, -2)$ is the mean of $P$ and $Q$
+~check The means are $\dfrac{-5 + 7}{2} = 1$ and $\dfrac{6 + (-10)}{2} = -2$.
+= $Q(7, -10)$
+?? (R(-5+7,2),R(6-10,2))==(1,-2)
+(b) [3] Find the length of the whole path.
+~plan It is enough to measure the half from $P$ to $M$ and double it.
+>> $PM = \sqrt{(1 - (-5))^2 + (-2 - 6)^2}$ || Substitute $P$ and $M$. || M1
+~rule Distance formula | $(x_1, y_1) = (-5, 6)$, $(x_2, y_2) = (1, -2)$
+>> $PM = \sqrt{36 + 64} = 10$ || Square, add and take the root. || A1
+>> $2 \times 10 = 20$ m || Double it, because $M$ is the middle. || A1
+>> [[plot -8 10 -12 8 | seg -5,6 7,-10 cc | pt -5,6 ne P(−5, 6) | pt 1,-2 ne M(1, −2) | pt 7,-10 ne Q(7, −10) | step 2 2]]
+~check Directly from $P$ to $Q$ the changes are $12$ and $-16$, and $\sqrt{144 + 256} = 20$.
+= $20$ m
+?? sqrt(12**2+16**2)==20
+@@frq 10 | On-level | Find the stretch
+The graph of $y = a|x + 2| + 3$ passes through $(0, -1)$.
+
+[[plot -7 3 -6 5 | grid | abs -2,-2,3 | pt 0,-1 e (0, −1)]]
+
+(a) [2] Find $a$.
+~plan The point must fit the equation, and then $a$ is the only letter left.
+>> $-1 = a|0 + 2| + 3$ || Substitute $x = 0$ and $y = -1$. || M1
+~rule Absolute value graph | $h = -2$, $k = 3$
+>> $2a = -4$, so $a = -2$ || Subtract $3$, then divide by $2$. || A1
+~check The graph falls $4$ in the $2$ steps from the vertex to $(0, -1)$, which is $2$ for each step.
+= $a = -2$
+?? -2*Abs(0+2)+3==-1
+(b) [3] Find the $x$-intercepts of the graph of $y = -2|x + 2| + 3$.
+~plan Put $y = 0$ and get the bars alone. The graph shows that there are two answers, one on each side of the vertex.
+>> $2|x + 2| = 3$, so $|x + 2| = \dfrac{3}{2}$ || Put $y = 0$, add $2|x + 2|$ to both sides, then divide by $2$. || M1
+>> $x + 2 = \dfrac{3}{2}$ gives $x = -\dfrac{1}{2}$ || Solve the positive case. || A1
+~rule Absolute value equation | $A = x + 2$, $k = \tfrac32$
+>> $x + 2 = -\dfrac{3}{2}$ gives $x = -\dfrac{7}{2}$ || Solve the negative case. || A1
+~check Halfway between the two answers is $-2$, the line of symmetry of the graph.
+= $\left(-\dfrac{1}{2}, 0\right)$ and $\left(-\dfrac{7}{2}, 0\right)$
+?? solve(-2*Abs(k+2)+3,k)==[-R(7,2),-R(1,2)]
+@@frq 4,7,8,9 | Multistage | A right triangle on a grid
+A triangle has the corners $A(-3, 1)$, $B(5, 5)$ and $C(7, 1)$.
+
+[[plot -5 9 -2 7 | grid | poly -3,1 7,1 5,5 | tag -3,1 w A | tag 7,1 e C | tag 5,5 n B]]
+
+(a) [2] Find the slope of $AB$.
+~plan Both points are known, so compare the rise with the run.
+>> Slope of $AB$: $\dfrac{5 - 1}{5 - (-3)} = \dfrac{4}{8}$ || Substitute $A$ and $B$. || M1
+~rule Slope | $(x_1, y_1) = (-3, 1)$, $(x_2, y_2) = (5, 5)$
+>> $\dfrac{4}{8} = \dfrac{1}{2}$ || Divide top and bottom by $4$. || A1
+~check On the grid, $AB$ climbs $1$ square for every $2$ across.
+= $\dfrac{1}{2}$
+?? R(5-1,5+3)==R(1,2)
+(b) [2] Show that the angle at $B$ is a right angle.
+~plan A right angle means that the two sides meeting at $B$ are perpendicular, so compare their slopes.
+>> Slope of $BC$: $\dfrac{1 - 5}{7 - 5} = -2$ || Find the slope of the other side at $B$. || M1
+~rule Slope | $(x_1, y_1) = (5, 5)$, $(x_2, y_2) = (7, 1)$
+>> $\dfrac{1}{2} \times (-2) = -1$, so $AB \perp BC$ || Multiply the slopes of the two sides. || A1
+~rule Perpendicular lines | $m_1 = \tfrac12$, $m_2 = -2$
+~check The squared lengths agree: $AB^2 + BC^2 = 80 + 20 = 100$, and $AC^2 = 10^2$.
+= $AB$ and $BC$ are perpendicular (AG)
+?? R(1,2)*R(1-5,7-5)==-1
+(c) [3] $M$ is the midpoint of $AC$. Show that $M$ is the same distance from $A$ and from $B$.
+~plan Find $M$ first. $A$ and $M$ are at the same height, so only $MB$ needs the distance formula.
+>> $M = \left(\dfrac{-3 + 7}{2}, \dfrac{1 + 1}{2}\right) = (2, 1)$ || Take the means of the coordinates of $A$ and $C$. || M1
+~rule Midpoint formula | $(x_1, y_1) = (-3, 1)$, $(x_2, y_2) = (7, 1)$
+>> $MA = 2 - (-3) = 5$ || Subtract the $x$-coordinates, because $MA$ is horizontal. || A1
+>> $MB = \sqrt{(5 - 2)^2 + (5 - 1)^2} = \sqrt{25} = 5$ || Substitute $M$ and $B$. || A1
+~rule Distance formula | $(x_1, y_1) = (2, 1)$, $(x_2, y_2) = (5, 5)$
+>> [[plot -5 9 -2 7 | grid | poly -3,1 7,1 5,5 | seg 2,1 5,5 cc | tag -3,1 w A | tag 7,1 e C | tag 5,5 n B | tag 2,1 s M]]
+~check $M$ is also $5$ from $C$, so a circle with center $M$ passes through all three corners.
+= $MA = MB = 5$ (AG)
+?? sqrt(3**2+4**2)==5
+(d) [3] Find the equation of the line through $C$ that is parallel to $AB$.
+~plan Copy the slope of $AB$, then use $C$ to place the line.
+>> $y - 1 = \dfrac{1}{2}(x - 7)$ || Use slope $\tfrac12$ and the point $C(7, 1)$. || M1
+~rule Parallel lines | $m_1 = m_2 = \tfrac12$
+~rule Point-slope form | $m = \tfrac12$, $x_1 = 7$, $y_1 = 1$
+>> $y = \dfrac{1}{2}x - \dfrac{7}{2} + 1$ || Expand the bracket and add $1$ to both sides. || A1
+~rule Distributive property | $\tfrac12$ multiplies $x - 7$
+>> $y = \dfrac{1}{2}x - \dfrac{5}{2}$ || Combine the constants. || A1
+~check At $x = 7$ the height is $\tfrac72 - \tfrac52 = 1$, which is $C$.
+= $y = \dfrac{1}{2}x - \dfrac{5}{2}$
+?? R(7,2)-R(5,2)==1
+@@frq 2,3,5,7 | Multistage | A plane comes down
+The height of a plane is a linear function of time, from the start of its descent until it lands. After $4$ minutes it is at $8400$ m, and after $10$ minutes it is at $4800$ m.
+(a) [2] Find the slope and say what it means.
+~plan Each piece of information is a pair (time, height), so there are two points on the line.
+>> $m = \dfrac{4800 - 8400}{10 - 4} = -600$ || Use $(4, 8400)$ and $(10, 4800)$. || A1
+~rule Slope | the change in height is $-3600$ m in $6$ minutes
+>> The plane goes down $600$ m each minute. || Explain the minus sign and the units. || R1
+~check Six minutes at $600$ m each make $3600$ m, the drop from $8400$ to $4800$.
+= $-600$; it goes down $600$ m each minute
+?? R(4800-8400,6)==-600
+(b) [2] Write the height as a function, $H(t)$, of the time $t$ in minutes.
+~plan The rate is known. The height at the start, $t = 0$, is still missing.
+>> $8400 = -600(4) + b$, so $b = 10\,800$ || Put $(4, 8400)$ into $y = mx + b$. || M1
+~rule Slope-intercept form | $m = -600$, $x = 4$, $y = 8400$
+>> $H(t) = -600t + 10\,800$ || Use the letters of the situation, $H$ and $t$. || A1
+~check $H(10) = -6000 + 10\,800 = 4800$, as given.
+= $H(t) = -600t + 10\,800$
+?? -600*10+10800==4800
+(c) [3] Find the domain and the range of $H$ in this situation.
+~plan The situation starts at $t = 0$ and stops when the plane is on the ground, so find that time.
+>> $-600t + 10\,800 = 0$, so $t = 18$ || Find when the height is $0$. || M1
+>> Domain: $[0, 18]$ || List the times from the start to the landing. || A1
+~rule Domain and range | the inputs are times in minutes
+>> Range: $[0, 10\,800]$ || List the heights from the ground to the start. || A1
+~rule Interval notation | the plane reaches both end values
+>> [[plot 0 20 0 12000 | seg 0,10800 18,0 cc | step 4 2000 | xl t (min) | yl H (m)]]
+~check From $10\,800$ m at $600$ m a minute, the plane needs $10\,800 \div 600 = 18$ minutes.
+= Domain $[0, 18]$, range $[0, 10\,800]$
+?? 10800/600==18
+(d) [2] Solve $H(t) = 3000$ and explain the answer.
+~plan Now a height is given and the time is wanted.
+>> $-600t + 10\,800 = 3000$, so $t = 13$ || Subtract $10\,800$, then divide by $-600$. || A1
+~rule Function notation | the output is $3000$
+>> The plane is $3000$ m high $13$ minutes after it starts to come down. || Use the units of $t$ and $H$. || R1
+~check There are $5$ minutes left until $t = 18$, and $5 \times 600 = 3000$.
+= $t = 13$; it is at $3000$ m after $13$ minutes
+?? -600*13+10800==3000

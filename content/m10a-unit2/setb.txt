@@ -1,0 +1,499 @@
+@@mcq 1 | Conclusion
+Which polynomial has a graph that goes down at **both** ends?
+* $(x - 2)^2(5 - x)(x + 1)$ :: The leading term is $x^2 \cdot (-x) \cdot x = -x^4$.
+- $-2(x + 1)(x - 3)^2$ :: What is the degree? ::: The leading coefficient is negative, but the degree is $3$, so the ends go in opposite directions.
+- $(3 - x)^2(x + 1)^2$ :: What is the sign of $(-x)^2$? ::: Saw the minus sign in $3 - x$. Squaring removes it, so the leading term is $x^4$.
+- $(x - 2)(x + 1)(x - 4)(x + 5)$ :: What is the leading term? ::: The degree is even, but the leading term is $x^4$, so both ends go up.
+~plan Only the leading term decides the ends. Multiply the $x$ part of each bracket, with its sign.
+>> $x^2 \cdot (-x) \cdot x = -x^4$ || Take the leading term of each factor in the first option.
+~rule Degree of a product | $2 + 1 + 1 = 4$
+>> Both ends go down || The degree is even and the leading coefficient is negative.
+~rule End behavior | $n = 4$, $a = -1$
+~check At $x = 10$ the value is $64 \times (-5) \times 11 < 0$, and at $x = -10$ it is $144 \times 15 \times (-9) < 0$.
+?? Poly((x-2)**2*(5-x)*(x+1),x).LC()==-1 and degree((x-2)**2*(5-x)*(x+1),x)==4
+@@mcq 4 | Key idea
+Which expression is equal to $(5x - 1)(25x^2 + 5x + 1)$?
+* $125x^3 - 1$ :: This is the pattern for a difference of cubes.
+- $125x^3 + 1$ :: What is $-1 \times 1$? ::: Took the sign from the second bracket. The first bracket has the sign of the answer.
+- $(5x - 1)^3$ :: Is the second bracket equal to $(5x - 1)^2$? ::: The square of $5x - 1$ has the middle term $-10x$, not $5x$.
+- $125x^3 - 25x^2 - 1$ :: Collect all the $x^2$ terms. ::: Missed the term $5x \times 5x = 25x^2$, which cancels the $-25x^2$.
+~plan Look at the shape: a short bracket, then three terms with a plus in the middle. It matches a special product.
+>> $5x$ and $1$ are the numbers being cubed || Compare the brackets with $(a - b)(a^2 + ab + b^2)$.
+~rule Difference of cubes | $a = 5x$, $b = 1$
+>> $(5x)^3 - 1^3 = 125x^3 - 1$ || Cube both terms.
+~check Test the value $x = 1$: the brackets are $4$ and $31$, with the product $124$, one less than $125$.
+?? expand((5*x-1)*(25*x**2+5*x+1))==125*x**3-1
+@@mcq 10 | Common mistake
+$f(x) = x^2(x + 3)(x - 5)$. What is the solution of $f(x) < 0$?
+* $-3 < x < 5$, $x \ne 0$ :: The sign does not change at $0$, but $f(0) = 0$ is not negative.
+- $-3 < x < 5$ :: What is $f(0)$? ::: Forgot that the graph touches the axis at $x = 0$, where $f$ is $0$.
+- $0 < x < 5$ :: Is $f(-1)$ positive or negative? ::: Changed the sign at $0$. The factor $x^2$ is never negative.
+- $x < -3$ or $x > 5$ :: Test $x = 6$. ::: Took the side where the product is positive.
+~plan The factor $x^2$ cannot be negative, so the other two factors decide the sign. Look at $x = 0$ on its own.
+>> $(x + 3)(x - 5) < 0$ for $-3 < x < 5$ || This part is a parabola that opens upward.
+~rule Sign of a quadratic | zeros $-3$ and $5$
+>> Leave out $x = 0$ || There $x^2 = 0$, so the graph touches the axis.
+~rule Repeated factor | $x^2$ touches at $x = 0$
+>> [[plot -4 6 -80 40 | noyt | fn x^2(x+3)(x-5) | @ -3,0 0,0 5,0]]
+~check $f(-1) = 1 \times 2 \times (-6) = -12$ and $f(1) = 1 \times 4 \times (-4) = -16$ are both negative.
+?? [(x**2*(x+3)*(x-5)).subs(x,i) for i in (-1,0,1)]==[-12,0,-16]
+@@mcq 13 | Conclusion
+A cubic $f$ has a local maximum at $(-1, 6)$ and a local minimum at $(2, -3)$. How many real solutions does $f(x) = 7$ have?
+* One :: The graph passes the height $7$ only on its last rise.
+- None :: Is $6$ the greatest value of the whole graph? ::: Treated the local maximum as the greatest value. A cubic has no greatest value.
+- Two :: Sketch the line $y = 7$ on the graph. ::: This happens only when the line goes through a turning point.
+- Three :: Is $7$ between $-3$ and $6$? ::: Heights between the two turning points are reached three times, but $7$ is above both.
+~plan Turn the question into a picture: where does the horizontal line $y = 7$ cross the graph?
+>> The graph rises to $6$, falls to $-3$, then rises without end || Put the turning points in order.
+~rule Local and global extrema | the maximum $6$ is only local
+>> [[plot -3.2 5 -8 12 | noyt | fn (2x^3-3x^2-12x+11)/3 | dash 0,7 | pt -1,6 s (−1, 6) | pt 2,-3 s (2, −3)]] || The line $y = 7$ is above the local maximum, so it crosses only the last part.
+~rule End behavior | the graph goes up on the right
+~check The curve $f(x) = \tfrac13(2x^3 - 3x^2 - 12x + 11)$ has these turning points, and $f(4) = 15$ is above $7$.
+?? [((2*x**3-3*x**2-12*x+11)/3).subs(x,i) for i in (-1,2,4)]==[6,-3,R(43,3)]
+@@mcq 2,3 | Common mistake
+What is the coefficient of $x^2$ in $(x + 1)^4 - (x^2 + 3)^2$?
+* $0$ :: $6x^2 - 6x^2 = 0$.
+- $12$ :: What does the minus sign do to $6x^2$? ::: Added the two $x^2$ terms instead of subtracting.
+- $6$ :: Does $(x^2 + 3)^2$ have an $x^2$ term? ::: Squared term by term and got $x^4 + 9$. The middle term is missing.
+- $3$ :: How many times does the product $3 \cdot x^2$ appear? ::: Did not double the middle term, $2 \cdot 3x^2$.
+~plan There is no need for a full expansion. Find the $x^2$ term of each part, then subtract.
+>> $(x + 1)^4$ has the term $6x^2$ || Use the row $1, 4, 6, 4, 1$.
+~rule Pascal's triangle | $n = 4$
+>> $(x^2 + 3)^2$ has the term $2 \cdot 3 \cdot x^2 = 6x^2$ || Use the middle term of the square.
+~rule Square of a binomial | $a = x^2$, $b = 3$
+>> $6x^2 - 6x^2 = 0$ || Subtract the like terms.
+~check Expand both powers in full. The terms $x^4$ and $6x^2$ cancel, and $1 - 9$ leaves $-8$.
+?? expand((x+1)**4-(x**2+3)**2)==4*x**3+4*x-8
+@@mcq 5,6 | Key idea
+Dividing $P(x)$ by $x + 3$ leaves the remainder $4$. Which polynomial must have $x + 3$ as a factor?
+* $P(x) - 4$ :: Its value at $x = -3$ is $4 - 4 = 0$.
+- $P(x) + 4$ :: What is its value at $x = -3$? ::: Added the remainder instead of taking it away. This leaves the remainder $8$.
+- $P(x - 4)$ :: What does subtracting inside the bracket do to the graph? ::: Moved the graph sideways. The remainder is a height.
+- $4P(x)$ :: What is $4 \times 4$? ::: Multiplying makes the remainder $16$. It does not remove it.
+~plan A factor leaves no remainder. Think about what to do to $P(x)$ so that nothing is left over.
+>> $P(-3) = 4$ || The remainder is the value at $x = -3$.
+~rule Remainder theorem | $c = -3$
+>> $P(-3) - 4 = 0$, so $x + 3$ is a factor of $P(x) - 4$ || Subtract the part that is left over.
+~rule Factor theorem | $c = -3$
+~check For example $P(x) = x + 7 = (x + 3) + 4$. Then $P(x) - 4 = x + 3$.
+?? True
+@@mcq 7 | Key idea
+A polynomial with integer coefficients has the zero $-\tfrac35$. What must be true?
+* $5$ divides the leading coefficient, and $3$ divides the constant term :: The bottom goes with the leading coefficient, the top with the constant.
+- $3$ divides the leading coefficient, and $5$ divides the constant term :: Solve $5x + 3 = 0$ and look at the two numbers. ::: Swapped the roles of the top and the bottom.
+- The leading coefficient is $5$ and the constant term is $3$ :: What if the polynomial is multiplied by $2$? ::: True for $5x + 3$, but other polynomials can have multiples of these numbers.
+- $\tfrac35$ is also a zero :: Do rational zeros come in pairs? ::: Only zeros with a root or with $i$ must come in conjugate pairs.
+~plan The zero belongs to a factor with integer coefficients. See what that factor does to the first and last coefficients.
+>> $5x + 3$ is a factor || Clear the fraction in $x = -\tfrac35$.
+~rule Factor theorem | $5x + 3 = 0$ at $x = -\tfrac35$
+>> The leading coefficient is a multiple of $5$ and the constant term is a multiple of $3$ || Multiply out: the first terms and the last terms each give one product.
+~rule Rational root theorem | $p = -3$, $q = 5$
+~check $(5x + 3)(2x - 7) = 10x^2 - 29x - 21$. Here $5$ divides $10$, and $3$ divides $-21$.
+?? expand((5*x+3)*(2*x-7))==10*x**2-29*x-21
+@@mcq 8,9 | Conclusion
+A polynomial of degree $5$ with real coefficients has the zeros $2i$ and $1 - i$. What can you conclude about its real zeros?
+* It has exactly one :: Four zeros are imaginary, so one is left.
+- It has exactly three :: What are the conjugates of $2i$ and $1 - i$? ::: Counted only the two given zeros as imaginary.
+- It has none :: How many zeros does degree $5$ give? ::: Both given zeros are imaginary, but a polynomial of odd degree always has a real zero.
+- It has one, three or five :: How many imaginary zeros do you already know? ::: True for degree $5$ in general, but the given zeros tell you more.
+~plan Count all the zeros first. Then see how many places the imaginary ones take.
+>> There are $5$ zeros in total || Use the degree.
+~rule Fundamental theorem of algebra | $n = 5$
+>> $2i$, $-2i$, $1 - i$ and $1 + i$ are zeros || The coefficients are real, so add the conjugates.
+~rule Conjugate roots | $2i$ and $1 - i$
+>> $5 - 4 = 1$, and the last zero must be real || An imaginary zero would need a partner.
+~check $(x^2 + 4)(x^2 - 2x + 2)(x - 3)$ is an example: degree $5$ and only one real zero.
+?? sum(1 for r in Poly((x**2+4)*(x**2-2*x+2)*(x-3),x).all_roots() if r.is_real)==1
+@@mcq 11 | Conclusion
+$f$ is a polynomial with $f(2) = 5$ and $f(6) = -1$. Which must be true?
+* $f(x) = 3$ has a solution between $2$ and $6$ :: $3$ is between $5$ and $-1$, and a polynomial has no jumps.
+- $f(x) = 6$ has no solution between $2$ and $6$ :: Could the graph rise before it falls? ::: The theorem says which heights must be reached. It does not say which cannot be.
+- $f(4) = 2$ :: Is $f$ a line? ::: Took the middle of both intervals. That works only for a straight line.
+- $f$ has exactly one zero between $2$ and $6$ :: Could it cross the axis three times? ::: There is at least one zero, but there may be more.
+~plan The graph goes from height $5$ to height $-1$ without a break. Ask which heights it cannot avoid.
+>> $-1 < 3 < 5$ || Compare $3$ with the heights at the two ends.
+>> $f(x) = 3$ for some $x$ between $2$ and $6$ || The graph is continuous, so it passes through every height in between.
+~rule Intermediate value theorem | $k = 3$, from $5$ to $-1$
+~skip check: The statement follows directly from the theorem.
+?? -1<3<5
+@@mcq 12 | Conclusion
+A function has $f(2) = 5$ and $f(-2) = -5$. What can you conclude?
+* It is not even, and it may or may not be odd :: One pair is enough to rule out even, but not to prove odd.
+- It is odd :: Does one pair show what happens for every $x$? ::: Used one pair as a proof. The rule must hold for all $x$.
+- It is even :: What would $f(-2)$ be for an even function? ::: Mixed up the two definitions. An even function gives equal values.
+- It is neither even nor odd :: Does this pair break the rule for an odd function? ::: The pair fits an odd function, so odd is still possible.
+~plan Test each definition with the pair. One example can break a rule, but it cannot prove one.
+>> $f(-2) \ne f(2)$, so $f$ is not even || An even function would give $5$ again.
+~rule Even function | $x = 2$
+>> $f(-2) = -f(2)$ fits an odd function, but only at $x = 2$ || Other values of $x$ are not known.
+~rule Odd function | $x = 2$
+~check $\tfrac52x$ is odd and has these values. So does $x^2 + \tfrac52x - 4$, which is not odd.
+?? [(x**2+R(5,2)*x-4).subs(x,i) for i in (2,-2)]==[5,-5]
+@@frq 1 | On-level | From the intercept to the ends
+$P(x) = k(x - 2)(x + 1)^2(3 - x)$, and the $y$-intercept of the graph is $12$.
+(a) [2] Find $k$.
+~plan The $y$-intercept is the value at $x = 0$. That leaves only $k$ unknown.
+>> $k(-2)(1)^2(3) = 12$ || Put in $x = 0$ and $P(0) = 12$. || M1
+~rule Intercepts | $x = 0$, $y = 12$
+>> $-6k = 12$, so $k = -2$ || Multiply the numbers, then divide by $-6$. || A1
+~check The four factors $-2$, $-2$, $1$ and $3$ multiply to $12$, the given intercept.
+= $k = -2$
+?? (-2)*(-2)*1*3==12
+(b) [2] Describe the end behavior of $P(x) = -2(x - 2)(x + 1)^2(3 - x)$.
+~plan Do not expand. Multiply only the leading terms, and watch the minus sign in $3 - x$.
+>> $-2 \cdot x \cdot x^2 \cdot (-x) = 2x^4$ || Take the leading term of each factor. || M1
+~rule Leading term | degree $1 + 2 + 1 = 4$
+>> $P(x) \to \infty$ at both ends || The degree is even and the leading coefficient is positive. || A1
+~rule End behavior | $n = 4$, $a = 2$
+~check At $x = 10$ the value is $-2 \times 8 \times 121 \times (-7)$, which is large and positive.
+= Up at both ends
+?? Poly(-2*(x-2)*(x+1)**2*(3-x),x).LC()==2
+@@frq 2 | On-level | A beam with a hole
+A concrete beam has length $2x$ cm. Its rectangular end is $(x + 4)$ cm by $(x + 2)$ cm. A square hole of side $x$ cm goes through the whole length.
+
+[[geo auto 230 200 | poly 0,0 9,0 9,7 0,7 | plain 2,1 7,1 7,6 2,6 | side 9,0 0,0 x + 4 | side 9,7 9,0 x + 2 | side 2,6 7,6 x]]
+
+() [4] Write the volume of concrete as a polynomial in standard form.
+~plan The end is a rectangle with a square removed. Work out that area first, then multiply by the length.
+>> $(x + 4)(x + 2) = x^2 + 6x + 8$ || Expand the area of the whole end. || M1A1
+~rule Distributive property | each term of $x + 4$ multiplies each term of $x + 2$
+>> $x^2 + 6x + 8 - x^2 = 6x + 8$ || Take away the area of the square hole. || M1
+~rule Like terms | the $x^2$ terms cancel
+>> $2x(6x + 8) = 12x^2 + 16x$ || Multiply by the length. || A1
+~rule Distributive property | $2x$ multiplies both terms
+~check At $x = 1$: the end is $5 \times 3 - 1 = 14$, the length is $2$, and $28 = 12 + 16$.
+= $12x^2 + 16x$ cm³
+?? expand(2*x*((x+4)*(x+2)-x**2))==12*x**2+16*x
+@@frq 3 | On-level | A power by hand
+(a) [3] Expand $(3x + 2y)^3$.
+~plan Take the coefficients from Pascal's triangle. Then raise the whole of $3x$ and the whole of $2y$ to each power.
+>> $1(3x)^3 + 3(3x)^2(2y) + 3(3x)(2y)^2 + 1(2y)^3$ || Use the row $1, 3, 3, 1$. || M1
+~rule Pascal's triangle | $n = 3$
+>> $27x^3 + 3(9x^2)(2y) + 3(3x)(4y^2) + 8y^3$ || Work out each power. || A1
+~rule Power of a product | for example $(3x)^2 = 9x^2$
+>> $27x^3 + 54x^2y + 36xy^2 + 8y^3$ || Multiply the numbers. || A1
+~check Put $x = y = 1$: the coefficients add to $125$, which is $5^3$.
+= $27x^3 + 54x^2y + 36xy^2 + 8y^3$
+?? expand((3*x+2*y)**3)==27*x**3+54*x**2*y+36*x*y**2+8*y**3
+(b) [2] Use the expansion of $(3x + 2y)^3$ to find $32^3$ without a calculator.
+~plan Write $32$ in the form $3x + 2y$ with numbers whose powers are easy.
+>> $32 = 3(10) + 2(1)$, so $x = 10$ and $y = 1$ || Choose a power of ten for $x$. || M1
+>> $27\,000 + 5400 + 360 + 8 = 32\,768$ || Put the values into each term and add. || A1
+~rule Binomial pattern | the four terms are $27x^3$, $54x^2y$, $36xy^2$ and $8y^3$
+~check $32 = 2^5$, so $32^3 = 2^{15} = 32\,768$.
+= $32\,768$
+?? 32**3==27000+5400+360+8
+@@frq 4 | On-level | Factor completely
+(a) [3] $3x^5 - 48x$
+~plan Look for a common factor first. What is left is a difference of squares, and it can be used twice.
+>> $3x(x^4 - 16)$ || Take out $3x$. || M1
+~rule Greatest common factor | $3x$
+>> $3x(x^2 - 4)(x^2 + 4)$ || Write $x^4 - 16$ as $(x^2)^2 - 4^2$. || A1
+~rule Difference of squares | $a = x^2$, $b = 4$
+>> $3x(x - 2)(x + 2)(x^2 + 4)$ || Factor $x^2 - 4$ again. $x^2 + 4$ has no real factors. || A1
+~rule Difference of squares | $a = x$, $b = 2$
+~check At $x = 1$ the four factors are $3$, $-1$, $3$ and $5$. Their product is $-45$, the same as $3 - 48$.
+= $3x(x - 2)(x + 2)(x^2 + 4)$
+?? expand(3*x*(x-2)*(x+2)*(x**2+4))==3*x**5-48*x
+(b) [2] $5x^3 + 40$
+~plan After the common factor is out, the number that is left is a perfect cube.
+>> $5(x^3 + 8)$ || Take out $5$. || M1
+~rule Greatest common factor | $5$
+>> $5(x + 2)(x^2 - 2x + 4)$ || Use $8 = 2^3$. || A1
+~rule Sum of cubes | $a = x$, $b = 2$
+~check The only real zero is $x = -2$, and $5(-8) + 40 = 0$.
+= $5(x + 2)(x^2 - 2x + 4)$
+?? expand(5*(x+2)*(x**2-2*x+4))==5*x**3+40
+@@frq 5 | On-level | One polynomial, two divisors
+() [4] When $P(x)$ is divided by $x - 3$, the quotient is $2x^2 + x - 4$ and the remainder is $5$. Find the quotient and the remainder when $P(x)$ is divided by $x + 1$.
+~plan $P(x)$ is not given, but it can be rebuilt from its first division. Then divide again.
+>> $P(x) = (x - 3)(2x^2 + x - 4) + 5$ || Multiply the divisor by the quotient and add the remainder. || M1
+~rule Division statement | divisor $x - 3$, remainder $5$
+>> $= 2x^3 - 5x^2 - 7x + 17$ || Expand and combine the like terms. || A1
+~rule Distributive property | each term of $x - 3$ multiplies three terms
+>> $-1 \;|\; 2, \; -5, \; -7, \; 17$ gives $2, \; -7, \; 0, \; 17$ || Divide by $x + 1$, using $-1$. || M1
+~rule Synthetic division | $c = -1$
+>> Quotient $2x^2 - 7x$, remainder $17$ || Read the bottom row. The $0$ is the constant term of the quotient. || A1
+~check Use the remainder theorem: $P(-1) = -2 - 5 + 7 + 17 = 17$.
+= Quotient $2x^2 - 7x$, remainder $17$
+?? expand((x-3)*(2*x**2+x-4)+5-(x+1)*(2*x**2-7*x)-17)==0
+@@frq 6 | On-level | One unknown, one real zero
+() [4] $x - 2$ is a factor of $P(x) = x^3 - kx^2 + (k + 1)x - 6$. Find $k$, and show that $2$ is the only real zero of $P$.
+~plan A factor gives a value of $x$ where $P$ is $0$. That finds $k$. Then the other factor tells about the other zeros.
+>> $P(2) = 8 - 4k + 2(k + 1) - 6 = 0$ || Put in $x = 2$. || M1
+~rule Factor theorem | $c = 2$
+>> $4 - 2k = 0$, so $k = 2$ || Combine the like terms and solve. || A1
+>> $x^3 - 2x^2 + 3x - 6 = (x - 2)(x^2 + 3)$ || Factor by grouping: $x^2(x - 2) + 3(x - 2)$. || M1
+~rule Factoring by grouping | common bracket $x - 2$
+>> $x^2 + 3 = 0$ has no real solutions, so $2$ is the only real zero || $x^2$ would have to be $-3$. || R1
+~rule A square is never negative | $x^2 + 3 \ge 3$
+~check The discriminant of $x^2 + 3$ is $0 - 12$, which is negative.
+= $k = 2$, and $P(x) = (x - 2)(x^2 + 3)$
+?? expand((x-2)*(x**2+3))==x**3-2*x**2+3*x-6
+@@frq 7 | On-level | Where a curve meets a line
+() [5] The curve $y = 4x^3 - 4x^2$ and the line $y = 11x - 6$ meet at three points. Find their $x$-coordinates.
+~plan Setting the two rules equal gives a cubic with integer coefficients. Then test possible rational zeros.
+>> $4x^3 - 4x^2 - 11x + 6 = 0$ || Set the two equal and move every term to one side. || M1
+~rule Intersections | $4x^3 - 4x^2 = 11x - 6$
+>> $x = 2$: $32 - 16 - 22 + 6 = 0$ || Test numbers of the form (factor of $6$) over (factor of $4$). || M1
+~rule Rational root theorem | $p$ divides $6$, $q$ divides $4$
+>> $(x - 2)(4x^2 + 4x - 3) = 0$ || Divide by $x - 2$. || A1
+~rule Synthetic division | $c = 2$, row $4, \; 4, \; -3, \; 0$
+>> $(x - 2)(2x - 1)(2x + 3) = 0$ || Factor the quadratic: split $4x$ into $6x - 2x$. || M1
+~rule Splitting the middle term | product $-12$, sum $4$
+>> $x = 2$, $x = \tfrac12$, $x = -\tfrac32$ || Set each factor equal to $0$. || A1
+~rule Zero product property | three factors
+>> [[plot -2.5 3 -30 30 | noyt | fn 4x^3-4x^2 | fn 11x-6 | pt 2,16 e | pt 0.5,-0.5 se | pt -1.5,-22.5 se]]
+~check The zeros add to $1$, and $-\tfrac{-4}{4} = 1$. At $x = \tfrac12$ both graphs are at $-\tfrac12$.
+= $x = -\tfrac32$, $\tfrac12$, $2$
+?? set(solve(4*x**3-4*x**2-11*x+6,x))=={2,R(1,2),-R(3,2)}
+@@frq 8 | On-level | Build it from a sum
+() [5] A cubic with real coefficients has the leading coefficient $2$. One of its zeros is $2 + i$, and its three zeros add to $1$. Find it in standard form.
+~plan One zero gives a second one for free. The sum then gives the third.
+>> $2 - i$ is also a zero || The coefficients are real, so add the conjugate. || M1
+~rule Conjugate roots | $2 + i$ and $2 - i$
+>> $1 - (2 + i) - (2 - i) = -3$ is the third zero || Subtract the two zeros from the sum. The parts with $i$ cancel. || A1
+>> $(x - 2 - i)(x - 2 + i) = (x - 2)^2 + 1 = x^2 - 4x + 5$ || Multiply the two factors with $i$. || M1
+~rule Conjugate product | $a = x - 2$, $b = 1$
+>> $2(x + 3)(x^2 - 4x + 5)$ || Add the third factor and the leading coefficient. || M1
+~rule Factor theorem | $c = -3$
+>> $2(x^3 - x^2 - 7x + 15) = 2x^3 - 2x^2 - 14x + 30$ || Expand, then multiply by $2$. || A1
+~rule Distributive property | $x$ and $3$ each multiply three terms
+~check The product of the zeros is $-3 \times 5 = -15$, and $-\tfrac{30}{2} = -15$.
+= $2x^3 - 2x^2 - 14x + 30$
+?? expand(2*(x+3)*(x-2-I)*(x-2+I))==2*x**3-2*x**2-14*x+30
+@@frq 9 | Advanced | Start from an imaginary zero
+() [5] $1 + i$ is a zero of $x^4 - 4x^3 + 3x^2 + 2x - 6$. Find all of its zeros.
+~plan An imaginary zero comes with its conjugate. Together they give a quadratic factor that you can divide out.
+>> $1 - i$ is also a zero || All the coefficients are real. || A1
+~rule Conjugate roots | $1 + i$ and $1 - i$
+>> $(x - 1)^2 + 1 = x^2 - 2x + 2$ is a factor || Multiply $x - 1 - i$ by $x - 1 + i$. || M1
+~rule Conjugate product | $a = x - 1$, $b = 1$
+>> $x^4 - 4x^3 + 3x^2 + 2x - 6 = (x^2 - 2x + 2)(x^2 - 2x - 3)$ || Divide the quartic by the quadratic factor. || M1A1
+~rule Polynomial long division | quotient $x^2 - 2x - 3$, remainder $0$
+>> $(x - 3)(x + 1) = 0$, so the other zeros are $3$ and $-1$ || Factor the quotient. || A1
+~rule Factoring a trinomial | product $-3$, sum $-2$
+~check The four zeros add to $4$, as the coefficient $-4$ says. Their product is $2 \times (-3) = -6$.
+= $1 \pm i$, $3$, $-1$
+?? expand((x**2-2*x+2)*(x-3)*(x+1))==x**4-4*x**3+3*x**2+2*x-6
+@@frq 10 | On-level | A quartic from its graph
+The graph shows a quartic polynomial. It touches the $x$-axis at $x = -1$.
+
+[[plot -3 5 -20 20 | -1,4,3,-10,-8 | @ -1,0 2,0 4,0 0,-8]]
+
+() [4] Find its equation in factored form, and solve $y \ge 0$.
+~plan Each intercept gives a factor, and a touch gives a square. The point on the $y$-axis then fixes the number in front.
+>> $y = a(x + 1)^2(x - 2)(x - 4)$ || Let $a$ be the number in front. Write one factor for each intercept, with a square for the touch. || M1
+~rule Repeated factor | touches at $x = -1$
+>> $a(1)(-2)(-4) = -8$, so $a = -1$ || Put in the point $(0, -8)$. || A1
+~rule Intercepts | $x = 0$, $y = -8$
+>> $y = -(x + 1)^2(x - 2)(x - 4)$ || Both ends of the graph go down, which fits a negative number in front. || A1
+>> $2 \le x \le 4$ or $x = -1$ || Read where the graph is above or on the axis. The touching point counts, because $y = 0$ there. || A1
+>> [[plot -3 5 -20 20 | -1,4,3,-10,-8 | tag -2.7,15 e a = −1 | @ -1,0 2,0 4,0 0,-8]]
+~check At $x = 3$ the value is $-16 \times 1 \times (-1) = 16$, positive. At $x = 1$ it is $-4 \times (-1) \times (-3) = -12$.
+= $y = -(x + 1)^2(x - 2)(x - 4)$; $2 \le x \le 4$ or $x = -1$
+?? expand(-(x+1)**2*(x-2)*(x-4))==-x**4+4*x**3+3*x**2-10*x-8
+@@frq 11 | On-level | Do they meet?
+(a) [2] Show that the graphs of $y = x^4$ and $y = 3x + 5$ meet at some $x$ between $1$ and $2$.
+~plan Turn "meet" into a zero. Subtract the two rules and look at the sign at each end.
+>> $x^4 - 3x - 5$ is $-7$ at $x = 1$ and $5$ at $x = 2$ || Subtract, then put in both ends. || M1
+>> The sign changes and a polynomial is continuous, so the difference is $0$ between $1$ and $2$ || Where the difference is $0$, the graphs meet. || R1
+~rule Intermediate value theorem | $k = 0$, from $-7$ to $5$
+~check At $x = 1$ the heights are $1$ and $8$. At $x = 2$ they are $16$ and $11$, so the order has changed.
+= The difference changes sign, as required
+?? [(x**4-3*x-5).subs(x,i) for i in (1,2)]==[-7,5]
+(b) [2] Without solving, decide whether the meeting point of $y = x^4$ and $y = 3x + 5$ has $x$ greater or less than $1.5$.
+~plan Cut the interval in the middle and see which half keeps the change of sign.
+>> $1.5^4 - 3(1.5) - 5 = -4.4375$ || Find the difference at the middle. || M1
+>> It is negative at $1.5$ and positive at $2$, so $x > 1.5$ || The change of sign is in the right half. || A1
+~rule Halving the interval | $1.5$ is the middle of $1$ and $2$
+~check A calculator gives the meeting point at $x \approx 1.76$.
+= Greater than $1.5$
+?? near(1.5**4-4.5-5,-4.4375)
+@@frq 12 | On-level | Use the symmetry
+Let $g(x) = x^3(x^2 - 4)$.
+(a) [2] Show that $g$ is an odd function.
+~plan Replace every $x$ with $-x$ and simplify. Compare the result with $-g(x)$.
+>> $g(-x) = (-x)^3((-x)^2 - 4) = -x^3(x^2 - 4)$ || An odd power keeps the minus sign and an even power removes it. || M1
+~rule Sign of a power | $(-x)^3 = -x^3$ and $(-x)^2 = x^2$
+>> $= -g(x)$, so $g$ is odd || This is true for every $x$. || A1
+~rule Odd function | $g(-x) = -g(x)$
+~check Expanded, $g(x) = x^5 - 4x^3$. Both powers are odd.
+= $g(-x) = -g(x)$, as required
+?? expand((x**3*(x**2-4)).subs(x,-x)+x**3*(x**2-4))==0
+(b) [2] For $x > 0$, $g(x) > 0$ only when $x > 2$. Use symmetry to solve $g(x) > 0$ for all real $x$.
+~plan An odd function changes the sign when you change sides. So find where the right side is negative first.
+>> For $0 < x < 2$, $g$ is negative, so for $-2 < x < 0$ it is positive || A half turn about the origin changes the sign. || R1
+~rule Odd function | $g(-1) = -g(1) = 3$
+>> $-2 < x < 0$ or $x > 2$ || Join the two parts. || A1
+>> [[plot -3 3 -15 15 | fn x^5-4x^3 | @ -2,0 0,0 2,0]]
+~check A point in each part: $g(-1) = 3$ is positive, but $g(-3) = -135$ is not.
+= $-2 < x < 0$ or $x > 2$
+?? (-1)**3*(1-4)==3 and (-3)**3*(9-4)<0
+@@frq 13 | On-level | Turning points and lines
+Let $f(x) = x^3 - 3x^2 - 4x + 5$.
+(a) [3] Find the coordinates of the local maximum and the local minimum, to 3 significant figures.
+~plan Graph the cubic in a window that shows both turns. The two turning points need two separate commands.
+>> [[plot -3 5 -12 12 | 1,-3,-4,5 | pt -0.528,6.13 nw (−0.528, 6.13) | pt 2.528,-8.13 s (2.53, −8.13)]] || Graph $f$ and look for the two turns. || M1
+>> Local maximum $(-0.528, 6.13)$ || Use G-Solv, then MAX. || A1
+~rule Local and global extrema | higher than the points near it
+>> Local minimum $(2.53, -8.13)$ || Use G-Solv, then MIN. || A1
+~check A cubic is symmetric about the middle of its turns. Here the middle is $(1, -1)$, and $f(1) = 1 - 3 - 4 + 5 = -1$.
+= Maximum $(-0.528, 6.13)$, minimum $(2.53, -8.13)$
+?? near(1-sqrt(7/3.0),-0.528) and near((x**3-3*x**2-4*x+5).subs(x,1-sqrt(7/3.0)),6.13) and near((x**3-3*x**2-4*x+5).subs(x,1+sqrt(7/3.0)),-8.13)
+(b) [2] For which values of $k$ does $f(x) = k$ have three different real solutions?
+~plan Slide a horizontal line up and down the graph. Count how often it crosses.
+>> The line $y = k$ must be between the two turning points || Above or below them it crosses only once. || M1
+~rule Zeros and turns | a cubic crosses a line at most three times
+>> $-8.13 < k < 6.13$ || Use the heights of the turning points. At those heights there are only two solutions. || A1
+~check $k = 5$ is inside: $x^3 - 3x^2 - 4x = x(x - 4)(x + 1) = 0$ has three solutions.
+= $-8.13 < k < 6.13$
+?? set(solve(x**3-3*x**2-4*x,x))=={0,4,-1}
+@@frq 1,4,10 | Multistage | A quartic with a cube inside
+Let $f(x) = 8x - x^4$.
+(a) [2] Describe the end behavior and state the $y$-intercept.
+~plan Find the term with the highest power. It is not written first here.
+>> The leading term is $-x^4$, so the graph goes down at both ends || The degree is even and the coefficient is negative. || A1
+~rule End behavior | $n = 4$, $a = -1$
+>> $f(0) = 0$, so the $y$-intercept is $0$ || Put in $x = 0$. || A1
+~rule Intercepts | $x = 0$
+~check $f(10) = 80 - 10\,000$ and $f(-10) = -80 - 10\,000$ are both far below zero.
+= Down at both ends, $0$
+?? (8*10-10**4)<0 and (-80-10**4)<0
+(b) [3] Factor $f(x)$ completely over the real numbers.
+~plan Both terms contain $x$. After it is taken out, look at the number $8$ again.
+>> $x(8 - x^3)$ || Take out the common factor. || M1
+~rule Greatest common factor | $x$
+>> $x(2 - x)(4 + 2x + x^2)$ || Use $8 = 2^3$. || A1
+~rule Difference of cubes | $a = 2$, $b = x$
+>> $x^2 + 2x + 4$ has the discriminant $4 - 16 = -12$, so it has no real factors || Check that the last bracket cannot be factored. || R1
+~rule Discriminant test | $a = 1$, $b = 2$, $c = 4$
+~check Try $x = 1$. The factors give $7$, which is also $8 - 1$.
+= $x(2 - x)(x^2 + 2x + 4)$
+?? expand(x*(2-x)*(x**2+2*x+4))==8*x-x**4
+(c) [3] Solve $f(x) \ge 0$.
+~plan Find the zeros and the sign on each side of them. The ends of the graph help with the signs.
+>> $8x - x^4 = 0$ gives $x(8 - x^3) = 0$, so $x = 0$ or $x = 2$ || Use $x^3 = 8$ for the second zero. || M1
+~rule Zero product property | $x = 0$ or $x^3 = 8$
+>> $f(1) = 7 > 0$, and both ends are negative || Test one point between the zeros. || M1
+~rule Sign between zeros | the sign can change only at $0$ and $2$
+>> $0 \le x \le 2$ || Include the zeros, because the inequality allows $0$. || A1
+>> [[plot -2 3 -12 12 | fn 8x-x^4 | @ 0,0 2,0]]
+~check $f(-1) = -8 - 1 = -9$ and $f(3) = 24 - 81 = -57$, so points outside fail.
+= $0 \le x \le 2$
+?? 8-1==7 and -8-1<0 and 24-81<0
+(d) [2] A cubic crosses the $x$-axis at $0$, touches it at $2$, and passes through $(3, -6)$. Write its equation.
+~plan Crossing gives a single factor and touching gives a square. The extra point fixes the number in front.
+>> $y = a\,x(x - 2)^2$, and $-6 = a(3)(1)^2$ || Let $a$ be the number in front, then put in $(3, -6)$. || M1
+~rule Repeated factor | touches at $x = 2$
+>> $a = -2$, so $y = -2x(x - 2)^2$ || Divide by $3$. || A1
+>> [[plot -1 4 -15 15 | fn -2x(x-2)^2 | tag 1.3,9 e a = −2 | pt 3,-6 ne (3, −6)]]
+~check For $x > 2$ every value is negative, which agrees with the point $(3, -6)$.
+= $y = -2x(x - 2)^2$
+?? -2*3*(3-2)**2==-6
+@@frq 5,6,9 | Multistage | A quadratic factor
+$P(x) = x^3 + ax^2 + bx + 10$, and $x^2 - x - 2$ is a factor of $P(x)$.
+(a) [4] Find $a$ and $b$.
+~plan Split the quadratic factor into two linear factors. Each one gives a zero, and each zero gives an equation.
+>> $x^2 - x - 2 = (x - 2)(x + 1)$, so $P(2) = 0$ and $P(-1) = 0$ || Factor, then use both zeros. || M1
+~rule Factor theorem | $c = 2$ and $c = -1$
+>> $4a + 2b = -18$ and $a - b = -9$ || Put in $x = 2$: $8 + 4a + 2b + 10$. Put in $x = -1$: $-1 + a - b + 10$. || A1
+>> $2a + b = -9$, so $3a = -18$ || Halve the first equation and add the second. || M1
+~rule Adding equations | the terms $b$ and $-b$ cancel
+>> $a = -6$ and $b = 3$ || Divide by $3$, then use $a - b = -9$. || A1
+~check Both zeros work: $P(2)$ is $8 - 24 + 6 + 10$ and $P(-1)$ is $-1 - 6 - 3 + 10$, each equal to $0$.
+= $a = -6$, $b = 3$
+?? [(x**3-6*x**2+3*x+10).subs(x,i) for i in (2,-1)]==[0,0]
+(b) [3] Factor $x^3 - 6x^2 + 3x + 10$ completely.
+~plan One quadratic factor is known, $x^2 - x - 2$. Dividing by it leaves a linear factor.
+>> $x^3 - 6x^2 + 3x + 10 = (x^2 - x - 2)(x - 5)$ || Divide: $x^3 \div x^2 = x$, then $-5x^2 \div x^2 = -5$. The remainder is $0$. || M1A1
+~rule Polynomial long division | divisor $x^2 - x - 2$
+>> $= (x - 2)(x + 1)(x - 5)$ || Factor the quadratic. || A1
+~rule Factoring a trinomial | product $-2$, sum $-1$
+~check The constants multiply to $(-2)(1)(-5) = 10$, the constant term.
+= $(x - 2)(x + 1)(x - 5)$
+?? expand((x-2)*(x+1)*(x-5))==x**3-6*x**2+3*x+10
+(c) [2] Find the remainder when $x^3 - 6x^2 + 3x + 10$ is divided by $x - 1$. What does it tell you about the graph?
+~plan A remainder can be found without dividing. It is a value of the function.
+>> $1 - 6 + 3 + 10 = 8$ || Put in $x = 1$. || A1
+~rule Remainder theorem | $c = 1$
+>> The graph passes through $(1, 8)$ || The remainder is the height of the graph at $x = 1$. || R1
+~check From the factors: $(1 - 2)(1 + 1)(1 - 5) = (-1)(2)(-4) = 8$.
+= $8$; the point $(1, 8)$ is on the graph
+?? 1-6+3+10==8
+@@frq 3,8,9 | Multistage | A fourth power and four zeros
+Let $z = 2 + i$.
+(a) [3] Use Pascal's triangle to expand $z^4$.
+~plan The fourth row gives five terms. Write each power of $i$ as a real number or a multiple of $i$.
+>> $2^4 + 4(2^3)i + 6(2^2)i^2 + 4(2)i^3 + i^4$ || Use the row $1, 4, 6, 4, 1$. || M1
+~rule Pascal's triangle | $n = 4$
+>> $16 + 32i - 24 - 8i + 1$ || Use $i^2 = -1$, $i^3 = -i$ and $i^4 = 1$. || A1
+~rule Imaginary unit | $i^2 = -1$
+>> $= -7 + 24i$ || Add the real parts and the imaginary parts. || A1
+~rule Adding complex numbers | real parts $16 - 24 + 1$, imaginary parts $32 - 8$
+~check By squaring twice: $z^2 = 3 + 4i$, and $(3 + 4i)^2 = 9 + 24i - 16$.
+= $-7 + 24i$
+?? expand((2+I)**4)==-7+24*I
+(b) [3] Find a quadratic with real coefficients and leading coefficient $1$ that has $z$ as a zero.
+~plan Real coefficients bring in a second zero. The sum and the product of the two give the coefficients.
+>> The other zero is $2 - i$ || Take the conjugate of $2 + i$. || A1
+~rule Conjugate roots | $2 + i$ and $2 - i$
+>> Sum $4$, product $4 + 1 = 5$ || Add the zeros, then multiply them. || M1
+~rule Conjugate product | $a = 2$, $b = 1$
+>> $x^2 - 4x + 5$ || Use minus the sum, then the product. || A1
+~rule Sum and product of solutions | sum $4$, product $5$
+~check Put $z^2 = 3 + 4i$ and $4z = 8 + 4i$ into the quadratic. The terms with $i$ cancel, and $3 - 8 + 5$ is $0$.
+= $x^2 - 4x + 5$
+?? expand((2+I)**2-4*(2+I)+5)==0
+(c) [3] $2 + i$ is a zero of $x^4 - 4x^3 + 6x^2 - 4x + 5$. Find the other three zeros.
+~plan The zero and its conjugate give the factor $x^2 - 4x + 5$. Divide by it to reach the other two.
+>> $(x^2 - 4x + 5)(x^2 + 1)$ || Divide the quartic by $x^2 - 4x + 5$. || M1
+~rule Polynomial long division | quotient $x^2 + 1$, remainder $0$
+>> $x^2 + 1 = 0$, so $x = \pm i$ || Solve for the zeros of the second factor. || A1
+~rule Imaginary unit | $x^2 = -1$
+>> The other zeros are $2 - i$, $i$ and $-i$ || Include the conjugate of $2 + i$. || A1
+~rule Conjugate roots | $2 + i$ and $2 - i$
+~check The four zeros add to $4 + 0 = 4$, which matches the coefficient $-4$ of $x^3$.
+= $2 - i$, $i$, $-i$
+?? expand((x**2-4*x+5)*(x**2+1))==x**4-4*x**3+6*x**2-4*x+5
+@@frq 2,11,13 | Multistage | A rail track
+The height of a rail track is $h(x) = 0.01x^3 - 0.3x^2 + 2x + 10$ meters, where $x$ is the horizontal distance in meters from the start, for $0 \le x \le 20$.
+
+[[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | xl x (m) | yl height h (m) | step 5 5]]
+
+(a) [2] Find the greatest height of the track, and where it happens.
+~plan Use the graph on the given domain. Compare the local maximum with the heights at the two ends.
+>> The local maximum is $(4.23, 13.8)$ || Graph $h$ for $0 \le x \le 20$ and use G-Solv, then MAX. || M1
+~rule Local and global extrema | higher than both ends, $h(0) = 10$ and $h(20) = 10$
+>> $13.8$ m, at $x = 4.23$ m || Read both coordinates, $(4.226\ldots, 13.84\ldots)$. || A1
+~check $h(4) = 0.64 - 4.8 + 8 + 10 = 13.84$, very close to the maximum.
+= $13.8$ m, at $x = 4.23$ m
+?? near(R(1,100)*4.2265**3-0.3*4.2265**2+2*4.2265+10,13.8)
+(b) [2] State the range of $h$ for $0 \le x \le 20$.
+~plan The range goes from the lowest height to the highest one. Look for the lowest point inside the domain.
+>> The local minimum is $(15.8, 6.15)$ || Use G-Solv, then MIN. It is lower than both ends. || M1
+~rule Local and global extrema | lowest point on $0 \le x \le 20$
+>> $6.15 \le h \le 13.8$ || Join it with the greatest height, $13.84\ldots$ m. || A1
+~rule Domain and range | the outputs for $0 \le x \le 20$
+~check The two turns are the same distance from $h(10) = 10$: $13.85 - 10 = 3.85$ and $10 - 6.15 = 3.85$.
+= $6.15 \le h \le 13.8$
+?? near(R(1,100)*15.7735**3-0.3*15.7735**2+2*15.7735+10,6.15)
+(c) [3] Show that the track is exactly $12$ m high at some point between $x = 7$ and $x = 8$, then find that point.
+~plan Show that $12$ lies between the heights at the two ends. Then let the calculator find the point.
+>> $h(7) = 12.73$ and $h(8) = 11.92$ || Put in both ends. || M1
+>> $12$ is between these heights and $h$ is continuous, so $h(x) = 12$ in between || Name the reason. || R1
+~rule Intermediate value theorem | $k = 12$, from $12.73$ to $11.92$
+>> $x = 7.91$ m || Graph $y = 12$ too and use G-Solv, then ISCT. || A1
+~rule Intersections | $h(x) = 12$
+~check $h(7.9) = 12.007$ and $h(8) = 11.92$, so $12$ is reached just after $7.9$.
+= $x = 7.91$ m
+?? near(0.01*343-0.3*49+14+10,12.73) and near(0.01*512-0.3*64+16+10,11.92) and near(nsolve(0.01*x**3-0.3*x**2+2*x-2,x,7.9),7.91)
+(d) [2] A second track has the height $0.01x^3 - 0.35x^2 + 2.2x + 6$ meters. Write the vertical distance from the second track up to the first as a polynomial.
+~plan A distance upward is the top height minus the bottom height. Keep the whole second rule in a bracket.
+>> $(0.01x^3 - 0.3x^2 + 2x + 10) - (0.01x^3 - 0.35x^2 + 2.2x + 6)$ || Subtract the lower track from the upper one. || M1
+~rule Vertical distance | upper $h(x)$, lower the second track
+>> $= 0.05x^2 - 0.2x + 4$ || Change every sign in the second bracket and combine the like terms. || A1
+~rule Like terms | the $x^3$ terms cancel
+~check At $x = 10$ the heights are $10$ and $3$, a distance of $7$, and $5 - 2 + 4 = 7$.
+= $0.05x^2 - 0.2x + 4$
+?? 10-35+22+6==3 and 5-2+4==7

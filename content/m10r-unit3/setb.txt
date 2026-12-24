@@ -1,0 +1,226 @@
+@@mcq 1 | Key idea
+$y$ varies inversely with $x$, and the graph passes through $(3, 8)$. Which other point is on the graph?
+* $(12, 2)$ :: $12 \times 2 = 24$, the same as $3 \times 8$.
+- $(6, 16)$ :: What happens to $y$ when $x$ is doubled? ::: Doubled both numbers. That is direct variation.
+- $(4, 7)$ :: Multiply the two coordinates. ::: Kept the sum $11$ the same. In inverse variation the product stays the same.
+- $(-3, 8)$ :: Multiply the two coordinates. ::: Used the symmetry of a parabola. Here the product would change sign to $-24$.
+~plan Inverse variation has one number that never changes. Find it from the given point and test the others.
+>> $k = 3 \times 8 = 24$ || Multiply the coordinates of the given point.
+~rule Inverse variation | $x = 3$, $y = 8$
+>> $12 \times 2 = 24$ || Look for the same product.
+~check From $3$ to $12$ is $4$ times as large, and from $8$ to $2$ is a quarter.
+?? 3*8==12*2
+@@mcq 3 | Key idea
+Which function has the asymptotes $x = -2$ and $y = 5$?
+* $y = \dfrac{3}{x + 2} + 5$ :: The bottom is $0$ at $x = -2$, and $5$ is added.
+- $y = \dfrac{3}{x - 2} + 5$ :: Which value of $x$ makes the bottom $0$? ::: Copied the sign of $-2$ into the bottom. This has the asymptote $x = 2$.
+- $y = \dfrac{5}{x + 2}$ :: What does $y$ approach far from zero? ::: Put the $5$ on top. This graph approaches $y = 0$.
+- $y = \dfrac{3}{x + 5} - 2$ :: Which number belongs with $x$? ::: Swapped the two asymptotes.
+~plan The vertical asymptote comes from the bottom of the fraction, and the horizontal one from the number outside it.
+>> $x + 2 = 0$ at $x = -2$ || Choose the bottom that is $0$ there.
+~rule Reciprocal function | $h = -2$, $k = 5$
+>> $y = \dfrac{3}{x + 2} + 5$ || Add the height of the horizontal asymptote.
+~check At $x = 298$ the fraction is $0.01$, so $y = 5.01$, very close to $5$.
+?? near(3/(298+2)+5,5.01)
+@@mcq 5 | Key idea
+Which function has a hole at $x = 4$ and a vertical asymptote at $x = -1$?
+* $y = \dfrac{(x - 4)(x + 2)}{(x - 4)(x + 1)}$ :: $x - 4$ cancels and $x + 1$ stays on the bottom.
+- $y = \dfrac{(x + 1)(x + 2)}{(x + 1)(x - 4)}$ :: Which factor cancels here? ::: Swapped the two. This has its hole at $-1$ and its asymptote at $4$.
+- $y = \dfrac{x - 4}{x + 1}$ :: What happens at $x = 4$ here? ::: Put $x - 4$ only on top, which gives a zero at $4$, not a hole.
+- $y = \dfrac{x + 2}{(x - 4)(x + 1)}$ :: Does anything cancel? ::: Put both factors on the bottom without cancelling, so there are two asymptotes.
+~plan A hole and an asymptote both come from zeros of the bottom. The difference is whether the factor cancels.
+>> $x - 4$ must be on the top and the bottom || Make the factor for the hole cancel.
+~rule Hole in a graph | the factor is $x - 4$
+>> $x + 1$ must be on the bottom only || Keep the factor for the asymptote.
+~rule Excluded values | $x \ne 4$ and $x \ne -1$
+~check After cancelling, $y = \dfrac{x + 2}{x + 1}$, which has the value $\tfrac65$ at $x = 4$. So the hole is at that height.
+?? R(4+2,4+1)==R(6,5)
+@@mcq 6 | First step
+For which values of $x$ is $\dfrac{x^2 - 5x}{x^2 - 25}$ undefined?
+* $5$ and $-5$ :: The bottom is $(x - 5)(x + 5)$ before anything cancels.
+- $-5$ only :: Test $x = 5$ in the expression as it is written. ::: Simplified first. The factor $x - 5$ cancels, but $x = 5$ still gives $\tfrac00$ at the start.
+- $0$ and $5$ :: Which part of a fraction must not be $0$? ::: Used the zeros of the top.
+- $5$ only :: How many numbers have the square $25$? ::: Took only the positive root of $25$.
+~plan Only the bottom decides where a fraction is undefined, and it must be used before anything is cancelled.
+>> $x^2 - 25 = (x - 5)(x + 5)$ || Factor the bottom.
+~rule Difference of squares | $a = x$, $b = 5$
+>> $x = 5$ or $x = -5$ || Find the values that make the bottom $0$.
+~rule Excluded values | $(x - 5)(x + 5) = 0$
+~check Both squares are $25$, so the bottom is $25 - 25$ for each value.
+?? set(solve(x**2-25,x))=={5,-5}
+@@mcq 8 | Common mistake
+Which is equal to $\dfrac{2}{x} + \dfrac{3}{x^2}$?
+* $\dfrac{2x + 3}{x^2}$ :: $\dfrac{2}{x} = \dfrac{2x}{x^2}$.
+- $\dfrac{5}{x + x^2}$ :: Fractions are not added top to top and bottom to bottom. ::: Added the tops and the bottoms. With numbers, $\tfrac12 + \tfrac12$ is not $\tfrac24$.
+- $\dfrac{5}{x^2}$ :: What must happen to the $2$ when the bottom changes? ::: Changed the bottom $x$ to $x^2$ but left the top as $2$.
+- $\dfrac{2x + 3}{x^3}$ :: What is the smallest expression that both bottoms divide? ::: Multiplied the bottoms to get $x^3$, but the top belongs to $x^2$.
+~plan The bottoms are different, so build one common bottom. Notice that $x$ already divides $x^2$.
+>> $\dfrac{2}{x} = \dfrac{2x}{x^2}$ || Multiply the top and bottom of the first fraction by $x$.
+~rule Equivalent fractions | $a = 2$, $b = x$, $k = x$
+>> $\dfrac{2x}{x^2} + \dfrac{3}{x^2} = \dfrac{2x + 3}{x^2}$ || Add the tops over the common bottom.
+~rule Adding fractions | $a = 2x$, $b = 3$, $c = x^2$
+~check With $x = 2$ the two fractions are $1$ and $\tfrac34$, and the answer is $\tfrac74$, their sum.
+?? simplify(2/x+3/x**2-(2*x+3)/x**2)==0
+@@mcq 10 | Common mistake
+An equation has the denominators $x + 2$ and $x^2 - 4$. Solving it correctly leads to $x = 2$ or $x = 5$. What is the solution?
+* $x = 5$ only :: $x = 2$ makes $x^2 - 4$ equal to $0$.
+- $x = 2$ and $x = 5$ :: Put each value into both denominators. ::: Kept both values without testing them in the denominators.
+- $x = 2$ only :: Put $x = 2$ into $x^2 - 4$. ::: Rejected the wrong value. At $x = 5$ the denominators are $7$ and $21$.
+- There is no solution :: Does $x = 5$ cause any problem? ::: One bad value does not remove the other one.
+~plan Multiplying by the LCD can let in a value that the first equation does not allow. Test both denominators.
+>> $x = 2$: $x^2 - 4 = 0$ || Put $2$ into the denominators. This value is not allowed.
+~rule Excluded values | $x \ne 2$ and $x \ne -2$
+>> $x = 5$: $x + 2 = 7$ and $x^2 - 4 = 21$ || Put $5$ into the denominators. Neither is $0$.
+~check $x^2 - 4 = (x - 2)(x + 2)$ is zero only at $2$ and $-2$, so $5$ is safe.
+?? 2**2-4==0 and 5**2-4==21
+@@mcq 11 | Key idea
+The inverse of $f$ is $f^{-1}(x) = \dfrac{6}{x} - 2$. What is $f(x)$?
+* $\dfrac{6}{x + 2}$ :: Solving $x = \dfrac6y - 2$ for $y$ gives this.
+- $\dfrac{6}{x - 2}$ :: What undoes subtracting $2$? ::: Kept the sign of the $2$. Moving it to the other side changes the sign.
+- $\dfrac{6}{x} + 2$ :: Which step must be undone first? ::: Changed only the sign of the $2$. The addition has to happen before the division.
+- $\dfrac{x + 2}{6}$ :: Solve $x + 2 = \dfrac6y$ for $y$ again. ::: Turned the fraction over. This is $\tfrac1y$, not $y$.
+~plan The inverse of the inverse is $f$ itself, so swap the letters in the given rule and solve.
+>> $x = \dfrac{6}{y} - 2$, so $x + 2 = \dfrac{6}{y}$ || Swap $x$ and $y$, then add $2$.
+~rule Inverse points | the input and output change places
+>> $y = \dfrac{6}{x + 2}$ || Multiply by $y$ and divide by $x + 2$.
+~check $f^{-1}(3) = 0$, and the answer gives $f(0) = \tfrac62 = 3$.
+?? R(6,3)-2==0 and R(6,0+2)==3
+@@frq 2 | On-level | Sharing the cost of a bus
+A school rents a bus for $2400$ baht for a trip. Each student also pays $150$ baht for a ticket. With $n$ students, the cost for each student is $C(n) = \dfrac{2400}{n} + 150$ baht. The bus has $40$ seats.
+(a) [2] Find $C(16)$ and $C(40)$.
+~plan Divide the bus by the number of students first. The ticket is added after that.
+>> $C(16) = \dfrac{2400}{16} + 150 = 300$ || Put in $n = 16$. || A1
+~rule Function notation | the input is the number of students
+>> $C(40) = \dfrac{2400}{40} + 150 = 210$ || Put in $n = 40$. || A1
+~check $16$ students pay $16 \times 300 = 4800$ baht, which is $2400$ for the bus and $2400$ for tickets.
+= $300$ baht and $210$ baht
+?? 2400/16+150==300 and 2400/40+150==210
+(b) [2] How many students are there if each one pays $230$ baht?
+~plan Take away the ticket. What is left is one student's share of the bus.
+>> $\dfrac{2400}{n} = 230 - 150 = 80$ || Subtract $150$ from both sides. || M1
+>> $n = \dfrac{2400}{80} = 30$ || Multiply by $n$ and divide by $80$. || A1
+~rule Inverse variation | the share times the number of students is always $2400$
+~check Thirty students at $80$ baht each pay exactly $2400$ baht for the bus.
+= $30$ students
+?? 2400/30+150==230
+(c) [2] State the domain and the range of $C$ in this context.
+~plan Think about which numbers of students make sense, then what happens to the cost at each end.
+>> $n$ is a whole number from $1$ to $40$ || Use the seats on the bus. Students are counted in whole numbers. || A1
+~rule Domain and range | the inputs are numbers of students
+>> The costs run from $210$ baht ($40$ students) to $2550$ baht ($1$ student) || Find the cost at both ends. More students means a lower cost. || A1
+~check $C(1) = 2400 + 150 = 2550$, and every other cost is lower.
+= Whole numbers $1 \le n \le 40$; costs from $210$ to $2550$ baht
+?? 2400+150==2550
+@@frq 3,4 | On-level | From the other form
+$f(x) = 3 - \dfrac{6}{x + 1}$
+(a) [2] Write $f(x)$ as a single fraction.
+~plan The $3$ has no visible bottom. Give it the bottom $x + 1$, then subtract the tops.
+>> $\dfrac{3(x + 1)}{x + 1} - \dfrac{6}{x + 1}$ || Write $3$ as a fraction over $x + 1$. || M1
+~rule Equivalent fractions | $\tfrac31$ with $k = x + 1$
+>> $= \dfrac{3x + 3 - 6}{x + 1} = \dfrac{3x - 3}{x + 1}$ || Subtract the tops and simplify. || A1
+~rule Adding fractions | the common bottom is $x + 1$
+~check When $x = 2$ the first form is $3 - 2$ and the single fraction is $\tfrac33$. Both are $1$.
+= $\dfrac{3x - 3}{x + 1}$
+?? simplify(3-6/(x+1)-(3*x-3)/(x+1))==0
+(b) [3] Sketch the graph of $f(x) = 3 - \dfrac{6}{x + 1}$ with its asymptotes and intercepts.
+
+[[plot -10 8 -8 12 | grid]]
+~plan This form shows both asymptotes at once. The intercepts then decide where each branch goes.
+>> Asymptotes $x = -1$ and $y = 3$ || Read them from the rule. || A1
+~rule Reciprocal function | $h = -1$, $k = 3$, $a = -6$
+>> Intercepts $(0, -3)$ and $(1, 0)$ || Put $x = 0$: $3 - 6 = -3$. Put $y = 0$: $x + 1 = 2$. || A1
+~rule Intercepts | $x = 0$, then $y = 0$
+>> [[plot -10 8 -8 12 | grid | rat -6,-1,3 | pt 0,-3 e (0, −3) | pt 1,0 se (1, 0)]] || Draw two branches that get close to the asymptotes. || A1
+~check The left branch is above $y = 3$: at $x = -3$ the height is $3 + 3 = 6$.
+= Branches about $x = -1$ and $y = 3$, through $(0, -3)$ and $(1, 0)$
+?? 3-6==-3 and 3-R(6,2)==0 and 3-R(6,-2)==6
+@@frq 6,7 | On-level | Multiply
+(a) [4] Simplify $\dfrac{x^2 - x - 12}{x^2 - 9} \cdot \dfrac{2x^2 - 6x}{x^2 - 4x}$ and state the restrictions.
+~plan Nothing can cancel while there are sums. Factor all four parts, then look for equal factors on the top and bottom.
+>> $\dfrac{(x - 4)(x + 3)}{(x - 3)(x + 3)} \cdot \dfrac{2x(x - 3)}{x(x - 4)}$ || Factor each top and each bottom. || M1A1
+~rule Factoring a trinomial | product $-12$, sum $-1$
+~rule Difference of squares | $a = x$, $b = 3$
+>> $= 2$ || Cancel $x - 4$, $x + 3$, $x - 3$ and $x$. || A1
+~rule Cancelling a common factor | four factors are on both the top and the bottom
+>> $x \ne \pm3$, $x \ne 0$, $x \ne 4$ || Use every factor that was on a bottom at the start. || A1
+~rule Excluded values | $(x - 3)(x + 3) \ne 0$ and $x(x - 4) \ne 0$
+~check Try $x = 1$: $\tfrac{-12}{-8} \cdot \tfrac{-4}{-3} = \tfrac32 \cdot \tfrac43 = 2$.
+= $2$, $x \ne 0, 4, \pm3$
+?? simplify((x**2-x-12)/(x**2-9)*(2*x**2-6*x)/(x**2-4*x))==2
+@@frq 8 | On-level | Subtract
+(a) [4] Simplify $\dfrac{x}{x - 3} - \dfrac{2}{x + 1}$ and state the restrictions.
+~plan The bottoms share nothing, so the common bottom is their product. Keep the second top in a bracket.
+>> $\dfrac{x(x + 1)}{(x - 3)(x + 1)} - \dfrac{2(x - 3)}{(x - 3)(x + 1)}$ || Give each fraction the bottom $(x - 3)(x + 1)$. || M1A1
+~rule Equivalent fractions | $k = x + 1$ for the first and $k = x - 3$ for the second
+>> $= \dfrac{x^2 + x - 2x + 6}{(x - 3)(x + 1)}$ || Expand the tops. The last sign is plus: $-2 \times (-3) = 6$. || M1
+~rule Distributive property | $-2$ multiplies $x - 3$
+>> $= \dfrac{x^2 - x + 6}{(x - 3)(x + 1)}$, $x \ne 3, -1$ || Combine the like terms and state the values that make a bottom $0$. || A1
+~rule Excluded values | $x - 3 \ne 0$ and $x + 1 \ne 0$
+~check Use $x = 1$ as a test value. The question gives $-\tfrac12 - 1$, and the answer gives $\tfrac{6}{-4}$. They agree.
+= $\dfrac{x^2 - x + 6}{(x - 3)(x + 1)}$, $x \ne 3, -1$
+?? simplify(x/(x-3)-2/(x+1)-(x**2-x+6)/((x-3)*(x+1)))==0
+@@frq 9 | On-level | A sum of fractions on top
+(a) [4] Simplify $\dfrac{\frac{1}{x} + \frac{1}{3}}{x + 3}$ and state the restrictions.
+~plan The small fractions have the bottoms $x$ and $3$. Multiply the whole top and the whole bottom by $3x$ to clear them.
+>> $\dfrac{3x\left(\frac{1}{x} + \frac{1}{3}\right)}{3x(x + 3)}$ || Multiply the top and the bottom by $3x$. || M1
+~rule Equivalent fractions | $k = 3x$
+>> $= \dfrac{3 + x}{3x(x + 3)}$ || Multiply each small fraction: $\tfrac{3x}{x} = 3$ and $\tfrac{3x}{3} = x$. || A1
+~rule Distributive property | $3x$ multiplies both terms on the top
+>> $= \dfrac{1}{3x}$ || Cancel $x + 3$. It is the same as $3 + x$. || A1
+~rule Cancelling a common factor | $c = x + 3$
+>> $x \ne 0$, $x \ne -3$ || Use the bottoms of the first expression. || A1
+~rule Excluded values | $x$ and $x + 3$ are both on a bottom
+~check Try $x = 3$: the top is $\tfrac23$ and the bottom is $6$, which gives $\tfrac19 = \tfrac{1}{3(3)}$.
+= $\dfrac{1}{3x}$, $x \ne 0, -3$
+?? simplify((1/x+R(1,3))/(x+3)-1/(3*x))==0
+@@frq 10 | On-level | Test the answers
+(a) [5] Solve $\dfrac{x}{x + 1} + \dfrac{2}{x - 3} = \dfrac{8}{x^2 - 2x - 3}$.
+~plan Factor the last bottom: it is probably the product of the other two. Then one multiplication clears everything.
+>> $x^2 - 2x - 3 = (x + 1)(x - 3)$, so $x \ne -1$ and $x \ne 3$ || Factor the bottom and write down the values that are not allowed. || M1
+~rule Excluded values | $x + 1 \ne 0$ and $x - 3 \ne 0$
+>> $x(x - 3) + 2(x + 1) = 8$ || Multiply every term by $(x + 1)(x - 3)$. || M1
+~rule Least common denominator | $(x + 1)(x - 3)$
+>> $x^2 - x - 6 = 0$ || Expand, combine $-3x + 2x$, then subtract $8$. || A1
+~rule Distributive property | $x$ multiplies $x - 3$, and $2$ multiplies $x + 1$
+>> $(x - 3)(x + 2) = 0$, so $x = 3$ or $x = -2$ || Factor and set each factor equal to $0$. || A1
+~rule Zero product property | $x - 3 = 0$ or $x + 2 = 0$
+>> $x = -2$ only || Reject $x = 3$, because it makes two of the bottoms $0$. || R1
+~check The fractions on the left are $2$ and $-\tfrac25$ at $x = -2$. They add to $\tfrac85$, and the right side is $\tfrac85$ too.
+= $x = -2$
+?? solve(x/(x+1)+2/(x-3)-8/(x**2-2*x-3),x)==[-2]
+@@frq 3,10,11 | Multistage | Salt in a tank
+A tank holds salt water. When $x$ liters of weaker salt water are added, the concentration, in grams per liter, is $c(x) = \dfrac{60}{x + 4} + 2$, where $x \ge 0$.
+(a) [2] Find $c(6)$.
+~plan The input is the number of liters added. Work out the bottom of the fraction first.
+>> $c(6) = \dfrac{60}{6 + 4} + 2$ || Put in $x = 6$. || M1
+~rule Function notation | the input is $6$ liters
+>> $= 6 + 2 = 8$ grams per liter || Divide, then add. || A1
+~check At the start $c(0) = 15 + 2 = 17$, so $8$ is lower, as it should be after adding weaker water.
+= $8$ grams per liter
+?? 60/10+2==8
+(b) [3] How many liters are added when the concentration is $5$ grams per liter?
+~plan The output is known. Subtract the $2$ first, so that the fraction stands alone.
+>> $\dfrac{60}{x + 4} = 3$ || Set $c(x) = 5$ and subtract $2$. || M1
+>> $60 = 3(x + 4)$ || Multiply both sides by $x + 4$. || M1
+~rule Scaling an equation | both sides are multiplied by $x + 4$
+>> $x + 4 = 20$, so $x = 16$ liters || Divide by $3$ and subtract $4$. || A1
+~check With $16$ liters the bottom is $20$, so the concentration is $3 + 2$, which is $5$.
+= $16$ liters
+?? 60/(16+4)+2==5
+(c) [2] Interpret the horizontal asymptote of $c$.
+~plan Think about what the fraction does when $x$ becomes very large.
+>> $\dfrac{60}{x + 4} \to 0$, so $c \to 2$ || Divide $60$ by larger and larger numbers. || M1
+~rule Reciprocal function | $k = 2$
+>> After a lot of water is added, the concentration gets close to $2$ grams per liter || Say what it means for the tank. || R1
+>> [[plot 0 60 0 20 | fn 60/(x+4)+2 ; 0 60 | ha 2 | pt 16,5 ne (16, 5) | step 10 5 | xl x (liters added) | yl c (g/L)]]
+~check $c(596) = 0.1 + 2 = 2.1$, which is close to $2$ but still above it.
+= The concentration approaches $2$ grams per liter
+?? near(60/600+2,2.1)
+(d) [2] Find $c^{-1}(x)$ and say what it gives.
+~plan Swap the letters, then undo the $+2$, the division and the $+4$.
+>> $x - 2 = \dfrac{60}{y + 4}$, so $c^{-1}(x) = \dfrac{60}{x - 2} - 4$ || Swap $x$ and $y$, subtract $2$, then solve for $y$. || A1
+~rule Inverse points | the input and output change places
+>> It gives the liters to add for a concentration of $x$ grams per liter || Exchange the meanings of the input and the output. || R1
+~check With $6$ liters the concentration is $8$. Put $8$ into the inverse: $\tfrac{60}{6} - 4$ gives $6$ liters back.
+= $c^{-1}(x) = \dfrac{60}{x - 2} - 4$; the liters to add for a concentration $x$
+?? 60/(8-2)-4==6

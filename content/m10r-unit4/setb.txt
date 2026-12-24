@@ -1,0 +1,269 @@
+@@mcq 1 | Key idea
+In a right triangle $ABC$ with the right angle at $C$, $\sin A = \dfrac{5}{13}$. What is $\cos B$?
+* $\dfrac{5}{13}$ :: The side opposite $A$ is the side next to $B$.
+- $\dfrac{12}{13}$ :: Which leg is next to angle $B$? ::: This is $\cos A$. Seen from $B$ the two legs change roles.
+- $\dfrac{5}{12}$ :: Cosine uses the hypotenuse. ::: This is $\tan A$, which compares the two legs.
+- $\dfrac{13}{5}$ :: Can a cosine be greater than $1$? ::: Turned the ratio over. The hypotenuse goes on the bottom.
+~plan Draw the triangle and mark the two lengths. Then look at the same sides from the other angle.
+>> [[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,5 12,0 5 | side 0,0 12,5 13 | tag 0,0 w A | tag 12,0 se C | tag 12,5 ne B]]
+>> $\sin A = \dfrac{BC}{AB} = \dfrac{5}{13}$ || Read the side opposite $A$ and the hypotenuse.
+~rule Sine ratio | opposite $BC = 5$, hypotenuse $AB = 13$
+>> $\cos B = \dfrac{BC}{AB} = \dfrac{5}{13}$ || Notice that $BC$ is next to angle $B$.
+~rule Cosine ratio | adjacent $BC = 5$, hypotenuse $AB = 13$
+~check $A \approx 22.6^\circ$ and $B \approx 67.4^\circ$ add to $90^\circ$, and $\cos 67.4^\circ \approx \tfrac{5}{13}$.
+?? near(cos(pi/2-asin(R(5,13))),0.385)
+@@mcq 2 | Common mistake
+A leg next to a $35^\circ$ angle is $10$. Which is the hypotenuse?
+
+[[geo auto | poly 0,0 10,0 10,7.002 | rt 10,0 0,0 10,7.002 | side 10,0 0,0 10 | side 0,0 10,7.002 ? | ang 0,0 10,0 10,7.002 35°]]
+
+* $\dfrac{10}{\cos 35^\circ}$ :: $\cos 35^\circ = \dfrac{10}{\text{hypotenuse}}$.
+- $10\cos 35^\circ$ :: Is the hypotenuse longer or shorter than a leg? ::: Multiplied instead of dividing. This is about $8.2$, shorter than the leg.
+- $\dfrac{10}{\sin 35^\circ}$ :: Is the $10$ opposite the angle or next to it? ::: Used sine, but the $10$ is next to the angle.
+- $10\tan 35^\circ$ :: Which two sides does tangent compare? ::: This is the other leg. Tangent does not use the hypotenuse.
+~plan Two sides matter here: the leg next to the angle and the hypotenuse. One ratio links them.
+>> $\cos 35^\circ = \dfrac{10}{x}$ || Let $x$ be the hypotenuse. Write the ratio with the $10$ on top.
+~rule Cosine ratio | $\theta = 35^\circ$, adjacent $10$
+>> $x = \dfrac{10}{\cos 35^\circ}$ || Multiply by $x$, then divide by $\cos 35^\circ$.
+~check This is about $12.2$, which is longer than the leg, as a hypotenuse must be.
+?? near(10/cos(35*pi/180),12.2)
+@@mcq 3 | Conclusion
+In a right triangle, the leg next to the angle $\theta$ is half as long as the hypotenuse. What is $\theta$?
+* $60^\circ$ :: $\cos 60^\circ = 0.5$.
+- $30^\circ$ :: Is the short leg next to $\theta$ or opposite it? ::: Used $\sin\theta = 0.5$. That needs the opposite leg to be half of the hypotenuse.
+- $45^\circ$ :: What are the legs like at $45^\circ$? ::: Read "half" as half of $90^\circ$. At $45^\circ$ the two legs are equal.
+- $26.6^\circ$ :: Which side is the hypotenuse in the ratio? ::: Used $\tan\theta = 0.5$, which compares the two legs.
+~plan The words name two sides, the adjacent leg and the hypotenuse. That points to one ratio.
+>> [[geo auto | poly 0,0 5,0 5,8.66 | rt 5,0 0,0 5,8.66 | side 5,0 0,0 1 | side 0,0 5,8.66 2 | ang 0,0 5,0 5,8.66 θ]]
+>> $\cos\theta = \dfrac{1}{2}$ || Write the adjacent leg over the hypotenuse.
+~rule Cosine ratio | adjacent $1$, hypotenuse $2$
+>> $\theta = \cos^{-1}(0.5) = 60^\circ$ || Use the inverse of cosine.
+~rule Inverse trigonometric ratio | $k = 0.5$
+~check Two such triangles side by side make a triangle with three equal sides, and its angles are $60^\circ$.
+?? cos(pi/3)==R(1,2)
+@@mcq 5 | First step
+From the top of a $30$ m cliff, the angle of depression of a boat is $25^\circ$. How far is the boat from the foot of the cliff?
+
+[[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | dash 0,30 40,30 | side 0,30 0,0 30 m | ang 0,30 64.34,0 40,30 25° | tag 64.34,0 s boat]]
+
+* $\dfrac{30}{\tan 25^\circ}$ :: The angle at the boat is also $25^\circ$, and $30$ is opposite it.
+- $30\tan 25^\circ$ :: Which side is opposite the angle at the boat? ::: Put the unknown on top. Seen from the boat, the cliff is the opposite side.
+- $\dfrac{30}{\sin 25^\circ}$ :: Which side is the hypotenuse here? ::: This is the straight line from the cliff top to the boat, not the distance along the sea.
+- $30\cos 25^\circ$ :: Is the $30$ m the hypotenuse? ::: Treated the cliff as the longest side of the triangle.
+~plan The angle of depression is measured from the horizontal, outside the triangle. Move it down to the boat first.
+>> The angle at the boat is $25^\circ$ || Use the two horizontal lines, which are parallel.
+~rule Alternate angles | the line of sight crosses both horizontals
+>> $\tan 25^\circ = \dfrac{30}{x}$, so $x = \dfrac{30}{\tan 25^\circ}$ || Let $x$ be the distance. Write opposite over adjacent, then solve for $x$.
+~rule Tangent ratio | opposite $30$, adjacent $x$
+>> [[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | side 0,30 0,0 30 | side 64.34,0 0,0 x | ang 64.34,0 0,30 0,0 25° | tag 64.34,0 e boat]]
+~check This is about $64$ m. The angle is less than $45^\circ$, so the distance should be more than the height.
+?? near(30/tan(25*pi/180),64.3)
+@@mcq 7 | Key idea
+Town $B$ is due southeast of town $A$. What is the bearing of $A$ from $B$?
+* $315^\circ$ :: From $B$ you look northwest, which is $360^\circ - 45^\circ$.
+- $135^\circ$ :: From which town are you looking? ::: This is the bearing of $B$ from $A$, the opposite direction.
+- $045^\circ$ :: Measure clockwise from north. ::: Measured $45^\circ$ to the west of north. A true bearing always goes clockwise.
+- $225^\circ$ :: Which way does $225^\circ$ point? ::: This is southwest, so only one of the two directions was reversed.
+~plan "From $B$" means that you stand at $B$ and draw the north line there. Look back towards $A$.
+>> [[geo -1 6 -1.6 5.4 | seg 0,4 4,0 | north 4,0 4 | bear 4,0 315 315° | dot 0,4 | dot 4,0 | tag 0,4 w A | tag 4.4,0 e B]]
+>> The bearing of $B$ from $A$ is $135^\circ$ || Southeast is halfway between $090^\circ$ and $180^\circ$.
+>> $135^\circ + 180^\circ = 315^\circ$ || Turn around to look the other way.
+~rule Back bearing | the bearing from $A$ is $135^\circ$
+~check Northwest is halfway between west, $270^\circ$, and north, $360^\circ$, which is $315^\circ$.
+?? 135+180==315
+@@mcq 4 | Common mistake
+A chord of a circle with radius $10$ subtends an angle of $80^\circ$ at the center. Which expression is the length of the chord?
+
+[[geo auto 200 200 | circ 0,0 10 | plain 0,0 -6.428,-7.66 6.428,-7.66 | side -6.428,-7.66 0,0 10 | side 0,0 6.428,-7.66 10 | ang 0,0 -6.428,-7.66 6.428,-7.66 80° | dot 0,0]]
+
+* $20\sin 40^\circ$ :: Half the chord is $10\sin 40^\circ$.
+- $10\sin 40^\circ$ :: Which part of the chord does this give? ::: Stopped at half of the chord.
+- $10\sin 80^\circ$ :: Where is the right angle in the triangle? ::: Used sine in a triangle with no right angle. Split it in half first.
+- $20\cos 40^\circ$ :: Is half the chord next to the $40^\circ$ angle or opposite it? ::: Cosine gives the distance from the center to the chord, not half of the chord.
+~plan Two radii and the chord make an isosceles triangle. Cut it down the middle to get right angles.
+>> [[geo auto 200 200 | circ 0,0 10 | plain 0,0 -6.428,-7.66 6.428,-7.66 | dash 0,0 0,-7.66 | rt 0,-7.66 0,0 6.428,-7.66 | side 0,0 6.428,-7.66 10 | ang 0,0 0,-7.66 6.428,-7.66 40°]]
+>> Half the angle is $40^\circ$ || Draw the altitude from the center.
+~rule Isosceles triangle altitude | it cuts the $80^\circ$ angle and the chord in half
+>> Half the chord is $10\sin 40^\circ$, so the chord is $20\sin 40^\circ$ || Use the ratio for the opposite side, then double it.
+~rule Sine ratio | $\theta = 40^\circ$, hypotenuse $10$
+~check This is about $12.9$, which is less than the diameter, $20$.
+?? near(20*sin(40*pi/180),12.9)
+@@mcq 8 | Conclusion
+A box has a base of $3$ cm by $4$ cm and a height of $5$ cm. What angle does its space diagonal make with the base?
+
+[[solid box 4 3 5 | w 4 cm | d 3 cm | h 5 cm]]
+
+* $45^\circ$ :: The diagonal of the base is $5$ cm, equal to the height.
+- $51.3^\circ$ :: Which line in the base lies under the space diagonal? ::: Used the side of $4$ cm. The shadow of the space diagonal is the diagonal of the base.
+- $90^\circ$ :: Which edge is at $90^\circ$ to the base? ::: This is the angle of a vertical edge. The space diagonal leans.
+- $59.0^\circ$ :: Which line in the base lies under the space diagonal? ::: Used the side of $3$ cm instead of the diagonal of the base.
+~plan Find the shadow of the space diagonal on the base. The angle is between the diagonal and this shadow.
+>> Base diagonal: $\sqrt{3^2 + 4^2} = 5$ || Use the right triangle in the base.
+~rule Pythagorean theorem | $a = 3$, $b = 4$
+>> $\tan\theta = \dfrac55 = 1$, so $\theta = 45^\circ$ || Let $\theta$ be the angle. Compare the height with the shadow.
+~rule Tangent ratio | opposite $5$, adjacent $5$
+~rule Inverse trigonometric ratio | $\tan^{-1} 1$
+>> [[geo auto | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 5 | side 5,5 5,0 5 | ang 0,0 5,0 5,5 θ]]
+~check The upright triangle has two equal legs, and such a right triangle has angles of $45^\circ$.
+?? near(atan(5/sqrt(25))*180/pi,45)
+@@frq 1,2 | On-level | A support wire
+A straight wire goes from the top of an $11$ m vertical pole to the ground. It makes an angle of $41^\circ$ with the ground.
+
+[[geo auto | poly 0,0 12.654,0 12.654,11 | rt 12.654,0 0,0 12.654,11 | side 12.654,11 12.654,0 11 m | ang 0,0 12.654,0 12.654,11 41°]]
+
+(a) [4] Find the length of the wire, and the distance from the foot of the pole to the end of the wire.
+~plan The pole is opposite the known angle. One ratio links it to the wire and another links it to the ground.
+>> $\sin 41^\circ = \dfrac{11}{w}$ and $\tan 41^\circ = \dfrac{11}{d}$ || Let $w$ be the length of the wire and $d$ the distance on the ground. || M1M1
+~rule Sine ratio | $\theta = 41^\circ$, opposite $11$, hypotenuse $w$
+~rule Tangent ratio | $\theta = 41^\circ$, opposite $11$, adjacent $d$
+>> [[geo auto | poly 0,0 12.654,0 12.654,11 | rt 12.654,0 0,0 12.654,11 | side 12.654,11 12.654,0 11 | side 0,0 12.654,11 w | side 12.654,0 0,0 d | ang 0,0 12.654,0 12.654,11 41°]]
+>> $w = \dfrac{11}{\sin 41^\circ} = 16.8$ m $(16.76\ldots)$ || Multiply by $w$ and divide by $\sin 41^\circ$. || A1
+>> $d = \dfrac{11}{\tan 41^\circ} = 12.7$ m $(12.65\ldots)$ || Do the same with the tangent. || A1
+~check The three sides should fit the Pythagorean theorem: $11^2 + 12.65^2$ and $16.77^2$ are both about $281$.
+= Wire $16.8$ m, distance $12.7$ m
+?? near(11/sin(41*pi/180),16.8) and near(11/tan(41*pi/180),12.7)
+@@frq 1,3 | On-level | The diagonal of a screen
+A rectangular screen is $12$ cm high. Its diagonal is $20$ cm.
+
+[[geo auto | poly 0,0 16,0 16,12 0,12 | seg 0,0 16,12 | side 16,12 16,0 12 cm | side 16,12 0,0 20 cm]]
+
+(a) [4] Find the length of the screen, and the angle between the diagonal and the longer side.
+~plan The diagonal cuts the rectangle into right triangles, and the diagonal is the hypotenuse.
+>> $l^2 + 12^2 = 20^2$ || Let $l$ be the length of the screen. || M1
+~rule Pythagorean theorem | hypotenuse $20$, one leg $12$
+>> $l = \sqrt{400 - 144} = 16$ cm || Subtract, then take the root. || A1
+>> $\sin\theta = \dfrac{12}{20}$ || Let $\theta$ be the angle. The height is opposite it. || M1
+~rule Sine ratio | opposite $12$, hypotenuse $20$
+>> $\theta = \sin^{-1}(0.6) = 36.9^\circ$ $(36.86\ldots^\circ)$ || Use the inverse of sine. || A1
+~rule Inverse trigonometric ratio | $k = 0.6$
+>> [[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 l | side 16,12 16,0 12 | side 0,0 16,12 20 | ang 0,0 16,0 16,12 θ]]
+~check With the other ratio, $\tan^{-1}\left(\tfrac{12}{16}\right) = 36.9^\circ$ as well.
+= $16$ cm and $36.9^\circ$
+?? near(asin(R(12,20))*180/pi,36.9) and 12**2+16**2==20**2
+@@frq 4 | On-level | From the angle to the diagonals
+A rhombus has sides of $9$ cm. One of its angles is $70^\circ$.
+
+[[geo auto | poly -7.372,0 0,-5.162 7.372,0 0,5.162 | side 0,5.162 -7.372,0 9 cm | ang -7.372,0 0,-5.162 0,5.162 70°]]
+
+(a) [4] Find the lengths of both diagonals.
+~plan The diagonals cut the rhombus into four equal right triangles. Work in one of them, then double.
+>> Each right triangle has hypotenuse $9$ and an angle of $35^\circ$ || Draw both diagonals. They cut the angles in half. || M1
+~rule Rhombus diagonals | half of $70^\circ$ is $35^\circ$
+>> [[geo auto | poly -7.372,0 0,-5.162 7.372,0 0,5.162 | part -7.372,0 0,0 0,5.162 | dash -7.372,0 7.372,0 | dash 0,-5.162 0,5.162 | rt 0,0 -7.372,0 0,5.162 | side 0,5.162 -7.372,0 9 | ang -7.372,0 0,0 0,5.162 35°]]
+>> Half diagonals: $9\sin 35^\circ$ and $9\cos 35^\circ$ || Find the legs opposite and next to the $35^\circ$ angle. || M1
+~rule Sine ratio | hypotenuse $9$
+~rule Cosine ratio | hypotenuse $9$
+>> $2 \times 9\sin 35^\circ = 10.3$ cm $(10.32\ldots)$ || Double the shorter half. || A1
+>> $2 \times 9\cos 35^\circ = 14.7$ cm $(14.74\ldots)$ || Double the longer half. || A1
+~check The halves are the legs of the triangle: $5.162^2 + 7.372^2 \approx 81 = 9^2$.
+= $10.3$ cm and $14.7$ cm
+?? near(18*sin(35*pi/180),10.3) and near(18*cos(35*pi/180),14.7)
+@@frq 5,6 | On-level | Looking up
+A student stands on level ground, $35$ m from a building. The student's eyes are $1.6$ m above the ground. The angle of elevation of the top of the building is $38^\circ$.
+
+[[geo auto 240 200 | seg 0,0 35,27.345 | dash 0,0 35,0 | seg 35,-6 35,27.345 | seg 0,-6 35,-6 | seg 0,-6 0,0 | side 35,-6 0,-6 35 m | side 0,0 0,-6 1.6 m | ang 0,0 35,0 35,27.345 38°]]
+
+(a) [3] Find the height of the building.
+~plan The angle starts at the eyes, not at the ground. So the right triangle gives only the part above eye level.
+>> $\tan 38^\circ = \dfrac{h}{35}$ || Let $h$ be the height above eye level. || M1
+~rule Tangent ratio | $\theta = 38^\circ$, adjacent $35$
+>> [[geo auto 220 190 | poly 0,0 35,0 35,27.345 | rt 35,0 0,0 35,27.345 | side 35,0 0,0 35 | side 35,27.345 35,0 h | ang 0,0 35,0 35,27.345 38°]]
+>> $h = 35\tan 38^\circ = 27.34\ldots$ || Multiply both sides by $35$. Keep the unrounded value. || A1
+>> $27.34\ldots + 1.6 = 28.9$ m || Add the height of the eyes. || A1
+~check At $45^\circ$ the height above the eyes would be $35$ m, so $27$ m is reasonable for $38^\circ$.
+= $28.9$ m
+?? near(35*tan(38*pi/180)+1.6,28.9)
+@@frq 3,7 | On-level | The way back
+A ship is $30$ km west and $45$ km north of a port.
+(a) [4] Find the distance to the port and the bearing of the port from the ship.
+~plan Stand at the ship. The port is to the east and to the south, so the bearing is between $090^\circ$ and $180^\circ$.
+>> [[geo auto 190 230 | poly 0,45 0,0 30,0 | rt 0,0 0,45 30,0 | side 30,0 0,0 30 | side 0,45 0,0 45 | north 0,45 15 | tag 0,45 w ship | tag 30,0 e port | ang 0,45 0,0 30,0 θ]]
+>> $\sqrt{30^2 + 45^2} = \sqrt{2925} = 54.1$ km $(54.08\ldots)$ || The two distances are the legs of a right triangle. || M1A1
+~rule Pythagorean theorem | $a = 30$, $b = 45$
+>> $\theta = \tan^{-1}\left(\dfrac{30}{45}\right) = 33.7^\circ$ $(33.69\ldots^\circ)$ || Let $\theta$ be the angle at the ship, measured from south. || M1
+~rule Tangent ratio | opposite $30$, adjacent $45$
+~rule Inverse trigonometric ratio | $k = \tfrac{30}{45}$
+>> $180^\circ - 33.69\ldots^\circ = 146^\circ$ || Turn from north to south, then go back by $\theta$. || A1
+~check The port is more to the south than to the east, so the bearing should be closer to $180^\circ$ than to $090^\circ$.
+= $54.1$ km on a bearing of $146^\circ$
+?? near(sqrt(30**2+45**2),54.1) and near(180-atan(R(30,45))*180/pi,146)
+@@frq 8 | On-level | A square pyramid
+A pyramid has a square base with sides of $8$ cm. The top is above the center of the base, and each sloping edge is $11$ cm.
+
+[[solid pyr 8 9.434 | cap base 8 cm, sloping edge 11 cm]]
+
+(a) [4] Find the angle between a sloping edge and the base.
+~plan The shadow of a sloping edge goes from a corner to the center. So it is half of the diagonal of the base.
+>> Base diagonal: $\sqrt{8^2 + 8^2} = \sqrt{128} = 11.31\ldots$ || Use the right triangle in the base. || M1
+~rule Pythagorean theorem | $a = 8$, $b = 8$
+>> Half of it: $5.656\ldots$ cm || Go from a corner to the center only. || A1
+>> $\cos\theta = \dfrac{5.656\ldots}{11}$ || Let $\theta$ be the angle at the corner. The edge is the hypotenuse. || M1
+~rule Cosine ratio | adjacent $5.656\ldots$, hypotenuse $11$
+>> [[geo auto | poly 0,0 5.657,0 5.657,9.434 | rt 5.657,0 0,0 5.657,9.434 | side 5.657,0 0,0 5.66 | side 0,0 5.657,9.434 11 | ang 0,0 5.657,0 5.657,9.434 θ | tag 0,0 w corner | tag 5.657,0 e center]]
+>> $\theta = 59.1^\circ$ $(59.05\ldots^\circ)$ || Use the inverse of cosine. || A1
+~rule Inverse trigonometric ratio | $k = 0.5142\ldots$
+~check The height is $\sqrt{121 - 32} = 9.43$ cm, and $\tan^{-1}\left(\tfrac{9.43}{5.66}\right)$ is also about $59^\circ$.
+= $59.1^\circ$
+?? near(acos(4*sqrt(2)/11)*180/pi,59.1)
+@@frq 2,3,6 | Multistage | A zip line
+A straight zip line is $85$ m long. It goes from the top of a tower to a point on level ground, $80$ m from the foot of the tower.
+
+[[geo auto | poly 0,0 80,0 80,28.723 | rt 80,0 0,0 80,28.723 | side 80,0 0,0 80 m | side 0,0 80,28.723 85 m]]
+
+(a) [2] Find the angle between the zip line and the ground.
+~plan The known sides are next to the angle and opposite the right angle. That decides the ratio.
+>> $\cos\theta = \dfrac{80}{85}$ || Let $\theta$ be the angle with the ground. || M1
+~rule Cosine ratio | adjacent $80$, hypotenuse $85$
+>> [[geo auto | poly 0,0 80,0 80,28.723 | rt 80,0 0,0 80,28.723 | side 80,0 0,0 80 | side 0,0 80,28.723 85 | ang 0,0 80,0 80,28.723 θ]]
+>> $\theta = 19.7^\circ$ $(19.74\ldots^\circ)$ || Use the inverse of cosine. || A1
+~rule Inverse trigonometric ratio | $k = \tfrac{80}{85}$
+~check The two sides are nearly equal, so the angle between them should be small.
+= $19.7^\circ$
+?? near(acos(R(80,85))*180/pi,19.7)
+(b) [2] Find the height of the tower.
+~plan Two sides of the right triangle are given exactly, so there is no need for the rounded angle.
+>> $\sqrt{85^2 - 80^2} = \sqrt{825}$ || Subtract the square of the leg from the square of the hypotenuse. || M1
+~rule Pythagorean theorem | hypotenuse $85$, one leg $80$
+>> $= 28.7$ m $(28.72\ldots)$ || Take the square root. || A1
+~check With the angle, $85\sin 19.74^\circ \approx 28.7$.
+= $28.7$ m
+?? near(sqrt(825),28.7)
+(c) [3] A safety rule says that the angle with the ground must be at most $15^\circ$. The tower stays the same. How much farther from the tower must the point on the ground be?
+~plan The height is now the fixed side. Find the new distance on the ground, then compare it with $80$ m.
+>> $\tan 15^\circ = \dfrac{28.72\ldots}{x}$ || Let $x$ be the new distance from the foot of the tower. Use the unrounded height, $\sqrt{85^2 - 80^2}$. || M1
+~rule Tangent ratio | $\theta = 15^\circ$, opposite $28.72\ldots$
+>> $x = \dfrac{28.72\ldots}{\tan 15^\circ} = 107.1\ldots$ m || Multiply by $x$ and divide by $\tan 15^\circ$. || A1
+>> [[geo auto | poly 0,0 107.2,0 107.2,28.723 | rt 107.2,0 0,0 107.2,28.723 | side 107.2,0 0,0 x | side 107.2,28.723 107.2,0 28.7 | ang 0,0 107.2,0 107.2,28.723 15°]]
+>> $107.1\ldots - 80 = 27.2$ m || Subtract the first distance. || A1
+~check A smaller angle needs a longer distance for the same height, so the answer is positive.
+= At least $27.2$ m farther
+?? near(sqrt(825)/tan(15*pi/180)-80,27.2)
+@@frq 4,5,6 | Multistage | A regular octagon
+A pool has the shape of a regular octagon with sides of $5$ m.
+
+[[geo auto | poly -2.5,-6.036 2.5,-6.036 6.036,-2.5 6.036,2.5 2.5,6.036 -2.5,6.036 -6.036,2.5 -6.036,-2.5 | side 2.5,-6.036 -2.5,-6.036 5 m]]
+
+(a) [3] Find the area of the pool.
+~plan Lines from the center cut the octagon into $8$ equal isosceles triangles. Find the height of one of them.
+>> Central angle $\dfrac{360^\circ}{8} = 45^\circ$, so half of it is $22.5^\circ$ || Divide the full turn by the number of sides. || M1
+~rule Central angle of a regular polygon | $n = 8$
+~rule Isosceles triangle altitude | it cuts the angle and the side in half
+>> $a = \dfrac{2.5}{\tan 22.5^\circ} = 6.035\ldots$ || Let $a$ be the distance from the center to a side. Half the side is $2.5$ m. || A1
+~rule Tangent ratio | $\theta = 22.5^\circ$, opposite $2.5$, adjacent $a$
+>> [[geo auto | poly -2.5,-6.036 2.5,-6.036 6.036,-2.5 6.036,2.5 2.5,6.036 -2.5,6.036 -6.036,2.5 -6.036,-2.5 | part 0,0 -2.5,-6.036 2.5,-6.036 | dash 0,0 0,-6.036 | tag 0,-3.4 e a | side 2.5,-6.036 -2.5,-6.036 5]]
+>> $8 \times \dfrac12 \times 5 \times 6.035\ldots = 121$ m$^2$ $(120.7\ldots)$ || Find the area of one triangle and multiply by $8$. || A1
+~rule Area of a triangle | $b = 5$, $h = 6.035\ldots$
+~check The pool fits in a square with sides of about $12.1$ m, which has area $146$ m$^2$, so $121$ is reasonable.
+= $121$ m$^2$
+?? near(8*R(1,2)*5*2.5/tan(22.5*pi/180),121)
+(b) [3] A vertical pole stands at the center of the pool. From the middle of one side, the angle of elevation of its top is $28^\circ$. Find the height of the pole above the level of the ground.
+~plan The pole and the line from the center to the middle of a side meet at a right angle. That line can be found from the octagon.
+>> Distance from the middle of a side to the center: $\dfrac{2.5}{\tan 22.5^\circ} = 6.035\ldots$ m || Use half a side, $2.5$ m, and half of the central angle, $22.5^\circ$. || M1
+~rule Tangent ratio | $\theta = 22.5^\circ$, opposite $2.5$
+>> $\tan 28^\circ = \dfrac{p}{6.035\ldots}$ || Let $p$ be the height of the pole. || M1
+~rule Tangent ratio | $\theta = 28^\circ$, adjacent $6.035\ldots$
+>> [[geo auto | poly 0,0 6.036,0 6.036,3.209 | rt 6.036,0 0,0 6.036,3.209 | side 6.036,0 0,0 6.04 | side 6.036,3.209 6.036,0 p | ang 0,0 6.036,0 6.036,3.209 28°]]
+>> $p = 6.035\ldots \times \tan 28^\circ = 3.21$ m $(3.209\ldots)$ || Multiply both sides by the distance. || A1
+~check The angle is well below $45^\circ$, so the pole should be much shorter than $6$ m.
+= $3.21$ m
+?? near(2.5/tan(22.5*pi/180)*tan(28*pi/180),3.21)

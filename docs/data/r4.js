@@ -5267,22 +5267,22 @@ window.UNITS.r4={
  ],
  "set": [
   {
-   "id": "r4-s-m1",
+   "id": "r4-a-s-m1",
    "type": "mcq",
    "kind": "Definition",
    "stem": "What are the degree and name of $7 - 2x^3$?",
    "opts": [
     {
-     "t": "Degree $-2$, binomial",
-     "fb": "$-2$ is the leading coefficient.",
-     "ok": false,
-     "y": "Read the leading coefficient as the degree."
-    },
-    {
      "t": "Degree $7$, monomial",
      "fb": "$7$ is the constant term.",
      "ok": false,
      "y": "Read the constant as the degree."
+    },
+    {
+     "t": "Degree $-2$, binomial",
+     "fb": "$-2$ is the leading coefficient.",
+     "ok": false,
+     "y": "Read the leading coefficient as the degree."
     },
     {
      "t": "Degree $3$, trinomial",
@@ -5335,11 +5335,23 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m2",
+   "id": "r4-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "What is $(x^2 + 3x) - (x^2 - 3x)$?",
    "opts": [
+    {
+     "t": "$2x^2 + 6x$",
+     "fb": "$x^2 - x^2 = 0$.",
+     "ok": false,
+     "y": "Added the squared terms although they cancel."
+    },
+    {
+     "t": "$2x^2$",
+     "fb": "The squares are subtracted, so they cancel.",
+     "ok": false,
+     "y": "Added the squared terms although one is subtracted."
+    },
     {
      "t": "$6x$",
      "fb": "The squares cancel, and $3x - (-3x) = 6x$.",
@@ -5350,18 +5362,6 @@ window.UNITS.r4={
      "fb": "$-(-3x)$ is $+3x$, so the $x$-terms do not cancel.",
      "ok": false,
      "y": "Changed only the first sign in the second bracket."
-    },
-    {
-     "t": "$2x^2$",
-     "fb": "The squares are subtracted, so they cancel.",
-     "ok": false,
-     "y": "Added the squared terms although one is subtracted."
-    },
-    {
-     "t": "$2x^2 + 6x$",
-     "fb": "$x^2 - x^2 = 0$.",
-     "ok": false,
-     "y": "Added the squared terms although they cancel."
     }
    ],
    "sol": [
@@ -5403,11 +5403,23 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m3",
+   "id": "r4-a-s-m3",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "What is the coefficient of $x$ in the product $(x - 4)(3x + 2)$?",
    "opts": [
+    {
+     "t": "$14$",
+     "fb": "$-4 \\times 3x$ is negative.",
+     "ok": false,
+     "y": "Lost the minus sign on $-4$."
+    },
+    {
+     "t": "$-2$",
+     "fb": "Both the outer and the inner products are needed.",
+     "ok": false,
+     "y": "Used only one of the two products that give $x$."
+    },
     {
      "t": "$-10$",
      "fb": "The $x$-terms are $2x$ and $-12x$.",
@@ -5418,18 +5430,6 @@ window.UNITS.r4={
      "fb": "This is the constant term.",
      "ok": false,
      "y": "Read off the constant instead."
-    },
-    {
-     "t": "$-2$",
-     "fb": "Both the outer and the inner products are needed.",
-     "ok": false,
-     "y": "Used only one of the two products that give $x$."
-    },
-    {
-     "t": "$14$",
-     "fb": "$-4 \\times 3x$ is negative.",
-     "ok": false,
-     "y": "Lost the minus sign on $-4$."
     }
    ],
    "sol": [
@@ -5475,22 +5475,11 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m4",
+   "id": "r4-a-s-m4",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which product equals $x^2 - 100$?",
    "opts": [
-    {
-     "t": "$(x - 10)^2$",
-     "fb": "This has the middle term $-20x$.",
-     "ok": false,
-     "y": "Used the square of a difference, which keeps a middle term."
-    },
-    {
-     "t": "$(x + 10)(x - 10)$",
-     "fb": "The middle terms cancel.",
-     "ok": true
-    },
     {
      "t": "$(x - 50)(x + 2)$",
      "fb": "This has the middle term $-48x$.",
@@ -5498,10 +5487,21 @@ window.UNITS.r4={
      "y": "Chose factors whose middle terms do not cancel."
     },
     {
+     "t": "$(x - 10)^2$",
+     "fb": "This has the middle term $-20x$.",
+     "ok": false,
+     "y": "Used the square of a difference, which keeps a middle term."
+    },
+    {
      "t": "$(x + 10)^2$",
      "fb": "This is $x^2 + 20x + 100$.",
      "ok": false,
      "y": "Used the square of a sum, which keeps a middle term."
+    },
+    {
+     "t": "$(x + 10)(x - 10)$",
+     "fb": "The middle terms cancel.",
+     "ok": true
     }
    ],
    "sol": [
@@ -5539,16 +5539,16 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m5",
+   "id": "r4-a-s-m5",
    "type": "mcq",
    "kind": "First step",
    "stem": "What is the GCF of $20a^2b$, $15ab^2$ and $35ab$?",
    "opts": [
     {
-     "t": "$5a^2b^2$",
-     "fb": "$a^2$ does not divide $15ab^2$.",
+     "t": "$420a^2b^2$",
+     "fb": "This is the least common multiple.",
      "ok": false,
-     "y": "Took a power of $a$ and $b$ that some terms do not have."
+     "y": "Found a common multiple instead of a factor."
     },
     {
      "t": "$5ab$",
@@ -5562,10 +5562,10 @@ window.UNITS.r4={
      "y": "Took only the number and left the shared letters behind."
     },
     {
-     "t": "$420a^2b^2$",
-     "fb": "This is the least common multiple.",
+     "t": "$5a^2b^2$",
+     "fb": "$a^2$ does not divide $15ab^2$.",
      "ok": false,
-     "y": "Found a common multiple instead of a factor."
+     "y": "Took a power of $a$ and $b$ that some terms do not have."
     }
    ],
    "sol": [
@@ -5599,11 +5599,16 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m6",
+   "id": "r4-a-s-m6",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A student says that $x^2 + 7x + 5$ factors as $(x + 5)(x + 1)$. What is true?",
    "opts": [
+    {
+     "t": "It cannot be factored with whole numbers",
+     "fb": "The only pairs with product $5$ add to $6$ or $-6$.",
+     "ok": true
+    },
     {
      "t": "The factors are $(x + 7)(x + 5)$",
      "fb": "Their product has the constant $35$.",
@@ -5611,21 +5616,16 @@ window.UNITS.r4={
      "y": "Picked numbers that give the wrong constant."
     },
     {
-     "t": "The factors are $(x + 2)(x + 5)$",
-     "fb": "Their product has the constant $10$.",
-     "ok": false,
-     "y": "Picked numbers that give the wrong constant after expanding."
-    },
-    {
-     "t": "It cannot be factored with whole numbers",
-     "fb": "The only pairs with product $5$ add to $6$ or $-6$.",
-     "ok": true
-    },
-    {
      "t": "Nothing is wrong",
      "fb": "$(x + 5)(x + 1) = x^2 + 6x + 5$.",
      "ok": false,
      "y": "Did not expand to test the middle term."
+    },
+    {
+     "t": "The factors are $(x + 2)(x + 5)$",
+     "fb": "Their product has the constant $10$.",
+     "ok": false,
+     "y": "Picked numbers that give the wrong constant after expanding."
     }
    ],
    "sol": [
@@ -5660,7 +5660,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m7",
+   "id": "r4-a-s-m7",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which trinomial is a perfect square?",
@@ -5672,10 +5672,9 @@ window.UNITS.r4={
      "y": "Allowed a negative last term, which cannot be a square."
     },
     {
-     "t": "$x^2 - 9x + 18$",
-     "fb": "This is $(x - 3)(x - 6)$.",
-     "ok": false,
-     "y": "Confused a factorable trinomial with a perfect square."
+     "t": "$x^2 - 18x + 81$",
+     "fb": "$81 = 9^2$ and $2 \\times 9 = 18$.",
+     "ok": true
     },
     {
      "t": "$x^2 + 9x + 81$",
@@ -5684,9 +5683,10 @@ window.UNITS.r4={
      "y": "Used a middle term that is half of what the pattern needs."
     },
     {
-     "t": "$x^2 - 18x + 81$",
-     "fb": "$81 = 9^2$ and $2 \\times 9 = 18$.",
-     "ok": true
+     "t": "$x^2 - 9x + 18$",
+     "fb": "This is $(x - 3)(x - 6)$.",
+     "ok": false,
+     "y": "Confused a factorable trinomial with a perfect square."
     }
    ],
    "sol": [
@@ -5724,7 +5724,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-m8",
+   "id": "r4-a-s-m8",
    "type": "mcq",
    "kind": "First step",
    "stem": "Which method fits $x^3 - x^2 + 7x - 7$ best?",
@@ -5785,7 +5785,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f1",
+   "id": "r4-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Sort and name",
@@ -5852,7 +5852,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f2",
+   "id": "r4-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Add, then subtract",
@@ -5911,7 +5911,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f3",
+   "id": "r4-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Multiply out",
@@ -6018,7 +6018,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f4",
+   "id": "r4-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Patterns",
@@ -6100,7 +6100,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f5",
+   "id": "r4-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Common factors",
@@ -6186,7 +6186,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f6",
+   "id": "r4-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Trinomials",
@@ -6277,7 +6277,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f7",
+   "id": "r4-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Squares",
@@ -6355,7 +6355,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f8",
+   "id": "r4-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "Leading coefficient",
@@ -6418,7 +6418,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f9",
+   "id": "r4-a-s-f9",
    "type": "frq",
    "level": "On-level",
    "title": "Four terms",
@@ -6469,7 +6469,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f10",
+   "id": "r4-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "All the way",
@@ -6573,7 +6573,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f11",
+   "id": "r4-a-s-f11",
    "type": "frq",
    "level": "Multistage",
    "title": "A folded box",
@@ -6742,7 +6742,7 @@ window.UNITS.r4={
    "calc": false
   },
   {
-   "id": "r4-s-f12",
+   "id": "r4-a-s-f12",
    "type": "frq",
    "level": "Multistage",
    "title": "Consecutive numbers",
@@ -6917,6 +6917,1695 @@ window.UNITS.r4={
       }
      ],
      "ans": "$12$ and $14$, or $-14$ and $-12$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    4,
+    6,
+    7,
+    10
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "r4-b-s-m1",
+   "type": "mcq",
+   "kind": "Definition",
+   "stem": "Which polynomial is a trinomial of degree $4$?",
+   "opts": [
+    {
+     "t": "$4x^2 + x - 1$",
+     "fb": "Look at the exponents, not at the coefficients.",
+     "ok": false,
+     "y": "Took the coefficient $4$ for the degree. The degree here is $2$."
+    },
+    {
+     "t": "$x^4 - 6$",
+     "fb": "Count the terms.",
+     "ok": false,
+     "y": "The degree is right, but two terms make a binomial."
+    },
+    {
+     "t": "$5x - 2x^4 + 1$",
+     "fb": "It has three terms, and the greatest exponent is $4$.",
+     "ok": true
+    },
+    {
+     "t": "$x^4 + 3x^4 - 2x$",
+     "fb": "Combine like terms first.",
+     "ok": false,
+     "y": "This is $4x^4 - 2x$, which has only two terms."
+    }
+   ],
+   "sol": [
+    {
+     "p": "There are two things to test: the number of terms and the greatest exponent. Combine like terms before you count."
+    },
+    {
+     "w": "$5x - 2x^4 + 1 = -2x^4 + 5x + 1$",
+     "r": "Put the terms in order from the greatest power.",
+     "rules": [
+      [
+       "Standard form",
+       "terms in order from the greatest power to the least",
+       "the powers are $4$, $1$ and $0$"
+      ]
+     ],
+     "y": "Adding in a different order does not change the value, and this order puts the leading term first."
+    },
+    {
+     "w": "Three terms, greatest exponent $4$",
+     "r": "Count the terms and read the first exponent.",
+     "rules": [
+      [
+       "Names by number of terms",
+       "one term: monomial; two: binomial; three: trinomial",
+       "three terms"
+      ],
+      [
+       "Degree of a polynomial",
+       "the degree of a term is the sum of the exponents of its variables; a polynomial takes the greatest one",
+       "the degree of $-2x^4$ is $4$"
+      ]
+     ],
+     "y": "Terms are the parts that are added or subtracted, so like terms must be combined before counting.\nThe highest degree term grows fastest, so it sets the size of the whole expression."
+    },
+    {
+     "k": "None of its three terms are like terms, so it cannot become shorter."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "What must you subtract from $5x^2 + x$ to get $2x^2 + 4x$?",
+   "opts": [
+    {
+     "t": "$7x^2 + 5x$",
+     "fb": "Subtract it and see what is left.",
+     "ok": false,
+     "y": "Added the two polynomials."
+    },
+    {
+     "t": "$3x^2 - 3x$",
+     "fb": "$(5x^2 + x) - (3x^2 - 3x) = 2x^2 + 4x$.",
+     "ok": true
+    },
+    {
+     "t": "$3x^2 + 3x$",
+     "fb": "Subtract it and look at the $x$-term.",
+     "ok": false,
+     "y": "Got the size of the $x$-term right but lost its sign: $x - 4x = -3x$."
+    },
+    {
+     "t": "$-3x^2 + 3x$",
+     "fb": "This is what you would add.",
+     "ok": false,
+     "y": "Took the start away from the result, which has every sign the wrong way round."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The missing polynomial is the difference between where you start and where you end."
+    },
+    {
+     "w": "$(5x^2 + x) - (2x^2 + 4x)$",
+     "r": "Take the result away from the start."
+    },
+    {
+     "w": "$= 5x^2 + x - 2x^2 - 4x$",
+     "r": "Change the sign of every term in the second bracket.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$-1$ multiplies $2x^2 + 4x$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "w": "$= 3x^2 - 3x$",
+     "r": "Combine the $x^2$-terms and the $x$-terms.",
+     "rules": [
+      [
+       "Like terms",
+       "$px^n + qx^n = (p + q)x^n$",
+       "$5 - 2 = 3$ and $1 - 4 = -3$"
+      ]
+     ],
+     "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+    },
+    {
+     "k": "With $x = 1$ the start is $6$ and the result is $6$, so the missing part must be $0$, and $3 - 3 = 0$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The coefficient of $x$ in the product $(x + 5)(2x + k)$ is $3$. What is $k$?",
+   "opts": [
+    {
+     "t": "$-7$",
+     "fb": "$k + 10 = 3$.",
+     "ok": true
+    },
+    {
+     "t": "$-2$",
+     "fb": "The $5$ is multiplied by $2x$, not by $x$.",
+     "ok": false,
+     "y": "Used $k + 5 = 3$ and missed the coefficient $2$."
+    },
+    {
+     "t": "$\\dfrac{3}{5}$",
+     "fb": "That comes from the constant term.",
+     "ok": false,
+     "y": "Put $5k = 3$, but $5k$ is the term without $x$."
+    },
+    {
+     "t": "$13$",
+     "fb": "Be careful when you move the $10$.",
+     "ok": false,
+     "y": "Added $10$ to $3$ instead of subtracting it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Two of the four products contain $x$ to the first power. Only those matter."
+    },
+    {
+     "w": "$x \\cdot k + 5 \\cdot 2x = (k + 10)x$",
+     "r": "Collect the two products that give an $x$-term.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "each term of $x + 5$ multiplies each term of $2x + k$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "w": "$k + 10 = 3$, so $k = -7$",
+     "r": "Set the coefficient equal to $3$ and subtract $10$."
+    },
+    {
+     "k": "Expand the answer. The middle terms are $-7x$ and $10x$, which add to $3x$, and the last term is $-35$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m4",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which expression equals $(7 + 2x)(7 - 2x)$?",
+   "opts": [
+    {
+     "t": "$4x^2 - 49$",
+     "fb": "Which term comes first in both brackets?",
+     "ok": false,
+     "y": "Swapped the two squares, which changes every sign."
+    },
+    {
+     "t": "$49 - 28x + 4x^2$",
+     "fb": "The signs in the two brackets are different.",
+     "ok": false,
+     "y": "Used the pattern for $(7 - 2x)^2$, where the middle terms do not cancel."
+    },
+    {
+     "t": "$49 - 2x^2$",
+     "fb": "Square the whole of $2x$.",
+     "ok": false,
+     "y": "Squared only the $x$. The $2$ is part of the term, so it is squared too."
+    },
+    {
+     "t": "$49 - 4x^2$",
+     "fb": "The first square minus the second square.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The brackets hold the same two terms, once with plus and once with minus."
+    },
+    {
+     "w": "$(7 + 2x)(7 - 2x) = 7^2 - (2x)^2$",
+     "r": "Subtract the square of the second term from the square of the first.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = 7$, $b = 2x$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "w": "$= 49 - 4x^2$",
+     "r": "Square $7$, $2$ and $x$.",
+     "rules": [
+      [
+       "Power of a product",
+       "$(ab)^n = a^n b^n$",
+       "$(2x)^2 = 2^2 x^2$"
+      ]
+     ],
+     "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+    },
+    {
+     "k": "With $x = 1$ the product is $9 \\times 5 = 45$, and $49 - 4 = 45$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m5",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which two terms have the greatest common factor $6xy^2$?",
+   "opts": [
+    {
+     "t": "$6x^2y^2$ and $18x^2y^3$",
+     "fb": "Look at the power of $x$ in each.",
+     "ok": false,
+     "y": "Both terms contain $x^2$, so the greatest common factor has $x^2$."
+    },
+    {
+     "t": "$12xy^2$ and $24xy^3$",
+     "fb": "Find the greatest number that divides both.",
+     "ok": false,
+     "y": "Both numbers divide by $12$, so the factor $6$ is not the greatest."
+    },
+    {
+     "t": "$12xy^3$ and $18x^2y^2$",
+     "fb": "The numbers share $6$, and the lowest powers are $x$ and $y^2$.",
+     "ok": true
+    },
+    {
+     "t": "$12x^2y$ and $18xy^2$",
+     "fb": "Look at the power of $y$ in each.",
+     "ok": false,
+     "y": "The first term has only one $y$, so $y^2$ does not divide it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Test the number and each letter separately. For a letter, the lower of the two powers counts."
+    },
+    {
+     "w": "$12$ and $18$ share $6$",
+     "r": "Find the greatest number that divides both coefficients."
+    },
+    {
+     "w": "$x$ and $x^2$ share $x$; $y^3$ and $y^2$ share $y^2$",
+     "r": "Take the lower power of each letter.",
+     "rules": [
+      [
+       "Greatest common factor",
+       "the greatest number, with the lowest power of each variable, that divides every term",
+       "$6$, $x$ and $y^2$"
+      ]
+     ],
+     "y": "A higher power would not fit into the term that has the lowest one."
+    },
+    {
+     "k": "Taking out $6xy^2$ leaves $2y$ and $3x$, which share nothing more."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m6",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "For which value of $c$ can $2x^2 + 7x + c$ be factored with whole numbers?",
+   "opts": [
+    {
+     "t": "$3$",
+     "fb": "$6$ and $1$ have product $6$ and sum $7$.",
+     "ok": true
+    },
+    {
+     "t": "$4$",
+     "fb": "Look for two numbers with product $8$ and sum $7$.",
+     "ok": false,
+     "y": "The pairs for $8$ add to $9$ or $6$, never to $7$."
+    },
+    {
+     "t": "$7$",
+     "fb": "Look for two numbers with product $14$ and sum $7$.",
+     "ok": false,
+     "y": "The pairs for $14$ add to $15$ or $9$, never to $7$."
+    },
+    {
+     "t": "$2$",
+     "fb": "Look for two numbers with product $4$ and sum $7$.",
+     "ok": false,
+     "y": "The pairs for $4$ add to $5$ or $4$, never to $7$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The middle number is fixed. For each $c$, ask if two whole numbers have the product $2c$ and the sum $7$."
+    },
+    {
+     "w": "$c = 3$: product $2 \\times 3 = 6$, sum $7$, so use $6$ and $1$",
+     "r": "Test the options until a pair works.",
+     "rules": [
+      [
+       "Splitting the middle term",
+       "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+       "$a = 2$, $b = 7$, $c = 3$"
+      ]
+     ],
+     "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+    },
+    {
+     "w": "$2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3)$",
+     "r": "Split $7x$ and factor each pair."
+    },
+    {
+     "w": "$= (2x + 1)(x + 3)$",
+     "r": "Take out the common bracket.",
+     "rules": [
+      [
+       "Factoring by grouping",
+       "$ax + ay + bx + by = (a + b)(x + y)$",
+       "the common bracket is $x + 3$"
+      ]
+     ],
+     "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+    },
+    {
+     "k": "The outer and inner products are $6x$ and $x$, which add to $7x$, and $1 \\times 3 = 3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6,
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The area of a square is $4x^2 - 20x + 25$. Which expression is the length of its side? Assume that $x > 3$.",
+   "opts": [
+    {
+     "t": "$x - 5$",
+     "fb": "Take the square root of $4x^2$.",
+     "ok": false,
+     "y": "Lost the $4$. Squaring this gives only $x^2$ at the front."
+    },
+    {
+     "t": "$2x + 5$",
+     "fb": "Look at the sign of the middle term.",
+     "ok": false,
+     "y": "Squaring this gives $+20x$ in the middle."
+    },
+    {
+     "t": "$4x - 5$",
+     "fb": "Take the square root of $4x^2$.",
+     "ok": false,
+     "y": "Kept the coefficient $4$, but $(4x)^2$ is $16x^2$."
+    },
+    {
+     "t": "$2x - 5$",
+     "fb": "$(2x - 5)^2 = 4x^2 - 20x + 25$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The first and last terms are squares. If the middle term fits, the whole trinomial is one bracket squared."
+    },
+    {
+     "w": "$4x^2 = (2x)^2$ and $25 = 5^2$",
+     "r": "Write the first and last terms as squares."
+    },
+    {
+     "w": "$2(2x)(5) = 20x$, so the area is $(2x - 5)^2$",
+     "r": "Test the middle term, and copy its minus sign.",
+     "rules": [
+      [
+       "Square of a binomial",
+       "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+       "$a = 2x$, $b = 5$"
+      ]
+     ],
+     "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+    },
+    {
+     "k": "For $x = 4$ the area is $64 - 80 + 25 = 9$, and the side is $3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which expression can be factored by grouping its terms in pairs, in the order they are written?",
+   "opts": [
+    {
+     "t": "$x^3 + 3x^2 - 5x - 15$",
+     "fb": "$x^2(x + 3) - 5(x + 3)$ has a common bracket.",
+     "ok": true
+    },
+    {
+     "t": "$x^3 + 3x^2 + 5x - 15$",
+     "fb": "Factor the last two terms.",
+     "ok": false,
+     "y": "The pairs give $x + 3$ and $x - 3$, so there is no common bracket."
+    },
+    {
+     "t": "$x^3 - 3x^2 - 5x - 15$",
+     "fb": "Factor each pair.",
+     "ok": false,
+     "y": "The pairs give $x - 3$ and $x + 3$, so there is no common bracket."
+    },
+    {
+     "t": "$x^3 + 3x^2 - 5x + 15$",
+     "fb": "Factor the last two terms.",
+     "ok": false,
+     "y": "The pairs give $x + 3$ and $x - 3$, which are not the same bracket."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Factor the first pair and the last pair of each expression. Grouping works only when the two brackets match."
+    },
+    {
+     "w": "$x^3 + 3x^2 = x^2(x + 3)$",
+     "r": "Factor the first pair."
+    },
+    {
+     "w": "$-5x - 15 = -5(x + 3)$",
+     "r": "Factor the last pair, with the minus sign outside."
+    },
+    {
+     "w": "$(x + 3)(x^2 - 5)$",
+     "r": "Take out the bracket that both pairs share.",
+     "rules": [
+      [
+       "Factoring by grouping",
+       "$ax + ay + bx + by = (a + b)(x + y)$",
+       "the common bracket is $x + 3$"
+      ]
+     ],
+     "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+    },
+    {
+     "k": "At $x = -3$ the expression is $-27 + 27 + 15 - 15 = 0$, so $x + 3$ is a factor."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9,
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Simplify before you name",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $5x^3 + 2x - 5x^3 + 7x^2 - 9$ and write it in standard form. State its degree and its name by number of terms.",
+     "sol": [
+      {
+       "p": "Two of the terms are alike. They must be combined before the degree can be read."
+      },
+      {
+       "w": "$5x^3 - 5x^3 = 0$",
+       "r": "Combine the like terms in $x^3$. They cancel.",
+       "m": "M1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$5 - 5 = 0$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "$7x^2 + 2x - 9$",
+       "r": "Write the terms that are left from the greatest power to the least.",
+       "m": "A1",
+       "rules": [
+        [
+         "Standard form",
+         "terms in order from the greatest power to the least",
+         "the powers are $2$, $1$ and $0$"
+        ]
+       ],
+       "y": "Adding in a different order does not change the value, and this order puts the leading term first."
+      },
+      {
+       "w": "Degree $2$, trinomial",
+       "r": "Read the greatest exponent and count the terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Degree of a polynomial",
+         "the degree of a term is the sum of the exponents of its variables; a polynomial takes the greatest one",
+         "the greatest exponent is $2$"
+        ],
+        [
+         "Names by number of terms",
+         "one term: monomial; two: binomial; three: trinomial",
+         "three terms"
+        ]
+       ],
+       "y": "The highest degree term grows fastest, so it sets the size of the whole expression.\nTerms are the parts that are added or subtracted, so like terms must be combined before counting."
+      },
+      {
+       "k": "With $x = 1$ the first form gives $5 + 2 - 5 + 7 - 9 = 0$, and $7 + 2 - 9 = 0$."
+      },
+      {
+       "n": "Degree $3$ is wrong here, because no $x^3$ is left."
+      }
+     ],
+     "ans": "$7x^2 + 2x - 9$; degree $2$; trinomial"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "The missing piece",
+   "stem": "The points $A$, $B$, $C$ and $D$ are on a straight line in this order. $AB = 3x^2 - 2x$, $CD = x^2 + 6$ and the whole length is $AD = 8x^2 + 3x + 5$.\n\n[[geo auto 260 90 | seg 0,0 10,0 | pt 0,0 n A | pt 3.2,0 n B | pt 7.6,0 n C | pt 10,0 n D | dim 7.6,-1 3.2,-1 ?]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $BC$.",
+     "sol": [
+      {
+       "p": "The middle piece is what is left when both outer pieces are taken from the whole."
+      },
+      {
+       "w": "$BC = (8x^2 + 3x + 5) - (3x^2 - 2x) - (x^2 + 6)$",
+       "r": "Subtract the two known pieces from $AD$.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 8x^2 + 3x + 5 - 3x^2 + 2x - x^2 - 6$",
+       "r": "Change every sign in the brackets that are subtracted.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-1$ multiplies each bracket"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$= 4x^2 + 5x - 1$",
+       "r": "Combine the like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$8 - 3 - 1 = 4$, $3 + 2 = 5$ and $5 - 6 = -1$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "With $x = 1$ the pieces are $1$, $8$ and $7$, which add to $16$, and $AD = 8 + 3 + 5 = 16$."
+      }
+     ],
+     "ans": "$4x^2 + 5x - 1$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Area and volume",
+   "stem": "Expand and simplify each answer.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "A rectangle has sides $5x - 2$ and $3x + 7$. Find its area.",
+     "sol": [
+      {
+       "p": "An area is a product of the two sides, and two brackets with two terms each give four products."
+      },
+      {
+       "w": "$(5x - 2)(3x + 7) = 15x^2 + 35x - 6x - 14$",
+       "r": "Multiply each term of the first bracket by each term of the second.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "the sides are $5x - 2$ and $3x + 7$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$= 15x^2 + 29x - 14$",
+       "r": "Combine the like terms $35x$ and $-6x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$35 - 6 = 29$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "With $x = 1$ the sides are $3$ and $10$, and $15 + 29 - 14 = 30$."
+      }
+     ],
+     "ans": "$15x^2 + 29x - 14$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "A box has a base with area $x^2 + 5x + 6$ and height $2x - 1$. Find its volume.",
+     "sol": [
+      {
+       "p": "The volume is base area times height. The $2x$ and the $-1$ each multiply three terms."
+      },
+      {
+       "w": "$V = (2x - 1)(x^2 + 5x + 6)$",
+       "r": "Let $V$ be the volume. Multiply the height by the base area.",
+       "m": "M1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length times width is the base area, $x^2 + 5x + 6$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
+      },
+      {
+       "w": "$= 2x^3 + 10x^2 + 12x - x^2 - 5x - 6$",
+       "r": "Multiply out: six products in all.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2x$ and then $-1$ multiply the trinomial"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$= 2x^3 + 9x^2 + 7x - 6$",
+       "r": "Combine the like terms.",
+       "m": "A1"
+      },
+      {
+       "k": "With $x = 1$ the base is $12$ and the height is $1$, and $2 + 9 + 7 - 6 = 12$."
+      }
+     ],
+     "ans": "$2x^3 + 9x^2 + 7x - 6$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Use the patterns",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "For all $x$, $(4x + p)^2 = 16x^2 + qx + 9$, and $p$ is positive. Find $p$ and $q$.",
+     "sol": [
+      {
+       "p": "The last term of a squared bracket is the square of its second term, so start there."
+      },
+      {
+       "w": "$p^2 = 9$, so $p = 3$",
+       "r": "Compare the constant terms. Keep the positive root.",
+       "m": "A1"
+      },
+      {
+       "w": "$q = 2(4)(3) = 24$",
+       "r": "Compare the middle terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 4x$, $b = 3$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "k": "A quick test with $x = 1$: seven squared is $49$, and the three terms $16$, $24$ and $9$ also add to $49$."
+      }
+     ],
+     "ans": "$p = 3$, $q = 24$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $98$ as $100 - 2$, and use a pattern to find $98^2$ without a calculator.",
+     "sol": [
+      {
+       "p": "$100$ is easy to square, so squaring the bracket $100 - 2$ avoids long multiplication."
+      },
+      {
+       "w": "$(100 - 2)^2 = 100^2 - 2(100)(2) + 2^2$",
+       "r": "Expand the squared bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 100$, $b = 2$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$= 10\\,000 - 400 + 4 = 9604$",
+       "r": "Work out the three parts and combine them.",
+       "m": "A1"
+      },
+      {
+       "k": "The last digit agrees: $8 \\times 8 = 64$ ends in $4$."
+      }
+     ],
+     "ans": "$9604$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two kinds of common factor",
+   "stem": "Factor each expression.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "$15a^3b^2 - 10a^2b^3 + 5a^2b^2$",
+     "sol": [
+      {
+       "p": "Three terms share a number and both letters. The last term is the whole common factor, so watch what it leaves behind."
+      },
+      {
+       "w": "GCF $= 5a^2b^2$",
+       "r": "Take the greatest number and the lowest power of each letter.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$5$, $a^2$ and $b^2$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$= 5a^2b^2(3a - 2b + 1)$",
+       "r": "Divide each term by the GCF. The last one leaves $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "used backwards, to take out $5a^2b^2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "With $a = b = 1$ the terms add to $15 - 10 + 5 = 10$, and $5(3 - 2 + 1) = 10$."
+      }
+     ],
+     "ans": "$5a^2b^2(3a - 2b + 1)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "$2x(x + 6) + (x + 6)$",
+     "sol": [
+      {
+       "p": "Do not expand. A whole bracket is repeated, so the bracket is the common factor."
+      },
+      {
+       "w": "$2x(x + 6) + 1(x + 6)$",
+       "r": "Write the hidden $1$ in front of the second bracket.",
+       "m": "M1"
+      },
+      {
+       "w": "$= (x + 6)(2x + 1)$",
+       "r": "Take out the common bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "used backwards, to take out $x + 6$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "Three lots of a bracket: at $x = 1$ there are $2 + 1$ sevens, which is $21$."
+      }
+     ],
+     "ans": "$(x + 6)(2x + 1)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Both directions",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Factor $x^2 - 3x - 54$.",
+     "sol": [
+      {
+       "p": "The last number is negative, so the two numbers have opposite signs."
+      },
+      {
+       "w": "$-9 \\times 6 = -54$ and $-9 + 6 = -3$",
+       "r": "Find two numbers with product $-54$ and sum $-3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -9$, $q = 6$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$(x - 9)(x + 6)$",
+       "r": "Write one bracket for each number.",
+       "m": "A1"
+      },
+      {
+       "k": "With $x = 9$ the trinomial is $81 - 27 - 54 = 0$, as the factor $x - 9$ says."
+      }
+     ],
+     "ans": "$(x - 9)(x + 6)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "$x - 4$ is a factor of $x^2 + x + k$. Find the other factor and $k$.",
+     "sol": [
+      {
+       "p": "One of the two numbers is known, $-4$. The sum gives the second one, and then the product gives $k$."
+      },
+      {
+       "w": "$-4 + q = 1$",
+       "r": "Let $q$ be the number in the other factor, $x + q$. The sum is the coefficient of $x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -4$, and the sum is $1$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$q = 5$, so the other factor is $x + 5$",
+       "r": "Add $4$ to both sides.",
+       "m": "A1"
+      },
+      {
+       "w": "$k = -4 \\times 5 = -20$",
+       "r": "Multiply the two numbers to get the constant.",
+       "m": "A1"
+      },
+      {
+       "k": "$x = 4$ must give $0$: $16 + 4 - 20 = 0$."
+      }
+     ],
+     "ans": "$x + 5$ and $k = -20$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Difference of squares",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "A square with sides of $6$ cm is cut from a square with sides of $5y$ cm. Write the area that is left, and factor it.\n\n[[geo auto 170 170 | poly 0,0 15,0 15,15 0,15 | part 9,9 15,9 15,15 9,15 | side 15,0 0,0 5y | side 9,9 15,9 6]]",
+     "sol": [
+      {
+       "p": "Each square has an area that is a perfect square, and one is taken from the other."
+      },
+      {
+       "w": "$25y^2 - 36$",
+       "r": "Subtract the area of the small square from the area of the large one.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square",
+         "$P = 4s$ and $A = s^2$",
+         "$s = 5y$ and $s = 6$"
+        ]
+       ],
+       "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+      },
+      {
+       "w": "$= (5y + 6)(5y - 6)$",
+       "r": "Factor with the pattern.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 5y$, $b = 6$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "For $y = 2$ the area is $100 - 36 = 64$, and $16 \\times 4 = 64$."
+      }
+     ],
+     "ans": "$(5y + 6)(5y - 6)$ cm$^2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Use factoring to find $67^2 - 33^2$ without a calculator.",
+     "sol": [
+      {
+       "p": "Squaring both numbers is slow. Their sum is a round number, which makes the factored form easy."
+      },
+      {
+       "w": "$67^2 - 33^2 = (67 + 33)(67 - 33)$",
+       "r": "Factor before you calculate.",
+       "m": "M1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 67$, $b = 33$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$= 100 \\times 34 = 3400$",
+       "r": "Work out the brackets and multiply.",
+       "m": "A1"
+      },
+      {
+       "k": "Estimate: $70^2 - 30^2 = 4900 - 900 = 4000$, which has the same size."
+      }
+     ],
+     "ans": "$3400$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Put it in order first",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Factor $4 - 11x - 3x^2$ completely.",
+     "sol": [
+      {
+       "p": "The squared term is last and negative. Reorder the terms and take out $-1$, so that you can split the middle term as usual."
+      },
+      {
+       "w": "$-(3x^2 + 11x - 4)$",
+       "r": "Write the terms in standard form and take out $-1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Standard form",
+         "terms in order from the greatest power to the least",
+         "$-3x^2 - 11x + 4$"
+        ]
+       ],
+       "y": "Adding in a different order does not change the value, and this order puts the leading term first."
+      },
+      {
+       "w": "$-(3x^2 + 12x - x - 4)$",
+       "r": "Split $11x$ with $12$ and $-1$: product $-12$, sum $11$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "$a = 3$, $b = 11$, $c = -4$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+      },
+      {
+       "w": "$= -\\left[3x(x + 4) - 1(x + 4)\\right] = -(3x - 1)(x + 4)$",
+       "r": "Factor each pair, then take out the common bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the common bracket is $x + 4$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "k": "With $x = 1$ the expression is $4 - 11 - 3 = -10$, and $-(2)(5) = -10$."
+      },
+      {
+       "n": "$(1 - 3x)(x + 4)$ is also correct."
+      }
+     ],
+     "ans": "$-(3x - 1)(x + 4)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two variables",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Factor $6xy - 9x + 4y - 6$.",
+     "sol": [
+      {
+       "p": "Four terms with no factor common to all of them suggest pairs. Look for a pair that shares $x$."
+      },
+      {
+       "w": "$(6xy - 9x) + (4y - 6)$",
+       "r": "Group the first two terms and the last two.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 3x(2y - 3) + 2(2y - 3)$",
+       "r": "Take the GCF out of each pair.",
+       "m": "A1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$3x$ for the first pair and $2$ for the second"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$= (2y - 3)(3x + 2)$",
+       "r": "Take out the common bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the common bracket is $2y - 3$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "k": "Choose $x = 1$ and $y = 2$. The four terms add to $5$, and the factors are $1$ and $5$."
+      }
+     ],
+     "ans": "$(2y - 3)(3x + 2)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Keep going",
+   "stem": "Factor completely.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "$2x^3 + 28x^2 + 98x$",
+     "sol": [
+      {
+       "p": "Take out what all three terms share. Then look at the trinomial: its last number may be a square."
+      },
+      {
+       "w": "$2x(x^2 + 14x + 49)$",
+       "r": "Take out the GCF, $2x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$2$ and $x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$49 = 7^2$ and $14x = 2(x)(7)$",
+       "r": "Test for a perfect square.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x(x + 7)^2$",
+       "r": "Write the trinomial as a square.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = x$, $b = 7$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "k": "Undo it: $(x + 7)^2$ is $x^2 + 14x + 49$, and $2x$ times each term gives the original three terms."
+      }
+     ],
+     "ans": "$2x(x + 7)^2$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "$x^3 - 2x^2 - 16x + 32$",
+     "sol": [
+      {
+       "p": "Four terms suggest grouping. After that, check every bracket again, because one may still factor."
+      },
+      {
+       "w": "$x^2(x - 2) - 16(x - 2)$",
+       "r": "Factor each pair. Take out $-16$ so that the brackets match.",
+       "m": "M1"
+      },
+      {
+       "w": "$= (x - 2)(x^2 - 16)$",
+       "r": "Take out the common bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the common bracket is $x - 2$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "w": "$= (x - 2)(x + 4)(x - 4)$",
+       "r": "Factor the second bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 4$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "With $x = 0$: $(-2)(4)(-4) = 32$, the constant term."
+      }
+     ],
+     "ans": "$(x - 2)(x + 4)(x - 4)$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f11",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A path around a garden",
+   "stem": "A garden is $(2x + 6)$ m by $(x + 4)$ m. A path of width $x$ m goes all around the outside.\n\n[[geo auto 280 200 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | side 2,2 12,2 2x + 6 | side 12,2 12,8 x + 4 | name 1,5 x | name 7,9 x | name 7,5.6 garden]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find expressions for the length and the width of the whole rectangle, garden and path together.",
+     "sol": [
+      {
+       "p": "The path is on both sides, so each measurement grows by $x$ twice."
+      },
+      {
+       "w": "Length: $(2x + 6) + 2x = 4x + 6$",
+       "r": "Add the width of the path at both ends.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$2x + 2x = 4x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "Width: $(x + 4) + 2x = 3x + 4$",
+       "r": "Do the same for the other side.",
+       "m": "A1"
+      },
+      {
+       "k": "With $x = 1$ the garden is $8$ by $5$, and the whole rectangle is $10$ by $7$, which is $2$ more each way."
+      }
+     ],
+     "ans": "$4x + 6$ and $3x + 4$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Show that the area of the path is $10x^2 + 20x$.",
+     "sol": [
+      {
+       "p": "The path is the whole rectangle with the garden taken away, so two products are needed."
+      },
+      {
+       "w": "Whole area: $(4x + 6)(3x + 4) = 12x^2 + 34x + 24$",
+       "r": "Multiply the outer length and width.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$4x + 6$ and $3x + 4$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "Garden: $(2x + 6)(x + 4) = 2x^2 + 14x + 24$",
+       "r": "Multiply the length and width of the garden.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$2x + 6$ and $x + 4$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$(12x^2 + 34x + 24) - (2x^2 + 14x + 24)$",
+       "r": "Subtract the garden. Every sign in the second bracket changes.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 10x^2 + 20x$",
+       "r": "Combine the like terms.",
+       "m": "AG",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$12 - 2 = 10$, $34 - 14 = 20$ and $24 - 24 = 0$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "With $x = 1$ the areas are $70$ and $40$, and $70 - 40 = 30 = 10 + 20$."
+      }
+     ],
+     "ans": "$10x^2 + 20x$ (AG)"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Factor the area of the path, $10x^2 + 20x$.",
+     "sol": [
+      {
+       "p": "Both terms have a number and an $x$ in common."
+      },
+      {
+       "w": "GCF $= 10x$",
+       "r": "Take the greatest number and the lowest power of $x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$10$ and $x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$10x(x + 2)$",
+       "r": "Divide each term by $10x$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $x = 1$ the product is $10 \\times 3 = 30$ m$^2$, the same as $10 + 20$."
+      }
+     ],
+     "ans": "$10x(x + 2)$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "How much longer is the perimeter of the whole rectangle than the perimeter of the garden?",
+     "sol": [
+      {
+       "p": "Write both perimeters as polynomials in $x$, then subtract them."
+      },
+      {
+       "w": "$2(4x + 6 + 3x + 4) - 2(2x + 6 + x + 4) = (14x + 20) - (6x + 20)$",
+       "r": "Find each perimeter from its length and width.",
+       "m": "M1",
+       "rules": [
+        [
+         "Perimeter of a rectangle",
+         "$P = 2(l + w)$",
+         "$l = 4x + 6$, $w = 3x + 4$ outside, and $l = 2x + 6$, $w = x + 4$ inside"
+        ]
+       ],
+       "y": "Going once round the rectangle passes two lengths and two widths."
+      },
+      {
+       "w": "$= 8x$ meters",
+       "r": "Subtract. The numbers $20$ cancel.",
+       "m": "A1"
+      },
+      {
+       "k": "Each of the four sides is $2x$ longer, and $4 \\times 2x = 8x$."
+      }
+     ],
+     "ans": "$8x$ m"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    2,
+    3,
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "r4-b-s-f12",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Odd numbers",
+   "stem": "Every odd number can be written as $2n + 1$, where $n$ is a whole number. The next odd number is $2n + 3$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Expand and simplify $(2n + 3)^2 - (2n + 1)^2$.",
+     "sol": [
+      {
+       "p": "Square each bracket on its own. Keep the second result in brackets, because all of it is subtracted."
+      },
+      {
+       "w": "$(4n^2 + 12n + 9) - (4n^2 + 4n + 1)$",
+       "r": "Expand both squares.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 2n$, with $b = 3$ and then $b = 1$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$= 8n + 8$",
+       "r": "Subtract. The terms $4n^2$ cancel.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$12n - 4n = 8n$ and $9 - 1 = 8$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "For $n = 1$ the numbers are $5$ and $3$: $25 - 9 = 16$, and $8 + 8 = 16$."
+      }
+     ],
+     "ans": "$8n + 8$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Factor $8n + 8$. What does this tell you about the difference between the squares of two consecutive odd numbers?",
+     "sol": [
+      {
+       "p": "A factor in front of a bracket shows what the number can always be divided by."
+      },
+      {
+       "w": "$8n + 8 = 8(n + 1)$",
+       "r": "Take out the GCF.",
+       "m": "A1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$8$ divides both terms"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "The difference is always a multiple of $8$.",
+       "r": "Notice that $n + 1$ is a whole number.",
+       "m": "R1"
+      },
+      {
+       "k": "$7^2 - 5^2 = 24$ and $11^2 - 9^2 = 40$, both multiples of $8$."
+      }
+     ],
+     "ans": "$8(n + 1)$; it is always a multiple of $8$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Factor $4n^3 - n$ completely, and explain why it is the product of $n$ and two consecutive odd numbers.",
+     "sol": [
+      {
+       "p": "Take out the common letter first. What is left is one square minus another."
+      },
+      {
+       "w": "$4n^3 - n = n(4n^2 - 1)$",
+       "r": "Take out the GCF, $n$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "the lowest power is $n$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$= n(2n - 1)(2n + 1)$",
+       "r": "Factor the bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 2n$, $b = 1$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$2n - 1$ and $2n + 1$ are odd and differ by $2$, so they are consecutive odd numbers.",
+       "r": "Look at how far apart the two brackets are.",
+       "m": "R1",
+       "rules": [
+        [
+         "Even and odd numbers",
+         "every even number is $2n$ and every odd number is $2n + 1$, for a whole number $n$",
+         "$2n$ is even, so the numbers on each side of it are odd"
+        ]
+       ],
+       "y": "Even numbers split into two equal groups, and odd numbers have one left over."
+      },
+      {
+       "k": "For $n = 3$: $4(27) - 3 = 105$, and $3 \\times 5 \\times 7 = 105$."
+      }
+     ],
+     "ans": "$n(2n - 1)(2n + 1)$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "The product of two consecutive odd numbers is $195$. Use $(2n - 1)(2n + 1) = 195$ to find them.",
+     "sol": [
+      {
+       "p": "The left side is a pattern with no middle term, so expanding it leaves only $n^2$."
+      },
+      {
+       "w": "$4n^2 - 1 = 195$",
+       "r": "Expand with the pattern.",
+       "m": "M1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 2n$, $b = 1$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$n^2 = 49$, so $n = 7$ or $n = -7$",
+       "r": "Add $1$, divide by $4$, then take both square roots.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square roots of a number",
+         "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+         "$a = 49$"
+        ]
+       ],
+       "y": "A negative number squared is positive, so both signs give back $a$."
+      },
+      {
+       "w": "$13$ and $15$, or $-15$ and $-13$",
+       "r": "Put each value of $n$ into $2n - 1$ and $2n + 1$.",
+       "m": "A1"
+      },
+      {
+       "k": "$13 \\times 15 = 195$, and two negative numbers give the same product."
+      }
+     ],
+     "ans": "$13$ and $15$, or $-15$ and $-13$"
     }
    ],
    "marks": 10,

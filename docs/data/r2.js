@@ -5506,11 +5506,22 @@ window.UNITS.r2={
  ],
  "set": [
   {
-   "id": "r2-s-m1",
+   "id": "r2-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which point can be added to $\\{(0, 4), (1, 6), (2, 8)\\}$ so that the relation is still a function?",
    "opts": [
+    {
+     "t": "$(3, 4)$",
+     "fb": "$3$ is a new input. An output may repeat.",
+     "ok": true
+    },
+    {
+     "t": "$(0, 5)$",
+     "fb": "The input $0$ would have two outputs.",
+     "ok": false,
+     "y": "Gave the input $0$ a second output."
+    },
     {
      "t": "$(1, 8)$",
      "fb": "The input $1$ would have two outputs.",
@@ -5522,17 +5533,6 @@ window.UNITS.r2={
      "fb": "The input $2$ would have two outputs.",
      "ok": false,
      "y": "Gave the input $2$ a second output."
-    },
-    {
-     "t": "$(3, 4)$",
-     "fb": "$3$ is a new input. An output may repeat.",
-     "ok": true
-    },
-    {
-     "t": "$(0, 5)$",
-     "fb": "The input $0$ would have two outputs.",
-     "ok": false,
-     "y": "Gave the input $0$ a second output."
     }
    ],
    "sol": [
@@ -5570,11 +5570,17 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m2",
+   "id": "r2-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Let $f(x) = 5 - x$. A student says $f(x + 2) = 7 - x$. What is correct?",
    "opts": [
+    {
+     "t": "$f(x + 2) = 10 - 2x$",
+     "fb": "This multiplies the function by $2$.",
+     "ok": false,
+     "y": "Doubled the whole function instead of changing its input."
+    },
     {
      "t": "$f(x + 2) = 5 - 2x$",
      "fb": "The input is $x + 2$, not $2x$.",
@@ -5582,21 +5588,15 @@ window.UNITS.r2={
      "y": "Turned the input $x + 2$ into $2x$."
     },
     {
-     "t": "$f(x + 2) = 7 - x$",
-     "fb": "The minus sign applies to the $2$ as well.",
-     "ok": false,
-     "y": "Put the minus sign on the $x$ only, so the $2$ was added."
-    },
-    {
      "t": "$f(x + 2) = 3 - x$",
      "fb": "$5 - (x + 2) = 5 - x - 2$.",
      "ok": true
     },
     {
-     "t": "$f(x + 2) = 10 - 2x$",
-     "fb": "This multiplies the function by $2$.",
+     "t": "$f(x + 2) = 7 - x$",
+     "fb": "The minus sign applies to the $2$ as well.",
      "ok": false,
-     "y": "Doubled the whole function instead of changing its input."
+     "y": "Put the minus sign on the $x$ only, so the $2$ was added."
     }
    ],
    "sol": [
@@ -5630,7 +5630,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m3",
+   "id": "r2-a-s-m3",
    "type": "mcq",
    "kind": "Definition",
    "stem": "What is the domain of this graph?\n\n[[plot -8 8 -6 6 | grid | seg -4,3 6,-2 oc]]",
@@ -5639,12 +5639,6 @@ window.UNITS.r2={
      "t": "$(-4, 6]$",
      "fb": "The open end at $-4$ is not included and the closed end at $6$ is.",
      "ok": true
-    },
-    {
-     "t": "$[-4, 6)$",
-     "fb": "The open and closed ends are the wrong way around.",
-     "ok": false,
-     "y": "Put the open and closed ends the wrong way round."
     },
     {
      "t": "$[-2, 3)$",
@@ -5657,6 +5651,12 @@ window.UNITS.r2={
      "fb": "The closed circle shows that $6$ is included.",
      "ok": false,
      "y": "Left out $6$, although its circle is filled."
+    },
+    {
+     "t": "$[-4, 6)$",
+     "fb": "The open and closed ends are the wrong way around.",
+     "ok": false,
+     "y": "Put the open and closed ends the wrong way round."
     }
    ],
    "sol": [
@@ -5690,17 +5690,11 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m4",
+   "id": "r2-a-s-m4",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A line passes through $(2, 7)$ and $(2, -3)$. What is true about it?",
    "opts": [
-    {
-     "t": "Its slope is $0$",
-     "fb": "That is a horizontal line.",
-     "ok": false,
-     "y": "Swapped the slopes of vertical and horizontal lines."
-    },
     {
      "t": "Its slope is undefined",
      "fb": "The $x$-values are equal, so the run is $0$.",
@@ -5711,6 +5705,12 @@ window.UNITS.r2={
      "fb": "The input $2$ has many outputs.",
      "ok": false,
      "y": "Missed that one input has two outputs here."
+    },
+    {
+     "t": "Its slope is $0$",
+     "fb": "That is a horizontal line.",
+     "ok": false,
+     "y": "Swapped the slopes of vertical and horizontal lines."
     },
     {
      "t": "Its slope is $-10$",
@@ -5762,11 +5762,17 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m5",
+   "id": "r2-a-s-m5",
    "type": "mcq",
    "kind": "First step",
    "stem": "Which two points are quickest to find to graph $5x + 2y = 20$?",
    "opts": [
+    {
+     "t": "$(5, 0)$ and $(0, 2)$",
+     "fb": "The coefficients are not the intercepts.",
+     "ok": false,
+     "y": "Read the two coefficients as intercepts."
+    },
     {
      "t": "$(0, 0)$ and $(4, 10)$",
      "fb": "Neither point satisfies the equation.",
@@ -5777,12 +5783,6 @@ window.UNITS.r2={
      "t": "The intercepts, $(4, 0)$ and $(0, 10)$",
      "fb": "Putting $0$ for one letter leaves a one-step equation.",
      "ok": true
-    },
-    {
-     "t": "$(5, 0)$ and $(0, 2)$",
-     "fb": "The coefficients are not the intercepts.",
-     "ok": false,
-     "y": "Read the two coefficients as intercepts."
     },
     {
      "t": "$(1, 7.5)$ and $(3, 2.5)$",
@@ -5834,17 +5834,11 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m6",
+   "id": "r2-a-s-m6",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which line is perpendicular to $y = -4x + 3$?",
    "opts": [
-    {
-     "t": "$y = 4x + 3$",
-     "fb": "The slope must be turned upside down too.",
-     "ok": false,
-     "y": "Changed the sign of the slope without flipping it."
-    },
     {
      "t": "$y = -4x - 6$",
      "fb": "Equal slopes give a parallel line.",
@@ -5855,6 +5849,12 @@ window.UNITS.r2={
      "t": "$y = \\dfrac{1}{4}x - 6$",
      "fb": "$-4 \\times \\dfrac14 = -1$.",
      "ok": true
+    },
+    {
+     "t": "$y = 4x + 3$",
+     "fb": "The slope must be turned upside down too.",
+     "ok": false,
+     "y": "Changed the sign of the slope without flipping it."
     },
     {
      "t": "$y = -\\dfrac{1}{4}x + 3$",
@@ -5898,7 +5898,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m7",
+   "id": "r2-a-s-m7",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A student finds the midpoint of $(2, 9)$ and $(8, 1)$ as $(3, -4)$. What did they do wrong?",
@@ -5910,9 +5910,10 @@ window.UNITS.r2={
      "y": "Found half the gap between the $x$-values, not a position halfway."
     },
     {
-     "t": "They subtracted the coordinates before halving",
-     "fb": "Add them, then halve: $(5, 5)$.",
-     "ok": true
+     "t": "Nothing is wrong",
+     "fb": "A midpoint must be between the ends, and $-4$ is not between $9$ and $1$.",
+     "ok": false,
+     "y": "Did not notice that $-4$ lies outside the two heights."
     },
     {
      "t": "They swapped $x$ and $y$",
@@ -5921,10 +5922,9 @@ window.UNITS.r2={
      "y": "Changed the order of the coordinates rather than the operation."
     },
     {
-     "t": "Nothing is wrong",
-     "fb": "A midpoint must be between the ends, and $-4$ is not between $9$ and $1$.",
-     "ok": false,
-     "y": "Did not notice that $-4$ lies outside the two heights."
+     "t": "They subtracted the coordinates before halving",
+     "fb": "Add them, then halve: $(5, 5)$.",
+     "ok": true
     }
    ],
    "sol": [
@@ -5962,22 +5962,11 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-m8",
+   "id": "r2-a-s-m8",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which equation has a graph that opens downward with its vertex at $(0, 6)$?",
    "opts": [
-    {
-     "t": "$y = -|x| + 6$",
-     "fb": "The minus sign flips the graph, and $+6$ moves it up.",
-     "ok": true
-    },
-    {
-     "t": "$y = |x| - 6$",
-     "fb": "This opens upward from $(0, -6)$.",
-     "ok": false,
-     "y": "Kept the arms pointing up and moved the graph down."
-    },
     {
      "t": "$y = -6|x|$",
      "fb": "The vertex is $(0, 0)$.",
@@ -5989,6 +5978,17 @@ window.UNITS.r2={
      "fb": "The vertex is $(-6, 0)$.",
      "ok": false,
      "y": "Moved the vertex sideways instead of up."
+    },
+    {
+     "t": "$y = |x| - 6$",
+     "fb": "This opens upward from $(0, -6)$.",
+     "ok": false,
+     "y": "Kept the arms pointing up and moved the graph down."
+    },
+    {
+     "t": "$y = -|x| + 6$",
+     "fb": "The minus sign flips the graph, and $+6$ moves it up.",
+     "ok": true
     }
    ],
    "sol": [
@@ -6026,7 +6026,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f1",
+   "id": "r2-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Two relations",
@@ -6104,7 +6104,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f2",
+   "id": "r2-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "A phone battery",
@@ -6186,7 +6186,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f3",
+   "id": "r2-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Domain and range of a parabola",
@@ -6237,7 +6237,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f4",
+   "id": "r2-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Which is steeper?",
@@ -6332,7 +6332,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f5",
+   "id": "r2-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Graph from a point",
@@ -6410,7 +6410,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f6",
+   "id": "r2-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "A budget line",
@@ -6492,7 +6492,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f7",
+   "id": "r2-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "From two points",
@@ -6595,7 +6595,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f8",
+   "id": "r2-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "Two lines through one point",
@@ -6698,7 +6698,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f9",
+   "id": "r2-a-s-f9",
    "type": "frq",
    "level": "On-level",
    "title": "Meeting halfway",
@@ -6793,7 +6793,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f10",
+   "id": "r2-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "A V-shaped path",
@@ -6888,7 +6888,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f11",
+   "id": "r2-a-s-f11",
    "type": "frq",
    "level": "Multistage",
    "title": "The perpendicular bisector",
@@ -7071,7 +7071,7 @@ window.UNITS.r2={
    "calc": true
   },
   {
-   "id": "r2-s-f12",
+   "id": "r2-a-s-f12",
    "type": "frq",
    "level": "Multistage",
    "title": "Renting a bike",
@@ -7224,6 +7224,1714 @@ window.UNITS.r2={
       }
      ],
      "ans": "$t = 7.5$; $260$ baht pays for $7.5$ hours"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "r2-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The relation $\\{(1, 5), (2, 3), (2, 8), (4, 5)\\}$ is not a function. Which point can you remove to make it a function?",
+   "opts": [
+    {
+     "t": "$(2, 8)$",
+     "fb": "Then every input appears once.",
+     "ok": true
+    },
+    {
+     "t": "$(1, 5)$",
+     "fb": "The input $2$ still has two outputs.",
+     "ok": false,
+     "y": "Looked at the output $5$, which appears twice. Outputs may repeat."
+    },
+    {
+     "t": "It cannot be made a function",
+     "fb": "Look for the input that repeats.",
+     "ok": false,
+     "y": "One input causes the problem, so removing one of its two points is enough."
+    },
+    {
+     "t": "$(4, 5)$",
+     "fb": "The input $2$ still has two outputs.",
+     "ok": false,
+     "y": "Looked at the output $5$, which appears twice. Only a repeated input breaks the rule."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Something breaks the rule for a function here. Look down the $x$-values for the one that causes it."
+    },
+    {
+     "w": "The input $2$ goes to $3$ and to $8$",
+     "r": "Find the input that has two outputs.",
+     "rules": [
+      [
+       "Function",
+       "each input has exactly one output",
+       "the input $2$ has two outputs"
+      ]
+     ],
+     "y": "A function is something you can rely on: the same input must always give the same result."
+    },
+    {
+     "w": "$\\{(1, 5), (2, 3), (4, 5)\\}$",
+     "r": "Remove one of the two points with $x = 2$."
+    },
+    {
+     "k": "The inputs left are $1$, $2$ and $4$, each used once."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "For which function is $f(x + 1) = 2x + 5$?",
+   "opts": [
+    {
+     "t": "$f(x) = 2x + 3$",
+     "fb": "$2(x + 1) + 3 = 2x + 5$.",
+     "ok": true
+    },
+    {
+     "t": "$f(x) = 2x + 5$",
+     "fb": "Here the input is $x$, not $x + 1$.",
+     "ok": false,
+     "y": "Kept the same expression, but a different input should change it."
+    },
+    {
+     "t": "$f(x) = 2x + 7$",
+     "fb": "Work out $f(x + 1)$ for this function.",
+     "ok": false,
+     "y": "Found the expression for the next input again, instead of going back."
+    },
+    {
+     "t": "$f(x) = 2x + 4$",
+     "fb": "Work out $f(x + 1)$ for this function.",
+     "ok": false,
+     "y": "Subtracted $1$ from the constant. The $1$ is inside the bracket, so the $2$ multiplies it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Each option can be tested: put $x + 1$ where $x$ stands and compare with the target."
+    },
+    {
+     "w": "$f(x + 1) = 2(x + 1) + 3$",
+     "r": "Test $f(x) = 2x + 3$ by replacing $x$ with $x + 1$.",
+     "rules": [
+      [
+       "Function notation",
+       "$f(a)$ is the output when the input is $a$",
+       "the input is $x + 1$"
+      ]
+     ],
+     "y": "The brackets name what goes into the rule."
+    },
+    {
+     "w": "$= 2x + 2 + 3 = 2x + 5$",
+     "r": "Expand the bracket and add the constants.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$2$ multiplies $x + 1$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "k": "Use one number: for $x = 0$ the target is $5$, and $f(1) = 2 + 3 = 5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The range of $f(x) = 4 - x$ is $\\{1, 3, 6\\}$. What is its domain?",
+   "opts": [
+    {
+     "t": "$\\{-3, -1, 2\\}$",
+     "fb": "Work out $f(-3)$.",
+     "ok": false,
+     "y": "Subtracted the wrong way round, output minus $4$, so every sign is changed."
+    },
+    {
+     "t": "$\\{-2, 1, 4\\}$",
+     "fb": "Work out $f(4)$.",
+     "ok": false,
+     "y": "Two of these are right, but $f(4) = 0$, which is not in the range."
+    },
+    {
+     "t": "$\\{-2, 1, 3\\}$",
+     "fb": "$f(-2) = 6$, $f(1) = 3$ and $f(3) = 1$.",
+     "ok": true
+    },
+    {
+     "t": "$\\{1, 3, 6\\}$",
+     "fb": "Those are the outputs.",
+     "ok": false,
+     "y": "Repeated the range. The domain holds the inputs."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The outputs are known, so work backwards: set the rule equal to each number in the range."
+    },
+    {
+     "w": "$4 - x = 1$, $4 - x = 3$ and $4 - x = 6$",
+     "r": "Write one equation for each output.",
+     "rules": [
+      [
+       "Domain and range",
+       "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+       "the range gives the outputs, and the domain is wanted"
+      ]
+     ],
+     "y": "The domain is read along the horizontal axis and the range along the vertical one."
+    },
+    {
+     "w": "$x = 3$, $x = 1$ and $x = -2$",
+     "r": "Solve each one: $x$ is $4$ minus the output."
+    },
+    {
+     "k": "Three different outputs of a line need three different inputs, and there are three."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m4",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which pair of points lies on a line with slope $0$?",
+   "opts": [
+    {
+     "t": "$(3, -3)$ and $(8, -8)$",
+     "fb": "Work out the rise.",
+     "ok": false,
+     "y": "The rise is $-5$ and the run is $5$, so the slope is $-1$."
+    },
+    {
+     "t": "$(0, 0)$ and $(5, 5)$",
+     "fb": "Passing through the origin does not make a slope zero.",
+     "ok": false,
+     "y": "This line rises $5$ for $5$ across, so its slope is $1$."
+    },
+    {
+     "t": "$(-2, 3)$ and $(-2, 8)$",
+     "fb": "Work out the run.",
+     "ok": false,
+     "y": "The run is $0$ here, so this line is vertical and its slope is undefined."
+    },
+    {
+     "t": "$(3, -2)$ and $(8, -2)$",
+     "fb": "The height does not change.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "A fraction is $0$ when its top is $0$. For slope, the top is the change in $y$."
+    },
+    {
+     "w": "$m = \\dfrac{-2 - (-2)}{8 - 3} = \\dfrac{0}{5} = 0$",
+     "r": "Find the slope through $(3, -2)$ and $(8, -2)$.",
+     "rules": [
+      [
+       "Slope",
+       "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "the rise is $0$ and the run is $5$"
+      ]
+     ],
+     "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+    },
+    {
+     "k": "Both points are at height $-2$, so the line through them is horizontal."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m5",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which line has the intercepts $(6, 0)$ and $(0, -4)$?",
+   "opts": [
+    {
+     "t": "$2x + 3y = 12$",
+     "fb": "Test $(0, -4)$.",
+     "ok": false,
+     "y": "Its $y$-intercept is $(0, 4)$. The sign of the $y$-term is wrong."
+    },
+    {
+     "t": "$6x - 4y = 0$",
+     "fb": "Test $(6, 0)$.",
+     "ok": false,
+     "y": "Used the intercepts as coefficients. This line goes through the origin."
+    },
+    {
+     "t": "$3x - 2y = 12$",
+     "fb": "Test $(6, 0)$.",
+     "ok": false,
+     "y": "The coefficients are swapped, so the intercepts are $(4, 0)$ and $(0, -6)$."
+    },
+    {
+     "t": "$2x - 3y = 12$",
+     "fb": "Both points make it true.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "You do not need to draw the lines. A point is on a line when it makes the equation true, so test both points."
+    },
+    {
+     "w": "$2(6) - 3(0) = 12$",
+     "r": "Test $(6, 0)$ in $2x - 3y = 12$.",
+     "rules": [
+      [
+       "Point on a line",
+       "a point is on a line when its coordinates make the equation true",
+       "$x = 6$, $y = 0$"
+      ]
+     ],
+     "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+    },
+    {
+     "w": "$2(0) - 3(-4) = 12$",
+     "r": "Test $(0, -4)$ in the same equation.",
+     "rules": [
+      [
+       "Intercepts",
+       "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+       "$y = 0$ at the first point and $x = 0$ at the second"
+      ]
+     ],
+     "y": "Every point on an axis has no distance from that axis."
+    },
+    {
+     "k": "In the form $y = \\tfrac23x - 4$ the line starts at $-4$ and climbs $4$ in $6$ steps, so it reaches $0$ at $x = 6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Line $p$ passes through $(0, 1)$ and $(3, 7)$. Which line is parallel to $p$?",
+   "opts": [
+    {
+     "t": "$y = 2x - 5$",
+     "fb": "Both slopes are $2$.",
+     "ok": true
+    },
+    {
+     "t": "$y = -\\dfrac{1}{2}x + 1$",
+     "fb": "Compare the slopes.",
+     "ok": false,
+     "y": "This slope makes a right angle with $p$, because $2 \\times \\left(-\\tfrac12\\right) = -1$."
+    },
+    {
+     "t": "$y = 6x + 1$",
+     "fb": "The rise of $6$ happens over $3$ steps.",
+     "ok": false,
+     "y": "Used the rise, $6$, as the slope and forgot to divide by the run."
+    },
+    {
+     "t": "$y = \\dfrac{1}{2}x - 5$",
+     "fb": "Slope is rise over run.",
+     "ok": false,
+     "y": "Divided the run by the rise when finding the slope of $p$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Parallel is about slope only, so find the slope of $p$ first and ignore the intercepts."
+    },
+    {
+     "w": "$m = \\dfrac{7 - 1}{3 - 0} = 2$",
+     "r": "Find the slope of $p$.",
+     "rules": [
+      [
+       "Slope",
+       "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+       "$(x_1, y_1) = (0, 1)$ and $(x_2, y_2) = (3, 7)$"
+      ]
+     ],
+     "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+    },
+    {
+     "w": "$y = 2x - 5$ also has slope $2$",
+     "r": "Look for the same slope.",
+     "rules": [
+      [
+       "Parallel lines",
+       "$m_2 = m_1$",
+       "$m_1 = 2$ and $m_2 = 2$"
+      ]
+     ],
+     "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+    },
+    {
+     "k": "The two lines have the $y$-intercepts $1$ and $-5$, so they are different lines that never meet."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which point is $5$ units from $(1, 2)$?",
+   "opts": [
+    {
+     "t": "$(6, 7)$",
+     "fb": "Use the distance formula.",
+     "ok": false,
+     "y": "Moved $5$ across and $5$ up. The straight distance is $\\sqrt{50}$, about $7.07$."
+    },
+    {
+     "t": "$(5, 3)$",
+     "fb": "The two changes are not added.",
+     "ok": false,
+     "y": "The changes $4$ and $1$ add to $5$, but the straight distance is $\\sqrt{17}$."
+    },
+    {
+     "t": "$(-2, 6)$",
+     "fb": "The changes are $-3$ and $4$, and $\\sqrt{9 + 16} = 5$.",
+     "ok": true
+    },
+    {
+     "t": "$(3, 5)$",
+     "fb": "The two changes are not added.",
+     "ok": false,
+     "y": "The changes $2$ and $3$ add to $5$, but the straight distance is $\\sqrt{13}$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The changes in $x$ and $y$ are the legs of a right triangle, and the distance is its hypotenuse. Test that, not their sum."
+    },
+    {
+     "w": "$d = \\sqrt{(-2 - 1)^2 + (6 - 2)^2}$",
+     "r": "Let $d$ be the distance. Substitute $(1, 2)$ and $(-2, 6)$.",
+     "rules": [
+      [
+       "Distance formula",
+       "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+       "$(x_1, y_1) = (1, 2)$, $(x_2, y_2) = (-2, 6)$"
+      ]
+     ],
+     "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
+    },
+    {
+     "w": "$= \\sqrt{9 + 16} = \\sqrt{25} = 5$",
+     "r": "Square the changes, add, then take the root."
+    },
+    {
+     "f": "[[plot -4 4 0 8 | grid | seg 1,2 -2,6 cc | guide 1,2 -2,2 | guide -2,2 -2,6 | tag 1,2 e (1, 2) | tag -2,6 w (−2, 6) | name -0.2,4.6 d | tag -0.5,2 s 3 | tag -2,4 w 4]]",
+     "c": ""
+    },
+    {
+     "k": "The legs $3$ and $4$ belong to the well-known right triangle with sides $3$, $4$ and $5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which equation has this graph?\n\n[[plot -5 9 -7 5 | grid | abs -1,3,2 | pt 3,2 n (3, 2)]]",
+   "opts": [
+    {
+     "t": "$y = |x - 3| + 2$",
+     "fb": "Look at which way the graph opens.",
+     "ok": false,
+     "y": "This has the right vertex but opens upward."
+    },
+    {
+     "t": "$y = -|x - 2| + 3$",
+     "fb": "Which coordinate belongs inside the bars?",
+     "ok": false,
+     "y": "Swapped the two coordinates of the vertex."
+    },
+    {
+     "t": "$y = -|x + 3| + 2$",
+     "fb": "Find the $x$-value that makes the bars $0$.",
+     "ok": false,
+     "y": "This vertex is at $(-3, 2)$. The sign inside the bars is the opposite of the coordinate."
+    },
+    {
+     "t": "$y = -|x - 3| + 2$",
+     "fb": "It opens downward from $(3, 2)$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Read two things from the graph: the vertex and the direction it opens."
+    },
+    {
+     "w": "The vertex is $(3, 2)$, so the ending is $|x - 3| + 2$",
+     "r": "Subtract the $x$-coordinate inside the bars and add the $y$-coordinate outside.",
+     "rules": [
+      [
+       "Absolute value graph",
+       "$y = a|x - h| + k$ has vertex $(h, k)$",
+       "$h = 3$, $k = 2$"
+      ]
+     ],
+     "y": "The bars are smallest, $0$, when $x = h$, and there $y = k$."
+    },
+    {
+     "w": "$y = -|x - 3| + 2$",
+     "r": "Put a minus sign in front, because the graph falls $1$ for each step away from the vertex.",
+     "rules": [
+      [
+       "Reflection in the x-axis",
+       "$y = -f(x)$",
+       "the opening is turned downward"
+      ]
+     ],
+     "y": "Each point $(x, y)$ moves to $(x, -y)$, the same distance on the other side of the axis."
+    },
+    {
+     "k": "At $x = 5$ the graph is at height $0$, and $-|5 - 3| + 2 = 0$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Arrows and cars",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Does this mapping diagram show a function? Explain.\n\n[[map 1 2 3 | 4 5 | 1>4 1>5 2>5 3>4 | Input ; Output]]",
+     "sol": [
+      {
+       "p": "Follow the arrows that leave each input. The arrows that arrive at an output do not matter."
+      },
+      {
+       "w": "Two arrows leave the input $1$, to $4$ and to $5$",
+       "r": "Count the arrows from each input.",
+       "m": "M1",
+       "rules": [
+        [
+         "Function",
+         "each input has exactly one output",
+         "the input $1$ has two outputs"
+        ]
+       ],
+       "y": "A function is something you can rely on: the same input must always give the same result."
+      },
+      {
+       "w": "It is not a function.",
+       "r": "Give the conclusion with this reason.",
+       "m": "R1"
+      },
+      {
+       "k": "Without the arrow from $1$ to $5$, each input would have one arrow, so that arrow is the problem."
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A relation pairs each car in a parking lot with its number of doors. Is it always a function? Explain.",
+     "sol": [
+      {
+       "p": "Decide what the input is, then ask if one input could ever have two different outputs."
+      },
+      {
+       "w": "The input is a car, and the output is its number of doors",
+       "r": "Name the input and the output.",
+       "m": "M1"
+      },
+      {
+       "w": "Each car has exactly one number of doors, so it is a function.",
+       "r": "Give the reason and the conclusion.",
+       "m": "R1",
+       "rules": [
+        [
+         "Function",
+         "each input has exactly one output",
+         "one car, one number of doors"
+        ]
+       ],
+       "y": "A function is something you can rely on: the same input must always give the same result."
+      },
+      {
+       "k": "Many cars have $4$ doors, but that only repeats an output, which is allowed."
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Filling a fish tank",
+   "stem": "The depth of the water in a fish tank, in centimeters, after $t$ minutes is $D(t) = 15 + 2.5t$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve $D(t) = 40$ and explain what the answer means.",
+     "sol": [
+      {
+       "p": "The number $40$ stands where the output is, so it is a depth. The time is what you are looking for."
+      },
+      {
+       "w": "$15 + 2.5t = 40$, so $2.5t = 25$",
+       "r": "Write the rule equal to $40$. Subtract $15$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "the output is $40$ and the input is wanted"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "$t = 10$. The water is $40$ cm deep after $10$ minutes.",
+       "r": "Divide by $2.5$ and use the units.",
+       "m": "A1"
+      },
+      {
+       "k": "In $10$ minutes the depth grows by $25$ cm, from $15$ cm to $40$ cm."
+      }
+     ],
+     "ans": "$t = 10$; the water is $40$ cm deep after $10$ minutes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $D(12) - D(8)$ and explain what it means.",
+     "sol": [
+      {
+       "p": "Each value is a depth at one time, so their difference tells how the depth changed between the two times."
+      },
+      {
+       "w": "$D(12) - D(8) = 45 - 35 = 10$",
+       "r": "Put in $t = 12$ and $t = 8$, then subtract.",
+       "m": "A1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "$D(12) = 15 + 30$ and $D(8) = 15 + 20$"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "The water rises $10$ cm from minute $8$ to minute $12$.",
+       "r": "Say what the difference measures.",
+       "m": "R1"
+      },
+      {
+       "k": "The depth grows $2.5$ cm each minute, and $4 \\times 2.5 = 10$."
+      }
+     ],
+     "ans": "$10$; the water rises $10$ cm between $8$ and $12$ minutes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A curve with two ends",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "The whole graph of a function is shown. Find its domain and its range.\n\n[[plot -6 5 -6 6 | grid | fn -0.5*(x+1)^2+4 ; -4 3 | open -4,-0.5 | pt 3,-4 e (3, −4) | tag -1,4 n (−1, 4) | tag -4,-0.5 w (−4, −0.5)]]",
+     "sol": [
+      {
+       "p": "Look across for the domain and up for the range. The ends give the domain, but the greatest height is not at an end."
+      },
+      {
+       "w": "Domain: $(-4, 3]$",
+       "r": "Read across from the open circle at $x = -4$ to the closed point at $x = 3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the inputs run from $-4$ to $3$"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "The lowest height is $-4$ and the highest is $4$",
+       "r": "Look for the lowest and highest points of the whole graph.",
+       "m": "M1"
+      },
+      {
+       "w": "Range: $[-4, 4]$",
+       "r": "Include both heights, because the graph reaches each of them.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "both $-4$ and $4$ are reached"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "The height $-0.5$ at the open end is no problem for the range, because the curve passes that height again near $x = 2$."
+      },
+      {
+       "n": "The range does not come from the two ends. The top of the curve is higher than both."
+      }
+     ],
+     "ans": "Domain $(-4, 3]$, range $[-4, 4]$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two trails",
+   "stem": "The height of a trail, $y$ meters, depends on the distance walked across the map, $x$ meters. Trail $A$ is a line through $(200, 140)$ and $(800, 230)$. Trail $B$ is the line $3x - 25y = -2000$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the slope of trail $A$ and say what it means.",
+     "sol": [
+      {
+       "p": "Two points are given, so compare the change in height with the change in distance."
+      },
+      {
+       "w": "$m = \\dfrac{230 - 140}{800 - 200} = \\dfrac{90}{600} = 0.15$",
+       "r": "Substitute the two points.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "$(x_1, y_1) = (200, 140)$, $(x_2, y_2) = (800, 230)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "The trail climbs $0.15$ m for each meter across.",
+       "r": "Use the units: meters up for each meter across.",
+       "m": "R1"
+      },
+      {
+       "k": "In $600$ m across, the climb is $600 \\times 0.15 = 90$ m."
+      }
+     ],
+     "ans": "$0.15$; the trail rises $0.15$ m for every $1$ m across"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Which trail is steeper?",
+     "sol": [
+      {
+       "p": "The equation of $B$ hides its slope. Get $y$ alone, then compare the two slopes."
+      },
+      {
+       "w": "$-25y = -3x - 2000$",
+       "r": "Subtract $3x$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = \\dfrac{3}{25}x + 80$, so the slope of $B$ is $0.12$",
+       "r": "Divide every term by $-25$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = \\tfrac{3}{25} = 0.12$ and $b = 80$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$0.15 > 0.12$, so trail $A$ is steeper",
+       "r": "Compare the sizes of the slopes.",
+       "m": "R1",
+       "rules": [
+        [
+         "Steepness of a line",
+         "the line with the greater $|m|$ is steeper",
+         "$0.15$ and $0.12$"
+        ]
+       ],
+       "y": "The size of the slope is the rise for each step across. The sign only says whether the line goes up or down."
+      },
+      {
+       "k": "Over $100$ m across, trail $A$ climbs $15$ m and trail $B$ climbs only $12$ m."
+      }
+     ],
+     "ans": "Trail $A$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From a graph to an equation",
+   "stem": "The graph shows a line with two marked points.\n\n[[plot -5 7 -3 7 | grid | line -0.6667,3.3333 | pt -1,4 ne (−1, 4) | pt 2,2 ne (2, 2)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the equation of the line in point-slope form.",
+     "sol": [
+      {
+       "p": "Point-slope form needs one point and the slope. Count the slope from one marked point to the other."
+      },
+      {
+       "w": "Slope: $\\dfrac{2 - 4}{2 - (-1)} = -\\dfrac{2}{3}$",
+       "r": "Go down $2$ and right $3$ from $(-1, 4)$ to $(2, 2)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "$(x_1, y_1) = (-1, 4)$, $(x_2, y_2) = (2, 2)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "$y - 4 = -\\dfrac{2}{3}(x + 1)$",
+       "r": "Put the slope and the point $(-1, 4)$ into the form.",
+       "m": "A1",
+       "rules": [
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "$m = -\\tfrac23$, $x_1 = -1$, $y_1 = 4$"
+        ]
+       ],
+       "y": "The slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+      },
+      {
+       "k": "At $x = 2$ the right side is $-2$, so $y = 2$, the other marked point."
+      },
+      {
+       "n": "Using the other point gives $y - 2 = -\\dfrac{2}{3}(x - 2)$, which is the same line."
+      }
+     ],
+     "ans": "$y - 4 = -\\dfrac{2}{3}(x + 1)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the $x$-intercept of the line.",
+     "sol": [
+      {
+       "p": "The line meets the $x$-axis where the height is $0$."
+      },
+      {
+       "w": "$0 - 4 = -\\dfrac{2}{3}(x + 1)$",
+       "r": "Put $y = 0$ into the equation.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "on the $x$-axis $y = 0$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "w": "$x + 1 = 6$, so $x = 5$",
+       "r": "Multiply both sides by $-\\tfrac32$, then subtract $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "$-4 \\times \\left(-\\tfrac32\\right) = 6$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
+      },
+      {
+       "k": "From $(2, 2)$, one more move of right $3$ and down $2$ lands on $(5, 0)$."
+      }
+     ],
+     "ans": "$(5, 0)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Intercepts and a missing coordinate",
+   "stem": "A line has the equation $4x - 5y = -20$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find both intercepts and draw the line.",
+     "sol": [
+      {
+       "p": "In standard form each intercept takes one short step, and two points are enough to draw a line."
+      },
+      {
+       "w": "$y = 0$ gives $x = -5$, and $x = 0$ gives $y = 4$",
+       "r": "Put each variable equal to $0$ in turn.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$4x = -20$ and $-5y = -20$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "w": "[[plot -8 4 -3 8 | grid | line 0.8,4 | pt -5,0 se (−5, 0) | pt 0,4 se (0, 4)]]",
+       "r": "Draw the line through both intercepts.",
+       "m": "A1"
+      },
+      {
+       "k": "The slope from the drawing is $\\tfrac45$, and $y = \\tfrac45x + 4$ has the same slope."
+      }
+     ],
+     "ans": "$(-5, 0)$ and $(0, 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The point $(k, 8)$ is on the line. Find $k$.",
+     "sol": [
+      {
+       "p": "The coordinates of a point on the line fit its equation, so put both of them in."
+      },
+      {
+       "w": "$4k - 5(8) = -20$",
+       "r": "Substitute $x = k$ and $y = 8$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Point on a line",
+         "a point is on a line when its coordinates make the equation true",
+         "$x = k$, $y = 8$"
+        ]
+       ],
+       "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+      },
+      {
+       "w": "$4k = 20$, so $k = 5$",
+       "r": "Add $40$ to both sides, then divide by $4$.",
+       "m": "A1"
+      },
+      {
+       "k": "From $(0, 4)$, going right $5$ at slope $\\tfrac45$ climbs $4$, to height $8$."
+      }
+     ],
+     "ans": "$k = 5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An intercept and a point",
+   "stem": "A line has the $x$-intercept $6$ and passes through $(-2, 4)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find its equation in slope-intercept form.",
+     "sol": [
+      {
+       "p": "An $x$-intercept is a point as well, so two points are known."
+      },
+      {
+       "w": "$m = \\dfrac{4 - 0}{-2 - 6} = -\\dfrac{1}{2}$",
+       "r": "Use the points $(6, 0)$ and $(-2, 4)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "$(x_1, y_1) = (6, 0)$, $(x_2, y_2) = (-2, 4)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "$0 = -\\dfrac{1}{2}(6) + b$, so $b = 3$",
+       "r": "Put $(6, 0)$ into $y = mx + b$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = -\\tfrac12$, $x = 6$, $y = 0$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$y = -\\dfrac{1}{2}x + 3$",
+       "r": "Write the equation.",
+       "m": "A1"
+      },
+      {
+       "k": "The other point fits too: $-\\tfrac12(-2) + 3 = 4$."
+      }
+     ],
+     "ans": "$y = -\\dfrac{1}{2}x + 3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The point $(c, -5)$ is on this line. Find $c$.",
+     "sol": [
+      {
+       "p": "The height is given and the $x$-value is missing, so put $-5$ in place of $y$ and solve."
+      },
+      {
+       "w": "$-5 = -\\dfrac{1}{2}c + 3$",
+       "r": "Substitute $x = c$ and $y = -5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Point on a line",
+         "a point is on a line when its coordinates make the equation true",
+         "$x = c$, $y = -5$"
+        ]
+       ],
+       "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+      },
+      {
+       "w": "$-8 = -\\dfrac{1}{2}c$, so $c = 16$",
+       "r": "Subtract $3$, then multiply both sides by $-2$.",
+       "m": "A1"
+      },
+      {
+       "k": "From $(6, 0)$ to $(16, -5)$ the line goes right $10$ and down $5$, which is slope $-\\tfrac12$."
+      }
+     ],
+     "ans": "$c = 16$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Compare, then write",
+   "stem": "Line $p$ is $y = \\dfrac{2}{5}x + 1$, and line $q$ is $5x + 2y = 8$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Show that $p$ and $q$ are perpendicular.",
+     "sol": [
+      {
+       "p": "Perpendicular lines are recognized by their slopes. The slope of $p$ can be read, and $q$ needs $y$ alone."
+      },
+      {
+       "w": "$2y = -5x + 8$, so $y = -\\dfrac{5}{2}x + 4$",
+       "r": "Subtract $5x$, then divide every term by $2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "the slope of $q$ is $-\\tfrac52$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$\\dfrac{2}{5} \\times \\left(-\\dfrac{5}{2}\\right) = -1$, so $p \\perp q$",
+       "r": "Multiply the slopes.",
+       "m": "A1",
+       "rules": [
+        [
+         "Perpendicular lines",
+         "$m_1 \\times m_2 = -1$",
+         "$m_1 = \\tfrac25$, $m_2 = -\\tfrac52$"
+        ]
+       ],
+       "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
+      },
+      {
+       "k": "The rise and run are swapped, $2$ over $5$ and $5$ over $2$, and one sign is different."
+      }
+     ],
+     "ans": "The product of the slopes is $-1$ (AG)"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the equation of the line parallel to $q$ through $(4, -3)$.",
+     "sol": [
+      {
+       "p": "Parallel to $q$ means that the slope is copied. The point then fixes the height."
+      },
+      {
+       "w": "Slope of $q$: $-\\dfrac{5}{2}$, so $m = -\\dfrac{5}{2}$",
+       "r": "Use the same slope as $5x + 2y = 8$, which is $y = -\\tfrac52x + 4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "$m_1 = m_2 = -\\tfrac52$"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+      },
+      {
+       "w": "$-3 = -\\dfrac{5}{2}(4) + b$",
+       "r": "Put $(4, -3)$ into $y = mx + b$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$x = 4$, $y = -3$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$b = 7$, so $y = -\\dfrac{5}{2}x + 7$",
+       "r": "Add $10$ to both sides.",
+       "m": "A1"
+      },
+      {
+       "k": "In the form of $q$ this is $5x + 2y = 14$, and $5(4) + 2(-3) = 14$."
+      }
+     ],
+     "ans": "$y = -\\dfrac{5}{2}x + 7$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A path with a fountain",
+   "stem": "A straight path goes from $P(-5, 6)$ to $Q$. A fountain, $M(1, -2)$, is exactly in the middle of the path. The units are meters.\n\n[[plot -8 10 -12 8 | seg -5,6 1,-2 cc | pt -5,6 ne P(−5, 6) | pt 1,-2 ne M(1, −2) | step 2 2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the coordinates of $Q$.",
+     "sol": [
+      {
+       "p": "From $P$ to $M$ is half of the path, so the same move again leads from $M$ to $Q$."
+      },
+      {
+       "w": "From $P$ to $M$: right $6$ and down $8$",
+       "r": "Subtract the coordinates of $P$ from those of $M$.",
+       "m": "M1"
+      },
+      {
+       "w": "$Q = (1 + 6, -2 - 8) = (7, -10)$",
+       "r": "Make the same move from $M$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Midpoint formula",
+         "$M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$",
+         "$M = (1, -2)$ is the mean of $P$ and $Q$"
+        ]
+       ],
+       "y": "The midpoint is halfway across and halfway up, so each of its coordinates is the mean of the two ends."
+      },
+      {
+       "k": "The means are $\\dfrac{-5 + 7}{2} = 1$ and $\\dfrac{6 + (-10)}{2} = -2$."
+      }
+     ],
+     "ans": "$Q(7, -10)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the length of the whole path.",
+     "sol": [
+      {
+       "p": "It is enough to measure the half from $P$ to $M$ and double it."
+      },
+      {
+       "w": "$PM = \\sqrt{(1 - (-5))^2 + (-2 - 6)^2}$",
+       "r": "Substitute $P$ and $M$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distance formula",
+         "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+         "$(x_1, y_1) = (-5, 6)$, $(x_2, y_2) = (1, -2)$"
+        ]
+       ],
+       "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
+      },
+      {
+       "w": "$PM = \\sqrt{36 + 64} = 10$",
+       "r": "Square, add and take the root.",
+       "m": "A1"
+      },
+      {
+       "w": "$2 \\times 10 = 20$ m",
+       "r": "Double it, because $M$ is the middle.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -8 10 -12 8 | seg -5,6 7,-10 cc | pt -5,6 ne P(−5, 6) | pt 1,-2 ne M(1, −2) | pt 7,-10 ne Q(7, −10) | step 2 2]]",
+       "c": ""
+      },
+      {
+       "k": "Directly from $P$ to $Q$ the changes are $12$ and $-16$, and $\\sqrt{144 + 256} = 20$."
+      }
+     ],
+     "ans": "$20$ m"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the stretch",
+   "stem": "The graph of $y = a|x + 2| + 3$ passes through $(0, -1)$.\n\n[[plot -7 3 -6 5 | grid | abs -2,-2,3 | pt 0,-1 e (0, −1)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $a$.",
+     "sol": [
+      {
+       "p": "The point must fit the equation, and then $a$ is the only letter left."
+      },
+      {
+       "w": "$-1 = a|0 + 2| + 3$",
+       "r": "Substitute $x = 0$ and $y = -1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value graph",
+         "$y = a|x - h| + k$ has vertex $(h, k)$",
+         "$h = -2$, $k = 3$"
+        ]
+       ],
+       "y": "The bars are smallest, $0$, when $x = h$, and there $y = k$."
+      },
+      {
+       "w": "$2a = -4$, so $a = -2$",
+       "r": "Subtract $3$, then divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "k": "The graph falls $4$ in the $2$ steps from the vertex to $(0, -1)$, which is $2$ for each step."
+      }
+     ],
+     "ans": "$a = -2$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the $x$-intercepts of the graph of $y = -2|x + 2| + 3$.",
+     "sol": [
+      {
+       "p": "Put $y = 0$ and get the bars alone. The graph shows that there are two answers, one on each side of the vertex."
+      },
+      {
+       "w": "$2|x + 2| = 3$, so $|x + 2| = \\dfrac{3}{2}$",
+       "r": "Put $y = 0$, add $2|x + 2|$ to both sides, then divide by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x + 2 = \\dfrac{3}{2}$ gives $x = -\\dfrac{1}{2}$",
+       "r": "Solve the positive case.",
+       "m": "A1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x + 2$, $k = \\tfrac32$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
+      },
+      {
+       "w": "$x + 2 = -\\dfrac{3}{2}$ gives $x = -\\dfrac{7}{2}$",
+       "r": "Solve the negative case.",
+       "m": "A1"
+      },
+      {
+       "k": "Halfway between the two answers is $-2$, the line of symmetry of the graph."
+      }
+     ],
+     "ans": "$\\left(-\\dfrac{1}{2}, 0\\right)$ and $\\left(-\\dfrac{7}{2}, 0\\right)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f11",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A right triangle on a grid",
+   "stem": "A triangle has the corners $A(-3, 1)$, $B(5, 5)$ and $C(7, 1)$.\n\n[[plot -5 9 -2 7 | grid | poly -3,1 7,1 5,5 | tag -3,1 w A | tag 7,1 e C | tag 5,5 n B]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the slope of $AB$.",
+     "sol": [
+      {
+       "p": "Both points are known, so compare the rise with the run."
+      },
+      {
+       "w": "Slope of $AB$: $\\dfrac{5 - 1}{5 - (-3)} = \\dfrac{4}{8}$",
+       "r": "Substitute $A$ and $B$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "$(x_1, y_1) = (-3, 1)$, $(x_2, y_2) = (5, 5)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "$\\dfrac{4}{8} = \\dfrac{1}{2}$",
+       "r": "Divide top and bottom by $4$.",
+       "m": "A1"
+      },
+      {
+       "k": "On the grid, $AB$ climbs $1$ square for every $2$ across."
+      }
+     ],
+     "ans": "$\\dfrac{1}{2}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Show that the angle at $B$ is a right angle.",
+     "sol": [
+      {
+       "p": "A right angle means that the two sides meeting at $B$ are perpendicular, so compare their slopes."
+      },
+      {
+       "w": "Slope of $BC$: $\\dfrac{1 - 5}{7 - 5} = -2$",
+       "r": "Find the slope of the other side at $B$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "$(x_1, y_1) = (5, 5)$, $(x_2, y_2) = (7, 1)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "$\\dfrac{1}{2} \\times (-2) = -1$, so $AB \\perp BC$",
+       "r": "Multiply the slopes of the two sides.",
+       "m": "A1",
+       "rules": [
+        [
+         "Perpendicular lines",
+         "$m_1 \\times m_2 = -1$",
+         "$m_1 = \\tfrac12$, $m_2 = -2$"
+        ]
+       ],
+       "y": "A quarter turn swaps the rise and the run and changes one sign, so $\\dfrac{p}{q}$ becomes $-\\dfrac{q}{p}$."
+      },
+      {
+       "k": "The squared lengths agree: $AB^2 + BC^2 = 80 + 20 = 100$, and $AC^2 = 10^2$."
+      }
+     ],
+     "ans": "$AB$ and $BC$ are perpendicular (AG)"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "$M$ is the midpoint of $AC$. Show that $M$ is the same distance from $A$ and from $B$.",
+     "sol": [
+      {
+       "p": "Find $M$ first. $A$ and $M$ are at the same height, so only $MB$ needs the distance formula."
+      },
+      {
+       "w": "$M = \\left(\\dfrac{-3 + 7}{2}, \\dfrac{1 + 1}{2}\\right) = (2, 1)$",
+       "r": "Take the means of the coordinates of $A$ and $C$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Midpoint formula",
+         "$M = \\left(\\dfrac{x_1 + x_2}{2}, \\dfrac{y_1 + y_2}{2}\\right)$",
+         "$(x_1, y_1) = (-3, 1)$, $(x_2, y_2) = (7, 1)$"
+        ]
+       ],
+       "y": "The midpoint is halfway across and halfway up, so each of its coordinates is the mean of the two ends."
+      },
+      {
+       "w": "$MA = 2 - (-3) = 5$",
+       "r": "Subtract the $x$-coordinates, because $MA$ is horizontal.",
+       "m": "A1"
+      },
+      {
+       "w": "$MB = \\sqrt{(5 - 2)^2 + (5 - 1)^2} = \\sqrt{25} = 5$",
+       "r": "Substitute $M$ and $B$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distance formula",
+         "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+         "$(x_1, y_1) = (2, 1)$, $(x_2, y_2) = (5, 5)$"
+        ]
+       ],
+       "y": "The two differences are the legs of a right triangle, and the distance is its hypotenuse."
+      },
+      {
+       "f": "[[plot -5 9 -2 7 | grid | poly -3,1 7,1 5,5 | seg 2,1 5,5 cc | tag -3,1 w A | tag 7,1 e C | tag 5,5 n B | tag 2,1 s M]]",
+       "c": ""
+      },
+      {
+       "k": "$M$ is also $5$ from $C$, so a circle with center $M$ passes through all three corners."
+      }
+     ],
+     "ans": "$MA = MB = 5$ (AG)"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "Find the equation of the line through $C$ that is parallel to $AB$.",
+     "sol": [
+      {
+       "p": "Copy the slope of $AB$, then use $C$ to place the line."
+      },
+      {
+       "w": "$y - 1 = \\dfrac{1}{2}(x - 7)$",
+       "r": "Use slope $\\tfrac12$ and the point $C(7, 1)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "$m_1 = m_2 = \\tfrac12$"
+        ],
+        [
+         "Point-slope form",
+         "$y - y_1 = m(x - x_1)$",
+         "$m = \\tfrac12$, $x_1 = 7$, $y_1 = 1$"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart.\nThe slope from $(x_1, y_1)$ to any point $(x, y)$ on the line is $\\dfrac{y - y_1}{x - x_1} = m$. Multiply across."
+      },
+      {
+       "w": "$y = \\dfrac{1}{2}x - \\dfrac{7}{2} + 1$",
+       "r": "Expand the bracket and add $1$ to both sides.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$\\tfrac12$ multiplies $x - 7$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$y = \\dfrac{1}{2}x - \\dfrac{5}{2}$",
+       "r": "Combine the constants.",
+       "m": "A1"
+      },
+      {
+       "k": "At $x = 7$ the height is $\\tfrac72 - \\tfrac52 = 1$, which is $C$."
+      }
+     ],
+     "ans": "$y = \\dfrac{1}{2}x - \\dfrac{5}{2}$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    4,
+    7,
+    8,
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "r2-b-s-f12",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A plane comes down",
+   "stem": "The height of a plane is a linear function of time, from the start of its descent until it lands. After $4$ minutes it is at $8400$ m, and after $10$ minutes it is at $4800$ m.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the slope and say what it means.",
+     "sol": [
+      {
+       "p": "Each piece of information is a pair (time, height), so there are two points on the line."
+      },
+      {
+       "w": "$m = \\dfrac{4800 - 8400}{10 - 4} = -600$",
+       "r": "Use $(4, 8400)$ and $(10, 4800)$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "the change in height is $-3600$ m in $6$ minutes"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "The plane goes down $600$ m each minute.",
+       "r": "Explain the minus sign and the units.",
+       "m": "R1"
+      },
+      {
+       "k": "Six minutes at $600$ m each make $3600$ m, the drop from $8400$ to $4800$."
+      }
+     ],
+     "ans": "$-600$; it goes down $600$ m each minute"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write the height as a function, $H(t)$, of the time $t$ in minutes.",
+     "sol": [
+      {
+       "p": "The rate is known. The height at the start, $t = 0$, is still missing."
+      },
+      {
+       "w": "$8400 = -600(4) + b$, so $b = 10\\,800$",
+       "r": "Put $(4, 8400)$ into $y = mx + b$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = -600$, $x = 4$, $y = 8400$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$H(t) = -600t + 10\\,800$",
+       "r": "Use the letters of the situation, $H$ and $t$.",
+       "m": "A1"
+      },
+      {
+       "k": "$H(10) = -6000 + 10\\,800 = 4800$, as given."
+      }
+     ],
+     "ans": "$H(t) = -600t + 10\\,800$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Find the domain and the range of $H$ in this situation.",
+     "sol": [
+      {
+       "p": "The situation starts at $t = 0$ and stops when the plane is on the ground, so find that time."
+      },
+      {
+       "w": "$-600t + 10\\,800 = 0$, so $t = 18$",
+       "r": "Find when the height is $0$.",
+       "m": "M1"
+      },
+      {
+       "w": "Domain: $[0, 18]$",
+       "r": "List the times from the start to the landing.",
+       "m": "A1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the inputs are times in minutes"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "Range: $[0, 10\\,800]$",
+       "r": "List the heights from the ground to the start.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "the plane reaches both end values"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "f": "[[plot 0 20 0 12000 | seg 0,10800 18,0 cc | step 4 2000 | xl t (min) | yl H (m)]]",
+       "c": ""
+      },
+      {
+       "k": "From $10\\,800$ m at $600$ m a minute, the plane needs $10\\,800 \\div 600 = 18$ minutes."
+      }
+     ],
+     "ans": "Domain $[0, 18]$, range $[0, 10\\,800]$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "Solve $H(t) = 3000$ and explain the answer.",
+     "sol": [
+      {
+       "p": "Now a height is given and the time is wanted."
+      },
+      {
+       "w": "$-600t + 10\\,800 = 3000$, so $t = 13$",
+       "r": "Subtract $10\\,800$, then divide by $-600$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "the output is $3000$"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "The plane is $3000$ m high $13$ minutes after it starts to come down.",
+       "r": "Use the units of $t$ and $H$.",
+       "m": "R1"
+      },
+      {
+       "k": "There are $5$ minutes left until $t = 18$, and $5 \\times 600 = 3000$."
+      }
+     ],
+     "ans": "$t = 13$; it is at $3000$ m after $13$ minutes"
     }
    ],
    "marks": 9,

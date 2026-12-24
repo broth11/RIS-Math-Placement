@@ -7369,7 +7369,7 @@ window.UNITS.a3={
  ],
  "set": [
   {
-   "id": "a3-s-m1",
+   "id": "a3-a-s-m1",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A spinner lands on red with probability $0.4$. It is spun twice. What is the probability of **exactly one** red?",
@@ -7381,10 +7381,9 @@ window.UNITS.a3={
      "y": "Found the chance that both spins land on red."
     },
     {
-     "t": "$0.8$",
-     "fb": "Multiply along a path instead of adding $0.4 + 0.4$.",
-     "ok": false,
-     "y": "Added the chance of red for the two spins."
+     "t": "$0.48$",
+     "fb": "There are two paths, red then not red, and not red then red: $2(0.4)(0.6)$.",
+     "ok": true
     },
     {
      "t": "$0.24$",
@@ -7393,9 +7392,10 @@ window.UNITS.a3={
      "y": "Stopped after one order, although the red can come on either spin."
     },
     {
-     "t": "$0.48$",
-     "fb": "There are two paths, red then not red, and not red then red: $2(0.4)(0.6)$.",
-     "ok": true
+     "t": "$0.8$",
+     "fb": "Multiply along a path instead of adding $0.4 + 0.4$.",
+     "ok": false,
+     "y": "Added the chance of red for the two spins."
     }
    ],
    "sol": [
@@ -7445,7 +7445,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m2",
+   "id": "a3-a-s-m2",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "In a class, every student who studies French also studies history. What is $P(\\text{history} \\mid \\text{French})$?",
@@ -7457,10 +7457,10 @@ window.UNITS.a3={
      "y": "That describes two subjects that never share a student."
     },
     {
-     "t": "It cannot be found without numbers",
-     "fb": "The statement gives it directly.",
+     "t": "$P(\\text{history})$",
+     "fb": "This would mean that the events are independent.",
      "ok": false,
-     "y": "Missed that the sentence itself fixes the overlap."
+     "y": "Ignored that knowing about French settles the history question."
     },
     {
      "t": "$1$",
@@ -7468,10 +7468,10 @@ window.UNITS.a3={
      "ok": true
     },
     {
-     "t": "$P(\\text{history})$",
-     "fb": "This would mean that the events are independent.",
+     "t": "It cannot be found without numbers",
+     "fb": "The statement gives it directly.",
      "ok": false,
-     "y": "Ignored that knowing about French settles the history question."
+     "y": "Missed that the sentence itself fixes the overlap."
     }
    ],
    "sol": [
@@ -7517,23 +7517,11 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m3",
+   "id": "a3-a-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "$P(A) = 0.5$, $P(B) = 0.6$ and $P(A \\cup B) = 0.8$. Which is true?",
    "opts": [
-    {
-     "t": "$A$ and $B$ are mutually exclusive",
-     "fb": "The overlap is $0.3$, not $0$.",
-     "ok": false,
-     "y": "The overlap is not empty, so both events can happen together."
-    },
-    {
-     "t": "$P(A \\mid B) = 0.6$",
-     "fb": "$P(A \\mid B) = \\tfrac{0.3}{0.6} = 0.5$.",
-     "ok": false,
-     "y": "Divided by the wrong event when testing the condition."
-    },
     {
      "t": "$A$ and $B$ are independent",
      "fb": "$P(A \\cap B) = 0.3 = 0.5 \\times 0.6$.",
@@ -7544,6 +7532,18 @@ window.UNITS.a3={
      "fb": "The product rule holds.",
      "ok": false,
      "y": "The product test comes out equal, which rules out dependence."
+    },
+    {
+     "t": "$P(A \\mid B) = 0.6$",
+     "fb": "$P(A \\mid B) = \\tfrac{0.3}{0.6} = 0.5$.",
+     "ok": false,
+     "y": "Divided by the wrong event when testing the condition."
+    },
+    {
+     "t": "$A$ and $B$ are mutually exclusive",
+     "fb": "The overlap is $0.3$, not $0$.",
+     "ok": false,
+     "y": "The overlap is not empty, so both events can happen together."
     }
    ],
    "sol": [
@@ -7593,15 +7593,16 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m4",
+   "id": "a3-a-s-m4",
    "type": "mcq",
    "kind": "First step",
    "stem": "Eight people sit in a row of $8$ chairs. Two of them, Mia and Leo, must sit at the two ends. How do you count the arrangements?",
    "opts": [
     {
-     "t": "$2! \\times 6!$",
-     "fb": "Two orders for the ends, then the other six people in the middle.",
-     "ok": true
+     "t": "$7! \\times 2!$",
+     "fb": "This is for sitting next to each other.",
+     "ok": false,
+     "y": "Treated the two as neighbors, which is a different condition."
     },
     {
      "t": "$8! - 2!$",
@@ -7610,10 +7611,9 @@ window.UNITS.a3={
      "y": "Removed a tiny number that counts nothing in the row."
     },
     {
-     "t": "$7! \\times 2!$",
-     "fb": "This is for sitting next to each other.",
-     "ok": false,
-     "y": "Treated the two as neighbors, which is a different condition."
+     "t": "$2! \\times 6!$",
+     "fb": "Two orders for the ends, then the other six people in the middle.",
+     "ok": true
     },
     {
      "t": "$6!$",
@@ -7678,7 +7678,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m5",
+   "id": "a3-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "A pizza shop has $9$ toppings. How many different pizzas have exactly $3$ different toppings?",
@@ -7690,6 +7690,12 @@ window.UNITS.a3={
      "y": "Let one topping be picked more than once."
     },
     {
+     "t": "$27$",
+     "fb": "This is $9 \\times 3$. The number of choices goes down each time.",
+     "ok": false,
+     "y": "Multiplied the number of toppings by the number chosen."
+    },
+    {
      "t": "$\\dbinom93 = 84$",
      "fb": "The order of the toppings does not matter.",
      "ok": true
@@ -7699,12 +7705,6 @@ window.UNITS.a3={
      "fb": "This counts each pizza $6$ times.",
      "ok": false,
      "y": "Counted a different order of the same toppings as a new pizza."
-    },
-    {
-     "t": "$27$",
-     "fb": "This is $9 \\times 3$. The number of choices goes down each time.",
-     "ok": false,
-     "y": "Multiplied the number of toppings by the number chosen."
     }
    ],
    "sol": [
@@ -7746,17 +7746,11 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m6",
+   "id": "a3-a-s-m6",
    "type": "mcq",
    "kind": "First step",
    "stem": "A tree diagram shows the causes $A$, $B$ and $C$, then the result $R$. How do you find $P(B \\mid R)$?",
    "opts": [
-    {
-     "t": "Read it from the branch from $B$ to $R$",
-     "fb": "That branch is $P(R \\mid B)$.",
-     "ok": false,
-     "y": "Read the arrow forwards, from the cause to the result."
-    },
     {
      "t": "Multiply all the branches that end in $R$",
      "fb": "Paths to the same result are added.",
@@ -7767,6 +7761,12 @@ window.UNITS.a3={
      "t": "Divide the $B$-then-$R$ path by the sum of all paths that end in $R$",
      "fb": "This is Bayes' formula.",
      "ok": true
+    },
+    {
+     "t": "Read it from the branch from $B$ to $R$",
+     "fb": "That branch is $P(R \\mid B)$.",
+     "ok": false,
+     "y": "Read the arrow forwards, from the cause to the result."
     },
     {
      "t": "Divide $P(B)$ by $P(R)$",
@@ -7818,23 +7818,11 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m7",
+   "id": "a3-a-s-m7",
    "type": "mcq",
    "kind": "Definition",
    "stem": "Which statement about a discrete probability distribution is always true?",
    "opts": [
-    {
-     "t": "The values are whole numbers",
-     "fb": "Shoe sizes can include halves.",
-     "ok": false,
-     "y": "A discrete list may contain fractions, as long as it has gaps."
-    },
-    {
-     "t": "All the values have the same probability",
-     "fb": "This is true only for a uniform distribution.",
-     "ok": false,
-     "y": "Unequal chances are perfectly allowed."
-    },
     {
      "t": "The probabilities add to $1$",
      "fb": "One of the listed values must happen.",
@@ -7845,6 +7833,18 @@ window.UNITS.a3={
      "fb": "The mean score on a die is $3.5$.",
      "ok": false,
      "y": "An average need not be a value that can actually occur."
+    },
+    {
+     "t": "All the values have the same probability",
+     "fb": "This is true only for a uniform distribution.",
+     "ok": false,
+     "y": "Unequal chances are perfectly allowed."
+    },
+    {
+     "t": "The values are whole numbers",
+     "fb": "Shoe sizes can include halves.",
+     "ok": false,
+     "y": "A discrete list may contain fractions, as long as it has gaps."
     }
    ],
    "sol": [
@@ -7878,22 +7878,11 @@ window.UNITS.a3={
    "calc": false
   },
   {
-   "id": "a3-s-m8",
+   "id": "a3-a-s-m8",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "$X \\sim B(12, 0.25)$. Which is $P(\\text{more than } 3)$?",
    "opts": [
-    {
-     "t": "$1 - P(X \\le 4)$",
-     "fb": "This leaves out $X = 4$.",
-     "ok": false,
-     "y": "Removed four as well, although four is more than three."
-    },
-    {
-     "t": "$1 - P(X \\le 3)$",
-     "fb": "\"More than $3$\" is $4, 5, \\ldots, 12$.",
-     "ok": true
-    },
     {
      "t": "$P(X \\le 3)$",
      "fb": "This is \"at most $3$\".",
@@ -7905,6 +7894,17 @@ window.UNITS.a3={
      "fb": "This is \"$3$ or more\".",
      "ok": false,
      "y": "Kept the value three, which is not more than three."
+    },
+    {
+     "t": "$1 - P(X \\le 4)$",
+     "fb": "This leaves out $X = 4$.",
+     "ok": false,
+     "y": "Removed four as well, although four is more than three."
+    },
+    {
+     "t": "$1 - P(X \\le 3)$",
+     "fb": "\"More than $3$\" is $4, 5, \\ldots, 12$.",
+     "ok": true
     }
    ],
    "sol": [
@@ -7947,16 +7947,16 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m9",
+   "id": "a3-a-s-m9",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "$X$ is normal with mean $80$, and $P(X < 74) = 0.2$. What is $P(80 < X < 86)$?",
    "opts": [
     {
-     "t": "$0.8$",
-     "fb": "This is the area below $86$.",
+     "t": "$0.6$",
+     "fb": "This is the area between $74$ and $86$.",
      "ok": false,
-     "y": "Gave everything below the upper value."
+     "y": "Gave the whole band on both sides of the mean."
     },
     {
      "t": "$0.3$",
@@ -7964,16 +7964,16 @@ window.UNITS.a3={
      "ok": true
     },
     {
+     "t": "$0.8$",
+     "fb": "This is the area below $86$.",
+     "ok": false,
+     "y": "Gave everything below the upper value."
+    },
+    {
      "t": "$0.2$",
      "fb": "This is the area above $86$.",
      "ok": false,
      "y": "Gave the upper tail, not the band next to the center."
-    },
-    {
-     "t": "$0.6$",
-     "fb": "This is the area between $74$ and $86$.",
-     "ok": false,
-     "y": "Gave the whole band on both sides of the mean."
     }
    ],
    "sol": [
@@ -8023,7 +8023,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-m10",
+   "id": "a3-a-s-m10",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Ana's score has the $z$-score $1.2$ in math and $0.8$ in science. What can you conclude?",
@@ -8032,6 +8032,12 @@ window.UNITS.a3={
      "t": "Compared with each group, Ana did better in math",
      "fb": "A higher $z$-score is further above the mean, in standard deviations.",
      "ok": true
+    },
+    {
+     "t": "Ana was below average in science",
+     "fb": "A positive $z$-score is above the mean.",
+     "ok": false,
+     "y": "Read a positive score as a result under the average."
     },
     {
      "t": "Ana's math mark is higher than the science mark",
@@ -8044,12 +8050,6 @@ window.UNITS.a3={
      "fb": "A $z$-score is not a percentage.",
      "ok": false,
      "y": "Read the score as a percentage mark."
-    },
-    {
-     "t": "Ana was below average in science",
-     "fb": "A positive $z$-score is above the mean.",
-     "ok": false,
-     "y": "Read a positive score as a result under the average."
     }
    ],
    "sol": [
@@ -8087,7 +8087,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f1",
+   "id": "a3-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Simplify and solve",
@@ -8191,7 +8191,7 @@ window.UNITS.a3={
    "calc": false
   },
   {
-   "id": "a3-s-f2",
+   "id": "a3-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Even numbers",
@@ -8286,7 +8286,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f3",
+   "id": "a3-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Playlists",
@@ -8385,7 +8385,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f4",
+   "id": "a3-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Three circles into two",
@@ -8472,7 +8472,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f5",
+   "id": "a3-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Given that",
@@ -8554,7 +8554,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f6",
+   "id": "a3-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Two alarms",
@@ -8654,7 +8654,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f7",
+   "id": "a3-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Email filter",
@@ -8736,7 +8736,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f8",
+   "id": "a3-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "Find two unknowns",
@@ -8823,7 +8823,7 @@ window.UNITS.a3={
    "calc": false
   },
   {
-   "id": "a3-s-f9",
+   "id": "a3-a-s-f9",
    "type": "frq",
    "level": "On-level",
    "title": "Exactly",
@@ -8921,7 +8921,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f10",
+   "id": "a3-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "A quality check",
@@ -9003,7 +9003,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f11",
+   "id": "a3-a-s-f11",
    "type": "frq",
    "level": "On-level",
    "title": "Reaction times",
@@ -9097,7 +9097,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f12",
+   "id": "a3-a-s-f12",
    "type": "frq",
    "level": "On-level",
    "title": "Set the limit",
@@ -9196,7 +9196,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f13",
+   "id": "a3-a-s-f13",
    "type": "frq",
    "level": "Multistage",
    "title": "A school survey",
@@ -9370,7 +9370,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f14",
+   "id": "a3-a-s-f14",
    "type": "frq",
    "level": "Multistage",
    "title": "A chess club",
@@ -9581,7 +9581,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f15",
+   "id": "a3-a-s-f15",
    "type": "frq",
    "level": "Multistage",
    "title": "Two suppliers",
@@ -9763,7 +9763,7 @@ window.UNITS.a3={
    "calc": true
   },
   {
-   "id": "a3-s-f16",
+   "id": "a3-a-s-f16",
    "type": "frq",
    "level": "Multistage",
    "title": "Sorting oranges",
@@ -9904,6 +9904,2333 @@ window.UNITS.a3={
       }
      ],
      "ans": "$0.264$"
+    }
+   ],
+   "marks": 8,
+   "pages": [
+    8,
+    10,
+    11,
+    12
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "a3-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$P(A) = 0.7$, $P(A \\cap B) = 0.3$ and $P(A \\cup B) = 0.9$. What is $P(B)$?",
+   "opts": [
+    {
+     "t": "$0.1$",
+     "fb": "Which region is outside both circles?",
+     "ok": false,
+     "y": "This is the probability of neither event."
+    },
+    {
+     "t": "$0.6$",
+     "fb": "Is $0.9 - 0.3$ the probability of one event?",
+     "ok": false,
+     "y": "This is the probability of exactly one of the two events."
+    },
+    {
+     "t": "$0.5$",
+     "fb": "$0.9 = 0.7 + P(B) - 0.3$.",
+     "ok": true
+    },
+    {
+     "t": "$0.2$",
+     "fb": "Which part of the diagram is $0.9 - 0.7$?",
+     "ok": false,
+     "y": "Found only the part of $B$ outside $A$. The overlap also belongs to $B$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The union counts the overlap once. Use the addition rule backward, or fill a Venn diagram from the middle."
+    },
+    {
+     "w": "$0.9 = 0.7 + P(B) - 0.3$",
+     "r": "Put the three known values into the rule.",
+     "rules": [
+      [
+       "Addition rule",
+       "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+       "$P(A) = 0.7$, $P(A \\cap B) = 0.3$"
+      ]
+     ],
+     "y": "Adding $P(A)$ and $P(B)$ counts the overlap twice, so take it away once."
+    },
+    {
+     "w": "$P(B) = 0.5$",
+     "r": "Solve for the unknown."
+    },
+    {
+     "f": "[[venn A B | 0.4 | 0.3 | 0.2 | 0.1]]",
+     "c": ""
+    },
+    {
+     "k": "In the diagram $B$ is $0.3 + 0.2 = 0.5$, and all four parts add to $1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "The diagram shows how many of $50$ students play chess ($C$) and tennis ($T$). What is $P(C \\mid T)$?\n\n[[venn C T | 18 | 12 | 8 | 12]]",
+   "opts": [
+    {
+     "t": "$\\dfrac{12}{20}$",
+     "fb": "$20$ students play tennis, and $12$ of them play chess.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{12}{50}$",
+     "fb": "Can the student be one who does not play tennis?",
+     "ok": false,
+     "y": "This is $P(C \\cap T)$, out of all the students."
+    },
+    {
+     "t": "$\\dfrac{30}{50}$",
+     "fb": "Did you use the condition?",
+     "ok": false,
+     "y": "This is $P(C)$, before anything is known."
+    },
+    {
+     "t": "$\\dfrac{12}{30}$",
+     "fb": "Which group do you already know the student belongs to?",
+     "ok": false,
+     "y": "This is $P(T \\mid C)$. The condition was reversed."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The bar means \"given\". Shrink the group to the students who play tennis, then count chess players inside it."
+    },
+    {
+     "w": "$12 + 8 = 20$ students play tennis",
+     "r": "Add the two parts of circle $T$."
+    },
+    {
+     "w": "$P(C \\mid T) = \\dfrac{12}{20}$",
+     "r": "Put the overlap over the tennis group.",
+     "rules": [
+      [
+       "Conditional probability",
+       "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{n(A \\cap B)}{n(B)}$",
+       "$P(C \\cap T) = \\tfrac{12}{50}$, $P(T) = \\tfrac{20}{50}$"
+      ]
+     ],
+     "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
+    },
+    {
+     "k": "With the formula, $\\tfrac{12}{50} \\div \\tfrac{20}{50} = 0.24 \\div 0.4 = 0.6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$A$ and $B$ are independent, $P(A) = 0.3$ and $P(B) = 0.8$. What is $P(A \\mid B)$?",
+   "opts": [
+    {
+     "t": "$0.375$",
+     "fb": "Divide the probability of both events, not $P(A)$, by $P(B)$.",
+     "ok": false,
+     "y": "Divided $0.3$ by $0.8$."
+    },
+    {
+     "t": "$0.3$",
+     "fb": "Knowing that $B$ happened does not change the probability of $A$.",
+     "ok": true
+    },
+    {
+     "t": "$0.8$",
+     "fb": "Which event is the question about?",
+     "ok": false,
+     "y": "Gave the probability of the condition."
+    },
+    {
+     "t": "$0.24$",
+     "fb": "Is this the probability of both events?",
+     "ok": false,
+     "y": "This is $P(A \\cap B) = 0.3 \\times 0.8$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Think about the meaning of \"independent\" before you calculate anything."
+    },
+    {
+     "w": "$P(A \\mid B) = P(A) = 0.3$",
+     "r": "For independent events the condition changes nothing.",
+     "rules": [
+      [
+       "Test for independence",
+       "$P(A \\mid B) = P(A)$",
+       "$P(A) = 0.3$, $P(B) = 0.8$"
+      ]
+     ],
+     "y": "Independent means that knowing $B$ happened does not change the chance of $A$."
+    },
+    {
+     "k": "The long way gives the same: $\\dfrac{0.3 \\times 0.8}{0.8} = 0.3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which question has the answer $\\dfrac{8!}{5!}$?",
+   "opts": [
+    {
+     "t": "How many $3$-digit codes use the digits $1$ to $8$, if digits can repeat?",
+     "fb": "How many choices are there for the second digit?",
+     "ok": false,
+     "y": "Repeats are allowed, so each place has $8$ choices: $8^3$."
+    },
+    {
+     "t": "How many teams of $3$ can be chosen from $8$ people?",
+     "fb": "Does the order matter in a team?",
+     "ok": false,
+     "y": "The order does not matter, so this needs another division by $3!$."
+    },
+    {
+     "t": "How many ways can $8$ runners take first, second and third place?",
+     "fb": "$8 \\times 7 \\times 6 = \\dfrac{8!}{5!}$.",
+     "ok": true
+    },
+    {
+     "t": "How many ways can $8$ people stand in a row?",
+     "fb": "How many places are filled?",
+     "ok": false,
+     "y": "This fills all $8$ places, so the answer is $8!$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Write the fraction as a product. Then look for a story with $8$, then $7$, then $6$ choices."
+    },
+    {
+     "w": "$\\dfrac{8!}{5!} = 8 \\times 7 \\times 6$",
+     "r": "Cancel the factors $5 \\times 4 \\times 3 \\times 2 \\times 1$.",
+     "rules": [
+      [
+       "Factorial",
+       "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
+       "$8! = 8 \\times 7 \\times 6 \\times 5!$"
+      ]
+     ],
+     "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$."
+    },
+    {
+     "w": "Three places in order, with no repeats",
+     "r": "Match the shrinking number of choices with first, second and third.",
+     "rules": [
+      [
+       "Permutations",
+       "${}^{n}P_{r} = \\dfrac{n!}{(n - r)!}$",
+       "$n = 8$, $r = 3$"
+      ]
+     ],
+     "y": "There are $n$ choices for the first place, one fewer for each next place, and the division cuts the product off after $r$ places."
+    },
+    {
+     "k": "It is $336$. The other questions give $56$, $40\\,320$ and $512$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m5",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A cafe has $6$ fillings. A sandwich can have no filling, one filling or two different fillings. How many different sandwiches are possible?",
+   "opts": [
+    {
+     "t": "$22$",
+     "fb": "$1 + 6 + 15$.",
+     "ok": true
+    },
+    {
+     "t": "$21$",
+     "fb": "How many sandwiches have no filling?",
+     "ok": false,
+     "y": "Left out the plain sandwich. There is one way to choose nothing."
+    },
+    {
+     "t": "$37$",
+     "fb": "Is cheese and egg different from egg and cheese?",
+     "ok": false,
+     "y": "Used $6 \\times 5 = 30$ for two fillings. That counts each pair twice."
+    },
+    {
+     "t": "$15$",
+     "fb": "Which sizes did you count?",
+     "ok": false,
+     "y": "Counted only the sandwiches with two fillings."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The number of fillings can be $0$, $1$ or $2$. Count each case, then add."
+    },
+    {
+     "w": "$\\dbinom60 = 1$, $\\dbinom61 = 6$, $\\dbinom62 = 15$",
+     "r": "The order of the fillings does not matter.",
+     "rules": [
+      [
+       "Combinations",
+       "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+       "$n = 6$ with $r = 0, 1, 2$"
+      ]
+     ],
+     "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
+    },
+    {
+     "w": "$1 + 6 + 15 = 22$",
+     "r": "A sandwich belongs to only one case, so add.",
+     "rules": [
+      [
+       "Addition principle",
+       "$a$ ways or $b$ ways, with no overlap, give $a + b$ ways",
+       "three cases"
+      ]
+     ],
+     "y": "Separate cases share nothing, so no result is counted twice."
+    },
+    {
+     "k": "By listing the pairs: $5 + 4 + 3 + 2 + 1 = 15$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m6",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Out of $1000$ emails, $200$ are spam. The word \"win\" is in $90$ of the spam emails and in $10$ of the others. An email contains \"win\". What is the probability that it is spam?",
+   "opts": [
+    {
+     "t": "$0.09$",
+     "fb": "Can the email be one without \"win\"?",
+     "ok": false,
+     "y": "This is $90$ out of all $1000$ emails."
+    },
+    {
+     "t": "$0.9$",
+     "fb": "$100$ emails contain \"win\", and $90$ of them are spam.",
+     "ok": true
+    },
+    {
+     "t": "$0.45$",
+     "fb": "Which group does the email belong to for certain?",
+     "ok": false,
+     "y": "This is $90$ out of $200$, the probability of \"win\" given spam."
+    },
+    {
+     "t": "$0.2$",
+     "fb": "Did you use the new information?",
+     "ok": false,
+     "y": "This is the probability of spam before the word was seen."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The word \"win\" is the thing you know. So the bottom of the fraction counts only the emails with that word."
+    },
+    {
+     "w": "$90 + 10 = 100$ emails contain \"win\"",
+     "r": "Add both sources of the word."
+    },
+    {
+     "w": "$\\dfrac{90}{100} = 0.9$",
+     "r": "Put the spam ones over all of them.",
+     "rules": [
+      [
+       "Bayes' formula",
+       "$P(C \\mid R) = \\dfrac{P(C)\\,P(R \\mid C)}{P(R)}$",
+       "cause: spam, result: \"win\""
+      ]
+     ],
+     "y": "$P(C \\cap R)$ can be built from either end, so divide by the chance of what you already know."
+    },
+    {
+     "k": "With probabilities: $\\dfrac{0.2 \\times 0.45}{0.2 \\times 0.45 + 0.8 \\times 0.0125} = \\dfrac{0.09}{0.1}$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m7",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which list could be the probabilities of a discrete variable?",
+   "opts": [
+    {
+     "t": "$0.2, \\; 0.2, \\; 0.2, \\; 0.2$",
+     "fb": "Add the four numbers.",
+     "ok": false,
+     "y": "Equal values are allowed, but the sum is only $0.8$."
+    },
+    {
+     "t": "$0.1, \\; 0.4, \\; 0.3, \\; 0.2$",
+     "fb": "Each value is from $0$ to $1$, and they add to $1$.",
+     "ok": true
+    },
+    {
+     "t": "$0.6, \\; -0.1, \\; 0.5$",
+     "fb": "Can a probability be negative?",
+     "ok": false,
+     "y": "Checked only the sum. It is $1$, but one value is below $0$."
+    },
+    {
+     "t": "$0.5, \\; 0.3, \\; 0.3$",
+     "fb": "Add the three numbers.",
+     "ok": false,
+     "y": "The sum is $1.1$, which is more than $1$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "There are two tests: every number must be a possible probability, and the total must be right."
+    },
+    {
+     "w": "$0.1 + 0.4 + 0.3 + 0.2 = 1$",
+     "r": "Add the first list. None of its numbers is negative.",
+     "rules": [
+      [
+       "Probabilities add to one",
+       "$\\sum P(X = x) = 1$",
+       "four values"
+      ]
+     ],
+     "y": "Exactly one of the listed values happens every time."
+    },
+    {
+     "k": "The other lists fail one test each: the sum $1.1$, a negative value, and the sum $0.8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "a3-b-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$X \\sim B(10, 0.5)$. Which probability is equal to $P(X \\le 3)$?",
+   "opts": [
+    {
+     "t": "$P(X = 7)$",
+     "fb": "How many values does $P(X \\le 3)$ cover?",
+     "ok": false,
+     "y": "Matched only the one value $X = 3$."
+    },
+    {
+     "t": "$P(X > 7)$",
+     "fb": "Does this include $X = 7$?",
+     "ok": false,
+     "y": "Left out $X = 7$, which matches $X = 3$."
+    },
+    {
+     "t": "$P(X \\ge 7)$",
+     "fb": "At most $3$ successes is as likely as at most $3$ failures.",
+     "ok": true
+    },
+    {
+     "t": "$P(X \\ge 3)$",
+     "fb": "Does this include $X = 5$, the most likely value?",
+     "ok": false,
+     "y": "Reversed the sign only. This probability is much larger."
+    }
+   ],
+   "sol": [
+    {
+     "p": "With $p = 0.5$, success and failure are equally likely. So the distribution is the same from both ends."
+    },
+    {
+     "w": "$3$ or fewer successes match $3$ or fewer failures",
+     "r": "Swap the words success and failure.",
+     "rules": [
+      [
+       "Binomial probability",
+       "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+       "$n = 10$, $p = 0.5$, and $1 - p = 0.5$"
+      ]
+     ],
+     "y": "$p^r(1 - p)^{n - r}$ is the chance of one order, and $\\dbinom{n}{r}$ counts the orders."
+    },
+    {
+     "w": "$3$ or fewer failures means $7$ or more successes",
+     "r": "There are $10$ trials in total."
+    },
+    {
+     "k": "A calculator gives $P(X \\le 3) = 0.172$ and $P(X \\ge 7) = 1 - P(X \\le 6) = 0.172$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9,
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m9",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "$X$ is normal with mean $60$ and standard deviation $5$. Which probability is the greatest?",
+   "opts": [
+    {
+     "t": "$P(55 < X < 65)$",
+     "fb": "Which part of the curve does $X < 65$ also contain?",
+     "ok": false,
+     "y": "This is about $0.68$. The left tail is missing."
+    },
+    {
+     "t": "$P(60 < X < 80)$",
+     "fb": "Does this include any area to the left of the mean?",
+     "ok": false,
+     "y": "The interval is wide, but it holds only half of the curve at most."
+    },
+    {
+     "t": "$P(X > 60)$",
+     "fb": "What fraction of the curve is to the right of the mean?",
+     "ok": false,
+     "y": "This is exactly $0.5$."
+    },
+    {
+     "t": "$P(X < 65)$",
+     "fb": "This is half of the curve and more, about $0.84$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "A probability is an area under the curve. Compare the areas with the mean as the middle line."
+    },
+    {
+     "w": "$P(X < 65) \\approx 0.5 + 0.34 = 0.84$",
+     "r": "Add the left half and the part from $60$ to $65$.",
+     "rules": [
+      [
+       "One standard deviation",
+       "about $68\\%$ of normal values lie within $\\sigma$ of $\\mu$",
+       "$60 \\pm 5$, about $68\\%$"
+      ],
+      [
+       "Normal curve symmetry",
+       "$P(X < \\mu - d) = P(X > \\mu + d)$",
+       "half of $68\\%$ is $34\\%$"
+      ]
+     ],
+     "y": "Every normal curve is a stretched and shifted copy of the same shape, so the share is always the same.\nThe curve is a mirror image on the two sides of the mean $\\mu$."
+    },
+    {
+     "f": "[[normal 60 5 | -oo 65 | in 84%]]",
+     "c": ""
+    },
+    {
+     "k": "The others are about $0.68$, $0.5$ and just under $0.5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-m10",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "$X$ is normal and $P(X < k) = 0.35$. What do you know about $k$?",
+   "opts": [
+    {
+     "t": "$k$ is $35\\%$ of the mean",
+     "fb": "What does $0.35$ measure?",
+     "ok": false,
+     "y": "Read the area as a fraction of the mean."
+    },
+    {
+     "t": "$k$ is less than the mean",
+     "fb": "Less than half of the area is to the left of $k$.",
+     "ok": true
+    },
+    {
+     "t": "$k$ is greater than the mean",
+     "fb": "How much area is to the left of the mean?",
+     "ok": false,
+     "y": "A value above the mean has more than $0.5$ of the area on its left."
+    },
+    {
+     "t": "The $z$-score of $k$ is $0.35$",
+     "fb": "Is $0.35$ an area or a distance?",
+     "ok": false,
+     "y": "Mixed up the area and the $z$-score. The $z$-score here is about $-0.39$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Compare the given area with the area to the left of the mean. A small sketch settles it."
+    },
+    {
+     "w": "$P(X < \\text{mean}) = 0.5$",
+     "r": "The mean cuts the curve in half.",
+     "rules": [
+      [
+       "Normal curve symmetry",
+       "$P(X < \\mu - d) = P(X > \\mu + d)$",
+       "half of the area on each side"
+      ]
+     ],
+     "y": "The curve is a mirror image on the two sides of the mean $\\mu$."
+    },
+    {
+     "w": "$0.35 < 0.5$, so $k$ is to the left of the mean",
+     "r": "A smaller left area means a smaller value."
+    },
+    {
+     "k": "The inverse normal with area $0.35$, mean $0$ and standard deviation $1$ gives $-0.385$, below the mean."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Factorials with letters",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Simplify $\\dfrac{(2n)!}{(2n - 2)!}$.",
+     "sol": [
+      {
+       "p": "Write out the larger factorial until the smaller one appears. The numbers go down by $1$, not by $2$."
+      },
+      {
+       "w": "$\\dfrac{2n(2n - 1)(2n - 2)!}{(2n - 2)!}$",
+       "r": "Take out the first two factors of $(2n)!$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factorial",
+         "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
+         "$(2n)! = 2n(2n - 1)(2n - 2)!$"
+        ]
+       ],
+       "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$."
+      },
+      {
+       "w": "$= 2n(2n - 1)$",
+       "r": "Cancel $(2n - 2)!$.",
+       "m": "A1"
+      },
+      {
+       "k": "Try a small number, $n = 2$. Then $4!$ over $2!$ is $12$, the same as $4 \\times 3$."
+      }
+     ],
+     "ans": "$2n(2n - 1)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve $\\dfrac{n!}{(n - 1)!} + \\dfrac{(n + 1)!}{n!} = 25$.",
+     "sol": [
+      {
+       "p": "Each fraction has neighbors on the top and the bottom, so each one is a single number."
+      },
+      {
+       "w": "$\\dfrac{n!}{(n - 1)!} = n$ and $\\dfrac{(n + 1)!}{n!} = n + 1$",
+       "r": "Cancel in each fraction.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Factorial",
+         "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
+         "$n! = n(n - 1)!$"
+        ]
+       ],
+       "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$."
+      },
+      {
+       "w": "$2n + 1 = 25$, so $n = 12$",
+       "r": "Add the two results and solve.",
+       "m": "A1"
+      },
+      {
+       "k": "For $n = 12$ the two fractions are $12$ and $13$, and together they make $25$."
+      }
+     ],
+     "ans": "$n = 12$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "a3-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Locker codes",
+   "stem": "A locker code has three different letters from A, B, C, D, E, F, G, H, followed by two digits from $0$ to $9$. The digits can repeat.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How many codes are possible?",
+     "sol": [
+      {
+       "p": "Fill the five places from left to right. The letters run out, but the digits do not."
+      },
+      {
+       "w": "$8 \\times 7 \\times 6 \\times 10 \\times 10$",
+       "r": "Write the number of choices for each place.",
+       "m": "M1",
+       "rules": [
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "$8$, $7$, $6$, $10$ and $10$ choices"
+        ]
+       ],
+       "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "w": "$= 33\\,600$",
+       "r": "Multiply. $336 \\times 100$",
+       "m": "A1"
+      },
+      {
+       "k": "The letters alone give ${}^8P_3 = 336$, and the digits run from $00$ to $99$, which is $100$ pairs."
+      }
+     ],
+     "ans": "$33\\,600$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "How many of the codes start with a vowel (A or E) and have two different digits?",
+     "sol": [
+      {
+       "p": "Start with the place that has the strictest rule. Then see what is left for the others."
+      },
+      {
+       "w": "$2$ choices for the first letter",
+       "r": "Only A and E are allowed.",
+       "m": "M1"
+      },
+      {
+       "w": "$7 \\times 6$ for the other letters, $10 \\times 9$ for the digits",
+       "r": "No letter is used twice, and the second digit is different from the first.",
+       "m": "M1",
+       "rules": [
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "five places in all"
+        ]
+       ],
+       "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "w": "$2 \\times 7 \\times 6 \\times 10 \\times 9 = 7560$",
+       "r": "Multiply the choices for the five places.",
+       "m": "A1"
+      },
+      {
+       "k": "A quarter of the codes start with a vowel, and $\\tfrac{9}{10}$ of the digit pairs differ: $33\\,600 \\times \\tfrac14 \\times \\tfrac{9}{10} = 7560$."
+      }
+     ],
+     "ans": "$7560$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Choose the questions",
+   "stem": "A test has $10$ questions: $6$ in Part A and $4$ in Part B. A student must answer $7$ of them.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "In how many ways can the student choose $7$ questions?",
+     "sol": [
+      {
+       "p": "The parts do not matter here, and neither does the order. It is one selection from $10$."
+      },
+      {
+       "w": "$\\dbinom{10}{7}$",
+       "r": "Choose $7$ from $10$ without order.",
+       "m": "M1",
+       "rules": [
+        [
+         "Combinations",
+         "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+         "$n = 10$, $r = 7$"
+        ]
+       ],
+       "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
+      },
+      {
+       "w": "$= 120$",
+       "r": "Use nCr on the calculator.",
+       "m": "A1"
+      },
+      {
+       "k": "Choosing $7$ to answer is the same as choosing $3$ to leave out: $\\tbinom{10}{3} = \\tfrac{10 \\times 9 \\times 8}{6} = 120$."
+      }
+     ],
+     "ans": "$120$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "In how many ways can the student choose $7$ questions with at least $5$ from Part A?",
+     "sol": [
+      {
+       "p": "\"At least $5$\" means $5$ or $6$ here, because Part A has only $6$ questions. Count each case."
+      },
+      {
+       "w": "$\\dbinom65\\dbinom42 = 6 \\times 6 = 36$",
+       "r": "Take $5$ from Part A and $2$ from Part B.",
+       "m": "M1",
+       "rules": [
+        [
+         "Combinations",
+         "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+         "$5$ from $6$ and $2$ from $4$"
+        ]
+       ],
+       "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
+      },
+      {
+       "w": "$\\dbinom66\\dbinom41 = 1 \\times 4 = 4$",
+       "r": "Take $6$ from Part A and $1$ from Part B.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "one choice for each part"
+        ]
+       ],
+       "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "w": "$36 + 4 = 40$",
+       "r": "Add the two cases.",
+       "m": "A1",
+       "rules": [
+        [
+         "Addition principle",
+         "$a$ ways or $b$ ways, with no overlap, give $a + b$ ways",
+         "the cases cannot happen together"
+        ]
+       ],
+       "y": "Separate cases share nothing, so no result is counted twice."
+      },
+      {
+       "k": "The remaining cases are $4$ from A with $3$ from B, $15 \\times 4 = 60$, and $3$ with $4$, $20 \\times 1 = 20$. In all $40 + 60 + 20 = 120$."
+      }
+     ],
+     "ans": "$40$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Three pens",
+   "stem": "A box has $12$ pens, and $4$ of them do not work. Three pens are taken at random, one after the other, without replacement.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the probability that all three pens work.",
+     "sol": [
+      {
+       "p": "Follow one path of a tree. Each time a working pen is taken, both numbers go down by $1$."
+      },
+      {
+       "w": "$\\dfrac{8}{12} \\times \\dfrac{7}{11} \\times \\dfrac{6}{10}$",
+       "r": "Multiply along the path: works, works, works.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tree diagram paths",
+         "multiply along a path, then add the paths that count",
+         "three stages"
+        ]
+       ],
+       "y": "Along one path every step happens. Two different paths can never happen together."
+      },
+      {
+       "w": "$= \\dfrac{14}{55} = 0.255$",
+       "r": "Cancel the common factors.",
+       "m": "A1"
+      },
+      {
+       "k": "With combinations: $\\tbinom83 \\div \\tbinom{12}{3} = \\tfrac{56}{220} = \\tfrac{14}{55}$."
+      }
+     ],
+     "ans": "$\\dfrac{14}{55} \\; (0.255)$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the probability that exactly one pen does not work.",
+     "sol": [
+      {
+       "p": "The bad pen can be first, second or third. The three paths have the same factors in a different order."
+      },
+      {
+       "w": "$\\dfrac{4}{12} \\times \\dfrac{8}{11} \\times \\dfrac{7}{10} = \\dfrac{28}{165}$",
+       "r": "Find one path: the first pen does not work.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tree diagram paths",
+         "multiply along a path, then add the paths that count",
+         "$4$ bad pens, then $8$ and $7$ working ones"
+        ]
+       ],
+       "y": "Along one path every step happens. Two different paths can never happen together."
+      },
+      {
+       "w": "$3 \\times \\dfrac{28}{165}$",
+       "r": "Multiply by the three positions of the bad pen.",
+       "m": "M1",
+       "rules": [
+        [
+         "Addition rule",
+         "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+         "three paths that cannot happen together"
+        ]
+       ],
+       "y": "Adding $P(A)$ and $P(B)$ counts the overlap twice, so take it away once."
+      },
+      {
+       "w": "$= \\dfrac{28}{55} = 0.509$",
+       "r": "Cancel the common factor $3$.",
+       "m": "A1"
+      },
+      {
+       "k": "By counting: $\\tbinom41 \\tbinom82 = 4 \\times 28 = 112$ of the $220$ selections, and $\\tfrac{112}{220} = \\tfrac{28}{55}$."
+      }
+     ],
+     "ans": "$\\dfrac{28}{55} \\; (0.509)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two conditions, one overlap",
+   "stem": "$P(A \\cap B) = 0.18$, $P(A \\mid B) = 0.3$ and $P(B \\mid A) = 0.4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $P(A)$ and $P(B)$.",
+     "sol": [
+      {
+       "p": "Each conditional probability has the same top, $0.18$. The bottom is the event after the bar."
+      },
+      {
+       "w": "$0.3 = \\dfrac{0.18}{P(B)}$, so $P(B) = 0.6$",
+       "r": "Use $P(A \\mid B)$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conditional probability",
+         "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{n(A \\cap B)}{n(B)}$",
+         "condition $B$"
+        ]
+       ],
+       "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
+      },
+      {
+       "w": "$0.4 = \\dfrac{0.18}{P(A)}$, so $P(A) = 0.45$",
+       "r": "Use $P(B \\mid A)$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conditional probability",
+         "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{n(A \\cap B)}{n(B)}$",
+         "condition $A$"
+        ]
+       ],
+       "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
+      },
+      {
+       "k": "Both ways back to the overlap: $0.6 \\times 0.3 = 0.18$ and $0.45 \\times 0.4 = 0.18$."
+      }
+     ],
+     "ans": "$P(A) = 0.45$, $P(B) = 0.6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the probability that neither $A$ nor $B$ happens.",
+     "sol": [
+      {
+       "p": "Find the probability of at least one of them. The rest is the outside of the Venn diagram."
+      },
+      {
+       "w": "$P(A \\cup B) = 0.45 + 0.6 - 0.18 = 0.87$",
+       "r": "Add the two and take away the overlap.",
+       "m": "M1",
+       "rules": [
+        [
+         "Addition rule",
+         "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+         "$P(A) = 0.45$, $P(B) = 0.6$"
+        ]
+       ],
+       "y": "Adding $P(A)$ and $P(B)$ counts the overlap twice, so take it away once."
+      },
+      {
+       "w": "$1 - 0.87 = 0.13$",
+       "r": "Subtract from $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Complement rule",
+         "$P(\\text{not } A) = 1 - P(A)$",
+         "$P(A \\cup B) = 0.87$"
+        ]
+       ],
+       "y": "$A$ either happens or it does not, so the two chances add to $1$."
+      },
+      {
+       "f": "[[venn A B | 0.27 | 0.18 | 0.42 | 0.13]]",
+       "c": ""
+      },
+      {
+       "k": "The four parts are $0.27$, $0.18$, $0.42$ and $0.13$, with the sum $1$."
+      }
+     ],
+     "ans": "$0.13$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two students, one problem",
+   "stem": "Amy and Ben try to solve a problem independently. Amy solves it with probability $0.6$. The probability that neither solves it is $0.1$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the probability that Ben solves it.",
+     "sol": [
+      {
+       "p": "\"Neither\" is a product, because the two are independent. One of its factors is known."
+      },
+      {
+       "w": "$0.4 \\times P(\\text{Ben fails}) = 0.1$",
+       "r": "Amy fails with probability $1 - 0.6 = 0.4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Independent events",
+         "$P(A \\cap B) = P(A) \\times P(B)$",
+         "Amy fails and Ben fails"
+        ]
+       ],
+       "y": "When $A$ has no effect on $B$, the same share of the cases with $A$ also have $B$."
+      },
+      {
+       "w": "$P(\\text{Ben fails}) = 0.25$, so Ben solves it with probability $0.75$",
+       "r": "Divide by $0.4$, then subtract from $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Complement rule",
+         "$P(\\text{not } A) = 1 - P(A)$",
+         "$1 - 0.25$"
+        ]
+       ],
+       "y": "$A$ either happens or it does not, so the two chances add to $1$."
+      },
+      {
+       "k": "If Ben fails with probability $0.25$, both fail with probability $0.4 \\times 0.25$, which is the given $0.1$."
+      }
+     ],
+     "ans": "$0.75$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Exactly one of them solves it. Find the probability that it was Ben.",
+     "sol": [
+      {
+       "p": "This is a conditional probability. Find the chance of \"exactly one\" first, then Ben's part of it."
+      },
+      {
+       "w": "$0.6 \\times 0.25 + 0.4 \\times 0.75 = 0.15 + 0.3 = 0.45$",
+       "r": "Add \"only Amy\" and \"only Ben\".",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Tree diagram paths",
+         "multiply along a path, then add the paths that count",
+         "two paths with one success"
+        ]
+       ],
+       "y": "Along one path every step happens. Two different paths can never happen together."
+      },
+      {
+       "w": "$\\dfrac{0.3}{0.45} = \\dfrac23 = 0.667$",
+       "r": "Put \"only Ben\" over \"exactly one\".",
+       "m": "A1",
+       "rules": [
+        [
+         "Conditional probability",
+         "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{n(A \\cap B)}{n(B)}$",
+         "$P(\\text{exactly one}) = 0.45$"
+        ]
+       ],
+       "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
+      },
+      {
+       "f": "[[tree Amy 0.6 > Ben 0.75, not 0.25 | not 0.4 > Ben 0.75, not 0.25]]",
+       "c": ""
+      },
+      {
+       "k": "\"Only Ben\" ($0.3$) is twice as likely as \"only Amy\" ($0.15$), so two parts out of three is right."
+      }
+     ],
+     "ans": "$\\dfrac23 \\; (0.667)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Work back to a rate",
+   "stem": "Machine X makes $40\\%$ of the screws in a factory, and machine Y makes the rest. $6\\%$ of the screws from X are bent. In the whole factory, $4.5\\%$ of the screws are bent.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "What percentage of the screws from Y are bent?",
+     "sol": [
+      {
+       "p": "The total of $4.5\\%$ comes from two paths. One is known, so the other can be found."
+      },
+      {
+       "w": "$0.4 \\times 0.06 + 0.6 \\times y = 0.045$",
+       "r": "Let $y$ be the probability that a screw from Y is bent.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tree diagram paths",
+         "multiply along a path, then add the paths that count",
+         "X then bent, Y then bent"
+        ]
+       ],
+       "y": "Along one path every step happens. Two different paths can never happen together."
+      },
+      {
+       "f": "[[tree X 0.4 > bent 0.06, not 0.94 | Y 0.6 > bent y, not 1−y]]",
+       "c": ""
+      },
+      {
+       "w": "$0.6y = 0.021$, so $y = 0.035$, which is $3.5\\%$",
+       "r": "Subtract $0.024$, then divide by $0.6$.",
+       "m": "A1"
+      },
+      {
+       "k": "Out of $1000$ screws, X gives $24$ bent ones and Y gives $0.035 \\times 600 = 21$. In all $45$, which is $4.5\\%$."
+      }
+     ],
+     "ans": "$3.5\\%$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A screw is bent. Find the probability that it came from X.",
+     "sol": [
+      {
+       "p": "The result is known and the cause is asked. Put the path through X over all the bent screws."
+      },
+      {
+       "w": "$\\dfrac{0.4 \\times 0.06}{0.045}$",
+       "r": "The bottom is given as $4.5\\%$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Bayes' formula",
+         "$P(C \\mid R) = \\dfrac{P(C)\\,P(R \\mid C)}{P(R)}$",
+         "cause X, result bent"
+        ]
+       ],
+       "y": "$P(C \\cap R)$ can be built from either end, so divide by the chance of what you already know."
+      },
+      {
+       "w": "$= \\dfrac{0.024}{0.045} = 0.533$",
+       "r": "Divide the two probabilities.",
+       "m": "A1"
+      },
+      {
+       "k": "X makes fewer screws than Y but more of the bent ones, $24$ against $21$ in every $1000$, so a little over a half is right."
+      }
+     ],
+     "ans": "$\\dfrac{8}{15} \\; (0.533)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Probabilities from a rule",
+   "stem": "$X$ takes the values $1, 2, 3, 4$, and $P(X = x) = kx$, where $k$ is a constant.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find $k$ and the expected value of $X$.",
+     "sol": [
+      {
+       "p": "Write the four probabilities in terms of $k$. Their total is known, and that gives $k$."
+      },
+      {
+       "w": "$k + 2k + 3k + 4k = 1$",
+       "r": "Put $x = 1, 2, 3, 4$ into the rule and add.",
+       "m": "M1",
+       "rules": [
+        [
+         "Probabilities add to one",
+         "$\\sum P(X = x) = 1$",
+         "$10k = 1$"
+        ]
+       ],
+       "y": "Exactly one of the listed values happens every time."
+      },
+      {
+       "w": "$k = 0.1$",
+       "r": "Divide by $10$.",
+       "m": "A1"
+      },
+      {
+       "w": "$1(0.1) + 2(0.2) + 3(0.3) + 4(0.4)$",
+       "r": "Multiply each value by its probability.",
+       "m": "M1",
+       "rules": [
+        [
+         "Expected value",
+         "$E(X) = \\sum x\\,P(X = x)$",
+         "probabilities $0.1, 0.2, 0.3, 0.4$"
+        ]
+       ],
+       "y": "Each value is weighted by the share of the time it happens in the long run."
+      },
+      {
+       "w": "$= 3$",
+       "r": "Add $0.1 + 0.4 + 0.9 + 1.6$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[bars 0.1 0.2 0.3 0.4 | 1 2 3 4 | vals | xl x | yl P(X = x)]]",
+       "c": ""
+      },
+      {
+       "k": "The larger values are more likely, so the mean should be above the middle, $2.5$."
+      }
+     ],
+     "ans": "$k = 0.1$, $E(X) = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Explain why $X$ is discrete.",
+     "sol": [
+      {
+       "p": "Look at which values $X$ can take."
+      },
+      {
+       "w": "$X$ takes only the separate values $1, 2, 3, 4$",
+       "r": "It cannot take a value between them.",
+       "m": "R1",
+       "rules": [
+        [
+         "Discrete or continuous",
+         "separate values only: discrete; every value in an interval: continuous",
+         "separate values"
+        ]
+       ],
+       "y": "Ask whether a value halfway between two inputs would make sense."
+      }
+     ],
+     "ans": "It takes only separate values"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "a3-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Guessing",
+   "stem": "A quiz has $8$ questions, each with $5$ choices and one correct answer. A student guesses every answer.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the probability of exactly $2$ correct answers.",
+     "sol": [
+      {
+       "p": "The number of trials is fixed and each guess has the same chance. That is a binomial situation."
+      },
+      {
+       "w": "$\\dbinom82(0.2)^2(0.8)^6$",
+       "r": "Two successes and six failures, in any order.",
+       "m": "M1",
+       "rules": [
+        [
+         "Binomial probability",
+         "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+         "$n = 8$, $p = 0.2$, $k = 2$"
+        ]
+       ],
+       "y": "$p^r(1 - p)^{n - r}$ is the chance of one order, and $\\dbinom{n}{r}$ counts the orders."
+      },
+      {
+       "w": "$= 0.294$",
+       "r": "Use the binomial PD command, or multiply.",
+       "m": "A1"
+      },
+      {
+       "k": "The expected number is $8 \\times 0.2 = 1.6$, so $2$ should be one of the more likely results."
+      }
+     ],
+     "ans": "$0.294$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the probability that the **first** correct answer is on question $3$.",
+     "sol": [
+      {
+       "p": "The order is fixed here: wrong, wrong, correct. So there is only one path, and nothing to choose."
+      },
+      {
+       "w": "$0.8 \\times 0.8 \\times 0.2$",
+       "r": "Multiply along the path. What happens later does not matter.",
+       "m": "M1",
+       "rules": [
+        [
+         "Independent events",
+         "$P(A \\cap B) = P(A) \\times P(B)$",
+         "wrong $0.8$, correct $0.2$"
+        ]
+       ],
+       "y": "When $A$ has no effect on $B$, the same share of the cases with $A$ also have $B$."
+      },
+      {
+       "w": "$= 0.128$",
+       "r": "Work out the product.",
+       "m": "A1"
+      },
+      {
+       "k": "Question $1$ would give $0.2$ and question $2$ would give $0.16$. Each is $0.8$ times the one before."
+      }
+     ],
+     "ans": "$0.128$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An archer",
+   "stem": "An archer hits the target with probability $0.85$. The shots are independent.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How many shots are needed so that the expected number of hits is $34$?",
+     "sol": [
+      {
+       "p": "The mean of a binomial variable is a product. Two of the three numbers are known."
+      },
+      {
+       "w": "$n \\times 0.85 = 34$",
+       "r": "Let $n$ be the number of shots.",
+       "m": "M1",
+       "rules": [
+        [
+         "Expected number",
+         "$n \\times P(A)$",
+         "$p = 0.85$, mean $34$"
+        ]
+       ],
+       "y": "In the long run, $A$ happens in the fraction $P(A)$ of all trials."
+      },
+      {
+       "w": "$n = 40$",
+       "r": "Divide $34$ by $0.85$.",
+       "m": "A1"
+      },
+      {
+       "k": "Out of $40$ shots, $15\\%$ miss, which is $6$, and $40 - 6 = 34$."
+      }
+     ],
+     "ans": "$40$ shots"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The archer takes $20$ shots. Find the probability of at least $18$ hits.",
+     "sol": [
+      {
+       "p": "\"At least $18$\" is $18$, $19$ or $20$. The calculator adds from the bottom, so use the opposite."
+      },
+      {
+       "w": "$P(X \\ge 18) = 1 - P(X \\le 17)$",
+       "r": "Let $X$ be the number of hits, $X \\sim B(20, 0.85)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Complement rule",
+         "$P(\\text{not } A) = 1 - P(A)$",
+         "the opposite of at least $18$ is at most $17$"
+        ]
+       ],
+       "y": "$A$ either happens or it does not, so the two chances add to $1$."
+      },
+      {
+       "w": "$= 1 - 0.595 = 0.405$",
+       "r": "Use the binomial CD command with $n = 20$ and $p = 0.85$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Binomial probability",
+         "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+         "$n = 20$, $p = 0.85$"
+        ]
+       ],
+       "y": "$p^r(1 - p)^{n - r}$ is the chance of one order, and $\\dbinom{n}{r}$ counts the orders."
+      },
+      {
+       "k": "Adding the three cases: $0.229 + 0.137 + 0.0388 = 0.405$."
+      }
+     ],
+     "ans": "$0.405$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Bags of rice",
+   "stem": "The mass of a bag of rice is normal with mean $5.02$ kg and standard deviation $0.03$ kg.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the probability that a bag has a mass of less than $5$ kg.",
+     "sol": [
+      {
+       "p": "Sketch the curve and shade the part you want. The value $5$ is a little below the mean."
+      },
+      {
+       "w": "[[normal 5.02 0.03 | -oo 5 | xl mass (kg)]]",
+       "r": "Shade the area to the left of $5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area under a density curve",
+         "$P(a < X < b)$ is the area between $a$ and $b$",
+         "mean $5.02$, standard deviation $0.03$"
+        ]
+       ],
+       "y": "The whole area is $1$, so each slice of area is a share of all the results."
+      },
+      {
+       "w": "$P(X < 5) = 0.252$",
+       "r": "Use the normal CD command, with $X$ for the mass.",
+       "m": "A1"
+      },
+      {
+       "k": "The $z$-score is $\\tfrac{5 - 5.02}{0.03} = -0.67$. The area is below $0.5$ and above $0.16$, so $0.252$ fits."
+      }
+     ],
+     "ans": "$0.252$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A shop accepts bags between $4.98$ kg and $5.08$ kg. About how many of $400$ bags does it accept?",
+     "sol": [
+      {
+       "p": "Find the area between the two limits. Then treat it as the fraction of the bags."
+      },
+      {
+       "w": "$P(4.98 < X < 5.08) = 0.886$",
+       "r": "Use the normal CD command with both limits.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area under a density curve",
+         "$P(a < X < b)$ is the area between $a$ and $b$",
+         "from $4.98$ to $5.08$"
+        ]
+       ],
+       "y": "The whole area is $1$, so each slice of area is a share of all the results."
+      },
+      {
+       "w": "$400 \\times 0.8860\\ldots \\approx 354$ bags",
+       "r": "Multiply the unrounded area by the number of bags.",
+       "m": "A1",
+       "rules": [
+        [
+         "Expected number",
+         "$n \\times P(A)$",
+         "$n = 400$"
+        ]
+       ],
+       "y": "In the long run, $A$ happens in the fraction $P(A)$ of all trials."
+      },
+      {
+       "k": "About $9\\%$ are too light and $2\\%$ are too heavy. That is $45$ or $46$ bags, which leaves about $354$."
+      }
+     ],
+     "ans": "About $354$ bags"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f12",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the spread",
+   "stem": "The scores on a test are normal with mean $54$. $8\\%$ of the scores are greater than $75$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the standard deviation.",
+     "sol": [
+      {
+       "p": "The spread is unknown, so the calculator needs a standard score. Get it from the area on the left."
+      },
+      {
+       "w": "$P(X < 75) = 0.92$",
+       "r": "Take $8\\%$ from $100\\%$ to find the left area, with $X$ for the score.",
+       "m": "M1",
+       "rules": [
+        [
+         "Complement rule",
+         "$P(\\text{not } A) = 1 - P(A)$",
+         "$1 - 0.08$"
+        ]
+       ],
+       "y": "$A$ either happens or it does not, so the two chances add to $1$."
+      },
+      {
+       "w": "$z = 1.405\\ldots$",
+       "r": "Use the inverse normal command with mean $0$ and standard deviation $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Standard score",
+         "$z = \\dfrac{x - \\mu}{\\sigma}$",
+         "$z = \\dfrac{75 - 54}{\\sigma}$"
+        ]
+       ],
+       "y": "It counts how many standard deviations $x$ lies from the mean."
+      },
+      {
+       "w": "$\\sigma = \\dfrac{75 - 54}{1.405\\ldots} = 14.9$",
+       "r": "Solve for the standard deviation $\\sigma$.",
+       "m": "A1"
+      },
+      {
+       "k": "The value $75$ is $21$ above the mean, and $1.4$ steps of $15$ make $21$."
+      }
+     ],
+     "ans": "$14.9$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Students in the lowest $20\\%$ get extra lessons. Find the score below which a student gets them.",
+     "sol": [
+      {
+       "p": "Now the area is on the left already. Use the unrounded standard deviation from the first part."
+      },
+      {
+       "w": "$P(X < k) = 0.2$",
+       "r": "Let $k$ be the score.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area under a density curve",
+         "$P(a < X < b)$ is the area between $a$ and $b$",
+         "left area $0.2$"
+        ]
+       ],
+       "y": "The whole area is $1$, so each slice of area is a share of all the results."
+      },
+      {
+       "w": "$k = 41.4$",
+       "r": "Use the inverse normal command with $\\mu = 54$ and $\\sigma = 14.94\\ldots$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[normal 54 14.95 | -oo 41.42 | in 20% | lab k=41.4 | xl score]]",
+       "c": ""
+      },
+      {
+       "k": "$k$ is $0.84$ standard deviations below the mean: $54 - 0.84 \\times 14.95 = 41.4$."
+      }
+     ],
+     "ans": "$41.4$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    12
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f13",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Online or in the store",
+   "stem": "A company asks $120$ customers how they shop. $70$ customers are under $30$, and $60$ customers shop online. Of the customers aged $30$ or more, $18$ shop online.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find how many customers are in each of the four groups: under $30$ and online, under $30$ and in the store, $30$ or more and online, $30$ or more and in the store.",
+     "sol": [
+      {
+       "p": "Put the numbers in a two-way table. Every row and column must add up, so the gaps can be filled one at a time."
+      },
+      {
+       "w": "Under $30$ and online: $60 - 18 = 42$",
+       "r": "Use the online total.",
+       "m": "M1",
+       "rules": [
+        [
+         "Two-way table totals",
+         "each row total and column total is the sum of its cells, and both sets of totals add to the grand total",
+         "online total $60$"
+        ]
+       ],
+       "y": "Every person sits in exactly one cell, so counting by rows or by columns counts everyone once."
+      },
+      {
+       "w": "Under $30$ and in the store: $70 - 42 = 28$",
+       "r": "Use the total for customers under $30$.",
+       "m": "A1"
+      },
+      {
+       "w": "$30$ or more: $120 - 70 = 50$, so $50 - 18 = 32$ shop in the store",
+       "r": "Use the total of all customers, then the row total.",
+       "m": "A1"
+      },
+      {
+       "k": "The four groups add to $42 + 28 + 18 + 32 = 120$."
+      }
+     ],
+     "ans": "$42$, $28$, $18$, $32$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A customer is chosen at random from those under $30$. Find the probability that they shop online.",
+     "sol": [
+      {
+       "p": "The group is already smaller: only the customers under $30$ count."
+      },
+      {
+       "w": "$\\dfrac{42}{70}$",
+       "r": "Of the $60$ online customers, $60 - 18 = 42$ are under $30$. Put them over $70$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conditional probability",
+         "$P(A \\mid B) = \\dfrac{P(A \\cap B)}{P(B)} = \\dfrac{n(A \\cap B)}{n(B)}$",
+         "given: under $30$"
+        ]
+       ],
+       "y": "Knowing that $B$ happened leaves only the outcomes in $B$. Count how many of those are also in $A$."
+      },
+      {
+       "w": "$= 0.6$",
+       "r": "Cancel the common factor $14$.",
+       "m": "A1"
+      },
+      {
+       "k": "The rest of the group, $28$ out of $70$, is $0.4$, and $0.6 + 0.4 = 1$."
+      }
+     ],
+     "ans": "$0.6$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Are \"under $30$\" and \"shops online\" independent? Explain.",
+     "sol": [
+      {
+       "p": "Compare the chance of shopping online in the whole group with the chance among those under $30$."
+      },
+      {
+       "w": "$P(\\text{online}) = \\dfrac{60}{120} = 0.5$ and $P(\\text{online} \\mid \\text{under } 30) = \\dfrac{42}{70} = 0.6$",
+       "r": "Find both probabilities.",
+       "m": "M1",
+       "rules": [
+        [
+         "Test for independence",
+         "$P(A \\mid B) = P(A)$",
+         "$0.6$ against $0.5$"
+        ]
+       ],
+       "y": "Independent means that knowing $B$ happened does not change the chance of $A$."
+      },
+      {
+       "w": "They are different, so the events are not independent",
+       "r": "Being under $30$ makes shopping online more likely.",
+       "m": "R1"
+      },
+      {
+       "k": "With products: $\\tfrac{70}{120} \\times \\tfrac{60}{120} = 0.292$, but $P(\\text{both}) = \\tfrac{42}{120} = 0.35$."
+      }
+     ],
+     "ans": "No"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "Two different customers under $30$ are chosen at random. Find the probability that one shops online and the other shops in the store.",
+     "sol": [
+      {
+       "p": "There are $42$ online and $28$ in the store. The two can be chosen in either order, so there are two paths."
+      },
+      {
+       "w": "$\\dfrac{42}{70} \\times \\dfrac{28}{69}$",
+       "r": "Follow one path: online, then store. The second bottom is smaller by $1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tree diagram paths",
+         "multiply along a path, then add the paths that count",
+         "without replacement"
+        ]
+       ],
+       "y": "Along one path every step happens. Two different paths can never happen together."
+      },
+      {
+       "w": "$2 \\times \\dfrac{42}{70} \\times \\dfrac{28}{69}$",
+       "r": "Double it for the other order.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 0.487$",
+       "r": "Work out $\\tfrac{2352}{4830}$.",
+       "m": "A1"
+      },
+      {
+       "k": "With combinations: $\\dfrac{42 \\times 28}{\\binom{70}{2}} = \\dfrac{1176}{2415} = 0.487$."
+      }
+     ],
+     "ans": "$0.487$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    4,
+    5,
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f14",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A bookshelf",
+   "stem": "A student has $5$ different novels and $4$ different poetry books.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "In how many ways can all $9$ books stand on a shelf with the novels on the left and the poetry on the right?",
+     "sol": [
+      {
+       "p": "There are two separate jobs: order the novels, then order the poetry books."
+      },
+      {
+       "w": "$5! \\times 4!$",
+       "r": "Order each group on its own side, then multiply.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factorial",
+         "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
+         "$5! = 120$ and $4! = 24$"
+        ],
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "two jobs"
+        ]
+       ],
+       "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$.\nEach of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "w": "$= 2880$",
+       "r": "Multiply the two results.",
+       "m": "A1"
+      },
+      {
+       "k": "It is far less than $9! = 362\\,880$, because the two sides are fixed."
+      }
+     ],
+     "ans": "$2880$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The student packs two novels and one poetry book for a trip. How many choices are there?",
+     "sol": [
+      {
+       "p": "Packed books have no order. Choose from each kind, then multiply."
+      },
+      {
+       "w": "$\\dbinom52 \\times \\dbinom41$",
+       "r": "Choose two from five, and one from four.",
+       "m": "M1",
+       "rules": [
+        [
+         "Combinations",
+         "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+         "$n = 5$, $r = 2$ and $n = 4$, $r = 1$"
+        ]
+       ],
+       "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
+      },
+      {
+       "w": "$= 10 \\times 4 = 40$",
+       "r": "Each pair of novels goes with each poetry book.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "$10$ choices, then $4$ choices"
+        ]
+       ],
+       "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "k": "The pairs of novels number $4 + 3 + 2 + 1 = 10$."
+      }
+     ],
+     "ans": "$40$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "How many ways are there to pack $3$ of the $9$ books with at least one poetry book?",
+     "sol": [
+      {
+       "p": "\"At least one\" covers three cases. Counting the opposite needs only one."
+      },
+      {
+       "w": "$\\dbinom93 = 84$",
+       "r": "Count all the choices of $3$ books.",
+       "m": "M1",
+       "rules": [
+        [
+         "Combinations",
+         "$\\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n - r)!}$",
+         "$n = 9$, $r = 3$"
+        ]
+       ],
+       "y": "$\\dfrac{n!}{(n - r)!}$ counts ordered choices. Each group of $r$ was counted $r!$ times, so divide by $r!$."
+      },
+      {
+       "w": "$\\dbinom53 = 10$",
+       "r": "Count the choices with only novels.",
+       "m": "M1",
+       "rules": [
+        [
+         "Counting the opposite",
+         "wanted $=$ all $-$ unwanted",
+         "no poetry book"
+        ]
+       ],
+       "y": "Every result is either wanted or not wanted, never both."
+      },
+      {
+       "w": "$84 - 10 = 74$",
+       "r": "Subtract.",
+       "m": "A1"
+      },
+      {
+       "k": "Case by case: $\\tbinom41\\tbinom52 + \\tbinom42\\tbinom51 + \\tbinom43 = 40 + 30 + 4 = 74$."
+      }
+     ],
+     "ans": "$74$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "In how many ways can all $9$ books stand on a shelf with the $4$ poetry books next to each other?",
+     "sol": [
+      {
+       "p": "Tie the poetry books together into one block. The block can be anywhere among the novels."
+      },
+      {
+       "w": "$6!$ ways to order the block and the $5$ novels",
+       "r": "Count the block as one object, so there are $6$ objects.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factorial",
+         "$n! = n \\times (n - 1) \\times \\cdots \\times 1$",
+         "$6! = 720$"
+        ]
+       ],
+       "y": "There are $n$ choices for the first place, $n - 1$ for the second, and so on down to $1$."
+      },
+      {
+       "w": "$4!$ ways to order the books inside the block",
+       "r": "The poetry books can change places in the block.",
+       "m": "M1"
+      },
+      {
+       "w": "$720 \\times 24 = 17\\,280$",
+       "r": "Multiply the two numbers.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "outside, then inside the block"
+        ]
+       ],
+       "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "k": "The block has $6$ possible places, and each has $5! \\times 4! = 2880$ orders: $6 \\times 2880 = 17\\,280$."
+      }
+     ],
+     "ans": "$17\\,280$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    1,
+    2,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f15",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Serving in tennis",
+   "stem": "A player's first serve is in with probability $0.6$. When it is in, the player wins the point with probability $0.75$. When it is not in, the player wins the point with probability $0.5$.\n\n[[tree in 0.6 > win 0.75, lose 0.25 | out 0.4 > win 0.5, lose 0.5]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the probability that the player wins the point.",
+     "sol": [
+      {
+       "p": "Two paths of the tree end in a win. Multiply along each one, then add."
+      },
+      {
+       "w": "$0.6 \\times 0.75 + 0.4 \\times 0.5$",
+       "r": "Use the paths in-win and out-win.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tree diagram paths",
+         "multiply along a path, then add the paths that count",
+         "two paths that end in a win"
+        ]
+       ],
+       "y": "Along one path every step happens. Two different paths can never happen together."
+      },
+      {
+       "w": "$= 0.45 + 0.2 = 0.65$",
+       "r": "Add the two products.",
+       "m": "A1"
+      },
+      {
+       "k": "The answer must be between $0.5$ and $0.75$, and closer to $0.75$, because the first serve is usually in."
+      }
+     ],
+     "ans": "$0.65$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The player wins the point. Find the probability that the first serve was in.",
+     "sol": [
+      {
+       "p": "The result is known, and you want the cause. Put one winning path over all the winning paths."
+      },
+      {
+       "w": "$\\dfrac{0.6 \\times 0.75}{0.6 \\times 0.75 + 0.4 \\times 0.5}$",
+       "r": "The top is the path in-win.",
+       "m": "M1",
+       "rules": [
+        [
+         "Bayes' formula",
+         "$P(C \\mid R) = \\dfrac{P(C)\\,P(R \\mid C)}{P(R)}$",
+         "cause: in, result: win"
+        ]
+       ],
+       "y": "$P(C \\cap R)$ can be built from either end, so divide by the chance of what you already know."
+      },
+      {
+       "w": "$= \\dfrac{0.45}{0.65} = 0.692$",
+       "r": "Divide the unrounded numbers.",
+       "m": "A1"
+      },
+      {
+       "k": "It is greater than $0.6$. A win makes it more likely that the serve was in."
+      }
+     ],
+     "ans": "$\\dfrac{9}{13} \\; (0.692)$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The player wins each serving point with probability $0.65$, independently. Find the probability of winning exactly $6$ of the next $8$.",
+     "sol": [
+      {
+       "p": "There is a fixed number of points and one probability for each. The order of the wins does not matter."
+      },
+      {
+       "w": "$\\dbinom86(0.65)^6(0.35)^2$",
+       "r": "Six wins and two losses.",
+       "m": "M1",
+       "rules": [
+        [
+         "Binomial probability",
+         "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+         "$n = 8$, $p = 0.65$, $k = 6$"
+        ]
+       ],
+       "y": "$p^r(1 - p)^{n - r}$ is the chance of one order, and $\\dbinom{n}{r}$ counts the orders."
+      },
+      {
+       "w": "$= 0.259$",
+       "r": "Use the binomial PD command.",
+       "m": "A1"
+      },
+      {
+       "k": "The mean is $8 \\times 0.65 = 5.2$, so $6$ wins is a likely result."
+      }
+     ],
+     "ans": "$0.259$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "The player wins each serving point with probability $0.65$, independently. Find the least number of points for which the probability of losing **at least one** is greater than $0.95$.",
+     "sol": [
+      {
+       "p": "\"At least one loss\" is the opposite of \"wins them all\". Write that with a power, then try whole numbers."
+      },
+      {
+       "w": "$1 - 0.65^n > 0.95$, so $0.65^n < 0.05$",
+       "r": "Let $n$ be the number of points.",
+       "m": "M1",
+       "rules": [
+        [
+         "Complement rule",
+         "$P(\\text{not } A) = 1 - P(A)$",
+         "the opposite is to win all $n$ points"
+        ]
+       ],
+       "y": "$A$ either happens or it does not, so the two chances add to $1$."
+      },
+      {
+       "w": "$0.65^6 = 0.0754$ and $0.65^7 = 0.0490$",
+       "r": "Test whole numbers on each side of $0.05$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 7$",
+       "r": "This is the first value for which the power is below $0.05$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $7$ points the probability is $1 - 0.049 = 0.951$. With $6$ it is only $0.925$."
+      }
+     ],
+     "ans": "$7$ points"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    7,
+    9,
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "a3-b-s-f16",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Waiting at a clinic",
+   "stem": "The time that a patient waits at a clinic is normal with mean $18$ minutes and standard deviation $6$ minutes. A wait of more than $25$ minutes is \"long\".",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "Is the number of long waits in one day discrete or continuous?",
+     "sol": [
+      {
+       "p": "Read carefully: the question is about a number of waits, not about a time."
+      },
+      {
+       "w": "Discrete",
+       "r": "It is counted: $0, 1, 2$ and so on.",
+       "m": "A1",
+       "rules": [
+        [
+         "Discrete or continuous",
+         "separate values only: discrete; every value in an interval: continuous",
+         "counted, not measured"
+        ]
+       ],
+       "y": "Ask whether a value halfway between two inputs would make sense."
+      }
+     ],
+     "ans": "Discrete"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the probability that a wait is long.",
+     "sol": [
+      {
+       "p": "Shade the right tail of the curve, starting at $25$ minutes."
+      },
+      {
+       "w": "[[normal 18 6 | 25 oo | xl waiting time (min)]]",
+       "r": "Mark the mean and the limit, and shade to the right.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area under a density curve",
+         "$P(a < X < b)$ is the area between $a$ and $b$",
+         "mean $18$, standard deviation $6$"
+        ]
+       ],
+       "y": "The whole area is $1$, so each slice of area is a share of all the results."
+      },
+      {
+       "w": "$0.122$",
+       "r": "Use the normal CD command from $25$ to a very large number, $(0.1216\\ldots)$.",
+       "m": "A1"
+      },
+      {
+       "k": "One standard deviation above the mean is $24$ minutes, and about $16\\%$ wait longer than that. So $12\\%$ for $25$ minutes fits."
+      }
+     ],
+     "ans": "$0.122$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The clinic says that $90\\%$ of patients wait less than $w$ minutes. Find $w$.",
+     "sol": [
+      {
+       "p": "The area is known and the time is not. The area is already on the left."
+      },
+      {
+       "w": "$P(T < w) = 0.9$",
+       "r": "Write the statement with $T$ for the waiting time.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area under a density curve",
+         "$P(a < X < b)$ is the area between $a$ and $b$",
+         "left area $0.9$"
+        ]
+       ],
+       "y": "The whole area is $1$, so each slice of area is a share of all the results."
+      },
+      {
+       "w": "$w = 25.7$ minutes",
+       "r": "Use the inverse normal command with mean $18$ and standard deviation $6$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[normal 18 6 | -oo 25.69 | in 90% | lab w=25.7 | xl waiting time (min)]]",
+       "c": ""
+      },
+      {
+       "k": "$w$ is about $1.28$ standard deviations above the mean: $18 + 1.28 \\times 6 = 25.7$."
+      }
+     ],
+     "ans": "$w = 25.7$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "One day the clinic has $30$ patients, and their waits are independent. Find the probability that at most $2$ of the waits are long.",
+     "sol": [
+      {
+       "p": "Each patient has a long wait or not, with the same probability. So count the long waits with a binomial model."
+      },
+      {
+       "w": "$P(\\text{wait} > 25) = 0.1216\\ldots$",
+       "r": "Find the probability for one patient. Keep the unrounded value.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area under a density curve",
+         "$P(a < X < b)$ is the area between $a$ and $b$",
+         "mean $18$, standard deviation $6$"
+        ]
+       ],
+       "y": "The whole area is $1$, so each slice of area is a share of all the results."
+      },
+      {
+       "w": "You need $P(Y \\le 2)$",
+       "r": "Let $Y$ be the number of long waits. It is binomial with $30$ trials.",
+       "m": "M1",
+       "rules": [
+        [
+         "Binomial probability",
+         "$P(X = r) = \\dbinom{n}{r}p^r(1 - p)^{n - r}$",
+         "$n = 30$, $p = 0.1216\\ldots$"
+        ]
+       ],
+       "y": "$p^r(1 - p)^{n - r}$ is the chance of one order, and $\\dbinom{n}{r}$ counts the orders."
+      },
+      {
+       "w": "$= 0.276$",
+       "r": "Use the binomial CD command.",
+       "m": "A1"
+      },
+      {
+       "k": "The mean is $30 \\times 0.1217 = 3.65$ long waits, so $2$ or fewer should happen less than half of the time."
+      }
+     ],
+     "ans": "$0.276$"
     }
    ],
    "marks": 8,

@@ -5835,11 +5835,17 @@ window.UNITS.r1={
  ],
  "set": [
   {
-   "id": "r1-s-m1",
+   "id": "r1-a-s-m1",
    "type": "mcq",
    "kind": "Definition",
    "stem": "Which phrase matches $3(n + 4)$?",
    "opts": [
+    {
+     "t": "Four more than three times a number",
+     "fb": "This is $3n + 4$.",
+     "ok": false,
+     "y": "Multiplied only the number $n$ by $3$ and left the $4$ outside."
+    },
     {
      "t": "Three times the sum of a number and $4$",
      "fb": "The bracket is worked out first, then multiplied by $3$.",
@@ -5850,12 +5856,6 @@ window.UNITS.r1={
      "fb": "This is also $3n + 4$.",
      "ok": false,
      "y": "Made the same slip in other words: the sum is formed after tripling."
-    },
-    {
-     "t": "Four more than three times a number",
-     "fb": "This is $3n + 4$.",
-     "ok": false,
-     "y": "Multiplied only the number $n$ by $3$ and left the $4$ outside."
     },
     {
      "t": "Three more than four times a number",
@@ -5887,7 +5887,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m2",
+   "id": "r1-a-s-m2",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Solving an equation gives $0 = 7$ after correct steps. What is true about the equation?",
@@ -5947,16 +5947,11 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m3",
+   "id": "r1-a-s-m3",
    "type": "mcq",
    "kind": "First step",
    "stem": "What is the LCD of the fractions in $\\dfrac{x}{8} - \\dfrac{5}{6} = \\dfrac{x}{12}$?",
    "opts": [
-    {
-     "t": "$24$",
-     "fb": "$8$, $6$ and $12$ all divide into $24$, and no smaller number works.",
-     "ok": true
-    },
     {
      "t": "$576$",
      "fb": "Multiplying the denominators gives a much larger number than needed.",
@@ -5968,6 +5963,11 @@ window.UNITS.r1={
      "fb": "$8$ does not divide into $12$.",
      "ok": false,
      "y": "Took the largest denominator, which $8$ does not divide."
+    },
+    {
+     "t": "$24$",
+     "fb": "$8$, $6$ and $12$ all divide into $24$, and no smaller number works.",
+     "ok": true
     },
     {
      "t": "$48$",
@@ -6011,11 +6011,17 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m4",
+   "id": "r1-a-s-m4",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A student solves $A = \\dfrac{h(a + b)}{2}$ for $b$ and writes $b = \\dfrac{2A}{h} + a$. What is the mistake?",
    "opts": [
+    {
+     "t": "The $2$ should be on the bottom",
+     "fb": "Multiplying both sides by $2$ puts it on top.",
+     "ok": false,
+     "y": "Left the $2$ on the wrong side of the fraction after multiplying both sides by it."
+    },
     {
      "t": "The $a$ should be subtracted",
      "fb": "$\\dfrac{2A}{h} = a + b$, so subtract $a$ from both sides.",
@@ -6032,12 +6038,6 @@ window.UNITS.r1={
      "fb": "$h$ multiplies the bracket, so divide by it.",
      "ok": false,
      "y": "Subtracted $h$, which is a factor and has to be divided away."
-    },
-    {
-     "t": "The $2$ should be on the bottom",
-     "fb": "Multiplying both sides by $2$ puts it on top.",
-     "ok": false,
-     "y": "Left the $2$ on the wrong side of the fraction after multiplying both sides by it."
     }
    ],
    "sol": [
@@ -6075,16 +6075,16 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m5",
+   "id": "r1-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which inequality has the same solution as $-2x \\ge 14$?",
    "opts": [
     {
-     "t": "$x \\ge -7$",
-     "fb": "The symbol must be reversed.",
+     "t": "$x \\le 7$",
+     "fb": "$14 \\div (-2) = -7$.",
      "ok": false,
-     "y": "Divided by $-2$ and left the symbol pointing the same way."
+     "y": "Lost the negative sign of the quotient $14 \\div (-2)$."
     },
     {
      "t": "$x \\le -7$",
@@ -6092,10 +6092,10 @@ window.UNITS.r1={
      "ok": true
     },
     {
-     "t": "$x \\le 7$",
-     "fb": "$14 \\div (-2) = -7$.",
+     "t": "$x \\ge -7$",
+     "fb": "The symbol must be reversed.",
      "ok": false,
-     "y": "Lost the negative sign of the quotient $14 \\div (-2)$."
+     "y": "Divided by $-2$ and left the symbol pointing the same way."
     },
     {
      "t": "$x \\ge 7$",
@@ -6139,16 +6139,11 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m6",
+   "id": "r1-a-s-m6",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "What is the solution of $x > 1$ OR $x < 5$?",
    "opts": [
-    {
-     "t": "All real numbers",
-     "fb": "Every number is more than $1$, or less than $5$, or both.",
-     "ok": true
-    },
     {
      "t": "$x < 1$ or $x > 5$",
      "fb": "These numbers do work, but so do the ones in between.",
@@ -6156,16 +6151,21 @@ window.UNITS.r1={
      "y": "Kept the two outer parts and lost the middle."
     },
     {
-     "t": "$1 < x < 5$",
-     "fb": "This would be right for AND.",
-     "ok": false,
-     "y": "Read OR as AND and kept only the overlap."
+     "t": "All real numbers",
+     "fb": "Every number is more than $1$, or less than $5$, or both.",
+     "ok": true
     },
     {
      "t": "No solution",
      "fb": "$x = 3$ makes both statements true.",
      "ok": false,
      "y": "Saw two conditions and assumed that they clash."
+    },
+    {
+     "t": "$1 < x < 5$",
+     "fb": "This would be right for AND.",
+     "ok": false,
+     "y": "Read OR as AND and kept only the overlap."
     }
    ],
    "sol": [
@@ -6199,22 +6199,11 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m7",
+   "id": "r1-a-s-m7",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which equation has exactly one solution?",
    "opts": [
-    {
-     "t": "$|x - 8| = -3$",
-     "fb": "This has no solution.",
-     "ok": false,
-     "y": "A distance cannot be negative, so nothing fits."
-    },
-    {
-     "t": "$|x - 8| = 0$",
-     "fb": "Only $x = 8$ is $0$ units away from $8$.",
-     "ok": true
-    },
     {
      "t": "$|x| = 8$",
      "fb": "This has two solutions, $8$ and $-8$.",
@@ -6226,6 +6215,17 @@ window.UNITS.r1={
      "fb": "This has two solutions, $11$ and $5$.",
      "ok": false,
      "y": "A positive distance can be walked in two directions from $8$."
+    },
+    {
+     "t": "$|x - 8| = 0$",
+     "fb": "Only $x = 8$ is $0$ units away from $8$.",
+     "ok": true
+    },
+    {
+     "t": "$|x - 8| = -3$",
+     "fb": "This has no solution.",
+     "ok": false,
+     "y": "A distance cannot be negative, so nothing fits."
     }
    ],
    "sol": [
@@ -6263,7 +6263,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-m8",
+   "id": "r1-a-s-m8",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which inequality matches this graph?\n\n[[nl -6 6 | (-oo,-4] U [4,oo)]]",
@@ -6275,15 +6275,15 @@ window.UNITS.r1={
      "y": "Used a strict symbol, which would need open circles."
     },
     {
+     "t": "$|x| \\ge 4$",
+     "fb": "The shaded numbers are $4$ or more units from $0$.",
+     "ok": true
+    },
+    {
      "t": "$|x| \\le 4$",
      "fb": "This would shade between $-4$ and $4$.",
      "ok": false,
      "y": "Shaded the middle instead of the two ends."
-    },
-    {
-     "t": "$|x| \\ge 4$",
-     "fb": "The shaded numbers are $4$ or more units from $0$.",
-     "ok": true
     },
     {
      "t": "$x \\ge 4$",
@@ -6324,7 +6324,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f1",
+   "id": "r1-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Two-step equations",
@@ -6394,7 +6394,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f2",
+   "id": "r1-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Brackets on both sides",
@@ -6493,7 +6493,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f3",
+   "id": "r1-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Clear the fractions",
@@ -6557,7 +6557,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f4",
+   "id": "r1-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "The volume of a pyramid",
@@ -6635,7 +6635,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f5",
+   "id": "r1-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Water from a tap",
@@ -6718,7 +6718,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f6",
+   "id": "r1-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Tickets",
@@ -6801,7 +6801,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f7",
+   "id": "r1-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Speed limit",
@@ -6895,7 +6895,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f8",
+   "id": "r1-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "Solve and graph",
@@ -6967,7 +6967,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f9",
+   "id": "r1-a-s-f9",
    "type": "frq",
    "level": "On-level",
    "title": "Three parts",
@@ -7026,7 +7026,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f10",
+   "id": "r1-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "Two answers",
@@ -7086,7 +7086,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f11",
+   "id": "r1-a-s-f11",
    "type": "frq",
    "level": "On-level",
    "title": "Which kind?",
@@ -7181,7 +7181,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f12",
+   "id": "r1-a-s-f12",
    "type": "frq",
    "level": "Multistage",
    "title": "Fencing a garden",
@@ -7321,7 +7321,7 @@ window.UNITS.r1={
    "calc": true
   },
   {
-   "id": "r1-s-f13",
+   "id": "r1-a-s-f13",
    "type": "frq",
    "level": "Multistage",
    "title": "Keeping food cold",
@@ -7484,6 +7484,1715 @@ window.UNITS.r1={
       }
      ],
      "ans": "Yes"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    5,
+    8,
+    9,
+    11
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "r1-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which situation matches the expression $60n + 25$?",
+   "opts": [
+    {
+     "t": "$n$ tickets at $85$ baht each",
+     "fb": "The $60$ and the $25$ are not like terms.",
+     "ok": false,
+     "y": "Added $60$ and $25$ first. Only the $60$ has the $n$."
+    },
+    {
+     "t": "$n$ tickets at $60$ baht each, plus a snack of $25$ baht with every ticket",
+     "fb": "Then the $25$ would also be multiplied by $n$.",
+     "ok": false,
+     "y": "This is $60n + 25n$. A cost for every ticket needs its own $n$."
+    },
+    {
+     "t": "$60$ tickets at $25$ baht each, plus a fee of $n$ baht",
+     "fb": "Here $n$ would be added, not multiplied.",
+     "ok": false,
+     "y": "This is $60(25) + n$. The letter should count the thing that repeats."
+    },
+    {
+     "t": "$n$ tickets at $60$ baht each, plus one booking fee of $25$ baht",
+     "fb": "The $60$ repeats for each ticket and the $25$ is paid once.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Look at which number is attached to $n$. That amount repeats, and the other amount happens once."
+    },
+    {
+     "w": "$60n + 25 = 60 \\times n + 25$",
+     "r": "Read the expression one piece at a time."
+    },
+    {
+     "k": "For $2$ tickets the cost is $60 + 60 + 25 = 145$, and $60(2) + 25 = 145$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m2",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which equation is true for every value of $x$?",
+   "opts": [
+    {
+     "t": "$2(x + 5) = 2x + 10$",
+     "fb": "Both sides are the same expression.",
+     "ok": true
+    },
+    {
+     "t": "$2(x + 5) = 2x + 5$",
+     "fb": "Expand the left side and compare the constants.",
+     "ok": false,
+     "y": "Forgot to multiply the $5$ by $2$. This equation gives $10 = 5$, so it has no solution."
+    },
+    {
+     "t": "$2(x + 5) = x + 10$",
+     "fb": "Try $x = 1$.",
+     "ok": false,
+     "y": "This is true only for $x = 0$. The $x$-terms on the two sides differ."
+    },
+    {
+     "t": "$2(x + 5) = 10$",
+     "fb": "Try $x = 1$.",
+     "ok": false,
+     "y": "This is true only for $x = 0$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Every option starts with the same bracket. Expand it once, then look for an identical right side."
+    },
+    {
+     "w": "$2(x + 5) = 2x + 10$",
+     "r": "Expand the bracket.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$2$ multiplies $x + 5$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "w": "$2x + 10 = 2x + 10$",
+     "r": "Compare the two sides: subtracting $2x$ leaves $10 = 10$.",
+     "rules": [
+      [
+       "Variable cancels out",
+       "a true statement left: every real number is a solution; a false one: no solution",
+       "$10 = 10$ is always true"
+      ]
+     ],
+     "y": "With the variable gone, no choice of it can change whether the statement is true."
+    },
+    {
+     "k": "Both sides of the first equation are $4$ when $x$ is $-3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m3",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Every term of $\\dfrac{x}{4} + 2 = \\dfrac{5x}{6}$ is multiplied by $12$. What is the result?",
+   "opts": [
+    {
+     "t": "$3x + 2 = 10x$",
+     "fb": "The $2$ is a term as well.",
+     "ok": false,
+     "y": "Cleared the fractions but left the $2$ as it was."
+    },
+    {
+     "t": "$3x + 24 = 5x$",
+     "fb": "Find $12 \\div 6$ and look at the numerator again.",
+     "ok": false,
+     "y": "Removed the $6$ without multiplying $5x$ by $12 \\div 6 = 2$."
+    },
+    {
+     "t": "$3x + 24 = 10x$",
+     "fb": "Each term, also the $2$, is multiplied by $12$.",
+     "ok": true
+    },
+    {
+     "t": "$48x + 24 = 60x$",
+     "fb": "The denominators should cancel.",
+     "ok": false,
+     "y": "Multiplied the numerators by $12$ and then left out the denominators."
+    }
+   ],
+   "sol": [
+    {
+     "p": "There are three terms, and only two of them are fractions. All three get the same treatment."
+    },
+    {
+     "w": "$12\\left(\\dfrac{x}{4}\\right) + 12(2) = 12\\left(\\dfrac{5x}{6}\\right)$",
+     "r": "Multiply each term by $12$.",
+     "rules": [
+      [
+       "Least common denominator",
+       "multiply every term by the smallest number that all the denominators divide into",
+       "$4$ and $6$ both divide into $12$"
+      ]
+     ],
+     "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+    },
+    {
+     "w": "$3x + 24 = 10x$",
+     "r": "Cancel: $12 \\div 4 = 3$ and $12 \\div 6 = 2$."
+    },
+    {
+     "k": "At $x = 12$ the first equation gives $3 + 2 = 5$ on the left and $10$ on the right. The new one gives $60$ and $120$, each $12$ times as big."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A formula was solved for $h$, and the result was $h = \\dfrac{S - a}{p}$. What was the formula before?",
+   "opts": [
+    {
+     "t": "$S = p(h + a)$",
+     "fb": "Expand this and solve it for $h$.",
+     "ok": false,
+     "y": "From this formula the first step would be to divide by $p$, which gives $h = \\dfrac{S}{p} - a$."
+    },
+    {
+     "t": "$S = \\dfrac{h}{p} + a$",
+     "fb": "Here you would multiply by $p$ at the end.",
+     "ok": false,
+     "y": "This leads to $h = p(S - a)$. Dividing by $p$ undoes multiplying by $p$."
+    },
+    {
+     "t": "$S = ph + a$",
+     "fb": "Subtract $a$, then divide by $p$, and you get $h$.",
+     "ok": true
+    },
+    {
+     "t": "$S = ph - a$",
+     "fb": "Here you would add $a$, not subtract it.",
+     "ok": false,
+     "y": "This leads to $h = \\dfrac{S + a}{p}$. Subtracting $a$ undoes adding $a$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Run the steps backwards. Dividing by $p$ came last, so undo it first."
+    },
+    {
+     "w": "$ph = S - a$",
+     "r": "Multiply both sides by $p$.",
+     "rules": [
+      [
+       "Scaling an equation",
+       "multiplying both sides by the same nonzero number keeps the solutions",
+       "both sides are multiplied by $p$"
+      ]
+     ],
+     "y": "A balance stays level when everything on both sides is scaled alike."
+    },
+    {
+     "w": "$ph + a = S$",
+     "r": "Add $a$ to both sides."
+    },
+    {
+     "k": "With $p = 2$, $h = 3$ and $a = 4$: $S = 10$, and $\\dfrac{10 - 4}{2} = 3$, which is $h$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m5",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "For which inequality must the symbol be reversed when you solve it?",
+   "opts": [
+    {
+     "t": "$3x < -12$",
+     "fb": "You divide by $3$, which is positive.",
+     "ok": false,
+     "y": "Reacted to the minus sign on the right. Only the number you divide by matters."
+    },
+    {
+     "t": "$\\dfrac{x}{3} < -12$",
+     "fb": "You multiply by $3$, which is positive.",
+     "ok": false,
+     "y": "Reacted to the minus sign on the right. Multiplying by $3$ keeps the order."
+    },
+    {
+     "t": "$-3x < 12$",
+     "fb": "You divide both sides by $-3$.",
+     "ok": true
+    },
+    {
+     "t": "$x - 3 < -12$",
+     "fb": "You add $3$ to both sides.",
+     "ok": false,
+     "y": "Adding or subtracting never changes the order of two numbers."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Do not look for minus signs in general. Ask what you do to both sides in the last step."
+    },
+    {
+     "w": "$-3x < 12$ gives $x > -4$",
+     "r": "Divide both sides by $-3$ and reverse the symbol.",
+     "rules": [
+      [
+       "Multiplying by a negative number",
+       "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+       "dividing by $c = -3$"
+      ]
+     ],
+     "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+    },
+    {
+     "k": "$x = 0$ is greater than $-4$, and $-3(0) = 0 < 12$ is true."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which compound inequality has no solution?",
+   "opts": [
+    {
+     "t": "$x > -2$ AND $x > 3$",
+     "fb": "Try $x = 4$.",
+     "ok": false,
+     "y": "These graphs point the same way and overlap for $x > 3$."
+    },
+    {
+     "t": "$x > -2$ AND $x < 3$",
+     "fb": "Try $x = 0$.",
+     "ok": false,
+     "y": "These graphs overlap between $-2$ and $3$."
+    },
+    {
+     "t": "$x < -2$ OR $x > 3$",
+     "fb": "OR needs only one statement to be true.",
+     "ok": false,
+     "y": "This has solutions in two pieces. For example, $x = 5$ works."
+    },
+    {
+     "t": "$x < -2$ AND $x > 3$",
+     "fb": "No number is below $-2$ and above $3$ at once.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "AND keeps only the overlap of two graphs. Look for two graphs that never overlap."
+    },
+    {
+     "f": "[[nl -6 7 | A: (-oo,-2) | B: (3,oo)]]",
+     "c": "Row A shows x < −2 and row B shows x > 3."
+    },
+    {
+     "w": "$x < -2$ and $x > 3$ share no number",
+     "r": "Compare the two rows: they point away from each other.",
+     "rules": [
+      [
+       "Compound inequality",
+       "AND: both statements are true; OR: at least one is true",
+       "AND keeps only the overlap"
+      ]
+     ],
+     "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+    },
+    {
+     "k": "The numbers $-5$, $0$ and $5$ each fail at least one of the two statements."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The solutions of $|x - c| = 4$ are $x = -1$ and $x = 7$. What is $c$?",
+   "opts": [
+    {
+     "t": "$8$",
+     "fb": "That is how far apart the solutions are.",
+     "ok": false,
+     "y": "Found $7 - (-1)$, which is twice the distance from the center."
+    },
+    {
+     "t": "$4$",
+     "fb": "That is the distance, not the center.",
+     "ok": false,
+     "y": "Took the distance on the right side. The center is halfway between the solutions."
+    },
+    {
+     "t": "$3$",
+     "fb": "$3$ is $4$ units from both $-1$ and $7$.",
+     "ok": true
+    },
+    {
+     "t": "$-3$",
+     "fb": "Look at the sign inside the bars.",
+     "ok": false,
+     "y": "Changed the sign as well, but $|x - c|$ already has the minus sign in it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The two solutions are the same distance from $c$ on the number line, one on each side."
+    },
+    {
+     "w": "$c = \\dfrac{-1 + 7}{2} = 3$",
+     "r": "Find the number halfway between the solutions.",
+     "rules": [
+      [
+       "Midpoint on a number line",
+       "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+       "$p = -1$, $q = 7$"
+      ]
+     ],
+     "y": "The point halfway between two numbers is their average."
+    },
+    {
+     "k": "Both solutions are $4$ units from $3$: $-1$ on the left and $7$ on the right."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-m8",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which graph shows the solution of $|x| < 3$?",
+   "opts": [
+    {
+     "t": "[[nl -6 6 | (-3,3)]]",
+     "fb": "These numbers are less than $3$ units from $0$.",
+     "ok": true
+    },
+    {
+     "t": "[[nl -6 6 | [-3,3]]]",
+     "fb": "Test $x = 3$ in the inequality.",
+     "ok": false,
+     "y": "The closed circles let in $-3$ and $3$, but $|3| < 3$ is false."
+    },
+    {
+     "t": "[[nl -6 6 | (-oo,-3) U (3,oo)]]",
+     "fb": "Test $x = 5$ in the inequality.",
+     "ok": false,
+     "y": "This is $|x| > 3$, the numbers that are more than $3$ units from $0$."
+    },
+    {
+     "t": "[[nl -6 6 | (-oo,3)]]",
+     "fb": "Test $x = -5$ in the inequality.",
+     "ok": false,
+     "y": "This is $x < 3$. It forgets that numbers far to the left are also far from $0$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Read $|x|$ as the distance from $0$. Then decide if the ends belong."
+    },
+    {
+     "w": "$-3 < x < 3$",
+     "r": "Write the numbers less than $3$ units from $0$ as one AND statement.",
+     "rules": [
+      [
+       "Absolute value inside a bound",
+       "$|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\\le$",
+       "$A = x$, $k = 3$"
+      ]
+     ],
+     "y": "The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$."
+    },
+    {
+     "w": "Open circles at $-3$ and $3$",
+     "r": "Leave the ends out, because the symbol is $<$.",
+     "rules": [
+      [
+       "Circles on a number line",
+       "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+       "the symbol is $<$"
+      ]
+     ],
+     "y": "A closed circle marks an end value that is itself a solution."
+    },
+    {
+     "k": "$|-2| = 2$ is less than $3$, but $|-4| = 4$ is not."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7,
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From words and with division",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "A number $n$ is multiplied by $6$. Then $5$ is subtracted, and the result is $-29$. Write an equation and find $n$.",
+     "sol": [
+      {
+       "p": "The words follow the order of the operations, so write them down from left to right."
+      },
+      {
+       "w": "$6n - 5 = -29$",
+       "r": "Write the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = -4$",
+       "r": "Add $5$ to both sides to get $6n = -24$. Then divide by $6$.",
+       "m": "A1"
+      },
+      {
+       "k": "Follow the words with $-4$: it becomes $-24$, and $5$ less is $-29$."
+      }
+     ],
+     "ans": "$n = -4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $9 = 2 - \\dfrac{w}{5}$.",
+     "sol": [
+      {
+       "p": "The variable is on the right, and a minus sign stands in front of its fraction. Move the $2$ first and keep that sign."
+      },
+      {
+       "w": "$7 = -\\dfrac{w}{5}$",
+       "r": "Subtract $2$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = -35$",
+       "r": "Multiply both sides by $-5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "both sides are multiplied by $-5$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
+      },
+      {
+       "k": "A fifth of $-35$ is $-7$. Taking $-7$ from $2$ leaves $9$."
+      }
+     ],
+     "ans": "$w = -35$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve, then build",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $3(4 - x) + 5x = 5(x - 3)$.",
+     "sol": [
+      {
+       "p": "There is a bracket on each side. Open both, then gather the $x$-terms where there are more of them."
+      },
+      {
+       "w": "$12 - 3x + 5x = 5x - 15$",
+       "r": "Expand both brackets.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3$ multiplies $4 - x$, and $5$ multiplies $x - 3$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$12 + 2x = 5x - 15$, so $27 = 3x$",
+       "r": "Combine like terms. Then subtract $2x$ and add $15$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$-3x + 5x = 2x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "$x = 9$",
+       "r": "Divide both sides by $3$.",
+       "m": "A1"
+      },
+      {
+       "k": "Put in $9$: the left gives $-15 + 45$, the right gives $5(6)$, and each is $30$."
+      }
+     ],
+     "ans": "$x = 9$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the number $k$ for which $4(x + 3) = 4x + k$ is true for every value of $x$.",
+     "sol": [
+      {
+       "p": "For the equation to hold for every $x$, the two sides must be the same expression."
+      },
+      {
+       "w": "$4x + 12 = 4x + k$",
+       "r": "Expand the bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$4$ multiplies $x + 3$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$k = 12$",
+       "r": "Compare the constants after $4x$ cancels: $12 = k$ must be true.",
+       "m": "A1",
+       "rules": [
+        [
+         "Variable cancels out",
+         "a true statement left: every real number is a solution; a false one: no solution",
+         "the statement left is $12 = k$"
+        ]
+       ],
+       "y": "With the variable gone, no choice of it can change whether the statement is true."
+      },
+      {
+       "k": "The number $12$ comes from $4 \\times 3$, which is the left side when $x$ is $0$."
+      }
+     ],
+     "ans": "$k = 12$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Watch the minus sign",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $\\dfrac{2x + 1}{5} - \\dfrac{x - 1}{2} = 1$.",
+     "sol": [
+      {
+       "p": "Clear both denominators in one step. The second fraction is subtracted, so keep its whole numerator together."
+      },
+      {
+       "w": "$10\\left(\\dfrac{2x + 1}{5}\\right) - 10\\left(\\dfrac{x - 1}{2}\\right) = 10(1)$",
+       "r": "Multiply every term by the LCD, $10$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "the denominators are $5$ and $2$"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+      },
+      {
+       "w": "$2(2x + 1) - 5(x - 1) = 10$",
+       "r": "Cancel. Keep each numerator in a bracket.",
+       "m": "A1"
+      },
+      {
+       "w": "$4x + 2 - 5x + 5 = 10$, so $-x + 7 = 10$",
+       "r": "Expand and combine.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-5$ multiplies both $x$ and $-1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$x = -3$",
+       "r": "Subtract $7$, then change both signs.",
+       "m": "A1"
+      },
+      {
+       "k": "The fractions are $\\dfrac{-5}{5} = -1$ and $\\dfrac{-4}{2} = -2$, and $-1 - (-2) = 1$."
+      },
+      {
+       "n": "The last term is $+5$, because $-5 \\times (-1) = 5$."
+      }
+     ],
+     "ans": "$x = -3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Printing shirts",
+   "stem": "A shop prints team shirts. The cost of an order is $C = 250 + 90n$ baht, where $n$ is the number of shirts.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve the formula for $n$.",
+     "sol": [
+      {
+       "p": "To reach $C$, $n$ was multiplied by $90$ and then $250$ was added. Undo these in the opposite order."
+      },
+      {
+       "w": "$C - 250 = 90n$",
+       "r": "Subtract $250$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = \\dfrac{C - 250}{90}$",
+       "r": "Divide the whole left side by $90$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "both sides are divided by $90$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
+      },
+      {
+       "k": "An order of one shirt costs $340$ baht, and $\\dfrac{340 - 250}{90} = 1$."
+      }
+     ],
+     "ans": "$n = \\dfrac{C - 250}{90}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "An order costs $5200$ baht. How many shirts are in it?",
+     "sol": [
+      {
+       "p": "The cost is known and the number of shirts is not, so use the version with $n$ alone."
+      },
+      {
+       "w": "$n = \\dfrac{5200 - 250}{90} = \\dfrac{4950}{90}$",
+       "r": "Put in $C = 5200$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 55$",
+       "r": "Divide $4950$ by $90$.",
+       "m": "A1"
+      },
+      {
+       "k": "$55$ shirts cost $90(55) = 4950$ baht, and the extra $250$ makes $5200$."
+      }
+     ],
+     "ans": "$55$ shirts"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A cyclist",
+   "stem": "A cyclist rides $150$ m in $20$ seconds at a steady speed.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How far does the cyclist ride in $90$ seconds?",
+     "sol": [
+      {
+       "p": "The speed is steady, so distance and time grow in the same ratio."
+      },
+      {
+       "w": "$\\dfrac{150 \\text{ m}}{20 \\text{ s}} = \\dfrac{x \\text{ m}}{90 \\text{ s}}$",
+       "r": "Let $x$ be the distance. Write a proportion with meters on top on both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$20x = 13\\,500$, so $x = 675$ m",
+       "r": "Cross multiply, then divide by $20$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$a = 150$, $b = 20$, $c = x$, $d = 90$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
+      },
+      {
+       "k": "$90$ s is four and a half lots of $20$ s, and $4.5 \\times 150 = 675$."
+      }
+     ],
+     "ans": "$675$ m"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Write the speed in kilometers per hour. Show the units.",
+     "sol": [
+      {
+       "p": "Two units have to change, meters and seconds. Use one fraction equal to $1$ for each."
+      },
+      {
+       "w": "$\\dfrac{150 \\text{ m}}{20 \\text{ s}} \\times \\dfrac{3600 \\text{ s}}{1 \\text{ h}} \\times \\dfrac{1 \\text{ km}}{1000 \\text{ m}}$",
+       "r": "Place seconds on top and meters below, so that both cancel.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$3600$ s over $1$ h, and $1$ km over $1000$ m"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "$= \\dfrac{540\\,000}{20\\,000}$",
+       "r": "Multiply the tops and multiply the bottoms.",
+       "m": "A1"
+      },
+      {
+       "w": "$= 27$ km/h",
+       "r": "Divide the numbers and keep the units that are left.",
+       "m": "A1"
+      },
+      {
+       "k": "In one hour there are $180$ lots of $20$ s, and $180 \\times 150 = 27\\,000$ m."
+      }
+     ],
+     "ans": "$27$ km/h"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "An isosceles triangle",
+   "stem": "The two equal sides of a triangle are each $4$ cm longer than twice the base. The perimeter is $43$ cm.\n\n[[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1 | side 7,0 0,0 b]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Let $b$ cm be the length of the base. Write an equation for the perimeter.",
+     "sol": [
+      {
+       "p": "Both long sides are described using the base, so one letter is enough for all three sides."
+      },
+      {
+       "w": "Each equal side: $2b + 4$",
+       "r": "Double the base and add $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$b + 2(2b + 4) = 43$",
+       "r": "Add the base and two equal sides.",
+       "m": "A1"
+      },
+      {
+       "k": "If the base were $1$ cm, the sides would be $6$ cm each, $13$ cm in all, and $1 + 2(6) = 13$."
+      }
+     ],
+     "ans": "$b + 2(2b + 4) = 43$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the length of each side.",
+     "sol": [
+      {
+       "p": "Expand and collect to find the base. Then remember that the question asks for all the sides."
+      },
+      {
+       "w": "$b + 4b + 8 = 43$",
+       "r": "Expand the bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2$ multiplies $2b + 4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$5b = 35$, so $b = 7$",
+       "r": "Combine like terms, subtract $8$, then divide by $5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$b + 4b = 5b$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "Equal sides: $2(7) + 4 = 18$ cm",
+       "r": "Put $b = 7$ into the expression for an equal side.",
+       "m": "A1"
+      },
+      {
+       "f": "[[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | side 7,0 0,0 7 | side 3.5,17.7 7,0 18 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1]]",
+       "c": ""
+      },
+      {
+       "k": "The three sides add to $7 + 18 + 18 = 43$ cm."
+      }
+     ],
+     "ans": "Base $7$ cm, equal sides $18$ cm"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Camp ages",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "The graph shows the ages, $a$ years, of the children who can join a camp. Write the ages as an inequality and in interval notation.\n\n[[nl 6 17 1 | [9,14)]]",
+     "sol": [
+      {
+       "p": "Look at the circle at each end to decide if that age is allowed."
+      },
+      {
+       "w": "$9 \\le a < 14$",
+       "r": "Include $9$ (closed circle) and leave out $14$ (open circle).",
+       "m": "A1",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "closed at $9$, open at $14$"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution."
+      },
+      {
+       "w": "$[9, 14)$",
+       "r": "Use a square bracket for the end that is included.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$9$ is included and $14$ is not"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "A child of $9$ can join, a child of $13$ can join, and a child of $14$ cannot."
+      }
+     ],
+     "ans": "$9 \\le a < 14$, or $[9, 14)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Entry to a museum is free for children younger than $5$ and for people who are $60$ or older. Write the ages with free entry as an inequality, and graph them.",
+     "sol": [
+      {
+       "p": "A person cannot be in both groups, so there are two separate pieces. Decide if each end belongs."
+      },
+      {
+       "w": "$0 \\le a < 5$ or $a \\ge 60$",
+       "r": "Join the two groups with OR. An age is not negative.",
+       "m": "A1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps both pieces"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "w": "[[nl 0 90 10 | [0,5) U [60,oo)]]",
+       "r": "Draw an open circle at $5$ and a closed circle at $60$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "$5$ is not included and $60$ is"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution."
+      },
+      {
+       "k": "A person of $60$ gets in free, and a child of exactly $5$ has to pay."
+      }
+     ],
+     "ans": "$0 \\le a < 5$ or $a \\ge 60$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Brackets and interval notation",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $7 - 4(x + 1) \\ge 15 - x$. Give your answer in interval notation.",
+     "sol": [
+      {
+       "p": "Only the $4$ and its minus sign multiply the bracket, not the $7$. Expand before you collect."
+      },
+      {
+       "w": "$7 - 4x - 4 \\ge 15 - x$",
+       "r": "Expand the bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-4$ multiplies both $x$ and $1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$-3x \\ge 12$",
+       "r": "Combine $7 - 4 = 3$. Then add $x$ to both sides and subtract $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "add $x$, then subtract $3$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$x \\le -4$",
+       "r": "Divide by $-3$ and reverse the symbol.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "divide by $c = -3$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "w": "$(-\\infty, -4]$",
+       "r": "Include $-4$, because the symbol is $\\le$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$-4$ is included, and infinity takes a parenthesis"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "f": "[[nl -10 2 | (-oo,-4]]]",
+       "c": ""
+      },
+      {
+       "k": "At $-4$ both sides are $19$. At $-5$ the sides are $23$ and $20$, which is true."
+      }
+     ],
+     "ans": "$(-\\infty, -4]$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two statements",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $3x + 2 < -7$ or $4 - x \\le 1$, and graph the solution.",
+     "sol": [
+      {
+       "p": "OR joins two separate inequalities. Solve each one alone, then keep both results."
+      },
+      {
+       "w": "$3x < -9$, so $x < -3$",
+       "r": "Solve the first one: subtract $2$, then divide by $3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 3$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "w": "$-x \\le -3$, so $x \\ge 3$",
+       "r": "Solve the second one: subtract $4$, then multiply by $-1$ and reverse the symbol.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -1$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "w": "[[nl -7 7 | (-oo,-3) U [3,oo)]]",
+       "r": "Draw both pieces, with an open circle at $-3$ and a closed circle at $3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps both pieces"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "$x = 0$ lies in the gap: $2 < -7$ is false and $4 \\le 1$ is false, as they should be."
+      }
+     ],
+     "ans": "$x < -3$ or $x \\ge 3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    9
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From one solution to the other",
+   "stem": "One solution of $k|x - 4| - 3 = 12$ is $x = 1$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $k$.",
+     "sol": [
+      {
+       "p": "A solution makes the equation true, so put it in. Then $k$ is the only unknown."
+      },
+      {
+       "w": "$k|1 - 4| - 3 = 12$, so $3k - 3 = 12$",
+       "r": "Substitute $x = 1$. The absolute value of $-3$ is $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Solution of an equation",
+         "a value that makes both sides equal",
+         "$x = 1$ is a solution"
+        ]
+       ],
+       "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+      },
+      {
+       "w": "$k = 5$",
+       "r": "Add $3$ to both sides, then divide by $3$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $k = 5$ the left side at $x = 1$ is $15$ take away $3$, which is $12$."
+      }
+     ],
+     "ans": "$k = 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the other solution.",
+     "sol": [
+      {
+       "p": "Isolate the bars. They say how far $x$ is from $4$, and $1$ is only one of the two places at that distance."
+      },
+      {
+       "w": "$5|x - 4| = 15$, so $|x - 4| = 3$",
+       "r": "Add $3$ to both sides, then divide by $5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x - 4 = 3$, so $x = 7$",
+       "r": "Take the positive case. The negative case, $x - 4 = -3$, gives the known solution $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Absolute value equation",
+         "$|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for any expression $A$",
+         "$A = x - 4$, $k = 3$"
+        ]
+       ],
+       "y": "Two numbers are $k$ units from zero, one on each side."
+      },
+      {
+       "k": "$1$ and $7$ are both $3$ units from $4$."
+      }
+     ],
+     "ans": "$x = 7$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Solve and explain",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $|2x + 1| > 7$.",
+     "sol": [
+      {
+       "p": "The bars are alone already. \"Greater than\" asks for distances beyond $7$, on both sides."
+      },
+      {
+       "w": "$2x + 1 > 7$ or $2x + 1 < -7$",
+       "r": "Split into two inequalities joined by OR.",
+       "m": "M1",
+       "rules": [
+        [
+         "Absolute value outside a bound",
+         "$|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\\ge$",
+         "$A = 2x + 1$, $k = 7$"
+        ]
+       ],
+       "y": "The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side."
+      },
+      {
+       "w": "$x > 3$",
+       "r": "Solve the first one: subtract $1$, then divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x < -4$",
+       "r": "Solve the second one in the same way: $2x < -8$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[nl -8 7 | (-oo,-4) U (3,oo)]]",
+       "c": ""
+      },
+      {
+       "k": "At $3$ and at $-4$ the bars equal exactly $7$, so these are the correct boundaries."
+      }
+     ],
+     "ans": "$x < -4$ or $x > 3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Explain why $|x + 2| + 6 > 1$ is true for every value of $x$.",
+     "sol": [
+      {
+       "p": "Get the bars alone, then think about which values an absolute value can take."
+      },
+      {
+       "w": "$|x + 2| > -5$",
+       "r": "Subtract $6$ from both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtract $6$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "An absolute value is $0$ or more, so it is always greater than $-5$.",
+       "r": "Compare the smallest possible value, $0$, with $-5$.",
+       "m": "R1",
+       "rules": [
+        [
+         "Absolute value is never negative",
+         "$|A| \\ge 0$",
+         "$A = x + 2$"
+        ]
+       ],
+       "y": "It is a distance from $0$, and a distance cannot be less than $0$."
+      },
+      {
+       "k": "At $x = -2$ the left side is as small as it can be, $6$, and $6 > 1$."
+      }
+     ],
+     "ans": "$|x + 2|$ is at least $0$, so it is always greater than $-5$."
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f12",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A wire frame",
+   "stem": "The frame of a lantern is made from straight pieces of wire along the edges of a box. The base is a square with sides of $w$ cm. The height is $5$ cm more than twice the width.\n\n[[solid box 8 8 21 | w w | d w]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "Write an expression for the height.",
+     "sol": [
+      {
+       "p": "Translate the last sentence, starting from the width."
+      },
+      {
+       "w": "$2w + 5$",
+       "r": "Double the width, then add $5$.",
+       "m": "A1"
+      },
+      {
+       "k": "A lantern $10$ cm wide would be $25$ cm high, which is $5$ more than $20$."
+      }
+     ],
+     "ans": "$2w + 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Show that the total length of wire is $L = 16w + 20$.",
+     "sol": [
+      {
+       "p": "A box has $12$ edges: $4$ at the top, $4$ at the bottom and $4$ standing up. Count them in groups."
+      },
+      {
+       "w": "$L = 8w + 4(2w + 5)$",
+       "r": "Add $8$ edges of length $w$ and $4$ edges of length $2w + 5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$L = 8w + 8w + 20$",
+       "r": "Expand the bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$4$ multiplies $2w + 5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$L = 16w + 20$",
+       "r": "Combine the like terms.",
+       "m": "AG",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$8w + 8w = 16w$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "For $w = 1$ the edges are $8$ of $1$ cm and $4$ of $7$ cm, $36$ cm in all, and $16 + 20 = 36$."
+      }
+     ],
+     "ans": "$L = 16w + 20$ (AG)"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Solve $L = 16w + 20$ for $w$.",
+     "sol": [
+      {
+       "p": "Treat $L$ like a number, and undo the addition before the multiplication."
+      },
+      {
+       "w": "$L - 20 = 16w$",
+       "r": "Subtract $20$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$w = \\dfrac{L - 20}{16}$",
+       "r": "Divide both sides by $16$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "both sides are divided by $16$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
+      },
+      {
+       "k": "A width of $1$ uses $36$ cm of wire, and $\\dfrac{36 - 20}{16} = 1$."
+      }
+     ],
+     "ans": "$w = \\dfrac{L - 20}{16}$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "A lantern uses $148$ cm of wire. Find the volume inside the frame.",
+     "sol": [
+      {
+       "p": "The wire gives the width, the width gives the height, and then the volume follows."
+      },
+      {
+       "w": "$w = \\dfrac{148 - 20}{16} = 8$",
+       "r": "Find the width from the length of wire.",
+       "m": "M1"
+      },
+      {
+       "w": "Height: $2(8) + 5 = 21$ cm",
+       "r": "Use the expression for the height.",
+       "m": "A1"
+      },
+      {
+       "w": "$V = 8 \\times 8 \\times 21 = 1344$ cm$^3$",
+       "r": "Let $V$ be the volume. Multiply the three lengths.",
+       "m": "A1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length $8$, width $8$, height $21$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
+      },
+      {
+       "f": "[[solid box 8 8 21 | w 8 | d 8 | h 21 | cap V = 1344 cm³]]",
+       "c": ""
+      },
+      {
+       "k": "The wire for this box is $8(8) + 4(21) = 64 + 84 = 148$ cm."
+      }
+     ],
+     "ans": "$1344$ cm$^3$"
+    }
+   ],
+   "marks": 8,
+   "pages": [
+    2,
+    4,
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "r1-b-s-f13",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A drone",
+   "stem": "A drone may fly only at heights from $45$ m to $75$ m.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the allowed heights, $h$ meters, as an absolute value inequality.",
+     "sol": [
+      {
+       "p": "An absolute value measures distance from a center, so first find the middle of the allowed heights."
+      },
+      {
+       "w": "Middle: $\\dfrac{45 + 75}{2} = 60$",
+       "r": "Find the height halfway between the limits.",
+       "m": "M1",
+       "rules": [
+        [
+         "Midpoint on a number line",
+         "$\\text{midpoint} = \\dfrac{p + q}{2}$",
+         "$p = 45$, $q = 75$"
+        ]
+       ],
+       "y": "The point halfway between two numbers is their average."
+      },
+      {
+       "w": "$|h - 60| \\le 15$",
+       "r": "Allow heights that are at most $75 - 60 = 15$ m from the middle.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distance on a number line",
+         "$|x - c|$ is the distance from $x$ to $c$",
+         "$c = 60$"
+        ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
+      },
+      {
+       "k": "$|45 - 60| = 15$ and $|75 - 60| = 15$, so both limits are just allowed."
+      }
+     ],
+     "ans": "$|h - 60| \\le 15$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write the heights that are **not** allowed as a compound inequality. The drone is never below the ground.",
+     "sol": [
+      {
+       "p": "The forbidden heights are everything outside the band from $45$ to $75$, so there are two pieces."
+      },
+      {
+       "w": "$h < 45$ or $h > 75$",
+       "r": "Take the heights below the band or above it.",
+       "m": "M1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps both pieces"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "w": "$0 \\le h < 45$ or $h > 75$",
+       "r": "Start at $0$, because a height cannot be negative here.",
+       "m": "A1"
+      },
+      {
+       "f": "[[nl 0 100 15 | [0,45) U (75,oo)]]",
+       "c": ""
+      },
+      {
+       "k": "The limits $45$ and $75$ are allowed, so they are left out here."
+      }
+     ],
+     "ans": "$0 \\le h < 45$ or $h > 75$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "The drone is at a height of $72$ m and starts to go down by $1.8$ m each second. For how many seconds, $t$, is its height still allowed?",
+     "sol": [
+      {
+       "p": "The drone is moving down, so only the lower limit can stop it. Write its height after $t$ seconds."
+      },
+      {
+       "w": "$72 - 1.8t \\ge 45$",
+       "r": "Keep the height at $45$ m or more.",
+       "m": "M1"
+      },
+      {
+       "w": "$-1.8t \\ge -27$",
+       "r": "Subtract $72$ from both sides.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtract $72$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$t \\le 15$",
+       "r": "Divide by $-1.8$ and reverse the symbol.",
+       "m": "A1",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "divide by $c = -1.8$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "k": "In $15$ s it goes down $1.8 \\times 15 = 27$ m, and $72 - 27 = 45$."
+      }
+     ],
+     "ans": "For up to $15$ seconds"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "While it goes down, the drone crosses a field that is $160$ m wide at a speed of $36$ km/h. Is its height still allowed when it reaches the other side?",
+     "sol": [
+      {
+       "p": "Compare the time to cross with the time from part (c). The times must be in the same unit, so change the speed first."
+      },
+      {
+       "w": "$\\dfrac{36 \\text{ km}}{1 \\text{ h}} \\times \\dfrac{1000 \\text{ m}}{1 \\text{ km}} \\times \\dfrac{1 \\text{ h}}{3600 \\text{ s}} = 10$ m/s",
+       "r": "Change the speed to meters per second.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conversion factor",
+         "$\\dfrac{\\text{an amount}}{\\text{the same amount in another unit}} = 1$",
+         "$1000$ m over $1$ km, and $1$ h over $3600$ s"
+        ]
+       ],
+       "y": "Multiplying by $1$ changes the unit and not the size. Since $60$ min is $1$ h, $\\dfrac{60 \\text{ min}}{1 \\text{ h}} = 1$."
+      },
+      {
+       "w": "$\\dfrac{160}{10} = 16$ s",
+       "r": "Divide the distance by the speed to get the time.",
+       "m": "A1",
+       "rules": [
+        [
+         "Speed",
+         "$\\text{speed} = \\dfrac{\\text{distance}}{\\text{time}}$",
+         "distance $160$ m, speed $10$ m/s"
+        ]
+       ],
+       "y": "Speed is the distance covered in one unit of time."
+      },
+      {
+       "w": "$16 > 15$, so the height is no longer allowed",
+       "r": "Compare with the longest time allowed.",
+       "m": "R1"
+      },
+      {
+       "k": "After $16$ s the height is $72 - 1.8(16) = 43.2$ m, which is below $45$ m."
+      }
+     ],
+     "ans": "No, it is too low"
     }
    ],
    "marks": 10,

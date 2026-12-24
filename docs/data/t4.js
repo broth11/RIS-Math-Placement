@@ -3353,16 +3353,16 @@ window.UNITS.t4={
  ],
  "set": [
   {
-   "id": "t4-s-m1",
+   "id": "t4-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which equals $\\sin 30^\\circ$?",
    "opts": [
     {
-     "t": "$\\dfrac{\\sqrt3}{2}$",
-     "fb": "That is $\\cos 30^\\circ$.",
+     "t": "$\\dfrac{1}{\\sqrt3}$",
+     "fb": "That is $\\tan 30^\\circ$.",
      "ok": false,
-     "y": "That is the other leg over the hypotenuse, which is $\\cos 30^\\circ$."
+     "y": "That is the short leg over the long leg, which is $\\tan 30^\\circ$."
     },
     {
      "t": "$\\dfrac12$",
@@ -3370,10 +3370,10 @@ window.UNITS.t4={
      "ok": true
     },
     {
-     "t": "$\\dfrac{1}{\\sqrt3}$",
-     "fb": "That is $\\tan 30^\\circ$.",
+     "t": "$\\dfrac{\\sqrt3}{2}$",
+     "fb": "That is $\\cos 30^\\circ$.",
      "ok": false,
-     "y": "That is the short leg over the long leg, which is $\\tan 30^\\circ$."
+     "y": "That is the other leg over the hypotenuse, which is $\\cos 30^\\circ$."
     },
     {
      "t": "$1$",
@@ -3425,16 +3425,16 @@ window.UNITS.t4={
    "calc": false
   },
   {
-   "id": "t4-s-m2",
+   "id": "t4-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A leg next to a $25^\\circ$ angle is $7$. Which is the opposite leg?\n\n[[geo auto | poly 0,0 9,0 9,4.197 | rt 9,0 0,0 9,4.197 | side 9,0 0,0 7 | side 9,4.197 9,0 ? | ang 0,0 9,4.197 9,0 25°]]",
    "opts": [
     {
-     "t": "$7\\cos 25^\\circ$",
-     "fb": "That gives an adjacent side from a hypotenuse.",
+     "t": "$\\dfrac{7}{\\tan 25^\\circ}$",
+     "fb": "That divides by tangent.",
      "ok": false,
-     "y": "Cosine links the hypotenuse to the adjacent leg, and there is no hypotenuse here."
+     "y": "Divided by the tangent, which is how to find the adjacent leg from the opposite one."
     },
     {
      "t": "$7\\sin 25^\\circ$",
@@ -3448,10 +3448,10 @@ window.UNITS.t4={
      "ok": true
     },
     {
-     "t": "$\\dfrac{7}{\\tan 25^\\circ}$",
-     "fb": "That divides by tangent.",
+     "t": "$7\\cos 25^\\circ$",
+     "fb": "That gives an adjacent side from a hypotenuse.",
      "ok": false,
-     "y": "Divided by the tangent, which is how to find the adjacent leg from the opposite one."
+     "y": "Cosine links the hypotenuse to the adjacent leg, and there is no hypotenuse here."
     }
    ],
    "sol": [
@@ -3485,7 +3485,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-m3",
+   "id": "t4-a-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "If $\\sin\\theta = 0.5$ and $\\theta$ is acute, then $\\theta =$",
@@ -3541,7 +3541,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-m4",
+   "id": "t4-a-s-m4",
    "type": "mcq",
    "kind": "First step",
    "stem": "An angle of elevation is $40^\\circ$ from $20$ m away. The height is\n\n[[geo auto | poly 0,0 20,0 20,16.782 | rt 20,0 0,0 20,16.782 | side 20,0 0,0 20 m | side 20,16.782 20,0 h | ang 0,0 20,16.782 20,0 40°]]",
@@ -3597,11 +3597,16 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-m5",
+   "id": "t4-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "The bearing due west is",
    "opts": [
+    {
+     "t": "$270^\\circ$",
+     "fb": "Three quarters of a turn clockwise.",
+     "ok": true
+    },
     {
      "t": "$360^\\circ$",
      "fb": "That is north.",
@@ -3619,11 +3624,6 @@ window.UNITS.t4={
      "fb": "That is east.",
      "ok": false,
      "y": "$090^\\circ$ is a quarter turn, which faces east."
-    },
-    {
-     "t": "$270^\\circ$",
-     "fb": "Three quarters of a turn clockwise.",
-     "ok": true
     }
    ],
    "sol": [
@@ -3649,22 +3649,11 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-m6",
+   "id": "t4-a-s-m6",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "In an isosceles triangle with legs $9$ and vertex angle $50^\\circ$, the half base is\n\n[[geo auto | poly -3.804,0 3.804,0 0,8.157 | side 0,8.157 3.804,0 9 | side -3.804,0 0,8.157 9 | ang 0,8.157 3.804,0 -3.804,0 50°]]",
    "opts": [
-    {
-     "t": "$18\\sin 25^\\circ$",
-     "fb": "That is the full base.",
-     "ok": false,
-     "y": "That is the whole base, twice what was asked."
-    },
-    {
-     "t": "$9\\sin 25^\\circ$",
-     "fb": "The altitude halves the angle.",
-     "ok": true
-    },
     {
      "t": "$9\\cos 25^\\circ$",
      "fb": "That gives the height.",
@@ -3676,6 +3665,17 @@ window.UNITS.t4={
      "fb": "The angle must be halved.",
      "ok": false,
      "y": "Used the whole $50^\\circ$. The altitude cuts it into two angles of $25^\\circ$."
+    },
+    {
+     "t": "$18\\sin 25^\\circ$",
+     "fb": "That is the full base.",
+     "ok": false,
+     "y": "That is the whole base, twice what was asked."
+    },
+    {
+     "t": "$9\\sin 25^\\circ$",
+     "fb": "The altitude halves the angle.",
+     "ok": true
     }
    ],
    "sol": [
@@ -3714,7 +3714,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-m7",
+   "id": "t4-a-s-m7",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "The angle between a vertical pole and level ground is",
@@ -3726,15 +3726,15 @@ window.UNITS.t4={
      "y": "$180^\\circ$ is a straight line, with no turn up from the ground."
     },
     {
-     "t": "$90^\\circ$",
-     "fb": "A vertical line is perpendicular to the plane.",
-     "ok": true
-    },
-    {
      "t": "$0^\\circ$",
      "fb": "That is a line in the plane.",
      "ok": false,
      "y": "$0^\\circ$ would mean the pole lies flat on the ground."
+    },
+    {
+     "t": "$90^\\circ$",
+     "fb": "A vertical line is perpendicular to the plane.",
+     "ok": true
     },
     {
      "t": "$45^\\circ$",
@@ -3762,7 +3762,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f1",
+   "id": "t4-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Solve with one angle",
@@ -3821,7 +3821,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f2",
+   "id": "t4-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Find angles",
@@ -3885,7 +3885,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f3",
+   "id": "t4-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "A rhombus",
@@ -3953,7 +3953,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f4",
+   "id": "t4-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "A kite",
@@ -4005,7 +4005,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f5",
+   "id": "t4-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "A bearing",
@@ -4078,7 +4078,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f6",
+   "id": "t4-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "A cuboid",
@@ -4141,7 +4141,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f7",
+   "id": "t4-a-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "A ramp",
@@ -4278,7 +4278,7 @@ window.UNITS.t4={
    "calc": true
   },
   {
-   "id": "t4-s-f8",
+   "id": "t4-a-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "A regular hexagon",
@@ -4386,6 +4386,1169 @@ window.UNITS.t4={
       }
      ],
      "ans": "$33.7^\\circ$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    4,
+    5,
+    6
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "t4-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "In a right triangle $ABC$ with the right angle at $C$, $\\sin A = \\dfrac{5}{13}$. What is $\\cos B$?",
+   "opts": [
+    {
+     "t": "$\\dfrac{13}{5}$",
+     "fb": "Can a cosine be greater than $1$?",
+     "ok": false,
+     "y": "Turned the ratio over. The hypotenuse goes on the bottom."
+    },
+    {
+     "t": "$\\dfrac{12}{13}$",
+     "fb": "Which leg is next to angle $B$?",
+     "ok": false,
+     "y": "This is $\\cos A$. Seen from $B$ the two legs change roles."
+    },
+    {
+     "t": "$\\dfrac{5}{13}$",
+     "fb": "The side opposite $A$ is the side next to $B$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{5}{12}$",
+     "fb": "Cosine uses the hypotenuse.",
+     "ok": false,
+     "y": "This is $\\tan A$, which compares the two legs."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Draw the triangle and mark the two lengths. Then look at the same sides from the other angle."
+    },
+    {
+     "f": "[[geo auto | poly 0,0 12,0 12,5 | rt 12,0 0,0 12,5 | side 12,5 12,0 5 | side 0,0 12,5 13 | tag 0,0 w A | tag 12,0 se C | tag 12,5 ne B]]",
+     "c": ""
+    },
+    {
+     "w": "$\\sin A = \\dfrac{BC}{AB} = \\dfrac{5}{13}$",
+     "r": "Read the side opposite $A$ and the hypotenuse.",
+     "rules": [
+      [
+       "Sine ratio",
+       "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+       "opposite $BC = 5$, hypotenuse $AB = 13$"
+      ]
+     ],
+     "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+    },
+    {
+     "w": "$\\cos B = \\dfrac{BC}{AB} = \\dfrac{5}{13}$",
+     "r": "Notice that $BC$ is next to angle $B$.",
+     "rules": [
+      [
+       "Cosine ratio",
+       "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+       "adjacent $BC = 5$, hypotenuse $AB = 13$"
+      ]
+     ],
+     "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+    },
+    {
+     "k": "$A \\approx 22.6^\\circ$ and $B \\approx 67.4^\\circ$ add to $90^\\circ$, and $\\cos 67.4^\\circ \\approx \\tfrac{5}{13}$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "t4-b-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A leg next to a $35^\\circ$ angle is $10$. Which is the hypotenuse?\n\n[[geo auto | poly 0,0 10,0 10,7.002 | rt 10,0 0,0 10,7.002 | side 10,0 0,0 10 | side 0,0 10,7.002 ? | ang 0,0 10,0 10,7.002 35°]]",
+   "opts": [
+    {
+     "t": "$\\dfrac{10}{\\cos 35^\\circ}$",
+     "fb": "$\\cos 35^\\circ = \\dfrac{10}{\\text{hypotenuse}}$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{10}{\\sin 35^\\circ}$",
+     "fb": "Is the $10$ opposite the angle or next to it?",
+     "ok": false,
+     "y": "Used sine, but the $10$ is next to the angle."
+    },
+    {
+     "t": "$10\\tan 35^\\circ$",
+     "fb": "Which two sides does tangent compare?",
+     "ok": false,
+     "y": "This is the other leg. Tangent does not use the hypotenuse."
+    },
+    {
+     "t": "$10\\cos 35^\\circ$",
+     "fb": "Is the hypotenuse longer or shorter than a leg?",
+     "ok": false,
+     "y": "Multiplied instead of dividing. This is about $8.2$, shorter than the leg."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Two sides matter here: the leg next to the angle and the hypotenuse. One ratio links them."
+    },
+    {
+     "w": "$\\cos 35^\\circ = \\dfrac{10}{x}$",
+     "r": "Let $x$ be the hypotenuse. Write the ratio with the $10$ on top.",
+     "rules": [
+      [
+       "Cosine ratio",
+       "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+       "$\\theta = 35^\\circ$, adjacent $10$"
+      ]
+     ],
+     "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+    },
+    {
+     "w": "$x = \\dfrac{10}{\\cos 35^\\circ}$",
+     "r": "Multiply by $x$, then divide by $\\cos 35^\\circ$."
+    },
+    {
+     "k": "This is about $12.2$, which is longer than the leg, as a hypotenuse must be."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-m3",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "In a right triangle, the leg next to the angle $\\theta$ is half as long as the hypotenuse. What is $\\theta$?",
+   "opts": [
+    {
+     "t": "$30^\\circ$",
+     "fb": "Is the short leg next to $\\theta$ or opposite it?",
+     "ok": false,
+     "y": "Used $\\sin\\theta = 0.5$. That needs the opposite leg to be half of the hypotenuse."
+    },
+    {
+     "t": "$45^\\circ$",
+     "fb": "What are the legs like at $45^\\circ$?",
+     "ok": false,
+     "y": "Read \"half\" as half of $90^\\circ$. At $45^\\circ$ the two legs are equal."
+    },
+    {
+     "t": "$26.6^\\circ$",
+     "fb": "Which side is the hypotenuse in the ratio?",
+     "ok": false,
+     "y": "Used $\\tan\\theta = 0.5$, which compares the two legs."
+    },
+    {
+     "t": "$60^\\circ$",
+     "fb": "$\\cos 60^\\circ = 0.5$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The words name two sides, the adjacent leg and the hypotenuse. That points to one ratio."
+    },
+    {
+     "f": "[[geo auto | poly 0,0 5,0 5,8.66 | rt 5,0 0,0 5,8.66 | side 5,0 0,0 1 | side 0,0 5,8.66 2 | ang 0,0 5,0 5,8.66 θ]]",
+     "c": ""
+    },
+    {
+     "w": "$\\cos\\theta = \\dfrac{1}{2}$",
+     "r": "Write the adjacent leg over the hypotenuse.",
+     "rules": [
+      [
+       "Cosine ratio",
+       "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+       "adjacent $1$, hypotenuse $2$"
+      ]
+     ],
+     "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+    },
+    {
+     "w": "$\\theta = \\cos^{-1}(0.5) = 60^\\circ$",
+     "r": "Use the inverse of cosine.",
+     "rules": [
+      [
+       "Inverse trigonometric ratio",
+       "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+       "$k = 0.5$"
+      ]
+     ],
+     "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+    },
+    {
+     "k": "Two such triangles side by side make a triangle with three equal sides, and its angles are $60^\\circ$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-m4",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "From the top of a $30$ m cliff, the angle of depression of a boat is $25^\\circ$. How far is the boat from the foot of the cliff?\n\n[[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | dash 0,30 40,30 | side 0,30 0,0 30 m | ang 0,30 64.34,0 40,30 25° | tag 64.34,0 s boat]]",
+   "opts": [
+    {
+     "t": "$30\\tan 25^\\circ$",
+     "fb": "Which side is opposite the angle at the boat?",
+     "ok": false,
+     "y": "Put the unknown on top. Seen from the boat, the cliff is the opposite side."
+    },
+    {
+     "t": "$\\dfrac{30}{\\sin 25^\\circ}$",
+     "fb": "Which side is the hypotenuse here?",
+     "ok": false,
+     "y": "This is the straight line from the cliff top to the boat, not the distance along the sea."
+    },
+    {
+     "t": "$30\\cos 25^\\circ$",
+     "fb": "Is the $30$ m the hypotenuse?",
+     "ok": false,
+     "y": "Treated the cliff as the longest side of the triangle."
+    },
+    {
+     "t": "$\\dfrac{30}{\\tan 25^\\circ}$",
+     "fb": "The angle at the boat is also $25^\\circ$, and $30$ is opposite it.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The angle of depression is measured from the horizontal, outside the triangle. Move it down to the boat first."
+    },
+    {
+     "w": "The angle at the boat is $25^\\circ$",
+     "r": "Use the two horizontal lines, which are parallel.",
+     "rules": [
+      [
+       "Alternate angles",
+       "a line crossing two parallel lines makes equal alternate angles",
+       "the line of sight crosses both horizontals"
+      ]
+     ],
+     "y": "A straight line meets two parallels at the same slant, so the angles on opposite sides of it match."
+    },
+    {
+     "w": "$\\tan 25^\\circ = \\dfrac{30}{x}$, so $x = \\dfrac{30}{\\tan 25^\\circ}$",
+     "r": "Let $x$ be the distance. Write opposite over adjacent, then solve for $x$.",
+     "rules": [
+      [
+       "Tangent ratio",
+       "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+       "opposite $30$, adjacent $x$"
+      ]
+     ],
+     "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+    },
+    {
+     "f": "[[geo auto | poly 0,0 64.34,0 0,30 | rt 0,0 64.34,0 0,30 | side 0,30 0,0 30 | side 64.34,0 0,0 x | ang 64.34,0 0,30 0,0 25° | tag 64.34,0 e boat]]",
+     "c": ""
+    },
+    {
+     "k": "This is about $64$ m. The angle is less than $45^\\circ$, so the distance should be more than the height."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-m5",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Town $B$ is due southeast of town $A$. What is the bearing of $A$ from $B$?",
+   "opts": [
+    {
+     "t": "$045^\\circ$",
+     "fb": "Measure clockwise from north.",
+     "ok": false,
+     "y": "Measured $45^\\circ$ to the west of north. A true bearing always goes clockwise."
+    },
+    {
+     "t": "$135^\\circ$",
+     "fb": "From which town are you looking?",
+     "ok": false,
+     "y": "This is the bearing of $B$ from $A$, the opposite direction."
+    },
+    {
+     "t": "$225^\\circ$",
+     "fb": "Which way does $225^\\circ$ point?",
+     "ok": false,
+     "y": "This is southwest, so only one of the two directions was reversed."
+    },
+    {
+     "t": "$315^\\circ$",
+     "fb": "From $B$ you look northwest, which is $360^\\circ - 45^\\circ$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "\"From $B$\" means that you stand at $B$ and draw the north line there. Look back towards $A$."
+    },
+    {
+     "f": "[[geo -1 6 -1.6 5.4 | seg 0,4 4,0 | north 4,0 4 | bear 4,0 315 315° | dot 0,4 | dot 4,0 | tag 0,4 w A | tag 4.4,0 e B]]",
+     "c": ""
+    },
+    {
+     "w": "The bearing of $B$ from $A$ is $135^\\circ$",
+     "r": "Southeast is halfway between $090^\\circ$ and $180^\\circ$."
+    },
+    {
+     "w": "$135^\\circ + 180^\\circ = 315^\\circ$",
+     "r": "Turn around to look the other way.",
+     "rules": [
+      [
+       "Back bearing",
+       "back bearing $=$ bearing $\\pm 180^\\circ$",
+       "the bearing from $A$ is $135^\\circ$"
+      ]
+     ],
+     "y": "Turning round is half a turn, and north points the same way at both ends."
+    },
+    {
+     "k": "Northwest is halfway between west, $270^\\circ$, and north, $360^\\circ$, which is $315^\\circ$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-m6",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A chord of a circle with radius $10$ subtends an angle of $80^\\circ$ at the center. Which expression is the length of the chord?\n\n[[geo auto 200 200 | circ 0,0 10 | plain 0,0 -6.428,-7.66 6.428,-7.66 | side -6.428,-7.66 0,0 10 | side 0,0 6.428,-7.66 10 | ang 0,0 -6.428,-7.66 6.428,-7.66 80° | dot 0,0]]",
+   "opts": [
+    {
+     "t": "$10\\sin 80^\\circ$",
+     "fb": "Where is the right angle in the triangle?",
+     "ok": false,
+     "y": "Used sine in a triangle with no right angle. Split it in half first."
+    },
+    {
+     "t": "$20\\sin 40^\\circ$",
+     "fb": "Half the chord is $10\\sin 40^\\circ$.",
+     "ok": true
+    },
+    {
+     "t": "$10\\sin 40^\\circ$",
+     "fb": "Which part of the chord does this give?",
+     "ok": false,
+     "y": "Stopped at half of the chord."
+    },
+    {
+     "t": "$20\\cos 40^\\circ$",
+     "fb": "Is half the chord next to the $40^\\circ$ angle or opposite it?",
+     "ok": false,
+     "y": "Cosine gives the distance from the center to the chord, not half of the chord."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Two radii and the chord make an isosceles triangle. Cut it down the middle to get right angles."
+    },
+    {
+     "f": "[[geo auto 200 200 | circ 0,0 10 | plain 0,0 -6.428,-7.66 6.428,-7.66 | dash 0,0 0,-7.66 | rt 0,-7.66 0,0 6.428,-7.66 | side 0,0 6.428,-7.66 10 | ang 0,0 0,-7.66 6.428,-7.66 40°]]",
+     "c": ""
+    },
+    {
+     "w": "Half the angle is $40^\\circ$",
+     "r": "Draw the altitude from the center.",
+     "rules": [
+      [
+       "Isosceles triangle altitude",
+       "the altitude to the base bisects the base and the top angle",
+       "it cuts the $80^\\circ$ angle and the chord in half"
+      ]
+     ],
+     "y": "The altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent."
+    },
+    {
+     "w": "Half the chord is $10\\sin 40^\\circ$, so the chord is $20\\sin 40^\\circ$",
+     "r": "Use the ratio for the opposite side, then double it.",
+     "rules": [
+      [
+       "Sine ratio",
+       "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+       "$\\theta = 40^\\circ$, hypotenuse $10$"
+      ]
+     ],
+     "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+    },
+    {
+     "k": "This is about $12.9$, which is less than the diameter, $20$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-m7",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A box has a base of $3$ cm by $4$ cm and a height of $5$ cm. What angle does its space diagonal make with the base?\n\n[[solid box 4 3 5 | w 4 cm | d 3 cm | h 5 cm]]",
+   "opts": [
+    {
+     "t": "$90^\\circ$",
+     "fb": "Which edge is at $90^\\circ$ to the base?",
+     "ok": false,
+     "y": "This is the angle of a vertical edge. The space diagonal leans."
+    },
+    {
+     "t": "$51.3^\\circ$",
+     "fb": "Which line in the base lies under the space diagonal?",
+     "ok": false,
+     "y": "Used the side of $4$ cm. The shadow of the space diagonal is the diagonal of the base."
+    },
+    {
+     "t": "$59.0^\\circ$",
+     "fb": "Which line in the base lies under the space diagonal?",
+     "ok": false,
+     "y": "Used the side of $3$ cm instead of the diagonal of the base."
+    },
+    {
+     "t": "$45^\\circ$",
+     "fb": "The diagonal of the base is $5$ cm, equal to the height.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the shadow of the space diagonal on the base. The angle is between the diagonal and this shadow."
+    },
+    {
+     "w": "Base diagonal: $\\sqrt{3^2 + 4^2} = 5$",
+     "r": "Use the right triangle in the base.",
+     "rules": [
+      [
+       "Pythagorean theorem",
+       "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+       "$a = 3$, $b = 4$"
+      ]
+     ],
+     "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+    },
+    {
+     "w": "$\\tan\\theta = \\dfrac55 = 1$, so $\\theta = 45^\\circ$",
+     "r": "Let $\\theta$ be the angle. Compare the height with the shadow.",
+     "rules": [
+      [
+       "Tangent ratio",
+       "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+       "opposite $5$, adjacent $5$"
+      ],
+      [
+       "Inverse trigonometric ratio",
+       "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+       "$\\tan^{-1} 1$"
+      ]
+     ],
+     "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness.\nThe inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+    },
+    {
+     "f": "[[geo auto | poly 0,0 5,0 5,5 | rt 5,0 0,0 5,5 | side 5,0 0,0 5 | side 5,5 5,0 5 | ang 0,0 5,0 5,5 θ]]",
+     "c": ""
+    },
+    {
+     "k": "The upright triangle has two equal legs, and such a right triangle has angles of $45^\\circ$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A support wire",
+   "stem": "A straight wire goes from the top of an $11$ m vertical pole to the ground. It makes an angle of $41^\\circ$ with the ground.\n\n[[geo auto | poly 0,0 12.654,0 12.654,11 | rt 12.654,0 0,0 12.654,11 | side 12.654,11 12.654,0 11 m | ang 0,0 12.654,0 12.654,11 41°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the length of the wire, and the distance from the foot of the pole to the end of the wire.",
+     "sol": [
+      {
+       "p": "The pole is opposite the known angle. One ratio links it to the wire and another links it to the ground."
+      },
+      {
+       "w": "$\\sin 41^\\circ = \\dfrac{11}{w}$ and $\\tan 41^\\circ = \\dfrac{11}{d}$",
+       "r": "Let $w$ be the length of the wire and $d$ the distance on the ground.",
+       "m": "M1M1",
+       "rules": [
+        [
+         "Sine ratio",
+         "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+         "$\\theta = 41^\\circ$, opposite $11$, hypotenuse $w$"
+        ],
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "$\\theta = 41^\\circ$, opposite $11$, adjacent $d$"
+        ]
+       ],
+       "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size.\nTangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 12.654,0 12.654,11 | rt 12.654,0 0,0 12.654,11 | side 12.654,11 12.654,0 11 | side 0,0 12.654,11 w | side 12.654,0 0,0 d | ang 0,0 12.654,0 12.654,11 41°]]",
+       "c": ""
+      },
+      {
+       "w": "$w = \\dfrac{11}{\\sin 41^\\circ} = 16.8$ m $(16.76\\ldots)$",
+       "r": "Multiply by $w$ and divide by $\\sin 41^\\circ$.",
+       "m": "A1"
+      },
+      {
+       "w": "$d = \\dfrac{11}{\\tan 41^\\circ} = 12.7$ m $(12.65\\ldots)$",
+       "r": "Do the same with the tangent.",
+       "m": "A1"
+      },
+      {
+       "k": "The three sides should fit the Pythagorean theorem: $11^2 + 12.65^2$ and $16.77^2$ are both about $281$."
+      }
+     ],
+     "ans": "Wire $16.8$ m, distance $12.7$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "The diagonal of a screen",
+   "stem": "A rectangular screen is $12$ cm high. Its diagonal is $20$ cm.\n\n[[geo auto | poly 0,0 16,0 16,12 0,12 | seg 0,0 16,12 | side 16,12 16,0 12 cm | side 16,12 0,0 20 cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the length of the screen, and the angle between the diagonal and the longer side.",
+     "sol": [
+      {
+       "p": "The diagonal cuts the rectangle into right triangles, and the diagonal is the hypotenuse."
+      },
+      {
+       "w": "$l^2 + 12^2 = 20^2$",
+       "r": "Let $l$ be the length of the screen.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "hypotenuse $20$, one leg $12$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "w": "$l = \\sqrt{400 - 144} = 16$ cm",
+       "r": "Subtract, then take the root.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\sin\\theta = \\dfrac{12}{20}$",
+       "r": "Let $\\theta$ be the angle. The height is opposite it.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sine ratio",
+         "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+         "opposite $12$, hypotenuse $20$"
+        ]
+       ],
+       "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
+      },
+      {
+       "w": "$\\theta = \\sin^{-1}(0.6) = 36.9^\\circ$ $(36.86\\ldots^\\circ)$",
+       "r": "Use the inverse of sine.",
+       "m": "A1",
+       "rules": [
+        [
+         "Inverse trigonometric ratio",
+         "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+         "$k = 0.6$"
+        ]
+       ],
+       "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 16,0 16,12 | rt 16,0 0,0 16,12 | side 16,0 0,0 l | side 16,12 16,0 12 | side 0,0 16,12 20 | ang 0,0 16,0 16,12 θ]]",
+       "c": ""
+      },
+      {
+       "k": "With the other ratio, $\\tan^{-1}\\left(\\tfrac{12}{16}\\right) = 36.9^\\circ$ as well."
+      }
+     ],
+     "ans": "$16$ cm and $36.9^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From the angle to the diagonals",
+   "stem": "A rhombus has sides of $9$ cm. One of its angles is $70^\\circ$.\n\n[[geo auto | poly -7.372,0 0,-5.162 7.372,0 0,5.162 | side 0,5.162 -7.372,0 9 cm | ang -7.372,0 0,-5.162 0,5.162 70°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the lengths of both diagonals.",
+     "sol": [
+      {
+       "p": "The diagonals cut the rhombus into four equal right triangles. Work in one of them, then double."
+      },
+      {
+       "w": "Each right triangle has hypotenuse $9$ and an angle of $35^\\circ$",
+       "r": "Draw both diagonals. They cut the angles in half.",
+       "m": "M1",
+       "rules": [
+        [
+         "Rhombus diagonals",
+         "the diagonals of a rhombus bisect each other at right angles",
+         "half of $70^\\circ$ is $35^\\circ$"
+        ]
+       ],
+       "y": "All four sides are equal, so each diagonal is a line of symmetry of the rhombus."
+      },
+      {
+       "f": "[[geo auto | poly -7.372,0 0,-5.162 7.372,0 0,5.162 | part -7.372,0 0,0 0,5.162 | dash -7.372,0 7.372,0 | dash 0,-5.162 0,5.162 | rt 0,0 -7.372,0 0,5.162 | side 0,5.162 -7.372,0 9 | ang -7.372,0 0,0 0,5.162 35°]]",
+       "c": ""
+      },
+      {
+       "w": "Half diagonals: $9\\sin 35^\\circ$ and $9\\cos 35^\\circ$",
+       "r": "Find the legs opposite and next to the $35^\\circ$ angle.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sine ratio",
+         "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
+         "hypotenuse $9$"
+        ],
+        [
+         "Cosine ratio",
+         "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+         "hypotenuse $9$"
+        ]
+       ],
+       "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size.\nEnlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+      },
+      {
+       "w": "$2 \\times 9\\sin 35^\\circ = 10.3$ cm $(10.32\\ldots)$",
+       "r": "Double the shorter half.",
+       "m": "A1"
+      },
+      {
+       "w": "$2 \\times 9\\cos 35^\\circ = 14.7$ cm $(14.74\\ldots)$",
+       "r": "Double the longer half.",
+       "m": "A1"
+      },
+      {
+       "k": "The halves are the legs of the triangle: $5.162^2 + 7.372^2 \\approx 81 = 9^2$."
+      }
+     ],
+     "ans": "$10.3$ cm and $14.7$ cm"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Looking up",
+   "stem": "A student stands on level ground, $35$ m from a building. The student's eyes are $1.6$ m above the ground. The angle of elevation of the top of the building is $38^\\circ$.\n\n[[geo auto 240 200 | seg 0,0 35,27.345 | dash 0,0 35,0 | seg 35,-6 35,27.345 | seg 0,-6 35,-6 | seg 0,-6 0,0 | side 35,-6 0,-6 35 m | side 0,0 0,-6 1.6 m | ang 0,0 35,0 35,27.345 38°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the height of the building.",
+     "sol": [
+      {
+       "p": "The angle starts at the eyes, not at the ground. So the right triangle gives only the part above eye level."
+      },
+      {
+       "w": "$\\tan 38^\\circ = \\dfrac{h}{35}$",
+       "r": "Let $h$ be the height above eye level.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "$\\theta = 38^\\circ$, adjacent $35$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "f": "[[geo auto 220 190 | poly 0,0 35,0 35,27.345 | rt 35,0 0,0 35,27.345 | side 35,0 0,0 35 | side 35,27.345 35,0 h | ang 0,0 35,0 35,27.345 38°]]",
+       "c": ""
+      },
+      {
+       "w": "$h = 35\\tan 38^\\circ = 27.34\\ldots$",
+       "r": "Multiply both sides by $35$. Keep the unrounded value.",
+       "m": "A1"
+      },
+      {
+       "w": "$27.34\\ldots + 1.6 = 28.9$ m",
+       "r": "Add the height of the eyes.",
+       "m": "A1"
+      },
+      {
+       "k": "At $45^\\circ$ the height above the eyes would be $35$ m, so $27$ m is reasonable for $38^\\circ$."
+      }
+     ],
+     "ans": "$28.9$ m"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    5,
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "The way back",
+   "stem": "A ship is $30$ km west and $45$ km north of a port.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the distance to the port and the bearing of the port from the ship.",
+     "sol": [
+      {
+       "p": "Stand at the ship. The port is to the east and to the south, so the bearing is between $090^\\circ$ and $180^\\circ$."
+      },
+      {
+       "f": "[[geo auto 190 230 | poly 0,45 0,0 30,0 | rt 0,0 0,45 30,0 | side 30,0 0,0 30 | side 0,45 0,0 45 | north 0,45 15 | tag 0,45 w ship | tag 30,0 e port | ang 0,45 0,0 30,0 θ]]",
+       "c": ""
+      },
+      {
+       "w": "$\\sqrt{30^2 + 45^2} = \\sqrt{2925} = 54.1$ km $(54.08\\ldots)$",
+       "r": "The two distances are the legs of a right triangle.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$a = 30$, $b = 45$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "w": "$\\theta = \\tan^{-1}\\left(\\dfrac{30}{45}\\right) = 33.7^\\circ$ $(33.69\\ldots^\\circ)$",
+       "r": "Let $\\theta$ be the angle at the ship, measured from south.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "opposite $30$, adjacent $45$"
+        ],
+        [
+         "Inverse trigonometric ratio",
+         "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+         "$k = \\tfrac{30}{45}$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness.\nThe inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+      },
+      {
+       "w": "$180^\\circ - 33.69\\ldots^\\circ = 146^\\circ$",
+       "r": "Turn from north to south, then go back by $\\theta$.",
+       "m": "A1"
+      },
+      {
+       "k": "The port is more to the south than to the east, so the bearing should be closer to $180^\\circ$ than to $090^\\circ$."
+      }
+     ],
+     "ans": "$54.1$ km on a bearing of $146^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square pyramid",
+   "stem": "A pyramid has a square base with sides of $8$ cm. The top is above the center of the base, and each sloping edge is $11$ cm.\n\n[[solid pyr 8 9.434 | cap base 8 cm, sloping edge 11 cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the angle between a sloping edge and the base.",
+     "sol": [
+      {
+       "p": "The shadow of a sloping edge goes from a corner to the center. So it is half of the diagonal of the base."
+      },
+      {
+       "w": "Base diagonal: $\\sqrt{8^2 + 8^2} = \\sqrt{128} = 11.31\\ldots$",
+       "r": "Use the right triangle in the base.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "$a = 8$, $b = 8$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "w": "Half of it: $5.656\\ldots$ cm",
+       "r": "Go from a corner to the center only.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\cos\\theta = \\dfrac{5.656\\ldots}{11}$",
+       "r": "Let $\\theta$ be the angle at the corner. The edge is the hypotenuse.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cosine ratio",
+         "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+         "adjacent $5.656\\ldots$, hypotenuse $11$"
+        ]
+       ],
+       "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 5.657,0 5.657,9.434 | rt 5.657,0 0,0 5.657,9.434 | side 5.657,0 0,0 5.66 | side 0,0 5.657,9.434 11 | ang 0,0 5.657,0 5.657,9.434 θ | tag 0,0 w corner | tag 5.657,0 e center]]",
+       "c": ""
+      },
+      {
+       "w": "$\\theta = 59.1^\\circ$ $(59.05\\ldots^\\circ)$",
+       "r": "Use the inverse of cosine.",
+       "m": "A1",
+       "rules": [
+        [
+         "Inverse trigonometric ratio",
+         "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+         "$k = 0.5142\\ldots$"
+        ]
+       ],
+       "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+      },
+      {
+       "k": "The height is $\\sqrt{121 - 32} = 9.43$ cm, and $\\tan^{-1}\\left(\\tfrac{9.43}{5.66}\\right)$ is also about $59^\\circ$."
+      }
+     ],
+     "ans": "$59.1^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A zip line",
+   "stem": "A straight zip line is $85$ m long. It goes from the top of a tower to a point on level ground, $80$ m from the foot of the tower.\n\n[[geo auto | poly 0,0 80,0 80,28.723 | rt 80,0 0,0 80,28.723 | side 80,0 0,0 80 m | side 0,0 80,28.723 85 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the angle between the zip line and the ground.",
+     "sol": [
+      {
+       "p": "The known sides are next to the angle and opposite the right angle. That decides the ratio."
+      },
+      {
+       "w": "$\\cos\\theta = \\dfrac{80}{85}$",
+       "r": "Let $\\theta$ be the angle with the ground.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cosine ratio",
+         "$\\cos\\theta = \\dfrac{\\text{adjacent}}{\\text{hypotenuse}}$",
+         "adjacent $80$, hypotenuse $85$"
+        ]
+       ],
+       "y": "Enlarging a right triangle stretches the adjacent side and the hypotenuse by the same factor, so their quotient does not change."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 80,0 80,28.723 | rt 80,0 0,0 80,28.723 | side 80,0 0,0 80 | side 0,0 80,28.723 85 | ang 0,0 80,0 80,28.723 θ]]",
+       "c": ""
+      },
+      {
+       "w": "$\\theta = 19.7^\\circ$ $(19.74\\ldots^\\circ)$",
+       "r": "Use the inverse of cosine.",
+       "m": "A1",
+       "rules": [
+        [
+         "Inverse trigonometric ratio",
+         "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
+         "$k = \\tfrac{80}{85}$"
+        ]
+       ],
+       "y": "The inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
+      },
+      {
+       "k": "The two sides are nearly equal, so the angle between them should be small."
+      }
+     ],
+     "ans": "$19.7^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the height of the tower.",
+     "sol": [
+      {
+       "p": "Two sides of the right triangle are given exactly, so there is no need for the rounded angle."
+      },
+      {
+       "w": "$\\sqrt{85^2 - 80^2} = \\sqrt{825}$",
+       "r": "Subtract the square of the leg from the square of the hypotenuse.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pythagorean theorem",
+         "$a^2 + b^2 = c^2$, where $c$ is the hypotenuse",
+         "hypotenuse $85$, one leg $80$"
+        ]
+       ],
+       "y": "The squares built on the two legs have together the same area as the square on the hypotenuse: $9 + 16 = 25$."
+      },
+      {
+       "w": "$= 28.7$ m $(28.72\\ldots)$",
+       "r": "Take the square root.",
+       "m": "A1"
+      },
+      {
+       "k": "With the angle, $85\\sin 19.74^\\circ \\approx 28.7$."
+      }
+     ],
+     "ans": "$28.7$ m"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "A safety rule says that the angle with the ground must be at most $15^\\circ$. The tower stays the same. How much farther from the tower must the point on the ground be?",
+     "sol": [
+      {
+       "p": "The height is now the fixed side. Find the new distance on the ground, then compare it with $80$ m."
+      },
+      {
+       "w": "$\\tan 15^\\circ = \\dfrac{28.72\\ldots}{x}$",
+       "r": "Let $x$ be the new distance from the foot of the tower. Use the unrounded height, $\\sqrt{85^2 - 80^2}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "$\\theta = 15^\\circ$, opposite $28.72\\ldots$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "w": "$x = \\dfrac{28.72\\ldots}{\\tan 15^\\circ} = 107.1\\ldots$ m",
+       "r": "Multiply by $x$ and divide by $\\tan 15^\\circ$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[geo auto | poly 0,0 107.2,0 107.2,28.723 | rt 107.2,0 0,0 107.2,28.723 | side 107.2,0 0,0 x | side 107.2,28.723 107.2,0 28.7 | ang 0,0 107.2,0 107.2,28.723 15°]]",
+       "c": ""
+      },
+      {
+       "w": "$107.1\\ldots - 80 = 27.2$ m",
+       "r": "Subtract the first distance.",
+       "m": "A1"
+      },
+      {
+       "k": "A smaller angle needs a longer distance for the same height, so the answer is positive."
+      }
+     ],
+     "ans": "At least $27.2$ m farther"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    2,
+    3,
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "t4-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A regular octagon",
+   "stem": "A pool has the shape of a regular octagon with sides of $5$ m.\n\n[[geo auto | poly -2.5,-6.036 2.5,-6.036 6.036,-2.5 6.036,2.5 2.5,6.036 -2.5,6.036 -6.036,2.5 -6.036,-2.5 | side 2.5,-6.036 -2.5,-6.036 5 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the area of the pool.",
+     "sol": [
+      {
+       "p": "Lines from the center cut the octagon into $8$ equal isosceles triangles. Find the height of one of them."
+      },
+      {
+       "w": "Central angle $\\dfrac{360^\\circ}{8} = 45^\\circ$, so half of it is $22.5^\\circ$",
+       "r": "Divide the full turn by the number of sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Central angle of a regular polygon",
+         "central angle $= \\dfrac{360^\\circ}{n}$",
+         "$n = 8$"
+        ],
+        [
+         "Isosceles triangle altitude",
+         "the altitude to the base bisects the base and the top angle",
+         "it cuts the angle and the side in half"
+        ]
+       ],
+       "y": "The $n$ equal triangles meet at the center, and together their angles there make one full turn.\nThe altitude makes two right triangles with equal hypotenuses and a shared leg, so the two halves are congruent."
+      },
+      {
+       "w": "$a = \\dfrac{2.5}{\\tan 22.5^\\circ} = 6.035\\ldots$",
+       "r": "Let $a$ be the distance from the center to a side. Half the side is $2.5$ m.",
+       "m": "A1",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "$\\theta = 22.5^\\circ$, opposite $2.5$, adjacent $a$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "f": "[[geo auto | poly -2.5,-6.036 2.5,-6.036 6.036,-2.5 6.036,2.5 2.5,6.036 -2.5,6.036 -6.036,2.5 -6.036,-2.5 | part 0,0 -2.5,-6.036 2.5,-6.036 | dash 0,0 0,-6.036 | tag 0,-3.4 e a | side 2.5,-6.036 -2.5,-6.036 5]]",
+       "c": ""
+      },
+      {
+       "w": "$8 \\times \\dfrac12 \\times 5 \\times 6.035\\ldots = 121$ m$^2$ $(120.7\\ldots)$",
+       "r": "Find the area of one triangle and multiply by $8$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "$b = 5$, $h = 6.035\\ldots$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
+      },
+      {
+       "k": "The pool fits in a square with sides of about $12.1$ m, which has area $146$ m$^2$, so $121$ is reasonable."
+      }
+     ],
+     "ans": "$121$ m$^2$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "A vertical pole stands at the center of the pool. From the middle of one side, the angle of elevation of its top is $28^\\circ$. Find the height of the pole above the level of the ground.",
+     "sol": [
+      {
+       "p": "The pole and the line from the center to the middle of a side meet at a right angle. That line can be found from the octagon."
+      },
+      {
+       "w": "Distance from the middle of a side to the center: $\\dfrac{2.5}{\\tan 22.5^\\circ} = 6.035\\ldots$ m",
+       "r": "Use half a side, $2.5$ m, and half of the central angle, $22.5^\\circ$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "$\\theta = 22.5^\\circ$, opposite $2.5$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "w": "$\\tan 28^\\circ = \\dfrac{p}{6.035\\ldots}$",
+       "r": "Let $p$ be the height of the pole.",
+       "m": "M1",
+       "rules": [
+        [
+         "Tangent ratio",
+         "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
+         "$\\theta = 28^\\circ$, adjacent $6.035\\ldots$"
+        ]
+       ],
+       "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
+      },
+      {
+       "f": "[[geo auto | poly 0,0 6.036,0 6.036,3.209 | rt 6.036,0 0,0 6.036,3.209 | side 6.036,0 0,0 6.04 | side 6.036,3.209 6.036,0 p | ang 0,0 6.036,0 6.036,3.209 28°]]",
+       "c": ""
+      },
+      {
+       "w": "$p = 6.035\\ldots \\times \\tan 28^\\circ = 3.21$ m $(3.209\\ldots)$",
+       "r": "Multiply both sides by the distance.",
+       "m": "A1"
+      },
+      {
+       "k": "The angle is well below $45^\\circ$, so the pole should be much shorter than $6$ m."
+      }
+     ],
+     "ans": "$3.21$ m"
     }
    ],
    "marks": 6,

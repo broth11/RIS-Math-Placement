@@ -11365,15 +11365,16 @@ window.UNITS.u2={
  ],
  "set": [
   {
-   "id": "u2-s-m1",
+   "id": "u2-a-s-m1",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Which is equal to $(2x - 1)^2 - (x^2 - 4x)$?",
    "opts": [
     {
-     "t": "$3x^2 + 1$",
-     "fb": "Expanding gives $4x^2 - 4x + 1$, and subtracting $x^2 - 4x$ removes the $x$-terms.",
-     "ok": true
+     "t": "$3x^2 - 8x + 1$",
+     "fb": "Subtracting $-4x$ adds $4x$.",
+     "ok": false,
+     "y": "Removed the brackets without changing the sign of the second $-4x$."
     },
     {
      "t": "$3x^2 - 1$",
@@ -11382,10 +11383,9 @@ window.UNITS.u2={
      "y": "Took $(-1)^2$ to be $-1$."
     },
     {
-     "t": "$3x^2 - 8x + 1$",
-     "fb": "Subtracting $-4x$ adds $4x$.",
-     "ok": false,
-     "y": "Removed the brackets without changing the sign of the second $-4x$."
+     "t": "$3x^2 + 1$",
+     "fb": "Expanding gives $4x^2 - 4x + 1$, and subtracting $x^2 - 4x$ removes the $x$-terms.",
+     "ok": true
     },
     {
      "t": "$5x^2 - 8x + 1$",
@@ -11446,17 +11446,11 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m2",
+   "id": "u2-a-s-m2",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "The graph of $y = x(x - 6)$ crosses the $x$-axis at which points?",
    "opts": [
-    {
-     "t": "$x = 0$ and $x = -6$",
-     "fb": "$x - 6 = 0$ gives $+6$.",
-     "ok": false,
-     "y": "Read the sign inside the bracket as the answer."
-    },
     {
      "t": "$x = 3$",
      "fb": "That is halfway between them, where the lowest point is.",
@@ -11467,6 +11461,12 @@ window.UNITS.u2={
      "t": "$x = 0$ and $x = 6$",
      "fb": "Each factor gives one crossing.",
      "ok": true
+    },
+    {
+     "t": "$x = 0$ and $x = -6$",
+     "fb": "$x - 6 = 0$ gives $+6$.",
+     "ok": false,
+     "y": "Read the sign inside the bracket as the answer."
     },
     {
      "t": "$x = 6$ only",
@@ -11522,17 +11522,11 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m3",
+   "id": "u2-a-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which expression can be factored the furthest?",
    "opts": [
-    {
-     "t": "$x^2 - 9$",
-     "fb": "It gives two factors.",
-     "ok": false,
-     "y": "Stopped at a choice that splits only once."
-    },
     {
      "t": "$x^2 + 2x + 1$",
      "fb": "It gives a repeated factor, two in total.",
@@ -11543,6 +11537,12 @@ window.UNITS.u2={
      "t": "$x^4 - 1$",
      "fb": "It becomes $(x-1)(x+1)(x^2+1)$, which has three factors.",
      "ok": true
+    },
+    {
+     "t": "$x^2 - 9$",
+     "fb": "It gives two factors.",
+     "ok": false,
+     "y": "Stopped at a choice that splits only once."
     },
     {
      "t": "$x^2 + 4$",
@@ -11591,7 +11591,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m4",
+   "id": "u2-a-s-m4",
    "type": "mcq",
    "kind": "First step",
    "stem": "Which method is quickest for $(x - 7)^2 = 12$?",
@@ -11609,15 +11609,15 @@ window.UNITS.u2={
      "y": "Undoes a square that is ready to be rooted."
     },
     {
+     "t": "Take square roots of both sides",
+     "fb": "The square is already isolated.",
+     "ok": true
+    },
+    {
      "t": "Divide by $x$",
      "fb": "That loses structure and does not isolate $x$.",
      "ok": false,
      "y": "Spreads $x$ through both sides without isolating it."
-    },
-    {
-     "t": "Take square roots of both sides",
-     "fb": "The square is already isolated.",
-     "ok": true
     }
    ],
    "sol": [
@@ -11668,16 +11668,16 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m5",
+   "id": "u2-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "A quadratic equation has a discriminant of $-16$. What are its solutions like?",
    "opts": [
     {
-     "t": "Two real numbers",
-     "fb": "That needs a positive discriminant.",
+     "t": "Two real numbers, one negative",
+     "fb": "There are no real solutions at all.",
      "ok": false,
-     "y": "Treated a negative discriminant as a positive one."
+     "y": "Looked for a sign among real solutions that do not exist."
     },
     {
      "t": "Two complex conjugates",
@@ -11685,10 +11685,10 @@ window.UNITS.u2={
      "ok": true
     },
     {
-     "t": "Two real numbers, one negative",
-     "fb": "There are no real solutions at all.",
+     "t": "Two real numbers",
+     "fb": "That needs a positive discriminant.",
      "ok": false,
-     "y": "Looked for a sign among real solutions that do not exist."
+     "y": "Treated a negative discriminant as a positive one."
     },
     {
      "t": "One real number",
@@ -11746,11 +11746,22 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m6",
+   "id": "u2-a-s-m6",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "What is $\\sqrt{-4}\\cdot\\sqrt{-25}$?",
    "opts": [
+    {
+     "t": "$10i$",
+     "fb": "The two $i$ factors make $i^2$.",
+     "ok": false,
+     "y": "Kept only one factor of $i$."
+    },
+    {
+     "t": "$-10$",
+     "fb": "$(2i)(5i) = 10i^2 = -10$.",
+     "ok": true
+    },
     {
      "t": "$10$",
      "fb": "You cannot multiply under the roots first when both numbers are negative.",
@@ -11762,17 +11773,6 @@ window.UNITS.u2={
      "fb": "$i^2$ is a real number.",
      "ok": false,
      "y": "Forgot to replace $i^2$ by $-1$."
-    },
-    {
-     "t": "$10i$",
-     "fb": "The two $i$ factors make $i^2$.",
-     "ok": false,
-     "y": "Kept only one factor of $i$."
-    },
-    {
-     "t": "$-10$",
-     "fb": "$(2i)(5i) = 10i^2 = -10$.",
-     "ok": true
     }
    ],
    "sol": [
@@ -11818,11 +11818,17 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m7",
+   "id": "u2-a-s-m7",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Solving $\\sqrt{x + 6} = x$ by squaring gives $x = 3$ and $x = -2$. Which is correct?",
    "opts": [
+    {
+     "t": "Only $x = -2$",
+     "fb": "$x = -2$ fails the check.",
+     "ok": false,
+     "y": "Picked the candidate that makes the two sides disagree."
+    },
     {
      "t": "Only $x = 3$",
      "fb": "$x = -2$ gives $2$ on the left and $-2$ on the right.",
@@ -11839,12 +11845,6 @@ window.UNITS.u2={
      "fb": "$x = 3$ works.",
      "ok": false,
      "y": "Rejected both, although one candidate does satisfy it."
-    },
-    {
-     "t": "Only $x = -2$",
-     "fb": "$x = -2$ fails the check.",
-     "ok": false,
-     "y": "Picked the candidate that makes the two sides disagree."
     }
    ],
    "sol": [
@@ -11890,22 +11890,15 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m8",
+   "id": "u2-a-s-m8",
    "type": "mcq",
    "kind": "Definition",
    "stem": "Which is equal to $\\sqrt[3]{x}\\cdot x^{-1}$?",
    "opts": [
     {
-     "t": "$x^{4/3}$",
-     "fb": "The second exponent is negative.",
-     "ok": false,
-     "y": "Gave the second exponent the wrong sign."
-    },
-    {
-     "t": "$x^{-1/3}$",
-     "fb": "Add the exponents $\\tfrac13$ and $-1$.",
-     "ok": false,
-     "y": "Took one half of $\\tfrac23$ for the answer's sign and size."
+     "t": "$x^{-2/3}$",
+     "fb": "$\\tfrac13 - 1 = -\\tfrac23$.",
+     "ok": true
     },
     {
      "t": "$x^{-1/9}$",
@@ -11914,9 +11907,16 @@ window.UNITS.u2={
      "y": "Multiplied exponents when the powers are multiplied."
     },
     {
-     "t": "$x^{-2/3}$",
-     "fb": "$\\tfrac13 - 1 = -\\tfrac23$.",
-     "ok": true
+     "t": "$x^{-1/3}$",
+     "fb": "Add the exponents $\\tfrac13$ and $-1$.",
+     "ok": false,
+     "y": "Took one half of $\\tfrac23$ for the answer's sign and size."
+    },
+    {
+     "t": "$x^{4/3}$",
+     "fb": "The second exponent is negative.",
+     "ok": false,
+     "y": "Gave the second exponent the wrong sign."
     }
    ],
    "sol": [
@@ -11963,21 +11963,21 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m9",
+   "id": "u2-a-s-m9",
    "type": "mcq",
    "kind": "First step",
    "stem": "To solve $4^{x} = 8$, what should you write first?",
    "opts": [
     {
+     "t": "$2^{2x} = 2^3$",
+     "fb": "Both sides become powers of 2.",
+     "ok": true
+    },
+    {
      "t": "$4x = 8$",
      "fb": "That treats an exponent as a multiplier.",
      "ok": false,
      "y": "Read $4^x$ as $4$ times $x$."
-    },
-    {
-     "t": "$2^{2x} = 2^3$",
-     "fb": "Both sides become powers of 2.",
-     "ok": true
     },
     {
      "t": "$4^x = 4^2$",
@@ -12032,11 +12032,23 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-m10",
+   "id": "u2-a-s-m10",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Solving $\\dfrac{x^2}{x+2} = \\dfrac{4}{x+2}$ gives which solutions?",
    "opts": [
+    {
+     "t": "$x = -2$ only",
+     "fb": "That value must be rejected.",
+     "ok": false,
+     "y": "Kept only the barred value and dropped the good one."
+    },
+    {
+     "t": "$x = 4$",
+     "fb": "$x^2 = 4$, not $x = 4$.",
+     "ok": false,
+     "y": "Stopped at the square of the unknown."
+    },
     {
      "t": "$x = 2$ only",
      "fb": "$x = -2$ makes the denominator zero.",
@@ -12047,18 +12059,6 @@ window.UNITS.u2={
      "fb": "One of these is not allowed.",
      "ok": false,
      "y": "Kept the value that divides by zero."
-    },
-    {
-     "t": "$x = 4$",
-     "fb": "$x^2 = 4$, not $x = 4$.",
-     "ok": false,
-     "y": "Stopped at the square of the unknown."
-    },
-    {
-     "t": "$x = -2$ only",
-     "fb": "That value must be rejected.",
-     "ok": false,
-     "y": "Kept only the barred value and dropped the good one."
     }
    ],
    "sol": [
@@ -12104,7 +12104,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f1",
+   "id": "u2-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Combine polynomials",
@@ -12163,7 +12163,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f2",
+   "id": "u2-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Expand",
@@ -12226,7 +12226,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f3",
+   "id": "u2-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Solve with a common factor",
@@ -12292,7 +12292,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f4",
+   "id": "u2-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Solve by factoring",
@@ -12400,7 +12400,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f5",
+   "id": "u2-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Split the middle term",
@@ -12510,7 +12510,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f6",
+   "id": "u2-a-s-f6",
    "type": "frq",
    "level": "Basic",
    "title": "Square patterns",
@@ -12592,7 +12592,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f7",
+   "id": "u2-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Factor completely",
@@ -12651,7 +12651,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f8",
+   "id": "u2-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "Proportion",
@@ -12728,7 +12728,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f9",
+   "id": "u2-a-s-f9",
    "type": "frq",
    "level": "On-level",
    "title": "Complete the square",
@@ -12809,7 +12809,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f10",
+   "id": "u2-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "Quadratic formula",
@@ -12869,7 +12869,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f11",
+   "id": "u2-a-s-f11",
    "type": "frq",
    "level": "On-level",
    "title": "Complex arithmetic",
@@ -12936,7 +12936,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f12",
+   "id": "u2-a-s-f12",
    "type": "frq",
    "level": "On-level",
    "title": "Complex solutions",
@@ -13062,7 +13062,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f13",
+   "id": "u2-a-s-f13",
    "type": "frq",
    "level": "Advanced",
    "title": "Root equation",
@@ -13143,7 +13143,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f14",
+   "id": "u2-a-s-f14",
    "type": "frq",
    "level": "On-level",
    "title": "Exponent rules",
@@ -13215,7 +13215,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f15",
+   "id": "u2-a-s-f15",
    "type": "frq",
    "level": "On-level",
    "title": "Rational exponents",
@@ -13282,7 +13282,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f16",
+   "id": "u2-a-s-f16",
    "type": "frq",
    "level": "Advanced",
    "title": "Exponential equation",
@@ -13351,7 +13351,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f17",
+   "id": "u2-a-s-f17",
    "type": "frq",
    "level": "Multistage",
    "title": "A garden path",
@@ -13516,7 +13516,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f18",
+   "id": "u2-a-s-f18",
    "type": "frq",
    "level": "Multistage",
    "title": "A fountain",
@@ -13756,7 +13756,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f19",
+   "id": "u2-a-s-f19",
    "type": "frq",
    "level": "Multistage",
    "title": "Real or not",
@@ -13975,7 +13975,7 @@ window.UNITS.u2={
    "calc": false
   },
   {
-   "id": "u2-s-f20",
+   "id": "u2-a-s-f20",
    "type": "frq",
    "level": "Multistage",
    "title": "A growing colony",
@@ -14147,6 +14147,2465 @@ window.UNITS.u2={
       }
      ],
      "ans": "After $12$ hours"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    14,
+    15,
+    16
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "u2-b-s-m1",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which is equal to $(3x - 2)(3x + 2) - 9x^2$?",
+   "opts": [
+    {
+     "t": "$-4$",
+     "fb": "The terms with $x^2$ cancel.",
+     "ok": true
+    },
+    {
+     "t": "$4$",
+     "fb": "What is $-2 \\times 2$?",
+     "ok": false,
+     "y": "Lost the minus sign in the product $-2 \\times 2$."
+    },
+    {
+     "t": "$-12x - 4$",
+     "fb": "Add the two middle terms, $6x$ and $-6x$.",
+     "ok": false,
+     "y": "Treated the product as the square $(3x - 2)^2$, or did not cancel the middle terms."
+    },
+    {
+     "t": "$-6x^2 - 4$",
+     "fb": "What is $3x \\times 3x$?",
+     "ok": false,
+     "y": "Wrote $3x \\times 3x = 3x^2$. The $3$ is multiplied too."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The two brackets differ only in one sign. That is a special product, with no middle term."
+    },
+    {
+     "w": "$(3x - 2)(3x + 2) = 9x^2 - 4$",
+     "r": "Square both terms and subtract.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = 3x$, $b = 2$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "w": "$9x^2 - 4 - 9x^2 = -4$",
+     "r": "Subtract $9x^2$.",
+     "rules": [
+      [
+       "Like terms",
+       "$px^n + qx^n = (p + q)x^n$",
+       "$9x^2 - 9x^2 = 0$"
+      ]
+     ],
+     "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+    },
+    {
+     "k": "Choose any value, such as $x = 1$. Then $1 \\times 5 - 9$ is $-4$, with no $x$ left in the answer."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The parabola is the graph of one of these equations. Which one?\n\n[[plot -4 7 -14 6 | noyt | fn (x+2)(x-5) | @ -2,0 5,0]]",
+   "opts": [
+    {
+     "t": "$y = (x - 2)(x + 5)$",
+     "fb": "Where is $x - 2$ equal to $0$?",
+     "ok": false,
+     "y": "Copied the signs of the intercepts into the factors. This graph crosses at $2$ and $-5$."
+    },
+    {
+     "t": "$y = (x + 2)(x - 5)$",
+     "fb": "The product is $0$ at $x = -2$ and at $x = 5$.",
+     "ok": true
+    },
+    {
+     "t": "$y = x(x - 5)$",
+     "fb": "Where does this graph cross the axis?",
+     "ok": false,
+     "y": "This graph crosses at $0$ and $5$."
+    },
+    {
+     "t": "$y = (x + 2)(x + 5)$",
+     "fb": "Which value of $x$ makes $x + 5$ equal to $0$?",
+     "ok": false,
+     "y": "Used the right factor for $-2$, but the wrong sign for $5$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "A product is $0$ when one factor is $0$. So each intercept belongs to one factor."
+    },
+    {
+     "w": "$x = -2$ gives the factor $x + 2$, and $x = 5$ gives the factor $x - 5$",
+     "r": "Move the number to the other side, so its sign changes.",
+     "rules": [
+      [
+       "Zero product property",
+       "if $pq = 0$, then $p = 0$ or $q = 0$",
+       "$x + 2 = 0$ or $x - 5 = 0$"
+      ]
+     ],
+     "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+    },
+    {
+     "k": "At $x = 0$ the right equation gives $2 \\times (-5) = -10$, and the graph is below the axis there."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m3",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which is **not** a factor of $x^4 - 81$?",
+   "opts": [
+    {
+     "t": "$x + 9$",
+     "fb": "At $x = -9$ the expression is $6561 - 81$, not $0$.",
+     "ok": true
+    },
+    {
+     "t": "$x + 3$",
+     "fb": "Factor $x^2 - 9$ once more.",
+     "ok": false,
+     "y": "Stopped after the first step and did not split $x^2 - 9$."
+    },
+    {
+     "t": "$x - 3$",
+     "fb": "What is $3^4 - 81$?",
+     "ok": false,
+     "y": "$x^2 - 9$ splits again, and $x - 3$ is one of its factors."
+    },
+    {
+     "t": "$x^2 + 9$",
+     "fb": "What is $(x^2 - 9)(x^2 + 9)$?",
+     "ok": false,
+     "y": "This factor cannot be split further, but it is still a factor."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Factor completely first. Then compare the list of factors with the options."
+    },
+    {
+     "w": "$x^4 - 81 = (x^2 - 9)(x^2 + 9)$",
+     "r": "Both terms are squares: $(x^2)^2$ and $9^2$.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = x^2$, $b = 9$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "w": "$= (x - 3)(x + 3)(x^2 + 9)$",
+     "r": "Split $x^2 - 9$ again.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = x$, $b = 3$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "k": "The number $9$ appears in $x^2 + 9$, but $x + 9$ is not on the list."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6,
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which equation has the same solutions as $x^2 - 6x + 4 = 0$?",
+   "opts": [
+    {
+     "t": "$(x - 3)^2 = 5$",
+     "fb": "Add $9$ to both sides of $x^2 - 6x = -4$.",
+     "ok": true
+    },
+    {
+     "t": "$(x - 3)^2 = -4$",
+     "fb": "What did you add to the left side?",
+     "ok": false,
+     "y": "Added $9$ only on the left side."
+    },
+    {
+     "t": "$(x - 3)^2 = 13$",
+     "fb": "Which sign does the $4$ have after it moves?",
+     "ok": false,
+     "y": "Added $9$ to $4$ instead of $-4$."
+    },
+    {
+     "t": "$(x - 6)^2 = 32$",
+     "fb": "Which number is half of $6$?",
+     "ok": false,
+     "y": "Used the whole coefficient $6$ instead of half of it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The options are written as squares. Build a square on the left side and keep the equation balanced."
+    },
+    {
+     "w": "$x^2 - 6x = -4$",
+     "r": "Subtract $4$ from both sides."
+    },
+    {
+     "w": "$x^2 - 6x + 9 = 5$, so $(x - 3)^2 = 5$",
+     "r": "Add $9$ to both sides.",
+     "rules": [
+      [
+       "Completing the square",
+       "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+       "half of $-6$ is $-3$, and $(-3)^2 = 9$"
+      ]
+     ],
+     "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+    },
+    {
+     "k": "Expand the answer: $x^2 - 6x + 9 = 5$ gives $x^2 - 6x + 4 = 0$ again."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    9,
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m5",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "The graph of $y = x^2 - 2x + 4$ is shown. What are the solutions of $x^2 - 2x + 4 = 0$ like?\n\n[[plot -3 5 -2 10 | fn x^2-2x+4]]",
+   "opts": [
+    {
+     "t": "One real solution",
+     "fb": "Does the graph touch the $x$-axis?",
+     "ok": false,
+     "y": "The graph has one lowest point, but it is above the axis."
+    },
+    {
+     "t": "Two real solutions",
+     "fb": "How many times does the graph cross the $x$-axis?",
+     "ok": false,
+     "y": "Counted a squared term as two crossings. This graph has none."
+    },
+    {
+     "t": "Two complex conjugates",
+     "fb": "The graph never meets the $x$-axis, so the discriminant is negative.",
+     "ok": true
+    },
+    {
+     "t": "There are no solutions of any kind",
+     "fb": "Is $\\sqrt{-12}$ a number in this unit?",
+     "ok": false,
+     "y": "There are no **real** solutions, but there are two complex ones."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Real solutions are the places where the graph meets the $x$-axis. Look first, then confirm with the discriminant."
+    },
+    {
+     "w": "The graph stays above the $x$-axis, so there are no real solutions",
+     "r": "Its lowest point is $(1, 3)$."
+    },
+    {
+     "w": "$(-2)^2 - 4(1)(4) = -12$",
+     "r": "This is the discriminant. It is negative, so the solutions contain $i$.",
+     "rules": [
+      [
+       "Discriminant test",
+       "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+       "$a = 1$, $b = -2$, $c = 4$"
+      ]
+     ],
+     "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+    },
+    {
+     "k": "The formula gives $\\dfrac{2 \\pm \\sqrt{-12}}{2} = 1 \\pm \\sqrt3\\,i$, a conjugate pair."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10,
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m6",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "What is $\\sqrt{-9} + \\sqrt{-16}$?",
+   "opts": [
+    {
+     "t": "$-12$",
+     "fb": "Is this a sum or a product?",
+     "ok": false,
+     "y": "Multiplied: $3i \\times 4i = 12i^2$."
+    },
+    {
+     "t": "$-7$",
+     "fb": "What is $\\sqrt{-9}$ in terms of $i$?",
+     "ok": false,
+     "y": "Took the minus sign out of the root. $\\sqrt{-9}$ is $3i$, not $-3$."
+    },
+    {
+     "t": "$7i$",
+     "fb": "$3i + 4i = 7i$.",
+     "ok": true
+    },
+    {
+     "t": "$5i$",
+     "fb": "Can you add the numbers under two roots?",
+     "ok": false,
+     "y": "Added first and used $\\sqrt{-25}$. Roots cannot be added like that."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Write each root with $i$ before doing anything else. Then the terms can be combined."
+    },
+    {
+     "w": "$\\sqrt{-9} = 3i$ and $\\sqrt{-16} = 4i$",
+     "r": "Take out $\\sqrt{-1} = i$ from each root.",
+     "rules": [
+      [
+       "Roots of a negative number",
+       "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+       "$k = 9$ and $k = 16$"
+      ]
+     ],
+     "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+    },
+    {
+     "w": "$3i + 4i = 7i$",
+     "r": "Add the like terms.",
+     "rules": [
+      [
+       "Like terms",
+       "$px^n + qx^n = (p + q)x^n$",
+       "both are multiples of $i$"
+      ]
+     ],
+     "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+    },
+    {
+     "k": "The square of $7i$ is $-49$, not $-25$, so the answer is different from $\\sqrt{-25}$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m7",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A student squares $\\sqrt{x + 5} = x - 1$ and gets $x = 4$ or $x = -1$. Why must $x = -1$ be rejected?",
+   "opts": [
+    {
+     "t": "The left side is $2$ and the right side is $-2$",
+     "fb": "A square root is never negative.",
+     "ok": true
+    },
+    {
+     "t": "It does not solve $x^2 - 3x - 4 = 0$",
+     "fb": "Put $x = -1$ into this equation.",
+     "ok": false,
+     "y": "It does: $1 + 3 - 4 = 0$. The false answer appears when both sides are squared."
+    },
+    {
+     "t": "The number under the root is negative",
+     "fb": "What is $-1 + 5$?",
+     "ok": false,
+     "y": "The number under the root is $4$, which is fine."
+    },
+    {
+     "t": "A solution of a root equation cannot be negative",
+     "fb": "Must $x$ be positive, or must the root be?",
+     "ok": false,
+     "y": "Some root equations have negative solutions. Each answer must be tested."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Put $x = -1$ into the first equation, before the squaring. Work out each side on its own."
+    },
+    {
+     "w": "Left: $\\sqrt{-1 + 5} = 2$. Right: $-1 - 1 = -2$",
+     "r": "The two sides are opposites."
+    },
+    {
+     "w": "$2 \\ne -2$, so $x = -1$ is extraneous",
+     "r": "Squaring hides the difference, because $2^2 = (-2)^2$.",
+     "rules": [
+      [
+       "Squaring both sides",
+       "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+       "$A = 2$, $B = -2$"
+      ]
+     ],
+     "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+    },
+    {
+     "k": "$x = 4$ gives $\\sqrt9 = 3$ and $4 - 1 = 3$, so it is a real solution."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m8",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which is **not** equal to $16^{3/4}$?",
+   "opts": [
+    {
+     "t": "$2^3$",
+     "fb": "What is $\\sqrt[4]{16}$?",
+     "ok": false,
+     "y": "This is correct, because $2^4 = 16$."
+    },
+    {
+     "t": "$\\sqrt[4]{16^3}$",
+     "fb": "Can the power be done before the root?",
+     "ok": false,
+     "y": "The order of the root and the power does not matter."
+    },
+    {
+     "t": "$\\left(\\sqrt[4]{16}\\right)^3$",
+     "fb": "What does the bottom of the exponent tell you to do?",
+     "ok": false,
+     "y": "This is the easiest way: the root first, then the power."
+    },
+    {
+     "t": "$\\dfrac{16^3}{4}$",
+     "fb": "The $4$ in the exponent is a root, not a division.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the value of $16^{3/4}$ first. Then work out the options and look for a different number."
+    },
+    {
+     "w": "$16^{3/4} = \\left(\\sqrt[4]{16}\\right)^3 = 2^3 = 8$",
+     "r": "The bottom of the exponent is the root, and the top is the power.",
+     "rules": [
+      [
+       "Rational exponent",
+       "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+       "$a = 16$, $m = 3$, $n = 4$"
+      ]
+     ],
+     "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+    },
+    {
+     "w": "$\\dfrac{16^3}{4} = \\dfrac{4096}{4} = 1024$",
+     "r": "This is not $8$."
+    },
+    {
+     "k": "$\\sqrt[4]{4096} = 8$, because $8^4 = 4096$. So the third option is also $8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    14,
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m9",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "What is the solution of $9^x = \\dfrac{1}{3}$?",
+   "opts": [
+    {
+     "t": "$x = -2$",
+     "fb": "Is it $2x = -1$ or $x = -1 \\times 2$?",
+     "ok": false,
+     "y": "Multiplied by $2$ instead of dividing."
+    },
+    {
+     "t": "$x = -\\tfrac12$",
+     "fb": "$3^{2x} = 3^{-1}$, so $2x = -1$.",
+     "ok": true
+    },
+    {
+     "t": "$x = \\tfrac12$",
+     "fb": "Is $9^{1/2}$ equal to $3$ or to $\\tfrac13$?",
+     "ok": false,
+     "y": "Forgot the minus sign. $9^{1/2} = 3$."
+    },
+    {
+     "t": "$x = \\tfrac{1}{27}$",
+     "fb": "Is $9^x$ a product or a power?",
+     "ok": false,
+     "y": "Divided $\\tfrac13$ by $9$, as if the equation were $9x = \\tfrac13$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Both $9$ and $\\tfrac13$ are powers of the same small number. Rewrite both sides with it."
+    },
+    {
+     "w": "$9^x = 3^{2x}$ and $\\dfrac13 = 3^{-1}$",
+     "r": "Use the base $3$ on both sides.",
+     "rules": [
+      [
+       "Power of a power",
+       "$(a^m)^n = a^{mn}$",
+       "$9 = 3^2$"
+      ],
+      [
+       "Negative exponent",
+       "$a^{-n} = \\dfrac{1}{a^n}$",
+       "$a = 3$, $n = 1$"
+      ]
+     ],
+     "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nEach step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+    },
+    {
+     "w": "$2x = -1$, so $x = -\\dfrac12$",
+     "r": "Set the exponents equal and divide by $2$.",
+     "rules": [
+      [
+       "Matching exponents",
+       "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+       "base $3$"
+      ]
+     ],
+     "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+    },
+    {
+     "k": "A power of $\\tfrac12$ is a square root, and the minus sign turns it over: the root of $9$ is $3$, which becomes $\\tfrac13$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-m10",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "What is the solution of $\\dfrac{x}{x - 3} = \\dfrac{3}{x - 3}$?",
+   "opts": [
+    {
+     "t": "$x = 0$",
+     "fb": "What are the two sides at $x = 0$?",
+     "ok": false,
+     "y": "At $x = 0$ the left side is $0$ and the right side is $-1$."
+    },
+    {
+     "t": "There is no solution",
+     "fb": "The only candidate, $x = 3$, makes both denominators $0$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 3$",
+     "fb": "Put $x = 3$ into a denominator.",
+     "ok": false,
+     "y": "Set the tops equal but did not test the answer."
+    },
+    {
+     "t": "Every real number",
+     "fb": "Are the two sides equal at $x = 6$?",
+     "ok": false,
+     "y": "At $x = 6$ the sides are $2$ and $1$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Write down the value that is not allowed before you solve. Then solve and compare."
+    },
+    {
+     "w": "$x \\ne 3$",
+     "r": "The denominators would be $0$.",
+     "rules": [
+      [
+       "Excluded values",
+       "a denominator can never be $0$",
+       "$x - 3 \\ne 0$"
+      ]
+     ],
+     "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+    },
+    {
+     "w": "Equal bottoms need equal tops: $x = 3$",
+     "r": "This is the value that is not allowed, so nothing is left."
+    },
+    {
+     "k": "Subtracting gives $\\dfrac{x - 3}{x - 3} = 0$. But this fraction is $1$ whenever it exists."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "The missing polynomial",
+   "stem": "When $x^2 - 4x + 1$ is added to a polynomial, the sum is $3x^3 - 2x^2 + 5$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the polynomial.",
+     "sol": [
+      {
+       "p": "The sum and one part are known. Subtract to find the other part, and keep a bracket around it."
+      },
+      {
+       "w": "$(3x^3 - 2x^2 + 5) - (x^2 - 4x + 1)$",
+       "r": "Subtract the known part from the sum.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x^3 - 2x^2 + 5 - x^2 + 4x - 1$",
+       "r": "Change every sign in the second bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-1$ multiplies all three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$3x^3 - 3x^2 + 4x + 4$",
+       "r": "Combine the like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$-2x^2 - x^2$ and $5 - 1$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Add back: $x^2 - 3x^2 = -2x^2$, $-4x + 4x = 0$ and $1 + 4 = 5$."
+      }
+     ],
+     "ans": "$3x^3 - 3x^2 + 4x + 4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Area of a triangle",
+   "stem": "The base of a triangle is $(4x + 2)$ cm and its height is $(3x - 1)$ cm.\n\n[[geo auto 230 150 | poly 0,0 10,0 6.5,5 | dash 6.5,5 6.5,0 | rt 6.5,0 6.5,5 10,0 | side 10,0 0,0 4x + 2 | tag 6.5,2 w 3x − 1]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write the area as a polynomial in standard form.",
+     "sol": [
+      {
+       "p": "Use the half before you multiply. It goes into $4x + 2$ exactly and keeps the numbers small."
+      },
+      {
+       "w": "$\\dfrac12(4x + 2)(3x - 1) = (2x + 1)(3x - 1)$",
+       "r": "Take half of the base.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "$b = 4x + 2$, $h = 3x - 1$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
+      },
+      {
+       "w": "$6x^2 - 2x + 3x - 1$",
+       "r": "Multiply each term by each term.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2x$ and $1$ each multiply $3x - 1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$6x^2 + x - 1$ cm²",
+       "r": "Combine the like terms.",
+       "m": "A1"
+      },
+      {
+       "k": "For $x = 2$ the base is $10$ and the height is $5$, so the area is $25$. And $24 + 2 - 1 = 25$."
+      }
+     ],
+     "ans": "$6x^2 + x - 1$ cm²"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Area equals perimeter",
+   "stem": "The number of square centimeters in the area of a square is equal to the number of centimeters in its perimeter. Its side is $s$ cm.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write an equation and find $s$.",
+     "sol": [
+      {
+       "p": "Write both quantities in terms of $s$. Do not divide by $s$: bring everything to one side and factor."
+      },
+      {
+       "w": "$s^2 = 4s$, so $s^2 - 4s = 0$",
+       "r": "The area is $s^2$ and the perimeter is $4s$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square",
+         "$P = 4s$ and $A = s^2$",
+         "area $s^2$, perimeter $4s$"
+        ]
+       ],
+       "y": "A square has four equal sides, and its inside fills with $s$ rows of $s$ unit squares."
+      },
+      {
+       "w": "$s(s - 4) = 0$, so $s = 0$ or $s = 4$",
+       "r": "Take out the common factor $s$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$s = 0$ or $s - 4 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$s = 4$",
+       "r": "Reject $0$, because a side has a positive length.",
+       "m": "A1"
+      },
+      {
+       "k": "A square of side $4$ cm has the area $16$ cm² and the perimeter $16$ cm."
+      }
+     ],
+     "ans": "$s = 4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two numbers",
+   "stem": "One number is $5$ more than another number. Their product is $36$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find all possible pairs of numbers.",
+     "sol": [
+      {
+       "p": "Call the smaller number $n$. The product gives a quadratic, so expect two pairs."
+      },
+      {
+       "w": "$n(n + 5) = 36$, so $n^2 + 5n - 36 = 0$",
+       "r": "Let $n$ be the smaller number. Expand and subtract $36$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(n + 9)(n - 4) = 0$, so $n = -9$ or $n = 4$",
+       "r": "Find two numbers with the product $-36$ and the sum $5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-36$, sum $5$"
+        ],
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$n + 9 = 0$ or $n - 4 = 0$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nTwo numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$4$ and $9$, or $-9$ and $-4$",
+       "r": "Add $5$ to each value of $n$.",
+       "m": "A1"
+      },
+      {
+       "k": "$4 \\times 9 = 36$ and $(-9) \\times (-4) = 36$. In both pairs the difference is $5$."
+      }
+     ],
+     "ans": "$4$ and $9$, or $-9$ and $-4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A rectangle with a known area",
+   "stem": "A rectangle has sides $(2x + 1)$ cm and $(x + 3)$ cm. Its area is $42$ cm².\n\n[[geo auto 210 140 | poly 0,0 8,0 8,5 0,5 | side 8,0 0,0 2x + 1 | side 8,5 8,0 x + 3 | name 4,2.5 42 cm²]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "p": "Write the area as a product, then bring it to the form $ax^2 + bx + c = 0$ so that it can be factored."
+      },
+      {
+       "w": "$(2x + 1)(x + 3) = 42$",
+       "r": "Multiply the sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 2x + 1$, $w = x + 3$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$2x^2 + 7x - 39 = 0$",
+       "r": "Expand to $2x^2 + 7x + 3$, then subtract $42$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2x$ and $1$ each multiply $x + 3$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$(2x + 13)(x - 3) = 0$",
+       "r": "Split $7x$ into $13x - 6x$ and factor by grouping.",
+       "m": "M1",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "product $-78$, sum $7$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Reject $x = -\\tfrac{13}{2}$, because the sides would be negative.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$2x + 13 = 0$ or $x - 3 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "For $x = 3$ the sides are $7$ cm and $6$ cm, and $7 \\times 6 = 42$."
+      }
+     ],
+     "ans": "$x = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f6",
+   "type": "frq",
+   "level": "Basic",
+   "title": "See the squares",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "The area of a square is $9x^2 + 30x + 25$, where $x > 0$. Find the length of its side.",
+     "sol": [
+      {
+       "p": "The area of a square is a side times itself. So look for a perfect square trinomial."
+      },
+      {
+       "w": "$9x^2 = (3x)^2$, $25 = 5^2$ and $2(3x)(5) = 30x$",
+       "r": "The first and last terms are squares, and the middle term fits.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 3x$, $b = 5$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$(3x + 5)^2$, so the side is $3x + 5$",
+       "r": "Take the square root of the area.",
+       "m": "A1"
+      },
+      {
+       "k": "For $x = 1$ the area is $64$ and the side is $8$."
+      }
+     ],
+     "ans": "$3x + 5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Factor $1 - 36x^2$.",
+     "sol": [
+      {
+       "p": "There are only two terms, with a minus between them. Check whether both are squares."
+      },
+      {
+       "w": "$1^2 - (6x)^2$",
+       "r": "Write each term as a square.",
+       "m": "M1"
+      },
+      {
+       "w": "$(1 - 6x)(1 + 6x)$",
+       "r": "Write one factor with minus and one with plus.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 1$, $b = 6x$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "At $x = 1$ the factors are $-5$ and $7$. Their product, $-35$, is also $1 - 36$."
+      }
+     ],
+     "ans": "$(1 - 6x)(1 + 6x)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A cubic equation",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $3x^3 + 3x^2 = 18x$.",
+     "sol": [
+      {
+       "p": "Bring every term to one side. Then every term has a common factor, and what is left is a quadratic."
+      },
+      {
+       "w": "$3x^3 + 3x^2 - 18x = 0$",
+       "r": "Subtract $18x$. Do not divide by $x$, because that loses a solution.",
+       "m": "M1"
+      },
+      {
+       "w": "$3x(x^2 + x - 6) = 0$",
+       "r": "Take out $3x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$3x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$3x(x + 3)(x - 2) = 0$",
+       "r": "Find two numbers with the product $-6$ and the sum $1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-6$, sum $1$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 0$, $x = -3$ or $x = 2$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "three factors"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = 2$ both sides are $36$. At $x = -3$ both are $-54$, and at $0$ both are $0$."
+      }
+     ],
+     "ans": "$x = 0$, $x = -3$ or $x = 2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Similar rectangles",
+   "stem": "The two rectangles are similar. The sides $3$ and $x$ of the small one match the sides $x$ and $x + 6$ of the large one. All lengths are in centimeters.\n\n[[geo auto 330 130 | poly 0,0 6,0 6,3 0,3 | poly 10,0 22,0 22,6 10,6 | side 6,0 0,0 x | side 0,3 0,0 3 | side 22,0 10,0 x + 6 | side 22,6 22,0 x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "p": "Matching sides of similar shapes have equal ratios. The unknown is in both ratios, so a quadratic follows."
+      },
+      {
+       "w": "$\\dfrac{3}{x} = \\dfrac{x}{x + 6}$",
+       "r": "Write short side over long side for each rectangle.",
+       "m": "M1",
+       "rules": [
+        [
+         "Similar figures",
+         "matching angles are equal, and matching sides have one common ratio",
+         "$3$ matches $x$, and $x$ matches $x + 6$"
+        ]
+       ],
+       "y": "One figure is an enlargement of the other, so the same scale factor works on every side."
+      },
+      {
+       "w": "$x^2 = 3(x + 6)$",
+       "r": "Cross multiply.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$\\tfrac{3}{x}$ and $\\tfrac{x}{x + 6}$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
+      },
+      {
+       "w": "$x^2 - 3x - 18 = 0$, so $(x - 6)(x + 3) = 0$",
+       "r": "Expand, bring every term to one side, and factor.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-18$, sum $-3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 6$",
+       "r": "Reject $x = -3$, because a length is positive.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 6 = 0$ or $x + 3 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "The rectangles are $3$ by $6$ and $6$ by $12$. The large one is twice as large."
+      }
+     ],
+     "ans": "$x = 6$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f9",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Exact intercepts",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find the exact $x$-intercepts of $y = 3x^2 - 12x - 9$ by completing the square.",
+     "sol": [
+      {
+       "p": "At an $x$-intercept $y$ is $0$. The coefficient of $x^2$ is not $1$, so divide first, then build a square."
+      },
+      {
+       "w": "$x^2 - 4x - 3 = 0$, so $x^2 - 4x = 3$",
+       "r": "Set $y = 0$, divide every term by $3$, then add $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$y = 0$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "w": "$(x - 2)^2 = 7$",
+       "r": "Add $4$ to both sides and write the left side as a square.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "half of $-4$ is $-2$, and $(-2)^2 = 4$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "w": "$x - 2 = \\pm\\sqrt{7}$",
+       "r": "Take both square roots.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 2 \\pm \\sqrt{7}$",
+       "r": "Add $2$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -3 7 -25 20 | noyt | fn 3x^2-12x-9 | pt -0.646,0 ne −0.646 | pt 4.646,0 nw 4.65]]",
+       "c": ""
+      },
+      {
+       "k": "The two intercepts add to $4$, so their middle is $2$, the axis of symmetry. The graph shows the same."
+      }
+     ],
+     "ans": "$x = 2 \\pm \\sqrt{7}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Clear the fractions, then use the formula",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $\\dfrac{x^2}{2} - \\dfrac{2x + 1}{3} = 1$. Give exact answers in simplest form.",
+     "sol": [
+      {
+       "p": "The formula needs $0$ on one side, and it is easier without fractions. Clear them first."
+      },
+      {
+       "w": "$3x^2 - 2(2x + 1) = 6$, so $3x^2 - 4x - 8 = 0$",
+       "r": "Multiply every term by $6$, expand, and subtract $6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "$2$ and $3$ both divide $6$"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+      },
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(3)(-8)}}{2(3)}$",
+       "r": "Put the numbers into the formula.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 3$, $b = -4$, $c = -8$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{112}}{6}$",
+       "r": "Work out $16 + 96 = 112$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = \\dfrac{2 \\pm 2\\sqrt{7}}{3}$",
+       "r": "Use $\\sqrt{112} = 4\\sqrt{7}$ and divide every term by $2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$112 = 16 \\times 7$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "The solutions are about $2.43$ and $-1.10$. For the first, $2.953 - 1.954$ is about $1$, as it should be."
+      }
+     ],
+     "ans": "$x = \\dfrac{2 \\pm 2\\sqrt{7}}{3}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A complex number in an expression",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the value of $z^2 - 8z$ when $z = 4 - i$.",
+     "sol": [
+      {
+       "p": "Work out the two parts one at a time. Replace $i^2$ as soon as it appears."
+      },
+      {
+       "w": "$z^2 = 16 - 8i + i^2 = 15 - 8i$",
+       "r": "Square the bracket and use $i^2 = -1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 4$, $b = i$"
+        ],
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$.\nThe number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "$8z = 32 - 8i$",
+       "r": "Multiply both terms by $8$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$8$ multiplies $4$ and $-i$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$15 - 8i - 32 + 8i = -17$",
+       "r": "Subtract. The terms with $i$ cancel.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$-8i + 8i = 0$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Factor instead: $z(z - 8)$ is $(4 - i)(-4 - i)$. The terms with $i$ cancel, and $-16 + i^2$ is $-17$."
+      }
+     ],
+     "ans": "$-17$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f12",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Do the graphs meet?",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x^2 = 4x - 13$. What does your answer say about the graphs of $y = x^2$ and $y = 4x - 13$?",
+     "sol": [
+      {
+       "p": "Bring the equation to standard form and solve it. The kind of solutions tells whether the graphs meet."
+      },
+      {
+       "w": "$x^2 - 4x + 13 = 0$",
+       "r": "Subtract $4x$ and add $13$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = \\dfrac{4 \\pm \\sqrt{16 - 52}}{2} = \\dfrac{4 \\pm 6i}{2}$",
+       "r": "Use the formula, with $\\sqrt{-36} = 6i$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -4$, $c = 13$"
+        ],
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 36$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$.\nSquaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "w": "$x = 2 \\pm 3i$",
+       "r": "Divide both terms by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "The solutions are not real, so the graphs never meet",
+       "r": "A meeting point needs a real $x$.",
+       "m": "R1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$x^2 = 4x - 13$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "f": "[[plot -4 7 -15 20 | fn x^2 | fn 4x-13]]",
+       "c": ""
+      },
+      {
+       "k": "The difference is $x^2 - 4x + 13 = (x - 2)^2 + 9$. So the parabola is always at least $9$ above the line."
+      }
+     ],
+     "ans": "$x = 2 \\pm 3i$; the graphs never meet"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f13",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Isolate, square, test",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x = 1 + \\sqrt{x + 11}$.",
+     "sol": [
+      {
+       "p": "If you square now, a root stays in the middle term. Get the root alone first."
+      },
+      {
+       "w": "$x - 1 = \\sqrt{x + 11}$",
+       "r": "Subtract $1$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - 2x + 1 = x + 11$",
+       "r": "Square both sides. The left side has a middle term.",
+       "m": "M1",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = x - 1$, $B = \\sqrt{x + 11}$"
+        ],
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = x$, $b = 1$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them.\nThe bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$x^2 - 3x - 10 = 0$, so $x = 5$ or $x = -2$",
+       "r": "Collect the terms and factor: $(x - 5)(x + 2) = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-10$, sum $-3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 5$ only",
+       "r": "$x = -2$ gives $1 + \\sqrt9 = 4$, not $-2$, so reject it.",
+       "m": "R1"
+      },
+      {
+       "f": "[[plot -12 10 -4 8 | fn x | fn 1+sqrt(x+11) ; -11 10 | pt 5,5 se (5, 5)]]",
+       "c": ""
+      },
+      {
+       "k": "$x = 5$ gives $1 + \\sqrt{16} = 5$."
+      }
+     ],
+     "ans": "$x = 5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f14",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the exponents",
+   "stem": "For all positive $x$ and $y$, $\\dfrac{(x^m y^2)^3}{x^4} = x^8 y^n$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $m$ and $n$.",
+     "sol": [
+      {
+       "p": "Simplify the left side with $m$ still in it. Then the exponents of $x$ must match, and so must those of $y$."
+      },
+      {
+       "w": "$\\dfrac{x^{3m} y^6}{x^4} = x^{3m - 4} y^6$",
+       "r": "Multiply the exponents in the bracket by $3$, then subtract $4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "both factors are raised to the power $3$"
+        ],
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "exponents $3m$ and $4$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\nDividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "w": "$3m - 4 = 8$, so $m = 4$",
+       "r": "Compare the exponents of $x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "base $x$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "w": "$n = 6$",
+       "r": "Compare the exponents of $y$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $m = 4$: $(x^4y^2)^3 = x^{12}y^6$, and dividing by $x^4$ leaves $x^8y^6$."
+      }
+     ],
+     "ans": "$m = 4$, $n = 6$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f15",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A product of powers",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Evaluate $27^{2/3} \\times 4^{-3/2}$ without a calculator.",
+     "sol": [
+      {
+       "p": "Take each power on its own: the root first, then the power, and a minus sign means a reciprocal."
+      },
+      {
+       "w": "$27^{2/3} = \\left(\\sqrt[3]{27}\\right)^2 = 9$",
+       "r": "Take the cube root, then square.",
+       "m": "A1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 27$, $m = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "w": "$4^{-3/2} = \\dfrac{1}{\\left(\\sqrt{4}\\right)^3} = \\dfrac18$",
+       "r": "Take the reciprocal, the square root, then the cube.",
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 4$, $n = \\tfrac32$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "w": "$9 \\times \\dfrac18 = \\dfrac98$",
+       "r": "Multiply. $9 \\times 1$ over $8$",
+       "m": "A1"
+      },
+      {
+       "k": "With prime bases: $27^{2/3} = 3^2$ and $4^{-3/2} = 2^{-3}$, so the product is $\\tfrac{3^2}{2^3}$."
+      }
+     ],
+     "ans": "$\\dfrac{9}{8}$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f16",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "A quadratic in the exponent",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $8 \\cdot 4^x = 2^{x^2}$.",
+     "sol": [
+      {
+       "p": "Every number here is a power of $2$. When both sides are single powers, the exponents give an equation."
+      },
+      {
+       "w": "$2^3 \\cdot 2^{2x} = 2^{x^2}$",
+       "r": "Write $8 = 2^3$ and $4 = 2^2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(2^2)^x = 2^{2x}$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "w": "$2^{2x + 3} = 2^{x^2}$, so $2x + 3 = x^2$",
+       "r": "Add the exponents, then set them equal.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$3 + 2x$"
+        ],
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "base $2$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "w": "$x^2 - 2x - 3 = 0$, so $(x - 3)(x + 1) = 0$",
+       "r": "Bring every term to one side and factor.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-3$, sum $-2$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 3$ or $x = -1$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 3 = 0$ or $x + 1 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "For $x = 3$ both sides are $512$. For $x = -1$ both sides are $2$."
+      }
+     ],
+     "ans": "$x = 3$ or $x = -1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    16
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f17",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Paths across a lawn",
+   "stem": "A rectangular lawn is $20$ m by $14$ m. Two straight paths of the same width, $x$ m, cross it. The rest is grass.\n\n[[geo auto 270 200 | poly 0,0 20,0 20,14 0,14 | part 7,0 9.5,0 9.5,14 7,14 | part 0,5 20,5 20,7.5 0,7.5 | side 20,0 0,0 20 m | side 20,14 20,0 14 m | tag 8.25,14 n x | tag 0,6.25 w x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write an expression for the area of the grass as a product.",
+     "sol": [
+      {
+       "p": "Push the four grass pieces together. They make one rectangle, and each path takes $x$ from one side."
+      },
+      {
+       "w": "$20 - x$ by $14 - x$",
+       "r": "The upright path makes the length $x$ shorter. The other path makes the width $x$ shorter.",
+       "m": "M1"
+      },
+      {
+       "w": "$(20 - x)(14 - x)$",
+       "r": "Multiply the two sides.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$l = 20 - x$, $w = 14 - x$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "k": "For $x = 0$ there are no paths, and the area is $20 \\times 14 = 280$ m², the whole lawn."
+      }
+     ],
+     "ans": "$(20 - x)(14 - x)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The area of the grass is $216$ m². Show that $x^2 - 34x + 64 = 0$.",
+     "sol": [
+      {
+       "p": "Set the product for the grass equal to $216$, then expand and bring every term to one side."
+      },
+      {
+       "w": "$(20 - x)(14 - x) = 280 - 34x + x^2$",
+       "r": "Multiply each term by each term.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$20$ and $-x$ each multiply $14 - x$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$280 - 34x + x^2 = 216$",
+       "r": "Set the area equal to $216$.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^2 - 34x + 64 = 0$",
+       "r": "Subtract $216$.",
+       "m": "AG"
+      },
+      {
+       "k": "For $x = 2$ the grass is $18 \\times 12 = 216$ m², and $4 - 68 + 64 = 0$."
+      }
+     ],
+     "ans": "$x^2 - 34x + 64 = 0$, as required"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find the width of the paths.",
+     "sol": [
+      {
+       "p": "Solve $x^2 - 34x + 64 = 0$. Then test the answers against the size of the lawn."
+      },
+      {
+       "h": "Method 1: Factor"
+      },
+      {
+       "w": "$(x - 2)(x - 32) = 0$, so $x = 2$ or $x = 32$",
+       "r": "Find two numbers with the product $64$ and the sum $-34$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $64$, sum $-34$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 2$ m",
+       "r": "Reject $32$, because the lawn is only $20$ m long.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Quadratic formula"
+      },
+      {
+       "w": "$x = \\dfrac{34 \\pm \\sqrt{1156 - 256}}{2} = \\dfrac{34 \\pm 30}{2}$",
+       "r": "Put the numbers into the formula.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -34$, $c = 64$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "$x = 2$ m",
+       "r": "The other value, $32$, is wider than the lawn.",
+       "m": "A1"
+      },
+      {
+       "k": "The area of grass is then $(20 - 2)(14 - 2) = 216$ m²."
+      }
+     ],
+     "ans": "$2$ m"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "The paths are $2$ m wide. Find their total area.",
+     "sol": [
+      {
+       "p": "Adding the two paths counts the square in the middle twice. The whole lawn minus the grass avoids that."
+      },
+      {
+       "w": "$280 - 18 \\times 12$",
+       "r": "Take the grass, $20 - 2$ by $14 - 2$, from the whole lawn.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "grass $18$ m by $12$ m"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$= 64$ m²",
+       "r": "Subtract $216$ from $280$.",
+       "m": "A1"
+      },
+      {
+       "k": "With the paths: $20 \\times 2 + 14 \\times 2 - 2 \\times 2 = 40 + 28 - 4 = 64$."
+      }
+     ],
+     "ans": "$64$ m²"
+    }
+   ],
+   "marks": 8,
+   "pages": [
+    2,
+    4,
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f18",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Setting a price",
+   "stem": "A shop sells a toy for $x$ dollars. Its daily profit is $P = -x^2 + 16x - 28$ dollars.\n\n[[plot 0 16 -30 45 | fn -x^2+16x-28 ; 0 16 | xl price x (dollars) | yl profit P (dollars) | noxt | noyt]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "The profit can also be written as $P = -(x - 2)(x - 14)$. At which prices is the profit zero?",
+     "sol": [
+      {
+       "p": "The product is ready. A product is $0$ only when one of its factors is $0$."
+      },
+      {
+       "w": "$-(x - 2)(x - 14) = 0$",
+       "r": "Set the profit equal to $0$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 2$ or $x = 14$ dollars",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 2 = 0$ or $x - 14 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "The numbers $-4 + 32 - 28$ add to $0$ for the price $2$, and $-196 + 224 - 28$ do so for $14$."
+      }
+     ],
+     "ans": "$2$ dollars and $14$ dollars"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Complete the square to find the greatest profit, and the price that gives it.",
+     "sol": [
+      {
+       "p": "Written with a square, the profit is a number minus a square. It is greatest when the square is $0$."
+      },
+      {
+       "w": "$P = -(x^2 - 16x) - 28$",
+       "r": "Take $-1$ out of the first two terms.",
+       "m": "M1"
+      },
+      {
+       "w": "$= -(x^2 - 16x + 64) - 28 + 64 = -(x - 8)^2 + 36$",
+       "r": "Adding $64$ inside takes $64$ away, so add $64$ outside.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "half of $-16$ is $-8$, and $(-8)^2 = 64$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "w": "The greatest profit is $36$ dollars, at the price of $8$ dollars",
+       "r": "The square is $0$ at $x = 8$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Vertex form",
+         "$y = a(x - h)^2 + k$, with vertex $(h, k)$",
+         "$h = 8$, $k = 36$"
+        ]
+       ],
+       "y": "$(x - h)^2$ is never negative and is $0$ only at $x = h$, so the turning point is there."
+      },
+      {
+       "k": "The price $8$ is halfway between $2$ and $14$, where the profit is zero."
+      }
+     ],
+     "ans": "$36$ dollars, at $8$ dollars"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "At which prices is the profit $20$ dollars?",
+     "sol": [
+      {
+       "p": "Set the profit equal to $20$ and bring every term to one side. Make the $x^2$ term positive."
+      },
+      {
+       "w": "$-x^2 + 16x - 28 = 20$, so $x^2 - 16x + 48 = 0$",
+       "r": "Subtract $20$, then multiply by $-1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x - 4)(x - 12) = 0$",
+       "r": "Find two numbers with the product $48$ and the sum $-16$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $48$, sum $-16$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 4$ or $x = 12$ dollars",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 4 = 0$ or $x - 12 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "Both prices are $4$ away from $8$, and $36 - 4^2 = 20$."
+      }
+     ],
+     "ans": "$4$ dollars and $12$ dollars"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "Find the exact prices for which the profit is $30$ dollars.",
+     "sol": [
+      {
+       "p": "The expression does not factor this time. The form with a square, $P = 36 - (x - 8)^2$, is quicker than the formula."
+      },
+      {
+       "w": "$36 - (x - 8)^2 = 30$, so $(x - 8)^2 = 6$",
+       "r": "Add the square to both sides and subtract $30$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Completing the square",
+         "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+         "$-x^2 + 16x - 28 = 36 - (x - 8)^2$"
+        ]
+       ],
+       "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
+      },
+      {
+       "w": "$x = 8 \\pm \\sqrt{6}$ dollars",
+       "r": "Take both square roots and add $8$.",
+       "m": "A1"
+      },
+      {
+       "k": "These are about $5.55$ and $10.45$. They lie closer to $8$ than $4$ and $12$, where the profit is only $20$."
+      }
+     ],
+     "ans": "$8 \\pm \\sqrt{6}$ dollars"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    3,
+    9,
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f19",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Real, repeated or complex",
+   "stem": "Consider $x^2 + bx + 25 = 0$, where $b$ is a real number.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Solve it when $b = -10$.",
+     "sol": [
+      {
+       "p": "Look at the numbers $10$ and $25$ together. They fit a perfect square."
+      },
+      {
+       "w": "$x^2 - 10x + 25 = (x - 5)^2 = 0$",
+       "r": "Write the left side as a square.",
+       "m": "M1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = x$, $b = 5$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$x = 5$",
+       "r": "There is only one solution.",
+       "m": "A1"
+      },
+      {
+       "k": "The discriminant is $100 - 100 = 0$, which means exactly one solution."
+      }
+     ],
+     "ans": "$x = 5$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Solve it when $b = 8$.",
+     "sol": [
+      {
+       "p": "The equation $x^2 + 8x + 25 = 0$ does not factor with integers. The formula also works for complex solutions."
+      },
+      {
+       "w": "$x = \\dfrac{-8 \\pm \\sqrt{64 - 100}}{2}$",
+       "r": "Put the numbers into the formula.",
+       "m": "M1",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = 8$, $c = 25$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
+      },
+      {
+       "w": "$= \\dfrac{-8 \\pm 6i}{2}$",
+       "r": "Write $\\sqrt{-36}$ as $6i$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 36$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "w": "$x = -4 \\pm 3i$",
+       "r": "Divide both terms by $2$.",
+       "m": "A1"
+      },
+      {
+       "k": "The product of the two is $16 + 9 = 25$, and the sum is $-8$."
+      }
+     ],
+     "ans": "$x = -4 \\pm 3i$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "For which values of $b$ are the solutions not real?",
+     "sol": [
+      {
+       "p": "The sign of the discriminant decides. This time $b$ is squared, so both signs of $b$ matter."
+      },
+      {
+       "w": "$b^2 - 4(1)(25) < 0$, so $b^2 < 100$",
+       "r": "Solutions are not real when the discriminant is negative.",
+       "m": "M1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 1$, $c = 25$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "w": "$-10 < b < 10$",
+       "r": "The numbers with a square below $100$ are between $-10$ and $10$.",
+       "m": "A1"
+      },
+      {
+       "k": "$b = 0$ gives $x^2 = -25$, which is not real. $b = 11$ gives $121 - 100 = 21$, which is positive."
+      }
+     ],
+     "ans": "$-10 < b < 10$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "Solve $\\sqrt{4x + 5} = x$.",
+     "sol": [
+      {
+       "p": "The root is alone, so square at once. Squaring can bring in a false answer, so test at the end."
+      },
+      {
+       "w": "$4x + 5 = x^2$, so $x^2 - 4x - 5 = 0$",
+       "r": "Square both sides and bring every term to one side.",
+       "m": "M1",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = \\sqrt{4x + 5}$, $B = x$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+      },
+      {
+       "w": "$(x - 5)(x + 1) = 0$, so $x = 5$ or $x = -1$",
+       "r": "Factor. The numbers have the product $-5$ and the sum $-4$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-5$, sum $-4$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 5$ only",
+       "r": "$x = -1$ gives $\\sqrt1 = 1$, not $-1$, so reject it.",
+       "m": "R1"
+      },
+      {
+       "k": "$x = 5$ gives $\\sqrt{25} = 5$."
+      }
+     ],
+     "ans": "$x = 5$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    11,
+    12,
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "u2-b-s-f20",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Light under water",
+   "stem": "A lamp shines down into a lake. At a depth of $d$ meters its brightness is $B = 640 \\cdot 4^{-d/10}$ units.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How bright is the light at a depth of $15$ m?",
+     "sol": [
+      {
+       "p": "Work out the exponent first. It is a fraction, so a root and a power are needed."
+      },
+      {
+       "w": "$640 \\cdot 4^{-15/10} = 640 \\cdot 4^{-3/2}$",
+       "r": "Put in $d = 15$ and simplify the exponent.",
+       "m": "M1"
+      },
+      {
+       "w": "$= \\dfrac{640}{\\left(\\sqrt{4}\\right)^3} = \\dfrac{640}{8} = 80$ units",
+       "r": "Take the square root, then the cube, and put the power on the bottom.",
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 4$, $n = \\tfrac32$"
+        ],
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 4$, $m = 3$, $n = 2$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$.\n$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "k": "The brightness halves every $5$ m, because $4^{-5/10} = \\tfrac12$. So it goes $640, 320, 160, 80$."
+      }
+     ],
+     "ans": "$80$ units"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "At what depth is the brightness $20$ units?",
+     "sol": [
+      {
+       "p": "Get the power alone. Then write both sides as powers of the same number. The number $4$ is too large as a base here."
+      },
+      {
+       "w": "$4^{-d/10} = \\dfrac{20}{640} = \\dfrac{1}{32}$",
+       "r": "Set $640 \\cdot 4^{-d/10} = 20$ and divide by $640$.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^{-d/5} = 2^{-5}$",
+       "r": "Write $4 = 2^2$, so the exponent is doubled, and $32 = 2^5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$\\left(2^2\\right)^{-d/10} = 2^{-d/5}$"
+        ],
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 2$, $n = 5$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nEach step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "w": "$\\dfrac{d}{5} = 5$, so $d = 25$ m",
+       "r": "Set the exponents equal and multiply by $5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "base $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Two more halvings after $15$ m give $40$, then $20$. Each one takes $5$ m, which makes $25$ m."
+      }
+     ],
+     "ans": "$25$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Write $4^{-d/10}$ as a fraction with a fifth root and the base $2$.",
+     "sol": [
+      {
+       "p": "Change the base first. Then the minus sign, the $5$ and the $d$ each have one job."
+      },
+      {
+       "w": "$4^{-d/10} = 2^{-d/5} = \\dfrac{1}{2^{d/5}}$",
+       "r": "Use $4 = 2^2$, then move the power to the bottom to remove the minus sign.",
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$\\left(2^2\\right)^{-d/10} = 2^{-d/5}$"
+        ],
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 2$, $n = \\tfrac{d}{5}$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nEach step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "w": "$= \\dfrac{1}{\\sqrt[5]{2^d}}$",
+       "r": "The bottom of the exponent, $5$, is the root.",
+       "m": "A1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 2$, $m = d$, $n = 5$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "k": "For $d = 5$ the first form is $4^{-1/2} = \\tfrac12$, and the root of $2^5$ is $2$, which gives $\\tfrac12$ too."
+      }
+     ],
+     "ans": "$\\dfrac{1}{\\sqrt[5]{2^d}}$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "A second lamp shines up from the bottom of the lake. At a depth of $d$ meters its brightness is $40 \\cdot 2^{d/5}$ units. At what depth are the two lamps equally bright?",
+     "sol": [
+      {
+       "p": "Set them equal with the same base. Bring the powers of $2$ to one side and the numbers to the other."
+      },
+      {
+       "w": "$640 \\cdot 2^{-d/5} = 40 \\cdot 2^{d/5}$, so $16 = 2^{2d/5}$",
+       "r": "Write $4^{-d/10}$ as $2^{-d/5}$. Divide by $40$ and multiply by $2^{d/5}$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$\\tfrac{d}{5} + \\tfrac{d}{5} = \\tfrac{2d}{5}$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "w": "$2^4 = 2^{2d/5}$, so $\\dfrac{2d}{5} = 4$",
+       "r": "Write $16$ as $2^4$ and set the exponents equal.",
+       "m": "M1",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "base $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "w": "$d = 10$ m",
+       "r": "Multiply by $5$ and divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot 0 16 0 700 | fn 640*2^(-x/5) ; 0 16 | fn 40*2^(x/5) ; 0 16 | pt 10,160 | name 10,270 (10, 160) | xl depth d (m) | yl brightness B]]",
+       "c": ""
+      },
+      {
+       "k": "At $10$ m the first lamp has halved twice, to $160$, and the second has doubled twice, to $160$."
+      }
+     ],
+     "ans": "$10$ m"
     }
    ],
    "marks": 10,

@@ -1,0 +1,356 @@
+@@mcq 1 | Definition
+Which polynomial is a trinomial of degree $4$?
+* $5x - 2x^4 + 1$ :: It has three terms, and the greatest exponent is $4$.
+- $4x^2 + x - 1$ :: Look at the exponents, not at the coefficients. ::: Took the coefficient $4$ for the degree. The degree here is $2$.
+- $x^4 + 3x^4 - 2x$ :: Combine like terms first. ::: This is $4x^4 - 2x$, which has only two terms.
+- $x^4 - 6$ :: Count the terms. ::: The degree is right, but two terms make a binomial.
+~plan There are two things to test: the number of terms and the greatest exponent. Combine like terms before you count.
+>> $5x - 2x^4 + 1 = -2x^4 + 5x + 1$ || Put the terms in order from the greatest power.
+~rule Standard form | the powers are $4$, $1$ and $0$
+>> Three terms, greatest exponent $4$ || Count the terms and read the first exponent.
+~rule Names by number of terms | three terms
+~rule Degree of a polynomial | the degree of $-2x^4$ is $4$
+~check None of its three terms are like terms, so it cannot become shorter.
+?? degree(5*x-2*x**4+1,x)==4
+@@mcq 2 | Key idea
+What must you subtract from $5x^2 + x$ to get $2x^2 + 4x$?
+* $3x^2 - 3x$ :: $(5x^2 + x) - (3x^2 - 3x) = 2x^2 + 4x$.
+- $3x^2 + 3x$ :: Subtract it and look at the $x$-term. ::: Got the size of the $x$-term right but lost its sign: $x - 4x = -3x$.
+- $-3x^2 + 3x$ :: This is what you would add. ::: Took the start away from the result, which has every sign the wrong way round.
+- $7x^2 + 5x$ :: Subtract it and see what is left. ::: Added the two polynomials.
+~plan The missing polynomial is the difference between where you start and where you end.
+>> $(5x^2 + x) - (2x^2 + 4x)$ || Take the result away from the start.
+>> $= 5x^2 + x - 2x^2 - 4x$ || Change the sign of every term in the second bracket.
+~rule Distributive property | $-1$ multiplies $2x^2 + 4x$
+>> $= 3x^2 - 3x$ || Combine the $x^2$-terms and the $x$-terms.
+~rule Like terms | $5 - 2 = 3$ and $1 - 4 = -3$
+~check With $x = 1$ the start is $6$ and the result is $6$, so the missing part must be $0$, and $3 - 3 = 0$.
+?? expand(5*x**2+x-(3*x**2-3*x)-(2*x**2+4*x))==0
+@@mcq 3 | Key idea
+The coefficient of $x$ in the product $(x + 5)(2x + k)$ is $3$. What is $k$?
+* $-7$ :: $k + 10 = 3$.
+- $13$ :: Be careful when you move the $10$. ::: Added $10$ to $3$ instead of subtracting it.
+- $-2$ :: The $5$ is multiplied by $2x$, not by $x$. ::: Used $k + 5 = 3$ and missed the coefficient $2$.
+- $\dfrac{3}{5}$ :: That comes from the constant term. ::: Put $5k = 3$, but $5k$ is the term without $x$.
+~plan Two of the four products contain $x$ to the first power. Only those matter.
+>> $x \cdot k + 5 \cdot 2x = (k + 10)x$ || Collect the two products that give an $x$-term.
+~rule Distributive property | each term of $x + 5$ multiplies each term of $2x + k$
+>> $k + 10 = 3$, so $k = -7$ || Set the coefficient equal to $3$ and subtract $10$.
+~check Expand the answer. The middle terms are $-7x$ and $10x$, which add to $3x$, and the last term is $-35$.
+?? expand((x+5)*(2*x-7)).coeff(x,1)==3
+@@mcq 4 | Common mistake
+Which expression equals $(7 + 2x)(7 - 2x)$?
+* $49 - 4x^2$ :: The first square minus the second square.
+- $4x^2 - 49$ :: Which term comes first in both brackets? ::: Swapped the two squares, which changes every sign.
+- $49 - 2x^2$ :: Square the whole of $2x$. ::: Squared only the $x$. The $2$ is part of the term, so it is squared too.
+- $49 - 28x + 4x^2$ :: The signs in the two brackets are different. ::: Used the pattern for $(7 - 2x)^2$, where the middle terms do not cancel.
+~plan The brackets hold the same two terms, once with plus and once with minus.
+>> $(7 + 2x)(7 - 2x) = 7^2 - (2x)^2$ || Subtract the square of the second term from the square of the first.
+~rule Difference of squares | $a = 7$, $b = 2x$
+>> $= 49 - 4x^2$ || Square $7$, $2$ and $x$.
+~rule Power of a product | $(2x)^2 = 2^2 x^2$
+~check With $x = 1$ the product is $9 \times 5 = 45$, and $49 - 4 = 45$.
+?? expand((7+2*x)*(7-2*x)-49+4*x**2)==0
+@@mcq 5 | Key idea
+Which two terms have the greatest common factor $6xy^2$?
+* $12xy^3$ and $18x^2y^2$ :: The numbers share $6$, and the lowest powers are $x$ and $y^2$.
+- $12xy^2$ and $24xy^3$ :: Find the greatest number that divides both. ::: Both numbers divide by $12$, so the factor $6$ is not the greatest.
+- $6x^2y^2$ and $18x^2y^3$ :: Look at the power of $x$ in each. ::: Both terms contain $x^2$, so the greatest common factor has $x^2$.
+- $12x^2y$ and $18xy^2$ :: Look at the power of $y$ in each. ::: The first term has only one $y$, so $y^2$ does not divide it.
+~plan Test the number and each letter separately. For a letter, the lower of the two powers counts.
+>> $12$ and $18$ share $6$ || Find the greatest number that divides both coefficients.
+>> $x$ and $x^2$ share $x$; $y^3$ and $y^2$ share $y^2$ || Take the lower power of each letter.
+~rule Greatest common factor | $6$, $x$ and $y^2$
+~check Taking out $6xy^2$ leaves $2y$ and $3x$, which share nothing more.
+?? gcd(12*x*y**3,18*x**2*y**2)==6*x*y**2
+@@mcq 6,8 | Conclusion
+For which value of $c$ can $2x^2 + 7x + c$ be factored with whole numbers?
+* $3$ :: $6$ and $1$ have product $6$ and sum $7$.
+- $4$ :: Look for two numbers with product $8$ and sum $7$. ::: The pairs for $8$ add to $9$ or $6$, never to $7$.
+- $2$ :: Look for two numbers with product $4$ and sum $7$. ::: The pairs for $4$ add to $5$ or $4$, never to $7$.
+- $7$ :: Look for two numbers with product $14$ and sum $7$. ::: The pairs for $14$ add to $15$ or $9$, never to $7$.
+~plan The middle number is fixed. For each $c$, ask if two whole numbers have the product $2c$ and the sum $7$.
+>> $c = 3$: product $2 \times 3 = 6$, sum $7$, so use $6$ and $1$ || Test the options until a pair works.
+~rule Splitting the middle term | $a = 2$, $b = 7$, $c = 3$
+>> $2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3)$ || Split $7x$ and factor each pair.
+>> $= (2x + 1)(x + 3)$ || Take out the common bracket.
+~rule Factoring by grouping | the common bracket is $x + 3$
+~check The outer and inner products are $6x$ and $x$, which add to $7x$, and $1 \times 3 = 3$.
+?? expand((2*x+1)*(x+3))==2*x**2+7*x+3
+@@mcq 7 | Key idea
+The area of a square is $4x^2 - 20x + 25$. Which expression is the length of its side? Assume that $x > 3$.
+* $2x - 5$ :: $(2x - 5)^2 = 4x^2 - 20x + 25$.
+- $2x + 5$ :: Look at the sign of the middle term. ::: Squaring this gives $+20x$ in the middle.
+- $4x - 5$ :: Take the square root of $4x^2$. ::: Kept the coefficient $4$, but $(4x)^2$ is $16x^2$.
+- $x - 5$ :: Take the square root of $4x^2$. ::: Lost the $4$. Squaring this gives only $x^2$ at the front.
+~plan The first and last terms are squares. If the middle term fits, the whole trinomial is one bracket squared.
+>> $4x^2 = (2x)^2$ and $25 = 5^2$ || Write the first and last terms as squares.
+>> $2(2x)(5) = 20x$, so the area is $(2x - 5)^2$ || Test the middle term, and copy its minus sign.
+~rule Square of a binomial | $a = 2x$, $b = 5$
+~check For $x = 4$ the area is $64 - 80 + 25 = 9$, and the side is $3$.
+?? expand((2*x-5)**2)==4*x**2-20*x+25
+@@mcq 9,10 | Key idea
+Which expression can be factored by grouping its terms in pairs, in the order they are written?
+* $x^3 + 3x^2 - 5x - 15$ :: $x^2(x + 3) - 5(x + 3)$ has a common bracket.
+- $x^3 + 3x^2 - 5x + 15$ :: Factor the last two terms. ::: The pairs give $x + 3$ and $x - 3$, which are not the same bracket.
+- $x^3 + 3x^2 + 5x - 15$ :: Factor the last two terms. ::: The pairs give $x + 3$ and $x - 3$, so there is no common bracket.
+- $x^3 - 3x^2 - 5x - 15$ :: Factor each pair. ::: The pairs give $x - 3$ and $x + 3$, so there is no common bracket.
+~plan Factor the first pair and the last pair of each expression. Grouping works only when the two brackets match.
+>> $x^3 + 3x^2 = x^2(x + 3)$ || Factor the first pair.
+>> $-5x - 15 = -5(x + 3)$ || Factor the last pair, with the minus sign outside.
+>> $(x + 3)(x^2 - 5)$ || Take out the bracket that both pairs share.
+~rule Factoring by grouping | the common bracket is $x + 3$
+~check At $x = -3$ the expression is $-27 + 27 + 15 - 15 = 0$, so $x + 3$ is a factor.
+?? expand((x+3)*(x**2-5))==x**3+3*x**2-5*x-15
+@@frq 1 | On-level | Simplify before you name
+(a) [3] Simplify $5x^3 + 2x - 5x^3 + 7x^2 - 9$ and write it in standard form. State its degree and its name by number of terms.
+~plan Two of the terms are alike. They must be combined before the degree can be read.
+>> $5x^3 - 5x^3 = 0$ || Combine the like terms in $x^3$. They cancel. || M1
+~rule Like terms | $5 - 5 = 0$
+>> $7x^2 + 2x - 9$ || Write the terms that are left from the greatest power to the least. || A1
+~rule Standard form | the powers are $2$, $1$ and $0$
+>> Degree $2$, trinomial || Read the greatest exponent and count the terms. || A1
+~rule Degree of a polynomial | the greatest exponent is $2$
+~rule Names by number of terms | three terms
+~check With $x = 1$ the first form gives $5 + 2 - 5 + 7 - 9 = 0$, and $7 + 2 - 9 = 0$.
+!> Degree $3$ is wrong here, because no $x^3$ is left.
+= $7x^2 + 2x - 9$; degree $2$; trinomial
+?? expand(5*x**3+2*x-5*x**3+7*x**2-9)==7*x**2+2*x-9
+@@frq 2 | On-level | The missing piece
+The points $A$, $B$, $C$ and $D$ are on a straight line in this order. $AB = 3x^2 - 2x$, $CD = x^2 + 6$ and the whole length is $AD = 8x^2 + 3x + 5$.
+
+[[geo auto 260 90 | seg 0,0 10,0 | pt 0,0 n A | pt 3.2,0 n B | pt 7.6,0 n C | pt 10,0 n D | dim 7.6,-1 3.2,-1 ?]]
+
+(a) [3] Find $BC$.
+~plan The middle piece is what is left when both outer pieces are taken from the whole.
+>> $BC = (8x^2 + 3x + 5) - (3x^2 - 2x) - (x^2 + 6)$ || Subtract the two known pieces from $AD$. || M1
+>> $= 8x^2 + 3x + 5 - 3x^2 + 2x - x^2 - 6$ || Change every sign in the brackets that are subtracted. || A1
+~rule Distributive property | $-1$ multiplies each bracket
+>> $= 4x^2 + 5x - 1$ || Combine the like terms. || A1
+~rule Like terms | $8 - 3 - 1 = 4$, $3 + 2 = 5$ and $5 - 6 = -1$
+~check With $x = 1$ the pieces are $1$, $8$ and $7$, which add to $16$, and $AD = 8 + 3 + 5 = 16$.
+= $4x^2 + 5x - 1$
+?? expand(8*x**2+3*x+5-(3*x**2-2*x)-(x**2+6)-(4*x**2+5*x-1))==0
+@@frq 3 | On-level | Area and volume
+Expand and simplify each answer.
+(a) [2] A rectangle has sides $5x - 2$ and $3x + 7$. Find its area.
+~plan An area is a product of the two sides, and two brackets with two terms each give four products.
+>> $(5x - 2)(3x + 7) = 15x^2 + 35x - 6x - 14$ || Multiply each term of the first bracket by each term of the second. || M1
+~rule Area of a rectangle | the sides are $5x - 2$ and $3x + 7$
+>> $= 15x^2 + 29x - 14$ || Combine the like terms $35x$ and $-6x$. || A1
+~rule Like terms | $35 - 6 = 29$
+~check With $x = 1$ the sides are $3$ and $10$, and $15 + 29 - 14 = 30$.
+= $15x^2 + 29x - 14$
+?? expand((5*x-2)*(3*x+7))==15*x**2+29*x-14
+(b) [3] A box has a base with area $x^2 + 5x + 6$ and height $2x - 1$. Find its volume.
+~plan The volume is base area times height. The $2x$ and the $-1$ each multiply three terms.
+>> $V = (2x - 1)(x^2 + 5x + 6)$ || Let $V$ be the volume. Multiply the height by the base area. || M1
+~rule Box volume | length times width is the base area, $x^2 + 5x + 6$
+>> $= 2x^3 + 10x^2 + 12x - x^2 - 5x - 6$ || Multiply out: six products in all. || A1
+~rule Distributive property | $2x$ and then $-1$ multiply the trinomial
+>> $= 2x^3 + 9x^2 + 7x - 6$ || Combine the like terms. || A1
+~check With $x = 1$ the base is $12$ and the height is $1$, and $2 + 9 + 7 - 6 = 12$.
+= $2x^3 + 9x^2 + 7x - 6$
+?? expand((2*x-1)*(x**2+5*x+6))==2*x**3+9*x**2+7*x-6
+@@frq 4 | On-level | Use the patterns
+(a) [2] For all $x$, $(4x + p)^2 = 16x^2 + qx + 9$, and $p$ is positive. Find $p$ and $q$.
+~plan The last term of a squared bracket is the square of its second term, so start there.
+>> $p^2 = 9$, so $p = 3$ || Compare the constant terms. Keep the positive root. || A1
+>> $q = 2(4)(3) = 24$ || Compare the middle terms. || A1
+~rule Square of a binomial | $a = 4x$, $b = 3$
+~check A quick test with $x = 1$: seven squared is $49$, and the three terms $16$, $24$ and $9$ also add to $49$.
+= $p = 3$, $q = 24$
+?? expand((4*x+3)**2)==16*x**2+24*x+9
+(b) [2] Write $98$ as $100 - 2$, and use a pattern to find $98^2$ without a calculator.
+~plan $100$ is easy to square, so squaring the bracket $100 - 2$ avoids long multiplication.
+>> $(100 - 2)^2 = 100^2 - 2(100)(2) + 2^2$ || Expand the squared bracket. || M1
+~rule Square of a binomial | $a = 100$, $b = 2$
+>> $= 10\,000 - 400 + 4 = 9604$ || Work out the three parts and combine them. || A1
+~check The last digit agrees: $8 \times 8 = 64$ ends in $4$.
+= $9604$
+?? 98**2==9604
+@@frq 5 | On-level | Two kinds of common factor
+Factor each expression.
+(a) [2] $15a^3b^2 - 10a^2b^3 + 5a^2b^2$
+~plan Three terms share a number and both letters. The last term is the whole common factor, so watch what it leaves behind.
+>> GCF $= 5a^2b^2$ || Take the greatest number and the lowest power of each letter. || M1
+~rule Greatest common factor | $5$, $a^2$ and $b^2$
+>> $= 5a^2b^2(3a - 2b + 1)$ || Divide each term by the GCF. The last one leaves $1$. || A1
+~rule Distributive property | used backwards, to take out $5a^2b^2$
+~check With $a = b = 1$ the terms add to $15 - 10 + 5 = 10$, and $5(3 - 2 + 1) = 10$.
+= $5a^2b^2(3a - 2b + 1)$
+?? True
+(b) [2] $2x(x + 6) + (x + 6)$
+~plan Do not expand. A whole bracket is repeated, so the bracket is the common factor.
+>> $2x(x + 6) + 1(x + 6)$ || Write the hidden $1$ in front of the second bracket. || M1
+>> $= (x + 6)(2x + 1)$ || Take out the common bracket. || A1
+~rule Distributive property | used backwards, to take out $x + 6$
+~check Three lots of a bracket: at $x = 1$ there are $2 + 1$ sevens, which is $21$.
+= $(x + 6)(2x + 1)$
+?? expand(2*x*(x+6)+(x+6)-(x+6)*(2*x+1))==0
+@@frq 6 | On-level | Both directions
+(a) [2] Factor $x^2 - 3x - 54$.
+~plan The last number is negative, so the two numbers have opposite signs.
+>> $-9 \times 6 = -54$ and $-9 + 6 = -3$ || Find two numbers with product $-54$ and sum $-3$. || M1
+~rule Factoring a trinomial | $p = -9$, $q = 6$
+>> $(x - 9)(x + 6)$ || Write one bracket for each number. || A1
+~check With $x = 9$ the trinomial is $81 - 27 - 54 = 0$, as the factor $x - 9$ says.
+= $(x - 9)(x + 6)$
+?? expand((x-9)*(x+6))==x**2-3*x-54
+(b) [3] $x - 4$ is a factor of $x^2 + x + k$. Find the other factor and $k$.
+~plan One of the two numbers is known, $-4$. The sum gives the second one, and then the product gives $k$.
+>> $-4 + q = 1$ || Let $q$ be the number in the other factor, $x + q$. The sum is the coefficient of $x$. || M1
+~rule Factoring a trinomial | $p = -4$, and the sum is $1$
+>> $q = 5$, so the other factor is $x + 5$ || Add $4$ to both sides. || A1
+>> $k = -4 \times 5 = -20$ || Multiply the two numbers to get the constant. || A1
+~check $x = 4$ must give $0$: $16 + 4 - 20 = 0$.
+= $x + 5$ and $k = -20$
+?? expand((x-4)*(x+5))==x**2+x-20
+@@frq 7 | On-level | Difference of squares
+(a) [2] A square with sides of $6$ cm is cut from a square with sides of $5y$ cm. Write the area that is left, and factor it.
+
+[[geo auto 170 170 | poly 0,0 15,0 15,15 0,15 | part 9,9 15,9 15,15 9,15 | side 15,0 0,0 5y | side 9,9 15,9 6]]
+
+~plan Each square has an area that is a perfect square, and one is taken from the other.
+>> $25y^2 - 36$ || Subtract the area of the small square from the area of the large one. || M1
+~rule Square | $s = 5y$ and $s = 6$
+>> $= (5y + 6)(5y - 6)$ || Factor with the pattern. || A1
+~rule Difference of squares | $a = 5y$, $b = 6$
+~check For $y = 2$ the area is $100 - 36 = 64$, and $16 \times 4 = 64$.
+= $(5y + 6)(5y - 6)$ cm$^2$
+?? expand((5*y+6)*(5*y-6))==25*y**2-36
+(b) [2] Use factoring to find $67^2 - 33^2$ without a calculator.
+~plan Squaring both numbers is slow. Their sum is a round number, which makes the factored form easy.
+>> $67^2 - 33^2 = (67 + 33)(67 - 33)$ || Factor before you calculate. || M1
+~rule Difference of squares | $a = 67$, $b = 33$
+>> $= 100 \times 34 = 3400$ || Work out the brackets and multiply. || A1
+~check Estimate: $70^2 - 30^2 = 4900 - 900 = 4000$, which has the same size.
+= $3400$
+?? 67**2-33**2==3400
+@@frq 8 | On-level | Put it in order first
+(a) [3] Factor $4 - 11x - 3x^2$ completely.
+~plan The squared term is last and negative. Reorder the terms and take out $-1$, so that you can split the middle term as usual.
+>> $-(3x^2 + 11x - 4)$ || Write the terms in standard form and take out $-1$. || M1
+~rule Standard form | $-3x^2 - 11x + 4$
+>> $-(3x^2 + 12x - x - 4)$ || Split $11x$ with $12$ and $-1$: product $-12$, sum $11$. || M1
+~rule Splitting the middle term | $a = 3$, $b = 11$, $c = -4$
+>> $= -\left[3x(x + 4) - 1(x + 4)\right] = -(3x - 1)(x + 4)$ || Factor each pair, then take out the common bracket. || A1
+~rule Factoring by grouping | the common bracket is $x + 4$
+~check With $x = 1$ the expression is $4 - 11 - 3 = -10$, and $-(2)(5) = -10$.
+!> $(1 - 3x)(x + 4)$ is also correct.
+= $-(3x - 1)(x + 4)$
+?? expand(-(3*x-1)*(x+4))==-3*x**2-11*x+4
+@@frq 9 | On-level | Two variables
+(a) [3] Factor $6xy - 9x + 4y - 6$.
+~plan Four terms with no factor common to all of them suggest pairs. Look for a pair that shares $x$.
+>> $(6xy - 9x) + (4y - 6)$ || Group the first two terms and the last two. || M1
+>> $= 3x(2y - 3) + 2(2y - 3)$ || Take the GCF out of each pair. || A1
+~rule Greatest common factor | $3x$ for the first pair and $2$ for the second
+>> $= (2y - 3)(3x + 2)$ || Take out the common bracket. || A1
+~rule Factoring by grouping | the common bracket is $2y - 3$
+~check Choose $x = 1$ and $y = 2$. The four terms add to $5$, and the factors are $1$ and $5$.
+= $(2y - 3)(3x + 2)$
+?? expand((2*y-3)*(3*x+2)-(6*x*y-9*x+4*y-6))==0
+@@frq 10 | On-level | Keep going
+Factor completely.
+(a) [3] $2x^3 + 28x^2 + 98x$
+~plan Take out what all three terms share. Then look at the trinomial: its last number may be a square.
+>> $2x(x^2 + 14x + 49)$ || Take out the GCF, $2x$. || M1
+~rule Greatest common factor | $2$ and $x$
+>> $49 = 7^2$ and $14x = 2(x)(7)$ || Test for a perfect square. || M1
+>> $2x(x + 7)^2$ || Write the trinomial as a square. || A1
+~rule Square of a binomial | $a = x$, $b = 7$
+~check Undo it: $(x + 7)^2$ is $x^2 + 14x + 49$, and $2x$ times each term gives the original three terms.
+= $2x(x + 7)^2$
+?? expand(2*x*(x+7)**2)==2*x**3+28*x**2+98*x
+(b) [3] $x^3 - 2x^2 - 16x + 32$
+~plan Four terms suggest grouping. After that, check every bracket again, because one may still factor.
+>> $x^2(x - 2) - 16(x - 2)$ || Factor each pair. Take out $-16$ so that the brackets match. || M1
+>> $= (x - 2)(x^2 - 16)$ || Take out the common bracket. || A1
+~rule Factoring by grouping | the common bracket is $x - 2$
+>> $= (x - 2)(x + 4)(x - 4)$ || Factor the second bracket. || A1
+~rule Difference of squares | $a = x$, $b = 4$
+~check With $x = 0$: $(-2)(4)(-4) = 32$, the constant term.
+= $(x - 2)(x + 4)(x - 4)$
+?? expand((x-2)*(x+4)*(x-4))==x**3-2*x**2-16*x+32
+@@frq 2,3,5 | Multistage | A path around a garden
+A garden is $(2x + 6)$ m by $(x + 4)$ m. A path of width $x$ m goes all around the outside.
+
+[[geo auto 280 200 | poly 0,0 14,0 14,10 0,10 | part 2,2 12,2 12,8 2,8 | side 2,2 12,2 2x + 6 | side 12,2 12,8 x + 4 | name 1,5 x | name 7,9 x | name 7,5.6 garden]]
+
+(a) [2] Find expressions for the length and the width of the whole rectangle, garden and path together.
+~plan The path is on both sides, so each measurement grows by $x$ twice.
+>> Length: $(2x + 6) + 2x = 4x + 6$ || Add the width of the path at both ends. || A1
+~rule Like terms | $2x + 2x = 4x$
+>> Width: $(x + 4) + 2x = 3x + 4$ || Do the same for the other side. || A1
+~check With $x = 1$ the garden is $8$ by $5$, and the whole rectangle is $10$ by $7$, which is $2$ more each way.
+= $4x + 6$ and $3x + 4$
+?? expand(2*x+6+2*x-(4*x+6))==0
+(b) [3] Show that the area of the path is $10x^2 + 20x$.
+~plan The path is the whole rectangle with the garden taken away, so two products are needed.
+>> Whole area: $(4x + 6)(3x + 4) = 12x^2 + 34x + 24$ || Multiply the outer length and width. || A1
+~rule Area of a rectangle | $4x + 6$ and $3x + 4$
+>> Garden: $(2x + 6)(x + 4) = 2x^2 + 14x + 24$ || Multiply the length and width of the garden. || A1
+~rule Area of a rectangle | $2x + 6$ and $x + 4$
+>> $(12x^2 + 34x + 24) - (2x^2 + 14x + 24)$ || Subtract the garden. Every sign in the second bracket changes. || M1
+>> $= 10x^2 + 20x$ || Combine the like terms. || AG
+~rule Like terms | $12 - 2 = 10$, $34 - 14 = 20$ and $24 - 24 = 0$
+~check With $x = 1$ the areas are $70$ and $40$, and $70 - 40 = 30 = 10 + 20$.
+= $10x^2 + 20x$ (AG)
+?? expand((4*x+6)*(3*x+4)-(2*x+6)*(x+4))==10*x**2+20*x
+(c) [2] Factor the area of the path, $10x^2 + 20x$.
+~plan Both terms have a number and an $x$ in common.
+>> GCF $= 10x$ || Take the greatest number and the lowest power of $x$. || M1
+~rule Greatest common factor | $10$ and $x$
+>> $10x(x + 2)$ || Divide each term by $10x$. || A1
+~check With $x = 1$ the product is $10 \times 3 = 30$ m$^2$, the same as $10 + 20$.
+= $10x(x + 2)$
+?? expand(10*x*(x+2))==10*x**2+20*x
+(d) [2] How much longer is the perimeter of the whole rectangle than the perimeter of the garden?
+~plan Write both perimeters as polynomials in $x$, then subtract them.
+>> $2(4x + 6 + 3x + 4) - 2(2x + 6 + x + 4) = (14x + 20) - (6x + 20)$ || Find each perimeter from its length and width. || M1
+~rule Perimeter of a rectangle | $l = 4x + 6$, $w = 3x + 4$ outside, and $l = 2x + 6$, $w = x + 4$ inside
+>> $= 8x$ meters || Subtract. The numbers $20$ cancel. || A1
+~check Each of the four sides is $2x$ longer, and $4 \times 2x = 8x$.
+= $8x$ m
+?? expand(2*(7*x+10)-2*(3*x+10))==8*x
+@@frq 4,6,7,10 | Multistage | Odd numbers
+Every odd number can be written as $2n + 1$, where $n$ is a whole number. The next odd number is $2n + 3$.
+(a) [2] Expand and simplify $(2n + 3)^2 - (2n + 1)^2$.
+~plan Square each bracket on its own. Keep the second result in brackets, because all of it is subtracted.
+>> $(4n^2 + 12n + 9) - (4n^2 + 4n + 1)$ || Expand both squares. || M1
+~rule Square of a binomial | $a = 2n$, with $b = 3$ and then $b = 1$
+>> $= 8n + 8$ || Subtract. The terms $4n^2$ cancel. || A1
+~rule Like terms | $12n - 4n = 8n$ and $9 - 1 = 8$
+~check For $n = 1$ the numbers are $5$ and $3$: $25 - 9 = 16$, and $8 + 8 = 16$.
+= $8n + 8$
+?? expand((2*x+3)**2-(2*x+1)**2)==8*x+8
+(b) [2] Factor $8n + 8$. What does this tell you about the difference between the squares of two consecutive odd numbers?
+~plan A factor in front of a bracket shows what the number can always be divided by.
+>> $8n + 8 = 8(n + 1)$ || Take out the GCF. || A1
+~rule Greatest common factor | $8$ divides both terms
+>> The difference is always a multiple of $8$. || Notice that $n + 1$ is a whole number. || R1
+~check $7^2 - 5^2 = 24$ and $11^2 - 9^2 = 40$, both multiples of $8$.
+= $8(n + 1)$; it is always a multiple of $8$
+?? all(((2*i+3)**2-(2*i+1)**2)%8==0 for i in range(20))
+(c) [3] Factor $4n^3 - n$ completely, and explain why it is the product of $n$ and two consecutive odd numbers.
+~plan Take out the common letter first. What is left is one square minus another.
+>> $4n^3 - n = n(4n^2 - 1)$ || Take out the GCF, $n$. || M1
+~rule Greatest common factor | the lowest power is $n$
+>> $= n(2n - 1)(2n + 1)$ || Factor the bracket. || A1
+~rule Difference of squares | $a = 2n$, $b = 1$
+>> $2n - 1$ and $2n + 1$ are odd and differ by $2$, so they are consecutive odd numbers. || Look at how far apart the two brackets are. || R1
+~rule Even and odd numbers | $2n$ is even, so the numbers on each side of it are odd
+~check For $n = 3$: $4(27) - 3 = 105$, and $3 \times 5 \times 7 = 105$.
+= $n(2n - 1)(2n + 1)$
+?? expand(x*(2*x-1)*(2*x+1))==4*x**3-x
+(d) [3] The product of two consecutive odd numbers is $195$. Use $(2n - 1)(2n + 1) = 195$ to find them.
+~plan The left side is a pattern with no middle term, so expanding it leaves only $n^2$.
+>> $4n^2 - 1 = 195$ || Expand with the pattern. || M1
+~rule Difference of squares | $a = 2n$, $b = 1$
+>> $n^2 = 49$, so $n = 7$ or $n = -7$ || Add $1$, divide by $4$, then take both square roots. || A1
+~rule Square roots of a number | $a = 49$
+>> $13$ and $15$, or $-15$ and $-13$ || Put each value of $n$ into $2n - 1$ and $2n + 1$. || A1
+~check $13 \times 15 = 195$, and two negative numbers give the same product.
+= $13$ and $15$, or $-15$ and $-13$
+?? 13*15==195 and 4*49-1==195

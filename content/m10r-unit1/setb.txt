@@ -1,0 +1,263 @@
+@@mcq 1 | Key idea
+The product $(2x^2 - 1)(x^n + 3)$ has degree $7$. What is $n$?
+* $5$ :: $2 + 5 = 7$.
+- $7$ :: The first bracket also has a degree. ::: Gave the whole degree to one bracket and forgot the $x^2$ in the other.
+- $3.5$ :: Look at what happens to exponents when powers are multiplied. ::: Multiplied the degrees, $2n = 7$. Exponents add in a product.
+- $9$ :: Test it: what is $x^2 \cdot x^9$? ::: Added $2$ to $7$ instead of taking it away.
+~plan Only the leading terms decide the degree of a product, so ignore the $-1$ and the $3$.
+>> $2x^2 \cdot x^n = 2x^{n+2}$ || Multiply the two leading terms.
+~rule Degree of a product | the degrees are $2$ and $n$
+>> $n + 2 = 7$, so $n = 5$ || Set the degree equal to $7$.
+~check $(2x^2 - 1)(x^5 + 3) = 2x^7 - x^5 + 6x^2 - 3$ has greatest exponent $7$.
+?? degree(expand((2*x**2-1)*(x**5+3)),x)==7
+@@mcq 3 | Conclusion
+For which function does $f(x) \to -\infty$ at both ends?
+* $f(x) = x^3 - 2x^4$ :: The leading term is $-2x^4$.
+- $f(x) = 2x^4 - x^3$ :: Look at the sign of the $x^4$ term. ::: Both ends go the same way here, but a positive coefficient sends them up.
+- $f(x) = 2x - x^3$ :: What does an odd degree do to the two ends? ::: The leading coefficient is negative, but an odd degree sends the ends opposite ways.
+- $f(x) = 3x^2 - 5$ :: The leading term is not the constant. ::: Looked at the $-5$. The leading term $3x^2$ sends both ends up.
+~plan Two facts are needed: ends that agree, and ends that go down. The terms may not be in order.
+>> $x^3 - 2x^4 = -2x^4 + x^3$ || Write the term with the greatest power first.
+~rule Leading term | $-2x^4$
+>> Both ends down || Use the even degree, $4$, and the negative coefficient, $-2$.
+~rule End behavior | even degree, negative coefficient
+~check $f(10) = 1000 - 20\,000$ and $f(-10) = -1000 - 20\,000$ are both far below zero.
+?? 10**3-2*10**4<0 and (-10)**3-2*(-10)**4<0
+@@mcq 5 | Conclusion
+A function $f$ is increasing on $(-\infty, 0)$ and $(4, \infty)$, and decreasing on $(0, 4)$. Which must be true?
+* $f(1) > f(3)$ :: On $(0, 4)$ the graph falls, so the earlier point is higher.
+- $f(1) > 0$ :: Falling says nothing about being above the axis. ::: Mixed up decreasing with positive. The whole graph could be below the axis.
+- $f(0) = 0$ :: What changes at $x = 0$? ::: The graph turns at $x = 0$, but that does not have to happen on the $x$-axis.
+- $f(5) < f(4)$ :: What does the graph do after $x = 4$? ::: Carried on the fall past $x = 4$, where the function starts to increase.
+~plan Increasing and decreasing compare one height with another. They never tell you the height itself.
+>> $1$ and $3$ are both in $(0, 4)$, where $f$ falls || Find an interval that holds both inputs.
+~rule Increasing and decreasing | $f$ falls from left to right on $(0, 4)$
+>> $f(1) > f(3)$ || The point further left is higher on a falling graph.
+>> [[plot -3 7 -36 6 | noyt | 1,-6,0,-2 | tag 0,-3 se turns at 0 | tag 4,-34 e turns at 4]] || An example that is below the axis when x = 1, so f(1) > 0 can be false.
+~check In the example $x^3 - 6x^2 - 2$, $f(1) = -7$ and $f(3) = -29$, and $-7 > -29$.
+?? 1-6-2==-7 and 27-54-2==-29
+@@mcq 8 | Key idea
+Which product is equal to $25x^2 - 4$?
+* $(5x - 2)(5x + 2)$ :: The middle terms $10x$ and $-10x$ cancel.
+- $(5x - 2)^2$ :: Expand it and look for a middle term. ::: This gives $25x^2 - 20x + 4$. Squaring a difference is not the same as a difference of squares.
+- $(25x - 2)(x + 2)$ :: Expand it and look for a middle term. ::: The first and last terms are right, but $50x - 2x = 48x$ is left over.
+- $(5x - 4)(5x + 1)$ :: Expand it and look for a middle term. ::: The numbers multiply to $-4$, but $5x - 20x = -15x$ is left over.
+~plan There is no $x$-term, and both terms are squares with a minus between them.
+>> $25x^2 - 4 = (5x)^2 - 2^2$ || Write each term as a square.
+>> $= (5x - 2)(5x + 2)$ || Use one bracket with minus and one with plus.
+~rule Difference of squares | $a = 5x$, $b = 2$
+~check At $x = 1$ both forms give $21$: $25 - 4$ and $3 \times 7$.
+?? expand((5*x-2)*(5*x+2))==25*x**2-4
+@@mcq 11 | Key idea
+Which quadratic completes $8x^3 - 1 = (2x - 1)(\;\dots\;)$?
+* $4x^2 + 2x + 1$ :: $a^2 + ab + b^2$ with $a = 2x$ and $b = 1$.
+- $4x^2 - 2x + 1$ :: Expand and look at the $x^2$-terms. ::: Used the signs for a sum of cubes. After a minus in the first bracket the middle sign is plus.
+- $4x^2 + 4x + 1$ :: Expand and see what does not cancel. ::: Used $(2x + 1)^2$. The middle term is $ab$, not $2ab$.
+- $4x^2 - 1$ :: Expand and count the terms. ::: Treated the cubes like squares, which leaves $-4x^2 - 2x$ in the product.
+~plan Name the two cubes first. The pattern then gives all three terms of the quadratic.
+>> $8x^3 - 1 = (2x)^3 - 1^3$ || Write both terms as cubes.
+>> $= (2x - 1)(4x^2 + 2x + 1)$ || Square the first, multiply the two, square the second.
+~rule Difference of cubes | $a = 2x$, $b = 1$
+~check Try $x = 1$ in both forms. Each one is $7$.
+?? expand((2*x-1)*(4*x**2+2*x+1))==8*x**3-1
+@@mcq 14 | Conclusion
+Which equation has exactly one real solution?
+* $x^3 + 4x = 0$ :: $x(x^2 + 4) = 0$, and $x^2 + 4$ is never $0$.
+- $x^3 - 4x = 0$ :: Factor the bracket too. ::: This is $x(x - 2)(x + 2) = 0$, which has three real solutions.
+- $x^3 + 4x^2 = 0$ :: Take out the greatest common factor. ::: This is $x^2(x + 4) = 0$, which has the two solutions $0$ and $-4$.
+- $x^4 - 16 = 0$ :: An even power hides the sign. ::: Found $x = 2$ only. The value $-2$ works too.
+~plan Factor each one and count the factors that can be zero for a real $x$.
+>> $x(x^2 + 4) = 0$ || Take out the common factor $x$.
+~rule Greatest common factor | $x$ divides both terms
+>> $x = 0$, or $x^2 = -4$, which has no real solution || Set each factor equal to $0$.
+~rule Zero product property | $p = x$, $q = x^2 + 4$
+~rule A square is never negative | $u = x$
+~check $x^3 + 4x$ always increases, so its graph can cross the axis only once.
+?? solveset(k**3+4*k,k,S.Reals)==FiniteSet(0)
+@@mcq 17 | First step
+A polynomial with rational coefficients has the roots $2$ and $\sqrt5$. What is the least degree it can have?
+* $3$ :: It must also have the root $-\sqrt5$.
+- $2$ :: Multiply $(x - 2)(x - \sqrt5)$ and look at the coefficients. ::: Counted only the roots that are given. The product still has $\sqrt5$ in its coefficients.
+- $4$ :: Does the root $2$ need a partner? ::: Gave both roots a partner. Only the root with a square root needs one.
+- $5$ :: The $5$ under the root is not a degree. ::: Read the number under the root as the degree.
+~plan A square root cannot stand alone when the coefficients are rational. Count the roots after adding what is forced.
+>> The roots are $2$, $\sqrt5$ and $-\sqrt5$ || Add the opposite of the root $\sqrt5$.
+~rule Surd pairs | $k = 5$
+>> $(x - 2)(x^2 - 5)$ has degree $3$ || Write one factor for each root and multiply the pair.
+~check It expands to $x^3 - 2x^2 - 5x + 10$, and all its coefficients are rational.
+?? expand((x-2)*(x-sqrt(5))*(x+sqrt(5)))==x**3-2*x**2-5*x+10
+@@frq 3,5 | On-level | Four crossings
+$f(x) = (x + 3)(x + 1)(x - 1)(x - 2)$
+
+[[plot -5 4 -16 16 | fn (x+3)(x+1)(x-1)(x-2) | @ -3,0 -1,0 1,0 2,0]]
+
+(a) [2] Without using the graph, find the leading term and state the end behavior.
+~plan Far from zero only the highest power matters. Get it by multiplying the first terms of the brackets.
+>> Leading term $x \cdot x \cdot x \cdot x = x^4$ || Multiply the $x$ from each of the four brackets. || M1
+~rule Leading term | $x^4$, with coefficient $1$
+>> Up at both ends || Use the even degree and the positive coefficient. || A1
+~rule End behavior | even degree, positive coefficient
+~check $f(4) = 7 \times 5 \times 3 \times 2$ and $f(-5) = (-2)(-4)(-6)(-7)$ are both positive.
+= $x^4$; up at both ends
+?? degree(expand((x+3)*(x+1)*(x-1)*(x-2)),x)==4
+(b) [2] State where $f(x) < 0$.
+~plan Negative means below the $x$-axis. Read the pieces of the graph between the zeros.
+>> $(-3, -1)$ and $(1, 2)$ || Find the intervals where the graph is below the axis. || M1
+~rule Sign between zeros | the zeros are $-3$, $-1$, $1$ and $2$
+>> $(-3, -1) \cup (1, 2)$ || Join the two pieces. Leave out the zeros, because $0$ is not negative. || A1
+~rule Interval notation | the ends are not included
+~check $f(-2) = (1)(-1)(-3)(-4) = -12$ is negative, and $f(0) = 6$ is positive.
+= $(-3, -1) \cup (1, 2)$
+?? (-2+3)*(-2+1)*(-2-1)*(-2-2)==-12 and 3*1*(-1)*(-2)==6
+@@frq 7,8 | On-level | A square base
+A box has a square base with sides of $(2x + 1)$ cm. Its height is $(x - 4)$ cm, where $x > 4$.
+(a) [3] Find its volume in expanded form.
+~plan The base is a square, so one bracket is squared. Expand that first, then multiply by the height.
+>> $(2x + 1)^2 = 4x^2 + 4x + 1$ || Square the side of the base. || A1
+~rule Square of a binomial | $a = 2x$, $b = 1$
+>> $(4x^2 + 4x + 1)(x - 4) = 4x^3 + 4x^2 + x - 16x^2 - 16x - 4$ || Multiply the base area by the height, term by term. || M1
+~rule Box volume | length and width $2x + 1$, height $x - 4$
+~rule Distributive property | $x$ and then $-4$ multiply the trinomial
+>> $4x^3 - 12x^2 - 15x - 4$ cm$^3$ || Combine the like terms. || A1
+~rule Like terms | $4 - 16 = -12$ and $1 - 16 = -15$
+~check At $x = 5$ the box is $11 \times 11 \times 1 = 121$, and $500 - 300 - 75 - 4 = 121$.
+= $4x^3 - 12x^2 - 15x - 4$ cm$^3$
+?? expand((2*x+1)**2*(x-4))==4*x**3-12*x**2-15*x-4
+@@frq 9,11 | On-level | Cubes with two letters
+(a) [3] Factor completely $16x^3y + 54y$.
+~plan Neither $16$ nor $54$ is a cube, but both are even. See what is left after the common factor comes out.
+>> $2y(8x^3 + 27)$ || Take out the GCF, $2y$. || M1
+~rule Greatest common factor | $2$ divides both numbers, and both terms have one $y$
+>> $= 2y\left((2x)^3 + 3^3\right)$ || Write the bracket as a sum of cubes. || M1
+>> $= 2y(2x + 3)(4x^2 - 6x + 9)$ || Use the pattern. || A1
+~rule Sum of cubes | $a = 2x$, $b = 3$
+~check Put $1$ for both letters. The first form gives $70$, and the factors give $2 \times 5 \times 7$.
+= $2y(2x + 3)(4x^2 - 6x + 9)$
+?? expand(2*y*(2*x+3)*(4*x**2-6*x+9))==16*x**3*y+54*y
+@@frq 10,14 | On-level | Terms on both sides
+(a) [4] Solve $4x^3 - x = 12x^2 - 3$.
+~plan Bring everything to one side. Four terms without a common factor point to grouping.
+>> $4x^3 - 12x^2 - x + 3 = 0$ || Subtract $12x^2$ and add $3$, then put the powers in order. || M1
+>> $4x^2(x - 3) - 1(x - 3) = 0$, so $(x - 3)(4x^2 - 1) = 0$ || Factor each pair and take out the common bracket. || M1
+~rule Factoring by grouping | the common bracket is $x - 3$
+>> $(x - 3)(2x - 1)(2x + 1) = 0$ || Factor the second bracket. || A1
+~rule Difference of squares | $a = 2x$, $b = 1$
+>> $x = 3$, $x = \dfrac12$ or $x = -\dfrac12$ || Set each factor equal to $0$. || A1
+~rule Zero product property | three factors, so three equations
+~check Both sides of the first equation are $105$ at $x = 3$, and both are $0$ at $x = \pm\tfrac12$.
+= $x = -\dfrac12, \dfrac12, 3$
+?? set(solve(4*x**3-x-12*x**2+3,x))=={3,R(1,2),-R(1,2)}
+@@frq 12,14 | On-level | A cubic in disguise
+(a) [4] Solve $x^6 + 8 = 9x^3$ for real $x$.
+~plan The exponent $6$ is twice $3$, so this is a quadratic in $x^3$. Make one side zero first.
+>> $x^6 - 9x^3 + 8 = 0$, so $u^2 - 9u + 8 = 0$ || Subtract $9x^3$. Let $u$ be $x^3$, so that $x^6 = u^2$. || M1
+~rule Power of a power | $x^6 = (x^3)^2$
+>> $(u - 1)(u - 8) = 0$ || Find the numbers with product $8$ and sum $-9$. || M1
+~rule Factoring a trinomial | $p = -1$, $q = -8$
+>> $x^3 = 1$ or $x^3 = 8$ || Set each factor equal to $0$ and put $x^3$ back. || A1
+~rule Zero product property | $u - 1 = 0$ or $u - 8 = 0$
+>> $x = 1$ or $x = 2$ || Take the cube roots. Each number has only one real cube root. || A1
+~rule Solving with odd powers | $n = 3$, with $k = 1$ and $k = 8$
+~check With $x = 2$ the two sides are $64 + 8$ and $9 \times 8$, both $72$.
+!> Do not write $\pm$ here. For example, $(-2)^3 = -8$, not $8$.
+= $x = 1, 2$
+?? solveset(k**6-9*k**3+8,k,S.Reals)==FiniteSet(1,2)
+@@frq 17 | On-level | From a graph
+The graph shows a cubic function.
+
+[[plot -5 4 -10 12 | fn 0.5(x+3)(x-1)(x-2) | pt -3,0 nw −3 | pt 1,0 sw 1 | pt 2,0 se 2 | pt 0,3 e (0, 3)]]
+
+(a) [3] Find the function, $f(x)$, in factored form.
+~plan The $x$-intercepts give three factors. The point $(0, 3)$ then fixes the number in front.
+>> $f(x) = a(x + 3)(x - 1)(x - 2)$ || Write a factor for each zero. Let $a$ be the leading coefficient. || M1
+~rule Factor theorem | the zeros are $-3$, $1$ and $2$
+>> $3 = a(3)(-1)(-2) = 6a$ || Put in $x = 0$ and $y = 3$. || M1
+>> $a = \dfrac12$, so $f(x) = \dfrac12(x + 3)(x - 1)(x - 2)$ || Divide by $6$ and write the function. || A1
+>> [[plot -5 4 -10 12 | fn 0.5(x+3)(x-1)(x-2) | pt 0,3 e (0, 3) | tag -2.4,8 w a = ½]]
+~check The graph rises on the far right, which fits a positive leading coefficient.
+= $f(x) = \dfrac12(x + 3)(x - 1)(x - 2)$
+?? R(1,2)*3*(-1)*(-2)==3
+@@frq 4,15 | On-level | Sketch from a description
+A cubic polynomial has a negative leading coefficient. Its only zeros are $-2$, which is a repeated root, and $1$. Its $y$-intercept is $4$.
+(a) [4] Sketch its graph.
+
+[[plot -5 4 -8 12 | grid]]
+~plan Turn each fact into a feature: what the ends do, how the curve meets each zero, and where it crosses the $y$-axis.
+>> Up on the left, down on the right || Use the odd degree and the negative coefficient. || A1
+~rule End behavior | degree $3$, negative coefficient
+>> Touches at $-2$ and crosses at $1$ || Use the power of each factor: $(x + 2)^2$ and $(x - 1)$. || A1A1
+~rule Repeated factor | $x + 2$ is squared and $x - 1$ is not
+>> [[plot -5 4 -8 12 | fn -(x+2)^2(x-1) | grid | pt -2,0 s −2 | pt 1,0 ne 1 | pt 0,4 ne (0, 4)]] || Join the features with one smooth curve through $(0, 4)$. || A1
+~check The rule $-(x + 2)^2(x - 1)$ fits: at $x = 0$ it gives $-(4)(-1) = 4$.
+= Touches at $(-2, 0)$, crosses at $(1, 0)$, passes through $(0, 4)$, falls on the right
+?? -(0+2)**2*(0-1)==4
+@@frq 13,14,17 | Multistage | A quartic, step by step
+$q(x) = x^4 + x^3 - 6x^2$
+(a) [3] Factor $q(x)$ completely.
+~plan All three terms share a power of $x$. After it comes out, an ordinary trinomial is left.
+>> $x^2(x^2 + x - 6)$ || Take out $x^2$. || M1
+~rule Greatest common factor | the lowest power is $x^2$
+>> $x^2(x + 3)(x - 2)$ || Find the numbers with product $-6$ and sum $1$. || M1A1
+~rule Factoring a trinomial | $p = 3$, $q = -2$
+~check The middle terms of the brackets are $3x$ and $-2x$, which add to $x$, as in $x^2 + x - 6$.
+= $x^2(x + 3)(x - 2)$
+?? expand(x**2*(x+3)*(x-2))==x**4+x**3-6*x**2
+(b) [2] Solve $q(x) = 0$, and say which root is repeated.
+~plan Each factor gives a root, and the power of a factor shows how often its root counts.
+>> $x = 0$, $x = -3$ or $x = 2$ || Set each factor of $x^2(x + 3)(x - 2)$ equal to $0$. || A1
+~rule Zero product property | three different factors
+>> $0$ is repeated || Look for the factor that is squared. || A1
+~rule Repeated factor | $x$ is squared
+~check Counting $0$ twice gives four roots, which matches the degree.
+= $-3$, $0$ (repeated) and $2$
+?? set(solve(x**4+x**3-6*x**2,x))=={-3,0,2}
+(c) [2] State where $q(x) < 0$.
+~plan The factor $x^2$ is never negative, so the sign comes from the other two brackets.
+>> $(x + 3)(x - 2) < 0$ for $-3 < x < 2$ || Find where the two brackets have opposite signs. || M1
+~rule Sign between zeros | the sign changes at $-3$ and at $2$, but not at $0$
+>> $(-3, 0) \cup (0, 2)$ || Leave out $x = 0$, where $q(x)$ is $0$. || A1
+~check $q(-1) = 1 - 1 - 6 = -6$ and $q(1) = -4$ are both negative.
+= $(-3, 0) \cup (0, 2)$
+?? 1-1-6==-6 and 1+1-6==-4
+(d) [2] Sketch $y = q(x)$.
+
+[[plot -5 4 -20 16 | grid]]
+~plan Use the roots and the sign of $q$. At the repeated root the curve must touch from below.
+>> Crosses at $-3$ and $2$, touches at $0$ || Mark how the curve meets the axis at each root. || M1
+~rule Repeated factor | $x^2$ makes the curve touch at $0$
+>> [[plot -5 4 -20 16 | fn x^4+x^3-6x^2 | grid | pt -3,0 sw −3 | pt 0,0 ne 0 | pt 2,0 se 2]] || Draw both ends going up, because the leading term is $x^4$. || A1
+~check $q(-2) = 16 - 8 - 24 = -16$, so the left dip is deeper than the right one.
+= Up at both ends, through $(-3, 0)$ and $(2, 0)$, touching at $(0, 0)$
+?? 16-8-24==-16
+@@frq 7,9,16 | Multistage | Three linked lengths
+A box is $x$ cm high. Its length and height add to $12$ cm. Its width and height add to $9$ cm.
+
+[[solid box 8.6 5.6 3.4 | h x]]
+
+(a) [2] Write the volume $V(x)$ in factored form and state the possible values of $x$.
+~plan Each sum gives one side in terms of $x$. Then every side must be longer than zero.
+>> Length $12 - x$, width $9 - x$, so $V = x(12 - x)(9 - x)$ || Take $x$ from each sum, then multiply the three lengths. || A1
+~rule Box volume | length $12 - x$, width $9 - x$, height $x$
+>> $0 < x < 9$ || Keep every length positive. The width reaches $0$ first. || R1
+~check A height of $1$ gives a box $11$ by $8$ by $1$, and the sums $11 + 1$ and $8 + 1$ are right.
+= $V = x(12 - x)(9 - x)$, $0 < x < 9$
+?? 11+1==12 and 8+1==9
+(b) [3] Expand $V(x) = x(12 - x)(9 - x)$.
+~plan Multiply the two brackets first and keep the single $x$ for the end.
+>> $x(108 - 12x - 9x + x^2)$ || Multiply the brackets term by term. || M1
+~rule Distributive property | each term of $12 - x$ multiplies each term of $9 - x$
+>> $x(x^2 - 21x + 108)$ || Combine the like terms. || A1
+~rule Like terms | $-12x - 9x = -21x$
+>> $x^3 - 21x^2 + 108x$ || Multiply each term by $x$. || A1
+~check Replace the letter with $1$: the first form gives $88$, and so does $1 \times 11 \times 8$.
+= $x^3 - 21x^2 + 108x$
+?? expand(x*(12-x)*(9-x))==x**3-21*x**2+108*x
+(c) [2] Use a calculator to find the greatest volume.
+~plan The greatest volume is the top of the graph between $0$ and $9$. The calculator finds it directly.
+>> Graph $y = x(12 - x)(9 - x)$ for $0 < x < 9$, then G-Solv, MAX || Set the window to fit the possible values of $x$. || M1
+~rule Local and global extrema | the highest point for $0 < x < 9$
+>> $V = 164$ cm$^3$ $(163.7\ldots)$ at $x = 3.39$ $(3.394\ldots)$ || Read both coordinates of the maximum. || A1
+>> [[plot 0 10 0 200 | fn x(12-x)(9-x) ; 0 9 | pt 3.394,163.7 n (3.39, 164) | xl x (cm) | yl V (cm³) | step 1 50]]
+~check The heights $3$ and $4$ give $162$ and $160$, both a little less.
+= $164$ cm$^3$ at $x = 3.39$
+?? near(N((7-sqrt(13))*(5+sqrt(13))*(2+sqrt(13))),164) and near(7-sqrt(13),3.39)

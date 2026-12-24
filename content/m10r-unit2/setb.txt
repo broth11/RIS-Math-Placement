@@ -1,0 +1,265 @@
+@@mcq 1 | Key idea
+Which root has the same value as $\sqrt[3]{27}$?
+* $\sqrt[4]{81}$ :: $3^4 = 81$.
+- $\sqrt[4]{27}$ :: Which number to the power $4$ would be $27$? ::: Kept the $27$ and changed only the index. $3^4$ is $81$.
+- $\sqrt{27}$ :: Compare it with $\sqrt{25}$. ::: Treated all roots of $27$ alike. $\sqrt{27}$ is a little more than $5$.
+- $\sqrt[6]{81}$ :: What is $3^6$? ::: The number is right for a fourth root, but the index is $6$.
+~plan Find the value of the first root. Then look for the option where that value, raised to the index, gives the number inside.
+>> $\sqrt[3]{27} = 3$ || Use $3^3 = 27$.
+~rule Meaning of an nth root | $n = 3$, $a = 27$, $b = 3$
+>> $\sqrt[4]{81} = 3$ || Use $3^4 = 81$.
+~rule Meaning of an nth root | $n = 4$, $a = 81$, $b = 3$
+~check $81 = 27 \times 3$, and one more factor of $3$ needs an index that is one greater.
+?? root(27,3)==3 and root(81,4)==3
+@@mcq 2 | Key idea
+Which expression is equal to $\dfrac19$?
+* $27^{-2/3}$ :: $27^{2/3} = 9$, and the minus sign takes the reciprocal.
+- $27^{2/3}$ :: Is the value more or less than $1$? ::: Left out the reciprocal. This is $9$.
+- $27^{-1/3}$ :: Look at the top number of the exponent. ::: Took the cube root and the reciprocal, but did not square. This is $\tfrac13$.
+- $-27^{2/3}$ :: What does a negative exponent mean? ::: A negative exponent does not give a negative number. This is $-9$.
+~plan The answer is a small positive number, so expect a negative exponent. Then match the $9$.
+>> $27^{-2/3} = \dfrac{1}{27^{2/3}}$ || Move the power to the bottom of a fraction.
+~rule Negative exponent | $a = 27$, $n = \tfrac23$
+>> $= \dfrac{1}{\left(\sqrt[3]{27}\right)^2} = \dfrac{1}{3^2} = \dfrac19$ || Take the cube root, then square.
+~rule Rational exponent | $a = 27$, $m = 2$, $n = 3$
+~check In powers of $3$: $\left(3^3\right)^{-2/3} = 3^{-2}$, which is $\tfrac19$.
+?? S(27)**R(-2,3)==R(1,9)
+@@mcq 6 | Key idea
+If $\sqrt{k} + \sqrt{12} = 5\sqrt3$, what is $k$?
+* $27$ :: $3\sqrt3 + 2\sqrt3 = 5\sqrt3$.
+- $63$ :: Roots cannot be added under one root sign. ::: Used $75 - 12$, but $\sqrt{a} + \sqrt{b}$ is not $\sqrt{a + b}$.
+- $9$ :: The $\sqrt3$ is part of what is left. ::: Found that $3$ is needed in front of $\sqrt3$, but squared only the $3$.
+- $3$ :: Which root has the value $3\sqrt3$? ::: Stopped at the number in front of $\sqrt3$.
+~plan Write $\sqrt{12}$ with a $\sqrt3$ in it. Then see how many more $\sqrt3$ are needed to make five.
+>> $\sqrt{12} = \sqrt{4} \cdot \sqrt{3} = 2\sqrt3$ || Take the square factor out.
+~rule Product of roots | $12 = 4 \times 3$
+>> $\sqrt{k} = 5\sqrt3 - 2\sqrt3 = 3\sqrt3$ || Subtract the like radicals.
+~rule Like radicals | $5 - 2 = 3$
+>> $k = \left(3\sqrt3\right)^2 = 9 \times 3 = 27$ || Square both sides.
+~rule Squaring both sides | $A = \sqrt{k}$, $B = 3\sqrt3$
+~check As decimals, the two terms are about $5.196$ and $3.464$. Their sum, $8.660$, is $5\sqrt3$.
+?? simplify(sqrt(27)+sqrt(12)-5*sqrt(3))==0
+@@mcq 7 | Key idea
+Which function has the domain $x \ge -3$ and the range $y \ge 1$?
+* $y = \sqrt{x + 3} + 1$ :: The curve starts at $(-3, 1)$ and goes up.
+- $y = \sqrt{x - 3} + 1$ :: For which $x$ is the inside $0$? ::: The range is right, but this starts at $x = 3$. The sign inside is the opposite.
+- $y = -\sqrt{x + 3} + 1$ :: Which way does the curve go from its start? ::: The start is right, but the minus sign sends the curve down, so $y \le 1$.
+- $y = \sqrt{x + 1} - 3$ :: Which number belongs inside the root? ::: Swapped the two numbers. This has domain $x \ge -1$ and range $y \ge -3$.
+~plan Both inequalities start at an end value. Together these two values are the starting point of the curve.
+>> Starting point $(-3, 1)$ || Take the least $x$ and the least $y$.
+~rule Square root graph | $h = -3$, $k = 1$
+>> $y = \sqrt{x + 3} + 1$ || Use a positive root, because $y$ goes up from $1$.
+>> [[plot -5 8 -2 6 | root 1,-3,1 | pt -3,1 s (−3, 1)]]
+~check The input $1$ gives $\sqrt4 + 1 = 3$, which is above $1$.
+?? sqrt(1+3)+1==3
+@@mcq 12 | Key idea
+The inverse of $f(x) = x^2$ is not a function. Which change makes the inverse a function?
+* Use only $x \ge 0$ :: Then each height is reached only once.
+- Use only $x \ge -2$ :: Are there still two inputs with the same height? ::: The inputs $-1$ and $1$ are both still allowed, and both give $1$.
+- Use $f(x) = x^2 + 3$ :: Does moving the graph up change its shape? ::: Moved the graph, but a horizontal line can still meet it twice.
+- Use $f(x) = -x^2$ :: Does turning the graph over change its shape? ::: Reflected the graph, but a horizontal line can still meet it twice.
+~plan The trouble is that two inputs share one output. Look for the change that removes one input from every pair.
+>> [[plot -3 3 -1 6 | fn x^2 ; 0 3 | fd x^2 ; -3 0 | dash 0,4 | pt 2,4 se (2, 4)]] || On x ≥ 0 (solid), a horizontal line meets the graph once.
+>> $x \ge 0$ keeps only one half of the parabola || Test the half with a horizontal line.
+~rule Horizontal line test | each line meets the half $x \ge 0$ at most once
+~check On this half the inverse is $y = \sqrt{x}$, which gives one output for each input.
+?? sqrt(4)==2
+@@mcq 13 | Key idea
+The inverse of $f$ is $f^{-1}(x) = 3x - 12$. What is $f(x)$?
+* $\dfrac{x}{3} + 4$ :: Swapping and solving gives $\dfrac{x + 12}{3}$.
+- $\dfrac{x}{3} + 12$ :: The $12$ is divided by $3$ as well. ::: Divided only the $x$ by $3$.
+- $\dfrac{x}{3} - 4$ :: What undoes subtracting $12$? ::: Kept the minus sign. Adding undoes subtracting.
+- $\dfrac{1}{3x - 12}$ :: $f^{-1}$ does not mean $1$ over $f$. ::: Took the reciprocal, but the $-1$ here is not an exponent.
+~plan Undoing the inverse brings back $f$, so use the usual method: swap the letters and solve.
+>> $x = 3y - 12$ || Swap $x$ and $y$.
+~rule Inverse points | the input and output change places
+>> $y = \dfrac{x + 12}{3} = \dfrac{x}{3} + 4$ || Add $12$, then divide every term by $3$.
+~rule Splitting a fraction | $p = x$, $q = 12$, $r = 3$
+~check $f(6) = 6$ from this rule, and $f^{-1}(6) = 18 - 12 = 6$.
+?? expand(3*(x/3+4)-12)==x
+@@mcq 15 | Key idea
+$f(x) = 2x$, and $f(g(x)) = 2x + 6$. What is $g(x)$?
+* $x + 3$ :: $2(x + 3) = 2x + 6$.
+- $x + 6$ :: Work out $f(x + 6)$. ::: Expected $f$ to double only the $x$. It doubles the $6$ too and gives $12$.
+- $2x + 6$ :: Work out $f(2x + 6)$. ::: Gave the result of the whole composition, not the inside function.
+- $6$ :: Work out $f(6)$. ::: Subtracted $f(x)$ from the result, but $g$ is inside $f$, not added to it.
+~plan $g$ works first and $f$ then doubles its output. So the output of $g$ is half of the result.
+>> $2 \cdot g(x) = 2x + 6$ || Put $g(x)$ into $f$.
+~rule Composite function | the inside function is $g$
+>> $g(x) = x + 3$ || Divide both sides by $2$.
+~check With $x = 1$: $g$ gives $4$, then $f$ gives $8$, and $2 + 6 = 8$.
+?? expand(2*(x+3))==2*x+6
+@@frq 2,4 | On-level | Powers of ten and two letters
+(a) [3] Evaluate $1000^{4/3} \cdot 100^{-1/2}$.
+~plan Both bases are powers of $10$, so each root is easy. Do the roots before the powers.
+>> $1000^{4/3} = \left(\sqrt[3]{1000}\right)^4 = 10^4$ || Take the cube root, then raise it to the power $4$. || A1
+~rule Rational exponent | $a = 1000$, $m = 4$, $n = 3$
+>> $100^{-1/2} = \dfrac{1}{\sqrt{100}} = \dfrac{1}{10}$ || Take the reciprocal of the square root. || M1
+~rule Negative exponent | $a = 100$, $n = \tfrac12$
+>> $10^4 \times \dfrac{1}{10} = 1000$ || Multiply the two values. || A1
+~check With exponents of $10$ only: $4 - 1 = 3$, and $10^3$ is the answer.
+= $1000$
+?? S(1000)**R(4,3)*S(100)**R(-1,2)==1000
+(b) [3] Simplify $\dfrac{\left(x^{1/2}\,y^{2/3}\right)^6}{x\,y^5}$, with $x, y > 0$. Use no negative exponents.
+~plan The power $6$ clears both fractions in the exponents. After that, divide one letter at a time.
+>> $\left(x^{1/2}\,y^{2/3}\right)^6 = x^3 y^4$ || Multiply each exponent by $6$. || M1
+~rule Power of a product | $n = 6$
+~rule Power of a power | $\tfrac12 \times 6 = 3$ and $\tfrac23 \times 6 = 4$
+>> $\dfrac{x^3 y^4}{x\,y^5} = x^{3-1}\,y^{4-5} = x^2 y^{-1}$ || Subtract the exponents for each letter. || A1
+~rule Quotient rule | $3 - 1 = 2$ for $x$, and $4 - 5 = -1$ for $y$
+>> $\dfrac{x^2}{y}$ || Write the negative exponent as a division. || A1
+~rule Negative exponent | $a = y$, $n = 1$
+~check With $x = 1$ and $y = 8$ the top is $4^6 = 4096$ and the bottom is $32\,768$, which gives $\tfrac18$.
+= $\dfrac{x^2}{y}$
+?? 4**6*8==8**5
+@@frq 5,6 | On-level | Brackets and a rectangle
+(a) [3] Expand and simplify $\left(2\sqrt3 + \sqrt5\right)\left(\sqrt3 - \sqrt5\right)$.
+~plan Treat the roots like letters: there are four products. Two of them turn into whole numbers.
+>> $2\sqrt3\sqrt3 - 2\sqrt3\sqrt5 + \sqrt5\sqrt3 - \sqrt5\sqrt5$ || Multiply each term by each term. || M1
+~rule Distributive property | $2\sqrt3$ and then $\sqrt5$ multiply the second bracket
+>> $= 6 - 2\sqrt{15} + \sqrt{15} - 5$ || Work out each product. || A1
+~rule Product of roots | $\sqrt3 \cdot \sqrt5 = \sqrt{15}$
+>> $= 1 - \sqrt{15}$ || Combine the whole numbers and the like radicals. || A1
+~rule Like radicals | $-2 + 1 = -1$
+~check The brackets are about $5.700$ and $-0.504$, so the product is near $-2.873$. The answer has the same value.
+= $1 - \sqrt{15}$
+?? simplify(expand((2*sqrt(3)+sqrt(5))*(sqrt(3)-sqrt(5)))-(1-sqrt(15)))==0
+(b) [4] A rectangle has an area of $22$ cm$^2$ and a width of $\left(4 + \sqrt5\right)$ cm. Find its length with no root in a denominator.
+
+[[geo auto 210 210 | poly 0,0 3.53,0 3.53,6.24 0,6.24 | side 3.53,0 0,0 length | side 3.53,6.24 3.53,0 4 + √5 | name 1.76,3.1 22 cm²]]
+
+~plan Length is area over width, which puts a root on the bottom. The conjugate removes it.
+>> $\dfrac{22}{4 + \sqrt5}$ || Divide the area by the width. || M1
+~rule Area of a rectangle | $A = 22$, $w = 4 + \sqrt5$
+>> $= \dfrac{22}{4 + \sqrt5} \cdot \dfrac{4 - \sqrt5}{4 - \sqrt5}$ || Multiply top and bottom by the conjugate, $4 - \sqrt5$. || M1
+>> $= \dfrac{22\left(4 - \sqrt5\right)}{16 - 5} = \dfrac{22\left(4 - \sqrt5\right)}{11}$ || Multiply out the bottom. The roots cancel. || A1
+~rule Difference of squares | $a = 4$, $b = \sqrt5$
+>> $= 8 - 2\sqrt5$ cm || Divide $22$ by $11$ and expand. || A1
+~check Multiply back: $\left(8 - 2\sqrt5\right)\left(4 + \sqrt5\right)$. The terms with $\sqrt5$ cancel, and $32 - 10$ is $22$.
+= $8 - 2\sqrt5$ cm
+?? simplify(expand((8-2*sqrt(5))*(4+sqrt(5))))==22
+@@frq 7,8 | On-level | A moved cube root
+$g(x) = \sqrt[3]{x + 1} - 2$
+(a) [2] Describe the transformations that take the graph of $y = \sqrt[3]{x}$ to the graph of $g$.
+~plan One number is inside the root and one is outside. Inside moves sideways, outside moves up or down.
+>> $1$ unit left || Read the $+1$ inside the root. It works the opposite way. || A1
+~rule Transformations | $h = -1$
+>> $2$ units down || Read the $-2$ outside the root. || A1
+~rule Transformations | $k = -2$
+~check The center point $(0, 0)$ should move to $(-1, -2)$, and $\sqrt[3]{-1 + 1} - 2 = -2$.
+= $1$ left and $2$ down
+?? root(0,3)-2==-2
+(b) [2] Sketch $g$.
+
+[[plot -10 9 -6 3 | grid]]
+~plan Choose inputs that make $x + 1$ a perfect cube, so that the heights are whole numbers.
+>> $(-9, -4)$, $(-2, -3)$, $(-1, -2)$, $(0, -1)$, $(7, 0)$ || Use $x + 1 = -8, -1, 0, 1, 8$. || M1
+~rule Meaning of an nth root | the cube roots are $-2, -1, 0, 1, 2$
+>> [[plot -10 9 -6 3 | grid | root 1,-1,-2,3 | pt -9,-4 s (−9, −4) | pt -1,-2 se (−1, −2) | pt 7,0 n (7, 0)]] || Join the points. The curve is steepest at $(-1, -2)$. || A1
+~check The two sides match by a half turn about $(-1, -2)$, as they do for $y = \sqrt[3]{x}$ about the origin.
+= Curve through $(-9, -4)$, $(-1, -2)$ and $(7, 0)$
+?? root(8,3)-2==0
+@@frq 10 | On-level | Isolate the root
+(a) [4] Solve $x - \sqrt{x + 7} = 5$.
+~plan Squaring now would not remove the root. Get the root alone first, and test the answers at the end.
+>> $x - 5 = \sqrt{x + 7}$ || Subtract $5$ and add the root to both sides. || M1
+>> $x^2 - 10x + 25 = x + 7$ || Square both sides. || M1
+~rule Squaring both sides | $A = x - 5$, $B = \sqrt{x + 7}$
+~rule Square of a binomial | $a = x$, $b = 5$
+>> $x^2 - 11x + 18 = 0$, so $x = 9$ or $x = 2$ || Collect the terms and factor: $(x - 9)(x - 2) = 0$. || A1
+~rule Factoring a trinomial | $p = -9$, $q = -2$
+>> $x = 9$ only || Test both. $2 - \sqrt9 = -1$ is not $5$, so reject $x = 2$. || R1
+~check $x = 9$ makes the root exactly $4$, and $9 - 4$ is the $5$ that is needed.
+= $x = 9$
+?? 9-sqrt(16)==5 and 2-sqrt(9)!=5 and set(solve(x**2-11*x+18,x))=={9,2}
+@@frq 13,14 | On-level | A falling line and its inverse
+$f(x) = 8 - 2x$
+(a) [2] Find $f^{-1}(x)$.
+~plan Swap the letters. Then get $y$ alone, watching the minus sign in front of $2y$.
+>> $x = 8 - 2y$ || Swap $x$ and $y$. || M1
+~rule Inverse points | the input and output change places
+>> $2y = 8 - x$, so $f^{-1}(x) = \dfrac{8 - x}{2}$ || Add $2y$, subtract $x$, then divide by $2$. || A1
+~check One pair is enough to see it: $f$ takes $1$ to $6$, and the inverse takes $6$ back to $1$.
+= $f^{-1}(x) = \dfrac{8 - x}{2}$
+?? expand((8-(8-2*x))/2)==x
+(b) [2] Sketch $f(x) = 8 - 2x$ and its inverse on the same axes.
+
+[[plot -2 10 -2 10 | grid]]
+~plan You do not need the rule of the inverse to draw it. Swap the coordinates of two points on $f$.
+>> $(0, 8)$ and $(4, 0)$ on $f$ give $(8, 0)$ and $(0, 4)$ on $f^{-1}$ || Find the intercepts of $f$ and swap them. || M1
+~rule Inverse points | $(0, 8)$ gives $(8, 0)$, and $(4, 0)$ gives $(0, 4)$
+>> [[plot -2 10 -2 10 | grid | line -2,8 | line -0.5,4 | dash 1,0 | pt 0,8 e (0, 8) | pt 8,0 ne (8, 0) | pt 4,0 sw (4, 0) | pt 0,4 w (0, 4) | name 1.7,6 f | name 6.4,1.7 f⁻¹ | name 8,9 y = x]] || Draw both lines. They are mirror images in $y = x$. || A1
+~check They cross at $x = 8 - 2x$, which is $x = \tfrac83$, and that point is on the line $y = x$.
+= Lines $y = 8 - 2x$ and $y = \dfrac{8 - x}{2}$, mirror images in $y = x$
+?? 8-2*R(8,3)==R(8,3) and (8-R(8,3))/2==R(8,3)
+@@frq 10,11 | On-level | Keep the domain in mind
+(a) [3] Solve $3 - \sqrt{x + 1} > 0$.
+~plan Get the root on its own side. The root also needs its inside to be at least zero, which gives a second limit.
+>> $\sqrt{x + 1} < 3$ || Add the root to both sides. || M1
+~rule Adding to both sides | $c = \sqrt{x + 1}$
+>> $x + 1 < 9$, so $x < 8$ || Square both sides. Both are at least $0$, so the order stays. || A1
+~rule Roots keep order | $a = x + 1$, $b = 9$
+>> $-1 \le x < 8$ || Add the limit from the domain, $x + 1 \ge 0$. || A1
+~rule Even root domain | the radicand is $x + 1$
+>> [[nl -4 10 | [-1,8)]]
+~check $x = 3$ gives $3 - 2 = 1 > 0$, while $x = 8$ gives exactly $0$ and is left out.
+= $-1 \le x < 8$
+?? 3-sqrt(3+1)==1 and 3-sqrt(8+1)==0
+@@frq 1,9,13 | Multistage | A cubic and its inverse
+$f(x) = (x + 2)^3 - 1$
+(a) [2] Find $f(0)$ and $f(-3)$.
+~plan Work inside the bracket first. A negative number stays negative when it is cubed.
+>> $f(0) = 2^3 - 1 = 7$ || Put in $x = 0$. || A1
+~rule Function notation | the input is $0$
+>> $f(-3) = (-1)^3 - 1 = -2$ || Put in $x = -3$. || A1
+~rule Sign of a power | the exponent $3$ is odd
+~check The graph rises from left to right, and $-2$ at $x = -3$ is lower than $7$ at $x = 0$.
+= $7$ and $-2$
+?? 2**3-1==7 and (-1)**3-1==-2
+(b) [3] Find $f^{-1}(x)$.
+~plan Swap the letters, then undo the steps from the outside in: the $-1$, the cube, the $+2$.
+>> $x = (y + 2)^3 - 1$ || Swap $x$ and $y$. || M1
+~rule Inverse points | the input and output change places
+>> $\sqrt[3]{x + 1} = y + 2$ || Add $1$ to both sides, then take the cube root. || M1
+~rule Cubing both sides | read backwards, with $B = y + 2$
+>> $f^{-1}(x) = \sqrt[3]{x + 1} - 2$ || Subtract $2$. || A1
+~check The input $1$ goes to $27 - 1 = 26$, and the inverse brings $26$ back to $3 - 2 = 1$.
+= $f^{-1}(x) = \sqrt[3]{x + 1} - 2$
+?? root(27,3)-2==1 and 3**3-1==26
+(c) [2] Use $f(0) = 7$ to write down $f^{-1}(7)$. Then find $f^{-1}(-9)$.
+~plan The inverse runs backwards, so a known value of $f$ needs no new work. The second value comes from the rule.
+>> $f^{-1}(7) = 0$ || Swap the input and the output. || A1
+~rule Inverse points | $(0, 7)$ is on $f$
+>> $f^{-1}(-9) = \sqrt[3]{-9 + 1} - 2 = -2 - 2 = -4$ || Put $-9$ into the inverse. || A1
+~rule Meaning of an nth root | $(-2)^3 = -8$
+~check Send $-4$ forward through $f$: $(-2)^3 - 1$ is $-9$, where we started.
+= $0$ and $-4$
+?? (-4+2)**3-1==-9
+@@frq 5,8,15 | Multistage | How far can you see?
+From a height of $h$ meters above the sea, the distance to the horizon is about $d = \sqrt{13h}$ kilometers.
+(a) [2] Find $d$ when $h = 52$.
+~plan $52$ is a multiple of $13$, so expect a perfect square under the root.
+>> $d = \sqrt{13 \times 52} = \sqrt{13 \times 13 \times 4}$ || Put in $h = 52$ and look for square factors. || M1
+~rule Product of roots | $13^2$ and $4$
+>> $= 13 \times 2 = 26$ km || Take both roots. || A1
+~check $d$ is half of $h$ here, and $13$ is half of $26$: $26^2 = 13 \times 52$, both $676$.
+= $26$ km
+?? sqrt(13*52)==26
+(b) [3] Find $h$ when $d = 39$.
+~plan Now the unknown is under the root, so square both sides to reach it.
+>> $39 = \sqrt{13h}$ || Put in $d = 39$. || M1
+>> $1521 = 13h$ || Square both sides. || A1
+~rule Squaring both sides | $A = 39$, $B = \sqrt{13h}$
+>> $h = 117$ m || Divide by $13$. || A1
+~check $13 \times 117 = 1521$, and its root is $39$.
+= $117$ m
+?? sqrt(13*117)==39
+(c) [2] A balloon is $h(t) = 2t$ meters high after $t$ seconds. Write $d$ in terms of $t$, and explain how $d$ changes when $t$ becomes $4$ times as large.
+~plan The height goes into the formula for $d$, so one function sits inside the other.
+>> $d(h(t)) = \sqrt{13 \times 2t} = \sqrt{26t}$ || Replace $h$ with $2t$. || A1
+~rule Composite function | the inside function is $h(t) = 2t$
+>> $\sqrt{26 \times 4t} = 2\sqrt{26t}$, so $d$ is doubled || Take the factor $4$ out of the root. || R1
+~rule Product of roots | $\sqrt4 = 2$
+~check At $t = 26$ the distance is $26$ km, and at $t = 104$ it is $\sqrt{2704} = 52$ km.
+= $d = \sqrt{26t}$; it is doubled
+?? sqrt(26*26)==26 and sqrt(26*104)==52

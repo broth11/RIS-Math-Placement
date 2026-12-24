@@ -7385,7 +7385,7 @@ window.UNITS.t1={
  ],
  "set": [
   {
-   "id": "t1-s-m1",
+   "id": "t1-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "What is the degree of $(x^2 + 1)(x^3 - 2)$?",
@@ -7397,9 +7397,10 @@ window.UNITS.t1={
      "y": "Looked at the first factor alone."
     },
     {
-     "t": "$5$",
-     "fb": "Degrees add when polynomials are multiplied.",
-     "ok": true
+     "t": "$6$",
+     "fb": "Degrees do not multiply.",
+     "ok": false,
+     "y": "Multiplied the two degrees instead of adding them."
     },
     {
      "t": "$3$",
@@ -7408,10 +7409,9 @@ window.UNITS.t1={
      "y": "Took only the larger degree."
     },
     {
-     "t": "$6$",
-     "fb": "Degrees do not multiply.",
-     "ok": false,
-     "y": "Multiplied the two degrees instead of adding them."
+     "t": "$5$",
+     "fb": "Degrees add when polynomials are multiplied.",
+     "ok": true
     }
    ],
    "sol": [
@@ -7441,16 +7441,16 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-m2",
+   "id": "t1-a-s-m2",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A polynomial graph falls on the left and rises on the right. Which is possible?",
    "opts": [
     {
-     "t": "$f(x) = x^4$",
-     "fb": "This rises on both sides.",
+     "t": "$f(x) = -x^3$",
+     "fb": "This rises on the left.",
      "ok": false,
-     "y": "An even degree makes both ends go the same way."
+     "y": "A negative leading coefficient makes the left end rise."
     },
     {
      "t": "$f(x) = -x^4$",
@@ -7459,15 +7459,15 @@ window.UNITS.t1={
      "y": "Both ends fall for this one."
     },
     {
-     "t": "$f(x) = -x^3$",
-     "fb": "This rises on the left.",
-     "ok": false,
-     "y": "A negative leading coefficient makes the left end rise."
-    },
-    {
      "t": "$f(x) = 2x^3 - x$",
      "fb": "Odd degree with a positive leading coefficient.",
      "ok": true
+    },
+    {
+     "t": "$f(x) = x^4$",
+     "fb": "This rises on both sides.",
+     "ok": false,
+     "y": "An even degree makes both ends go the same way."
     }
    ],
    "sol": [
@@ -7501,7 +7501,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-m3",
+   "id": "t1-a-s-m3",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A graph is above the $x$-axis and falling at $x = 2$. Which is true there?",
@@ -7513,6 +7513,12 @@ window.UNITS.t1={
      "y": "A value of $0$ would put the point on the axis."
     },
     {
+     "t": "$f(2) > 0$ and $f$ is increasing",
+     "fb": "Falling means decreasing.",
+     "ok": false,
+     "y": "A falling graph is decreasing."
+    },
+    {
      "t": "$f(2) > 0$ and $f$ is decreasing",
      "fb": "Position and direction are separate facts.",
      "ok": true
@@ -7522,12 +7528,6 @@ window.UNITS.t1={
      "fb": "Above the axis means positive.",
      "ok": false,
      "y": "Above the axis means that the value is positive."
-    },
-    {
-     "t": "$f(2) > 0$ and $f$ is increasing",
-     "fb": "Falling means decreasing.",
-     "ok": false,
-     "y": "A falling graph is decreasing."
     }
    ],
    "sol": [
@@ -7561,7 +7561,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-m4",
+   "id": "t1-a-s-m4",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Which is $(x - 6)^2$?",
@@ -7573,15 +7573,15 @@ window.UNITS.t1={
      "y": "That is the product $(x - 6)(x + 6)$."
     },
     {
-     "t": "$x^2 - 12x + 36$",
-     "fb": "The middle term is $2(x)(-6)$.",
-     "ok": true
-    },
-    {
      "t": "$x^2 - 6x + 36$",
      "fb": "The middle term is doubled.",
      "ok": false,
      "y": "Took the product of the two parts once instead of twice."
+    },
+    {
+     "t": "$x^2 - 12x + 36$",
+     "fb": "The middle term is $2(x)(-6)$.",
+     "ok": true
     },
     {
      "t": "$x^2 + 36$",
@@ -7625,11 +7625,17 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-m5",
+   "id": "t1-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which has $(x + 1)$ as a factor?",
    "opts": [
+    {
+     "t": "$x^2 + 1$",
+     "fb": "It has no real zero.",
+     "ok": false,
+     "y": "At $x = -1$ it gives $2$, not $0$."
+    },
     {
      "t": "$x^3 - 1$",
      "fb": "Its factor is $x - 1$.",
@@ -7646,12 +7652,6 @@ window.UNITS.t1={
      "fb": "It is not $0$ at $x = -1$.",
      "ok": false,
      "y": "At $x = -1$ it gives $-1$, not $0$."
-    },
-    {
-     "t": "$x^2 + 1$",
-     "fb": "It has no real zero.",
-     "ok": false,
-     "y": "At $x = -1$ it gives $2$, not $0$."
     }
    ],
    "sol": [
@@ -7681,22 +7681,22 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-m6",
+   "id": "t1-a-s-m6",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "How many different real solutions does $x^4 + 5x^2 + 4 = 0$ have?",
    "opts": [
     {
-     "t": "$4$",
-     "fb": "That would need positive values of $x^2$.",
-     "ok": false,
-     "y": "Four real roots would need two positive values of $x^2$."
-    },
-    {
      "t": "$1$",
      "fb": "$x = 0$ gives $4$, not $0$.",
      "ok": false,
      "y": "At $x = 0$ the value is $4$, so that is not a root."
+    },
+    {
+     "t": "$4$",
+     "fb": "That would need positive values of $x^2$.",
+     "ok": false,
+     "y": "Four real roots would need two positive values of $x^2$."
     },
     {
      "t": "$2$",
@@ -7741,11 +7741,16 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-m7",
+   "id": "t1-a-s-m7",
    "type": "mcq",
    "kind": "First step",
    "stem": "Which cubic has zeros $0$, $3$ and $-3$?",
    "opts": [
+    {
+     "t": "$x^3 - 9x$",
+     "fb": "It is $x(x - 3)(x + 3)$.",
+     "ok": true
+    },
     {
      "t": "$x^3 - 3x$",
      "fb": "Its zeros are $0$ and $\\pm\\sqrt3$.",
@@ -7753,21 +7758,16 @@ window.UNITS.t1={
      "y": "Its other zeros are $\\pm\\sqrt3$, not $\\pm3$."
     },
     {
-     "t": "$x^3 + 9x$",
-     "fb": "Its only real zero is $0$.",
-     "ok": false,
-     "y": "Its second bracket is never zero."
-    },
-    {
-     "t": "$x^3 - 9x$",
-     "fb": "It is $x(x - 3)(x + 3)$.",
-     "ok": true
-    },
-    {
      "t": "$x^2 - 9$",
      "fb": "It does not have $0$ as a zero.",
      "ok": false,
      "y": "It has no factor $x$, so $0$ is not a zero."
+    },
+    {
+     "t": "$x^3 + 9x$",
+     "fb": "Its only real zero is $0$.",
+     "ok": false,
+     "y": "Its second bracket is never zero."
     }
    ],
    "sol": [
@@ -7806,7 +7806,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f1",
+   "id": "t1-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Read a polynomial",
@@ -7897,7 +7897,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f2",
+   "id": "t1-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Expand",
@@ -7965,7 +7965,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f3",
+   "id": "t1-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Factor with cubes",
@@ -8020,7 +8020,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f4",
+   "id": "t1-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Group and solve",
@@ -8097,7 +8097,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f5",
+   "id": "t1-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Quadratic form",
@@ -8174,7 +8174,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f6",
+   "id": "t1-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Build a function",
@@ -8229,7 +8229,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f7",
+   "id": "t1-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Sketch a double root",
@@ -8289,7 +8289,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f8",
+   "id": "t1-a-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "One polynomial, four ways",
@@ -8445,7 +8445,7 @@ window.UNITS.t1={
    "calc": false
   },
   {
-   "id": "t1-s-f9",
+   "id": "t1-a-s-f9",
    "type": "frq",
    "level": "Multistage",
    "title": "An open box",
@@ -8551,6 +8551,1242 @@ window.UNITS.t1={
       }
      ],
      "ans": "$144$ cm$^3$ at $x = 2$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    7,
+    9,
+    16
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "t1-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The product $(2x^2 - 1)(x^n + 3)$ has degree $7$. What is $n$?",
+   "opts": [
+    {
+     "t": "$7$",
+     "fb": "The first bracket also has a degree.",
+     "ok": false,
+     "y": "Gave the whole degree to one bracket and forgot the $x^2$ in the other."
+    },
+    {
+     "t": "$3.5$",
+     "fb": "Look at what happens to exponents when powers are multiplied.",
+     "ok": false,
+     "y": "Multiplied the degrees, $2n = 7$. Exponents add in a product."
+    },
+    {
+     "t": "$5$",
+     "fb": "$2 + 5 = 7$.",
+     "ok": true
+    },
+    {
+     "t": "$9$",
+     "fb": "Test it: what is $x^2 \\cdot x^9$?",
+     "ok": false,
+     "y": "Added $2$ to $7$ instead of taking it away."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Only the leading terms decide the degree of a product, so ignore the $-1$ and the $3$."
+    },
+    {
+     "w": "$2x^2 \\cdot x^n = 2x^{n+2}$",
+     "r": "Multiply the two leading terms.",
+     "rules": [
+      [
+       "Degree of a product",
+       "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+       "the degrees are $2$ and $n$"
+      ]
+     ],
+     "y": "The highest power of the product comes from multiplying the highest power of each factor."
+    },
+    {
+     "w": "$n + 2 = 7$, so $n = 5$",
+     "r": "Set the degree equal to $7$."
+    },
+    {
+     "k": "$(2x^2 - 1)(x^5 + 3) = 2x^7 - x^5 + 6x^2 - 3$ has greatest exponent $7$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-m2",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "For which function does $f(x) \\to -\\infty$ at both ends?",
+   "opts": [
+    {
+     "t": "$f(x) = 2x - x^3$",
+     "fb": "What does an odd degree do to the two ends?",
+     "ok": false,
+     "y": "The leading coefficient is negative, but an odd degree sends the ends opposite ways."
+    },
+    {
+     "t": "$f(x) = x^3 - 2x^4$",
+     "fb": "The leading term is $-2x^4$.",
+     "ok": true
+    },
+    {
+     "t": "$f(x) = 2x^4 - x^3$",
+     "fb": "Look at the sign of the $x^4$ term.",
+     "ok": false,
+     "y": "Both ends go the same way here, but a positive coefficient sends them up."
+    },
+    {
+     "t": "$f(x) = 3x^2 - 5$",
+     "fb": "The leading term is not the constant.",
+     "ok": false,
+     "y": "Looked at the $-5$. The leading term $3x^2$ sends both ends up."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Two facts are needed: ends that agree, and ends that go down. The terms may not be in order."
+    },
+    {
+     "w": "$x^3 - 2x^4 = -2x^4 + x^3$",
+     "r": "Write the term with the greatest power first.",
+     "rules": [
+      [
+       "Leading term",
+       "for large $|x|$, a polynomial behaves like its leading term",
+       "$-2x^4$"
+      ]
+     ],
+     "y": "At $x = 100$, $x^3$ is $1\\,000\\,000$ while $5x^2$ is only $50\\,000$. The gap keeps growing."
+    },
+    {
+     "w": "Both ends down",
+     "r": "Use the even degree, $4$, and the negative coefficient, $-2$.",
+     "rules": [
+      [
+       "End behavior",
+       "even degree: both ends go the same way. Odd degree: opposite ways",
+       "even degree, negative coefficient"
+      ]
+     ],
+     "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+    },
+    {
+     "k": "$f(10) = 1000 - 20\\,000$ and $f(-10) = -1000 - 20\\,000$ are both far below zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-m3",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A function $f$ is increasing on $(-\\infty, 0)$ and $(4, \\infty)$, and decreasing on $(0, 4)$. Which must be true?",
+   "opts": [
+    {
+     "t": "$f(1) > 0$",
+     "fb": "Falling says nothing about being above the axis.",
+     "ok": false,
+     "y": "Mixed up decreasing with positive. The whole graph could be below the axis."
+    },
+    {
+     "t": "$f(5) < f(4)$",
+     "fb": "What does the graph do after $x = 4$?",
+     "ok": false,
+     "y": "Carried on the fall past $x = 4$, where the function starts to increase."
+    },
+    {
+     "t": "$f(0) = 0$",
+     "fb": "What changes at $x = 0$?",
+     "ok": false,
+     "y": "The graph turns at $x = 0$, but that does not have to happen on the $x$-axis."
+    },
+    {
+     "t": "$f(1) > f(3)$",
+     "fb": "On $(0, 4)$ the graph falls, so the earlier point is higher.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Increasing and decreasing compare one height with another. They never tell you the height itself."
+    },
+    {
+     "w": "$1$ and $3$ are both in $(0, 4)$, where $f$ falls",
+     "r": "Find an interval that holds both inputs.",
+     "rules": [
+      [
+       "Increasing and decreasing",
+       "rises left to right: increasing. Falls: decreasing. Give intervals of $x$",
+       "$f$ falls from left to right on $(0, 4)$"
+      ]
+     ],
+     "y": "The interval says for which inputs it happens, and the graph changes direction only at a turning point."
+    },
+    {
+     "w": "$f(1) > f(3)$",
+     "r": "The point further left is higher on a falling graph."
+    },
+    {
+     "f": "[[plot -3 7 -36 6 | noyt | 1,-6,0,-2 | tag 0,-3 se turns at 0 | tag 4,-34 e turns at 4]]",
+     "c": "An example that is below the axis when x = 1, so f(1) > 0 can be false."
+    },
+    {
+     "k": "In the example $x^3 - 6x^2 - 2$, $f(1) = -7$ and $f(3) = -29$, and $-7 > -29$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which product is equal to $25x^2 - 4$?",
+   "opts": [
+    {
+     "t": "$(5x - 4)(5x + 1)$",
+     "fb": "Expand it and look for a middle term.",
+     "ok": false,
+     "y": "The numbers multiply to $-4$, but $5x - 20x = -15x$ is left over."
+    },
+    {
+     "t": "$(5x - 2)(5x + 2)$",
+     "fb": "The middle terms $10x$ and $-10x$ cancel.",
+     "ok": true
+    },
+    {
+     "t": "$(25x - 2)(x + 2)$",
+     "fb": "Expand it and look for a middle term.",
+     "ok": false,
+     "y": "The first and last terms are right, but $50x - 2x = 48x$ is left over."
+    },
+    {
+     "t": "$(5x - 2)^2$",
+     "fb": "Expand it and look for a middle term.",
+     "ok": false,
+     "y": "This gives $25x^2 - 20x + 4$. Squaring a difference is not the same as a difference of squares."
+    }
+   ],
+   "sol": [
+    {
+     "p": "There is no $x$-term, and both terms are squares with a minus between them."
+    },
+    {
+     "w": "$25x^2 - 4 = (5x)^2 - 2^2$",
+     "r": "Write each term as a square."
+    },
+    {
+     "w": "$= (5x - 2)(5x + 2)$",
+     "r": "Use one bracket with minus and one with plus.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = 5x$, $b = 2$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "k": "At $x = 1$ both forms give $21$: $25 - 4$ and $3 \\times 7$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-m5",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which quadratic completes $8x^3 - 1 = (2x - 1)(\\;\\dots\\;)$?",
+   "opts": [
+    {
+     "t": "$4x^2 + 2x + 1$",
+     "fb": "$a^2 + ab + b^2$ with $a = 2x$ and $b = 1$.",
+     "ok": true
+    },
+    {
+     "t": "$4x^2 - 1$",
+     "fb": "Expand and count the terms.",
+     "ok": false,
+     "y": "Treated the cubes like squares, which leaves $-4x^2 - 2x$ in the product."
+    },
+    {
+     "t": "$4x^2 - 2x + 1$",
+     "fb": "Expand and look at the $x^2$-terms.",
+     "ok": false,
+     "y": "Used the signs for a sum of cubes. After a minus in the first bracket the middle sign is plus."
+    },
+    {
+     "t": "$4x^2 + 4x + 1$",
+     "fb": "Expand and see what does not cancel.",
+     "ok": false,
+     "y": "Used $(2x + 1)^2$. The middle term is $ab$, not $2ab$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Name the two cubes first. The pattern then gives all three terms of the quadratic."
+    },
+    {
+     "w": "$8x^3 - 1 = (2x)^3 - 1^3$",
+     "r": "Write both terms as cubes."
+    },
+    {
+     "w": "$= (2x - 1)(4x^2 + 2x + 1)$",
+     "r": "Square the first, multiply the two, square the second.",
+     "rules": [
+      [
+       "Difference of cubes",
+       "$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$",
+       "$a = 2x$, $b = 1$"
+      ]
+     ],
+     "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 - b^3$ is left."
+    },
+    {
+     "k": "Try $x = 1$ in both forms. Each one is $7$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-m6",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which equation has exactly one real solution?",
+   "opts": [
+    {
+     "t": "$x^3 + 4x^2 = 0$",
+     "fb": "Take out the greatest common factor.",
+     "ok": false,
+     "y": "This is $x^2(x + 4) = 0$, which has the two solutions $0$ and $-4$."
+    },
+    {
+     "t": "$x^3 + 4x = 0$",
+     "fb": "$x(x^2 + 4) = 0$, and $x^2 + 4$ is never $0$.",
+     "ok": true
+    },
+    {
+     "t": "$x^4 - 16 = 0$",
+     "fb": "An even power hides the sign.",
+     "ok": false,
+     "y": "Found $x = 2$ only. The value $-2$ works too."
+    },
+    {
+     "t": "$x^3 - 4x = 0$",
+     "fb": "Factor the bracket too.",
+     "ok": false,
+     "y": "This is $x(x - 2)(x + 2) = 0$, which has three real solutions."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Factor each one and count the factors that can be zero for a real $x$."
+    },
+    {
+     "w": "$x(x^2 + 4) = 0$",
+     "r": "Take out the common factor $x$.",
+     "rules": [
+      [
+       "Greatest common factor",
+       "the greatest number, with the lowest power of each variable, that divides every term",
+       "$x$ divides both terms"
+      ]
+     ],
+     "y": "A higher power would not fit into the term that has the lowest one."
+    },
+    {
+     "w": "$x = 0$, or $x^2 = -4$, which has no real solution",
+     "r": "Set each factor equal to $0$.",
+     "rules": [
+      [
+       "Zero product property",
+       "if $pq = 0$, then $p = 0$ or $q = 0$",
+       "$p = x$, $q = x^2 + 4$"
+      ],
+      [
+       "A square is never negative",
+       "$u^2 \\ge 0$ for every real number $u$",
+       "$u = x$"
+      ]
+     ],
+     "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero.\nA positive times a positive is positive, and so is a negative times a negative."
+    },
+    {
+     "k": "$x^3 + 4x$ always increases, so its graph can cross the axis only once."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-m7",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "A polynomial with rational coefficients has the roots $2$ and $\\sqrt5$. What is the least degree it can have?",
+   "opts": [
+    {
+     "t": "$5$",
+     "fb": "The $5$ under the root is not a degree.",
+     "ok": false,
+     "y": "Read the number under the root as the degree."
+    },
+    {
+     "t": "$2$",
+     "fb": "Multiply $(x - 2)(x - \\sqrt5)$ and look at the coefficients.",
+     "ok": false,
+     "y": "Counted only the roots that are given. The product still has $\\sqrt5$ in its coefficients."
+    },
+    {
+     "t": "$3$",
+     "fb": "It must also have the root $-\\sqrt5$.",
+     "ok": true
+    },
+    {
+     "t": "$4$",
+     "fb": "Does the root $2$ need a partner?",
+     "ok": false,
+     "y": "Gave both roots a partner. Only the root with a square root needs one."
+    }
+   ],
+   "sol": [
+    {
+     "p": "A square root cannot stand alone when the coefficients are rational. Count the roots after adding what is forced."
+    },
+    {
+     "w": "The roots are $2$, $\\sqrt5$ and $-\\sqrt5$",
+     "r": "Add the opposite of the root $\\sqrt5$.",
+     "rules": [
+      [
+       "Surd pairs",
+       "with rational coefficients, a zero $\\sqrt{k}$ brings the zero $-\\sqrt{k}$",
+       "$k = 5$"
+      ]
+     ],
+     "y": "$(x - \\sqrt{k})(x + \\sqrt{k}) = x^2 - k$ has no roots in it, while a single factor would leave one behind."
+    },
+    {
+     "w": "$(x - 2)(x^2 - 5)$ has degree $3$",
+     "r": "Write one factor for each root and multiply the pair."
+    },
+    {
+     "k": "It expands to $x^3 - 2x^2 - 5x + 10$, and all its coefficients are rational."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    17
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Four crossings",
+   "stem": "$f(x) = (x + 3)(x + 1)(x - 1)(x - 2)$\n\n[[plot -5 4 -16 16 | fn (x+3)(x+1)(x-1)(x-2) | @ -3,0 -1,0 1,0 2,0]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Without using the graph, find the leading term and state the end behavior.",
+     "sol": [
+      {
+       "p": "Far from zero only the highest power matters. Get it by multiplying the first terms of the brackets."
+      },
+      {
+       "w": "Leading term $x \\cdot x \\cdot x \\cdot x = x^4$",
+       "r": "Multiply the $x$ from each of the four brackets.",
+       "m": "M1",
+       "rules": [
+        [
+         "Leading term",
+         "for large $|x|$, a polynomial behaves like its leading term",
+         "$x^4$, with coefficient $1$"
+        ]
+       ],
+       "y": "At $x = 100$, $x^3$ is $1\\,000\\,000$ while $5x^2$ is only $50\\,000$. The gap keeps growing."
+      },
+      {
+       "w": "Up at both ends",
+       "r": "Use the even degree and the positive coefficient.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "even degree, positive coefficient"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "k": "$f(4) = 7 \\times 5 \\times 3 \\times 2$ and $f(-5) = (-2)(-4)(-6)(-7)$ are both positive."
+      }
+     ],
+     "ans": "$x^4$; up at both ends"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State where $f(x) < 0$.",
+     "sol": [
+      {
+       "p": "Negative means below the $x$-axis. Read the pieces of the graph between the zeros."
+      },
+      {
+       "w": "$(-3, -1)$ and $(1, 2)$",
+       "r": "Find the intervals where the graph is below the axis.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         "the zeros are $-3$, $-1$, $1$ and $2$"
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+      },
+      {
+       "w": "$(-3, -1) \\cup (1, 2)$",
+       "r": "Join the two pieces. Leave out the zeros, because $0$ is not negative.",
+       "m": "A1",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "the ends are not included"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "$f(-2) = (1)(-1)(-3)(-4) = -12$ is negative, and $f(0) = 6$ is positive."
+      }
+     ],
+     "ans": "$(-3, -1) \\cup (1, 2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square base",
+   "stem": "A box has a square base with sides of $(2x + 1)$ cm. Its height is $(x - 4)$ cm, where $x > 4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find its volume in expanded form.",
+     "sol": [
+      {
+       "p": "The base is a square, so one bracket is squared. Expand that first, then multiply by the height."
+      },
+      {
+       "w": "$(2x + 1)^2 = 4x^2 + 4x + 1$",
+       "r": "Square the side of the base.",
+       "m": "A1",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 2x$, $b = 1$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$(4x^2 + 4x + 1)(x - 4) = 4x^3 + 4x^2 + x - 16x^2 - 16x - 4$",
+       "r": "Multiply the base area by the height, term by term.",
+       "m": "M1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length and width $2x + 1$, height $x - 4$"
+        ],
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$x$ and then $-4$ multiply the trinomial"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers.\n$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$4x^3 - 12x^2 - 15x - 4$ cm$^3$",
+       "r": "Combine the like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$4 - 16 = -12$ and $1 - 16 = -15$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 5$ the box is $11 \\times 11 \\times 1 = 121$, and $500 - 300 - 75 - 4 = 121$."
+      }
+     ],
+     "ans": "$4x^3 - 12x^2 - 15x - 4$ cm$^3$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    7,
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Cubes with two letters",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Factor completely $16x^3y + 54y$.",
+     "sol": [
+      {
+       "p": "Neither $16$ nor $54$ is a cube, but both are even. See what is left after the common factor comes out."
+      },
+      {
+       "w": "$2y(8x^3 + 27)$",
+       "r": "Take out the GCF, $2y$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$2$ divides both numbers, and both terms have one $y$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$= 2y\\left((2x)^3 + 3^3\\right)$",
+       "r": "Write the bracket as a sum of cubes.",
+       "m": "M1"
+      },
+      {
+       "w": "$= 2y(2x + 3)(4x^2 - 6x + 9)$",
+       "r": "Use the pattern.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sum of cubes",
+         "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
+         "$a = 2x$, $b = 3$"
+        ]
+       ],
+       "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 + b^3$ is left."
+      },
+      {
+       "k": "Put $1$ for both letters. The first form gives $70$, and the factors give $2 \\times 5 \\times 7$."
+      }
+     ],
+     "ans": "$2y(2x + 3)(4x^2 - 6x + 9)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    9,
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Terms on both sides",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $4x^3 - x = 12x^2 - 3$.",
+     "sol": [
+      {
+       "p": "Bring everything to one side. Four terms without a common factor point to grouping."
+      },
+      {
+       "w": "$4x^3 - 12x^2 - x + 3 = 0$",
+       "r": "Subtract $12x^2$ and add $3$, then put the powers in order.",
+       "m": "M1"
+      },
+      {
+       "w": "$4x^2(x - 3) - 1(x - 3) = 0$, so $(x - 3)(4x^2 - 1) = 0$",
+       "r": "Factor each pair and take out the common bracket.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the common bracket is $x - 3$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "w": "$(x - 3)(2x - 1)(2x + 1) = 0$",
+       "r": "Factor the second bracket.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 2x$, $b = 1$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$x = 3$, $x = \\dfrac12$ or $x = -\\dfrac12$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "three factors, so three equations"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "Both sides of the first equation are $105$ at $x = 3$, and both are $0$ at $x = \\pm\\tfrac12$."
+      }
+     ],
+     "ans": "$x = -\\dfrac12, \\dfrac12, 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10,
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A cubic in disguise",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x^6 + 8 = 9x^3$ for real $x$.",
+     "sol": [
+      {
+       "p": "The exponent $6$ is twice $3$, so this is a quadratic in $x^3$. Make one side zero first."
+      },
+      {
+       "w": "$x^6 - 9x^3 + 8 = 0$, so $u^2 - 9u + 8 = 0$",
+       "r": "Subtract $9x^3$. Let $u$ be $x^3$, so that $x^6 = u^2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$x^6 = (x^3)^2$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "w": "$(u - 1)(u - 8) = 0$",
+       "r": "Find the numbers with product $8$ and sum $-9$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -1$, $q = -8$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x^3 = 1$ or $x^3 = 8$",
+       "r": "Set each factor equal to $0$ and put $x^3$ back.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$u - 1 = 0$ or $u - 8 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$x = 1$ or $x = 2$",
+       "r": "Take the cube roots. Each number has only one real cube root.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solving with odd powers",
+         "if $x^n = k$ and $n$ is odd, then $x = \\sqrt[n]{k}$",
+         "$n = 3$, with $k = 1$ and $k = 8$"
+        ]
+       ],
+       "y": "An odd power keeps the sign and always increases, so it reaches each value exactly once."
+      },
+      {
+       "k": "With $x = 2$ the two sides are $64 + 8$ and $9 \\times 8$, both $72$."
+      },
+      {
+       "n": "Do not write $\\pm$ here. For example, $(-2)^3 = -8$, not $8$."
+      }
+     ],
+     "ans": "$x = 1, 2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    12,
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From a graph",
+   "stem": "The graph shows a cubic function.\n\n[[plot -5 4 -10 12 | fn 0.5(x+3)(x-1)(x-2) | pt -3,0 nw −3 | pt 1,0 sw 1 | pt 2,0 se 2 | pt 0,3 e (0, 3)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the function, $f(x)$, in factored form.",
+     "sol": [
+      {
+       "p": "The $x$-intercepts give three factors. The point $(0, 3)$ then fixes the number in front."
+      },
+      {
+       "w": "$f(x) = a(x + 3)(x - 1)(x - 2)$",
+       "r": "Write a factor for each zero. Let $a$ be the leading coefficient.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "the zeros are $-3$, $1$ and $2$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+      },
+      {
+       "w": "$3 = a(3)(-1)(-2) = 6a$",
+       "r": "Put in $x = 0$ and $y = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = \\dfrac12$, so $f(x) = \\dfrac12(x + 3)(x - 1)(x - 2)$",
+       "r": "Divide by $6$ and write the function.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -5 4 -10 12 | fn 0.5(x+3)(x-1)(x-2) | pt 0,3 e (0, 3) | tag -2.4,8 w a = ½]]",
+       "c": ""
+      },
+      {
+       "k": "The graph rises on the far right, which fits a positive leading coefficient."
+      }
+     ],
+     "ans": "$f(x) = \\dfrac12(x + 3)(x - 1)(x - 2)$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    17
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Sketch from a description",
+   "stem": "A cubic polynomial has a negative leading coefficient. Its only zeros are $-2$, which is a repeated root, and $1$. Its $y$-intercept is $4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Sketch its graph.\n\n[[plot -5 4 -8 12 | grid]]",
+     "sol": [
+      {
+       "p": "Turn each fact into a feature: what the ends do, how the curve meets each zero, and where it crosses the $y$-axis."
+      },
+      {
+       "w": "Up on the left, down on the right",
+       "r": "Use the odd degree and the negative coefficient.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "degree $3$, negative coefficient"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "w": "Touches at $-2$ and crosses at $1$",
+       "r": "Use the power of each factor: $(x + 2)^2$ and $(x - 1)$.",
+       "m": "A1A1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "$x + 2$ is squared and $x - 1$ is not"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "w": "[[plot -5 4 -8 12 | fn -(x+2)^2(x-1) | grid | pt -2,0 s −2 | pt 1,0 ne 1 | pt 0,4 ne (0, 4)]]",
+       "r": "Join the features with one smooth curve through $(0, 4)$.",
+       "m": "A1"
+      },
+      {
+       "k": "The rule $-(x + 2)^2(x - 1)$ fits: at $x = 0$ it gives $-(4)(-1) = 4$."
+      }
+     ],
+     "ans": "Touches at $(-2, 0)$, crosses at $(1, 0)$, passes through $(0, 4)$, falls on the right"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4,
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A quartic, step by step",
+   "stem": "$q(x) = x^4 + x^3 - 6x^2$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Factor $q(x)$ completely.",
+     "sol": [
+      {
+       "p": "All three terms share a power of $x$. After it comes out, an ordinary trinomial is left."
+      },
+      {
+       "w": "$x^2(x^2 + x - 6)$",
+       "r": "Take out $x^2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "the lowest power is $x^2$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$x^2(x + 3)(x - 2)$",
+       "r": "Find the numbers with product $-6$ and sum $1$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 3$, $q = -2$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "k": "The middle terms of the brackets are $3x$ and $-2x$, which add to $x$, as in $x^2 + x - 6$."
+      }
+     ],
+     "ans": "$x^2(x + 3)(x - 2)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $q(x) = 0$, and say which root is repeated.",
+     "sol": [
+      {
+       "p": "Each factor gives a root, and the power of a factor shows how often its root counts."
+      },
+      {
+       "w": "$x = 0$, $x = -3$ or $x = 2$",
+       "r": "Set each factor of $x^2(x + 3)(x - 2)$ equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "three different factors"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$0$ is repeated",
+       "r": "Look for the factor that is squared.",
+       "m": "A1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "$x$ is squared"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "k": "Counting $0$ twice gives four roots, which matches the degree."
+      }
+     ],
+     "ans": "$-3$, $0$ (repeated) and $2$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "State where $q(x) < 0$.",
+     "sol": [
+      {
+       "p": "The factor $x^2$ is never negative, so the sign comes from the other two brackets."
+      },
+      {
+       "w": "$(x + 3)(x - 2) < 0$ for $-3 < x < 2$",
+       "r": "Find where the two brackets have opposite signs.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         "the sign changes at $-3$ and at $2$, but not at $0$"
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+      },
+      {
+       "w": "$(-3, 0) \\cup (0, 2)$",
+       "r": "Leave out $x = 0$, where $q(x)$ is $0$.",
+       "m": "A1"
+      },
+      {
+       "k": "$q(-1) = 1 - 1 - 6 = -6$ and $q(1) = -4$ are both negative."
+      }
+     ],
+     "ans": "$(-3, 0) \\cup (0, 2)$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "Sketch $y = q(x)$.\n\n[[plot -5 4 -20 16 | grid]]",
+     "sol": [
+      {
+       "p": "Use the roots and the sign of $q$. At the repeated root the curve must touch from below."
+      },
+      {
+       "w": "Crosses at $-3$ and $2$, touches at $0$",
+       "r": "Mark how the curve meets the axis at each root.",
+       "m": "M1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "$x^2$ makes the curve touch at $0$"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "w": "[[plot -5 4 -20 16 | fn x^4+x^3-6x^2 | grid | pt -3,0 sw −3 | pt 0,0 ne 0 | pt 2,0 se 2]]",
+       "r": "Draw both ends going up, because the leading term is $x^4$.",
+       "m": "A1"
+      },
+      {
+       "k": "$q(-2) = 16 - 8 - 24 = -16$, so the left dip is deeper than the right one."
+      }
+     ],
+     "ans": "Up at both ends, through $(-3, 0)$ and $(2, 0)$, touching at $(0, 0)$"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    13,
+    14,
+    17
+   ],
+   "calc": false
+  },
+  {
+   "id": "t1-b-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Three linked lengths",
+   "stem": "A box is $x$ cm high. Its length and height add to $12$ cm. Its width and height add to $9$ cm.\n\n[[solid box 8.6 5.6 3.4 | h x]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the volume $V(x)$ in factored form and state the possible values of $x$.",
+     "sol": [
+      {
+       "p": "Each sum gives one side in terms of $x$. Then every side must be longer than zero."
+      },
+      {
+       "w": "Length $12 - x$, width $9 - x$, so $V = x(12 - x)(9 - x)$",
+       "r": "Take $x$ from each sum, then multiply the three lengths.",
+       "m": "A1",
+       "rules": [
+        [
+         "Box volume",
+         "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+         "length $12 - x$, width $9 - x$, height $x$"
+        ]
+       ],
+       "y": "One layer of unit cubes covers the base, and the height counts the layers."
+      },
+      {
+       "w": "$0 < x < 9$",
+       "r": "Keep every length positive. The width reaches $0$ first.",
+       "m": "R1"
+      },
+      {
+       "k": "A height of $1$ gives a box $11$ by $8$ by $1$, and the sums $11 + 1$ and $8 + 1$ are right."
+      }
+     ],
+     "ans": "$V = x(12 - x)(9 - x)$, $0 < x < 9$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Expand $V(x) = x(12 - x)(9 - x)$.",
+     "sol": [
+      {
+       "p": "Multiply the two brackets first and keep the single $x$ for the end."
+      },
+      {
+       "w": "$x(108 - 12x - 9x + x^2)$",
+       "r": "Multiply the brackets term by term.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of $12 - x$ multiplies each term of $9 - x$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$x(x^2 - 21x + 108)$",
+       "r": "Combine the like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$-12x - 9x = -21x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "$x^3 - 21x^2 + 108x$",
+       "r": "Multiply each term by $x$.",
+       "m": "A1"
+      },
+      {
+       "k": "Replace the letter with $1$: the first form gives $88$, and so does $1 \\times 11 \\times 8$."
+      }
+     ],
+     "ans": "$x^3 - 21x^2 + 108x$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Use a calculator to find the greatest volume.",
+     "sol": [
+      {
+       "p": "The greatest volume is the top of the graph between $0$ and $9$. The calculator finds it directly."
+      },
+      {
+       "w": "Graph $y = x(12 - x)(9 - x)$ for $0 < x < 9$, then G-Solv, MAX",
+       "r": "Set the window to fit the possible values of $x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "the highest point for $0 < x < 9$"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "w": "$V = 164$ cm$^3$ $(163.7\\ldots)$ at $x = 3.39$ $(3.394\\ldots)$",
+       "r": "Read both coordinates of the maximum.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot 0 10 0 200 | fn x(12-x)(9-x) ; 0 9 | pt 3.394,163.7 n (3.39, 164) | xl x (cm) | yl V (cm³) | step 1 50]]",
+       "c": ""
+      },
+      {
+       "k": "The heights $3$ and $4$ give $162$ and $160$, both a little less."
+      }
+     ],
+     "ans": "$164$ cm$^3$ at $x = 3.39$"
     }
    ],
    "marks": 7,

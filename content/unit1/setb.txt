@@ -1,0 +1,462 @@
+@@mcq 1 | Common mistake
+A student works out $20 - 12 \div 4 + (-2)^2$. Which line has the first mistake?
+
+Line 1: $20 - 12 \div 4 + 4$
+
+Line 2: $20 - 3 + 4$
+
+Line 3: $20 - 7 = 13$
+
+* Line 3 :: The student added $3 + 4$ first. From left to right, $20 - 3 + 4 = 21$.
+- Line 1 :: What is $(-2) \times (-2)$? ::: Expected $-4$. The bracket is squared, so the result is positive.
+- Line 2 :: Which comes first, the subtraction or the division? ::: Expected $20 - 12$ to come first. Division comes before subtraction.
+- There is no mistake :: Work from left to right in line 2. ::: Thought that addition always comes before subtraction. They have the same rank.
+~plan Check one line at a time. In each one, ask whether the student did the right operation next.
+>> $(-2)^2 = 4$ and $12 \div 4 = 3$ || Lines 1 and 2 are right: first the power, then the division.
+~rule Order of operations | power, then division
+>> $20 - 3 + 4 = 17 + 4 = 21$ || Adding and subtracting go from left to right. Line 3 did the addition first.
+~check $20 - 7$ would be right for $20 - (3 + 4)$, but the question has no such bracket.
+?? 20-12/4+(-2)**2==21
+@@mcq 2,3 | Conclusion
+Which list goes from the smallest number to the largest?
+* $\sqrt[3]{1000}, \; \sqrt{150}, \; 1.3 \times 10^1$ :: The values are $10$, about $12.2$, and $13$.
+- $1.3 \times 10^1, \; \sqrt[3]{1000}, \; \sqrt{150}$ :: Multiply $1.3$ by $10^1$. ::: Compared only the $1.3$ and forgot the power of ten.
+- $\sqrt{150}, \; 1.3 \times 10^1, \; \sqrt[3]{1000}$ :: Which number multiplied by itself three times makes $1000$? ::: Took a cube root as a square root, or divided $1000$ by $3$.
+- $\sqrt[3]{1000}, \; 1.3 \times 10^1, \; \sqrt{150}$ :: Between which whole numbers is $\sqrt{150}$? ::: Guessed that $\sqrt{150}$ is about $15$. But $15^2 = 225$.
+~plan Turn each number into an ordinary number, or trap it between two whole numbers.
+>> $\sqrt[3]{1000} = 10$ and $1.3 \times 10^1 = 13$ || $10 \times 10 \times 10 = 1000$, and multiplying by $10$ moves the decimal point one place.
+~rule Scientific notation | $a = 1.3$, $n = 1$
+>> $\sqrt{150}$ is between $12$ and $13$ || $144 < 150 < 169$
+~rule Roots keep order | $144 < 150 < 169$
+~check Square all three: $100 < 150 < 169$.
+?? 10<sqrt(150)<13
+@@mcq 4 | Key idea
+The graphs of $y = 2x - 4$ and $y = 5 - x$ are shown. What is the solution of $2x - 4 = 5 - x$?
+
+[[plot -1 7 -5 7 | grid | line 2,-4 | line -1,5 | pt 3,2 e]]
+
+* $x = 3$ :: Both sides are $2$ when $x = 3$.
+- $x = 2$ :: Is $2$ an $x$-value or a $y$-value? ::: Gave the height of the meeting point.
+- $x = 2$ and $x = 5$ :: What are both sides equal to at $x = 5$? ::: Gave the places where the lines cross the $x$-axis. There each side is $0$ on its own.
+- $x = -4$ :: Where do the two lines have the same height? ::: Gave the $y$-intercept of the first line.
+~plan Each side of the equation is one of the lines. The sides are equal where the lines meet.
+>> The lines meet at $(3, 2)$ || Read the point from the graph.
+~rule Intersections | $2x - 4 = 5 - x$
+>> $x = 3$ || The solution is the $x$-value. The $2$ is the value of both sides.
+~check With algebra: add $x$ and $4$ to get $3x = 9$.
+?? 2*3-4==5-3
+@@mcq 5 | First step
+You multiply every term of $0.25x - 1.5 = 0.1x$ by $100$. What do you get?
+* $25x - 150 = 10x$ :: Every term is $100$ times as large.
+- $25x - 1.5 = 10x$ :: Did every term change? ::: Multiplied only the terms with $x$.
+- $25x - 15 = 10x$ :: How many places does the decimal point move? ::: Multiplied $1.5$ by $10$ instead of $100$.
+- $25x - 150 = x$ :: What is $0.1 \times 100$? ::: Multiplied $0.1$ by $10$ instead of $100$.
+~plan Multiplying by $100$ removes the decimals, but only if each of the three terms is multiplied.
+>> $0.25x \times 100 = 25x$, $1.5 \times 100 = 150$, $0.1x \times 100 = 10x$ || Move each decimal point two places.
+~rule Scaling an equation | $k = 100$
+>> $25x - 150 = 10x$ || Write the new equation.
+~check It gives $x = 10$, and in the first equation both sides are then $1$.
+?? R(25,100)*10-R(15,10)==R(1,10)*10
+@@mcq 6,7 | Key idea
+Which inequality has the solution $x < -4$?
+* $-2x > 8$ :: Dividing by $-2$ flips the sign.
+- $2x > -8$ :: Is $2$ a negative number? ::: Flipped the sign because $-8$ is negative. Only the number you divide by matters.
+- $-2x < 8$ :: What happens to the sign when you divide by $-2$? ::: Did not flip the sign. The solution here is $x > -4$.
+- $3x - 1 > -13$ :: Which way does the sign point after you add $1$? ::: Found the right boundary, but the direction is $x > -4$.
+~plan All four have the same boundary, $-4$. So only the direction matters.
+>> $-2x > 8$ becomes $x < -4$ || Divide both sides by $-2$ and flip the sign.
+~rule Multiplying by a negative number | dividing by $-2$
+~check Test $x = -5$: $-2 \times (-5) = 10 > 8$. It fails in each of the other three.
+?? 10>8 and not (-10>-8) and not (10<8) and not (-16>-13)
+@@mcq 8,9 | Key idea
+Which number is in $(-3, 1]$ but **not** in $[-1, 5)$?
+* $-2$ :: It is between $-3$ and $1$, and it is less than $-1$.
+- $-3$ :: What does the round bracket next to $-3$ mean? ::: A round bracket leaves out the end, so $-3$ is not in the first set.
+- $-1$ :: What does the square bracket next to $-1$ mean? ::: A square bracket includes the end, so $-1$ is in both sets.
+- $0$ :: Is $0$ between $-1$ and $5$? ::: Checked only the first set. The number $0$ is in both.
+~plan Write both sets as inequalities. The number must pass the first test and fail the second.
+>> $-3 < x \le 1$, and not $-1 \le x < 5$ || Read the brackets: round leaves out, square includes.
+~rule Interval notation | $(-3, 1]$ and $[-1, 5)$
+>> $-3 < x < -1$, so $-2$ fits || Keep the part of the first set that is to the left of $-1$.
+>> [[nl -5 7 | (-3,1]]] || The first set. The second set starts at $-1$.
+~check $-3 < -2 \le 1$ is true, and $-1 \le -2$ is false.
+?? -3<-2<=1 and not (-1<=-2)
+@@mcq 10 | Conclusion
+Every real number except $5$ is a solution of "$x < k$ or $x > 5$". What is $k$?
+* $5$ :: The two parts leave out only the number $5$.
+- $4$ :: Is $4.5$ a solution then? ::: With $k = 4$ all the numbers from $4$ to $5$ are left out.
+- $6$ :: Is $5$ a solution then? ::: With $k = 6$ the two parts overlap, so nothing is left out.
+- $-5$ :: Which numbers are between $-5$ and $5$? ::: Used the symmetry of an absolute value. All the numbers from $-5$ to $5$ would be left out.
+~plan OR joins two arrows. Move the end of the first arrow until the gap is a single number.
+>> $x > 5$ covers everything to the right of $5$ || The number $5$ itself is not included.
+~rule Compound inequality | OR takes both parts
+>> $x < k$ must cover everything to the left of $5$, so $k = 5$ || Then only $5$ is missing.
+>> [[nl 0 10 | (-oo,5) U (5,oo)]]
+~check $4.99$ is in the first part, $5.01$ is in the second, and $5$ is in neither.
+?? 4.99<5 and 5.01>5
+@@mcq 11 | Definition
+The graph shows the two solutions of an equation. Which equation is it?
+
+[[nl -9 3 | [-7,-7] U [1,1]]]
+
+* $|x + 3| = 4$ :: The points are $4$ units from $-3$.
+- $|x - 3| = 4$ :: Which number is in the middle of $-7$ and $1$? ::: Used $+3$ as the middle. $|x - 3|$ is the distance from $3$.
+- $|x + 3| = 8$ :: How far is each point from the middle? ::: Used the distance between the two points instead of the distance from the middle.
+- $|x + 4| = 3$ :: Which number is the middle and which is the distance? ::: Swapped the middle and the distance.
+~plan An absolute value equation gives two points at the same distance from a middle. Find the middle first.
+>> $\dfrac{-7 + 1}{2} = -3$ || Find the middle of the two points.
+~rule Midpoint on a number line | ends $-7$ and $1$
+>> $1 - (-3) = 4$ || Find the distance from the middle to one point.
+>> $|x - (-3)| = 4$, which is $|x + 3| = 4$ || Write "the distance from $-3$ is $4$".
+~rule Distance on a number line | $a = -3$, $d = 4$
+~check Put in the two points. At $-7$ the inside is $-4$, at $1$ it is $4$, and both have the absolute value $4$.
+?? abs(-7+3)==4 and abs(1+3)==4
+@@mcq 12 | Conclusion
+Which equation has no solution?
+* $|x + 3| + 7 = 5$ :: This needs $|x + 3| = -2$.
+- $|x| - 6 = -2$ :: Get the absolute value alone. ::: Judged by the $-2$. Adding $6$ gives $|x| = 4$, which has two solutions.
+- $|x - 4| = 0$ :: Which number is at distance $0$ from $4$? ::: A distance can be $0$. The solution is $x = 4$.
+- $|2x| = 9$ :: Must a solution be a whole number? ::: The solutions are $4.5$ and $-4.5$.
+~plan Get each absolute value alone. Then ask whether a distance can have that value.
+>> $|x + 3| = 5 - 7 = -2$ || Subtract $7$ from both sides of the first option.
+>> There is no solution || A distance cannot be $-2$.
+~rule Absolute value is never negative | $|x + 3| \ge 0$
+~check The left side, $|x + 3| + 7$, is always at least $7$, so it never reaches $5$.
+?? 5-7<0
+@@mcq 13,14 | Conclusion
+For which values of $k$ is every real number a solution of $|x + 1| \ge k$?
+* $k \le 0$ :: A distance is always at least $0$.
+- $k < 0$ :: Try $k = 0$ with $x = -1$. ::: Left out $k = 0$. The inequality allows equality, so $0 \ge 0$ is true.
+- $k \ge 0$ :: Try $k = 5$ with $x = 0$. ::: Reversed the direction. For $k = 5$ the number $0$ fails, because $1 \ge 5$ is false.
+- No value of $k$ :: Can a distance be less than $-3$? ::: Forgot that an absolute value is always greater than any negative number.
+~plan Think about the smallest value the left side can have. The inequality must hold even there.
+>> The smallest value of $|x + 1|$ is $0$, at $x = -1$ || A distance is never negative.
+~rule Absolute value is never negative | $|x + 1| \ge 0$
+>> $0 \ge k$, so $k \le 0$ || If the smallest value works, all the others work too.
+~check $k = 0$ works for every $x$. For $k = 0.1$ the number $x = -1$ fails.
+?? abs(-1+1)>=0 and not abs(-1+1)>=0.1
+@@frq 1 | On-level | How full is the tank?
+A water tank is $\dfrac{5}{6}$ full. A gardener uses $\dfrac{1}{4}$ of the water in it. Then rain adds $\dfrac{1}{8}$ of a full tank.
+(a) [3] What fraction of the tank is full now?
+~plan The gardener uses a part of the water, not a part of the tank. So multiply first, then add the rain.
+>> $\dfrac{5}{6} \times \dfrac{3}{4}$ || One quarter is used, so three quarters of the water is left. || M1
+~rule Multiplying fractions | $\tfrac56 \times \tfrac34$
+>> $= \dfrac{5}{8}$ || Cancel the common factor $3$ in $\tfrac{15}{24}$. || A1
+>> $\dfrac{5}{8} + \dfrac{1}{8} = \dfrac{3}{4}$ || Add the rain and simplify $\tfrac68$. || A1
+~rule Adding fractions | $\tfrac58 + \tfrac18$
+~check Take a tank of $24$ liters: $20$, minus $5$ is $15$, plus $3$ is $18$, and $\tfrac{18}{24} = \tfrac34$.
+= $\dfrac{3}{4}$
+?? R(5,6)*R(3,4)+R(1,8)==R(3,4)
+@@frq 2 | On-level | An exact perimeter
+A rectangle is $\sqrt{75}$ cm long and $\sqrt{12}$ cm wide.
+
+[[geo auto 220 120 | poly 0,0 8.66,0 8.66,3.464 0,3.464 | side 8.66,0 0,0 √75 cm | side 8.66,3.464 8.66,0 √12 cm]]
+
+(a) [3] Find the exact perimeter in simplest form.
+~plan The two roots look different, but both hide a multiple of the same root. Simplify before you add.
+>> $\sqrt{75} = 5\sqrt{3}$ and $\sqrt{12} = 2\sqrt{3}$ || Split off the square factors $25$ and $4$. || M1
+~rule Product of roots | $75 = 25 \times 3$ and $12 = 4 \times 3$
+>> $5\sqrt{3} + 2\sqrt{3} = 7\sqrt{3}$ || Add the like terms. || A1
+~rule Like radicals | both have $\sqrt3$
+>> $2 \times 7\sqrt{3} = 14\sqrt{3}$ cm || Double the sum of the length and the width. || A1
+~rule Perimeter of a rectangle | $l = 5\sqrt3$, $w = 2\sqrt3$
+~check By decimals the sides are about $8.66$ and $3.46$, so the perimeter is about $24.2$, and $14 \times 1.732 = 24.2$.
+= $14\sqrt{3}$ cm
+?? simplify(2*(sqrt(75)+sqrt(12))-14*sqrt(3))==0
+@@frq 3 | On-level | Very small things
+A virus is $1.2 \times 10^{-7}$ m wide.
+(a) [2] How many of these viruses, side by side, make a line $3 \times 10^{-2}$ m long? Give your answer in scientific notation.
+~plan Ask how many small lengths fit into the long one. That is a division.
+>> $\dfrac{3 \times 10^{-2}}{1.2 \times 10^{-7}} = 2.5 \times 10^{-2 - (-7)}$ || Divide the numbers, and subtract the exponents. || M1
+~rule Quotient rule | $m = -2$, $n = -7$
+>> $= 2.5 \times 10^{5}$ || $-2 + 7 = 5$ || A1
+~rule Scientific notation | $a = 2.5$, $n = 5$
+~check $2.5 \times 10^5$ viruses of width $1.2 \times 10^{-7}$ m make a line of $3 \times 10^{-2}$ m.
+= $2.5 \times 10^{5}$
+?? R(3,100)/(R(12,10)/10**7)==250000
+(b) [1] A grain of sand is $0.0070482$ m wide. Round this to 3 significant figures.
+~plan Start counting at the first digit that is not zero.
+>> $0.00705$ m || The digits are $7, 0, 4$, and the next digit, $8$, rounds the $4$ up. || A1
+~rule Significant figures | the first one is the $7$
+~check $7.0482 \times 10^{-3}$ rounds to $7.05 \times 10^{-3}$, which is the same number.
+= $0.00705$ m
+?? round(0.0070482,5)==0.00705
+@@frq 4 | On-level | Equal perimeters
+The rectangle and the square have the same perimeter. All lengths are in centimeters.
+
+[[geo auto 330 130 | poly 0,0 17,0 17,7 0,7 | poly 22,0 34,0 34,12 22,12 | side 17,0 0,0 2x + 3 | side 0,7 0,0 x | side 34,0 22,0 x + 5]]
+
+(a) [3] Find $x$.
+~plan Write each perimeter with brackets. Setting them equal gives an equation with $x$ on both sides.
+>> $2(x + 2x + 3) = 4(x + 5)$ || A rectangle has two pairs of sides, and a square has four equal sides. || M1
+~rule Perimeter of a rectangle | $l = 2x + 3$, $w = x$
+>> $6x + 6 = 4x + 20$ || Combine the like terms and expand. || A1
+~rule Distributive property | $2$ multiplies $3x + 3$, and $4$ multiplies $x + 5$
+>> $2x = 14$, so $x = 7$ || Subtract $4x$ and $6$, then divide by $2$. || A1
+~check The rectangle is $17$ by $7$ with perimeter $48$. The square has side $12$ and perimeter $48$.
+= $x = 7$
+?? 2*(17+7)==4*12
+@@frq 5 | On-level | There and back
+A hiker walks from a village to a lake at $4$ km/h and comes back on the same path at $6$ km/h. The whole walk takes $2\tfrac12$ hours.
+(a) [4] Find the distance from the village to the lake.
+~plan Time is distance divided by speed. The two times add to the total, so the distance appears in two fractions.
+>> $\dfrac{x}{4} + \dfrac{x}{6} = \dfrac{5}{2}$ || Let $x$ be the distance in km. Add the time there and the time back. || M1
+~rule Speed | time is distance divided by speed
+>> $3x + 2x = 30$ || Multiply every term by $12$. || M1
+~rule Least common denominator | $4$, $6$ and $2$ all divide $12$
+>> $5x = 30$ || Combine the like terms. || A1
+>> $x = 6$ km || Divide by $5$. || A1
+~check The way there takes $1.5$ hours and the way back $1$ hour, which is $2.5$ hours in all.
+= $6$ km
+?? R(6,4)+R(6,6)==R(5,2)
+@@frq 6 | Basic | A falling temperature
+At midnight the temperature is $0$ °C. After $t$ hours it is $-4t$ °C.
+(a) [2] For which values of $t$ is the temperature below $-18$ °C?
+~plan Write "below" as an inequality. Then only one step is needed, but look at the sign of the number you divide by.
+>> $-4t < -18$ || Below means less than. || M1
+~rule Words for inequalities | below means $<$
+>> $t > 4.5$ || Divide both sides by $-4$ and flip the sign. || A1
+~rule Multiplying by a negative number | dividing by $-4$
+~check After $5$ hours it is $-20$ °C, which is below $-18$ °C. After $4$ hours it is only $-16$ °C.
+= $t > 4.5$
+?? -4*5<-18 and not -4*4<-18
+@@frq 7 | On-level | Where did x go?
+(a) [3] Solve $2(3x - 1) > 6x - 5$. Explain your answer.
+~plan Expand and collect as usual. If the variable disappears, look at the statement that is left.
+>> $6x - 2 > 6x - 5$ || Expand the bracket. || M1
+~rule Distributive property | $2$ multiplies $3x$ and $-1$
+>> $-2 > -5$ || Subtract $6x$ from both sides. || A1
+>> This is always true, so every real number is a solution || No value of $x$ can change it. || R1
+~rule Variable cancels out | the statement left is $-2 > -5$
+~check Try $x = 0$: $-2 > -5$. Try $x = 100$: $598 > 595$. The left side is always $3$ more.
+= All real numbers
+?? expand(2*(3*x-1)-(6*x-5))==3
+@@frq 8 | Basic | From words to symbols
+A set has all the numbers that are greater than $-2$ and at most $5$.
+(a) [2] Write the set as an interval, and draw it on a number line.
+~plan Decide for each end whether the number itself belongs to the set.
+>> $(-2, 5]$ || Greater than leaves out $-2$. At most includes $5$. || A1
+~rule Interval notation | $-2 < x \le 5$
+>> [[nl -4 7 | (-2,5]]] || Draw an open circle at $-2$ and a closed circle at $5$, and shade between them. || A1
+~rule Circles on a number line | open at $-2$, closed at $5$
+~check Test the ends: $5$ is at most $5$, but $-2$ is not greater than $-2$.
+= $(-2, 5]$
+?? 5<=5 and not -2>-2
+@@frq 9 | On-level | One or the other
+(a) [4] Solve $3x + 4 < -8$ or $2 - x \le -3$. Give your answer as an interval and on a number line.
+~plan OR gives two separate problems. Solve each one, then keep every number that works in at least one.
+>> $3x < -12$, so $x < -4$ || Subtract $4$ and divide by $3$. || M1
+~rule Multiplying by a positive number | dividing by $3$
+>> $-x \le -5$, so $x \ge 5$ || Subtract $2$, then multiply by $-1$ and flip the sign. || M1
+~rule Multiplying by a negative number | multiplying by $-1$
+>> $(-\infty, -4) \cup [5, \infty)$ || Join the two parts. || A1
+~rule Compound inequality | OR takes both parts
+>> [[nl -8 9 | (-oo,-4) U [5,oo)]] || Draw an open circle at $-4$, a closed circle at $5$, and shade outward. || A1
+~check $x = 0$ fails both: $4 < -8$ and $2 \le -3$ are false. $x = 5$ gives $-3 \le -3$, which is true.
+= $(-\infty, -4) \cup [5, \infty)$
+?? 3*(-4)+4==-8 and 2-5==-3
+@@frq 10 | On-level | Both at once
+(a) [3] Solve $5 - x > 1$ and $3x \ge 12$. Explain your answer.
+~plan AND needs numbers that pass both tests. Solve each part and look for an overlap.
+>> $x < 4$ || Subtract $5$, then multiply by $-1$ and flip the sign. || M1
+~rule Multiplying by a negative number | multiplying by $-1$
+>> $x \ge 4$ || Divide by $3$. The sign stays, because $3$ is positive. || A1
+~rule Multiplying by a positive number | dividing by $3$
+>> There is no solution || No number is less than $4$ and also at least $4$. || R1
+~rule Compound inequality | AND takes only the overlap
+~check The only number to worry about is $4$: $5 - 4 = 1$, and $1 > 1$ is false.
+= No solution
+?? not 5-4>1
+@@frq 11 | On-level | Find the center
+$x = 3$ is a solution of $2|x - a| = 14$.
+(a) [4] Find the two possible values of $a$.
+~plan The variable is known here, and the center is not. The number $3$ can be on either side of the center.
+>> $2|3 - a| = 14$, so $|3 - a| = 7$ || Put in $x = 3$ and divide by $2$. || M1
+~rule Distance on a number line | the distance between $3$ and $a$ is $7$
+>> $3 - a = 7$ or $3 - a = -7$ || Split into two cases. || M1
+~rule Absolute value equation | $d = 7$
+>> $a = -4$ or $a = 10$ || Solve each case. || A1A1
+>> [[nl -6 12 2 | [-4,-4] U [3,3] U [10,10]]] || Both values are $7$ units from $3$.
+~check The two values of $a$ are $14$ apart, and $3$ is exactly in the middle of them.
+= $a = -4$ or $a = 10$
+?? 2*abs(3+4)==14 and 2*abs(3-10)==14
+@@frq 12 | Advanced | Which answers survive?
+(a) [4] Solve $|2x + 1| = 4 - x$. Check each answer.
+~plan The right side contains $x$, so it could be negative. Solve both cases, then test both answers.
+>> $2x + 1 = 4 - x$ or $2x + 1 = -(4 - x)$ || Split into two cases. || M1
+~rule Absolute value equation | $d = 4 - x$
+>> $3x = 3$, so $x = 1$ || Solve the first case: add $x$ and subtract $1$. || A1
+>> $2x + 1 = -4 + x$, so $x = -5$ || Solve the second case: subtract $x$ and $1$. || A1
+>> At $x = 1$ the right side is $3$, and at $x = -5$ it is $9$. Both answers are solutions || Neither value of the right side is negative. || R1
+~rule Absolute value is never negative | $4 - x \ge 0$
+>> [[plot -7 4 -1 12 | fn abs(2x+1) | fn 4-x | pt 1,3 ne (1, 3) | pt -5,9 ne (−5, 9)]]
+~check For $x = 1$ the left side is $|3|$, and for $x = -5$ it is $|-9|$. These match $3$ and $9$ on the right.
+= $x = 1$ or $x = -5$
+?? abs(2*1+1)==4-1 and abs(2*(-5)+1)==4+5
+@@frq 13 | On-level | Work back to the numbers
+The solution of $2|x - a| - 3 \ge b$ is $(-\infty, -5] \cup [9, \infty)$.
+(a) [4] Find $a$ and $b$.
+~plan The two ends are the same distance from $a$. That distance then has to pass through the $2$ and the $-3$ to give $b$.
+>> $a = \dfrac{-5 + 9}{2} = 2$ || Find the middle of the two ends. || M1A1
+~rule Midpoint on a number line | ends $-5$ and $9$
+>> The solution is $|x - 2| \ge 7$ || The distance from $2$ to $9$ is $7$, and the solution lies outside the ends. || M1
+~rule Absolute value outside a bound | the distance is $7$ or more
+>> $b = 2 \times 7 - 3 = 11$ || At an end the two sides are equal, so put in the distance $7$. || A1
+>> [[nl -9 13 2 | (-oo,-5] U [9,oo)]]
+~check $x = 10$ gives $2 \times 8 - 3 = 13 \ge 11$, true. $x = 0$ gives $2 \times 2 - 3 = 1 \ge 11$, false.
+= $a = 2$, $b = 11$
+?? 2*abs(-5-2)-3==11 and 2*abs(9-2)-3==11
+@@frq 14 | On-level | Almost everything
+(a) [3] Solve $|5 - x| + 3 > 3$. Explain your answer.
+~plan Get the absolute value alone. Then think about distances instead of splitting into cases.
+>> $|5 - x| > 0$ || Subtract $3$ from both sides. || M1
+>> A distance is $0$ or more, so only $|5 - x| = 0$ must be left out || Look for the value that fails. || R1
+~rule Absolute value is never negative | $|5 - x| \ge 0$
+>> All real numbers except $x = 5$ || The distance is $0$ only at $5$. || A1
+>> [[nl 0 10 | (-oo,5) U (5,oo)]]
+~check $x = 5$ gives $3 > 3$, which is false. $x = 5.1$ gives $3.1 > 3$, which is true.
+= All real numbers except $5$
+?? not abs(5-5)+3>3 and abs(5-6)+3>3
+@@frq 5,7,9 | Multistage | A test average
+A student has the scores $72$ and $81$ on the first two tests. The score on the third test is $s$, and the highest possible score is $100$. The grade depends on the mean of the three scores.
+(a) [2] Write an expression for the mean, and find it when $s = 90$.
+~plan A mean is a total divided by how many numbers there are. Add the known scores first.
+>> $\dfrac{72 + 81 + s}{3} = \dfrac{153 + s}{3}$ || Add the three scores and divide by $3$. || A1
+~rule Mean | three scores
+>> $\dfrac{153 + 90}{3} = 81$ || Put in $s = 90$. || A1
+~check The differences from $81$ are $-9$, $0$ and $9$, which add to $0$.
+= $\dfrac{153 + s}{3}$; the mean is $81$
+?? R(72+81+90,3)==81
+(b) [2] What score on the third test gives a mean of exactly $80$?
+~plan Set the mean equal to $80$ and undo the division first.
+>> $153 + s = 240$ || Multiply both sides of $\tfrac{153 + s}{3} = 80$ by $3$. || M1
+~rule Scaling an equation | $k = 3$
+>> $s = 87$ || Subtract $153$. || A1
+~check The mean of $72$, $81$ and $87$ is a third of $240$, which is $80$.
+= $87$
+?? R(153+87,3)==80
+(c) [3] A grade of B needs a mean of at least $76$ and less than $84$. Write and solve a compound inequality for $s$.
+~plan The mean is trapped between two numbers. Do the same step to all three parts.
+>> $76 \le \dfrac{153 + s}{3} < 84$ || At least includes $76$. Less than leaves out $84$. || M1
+~rule Compound inequality | AND, written in one line
+>> $228 \le 153 + s < 252$ || Multiply all three parts by $3$. || M1
+~rule Multiplying by a positive number | $3$, so the signs stay
+>> $75 \le s < 99$ || Subtract $153$ from all three parts. || A1
+~check $s = 75$ gives the mean $76$, and $s = 99$ gives $84$, which is just too high for a B.
+= $75 \le s < 99$
+?? R(153+75,3)==76 and R(153+99,3)==84
+(d) [2] A grade of A needs a mean of at least $85$. Can this student still get an A?
+~plan Try the best possible third score and see what happens to the mean.
+>> $\dfrac{153 + 100}{3} = 84.3$ || Use the highest score, $100$. || M1
+~rule Mean | total $253$, three scores
+>> $84.3 < 85$, so an A is not possible || Even the best score is not enough. || R1
+~check A mean of $85$ needs the total $255$, so $s = 102$, which is more than $100$.
+= No
+?? R(253,3)<85
+@@frq 8,9,11,13 | Multistage | Cutting metal rods
+A machine cuts metal rods. A rod is accepted when its length $L$, in centimeters, is in the interval $[14.7, 15.3]$.
+(a) [2] Find the length in the middle of this interval, and the greatest allowed error.
+~plan The middle is the target of the machine. The error is the distance from the target to an end.
+>> $\dfrac{14.7 + 15.3}{2} = 15$ cm || Find the middle of the two ends. || A1
+~rule Midpoint on a number line | ends $14.7$ and $15.3$
+>> $15.3 - 15 = 0.3$ cm || Subtract the middle from the upper end. || A1
+~check The other end gives the same distance: $15 - 14.7 = 0.3$.
+= $15$ cm and $0.3$ cm
+?? R(147+153,20)==15
+(b) [2] Write the accepted lengths as an absolute value inequality.
+~plan Say it in words first: the distance from $15$ is no more than $0.3$.
+>> $|L - 15|$ is the distance from $15$ || The middle of $14.7$ and $15.3$ is $15$. || M1
+~rule Distance on a number line | $a = 15$
+>> $|L - 15| \le 0.3$ || No more than includes the ends. || A1
+~rule Absolute value inside a bound | $0.3$
+~check $L = 14.7$ gives $|-0.3| = 0.3$, so the end is accepted, as the square bracket says.
+= $|L - 15| \le 0.3$
+?? abs(R(147,10)-15)==R(3,10)
+(c) [2] Write the lengths that are **rejected**, using interval notation, and draw them on a number line.
+~plan Rejected means everything outside. The ends are accepted, so they do not belong here.
+>> $(-\infty, 14.7) \cup (15.3, \infty)$ || Use round brackets, because $14.7$ and $15.3$ are accepted. || A1
+~rule Interval notation | open ends at $14.7$ and $15.3$
+>> [[nl 14 16 0.5 | (-oo,14.7) U (15.3,oo)]] || Draw open circles and shade outward. || A1
+~rule Circles on a number line | open at both ends
+~check $14.6$ cm is rejected: its error is $0.4$ cm. In real life a length is also greater than $0$.
+= $(-\infty, 14.7) \cup (15.3, \infty)$
+?? abs(R(146,10)-15)>R(3,10)
+(d) [2] Two accepted rods are joined end to end. Write the possible total lengths, $T$, as a compound inequality.
+~plan The shortest total comes from the two shortest rods, and the longest total from the two longest.
+>> $2 \times 14.7 = 29.4$ and $2 \times 15.3 = 30.6$ || Double both ends. || M1
+>> $29.4 \le T \le 30.6$ || Both ends are possible, so include them. || A1
+~rule Compound inequality | AND, written in one line
+~check The target is now $30$, and the error can be $0.6$, twice as large as for one rod.
+= $29.4 \le T \le 30.6$
+?? 2*147==294 and 2*153==306
+@@frq 4,11,12 | Multistage | One constant, three questions
+The equation $|x - 5| = 2x + k$ contains a constant, $k$.
+(a) [4] Solve the equation when $k = -4$, and check your answers.
+~plan The right side has $x$ in it, so false answers are possible. Solve both cases and test.
+>> $x - 5 = 2x - 4$ or $x - 5 = -(2x - 4)$ || Split into two cases. || M1
+~rule Absolute value equation | $d = 2x - 4$
+>> $x = -1$ or $x = 3$ || First case: $-1 = x$. Second case: $3x = 9$. || A1
+>> At $x = -1$ the right side is $-6$, so reject it || A distance cannot be negative. || R1
+~rule Absolute value is never negative | $2x - 4 \ge 0$
+>> $x = 3$ || Here both sides are $2$. || A1
+>> [[plot -3 8 -7 9 | fn abs(x-5) | fn 2x-4 | pt 3,2 w (3, 2)]]
+~check The number $3$ is $2$ units from $5$, and the right side is $6 - 4$, also $2$.
+= $x = 3$
+?? abs(3-5)==2*3-4 and 2*(-1)-4<0
+(b) [2] Find the value of $k$ for which $x = 1$ is a solution.
+~plan The value of $x$ is known, so put it in. What is left is an equation for $k$.
+>> $|1 - 5| = 2(1) + k$ || Put in $x = 1$. || M1
+>> $4 = 2 + k$, so $k = 2$ || The distance from $1$ to $5$ is $4$. Subtract $2$. || A1
+~rule Distance on a number line | between $1$ and $5$
+~check With $k = 2$ the right side at $x = 1$ is $4$, the same as the left side.
+= $k = 2$
+?? abs(1-5)==2*1+2
+(c) [3] Show that when $k = -10$ the two cases give the same answer, and state the solution.
+~plan Solve the two cases one at a time and compare. Then make sure the answer passes the test.
+>> $x - 5 = 2x - 10$ gives $x = 5$ || First case: subtract $x$ and add $10$. || M1
+~rule Absolute value equation | $d = 2x - 10$
+>> $x - 5 = -2x + 10$ gives $3x = 15$, so $x = 5$ || Second case: add $2x$ and $5$, then divide by $3$. || M1
+>> The only solution is $x = 5$ || Both sides are $0$ there, so the answer is not false. || A1
+~check $|5 - 5| = 0$ and $2(5) - 10 = 0$. The line $y = 2x - 10$ goes through the corner of the graph of $y = |x - 5|$.
+= $x = 5$ in both cases, so it is the only solution
+?? abs(5-5)==2*5-10
+@@frq 1,2,8,9 | Multistage | A flower bed
+A flower bed is a rectangle that is twice as long as it is wide. Its width is $w$ meters. Its area must be at least $36$ m² and at most $150$ m².
+
+[[geo auto 220 130 | poly 0,0 10,0 10,5 0,5 | side 10,0 0,0 2w | side 10,5 10,0 w]]
+
+(a) [1] Write this as a compound inequality in terms of $w$.
+~plan Write the area in terms of the width, then put it between the two limits.
+>> $36 \le 2w^2 \le 150$ || The area is $2w \times w$. Both limits are included. || A1
+~rule Area of a rectangle | length $2w$, width $w$
+~check A width of $6$ m gives the area $72$ m², which is between the limits.
+= $36 \le 2w^2 \le 150$
+?? 36<=2*36<=150
+(b) [3] Find the possible widths as an interval, using simplified roots.
+~plan Get $w^2$ alone first. A width is positive, so taking roots keeps the order.
+>> $18 \le w^2 \le 75$ || Start from $36 \le 2w^2 \le 150$ and divide all three parts by $2$. || M1
+~rule Multiplying by a positive number | dividing by $2$
+>> $\sqrt{18} \le w \le \sqrt{75}$ || Take the square root of each part. || M1
+~rule Roots keep order | $w > 0$
+>> $\left[3\sqrt{2}, \; 5\sqrt{3}\right]$ || Split off the square factors: $18 = 9 \times 2$ and $75 = 25 \times 3$. || A1
+~rule Product of roots | $\sqrt9 = 3$ and $\sqrt{25} = 5$
+~check Square the ends and double them: $2 \times 18$ is $36$, and $2 \times 75$ is $150$, the two limits.
+= $\left[3\sqrt{2}, \; 5\sqrt{3}\right]$
+?? 2*(3*sqrt(2))**2==36 and 2*(5*sqrt(3))**2==150
+(c) [2] Find the exact difference in **perimeter** between the largest and the smallest flower bed.
+~plan Write the perimeter in terms of $w$ first. Then use the largest and the smallest width.
+>> The perimeter is $2(2w + w) = 6w$ || Add the length and the width, then double. || M1
+~rule Perimeter of a rectangle | $l = 2w$
+>> $6 \times 5\sqrt{3} - 6 \times 3\sqrt{2} = 30\sqrt{3} - 18\sqrt{2}$ m || Use $w = \sqrt{75} = 5\sqrt3$ and $w = \sqrt{18} = 3\sqrt2$. The roots are different, so they do not combine. || A1
+~rule Like radicals | $\sqrt3$ and $\sqrt2$ are not alike
+~check It is about $52.0 - 25.5 = 26.5$ m, which is positive, as it should be.
+= $30\sqrt{3} - 18\sqrt{2}$ m
+?? near(30*sqrt(3)-18*sqrt(2),26.5)
+(d) [2] Which whole-number widths are allowed? Show how you know without a calculator.
+~plan There is no need to work out the roots. Test the squares of whole numbers.
+>> $18 \le w^2 \le 75$ || The area condition divided by $2$. || M1
+>> $16$ is too small, $25, 36, 49, 64$ fit, and $81$ is too large, so $w = 5, 6, 7, 8$ || Compare the perfect squares with $18$ and $75$. || A1
+~rule Roots keep order | $16 < 18$ and $75 < 81$
+~check The areas are $50$, $72$, $98$ and $128$ m², and all of them are between $36$ and $150$.
+= $5$, $6$, $7$ and $8$ meters
+?? [w for w in range(1,20) if 36<=2*w*w<=150]==[5,6,7,8]

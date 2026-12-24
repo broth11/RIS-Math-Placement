@@ -1,0 +1,310 @@
+@@mcq 1 | Key idea
+Which system has the solution $(2, -1)$?
+* $x + y = 1$ and $2x - y = 5$ :: $2 - 1 = 1$ and $4 + 1 = 5$.
+- $x + y = 1$ and $2x + y = 5$ :: Test the point in the second equation. ::: The first equation works, but $2(2) + (-1) = 3$, not $5$.
+- $x - y = 1$ and $2x - y = 5$ :: Test the point in the first equation. ::: The second equation works, but $2 - (-1) = 3$, not $1$.
+- $x + y = 3$ and $2x - y = 3$ :: Be careful with the sign of $-1$. ::: Used $y = 1$ in place of $y = -1$.
+~plan You do not have to solve four systems. Put the point into each equation and look for a pair that both work.
+>> $2 + (-1) = 1$ || Test $(2, -1)$ in $x + y = 1$.
+~rule Solution of a system | $x = 2$, $y = -1$
+>> $2(2) - (-1) = 4 + 1 = 5$ || Test the same point in $2x - y = 5$.
+~check Adding the two equations gives $3x = 6$, so $x = 2$ is the only possible value.
+?? solve([x+y-1,2*x-y-5],[x,y])=={x:2,y:-1}
+@@mcq 2 | Common mistake
+A student solves $y = 2x - 3$ and $4x - 5y = 9$. Which line is correct after the substitution and expanding?
+* $4x - 10x + 15 = 9$ :: $-5(2x - 3) = -10x + 15$.
+- $4x - 10x - 15 = 9$ :: Multiply $-5$ by $-3$. ::: Gave the wrong sign to the last product. Two negatives multiply to a positive.
+- $4x - 10x - 3 = 9$ :: The $-5$ multiplies the whole bracket. ::: Multiplied only $2x$ by $-5$ and left the $-3$ as it was.
+- $4x - 5(2x) = 9 - 3$ :: The $-3$ belongs to the expression for $y$. ::: Moved the $-3$ out of the bracket without multiplying it by $-5$.
+~plan The whole expression for $y$ goes in a bracket, so the $-5$ has two terms to multiply.
+>> $4x - 5(2x - 3) = 9$ || Replace $y$ with $2x - 3$, in a bracket.
+~rule Substitution | $y$ and $2x - 3$ are equal
+>> $4x - 10x + 15 = 9$ || Expand the bracket.
+~rule Distributive property | $-5$ multiplies both $2x$ and $-3$
+~check This gives $x = 1$ and $y = -1$, and $4(1) - 5(-1) = 9$.
+?? solve([y-2*x+3,4*x-5*y-9],[x,y])=={x:1,y:-1}
+@@mcq 3 | First step
+Which step removes $y$ from $3x + 2y = 7$ and $5x - 6y = 21$ in one addition?
+* Multiply the first equation by $3$, then add :: This makes $6y$ and $-6y$.
+- Multiply the first equation by $-3$, then add :: Work out the $y$-terms. ::: This gives $-6y$ and $-6y$, which add to $-12y$. They need opposite signs.
+- Add the equations as they are :: Work out $2y + (-6y)$. ::: This leaves $-4y$. The terms cancel only when their sizes match.
+- Multiply the second equation by $3$, then add :: Work out the $y$-terms. ::: This gives $2y$ and $-18y$, which are even further from cancelling.
+~plan Terms cancel in an addition when they are opposites. Look at $2y$ and $-6y$ and make one match the other.
+>> $9x + 6y = 21$ || Multiply every term of the first equation by $3$.
+~rule Scaling an equation | the multiplier is $3$
+>> $14x = 42$ || Add $5x - 6y = 21$, so that $6y$ and $-6y$ cancel.
+~rule Adding equations | the left sides are added and the right sides are added
+~check This gives $x = 3$ and $y = -1$, and $5(3) - 6(-1) = 21$.
+?? solve([3*x+2*y-7,5*x-6*y-21],[x,y])=={x:3,y:-1}
+@@mcq 4 | Key idea
+For which value of $k$ do $y = 3x + k$ and $6x - 2y = 8$ have infinitely many solutions?
+* $-4$ :: Then both equations describe $y = 3x - 4$.
+- $4$ :: Be careful with signs when you divide by $-2$. ::: Made a sign slip: $\dfrac{8}{-2}$ is negative. With $k = 4$ the lines are parallel.
+- $8$ :: Write the second equation with $y$ alone. ::: Took the constant from standard form. It is the intercept only after $y$ is alone.
+- No value of $k$ :: Compare the slopes of the two lines. ::: The slopes are equal, so the right intercept does make them the same line.
+~plan Infinitely many solutions means one line written in two ways. Put the second equation in the same form as the first.
+>> $-2y = -6x + 8$, so $y = 3x - 4$ || Subtract $6x$, then divide every term by $-2$.
+~rule Slope-intercept form | $m = 3$, $b = -4$
+>> $k = -4$ || Match the intercepts, because the slopes are already equal.
+~rule Number of solutions of a system | same slope and same intercept
+~check The point $(0, -4)$ fits the second equation too: $6(0) - 2(-4) = 8$.
+?? solve(6*x-2*y-8,y)[0].subs(x,0)==-4
+@@mcq 5 | Key idea
+Which situation is described by $x + y = 12$ and $20x + 50y = 360$?
+* $12$ banknotes, some of $20$ baht and some of $50$ baht, are worth $360$ baht :: $x$ and $y$ count the two kinds of note.
+- $12$ banknotes of $20$ baht and some of $50$ baht are worth $360$ baht :: Which number of notes is $12$ in the first equation? ::: Here $12$ would be $x$ alone, but the equation says that both kinds together make $12$.
+- $20$ pens and $50$ books cost $360$ baht, and there are $12$ kinds :: $x$ and $y$ are added to make $12$. ::: Read the prices as numbers of items.
+- A pen and a book cost $12$ baht together, and $360$ of them are sold :: Work out what $20x$ would mean. ::: Mixed up the total value with a number of items.
+~plan The first equation adds two unknown numbers. The second multiplies each of them by a value, so $20$ and $50$ belong to one item each.
+>> $x + y = 12$: there are $12$ items || Read the first equation as a count.
+>> $20x + 50y = 360$: the items are worth $360$ || Read the second equation as a value: number times value for each kind.
+~skip rule: this turns equations into words
+~check $8$ notes of $20$ baht and $4$ notes of $50$ baht are $12$ notes worth $160 + 200 = 360$ baht.
+?? solve([x+y-12,20*x+50*y-360],[x,y])=={x:8,y:4}
+@@mcq 6 | Key idea
+Which description fits the graph of $3x - y \ge 2$?
+* Solid line $y = 3x - 2$, shaded below :: Rewriting gives $y \le 3x - 2$.
+- Solid line $y = 3x - 2$, shaded above :: Test the point $(0, 0)$. ::: Forgot to reverse the symbol when dividing by $-1$.
+- Dashed line $y = 3x - 2$, shaded below :: Look at the symbol again. ::: A dashed line leaves the boundary out, but $\ge$ includes it.
+- Solid line $y = 3x + 2$, shaded below :: Find the $y$-intercept again. ::: Changed the sign of $3x$ correctly but not the sign of the constant.
+~plan Get $y$ alone first. Watch what happens to the symbol, because the $y$-term is negative.
+>> $-y \ge -3x + 2$, so $y \le 3x - 2$ || Subtract $3x$, then multiply by $-1$ and reverse the symbol.
+~rule Multiplying by a negative number | $c = -1$
+>> Solid line, shaded below || Use $\le$: the line is included, and smaller $y$-values are wanted.
+~rule Boundary line | the symbol is $\le$
+~rule Shading above or below | $\le$ shades below
+>> [[plot -4 6 -6 6 | grid | half 3,-2 <=]]
+~check The point $(3, 0)$ is in the shaded side, and $3(3) - 0 = 9 \ge 2$ is true.
+?? 3*3-0>=2 and not (3*0-0>=2)
+@@mcq 7 | Key idea
+Which system has the darker region as its solution?
+
+[[plot -6 6 -5 7 | grid | half -1,2 < | halfx -1 >=]]
+
+* $y < -x + 2$ and $x \ge -1$ :: Below the dashed line, and on or to the right of the solid line.
+- $y > -x + 2$ and $x \ge -1$ :: Test the point $(0, 0)$, which is in the region. ::: Read the side of the slanted line the wrong way round.
+- $y < -x + 2$ and $x \le -1$ :: Test the point $(0, 0)$, which is in the region. ::: Chose the left side of the vertical line, but the region is on its right.
+- $y \le -x + 2$ and $x > -1$ :: Compare the dashed line and the solid line. ::: Swapped the two kinds of boundary: dashed means not included.
+~plan Take one boundary at a time. For each one decide solid or dashed, then which side.
+>> Slanted line, dashed, shaded below: $y < -x + 2$ || Read the intercept $2$ and the slope $-1$.
+~rule Boundary line | dashed means $<$ or $>$
+>> Vertical line, solid, shaded to the right: $x \ge -1$ || Read the line through $-1$ on the $x$-axis.
+~rule System of inequalities | the darker region makes both true
+~check The point $(0, 0)$ is in the darker region, and $0 < 2$ and $0 \ge -1$ are both true.
+?? (0<-0+2) and (0>=-1)
+@@frq 1 | On-level | One line is drawn
+The line $p$ is drawn on this graph.
+
+[[plot -7 7 -4 7 | grid | line -0.5,1 | pt 0,1 ne (0, 1) | pt 2,0 ne (2, 0) | name 5,-0.8 p]]
+
+(a) [1] Write the equation of $p$ in slope-intercept form.
+~plan Both intercepts are marked, so the starting height and the slope can be read.
+>> $y = -\dfrac{1}{2}x + 1$ || Start at $1$ and go down $1$ for every $2$ across. || A1
+~rule Slope-intercept form | $m = -\tfrac12$, $b = 1$
+~check At $x = 2$ the height is $-1 + 1 = 0$, the other marked point.
+= $y = -\dfrac{1}{2}x + 1$
+?? -R(1,2)*2+1==0
+(b) [3] Add the line $2x - y = -6$ to the graph, and write the solution of the system.
+~plan The new line is easiest to draw once $y$ is alone. The solution is the point on both lines.
+>> $y = 2x + 6$ || Subtract $2x$, then multiply every term by $-1$. || M1
+~rule Slope-intercept form | $m = 2$, $b = 6$
+>> [[plot -7 7 -4 7 | grid | line -0.5,1 | line 2,6 | pt -2,2 w (−2, 2) | name 5,-0.8 p]] || Start at $(0, 6)$ and go down $2$ for each step to the left. || A1
+>> $(-2, 2)$ || Read the point where the lines cross. || A1
+~rule Solution of a system | $x = -2$, $y = 2$
+~check The point fits both equations: $2(-2) - 2 = -6$, and $-\tfrac12(-2) + 1 = 2$.
+= $(-2, 2)$
+?? solve([y+x/2-1,2*x-y+6],[x,y])=={x:-2,y:2}
+@@frq 2 | On-level | Two angles
+Two angles, $x^\circ$ and $y^\circ$, make a right angle together. This gives the system $x + y = 90$ and $y = 3x - 6$.
+
+[[geo auto | seg 0,0 6,0 | seg 0,0 0,6 | seg 0,0 5.48,2.44 | ang 0,0 6,0 5.48,2.44 x° | ang 0,0 5.48,2.44 0,6 y°]]
+
+(a) [4] Solve the system by substitution, and write the size of each angle.
+~plan The second equation already gives $y$ in terms of $x$, so it can go straight into the first one.
+>> $x + (3x - 6) = 90$ || Replace $y$ with $3x - 6$. || M1
+~rule Substitution | $y$ and $3x - 6$ are equal
+>> $4x - 6 = 90$, so $4x = 96$ || Combine like terms, then add $6$. || M1
+~rule Like terms | $x + 3x = 4x$
+>> $x = 24$ || Divide both sides by $4$. || A1
+>> $y = 3(24) - 6 = 66$ || Put $x = 24$ into the second equation. || A1
+~check The two angles make $24^\circ + 66^\circ = 90^\circ$.
+= $24^\circ$ and $66^\circ$
+?? solve([x+y-90,y-3*x+6],[x,y])=={x:24,y:66}
+@@frq 3 | On-level | A line with missing coefficients
+(a) [4] The line $ax + by = 6$ passes through $(3, -2)$ and $(-3, 6)$. Use elimination to find $a$ and $b$.
+~plan Each point makes the equation true, which gives two equations. This time $a$ and $b$ are the unknowns.
+>> $3a - 2b = 6$ and $-3a + 6b = 6$ || Substitute each point into $ax + by = 6$. || M1
+~rule Point on a line | $(3, -2)$ and $(-3, 6)$
+>> $4b = 12$ || Add the equations, so that $3a$ and $-3a$ cancel. || M1
+~rule Adding equations | $3a - 3a = 0$ and $-2b + 6b = 4b$
+>> $b = 3$ || Divide both sides by $4$. || A1
+>> $3a - 6 = 6$, so $a = 4$ || Put $b = 3$ into the first equation. || A1
+~check The line is $4x + 3y = 6$, and $4(-3) + 3(6) = 6$.
+= $a = 4$, $b = 3$
+?? solve([3*x-2*y-6,-3*x+6*y-6],[x,y])=={x:4,y:3}
+@@frq 4 | On-level | Make it, then name it
+(a) [2] Find the value of $k$ for which $y = kx + 1$ and $3x - 4y = 8$ have no solution.
+~plan No solution means parallel lines, so the slopes must match. Find the slope of the second line.
+>> $-4y = -3x + 8$, so $y = \dfrac{3}{4}x - 2$ || Get $y$ alone in the second equation. || M1
+~rule Slope-intercept form | $m = \tfrac34$, $b = -2$
+>> $k = \dfrac{3}{4}$ || Use the same slope. The intercepts, $1$ and $-2$, are different. || A1
+~rule Number of solutions of a system | same slope, different intercepts
+~check The two lines are always $1 - (-2) = 3$ apart in height, so they never meet.
+= $k = \dfrac{3}{4}$
+?? solve(3*x-4*y-8,y)[0].coeff(x)==R(3,4)
+(b) [2] Say how many solutions $3x + y = 2$ and $3x - y = 2$ have. Is the system consistent or inconsistent, and dependent or independent?
+~plan The equations look alike, but the sign of $y$ differs. Compare the slopes.
+>> $y = -3x + 2$ and $y = 3x - 2$ have slopes $-3$ and $3$, so there is one solution || Write both with $y$ alone and compare. || A1
+~rule Number of solutions of a system | the slopes are different
+>> Consistent and independent || Use the names: there is a solution, and the lines are different. || A1
+~rule Names for systems | one solution, two different lines
+~check Adding the equations gives $6x = 4$, which has exactly one answer.
+= One solution; consistent and independent
+?? len(solve([3*x+y-2,3*x-y-2],[x,y]))==2
+@@frq 5 | On-level | Packing eggs
+$3$ small boxes and $2$ large boxes hold $96$ eggs. $1$ small box and $4$ large boxes hold $112$ eggs. All the boxes are full.
+(a) [2] Let $s$ and $l$ be the numbers of eggs in one small box and in one large box. Write a system of equations.
+~plan Each sentence describes a set of boxes and its total, so each one becomes an equation.
+>> $3s + 2l = 96$ || Write the first sentence: number of boxes times eggs in each box. || A1
+>> $s + 4l = 112$ || Write the second sentence in the same way. || A1
+~skip rule: this only turns words into equations
+~check All the terms count eggs, on both sides, so the units agree.
+= $3s + 2l = 96$ and $s + 4l = 112$
+?? 3*16+2*24==96 and 16+4*24==112
+(b) [3] How many eggs does each kind of box hold?
+~plan One equation has $s$ with no number in front, so $s$ is easy to replace.
+# Method 1: Substitution
+>> $s = 112 - 4l$, so $3(112 - 4l) + 2l = 96$ || Get $s$ alone in $s + 4l = 112$ and put it into the first equation. || M1
+~rule Substitution | $s$ and $112 - 4l$ are equal
+>> $336 - 10l = 96$, so $l = 24$ || Expand, combine, then solve for $l$. || A1
+~rule Distributive property | $3$ multiplies $112 - 4l$
+>> $s = 112 - 4(24) = 16$ || Put $l = 24$ into the expression for $s$. || A1
+# Method 2: Elimination
+>> $6s + 4l = 192$, so $5s = 80$ || Double the first equation, then subtract $s + 4l = 112$. || M1
+~rule Scaling an equation | the multiplier is $2$
+>> $s = 16$ || Divide both sides by $5$. || A1
+>> $16 + 4l = 112$, so $l = 24$ || Put $s = 16$ into the second equation. || A1
+~check Three small boxes hold $48$ eggs, two large ones hold $48$, and together that is $96$.
+= $16$ eggs in a small box and $24$ in a large box
+?? solve([3*x+2*y-96,x+4*y-112],[x,y])=={x:16,y:24}
+@@frq 6 | On-level | Read the shading
+The graph shows an inequality.
+
+[[plot -4 8 -4 7 | grid | half -0.75,3 < | tag 0,3 ne (0, 3) | tag 4,0 ne (4, 0)]]
+
+(a) [3] Write the inequality.
+~plan First find the equation of the boundary. Then the shading and the style of the line give the symbol.
+>> Slope of the boundary: $\dfrac{0 - 3}{4 - 0} = -\dfrac{3}{4}$ || Use the two intercepts. || M1
+~rule Slope | $(x_1, y_1) = (0, 3)$, $(x_2, y_2) = (4, 0)$
+>> The boundary is $y = -\dfrac{3}{4}x + 3$ || Use the $y$-intercept, $3$. || A1
+~rule Slope-intercept form | slope $-\tfrac34$, intercept $3$
+>> $y < -\dfrac{3}{4}x + 3$ || Choose $<$: the line is dashed and the shading is below it. || A1
+~rule Shading above or below | shaded below, so $y$ is less than the line
+~check The origin is shaded, and $0 < 3$ is true.
+= $y < -\dfrac{3}{4}x + 3$
+?? -R(3,4)*4+3==0
+(b) [1] Is $(4, 0)$ a solution? Give a reason.
+~plan This point is on the boundary, so the style of the line decides.
+>> No. The dashed line is not part of the solution. || Look at whether the boundary is included. || R1
+~rule Boundary line | the line is dashed
+~check In numbers, $0 < -\tfrac34(4) + 3$ says $0 < 0$, which is false.
+= No
+?? not (0 < -R(3,4)*4+3)
+@@frq 7 | On-level | Draw it, then count
+(a) [3] Graph the system $y > x$, $x \ge -1$ and $y \le 3$.
+~plan Draw the three boundaries first, with the right style for each. Then shade only where all three agree.
+>> Dashed line $y = x$, solid lines $x = -1$ and $y = 3$ || Decide solid or dashed from each symbol. || A1
+~rule Boundary line | only $y > x$ has a dashed line
+>> Shade above $y = x$, to the right of $x = -1$ and below $y = 3$ || Choose the side for each inequality. || M1
+~rule Shading above or below | $>$ shades above, $\le$ shades below
+>> [[plot -4 6 -4 6 | grid | poly -1,-1 -1,3 3,3 | dash 1,0 | vl -1 | line 0,3]] || Draw the triangle where the three regions overlap. || A1
+~rule System of inequalities | all three must be true
+~check The point $(0, 1)$ is inside the triangle: $1 > 0$, $0 \ge -1$ and $1 \le 3$.
+= The triangle above $y = x$, on or to the right of $x = -1$, and on or below $y = 3$
+?? True
+(b) [2] How many points with whole-number coordinates (such as $-1$, $0$ or $2$) are solutions of $y > x$, $x \ge -1$ and $y \le 3$?
+~plan Go through the possible $x$-values one at a time. A point on the dashed line does not count.
+>> $x = -1$: $4$ points; $x = 0$: $3$; $x = 1$: $2$; $x = 2$: $1$ || Count the $y$-values that are above $x$ and at most $3$. || M1
+~rule System of inequalities | each point must make all three true
+>> $4 + 3 + 2 + 1 = 10$ || Add the counts. || A1
+~check At $x = 3$ a point would need $y > 3$ and $y \le 3$, so there are no more.
+= $10$ points
+?? sum(1 for i in range(-5,6) for j in range(-5,6) if j>i and i>=-1 and j<=3)==10
+@@frq 1,2,4,5 | Multistage | Two water tanks
+Tank P holds $480$ liters and is being emptied at $12$ liters a minute. Tank Q holds $120$ liters and is being filled at $18$ liters a minute.
+(a) [2] Write the amount of water, $y$ liters, in each tank after $x$ minutes.
+~plan Each tank has a starting amount and a steady rate. Emptying gives a negative rate.
+>> Tank P: $y = 480 - 12x$ || Start at $480$ and take away $12$ for each minute. || A1
+~rule Slope-intercept form | $m = -12$, $b = 480$
+>> Tank Q: $y = 120 + 18x$ || Start at $120$ and add $18$ for each minute. || A1
+~rule Slope-intercept form | $m = 18$, $b = 120$
+~check After $1$ minute the tanks hold $468$ and $138$ liters, which fits the story.
+= $y = 480 - 12x$ and $y = 120 + 18x$
+?? 480-12==468 and 120+18==138
+(b) [3] When do the tanks hold the same amount, and how much is it?
+~plan "The same amount" means that the two expressions for $y$ are equal at one time $x$.
+>> $480 - 12x = 120 + 18x$ || Set the two amounts equal. || M1
+~rule Substitution | both expressions are equal to $y$
+>> $360 = 30x$, so $x = 12$ || Add $12x$ and subtract $120$, then divide by $30$. || A1
+>> $y = 480 - 12(12) = 336$ || Put $x = 12$ into either equation. || A1
+>> [[plot 0 24 0 560 | seg 0,480 24,192 | seg 0,120 24,552 | pt 12,336 e (12, 336) | tag 2,456 ne P | tag 2,156 se Q | step 4 100 | xl x (min) | yl y (L)]]
+~check Tank Q gives $120 + 18(12) = 336$ as well.
+= After $12$ minutes, with $336$ liters each
+?? solve([y-480+12*x,y-120-18*x],[x,y])=={x:12,y:336}
+(c) [2] Which tank holds more water after $20$ minutes? Give the difference.
+~plan The time is past the moment when the amounts are equal, so expect the order to have changed.
+>> P: $480 - 12(20) = 240$ and Q: $120 + 18(20) = 480$ || Put $x = 20$ into both equations. || M1
+>> Tank Q, by $480 - 240 = 240$ liters || Compare and subtract. || A1
+~skip rule: this only puts a value into two equations
+~check From minute $12$ the gap grows by $30$ liters a minute, and $8 \times 30 = 240$.
+= Tank Q, by $240$ liters
+?? (120+18*20)-(480-12*20)==240
+(d) [3] On another day both tanks start with the same amounts, $480$ liters and $120$ liters, but both are being emptied. Tank P loses $12$ liters a minute and tank Q loses $r$ liters a minute. The difference between them never changes. Find $r$ and explain what the graphs look like.
+~plan Think about the graphs. When does the gap between two lines stay the same?
+>> Tank P: $y = 480 - 12x$, and tank Q: $y = 120 - rx$ || Write both amounts. || M1
+~rule Slope-intercept form | the slopes are $-12$ and $-r$
+>> $-r = -12$, so $r = 12$ || Make the slopes equal, so that both tanks lose water at the same rate. || A1
+~rule Parallel lines | $m_1 = -12$, $m_2 = -r$
+>> The graphs are parallel lines, $360$ liters apart, so they never meet. || Describe the lines and the number of solutions. || R1
+~rule Number of solutions of a system | same slope, different intercepts
+~check After $5$ minutes the tanks hold $420$ and $60$ liters, still $360$ liters apart.
+= $r = 12$; the graphs are parallel lines
+?? (480-60)-(120-60)==360
+@@frq 3,6,7 | Multistage | A region with three sides
+A region is given by $y \ge -1$, $2x - y \ge -5$ and $x + y \le 2$.
+(a) [3] Use elimination to find where $2x - y = -5$ and $x + y = 2$ meet.
+~plan The $y$-terms are already opposites, so one addition removes them.
+>> $3x = -3$ || Add the two equations. || M1
+~rule Adding equations | $-y + y = 0$
+>> $x = -1$ || Divide both sides by $3$. || A1
+>> $-1 + y = 2$, so $y = 3$ || Put $x = -1$ into $x + y = 2$. || A1
+~check In the other equation, $2(-1) - 3 = -5$.
+= $(-1, 3)$
+?? solve([2*x-y+5,x+y-2],[x,y])=={x:-1,y:3}
+(b) [2] Find where $y = -1$ meets each of the other two boundary lines.
+~plan On $y = -1$ the height is known, so each of the other equations has only $x$ left.
+>> $2x + 1 = -5$, so $x = -3$: the point is $(-3, -1)$ || Put $y = -1$ into $2x - y = -5$. || A1
+~rule Substitution | $y$ is replaced by $-1$
+>> $x - 1 = 2$, so $x = 3$: the point is $(3, -1)$ || Put $y = -1$ into $x + y = 2$. || A1
+~check Both points have height $-1$, so the side between them is horizontal.
+= $(-3, -1)$ and $(3, -1)$
+?? 2*(-3)+1==-5 and 3-1==2
+(c) [2] The point $(0, k)$ is in the region. Find all the possible values of $k$.
+~plan Put $x = 0$ and $y = k$ into all three inequalities. The answer must satisfy each of them.
+>> $k \ge -1$, $k \le 5$ and $k \le 2$ || Substitute into each inequality. The second one is $-k \ge -5$. || M1
+~rule System of inequalities | all three must be true
+>> $-1 \le k \le 2$ || Keep the values that satisfy all three. Numbers up to $2$ are also below $5$. || A1
+~rule Compound inequality | AND keeps the overlap
+~check On the $y$-axis the region runs from the bottom side, at $-1$, up to $x + y = 2$, at $2$.
+= $-1 \le k \le 2$
+?? Intersection(Interval(-1,oo),Interval(-oo,5),Interval(-oo,2))==Interval(-1,2)
+(d) [3] Find the area of the region.
+~plan The three meeting points are the corners of a triangle. One side is horizontal, so use it as the base.
+>> [[plot -6 5 -3 5 | grid | poly -3,-1 3,-1 -1,3 | pt -3,-1 s (−3, −1) | pt 3,-1 s (3, −1) | pt -1,3 n (−1, 3)]]
+>> Base: $3 - (-3) = 6$ || Subtract the $x$-coordinates of the two bottom corners. || A1
+>> Height: $3 - (-1) = 4$ || Measure straight up from $y = -1$ to $(-1, 3)$. || A1
+>> Area $= \dfrac{1}{2} \times 6 \times 4 = 12$ || Multiply half the base by the height. || A1
+~rule Area of a triangle | $b = 6$, $h = 4$
+~check A $6$ by $4$ rectangle around the triangle has area $24$, and the triangle fills half of it.
+= $12$ square units
+?? 6*4/2==12

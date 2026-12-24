@@ -1,0 +1,373 @@
+@@mcq 1 | Key idea
+Which situation matches the expression $60n + 25$?
+* $n$ tickets at $60$ baht each, plus one booking fee of $25$ baht :: The $60$ repeats for each ticket and the $25$ is paid once.
+- $n$ tickets at $60$ baht each, plus a snack of $25$ baht with every ticket :: Then the $25$ would also be multiplied by $n$. ::: This is $60n + 25n$. A cost for every ticket needs its own $n$.
+- $60$ tickets at $25$ baht each, plus a fee of $n$ baht :: Here $n$ would be added, not multiplied. ::: This is $60(25) + n$. The letter should count the thing that repeats.
+- $n$ tickets at $85$ baht each :: The $60$ and the $25$ are not like terms. ::: Added $60$ and $25$ first. Only the $60$ has the $n$.
+~plan Look at which number is attached to $n$. That amount repeats, and the other amount happens once.
+>> $60n + 25 = 60 \times n + 25$ || Read the expression one piece at a time.
+~skip rule: this turns algebra into words
+~check For $2$ tickets the cost is $60 + 60 + 25 = 145$, and $60(2) + 25 = 145$.
+?? 60*2+25==145
+@@mcq 2 | Conclusion
+Which equation is true for every value of $x$?
+* $2(x + 5) = 2x + 10$ :: Both sides are the same expression.
+- $2(x + 5) = 2x + 5$ :: Expand the left side and compare the constants. ::: Forgot to multiply the $5$ by $2$. This equation gives $10 = 5$, so it has no solution.
+- $2(x + 5) = 10$ :: Try $x = 1$. ::: This is true only for $x = 0$.
+- $2(x + 5) = x + 10$ :: Try $x = 1$. ::: This is true only for $x = 0$. The $x$-terms on the two sides differ.
+~plan Every option starts with the same bracket. Expand it once, then look for an identical right side.
+>> $2(x + 5) = 2x + 10$ || Expand the bracket.
+~rule Distributive property | $2$ multiplies $x + 5$
+>> $2x + 10 = 2x + 10$ || Compare the two sides: subtracting $2x$ leaves $10 = 10$.
+~rule Variable cancels out | $10 = 10$ is always true
+~check Both sides of the first equation are $4$ when $x$ is $-3$.
+?? expand(2*(x+5)-2*x-10)==0
+@@mcq 3 | First step
+Every term of $\dfrac{x}{4} + 2 = \dfrac{5x}{6}$ is multiplied by $12$. What is the result?
+* $3x + 24 = 10x$ :: Each term, also the $2$, is multiplied by $12$.
+- $3x + 2 = 10x$ :: The $2$ is a term as well. ::: Cleared the fractions but left the $2$ as it was.
+- $3x + 24 = 5x$ :: Find $12 \div 6$ and look at the numerator again. ::: Removed the $6$ without multiplying $5x$ by $12 \div 6 = 2$.
+- $48x + 24 = 60x$ :: The denominators should cancel. ::: Multiplied the numerators by $12$ and then left out the denominators.
+~plan There are three terms, and only two of them are fractions. All three get the same treatment.
+>> $12\left(\dfrac{x}{4}\right) + 12(2) = 12\left(\dfrac{5x}{6}\right)$ || Multiply each term by $12$.
+~rule Least common denominator | $4$ and $6$ both divide into $12$
+>> $3x + 24 = 10x$ || Cancel: $12 \div 4 = 3$ and $12 \div 6 = 2$.
+~check At $x = 12$ the first equation gives $3 + 2 = 5$ on the left and $10$ on the right. The new one gives $60$ and $120$, each $12$ times as big.
+?? expand(12*(x/4+2-5*x/6)-(3*x+24-10*x))==0
+@@mcq 4 | Key idea
+A formula was solved for $h$, and the result was $h = \dfrac{S - a}{p}$. What was the formula before?
+* $S = ph + a$ :: Subtract $a$, then divide by $p$, and you get $h$.
+- $S = p(h + a)$ :: Expand this and solve it for $h$. ::: From this formula the first step would be to divide by $p$, which gives $h = \dfrac{S}{p} - a$.
+- $S = ph - a$ :: Here you would add $a$, not subtract it. ::: This leads to $h = \dfrac{S + a}{p}$. Subtracting $a$ undoes adding $a$.
+- $S = \dfrac{h}{p} + a$ :: Here you would multiply by $p$ at the end. ::: This leads to $h = p(S - a)$. Dividing by $p$ undoes multiplying by $p$.
+~plan Run the steps backwards. Dividing by $p$ came last, so undo it first.
+>> $ph = S - a$ || Multiply both sides by $p$.
+~rule Scaling an equation | both sides are multiplied by $p$
+>> $ph + a = S$ || Add $a$ to both sides.
+~check With $p = 2$, $h = 3$ and $a = 4$: $S = 10$, and $\dfrac{10 - 4}{2} = 3$, which is $h$.
+?? (2*3+4-4)/2==3
+@@mcq 8 | First step
+For which inequality must the symbol be reversed when you solve it?
+* $-3x < 12$ :: You divide both sides by $-3$.
+- $3x < -12$ :: You divide by $3$, which is positive. ::: Reacted to the minus sign on the right. Only the number you divide by matters.
+- $x - 3 < -12$ :: You add $3$ to both sides. ::: Adding or subtracting never changes the order of two numbers.
+- $\dfrac{x}{3} < -12$ :: You multiply by $3$, which is positive. ::: Reacted to the minus sign on the right. Multiplying by $3$ keeps the order.
+~plan Do not look for minus signs in general. Ask what you do to both sides in the last step.
+>> $-3x < 12$ gives $x > -4$ || Divide both sides by $-3$ and reverse the symbol.
+~rule Multiplying by a negative number | dividing by $c = -3$
+~check $x = 0$ is greater than $-4$, and $-3(0) = 0 < 12$ is true.
+?? solveset(-3*x<12,x,S.Reals)==Interval.open(-4,oo)
+@@mcq 9 | Key idea
+Which compound inequality has no solution?
+* $x < -2$ AND $x > 3$ :: No number is below $-2$ and above $3$ at once.
+- $x < -2$ OR $x > 3$ :: OR needs only one statement to be true. ::: This has solutions in two pieces. For example, $x = 5$ works.
+- $x > -2$ AND $x < 3$ :: Try $x = 0$. ::: These graphs overlap between $-2$ and $3$.
+- $x > -2$ AND $x > 3$ :: Try $x = 4$. ::: These graphs point the same way and overlap for $x > 3$.
+~plan AND keeps only the overlap of two graphs. Look for two graphs that never overlap.
+>> [[nl -6 7 | A: (-oo,-2) | B: (3,oo)]] || Row A shows x < −2 and row B shows x > 3.
+>> $x < -2$ and $x > 3$ share no number || Compare the two rows: they point away from each other.
+~rule Compound inequality | AND keeps only the overlap
+~check The numbers $-5$, $0$ and $5$ each fail at least one of the two statements.
+?? Intersection(Interval.open(-oo,-2),Interval.open(3,oo))==S.EmptySet
+@@mcq 10 | Key idea
+The solutions of $|x - c| = 4$ are $x = -1$ and $x = 7$. What is $c$?
+* $3$ :: $3$ is $4$ units from both $-1$ and $7$.
+- $4$ :: That is the distance, not the center. ::: Took the distance on the right side. The center is halfway between the solutions.
+- $8$ :: That is how far apart the solutions are. ::: Found $7 - (-1)$, which is twice the distance from the center.
+- $-3$ :: Look at the sign inside the bars. ::: Changed the sign as well, but $|x - c|$ already has the minus sign in it.
+~plan The two solutions are the same distance from $c$ on the number line, one on each side.
+>> $c = \dfrac{-1 + 7}{2} = 3$ || Find the number halfway between the solutions.
+~rule Midpoint on a number line | $p = -1$, $q = 7$
+~check Both solutions are $4$ units from $3$: $-1$ on the left and $7$ on the right.
+?? solve(Abs(k-3)-4,k)==[-1,7]
+@@mcq 7,11 | Key idea
+Which graph shows the solution of $|x| < 3$?
+* [[nl -6 6 | (-3,3)]] :: These numbers are less than $3$ units from $0$.
+- [[nl -6 6 | (-oo,-3) U (3,oo)]] :: Test $x = 5$ in the inequality. ::: This is $|x| > 3$, the numbers that are more than $3$ units from $0$.
+- [[nl -6 6 | (-oo,3)]] :: Test $x = -5$ in the inequality. ::: This is $x < 3$. It forgets that numbers far to the left are also far from $0$.
+- [[nl -6 6 | [-3,3]]] :: Test $x = 3$ in the inequality. ::: The closed circles let in $-3$ and $3$, but $|3| < 3$ is false.
+~plan Read $|x|$ as the distance from $0$. Then decide if the ends belong.
+>> $-3 < x < 3$ || Write the numbers less than $3$ units from $0$ as one AND statement.
+~rule Absolute value inside a bound | $A = x$, $k = 3$
+>> Open circles at $-3$ and $3$ || Leave the ends out, because the symbol is $<$.
+~rule Circles on a number line | the symbol is $<$
+~check $|-2| = 2$ is less than $3$, but $|-4| = 4$ is not.
+?? solveset(Abs(k)<3,k,S.Reals)==Interval.open(-3,3)
+@@frq 1 | On-level | From words and with division
+(a) [2] A number $n$ is multiplied by $6$. Then $5$ is subtracted, and the result is $-29$. Write an equation and find $n$.
+~plan The words follow the order of the operations, so write them down from left to right.
+>> $6n - 5 = -29$ || Write the equation. || M1
+>> $n = -4$ || Add $5$ to both sides to get $6n = -24$. Then divide by $6$. || A1
+~skip rule: the steps only undo subtraction and multiplication
+~check Follow the words with $-4$: it becomes $-24$, and $5$ less is $-29$.
+= $n = -4$
+?? solve(6*x-5+29,x)==[-4]
+(b) [2] Solve $9 = 2 - \dfrac{w}{5}$.
+~plan The variable is on the right, and a minus sign stands in front of its fraction. Move the $2$ first and keep that sign.
+>> $7 = -\dfrac{w}{5}$ || Subtract $2$ from both sides. || M1
+>> $w = -35$ || Multiply both sides by $-5$. || A1
+~rule Scaling an equation | both sides are multiplied by $-5$
+~check A fifth of $-35$ is $-7$. Taking $-7$ from $2$ leaves $9$.
+= $w = -35$
+?? 2-R(-35,5)==9
+@@frq 2 | On-level | Solve, then build
+(a) [3] Solve $3(4 - x) + 5x = 5(x - 3)$.
+~plan There is a bracket on each side. Open both, then gather the $x$-terms where there are more of them.
+>> $12 - 3x + 5x = 5x - 15$ || Expand both brackets. || M1
+~rule Distributive property | $3$ multiplies $4 - x$, and $5$ multiplies $x - 3$
+>> $12 + 2x = 5x - 15$, so $27 = 3x$ || Combine like terms. Then subtract $2x$ and add $15$. || M1
+~rule Like terms | $-3x + 5x = 2x$
+>> $x = 9$ || Divide both sides by $3$. || A1
+~check Put in $9$: the left gives $-15 + 45$, the right gives $5(6)$, and each is $30$.
+= $x = 9$
+?? solve(3*(4-x)+5*x-5*(x-3),x)==[9]
+(b) [2] Find the number $k$ for which $4(x + 3) = 4x + k$ is true for every value of $x$.
+~plan For the equation to hold for every $x$, the two sides must be the same expression.
+>> $4x + 12 = 4x + k$ || Expand the bracket. || M1
+~rule Distributive property | $4$ multiplies $x + 3$
+>> $k = 12$ || Compare the constants after $4x$ cancels: $12 = k$ must be true. || A1
+~rule Variable cancels out | the statement left is $12 = k$
+~check The number $12$ comes from $4 \times 3$, which is the left side when $x$ is $0$.
+= $k = 12$
+?? expand(4*(x+3)-4*x-12)==0
+@@frq 3 | On-level | Watch the minus sign
+(a) [4] Solve $\dfrac{2x + 1}{5} - \dfrac{x - 1}{2} = 1$.
+~plan Clear both denominators in one step. The second fraction is subtracted, so keep its whole numerator together.
+>> $10\left(\dfrac{2x + 1}{5}\right) - 10\left(\dfrac{x - 1}{2}\right) = 10(1)$ || Multiply every term by the LCD, $10$. || M1
+~rule Least common denominator | the denominators are $5$ and $2$
+>> $2(2x + 1) - 5(x - 1) = 10$ || Cancel. Keep each numerator in a bracket. || A1
+>> $4x + 2 - 5x + 5 = 10$, so $-x + 7 = 10$ || Expand and combine. || M1
+~rule Distributive property | $-5$ multiplies both $x$ and $-1$
+>> $x = -3$ || Subtract $7$, then change both signs. || A1
+~check The fractions are $\dfrac{-5}{5} = -1$ and $\dfrac{-4}{2} = -2$, and $-1 - (-2) = 1$.
+!> The last term is $+5$, because $-5 \times (-1) = 5$.
+= $x = -3$
+?? solve((2*x+1)/5-(x-1)/2-1,x)==[-3]
+@@frq 4 | On-level | Printing shirts
+A shop prints team shirts. The cost of an order is $C = 250 + 90n$ baht, where $n$ is the number of shirts.
+(a) [2] Solve the formula for $n$.
+~plan To reach $C$, $n$ was multiplied by $90$ and then $250$ was added. Undo these in the opposite order.
+>> $C - 250 = 90n$ || Subtract $250$ from both sides. || M1
+>> $n = \dfrac{C - 250}{90}$ || Divide the whole left side by $90$. || A1
+~rule Scaling an equation | both sides are divided by $90$
+~check An order of one shirt costs $340$ baht, and $\dfrac{340 - 250}{90} = 1$.
+= $n = \dfrac{C - 250}{90}$
+?? R(340-250,90)==1
+(b) [2] An order costs $5200$ baht. How many shirts are in it?
+~plan The cost is known and the number of shirts is not, so use the version with $n$ alone.
+>> $n = \dfrac{5200 - 250}{90} = \dfrac{4950}{90}$ || Put in $C = 5200$. || M1
+>> $n = 55$ || Divide $4950$ by $90$. || A1
+~skip rule: this only puts a value into the formula from the question
+~check $55$ shirts cost $90(55) = 4950$ baht, and the extra $250$ makes $5200$.
+= $55$ shirts
+?? 250+90*55==5200
+@@frq 5 | On-level | A cyclist
+A cyclist rides $150$ m in $20$ seconds at a steady speed.
+(a) [2] How far does the cyclist ride in $90$ seconds?
+~plan The speed is steady, so distance and time grow in the same ratio.
+>> $\dfrac{150 \text{ m}}{20 \text{ s}} = \dfrac{x \text{ m}}{90 \text{ s}}$ || Let $x$ be the distance. Write a proportion with meters on top on both sides. || M1
+>> $20x = 13\,500$, so $x = 675$ m || Cross multiply, then divide by $20$. || A1
+~rule Cross multiplication | $a = 150$, $b = 20$, $c = x$, $d = 90$
+~check $90$ s is four and a half lots of $20$ s, and $4.5 \times 150 = 675$.
+= $675$ m
+?? 150*90/20==675
+(b) [3] Write the speed in kilometers per hour. Show the units.
+~plan Two units have to change, meters and seconds. Use one fraction equal to $1$ for each.
+>> $\dfrac{150 \text{ m}}{20 \text{ s}} \times \dfrac{3600 \text{ s}}{1 \text{ h}} \times \dfrac{1 \text{ km}}{1000 \text{ m}}$ || Place seconds on top and meters below, so that both cancel. || M1
+~rule Conversion factor | $3600$ s over $1$ h, and $1$ km over $1000$ m
+>> $= \dfrac{540\,000}{20\,000}$ || Multiply the tops and multiply the bottoms. || A1
+>> $= 27$ km/h || Divide the numbers and keep the units that are left. || A1
+~check In one hour there are $180$ lots of $20$ s, and $180 \times 150 = 27\,000$ m.
+= $27$ km/h
+?? R(150*3600,20*1000)==27
+@@frq 6 | On-level | An isosceles triangle
+The two equal sides of a triangle are each $4$ cm longer than twice the base. The perimeter is $43$ cm.
+
+[[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1 | side 7,0 0,0 b]]
+
+(a) [2] Let $b$ cm be the length of the base. Write an equation for the perimeter.
+~plan Both long sides are described using the base, so one letter is enough for all three sides.
+>> Each equal side: $2b + 4$ || Double the base and add $4$. || M1
+>> $b + 2(2b + 4) = 43$ || Add the base and two equal sides. || A1
+~skip rule: this only turns words into an equation
+~check If the base were $1$ cm, the sides would be $6$ cm each, $13$ cm in all, and $1 + 2(6) = 13$.
+= $b + 2(2b + 4) = 43$
+?? 7+2*(2*7+4)==43
+(b) [3] Find the length of each side.
+~plan Expand and collect to find the base. Then remember that the question asks for all the sides.
+>> $b + 4b + 8 = 43$ || Expand the bracket. || M1
+~rule Distributive property | $2$ multiplies $2b + 4$
+>> $5b = 35$, so $b = 7$ || Combine like terms, subtract $8$, then divide by $5$. || A1
+~rule Like terms | $b + 4b = 5b$
+>> Equal sides: $2(7) + 4 = 18$ cm || Put $b = 7$ into the expression for an equal side. || A1
+>> [[geo auto 150 200 | poly 0,0 7,0 3.5,17.7 | side 7,0 0,0 7 | side 3.5,17.7 7,0 18 | tick 7,0 3.5,17.7 1 | tick 3.5,17.7 0,0 1]]
+~check The three sides add to $7 + 18 + 18 = 43$ cm.
+= Base $7$ cm, equal sides $18$ cm
+?? solve(x+2*(2*x+4)-43,x)==[7]
+@@frq 7 | On-level | Camp ages
+(a) [2] The graph shows the ages, $a$ years, of the children who can join a camp. Write the ages as an inequality and in interval notation.
+
+[[nl 6 17 1 | [9,14)]]
+
+~plan Look at the circle at each end to decide if that age is allowed.
+>> $9 \le a < 14$ || Include $9$ (closed circle) and leave out $14$ (open circle). || A1
+~rule Circles on a number line | closed at $9$, open at $14$
+>> $[9, 14)$ || Use a square bracket for the end that is included. || A1
+~rule Interval notation | $9$ is included and $14$ is not
+~check A child of $9$ can join, a child of $13$ can join, and a child of $14$ cannot.
+= $9 \le a < 14$, or $[9, 14)$
+?? True
+(b) [2] Entry to a museum is free for children younger than $5$ and for people who are $60$ or older. Write the ages with free entry as an inequality, and graph them.
+~plan A person cannot be in both groups, so there are two separate pieces. Decide if each end belongs.
+>> $0 \le a < 5$ or $a \ge 60$ || Join the two groups with OR. An age is not negative. || A1
+~rule Compound inequality | OR keeps both pieces
+>> [[nl 0 90 10 | [0,5) U [60,oo)]] || Draw an open circle at $5$ and a closed circle at $60$. || A1
+~rule Circles on a number line | $5$ is not included and $60$ is
+~check A person of $60$ gets in free, and a child of exactly $5$ has to pay.
+= $0 \le a < 5$ or $a \ge 60$
+?? True
+@@frq 8 | On-level | Brackets and interval notation
+(a) [4] Solve $7 - 4(x + 1) \ge 15 - x$. Give your answer in interval notation.
+~plan Only the $4$ and its minus sign multiply the bracket, not the $7$. Expand before you collect.
+>> $7 - 4x - 4 \ge 15 - x$ || Expand the bracket. || M1
+~rule Distributive property | $-4$ multiplies both $x$ and $1$
+>> $-3x \ge 12$ || Combine $7 - 4 = 3$. Then add $x$ to both sides and subtract $3$. || M1
+~rule Adding to both sides | add $x$, then subtract $3$
+>> $x \le -4$ || Divide by $-3$ and reverse the symbol. || A1
+~rule Multiplying by a negative number | divide by $c = -3$
+>> $(-\infty, -4]$ || Include $-4$, because the symbol is $\le$. || A1
+~rule Interval notation | $-4$ is included, and infinity takes a parenthesis
+>> [[nl -10 2 | (-oo,-4]]]
+~check At $-4$ both sides are $19$. At $-5$ the sides are $23$ and $20$, which is true.
+= $(-\infty, -4]$
+?? solveset(7-4*(x+1)>=15-x,x,S.Reals)==Interval(-oo,-4)
+@@frq 9 | On-level | Two statements
+(a) [3] Solve $3x + 2 < -7$ or $4 - x \le 1$, and graph the solution.
+~plan OR joins two separate inequalities. Solve each one alone, then keep both results.
+>> $3x < -9$, so $x < -3$ || Solve the first one: subtract $2$, then divide by $3$. || A1
+~rule Multiplying by a positive number | dividing by $c = 3$
+>> $-x \le -3$, so $x \ge 3$ || Solve the second one: subtract $4$, then multiply by $-1$ and reverse the symbol. || A1
+~rule Multiplying by a negative number | $c = -1$
+>> [[nl -7 7 | (-oo,-3) U [3,oo)]] || Draw both pieces, with an open circle at $-3$ and a closed circle at $3$. || A1
+~rule Compound inequality | OR keeps both pieces
+~check $x = 0$ lies in the gap: $2 < -7$ is false and $4 \le 1$ is false, as they should be.
+= $x < -3$ or $x \ge 3$
+?? Union(solveset(3*x+2<-7,x,S.Reals),solveset(4-x<=1,x,S.Reals))==Union(Interval.open(-oo,-3),Interval(3,oo))
+@@frq 10 | On-level | From one solution to the other
+One solution of $k|x - 4| - 3 = 12$ is $x = 1$.
+(a) [2] Find $k$.
+~plan A solution makes the equation true, so put it in. Then $k$ is the only unknown.
+>> $k|1 - 4| - 3 = 12$, so $3k - 3 = 12$ || Substitute $x = 1$. The absolute value of $-3$ is $3$. || M1
+~rule Solution of an equation | $x = 1$ is a solution
+>> $k = 5$ || Add $3$ to both sides, then divide by $3$. || A1
+~check With $k = 5$ the left side at $x = 1$ is $15$ take away $3$, which is $12$.
+= $k = 5$
+?? 5*Abs(1-4)-3==12
+(b) [2] Find the other solution.
+~plan Isolate the bars. They say how far $x$ is from $4$, and $1$ is only one of the two places at that distance.
+>> $5|x - 4| = 15$, so $|x - 4| = 3$ || Add $3$ to both sides, then divide by $5$. || M1
+>> $x - 4 = 3$, so $x = 7$ || Take the positive case. The negative case, $x - 4 = -3$, gives the known solution $1$. || A1
+~rule Absolute value equation | $A = x - 4$, $k = 3$
+~check $1$ and $7$ are both $3$ units from $4$.
+= $x = 7$
+?? solve(5*Abs(k-4)-3-12,k)==[1,7]
+@@frq 11 | On-level | Solve and explain
+(a) [3] Solve $|2x + 1| > 7$.
+~plan The bars are alone already. "Greater than" asks for distances beyond $7$, on both sides.
+>> $2x + 1 > 7$ or $2x + 1 < -7$ || Split into two inequalities joined by OR. || M1
+~rule Absolute value outside a bound | $A = 2x + 1$, $k = 7$
+>> $x > 3$ || Solve the first one: subtract $1$, then divide by $2$. || A1
+>> $x < -4$ || Solve the second one in the same way: $2x < -8$. || A1
+>> [[nl -8 7 | (-oo,-4) U (3,oo)]]
+~check At $3$ and at $-4$ the bars equal exactly $7$, so these are the correct boundaries.
+= $x < -4$ or $x > 3$
+?? solveset(Abs(2*k+1)>7,k,S.Reals)==Union(Interval.open(-oo,-4),Interval.open(3,oo))
+(b) [2] Explain why $|x + 2| + 6 > 1$ is true for every value of $x$.
+~plan Get the bars alone, then think about which values an absolute value can take.
+>> $|x + 2| > -5$ || Subtract $6$ from both sides. || M1
+~rule Adding to both sides | subtract $6$
+>> An absolute value is $0$ or more, so it is always greater than $-5$. || Compare the smallest possible value, $0$, with $-5$. || R1
+~rule Absolute value is never negative | $A = x + 2$
+~check At $x = -2$ the left side is as small as it can be, $6$, and $6 > 1$.
+= $|x + 2|$ is at least $0$, so it is always greater than $-5$.
+?? solveset(Abs(k+2)+6>1,k,S.Reals)==S.Reals
+@@frq 2,4,6 | Multistage | A wire frame
+The frame of a lantern is made from straight pieces of wire along the edges of a box. The base is a square with sides of $w$ cm. The height is $5$ cm more than twice the width.
+
+[[solid box 8 8 21 | w w | d w]]
+
+(a) [1] Write an expression for the height.
+~plan Translate the last sentence, starting from the width.
+>> $2w + 5$ || Double the width, then add $5$. || A1
+~skip rule: this only turns words into algebra
+~check A lantern $10$ cm wide would be $25$ cm high, which is $5$ more than $20$.
+= $2w + 5$
+?? 2*10+5==25
+(b) [2] Show that the total length of wire is $L = 16w + 20$.
+~plan A box has $12$ edges: $4$ at the top, $4$ at the bottom and $4$ standing up. Count them in groups.
+>> $L = 8w + 4(2w + 5)$ || Add $8$ edges of length $w$ and $4$ edges of length $2w + 5$. || M1
+>> $L = 8w + 8w + 20$ || Expand the bracket. || A1
+~rule Distributive property | $4$ multiplies $2w + 5$
+>> $L = 16w + 20$ || Combine the like terms. || AG
+~rule Like terms | $8w + 8w = 16w$
+~check For $w = 1$ the edges are $8$ of $1$ cm and $4$ of $7$ cm, $36$ cm in all, and $16 + 20 = 36$.
+= $L = 16w + 20$ (AG)
+?? expand(8*x+4*(2*x+5)-16*x-20)==0
+(c) [2] Solve $L = 16w + 20$ for $w$.
+~plan Treat $L$ like a number, and undo the addition before the multiplication.
+>> $L - 20 = 16w$ || Subtract $20$ from both sides. || M1
+>> $w = \dfrac{L - 20}{16}$ || Divide both sides by $16$. || A1
+~rule Scaling an equation | both sides are divided by $16$
+~check A width of $1$ uses $36$ cm of wire, and $\dfrac{36 - 20}{16} = 1$.
+= $w = \dfrac{L - 20}{16}$
+?? R(36-20,16)==1
+(d) [3] A lantern uses $148$ cm of wire. Find the volume inside the frame.
+~plan The wire gives the width, the width gives the height, and then the volume follows.
+>> $w = \dfrac{148 - 20}{16} = 8$ || Find the width from the length of wire. || M1
+>> Height: $2(8) + 5 = 21$ cm || Use the expression for the height. || A1
+>> $V = 8 \times 8 \times 21 = 1344$ cm$^3$ || Let $V$ be the volume. Multiply the three lengths. || A1
+~rule Box volume | length $8$, width $8$, height $21$
+>> [[solid box 8 8 21 | w 8 | d 8 | h 21 | cap V = 1344 cm³]]
+~check The wire for this box is $8(8) + 4(21) = 64 + 84 = 148$ cm.
+= $1344$ cm$^3$
+?? 8*8+4*21==148 and 8*8*21==1344
+@@frq 5,8,9,11 | Multistage | A drone
+A drone may fly only at heights from $45$ m to $75$ m.
+(a) [2] Write the allowed heights, $h$ meters, as an absolute value inequality.
+~plan An absolute value measures distance from a center, so first find the middle of the allowed heights.
+>> Middle: $\dfrac{45 + 75}{2} = 60$ || Find the height halfway between the limits. || M1
+~rule Midpoint on a number line | $p = 45$, $q = 75$
+>> $|h - 60| \le 15$ || Allow heights that are at most $75 - 60 = 15$ m from the middle. || A1
+~rule Distance on a number line | $c = 60$
+~check $|45 - 60| = 15$ and $|75 - 60| = 15$, so both limits are just allowed.
+= $|h - 60| \le 15$
+?? solveset(Abs(k-60)<=15,k,S.Reals)==Interval(45,75)
+(b) [2] Write the heights that are **not** allowed as a compound inequality. The drone is never below the ground.
+~plan The forbidden heights are everything outside the band from $45$ to $75$, so there are two pieces.
+>> $h < 45$ or $h > 75$ || Take the heights below the band or above it. || M1
+~rule Compound inequality | OR keeps both pieces
+>> $0 \le h < 45$ or $h > 75$ || Start at $0$, because a height cannot be negative here. || A1
+>> [[nl 0 100 15 | [0,45) U (75,oo)]]
+~check The limits $45$ and $75$ are allowed, so they are left out here.
+= $0 \le h < 45$ or $h > 75$
+?? True
+(c) [3] The drone is at a height of $72$ m and starts to go down by $1.8$ m each second. For how many seconds, $t$, is its height still allowed?
+~plan The drone is moving down, so only the lower limit can stop it. Write its height after $t$ seconds.
+>> $72 - 1.8t \ge 45$ || Keep the height at $45$ m or more. || M1
+>> $-1.8t \ge -27$ || Subtract $72$ from both sides. || A1
+~rule Adding to both sides | subtract $72$
+>> $t \le 15$ || Divide by $-1.8$ and reverse the symbol. || A1
+~rule Multiplying by a negative number | divide by $c = -1.8$
+~check In $15$ s it goes down $1.8 \times 15 = 27$ m, and $72 - 27 = 45$.
+= For up to $15$ seconds
+?? near(27/1.8,15)
+(d) [3] While it goes down, the drone crosses a field that is $160$ m wide at a speed of $36$ km/h. Is its height still allowed when it reaches the other side?
+~plan Compare the time to cross with the time from part (c). The times must be in the same unit, so change the speed first.
+>> $\dfrac{36 \text{ km}}{1 \text{ h}} \times \dfrac{1000 \text{ m}}{1 \text{ km}} \times \dfrac{1 \text{ h}}{3600 \text{ s}} = 10$ m/s || Change the speed to meters per second. || M1
+~rule Conversion factor | $1000$ m over $1$ km, and $1$ h over $3600$ s
+>> $\dfrac{160}{10} = 16$ s || Divide the distance by the speed to get the time. || A1
+~rule Speed | distance $160$ m, speed $10$ m/s
+>> $16 > 15$, so the height is no longer allowed || Compare with the longest time allowed. || R1
+~check After $16$ s the height is $72 - 1.8(16) = 43.2$ m, which is below $45$ m.
+= No, it is too low
+?? near(72-1.8*16,43.2) and 160/10==16

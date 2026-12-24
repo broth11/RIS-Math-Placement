@@ -4338,15 +4338,16 @@ window.UNITS.t3={
  ],
  "set": [
   {
-   "id": "t3-s-m1",
+   "id": "t3-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which pairs show inverse variation?",
    "opts": [
     {
-     "t": "$(2, 9)$, $(3, 6)$, $(6, 3)$",
-     "fb": "Each product is $18$.",
-     "ok": true
+     "t": "$(1, 4)$, $(2, 5)$, $(3, 6)$",
+     "fb": "Neither is constant.",
+     "ok": false,
+     "y": "Each pair differs by $3$. Neither the product nor the quotient stays fixed."
     },
     {
      "t": "$(2, 6)$, $(3, 9)$, $(4, 12)$",
@@ -4355,10 +4356,9 @@ window.UNITS.t3={
      "y": "These have the same quotient, $3$, which is direct variation."
     },
     {
-     "t": "$(1, 4)$, $(2, 5)$, $(3, 6)$",
-     "fb": "Neither is constant.",
-     "ok": false,
-     "y": "Each pair differs by $3$. Neither the product nor the quotient stays fixed."
+     "t": "$(2, 9)$, $(3, 6)$, $(6, 3)$",
+     "fb": "Each product is $18$.",
+     "ok": true
     },
     {
      "t": "$(2, 4)$, $(3, 9)$, $(4, 16)$",
@@ -4398,17 +4398,11 @@ window.UNITS.t3={
    "calc": true
   },
   {
-   "id": "t3-s-m2",
+   "id": "t3-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "What is the range of $y = \\dfrac{5}{x - 4} + 2$?",
    "opts": [
-    {
-     "t": "$y \\ne 4$",
-     "fb": "That is the excluded $x$.",
-     "ok": false,
-     "y": "$4$ is the input that is not allowed, which affects the domain."
-    },
     {
      "t": "All real $y$",
      "fb": "$2$ is never reached.",
@@ -4416,15 +4410,21 @@ window.UNITS.t3={
      "y": "The fraction is never $0$, so the value $2$ is never reached."
     },
     {
+     "t": "$y \\ne 5$",
+     "fb": "The numerator does not set the range.",
+     "ok": false,
+     "y": "The numerator stretches the graph and does not set a missing output."
+    },
+    {
      "t": "$y \\ne 2$",
      "fb": "The fraction is never zero.",
      "ok": true
     },
     {
-     "t": "$y \\ne 5$",
-     "fb": "The numerator does not set the range.",
+     "t": "$y \\ne 4$",
+     "fb": "That is the excluded $x$.",
      "ok": false,
-     "y": "The numerator stretches the graph and does not set a missing output."
+     "y": "$4$ is the input that is not allowed, which affects the domain."
     }
    ],
    "sol": [
@@ -4458,21 +4458,16 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-m3",
+   "id": "t3-a-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Where is the hole of $\\dfrac{(x - 1)(x + 2)}{(x - 1)}$?",
    "opts": [
     {
-     "t": "At $x = 1$, on the line $y = x + 2$",
-     "fb": "The factor cancels.",
-     "ok": true
-    },
-    {
-     "t": "At $x = -2$",
-     "fb": "That is a zero.",
+     "t": "There is no break",
+     "fb": "The original is undefined at $1$.",
      "ok": false,
-     "y": "$-2$ is where the factor $x + 2$ is zero, giving an intercept."
+     "y": "The original still has $0$ on the bottom at $x = 1$."
     },
     {
      "t": "There is an asymptote at $x = 1$",
@@ -4481,10 +4476,15 @@ window.UNITS.t3={
      "y": "The factor $x - 1$ cancels completely, so no factor is left to make an asymptote."
     },
     {
-     "t": "There is no break",
-     "fb": "The original is undefined at $1$.",
+     "t": "At $x = -2$",
+     "fb": "That is a zero.",
      "ok": false,
-     "y": "The original still has $0$ on the bottom at $x = 1$."
+     "y": "$-2$ is where the factor $x + 2$ is zero, giving an intercept."
+    },
+    {
+     "t": "At $x = 1$, on the line $y = x + 2$",
+     "fb": "The factor cancels.",
+     "ok": true
     }
    ],
    "sol": [
@@ -4518,16 +4518,16 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-m4",
+   "id": "t3-a-s-m4",
    "type": "mcq",
    "kind": "First step",
    "stem": "Simplify $\\dfrac{x^2 - 9}{x - 3}$, $x \\ne 3$.",
    "opts": [
     {
-     "t": "$x + 9$",
-     "fb": "The factors are $x \\pm 3$.",
+     "t": "$x^2 - 3$",
+     "fb": "Terms were cancelled.",
      "ok": false,
-     "y": "$9$ splits into $3 \\times 3$, so the factors are $x - 3$ and $x + 3$."
+     "y": "Cancelled the $x$ in $x^2$ with the $x$ below, but they are terms."
     },
     {
      "t": "$x - 3$",
@@ -4541,10 +4541,10 @@ window.UNITS.t3={
      "ok": true
     },
     {
-     "t": "$x^2 - 3$",
-     "fb": "Terms were cancelled.",
+     "t": "$x + 9$",
+     "fb": "The factors are $x \\pm 3$.",
      "ok": false,
-     "y": "Cancelled the $x$ in $x^2$ with the $x$ below, but they are terms."
+     "y": "$9$ splits into $3 \\times 3$, so the factors are $x - 3$ and $x + 3$."
     }
    ],
    "sol": [
@@ -4578,7 +4578,7 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-m5",
+   "id": "t3-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which is the LCD of $\\dfrac{1}{x^2 - 4}$ and $\\dfrac{1}{x + 2}$?",
@@ -4595,16 +4595,16 @@ window.UNITS.t3={
      "ok": true
     },
     {
-     "t": "$x^2 + x - 2$",
-     "fb": "This is not a multiple.",
-     "ok": false,
-     "y": "This expression does not factor to include $x - 2$, so neither denominator divides it properly."
-    },
-    {
      "t": "$x + 2$",
      "fb": "It does not contain $x - 2$.",
      "ok": false,
      "y": "It lacks the factor $x - 2$ that the first denominator needs."
+    },
+    {
+     "t": "$x^2 + x - 2$",
+     "fb": "This is not a multiple.",
+     "ok": false,
+     "y": "This expression does not factor to include $x - 2$, so neither denominator divides it properly."
     }
    ],
    "sol": [
@@ -4634,17 +4634,11 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-m6",
+   "id": "t3-a-s-m6",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "How many solutions has $\\dfrac{x}{x - 5} = \\dfrac{5}{x - 5}$?",
    "opts": [
-    {
-     "t": "One, $x = 5$",
-     "fb": "That makes the denominator zero.",
-     "ok": false,
-     "y": "$x = 5$ makes both denominators zero."
-    },
     {
      "t": "Infinitely many",
      "fb": "The sides are equal only at the excluded value.",
@@ -4655,6 +4649,12 @@ window.UNITS.t3={
      "t": "None",
      "fb": "$x = 5$ is excluded.",
      "ok": true
+    },
+    {
+     "t": "One, $x = 5$",
+     "fb": "That makes the denominator zero.",
+     "ok": false,
+     "y": "$x = 5$ makes both denominators zero."
     },
     {
      "t": "Two",
@@ -4690,17 +4690,11 @@ window.UNITS.t3={
    "calc": true
   },
   {
-   "id": "t3-s-m7",
+   "id": "t3-a-s-m7",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which is the inverse of $y = \\dfrac{4}{x - 1}$?",
    "opts": [
-    {
-     "t": "$y = \\dfrac{x - 1}{4}$",
-     "fb": "That is the reciprocal.",
-     "ok": false,
-     "y": "That is the fraction turned over, not the inverse function."
-    },
     {
      "t": "$y = \\dfrac{4}{x} - 1$",
      "fb": "The sign is wrong.",
@@ -4708,15 +4702,21 @@ window.UNITS.t3={
      "y": "Added where the $1$ should be subtracted, or the other way round: $x = \\dfrac{4}{y - 1}$ gives $y = \\dfrac4x + 1$."
     },
     {
+     "t": "$y = \\dfrac{4}{x + 1}$",
+     "fb": "The $1$ belongs outside.",
+     "ok": false,
+     "y": "The $1$ is added after dividing, not inside the denominator."
+    },
+    {
      "t": "$y = \\dfrac{4}{x} + 1$",
      "fb": "$x(y - 1) = 4$.",
      "ok": true
     },
     {
-     "t": "$y = \\dfrac{4}{x + 1}$",
-     "fb": "The $1$ belongs outside.",
+     "t": "$y = \\dfrac{x - 1}{4}$",
+     "fb": "That is the reciprocal.",
      "ok": false,
-     "y": "The $1$ is added after dividing, not inside the denominator."
+     "y": "That is the fraction turned over, not the inverse function."
     }
    ],
    "sol": [
@@ -4750,7 +4750,7 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-f1",
+   "id": "t3-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "A speed model",
@@ -4856,7 +4856,7 @@ window.UNITS.t3={
    "calc": true
   },
   {
-   "id": "t3-s-f2",
+   "id": "t3-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Graph features",
@@ -4948,7 +4948,7 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-f3",
+   "id": "t3-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Divide",
@@ -5018,7 +5018,7 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-f4",
+   "id": "t3-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Add",
@@ -5082,7 +5082,7 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-f5",
+   "id": "t3-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Complex fraction",
@@ -5151,7 +5151,7 @@ window.UNITS.t3={
    "calc": false
   },
   {
-   "id": "t3-s-f6",
+   "id": "t3-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Solve",
@@ -5228,7 +5228,7 @@ window.UNITS.t3={
    "calc": true
   },
   {
-   "id": "t3-s-f7",
+   "id": "t3-a-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "Light from a lamp",
@@ -5362,6 +5362,1120 @@ window.UNITS.t3={
       }
      ],
      "ans": "$I^{-1}(x) = \\dfrac{480}{x} - 6$"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    3,
+    10,
+    11
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "t3-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$y$ varies inversely with $x$, and the graph passes through $(3, 8)$. Which other point is on the graph?",
+   "opts": [
+    {
+     "t": "$(4, 7)$",
+     "fb": "Multiply the two coordinates.",
+     "ok": false,
+     "y": "Kept the sum $11$ the same. In inverse variation the product stays the same."
+    },
+    {
+     "t": "$(6, 16)$",
+     "fb": "What happens to $y$ when $x$ is doubled?",
+     "ok": false,
+     "y": "Doubled both numbers. That is direct variation."
+    },
+    {
+     "t": "$(-3, 8)$",
+     "fb": "Multiply the two coordinates.",
+     "ok": false,
+     "y": "Used the symmetry of a parabola. Here the product would change sign to $-24$."
+    },
+    {
+     "t": "$(12, 2)$",
+     "fb": "$12 \\times 2 = 24$, the same as $3 \\times 8$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Inverse variation has one number that never changes. Find it from the given point and test the others."
+    },
+    {
+     "w": "$k = 3 \\times 8 = 24$",
+     "r": "Multiply the coordinates of the given point.",
+     "rules": [
+      [
+       "Inverse variation",
+       "$y = \\dfrac{k}{x}$, so $xy = k$",
+       "$x = 3$, $y = 8$"
+      ]
+     ],
+     "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+    },
+    {
+     "w": "$12 \\times 2 = 24$",
+     "r": "Look for the same product."
+    },
+    {
+     "k": "From $3$ to $12$ is $4$ times as large, and from $8$ to $2$ is a quarter."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "t3-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which function has the asymptotes $x = -2$ and $y = 5$?",
+   "opts": [
+    {
+     "t": "$y = \\dfrac{3}{x + 2} + 5$",
+     "fb": "The bottom is $0$ at $x = -2$, and $5$ is added.",
+     "ok": true
+    },
+    {
+     "t": "$y = \\dfrac{5}{x + 2}$",
+     "fb": "What does $y$ approach far from zero?",
+     "ok": false,
+     "y": "Put the $5$ on top. This graph approaches $y = 0$."
+    },
+    {
+     "t": "$y = \\dfrac{3}{x + 5} - 2$",
+     "fb": "Which number belongs with $x$?",
+     "ok": false,
+     "y": "Swapped the two asymptotes."
+    },
+    {
+     "t": "$y = \\dfrac{3}{x - 2} + 5$",
+     "fb": "Which value of $x$ makes the bottom $0$?",
+     "ok": false,
+     "y": "Copied the sign of $-2$ into the bottom. This has the asymptote $x = 2$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The vertical asymptote comes from the bottom of the fraction, and the horizontal one from the number outside it."
+    },
+    {
+     "w": "$x + 2 = 0$ at $x = -2$",
+     "r": "Choose the bottom that is $0$ there.",
+     "rules": [
+      [
+       "Reciprocal function",
+       "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+       "$h = -2$, $k = 5$"
+      ]
+     ],
+     "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+    },
+    {
+     "w": "$y = \\dfrac{3}{x + 2} + 5$",
+     "r": "Add the height of the horizontal asymptote."
+    },
+    {
+     "k": "At $x = 298$ the fraction is $0.01$, so $y = 5.01$, very close to $5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which function has a hole at $x = 4$ and a vertical asymptote at $x = -1$?",
+   "opts": [
+    {
+     "t": "$y = \\dfrac{x - 4}{x + 1}$",
+     "fb": "What happens at $x = 4$ here?",
+     "ok": false,
+     "y": "Put $x - 4$ only on top, which gives a zero at $4$, not a hole."
+    },
+    {
+     "t": "$y = \\dfrac{(x - 4)(x + 2)}{(x - 4)(x + 1)}$",
+     "fb": "$x - 4$ cancels and $x + 1$ stays on the bottom.",
+     "ok": true
+    },
+    {
+     "t": "$y = \\dfrac{(x + 1)(x + 2)}{(x + 1)(x - 4)}$",
+     "fb": "Which factor cancels here?",
+     "ok": false,
+     "y": "Swapped the two. This has its hole at $-1$ and its asymptote at $4$."
+    },
+    {
+     "t": "$y = \\dfrac{x + 2}{(x - 4)(x + 1)}$",
+     "fb": "Does anything cancel?",
+     "ok": false,
+     "y": "Put both factors on the bottom without cancelling, so there are two asymptotes."
+    }
+   ],
+   "sol": [
+    {
+     "p": "A hole and an asymptote both come from zeros of the bottom. The difference is whether the factor cancels."
+    },
+    {
+     "w": "$x - 4$ must be on the top and the bottom",
+     "r": "Make the factor for the hole cancel.",
+     "rules": [
+      [
+       "Hole in a graph",
+       "a factor that cancels leaves a hole where that factor is $0$",
+       "the factor is $x - 4$"
+      ]
+     ],
+     "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+    },
+    {
+     "w": "$x + 1$ must be on the bottom only",
+     "r": "Keep the factor for the asymptote.",
+     "rules": [
+      [
+       "Excluded values",
+       "a denominator can never be $0$",
+       "$x \\ne 4$ and $x \\ne -1$"
+      ]
+     ],
+     "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+    },
+    {
+     "k": "After cancelling, $y = \\dfrac{x + 2}{x + 1}$, which has the value $\\tfrac65$ at $x = 4$. So the hole is at that height."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-m4",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "For which values of $x$ is $\\dfrac{x^2 - 5x}{x^2 - 25}$ undefined?",
+   "opts": [
+    {
+     "t": "$-5$ only",
+     "fb": "Test $x = 5$ in the expression as it is written.",
+     "ok": false,
+     "y": "Simplified first. The factor $x - 5$ cancels, but $x = 5$ still gives $\\tfrac00$ at the start."
+    },
+    {
+     "t": "$0$ and $5$",
+     "fb": "Which part of a fraction must not be $0$?",
+     "ok": false,
+     "y": "Used the zeros of the top."
+    },
+    {
+     "t": "$5$ only",
+     "fb": "How many numbers have the square $25$?",
+     "ok": false,
+     "y": "Took only the positive root of $25$."
+    },
+    {
+     "t": "$5$ and $-5$",
+     "fb": "The bottom is $(x - 5)(x + 5)$ before anything cancels.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Only the bottom decides where a fraction is undefined, and it must be used before anything is cancelled."
+    },
+    {
+     "w": "$x^2 - 25 = (x - 5)(x + 5)$",
+     "r": "Factor the bottom.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$a = x$, $b = 5$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "w": "$x = 5$ or $x = -5$",
+     "r": "Find the values that make the bottom $0$.",
+     "rules": [
+      [
+       "Excluded values",
+       "a denominator can never be $0$",
+       "$(x - 5)(x + 5) = 0$"
+      ]
+     ],
+     "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+    },
+    {
+     "k": "Both squares are $25$, so the bottom is $25 - 25$ for each value."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-m5",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "Which is equal to $\\dfrac{2}{x} + \\dfrac{3}{x^2}$?",
+   "opts": [
+    {
+     "t": "$\\dfrac{5}{x + x^2}$",
+     "fb": "Fractions are not added top to top and bottom to bottom.",
+     "ok": false,
+     "y": "Added the tops and the bottoms. With numbers, $\\tfrac12 + \\tfrac12$ is not $\\tfrac24$."
+    },
+    {
+     "t": "$\\dfrac{5}{x^2}$",
+     "fb": "What must happen to the $2$ when the bottom changes?",
+     "ok": false,
+     "y": "Changed the bottom $x$ to $x^2$ but left the top as $2$."
+    },
+    {
+     "t": "$\\dfrac{2x + 3}{x^3}$",
+     "fb": "What is the smallest expression that both bottoms divide?",
+     "ok": false,
+     "y": "Multiplied the bottoms to get $x^3$, but the top belongs to $x^2$."
+    },
+    {
+     "t": "$\\dfrac{2x + 3}{x^2}$",
+     "fb": "$\\dfrac{2}{x} = \\dfrac{2x}{x^2}$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The bottoms are different, so build one common bottom. Notice that $x$ already divides $x^2$."
+    },
+    {
+     "w": "$\\dfrac{2}{x} = \\dfrac{2x}{x^2}$",
+     "r": "Multiply the top and bottom of the first fraction by $x$.",
+     "rules": [
+      [
+       "Equivalent fractions",
+       "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+       "$a = 2$, $b = x$, $k = x$"
+      ]
+     ],
+     "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+    },
+    {
+     "w": "$\\dfrac{2x}{x^2} + \\dfrac{3}{x^2} = \\dfrac{2x + 3}{x^2}$",
+     "r": "Add the tops over the common bottom.",
+     "rules": [
+      [
+       "Adding fractions",
+       "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+       "$a = 2x$, $b = 3$, $c = x^2$"
+      ]
+     ],
+     "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+    },
+    {
+     "k": "With $x = 2$ the two fractions are $1$ and $\\tfrac34$, and the answer is $\\tfrac74$, their sum."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-m6",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "An equation has the denominators $x + 2$ and $x^2 - 4$. Solving it correctly leads to $x = 2$ or $x = 5$. What is the solution?",
+   "opts": [
+    {
+     "t": "$x = 2$ and $x = 5$",
+     "fb": "Put each value into both denominators.",
+     "ok": false,
+     "y": "Kept both values without testing them in the denominators."
+    },
+    {
+     "t": "There is no solution",
+     "fb": "Does $x = 5$ cause any problem?",
+     "ok": false,
+     "y": "One bad value does not remove the other one."
+    },
+    {
+     "t": "$x = 2$ only",
+     "fb": "Put $x = 2$ into $x^2 - 4$.",
+     "ok": false,
+     "y": "Rejected the wrong value. At $x = 5$ the denominators are $7$ and $21$."
+    },
+    {
+     "t": "$x = 5$ only",
+     "fb": "$x = 2$ makes $x^2 - 4$ equal to $0$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Multiplying by the LCD can let in a value that the first equation does not allow. Test both denominators."
+    },
+    {
+     "w": "$x = 2$: $x^2 - 4 = 0$",
+     "r": "Put $2$ into the denominators. This value is not allowed.",
+     "rules": [
+      [
+       "Excluded values",
+       "a denominator can never be $0$",
+       "$x \\ne 2$ and $x \\ne -2$"
+      ]
+     ],
+     "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+    },
+    {
+     "w": "$x = 5$: $x + 2 = 7$ and $x^2 - 4 = 21$",
+     "r": "Put $5$ into the denominators. Neither is $0$."
+    },
+    {
+     "k": "$x^2 - 4 = (x - 2)(x + 2)$ is zero only at $2$ and $-2$, so $5$ is safe."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "t3-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The inverse of $f$ is $f^{-1}(x) = \\dfrac{6}{x} - 2$. What is $f(x)$?",
+   "opts": [
+    {
+     "t": "$\\dfrac{6}{x} + 2$",
+     "fb": "Which step must be undone first?",
+     "ok": false,
+     "y": "Changed only the sign of the $2$. The addition has to happen before the division."
+    },
+    {
+     "t": "$\\dfrac{x + 2}{6}$",
+     "fb": "Solve $x + 2 = \\dfrac6y$ for $y$ again.",
+     "ok": false,
+     "y": "Turned the fraction over. This is $\\tfrac1y$, not $y$."
+    },
+    {
+     "t": "$\\dfrac{6}{x + 2}$",
+     "fb": "Solving $x = \\dfrac6y - 2$ for $y$ gives this.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{6}{x - 2}$",
+     "fb": "What undoes subtracting $2$?",
+     "ok": false,
+     "y": "Kept the sign of the $2$. Moving it to the other side changes the sign."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The inverse of the inverse is $f$ itself, so swap the letters in the given rule and solve."
+    },
+    {
+     "w": "$x = \\dfrac{6}{y} - 2$, so $x + 2 = \\dfrac{6}{y}$",
+     "r": "Swap $x$ and $y$, then add $2$.",
+     "rules": [
+      [
+       "Inverse points",
+       "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+       "the input and output change places"
+      ]
+     ],
+     "y": "The inverse runs the function backwards, so what went in now comes out."
+    },
+    {
+     "w": "$y = \\dfrac{6}{x + 2}$",
+     "r": "Multiply by $y$ and divide by $x + 2$."
+    },
+    {
+     "k": "$f^{-1}(3) = 0$, and the answer gives $f(0) = \\tfrac62 = 3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Sharing the cost of a bus",
+   "stem": "A school rents a bus for $2400$ baht for a trip. Each student also pays $150$ baht for a ticket. With $n$ students, the cost for each student is $C(n) = \\dfrac{2400}{n} + 150$ baht. The bus has $40$ seats.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $C(16)$ and $C(40)$.",
+     "sol": [
+      {
+       "p": "Divide the bus by the number of students first. The ticket is added after that."
+      },
+      {
+       "w": "$C(16) = \\dfrac{2400}{16} + 150 = 300$",
+       "r": "Put in $n = 16$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "the input is the number of students"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "$C(40) = \\dfrac{2400}{40} + 150 = 210$",
+       "r": "Put in $n = 40$.",
+       "m": "A1"
+      },
+      {
+       "k": "$16$ students pay $16 \\times 300 = 4800$ baht, which is $2400$ for the bus and $2400$ for tickets."
+      }
+     ],
+     "ans": "$300$ baht and $210$ baht"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How many students are there if each one pays $230$ baht?",
+     "sol": [
+      {
+       "p": "Take away the ticket. What is left is one student's share of the bus."
+      },
+      {
+       "w": "$\\dfrac{2400}{n} = 230 - 150 = 80$",
+       "r": "Subtract $150$ from both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = \\dfrac{2400}{80} = 30$",
+       "r": "Multiply by $n$ and divide by $80$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         "the share times the number of students is always $2400$"
+        ]
+       ],
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+      },
+      {
+       "k": "Thirty students at $80$ baht each pay exactly $2400$ baht for the bus."
+      }
+     ],
+     "ans": "$30$ students"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "State the domain and the range of $C$ in this context.",
+     "sol": [
+      {
+       "p": "Think about which numbers of students make sense, then what happens to the cost at each end."
+      },
+      {
+       "w": "$n$ is a whole number from $1$ to $40$",
+       "r": "Use the seats on the bus. Students are counted in whole numbers.",
+       "m": "A1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the inputs are numbers of students"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "w": "The costs run from $210$ baht ($40$ students) to $2550$ baht ($1$ student)",
+       "r": "Find the cost at both ends. More students means a lower cost.",
+       "m": "A1"
+      },
+      {
+       "k": "$C(1) = 2400 + 150 = 2550$, and every other cost is lower."
+      }
+     ],
+     "ans": "Whole numbers $1 \\le n \\le 40$; costs from $210$ to $2550$ baht"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "t3-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From the other form",
+   "stem": "$f(x) = 3 - \\dfrac{6}{x + 1}$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $f(x)$ as a single fraction.",
+     "sol": [
+      {
+       "p": "The $3$ has no visible bottom. Give it the bottom $x + 1$, then subtract the tops."
+      },
+      {
+       "w": "$\\dfrac{3(x + 1)}{x + 1} - \\dfrac{6}{x + 1}$",
+       "r": "Write $3$ as a fraction over $x + 1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$\\tfrac31$ with $k = x + 1$"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+      },
+      {
+       "w": "$= \\dfrac{3x + 3 - 6}{x + 1} = \\dfrac{3x - 3}{x + 1}$",
+       "r": "Subtract the tops and simplify.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         "the common bottom is $x + 1$"
+        ]
+       ],
+       "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+      },
+      {
+       "k": "When $x = 2$ the first form is $3 - 2$ and the single fraction is $\\tfrac33$. Both are $1$."
+      }
+     ],
+     "ans": "$\\dfrac{3x - 3}{x + 1}$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Sketch the graph of $f(x) = 3 - \\dfrac{6}{x + 1}$ with its asymptotes and intercepts.\n\n[[plot -10 8 -8 12 | grid]]",
+     "sol": [
+      {
+       "p": "This form shows both asymptotes at once. The intercepts then decide where each branch goes."
+      },
+      {
+       "w": "Asymptotes $x = -1$ and $y = 3$",
+       "r": "Read them from the rule.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$h = -1$, $k = 3$, $a = -6$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "w": "Intercepts $(0, -3)$ and $(1, 0)$",
+       "r": "Put $x = 0$: $3 - 6 = -3$. Put $y = 0$: $x + 1 = 2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$x = 0$, then $y = 0$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "w": "[[plot -10 8 -8 12 | grid | rat -6,-1,3 | pt 0,-3 e (0, −3) | pt 1,0 se (1, 0)]]",
+       "r": "Draw two branches that get close to the asymptotes.",
+       "m": "A1"
+      },
+      {
+       "k": "The left branch is above $y = 3$: at $x = -3$ the height is $3 + 3 = 6$."
+      }
+     ],
+     "ans": "Branches about $x = -1$ and $y = 3$, through $(0, -3)$ and $(1, 0)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Multiply",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Simplify $\\dfrac{x^2 - x - 12}{x^2 - 9} \\cdot \\dfrac{2x^2 - 6x}{x^2 - 4x}$ and state the restrictions.",
+     "sol": [
+      {
+       "p": "Nothing can cancel while there are sums. Factor all four parts, then look for equal factors on the top and bottom."
+      },
+      {
+       "w": "$\\dfrac{(x - 4)(x + 3)}{(x - 3)(x + 3)} \\cdot \\dfrac{2x(x - 3)}{x(x - 4)}$",
+       "r": "Factor each top and each bottom.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-12$, sum $-1$"
+        ],
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nMultiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$= 2$",
+       "r": "Cancel $x - 4$, $x + 3$, $x - 3$ and $x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "four factors are on both the top and the bottom"
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "w": "$x \\ne \\pm3$, $x \\ne 0$, $x \\ne 4$",
+       "r": "Use every factor that was on a bottom at the start.",
+       "m": "A1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "$(x - 3)(x + 3) \\ne 0$ and $x(x - 4) \\ne 0$"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "Try $x = 1$: $\\tfrac{-12}{-8} \\cdot \\tfrac{-4}{-3} = \\tfrac32 \\cdot \\tfrac43 = 2$."
+      }
+     ],
+     "ans": "$2$, $x \\ne 0, 4, \\pm3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6,
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Subtract",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Simplify $\\dfrac{x}{x - 3} - \\dfrac{2}{x + 1}$ and state the restrictions.",
+     "sol": [
+      {
+       "p": "The bottoms share nothing, so the common bottom is their product. Keep the second top in a bracket."
+      },
+      {
+       "w": "$\\dfrac{x(x + 1)}{(x - 3)(x + 1)} - \\dfrac{2(x - 3)}{(x - 3)(x + 1)}$",
+       "r": "Give each fraction the bottom $(x - 3)(x + 1)$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$k = x + 1$ for the first and $k = x - 3$ for the second"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+      },
+      {
+       "w": "$= \\dfrac{x^2 + x - 2x + 6}{(x - 3)(x + 1)}$",
+       "r": "Expand the tops. The last sign is plus: $-2 \\times (-3) = 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-2$ multiplies $x - 3$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$= \\dfrac{x^2 - x + 6}{(x - 3)(x + 1)}$, $x \\ne 3, -1$",
+       "r": "Combine the like terms and state the values that make a bottom $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "$x - 3 \\ne 0$ and $x + 1 \\ne 0$"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "Use $x = 1$ as a test value. The question gives $-\\tfrac12 - 1$, and the answer gives $\\tfrac{6}{-4}$. They agree."
+      }
+     ],
+     "ans": "$\\dfrac{x^2 - x + 6}{(x - 3)(x + 1)}$, $x \\ne 3, -1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A sum of fractions on top",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Simplify $\\dfrac{\\frac{1}{x} + \\frac{1}{3}}{x + 3}$ and state the restrictions.",
+     "sol": [
+      {
+       "p": "The small fractions have the bottoms $x$ and $3$. Multiply the whole top and the whole bottom by $3x$ to clear them."
+      },
+      {
+       "w": "$\\dfrac{3x\\left(\\frac{1}{x} + \\frac{1}{3}\\right)}{3x(x + 3)}$",
+       "r": "Multiply the top and the bottom by $3x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Equivalent fractions",
+         "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+         "$k = 3x$"
+        ]
+       ],
+       "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
+      },
+      {
+       "w": "$= \\dfrac{3 + x}{3x(x + 3)}$",
+       "r": "Multiply each small fraction: $\\tfrac{3x}{x} = 3$ and $\\tfrac{3x}{3} = x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3x$ multiplies both terms on the top"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$= \\dfrac{1}{3x}$",
+       "r": "Cancel $x + 3$. It is the same as $3 + x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "$c = x + 3$"
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "w": "$x \\ne 0$, $x \\ne -3$",
+       "r": "Use the bottoms of the first expression.",
+       "m": "A1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "$x$ and $x + 3$ are both on a bottom"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "Try $x = 3$: the top is $\\tfrac23$ and the bottom is $6$, which gives $\\tfrac19 = \\tfrac{1}{3(3)}$."
+      }
+     ],
+     "ans": "$\\dfrac{1}{3x}$, $x \\ne 0, -3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "t3-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Test the answers",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 5,
+     "text": "Solve $\\dfrac{x}{x + 1} + \\dfrac{2}{x - 3} = \\dfrac{8}{x^2 - 2x - 3}$.",
+     "sol": [
+      {
+       "p": "Factor the last bottom: it is probably the product of the other two. Then one multiplication clears everything."
+      },
+      {
+       "w": "$x^2 - 2x - 3 = (x + 1)(x - 3)$, so $x \\ne -1$ and $x \\ne 3$",
+       "r": "Factor the bottom and write down the values that are not allowed.",
+       "m": "M1",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "$x + 1 \\ne 0$ and $x - 3 \\ne 0$"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "w": "$x(x - 3) + 2(x + 1) = 8$",
+       "r": "Multiply every term by $(x + 1)(x - 3)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "$(x + 1)(x - 3)$"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
+      },
+      {
+       "w": "$x^2 - x - 6 = 0$",
+       "r": "Expand, combine $-3x + 2x$, then subtract $8$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$x$ multiplies $x - 3$, and $2$ multiplies $x + 1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$(x - 3)(x + 2) = 0$, so $x = 3$ or $x = -2$",
+       "r": "Factor and set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x - 3 = 0$ or $x + 2 = 0$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$x = -2$ only",
+       "r": "Reject $x = 3$, because it makes two of the bottoms $0$.",
+       "m": "R1"
+      },
+      {
+       "k": "The fractions on the left are $2$ and $-\\tfrac25$ at $x = -2$. They add to $\\tfrac85$, and the right side is $\\tfrac85$ too."
+      }
+     ],
+     "ans": "$x = -2$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "t3-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Salt in a tank",
+   "stem": "A tank holds salt water. When $x$ liters of weaker salt water are added, the concentration, in grams per liter, is $c(x) = \\dfrac{60}{x + 4} + 2$, where $x \\ge 0$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $c(6)$.",
+     "sol": [
+      {
+       "p": "The input is the number of liters added. Work out the bottom of the fraction first."
+      },
+      {
+       "w": "$c(6) = \\dfrac{60}{6 + 4} + 2$",
+       "r": "Put in $x = 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "the input is $6$ liters"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "$= 6 + 2 = 8$ grams per liter",
+       "r": "Divide, then add.",
+       "m": "A1"
+      },
+      {
+       "k": "At the start $c(0) = 15 + 2 = 17$, so $8$ is lower, as it should be after adding weaker water."
+      }
+     ],
+     "ans": "$8$ grams per liter"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "How many liters are added when the concentration is $5$ grams per liter?",
+     "sol": [
+      {
+       "p": "The output is known. Subtract the $2$ first, so that the fraction stands alone."
+      },
+      {
+       "w": "$\\dfrac{60}{x + 4} = 3$",
+       "r": "Set $c(x) = 5$ and subtract $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$60 = 3(x + 4)$",
+       "r": "Multiply both sides by $x + 4$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "both sides are multiplied by $x + 4$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
+      },
+      {
+       "w": "$x + 4 = 20$, so $x = 16$ liters",
+       "r": "Divide by $3$ and subtract $4$.",
+       "m": "A1"
+      },
+      {
+       "k": "With $16$ liters the bottom is $20$, so the concentration is $3 + 2$, which is $5$."
+      }
+     ],
+     "ans": "$16$ liters"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Interpret the horizontal asymptote of $c$.",
+     "sol": [
+      {
+       "p": "Think about what the fraction does when $x$ becomes very large."
+      },
+      {
+       "w": "$\\dfrac{60}{x + 4} \\to 0$, so $c \\to 2$",
+       "r": "Divide $60$ by larger and larger numbers.",
+       "m": "M1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$k = 2$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "w": "After a lot of water is added, the concentration gets close to $2$ grams per liter",
+       "r": "Say what it means for the tank.",
+       "m": "R1"
+      },
+      {
+       "f": "[[plot 0 60 0 20 | fn 60/(x+4)+2 ; 0 60 | ha 2 | pt 16,5 ne (16, 5) | step 10 5 | xl x (liters added) | yl c (g/L)]]",
+       "c": ""
+      },
+      {
+       "k": "$c(596) = 0.1 + 2 = 2.1$, which is close to $2$ but still above it."
+      }
+     ],
+     "ans": "The concentration approaches $2$ grams per liter"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "Find $c^{-1}(x)$ and say what it gives.",
+     "sol": [
+      {
+       "p": "Swap the letters, then undo the $+2$, the division and the $+4$."
+      },
+      {
+       "w": "$x - 2 = \\dfrac{60}{y + 4}$, so $c^{-1}(x) = \\dfrac{60}{x - 2} - 4$",
+       "r": "Swap $x$ and $y$, subtract $2$, then solve for $y$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         "the input and output change places"
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "w": "It gives the liters to add for a concentration of $x$ grams per liter",
+       "r": "Exchange the meanings of the input and the output.",
+       "m": "R1"
+      },
+      {
+       "k": "With $6$ liters the concentration is $8$. Put $8$ into the inverse: $\\tfrac{60}{6} - 4$ gives $6$ liters back."
+      }
+     ],
+     "ans": "$c^{-1}(x) = \\dfrac{60}{x - 2} - 4$; the liters to add for a concentration $x$"
     }
    ],
    "marks": 9,

@@ -1,0 +1,601 @@
+@@mcq 1 | Conclusion
+The graphs of $f(x) = x^2 - 2x - 3$ and $g(x) = x + 1$ are shown. What are the solutions of $f(x) = g(x)$?
+
+[[plot -3 6 -5 8 | grid | fn x^2-2x-3 | fn x+1 | pt -1,0 nw | pt 4,5 e | tag 4.6,6.8 e f | tag 2,3 nw g]]
+
+* $x = -1$ and $x = 4$ :: The graphs meet at $(-1, 0)$ and $(4, 5)$.
+- $x = 0$ and $x = 5$ :: Is a solution an input or an output here? ::: Gave the heights of the meeting points instead of the $x$-values.
+- $x = -1$ and $x = 3$ :: Which equation do the $x$-intercepts of $f$ solve? ::: These solve $f(x) = 0$. The line $g$ was not used.
+- $x = 1$ :: Does the vertex of $f$ lie on $g$? ::: Gave the axis of symmetry of the parabola.
+~plan An equation of the form $f(x) = g(x)$ asks where the two graphs have the same height.
+>> The graphs meet at $(-1, 0)$ and $(4, 5)$ || Read both meeting points from the graph.
+~rule Intersections | $f(x) = g(x)$
+>> $x = -1$ and $x = 4$ || Keep the $x$-coordinates. They are the inputs that work.
+~check $f(4) = 16 - 8 - 3 = 5$ and $g(4) = 5$. Also $f(-1) = 1 + 2 - 3 = 0 = g(-1)$.
+?? set(solve(x**2-2*x-3-(x+1),x))=={-1,4}
+@@mcq 2 | Key idea
+The equation $x^2 + bx - 18 = 0$ has the solution $x = 9$. What is the other solution?
+* $x = -2$ :: The two solutions multiply to $-18$.
+- $x = 2$ :: What sign must the product of the solutions have? ::: Ignored the minus sign in $-18$.
+- $x = -9$ :: Is there a term in $x$? ::: Used a pair $\pm 9$. That happens only when $b = 0$ and the constant is $-81$.
+- $x = -27$ :: Does this pair give the product $-18$? ::: Subtracted $9$ from $-18$ instead of dividing.
+~plan One solution gives one factor. The constant term then forces the other factor, so $b$ is not needed.
+>> $x^2 + bx - 18 = (x - 9)(x + 2)$ || Use the factor $x - 9$. The constants must multiply to $-18$.
+~rule Factoring a trinomial | product $-18$
+>> $x + 2 = 0$, so $x = -2$ || Set the second factor equal to $0$.
+~rule Zero product property | $x - 9 = 0$ or $x + 2 = 0$
+~check Expanding gives $x^2 - 7x - 18$, and both $81 - 63 - 18$ and $4 + 14 - 18$ are $0$.
+?? set(solve(x**2-7*x-18,x))=={9,-2}
+@@mcq 5 | Common mistake
+How many integers satisfy $x^2 - x - 12 < 0$?
+* $6$ :: The integers are $-2, -1, 0, 1, 2, 3$.
+- $8$ :: Is the inequality true at $x = -3$ and $x = 4$? ::: Counted the two zeros, where the expression is equal to $0$.
+- $7$ :: List the integers between the zeros. ::: Subtracted, $4 - (-3) = 7$. That is the length of the interval, not the number of integers.
+- Infinitely many :: Is the expression negative outside the zeros or between them? ::: Took $x < -3$ or $x > 4$, which is where the expression is positive.
+~plan Find where the expression is $0$ first. The parabola opens upward, so decide which side of the zeros is negative.
+>> $(x - 4)(x + 3) < 0$ || Factor the left side.
+~rule Factoring a trinomial | product $-12$, sum $-1$
+>> $-3 < x < 4$ || The parabola is below the axis between its zeros.
+~rule Sign of a quadratic | zeros $-3$ and $4$, opens upward
+>> $-2, -1, 0, 1, 2, 3$ || List the integers and leave out the ends.
+>> [[nl -5 6 1 | (-3,4)]]
+~check The largest one gives $9 - 3 - 12 = -6$, and the next integer gives $16 - 4 - 12 = 0$, which is not negative.
+?? len([i for i in range(-50,50) if i*i-i-12<0])==6
+@@mcq 7 | Common mistake
+The vertex of $y = f(x)$ is $(4, -6)$. What is the vertex of $y = 2f(x - 3)$?
+* $(7, -12)$ :: The graph moves right $3$, and every height is doubled.
+- $(1, -12)$ :: Which input now gives the old input $4$? ::: Moved left. Subtracting inside the bracket moves the graph to the right.
+- $(8, -9)$ :: Which number changes the heights? ::: Swapped the roles: doubled the $x$-value and took $3$ from the $y$-value.
+- $(7, -3)$ :: What does a factor of $2$ outside do to a height? ::: Halved the height. That is what a factor of $\tfrac12$ would do.
+~plan The number inside the bracket changes the $x$-coordinate. The number outside changes the $y$-coordinate.
+>> $x - 3 = 4$, so $x = 7$ || Find the input that sends $4$ into $f$.
+~rule Transformations | right $3$
+>> $y = 2 \times (-6) = -12$ || Multiply the old height by $2$.
+~rule Transformations | vertical stretch by a factor of $2$
+~check Put $x = 7$ into the new rule: $2f(7 - 3) = 2f(4) = -12$.
+?? 7-3==4 and 2*(-6)==-12
+@@mcq 3,6 | Conclusion
+The parabola $y = ax^2 + bx + c$ has its vertex at $(4, -2)$ and passes through $(0, 6)$. What do you know about $b^2 - 4ac$?
+* It is positive :: The parabola opens upward from a point below the $x$-axis.
+- It is zero :: Is the vertex on the $x$-axis? ::: This would need the vertex to be on the $x$-axis.
+- It is negative :: How many times does the graph cross the $x$-axis? ::: Used the sign of the vertex height. The discriminant counts the crossings.
+- It cannot be known without the equation :: Sketch the two points. ::: The picture is enough to count the crossings.
+~plan The discriminant tells how many times the graph meets the $x$-axis. A quick sketch can show the same thing.
+>> The point $(0, 6)$ is above the vertex $(4, -2)$, so the parabola opens upward || Compare the two heights.
+~rule Which way a parabola opens | the vertex is the lowest point
+>> It crosses the $x$-axis twice, so $b^2 - 4ac > 0$ || It starts below the axis and rises on both sides.
+~rule Discriminant test | two real solutions
+>> [[plot -2 10 -4 8 | noyt | fn 0.5(x-4)^2-2 | pt 4,-2 s (4, −2) | pt 0,6 ne (0, 6)]]
+~check The equation is $y = \tfrac12(x - 4)^2 - 2 = \tfrac12x^2 - 4x + 6$, and $16 - 12 = 4$.
+?? expand(R(1,2)*(x-4)**2-2)==x**2/2-4*x+6 and 16-4*R(1,2)*6==4
+@@mcq 4,15 | Key idea
+The quadratic formula gives $x = \dfrac{-6 \pm \sqrt{36 - 40}}{2}$. Which equation was solved?
+* $x^2 + 6x + 10 = 0$ :: $a = 1$, $b = 6$ and $c = 10$.
+- $x^2 - 6x + 10 = 0$ :: The formula starts with $-b$. ::: Read $-6$ as $b$. Here $-b = -6$, so $b = 6$.
+- $x^2 + 6x - 10 = 0$ :: What is $-4ac$ when $c$ is negative? ::: With $c = -10$ the root would contain $36 + 40$.
+- $2x^2 + 6x + 5 = 0$ :: What does the bottom of the formula contain? ::: Matched $36 - 40$ but not the bottom, which would be $2a = 4$.
+~plan Match each place in the formula. The bottom gives $a$, then the first number gives $b$, then the root gives $c$.
+>> $2a = 2$ and $-b = -6$, so $a = 1$ and $b = 6$ || Read the bottom and the first number on the top.
+~rule Quadratic formula | $2a = 2$, $-b = -6$
+>> $4ac = 40$, so $c = 10$ || Compare with $b^2 - 4ac$ under the root.
+~rule Discriminant | $b^2 = 36$, $4ac = 40$
+~check Completing the square gives $(x + 3)^2 = -1$, so $x = -3 \pm i$, the same as $\tfrac{-6 \pm 2i}{2}$.
+?? set(solve(x**2+6*x+10,x))=={-3+I,-3-I}
+@@mcq 11 | First step
+A quadratic model fits this table exactly. What is the missing value?
+
+| $x$ | $1$ | $2$ | $3$ | $4$ | $5$ |
+| $y$ | $4$ | $7$ | $14$ | $25$ | ? |
+
+* $40$ :: The first differences are $3, 7, 11$, so the next one is $15$.
+- $36$ :: Are the first differences constant? ::: Added $11$ again. In a quadratic the first differences keep changing.
+- $29$ :: What does the constant $4$ tell you to add it to? ::: Added the second difference, $4$, straight to $25$.
+- $50$ :: Compare $4$ with $7$. Do the values double? ::: Doubled the last value, as in an exponential pattern.
+~plan A quadratic has constant second differences. Find that constant, then work back up to the missing value.
+>> First differences: $3, 7, 11$ || Subtract neighbors in the $y$ row.
+>> The second differences are $4$, so the next first difference is $15$ || Continue the pattern $3, 7, 11$.
+~rule Second differences | constant and equal to $4$
+>> $25 + 15 = 40$ || Add it to the last value.
+~check The model $y = 2x^2 - 3x + 5$ gives $4$, $7$, $14$, $25$ and then $50 - 15 + 5 = 40$.
+?? [2*i*i-3*i+5 for i in range(1,6)]==[4,7,14,25,40]
+@@mcq 12,13 | Conclusion
+Which of these is an integer?
+* $(3 + 2i)(3 - 2i)$ :: $9 - 4i^2 = 9 + 4 = 13$.
+- $(1 + i)^2$ :: Expand and use $i^2 = -1$. ::: This is $1 + 2i - 1 = 2i$, an imaginary number.
+- $i^5$ :: $i^4 = 1$, so what is left? ::: This is $i$. Only even powers of $i$ are real.
+- $\sqrt2 \cdot \sqrt3$ :: Is $6$ a perfect square? ::: This is $\sqrt6$, an irrational number.
+~plan Work out each number before naming its set. Look for the product in which the $i$ terms cancel.
+>> $(3 + 2i)(3 - 2i) = 9 - 4i^2$ || Multiply. The terms $-6i$ and $6i$ cancel.
+~rule Difference of squares | $a = 3$, $b = 2i$
+>> $= 9 + 4 = 13$ || Replace $i^2$ with $-1$.
+~rule Imaginary unit | $i^2 = -1$
+~check The others are $2i$, $i$ and $\sqrt6 \approx 2.45$. None of them is an integer.
+?? expand((3+2*I)*(3-2*I))==13 and expand((1+I)**2)==2*I
+@@mcq 14 | Key idea
+Which complex number has the same modulus as $7 + i$?
+* $5 - 5i$ :: $5^2 + (-5)^2 = 50$, and $7^2 + 1^2 = 50$.
+- $4 + 4i$ :: Is the modulus the sum of the two parts? ::: Kept the sum $7 + 1 = 8$ the same.
+- $-7 + 7i$ :: Work out $(-7)^2 + 7^2$. ::: Matched only the size of the real part.
+- $4\sqrt3$ :: What is the square of the coefficient of $i$? ::: Used $i^2 = -1$ in the modulus and got $49 - 1 = 48$. The modulus uses the coefficient $1$, not $i$.
+~plan The modulus uses only the squares of the two parts. So compare the sums of squares, with no roots needed.
+>> $7^2 + 1^2 = 50$ || Square the two parts of $7 + i$ and add.
+~rule Modulus | $a = 7$, $b = 1$
+>> $5^2 + (-5)^2 = 50$ || Find the option with the same sum.
+~rule Modulus | $a = 5$, $b = -5$
+~check Both moduli are $\sqrt{50} \approx 7.07$. The others are $5.66$, $9.90$ and $6.93$.
+?? 7**2+1==50 and 25+25==50 and 16+16!=50 and 49+49!=50
+@@mcq 8,9 | Common mistake
+A vertical segment is drawn at $x$, from the line $y = 2x$ up to the curve $y = 8x - x^2$. For which $x$ is the segment longest?
+
+[[plot -1 9 -2 18 | fn 8x-x^2 ; 0 8 | fn 2x ; 0 7 | seg 2,4 2,12 cc]]
+
+* $x = 3$ :: The length is $6x - x^2$, with its vertex at $x = 3$.
+- $x = 4$ :: Is the bottom end of the segment always at the same height? ::: Used the vertex of the parabola. The line also rises, so the longest segment is not there.
+- $x = 6$ :: How long is the segment there? ::: This is where the graphs meet, so the length is $0$.
+- $x = 5$ :: Compare the lengths at $x = 3$ and $x = 5$. ::: The length there is $5$, but it is $9$ at $x = 3$.
+~plan The length changes at both ends. Write it as one function of $x$ before looking for the greatest value.
+>> $(8x - x^2) - 2x = 6x - x^2$ || Subtract the lower graph from the upper graph.
+~rule Vertical distance | upper $8x - x^2$, lower $2x$
+>> $x = -\dfrac{6}{2(-1)} = 3$ || Find the vertex of the length function.
+~rule Axis of symmetry | $a = -1$, $b = 6$
+~check The graphs meet at $x = 0$ and $x = 6$, and $3$ is halfway between them.
+?? diff(6*x-x**2,x).subs(x,3)==0
+@@frq 1 | On-level | A curve that opens downward
+Use a graphing calculator. Let $g(x) = -0.3x^2 + 2x + 4$.
+(a) [2] Solve $g(x) = 6$ to 3 significant figures.
+~plan The right side is not $0$, so draw a second graph at that height and look for the meeting points.
+>> [[plot -4 10 -4 9 | fn -0.3x^2+2x+4 | fn 6 | pt 1.225,6 nw (1.23, 6) | pt 5.442,6 ne (5.44, 6)]] || Graph $y = g(x)$ and $y = 6$. || M1
+~rule Intersections | $g(x) = 6$
+>> $x = 1.23$ or $x = 5.44$ || Use G-Solv, then ISCT, for both points. || A1
+~check The axis of symmetry is $x = \tfrac{2}{0.6} = 3.33$, halfway between $1.23$ and $5.44$.
+= $x = 1.23$ or $x = 5.44$
+?? near((2-sqrt(1.6))/0.6,1.23) and near((2+sqrt(1.6))/0.6,5.44)
+(b) [2] Solve $g(x) = x$ to 3 significant figures.
+~plan This time the second graph is a sloping line. Zoom out until both meeting points can be seen.
+>> [[plot -5 10 -5 9 | fn -0.3x^2+2x+4 | fn x | pt -2.347,-2.347 se (−2.35, −2.35) | pt 5.681,5.681 se (5.68, 5.68)]] || Graph $y = g(x)$ and $y = x$. || M1
+~rule Intersections | $g(x) = x$
+>> $x = -2.35$ or $x = 5.68$ || Read the $x$-values of both points. || A1
+~check With the formula, $-0.3x^2 + x + 4 = 0$ gives $\dfrac{1 \pm \sqrt{5.8}}{0.6}$, the same values.
+= $x = -2.35$ or $x = 5.68$
+?? near((1-sqrt(5.8))/0.6,-2.35) and near((1+sqrt(5.8))/0.6,5.68)
+@@frq 2 | On-level | From equation to solutions and back
+(a) [3] Solve $8x^2 + 2x = 15$ by factoring.
+~plan Factoring helps only when one side is $0$. Move the $15$ first.
+>> $8x^2 + 2x - 15 = 0$ || Subtract $15$ from both sides. || M1
+>> $(4x - 5)(2x + 3) = 0$ || Split $2x$ into $12x - 10x$ and factor by grouping. || A1
+~rule Splitting the middle term | product $8 \times (-15) = -120$, sum $2$
+>> $x = \tfrac54$ or $x = -\tfrac32$ || Set each factor equal to $0$. || A1
+~rule Zero product property | $4x - 5 = 0$ or $2x + 3 = 0$
+~check Put $\tfrac54$ into the left side to get $12.5 + 2.5$, and $-\tfrac32$ to get $18 - 3$. Both make $15$.
+= $x = \tfrac54$ or $x = -\tfrac32$
+?? set(solve(8*x**2+2*x-15,x))=={R(5,4),-R(3,2)}
+(b) [2] Write a quadratic equation with integer coefficients that has the solutions $x = 0$ and $x = -\tfrac53$.
+~plan Go backward: turn each solution into a factor. Clear the fraction so that the coefficients are integers.
+>> $x = -\tfrac53$ comes from $3x + 5 = 0$ || Multiply by $3$ and add $5$. || M1
+>> $x(3x + 5) = 0$, so $3x^2 + 5x = 0$ || Multiply the two factors. The solution $0$ comes from the factor $x$. || A1
+~rule Zero product property | factors $x$ and $3x + 5$
+~check $3 \times \tfrac{25}{9} - \tfrac{25}{3} = 0$. Any integer multiple of this equation is also correct.
+= $3x^2 + 5x = 0$
+?? set(solve(3*x**2+5*x,x))=={0,-R(5,3)}
+@@frq 3 | On-level | Greatest value
+Let $f(x) = -2x^2 - 16x - 21$.
+(a) [3] Write $f(x)$ in vertex form.
+~plan The coefficient of $x^2$ is not $1$. Take $-2$ out of the first two terms and leave $-21$ alone.
+>> $-2(x^2 + 8x) - 21$ || Factor $-2$ out of the terms with $x$. || M1
+>> $-2(x^2 + 8x + 16) - 21 + 32$ || Add $16$ inside. That takes away $32$ outside, so add $32$ back. || M1
+~rule Completing the square | half of $8$ is $4$, and $4^2 = 16$
+>> $-2(x + 4)^2 + 11$ || Write the bracket as a square and add the numbers. || A1
+~rule Vertex form | $h = -4$, $k = 11$
+~check The axis is $x = -\tfrac{-16}{-4} = -4$, and $f(-4) = -32 + 64 - 21 = 11$.
+= $-2(x + 4)^2 + 11$
+?? expand(-2*(x+4)**2+11)==-2*x**2-16*x-21
+(b) [2] For which values of $c$ does $f(x) = c$ have no real solutions?
+~plan Think of $c$ as a horizontal line. It must miss the parabola, so its highest point matters.
+>> The greatest value of $f$ is $f(-4) = 11$ || Use the vertex. The parabola opens downward. || M1
+~rule Vertex of a parabola | $x = -4$
+>> $c > 11$ || A line above the vertex never meets the graph. || A1
+>> [[plot -8 1 -22 18 | noyt | fn -2(x+4)^2+11 | dash 0,14 | tag 0,14 ne c | pt -4,11 n (−4, 11)]]
+~check $-2x^2 - 16x - 21 = c$ has the discriminant $256 - 8(21 + c) = 88 - 8c$, negative when $c > 11$.
+= $c > 11$
+?? 256-8*(21+11)==0
+@@frq 4 | On-level | A number and its reciprocal
+() [4] A positive number is $4$ more than its reciprocal. Find the exact value of the number.
+~plan Write the sentence as an equation. Clear the fraction, and a quadratic appears that does not factor.
+>> $x = \dfrac1x + 4$ || Let $x$ be the number. Its reciprocal is $\tfrac1x$. || M1
+~rule Reciprocal | $x \ne 0$
+>> $x^2 - 4x - 1 = 0$ || Multiply every term by $x$ and collect the terms on one side. || A1
+# Method 1: Quadratic formula
+>> $x = \dfrac{4 \pm \sqrt{16 + 4}}{2} = 2 \pm \sqrt5$ || Substitute, then use $\sqrt{20} = 2\sqrt5$. || M1
+~rule Quadratic formula | $a = 1$, $b = -4$, $c = -1$
+>> $x = 2 + \sqrt5$ || Reject $2 - \sqrt5$, because it is negative. || A1
+# Method 2: Complete the square
+>> $(x - 2)^2 = 5$ || Add $1$, then add $4$ to both sides. || M1
+~rule Completing the square | half of $-4$ is $-2$
+>> $x = 2 + \sqrt5$ || Take the positive root only, because $2 - \sqrt5 < 0$. || A1
+~check $x \approx 4.236$ and $\tfrac1x \approx 0.236$, which differ by $4$.
+= $2 + \sqrt5$
+?? simplify(2+sqrt(5)-1/(2+sqrt(5)))==4
+@@frq 5 | Advanced | From solution to inequality
+() [4] The solution of $-x^2 + bx + c \ge 0$ is $-3 \le x \le 7$. Find $b$ and $c$.
+~plan The ends of the solution are the zeros of the quadratic. The leading coefficient is already known.
+>> The zeros are $x = -3$ and $x = 7$ || The expression is $0$ at the ends of the interval. || M1
+~rule Sign of a quadratic | it opens downward, so it is positive between the zeros
+>> $-x^2 + bx + c = -(x + 3)(x - 7)$ || Write the factors and keep the leading coefficient $-1$. || M1
+~rule Zeros of a function | $-3$ and $7$
+>> $= -(x^2 - 4x - 21) = -x^2 + 4x + 21$ || Expand, then change every sign. || A1
+~rule Distributive property | the factor $-1$ multiplies all three terms
+>> $b = 4$ and $c = 21$ || Compare the coefficients. || A1
+>> [[plot -5 9 -10 28 | noyt | fn -x^2+4x+21 | pt -3,0 nw (−3, 0) | pt 7,0 ne (7, 0)]]
+~check At $x = 0$, inside the interval, the value is $21 \ge 0$. At $x = 8$ it is $-64 + 32 + 21 = -11$.
+= $b = 4$, $c = 21$
+?? expand(-(x+3)*(x-7))==-x**2+4*x+21
+@@frq 6 | Advanced | Two different solutions
+() [4] Find the values of $k$ for which $kx^2 + 4x + (k - 3) = 0$ has two different real solutions.
+~plan The number of solutions depends on the discriminant. It becomes a second quadratic, this time in $k$. Look also at the coefficient of $x^2$.
+>> $16 - 4k(k - 3) > 0$ || Two different real solutions need a positive discriminant. || M1
+~rule Discriminant test | $a = k$, $b = 4$, $c = k - 3$
+>> $k^2 - 3k - 4 < 0$, so $(k - 4)(k + 1) < 0$ || Expand, divide by $-4$ and flip the sign, then factor. || A1
+~rule Factoring a trinomial | product $-4$, sum $-3$
+>> $-1 < k < 4$ || The graph in $k$ opens upward, so it is negative between its zeros. || A1
+~rule Sign of a quadratic | zeros $-1$ and $4$
+>> $k \ne 0$ || For $k = 0$ the equation is $4x - 3 = 0$, which has only one solution. || R1
+~check $k = 1$ gives $x^2 + 4x - 2 = 0$ with the discriminant $24$. $k = 5$ gives $16 - 40$, which is negative.
+= $-1 < k < 4$, $k \ne 0$
+?? expand(16-4*x*(x-3)+4*(x-4)*(x+1))==0
+@@frq 7 | On-level | Find the stretch
+The graph of $g(x) = a(x + 3)^2 + 4$ passes through $(-1, 2)$.
+(a) [2] Find $a$.
+~plan Only one number is unknown, so one point on the graph is enough to find it.
+>> $a(-1 + 3)^2 + 4 = 2$ || Put in $x = -1$ and $g(x) = 2$. || M1
+~rule Function notation | the input $-1$ gives the output $2$
+>> $4a = -2$, so $a = -\tfrac12$ || Subtract $4$, then divide by $4$. || A1
+~check The point is below the vertex $(-3, 4)$, so the parabola opens downward and $a$ must be negative.
+= $a = -\tfrac12$
+?? -R(1,2)*(-1+3)**2+4==2
+(b) [3] Describe, in order, transformations that change $y = x^2$ into $y = -\tfrac12(x + 3)^2 + 4$.
+~plan Read the numbers from the inside to the outside. Do the shift up last, so that it is not stretched.
+>> Shift left $3$ || $x + 3$ is inside the square, so the graph moves in the negative direction. || A1
+~rule Transformations | $x^2 \to (x + 3)^2$
+>> Shrink vertically by a factor of $\tfrac12$ and reflect in the $x$-axis || The factor $-\tfrac12$ halves each height and changes its sign. || A1
+~rule Reflection in the x-axis | $(x + 3)^2 \to -\tfrac12(x + 3)^2$
+>> Shift up $4$ || The $4$ is added at the end. || A1
+>> [[plot -8 4 -5 8 | grid | fd x^2 | fn -0.5(x+3)^2+4 | pt -3,4 n (−3, 4) | pt -1,2 ne (−1, 2)]]
+~check Follow the point $(2, 4)$ on $y = x^2$: it goes to $(-1, 4)$, then $(-1, -2)$, then $(-1, 2)$, which is on the graph.
+= Left $3$; vertical shrink by $\tfrac12$ and reflection in the $x$-axis; up $4$
+?? -R(1,2)*4+4==2
+@@frq 8 | On-level | Work back from the gap
+() [4] For $0 \le x \le 3$, the greatest vertical distance between $y = k - x^2$ and $y = x^2 - 4x$ is $10$, and the first graph is above the second. Find $k$.
+~plan Write the distance as usual, with $k$ still in it. Its vertex does not depend on $k$, so find that first.
+>> $(k - x^2) - (x^2 - 4x) = -2x^2 + 4x + k$ || Subtract the lower graph from the upper graph. || M1
+~rule Vertical distance | upper $k - x^2$, lower $x^2 - 4x$
+>> The vertex is at $x = -\dfrac{4}{2(-2)} = 1$ || This is inside $0 \le x \le 3$, and the parabola opens downward. || A1
+~rule Axis of symmetry | $a = -2$, $b = 4$
+>> $-2 + 4 + k = 10$ || Put $x = 1$ into the distance and set it equal to $10$. || M1
+>> $k = 8$ || Subtract $2$. || A1
+>> [[plot -1 4 -5 10 | fn 8-x^2 ; 0 3 | fn x^2-4x ; 0 3 | seg 1,-3 1,7 cc | tag 1,2 e 10 | pt 1,7 ne (1, 7) | pt 1,-3 s (1, −3)]]
+~check With $k = 8$ the heights at $x = 1$ are $7$ and $-3$. At the ends the gaps are $8$ and $2$, both smaller.
+= $k = 8$
+?? [(-2*x**2+4*x+8).subs(x,i) for i in (0,1,3)]==[8,10,2]
+@@frq 9 | On-level | A rectangle above a curve
+A rectangle has its top side on the line $y = 12$ and its two lower corners on $y = x^2$.
+
+[[plot -4.5 4.5 -1 14 | fn x^2 | fn 12 | seg -2.5,6.25 2.5,6.25 cc | seg 2.5,6.25 2.5,12 cc | seg -2.5,12 -2.5,6.25 cc | pt 2.5,6.25 e (x, x²)]]
+
+() [4] Find the greatest possible area.
+~plan Call the $x$-value of the right corner $x$. The height goes from the curve up to the line, not down to the axis.
+>> Width $2x$, height $12 - x^2$ || Use symmetry for the width, and subtract the curve from the line for the height. || M1
+~rule Vertical distance | upper $12$, lower $x^2$
+>> $A(x) = 2x(12 - x^2)$ || Let $A$ be the area, written $A(x)$, for $0 < x < \sqrt{12}$. || A1
+~rule Area of a rectangle | $l = 2x$, $w = 12 - x^2$
+>> The maximum point is $(2, 32)$ || Graph $A$ and use G-Solv, then MAX. || M1
+>> [[plot 0 4 0 40 | fn 24x-2x^3 ; 0 3.464 | pt 2,32 n (2, 32) | xl x | yl area A(x)]]
+>> The greatest area is $32$ || Read the second coordinate. || A1
+~check At $x = 2$ the rectangle is $4$ by $8$. Nearby, $x = 1.9$ gives $31.9$ and $x = 2.1$ gives $31.9$.
+= $32$
+?? diff(24*x-2*x**3,x).subs(x,2)==0 and 24*2-2*8==32
+@@frq 10 | On-level | An open box
+A rectangular sheet of card is $30$ cm by $20$ cm. A square of side $x$ cm is cut from each corner, and the sides are folded up to make a box. The base of the box has area $264$ cm².
+
+[[geo auto 260 190 | poly 0,0 30,0 30,20 0,20 | plain 4,4 26,4 26,16 4,16 | dash 4,0 4,4 | dash 0,4 4,4 | dash 26,0 26,4 | dash 26,4 30,4 | dash 26,16 30,16 | dash 26,16 26,20 | dash 4,16 4,20 | dash 0,16 4,16 | side 30,0 0,0 30 cm | side 30,20 30,0 20 cm | tag 0,18 w x | name 15,10 base]]
+
+(a) [3] Show that $x^2 - 25x + 84 = 0$.
+~plan Each side of the sheet loses a square at both ends. Write the base from that, then use its area.
+>> The base is $30 - 2x$ by $20 - 2x$ || Take away two squares from each side. || M1
+>> $(30 - 2x)(20 - 2x) = 264$ || Multiply the length by the width. || M1
+~rule Area of a rectangle | $l = 30 - 2x$, $w = 20 - 2x$
+>> $4x^2 - 100x + 600 = 264$, so $x^2 - 25x + 84 = 0$ || Expand, subtract $264$, then divide every term by $4$. || AG
+>> The division gives $\dfrac{336}{4} = 84$ and $\dfrac{100}{4} = 25$ || Show how the coefficients come out. || A1
+~check For $x = 0$ the base would be the whole sheet, $600$ cm², which matches the constant before subtracting.
+= $x^2 - 25x + 84 = 0$, as required
+?? expand(((30-2*x)*(20-2*x)-264)/4)==x**2-25*x+84
+(b) [2] Find $x$.
+~plan Solve, then test both answers against the size of the sheet.
+>> $(x - 21)(x - 4) = 0$, so $x = 21$ or $x = 4$ || Find two numbers that multiply to $84$ and add to $-25$. || M1
+~rule Factoring a trinomial | product $84$, sum $-25$
+~rule Zero product property | $x - 21 = 0$ or $x - 4 = 0$
+>> $x = 4$ || Reject $21$. Two squares of $21$ cm do not fit on a $20$ cm side. || A1
+~check The base is $22$ by $12$, and $22 \times 12 = 264$.
+= $x = 4$
+?? (30-8)*(20-8)==264
+@@frq 11 | On-level | Stopping distance
+The table shows the stopping distance $y$ meters of a car at a speed of $x$ km/h.
+
+| $x$ | $0$ | $10$ | $20$ | $30$ | $40$ |
+| $y$ | $0$ | $8$ | $26$ | $54$ | $92$ |
+
+(a) [2] Explain why a quadratic model fits the data.
+~plan The speeds are equally spaced, so differences can be used. Go down two rows.
+>> First differences: $8, 18, 28, 38$ || Subtract neighbors. || M1
+>> The second differences are all $10$ || Subtract again. They are constant and not zero, so the model is quadratic. || R1
+~rule Second differences | equal steps of $10$ in $x$
+~check The first differences rise steadily, so the model is not linear.
+= The second differences are all $10$
+?? [18-8,28-18,38-28]==[10,10,10]
+(b) [3] Find the model in the form $y = ax^2 + bx + c$.
+~plan The step in $x$ is $10$, not $1$. It is safer to use three points than the shortcut for steps of $1$.
+>> $c = 0$, because $y = 0$ when $x = 0$ || Use the first column. || A1
+>> $100a + 10b = 8$ and $400a + 20b = 26$ || Put in $(10, 8)$ and $(20, 26)$. || M1
+>> $200a = 10$, so $a = 0.05$ and $b = 0.3$ || Subtract twice the first equation from the second, then find $b$. || A1
+~rule Adding equations | the first equation is multiplied by $-2$
+>> $y = 0.05x^2 + 0.3x$ || Write the model.
+~check The unused point $(40, 92)$ fits: $0.05 \times 1600 + 12 = 80 + 12 = 92$.
+= $y = 0.05x^2 + 0.3x$
+?? [R(5,100)*i**2+R(3,10)*i for i in (0,10,20,30,40)]==[0,8,26,54,92]
+@@frq 12 | Basic | Give an example
+Write down one number that fits each description.
+(a) [1] A rational number between $-2$ and $-1$
+~plan A rational number can be a fraction. Choose one that is not a whole number.
+>> $-\tfrac32$ || It is a fraction of two integers, and $-2 < -1.5 < -1$. || A1
+~rule Rational number | $p = -3$, $q = 2$
+~skip check: The reason in the step already tests the number.
+= For example, $-\tfrac32$
+?? -2<-R(3,2)<-1
+(b) [1] An irrational number between $4$ and $5$
+~plan Roots of numbers that are not perfect squares are irrational. Square both ends to see which roots fit.
+>> $\sqrt{17}$ || $17$ is between $16$ and $25$, and it is not a perfect square. || A1
+~rule Irrational number | the root of any whole number from $17$ to $24$ works
+~check $\sqrt{17} \approx 4.123$, and its decimals do not end or repeat.
+= For example, $\sqrt{17}$
+?? 16<17<25
+(c) [1] An imaginary number whose square is $-9$
+~plan No real number has a negative square, so $i$ must be part of the answer.
+>> $3i$ || $(3i)^2 = 9i^2 = -9$ || A1
+~rule Imaginary unit | $i^2 = -1$
+~check $-3i$ also works, because $(-3i)^2 = 9i^2$.
+= $3i$ or $-3i$
+?? (3*I)**2==-9
+@@frq 13 | On-level | Powers and unknowns
+(a) [3] Let $z = 3 - 2i$. Write $z^2 - 6z$ in the form $a + bi$.
+~plan Work out the square and the multiple separately, then combine the real parts and the imaginary parts.
+>> $z^2 = 9 - 12i + 4i^2 = 5 - 12i$ || Square the bracket and use $i^2 = -1$. || M1A1
+~rule Square of a binomial | $a = 3$, $b = 2i$
+~rule Imaginary unit | $4i^2 = -4$
+>> $z^2 - 6z = 5 - 12i - 18 + 12i = -13$ || Subtract $6z = 18 - 12i$. The imaginary parts cancel. || A1
+~rule Adding complex numbers | real parts $5 - 18$, imaginary parts $-12 + 12$
+~check Factor first instead: $z(z - 6)$ is $(3 - 2i)(-3 - 2i)$, which also gives $-9 - 4 = -13$.
+= $-13$, which is $-13 + 0i$
+?? expand((3-2*I)**2-6*(3-2*I))==-13
+(b) [2] The real numbers $p$ and $q$ satisfy $p(1 + i) + q(2 - i) = 7 + i$. Find $p$ and $q$.
+~plan Two complex numbers are equal only when both parts match. That gives two equations for two unknowns.
+>> $p + 2q = 7$ and $p - q = 1$ || Compare the real parts, then the imaginary parts. || M1
+~rule Equal complex numbers | real part $7$, imaginary part $1$
+>> $3q = 6$, so $q = 2$ and $p = 3$ || Subtract the second equation from the first. || A1
+~check With these values the left side is $3 + 3i$ plus $4 - 2i$, which is $7 + i$.
+= $p = 3$, $q = 2$
+?? expand(3*(1+I)+2*(2-I))==7+I
+@@frq 14 | On-level | Solve, then measure
+The complex number $z$ satisfies $(2 + i)z = 9 - 3i$.
+(a) [3] Write $z$ in the form $a + bi$.
+~plan Get $z$ alone by dividing. Then make the bottom real with the conjugate.
+>> $z = \dfrac{9 - 3i}{2 + i} \cdot \dfrac{2 - i}{2 - i}$ || Divide by $2 + i$, then multiply the top and bottom by its conjugate. || M1
+~rule Complex conjugate | the conjugate of $2 + i$ is $2 - i$
+>> $= \dfrac{18 - 9i - 6i + 3i^2}{4 + 1} = \dfrac{15 - 15i}{5}$ || Multiply out and use $i^2 = -1$. || A1
+~rule Conjugate product | $a = 2$, $b = 1$
+>> $= 3 - 3i$ || Divide both parts by $5$. || A1
+~check Multiply the answer by $2 + i$: the products $6$, $-6i$, $3i$ and $3$ add to $9 - 3i$.
+= $3 - 3i$
+?? expand((2+I)*(3-3*I))==9-3*I
+(b) [2] Find $|z|$ in simplest form.
+~plan There is no need for the answer to part (a). The modulus of a quotient is the quotient of the moduli.
+# Method 1: From the equation
+>> $|z| = \dfrac{|9 - 3i|}{|2 + i|} = \dfrac{\sqrt{90}}{\sqrt5}$ || Find the modulus of each number. || M1
+~rule Modulus of a quotient | $9 - 3i$ over $2 + i$
+~rule Modulus | $81 + 9 = 90$ and $4 + 1 = 5$
+>> $= \sqrt{18} = 3\sqrt2$ || Divide under one root and take out $\sqrt9$. || A1
+# Method 2: From $z = 3 - 3i$
+>> $|z| = \sqrt{3^2 + (-3)^2} = \sqrt{18}$ || Square the two parts and add. || M1
+~rule Modulus | $a = 3$, $b = -3$
+>> $= 3\sqrt2$ || Use $18 = 9 \times 2$. || A1
+~check $3\sqrt2 \approx 4.24$, a little more than $3$, the size of each part.
+= $3\sqrt2$
+?? simplify(sqrt(90)/sqrt(5)-3*sqrt(2))==0
+@@frq 15 | On-level | Can the ball reach it?
+The height of a ball is $h = 20t - 5t^2$ meters after $t$ seconds.
+() [4] Solve $20t - 5t^2 = 25$ in the form $a + bi$. What does your answer say about the ball?
+~plan Set the equation up with $0$ on one side. The kind of solutions will tell you whether the height is reached.
+>> $t^2 - 4t + 5 = 0$ || Move all the terms to one side and divide by $5$. || M1
+>> $t = \dfrac{4 \pm \sqrt{16 - 20}}{2} = \dfrac{4 \pm 2i}{2}$ || Substitute into the formula, with $\sqrt{-4} = 2i$. || M1
+~rule Quadratic formula | $a = 1$, $b = -4$, $c = 5$
+~rule Imaginary unit | $k = 4$
+>> $t = 2 \pm i$ || Divide both terms by $2$. || A1
+>> No real time gives $25$ m, so the ball never reaches that height || A time must be a real number. || R1
+>> [[plot 0 5 0 30 | fn 20x-5x^2 ; 0 4 | dash 0,25 | pt 2,20 s (2, 20) | xl t (s) | yl h (m)]]
+~check The greatest height is at $t = 2$: $40 - 20 = 20$ m, which is less than $25$ m.
+= $t = 2 \pm i$; the ball never reaches $25$ m
+?? set(solve(20*x-5*x**2-25,x))=={2+I,2-I}
+@@frq 16 | On-level | Roots and a least value
+() [4] A parabola with real coefficients has the roots $4 \pm 3i$, and its least value is $18$. Find its equation in the form $y = ax^2 + bx + c$.
+~plan The roots fix everything except the stretch. The least value is at the vertex, which is halfway between the roots.
+>> $(x - 4)^2 + 9 = x^2 - 8x + 25$ || Build the quadratic with these roots: $x - 4 = \pm 3i$, so $(x - 4)^2 = -9$. || M1
+~rule Imaginary unit | $(3i)^2 = -9$
+>> $y = a\left((x - 4)^2 + 9\right)$ has its vertex at $(4, 9a)$ || Put the stretch in front. The square is $0$ at $x = 4$. || M1
+~rule Vertex form | $h = 4$, $k = 9a$
+>> $9a = 18$, so $a = 2$ || Use the least value. || A1
+>> $y = 2x^2 - 16x + 50$ || Multiply $x^2 - 8x + 25$ by $2$. || A1
+>> [[plot -1 9 -5 50 | fn 2x^2-16x+50 | pt 4,18 s (4, 18)]]
+~check The sum of the roots is $\tfrac{16}{2} = 8$ and the product is $\tfrac{50}{2} = 25 = 4^2 + 3^2$.
+= $y = 2x^2 - 16x + 50$
+?? expand(2*((x-4)**2+9))==2*x**2-16*x+50
+@@frq 1,5,7 | Multistage | A cold night
+The temperature on a mountain is modeled by $T = 0.5(x - 6)^2 - 8$, where $T$ is in °C and $x$ is the number of hours after midnight, for $0 \le x \le 12$.
+
+[[plot 0 13 -10 12 | fn 0.5(x-6)^2-8 ; 0 12 | xl x (hours) | yl T (°C) | step 2 5]]
+
+(a) [2] Find the two times when the temperature is $0$ °C.
+~plan These are the $x$-intercepts of the graph. The equation is already a square and a number, so undo it.
+>> $0.5(x - 6)^2 = 8$, so $(x - 6)^2 = 16$ || Set $T = 0$, add $8$, then multiply by $2$. || M1
+~rule Zeros of a function | $T = 0$
+>> $x = 6 \pm 4$, so $x = 2$ and $x = 10$ || Take both square roots. The times are 2 a.m. and 10 a.m. || A1
+~check On the graph the curve crosses the $x$-axis at $2$ and at $10$, the same distance from $6$.
+= $x = 2$ (2 a.m.) and $x = 10$ (10 a.m.)
+?? set(solve(R(1,2)*(x-6)**2-8,x))=={2,10}
+(b) [2] Describe how $y = 0.5x^2$ is moved to give this graph, and state the lowest temperature.
+~plan The stretch is the same, so only shifts are needed. The vertex moves with them.
+>> Right $6$ and down $8$ || Read the numbers inside and outside the square. || A1
+~rule Transformations | $(0, 0) \to (6, -8)$
+>> The lowest temperature is $-8$ °C || The vertex is the lowest point of a parabola that opens upward. || A1
+~rule Vertex form | $h = 6$, $k = -8$
+~check Any other time adds a positive number to $-8$, because a square is not negative.
+= Right $6$ and down $8$; $-8$ °C
+?? True
+(c) [3] For which values of $x$ is the temperature at most $-3.5$ °C?
+~plan "At most" means that the graph is at or below a horizontal line. Find where they meet, then choose inside or outside.
+>> $0.5(x - 6)^2 - 8 \le -3.5$, so $(x - 6)^2 \le 9$ || Add $8$ and multiply by $2$. || M1
+~rule Words for inequalities | at most means $\le$
+>> The ends are $x = 6 \pm 3$, which are $3$ and $9$ || Solve the matching equation. || A1
+>> $3 \le x \le 9$ || The graph opens upward, so it is below the line between the ends. || A1
+~rule Sign of a quadratic | zeros $3$ and $9$
+~check At $x = 6$, inside, the temperature is $-8$. At $x = 10$, outside, it is $0$, which is too warm.
+= $3 \le x \le 9$
+?? R(1,2)*9-8==-R(7,2)
+(d) [2] On the next night, every temperature comes $2$ hours later and is $3$ °C warmer. Write the equation for that night.
+~plan "Later" changes the input and "warmer" changes the output. Move the vertex and keep the stretch.
+>> The vertex moves from $(6, -8)$ to $(8, -5)$ || Add $2$ to the time and $3$ to the temperature. || M1
+~rule Translation rule | right $2$, up $3$
+>> $T = 0.5(x - 8)^2 - 5$ || Write the new vertex in the equation. || A1
+~rule Vertex form | $a = 0.5$, $h = 8$, $k = -5$
+~check On the first night $T = 0$ at $x = 10$. The new equation gives $0.5 \times 16 - 5 = 3$ at $x = 12$.
+= $T = 0.5(x - 8)^2 - 5$
+?? R(1,2)*(12-8)**2-5==3
+@@frq 3,4,6 | Multistage | A missing coefficient
+Let $f(x) = 2x^2 + bx + 8$, where $b$ is real.
+(a) [2] For which values of $b$ does $f(x) = 0$ have exactly one real solution?
+~plan "Exactly one" is a condition on the discriminant. The unknown is squared there, so expect two values.
+>> $b^2 - 4(2)(8) = 0$ || Set the discriminant equal to $0$. || M1
+~rule Discriminant test | $a = 2$, $c = 8$
+>> $b^2 = 64$, so $b = \pm 8$ || Take both square roots. || A1
+~check For $b = 8$: $2x^2 + 8x + 8 = 2(x + 2)^2$. For $b = -8$ it is $2(x - 2)^2$. Each has one zero.
+= $b = 8$ or $b = -8$
+?? 8**2-4*2*8==0
+(b) [2] Write $f(x)$ in vertex form when $b = -12$.
+~plan Take the $2$ out of the first two terms, then complete the square inside the bracket.
+>> $2(x^2 - 6x) + 8 = 2(x^2 - 6x + 9) + 8 - 18$ || Add $9$ inside. That adds $18$, so subtract $18$ outside. || M1
+~rule Completing the square | half of $-6$ is $-3$
+>> $= 2(x - 3)^2 - 10$ || Write the square and add the numbers. || A1
+~rule Vertex form | $h = 3$, $k = -10$
+~check Put $x = 0$ into the answer: $2 \times 9 - 10 = 8$, the constant term.
+= $2(x - 3)^2 - 10$
+?? expand(2*(x-3)**2-10)==2*x**2-12*x+8
+(c) [2] Solve $f(x) = 0$ exactly when $b = -12$.
+~plan Every coefficient of $2x^2 - 12x + 8$ is even. Make the numbers smaller before using the formula.
+>> $x^2 - 6x + 4 = 0$, so $x = \dfrac{6 \pm \sqrt{36 - 16}}{2}$ || Divide by $2$, then substitute. || M1
+~rule Quadratic formula | $a = 1$, $b = -6$, $c = 4$
+>> $x = 3 \pm \sqrt5$ || Use $\sqrt{20} = 2\sqrt5$ and divide both terms by $2$. || A1
+~check The sum of the solutions is $6$ and the product is $9 - 5 = 4$, as in $x^2 - 6x + 4$.
+= $x = 3 \pm \sqrt5$
+?? set(solve(2*x**2-12*x+8,x))=={3+sqrt(5),3-sqrt(5)}
+(d) [3] The line $y = mx$ meets the graph of $y = 2x^2 - 12x + 8$ at exactly one point. Find the possible values of $m$.
+~plan Set the two expressions equal. One meeting point means that the new quadratic has one solution.
+>> $2x^2 - (12 + m)x + 8 = 0$ || Set $2x^2 - 12x + 8 = mx$ and collect the terms with $x$. || M1
+~rule Intersections | $2x^2 - 12x + 8 = mx$
+>> $(12 + m)^2 - 64 = 0$ || Set the discriminant equal to $0$. || M1
+~rule Discriminant test | $a = 2$, $b = -(12 + m)$, $c = 8$
+>> $12 + m = \pm 8$, so $m = -4$ or $m = -20$ || Take both roots, then subtract $12$. || A1
+>> [[plot -4 7 -45 45 | noyt | fn 2x^2-12x+8 | fn -4x | fn -20x ; -2.2 2.2 | pt 2,-8 ne | pt -2,40 ne]]
+~check For $m = -4$: $2x^2 - 8x + 8 = 2(x - 2)^2$, one solution. For $m = -20$: $2x^2 + 8x + 8 = 2(x + 2)^2$.
+= $m = -4$ or $m = -20$
+?? all(len(solve(2*x**2-12*x+8-m*x,x))==1 for m in (-4,-20))
+@@frq 8,9,10 | Multistage | Price, revenue and profit
+A workshop sells $x$ chairs a week when the price of each chair is $60 - 2x$ dollars. The graph shows this price. A rectangle is drawn under it.
+
+[[plot 0 34 0 70 | fn 60-2x ; 0 30 | box 0 10 40 | pt 10,40 ne (x, 60 − 2x) | xl x (chairs) | yl price (dollars) | step 5 10]]
+
+(a) [2] Explain why the area of the rectangle is the weekly revenue, and write the revenue $R(x)$.
+~plan Look at what each side of the rectangle measures, then multiply.
+>> The width is the number of chairs and the height is the price of each, so the area is chairs times price || Name each side in the context. || R1
+~rule Revenue | $x$ chairs at $60 - 2x$ dollars
+>> $R(x) = x(60 - 2x) = 60x - 2x^2$ || Multiply the two sides. || A1
+~rule Area of a rectangle | $l = x$, $w = 60 - 2x$
+~check For $x = 10$ the price is $40$ dollars, and $R(10) = 600 - 200 = 400 = 10 \times 40$.
+= $R(x) = 60x - 2x^2$
+?? 10*(60-20)==60*10-2*100
+(b) [3] Find the greatest weekly revenue and the price that gives it.
+~plan The revenue is a parabola that opens downward. Its vertex gives the number of chairs, not yet the price.
+>> $x = -\dfrac{60}{2(-2)} = 15$ || Find the axis of symmetry of $60x - 2x^2$. || M1
+~rule Axis of symmetry | $a = -2$, $b = 60$
+>> $900 - 450 = 450$ dollars || Put $x = 15$ into the revenue. || A1
+>> The price is $60 - 2(15) = 30$ dollars || Go back to the price for $15$ chairs. || A1
+~check $15 \times 30 = 450$. With $14$ or $16$ chairs the revenue is $448$ dollars, a little less.
+= $450$ dollars, at a price of $30$ dollars
+?? 60*15-2*225==450 and 60*14-2*196==448
+(c) [3] The weekly cost of making $x$ chairs is $12x + 160$ dollars. For which numbers of chairs is the revenue equal to the cost?
+~plan Equal revenue and cost means that two graphs meet. Set the two expressions equal.
+>> $60x - 2x^2 = 12x + 160$ || Use the revenue $x(60 - 2x)$ and the given cost. || M1
+~rule Intersections | revenue and cost
+>> $x^2 - 24x + 80 = 0$ || Collect the terms on one side and divide by $2$. || A1
+>> $(x - 4)(x - 20) = 0$, so $x = 4$ or $x = 20$ || Factor. Both values are possible numbers of chairs. || A1
+~rule Zero product property | $x - 4 = 0$ or $x - 20 = 0$
+~check For $4$ chairs both are $208$ dollars. For $20$ chairs both are $400$ dollars.
+= $4$ chairs and $20$ chairs
+?? set(solve(60*x-2*x**2-12*x-160,x))=={4,20}
+(d) [3] Find the greatest weekly profit. Profit is revenue minus cost.
+~plan On a graph the profit is the vertical distance from the cost line up to the revenue curve.
+>> $(60x - 2x^2) - (12x + 160) = -2x^2 + 48x - 160$ || Subtract the whole cost, in a bracket. || M1
+~rule Vertical distance | upper $60x - 2x^2$, lower $12x + 160$
+>> $x = -\dfrac{48}{2(-2)} = 12$ || Find the axis of symmetry of the profit. || A1
+~rule Axis of symmetry | $a = -2$, $b = 48$
+>> $-288 + 576 - 160 = 128$ dollars || Put in $x = 12$. || A1
+>> [[plot 0 30 0 550 | fn 60x-2x^2 ; 0 30 | fn 12x+160 ; 0 28 | seg 12,304 12,432 cc | tag 12,365 e 128 | xl x (chairs) | yl dollars | step 5 100]]
+~check The revenue is $432$ and the cost is $304$, a difference of $128$. And $12$ is halfway between $4$ and $20$.
+= $128$ dollars, with $12$ chairs
+?? 60*12-2*144-(12*12+160)==128
+@@frq 13,14,15,16 | Multistage | One root, many uses
+Let $z = 1 + 3i$.
+(a) [3] Show that $z$ is a solution of $x^2 - 2x + 10 = 0$.
+~plan Put the number into the left side and see whether it becomes $0$. Do the square first.
+>> $z^2 = 1 + 6i + 9i^2 = -8 + 6i$ || Square the bracket and use $i^2 = -1$. || M1A1
+~rule Square of a binomial | $a = 1$, $b = 3i$
+~rule Imaginary unit | $9i^2 = -9$
+>> $-8 + 6i - 2 - 6i + 10$ || Subtract $2z = 2 + 6i$ and add $10$. || M1
+~rule Adding complex numbers | real parts $-8 - 2 + 10$, imaginary parts $6 - 6$
+>> $= 0$, so $z$ is a solution || The left side equals the right side. || AG
+~check The formula gives $\dfrac{2 \pm \sqrt{4 - 40}}{2} = 1 \pm 3i$.
+= $z^2 - 2z + 10 = 0$, as required
+?? expand((1+3*I)**2-2*(1+3*I)+10)==0
+(b) [2] Write down the other solution of $x^2 - 2x + 10 = 0$, and find $|z|$.
+~plan The coefficients are real, so the second solution needs no new working.
+>> The other solution is $1 - 3i$ || Change the sign of the imaginary part. || A1
+~rule Conjugate roots | $1 + 3i$ and $1 - 3i$
+>> $|z| = \sqrt{1^2 + 3^2} = \sqrt{10}$ || Square the two parts and add. || A1
+~rule Modulus | $a = 1$, $b = 3$
+~check The product of the solutions is the constant term, $10$, and it is also $|z|^2$.
+= $1 - 3i$, and $|z| = \sqrt{10}$
+?? set(solve(x**2-2*x+10,x))=={1+3*I,1-3*I}
+(c) [3] Write $\dfrac{7 + i}{z}$ in the form $a + bi$.
+~plan The bottom is $1 + 3i$. Multiply by its conjugate, so that the bottom becomes a real number.
+>> $\dfrac{7 + i}{1 + 3i} \cdot \dfrac{1 - 3i}{1 - 3i}$ || Multiply the top and bottom by $1 - 3i$. || M1
+~rule Complex conjugate | the conjugate of $1 + 3i$ is $1 - 3i$
+>> $= \dfrac{7 - 21i + i - 3i^2}{1 + 9} = \dfrac{10 - 20i}{10}$ || Expand and use $-3i^2 = 3$. || A1
+~rule Conjugate product | $a = 1$, $b = 3$
+>> $= 1 - 2i$ || Divide both parts by $10$. || A1
+~check Undo the division: $1 - 2i$ times $z$ gives $1 + 3i - 2i + 6$, which is $7 + i$.
+= $1 - 2i$
+?? expand((1-2*I)*(1+3*I))==7+I
+(d) [2] A parabola with real coefficients has $z$ as a root, and its vertex is $(1, -18)$. Find its equation.
+~plan The roots give $x^2 - 2x + 10$ up to a factor. The vertex decides the factor.
+>> $1 - 2 + 10 = 9$, and $\dfrac{-18}{9} = -2$ || Find the height of $x^2 - 2x + 10$ at $x = 1$, then compare it with $-18$. || M1
+~rule Stretching a graph | the factor is $-2$
+>> $y = -2(x^2 - 2x + 10) = -2x^2 + 4x - 20$ || Multiply all three terms by $-2$. || A1
+~check In vertex form it is $-2(x - 1)^2 - 18$. It opens downward from below the axis, so it has no real zeros.
+= $y = -2x^2 + 4x - 20$
+?? expand(-2*(x-1)**2-18)==-2*x**2+4*x-20

@@ -6072,11 +6072,16 @@ window.UNITS.t2={
  ],
  "set": [
   {
-   "id": "t2-s-m1",
+   "id": "t2-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which is $\\sqrt[3]{-64}$?",
    "opts": [
+    {
+     "t": "$-4$",
+     "fb": "$(-4)^3 = -64$.",
+     "ok": true
+    },
     {
      "t": "$-8$",
      "fb": "$-8$ squared is $64$, not cubed.",
@@ -6088,11 +6093,6 @@ window.UNITS.t2={
      "fb": "That cubes to $+64$.",
      "ok": false,
      "y": "Gave the number whose cube is $+64$. The sign has to match."
-    },
-    {
-     "t": "$-4$",
-     "fb": "$(-4)^3 = -64$.",
-     "ok": true
     },
     {
      "t": "Not real",
@@ -6128,22 +6128,11 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-m2",
+   "id": "t2-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "What is $25^{3/2}$?",
    "opts": [
-    {
-     "t": "$37.5$",
-     "fb": "This multiplies by $\\tfrac32$.",
-     "ok": false,
-     "y": "Multiplied $25$ by $\\tfrac32$. An exponent is not a multiplier."
-    },
-    {
-     "t": "$125$",
-     "fb": "$(\\sqrt{25})^3 = 5^3$.",
-     "ok": true
-    },
     {
      "t": "$50$",
      "fb": "This doubles.",
@@ -6151,10 +6140,21 @@ window.UNITS.t2={
      "y": "Doubled $25$. The exponent $\\tfrac32$ means a square root, then a cube."
     },
     {
+     "t": "$125$",
+     "fb": "$(\\sqrt{25})^3 = 5^3$.",
+     "ok": true
+    },
+    {
      "t": "$15$",
      "fb": "$5 \\times 3$ is not $5^3$.",
      "ok": false,
      "y": "Multiplied $5$ by $3$. Cubing means $5 \\cdot 5 \\cdot 5$."
+    },
+    {
+     "t": "$37.5$",
+     "fb": "This multiplies by $\\tfrac32$.",
+     "ok": false,
+     "y": "Multiplied $25$ by $\\tfrac32$. An exponent is not a multiplier."
     }
    ],
    "sol": [
@@ -6188,16 +6188,15 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-m3",
+   "id": "t2-a-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which is equal to $\\sqrt{50} - \\sqrt{8}$?",
    "opts": [
     {
-     "t": "$3$",
-     "fb": "The $\\sqrt2$ remains.",
-     "ok": false,
-     "y": "Dropped the $\\sqrt2$, which stays in every term."
+     "t": "$3\\sqrt{2}$",
+     "fb": "$5\\sqrt2 - 2\\sqrt2$.",
+     "ok": true
     },
     {
      "t": "$7\\sqrt{2}$",
@@ -6212,9 +6211,10 @@ window.UNITS.t2={
      "y": "Subtracted under one root. $\\sqrt{a} - \\sqrt{b}$ is not $\\sqrt{a - b}$."
     },
     {
-     "t": "$3\\sqrt{2}$",
-     "fb": "$5\\sqrt2 - 2\\sqrt2$.",
-     "ok": true
+     "t": "$3$",
+     "fb": "The $\\sqrt2$ remains.",
+     "ok": false,
+     "y": "Dropped the $\\sqrt2$, which stays in every term."
     }
    ],
    "sol": [
@@ -6256,17 +6256,11 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-m4",
+   "id": "t2-a-s-m4",
    "type": "mcq",
    "kind": "First step",
    "stem": "What is the range of $y = \\sqrt{x} - 2$?",
    "opts": [
-    {
-     "t": "$y \\le -2$",
-     "fb": "The root increases.",
-     "ok": false,
-     "y": "Got the direction wrong. A square root graph rises from its start."
-    },
     {
      "t": "$y \\ge 0$",
      "fb": "The graph is shifted down.",
@@ -6274,15 +6268,21 @@ window.UNITS.t2={
      "y": "Used the range of $\\sqrt{x}$ and forgot the shift down."
     },
     {
-     "t": "$y \\ge -2$",
-     "fb": "The smallest value of $\\sqrt x$ is $0$.",
-     "ok": true
+     "t": "$y \\le -2$",
+     "fb": "The root increases.",
+     "ok": false,
+     "y": "Got the direction wrong. A square root graph rises from its start."
     },
     {
      "t": "All real $y$",
      "fb": "It starts at $-2$.",
      "ok": false,
      "y": "A root graph cannot go below its starting height."
+    },
+    {
+     "t": "$y \\ge -2$",
+     "fb": "The smallest value of $\\sqrt x$ is $0$.",
+     "ok": true
     }
    ],
    "sol": [
@@ -6320,16 +6320,15 @@ window.UNITS.t2={
    "calc": true
   },
   {
-   "id": "t2-s-m5",
+   "id": "t2-a-s-m5",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which relation has an inverse that is a function?",
    "opts": [
     {
-     "t": "$y = |x - 1|$",
-     "fb": "It fails the horizontal test.",
-     "ok": false,
-     "y": "The absolute value graph is a V, so most heights are reached twice."
+     "t": "$y = 3x + 1$",
+     "fb": "It passes the horizontal line test.",
+     "ok": true
     },
     {
      "t": "$y = 7$",
@@ -6338,9 +6337,10 @@ window.UNITS.t2={
      "y": "A horizontal line lies along $y = 7$, so every input shares one output."
     },
     {
-     "t": "$y = 3x + 1$",
-     "fb": "It passes the horizontal line test.",
-     "ok": true
+     "t": "$y = |x - 1|$",
+     "fb": "It fails the horizontal test.",
+     "ok": false,
+     "y": "The absolute value graph is a V, so most heights are reached twice."
     },
     {
      "t": "$y = x^2$",
@@ -6380,7 +6380,7 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-m6",
+   "id": "t2-a-s-m6",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "$f(x) = \\dfrac{x}{4} - 1$. What is $f^{-1}(x)$?",
@@ -6392,15 +6392,15 @@ window.UNITS.t2={
      "y": "Multiplied $x$ by $4$ but not the $1$."
     },
     {
+     "t": "$4x + 4$",
+     "fb": "Swap: $x = \\tfrac y4 - 1$, so $y = 4(x + 1)$.",
+     "ok": true
+    },
+    {
      "t": "$\\dfrac{4}{x} + 1$",
      "fb": "That takes a reciprocal.",
      "ok": false,
      "y": "Read $f^{-1}$ as a reciprocal."
-    },
-    {
-     "t": "$4x + 4$",
-     "fb": "Swap: $x = \\tfrac y4 - 1$, so $y = 4(x + 1)$.",
-     "ok": true
     },
     {
      "t": "$4x - 1$",
@@ -6440,22 +6440,11 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-m7",
+   "id": "t2-a-s-m7",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "$f(x) = 2x$ and $g(x) = x - 3$. What is $f(g(5))$?",
    "opts": [
-    {
-     "t": "$4$",
-     "fb": "$g(5) = 2$, then $f(2) = 4$.",
-     "ok": true
-    },
-    {
-     "t": "$20$",
-     "fb": "This multiplies.",
-     "ok": false,
-     "y": "Multiplied $f(5) = 10$ by $g(5) = 2$."
-    },
     {
      "t": "$12$",
      "fb": "This adds.",
@@ -6463,10 +6452,21 @@ window.UNITS.t2={
      "y": "Added $f(5) = 10$ and $g(5) = 2$."
     },
     {
+     "t": "$4$",
+     "fb": "$g(5) = 2$, then $f(2) = 4$.",
+     "ok": true
+    },
+    {
      "t": "$7$",
      "fb": "This is $g(f(5))$.",
      "ok": false,
      "y": "Applied $f$ first, which gives $g(f(5))$."
+    },
+    {
+     "t": "$20$",
+     "fb": "This multiplies.",
+     "ok": false,
+     "y": "Multiplied $f(5) = 10$ by $g(5) = 2$."
     }
    ],
    "sol": [
@@ -6500,7 +6500,7 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-f1",
+   "id": "t2-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Rational exponents",
@@ -6613,7 +6613,7 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-f2",
+   "id": "t2-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Radicals",
@@ -6702,7 +6702,7 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-f3",
+   "id": "t2-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "A transformed root",
@@ -6781,7 +6781,7 @@ window.UNITS.t2={
    "calc": true
   },
   {
-   "id": "t2-s-f4",
+   "id": "t2-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "A radical equation",
@@ -6836,7 +6836,7 @@ window.UNITS.t2={
    "calc": true
   },
   {
-   "id": "t2-s-f5",
+   "id": "t2-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "An inverse",
@@ -6919,7 +6919,7 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-f6",
+   "id": "t2-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Root inequality",
@@ -6975,7 +6975,7 @@ window.UNITS.t2={
    "calc": true
   },
   {
-   "id": "t2-s-f7",
+   "id": "t2-a-s-f7",
    "type": "frq",
    "level": "Multistage",
    "title": "A cube root function",
@@ -7096,7 +7096,7 @@ window.UNITS.t2={
    "calc": false
   },
   {
-   "id": "t2-s-f8",
+   "id": "t2-a-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "A skid length",
@@ -7198,6 +7198,1285 @@ window.UNITS.t2={
       }
      ],
      "ans": "Multiplied by $\\sqrt2$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    8,
+    15
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "t2-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which root has the same value as $\\sqrt[3]{27}$?",
+   "opts": [
+    {
+     "t": "$\\sqrt{27}$",
+     "fb": "Compare it with $\\sqrt{25}$.",
+     "ok": false,
+     "y": "Treated all roots of $27$ alike. $\\sqrt{27}$ is a little more than $5$."
+    },
+    {
+     "t": "$\\sqrt[4]{27}$",
+     "fb": "Which number to the power $4$ would be $27$?",
+     "ok": false,
+     "y": "Kept the $27$ and changed only the index. $3^4$ is $81$."
+    },
+    {
+     "t": "$\\sqrt[6]{81}$",
+     "fb": "What is $3^6$?",
+     "ok": false,
+     "y": "The number is right for a fourth root, but the index is $6$."
+    },
+    {
+     "t": "$\\sqrt[4]{81}$",
+     "fb": "$3^4 = 81$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Find the value of the first root. Then look for the option where that value, raised to the index, gives the number inside."
+    },
+    {
+     "w": "$\\sqrt[3]{27} = 3$",
+     "r": "Use $3^3 = 27$.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$n = 3$, $a = 27$, $b = 3$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "w": "$\\sqrt[4]{81} = 3$",
+     "r": "Use $3^4 = 81$.",
+     "rules": [
+      [
+       "Meaning of an nth root",
+       "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+       "$n = 4$, $a = 81$, $b = 3$"
+      ]
+     ],
+     "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+    },
+    {
+     "k": "$81 = 27 \\times 3$, and one more factor of $3$ needs an index that is one greater."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which expression is equal to $\\dfrac19$?",
+   "opts": [
+    {
+     "t": "$-27^{2/3}$",
+     "fb": "What does a negative exponent mean?",
+     "ok": false,
+     "y": "A negative exponent does not give a negative number. This is $-9$."
+    },
+    {
+     "t": "$27^{-2/3}$",
+     "fb": "$27^{2/3} = 9$, and the minus sign takes the reciprocal.",
+     "ok": true
+    },
+    {
+     "t": "$27^{-1/3}$",
+     "fb": "Look at the top number of the exponent.",
+     "ok": false,
+     "y": "Took the cube root and the reciprocal, but did not square. This is $\\tfrac13$."
+    },
+    {
+     "t": "$27^{2/3}$",
+     "fb": "Is the value more or less than $1$?",
+     "ok": false,
+     "y": "Left out the reciprocal. This is $9$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The answer is a small positive number, so expect a negative exponent. Then match the $9$."
+    },
+    {
+     "w": "$27^{-2/3} = \\dfrac{1}{27^{2/3}}$",
+     "r": "Move the power to the bottom of a fraction.",
+     "rules": [
+      [
+       "Negative exponent",
+       "$a^{-n} = \\dfrac{1}{a^n}$",
+       "$a = 27$, $n = \\tfrac23$"
+      ]
+     ],
+     "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+    },
+    {
+     "w": "$= \\dfrac{1}{\\left(\\sqrt[3]{27}\\right)^2} = \\dfrac{1}{3^2} = \\dfrac19$",
+     "r": "Take the cube root, then square.",
+     "rules": [
+      [
+       "Rational exponent",
+       "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+       "$a = 27$, $m = 2$, $n = 3$"
+      ]
+     ],
+     "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+    },
+    {
+     "k": "In powers of $3$: $\\left(3^3\\right)^{-2/3} = 3^{-2}$, which is $\\tfrac19$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-m3",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "If $\\sqrt{k} + \\sqrt{12} = 5\\sqrt3$, what is $k$?",
+   "opts": [
+    {
+     "t": "$9$",
+     "fb": "The $\\sqrt3$ is part of what is left.",
+     "ok": false,
+     "y": "Found that $3$ is needed in front of $\\sqrt3$, but squared only the $3$."
+    },
+    {
+     "t": "$63$",
+     "fb": "Roots cannot be added under one root sign.",
+     "ok": false,
+     "y": "Used $75 - 12$, but $\\sqrt{a} + \\sqrt{b}$ is not $\\sqrt{a + b}$."
+    },
+    {
+     "t": "$27$",
+     "fb": "$3\\sqrt3 + 2\\sqrt3 = 5\\sqrt3$.",
+     "ok": true
+    },
+    {
+     "t": "$3$",
+     "fb": "Which root has the value $3\\sqrt3$?",
+     "ok": false,
+     "y": "Stopped at the number in front of $\\sqrt3$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Write $\\sqrt{12}$ with a $\\sqrt3$ in it. Then see how many more $\\sqrt3$ are needed to make five."
+    },
+    {
+     "w": "$\\sqrt{12} = \\sqrt{4} \\cdot \\sqrt{3} = 2\\sqrt3$",
+     "r": "Take the square factor out.",
+     "rules": [
+      [
+       "Product of roots",
+       "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+       "$12 = 4 \\times 3$"
+      ]
+     ],
+     "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+    },
+    {
+     "w": "$\\sqrt{k} = 5\\sqrt3 - 2\\sqrt3 = 3\\sqrt3$",
+     "r": "Subtract the like radicals.",
+     "rules": [
+      [
+       "Like radicals",
+       "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+       "$5 - 2 = 3$"
+      ]
+     ],
+     "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+    },
+    {
+     "w": "$k = \\left(3\\sqrt3\\right)^2 = 9 \\times 3 = 27$",
+     "r": "Square both sides.",
+     "rules": [
+      [
+       "Squaring both sides",
+       "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+       "$A = \\sqrt{k}$, $B = 3\\sqrt3$"
+      ]
+     ],
+     "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+    },
+    {
+     "k": "As decimals, the two terms are about $5.196$ and $3.464$. Their sum, $8.660$, is $5\\sqrt3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which function has the domain $x \\ge -3$ and the range $y \\ge 1$?",
+   "opts": [
+    {
+     "t": "$y = \\sqrt{x + 1} - 3$",
+     "fb": "Which number belongs inside the root?",
+     "ok": false,
+     "y": "Swapped the two numbers. This has domain $x \\ge -1$ and range $y \\ge -3$."
+    },
+    {
+     "t": "$y = \\sqrt{x - 3} + 1$",
+     "fb": "For which $x$ is the inside $0$?",
+     "ok": false,
+     "y": "The range is right, but this starts at $x = 3$. The sign inside is the opposite."
+    },
+    {
+     "t": "$y = -\\sqrt{x + 3} + 1$",
+     "fb": "Which way does the curve go from its start?",
+     "ok": false,
+     "y": "The start is right, but the minus sign sends the curve down, so $y \\le 1$."
+    },
+    {
+     "t": "$y = \\sqrt{x + 3} + 1$",
+     "fb": "The curve starts at $(-3, 1)$ and goes up.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Both inequalities start at an end value. Together these two values are the starting point of the curve."
+    },
+    {
+     "w": "Starting point $(-3, 1)$",
+     "r": "Take the least $x$ and the least $y$.",
+     "rules": [
+      [
+       "Square root graph",
+       "$y = a\\sqrt{x - h} + k$ starts at $(h, k)$",
+       "$h = -3$, $k = 1$"
+      ]
+     ],
+     "y": "The root is smallest, $0$, when $x = h$, and there the value of $y$ is $k$."
+    },
+    {
+     "w": "$y = \\sqrt{x + 3} + 1$",
+     "r": "Use a positive root, because $y$ goes up from $1$."
+    },
+    {
+     "f": "[[plot -5 8 -2 6 | root 1,-3,1 | pt -3,1 s (−3, 1)]]",
+     "c": ""
+    },
+    {
+     "k": "The input $1$ gives $\\sqrt4 + 1 = 3$, which is above $1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "t2-b-s-m5",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The inverse of $f(x) = x^2$ is not a function. Which change makes the inverse a function?",
+   "opts": [
+    {
+     "t": "Use only $x \\ge -2$",
+     "fb": "Are there still two inputs with the same height?",
+     "ok": false,
+     "y": "The inputs $-1$ and $1$ are both still allowed, and both give $1$."
+    },
+    {
+     "t": "Use only $x \\ge 0$",
+     "fb": "Then each height is reached only once.",
+     "ok": true
+    },
+    {
+     "t": "Use $f(x) = x^2 + 3$",
+     "fb": "Does moving the graph up change its shape?",
+     "ok": false,
+     "y": "Moved the graph, but a horizontal line can still meet it twice."
+    },
+    {
+     "t": "Use $f(x) = -x^2$",
+     "fb": "Does turning the graph over change its shape?",
+     "ok": false,
+     "y": "Reflected the graph, but a horizontal line can still meet it twice."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The trouble is that two inputs share one output. Look for the change that removes one input from every pair."
+    },
+    {
+     "f": "[[plot -3 3 -1 6 | fn x^2 ; 0 3 | fd x^2 ; -3 0 | dash 0,4 | pt 2,4 se (2, 4)]]",
+     "c": "On x ≥ 0 (solid), a horizontal line meets the graph once."
+    },
+    {
+     "w": "$x \\ge 0$ keeps only one half of the parabola",
+     "r": "Test the half with a horizontal line.",
+     "rules": [
+      [
+       "Horizontal line test",
+       "the inverse is a function if no horizontal line meets the graph twice",
+       "each line meets the half $x \\ge 0$ at most once"
+      ]
+     ],
+     "y": "A horizontal line is one output. Meeting the graph twice would mean the inverse gives two answers."
+    },
+    {
+     "k": "On this half the inverse is $y = \\sqrt{x}$, which gives one output for each input."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "The inverse of $f$ is $f^{-1}(x) = 3x - 12$. What is $f(x)$?",
+   "opts": [
+    {
+     "t": "$\\dfrac{x}{3} + 4$",
+     "fb": "Swapping and solving gives $\\dfrac{x + 12}{3}$.",
+     "ok": true
+    },
+    {
+     "t": "$\\dfrac{x}{3} + 12$",
+     "fb": "The $12$ is divided by $3$ as well.",
+     "ok": false,
+     "y": "Divided only the $x$ by $3$."
+    },
+    {
+     "t": "$\\dfrac{1}{3x - 12}$",
+     "fb": "$f^{-1}$ does not mean $1$ over $f$.",
+     "ok": false,
+     "y": "Took the reciprocal, but the $-1$ here is not an exponent."
+    },
+    {
+     "t": "$\\dfrac{x}{3} - 4$",
+     "fb": "What undoes subtracting $12$?",
+     "ok": false,
+     "y": "Kept the minus sign. Adding undoes subtracting."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Undoing the inverse brings back $f$, so use the usual method: swap the letters and solve."
+    },
+    {
+     "w": "$x = 3y - 12$",
+     "r": "Swap $x$ and $y$.",
+     "rules": [
+      [
+       "Inverse points",
+       "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+       "the input and output change places"
+      ]
+     ],
+     "y": "The inverse runs the function backwards, so what went in now comes out."
+    },
+    {
+     "w": "$y = \\dfrac{x + 12}{3} = \\dfrac{x}{3} + 4$",
+     "r": "Add $12$, then divide every term by $3$.",
+     "rules": [
+      [
+       "Splitting a fraction",
+       "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+       "$p = x$, $q = 12$, $r = 3$"
+      ]
+     ],
+     "y": "Dividing a sum by a number divides each part of the sum by it."
+    },
+    {
+     "k": "$f(6) = 6$ from this rule, and $f^{-1}(6) = 18 - 12 = 6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "$f(x) = 2x$, and $f(g(x)) = 2x + 6$. What is $g(x)$?",
+   "opts": [
+    {
+     "t": "$x + 6$",
+     "fb": "Work out $f(x + 6)$.",
+     "ok": false,
+     "y": "Expected $f$ to double only the $x$. It doubles the $6$ too and gives $12$."
+    },
+    {
+     "t": "$6$",
+     "fb": "Work out $f(6)$.",
+     "ok": false,
+     "y": "Subtracted $f(x)$ from the result, but $g$ is inside $f$, not added to it."
+    },
+    {
+     "t": "$x + 3$",
+     "fb": "$2(x + 3) = 2x + 6$.",
+     "ok": true
+    },
+    {
+     "t": "$2x + 6$",
+     "fb": "Work out $f(2x + 6)$.",
+     "ok": false,
+     "y": "Gave the result of the whole composition, not the inside function."
+    }
+   ],
+   "sol": [
+    {
+     "p": "$g$ works first and $f$ then doubles its output. So the output of $g$ is half of the result."
+    },
+    {
+     "w": "$2 \\cdot g(x) = 2x + 6$",
+     "r": "Put $g(x)$ into $f$.",
+     "rules": [
+      [
+       "Composite function",
+       "$(f \\circ g)(x) = f(g(x))$",
+       "the inside function is $g$"
+      ]
+     ],
+     "y": "The inside function runs first, and its output becomes the input of the outside one."
+    },
+    {
+     "w": "$g(x) = x + 3$",
+     "r": "Divide both sides by $2$."
+    },
+    {
+     "k": "With $x = 1$: $g$ gives $4$, then $f$ gives $8$, and $2 + 6 = 8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    15
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Powers of ten and two letters",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Evaluate $1000^{4/3} \\cdot 100^{-1/2}$.",
+     "sol": [
+      {
+       "p": "Both bases are powers of $10$, so each root is easy. Do the roots before the powers."
+      },
+      {
+       "w": "$1000^{4/3} = \\left(\\sqrt[3]{1000}\\right)^4 = 10^4$",
+       "r": "Take the cube root, then raise it to the power $4$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 1000$, $m = 4$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "w": "$100^{-1/2} = \\dfrac{1}{\\sqrt{100}} = \\dfrac{1}{10}$",
+       "r": "Take the reciprocal of the square root.",
+       "m": "M1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 100$, $n = \\tfrac12$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "w": "$10^4 \\times \\dfrac{1}{10} = 1000$",
+       "r": "Multiply the two values.",
+       "m": "A1"
+      },
+      {
+       "k": "With exponents of $10$ only: $4 - 1 = 3$, and $10^3$ is the answer."
+      }
+     ],
+     "ans": "$1000$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{\\left(x^{1/2}\\,y^{2/3}\\right)^6}{x\\,y^5}$, with $x, y > 0$. Use no negative exponents.",
+     "sol": [
+      {
+       "p": "The power $6$ clears both fractions in the exponents. After that, divide one letter at a time."
+      },
+      {
+       "w": "$\\left(x^{1/2}\\,y^{2/3}\\right)^6 = x^3 y^4$",
+       "r": "Multiply each exponent by $6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$n = 6$"
+        ],
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$\\tfrac12 \\times 6 = 3$ and $\\tfrac23 \\times 6 = 4$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\n$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "w": "$\\dfrac{x^3 y^4}{x\\,y^5} = x^{3-1}\\,y^{4-5} = x^2 y^{-1}$",
+       "r": "Subtract the exponents for each letter.",
+       "m": "A1",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "$3 - 1 = 2$ for $x$, and $4 - 5 = -1$ for $y$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
+      },
+      {
+       "w": "$\\dfrac{x^2}{y}$",
+       "r": "Write the negative exponent as a division.",
+       "m": "A1",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = y$, $n = 1$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "With $x = 1$ and $y = 8$ the top is $4^6 = 4096$ and the bottom is $32\\,768$, which gives $\\tfrac18$."
+      }
+     ],
+     "ans": "$\\dfrac{x^2}{y}$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Brackets and a rectangle",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Expand and simplify $\\left(2\\sqrt3 + \\sqrt5\\right)\\left(\\sqrt3 - \\sqrt5\\right)$.",
+     "sol": [
+      {
+       "p": "Treat the roots like letters: there are four products. Two of them turn into whole numbers."
+      },
+      {
+       "w": "$2\\sqrt3\\sqrt3 - 2\\sqrt3\\sqrt5 + \\sqrt5\\sqrt3 - \\sqrt5\\sqrt5$",
+       "r": "Multiply each term by each term.",
+       "m": "M1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2\\sqrt3$ and then $\\sqrt5$ multiply the second bracket"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$= 6 - 2\\sqrt{15} + \\sqrt{15} - 5$",
+       "r": "Work out each product.",
+       "m": "A1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt3 \\cdot \\sqrt5 = \\sqrt{15}$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "w": "$= 1 - \\sqrt{15}$",
+       "r": "Combine the whole numbers and the like radicals.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like radicals",
+         "$p\\sqrt[n]{a} + q\\sqrt[n]{a} = (p + q)\\sqrt[n]{a}$",
+         "$-2 + 1 = -1$"
+        ]
+       ],
+       "y": "The root is the thing being counted: $2$ of them and $7$ more make $9$ of them."
+      },
+      {
+       "k": "The brackets are about $5.700$ and $-0.504$, so the product is near $-2.873$. The answer has the same value."
+      }
+     ],
+     "ans": "$1 - \\sqrt{15}$"
+    },
+    {
+     "label": "b",
+     "marks": 4,
+     "text": "A rectangle has an area of $22$ cm$^2$ and a width of $\\left(4 + \\sqrt5\\right)$ cm. Find its length with no root in a denominator.\n\n[[geo auto 210 210 | poly 0,0 3.53,0 3.53,6.24 0,6.24 | side 3.53,0 0,0 length | side 3.53,6.24 3.53,0 4 + √5 | name 1.76,3.1 22 cm²]]",
+     "sol": [
+      {
+       "p": "Length is area over width, which puts a root on the bottom. The conjugate removes it."
+      },
+      {
+       "w": "$\\dfrac{22}{4 + \\sqrt5}$",
+       "r": "Divide the area by the width.",
+       "m": "M1",
+       "rules": [
+        [
+         "Area of a rectangle",
+         "$A = lw$",
+         "$A = 22$, $w = 4 + \\sqrt5$"
+        ]
+       ],
+       "y": "The unit squares fit in $w$ rows of $l$ squares each."
+      },
+      {
+       "w": "$= \\dfrac{22}{4 + \\sqrt5} \\cdot \\dfrac{4 - \\sqrt5}{4 - \\sqrt5}$",
+       "r": "Multiply top and bottom by the conjugate, $4 - \\sqrt5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$= \\dfrac{22\\left(4 - \\sqrt5\\right)}{16 - 5} = \\dfrac{22\\left(4 - \\sqrt5\\right)}{11}$",
+       "r": "Multiply out the bottom. The roots cancel.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 4$, $b = \\sqrt5$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$= 8 - 2\\sqrt5$ cm",
+       "r": "Divide $22$ by $11$ and expand.",
+       "m": "A1"
+      },
+      {
+       "k": "Multiply back: $\\left(8 - 2\\sqrt5\\right)\\left(4 + \\sqrt5\\right)$. The terms with $\\sqrt5$ cancel, and $32 - 10$ is $22$."
+      }
+     ],
+     "ans": "$8 - 2\\sqrt5$ cm"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A moved cube root",
+   "stem": "$g(x) = \\sqrt[3]{x + 1} - 2$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Describe the transformations that take the graph of $y = \\sqrt[3]{x}$ to the graph of $g$.",
+     "sol": [
+      {
+       "p": "One number is inside the root and one is outside. Inside moves sideways, outside moves up or down."
+      },
+      {
+       "w": "$1$ unit left",
+       "r": "Read the $+1$ inside the root. It works the opposite way.",
+       "m": "A1",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "$h = -1$"
+        ]
+       ],
+       "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+      },
+      {
+       "w": "$2$ units down",
+       "r": "Read the $-2$ outside the root.",
+       "m": "A1",
+       "rules": [
+        [
+         "Transformations",
+         "$y = a\\,f(b(x - h)) + k$",
+         "$k = -2$"
+        ]
+       ],
+       "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
+      },
+      {
+       "k": "The center point $(0, 0)$ should move to $(-1, -2)$, and $\\sqrt[3]{-1 + 1} - 2 = -2$."
+      }
+     ],
+     "ans": "$1$ left and $2$ down"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Sketch $g$.\n\n[[plot -10 9 -6 3 | grid]]",
+     "sol": [
+      {
+       "p": "Choose inputs that make $x + 1$ a perfect cube, so that the heights are whole numbers."
+      },
+      {
+       "w": "$(-9, -4)$, $(-2, -3)$, $(-1, -2)$, $(0, -1)$, $(7, 0)$",
+       "r": "Use $x + 1 = -8, -1, 0, 1, 8$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "the cube roots are $-2, -1, 0, 1, 2$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "w": "[[plot -10 9 -6 3 | grid | root 1,-1,-2,3 | pt -9,-4 s (−9, −4) | pt -1,-2 se (−1, −2) | pt 7,0 n (7, 0)]]",
+       "r": "Join the points. The curve is steepest at $(-1, -2)$.",
+       "m": "A1"
+      },
+      {
+       "k": "The two sides match by a half turn about $(-1, -2)$, as they do for $y = \\sqrt[3]{x}$ about the origin."
+      }
+     ],
+     "ans": "Curve through $(-9, -4)$, $(-1, -2)$ and $(7, 0)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7,
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "t2-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Isolate the root",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve $x - \\sqrt{x + 7} = 5$.",
+     "sol": [
+      {
+       "p": "Squaring now would not remove the root. Get the root alone first, and test the answers at the end."
+      },
+      {
+       "w": "$x - 5 = \\sqrt{x + 7}$",
+       "r": "Subtract $5$ and add the root to both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - 10x + 25 = x + 7$",
+       "r": "Square both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = x - 5$, $B = \\sqrt{x + 7}$"
+        ],
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = x$, $b = 5$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them.\nThe bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "w": "$x^2 - 11x + 18 = 0$, so $x = 9$ or $x = 2$",
+       "r": "Collect the terms and factor: $(x - 9)(x - 2) = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -9$, $q = -2$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "w": "$x = 9$ only",
+       "r": "Test both. $2 - \\sqrt9 = -1$ is not $5$, so reject $x = 2$.",
+       "m": "R1"
+      },
+      {
+       "k": "$x = 9$ makes the root exactly $4$, and $9 - 4$ is the $5$ that is needed."
+      }
+     ],
+     "ans": "$x = 9$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10
+   ],
+   "calc": true
+  },
+  {
+   "id": "t2-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A falling line and its inverse",
+   "stem": "$f(x) = 8 - 2x$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $f^{-1}(x)$.",
+     "sol": [
+      {
+       "p": "Swap the letters. Then get $y$ alone, watching the minus sign in front of $2y$."
+      },
+      {
+       "w": "$x = 8 - 2y$",
+       "r": "Swap $x$ and $y$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         "the input and output change places"
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "w": "$2y = 8 - x$, so $f^{-1}(x) = \\dfrac{8 - x}{2}$",
+       "r": "Add $2y$, subtract $x$, then divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "k": "One pair is enough to see it: $f$ takes $1$ to $6$, and the inverse takes $6$ back to $1$."
+      }
+     ],
+     "ans": "$f^{-1}(x) = \\dfrac{8 - x}{2}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Sketch $f(x) = 8 - 2x$ and its inverse on the same axes.\n\n[[plot -2 10 -2 10 | grid]]",
+     "sol": [
+      {
+       "p": "You do not need the rule of the inverse to draw it. Swap the coordinates of two points on $f$."
+      },
+      {
+       "w": "$(0, 8)$ and $(4, 0)$ on $f$ give $(8, 0)$ and $(0, 4)$ on $f^{-1}$",
+       "r": "Find the intercepts of $f$ and swap them.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         "$(0, 8)$ gives $(8, 0)$, and $(4, 0)$ gives $(0, 4)$"
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "w": "[[plot -2 10 -2 10 | grid | line -2,8 | line -0.5,4 | dash 1,0 | pt 0,8 e (0, 8) | pt 8,0 ne (8, 0) | pt 4,0 sw (4, 0) | pt 0,4 w (0, 4) | name 1.7,6 f | name 6.4,1.7 f⁻¹ | name 8,9 y = x]]",
+       "r": "Draw both lines. They are mirror images in $y = x$.",
+       "m": "A1"
+      },
+      {
+       "k": "They cross at $x = 8 - 2x$, which is $x = \\tfrac83$, and that point is on the line $y = x$."
+      }
+     ],
+     "ans": "Lines $y = 8 - 2x$ and $y = \\dfrac{8 - x}{2}$, mirror images in $y = x$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    13,
+    14
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Keep the domain in mind",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $3 - \\sqrt{x + 1} > 0$.",
+     "sol": [
+      {
+       "p": "Get the root on its own side. The root also needs its inside to be at least zero, which gives a second limit."
+      },
+      {
+       "w": "$\\sqrt{x + 1} < 3$",
+       "r": "Add the root to both sides.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "$c = \\sqrt{x + 1}$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$x + 1 < 9$, so $x < 8$",
+       "r": "Square both sides. Both are at least $0$, so the order stays.",
+       "m": "A1",
+       "rules": [
+        [
+         "Roots keep order",
+         "if $0 \\le a < b$, then $\\sqrt{a} < \\sqrt{b}$",
+         "$a = x + 1$, $b = 9$"
+        ]
+       ],
+       "y": "A square with more area has a longer side."
+      },
+      {
+       "w": "$-1 \\le x < 8$",
+       "r": "Add the limit from the domain, $x + 1 \\ge 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Even root domain",
+         "an even root needs $\\text{radicand} \\ge 0$",
+         "the radicand is $x + 1$"
+        ]
+       ],
+       "y": "No real number has a negative square or fourth power, so there is no real even root of a negative number."
+      },
+      {
+       "f": "[[nl -4 10 | [-1,8)]]",
+       "c": ""
+      },
+      {
+       "k": "$x = 3$ gives $3 - 2 = 1 > 0$, while $x = 8$ gives exactly $0$ and is left out."
+      }
+     ],
+     "ans": "$-1 \\le x < 8$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    10,
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "t2-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A cubic and its inverse",
+   "stem": "$f(x) = (x + 2)^3 - 1$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $f(0)$ and $f(-3)$.",
+     "sol": [
+      {
+       "p": "Work inside the bracket first. A negative number stays negative when it is cubed."
+      },
+      {
+       "w": "$f(0) = 2^3 - 1 = 7$",
+       "r": "Put in $x = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Function notation",
+         "$f(a)$ is the output when the input is $a$",
+         "the input is $0$"
+        ]
+       ],
+       "y": "The brackets name what goes into the rule."
+      },
+      {
+       "w": "$f(-3) = (-1)^3 - 1 = -2$",
+       "r": "Put in $x = -3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "the exponent $3$ is odd"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "k": "The graph rises from left to right, and $-2$ at $x = -3$ is lower than $7$ at $x = 0$."
+      }
+     ],
+     "ans": "$7$ and $-2$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find $f^{-1}(x)$.",
+     "sol": [
+      {
+       "p": "Swap the letters, then undo the steps from the outside in: the $-1$, the cube, the $+2$."
+      },
+      {
+       "w": "$x = (y + 2)^3 - 1$",
+       "r": "Swap $x$ and $y$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         "the input and output change places"
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "w": "$\\sqrt[3]{x + 1} = y + 2$",
+       "r": "Add $1$ to both sides, then take the cube root.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cubing both sides",
+         "$A = B$ exactly when $A^3 = B^3$",
+         "read backwards, with $B = y + 2$"
+        ]
+       ],
+       "y": "Each number has only one cube, and cubing keeps the sign, so no false answers appear."
+      },
+      {
+       "w": "$f^{-1}(x) = \\sqrt[3]{x + 1} - 2$",
+       "r": "Subtract $2$.",
+       "m": "A1"
+      },
+      {
+       "k": "The input $1$ goes to $27 - 1 = 26$, and the inverse brings $26$ back to $3 - 2 = 1$."
+      }
+     ],
+     "ans": "$f^{-1}(x) = \\sqrt[3]{x + 1} - 2$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Use $f(0) = 7$ to write down $f^{-1}(7)$. Then find $f^{-1}(-9)$.",
+     "sol": [
+      {
+       "p": "The inverse runs backwards, so a known value of $f$ needs no new work. The second value comes from the rule."
+      },
+      {
+       "w": "$f^{-1}(7) = 0$",
+       "r": "Swap the input and the output.",
+       "m": "A1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         "$(0, 7)$ is on $f$"
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "w": "$f^{-1}(-9) = \\sqrt[3]{-9 + 1} - 2 = -2 - 2 = -4$",
+       "r": "Put $-9$ into the inverse.",
+       "m": "A1",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$(-2)^3 = -8$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Send $-4$ forward through $f$: $(-2)^3 - 1$ is $-9$, where we started."
+      }
+     ],
+     "ans": "$0$ and $-4$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    1,
+    9,
+    13
+   ],
+   "calc": false
+  },
+  {
+   "id": "t2-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "How far can you see?",
+   "stem": "From a height of $h$ meters above the sea, the distance to the horizon is about $d = \\sqrt{13h}$ kilometers.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $d$ when $h = 52$.",
+     "sol": [
+      {
+       "p": "$52$ is a multiple of $13$, so expect a perfect square under the root."
+      },
+      {
+       "w": "$d = \\sqrt{13 \\times 52} = \\sqrt{13 \\times 13 \\times 4}$",
+       "r": "Put in $h = 52$ and look for square factors.",
+       "m": "M1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$13^2$ and $4$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "w": "$= 13 \\times 2 = 26$ km",
+       "r": "Take both roots.",
+       "m": "A1"
+      },
+      {
+       "k": "$d$ is half of $h$ here, and $13$ is half of $26$: $26^2 = 13 \\times 52$, both $676$."
+      }
+     ],
+     "ans": "$26$ km"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find $h$ when $d = 39$.",
+     "sol": [
+      {
+       "p": "Now the unknown is under the root, so square both sides to reach it."
+      },
+      {
+       "w": "$39 = \\sqrt{13h}$",
+       "r": "Put in $d = 39$.",
+       "m": "M1"
+      },
+      {
+       "w": "$1521 = 13h$",
+       "r": "Square both sides.",
+       "m": "A1",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = 39$, $B = \\sqrt{13h}$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+      },
+      {
+       "w": "$h = 117$ m",
+       "r": "Divide by $13$.",
+       "m": "A1"
+      },
+      {
+       "k": "$13 \\times 117 = 1521$, and its root is $39$."
+      }
+     ],
+     "ans": "$117$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "A balloon is $h(t) = 2t$ meters high after $t$ seconds. Write $d$ in terms of $t$, and explain how $d$ changes when $t$ becomes $4$ times as large.",
+     "sol": [
+      {
+       "p": "The height goes into the formula for $d$, so one function sits inside the other."
+      },
+      {
+       "w": "$d(h(t)) = \\sqrt{13 \\times 2t} = \\sqrt{26t}$",
+       "r": "Replace $h$ with $2t$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Composite function",
+         "$(f \\circ g)(x) = f(g(x))$",
+         "the inside function is $h(t) = 2t$"
+        ]
+       ],
+       "y": "The inside function runs first, and its output becomes the input of the outside one."
+      },
+      {
+       "w": "$\\sqrt{26 \\times 4t} = 2\\sqrt{26t}$, so $d$ is doubled",
+       "r": "Take the factor $4$ out of the root.",
+       "m": "R1",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$\\sqrt4 = 2$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+      },
+      {
+       "k": "At $t = 26$ the distance is $26$ km, and at $t = 104$ it is $\\sqrt{2704} = 52$ km."
+      }
+     ],
+     "ans": "$d = \\sqrt{26t}$; it is doubled"
     }
    ],
    "marks": 7,

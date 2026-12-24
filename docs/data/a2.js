@@ -8234,7 +8234,7 @@ window.UNITS.a2={
  ],
  "set": [
   {
-   "id": "a2-s-m1",
+   "id": "a2-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "The graph of a polynomial goes up on the left and down on the right. Which could be its leading term?",
@@ -8310,11 +8310,17 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m2",
+   "id": "a2-a-s-m2",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Which is a factor of $8x^3 + 125$?",
    "opts": [
+    {
+     "t": "$4x^2 - 20x + 25$",
+     "fb": "This is $(2x - 5)^2$. The middle term should be $ab$.",
+     "ok": false,
+     "y": "Used a perfect square in place of the cube pattern."
+    },
     {
      "t": "$2x - 5$",
      "fb": "The first factor of a **sum** of cubes is $2x + 5$.",
@@ -8325,12 +8331,6 @@ window.UNITS.a2={
      "t": "$4x^2 - 10x + 25$",
      "fb": "$a = 2x$ and $b = 5$, so the pattern gives $a^2 - ab + b^2$.",
      "ok": true
-    },
-    {
-     "t": "$4x^2 - 20x + 25$",
-     "fb": "This is $(2x - 5)^2$. The middle term should be $ab$.",
-     "ok": false,
-     "y": "Used a perfect square in place of the cube pattern."
     },
     {
      "t": "$4x^2 + 10x + 25$",
@@ -8378,7 +8378,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m3",
+   "id": "a2-a-s-m3",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "$f(x) = -(x + 2)(x - 1)^2$. What does the graph do at $x = 1$?",
@@ -8395,16 +8395,16 @@ window.UNITS.a2={
      "ok": true
     },
     {
-     "t": "It touches the $x$-axis from above",
-     "fb": "Near $x = 1$, $f(x)$ is negative.",
-     "ok": false,
-     "y": "Missed the minus sign in front of the whole expression."
-    },
-    {
      "t": "It crosses from negative to positive",
      "fb": "A squared factor does not change sign.",
      "ok": false,
      "y": "Treated a double zero as a single one going up."
+    },
+    {
+     "t": "It touches the $x$-axis from above",
+     "fb": "Near $x = 1$, $f(x)$ is negative.",
+     "ok": false,
+     "y": "Missed the minus sign in front of the whole expression."
     }
    ],
    "sol": [
@@ -8446,16 +8446,16 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m4",
+   "id": "a2-a-s-m4",
    "type": "mcq",
    "kind": "Definition",
    "stem": "A quartic has turning points $(-2, 3)$, $(0, -1)$ and $(3, 8)$, and both ends go down. What is its greatest value?",
    "opts": [
     {
-     "t": "$3$",
-     "fb": "This is a local maximum, but $8$ is higher.",
+     "t": "$-1$",
+     "fb": "This is a local minimum.",
      "ok": false,
-     "y": "Took the first peak without comparing."
+     "y": "Chose the dip instead of a peak."
     },
     {
      "t": "$8$",
@@ -8469,10 +8469,10 @@ window.UNITS.a2={
      "y": "Confused a graph that falls at both ends with one that rises."
     },
     {
-     "t": "$-1$",
-     "fb": "This is a local minimum.",
+     "t": "$3$",
+     "fb": "This is a local maximum, but $8$ is higher.",
      "ok": false,
-     "y": "Chose the dip instead of a peak."
+     "y": "Took the first peak without comparing."
     }
    ],
    "sol": [
@@ -8522,16 +8522,16 @@ window.UNITS.a2={
    "calc": true
   },
   {
-   "id": "a2-s-m5",
+   "id": "a2-a-s-m5",
    "type": "mcq",
    "kind": "First step",
    "stem": "You need only the $x^3$ coefficient of $(x + 4)(x - 1)^5$. Which terms of $(x - 1)^5$ do you need?",
    "opts": [
     {
-     "t": "Only the $x^3$ term",
-     "fb": "The factor $x$ also makes $x^3$ from the $x^2$ term.",
+     "t": "The $x^3$ term and the $x^4$ term",
+     "fb": "$x \\cdot x^4 = x^5$.",
      "ok": false,
-     "y": "Forgot the product made by the $x$ in $x + 4$."
+     "y": "Paired the powers one too high."
     },
     {
      "t": "The $x^2$ term and the $x^3$ term",
@@ -8539,10 +8539,10 @@ window.UNITS.a2={
      "ok": true
     },
     {
-     "t": "The $x^3$ term and the $x^4$ term",
-     "fb": "$x \\cdot x^4 = x^5$.",
+     "t": "Only the $x^3$ term",
+     "fb": "The factor $x$ also makes $x^3$ from the $x^2$ term.",
      "ok": false,
-     "y": "Paired the powers one too high."
+     "y": "Forgot the product made by the $x$ in $x + 4$."
     },
     {
      "t": "All six terms",
@@ -8595,11 +8595,22 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m6",
+   "id": "a2-a-s-m6",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Dividing $P(x)$ by $x - 5$ gives the quotient $x^2 + 2$ and the remainder $-3$. What is $P(5)$?",
    "opts": [
+    {
+     "t": "$-3$",
+     "fb": "The remainder on dividing by $x - 5$ is $P(5)$.",
+     "ok": true
+    },
+    {
+     "t": "$0$",
+     "fb": "This would need a remainder of $0$.",
+     "ok": false,
+     "y": "Thought that a factor had been found."
+    },
     {
      "t": "$27$",
      "fb": "This is the value of the quotient at $x = 5$.",
@@ -8611,17 +8622,6 @@ window.UNITS.a2={
      "fb": "This multiplies the quotient by $5$ and leaves out the factor $x - 5$, which is $0$.",
      "ok": false,
      "y": "Ignored that the divisor is zero there."
-    },
-    {
-     "t": "$0$",
-     "fb": "This would need a remainder of $0$.",
-     "ok": false,
-     "y": "Thought that a factor had been found."
-    },
-    {
-     "t": "$-3$",
-     "fb": "The remainder on dividing by $x - 5$ is $P(5)$.",
-     "ok": true
     }
    ],
    "sol": [
@@ -8664,11 +8664,16 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m7",
+   "id": "a2-a-s-m7",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "Which number is **not** a possible rational zero of $4x^3 - 7x + 6$?",
    "opts": [
+    {
+     "t": "$\\tfrac43$",
+     "fb": "The numerator must divide $6$ and the denominator must divide $4$. This one is upside down.",
+     "ok": true
+    },
     {
      "t": "$6$",
      "fb": "$6$ divides $6$ and $1$ divides $4$.",
@@ -8680,11 +8685,6 @@ window.UNITS.a2={
      "fb": "$3$ divides $6$ and $4$ divides $4$.",
      "ok": false,
      "y": "Ruled out a fraction that passes both conditions."
-    },
-    {
-     "t": "$\\tfrac43$",
-     "fb": "The numerator must divide $6$ and the denominator must divide $4$. This one is upside down.",
-     "ok": true
     },
     {
      "t": "$-\\tfrac32$",
@@ -8728,11 +8728,17 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m8",
+   "id": "a2-a-s-m8",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "A quartic with real coefficients has exactly two different real zeros, and each one is a single zero. What about its other zeros?",
    "opts": [
+    {
+     "t": "One is real and one is imaginary",
+     "fb": "Imaginary zeros of a real polynomial come in pairs.",
+     "ok": false,
+     "y": "Split a conjugate pair."
+    },
     {
      "t": "They are a conjugate pair of imaginary numbers",
      "fb": "The quartic has four zeros, and imaginary ones come in pairs.",
@@ -8743,12 +8749,6 @@ window.UNITS.a2={
      "fb": "Then there would be a third real value, or a repeat of the first two.",
      "ok": false,
      "y": "Allowed an extra real value, which the description excludes."
-    },
-    {
-     "t": "One is real and one is imaginary",
-     "fb": "Imaginary zeros of a real polynomial come in pairs.",
-     "ok": false,
-     "y": "Split a conjugate pair."
     },
     {
      "t": "There are no other zeros",
@@ -8801,11 +8801,22 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-m9",
+   "id": "a2-a-s-m9",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "$f$ is a polynomial with the values $f(0) = 3$, $f(1) = -2$, $f(2) = -5$ and $f(3) = 4$. What is the least number of zeros between $0$ and $3$?",
    "opts": [
+    {
+     "t": "$3$",
+     "fb": "There is no change of sign between $1$ and $2$.",
+     "ok": false,
+     "y": "Counted every step as a change."
+    },
+    {
+     "t": "$2$",
+     "fb": "The sign changes between $0$ and $1$ and again between $2$ and $3$.",
+     "ok": true
+    },
     {
      "t": "$1$",
      "fb": "Look for every change of sign in the list.",
@@ -8817,17 +8828,6 @@ window.UNITS.a2={
      "fb": "A continuous graph must cross the axis when the sign changes.",
      "ok": false,
      "y": "Forgot that a sign change forces a zero."
-    },
-    {
-     "t": "$2$",
-     "fb": "The sign changes between $0$ and $1$ and again between $2$ and $3$.",
-     "ok": true
-    },
-    {
-     "t": "$3$",
-     "fb": "There is no change of sign between $1$ and $2$.",
-     "ok": false,
-     "y": "Counted every step as a change."
     }
    ],
    "sol": [
@@ -8877,7 +8877,7 @@ window.UNITS.a2={
    "calc": true
   },
   {
-   "id": "a2-s-m10",
+   "id": "a2-a-s-m10",
    "type": "mcq",
    "kind": "Definition",
    "stem": "Which statement about $f(x) = 5$ is correct?",
@@ -8889,10 +8889,10 @@ window.UNITS.a2={
      "y": "Extended a special property of zero to every constant."
     },
     {
-     "t": "It is an odd function",
-     "fb": "$f(-x)$ would have to be $-5$.",
+     "t": "It is neither",
+     "fb": "$f(-x) = f(x)$ is true for every $x$.",
      "ok": false,
-     "y": "Mixed up the two definitions."
+     "y": "Thought that a constant has no symmetry."
     },
     {
      "t": "It is an even function",
@@ -8900,10 +8900,10 @@ window.UNITS.a2={
      "ok": true
     },
     {
-     "t": "It is neither",
-     "fb": "$f(-x) = f(x)$ is true for every $x$.",
+     "t": "It is an odd function",
+     "fb": "$f(-x)$ would have to be $-5$.",
      "ok": false,
-     "y": "Thought that a constant has no symmetry."
+     "y": "Mixed up the two definitions."
     }
    ],
    "sol": [
@@ -8953,7 +8953,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f1",
+   "id": "a2-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Ends of a graph",
@@ -9051,7 +9051,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f2",
+   "id": "a2-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Match the coefficients",
@@ -9127,7 +9127,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f3",
+   "id": "a2-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Binomial power",
@@ -9230,7 +9230,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f4",
+   "id": "a2-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Factor completely",
@@ -9329,7 +9329,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f5",
+   "id": "a2-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Divide",
@@ -9425,7 +9425,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f6",
+   "id": "a2-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Equal remainders",
@@ -9489,7 +9489,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f7",
+   "id": "a2-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Rational zeros",
@@ -9578,7 +9578,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f8",
+   "id": "a2-a-s-f8",
    "type": "frq",
    "level": "On-level",
    "title": "Build a polynomial",
@@ -9667,7 +9667,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f9",
+   "id": "a2-a-s-f9",
    "type": "frq",
    "level": "Advanced",
    "title": "All four zeros",
@@ -9798,7 +9798,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f10",
+   "id": "a2-a-s-f10",
    "type": "frq",
    "level": "On-level",
    "title": "Equation from a graph",
@@ -9874,7 +9874,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f11",
+   "id": "a2-a-s-f11",
    "type": "frq",
    "level": "On-level",
    "title": "Where is the zero?",
@@ -9961,7 +9961,7 @@ window.UNITS.a2={
    "calc": true
   },
   {
-   "id": "a2-s-f12",
+   "id": "a2-a-s-f12",
    "type": "frq",
    "level": "On-level",
    "title": "Symmetry",
@@ -10043,7 +10043,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f13",
+   "id": "a2-a-s-f13",
    "type": "frq",
    "level": "On-level",
    "title": "Turning points",
@@ -10138,7 +10138,7 @@ window.UNITS.a2={
    "calc": true
   },
   {
-   "id": "a2-s-f14",
+   "id": "a2-a-s-f14",
    "type": "frq",
    "level": "Multistage",
    "title": "Understand a quartic",
@@ -10344,7 +10344,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f15",
+   "id": "a2-a-s-f15",
    "type": "frq",
    "level": "Multistage",
    "title": "From remainder to zeros",
@@ -10494,7 +10494,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f16",
+   "id": "a2-a-s-f16",
    "type": "frq",
    "level": "Multistage",
    "title": "Powers of a complex number",
@@ -10662,7 +10662,7 @@ window.UNITS.a2={
    "calc": false
   },
   {
-   "id": "a2-s-f17",
+   "id": "a2-a-s-f17",
    "type": "frq",
    "level": "Multistage",
    "title": "A water tank",
@@ -10816,6 +10816,2437 @@ window.UNITS.a2={
       }
      ],
      "ans": "$0.02t^3 - 0.36t^2 + 1.5t + 3.5$"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    2,
+    11,
+    13
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "a2-b-s-m1",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "Which polynomial has a graph that goes down at **both** ends?",
+   "opts": [
+    {
+     "t": "$(x - 2)(x + 1)(x - 4)(x + 5)$",
+     "fb": "What is the leading term?",
+     "ok": false,
+     "y": "The degree is even, but the leading term is $x^4$, so both ends go up."
+    },
+    {
+     "t": "$-2(x + 1)(x - 3)^2$",
+     "fb": "What is the degree?",
+     "ok": false,
+     "y": "The leading coefficient is negative, but the degree is $3$, so the ends go in opposite directions."
+    },
+    {
+     "t": "$(x - 2)^2(5 - x)(x + 1)$",
+     "fb": "The leading term is $x^2 \\cdot (-x) \\cdot x = -x^4$.",
+     "ok": true
+    },
+    {
+     "t": "$(3 - x)^2(x + 1)^2$",
+     "fb": "What is the sign of $(-x)^2$?",
+     "ok": false,
+     "y": "Saw the minus sign in $3 - x$. Squaring removes it, so the leading term is $x^4$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Only the leading term decides the ends. Multiply the $x$ part of each bracket, with its sign."
+    },
+    {
+     "w": "$x^2 \\cdot (-x) \\cdot x = -x^4$",
+     "r": "Take the leading term of each factor in the first option.",
+     "rules": [
+      [
+       "Degree of a product",
+       "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+       "$2 + 1 + 1 = 4$"
+      ]
+     ],
+     "y": "The highest power of the product comes from multiplying the highest power of each factor."
+    },
+    {
+     "w": "Both ends go down",
+     "r": "The degree is even and the leading coefficient is negative.",
+     "rules": [
+      [
+       "End behavior",
+       "even degree: both ends go the same way. Odd degree: opposite ways",
+       "$n = 4$, $a = -1$"
+      ]
+     ],
+     "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+    },
+    {
+     "k": "At $x = 10$ the value is $64 \\times (-5) \\times 11 < 0$, and at $x = -10$ it is $144 \\times 15 \\times (-9) < 0$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m2",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which expression is equal to $(5x - 1)(25x^2 + 5x + 1)$?",
+   "opts": [
+    {
+     "t": "$(5x - 1)^3$",
+     "fb": "Is the second bracket equal to $(5x - 1)^2$?",
+     "ok": false,
+     "y": "The square of $5x - 1$ has the middle term $-10x$, not $5x$."
+    },
+    {
+     "t": "$125x^3 + 1$",
+     "fb": "What is $-1 \\times 1$?",
+     "ok": false,
+     "y": "Took the sign from the second bracket. The first bracket has the sign of the answer."
+    },
+    {
+     "t": "$125x^3 - 25x^2 - 1$",
+     "fb": "Collect all the $x^2$ terms.",
+     "ok": false,
+     "y": "Missed the term $5x \\times 5x = 25x^2$, which cancels the $-25x^2$."
+    },
+    {
+     "t": "$125x^3 - 1$",
+     "fb": "This is the pattern for a difference of cubes.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Look at the shape: a short bracket, then three terms with a plus in the middle. It matches a special product."
+    },
+    {
+     "w": "$5x$ and $1$ are the numbers being cubed",
+     "r": "Compare the brackets with $(a - b)(a^2 + ab + b^2)$.",
+     "rules": [
+      [
+       "Difference of cubes",
+       "$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$",
+       "$a = 5x$, $b = 1$"
+      ]
+     ],
+     "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 - b^3$ is left."
+    },
+    {
+     "w": "$(5x)^3 - 1^3 = 125x^3 - 1$",
+     "r": "Cube both terms."
+    },
+    {
+     "k": "Test the value $x = 1$: the brackets are $4$ and $31$, with the product $124$, one less than $125$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m3",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "$f(x) = x^2(x + 3)(x - 5)$. What is the solution of $f(x) < 0$?",
+   "opts": [
+    {
+     "t": "$-3 < x < 5$, $x \\ne 0$",
+     "fb": "The sign does not change at $0$, but $f(0) = 0$ is not negative.",
+     "ok": true
+    },
+    {
+     "t": "$0 < x < 5$",
+     "fb": "Is $f(-1)$ positive or negative?",
+     "ok": false,
+     "y": "Changed the sign at $0$. The factor $x^2$ is never negative."
+    },
+    {
+     "t": "$-3 < x < 5$",
+     "fb": "What is $f(0)$?",
+     "ok": false,
+     "y": "Forgot that the graph touches the axis at $x = 0$, where $f$ is $0$."
+    },
+    {
+     "t": "$x < -3$ or $x > 5$",
+     "fb": "Test $x = 6$.",
+     "ok": false,
+     "y": "Took the side where the product is positive."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The factor $x^2$ cannot be negative, so the other two factors decide the sign. Look at $x = 0$ on its own."
+    },
+    {
+     "w": "$(x + 3)(x - 5) < 0$ for $-3 < x < 5$",
+     "r": "This part is a parabola that opens upward.",
+     "rules": [
+      [
+       "Sign of a quadratic",
+       "with two roots, $ax^2 + bx + c$ has the sign of $a$ outside them and the opposite sign between them",
+       "zeros $-3$ and $5$"
+      ]
+     ],
+     "y": "The parabola can move from one side of the $x$-axis to the other only at a root."
+    },
+    {
+     "w": "Leave out $x = 0$",
+     "r": "There $x^2 = 0$, so the graph touches the axis.",
+     "rules": [
+      [
+       "Repeated factor",
+       "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+       "$x^2$ touches at $x = 0$"
+      ]
+     ],
+     "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+    },
+    {
+     "f": "[[plot -4 6 -80 40 | noyt | fn x^2(x+3)(x-5) | @ -3,0 0,0 5,0]]",
+     "c": ""
+    },
+    {
+     "k": "$f(-1) = 1 \\times 2 \\times (-6) = -12$ and $f(1) = 1 \\times 4 \\times (-4) = -16$ are both negative."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m4",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A cubic $f$ has a local maximum at $(-1, 6)$ and a local minimum at $(2, -3)$. How many real solutions does $f(x) = 7$ have?",
+   "opts": [
+    {
+     "t": "One",
+     "fb": "The graph passes the height $7$ only on its last rise.",
+     "ok": true
+    },
+    {
+     "t": "Three",
+     "fb": "Is $7$ between $-3$ and $6$?",
+     "ok": false,
+     "y": "Heights between the two turning points are reached three times, but $7$ is above both."
+    },
+    {
+     "t": "None",
+     "fb": "Is $6$ the greatest value of the whole graph?",
+     "ok": false,
+     "y": "Treated the local maximum as the greatest value. A cubic has no greatest value."
+    },
+    {
+     "t": "Two",
+     "fb": "Sketch the line $y = 7$ on the graph.",
+     "ok": false,
+     "y": "This happens only when the line goes through a turning point."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Turn the question into a picture: where does the horizontal line $y = 7$ cross the graph?"
+    },
+    {
+     "w": "The graph rises to $6$, falls to $-3$, then rises without end",
+     "r": "Put the turning points in order.",
+     "rules": [
+      [
+       "Local and global extrema",
+       "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+       "the maximum $6$ is only local"
+      ],
+      [
+       "End behavior",
+       "even degree: both ends go the same way. Odd degree: opposite ways",
+       "the graph goes up on the right"
+      ]
+     ],
+     "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones.\nAn even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+    },
+    {
+     "f": "[[plot -3.2 5 -8 12 | noyt | fn (2x^3-3x^2-12x+11)/3 | dash 0,7 | pt -1,6 s (−1, 6) | pt 2,-3 s (2, −3)]]",
+     "c": "The line $y = 7$ is above the local maximum, so it crosses only the last part."
+    },
+    {
+     "k": "The curve $f(x) = \\tfrac13(2x^3 - 3x^2 - 12x + 11)$ has these turning points, and $f(4) = 15$ is above $7$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    13
+   ],
+   "calc": true
+  },
+  {
+   "id": "a2-b-s-m5",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "What is the coefficient of $x^2$ in $(x + 1)^4 - (x^2 + 3)^2$?",
+   "opts": [
+    {
+     "t": "$0$",
+     "fb": "$6x^2 - 6x^2 = 0$.",
+     "ok": true
+    },
+    {
+     "t": "$3$",
+     "fb": "How many times does the product $3 \\cdot x^2$ appear?",
+     "ok": false,
+     "y": "Did not double the middle term, $2 \\cdot 3x^2$."
+    },
+    {
+     "t": "$6$",
+     "fb": "Does $(x^2 + 3)^2$ have an $x^2$ term?",
+     "ok": false,
+     "y": "Squared term by term and got $x^4 + 9$. The middle term is missing."
+    },
+    {
+     "t": "$12$",
+     "fb": "What does the minus sign do to $6x^2$?",
+     "ok": false,
+     "y": "Added the two $x^2$ terms instead of subtracting."
+    }
+   ],
+   "sol": [
+    {
+     "p": "There is no need for a full expansion. Find the $x^2$ term of each part, then subtract."
+    },
+    {
+     "w": "$(x + 1)^4$ has the term $6x^2$",
+     "r": "Use the row $1, 4, 6, 4, 1$.",
+     "rules": [
+      [
+       "Pascal's triangle",
+       "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+       "$n = 4$"
+      ]
+     ],
+     "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
+    },
+    {
+     "w": "$(x^2 + 3)^2$ has the term $2 \\cdot 3 \\cdot x^2 = 6x^2$",
+     "r": "Use the middle term of the square.",
+     "rules": [
+      [
+       "Square of a binomial",
+       "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+       "$a = x^2$, $b = 3$"
+      ]
+     ],
+     "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+    },
+    {
+     "w": "$6x^2 - 6x^2 = 0$",
+     "r": "Subtract the like terms."
+    },
+    {
+     "k": "Expand both powers in full. The terms $x^4$ and $6x^2$ cancel, and $1 - 9$ leaves $-8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Dividing $P(x)$ by $x + 3$ leaves the remainder $4$. Which polynomial must have $x + 3$ as a factor?",
+   "opts": [
+    {
+     "t": "$P(x) - 4$",
+     "fb": "Its value at $x = -3$ is $4 - 4 = 0$.",
+     "ok": true
+    },
+    {
+     "t": "$P(x - 4)$",
+     "fb": "What does subtracting inside the bracket do to the graph?",
+     "ok": false,
+     "y": "Moved the graph sideways. The remainder is a height."
+    },
+    {
+     "t": "$4P(x)$",
+     "fb": "What is $4 \\times 4$?",
+     "ok": false,
+     "y": "Multiplying makes the remainder $16$. It does not remove it."
+    },
+    {
+     "t": "$P(x) + 4$",
+     "fb": "What is its value at $x = -3$?",
+     "ok": false,
+     "y": "Added the remainder instead of taking it away. This leaves the remainder $8$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "A factor leaves no remainder. Think about what to do to $P(x)$ so that nothing is left over."
+    },
+    {
+     "w": "$P(-3) = 4$",
+     "r": "The remainder is the value at $x = -3$.",
+     "rules": [
+      [
+       "Remainder theorem",
+       "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+       "$c = -3$"
+      ]
+     ],
+     "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
+    },
+    {
+     "w": "$P(-3) - 4 = 0$, so $x + 3$ is a factor of $P(x) - 4$",
+     "r": "Subtract the part that is left over.",
+     "rules": [
+      [
+       "Factor theorem",
+       "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+       "$c = -3$"
+      ]
+     ],
+     "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+    },
+    {
+     "k": "For example $P(x) = x + 7 = (x + 3) + 4$. Then $P(x) - 4 = x + 3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5,
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "A polynomial with integer coefficients has the zero $-\\tfrac35$. What must be true?",
+   "opts": [
+    {
+     "t": "$\\tfrac35$ is also a zero",
+     "fb": "Do rational zeros come in pairs?",
+     "ok": false,
+     "y": "Only zeros with a root or with $i$ must come in conjugate pairs."
+    },
+    {
+     "t": "The leading coefficient is $5$ and the constant term is $3$",
+     "fb": "What if the polynomial is multiplied by $2$?",
+     "ok": false,
+     "y": "True for $5x + 3$, but other polynomials can have multiples of these numbers."
+    },
+    {
+     "t": "$3$ divides the leading coefficient, and $5$ divides the constant term",
+     "fb": "Solve $5x + 3 = 0$ and look at the two numbers.",
+     "ok": false,
+     "y": "Swapped the roles of the top and the bottom."
+    },
+    {
+     "t": "$5$ divides the leading coefficient, and $3$ divides the constant term",
+     "fb": "The bottom goes with the leading coefficient, the top with the constant.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The zero belongs to a factor with integer coefficients. See what that factor does to the first and last coefficients."
+    },
+    {
+     "w": "$5x + 3$ is a factor",
+     "r": "Clear the fraction in $x = -\\tfrac35$.",
+     "rules": [
+      [
+       "Factor theorem",
+       "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+       "$5x + 3 = 0$ at $x = -\\tfrac35$"
+      ]
+     ],
+     "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+    },
+    {
+     "w": "The leading coefficient is a multiple of $5$ and the constant term is a multiple of $3$",
+     "r": "Multiply out: the first terms and the last terms each give one product.",
+     "rules": [
+      [
+       "Rational root theorem",
+       "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+       "$p = -3$, $q = 5$"
+      ]
+     ],
+     "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
+    },
+    {
+     "k": "$(5x + 3)(2x - 7) = 10x^2 - 29x - 21$. Here $5$ divides $10$, and $3$ divides $-21$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m8",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A polynomial of degree $5$ with real coefficients has the zeros $2i$ and $1 - i$. What can you conclude about its real zeros?",
+   "opts": [
+    {
+     "t": "It has exactly three",
+     "fb": "What are the conjugates of $2i$ and $1 - i$?",
+     "ok": false,
+     "y": "Counted only the two given zeros as imaginary."
+    },
+    {
+     "t": "It has exactly one",
+     "fb": "Four zeros are imaginary, so one is left.",
+     "ok": true
+    },
+    {
+     "t": "It has none",
+     "fb": "How many zeros does degree $5$ give?",
+     "ok": false,
+     "y": "Both given zeros are imaginary, but a polynomial of odd degree always has a real zero."
+    },
+    {
+     "t": "It has one, three or five",
+     "fb": "How many imaginary zeros do you already know?",
+     "ok": false,
+     "y": "True for degree $5$ in general, but the given zeros tell you more."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Count all the zeros first. Then see how many places the imaginary ones take."
+    },
+    {
+     "w": "There are $5$ zeros in total",
+     "r": "Use the degree.",
+     "rules": [
+      [
+       "Fundamental theorem of algebra",
+       "a polynomial of degree $n \\ge 1$ has exactly $n$ complex zeros, counting repeats",
+       "$n = 5$"
+      ]
+     ],
+     "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
+    },
+    {
+     "w": "$2i$, $-2i$, $1 - i$ and $1 + i$ are zeros",
+     "r": "The coefficients are real, so add the conjugates.",
+     "rules": [
+      [
+       "Conjugate roots",
+       "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+       "$2i$ and $1 - i$"
+      ]
+     ],
+     "y": "The quadratic formula adds and subtracts the same imaginary number."
+    },
+    {
+     "w": "$5 - 4 = 1$, and the last zero must be real",
+     "r": "An imaginary zero would need a partner."
+    },
+    {
+     "k": "$(x^2 + 4)(x^2 - 2x + 2)(x - 3)$ is an example: degree $5$ and only one real zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8,
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-m9",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "$f$ is a polynomial with $f(2) = 5$ and $f(6) = -1$. Which must be true?",
+   "opts": [
+    {
+     "t": "$f$ has exactly one zero between $2$ and $6$",
+     "fb": "Could it cross the axis three times?",
+     "ok": false,
+     "y": "There is at least one zero, but there may be more."
+    },
+    {
+     "t": "$f(x) = 3$ has a solution between $2$ and $6$",
+     "fb": "$3$ is between $5$ and $-1$, and a polynomial has no jumps.",
+     "ok": true
+    },
+    {
+     "t": "$f(x) = 6$ has no solution between $2$ and $6$",
+     "fb": "Could the graph rise before it falls?",
+     "ok": false,
+     "y": "The theorem says which heights must be reached. It does not say which cannot be."
+    },
+    {
+     "t": "$f(4) = 2$",
+     "fb": "Is $f$ a line?",
+     "ok": false,
+     "y": "Took the middle of both intervals. That works only for a straight line."
+    }
+   ],
+   "sol": [
+    {
+     "p": "The graph goes from height $5$ to height $-1$ without a break. Ask which heights it cannot avoid."
+    },
+    {
+     "w": "$-1 < 3 < 5$",
+     "r": "Compare $3$ with the heights at the two ends."
+    },
+    {
+     "w": "$f(x) = 3$ for some $x$ between $2$ and $6$",
+     "r": "The graph is continuous, so it passes through every height in between.",
+     "rules": [
+      [
+       "Intermediate value theorem",
+       "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+       "$k = 3$, from $5$ to $-1$"
+      ]
+     ],
+     "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "a2-b-s-m10",
+   "type": "mcq",
+   "kind": "Conclusion",
+   "stem": "A function has $f(2) = 5$ and $f(-2) = -5$. What can you conclude?",
+   "opts": [
+    {
+     "t": "It is odd",
+     "fb": "Does one pair show what happens for every $x$?",
+     "ok": false,
+     "y": "Used one pair as a proof. The rule must hold for all $x$."
+    },
+    {
+     "t": "It is even",
+     "fb": "What would $f(-2)$ be for an even function?",
+     "ok": false,
+     "y": "Mixed up the two definitions. An even function gives equal values."
+    },
+    {
+     "t": "It is not even, and it may or may not be odd",
+     "fb": "One pair is enough to rule out even, but not to prove odd.",
+     "ok": true
+    },
+    {
+     "t": "It is neither even nor odd",
+     "fb": "Does this pair break the rule for an odd function?",
+     "ok": false,
+     "y": "The pair fits an odd function, so odd is still possible."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Test each definition with the pair. One example can break a rule, but it cannot prove one."
+    },
+    {
+     "w": "$f(-2) \\ne f(2)$, so $f$ is not even",
+     "r": "An even function would give $5$ again.",
+     "rules": [
+      [
+       "Even function",
+       "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+       "$x = 2$"
+      ]
+     ],
+     "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+    },
+    {
+     "w": "$f(-2) = -f(2)$ fits an odd function, but only at $x = 2$",
+     "r": "Other values of $x$ are not known.",
+     "rules": [
+      [
+       "Odd function",
+       "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+       "$x = 2$"
+      ]
+     ],
+     "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+    },
+    {
+     "k": "$\\tfrac52x$ is odd and has these values. So does $x^2 + \\tfrac52x - 4$, which is not odd."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From the intercept to the ends",
+   "stem": "$P(x) = k(x - 2)(x + 1)^2(3 - x)$, and the $y$-intercept of the graph is $12$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $k$.",
+     "sol": [
+      {
+       "p": "The $y$-intercept is the value at $x = 0$. That leaves only $k$ unknown."
+      },
+      {
+       "w": "$k(-2)(1)^2(3) = 12$",
+       "r": "Put in $x = 0$ and $P(0) = 12$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$x = 0$, $y = 12$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "w": "$-6k = 12$, so $k = -2$",
+       "r": "Multiply the numbers, then divide by $-6$.",
+       "m": "A1"
+      },
+      {
+       "k": "The four factors $-2$, $-2$, $1$ and $3$ multiply to $12$, the given intercept."
+      }
+     ],
+     "ans": "$k = -2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Describe the end behavior of $P(x) = -2(x - 2)(x + 1)^2(3 - x)$.",
+     "sol": [
+      {
+       "p": "Do not expand. Multiply only the leading terms, and watch the minus sign in $3 - x$."
+      },
+      {
+       "w": "$-2 \\cdot x \\cdot x^2 \\cdot (-x) = 2x^4$",
+       "r": "Take the leading term of each factor.",
+       "m": "M1",
+       "rules": [
+        [
+         "Leading term",
+         "for large $|x|$, a polynomial behaves like its leading term",
+         "degree $1 + 2 + 1 = 4$"
+        ]
+       ],
+       "y": "At $x = 100$, $x^3$ is $1\\,000\\,000$ while $5x^2$ is only $50\\,000$. The gap keeps growing."
+      },
+      {
+       "w": "$P(x) \\to \\infty$ at both ends",
+       "r": "The degree is even and the leading coefficient is positive.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "$n = 4$, $a = 2$"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "k": "At $x = 10$ the value is $-2 \\times 8 \\times 121 \\times (-7)$, which is large and positive."
+      }
+     ],
+     "ans": "Up at both ends"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A beam with a hole",
+   "stem": "A concrete beam has length $2x$ cm. Its rectangular end is $(x + 4)$ cm by $(x + 2)$ cm. A square hole of side $x$ cm goes through the whole length.\n\n[[geo auto 230 200 | poly 0,0 9,0 9,7 0,7 | plain 2,1 7,1 7,6 2,6 | side 9,0 0,0 x + 4 | side 9,7 9,0 x + 2 | side 2,6 7,6 x]]",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "Write the volume of concrete as a polynomial in standard form.",
+     "sol": [
+      {
+       "p": "The end is a rectangle with a square removed. Work out that area first, then multiply by the length."
+      },
+      {
+       "w": "$(x + 4)(x + 2) = x^2 + 6x + 8$",
+       "r": "Expand the area of the whole end.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of $x + 4$ multiplies each term of $x + 2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$x^2 + 6x + 8 - x^2 = 6x + 8$",
+       "r": "Take away the area of the square hole.",
+       "m": "M1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "the $x^2$ terms cancel"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "$2x(6x + 8) = 12x^2 + 16x$",
+       "r": "Multiply by the length.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2x$ multiplies both terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "At $x = 1$: the end is $5 \\times 3 - 1 = 14$, the length is $2$, and $28 = 12 + 16$."
+      }
+     ],
+     "ans": "$12x^2 + 16x$ cm³"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A power by hand",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Expand $(3x + 2y)^3$.",
+     "sol": [
+      {
+       "p": "Take the coefficients from Pascal's triangle. Then raise the whole of $3x$ and the whole of $2y$ to each power."
+      },
+      {
+       "w": "$1(3x)^3 + 3(3x)^2(2y) + 3(3x)(2y)^2 + 1(2y)^3$",
+       "r": "Use the row $1, 3, 3, 1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pascal's triangle",
+         "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+         "$n = 3$"
+        ]
+       ],
+       "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
+      },
+      {
+       "w": "$27x^3 + 3(9x^2)(2y) + 3(3x)(4y^2) + 8y^3$",
+       "r": "Work out each power.",
+       "m": "A1",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "for example $(3x)^2 = 9x^2$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+      },
+      {
+       "w": "$27x^3 + 54x^2y + 36xy^2 + 8y^3$",
+       "r": "Multiply the numbers.",
+       "m": "A1"
+      },
+      {
+       "k": "Put $x = y = 1$: the coefficients add to $125$, which is $5^3$."
+      }
+     ],
+     "ans": "$27x^3 + 54x^2y + 36xy^2 + 8y^3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Use the expansion of $(3x + 2y)^3$ to find $32^3$ without a calculator.",
+     "sol": [
+      {
+       "p": "Write $32$ in the form $3x + 2y$ with numbers whose powers are easy."
+      },
+      {
+       "w": "$32 = 3(10) + 2(1)$, so $x = 10$ and $y = 1$",
+       "r": "Choose a power of ten for $x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$27\\,000 + 5400 + 360 + 8 = 32\\,768$",
+       "r": "Put the values into each term and add.",
+       "m": "A1",
+       "rules": [
+        [
+         "Binomial pattern",
+         "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+         "the four terms are $27x^3$, $54x^2y$, $36xy^2$ and $8y^3$"
+        ]
+       ],
+       "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
+      },
+      {
+       "k": "$32 = 2^5$, so $32^3 = 2^{15} = 32\\,768$."
+      }
+     ],
+     "ans": "$32\\,768$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Factor completely",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "$3x^5 - 48x$",
+     "sol": [
+      {
+       "p": "Look for a common factor first. What is left is a difference of squares, and it can be used twice."
+      },
+      {
+       "w": "$3x(x^4 - 16)$",
+       "r": "Take out $3x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$3x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$3x(x^2 - 4)(x^2 + 4)$",
+       "r": "Write $x^4 - 16$ as $(x^2)^2 - 4^2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x^2$, $b = 4$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "w": "$3x(x - 2)(x + 2)(x^2 + 4)$",
+       "r": "Factor $x^2 - 4$ again. $x^2 + 4$ has no real factors.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = x$, $b = 2$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "At $x = 1$ the four factors are $3$, $-1$, $3$ and $5$. Their product is $-45$, the same as $3 - 48$."
+      }
+     ],
+     "ans": "$3x(x - 2)(x + 2)(x^2 + 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "$5x^3 + 40$",
+     "sol": [
+      {
+       "p": "After the common factor is out, the number that is left is a perfect cube."
+      },
+      {
+       "w": "$5(x^3 + 8)$",
+       "r": "Take out $5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$5$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$5(x + 2)(x^2 - 2x + 4)$",
+       "r": "Use $8 = 2^3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sum of cubes",
+         "$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$",
+         "$a = x$, $b = 2$"
+        ]
+       ],
+       "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 + b^3$ is left."
+      },
+      {
+       "k": "The only real zero is $x = -2$, and $5(-8) + 40 = 0$."
+      }
+     ],
+     "ans": "$5(x + 2)(x^2 - 2x + 4)$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "One polynomial, two divisors",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "When $P(x)$ is divided by $x - 3$, the quotient is $2x^2 + x - 4$ and the remainder is $5$. Find the quotient and the remainder when $P(x)$ is divided by $x + 1$.",
+     "sol": [
+      {
+       "p": "$P(x)$ is not given, but it can be rebuilt from its first division. Then divide again."
+      },
+      {
+       "w": "$P(x) = (x - 3)(2x^2 + x - 4) + 5$",
+       "r": "Multiply the divisor by the quotient and add the remainder.",
+       "m": "M1",
+       "rules": [
+        [
+         "Division statement",
+         "$P(x) = D(x)\\,Q(x) + R(x)$, where the degree of $R$ is less than the degree of $D$",
+         "divisor $x - 3$, remainder $5$"
+        ]
+       ],
+       "y": "It is the same as $17 = 5 \\times 3 + 2$ for whole numbers: the groups that fit, plus what is left over."
+      },
+      {
+       "w": "$= 2x^3 - 5x^2 - 7x + 17$",
+       "r": "Expand and combine the like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of $x - 3$ multiplies three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$-1 \\;|\\; 2, \\; -5, \\; -7, \\; 17$ gives $2, \\; -7, \\; 0, \\; 17$",
+       "r": "Divide by $x + 1$, using $-1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$c = -1$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "w": "Quotient $2x^2 - 7x$, remainder $17$",
+       "r": "Read the bottom row. The $0$ is the constant term of the quotient.",
+       "m": "A1"
+      },
+      {
+       "k": "Use the remainder theorem: $P(-1) = -2 - 5 + 7 + 17 = 17$."
+      }
+     ],
+     "ans": "Quotient $2x^2 - 7x$, remainder $17$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "One unknown, one real zero",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "$x - 2$ is a factor of $P(x) = x^3 - kx^2 + (k + 1)x - 6$. Find $k$, and show that $2$ is the only real zero of $P$.",
+     "sol": [
+      {
+       "p": "A factor gives a value of $x$ where $P$ is $0$. That finds $k$. Then the other factor tells about the other zeros."
+      },
+      {
+       "w": "$P(2) = 8 - 4k + 2(k + 1) - 6 = 0$",
+       "r": "Put in $x = 2$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$c = 2$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+      },
+      {
+       "w": "$4 - 2k = 0$, so $k = 2$",
+       "r": "Combine the like terms and solve.",
+       "m": "A1"
+      },
+      {
+       "w": "$x^3 - 2x^2 + 3x - 6 = (x - 2)(x^2 + 3)$",
+       "r": "Factor by grouping: $x^2(x - 2) + 3(x - 2)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "common bracket $x - 2$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "w": "$x^2 + 3 = 0$ has no real solutions, so $2$ is the only real zero",
+       "r": "$x^2$ would have to be $-3$.",
+       "m": "R1",
+       "rules": [
+        [
+         "A square is never negative",
+         "$u^2 \\ge 0$ for every real number $u$",
+         "$x^2 + 3 \\ge 3$"
+        ]
+       ],
+       "y": "A positive times a positive is positive, and so is a negative times a negative."
+      },
+      {
+       "k": "The discriminant of $x^2 + 3$ is $0 - 12$, which is negative."
+      }
+     ],
+     "ans": "$k = 2$, and $P(x) = (x - 2)(x^2 + 3)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Where a curve meets a line",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 5,
+     "text": "The curve $y = 4x^3 - 4x^2$ and the line $y = 11x - 6$ meet at three points. Find their $x$-coordinates.",
+     "sol": [
+      {
+       "p": "Setting the two rules equal gives a cubic with integer coefficients. Then test possible rational zeros."
+      },
+      {
+       "w": "$4x^3 - 4x^2 - 11x + 6 = 0$",
+       "r": "Set the two equal and move every term to one side.",
+       "m": "M1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$4x^3 - 4x^2 = 11x - 6$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "w": "$x = 2$: $32 - 16 - 22 + 6 = 0$",
+       "r": "Test numbers of the form (factor of $6$) over (factor of $4$).",
+       "m": "M1",
+       "rules": [
+        [
+         "Rational root theorem",
+         "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+         "$p$ divides $6$, $q$ divides $4$"
+        ]
+       ],
+       "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
+      },
+      {
+       "w": "$(x - 2)(4x^2 + 4x - 3) = 0$",
+       "r": "Divide by $x - 2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Synthetic division",
+         "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+         "$c = 2$, row $4, \\; 4, \\; -3, \\; 0$"
+        ]
+       ],
+       "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
+      },
+      {
+       "w": "$(x - 2)(2x - 1)(2x + 3) = 0$",
+       "r": "Factor the quadratic: split $4x$ into $6x - 2x$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "product $-12$, sum $4$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
+      },
+      {
+       "w": "$x = 2$, $x = \\tfrac12$, $x = -\\tfrac32$",
+       "r": "Set each factor equal to $0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "three factors"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "f": "[[plot -2.5 3 -30 30 | noyt | fn 4x^3-4x^2 | fn 11x-6 | pt 2,16 e | pt 0.5,-0.5 se | pt -1.5,-22.5 se]]",
+       "c": ""
+      },
+      {
+       "k": "The zeros add to $1$, and $-\\tfrac{-4}{4} = 1$. At $x = \\tfrac12$ both graphs are at $-\\tfrac12$."
+      }
+     ],
+     "ans": "$x = -\\tfrac32$, $\\tfrac12$, $2$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Build it from a sum",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 5,
+     "text": "A cubic with real coefficients has the leading coefficient $2$. One of its zeros is $2 + i$, and its three zeros add to $1$. Find it in standard form.",
+     "sol": [
+      {
+       "p": "One zero gives a second one for free. The sum then gives the third."
+      },
+      {
+       "w": "$2 - i$ is also a zero",
+       "r": "The coefficients are real, so add the conjugate.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$2 + i$ and $2 - i$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "w": "$1 - (2 + i) - (2 - i) = -3$ is the third zero",
+       "r": "Subtract the two zeros from the sum. The parts with $i$ cancel.",
+       "m": "A1"
+      },
+      {
+       "w": "$(x - 2 - i)(x - 2 + i) = (x - 2)^2 + 1 = x^2 - 4x + 5$",
+       "r": "Multiply the two factors with $i$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = x - 2$, $b = 1$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "$2(x + 3)(x^2 - 4x + 5)$",
+       "r": "Add the third factor and the leading coefficient.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$c = -3$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+      },
+      {
+       "w": "$2(x^3 - x^2 - 7x + 15) = 2x^3 - 2x^2 - 14x + 30$",
+       "r": "Expand, then multiply by $2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$x$ and $3$ each multiply three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "The product of the zeros is $-3 \\times 5 = -15$, and $-\\tfrac{30}{2} = -15$."
+      }
+     ],
+     "ans": "$2x^3 - 2x^2 - 14x + 30$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    8
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f9",
+   "type": "frq",
+   "level": "Advanced",
+   "title": "Start from an imaginary zero",
+   "stem": "",
+   "parts": [
+    {
+     "label": "",
+     "marks": 5,
+     "text": "$1 + i$ is a zero of $x^4 - 4x^3 + 3x^2 + 2x - 6$. Find all of its zeros.",
+     "sol": [
+      {
+       "p": "An imaginary zero comes with its conjugate. Together they give a quadratic factor that you can divide out."
+      },
+      {
+       "w": "$1 - i$ is also a zero",
+       "r": "All the coefficients are real.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$1 + i$ and $1 - i$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "w": "$(x - 1)^2 + 1 = x^2 - 2x + 2$ is a factor",
+       "r": "Multiply $x - 1 - i$ by $x - 1 + i$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = x - 1$, $b = 1$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "$x^4 - 4x^3 + 3x^2 + 2x - 6 = (x^2 - 2x + 2)(x^2 - 2x - 3)$",
+       "r": "Divide the quartic by the quadratic factor.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Polynomial long division",
+         "divide the leading terms, multiply back, subtract, and repeat",
+         "quotient $x^2 - 2x - 3$, remainder $0$"
+        ]
+       ],
+       "y": "Each round removes the highest power that is left, until what remains is too small to divide."
+      },
+      {
+       "w": "$(x - 3)(x + 1) = 0$, so the other zeros are $3$ and $-1$",
+       "r": "Factor the quotient.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-3$, sum $-2$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "k": "The four zeros add to $4$, as the coefficient $-4$ says. Their product is $2 \\times (-3) = -6$."
+      }
+     ],
+     "ans": "$1 \\pm i$, $3$, $-1$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f10",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A quartic from its graph",
+   "stem": "The graph shows a quartic polynomial. It touches the $x$-axis at $x = -1$.\n\n[[plot -3 5 -20 20 | -1,4,3,-10,-8 | @ -1,0 2,0 4,0 0,-8]]",
+   "parts": [
+    {
+     "label": "",
+     "marks": 4,
+     "text": "Find its equation in factored form, and solve $y \\ge 0$.",
+     "sol": [
+      {
+       "p": "Each intercept gives a factor, and a touch gives a square. The point on the $y$-axis then fixes the number in front."
+      },
+      {
+       "w": "$y = a(x + 1)^2(x - 2)(x - 4)$",
+       "r": "Let $a$ be the number in front. Write one factor for each intercept, with a square for the touch.",
+       "m": "M1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "touches at $x = -1$"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "w": "$a(1)(-2)(-4) = -8$, so $a = -1$",
+       "r": "Put in the point $(0, -8)$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$x = 0$, $y = -8$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "w": "$y = -(x + 1)^2(x - 2)(x - 4)$",
+       "r": "Both ends of the graph go down, which fits a negative number in front.",
+       "m": "A1"
+      },
+      {
+       "w": "$2 \\le x \\le 4$ or $x = -1$",
+       "r": "Read where the graph is above or on the axis. The touching point counts, because $y = 0$ there.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -3 5 -20 20 | -1,4,3,-10,-8 | tag -2.7,15 e a = −1 | @ -1,0 2,0 4,0 0,-8]]",
+       "c": ""
+      },
+      {
+       "k": "At $x = 3$ the value is $-16 \\times 1 \\times (-1) = 16$, positive. At $x = 1$ it is $-4 \\times (-1) \\times (-3) = -12$."
+      }
+     ],
+     "ans": "$y = -(x + 1)^2(x - 2)(x - 4)$; $2 \\le x \\le 4$ or $x = -1$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f11",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Do they meet?",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Show that the graphs of $y = x^4$ and $y = 3x + 5$ meet at some $x$ between $1$ and $2$.",
+     "sol": [
+      {
+       "p": "Turn \"meet\" into a zero. Subtract the two rules and look at the sign at each end."
+      },
+      {
+       "w": "$x^4 - 3x - 5$ is $-7$ at $x = 1$ and $5$ at $x = 2$",
+       "r": "Subtract, then put in both ends.",
+       "m": "M1"
+      },
+      {
+       "w": "The sign changes and a polynomial is continuous, so the difference is $0$ between $1$ and $2$",
+       "r": "Where the difference is $0$, the graphs meet.",
+       "m": "R1",
+       "rules": [
+        [
+         "Intermediate value theorem",
+         "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+         "$k = 0$, from $-7$ to $5$"
+        ]
+       ],
+       "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+      },
+      {
+       "k": "At $x = 1$ the heights are $1$ and $8$. At $x = 2$ they are $16$ and $11$, so the order has changed."
+      }
+     ],
+     "ans": "The difference changes sign, as required"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Without solving, decide whether the meeting point of $y = x^4$ and $y = 3x + 5$ has $x$ greater or less than $1.5$.",
+     "sol": [
+      {
+       "p": "Cut the interval in the middle and see which half keeps the change of sign."
+      },
+      {
+       "w": "$1.5^4 - 3(1.5) - 5 = -4.4375$",
+       "r": "Find the difference at the middle.",
+       "m": "M1"
+      },
+      {
+       "w": "It is negative at $1.5$ and positive at $2$, so $x > 1.5$",
+       "r": "The change of sign is in the right half.",
+       "m": "A1",
+       "rules": [
+        [
+         "Halving the interval",
+         "test the midpoint, keep the half where the sign changes, and repeat",
+         "$1.5$ is the middle of $1$ and $2$"
+        ]
+       ],
+       "y": "A change of sign traps a zero, and each step makes the trap half as wide."
+      },
+      {
+       "k": "A calculator gives the meeting point at $x \\approx 1.76$."
+      }
+     ],
+     "ans": "Greater than $1.5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    11
+   ],
+   "calc": true
+  },
+  {
+   "id": "a2-b-s-f12",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Use the symmetry",
+   "stem": "Let $g(x) = x^3(x^2 - 4)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Show that $g$ is an odd function.",
+     "sol": [
+      {
+       "p": "Replace every $x$ with $-x$ and simplify. Compare the result with $-g(x)$."
+      },
+      {
+       "w": "$g(-x) = (-x)^3((-x)^2 - 4) = -x^3(x^2 - 4)$",
+       "r": "An odd power keeps the minus sign and an even power removes it.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "$(-x)^3 = -x^3$ and $(-x)^2 = x^2$"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "w": "$= -g(x)$, so $g$ is odd",
+       "r": "This is true for every $x$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Odd function",
+         "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+         "$g(-x) = -g(x)$"
+        ]
+       ],
+       "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+      },
+      {
+       "k": "Expanded, $g(x) = x^5 - 4x^3$. Both powers are odd."
+      }
+     ],
+     "ans": "$g(-x) = -g(x)$, as required"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For $x > 0$, $g(x) > 0$ only when $x > 2$. Use symmetry to solve $g(x) > 0$ for all real $x$.",
+     "sol": [
+      {
+       "p": "An odd function changes the sign when you change sides. So find where the right side is negative first."
+      },
+      {
+       "w": "For $0 < x < 2$, $g$ is negative, so for $-2 < x < 0$ it is positive",
+       "r": "A half turn about the origin changes the sign.",
+       "m": "R1",
+       "rules": [
+        [
+         "Odd function",
+         "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+         "$g(-1) = -g(1) = 3$"
+        ]
+       ],
+       "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+      },
+      {
+       "w": "$-2 < x < 0$ or $x > 2$",
+       "r": "Join the two parts.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -3 3 -15 15 | fn x^5-4x^3 | @ -2,0 0,0 2,0]]",
+       "c": ""
+      },
+      {
+       "k": "A point in each part: $g(-1) = 3$ is positive, but $g(-3) = -135$ is not."
+      }
+     ],
+     "ans": "$-2 < x < 0$ or $x > 2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    12
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f13",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Turning points and lines",
+   "stem": "Let $f(x) = x^3 - 3x^2 - 4x + 5$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the coordinates of the local maximum and the local minimum, to 3 significant figures.",
+     "sol": [
+      {
+       "p": "Graph the cubic in a window that shows both turns. The two turning points need two separate commands."
+      },
+      {
+       "w": "[[plot -3 5 -12 12 | 1,-3,-4,5 | pt -0.528,6.13 nw (−0.528, 6.13) | pt 2.528,-8.13 s (2.53, −8.13)]]",
+       "r": "Graph $f$ and look for the two turns.",
+       "m": "M1"
+      },
+      {
+       "w": "Local maximum $(-0.528, 6.13)$",
+       "r": "Use G-Solv, then MAX.",
+       "m": "A1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "higher than the points near it"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "w": "Local minimum $(2.53, -8.13)$",
+       "r": "Use G-Solv, then MIN.",
+       "m": "A1"
+      },
+      {
+       "k": "A cubic is symmetric about the middle of its turns. Here the middle is $(1, -1)$, and $f(1) = 1 - 3 - 4 + 5 = -1$."
+      }
+     ],
+     "ans": "Maximum $(-0.528, 6.13)$, minimum $(2.53, -8.13)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For which values of $k$ does $f(x) = k$ have three different real solutions?",
+     "sol": [
+      {
+       "p": "Slide a horizontal line up and down the graph. Count how often it crosses."
+      },
+      {
+       "w": "The line $y = k$ must be between the two turning points",
+       "r": "Above or below them it crosses only once.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zeros and turns",
+         "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
+         "a cubic crosses a line at most three times"
+        ]
+       ],
+       "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
+      },
+      {
+       "w": "$-8.13 < k < 6.13$",
+       "r": "Use the heights of the turning points. At those heights there are only two solutions.",
+       "m": "A1"
+      },
+      {
+       "k": "$k = 5$ is inside: $x^3 - 3x^2 - 4x = x(x - 4)(x + 1) = 0$ has three solutions."
+      }
+     ],
+     "ans": "$-8.13 < k < 6.13$"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    13
+   ],
+   "calc": true
+  },
+  {
+   "id": "a2-b-s-f14",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A quartic with a cube inside",
+   "stem": "Let $f(x) = 8x - x^4$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Describe the end behavior and state the $y$-intercept.",
+     "sol": [
+      {
+       "p": "Find the term with the highest power. It is not written first here."
+      },
+      {
+       "w": "The leading term is $-x^4$, so the graph goes down at both ends",
+       "r": "The degree is even and the coefficient is negative.",
+       "m": "A1",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "$n = 4$, $a = -1$"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+      },
+      {
+       "w": "$f(0) = 0$, so the $y$-intercept is $0$",
+       "r": "Put in $x = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Intercepts",
+         "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+         "$x = 0$"
+        ]
+       ],
+       "y": "Every point on an axis has no distance from that axis."
+      },
+      {
+       "k": "$f(10) = 80 - 10\\,000$ and $f(-10) = -80 - 10\\,000$ are both far below zero."
+      }
+     ],
+     "ans": "Down at both ends, $0$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Factor $f(x)$ completely over the real numbers.",
+     "sol": [
+      {
+       "p": "Both terms contain $x$. After it is taken out, look at the number $8$ again."
+      },
+      {
+       "w": "$x(8 - x^3)$",
+       "r": "Take out the common factor.",
+       "m": "M1",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
+      },
+      {
+       "w": "$x(2 - x)(4 + 2x + x^2)$",
+       "r": "Use $8 = 2^3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of cubes",
+         "$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$",
+         "$a = 2$, $b = x$"
+        ]
+       ],
+       "y": "Multiplying out, the middle terms cancel in pairs and only $a^3 - b^3$ is left."
+      },
+      {
+       "w": "$x^2 + 2x + 4$ has the discriminant $4 - 16 = -12$, so it has no real factors",
+       "r": "Check that the last bracket cannot be factored.",
+       "m": "R1",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 1$, $b = 2$, $c = 4$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
+      },
+      {
+       "k": "Try $x = 1$. The factors give $7$, which is also $8 - 1$."
+      }
+     ],
+     "ans": "$x(2 - x)(x^2 + 2x + 4)$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Solve $f(x) \\ge 0$.",
+     "sol": [
+      {
+       "p": "Find the zeros and the sign on each side of them. The ends of the graph help with the signs."
+      },
+      {
+       "w": "$8x - x^4 = 0$ gives $x(8 - x^3) = 0$, so $x = 0$ or $x = 2$",
+       "r": "Use $x^3 = 8$ for the second zero.",
+       "m": "M1",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$x = 0$ or $x^3 = 8$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "w": "$f(1) = 7 > 0$, and both ends are negative",
+       "r": "Test one point between the zeros.",
+       "m": "M1",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         "the sign can change only at $0$ and $2$"
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+      },
+      {
+       "w": "$0 \\le x \\le 2$",
+       "r": "Include the zeros, because the inequality allows $0$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -2 3 -12 12 | fn 8x-x^4 | @ 0,0 2,0]]",
+       "c": ""
+      },
+      {
+       "k": "$f(-1) = -8 - 1 = -9$ and $f(3) = 24 - 81 = -57$, so points outside fail."
+      }
+     ],
+     "ans": "$0 \\le x \\le 2$"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "A cubic crosses the $x$-axis at $0$, touches it at $2$, and passes through $(3, -6)$. Write its equation.",
+     "sol": [
+      {
+       "p": "Crossing gives a single factor and touching gives a square. The extra point fixes the number in front."
+      },
+      {
+       "w": "$y = a\\,x(x - 2)^2$, and $-6 = a(3)(1)^2$",
+       "r": "Let $a$ be the number in front, then put in $(3, -6)$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Repeated factor",
+         "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
+         "touches at $x = 2$"
+        ]
+       ],
+       "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
+      },
+      {
+       "w": "$a = -2$, so $y = -2x(x - 2)^2$",
+       "r": "Divide by $3$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 4 -15 15 | fn -2x(x-2)^2 | tag 1.3,9 e a = −2 | pt 3,-6 ne (3, −6)]]",
+       "c": ""
+      },
+      {
+       "k": "For $x > 2$ every value is negative, which agrees with the point $(3, -6)$."
+      }
+     ],
+     "ans": "$y = -2x(x - 2)^2$"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    1,
+    4,
+    10
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f15",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A quadratic factor",
+   "stem": "$P(x) = x^3 + ax^2 + bx + 10$, and $x^2 - x - 2$ is a factor of $P(x)$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Find $a$ and $b$.",
+     "sol": [
+      {
+       "p": "Split the quadratic factor into two linear factors. Each one gives a zero, and each zero gives an equation."
+      },
+      {
+       "w": "$x^2 - x - 2 = (x - 2)(x + 1)$, so $P(2) = 0$ and $P(-1) = 0$",
+       "r": "Factor, then use both zeros.",
+       "m": "M1",
+       "rules": [
+        [
+         "Factor theorem",
+         "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+         "$c = 2$ and $c = -1$"
+        ]
+       ],
+       "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
+      },
+      {
+       "w": "$4a + 2b = -18$ and $a - b = -9$",
+       "r": "Put in $x = 2$: $8 + 4a + 2b + 10$. Put in $x = -1$: $-1 + a - b + 10$.",
+       "m": "A1"
+      },
+      {
+       "w": "$2a + b = -9$, so $3a = -18$",
+       "r": "Halve the first equation and add the second.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "the terms $b$ and $-b$ cancel"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
+      },
+      {
+       "w": "$a = -6$ and $b = 3$",
+       "r": "Divide by $3$, then use $a - b = -9$.",
+       "m": "A1"
+      },
+      {
+       "k": "Both zeros work: $P(2)$ is $8 - 24 + 6 + 10$ and $P(-1)$ is $-1 - 6 - 3 + 10$, each equal to $0$."
+      }
+     ],
+     "ans": "$a = -6$, $b = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Factor $x^3 - 6x^2 + 3x + 10$ completely.",
+     "sol": [
+      {
+       "p": "One quadratic factor is known, $x^2 - x - 2$. Dividing by it leaves a linear factor."
+      },
+      {
+       "w": "$x^3 - 6x^2 + 3x + 10 = (x^2 - x - 2)(x - 5)$",
+       "r": "Divide: $x^3 \\div x^2 = x$, then $-5x^2 \\div x^2 = -5$. The remainder is $0$.",
+       "m": "M1A1",
+       "rules": [
+        [
+         "Polynomial long division",
+         "divide the leading terms, multiply back, subtract, and repeat",
+         "divisor $x^2 - x - 2$"
+        ]
+       ],
+       "y": "Each round removes the highest power that is left, until what remains is too small to divide."
+      },
+      {
+       "w": "$= (x - 2)(x + 1)(x - 5)$",
+       "r": "Factor the quadratic.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "product $-2$, sum $-1$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "k": "The constants multiply to $(-2)(1)(-5) = 10$, the constant term."
+      }
+     ],
+     "ans": "$(x - 2)(x + 1)(x - 5)$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find the remainder when $x^3 - 6x^2 + 3x + 10$ is divided by $x - 1$. What does it tell you about the graph?",
+     "sol": [
+      {
+       "p": "A remainder can be found without dividing. It is a value of the function."
+      },
+      {
+       "w": "$1 - 6 + 3 + 10 = 8$",
+       "r": "Put in $x = 1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Remainder theorem",
+         "dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$",
+         "$c = 1$"
+        ]
+       ],
+       "y": "$p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$."
+      },
+      {
+       "w": "The graph passes through $(1, 8)$",
+       "r": "The remainder is the height of the graph at $x = 1$.",
+       "m": "R1"
+      },
+      {
+       "k": "From the factors: $(1 - 2)(1 + 1)(1 - 5) = (-1)(2)(-4) = 8$."
+      }
+     ],
+     "ans": "$8$; the point $(1, 8)$ is on the graph"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    5,
+    6,
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f16",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A fourth power and four zeros",
+   "stem": "Let $z = 2 + i$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Use Pascal's triangle to expand $z^4$.",
+     "sol": [
+      {
+       "p": "The fourth row gives five terms. Write each power of $i$ as a real number or a multiple of $i$."
+      },
+      {
+       "w": "$2^4 + 4(2^3)i + 6(2^2)i^2 + 4(2)i^3 + i^4$",
+       "r": "Use the row $1, 4, 6, 4, 1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Pascal's triangle",
+         "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+         "$n = 4$"
+        ]
+       ],
+       "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
+      },
+      {
+       "w": "$16 + 32i - 24 - 8i + 1$",
+       "r": "Use $i^2 = -1$, $i^3 = -i$ and $i^4 = 1$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "$= -7 + 24i$",
+       "r": "Add the real parts and the imaginary parts.",
+       "m": "A1",
+       "rules": [
+        [
+         "Adding complex numbers",
+         "$(a + bi) \\pm (c + di) = (a \\pm c) + (b \\pm d)i$",
+         "real parts $16 - 24 + 1$, imaginary parts $32 - 8$"
+        ]
+       ],
+       "y": "Real parts and imaginary parts are like terms, so each kind is collected on its own."
+      },
+      {
+       "k": "By squaring twice: $z^2 = 3 + 4i$, and $(3 + 4i)^2 = 9 + 24i - 16$."
+      }
+     ],
+     "ans": "$-7 + 24i$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find a quadratic with real coefficients and leading coefficient $1$ that has $z$ as a zero.",
+     "sol": [
+      {
+       "p": "Real coefficients bring in a second zero. The sum and the product of the two give the coefficients."
+      },
+      {
+       "w": "The other zero is $2 - i$",
+       "r": "Take the conjugate of $2 + i$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$2 + i$ and $2 - i$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "w": "Sum $4$, product $4 + 1 = 5$",
+       "r": "Add the zeros, then multiply them.",
+       "m": "M1",
+       "rules": [
+        [
+         "Conjugate product",
+         "$(a + bi)(a - bi) = a^2 + b^2$",
+         "$a = 2$, $b = 1$"
+        ]
+       ],
+       "y": "It is a difference of squares, $a^2 - b^2 i^2$, and $i^2 = -1$."
+      },
+      {
+       "w": "$x^2 - 4x + 5$",
+       "r": "Use minus the sum, then the product.",
+       "m": "A1",
+       "rules": [
+        [
+         "Sum and product of solutions",
+         "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+         "sum $4$, product $5$"
+        ]
+       ],
+       "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
+      },
+      {
+       "k": "Put $z^2 = 3 + 4i$ and $4z = 8 + 4i$ into the quadratic. The terms with $i$ cancel, and $3 - 8 + 5$ is $0$."
+      }
+     ],
+     "ans": "$x^2 - 4x + 5$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "$2 + i$ is a zero of $x^4 - 4x^3 + 6x^2 - 4x + 5$. Find the other three zeros.",
+     "sol": [
+      {
+       "p": "The zero and its conjugate give the factor $x^2 - 4x + 5$. Divide by it to reach the other two."
+      },
+      {
+       "w": "$(x^2 - 4x + 5)(x^2 + 1)$",
+       "r": "Divide the quartic by $x^2 - 4x + 5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Polynomial long division",
+         "divide the leading terms, multiply back, subtract, and repeat",
+         "quotient $x^2 + 1$, remainder $0$"
+        ]
+       ],
+       "y": "Each round removes the highest power that is left, until what remains is too small to divide."
+      },
+      {
+       "w": "$x^2 + 1 = 0$, so $x = \\pm i$",
+       "r": "Solve for the zeros of the second factor.",
+       "m": "A1",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$x^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "w": "The other zeros are $2 - i$, $i$ and $-i$",
+       "r": "Include the conjugate of $2 + i$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$2 + i$ and $2 - i$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "k": "The four zeros add to $4 + 0 = 4$, which matches the coefficient $-4$ of $x^3$."
+      }
+     ],
+     "ans": "$2 - i$, $i$, $-i$"
+    }
+   ],
+   "marks": 9,
+   "pages": [
+    3,
+    8,
+    9
+   ],
+   "calc": false
+  },
+  {
+   "id": "a2-b-s-f17",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A rail track",
+   "stem": "The height of a rail track is $h(x) = 0.01x^3 - 0.3x^2 + 2x + 10$ meters, where $x$ is the horizontal distance in meters from the start, for $0 \\le x \\le 20$.\n\n[[plot 0 21 0 16 | fn 0.01x^3-0.3x^2+2x+10 ; 0 20 | xl x (m) | yl height h (m) | step 5 5]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the greatest height of the track, and where it happens.",
+     "sol": [
+      {
+       "p": "Use the graph on the given domain. Compare the local maximum with the heights at the two ends."
+      },
+      {
+       "w": "The local maximum is $(4.23, 13.8)$",
+       "r": "Graph $h$ for $0 \\le x \\le 20$ and use G-Solv, then MAX.",
+       "m": "M1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "higher than both ends, $h(0) = 10$ and $h(20) = 10$"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "w": "$13.8$ m, at $x = 4.23$ m",
+       "r": "Read both coordinates, $(4.226\\ldots, 13.84\\ldots)$.",
+       "m": "A1"
+      },
+      {
+       "k": "$h(4) = 0.64 - 4.8 + 8 + 10 = 13.84$, very close to the maximum."
+      }
+     ],
+     "ans": "$13.8$ m, at $x = 4.23$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "State the range of $h$ for $0 \\le x \\le 20$.",
+     "sol": [
+      {
+       "p": "The range goes from the lowest height to the highest one. Look for the lowest point inside the domain."
+      },
+      {
+       "w": "The local minimum is $(15.8, 6.15)$",
+       "r": "Use G-Solv, then MIN. It is lower than both ends.",
+       "m": "M1",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "lowest point on $0 \\le x \\le 20$"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "w": "$6.15 \\le h \\le 13.8$",
+       "r": "Join it with the greatest height, $13.84\\ldots$ m.",
+       "m": "A1",
+       "rules": [
+        [
+         "Domain and range",
+         "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+         "the outputs for $0 \\le x \\le 20$"
+        ]
+       ],
+       "y": "The domain is read along the horizontal axis and the range along the vertical one."
+      },
+      {
+       "k": "The two turns are the same distance from $h(10) = 10$: $13.85 - 10 = 3.85$ and $10 - 6.15 = 3.85$."
+      }
+     ],
+     "ans": "$6.15 \\le h \\le 13.8$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Show that the track is exactly $12$ m high at some point between $x = 7$ and $x = 8$, then find that point.",
+     "sol": [
+      {
+       "p": "Show that $12$ lies between the heights at the two ends. Then let the calculator find the point."
+      },
+      {
+       "w": "$h(7) = 12.73$ and $h(8) = 11.92$",
+       "r": "Put in both ends.",
+       "m": "M1"
+      },
+      {
+       "w": "$12$ is between these heights and $h$ is continuous, so $h(x) = 12$ in between",
+       "r": "Name the reason.",
+       "m": "R1",
+       "rules": [
+        [
+         "Intermediate value theorem",
+         "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+         "$k = 12$, from $12.73$ to $11.92$"
+        ]
+       ],
+       "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+      },
+      {
+       "w": "$x = 7.91$ m",
+       "r": "Graph $y = 12$ too and use G-Solv, then ISCT.",
+       "m": "A1",
+       "rules": [
+        [
+         "Intersections",
+         "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+         "$h(x) = 12$"
+        ]
+       ],
+       "y": "At a meeting point both graphs have the same height for the same input."
+      },
+      {
+       "k": "$h(7.9) = 12.007$ and $h(8) = 11.92$, so $12$ is reached just after $7.9$."
+      }
+     ],
+     "ans": "$x = 7.91$ m"
+    },
+    {
+     "label": "d",
+     "marks": 2,
+     "text": "A second track has the height $0.01x^3 - 0.35x^2 + 2.2x + 6$ meters. Write the vertical distance from the second track up to the first as a polynomial.",
+     "sol": [
+      {
+       "p": "A distance upward is the top height minus the bottom height. Keep the whole second rule in a bracket."
+      },
+      {
+       "w": "$(0.01x^3 - 0.3x^2 + 2x + 10) - (0.01x^3 - 0.35x^2 + 2.2x + 6)$",
+       "r": "Subtract the lower track from the upper one.",
+       "m": "M1",
+       "rules": [
+        [
+         "Vertical distance",
+         "$d(x) = \\text{upper height} - \\text{lower height}$, taken at the same $x$",
+         "upper $h(x)$, lower the second track"
+        ]
+       ],
+       "y": "Both points are straight above one another, so their gap is the difference of their $y$-values."
+      },
+      {
+       "w": "$= 0.05x^2 - 0.2x + 4$",
+       "r": "Change every sign in the second bracket and combine the like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "the $x^3$ terms cancel"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 10$ the heights are $10$ and $3$, a distance of $7$, and $5 - 2 + 4 = 7$."
+      }
+     ],
+     "ans": "$0.05x^2 - 0.2x + 4$"
     }
    ],
    "marks": 9,

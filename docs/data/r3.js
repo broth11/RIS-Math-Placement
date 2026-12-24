@@ -3943,16 +3943,16 @@ window.UNITS.r3={
  ],
  "set": [
   {
-   "id": "r3-s-m1",
+   "id": "r3-a-s-m1",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "The lines $y = x + 4$ and $y = -x + 2$ are graphed. Which point do they share?",
    "opts": [
     {
-     "t": "$(3, -1)$",
-     "fb": "This is on the second line only.",
+     "t": "$(1, 5)$",
+     "fb": "This is on the first line only.",
      "ok": false,
-     "y": "Checked the point in the second equation only."
+     "y": "Checked the point in the first equation only."
     },
     {
      "t": "$(-1, 3)$",
@@ -3966,10 +3966,10 @@ window.UNITS.r3={
      "y": "Took the point midway between the two $y$-intercepts without testing it."
     },
     {
-     "t": "$(1, 5)$",
-     "fb": "This is on the first line only.",
+     "t": "$(3, -1)$",
+     "fb": "This is on the second line only.",
      "ok": false,
-     "y": "Checked the point in the first equation only."
+     "y": "Checked the point in the second equation only."
     }
    ],
    "sol": [
@@ -4007,7 +4007,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-m2",
+   "id": "r3-a-s-m2",
    "type": "mcq",
    "kind": "First step",
    "stem": "Which substitution is correct for $x = 5 - 2y$ and $3x + y = 0$?",
@@ -4019,15 +4019,15 @@ window.UNITS.r3={
      "y": "Replaced $x$ and then left an $x$ behind in place of $y$."
     },
     {
+     "t": "$3(5 - 2y) + y = 0$",
+     "fb": "The whole expression for $x$ goes in a bracket.",
+     "ok": true
+    },
+    {
      "t": "$5 - 2y + y = 0$",
      "fb": "The $3$ is missing.",
      "ok": false,
      "y": "Dropped the $3$ that stood in front of $x$."
-    },
-    {
-     "t": "$3(5 - 2y) + y = 0$",
-     "fb": "The whole expression for $x$ goes in a bracket.",
-     "ok": true
     },
     {
      "t": "$15 - 2y + y = 0$",
@@ -4075,7 +4075,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-m3",
+   "id": "r3-a-s-m3",
    "type": "mcq",
    "kind": "Common mistake",
    "stem": "A student subtracts $2x - 5y = 4$ from $2x + y = 10$ and gets $-4y = 6$. What is wrong?",
@@ -4087,12 +4087,6 @@ window.UNITS.r3={
      "y": "Thought the matching $x$-terms stay after subtracting."
     },
     {
-     "t": "$10 - 4$ is not $6$",
-     "fb": "The right side is correct.",
-     "ok": false,
-     "y": "Blamed the right side, although $10 - 4 = 6$ is correct."
-    },
-    {
      "t": "They should have added the equations",
      "fb": "Adding gives $4x - 4y = 14$, which removes nothing.",
      "ok": false,
@@ -4102,6 +4096,12 @@ window.UNITS.r3={
      "t": "$y - (-5y)$ is $6y$",
      "fb": "Subtracting a negative term adds it, so $6y = 6$.",
      "ok": true
+    },
+    {
+     "t": "$10 - 4$ is not $6$",
+     "fb": "The right side is correct.",
+     "ok": false,
+     "y": "Blamed the right side, although $10 - 4 = 6$ is correct."
     }
    ],
    "sol": [
@@ -4139,7 +4139,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-m4",
+   "id": "r3-a-s-m4",
    "type": "mcq",
    "kind": "Conclusion",
    "stem": "Which description fits two lines with different slopes?",
@@ -4151,10 +4151,10 @@ window.UNITS.r3={
      "y": "Looked at the intercepts although the slopes already decide it."
     },
     {
-     "t": "No solution: inconsistent",
-     "fb": "This needs equal slopes and different intercepts.",
+     "t": "Infinitely many solutions: dependent",
+     "fb": "This needs the same line twice.",
      "ok": false,
-     "y": "Gave parallel lines the property of lines that cross."
+     "y": "Gave one line written twice the property of crossing lines."
     },
     {
      "t": "One solution: consistent and independent",
@@ -4162,10 +4162,10 @@ window.UNITS.r3={
      "ok": true
     },
     {
-     "t": "Infinitely many solutions: dependent",
-     "fb": "This needs the same line twice.",
+     "t": "No solution: inconsistent",
+     "fb": "This needs equal slopes and different intercepts.",
      "ok": false,
-     "y": "Gave one line written twice the property of crossing lines."
+     "y": "Gave parallel lines the property of lines that cross."
     }
    ],
    "sol": [
@@ -4211,17 +4211,11 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-m5",
+   "id": "r3-a-s-m5",
    "type": "mcq",
    "kind": "First step",
    "stem": "A rope of $50$ m is cut into two pieces. One piece is $8$ m longer than the other. Which system is correct?",
    "opts": [
-    {
-     "t": "$x + y = 50$ and $x = 8y$",
-     "fb": "\"$8$ m longer\" is an addition.",
-     "ok": false,
-     "y": "Read \"$8$ m longer\" as \"$8$ times as long\"."
-    },
     {
      "t": "$x - y = 50$ and $x + y = 8$",
      "fb": "The sum and the difference are swapped.",
@@ -4229,15 +4223,21 @@ window.UNITS.r3={
      "y": "Gave the total to the difference and the difference to the total."
     },
     {
-     "t": "$x + y = 50$ and $x = y + 8$",
-     "fb": "The pieces add to $50$, and $x$ is the longer one.",
-     "ok": true
+     "t": "$x + y = 50$ and $x = 8y$",
+     "fb": "\"$8$ m longer\" is an addition.",
+     "ok": false,
+     "y": "Read \"$8$ m longer\" as \"$8$ times as long\"."
     },
     {
      "t": "$x + y = 58$ and $x = y$",
      "fb": "The pieces are not equal.",
      "ok": false,
      "y": "Added the extra $8$ to the total and made the pieces equal."
+    },
+    {
+     "t": "$x + y = 50$ and $x = y + 8$",
+     "fb": "The pieces add to $50$, and $x$ is the longer one.",
+     "ok": true
     }
    ],
    "sol": [
@@ -4275,16 +4275,16 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-m6",
+   "id": "r3-a-s-m6",
    "type": "mcq",
    "kind": "Key idea",
    "stem": "Which inequality has this graph?\n\n[[plot -8 8 -6 6 | grid | half 2,-1 >]]",
    "opts": [
     {
-     "t": "$y > -x + 2$",
-     "fb": "The slope is $2$ and the $y$-intercept is $-1$.",
+     "t": "$y \\ge 2x - 1$",
+     "fb": "This needs a solid line.",
      "ok": false,
-     "y": "Misread the slope and the intercept of the dashed line."
+     "y": "Used a symbol that includes the line, although the line is dashed."
     },
     {
      "t": "$y > 2x - 1$",
@@ -4292,10 +4292,10 @@ window.UNITS.r3={
      "ok": true
     },
     {
-     "t": "$y \\ge 2x - 1$",
-     "fb": "This needs a solid line.",
+     "t": "$y > -x + 2$",
+     "fb": "The slope is $2$ and the $y$-intercept is $-1$.",
      "ok": false,
-     "y": "Used a symbol that includes the line, although the line is dashed."
+     "y": "Misread the slope and the intercept of the dashed line."
     },
     {
      "t": "$y < 2x - 1$",
@@ -4343,7 +4343,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-m7",
+   "id": "r3-a-s-m7",
    "type": "mcq",
    "kind": "Definition",
    "stem": "Which system describes \"$x$ and $y$ are positive and their sum is less than $10$\"?",
@@ -4415,7 +4415,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f1",
+   "id": "r3-a-s-f1",
    "type": "frq",
    "level": "On-level",
    "title": "Graph a system",
@@ -4487,7 +4487,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f2",
+   "id": "r3-a-s-f2",
    "type": "frq",
    "level": "On-level",
    "title": "Substitute",
@@ -4555,7 +4555,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f3",
+   "id": "r3-a-s-f3",
    "type": "frq",
    "level": "On-level",
    "title": "Eliminate",
@@ -4623,7 +4623,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f4",
+   "id": "r3-a-s-f4",
    "type": "frq",
    "level": "On-level",
    "title": "Classify",
@@ -4721,7 +4721,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f5",
+   "id": "r3-a-s-f5",
    "type": "frq",
    "level": "On-level",
    "title": "Theater seats",
@@ -4804,7 +4804,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f6",
+   "id": "r3-a-s-f6",
    "type": "frq",
    "level": "On-level",
    "title": "Shade the side",
@@ -4876,7 +4876,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f7",
+   "id": "r3-a-s-f7",
    "type": "frq",
    "level": "On-level",
    "title": "Find the region",
@@ -4987,7 +4987,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f8",
+   "id": "r3-a-s-f8",
    "type": "frq",
    "level": "Multistage",
    "title": "Two gyms",
@@ -5149,7 +5149,7 @@ window.UNITS.r3={
    "calc": true
   },
   {
-   "id": "r3-s-f9",
+   "id": "r3-a-s-f9",
    "type": "frq",
    "level": "Multistage",
    "title": "A triangle of solutions",
@@ -5308,6 +5308,1423 @@ window.UNITS.r3={
       }
      ],
      "ans": "$27$ square units"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    3,
+    6,
+    7
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "r3-b-s-m1",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which system has the solution $(2, -1)$?",
+   "opts": [
+    {
+     "t": "$x - y = 1$ and $2x - y = 5$",
+     "fb": "Test the point in the first equation.",
+     "ok": false,
+     "y": "The second equation works, but $2 - (-1) = 3$, not $1$."
+    },
+    {
+     "t": "$x + y = 3$ and $2x - y = 3$",
+     "fb": "Be careful with the sign of $-1$.",
+     "ok": false,
+     "y": "Used $y = 1$ in place of $y = -1$."
+    },
+    {
+     "t": "$x + y = 1$ and $2x - y = 5$",
+     "fb": "$2 - 1 = 1$ and $4 + 1 = 5$.",
+     "ok": true
+    },
+    {
+     "t": "$x + y = 1$ and $2x + y = 5$",
+     "fb": "Test the point in the second equation.",
+     "ok": false,
+     "y": "The first equation works, but $2(2) + (-1) = 3$, not $5$."
+    }
+   ],
+   "sol": [
+    {
+     "p": "You do not have to solve four systems. Put the point into each equation and look for a pair that both work."
+    },
+    {
+     "w": "$2 + (-1) = 1$",
+     "r": "Test $(2, -1)$ in $x + y = 1$.",
+     "rules": [
+      [
+       "Solution of a system",
+       "the values that make both equations true at once",
+       "$x = 2$, $y = -1$"
+      ]
+     ],
+     "y": "On a graph those values are a point on both lines, which is where the lines cross."
+    },
+    {
+     "w": "$2(2) - (-1) = 4 + 1 = 5$",
+     "r": "Test the same point in $2x - y = 5$."
+    },
+    {
+     "k": "Adding the two equations gives $3x = 6$, so $x = 2$ is the only possible value."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-m2",
+   "type": "mcq",
+   "kind": "Common mistake",
+   "stem": "A student solves $y = 2x - 3$ and $4x - 5y = 9$. Which line is correct after the substitution and expanding?",
+   "opts": [
+    {
+     "t": "$4x - 10x - 3 = 9$",
+     "fb": "The $-5$ multiplies the whole bracket.",
+     "ok": false,
+     "y": "Multiplied only $2x$ by $-5$ and left the $-3$ as it was."
+    },
+    {
+     "t": "$4x - 5(2x) = 9 - 3$",
+     "fb": "The $-3$ belongs to the expression for $y$.",
+     "ok": false,
+     "y": "Moved the $-3$ out of the bracket without multiplying it by $-5$."
+    },
+    {
+     "t": "$4x - 10x - 15 = 9$",
+     "fb": "Multiply $-5$ by $-3$.",
+     "ok": false,
+     "y": "Gave the wrong sign to the last product. Two negatives multiply to a positive."
+    },
+    {
+     "t": "$4x - 10x + 15 = 9$",
+     "fb": "$-5(2x - 3) = -10x + 15$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The whole expression for $y$ goes in a bracket, so the $-5$ has two terms to multiply."
+    },
+    {
+     "w": "$4x - 5(2x - 3) = 9$",
+     "r": "Replace $y$ with $2x - 3$, in a bracket.",
+     "rules": [
+      [
+       "Substitution",
+       "if two expressions are equal, one can replace the other",
+       "$y$ and $2x - 3$ are equal"
+      ]
+     ],
+     "y": "Equal things have the same value, so swapping them changes nothing."
+    },
+    {
+     "w": "$4x - 10x + 15 = 9$",
+     "r": "Expand the bracket.",
+     "rules": [
+      [
+       "Distributive property",
+       "$a(b \\pm c) = ab \\pm ac$",
+       "$-5$ multiplies both $2x$ and $-3$"
+      ]
+     ],
+     "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+    },
+    {
+     "k": "This gives $x = 1$ and $y = -1$, and $4(1) - 5(-1) = 9$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-m3",
+   "type": "mcq",
+   "kind": "First step",
+   "stem": "Which step removes $y$ from $3x + 2y = 7$ and $5x - 6y = 21$ in one addition?",
+   "opts": [
+    {
+     "t": "Multiply the second equation by $3$, then add",
+     "fb": "Work out the $y$-terms.",
+     "ok": false,
+     "y": "This gives $2y$ and $-18y$, which are even further from cancelling."
+    },
+    {
+     "t": "Multiply the first equation by $3$, then add",
+     "fb": "This makes $6y$ and $-6y$.",
+     "ok": true
+    },
+    {
+     "t": "Multiply the first equation by $-3$, then add",
+     "fb": "Work out the $y$-terms.",
+     "ok": false,
+     "y": "This gives $-6y$ and $-6y$, which add to $-12y$. They need opposite signs."
+    },
+    {
+     "t": "Add the equations as they are",
+     "fb": "Work out $2y + (-6y)$.",
+     "ok": false,
+     "y": "This leaves $-4y$. The terms cancel only when their sizes match."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Terms cancel in an addition when they are opposites. Look at $2y$ and $-6y$ and make one match the other."
+    },
+    {
+     "w": "$9x + 6y = 21$",
+     "r": "Multiply every term of the first equation by $3$.",
+     "rules": [
+      [
+       "Scaling an equation",
+       "multiplying both sides by the same nonzero number keeps the solutions",
+       "the multiplier is $3$"
+      ]
+     ],
+     "y": "A balance stays level when everything on both sides is scaled alike."
+    },
+    {
+     "w": "$14x = 42$",
+     "r": "Add $5x - 6y = 21$, so that $6y$ and $-6y$ cancel.",
+     "rules": [
+      [
+       "Adding equations",
+       "if $p = q$ and $r = s$, then $p + r = q + s$",
+       "the left sides are added and the right sides are added"
+      ]
+     ],
+     "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
+    },
+    {
+     "k": "This gives $x = 3$ and $y = -1$, and $5(3) - 6(-1) = 21$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-m4",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "For which value of $k$ do $y = 3x + k$ and $6x - 2y = 8$ have infinitely many solutions?",
+   "opts": [
+    {
+     "t": "$8$",
+     "fb": "Write the second equation with $y$ alone.",
+     "ok": false,
+     "y": "Took the constant from standard form. It is the intercept only after $y$ is alone."
+    },
+    {
+     "t": "No value of $k$",
+     "fb": "Compare the slopes of the two lines.",
+     "ok": false,
+     "y": "The slopes are equal, so the right intercept does make them the same line."
+    },
+    {
+     "t": "$4$",
+     "fb": "Be careful with signs when you divide by $-2$.",
+     "ok": false,
+     "y": "Made a sign slip: $\\dfrac{8}{-2}$ is negative. With $k = 4$ the lines are parallel."
+    },
+    {
+     "t": "$-4$",
+     "fb": "Then both equations describe $y = 3x - 4$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "Infinitely many solutions means one line written in two ways. Put the second equation in the same form as the first."
+    },
+    {
+     "w": "$-2y = -6x + 8$, so $y = 3x - 4$",
+     "r": "Subtract $6x$, then divide every term by $-2$.",
+     "rules": [
+      [
+       "Slope-intercept form",
+       "$y = mx + b$",
+       "$m = 3$, $b = -4$"
+      ]
+     ],
+     "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+    },
+    {
+     "w": "$k = -4$",
+     "r": "Match the intercepts, because the slopes are already equal.",
+     "rules": [
+      [
+       "Number of solutions of a system",
+       "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+       "same slope and same intercept"
+      ]
+     ],
+     "y": "Each solution is a point that the two lines share."
+    },
+    {
+     "k": "The point $(0, -4)$ fits the second equation too: $6(0) - 2(-4) = 8$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-m5",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which situation is described by $x + y = 12$ and $20x + 50y = 360$?",
+   "opts": [
+    {
+     "t": "$20$ pens and $50$ books cost $360$ baht, and there are $12$ kinds",
+     "fb": "$x$ and $y$ are added to make $12$.",
+     "ok": false,
+     "y": "Read the prices as numbers of items."
+    },
+    {
+     "t": "$12$ banknotes of $20$ baht and some of $50$ baht are worth $360$ baht",
+     "fb": "Which number of notes is $12$ in the first equation?",
+     "ok": false,
+     "y": "Here $12$ would be $x$ alone, but the equation says that both kinds together make $12$."
+    },
+    {
+     "t": "A pen and a book cost $12$ baht together, and $360$ of them are sold",
+     "fb": "Work out what $20x$ would mean.",
+     "ok": false,
+     "y": "Mixed up the total value with a number of items."
+    },
+    {
+     "t": "$12$ banknotes, some of $20$ baht and some of $50$ baht, are worth $360$ baht",
+     "fb": "$x$ and $y$ count the two kinds of note.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "p": "The first equation adds two unknown numbers. The second multiplies each of them by a value, so $20$ and $50$ belong to one item each."
+    },
+    {
+     "w": "$x + y = 12$: there are $12$ items",
+     "r": "Read the first equation as a count."
+    },
+    {
+     "w": "$20x + 50y = 360$: the items are worth $360$",
+     "r": "Read the second equation as a value: number times value for each kind."
+    },
+    {
+     "k": "$8$ notes of $20$ baht and $4$ notes of $50$ baht are $12$ notes worth $160 + 200 = 360$ baht."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-m6",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which description fits the graph of $3x - y \\ge 2$?",
+   "opts": [
+    {
+     "t": "Solid line $y = 3x - 2$, shaded below",
+     "fb": "Rewriting gives $y \\le 3x - 2$.",
+     "ok": true
+    },
+    {
+     "t": "Solid line $y = 3x + 2$, shaded below",
+     "fb": "Find the $y$-intercept again.",
+     "ok": false,
+     "y": "Changed the sign of $3x$ correctly but not the sign of the constant."
+    },
+    {
+     "t": "Solid line $y = 3x - 2$, shaded above",
+     "fb": "Test the point $(0, 0)$.",
+     "ok": false,
+     "y": "Forgot to reverse the symbol when dividing by $-1$."
+    },
+    {
+     "t": "Dashed line $y = 3x - 2$, shaded below",
+     "fb": "Look at the symbol again.",
+     "ok": false,
+     "y": "A dashed line leaves the boundary out, but $\\ge$ includes it."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Get $y$ alone first. Watch what happens to the symbol, because the $y$-term is negative."
+    },
+    {
+     "w": "$-y \\ge -3x + 2$, so $y \\le 3x - 2$",
+     "r": "Subtract $3x$, then multiply by $-1$ and reverse the symbol.",
+     "rules": [
+      [
+       "Multiplying by a negative number",
+       "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+       "$c = -1$"
+      ]
+     ],
+     "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+    },
+    {
+     "w": "Solid line, shaded below",
+     "r": "Use $\\le$: the line is included, and smaller $y$-values are wanted.",
+     "rules": [
+      [
+       "Boundary line",
+       "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+       "the symbol is $\\le$"
+      ],
+      [
+       "Shading above or below",
+       "with $y$ alone on the left, $>$ and $\\ge$ shade above the line, and $<$ and $\\le$ shade below",
+       "$\\le$ shades below"
+      ]
+     ],
+     "y": "A solid line says that the points on it are solutions too.\nA point above the line has a greater $y$-value than the line has at the same $x$."
+    },
+    {
+     "f": "[[plot -4 6 -6 6 | grid | half 3,-2 <=]]",
+     "c": ""
+    },
+    {
+     "k": "The point $(3, 0)$ is in the shaded side, and $3(3) - 0 = 9 \\ge 2$ is true."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-m7",
+   "type": "mcq",
+   "kind": "Key idea",
+   "stem": "Which system has the darker region as its solution?\n\n[[plot -6 6 -5 7 | grid | half -1,2 < | halfx -1 >=]]",
+   "opts": [
+    {
+     "t": "$y < -x + 2$ and $x \\ge -1$",
+     "fb": "Below the dashed line, and on or to the right of the solid line.",
+     "ok": true
+    },
+    {
+     "t": "$y < -x + 2$ and $x \\le -1$",
+     "fb": "Test the point $(0, 0)$, which is in the region.",
+     "ok": false,
+     "y": "Chose the left side of the vertical line, but the region is on its right."
+    },
+    {
+     "t": "$y > -x + 2$ and $x \\ge -1$",
+     "fb": "Test the point $(0, 0)$, which is in the region.",
+     "ok": false,
+     "y": "Read the side of the slanted line the wrong way round."
+    },
+    {
+     "t": "$y \\le -x + 2$ and $x > -1$",
+     "fb": "Compare the dashed line and the solid line.",
+     "ok": false,
+     "y": "Swapped the two kinds of boundary: dashed means not included."
+    }
+   ],
+   "sol": [
+    {
+     "p": "Take one boundary at a time. For each one decide solid or dashed, then which side."
+    },
+    {
+     "w": "Slanted line, dashed, shaded below: $y < -x + 2$",
+     "r": "Read the intercept $2$ and the slope $-1$.",
+     "rules": [
+      [
+       "Boundary line",
+       "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+       "dashed means $<$ or $>$"
+      ]
+     ],
+     "y": "A solid line says that the points on it are solutions too."
+    },
+    {
+     "w": "Vertical line, solid, shaded to the right: $x \\ge -1$",
+     "r": "Read the line through $-1$ on the $x$-axis.",
+     "rules": [
+      [
+       "System of inequalities",
+       "a solution makes every inequality true at the same time",
+       "the darker region makes both true"
+      ]
+     ],
+     "y": "On a graph these are the points where all the shadings overlap."
+    },
+    {
+     "k": "The point $(0, 0)$ is in the darker region, and $0 < 2$ and $0 \\ge -1$ are both true."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "One line is drawn",
+   "stem": "The line $p$ is drawn on this graph.\n\n[[plot -7 7 -4 7 | grid | line -0.5,1 | pt 0,1 ne (0, 1) | pt 2,0 ne (2, 0) | name 5,-0.8 p]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "Write the equation of $p$ in slope-intercept form.",
+     "sol": [
+      {
+       "p": "Both intercepts are marked, so the starting height and the slope can be read."
+      },
+      {
+       "w": "$y = -\\dfrac{1}{2}x + 1$",
+       "r": "Start at $1$ and go down $1$ for every $2$ across.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = -\\tfrac12$, $b = 1$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "At $x = 2$ the height is $-1 + 1 = 0$, the other marked point."
+      }
+     ],
+     "ans": "$y = -\\dfrac{1}{2}x + 1$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Add the line $2x - y = -6$ to the graph, and write the solution of the system.",
+     "sol": [
+      {
+       "p": "The new line is easiest to draw once $y$ is alone. The solution is the point on both lines."
+      },
+      {
+       "w": "$y = 2x + 6$",
+       "r": "Subtract $2x$, then multiply every term by $-1$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = 2$, $b = 6$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "[[plot -7 7 -4 7 | grid | line -0.5,1 | line 2,6 | pt -2,2 w (−2, 2) | name 5,-0.8 p]]",
+       "r": "Start at $(0, 6)$ and go down $2$ for each step to the left.",
+       "m": "A1"
+      },
+      {
+       "w": "$(-2, 2)$",
+       "r": "Read the point where the lines cross.",
+       "m": "A1",
+       "rules": [
+        [
+         "Solution of a system",
+         "the values that make both equations true at once",
+         "$x = -2$, $y = 2$"
+        ]
+       ],
+       "y": "On a graph those values are a point on both lines, which is where the lines cross."
+      },
+      {
+       "k": "The point fits both equations: $2(-2) - 2 = -6$, and $-\\tfrac12(-2) + 1 = 2$."
+      }
+     ],
+     "ans": "$(-2, 2)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two angles",
+   "stem": "Two angles, $x^\\circ$ and $y^\\circ$, make a right angle together. This gives the system $x + y = 90$ and $y = 3x - 6$.\n\n[[geo auto | seg 0,0 6,0 | seg 0,0 0,6 | seg 0,0 5.48,2.44 | ang 0,0 6,0 5.48,2.44 x° | ang 0,0 5.48,2.44 0,6 y°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "Solve the system by substitution, and write the size of each angle.",
+     "sol": [
+      {
+       "p": "The second equation already gives $y$ in terms of $x$, so it can go straight into the first one."
+      },
+      {
+       "w": "$x + (3x - 6) = 90$",
+       "r": "Replace $y$ with $3x - 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$y$ and $3x - 6$ are equal"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "w": "$4x - 6 = 90$, so $4x = 96$",
+       "r": "Combine like terms, then add $6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$x + 3x = 4x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "w": "$x = 24$",
+       "r": "Divide both sides by $4$.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 3(24) - 6 = 66$",
+       "r": "Put $x = 24$ into the second equation.",
+       "m": "A1"
+      },
+      {
+       "k": "The two angles make $24^\\circ + 66^\\circ = 90^\\circ$."
+      }
+     ],
+     "ans": "$24^\\circ$ and $66^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A line with missing coefficients",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 4,
+     "text": "The line $ax + by = 6$ passes through $(3, -2)$ and $(-3, 6)$. Use elimination to find $a$ and $b$.",
+     "sol": [
+      {
+       "p": "Each point makes the equation true, which gives two equations. This time $a$ and $b$ are the unknowns."
+      },
+      {
+       "w": "$3a - 2b = 6$ and $-3a + 6b = 6$",
+       "r": "Substitute each point into $ax + by = 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Point on a line",
+         "a point is on a line when its coordinates make the equation true",
+         "$(3, -2)$ and $(-3, 6)$"
+        ]
+       ],
+       "y": "The line is the picture of every pair $(x, y)$ that satisfies the equation."
+      },
+      {
+       "w": "$4b = 12$",
+       "r": "Add the equations, so that $3a$ and $-3a$ cancel.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "$3a - 3a = 0$ and $-2b + 6b = 4b$"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
+      },
+      {
+       "w": "$b = 3$",
+       "r": "Divide both sides by $4$.",
+       "m": "A1"
+      },
+      {
+       "w": "$3a - 6 = 6$, so $a = 4$",
+       "r": "Put $b = 3$ into the first equation.",
+       "m": "A1"
+      },
+      {
+       "k": "The line is $4x + 3y = 6$, and $4(-3) + 3(6) = 6$."
+      }
+     ],
+     "ans": "$a = 4$, $b = 3$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Make it, then name it",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the value of $k$ for which $y = kx + 1$ and $3x - 4y = 8$ have no solution.",
+     "sol": [
+      {
+       "p": "No solution means parallel lines, so the slopes must match. Find the slope of the second line."
+      },
+      {
+       "w": "$-4y = -3x + 8$, so $y = \\dfrac{3}{4}x - 2$",
+       "r": "Get $y$ alone in the second equation.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = \\tfrac34$, $b = -2$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$k = \\dfrac{3}{4}$",
+       "r": "Use the same slope. The intercepts, $1$ and $-2$, are different.",
+       "m": "A1",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "same slope, different intercepts"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "k": "The two lines are always $1 - (-2) = 3$ apart in height, so they never meet."
+      }
+     ],
+     "ans": "$k = \\dfrac{3}{4}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Say how many solutions $3x + y = 2$ and $3x - y = 2$ have. Is the system consistent or inconsistent, and dependent or independent?",
+     "sol": [
+      {
+       "p": "The equations look alike, but the sign of $y$ differs. Compare the slopes."
+      },
+      {
+       "w": "$y = -3x + 2$ and $y = 3x - 2$ have slopes $-3$ and $3$, so there is one solution",
+       "r": "Write both with $y$ alone and compare.",
+       "m": "A1",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "the slopes are different"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "w": "Consistent and independent",
+       "r": "Use the names: there is a solution, and the lines are different.",
+       "m": "A1",
+       "rules": [
+        [
+         "Names for systems",
+         "consistent: at least one solution; inconsistent: none; dependent: both equations give the same line; independent: different lines",
+         "one solution, two different lines"
+        ]
+       ],
+       "y": "Consistent asks whether the equations can be true together. Dependent asks whether the second one adds anything new."
+      },
+      {
+       "k": "Adding the equations gives $6x = 4$, which has exactly one answer."
+      }
+     ],
+     "ans": "One solution; consistent and independent"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Packing eggs",
+   "stem": "$3$ small boxes and $2$ large boxes hold $96$ eggs. $1$ small box and $4$ large boxes hold $112$ eggs. All the boxes are full.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Let $s$ and $l$ be the numbers of eggs in one small box and in one large box. Write a system of equations.",
+     "sol": [
+      {
+       "p": "Each sentence describes a set of boxes and its total, so each one becomes an equation."
+      },
+      {
+       "w": "$3s + 2l = 96$",
+       "r": "Write the first sentence: number of boxes times eggs in each box.",
+       "m": "A1"
+      },
+      {
+       "w": "$s + 4l = 112$",
+       "r": "Write the second sentence in the same way.",
+       "m": "A1"
+      },
+      {
+       "k": "All the terms count eggs, on both sides, so the units agree."
+      }
+     ],
+     "ans": "$3s + 2l = 96$ and $s + 4l = 112$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "How many eggs does each kind of box hold?",
+     "sol": [
+      {
+       "p": "One equation has $s$ with no number in front, so $s$ is easy to replace."
+      },
+      {
+       "h": "Method 1: Substitution"
+      },
+      {
+       "w": "$s = 112 - 4l$, so $3(112 - 4l) + 2l = 96$",
+       "r": "Get $s$ alone in $s + 4l = 112$ and put it into the first equation.",
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$s$ and $112 - 4l$ are equal"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "w": "$336 - 10l = 96$, so $l = 24$",
+       "r": "Expand, combine, then solve for $l$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$3$ multiplies $112 - 4l$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "w": "$s = 112 - 4(24) = 16$",
+       "r": "Put $l = 24$ into the expression for $s$.",
+       "m": "A1"
+      },
+      {
+       "h": "Method 2: Elimination"
+      },
+      {
+       "w": "$6s + 4l = 192$, so $5s = 80$",
+       "r": "Double the first equation, then subtract $s + 4l = 112$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Scaling an equation",
+         "multiplying both sides by the same nonzero number keeps the solutions",
+         "the multiplier is $2$"
+        ]
+       ],
+       "y": "A balance stays level when everything on both sides is scaled alike."
+      },
+      {
+       "w": "$s = 16$",
+       "r": "Divide both sides by $5$.",
+       "m": "A1"
+      },
+      {
+       "w": "$16 + 4l = 112$, so $l = 24$",
+       "r": "Put $s = 16$ into the second equation.",
+       "m": "A1"
+      },
+      {
+       "k": "Three small boxes hold $48$ eggs, two large ones hold $48$, and together that is $96$."
+      }
+     ],
+     "ans": "$16$ eggs in a small box and $24$ in a large box"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Read the shading",
+   "stem": "The graph shows an inequality.\n\n[[plot -4 8 -4 7 | grid | half -0.75,3 < | tag 0,3 ne (0, 3) | tag 4,0 ne (4, 0)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Write the inequality.",
+     "sol": [
+      {
+       "p": "First find the equation of the boundary. Then the shading and the style of the line give the symbol."
+      },
+      {
+       "w": "Slope of the boundary: $\\dfrac{0 - 3}{4 - 0} = -\\dfrac{3}{4}$",
+       "r": "Use the two intercepts.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope",
+         "$m = \\dfrac{y_2 - y_1}{x_2 - x_1}$",
+         "$(x_1, y_1) = (0, 3)$, $(x_2, y_2) = (4, 0)$"
+        ]
+       ],
+       "y": "Slope is the change in $y$ for each step of $1$ in $x$, so share the total change in $y$ over the total change in $x$."
+      },
+      {
+       "w": "The boundary is $y = -\\dfrac{3}{4}x + 3$",
+       "r": "Use the $y$-intercept, $3$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "slope $-\\tfrac34$, intercept $3$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$y < -\\dfrac{3}{4}x + 3$",
+       "r": "Choose $<$: the line is dashed and the shading is below it.",
+       "m": "A1",
+       "rules": [
+        [
+         "Shading above or below",
+         "with $y$ alone on the left, $>$ and $\\ge$ shade above the line, and $<$ and $\\le$ shade below",
+         "shaded below, so $y$ is less than the line"
+        ]
+       ],
+       "y": "A point above the line has a greater $y$-value than the line has at the same $x$."
+      },
+      {
+       "k": "The origin is shaded, and $0 < 3$ is true."
+      }
+     ],
+     "ans": "$y < -\\dfrac{3}{4}x + 3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Is $(4, 0)$ a solution? Give a reason.",
+     "sol": [
+      {
+       "p": "This point is on the boundary, so the style of the line decides."
+      },
+      {
+       "w": "No. The dashed line is not part of the solution.",
+       "r": "Look at whether the boundary is included.",
+       "m": "R1",
+       "rules": [
+        [
+         "Boundary line",
+         "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+         "the line is dashed"
+        ]
+       ],
+       "y": "A solid line says that the points on it are solutions too."
+      },
+      {
+       "k": "In numbers, $0 < -\\tfrac34(4) + 3$ says $0 < 0$, which is false."
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Draw it, then count",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Graph the system $y > x$, $x \\ge -1$ and $y \\le 3$.",
+     "sol": [
+      {
+       "p": "Draw the three boundaries first, with the right style for each. Then shade only where all three agree."
+      },
+      {
+       "w": "Dashed line $y = x$, solid lines $x = -1$ and $y = 3$",
+       "r": "Decide solid or dashed from each symbol.",
+       "m": "A1",
+       "rules": [
+        [
+         "Boundary line",
+         "$\\le$ and $\\ge$: solid line; $<$ and $>$: dashed line",
+         "only $y > x$ has a dashed line"
+        ]
+       ],
+       "y": "A solid line says that the points on it are solutions too."
+      },
+      {
+       "w": "Shade above $y = x$, to the right of $x = -1$ and below $y = 3$",
+       "r": "Choose the side for each inequality.",
+       "m": "M1",
+       "rules": [
+        [
+         "Shading above or below",
+         "with $y$ alone on the left, $>$ and $\\ge$ shade above the line, and $<$ and $\\le$ shade below",
+         "$>$ shades above, $\\le$ shades below"
+        ]
+       ],
+       "y": "A point above the line has a greater $y$-value than the line has at the same $x$."
+      },
+      {
+       "w": "[[plot -4 6 -4 6 | grid | poly -1,-1 -1,3 3,3 | dash 1,0 | vl -1 | line 0,3]]",
+       "r": "Draw the triangle where the three regions overlap.",
+       "m": "A1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "all three must be true"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
+      },
+      {
+       "k": "The point $(0, 1)$ is inside the triangle: $1 > 0$, $0 \\ge -1$ and $1 \\le 3$."
+      }
+     ],
+     "ans": "The triangle above $y = x$, on or to the right of $x = -1$, and on or below $y = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How many points with whole-number coordinates (such as $-1$, $0$ or $2$) are solutions of $y > x$, $x \\ge -1$ and $y \\le 3$?",
+     "sol": [
+      {
+       "p": "Go through the possible $x$-values one at a time. A point on the dashed line does not count."
+      },
+      {
+       "w": "$x = -1$: $4$ points; $x = 0$: $3$; $x = 1$: $2$; $x = 2$: $1$",
+       "r": "Count the $y$-values that are above $x$ and at most $3$.",
+       "m": "M1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "each point must make all three true"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
+      },
+      {
+       "w": "$4 + 3 + 2 + 1 = 10$",
+       "r": "Add the counts.",
+       "m": "A1"
+      },
+      {
+       "k": "At $x = 3$ a point would need $y > 3$ and $y \\le 3$, so there are no more."
+      }
+     ],
+     "ans": "$10$ points"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two water tanks",
+   "stem": "Tank P holds $480$ liters and is being emptied at $12$ liters a minute. Tank Q holds $120$ liters and is being filled at $18$ liters a minute.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the amount of water, $y$ liters, in each tank after $x$ minutes.",
+     "sol": [
+      {
+       "p": "Each tank has a starting amount and a steady rate. Emptying gives a negative rate."
+      },
+      {
+       "w": "Tank P: $y = 480 - 12x$",
+       "r": "Start at $480$ and take away $12$ for each minute.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = -12$, $b = 480$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "Tank Q: $y = 120 + 18x$",
+       "r": "Start at $120$ and add $18$ for each minute.",
+       "m": "A1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "$m = 18$, $b = 120$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "k": "After $1$ minute the tanks hold $468$ and $138$ liters, which fits the story."
+      }
+     ],
+     "ans": "$y = 480 - 12x$ and $y = 120 + 18x$"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "When do the tanks hold the same amount, and how much is it?",
+     "sol": [
+      {
+       "p": "\"The same amount\" means that the two expressions for $y$ are equal at one time $x$."
+      },
+      {
+       "w": "$480 - 12x = 120 + 18x$",
+       "r": "Set the two amounts equal.",
+       "m": "M1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "both expressions are equal to $y$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "w": "$360 = 30x$, so $x = 12$",
+       "r": "Add $12x$ and subtract $120$, then divide by $30$.",
+       "m": "A1"
+      },
+      {
+       "w": "$y = 480 - 12(12) = 336$",
+       "r": "Put $x = 12$ into either equation.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot 0 24 0 560 | seg 0,480 24,192 | seg 0,120 24,552 | pt 12,336 e (12, 336) | tag 2,456 ne P | tag 2,156 se Q | step 4 100 | xl x (min) | yl y (L)]]",
+       "c": ""
+      },
+      {
+       "k": "Tank Q gives $120 + 18(12) = 336$ as well."
+      }
+     ],
+     "ans": "After $12$ minutes, with $336$ liters each"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Which tank holds more water after $20$ minutes? Give the difference.",
+     "sol": [
+      {
+       "p": "The time is past the moment when the amounts are equal, so expect the order to have changed."
+      },
+      {
+       "w": "P: $480 - 12(20) = 240$ and Q: $120 + 18(20) = 480$",
+       "r": "Put $x = 20$ into both equations.",
+       "m": "M1"
+      },
+      {
+       "w": "Tank Q, by $480 - 240 = 240$ liters",
+       "r": "Compare and subtract.",
+       "m": "A1"
+      },
+      {
+       "k": "From minute $12$ the gap grows by $30$ liters a minute, and $8 \\times 30 = 240$."
+      }
+     ],
+     "ans": "Tank Q, by $240$ liters"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "On another day both tanks start with the same amounts, $480$ liters and $120$ liters, but both are being emptied. Tank P loses $12$ liters a minute and tank Q loses $r$ liters a minute. The difference between them never changes. Find $r$ and explain what the graphs look like.",
+     "sol": [
+      {
+       "p": "Think about the graphs. When does the gap between two lines stay the same?"
+      },
+      {
+       "w": "Tank P: $y = 480 - 12x$, and tank Q: $y = 120 - rx$",
+       "r": "Write both amounts.",
+       "m": "M1",
+       "rules": [
+        [
+         "Slope-intercept form",
+         "$y = mx + b$",
+         "the slopes are $-12$ and $-r$"
+        ]
+       ],
+       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+      },
+      {
+       "w": "$-r = -12$, so $r = 12$",
+       "r": "Make the slopes equal, so that both tanks lose water at the same rate.",
+       "m": "A1",
+       "rules": [
+        [
+         "Parallel lines",
+         "$m_2 = m_1$",
+         "$m_1 = -12$, $m_2 = -r$"
+        ]
+       ],
+       "y": "Parallel lines rise by the same amount for each step across, so they never get closer or farther apart."
+      },
+      {
+       "w": "The graphs are parallel lines, $360$ liters apart, so they never meet.",
+       "r": "Describe the lines and the number of solutions.",
+       "m": "R1",
+       "rules": [
+        [
+         "Number of solutions of a system",
+         "different slopes: one; same slope, different intercepts: none; same line: infinitely many",
+         "same slope, different intercepts"
+        ]
+       ],
+       "y": "Each solution is a point that the two lines share."
+      },
+      {
+       "k": "After $5$ minutes the tanks hold $420$ and $60$ liters, still $360$ liters apart."
+      }
+     ],
+     "ans": "$r = 12$; the graphs are parallel lines"
+    }
+   ],
+   "marks": 10,
+   "pages": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "r3-b-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A region with three sides",
+   "stem": "A region is given by $y \\ge -1$, $2x - y \\ge -5$ and $x + y \\le 2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Use elimination to find where $2x - y = -5$ and $x + y = 2$ meet.",
+     "sol": [
+      {
+       "p": "The $y$-terms are already opposites, so one addition removes them."
+      },
+      {
+       "w": "$3x = -3$",
+       "r": "Add the two equations.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding equations",
+         "if $p = q$ and $r = s$, then $p + r = q + s$",
+         "$-y + y = 0$"
+        ]
+       ],
+       "y": "Adding equal amounts to equal amounts keeps the two sides balanced."
+      },
+      {
+       "w": "$x = -1$",
+       "r": "Divide both sides by $3$.",
+       "m": "A1"
+      },
+      {
+       "w": "$-1 + y = 2$, so $y = 3$",
+       "r": "Put $x = -1$ into $x + y = 2$.",
+       "m": "A1"
+      },
+      {
+       "k": "In the other equation, $2(-1) - 3 = -5$."
+      }
+     ],
+     "ans": "$(-1, 3)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find where $y = -1$ meets each of the other two boundary lines.",
+     "sol": [
+      {
+       "p": "On $y = -1$ the height is known, so each of the other equations has only $x$ left."
+      },
+      {
+       "w": "$2x + 1 = -5$, so $x = -3$: the point is $(-3, -1)$",
+       "r": "Put $y = -1$ into $2x - y = -5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Substitution",
+         "if two expressions are equal, one can replace the other",
+         "$y$ is replaced by $-1$"
+        ]
+       ],
+       "y": "Equal things have the same value, so swapping them changes nothing."
+      },
+      {
+       "w": "$x - 1 = 2$, so $x = 3$: the point is $(3, -1)$",
+       "r": "Put $y = -1$ into $x + y = 2$.",
+       "m": "A1"
+      },
+      {
+       "k": "Both points have height $-1$, so the side between them is horizontal."
+      }
+     ],
+     "ans": "$(-3, -1)$ and $(3, -1)$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The point $(0, k)$ is in the region. Find all the possible values of $k$.",
+     "sol": [
+      {
+       "p": "Put $x = 0$ and $y = k$ into all three inequalities. The answer must satisfy each of them."
+      },
+      {
+       "w": "$k \\ge -1$, $k \\le 5$ and $k \\le 2$",
+       "r": "Substitute into each inequality. The second one is $-k \\ge -5$.",
+       "m": "M1",
+       "rules": [
+        [
+         "System of inequalities",
+         "a solution makes every inequality true at the same time",
+         "all three must be true"
+        ]
+       ],
+       "y": "On a graph these are the points where all the shadings overlap."
+      },
+      {
+       "w": "$-1 \\le k \\le 2$",
+       "r": "Keep the values that satisfy all three. Numbers up to $2$ are also below $5$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND keeps the overlap"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "On the $y$-axis the region runs from the bottom side, at $-1$, up to $x + y = 2$, at $2$."
+      }
+     ],
+     "ans": "$-1 \\le k \\le 2$"
+    },
+    {
+     "label": "d",
+     "marks": 3,
+     "text": "Find the area of the region.",
+     "sol": [
+      {
+       "p": "The three meeting points are the corners of a triangle. One side is horizontal, so use it as the base."
+      },
+      {
+       "f": "[[plot -6 5 -3 5 | grid | poly -3,-1 3,-1 -1,3 | pt -3,-1 s (−3, −1) | pt 3,-1 s (3, −1) | pt -1,3 n (−1, 3)]]",
+       "c": ""
+      },
+      {
+       "w": "Base: $3 - (-3) = 6$",
+       "r": "Subtract the $x$-coordinates of the two bottom corners.",
+       "m": "A1"
+      },
+      {
+       "w": "Height: $3 - (-1) = 4$",
+       "r": "Measure straight up from $y = -1$ to $(-1, 3)$.",
+       "m": "A1"
+      },
+      {
+       "w": "Area $= \\dfrac{1}{2} \\times 6 \\times 4 = 12$",
+       "r": "Multiply half the base by the height.",
+       "m": "A1",
+       "rules": [
+        [
+         "Area of a triangle",
+         "$A = \\dfrac12 bh$",
+         "$b = 6$, $h = 4$"
+        ]
+       ],
+       "y": "A triangle is half of a rectangle with the same base and height."
+      },
+      {
+       "k": "A $6$ by $4$ rectangle around the triangle has area $24$, and the triangle fills half of it."
+      }
+     ],
+     "ans": "$12$ square units"
     }
    ],
    "marks": 10,
