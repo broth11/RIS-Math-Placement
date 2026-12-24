@@ -1,6 +1,6 @@
 # Questions that rely on another question
 
-Ben's rule (24 December 2026): no question may rely on another. Each question should state everything it needs. These are fixed after the solutions pass. This list covers the IB HL units (folders m10a-unit1 and m10a-unit2).
+Ben's rule (24 December 2026): no question may rely on another. Each question should state everything it needs. Both rows below were fixed on 24 December 2026, after the solutions pass. Every question stem on the site was read, and no others are open. Keep the rule when writing new questions.
 
 | Unit and skill | Question | What it takes from elsewhere |
 |---|---|---|

@@ -1373,7 +1373,7 @@ $f(x) = \dfrac{1}{x - 2}$ has $f(1) = -1$ and $f(3) = 1$. A student says that $f
 ~rule Intermediate value theorem | $f$ is not continuous on $[1, 3]$
 ~check At $x = 1.9$ the value is $-10$ and at $x = 2.1$ it is $10$, a jump past $0$.
 @@mcq Conclusion
-$g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the theorem tell you about zeros of $g$ between $0$ and $5$?
+$g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the intermediate value theorem tell you about zeros of $g$ between $0$ and $5$?
 * Nothing. There may or may not be zeros :: $0$ is not between $2$ and $3$.
 - There are no zeros :: The graph could dip below the axis and come back. ::: Read "no information" as "no zeros".
 - There is exactly one zero :: The values have the same sign, so the theorem gives no zero. ::: Read equal signs as a single crossing.

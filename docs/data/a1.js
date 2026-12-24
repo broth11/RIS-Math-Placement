@@ -6347,7 +6347,7 @@ window.UNITS.a1={
      "id": "a1-p9-m3",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "For that rectangle under $y = 9 - x^2$, what values can $x$ take?",
+     "stem": "A rectangle has two corners on the $x$-axis and two corners on $y = 9 - x^2$, as shown. The right side is at $x$. What values can $x$ take?\n\n[[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt 1.5,0 s x]]",
      "opts": [
       {
        "t": "$0 < x < 3$",

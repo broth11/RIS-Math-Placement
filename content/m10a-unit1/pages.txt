@@ -1363,7 +1363,9 @@ Which function gives the area of a rectangle with width $2x$ and height $9 - x^2
 ~rule Distributive property | $2x$ multiplies both $9$ and $-x^2$
 ~check At $x = 1$ the rectangle is $2$ by $8$, area $16$, and $18 - 2 = 16$.
 @@mcq Conclusion
-For that rectangle under $y = 9 - x^2$, what values can $x$ take?
+A rectangle has two corners on the $x$-axis and two corners on $y = 9 - x^2$, as shown. The right side is at $x$. What values can $x$ take?
+
+[[plot -4 4 -1 10 | -1,0,9 | box -1.5 1.5 6.75 | pt 1.5,0 s x]]
 * $0 < x < 3$ :: The width and the height must both be positive.
 - $-3 < x < 3$ :: A negative $x$ would give a negative width $2x$. ::: Allowed a negative width.
 - $x > 0$ :: For $x > 3$ the height $9 - x^2$ is negative. ::: Forgot that the height becomes negative further right.

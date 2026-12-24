@@ -90,3 +90,4 @@ Rule: no question may rely on another. Every question stem on the site was read,
 - Math 10 Regular Unit 3 ("gets x = 6") and Unit 6 ("x = 2 and x = 5"): the equations are now stated, and the solutions show the y-values.
 - Math 10 Accelerated Unit 2, "Why is cross multiplying allowed?": the form of the equation is now stated.
 - Math 10 Accelerated Unit 2, Math 10 Regular Unit 5 and Math 9 Regular Unit 8: "the formula" and "the method" are now named.
+- IB HL Unit 1 skill 9 ("For that rectangle") now describes the rectangle and shows it. IB HL Unit 2 ("the theorem") now names the intermediate value theorem. No answer, option or mark changed.

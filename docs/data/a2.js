@@ -6563,7 +6563,7 @@ window.UNITS.a2={
      "id": "a2-p11-m4",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "$g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the theorem tell you about zeros of $g$ between $0$ and $5$?",
+     "stem": "$g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the intermediate value theorem tell you about zeros of $g$ between $0$ and $5$?",
      "opts": [
       {
        "t": "There are two zeros",
