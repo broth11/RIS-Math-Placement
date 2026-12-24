@@ -162,6 +162,7 @@ Evaluate each expression.
 >> Bottom: $48 - 15 = 33$ || Multiply each term of the bottom by $24$. || M1
 ~rule Distributive property | $24 \times 2 = 48$ and $24 \times \dfrac58 = 15$
 >> $\dfrac{14}{33}$ || Put the two results back together. They share no factor. || A1
+# Then
 ~check In decimals the top is about $0.583$ and the bottom is $1.375$. Their quotient, about $0.424$, matches $14 \div 33$.
 = $\dfrac{14}{33}$
 (b) [2] Put one pair of brackets into $4 + 6 \times 3 - 1^2$ to make its value $29$.
@@ -309,6 +310,7 @@ Without a calculator, what can you say about $\sqrt{60}$?
 ~rule Product of roots | $6 = 3 \times 2$
 >> $10 \times 3 \times \sqrt{2} = 30\sqrt{2}$ || Pair up the two roots of $3$. || A1
 ~rule Meaning of an nth root | $\sqrt3 \times \sqrt3 = 3$
+# Then
 ~check Square both ends: $4 \times 3 \times 25 \times 6 = 1800$, and $900 \times 2 = 1800$.
 = $30\sqrt{2}$
 @@frq Advanced | A square inside a square
@@ -773,6 +775,7 @@ Solve each equation.
 >> $x = 12 \times \dfrac{5}{8}$ || Multiply both sides by $12$ to leave $x$ alone. || M1
 >> $x = \dfrac{60}{8} = \dfrac{15}{2}$ || Multiply, then divide the top and bottom by $4$. || A1
 ~rule Equivalent fractions | $\dfrac{60}{8} = \dfrac{15 \times 4}{2 \times 4}$
+# Then
 ~check Dividing $\dfrac{15}{2}$ by $12$ gives $\dfrac{15}{24}$, and that reduces to $\dfrac58$.
 = $x = \dfrac{15}{2}$
 (b) [2] $0.3x - 1.2 = 0.9$
@@ -784,6 +787,7 @@ Solve each equation.
 # Method 2: Work with the decimals
 >> $0.3x = 0.9 + 1.2 = 2.1$ || Add $1.2$ to both sides. || M1
 >> $x = \dfrac{2.1}{0.3} = 7$ || Divide both sides by $0.3$. || A1
+# Then
 ~check Going forwards from $7$: three tenths of it is $2.1$, and taking $1.2$ away leaves $0.9$.
 = $x = 7$
 @@frq On-level | Clear the fractions
@@ -855,94 +859,137 @@ So $2 < 5$, but $-2 > -5$. Adding, subtracting, and multiplying or dividing by a
 | Multiply or divide by a negative number ¦ **Flips**
 @@ex Add or subtract
 Solve $x - 4 \ge -1$ and graph the solution.
->> $x \ge 3$ || Add 4 to both sides. The sign stays.
+~plan Only a $-4$ keeps $x$ from being alone, and undoing a subtraction never changes the direction of the sign.
+>> $x \ge 3$ || Add $4$ to both sides.
+~rule Adding to both sides | adding $4$ keeps the sign $\ge$
 >> [[nl -2 8 | [3,oo)]] || The circle is closed because 3 itself works.
+~check The end value gives $3 - 4 = -1$, which is allowed, while $2 - 4 = -2$ is not.
 = $x \ge 3$
 @@ex Divide by a negative number
 Solve $-3x < 12$ and graph the solution.
->> $x > -4$ || Divide by $-3$. The sign flips.
+~plan $x$ is multiplied by a negative number. Undoing that means dividing by a negative, the one move that turns the sign round.
+>> $x > -4$ || Divide both sides by $-3$ and turn the sign round.
+~rule Multiplying by a negative number | dividing by $c = -3$ turns $<$ into $>$
 >> [[nl -8 2 | (-4,oo)]] || The circle is open because $-4$ gives $12 < 12$, which is false.
->> Try $x = 0$: $-3(0) = 0 < 12$ || A quick check with a number from the shaded side.
+~check Test one value on each side of $-4$: $x = 0$ gives $0 < 12$, true, and $x = -5$ gives $15 < 12$, false.
 = $x > -4$
 @@trap Watch out: a negative answer does not mean a flip
 In $3x < -12$ you divide by **positive** 3, so $x < -4$ and the sign stays. What matters is the sign of the number you divide by, not the sign of the number on the other side.
 @@mcq Key idea
 Which step makes the inequality sign flip?
 * Dividing both sides by $-2$ :: Multiplying or dividing by a negative number reverses the order.
-- Subtracting 2 from both sides :: Both numbers move the same distance the same way, so their order stays.
-- Dividing both sides by 2 :: 2 is positive, so the order stays.
-- Adding $-2$ to both sides :: This is the same as subtracting 2. Only multiplying or dividing by a negative flips the sign.
->> $4 < 6$ || Start with something true and test the step.
+- Subtracting 2 from both sides :: Both numbers move the same distance the same way, so their order stays. ::: Thought that taking away a number can change which side is larger.
+- Dividing both sides by 2 :: 2 is positive, so the order stays. ::: Expected every division to reverse the sign, even by a positive number.
+- Adding $-2$ to both sides :: This is the same as subtracting 2. Only multiplying or dividing by a negative flips the sign. ::: Reacted to seeing a negative number, although it is only being added.
+~plan The order of two numbers reverses only when both are multiplied or divided by something negative. Look at what each option uses.
+>> $4 < 6$ || Start with a true statement to test on.
 >> $\frac{4}{-2} = -2$ and $\frac{6}{-2} = -3$ || Divide both sides by $-2$.
->> $-2 > -3$ || The order is reversed, so the sign must flip.
+>> $-2 > -3$ || Compare the results. The order has turned round.
+~rule Multiplying by a negative number | $a = 4$, $b = 6$, $c = -2$
+~check On a number line, $-2$ lies to the right of $-3$, although $4$ lies to the left of $6$.
 @@mcq First step
 How should you start solving $\dfrac{x}{-5} \le 2$?
 * Multiply both sides by $-5$ and flip the sign :: This undoes the division. The number is negative, so the sign flips.
-- Multiply both sides by $-5$ and keep the sign :: Multiplying by a negative number reverses the order.
-- Multiply both sides by 5 and flip the sign :: Multiplying by 5 leaves $-x$, and 5 is positive, so the sign would not flip.
-- Add 5 to both sides :: $x$ is divided by $-5$. Adding 5 does not undo that.
+- Multiply both sides by $-5$ and keep the sign :: Multiplying by a negative number reverses the order. ::: Undid the division correctly but left the direction of the sign as it was.
+- Multiply both sides by 5 and flip the sign :: Multiplying by 5 leaves $-x$, and 5 is positive, so the sign would not flip. ::: Multiplied by $5$, which leaves $-x$ and gives no reason to flip.
+- Add 5 to both sides :: $x$ is divided by $-5$. Adding 5 does not undo that. ::: Tried to undo a division by using an addition.
+~plan To free $x$, undo the division by $-5$. The sign of that number decides what happens to the inequality.
+>> $\dfrac{x}{-5} \times (-5) \ge 2 \times (-5)$ || Multiply both sides by $-5$ and turn the sign round.
+~rule Multiplying by a negative number | $c = -5$, so $\le$ becomes $\ge$
+>> $x \ge -10$ || Work out both sides.
 >> [[nl -14 4 2 | [-10,oo)]]
->> $\dfrac{x}{-5} \times (-5) \ge 2 \times (-5)$ || Multiply both sides by $-5$ to undo the division. It is negative, so flip the sign.
->> $x \ge -10$ || Multiply.
->> $x = 0$: $\frac{0}{-5} = 0 \le 2$ || Check with a number from the solution.
+~check A number from the answer, $x = 0$, gives $0 \le 2$. One outside it, $x = -15$, gives $3 \le 2$, false.
 @@mcq Common mistake
 A student solves $5x > -20$ and writes $x < -4$. What went wrong?
 * The sign flipped, but 5 is positive :: Only the number you divide by matters. $-20$ being negative does not cause a flip.
-- They should have subtracted 5 :: $5x$ means 5 times $x$, so dividing is the right step.
-- $-20 \div 5$ is 4 :: A negative divided by a positive is negative, so $-4$ is right.
-- Nothing, the answer is correct :: Test $x = 0$: $5(0) > -20$ is true, but 0 is not in the student's answer.
+- They should have subtracted 5 :: $5x$ means 5 times $x$, so dividing is the right step. ::: Read $5x$ as $5$ added to $x$.
+- $-20 \div 5$ is 4 :: A negative divided by a positive is negative, so $-4$ is right. ::: Dropped the negative sign when dividing by a positive number.
+- Nothing, the answer is correct :: Test $x = 0$: $5(0) > -20$ is true, but 0 is not in the student's answer. ::: Accepted a flip just because a negative number appears, without testing.
+~plan Find the number that was divided by, and check its sign. The sign on the other side plays no part.
+>> $\dfrac{5x}{5} > \dfrac{-20}{5}$ || Divide both sides by $5$.
+~rule Multiplying by a positive number | dividing by $c = 5$ keeps $>$
+>> $x > -4$ || Work out each side.
 >> [[nl -10 4 1 | (-4,oo)]]
->> $\dfrac{5x}{5} > \dfrac{-20}{5}$ || Divide both sides by $5$. It is positive, so the sign stays.
->> $x > -4$ || The $-20$ is negative, but that does not matter.
->> $x = 0$: $5(0) = 0 > -20$ || Check: $0$ is a solution, and it is not in $x < -4$.
+~check Try $x = 0$: $5(0) > -20$ is true, yet $0 < -4$ is false. So the student's answer misses a solution.
 @@mcq Conclusion
 You find that $x > 3$. Which statement is true?
 * 3.01 is a solution, but 3 is not :: Every number greater than 3 works, however close it is. 3 itself does not.
-- 4 is the smallest solution :: $x$ does not have to be a whole number. 3.5 works too.
-- 3 is the smallest solution :: The sign is $>$, so 3 is not included.
-- There are 3 solutions :: There are infinitely many. The 3 marks where they begin.
+- 4 is the smallest solution :: $x$ does not have to be a whole number. 3.5 works too. ::: Counted only whole numbers as possible solutions.
+- 3 is the smallest solution :: The sign is $>$, so 3 is not included. ::: Included the boundary although the sign has no "equal to" part.
+- There are 3 solutions :: There are infinitely many. The 3 marks where they begin. ::: Read the number $3$ as a count of answers.
+~plan The sign is strict. Think about which numbers very close to $3$ pass and which fail.
 >> [[nl 0 8 | (3,oo)]] || Draw the solution. The circle is open because $3$ is left out.
 >> $3.01 > 3$ is true, and $3 > 3$ is false || Test each number in the inequality.
+~rule Solution of an inequality | substitute $3.01$, then $3$
+~check Numbers even closer also pass, such as $3.0001 > 3$, so there is no smallest solution.
 @@frq Basic | One step each
 Solve each inequality.
 (a) [1] $x + 9 \le 4$
->> $x \le 4 - 9$, so $x \le -5$ || Subtract $9$ from both sides. The sign stays. || A1
+~plan One addition stands between $x$ and the answer, so undo it with a subtraction.
+>> $x \le 4 - 9$, so $x \le -5$ || Subtract $9$ from both sides. || A1
+~rule Adding to both sides | subtracting $9$ keeps $\le$
 >> [[nl -10 2 1 | (-oo,-5]]]
+~check The boundary fits: $-5 + 9 = 4$. A larger value such as $-4$ gives $5$, which is too big.
 = $x \le -5$
 (b) [1] $6x > 42$
->> $x > \dfrac{42}{6}$, so $x > 7$ || Divide both sides by $6$, which is positive. The sign stays. || A1
+~plan Here $x$ is multiplied by a positive number, so dividing is safe and the direction holds.
+>> $x > \dfrac{42}{6}$, so $x > 7$ || Divide both sides by $6$. || A1
+~rule Multiplying by a positive number | dividing by $c = 6$ keeps $>$
 >> [[nl 2 14 1 | (7,oo)]]
+~check At $x = 8$ the left side is $48 > 42$. At $x = 7$ it is exactly $42$, which is not greater.
 = $x > 7$
 (c) [2] $-4x \ge 10$
->> $\dfrac{-4x}{-4} \le \dfrac{10}{-4}$ || Divide both sides by $-4$. It is negative, so the sign flips. || M1
->> $x \le -\dfrac{5}{2}$ || Divide the top and bottom of $\frac{10}{4}$ by $2$. || A1
+~plan The number on $x$ is negative. Divide by it, and remember what a negative divisor does to the sign.
+>> $\dfrac{-4x}{-4} \le \dfrac{10}{-4}$ || Divide both sides by $-4$. || M1
+~rule Multiplying by a negative number | $c = -4$, so $\ge$ becomes $\le$
+>> $x \le -\dfrac{5}{2}$ || Divide the top and bottom of the fraction by $2$. || A1
+~rule Equivalent fractions | $\dfrac{10}{4} = \dfrac{5 \times 2}{2 \times 2}$
 >> [[nl -6 2 1 | (-oo,-2.5]]]
+~check Since $-4(-3) = 12 \ge 10$, the value $-3$ works. The value $0$ gives $0 \ge 10$, false.
 = $x \le -\dfrac{5}{2}$
 @@frq On-level | Solve and test
 (a) [2] Solve $-\dfrac{2}{3}x < 8$.
+~plan The coefficient is a negative fraction. Clear it in one move with its reciprocal, or in two moves, watching each sign.
 # Method 1: Multiply by the reciprocal
->> $x > 8 \times \left(-\dfrac{3}{2}\right)$ || Multiply both sides by $-\frac{3}{2}$. It is negative, so the sign flips. || M1
+>> $x > 8 \times \left(-\dfrac{3}{2}\right)$ || Multiply both sides by $-\frac{3}{2}$. || M1
+~rule Multiplying by a negative number | $c = -\dfrac32$, so $<$ becomes $>$
+~rule Reciprocal | $-\dfrac23$ times $-\dfrac32$ is $1$
 >> $x > -12$ || Work out $\frac{8 \times 3}{2} = 12$. || A1
 # Method 2: Two steps
->> $-2x < 24$ || Multiply both sides by $3$. It is positive, so the sign stays. || M1
->> $x > -12$ || Divide both sides by $-2$. It is negative, so the sign flips. || A1
+>> $-2x < 24$ || Multiply both sides by $3$. || M1
+~rule Multiplying by a positive number | $c = 3$, so the sign stays
+>> $x > -12$ || Divide both sides by $-2$. || A1
+~rule Multiplying by a negative number | $c = -2$, so $<$ becomes $>$
+# Then
 >> [[nl -16 2 2 | (-12,oo)]]
+~check At the boundary, $-\dfrac23 (-12) = 8$, which is exactly the number on the right.
 = $x > -12$
 (b) [2] Test one number from your solution and one number outside it to show that the direction is right.
->> Inside, $x = 0$: $\; -\dfrac{2}{3}(0) = 0$, and $0 < 8$ is true || Choose an easy number that is greater than $-12$. || A1
->> Outside, $x = -15$: $\; -\dfrac{2}{3}(-15) = 10$, and $10 < 8$ is false || Choose a number that is less than $-12$. The direction is right. || A1
+~plan A test needs one number that should work and one that should not, on opposite sides of $-12$.
+>> Inside, $x = 0$: $\; -\dfrac{2}{3}(0) = 0$, and $0 < 8$ is true || Choose an easy number greater than $-12$. || A1
+~rule Solution of an inequality | substitute $x = 0$
+>> Outside, $x = -15$: $\; -\dfrac{2}{3}(-15) = 10$, and $10 < 8$ is false || Choose a number less than $-12$. || A1
+~rule Solution of an inequality | substitute $x = -15$
+~check Exactly at $-12$ the left side equals $8$, so this is where true changes to false.
 = The direction is right
 @@frq Advanced | Unknown signs
 It is given that $a < b$, and that neither number is zero.
 (a) [2] Decide whether $5 - a > 5 - b$ is always, sometimes or never true. Explain why.
->> $a < b$, so $-a > -b$ || Multiply both sides by $-1$. The sign flips. || M1
->> $5 - a > 5 - b$, so it is always true || Add $5$ to both sides. The sign stays. This works for any $a < b$. || R1
+~plan Compare $-a$ with $-b$ first, because the $5$ is added to both and cannot change their order.
+>> $a < b$, so $-a > -b$ || Multiply both sides by $-1$. || M1
+~rule Multiplying by a negative number | $c = -1$, so the sign flips
+>> $5 - a > 5 - b$, so it is always true || Add $5$ to both sides. This works for any $a < b$. || R1
+~rule Adding to both sides | adding $5$ keeps $>$
+~check With $a = -3$ and $b = 2$, the two sides are $8$ and $3$, and $8 > 3$.
 = Always true
 (b) [3] Decide whether $\dfrac{1}{a} > \dfrac{1}{b}$ is always, sometimes or never true. Support your answer with examples.
+~plan Taking reciprocals behaves differently for different signs, so try numbers of the same sign and then of mixed signs.
 >> $a = 2$, $b = 4$: $\; \dfrac{1}{2} > \dfrac{1}{4}$ is true || Try two positive numbers. || M1
 >> $a = -2$, $b = 4$: $\; -\dfrac{1}{2} > \dfrac{1}{4}$ is false || Try numbers with different signs. || M1
->> Sometimes true || One true example and one false example show that it depends on the numbers. || A1
+>> Sometimes true || One true case and one false case show that it depends on the numbers. || A1
 >> [[plot -5 5 -4 4 | fn 1/x ; -5 -0.2 | fn 1/x ; 0.2 5 | grid]] || The graph of y = 1/x falls on each side of 0, but it jumps up from the negative side to the positive side.
+~skip rule: testing chosen numbers needs no rule
+~check Two negative numbers agree with the first case: $a = -4$, $b = -2$ gives $-\dfrac14 > -\dfrac12$, true.
 = Sometimes true
 
 @@page 7 | Multi-step inequalities | 1.13 | 4, 6 | Linear inequalities
@@ -953,21 +1000,32 @@ A multi-step inequality uses the same steps as a linear equation: expand, collec
 You can often avoid the flip by collecting the variable on the side where its coefficient stays **positive**.
 @@ex Variables on both sides
 Solve $2(x - 5) > 6x + 2$.
+~plan $x$ sits on both sides. Collect it where its coefficient ends up positive, and no flip will be needed.
 >> $2x - 10 > 6x + 2$ || Expand the bracket.
+~rule Distributive property | $a = 2$, $b = x$, $c = 5$
 >> $-10 > 4x + 2$ || Subtract $2x$ from both sides, so that $4x$ is positive.
+~rule Adding to both sides | subtracting $2x$ keeps the sign
 >> $-12 > 4x$ || Subtract $2$ from both sides.
->> $-3 > x$ || Divide by positive $4$. The sign stays.
->> $x < -3$ || Write it with $x$ first. The sign still points at $x$.
+~rule Adding to both sides | subtracting $2$ keeps the sign
+>> $-3 > x$ || Divide both sides by $4$.
+~rule Multiplying by a positive number | dividing by $c = 4$ keeps the sign
+>> $x < -3$ || Read it from the other end. The sign still points at $x$.
 >> [[nl -8 2 | (-oo,-3)]] || Open circle at $-3$, shaded to the left.
+~check At $x = -4$ the original reads $-18 > -22$, true. At $x = 0$ it reads $-10 > 2$, false.
 = $x < -3$
 @@text Reading it backwards
 $-3 > x$ and $x < -3$ say the same thing. The small end of the sign points at $x$ both times. Write your answer with $x$ first, because it is easier to read and to graph.
 @@ex A word problem
 A taxi costs 35 baht plus 7 baht for each kilometer. Nok has 126 baht. How far can Nok travel?
->> $35 + 7d \le 126$ || Let $d$ be the distance in km. "Has 126 baht" means the cost is at most 126.
->> $7d \le 91$ || Subtract 35.
->> $d \le 13$ || Divide by positive 7.
->> [[plot 0 20 0 175 | grid | line 7,35 | dash 0,126 | pt 13,126 se (13, 126) | guide 13,126 13,0 | xl distance (km) | yl cost (baht)]] || The cost stays at or below $126$ baht up to $13$ km.
+~plan "Has $126$ baht" sets a ceiling on the cost. Write the cost in terms of the distance, then cap it.
+>> $35 + 7d \le 126$ || Let $d$ be the distance in km. The cost can be at most what Nok has.
+~rule Words for inequalities | "at most $126$" means $\le 126$
+>> $7d \le 91$ || Subtract $35$ from both sides.
+~rule Adding to both sides | subtracting $35$ keeps $\le$
+>> $d \le 13$ || Divide both sides by $7$.
+~rule Multiplying by a positive number | dividing by $c = 7$ keeps $\le$
+>> [[plot 0 20 0 175 | grid | line 7,35 | dash 0,126 | pt 13,126 se (13, 126) | guide 13,126 13,0 | xl distance d (km) | yl cost (baht)]] || The cost stays at or below $126$ baht up to $13$ km.
+~check A $13$ km ride costs $35 + 7 \times 13 = 126$ baht, all of Nok's money. At $14$ km it is $133$ baht.
 = At most 13 km
 @@text Special cases
 As with equations, the variable can cancel.
@@ -981,79 +1039,122 @@ As with equations, the variable can cancel.
 @@mcq First step
 Which first step for $3x + 4 < 8x - 11$ avoids dividing by a negative number later?
 * Subtract $3x$ from both sides :: This leaves $4 < 5x - 11$, where the coefficient of $x$ is positive.
-- Subtract $8x$ from both sides :: This is allowed, but it leaves $-5x$, so you would have to flip the sign later.
-- Subtract 8 from both sides :: The 8 multiplies $x$, so subtracting 8 doesn't remove it.
-- Divide both sides by 3 :: This creates fractions in every other term.
->> [[nl -2 8 1 | (3,oo)]] || The solution, x > 3.
->> $4 < 5x - 11$ || Subtract $3x$ from both sides. The coefficient of $x$ is positive.
+- Subtract $8x$ from both sides :: This is allowed, but it leaves $-5x$, so you would have to flip the sign later. ::: Chose a move that is allowed but leaves $-5x$ behind.
+- Subtract 8 from both sides :: The 8 multiplies $x$, so subtracting 8 doesn't remove it. ::: Tried to remove the number multiplying $x$ by subtracting it.
+- Divide both sides by 3 :: This creates fractions in every other term. ::: Divided too early and created fractions in every other term.
+~plan A flip happens only when you divide by a negative. So keep the $x$-terms on the side that has more of them.
+>> $4 < 5x - 11$ || Subtract $3x$ from both sides.
+~rule Adding to both sides | subtracting $3x$ keeps $<$
 >> $15 < 5x$ || Add $11$ to both sides.
->> $3 < x$, so $x > 3$ || Divide by positive $5$. There is no flip.
+~rule Adding to both sides | adding $11$ keeps $<$
+>> $3 < x$, so $x > 3$ || Divide both sides by $5$.
+~rule Multiplying by a positive number | dividing by $c = 5$ keeps the sign
+>> [[nl -2 8 1 | (3,oo)]] || The solution, x > 3.
+~check The value $x = 4$ turns the original into $16 < 21$, true. The value $x = 2$ gives $10 < 5$, false.
 @@mcq Common mistake
 You reach $-6 \ge x$. Which answer says the same thing?
 * $x \le -6$ :: The sign still points at $x$. $x$ is less than or equal to $-6$.
-- $x \ge -6$ :: Swapping the sides without turning the sign round changes the meaning.
-- $x \le 6$ :: You only swapped sides, so the number keeps its sign.
-- $x < -6$ :: The original includes $-6$, so the new one must too.
+- $x \ge -6$ :: Swapping the sides without turning the sign round changes the meaning. ::: Swapped the two sides but left the sign facing the same way on the page.
+- $x \le 6$ :: You only swapped sides, so the number keeps its sign. ::: Changed the sign of the number, although nothing was multiplied by $-1$.
+- $x < -6$ :: The original includes $-6$, so the new one must too. ::: Lost the "equal to" part while swapping the sides.
+~plan Swapping the two sides means reading the statement from right to left. The open end of the sign must still face the same quantity.
 >> $-6 \ge x$ means "$-6$ is greater than or equal to $x$" || Read it in words.
->> $x \le -6$ || So $x$ is less than or equal to $-6$. The sign still points at $x$.
+>> $x \le -6$ || Say the same thing starting from $x$.
 >> [[nl -12 0 2 | (-oo,-6]]] || Both forms describe this graph.
+~skip rule: this only reads one statement from the other end
+~check Try $x = -10$: it fits $-6 \ge x$, and it fits $x \le -6$ too.
 @@mcq Conclusion
 Solving an inequality leads to $0 > 4$. What is the solution?
 * No solution :: The statement is false whatever $x$ is, so no number works.
-- All real numbers :: That would need a statement that is always true, such as $0 < 4$.
-- $x > 4$ :: The variable has cancelled, so $x$ is not being compared with 4.
-- $x = 0$ :: The 0 is what is left after the $x$-terms cancel. It isn't a value of $x$.
+- All real numbers :: That would need a statement that is always true, such as $0 < 4$. ::: Treated a false statement as one that is always true.
+- $x > 4$ :: The variable has cancelled, so $x$ is not being compared with 4. ::: Put $x$ back into a line where it no longer appears.
+- $x = 0$ :: The 0 is what is left after the $x$-terms cancel. It isn't a value of $x$. ::: Read the $0$ as a value of $x$.
+~plan The $x$-terms are gone. What remains is a plain statement about numbers, so judge whether it is true.
 >> [[plot -4 4 -2 8 | grid | line 1,1 | dash 1,5]] || An example, x + 1 > x + 5. The solid line is never above the dashed line.
->> $0 > 4$ is false, and there is no $x$ in it || The statement does not depend on $x$.
->> No solution || No value of $x$ can make it true.
+>> $0 > 4$ is false, and there is no $x$ in it || Judge the statement that is left.
+~rule Variable cancels out | $0 > 4$ is false
+>> No solution || No value of $x$ can change a false statement into a true one.
+~check For example, $x + 1 > x + 5$ leads here, and at $x = 100$ it claims $101 > 105$.
 @@mcq Key idea
 A lift can carry **at most** 900 kg. It holds $n$ boxes of 60 kg and a worker of 80 kg. Which inequality fits?
 * $60n + 80 \le 900$ :: The total can equal 900 but can't go above it.
-- $60n + 80 \ge 900$ :: This says the load must be 900 kg or more.
-- $60n + 80 < 900$ :: "At most 900" allows exactly 900.
-- $140n \le 900$ :: There is only one worker, so the 80 is not multiplied by $n$.
+- $60n + 80 \ge 900$ :: This says the load must be 900 kg or more. ::: Read "at most" as if it meant "at least".
+- $60n + 80 < 900$ :: "At most 900" allows exactly 900. ::: Shut out a load of exactly $900$ kg, which is still allowed.
+- $140n \le 900$ :: There is only one worker, so the 80 is not multiplied by $n$. ::: Gave every box its own worker.
+~plan Find the total mass in the lift first, then turn the words "at most" into a sign.
 >> $60n + 80$ || Add the mass of $n$ boxes to the mass of the worker.
->> $60n + 80 \le 900$ || "At most $900$" means less than or equal to $900$.
+>> $60n + 80 \le 900$ || Put the limit on the total.
+~rule Words for inequalities | "at most $900$" means $\le 900$
 >> $60n \le 820$, so $n \le 13\frac{2}{3}$ || Subtract $80$, then divide by $60$. The lift can take $13$ boxes.
+~rule Adding to both sides | subtracting $80$ keeps $\le$
+~rule Multiplying by a positive number | dividing by $c = 60$ keeps $\le$
+~check Thirteen boxes make $780 + 80 = 860$ kg, which is allowed. Fourteen make $920$ kg, which is too heavy.
 @@frq Basic | Two steps
 Solve each inequality.
 (a) [2] $4x - 7 \ge 13$
+~plan Peel away the $-7$ first and then the $4$. Neither move turns the sign, since the divisor is positive.
 >> $4x \ge 20$ || Add $7$ to both sides. || M1
->> $x \ge \dfrac{20}{4}$, so $x \ge 5$ || Divide by $4$, which is positive. The sign stays. || A1
+~rule Adding to both sides | adding $7$ keeps $\ge$
+>> $x \ge \dfrac{20}{4}$, so $x \ge 5$ || Divide both sides by $4$. || A1
+~rule Multiplying by a positive number | dividing by $c = 4$ keeps $\ge$
 >> [[nl 0 10 1 | [5,oo)]]
+~check At $x = 5$ the left side is exactly $13$. At $x = 6$ it is $17$, which also passes.
 = $x \ge 5$
 (b) [2] $9 - 2x < 1$
+~plan The $x$-term is being subtracted. Either divide by the negative and flip, or move it across so that it turns positive.
 # Method 1: Divide by a negative number
 >> $-2x < -8$ || Subtract $9$ from both sides. || M1
->> $x > \dfrac{-8}{-2}$, so $x > 4$ || Divide by $-2$. It is negative, so the sign flips. || A1
+~rule Adding to both sides | subtracting $9$ keeps $<$
+>> $x > \dfrac{-8}{-2}$, so $x > 4$ || Divide both sides by $-2$. || A1
+~rule Multiplying by a negative number | $c = -2$, so $<$ becomes $>$
 # Method 2: Keep $x$ positive
 >> $9 < 1 + 2x$ || Add $2x$ to both sides. || M1
->> $8 < 2x$, so $4 < x$ and $x > 4$ || Subtract $1$, then divide by positive $2$. There is no flip. || A1
+~rule Adding to both sides | adding $2x$ keeps $<$
+>> $8 < 2x$, so $4 < x$ and $x > 4$ || Subtract $1$, then divide by $2$. || A1
+~rule Multiplying by a positive number | dividing by $c = 2$ keeps the sign
+# Then
 >> [[nl 0 10 1 | (4,oo)]]
+~check Substituting $5$ gives $9 - 10 = -1 < 1$, while $3$ gives $3$, which is not below $1$.
 = $x > 4$
 @@frq On-level | Brackets on both sides
 (a) [4] Solve $3(2x - 1) - 4 \le 8x + 5$.
->> $6x - 3 - 4 \le 8x + 5$ || Expand. The $3$ multiplies both terms. || M1
+~plan Tidy the left side first. Then collect $x$ on the right, where there is more of it.
+>> $6x - 3 - 4 \le 8x + 5$ || Expand the bracket. || M1
+~rule Distributive property | $3$ multiplies both $2x$ and $-1$
 >> $6x - 7 \le 8x + 5$ || Combine $-3 - 4$. || A1
->> $-12 \le 2x$ || Subtract $6x$ and $5$ from both sides, so that $2x$ is positive. || M1
->> $-6 \le x$, so $x \ge -6$ || Divide by positive $2$, then write $x$ first. || A1
+>> $-12 \le 2x$ || Subtract $6x$ and $5$ from both sides. || M1
+~rule Adding to both sides | subtracting keeps $\le$
+>> $-6 \le x$, so $x \ge -6$ || Divide by $2$, then write $x$ first. || A1
+~rule Multiplying by a positive number | dividing by $c = 2$ keeps the sign
 >> [[nl -10 2 1 | [-6,oo)]]
+~check At $x = -6$ both sides are $-43$, so the boundary is right. At $x = 0$ it reads $-7 \le 5$, true.
 = $x \ge -6$
 (b) [1] Write down the smallest **integer** that is a solution.
->> $x \ge -6$ includes $-6$, so the smallest integer is $-6$ || The sign includes equality. || A1
+~plan The question wants one whole number, so see whether the end of the solution set is included.
+>> $x \ge -6$ includes $-6$, so the smallest integer is $-6$ || Look at the sign at the end of the set. || A1
+~rule Words for inequalities | $\ge$ means "at least", so $-6$ itself counts
+~check One lower, at $x = -7$, the sides are $-49$ and $-51$, and $-49 \le -51$ is false.
 = $-6$
 @@frq Advanced | Compare two gyms
 Gym A charges 1,500 baht to join and 900 baht each month. Gym B charges 300 baht to join and 1,100 baht each month.
 (a) [4] Write and solve an inequality to find when gym A is cheaper in total.
->> A: $1500 + 900m$, $\;$ B: $300 + 1100m$ || Let $m$ be the number of months. Cost is the joining fee plus the monthly price times $m$. || M1
->> $1500 + 900m < 300 + 1100m$ || "Gym A is cheaper" means that its cost is less. || A1
+~plan "Cheaper" compares two totals that both grow with time. Write each total, then ask when one is smaller.
+>> A: $1500 + 900m$, $\;$ B: $300 + 1100m$ || Let $m$ be the number of months. Add the joining fee to the monthly charges. || M1
+>> $1500 + 900m < 300 + 1100m$ || Write that the total for gym A is less. || A1
+~rule Words for inequalities | "cheaper" means $<$
 >> $1200 < 200m$ || Subtract $900m$ and $300$ from both sides. || M1
->> $6 < m$, so gym A is cheaper for more than $6$ months || Divide by positive $200$. || A1
->> [[plot 0 12 0 14000 | line 900,1500 | dash 1100,300 | pt 6,6900 nw (6, 6900) | tag 11,11400 s A | tag 10.4,11740 nw B | xl months | yl total cost (baht)]] || After 6 months, line A is below line B.
+~rule Adding to both sides | subtracting keeps $<$
+>> $6 < m$, so gym A is cheaper for more than $6$ months || Divide both sides by $200$. || A1
+~rule Multiplying by a positive number | dividing by $c = 200$ keeps the sign
+>> [[plot 0 12 0 14000 | line 900,1500 | dash 1100,300 | pt 6,6900 nw (6, 6900) | tag 11,11400 s A | tag 10.4,11740 nw B | xl months m | yl total cost (baht)]] || After 6 months, line A is below line B.
+~check At $6$ months both gyms total $6900$ baht. At $7$ months A costs $7800$ and B costs $8000$.
 = Gym A is cheaper for more than 6 months
 (b) [2] Gym B wants to change its monthly price so that gym A is **never** cheaper, however long someone stays. What is the highest whole number of baht it can charge each month? Explain.
->> $1500 + 900m < 300 + pm$, so $1200 < (p - 900)m$ || Let $p$ be the monthly price at gym B. A is cheaper when this is true. || M1
->> If $p \le 900$ the right side is never positive, so the highest price is $900$ baht || If $p > 900$, the right side grows, and gym A becomes cheaper after enough months. || R1
+~plan Put an unknown price in place of $1100$. Then look at which side of the inequality can still grow large.
+>> $1500 + 900m < 300 + pm$, so $1200 < (p - 900)m$ || Let $p$ be the monthly price at gym B. Gym A is cheaper when this holds. || M1
+~rule Adding to both sides | subtract $900m$ and $300$
+>> If $p \le 900$ the right side is never positive, so the highest price is $900$ baht || Ask when the right side can ever pass $1200$. A price above $900$ lets it grow. || R1
+~check At $p = 900$ gym B stays $1200$ baht cheaper for ever. At $p = 901$, gym A wins after $1200$ months.
 = $900$ baht
 
 @@page 8 | Interval, inequality and number line forms | 1.14 | 7 | Linear inequalities
@@ -1072,17 +1173,28 @@ A set of solutions can be written in three ways. Being able to switch between th
 - Write the smaller number first, exactly as it sits on the number line.
 @@ex From solving to all three forms
 Solve $5 - 2x \ge 11$. Give the solution in all three forms.
->> $-2x \ge 6$ || Subtract 5.
->> $x \le -3$ || Divide by $-2$ and flip.
->> $(-\infty, -3]$ || $-3$ is included, so it takes a square bracket.
+~plan Solve as usual, watching for a negative divisor. Then write the same set as an interval and as a picture.
+>> $-2x \ge 6$ || Subtract $5$ from both sides.
+~rule Adding to both sides | subtracting $5$ keeps $\ge$
+>> $x \le -3$ || Divide both sides by $-2$ and flip the sign.
+~rule Multiplying by a negative number | $c = -2$, so $\ge$ becomes $\le$
+>> $(-\infty, -3]$ || Turn the inequality into an interval.
+~rule Interval notation | $-3$ is included, so it takes $]$
 >> [[nl -8 2 | (-oo,-3]]] || Closed circle at $-3$, shaded to the left.
+~check The value $x = -4$ gives $13 \ge 11$, true, and $x = 0$ gives $5 \ge 11$, false.
 = $x \le -3$, or $(-\infty, -3]$
 @@ex From a graph to symbols
 Write this set as an inequality and as an interval.
 
 [[nl -5 5 | (-3,1]]]
->> $x > -3$ and $x \le 1$ || Open circle at $-3$, closed circle at 1.
->> $-3 < x \le 1$ || Join them with $x$ in the middle.
+~plan Read the picture one end at a time: where the shading stops, and whether each circle is filled.
+>> $x > -3$ and $x \le 1$ || Turn each circle into a sign.
+~rule Circles on a number line | open at $-3$, closed at $1$
+>> $-3 < x \le 1$ || Join the two with $x$ in the middle.
+~rule Compound inequality | AND, since both statements hold at once
+>> $(-3, 1]$ || Copy each end into a bracket.
+~rule Interval notation | round at $-3$, square at $1$
+~check The number $0$ is shaded and fits both forms. The number $-3$ is not shaded, and both forms leave it out.
 = $-3 < x \le 1$, or $(-3, 1]$
 @@trap Watch out: two meanings for $(2, 5)$
 As an interval, $(2, 5)$ is every number between 2 and 5. As coordinates, it is a single point. The question tells you which one is meant.
@@ -1097,72 +1209,111 @@ Which interval matches this graph?
 
 [[nl -4 6 | [-2,oo)]]
 * $[-2, \infty)$ :: The closed circle means $-2$ is included, and infinity always takes a round bracket.
-- $(-2, \infty)$ :: A round bracket leaves $-2$ out, but the circle is closed.
-- $[-2, \infty]$ :: Infinity is not a number, so it can't be included.
-- $(\infty, -2]$ :: Intervals are written from left to right on the number line, with the smaller end first.
->> $x \ge -2$ || The closed circle includes $-2$, and the line is shaded to the right.
->> $[-2, \infty)$ || A closed circle matches a square bracket. Infinity always takes a round bracket.
+- $(-2, \infty)$ :: A round bracket leaves $-2$ out, but the circle is closed. ::: Missed that the circle is filled, which keeps the end value.
+- $[-2, \infty]$ :: Infinity is not a number, so it can't be included. ::: Put a square bracket on infinity, which is never reached.
+- $(\infty, -2]$ :: Intervals are written from left to right on the number line, with the smaller end first. ::: Wrote the two ends from right to left.
+~plan Two details decide an interval: is the end filled in, and which way does the shading run?
+>> $x \ge -2$ || Read the circle and the direction of the shading.
+~rule Circles on a number line | a closed circle means $\ge$ here
+>> $[-2, \infty)$ || Write the smaller end first.
+~rule Interval notation | include $-2$, and never include $\infty$
+~check Both $-2$ and $100$ are shaded on the graph and belong to the interval, while $-3$ is in neither.
 @@mcq Definition
 What does the interval $(3, 8]$ mean?
 * $3 < x \le 8$ :: The round bracket leaves out 3 and the square bracket includes 8.
-- $3 \le x < 8$ :: The brackets are the wrong way round. The round one is next to 3.
-- $x = 4, 5, 6, 7$ or $8$ :: An interval includes every real number between its ends, such as 3.7.
-- $x < 3$ or $x \ge 8$ :: An interval is the part between its ends, not the parts outside.
->> $x > 3$ and $x \le 8$ || The round bracket leaves out $3$. The square bracket includes $8$.
+- $3 \le x < 8$ :: The brackets are the wrong way round. The round one is next to 3. ::: Read each bracket at the wrong end.
+- $x = 4, 5, 6, 7$ or $8$ :: An interval includes every real number between its ends, such as 3.7. ::: Kept only the whole numbers in the interval.
+- $x < 3$ or $x \ge 8$ :: An interval is the part between its ends, not the parts outside. ::: Took the interval to be everything outside its two ends.
+~plan Look at each bracket separately: one kind keeps its end value and the other leaves it out.
+>> $x > 3$ and $x \le 8$ || Turn each bracket into a sign.
+~rule Interval notation | $($ leaves out $3$, $]$ includes $8$
 >> $3 < x \le 8$ || Join the two conditions with $x$ in the middle.
+~rule Compound inequality | AND, since both must hold
 >> [[nl 1 10 | (3,8]]] || On a number line: open circle at $3$, closed circle at $8$.
+~check The numbers $3.5$ and $8$ belong, but $3$ and $8.5$ do not, which agrees with the signs.
 @@mcq Common mistake
 A student writes the solution of $-x < 4$ as $(-\infty, -4)$. What should it be?
 * $(-4, \infty)$ :: Multiplying by $-1$ flips the sign, so $x > -4$.
-- $(-\infty, 4)$ :: Test $x = -10$: $-(-10) < 4$ is $10 < 4$, which is false.
-- $[-4, \infty)$ :: The direction is right, but $x = -4$ gives $4 < 4$, which is false.
-- $(\infty, -4)$ :: The smaller end always comes first.
+- $(-\infty, 4)$ :: Test $x = -10$: $-(-10) < 4$ is $10 < 4$, which is false. ::: Changed the sign of the number but kept the direction of the inequality.
+- $[-4, \infty)$ :: The direction is right, but $x = -4$ gives $4 < 4$, which is false. ::: Used a square bracket where the sign is strict.
+- $(\infty, -4)$ :: The smaller end always comes first. ::: Listed the larger end first.
+~plan The student's answer keeps the direction, although $x$ carries a negative sign. Undo that sign properly.
+>> $x > -4$ || Multiply both sides of $-x < 4$ by $-1$.
+~rule Multiplying by a negative number | $c = -1$, so the sign flips
+>> $(-4, \infty)$ || Include every number to the right of $-4$.
+~rule Interval notation | $-4$ is left out
 >> [[nl -8 4 1 | (-4,oo)]]
->> $x > -4$ || Multiply both sides of $-x < 4$ by $-1$. The sign flips.
->> $(-4, \infty)$ || All numbers to the right of $-4$, with $-4$ left out.
->> $x = 0$: $-0 = 0 < 4$ || Check: $0$ is a solution, and it is in this interval.
+~check A value of $10$ gives $-10 < 4$, which is true, yet $10$ is missing from the student's interval.
 @@mcq Conclusion
 Is $x = 5$ in the interval $[1, 5)$?
 * No, because the round bracket leaves out 5 :: 4.999 is in the interval, but 5 itself is not.
-- Yes, because 5 is written in the interval :: 5 marks where the interval stops. The type of bracket says whether it is included.
-- Yes, because 1 is included :: Each end has its own bracket, so the two ends can behave differently.
-- No, because intervals never include their ends :: The square bracket shows that 1 is included.
+- Yes, because 5 is written in the interval :: 5 marks where the interval stops. The type of bracket says whether it is included. ::: Counted a number as inside because it is printed there.
+- Yes, because 1 is included :: Each end has its own bracket, so the two ends can behave differently. ::: Let the bracket at one end decide for the other end.
+- No, because intervals never include their ends :: The square bracket shows that 1 is included. ::: Reached "no" with a false reason, since a square bracket does keep its end.
+~plan Only the bracket next to $5$ matters for this question.
 >> [[nl -1 7 1 | [1,5)]] || The open circle shows that 5 is left out.
 >> $[1, 5)$ means $1 \le x < 5$ || Write the interval as an inequality.
->> $1 \le 5 < 5$ is false || Substitute $x = 5$. The second part fails, because $5$ is not less than $5$.
+~rule Interval notation | $)$ leaves out $5$
+>> $1 \le 5 < 5$ is false || Substitute $x = 5$. The second part fails.
+~rule Solution of an inequality | $5$ is not less than $5$
+~check Values just below, such as $4.99$, do fit, so the set stops just short of $5$.
 @@frq Basic | Change the form
 (a) [1] Write $x < 7$ as an interval.
->> $(-\infty, 7)$ || $x$ can be any number to the left of $7$. The round bracket leaves out $7$. || A1
+~plan Decide which way the set runs without end, and whether $7$ itself belongs.
+>> $(-\infty, 7)$ || Include every number to the left of $7$. || A1
+~rule Interval notation | a strict sign takes a round bracket
 >> [[nl 0 10 1 | (-oo,7)]]
+~check The number $6.9$ lies in the interval and is less than $7$. The number $7$ is in neither.
 = $(-\infty, 7)$
 (b) [1] Write $[-4, 0]$ as an inequality.
->> $-4 \le x \le 0$ || Both brackets are square, so both ends are included. || A1
+~plan The shape of each bracket tells you which sign to use at that end.
+>> $-4 \le x \le 0$ || Include both ends. || A1
+~rule Interval notation | $[$ and $]$ both include the end
 >> [[nl -6 3 1 | [-4,0]]]
+~check Both $-4$ and $0$ satisfy the inequality, as two square brackets promise.
 = $-4 \le x \le 0$
 (c) [2] Draw $(-1, 3]$ on a number line.
->> Open circle at $-1$, closed circle at $3$ || The round bracket leaves out $-1$. The square bracket includes $3$. || A1
+~plan Turn each bracket into its circle, then fill the part between.
+>> Open circle at $-1$, closed circle at $3$ || Choose a circle for each end. || A1
+~rule Circles on a number line | $($ is open and $]$ is closed
 >> [[nl -4 6 | (-1,3]]] || Shade the numbers between them. || A1
+~check The number $0$ is shaded and $-1$ is not, just as $-1 < x \le 3$ requires.
 = Open circle at $-1$, closed circle at $3$, shaded between them
 @@frq On-level | Solve and show
 (a) [4] Solve $7 - 3(x + 1) < 10$. Give your answer as an inequality, as an interval and on a number line.
->> $7 - 3x - 3 < 10$, so $4 - 3x < 10$ || Expand, then combine $7 - 3$. || M1
->> $-3x < 6$, so $x > -2$ || Subtract $4$. Then divide by $-3$, which flips the sign. || A1
->> $(-2, \infty)$ || $-2$ is not included, so it takes a round bracket. || A1
+~plan Open the bracket with its minus sign, solve, and expect the sign to turn if you divide by a negative.
+>> $7 - 3x - 3 < 10$, so $4 - 3x < 10$ || Expand the bracket, then combine $7 - 3$. || M1
+~rule Distributive property | $-3$ multiplies both $x$ and $1$
+>> $-3x < 6$, so $x > -2$ || Subtract $4$, then divide by $-3$ and flip. || A1
+~rule Adding to both sides | subtracting $4$ keeps $<$
+~rule Multiplying by a negative number | $c = -3$, so $<$ becomes $>$
+>> $(-2, \infty)$ || Write the set as an interval. || A1
+~rule Interval notation | $-2$ is not included
 >> [[nl -6 4 | (-2,oo)]] || Draw an open circle at $-2$ and shade to the right. || A1
+~check At $x = 0$ the left side is $4 < 10$, true. At $x = -3$ it is $13$, which is not below $10$.
 = $x > -2$, or $(-2, \infty)$
 @@frq Advanced | Overlapping sets
 Set $P$ is $[-3, 4)$ and set $Q$ is $(1, 6]$.
 (a) [2] Draw both sets, one above the other, on the same scale.
->> $P$: closed circle at $-3$, open at $4$. $\;Q$: open circle at $1$, closed at $6$ || Match each circle to its bracket. || M1
+~plan Give each set its own row on one shared scale, so that the two can be compared.
+>> $P$: closed circle at $-3$, open at $4$. $\;Q$: open circle at $1$, closed at $6$ || Match a circle to each bracket. || M1
+~rule Circles on a number line | square bracket: closed. Round bracket: open.
 >> [[nl -5 8 | P: [-3,4) | Q: (1,6]]] || Draw both sets on the same scale. || A1
+~check Each row has one filled end and one open end, just as each interval has one bracket of each shape.
 = As shown in the working
 (b) [2] Write the set of numbers that are in **both** $P$ and $Q$ as an interval.
->> The overlap goes from $1$ to $4$ || Look for the part that is shaded in both rows. || M1
->> $(1, 4)$ || $1$ is not in $Q$ and $4$ is not in $P$, so neither end is included. || A1
+~plan A number in both sets must be shaded in both rows, so look for where the two bars run side by side.
+>> The overlap goes from $1$ to $4$ || Find the part that is shaded in both rows. || M1
+>> $(1, 4)$ || Decide about each end: $Q$ leaves out $1$, and $P$ leaves out $4$. || A1
+~rule Interval notation | round brackets at both ends
 >> [[nl -5 8 1 | both: (1,4)]]
+~check The number $2$ is in both $P$ and $Q$, while $1$ fails $Q$ and $4$ fails $P$.
 = $(1, 4)$
 (c) [1] How many **integers** are in both sets?
->> $2$ and $3$, so two integers || $1$ and $4$ are both left out of $(1, 4)$. || A1
+~plan Count only the whole numbers that lie strictly inside the overlap.
+>> $2$ and $3$, so two integers || List the integers between the ends. || A1
+~rule Interval notation | $(1, 4)$ leaves out $1$ and $4$
+~check List each set's integers: $P$ runs from $-3$ to $3$ and $Q$ from $2$ to $6$. They share $2$ and $3$.
 = Two
 
 @@page 9 | Compound inequalities | 1.15 | 7, 8 | Compound inequalities
@@ -1176,15 +1327,25 @@ A **compound inequality** joins two conditions. The joining word decides what co
 [[nl -4 8 | x > 1: (1,oo) | x ≤ 5: (-oo,5] | AND: (1,5] | OR: (-oo,oo)]]
 @@ex AND, written as one line
 Solve $-3 \le 2x + 1 < 9$.
->> $-4 \le 2x < 8$ || Subtract 1 from all **three** parts.
->> $-2 \le x < 4$ || Divide all three parts by 2.
+~plan $x$ is in the middle of a three-part statement. Whatever undoes the $+1$ and the $2$ must happen to all three parts.
+>> $-4 \le 2x < 8$ || Subtract $1$ from all **three** parts.
+~rule Adding to both sides | subtracting $1$ keeps both signs
+>> $-2 \le x < 4$ || Divide all three parts by $2$.
+~rule Multiplying by a positive number | $c = 2$, so both signs stay
 >> [[nl -5 7 | [-2,4)]] || The solution is the part between.
+~check The end $x = -2$ makes the middle $-3$, which is allowed. The end $x = 4$ makes it $9$, which is not.
 = $[-2, 4)$
 @@ex OR
 Solve $3x - 2 < -8$ or $x + 4 \ge 9$.
->> $x < -2$ or $x \ge 5$ || Solve each one separately.
+~plan Two separate conditions are joined by OR. Solve each one alone, then keep whatever either allows.
+>> $x < -2$ or $x \ge 5$ || Solve each inequality separately.
+~rule Adding to both sides | add $2$ in the first, subtract $4$ in the second
+~rule Multiplying by a positive number | divide the first by $3$
 >> [[nl -6 9 | (-oo,-2) U [5,oo)]] || Keep both pieces.
->> $(-\infty, -2) \cup [5, \infty)$ || $\cup$ means "union" and joins the pieces.
+>> $(-\infty, -2) \cup [5, \infty)$ || Join the two pieces with $\cup$, which means "union".
+~rule Compound inequality | OR keeps both pieces
+~rule Interval notation | only $5$ is included
+~check The value $-3$ passes the first test, $6$ passes the second, and $0$ passes neither.
 = $x < -2$ or $x \ge 5$
 @@text See the two conditions
 [[desmos and-or]]
@@ -1201,80 +1362,126 @@ Dividing $-6 < -2x \le 8$ by $-2$ flips **both** signs: $3 > x \ge -4$. Then rew
 @@mcq Definition
 Which numbers solve "$x > 2$ and $x < 7$"?
 * Numbers that make both statements true :: AND keeps only the overlap, which is $2 < x < 7$.
-- Numbers that make at least one statement true :: That describes OR.
-- Numbers that make exactly one statement true :: AND needs both statements to be true at once.
-- Only the numbers 2 and 7 :: Those are the endpoints, and neither is included.
->> $x > 2$ and $x < 7$ gives $2 < x < 7$ || AND means that both statements are true at the same time.
+- Numbers that make at least one statement true :: That describes OR. ::: Gave the meaning of OR.
+- Numbers that make exactly one statement true :: AND needs both statements to be true at once. ::: Thought AND shares the numbers out between the two statements.
+- Only the numbers 2 and 7 :: Those are the endpoints, and neither is included. ::: Listed the two boundary values, which fail the strict signs.
+~plan The joining word is AND. Ask how many of the two statements a number has to pass.
+>> $x > 2$ and $x < 7$ gives $2 < x < 7$ || Require both statements at the same time.
+~rule Compound inequality | AND keeps the overlap
 >> [[nl 0 9 | (2,7)]] || Keep the overlap of the two sets.
->> $x = 5$: $5 > 2$ and $5 < 7$ || Check with a number from the overlap. Both are true.
+~check A value of $5$ passes both tests, while $9$ passes only $x > 2$, so it is rejected.
 @@mcq First step
 What is the best first step for $1 < 3x - 5 \le 10$?
 * Add 5 to all three parts :: This undoes the $-5$ and keeps the statement balanced.
-- Add 5 to the middle only :: The statement stays true only if every part changes in the same way.
-- Divide all three parts by 3 :: This is allowed, but $-5$ would become $-\frac{5}{3}$, and every later step would have fractions.
-- Split it with OR :: One line with $x$ in the middle means AND.
->> [[nl 0 8 1 | (2,5]]]
->> $1 + 5 < 3x - 5 + 5 \le 10 + 5$ || Undo the $-5$ by adding $5$ to all **three** parts.
->> $6 < 3x \le 15$ || Add.
+- Add 5 to the middle only :: The statement stays true only if every part changes in the same way. ::: Changed one part and left the other two, which breaks the statement.
+- Divide all three parts by 3 :: This is allowed, but $-5$ would become $-\frac{5}{3}$, and every later step would have fractions. ::: Divided first, which is allowed but creates fractions.
+- Split it with OR :: One line with $x$ in the middle means AND. ::: Split a between-statement into an either-or.
+~plan $x$ sits in the middle with a $3$ and a $-5$ attached. Undo the subtraction before the multiplication.
+>> $1 + 5 < 3x - 5 + 5 \le 10 + 5$ || Add $5$ to all **three** parts.
+~rule Adding to both sides | adding $5$ keeps both signs
+>> $6 < 3x \le 15$ || Work out each part.
 >> $2 < x \le 5$ || Divide all three parts by $3$.
+~rule Multiplying by a positive number | $c = 3$, so both signs stay
+>> [[nl 0 8 1 | (2,5]]]
+~check With $x = 3$ the middle is $4$, between $1$ and $10$. With $x = 6$ it is $13$, too big.
 @@mcq Key idea
 Which graph shows $x \le -1$ or $x > 3$?
 * [[nl -4 6 | (-oo,-1] U (3,oo)]] :: OR keeps both pieces, with a closed circle at $-1$ and an open circle at 3.
-- [[nl -4 6 | [-1,3)]] :: This is the part between, where neither statement is true apart from the endpoint $-1$.
-- [[nl -4 6 | (-oo,-1) U [3,oo)]] :: The pieces are right, but the circles are the wrong way round.
-- [[nl -4 6 | (-oo,-1]]] :: This shows only the first condition. OR includes the second one too.
+- [[nl -4 6 | [-1,3)]] :: This is the part between, where neither statement is true apart from the endpoint $-1$. ::: Shaded the gap between the two numbers instead of the two outer parts.
+- [[nl -4 6 | (-oo,-1) U [3,oo)]] :: The pieces are right, but the circles are the wrong way round. ::: Swapped which circle is filled and which is open.
+- [[nl -4 6 | (-oo,-1]]] :: This shows only the first condition. OR includes the second one too. ::: Drew the first condition and forgot the second.
+~plan Build the picture one condition at a time, then let OR keep both shadings.
 >> $x \le -1$: closed circle at $-1$, shaded to the left || Draw the first set.
+~rule Circles on a number line | $\le$ takes a closed circle
 >> $x > 3$: open circle at $3$, shaded to the right || Draw the second set.
+~rule Circles on a number line | $>$ takes an open circle
+~rule Compound inequality | OR keeps both sets
 >> [[nl -4 6 | (-oo,-1] U (3,oo)]] || OR keeps everything that is in at least one set.
+~check The numbers $-2$ and $4$ are shaded, each fitting one condition. The number $0$ fits neither and is blank.
 @@mcq Common mistake
 A student writes "$x < -2$ or $x > 5$" as $5 < x < -2$. Why is this wrong?
 * It says that $x$ is both above 5 and below $-2$ :: One line with $x$ in the middle means AND, and no number does both.
-- It should be $-2 < x < 5$ :: That is the part between, which is exactly the part that is not included.
-- The signs should be $\le$ :: The endpoints are not included in either piece.
-- Nothing, they mean the same :: Try $x = 10$. It fits the first statement, but $10 < -2$ is false.
+- It should be $-2 < x < 5$ :: That is the part between, which is exactly the part that is not included. ::: Turned the statement into the gap between the two numbers, which is the excluded part.
+- The signs should be $\le$ :: The endpoints are not included in either piece. ::: Blamed the type of sign instead of the way the pieces were joined.
+- Nothing, they mean the same :: Try $x = 10$. It fits the first statement, but $10 < -2$ is false. ::: Assumed that any two inequalities can be squeezed into one line.
+~plan Read the student's one-line statement as two conditions, and ask whether any number can meet both.
 >> [[nl -5 8 1 | (-oo,-2) U (5,oo)]]
->> $5 < x < -2$ means $x > 5$ **and** $x < -2$ || One line with $x$ in the middle always means AND.
+>> $5 < x < -2$ means $x > 5$ **and** $x < -2$ || Split the line into its two claims.
+~rule Compound inequality | one line with $x$ in the middle is an AND
 >> No number is above $5$ and below $-2$ || So the student's statement has no solution.
->> $(-\infty, -2) \cup (5, \infty)$ || Write an OR with two separate pieces in this way.
+>> $(-\infty, -2) \cup (5, \infty)$ || Write the two separate pieces as a union.
+~rule Interval notation | neither $-2$ nor $5$ is included
+~check A value of $10$ satisfies "$x < -2$ or $x > 5$", but $10 < -2$ is false, so the two forms differ.
 @@frq Basic | Between two numbers
 (a) [3] Solve $-7 < 4x + 5 \le 13$. Give your answer as an interval.
+~plan One chain has $x$ in the middle: strip off the $5$ and then the $4$ from all three parts.
 >> $-7 - 5 < 4x \le 13 - 5$, so $-12 < 4x \le 8$ || Subtract $5$ from all three parts. || M1
->> $-3 < x \le 2$ || Divide all three parts by $4$, which is positive. || A1
->> $(-3, 2]$ || $-3$ is left out and $2$ is included. || A1
+~rule Adding to both sides | subtracting $5$ keeps both signs
+>> $-3 < x \le 2$ || Divide all three parts by $4$. || A1
+~rule Multiplying by a positive number | $c = 4$, so both signs stay
+>> $(-3, 2]$ || Write the set as an interval. || A1
+~rule Interval notation | $-3$ is left out and $2$ is included
 >> [[nl -6 5 1 | (-3,2]]]
+~check At $x = 2$ the middle is $13$, which is allowed. At $x = -3$ it is $-7$, which the strict sign shuts out.
 = $(-3, 2]$
 @@frq On-level | AND and OR
 (a) [3] Solve $2x + 3 > 11$ or $5 - x \ge 6$. Give your answer as an interval.
->> $2x > 8$, so $x > 4$ || Solve the first one: subtract $3$, then divide by $2$. || A1
->> $-x \ge 1$, so $x \le -1$ || Solve the second one: subtract $5$, then multiply by $-1$ and flip. || A1
->> $(-\infty, -1] \cup (4, \infty)$ || OR keeps both pieces. || A1
+~plan Treat the two inequalities as separate problems, and join the answers with OR at the end.
+>> $2x > 8$, so $x > 4$ || Solve the first: subtract $3$, then divide by $2$. || A1
+~rule Multiplying by a positive number | dividing by $c = 2$ keeps $>$
+>> $-x \ge 1$, so $x \le -1$ || Solve the second: subtract $5$, then multiply by $-1$. || A1
+~rule Multiplying by a negative number | $c = -1$, so $\ge$ becomes $\le$
+>> $(-\infty, -1] \cup (4, \infty)$ || Put the two pieces together. || A1
+~rule Compound inequality | OR keeps both pieces
+~rule Interval notation | $-1$ is included and $4$ is not
 >> [[nl -4 7 1 | (-oo,-1] U (4,oo)]]
+~check The value $5$ passes the first test, $-2$ passes the second, and $0$ passes neither.
 = $(-\infty, -1] \cup (4, \infty)$
 (b) [3] Solve $x - 3 < 2$ and $4 - 3x \le 10$. Show the solution on a number line.
->> $x < 5$ || Solve the first one: add $3$ to both sides. || A1
->> $-3x \le 6$, so $x \ge -2$ || Solve the second one: subtract $4$, then divide by $-3$ and flip. || A1
+~plan AND needs one number to pass both tests, so solve each and then look for the overlap.
+>> $x < 5$ || Solve the first: add $3$ to both sides. || A1
+~rule Adding to both sides | adding $3$ keeps $<$
+>> $-3x \le 6$, so $x \ge -2$ || Solve the second: subtract $4$, then divide by $-3$. || A1
+~rule Multiplying by a negative number | $c = -3$, so $\le$ becomes $\ge$
 >> [[nl -5 8 | [-2,5)]] $\quad [-2, 5)$ || AND keeps the overlap: closed circle at $-2$, open circle at $5$. || A1
+~rule Compound inequality | AND keeps the overlap
+~check Zero fits both originals, $6$ fails $x - 3 < 2$, and $-3$ fails $4 - 3x \le 10$.
 = $[-2, 5)$
 @@frq Advanced | Safe temperatures
 A freezer must stay between $-22$ °C and $-16$ °C, inclusive. Its display uses Fahrenheit, where $F = \dfrac{9}{5}C + 32$.
 (a) [1] Write the safe range as a compound inequality in $C$.
->> $-22 \le C \le -16$ || "Inclusive" means that both ends count. || A1
+~plan The word "inclusive" tells you which kind of sign belongs at both ends.
+>> $-22 \le C \le -16$ || Put $C$ between the two temperatures. || A1
+~rule Words for inequalities | both ends count, so use $\le$
 >> [[nl -24 -14 1 | [-22,-16]]] || Safe temperatures in °C.
+~check A reading of $-20$ °C fits the statement and $-25$ °C does not, as you would expect for this freezer.
 = $-22 \le C \le -16$
 (b) [3] Find the safe range in degrees Fahrenheit.
+~plan The formula links $F$ to $C$. Either build $F$ from the whole inequality, or write $C$ in terms of $F$ and substitute.
 # Method 1: Build $F$ from $C$
->> $\dfrac{9}{5}(-22) \le \dfrac{9}{5}C \le \dfrac{9}{5}(-16)$ || Multiply all three parts by $\frac{9}{5}$. It is positive, so the signs stay. || M1
+>> $\dfrac{9}{5}(-22) \le \dfrac{9}{5}C \le \dfrac{9}{5}(-16)$ || Multiply all three parts by $\frac{9}{5}$. || M1
+~rule Multiplying by a positive number | $c = \dfrac95$, so the signs stay
 >> $-39.6 \le \dfrac{9}{5}C \le -28.8$ || Work out each end. || A1
->> $-7.6 \le F \le 3.2$ || Add $32$ to all three parts, because $F = \frac{9}{5}C + 32$. || A1
+>> $-7.6 \le F \le 3.2$ || Add $32$ to all three parts, which turns the middle into $F$. || A1
+~rule Adding to both sides | adding $32$ keeps the signs
+~rule Celsius to Fahrenheit
 # Method 2: Solve the formula for $C$
->> $C = \dfrac{5}{9}(F - 32)$, so $-22 \le \dfrac{5}{9}(F - 32) \le -16$ || Subtract $32$ and multiply by $\frac{5}{9}$ to get $C$ alone, then substitute. || M1
+>> $C = \dfrac{5}{9}(F - 32)$, so $-22 \le \dfrac{5}{9}(F - 32) \le -16$ || Make $C$ the subject, then substitute it. || M1
+~rule Celsius to Fahrenheit | solved for $C$
 >> $-39.6 \le F - 32 \le -28.8$ || Multiply all three parts by $\frac{9}{5}$. || A1
+~rule Multiplying by a positive number | $c = \dfrac95$, so the signs stay
 >> $-7.6 \le F \le 3.2$ || Add $32$ to all three parts. || A1
+~rule Adding to both sides | adding $32$ keeps the signs
+# Then
+~check Run it backwards: $\dfrac59(-7.6 - 32) = -22$ and $\dfrac59(3.2 - 32) = -16$.
 = $-7.6 \le F \le 3.2$
 (c) [2] The display shows whole numbers only. Write an OR statement for the whole-number readings $F$ that are **not** safe.
->> Safe readings: $-7, -6, \ldots, 3$ || These are the whole numbers from $-7.6$ to $3.2$. || M1
->> $F \le -8$ or $F \ge 4$ || Write the whole numbers on each side of the safe readings. || A1
+~plan List the whole-number readings that are safe first. Everything beyond them on either side is unsafe.
+>> Safe readings: $-7, -6, \ldots, 3$ || Take the whole numbers from $-7.6$ to $3.2$. || M1
+>> $F \le -8$ or $F \ge 4$ || Write the whole numbers on each side of that list. || A1
+~rule Compound inequality | two separate pieces, joined by OR
 >> [[nl -12 8 2 | (-oo,-8] U [4,oo)]] || Unsafe readings in °F. Only whole numbers are shown on the display.
+~check The readings $-8$ and $4$ fall outside $-7.6$ to $3.2$, while $-7$ and $3$ are still inside.
 = $F \le -8$ or $F \ge 4$
 
 @@page 10 | Compound special cases | 1.16 | 9 | Compound inequalities
@@ -1299,15 +1506,23 @@ Two conditions can fail to overlap, or can cover the whole line between them. Dr
 When both arrows point the **same way**, one condition sits inside the other. AND keeps the smaller set, and OR keeps the larger one.
 @@ex AND
 Solve $2x - 1 > 9$ and $3 - x \ge 1$.
->> $x > 5$ || Add 1 and divide by 2.
->> $x \le 2$ || Subtract 3, then multiply by $-1$ and flip.
+~plan Solve the two separately, then test whether any number can sit in both answers.
+>> $x > 5$ || Add $1$, then divide by $2$.
+~rule Multiplying by a positive number | dividing by $c = 2$ keeps $>$
+>> $x \le 2$ || Subtract $3$, then multiply by $-1$.
+~rule Multiplying by a negative number | $c = -1$, so $\ge$ becomes $\le$
 >> [[nl -2 9 | x > 5: (5,oo) | x ≤ 2: (-oo,2]]] || No number is in both rows.
+~check A value of $6$ passes only the first test and $0$ only the second. Nothing is above $5$ and at most $2$.
 = No solution
 @@ex Same direction
 Solve $x + 1 > 4$ or $2x > -2$.
->> $x > 3$ or $x > -1$ || Solve each one.
->> $x > -1$ || Every number above 3 is also above $-1$, so OR gives the larger set.
+~plan Both answers will point the same way, so one set sits inside the other. OR keeps the bigger one.
+>> $x > 3$ or $x > -1$ || Solve each inequality.
+~rule Multiplying by a positive number | the second is divided by $c = 2$
+>> $x > -1$ || Keep the larger set, since every number above $3$ is also above $-1$.
+~rule Compound inequality | OR keeps everything in either set
 >> [[nl -4 7 | x > 3: (3,oo) | x > −1: (-1,oo) | OR: (-1,oo)]]
+~check The value $0$ fails $x + 1 > 4$ but passes $2x > -2$, so it belongs. The value $-2$ fails both.
 = $(-1, \infty)$
 @@trap Watch out: check the endpoints when the numbers match
 "$x \le 4$ and $x \ge 4$" has exactly one solution, $x = 4$. "$x < 4$ or $x > 4$" is every number **except** 4. When both numbers are the same, test that number.
@@ -1316,76 +1531,119 @@ Solve $x + 1 > 4$ or $2x > -2$.
 @@mcq Key idea
 Which compound inequality has no solution?
 * $x < -1$ and $x > 6$ :: No number is below $-1$ and above 6 at the same time.
-- $x < -1$ or $x > 6$ :: OR needs only one to be true, so there are two pieces of solutions.
-- $x > -1$ and $x < 6$ :: These overlap between $-1$ and 6.
-- $x > -1$ and $x > 6$ :: These overlap wherever $x > 6$.
->> $x < -1$ and $x > 6$ || AND needs a number that is in both sets.
+- $x < -1$ or $x > 6$ :: OR needs only one to be true, so there are two pieces of solutions. ::: Read OR as though both statements had to hold.
+- $x > -1$ and $x < 6$ :: These overlap between $-1$ and 6. ::: Missed that the two sets overlap between the two numbers.
+- $x > -1$ and $x > 6$ :: These overlap wherever $x > 6$. ::: Took two conditions pointing the same way for a clash.
+~plan No solution needs an AND whose two pieces never meet. Picture each pair on a number line.
+>> $x < -1$ and $x > 6$ || Look for AND with shadings that run away from each other.
+~rule Compound inequality | AND needs a number in both sets
 >> [[nl -4 9 | x < -1: (-oo,-1) | x > 6: (6,oo) | AND: none]] || The arrows point away from each other, so there is no overlap.
+~check The two sets are more than $7$ units apart, so no single number can reach into both.
 @@mcq Conclusion
 You solve an OR statement and get $x > -2$ or $x < 3$. What is the solution?
 * All real numbers :: Every number is above $-2$, or below 3, or both.
-- $-2 < x < 3$ :: That is the overlap, which would answer AND.
-- No solution :: Try $x = 0$. It makes both statements true.
-- $x < -2$ or $x > 3$ :: Check $x = 0$: it solves the original but isn't in this set.
+- $-2 < x < 3$ :: That is the overlap, which would answer AND. ::: Found the overlap, which would answer an AND statement.
+- No solution :: Try $x = 0$. It makes both statements true. ::: Expected arrows in opposite directions to cancel each other out.
+- $x < -2$ or $x > 3$ :: Check $x = 0$: it solves the original but isn't in this set. ::: Kept only the numbers outside the two ends.
+~plan With OR, a number needs to pass only one test. Ask whether any number fails both.
 >> [[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]] || Draw one set above the other.
->> Every number is in at least one row || OR keeps everything that is shaded in either row, so the whole line is covered.
+>> Every number is in at least one row || Check whether the two shadings leave a gap.
+~rule Compound inequality | OR keeps whatever either row covers
+>> All real numbers || Name the set that covers the whole line.
+~check To fail both, a number would have to be at most $-2$ and at least $3$ at once, which is impossible.
 @@mcq Common mistake
 What is the solution of "$x \ge 7$ and $x \le 7$"?
 * $x = 7$ only :: 7 makes both true, and it is the only number that does.
-- No solution :: Test $x = 7$. Both signs include equality.
-- All real numbers :: That would be the answer for OR.
-- All real numbers except 7 :: That is "$x > 7$ or $x < 7$".
+- No solution :: Test $x = 7$. Both signs include equality. ::: Treated the signs as strict and lost the shared end value.
+- All real numbers :: That would be the answer for OR. ::: Gave the answer for joining the two with OR.
+- All real numbers except 7 :: That is "$x > 7$ or $x < 7$". ::: Forgot that the number $7$ itself passes both tests.
+~plan Both conditions use the same number. Test that number first, then one on each side of it.
 >> [[nl 3 11 1 | x ≥ 7: [7,oo) | x ≤ 7: (-oo,7] | AND: {7}]] || The two sets share only one number.
->> $7 \ge 7$ and $7 \le 7$ are both true || Test the shared number. It works in both.
->> $x = 8$ fails $x \le 7$, and $x = 6$ fails $x \ge 7$ || Any other number fails one of them, so $x = 7$ is the only solution.
+>> $7 \ge 7$ and $7 \le 7$ are both true || Test the shared number.
+~rule Solution of an inequality | substitute $x = 7$
+>> $x = 8$ fails $x \le 7$, and $x = 6$ fails $x \ge 7$ || Test a number on each side.
+~rule Compound inequality | AND rejects a number that fails either test
+~check The two shadings run in opposite directions from $7$ and share only their filled ends.
 @@mcq Key idea
 Which is the simplest way to write "$x > 2$ and $x > 6$"?
 * $x > 6$ :: A number above 6 is always above 2 as well, so only the stricter condition matters.
-- $x > 2$ :: 4 is above 2 but not above 6, so it fails the second condition.
-- $2 < x < 6$ :: Both signs point the same way, so the solution is not the part between.
-- No solution :: $x = 10$ makes both true.
+- $x > 2$ :: 4 is above 2 but not above 6, so it fails the second condition. ::: Kept the looser condition, as an OR statement would.
+- $2 < x < 6$ :: Both signs point the same way, so the solution is not the part between. ::: Turned two signs that point the same way into a between-statement.
+- No solution :: $x = 10$ makes both true. ::: Assumed two conditions on the same side must clash.
+~plan Both conditions point right. Which numbers pass the harder test as well as the easier one?
 >> [[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]] || Draw both sets. Both arrows point right.
->> $x > 6$ || AND keeps the overlap. Every number above $6$ is also above $2$, so the overlap is the smaller set.
+>> $x > 6$ || Keep the overlap, which is the smaller of the two sets.
+~rule Compound inequality | AND keeps numbers that are in both sets
+~check A value of $7$ passes both, but $4$ passes only the first, so it is not a solution.
 @@frq Basic | Spot the special case
 Write the solution of each compound inequality in its simplest form.
 (a) [1] $x > 8$ and $x < 3$
->> No solution || No number is above $8$ and below $3$, so the two sets do not overlap. || A1
+~plan Ask whether the two conditions can overlap before writing any algebra.
+>> No solution || Look for a number above $8$ and below $3$. || A1
+~rule Compound inequality | AND, and the two sets do not overlap
 >> [[nl 0 11 1 | x > 8: (8,oo) | x < 3: (-oo,3) | AND: none]]
+~check The number $10$ is above $8$ but not below $3$, and $0$ is the other way round.
 = No solution
 (b) [1] $x > -4$ or $x \le 0$
->> All real numbers || Numbers above $-4$ and numbers up to $0$ cover the whole line together. || A1
+~plan These two sets run toward each other. See whether they leave a gap.
+>> All real numbers || Lay one set over the other. Together they cover the line. || A1
+~rule Compound inequality | OR keeps whatever either set covers
 >> [[nl -7 4 1 | x > -4: (-4,oo) | x ≤ 0: (-oo,0] | OR: (-oo,oo)]]
+~check The value $-100$ passes $x \le 0$, $100$ passes $x > -4$, and $-2$ passes both.
 = All real numbers
 (c) [1] $x < 5$ and $x < -1$
->> $x < -1$ || Both arrows point left. AND keeps the smaller set, because every number below $-1$ is also below $5$. || A1
+~plan Both conditions point in the same direction, so one of them is stricter.
+>> $x < -1$ || Keep the smaller set, since every number below $-1$ is also below $5$. || A1
+~rule Compound inequality | AND keeps numbers that are in both sets
 >> [[nl -5 8 1 | x < 5: (-oo,5) | x < -1: (-oo,-1) | AND: (-oo,-1)]]
+~check Zero is below $5$ but not below $-1$, so it has to be left out.
 = $x < -1$
 @@frq On-level | Solve, then decide
 (a) [3] Solve $4x + 1 \le -7$ and $6 - x < 3$.
->> $4x \le -8$, so $x \le -2$ || Solve the first one: subtract $1$, then divide by $4$. || A1
->> $-x < -3$, so $x > 3$ || Solve the second one: subtract $6$, then multiply by $-1$ and flip. || A1
+~plan Solve each inequality on its own first. The word AND then asks for their overlap.
+>> $4x \le -8$, so $x \le -2$ || Solve the first: subtract $1$, then divide by $4$. || A1
+~rule Multiplying by a positive number | dividing by $c = 4$ keeps $\le$
+>> $-x < -3$, so $x > 3$ || Solve the second: subtract $6$, then multiply by $-1$. || A1
+~rule Multiplying by a negative number | $c = -1$, so $<$ becomes $>$
 >> [[nl -6 7 | x ≤ -2: (-oo,-2] | x > 3: (3,oo) | AND: none]] No solution || AND needs an overlap, and there is none. || A1
+~rule Compound inequality | AND needs an overlap
+~check Nothing can be at most $-2$ and also greater than $3$, so the two shadings never line up.
 = No solution
 (b) [3] Solve $5 - 2x > 1$ or $3x + 2 \ge -1$.
->> $-2x > -4$, so $x < 2$ || Solve the first one: subtract $5$, then divide by $-2$ and flip. || A1
->> $3x \ge -3$, so $x \ge -1$ || Solve the second one: subtract $2$, then divide by $3$. || A1
+~plan Find where each inequality holds, then collect everything that either of them covers.
+>> $-2x > -4$, so $x < 2$ || Solve the first: subtract $5$, then divide by $-2$. || A1
+~rule Multiplying by a negative number | $c = -2$, so $>$ becomes $<$
+>> $3x \ge -3$, so $x \ge -1$ || Solve the second: subtract $2$, then divide by $3$. || A1
+~rule Multiplying by a positive number | dividing by $c = 3$ keeps $\ge$
 >> [[nl -5 6 | x < 2: (-oo,2) | x ≥ -1: [-1,oo) | OR: (-oo,oo)]] All real numbers || OR keeps everything shaded, and the two rows cover the whole line. || A1
+~rule Compound inequality | OR keeps whatever either row covers
+~check The value $-5$ works in the first, $5$ in the second, and $0$ in both.
 = All real numbers
 @@frq Advanced | Choose the number
 In each statement, $k$ is a constant.
 (a) [2] For which values of $k$ does "$x > k$ and $x < 4$" have no solution?
+~plan Move $k$ along the number line and watch for the moment the two sets stop overlapping.
 >> Overlap only when $k < 4$, so no overlap when $k > 4$ || Picture sliding $k$ to the right until it passes $4$. || M1
->> $k = 4$: $\; x > 4$ and $x < 4$ has no solution, so $k \ge 4$ || Test the endpoint. It is included. || A1
+~rule Compound inequality | AND needs an overlap
+>> $k = 4$: $\; x > 4$ and $x < 4$ has no solution, so $k \ge 4$ || Test the end value on its own. || A1
 >> [[nl 0 9 1 | x > 5: (5,oo) | x < 4: (-oo,4) | AND: none]] || An example with k = 5.
+~check With $k = 3$ the number $3.5$ fits both. With $k = 4$ or $k = 5$ nothing does.
 = $k \ge 4$
 (b) [2] For which values of $k$ is every real number a solution of "$x \ge k$ or $x < 4$"?
->> Gap from $4$ to $k$ only when $k > 4$ || Picture the two sets. They leave a gap when $k$ is to the right of $4$. || M1
->> $k = 4$: $\; x \ge 4$ or $x < 4$ covers everything, so $k \le 4$ || Test the endpoint. It is included. || A1
+~plan An OR statement covers the whole line only if its two sets leave no gap between them.
+>> Gap from $4$ to $k$ only when $k > 4$ || Picture the two sets as $k$ moves. || M1
+~rule Compound inequality | OR keeps whatever either set covers
+>> $k = 4$: $\; x \ge 4$ or $x < 4$ covers everything, so $k \le 4$ || Test the end value on its own. || A1
+~check With $k = 5$ the number $4.5$ is missed. With $k = 3$ nothing is missed.
 = $k \le 4$
 (c) [2] For which value of $k$ does "$2x + 1 \ge k$ and $x \le 4$" have exactly one solution?
->> $x \ge \dfrac{k - 1}{2}$ and $x \le 4$ || Solve the first one for $x$: subtract $1$, then divide by $2$. || M1
->> $\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$ || There is exactly one solution when both endpoints are the same number, $4$. || A1
+~plan A between-set shrinks to one number when its two ends coincide. So solve for the end that involves $k$.
+>> $x \ge \dfrac{k - 1}{2}$ and $x \le 4$ || Solve the first inequality for $x$. || M1
+~rule Adding to both sides | subtract $1$
+~rule Multiplying by a positive number | divide by $c = 2$
+>> $\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$ || Make the two ends the same number. || A1
 >> [[nl 0 9 1 | x ≥ 4: [4,oo) | x ≤ 4: (-oo,4] | AND: {4}]] || With k = 9 the first inequality is x ≥ 4.
+~check With $k = 9$ the first condition reads $2x + 1 \ge 9$, so $x \ge 4$, and only $4$ also has $x \le 4$.
 = $k = 9$
 
 @@page 11 | Absolute value equations | 1.17 | 4 | Absolute value equations

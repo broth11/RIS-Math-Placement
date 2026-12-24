@@ -776,6 +776,9 @@ window.UNITS.u1={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "k": "In decimals the top is about $0.583$ and the bottom is $1.375$. Their quotient, about $0.424$, matches $14 \\div 33$."
         }
        ],
@@ -1426,6 +1429,9 @@ window.UNITS.u1={
           ]
          ],
          "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "h": "Then"
         },
         {
          "k": "Square both ends: $4 \\times 3 \\times 25 \\times 6 = 1800$, and $900 \\times 2 = 1800$."
@@ -3471,6 +3477,9 @@ window.UNITS.u1={
          "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
+         "h": "Then"
+        },
+        {
          "k": "Dividing $\\dfrac{15}{2}$ by $12$ gives $\\dfrac{15}{24}$, and that reduces to $\\dfrac58$."
         }
        ],
@@ -3517,6 +3526,9 @@ window.UNITS.u1={
          "w": "$x = \\dfrac{2.1}{0.3} = 7$",
          "r": "Divide both sides by $0.3$.",
          "m": "A1"
+        },
+        {
+         "h": "Then"
         },
         {
          "k": "Going forwards from $7$: three tenths of it is $2.1$, and taking $1.2$ away leaves $0.9$."
@@ -3804,12 +3816,26 @@ window.UNITS.u1={
      "t": "Solve $x - 4 \\ge -1$ and graph the solution.",
      "sol": [
       {
+       "p": "Only a $-4$ keeps $x$ from being alone, and undoing a subtraction never changes the direction of the sign."
+      },
+      {
        "w": "$x \\ge 3$",
-       "r": "Add 4 to both sides. The sign stays."
+       "r": "Add $4$ to both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $4$ keeps the sign $\\ge$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "f": "[[nl -2 8 | [3,oo)]]",
        "c": "The circle is closed because 3 itself works."
+      },
+      {
+       "k": "The end value gives $3 - 4 = -1$, which is allowed, while $2 - 4 = -2$ is not."
       }
      ],
      "ans": "$x \\ge 3$"
@@ -3820,16 +3846,26 @@ window.UNITS.u1={
      "t": "Solve $-3x < 12$ and graph the solution.",
      "sol": [
       {
+       "p": "$x$ is multiplied by a negative number. Undoing that means dividing by a negative, the one move that turns the sign round."
+      },
+      {
        "w": "$x > -4$",
-       "r": "Divide by $-3$. The sign flips."
+       "r": "Divide both sides by $-3$ and turn the sign round.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "dividing by $c = -3$ turns $<$ into $>$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "f": "[[nl -8 2 | (-4,oo)]]",
        "c": "The circle is open because $-4$ gives $12 < 12$, which is false."
       },
       {
-       "w": "Try $x = 0$: $-3(0) = 0 < 12$",
-       "r": "A quick check with a number from the shaded side."
+       "k": "Test one value on each side of $-4$: $x = 0$ gives $0 < 12$, true, and $x = -5$ gives $15 < 12$, false."
       }
      ],
      "ans": "$x > -4$"
@@ -3851,12 +3887,14 @@ window.UNITS.u1={
       {
        "t": "Dividing both sides by 2",
        "fb": "2 is positive, so the order stays.",
-       "ok": false
+       "ok": false,
+       "y": "Expected every division to reverse the sign, even by a positive number."
       },
       {
        "t": "Adding $-2$ to both sides",
        "fb": "This is the same as subtracting 2. Only multiplying or dividing by a negative flips the sign.",
-       "ok": false
+       "ok": false,
+       "y": "Reacted to seeing a negative number, although it is only being added."
       },
       {
        "t": "Dividing both sides by $-2$",
@@ -3866,13 +3904,17 @@ window.UNITS.u1={
       {
        "t": "Subtracting 2 from both sides",
        "fb": "Both numbers move the same distance the same way, so their order stays.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that taking away a number can change which side is larger."
       }
      ],
      "sol": [
       {
+       "p": "The order of two numbers reverses only when both are multiplied or divided by something negative. Look at what each option uses."
+      },
+      {
        "w": "$4 < 6$",
-       "r": "Start with something true and test the step."
+       "r": "Start with a true statement to test on."
       },
       {
        "w": "$\\frac{4}{-2} = -2$ and $\\frac{6}{-2} = -3$",
@@ -3880,7 +3922,18 @@ window.UNITS.u1={
       },
       {
        "w": "$-2 > -3$",
-       "r": "The order is reversed, so the sign must flip."
+       "r": "Compare the results. The order has turned round.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$a = 4$, $b = 6$, $c = -2$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "k": "On a number line, $-2$ lies to the right of $-3$, although $4$ lies to the left of $6$."
       }
      ],
      "marks": 1
@@ -3894,7 +3947,8 @@ window.UNITS.u1={
       {
        "t": "Add 5 to both sides",
        "fb": "$x$ is divided by $-5$. Adding 5 does not undo that.",
-       "ok": false
+       "ok": false,
+       "y": "Tried to undo a division by using an addition."
       },
       {
        "t": "Multiply both sides by $-5$ and flip the sign",
@@ -3904,30 +3958,42 @@ window.UNITS.u1={
       {
        "t": "Multiply both sides by $-5$ and keep the sign",
        "fb": "Multiplying by a negative number reverses the order.",
-       "ok": false
+       "ok": false,
+       "y": "Undid the division correctly but left the direction of the sign as it was."
       },
       {
        "t": "Multiply both sides by 5 and flip the sign",
        "fb": "Multiplying by 5 leaves $-x$, and 5 is positive, so the sign would not flip.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by $5$, which leaves $-x$ and gives no reason to flip."
       }
      ],
      "sol": [
+      {
+       "p": "To free $x$, undo the division by $-5$. The sign of that number decides what happens to the inequality."
+      },
+      {
+       "w": "$\\dfrac{x}{-5} \\times (-5) \\ge 2 \\times (-5)$",
+       "r": "Multiply both sides by $-5$ and turn the sign round.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -5$, so $\\le$ becomes $\\ge$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "w": "$x \\ge -10$",
+       "r": "Work out both sides."
+      },
       {
        "f": "[[nl -14 4 2 | [-10,oo)]]",
        "c": ""
       },
       {
-       "w": "$\\dfrac{x}{-5} \\times (-5) \\ge 2 \\times (-5)$",
-       "r": "Multiply both sides by $-5$ to undo the division. It is negative, so flip the sign."
-      },
-      {
-       "w": "$x \\ge -10$",
-       "r": "Multiply."
-      },
-      {
-       "w": "$x = 0$: $\\frac{0}{-5} = 0 \\le 2$",
-       "r": "Check with a number from the solution."
+       "k": "A number from the answer, $x = 0$, gives $0 \\le 2$. One outside it, $x = -15$, gives $3 \\le 2$, false."
       }
      ],
      "marks": 1
@@ -3946,35 +4012,48 @@ window.UNITS.u1={
       {
        "t": "Nothing, the answer is correct",
        "fb": "Test $x = 0$: $5(0) > -20$ is true, but 0 is not in the student's answer.",
-       "ok": false
+       "ok": false,
+       "y": "Accepted a flip just because a negative number appears, without testing."
       },
       {
        "t": "$-20 \\div 5$ is 4",
        "fb": "A negative divided by a positive is negative, so $-4$ is right.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the negative sign when dividing by a positive number."
       },
       {
        "t": "They should have subtracted 5",
        "fb": "$5x$ means 5 times $x$, so dividing is the right step.",
-       "ok": false
+       "ok": false,
+       "y": "Read $5x$ as $5$ added to $x$."
       }
      ],
      "sol": [
+      {
+       "p": "Find the number that was divided by, and check its sign. The sign on the other side plays no part."
+      },
+      {
+       "w": "$\\dfrac{5x}{5} > \\dfrac{-20}{5}$",
+       "r": "Divide both sides by $5$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 5$ keeps $>$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "w": "$x > -4$",
+       "r": "Work out each side."
+      },
       {
        "f": "[[nl -10 4 1 | (-4,oo)]]",
        "c": ""
       },
       {
-       "w": "$\\dfrac{5x}{5} > \\dfrac{-20}{5}$",
-       "r": "Divide both sides by $5$. It is positive, so the sign stays."
-      },
-      {
-       "w": "$x > -4$",
-       "r": "The $-20$ is negative, but that does not matter."
-      },
-      {
-       "w": "$x = 0$: $5(0) = 0 > -20$",
-       "r": "Check: $0$ is a solution, and it is not in $x < -4$."
+       "k": "Try $x = 0$: $5(0) > -20$ is true, yet $0 < -4$ is false. So the student's answer misses a solution."
       }
      ],
      "marks": 1
@@ -3993,27 +4072,44 @@ window.UNITS.u1={
       {
        "t": "4 is the smallest solution",
        "fb": "$x$ does not have to be a whole number. 3.5 works too.",
-       "ok": false
+       "ok": false,
+       "y": "Counted only whole numbers as possible solutions."
       },
       {
        "t": "3 is the smallest solution",
        "fb": "The sign is $>$, so 3 is not included.",
-       "ok": false
+       "ok": false,
+       "y": "Included the boundary although the sign has no \"equal to\" part."
       },
       {
        "t": "There are 3 solutions",
        "fb": "There are infinitely many. The 3 marks where they begin.",
-       "ok": false
+       "ok": false,
+       "y": "Read the number $3$ as a count of answers."
       }
      ],
      "sol": [
+      {
+       "p": "The sign is strict. Think about which numbers very close to $3$ pass and which fail."
+      },
       {
        "f": "[[nl 0 8 | (3,oo)]]",
        "c": "Draw the solution. The circle is open because $3$ is left out."
       },
       {
        "w": "$3.01 > 3$ is true, and $3 > 3$ is false",
-       "r": "Test each number in the inequality."
+       "r": "Test each number in the inequality.",
+       "rules": [
+        [
+         "Solution of an inequality",
+         "a value that makes the statement true",
+         "substitute $3.01$, then $3$"
+        ]
+       ],
+       "y": "Substituting the value shows at once whether the statement holds."
+      },
+      {
+       "k": "Numbers even closer also pass, such as $3.0001 > 3$, so there is no smallest solution."
       }
      ],
      "marks": 1
@@ -4031,13 +4127,27 @@ window.UNITS.u1={
        "text": "$x + 9 \\le 4$",
        "sol": [
         {
+         "p": "One addition stands between $x$ and the answer, so undo it with a subtraction."
+        },
+        {
          "w": "$x \\le 4 - 9$, so $x \\le -5$",
-         "r": "Subtract $9$ from both sides. The sign stays.",
-         "m": "A1"
+         "r": "Subtract $9$ from both sides.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $9$ keeps $\\le$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "f": "[[nl -10 2 1 | (-oo,-5]]]",
          "c": ""
+        },
+        {
+         "k": "The boundary fits: $-5 + 9 = 4$. A larger value such as $-4$ gives $5$, which is too big."
         }
        ],
        "ans": "$x \\le -5$"
@@ -4048,13 +4158,27 @@ window.UNITS.u1={
        "text": "$6x > 42$",
        "sol": [
         {
+         "p": "Here $x$ is multiplied by a positive number, so dividing is safe and the direction holds."
+        },
+        {
          "w": "$x > \\dfrac{42}{6}$, so $x > 7$",
-         "r": "Divide both sides by $6$, which is positive. The sign stays.",
-         "m": "A1"
+         "r": "Divide both sides by $6$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 6$ keeps $>$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "f": "[[nl 2 14 1 | (7,oo)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 8$ the left side is $48 > 42$. At $x = 7$ it is exactly $42$, which is not greater."
         }
        ],
        "ans": "$x > 7$"
@@ -4065,18 +4189,40 @@ window.UNITS.u1={
        "text": "$-4x \\ge 10$",
        "sol": [
         {
+         "p": "The number on $x$ is negative. Divide by it, and remember what a negative divisor does to the sign."
+        },
+        {
          "w": "$\\dfrac{-4x}{-4} \\le \\dfrac{10}{-4}$",
-         "r": "Divide both sides by $-4$. It is negative, so the sign flips.",
-         "m": "M1"
+         "r": "Divide both sides by $-4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -4$, so $\\ge$ becomes $\\le$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$x \\le -\\dfrac{5}{2}$",
-         "r": "Divide the top and bottom of $\\frac{10}{4}$ by $2$.",
-         "m": "A1"
+         "r": "Divide the top and bottom of the fraction by $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Equivalent fractions",
+           "$\\dfrac{a}{b} = \\dfrac{ak}{bk}$, for $k \\ne 0$",
+           "$\\dfrac{10}{4} = \\dfrac{5 \\times 2}{2 \\times 2}$"
+          ]
+         ],
+         "y": "Cutting every piece into $k$ smaller ones gives $k$ times as many pieces of the same whole."
         },
         {
          "f": "[[nl -6 2 1 | (-oo,-2.5]]]",
          "c": ""
+        },
+        {
+         "k": "Since $-4(-3) = 12 \\ge 10$, the value $-3$ works. The value $0$ gives $0 \\ge 10$, false."
         }
        ],
        "ans": "$x \\le -\\dfrac{5}{2}$"
@@ -4097,12 +4243,28 @@ window.UNITS.u1={
        "text": "Solve $-\\dfrac{2}{3}x < 8$.",
        "sol": [
         {
+         "p": "The coefficient is a negative fraction. Clear it in one move with its reciprocal, or in two moves, watching each sign."
+        },
+        {
          "h": "Method 1: Multiply by the reciprocal"
         },
         {
          "w": "$x > 8 \\times \\left(-\\dfrac{3}{2}\\right)$",
-         "r": "Multiply both sides by $-\\frac{3}{2}$. It is negative, so the sign flips.",
-         "m": "M1"
+         "r": "Multiply both sides by $-\\frac{3}{2}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -\\dfrac32$, so $<$ becomes $>$"
+          ],
+          [
+           "Reciprocal",
+           "the reciprocal of $\\dfrac{a}{b}$ is $\\dfrac{b}{a}$, and their product is $1$",
+           "$-\\dfrac23$ times $-\\dfrac32$ is $1$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$.\n$\\dfrac{a}{b} \\cdot \\dfrac{b}{a} = \\dfrac{ab}{ab}$, and a number over itself is $1$."
         },
         {
          "w": "$x > -12$",
@@ -4114,17 +4276,39 @@ window.UNITS.u1={
         },
         {
          "w": "$-2x < 24$",
-         "r": "Multiply both sides by $3$. It is positive, so the sign stays.",
-         "m": "M1"
+         "r": "Multiply both sides by $3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "$c = 3$, so the sign stays"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$x > -12$",
-         "r": "Divide both sides by $-2$. It is negative, so the sign flips.",
-         "m": "A1"
+         "r": "Divide both sides by $-2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -2$, so $<$ becomes $>$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+        },
+        {
+         "h": "Then"
         },
         {
          "f": "[[nl -16 2 2 | (-12,oo)]]",
          "c": ""
+        },
+        {
+         "k": "At the boundary, $-\\dfrac23 (-12) = 8$, which is exactly the number on the right."
         }
        ],
        "ans": "$x > -12$"
@@ -4135,14 +4319,36 @@ window.UNITS.u1={
        "text": "Test one number from your solution and one number outside it to show that the direction is right.",
        "sol": [
         {
+         "p": "A test needs one number that should work and one that should not, on opposite sides of $-12$."
+        },
+        {
          "w": "Inside, $x = 0$: $\\; -\\dfrac{2}{3}(0) = 0$, and $0 < 8$ is true",
-         "r": "Choose an easy number that is greater than $-12$.",
-         "m": "A1"
+         "r": "Choose an easy number greater than $-12$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an inequality",
+           "a value that makes the statement true",
+           "substitute $x = 0$"
+          ]
+         ],
+         "y": "Substituting the value shows at once whether the statement holds."
         },
         {
          "w": "Outside, $x = -15$: $\\; -\\dfrac{2}{3}(-15) = 10$, and $10 < 8$ is false",
-         "r": "Choose a number that is less than $-12$. The direction is right.",
-         "m": "A1"
+         "r": "Choose a number less than $-12$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an inequality",
+           "a value that makes the statement true",
+           "substitute $x = -15$"
+          ]
+         ],
+         "y": "Substituting the value shows at once whether the statement holds."
+        },
+        {
+         "k": "Exactly at $-12$ the left side equals $8$, so this is where true changes to false."
         }
        ],
        "ans": "The direction is right"
@@ -4163,14 +4369,36 @@ window.UNITS.u1={
        "text": "Decide whether $5 - a > 5 - b$ is always, sometimes or never true. Explain why.",
        "sol": [
         {
+         "p": "Compare $-a$ with $-b$ first, because the $5$ is added to both and cannot change their order."
+        },
+        {
          "w": "$a < b$, so $-a > -b$",
-         "r": "Multiply both sides by $-1$. The sign flips.",
-         "m": "M1"
+         "r": "Multiply both sides by $-1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -1$, so the sign flips"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$5 - a > 5 - b$, so it is always true",
-         "r": "Add $5$ to both sides. The sign stays. This works for any $a < b$.",
-         "m": "R1"
+         "r": "Add $5$ to both sides. This works for any $a < b$.",
+         "m": "R1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $5$ keeps $>$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "k": "With $a = -3$ and $b = 2$, the two sides are $8$ and $3$, and $8 > 3$."
         }
        ],
        "ans": "Always true"
@@ -4180,6 +4408,9 @@ window.UNITS.u1={
        "marks": 3,
        "text": "Decide whether $\\dfrac{1}{a} > \\dfrac{1}{b}$ is always, sometimes or never true. Support your answer with examples.",
        "sol": [
+        {
+         "p": "Taking reciprocals behaves differently for different signs, so try numbers of the same sign and then of mixed signs."
+        },
         {
          "w": "$a = 2$, $b = 4$: $\\; \\dfrac{1}{2} > \\dfrac{1}{4}$ is true",
          "r": "Try two positive numbers.",
@@ -4192,12 +4423,15 @@ window.UNITS.u1={
         },
         {
          "w": "Sometimes true",
-         "r": "One true example and one false example show that it depends on the numbers.",
+         "r": "One true case and one false case show that it depends on the numbers.",
          "m": "A1"
         },
         {
          "f": "[[plot -5 5 -4 4 | fn 1/x ; -5 -0.2 | fn 1/x ; 0.2 5 | grid]]",
          "c": "The graph of y = 1/x falls on each side of 0, but it jumps up from the negative side to the positive side."
+        },
+        {
+         "k": "Two negative numbers agree with the first case: $a = -4$, $b = -2$ gives $-\\dfrac14 > -\\dfrac12$, true."
         }
        ],
        "ans": "Sometimes true"
@@ -4231,28 +4465,66 @@ window.UNITS.u1={
      "t": "Solve $2(x - 5) > 6x + 2$.",
      "sol": [
       {
+       "p": "$x$ sits on both sides. Collect it where its coefficient ends up positive, and no flip will be needed."
+      },
+      {
        "w": "$2x - 10 > 6x + 2$",
-       "r": "Expand the bracket."
+       "r": "Expand the bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 2$, $b = x$, $c = 5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$-10 > 4x + 2$",
-       "r": "Subtract $2x$ from both sides, so that $4x$ is positive."
+       "r": "Subtract $2x$ from both sides, so that $4x$ is positive.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $2x$ keeps the sign"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$-12 > 4x$",
-       "r": "Subtract $2$ from both sides."
+       "r": "Subtract $2$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $2$ keeps the sign"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$-3 > x$",
-       "r": "Divide by positive $4$. The sign stays."
+       "r": "Divide both sides by $4$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 4$ keeps the sign"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "$x < -3$",
-       "r": "Write it with $x$ first. The sign still points at $x$."
+       "r": "Read it from the other end. The sign still points at $x$."
       },
       {
        "f": "[[nl -8 2 | (-oo,-3)]]",
        "c": "Open circle at $-3$, shaded to the left."
+      },
+      {
+       "k": "At $x = -4$ the original reads $-18 > -22$, true. At $x = 0$ it reads $-10 > 2$, false."
       }
      ],
      "ans": "$x < -3$"
@@ -4268,20 +4540,50 @@ window.UNITS.u1={
      "t": "A taxi costs 35 baht plus 7 baht for each kilometer. Nok has 126 baht. How far can Nok travel?",
      "sol": [
       {
+       "p": "\"Has $126$ baht\" sets a ceiling on the cost. Write the cost in terms of the distance, then cap it."
+      },
+      {
        "w": "$35 + 7d \\le 126$",
-       "r": "Let $d$ be the distance in km. \"Has 126 baht\" means the cost is at most 126."
+       "r": "Let $d$ be the distance in km. The cost can be at most what Nok has.",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at most $126$\" means $\\le 126$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
       },
       {
        "w": "$7d \\le 91$",
-       "r": "Subtract 35."
+       "r": "Subtract $35$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $35$ keeps $\\le$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$d \\le 13$",
-       "r": "Divide by positive 7."
+       "r": "Divide both sides by $7$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 7$ keeps $\\le$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
-       "f": "[[plot 0 20 0 175 | grid | line 7,35 | dash 0,126 | pt 13,126 se (13, 126) | guide 13,126 13,0 | xl distance (km) | yl cost (baht)]]",
+       "f": "[[plot 0 20 0 175 | grid | line 7,35 | dash 0,126 | pt 13,126 se (13, 126) | guide 13,126 13,0 | xl distance d (km) | yl cost (baht)]]",
        "c": "The cost stays at or below $126$ baht up to $13$ km."
+      },
+      {
+       "k": "A $13$ km ride costs $35 + 7 \\times 13 = 126$ baht, all of Nok's money. At $14$ km it is $133$ baht."
       }
      ],
      "ans": "At most 13 km"
@@ -4308,7 +4610,8 @@ window.UNITS.u1={
       {
        "t": "Subtract $8x$ from both sides",
        "fb": "This is allowed, but it leaves $-5x$, so you would have to flip the sign later.",
-       "ok": false
+       "ok": false,
+       "y": "Chose a move that is allowed but leaves $-5x$ behind."
       },
       {
        "t": "Subtract $3x$ from both sides",
@@ -4318,30 +4621,62 @@ window.UNITS.u1={
       {
        "t": "Divide both sides by 3",
        "fb": "This creates fractions in every other term.",
-       "ok": false
+       "ok": false,
+       "y": "Divided too early and created fractions in every other term."
       },
       {
        "t": "Subtract 8 from both sides",
        "fb": "The 8 multiplies $x$, so subtracting 8 doesn't remove it.",
-       "ok": false
+       "ok": false,
+       "y": "Tried to remove the number multiplying $x$ by subtracting it."
       }
      ],
      "sol": [
+      {
+       "p": "A flip happens only when you divide by a negative. So keep the $x$-terms on the side that has more of them."
+      },
+      {
+       "w": "$4 < 5x - 11$",
+       "r": "Subtract $3x$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $3x$ keeps $<$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$15 < 5x$",
+       "r": "Add $11$ to both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $11$ keeps $<$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$3 < x$, so $x > 3$",
+       "r": "Divide both sides by $5$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 5$ keeps the sign"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
       {
        "f": "[[nl -2 8 1 | (3,oo)]]",
        "c": "The solution, x > 3."
       },
       {
-       "w": "$4 < 5x - 11$",
-       "r": "Subtract $3x$ from both sides. The coefficient of $x$ is positive."
-      },
-      {
-       "w": "$15 < 5x$",
-       "r": "Add $11$ to both sides."
-      },
-      {
-       "w": "$3 < x$, so $x > 3$",
-       "r": "Divide by positive $5$. There is no flip."
+       "k": "The value $x = 4$ turns the original into $16 < 21$, true. The value $x = 2$ gives $10 < 5$, false."
       }
      ],
      "marks": 1
@@ -4355,12 +4690,14 @@ window.UNITS.u1={
       {
        "t": "$x \\le 6$",
        "fb": "You only swapped sides, so the number keeps its sign.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the number, although nothing was multiplied by $-1$."
       },
       {
        "t": "$x < -6$",
        "fb": "The original includes $-6$, so the new one must too.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the \"equal to\" part while swapping the sides."
       },
       {
        "t": "$x \\le -6$",
@@ -4370,21 +4707,28 @@ window.UNITS.u1={
       {
        "t": "$x \\ge -6$",
        "fb": "Swapping the sides without turning the sign round changes the meaning.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the two sides but left the sign facing the same way on the page."
       }
      ],
      "sol": [
+      {
+       "p": "Swapping the two sides means reading the statement from right to left. The open end of the sign must still face the same quantity."
+      },
       {
        "w": "$-6 \\ge x$ means \"$-6$ is greater than or equal to $x$\"",
        "r": "Read it in words."
       },
       {
        "w": "$x \\le -6$",
-       "r": "So $x$ is less than or equal to $-6$. The sign still points at $x$."
+       "r": "Say the same thing starting from $x$."
       },
       {
        "f": "[[nl -12 0 2 | (-oo,-6]]]",
        "c": "Both forms describe this graph."
+      },
+      {
+       "k": "Try $x = -10$: it fits $-6 \\ge x$, and it fits $x \\le -6$ too."
       }
      ],
      "marks": 1
@@ -4398,17 +4742,20 @@ window.UNITS.u1={
       {
        "t": "All real numbers",
        "fb": "That would need a statement that is always true, such as $0 < 4$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated a false statement as one that is always true."
       },
       {
        "t": "$x = 0$",
        "fb": "The 0 is what is left after the $x$-terms cancel. It isn't a value of $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Read the $0$ as a value of $x$."
       },
       {
        "t": "$x > 4$",
        "fb": "The variable has cancelled, so $x$ is not being compared with 4.",
-       "ok": false
+       "ok": false,
+       "y": "Put $x$ back into a line where it no longer appears."
       },
       {
        "t": "No solution",
@@ -4418,16 +4765,30 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "The $x$-terms are gone. What remains is a plain statement about numbers, so judge whether it is true."
+      },
+      {
        "f": "[[plot -4 4 -2 8 | grid | line 1,1 | dash 1,5]]",
        "c": "An example, x + 1 > x + 5. The solid line is never above the dashed line."
       },
       {
        "w": "$0 > 4$ is false, and there is no $x$ in it",
-       "r": "The statement does not depend on $x$."
+       "r": "Judge the statement that is left.",
+       "rules": [
+        [
+         "Variable cancels out",
+         "a true statement left: every real number is a solution; a false one: no solution",
+         "$0 > 4$ is false"
+        ]
+       ],
+       "y": "With the variable gone, no choice of it can change whether the statement is true."
       },
       {
        "w": "No solution",
-       "r": "No value of $x$ can make it true."
+       "r": "No value of $x$ can change a false statement into a true one."
+      },
+      {
+       "k": "For example, $x + 1 > x + 5$ leads here, and at $x = 100$ it claims $101 > 105$."
       }
      ],
      "marks": 1
@@ -4441,7 +4802,8 @@ window.UNITS.u1={
       {
        "t": "$140n \\le 900$",
        "fb": "There is only one worker, so the 80 is not multiplied by $n$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave every box its own worker."
       },
       {
        "t": "$60n + 80 \\le 900$",
@@ -4451,26 +4813,55 @@ window.UNITS.u1={
       {
        "t": "$60n + 80 < 900$",
        "fb": "\"At most 900\" allows exactly 900.",
-       "ok": false
+       "ok": false,
+       "y": "Shut out a load of exactly $900$ kg, which is still allowed."
       },
       {
        "t": "$60n + 80 \\ge 900$",
        "fb": "This says the load must be 900 kg or more.",
-       "ok": false
+       "ok": false,
+       "y": "Read \"at most\" as if it meant \"at least\"."
       }
      ],
      "sol": [
+      {
+       "p": "Find the total mass in the lift first, then turn the words \"at most\" into a sign."
+      },
       {
        "w": "$60n + 80$",
        "r": "Add the mass of $n$ boxes to the mass of the worker."
       },
       {
        "w": "$60n + 80 \\le 900$",
-       "r": "\"At most $900$\" means less than or equal to $900$."
+       "r": "Put the limit on the total.",
+       "rules": [
+        [
+         "Words for inequalities",
+         "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+         "\"at most $900$\" means $\\le 900$"
+        ]
+       ],
+       "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
       },
       {
        "w": "$60n \\le 820$, so $n \\le 13\\frac{2}{3}$",
-       "r": "Subtract $80$, then divide by $60$. The lift can take $13$ boxes."
+       "r": "Subtract $80$, then divide by $60$. The lift can take $13$ boxes.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $80$ keeps $\\le$"
+        ],
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 60$ keeps $\\le$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays.\nA positive factor stretches the number line without turning it, so the order stays."
+      },
+      {
+       "k": "Thirteen boxes make $780 + 80 = 860$ kg, which is allowed. Fourteen make $920$ kg, which is too heavy."
       }
      ],
      "marks": 1
@@ -4488,18 +4879,40 @@ window.UNITS.u1={
        "text": "$4x - 7 \\ge 13$",
        "sol": [
         {
+         "p": "Peel away the $-7$ first and then the $4$. Neither move turns the sign, since the divisor is positive."
+        },
+        {
          "w": "$4x \\ge 20$",
          "r": "Add $7$ to both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $7$ keeps $\\ge$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$x \\ge \\dfrac{20}{4}$, so $x \\ge 5$",
-         "r": "Divide by $4$, which is positive. The sign stays.",
-         "m": "A1"
+         "r": "Divide both sides by $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 4$ keeps $\\ge$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "f": "[[nl 0 10 1 | [5,oo)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 5$ the left side is exactly $13$. At $x = 6$ it is $17$, which also passes."
         }
        ],
        "ans": "$x \\ge 5$"
@@ -4510,17 +4923,36 @@ window.UNITS.u1={
        "text": "$9 - 2x < 1$",
        "sol": [
         {
+         "p": "The $x$-term is being subtracted. Either divide by the negative and flip, or move it across so that it turns positive."
+        },
+        {
          "h": "Method 1: Divide by a negative number"
         },
         {
          "w": "$-2x < -8$",
          "r": "Subtract $9$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $9$ keeps $<$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$x > \\dfrac{-8}{-2}$, so $x > 4$",
-         "r": "Divide by $-2$. It is negative, so the sign flips.",
-         "m": "A1"
+         "r": "Divide both sides by $-2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -2$, so $<$ becomes $>$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "h": "Method 2: Keep $x$ positive"
@@ -4528,16 +4960,38 @@ window.UNITS.u1={
         {
          "w": "$9 < 1 + 2x$",
          "r": "Add $2x$ to both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $2x$ keeps $<$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$8 < 2x$, so $4 < x$ and $x > 4$",
-         "r": "Subtract $1$, then divide by positive $2$. There is no flip.",
-         "m": "A1"
+         "r": "Subtract $1$, then divide by $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 2$ keeps the sign"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
+        },
+        {
+         "h": "Then"
         },
         {
          "f": "[[nl 0 10 1 | (4,oo)]]",
          "c": ""
+        },
+        {
+         "k": "Substituting $5$ gives $9 - 10 = -1 < 1$, while $3$ gives $3$, which is not below $1$."
         }
        ],
        "ans": "$x > 4$"
@@ -4558,9 +5012,20 @@ window.UNITS.u1={
        "text": "Solve $3(2x - 1) - 4 \\le 8x + 5$.",
        "sol": [
         {
+         "p": "Tidy the left side first. Then collect $x$ on the right, where there is more of it."
+        },
+        {
          "w": "$6x - 3 - 4 \\le 8x + 5$",
-         "r": "Expand. The $3$ multiplies both terms.",
-         "m": "M1"
+         "r": "Expand the bracket.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$3$ multiplies both $2x$ and $-1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$6x - 7 \\le 8x + 5$",
@@ -4569,17 +5034,36 @@ window.UNITS.u1={
         },
         {
          "w": "$-12 \\le 2x$",
-         "r": "Subtract $6x$ and $5$ from both sides, so that $2x$ is positive.",
-         "m": "M1"
+         "r": "Subtract $6x$ and $5$ from both sides.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting keeps $\\le$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$-6 \\le x$, so $x \\ge -6$",
-         "r": "Divide by positive $2$, then write $x$ first.",
-         "m": "A1"
+         "r": "Divide by $2$, then write $x$ first.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 2$ keeps the sign"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "f": "[[nl -10 2 1 | [-6,oo)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -6$ both sides are $-43$, so the boundary is right. At $x = 0$ it reads $-7 \\le 5$, true."
         }
        ],
        "ans": "$x \\ge -6$"
@@ -4590,9 +5074,23 @@ window.UNITS.u1={
        "text": "Write down the smallest **integer** that is a solution.",
        "sol": [
         {
+         "p": "The question wants one whole number, so see whether the end of the solution set is included."
+        },
+        {
          "w": "$x \\ge -6$ includes $-6$, so the smallest integer is $-6$",
-         "r": "The sign includes equality.",
-         "m": "A1"
+         "r": "Look at the sign at the end of the set.",
+         "m": "A1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "$\\ge$ means \"at least\", so $-6$ itself counts"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
+        },
+        {
+         "k": "One lower, at $x = -7$, the sides are $-49$ and $-51$, and $-49 \\le -51$ is false."
         }
        ],
        "ans": "$-6$"
@@ -4613,28 +5111,58 @@ window.UNITS.u1={
        "text": "Write and solve an inequality to find when gym A is cheaper in total.",
        "sol": [
         {
+         "p": "\"Cheaper\" compares two totals that both grow with time. Write each total, then ask when one is smaller."
+        },
+        {
          "w": "A: $1500 + 900m$, $\\;$ B: $300 + 1100m$",
-         "r": "Let $m$ be the number of months. Cost is the joining fee plus the monthly price times $m$.",
+         "r": "Let $m$ be the number of months. Add the joining fee to the monthly charges.",
          "m": "M1"
         },
         {
          "w": "$1500 + 900m < 300 + 1100m$",
-         "r": "\"Gym A is cheaper\" means that its cost is less.",
-         "m": "A1"
+         "r": "Write that the total for gym A is less.",
+         "m": "A1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "\"cheaper\" means $<$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
         },
         {
          "w": "$1200 < 200m$",
          "r": "Subtract $900m$ and $300$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting keeps $<$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$6 < m$, so gym A is cheaper for more than $6$ months",
-         "r": "Divide by positive $200$.",
-         "m": "A1"
+         "r": "Divide both sides by $200$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 200$ keeps the sign"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
-         "f": "[[plot 0 12 0 14000 | line 900,1500 | dash 1100,300 | pt 6,6900 nw (6, 6900) | tag 11,11400 s A | tag 10.4,11740 nw B | xl months | yl total cost (baht)]]",
+         "f": "[[plot 0 12 0 14000 | line 900,1500 | dash 1100,300 | pt 6,6900 nw (6, 6900) | tag 11,11400 s A | tag 10.4,11740 nw B | xl months m | yl total cost (baht)]]",
          "c": "After 6 months, line A is below line B."
+        },
+        {
+         "k": "At $6$ months both gyms total $6900$ baht. At $7$ months A costs $7800$ and B costs $8000$."
         }
        ],
        "ans": "Gym A is cheaper for more than 6 months"
@@ -4645,14 +5173,28 @@ window.UNITS.u1={
        "text": "Gym B wants to change its monthly price so that gym A is **never** cheaper, however long someone stays. What is the highest whole number of baht it can charge each month? Explain.",
        "sol": [
         {
+         "p": "Put an unknown price in place of $1100$. Then look at which side of the inequality can still grow large."
+        },
+        {
          "w": "$1500 + 900m < 300 + pm$, so $1200 < (p - 900)m$",
-         "r": "Let $p$ be the monthly price at gym B. A is cheaper when this is true.",
-         "m": "M1"
+         "r": "Let $p$ be the monthly price at gym B. Gym A is cheaper when this holds.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtract $900m$ and $300$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "If $p \\le 900$ the right side is never positive, so the highest price is $900$ baht",
-         "r": "If $p > 900$, the right side grows, and gym A becomes cheaper after enough months.",
+         "r": "Ask when the right side can ever pass $1200$. A price above $900$ lets it grow.",
          "m": "R1"
+        },
+        {
+         "k": "At $p = 900$ gym B stays $1200$ baht cheaper for ever. At $p = 901$, gym A wins after $1200$ months."
         }
        ],
        "ans": "$900$ baht"
@@ -4690,20 +5232,50 @@ window.UNITS.u1={
      "t": "Solve $5 - 2x \\ge 11$. Give the solution in all three forms.",
      "sol": [
       {
+       "p": "Solve as usual, watching for a negative divisor. Then write the same set as an interval and as a picture."
+      },
+      {
        "w": "$-2x \\ge 6$",
-       "r": "Subtract 5."
+       "r": "Subtract $5$ from both sides.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $5$ keeps $\\ge$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$x \\le -3$",
-       "r": "Divide by $-2$ and flip."
+       "r": "Divide both sides by $-2$ and flip the sign.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -2$, so $\\ge$ becomes $\\le$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "w": "$(-\\infty, -3]$",
-       "r": "$-3$ is included, so it takes a square bracket."
+       "r": "Turn the inequality into an interval.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$-3$ is included, so it takes $]$"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "f": "[[nl -8 2 | (-oo,-3]]]",
        "c": "Closed circle at $-3$, shaded to the left."
+      },
+      {
+       "k": "The value $x = -4$ gives $13 \\ge 11$, true, and $x = 0$ gives $5 \\ge 11$, false."
       }
      ],
      "ans": "$x \\le -3$, or $(-\\infty, -3]$"
@@ -4714,12 +5286,46 @@ window.UNITS.u1={
      "t": "Write this set as an inequality and as an interval.\n\n[[nl -5 5 | (-3,1]]]",
      "sol": [
       {
+       "p": "Read the picture one end at a time: where the shading stops, and whether each circle is filled."
+      },
+      {
        "w": "$x > -3$ and $x \\le 1$",
-       "r": "Open circle at $-3$, closed circle at 1."
+       "r": "Turn each circle into a sign.",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "open at $-3$, closed at $1$"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution."
       },
       {
        "w": "$-3 < x \\le 1$",
-       "r": "Join them with $x$ in the middle."
+       "r": "Join the two with $x$ in the middle.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND, since both statements hold at once"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "w": "$(-3, 1]$",
+       "r": "Copy each end into a bracket.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "round at $-3$, square at $1$"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "The number $0$ is shaded and fits both forms. The number $-3$ is not shaded, and both forms leave it out."
       }
      ],
      "ans": "$-3 < x \\le 1$, or $(-3, 1]$"
@@ -4741,12 +5347,14 @@ window.UNITS.u1={
       {
        "t": "$[-2, \\infty]$",
        "fb": "Infinity is not a number, so it can't be included.",
-       "ok": false
+       "ok": false,
+       "y": "Put a square bracket on infinity, which is never reached."
       },
       {
        "t": "$(\\infty, -2]$",
        "fb": "Intervals are written from left to right on the number line, with the smaller end first.",
-       "ok": false
+       "ok": false,
+       "y": "Wrote the two ends from right to left."
       },
       {
        "t": "$[-2, \\infty)$",
@@ -4756,17 +5364,40 @@ window.UNITS.u1={
       {
        "t": "$(-2, \\infty)$",
        "fb": "A round bracket leaves $-2$ out, but the circle is closed.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that the circle is filled, which keeps the end value."
       }
      ],
      "sol": [
       {
+       "p": "Two details decide an interval: is the end filled in, and which way does the shading run?"
+      },
+      {
        "w": "$x \\ge -2$",
-       "r": "The closed circle includes $-2$, and the line is shaded to the right."
+       "r": "Read the circle and the direction of the shading.",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "a closed circle means $\\ge$ here"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution."
       },
       {
        "w": "$[-2, \\infty)$",
-       "r": "A closed circle matches a square bracket. Infinity always takes a round bracket."
+       "r": "Write the smaller end first.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "include $-2$, and never include $\\infty$"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "Both $-2$ and $100$ are shaded on the graph and belong to the interval, while $-3$ is in neither."
       }
      ],
      "marks": 1
@@ -4780,17 +5411,20 @@ window.UNITS.u1={
       {
        "t": "$x = 4, 5, 6, 7$ or $8$",
        "fb": "An interval includes every real number between its ends, such as 3.7.",
-       "ok": false
+       "ok": false,
+       "y": "Kept only the whole numbers in the interval."
       },
       {
        "t": "$3 \\le x < 8$",
        "fb": "The brackets are the wrong way round. The round one is next to 3.",
-       "ok": false
+       "ok": false,
+       "y": "Read each bracket at the wrong end."
       },
       {
        "t": "$x < 3$ or $x \\ge 8$",
        "fb": "An interval is the part between its ends, not the parts outside.",
-       "ok": false
+       "ok": false,
+       "y": "Took the interval to be everything outside its two ends."
       },
       {
        "t": "$3 < x \\le 8$",
@@ -4800,16 +5434,38 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "Look at each bracket separately: one kind keeps its end value and the other leaves it out."
+      },
+      {
        "w": "$x > 3$ and $x \\le 8$",
-       "r": "The round bracket leaves out $3$. The square bracket includes $8$."
+       "r": "Turn each bracket into a sign.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$($ leaves out $3$, $]$ includes $8$"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "w": "$3 < x \\le 8$",
-       "r": "Join the two conditions with $x$ in the middle."
+       "r": "Join the two conditions with $x$ in the middle.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND, since both must hold"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "f": "[[nl 1 10 | (3,8]]]",
        "c": "On a number line: open circle at $3$, closed circle at $8$."
+      },
+      {
+       "k": "The numbers $3.5$ and $8$ belong, but $3$ and $8.5$ do not, which agrees with the signs."
       }
      ],
      "marks": 1
@@ -4828,35 +5484,56 @@ window.UNITS.u1={
       {
        "t": "$(\\infty, -4)$",
        "fb": "The smaller end always comes first.",
-       "ok": false
+       "ok": false,
+       "y": "Listed the larger end first."
       },
       {
        "t": "$[-4, \\infty)$",
        "fb": "The direction is right, but $x = -4$ gives $4 < 4$, which is false.",
-       "ok": false
+       "ok": false,
+       "y": "Used a square bracket where the sign is strict."
       },
       {
        "t": "$(-\\infty, 4)$",
        "fb": "Test $x = -10$: $-(-10) < 4$ is $10 < 4$, which is false.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the number but kept the direction of the inequality."
       }
      ],
      "sol": [
+      {
+       "p": "The student's answer keeps the direction, although $x$ carries a negative sign. Undo that sign properly."
+      },
+      {
+       "w": "$x > -4$",
+       "r": "Multiply both sides of $-x < 4$ by $-1$.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -1$, so the sign flips"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
+      },
+      {
+       "w": "$(-4, \\infty)$",
+       "r": "Include every number to the right of $-4$.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$-4$ is left out"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
       {
        "f": "[[nl -8 4 1 | (-4,oo)]]",
        "c": ""
       },
       {
-       "w": "$x > -4$",
-       "r": "Multiply both sides of $-x < 4$ by $-1$. The sign flips."
-      },
-      {
-       "w": "$(-4, \\infty)$",
-       "r": "All numbers to the right of $-4$, with $-4$ left out."
-      },
-      {
-       "w": "$x = 0$: $-0 = 0 < 4$",
-       "r": "Check: $0$ is a solution, and it is in this interval."
+       "k": "A value of $10$ gives $-10 < 4$, which is true, yet $10$ is missing from the student's interval."
       }
      ],
      "marks": 1
@@ -4870,17 +5547,20 @@ window.UNITS.u1={
       {
        "t": "No, because intervals never include their ends",
        "fb": "The square bracket shows that 1 is included.",
-       "ok": false
+       "ok": false,
+       "y": "Reached \"no\" with a false reason, since a square bracket does keep its end."
       },
       {
        "t": "Yes, because 5 is written in the interval",
        "fb": "5 marks where the interval stops. The type of bracket says whether it is included.",
-       "ok": false
+       "ok": false,
+       "y": "Counted a number as inside because it is printed there."
       },
       {
        "t": "Yes, because 1 is included",
        "fb": "Each end has its own bracket, so the two ends can behave differently.",
-       "ok": false
+       "ok": false,
+       "y": "Let the bracket at one end decide for the other end."
       },
       {
        "t": "No, because the round bracket leaves out 5",
@@ -4890,16 +5570,38 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "Only the bracket next to $5$ matters for this question."
+      },
+      {
        "f": "[[nl -1 7 1 | [1,5)]]",
        "c": "The open circle shows that 5 is left out."
       },
       {
        "w": "$[1, 5)$ means $1 \\le x < 5$",
-       "r": "Write the interval as an inequality."
+       "r": "Write the interval as an inequality.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "$)$ leaves out $5$"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
       },
       {
        "w": "$1 \\le 5 < 5$ is false",
-       "r": "Substitute $x = 5$. The second part fails, because $5$ is not less than $5$."
+       "r": "Substitute $x = 5$. The second part fails.",
+       "rules": [
+        [
+         "Solution of an inequality",
+         "a value that makes the statement true",
+         "$5$ is not less than $5$"
+        ]
+       ],
+       "y": "Substituting the value shows at once whether the statement holds."
+      },
+      {
+       "k": "Values just below, such as $4.99$, do fit, so the set stops just short of $5$."
       }
      ],
      "marks": 1
@@ -4917,13 +5619,27 @@ window.UNITS.u1={
        "text": "Write $x < 7$ as an interval.",
        "sol": [
         {
+         "p": "Decide which way the set runs without end, and whether $7$ itself belongs."
+        },
+        {
          "w": "$(-\\infty, 7)$",
-         "r": "$x$ can be any number to the left of $7$. The round bracket leaves out $7$.",
-         "m": "A1"
+         "r": "Include every number to the left of $7$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "a strict sign takes a round bracket"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl 0 10 1 | (-oo,7)]]",
          "c": ""
+        },
+        {
+         "k": "The number $6.9$ lies in the interval and is less than $7$. The number $7$ is in neither."
         }
        ],
        "ans": "$(-\\infty, 7)$"
@@ -4934,13 +5650,27 @@ window.UNITS.u1={
        "text": "Write $[-4, 0]$ as an inequality.",
        "sol": [
         {
+         "p": "The shape of each bracket tells you which sign to use at that end."
+        },
+        {
          "w": "$-4 \\le x \\le 0$",
-         "r": "Both brackets are square, so both ends are included.",
-         "m": "A1"
+         "r": "Include both ends.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$[$ and $]$ both include the end"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl -6 3 1 | [-4,0]]]",
          "c": ""
+        },
+        {
+         "k": "Both $-4$ and $0$ satisfy the inequality, as two square brackets promise."
         }
        ],
        "ans": "$-4 \\le x \\le 0$"
@@ -4951,14 +5681,28 @@ window.UNITS.u1={
        "text": "Draw $(-1, 3]$ on a number line.",
        "sol": [
         {
+         "p": "Turn each bracket into its circle, then fill the part between."
+        },
+        {
          "w": "Open circle at $-1$, closed circle at $3$",
-         "r": "The round bracket leaves out $-1$. The square bracket includes $3$.",
-         "m": "A1"
+         "r": "Choose a circle for each end.",
+         "m": "A1",
+         "rules": [
+          [
+           "Circles on a number line",
+           "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+           "$($ is open and $]$ is closed"
+          ]
+         ],
+         "y": "A closed circle marks an end value that is itself a solution."
         },
         {
          "w": "[[nl -4 6 | (-1,3]]]",
          "r": "Shade the numbers between them.",
          "m": "A1"
+        },
+        {
+         "k": "The number $0$ is shaded and $-1$ is not, just as $-1 < x \\le 3$ requires."
         }
        ],
        "ans": "Open circle at $-1$, closed circle at $3$, shaded between them"
@@ -4979,24 +5723,59 @@ window.UNITS.u1={
        "text": "Solve $7 - 3(x + 1) < 10$. Give your answer as an inequality, as an interval and on a number line.",
        "sol": [
         {
+         "p": "Open the bracket with its minus sign, solve, and expect the sign to turn if you divide by a negative."
+        },
+        {
          "w": "$7 - 3x - 3 < 10$, so $4 - 3x < 10$",
-         "r": "Expand, then combine $7 - 3$.",
-         "m": "M1"
+         "r": "Expand the bracket, then combine $7 - 3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-3$ multiplies both $x$ and $1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$-3x < 6$, so $x > -2$",
-         "r": "Subtract $4$. Then divide by $-3$, which flips the sign.",
-         "m": "A1"
+         "r": "Subtract $4$, then divide by $-3$ and flip.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $4$ keeps $<$"
+          ],
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -3$, so $<$ becomes $>$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays.\nA negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$(-2, \\infty)$",
-         "r": "$-2$ is not included, so it takes a round bracket.",
-         "m": "A1"
+         "r": "Write the set as an interval.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$-2$ is not included"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "w": "[[nl -6 4 | (-2,oo)]]",
          "r": "Draw an open circle at $-2$ and shade to the right.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 0$ the left side is $4 < 10$, true. At $x = -3$ it is $13$, which is not below $10$."
         }
        ],
        "ans": "$x > -2$, or $(-2, \\infty)$"
@@ -5017,14 +5796,28 @@ window.UNITS.u1={
        "text": "Draw both sets, one above the other, on the same scale.",
        "sol": [
         {
+         "p": "Give each set its own row on one shared scale, so that the two can be compared."
+        },
+        {
          "w": "$P$: closed circle at $-3$, open at $4$. $\\;Q$: open circle at $1$, closed at $6$",
-         "r": "Match each circle to its bracket.",
-         "m": "M1"
+         "r": "Match a circle to each bracket.",
+         "m": "M1",
+         "rules": [
+          [
+           "Circles on a number line",
+           "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+           "square bracket: closed. Round bracket: open."
+          ]
+         ],
+         "y": "A closed circle marks an end value that is itself a solution."
         },
         {
          "w": "[[nl -5 8 | P: [-3,4) | Q: (1,6]]]",
          "r": "Draw both sets on the same scale.",
          "m": "A1"
+        },
+        {
+         "k": "Each row has one filled end and one open end, just as each interval has one bracket of each shape."
         }
        ],
        "ans": "As shown in the working"
@@ -5035,18 +5828,32 @@ window.UNITS.u1={
        "text": "Write the set of numbers that are in **both** $P$ and $Q$ as an interval.",
        "sol": [
         {
+         "p": "A number in both sets must be shaded in both rows, so look for where the two bars run side by side."
+        },
+        {
          "w": "The overlap goes from $1$ to $4$",
-         "r": "Look for the part that is shaded in both rows.",
+         "r": "Find the part that is shaded in both rows.",
          "m": "M1"
         },
         {
          "w": "$(1, 4)$",
-         "r": "$1$ is not in $Q$ and $4$ is not in $P$, so neither end is included.",
-         "m": "A1"
+         "r": "Decide about each end: $Q$ leaves out $1$, and $P$ leaves out $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "round brackets at both ends"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl -5 8 1 | both: (1,4)]]",
          "c": ""
+        },
+        {
+         "k": "The number $2$ is in both $P$ and $Q$, while $1$ fails $Q$ and $4$ fails $P$."
         }
        ],
        "ans": "$(1, 4)$"
@@ -5057,9 +5864,23 @@ window.UNITS.u1={
        "text": "How many **integers** are in both sets?",
        "sol": [
         {
+         "p": "Count only the whole numbers that lie strictly inside the overlap."
+        },
+        {
          "w": "$2$ and $3$, so two integers",
-         "r": "$1$ and $4$ are both left out of $(1, 4)$.",
-         "m": "A1"
+         "r": "List the integers between the ends.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$(1, 4)$ leaves out $1$ and $4$"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+        },
+        {
+         "k": "List each set's integers: $P$ runs from $-3$ to $3$ and $Q$ from $2$ to $6$. They share $2$ and $3$."
         }
        ],
        "ans": "Two"
@@ -5093,16 +5914,38 @@ window.UNITS.u1={
      "t": "Solve $-3 \\le 2x + 1 < 9$.",
      "sol": [
       {
+       "p": "$x$ is in the middle of a three-part statement. Whatever undoes the $+1$ and the $2$ must happen to all three parts."
+      },
+      {
        "w": "$-4 \\le 2x < 8$",
-       "r": "Subtract 1 from all **three** parts."
+       "r": "Subtract $1$ from all **three** parts.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "subtracting $1$ keeps both signs"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
       },
       {
        "w": "$-2 \\le x < 4$",
-       "r": "Divide all three parts by 2."
+       "r": "Divide all three parts by $2$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "$c = 2$, so both signs stay"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "f": "[[nl -5 7 | [-2,4)]]",
        "c": "The solution is the part between."
+      },
+      {
+       "k": "The end $x = -2$ makes the middle $-3$, which is allowed. The end $x = 4$ makes it $9$, which is not."
       }
      ],
      "ans": "$[-2, 4)$"
@@ -5113,8 +5956,24 @@ window.UNITS.u1={
      "t": "Solve $3x - 2 < -8$ or $x + 4 \\ge 9$.",
      "sol": [
       {
+       "p": "Two separate conditions are joined by OR. Solve each one alone, then keep whatever either allows."
+      },
+      {
        "w": "$x < -2$ or $x \\ge 5$",
-       "r": "Solve each one separately."
+       "r": "Solve each inequality separately.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "add $2$ in the first, subtract $4$ in the second"
+        ],
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "divide the first by $3$"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays.\nA positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "f": "[[nl -6 9 | (-oo,-2) U [5,oo)]]",
@@ -5122,7 +5981,23 @@ window.UNITS.u1={
       },
       {
        "w": "$(-\\infty, -2) \\cup [5, \\infty)$",
-       "r": "$\\cup$ means \"union\" and joins the pieces."
+       "r": "Join the two pieces with $\\cup$, which means \"union\".",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps both pieces"
+        ],
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "only $5$ is included"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers.\nA square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "The value $-3$ passes the first test, $6$ passes the second, and $0$ passes neither."
       }
      ],
      "ans": "$x < -2$ or $x \\ge 5$"
@@ -5185,12 +6060,14 @@ window.UNITS.u1={
       {
        "t": "Numbers that make at least one statement true",
        "fb": "That describes OR.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the meaning of OR."
       },
       {
        "t": "Only the numbers 2 and 7",
        "fb": "Those are the endpoints, and neither is included.",
-       "ok": false
+       "ok": false,
+       "y": "Listed the two boundary values, which fail the strict signs."
       },
       {
        "t": "Numbers that make both statements true",
@@ -5200,21 +6077,32 @@ window.UNITS.u1={
       {
        "t": "Numbers that make exactly one statement true",
        "fb": "AND needs both statements to be true at once.",
-       "ok": false
+       "ok": false,
+       "y": "Thought AND shares the numbers out between the two statements."
       }
      ],
      "sol": [
       {
+       "p": "The joining word is AND. Ask how many of the two statements a number has to pass."
+      },
+      {
        "w": "$x > 2$ and $x < 7$ gives $2 < x < 7$",
-       "r": "AND means that both statements are true at the same time."
+       "r": "Require both statements at the same time.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND keeps the overlap"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "f": "[[nl 0 9 | (2,7)]]",
        "c": "Keep the overlap of the two sets."
       },
       {
-       "w": "$x = 5$: $5 > 2$ and $5 < 7$",
-       "r": "Check with a number from the overlap. Both are true."
+       "k": "A value of $5$ passes both tests, while $9$ passes only $x > 2$, so it is rejected."
       }
      ],
      "marks": 1
@@ -5228,12 +6116,14 @@ window.UNITS.u1={
       {
        "t": "Split it with OR",
        "fb": "One line with $x$ in the middle means AND.",
-       "ok": false
+       "ok": false,
+       "y": "Split a between-statement into an either-or."
       },
       {
        "t": "Add 5 to the middle only",
        "fb": "The statement stays true only if every part changes in the same way.",
-       "ok": false
+       "ok": false,
+       "y": "Changed one part and left the other two, which breaks the statement."
       },
       {
        "t": "Add 5 to all three parts",
@@ -5243,25 +6133,48 @@ window.UNITS.u1={
       {
        "t": "Divide all three parts by 3",
        "fb": "This is allowed, but $-5$ would become $-\\frac{5}{3}$, and every later step would have fractions.",
-       "ok": false
+       "ok": false,
+       "y": "Divided first, which is allowed but creates fractions."
       }
      ],
      "sol": [
+      {
+       "p": "$x$ sits in the middle with a $3$ and a $-5$ attached. Undo the subtraction before the multiplication."
+      },
+      {
+       "w": "$1 + 5 < 3x - 5 + 5 \\le 10 + 5$",
+       "r": "Add $5$ to all **three** parts.",
+       "rules": [
+        [
+         "Adding to both sides",
+         "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+         "adding $5$ keeps both signs"
+        ]
+       ],
+       "y": "Both sides move the same distance along the number line, so their order stays."
+      },
+      {
+       "w": "$6 < 3x \\le 15$",
+       "r": "Work out each part."
+      },
+      {
+       "w": "$2 < x \\le 5$",
+       "r": "Divide all three parts by $3$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "$c = 3$, so both signs stay"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
+      },
       {
        "f": "[[nl 0 8 1 | (2,5]]]",
        "c": ""
       },
       {
-       "w": "$1 + 5 < 3x - 5 + 5 \\le 10 + 5$",
-       "r": "Undo the $-5$ by adding $5$ to all **three** parts."
-      },
-      {
-       "w": "$6 < 3x \\le 15$",
-       "r": "Add."
-      },
-      {
-       "w": "$2 < x \\le 5$",
-       "r": "Divide all three parts by $3$."
+       "k": "With $x = 3$ the middle is $4$, between $1$ and $10$. With $x = 6$ it is $13$, too big."
       }
      ],
      "marks": 1
@@ -5275,17 +6188,20 @@ window.UNITS.u1={
       {
        "t": "[[nl -4 6 | [-1,3)]]",
        "fb": "This is the part between, where neither statement is true apart from the endpoint $-1$.",
-       "ok": false
+       "ok": false,
+       "y": "Shaded the gap between the two numbers instead of the two outer parts."
       },
       {
        "t": "[[nl -4 6 | (-oo,-1) U [3,oo)]]",
        "fb": "The pieces are right, but the circles are the wrong way round.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped which circle is filled and which is open."
       },
       {
        "t": "[[nl -4 6 | (-oo,-1]]]",
        "fb": "This shows only the first condition. OR includes the second one too.",
-       "ok": false
+       "ok": false,
+       "y": "Drew the first condition and forgot the second."
       },
       {
        "t": "[[nl -4 6 | (-oo,-1] U (3,oo)]]",
@@ -5295,16 +6211,43 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "Build the picture one condition at a time, then let OR keep both shadings."
+      },
+      {
        "w": "$x \\le -1$: closed circle at $-1$, shaded to the left",
-       "r": "Draw the first set."
+       "r": "Draw the first set.",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "$\\le$ takes a closed circle"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution."
       },
       {
        "w": "$x > 3$: open circle at $3$, shaded to the right",
-       "r": "Draw the second set."
+       "r": "Draw the second set.",
+       "rules": [
+        [
+         "Circles on a number line",
+         "$<$ and $>$: open circle; $\\le$ and $\\ge$: closed circle",
+         "$>$ takes an open circle"
+        ],
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps both sets"
+        ]
+       ],
+       "y": "A closed circle marks an end value that is itself a solution.\nAND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "f": "[[nl -4 6 | (-oo,-1] U (3,oo)]]",
        "c": "OR keeps everything that is in at least one set."
+      },
+      {
+       "k": "The numbers $-2$ and $4$ are shaded, each fitting one condition. The number $0$ fits neither and is blank."
       }
      ],
      "marks": 1
@@ -5318,17 +6261,20 @@ window.UNITS.u1={
       {
        "t": "The signs should be $\\le$",
        "fb": "The endpoints are not included in either piece.",
-       "ok": false
+       "ok": false,
+       "y": "Blamed the type of sign instead of the way the pieces were joined."
       },
       {
        "t": "It should be $-2 < x < 5$",
        "fb": "That is the part between, which is exactly the part that is not included.",
-       "ok": false
+       "ok": false,
+       "y": "Turned the statement into the gap between the two numbers, which is the excluded part."
       },
       {
        "t": "Nothing, they mean the same",
        "fb": "Try $x = 10$. It fits the first statement, but $10 < -2$ is false.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that any two inequalities can be squeezed into one line."
       },
       {
        "t": "It says that $x$ is both above 5 and below $-2$",
@@ -5338,12 +6284,23 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "Read the student's one-line statement as two conditions, and ask whether any number can meet both."
+      },
+      {
        "f": "[[nl -5 8 1 | (-oo,-2) U (5,oo)]]",
        "c": ""
       },
       {
        "w": "$5 < x < -2$ means $x > 5$ **and** $x < -2$",
-       "r": "One line with $x$ in the middle always means AND."
+       "r": "Split the line into its two claims.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "one line with $x$ in the middle is an AND"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "w": "No number is above $5$ and below $-2$",
@@ -5351,7 +6308,18 @@ window.UNITS.u1={
       },
       {
        "w": "$(-\\infty, -2) \\cup (5, \\infty)$",
-       "r": "Write an OR with two separate pieces in this way."
+       "r": "Write the two separate pieces as a union.",
+       "rules": [
+        [
+         "Interval notation",
+         "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+         "neither $-2$ nor $5$ is included"
+        ]
+       ],
+       "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
+      },
+      {
+       "k": "A value of $10$ satisfies \"$x < -2$ or $x > 5$\", but $10 < -2$ is false, so the two forms differ."
       }
      ],
      "marks": 1
@@ -5369,23 +6337,53 @@ window.UNITS.u1={
        "text": "Solve $-7 < 4x + 5 \\le 13$. Give your answer as an interval.",
        "sol": [
         {
+         "p": "One chain has $x$ in the middle: strip off the $5$ and then the $4$ from all three parts."
+        },
+        {
          "w": "$-7 - 5 < 4x \\le 13 - 5$, so $-12 < 4x \\le 8$",
          "r": "Subtract $5$ from all three parts.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtracting $5$ keeps both signs"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$-3 < x \\le 2$",
-         "r": "Divide all three parts by $4$, which is positive.",
-         "m": "A1"
+         "r": "Divide all three parts by $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "$c = 4$, so both signs stay"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$(-3, 2]$",
-         "r": "$-3$ is left out and $2$ is included.",
-         "m": "A1"
+         "r": "Write the set as an interval.",
+         "m": "A1",
+         "rules": [
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$-3$ is left out and $2$ is included"
+          ]
+         ],
+         "y": "A square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl -6 5 1 | (-3,2]]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 2$ the middle is $13$, which is allowed. At $x = -3$ it is $-7$, which the strict sign shuts out."
         }
        ],
        "ans": "$(-3, 2]$"
@@ -5406,23 +6404,58 @@ window.UNITS.u1={
        "text": "Solve $2x + 3 > 11$ or $5 - x \\ge 6$. Give your answer as an interval.",
        "sol": [
         {
+         "p": "Treat the two inequalities as separate problems, and join the answers with OR at the end."
+        },
+        {
          "w": "$2x > 8$, so $x > 4$",
-         "r": "Solve the first one: subtract $3$, then divide by $2$.",
-         "m": "A1"
+         "r": "Solve the first: subtract $3$, then divide by $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 2$ keeps $>$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$-x \\ge 1$, so $x \\le -1$",
-         "r": "Solve the second one: subtract $5$, then multiply by $-1$ and flip.",
-         "m": "A1"
+         "r": "Solve the second: subtract $5$, then multiply by $-1$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -1$, so $\\ge$ becomes $\\le$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$(-\\infty, -1] \\cup (4, \\infty)$",
-         "r": "OR keeps both pieces.",
-         "m": "A1"
+         "r": "Put the two pieces together.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "OR keeps both pieces"
+          ],
+          [
+           "Interval notation",
+           "$[\\,$ or $\\,]$ includes the end; $($ or $)$ leaves it out; $\\infty$ takes $($ or $)$",
+           "$-1$ is included and $4$ is not"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers.\nA square bracket holds on to the end value. Infinity is not a number that can be reached, so it is never included."
         },
         {
          "f": "[[nl -4 7 1 | (-oo,-1] U (4,oo)]]",
          "c": ""
+        },
+        {
+         "k": "The value $5$ passes the first test, $-2$ passes the second, and $0$ passes neither."
         }
        ],
        "ans": "$(-\\infty, -1] \\cup (4, \\infty)$"
@@ -5433,19 +6466,49 @@ window.UNITS.u1={
        "text": "Solve $x - 3 < 2$ and $4 - 3x \\le 10$. Show the solution on a number line.",
        "sol": [
         {
+         "p": "AND needs one number to pass both tests, so solve each and then look for the overlap."
+        },
+        {
          "w": "$x < 5$",
-         "r": "Solve the first one: add $3$ to both sides.",
-         "m": "A1"
+         "r": "Solve the first: add $3$ to both sides.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $3$ keeps $<$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
         },
         {
          "w": "$-3x \\le 6$, so $x \\ge -2$",
-         "r": "Solve the second one: subtract $4$, then divide by $-3$ and flip.",
-         "m": "A1"
+         "r": "Solve the second: subtract $4$, then divide by $-3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -3$, so $\\le$ becomes $\\ge$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "[[nl -5 8 | [-2,5)]] $\\quad [-2, 5)$",
          "r": "AND keeps the overlap: closed circle at $-2$, open circle at $5$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "AND keeps the overlap"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "k": "Zero fits both originals, $6$ fails $x - 3 < 2$, and $-3$ fails $4 - 3x \\le 10$."
         }
        ],
        "ans": "$[-2, 5)$"
@@ -5466,13 +6529,27 @@ window.UNITS.u1={
        "text": "Write the safe range as a compound inequality in $C$.",
        "sol": [
         {
+         "p": "The word \"inclusive\" tells you which kind of sign belongs at both ends."
+        },
+        {
          "w": "$-22 \\le C \\le -16$",
-         "r": "\"Inclusive\" means that both ends count.",
-         "m": "A1"
+         "r": "Put $C$ between the two temperatures.",
+         "m": "A1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "both ends count, so use $\\le$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
         },
         {
          "f": "[[nl -24 -14 1 | [-22,-16]]]",
          "c": "Safe temperatures in °C."
+        },
+        {
+         "k": "A reading of $-20$ °C fits the statement and $-25$ °C does not, as you would expect for this freezer."
         }
        ],
        "ans": "$-22 \\le C \\le -16$"
@@ -5483,12 +6560,23 @@ window.UNITS.u1={
        "text": "Find the safe range in degrees Fahrenheit.",
        "sol": [
         {
+         "p": "The formula links $F$ to $C$. Either build $F$ from the whole inequality, or write $C$ in terms of $F$ and substitute."
+        },
+        {
          "h": "Method 1: Build $F$ from $C$"
         },
         {
          "w": "$\\dfrac{9}{5}(-22) \\le \\dfrac{9}{5}C \\le \\dfrac{9}{5}(-16)$",
-         "r": "Multiply all three parts by $\\frac{9}{5}$. It is positive, so the signs stay.",
-         "m": "M1"
+         "r": "Multiply all three parts by $\\frac{9}{5}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "$c = \\dfrac95$, so the signs stay"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$-39.6 \\le \\dfrac{9}{5}C \\le -28.8$",
@@ -5497,26 +6585,69 @@ window.UNITS.u1={
         },
         {
          "w": "$-7.6 \\le F \\le 3.2$",
-         "r": "Add $32$ to all three parts, because $F = \\frac{9}{5}C + 32$.",
-         "m": "A1"
+         "r": "Add $32$ to all three parts, which turns the middle into $F$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $32$ keeps the signs"
+          ],
+          [
+           "Celsius to Fahrenheit",
+           "$F = \\dfrac95 C + 32$",
+           ""
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays.\nA step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
         },
         {
          "h": "Method 2: Solve the formula for $C$"
         },
         {
          "w": "$C = \\dfrac{5}{9}(F - 32)$, so $-22 \\le \\dfrac{5}{9}(F - 32) \\le -16$",
-         "r": "Subtract $32$ and multiply by $\\frac{5}{9}$ to get $C$ alone, then substitute.",
-         "m": "M1"
+         "r": "Make $C$ the subject, then substitute it.",
+         "m": "M1",
+         "rules": [
+          [
+           "Celsius to Fahrenheit",
+           "$F = \\dfrac95 C + 32$",
+           "solved for $C$"
+          ]
+         ],
+         "y": "A step of $5$ degrees Celsius is a step of $9$ degrees Fahrenheit, and water freezes at $0$ and $32$."
         },
         {
          "w": "$-39.6 \\le F - 32 \\le -28.8$",
          "r": "Multiply all three parts by $\\frac{9}{5}$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "$c = \\dfrac95$, so the signs stay"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$-7.6 \\le F \\le 3.2$",
          "r": "Add $32$ to all three parts.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "adding $32$ keeps the signs"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Run it backwards: $\\dfrac59(-7.6 - 32) = -22$ and $\\dfrac59(3.2 - 32) = -16$."
         }
        ],
        "ans": "$-7.6 \\le F \\le 3.2$"
@@ -5527,18 +6658,32 @@ window.UNITS.u1={
        "text": "The display shows whole numbers only. Write an OR statement for the whole-number readings $F$ that are **not** safe.",
        "sol": [
         {
+         "p": "List the whole-number readings that are safe first. Everything beyond them on either side is unsafe."
+        },
+        {
          "w": "Safe readings: $-7, -6, \\ldots, 3$",
-         "r": "These are the whole numbers from $-7.6$ to $3.2$.",
+         "r": "Take the whole numbers from $-7.6$ to $3.2$.",
          "m": "M1"
         },
         {
          "w": "$F \\le -8$ or $F \\ge 4$",
-         "r": "Write the whole numbers on each side of the safe readings.",
-         "m": "A1"
+         "r": "Write the whole numbers on each side of that list.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "two separate pieces, joined by OR"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "f": "[[nl -12 8 2 | (-oo,-8] U [4,oo)]]",
          "c": "Unsafe readings in °F. Only whole numbers are shown on the display."
+        },
+        {
+         "k": "The readings $-8$ and $4$ fall outside $-7.6$ to $3.2$, while $-7$ and $3$ are still inside."
         }
        ],
        "ans": "$F \\le -8$ or $F \\ge 4$"
@@ -5576,16 +6721,38 @@ window.UNITS.u1={
      "t": "Solve $2x - 1 > 9$ and $3 - x \\ge 1$.",
      "sol": [
       {
+       "p": "Solve the two separately, then test whether any number can sit in both answers."
+      },
+      {
        "w": "$x > 5$",
-       "r": "Add 1 and divide by 2."
+       "r": "Add $1$, then divide by $2$.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "dividing by $c = 2$ keeps $>$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "$x \\le 2$",
-       "r": "Subtract 3, then multiply by $-1$ and flip."
+       "r": "Subtract $3$, then multiply by $-1$.",
+       "rules": [
+        [
+         "Multiplying by a negative number",
+         "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+         "$c = -1$, so $\\ge$ becomes $\\le$"
+        ]
+       ],
+       "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
       },
       {
        "f": "[[nl -2 9 | x > 5: (5,oo) | x ≤ 2: (-oo,2]]]",
        "c": "No number is in both rows."
+      },
+      {
+       "k": "A value of $6$ passes only the first test and $0$ only the second. Nothing is above $5$ and at most $2$."
       }
      ],
      "ans": "No solution"
@@ -5596,16 +6763,38 @@ window.UNITS.u1={
      "t": "Solve $x + 1 > 4$ or $2x > -2$.",
      "sol": [
       {
+       "p": "Both answers will point the same way, so one set sits inside the other. OR keeps the bigger one."
+      },
+      {
        "w": "$x > 3$ or $x > -1$",
-       "r": "Solve each one."
+       "r": "Solve each inequality.",
+       "rules": [
+        [
+         "Multiplying by a positive number",
+         "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+         "the second is divided by $c = 2$"
+        ]
+       ],
+       "y": "A positive factor stretches the number line without turning it, so the order stays."
       },
       {
        "w": "$x > -1$",
-       "r": "Every number above 3 is also above $-1$, so OR gives the larger set."
+       "r": "Keep the larger set, since every number above $3$ is also above $-1$.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps everything in either set"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "f": "[[nl -4 7 | x > 3: (3,oo) | x > −1: (-1,oo) | OR: (-1,oo)]]",
        "c": ""
+      },
+      {
+       "k": "The value $0$ fails $x + 1 > 4$ but passes $2x > -2$, so it belongs. The value $-2$ fails both."
       }
      ],
      "ans": "$(-1, \\infty)$"
@@ -5632,27 +6821,44 @@ window.UNITS.u1={
       {
        "t": "$x > -1$ and $x < 6$",
        "fb": "These overlap between $-1$ and 6.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that the two sets overlap between the two numbers."
       },
       {
        "t": "$x < -1$ or $x > 6$",
        "fb": "OR needs only one to be true, so there are two pieces of solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Read OR as though both statements had to hold."
       },
       {
        "t": "$x > -1$ and $x > 6$",
        "fb": "These overlap wherever $x > 6$.",
-       "ok": false
+       "ok": false,
+       "y": "Took two conditions pointing the same way for a clash."
       }
      ],
      "sol": [
       {
+       "p": "No solution needs an AND whose two pieces never meet. Picture each pair on a number line."
+      },
+      {
        "w": "$x < -1$ and $x > 6$",
-       "r": "AND needs a number that is in both sets."
+       "r": "Look for AND with shadings that run away from each other.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND needs a number in both sets"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
       },
       {
        "f": "[[nl -4 9 | x < -1: (-oo,-1) | x > 6: (6,oo) | AND: none]]",
        "c": "The arrows point away from each other, so there is no overlap."
+      },
+      {
+       "k": "The two sets are more than $7$ units apart, so no single number can reach into both."
       }
      ],
      "marks": 1
@@ -5671,27 +6877,48 @@ window.UNITS.u1={
       {
        "t": "$x < -2$ or $x > 3$",
        "fb": "Check $x = 0$: it solves the original but isn't in this set.",
-       "ok": false
+       "ok": false,
+       "y": "Kept only the numbers outside the two ends."
       },
       {
        "t": "No solution",
        "fb": "Try $x = 0$. It makes both statements true.",
-       "ok": false
+       "ok": false,
+       "y": "Expected arrows in opposite directions to cancel each other out."
       },
       {
        "t": "$-2 < x < 3$",
        "fb": "That is the overlap, which would answer AND.",
-       "ok": false
+       "ok": false,
+       "y": "Found the overlap, which would answer an AND statement."
       }
      ],
      "sol": [
+      {
+       "p": "With OR, a number needs to pass only one test. Ask whether any number fails both."
+      },
       {
        "f": "[[nl -5 6 | x > -2: (-2,oo) | x < 3: (-oo,3)]]",
        "c": "Draw one set above the other."
       },
       {
        "w": "Every number is in at least one row",
-       "r": "OR keeps everything that is shaded in either row, so the whole line is covered."
+       "r": "Check whether the two shadings leave a gap.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "OR keeps whatever either row covers"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "w": "All real numbers",
+       "r": "Name the set that covers the whole line."
+      },
+      {
+       "k": "To fail both, a number would have to be at most $-2$ and at least $3$ at once, which is impossible."
       }
      ],
      "marks": 1
@@ -5705,17 +6932,20 @@ window.UNITS.u1={
       {
        "t": "All real numbers",
        "fb": "That would be the answer for OR.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the answer for joining the two with OR."
       },
       {
        "t": "All real numbers except 7",
        "fb": "That is \"$x > 7$ or $x < 7$\".",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the number $7$ itself passes both tests."
       },
       {
        "t": "No solution",
        "fb": "Test $x = 7$. Both signs include equality.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the signs as strict and lost the shared end value."
       },
       {
        "t": "$x = 7$ only",
@@ -5725,16 +6955,38 @@ window.UNITS.u1={
      ],
      "sol": [
       {
+       "p": "Both conditions use the same number. Test that number first, then one on each side of it."
+      },
+      {
        "f": "[[nl 3 11 1 | x ≥ 7: [7,oo) | x ≤ 7: (-oo,7] | AND: {7}]]",
        "c": "The two sets share only one number."
       },
       {
        "w": "$7 \\ge 7$ and $7 \\le 7$ are both true",
-       "r": "Test the shared number. It works in both."
+       "r": "Test the shared number.",
+       "rules": [
+        [
+         "Solution of an inequality",
+         "a value that makes the statement true",
+         "substitute $x = 7$"
+        ]
+       ],
+       "y": "Substituting the value shows at once whether the statement holds."
       },
       {
        "w": "$x = 8$ fails $x \\le 7$, and $x = 6$ fails $x \\ge 7$",
-       "r": "Any other number fails one of them, so $x = 7$ is the only solution."
+       "r": "Test a number on each side.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND rejects a number that fails either test"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "The two shadings run in opposite directions from $7$ and share only their filled ends."
       }
      ],
      "marks": 1
@@ -5748,12 +7000,14 @@ window.UNITS.u1={
       {
        "t": "$x > 2$",
        "fb": "4 is above 2 but not above 6, so it fails the second condition.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the looser condition, as an OR statement would."
       },
       {
        "t": "$2 < x < 6$",
        "fb": "Both signs point the same way, so the solution is not the part between.",
-       "ok": false
+       "ok": false,
+       "y": "Turned two signs that point the same way into a between-statement."
       },
       {
        "t": "$x > 6$",
@@ -5763,17 +7017,32 @@ window.UNITS.u1={
       {
        "t": "No solution",
        "fb": "$x = 10$ makes both true.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed two conditions on the same side must clash."
       }
      ],
      "sol": [
+      {
+       "p": "Both conditions point right. Which numbers pass the harder test as well as the easier one?"
+      },
       {
        "f": "[[nl 0 10 | x > 2: (2,oo) | x > 6: (6,oo)]]",
        "c": "Draw both sets. Both arrows point right."
       },
       {
        "w": "$x > 6$",
-       "r": "AND keeps the overlap. Every number above $6$ is also above $2$, so the overlap is the smaller set."
+       "r": "Keep the overlap, which is the smaller of the two sets.",
+       "rules": [
+        [
+         "Compound inequality",
+         "AND: both statements are true; OR: at least one is true",
+         "AND keeps numbers that are in both sets"
+        ]
+       ],
+       "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+      },
+      {
+       "k": "A value of $7$ passes both, but $4$ passes only the first, so it is not a solution."
       }
      ],
      "marks": 1
@@ -5791,13 +7060,27 @@ window.UNITS.u1={
        "text": "$x > 8$ and $x < 3$",
        "sol": [
         {
+         "p": "Ask whether the two conditions can overlap before writing any algebra."
+        },
+        {
          "w": "No solution",
-         "r": "No number is above $8$ and below $3$, so the two sets do not overlap.",
-         "m": "A1"
+         "r": "Look for a number above $8$ and below $3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "AND, and the two sets do not overlap"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "f": "[[nl 0 11 1 | x > 8: (8,oo) | x < 3: (-oo,3) | AND: none]]",
          "c": ""
+        },
+        {
+         "k": "The number $10$ is above $8$ but not below $3$, and $0$ is the other way round."
         }
        ],
        "ans": "No solution"
@@ -5808,13 +7091,27 @@ window.UNITS.u1={
        "text": "$x > -4$ or $x \\le 0$",
        "sol": [
         {
+         "p": "These two sets run toward each other. See whether they leave a gap."
+        },
+        {
          "w": "All real numbers",
-         "r": "Numbers above $-4$ and numbers up to $0$ cover the whole line together.",
-         "m": "A1"
+         "r": "Lay one set over the other. Together they cover the line.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "OR keeps whatever either set covers"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "f": "[[nl -7 4 1 | x > -4: (-4,oo) | x ≤ 0: (-oo,0] | OR: (-oo,oo)]]",
          "c": ""
+        },
+        {
+         "k": "The value $-100$ passes $x \\le 0$, $100$ passes $x > -4$, and $-2$ passes both."
         }
        ],
        "ans": "All real numbers"
@@ -5825,13 +7122,27 @@ window.UNITS.u1={
        "text": "$x < 5$ and $x < -1$",
        "sol": [
         {
+         "p": "Both conditions point in the same direction, so one of them is stricter."
+        },
+        {
          "w": "$x < -1$",
-         "r": "Both arrows point left. AND keeps the smaller set, because every number below $-1$ is also below $5$.",
-         "m": "A1"
+         "r": "Keep the smaller set, since every number below $-1$ is also below $5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "AND keeps numbers that are in both sets"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "f": "[[nl -5 8 1 | x < 5: (-oo,5) | x < -1: (-oo,-1) | AND: (-oo,-1)]]",
          "c": ""
+        },
+        {
+         "k": "Zero is below $5$ but not below $-1$, so it has to be left out."
         }
        ],
        "ans": "$x < -1$"
@@ -5852,19 +7163,49 @@ window.UNITS.u1={
        "text": "Solve $4x + 1 \\le -7$ and $6 - x < 3$.",
        "sol": [
         {
+         "p": "Solve each inequality on its own first. The word AND then asks for their overlap."
+        },
+        {
          "w": "$4x \\le -8$, so $x \\le -2$",
-         "r": "Solve the first one: subtract $1$, then divide by $4$.",
-         "m": "A1"
+         "r": "Solve the first: subtract $1$, then divide by $4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 4$ keeps $\\le$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$-x < -3$, so $x > 3$",
-         "r": "Solve the second one: subtract $6$, then multiply by $-1$ and flip.",
-         "m": "A1"
+         "r": "Solve the second: subtract $6$, then multiply by $-1$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -1$, so $<$ becomes $>$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "[[nl -6 7 | x ≤ -2: (-oo,-2] | x > 3: (3,oo) | AND: none]] No solution",
          "r": "AND needs an overlap, and there is none.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "AND needs an overlap"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "k": "Nothing can be at most $-2$ and also greater than $3$, so the two shadings never line up."
         }
        ],
        "ans": "No solution"
@@ -5875,19 +7216,49 @@ window.UNITS.u1={
        "text": "Solve $5 - 2x > 1$ or $3x + 2 \\ge -1$.",
        "sol": [
         {
+         "p": "Find where each inequality holds, then collect everything that either of them covers."
+        },
+        {
          "w": "$-2x > -4$, so $x < 2$",
-         "r": "Solve the first one: subtract $5$, then divide by $-2$ and flip.",
-         "m": "A1"
+         "r": "Solve the first: subtract $5$, then divide by $-2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a negative number",
+           "if $a < b$ and $c < 0$, then $ac > bc$, and the same for dividing",
+           "$c = -2$, so $>$ becomes $<$"
+          ]
+         ],
+         "y": "A negative factor flips the number line about $0$, so the order turns round: $2 < 3$ but $-2 > -3$."
         },
         {
          "w": "$3x \\ge -3$, so $x \\ge -1$",
-         "r": "Solve the second one: subtract $2$, then divide by $3$.",
-         "m": "A1"
+         "r": "Solve the second: subtract $2$, then divide by $3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "dividing by $c = 3$ keeps $\\ge$"
+          ]
+         ],
+         "y": "A positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "[[nl -5 6 | x < 2: (-oo,2) | x ≥ -1: [-1,oo) | OR: (-oo,oo)]] All real numbers",
          "r": "OR keeps everything shaded, and the two rows cover the whole line.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "OR keeps whatever either row covers"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "k": "The value $-5$ works in the first, $5$ in the second, and $0$ in both."
         }
        ],
        "ans": "All real numbers"
@@ -5908,18 +7279,32 @@ window.UNITS.u1={
        "text": "For which values of $k$ does \"$x > k$ and $x < 4$\" have no solution?",
        "sol": [
         {
+         "p": "Move $k$ along the number line and watch for the moment the two sets stop overlapping."
+        },
+        {
          "w": "Overlap only when $k < 4$, so no overlap when $k > 4$",
          "r": "Picture sliding $k$ to the right until it passes $4$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "AND needs an overlap"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "w": "$k = 4$: $\\; x > 4$ and $x < 4$ has no solution, so $k \\ge 4$",
-         "r": "Test the endpoint. It is included.",
+         "r": "Test the end value on its own.",
          "m": "A1"
         },
         {
          "f": "[[nl 0 9 1 | x > 5: (5,oo) | x < 4: (-oo,4) | AND: none]]",
          "c": "An example with k = 5."
+        },
+        {
+         "k": "With $k = 3$ the number $3.5$ fits both. With $k = 4$ or $k = 5$ nothing does."
         }
        ],
        "ans": "$k \\ge 4$"
@@ -5930,14 +7315,28 @@ window.UNITS.u1={
        "text": "For which values of $k$ is every real number a solution of \"$x \\ge k$ or $x < 4$\"?",
        "sol": [
         {
+         "p": "An OR statement covers the whole line only if its two sets leave no gap between them."
+        },
+        {
          "w": "Gap from $4$ to $k$ only when $k > 4$",
-         "r": "Picture the two sets. They leave a gap when $k$ is to the right of $4$.",
-         "m": "M1"
+         "r": "Picture the two sets as $k$ moves.",
+         "m": "M1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "OR keeps whatever either set covers"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "w": "$k = 4$: $\\; x \\ge 4$ or $x < 4$ covers everything, so $k \\le 4$",
-         "r": "Test the endpoint. It is included.",
+         "r": "Test the end value on its own.",
          "m": "A1"
+        },
+        {
+         "k": "With $k = 5$ the number $4.5$ is missed. With $k = 3$ nothing is missed."
         }
        ],
        "ans": "$k \\le 4$"
@@ -5948,18 +7347,37 @@ window.UNITS.u1={
        "text": "For which value of $k$ does \"$2x + 1 \\ge k$ and $x \\le 4$\" have exactly one solution?",
        "sol": [
         {
+         "p": "A between-set shrinks to one number when its two ends coincide. So solve for the end that involves $k$."
+        },
+        {
          "w": "$x \\ge \\dfrac{k - 1}{2}$ and $x \\le 4$",
-         "r": "Solve the first one for $x$: subtract $1$, then divide by $2$.",
-         "m": "M1"
+         "r": "Solve the first inequality for $x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "subtract $1$"
+          ],
+          [
+           "Multiplying by a positive number",
+           "if $a < b$ and $c > 0$, then $ac < bc$, and the same for dividing",
+           "divide by $c = 2$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays.\nA positive factor stretches the number line without turning it, so the order stays."
         },
         {
          "w": "$\\dfrac{k - 1}{2} = 4$, so $k - 1 = 8$ and $k = 9$",
-         "r": "There is exactly one solution when both endpoints are the same number, $4$.",
+         "r": "Make the two ends the same number.",
          "m": "A1"
         },
         {
          "f": "[[nl 0 9 1 | x ≥ 4: [4,oo) | x ≤ 4: (-oo,4] | AND: {4}]]",
          "c": "With k = 9 the first inequality is x ≥ 4."
+        },
+        {
+         "k": "With $k = 9$ the first condition reads $2x + 1 \\ge 9$, so $x \\ge 4$, and only $4$ also has $x \\le 4$."
         }
        ],
        "ans": "$k = 9$"
