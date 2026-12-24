@@ -3,87 +3,131 @@ Decide whether an expression is a polynomial, and use its leading term to descri
 @@mcq Definition
 Which expression is a polynomial?
 * $\tfrac12 x^4 - \sqrt3\,x + 7$ :: The exponents are whole numbers. Coefficients can be any real numbers.
-- $x^3 + \dfrac{4}{x}$ :: $\tfrac4x = 4x^{-1}$ has a negative exponent.
-- $5\sqrt{x} - 2$ :: $\sqrt{x} = x^{1/2}$ has a fractional exponent.
-- $3^x + x^2$ :: The variable is in an exponent.
+- $x^3 + \dfrac{4}{x}$ :: $\tfrac4x = 4x^{-1}$ has a negative exponent. ::: Missed that dividing by the variable gives the exponent $-1$.
+- $5\sqrt{x} - 2$ :: $\sqrt{x} = x^{1/2}$ has a fractional exponent. ::: Did not see that a square root is the exponent $\tfrac12$.
+- $3^x + x^2$ :: The variable is in an exponent. ::: Read a power with $x$ upstairs as a power of $x$.
+~plan A polynomial only allows the exponents $0$, $1$, $2$ and so on. Check the exponents in each option.
 >> $\tfrac12 x^4 - \sqrt3\,x^1 + 7x^0$ || Write the exponent of every term. They are $4$, $1$ and $0$.
->> Every exponent is $0, 1, 2, \ldots$ || This is the test for a polynomial. The coefficients can be any real numbers.
+~rule Power of one | $x = x^1$
+>> Every exponent is $0, 1, 2, \ldots$ || The numbers $\tfrac12$ and $\sqrt3$ are only coefficients, so this is a polynomial.
+~rule Polynomial | the exponents are $4$, $1$ and $0$
+~check Every input, including $0$ and negative numbers, can be put into it, as for any polynomial.
 @@mcq Key idea
 Which describes the end behavior of $f(x) = -2x^5 + 9x^4 - 1$?
 * As $x \to \infty$, $f(x) \to -\infty$. As $x \to -\infty$, $f(x) \to \infty$ :: The degree is odd and the leading coefficient is negative.
-- As $x \to \infty$, $f(x) \to \infty$. As $x \to -\infty$, $f(x) \to -\infty$ :: This is for a positive leading coefficient.
-- As $x \to \pm\infty$, $f(x) \to -\infty$ :: Both ends match only when the degree is even.
-- As $x \to \pm\infty$, $f(x) \to \infty$ :: The degree is $5$, not $4$.
+- As $x \to \infty$, $f(x) \to \infty$. As $x \to -\infty$, $f(x) \to -\infty$ :: This is for a positive leading coefficient. ::: Ignored the minus sign in front of the leading term.
+- As $x \to \pm\infty$, $f(x) \to -\infty$ :: Both ends match only when the degree is even. ::: Treated the odd degree as if it were even.
+- As $x \to \pm\infty$, $f(x) \to \infty$ :: The degree is $5$, not $4$. ::: Took the exponent from the second term instead of the first.
+~plan Far from $0$ only the leading term matters. Find its degree and its sign.
 >> [[plot -3 6 -400 900 | fn -2x^5+9x^4-1]] || The graph falls on the right and rises on the left.
 >> $-2x^5$ controls both ends || Far from $0$, the highest power is much larger than the other terms.
+~rule Leading term | it is $-2x^5$
 >> $x \to \infty$: $\; x^5 \to \infty$, so $-2x^5 \to -\infty$ || Check the right end. The negative coefficient changes the sign.
 >> $x \to -\infty$: $\; x^5 \to -\infty$, so $-2x^5 \to \infty$ || Check the left end. An odd power of a negative number is negative.
+~rule Sign of a power | the exponent $5$ is odd
+~check Test two inputs far out: $f(10) = -110\,001$ and $f(-10) = 289\,999$.
 @@mcq Common mistake
 What are the degree and the leading coefficient of $g(x) = (3 - x)(2x + 1)^2$?
 * Degree $3$, leading coefficient $-4$ :: The leading term is $(-x)(2x)^2 = -4x^3$.
-- Degree $3$, leading coefficient $4$ :: The first factor contributes $-x$.
-- Degree $3$, leading coefficient $-2$ :: The $2x$ is squared, which gives $4x^2$.
-- Degree $2$, leading coefficient $4$ :: The first factor adds one more $x$.
+- Degree $3$, leading coefficient $4$ :: The first factor contributes $-x$. ::: Lost the minus sign on the $x$ in $3 - x$.
+- Degree $3$, leading coefficient $-2$ :: The $2x$ is squared, which gives $4x^2$. ::: Squared the $x$ but not the $2$.
+- Degree $2$, leading coefficient $4$ :: The first factor adds one more $x$. ::: Counted the degree of the squared bracket only.
+~plan Only the leading term of each factor is needed. Multiply those.
 >> [[plot -3 4 -30 30 | fn (3-x)(2x+1)^2 | pt 3,0 ne 3 | pt -0.5,0 s −½]] || The shape matches a cubic with a negative leading coefficient.
 >> $(3 - x)$ has leading term $-x$, and $(2x + 1)^2$ has leading term $(2x)^2 = 4x^2$ || Find the leading term of each factor.
+~rule Power of a product | $(2x)^2 = 2^2 x^2$
 >> $(-x)(4x^2) = -4x^3$ || Multiply them. The other products have lower powers.
+~rule Degree of a product | $1 + 2 = 3$
 >> Degree $3$, leading coefficient $-4$ || Read the exponent and the coefficient.
+~rule Leading coefficient | the first term is $-4x^3$
+~check For a large input such as $x = 100$, $g(x)$ is close to $-4$ million, which matches $-4x^3$.
 ?? Poly((3-x)*(2*x+1)**2,x).LC()==-4 and degree((3-x)*(2*x+1)**2,x)==3
 @@mcq Conclusion
 The graph of a polynomial $f$ goes up at both ends. What must be true?
 * The degree is even and the leading coefficient is positive :: Matching ends need an even degree, and "up" needs a positive leading coefficient.
-- The degree is $2$ :: Degree $4$, $6$ and so on can also go up at both ends.
-- $f(x)$ is never negative :: The graph can go below the axis in the middle.
-- The constant term is positive :: The constant term gives only the $y$-intercept.
+- The degree is $2$ :: Degree $4$, $6$ and so on can also go up at both ends. ::: Thought that only a parabola has two matching ends.
+- $f(x)$ is never negative :: The graph can go below the axis in the middle. ::: Confused "goes up at both ends" with "stays above the axis".
+- The constant term is positive :: The constant term gives only the $y$-intercept. ::: Linked the constant term with the ends, but it only moves the graph up or down.
+~plan Both ends doing the same thing tells you about the degree, and "up" tells you about the sign.
 >> [[plot -4 4 -6 10 | fn 0.4x^4-3x^2+0.5x+1]] || An example. Both ends go up, but part of the graph is below the x-axis.
 >> Both ends go the same way, so the degree is even || Even powers are positive for positive and negative $x$. Compare $y = x^2$ and $y = x^4$.
+~rule End behavior | the two ends match
 >> Both ends go up, so the leading coefficient is positive || A negative coefficient would turn both ends down.
+~check The graph of $y = x^2 - 100$ fits the description, yet it dips far below the axis and has a negative constant.
 @@frq Basic | Read the polynomial
 Let $f(x) = 4x - 3x^4 + x^2 - 8$.
 (a) [2] State the degree and the leading coefficient.
+~plan The terms are out of order. Put the highest power first.
 >> $f(x) = -3x^4 + x^2 + 4x - 8$ || Write the terms in order, from the highest power to the lowest. || M1
+~rule Standard form | the powers are $4$, $2$, $1$, $0$
 >> Degree $4$, leading coefficient $-3$ || Read the exponent and the coefficient of the first term. || A1
+~rule Leading coefficient | the first term is $-3x^4$
+~check No term in the original order has a higher exponent than the $4$ in $-3x^4$.
 = Degree $4$, leading coefficient $-3$
 ?? Poly(4*x-3*x**4+x**2-8,x).LC()==-3
 (b) [2] Describe the end behavior.
+~plan Use only the leading term from part (a).
 >> The degree, $4$, is even, so both ends go the same way || The leading term $-3x^4$ controls the ends. || R1
+~rule End behavior | even degree
 >> $f(x) \to -\infty$ as $x \to \infty$ and as $x \to -\infty$ || $x^4$ is positive at both ends, and the coefficient $-3$ makes it negative. || A1
 >> [[plot -3 3 -25 5 | fn -3x^4+x^2+4x-8]]
+~check At $x = 10$ and at $x = -10$ the value of $f$ is close to $-30\,000$.
 = $f(x) \to -\infty$ at both ends
 ?? limit(4*x-3*x**4+x**2-8,x,oo)==-oo and limit(4*x-3*x**4+x**2-8,x,-oo)==-oo
 @@frq On-level | From factored form
 Let $g(x) = -2(x - 1)(x + 4)^2$.
 (a) [2] Find the degree and the leading term without expanding completely.
+~plan Expanding is not needed. The highest power comes from the highest power in each factor.
 >> $(-2) \cdot x \cdot x^2$ || Multiply the constant by the leading term of each factor. $(x + 4)^2$ has leading term $x^2$. || M1
 >> $-2x^3$, so the degree is $3$ || Add the exponents: $1 + 2 = 3$. || A1
+~rule Degree of a product | $x^1 \cdot x^2 = x^3$
+~check The factors $(x - 1)$ and $(x + 4)^2$ count for one and two copies of $x$.
 = Degree $3$, leading term $-2x^3$
 ?? Poly(-2*(x-1)*(x+4)**2,x).LC()==-2
 (b) [1] Find the $y$-intercept.
->> $g(0) = -2(0 - 1)(0 + 4)^2 = -2(-1)(16) = 32$ || The $y$-intercept is where $x = 0$. || A1
+~plan The graph crosses the vertical axis where the input is $0$.
+>> $g(0) = -2(0 - 1)(0 + 4)^2 = -2(-1)(16) = 32$ || Substitute $x = 0$ into every factor. || A1
+~rule Intercepts | the $y$-intercept is $g(0)$
+~skip check: it is a single substitution, shown in full
 = $32$
 ?? (-2*(x-1)*(x+4)**2).subs(x,0)==32
 (c) [2] Describe the end behavior.
+~plan The leading term from part (a) decides both ends.
 >> $x \to \infty$: $\; -2x^3 \to -\infty$ || Use the leading term. The coefficient is negative, so the right end goes down. || A1
+~rule Leading term | it is $-2x^3$
 >> $x \to -\infty$: $\; -2x^3 \to \infty$ || The degree is odd, so the left end goes the opposite way. || A1
+~rule End behavior | odd degree
 >> [[plot -6 3 -70 60 | fn -2(x-1)(x+4)^2 | pt 0,32 ne (0, 32) | pt -4,0 s −4 | pt 1,0 ne 1]]
+~check The sketch passes through $(0, 32)$ and ends low on the right, as found.
 = Up on the left, down on the right
 ?? limit(-2*(x-1)*(x+4)**2,x,oo)==-oo and limit(-2*(x-1)*(x+4)**2,x,-oo)==oo
 @@frq Advanced | Conditions on a constant
 Let $h(x) = (k - 3)x^4 + (k^2 - 9)x^3 + 5x - 1$, where $k$ is a constant.
 (a) [2] For which values of $k$ does the graph go down at both ends?
+~plan Both ends go down only when the degree is even and the leading coefficient is negative.
 >> Leading term $(k - 3)x^4$, with $k - 3 < 0$ || The degree is even. Both ends go down when the leading coefficient is negative. || M1
+~rule End behavior | even degree, both ends the same
 >> $k < 3$ || Add $3$ to both sides. || A1
+~rule Adding to both sides | $3$ is added to $k - 3 < 0$
+~check With $k = 0$ the leading term is $-3x^4$, which falls at both ends.
 = $k < 3$
 ?? True
 (b) [2] Find the degree of $h$ when $k = 3$.
->> $h(x) = (3 - 3)x^4 + (3^2 - 9)x^3 + 5x - 1 = 0x^4 + 0x^3 + 5x - 1$ || Substitute $k = 3$ into every coefficient. || M1
->> $h(x) = 5x - 1$, so the degree is $1$ || The highest power that is left is $x^1$. || A1
+~plan Put $k = 3$ into every coefficient and see which terms survive.
+>> $h(x) = (3 - 3)x^4 + (3^2 - 9)x^3 + 5x - 1$ || Substitute $k = 3$ into every coefficient. || M1
+>> $h(x) = 5x - 1$, so the degree is $1$ || Both brackets are $0$, so the highest power left is $x^1$. || A1
+~rule Degree of a polynomial | the greatest remaining exponent is $1$
+~check The graph of $5x - 1$ is a straight line, which is degree $1$.
 = $1$
 ?? 3-3==0 and 3**2-9==0
 (c) [3] For another value of $k$ there is no $x^3$ term, but $h$ still has degree $4$. Find $k$ and describe the end behavior.
+~plan A missing term has coefficient $0$. Then keep the degree at $4$.
 >> $k^2 - 9 = 0$, so $k = \pm 3$ || There is no $x^3$ term when its coefficient is $0$. || M1
+~rule Square roots of a number | $k^2 = 9$
 >> $k = -3$ || Reject $k = 3$, because $k - 3 = 0$ would remove the $x^4$ term too. || A1
 >> $h(x) = -6x^4 + 5x - 1$, so $h(x) \to -\infty$ at both ends || Substitute $k = -3$. The degree is even and the leading coefficient is negative. || A1
+~rule End behavior | even degree with coefficient $-6$
+~check With $k = -3$ the two brackets are $-6$ and $0$, so only the $x^3$ term disappears.
 = $k = -3$, down at both ends
 ?? solve(k**2-9,k)==[-3,3]
 
@@ -92,65 +136,96 @@ Combine polynomials of any length and write the result in standard form.
 @@mcq First step
 How many products do you write when you expand $(x^2 - 2x + 3)(x^3 + x - 4)$, before combining like terms?
 * $9$ :: Each of the three terms multiplies each of the other three.
-- $6$ :: The numbers of terms are multiplied, not added.
-- $3$ :: Every term must multiply every term, not only its partner.
-- $5$ :: This is the degree of the product, not the number of products.
+- $6$ :: The numbers of terms are multiplied, not added. ::: Added the numbers of terms instead of multiplying them.
+- $3$ :: Every term must multiply every term, not only its partner. ::: Multiplied only matching terms, first with first.
+- $5$ :: This is the degree of the product, not the number of products. ::: Gave the degree of the answer instead of the number of products.
+~plan Every term of the first bracket meets every term of the second. A grid shows this.
 >> [[area x³ x −4 | x² −2x 3 | x⁵ x³ −4x² ; −2x⁴ −2x² 8x ; 3x³ 3x −12]] || There are 3 × 3 = 9 products.
 >> $x^2(x^3 + x - 4) - 2x(x^3 + x - 4) + 3(x^3 + x - 4)$ || Each term of the first bracket multiplies the whole second bracket.
+~rule Distributive property | the second bracket is multiplied three times
 >> $3 \times 3 = 9$ products || There are $3$ brackets with $3$ products in each.
+~rule Multiplication principle | $3$ choices from one bracket and $3$ from the other
+~check The grid has three rows and three columns, one cell for each product.
 @@mcq Common mistake
 Which is equal to $(x^3 - 2x) - (4x^3 - 5x + 1)$?
 * $-3x^3 + 3x - 1$ :: All three signs in the second bracket change.
-- $-3x^3 - 7x + 1$ :: Only the first sign was changed.
-- $-3x^3 + 3x + 1$ :: The $+1$ is subtracted too.
-- $-3x^6 + 3x^2 - 1$ :: Exponents do not change when you add or subtract.
+- $-3x^3 - 7x + 1$ :: Only the first sign was changed. ::: Changed only the sign of the first term inside the bracket.
+- $-3x^3 + 3x + 1$ :: The $+1$ is subtracted too. ::: Left the sign of the last term unchanged.
+- $-3x^6 + 3x^2 - 1$ :: Exponents do not change when you add or subtract. ::: Added the exponents as if the terms had been multiplied.
+~plan The minus sign belongs to the whole second bracket. Remove the brackets first.
 >> $x^3 - 2x - 4x^3 + 5x - 1$ || The minus sign changes the sign of every term in the second bracket.
+~rule Distributive property | multiply the second bracket by $-1$
 >> $(1 - 4)x^3 + (-2 + 5)x - 1 = -3x^3 + 3x - 1$ || Combine like terms.
+~rule Like terms | $x^3$ with $x^3$ and $x$ with $x$
+~check At $x = 1$ the brackets are $-1$ and $0$, and $-3 + 3 - 1$ is also $-1$.
 ?? expand((x**3-2*x)-(4*x**3-5*x+1))==-3*x**3+3*x-1
 @@mcq Key idea
 $P$ has degree $3$ and $Q$ has degree $4$. What is the degree of $P(x) \cdot Q(x)$?
 * $7$ :: The leading terms multiply, so their exponents add.
-- $12$ :: Exponents add when you multiply powers.
-- $4$ :: This is the degree of $P + Q$.
-- It depends on the coefficients :: The product of two nonzero leading coefficients is never $0$.
->> $P(x) = ax^3 + \cdots$ and $Q(x) = bx^4 + \cdots$ || Write the leading terms, with $a \ne 0$ and $b \ne 0$.
->> $ax^3 \cdot bx^4 = abx^{3 + 4} = abx^7$ || Exponents add when you multiply. No other product has a power this high.
+- $12$ :: Exponents add when you multiply powers. ::: Multiplied the degrees instead of adding them.
+- $4$ :: This is the degree of $P + Q$. ::: Took the larger degree, which is the rule for a sum.
+- It depends on the coefficients :: The product of two nonzero leading coefficients is never $0$. ::: Thought that the leading terms could cancel in a product.
+~plan The highest power of the product comes from the two leading terms.
+>> $P(x) = ax^3 + \cdots$ and $Q(x) = bx^4 + \cdots$ || Let $a$ and $b$ be the two leading coefficients, neither of them $0$.
+>> $ax^3 \cdot bx^4 = abx^7$ || Exponents add when you multiply. No other product has a power this high.
+~rule Product rule | $x^3 \cdot x^4 = x^{3 + 4}$
+~check A small case agrees: $x^3$ times $x^4$ is seven factors of $x$.
 @@mcq Conclusion
 In the expansion of $(x + 2)(x^2 + kx - 5)$ there is no $x^2$ term. What is $k$?
 * $-2$ :: The $x^2$ terms are $kx^2 + 2x^2$, so $k + 2 = 0$.
-- $2$ :: $k + 2$ must be $0$.
-- $0$ :: The factor $2$ also makes an $x^2$ term.
-- $\tfrac52$ :: This removes the $x$ term, $(2k - 5)x$.
+- $2$ :: $k + 2$ must be $0$. ::: Made a sign error when solving $k + 2 = 0$.
+- $0$ :: The factor $2$ also makes an $x^2$ term. ::: Counted only the product $x \cdot kx$.
+- $\tfrac52$ :: This removes the $x$ term, $(2k - 5)x$. ::: Set the coefficient of $x$ to zero instead.
+~plan You do not need the whole expansion. Collect only the products that give $x^2$.
 >> [[area x² kx −5 | x 2 | x³ kx² −5x ; 2x² 2kx −10]] || The x² parts are kx² and 2x².
 >> $x \cdot kx = kx^2$ and $2 \cdot x^2 = 2x^2$ || Find only the products that make $x^2$.
+~rule Distributive property | each term of $x + 2$ times the trinomial
 >> $(k + 2)x^2$ || Combine them.
+~rule Like terms | $p = k$, $q = 2$
 >> $k + 2 = 0$, so $k = -2$ || There is no $x^2$ term when its coefficient is $0$.
+~check With $k = -2$ the full product is $x^3 - 9x - 10$, with no square term.
 @@frq Basic | Expand
 (a) [3] Expand and simplify $(x - 3)(x^2 + 4x - 2)$.
+~plan Multiply the trinomial by $x$, then by $-3$, and combine.
 >> $x(x^2 + 4x - 2) - 3(x^2 + 4x - 2)$ || Multiply the second bracket by each term of the first. || M1
+~rule Distributive property | the trinomial is shared by $x$ and $-3$
 >> $= x^3 + 4x^2 - 2x - 3x^2 - 12x + 6$ || Write all $6$ products. Watch the sign: $-3 \times (-2) = 6$. || A1
 >> $= x^3 + x^2 - 14x + 6$ || Combine $4x^2 - 3x^2$ and $-2x - 12x$. || A1
+~rule Like terms | $4x^2$ with $-3x^2$
 >> [[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]
+~check At $x = 3$ the factor $x - 3$ is $0$, and $27 + 9 - 42 + 6 = 0$.
 = $x^3 + x^2 - 14x + 6$
 ?? expand((x-3)*(x**2+4*x-2))==x**3+x**2-14*x+6
 (b) [2] Simplify $(2x^4 - x^2 + 6) - (x^4 + 3x^3 - x^2)$.
+~plan Subtracting a polynomial means subtracting every one of its terms.
 >> $2x^4 - x^2 + 6 - x^4 - 3x^3 + x^2$ || Change the sign of every term in the second bracket. || M1
+~rule Distributive property | the factor is $-1$
 >> $= x^4 - 3x^3 + 6$ || Combine $2x^4 - x^4$. The $x^2$ terms cancel. || A1
+~rule Like terms | $-x^2 + x^2 = 0$
+~check Adding the second bracket back to the answer returns $2x^4 - x^2 + 6$.
 = $x^4 - 3x^3 + 6$
 ?? expand((2*x**4-x**2+6)-(x**4+3*x**3-x**2))==x**4-3*x**3+6
 @@frq On-level | Two operations
 Let $P(x) = 2x^2 - x + 3$ and $Q(x) = x^2 + 2x - 1$.
 (a) [3] Find $P(x) \cdot Q(x)$.
+~plan Three terms times three terms gives nine products. Keep them in order.
 >> $(2x^2 - x + 3)(x^2 + 2x - 1)$ || Write the product, then multiply the second bracket by each term of the first. || M1
 >> $= 2x^4 + 4x^3 - 2x^2 - x^3 - 2x^2 + x + 3x^2 + 6x - 3$ || Write all $9$ products. || A1
+~rule Distributive property | each of three terms times the whole second bracket
 >> $= 2x^4 + 3x^3 - x^2 + 7x - 3$ || Combine like terms: $4 - 1 = 3$, $\; -2 - 2 + 3 = -1$ and $1 + 6 = 7$. || A1
+~rule Like terms | collect each power
 >> [[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]
+~check At $x = 1$ the factors are $4$ and $2$, and the answer gives $8$.
 = $2x^4 + 3x^3 - x^2 + 7x - 3$
 ?? expand((2*x**2-x+3)*(x**2+2*x-1))==2*x**4+3*x**3-x**2+7*x-3
 (b) [3] Find $[Q(x)]^2 - P(x)$.
->> $(x^2 + 2x - 1)(x^2 + 2x - 1) = x^4 + 2x^3 - x^2 + 2x^3 + 4x^2 - 2x - x^2 - 2x + 1$ || To square $Q$, multiply it by itself. || M1
->> $[Q(x)]^2 = x^4 + 4x^3 + 2x^2 - 4x + 1$ || Combine like terms. || A1
+~plan Square $Q$ first, then subtract every term of $P$.
+>> $[Q(x)]^2 = (x^2 + 2x - 1)(x^2 + 2x - 1)$ || To square $Q$, multiply it by itself. || M1
+>> $= x^4 + 4x^3 + 2x^2 - 4x + 1$ || Write the nine products and combine like terms. || A1
+~rule Distributive property | each term of one copy times the other copy
 >> $x^4 + 4x^3 + 2x^2 - 4x + 1 - 2x^2 + x - 3 = x^4 + 4x^3 - 3x - 2$ || Subtract every term of $P$, then combine. || A1
+~rule Like terms | $2x^2 - 2x^2 = 0$
+~check At $x = 1$, $Q = 2$ and $P = 4$, so both sides give $0$.
 = $x^4 + 4x^3 - 3x - 2$
 ?? expand((x**2+2*x-1)**2-(2*x**2-x+3))==x**4+4*x**3-3*x-2
 @@frq Advanced | An open box
@@ -159,21 +234,33 @@ Squares of side $x$ cm are cut from the corners of a $30$ cm by $20$ cm card. Th
 [[geo auto 290 210 | poly 4,0 26,0 26,4 30,4 30,16 26,16 26,20 4,20 4,16 0,16 0,4 4,4 | dash 4,4 26,4 | dash 26,4 26,16 | dash 26,16 4,16 | dash 4,16 4,4 | dash 0,0 4,0 | dash 0,0 0,4 | dash 26,20 30,20 | dash 30,20 30,16 | dash 26,0 30,0 | dash 30,0 30,4 | dash 0,20 4,20 | dash 0,20 0,16 | side 30,-2.4 0,-2.4 30 cm | dim 0,-2.4 30,-2.4 | side 32.4,20 32.4,0 20 cm | dim 32.4,0 32.4,20 | side 0,16 0,20 x]]
 
 (a) [3] Write the volume $V(x)$ in standard form.
->> $V = $ length $\times$ width $\times$ height $= x(30 - 2x)(20 - 2x)$ || A square is cut from both ends of each side, so each length loses $2x$. The height is $x$. || M1
->> $(30 - 2x)(20 - 2x) = 600 - 60x - 40x + 4x^2 = 600 - 100x + 4x^2$ || Expand the area of the base. || A1
+~plan Find the length, width and height of the folded box in terms of $x$.
+>> $V = x(30 - 2x)(20 - 2x)$ || A square is cut from both ends of each side, so each length loses $2x$. The height is $x$. || M1
+~rule Box volume | the sides are $30 - 2x$ and $20 - 2x$, the height $x$
+>> $(30 - 2x)(20 - 2x) = 600 - 100x + 4x^2$ || Expand the area of the base. || A1
+~rule Distributive property | four products, two of them alike
 >> $V(x) = 4x^3 - 100x^2 + 600x$ || Multiply by $x$, and write the powers in order. || A1
+~rule Standard form | greatest power first
 >> [[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]] || The open box after folding.
+~check At $x = 5$ the box is $20$ by $10$ by $5$, which is $1000$, and the polynomial agrees.
 = $V(x) = 4x^3 - 100x^2 + 600x$
 ?? expand(x*(30-2*x)*(20-2*x))==4*x**3-100*x**2+600*x
 (b) [2] Write the area of card that remains as a polynomial.
->> $30 \times 20 - 4 \times x^2$ || Subtract the four squares from the area of the card. || M1
+~plan Start with the whole card and take away what is cut off.
+>> $30 \times 20 - 4x^2$ || Subtract the four squares from the area of the card. || M1
+~rule Area of a rectangle | the card is $30$ by $20$, each corner $x$ by $x$
 >> $600 - 4x^2$ || Multiply. || A1
+~check With $x = 0$ nothing is cut, and the whole $600$ cm² remains.
 = $600 - 4x^2$
 ?? 30*20==600
 (c) [2] State the domain of $V$ in this context.
+~plan A real box needs every length to be positive.
 >> $x > 0$, $\; 30 - 2x > 0$ and $20 - 2x > 0$ || Every length of the box must be positive. || M1
+~rule Domain and range | the inputs that give a box
 >> $x < 15$ and $x < 10$, so $0 < x < 10$ || All conditions must be true, so the smaller limit is the one that counts. || A1
+~rule Compound inequality | $x > 0$ and $x < 10$
 >> [[plot 0 12 0 1200 | fn x(30-2x)(20-2x) ; 0 10 | xl x (cm) | yl volume (cm³)]]
+~check At $x = 10$ the width $20 - 2x$ becomes $0$, so the box has no volume there.
 = $0 < x < 10$
 ?? solve(20-2*x,x)==[10]
 
@@ -182,87 +269,129 @@ Expand $(a + b)^n$ with the numbers in Pascal's triangle.
 @@mcq Definition
 Which row of Pascal's triangle gives the coefficients of $(a + b)^4$?
 * $1, 4, 6, 4, 1$ :: The second number matches the power, and there are $5$ terms.
-- $1, 3, 3, 1$ :: These are for $(a + b)^3$.
-- $1, 5, 10, 10, 5, 1$ :: These are for $(a + b)^5$.
-- $1, 4, 4, 1$ :: Each inner number is the sum of the two above it: $3 + 3 = 6$.
+- $1, 3, 3, 1$ :: These are for $(a + b)^3$. ::: Used the row for the power $3$, forgetting that rows are counted from $0$.
+- $1, 5, 10, 10, 5, 1$ :: These are for $(a + b)^5$. ::: Went one row too far.
+- $1, 4, 4, 1$ :: Each inner number is the sum of the two above it: $3 + 3 = 6$. ::: Copied the second number inward instead of adding the two above.
+~plan Each row is built from the one above. The power $4$ needs the row whose second number is $4$.
 >> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]] || Each number is the sum of the two above it. The outlined row belongs to the power 4.
->> $n = 3$: $\; 1, 3, 3, 1$ || Start from a row you know.
+>> Power $3$: $1, 3, 3, 1$ || Start from a row you know.
 >> $1, \; 1 + 3, \; 3 + 3, \; 3 + 1, \; 1$ || Each number is the sum of the two above it.
+~rule Pascal's triangle | row $3$ builds row $4$
 >> $1, 4, 6, 4, 1$ || There are $5$ terms in $(a + b)^4$, and the second number is $4$.
+~rule Binomial pattern | $n = 4$ gives $5$ terms
+~check The row adds to $16$, which is $(1 + 1)^4$.
 @@mcq Common mistake
 What is the $x^3$ term of $(2x + 1)^4$?
 * $32x^3$ :: $4(2x)^3(1) = 4 \cdot 8x^3$.
-- $8x^3$ :: The $2$ is raised to the power $3$ as well.
-- $4x^3$ :: The coefficient $2$ was left out.
-- $64x^3$ :: $(2x)^3 = 8x^3$. The fourth power of $2$ belongs to the $x^4$ term.
->> $n = 4$: $\; 1, 4, 6, 4, 1$ || The $x^3$ term is the second term, so its coefficient is $4$.
+- $8x^3$ :: The $2$ is raised to the power $3$ as well. ::: Did not raise the $2$ to the power.
+- $4x^3$ :: The coefficient $2$ was left out. ::: Forgot the $2$ altogether.
+- $64x^3$ :: $(2x)^3 = 8x^3$. The fourth power of $2$ belongs to the $x^4$ term. ::: Raised $2$ to the fourth power in a cubic term.
+~plan The $x^3$ term is the second one. Use its coefficient, and raise all of $2x$ to the power.
+>> Power $4$: $1, 4, 6, 4, 1$ || The $x^3$ term is the second term, so its coefficient is $4$.
+~rule Pascal's triangle | the row for the power $4$
 >> $4 \cdot (2x)^3 \cdot 1^1$ || The power applies to the whole of $2x$.
+~rule Binomial pattern | $a = 2x$, $b = 1$
 >> $= 4 \cdot 8x^3 = 32x^3$ || Use $2^3 = 8$.
+~rule Power of a product | $(2x)^3 = 2^3 x^3$
+~check Squaring $(2x + 1)^2 = 4x^2 + 4x + 1$ gives $16x^3 + 16x^3$ as its cube terms.
 ?? Poly((2*x+1)**4,x).coeff_monomial(x**3)==32
 @@mcq Key idea
 How do the signs behave in the expansion of $(x - 3)^5$?
 * They alternate, starting with $+$ :: Odd powers of $-3$ are negative and even powers are positive.
-- They are all negative :: Even powers of $-3$ are positive.
-- Only the last term is negative :: Every odd power of $-3$ makes a negative term.
-- They alternate, starting with $-$ :: The first term, $x^5$, has no factor of $-3$.
+- They are all negative :: Even powers of $-3$ are positive. ::: Thought that one minus sign makes every term negative.
+- Only the last term is negative :: Every odd power of $-3$ makes a negative term. ::: Gave the minus sign only to the final term.
+- They alternate, starting with $-$ :: The first term, $x^5$, has no factor of $-3$. ::: Started the pattern with the power $1$ of $-3$ instead of the power $0$.
+~plan Treat the minus sign as part of the second number, then watch its powers.
 >> $(x - 3)^5 = \big(x + (-3)\big)^5$ || Write it as a sum, so $b = -3$.
 >> $x^5 + 5x^4(-3) + 10x^3(-3)^2 + 10x^2(-3)^3 + \cdots$ || Powers of $-3$ go up one at a time.
+~rule Binomial pattern | $a = x$, $b = -3$
 >> $x^5 - 15x^4 + 90x^3 - 270x^2 + \cdots$ || Odd powers of $-3$ are negative and even powers are positive.
+~rule Sign of a power | the powers $1$ and $3$ give minus signs
+~check At $x = 0$ the value is $(-3)^5 = -243$, so the last term is negative, as the pattern says.
 @@mcq Conclusion
 What is the sum of the coefficients in the expansion of $(3x - 1)^6$?
 * $64$ :: Substitute $x = 1$: $(3 - 1)^6 = 2^6$.
-- $729$ :: This is the leading coefficient, $3^6$.
-- $0$ :: This would need the bracket to be $0$ when $x = 1$.
-- $4096$ :: This is $(3 + 1)^6$, which ignores the signs.
->> $(3x - 1)^6 = c_6x^6 + c_5x^5 + \cdots + c_0$ || Name the coefficients.
->> $x = 1$ gives $c_6 + c_5 + \cdots + c_0$ || Every power of $1$ is $1$, so only the coefficients are left.
+- $729$ :: This is the leading coefficient, $3^6$. ::: Gave the coefficient of $x^6$ only.
+- $0$ :: This would need the bracket to be $0$ when $x = 1$. ::: Substituted a value that makes the bracket zero.
+- $4096$ :: This is $(3 + 1)^6$, which ignores the signs. ::: Added $3$ and $1$, losing the minus sign.
+~plan The sum of the coefficients is the value at $x = 1$. No expanding is needed.
+>> Put $x = 1$ into the expansion || Every power of $1$ is $1$, so only the coefficients are left.
+~rule Sum of the coefficients | the expansion of $(3x - 1)^6$
 >> $(3 \cdot 1 - 1)^6 = 2^6 = 64$ || Substitute $x = 1$ into the left side.
+~check For the smaller power $(3x - 1)^2 = 9x^2 - 6x + 1$, the sum $4$ is $2^2$.
 ?? sum(Poly((3*x-1)**6,x).all_coeffs())==64
 @@frq Basic | Expand
 (a) [3] Expand $(x + 2)^4$.
+~plan Take the coefficients from the row for the power $4$, with $x$ falling and $2$ rising.
 >> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]] || The outlined row gives the coefficients for the power 4.
->> $n = 4$: $\; 1, 4, 6, 4, 1$ || Write the row of Pascal's triangle. || M1
+>> Power $4$: $1, 4, 6, 4, 1$ || Write the row of Pascal's triangle. || M1
+~rule Pascal's triangle | row $4$
 >> $x^4 + 4x^3(2) + 6x^2(2)^2 + 4x(2)^3 + 2^4$ || Powers of $x$ go down as powers of $2$ go up. || A1
+~rule Binomial pattern | $a = x$, $b = 2$
 >> $x^4 + 8x^3 + 24x^2 + 32x + 16$ || Work out each coefficient, such as $6 \times 4 = 24$. || A1
+~check At $x = 1$ the answer adds to $81$, which is $3^4$.
 = $x^4 + 8x^3 + 24x^2 + 32x + 16$
 ?? expand((x+2)**4)==x**4+8*x**3+24*x**2+32*x+16
 (b) [3] Expand $(1 - x)^5$.
+~plan Use the row for the power $5$, and keep the sign with $x$.
 >> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -4.7,-5.42 4.7,-5.42 4.7,-4.55 -4.7,-4.55]] || The outlined row gives the coefficients for the power 5.
->> $n = 5$: $\; 1, 5, 10, 10, 5, 1$ || Write the row of Pascal's triangle, with $a = 1$ and $b = -x$. || M1
+>> Power $5$: $1, 5, 10, 10, 5, 1$ || Write the row of Pascal's triangle, with $a = 1$ and $b = -x$. || M1
+~rule Pascal's triangle | row $5$
 >> $1 + 5(-x) + 10(-x)^2 + 10(-x)^3 + 5(-x)^4 + (-x)^5$ || Every power of $1$ is $1$, so only the powers of $-x$ appear. || A1
+~rule Binomial pattern | $a = 1$, $b = -x$
 >> $1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$ || Odd powers of $-x$ are negative. || A1
+~rule Sign of a power | the powers $1$, $3$ and $5$
+~check At $x = 1$ the bracket is $0$, and $1 - 5 + 10 - 10 + 5 - 1 = 0$.
 = $1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$
 ?? expand((1-x)**5)==1-5*x+10*x**2-10*x**3+5*x**4-x**5
 @@frq On-level | Coefficients
 (a) [3] Expand $(3x - 2)^3$.
+~plan Use the row for a cube, with the whole of $3x$ as the first number.
 >> [[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.1,-3.42 3.1,-3.42 3.1,-2.55 -3.1,-2.55]] || The outlined row gives the coefficients for the power 3.
 >> $(3x)^3 + 3(3x)^2(-2) + 3(3x)(-2)^2 + (-2)^3$ || Use the row $1, 3, 3, 1$ with $a = 3x$ and $b = -2$. || M1
+~rule Cube of a binomial | $a = 3x$, $b = -2$
 >> $= 27x^3 + 3(9x^2)(-2) + 3(3x)(4) - 8$ || Raise the whole of $3x$ to each power. || A1
+~rule Power of a product | $(3x)^2 = 9x^2$
 >> $= 27x^3 - 54x^2 + 36x - 8$ || Multiply the numbers in each term. || A1
+~check At $x = 1$ the bracket is $1$, and $27 - 54 + 36 - 8 = 1$.
 = $27x^3 - 54x^2 + 36x - 8$
 ?? expand((3*x-2)**3)==27*x**3-54*x**2+36*x-8
 (b) [3] Find the coefficient of $x^2$ in $(x + 1)(3x - 2)^3$.
+~plan Only two products give $x^2$. Find those instead of expanding everything.
 >> $(x + 1)(27x^3 - 54x^2 + 36x - 8)$ || Use the expansion from part (a). || M1
 >> $x \cdot 36x = 36x^2$ and $1 \cdot (-54x^2) = -54x^2$ || Find only the products that make $x^2$. || A1
+~rule Distributive property | $x$ and $1$ each multiply the cubic
 >> $36 - 54 = -18$ || Add the coefficients. || A1
+~rule Like terms | two $x^2$ terms
+~check Another route: the whole product is $27x^4 - 27x^3 - 18x^2 + 28x - 8$.
 = $-18$
 ?? Poly((x+1)*(3*x-2)**3,x).coeff_monomial(x**2)==-18
 @@frq Advanced | Find the constant
 In the expansion of $(1 + ax)^5$, the coefficient of $x^2$ is $90$, and $a > 0$.
 (a) [3] Find $a$.
->> $n = 5$: $\; 1, 5, 10, 10, 5, 1$, so the $x^2$ term is $10(1)^3(ax)^2 = 10a^2x^2$ || Square the whole of $ax$. || M1
+~plan Write the $x^2$ term with $a$ in it, then match it to $90$.
+>> The $x^2$ term is $10(1)^3(ax)^2 = 10a^2x^2$ || Row $5$ is $1, 5, 10, 10, 5, 1$. Square the whole of $ax$. || M1
+~rule Binomial pattern | the third term, with $b = ax$
 >> $10a^2 = 90$, so $a^2 = 9$ || Set the coefficient equal to $90$, then divide by $10$. || A1
 >> $a = 3$ || Reject $a = -3$, because $a > 0$. || A1
+~rule Square roots of a number | $a^2 = 9$
+~check With $a = 3$ the third term is $10 \times 9x^2$, the required $90x^2$.
 = $a = 3$
 ?? Poly((1+3*x)**5,x).coeff_monomial(x**2)==90
 (b) [2] Find the sum of all the coefficients.
->> $(1 + 3 \cdot 1)^5$ || Substitute $x = 1$. Every power of $x$ becomes $1$, which leaves the sum of the coefficients. || M1
+~plan Set $x = 1$, so that every power disappears.
+>> $(1 + 3 \cdot 1)^5$ || Substitute $x = 1$, with $a = 3$ from part (a). || M1
+~rule Sum of the coefficients | the bracket is $1 + 3x$
 >> $= 4^5 = 1024$ || Work out the power. || A1
+~check Adding the terms one by one gives $1 + 15 + 90 + 270 + 405 + 243 = 1024$.
 = $1024$
 ?? sum(Poly((1+3*x)**5,x).all_coeffs())==1024
 (c) [2] Use the first three terms with $x = 0.01$ to estimate $1.03^5$.
+~plan Write $1.03$ as $1 + 3x$. The later terms are tiny, so three are enough.
 >> $(1 + 3x)^5 \approx 1 + 5(3x) + 10(3x)^2 = 1 + 15x + 90x^2$ || Write the first three terms. || M1
->> $1.03^5 \approx 1 + 15(0.01) + 90(0.01)^2 = 1 + 0.15 + 0.009 = 1.159$ || $1.03 = 1 + 3(0.01)$, so substitute $x = 0.01$. || A1
+~rule Binomial pattern | $a = 1$, $b = 3x$
+>> $1.03^5 \approx 1 + 0.15 + 0.009 = 1.159$ || Since $1.03 = 1 + 3(0.01)$, substitute $x = 0.01$. || A1
+~check A calculator gives $1.15927\ldots$, so the estimate is very close.
 = $1.159$
 ?? abs(1.03**5-1.159)<0.001
 

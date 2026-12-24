@@ -23,7 +23,8 @@ window.UNITS.a2={
       {
        "t": "$x^3 + \\dfrac{4}{x}$",
        "fb": "$\\tfrac4x = 4x^{-1}$ has a negative exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Missed that dividing by the variable gives the exponent $-1$."
       },
       {
        "t": "$\\tfrac12 x^4 - \\sqrt3\\,x + 7$",
@@ -33,22 +34,46 @@ window.UNITS.a2={
       {
        "t": "$5\\sqrt{x} - 2$",
        "fb": "$\\sqrt{x} = x^{1/2}$ has a fractional exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Did not see that a square root is the exponent $\\tfrac12$."
       },
       {
        "t": "$3^x + x^2$",
        "fb": "The variable is in an exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Read a power with $x$ upstairs as a power of $x$."
       }
      ],
      "sol": [
       {
+       "p": "A polynomial only allows the exponents $0$, $1$, $2$ and so on. Check the exponents in each option."
+      },
+      {
        "w": "$\\tfrac12 x^4 - \\sqrt3\\,x^1 + 7x^0$",
-       "r": "Write the exponent of every term. They are $4$, $1$ and $0$."
+       "r": "Write the exponent of every term. They are $4$, $1$ and $0$.",
+       "rules": [
+        [
+         "Power of one",
+         "$a^1 = a$",
+         "$x = x^1$"
+        ]
+       ],
+       "y": "An exponent counts the factors of the base, so $a^1$ is just one factor of $a$."
       },
       {
        "w": "Every exponent is $0, 1, 2, \\ldots$",
-       "r": "This is the test for a polynomial. The coefficients can be any real numbers."
+       "r": "The numbers $\\tfrac12$ and $\\sqrt3$ are only coefficients, so this is a polynomial.",
+       "rules": [
+        [
+         "Polynomial",
+         "every exponent on a variable is a whole number $0$, $1$, $2$, and so on",
+         "the exponents are $4$, $1$ and $0$"
+        ]
+       ],
+       "y": "A whole number exponent only asks you to multiply the variable by itself, never to divide by it or take a root."
+      },
+      {
+       "k": "Every input, including $0$ and negative numbers, can be put into it, as for any polynomial."
       }
      ],
      "marks": 1
@@ -62,7 +87,8 @@ window.UNITS.a2={
       {
        "t": "As $x \\to \\infty$, $f(x) \\to \\infty$. As $x \\to -\\infty$, $f(x) \\to -\\infty$",
        "fb": "This is for a positive leading coefficient.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the minus sign in front of the leading term."
       },
       {
        "t": "As $x \\to \\infty$, $f(x) \\to -\\infty$. As $x \\to -\\infty$, $f(x) \\to \\infty$",
@@ -72,22 +98,35 @@ window.UNITS.a2={
       {
        "t": "As $x \\to \\pm\\infty$, $f(x) \\to -\\infty$",
        "fb": "Both ends match only when the degree is even.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the odd degree as if it were even."
       },
       {
        "t": "As $x \\to \\pm\\infty$, $f(x) \\to \\infty$",
        "fb": "The degree is $5$, not $4$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the exponent from the second term instead of the first."
       }
      ],
      "sol": [
+      {
+       "p": "Far from $0$ only the leading term matters. Find its degree and its sign."
+      },
       {
        "f": "[[plot -3 6 -400 900 | fn -2x^5+9x^4-1]]",
        "c": "The graph falls on the right and rises on the left."
       },
       {
        "w": "$-2x^5$ controls both ends",
-       "r": "Far from $0$, the highest power is much larger than the other terms."
+       "r": "Far from $0$, the highest power is much larger than the other terms.",
+       "rules": [
+        [
+         "Leading term",
+         "for large $|x|$, a polynomial behaves like its leading term",
+         "it is $-2x^5$"
+        ]
+       ],
+       "y": "At $x = 100$, $x^3$ is $1\\,000\\,000$ while $5x^2$ is only $50\\,000$. The gap keeps growing."
       },
       {
        "w": "$x \\to \\infty$: $\\; x^5 \\to \\infty$, so $-2x^5 \\to -\\infty$",
@@ -95,7 +134,18 @@ window.UNITS.a2={
       },
       {
        "w": "$x \\to -\\infty$: $\\; x^5 \\to -\\infty$, so $-2x^5 \\to \\infty$",
-       "r": "Check the left end. An odd power of a negative number is negative."
+       "r": "Check the left end. An odd power of a negative number is negative.",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "the exponent $5$ is odd"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "k": "Test two inputs far out: $f(10) = -110\\,001$ and $f(-10) = 289\\,999$."
       }
      ],
      "marks": 1
@@ -114,35 +164,68 @@ window.UNITS.a2={
       {
        "t": "Degree $3$, leading coefficient $-2$",
        "fb": "The $2x$ is squared, which gives $4x^2$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the $x$ but not the $2$."
       },
       {
        "t": "Degree $3$, leading coefficient $4$",
        "fb": "The first factor contributes $-x$.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the minus sign on the $x$ in $3 - x$."
       },
       {
        "t": "Degree $2$, leading coefficient $4$",
        "fb": "The first factor adds one more $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Counted the degree of the squared bracket only."
       }
      ],
      "sol": [
+      {
+       "p": "Only the leading term of each factor is needed. Multiply those."
+      },
       {
        "f": "[[plot -3 4 -30 30 | fn (3-x)(2x+1)^2 | pt 3,0 ne 3 | pt -0.5,0 s −½]]",
        "c": "The shape matches a cubic with a negative leading coefficient."
       },
       {
        "w": "$(3 - x)$ has leading term $-x$, and $(2x + 1)^2$ has leading term $(2x)^2 = 4x^2$",
-       "r": "Find the leading term of each factor."
+       "r": "Find the leading term of each factor.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$(2x)^2 = 2^2 x^2$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
       },
       {
        "w": "$(-x)(4x^2) = -4x^3$",
-       "r": "Multiply them. The other products have lower powers."
+       "r": "Multiply them. The other products have lower powers.",
+       "rules": [
+        [
+         "Degree of a product",
+         "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+         "$1 + 2 = 3$"
+        ]
+       ],
+       "y": "The highest power of the product comes from multiplying the highest power of each factor."
       },
       {
        "w": "Degree $3$, leading coefficient $-4$",
-       "r": "Read the exponent and the coefficient."
+       "r": "Read the exponent and the coefficient.",
+       "rules": [
+        [
+         "Leading coefficient",
+         "in standard form, the number in front of the first term, with its sign",
+         "the first term is $-4x^3$"
+        ]
+       ],
+       "y": "The first term is the one with the greatest degree, however the terms were first written."
+      },
+      {
+       "k": "For a large input such as $x = 100$, $g(x)$ is close to $-4$ million, which matches $-4x^3$."
       }
      ],
      "marks": 1
@@ -161,31 +244,48 @@ window.UNITS.a2={
       {
        "t": "$f(x)$ is never negative",
        "fb": "The graph can go below the axis in the middle.",
-       "ok": false
+       "ok": false,
+       "y": "Confused \"goes up at both ends\" with \"stays above the axis\"."
       },
       {
        "t": "The degree is $2$",
        "fb": "Degree $4$, $6$ and so on can also go up at both ends.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that only a parabola has two matching ends."
       },
       {
        "t": "The constant term is positive",
        "fb": "The constant term gives only the $y$-intercept.",
-       "ok": false
+       "ok": false,
+       "y": "Linked the constant term with the ends, but it only moves the graph up or down."
       }
      ],
      "sol": [
+      {
+       "p": "Both ends doing the same thing tells you about the degree, and \"up\" tells you about the sign."
+      },
       {
        "f": "[[plot -4 4 -6 10 | fn 0.4x^4-3x^2+0.5x+1]]",
        "c": "An example. Both ends go up, but part of the graph is below the x-axis."
       },
       {
        "w": "Both ends go the same way, so the degree is even",
-       "r": "Even powers are positive for positive and negative $x$. Compare $y = x^2$ and $y = x^4$."
+       "r": "Even powers are positive for positive and negative $x$. Compare $y = x^2$ and $y = x^4$.",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "the two ends match"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
       },
       {
        "w": "Both ends go up, so the leading coefficient is positive",
        "r": "A negative coefficient would turn both ends down."
+      },
+      {
+       "k": "The graph of $y = x^2 - 100$ fits the description, yet it dips far below the axis and has a negative constant."
       }
      ],
      "marks": 1
@@ -203,14 +303,36 @@ window.UNITS.a2={
        "text": "State the degree and the leading coefficient.",
        "sol": [
         {
+         "p": "The terms are out of order. Put the highest power first."
+        },
+        {
          "w": "$f(x) = -3x^4 + x^2 + 4x - 8$",
          "r": "Write the terms in order, from the highest power to the lowest.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Standard form",
+           "terms in order from the greatest power to the least",
+           "the powers are $4$, $2$, $1$, $0$"
+          ]
+         ],
+         "y": "Adding in a different order does not change the value, and this order puts the leading term first."
         },
         {
          "w": "Degree $4$, leading coefficient $-3$",
          "r": "Read the exponent and the coefficient of the first term.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficient",
+           "in standard form, the number in front of the first term, with its sign",
+           "the first term is $-3x^4$"
+          ]
+         ],
+         "y": "The first term is the one with the greatest degree, however the terms were first written."
+        },
+        {
+         "k": "No term in the original order has a higher exponent than the $4$ in $-3x^4$."
         }
        ],
        "ans": "Degree $4$, leading coefficient $-3$"
@@ -221,9 +343,20 @@ window.UNITS.a2={
        "text": "Describe the end behavior.",
        "sol": [
         {
+         "p": "Use only the leading term from part (a)."
+        },
+        {
          "w": "The degree, $4$, is even, so both ends go the same way",
          "r": "The leading term $-3x^4$ controls the ends.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "even degree"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
          "w": "$f(x) \\to -\\infty$ as $x \\to \\infty$ and as $x \\to -\\infty$",
@@ -233,6 +366,9 @@ window.UNITS.a2={
         {
          "f": "[[plot -3 3 -25 5 | fn -3x^4+x^2+4x-8]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 10$ and at $x = -10$ the value of $f$ is close to $-30\\,000$."
         }
        ],
        "ans": "$f(x) \\to -\\infty$ at both ends"
@@ -253,6 +389,9 @@ window.UNITS.a2={
        "text": "Find the degree and the leading term without expanding completely.",
        "sol": [
         {
+         "p": "Expanding is not needed. The highest power comes from the highest power in each factor."
+        },
+        {
          "w": "$(-2) \\cdot x \\cdot x^2$",
          "r": "Multiply the constant by the leading term of each factor. $(x + 4)^2$ has leading term $x^2$.",
          "m": "M1"
@@ -260,7 +399,18 @@ window.UNITS.a2={
         {
          "w": "$-2x^3$, so the degree is $3$",
          "r": "Add the exponents: $1 + 2 = 3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Degree of a product",
+           "degrees add: $x^m \\cdot x^n = x^{m+n}$",
+           "$x^1 \\cdot x^2 = x^3$"
+          ]
+         ],
+         "y": "The highest power of the product comes from multiplying the highest power of each factor."
+        },
+        {
+         "k": "The factors $(x - 1)$ and $(x + 4)^2$ count for one and two copies of $x$."
         }
        ],
        "ans": "Degree $3$, leading term $-2x^3$"
@@ -271,9 +421,20 @@ window.UNITS.a2={
        "text": "Find the $y$-intercept.",
        "sol": [
         {
+         "p": "The graph crosses the vertical axis where the input is $0$."
+        },
+        {
          "w": "$g(0) = -2(0 - 1)(0 + 4)^2 = -2(-1)(16) = 32$",
-         "r": "The $y$-intercept is where $x = 0$.",
-         "m": "A1"
+         "r": "Substitute $x = 0$ into every factor.",
+         "m": "A1",
+         "rules": [
+          [
+           "Intercepts",
+           "on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$",
+           "the $y$-intercept is $g(0)$"
+          ]
+         ],
+         "y": "Every point on an axis has no distance from that axis."
         }
        ],
        "ans": "$32$"
@@ -284,18 +445,40 @@ window.UNITS.a2={
        "text": "Describe the end behavior.",
        "sol": [
         {
+         "p": "The leading term from part (a) decides both ends."
+        },
+        {
          "w": "$x \\to \\infty$: $\\; -2x^3 \\to -\\infty$",
          "r": "Use the leading term. The coefficient is negative, so the right end goes down.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Leading term",
+           "for large $|x|$, a polynomial behaves like its leading term",
+           "it is $-2x^3$"
+          ]
+         ],
+         "y": "At $x = 100$, $x^3$ is $1\\,000\\,000$ while $5x^2$ is only $50\\,000$. The gap keeps growing."
         },
         {
          "w": "$x \\to -\\infty$: $\\; -2x^3 \\to \\infty$",
          "r": "The degree is odd, so the left end goes the opposite way.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "odd degree"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
          "f": "[[plot -6 3 -70 60 | fn -2(x-1)(x+4)^2 | pt 0,32 ne (0, 32) | pt -4,0 s −4 | pt 1,0 ne 1]]",
          "c": ""
+        },
+        {
+         "k": "The sketch passes through $(0, 32)$ and ends low on the right, as found."
         }
        ],
        "ans": "Up on the left, down on the right"
@@ -316,14 +499,36 @@ window.UNITS.a2={
        "text": "For which values of $k$ does the graph go down at both ends?",
        "sol": [
         {
+         "p": "Both ends go down only when the degree is even and the leading coefficient is negative."
+        },
+        {
          "w": "Leading term $(k - 3)x^4$, with $k - 3 < 0$",
          "r": "The degree is even. Both ends go down when the leading coefficient is negative.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "even degree, both ends the same"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
          "w": "$k < 3$",
          "r": "Add $3$ to both sides.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Adding to both sides",
+           "if $a < b$, then $a + c < b + c$, and the same for subtracting",
+           "$3$ is added to $k - 3 < 0$"
+          ]
+         ],
+         "y": "Both sides move the same distance along the number line, so their order stays."
+        },
+        {
+         "k": "With $k = 0$ the leading term is $-3x^4$, which falls at both ends."
         }
        ],
        "ans": "$k < 3$"
@@ -334,14 +539,28 @@ window.UNITS.a2={
        "text": "Find the degree of $h$ when $k = 3$.",
        "sol": [
         {
-         "w": "$h(x) = (3 - 3)x^4 + (3^2 - 9)x^3 + 5x - 1 = 0x^4 + 0x^3 + 5x - 1$",
+         "p": "Put $k = 3$ into every coefficient and see which terms survive."
+        },
+        {
+         "w": "$h(x) = (3 - 3)x^4 + (3^2 - 9)x^3 + 5x - 1$",
          "r": "Substitute $k = 3$ into every coefficient.",
          "m": "M1"
         },
         {
          "w": "$h(x) = 5x - 1$, so the degree is $1$",
-         "r": "The highest power that is left is $x^1$.",
-         "m": "A1"
+         "r": "Both brackets are $0$, so the highest power left is $x^1$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Degree of a polynomial",
+           "the degree of a term is the sum of the exponents of its variables; a polynomial takes the greatest one",
+           "the greatest remaining exponent is $1$"
+          ]
+         ],
+         "y": "The highest degree term grows fastest, so it sets the size of the whole expression."
+        },
+        {
+         "k": "The graph of $5x - 1$ is a straight line, which is degree $1$."
         }
        ],
        "ans": "$1$"
@@ -352,9 +571,20 @@ window.UNITS.a2={
        "text": "For another value of $k$ there is no $x^3$ term, but $h$ still has degree $4$. Find $k$ and describe the end behavior.",
        "sol": [
         {
+         "p": "A missing term has coefficient $0$. Then keep the degree at $4$."
+        },
+        {
          "w": "$k^2 - 9 = 0$, so $k = \\pm 3$",
          "r": "There is no $x^3$ term when its coefficient is $0$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$k^2 = 9$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$k = -3$",
@@ -364,7 +594,18 @@ window.UNITS.a2={
         {
          "w": "$h(x) = -6x^4 + 5x - 1$, so $h(x) \\to -\\infty$ at both ends",
          "r": "Substitute $k = -3$. The degree is even and the leading coefficient is negative.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "even degree with coefficient $-6$"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
+        },
+        {
+         "k": "With $k = -3$ the two brackets are $-6$ and $0$, so only the $x^3$ term disappears."
         }
        ],
        "ans": "$k = -3$, down at both ends"
@@ -397,17 +638,20 @@ window.UNITS.a2={
       {
        "t": "$5$",
        "fb": "This is the degree of the product, not the number of products.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the degree of the answer instead of the number of products."
       },
       {
        "t": "$6$",
        "fb": "The numbers of terms are multiplied, not added.",
-       "ok": false
+       "ok": false,
+       "y": "Added the numbers of terms instead of multiplying them."
       },
       {
        "t": "$3$",
        "fb": "Every term must multiply every term, not only its partner.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied only matching terms, first with first."
       },
       {
        "t": "$9$",
@@ -417,16 +661,38 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "Every term of the first bracket meets every term of the second. A grid shows this."
+      },
+      {
        "f": "[[area x³ x −4 | x² −2x 3 | x⁵ x³ −4x² ; −2x⁴ −2x² 8x ; 3x³ 3x −12]]",
        "c": "There are 3 × 3 = 9 products."
       },
       {
        "w": "$x^2(x^3 + x - 4) - 2x(x^3 + x - 4) + 3(x^3 + x - 4)$",
-       "r": "Each term of the first bracket multiplies the whole second bracket."
+       "r": "Each term of the first bracket multiplies the whole second bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "the second bracket is multiplied three times"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$3 \\times 3 = 9$ products",
-       "r": "There are $3$ brackets with $3$ products in each."
+       "r": "There are $3$ brackets with $3$ products in each.",
+       "rules": [
+        [
+         "Multiplication principle",
+         "$a$ ways, then $b$ ways, gives $a \\times b$ ways",
+         "$3$ choices from one bracket and $3$ from the other"
+        ]
+       ],
+       "y": "Each of the $a$ first choices can be followed by all $b$ second choices."
+      },
+      {
+       "k": "The grid has three rows and three columns, one cell for each product."
       }
      ],
      "marks": 1
@@ -440,7 +706,8 @@ window.UNITS.a2={
       {
        "t": "$-3x^6 + 3x^2 - 1$",
        "fb": "Exponents do not change when you add or subtract.",
-       "ok": false
+       "ok": false,
+       "y": "Added the exponents as if the terms had been multiplied."
       },
       {
        "t": "$-3x^3 + 3x - 1$",
@@ -450,22 +717,46 @@ window.UNITS.a2={
       {
        "t": "$-3x^3 - 7x + 1$",
        "fb": "Only the first sign was changed.",
-       "ok": false
+       "ok": false,
+       "y": "Changed only the sign of the first term inside the bracket."
       },
       {
        "t": "$-3x^3 + 3x + 1$",
        "fb": "The $+1$ is subtracted too.",
-       "ok": false
+       "ok": false,
+       "y": "Left the sign of the last term unchanged."
       }
      ],
      "sol": [
       {
+       "p": "The minus sign belongs to the whole second bracket. Remove the brackets first."
+      },
+      {
        "w": "$x^3 - 2x - 4x^3 + 5x - 1$",
-       "r": "The minus sign changes the sign of every term in the second bracket."
+       "r": "The minus sign changes the sign of every term in the second bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "multiply the second bracket by $-1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$(1 - 4)x^3 + (-2 + 5)x - 1 = -3x^3 + 3x - 1$",
-       "r": "Combine like terms."
+       "r": "Combine like terms.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$x^3$ with $x^3$ and $x$ with $x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 1$ the brackets are $-1$ and $0$, and $-3 + 3 - 1$ is also $-1$."
       }
      ],
      "marks": 1
@@ -479,7 +770,8 @@ window.UNITS.a2={
       {
        "t": "It depends on the coefficients",
        "fb": "The product of two nonzero leading coefficients is never $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that the leading terms could cancel in a product."
       },
       {
        "t": "$7$",
@@ -489,22 +781,38 @@ window.UNITS.a2={
       {
        "t": "$4$",
        "fb": "This is the degree of $P + Q$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the larger degree, which is the rule for a sum."
       },
       {
        "t": "$12$",
        "fb": "Exponents add when you multiply powers.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the degrees instead of adding them."
       }
      ],
      "sol": [
       {
-       "w": "$P(x) = ax^3 + \\cdots$ and $Q(x) = bx^4 + \\cdots$",
-       "r": "Write the leading terms, with $a \\ne 0$ and $b \\ne 0$."
+       "p": "The highest power of the product comes from the two leading terms."
       },
       {
-       "w": "$ax^3 \\cdot bx^4 = abx^{3 + 4} = abx^7$",
-       "r": "Exponents add when you multiply. No other product has a power this high."
+       "w": "$P(x) = ax^3 + \\cdots$ and $Q(x) = bx^4 + \\cdots$",
+       "r": "Let $a$ and $b$ be the two leading coefficients, neither of them $0$."
+      },
+      {
+       "w": "$ax^3 \\cdot bx^4 = abx^7$",
+       "r": "Exponents add when you multiply. No other product has a power this high.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$x^3 \\cdot x^4 = x^{3 + 4}$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "A small case agrees: $x^3$ times $x^4$ is seven factors of $x$."
       }
      ],
      "marks": 1
@@ -518,12 +826,14 @@ window.UNITS.a2={
       {
        "t": "$2$",
        "fb": "$k + 2$ must be $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Made a sign error when solving $k + 2 = 0$."
       },
       {
        "t": "$\\tfrac52$",
        "fb": "This removes the $x$ term, $(2k - 5)x$.",
-       "ok": false
+       "ok": false,
+       "y": "Set the coefficient of $x$ to zero instead."
       },
       {
        "t": "$-2$",
@@ -533,25 +843,48 @@ window.UNITS.a2={
       {
        "t": "$0$",
        "fb": "The factor $2$ also makes an $x^2$ term.",
-       "ok": false
+       "ok": false,
+       "y": "Counted only the product $x \\cdot kx$."
       }
      ],
      "sol": [
+      {
+       "p": "You do not need the whole expansion. Collect only the products that give $x^2$."
+      },
       {
        "f": "[[area x² kx −5 | x 2 | x³ kx² −5x ; 2x² 2kx −10]]",
        "c": "The x² parts are kx² and 2x²."
       },
       {
        "w": "$x \\cdot kx = kx^2$ and $2 \\cdot x^2 = 2x^2$",
-       "r": "Find only the products that make $x^2$."
+       "r": "Find only the products that make $x^2$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of $x + 2$ times the trinomial"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$(k + 2)x^2$",
-       "r": "Combine them."
+       "r": "Combine them.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$p = k$, $q = 2$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
        "w": "$k + 2 = 0$, so $k = -2$",
        "r": "There is no $x^2$ term when its coefficient is $0$."
+      },
+      {
+       "k": "With $k = -2$ the full product is $x^3 - 9x - 10$, with no square term."
       }
      ],
      "marks": 1
@@ -569,9 +902,20 @@ window.UNITS.a2={
        "text": "Expand and simplify $(x - 3)(x^2 + 4x - 2)$.",
        "sol": [
         {
+         "p": "Multiply the trinomial by $x$, then by $-3$, and combine."
+        },
+        {
          "w": "$x(x^2 + 4x - 2) - 3(x^2 + 4x - 2)$",
          "r": "Multiply the second bracket by each term of the first.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "the trinomial is shared by $x$ and $-3$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= x^3 + 4x^2 - 2x - 3x^2 - 12x + 6$",
@@ -581,11 +925,22 @@ window.UNITS.a2={
         {
          "w": "$= x^3 + x^2 - 14x + 6$",
          "r": "Combine $4x^2 - 3x^2$ and $-2x - 12x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$4x^2$ with $-3x^2$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "f": "[[area x² 4x −2 | x −3 | x³ 4x² −2x ; −3x² −12x 6]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 3$ the factor $x - 3$ is $0$, and $27 + 9 - 42 + 6 = 0$."
         }
        ],
        "ans": "$x^3 + x^2 - 14x + 6$"
@@ -596,14 +951,36 @@ window.UNITS.a2={
        "text": "Simplify $(2x^4 - x^2 + 6) - (x^4 + 3x^3 - x^2)$.",
        "sol": [
         {
+         "p": "Subtracting a polynomial means subtracting every one of its terms."
+        },
+        {
          "w": "$2x^4 - x^2 + 6 - x^4 - 3x^3 + x^2$",
          "r": "Change the sign of every term in the second bracket.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "the factor is $-1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= x^4 - 3x^3 + 6$",
          "r": "Combine $2x^4 - x^4$. The $x^2$ terms cancel.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$-x^2 + x^2 = 0$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "Adding the second bracket back to the answer returns $2x^4 - x^2 + 6$."
         }
        ],
        "ans": "$x^4 - 3x^3 + 6$"
@@ -624,6 +1001,9 @@ window.UNITS.a2={
        "text": "Find $P(x) \\cdot Q(x)$.",
        "sol": [
         {
+         "p": "Three terms times three terms gives nine products. Keep them in order."
+        },
+        {
          "w": "$(2x^2 - x + 3)(x^2 + 2x - 1)$",
          "r": "Write the product, then multiply the second bracket by each term of the first.",
          "m": "M1"
@@ -631,16 +1011,35 @@ window.UNITS.a2={
         {
          "w": "$= 2x^4 + 4x^3 - 2x^2 - x^3 - 2x^2 + x + 3x^2 + 6x - 3$",
          "r": "Write all $9$ products.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each of three terms times the whole second bracket"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$= 2x^4 + 3x^3 - x^2 + 7x - 3$",
          "r": "Combine like terms: $4 - 1 = 3$, $\\; -2 - 2 + 3 = -1$ and $1 + 6 = 7$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "collect each power"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "f": "[[area x² 2x −1 | 2x² −x 3 | 2x⁴ 4x³ −2x² ; −x³ −2x² x ; 3x² 6x −3]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 1$ the factors are $4$ and $2$, and the answer gives $8$."
         }
        ],
        "ans": "$2x^4 + 3x^3 - x^2 + 7x - 3$"
@@ -651,19 +1050,41 @@ window.UNITS.a2={
        "text": "Find $[Q(x)]^2 - P(x)$.",
        "sol": [
         {
-         "w": "$(x^2 + 2x - 1)(x^2 + 2x - 1) = x^4 + 2x^3 - x^2 + 2x^3 + 4x^2 - 2x - x^2 - 2x + 1$",
+         "p": "Square $Q$ first, then subtract every term of $P$."
+        },
+        {
+         "w": "$[Q(x)]^2 = (x^2 + 2x - 1)(x^2 + 2x - 1)$",
          "r": "To square $Q$, multiply it by itself.",
          "m": "M1"
         },
         {
-         "w": "$[Q(x)]^2 = x^4 + 4x^3 + 2x^2 - 4x + 1$",
-         "r": "Combine like terms.",
-         "m": "A1"
+         "w": "$= x^4 + 4x^3 + 2x^2 - 4x + 1$",
+         "r": "Write the nine products and combine like terms.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each term of one copy times the other copy"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x^4 + 4x^3 + 2x^2 - 4x + 1 - 2x^2 + x - 3 = x^4 + 4x^3 - 3x - 2$",
          "r": "Subtract every term of $P$, then combine.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$2x^2 - 2x^2 = 0$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "At $x = 1$, $Q = 2$ and $P = 4$, so both sides give $0$."
         }
        ],
        "ans": "$x^4 + 4x^3 - 3x - 2$"
@@ -684,23 +1105,53 @@ window.UNITS.a2={
        "text": "Write the volume $V(x)$ in standard form.",
        "sol": [
         {
-         "w": "$V = $ length $\\times$ width $\\times$ height $= x(30 - 2x)(20 - 2x)$",
-         "r": "A square is cut from both ends of each side, so each length loses $2x$. The height is $x$.",
-         "m": "M1"
+         "p": "Find the length, width and height of the folded box in terms of $x$."
         },
         {
-         "w": "$(30 - 2x)(20 - 2x) = 600 - 60x - 40x + 4x^2 = 600 - 100x + 4x^2$",
+         "w": "$V = x(30 - 2x)(20 - 2x)$",
+         "r": "A square is cut from both ends of each side, so each length loses $2x$. The height is $x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Box volume",
+           "$V = \\text{length} \\times \\text{width} \\times \\text{height}$",
+           "the sides are $30 - 2x$ and $20 - 2x$, the height $x$"
+          ]
+         ],
+         "y": "One layer of unit cubes covers the base, and the height counts the layers."
+        },
+        {
+         "w": "$(30 - 2x)(20 - 2x) = 600 - 100x + 4x^2$",
          "r": "Expand the area of the base.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products, two of them alike"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$V(x) = 4x^3 - 100x^2 + 600x$",
          "r": "Multiply by $x$, and write the powers in order.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Standard form",
+           "terms in order from the greatest power to the least",
+           "greatest power first"
+          ]
+         ],
+         "y": "Adding in a different order does not change the value, and this order puts the leading term first."
         },
         {
          "f": "[[solid box 9 5 2 | w 30 − 2x | d 20 − 2x | h x]]",
          "c": "The open box after folding."
+        },
+        {
+         "k": "At $x = 5$ the box is $20$ by $10$ by $5$, which is $1000$, and the polynomial agrees."
         }
        ],
        "ans": "$V(x) = 4x^3 - 100x^2 + 600x$"
@@ -711,14 +1162,28 @@ window.UNITS.a2={
        "text": "Write the area of card that remains as a polynomial.",
        "sol": [
         {
-         "w": "$30 \\times 20 - 4 \\times x^2$",
+         "p": "Start with the whole card and take away what is cut off."
+        },
+        {
+         "w": "$30 \\times 20 - 4x^2$",
          "r": "Subtract the four squares from the area of the card.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "the card is $30$ by $20$, each corner $x$ by $x$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$600 - 4x^2$",
          "r": "Multiply.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 0$ nothing is cut, and the whole $600$ cm² remains."
         }
        ],
        "ans": "$600 - 4x^2$"
@@ -729,18 +1194,40 @@ window.UNITS.a2={
        "text": "State the domain of $V$ in this context.",
        "sol": [
         {
+         "p": "A real box needs every length to be positive."
+        },
+        {
          "w": "$x > 0$, $\\; 30 - 2x > 0$ and $20 - 2x > 0$",
          "r": "Every length of the box must be positive.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "the inputs that give a box"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
         },
         {
          "w": "$x < 15$ and $x < 10$, so $0 < x < 10$",
          "r": "All conditions must be true, so the smaller limit is the one that counts.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "$x > 0$ and $x < 10$"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
         },
         {
          "f": "[[plot 0 12 0 1200 | fn x(30-2x)(20-2x) ; 0 10 | xl x (cm) | yl volume (cm³)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 10$ the width $20 - 2x$ becomes $0$, so the box has no volume there."
         }
        ],
        "ans": "$0 < x < 10$"
@@ -773,12 +1260,14 @@ window.UNITS.a2={
       {
        "t": "$1, 4, 4, 1$",
        "fb": "Each inner number is the sum of the two above it: $3 + 3 = 6$.",
-       "ok": false
+       "ok": false,
+       "y": "Copied the second number inward instead of adding the two above."
       },
       {
        "t": "$1, 3, 3, 1$",
        "fb": "These are for $(a + b)^3$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the row for the power $3$, forgetting that rows are counted from $0$."
       },
       {
        "t": "$1, 4, 6, 4, 1$",
@@ -788,25 +1277,48 @@ window.UNITS.a2={
       {
        "t": "$1, 5, 10, 10, 5, 1$",
        "fb": "These are for $(a + b)^5$.",
-       "ok": false
+       "ok": false,
+       "y": "Went one row too far."
       }
      ],
      "sol": [
+      {
+       "p": "Each row is built from the one above. The power $4$ needs the row whose second number is $4$."
+      },
       {
        "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]]",
        "c": "Each number is the sum of the two above it. The outlined row belongs to the power 4."
       },
       {
-       "w": "$n = 3$: $\\; 1, 3, 3, 1$",
+       "w": "Power $3$: $1, 3, 3, 1$",
        "r": "Start from a row you know."
       },
       {
        "w": "$1, \\; 1 + 3, \\; 3 + 3, \\; 3 + 1, \\; 1$",
-       "r": "Each number is the sum of the two above it."
+       "r": "Each number is the sum of the two above it.",
+       "rules": [
+        [
+         "Pascal's triangle",
+         "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+         "row $3$ builds row $4$"
+        ]
+       ],
+       "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
       },
       {
        "w": "$1, 4, 6, 4, 1$",
-       "r": "There are $5$ terms in $(a + b)^4$, and the second number is $4$."
+       "r": "There are $5$ terms in $(a + b)^4$, and the second number is $4$.",
+       "rules": [
+        [
+         "Binomial pattern",
+         "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+         "$n = 4$ gives $5$ terms"
+        ]
+       ],
+       "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
+      },
+      {
+       "k": "The row adds to $16$, which is $(1 + 1)^4$."
       }
      ],
      "marks": 1
@@ -820,7 +1332,8 @@ window.UNITS.a2={
       {
        "t": "$8x^3$",
        "fb": "The $2$ is raised to the power $3$ as well.",
-       "ok": false
+       "ok": false,
+       "y": "Did not raise the $2$ to the power."
       },
       {
        "t": "$32x^3$",
@@ -830,26 +1343,58 @@ window.UNITS.a2={
       {
        "t": "$64x^3$",
        "fb": "$(2x)^3 = 8x^3$. The fourth power of $2$ belongs to the $x^4$ term.",
-       "ok": false
+       "ok": false,
+       "y": "Raised $2$ to the fourth power in a cubic term."
       },
       {
        "t": "$4x^3$",
        "fb": "The coefficient $2$ was left out.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot the $2$ altogether."
       }
      ],
      "sol": [
       {
-       "w": "$n = 4$: $\\; 1, 4, 6, 4, 1$",
-       "r": "The $x^3$ term is the second term, so its coefficient is $4$."
+       "p": "The $x^3$ term is the second one. Use its coefficient, and raise all of $2x$ to the power."
+      },
+      {
+       "w": "Power $4$: $1, 4, 6, 4, 1$",
+       "r": "The $x^3$ term is the second term, so its coefficient is $4$.",
+       "rules": [
+        [
+         "Pascal's triangle",
+         "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+         "the row for the power $4$"
+        ]
+       ],
+       "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
       },
       {
        "w": "$4 \\cdot (2x)^3 \\cdot 1^1$",
-       "r": "The power applies to the whole of $2x$."
+       "r": "The power applies to the whole of $2x$.",
+       "rules": [
+        [
+         "Binomial pattern",
+         "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+         "$a = 2x$, $b = 1$"
+        ]
+       ],
+       "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
       },
       {
        "w": "$= 4 \\cdot 8x^3 = 32x^3$",
-       "r": "Use $2^3 = 8$."
+       "r": "Use $2^3 = 8$.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$(2x)^3 = 2^3 x^3$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+      },
+      {
+       "k": "Squaring $(2x + 1)^2 = 4x^2 + 4x + 1$ gives $16x^3 + 16x^3$ as its cube terms."
       }
      ],
      "marks": 1
@@ -863,7 +1408,8 @@ window.UNITS.a2={
       {
        "t": "Only the last term is negative",
        "fb": "Every odd power of $-3$ makes a negative term.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the minus sign only to the final term."
       },
       {
        "t": "They alternate, starting with $+$",
@@ -873,26 +1419,50 @@ window.UNITS.a2={
       {
        "t": "They alternate, starting with $-$",
        "fb": "The first term, $x^5$, has no factor of $-3$.",
-       "ok": false
+       "ok": false,
+       "y": "Started the pattern with the power $1$ of $-3$ instead of the power $0$."
       },
       {
        "t": "They are all negative",
        "fb": "Even powers of $-3$ are positive.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that one minus sign makes every term negative."
       }
      ],
      "sol": [
+      {
+       "p": "Treat the minus sign as part of the second number, then watch its powers."
+      },
       {
        "w": "$(x - 3)^5 = \\big(x + (-3)\\big)^5$",
        "r": "Write it as a sum, so $b = -3$."
       },
       {
        "w": "$x^5 + 5x^4(-3) + 10x^3(-3)^2 + 10x^2(-3)^3 + \\cdots$",
-       "r": "Powers of $-3$ go up one at a time."
+       "r": "Powers of $-3$ go up one at a time.",
+       "rules": [
+        [
+         "Binomial pattern",
+         "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+         "$a = x$, $b = -3$"
+        ]
+       ],
+       "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
       },
       {
        "w": "$x^5 - 15x^4 + 90x^3 - 270x^2 + \\cdots$",
-       "r": "Odd powers of $-3$ are negative and even powers are positive."
+       "r": "Odd powers of $-3$ are negative and even powers are positive.",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "the powers $1$ and $3$ give minus signs"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+      },
+      {
+       "k": "At $x = 0$ the value is $(-3)^5 = -243$, so the last term is negative, as the pattern says."
       }
      ],
      "marks": 1
@@ -906,12 +1476,14 @@ window.UNITS.a2={
       {
        "t": "$0$",
        "fb": "This would need the bracket to be $0$ when $x = 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Substituted a value that makes the bracket zero."
       },
       {
        "t": "$729$",
        "fb": "This is the leading coefficient, $3^6$.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the coefficient of $x^6$ only."
       },
       {
        "t": "$64$",
@@ -921,21 +1493,32 @@ window.UNITS.a2={
       {
        "t": "$4096$",
        "fb": "This is $(3 + 1)^6$, which ignores the signs.",
-       "ok": false
+       "ok": false,
+       "y": "Added $3$ and $1$, losing the minus sign."
       }
      ],
      "sol": [
       {
-       "w": "$(3x - 1)^6 = c_6x^6 + c_5x^5 + \\cdots + c_0$",
-       "r": "Name the coefficients."
+       "p": "The sum of the coefficients is the value at $x = 1$. No expanding is needed."
       },
       {
-       "w": "$x = 1$ gives $c_6 + c_5 + \\cdots + c_0$",
-       "r": "Every power of $1$ is $1$, so only the coefficients are left."
+       "w": "Put $x = 1$ into the expansion",
+       "r": "Every power of $1$ is $1$, so only the coefficients are left.",
+       "rules": [
+        [
+         "Sum of the coefficients",
+         "substitute $x = 1$ into the polynomial",
+         "the expansion of $(3x - 1)^6$"
+        ]
+       ],
+       "y": "Every power of $1$ is $1$, so only the coefficients are left to add."
       },
       {
        "w": "$(3 \\cdot 1 - 1)^6 = 2^6 = 64$",
        "r": "Substitute $x = 1$ into the left side."
+      },
+      {
+       "k": "For the smaller power $(3x - 1)^2 = 9x^2 - 6x + 1$, the sum $4$ is $2^2$."
       }
      ],
      "marks": 1
@@ -953,23 +1536,45 @@ window.UNITS.a2={
        "text": "Expand $(x + 2)^4$.",
        "sol": [
         {
+         "p": "Take the coefficients from the row for the power $4$, with $x$ falling and $2$ rising."
+        },
+        {
          "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.9,-4.42 3.9,-4.42 3.9,-3.55 -3.9,-3.55]]",
          "c": "The outlined row gives the coefficients for the power 4."
         },
         {
-         "w": "$n = 4$: $\\; 1, 4, 6, 4, 1$",
+         "w": "Power $4$: $1, 4, 6, 4, 1$",
          "r": "Write the row of Pascal's triangle.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pascal's triangle",
+           "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+           "row $4$"
+          ]
+         ],
+         "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
         },
         {
          "w": "$x^4 + 4x^3(2) + 6x^2(2)^2 + 4x(2)^3 + 2^4$",
          "r": "Powers of $x$ go down as powers of $2$ go up.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Binomial pattern",
+           "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+           "$a = x$, $b = 2$"
+          ]
+         ],
+         "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
         },
         {
          "w": "$x^4 + 8x^3 + 24x^2 + 32x + 16$",
          "r": "Work out each coefficient, such as $6 \\times 4 = 24$.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 1$ the answer adds to $81$, which is $3^4$."
         }
        ],
        "ans": "$x^4 + 8x^3 + 24x^2 + 32x + 16$"
@@ -980,23 +1585,53 @@ window.UNITS.a2={
        "text": "Expand $(1 - x)^5$.",
        "sol": [
         {
+         "p": "Use the row for the power $5$, and keep the sign with $x$."
+        },
+        {
          "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | name -4,-5 1 | name -2.4,-5 5 | name -0.8,-5 10 | name 0.8,-5 10 | name 2.4,-5 5 | name 4,-5 1 | plain -4.7,-5.42 4.7,-5.42 4.7,-4.55 -4.7,-4.55]]",
          "c": "The outlined row gives the coefficients for the power 5."
         },
         {
-         "w": "$n = 5$: $\\; 1, 5, 10, 10, 5, 1$",
+         "w": "Power $5$: $1, 5, 10, 10, 5, 1$",
          "r": "Write the row of Pascal's triangle, with $a = 1$ and $b = -x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Pascal's triangle",
+           "row $n$ starts and ends with $1$, each other number is the sum of the two above it, and the row gives the coefficients of $(a + b)^n$",
+           "row $5$"
+          ]
+         ],
+         "y": "Going from $(a + b)^{n}$ to the next power, each new term collects two old terms, one times $a$ and one times $b$."
         },
         {
          "w": "$1 + 5(-x) + 10(-x)^2 + 10(-x)^3 + 5(-x)^4 + (-x)^5$",
          "r": "Every power of $1$ is $1$, so only the powers of $-x$ appear.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Binomial pattern",
+           "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+           "$a = 1$, $b = -x$"
+          ]
+         ],
+         "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
         },
         {
          "w": "$1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$",
          "r": "Odd powers of $-x$ are negative.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Sign of a power",
+           "an even power of a negative number is positive, an odd power is negative",
+           "the powers $1$, $3$ and $5$"
+          ]
+         ],
+         "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
+        },
+        {
+         "k": "At $x = 1$ the bracket is $0$, and $1 - 5 + 10 - 10 + 5 - 1 = 0$."
         }
        ],
        "ans": "$1 - 5x + 10x^2 - 10x^3 + 5x^4 - x^5$"
@@ -1017,23 +1652,45 @@ window.UNITS.a2={
        "text": "Expand $(3x - 2)^3$.",
        "sol": [
         {
+         "p": "Use the row for a cube, with the whole of $3x$ as the first number."
+        },
+        {
          "f": "[[geo auto 260 170 | name 0,0 1 | name -0.8,-1 1 | name 0.8,-1 1 | name -1.6,-2 1 | name 0,-2 2 | name 1.6,-2 1 | name -2.4,-3 1 | name -0.8,-3 3 | name 0.8,-3 3 | name 2.4,-3 1 | name -3.2,-4 1 | name -1.6,-4 4 | name 0,-4 6 | name 1.6,-4 4 | name 3.2,-4 1 | plain -3.1,-3.42 3.1,-3.42 3.1,-2.55 -3.1,-2.55]]",
          "c": "The outlined row gives the coefficients for the power 3."
         },
         {
          "w": "$(3x)^3 + 3(3x)^2(-2) + 3(3x)(-2)^2 + (-2)^3$",
          "r": "Use the row $1, 3, 3, 1$ with $a = 3x$ and $b = -2$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cube of a binomial",
+           "$(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$",
+           "$a = 3x$, $b = -2$"
+          ]
+         ],
+         "y": "Multiply $(a \\pm b)^2$ by $(a \\pm b)$ once more. Each middle term then appears three times."
         },
         {
          "w": "$= 27x^3 + 3(9x^2)(-2) + 3(3x)(4) - 8$",
          "r": "Raise the whole of $3x$ to each power.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$(3x)^2 = 9x^2$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "w": "$= 27x^3 - 54x^2 + 36x - 8$",
          "r": "Multiply the numbers in each term.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 1$ the bracket is $1$, and $27 - 54 + 36 - 8 = 1$."
         }
        ],
        "ans": "$27x^3 - 54x^2 + 36x - 8$"
@@ -1044,6 +1701,9 @@ window.UNITS.a2={
        "text": "Find the coefficient of $x^2$ in $(x + 1)(3x - 2)^3$.",
        "sol": [
         {
+         "p": "Only two products give $x^2$. Find those instead of expanding everything."
+        },
+        {
          "w": "$(x + 1)(27x^3 - 54x^2 + 36x - 8)$",
          "r": "Use the expansion from part (a).",
          "m": "M1"
@@ -1051,12 +1711,31 @@ window.UNITS.a2={
         {
          "w": "$x \\cdot 36x = 36x^2$ and $1 \\cdot (-54x^2) = -54x^2$",
          "r": "Find only the products that make $x^2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$x$ and $1$ each multiply the cubic"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$36 - 54 = -18$",
          "r": "Add the coefficients.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "two $x^2$ terms"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "Another route: the whole product is $27x^4 - 27x^3 - 18x^2 + 28x - 8$."
         }
        ],
        "ans": "$-18$"
@@ -1077,9 +1756,20 @@ window.UNITS.a2={
        "text": "Find $a$.",
        "sol": [
         {
-         "w": "$n = 5$: $\\; 1, 5, 10, 10, 5, 1$, so the $x^2$ term is $10(1)^3(ax)^2 = 10a^2x^2$",
-         "r": "Square the whole of $ax$.",
-         "m": "M1"
+         "p": "Write the $x^2$ term with $a$ in it, then match it to $90$."
+        },
+        {
+         "w": "The $x^2$ term is $10(1)^3(ax)^2 = 10a^2x^2$",
+         "r": "Row $5$ is $1, 5, 10, 10, 5, 1$. Square the whole of $ax$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Binomial pattern",
+           "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+           "the third term, with $b = ax$"
+          ]
+         ],
+         "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
         },
         {
          "w": "$10a^2 = 90$, so $a^2 = 9$",
@@ -1089,7 +1779,18 @@ window.UNITS.a2={
         {
          "w": "$a = 3$",
          "r": "Reject $a = -3$, because $a > 0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a^2 = 9$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "k": "With $a = 3$ the third term is $10 \\times 9x^2$, the required $90x^2$."
         }
        ],
        "ans": "$a = 3$"
@@ -1100,14 +1801,28 @@ window.UNITS.a2={
        "text": "Find the sum of all the coefficients.",
        "sol": [
         {
+         "p": "Set $x = 1$, so that every power disappears."
+        },
+        {
          "w": "$(1 + 3 \\cdot 1)^5$",
-         "r": "Substitute $x = 1$. Every power of $x$ becomes $1$, which leaves the sum of the coefficients.",
-         "m": "M1"
+         "r": "Substitute $x = 1$, with $a = 3$ from part (a).",
+         "m": "M1",
+         "rules": [
+          [
+           "Sum of the coefficients",
+           "substitute $x = 1$ into the polynomial",
+           "the bracket is $1 + 3x$"
+          ]
+         ],
+         "y": "Every power of $1$ is $1$, so only the coefficients are left to add."
         },
         {
          "w": "$= 4^5 = 1024$",
          "r": "Work out the power.",
          "m": "A1"
+        },
+        {
+         "k": "Adding the terms one by one gives $1 + 15 + 90 + 270 + 405 + 243 = 1024$."
         }
        ],
        "ans": "$1024$"
@@ -1118,14 +1833,28 @@ window.UNITS.a2={
        "text": "Use the first three terms with $x = 0.01$ to estimate $1.03^5$.",
        "sol": [
         {
-         "w": "$(1 + 3x)^5 \\approx 1 + 5(3x) + 10(3x)^2 = 1 + 15x + 90x^2$",
-         "r": "Write the first three terms.",
-         "m": "M1"
+         "p": "Write $1.03$ as $1 + 3x$. The later terms are tiny, so three are enough."
         },
         {
-         "w": "$1.03^5 \\approx 1 + 15(0.01) + 90(0.01)^2 = 1 + 0.15 + 0.009 = 1.159$",
-         "r": "$1.03 = 1 + 3(0.01)$, so substitute $x = 0.01$.",
+         "w": "$(1 + 3x)^5 \\approx 1 + 5(3x) + 10(3x)^2 = 1 + 15x + 90x^2$",
+         "r": "Write the first three terms.",
+         "m": "M1",
+         "rules": [
+          [
+           "Binomial pattern",
+           "$(a + b)^n$ has $n + 1$ terms: the powers of $a$ fall from $n$ to $0$ while the powers of $b$ rise",
+           "$a = 1$, $b = 3x$"
+          ]
+         ],
+         "y": "Each term takes one letter from each of the $n$ brackets, so its two exponents add to $n$."
+        },
+        {
+         "w": "$1.03^5 \\approx 1 + 0.15 + 0.009 = 1.159$",
+         "r": "Since $1.03 = 1 + 3(0.01)$, substitute $x = 0.01$.",
          "m": "A1"
+        },
+        {
+         "k": "A calculator gives $1.15927\\ldots$, so the estimate is very close."
         }
        ],
        "ans": "$1.159$"
