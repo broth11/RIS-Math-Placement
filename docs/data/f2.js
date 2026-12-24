@@ -4420,8 +4420,7 @@ window.UNITS.f2={
          "$y = mx + b$",
          "$y = -\\tfrac{k}{3}x + 4$"
         ]
-       ],
-       "y": "At $x = 0$ the value is $b$, and each step of $1$ to the right adds $m$."
+       ]
       },
       {
        "k": "Setting $x = 0$ in the first equation also gives $y = 4$."

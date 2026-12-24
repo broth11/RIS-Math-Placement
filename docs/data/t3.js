@@ -1356,8 +1356,7 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ],
-       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+       ]
       },
       {
        "k": "At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole."

@@ -2291,7 +2291,8 @@ window.UNITS.t2={
          "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
          "$a = 27$, $b = 12$"
         ]
-       ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$\\sqrt{324} = 18$",

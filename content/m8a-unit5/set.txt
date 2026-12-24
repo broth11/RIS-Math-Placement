@@ -4,77 +4,112 @@ The graph of a function is shown. What is its range?
 [[plot -4 6 -3 6 | grid | seg -2,-1 4,5 cc | @ -2,-1 4,5]]
 
 * $-1 \le y \le 5$ :: The $y$ values go from $-1$ to $5$.
-- $-2 \le x \le 4$ :: That is the domain.
-- $-1 \le x \le 5$ :: The range uses $y$ values.
-- $y \ge -1$ :: The graph stops at $y = 5$.
+- $-2 \le x \le 4$ :: That is the domain. ::: Gave the domain.
+- $-1 \le x \le 5$ :: The range uses $y$ values. ::: Used the $x$-values at one end of the inequality.
+- $y \ge -1$ :: The graph stops at $y = 5$. ::: Forgot that the graph stops at the top.
+~plan Range is about heights, so look for the lowest and highest points.
 >> Lowest point has $y = -1$, highest has $y = 5$ || Read the $y$ values at the ends of the segment.
+~rule Domain and range | the range uses $y$
+~check Every height between the two ends is reached once.
 ?? -1<5
 @@mcq 2 | Discrete or continuous
 Which function has a discrete domain?
 * cost of $n$ movie tickets :: You can only buy a whole number of tickets.
-- distance run after $t$ minutes :: Time can be any value.
-- volume of water after $t$ seconds :: Time can be any value.
-- height of a plant after $d$ days, measured at any time :: Time can be any value.
+- distance run after $t$ minutes :: Time can be any value. ::: Time can take any value in an interval.
+- volume of water after $t$ seconds :: Time can be any value. ::: The time for the water can be any value.
+- height of a plant after $d$ days, measured at any time :: Time can be any value. ::: A plant keeps growing between whole days.
+~plan Find the input that is counted rather than measured.
 >> Ticket numbers are $0, 1, 2, \ldots$ || A discrete domain has separate values only.
+~rule Discrete or continuous | tickets are counted
+~check No one can buy $1.5$ tickets.
 ?? 1==1
 @@mcq 3 | Evaluate
 If $f(x) = 3x - 7$, what is $f(-2)$?
 * $-13$ :: $3(-2) - 7 = -13$.
-- $1$ :: Watch the sign of $3(-2)$.
-- $-1$ :: That is $-6 + 5$.
-- $-15$ :: Multiply before subtracting.
+- $1$ :: Watch the sign of $3(-2)$. ::: Lost the minus sign in the first product.
+- $-1$ :: That is $-6 + 5$. ::: Added $5$ to $-6$ instead of taking $7$ away.
+- $-15$ :: Multiply before subtracting. ::: Subtracted before multiplying.
+~plan Replace every $x$ with $-2$ and keep the order of operations.
 >> $f(-2) = 3(-2) - 7 = -13$ || Put $-2$ in place of $x$.
+~rule Function notation | $a = -2$
+~check The rule rises by $3$, and $f(0) = -7$ is two steps up from this value.
 ?? 3*(-2)-7==-13
 @@mcq 4 | Pattern to rule
 The pattern $5, 9, 13, 17$ for $x = 1, 2, 3, 4$ is given by
 * $y = 4x + 1$ :: It goes up by $4$, and $y = 5$ when $x = 1$.
-- $y = x + 4$ :: This goes up by $1$ each time.
-- $y = 5x$ :: This gives $10$ when $x = 2$.
-- $y = 4x + 5$ :: This gives $9$ when $x = 1$.
+- $y = x + 4$ :: This goes up by $1$ each time. ::: Used a step of $1$ instead of $4$.
+- $y = 5x$ :: This gives $10$ when $x = 2$. ::: Multiplied by the first term.
+- $y = 4x + 5$ :: This gives $9$ when $x = 1$. ::: Put the first term where the starting value belongs.
+~plan The change between terms gives the slope. Then test one term to find the constant.
 >> Change $4$, and $4(1) + 1 = 5$ || The rate of change is the slope. Then find the start value.
+~rule Linear function | each step of $1$ in $x$ adds $4$
+~check At $x = 4$ the rule gives $17$.
 ?? 4*3+1==13
 @@shared 5 | a-linfn-m
 @@mcq 6 | Common difference
 Which sequence is arithmetic?
 * $10, 7, 4, 1$ :: It goes down by $3$ each time.
-- $1, 4, 9, 16$ :: The differences are not equal.
-- $2, 4, 8, 16$ :: It doubles each time.
-- $1, 1, 2, 3$ :: The differences are $0, 1, 1$.
+- $1, 4, 9, 16$ :: The differences are not equal. ::: The gaps between these squares keep growing.
+- $2, 4, 8, 16$ :: It doubles each time. ::: This list multiplies by $2$.
+- $1, 1, 2, 3$ :: The differences are $0, 1, 1$. ::: These differences are not all equal.
+~plan Subtract neighbors in each list and look for one constant step.
 >> $7 - 10 = 4 - 7 = 1 - 4 = -3$ || An arithmetic sequence has a common difference.
+~rule Arithmetic sequence | $d = -3$
+~check Continuing the list gives $-2$ next.
 ?? 7-10==-3
 @@frq 1 | On-level | Domain and range
 The function $y = 2x + 1$ has domain $-3, 0, 2$.
 (a) [2] Find the range.
+~plan Put the three inputs into the rule.
 >> $2(-3) + 1 = -5$, $2(0) + 1 = 1$, $2(2) + 1 = 5$ || Put each input into the rule. || M1
+~rule Function notation | the inputs $-3, 0, 2$
 >> range $-5, 1, 5$ || List the outputs. || A1
+~rule Domain and range | the outputs form the range
+~check Larger inputs give larger outputs, as the slope is positive.
 = $-5, 1, 5$
 ?? 2*-3+1==-5
 (b) [2] Find the input that gives the output $11$.
+~plan Work backwards from the output to the input.
 >> $2x + 1 = 11$ || Set the output equal to $11$. || M1
 >> $x = 5$ || Solve the equation. || A1
+~skip rule: these steps undo operations
+~check Doubling $5$ and adding $1$ gives $11$.
 = $x = 5$
 ?? 2*5+1==11
 @@frq 2 | On-level | Water or cups
 A tap fills a bucket at $3$ liters each minute, up to $12$ liters.
 (a) [2] Write the function and its domain.
->> $V = 3t$ || $3$ liters for each minute. || M1
+~plan Volume grows by $3$ each minute until the bucket is full.
+>> $V = 3t$ || Let $V$ be the liters after $t$ minutes, at $3$ each minute. || M1
+~rule Linear function | a constant change of $3$
 >> $0 \le t \le 4$ || The bucket is full after $4$ minutes. || A1
+~rule Domain and range | the inputs are times
+~check At $t = 4$ the volume is exactly $12$.
 = $V = 3t$, $0 \le t \le 4$
 ?? 3*4==12
 (b) [2] Is the domain discrete or continuous? Explain.
+~plan Time is measured, so think about values between whole minutes.
 >> Continuous || Time can take any value from $0$ to $4$. || A1
 >> The graph is a segment, not separate points || Fractions of a minute make sense. || R1
+~rule Discrete or continuous | time is measured
+~check Halfway through the first minute there are $1.5$ liters.
 = continuous
 @@frq 3 | On-level | Use function notation
 $f(x) = -2x + 9$.
 (a) [2] Find $f(4)$ and $f(-1)$.
+~plan Substitute each input into the same rule.
 >> $f(4) = -2(4) + 9 = 1$ || Substitute $x = 4$. || A1
+~rule Function notation | the input $4$
 >> $f(-1) = -2(-1) + 9 = 11$ || Substitute $x = -1$. || A1
+~check Going $5$ steps to the right lowers the value by $10$.
 = $1$ and $11$
 ?? -2*4+9==1 and -2*-1+9==11
 (b) [2] Solve $f(x) = -5$.
->> $-2x + 9 = -5$ || Set the rule equal to $-5$. || M1
+~plan Set the whole rule equal to the output and solve.
+>> $-2x + 9 = -5$ || Set the function equal to $-5$. || M1
 >> $x = 7$ || Subtract $9$, then divide by $-2$. || A1
+~skip rule: these steps undo operations
+~check Putting $7$ in gives $-14 + 9$.
 = $x = 7$
 ?? -2*7+9==-5
 @@frq 4 | On-level | Tile pattern
@@ -83,26 +118,39 @@ A pattern uses $7$ tiles in step $1$, $10$ in step $2$ and $13$ in step $3$.
 [[plot 0 6 0 24 | dots 1,7 2,10 3,13 | xl step n | yl tiles T]]
 
 (a) [2] Write a function for the tiles $T$ in step $n$.
->> The number goes up by $3$ each step, so $T = 3n + b$ || Find the rate of change. || M1
->> $T = 3n + 4$ || Use $7 = 3(1) + b$. || A1
+~plan The same number of tiles is added each step, which gives the slope. One step fixes the rest.
+>> The number goes up by $3$ each step, so $T = 3n$ plus a starting number || Find the rate of change. || M1
+~rule Linear function | equal steps in $n$
+>> $T = 3n + 4$ || Use $7 = 3(1) + 4$ to fix the starting number. || A1
+~check Step $3$ gives $9 + 4 = 13$ tiles, as in the picture.
 = $T = 3n + 4$
 ?? 3*3+4==13
 (b) [2] Which step uses $40$ tiles?
+~plan Put $40$ in place of $T$.
 >> $3n + 4 = 40$ || Set $T = 40$. || M1
 >> $n = 12$ || Solve the equation. || A1
+~skip rule: these steps undo operations
+~check Step $12$ has $36 + 4$ tiles.
 = step $12$
 ?? 3*12+4==40
 @@shared 5 | a-linfn-f
 @@frq 6 | On-level | A sequence
 An arithmetic sequence starts $6, 11, 16, 21, \ldots$
 (a) [2] Write a rule for the $n$th term.
+~plan Use the formula for the $n$th term with the first term and step.
 >> $a_n = a_1 + (n - 1)d$ with $a_1 = 6$, $d = 5$ || Use the arithmetic sequence formula. || M1
+~rule Arithmetic sequence | $a_1 = 6$, $d = 5$
 >> $a_n = 5n + 1$ || Multiply out and collect $6 + 5(n - 1)$. || A1
+~rule Distributive property | $5$ multiplies $n$ and $-1$
+~check The rule gives $21$ for the fourth term, matching the list.
 = $a_n = 5n + 1$
 ?? 5*4+1==21
 (b) [2] Find the $30$th term.
+~plan Put $30$ into the rule from (a).
 >> $a_{30} = 5(30) + 1$ || Put $n = 30$. || M1
 >> $151$ || Work out the value. || A1
+~skip rule: this substitutes into the rule from (a)
+~check There are $29$ steps of $5$ after $6$, giving $151$.
 = $151$
 ?? 5*30+1==151
 @@frq 1,3 | Multistage | A function on a graph
@@ -111,33 +159,55 @@ The function $f$ is shown.
 [[plot -3 6 -4 6 | grid | seg -2,5 4,-1 cc | @ -2,5 4,-1]]
 
 (a) [2] Write the domain and range.
+~plan Read the two ends of the segment: across for the domain, up for the range.
 >> Domain $-2 \le x \le 4$ || Read the $x$ values at the ends. || A1
+~rule Domain and range | across first
 >> Range $-1 \le y \le 5$ || Read the $y$ values at the ends. || A1
+~check The segment is as tall as it is wide, $6$ units each way.
 = $-2 \le x \le 4$, $-1 \le y \le 5$
 (b) [2] Write $f(x)$ in the form $mx + b$.
+~plan Two points on the segment give the slope, and one of them gives the constant.
 >> $m = \dfrac{-1 - 5}{4 - (-2)} = -1$ || Use the two ends. || M1
+~rule Slope | from $(-2, 5)$ to $(4, -1)$
 >> $f(x) = -x + 3$ || Put $(-2, 5)$ into $y = -x + b$. || A1
+~rule Slope-intercept form | slope $-1$
+~check At $x = 4$ this gives $-1$, the right end.
 = $f(x) = -x + 3$
 ?? -(-2)+3==5 and -4+3==-1
 (c) [2] For which $x$ is $f(x) = 0$, and is $x = 5$ allowed?
+~plan Solve the equation, then compare the second value with the domain.
 >> $x = 3$ || Solve $-x + 3 = 0$. || A1
+~rule Intercepts | on the $x$-axis
 >> $x = 5$ is not in the domain || The segment stops at $x = 4$. || A1
+~rule Domain and range | inputs from $-2$ to $4$
+~check On the graph the segment crosses the axis at $3$.
 = $x = 3$; no
 ?? -3+3==0
 @@frq 6,4 | Multistage | Rows of seats
 A hall has $14$ seats in the first row and $3$ more seats in each row after that.
 (a) [2] Write a function for the seats $s$ in row $n$.
+~plan Row $1$ has $14$ seats and each later row adds $3$.
 >> $s = 14 + 3(n - 1)$ || Start with $14$ and add $3$ for each row after the first. || M1
+~rule Arithmetic sequence | $a_1 = 14$, $d = 3$
 >> $s = 3n + 11$ || Multiply out and collect the terms. || A1
+~rule Distributive property | $3$ multiplies $n$ and $-1$
+~check Row $2$ gives $17$ seats.
 = $s = 3n + 11$
 ?? 3*1+11==14
 (b) [2] Which row has $50$ seats?
+~plan The seats are known and the row number is not.
 >> $3n + 11 = 50$ || Set $s = 50$. || M1
 >> $n = 13$ || Solve the equation. || A1
+~skip rule: these steps undo operations
+~check Twelve rows after the first add $36$ seats to $14$.
 = row $13$
 ?? 3*13+11==50
 (c) [2] Is the number of seats a linear function of the row number? Is the domain discrete?
+~plan Look at the change from row to row, then at the values $n$ can take.
 >> Linear, because it goes up by $3$ each row || A constant change means linear. || A1
+~rule Linear function | the change is always $3$
 >> Discrete, because $n$ is a whole number || There is no row $1.5$. || A1
+~rule Discrete or continuous | rows are counted
+~check The graph would be separate points on a line.
 = linear and discrete
 ?? 3*2+11-(3*1+11)==3

@@ -215,3 +215,10 @@ Scaling an equation | multiplying both sides by the same nonzero number keeps th
 Number of solutions of a system | different slopes: one; same slope, different intercepts: none; same line: infinitely many | Each solution is a point that the two lines share.
 System of inequalities | a solution makes every inequality true at the same time | On a graph these are the points where all the shadings overlap.
 Speed | $\text{speed} = \dfrac{\text{distance}}{\text{time}}$ | Speed is the distance covered in one unit of time.
+
+# Functions and sequences
+Domain and range | domain: all the inputs ($x$-values); range: all the outputs ($y$-values) | The domain is read along the horizontal axis and the range along the vertical one.
+Discrete or continuous | separate values only: discrete; every value in an interval: continuous | Ask whether a value halfway between two inputs would make sense.
+Function notation | $f(a)$ is the output when the input is $a$ | The brackets name what goes into the rule.
+Shifting a graph | $f(x) + k$ moves it up $k$, and $f(x - h)$ moves it right $h$ | Adding outside changes each output; taking from $x$ makes the same output happen later.
+Arithmetic sequence | $a_n = a_1 + (n - 1)d$, where $d$ is the common difference | Reaching term $n$ from term $1$ takes $n - 1$ equal steps.

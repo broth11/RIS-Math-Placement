@@ -1672,7 +1672,8 @@ window.UNITS.t1={
            "an even power of $x - r$ touches the axis at $r$, an odd power crosses",
            "$x - 2$ is squared and $x + 1$ is not"
           ]
-         ]
+         ],
+         "y": "An even power is never negative, so the sign of the product is the same on both sides of $r$."
         },
         {
          "w": "Down on the left, up on the right",
@@ -1684,7 +1685,8 @@ window.UNITS.t1={
            "even degree: both ends go the same way. Odd degree: opposite ways",
            "degree $3$, coefficient $1$"
           ]
-         ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
          "w": "[[plot -3 4 -6 8 | fn (x+1)(x-2)^2 | grid | pt -1,0 nw −1 | pt 2,0 s 2 | pt 0,4 ne (0, 4)]]",
@@ -4132,7 +4134,8 @@ window.UNITS.t1={
          "$a(b \\pm c) = ab \\pm ac$",
          "read backwards, with $a = x - 3$"
         ]
-       ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$(x - 3)(x - 2)(x + 2)$",

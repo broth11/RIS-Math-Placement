@@ -1856,7 +1856,8 @@ window.UNITS.f1={
          "$|x - c|$ is the distance from $x$ to $c$",
          "$c = 0$"
         ]
-       ]
+       ],
+       "y": "Subtracting gives the gap between the two points, and the bars drop its direction."
       },
       {
        "k": "On the picture, each marked point is $6$ steps from $0$."
