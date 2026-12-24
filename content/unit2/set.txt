@@ -1,226 +1,353 @@
 @@mcq 1,2 | Common mistake
 Which is equal to $(2x - 1)^2 - (x^2 - 4x)$?
 * $3x^2 + 1$ :: Expanding gives $4x^2 - 4x + 1$, and subtracting $x^2 - 4x$ removes the $x$-terms.
-- $3x^2 - 8x + 1$ :: Subtracting $-4x$ adds $4x$.
-- $3x^2 - 1$ :: The square of $-1$ is $+1$.
-- $5x^2 - 8x + 1$ :: The second bracket is subtracted.
->> $(2x - 1)^2 = 4x^2 - 4x + 1$ || Use $(a - b)^2 = a^2 - 2ab + b^2$.
+- $3x^2 - 8x + 1$ :: Subtracting $-4x$ adds $4x$. ::: Removed the brackets without changing the sign of the second $-4x$.
+- $3x^2 - 1$ :: The square of $-1$ is $+1$. ::: Took $(-1)^2$ to be $-1$.
+- $5x^2 - 8x + 1$ :: The second bracket is subtracted. ::: Added $x^2$ where it had to be subtracted.
+~plan Expand the square first, then take away the whole second bracket.
+>> $(2x - 1)^2 = 4x^2 - 4x + 1$ || Expand the square.
+~rule Square of a binomial | $a = 2x$, $b = 1$
 >> $4x^2 - 4x + 1 - x^2 + 4x$ || Subtract every term of the second bracket.
->> $3x^2 + 1$ || Combine like terms. The $x$-terms cancel.
+~rule Distributive property | the minus sign reaches both $x^2$ and $-4x$
+>> $3x^2 + 1$ || Combine. The terms in $x$ cancel.
+~rule Like terms | $4x^2 - x^2 = 3x^2$ and $-4x + 4x = 0$
+~check At $x = 2$ the original is $9 - (-4) = 13$, and $3 \cdot 4 + 1$ agrees.
 @@mcq 3 | Key idea
 The graph of $y = x(x - 6)$ crosses the $x$-axis at which points?
 * $x = 0$ and $x = 6$ :: Each factor gives one crossing.
-- $x = 6$ only :: The factor $x$ gives $x = 0$.
-- $x = 0$ and $x = -6$ :: $x - 6 = 0$ gives $+6$.
-- $x = 3$ :: That is halfway between them, where the lowest point is.
+- $x = 6$ only :: The factor $x$ gives $x = 0$. ::: Lost the crossing that comes from the factor $x$.
+- $x = 0$ and $x = -6$ :: $x - 6 = 0$ gives $+6$. ::: Read the sign inside the bracket as the answer.
+- $x = 3$ :: That is halfway between them, where the lowest point is. ::: Gave the line of symmetry, not the crossings.
+~plan A point on the $x$-axis has height zero, so set the product equal to zero.
 >> [[plot -2 8 -11 8 | fn x^2-6x | pt 0,0 sw | pt 6,0 se (6, 0)]]
->> $x(x - 6) = 0$ || On the $x$-axis, $y = 0$.
+>> $x(x - 6) = 0$ || Put $y = 0$.
+~rule Intercepts | on the $x$-axis $y = 0$
 >> $x = 0$ or $x - 6 = 0$ || Set each factor equal to zero, including the $x$ in front.
+~rule Zero product property | the factors are $x$ and $x - 6$
 >> $x = 0$ or $x = 6$ || Solve each equation.
+~check Halfway between the two answers is $3$, the line of symmetry of this parabola.
 @@mcq 6,7 | Conclusion
 Which expression can be factored the furthest?
 * $x^4 - 1$ :: It becomes $(x-1)(x+1)(x^2+1)$, which has three factors.
-- $x^2 + 4$ :: It does not factor over the reals.
-- $x^2 - 9$ :: It gives two factors.
-- $x^2 + 2x + 1$ :: It gives a repeated factor, two in total.
->> $x^4 - 1 = (x^2)^2 - 1^2 = (x^2 - 1)(x^2 + 1)$ || Use the difference of squares.
->> $= (x - 1)(x + 1)(x^2 + 1)$ || $x^2 - 1$ is another difference of squares. There are three factors.
+- $x^2 + 4$ :: It does not factor over the reals. ::: A sum of squares looks like the pattern but has the wrong sign.
+- $x^2 - 9$ :: It gives two factors. ::: Stopped at a choice that splits only once.
+- $x^2 + 2x + 1$ :: It gives a repeated factor, two in total. ::: Counted the repeated factor as if it went further.
+~plan Factor each choice as far as it goes and count the factors.
+>> $x^4 - 1 = (x^2)^2 - 1^2 = (x^2 - 1)(x^2 + 1)$ || See two squares.
+~rule Difference of squares | the two squares are $(x^2)^2$ and $1^2$
+>> $= (x - 1)(x + 1)(x^2 + 1)$ || Split $x^2 - 1$ again. That makes three factors.
+~rule Difference of squares | now the squares are $x^2$ and $1^2$
+~check Multiplying the three factors at $x = 2$ gives $15$, which matches $2^4 - 1$.
 @@mcq 9,10 | First step
 Which method is quickest for $(x - 7)^2 = 12$?
 * Take square roots of both sides :: The square is already isolated.
-- Expand, then factor :: The result does not factor with integers.
-- Cross multiply :: There is no proportion.
-- Divide by $x$ :: That loses structure and does not isolate $x$.
+- Expand, then factor :: The result does not factor with integers. ::: Undoes a square that is ready to be rooted.
+- Cross multiply :: There is no proportion. ::: Needs one fraction on each side, and there is none.
+- Divide by $x$ :: That loses structure and does not isolate $x$. ::: Spreads $x$ through both sides without isolating it.
+~plan Look for what is already alone: here it is the whole square.
 >> [[plot 0 14 -3 20 | fn (x-7)^2 | dash 0,12 | pt 3.536,12 sw | pt 10.464,12 se]] || The solutions are the same distance on each side of 7.
->> $x - 7 = \pm\sqrt{12}$ || The square is already alone, so take both square roots.
->> $x - 7 = \pm 2\sqrt{3}$ || $\sqrt{12} = \sqrt{4 \times 3} = 2\sqrt{3}$.
+>> $x - 7 = \pm\sqrt{12}$ || Take both square roots.
+~rule Square roots of a number | the squared quantity is $x - 7$, and it equals $12$
+>> $x - 7 = \pm 2\sqrt{3}$ || Simplify the root.
+~rule Product of roots | $\sqrt{12} = \sqrt{4 \times 3}$
 >> $x = 7 \pm 2\sqrt{3}$ || Add $7$ to both sides.
+~check The two answers add to $14$, so they sit evenly around $7$.
 @@mcq 10,12 | Key idea
 A quadratic equation has a discriminant of $-16$. What are its solutions like?
 * Two complex conjugates :: A negative discriminant gives $\pm$ an imaginary part.
-- Two real numbers :: That needs a positive discriminant.
-- One real number :: That needs zero.
-- Two real numbers, one negative :: There are no real solutions at all.
+- Two real numbers :: That needs a positive discriminant. ::: Treated a negative discriminant as a positive one.
+- One real number :: That needs zero. ::: Read $-16$ as if it were zero.
+- Two real numbers, one negative :: There are no real solutions at all. ::: Looked for a sign among real solutions that do not exist.
+~plan The sign of the discriminant decides the kind of solution, because it sits under the root.
 >> [[plot -1 5 -2 12 | fn (x-2)^2+4]] || An example, x² − 4x + 8, has the discriminant −16. Its graph never meets the x-axis.
->> $x = \dfrac{-b \pm \sqrt{-16}}{2a} = \dfrac{-b \pm 4i}{2a}$ || Put the discriminant into the formula, with $\sqrt{-16} = 4i$.
->> $p + qi$ and $p - qi$ || The $\pm$ changes only the imaginary part, so the solutions are conjugates.
+>> $x = \dfrac{4 \pm \sqrt{-16}}{2} = \dfrac{4 \pm 4i}{2}$ || Try the example on the graph, $x^2 - 4x + 8 = 0$.
+~rule Quadratic formula | the number under the root is $-16$
+~rule Imaginary unit | $\sqrt{-16} = 4i$
+>> $2 + 2i$ and $2 - 2i$ || The $\pm$ changes only the imaginary part.
+~rule Conjugate roots | this holds whenever the coefficients are real
+~check The two sample roots add to $4$ and multiply to $8$, both real numbers.
 @@mcq 11 | Common mistake
 What is $\sqrt{-4}\cdot\sqrt{-25}$?
 * $-10$ :: $(2i)(5i) = 10i^2 = -10$.
-- $10$ :: You cannot multiply under the roots first when both numbers are negative.
-- $10i$ :: The two $i$ factors make $i^2$.
-- $-10i$ :: $i^2$ is a real number.
->> $\sqrt{-4} = 2i$ and $\sqrt{-25} = 5i$ || Take $i$ out of each root before you multiply.
->> $(2i)(5i) = 10i^2$ || Multiply the numbers and the $i$'s.
->> $= -10$ || Use $i^2 = -1$. The answer is not $\sqrt{100} = 10$.
+- $10$ :: You cannot multiply under the roots first when both numbers are negative. ::: Multiplied under the roots first, which fails for two negatives.
+- $10i$ :: The two $i$ factors make $i^2$. ::: Kept only one factor of $i$.
+- $-10i$ :: $i^2$ is a real number. ::: Forgot to replace $i^2$ by $-1$.
+~plan Change each root into a multiple of $i$ before multiplying.
+>> $\sqrt{-4} = 2i$ and $\sqrt{-25} = 5i$ || Take $i$ out of each root.
+~rule Imaginary unit | with $k = 4$ and then $k = 25$
+>> $(2i)(5i) = 10i^2$ || Multiply the numbers and then the two $i$'s.
+>> $= -10$ || Replace $i^2$.
+~rule Imaginary unit | $i^2 = -1$
+~check The answer must carry the sign of $i^2$, so it cannot be the $+10$ of $\sqrt{100}$.
 @@mcq 13 | Conclusion
 Solving $\sqrt{x + 6} = x$ by squaring gives $x = 3$ and $x = -2$. Which is correct?
 * Only $x = 3$ :: $x = -2$ gives $2$ on the left and $-2$ on the right.
-- Only $x = -2$ :: $x = -2$ fails the check.
-- Both :: The check removes one.
-- Neither :: $x = 3$ works.
+- Only $x = -2$ :: $x = -2$ fails the check. ::: Picked the candidate that makes the two sides disagree.
+- Both :: The check removes one. ::: Trusted squaring without going back to the start.
+- Neither :: $x = 3$ works. ::: Rejected both, although one candidate does satisfy it.
+~plan Squaring can invent answers, so test each one in the first equation.
 >> [[plot -7 6 -4 6 | grid | fn sqrt(x+6) ; -6 6 | dash 1,0 | pt 3,3 se (3, 3) | open -2,-2]] || The graphs meet only at x = 3.
->> $x = 3$: $\; \sqrt{3 + 6} = \sqrt{9} = 3$ || Check in the original equation. The sides are equal, so keep it.
->> $x = -2$: $\; \sqrt{-2 + 6} = \sqrt{4} = 2 \ne -2$ || The sides are different, so reject it.
+>> $x = 3$: $\; \sqrt{3 + 6} = \sqrt{9} = 3$ || Both sides match, so keep it.
+~rule Solution of an equation | the value must make both sides equal
+>> $x = -2$: $\; \sqrt{-2 + 6} = \sqrt{4} = 2 \ne -2$ || The sides differ, so reject it.
+~rule Squaring both sides | $A = \sqrt{x + 6}$, $B = x$
+~check A square root is never negative, so no solution can be below $0$.
 @@mcq 14,15 | Definition
 Which is equal to $\sqrt[3]{x}\cdot x^{-1}$?
 * $x^{-2/3}$ :: $\tfrac13 - 1 = -\tfrac23$.
-- $x^{-1/3}$ :: Add the exponents $\tfrac13$ and $-1$.
-- $x^{4/3}$ :: The second exponent is negative.
-- $x^{-1/9}$ :: Exponents add when you multiply powers.
->> $\sqrt[3]{x} = x^{1/3}$ || Write the root as a power.
+- $x^{-1/3}$ :: Add the exponents $\tfrac13$ and $-1$. ::: Took one half of $\tfrac23$ for the answer's sign and size.
+- $x^{4/3}$ :: The second exponent is negative. ::: Gave the second exponent the wrong sign.
+- $x^{-1/9}$ :: Exponents add when you multiply powers. ::: Multiplied exponents when the powers are multiplied.
+~plan Write the root as a power, so both factors are powers of $x$.
+>> $\sqrt[3]{x} = x^{1/3}$ || Change the root into a power.
+~rule Rational exponent | $m = 1$, $n = 3$
 >> $x^{1/3} \cdot x^{-1} = x^{1/3 - 1}$ || Add the exponents.
->> $= x^{1/3 - 3/3} = x^{-2/3}$ || Use the common denominator $3$.
+~rule Product rule | the exponents are $\tfrac13$ and $-1$
+>> $= x^{1/3 - 3/3} = x^{-2/3}$ || Use the denominator $3$.
+~check With $x = 8$ the product is $2 \cdot \tfrac18 = \tfrac14$, which is $8^{-2/3}$.
 @@mcq 16 | First step
 To solve $4^{x} = 8$, what should you write first?
 * $2^{2x} = 2^3$ :: Both sides become powers of 2.
-- $x = 2$ :: $4^2 = 16$.
-- $4x = 8$ :: That treats an exponent as a multiplier.
-- $4^x = 4^2$ :: $4^2$ is $16$, not $8$.
->> $(2^2)^x = 2^3$ || Both $4$ and $8$ are powers of $2$.
->> $2^{2x} = 2^3$, so $2x = 3$ || Multiply the exponents, then set them equal.
+- $x = 2$ :: $4^2 = 16$. ::: Solved for $x$ by dividing exponents as if they were factors.
+- $4x = 8$ :: That treats an exponent as a multiplier. ::: Read $4^x$ as $4$ times $x$.
+- $4^x = 4^2$ :: $4^2$ is $16$, not $8$. ::: Replaced $8$ with a number that is not equal to it.
+~plan Find one base that builds both numbers.
+>> $(2^2)^x = 2^3$ || Write $4$ and $8$ with base $2$.
+>> $2^{2x} = 2^3$, so $2x = 3$ || Multiply the exponents, then match them.
+~rule Power of a power | the exponents are $2$ and $x$
+~rule Matching exponents | the base is $2$
 >> $x = \tfrac{3}{2}$ || Divide both sides by $2$.
+~check Going back, $4^{3/2} = (\sqrt{4})^3 = 8$.
 @@mcq 8 | Common mistake
 Solving $\dfrac{x^2}{x+2} = \dfrac{4}{x+2}$ gives which solutions?
 * $x = 2$ only :: $x = -2$ makes the denominator zero.
-- $x = \pm 2$ :: One of these is not allowed.
-- $x = -2$ only :: That value must be rejected.
-- $x = 4$ :: $x^2 = 4$, not $x = 4$.
->> $x \ne -2$ || Write the restriction first, because $x + 2$ cannot be zero.
->> $x^2 = 4$, so $x = \pm 2$ || The denominators match, so the numerators are equal.
->> $x = 2$ || Reject $x = -2$, because of the restriction.
+- $x = \pm 2$ :: One of these is not allowed. ::: Kept the value that divides by zero.
+- $x = -2$ only :: That value must be rejected. ::: Kept only the barred value and dropped the good one.
+- $x = 4$ :: $x^2 = 4$, not $x = 4$. ::: Stopped at the square of the unknown.
+~plan Note what $x$ may not be, then compare the numerators.
+>> $x \ne -2$ || Write the restriction first.
+~rule Excluded values | $x + 2$ cannot be zero
+>> $x^2 = 4$, so $x = \pm 2$ || The denominators match, so the numerators must too.
+~rule Square roots of a number | the number is $4$
+>> $x = 2$ || Reject $-2$.
+~check At $x = 2$ each side of the equation equals $1$.
 @@frq 1 | On-level | Combine polynomials
 (a) [3] Simplify $(5x^3 - x^2 + 2) - (2x^3 + 4x^2 - 3x)$.
->> $5x^3 - x^2 + 2 - 2x^3 - 4x^2 + 3x$ || Change the sign of every term in the second bracket. || M1
->> $(5x^3 - 2x^3) + (-x^2 - 4x^2) + 3x + 2$ || Group like terms. || A1
+~plan Subtracting a bracket changes the sign of everything inside it.
+>> $5x^3 - x^2 + 2 - 2x^3 - 4x^2 + 3x$ || Flip each sign in the second bracket. || M1
+~rule Distributive property | the factor is $-1$
+>> $(5x^3 - 2x^3) + (-x^2 - 4x^2) + 3x + 2$ || Group terms with the same power. || A1
 >> $3x^3 - 5x^2 + 3x + 2$ || Combine each group. || A1
+~rule Like terms | the powers $x^3$ and $x^2$ are kept
+~check Setting $x = 1$, the question gives $6 - 3 = 3$, and so does the answer.
 = $3x^3 - 5x^2 + 3x + 2$
 @@frq 2 | On-level | Expand
 (a) [3] Expand and simplify $(x - 2)(x^2 + 2x + 4)$.
->> $x(x^2 + 2x + 4) - 2(x^2 + 2x + 4)$ || Multiply the second bracket by each term of the first. || M1
+~plan Every term of the first bracket must meet every term of the second.
+>> $x(x^2 + 2x + 4) - 2(x^2 + 2x + 4)$ || Split the first bracket. || M1
+~rule Distributive property | the multipliers are $x$ and $-2$
 >> $x^3 + 2x^2 + 4x - 2x^2 - 4x - 8$ || Write all six products. || A1
->> $x^3 - 8$ || Combine like terms. The $x^2$ and $x$ terms cancel. || A1
+>> $x^3 - 8$ || Combine. Two pairs cancel. || A1
+~rule Like terms | $2x^2 - 2x^2 = 0$ and $4x - 4x = 0$
 >> [[area x² 2x 4 | x −2 | x³ 2x² 4x ; −2x² −4x −8]] || The middle parts cancel in pairs.
+~check This is a difference of cubes, so it must be zero at $x = 2$, and $8 - 8 = 0$.
 = $x^3 - 8$
 @@frq 3 | On-level | Solve with a common factor
 (a) [3] Solve $3x^2 = 24x$.
->> $3x^2 - 24x = 0$ || Subtract $24x$ from both sides, so that one side is zero. || M1
->> $3x(x - 8) = 0$ || Take out the GCF, $3x$. || A1
+~plan Keep every solution: bring everything to one side and factor, rather than divide by $x$.
+>> $3x^2 - 24x = 0$ || Make one side zero. || M1
+>> $3x(x - 8) = 0$ || Take out the greatest common factor. || A1
+~rule Greatest common factor | it is $3x$
 >> $x = 0$ or $x = 8$ || Set each factor equal to zero. || A1
+~rule Zero product property | the factors are $3x$ and $x - 8$
 !> Dividing both sides by $x$ loses the solution $x = 0$.
 >> [[plot -3 10 -30 230 | fn 3x^2 | dash 24,0 | pt 0,0 s x = 0 | pt 8,192 w x = 8]]
+~check Substituting $8$ makes each side $192$. Substituting $0$ makes each side vanish.
 = $x = 0$ or $x = 8$
 @@frq 4 | On-level | Solve by factoring
 (a) [3] Solve $x^2 - 2x - 35 = 0$.
+~plan The middle and end numbers tell you which pair to look for.
 # Method 1: Factor
->> Product $-35$ and sum $-2$: $\; -7$ and $5$ || Find two numbers that multiply to $c$ and add to $b$. || M1
+>> Product $-35$ and sum $-2$: $\; -7$ and $5$ || Find the pair. || M1
 >> $(x - 7)(x + 5) = 0$ || Write one number in each bracket. || A1
+~rule Factoring a trinomial | $p = -7$, $q = 5$
 >> $x = 7$ or $x = -5$ || Set each factor equal to zero. || A1
+~rule Zero product property | one of the two brackets is zero
 # Method 2: Complete the square
->> $x^2 - 2x + 1 = 35 + 1$ || Add $35$, then add $(-1)^2 = 1$ to both sides. || M1
+>> $x^2 - 2x + 1 = 35 + 1$ || Move $35$ across and add $1$ to both sides. || M1
+~rule Completing the square | half of $-2$ is $-1$, and its square is $1$
 >> $(x - 1)^2 = 36$ || Write the left side as a square. || A1
->> $x - 1 = \pm 6$, so $x = 7$ or $x = -5$ || Take both square roots, then add $1$. || A1
+~rule Square of a binomial | $a = x$, $b = 1$
+>> $x - 1 = \pm 6$, so $x = 7$ or $x = -5$ || Take both roots, then add $1$. || A1
+~rule Square roots of a number | the number is $36$
 >> [[plot -8 10 -40 25 | fn x^2-2x-35 | pt -5,0 sw (−5, 0) | pt 7,0 se (7, 0)]]
+~check The roots add to $2$ and multiply to $-35$, matching the coefficients.
 = $x = 7$ or $x = -5$
 @@frq 5 | On-level | Split the middle term
 (a) [4] Solve $3x^2 + 10x - 8 = 0$.
+~plan With a coefficient on $x^2$, split the middle term, or use the formula.
 # Method 1: Split the middle term
->> $ac = 3 \times (-8) = -24$, $b = 10$: $\; 12$ and $-2$ || Find two numbers that multiply to $ac$ and add to $b$. || M1
->> $3x^2 + 12x - 2x - 8 = 3x(x + 4) - 2(x + 4) = 0$ || Split $10x$ into $12x - 2x$, then factor each pair. || A1
->> $(x + 4)(3x - 2) = 0$ || Take out the common bracket. || A1
+>> $3 \times (-8) = -24$ with sum $10$: $\; 12$ and $-2$ || Find the pair. || M1
+>> $3x^2 + 12x - 2x - 8 = 3x(x + 4) - 2(x + 4) = 0$ || Split $10x$, then factor each pair. || A1
+~rule Splitting the middle term | $ac = -24$, $p = 12$, $q = -2$
+>> $(x + 4)(3x - 2) = 0$ || Take out the shared bracket. || A1
+~rule Factoring by grouping | the shared bracket is $x + 4$
 >> $x = -4$ or $x = \tfrac{2}{3}$ || Set each factor equal to zero. || A1
+~rule Zero product property | either $x + 4$ or $3x - 2$ is zero
 # Method 2: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{-10 \pm \sqrt{10^2 - 4(3)(-8)}}{2(3)}$ || Write the formula. Substitute $a = 3$, $b = 10$ and $c = -8$. || M1
->> $x = \dfrac{-10 \pm \sqrt{196}}{6}$ || $100 + 96 = 196$. || A1
->> $x = \dfrac{-10 \pm 14}{6}$ || $\sqrt{196} = 14$. || A1
->> $x = \tfrac{4}{6} = \tfrac{2}{3}$ or $x = \tfrac{-24}{6} = -4$ || Use $+$ and then $-$. || A1
+>> $x = \dfrac{-10 \pm \sqrt{10^2 - 4(3)(-8)}}{2(3)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 3$, $b = 10$, $c = -8$
+>> $x = \dfrac{-10 \pm \sqrt{196}}{6}$ || Add $100$ and $96$. || A1
+>> $x = \dfrac{-10 \pm 14}{6}$ || Take the root. || A1
+>> $x = \tfrac{4}{6} = \tfrac{2}{3}$ or $x = \tfrac{-24}{6} = -4$ || Use each sign in turn. || A1
 >> [[plot -6 3 -18 12 | fn 3x^2+10x-8 | pt -4,0 sw (−4, 0) | pt 0.667,0 se 2/3]]
+~check Both routes give the same pair, and their product is $-\tfrac83$, as $c \div a$ should be.
 = $x = -4$ or $x = \tfrac{2}{3}$
 @@frq 6 | Basic | Square patterns
 (a) [2] Factor $81 - 4x^2$.
+~plan Two squares with a minus between them split into a sum and a difference.
 >> $81 - 4x^2 = 9^2 - (2x)^2$ || Write both terms as squares. || M1
->> $(9 - 2x)(9 + 2x)$ || Use $a^2 - b^2 = (a - b)(a + b)$. || A1
+>> $(9 - 2x)(9 + 2x)$ || Apply the pattern. || A1
+~rule Difference of squares | $a = 9$, $b = 2x$
+~check Multiplying out gives $81 + 18x - 18x - 4x^2$, and the middle pair vanishes.
 = $(9 - 2x)(9 + 2x)$
 (b) [2] Factor $x^2 - 18x + 81$.
->> $81 = 9^2$ and $2(x)(9) = 18x$ || The last term is a square, and the middle term has the size $2ab$. So the pattern fits. || M1
->> $(x - 9)^2$ || Use $a^2 - 2ab + b^2 = (a - b)^2$. || A1
+~plan Test whether the ends are squares and the middle is twice their product.
+>> $81 = 9^2$ and $2(x)(9) = 18x$ || The pattern fits. || M1
+>> $(x - 9)^2$ || Write it as one square. || A1
+~rule Square of a binomial | $a = x$, $b = 9$
 >> [[area x −9 | x −9 | x² −9x ; −9x 81]]
+~check Trying $x = 10$ gives $100 - 180 + 81 = 1$, which is $1^2$.
 = $(x - 9)^2$
 @@frq 7 | On-level | Factor completely
 (a) [4] Factor $4x^3 - 4x^2 - 24x$ completely.
->> $4x(x^2 - x - 6)$ || Take out the GCF. $4$ and $x$ divide every term. || M1A1
->> Product $-6$ and sum $-1$: $\; -3$ and $2$ || Find the numbers for the trinomial. || M1
+~plan Take out what all terms share before looking at the trinomial.
+>> $4x(x^2 - x - 6)$ || Remove the common factor. || M1A1
+~rule Greatest common factor | $4$ and $x$ divide every term
+>> Product $-6$ and sum $-1$: $\; -3$ and $2$ || Find the pair for the trinomial. || M1
 >> $4x(x - 3)(x + 2)$ || Keep $4x$ in front. || A1
+~rule Factoring a trinomial | $p = -3$, $q = 2$
+~check At $x = 1$, $4 \cdot (-2) \cdot 3 = -24$, the same as $4 - 4 - 24$.
 = $4x(x - 3)(x + 2)$
 @@frq 8 | On-level | Proportion
 (a) [4] Solve $\dfrac{x}{x + 3} = \dfrac{4}{x}$.
->> $x \cdot x = 4(x + 3)$ || Cross multiply. Note that $x \ne -3$ and $x \ne 0$. || M1
->> $x^2 - 4x - 12 = 0$ || Expand, then make one side zero. || A1
->> $(x - 6)(x + 2) = 0$ || Two numbers with product $-12$ and sum $-4$ are $-6$ and $2$. || M1
->> $x = 6$ or $x = -2$ || Set each factor equal to zero. Neither value makes a denominator zero. || A1
+~plan One fraction on each side, so cross multiply, after noting the barred values.
+>> $x \cdot x = 4(x + 3)$ || Cross multiply, with $x \ne -3$ and $x \ne 0$. || M1
+~rule Cross multiplication | the fractions are $\dfrac{x}{x + 3}$ and $\dfrac4x$
+~rule Excluded values | neither $x + 3$ nor $x$ may be zero
+>> $x^2 - 4x - 12 = 0$ || Expand and make one side zero. || A1
+>> $(x - 6)(x + 2) = 0$ || Factor the quadratic. || M1
+~rule Factoring a trinomial | $p = -6$, $q = 2$
+>> $x = 6$ or $x = -2$ || Neither value is barred. || A1
+~rule Zero product property | set each bracket equal to zero
+~check The first answer gives $\tfrac23$ on each side, and the second gives $-2$ on each side.
 = $x = 6$ or $x = -2$
 @@frq 9 | On-level | Complete the square
 (a) [4] Solve $x^2 + 10x + 7 = 0$ by completing the square.
+~plan Make the left side a perfect square, keeping the equation balanced.
 >> [[area x 5 | x 5 | x² 5x ; 5x 25]] || x² + 10x needs 25 more to be a complete square.
->> $x^2 + 10x + 25 = -7 + 25$ || Subtract $7$. Half of $10$ is $5$, and $5^2 = 25$, so add $25$ to both sides. || M1
+>> $x^2 + 10x + 25 = -7 + 25$ || Move $7$ across and add $25$ to both sides. || M1
+~rule Completing the square | half of $10$ is $5$, and $5^2 = 25$
 >> $(x + 5)^2 = 18$ || Write the left side as a square. || A1
->> $x + 5 = \pm\sqrt{18} = \pm 3\sqrt{2}$ || Take both square roots, with $18 = 9 \times 2$. || M1
->> $x = -5 \pm 3\sqrt{2}$ || Subtract $5$ from both sides. || A1
+~rule Square of a binomial | $a = x$, $b = 5$
+>> $x + 5 = \pm\sqrt{18} = \pm 3\sqrt{2}$ || Take both roots and simplify. || M1
+~rule Square roots of a number | the number is $18$
+~rule Product of roots | $18 = 9 \times 2$
+>> $x = -5 \pm 3\sqrt{2}$ || Subtract $5$. || A1
+~check The two roots add to $-10$ and multiply to $25 - 18 = 7$.
 = $x = -5 \pm 3\sqrt{2}$
 @@frq 10 | On-level | Quadratic formula
 (a) [4] Solve $2x^2 + 3x - 1 = 0$.
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ || Write the formula, because the quadratic does not factor with integers. || M1
->> $x = \dfrac{-3 \pm \sqrt{3^2 - 4(2)(-1)}}{2(2)}$ || Substitute $a = 2$, $b = 3$ and $c = -1$. || A1
->> $x = \dfrac{-3 \pm \sqrt{9 + 8}}{4}$ || $-4(2)(-1) = +8$. || A1
->> $x = \dfrac{-3 \pm \sqrt{17}}{4}$ || $17$ has no square factor, so stop here. || A1
+~plan No whole numbers factor this, so go straight to the formula.
+>> Use the quadratic formula on $2x^2 + 3x - 1 = 0$ || No pair of whole numbers factors it. || M1
+~rule Quadratic formula | it solves any equation of this shape
+>> $x = \dfrac{-3 \pm \sqrt{3^2 - 4(2)(-1)}}{2(2)}$ || Substitute $2$, $3$ and $-1$. || A1
+>> $x = \dfrac{-3 \pm \sqrt{9 + 8}}{4}$ || Two negatives make $+8$. || A1
+>> $x = \dfrac{-3 \pm \sqrt{17}}{4}$ || The root cannot be simplified. || A1
 >> [[plot -4 2 -4 8 | fn 2x^2+3x-1 | pt -1.781,0 sw −1.78 | pt 0.281,0 se 0.281]]
+~check The roots add to $-\tfrac32$, which equals $-b$ divided by $a$.
 = $x = \dfrac{-3 \pm \sqrt{17}}{4}$
 @@frq 11 | On-level | Complex arithmetic
 (a) [3] Simplify $(2 - 3i)(5 + i)$.
->> $10 + 2i - 15i - 3i^2$ || Multiply each term by each term. || M1
->> $10 - 13i - 3(-1)$ || Combine $2i - 15i$, and replace $i^2$ with $-1$. || A1
->> $13 - 13i$ || Combine the real parts: $10 + 3$. || A1
+~plan Multiply as with any two brackets, then use what $i^2$ means.
+>> $10 + 2i - 15i - 3i^2$ || Write the four products. || M1
+~rule Distributive property | each term of $2 - 3i$ multiplies $5 + i$
+>> $10 - 13i - 3(-1)$ || Collect the $i$ terms and replace $i^2$. || A1
+~rule Imaginary unit | $i^2 = -1$
+>> $13 - 13i$ || Add the real parts. || A1
+~rule Like terms | $10 + 3 = 13$
+~check Sizes multiply too: $13 \cdot 26 = 338$, and $13^2 + 13^2 = 338$.
 = $13 - 13i$
 @@frq 12 | On-level | Complex solutions
 (a) [4] Solve $x^2 - 2x + 10 = 0$.
+~plan A negative number will appear under the root, so expect a pair with $i$.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{2 \pm \sqrt{(-2)^2 - 4(1)(10)}}{2(1)}$ || Write the formula. Substitute $a = 1$, $b = -2$ and $c = 10$. || M1
->> $x = \dfrac{2 \pm \sqrt{-36}}{2}$ || $4 - 40 = -36$. || A1
->> $x = \dfrac{2 \pm 6i}{2}$ || $\sqrt{-36} = 6i$. || A1
+>> $x = \dfrac{2 \pm \sqrt{(-2)^2 - 4(1)(10)}}{2(1)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = -2$, $c = 10$
+>> $x = \dfrac{2 \pm \sqrt{-36}}{2}$ || Work out $4 - 40$. || A1
+>> $x = \dfrac{2 \pm 6i}{2}$ || Rewrite the root. || A1
+~rule Imaginary unit | $k = 36$
 >> $x = 1 \pm 3i$ || Divide both terms by $2$. || A1
+~rule Splitting a fraction | both $2$ and $6i$ sit over $2$
 # Method 2: Complete the square
->> $x^2 - 2x + 1 = -10 + 1$ || Subtract $10$, then add $(-1)^2 = 1$ to both sides. || M1
->> $(x - 1)^2 = -9$ || Write the left side as a square. || A1
->> $x - 1 = \pm 3i$ || Take both square roots, with $\sqrt{-9} = 3i$. || A1
+>> $x^2 - 2x + 1 = -10 + 1$ || Move $10$ across and add $1$. || M1
+~rule Completing the square | half of $-2$ is $-1$
+>> $(x - 1)^2 = -9$ || Write the square. || A1
+~rule Square of a binomial | $a = x$, $b = 1$
+>> $x - 1 = \pm 3i$ || Take both roots. || A1
+~rule Roots of a negative number | $k = 9$
 >> $x = 1 \pm 3i$ || Add $1$ to both sides. || A1
 >> [[plot -3 5 -2 20 | fn x^2-2x+10 | pt 1,9 s (1, 9)]] || The graph does not meet the x-axis.
+~check The pair adds to $2$ and multiplies to $1 + 9 = 10$.
 = $x = 1 \pm 3i$
 @@frq 13 | Advanced | Root equation
 (a) [4] Solve $\sqrt{3x + 10} = x + 2$.
->> $3x + 10 = (x + 2)^2 = x^2 + 4x + 4$ || Square both sides. Remember the middle term. || M1
->> $x^2 + x - 6 = 0$, so $(x + 3)(x - 2) = 0$ || Make one side zero. Two numbers with product $-6$ and sum $1$ are $3$ and $-2$. || A1
->> $x = 2$: $\; \sqrt{16} = 4$ and $2 + 2 = 4$ || Check in the original equation. The sides are equal, so keep $x = 2$. || A1
->> $x = -3$: $\; \sqrt{1} = 1$ but $-3 + 2 = -1$ || Check. The sides are different, so $x = -3$ is extraneous. || R1
+~plan Square to remove the root, then let the first equation judge both answers.
+>> $3x + 10 = (x + 2)^2 = x^2 + 4x + 4$ || Square both sides, keeping the middle term. || M1
+~rule Squaring both sides | $A = \sqrt{3x + 10}$, $B = x + 2$
+~rule Square of a binomial | $a = x$, $b = 2$
+>> $x^2 + x - 6 = 0$, so $(x + 3)(x - 2) = 0$ || Make one side zero and factor. || A1
+~rule Factoring a trinomial | $p = 3$, $q = -2$
+>> $x = 2$: $\; \sqrt{16} = 4$ and $2 + 2 = 4$ || The sides match, so keep $2$. || A1
+~rule Solution of an equation | test in the equation with the root
+>> $x = -3$: $\; \sqrt{1} = 1$ but $-3 + 2 = -1$ || The sides differ, so $-3$ is extraneous. || R1
 >> [[plot -5 6 -5 7 | grid | fn sqrt(3x+10) ; -3.333 6 | dash 1,2 | pt 2,4 se (2, 4) | open -3,-1]] || The graphs meet only at x = 2.
+~check The right side must not be negative, so only values of $x$ from $-2$ upward could ever work.
 = $x = 2$
 @@frq 14 | On-level | Exponent rules
 (a) [3] Simplify $\dfrac{(4a^{3}b^{-2})^2}{8a^{-1}b}$ with positive exponents.
->> $(4a^3b^{-2})^2 = 16a^6b^{-4}$ || Square every factor on the top. Multiply the exponents by $2$. || M1
->> $\dfrac{16}{8} \cdot a^{6 - (-1)} \cdot b^{-4 - 1} = 2a^7b^{-5}$ || Divide the numbers and subtract the exponents. || A1
->> $\dfrac{2a^7}{b^5}$ || Write $b^{-5}$ as $\tfrac{1}{b^5}$. || A1
+~plan Clear the bracket first, then handle numbers and each letter separately.
+>> $(4a^3b^{-2})^2 = 16a^6b^{-4}$ || Square every factor on top. || M1
+~rule Power of a product | each of $4$, $a^3$, $b^{-2}$ is squared
+~rule Power of a power | the exponents are doubled
+>> $\dfrac{16}{8} \cdot a^{6 - (-1)} \cdot b^{-4 - 1} = 2a^7b^{-5}$ || Divide, subtracting exponents. || A1
+~rule Quotient rule | once for $a$ and once for $b$
+>> $\dfrac{2a^7}{b^5}$ || Move the negative power below. || A1
+~rule Negative exponent | the base is $b$ and the exponent is $5$
+~check With $a = b = 1$ the question is $\tfrac{16}{8} = 2$, as the answer says.
 = $\dfrac{2a^7}{b^5}$
 @@frq 15 | On-level | Rational exponents
 (a) [3] Evaluate $8^{4/3} - 9^{-1/2}$.
->> $8^{4/3} = (\sqrt[3]{8})^4 = 2^4 = 16$ || The denominator is the root and the numerator is the power. || A1
->> $9^{-1/2} = \dfrac{1}{\sqrt{9}} = \dfrac{1}{3}$ || The negative sign means reciprocal, and the power $\tfrac{1}{2}$ means square root. || A1
->> $16 - \dfrac{1}{3} = \dfrac{48}{3} - \dfrac{1}{3} = \dfrac{47}{3}$ || Subtract with the common denominator $3$. || A1
+~plan Work out each power on its own, then subtract.
+>> $8^{4/3} = (\sqrt[3]{8})^4 = 2^4 = 16$ || Root first, then power. || A1
+~rule Rational exponent | $m = 4$, $n = 3$
+>> $9^{-1/2} = \dfrac{1}{\sqrt{9}} = \dfrac{1}{3}$ || Flip, then take the square root. || A1
+~rule Negative exponent | the exponent is $\tfrac12$ below the line
+>> $16 - \dfrac{1}{3} = \dfrac{48}{3} - \dfrac{1}{3} = \dfrac{47}{3}$ || Subtract in thirds. || A1
+~rule Adding fractions | the denominator is $3$
+~check The result should be a little below $16$, and $\tfrac{47}{3}$ is about $15.7$.
 = $\dfrac{47}{3}$
 @@frq 16 | Advanced | Exponential equation
 (a) [4] Solve $27^{x+1} = 9^{2x - 1}$.
->> $(3^3)^{x + 1} = (3^2)^{2x - 1}$ || $27$ and $9$ are both powers of $3$. || M1
->> $3^{3x + 3} = 3^{4x - 2}$ || Multiply the exponents. Each number multiplies the whole bracket. || A1
->> $3x + 3 = 4x - 2$ || The bases match, so set the exponents equal. || M1
->> $x = 5$ || Subtract $3x$ and add $2$ on both sides. || A1
+~plan Both numbers are powers of $3$, which turns the problem into a linear equation.
+>> $(3^3)^{x + 1} = (3^2)^{2x - 1}$ || Rewrite with base $3$. || M1
+>> $3^{3x + 3} = 3^{4x - 2}$ || Multiply the exponents. || A1
+~rule Power of a power | each inner exponent multiplies the whole bracket
+~rule Distributive property | $3(x + 1) = 3x + 3$
+>> $3x + 3 = 4x - 2$ || Match the exponents. || M1
+~rule Matching exponents | the base is $3$
+>> $x = 5$ || Collect $x$ on one side. || A1
+~check Each side comes to $3^{18}$ when $x = 5$.
 = $x = 5$
 @@frq 2,4,10 | Multistage | A garden path
 A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way around it.
@@ -228,21 +355,35 @@ A rectangular garden is $8$ m by $6$ m. A path of width $x$ m goes all the way a
 [[geo auto 270 190 | poly 0,0 12,0 12,10 0,10 | part 2,2 10,2 10,8 2,8 | side 2,8 10,8 8 m | side 10,8 10,2 6 m | name 6,4.4 garden | seg 6,0 6,2 | tag 6,1 e x]]
 
 (a) [2] Write an expression for the total area of the garden and path.
->> Length $8 + x + x$, width $6 + x + x$ || The path adds $x$ at both ends of each side. || M1
->> $(8 + 2x)(6 + 2x)$ || Area is length times width. || A1
+~plan Picture the path adding its width twice to each side of the garden.
+>> Length $8 + x + x$, width $6 + x + x$ || The path is at both ends. || M1
+>> $(8 + 2x)(6 + 2x)$ || Multiply length by width. || A1
+~rule Area of a rectangle | $l = 8 + 2x$, $w = 6 + 2x$
+~check With no path, $x = 0$, this gives the garden's $48$ square meters.
 = $(8 + 2x)(6 + 2x)$
 (b) [2] The path alone has an area of $72$ m². Show that $x^2 + 7x - 18 = 0$.
->> $(8 + 2x)(6 + 2x) - 8 \times 6 = 72$ || Path area is the total area minus the garden area. || M1
->> $48 + 28x + 4x^2 - 48 = 72$, so $4x^2 + 28x - 72 = 0$ || Expand, combine like terms and subtract $72$. || A1
+~plan The path is what remains when the garden is removed from the big rectangle.
+>> $(8 + 2x)(6 + 2x) - 8 \times 6 = 72$ || Subtract the garden. || M1
+~rule Area of a rectangle | the garden is $8$ by $6$
+>> $48 + 28x + 4x^2 - 48 = 72$, so $4x^2 + 28x - 72 = 0$ || Expand and collect. || A1
+~rule Distributive property | four products come from the two brackets
 >> $x^2 + 7x - 18 = 0$ || Divide every term by $4$. || AG
+~check At $x = 2$ the big rectangle is $12 \times 10 = 120$, which is $72$ more than $48$.
 = $x^2 + 7x - 18 = 0$
 (c) [2] Find the width of the path.
->> $(x + 9)(x - 2) = 0$ || Two numbers with product $-18$ and sum $7$ are $9$ and $-2$. || M1
->> $x = 2$ m || Reject $x = -9$, because a width is positive. || A1
+~plan Factor, then keep only the answer that can be a width.
+>> $(x + 9)(x - 2) = 0$ || Find numbers with product $-18$ and sum $7$. || M1
+~rule Factoring a trinomial | $p = 9$, $q = -2$
+>> $x = 2$ m || A width cannot be $-9$. || A1
+~rule Zero product property | one bracket must be zero
+~check Substituting, $4 + 14 - 18$ is zero.
 = $2$ m
 (d) [2] Find the perimeter of the outer edge of the path.
->> Outer length $8 + 2(2) = 12$, outer width $6 + 2(2) = 10$ || Substitute $x = 2$. || M1
->> $P = 2(l + w) = 2(12 + 10) = 44$ m || Use the formula for the perimeter of a rectangle. || A1
+~plan Find the outer sides, then go once round them.
+>> Outer length $8 + 2(2) = 12$, outer width $6 + 2(2) = 10$ || Put in $x = 2$. || M1
+>> $2(12 + 10) = 44$ m || Add and double. || A1
+~rule Perimeter of a rectangle | $l = 12$, $w = 10$
+~check The garden's $28$ m edge gains $8$ widths of path, $28 + 16 = 44$.
 = $44$ m
 @@frq 3,9,10 | Multistage | A fountain
 Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distance $x$ meters.
@@ -250,74 +391,127 @@ Water from a fountain has height $h = -x^2 + 4x + 5$ meters at horizontal distan
 [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | xl distance x (m) | yl height h (m) | noxt | noyt]]
 
 (a) [2] At what distance does the water land?
->> $-x^2 + 4x + 5 = 0$, so $-(x^2 - 4x - 5) = -(x - 5)(x + 1) = 0$ || The water lands where $h = 0$. Take out $-1$, then factor. || M1
->> $x = 5$ m || Reject $x = -1$, because it is behind the fountain. || A1
+~plan Landing means height zero, so solve for where the curve meets the ground.
+>> $-(x^2 - 4x - 5) = -(x - 5)(x + 1) = 0$ || Take out $-1$, then factor. || M1
+~rule Intercepts | the ground is $h = 0$
+~rule Factoring a trinomial | $p = -5$, $q = 1$
+>> $x = 5$ m || A distance behind the fountain, $-1$, is rejected. || A1
+~rule Zero product property | either bracket may be zero
 >> [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 5,0 ne (5, 0) | xl distance x (m) | yl height h (m)]]
+~check At $x = 5$ the height is $-25 + 20 + 5 = 0$.
 = $5$ m
 (b) [3] Complete the square to find the greatest height.
+~plan Rewrite the height as a number minus a square, so the largest value can be read.
 >> $h = -(x^2 - 4x) + 5$ || Take $-1$ out of the first two terms. || M1
->> $h = -(x^2 - 4x + 4 - 4) + 5 = -(x - 2)^2 + 9$ || Add and subtract $(-2)^2 = 4$ inside. The $-4$ becomes $+4$ outside. || A1
->> $9$ m || $-(x - 2)^2$ is never positive, so $h$ is greatest when $x = 2$. || A1
-!> Check with $x = -\tfrac{b}{2a} = -\tfrac{4}{2(-1)} = 2$ and $h = -4 + 8 + 5 = 9$.
+>> $h = -(x^2 - 4x + 4 - 4) + 5 = -(x - 2)^2 + 9$ || Add and subtract $4$ inside. || A1
+~rule Completing the square | half of $-4$ is $-2$
+~rule Vertex form | the vertex is $(2, 9)$
+>> $9$ m || The square is never negative, so it can only lower $9$. || A1
+~rule A square is never negative | $(x - 2)^2 \ge 0$
+!> Check with $x = -\tfrac{b}{2a} = 2$ and $h = -4 + 8 + 5 = 9$.
 >> [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 2,9 n (2, 9) | xl distance x (m) | yl height h (m)]]
+~check Heights at $x = 1$ and $x = 3$ are both $8$, a little under the top.
 = $9$ m
 (c) [3] A sign is $8$ m high. At which distances is the water exactly at $8$ m?
+~plan Set the height equal to the height of the sign and solve.
 # Method 1: Factor
->> $-x^2 + 4x + 5 = 8$, so $-x^2 + 4x - 3 = 0$ || Set $h = 8$ and subtract $8$ from both sides. || M1
->> $x^2 - 4x + 3 = 0$, so $(x - 1)(x - 3) = 0$ || Multiply by $-1$, then factor. || A1
->> $x = 1$ m and $x = 3$ m || Set each factor equal to zero. Both are between $0$ and $5$. || A1
+>> $-x^2 + 4x + 5 = 8$, so $-x^2 + 4x - 3 = 0$ || Make one side zero. || M1
+>> $x^2 - 4x + 3 = 0$, so $(x - 1)(x - 3) = 0$ || Change all signs, then factor. || A1
+~rule Factoring a trinomial | $p = -1$, $q = -3$
+>> $x = 1$ m and $x = 3$ m || Both lie on the path of the water. || A1
+~rule Zero product property | there are two brackets
 # Method 2: Use the completed square
->> $-(x - 2)^2 + 9 = 8$ || Use the form from part (b). || M1
->> $(x - 2)^2 = 1$, so $x - 2 = \pm 1$ || Subtract $9$, multiply by $-1$, then take both square roots. || A1
->> $x = 3$ m and $x = 1$ m || Add $2$ in each case. || A1
+>> $-(x - 2)^2 + 9 = 8$ || Use the form found before. || M1
+>> $(x - 2)^2 = 1$, so $x - 2 = \pm 1$ || Isolate the square and take both roots. || A1
+~rule Square roots of a number | the number is $1$
+>> $x = 3$ m and $x = 1$ m || Add $2$. || A1
 >> [[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | ha 8 | pt 1,8 nw 1 | pt 3,8 ne 3 | xl distance x (m) | yl height h (m)]]
+~check The two distances are equally far from the highest point at $2$.
 = At $1$ m and $3$ m
 (d) [2] Can the water ever reach $10$ m? Explain using your answer to (b).
->> The greatest height is $9$ m || Use the result of part (b). || M1
->> $10 > 9$, so the water cannot reach $10$ m || The equation $-(x - 2)^2 + 9 = 10$ needs $(x - 2)^2 = -1$, which has no real solution. || R1
+~plan Compare the wanted height with the greatest height.
+>> The greatest height is $9$ m || Read it from the completed square. || M1
+~rule Vertex of a parabola | this one opens downward
+>> $10 > 9$, so the water cannot reach $10$ m || Solving for $10$ would need $(x - 2)^2 = -1$. || R1
+~rule A square is never negative | no real number squares to $-1$
+~check The discriminant of $-x^2 + 4x - 5 = 0$ is $-4$, so there is no real distance.
 = No
 @@frq 11,12,13 | Multistage | Real or not
 Consider $x^2 - 4x + k = 0$.
 (a) [2] Solve it when $k = 3$.
->> $x^2 - 4x + 3 = 0$, so $(x - 1)(x - 3) = 0$ || Two numbers with product $3$ and sum $-4$ are $-1$ and $-3$. || M1
->> $x = 1$ or $x = 3$ || Set each factor equal to zero. || A1
+~plan With $3$ in place of $k$ the left side factors.
+>> $x^2 - 4x + 3 = 0$, so $(x - 1)(x - 3) = 0$ || Find the pair. || M1
+~rule Factoring a trinomial | $p = -1$, $q = -3$
+>> $x = 1$ or $x = 3$ || Read each bracket. || A1
+~rule Zero product property | a product of zero needs a zero factor
+~check The answers add to $4$ and multiply to $3$.
 = $x = 1$ or $x = 3$
 (b) [3] Solve it when $k = 8$.
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{4 \pm \sqrt{(-4)^2 - 4(1)(8)}}{2(1)}$ || Write the formula. Substitute $a = 1$, $b = -4$ and $c = 8$. || M1
->> $x = \dfrac{4 \pm \sqrt{-16}}{2} = \dfrac{4 \pm 4i}{2}$ || $16 - 32 = -16$, and $\sqrt{-16} = 4i$. || A1
->> $x = 2 \pm 2i$ || Divide both terms by $2$. || A1
+~plan With $8$ for $k$ nothing factors, so use the formula.
+>> $x = \dfrac{4 \pm \sqrt{(-4)^2 - 4(1)(8)}}{2(1)}$ || Substitute into the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = -4$, $c = 8$
+>> $x = \dfrac{4 \pm \sqrt{-16}}{2} = \dfrac{4 \pm 4i}{2}$ || Rewrite the root of a negative number. || A1
+~rule Imaginary unit | $k = 16$
+>> $x = 2 \pm 2i$ || Halve both terms. || A1
+~rule Splitting a fraction | both terms sit over $2$
 >> [[plot -2 6 -2 14 | fn x^2-4x+8 | pt 2,4 s (2, 4)]] || With k = 8 the graph does not meet the x-axis.
+~check Since $(x - 2)^2 = -4$ is the same equation, $x - 2$ must be $\pm 2i$.
 = $x = 2 \pm 2i$
 (c) [2] For which values of $k$ are the solutions not real?
->> $b^2 - 4ac = (-4)^2 - 4(1)(k) < 0$ || The solutions are not real when the discriminant is negative. || M1
->> $16 < 4k$, so $k > 4$ || Add $4k$ to both sides, then divide by $4$. || A1
+~plan Not real means the number under the root is negative.
+>> $(-4)^2 - 4(1)(k) < 0$ || Write the discriminant condition. || M1
+~rule Discriminant test | $a = 1$, $b = -4$, $c = k$
+>> $16 < 4k$, so $k > 4$ || Add $4k$, then divide by $4$. || A1
+~rule Multiplying by a positive number | dividing by $4$ keeps the inequality
 >> [[plot -2 6 -3 12 | fn x^2-4x+7 | fn x^2-4x+4 | fn x^2-4x+2]] || From top to bottom, k = 7, k = 4 and k = 2. The graph touches the x-axis when k = 4.
+~check The earlier cases fit: $k = 3$ gave real roots and $k = 8$ did not.
 = $k > 4$
 (d) [3] Solve $\sqrt{x} = x - 6$.
->> $x = (x - 6)^2 = x^2 - 12x + 36$ || Square both sides. Remember the middle term. || M1
->> $x^2 - 13x + 36 = 0$, so $(x - 9)(x - 4) = 0$ || Make one side zero. Two numbers with product $36$ and sum $-13$ are $-9$ and $-4$. || A1
->> $x = 9$: $\; \sqrt{9} = 3 = 9 - 6$. $\quad x = 4$: $\; \sqrt{4} = 2$ but $4 - 6 = -2$ || Check both. Keep $x = 9$ and reject $x = 4$. || A1
+~plan Square, solve the quadratic, and keep only what satisfies the root equation.
+>> $x = (x - 6)^2 = x^2 - 12x + 36$ || Square both sides, with the middle term. || M1
+~rule Squaring both sides | $A = \sqrt{x}$, $B = x - 6$
+~rule Square of a binomial | $a = x$, $b = 6$
+>> $x^2 - 13x + 36 = 0$, so $(x - 9)(x - 4) = 0$ || Make one side zero and factor. || A1
+~rule Factoring a trinomial | $p = -9$, $q = -4$
+>> $x = 9$: $\; \sqrt{9} = 3 = 9 - 6$. $\quad x = 4$: $\; \sqrt{4} = 2$ but $4 - 6 = -2$ || Keep $9$ and reject $4$. || A1
+~rule Solution of an equation | both sides must agree
 >> [[plot -1 13 -7 7 | grid | fn sqrt(x) | dash 1,-6 | pt 9,3 se (9, 3) | open 4,-2]] || The other answer, x = 4, is extraneous.
+~check The right side is negative below $6$, so $4$ could never have worked.
 = $x = 9$
 @@frq 14,15,16 | Multistage | A growing colony
 A colony of bacteria has $N = 50 \cdot 2^{t/3}$ cells after $t$ hours.
 (a) [2] How many cells are there after $12$ hours?
+~plan Put the time into the model and finish the power first.
 >> $N = 50 \cdot 2^{12/3} = 50 \cdot 2^4$ || Substitute $t = 12$. || M1
->> $= 50 \cdot 16 = 800$ || Work out the power before you multiply. || A1
+~rule Substitution | the time $12$ replaces $t$
+>> $= 50 \cdot 16 = 800$ || Multiply. || A1
+~rule Order of operations | powers come before multiplication
+~check Twelve hours hold four doublings: $100$, $200$, $400$, $800$.
 = $800$
 (b) [3] When are there $1600$ cells?
->> $50 \cdot 2^{t/3} = 1600$, so $2^{t/3} = 32$ || Set $N = 1600$, then divide by $50$. || M1
->> $2^{t/3} = 2^5$ || Write $32$ as a power of $2$. || M1
->> $\dfrac{t}{3} = 5$, so $t = 15$ hours || Set the exponents equal, then multiply by $3$. || A1
+~plan Isolate the power, then write the other side with the same base.
+>> $50 \cdot 2^{t/3} = 1600$, so $2^{t/3} = 32$ || Divide by $50$. || M1
+>> $2^{t/3} = 2^5$ || Write $32$ with base $2$. || M1
+>> $\dfrac{t}{3} = 5$, so $t = 15$ hours || Match the exponents and multiply by $3$. || A1
+~rule Matching exponents | the base is $2$
 >> [[plot 0 18 0 2000 | fn 50*2^(x/3) | ha 1600 | pt 12,800 se (12, 800) | pt 15,1600 nw (15, 1600) | xl time t (h) | yl cells]]
+~check One more doubling after $800$ cells at $12$ hours gives $1600$ at $15$.
 = After $15$ hours
 (c) [2] Write $2^{t/3}$ with a cube root.
->> $a^{m/n} = \sqrt[n]{a^m}$ with $a = 2$, $m = t$ and $n = 3$ || The denominator is the root and the numerator is the power. || M1
+~plan The bottom of a fraction exponent names the root.
+>> $a^{m/n} = \sqrt[n]{a^m}$ with $a = 2$, $m = t$ and $n = 3$ || Match the three parts. || M1
+~rule Rational exponent | the root index is $3$
 >> $2^{t/3} = \sqrt[3]{2^t}$ || Substitute. $(\sqrt[3]{2})^t$ is also correct. || A1
+~check Trying six hours, the power and the cube root each come to four.
 = $\sqrt[3]{2^t}$
 (d) [3] A second colony has $M = 200 \cdot 2^{t/6}$ cells. When are the two equal?
->> $50 \cdot 2^{t/3} = 200 \cdot 2^{t/6}$ || Set the two models equal. || M1
->> $2^{t/3} = 4 \cdot 2^{t/6} = 2^{2 + t/6}$ || Divide by $50$, write $4$ as $2^2$, then add the exponents. || A1
->> $\dfrac{t}{3} = 2 + \dfrac{t}{6}$, so $2t = 12 + t$ and $t = 12$ hours || Set the exponents equal, then multiply every term by $6$. || A1
+~plan Set the two models equal and get a single base on each side.
+>> $50 \cdot 2^{t/3} = 200 \cdot 2^{t/6}$ || Equal numbers of cells. || M1
+>> $2^{t/3} = 4 \cdot 2^{t/6} = 2^{2 + t/6}$ || Divide by $50$ and write $4$ as a power. || A1
+~rule Product rule | the exponents $2$ and $\tfrac{t}{6}$ add
+>> $\dfrac{t}{3} = 2 + \dfrac{t}{6}$, so $2t = 12 + t$ and $t = 12$ hours || Match exponents, then clear the fractions. || A1
+~rule Matching exponents | both sides have base $2$
+~rule Least common denominator | multiply every term by $6$
 >> [[plot 0 16 0 1400 | fn 50*2^(x/3) | fd 200*2^(x/6) | pt 12,800 nw (12, 800) | xl time t (h) | yl cells]]
+~check At $12$ hours the first colony has $800$ cells and the second has $200 \cdot 4$.
 = After $12$ hours
