@@ -1,0 +1,52 @@
+@@shared 1 | b-expp-m
+@@shared 2 | b-quot-m
+@@mcq 3 | Which is scientific
+Which number is written in scientific notation?
+* $7.04 \times 10^6$ :: The first number is between $1$ and $10$.
+- $70.4 \times 10^5$ :: $70.4$ is greater than $10$.
+- $0.704 \times 10^7$ :: $0.704$ is less than $1$.
+- $7.04 \cdot 6^{10}$ :: The power must be of $10$.
+>> $1 \le 7.04 < 10$ and the power is of $10$ || Check both conditions.
+?? 1<=7.04<10
+@@shared 1 | b-expp-f
+@@shared 2 | b-quot-f
+@@frq 3 | On-level | Small lengths
+(a) [2] A cell is $0.000075$ m wide. Write this in scientific notation.
+>> Move the point $5$ places to get $7.5$ || The first number is between $1$ and $10$. || M1
+>> $7.5 \times 10^{-5}$ m || A small number has a negative exponent. || A1
+= $7.5 \times 10^{-5}$
+?? abs(7.5e-5-0.000075)<1e-12
+(b) [2] A hair is $9 \times 10^{-5}$ m wide. Which is wider, the hair or the cell, and by how much?
+>> $9 \times 10^{-5} - 7.5 \times 10^{-5}$ || Both use the same power of $10$. || M1
+>> The hair, by $1.5 \times 10^{-5}$ m || Subtract the numbers in front. || A1
+= the hair, by $1.5 \times 10^{-5}$ m
+?? abs(9e-5-7.5e-5-1.5e-5)<1e-12
+@@frq 1,2 | Multistage | Paper folding
+A sheet of paper is folded in half again and again. After $n$ folds there are $2^n$ layers.
+(a) [2] How many times as many layers are there after $9$ folds as after $5$ folds?
+>> $\dfrac{2^9}{2^5}$ || Divide the two numbers of layers. || M1
+>> $2^4 = 16$ || Subtract the exponents. || A1
+= $16$
+?? 2**9//2**5==16
+(b) [2] Each layer is $2^{-4}$ mm thick. How thick is the paper after $7$ folds?
+>> $2^7 \times 2^{-4}$ || Multiply the layers by the thickness. || M1
+>> $2^3 = 8$ mm || Add the exponents. || A1
+= $8$ mm
+?? 2**7*R(1,16)==8
+(c) [2] Why is $2^{-4}$ not negative?
+>> $2^{-4} = \dfrac{1}{16}$ || Write the negative exponent as a fraction. || M1
+>> It is one over a positive number, so it is positive || The minus sign is on the exponent, not the number. || R1
+= it equals $\dfrac1{16}$
+?? R(2)**-4==R(1,16)
+@@frq 3,1 | Multistage | Data storage
+A photo takes $4 \times 10^6$ bytes. A memory card holds $3.2 \times 10^{10}$ bytes.
+(a) [2] How many photos fit on the card?
+>> $\dfrac{3.2 \times 10^{10}}{4 \times 10^6}$ || Divide the card size by the photo size. || M1
+>> $8 \times 10^3 = 8000$ || Divide the numbers and subtract the exponents. || A1
+= $8000$
+?? 32*10**9//(4*10**6)==8000
+(b) [2] Each video takes $5 \times 10^2$ times as much space as a photo. Write the video size in scientific notation.
+>> $4 \times 10^6 \times 5 \times 10^2 = 20 \times 10^8$ || Multiply the numbers and add the exponents. || M1
+>> $2 \times 10^9$ bytes || Write the first number between $1$ and $10$. || A1
+= $2 \times 10^9$
+?? 4*10**6*500==2*10**9

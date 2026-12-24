@@ -1097,176 +1097,36 @@ window.UNITS.f10={
  ],
  "set": [
   {
-   "id": "f10-s-m1",
+   "id": "f10-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Between which two whole numbers is $\\sqrt{70}$?",
+   "kind": "Domain",
+   "stem": "What is the domain of $y = \\sqrt{x - 4} + 1$?",
    "opts": [
     {
-     "t": "$35$ and $36$",
-     "fb": "A square root is not half.",
+     "t": "$x \\ge 1$",
+     "fb": "The $1$ outside moves the graph up.",
      "ok": false
     },
     {
-     "t": "$9$ and $10$",
-     "fb": "$9^2 = 81 > 70$.",
+     "t": "$x \\ge -4$",
+     "fb": "$x - 4 \\ge 0$ gives $x \\ge 4$.",
      "ok": false
-    },
-    {
-     "t": "$8$ and $9$",
-     "fb": "$64 < 70 < 81$.",
-     "ok": true
-    },
-    {
-     "t": "$7$ and $8$",
-     "fb": "$\\sqrt{64}$ is already $8$.",
-     "ok": false
-    }
-   ],
-   "sol": [
-    {
-     "f": "[[nl 7 10 | √70: {8.367}]]",
-     "c": "√70 is between √64 = 8 and √81 = 9."
-    },
-    {
-     "w": "$8^2 = 64$ and $9^2 = 81$",
-     "r": "Find the squares on both sides."
-    }
-   ],
-   "marks": 1,
-   "pages": [
-    3
-   ],
-   "calc": true
-  },
-  {
-   "id": "f10-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "A ladder",
-   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.\n\n[[geo auto | seg -1,0 3.125,0 | seg 2.5,0 2.5,6.72 | bold 0,0 2.5,6 | rt 2.5,0 0,0 2.5,6 | side 2.5,0 0,0 2.5 m | side 2.5,6 2.5,0 h | side 0,0 2.5,6 6.5 m]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 3,
-     "text": "How high up the wall does it reach?",
-     "sol": [
-      {
-       "w": "$h^2 + 2.5^2 = 6.5^2$",
-       "r": "The ladder is the hypotenuse.",
-       "m": "M1"
-      },
-      {
-       "w": "$h^2 = 36$",
-       "r": "Subtract the squares.",
-       "m": "M1"
-      },
-      {
-       "w": "$h = 6$ m",
-       "r": "Take the square root.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$6$ m"
-    }
-   ],
-   "marks": 3,
-   "pages": [
-    3,
-    4
-   ],
-   "calc": true
-  },
-  {
-   "id": "f10-s-f2",
-   "type": "frq",
-   "level": "Advanced",
-   "title": "Three points",
-   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.\n\n[[plot -5 11 -2 10 | grid | poly -3,1 5,7 8,3 | pt -3,1 w P | pt 5,7 n Q | pt 8,3 e T]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "Find the length of $PQ$.",
-     "sol": [
-      {
-       "w": "$\\sqrt{8^2 + 6^2}$",
-       "r": "Use the distance formula.",
-       "m": "M1"
-      },
-      {
-       "w": "$10$",
-       "r": "Work out the root.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$10$"
-    },
-    {
-     "label": "b",
-     "marks": 3,
-     "text": "Show that triangle $PQT$ has a right angle at $Q$.",
-     "sol": [
-      {
-       "w": "$QT = 5$ and $PT = \\sqrt{125}$",
-       "r": "Find the other two sides.",
-       "m": "M1"
-      },
-      {
-       "w": "$10^2 + 5^2 = 125$",
-       "r": "Compare the squares of the sides.",
-       "m": "M1"
-      },
-      {
-       "w": "The converse of the theorem gives a right angle at $Q$",
-       "r": "State the conclusion.",
-       "m": "R1"
-      }
-     ],
-     "ans": "Shown"
-    }
-   ],
-   "marks": 5,
-   "pages": [
-    4
-   ],
-   "calc": true
-  },
-  {
-   "id": "f10-s-m2",
-   "type": "mcq",
-   "kind": "Key idea",
-   "stem": "The range of $y = \\sqrt{x} + 6$ is",
-   "opts": [
-    {
-     "t": "$y \\ge 6$",
-     "fb": "The root is at least $0$.",
-     "ok": true
     },
     {
      "t": "all real numbers",
-     "fb": "A square root cannot be negative.",
+     "fb": "A square root needs $x - 4 \\ge 0$.",
      "ok": false
     },
     {
-     "t": "$x \\ge 6$",
-     "fb": "That describes $x$, not $y$.",
-     "ok": false
-    },
-    {
-     "t": "$y \\ge 0$",
-     "fb": "The graph is shifted up.",
-     "ok": false
+     "t": "$x \\ge 4$",
+     "fb": "The inside of a square root cannot be negative.",
+     "ok": true
     }
    ],
    "sol": [
     {
-     "f": "[[plot -1 10 -1 10 | grid | root 1,0,6 | pt 0,6 nw (0, 6)]]",
-     "c": "The lowest point is (0, 6)."
-    },
-    {
-     "w": "$\\sqrt{x} \\ge 0$, so $y \\ge 6$",
-     "r": "Add $6$ to the smallest root."
+     "w": "$x - 4 \\ge 0$, so $x \\ge 4$",
+     "r": "The inside must be zero or more."
     }
    ],
    "marks": 1,
@@ -1276,49 +1136,965 @@ window.UNITS.f10={
    "calc": true
   },
   {
-   "id": "f10-s-f3",
+   "id": "f10-a-s-m2",
+   "type": "mcq",
+   "kind": "Solve",
+   "stem": "What is the solution of $\\sqrt{x + 5} = 6$?",
+   "opts": [
+    {
+     "t": "$x = 41$",
+     "fb": "Subtract $5$ after squaring.",
+     "ok": false
+    },
+    {
+     "t": "$x = 7$",
+     "fb": "The square of $6$ is $36$.",
+     "ok": false
+    },
+    {
+     "t": "$x = 31$",
+     "fb": "$\\sqrt{36} = 6$.",
+     "ok": true
+    },
+    {
+     "t": "$x = 1$",
+     "fb": "Square both sides first.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x + 5 = 36$, so $x = 31$",
+     "r": "Square both sides, then subtract $5$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-m3",
+   "type": "mcq",
+   "kind": "Hypotenuse",
+   "stem": "A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 40 cm | side 0,3 0,0 9 cm | side 8,0 0,3 c]]",
+   "opts": [
+    {
+     "t": "$41$ cm",
+     "fb": "$81 + 1600 = 1681 = 41^2$.",
+     "ok": true
+    },
+    {
+     "t": "$1681$ cm",
+     "fb": "Take the square root.",
+     "ok": false
+    },
+    {
+     "t": "$31$ cm",
+     "fb": "The legs are not subtracted.",
+     "ok": false
+    },
+    {
+     "t": "$49$ cm",
+     "fb": "The legs are not added.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$c^2 = 9^2 + 40^2 = 1681$",
+     "r": "Use $a^2 + b^2 = c^2$."
+    },
+    {
+     "w": "$c = 41$",
+     "r": "Take the square root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-m4",
+   "type": "mcq",
+   "kind": "Ladder",
+   "stem": "A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?\n\n[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 0,0 2,0 1.4 m | side 2,0 0,7 5 m | side 0,7 0,0 h]]",
+   "opts": [
+    {
+     "t": "$5.2$ m",
+     "fb": "The ladder is the hypotenuse, so subtract.",
+     "ok": false
+    },
+    {
+     "t": "$3.6$ m",
+     "fb": "The sides are not subtracted.",
+     "ok": false
+    },
+    {
+     "t": "$4.8$ m",
+     "fb": "$25 - 1.96 = 23.04 = 4.8^2$.",
+     "ok": true
+    },
+    {
+     "t": "$23.04$ m",
+     "fb": "Take the square root.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$h^2 = 5^2 - 1.4^2 = 23.04$",
+     "r": "The ladder is the hypotenuse."
+    },
+    {
+     "w": "$h = 4.8$",
+     "r": "Take the square root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-f1",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Root meets line",
-   "stem": "The curve is $y = \\sqrt{x + 10}$ and the line is $y = x - 2$.",
+   "level": "On-level",
+   "title": "Graph a root",
+   "stem": "The function is $f(x) = \\sqrt{x + 2}$.",
    "parts": [
     {
      "label": "a",
-     "marks": 4,
-     "text": "Find where they meet.",
+     "marks": 2,
+     "text": "Complete a table for $x = -2, -1, 2, 7$.",
      "sol": [
       {
-       "w": "$x + 10 = (x - 2)^2$",
-       "r": "Square both sides of the equation.",
+       "w": "$\\sqrt0, \\sqrt1, \\sqrt4, \\sqrt9$",
+       "r": "Substitute each $x$ into the rule.",
        "m": "M1"
       },
       {
-       "w": "$x^2 - 5x - 6 = 0$",
-       "r": "Collect on one side.",
-       "m": "M1"
-      },
-      {
-       "w": "$x = 6$ or $x = -1$; only $6$ works",
-       "r": "Check both values in the equation.",
-       "m": "R1"
-      },
-      {
-       "w": "$(6, 4)$",
-       "r": "Find the value of $y$.",
+       "w": "$0, 1, 2, 3$",
+       "r": "Take the square roots.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot -12 10 -4 6 | grid | root 1,-10,0 | dash 1,-2 | pt 6,4 se (6, 4)]]",
-       "c": ""
       }
      ],
-     "ans": "$(6, 4)$"
+     "ans": "$0, 1, 2, 3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Sketch the graph and give its range.",
+     "sol": [
+      {
+       "w": "[[plot -4 9 -2 5 | grid | root 1,-2,0 | @ -2,0 -1,1 2,2 7,3]]",
+       "r": "Plot the points and join them with a curve.",
+       "m": "M1"
+      },
+      {
+       "w": "$y \\ge 0$",
+       "r": "A square root is never negative.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y \\ge 0$"
     }
    ],
    "marks": 4,
    "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Check the answers",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\sqrt{2x + 3} = x$.",
+     "sol": [
+      {
+       "w": "$2x + 3 = x^2$",
+       "r": "Square both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^2 - 2x - 3 = 0$, so $x = 3$ or $x = -1$",
+       "r": "Factor the equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$x = 3$ only",
+       "r": "$\\sqrt1 = 1$, not $-1$, so $x = -1$ fails.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Explain why $\\sqrt{x} = -2$ has no solution.",
+     "sol": [
+      {
+       "w": "A square root is never negative",
+       "r": "The left side is $0$ or more.",
+       "m": "R1"
+      }
+     ],
+     "ans": "no solution"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Is it a right triangle",
+   "stem": "A triangle has sides $8$ cm, $15$ cm and $17$ cm.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Show that it is a right triangle.",
+     "sol": [
+      {
+       "w": "$8^2 + 15^2 = 64 + 225 = 289$",
+       "r": "Add the squares of the two shorter sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$17^2 = 289$, so yes",
+       "r": "It equals the square of the longest side.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find its area.",
+     "sol": [
+      {
+       "w": "$\\dfrac12 \\times 8 \\times 15$",
+       "r": "The legs are the base and height.",
+       "m": "M1"
+      },
+      {
+       "w": "$60$ cm²",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$60$ cm²"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A screen",
+   "stem": "A screen is $32$ inches wide and $24$ inches tall.\n\n[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of its diagonal.",
+     "sol": [
+      {
+       "w": "$d^2 = 32^2 + 24^2 = 1600$",
+       "r": "The diagonal is the hypotenuse of a right triangle.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 40$ inches",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$40$ inches"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A second screen has a diagonal of $50$ inches and is $40$ inches wide. Which screen has the greater area?",
+     "sol": [
+      {
+       "w": "height $= \\sqrt{2500 - 1600} = 30$ and area $1200$",
+       "r": "Find the missing side.",
+       "m": "M1"
+      },
+      {
+       "w": "The second screen",
+       "r": "$1200$ is more than $32 \\times 24 = 768$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "the second screen"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A falling object",
+   "stem": "The time $t$ seconds for a ball to fall $h$ meters is $t = \\sqrt{\\dfrac{h}{5}}$.\n\n[[plot 0 100 0 6 | fn (x/5)**0.5 ; 0 100 | xl height h (m) | yl time t (s)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How long does a ball take to fall $80$ m?",
+     "sol": [
+      {
+       "w": "$t = \\sqrt{\\dfrac{80}{5}} = \\sqrt{16}$",
+       "r": "Substitute $h = 80$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4$ seconds",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$ s"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "From what height does it take $3$ seconds?",
+     "sol": [
+      {
+       "w": "$3 = \\sqrt{\\dfrac h5}$, so $9 = \\dfrac h5$",
+       "r": "Square both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 45$ m",
+       "r": "Multiply by $5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$45$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "How many times greater must the height be to double the time?",
+     "sol": [
+      {
+       "w": "$\\sqrt{\\dfrac{kh}{5}} = 2 \\sqrt{\\dfrac h5}$",
+       "r": "Put the factor inside the root.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = 4$ times",
+       "r": "Square both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$ times"
+    }
+   ],
+   "marks": 6,
+   "pages": [
     1,
     2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A path round a pond",
+   "stem": "A square pond has sides of $12$ m. A path goes straight across from one corner to the opposite corner.\n\n[[geo auto 180 160 | poly 0,0 6,0 6,6 0,6 | dash 0,0 6,6 | side 6,0 0,0 12 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of the path as a radical.",
+     "sol": [
+      {
+       "w": "$d^2 = 12^2 + 12^2 = 288$",
+       "r": "The diagonal is the hypotenuse.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 12\\sqrt2$ m",
+       "r": "Simplify $\\sqrt{288} = \\sqrt{144 \\cdot 2}$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$12\\sqrt2$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How much shorter is it than walking along two sides? Round to the nearest tenth.",
+     "sol": [
+      {
+       "w": "$24 - 12\\sqrt2$",
+       "r": "Subtract the path from the two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$7.0$ m",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7.0$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "A second square has a diagonal of $20$ m. What is its area?",
+     "sol": [
+      {
+       "w": "$2s^2 = 400$",
+       "r": "Use $s^2 + s^2 = d^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$200$ m²",
+       "r": "The area is $s^2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$200$ m²"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    4
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f10-b-s-m1",
+   "type": "mcq",
+   "kind": "Match the graph",
+   "stem": "Which graph is $y = \\sqrt{x - 1} + 2$?\n\n[[plot -2 8 -1 7 | grid | root 1,1,2 | @ 1,2 5,4]]",
+   "opts": [
+    {
+     "t": "The graph shown, which starts at $(1, 2)$",
+     "fb": "The graph of $\\sqrt x$ moves $1$ right and $2$ up.",
+     "ok": true
+    },
+    {
+     "t": "A graph that starts at $(1, -2)$",
+     "fb": "$+2$ moves up.",
+     "ok": false
+    },
+    {
+     "t": "A graph that starts at $(-1, 2)$",
+     "fb": "$x - 1$ moves right, not left.",
+     "ok": false
+    },
+    {
+     "t": "A graph that starts at $(2, 1)$",
+     "fb": "The $1$ is horizontal and the $2$ is vertical.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Start point is $(1, 2)$",
+     "r": "At $x = 1$ the square root is zero."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-m2",
+   "type": "mcq",
+   "kind": "Extra solution",
+   "stem": "How many solutions does $\\sqrt{x - 3} = -4$ have?",
+   "opts": [
+    {
+     "t": "none",
+     "fb": "A square root is never negative.",
+     "ok": true
+    },
+    {
+     "t": "two",
+     "fb": "A square root gives one value.",
+     "ok": false
+    },
+    {
+     "t": "one, $x = -13$",
+     "fb": "The inside cannot be negative.",
+     "ok": false
+    },
+    {
+     "t": "one, $x = 19$",
+     "fb": "$\\sqrt{16} = 4$, not $-4$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "A square root is at least $0$",
+     "r": "The left side cannot be $-4$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-m3",
+   "type": "mcq",
+   "kind": "Missing leg",
+   "stem": "A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 x | side 0,3 0,0 7 cm | side 8,0 0,3 25 cm]]",
+   "opts": [
+    {
+     "t": "$576$ cm",
+     "fb": "Take the square root.",
+     "ok": false
+    },
+    {
+     "t": "$24$ cm",
+     "fb": "$625 - 49 = 576 = 24^2$.",
+     "ok": true
+    },
+    {
+     "t": "$26$ cm",
+     "fb": "The hypotenuse is the longest side.",
+     "ok": false
+    },
+    {
+     "t": "$18$ cm",
+     "fb": "The sides are not subtracted.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x^2 = 25^2 - 7^2 = 576$",
+     "r": "Subtract the known leg from the hypotenuse squared."
+    },
+    {
+     "w": "$x = 24$",
+     "r": "Take the square root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-m4",
+   "type": "mcq",
+   "kind": "Which is right",
+   "stem": "Which set of side lengths gives a right triangle?",
+   "opts": [
+    {
+     "t": "$6, 7, 9$",
+     "fb": "$36 + 49 = 85$, but $9^2 = 81$.",
+     "ok": false
+    },
+    {
+     "t": "$10, 11, 14$",
+     "fb": "$100 + 121 = 221$, but $14^2 = 196$.",
+     "ok": false
+    },
+    {
+     "t": "$12, 35, 37$",
+     "fb": "$144 + 1225 = 1369 = 37^2$.",
+     "ok": true
+    },
+    {
+     "t": "$5, 9, 11$",
+     "fb": "$25 + 81 = 106$, but $11^2 = 121$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$12^2 + 35^2 = 1369 = 37^2$",
+     "r": "Test the two shorter sides against the longest."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Read a graph",
+   "stem": "The graph shows $f(x) = \\sqrt{x} - 2$.\n\n[[plot -1 17 -3 3 | grid | fn x**0.5-2 ; 0 16 | @ 0,-2 4,0 16,2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the domain and range.",
+     "sol": [
+      {
+       "w": "$x \\ge 0$",
+       "r": "The inside of the root cannot be negative.",
+       "m": "A1"
+      },
+      {
+       "w": "$y \\ge -2$",
+       "r": "The smallest value is $-2$ at $x = 0$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x \\ge 0$, $y \\ge -2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Solve $\\sqrt x - 2 = 3$.",
+     "sol": [
+      {
+       "w": "$\\sqrt x = 5$",
+       "r": "Add $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 25$",
+       "r": "Square both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 25$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two roots",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Solve $\\sqrt{3x - 2} = \\sqrt{x + 8}$.",
+     "sol": [
+      {
+       "w": "$3x - 2 = x + 8$",
+       "r": "Square both sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 5$",
+       "r": "Solve the linear equation.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\sqrt{13} = \\sqrt{13}$",
+       "r": "Check that both insides are not negative.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$x = 5$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find the value of $\\sqrt{3x - 2}$ when $x = 6$.",
+     "sol": [
+      {
+       "w": "$\\sqrt{16} = 4$",
+       "r": "Substitute $x = 6$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Distance on a grid",
+   "stem": "The points $A(-2, 1)$ and $B(4, 9)$ are on a coordinate plane.\n\n[[plot -4 8 -1 11 | grid | seg -2,1 4,9 cc | dash 0,1 | pt -2,1 sw A | pt 4,9 ne B | guide -2,1 4,1 | guide 4,1 4,9]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the horizontal and vertical distances from $A$ to $B$.",
+     "sol": [
+      {
+       "w": "Horizontal $4 - (-2) = 6$",
+       "r": "Subtract the $x$-values.",
+       "m": "A1"
+      },
+      {
+       "w": "Vertical $9 - 1 = 8$",
+       "r": "Subtract the $y$-values.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ and $8$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the distance $AB$.",
+     "sol": [
+      {
+       "w": "$AB^2 = 6^2 + 8^2 = 100$",
+       "r": "Use the Pythagorean theorem on the right triangle.",
+       "m": "M1"
+      },
+      {
+       "w": "$AB = 10$",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A short cut",
+   "stem": "A park is a rectangle $60$ m by $45$ m. Ming walks straight across from one corner to the opposite corner.\n\n[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How long is the path across?",
+     "sol": [
+      {
+       "w": "$d^2 = 60^2 + 45^2 = 5625$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 75$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$75$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How much shorter is it than walking along two sides?",
+     "sol": [
+      {
+       "w": "$60 + 45 - 75$",
+       "r": "Subtract the path from the two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$30$ m",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$30$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A swinging pendulum",
+   "stem": "The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $T = 2\\sqrt{L}$.\n\n[[plot 0 10 0 7 | fn 2*x**0.5 ; 0 9 | xl length L (m) | yl time T (s)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $T$ when $L = 2.25$.",
+     "sol": [
+      {
+       "w": "$T = 2\\sqrt{2.25}$",
+       "r": "Substitute $L = 2.25$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3$ seconds",
+       "r": "$\\sqrt{2.25} = 1.5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ s"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "What length gives $T = 5$?",
+     "sol": [
+      {
+       "w": "$\\sqrt L = 2.5$",
+       "r": "Divide by $2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$L = 6.25$ m",
+       "r": "Square both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6.25$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "If $L$ is made $9$ times longer, how does $T$ change?",
+     "sol": [
+      {
+       "w": "$2\\sqrt{9L} = 3 \\cdot 2\\sqrt L$",
+       "r": "Take the $9$ out of the root.",
+       "m": "M1"
+      },
+      {
+       "w": "$T$ becomes $3$ times longer",
+       "r": "The factor is the square root of $9$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ times"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f10-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A ramp",
+   "stem": "A ramp rises $1.5$ m over a horizontal distance of $8$ m.\n\n[[geo auto 240 130 | poly 0,0 8,0 8,1.5 | rt 8,0 0,0 8,1.5 | side 0,0 8,0 8 m | side 8,0 8,1.5 1.5 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of the ramp to the nearest tenth.",
+     "sol": [
+      {
+       "w": "$c^2 = 8^2 + 1.5^2 = 66.25$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "M1"
+      },
+      {
+       "w": "$c \\approx 8.1$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8.1$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A second ramp is $10$ m long and rises $1.5$ m. How far does it go horizontally?",
+     "sol": [
+      {
+       "w": "$x^2 = 10^2 - 1.5^2 = 97.75$",
+       "r": "Subtract the rise squared.",
+       "m": "M1"
+      },
+      {
+       "w": "$x \\approx 9.9$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$9.9$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "A safe ramp rises at most $1$ m for every $12$ m of horizontal distance. Is the first ramp safe?",
+     "sol": [
+      {
+       "w": "$\\dfrac{1.5}{8} \\approx 0.19$ and $\\dfrac1{12} \\approx 0.08$",
+       "r": "Compare the slopes.",
+       "m": "M1"
+      },
+      {
+       "w": "No",
+       "r": "The ramp is steeper than allowed.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    4
    ],
    "calc": true
   }

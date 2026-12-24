@@ -1,21 +1,81 @@
-@@shared 3 | set-py-roots
-@@shared 3,4 | set-py-ladder
-@@shared 4 | set-py-distance
-@@mcq 1 | Key idea
-The range of $y = \sqrt{x} + 6$ is
-* $y \ge 6$ :: The root is at least $0$.
-- $y \ge 0$ :: The graph is shifted up.
-- $x \ge 6$ :: That describes $x$, not $y$.
-- all real numbers :: A square root cannot be negative.
->> [[plot -1 10 -1 10 | grid | root 1,0,6 | pt 0,6 nw (0, 6)]] || The lowest point is (0, 6).
->> $\sqrt{x} \ge 0$, so $y \ge 6$ || Add $6$ to the smallest root.
-@@frq 1,2 | Advanced | Root meets line
-The curve is $y = \sqrt{x + 10}$ and the line is $y = x - 2$.
-(a) [4] Find where they meet.
->> $x + 10 = (x - 2)^2$ || Square both sides of the equation. || M1
->> $x^2 - 5x - 6 = 0$ || Collect on one side. || M1
->> $x = 6$ or $x = -1$; only $6$ works || Check both values in the equation. || R1
->> $(6, 4)$ || Find the value of $y$. || A1
->> [[plot -12 10 -4 6 | grid | root 1,-10,0 | dash 1,-2 | pt 6,4 se (6, 4)]]
-= $(6, 4)$
-?? sqrt(16)==6-2 and sqrt(9)!=-1-2
+@@mcq 1 | Domain
+What is the domain of $y = \sqrt{x - 4} + 1$?
+* $x \ge 4$ :: The inside of a square root cannot be negative.
+- $x \ge -4$ :: $x - 4 \ge 0$ gives $x \ge 4$.
+- $x \ge 1$ :: The $1$ outside moves the graph up.
+- all real numbers :: A square root needs $x - 4 \ge 0$.
+>> $x - 4 \ge 0$, so $x \ge 4$ || The inside must be zero or more.
+?? 4-4>=0
+@@mcq 2 | Solve
+What is the solution of $\sqrt{x + 5} = 6$?
+* $x = 31$ :: $\sqrt{36} = 6$.
+- $x = 1$ :: Square both sides first.
+- $x = 41$ :: Subtract $5$ after squaring.
+- $x = 7$ :: The square of $6$ is $36$.
+>> $x + 5 = 36$, so $x = 31$ || Square both sides, then subtract $5$.
+?? sqrt(31+5)==6
+@@shared 3 | a-pyth-m
+@@shared 4 | a-use-m
+@@frq 1 | On-level | Graph a root
+The function is $f(x) = \sqrt{x + 2}$.
+(a) [2] Complete a table for $x = -2, -1, 2, 7$.
+>> $\sqrt0, \sqrt1, \sqrt4, \sqrt9$ || Substitute each $x$ into the rule. || M1
+>> $0, 1, 2, 3$ || Take the square roots. || A1
+= $0, 1, 2, 3$
+?? sqrt(7+2)==3
+(b) [2] Sketch the graph and give its range.
+>> [[plot -4 9 -2 5 | grid | root 1,-2,0 | @ -2,0 -1,1 2,2 7,3]] || Plot the points and join them with a curve. || M1
+>> $y \ge 0$ || A square root is never negative. || A1
+= $y \ge 0$
+@@frq 2 | On-level | Check the answers
+(a) [3] Solve $\sqrt{2x + 3} = x$.
+>> $2x + 3 = x^2$ || Square both sides. || M1
+>> $x^2 - 2x - 3 = 0$, so $x = 3$ or $x = -1$ || Factor the equation. || A1
+>> $x = 3$ only || $\sqrt1 = 1$, not $-1$, so $x = -1$ fails. || A1
+= $x = 3$
+?? sqrt(2*3+3)==3 and sqrt(2*-1+3)!=-1
+(b) [1] Explain why $\sqrt{x} = -2$ has no solution.
+>> A square root is never negative || The left side is $0$ or more. || R1
+= no solution
+@@shared 3 | a-pyth-f
+@@shared 4 | a-use-f
+@@frq 1,2 | Multistage | A falling object
+The time $t$ seconds for a ball to fall $h$ meters is $t = \sqrt{\dfrac{h}{5}}$.
+
+[[plot 0 100 0 6 | fn (x/5)**0.5 ; 0 100 | xl height h (m) | yl time t (s)]]
+
+(a) [2] How long does a ball take to fall $80$ m?
+>> $t = \sqrt{\dfrac{80}{5}} = \sqrt{16}$ || Substitute $h = 80$. || M1
+>> $4$ seconds || Take the square root. || A1
+= $4$ s
+?? sqrt(R(80,5))==4
+(b) [2] From what height does it take $3$ seconds?
+>> $3 = \sqrt{\dfrac h5}$, so $9 = \dfrac h5$ || Square both sides. || M1
+>> $h = 45$ m || Multiply by $5$. || A1
+= $45$ m
+?? sqrt(R(45,5))==3
+(c) [2] How many times greater must the height be to double the time?
+>> $\sqrt{\dfrac{kh}{5}} = 2 \sqrt{\dfrac h5}$ || Put the factor inside the root. || M1
+>> $k = 4$ times || Square both sides. || A1
+= $4$ times
+?? sqrt(4)==2
+@@frq 3,4 | Multistage | A path round a pond
+A square pond has sides of $12$ m. A path goes straight across from one corner to the opposite corner.
+
+[[geo auto 180 160 | poly 0,0 6,0 6,6 0,6 | dash 0,0 6,6 | side 6,0 0,0 12 m]]
+
+(a) [2] Find the length of the path as a radical.
+>> $d^2 = 12^2 + 12^2 = 288$ || The diagonal is the hypotenuse. || M1
+>> $d = 12\sqrt2$ m || Simplify $\sqrt{288} = \sqrt{144 \cdot 2}$. || A1
+= $12\sqrt2$ m
+?? sqrt(288)==12*sqrt(2)
+(b) [2] How much shorter is it than walking along two sides? Round to the nearest tenth.
+>> $24 - 12\sqrt2$ || Subtract the path from the two sides. || M1
+>> $7.0$ m || Work out the value. || A1
+= $7.0$ m
+?? abs(24-12*sqrt(2)-7.0)<0.05
+(c) [2] A second square has a diagonal of $20$ m. What is its area?
+>> $2s^2 = 400$ || Use $s^2 + s^2 = d^2$. || M1
+>> $200$ m² || The area is $s^2$. || A1
+= $200$ m²
+?? 20**2//2==200

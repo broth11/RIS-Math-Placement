@@ -876,36 +876,75 @@ window.UNITS.e10={
  ],
  "set": [
   {
-   "id": "e10-s-m1",
+   "id": "e10-a-s-m1",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "Which statement is true?",
+   "kind": "Product of powers",
+   "stem": "What is $2x^3 \\cdot 5x^4$?",
    "opts": [
     {
-     "t": "$2^{-3} = -8$",
-     "fb": "The exponent does not change the sign.",
+     "t": "$7x^{12}$",
+     "fb": "Multiply $2 \\cdot 5$ and add $3 + 4$.",
      "ok": false
     },
     {
-     "t": "$2^{-3} = \\dfrac18$",
-     "fb": "A negative exponent gives a reciprocal.",
+     "t": "$7x^7$",
+     "fb": "The numbers are multiplied.",
+     "ok": false
+    },
+    {
+     "t": "$10x^{12}$",
+     "fb": "The exponents are added, not multiplied.",
+     "ok": false
+    },
+    {
+     "t": "$10x^7$",
+     "fb": "Multiply the numbers and add the exponents.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2 \\cdot 5 = 10$ and $x^3 \\cdot x^4 = x^7$",
+     "r": "Numbers with numbers, then like bases."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-a-s-m2",
+   "type": "mcq",
+   "kind": "Negative exponent",
+   "stem": "What is $4^{-3}$?",
+   "opts": [
+    {
+     "t": "$-12$",
+     "fb": "A power is not multiplication by the exponent.",
+     "ok": false
+    },
+    {
+     "t": "$-64$",
+     "fb": "A negative exponent does not make the number negative.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac1{64}$",
+     "fb": "$4^{-3} = \\dfrac{1}{4^3}$.",
      "ok": true
     },
     {
-     "t": "$2^{-3} = -6$",
-     "fb": "An exponent is not a multiplication.",
-     "ok": false
-    },
-    {
-     "t": "$2^{-3} = \\dfrac16$",
-     "fb": "$2^3$ is $8$, not $6$.",
+     "t": "$\\dfrac1{12}$",
+     "fb": "$4^3 = 64$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$2^{-3} = \\dfrac{1}{2^3}$",
-     "r": "Write the reciprocal first."
+     "w": "$4^{-3} = \\dfrac{1}{4^3} = \\dfrac1{64}$",
+     "r": "A negative exponent means one over the power."
     }
    ],
    "marks": 1,
@@ -915,87 +954,36 @@ window.UNITS.e10={
    "calc": false
   },
   {
-   "id": "e10-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Exponent rules",
-   "stem": "Simplify, using positive exponents.",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "$\\dfrac{a^7 \\cdot a^2}{a^{12}}$",
-     "sol": [
-      {
-       "w": "$\\dfrac{a^9}{a^{12}}$",
-       "r": "Add the exponents on top.",
-       "m": "M1"
-      },
-      {
-       "w": "$\\dfrac{1}{a^3}$",
-       "r": "Subtract the exponents.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$\\dfrac{1}{a^3}$"
-    },
-    {
-     "label": "b",
-     "marks": 2,
-     "text": "$(5m^4)^2 \\cdot m^{-3}$",
-     "sol": [
-      {
-       "w": "$25m^8 \\cdot m^{-3}$",
-       "r": "Raise each factor to the power.",
-       "m": "M1"
-      },
-      {
-       "w": "$25m^5$",
-       "r": "Add the exponents.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$25m^5$"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    1,
-    2
-   ],
-   "calc": false
-  },
-  {
-   "id": "e10-s-m2",
+   "id": "e10-a-s-m3",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which number is the largest?",
+   "kind": "Standard form",
+   "stem": "Which is $5.2 \\times 10^{-4}$ in standard form?",
    "opts": [
     {
-     "t": "$8.5 \\times 10^3$",
-     "fb": "The power is smaller.",
-     "ok": false
-    },
-    {
-     "t": "$9 \\times 10^4$",
-     "fb": "$90\\,000$ is less than $200\\,000$.",
-     "ok": false
-    },
-    {
-     "t": "$7 \\times 10^{-6}$",
-     "fb": "A negative power gives a small number.",
-     "ok": false
-    },
-    {
-     "t": "$2 \\times 10^5$",
-     "fb": "It has the greatest power of $10$.",
+     "t": "$0.00052$",
+     "fb": "Move the point $4$ places left.",
      "ok": true
+    },
+    {
+     "t": "$-52\\,000$",
+     "fb": "The exponent sign is not the sign of the number.",
+     "ok": false
+    },
+    {
+     "t": "$52\\,000$",
+     "fb": "A negative exponent gives a small number.",
+     "ok": false
+    },
+    {
+     "t": "$0.000052$",
+     "fb": "Move only $4$ places.",
+     "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Compare the powers of $10$ first",
-     "r": "The larger power wins."
+     "w": "$5.2 \\div 10^4 = 0.00052$",
+     "r": "A negative exponent divides by a power of $10$."
     }
    ],
    "marks": 1,
@@ -1005,39 +993,661 @@ window.UNITS.e10={
    "calc": true
   },
   {
-   "id": "e10-s-f2",
+   "id": "e10-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Scientific notation",
-   "stem": "A drop of water has a mass of $5 \\times 10^{-5}$ kg.",
+   "title": "Simplify powers",
+   "stem": "",
    "parts": [
     {
      "label": "a",
-     "marks": 3,
-     "text": "Find the mass of $6 \\times 10^7$ drops, in scientific notation.",
+     "marks": 2,
+     "text": "Simplify $(3a^2)^3$.",
      "sol": [
       {
-       "w": "$(5 \\cdot 6) \\times 10^{-5 + 7}$",
-       "r": "Multiply the numbers and add exponents.",
+       "w": "$3^3 \\cdot (a^2)^3$",
+       "r": "Raise each factor to the power.",
        "m": "M1"
       },
       {
-       "w": "$30 \\times 10^2$",
-       "r": "Work out each part.",
-       "m": "M1"
-      },
-      {
-       "w": "$3 \\times 10^3$ kg",
-       "r": "Make the first number less than $10$.",
+       "w": "$27a^6$",
+       "r": "Multiply the exponents.",
        "m": "A1"
       }
      ],
-     "ans": "$3 \\times 10^3$ kg"
+     "ans": "$27a^6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $8 \\cdot 2^5$ as a single power of $2$.",
+     "sol": [
+      {
+       "w": "$8 = 2^3$, so $2^3 \\cdot 2^5$",
+       "r": "Write $8$ as a power.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^8$",
+       "r": "Add the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2^8$"
     }
    ],
-   "marks": 3,
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Quotients",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Simplify $\\dfrac{12y^9}{3y^4}$.",
+     "sol": [
+      {
+       "w": "$\\dfrac{12}{3} = 4$ and $y^{9 - 4}$",
+       "r": "Divide the numbers and subtract the exponents.",
+       "m": "M1"
+      },
+      {
+       "w": "$4y^5$",
+       "r": "Put them together.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4y^5$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $\\dfrac{m^2 n^0}{m^6}$ with a positive exponent.",
+     "sol": [
+      {
+       "w": "$m^{2 - 6} \\cdot 1 = m^{-4}$",
+       "r": "Subtract the exponents, and $n^0 = 1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{1}{m^4}$",
+       "r": "Turn a negative exponent into a fraction.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{1}{m^4}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Write it in scientific notation",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "A river carries $47\\,000\\,000$ liters in a day. Write it in scientific notation.",
+     "sol": [
+      {
+       "w": "Move the point $7$ places to get $4.7$",
+       "r": "The first number must be between $1$ and $10$.",
+       "m": "M1"
+      },
+      {
+       "w": "$4.7 \\times 10^7$",
+       "r": "Count the places moved.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4.7 \\times 10^7$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which is greater, $6.1 \\times 10^5$ or $8.4 \\times 10^4$, and by how much?",
+     "sol": [
+      {
+       "w": "$6.1 \\times 10^5 = 610\\,000$ and $8.4 \\times 10^4 = 84\\,000$",
+       "r": "Write both in standard form.",
+       "m": "M1"
+      },
+      {
+       "w": "$6.1 \\times 10^5$, by $526\\,000$",
+       "r": "Subtract.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6.1 \\times 10^5$, by $5.26 \\times 10^5$"
+    }
+   ],
+   "marks": 4,
    "pages": [
     3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e10-a-s-f4",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Cubes of powers",
+   "stem": "A cube has edges of $2^4$ mm.\n\n[[solid box 3 3 3 | w 2⁴ mm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write its volume as one power of $2$.",
+     "sol": [
+      {
+       "w": "$(2^4)^3$",
+       "r": "Volume is edge cubed.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^{12}$ mm³",
+       "r": "Multiply the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2^{12}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The cube is cut into small cubes of edge $2^2$ mm. How many are there?",
+     "sol": [
+      {
+       "w": "$\\dfrac{2^{12}}{(2^2)^3} = \\dfrac{2^{12}}{2^6}$",
+       "r": "Divide the big volume by the small volume.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^6 = 64$",
+       "r": "Subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$64$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "How many times greater is the surface area of the big cube than of one small cube?",
+     "sol": [
+      {
+       "w": "$\\dfrac{6 (2^4)^2}{6 (2^2)^2} = \\dfrac{2^8}{2^4}$",
+       "r": "Write each surface area.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^4 = 16$",
+       "r": "Subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$16$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Distance of light",
+   "stem": "Light travels about $3 \\times 10^8$ meters each second.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How far does it travel in $500$ seconds? Write it in scientific notation.",
+     "sol": [
+      {
+       "w": "$3 \\times 10^8 \\times 5 \\times 10^2$",
+       "r": "Multiply speed by time.",
+       "m": "M1"
+      },
+      {
+       "w": "$1.5 \\times 10^{11}$ m",
+       "r": "$15 \\times 10^{10} = 1.5 \\times 10^{11}$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$1.5 \\times 10^{11}$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Sound travels about $3 \\times 10^2$ m each second. How many times faster is light?",
+     "sol": [
+      {
+       "w": "$\\dfrac{3 \\times 10^8}{3 \\times 10^2}$",
+       "r": "Divide the two speeds.",
+       "m": "M1"
+      },
+      {
+       "w": "$10^6$",
+       "r": "Divide the numbers and subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10^6$ times"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    1
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "e10-b-s-m1",
+   "type": "mcq",
+   "kind": "Missing power",
+   "stem": "If $(x^4)^k = x^{20}$, then $k$ is",
+   "opts": [
+    {
+     "t": "$5$",
+     "fb": "$4k = 20$.",
+     "ok": true
+    },
+    {
+     "t": "$24$",
+     "fb": "A power of a power multiplies.",
+     "ok": false
+    },
+    {
+     "t": "$80$",
+     "fb": "Solve $4k = 20$.",
+     "ok": false
+    },
+    {
+     "t": "$16$",
+     "fb": "The exponents multiply, they do not add.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4k = 20$, so $k = 5$",
+     "r": "A power of a power multiplies the exponents."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-b-s-m2",
+   "type": "mcq",
+   "kind": "Equal to one",
+   "stem": "Which expression equals $1$?",
+   "opts": [
+    {
+     "t": "$0 \\cdot 7$",
+     "fb": "This is $0$.",
+     "ok": false
+    },
+    {
+     "t": "$(-7)^0$",
+     "fb": "Any non-zero number to the power $0$ is $1$.",
+     "ok": true
+    },
+    {
+     "t": "$-7^0$",
+     "fb": "This is $-(7^0) = -1$.",
+     "ok": false
+    },
+    {
+     "t": "$7^1$",
+     "fb": "This is $7$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(-7)^0 = 1$",
+     "r": "The bracket makes the whole $-7$ the base."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-b-s-m3",
+   "type": "mcq",
+   "kind": "Which is scientific",
+   "stem": "Which number is written in scientific notation?",
+   "opts": [
+    {
+     "t": "$0.704 \\times 10^7$",
+     "fb": "$0.704$ is less than $1$.",
+     "ok": false
+    },
+    {
+     "t": "$7.04 \\times 10^6$",
+     "fb": "The first number is between $1$ and $10$.",
+     "ok": true
+    },
+    {
+     "t": "$7.04 \\cdot 6^{10}$",
+     "fb": "The power must be of $10$.",
+     "ok": false
+    },
+    {
+     "t": "$70.4 \\times 10^5$",
+     "fb": "$70.4$ is greater than $10$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$1 \\le 7.04 < 10$ and the power is of $10$",
+     "r": "Check both conditions."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e10-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Bacteria dishes",
+   "stem": "A dish holds $5^4$ bacteria. Another dish holds $5^6$ times as many as that.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the number in the second dish as one power of $5$.",
+     "sol": [
+      {
+       "w": "$5^4 \\cdot 5^6$",
+       "r": "Multiply the number in the first dish by $5^6$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5^{10}$",
+       "r": "Add the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5^{10}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A square has sides of $5^3$ cm. Write its area as a power of $5$.",
+     "sol": [
+      {
+       "w": "$(5^3)^2$",
+       "r": "Area is side squared.",
+       "m": "M1"
+      },
+      {
+       "w": "$5^6$ cm²",
+       "r": "Multiply the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5^6$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the exponent",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $n$ if $\\dfrac{6^n}{6^3} = 6^5$.",
+     "sol": [
+      {
+       "w": "$n - 3 = 5$",
+       "r": "Subtract the exponents.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 8$",
+       "r": "Add $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$n = 8$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $p$ if $3^p = \\dfrac1{81}$.",
+     "sol": [
+      {
+       "w": "$81 = 3^4$, so $\\dfrac{1}{81} = 3^{-4}$",
+       "r": "Write $81$ as a power of $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$p = -4$",
+       "r": "Match the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$p = -4$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Small lengths",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "A cell is $0.000075$ m wide. Write this in scientific notation.",
+     "sol": [
+      {
+       "w": "Move the point $5$ places to get $7.5$",
+       "r": "The first number is between $1$ and $10$.",
+       "m": "M1"
+      },
+      {
+       "w": "$7.5 \\times 10^{-5}$ m",
+       "r": "A small number has a negative exponent.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7.5 \\times 10^{-5}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A hair is $9 \\times 10^{-5}$ m wide. Which is wider, the hair or the cell, and by how much?",
+     "sol": [
+      {
+       "w": "$9 \\times 10^{-5} - 7.5 \\times 10^{-5}$",
+       "r": "Both use the same power of $10$.",
+       "m": "M1"
+      },
+      {
+       "w": "The hair, by $1.5 \\times 10^{-5}$ m",
+       "r": "Subtract the numbers in front.",
+       "m": "A1"
+      }
+     ],
+     "ans": "the hair, by $1.5 \\times 10^{-5}$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e10-b-s-f4",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Paper folding",
+   "stem": "A sheet of paper is folded in half again and again. After $n$ folds there are $2^n$ layers.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How many times as many layers are there after $9$ folds as after $5$ folds?",
+     "sol": [
+      {
+       "w": "$\\dfrac{2^9}{2^5}$",
+       "r": "Divide the two numbers of layers.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^4 = 16$",
+       "r": "Subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$16$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Each layer is $2^{-4}$ mm thick. How thick is the paper after $7$ folds?",
+     "sol": [
+      {
+       "w": "$2^7 \\times 2^{-4}$",
+       "r": "Multiply the layers by the thickness.",
+       "m": "M1"
+      },
+      {
+       "w": "$2^3 = 8$ mm",
+       "r": "Add the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ mm"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Why is $2^{-4}$ not negative?",
+     "sol": [
+      {
+       "w": "$2^{-4} = \\dfrac{1}{16}$",
+       "r": "Write the negative exponent as a fraction.",
+       "m": "M1"
+      },
+      {
+       "w": "It is one over a positive number, so it is positive",
+       "r": "The minus sign is on the exponent, not the number.",
+       "m": "R1"
+      }
+     ],
+     "ans": "it equals $\\dfrac1{16}$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e10-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Data storage",
+   "stem": "A photo takes $4 \\times 10^6$ bytes. A memory card holds $3.2 \\times 10^{10}$ bytes.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How many photos fit on the card?",
+     "sol": [
+      {
+       "w": "$\\dfrac{3.2 \\times 10^{10}}{4 \\times 10^6}$",
+       "r": "Divide the card size by the photo size.",
+       "m": "M1"
+      },
+      {
+       "w": "$8 \\times 10^3 = 8000$",
+       "r": "Divide the numbers and subtract the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8000$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Each video takes $5 \\times 10^2$ times as much space as a photo. Write the video size in scientific notation.",
+     "sol": [
+      {
+       "w": "$4 \\times 10^6 \\times 5 \\times 10^2 = 20 \\times 10^8$",
+       "r": "Multiply the numbers and add the exponents.",
+       "m": "M1"
+      },
+      {
+       "w": "$2 \\times 10^9$ bytes",
+       "r": "Write the first number between $1$ and $10$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2 \\times 10^9$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3,
+    1
    ],
    "calc": true
   }

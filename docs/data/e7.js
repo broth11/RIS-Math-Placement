@@ -1164,172 +1164,40 @@ window.UNITS.e7={
  ],
  "set": [
   {
-   "id": "e7-s-m1",
+   "id": "e7-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Between which two whole numbers is $\\sqrt{70}$?",
+   "kind": "Evaluate",
+   "stem": "What is $\\sqrt{121} - \\sqrt[3]{-64}$?",
    "opts": [
     {
-     "t": "$7$ and $8$",
-     "fb": "$\\sqrt{64}$ is already $8$.",
+     "t": "$19$",
+     "fb": "The cube root of $-64$ is $-4$, not $-8$.",
      "ok": false
     },
     {
-     "t": "$8$ and $9$",
-     "fb": "$64 < 70 < 81$.",
+     "t": "$15$",
+     "fb": "$11 - (-4) = 15$.",
      "ok": true
     },
     {
-     "t": "$35$ and $36$",
-     "fb": "A square root is not half.",
+     "t": "$-7$",
+     "fb": "The square root of $121$ is positive.",
      "ok": false
     },
     {
-     "t": "$9$ and $10$",
-     "fb": "$9^2 = 81 > 70$.",
+     "t": "$7$",
+     "fb": "The cube root of $-64$ is $-4$, and subtracting it adds $4$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[nl 7 10 | √70: {8.367}]]",
-     "c": "√70 is between √64 = 8 and √81 = 9."
+     "w": "$\\sqrt{121} = 11$ and $\\sqrt[3]{-64} = -4$",
+     "r": "Find each root."
     },
     {
-     "w": "$8^2 = 64$ and $9^2 = 81$",
-     "r": "Find the squares on both sides."
-    }
-   ],
-   "marks": 1,
-   "pages": [
-    2
-   ],
-   "calc": true
-  },
-  {
-   "id": "e7-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "A ladder",
-   "stem": "A ladder $6.5$ m long leans against a wall. Its foot is $2.5$ m from the wall.\n\n[[geo auto | seg -1,0 3.125,0 | seg 2.5,0 2.5,6.72 | bold 0,0 2.5,6 | rt 2.5,0 0,0 2.5,6 | side 2.5,0 0,0 2.5 m | side 2.5,6 2.5,0 h | side 0,0 2.5,6 6.5 m]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 3,
-     "text": "How high up the wall does it reach?",
-     "sol": [
-      {
-       "w": "$h^2 + 2.5^2 = 6.5^2$",
-       "r": "The ladder is the hypotenuse.",
-       "m": "M1"
-      },
-      {
-       "w": "$h^2 = 36$",
-       "r": "Subtract the squares.",
-       "m": "M1"
-      },
-      {
-       "w": "$h = 6$ m",
-       "r": "Take the square root.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$6$ m"
-    }
-   ],
-   "marks": 3,
-   "pages": [
-    3,
-    4
-   ],
-   "calc": true
-  },
-  {
-   "id": "e7-s-f2",
-   "type": "frq",
-   "level": "Advanced",
-   "title": "Three points",
-   "stem": "The points are $P(-3, 1)$, $Q(5, 7)$ and $T(8, 3)$.\n\n[[plot -5 11 -2 10 | grid | poly -3,1 5,7 8,3 | pt -3,1 w P | pt 5,7 n Q | pt 8,3 e T]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "Find the length of $PQ$.",
-     "sol": [
-      {
-       "w": "$\\sqrt{8^2 + 6^2}$",
-       "r": "Use the distance formula.",
-       "m": "M1"
-      },
-      {
-       "w": "$10$",
-       "r": "Work out the root.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$10$"
-    },
-    {
-     "label": "b",
-     "marks": 3,
-     "text": "Show that triangle $PQT$ has a right angle at $Q$.",
-     "sol": [
-      {
-       "w": "$QT = 5$ and $PT = \\sqrt{125}$",
-       "r": "Find the other two sides.",
-       "m": "M1"
-      },
-      {
-       "w": "$10^2 + 5^2 = 125$",
-       "r": "Compare the squares of the sides.",
-       "m": "M1"
-      },
-      {
-       "w": "The converse of the theorem gives a right angle at $Q$",
-       "r": "State the conclusion.",
-       "m": "R1"
-      }
-     ],
-     "ans": "Shown"
-    }
-   ],
-   "marks": 5,
-   "pages": [
-    4
-   ],
-   "calc": true
-  },
-  {
-   "id": "e7-s-m2",
-   "type": "mcq",
-   "kind": "Key idea",
-   "stem": "$\\sqrt[3]{-64}$ equals",
-   "opts": [
-    {
-     "t": "$-8$",
-     "fb": "That is a square root idea, not a cube root.",
-     "ok": false
-    },
-    {
-     "t": "$-4$",
-     "fb": "$(-4)^3 = -64$.",
-     "ok": true
-    },
-    {
-     "t": "not a real number",
-     "fb": "Cube roots of negatives are real.",
-     "ok": false
-    },
-    {
-     "t": "$4$",
-     "fb": "$4^3$ is $+64$.",
-     "ok": false
-    }
-   ],
-   "sol": [
-    {
-     "w": "$(-4)(-4)(-4) = -64$",
-     "r": "Check by cubing."
+     "w": "$11 - (-4) = 15$",
+     "r": "Subtracting a negative adds."
     }
    ],
    "marks": 1,
@@ -1339,47 +1207,920 @@ window.UNITS.e7={
    "calc": false
   },
   {
-   "id": "e7-s-f3",
+   "id": "e7-a-s-m2",
+   "type": "mcq",
+   "kind": "Estimate",
+   "stem": "Which is closest to $\\sqrt{70}$?\n\n[[nl 7 10 1 | (7,10) ]]",
+   "opts": [
+    {
+     "t": "$35$",
+     "fb": "A square root is not half.",
+     "ok": false
+    },
+    {
+     "t": "$8.4$",
+     "fb": "$8.4^2 = 70.56$.",
+     "ok": true
+    },
+    {
+     "t": "$8.1$",
+     "fb": "$8.1^2 = 65.61$.",
+     "ok": false
+    },
+    {
+     "t": "$8.9$",
+     "fb": "$8.9^2 = 79.21$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$8^2 = 64$ and $9^2 = 81$, so it is between $8$ and $9$",
+     "r": "Find the nearby perfect squares."
+    },
+    {
+     "w": "$8.4^2 = 70.56$ is closest",
+     "r": "Square the choices."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-m3",
+   "type": "mcq",
+   "kind": "Hypotenuse",
+   "stem": "A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 40 cm | side 0,3 0,0 9 cm | side 8,0 0,3 c]]",
+   "opts": [
+    {
+     "t": "$31$ cm",
+     "fb": "The legs are not subtracted.",
+     "ok": false
+    },
+    {
+     "t": "$49$ cm",
+     "fb": "The legs are not added.",
+     "ok": false
+    },
+    {
+     "t": "$41$ cm",
+     "fb": "$81 + 1600 = 1681 = 41^2$.",
+     "ok": true
+    },
+    {
+     "t": "$1681$ cm",
+     "fb": "Take the square root.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$c^2 = 9^2 + 40^2 = 1681$",
+     "r": "Use $a^2 + b^2 = c^2$."
+    },
+    {
+     "w": "$c = 41$",
+     "r": "Take the square root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-m4",
+   "type": "mcq",
+   "kind": "Ladder",
+   "stem": "A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?\n\n[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 0,0 2,0 1.4 m | side 2,0 0,7 5 m | side 0,7 0,0 h]]",
+   "opts": [
+    {
+     "t": "$23.04$ m",
+     "fb": "Take the square root.",
+     "ok": false
+    },
+    {
+     "t": "$5.2$ m",
+     "fb": "The ladder is the hypotenuse, so subtract.",
+     "ok": false
+    },
+    {
+     "t": "$4.8$ m",
+     "fb": "$25 - 1.96 = 23.04 = 4.8^2$.",
+     "ok": true
+    },
+    {
+     "t": "$3.6$ m",
+     "fb": "The sides are not subtracted.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$h^2 = 5^2 - 1.4^2 = 23.04$",
+     "r": "The ladder is the hypotenuse."
+    },
+    {
+     "w": "$h = 4.8$",
+     "r": "Take the square root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "A square garden",
-   "stem": "A square garden has area $90$ m².\n\n[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 90 m²]]",
+   "title": "Solve with roots",
+   "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Estimate its side to the nearest tenth.",
+     "text": "Solve $x^2 = 144$.",
      "sol": [
       {
-       "w": "$9.4^2 = 88.36$ and $9.5^2 = 90.25$",
-       "r": "Test tenths on both sides.",
+       "w": "$x = \\pm\\sqrt{144}$",
+       "r": "Take the square root of both sides.",
        "m": "M1"
       },
       {
-       "w": "$9.5$ m",
-       "r": "$90$ is closer to $90.25$.",
+       "w": "$x = \\pm12$",
+       "r": "Both a positive and a negative number work.",
        "m": "A1"
       }
      ],
-     "ans": "$9.5$ m"
+     "ans": "$x = \\pm12$"
     },
     {
      "label": "b",
-     "marks": 1,
-     "text": "Is the side length rational? Explain.",
+     "marks": 2,
+     "text": "Solve $4y^3 = -500$.",
      "sol": [
       {
-       "w": "No, because $90$ is not a perfect square",
-       "r": "Name the type of root.",
+       "w": "$y^3 = -125$",
+       "r": "Divide both sides by $4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = -5$",
+       "r": "Take the cube root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = -5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e7-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Order the numbers",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Estimate $\\sqrt{45}$ to the nearest integer and then to the nearest tenth.",
+     "sol": [
+      {
+       "w": "$6^2 = 36$ and $7^2 = 49$, so about $7$",
+       "r": "Find the closest perfect squares.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\sqrt{45} \\approx 6.7$",
+       "r": "$6.7^2 = 44.89$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7$; $6.7$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Write $\\sqrt{45}$, $6.5$ and $\\dfrac{27}{4}$ in order from least to greatest.",
+     "sol": [
+      {
+       "w": "$\\sqrt{45} \\approx 6.71$ and $\\dfrac{27}{4} = 6.75$",
+       "r": "Write each as a decimal.",
+       "m": "M1"
+      },
+      {
+       "w": "$6.5, \\sqrt{45}, \\dfrac{27}{4}$",
+       "r": "Put them in order.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6.5, \\sqrt{45}, \\dfrac{27}{4}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Is it a right triangle",
+   "stem": "A triangle has sides $8$ cm, $15$ cm and $17$ cm.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Show that it is a right triangle.",
+     "sol": [
+      {
+       "w": "$8^2 + 15^2 = 64 + 225 = 289$",
+       "r": "Add the squares of the two shorter sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$17^2 = 289$, so yes",
+       "r": "It equals the square of the longest side.",
        "m": "R1"
       }
      ],
-     "ans": "Irrational"
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find its area.",
+     "sol": [
+      {
+       "w": "$\\dfrac12 \\times 8 \\times 15$",
+       "r": "The legs are the base and height.",
+       "m": "M1"
+      },
+      {
+       "w": "$60$ cm²",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$60$ cm²"
     }
    ],
-   "marks": 3,
+   "marks": 4,
    "pages": [
-    1,
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A screen",
+   "stem": "A screen is $32$ inches wide and $24$ inches tall.\n\n[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of its diagonal.",
+     "sol": [
+      {
+       "w": "$d^2 = 32^2 + 24^2 = 1600$",
+       "r": "The diagonal is the hypotenuse of a right triangle.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 40$ inches",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$40$ inches"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A second screen has a diagonal of $50$ inches and is $40$ inches wide. Which screen has the greater area?",
+     "sol": [
+      {
+       "w": "height $= \\sqrt{2500 - 1600} = 30$ and area $1200$",
+       "r": "Find the missing side.",
+       "m": "M1"
+      },
+      {
+       "w": "The second screen",
+       "r": "$1200$ is more than $32 \\times 24 = 768$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "the second screen"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A square and its diagonal",
+   "stem": "A square has an area of $72$ cm².\n\n[[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | dash 0,0 5,5 | name 2.5,1.2 72 cm²]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the side length as a square root and estimate it to the nearest tenth.",
+     "sol": [
+      {
+       "w": "$s = \\sqrt{72}$",
+       "r": "The side is the square root of the area.",
+       "m": "M1"
+      },
+      {
+       "w": "$s \\approx 8.5$ cm",
+       "r": "$8.5^2 = 72.25$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\sqrt{72} \\approx 8.5$ cm"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "Find the length of the diagonal.",
+     "sol": [
+      {
+       "w": "$d^2 = s^2 + s^2 = 72 + 72$",
+       "r": "The diagonal is the hypotenuse with both sides as legs.",
+       "m": "M1"
+      },
+      {
+       "w": "$d^2 = 144$",
+       "r": "Add the two squares.",
+       "m": "A1"
+      },
+      {
+       "w": "$d = 12$ cm",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$12$ cm"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3,
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A cable",
+   "stem": "A vertical pole is $9$ m tall. A cable runs from the top of the pole to a point on the ground $7$ m from its base.\n\n[[geo auto 190 190 | poly 0,0 7,0 0,9 | rt 0,0 7,0 0,9 | side 0,0 7,0 7 m | side 7,0 0,9 c | side 0,9 0,0 9 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the length of the cable to the nearest tenth of a meter.",
+     "sol": [
+      {
+       "w": "$c^2 = 9^2 + 7^2$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "M1"
+      },
+      {
+       "w": "$c^2 = 130$",
+       "r": "Add the squares.",
+       "m": "A1"
+      },
+      {
+       "w": "$c \\approx 11.4$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$11.4$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A cable of $12$ m is used instead, with the same pole. How far from the base is it fixed, to the nearest tenth?",
+     "sol": [
+      {
+       "w": "$x^2 = 12^2 - 9^2 = 63$",
+       "r": "Subtract the pole's square from the cable's square.",
+       "m": "M1"
+      },
+      {
+       "w": "$x \\approx 7.9$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7.9$ m"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4,
+    2
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "e7-b-s-m1",
+   "type": "mcq",
+   "kind": "Work backward",
+   "stem": "A cube has a volume of $216$ cm³. Its surface area is\n\n[[solid box 6 6 6 | w ?]]",
+   "opts": [
+    {
+     "t": "$72$ cm²",
+     "fb": "A cube has six faces.",
+     "ok": false
+    },
+    {
+     "t": "$1296$ cm²",
+     "fb": "Take the cube root first.",
+     "ok": false
+    },
+    {
+     "t": "$36$ cm²",
+     "fb": "That is one face.",
+     "ok": false
+    },
+    {
+     "t": "$216$ cm²",
+     "fb": "The side is $6$, and $6 \\times 6^2 = 216$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$s = \\sqrt[3]{216} = 6$",
+     "r": "The side is the cube root of the volume."
+    },
+    {
+     "w": "$6 s^2 = 6 \\times 36 = 216$ cm²",
+     "r": "Six faces, each $6 \\times 6$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e7-b-s-m2",
+   "type": "mcq",
+   "kind": "Irrational",
+   "stem": "Which number is irrational?",
+   "opts": [
+    {
+     "t": "$\\dfrac{22}{7}$",
+     "fb": "A fraction of integers is rational.",
+     "ok": false
+    },
+    {
+     "t": "$0.\\overline{36}$",
+     "fb": "A repeating decimal is rational.",
+     "ok": false
+    },
+    {
+     "t": "$\\sqrt{8}$",
+     "fb": "$8$ is not a perfect square.",
+     "ok": true
+    },
+    {
+     "t": "$\\sqrt{81}$",
+     "fb": "It equals $9$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\sqrt8 = 2.828\\ldots$ never ends and never repeats",
+     "r": "An irrational number cannot be written as a fraction."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-m3",
+   "type": "mcq",
+   "kind": "Missing leg",
+   "stem": "A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is\n\n[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 x | side 0,3 0,0 7 cm | side 8,0 0,3 25 cm]]",
+   "opts": [
+    {
+     "t": "$26$ cm",
+     "fb": "The hypotenuse is the longest side.",
+     "ok": false
+    },
+    {
+     "t": "$18$ cm",
+     "fb": "The sides are not subtracted.",
+     "ok": false
+    },
+    {
+     "t": "$576$ cm",
+     "fb": "Take the square root.",
+     "ok": false
+    },
+    {
+     "t": "$24$ cm",
+     "fb": "$625 - 49 = 576 = 24^2$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x^2 = 25^2 - 7^2 = 576$",
+     "r": "Subtract the known leg from the hypotenuse squared."
+    },
+    {
+     "w": "$x = 24$",
+     "r": "Take the square root."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-m4",
+   "type": "mcq",
+   "kind": "Which is right",
+   "stem": "Which set of side lengths gives a right triangle?",
+   "opts": [
+    {
+     "t": "$12, 35, 37$",
+     "fb": "$144 + 1225 = 1369 = 37^2$.",
+     "ok": true
+    },
+    {
+     "t": "$6, 7, 9$",
+     "fb": "$36 + 49 = 85$, but $9^2 = 81$.",
+     "ok": false
+    },
+    {
+     "t": "$10, 11, 14$",
+     "fb": "$100 + 121 = 221$, but $14^2 = 196$.",
+     "ok": false
+    },
+    {
+     "t": "$5, 9, 11$",
+     "fb": "$25 + 81 = 106$, but $11^2 = 121$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$12^2 + 35^2 = 1369 = 37^2$",
+     "r": "Test the two shorter sides against the longest."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A square garden",
+   "stem": "A square garden has an area of $196$ m².\n\n[[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 196 m² | side 5,0 0,0 s]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of one side.",
+     "sol": [
+      {
+       "w": "$s^2 = 196$",
+       "r": "Use the area of a square.",
+       "m": "M1"
+      },
+      {
+       "w": "$s = 14$ m",
+       "r": "A length is positive.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$14$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Fencing costs $90$ baht for each meter. How much does it cost to fence all four sides?",
+     "sol": [
+      {
+       "w": "$4 \\times 14 = 56$ m",
+       "r": "Find the perimeter.",
+       "m": "M1"
+      },
+      {
+       "w": "$56 \\times 90 = 5040$ baht",
+       "r": "Multiply the perimeter by the price.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5040$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e7-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Between two integers",
+   "stem": "A square tile has an area of $150$ cm².",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Between which two whole numbers is its side length?",
+     "sol": [
+      {
+       "w": "$12^2 = 144$ and $13^2 = 169$",
+       "r": "Find the perfect squares around $150$.",
+       "m": "M1"
+      },
+      {
+       "w": "Between $12$ and $13$",
+       "r": "$144 < 150 < 169$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "between $12$ and $13$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Estimate the side to the nearest tenth and say if it is rational.",
+     "sol": [
+      {
+       "w": "$12.2^2 = 148.84$ and $12.3^2 = 151.29$, so $12.2$",
+       "r": "Check which is closer.",
+       "m": "M1"
+      },
+      {
+       "w": "Irrational",
+       "r": "$150$ is not a perfect square.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$12.2$ cm; irrational"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Distance on a grid",
+   "stem": "The points $A(-2, 1)$ and $B(4, 9)$ are on a coordinate plane.\n\n[[plot -4 8 -1 11 | grid | seg -2,1 4,9 cc | dash 0,1 | pt -2,1 sw A | pt 4,9 ne B | guide -2,1 4,1 | guide 4,1 4,9]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the horizontal and vertical distances from $A$ to $B$.",
+     "sol": [
+      {
+       "w": "Horizontal $4 - (-2) = 6$",
+       "r": "Subtract the $x$-values.",
+       "m": "A1"
+      },
+      {
+       "w": "Vertical $9 - 1 = 8$",
+       "r": "Subtract the $y$-values.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ and $8$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the distance $AB$.",
+     "sol": [
+      {
+       "w": "$AB^2 = 6^2 + 8^2 = 100$",
+       "r": "Use the Pythagorean theorem on the right triangle.",
+       "m": "M1"
+      },
+      {
+       "w": "$AB = 10$",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A short cut",
+   "stem": "A park is a rectangle $60$ m by $45$ m. Ming walks straight across from one corner to the opposite corner.\n\n[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "How long is the path across?",
+     "sol": [
+      {
+       "w": "$d^2 = 60^2 + 45^2 = 5625$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 75$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$75$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How much shorter is it than walking along two sides?",
+     "sol": [
+      {
+       "w": "$60 + 45 - 75$",
+       "r": "Subtract the path from the two sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$30$ m",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$30$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "An isosceles roof",
+   "stem": "A roof is an isosceles triangle with base $16$ m and two equal sides of $10$ m.\n\n[[geo auto 260 150 | poly 0,0 16,0 8,6 | dash 8,6 8,0 | rt 8,0 16,0 8,6 | side 16,0 0,0 16 m | side 8,6 16,0 10 m | side 0,0 8,6 10 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the height of the roof.",
+     "sol": [
+      {
+       "w": "The height splits the base into two parts of $8$ m",
+       "r": "An isosceles triangle is symmetric.",
+       "m": "M1"
+      },
+      {
+       "w": "$h^2 = 10^2 - 8^2 = 36$",
+       "r": "Use the Pythagorean theorem.",
+       "m": "A1"
+      },
+      {
+       "w": "$h = 6$ m",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the area of the triangle.",
+     "sol": [
+      {
+       "w": "$\\dfrac12 \\times 16 \\times 6$",
+       "r": "Use half of base times height.",
+       "m": "M1"
+      },
+      {
+       "w": "$48$ m²",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$48$ m²"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    3,
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "e7-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Inside a box",
+   "stem": "A box is $12$ cm long, $4$ cm wide and $3$ cm high.\n\n[[solid box 12 4 3 | w 12 cm | d 4 cm | h 3 cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the length of the diagonal of the base, to the nearest tenth.",
+     "sol": [
+      {
+       "w": "$b^2 = 12^2 + 4^2 = 160$",
+       "r": "Use the base rectangle.",
+       "m": "M1"
+      },
+      {
+       "w": "$b \\approx 12.6$ cm",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$12.6$ cm"
+    },
+    {
+     "label": "b",
+     "marks": 3,
+     "text": "A thin rod is $13$ cm long. Does it fit from one corner to the opposite corner?",
+     "sol": [
+      {
+       "w": "$d^2 = 160 + 3^2 = 169$",
+       "r": "The space diagonal has the base diagonal and the height as legs.",
+       "m": "M1"
+      },
+      {
+       "w": "$d = 13$ cm",
+       "r": "Take the square root.",
+       "m": "A1"
+      },
+      {
+       "w": "Yes, exactly",
+       "r": "The rod is as long as the diagonal.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    4,
     2
    ],
    "calc": true

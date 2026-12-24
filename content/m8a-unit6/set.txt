@@ -1,47 +1,171 @@
-@@shared 3 | set-exp-rule
-@@shared 2,3 | set-exp-simplify
-@@mcq 1,4 | Key idea
-$\sqrt{2} \cdot \sqrt{18}$ equals
-* $6$ :: $\sqrt{36} = 6$.
-- $\sqrt{20}$ :: Multiply under the root, do not add.
-- $36$ :: Take the square root of $36$.
-- $2\sqrt{9}$ only as a decimal :: The value is exactly $6$.
->> $\sqrt{2 \cdot 18} = \sqrt{36}$ || Multiply under one root.
-?? sqrt(2)*sqrt(18)==6
-@@mcq 5,7 | Conclusion
-Which function shows decay?
-* $y = 90(0.7)^x$ :: The factor $0.7$ is less than $1$.
-- $y = 0.7(90)^x$ :: The factor is $90$, so it grows.
-- $y = 90(1.07)^x$ :: A factor above $1$ is growth.
-- $y = 90 - 0.7x$ :: This is linear, not exponential.
->> [[plot 0 8 0 100 | fn 90*0.7^x]] || The graph of y = 90(0.7)ˣ falls quickly at first, then more slowly.
->> Decay needs $0 < b < 1$ || Read the base of the power.
-@@frq 5,6 | On-level | Savings
-An account starts with $2000$ baht and grows by $3\%$ each year.
-(a) [2] Write a model for the amount $A$ after $t$ years.
->> $b = 1.03$ || Add the rate to $1$. || M1
->> $A = 2000(1.03)^t$ || Start times factor to the power $t$. || A1
-= $A = 2000(1.03)^t$
-?? near(2000*1.03,2060)
-(b) [2] Find the amount after $2$ years.
->> $2000(1.03)^2$ || Put $t = 2$ into the model. || M1
->> $2121.80$ baht || Work out the value. || A1
->> [[plot 0 10 0 3000 | fn 2000*1.03^x | pt 2,2121.8 nw (2, 2121.80) | xl years | yl amount (baht)]]
-= $2121.80$ baht
-?? near(2000*1.03**2,2121.8)
-@@frq 7,8 | Advanced | A bouncing ball
-A ball is dropped from $6.4$ m. Each bounce reaches $\dfrac34$ of the height before it.
+@@mcq 1 | Simplify a radical
+What is $\sqrt{72}$ in simplest form?
+* $6\sqrt2$ :: $72 = 36 \times 2$.
+- $36\sqrt2$ :: Take the square root of $36$.
+- $2\sqrt{18}$ :: $18$ still has a square factor.
+- $8\sqrt{3}$ :: $(8\sqrt3)^2 = 192$.
+>> $\sqrt{72} = \sqrt{36 \cdot 2} = 6\sqrt2$ || Take out the largest square factor.
+?? sqrt(72)==6*sqrt(2)
+@@shared 2 | a-expp-m
+@@shared 3 | a-quot-m
+@@mcq 4 | Rational exponent
+What is $27^{2/3}$?
+* $9$ :: $(\sqrt[3]{27})^2 = 3^2$.
+- $18$ :: That is $27 \times \dfrac23$.
+- $3$ :: Square the cube root.
+- $243$ :: The $3$ in the denominator is a root.
+>> $27^{2/3} = (\sqrt[3]{27})^2 = 9$ || Root first, then power.
+?? R(27)**R(2,3)==9
+@@mcq 5 | Which is exponential
+Which function is exponential?
+* $y = 3 \cdot 2^x$ :: The variable is in the exponent.
+- $y = 3x^2$ :: This is quadratic.
+- $y = 3x + 2$ :: This is linear.
+- $y = \dfrac3x$ :: This is inverse variation.
+>> The variable is the exponent in $y = a b^x$ || Compare with the form $y = ab^x$.
+?? 3*2**3==24
+@@mcq 6 | Growth factor
+A population grows by $7\%$ each year. The growth factor is
+* $1.07$ :: $100\% + 7\% = 107\%$.
+- $0.07$ :: That is only the increase.
+- $7$ :: That is a factor of seven.
+- $1.7$ :: $7\%$ is $0.07$, not $0.7$.
+>> $1 + 0.07 = 1.07$ || Add the rate to $1$.
+?? abs(1+0.07-1.07)<1e-12
+@@mcq 7 | Decay or growth
+Which shows exponential decay?
+* $y = 200(0.8)^t$ :: The base is between $0$ and $1$.
+- $y = 0.8(1.5)^t$ :: The base is greater than $1$.
+- $y = 200 - 0.8t$ :: This is linear.
+- $y = 8^t$ :: The base is greater than $1$.
+>> $0 < 0.8 < 1$ || Decay means the base is less than $1$.
+?? 0.8<1
+@@mcq 8 | Ratio
+What is the common ratio of $80, 40, 20, 10, \ldots$?
+* $\dfrac12$ :: Each term is half the one before.
+- $2$ :: The terms get smaller.
+- $-40$ :: That is a difference, not a ratio.
+- $40$ :: A ratio is a multiplier.
+>> $\dfrac{40}{80} = \dfrac12$ || Divide a term by the one before it.
+?? R(40,80)==R(1,2)
+@@frq 1 | On-level | Radicals
+(a) [2] Simplify $\sqrt{50} + \sqrt{8}$.
+>> $5\sqrt2 + 2\sqrt2$ || Simplify each radical by taking out square factors. || M1
+>> $7\sqrt2$ || Add like radicals. || A1
+= $7\sqrt2$
+?? abs(sqrt(50)+sqrt(8)-7*sqrt(2))<1e-9
+(b) [2] Simplify $\dfrac{\sqrt{98}}{\sqrt{2}}$.
+>> $\sqrt{\dfrac{98}{2}} = \sqrt{49}$ || Use the quotient property. || M1
+>> $7$ || Take the square root. || A1
+= $7$
+?? sqrt(98)/sqrt(2)==7
+@@frq 2 | On-level | Powers of products
+(a) [2] Simplify $(2x^3 y)^4$.
+>> $2^4 (x^3)^4 y^4$ || Raise each factor to the power. || M1
+>> $16x^{12}y^4$ || Multiply the exponents. || A1
+= $16x^{12}y^4$
+?? expand((2*x**3*n)**4)==16*x**12*n**4
+(b) [2] Find $k$ if $5^{3} \cdot 5^k = (5^2)^4$.
+>> $5^{3+k} = 5^8$ || Add exponents on the left, multiply on the right. || M1
+>> $k = 5$ || Match the exponents. || A1
+= $k = 5$
+?? 5**3*5**5==(5**2)**4
+@@frq 3 | On-level | Positive exponents
+(a) [3] Simplify $\dfrac{18 a^2 b^{-3}}{6 a^{-4} b^2}$ with positive exponents.
+>> $3 \cdot a^{2-(-4)} \cdot b^{-3-2}$ || Divide the numbers and subtract the exponents. || M1
+>> $3a^6 b^{-5}$ || Work out the exponents. || A1
+>> $\dfrac{3a^6}{b^5}$ || Move the negative power to the bottom. || A1
+= $\dfrac{3a^6}{b^5}$
+?? expand(18*x**2*n**-3/(6*x**-4*n**2) - 3*x**6/n**5)==0
+(b) [1] Write $\dfrac{1}{100\,000}$ as a power of $10$.
+>> $10^{-5}$ || $100\,000 = 10^5$. || A1
+= $10^{-5}$
+?? R(10)**-5==R(1,100000)
+@@frq 4 | On-level | Rational exponents
+(a) [2] Write $\sqrt[4]{x^3}$ with a rational exponent.
+>> The index $4$ is the bottom and the power $3$ is the top || Use $\sqrt[n]{a^m} = a^{m/n}$. || M1
+>> $x^{3/4}$ || Write it. || A1
+= $x^{3/4}$
+?? (16**3)**R(1,4)==R(16)**R(3,4)
+(b) [2] Evaluate $32^{3/5}$.
+>> $(\sqrt[5]{32})^3 = 2^3$ || Take the fifth root, then cube. || M1
+>> $8$ || Work out the power. || A1
+= $8$
+?? R(32)**R(3,5)==8
+@@frq 5 | On-level | A table
+An exponential function has $f(0) = 4$ and $f(1) = 12$.
+(a) [2] Write $f(x)$.
+>> $a = 4$ and $b = \dfrac{12}{4} = 3$ || The start value is $f(0)$ and $b$ is the multiplier. || M1
+>> $f(x) = 4 \cdot 3^x$ || Put them in $y = ab^x$. || A1
+= $f(x) = 4 \cdot 3^x$
+?? 4*3**1==12
+(b) [2] Find $f(3)$.
+>> $4 \cdot 3^3$ || Substitute $x = 3$. || M1
+>> $108$ || Work out the power first. || A1
+= $108$
+?? 4*27==108
+@@frq 6 | On-level | A savings account
+$8000$ baht is saved at $4\%$ interest a year, added each year.
+(a) [2] Write the value $V$ after $t$ years.
+>> The multiplier is $1.04$ || Add $4\%$ to $1$. || M1
+>> $V = 8000 (1.04)^t$ || Use $y = a(1+r)^t$. || A1
+= $V = 8000(1.04)^t$
+(b) [2] Find the value after $3$ years, to the nearest baht.
+>> $V = 8000 (1.04)^3$ || Substitute $t = 3$. || M1
+>> $V \approx 8999$ baht || Work out the value. || A1
+= $8999$ baht
+?? abs(8000*1.04**3-8999)<0.5
+@@frq 7 | On-level | A phone's value
+A phone worth $24\,000$ baht loses $15\%$ of its value each year.
+(a) [2] Write the value $V$ after $t$ years.
+>> $1 - 0.15 = 0.85$ || Subtract the rate from $1$. || M1
+>> $V = 24000 (0.85)^t$ || Use $y = a(1-r)^t$. || A1
+= $V = 24000(0.85)^t$
+(b) [2] Find the value after $2$ years.
+>> $24000 \times 0.85^2$ || Substitute $t = 2$. || M1
+>> $17\,340$ baht || Work out the value. || A1
+= $17\,340$ baht
+?? abs(24000*0.85**2-17340)<1e-6
+@@frq 8 | On-level | A geometric sequence
+A geometric sequence starts $3, 6, 12, 24, \ldots$
+(a) [2] Write a rule for the $n$th term.
+>> $a_1 = 3$ and $r = 2$ || Read the first term and the ratio. || M1
+>> $a_n = 3 \cdot 2^{n-1}$ || Use $a_n = a_1 r^{n-1}$. || A1
+= $a_n = 3 \cdot 2^{n-1}$
+?? 3*2**3==24
+(b) [2] Which term equals $192$?
+>> $3 \cdot 2^{n-1} = 192$, so $2^{n-1} = 64$ || Set the rule equal to $192$ and divide by $3$. || M1
+>> $n = 7$ || $64 = 2^6$. || A1
+= the $7$th term
+?? 3*2**6==192
+@@frq 5,6 | Multistage | Two ways to grow
+Plan A: $1000$ baht, plus $300$ baht each month. Plan B: $1000$ baht, growing by $20\%$ each month.
+(a) [2] Write a function for each after $m$ months.
+>> $A = 1000 + 300m$ || A constant amount each month. || A1
+>> $B = 1000 (1.2)^m$ || A constant percentage each month. || A1
+= $A = 1000 + 300m$, $B = 1000(1.2)^m$
+(b) [2] Which is bigger after $3$ months, and by how much?
+>> $A = 1900$ and $B = 1728$ || Substitute $m = 3$. || M1
+>> A, by $172$ baht || Subtract. || A1
+= A, by $172$ baht
+?? 1900-1000*R(6,5)**3==172
+(c) [2] Which is bigger after $10$ months? Explain why.
+>> $A = 4000$ and $B \approx 6192$ || Substitute $m = 10$. || M1
+>> B || Exponential growth eventually overtakes linear growth. || R1
+= B
+?? abs(1000*1.2**10-6192)<1
+@@frq 4,1 | Multistage | A cube
+A cube has a volume of $V = 250$ cm³.
 
-[[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 m]]
+[[solid box 3 3 3 | w s]]
 
-(a) [2] Write the heights of the first three bounces.
->> $4.8$ and $3.6$ m || Multiply by $\tfrac34$ each time. || M1
->> $4.8, 3.6, 2.7$ || Multiply once more for the third. || A1
->> [[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 | pt 2,4.8 n 4.8 | pt 4,3.6 n 3.6 | pt 6,2.7 n 2.7]]
-= $4.8, 3.6, 2.7$ m
-?? near(6.4*0.75**3,2.7)
-(b) [2] Write a rule for the height of bounce $n$.
->> First bounce $4.8$, ratio $\dfrac34$ || Read the first term and ratio. || M1
->> $h_n = 4.8 \left(\dfrac34\right)^{n-1}$ || Use the geometric rule. || A1
-= $h_n = 4.8\left(\dfrac34\right)^{n-1}$
-?? near(4.8*0.75**2,2.7)
+(a) [2] Write the side length $s$ as a power of $250$ and in simplest radical form.
+>> $s = 250^{1/3}$ || Take the cube root of the volume. || M1
+>> $s = \sqrt[3]{125 \cdot 2} = 5\sqrt[3]{2}$ cm || Take out the cube factor. || A1
+= $5\sqrt[3]{2}$ cm
+?? abs(250**(1/3)-5*2**(1/3))<1e-9
+(b) [2] Find the area of one face, in the form $a\sqrt[3]{4}$.
+>> $s^2 = (5\sqrt[3]{2})^2$ || A face is $s$ times $s$. || M1
+>> $25\sqrt[3]{4}$ cm² || Square each factor. || A1
+= $25\sqrt[3]{4}$
+?? abs((5*2**(1/3))**2-25*4**(1/3))<1e-9

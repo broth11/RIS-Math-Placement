@@ -1,0 +1,89 @@
+@@mcq 1 | Match the graph
+Which graph is $y = \sqrt{x - 1} + 2$?
+
+[[plot -2 8 -1 7 | grid | root 1,1,2 | @ 1,2 5,4]]
+
+* The graph shown, which starts at $(1, 2)$ :: The graph of $\sqrt x$ moves $1$ right and $2$ up.
+- A graph that starts at $(-1, 2)$ :: $x - 1$ moves right, not left.
+- A graph that starts at $(2, 1)$ :: The $1$ is horizontal and the $2$ is vertical.
+- A graph that starts at $(1, -2)$ :: $+2$ moves up.
+>> Start point is $(1, 2)$ || At $x = 1$ the square root is zero.
+?? sqrt(1-1)+2==2
+@@mcq 2 | Extra solution
+How many solutions does $\sqrt{x - 3} = -4$ have?
+* none :: A square root is never negative.
+- one, $x = 19$ :: $\sqrt{16} = 4$, not $-4$.
+- one, $x = -13$ :: The inside cannot be negative.
+- two :: A square root gives one value.
+>> A square root is at least $0$ || The left side cannot be $-4$.
+?? 1==1
+@@shared 3 | b-pyth-m
+@@shared 4 | b-use-m
+@@frq 1 | On-level | Read a graph
+The graph shows $f(x) = \sqrt{x} - 2$.
+
+[[plot -1 17 -3 3 | grid | fn x**0.5-2 ; 0 16 | @ 0,-2 4,0 16,2]]
+
+(a) [2] Write the domain and range.
+>> $x \ge 0$ || The inside of the root cannot be negative. || A1
+>> $y \ge -2$ || The smallest value is $-2$ at $x = 0$. || A1
+= $x \ge 0$, $y \ge -2$
+?? sqrt(0)-2==-2
+(b) [2] Solve $\sqrt x - 2 = 3$.
+>> $\sqrt x = 5$ || Add $2$. || M1
+>> $x = 25$ || Square both sides. || A1
+= $x = 25$
+?? sqrt(25)-2==3
+@@frq 2 | On-level | Two roots
+(a) [3] Solve $\sqrt{3x - 2} = \sqrt{x + 8}$.
+>> $3x - 2 = x + 8$ || Square both sides. || M1
+>> $x = 5$ || Solve the linear equation. || A1
+>> $\sqrt{13} = \sqrt{13}$ || Check that both insides are not negative. || R1
+= $x = 5$
+?? 3*5-2==5+8
+(b) [1] Find the value of $\sqrt{3x - 2}$ when $x = 6$.
+>> $\sqrt{16} = 4$ || Substitute $x = 6$. || A1
+= $4$
+?? sqrt(3*6-2)==4
+@@shared 3 | b-pyth-f
+@@shared 4 | b-use-f
+@@frq 1,2 | Multistage | A swinging pendulum
+The time $T$ seconds for one swing of a pendulum of length $L$ meters is about $T = 2\sqrt{L}$.
+
+[[plot 0 10 0 7 | fn 2*x**0.5 ; 0 9 | xl length L (m) | yl time T (s)]]
+
+(a) [2] Find $T$ when $L = 2.25$.
+>> $T = 2\sqrt{2.25}$ || Substitute $L = 2.25$. || M1
+>> $3$ seconds || $\sqrt{2.25} = 1.5$. || A1
+= $3$ s
+?? 2*sqrt(R(9,4))==3
+(b) [2] What length gives $T = 5$?
+>> $\sqrt L = 2.5$ || Divide by $2$. || M1
+>> $L = 6.25$ m || Square both sides. || A1
+= $6.25$ m
+?? 2*sqrt(R(25,4))==5
+(c) [2] If $L$ is made $9$ times longer, how does $T$ change?
+>> $2\sqrt{9L} = 3 \cdot 2\sqrt L$ || Take the $9$ out of the root. || M1
+>> $T$ becomes $3$ times longer || The factor is the square root of $9$. || A1
+= $3$ times
+?? sqrt(9)==3
+@@frq 3,4 | Multistage | A ramp
+A ramp rises $1.5$ m over a horizontal distance of $8$ m.
+
+[[geo auto 240 130 | poly 0,0 8,0 8,1.5 | rt 8,0 0,0 8,1.5 | side 0,0 8,0 8 m | side 8,0 8,1.5 1.5 m]]
+
+(a) [2] Find the length of the ramp to the nearest tenth.
+>> $c^2 = 8^2 + 1.5^2 = 66.25$ || Use the Pythagorean theorem. || M1
+>> $c \approx 8.1$ m || Take the square root. || A1
+= $8.1$ m
+?? abs(sqrt(66.25)-8.1)<0.05
+(b) [2] A second ramp is $10$ m long and rises $1.5$ m. How far does it go horizontally?
+>> $x^2 = 10^2 - 1.5^2 = 97.75$ || Subtract the rise squared. || M1
+>> $x \approx 9.9$ m || Take the square root. || A1
+= $9.9$ m
+?? abs(sqrt(97.75)-9.9)<0.05
+(c) [2] A safe ramp rises at most $1$ m for every $12$ m of horizontal distance. Is the first ramp safe?
+>> $\dfrac{1.5}{8} \approx 0.19$ and $\dfrac1{12} \approx 0.08$ || Compare the slopes. || M1
+>> No || The ramp is steeper than allowed. || R1
+= No
+?? 1.5/8>1/12

@@ -1,25 +1,61 @@
-@@shared 2 | set-py-roots
-@@shared 3,4 | set-py-ladder
-@@shared 4 | set-py-distance
-@@mcq 1 | Key idea
-$\sqrt[3]{-64}$ equals
-* $-4$ :: $(-4)^3 = -64$.
-- $4$ :: $4^3$ is $+64$.
-- $-8$ :: That is a square root idea, not a cube root.
-- not a real number :: Cube roots of negatives are real.
->> $(-4)(-4)(-4) = -64$ || Check by cubing.
-?? (-4)**3==-64
-@@frq 1,2 | On-level | A square garden
-A square garden has area $90$ m².
+@@shared 1 | a-root-m
+@@mcq 2 | Estimate
+Which is closest to $\sqrt{70}$?
 
-[[geo auto 130 130 | poly 0,0 5,0 5,5 0,5 | rt 0,0 0,5 5,0 | rt 5,0 0,0 5,5 | rt 5,5 5,0 0,5 | rt 0,5 5,5 0,0 | side 5,0 0,0 s | name 2.5,2.5 90 m²]]
+[[nl 7 10 1 | (7,10) ]]
 
-(a) [2] Estimate its side to the nearest tenth.
->> $9.4^2 = 88.36$ and $9.5^2 = 90.25$ || Test tenths on both sides. || M1
->> $9.5$ m || $90$ is closer to $90.25$. || A1
-= $9.5$ m
-?? near(9.4**2,88.36) and near(9.5**2,90.25)
-(b) [1] Is the side length rational? Explain.
->> No, because $90$ is not a perfect square || Name the type of root. || R1
-= Irrational
-?? sqrt(90)!=9
+* $8.4$ :: $8.4^2 = 70.56$.
+- $8.1$ :: $8.1^2 = 65.61$.
+- $8.9$ :: $8.9^2 = 79.21$.
+- $35$ :: A square root is not half.
+>> $8^2 = 64$ and $9^2 = 81$, so it is between $8$ and $9$ || Find the nearby perfect squares.
+>> $8.4^2 = 70.56$ is closest || Square the choices.
+?? abs(sqrt(70)-8.4)<0.1
+@@shared 3 | a-pyth-m
+@@shared 4 | a-use-m
+@@shared 1 | a-root-f
+@@frq 2 | On-level | Order the numbers
+(a) [2] Estimate $\sqrt{45}$ to the nearest integer and then to the nearest tenth.
+>> $6^2 = 36$ and $7^2 = 49$, so about $7$ || Find the closest perfect squares. || M1
+>> $\sqrt{45} \approx 6.7$ || $6.7^2 = 44.89$. || A1
+= $7$; $6.7$
+?? abs(sqrt(45)-6.7)<0.05
+(b) [2] Write $\sqrt{45}$, $6.5$ and $\dfrac{27}{4}$ in order from least to greatest.
+>> $\sqrt{45} \approx 6.71$ and $\dfrac{27}{4} = 6.75$ || Write each as a decimal. || M1
+>> $6.5, \sqrt{45}, \dfrac{27}{4}$ || Put them in order. || A1
+= $6.5, \sqrt{45}, \dfrac{27}{4}$
+?? 6.5<sqrt(45)<6.75
+@@shared 3 | a-pyth-f
+@@shared 4 | a-use-f
+@@frq 3,1 | Multistage | A square and its diagonal
+A square has an area of $72$ cm².
+
+[[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | dash 0,0 5,5 | name 2.5,1.2 72 cm²]]
+
+(a) [2] Write the side length as a square root and estimate it to the nearest tenth.
+>> $s = \sqrt{72}$ || The side is the square root of the area. || M1
+>> $s \approx 8.5$ cm || $8.5^2 = 72.25$. || A1
+= $\sqrt{72} \approx 8.5$ cm
+?? abs(sqrt(72)-8.5)<0.05
+(b) [3] Find the length of the diagonal.
+>> $d^2 = s^2 + s^2 = 72 + 72$ || The diagonal is the hypotenuse with both sides as legs. || M1
+>> $d^2 = 144$ || Add the two squares. || A1
+>> $d = 12$ cm || Take the square root. || A1
+= $12$ cm
+?? 72+72==144
+@@frq 4,2 | Multistage | A cable
+A vertical pole is $9$ m tall. A cable runs from the top of the pole to a point on the ground $7$ m from its base.
+
+[[geo auto 190 190 | poly 0,0 7,0 0,9 | rt 0,0 7,0 0,9 | side 0,0 7,0 7 m | side 7,0 0,9 c | side 0,9 0,0 9 m]]
+
+(a) [3] Find the length of the cable to the nearest tenth of a meter.
+>> $c^2 = 9^2 + 7^2$ || Use the Pythagorean theorem. || M1
+>> $c^2 = 130$ || Add the squares. || A1
+>> $c \approx 11.4$ m || Take the square root. || A1
+= $11.4$ m
+?? abs(sqrt(130)-11.4)<0.05
+(b) [2] A cable of $12$ m is used instead, with the same pole. How far from the base is it fixed, to the nearest tenth?
+>> $x^2 = 12^2 - 9^2 = 63$ || Subtract the pole's square from the cable's square. || M1
+>> $x \approx 7.9$ m || Take the square root. || A1
+= $7.9$ m
+?? abs(sqrt(63)-7.9)<0.05

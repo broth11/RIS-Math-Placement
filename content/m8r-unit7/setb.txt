@@ -1,0 +1,58 @@
+@@shared 1 | b-root-m
+@@mcq 2 | Irrational
+Which number is irrational?
+* $\sqrt{8}$ :: $8$ is not a perfect square.
+- $\sqrt{81}$ :: It equals $9$.
+- $0.\overline{36}$ :: A repeating decimal is rational.
+- $\dfrac{22}{7}$ :: A fraction of integers is rational.
+>> $\sqrt8 = 2.828\ldots$ never ends and never repeats || An irrational number cannot be written as a fraction.
+?? sqrt(8).is_irrational==True
+@@shared 3 | b-pyth-m
+@@shared 4 | b-use-m
+@@shared 1 | b-root-f
+@@frq 2 | On-level | Between two integers
+A square tile has an area of $150$ cm².
+(a) [2] Between which two whole numbers is its side length?
+>> $12^2 = 144$ and $13^2 = 169$ || Find the perfect squares around $150$. || M1
+>> Between $12$ and $13$ || $144 < 150 < 169$. || A1
+= between $12$ and $13$
+?? 12**2<150<13**2
+(b) [2] Estimate the side to the nearest tenth and say if it is rational.
+>> $12.2^2 = 148.84$ and $12.3^2 = 151.29$, so $12.2$ || Check which is closer. || M1
+>> Irrational || $150$ is not a perfect square. || R1
+= $12.2$ cm; irrational
+?? abs(sqrt(150)-12.2)<0.05
+@@shared 3 | b-pyth-f
+@@shared 4 | b-use-f
+@@frq 3,1 | Multistage | An isosceles roof
+A roof is an isosceles triangle with base $16$ m and two equal sides of $10$ m.
+
+[[geo auto 260 150 | poly 0,0 16,0 8,6 | dash 8,6 8,0 | rt 8,0 16,0 8,6 | side 16,0 0,0 16 m | side 8,6 16,0 10 m | side 0,0 8,6 10 m]]
+
+(a) [3] Find the height of the roof.
+>> The height splits the base into two parts of $8$ m || An isosceles triangle is symmetric. || M1
+>> $h^2 = 10^2 - 8^2 = 36$ || Use the Pythagorean theorem. || A1
+>> $h = 6$ m || Take the square root. || A1
+= $6$ m
+?? 10**2-8**2==36
+(b) [2] Find the area of the triangle.
+>> $\dfrac12 \times 16 \times 6$ || Use half of base times height. || M1
+>> $48$ m² || Work out the value. || A1
+= $48$ m²
+?? R(16*6,2)==48
+@@frq 4,2 | Multistage | Inside a box
+A box is $12$ cm long, $4$ cm wide and $3$ cm high.
+
+[[solid box 12 4 3 | w 12 cm | d 4 cm | h 3 cm]]
+
+(a) [2] Find the length of the diagonal of the base, to the nearest tenth.
+>> $b^2 = 12^2 + 4^2 = 160$ || Use the base rectangle. || M1
+>> $b \approx 12.6$ cm || Take the square root. || A1
+= $12.6$ cm
+?? abs(sqrt(160)-12.6)<0.05
+(b) [3] A thin rod is $13$ cm long. Does it fit from one corner to the opposite corner?
+>> $d^2 = 160 + 3^2 = 169$ || The space diagonal has the base diagonal and the height as legs. || M1
+>> $d = 13$ cm || Take the square root. || A1
+>> Yes, exactly || The rod is as long as the diagonal. || R1
+= Yes
+?? 160+9==169

@@ -2206,228 +2206,780 @@ window.UNITS.f6={
  ],
  "set": [
   {
-   "id": "f6-s-m1",
+   "id": "f6-a-s-m1",
    "type": "mcq",
-   "kind": "Common mistake",
-   "stem": "Which statement is true?",
+   "kind": "Simplify a radical",
+   "stem": "What is $\\sqrt{72}$ in simplest form?",
    "opts": [
     {
-     "t": "$2^{-3} = \\dfrac18$",
-     "fb": "A negative exponent gives a reciprocal.",
+     "t": "$6\\sqrt2$",
+     "fb": "$72 = 36 \\times 2$.",
      "ok": true
     },
     {
-     "t": "$2^{-3} = \\dfrac16$",
-     "fb": "$2^3$ is $8$, not $6$.",
+     "t": "$8\\sqrt{3}$",
+     "fb": "$(8\\sqrt3)^2 = 192$.",
      "ok": false
     },
     {
-     "t": "$2^{-3} = -6$",
-     "fb": "An exponent is not a multiplication.",
-     "ok": false
-    },
-    {
-     "t": "$2^{-3} = -8$",
-     "fb": "The exponent does not change the sign.",
-     "ok": false
-    }
-   ],
-   "sol": [
-    {
-     "w": "$2^{-3} = \\dfrac{1}{2^3}$",
-     "r": "Write the reciprocal first."
-    }
-   ],
-   "marks": 1,
-   "pages": [
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "f6-s-f1",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Exponent rules",
-   "stem": "Simplify, using positive exponents.",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "$\\dfrac{a^7 \\cdot a^2}{a^{12}}$",
-     "sol": [
-      {
-       "w": "$\\dfrac{a^9}{a^{12}}$",
-       "r": "Add the exponents on top.",
-       "m": "M1"
-      },
-      {
-       "w": "$\\dfrac{1}{a^3}$",
-       "r": "Subtract the exponents.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$\\dfrac{1}{a^3}$"
-    },
-    {
-     "label": "b",
-     "marks": 2,
-     "text": "$(5m^4)^2 \\cdot m^{-3}$",
-     "sol": [
-      {
-       "w": "$25m^8 \\cdot m^{-3}$",
-       "r": "Raise each factor to the power.",
-       "m": "M1"
-      },
-      {
-       "w": "$25m^5$",
-       "r": "Add the exponents.",
-       "m": "A1"
-      }
-     ],
-     "ans": "$25m^5$"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    2,
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "f6-s-m2",
-   "type": "mcq",
-   "kind": "Key idea",
-   "stem": "$\\sqrt{2} \\cdot \\sqrt{18}$ equals",
-   "opts": [
-    {
-     "t": "$\\sqrt{20}$",
-     "fb": "Multiply under the root, do not add.",
-     "ok": false
-    },
-    {
-     "t": "$6$",
-     "fb": "$\\sqrt{36} = 6$.",
-     "ok": true
-    },
-    {
-     "t": "$36$",
+     "t": "$36\\sqrt2$",
      "fb": "Take the square root of $36$.",
      "ok": false
     },
     {
-     "t": "$2\\sqrt{9}$ only as a decimal",
-     "fb": "The value is exactly $6$.",
+     "t": "$2\\sqrt{18}$",
+     "fb": "$18$ still has a square factor.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "$\\sqrt{2 \\cdot 18} = \\sqrt{36}$",
-     "r": "Multiply under one root."
+     "w": "$\\sqrt{72} = \\sqrt{36 \\cdot 2} = 6\\sqrt2$",
+     "r": "Take out the largest square factor."
     }
    ],
    "marks": 1,
    "pages": [
-    1,
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-a-s-m2",
+   "type": "mcq",
+   "kind": "Product of powers",
+   "stem": "What is $2x^3 \\cdot 5x^4$?",
+   "opts": [
+    {
+     "t": "$7x^{12}$",
+     "fb": "Multiply $2 \\cdot 5$ and add $3 + 4$.",
+     "ok": false
+    },
+    {
+     "t": "$10x^{12}$",
+     "fb": "The exponents are added, not multiplied.",
+     "ok": false
+    },
+    {
+     "t": "$10x^7$",
+     "fb": "Multiply the numbers and add the exponents.",
+     "ok": true
+    },
+    {
+     "t": "$7x^7$",
+     "fb": "The numbers are multiplied.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2 \\cdot 5 = 10$ and $x^3 \\cdot x^4 = x^7$",
+     "r": "Numbers with numbers, then like bases."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-a-s-m3",
+   "type": "mcq",
+   "kind": "Negative exponent",
+   "stem": "What is $4^{-3}$?",
+   "opts": [
+    {
+     "t": "$\\dfrac1{12}$",
+     "fb": "$4^3 = 64$.",
+     "ok": false
+    },
+    {
+     "t": "$-64$",
+     "fb": "A negative exponent does not make the number negative.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac1{64}$",
+     "fb": "$4^{-3} = \\dfrac{1}{4^3}$.",
+     "ok": true
+    },
+    {
+     "t": "$-12$",
+     "fb": "A power is not multiplication by the exponent.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4^{-3} = \\dfrac{1}{4^3} = \\dfrac1{64}$",
+     "r": "A negative exponent means one over the power."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-a-s-m4",
+   "type": "mcq",
+   "kind": "Rational exponent",
+   "stem": "What is $27^{2/3}$?",
+   "opts": [
+    {
+     "t": "$3$",
+     "fb": "Square the cube root.",
+     "ok": false
+    },
+    {
+     "t": "$243$",
+     "fb": "The $3$ in the denominator is a root.",
+     "ok": false
+    },
+    {
+     "t": "$18$",
+     "fb": "That is $27 \\times \\dfrac23$.",
+     "ok": false
+    },
+    {
+     "t": "$9$",
+     "fb": "$(\\sqrt[3]{27})^2 = 3^2$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$27^{2/3} = (\\sqrt[3]{27})^2 = 9$",
+     "r": "Root first, then power."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     4
    ],
    "calc": true
   },
   {
-   "id": "f6-s-m3",
+   "id": "f6-a-s-m5",
    "type": "mcq",
-   "kind": "Conclusion",
-   "stem": "Which function shows decay?",
+   "kind": "Which is exponential",
+   "stem": "Which function is exponential?",
    "opts": [
     {
-     "t": "$y = 0.7(90)^x$",
-     "fb": "The factor is $90$, so it grows.",
-     "ok": false
-    },
-    {
-     "t": "$y = 90 - 0.7x$",
-     "fb": "This is linear, not exponential.",
-     "ok": false
-    },
-    {
-     "t": "$y = 90(0.7)^x$",
-     "fb": "The factor $0.7$ is less than $1$.",
+     "t": "$y = 3 \\cdot 2^x$",
+     "fb": "The variable is in the exponent.",
      "ok": true
     },
     {
-     "t": "$y = 90(1.07)^x$",
-     "fb": "A factor above $1$ is growth.",
+     "t": "$y = 3x^2$",
+     "fb": "This is quadratic.",
+     "ok": false
+    },
+    {
+     "t": "$y = 3x + 2$",
+     "fb": "This is linear.",
+     "ok": false
+    },
+    {
+     "t": "$y = \\dfrac3x$",
+     "fb": "This is inverse variation.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot 0 8 0 100 | fn 90*0.7^x]]",
-     "c": "The graph of y = 90(0.7)ˣ falls quickly at first, then more slowly."
-    },
-    {
-     "w": "Decay needs $0 < b < 1$",
-     "r": "Read the base of the power."
+     "w": "The variable is the exponent in $y = a b^x$",
+     "r": "Compare with the form $y = ab^x$."
     }
    ],
    "marks": 1,
    "pages": [
-    5,
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-m6",
+   "type": "mcq",
+   "kind": "Growth factor",
+   "stem": "A population grows by $7\\%$ each year. The growth factor is",
+   "opts": [
+    {
+     "t": "$0.07$",
+     "fb": "That is only the increase.",
+     "ok": false
+    },
+    {
+     "t": "$1.07$",
+     "fb": "$100\\% + 7\\% = 107\\%$.",
+     "ok": true
+    },
+    {
+     "t": "$7$",
+     "fb": "That is a factor of seven.",
+     "ok": false
+    },
+    {
+     "t": "$1.7$",
+     "fb": "$7\\%$ is $0.07$, not $0.7$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$1 + 0.07 = 1.07$",
+     "r": "Add the rate to $1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-m7",
+   "type": "mcq",
+   "kind": "Decay or growth",
+   "stem": "Which shows exponential decay?",
+   "opts": [
+    {
+     "t": "$y = 8^t$",
+     "fb": "The base is greater than $1$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 0.8(1.5)^t$",
+     "fb": "The base is greater than $1$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 200 - 0.8t$",
+     "fb": "This is linear.",
+     "ok": false
+    },
+    {
+     "t": "$y = 200(0.8)^t$",
+     "fb": "The base is between $0$ and $1$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$0 < 0.8 < 1$",
+     "r": "Decay means the base is less than $1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     7
    ],
    "calc": true
   },
   {
-   "id": "f6-s-f2",
+   "id": "f6-a-s-m8",
+   "type": "mcq",
+   "kind": "Ratio",
+   "stem": "What is the common ratio of $80, 40, 20, 10, \\ldots$?",
+   "opts": [
+    {
+     "t": "$-40$",
+     "fb": "That is a difference, not a ratio.",
+     "ok": false
+    },
+    {
+     "t": "$40$",
+     "fb": "A ratio is a multiplier.",
+     "ok": false
+    },
+    {
+     "t": "$2$",
+     "fb": "The terms get smaller.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac12$",
+     "fb": "Each term is half the one before.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{40}{80} = \\dfrac12$",
+     "r": "Divide a term by the one before it."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Savings",
-   "stem": "An account starts with $2000$ baht and grows by $3\\%$ each year.",
+   "title": "Radicals",
+   "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Write a model for the amount $A$ after $t$ years.",
+     "text": "Simplify $\\sqrt{50} + \\sqrt{8}$.",
      "sol": [
       {
-       "w": "$b = 1.03$",
-       "r": "Add the rate to $1$.",
+       "w": "$5\\sqrt2 + 2\\sqrt2$",
+       "r": "Simplify each radical by taking out square factors.",
        "m": "M1"
       },
       {
-       "w": "$A = 2000(1.03)^t$",
-       "r": "Start times factor to the power $t$.",
+       "w": "$7\\sqrt2$",
+       "r": "Add like radicals.",
        "m": "A1"
       }
      ],
-     "ans": "$A = 2000(1.03)^t$"
+     "ans": "$7\\sqrt2$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Find the amount after $2$ years.",
+     "text": "Simplify $\\dfrac{\\sqrt{98}}{\\sqrt{2}}$.",
      "sol": [
       {
-       "w": "$2000(1.03)^2$",
-       "r": "Put $t = 2$ into the model.",
+       "w": "$\\sqrt{\\dfrac{98}{2}} = \\sqrt{49}$",
+       "r": "Use the quotient property.",
        "m": "M1"
       },
       {
-       "w": "$2121.80$ baht",
-       "r": "Work out the value.",
+       "w": "$7$",
+       "r": "Take the square root.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot 0 10 0 3000 | fn 2000*1.03^x | pt 2,2121.8 nw (2, 2121.80) | xl years | yl amount (baht)]]",
-       "c": ""
       }
      ],
-     "ans": "$2121.80$ baht"
+     "ans": "$7$"
     }
    ],
    "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Powers of products",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Simplify $(2x^3 y)^4$.",
+     "sol": [
+      {
+       "w": "$2^4 (x^3)^4 y^4$",
+       "r": "Raise each factor to the power.",
+       "m": "M1"
+      },
+      {
+       "w": "$16x^{12}y^4$",
+       "r": "Multiply the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$16x^{12}y^4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $k$ if $5^{3} \\cdot 5^k = (5^2)^4$.",
+     "sol": [
+      {
+       "w": "$5^{3+k} = 5^8$",
+       "r": "Add exponents on the left, multiply on the right.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = 5$",
+       "r": "Match the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$k = 5$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Positive exponents",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{18 a^2 b^{-3}}{6 a^{-4} b^2}$ with positive exponents.",
+     "sol": [
+      {
+       "w": "$3 \\cdot a^{2-(-4)} \\cdot b^{-3-2}$",
+       "r": "Divide the numbers and subtract the exponents.",
+       "m": "M1"
+      },
+      {
+       "w": "$3a^6 b^{-5}$",
+       "r": "Work out the exponents.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\dfrac{3a^6}{b^5}$",
+       "r": "Move the negative power to the bottom.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{3a^6}{b^5}$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Write $\\dfrac{1}{100\\,000}$ as a power of $10$.",
+     "sol": [
+      {
+       "w": "$10^{-5}$",
+       "r": "$100\\,000 = 10^5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10^{-5}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Rational exponents",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $\\sqrt[4]{x^3}$ with a rational exponent.",
+     "sol": [
+      {
+       "w": "The index $4$ is the bottom and the power $3$ is the top",
+       "r": "Use $\\sqrt[n]{a^m} = a^{m/n}$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x^{3/4}$",
+       "r": "Write it.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x^{3/4}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Evaluate $32^{3/5}$.",
+     "sol": [
+      {
+       "w": "$(\\sqrt[5]{32})^3 = 2^3$",
+       "r": "Take the fifth root, then cube.",
+       "m": "M1"
+      },
+      {
+       "w": "$8$",
+       "r": "Work out the power.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A table",
+   "stem": "An exponential function has $f(0) = 4$ and $f(1) = 12$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $f(x)$.",
+     "sol": [
+      {
+       "w": "$a = 4$ and $b = \\dfrac{12}{4} = 3$",
+       "r": "The start value is $f(0)$ and $b$ is the multiplier.",
+       "m": "M1"
+      },
+      {
+       "w": "$f(x) = 4 \\cdot 3^x$",
+       "r": "Put them in $y = ab^x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$f(x) = 4 \\cdot 3^x$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $f(3)$.",
+     "sol": [
+      {
+       "w": "$4 \\cdot 3^3$",
+       "r": "Substitute $x = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$108$",
+       "r": "Work out the power first.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$108$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A savings account",
+   "stem": "$8000$ baht is saved at $4\\%$ interest a year, added each year.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the value $V$ after $t$ years.",
+     "sol": [
+      {
+       "w": "The multiplier is $1.04$",
+       "r": "Add $4\\%$ to $1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$V = 8000 (1.04)^t$",
+       "r": "Use $y = a(1+r)^t$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$V = 8000(1.04)^t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the value after $3$ years, to the nearest baht.",
+     "sol": [
+      {
+       "w": "$V = 8000 (1.04)^3$",
+       "r": "Substitute $t = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$V \\approx 8999$ baht",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8999$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A phone's value",
+   "stem": "A phone worth $24\\,000$ baht loses $15\\%$ of its value each year.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the value $V$ after $t$ years.",
+     "sol": [
+      {
+       "w": "$1 - 0.15 = 0.85$",
+       "r": "Subtract the rate from $1$.",
+       "m": "M1"
+      },
+      {
+       "w": "$V = 24000 (0.85)^t$",
+       "r": "Use $y = a(1-r)^t$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$V = 24000(0.85)^t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the value after $2$ years.",
+     "sol": [
+      {
+       "w": "$24000 \\times 0.85^2$",
+       "r": "Substitute $t = 2$.",
+       "m": "M1"
+      },
+      {
+       "w": "$17\\,340$ baht",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$17\\,340$ baht"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A geometric sequence",
+   "stem": "A geometric sequence starts $3, 6, 12, 24, \\ldots$",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a rule for the $n$th term.",
+     "sol": [
+      {
+       "w": "$a_1 = 3$ and $r = 2$",
+       "r": "Read the first term and the ratio.",
+       "m": "M1"
+      },
+      {
+       "w": "$a_n = 3 \\cdot 2^{n-1}$",
+       "r": "Use $a_n = a_1 r^{n-1}$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a_n = 3 \\cdot 2^{n-1}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which term equals $192$?",
+     "sol": [
+      {
+       "w": "$3 \\cdot 2^{n-1} = 192$, so $2^{n-1} = 64$",
+       "r": "Set the rule equal to $192$ and divide by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$n = 7$",
+       "r": "$64 = 2^6$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "the $7$th term"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-a-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two ways to grow",
+   "stem": "Plan A: $1000$ baht, plus $300$ baht each month. Plan B: $1000$ baht, growing by $20\\%$ each month.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write a function for each after $m$ months.",
+     "sol": [
+      {
+       "w": "$A = 1000 + 300m$",
+       "r": "A constant amount each month.",
+       "m": "A1"
+      },
+      {
+       "w": "$B = 1000 (1.2)^m$",
+       "r": "A constant percentage each month.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$A = 1000 + 300m$, $B = 1000(1.2)^m$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Which is bigger after $3$ months, and by how much?",
+     "sol": [
+      {
+       "w": "$A = 1900$ and $B = 1728$",
+       "r": "Substitute $m = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "A, by $172$ baht",
+       "r": "Subtract.",
+       "m": "A1"
+      }
+     ],
+     "ans": "A, by $172$ baht"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Which is bigger after $10$ months? Explain why.",
+     "sol": [
+      {
+       "w": "$A = 4000$ and $B \\approx 6192$",
+       "r": "Substitute $m = 10$.",
+       "m": "M1"
+      },
+      {
+       "w": "B",
+       "r": "Exponential growth eventually overtakes linear growth.",
+       "m": "R1"
+      }
+     ],
+     "ans": "B"
+    }
+   ],
+   "marks": 6,
    "pages": [
     5,
     6
@@ -2435,57 +2987,887 @@ window.UNITS.f6={
    "calc": true
   },
   {
-   "id": "f6-s-f3",
+   "id": "f6-a-s-f10",
    "type": "frq",
-   "level": "Advanced",
-   "title": "A bouncing ball",
-   "stem": "A ball is dropped from $6.4$ m. Each bounce reaches $\\dfrac34$ of the height before it.\n\n[[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 m]]",
+   "level": "Multistage",
+   "title": "A cube",
+   "stem": "A cube has a volume of $V = 250$ cm³.\n\n[[solid box 3 3 3 | w s]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Write the heights of the first three bounces.",
+     "text": "Write the side length $s$ as a power of $250$ and in simplest radical form.",
      "sol": [
       {
-       "w": "$4.8$ and $3.6$ m",
-       "r": "Multiply by $\\tfrac34$ each time.",
+       "w": "$s = 250^{1/3}$",
+       "r": "Take the cube root of the volume.",
        "m": "M1"
       },
       {
-       "w": "$4.8, 3.6, 2.7$",
-       "r": "Multiply once more for the third.",
+       "w": "$s = \\sqrt[3]{125 \\cdot 2} = 5\\sqrt[3]{2}$ cm",
+       "r": "Take out the cube factor.",
        "m": "A1"
-      },
-      {
-       "f": "[[plot 0 7.3 0 7 | noxt | par 1,0 ; -6.4,0,6.4 ; 0 1 | par 1,2 ; -4.8,0,4.8 ; -1 1 | par 1,4 ; -3.6,0,3.6 ; -1 1 | par 1,6 ; -2.7,0,2.7 ; -1 1 | xl time | yl height (m) | pt 0,6.4 e 6.4 | pt 2,4.8 n 4.8 | pt 4,3.6 n 3.6 | pt 6,2.7 n 2.7]]",
-       "c": ""
       }
      ],
-     "ans": "$4.8, 3.6, 2.7$ m"
+     "ans": "$5\\sqrt[3]{2}$ cm"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Write a rule for the height of bounce $n$.",
+     "text": "Find the area of one face, in the form $a\\sqrt[3]{4}$.",
      "sol": [
       {
-       "w": "First bounce $4.8$, ratio $\\dfrac34$",
-       "r": "Read the first term and ratio.",
+       "w": "$s^2 = (5\\sqrt[3]{2})^2$",
+       "r": "A face is $s$ times $s$.",
        "m": "M1"
       },
       {
-       "w": "$h_n = 4.8 \\left(\\dfrac34\\right)^{n-1}$",
-       "r": "Use the geometric rule.",
+       "w": "$25\\sqrt[3]{4}$ cm²",
+       "r": "Square each factor.",
        "m": "A1"
       }
      ],
-     "ans": "$h_n = 4.8\\left(\\dfrac34\\right)^{n-1}$"
+     "ans": "$25\\sqrt[3]{4}$"
     }
    ],
    "marks": 4,
    "pages": [
-    7,
+    4,
+    1
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f6-b-s-m1",
+   "type": "mcq",
+   "kind": "Which equals",
+   "stem": "Which is equal to $3\\sqrt5$?",
+   "opts": [
+    {
+     "t": "$\\sqrt{45}$",
+     "fb": "$3\\sqrt5 = \\sqrt{9 \\cdot 5}$.",
+     "ok": true
+    },
+    {
+     "t": "$\\sqrt{35}$",
+     "fb": "The numbers are not put side by side.",
+     "ok": false
+    },
+    {
+     "t": "$\\sqrt{15}$",
+     "fb": "The $3$ has to be squared when it goes inside.",
+     "ok": false
+    },
+    {
+     "t": "$\\sqrt{75}$",
+     "fb": "$75 = 25 \\cdot 3$, so it is $5\\sqrt3$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$3\\sqrt5 = \\sqrt{9}\\sqrt5 = \\sqrt{45}$",
+     "r": "Put the number inside as its square."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-b-s-m2",
+   "type": "mcq",
+   "kind": "Missing power",
+   "stem": "If $(x^4)^k = x^{20}$, then $k$ is",
+   "opts": [
+    {
+     "t": "$80$",
+     "fb": "Solve $4k = 20$.",
+     "ok": false
+    },
+    {
+     "t": "$5$",
+     "fb": "$4k = 20$.",
+     "ok": true
+    },
+    {
+     "t": "$24$",
+     "fb": "A power of a power multiplies.",
+     "ok": false
+    },
+    {
+     "t": "$16$",
+     "fb": "The exponents multiply, they do not add.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$4k = 20$, so $k = 5$",
+     "r": "A power of a power multiplies the exponents."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-b-s-m3",
+   "type": "mcq",
+   "kind": "Equal to one",
+   "stem": "Which expression equals $1$?",
+   "opts": [
+    {
+     "t": "$-7^0$",
+     "fb": "This is $-(7^0) = -1$.",
+     "ok": false
+    },
+    {
+     "t": "$7^1$",
+     "fb": "This is $7$.",
+     "ok": false
+    },
+    {
+     "t": "$(-7)^0$",
+     "fb": "Any non-zero number to the power $0$ is $1$.",
+     "ok": true
+    },
+    {
+     "t": "$0 \\cdot 7$",
+     "fb": "This is $0$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(-7)^0 = 1$",
+     "r": "The bracket makes the whole $-7$ the base."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-b-s-m4",
+   "type": "mcq",
+   "kind": "Radical form",
+   "stem": "Which is $16^{-1/2}$?",
+   "opts": [
+    {
+     "t": "$-8$",
+     "fb": "That is $16 \\times (-\\dfrac12)$.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac14$",
+     "fb": "$16^{1/2} = 4$, and the minus sign gives one over it.",
+     "ok": true
+    },
+    {
+     "t": "$-4$",
+     "fb": "A negative exponent does not make it negative.",
+     "ok": false
+    },
+    {
+     "t": "$4$",
+     "fb": "The minus sign has been ignored.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$16^{-1/2} = \\dfrac{1}{\\sqrt{16}} = \\dfrac14$",
+     "r": "The negative sign means one over."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-m5",
+   "type": "mcq",
+   "kind": "From a table",
+   "stem": "Which function matches the table?\n\n| $x$ ¦ $0$ ¦ $1$ ¦ $2$ |\n| $y$ ¦ $5$ ¦ $10$ ¦ $20$ |",
+   "opts": [
+    {
+     "t": "$y = 5 \\cdot 2^x$",
+     "fb": "It starts at $5$ and doubles.",
+     "ok": true
+    },
+    {
+     "t": "$y = 5x + 5$",
+     "fb": "This gives $15$ when $x = 2$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 10^x$",
+     "fb": "This gives $1$ when $x = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$y = 2 \\cdot 5^x$",
+     "fb": "This gives $2$ when $x = 0$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$a = 5$ and $b = \\dfrac{10}{5} = 2$",
+     "r": "Read the start and the multiplier."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-m6",
+   "type": "mcq",
+   "kind": "Percent growth",
+   "stem": "A town's population follows $P = 4500(1.03)^t$. The yearly growth rate is",
+   "opts": [
+    {
+     "t": "$103\\%$",
+     "fb": "The $1$ is the old amount.",
+     "ok": false
+    },
+    {
+     "t": "$4500\\%$",
+     "fb": "That is the starting population.",
+     "ok": false
+    },
+    {
+     "t": "$3\\%$",
+     "fb": "$1.03 - 1 = 0.03$.",
+     "ok": true
+    },
+    {
+     "t": "$30\\%$",
+     "fb": "$0.03$ is $3\\%$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$1.03 = 1 + 0.03$",
+     "r": "The rate is the part above $1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-m7",
+   "type": "mcq",
+   "kind": "Percent decay",
+   "stem": "$y = 900(0.94)^t$ shows a yearly",
+   "opts": [
+    {
+     "t": "decrease of $0.6\\%$",
+     "fb": "$0.06$ is $6\\%$.",
+     "ok": false
+    },
+    {
+     "t": "increase of $94\\%$",
+     "fb": "The base is less than $1$.",
+     "ok": false
+    },
+    {
+     "t": "decrease of $6\\%$",
+     "fb": "$1 - 0.94 = 0.06$.",
+     "ok": true
+    },
+    {
+     "t": "decrease of $94\\%$",
+     "fb": "$94\\%$ is what stays.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$1 - 0.94 = 0.06$",
+     "r": "The rate is what is taken from $1$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-m8",
+   "type": "mcq",
+   "kind": "Next term",
+   "stem": "The next term of $2, -6, 18, -54, \\ldots$ is",
+   "opts": [
+    {
+     "t": "$162$",
+     "fb": "The ratio is $-3$.",
+     "ok": true
+    },
+    {
+     "t": "$-90$",
+     "fb": "This adds the difference.",
+     "ok": false
+    },
+    {
+     "t": "$-162$",
+     "fb": "A negative times a negative is positive.",
+     "ok": false
+    },
+    {
+     "t": "$108$",
+     "fb": "The ratio is $-3$, not $-2$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$-54 \\times (-3) = 162$",
+     "r": "Multiply by the common ratio."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A rectangle",
+   "stem": "A rectangle is $\\sqrt{27}$ cm by $\\sqrt{12}$ cm.\n\n[[geo auto 220 130 | poly 0,0 5.2,0 5.2,3.46 0,3.46 | side 5.2,0 0,0 √27 | side 0,3.46 0,0 √12]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find its perimeter in simplest radical form.",
+     "sol": [
+      {
+       "w": "$2(3\\sqrt3 + 2\\sqrt3)$",
+       "r": "Simplify both radicals.",
+       "m": "M1"
+      },
+      {
+       "w": "$10\\sqrt3$ cm",
+       "r": "Add like radicals and double.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$10\\sqrt3$ cm"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find its area.",
+     "sol": [
+      {
+       "w": "$\\sqrt{27} \\times \\sqrt{12} = \\sqrt{324}$",
+       "r": "Multiply the sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$18$ cm²",
+       "r": "Take the square root.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$18$ cm²"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Volume of a box",
+   "stem": "A cube has side $3a^2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write its volume.",
+     "sol": [
+      {
+       "w": "$(3a^2)^3$",
+       "r": "Volume is side cubed.",
+       "m": "M1"
+      },
+      {
+       "w": "$27a^6$",
+       "r": "Raise each factor to the power.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$27a^6$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "For what $a$ is the volume $27 \\times 2^6$?",
+     "sol": [
+      {
+       "w": "$27a^6 = 27 \\times 2^6$",
+       "r": "Set the volume equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = 2$",
+       "r": "Divide by $27$; both sides are sixth powers.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a = 2$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Fraction of a power",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Simplify $\\dfrac{(2m)^{-2} m^5}{m^{-1}}$ with positive exponents.",
+     "sol": [
+      {
+       "w": "$(2m)^{-2} = \\dfrac{1}{4m^2}$",
+       "r": "Move the negative power to the bottom.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac14 m^{-2 + 5 + 1}$",
+       "r": "Add and subtract the exponents.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\dfrac{m^4}{4}$",
+       "r": "Work out the exponent.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{m^4}{4}$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Write $\\dfrac{1}{49}$ as a power of $7$.",
+     "sol": [
+      {
+       "w": "$7^{-2}$",
+       "r": "$49 = 7^2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7^{-2}$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "f6-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A rule with radicals",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write $y^{2/3}$ in radical form.",
+     "sol": [
+      {
+       "w": "The bottom is the root and the top is the power",
+       "r": "Use $a^{m/n} = \\sqrt[n]{a^m}$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\sqrt[3]{y^2}$",
+       "r": "Write it.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\sqrt[3]{y^2}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $y^{2/3}$ when $y = 125$.",
+     "sol": [
+      {
+       "w": "$(\\sqrt[3]{125})^2 = 5^2$",
+       "r": "Take the cube root, then square.",
+       "m": "M1"
+      },
+      {
+       "w": "$25$",
+       "r": "Work out the power.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$25$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A graph",
+   "stem": "The graph of an exponential function $y = a b^x$ is shown.\n\n[[plot -1 4 -1 18 | grid | fn 2*2**x ; -1 3 | @ 0,2 2,8]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $a$ and $b$.",
+     "sol": [
+      {
+       "w": "$a = 2$ from $(0, 2)$",
+       "r": "The value at $x = 0$ is $a$.",
+       "m": "A1"
+      },
+      {
+       "w": "$b^2 = \\dfrac{8}{2} = 4$, so $b = 2$",
+       "r": "Use the point $(2, 8)$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a = 2$, $b = 2$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $y$ when $x = 5$.",
+     "sol": [
+      {
+       "w": "$2 \\cdot 2^5$",
+       "r": "Substitute $x = 5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$64$",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$64$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Followers",
+   "stem": "A page has $600$ followers and grows by $50\\%$ each month.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the number of followers after $m$ months.",
+     "sol": [
+      {
+       "w": "Multiplier $1.5$",
+       "r": "$100\\% + 50\\%$.",
+       "m": "M1"
+      },
+      {
+       "w": "$F = 600 (1.5)^m$",
+       "r": "Use the growth model.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$F = 600(1.5)^m$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "After how many whole months is it more than $2000$?",
+     "sol": [
+      {
+       "w": "$600(1.5)^3 = 2025$",
+       "r": "Test values of $m$.",
+       "m": "M1"
+      },
+      {
+       "w": "$3$ months",
+       "r": "$m = 2$ gives only $1350$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3$ months"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A medicine",
+   "stem": "A dose of $80$ mg of medicine in the body halves every $4$ hours.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the amount $A$ after $p$ four-hour periods.",
+     "sol": [
+      {
+       "w": "Each period multiplies by $\\dfrac12$",
+       "r": "Halving means factor $0.5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$A = 80 \\left(\\dfrac12\\right)^p$",
+       "r": "Use $y = a b^x$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$A = 80 (0.5)^p$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How much is left after $16$ hours?",
+     "sol": [
+      {
+       "w": "$p = 16 \\div 4 = 4$",
+       "r": "Count the periods.",
+       "m": "M1"
+      },
+      {
+       "w": "$80 \\times \\dfrac{1}{16} = 5$ mg",
+       "r": "Substitute $p = 4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5$ mg"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f8",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A sequence term",
+   "stem": "A geometric sequence has $a_2 = 20$ and $a_4 = 5$, with positive terms.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the common ratio.",
+     "sol": [
+      {
+       "w": "$\\dfrac{a_4}{a_2} = r^2 = \\dfrac14$",
+       "r": "Two steps from $a_2$ to $a_4$.",
+       "m": "M1"
+      },
+      {
+       "w": "$r = \\dfrac12$",
+       "r": "Terms are positive.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$r = \\dfrac12$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $a_1$ and $a_6$.",
+     "sol": [
+      {
+       "w": "$a_1 = 20 \\div \\dfrac12 = 40$",
+       "r": "Go one step back.",
+       "m": "A1"
+      },
+      {
+       "w": "$a_6 = 5 \\times \\dfrac14 = \\dfrac54$",
+       "r": "Go two steps on from $a_4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$40$ and $\\dfrac54$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    8
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A used car",
+   "stem": "A car costs $600\\,000$ baht. Its value falls by $10\\%$ each year.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the value after $t$ years.",
+     "sol": [
+      {
+       "w": "$V = 600000 (0.9)^t$",
+       "r": "Ninety percent remains each year.",
+       "m": "M1"
+      },
+      {
+       "w": "model written",
+       "r": "$a = 600000$, $b = 0.9$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$V = 600000(0.9)^t$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the value after $3$ years.",
+     "sol": [
+      {
+       "w": "$600000 \\times 0.729$",
+       "r": "$0.9^3 = 0.729$.",
+       "m": "M1"
+      },
+      {
+       "w": "$437\\,400$ baht",
+       "r": "Multiply.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$437\\,400$ baht"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "A second model says the value falls by $60\\,000$ each year. Which model gives the higher value after $5$ years?",
+     "sol": [
+      {
+       "w": "Exponential $\\approx 354\\,294$, linear $300\\,000$",
+       "r": "Work out both at $t = 5$.",
+       "m": "M1"
+      },
+      {
+       "w": "The exponential model",
+       "r": "Its yearly fall gets smaller.",
+       "m": "R1"
+      }
+     ],
+     "ans": "the exponential model"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    5,
+    7
+   ],
+   "calc": true
+  },
+  {
+   "id": "f6-b-s-f10",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Cube side",
+   "stem": "A cube has a volume of $2^{9}$ cm³.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find its side length.",
+     "sol": [
+      {
+       "w": "$s = (2^9)^{1/3}$",
+       "r": "Cube root of the volume.",
+       "m": "M1"
+      },
+      {
+       "w": "$s = 2^3 = 8$ cm",
+       "r": "Multiply the exponents.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ cm"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find its total surface area as a power of $2$ times $3$.",
+     "sol": [
+      {
+       "w": "$6 \\times (2^3)^2$",
+       "r": "Six square faces.",
+       "m": "M1"
+      },
+      {
+       "w": "$3 \\times 2^7$ cm²",
+       "r": "$6 = 3 \\times 2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$3 \\times 2^7$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4,
+    2
    ],
    "calc": true
   }

@@ -1,0 +1,245 @@
+@@bank a-root-m
+@@mcq Evaluate
+What is $\sqrt{121} - \sqrt[3]{-64}$?
+* $15$ :: $11 - (-4) = 15$.
+- $7$ :: The cube root of $-64$ is $-4$, and subtracting it adds $4$.
+- $-7$ :: The square root of $121$ is positive.
+- $19$ :: The cube root of $-64$ is $-4$, not $-8$.
+>> $\sqrt{121} = 11$ and $\sqrt[3]{-64} = -4$ || Find each root.
+>> $11 - (-4) = 15$ || Subtracting a negative adds.
+?? sqrt(121)+4==15
+@@bank b-root-m
+@@mcq Work backward
+A cube has a volume of $216$ cm³. Its surface area is
+
+[[solid box 6 6 6 | w ?]]
+
+* $216$ cm² :: The side is $6$, and $6 \times 6^2 = 216$.
+- $36$ cm² :: That is one face.
+- $72$ cm² :: A cube has six faces.
+- $1296$ cm² :: Take the cube root first.
+>> $s = \sqrt[3]{216} = 6$ || The side is the cube root of the volume.
+>> $6 s^2 = 6 \times 36 = 216$ cm² || Six faces, each $6 \times 6$.
+?? 6*6**2==216
+@@bank a-root-f
+@@frq On-level | Solve with roots
+(a) [2] Solve $x^2 = 144$.
+>> $x = \pm\sqrt{144}$ || Take the square root of both sides. || M1
+>> $x = \pm12$ || Both a positive and a negative number work. || A1
+= $x = \pm12$
+?? (-12)**2==144
+(b) [2] Solve $4y^3 = -500$.
+>> $y^3 = -125$ || Divide both sides by $4$. || M1
+>> $y = -5$ || Take the cube root. || A1
+= $y = -5$
+?? 4*(-5)**3==-500
+@@bank b-root-f
+@@frq On-level | A square garden
+A square garden has an area of $196$ m².
+
+[[geo auto 170 160 | poly 0,0 5,0 5,5 0,5 | name 2.5,2.5 196 m² | side 5,0 0,0 s]]
+
+(a) [2] Find the length of one side.
+>> $s^2 = 196$ || Use the area of a square. || M1
+>> $s = 14$ m || A length is positive. || A1
+= $14$ m
+?? 14**2==196
+(b) [2] Fencing costs $90$ baht for each meter. How much does it cost to fence all four sides?
+>> $4 \times 14 = 56$ m || Find the perimeter. || M1
+>> $56 \times 90 = 5040$ baht || Multiply the perimeter by the price. || A1
+= $5040$ baht
+?? 4*14*90==5040
+@@bank a-pyth-m
+@@mcq Hypotenuse
+A right triangle has legs $9$ cm and $40$ cm. The hypotenuse is
+
+[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 40 cm | side 0,3 0,0 9 cm | side 8,0 0,3 c]]
+
+* $41$ cm :: $81 + 1600 = 1681 = 41^2$.
+- $49$ cm :: The legs are not added.
+- $31$ cm :: The legs are not subtracted.
+- $1681$ cm :: Take the square root.
+>> $c^2 = 9^2 + 40^2 = 1681$ || Use $a^2 + b^2 = c^2$.
+>> $c = 41$ || Take the square root.
+?? 9**2+40**2==41**2
+@@bank b-pyth-m
+@@mcq Missing leg
+A right triangle has a hypotenuse of $25$ cm and one leg of $7$ cm. The other leg is
+
+[[geo auto 200 150 | poly 0,0 8,0 0,3 | rt 0,0 8,0 0,3 | side 0,0 8,0 x | side 0,3 0,0 7 cm | side 8,0 0,3 25 cm]]
+
+* $24$ cm :: $625 - 49 = 576 = 24^2$.
+- $26$ cm :: The hypotenuse is the longest side.
+- $18$ cm :: The sides are not subtracted.
+- $576$ cm :: Take the square root.
+>> $x^2 = 25^2 - 7^2 = 576$ || Subtract the known leg from the hypotenuse squared.
+>> $x = 24$ || Take the square root.
+?? 25**2-7**2==24**2
+@@bank a-pyth-f
+@@frq On-level | Is it a right triangle
+A triangle has sides $8$ cm, $15$ cm and $17$ cm.
+(a) [2] Show that it is a right triangle.
+>> $8^2 + 15^2 = 64 + 225 = 289$ || Add the squares of the two shorter sides. || M1
+>> $17^2 = 289$, so yes || It equals the square of the longest side. || R1
+= Yes
+?? 8**2+15**2==17**2
+(b) [2] Find its area.
+>> $\dfrac12 \times 8 \times 15$ || The legs are the base and height. || M1
+>> $60$ cm² || Work out the value. || A1
+= $60$ cm²
+?? R(8*15,2)==60
+@@bank b-pyth-f
+@@frq On-level | Distance on a grid
+The points $A(-2, 1)$ and $B(4, 9)$ are on a coordinate plane.
+
+[[plot -4 8 -1 11 | grid | seg -2,1 4,9 cc | dash 0,1 | pt -2,1 sw A | pt 4,9 ne B | guide -2,1 4,1 | guide 4,1 4,9]]
+
+(a) [2] Find the horizontal and vertical distances from $A$ to $B$.
+>> Horizontal $4 - (-2) = 6$ || Subtract the $x$-values. || A1
+>> Vertical $9 - 1 = 8$ || Subtract the $y$-values. || A1
+= $6$ and $8$
+?? 4+2==6 and 9-1==8
+(b) [2] Find the distance $AB$.
+>> $AB^2 = 6^2 + 8^2 = 100$ || Use the Pythagorean theorem on the right triangle. || M1
+>> $AB = 10$ || Take the square root. || A1
+= $10$
+?? 6**2+8**2==100
+@@bank a-use-m
+@@mcq Ladder
+A ladder $5$ m long leans on a wall. Its foot is $1.4$ m from the wall. How high up the wall does it reach?
+
+[[geo auto 150 190 | poly 0,0 2,0 0,7 | rt 0,0 2,0 0,7 | side 0,0 2,0 1.4 m | side 2,0 0,7 5 m | side 0,7 0,0 h]]
+
+* $4.8$ m :: $25 - 1.96 = 23.04 = 4.8^2$.
+- $3.6$ m :: The sides are not subtracted.
+- $5.2$ m :: The ladder is the hypotenuse, so subtract.
+- $23.04$ m :: Take the square root.
+>> $h^2 = 5^2 - 1.4^2 = 23.04$ || The ladder is the hypotenuse.
+>> $h = 4.8$ || Take the square root.
+?? abs(25-1.96-4.8**2)<1e-9
+@@bank b-use-m
+@@mcq Which is right
+Which set of side lengths gives a right triangle?
+* $12, 35, 37$ :: $144 + 1225 = 1369 = 37^2$.
+- $10, 11, 14$ :: $100 + 121 = 221$, but $14^2 = 196$.
+- $6, 7, 9$ :: $36 + 49 = 85$, but $9^2 = 81$.
+- $5, 9, 11$ :: $25 + 81 = 106$, but $11^2 = 121$.
+>> $12^2 + 35^2 = 1369 = 37^2$ || Test the two shorter sides against the longest.
+?? 12**2+35**2==37**2
+@@bank a-use-f
+@@frq On-level | A screen
+A screen is $32$ inches wide and $24$ inches tall.
+
+[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 32 | side 0,6 0,0 24]]
+
+(a) [2] Find the length of its diagonal.
+>> $d^2 = 32^2 + 24^2 = 1600$ || The diagonal is the hypotenuse of a right triangle. || M1
+>> $d = 40$ inches || Take the square root. || A1
+= $40$ inches
+?? 32**2+24**2==40**2
+(b) [2] A second screen has a diagonal of $50$ inches and is $40$ inches wide. Which screen has the greater area?
+>> height $= \sqrt{2500 - 1600} = 30$ and area $1200$ || Find the missing side. || M1
+>> The second screen || $1200$ is more than $32 \times 24 = 768$. || R1
+= the second screen
+?? 40*30>32*24
+@@bank b-use-f
+@@frq On-level | A short cut
+A park is a rectangle $60$ m by $45$ m. Ming walks straight across from one corner to the opposite corner.
+
+[[geo auto 220 170 | poly 0,0 8,0 8,6 0,6 | dash 0,0 8,6 | side 8,0 0,0 60 m | side 0,6 0,0 45 m]]
+
+(a) [2] How long is the path across?
+>> $d^2 = 60^2 + 45^2 = 5625$ || Use the Pythagorean theorem. || M1
+>> $d = 75$ m || Take the square root. || A1
+= $75$ m
+?? 60**2+45**2==75**2
+(b) [2] How much shorter is it than walking along two sides?
+>> $60 + 45 - 75$ || Subtract the path from the two sides. || M1
+>> $30$ m || Work out the value. || A1
+= $30$ m
+?? 60+45-75==30
+@@bank a-expp-m
+@@mcq Product of powers
+What is $2x^3 \cdot 5x^4$?
+* $10x^7$ :: Multiply the numbers and add the exponents.
+- $10x^{12}$ :: The exponents are added, not multiplied.
+- $7x^7$ :: The numbers are multiplied.
+- $7x^{12}$ :: Multiply $2 \cdot 5$ and add $3 + 4$.
+>> $2 \cdot 5 = 10$ and $x^3 \cdot x^4 = x^7$ || Numbers with numbers, then like bases.
+?? expand(2*x**3*5*x**4)==10*x**7
+@@bank b-expp-m
+@@mcq Missing power
+If $(x^4)^k = x^{20}$, then $k$ is
+* $5$ :: $4k = 20$.
+- $16$ :: The exponents multiply, they do not add.
+- $80$ :: Solve $4k = 20$.
+- $24$ :: A power of a power multiplies.
+>> $4k = 20$, so $k = 5$ || A power of a power multiplies the exponents.
+?? 4*5==20
+@@bank a-expp-f
+@@frq On-level | Simplify powers
+(a) [2] Simplify $(3a^2)^3$.
+>> $3^3 \cdot (a^2)^3$ || Raise each factor to the power. || M1
+>> $27a^6$ || Multiply the exponents. || A1
+= $27a^6$
+?? expand((3*x**2)**3)==27*x**6
+(b) [2] Write $8 \cdot 2^5$ as a single power of $2$.
+>> $8 = 2^3$, so $2^3 \cdot 2^5$ || Write $8$ as a power. || M1
+>> $2^8$ || Add the exponents. || A1
+= $2^8$
+?? 8*2**5==2**8
+@@bank b-expp-f
+@@frq On-level | Bacteria dishes
+A dish holds $5^4$ bacteria. Another dish holds $5^6$ times as many as that.
+(a) [2] Write the number in the second dish as one power of $5$.
+>> $5^4 \cdot 5^6$ || Multiply the number in the first dish by $5^6$. || M1
+>> $5^{10}$ || Add the exponents. || A1
+= $5^{10}$
+?? 5**4*5**6==5**10
+(b) [2] A square has sides of $5^3$ cm. Write its area as a power of $5$.
+>> $(5^3)^2$ || Area is side squared. || M1
+>> $5^6$ cm² || Multiply the exponents. || A1
+= $5^6$
+?? (5**3)**2==5**6
+@@bank a-quot-m
+@@mcq Negative exponent
+What is $4^{-3}$?
+* $\dfrac1{64}$ :: $4^{-3} = \dfrac{1}{4^3}$.
+- $-64$ :: A negative exponent does not make the number negative.
+- $-12$ :: A power is not multiplication by the exponent.
+- $\dfrac1{12}$ :: $4^3 = 64$.
+>> $4^{-3} = \dfrac{1}{4^3} = \dfrac1{64}$ || A negative exponent means one over the power.
+?? R(4)**-3==R(1,64)
+@@bank b-quot-m
+@@mcq Equal to one
+Which expression equals $1$?
+* $(-7)^0$ :: Any non-zero number to the power $0$ is $1$.
+- $-7^0$ :: This is $-(7^0) = -1$.
+- $0 \cdot 7$ :: This is $0$.
+- $7^1$ :: This is $7$.
+>> $(-7)^0 = 1$ || The bracket makes the whole $-7$ the base.
+?? (-7)**0==1
+@@bank a-quot-f
+@@frq On-level | Quotients
+(a) [2] Simplify $\dfrac{12y^9}{3y^4}$.
+>> $\dfrac{12}{3} = 4$ and $y^{9 - 4}$ || Divide the numbers and subtract the exponents. || M1
+>> $4y^5$ || Put them together. || A1
+= $4y^5$
+?? 12*x**9/(3*x**4)==4*x**5
+(b) [2] Write $\dfrac{m^2 n^0}{m^6}$ with a positive exponent.
+>> $m^{2 - 6} \cdot 1 = m^{-4}$ || Subtract the exponents, and $n^0 = 1$. || M1
+>> $\dfrac{1}{m^4}$ || Turn a negative exponent into a fraction. || A1
+= $\dfrac{1}{m^4}$
+?? x**2/x**6==1/x**4
+@@bank b-quot-f
+@@frq On-level | Find the exponent
+(a) [2] Find $n$ if $\dfrac{6^n}{6^3} = 6^5$.
+>> $n - 3 = 5$ || Subtract the exponents. || M1
+>> $n = 8$ || Add $3$. || A1
+= $n = 8$
+?? 6**8/6**3==6**5
+(b) [2] Find $p$ if $3^p = \dfrac1{81}$.
+>> $81 = 3^4$, so $\dfrac{1}{81} = 3^{-4}$ || Write $81$ as a power of $3$. || M1
+>> $p = -4$ || Match the exponents. || A1
+= $p = -4$
+?? R(3)**-4==R(1,81)

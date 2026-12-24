@@ -1,18 +1,55 @@
-@@shared 2 | set-exp-rule
-@@shared 1,2 | set-exp-simplify
-@@mcq 3 | Key idea
-Which number is the largest?
-* $2 \times 10^5$ :: It has the greatest power of $10$.
-- $9 \times 10^4$ :: $90\,000$ is less than $200\,000$.
-- $8.5 \times 10^3$ :: The power is smaller.
-- $7 \times 10^{-6}$ :: A negative power gives a small number.
->> Compare the powers of $10$ first || The larger power wins.
-?? 2*10**5>9*10**4
-@@frq 3 | On-level | Scientific notation
-A drop of water has a mass of $5 \times 10^{-5}$ kg.
-(a) [3] Find the mass of $6 \times 10^7$ drops, in scientific notation.
->> $(5 \cdot 6) \times 10^{-5 + 7}$ || Multiply the numbers and add exponents. || M1
->> $30 \times 10^2$ || Work out each part. || M1
->> $3 \times 10^3$ kg || Make the first number less than $10$. || A1
-= $3 \times 10^3$ kg
-?? 5*R(1,10**5)*6*10**7==3*10**3
+@@shared 1 | a-expp-m
+@@shared 2 | a-quot-m
+@@mcq 3 | Standard form
+Which is $5.2 \times 10^{-4}$ in standard form?
+* $0.00052$ :: Move the point $4$ places left.
+- $52\,000$ :: A negative exponent gives a small number.
+- $0.000052$ :: Move only $4$ places.
+- $-52\,000$ :: The exponent sign is not the sign of the number.
+>> $5.2 \div 10^4 = 0.00052$ || A negative exponent divides by a power of $10$.
+?? abs(5.2e-4-0.00052)<1e-12
+@@shared 1 | a-expp-f
+@@shared 2 | a-quot-f
+@@frq 3 | On-level | Write it in scientific notation
+(a) [2] A river carries $47\,000\,000$ liters in a day. Write it in scientific notation.
+>> Move the point $7$ places to get $4.7$ || The first number must be between $1$ and $10$. || M1
+>> $4.7 \times 10^7$ || Count the places moved. || A1
+= $4.7 \times 10^7$
+?? 4.7*10**7==47000000
+(b) [2] Which is greater, $6.1 \times 10^5$ or $8.4 \times 10^4$, and by how much?
+>> $6.1 \times 10^5 = 610\,000$ and $8.4 \times 10^4 = 84\,000$ || Write both in standard form. || M1
+>> $6.1 \times 10^5$, by $526\,000$ || Subtract. || A1
+= $6.1 \times 10^5$, by $5.26 \times 10^5$
+?? 610000-84000==526000
+@@frq 1,2 | Multistage | Cubes of powers
+A cube has edges of $2^4$ mm.
+
+[[solid box 3 3 3 | w 2⁴ mm]]
+
+(a) [2] Write its volume as one power of $2$.
+>> $(2^4)^3$ || Volume is edge cubed. || M1
+>> $2^{12}$ mm³ || Multiply the exponents. || A1
+= $2^{12}$
+?? (2**4)**3==2**12
+(b) [2] The cube is cut into small cubes of edge $2^2$ mm. How many are there?
+>> $\dfrac{2^{12}}{(2^2)^3} = \dfrac{2^{12}}{2^6}$ || Divide the big volume by the small volume. || M1
+>> $2^6 = 64$ || Subtract the exponents. || A1
+= $64$
+?? 2**12//2**6==64
+(c) [2] How many times greater is the surface area of the big cube than of one small cube?
+>> $\dfrac{6 (2^4)^2}{6 (2^2)^2} = \dfrac{2^8}{2^4}$ || Write each surface area. || M1
+>> $2^4 = 16$ || Subtract the exponents. || A1
+= $16$
+?? 2**8//2**4==16
+@@frq 3,1 | Multistage | Distance of light
+Light travels about $3 \times 10^8$ meters each second.
+(a) [2] How far does it travel in $500$ seconds? Write it in scientific notation.
+>> $3 \times 10^8 \times 5 \times 10^2$ || Multiply speed by time. || M1
+>> $1.5 \times 10^{11}$ m || $15 \times 10^{10} = 1.5 \times 10^{11}$. || A1
+= $1.5 \times 10^{11}$ m
+?? 3*10**8*500==15*10**10
+(b) [2] Sound travels about $3 \times 10^2$ m each second. How many times faster is light?
+>> $\dfrac{3 \times 10^8}{3 \times 10^2}$ || Divide the two speeds. || M1
+>> $10^6$ || Divide the numbers and subtract the exponents. || A1
+= $10^6$ times
+?? 10**6==3*10**8//(3*10**2)
