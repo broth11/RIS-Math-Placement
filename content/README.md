@@ -4,6 +4,8 @@ Each unit has a folder: `unit1/` and `unit2/` are Math 9 Accelerated, `m10a-unit
 
 The skills that a page or a set question uses appear on the site only when a student presses the (i) button beside its heading. Do not write those links out on the page.
 
+A unit with a `setb.txt` as well as `set.txt` shows them as Test A and Test B: the same skills at the same level, with new numbers and contexts. Math 8 Regular Unit 8 is the sample: in each test every skill has one MCQ and one FRQ, and three harder FRQs (`Multistage`) mix skills.
+
 A skill with no `@@text` or `@@ex` blocks has no lesson, so its link opens the questions directly.
 
 ## Questions shared by two courses

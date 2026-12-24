@@ -247,11 +247,14 @@ def pages(unit):
                 if g not in p["graphs"]: err(f"page {p['n']}", f"no graph {g}")
     return out
 
-def unit_set(unit):
+def unit_set(unit, name="set"):
+    """set.txt is the unit set. A unit with setb.txt too has two parallel tests, Test A (set.txt) and Test B."""
     qs = []
-    if not (ROOT / f"content/{UNITS[unit][0]}/set.txt").exists(): return qs
+    folder = ROOT / f"content/{UNITS[unit][0]}"
+    if not (folder / f"{name}.txt").exists(): return qs
     pre = "" if unit == "u1" else f"{unit}-"
-    for head, body in parse(ROOT / f"content/{UNITS[unit][0]}/set.txt"):
+    if (folder / "setb.txt").exists(): pre += "a-" if name == "set" else "b-"   # new ids, so old saved answers do not move here
+    for head, body in parse(folder / f"{name}.txt"):
         kind, _, rest = head.partition(" ")
         first, _, rest = rest.partition("|")
         uses = [int(x) for x in first.split(",")]
@@ -262,23 +265,24 @@ def unit_set(unit):
     return qs
 
 def build(unit):
-    P, S = pages(unit), unit_set(unit)
+    P, S, SB = pages(unit), unit_set(unit), unit_set(unit, "setb")
     dollars = re.compile(r"(?<!\\)\$")
-    for q in [q for p in P for q in p["qs"]] + S:
+    for q in [q for p in P for q in p["qs"]] + S + SB:
         for s in re.findall(r'"((?:[^"\\]|\\.)*)"', json.dumps(q, ensure_ascii=False)):
             if len(dollars.findall(s)) % 2: err(q["id"], f"odd number of $ in {s[:60]!r}")
     if errors:
         sys.exit("\n".join(errors))
     folder, no, title = UNITS[unit]
     calc = {p["n"] for p in P if p["calc"]}
-    for q in S: q["calc"] = bool(calc & set(q["pages"]))
-    data = {"id": unit, "no": no, "title": title, "pages": P, "set": S}
+    for q in S + SB: q["calc"] = bool(calc & set(q["pages"]))
+    data = {"id": unit, "no": no, "title": title, "pages": P, "set": S, **({"setb": SB} if SB else {})}
     (ROOT / f"docs/data/{unit}.js").write_text(f"window.UNITS=window.UNITS||{{}};\nwindow.UNITS.{unit}=" +
         json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     allq = [q for p in P for q in p["qs"]]
     c = lambda L, t: sum(q["type"] == t for q in L)
     print(f"{folder}: {len(P)} pages, {c(allq,'mcq')} MCQs, {c(allq,'frq')} FRQs; "
-          f"set: {c(S,'mcq')} MCQs, {c(S,'frq')} FRQs, {sum(q['marks'] for q in S)} marks")
+          f"set: {c(S,'mcq')} MCQs, {c(S,'frq')} FRQs, {sum(q['marks'] for q in S)} marks"
+          + (f"; test B: {c(SB,'mcq')} MCQs, {c(SB,'frq')} FRQs, {sum(q['marks'] for q in SB)} marks" if SB else ""))
 
 if __name__ == "__main__":
     for unit in sys.argv[1:] or UNITS:

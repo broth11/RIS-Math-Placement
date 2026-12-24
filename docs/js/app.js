@@ -34,13 +34,18 @@ function view(c, id) {
   return views[c + id] ||= (() => {
     const only = COURSES[c].only || (() => true), u = window.UNITS[id];
     const pages = u.pages.filter(only).map((p, i) => ({...p, no: i + 1})), has = new Set(pages.map(p => p.n));
-    return {...u, pages, set: u.set.filter(q => q.pages.every(n => has.has(n))), key: COURSES[c].only ? `${id}@${c}` : id};
+    const keep = L => L.filter(q => q.pages.every(n => has.has(n)));
+    return {...u, pages, set: keep(u.set), setb: u.setb && keep(u.setb), sp: 'set', key: COURSES[c].only ? `${id}@${c}` : id};
   })();
 }
 // The course and unit being shown, its pages by number, and its test length (one minute a mark).
 let C = null, U, PAGE, TEST_MIN, mcqs;
-function use(c, id) {
+// A unit has one set, or two parallel tests: Test A (set) and Test B (setb). U.set is the one being shown.
+const tests = u => u.setb ? [['set', 'Test A', u.set], ['setb', 'Test B', u.setb]] : u.set.length ? [['set', `Unit ${unitNo(u)} set`, u.set]] : [];
+const setName = () => !U.setb ? `Unit ${unitNo(U)} set` : `Unit ${unitNo(U)} Test ${U.sp === 'setb' ? 'B' : 'A'}`;
+function use(c, id, sp) {
   C = c; U = view(c, id); PAGE = pagesIn(U);
+  if (U.setb) U = {...U, sp: sp || 'set', set: sp === 'setb' ? U.setb : U.set, key: `${U.key}~${sp === 'setb' ? 'b' : 'a'}`};
   TEST_MIN = U.set.reduce((t, q) => t + q.marks, 0);
   mcqs = U.set.filter(q => q.type === 'mcq').length;
 }
@@ -143,7 +148,7 @@ function shell(cls) {
     <nav class="side" id="side" aria-label="Units and skills"><a class="back" href="#home">← All classes</a><a class="cname" href="#${C}">${c.name}</a>
     ${c.units.map(id => { const u = view(C, id); let last; return `<div class="u" data-u="${id}"><button class="uh" aria-expanded="false" aria-controls="l-${id}"><span><b>Unit ${unitNo(u)}</b>${u.title}</span></button><ul id="l-${id}" hidden>
       ${u.pages.map(p => { const t = p.topic !== last ? `<li class="tp">${last = p.topic}</li>` : ''; return `${t}<li><a class="sk" data-p="${id}-p${p.n}" href="${to(u, 'p' + p.n)}"><span class="n">${p.no}</span><span>${inline(p.title)}</span><span class="d"></span></a></li>`; }).join('')}
-      ${u.set.length ? `<li class="tp">All skills</li><li><a class="sk" data-p="${id}-set" href="${to(u, 'set')}"><span class="n">★</span><span>Unit ${unitNo(u)} set</span><span class="d"></span></a></li>` : ''}</ul></div>`; }).join('')}
+      ${u.set.length ? `<li class="tp">All skills</li>${tests(u).map(([sp, name]) => `<li><a class="sk" data-p="${id}-${sp}" href="${to(u, sp)}"><span class="n">★</span><span>${name}</span><span class="d"></span></a></li>`).join('')}` : ''}</ul></div>`; }).join('')}
     ${c.later.map((t, i) => `<div class="soon">${c.only ? '' : `<b>Unit ${c.first + i}</b>`}${t}<small>Coming later</small></div>`).join('')}</nav>
     <main class="pane"></main></div>`;
     typeset($('.side'));
@@ -175,7 +180,7 @@ function sideCounts() {
   if (!$('.side')) return;
   for (const id of COURSES[C].units) {
     const u = view(C, id);
-    for (const [key, qs] of [...u.pages.map(p => [`${id}-p${p.n}`, p.qs]), ...(u.set.length ? [[`${id}-set`, u.set]] : [])]) {
+    for (const [key, qs] of [...u.pages.map(p => [`${id}-p${p.n}`, p.qs]), ...tests(u).map(([sp, , qs]) => [`${id}-${sp}`, qs])]) {
       const n = qs.filter(q => isDone(q.id)).length, e = $(`.sk[data-p="${key}"] .d`);
       e.textContent = n === qs.length ? '✓' : n ? `${n}/${qs.length}` : '';
       e.classList.toggle('all', n === qs.length);
@@ -192,7 +197,7 @@ function course() {
   <p class="lede">This practice is based on ${c.based}. Choose a unit, then a skill. Each skill builds on earlier ones, so work in order if the topic is new to you.${lessons ? '' : ' These units have practice questions with full solutions. Lessons will come later.'}</p>
   ${c.note ? `<p class="uses">${c.note}</p>` : ''}
   ${next ? `<p><a class="btn primary" href="${to(next[0], 'p' + next[1].n)}">${begun ? 'Continue' : 'Start'}: ${inline(next[1].title)}</a></p>` : ''}
-  <table class="res"><tr><th>Unit</th><th>Skills</th><th>Questions done</th></tr>${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...u.set]; return `<tr><td>Unit ${unitNo(u)}: ${u.title}</td><td>${u.pages.length}</td><td>${qs.filter(q => isDone(q.id)).length} of ${qs.length}</td></tr>`; }).join('')}</table></div>`;
+  <table class="res"><tr><th>Unit</th><th>Skills</th><th>Questions done</th></tr>${us.map(u => { const qs = [...u.pages.flatMap(p => p.qs), ...tests(u).flatMap(t => t[2])]; return `<tr><td>Unit ${unitNo(u)}: ${u.title}</td><td>${u.pages.length}</td><td>${qs.filter(q => isDone(q.id)).length} of ${qs.length}</td></tr>`; }).join('')}</table></div>`;
   typeset(pane);
 }
 
@@ -216,7 +221,7 @@ function lesson(n) {
     b.k === 'trap' ? `<aside class="trap"><h3>${inline(b.h)}</h3>${html(b.t, p)}</aside>` :
     `<section class="ex"><h3>Example ${++ex}: ${inline(b.h)}</h3><div class="stem">${html(b.t, p)}</div>${steps(b.sol)}${b.ans ? `<p class="ans">${inline(b.ans)}</p>` : ''}</section>`).join('')}</div>
   <div class="go"><p><b>Practice this skill</b><br><span class="muted">${m} quick multiple choice questions, then 3 written questions: Basic, On-level and Advanced.</span></p><a class="btn primary" href="${to(U, `p${n}-practice`)}">Start practice</a></div>
-  <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="${to(U, 'p' + pv.n)}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="${to(U, 'p' + nx.n)}">${inline(nx.title)} →</a>` : U.set.length ? `<a class="btn" href="${to(U, 'set')}">Unit ${unitNo(U)} set →</a>` : '<span></span>'}</nav></div>`;
+  <nav class="nav2" aria-label="Pages">${pv ? `<a class="btn" href="${to(U, 'p' + pv.n)}">← ${inline(pv.title)}</a>` : '<span></span>'}${nx ? `<a class="btn" href="${to(U, 'p' + nx.n)}">${inline(nx.title)} →</a>` : U.set.length ? `<a class="btn" href="${to(U, 'set')}">${U.setb ? 'Test A' : `Unit ${unitNo(U)} set`} →</a>` : '<span></span>'}</nav></div>`;
   typeset(pane);
   pane.querySelectorAll('.dg').forEach(e => {
     // Load each graph only when it is close to the screen.
@@ -370,17 +375,17 @@ function answer(k) {
 function finish() {
   const n = S.qs.filter(q => q.type === 'mcq' && T().a[q.id] == null).length;
   if (n && !S.sure) { S.sure = 1; $('#finish').textContent = `${n} MCQ${n > 1 ? 's' : ''} blank. Finish anyway?`; return; }
-  T().end = Date.now(); save(); location.hash = to(U, 'set-mark');
+  T().end = Date.now(); save(); location.hash = to(U, U.sp + '-mark');
 }
 
 /* ---------- unit set ---------- */
 function setStart() {
   const t = T(), running = t && !t.end, multi = U.set.filter(q => q.level === 'Multistage').length, pane = shell('');
-  pane.innerHTML = `<div class="wrap"><h1>Unit ${unitNo(U)} set</h1>
-  <p class="lede">${mcqs} multiple choice and ${U.set.length - mcqs} written questions, with at least one written question for every skill. ${multi > 1 ? `The last ${['', '', 'two', 'three', 'four'][multi]} combine` : 'The last one combines'} several skills. ${calcWords(U)}</p>
-  <div class="modes"><section class="mode"><h2>Practice</h2><p>Get feedback on each question as you go. Open the solution whenever you want it.</p><a class="btn primary" href="${to(U, 'set-practice')}">Start practice</a></section>
+  pane.innerHTML = `<div class="wrap"><h1>${setName()}</h1>
+  <p class="lede">${U.setb ? `${U.sp === 'set' ? 'Test A and Test B cover' : 'Test B and Test A cover'} the same skills at the same level with different numbers. ` : ''}${mcqs} multiple choice and ${U.set.length - mcqs} written questions, with at least one written question for every skill. ${multi > 1 ? `The last ${['', '', 'two', 'three', 'four'][multi]} combine` : 'The last one combines'} several skills. ${calcWords(U)}</p>
+  <div class="modes"><section class="mode"><h2>Practice</h2><p>Get feedback on each question as you go. Open the solution whenever you want it.</p><a class="btn primary" href="${to(U, U.sp + '-practice')}">Start practice</a></section>
   <section class="mode"><h2>Timed test</h2><p>${TEST_MIN} marks in ${TEST_MIN} minutes, with no feedback until the end. Then you mark your written work from the solutions and see which skills to review.</p>
-  <button class="primary" id="begin">${running ? 'Restart the test' : 'Start the test'}</button>${running ? `<a class="btn" href="${to(U, 'set-test')}">Continue the test</a>` : t?.end ? `<a class="btn" href="${to(U, 'set-results')}">See your last results</a>` : ''}</section></div></div>`;
+  <button class="primary" id="begin">${running ? 'Restart the test' : 'Start the test'}</button>${running ? `<a class="btn" href="${to(U, U.sp + '-test')}">Continue the test</a>` : t?.end ? `<a class="btn" href="${to(U, U.sp + '-results')}">See your last results</a>` : ''}</section></div></div>`;
 }
 function results() {
   const t = T(); if (!t?.end) return setStart();
@@ -391,10 +396,10 @@ function results() {
     for (const n of q.pages) { (by[n] ||= [0, 0])[0] += g; by[n][1] += q.marks; }
   }
   const used = Math.round((t.end - t.start) / 60000), pane = shell('');
-  pane.innerHTML = `<div class="wrap"><a class="back" href="${to(U, 'set')}">← Unit ${unitNo(U)} set</a><h1>Your test results</h1>
+  pane.innerHTML = `<div class="wrap"><a class="back" href="${to(U, U.sp)}">← ${setName()}</a><h1>Your test results</h1>
   <p class="score">${sum} of ${TEST_MIN}</p><p class="lede">You took ${used} minute${used === 1 ? '' : 's'}. The table counts each question under every skill it uses, so the marks in it add up to more than ${TEST_MIN}. This is a practice score, not a placement result.</p>
   <table class="res"><tr><th>Skill</th><th>Marks</th><th>Next step</th></tr>${U.pages.map(p => { const [a, b] = by[p.n], low = a / b < .7; return `<tr class="${low ? 'low' : ''}"><td>${p.no}. ${inline(p.title)}</td><td>${a} of ${b}</td><td>${low ? `<a href="${to(U, 'p' + p.n)}">Review this skill</a>` : 'Looks good'}</td></tr>`; }).join('')}</table>
-  <div class="nav2"><a class="btn" href="${to(U, 'set-mark')}">Check or change your marks</a></div></div>`;
+  <div class="nav2"><a class="btn" href="${to(U, U.sp + '-mark')}">Check or change your marks</a></div></div>`;
   typeset(pane);
 }
 
@@ -404,24 +409,24 @@ function route() {
   let h = decodeURIComponent(location.hash.slice(1)), title = '';
   // Links from before courses were in the address, such as #u1-p3.
   if (/^u\d+-/.test(h)) return location.replace('#math-10-accelerated/' + h);
-  const [c, rest = ''] = h.split('/'), m = rest.match(/^([a-z]\d+)-(p(\d+)(-practice)?|set(-practice|-test|-mark|-results)?)$/);
+  const [c, rest = ''] = h.split('/'), m = rest.match(/^([a-z]\d+)-(p(\d+)(-practice)?|(setb?)(-practice|-test|-mark|-results)?)$/);
   if (!COURSES[c]) { C = null; home(); }
   else if (!m || !COURSES[c].units.includes(m[1])) { C = c; title = COURSES[c].name; course(); }
   else {
-    use(c, m[1]);
+    use(c, m[1], m[5]);
     const p = PAGE[+m[3]], name = `Unit ${unitNo(U)}`;
-    title = p ? p.title.replace(/\$/g, '') : `${name} set`;
-    if (m[3] && !p) return location.replace('#' + c);
+    title = p ? p.title.replace(/\$/g, '') : setName();
+    if ((m[3] && !p) || (m[5] === 'setb' && !U.setb)) return location.replace('#' + c);
     if (p) {
-      const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${name} set →`, to(U, 'set')] : ['All units →', '#' + c];
+      const nx = U.pages[p.no], end = nx ? ['Next skill →', to(U, 'p' + nx.n)] : U.set.length ? [`${U.setb ? 'Test A' : `${name} set`} →`, to(U, 'set')] : ['All units →', '#' + c];
       // A skill without a lesson goes straight to its questions.
       if (p.blocks.length && !m[4]) lesson(p.n);
       else practice(p.qs.map(q => ({...q, calc: p.blocks.length ? undefined : p.calc})), `${p.no}. ${p.title}`, p.blocks.length ? ['Lesson', to(U, 'p' + p.n)] : null, 'practice', end);
     }
-    else if (m[5] === '-practice') practice(U.set, `${name} set`, null, 'practice', [`Back to ${name} set`, to(U, 'set')]);
-    else if (m[5] === '-test' && T() && !T().end) practice(U.set, `${name} test`, to(U, 'set'), 'test');
-    else if (m[5] === '-mark' && T()?.end) practice(U.set, 'Mark your test', to(U, 'set-results'), 'mark');
-    else if (m[5] === '-results') results();
+    else if (m[6] === '-practice') practice(U.set, setName(), null, 'practice', [`Back to ${setName()}`, to(U, U.sp)]);
+    else if (m[6] === '-test' && T() && !T().end) practice(U.set, U.setb ? setName() : `${name} test`, to(U, U.sp), 'test');
+    else if (m[6] === '-mark' && T()?.end) practice(U.set, 'Mark your test', to(U, U.sp + '-results'), 'mark');
+    else if (m[6] === '-results') results();
     else setStart();
   }
   document.title = (title ? title + ' | ' : '') + 'RIS Math Placement Practice';
@@ -433,7 +438,7 @@ app.addEventListener('click', e => {
   if (b.id === 'theme') return flip();
   if (b.id === 'menu') { const on = $('.shell').classList.contains('closed'); menu(on); if (innerWidth > 900) { D.menu = on; save(); } return; }
   if (b.classList.contains('uh')) return openUnit(b.getAttribute('aria-expanded') === 'true' ? null : b.parentNode.dataset.u);
-  if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, 'set-test'); return; }
+  if (b.id === 'begin') { D.tests[U.key] = {start: Date.now(), a: {}, m: {}, i: 0}; save(); location.hash = to(U, U.sp + '-test'); return; }
   if (b.id === 'info') { const l = $('#links'); l.hidden = !l.hidden; b.setAttribute('aria-expanded', !l.hidden); return; }
   if (!S) return;
   const q = S.qs[S.i];
@@ -443,7 +448,7 @@ app.addEventListener('click', e => {
   else if (b.id === 'pv') show(S.i - 1);
   else if (b.id === 'sol') setOpen(!$('.work').classList.contains('open'));
   else if (b.id === 'finish' || b.id === 'finish2') finish();
-  else if (b.id === 'results') location.hash = to(U, 'set-results');
+  else if (b.id === 'results') location.hash = to(U, U.sp + '-results');
   else if (b.dataset.rate) { D.q[q.id] = {s: b.dataset.rate}; save(); stops(); sideCounts(); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); }
   else if (b.dataset.d) {
     const k = +b.dataset.p, m = T().m[q.id] ||= q.parts.map(() => 0);
