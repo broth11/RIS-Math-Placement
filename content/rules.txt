@@ -15,6 +15,16 @@ Compound inequality | AND: both statements are true; OR: at least one is true | 
 Absolute value inside a bound | $|A| < k$ means $-k < A < k$, for $k > 0$; the same with $\le$ | The numbers less than $k$ units from $0$ are the ones between $-k$ and $k$.
 Absolute value outside a bound | $|A| > k$ means $A > k$ or $A < -k$, for $k > 0$; the same with $\ge$ | The numbers more than $k$ units from $0$ lie in two separate pieces, one on each side.
 Absolute value is never negative | $|A| \ge 0$ | It is a distance from $0$, and a distance cannot be less than $0$.
+Midpoint formula | $M = \left(\dfrac{x_1 + x_2}{2}, \dfrac{y_1 + y_2}{2}\right)$ | The midpoint is halfway across and halfway up, so each of its coordinates is the mean of the two ends.
+Distance formula | $d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$ | The two differences are the legs of a right triangle, and the distance is its hypotenuse.
+Standard form of a line | $Ax + By = C$ | Both variables sit on one side, so putting one of them equal to $0$ gives an intercept in one step.
+Vertical and horizontal lines | $x = c$ is vertical, and $y = c$ is horizontal | On $x = c$ every point has the same $x$-value and any height. On $y = c$ the height never changes.
+Absolute value graph | $y = a|x - h| + k$ has vertex $(h, k)$ | The bars are smallest, $0$, when $x = h$, and there $y = k$.
+Points on a circle | a point is on a circle when its distance from the center equals the radius | A circle is made of all the points at one fixed distance from its center.
+Parallelogram test | if both pairs of opposite sides are parallel, the shape is a parallelogram | This is what the word parallelogram means: a four-sided shape whose opposite sides run the same way.
+Rectangle test | a parallelogram with one right angle is a rectangle | Opposite angles of a parallelogram are equal and neighbors add to $180^\circ$, so all four become $90^\circ$.
+Points on one line | equal slopes through a shared point put all the points on one line | Leaving the shared point with the same steepness, both pieces follow the same path.
+Steepness of a line | the line with the greater $|m|$ is steeper | The size of the slope is the rise for each step across. The sign only says whether the line goes up or down.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

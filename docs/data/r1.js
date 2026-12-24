@@ -789,7 +789,7 @@ window.UNITS.r1={
        "text": "$2(3x + 4) - x = 5(x - 1)$",
        "sol": [
         {
-         "p": "Open the brackets and tidy each side. Then compare the number of $x$'s on the left and on the right."
+         "p": "Open the brackets and tidy each side. Then compare how many $x$ are on the left and on the right."
         },
         {
          "w": "$6x + 8 - x = 5x - 5$",

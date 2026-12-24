@@ -1,173 +1,249 @@
 @@mcq 1 | Key idea
 Which point can be added to $\{(0, 4), (1, 6), (2, 8)\}$ so that the relation is still a function?
 * $(3, 4)$ :: $3$ is a new input. An output may repeat.
-- $(0, 5)$ :: The input $0$ would have two outputs.
-- $(1, 8)$ :: The input $1$ would have two outputs.
-- $(2, 6)$ :: The input $2$ would have two outputs.
+- $(0, 5)$ :: The input $0$ would have two outputs. ::: Gave the input $0$ a second output.
+- $(1, 8)$ :: The input $1$ would have two outputs. ::: Gave the input $1$ a second output.
+- $(2, 6)$ :: The input $2$ would have two outputs. ::: Gave the input $2$ a second output.
+~plan A function stays a function if the new point does not give an old input a different output.
 >> [[map 0 1 2 3 | 4 6 8 | 0>4 1>6 2>8 3>4 | Input ; Output]] || Each input still has one output.
->> Inputs already used: $0$, $1$, $2$ || A new point must not give one of these a second output.
->> $(3, 4)$ || $3$ is a new input, so the relation is still a function.
+>> Inputs already used: $0$, $1$, $2$ || List the inputs that are taken.
+>> $(3, 4)$ || Choose the point whose input, $3$, is new.
+~rule Function | each input keeps one output
+~check The output $4$ now appears twice, at $x = 0$ and $x = 3$, which is allowed.
 @@mcq 2 | Common mistake
 Let $f(x) = 5 - x$. A student says $f(x + 2) = 7 - x$. What is correct?
 * $f(x + 2) = 3 - x$ :: $5 - (x + 2) = 5 - x - 2$.
-- $f(x + 2) = 7 - x$ :: The minus sign applies to the $2$ as well.
-- $f(x + 2) = 10 - 2x$ :: This multiplies the function by $2$.
-- $f(x + 2) = 5 - 2x$ :: The input is $x + 2$, not $2x$.
+- $f(x + 2) = 7 - x$ :: The minus sign applies to the $2$ as well. ::: Put the minus sign on the $x$ only, so the $2$ was added.
+- $f(x + 2) = 10 - 2x$ :: This multiplies the function by $2$. ::: Doubled the whole function instead of changing its input.
+- $f(x + 2) = 5 - 2x$ :: The input is $x + 2$, not $2x$. ::: Turned the input $x + 2$ into $2x$.
+~plan The input is now $x + 2$, so the whole of it is subtracted from $5$.
 >> $f(x + 2) = 5 - (x + 2)$ || Replace $x$ with the whole input, in brackets.
->> $= 5 - x - 2 = 3 - x$ || The minus sign changes both signs in the bracket.
+~rule Function notation | the input is $x + 2$
+>> $= 5 - x - 2 = 3 - x$ || Change both signs in the bracket, then combine.
+~check At $x = 1$: $f(3) = 2$, and $3 - 1 = 2$.
 ?? expand(5-(x+2))==3-x
 @@mcq 3 | Definition
 What is the domain of this graph?
 
 [[plot -8 8 -6 6 | grid | seg -4,3 6,-2 oc]]
 * $(-4, 6]$ :: The open end at $-4$ is not included and the closed end at $6$ is.
-- $[-4, 6)$ :: The open and closed ends are the wrong way around.
-- $[-2, 3)$ :: This is the range.
-- $(-4, 6)$ :: The closed circle shows that $6$ is included.
->> The graph goes from $x = -4$ to $x = 6$ || The domain is about left and right.
->> $-4 < x \le 6$, or $(-4, 6]$ || An open circle gives $($ and a closed circle gives $]$.
+- $[-4, 6)$ :: The open and closed ends are the wrong way around. ::: Put the open and closed ends the wrong way round.
+- $[-2, 3)$ :: This is the range. ::: Read the heights, which give the range.
+- $(-4, 6)$ :: The closed circle shows that $6$ is included. ::: Left out $6$, although its circle is filled.
+~plan The domain is read along the $x$-axis, from the leftmost point of the graph to the rightmost.
+>> The graph goes from $x = -4$ to $x = 6$ || Find the $x$-values at the two ends.
+>> $-4 < x \le 6$, or $(-4, 6]$ || Give the open circle $($ and the closed circle $]$.
+~rule Interval notation | $-4$ left out and $6$ included
+~check The input $6$ has the point $(6, -2)$ on the graph, while at $x = -4$ there is only a hole.
 @@mcq 4 | Conclusion
 A line passes through $(2, 7)$ and $(2, -3)$. What is true about it?
 * Its slope is undefined :: The $x$-values are equal, so the run is $0$.
-- Its slope is $0$ :: That is a horizontal line.
-- Its slope is $-10$ :: $-10$ is only the rise.
-- It is a function :: The input $2$ has many outputs.
+- Its slope is $0$ :: That is a horizontal line. ::: Swapped the slopes of vertical and horizontal lines.
+- Its slope is $-10$ :: $-10$ is only the rise. ::: Gave the rise alone, without dividing by the run.
+- It is a function :: The input $2$ has many outputs. ::: Missed that one input has two outputs here.
+~plan Look at the two $x$-values before doing any arithmetic.
 >> [[plot -3 6 -5 8 | grid | vl 2 | pt 2,7 e (2, 7) | pt 2,-3 e (2, −3)]]
->> $m = \dfrac{-3 - 7}{2 - 2} = \dfrac{-10}{0}$ || Division by $0$ is not possible.
->> The line is $x = 2$, which is vertical || The slope of a vertical line is undefined.
+>> Slope $= \dfrac{-3 - 7}{2 - 2} = \dfrac{-10}{0}$ || Try the slope: dividing by $0$ is not possible.
+~rule Slope | the points $(2, 7)$ and $(2, -3)$
+>> The line is $x = 2$, which is vertical || Name the line. Its slope is undefined.
+~rule Vertical and horizontal lines | $c = 2$
+~check The line also passes through $(2, 0)$ and $(2, 100)$: it runs straight up.
 @@mcq 6 | First step
 Which two points are quickest to find to graph $5x + 2y = 20$?
 * The intercepts, $(4, 0)$ and $(0, 10)$ :: Putting $0$ for one letter leaves a one-step equation.
-- $(1, 7.5)$ and $(3, 2.5)$ :: These are on the line, but decimals are hard to plot.
-- $(5, 0)$ and $(0, 2)$ :: The coefficients are not the intercepts.
-- $(0, 0)$ and $(4, 10)$ :: Neither point satisfies the equation.
+- $(1, 7.5)$ and $(3, 2.5)$ :: These are on the line, but decimals are hard to plot. ::: Chose true points that have awkward decimals.
+- $(5, 0)$ and $(0, 2)$ :: The coefficients are not the intercepts. ::: Read the two coefficients as intercepts.
+- $(0, 0)$ and $(4, 10)$ :: Neither point satisfies the equation. ::: Chose points without testing them in the equation.
+~plan In $Ax + By = C$ making one letter zero removes a whole term.
 >> [[plot -1 7 -2 12 | grid | line -2.5,10 | pt 4,0 ne (4, 0) | pt 0,10 ne (0, 10)]]
 >> $y = 0$: $\; 5x = 20$, so $x = 4$ || Find the $x$-intercept.
+~rule Intercepts | on the $x$-axis $y = 0$
 >> $x = 0$: $\; 2y = 20$, so $y = 10$ || Find the $y$-intercept.
+~rule Intercepts | on the $y$-axis $x = 0$
+~check A third point fits the same line: $(2, 5)$ gives $10 + 10 = 20$.
 ?? 5*4==20 and 2*10==20
 @@mcq 8 | Key idea
 Which line is perpendicular to $y = -4x + 3$?
 * $y = \dfrac{1}{4}x - 6$ :: $-4 \times \dfrac14 = -1$.
-- $y = 4x + 3$ :: The slope must be turned upside down too.
-- $y = -\dfrac{1}{4}x + 3$ :: The sign must change.
-- $y = -4x - 6$ :: Equal slopes give a parallel line.
+- $y = 4x + 3$ :: The slope must be turned upside down too. ::: Changed the sign of the slope without flipping it.
+- $y = -\dfrac{1}{4}x + 3$ :: The sign must change. ::: Flipped the slope but kept its sign.
+- $y = -4x - 6$ :: Equal slopes give a parallel line. ::: Copied the slope, which gives a parallel line.
+~plan Only the slope decides the angle, so find the slope that goes with $-4$.
 >> [[plot -6 6 -8 6 | grid | line -4,3 | dash 0.25,-6]]
->> $m = \dfrac{1}{4}$ || The negative reciprocal of $-4$ is $\tfrac14$.
->> $y = \dfrac{1}{4}x - 6$ || The $y$-intercept does not matter.
+>> Perpendicular slope $= \dfrac{1}{4}$ || Take the negative reciprocal of $-4$.
+~rule Perpendicular lines | $m_1 = -4$
+>> $y = \dfrac{1}{4}x - 6$ || Pick the line with that slope. The $y$-intercept does not matter.
+~check The first line drops $4$ for each step across. A quarter turn makes that $1$ up for $4$ across.
 @@mcq 9 | Common mistake
 A student finds the midpoint of $(2, 9)$ and $(8, 1)$ as $(3, -4)$. What did they do wrong?
 * They subtracted the coordinates before halving :: Add them, then halve: $(5, 5)$.
-- They forgot to halve :: $3$ is half of $8 - 2 = 6$.
-- They swapped $x$ and $y$ :: The order is right, but the operation is not.
-- Nothing is wrong :: A midpoint must be between the ends, and $-4$ is not between $9$ and $1$.
+- They forgot to halve :: $3$ is half of $8 - 2 = 6$. ::: Found half the gap between the $x$-values, not a position halfway.
+- They swapped $x$ and $y$ :: The order is right, but the operation is not. ::: Changed the order of the coordinates rather than the operation.
+- Nothing is wrong :: A midpoint must be between the ends, and $-4$ is not between $9$ and $1$. ::: Did not notice that $-4$ lies outside the two heights.
+~plan A midpoint has to lie between the two ends. Test the student's point, then find the right one.
 >> [[plot 0 10 0 11 | grid | seg 2,9 8,1 cc | pt 5,5 ne (5, 5) | tag 2,9 ne (2, 9) | tag 8,1 ne (8, 1)]] || The midpoint must be between the two points.
->> $\left(\dfrac{2 + 8}{2}, \dfrac{9 + 1}{2}\right)$ || The midpoint uses the **sum** of the coordinates.
->> $(5, 5)$ || Both values are between the ends.
+>> $\left(\dfrac{2 + 8}{2}, \dfrac{9 + 1}{2}\right)$ || Use the **sum** of the coordinates.
+~rule Midpoint formula | $(2, 9)$ and $(8, 1)$
+>> $(5, 5)$ || Work out each mean.
+~check From $(2, 9)$, $3$ right and $4$ down reaches $(5, 5)$, and the same move again reaches $(8, 1)$.
 @@mcq 10 | Conclusion
 Which equation has a graph that opens downward with its vertex at $(0, 6)$?
 * $y = -|x| + 6$ :: The minus sign flips the graph, and $+6$ moves it up.
-- $y = |x| - 6$ :: This opens upward from $(0, -6)$.
-- $y = -|x + 6|$ :: The vertex is $(-6, 0)$.
-- $y = -6|x|$ :: The vertex is $(0, 0)$.
+- $y = |x| - 6$ :: This opens upward from $(0, -6)$. ::: Kept the arms pointing up and moved the graph down.
+- $y = -|x + 6|$ :: The vertex is $(-6, 0)$. ::: Moved the vertex sideways instead of up.
+- $y = -6|x|$ :: The vertex is $(0, 0)$. ::: Stretched the graph but left the vertex at the origin.
+~plan "Opens downward" fixes the sign in front, and the vertex fixes the two shifts.
 >> [[plot -7 7 -2 8 | grid | abs -1,0,6 | pt 0,6 ne (0, 6)]]
->> $a < 0$ || A graph that opens downward has a negative number in front.
->> $h = 0$ and $k = 6$, so $y = -|x| + 6$ || Use $y = a|x - h| + k$.
+>> A negative number in front || Choose this so that the graph opens downward.
+~rule Absolute value graph | $a$ is negative here
+>> Vertex $(0, 6)$, so $y = -|x| + 6$ || Put in the vertex.
+~check At $x = 0$ the value is $6$, and at $x = \pm2$ it is $4$, which is lower.
 @@frq 1 | On-level | Two relations
 (a) [2] Is $\{(2, 9), (3, 9), (4, 9)\}$ a function? Explain.
+~plan For a function only the inputs need checking, so ignore that the outputs repeat.
 >> The inputs $2$, $3$ and $4$ are all different || Check the inputs only. || M1
->> It is a function || Each input has one output, even though the outputs are equal. || R1
+>> It is a function || Conclude: each input has one output, even though the outputs are equal. || R1
+~rule Function | three different inputs
+~check On a graph these three points sit on a flat line, which each vertical line meets once.
 = Yes
 ?? True
 (b) [2] A relation pairs each student in a class with the days of the week on which they have a club. Is it always a function? Explain.
+~plan The input is a student. Ask whether one student could be given two different days.
 >> A student may have clubs on Monday and on Thursday || Look for one input that can have two outputs. || M1
->> It is not always a function || That student would have two outputs. || R1
+>> It is not always a function || State that such a student would have two outputs. || R1
+~rule Function | the input is the student
+~check It would be a function only if nobody had clubs on two different days.
 = No
 ?? True
 @@frq 2 | On-level | A phone battery
 The battery level of a phone, in percent, after $t$ hours is $B(t) = 96 - 8t$.
 (a) [2] Find $B(5)$ and explain what it means.
->> $B(5) = 96 - 8(5) = 56$ || Substitute $t = 5$. || A1
->> After $5$ hours the battery is at $56\%$ || The input is time and the output is the level. || A1
+~plan The $5$ is a time in hours, so put it into the function and read the result as a percent.
+>> $B(5) = 96 - 8(5) = 56$ || Put in $t = 5$. || A1
+~rule Function notation | the input is $t = 5$
+>> After $5$ hours the battery is at $56\%$ || Say it in words: time goes in, level comes out. || A1
+~check Losing $8$ points an hour for $5$ hours takes $40$ from $96$.
 = $56$; the battery is at $56\%$ after $5$ hours
 ?? 96-8*5==56
 (b) [2] Solve $B(t) = 20$.
->> $96 - 8t = 20$ || $20$ is the output. || M1
+~plan This time the level is given and the time is unknown.
+>> $96 - 8t = 20$ || Set the level equal to $20$. || M1
 >> $-8t = -76$, so $t = 9.5$ hours || Subtract $96$, then divide by $-8$. || A1
+~rule Function notation | $B(t) = 20$
 >> [[plot 0 14 0 110 | fn 96-8x ; 0 12 | pt 5,56 ne (5, 56) | pt 9.5,20 ne (9.5, 20) | xl time (hours) | yl battery (%)]]
+~check The battery must fall $76$ points, and $76 \div 8 = 9.5$.
 = $t = 9.5$
 ?? 96-8*9.5==20
 @@frq 3 | On-level | Domain and range of a parabola
 (a) [3] Find the domain and the range of this function.
 
 [[plot -8 8 -6 6 | grid | 0.5,-2,-3 | @ 2,-5]]
->> Domain: $(-\infty, \infty)$ || The graph continues to the left and the right. || A1
+~plan The curve continues sideways for ever, so only its lowest point limits it.
+>> Domain: $(-\infty, \infty)$ || Note that the graph continues to the left and the right. || A1
 >> The lowest point is $(2, -5)$ || Look for the least $y$-value. || M1
->> Range: $[-5, \infty)$ || $-5$ is included and there is no highest value. || A1
+>> Range: $[-5, \infty)$ || Include $-5$, with no highest value. || A1
+~rule Domain and range | the outputs start at $-5$
+~check The curve is symmetric about $x = 2$, and both sides rise from $-5$.
 = Domain $(-\infty, \infty)$, range $[-5, \infty)$
 ?? (x**2/2-2*x-3).subs(x,2)==-5
 @@frq 4 | On-level | Which is steeper?
 Line $A$ passes through $(-1, -4)$ and $(3, 6)$. Line $B$ is $7x + 3y = 9$.
 (a) [2] Find the slope of line $A$.
->> $m = \dfrac{6 - (-4)}{3 - (-1)}$ || Substitute into the slope formula. || M1
->> $m = \dfrac{10}{4} = \dfrac{5}{2}$ || Simplify the fraction. || A1
+~plan Two points give the slope directly.
+>> $m = \dfrac{6 - (-4)}{3 - (-1)}$ || Put both points into the fraction. || M1
+~rule Slope | the points $(-1, -4)$ and $(3, 6)$
+>> $m = \dfrac{10}{4} = \dfrac{5}{2}$ || Reduce the fraction. || A1
+~check From $(-1, -4)$, four steps right at $\tfrac52$ each climb $10$, to height $6$.
 = $\dfrac{5}{2}$
 ?? R(10,4)==R(5,2)
 (b) [3] Which line is steeper?
+~plan Find the slope of line $B$, then compare the sizes of the two slopes and ignore the signs.
 >> $3y = -7x + 9$, so $y = -\dfrac{7}{3}x + 3$ || Write line $B$ in slope-intercept form. || M1
->> $\left|\dfrac{5}{2}\right| = 2.5$ and $\left|-\dfrac{7}{3}\right| = 2.33\ldots$ || Steepness depends on the size of the slope, not on its sign. || A1
->> Line $A$ is steeper || $2.5 > 2.33\ldots$ || R1
+~rule Slope-intercept form | $m = -\tfrac73$ and $b = 3$
+>> $\left|\dfrac{5}{2}\right| = 2.5$ and $\left|-\dfrac{7}{3}\right| = 2.33\ldots$ || Compare the sizes of the two slopes. || A1
+>> Line $A$ is steeper || Conclude, since $2.5 > 2.33\ldots$ || R1
+~rule Steepness of a line | $\tfrac52$ and $\tfrac73$
 >> [[plot -5 6 -7 7 | grid | line 2.5,-1.5 | dash -2.3333,3]] || Line A is solid and line B is dashed.
+~check Over $6$ steps across, $A$ changes by $15$ and $B$ by $14$.
 = Line $A$
 ?? R(5,2)>R(7,3)
 @@frq 5 | On-level | Graph from a point
 (a) [2] Graph the line $y + 3 = \dfrac{4}{3}(x + 2)$.
+~plan The equation is in point-slope form, so it shows where to start and how to move.
 >> Plot $(-2, -3)$. Go right $3$ and up $4$ to $(1, 1)$. || Read the point and the slope. || M1
+~rule Point-slope form | $m = \tfrac43$, $x_1 = -2$ and $y_1 = -3$
 >> [[plot -6 5 -5 5 | grid | line 1.333,-0.333 | pt -2,-3 w (−2, −3) | pt 1,1 e (1, 1)]] || Draw the line through both points. || A1
+~check At $x = 1$: $\tfrac43(3) = 4$, and $y + 3 = 4$ gives $y = 1$.
 = A line through $(-2, -3)$ and $(1, 1)$
 ?? R(4,3)*(1+2)-3==1
 (b) [2] Find its $y$-intercept.
+~plan The $y$-intercept is the height at $x = 0$.
 >> $y + 3 = \dfrac{4}{3}(0 + 2) = \dfrac{8}{3}$ || Put $x = 0$. || M1
+~rule Intercepts | on the $y$-axis $x = 0$
 >> $y = \dfrac{8}{3} - 3 = -\dfrac{1}{3}$ || Subtract $3$ from both sides. || A1
+~check From $(-2, -3)$, two steps right at $\tfrac43$ each climb $\tfrac83$, to $-\tfrac13$.
 = $\left(0, -\dfrac{1}{3}\right)$
 ?? R(8,3)-3==-R(1,3)
 @@frq 6 | On-level | A budget line
 A student spends exactly $240$ baht on juice at $30$ baht each and snacks at $20$ baht each. The equation is $30j + 20s = 240$.
 (a) [2] Find both intercepts and say what they mean.
+~plan An intercept means spending all the money on one thing, so set the other amount to zero.
 >> $s = 0$: $\; j = 8$. The student can buy $8$ juices and no snacks. || Put $s = 0$. || A1
+~rule Intercepts | one amount is $0$ at each intercept
 >> $j = 0$: $\; s = 12$. The student can buy $12$ snacks and no juice. || Put $j = 0$. || A1
 >> [[plot 0 10 0 14 | seg 0,12 8,0 | pt 0,12 ne (0, 12) | pt 8,0 ne (8, 0) | xl juices j | yl snacks s]]
+~check $8$ juices cost $8 \times 30 = 240$ baht, and $12$ snacks cost $12 \times 20 = 240$ baht.
 = $8$ juices with no snacks, or $12$ snacks with no juice
 ?? 30*8==240 and 20*12==240
 (b) [2] Solve the equation for $s$, and explain the slope.
+~plan Get $s$ alone. The number in front of $j$ then says how snacks change when juices change.
 >> $20s = -30j + 240$, so $s = -\dfrac{3}{2}j + 12$ || Subtract $30j$, then divide by $20$. || A1
->> For every $2$ extra juices, the student buys $3$ fewer snacks || A slope of $-\tfrac32$ is down $3$ for each $2$ across. || R1
+>> For every $2$ extra juices, the student buys $3$ fewer snacks || Read the slope $-\tfrac32$ as down $3$ for each $2$ across. || R1
+~rule Slope-intercept form | $m = -\tfrac32$ and $b = 12$
+~check Two juices cost $60$ baht, exactly the price of three snacks.
 = $s = -\dfrac{3}{2}j + 12$; $2$ more juices means $3$ fewer snacks
 ?? expand(solve(30*x+20*y-240,y)[0])==12-R(3,2)*x
 @@frq 7 | On-level | From two points
 (a) [3] Find the equation of the line through $(-6, 1)$ and $(3, 7)$ in slope-intercept form.
->> $m = \dfrac{7 - 1}{3 - (-6)} = \dfrac{6}{9} = \dfrac{2}{3}$ || Find the slope and simplify it. || M1
->> $7 = \dfrac{2}{3}(3) + b$, so $b = 5$ || Substitute the point $(3, 7)$. || M1
->> $y = \dfrac{2}{3}x + 5$ || Check with the other point: $\tfrac23(-6) + 5 = 1$. || A1
->> [[plot -9 6 -2 9 | grid | line 0.667,5 | pt -6,1 nw (−6, 1) | pt 3,7 nw (3, 7)]]
+~plan Two points: find the slope first, then use one of them to fix the intercept.
+>> Slope $= \dfrac{7 - 1}{3 - (-6)} = \dfrac{6}{9} = \dfrac{2}{3}$ || Find the slope and reduce it. || M1
+~rule Slope | the points $(-6, 1)$ and $(3, 7)$
+>> $7 = \dfrac{2}{3}(3) + b$, so $b = 5$ || Put in the point $(3, 7)$. || M1
+~rule Slope-intercept form | $m = \tfrac23$
+>> $y = \dfrac{2}{3}x + 5$ || Write the equation. || A1
+>> [[plot -9 6 -2 9 | grid | line 0.667,5 | pt -6,1 nw (−6, 1) | pt 3,7 nw (3, 7) | pt 0,5 se (0, b)]] || Let $b$ be the $y$-intercept, where the line crosses the $y$-axis.
+~check The point not used fits too: $\tfrac23(-6) + 5 = 1$.
 = $y = \dfrac{2}{3}x + 5$
 ?? R(2,3)*(-6)+5==1 and R(2,3)*3+5==7
 (b) [2] Write it in the form $Ax + By = C$ with whole numbers.
+~plan Whole numbers need the fraction gone, so multiply through by the denominator.
 >> $3y = 2x + 15$ || Multiply every term by $3$. || M1
+~rule Scaling an equation | every term is multiplied by $3$
 >> $2x - 3y = -15$ || Move the variables to one side. || A1
+~rule Standard form of a line | $A = 2$, $B = -3$ and $C = -15$
+~check The point $(3, 7)$ gives $6 - 21 = -15$.
 = $2x - 3y = -15$
 ?? 2*3-3*7==-15
 @@frq 8 | On-level | Two lines through one point
 Both lines pass through $(6, 2)$.
 (a) [2] Find the equation of the line parallel to $y = -\dfrac{1}{3}x + 9$.
->> $2 = -\dfrac{1}{3}(6) + b$ || Use the same slope and substitute the point. || M1
+~plan A parallel line copies the slope, and the point then decides the intercept.
+>> $2 = -\dfrac{1}{3}(6) + b$ || Use the same slope and put in the point. || M1
+~rule Parallel lines | $m_1 = -\tfrac13$
 >> $b = 4$, so $y = -\dfrac{1}{3}x + 4$ || Add $2$ to both sides. || A1
+~rule Slope-intercept form | $m = -\tfrac13$
+~check At $x = 6$: $-2 + 4 = 2$, so it passes through $(6, 2)$.
 = $y = -\dfrac{1}{3}x + 4$
 ?? -R(1,3)*6+4==2
 (b) [3] Find the equation of the line perpendicular to $y = -\dfrac{1}{3}x + 9$.
->> $m = 3$ || The negative reciprocal of $-\tfrac13$ is $3$. || A1
->> $2 = 3(6) + b$ || Substitute the point. || M1
+~plan Turn the given slope into the perpendicular one, then make the line pass through the point.
+>> Perpendicular slope $= 3$ || Take the negative reciprocal of $-\tfrac13$. || A1
+~rule Perpendicular lines | $-\tfrac13 \times 3 = -1$
+>> [[plot -3 11 -18 8 | grid | line -0.333,4 | dash 3,-16 | pt 6,2 sw (6, 2) | pt 0,-16 e (0, b)]] || Let $b$ be the $y$-intercept of the perpendicular line, which is dashed.
+>> $2 = 3(6) + b$ || Put in the point. || M1
+~rule Slope-intercept form | $m = 3$
 >> $b = -16$, so $y = 3x - 16$ || Subtract $18$ from both sides. || A1
->> [[plot -3 11 -4 8 | grid | line -0.333,4 | dash 3,-16 | pt 6,2 sw (6, 2)]]
+~check At $x = 6$: $18 - 16 = 2$, the given point.
 = $y = 3x - 16$
 ?? 3*6-16==2
 @@frq 9 | On-level | Meeting halfway
@@ -176,29 +252,43 @@ On a map with units in kilometers, Ann's house is at $(-5, 2)$ and Bo's house is
 [[plot -8 6 -1 8 | grid | pt -5,2 s Ann (−5, 2) | pt 3,6 n Bo (3, 6)]]
 
 (a) [2] They meet halfway. Where do they meet?
->> $\left(\dfrac{-5 + 3}{2}, \dfrac{2 + 6}{2}\right)$ || Use the midpoint formula. || M1
+~plan "Halfway" between two places on a map is the midpoint.
+>> $\left(\dfrac{-5 + 3}{2}, \dfrac{2 + 6}{2}\right)$ || Put in the two houses. || M1
+~rule Midpoint formula | Ann $(-5, 2)$ and Bo $(3, 6)$
 >> $(-1, 4)$ || Work out each mean. || A1
+~check From Ann's house it is $4$ across and $2$ up, and the same again to Bo's.
 = $(-1, 4)$
 ?? (R(-2,2),R(8,2))==(-1,4)
 (b) [3] How far does each of them travel in a straight line?
+~plan Each travels from home to the meeting point, so measure one of those two equal distances.
 >> $\sqrt{(-1 - (-5))^2 + (4 - 2)^2} = \sqrt{16 + 4}$ || Find the distance from Ann's house to the midpoint. || M1
+~rule Distance formula | from $(-5, 2)$ to $(-1, 4)$
 >> $\sqrt{20} = 2\sqrt{5}$ || Take out the square factor, $4$. || A1
->> $4.47 \; (4.4721\ldots)$ km || Evaluate and give units. Bo travels the same distance. || A1
+~rule Product of roots | $a = 4$ and $b = 5$
+>> $4.47 \; (4.4721\ldots)$ km || Work out the decimal and give units. Bo travels the same distance. || A1
 >> [[plot -8 6 -1 8 | grid | seg -5,2 3,6 cc | pt -1,4 nw (−1, 4) | tag -5,2 s Ann | tag 3,6 n Bo]]
+~check The house-to-house distance is $\sqrt{64 + 16} = \sqrt{80}$, about $8.94$ km, twice the answer.
 = $2\sqrt{5} \approx 4.47$ km
 ?? near(sqrt(20),4.47)
 @@frq 10 | On-level | A V-shaped path
 Let $g(x) = 3|x - 1| - 6$.
 (a) [2] State the vertex and the range.
->> Vertex $(1, -6)$ || $h = 1$ and $k = -6$. || A1
->> Range: $y \ge -6$, or $[-6, \infty)$ || $a = 3$ is positive, so the vertex is the lowest point. || A1
+~plan The function is in vertex form, and the sign of the number in front says which way it opens.
+>> Vertex $(1, -6)$ || Read $h = 1$ and $k = -6$. || A1
+~rule Absolute value graph | $a = 3$, $h = 1$ and $k = -6$
+>> Range: $y \ge -6$, or $[-6, \infty)$ || Since $a = 3$ is positive, the vertex is the lowest point. || A1
+~rule Domain and range | the outputs start at $-6$
+~check At $x = 0$ and $x = 2$ the value is $-3$, above $-6$.
 = $(1, -6)$ and $[-6, \infty)$
 ?? 3*abs(0)-6==-6
 (b) [3] Find the $x$-intercepts.
+~plan $x$-intercepts are where $g(x) = 0$. Get the bars alone, then split.
 >> $3|x - 1| = 6$, so $|x - 1| = 2$ || Set $g(x) = 0$, add $6$ and divide by $3$. || M1
 >> $x - 1 = 2$ or $x - 1 = -2$ || Split into two equations. || M1
+~rule Absolute value equation | $A = x - 1$ and $k = 2$
 >> $(3, 0)$ and $(-1, 0)$ || Add $1$ in each. || A1
 >> [[plot -4 6 -7 5 | grid | abs 3,1,-6 | pt 1,-6 e (1, −6) | pt 3,0 se (3, 0) | pt -1,0 sw (−1, 0)]]
+~check The two intercepts are each $2$ from the vertex line $x = 1$, and $3 \times 2 = 6$ lifts $-6$ to $0$.
 = $(3, 0)$ and $(-1, 0)$
 ?? set(solve(3*Abs(k-1)-6,k))=={3,-1}
 @@frq 4,7,8,9 | Multistage | The perpendicular bisector
@@ -207,50 +297,78 @@ $A$ is $(-1, 6)$ and $B$ is $(7, 2)$.
 [[plot -3 10 -1 9 | grid | seg -1,6 7,2 cc | tag -1,6 w A | tag 7,2 e B]]
 
 (a) [2] Find the midpoint, $M$, of $AB$.
->> $M = \left(\dfrac{-1 + 7}{2}, \dfrac{6 + 2}{2}\right)$ || Use the midpoint formula. || M1
+~plan The midpoint averages the two ends in each direction.
+>> Midpoint $= \left(\dfrac{-1 + 7}{2}, \dfrac{6 + 2}{2}\right)$ || Put in the two ends. || M1
+~rule Midpoint formula | $A(-1, 6)$ and $B(7, 2)$
 >> $M = (3, 4)$ || Work out each mean. || A1
+~check From $A$ to $M$ is $4$ right and $2$ down, and so is $M$ to $B$.
 = $(3, 4)$
 ?? (R(6,2),R(8,2))==(3,4)
 (b) [2] Find the slope of $AB$.
->> $m = \dfrac{2 - 6}{7 - (-1)}$ || Substitute both points. || M1
->> $m = \dfrac{-4}{8} = -\dfrac{1}{2}$ || Simplify the fraction. || A1
+~plan Slope is the change in height over the change across, from $A$ to $B$.
+>> Slope of $AB = \dfrac{2 - 6}{7 - (-1)}$ || Put in both points. || M1
+~rule Slope | $A(-1, 6)$ and $B(7, 2)$
+>> Slope of $AB = \dfrac{-4}{8} = -\dfrac{1}{2}$ || Reduce the fraction. || A1
+~check The segment falls as it goes right, so a negative slope fits.
 = $-\dfrac{1}{2}$
 ?? R(-4,8)==-R(1,2)
 (c) [3] Find the equation of the line through $M$ that is perpendicular to $AB$.
->> $m = 2$ || Take the negative reciprocal of $-\tfrac12$. || A1
->> $y - 4 = 2(x - 3)$ || Use point-slope form with $M(3, 4)$. || M1
+~plan The line wanted is at right angles to $AB$ and passes through the middle found in part (a).
+>> Perpendicular slope $= 2$ || Take the negative reciprocal of $-\tfrac12$. || A1
+~rule Perpendicular lines | $-\tfrac12 \times 2 = -1$
+>> $y - 4 = 2(x - 3)$ || Use the point $M(3, 4)$. || M1
+~rule Point-slope form | $m = 2$, $x_1 = 3$ and $y_1 = 4$
 >> $y = 2x - 2$ || Expand, then add $4$. || A1
+~rule Distributive property | $2$ multiplies $x - 3$
+~check At $x = 3$ the equation gives $4$, so it passes through $M$.
 = $y = 2x - 2$
 ?? 2*3-2==4
 (d) [3] $C(5, 8)$ is on this line. Show that $C$ is the same distance from $A$ and $B$.
->> $CA = \sqrt{(5 + 1)^2 + (8 - 6)^2} = \sqrt{36 + 4} = \sqrt{40}$ || Use the distance formula. || M1
+~plan "The same distance" is a claim about two lengths, so work out both and compare.
+>> $CA = \sqrt{(5 + 1)^2 + (8 - 6)^2} = \sqrt{36 + 4} = \sqrt{40}$ || Find the distance to $A$. || M1
+~rule Distance formula | from $C(5, 8)$ to $A(-1, 6)$
 >> $CB = \sqrt{(5 - 7)^2 + (8 - 2)^2} = \sqrt{4 + 36} = \sqrt{40}$ || Do the same with $B$. || A1
->> $CA = CB$ || Both distances are $\sqrt{40}$. || R1
+~rule Distance formula | from $C(5, 8)$ to $B(7, 2)$
+>> $CA = CB$ || Compare: both distances are $\sqrt{40}$. || R1
 >> [[plot -3 10 -2 10 | grid | seg -1,6 7,2 cc | dash 2,-2 | seg -1,6 5,8 | seg 5,8 7,2 | pt 3,4 sw M | pt 5,8 e C | tag -1,6 w A | tag 7,2 e B]] || The dashed line is the perpendicular bisector.
+~check The steps from $C$ are $6$ across, $2$ down and $2$ across, $6$ down: the same two numbers swapped.
 = $CA = CB = \sqrt{40}$ (AG)
 ?? 36+4==4+36 and 2*5-2==8
 @@frq 2,3,5,7 | Multistage | Renting a bike
 The cost of renting a bike is a linear function of time. It costs $95$ baht for $2$ hours and $185$ baht for $5$ hours. A bike can be rented for up to $10$ hours.
 (a) [2] Find the slope and say what it means.
+~plan The two rentals are two points, (hours, baht). A rate is the slope between them.
 >> $m = \dfrac{185 - 95}{5 - 2} = 30$ || Use the points $(2, 95)$ and $(5, 185)$. || A1
->> Each extra hour costs $30$ baht || A slope is a rate of change. || R1
+~rule Slope | the change is $90$ baht over $3$ hours
+>> Each extra hour costs $30$ baht || Interpret the slope as a rate of change. || R1
+~check From $95$ baht, three more hours at $30$ baht make $185$ baht.
 = $30$ baht per hour
 ?? R(90,3)==30
 (b) [2] Write the cost as a function, $C(t)$.
->> $95 = 30(2) + b$ || Substitute the slope and one point. || M1
+~plan With the slope known, one of the two points gives the starting charge.
+>> $95 = 30(2) + b$ || Put in the slope and one point. || M1
+~rule Slope-intercept form | $m = 30$ at $(2, 95)$
 >> $b = 35$, so $C(t) = 30t + 35$ || Subtract $60$ from both sides. || A1
+~check $C(5) = 150 + 35 = 185$, the other price.
 = $C(t) = 30t + 35$
 ?? 30*5+35==185
 (c) [3] Find the domain and the range of $C$ in this situation.
+~plan The story limits the time. The range then follows from the costs at the ends.
 >> Domain: $0 < t \le 10$ || Time is positive, and at most $10$ hours. || A1
+~rule Domain and range | the inputs that make sense
 >> $C(0) = 35$ and $C(10) = 335$ || Find the costs at the ends of the domain. || M1
->> Range: $35 < C \le 335$ || The cost goes up all the time. || A1
+~rule Function notation | $a = 0$ and $a = 10$
+>> Range: $35 < C \le 335$ || Note that the cost goes up all the time. || A1
+~check The dearest rental is $35$ baht plus $10$ hours at $30$ baht, which is $335$.
 !> $0 \le t \le 10$ with $35 \le C \le 335$ is also accepted.
 = Domain $(0, 10]$, range $(35, 335]$
 ?? 30*10+35==335
 (d) [2] Solve $C(t) = 260$ and explain the answer.
+~plan A cost is given and the time is wanted, so solve for the input.
 >> $30t + 35 = 260$, so $t = 7.5$ || Subtract $35$, then divide by $30$. || A1
->> $260$ baht pays for $7.5$ hours || The input is time in hours. || R1
+~rule Function notation | $C(t) = 260$
+>> $260$ baht pays for $7.5$ hours || Explain the number: the input is time in hours. || R1
 >> [[plot 0 12 0 400 | seg 0,35 10,335 oc | pt 7.5,260 nw (7.5, 260) | xl hours t | yl cost (baht)]]
+~check After the $35$ baht charge, $225$ baht remain, and $225 \div 30 = 7.5$.
 = $t = 7.5$; $260$ baht pays for $7.5$ hours
 ?? 30*7.5+35==260

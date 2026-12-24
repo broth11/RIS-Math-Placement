@@ -42,6 +42,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | Math 9 Accelerated Unit 4 on the site (folder m8a-unit4), systems | 45 | All finished, every picture read. New names for substitution, adding and scaling equations, number of solutions, systems of inequalities and speed. No question or answer changed. |
 | 2026-12-24 | Math 9 Accelerated Unit 5 on the site (folder m8a-unit5), functions and sequences | 78 | All finished, every picture read. New names for domain and range, discrete or continuous, function notation, shifting a graph and arithmetic sequences. No question or answer changed. |
 | 2026-12-24 | Math 10 Regular Unit 1 on the site (folder m9r-unit1), equations, inequalities and absolute value | 150 | All finished, every picture read. New names for solutions of an equation, cancelled variables, the LCD, unit conversion, consecutive numbers, percents, interval notation, compound and absolute value inequalities. One multiple choice question had two right options and was corrected. |
+| 2026-12-24 | Math 10 Regular Unit 2 on the site (folder m9r-unit2), functions, lines, midpoint and distance, absolute value graphs | 142 | All finished, every picture read. New names for midpoint, distance, standard form, vertical and horizontal lines, absolute value graphs, points on a circle, parallelogram and rectangle tests, points on one line and steepness. No question or answer changed. |
 
 ## Corrections to questions or answers
 

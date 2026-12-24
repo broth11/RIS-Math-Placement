@@ -182,7 +182,7 @@ Solve each equation. Say if there is no solution or if every real number is a so
 = $x = 10$
 ?? solve(3*(2*x-5)-4*(x+1)-1,x)==[10]
 (b) [3] $2(3x + 4) - x = 5(x - 1)$
-~plan Open the brackets and tidy each side. Then compare the number of $x$'s on the left and on the right.
+~plan Open the brackets and tidy each side. Then compare how many $x$ are on the left and on the right.
 >> $6x + 8 - x = 5x - 5$ || Expand both brackets. || M1
 ~rule Distributive property | $2$ multiplies $3x + 4$, and $5$ multiplies $x - 1$
 >> $5x + 8 = 5x - 5$, so $8 = -5$ || Combine $6x - x$, then subtract $5x$ from both sides. || A1
