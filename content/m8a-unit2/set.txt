@@ -9,13 +9,19 @@
 @@frq 2 | On-level | Fraction coordinates
 A line passes through $\left(-\dfrac32, 1\right)$ and $\left(\dfrac12, -2\right)$.
 (a) [2] Find its slope.
->> $m = \dfrac{-2 - 1}{\dfrac12 - \left(-\dfrac32\right)}$ || Substitute both points into the slope formula. || M1
->> $m = -\dfrac32$ || The top is $-3$ and the bottom is $2$. || A1
+~plan Slope is the change in $y$ divided by the change in $x$. Watch the two negatives.
+>> Slope $= \dfrac{-2 - 1}{\dfrac12 - \left(-\dfrac32\right)}$ || Substitute both points. || M1
+~rule Slope | from $(-\tfrac32, 1)$ to $(\tfrac12, -2)$
+>> Slope $= -\dfrac32$ || The top is $-3$ and the bottom is $2$. || A1
+~check The line goes down $3$ while going right $2$.
 = $-\dfrac32$
 ?? R(-3,2)==(-2-1)/(R(1,2)+R(3,2))
 (b) [2] The point $(k, -5)$ is also on the line. Find $k$.
+~plan The new point is on the same line, so it gives the same slope.
 >> $\dfrac{-5 - (-2)}{k - \dfrac12} = -\dfrac32$ || Use the slope from $\left(\dfrac12, -2\right)$. || M1
+~rule Slope | from $(\tfrac12, -2)$ to $(k, -5)$
 >> $k = \dfrac52$ || $-3 = -\dfrac32 \left(k - \dfrac12\right)$ gives $k - \dfrac12 = 2$. || A1
+~check Another step of $2$ right and $3$ down lands on $(2.5, -5)$.
 = $k = \dfrac52$
 ?? R(-3,1)/(R(5,2)-R(1,2))==R(-3,2)
 @@shared 3 | a-si-f
@@ -23,59 +29,92 @@ A line passes through $\left(-\dfrac32, 1\right)$ and $\left(\dfrac12, -2\right)
 @@frq 5 | On-level | Two points
 A line passes through $(-4, 5)$ and $(8, -4)$.
 (a) [3] Write its equation in slope-intercept form.
->> $m = \dfrac{-4 - 5}{8 - (-4)} = -\dfrac34$ || Use the slope formula. || M1
+~plan Find the slope first. Then one point gives the intercept.
+>> Slope $= \dfrac{-4 - 5}{8 - (-4)} = -\dfrac34$ || Use the two points. || M1
+~rule Slope | from $(-4, 5)$ to $(8, -4)$
 >> $5 = -\dfrac34 (-4) + b$ || Substitute one point into $y = mx + b$. || M1
+~rule Slope-intercept form | $x = -4$ and $y = 5$
 >> $y = -\dfrac34 x + 2$ || Solve for $b = 2$. || A1
+~check The second point fits: $-6 + 2 = -4$.
 = $y = -\dfrac34 x + 2$
 ?? -R(3,4)*8+2==-4
 (b) [1] Find the $x$-intercept.
+~plan The $x$-intercept is where the height is zero.
 >> $x = \dfrac83$ || Solve $0 = -\dfrac34 x + 2$. || A1
+~rule Intercepts | on the $x$-axis
+~check Three quarters of $\tfrac83$ is $2$, which cancels the $+2$.
 = $\left(\dfrac83, 0\right)$
 ?? -R(3,4)*R(8,3)+2==0
 @@shared 6 | a-ps-f
 @@frq 7 | On-level | Perpendicular
 Line $L$ is $3x + 4y = 8$.
 (a) [1] Write the slope of a line perpendicular to $L$.
+~plan Read the slope of $L$, then flip it and change its sign.
 >> $L$ is $y = -\dfrac34 x + 2$, so the slope is $\dfrac43$ || Rearrange, then take the negative reciprocal. || A1
+~rule Perpendicular lines | $m_1 = -\tfrac34$
+~check Multiplying $-\tfrac34$ by $\tfrac43$ gives $-1$.
 = $\dfrac43$
 ?? R(-3,4)*R(4,3)==-1
 (b) [3] Find the equation of the line perpendicular to $L$ through $(6, -1)$.
+~plan A slope from (a) and a point are ready for point-slope form.
 >> $y + 1 = \dfrac43 (x - 6)$ || Substitute into point-slope form. || M1
+~rule Point-slope form | $x_1 = 6$, $y_1 = -1$
 >> $y + 1 = \dfrac43 x - 8$ || Multiply out the bracket. || M1
+~rule Distributive property | $\tfrac43$ multiplies $x$ and $-6$
 >> $y = \dfrac43 x - 9$ || Subtract $1$ from both sides. || A1
+~check At $x = 6$ the line is at $8 - 9$, which is $-1$.
 = $y = \dfrac43 x - 9$
 ?? R(4,3)*6-9==-1
 @@frq 7,5 | Multistage | A parallel line
 Line $M$ is parallel to $2x - 3y = 9$ and passes through $(-2, 4)$.
 (a) [2] Find the slope of $M$.
+~plan Parallel lines share a slope, so find the slope of the given line.
 >> $2x - 3y = 9$ gives $y = \dfrac23 x - 3$ || Solve for $y$. || M1
+~rule Slope-intercept form | the number beside $x$ is the slope
 >> slope $\dfrac23$ || Parallel lines have equal slopes. || A1
+~rule Parallel lines | $m_1 = \tfrac23$
+~check Raising $x$ by $3$ in $2x - 3y = 9$ raises $y$ by $2$.
 = $\dfrac23$
 ?? R(2,3)*3-3==-1
 (b) [2] Write the equation of $M$ in slope-intercept form.
+~plan Use the slope from (a) with the point $M$ passes through.
 >> $y - 4 = \dfrac23 (x + 2)$ || Use point-slope form. || M1
+~rule Point-slope form | $x_1 = -2$, $y_1 = 4$
 >> $y = \dfrac23 x + \dfrac{16}{3}$ || Multiply out and add $4$. || A1
+~check At $x = -2$ this gives $-\tfrac43 + \tfrac{16}{3} = 4$.
 = $y = \dfrac23 x + \dfrac{16}{3}$
 ?? R(2,3)*-2+R(16,3)==4
 (c) [2] Find where $M$ crosses the axes.
+~plan Set each coordinate to zero in turn, using the equation from (b).
 >> $\left(0, \dfrac{16}{3}\right)$ || Put $x = 0$. || A1
+~rule Intercepts | first the $y$-axis
 >> $(-8, 0)$ || Put $y = 0$: $0 = \dfrac23 x + \dfrac{16}{3}$. || A1
+~check The rise between them is $\tfrac{16}{3}$ over a run of $8$, a slope of $\tfrac23$.
 = $\left(0, \dfrac{16}{3}\right)$ and $(-8, 0)$
 ?? R(2,3)*-8+R(16,3)==0
 @@frq 4,7 | Multistage | A line with a letter
 The line $kx + 3y = 12$ has a number $k$ that can change.
 (a) [2] Write its slope and $y$-intercept.
+~plan Solve for $y$ to see the slope and the intercept.
 >> $3y = -kx + 12$ || Subtract $kx$ from both sides. || M1
 >> slope $-\dfrac k3$, $y$-intercept $4$ || Divide by $3$. || A1
+~rule Slope-intercept form | $y = -\tfrac{k}{3}x + 4$
+~check Setting $x = 0$ in the first equation also gives $y = 4$.
 = slope $-\dfrac{k}{3}$, intercept $4$
 ?? solve(k*x+3*n-12, n)==[4-k*x/3]
 (b) [2] Find $k$ so that the line is parallel to $y = 2x$.
->> $-\dfrac k3 = 2$ || Parallel lines have equal slopes. || M1
+~plan Parallel means equal slopes. The line $y = 2x$ has slope $2$.
+>> $-\dfrac k3 = 2$ || Set the two slopes equal. || M1
+~rule Parallel lines | $m_1 = 2$
 >> $k = -6$ || Multiply by $-3$. || A1
+~check The line becomes $-6x + 3y = 12$, which is $y = 2x + 4$.
 = $k = -6$
 ?? -R(-6,3)==2
 (c) [2] Find $k$ so that the line is perpendicular to $y = 2x$.
+~plan Perpendicular slopes are negative reciprocals, and the other slope is $2$.
 >> $-\dfrac k3 = -\dfrac12$ || The slopes must multiply to $-1$. || M1
+~rule Perpendicular lines | $m_1 = 2$
 >> $k = \dfrac32$ || Multiply by $-3$. || A1
+~check With $k = 1.5$ the slope is $-\tfrac12$, and $-\tfrac12 \times 2 = -1$.
 = $k = \dfrac32$
 ?? -R(3,2)/3*2==-1

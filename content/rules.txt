@@ -193,3 +193,7 @@ Absolute value equation | $|A| = k$ with $k > 0$ gives $A = k$ or $A = -k$, for 
 Distance on a number line | $|x - c|$ is the distance from $x$ to $c$ | Subtracting gives the gap between the two points, and the bars drop its direction.
 Midpoint on a number line | $\text{midpoint} = \dfrac{p + q}{2}$ | The point halfway between two numbers is their average.
 Cylinder surface area | $S = 2\pi r^2 + 2\pi r h$ | Two circles make the ends, and the curved side unrolls to a rectangle $2\pi r$ wide.
+
+# Points on lines
+Point on a line | a point is on a line when its coordinates make the equation true | The line is the picture of every pair $(x, y)$ that satisfies the equation.
+Intercepts | on the $x$-axis $y = 0$, and on the $y$-axis $x = 0$ | Every point on an axis has no distance from that axis.

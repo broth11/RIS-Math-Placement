@@ -1195,7 +1195,8 @@ window.UNITS.t4={
            "if $\\sin\\theta = k$, then $\\theta = \\sin^{-1}k$, and the same for $\\cos$ and $\\tan$",
            ""
           ]
-         ]
+         ],
+         "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size.\nThe inverse runs the ratio backwards: it takes the ratio of the sides and gives the acute angle that has it."
         },
         {
          "k": "$\\tan 62.2^\\circ$ and $\\dfrac{4.6}{2.42}$ are both about $1.90$, so $d$ and $\\theta$ agree."
@@ -1559,8 +1560,7 @@ window.UNITS.t4={
            "$A = \\dfrac12 bh$",
            "$b = 8$, and the height is $5.506$"
           ]
-         ],
-         "y": "A triangle is half of a rectangle with the same base and height."
+         ]
         },
         {
          "w": "$110$ cm$^2$",
@@ -3163,7 +3163,8 @@ window.UNITS.t4={
            "$\\tan\\theta = \\dfrac{\\text{opposite}}{\\text{adjacent}}$",
            "opposite $12$, adjacent $7.07$"
           ]
-         ]
+         ],
+         "y": "Tangent measures the steepness of a line at angle $\\theta$: rise over run. Every right triangle with that angle has the same steepness."
         },
         {
          "w": "$\\theta = 59.5^\\circ$",

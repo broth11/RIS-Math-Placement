@@ -4,24 +4,33 @@ Draw and read the graph of a linear equation, including with fractions.
 @@mcq Key idea
 Which point is on the line $y = -\dfrac{3}{4}x + 2$?
 * $(8, -4)$ :: $-\tfrac34(8) + 2 = -4$.
-- $(4, 1)$ :: $-\tfrac34(4) + 2 = -1$.
-- $(-4, -1)$ :: $-\tfrac34(-4) + 2 = 5$.
-- $(2, 1)$ :: $-\tfrac34(2) + 2 = \tfrac12$.
+- $(4, 1)$ :: $-\tfrac34(4) + 2 = -1$. ::: Lost the minus sign on the $y$-value.
+- $(-4, -1)$ :: $-\tfrac34(-4) + 2 = 5$. ::: Kept the slope term negative although $x$ is negative too.
+- $(2, 1)$ :: $-\tfrac34(2) + 2 = \tfrac12$. ::: Picked a nearby point without substituting.
+~plan A point is on the line only if its two numbers fit the equation, so substitute each $x$ and compare $y$.
 >> [[plot -3 10 -6 5 | grid | line -0.75,2 | pt 8,-4 ne (8, −4) | pt 0,2 ne (0, 2)]] || From (0, 2), go 8 right and 6 down.
 >> $y = -\dfrac34(8) + 2 = -4$ || Substitute $x = 8$.
+~rule Point on a line | $x = 8$ and $y = -4$
+~check From $(0, 2)$, a run of $8$ at slope $-\tfrac34$ drops $6$, ending at $-4$.
 ?? -R(3,4)*8+2==-4
 @@frq Advanced | Fraction coefficients
 The line is $y = \dfrac12 x - \dfrac34$.
 (a) [2] Find $y$ when $x = -\dfrac32$.
+~plan The value of $x$ is given, so put it in and work with the fractions.
 >> $y = \dfrac12 \times \left(-\dfrac32\right) - \dfrac34$ || Substitute the value of $x$. || M1
 >> $y = -\dfrac32$ || Add $-\tfrac34$ and $-\tfrac34$. || A1
+~skip rule: this substitutes into the equation
+~check The line meets the $y$-axis at $-\tfrac34$ and is $\tfrac34$ lower again here.
 = $y = -\dfrac32$
 ?? R(1,2)*R(-3,2)-R(3,4)==R(-3,2)
 (b) [3] Find where the line crosses each axis.
+~plan On each axis one coordinate is zero. Use that to find the other one.
 >> $x = 0$ gives $y = -\dfrac34$ || Set $x = 0$. || A1
+~rule Intercepts | first the $y$-axis
 >> $0 = \dfrac12 x - \dfrac34$ || Set $y = 0$. || M1
 >> $x = \dfrac32$ || Add $\tfrac34$, then multiply by $2$. || A1
 >> [[plot -2 4 -2 2.5 | line 0.5,-0.75 | pt 0,-0.75 se (0, −¾) | pt 1.5,0 nw (1½, 0)]]
+~check Going from the first point to the second rises $\tfrac34$ over $\tfrac32$, a slope of $\tfrac12$.
 = $(0, -\tfrac34)$ and $(\tfrac32, 0)$
 ?? R(1,2)*R(3,2)-R(3,4)==0
 
@@ -31,24 +40,33 @@ Find and use slope, including with fractions and unknown coordinates.
 @@mcq Key idea
 What is the slope of the line through $\left(\dfrac12, 1\right)$ and $\left(\dfrac52, -2\right)$?
 * $-\dfrac32$ :: $\dfrac{-2 - 1}{2} = -\dfrac32$.
-- $-\dfrac23$ :: This is run over rise.
-- $\dfrac32$ :: The change in $y$ is negative.
-- $-6$ :: The run is $2$, not $\tfrac12$.
+- $-\dfrac23$ :: This is run over rise. ::: Divided the run by the rise.
+- $\dfrac32$ :: The change in $y$ is negative. ::: Lost the minus sign of the fall.
+- $-6$ :: The run is $2$, not $\tfrac12$. ::: Used $\tfrac12$ as the run instead of $2$.
+~plan Slope is rise over run. Subtract the two points in the same order for both.
 >> [[plot -1 5 -4 3 | line -1.5,1.75 | slope 0.5,1 2.5,-2 | pt 0.5,1 w | pt 2.5,-2 e]] || The run is 2 and the line falls 3.
->> $m = \dfrac{-2 - 1}{\frac52 - \frac12} = \dfrac{-3}{2}$ || Subtract in the same order.
+>> Slope $= \dfrac{-2 - 1}{\frac52 - \frac12} = -\dfrac32$ || Subtract in the same order, top and bottom.
+~rule Slope | from $(\tfrac12, 1)$ to $(\tfrac52, -2)$
+~check The graph falls from left to right, so a negative slope fits.
 ?? (-2-1)/(R(5,2)-R(1,2))==R(-3,2)
 @@frq Advanced | Collinear points
 The points $(-2, 7)$, $(1, k)$ and $(4, -5)$ are on one line.
 (a) [3] Find $k$.
->> $m = \dfrac{-5 - 7}{4 - (-2)} = -2$ || Find the slope from the two known points. || M1
+~plan Two points are complete, so they give the slope. The same slope must reach the middle point.
+>> Slope $= \dfrac{-5 - 7}{4 - (-2)} = -2$ || Find the slope from the two known points. || M1
+~rule Slope | from $(-2, 7)$ to $(4, -5)$
 >> $\dfrac{k - 7}{1 - (-2)} = -2$ || The same slope joins $(-2, 7)$ and $(1, k)$. || M1
 >> $k = 1$ || Multiply by $3$ and add $7$. || A1
 >> [[plot -5 7 -8 10 | line -2,3 | pt -2,7 e (−2, 7) | pt 1,1 e (1, k) | pt 4,-5 e (4, −5)]]
+~check From $(1, 1)$ to $(4, -5)$ the line drops $6$ over $3$, again slope $-2$.
 = $k = 1$
 ?? (1-7)/(1+2)==-2 and (-5-7)/(4+2)==-2
 (b) [2] A line has slope $\dfrac{2}{3}$. If $x$ increases by $7.5$, how much does $y$ change?
->> $\Delta y = \dfrac23 \times 7.5$ || Multiply the slope by the change in $x$. || M1
+~plan Slope is the change in $y$ for each $1$ unit of $x$, so scale it up.
+>> $\Delta y = \dfrac23 \times 7.5$ || Multiply the slope by the change in $x$, where $\Delta$ means "change in". || M1
+~rule Slope | rearranged to give the change in $y$
 >> $\Delta y = 5$ || Work out the product. || A1
+~check Dividing $5$ by $7.5$ gives back $\tfrac23$.
 = Increases by $5$
 ?? near(2/3*7.5, 5)
 
@@ -58,23 +76,33 @@ Read and graph $y = mx + b$, rearranging when needed.
 @@mcq Common mistake
 A student says the slope of $3y = -2x + 9$ is $-2$. What is wrong?
 * Divide by $3$ first: the slope is $-\dfrac23$ :: The form is $y = mx + b$ with $y$ alone.
-- The slope is $9$ :: $9$ is part of the intercept.
-- The slope is $\dfrac32$ :: This is the wrong way round.
-- Nothing is wrong :: $y$ must have coefficient $1$.
+- The slope is $9$ :: $9$ is part of the intercept. ::: Read the constant as the slope.
+- The slope is $\dfrac32$ :: This is the wrong way round. ::: Turned the slope upside down and changed its sign.
+- Nothing is wrong :: $y$ must have coefficient $1$. ::: Read the number beside $x$ before $y$ was alone.
+~plan The slope can only be read once $y$ stands alone.
 >> $y = -\dfrac23 x + 3$ || Divide every term by $3$.
+~rule Slope-intercept form | slope $-\tfrac23$ and intercept $3$
+~check At $x = 3$ this gives $y = 1$, and $3(1) = -6 + 9$.
 ?? solve(3*y+2*x-9,y)==[-R(2,3)*x+3]
 @@frq Advanced | Rearrange and graph
 For $4x - 3y = 12$:
 (a) [2] Write it in slope-intercept form.
+~plan Move the $x$ term across, then divide so that $y$ has coefficient $1$.
 >> $-3y = -4x + 12$ || Subtract $4x$ from both sides. || M1
->> $y = \dfrac43 x - 4$ || Divide every term by $-3$. || A1
+>> $y = \dfrac43 x - 4$ || Divide every term by $-3$, which changes each sign. || A1
+~rule Slope-intercept form | slope $\tfrac43$ and intercept $-4$
+~check The point $(3, 0)$ fits both forms.
 = $y = \dfrac43 x - 4$
 ?? 4*3-3*(R(4,3)*3-4)==12
 (b) [3] Find the area of the triangle that the line makes with the axes.
+~plan The two axis crossings and the origin are the corners of a right triangle.
 >> Intercepts $(3, 0)$ and $(0, -4)$ || Set $y = 0$, then $x = 0$. || M1
+~rule Intercepts | used for both axes
 >> $\dfrac12 \times 3 \times 4$ || Use lengths, which are positive. || M1
+~rule Area of a triangle | base $3$ and height $4$
 >> $6$ || Multiply. || A1
 >> [[plot -3 6 -5 2.5 | grid | tri 0,0 3,0 0,-4 | line 1.3333,-4 | pt 3,0 nw (3, 0) | pt 0,-4 se (0, −4)]]
+~check The triangle is half of a $3$ by $4$ rectangle.
 = $6$ square units
 ?? R(1,2)*3*4==6
 
@@ -84,23 +112,32 @@ Use intercepts to graph lines written as $Ax + By = C$.
 @@mcq Key idea
 What is the $y$-intercept of $\dfrac{x}{4} + \dfrac{y}{6} = 1$?
 * $(0, 6)$ :: When $x = 0$, $\tfrac{y}{6} = 1$.
-- $(0, 4)$ :: $4$ belongs to the $x$-intercept.
-- $(0, 1)$ :: Multiply by $6$.
-- $(6, 0)$ :: This has $y = 0$.
+- $(0, 4)$ :: $4$ belongs to the $x$-intercept. ::: Took the number under $x$.
+- $(0, 1)$ :: Multiply by $6$. ::: Stopped at $1$ without multiplying by $6$.
+- $(6, 0)$ :: This has $y = 0$. ::: Swapped the coordinates, which puts the point on the $x$-axis.
+~plan A $y$-intercept has $x = 0$, so the first fraction disappears.
 >> [[plot -2 8 -1 7 | grid | line -1.5,6 | pt 0,6 ne (0, 6) | pt 4,0 ne (4, 0)]]
 >> $\dfrac{y}{6} = 1$, so $y = 6$ || Set $x = 0$.
+~rule Intercepts | on the $y$-axis
+~check At $(0, 6)$ the left side is $0 + 1$.
 ?? 0+R(6,6)==1
 @@frq Advanced | Decimals and a parameter
 (a) [3] For $0.5x - 0.2y = 3$, find both intercepts.
+~plan Make one variable zero at a time and solve for the other.
 >> $y = 0$: $x = 6$ || Divide $3$ by $0.5$. || A1
+~rule Intercepts | first the $x$-axis
 >> $x = 0$: $-0.2y = 3$ || Set $x = 0$. || M1
 >> $y = -15$ || Divide by $-0.2$. || A1
 >> [[plot -3 9 -18 3 | line 2.5,-15 | pt 6,0 nw (6, 0) | pt 0,-15 se (0, −15)]]
+~check Half of $6$ is $3$, and $-0.2$ times $-15$ is also $3$.
 = $(6, 0)$ and $(0, -15)$
 ?? near(0.5*6,3) and near(-0.2*(-15),3)
 (b) [2] The line $kx + 4y = 20$ has $x$-intercept $(8, 0)$. Find $k$.
+~plan A point on the line makes the equation true, so put it in and solve for $k$.
 >> $8k = 20$ || Substitute $(8, 0)$. || M1
+~rule Point on a line | $x = 8$ and $y = 0$
 >> $k = \dfrac52$ || Divide by $8$. || A1
+~check With $k = 2.5$, the term $2.5 \times 8$ is exactly $20$.
 = $k = 2.5$
 ?? R(5,2)*8==20
 
@@ -110,11 +147,14 @@ Write equations of lines and use them in real situations.
 @@mcq Key idea
 Which line passes through $(3, 1)$ and $(-1, 3)$?
 * $y = -\dfrac12 x + \dfrac52$ :: Slope $-\tfrac12$ and $b = \tfrac52$.
-- $y = -2x + 7$ :: This is the wrong way round for the slope.
-- $y = \dfrac12 x - \dfrac12$ :: The slope is negative.
-- $y = -\dfrac12 x + 1$ :: $(3, 1)$ does not fit.
+- $y = -2x + 7$ :: This is the wrong way round for the slope. ::: Divided the change in $x$ by the change in $y$.
+- $y = \dfrac12 x - \dfrac12$ :: The slope is negative. ::: Lost the negative sign of the slope.
+- $y = -\dfrac12 x + 1$ :: $(3, 1)$ does not fit. ::: Found the slope but never used a point for the intercept.
+~plan Find the slope from the two points, then let one point fix the intercept.
 >> [[plot -4 7 -2 5 | grid | line -0.5,2.5 | pt 3,1 ne (3, 1) | pt -1,3 sw (−1, 3)]]
->> $m = \dfrac{3 - 1}{-1 - 3} = -\dfrac12$, $b = \dfrac52$ || Find the slope, then use $(3, 1)$.
+>> Slope $= \dfrac{3 - 1}{-1 - 3} = -\dfrac12$, intercept $= \dfrac52$ || Find the slope, then use $(3, 1)$ in $y = mx + b$.
+~rule Slope-intercept form | $1 = -\tfrac32$ plus the intercept
+~check The other point fits as well: a half plus five halves is $3$.
 ?? -R(1,2)*3+R(5,2)==1 and -R(1,2)*(-1)+R(5,2)==3
 @@frq Advanced | A model from data
 A pool is being drained. It holds $5400$ L after $3$ minutes and $3900$ L after $8$ minutes, at a steady rate.
@@ -122,15 +162,22 @@ A pool is being drained. It holds $5400$ L after $3$ minutes and $3900$ L after 
 [[plot 0 24 0 7000 | dots 3,5400 8,3900 | xl time (minutes) | yl volume (L)]]
 
 (a) [3] Write $V$ as a function of $t$.
->> $m = \dfrac{3900 - 5400}{8 - 3} = -300$ || Find the rate of change. || M1
->> $5400 = -300(3) + b$, so $b = 6300$ || Substitute a point. || M1
+~plan A steady rate means a straight line. The two readings give its slope and then its starting value.
+>> Rate $= \dfrac{3900 - 5400}{8 - 3} = -300$ || Find the change in volume each minute. || M1
+~rule Slope | the points $(3, 5400)$ and $(8, 3900)$
+>> $5400 = -300(3) + 6300$ || Substitute a point to find the starting volume. || M1
+~rule Slope-intercept form | slope $-300$ and intercept $6300$
 >> $V = -300t + 6300$ || Write the function. || A1
+~check The second reading fits too: $6300 - 2400 = 3900$.
 = $V = 6300 - 300t$
 ?? 6300-300*8==3900
 (b) [2] When is the pool empty?
+~plan An empty pool has volume zero, so solve for the time.
 >> $0 = 6300 - 300t$ || Set $V = 0$. || M1
 >> $t = 21$ minutes || Divide $6300$ by $300$. || A1
 >> [[plot 0 24 0 7000 | fn 6300-300x ; 0 21 | pt 3,5400 ne (3, 5400) | pt 8,3900 ne (8, 3900) | pt 21,0 ne (21, 0) | xl time (minutes) | yl volume (L)]]
+~skip rule: these steps undo operations
+~check Draining $300$ L for $21$ minutes removes all $6300$ L.
 = $21$ minutes
 ?? 6300-300*21==0
 
@@ -140,22 +187,32 @@ Write a line from any point and a slope.
 @@mcq Key idea
 Which equation is the line with slope $-\dfrac35$ through $(10, -1)$?
 * $y + 1 = -\dfrac35 (x - 10)$ :: Substitute the point with care for signs.
-- $y - 1 = -\dfrac35 (x - 10)$ :: $y - (-1) = y + 1$.
-- $y + 1 = -\dfrac35 (x + 10)$ :: $x - 10$ is needed.
-- $y - 10 = -\dfrac35 (x + 1)$ :: The coordinates are swapped.
+- $y - 1 = -\dfrac35 (x - 10)$ :: $y - (-1) = y + 1$. ::: Dropped the sign of the $y$-coordinate.
+- $y + 1 = -\dfrac35 (x + 10)$ :: $x - 10$ is needed. ::: Changed the sign of the $x$-coordinate.
+- $y - 10 = -\dfrac35 (x + 1)$ :: The coordinates are swapped. ::: Put each coordinate in the place of the other.
+~plan A slope and one point go straight into point-slope form, keeping each sign.
 >> [[plot -2 14 -6 6 | grid | line -0.6,5 | pt 10,-1 s (10, −1)]]
 >> $y - (-1) = -\dfrac35 (x - 10)$ || Use $y - y_1 = m(x - x_1)$.
+~rule Point-slope form | $x_1 = 10$, $y_1 = -1$
+~check At $x = 10$ the right side is $0$, so $y = -1$.
 @@frq Advanced | Fraction slope
 A line has slope $-\dfrac{3}{4}$ and passes through $(8, -1)$.
 (a) [2] Write it in point-slope and slope-intercept form.
+~plan Write the form that needs a point first, then expand it.
 >> $y + 1 = -\dfrac34 (x - 8)$ || Substitute the point and slope. || A1
+~rule Point-slope form | $x_1 = 8$, $y_1 = -1$
 >> $y = -\dfrac34 x + 5$ || Multiply out and subtract $1$. || A1
+~rule Distributive property | $-\tfrac34$ multiplies $x$ and $-8$
+~check Three quarters of $8$ is $6$, and $-6 + 5 = -1$.
 = $y = -\dfrac34 x + 5$
 ?? -R(3,4)*8+5==-1
 (b) [2] Find where it crosses the $x$-axis.
+~plan On the $x$-axis the height is zero.
 >> $0 = -\dfrac34 x + 5$ || Set $y = 0$. || M1
+~rule Intercepts | on the $x$-axis
 >> $x = \dfrac{20}{3}$ || Multiply by $4$ and divide by $3$. || A1
 >> [[plot -2 10 -3 6 | grid | line -0.75,5 | pt 8,-1 ne (8, −1) | pt 6.667,0 ne (6⅔, 0)]]
+~check The crossing is a little to the left of the point at $x = 8$, as a falling line needs.
 = $\left(\dfrac{20}{3}, 0\right)$
 ?? -R(3,4)*R(20,3)+5==0
 
@@ -165,12 +222,16 @@ Use slopes to tell whether lines are parallel or perpendicular, and write such l
 @@mcq Parameter
 The lines $y = \dfrac{2}{3}x + 1$ and $kx + 2y = 5$ are perpendicular. What is $k$?
 * $k = 3$ :: The second slope is $-\tfrac{k}{2} = -\tfrac32$.
-- $k = -3$ :: Then the second slope is $\tfrac32$.
-- $k = -\dfrac43$ :: That makes the lines parallel.
-- $k = \dfrac43$ :: The product of the slopes must be $-1$.
+- $k = -3$ :: Then the second slope is $\tfrac32$. ::: Took the reciprocal without changing the sign.
+- $k = -\dfrac43$ :: That makes the lines parallel. ::: Matched the slopes, which gives parallel lines.
+- $k = \dfrac43$ :: The product of the slopes must be $-1$. ::: Changed the sign without taking the reciprocal.
+~plan Perpendicular slopes multiply to $-1$. Find the second slope in terms of $k$.
 >> [[plot -6 6 -4.5 4.5 | grid | line 0.6667,1 | dash -1.5,2.5]] || With k = 3 the dashed line meets y = ⅔x + 1 at a right angle.
 >> Slopes $\dfrac23$ and $-\dfrac{k}{2}$ || Rearrange the second line for $y$.
+~rule Slope-intercept form | the second line is $y = -\tfrac{k}{2}x + \tfrac52$
 >> $-\dfrac{k}{2} = -\dfrac32$, so $k = 3$ || Set the slope equal to the negative reciprocal.
+~rule Perpendicular lines | $m_1 = \tfrac23$
+~check The product of $\tfrac23$ and $-\tfrac32$ is $-1$.
 ?? R(2,3)*R(-3,2)==-1
 @@frq Advanced | A rectangle
 Three corners of a shape are $A(0, 0)$, $B(4, 2)$ and $C(2, 6)$.
@@ -178,15 +239,22 @@ Three corners of a shape are $A(0, 0)$, $B(4, 2)$ and $C(2, 6)$.
 [[plot -4 8 -1.5 7.5 | grid | seg 0,0 4,2 | seg 4,2 2,6 | pt 0,0 se A(0, 0) | pt 4,2 e B(4, 2) | pt 2,6 n C(2, 6)]]
 
 (a) [3] Show that $AB$ and $BC$ are perpendicular.
->> Slope $AB = \dfrac{2}{4} = \dfrac12$ || Use the change in $y$ over $x$. || M1
+~plan Find the two slopes, then test their product.
+>> Slope $AB = \dfrac{2}{4} = \dfrac12$ || Use the change in $y$ over the change in $x$. || M1
+~rule Slope | $A(0, 0)$ to $B(4, 2)$
 >> Slope $BC = \dfrac{6 - 2}{2 - 4} = -2$ || Find the second slope. || M1
 >> $\dfrac12 \times (-2) = -1$, so perpendicular || Multiply the slopes and compare with $-1$. || R1
+~rule Perpendicular lines | the slopes are $\tfrac12$ and $-2$
+~check Side $AB$ rises gently and side $BC$ falls steeply, meeting square at $B$.
 = Shown: the product of the slopes is $-1$
 ?? R(1,2)*(-2)==-1
 (b) [3] Find the fourth corner $D$ so that $ABCD$ is a rectangle.
+~plan In a rectangle, side $CD$ copies side $BA$: same length, same direction.
 >> $\vec{BA}$: from $B$ to $A$ is left $4$, down $2$ || Opposite sides match in length and direction. || M1
 >> Move the same way from $C$: $D = (2 - 4, 6 - 2)$ || Apply the step to $C$. || M1
 >> $D = (-2, 4)$ || Work out the coordinates. || A1
 >> [[plot -4 8 -1.5 7.5 | grid | poly 0,0 4,2 2,6 -2,4 | pt 0,0 se A | pt 4,2 e B | pt 2,6 n C | pt -2,4 w D(−2, 4)]]
+~skip rule: this copies one step between two points
+~check Both diagonals, $AC$ and $BD$, have midpoint $(1, 3)$.
 = $(-2, 4)$
 ?? 2-4==-2 and 6-2==4

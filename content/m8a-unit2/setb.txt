@@ -13,13 +13,19 @@ The points in this table all lie on a line with slope $-\dfrac23$.
 | $y$ ¦ $k$ ¦ $4$ |
 
 (a) [2] Find $k$.
+~plan The slope is given, so the two columns of the table make one equation in $k$.
 >> $\dfrac{4 - k}{8 - 2} = -\dfrac23$ || Set the slope between the two points equal to $-\dfrac23$. || M1
->> $k = 8$ || $4 - k = -4$. || A1
+~rule Slope | the columns $(2, k)$ and $(8, 4)$
+>> $k = 8$ || Multiply by $6$ to get $4 - k = -4$. || A1
+~check From $8$ down to $4$ over a run of $6$ gives $-\tfrac46$.
 = $k = 8$
 ?? R(4-8,6)==R(-2,3)
 (b) [2] Find the value of $y$ when $x = 14$.
+~plan Move along the line from the known point at $x = 8$.
 >> From $x = 8$ to $14$ is $6$ units, so $y$ changes by $-\dfrac23 \times 6 = -4$ || Multiply the slope by the change in $x$. || M1
->> $y = 0$ || $4 - 4 = 0$. || A1
+~rule Slope | used to find a change in $y$
+>> $y = 0$ || Take $4$ away from $4$. || A1
+~check Starting from $(2, 8)$, a run of $12$ drops $8$, also reaching $0$.
 = $y = 0$
 ?? 4+R(-2,3)*6==0
 @@shared 3 | b-si-f
@@ -27,13 +33,20 @@ The points in this table all lie on a line with slope $-\dfrac23$.
 @@frq 5 | On-level | A draining tank
 A tank contains $55$ liters of water after $4$ minutes and $40$ liters after $10$ minutes. The water drains at a constant rate.
 (a) [3] Write an equation for the volume $y$ liters after $x$ minutes.
->> $m = \dfrac{40 - 55}{10 - 4} = -\dfrac52$ || Find the change in volume each minute. || M1
->> $55 = -\dfrac52 (4) + b$ || Substitute one point into $y = mx + b$. || M1
+~plan A constant rate means a straight line, so find its slope and then its starting value.
+>> Slope $= \dfrac{40 - 55}{10 - 4} = -\dfrac52$ || Find the change in volume each minute. || M1
+~rule Slope | the points $(4, 55)$ and $(10, 40)$
+>> $55 = -\dfrac52 (4) + b$ || Substitute one point into $y = mx + b$, where $b$ is the starting volume. || M1
+~rule Slope-intercept form | $x = 4$ and $y = 55$
 >> $y = -\dfrac52 x + 65$ || Solve for $b = 65$. || A1
+~check After $10$ minutes the tank has lost $25$ of its $65$ liters.
 = $y = -\dfrac52 x + 65$
 ?? -R(5,2)*10+65==40
 (b) [1] When is the tank empty?
+~plan Empty means the volume is zero.
 >> $x = 26$ minutes || Solve $0 = -\dfrac52 x + 65$. || A1
+~skip rule: this undoes two operations
+~check Losing $2.5$ liters for $26$ minutes is $65$ liters.
 = $26$ minutes
 ?? -R(5,2)*26+65==0
 @@shared 6 | b-ps-f
@@ -43,46 +56,72 @@ A shape has corners $A(0, 0)$, $B(4, 2)$, $C(3, 4)$ and $D(-1, 2)$.
 [[plot -3 6 -1 6 | grid | seg 0,0 4,2 cc | seg 4,2 3,4 cc | seg 3,4 -1,2 cc | seg -1,2 0,0 cc | pt 0,0 s A | pt 4,2 e B | pt 3,4 n C | pt -1,2 w D]]
 
 (a) [2] Find the slopes of all four sides.
->> $AB = \dfrac12$, $DC = \dfrac12$ || Use the slope formula on each side. || A1
->> $BC = -2$, $AD = -2$ || Use the slope formula on each side. || A1
+~plan Find the rise over run for every side, going round the shape.
+>> $AB = \dfrac12$, $DC = \dfrac12$ || Use the slope formula on one pair of opposite sides. || A1
+~rule Slope | $AB$ rises $2$ over $4$, and so does $DC$
+>> $BC = -2$, $AD = -2$ || Do the same for the other pair. || A1
+~rule Slope | $BC$ rises $2$ while moving $1$ left
+~check Each pair of opposite sides looks parallel in the figure.
 = $\dfrac12, -2, \dfrac12, -2$
 ?? R(2,4)==R(1,2) and R(2,-1)==-2
 (b) [2] Decide whether $ABCD$ is a rectangle. Explain.
+~plan A rectangle needs right angles, which show up as slopes that multiply to $-1$.
 >> Opposite sides are parallel, and $\dfrac12 \times (-2) = -1$ || Compare the slopes of neighboring sides. || M1
+~rule Perpendicular lines | $m_1 = \tfrac12$ and $m_2 = -2$
 >> Yes, it is a rectangle || All its corners are right angles. || R1
+~check Both diagonals run a length of $5$, as they must in a rectangle.
 = Yes
 ?? R(1,2)*-2==-1
 @@frq 6,5 | Multistage | Height and temperature
 Water boils at $99^\circ$C at a height of $300$ m and at $95^\circ$C at $1500$ m. The boiling temperature $T$ falls at a constant rate as the height $h$ increases.
 (a) [2] Write an equation for $T$ in terms of $h$.
->> $m = \dfrac{95 - 99}{1500 - 300} = -\dfrac{1}{300}$ || Find the change in temperature per meter. || M1
->> $T = -\dfrac{h}{300} + 100$ || Substitute $(300, 99)$ into $T = mh + b$ to find $b = 100$. || A1
+~plan The two readings are points $(h, T)$. Find the slope, then the value at height zero.
+>> Slope $= \dfrac{95 - 99}{1500 - 300} = -\dfrac{1}{300}$ || Find the change in temperature per meter. || M1
+~rule Slope | the points $(300, 99)$ and $(1500, 95)$
+>> $T = -\dfrac{h}{300} + 100$ || Substitute $(300, 99)$ to find the value $100$ at height $0$. || A1
+~rule Slope-intercept form | $T$ in place of $y$, and $h$ in place of $x$
+~check At $1500$ m this gives $100 - 5 = 95$.
 = $T = 100 - \dfrac{h}{300}$
 ?? 100-R(1500,300)==95
 (b) [2] Find the boiling temperature at $2400$ m.
+~plan Put the height into the equation from (a).
 >> $T = 100 - \dfrac{2400}{300}$ || Substitute $h = 2400$. || M1
 >> $T = 92^\circ$C || Work out the value. || A1
+~skip rule: this substitutes into the equation from (a)
+~check Another $900$ m above $1500$ m lowers the boiling point by $3$ degrees.
 = $92^\circ$C
 ?? 100-8==92
 (c) [2] At what height does water boil at $90^\circ$C?
+~plan Now the temperature is known and the height is not.
 >> $90 = 100 - \dfrac{h}{300}$ || Set $T = 90$. || M1
 >> $h = 3000$ m || Multiply $10$ by $300$. || A1
+~skip rule: these steps undo operations
+~check A drop of $10$ degrees needs ten lots of $300$ m.
 = $3000$ m
 ?? 100-R(3000,300)==90
 @@frq 1,2 | Multistage | Three points
 The points $(1, 2)$, $(4, 8)$ and $(7, k)$ lie on one line.
 (a) [2] Find the slope of the line.
->> $m = \dfrac{8 - 2}{4 - 1}$ || Use the first two points. || M1
->> $m = 2$ || Work out the value. || A1
+~plan Any two points on a line give its slope.
+>> Slope $= \dfrac{8 - 2}{4 - 1}$ || Use the first two points. || M1
+~rule Slope | the points $(1, 2)$ and $(4, 8)$
+>> Slope $= 2$ || Work out the value. || A1
+~check A run of $3$ gives a rise of $6$, twice as much.
 = $2$
 ?? R(6,3)==2
 (b) [2] Find $k$.
+~plan The third point must continue with the same slope.
 >> From $x = 4$ to $7$ is $3$ units, so $y$ rises by $6$ || Multiply the slope by the change in $x$. || M1
+~rule Slope | equal to $2$ all along the line
 >> $k = 14$ || Add $6$ to $8$. || A1
+~check From $(1, 2)$ to $(7, 14)$ the rise is $12$ over $6$.
 = $k = 14$
 ?? 8+2*3==14
 (c) [2] Is $(-2, -4)$ also on this line? Explain.
+~plan Find the equation of the line, then test the point in it.
 >> $y = 2x$, and $2(-2) = -4$ || Use the line through $(1, 2)$ with slope $2$, which passes through the origin. || M1
+~rule Point on a line | $x = -2$ and $y = -4$
 >> Yes || The point makes the equation true. || R1
+~check From $(-2, -4)$ to $(1, 2)$ the slope is again $6$ over $3$.
 = Yes
 ?? 2*-2==-4

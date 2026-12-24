@@ -1844,7 +1844,8 @@ window.UNITS.t3={
            "a denominator can never be $0$",
            ""
           ]
-         ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
          "w": "$y = 1$",
@@ -3294,8 +3295,7 @@ window.UNITS.t3={
          "a denominator can never be $0$",
          ""
         ]
-       ],
-       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+       ]
       },
       {
        "k": "At $x = -1$: the bottom is $1 - 1 = 0$."
@@ -3450,7 +3450,8 @@ window.UNITS.t3={
            "$a(b \\pm c) = ab \\pm ac$",
            "$a = 3x$"
           ]
-         ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$\\dfrac{x(x + 6)}{9(x + 3)}$",
