@@ -25,12 +25,39 @@ window.UNITS.u2={
      "t": "Write $4x - 7x^3 + 2$ in standard form. Then give its degree, leading coefficient and constant term.",
      "sol": [
       {
+       "p": "Rearrange before reading anything off. With the highest power in front, the degree and the leading coefficient are easy to see."
+      },
+      {
        "w": "$-7x^3 + 4x + 2$",
-       "r": "Order the terms by exponent, and keep each sign with its term."
+       "r": "Order the terms by exponent, and keep each sign with its term.",
+       "rules": [
+        [
+         "Standard form",
+         "terms in order from the greatest power to the least",
+         "the powers run $x^3$, then $x$, then the number"
+        ]
+       ],
+       "y": "Adding in a different order does not change the value, and this order puts the leading term first."
       },
       {
        "w": "Degree $3$, leading coefficient $-7$, constant term $2$",
-       "r": "Read them from the standard form."
+       "r": "Read them from the standard form.",
+       "rules": [
+        [
+         "Degree of a polynomial",
+         "the degree of a term is the sum of the exponents of its variables; a polynomial takes the greatest one",
+         "the greatest exponent is $3$"
+        ],
+        [
+         "Leading coefficient",
+         "in standard form, the number in front of the first term, with its sign",
+         "the first term is $-7x^3$"
+        ]
+       ],
+       "y": "The highest degree term grows fastest, so it sets the size of the whole expression.\nThe first term is the one with the greatest degree, however the terms were first written."
+      },
+      {
+       "k": "At $x = 1$ the original gives $4 - 7 + 2 = -1$, and the reordered form gives $-7 + 4 + 2 = -1$."
       }
      ],
      "ans": "$-7x^3 + 4x + 2$"
@@ -46,8 +73,19 @@ window.UNITS.u2={
      "t": "Simplify $(5x^2 - 3x + 1) - (2x^2 + 4x - 6)$.",
      "sol": [
       {
+       "p": "A minus sign before a bracket reaches every term inside. Deal with that first, then collect matching powers."
+      },
+      {
        "w": "$5x^2 - 3x + 1 - 2x^2 - 4x + 6$",
-       "r": "The minus sign changes all three signs in the second bracket."
+       "r": "The minus sign changes all three signs in the second bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-1$ multiplies each of the three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$(5x^2 - 2x^2) + (-3x - 4x) + (1 + 6)$",
@@ -55,7 +93,18 @@ window.UNITS.u2={
       },
       {
        "w": "$3x^2 - 7x + 7$",
-       "r": "Add the coefficients in each group."
+       "r": "Add the coefficients in each group.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "one group each for $x^2$, $x$ and the numbers"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Try $x = 1$: the brackets are worth $3$ and $0$, a difference of $3$, and $3 - 7 + 7 = 3$."
       }
      ],
      "ans": "$3x^2 - 7x + 7$"
@@ -82,27 +131,52 @@ window.UNITS.u2={
       {
        "t": "$7$",
        "fb": "Do not add exponents from different terms.",
-       "ok": false
+       "ok": false,
+       "y": "Added the exponents of two separate terms."
       },
       {
        "t": "$2$",
        "fb": "The first term is not always the highest. Look at all of the exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Read the degree from whichever term was written first."
       },
       {
        "t": "$9$",
        "fb": "$9$ is the constant term. It is not an exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Took the constant term for an exponent."
       }
      ],
      "sol": [
       {
+       "p": "The degree belongs to the highest power, not to whichever term happens to be written first."
+      },
+      {
        "w": "$-x^5 + 6x^2 + 9$",
-       "r": "Write it in standard form, from the highest exponent to the lowest."
+       "r": "Write it in standard form, from the highest exponent to the lowest.",
+       "rules": [
+        [
+         "Standard form",
+         "terms in order from the greatest power to the least",
+         "the $x^5$ term moves to the front"
+        ]
+       ],
+       "y": "Adding in a different order does not change the value, and this order puts the leading term first."
       },
       {
        "w": "The degree is $5$",
-       "r": "The degree is the largest exponent, wherever that term is written."
+       "r": "The degree is the largest exponent, wherever that term is written.",
+       "rules": [
+        [
+         "Degree of a polynomial",
+         "the degree of a term is the sum of the exponents of its variables; a polynomial takes the greatest one",
+         "the exponents are $5$, $2$ and $0$"
+        ]
+       ],
+       "y": "The highest degree term grows fastest, so it sets the size of the whole expression."
+      },
+      {
+       "k": "For a large input such as $x = 10$, the power $x^5$ is $100{,}000$ and swamps $6x^2 = 600$."
       }
      ],
      "marks": 1
@@ -116,17 +190,20 @@ window.UNITS.u2={
       {
        "t": "$7x^2$",
        "fb": "Adding like terms does not change the exponent, and here the $x^2$ terms cancel.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the exponent while adding like terms."
       },
       {
        "t": "$x$",
        "fb": "The second bracket has $-3x$. Subtracting it gives $+3x$.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the first term only and left $-3x$ as it was."
       },
       {
        "t": "$2x^2 + x$",
        "fb": "The minus sign applies to $x^2$ too.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two brackets instead of subtracting them."
       },
       {
        "t": "$7x$",
@@ -136,12 +213,34 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "Subtracting a bracket flips each sign inside it. Then see which terms survive."
+      },
+      {
        "w": "$x^2 + 4x - x^2 + 3x$",
-       "r": "Subtracting changes both signs in the second bracket: $-(-3x) = +3x$."
+       "r": "Subtracting changes both signs in the second bracket: $-(-3x) = +3x$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-1$ multiplies both $x^2$ and $-3x$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$(1 - 1)x^2 + (4 + 3)x = 7x$",
-       "r": "Combine like terms. The $x^2$ terms cancel."
+       "r": "Combine like terms. The $x^2$ terms cancel.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "one group for $x^2$ and one for $x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Put $x = 2$ into the question: $12 - (-2) = 14$, which is $7 \\times 2$."
       }
      ],
      "marks": 1
@@ -155,12 +254,14 @@ window.UNITS.u2={
       {
        "t": "$4x^2$ and $4y^2$",
        "fb": "The variables differ.",
-       "ok": false
+       "ok": false,
+       "y": "Matched the numbers and exponents but not the letters."
       },
       {
        "t": "$3x^2$ and $3x$",
        "fb": "The exponents differ, even though the coefficients match.",
-       "ok": false
+       "ok": false,
+       "y": "Matched the coefficients and ignored the exponents."
       },
       {
        "t": "$3x^2$ and $-8x^2$",
@@ -170,17 +271,32 @@ window.UNITS.u2={
       {
        "t": "$5x$ and $5$",
        "fb": "One has a variable and the other does not.",
-       "ok": false
+       "ok": false,
+       "y": "Thought a shared number makes two terms alike."
       }
      ],
      "sol": [
+      {
+       "p": "Compare the letter part of each pair, exponent included, and ignore the numbers in front."
+      },
       {
        "w": "$3x^2$ and $-8x^2$ both have $x^2$",
        "r": "Like terms have the same variable with the same exponent."
       },
       {
        "w": "$3x^2 + (-8x^2) = (3 - 8)x^2 = -5x^2$",
-       "r": "They combine into one term."
+       "r": "They combine into one term.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$p = 3$, $q = -8$, $n = 2$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 2$ the two terms are $12$ and $-32$, with total $-20 = -5 \\times 4$."
       }
      ],
      "marks": 1
@@ -194,7 +310,8 @@ window.UNITS.u2={
       {
        "t": "It can be $3$",
        "fb": "Adding never creates a higher power.",
-       "ok": false
+       "ok": false,
+       "y": "Expected adding to raise a power."
       },
       {
        "t": "It is at most $2$, and it can be lower",
@@ -204,22 +321,38 @@ window.UNITS.u2={
       {
        "t": "It is always $4$",
        "fb": "Degrees add when you multiply, not when you add.",
-       "ok": false
+       "ok": false,
+       "y": "Added the degrees, which belongs to multiplying."
       },
       {
        "t": "It is always $2$",
        "fb": "Try $x^2$ and $-x^2 + 3$.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the two highest terms can cancel each other."
       }
      ],
      "sol": [
       {
+       "p": "Test the extreme case: can the two highest terms destroy each other?"
+      },
+      {
        "w": "$(ax^2 + \\cdots) + (dx^2 + \\cdots) = (a + d)x^2 + \\cdots$",
-       "r": "Add the leading terms. No term has a power above $x^2$."
+       "r": "Let $a$ and $d$ be the two leading coefficients. Adding creates no higher power.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$p = a$, $q = d$, $n = 2$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
       },
       {
        "w": "$(x^2 + x) + (-x^2 + 1) = x + 1$",
        "r": "If $a + d = 0$, the $x^2$ terms cancel and the degree is lower."
+      },
+      {
+       "k": "Adding $x^2$ and $2x^2$ gives $3x^2$, still degree $2$, so both outcomes really happen."
       }
      ],
      "marks": 1
@@ -237,6 +370,9 @@ window.UNITS.u2={
        "text": "Find $A + B$.",
        "sol": [
         {
+         "p": "Line the two polynomials up by power, so each kind of term meets its partner."
+        },
+        {
          "w": "$(3x^2 + x^2) + (-5x + 4x) + (2 - 7)$",
          "r": "Group like terms. Keep each sign with its term.",
          "m": "M1"
@@ -244,7 +380,18 @@ window.UNITS.u2={
         {
          "w": "$4x^2 - x - 5$",
          "r": "Add the coefficients in each group.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$3 + 1$ squares, $-5 + 4$ of $x$, and $2 - 7$ as numbers"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "At $x = 1$, $A = 0$ and $B = -2$, so the sum should be $-2$, and $4 - 1 - 5 = -2$."
         }
        ],
        "ans": "$4x^2 - x - 5$"
@@ -255,9 +402,23 @@ window.UNITS.u2={
        "text": "State the leading coefficient of $A + B$.",
        "sol": [
         {
+         "p": "The sum from part (a) is already in standard form, so its first term holds the answer."
+        },
+        {
          "w": "$4$",
          "r": "It is the coefficient of the term with the highest degree, $4x^2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficient",
+           "in standard form, the number in front of the first term, with its sign",
+           "the first term of $4x^2 - x - 5$"
+          ]
+         ],
+         "y": "The first term is the one with the greatest degree, however the terms were first written."
+        },
+        {
+         "k": "Of the three terms in the sum, only $4x^2$ reaches the power $2$."
         }
        ],
        "ans": "$4$"
@@ -278,9 +439,20 @@ window.UNITS.u2={
        "text": "Simplify $(4x^3 - 2x + 5) - (x^3 + 3x^2 - 2x - 1)$.",
        "sol": [
         {
+         "p": "Open the second bracket carefully, since all four of its signs change. Then collect by power."
+        },
+        {
          "w": "$4x^3 - 2x + 5 - x^3 - 3x^2 + 2x + 1$",
          "r": "Change the sign of every term in the second bracket.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-1$ multiplies all four terms"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$(4x^3 - x^3) - 3x^2 + (-2x + 2x) + (5 + 1)$",
@@ -290,7 +462,18 @@ window.UNITS.u2={
         {
          "w": "$3x^3 - 3x^2 + 6$",
          "r": "Combine each group. The $x$-terms cancel.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$4 - 1$ cubes, and $-2x + 2x = 0$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "With $x = 1$ the brackets are $7$ and $1$, and the result gives $3 - 3 + 6 = 6$."
         }
        ],
        "ans": "$3x^3 - 3x^2 + 6$"
@@ -301,6 +484,9 @@ window.UNITS.u2={
        "text": "Find the value of your answer when $x = -1$.",
        "sol": [
         {
+         "p": "Use the short form from (a), and wrap the negative input in brackets so that the powers act on it."
+        },
+        {
          "w": "$3(-1)^3 - 3(-1)^2 + 6$",
          "r": "Substitute $x = -1$. Put brackets around the negative number.",
          "m": "M1"
@@ -308,7 +494,18 @@ window.UNITS.u2={
         {
          "w": "$= 3(-1) - 3(1) + 6 = 0$",
          "r": "$(-1)^3 = -1$ and $(-1)^2 = 1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Order of operations",
+           "brackets, then powers and roots, then $\\times$ and $\\div$ from left to right, then $+$ and $-$ from left to right",
+           "powers first, then multiply, then add"
+          ]
+         ],
+         "y": "Everyone has to read one expression the same way. Multiplying counts repeated adding, and a power counts repeated multiplying, so the stronger one is done first."
+        },
+        {
+         "k": "The unsimplified brackets are each worth $3$ at $-1$, so their difference is $0$ too."
         }
        ],
        "ans": "$0$"
@@ -329,6 +526,9 @@ window.UNITS.u2={
        "text": "Find the third side.",
        "sol": [
         {
+         "p": "The perimeter is the total of all three sides, so the unknown side is whatever is left after the known two."
+        },
+        {
          "w": "Third side $=$ perimeter $-$ (first side $+$ second side)",
          "r": "The perimeter is the sum of the three sides.",
          "m": "M1"
@@ -336,17 +536,36 @@ window.UNITS.u2={
         {
          "w": "$(3x^2 - x + 5) + (2x^2 + 6x - 3) = 5x^2 + 5x + 2$",
          "r": "Add the two known sides.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "squares, $x$-terms and numbers separately"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "w": "$9x^2 + 2x + 4 - 5x^2 - 5x - 2$",
          "r": "Subtract the sum. Change every sign in it.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-1$ multiplies all of $5x^2 + 5x + 2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$4x^2 - 3x + 2$",
          "r": "Combine like terms.",
          "m": "A1"
+        },
+        {
+         "k": "Adding all three sides, $3x^2 + 2x^2 + 4x^2$ gives $9x^2$, the $x$-terms give $2x$ and the numbers $4$."
         }
        ],
        "ans": "$4x^2 - 3x + 2$"
@@ -379,12 +598,31 @@ window.UNITS.u2={
      "t": "Expand $-3x^2(2x^2 - x + 4)$.",
      "sol": [
       {
+       "p": "The single term outside has to reach every term in the bracket, so expect three products."
+      },
+      {
        "w": "$-3x^2 \\cdot 2x^2 = -6x^4$",
-       "r": "Multiply the coefficients and add the exponents."
+       "r": "Multiply the coefficients and add the exponents.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = x$, $m = 2$, $n = 2$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$-3x^2 \\cdot (-x) = 3x^3$",
-       "r": "Two negatives give a positive."
+       "r": "Two negatives give a positive.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = x$, $m = 2$, $n = 1$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$-3x^2 \\cdot 4 = -12x^2$",
@@ -396,7 +634,18 @@ window.UNITS.u2={
       },
       {
        "w": "$-6x^4 + 3x^3 - 12x^2$",
-       "r": "Write the sum of the three products."
+       "r": "Write the sum of the three products.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$-3x^2$ times each of three terms"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "At $x = 1$ the question gives $-3 \\times 5 = -15$, and $-6 + 3 - 12 = -15$."
       }
      ],
      "ans": "$-6x^4 + 3x^3 - 12x^2$"
@@ -407,8 +656,19 @@ window.UNITS.u2={
      "t": "Expand $(2x + 3)(x - 5)$.",
      "sol": [
       {
+       "p": "Each term of the first bracket must meet each term of the second, four products in all."
+      },
+      {
        "w": "$2x^2 - 10x + 3x - 15$",
-       "r": "First, outer, inner, last: four products."
+       "r": "First, outer, inner, last: four products.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2x$ and $3$ each multiply $x - 5$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "f": "[[area x −5 | 2x 3 | 2x² −10x ; 3x −15]]",
@@ -416,7 +676,18 @@ window.UNITS.u2={
       },
       {
        "w": "$2x^2 - 7x - 15$",
-       "r": "Combine the two middle terms."
+       "r": "Combine the two middle terms.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$-10x$ and $3x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 5$ the second bracket is $0$, and indeed $50 - 35 - 15 = 0$."
       }
      ],
      "ans": "$2x^2 - 7x - 15$"
@@ -432,16 +703,34 @@ window.UNITS.u2={
      "t": "Expand $(3x - 4)^2$.",
      "sol": [
       {
-       "w": "$(a - b)^2 = a^2 - 2ab + b^2$ with $a = 3x$ and $b = 4$",
-       "r": "Match the expression to the pattern."
+       "p": "This is a binomial times itself. Its pattern saves writing four products, as long as the whole of $3x$ is squared."
       },
       {
        "w": "$(3x)^2 - 2(3x)(4) + 4^2$",
-       "r": "Substitute into the pattern."
+       "r": "Match the expression to the square pattern and substitute.",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = 3x$, $b = 4$, with the minus sign"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
       },
       {
        "w": "$9x^2 - 24x + 16$",
-       "r": "Work out each term. Square the $3$ as well as the $x$."
+       "r": "Work out each term. Square the $3$ as well as the $x$.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$(3x)^2 = 3^2 x^2$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
+      },
+      {
+       "k": "At $x = 1$ the bracket is $-1$, so its square is $1$, and $9 - 24 + 16 = 1$."
       }
      ],
      "ans": "$9x^2 - 24x + 16$"
@@ -463,12 +752,14 @@ window.UNITS.u2={
       {
        "t": "$x^2 - 12x - 36$",
        "fb": "A square of a number is never negative: $(-6)^2 = 36$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared $-6$ to a negative number."
       },
       {
        "t": "$x^2 + 36$",
        "fb": "Squaring a binomial creates a middle term.",
-       "ok": false
+       "ok": false,
+       "y": "Squared each term on its own and lost the middle term."
       },
       {
        "t": "$x^2 - 12x + 36$",
@@ -478,10 +769,14 @@ window.UNITS.u2={
       {
        "t": "$x^2 - 36$",
        "fb": "That is $(x - 6)(x + 6)$.",
-       "ok": false
+       "ok": false,
+       "y": "Used the sum-times-difference pattern on a square."
       }
      ],
      "sol": [
+      {
+       "p": "Squaring a bracket means multiplying two copies of it, so cross terms have to appear."
+      },
       {
        "f": "[[area x −6 | x −6 | x² −6x ; −6x 36]]",
        "c": "The middle parts add to −12x."
@@ -492,11 +787,30 @@ window.UNITS.u2={
       },
       {
        "w": "$x^2 - 6x - 6x + 36$",
-       "r": "Write all four products."
+       "r": "Write all four products.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each term of one bracket meets both of the other"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x^2 - 12x + 36$",
-       "r": "Combine the middle terms."
+       "r": "Combine the middle terms.",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = x$, $b = 6$ gives the same result"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "k": "At $x = 6$ the square is $0$, and $36 - 72 + 36 = 0$ agrees."
       }
      ],
      "marks": 1
@@ -510,7 +824,8 @@ window.UNITS.u2={
       {
        "t": "$(x + 7)(x - 2)$",
        "fb": "The middle terms are $-2x$ and $7x$, which do not cancel.",
-       "ok": false
+       "ok": false,
+       "y": "Took opposite signs as enough, although the two numbers differ in size."
       },
       {
        "t": "$(2x + 7)(2x - 7)$",
@@ -520,30 +835,50 @@ window.UNITS.u2={
       {
        "t": "$(2x + 7)^2$",
        "fb": "A square has a middle term, here $28x$.",
-       "ok": false
+       "ok": false,
+       "y": "Expected squaring to leave only the two squares."
       },
       {
        "t": "$(x - 7)(x - 7)$",
        "fb": "Both middle terms are negative, so they add.",
-       "ok": false
+       "ok": false,
+       "y": "Expected two negative middle terms to cancel."
       }
      ],
      "sol": [
+      {
+       "p": "Middle terms vanish only when they are opposites. Look for matching numbers with opposite signs."
+      },
       {
        "f": "[[area 2x −7 | 2x 7 | 4x² −14x ; 14x −49]]",
        "c": "The middle parts add to 0."
       },
       {
-       "w": "$(a + b)(a - b) = a^2 - b^2$",
-       "r": "A sum times a difference has no middle term."
-      },
-      {
        "w": "$(2x + 7)(2x - 7) = 4x^2 - 14x + 14x - 49$",
-       "r": "Expand to see why: the $x$-terms cancel."
+       "r": "Expand to see why: the $x$-terms cancel.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "four products"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$4x^2 - 49$",
-       "r": "Only the squares are left."
+       "r": "A sum times a difference has no middle term.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 2x$, $b = 7$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+      },
+      {
+       "k": "The other three products have middle terms $28x$, $5x$ and $-14x$, so none of them qualifies."
       }
      ],
      "marks": 1
@@ -557,7 +892,8 @@ window.UNITS.u2={
       {
        "t": "$2$",
        "fb": "Each term in the first bracket must multiply all three terms in the second.",
-       "ok": false
+       "ok": false,
+       "y": "Counted only the terms of the first bracket."
       },
       {
        "t": "$6$",
@@ -567,22 +903,35 @@ window.UNITS.u2={
       {
        "t": "$5$",
        "fb": "Multiply the numbers of terms, do not add them.",
-       "ok": false
+       "ok": false,
+       "y": "Added the numbers of terms instead of multiplying them."
       },
       {
        "t": "$3$",
        "fb": "That covers only $x$. The $2$ must multiply all three terms too.",
-       "ok": false
+       "ok": false,
+       "y": "Used only one term of the first bracket."
       }
      ],
      "sol": [
+      {
+       "p": "Count the possible pairs, taking one term from each bracket."
+      },
       {
        "f": "[[area x² −3x 5 | x 2 | x³ −3x² 5x ; 2x² −6x 10]]",
        "c": "There are 2 × 3 = 6 parts."
       },
       {
        "w": "$2 \\times 3 = 6$",
-       "r": "Each of the two terms multiplies each of the three terms."
+       "r": "Each of the two terms multiplies each of the three terms.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$x$ and $2$ each multiply the whole trinomial"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x^3 - 3x^2 + 5x + 2x^2 - 6x + 10$",
@@ -590,7 +939,18 @@ window.UNITS.u2={
       },
       {
        "w": "$x^3 - x^2 - x + 10$",
-       "r": "Then combine like terms."
+       "r": "Then combine like terms.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$-3x^2 + 2x^2$ and $5x - 6x$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "At $x = 1$ the brackets give $3 \\times 3 = 9$, and $1 - 1 - 1 + 10 = 9$."
       }
      ],
      "marks": 1
@@ -604,17 +964,20 @@ window.UNITS.u2={
       {
        "t": "$10x^{12}$",
        "fb": "Exponents add when you multiply powers. They multiply for a power of a power.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the exponents instead of adding them."
       },
       {
        "t": "$7x^{12}$",
        "fb": "Multiply the coefficients and add the exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Added the coefficients and also multiplied the exponents."
       },
       {
        "t": "$7x^7$",
        "fb": "The coefficients multiply.",
-       "ok": false
+       "ok": false,
+       "y": "Added the coefficients instead of multiplying them."
       },
       {
        "t": "$10x^7$",
@@ -624,12 +987,26 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "The numbers and the powers are two separate jobs, and each follows its own operation."
+      },
+      {
        "w": "$5 \\cdot 2 \\cdot x^3 \\cdot x^4$",
        "r": "Group the numbers and the powers."
       },
       {
        "w": "$10x^{3 + 4} = 10x^7$",
-       "r": "Multiply the coefficients and add the exponents."
+       "r": "Multiply the coefficients and add the exponents.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$a = x$, $m = 3$, $n = 4$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+      },
+      {
+       "k": "At $x = 2$ the factors are $40$ and $32$, and $40 \\times 32 = 1280 = 10 \\times 128$."
       }
      ],
      "marks": 1
@@ -647,18 +1024,40 @@ window.UNITS.u2={
        "text": "$4x(3x - 5)$",
        "sol": [
         {
+         "p": "One term outside and two inside, so there are two products to find."
+        },
+        {
          "w": "$4x \\cdot 3x + 4x \\cdot (-5)$",
          "r": "Multiply each term in the bracket by $4x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 4x$, $b = 3x$, $c = 5$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$12x^2 - 20x$",
          "r": "Multiply the coefficients, with $x \\cdot x = x^2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$a = x$, $m = 1$, $n = 1$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "f": "[[area 3x −5 | 4x | 12x² −20x]]",
          "c": ""
+        },
+        {
+         "k": "Divide back: $12x^2 \\div 4x = 3x$ and $-20x \\div 4x = -5$, the two terms of the bracket."
         }
        ],
        "ans": "$12x^2 - 20x$"
@@ -669,18 +1068,40 @@ window.UNITS.u2={
        "text": "$(x + 4)(x + 7)$",
        "sol": [
         {
+         "p": "Expect four products, two of which turn out to be like terms."
+        },
+        {
          "w": "$x^2 + 7x + 4x + 28$",
          "r": "Multiply each term by each term. There are four products.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$x$ and $4$ each multiply $x + 7$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x^2 + 11x + 28$",
          "r": "Combine $7x + 4x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$7x$ and $4x$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "f": "[[area x 7 | x 4 | x² 7x ; 4x 28]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -4$ the first bracket is zero, and $16 - 44 + 28$ is zero too."
         }
        ],
        "ans": "$x^2 + 11x + 28$"
@@ -701,17 +1122,36 @@ window.UNITS.u2={
        "text": "$(5x + 2)^2$",
        "sol": [
         {
+         "p": "A squared binomial can be done with the pattern or by writing both brackets. The two routes must agree."
+        },
+        {
          "h": "Method 1: Use the pattern"
         },
         {
          "w": "$(5x)^2 + 2(5x)(2) + 2^2$",
-         "r": "Substitute $a = 5x$ and $b = 2$ into $(a + b)^2 = a^2 + 2ab + b^2$.",
-         "m": "M1"
+         "r": "Substitute $5x$ and $2$ into the square pattern.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 5x$, $b = 2$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$25x^2 + 20x + 4$",
          "r": "Work out each term.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$(5x)^2 = 5^2 x^2$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "h": "Method 2: Multiply the brackets"
@@ -719,16 +1159,38 @@ window.UNITS.u2={
         {
          "w": "$(5x + 2)(5x + 2) = 25x^2 + 10x + 10x + 4$",
          "r": "Write the square as a product, then expand.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$25x^2 + 20x + 4$",
          "r": "Combine $10x + 10x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$10x$ and $10x$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "h": "Then"
         },
         {
          "f": "[[area 5x 2 | 5x 2 | 25x² 10x ; 10x 4]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -1$ the bracket is $-3$, its square is $9$, and $25 - 20 + 4 = 9$."
         }
        ],
        "ans": "$25x^2 + 20x + 4$"
@@ -739,19 +1201,49 @@ window.UNITS.u2={
        "text": "$(x + 3)(x - 3) - (x - 1)^2$",
        "sol": [
         {
+         "p": "Expand the two products separately, then subtract the whole of the second result, kept in brackets."
+        },
+        {
          "w": "$(x + 3)(x - 3) = x^2 - 3^2 = x^2 - 9$",
-         "r": "Use $(a + b)(a - b) = a^2 - b^2$.",
-         "m": "A1"
+         "r": "Multiply the sum by the difference.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x$, $b = 3$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$(x - 1)^2 = x^2 - 2x + 1$",
-         "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$.",
-         "m": "A1"
+         "r": "Expand the square.",
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = x$, $b = 1$, with the minus sign"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$x^2 - 9 - x^2 + 2x - 1 = 2x - 10$",
          "r": "Subtract every term of the square, then combine like terms.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$-1$ multiplies all of $x^2 - 2x + 1$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "k": "Try $x = 5$: the question gives $8 \\times 2 - 16 = 0$, and $2(5) - 10 = 0$."
         }
        ],
        "ans": "$2x - 10$"
@@ -772,6 +1264,9 @@ window.UNITS.u2={
        "text": "Write the area of the frame only, in simplest form.",
        "sol": [
         {
+         "p": "The frame is what is left when the photo is cut out of the larger outer rectangle."
+        },
+        {
          "w": "Outer length $x + 6 + 4 = x + 10$, outer width $x + 2 + 4 = x + 6$",
          "r": "The frame adds $2$ cm at both ends of each side.",
          "m": "M1"
@@ -779,12 +1274,36 @@ window.UNITS.u2={
         {
          "w": "$(x + 10)(x + 6) - (x + 6)(x + 2) = (x^2 + 16x + 60) - (x^2 + 8x + 12)$",
          "r": "Subtract the area of the photo from the outer area, then expand.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "one for the outer edge and one for the photo"
+          ],
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "used to expand each pair of brackets"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each.\n$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$8x + 48$ cm²",
          "r": "Subtract every term and combine.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$16x - 8x$ and $60 - 12$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+        },
+        {
+         "k": "Cut the frame into strips: two of $2$ by $x + 10$ and two of $2$ by $x + 2$ total $8x + 48$."
         }
        ],
        "ans": "$8x + 48$ cm²"
@@ -795,6 +1314,9 @@ window.UNITS.u2={
        "text": "The frame has an area of $96$ cm². Find $x$.",
        "sol": [
         {
+         "p": "Part (a) gives the frame's area in terms of $x$, so set that expression equal to the number given."
+        },
+        {
          "w": "$8x + 48 = 96$",
          "r": "Set the area of the frame equal to $96$.",
          "m": "M1"
@@ -803,6 +1325,9 @@ window.UNITS.u2={
          "w": "$8x = 48$, so $x = 6$",
          "r": "Subtract $48$, then divide by $8$.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 6$ the outer rectangle is $16 \\times 12 = 192$ and the photo $12 \\times 8 = 96$, leaving $96$."
         }
        ],
        "ans": "$x = 6$"
@@ -836,16 +1361,30 @@ window.UNITS.u2={
      "t": "Solve $x(2x - 7)(x + 4) = 0$.",
      "sol": [
       {
+       "p": "The left side is already factored and the right side is zero, so take the factors one at a time."
+      },
+      {
        "w": "$x = 0$ or $2x - 7 = 0$ or $x + 4 = 0$",
-       "r": "Set every factor equal to zero, including the $x$ in front."
+       "r": "Set every factor equal to zero, including the $x$ in front.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "three factors: $x$, $2x - 7$ and $x + 4$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x = 0$, $x = \\tfrac{7}{2}$, $x = -4$",
        "r": "Solve each one."
       },
       {
-       "f": "[[plot -6 6 -40 40 | grid | fn x(2x-7)(x+4) | pt -4,0 nw −4 | pt 0,0 ne 0 | pt 3.5,0 se 7/2]]",
+       "f": "[[plot -6 6 -40 40 | grid | fn x(2x-7)(x+4) | pt -4,0 nw (−4, 0) | pt 0,0 ne (0, 0) | pt 3.5,0 se 7/2]]",
        "c": "The graph of $y = x(2x - 7)(x + 4)$ meets the $x$-axis at the three solutions."
+      },
+      {
+       "k": "At $x = \\tfrac72$ the middle factor is $0$, at $x = -4$ the last one is, and $x = 0$ kills the first."
       }
      ],
      "ans": "$x = 0,\\ \\tfrac{7}{2},\\ -4$"
@@ -861,20 +1400,42 @@ window.UNITS.u2={
      "t": "Solve $6x^3 = 15x^2$.",
      "sol": [
       {
+       "p": "Powers of $x$ sit on both sides. Gather them on one side and factor, since dividing by $x$ would throw a solution away."
+      },
+      {
        "w": "$6x^3 - 15x^2 = 0$",
        "r": "Move everything to one side so that the other side is zero."
       },
       {
        "w": "$3x^2(2x - 5) = 0$",
-       "r": "The GCF of $6x^3$ and $15x^2$ is $3x^2$."
+       "r": "The GCF of $6x^3$ and $15x^2$ is $3x^2$.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "the number $3$ with the lower power $x^2$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$3x^2 = 0$ or $2x - 5 = 0$",
-       "r": "Set each factor equal to zero."
+       "r": "Set each factor equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = 3x^2$, $q = 2x - 5$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x = 0$ or $x = \\tfrac{5}{2}$",
        "r": "Solve each equation."
+      },
+      {
+       "k": "At $x = \\tfrac52$ both sides of $6x^3 = 15x^2$ equal $93.75$, and at $0$ both vanish."
       }
      ],
      "ans": "$x = 0$ or $x = \\tfrac{5}{2}$"
@@ -928,12 +1489,14 @@ window.UNITS.u2={
       {
        "t": "Because $6$ is even",
        "fb": "Evenness has nothing to do with it.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the parity of the number mattered."
       },
       {
        "t": "Because there is only one solution",
        "fb": "This equation has two solutions, $x = 4$ and $x = -1$.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed, without solving, that only one value works."
       },
       {
        "t": "Two numbers can multiply to $6$ without either being $6$",
@@ -943,13 +1506,25 @@ window.UNITS.u2={
       {
        "t": "Because the factors are both linear",
        "fb": "The method needs a zero on one side, whatever the factors are.",
-       "ok": false
+       "ok": false,
+       "y": "Blamed the kind of factors rather than the number on the right."
       }
      ],
      "sol": [
       {
+       "p": "Ask what is special about a product of zero that no other product has."
+      },
+      {
        "w": "$x^2 - 3x + 2 = 6$",
-       "r": "The rule needs a product of $0$, so expand first."
+       "r": "The rule needs a product of $0$, so expand first.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "four products from the two brackets"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x^2 - 3x - 4 = 0$",
@@ -957,7 +1532,23 @@ window.UNITS.u2={
       },
       {
        "w": "$(x - 4)(x + 1) = 0$, so $x = 4$ or $x = -1$",
-       "r": "Now each factor can be set equal to $0$."
+       "r": "Now each factor can be set equal to $0$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -4$, $q = 1$"
+        ],
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 4$, $q = x + 1$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nTwo numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = -1$ the original factors are $-2$ and $-3$: the product is $6$, yet neither equals $6$."
       }
      ],
      "marks": 1
@@ -971,7 +1562,8 @@ window.UNITS.u2={
       {
        "t": "Take the square root of both sides",
        "fb": "The right side still contains $x$, so this does not isolate it.",
-       "ok": false
+       "ok": false,
+       "y": "Took a root although $x$ still sat on the other side."
       },
       {
        "t": "Subtract $9x$ from both sides",
@@ -981,26 +1573,50 @@ window.UNITS.u2={
       {
        "t": "Set $x = 9x$",
        "fb": "That is not a step that follows from the equation.",
-       "ok": false
+       "ok": false,
+       "y": "Set the two sides of the equation against each other as factors."
       },
       {
        "t": "Divide both sides by $x$",
        "fb": "This loses the solution $x = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Divided by a quantity that could be zero."
       }
      ],
      "sol": [
+      {
+       "p": "The unknown is on both sides, so choose a first move that cannot lose a solution."
+      },
       {
        "w": "$x^2 - 9x = 0$",
        "r": "Subtract $9x$ from both sides, so that one side is zero."
       },
       {
        "w": "$x(x - 9) = 0$",
-       "r": "Take out the common factor $x$."
+       "r": "Take out the common factor $x$.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "both terms contain $x$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$x = 0$ or $x = 9$",
-       "r": "Dividing by $x$ at the start would lose $x = 0$."
+       "r": "Dividing by $x$ at the start would lose $x = 0$.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x$, $q = x - 9$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "The value $0$ satisfies $x^2 = 9x$ but would be impossible after dividing by $x$."
       }
      ],
      "marks": 1
@@ -1014,17 +1630,20 @@ window.UNITS.u2={
       {
        "t": "$36x^4y^3$",
        "fb": "That is the least common multiple.",
-       "ok": false
+       "ok": false,
+       "y": "Found the least common multiple instead."
       },
       {
        "t": "$2x^2y$",
        "fb": "$3$ also divides both numbers.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at a common factor that is not the greatest."
       },
       {
        "t": "$6x^4y^3$",
        "fb": "Those are the highest powers. $x^4$ does not divide $18x^2y^3$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the highest powers, which do not divide both terms."
       },
       {
        "t": "$6x^2y$",
@@ -1034,16 +1653,30 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "Treat the numbers and each letter separately. A common factor has to fit inside both terms."
+      },
+      {
        "w": "Numbers: the largest common factor of $12$ and $18$ is $6$",
        "r": "Find the number first."
       },
       {
        "w": "$x$: the lower power is $x^2$. $\\;y$: the lower power is $y$",
-       "r": "Take the lowest power of each shared variable."
+       "r": "Take the lowest power of each shared variable.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$6$ with $x^2$ and $y$"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$12x^4y = 6x^2y \\cdot 2x^2$ and $18x^2y^3 = 6x^2y \\cdot 3y^2$",
        "r": "Check that $6x^2y$ divides both."
+      },
+      {
+       "k": "The leftovers $2x^2$ and $3y^2$ share nothing more, so no larger factor exists."
       }
      ],
      "marks": 1
@@ -1057,7 +1690,8 @@ window.UNITS.u2={
       {
        "t": "At $x = 2$",
        "fb": "That is the sum of the roots.",
-       "ok": false
+       "ok": false,
+       "y": "Added the two roots."
       },
       {
        "t": "At $x = -3$ and $x = 5$",
@@ -1067,30 +1701,54 @@ window.UNITS.u2={
       {
        "t": "At $x = -15$",
        "fb": "That is the value of $p(0)$, where the graph crosses the $y$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Found where the graph meets the other axis."
       },
       {
        "t": "At $x = 3$ and $x = -5$",
        "fb": "The solution of $x + 3 = 0$ is $-3$.",
-       "ok": false
+       "ok": false,
+       "y": "Copied the numbers from the brackets without solving."
       }
      ],
      "sol": [
       {
-       "f": "[[plot -5 7 -18 12 | fn (x+3)(x-5) | pt -3,0 sw −3 | pt 5,0 se 5]]",
+       "p": "The graph meets the $x$-axis exactly where its height $p(x)$ is zero."
+      },
+      {
+       "f": "[[plot -5 7 -18 12 | fn (x+3)(x-5) | pt -3,0 sw (−3, 0) | pt 5,0 se (5, 0)]]",
        "c": ""
       },
       {
        "w": "$(x + 3)(x - 5) = 0$",
-       "r": "The graph crosses the $x$-axis where $y = 0$."
+       "r": "The graph crosses the $x$-axis where $y = 0$.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "$f$ is the polynomial $p$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "$x + 3 = 0$ or $x - 5 = 0$",
-       "r": "Set each factor equal to zero."
+       "r": "Set each factor equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x + 3$, $q = x - 5$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x = -3$ or $x = 5$",
        "r": "Solve each equation. The signs change."
+      },
+      {
+       "k": "Substituting, $p(-3) = 0 \\times (-8) = 0$ and $p(5) = 8 \\times 0 = 0$."
       }
      ],
      "marks": 1
@@ -1108,9 +1766,20 @@ window.UNITS.u2={
        "text": "$(x - 8)(x + 1) = 0$",
        "sol": [
         {
+         "p": "A product equals zero, so each bracket gives its own small equation."
+        },
+        {
          "w": "$x - 8 = 0$ or $x + 1 = 0$",
          "r": "The product is $0$, so at least one factor is $0$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 8$, $q = x + 1$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = 8$ or $x = -1$",
@@ -1118,8 +1787,11 @@ window.UNITS.u2={
          "m": "A1"
         },
         {
-         "f": "[[plot -3 10 -23 12 | fn (x-8)(x+1) | pt -1,0 sw −1 | pt 8,0 se 8]]",
+         "f": "[[plot -3 10 -23 12 | fn (x-8)(x+1) | pt -1,0 sw (−1, 0) | pt 8,0 se (8, 0)]]",
          "c": ""
+        },
+        {
+         "k": "Expanded, the expression is $x^2 - 7x - 8$, and $64 - 56 - 8 = 0$ while $1 + 7 - 8 = 0$."
         }
        ],
        "ans": "$x = 8$ or $x = -1$"
@@ -1130,9 +1802,20 @@ window.UNITS.u2={
        "text": "$(3x + 2)(2x - 9) = 0$",
        "sol": [
         {
+         "p": "The idea is unchanged, but each small equation takes two moves because $x$ has a coefficient."
+        },
+        {
          "w": "$3x + 2 = 0$ or $2x - 9 = 0$",
          "r": "Set each factor equal to zero.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 3x + 2$, $q = 2x - 9$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$3x = -2$ or $2x = 9$, so $x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$",
@@ -1142,6 +1825,9 @@ window.UNITS.u2={
         {
          "f": "[[plot -2 6 -45 20 | fn (3x+2)(2x-9) | pt -0.667,0 sw −2/3 | pt 4.5,0 se 9/2]]",
          "c": ""
+        },
+        {
+         "k": "The first answer turns $3x + 2$ into $-2 + 2$, and the second turns $2x - 9$ into $9 - 9$."
         }
        ],
        "ans": "$x = -\\tfrac{2}{3}$ or $x = \\tfrac{9}{2}$"
@@ -1162,14 +1848,36 @@ window.UNITS.u2={
        "text": "Factor $8x^3 - 20x^2 + 4x$ completely.",
        "sol": [
         {
+         "p": "Look for the biggest piece that all three terms share, number and letter together."
+        },
+        {
          "w": "GCF $= 4x$",
          "r": "$4$ is the largest number that divides $8$, $20$ and $4$. The lowest power is $x$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$4$ with $x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$4x(2x^2 - 5x + 1)$",
          "r": "Divide each term by $4x$. The last term is $4x \\div 4x = 1$, not $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "read from right to left"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+        },
+        {
+         "k": "Multiplying back, $4x$ times $2x^2$, $-5x$ and $1$ rebuilds all three terms."
         }
        ],
        "ans": "$4x(2x^2 - 5x + 1)$"
@@ -1180,6 +1888,9 @@ window.UNITS.u2={
        "text": "Solve $5x^2 = -35x$.",
        "sol": [
         {
+         "p": "Resist cancelling an $x$. Bring everything to one side, then factor."
+        },
+        {
          "w": "$5x^2 + 35x = 0$",
          "r": "Add $35x$ to both sides, so that one side is zero.",
          "m": "M1"
@@ -1187,16 +1898,35 @@ window.UNITS.u2={
         {
          "w": "$5x(x + 7) = 0$",
          "r": "Take out the GCF, $5x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$5$ with $x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$x = 0$ or $x = -7$",
          "r": "Set each factor equal to zero.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 5x$, $q = x + 7$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot -9 4 -30 300 | fn 5x^2 | dash -35,0 | pt -7,245 e x = −7 | pt 0,0 nw x = 0]]",
          "c": ""
+        },
+        {
+         "k": "At $x = -7$ each side of the original is $245$, and at $0$ each side is $0$."
         }
        ],
        "ans": "$x = 0$ or $x = -7$"
@@ -1217,6 +1947,9 @@ window.UNITS.u2={
        "text": "When is the ball at ground level?",
        "sol": [
         {
+         "p": "\"At ground level\" means a height of zero. That turns the question into an equation that factors."
+        },
+        {
          "w": "$20t - 5t^2 = 0$",
          "r": "At ground level the height is $0$.",
          "m": "M1"
@@ -1224,16 +1957,35 @@ window.UNITS.u2={
         {
          "w": "$5t(4 - t) = 0$",
          "r": "Take out the GCF, $5t$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$5$ with $t$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$t = 0$ s or $t = 4$ s",
          "r": "Set each factor equal to zero. These are the throw and the landing.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 5t$, $q = 4 - t$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
-         "f": "[[plot 0 5 0 24 | fn 20x-5x^2 ; 0 4 | pt 0,0 ne | pt 4,0 ne 4 | xl time t (s) | yl height h (m)]]",
+         "f": "[[plot 0 5 0 24 | fn 20x-5x^2 ; 0 4 | pt 0,0 ne | pt 4,0 ne (4, 0) | xl time t (s) | yl height h (m)]]",
          "c": ""
+        },
+        {
+         "k": "Halfway between, at $t = 2$, the ball is $20$ m up, so it is in the air from $0$ to $4$."
         }
        ],
        "ans": "At $t = 0$ s and $t = 4$ s"
@@ -1244,23 +1996,53 @@ window.UNITS.u2={
        "text": "A student solves $20t - 5t^2 = 15$ by writing $5t(4 - t) = 15$, so $5t = 15$ or $4 - t = 15$. Explain the mistake and solve correctly.",
        "sol": [
         {
+         "p": "The student used the zero idea on a product that is not zero. Make one side zero first."
+        },
+        {
          "w": "The product is $15$, not $0$, so the factors cannot be set equal to $15$",
          "r": "Only a product of $0$ forces one of the factors to have a set value.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "it needs $pq = 0$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$-5t^2 + 20t - 15 = 0$, so $-5(t^2 - 4t + 3) = 0$",
          "r": "Subtract $15$ from both sides, then take out $-5$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$-5$ divides all three terms"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$-5(t - 1)(t - 3) = 0$, so $t = 1$ s or $t = 3$ s",
          "r": "Two numbers with product $3$ and sum $-4$ are $-1$ and $-3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -1$, $q = -3$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "f": "[[plot 0 5 0 24 | fn 20x-5x^2 ; 0 4 | ha 15 | pt 1,15 nw 1 | pt 3,15 ne 3 | xl time t (s) | yl height h (m)]]",
          "c": ""
+        },
+        {
+         "k": "The formula for the height gives $20 - 5 = 15$ at $t = 1$ and $60 - 45 = 15$ at $t = 3$."
         }
        ],
        "ans": "$t = 1$ s or $t = 3$ s"
@@ -1293,16 +2075,30 @@ window.UNITS.u2={
      "t": "Factor $x^2 - 9x + 20$.",
      "sol": [
       {
+       "p": "Read the signs first. A positive constant with a negative middle term points to two negative numbers."
+      },
+      {
        "w": "Multiply to $20$, add to $-9$",
        "r": "The product is positive and the sum negative, so both numbers are negative."
       },
       {
        "w": "$-4$ and $-5$",
-       "r": "$(-4)(-5) = 20$ and $-4 + (-5) = -9$."
+       "r": "$(-4)(-5) = 20$ and $-4 + (-5) = -9$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -4$, $q = -5$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "f": "[[area x −5 | x −4 | x² −5x ; −4x 20]]",
        "c": "The two boxes with $x$ add to $-9x$."
+      },
+      {
+       "k": "Substituting $x = 4$ gives $16 - 36 + 20 = 0$, as it should when $x - 4$ is a factor."
       }
      ],
      "ans": "$(x - 4)(x - 5)$"
@@ -1313,20 +2109,42 @@ window.UNITS.u2={
      "t": "Solve $x^2 + 3x = 28$.",
      "sol": [
       {
+       "p": "Factoring helps only once zero stands on one side, so move the $28$ across first."
+      },
+      {
        "w": "$x^2 + 3x - 28 = 0$",
        "r": "Make one side zero."
       },
       {
        "w": "$(x + 7)(x - 4) = 0$",
-       "r": "$7 \\times (-4) = -28$ and $7 + (-4) = 3$."
+       "r": "$7 \\times (-4) = -28$ and $7 + (-4) = 3$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 7$, $q = -4$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x = -7$ or $x = 4$",
-       "r": "Set each factor to zero."
+       "r": "Set each factor to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x + 7$, $q = x - 4$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
-       "f": "[[plot -10 8 -35 20 | grid | fn (x+7)(x-4) | pt -7,0 sw −7 | pt 4,0 se 4]]",
+       "f": "[[plot -10 8 -35 20 | grid | fn (x+7)(x-4) | pt -7,0 sw (−7, 0) | pt 4,0 se (4, 0)]]",
        "c": "$y = x^2 + 3x - 28$ crosses the $x$-axis at the solutions."
+      },
+      {
+       "k": "In the original, $-7$ gives $49 - 21 = 28$ and $4$ gives $16 + 12 = 28$."
       }
      ],
      "ans": "$x = -7$ or $x = 4$"
@@ -1348,17 +2166,20 @@ window.UNITS.u2={
       {
        "t": "A product of $24$ and a sum of $-2$",
        "fb": "The sign of the constant belongs to the product.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the sign of the constant."
       },
       {
        "t": "A product of $-2$ and a sum of $-24$",
        "fb": "The product and the sum are the other way around.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped which coefficient gives the product."
       },
       {
        "t": "A product of $-24$ and a sum of $2$",
        "fb": "Keep the sign of the $x$-term.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the sign of the middle coefficient."
       },
       {
        "t": "A product of $-24$ and a sum of $-2$",
@@ -1368,8 +2189,19 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "Compare with what two brackets give when multiplied, and match the terms one by one."
+      },
+      {
        "w": "$(x + p)(x + q) = x^2 + (p + q)x + pq$",
-       "r": "Compare with $x^2 - 2x - 24$."
+       "r": "Let $p$ and $q$ be the two numbers in the brackets. Compare with $x^2 - 2x - 24$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "read from right to left"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$pq = -24$ and $p + q = -2$",
@@ -1378,6 +2210,9 @@ window.UNITS.u2={
       {
        "w": "$-6$ and $4$, so $(x - 6)(x + 4)$",
        "r": "Check: $-6 \\times 4 = -24$ and $-6 + 4 = -2$."
+      },
+      {
+       "k": "Multiplying out $(x - 6)(x + 4)$ returns $x^2 - 2x - 24$, matching all three terms."
       }
      ],
      "marks": 1
@@ -1396,20 +2231,26 @@ window.UNITS.u2={
       {
        "t": "$(x - 12)(x + 1)$",
        "fb": "This gives $x^2 - 11x - 12$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose opposite signs although the constant is positive."
       },
       {
        "t": "$(x - 2)(x - 6)$",
        "fb": "This has product $12$ but sum $-8$.",
-       "ok": false
+       "ok": false,
+       "y": "Matched the product and not the sum."
       },
       {
        "t": "$(x + 3)(x + 4)$",
        "fb": "This gives $+7x$.",
-       "ok": false
+       "ok": false,
+       "y": "Chose positive numbers despite the negative middle term."
       }
      ],
      "sol": [
+      {
+       "p": "A positive $12$ with a negative $7$ means both numbers are negative. Search the pairs of $12$."
+      },
       {
        "f": "[[area x −4 | x −3 | x² −4x ; −3x 12]]",
        "c": "The middle parts add to −7x."
@@ -1420,11 +2261,30 @@ window.UNITS.u2={
       },
       {
        "w": "$-3$ and $-4$, so $(x - 3)(x - 4)$",
-       "r": "Check the pairs of $12$ until the sum is $-7$."
+       "r": "Check the pairs of $12$ until the sum is $-7$.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -3$, $q = -4$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x^2 - 3x - 4x + 12 = x^2 - 7x + 12$",
-       "r": "Expand to check."
+       "r": "Expand to check.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "four products"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "At $x = 3$ the trinomial is $9 - 21 + 12 = 0$, so $x - 3$ belongs in the answer."
       }
      ],
      "marks": 1
@@ -1438,12 +2298,14 @@ window.UNITS.u2={
       {
        "t": "Both are positive",
        "fb": "Two positives give a positive product.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the minus sign on the constant."
       },
       {
        "t": "Both are negative",
        "fb": "Two negatives give a positive product.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that two negatives multiply to a positive."
       },
       {
        "t": "They have opposite signs",
@@ -1453,17 +2315,32 @@ window.UNITS.u2={
       {
        "t": "One of them is zero",
        "fb": "Then the product would be 0.",
-       "ok": false
+       "ok": false,
+       "y": "Overlooked that a zero would wipe out the product."
       }
      ],
      "sol": [
       {
+       "p": "The constant tells you the sign of the product of the two numbers, whatever $b$ is."
+      },
+      {
        "w": "$pq = -15$",
-       "r": "The constant term is the product of the two numbers."
+       "r": "Let $p$ and $q$ be the numbers in the brackets. The constant term is their product.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$pq$ is the constant"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "One number is positive and one is negative",
        "r": "Two numbers with the same sign have a positive product."
+      },
+      {
+       "k": "Both $(x + 5)(x - 3)$ and $(x - 5)(x + 3)$ end in $-15$, and each uses one of each sign."
       }
      ],
      "marks": 1
@@ -1482,20 +2359,26 @@ window.UNITS.u2={
       {
        "t": "$x^2 + 5x + 6$",
        "fb": "$2$ and $3$ work.",
-       "ok": false
+       "ok": false,
+       "y": "Missed the pair $2$ and $3$."
       },
       {
        "t": "$x^2 + 8x + 7$",
        "fb": "$1 \\times 7 = 7$ and $1 + 7 = 8$.",
-       "ok": false
+       "ok": false,
+       "y": "Missed the pair $1$ and $7$."
       },
       {
        "t": "$x^2 - 6x - 7$",
        "fb": "$-7$ and $1$ work.",
-       "ok": false
+       "ok": false,
+       "y": "Searched only among positive numbers."
       }
      ],
      "sol": [
+      {
+       "p": "For each trinomial hunt for integers with the right product and sum. The odd one out has none."
+      },
       {
        "f": "[[plot -7 2 -2 9 | fn x^2+5x+7]]",
        "c": "The graph of y = x² + 5x + 7 never meets the x-axis, so it has no real factors."
@@ -1510,7 +2393,18 @@ window.UNITS.u2={
       },
       {
        "w": "Neither sum is $5$",
-       "r": "So $x^2 + 5x + 7$ does not factor with integers."
+       "r": "So $x^2 + 5x + 7$ does not factor with integers.",
+       "rules": [
+        [
+         "Prime trinomial",
+         "$x^2 + bx + c$ factors with integers only if two integers have product $c$ and sum $b$",
+         "$b = 5$, $c = 7$"
+        ]
+       ],
+       "y": "Expanding $(x + p)(x + q)$ always gives the product $pq$ and the sum $p + q$."
+      },
+      {
+       "k": "The lowest value of $x^2 + 5x + 7$, at $x = -2.5$, is $0.75$, so it is never zero."
       }
      ],
      "marks": 1
@@ -1528,6 +2422,9 @@ window.UNITS.u2={
        "text": "$x^2 + 10x + 21$",
        "sol": [
         {
+         "p": "Every sign is positive, so both numbers you want are positive."
+        },
+        {
          "w": "Product $21$ and sum $10$: $\\; 3 \\times 7 = 21$ and $3 + 7 = 10$",
          "r": "Find two numbers that multiply to $c$ and add to $b$.",
          "m": "M1"
@@ -1535,11 +2432,22 @@ window.UNITS.u2={
         {
          "w": "$(x + 3)(x + 7)$",
          "r": "Write one number in each bracket.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 3$, $q = 7$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "f": "[[area x 7 | x 3 | x² 7x ; 3x 21]]",
          "c": ""
+        },
+        {
+         "k": "Multiplying back, the constant is $3 \\times 7$ and the middle terms $7x + 3x$ make $10x$."
         }
        ],
        "ans": "$(x + 3)(x + 7)$"
@@ -1550,6 +2458,9 @@ window.UNITS.u2={
        "text": "$x^2 + x - 30$",
        "sol": [
         {
+         "p": "A negative constant means one number of each sign, and the positive sum makes the positive one larger."
+        },
+        {
          "w": "Product $-30$ and sum $1$: $\\; 6 \\times (-5) = -30$ and $6 + (-5) = 1$",
          "r": "The product is negative, so the signs are different.",
          "m": "M1"
@@ -1557,11 +2468,22 @@ window.UNITS.u2={
         {
          "w": "$(x + 6)(x - 5)$",
          "r": "Write one number in each bracket.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 6$, $q = -5$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "f": "[[area x −5 | x 6 | x² −5x ; 6x −30]]",
          "c": ""
+        },
+        {
+         "k": "Putting $x = 5$ into the original gives $25 + 5 - 30 = 0$, matching the factor $x - 5$."
         }
        ],
        "ans": "$(x + 6)(x - 5)$"
@@ -1582,6 +2504,9 @@ window.UNITS.u2={
        "text": "$x^2 - 11x + 24 = 0$",
        "sol": [
         {
+         "p": "The equation already equals zero, so factor and then split it into two easy equations."
+        },
+        {
          "w": "Product $24$ and sum $-11$: $\\; -3$ and $-8$",
          "r": "The product is positive and the sum is negative, so both numbers are negative. List the pairs of $24$ until the sum is $-11$.",
          "m": "M1"
@@ -1589,16 +2514,35 @@ window.UNITS.u2={
         {
          "w": "$(x - 3)(x - 8) = 0$",
          "r": "Write one number in each bracket.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -3$, $q = -8$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 3$ or $x = 8$",
          "r": "Set each factor equal to zero.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 3$, $q = x - 8$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
-         "f": "[[plot -1 11 -8 14 | fn x^2-11x+24 | pt 3,0 sw 3 | pt 8,0 se 8]]",
+         "f": "[[plot -1 11 -8 14 | fn x^2-11x+24 | pt 3,0 sw (3, 0) | pt 8,0 se (8, 0)]]",
          "c": ""
+        },
+        {
+         "k": "Both values work: $9 - 33 + 24 = 0$ and $64 - 88 + 24 = 0$."
         }
        ],
        "ans": "$x = 3$ or $x = 8$"
@@ -1609,26 +2553,53 @@ window.UNITS.u2={
        "text": "$(x + 2)(x - 3) = 14$",
        "sol": [
         {
+         "p": "The right side is $14$, not zero, so the brackets cannot be used as they stand. Expand and regroup."
+        },
+        {
          "w": "$x^2 - 3x + 2x - 6 = 14$, so $x^2 - x - 20 = 0$",
          "r": "The product is not $0$. Expand first, then subtract $14$ from both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$(x - 5)(x + 4) = 0$",
          "r": "Two numbers with product $-20$ and sum $-1$ are $-5$ and $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -5$, $q = 4$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 5$ or $x = -4$",
          "r": "Set each factor equal to zero.",
-         "m": "A1"
-        },
-        {
-         "n": "Check $x = 5$: $\\; (7)(2) = 14$."
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 5$, $q = x + 4$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot -6 7 -10 20 | fn (x+2)(x-3) | dash 0,14 | pt -4,14 sw −4 | pt 5,14 se 5]]",
          "c": ""
+        },
+        {
+         "k": "In the original, $x = 5$ gives $7 \\times 2 = 14$ and $x = -4$ gives $(-2)(-7) = 14$."
         }
        ],
        "ans": "$x = 5$ or $x = -4$"
@@ -1649,19 +2620,49 @@ window.UNITS.u2={
        "text": "Write and solve a quadratic equation for the width $w$.",
        "sol": [
         {
+         "p": "Write the length using $w$ as well, so that the area gives one equation with one unknown."
+        },
+        {
          "w": "$w(w + 5) = 84$, so $w^2 + 5w - 84 = 0$",
          "r": "Area is width times length, and the length is $w + 5$. Expand and subtract $84$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Area of a rectangle",
+           "$A = lw$",
+           "$l = w + 5$, $A = 84$"
+          ]
+         ],
+         "y": "The unit squares fit in $w$ rows of $l$ squares each."
         },
         {
          "w": "$(w + 12)(w - 7) = 0$",
          "r": "Two numbers with product $-84$ and sum $5$ are $12$ and $-7$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 12$, $q = -7$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$w = 7$ m",
          "r": "Reject $w = -12$, because a width cannot be negative.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = w + 12$, $q = w - 7$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+        },
+        {
+         "k": "A width of $7$ m gives a length of $12$ m and an area of $84$ m²."
         }
        ],
        "ans": "$w = 7$, since a width cannot be negative"
@@ -1672,9 +2673,23 @@ window.UNITS.u2={
        "text": "Find the perimeter.",
        "sol": [
         {
-         "w": "$P = 2(w + l) = 2(7 + 12) = 38$ m",
+         "p": "The width from (a) fixes both sides, so only the distance around remains."
+        },
+        {
+         "w": "$2(7 + 12) = 38$ m",
          "r": "The length is $7 + 5 = 12$ m.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Perimeter of a rectangle",
+           "$P = 2(l + w)$",
+           "$l = 12$, $w = 7$"
+          ]
+         ],
+         "y": "Going once round the rectangle passes two lengths and two widths."
+        },
+        {
+         "k": "Walking the four sides one at a time, $7 + 12 + 7 + 12 = 38$."
         }
        ],
        "ans": "$38$ m"
@@ -1707,16 +2722,38 @@ window.UNITS.u2={
      "t": "Factor $x^3 + 2x^2 - 5x - 10$.",
      "sol": [
       {
+       "p": "Four terms suggest two pairs. Aim to leave the same bracket behind in both."
+      },
+      {
        "w": "$x^2(x + 2) - 5(x + 2)$",
-       "r": "Factor each pair. Take out $-5$, not $5$, so the brackets match."
+       "r": "Factor each pair. Take out $-5$, not $5$, so the brackets match.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$x^2$ for the first pair, $-5$ for the second"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$(x + 2)(x^2 - 5)$",
-       "r": "$(x + 2)$ is common to both, so take it out."
+       "r": "$(x + 2)$ is common to both, so take it out.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the shared bracket is $x + 2$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
       },
       {
        "f": "[[area x 2 | x² −5 | x³ 2x² ; −5x −10]]",
        "c": "Each row is one of the pairs."
+      },
+      {
+       "k": "The polynomial is $-8 + 8 + 10 - 10 = 0$ at $x = -2$, which a factor $x + 2$ requires."
       }
      ],
      "ans": "$(x + 2)(x^2 - 5)$"
@@ -1732,12 +2769,23 @@ window.UNITS.u2={
      "t": "Factor $6x^2 + 7x - 3$.",
      "sol": [
       {
+       "p": "The leading $6$ rules out simply matching the constant. Use the product $ac$ and split the middle term."
+      },
+      {
        "w": "$ac = 6 \\times (-3) = -18$, $b = 7$: the numbers are $9$ and $-2$",
        "r": "$9 \\times (-2) = -18$ and $9 - 2 = 7$."
       },
       {
        "w": "$6x^2 + 9x - 2x - 3$",
-       "r": "Split $7x$ into $9x - 2x$."
+       "r": "Split $7x$ into $9x - 2x$.",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "$p = 9$, $q = -2$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
       },
       {
        "w": "$3x(2x + 3) - 1(2x + 3)$",
@@ -1745,11 +2793,22 @@ window.UNITS.u2={
       },
       {
        "w": "$(2x + 3)(3x - 1)$",
-       "r": "Take out the common bracket."
+       "r": "Take out the common bracket.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the shared bracket is $2x + 3$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
       },
       {
        "f": "[[area 2x 3 | 3x −1 | 6x² 9x ; −2x −3]]",
        "c": "The four terms fill the boxes. The factors are along the edges."
+      },
+      {
+       "k": "At $x = \\tfrac13$ the trinomial equals $\\tfrac23 + \\tfrac73 - 3 = 0$, in line with the factor $3x - 1$."
       }
      ],
      "ans": "$(2x + 3)(3x - 1)$"
@@ -1760,12 +2819,23 @@ window.UNITS.u2={
      "t": "Solve $2x^2 - 5x - 3 = 0$.",
      "sol": [
       {
-       "w": "$ac = 2 \\times (-3) = -6$: use $-6$ and $1$",
+       "p": "Factor the left side by splitting its middle term, then let each bracket be zero."
+      },
+      {
+       "w": "Leading number times constant: $2 \\times (-3) = -6$. Use $-6$ and $1$",
        "r": "They multiply to $-6$ and add to $-5$."
       },
       {
        "w": "$2x^2 - 6x + x - 3 = 0$",
-       "r": "Split $-5x$ into $-6x + x$."
+       "r": "Split $-5x$ into $-6x + x$.",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "$p = -6$, $q = 1$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
       },
       {
        "w": "$2x(x - 3) + 1(x - 3) = 0$",
@@ -1773,15 +2843,34 @@ window.UNITS.u2={
       },
       {
        "w": "$(x - 3)(2x + 1) = 0$",
-       "r": "Take out the common bracket."
+       "r": "Take out the common bracket.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the shared bracket is $x - 3$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
       },
       {
        "w": "$x = 3$ or $x = -\\tfrac{1}{2}$",
-       "r": "Set each factor equal to zero."
+       "r": "Set each factor equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 3$, $q = 2x + 1$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
-       "f": "[[plot -3 5 -8 10 | grid | fn 2x^2-5x-3 | pt -0.5,0 sw −1/2 | pt 3,0 se 3]]",
+       "f": "[[plot -3 5 -8 10 | grid | fn 2x^2-5x-3 | pt -0.5,0 sw −1/2 | pt 3,0 se (3, 0)]]",
        "c": "$y = 2x^2 - 5x - 3$ crosses the $x$-axis at the solutions."
+      },
+      {
+       "k": "Substituted back, $3$ gives $18 - 15 - 3$ and $-\\tfrac12$ gives $\\tfrac12 + \\tfrac52 - 3$, both zero."
       }
      ],
      "ans": "$x = 3$ or $x = -\\tfrac{1}{2}$"
@@ -1803,12 +2892,14 @@ window.UNITS.u2={
       {
        "t": "A product of $3$ and a sum of $-8$",
        "fb": "Multiply $a$ and $c$, and use $b$ for the sum.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the product and the sum the wrong coefficients."
       },
       {
        "t": "A product of $-8$ and a sum of $-10$",
        "fb": "With $a \\ne 1$ you use $ac$, not $c$ alone.",
-       "ok": false
+       "ok": false,
+       "y": "Used $c$ where the product $ac$ is needed."
       },
       {
        "t": "A product of $-24$ and a sum of $-10$",
@@ -1818,21 +2909,44 @@ window.UNITS.u2={
       {
        "t": "A product of $24$ and a sum of $10$",
        "fb": "Keep the signs.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped both negative signs."
       }
      ],
      "sol": [
+      {
+       "p": "With a leading coefficient of $3$, the constant on its own is not the right product."
+      },
       {
        "w": "$ac = 3 \\times (-8) = -24$ and $b = -10$",
        "r": "The two numbers multiply to $ac$ and add to $b$."
       },
       {
        "w": "$-12$ and $2$",
-       "r": "Check: $-12 \\times 2 = -24$ and $-12 + 2 = -10$."
+       "r": "Check: $-12 \\times 2 = -24$ and $-12 + 2 = -10$.",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "$p = -12$, $q = 2$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
       },
       {
        "w": "$3x^2 - 12x + 2x - 8 = 3x(x - 4) + 2(x - 4) = (x - 4)(3x + 2)$",
-       "r": "Split the middle term, then group."
+       "r": "Split the middle term, then group.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the shared bracket is $x - 4$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "k": "Expanding $(x - 4)(3x + 2)$ gives $3x^2 - 10x - 8$ again."
       }
      ],
      "marks": 1
@@ -1846,17 +2960,20 @@ window.UNITS.u2={
       {
        "t": "$x^2(x - 3) - 4(x + 3)$",
        "fb": "$-4(x + 3)$ gives $-4x - 12$.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the sign inside the bracket after taking out a negative number."
       },
       {
        "t": "$x(x^2 - 3x) - 4(x + 12)$",
        "fb": "The second group does not factor like that.",
-       "ok": false
+       "ok": false,
+       "y": "Took out $4$ without dividing each term by it."
       },
       {
        "t": "$x^2(x - 3) + 4(x - 3)$",
        "fb": "This gives $+4x - 12$.",
-       "ok": false
+       "ok": false,
+       "y": "Took out $+4$ and lost the minus sign on $-4x$."
       },
       {
        "t": "$x^2(x - 3) - 4(x - 3)$",
@@ -1865,6 +2982,9 @@ window.UNITS.u2={
       }
      ],
      "sol": [
+      {
+       "p": "A good grouping leaves two identical brackets, and it must expand back to the original."
+      },
       {
        "f": "[[area x −3 | x² −4 | x³ −3x² ; −4x 12]]",
        "c": "Each row has the common factor x − 3."
@@ -1875,11 +2995,30 @@ window.UNITS.u2={
       },
       {
        "w": "$-4x + 12 = -4(x - 3)$",
-       "r": "Factor the second pair. Take out $-4$, so that $12 = -4 \\times (-3)$."
+       "r": "Factor the second pair. Take out $-4$, so that $12 = -4 \\times (-3)$.",
+       "rules": [
+        [
+         "Greatest common factor",
+         "the greatest number, with the lowest power of each variable, that divides every term",
+         "$-4$, chosen so that the bracket matches"
+        ]
+       ],
+       "y": "A higher power would not fit into the term that has the lowest one."
       },
       {
        "w": "$(x - 3)(x^2 - 4)$",
-       "r": "The brackets match, so take out $x - 3$."
+       "r": "The brackets match, so take out $x - 3$.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the shared bracket is $x - 3$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "k": "Because $27 - 27 - 12 + 12 = 0$, the bracket $x - 3$ really is a factor."
       }
      ],
      "marks": 1
@@ -1893,12 +3032,14 @@ window.UNITS.u2={
       {
        "t": "$2x - 1$",
        "fb": "All terms are positive, so both factors have positive constants.",
-       "ok": false
+       "ok": false,
+       "y": "Put a minus sign into a trinomial whose terms are all positive."
       },
       {
        "t": "$2x + 4$",
        "fb": "This has a common factor of 2, but the trinomial does not.",
-       "ok": false
+       "ok": false,
+       "y": "Overlooked a factor of $2$ that the trinomial does not have."
       },
       {
        "t": "$2x + 1$",
@@ -1908,10 +3049,14 @@ window.UNITS.u2={
       {
        "t": "$x + 2$",
        "fb": "Putting $x = -2$ into the trinomial gives $-6$, not $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Paired the $2$ with the $4$ without testing it."
       }
      ],
      "sol": [
+      {
+       "p": "Factor the trinomial completely and then look for your bracket among the choices."
+      },
       {
        "f": "[[area 2x 1 | x 4 | 2x² x ; 8x 4]]",
        "c": "The middle parts add to 9x."
@@ -1922,11 +3067,30 @@ window.UNITS.u2={
       },
       {
        "w": "$2x^2 + 8x + x + 4 = 2x(x + 4) + 1(x + 4)$",
-       "r": "Split the middle term and factor each pair."
+       "r": "Split the middle term and factor each pair.",
+       "rules": [
+        [
+         "Splitting the middle term",
+         "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+         "$p = 8$, $q = 1$"
+        ]
+       ],
+       "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
       },
       {
        "w": "$(x + 4)(2x + 1)$",
-       "r": "Take out the common bracket."
+       "r": "Take out the common bracket.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "the shared bracket is $x + 4$"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+      },
+      {
+       "k": "The factor $2x + 1$ is zero at $x = -\\tfrac12$, and there $\\tfrac12 - \\tfrac92 + 4 = 0$."
       }
      ],
      "marks": 1
@@ -1940,17 +3104,20 @@ window.UNITS.u2={
       {
        "t": "The expression has no solutions",
        "fb": "Difficulty in factoring says nothing about solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a stalled method with an equation that has no solutions."
       },
       {
        "t": "The factored form is $(x + 3)(x + 4)$",
        "fb": "The brackets are different, so there is no common factor.",
-       "ok": false
+       "ok": false,
+       "y": "Treated two different brackets as if they were the same."
       },
       {
        "t": "You should multiply the brackets together",
        "fb": "That would just undo the work.",
-       "ok": false
+       "ok": false,
+       "y": "Undid the grouping instead of repairing it."
       },
       {
        "t": "This grouping has not worked yet, so check signs or reorder terms",
@@ -1960,12 +3127,26 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "Grouping needs the same bracket twice, so compare the two brackets here."
+      },
+      {
        "w": "$x + 4 \\ne x - 4$",
-       "r": "The two brackets are different, so there is no common bracket to take out."
+       "r": "The two brackets are different, so there is no common bracket to take out.",
+       "rules": [
+        [
+         "Factoring by grouping",
+         "$ax + ay + bx + by = (a + b)(x + y)$",
+         "it needs one bracket in both groups"
+        ]
+       ],
+       "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
       },
       {
        "w": "Check the signs, or put the terms in another order",
        "r": "Grouping works only when the brackets match exactly."
+      },
+      {
+       "k": "Multiplying out gives $x^2 + 7x - 12$, which is not $(x + 3)(x + 4) = x^2 + 7x + 12$."
       }
      ],
      "marks": 1
@@ -1983,18 +3164,40 @@ window.UNITS.u2={
        "text": "Factor $x^3 + 4x^2 + 3x + 12$.",
        "sol": [
         {
+         "p": "Pair the first two terms and the last two, then look for a bracket they share."
+        },
+        {
          "w": "$x^2(x + 4) + 3(x + 4)$",
          "r": "Group in pairs. Take $x^2$ out of the first pair and $3$ out of the second.",
-         "m": "M1A1"
+         "m": "M1A1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$x^2$, then $3$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$(x + 4)(x^2 + 3)$",
          "r": "Take out the common bracket. $x^2 + 3$ does not factor.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the shared bracket is $x + 4$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "f": "[[area x 4 | x² 3 | x³ 4x² ; 3x 12]]",
          "c": "Each row has the common factor x + 4."
+        },
+        {
+         "k": "At $x = -4$ the four terms are $-64 + 64 - 12 + 12 = 0$."
         }
        ],
        "ans": "$(x + 4)(x^2 + 3)$"
@@ -2005,18 +3208,40 @@ window.UNITS.u2={
        "text": "Factor $2xy + 6x - 5y - 15$.",
        "sol": [
         {
+         "p": "Two letters change nothing: take a common factor from each pair, choosing its sign to make the brackets agree."
+        },
+        {
          "w": "$2x(y + 3) - 5(y + 3)$",
          "r": "Take $2x$ out of the first pair and $-5$ out of the second, so that the brackets match.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$2x$, then $-5$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$(y + 3)(2x - 5)$",
          "r": "Take out the common bracket.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the shared bracket is $y + 3$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "f": "[[area y 3 | 2x −5 | 2xy 6x ; −5y −15]]",
          "c": "Each row has the common factor y + 3."
+        },
+        {
+         "k": "With $x = 1$ and $y = 1$ the original is $2 + 6 - 5 - 15 = -12$, and $4 \\times (-3) = -12$."
         }
        ],
        "ans": "$(y + 3)(2x - 5)$"
@@ -2037,6 +3262,9 @@ window.UNITS.u2={
        "text": "Factor $5x^2 + 13x - 6$.",
        "sol": [
         {
+         "p": "Look for a pair with product $ac$ and sum $13$, then group."
+        },
+        {
          "w": "$ac = 5 \\times (-6) = -30$, $b = 13$: $\\; 15$ and $-2$",
          "r": "Find two numbers that multiply to $ac$ and add to $b$.",
          "m": "M1"
@@ -2044,19 +3272,35 @@ window.UNITS.u2={
         {
          "w": "$5x^2 + 15x - 2x - 6 = 5x(x + 3) - 2(x + 3)$",
          "r": "Split $13x$ into $15x - 2x$, then factor each pair.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$p = 15$, $q = -2$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$(x + 3)(5x - 2)$",
          "r": "Take out the common bracket.",
-         "m": "A1"
-        },
-        {
-         "n": "Check by expanding: $5x^2 - 2x + 15x - 6 = 5x^2 + 13x - 6$."
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the shared bracket is $x + 3$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "f": "[[area 5x −2 | x 3 | 5x² −2x ; 15x −6]]",
          "c": ""
+        },
+        {
+         "k": "Expanding gives $5x^2 - 2x + 15x - 6$, which collects to the original $5x^2 + 13x - 6$."
         }
        ],
        "ans": "$(x + 3)(5x - 2)$"
@@ -2066,6 +3310,9 @@ window.UNITS.u2={
        "marks": 3,
        "text": "Solve $4x^2 - 8x + 3 = 0$.",
        "sol": [
+        {
+         "p": "Splitting the middle term works here. So does noticing that $4x^2$ is the square of $2x$."
+        },
         {
          "h": "Method 1: Split the middle term"
         },
@@ -2077,12 +3324,33 @@ window.UNITS.u2={
         {
          "w": "$4x^2 - 2x - 6x + 3 = 2x(2x - 1) - 3(2x - 1) = (2x - 1)(2x - 3)$",
          "r": "Split $-8x$, factor each pair, then take out the common bracket.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$p = -2$, $q = -6$"
+          ],
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the shared bracket is $2x - 1$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket.\nEach pair gives the same bracket, and that bracket can then be taken out like any common factor."
         },
         {
          "w": "$(2x - 1)(2x - 3) = 0$, so $x = \\tfrac{1}{2}$ or $x = \\tfrac{3}{2}$",
          "r": "Set each factor equal to zero.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = 2x - 1$, $q = 2x - 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "h": "Method 2: Complete the square"
@@ -2095,16 +3363,38 @@ window.UNITS.u2={
         {
          "w": "$(2x - 2)^2 = 1$",
          "r": "Add $1$ to both sides to make a perfect square on the left.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "the variable is $2x$ and $b = -4$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$2x - 2 = \\pm 1$, so $x = \\tfrac{3}{2}$ or $x = \\tfrac{1}{2}$",
          "r": "Take both square roots, add $2$, then divide by $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$a = 1$, applied to $2x - 2$"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
+        },
+        {
+         "h": "Then"
         },
         {
          "f": "[[plot -1 3 -2 5 | fn 4x^2-8x+3 | pt 0.5,0 sw ½ | pt 1.5,0 se 3/2]]",
          "c": ""
+        },
+        {
+         "k": "Both roots satisfy the equation: $1 - 4 + 3 = 0$ and $9 - 12 + 3 = 0$."
         }
        ],
        "ans": "$x = \\tfrac{1}{2}$ or $x = \\tfrac{3}{2}$"
@@ -2125,9 +3415,20 @@ window.UNITS.u2={
        "text": "Factor $12x^2 - 2x - 4$ completely.",
        "sol": [
         {
+         "p": "\"Completely\" means take out any common number first, and only then factor what is left."
+        },
+        {
          "w": "$2(6x^2 - x - 2)$",
          "r": "Take out the GCF, $2$, first. The numbers become smaller.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "$2$ divides $12$, $2$ and $4$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
         },
         {
          "w": "$ac = 6 \\times (-2) = -12$, $b = -1$: $\\; 3$ and $-4$",
@@ -2137,12 +3438,31 @@ window.UNITS.u2={
         {
          "w": "$2\\big(6x^2 + 3x - 4x - 2\\big) = 2\\big(3x(2x + 1) - 2(2x + 1)\\big)$",
          "r": "Split $-x$ into $3x - 4x$, then factor each pair.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$p = 3$, $q = -4$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$2(2x + 1)(3x - 2)$",
          "r": "Take out the common bracket. Keep the $2$ in front.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring by grouping",
+           "$ax + ay + bx + by = (a + b)(x + y)$",
+           "the shared bracket is $2x + 1$"
+          ]
+         ],
+         "y": "Each pair gives the same bracket, and that bracket can then be taken out like any common factor."
+        },
+        {
+         "k": "At $x = 1$ the question is worth $12 - 2 - 4 = 6$, and $2 \\times 3 \\times 1 = 6$."
         }
        ],
        "ans": "$2(2x + 1)(3x - 2)$"
@@ -2153,6 +3473,9 @@ window.UNITS.u2={
        "text": "Find an integer $k$ for which $2x^2 + kx + 5$ factors into two binomials with positive integer terms.",
        "sol": [
         {
+         "p": "Positive integer terms leave very few possibilities, so list the bracket pairs and expand them."
+        },
+        {
          "w": "$(2x + 1)(x + 5)$ or $(2x + 5)(x + 1)$",
          "r": "The first terms must be $2x$ and $x$. The last terms must be $1$ and $5$, in either order.",
          "m": "M1"
@@ -2160,10 +3483,21 @@ window.UNITS.u2={
         {
          "w": "$k = 10 + 1 = 11$ or $k = 2 + 5 = 7$",
          "r": "Expand each one and read the coefficient of $x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "four products in each case"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "n": "Either value is a correct answer to the question."
+        },
+        {
+         "k": "With $k = 7$ the trinomial is zero at $x = -1$, as the factor $x + 1$ demands."
         }
        ],
        "ans": "$k = 7$ or $k = 11$"
@@ -2433,7 +3767,7 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "f": "[[plot -1 7 -2 9 | fn (x-3)^2 | pt 3,0 s 3]]",
+       "f": "[[plot -1 7 -2 9 | fn (x-3)^2 | pt 3,0 s (3, 0)]]",
        "c": "The graph touches the x-axis once."
       },
       {
@@ -2657,7 +3991,7 @@ window.UNITS.u2={
        "r": "Each bracket is a difference of squares."
       },
       {
-       "f": "[[plot -3 3 -4 8 | grid | fn x^4-5x^2+4 | pt -2,0 sw −2 | pt -1,0 ne −1 | pt 1,0 nw 1 | pt 2,0 se 2]]",
+       "f": "[[plot -3 3 -4 8 | grid | fn x^4-5x^2+4 | pt -2,0 sw (−2, 0) | pt -1,0 ne (−1, 0) | pt 1,0 nw (1, 0) | pt 2,0 se (2, 0)]]",
        "c": "The four factors match the four places where $y = x^4 - 5x^2 + 4$ meets the $x$-axis."
       }
      ],
@@ -2870,7 +4204,7 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "f": "[[plot -3 3 -8 10 | fn x^4-3x^2-4 | pt -2,0 sw −2 | pt 2,0 se 2]]",
+       "f": "[[plot -3 3 -8 10 | fn x^4-3x^2-4 | pt -2,0 sw (−2, 0) | pt 2,0 se (2, 0)]]",
        "c": "The graph crosses the x-axis twice."
       },
       {
@@ -2977,7 +4311,7 @@ window.UNITS.u2={
          "m": "A1"
         },
         {
-         "f": "[[plot -4 4 -20 20 | fn x^4-10x^2+9 | pt -3,0 sw −3 | pt -1,0 nw −1 | pt 1,0 ne 1 | pt 3,0 se 3]]",
+         "f": "[[plot -4 4 -20 20 | fn x^4-10x^2+9 | pt -3,0 sw (−3, 0) | pt -1,0 nw (−1, 0) | pt 1,0 ne (1, 0) | pt 3,0 se (3, 0)]]",
          "c": ""
         }
        ],
@@ -3081,7 +4415,7 @@ window.UNITS.u2={
          "m": "A1"
         },
         {
-         "f": "[[plot -3 3 -30 30 | fn x^5-16x | pt -2,0 nw −2 | pt 0,0 ne 0 | pt 2,0 se 2]]",
+         "f": "[[plot -3 3 -30 30 | fn x^5-16x | pt -2,0 nw (−2, 0) | pt 0,0 ne (0, 0) | pt 2,0 se (2, 0)]]",
          "c": ""
         }
        ],
@@ -3539,7 +4873,7 @@ window.UNITS.u2={
        "r": "Subtract $1$: $\\; 3 - 1$ and $-3 - 1$."
       },
       {
-       "f": "[[plot -6 4 -20 15 | grid | fn 2(x+1)^2-18 | pt -4,0 sw −4 | pt 2,0 se 2]]",
+       "f": "[[plot -6 4 -20 15 | grid | fn 2(x+1)^2-18 | pt -4,0 sw (−4, 0) | pt 2,0 se (2, 0)]]",
        "c": "The solutions are the same distance, $3$, on each side of $x = -1$."
       }
      ],
@@ -4251,7 +5585,7 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "f": "[[plot -1 9 -3 14 | fn x^2-8x+16 | pt 4,0 s 4]]",
+       "f": "[[plot -1 9 -3 14 | fn x^2-8x+16 | pt 4,0 s (4, 0)]]",
        "c": "With k = 16 the graph touches the x-axis once."
       },
       {
@@ -4300,7 +5634,7 @@ window.UNITS.u2={
          "n": "Check by factoring: $(x + 1)(x + 4) = 0$ gives the same solutions."
         },
         {
-         "f": "[[plot -7 2 -4 8 | fn x^2+5x+4 | pt -4,0 sw −4 | pt -1,0 se −1]]",
+         "f": "[[plot -7 2 -4 8 | fn x^2+5x+4 | pt -4,0 sw (−4, 0) | pt -1,0 se (−1, 0)]]",
          "c": ""
         }
        ],
@@ -4661,7 +5995,7 @@ window.UNITS.u2={
      ],
      "sol": [
       {
-       "f": "[[plot -2 2 -2 2 | grid | pt 1,0 ne 1 | pt 0,1 ne i | pt -1,0 nw −1 | pt 0,-1 se −i | xl real part | yl imaginary part]]",
+       "f": "[[plot -2 2 -2 2 | grid | pt 1,0 ne (1, 0) | pt 0,1 ne i | pt -1,0 nw (−1, 0) | pt 0,-1 se −i | xl real part | yl imaginary part]]",
        "c": "Each multiplication by i is a quarter turn: 1, i, −1, −i."
       },
       {
@@ -7152,7 +8486,7 @@ window.UNITS.u2={
    ],
    "sol": [
     {
-     "f": "[[plot -2 8 -11 8 | fn x^2-6x | pt 0,0 sw | pt 6,0 se 6]]",
+     "f": "[[plot -2 8 -11 8 | fn x^2-6x | pt 0,0 sw | pt 6,0 se (6, 0)]]",
      "c": ""
     },
     {
@@ -7725,7 +9059,7 @@ window.UNITS.u2={
        "m": "A1"
       },
       {
-       "f": "[[plot -8 10 -40 25 | fn x^2-2x-35 | pt -5,0 sw −5 | pt 7,0 se 7]]",
+       "f": "[[plot -8 10 -40 25 | fn x^2-2x-35 | pt -5,0 sw (−5, 0) | pt 7,0 se (7, 0)]]",
        "c": ""
       }
      ],
@@ -7797,7 +9131,7 @@ window.UNITS.u2={
        "m": "A1"
       },
       {
-       "f": "[[plot -6 3 -18 12 | fn 3x^2+10x-8 | pt -4,0 sw −4 | pt 0.667,0 se 2/3]]",
+       "f": "[[plot -6 3 -18 12 | fn 3x^2+10x-8 | pt -4,0 sw (−4, 0) | pt 0.667,0 se 2/3]]",
        "c": ""
       }
      ],
@@ -8422,7 +9756,7 @@ window.UNITS.u2={
        "m": "A1"
       },
       {
-       "f": "[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 5,0 ne 5 | xl distance x (m) | yl height h (m)]]",
+       "f": "[[plot 0 6 0 11 | fn -x^2+4x+5 ; 0 5 | pt 5,0 ne (5, 0) | xl distance x (m) | yl height h (m)]]",
        "c": ""
       }
      ],
