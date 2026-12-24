@@ -697,7 +697,7 @@ window.UNITS.r3={
      "id": "r3-p2-m3",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "A student solves a system by substitution and gets $x = 6$. What should they do next?",
+     "stem": "A student solves $y = x - 2$ and $x + y = 10$ by substitution and gets $x = 6$. What should they do next?",
      "opts": [
       {
        "t": "Stop, because the system is solved",
@@ -728,8 +728,8 @@ window.UNITS.r3={
        "p": "Ask what a solution of a system looks like and what is still missing."
       },
       {
-       "w": "Use the equation that gives $y$ in terms of $x$",
-       "r": "It is the quickest way to find the second value.",
+       "w": "$y = 6 - 2 = 4$",
+       "r": "Use the equation that already gives $y$ in terms of $x$.",
        "rules": [
         [
          "Substitution",
@@ -740,8 +740,8 @@ window.UNITS.r3={
        "y": "Equal things have the same value, so swapping them changes nothing."
       },
       {
-       "w": "Write $(6, y)$ and check it in both original equations",
-       "r": "Checking finds errors in either step.",
+       "w": "$(6, 4)$",
+       "r": "Write the pair, and check it in both original equations.",
        "rules": [
         [
          "Solution of a system",
@@ -752,7 +752,7 @@ window.UNITS.r3={
        "y": "On a graph those values are a point on both lines, which is where the lines cross."
       },
       {
-       "k": "For $y = x - 2$ and $x + y = 10$, stopping at $x = 6$ would miss $y = 4$."
+       "k": "In the second equation, $6 + 4 = 10$."
       }
      ],
      "marks": 1

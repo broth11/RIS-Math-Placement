@@ -5332,7 +5332,7 @@ window.UNITS.u2={
      "id": "u2-p8-m3",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "Why is cross multiplying allowed?",
+     "stem": "Why is cross multiplying allowed when you solve $\\dfrac{a}{b} = \\dfrac{c}{d}$, with $b$ and $d$ not zero?",
      "opts": [
       {
        "t": "It multiplies both sides by the same nonzero quantity, $bd$",

@@ -1182,7 +1182,7 @@ What does $\dfrac{x}{x+4} = \dfrac{2}{x}$ become after cross multiplying?
 ~rule Factoring a trinomial | $p = -4$, $q = 2$
 ~check At $x = 4$ the proportion reads $\tfrac48 = \tfrac24$, which is true.
 @@mcq Key idea
-Why is cross multiplying allowed?
+Why is cross multiplying allowed when you solve $\dfrac{a}{b} = \dfrac{c}{d}$, with $b$ and $d$ not zero?
 * It multiplies both sides by the same nonzero quantity, $bd$ :: That keeps the equation true and clears the fractions.
 - It swaps the numerators and denominators :: That is not what happens. ::: Described how the shortcut looks instead of why it works.
 - It works for any two expressions joined by addition :: It needs one fraction on each side of an equals sign. ::: Stretched the shortcut to sums, where it fails.

@@ -4048,7 +4048,7 @@ window.UNITS.r6={
      "id": "r6-p8-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student solves a line and parabola system and gives the answer \"$x = 2$ and $x = 5$\". What is missing?",
+     "stem": "A student solves $y = x^2 - 4x + 6$ and $y = 3x - 4$, and gives the answer \"$x = 2$ and $x = 5$\". What is missing?",
      "opts": [
       {
        "t": "Nothing is missing",
@@ -4079,8 +4079,8 @@ window.UNITS.r6={
        "p": "A solution of a system gives both unknowns."
       },
       {
-       "w": "Substitute $x = 2$ into the line",
-       "r": "Find the matching height.",
+       "w": "$y = 3(2) - 4 = 2$",
+       "r": "Substitute $x = 2$ into the line to find its height.",
        "rules": [
         [
          "Solution of a system",
@@ -4091,11 +4091,15 @@ window.UNITS.r6={
        "y": "On a graph those values are a point on both lines, which is where the lines cross."
       },
       {
-       "w": "Substitute $x = 5$ into the line",
+       "w": "$y = 3(5) - 4 = 11$",
+       "r": "Substitute $x = 5$ into the line in the same way."
+      },
+      {
+       "w": "$(2, 2)$ and $(5, 11)$",
        "r": "Write both answers as points."
       },
       {
-       "k": "Each answer then names a point that lies on both graphs."
+       "k": "The parabola gives the same heights: $2^2 - 4(2) + 6 = 2$ and $5^2 - 4(5) + 6 = 11$."
       }
      ],
      "marks": 1

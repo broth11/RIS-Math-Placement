@@ -1842,7 +1842,7 @@ window.UNITS.t1={
      "id": "t1-p5-m3",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "For the same $f(x) = x^2 - 4$, where is $f(x) < 0$?",
+     "stem": "The graph shows $y = f(x) = x^2 - 4$. Where is $f(x) < 0$?\n\n[[plot -5 5 -6 8 | 1,0,-4 | @ -2,0 2,0 0,-4]]",
      "opts": [
       {
        "t": "$(-2, 2)$",
@@ -5997,7 +5997,7 @@ window.UNITS.t1={
      "id": "t1-p15-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "The graph touches the $x$-axis at $x = -2$. Which factor must the polynomial contain?",
+     "stem": "The graph of a polynomial touches the $x$-axis at $x = -2$. Which factor must the polynomial contain?",
      "opts": [
       {
        "t": "$(x + 2)^2$",

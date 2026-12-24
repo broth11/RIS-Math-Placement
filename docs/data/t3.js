@@ -1679,7 +1679,7 @@ window.UNITS.t3={
      "id": "t3-p5-m2",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "For the same $f$, what is the vertical asymptote?",
+     "stem": "$f(x) = \\dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What is the vertical asymptote of $y = f(x)$?",
      "opts": [
       {
        "t": "$x = -3$",
@@ -1735,7 +1735,7 @@ window.UNITS.t3={
      "id": "t3-p5-m3",
      "type": "mcq",
      "kind": "Conclusion",
-     "stem": "For the same $f$, what is $f(x)$ approaching as $x \\to \\infty$?",
+     "stem": "$f(x) = \\dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What value does $f(x)$ approach as $x \\to \\infty$?",
      "opts": [
       {
        "t": "$-\\tfrac13$",
@@ -3952,7 +3952,7 @@ window.UNITS.t3={
      "id": "t3-p11-m1",
      "type": "mcq",
      "kind": "First step",
-     "stem": "After swapping in $y = \\dfrac{2}{x - 1}$, which equation do you get?",
+     "stem": "To find the inverse of $y = \\dfrac{2}{x - 1}$, you first swap $x$ and $y$. Which equation do you get?",
      "opts": [
       {
        "t": "$x = \\dfrac{y - 1}{2}$",

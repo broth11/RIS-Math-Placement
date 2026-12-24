@@ -374,7 +374,7 @@ $f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What happens at $x = 2$?
 ~rule Hole in a graph | the factor is $x - 2$
 ~check Near $x = 2$ the values are close to $\dfrac35$, so nothing shoots off.
 @@mcq Common mistake
-For the same $f$, what is the vertical asymptote?
+$f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What is the vertical asymptote of $y = f(x)$?
 * $x = -3$ :: This factor stays in the denominator.
 - $x = 2$ :: That is a hole. ::: $x - 2$ cancels, so it leaves a hole and not an asymptote.
 - $x = -1$ :: That is the zero. ::: $x + 1$ is in the numerator, which gives the $x$-intercept.
@@ -385,7 +385,7 @@ For the same $f$, what is the vertical asymptote?
 ~rule Excluded values
 ~check At $x = -3$ the top, $x + 1$, is $-2$, not zero.
 @@mcq Conclusion
-For the same $f$, what is $f(x)$ approaching as $x \to \infty$?
+$f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What value does $f(x)$ approach as $x \to \infty$?
 * $1$ :: Degrees match with leading coefficients $1$.
 - $0$ :: The top has the same degree. ::: The top and bottom have the same degree, so the value does not die away to $0$.
 - $\infty$ :: The degrees are equal. ::: It would grow without limit only if the top had the higher degree.
@@ -834,7 +834,7 @@ Multiplying by the LCD is used to
 @@page 11 | Inverse of a rational function | 3.11 | 10 | Inverses | NC
 Swap x and y, clear the denominator and solve for y.
 @@mcq First step
-After swapping in $y = \dfrac{2}{x - 1}$, which equation do you get?
+To find the inverse of $y = \dfrac{2}{x - 1}$, you first swap $x$ and $y$. Which equation do you get?
 * $x = \dfrac{2}{y - 1}$ :: Every $x$ and $y$ changes places.
 - $x = \dfrac{2}{x - 1}$ :: $y$ was not swapped. ::: Only $x$ and $y$ trade places. Here $y$ was left in place of $x$.
 - $y = \dfrac{2}{y - 1}$ :: $x$ was not swapped. ::: $x$ was not swapped, so $y$ appears on both sides.

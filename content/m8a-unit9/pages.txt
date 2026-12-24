@@ -353,15 +353,17 @@ For $y = x^2$ and $y = 5x + 24$, first
 ~check Factoring gives $(x - 8)(x + 3)$, so the two graphs meet twice.
 ?? expand((x-8)*(x+3))==x**2-5*x-24
 @@mcq Common mistake
-A student solves a system and gives only $x = -3$ and $x = 8$. What is missing?
+A student solves the system $y = x^2$ and $y = 5x + 24$, and gives the answer $x = -3$ and $x = 8$. What is missing?
 * The $y$-values: each solution is a point :: Put each $x$ into one equation.
 - A third $x$ :: A quadratic has two roots. ::: A degree two equation has no third root to find.
 - The vertex :: That is not a solution. ::: The vertex is not on the line here, so it solves nothing.
 - Nothing :: A system needs pairs. ::: A solution of a system is an ordered pair, not one number.
 ~plan A system has two unknowns, so each answer needs both.
->> Solutions are $(x, y)$ || Find $y$ for each $x$.
+>> $(-3)^2 = 9$ and $8^2 = 64$ || A solution is a point $(x, y)$, so find $y$ for each $x$.
+>> $(-3, 9)$ and $(8, 64)$ || Write each pair together.
 ~rule Solution of a system | each $x$ needs its matching $y$
-~check If the system were $y = x^2$ and $y = 5x + 24$, the points would be $(-3, 9)$ and $(8, 64)$.
+~check The line gives the same heights: $5(-3) + 24 = 9$ and $5(8) + 24 = 64$.
+?? solve(x**2-5*x-24,x)==[-3,8] and 5*(-3)+24==9 and 5*8+24==64
 @@frq Basic | Substitute
 (a) [3] Solve $y = x^2$ and $y = x + 6$.
 ~plan Set the two expressions for $y$ equal, solve for $x$, then find each $y$.

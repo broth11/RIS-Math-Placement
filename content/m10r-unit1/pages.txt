@@ -435,7 +435,9 @@ The graph shows $y = f(x) = x^2 - 4$. On which interval is $f$ decreasing?
 ~rule Increasing and decreasing
 ~check $f(-3) = 5$ and $f(-1) = -3$: moving right, the value goes down.
 @@mcq Conclusion
-For the same $f(x) = x^2 - 4$, where is $f(x) < 0$?
+The graph shows $y = f(x) = x^2 - 4$. Where is $f(x) < 0$?
+
+[[plot -5 5 -6 8 | 1,0,-4 | @ -2,0 2,0 0,-4]]
 * $(-2, 2)$ :: The graph is below the $x$-axis between its zeros.
 - $(-\infty, 0)$ :: This is where $f$ decreases. ::: That is where the graph is falling, which answers a different question.
 - $[-2, 2]$ :: At $\pm 2$ the value is $0$, not negative. ::: Included the zeros, where the value equals $0$ and is not below it.
@@ -1305,7 +1307,7 @@ Which equation has a repeated root?
 ~check Its only solution is $3$, counted twice, where the parabola just touches the axis.
 ?? discriminant(x**2-6*x+9,x)==0
 @@mcq Common mistake
-The graph touches the $x$-axis at $x = -2$. Which factor must the polynomial contain?
+The graph of a polynomial touches the $x$-axis at $x = -2$. Which factor must the polynomial contain?
 * $(x + 2)^2$ :: Touching needs an even power.
 - $(x - 2)^2$ :: This touches at $x = 2$. ::: The sign inside is reversed, so that factor is zero at $2$.
 - $x + 2$ :: A single factor makes the graph cross. ::: With power $1$ the sign changes and the graph crosses.

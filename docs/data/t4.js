@@ -584,7 +584,7 @@ window.UNITS.t4={
      "id": "t4-p2-m3",
      "type": "mcq",
      "kind": "Key idea",
-     "stem": "Which calculator mode must you check?",
+     "stem": "You are about to use a calculator to find $14 \\sin 32^\\circ$. Which setting must you check first?",
      "opts": [
       {
        "t": "Fix 2",

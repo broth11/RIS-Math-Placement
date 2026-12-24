@@ -70,3 +70,16 @@ Do not change a question, an option, an answer or a mark during the pass, except
 ## Corrections to questions or answers
 
 - Math 10 Regular Unit 1, absolute value inequalities, multiple choice on $|x + 3| > -2$: the option "$x < -1$ or $x > -5$" describes every real number, so it was also correct. It is now "$x < -5$ or $x > -1$", with new feedback. The answer is unchanged.
+
+## Questions rewritten to stand on their own (24 December 2026)
+
+Rule: no question may rely on another. Every question stem on the site was read, outside IB HL Units 1 and 2 (listed in DEPENDS.md, fixed after their solutions are written). No answer, option or mark changed.
+
+- AP Precalculus Unit 3, skill 5, multiple choice 2 and 3 ("For the same f"): each now states f(x).
+- AP Precalculus Unit 1, "For the same f(x) = x^2 - 4, where is f(x) < 0?": now stands alone, with its graph.
+- AP Precalculus Unit 1, "The graph touches the x-axis": now "The graph of a polynomial".
+- AP Precalculus Unit 3, "After swapping in y = 2/(x - 1)": now says it is finding an inverse.
+- AP Precalculus Unit 4, "Which calculator mode must you check?": now says what is being calculated.
+- Math 9 Accelerated Unit 9, "A student solves a system": the two equations are now stated.
+- Math 10 Regular Unit 3 ("gets x = 6") and Unit 6 ("x = 2 and x = 5"): the equations are now stated, and the solutions show the y-values.
+- Math 10 Accelerated Unit 2, "Why is cross multiplying allowed?": the form of the equation is now stated.

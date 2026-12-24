@@ -1639,7 +1639,7 @@ window.UNITS.f9={
      "id": "f9-p5-m3",
      "type": "mcq",
      "kind": "Common mistake",
-     "stem": "A student solves a system and gives only $x = -3$ and $x = 8$. What is missing?",
+     "stem": "A student solves the system $y = x^2$ and $y = 5x + 24$, and gives the answer $x = -3$ and $x = 8$. What is missing?",
      "opts": [
       {
        "t": "Nothing",
@@ -1670,8 +1670,12 @@ window.UNITS.f9={
        "p": "A system has two unknowns, so each answer needs both."
       },
       {
-       "w": "Solutions are $(x, y)$",
-       "r": "Find $y$ for each $x$.",
+       "w": "$(-3)^2 = 9$ and $8^2 = 64$",
+       "r": "A solution is a point $(x, y)$, so find $y$ for each $x$."
+      },
+      {
+       "w": "$(-3, 9)$ and $(8, 64)$",
+       "r": "Write each pair together.",
        "rules": [
         [
          "Solution of a system",
@@ -1682,7 +1686,7 @@ window.UNITS.f9={
        "y": "On a graph those values are a point on both lines, which is where the lines cross."
       },
       {
-       "k": "If the system were $y = x^2$ and $y = 5x + 24$, the points would be $(-3, 9)$ and $(8, 64)$."
+       "k": "The line gives the same heights: $5(-3) + 24 = 9$ and $5(8) + 24 = 64$."
       }
      ],
      "marks": 1

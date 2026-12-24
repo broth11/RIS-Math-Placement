@@ -136,7 +136,7 @@ $\tan 40^\circ = \dfrac{7}{x}$. What is $x$?
 >> $x = \dfrac{7}{\tan 40^\circ}$ || Divide both sides by $\tan 40^\circ$.
 ~check $40^\circ$ is below $45^\circ$, so the side facing it is the shorter leg. So $x$ must be more than $7$, and it is about $8.3$.
 @@mcq Key idea
-Which calculator mode must you check?
+You are about to use a calculator to find $14 \sin 32^\circ$. Which setting must you check first?
 * Degrees :: The angles are in degrees.
 - Radians :: The given angles would be read wrongly. ::: Radians measure angles differently, so $32^\circ$ would be read as $32$ radians.
 - Grads :: These are not used here. ::: Grads split a right angle into $100$ parts, which no question here uses.

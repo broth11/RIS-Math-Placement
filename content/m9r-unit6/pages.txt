@@ -876,16 +876,18 @@ Setting a line equal to a parabola gives a quadratic with a discriminant of $-7$
 ~rule Intersections | no solution means no meeting point
 ~check In the example, $x^2 - 2x + 3$ stays at $2$ or above and never meets $y = -2$.
 @@mcq Common mistake
-A student solves a line and parabola system and gives the answer "$x = 2$ and $x = 5$". What is missing?
+A student solves $y = x^2 - 4x + 6$ and $y = 3x - 4$, and gives the answer "$x = 2$ and $x = 5$". What is missing?
 * The $y$-coordinate for each $x$ :: Each solution of a system is a point.
 - A third solution :: A line and a parabola meet at most twice. ::: Expected a third solution from a line and a parabola.
 - The vertex :: The vertex is usually not a solution. ::: Added the turning point, which is not a meeting point in general.
 - Nothing is missing :: Two unknowns need two values for each solution. ::: Did not notice that a system has two unknowns.
 ~plan A solution of a system gives both unknowns.
->> Substitute $x = 2$ into the line || Find the matching height.
+>> $y = 3(2) - 4 = 2$ || Substitute $x = 2$ into the line to find its height.
 ~rule Solution of a system | each solution is a point
->> Substitute $x = 5$ into the line || Write both answers as points.
-~check Each answer then names a point that lies on both graphs.
+>> $y = 3(5) - 4 = 11$ || Substitute $x = 5$ into the line in the same way.
+>> $(2, 2)$ and $(5, 11)$ || Write both answers as points.
+~check The parabola gives the same heights: $2^2 - 4(2) + 6 = 2$ and $5^2 - 4(5) + 6 = 11$.
+?? solve(x**2-7*x+10,x)==[2,5] and 3*2-4==2 and 3*5-4==11
 @@frq Basic | Factor the difference
 (a) [4] Solve $y = x^2$ and $y = 2x + 8$.
 ~plan Both equations give $y$, so set the two expressions equal.
