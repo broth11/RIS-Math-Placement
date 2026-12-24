@@ -1,43 +1,147 @@
-@@mcq 1,3 | Key idea
-Which parabola opens downward and has vertex $(0, 4)$?
-* $y = -2x^2 + 4$ :: The leading number is negative and $c = 4$.
-- $y = 2x^2 + 4$ :: That opens upward.
-- $y = -2x^2 - 4$ :: The vertex is $(0, -4)$.
-- $y = -(x + 4)^2$ :: The vertex is $(-4, 0)$.
->> [[plot -4 4 -6 6 | fn -2x^2+4 | pt 0,4 ne (0, 4)]]
->> $a < 0$ and $c = 4$ || Read the sign and the constant.
-@@mcq 6 | First step
-The $y$-values $4, 8, 16, 32$ for $x = 1, 2, 3, 4$ are best modeled by
-* an exponential function :: Each value doubles.
-- a linear function :: The differences are not constant.
-- a quadratic function :: The second differences are not constant.
+@@mcq 1 | Compare shapes
+Compared with the graph of $y = x^2$, the graph of $y = -3x^2$
+* is narrower and opens downward :: $|{-3}| > 1$ makes it narrower and the minus sign turns it over.
+- is wider and opens downward :: A wider graph needs $|a| < 1$.
+- is narrower and opens upward :: A negative $a$ opens downward.
+- moves down $3$ units :: Multiplying changes the shape, not the position of the vertex.
+>> [[plot -4 4 -10 10 | 1,0,0 | -3,0,0]] || The dashed curve is y = −3x².
+>> $|a| = 3 > 1$ and $a < 0$ || Read the size and the sign of $a$.
+?? abs(-3)>1
+@@mcq 2 | Find the focus
+The focus of $y = \dfrac{1}{12}x^2$ is
+* $(0, 3)$ :: $4p = 12$, so $p = 3$.
+- $(0, 12)$ :: $12$ is $4p$, not $p$.
+- $(3, 0)$ :: The focus is on the axis of symmetry, which is the $y$-axis.
+- $(0, \frac{1}{12})$ :: That is the value of $a$.
+>> $y = \dfrac{1}{4p}x^2$, so $4p = 12$ || Compare with the standard form.
+>> $p = 3$, focus $(0, 3)$ || Divide by $4$.
+?? R(12,4)==3
+@@mcq 3 | Vertex
+The vertex of $y = 2x^2 - 7$ is
+* $(0, -7)$ :: The constant moves the vertex down $7$.
+- $(0, 7)$ :: The sign of the constant matters.
+- $(2, -7)$ :: The $2$ changes the width, not the vertex.
+- $(-7, 0)$ :: The constant moves the graph up or down.
+>> $y = ax^2 + c$ has vertex $(0, c)$ || Read $c = -7$.
+?? 2*0**2-7==-7
+@@mcq 4 | Shift down
+The graph of $y = x^2 + 5$ is moved down $8$ units. The new equation is
+* $y = x^2 - 3$ :: $5 - 8 = -3$.
+- $y = x^2 + 13$ :: That moves the graph up.
+- $y = (x - 8)^2 + 5$ :: That moves the graph sideways.
+- $y = -8x^2 + 5$ :: That changes the shape.
+>> $y = x^2 + 5 - 8 = x^2 - 3$ || Subtract $8$ from the output.
+?? 5-8==-3
+@@mcq 5 | Axis of symmetry
+The axis of symmetry of $y = 3x^2 - 12x + 1$ is
+* $x = 2$ :: $-\dfrac{-12}{2(3)} = 2$.
+- $x = -2$ :: There is a minus sign in the formula and $b$ is negative.
+- $x = 4$ :: Divide by $2a = 6$.
+- $x = 1$ :: That is the constant term.
+>> $x = -\dfrac{b}{2a} = -\dfrac{-12}{2(3)} = 2$ || Substitute $a = 3$ and $b = -12$.
+?? R(12,6)==2
+@@mcq 6 | Which model
+For $x = 1, 2, 3, 4$ the values of $y$ are $5, 10, 20, 40$. The best model is
+* exponential :: Each value is twice the one before.
+- linear :: The differences $5, 10, 20$ are not constant.
+- quadratic :: The second differences $5, 10$ are not constant.
 - none of these :: There is a constant ratio.
->> $\dfrac{8}{4} = \dfrac{16}{8} = 2$ || Check the ratios.
-?? R(8,4)==R(16,8)==2
-@@frq 2 | On-level | Focus
-(a) [3] A parabola has equation $y = \dfrac{1}{20}x^2$. Find its focus.
->> $\dfrac{1}{4p} = \dfrac{1}{20}$ || Compare with the focus form. || M1
->> $4p = 20$ || Take reciprocals of both sides. || M1
->> $(0, 5)$ || The focus is at height $p$. || A1
->> [[plot -14 14 -3 11 | fn x^2/20 | pt 0,5 ne (0, 5)]]
-= $(0, 5)$
-?? R(1,4*5)==R(1,20)
-@@frq 4,5 | Advanced | Two forms
-Let $f(x) = x^2 - 8x + 7$.
-(a) [3] Find the axis of symmetry and the vertex.
->> $x = -\dfrac{-8}{2} = 4$ || Use the axis formula. || M1
->> $f(4) = 16 - 32 + 7$ || Put $x = 4$ into the rule. || M1
->> Vertex $(4, -9)$ || Write the point. || A1
->> [[plot -1 9 -10 8 | fn x^2-8x+7 | va 4 | pt 4,-9 se (4, −9)]]
-= $x = 4$, $(4, -9)$
-?? 16-32+7==-9
-(b) [2] Write $f$ in the form $(x - h)^2 + k$.
->> $h = 4$ and $k = -9$ || Use the vertex. || M1
->> $f(x) = (x - 4)^2 - 9$ || Write the vertex form. || A1
-= $(x - 4)^2 - 9$
-?? expand((x-4)**2-9)==x**2-8*x+7
-(c) [2] Give the range.
->> The parabola opens upward || Read the leading coefficient. || M1
->> $f(x) \ge -9$ || The vertex is the lowest point. || A1
-= $f(x) \ge -9$
-?? 0-9==-9
+>> [[plot 0 5 0 45 | dots 1,5 2,10 3,20 4,40]] || The curve climbs faster and faster.
+>> $\dfrac{10}{5} = \dfrac{20}{10} = \dfrac{40}{20} = 2$ || Check the ratios of the values.
+?? R(10,5)==R(20,10)==R(40,20)
+@@frq 1 | Basic | Graph a parabola
+(a) [3] Graph $y = \dfrac12 x^2$ and compare it with $y = x^2$.
+>> Points $(0, 0)$, $(\pm 2, 2)$, $(\pm 4, 8)$ || Make a table of values. || M1
+>> [[plot -5 5 -1 10 | 0.5,0,0 | 1,0,0 | pt 4,8 e (4, 8) | pt -4,8 w (−4, 8)]] || Draw a smooth curve through the points. The dashed curve is y = x². || A1
+>> It is wider than $y = x^2$, with the same vertex and direction || Compare the two curves. || A1
+= Wider than $y = x^2$
+?? R(1,2)*16==8
+@@frq 2 | On-level | From the focus
+(a) [3] A parabola has its vertex at the origin and focus $(0, -5)$. Write its equation and say which way it opens.
+>> $p = -5$ || Read $p$ from the focus. || M1
+>> $y = -\dfrac{1}{20}x^2$ || Use $y = \dfrac{1}{4p}x^2$. || A1
+>> It opens downward, because the focus is below the vertex || Compare the focus with the vertex. || A1
+>> [[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus]]
+= $y = -\dfrac{1}{20}x^2$, opening downward
+?? 4*(-5)==-20
+@@frq 3 | On-level | Move it down
+(a) [3] Graph $y = x^2 - 4$ and give its zeros.
+>> Move the graph of $y = x^2$ down $4$ units || Use the constant $-4$. || M1
+>> [[plot -5 5 -5 6 | 1,0,-4 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0) | pt 0,-4 se (0, −4)]] || The vertex is (0, −4). || A1
+>> Zeros $x = -2$ and $x = 2$ || Read where the graph meets the $x$-axis. || A1
+= $x = -2$ and $x = 2$
+?? 2**2-4==0 and (-2)**2-4==0
+@@frq 4 | On-level | Reflect and shift
+(a) [3] Describe how to get $y = -x^2 + 6$ from $y = x^2$, and give the range.
+>> Reflect in the $x$-axis || The minus sign turns the graph over. || A1
+>> Then move up $6$ units || The constant shifts the graph. || A1
+>> Range $y \le 6$ || The vertex $(0, 6)$ is the highest point. || A1
+>> [[plot -5 5 -6 8 | -1,0,6 | 1,0,0 | pt 0,6 ne (0, 6)]] || The dashed curve is y = x².
+= Reflect in the $x$-axis, move up $6$; $y \le 6$
+?? -0+6==6
+@@frq 5 | On-level | Key features
+Let $y = x^2 - 6x + 5$.
+(a) [2] Find the axis of symmetry and the vertex.
+>> $x = -\dfrac{b}{2a} = -\dfrac{-6}{2(1)} = 3$ || Substitute $a = 1$ and $b = -6$. || M1
+>> $9 - 18 + 5 = -4$, vertex $(3, -4)$ || Put $x = 3$ into the equation. || A1
+= $x = 3$, $(3, -4)$
+?? 9-18+5==-4
+(b) [2] Give the $y$-intercept and the range.
+>> $y$-intercept $5$ || Put $x = 0$ into the equation. || A1
+>> Range $y \ge -4$ || The parabola opens upward. || A1
+>> [[plot -1 7 -5 7 | 1,-6,5 | pt 3,-4 s (3, −4) | pt 0,5 e (0, 5)]]
+= $5$ and $y \ge -4$
+?? 0-0+5==5
+@@frq 6 | On-level | Spot the model
+| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4
+| $y$ ¦ 3 ¦ 12 ¦ 27 ¦ 48
+
+(a) [2] Is the function linear, exponential or quadratic? Explain.
+>> Differences $9, 15, 21$, second differences $6, 6$ || Take differences twice. || M1
+>> Quadratic, because the second differences are constant || Name the model. || R1
+= Quadratic
+?? 12-3==9 and 27-12==15 and 48-27==21
+(b) [1] Write its equation.
+>> $y = 3x^2$ || Check $3 = a(1)^2$ gives $a = 3$. || A1
+= $y = 3x^2$
+?? [3*n**2 for n in [1,2,3,4]]==[3,12,27,48]
+@@frq 3,5 | Multistage | A water jet
+The height $y$ m of water from a fountain, $x$ m from the nozzle, is $y = -0.5x^2 + 3x$.
+
+[[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | xl x (m) | yl y (m)]]
+
+(a) [2] Find the axis of symmetry.
+>> $x = -\dfrac{b}{2a} = -\dfrac{3}{2(-0.5)}$ || Substitute $a = -0.5$ and $b = 3$. || M1
+>> $x = 3$ || Work out the value. || A1
+= $x = 3$
+?? -3/(2*(-0.5))==3
+(b) [2] Find the greatest height of the water.
+>> $y = -0.5(3)^2 + 3(3)$ || Put $x = 3$ into the equation. || M1
+>> $4.5$ m || Work out the value. || A1
+= $4.5$ m
+?? -R(1,2)*9+9==R(9,2)
+(c) [2] How far from the nozzle does the water land?
+>> $-0.5x(x - 6) = 0$ || The height is zero at the ground. Factor. || M1
+>> $6$ m || The other root, $x = 0$, is the nozzle. || A1
+= $6$ m
+?? -R(1,2)*36+18==0
+@@frq 1,2 | Multistage | A satellite dish
+The cross-section of a dish is the parabola $y = \dfrac{1}{40}x^2$, in centimeters. The dish is $60$ cm wide.
+
+[[plot -35 35 -4 28 | fn x^2/40 ; -30 30 | seg -30,22.5 30,22.5 | tag 0,23 n 60 cm]]
+
+(a) [2] Find the focus, where the receiver is placed.
+>> $4p = 40$, so $p = 10$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
+>> Focus $(0, 10)$ || The focus is $p$ units above the vertex. || A1
+= $(0, 10)$
+?? R(40,4)==10
+(b) [2] How deep is the dish?
+>> $y = \dfrac{1}{40}(30)^2$ || The rim is $30$ cm each side of the middle. || M1
+>> $22.5$ cm || Work out the value. || A1
+= $22.5$ cm
+?? R(900,40)==R(45,2)
+(c) [2] How far below the rim is the receiver?
+>> $22.5 - 10$ || Subtract the height of the focus from the depth. || M1
+>> $12.5$ cm || Work out the difference. || A1
+= $12.5$ cm
+?? R(45,2)-10==R(25,2)

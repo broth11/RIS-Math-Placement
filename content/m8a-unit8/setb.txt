@@ -1,0 +1,173 @@
+@@mcq 1 | Match the graph
+Which equation matches the graph?
+
+[[plot -4 4 -1 10 | 4,0,0 | pt 1,4 e (1, 4)]]
+
+* $y = 4x^2$ :: $4 = a(1)^2$ gives $a = 4$.
+- $y = \dfrac14 x^2$ :: That passes through $(1, \frac14)$.
+- $y = x^2 + 4$ :: That has its vertex at $(0, 4)$.
+- $y = -4x^2$ :: That opens downward.
+>> $y = ax^2$ through $(1, 4)$ gives $a = 4$ || Put the point into the equation.
+?? 4*1**2==4
+@@mcq 2 | From the focus
+A parabola has its vertex at the origin and focus $(0, -2)$. Its equation is
+* $y = -\dfrac18 x^2$ :: $p = -2$, so $\dfrac{1}{4p} = -\dfrac18$.
+- $y = \dfrac18 x^2$ :: The focus is below the vertex, so $a$ is negative.
+- $y = -2x^2$ :: $-2$ is $p$, not $a$.
+- $y = -\dfrac12 x^2$ :: Use $\dfrac{1}{4p}$, not $\dfrac{1}{p}$.
+>> $y = \dfrac{1}{4p}x^2$ with $p = -2$ || Substitute into the standard form.
+?? R(1,4*(-2))==-R(1,8)
+@@mcq 3 | Read two features
+Which function has $y$-intercept $4$ and opens downward?
+* $y = -x^2 + 4$ :: $a < 0$ and $c = 4$.
+- $y = x^2 + 4$ :: It opens upward.
+- $y = -4x^2$ :: Its $y$-intercept is $0$.
+- $y = -x^2 - 4$ :: Its $y$-intercept is $-4$.
+>> $y = ax^2 + c$ opens downward when $a < 0$ and crosses at $(0, c)$ || Check the sign of $a$ and the value of $c$.
+?? -0+4==4
+@@mcq 4 | Flip it
+The graph of $y = x^2 + 3$ is reflected in the $x$-axis. The new equation is
+* $y = -x^2 - 3$ :: Every output changes sign.
+- $y = -x^2 + 3$ :: The $3$ changes sign too.
+- $y = x^2 - 3$ :: That is a shift down, not a reflection.
+- $y = (-x)^2 + 3$ :: That reflects in the $y$-axis and gives the same graph.
+>> $y = -(x^2 + 3) = -x^2 - 3$ || Multiply the whole output by $-1$.
+>> [[plot -4 4 -10 10 | 1,0,3 | -1,0,-3]] || The dashed curve is the reflection.
+?? -(2**2+3)==-2**2-3
+@@mcq 5 | Which axis
+Which function has axis of symmetry $x = -1$?
+* $y = x^2 + 2x + 5$ :: $-\dfrac{2}{2(1)} = -1$.
+- $y = x^2 - 2x + 5$ :: Its axis is $x = 1$.
+- $y = x^2 + x + 5$ :: Its axis is $x = -\frac12$.
+- $y = x^2 - 1$ :: Its axis is $x = 0$.
+>> $x = -\dfrac{b}{2a}$, so $b = 2a$ is needed || Use the axis formula.
+?? -R(2,2)==-1
+@@mcq 6 | Linear situation
+Which situation is modeled by a linear function?
+* a taxi fare with a fixed fee and a price for each kilometer :: It rises by the same amount each kilometer.
+- savings that double each year :: That has a constant ratio, so it is exponential.
+- the area of a square as its side grows :: The area is $s^2$, which is quadratic.
+- the height of a ball thrown into the air :: It rises and then falls.
+>> [[plot 0 8 0 60 | line 6,10 | xl distance (km) | yl fare]] || Equal steps in distance give equal steps in fare.
+>> A constant amount of change gives a linear function || Look at how the value changes.
+?? (10+6*2)-(10+6)==6
+@@frq 1 | Basic | Find the value of a
+The graph of $y = ax^2$ passes through $(2, -12)$.
+
+[[plot -4 4 -18 3 | -3,0,0 | pt 2,-12 e (2, −12)]]
+
+(a) [2] Find $a$.
+>> $-12 = a(2)^2$ || Put the point into the equation. || M1
+>> $a = -3$ || Divide by $4$. || A1
+= $a = -3$
+?? -3*4==-12
+(b) [1] Describe the shape compared with $y = x^2$.
+>> Narrower and opening downward || $|a| = 3$ and $a < 0$. || A1
+= Narrower, opening downward
+?? abs(-3)>1
+@@frq 2 | On-level | Level with the focus
+A parabola has equation $y = \dfrac{1}{16}x^2$.
+(a) [2] Find its focus.
+>> $4p = 16$, so $p = 4$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
+>> Focus $(0, 4)$ || The focus is $p$ units above the vertex. || A1
+= $(0, 4)$
+?? R(16,4)==4
+(b) [1] Show that the point $(8, 4)$ is on the parabola, level with the focus.
+>> $\dfrac{1}{16}(8)^2 = 4$ || Put $x = 8$ into the equation. The result matches the height of the focus. || A1
+>> [[plot -12 12 -2 9 | fn x^2/16 | pt 0,4 nw focus | pt 8,4 e (8, 4) | guide 0,4 8,4]]
+= AG
+?? R(64,16)==4
+@@frq 3 | On-level | A dropped ball
+A ball is dropped from a tower. Its height in meters after $t$ seconds is $h = -5t^2 + 45$.
+
+[[plot 0 4 0 50 | fn -5*x^2+45 ; 0 3 | xl t (s) | yl h (m)]]
+
+(a) [1] From what height is it dropped?
+>> $45$ m || Put $t = 0$ into the function. || A1
+= $45$ m
+?? -5*0+45==45
+(b) [2] When does it hit the ground?
+>> $-5t^2 + 45 = 0$, so $t^2 = 9$ || The height is zero on the ground. || M1
+>> $t = 3$ s || Time cannot be negative. || A1
+= After $3$ s
+?? -5*9+45==0
+@@frq 4 | On-level | Write from the graph
+The graph is $y = x^2$ reflected and moved.
+
+[[plot -4 4 -6 6 | -1,0,4 | pt 0,4 ne (0, 4) | pt 2,0 ne (2, 0)]]
+
+(a) [2] Write its equation.
+>> $y = -x^2 + c$ with $c = 4$ || The graph opens downward with vertex $(0, 4)$. || M1
+>> $y = -x^2 + 4$ || Check with $(2, 0)$: $-4 + 4 = 0$. || A1
+= $y = -x^2 + 4$
+?? -2**2+4==0
+(b) [1] Give the range.
+>> $y \le 4$ || The vertex is the highest point. || A1
+= $y \le 4$
+?? -0+4==4
+@@frq 5 | On-level | Highest point
+Let $y = -2x^2 + 8x$.
+(a) [2] Find the zeros.
+>> $-2x(x - 4) = 0$ || Factor out $-2x$. || M1
+>> $x = 0$ and $x = 4$ || Set each factor equal to zero. || A1
+= $x = 0$ and $x = 4$
+?? -2*16+32==0
+(b) [2] Find the vertex and the range.
+>> $x = \dfrac{0 + 4}{2} = 2$, $y = 8$ || The vertex is halfway between the zeros. || A1
+>> Range $y \le 8$ || The parabola opens downward. || A1
+>> [[plot -1 5 -3 10 | -2,8,0 | pt 2,8 n (2, 8)]]
+= $(2, 8)$ and $y \le 8$
+?? -2*4+16==8
+@@frq 6 | On-level | A steady pattern
+| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4
+| $y$ ¦ 6 ¦ 10 ¦ 14 ¦ 18
+
+(a) [2] Which kind of function is this? Write its equation.
+>> Linear, because the differences are all $4$ || Take the differences. || M1
+>> $y = 4x + 2$ || Use slope $4$ and the point $(1, 6)$. || A1
+= $y = 4x + 2$
+?? [4*n+2 for n in [1,2,3,4]]==[6,10,14,18]
+(b) [1] For which $x$ is $y = 50$?
+>> $x = 12$ || Solve $4x + 2 = 50$. || A1
+= $x = 12$
+?? 4*12+2==50
+@@frq 3,5 | Multistage | A boat under a bridge
+The arch of a bridge is $y = -\dfrac18 x^2 + x$, where $x$ and $y$ are in meters and $y = 0$ is the water.
+
+[[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | xl x (m) | yl y (m)]]
+
+(a) [2] Find how wide the arch is at water level.
+>> $-\dfrac18 x(x - 8) = 0$ || The height is zero at the water. Factor. || M1
+>> $8$ m || The zeros are $x = 0$ and $x = 8$. || A1
+= $8$ m
+?? -R(64,8)+8==0
+(b) [2] Find the greatest height of the arch.
+>> $x = 4$ || The axis of symmetry is halfway between the zeros. || M1
+>> $y = -2 + 4 = 2$ m || Put $x = 4$ into the equation. || A1
+= $2$ m
+?? -R(16,8)+4==2
+(c) [2] A flat boat stands $1.5$ m above the water. What is the widest it can be to pass through?
+>> $-\dfrac18 x^2 + x = 1.5$, so $x^2 - 8x + 12 = 0$ || Set the height equal to $1.5$ and multiply by $-8$. || M1
+>> $x = 2$ and $x = 6$, so just under $4$ m || Factor and subtract the positions. || A1
+= $4$ m
+?? -R(4,8)+2==R(3,2) and -R(36,8)+6==R(3,2)
+@@frq 1,2 | Multistage | A torch reflector
+The cross-section of a reflector is $y = ax^2$. Its rim is $12$ cm wide and it is $3$ cm deep.
+
+[[plot -8 8 -1 5 | fn x^2/12 ; -6 6 | seg -6,3 6,3 | tag 0,3.2 n 12 cm | pt 6,3 e (6, 3)]]
+
+(a) [2] Find $a$.
+>> $3 = a(6)^2$ || The point $(6, 3)$ is on the rim. || M1
+>> $a = \dfrac{1}{12}$ || Divide by $36$. || A1
+= $\dfrac{1}{12}$
+?? R(36,12)==3
+(b) [2] The bulb goes at the focus. Find the focus.
+>> $4p = 12$, so $p = 3$ || Compare with $y = \dfrac{1}{4p}x^2$. || M1
+>> Focus $(0, 3)$ || The focus is $p$ units above the vertex. || A1
+= $(0, 3)$
+?? R(12,4)==3
+(c) [2] Does the bulb stick out past the rim? Explain.
+>> The rim is at height $3$ and so is the focus || Compare the two heights. || M1
+>> No, it sits level with the rim || State the conclusion. || R1
+= No, it is level with the rim
+?? R(36,12)==R(12,4)

@@ -1623,80 +1623,243 @@ window.UNITS.f8={
  ],
  "set": [
   {
-   "id": "f8-s-m1",
+   "id": "f8-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Which parabola opens downward and has vertex $(0, 4)$?",
+   "kind": "Compare shapes",
+   "stem": "Compared with the graph of $y = x^2$, the graph of $y = -3x^2$",
    "opts": [
     {
-     "t": "$y = -2x^2 + 4$",
-     "fb": "The leading number is negative and $c = 4$.",
+     "t": "is narrower and opens upward",
+     "fb": "A negative $a$ opens downward.",
+     "ok": false
+    },
+    {
+     "t": "is wider and opens downward",
+     "fb": "A wider graph needs $|a| < 1$.",
+     "ok": false
+    },
+    {
+     "t": "moves down $3$ units",
+     "fb": "Multiplying changes the shape, not the position of the vertex.",
+     "ok": false
+    },
+    {
+     "t": "is narrower and opens downward",
+     "fb": "$|{-3}| > 1$ makes it narrower and the minus sign turns it over.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -4 4 -10 10 | 1,0,0 | -3,0,0]]",
+     "c": "The dashed curve is y = −3x²."
+    },
+    {
+     "w": "$|a| = 3 > 1$ and $a < 0$",
+     "r": "Read the size and the sign of $a$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-m2",
+   "type": "mcq",
+   "kind": "Find the focus",
+   "stem": "The focus of $y = \\dfrac{1}{12}x^2$ is",
+   "opts": [
+    {
+     "t": "$(0, \\frac{1}{12})$",
+     "fb": "That is the value of $a$.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 12)$",
+     "fb": "$12$ is $4p$, not $p$.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 3)$",
+     "fb": "$4p = 12$, so $p = 3$.",
      "ok": true
     },
     {
-     "t": "$y = -(x + 4)^2$",
-     "fb": "The vertex is $(-4, 0)$.",
-     "ok": false
-    },
-    {
-     "t": "$y = -2x^2 - 4$",
-     "fb": "The vertex is $(0, -4)$.",
-     "ok": false
-    },
-    {
-     "t": "$y = 2x^2 + 4$",
-     "fb": "That opens upward.",
+     "t": "$(3, 0)$",
+     "fb": "The focus is on the axis of symmetry, which is the $y$-axis.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -4 4 -6 6 | fn -2x^2+4 | pt 0,4 ne (0, 4)]]",
-     "c": ""
+     "w": "$y = \\dfrac{1}{4p}x^2$, so $4p = 12$",
+     "r": "Compare with the standard form."
     },
     {
-     "w": "$a < 0$ and $c = 4$",
-     "r": "Read the sign and the constant."
+     "w": "$p = 3$, focus $(0, 3)$",
+     "r": "Divide by $4$."
     }
    ],
    "marks": 1,
    "pages": [
-    1,
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-m3",
+   "type": "mcq",
+   "kind": "Vertex",
+   "stem": "The vertex of $y = 2x^2 - 7$ is",
+   "opts": [
+    {
+     "t": "$(0, -7)$",
+     "fb": "The constant moves the vertex down $7$.",
+     "ok": true
+    },
+    {
+     "t": "$(2, -7)$",
+     "fb": "The $2$ changes the width, not the vertex.",
+     "ok": false
+    },
+    {
+     "t": "$(-7, 0)$",
+     "fb": "The constant moves the graph up or down.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 7)$",
+     "fb": "The sign of the constant matters.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = ax^2 + c$ has vertex $(0, c)$",
+     "r": "Read $c = -7$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     3
    ],
    "calc": true
   },
   {
-   "id": "f8-s-m2",
+   "id": "f8-a-s-m4",
    "type": "mcq",
-   "kind": "First step",
-   "stem": "The $y$-values $4, 8, 16, 32$ for $x = 1, 2, 3, 4$ are best modeled by",
+   "kind": "Shift down",
+   "stem": "The graph of $y = x^2 + 5$ is moved down $8$ units. The new equation is",
    "opts": [
     {
-     "t": "a quadratic function",
-     "fb": "The second differences are not constant.",
+     "t": "$y = -8x^2 + 5$",
+     "fb": "That changes the shape.",
      "ok": false
     },
     {
-     "t": "an exponential function",
-     "fb": "Each value doubles.",
+     "t": "$y = x^2 + 13$",
+     "fb": "That moves the graph up.",
+     "ok": false
+    },
+    {
+     "t": "$y = x^2 - 3$",
+     "fb": "$5 - 8 = -3$.",
      "ok": true
     },
     {
-     "t": "a linear function",
-     "fb": "The differences are not constant.",
+     "t": "$y = (x - 8)^2 + 5$",
+     "fb": "That moves the graph sideways.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = x^2 + 5 - 8 = x^2 - 3$",
+     "r": "Subtract $8$ from the output."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-m5",
+   "type": "mcq",
+   "kind": "Axis of symmetry",
+   "stem": "The axis of symmetry of $y = 3x^2 - 12x + 1$ is",
+   "opts": [
+    {
+     "t": "$x = 1$",
+     "fb": "That is the constant term.",
+     "ok": false
+    },
+    {
+     "t": "$x = -2$",
+     "fb": "There is a minus sign in the formula and $b$ is negative.",
+     "ok": false
+    },
+    {
+     "t": "$x = 4$",
+     "fb": "Divide by $2a = 6$.",
+     "ok": false
+    },
+    {
+     "t": "$x = 2$",
+     "fb": "$-\\dfrac{-12}{2(3)} = 2$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-12}{2(3)} = 2$",
+     "r": "Substitute $a = 3$ and $b = -12$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-m6",
+   "type": "mcq",
+   "kind": "Which model",
+   "stem": "For $x = 1, 2, 3, 4$ the values of $y$ are $5, 10, 20, 40$. The best model is",
+   "opts": [
+    {
+     "t": "linear",
+     "fb": "The differences $5, 10, 20$ are not constant.",
+     "ok": false
+    },
+    {
+     "t": "quadratic",
+     "fb": "The second differences $5, 10$ are not constant.",
      "ok": false
     },
     {
      "t": "none of these",
      "fb": "There is a constant ratio.",
      "ok": false
+    },
+    {
+     "t": "exponential",
+     "fb": "Each value is twice the one before.",
+     "ok": true
     }
    ],
    "sol": [
     {
-     "w": "$\\dfrac{8}{4} = \\dfrac{16}{8} = 2$",
-     "r": "Check the ratios."
+     "f": "[[plot 0 5 0 45 | dots 1,5 2,10 3,20 4,40]]",
+     "c": "The curve climbs faster and faster."
+    },
+    {
+     "w": "$\\dfrac{10}{5} = \\dfrac{20}{10} = \\dfrac{40}{20} = 2$",
+     "r": "Check the ratios of the values."
     }
    ],
    "marks": 1,
@@ -1706,38 +1869,75 @@ window.UNITS.f8={
    "calc": true
   },
   {
-   "id": "f8-s-f1",
+   "id": "f8-a-s-f1",
    "type": "frq",
-   "level": "On-level",
-   "title": "Focus",
+   "level": "Basic",
+   "title": "Graph a parabola",
    "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "A parabola has equation $y = \\dfrac{1}{20}x^2$. Find its focus.",
+     "text": "Graph $y = \\dfrac12 x^2$ and compare it with $y = x^2$.",
      "sol": [
       {
-       "w": "$\\dfrac{1}{4p} = \\dfrac{1}{20}$",
-       "r": "Compare with the focus form.",
+       "w": "Points $(0, 0)$, $(\\pm 2, 2)$, $(\\pm 4, 8)$",
+       "r": "Make a table of values.",
        "m": "M1"
       },
       {
-       "w": "$4p = 20$",
-       "r": "Take reciprocals of both sides.",
-       "m": "M1"
-      },
-      {
-       "w": "$(0, 5)$",
-       "r": "The focus is at height $p$.",
+       "w": "[[plot -5 5 -1 10 | 0.5,0,0 | 1,0,0 | pt 4,8 e (4, 8) | pt -4,8 w (−4, 8)]]",
+       "r": "Draw a smooth curve through the points. The dashed curve is y = x².",
        "m": "A1"
       },
       {
-       "f": "[[plot -14 14 -3 11 | fn x^2/20 | pt 0,5 ne (0, 5)]]",
+       "w": "It is wider than $y = x^2$, with the same vertex and direction",
+       "r": "Compare the two curves.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Wider than $y = x^2$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "From the focus",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "A parabola has its vertex at the origin and focus $(0, -5)$. Write its equation and say which way it opens.",
+     "sol": [
+      {
+       "w": "$p = -5$",
+       "r": "Read $p$ from the focus.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = -\\dfrac{1}{20}x^2$",
+       "r": "Use $y = \\dfrac{1}{4p}x^2$.",
+       "m": "A1"
+      },
+      {
+       "w": "It opens downward, because the focus is below the vertex",
+       "r": "Compare the focus with the vertex.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -16 16 -12 3 | fn -x^2/20 | pt 0,-5 e focus]]",
        "c": ""
       }
      ],
-     "ans": "$(0, 5)$"
+     "ans": "$y = -\\dfrac{1}{20}x^2$, opening downward"
     }
    ],
    "marks": 3,
@@ -1747,80 +1947,982 @@ window.UNITS.f8={
    "calc": true
   },
   {
-   "id": "f8-s-f2",
+   "id": "f8-a-s-f3",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Two forms",
-   "stem": "Let $f(x) = x^2 - 8x + 7$.",
+   "level": "On-level",
+   "title": "Move it down",
+   "stem": "",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Find the axis of symmetry and the vertex.",
+     "text": "Graph $y = x^2 - 4$ and give its zeros.",
      "sol": [
       {
-       "w": "$x = -\\dfrac{-8}{2} = 4$",
-       "r": "Use the axis formula.",
+       "w": "Move the graph of $y = x^2$ down $4$ units",
+       "r": "Use the constant $-4$.",
        "m": "M1"
       },
       {
-       "w": "$f(4) = 16 - 32 + 7$",
-       "r": "Put $x = 4$ into the rule.",
-       "m": "M1"
-      },
-      {
-       "w": "Vertex $(4, -9)$",
-       "r": "Write the point.",
+       "w": "[[plot -5 5 -5 6 | 1,0,-4 | pt -2,0 nw (−2, 0) | pt 2,0 ne (2, 0) | pt 0,-4 se (0, −4)]]",
+       "r": "The vertex is (0, −4).",
        "m": "A1"
       },
       {
-       "f": "[[plot -1 9 -10 8 | fn x^2-8x+7 | va 4 | pt 4,-9 se (4, −9)]]",
-       "c": ""
+       "w": "Zeros $x = -2$ and $x = 2$",
+       "r": "Read where the graph meets the $x$-axis.",
+       "m": "A1"
       }
      ],
-     "ans": "$x = 4$, $(4, -9)$"
+     "ans": "$x = -2$ and $x = 2$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Reflect and shift",
+   "stem": "",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Describe how to get $y = -x^2 + 6$ from $y = x^2$, and give the range.",
+     "sol": [
+      {
+       "w": "Reflect in the $x$-axis",
+       "r": "The minus sign turns the graph over.",
+       "m": "A1"
+      },
+      {
+       "w": "Then move up $6$ units",
+       "r": "The constant shifts the graph.",
+       "m": "A1"
+      },
+      {
+       "w": "Range $y \\le 6$",
+       "r": "The vertex $(0, 6)$ is the highest point.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -5 5 -6 8 | -1,0,6 | 1,0,0 | pt 0,6 ne (0, 6)]]",
+       "c": "The dashed curve is y = x²."
+      }
+     ],
+     "ans": "Reflect in the $x$-axis, move up $6$; $y \\le 6$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Key features",
+   "stem": "Let $y = x^2 - 6x + 5$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the axis of symmetry and the vertex.",
+     "sol": [
+      {
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{-6}{2(1)} = 3$",
+       "r": "Substitute $a = 1$ and $b = -6$.",
+       "m": "M1"
+      },
+      {
+       "w": "$9 - 18 + 5 = -4$, vertex $(3, -4)$",
+       "r": "Put $x = 3$ into the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$, $(3, -4)$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Write $f$ in the form $(x - h)^2 + k$.",
+     "text": "Give the $y$-intercept and the range.",
      "sol": [
       {
-       "w": "$h = 4$ and $k = -9$",
-       "r": "Use the vertex.",
+       "w": "$y$-intercept $5$",
+       "r": "Put $x = 0$ into the equation.",
+       "m": "A1"
+      },
+      {
+       "w": "Range $y \\ge -4$",
+       "r": "The parabola opens upward.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 7 -5 7 | 1,-6,5 | pt 3,-4 s (3, −4) | pt 0,5 e (0, 5)]]",
+       "c": ""
+      }
+     ],
+     "ans": "$5$ and $y \\ge -4$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Spot the model",
+   "stem": "| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4\n| $y$ ¦ 3 ¦ 12 ¦ 27 ¦ 48",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Is the function linear, exponential or quadratic? Explain.",
+     "sol": [
+      {
+       "w": "Differences $9, 15, 21$, second differences $6, 6$",
+       "r": "Take differences twice.",
        "m": "M1"
       },
       {
-       "w": "$f(x) = (x - 4)^2 - 9$",
-       "r": "Write the vertex form.",
+       "w": "Quadratic, because the second differences are constant",
+       "r": "Name the model.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Quadratic"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Write its equation.",
+     "sol": [
+      {
+       "w": "$y = 3x^2$",
+       "r": "Check $3 = a(1)^2$ gives $a = 3$.",
        "m": "A1"
       }
      ],
-     "ans": "$(x - 4)^2 - 9$"
+     "ans": "$y = 3x^2$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A water jet",
+   "stem": "The height $y$ m of water from a fountain, $x$ m from the nozzle, is $y = -0.5x^2 + 3x$.\n\n[[plot 0 7 0 6 | fn -0.5*x^2+3*x ; 0 6 | xl x (m) | yl y (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the axis of symmetry.",
+     "sol": [
+      {
+       "w": "$x = -\\dfrac{b}{2a} = -\\dfrac{3}{2(-0.5)}$",
+       "r": "Substitute $a = -0.5$ and $b = 3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 3$",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 3$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the greatest height of the water.",
+     "sol": [
+      {
+       "w": "$y = -0.5(3)^2 + 3(3)$",
+       "r": "Put $x = 3$ into the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$4.5$ m",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4.5$ m"
     },
     {
      "label": "c",
      "marks": 2,
-     "text": "Give the range.",
+     "text": "How far from the nozzle does the water land?",
      "sol": [
       {
-       "w": "The parabola opens upward",
-       "r": "Read the leading coefficient.",
+       "w": "$-0.5x(x - 6) = 0$",
+       "r": "The height is zero at the ground. Factor.",
        "m": "M1"
       },
       {
-       "w": "$f(x) \\ge -9$",
-       "r": "The vertex is the lowest point.",
+       "w": "$6$ m",
+       "r": "The other root, $x = 0$, is the nozzle.",
        "m": "A1"
       }
      ],
-     "ans": "$f(x) \\ge -9$"
+     "ans": "$6$ m"
     }
    ],
-   "marks": 7,
+   "marks": 6,
    "pages": [
-    4,
+    3,
     5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-a-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A satellite dish",
+   "stem": "The cross-section of a dish is the parabola $y = \\dfrac{1}{40}x^2$, in centimeters. The dish is $60$ cm wide.\n\n[[plot -35 35 -4 28 | fn x^2/40 ; -30 30 | seg -30,22.5 30,22.5 | tag 0,23 n 60 cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the focus, where the receiver is placed.",
+     "sol": [
+      {
+       "w": "$4p = 40$, so $p = 10$",
+       "r": "Compare with $y = \\dfrac{1}{4p}x^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "Focus $(0, 10)$",
+       "r": "The focus is $p$ units above the vertex.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(0, 10)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "How deep is the dish?",
+     "sol": [
+      {
+       "w": "$y = \\dfrac{1}{40}(30)^2$",
+       "r": "The rim is $30$ cm each side of the middle.",
+       "m": "M1"
+      },
+      {
+       "w": "$22.5$ cm",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$22.5$ cm"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "How far below the rim is the receiver?",
+     "sol": [
+      {
+       "w": "$22.5 - 10$",
+       "r": "Subtract the height of the focus from the depth.",
+       "m": "M1"
+      },
+      {
+       "w": "$12.5$ cm",
+       "r": "Work out the difference.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$12.5$ cm"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": true
+  }
+ ],
+ "setb": [
+  {
+   "id": "f8-b-s-m1",
+   "type": "mcq",
+   "kind": "Match the graph",
+   "stem": "Which equation matches the graph?\n\n[[plot -4 4 -1 10 | 4,0,0 | pt 1,4 e (1, 4)]]",
+   "opts": [
+    {
+     "t": "$y = \\dfrac14 x^2$",
+     "fb": "That passes through $(1, \\frac14)$.",
+     "ok": false
+    },
+    {
+     "t": "$y = -4x^2$",
+     "fb": "That opens downward.",
+     "ok": false
+    },
+    {
+     "t": "$y = 4x^2$",
+     "fb": "$4 = a(1)^2$ gives $a = 4$.",
+     "ok": true
+    },
+    {
+     "t": "$y = x^2 + 4$",
+     "fb": "That has its vertex at $(0, 4)$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = ax^2$ through $(1, 4)$ gives $a = 4$",
+     "r": "Put the point into the equation."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-m2",
+   "type": "mcq",
+   "kind": "From the focus",
+   "stem": "A parabola has its vertex at the origin and focus $(0, -2)$. Its equation is",
+   "opts": [
+    {
+     "t": "$y = -\\dfrac12 x^2$",
+     "fb": "Use $\\dfrac{1}{4p}$, not $\\dfrac{1}{p}$.",
+     "ok": false
+    },
+    {
+     "t": "$y = -\\dfrac18 x^2$",
+     "fb": "$p = -2$, so $\\dfrac{1}{4p} = -\\dfrac18$.",
+     "ok": true
+    },
+    {
+     "t": "$y = \\dfrac18 x^2$",
+     "fb": "The focus is below the vertex, so $a$ is negative.",
+     "ok": false
+    },
+    {
+     "t": "$y = -2x^2$",
+     "fb": "$-2$ is $p$, not $a$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = \\dfrac{1}{4p}x^2$ with $p = -2$",
+     "r": "Substitute into the standard form."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-m3",
+   "type": "mcq",
+   "kind": "Read two features",
+   "stem": "Which function has $y$-intercept $4$ and opens downward?",
+   "opts": [
+    {
+     "t": "$y = -4x^2$",
+     "fb": "Its $y$-intercept is $0$.",
+     "ok": false
+    },
+    {
+     "t": "$y = -x^2 - 4$",
+     "fb": "Its $y$-intercept is $-4$.",
+     "ok": false
+    },
+    {
+     "t": "$y = x^2 + 4$",
+     "fb": "It opens upward.",
+     "ok": false
+    },
+    {
+     "t": "$y = -x^2 + 4$",
+     "fb": "$a < 0$ and $c = 4$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = ax^2 + c$ opens downward when $a < 0$ and crosses at $(0, c)$",
+     "r": "Check the sign of $a$ and the value of $c$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-m4",
+   "type": "mcq",
+   "kind": "Flip it",
+   "stem": "The graph of $y = x^2 + 3$ is reflected in the $x$-axis. The new equation is",
+   "opts": [
+    {
+     "t": "$y = (-x)^2 + 3$",
+     "fb": "That reflects in the $y$-axis and gives the same graph.",
+     "ok": false
+    },
+    {
+     "t": "$y = x^2 - 3$",
+     "fb": "That is a shift down, not a reflection.",
+     "ok": false
+    },
+    {
+     "t": "$y = -x^2 + 3$",
+     "fb": "The $3$ changes sign too.",
+     "ok": false
+    },
+    {
+     "t": "$y = -x^2 - 3$",
+     "fb": "Every output changes sign.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$y = -(x^2 + 3) = -x^2 - 3$",
+     "r": "Multiply the whole output by $-1$."
+    },
+    {
+     "f": "[[plot -4 4 -10 10 | 1,0,3 | -1,0,-3]]",
+     "c": "The dashed curve is the reflection."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-m5",
+   "type": "mcq",
+   "kind": "Which axis",
+   "stem": "Which function has axis of symmetry $x = -1$?",
+   "opts": [
+    {
+     "t": "$y = x^2 + 2x + 5$",
+     "fb": "$-\\dfrac{2}{2(1)} = -1$.",
+     "ok": true
+    },
+    {
+     "t": "$y = x^2 + x + 5$",
+     "fb": "Its axis is $x = -\\frac12$.",
+     "ok": false
+    },
+    {
+     "t": "$y = x^2 - 1$",
+     "fb": "Its axis is $x = 0$.",
+     "ok": false
+    },
+    {
+     "t": "$y = x^2 - 2x + 5$",
+     "fb": "Its axis is $x = 1$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$x = -\\dfrac{b}{2a}$, so $b = 2a$ is needed",
+     "r": "Use the axis formula."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-m6",
+   "type": "mcq",
+   "kind": "Linear situation",
+   "stem": "Which situation is modeled by a linear function?",
+   "opts": [
+    {
+     "t": "savings that double each year",
+     "fb": "That has a constant ratio, so it is exponential.",
+     "ok": false
+    },
+    {
+     "t": "the area of a square as its side grows",
+     "fb": "The area is $s^2$, which is quadratic.",
+     "ok": false
+    },
+    {
+     "t": "a taxi fare with a fixed fee and a price for each kilometer",
+     "fb": "It rises by the same amount each kilometer.",
+     "ok": true
+    },
+    {
+     "t": "the height of a ball thrown into the air",
+     "fb": "It rises and then falls.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot 0 8 0 60 | line 6,10 | xl distance (km) | yl fare]]",
+     "c": "Equal steps in distance give equal steps in fare."
+    },
+    {
+     "w": "A constant amount of change gives a linear function",
+     "r": "Look at how the value changes."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f1",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Find the value of a",
+   "stem": "The graph of $y = ax^2$ passes through $(2, -12)$.\n\n[[plot -4 4 -18 3 | -3,0,0 | pt 2,-12 e (2, −12)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $a$.",
+     "sol": [
+      {
+       "w": "$-12 = a(2)^2$",
+       "r": "Put the point into the equation.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = -3$",
+       "r": "Divide by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$a = -3$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Describe the shape compared with $y = x^2$.",
+     "sol": [
+      {
+       "w": "Narrower and opening downward",
+       "r": "$|a| = 3$ and $a < 0$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Narrower, opening downward"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    1
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Level with the focus",
+   "stem": "A parabola has equation $y = \\dfrac{1}{16}x^2$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find its focus.",
+     "sol": [
+      {
+       "w": "$4p = 16$, so $p = 4$",
+       "r": "Compare with $y = \\dfrac{1}{4p}x^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "Focus $(0, 4)$",
+       "r": "The focus is $p$ units above the vertex.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(0, 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Show that the point $(8, 4)$ is on the parabola, level with the focus.",
+     "sol": [
+      {
+       "w": "$\\dfrac{1}{16}(8)^2 = 4$",
+       "r": "Put $x = 8$ into the equation. The result matches the height of the focus.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -12 12 -2 9 | fn x^2/16 | pt 0,4 nw focus | pt 8,4 e (8, 4) | guide 0,4 8,4]]",
+       "c": ""
+      }
+     ],
+     "ans": "AG"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    2
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A dropped ball",
+   "stem": "A ball is dropped from a tower. Its height in meters after $t$ seconds is $h = -5t^2 + 45$.\n\n[[plot 0 4 0 50 | fn -5*x^2+45 ; 0 3 | xl t (s) | yl h (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 1,
+     "text": "From what height is it dropped?",
+     "sol": [
+      {
+       "w": "$45$ m",
+       "r": "Put $t = 0$ into the function.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$45$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "When does it hit the ground?",
+     "sol": [
+      {
+       "w": "$-5t^2 + 45 = 0$, so $t^2 = 9$",
+       "r": "The height is zero on the ground.",
+       "m": "M1"
+      },
+      {
+       "w": "$t = 3$ s",
+       "r": "Time cannot be negative.",
+       "m": "A1"
+      }
+     ],
+     "ans": "After $3$ s"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    3
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Write from the graph",
+   "stem": "The graph is $y = x^2$ reflected and moved.\n\n[[plot -4 4 -6 6 | -1,0,4 | pt 0,4 ne (0, 4) | pt 2,0 ne (2, 0)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write its equation.",
+     "sol": [
+      {
+       "w": "$y = -x^2 + c$ with $c = 4$",
+       "r": "The graph opens downward with vertex $(0, 4)$.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = -x^2 + 4$",
+       "r": "Check with $(2, 0)$: $-4 + 4 = 0$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = -x^2 + 4$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Give the range.",
+     "sol": [
+      {
+       "w": "$y \\le 4$",
+       "r": "The vertex is the highest point.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y \\le 4$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    4
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Highest point",
+   "stem": "Let $y = -2x^2 + 8x$.",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the zeros.",
+     "sol": [
+      {
+       "w": "$-2x(x - 4) = 0$",
+       "r": "Factor out $-2x$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 0$ and $x = 4$",
+       "r": "Set each factor equal to zero.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 0$ and $x = 4$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the vertex and the range.",
+     "sol": [
+      {
+       "w": "$x = \\dfrac{0 + 4}{2} = 2$, $y = 8$",
+       "r": "The vertex is halfway between the zeros.",
+       "m": "A1"
+      },
+      {
+       "w": "Range $y \\le 8$",
+       "r": "The parabola opens downward.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 5 -3 10 | -2,8,0 | pt 2,8 n (2, 8)]]",
+       "c": ""
+      }
+     ],
+     "ans": "$(2, 8)$ and $y \\le 8$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A steady pattern",
+   "stem": "| $x$ ¦ 1 ¦ 2 ¦ 3 ¦ 4\n| $y$ ¦ 6 ¦ 10 ¦ 14 ¦ 18",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Which kind of function is this? Write its equation.",
+     "sol": [
+      {
+       "w": "Linear, because the differences are all $4$",
+       "r": "Take the differences.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 4x + 2$",
+       "r": "Use slope $4$ and the point $(1, 6)$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$y = 4x + 2$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "For which $x$ is $y = 50$?",
+     "sol": [
+      {
+       "w": "$x = 12$",
+       "r": "Solve $4x + 2 = 50$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 12$"
+    }
+   ],
+   "marks": 3,
+   "pages": [
+    6
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f7",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A boat under a bridge",
+   "stem": "The arch of a bridge is $y = -\\dfrac18 x^2 + x$, where $x$ and $y$ are in meters and $y = 0$ is the water.\n\n[[plot -1 9 -1 4 | fn -x^2/8+x ; 0 8 | xl x (m) | yl y (m)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find how wide the arch is at water level.",
+     "sol": [
+      {
+       "w": "$-\\dfrac18 x(x - 8) = 0$",
+       "r": "The height is zero at the water. Factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$8$ m",
+       "r": "The zeros are $x = 0$ and $x = 8$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$8$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the greatest height of the arch.",
+     "sol": [
+      {
+       "w": "$x = 4$",
+       "r": "The axis of symmetry is halfway between the zeros.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = -2 + 4 = 2$ m",
+       "r": "Put $x = 4$ into the equation.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$2$ m"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "A flat boat stands $1.5$ m above the water. What is the widest it can be to pass through?",
+     "sol": [
+      {
+       "w": "$-\\dfrac18 x^2 + x = 1.5$, so $x^2 - 8x + 12 = 0$",
+       "r": "Set the height equal to $1.5$ and multiply by $-8$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 2$ and $x = 6$, so just under $4$ m",
+       "r": "Factor and subtract the positions.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$ m"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    3,
+    5
+   ],
+   "calc": true
+  },
+  {
+   "id": "f8-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A torch reflector",
+   "stem": "The cross-section of a reflector is $y = ax^2$. Its rim is $12$ cm wide and it is $3$ cm deep.\n\n[[plot -8 8 -1 5 | fn x^2/12 ; -6 6 | seg -6,3 6,3 | tag 0,3.2 n 12 cm | pt 6,3 e (6, 3)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $a$.",
+     "sol": [
+      {
+       "w": "$3 = a(6)^2$",
+       "r": "The point $(6, 3)$ is on the rim.",
+       "m": "M1"
+      },
+      {
+       "w": "$a = \\dfrac{1}{12}$",
+       "r": "Divide by $36$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac{1}{12}$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The bulb goes at the focus. Find the focus.",
+     "sol": [
+      {
+       "w": "$4p = 12$, so $p = 3$",
+       "r": "Compare with $y = \\dfrac{1}{4p}x^2$.",
+       "m": "M1"
+      },
+      {
+       "w": "Focus $(0, 3)$",
+       "r": "The focus is $p$ units above the vertex.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(0, 3)$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Does the bulb stick out past the rim? Explain.",
+     "sol": [
+      {
+       "w": "The rim is at height $3$ and so is the focus",
+       "r": "Compare the two heights.",
+       "m": "M1"
+      },
+      {
+       "w": "No, it sits level with the rim",
+       "r": "State the conclusion.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No, it is level with the rim"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
    ],
    "calc": true
   }
