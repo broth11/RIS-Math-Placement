@@ -805,83 +805,124 @@ List the possible rational zeros of a polynomial, then test them.
 @@mcq Definition
 Which list contains every possible rational zero of $2x^3 - x^2 + 5x - 3$?
 * $\pm1, \; \pm3, \; \pm\tfrac12, \; \pm\tfrac32$ :: Factors of $3$ over factors of $2$.
-- $\pm1, \; \pm3$ :: The factor $2$ of the leading coefficient gives halves as well.
-- $\pm1, \; \pm2, \; \pm\tfrac13, \; \pm\tfrac23$ :: The fractions are upside down.
-- $1, \; 3, \; \tfrac12, \; \tfrac32$ :: Zeros can be negative too.
->> $\dfrac{p}{q}$, where $p$ divides the constant term and $q$ divides the leading coefficient || Write the theorem.
+- $\pm1, \; \pm3$ :: The factor $2$ of the leading coefficient gives halves as well. ::: Forgot that the leading coefficient supplies denominators.
+- $\pm1, \; \pm2, \; \pm\tfrac13, \; \pm\tfrac23$ :: The fractions are upside down. ::: Put the leading coefficient on top.
+- $1, \; 3, \; \tfrac12, \; \tfrac32$ :: Zeros can be negative too. ::: Left out the negative candidates.
+~plan A rational zero is a fraction built from the constant term over the leading coefficient.
+>> $p$ divides $-3$ and $q$ divides $2$ || Take the last number and the first number of the polynomial.
+~rule Rational root theorem | the constant term is $-3$, the leading coefficient $2$
 >> $p = \pm1, \pm3$ and $q = 1, 2$ || List the factors of $3$ and the factors of $2$.
 >> $\pm1, \; \pm3, \; \pm\tfrac12, \; \pm\tfrac32$ || Write every fraction.
+~check There are $2 \times 2 = 4$ positive fractions, and each has a negative partner.
 @@mcq Common mistake
 The list of possible rational zeros of $x^3 + x + 1$ is $\pm 1$, and neither one works. What can you conclude?
 * The polynomial has no rational zeros :: The theorem lists every possible one, and all of them fail.
-- The polynomial has no real zeros :: A cubic always has at least one real zero. This one is irrational.
-- The theorem does not work here :: It works for every polynomial with integer coefficients.
-- There are more rational zeros to test, such as $\pm\tfrac12$ :: The denominator must divide the leading coefficient, $1$.
->> [[plot -3 3 -5 5 | fn x^3+x+1 | pt -0.682,0 nw −0.682]] || There is a real zero near −0.682, but it is not a rational number.
->> $P(1) = 1 + 1 + 1 = 3$ and $P(-1) = -1 - 1 + 1 = -1$ || Neither value is $0$, so neither number is a zero.
->> There are no rational zeros || The list contains **every** possible rational zero.
->> $P(-1) < 0 < P(0)$ || There is still a real zero between $-1$ and $0$. It is irrational.
+- The polynomial has no real zeros :: A cubic always has at least one real zero. This one is irrational. ::: Treated "no rational zeros" as "no real zeros".
+- The theorem does not work here :: It works for every polynomial with integer coefficients. ::: Doubted the theorem although its conditions are met.
+- There are more rational zeros to test, such as $\pm\tfrac12$ :: The denominator must divide the leading coefficient, $1$. ::: Added denominators that the leading coefficient $1$ cannot give.
+~plan The theorem lists every candidate that is a fraction. If all fail, none is rational.
+>> [[plot -3 3 -5 5 | fn x^3+x+1 | pt -0.682,0 nw −0.682 | tag 0.6,-3.5 e y = P(x)]] || There is a real zero near −0.682, but it is not a rational number.
+>> $P(1) = 3$ and $P(-1) = -1$ || Let $P$ be the polynomial, written $P(x)$. Neither value is $0$.
+~rule Zeros of a function | a zero makes the value $0$
+>> There are no rational zeros || The list contains every possible rational zero.
+~rule Rational root theorem | the only candidates are $1$ and $-1$
+>> $P(-1) < 0 < P(0)$ || The sign changes, so there is still a real zero between $-1$ and $0$. It is irrational.
+~rule Sign between zeros | the graph must cross the axis
+~check The sketch shows one crossing, at a point that is neither $-1$ nor $1$.
 @@mcq First step
 You want the rational zeros of $\tfrac12 x^3 - x^2 + \tfrac34 x - 1$. What should you do first?
 * Multiply by $4$ to get integer coefficients :: The theorem needs integer coefficients, and this does not change the zeros.
-- List the factors of $1$ and of $\tfrac12$ :: Fractions do not have factors in this sense.
-- Round the coefficients :: This changes the zeros.
-- Test $x = 0$ :: $P(0) = -1$, so $0$ is not a zero.
->> The denominators are $2$ and $4$ || The theorem needs integer coefficients.
->> $4\left(\tfrac12 x^3 - x^2 + \tfrac34 x - 1\right) = 2x^3 - 4x^2 + 3x - 4$ || Multiply by the lowest common denominator, $4$.
->> $P(x) = 0$ exactly when $4P(x) = 0$ || So both polynomials have the same zeros.
+- List the factors of $1$ and of $\tfrac12$ :: Fractions do not have factors in this sense. ::: Applied the idea of factors to fractions.
+- Round the coefficients :: This changes the zeros. ::: Changed the numbers, so the zeros changed too.
+- Test $x = 0$ :: $P(0) = -1$, so $0$ is not a zero. ::: Tested one value before making a list.
+~plan The theorem only works with whole number coefficients. Clear the fractions first.
+>> The denominators are $2$ and $4$ || The lowest common denominator is $4$.
+~rule Least common denominator | of $\tfrac12$ and $\tfrac34$
+>> $4\left(\tfrac12 x^3 - x^2 + \tfrac34 x - 1\right) = 2x^3 - 4x^2 + 3x - 4$ || Multiply every term by $4$.
+~rule Distributive property | four terms, each times $4$
+>> $P(x) = 0$ exactly when $4P(x) = 0$ || Let $P$ be the given polynomial. Both versions have the same zeros.
+~check At $x = 2$ the original is $\tfrac12$ and the new polynomial is $2$, four times as much.
 ?? expand(4*(x**3/2-x**2+3*x/4-1))==2*x**3-4*x**2+3*x-4
 @@mcq Conclusion
 A polynomial with integer coefficients and leading coefficient $1$ has a rational zero $r$. What must be true about $r$?
 * It is an integer that divides the constant term :: The denominator can only be $1$.
-- It is positive :: The zeros of $x + 2$ are negative.
-- It is a fraction :: A denominator that divides $1$ is $1$.
-- It equals the constant term :: It is a factor of it, and not always the whole number.
->> $r = \dfrac{p}{q}$, where $q$ divides $1$ || Use the theorem with the leading coefficient $1$.
+- It is positive :: The zeros of $x + 2$ are negative. ::: Looked only for positive zeros.
+- It is a fraction :: A denominator that divides $1$ is $1$. ::: Thought that a rational number has to look like a fraction.
+- It equals the constant term :: It is a factor of it, and not always the whole number. ::: Took one particular factor to be the only one.
+~plan With leading coefficient $1$, the bottom of the fraction has very little choice.
+>> $r = \dfrac{p}{q}$, where $q$ divides $1$ || Use the leading coefficient $1$.
+~rule Rational root theorem | the leading coefficient is $1$
 >> $q = 1$, so $r = \pm p$ || So $r$ is an integer.
->> $p$ divides the constant term || This is the other condition in the theorem.
+>> $p$ divides the constant term || This holds for the numerator of every rational zero.
+~check For $x^2 + x - 6$ the zeros $2$ and $-3$ are integers that divide $6$.
 @@frq Basic | List and test
 Let $P(x) = x^3 - 2x^2 - 5x + 6$.
 (a) [2] List all possible rational zeros.
->> $\dfrac{p}{q}$: $\; p$ divides $6$ and $q$ divides $1$ || Use the rational root theorem. || M1
+~plan The leading coefficient is $1$, so only the factors of $6$ can be rational zeros.
+>> $\dfrac{p}{q}$: $\; p$ divides $6$ and $q$ divides $1$ || Read the constant and the leading coefficient. || M1
+~rule Rational root theorem | constant $6$, leading coefficient $1$
 >> $\pm1, \; \pm2, \; \pm3, \; \pm6$ || List the factors of $6$ with both signs. || A1
+~check There are $4$ positive factors of $6$, so the list has $8$ numbers.
 = $\pm1, \; \pm2, \; \pm3, \; \pm6$
 ?? divisors(6)==[1,2,3,6]
 (b) [3] Find all zeros of $P(x)$.
+~plan Test easy candidates until one works. Then divide, and factor what is left.
 >> $P(1) = 1 - 2 - 5 + 6 = 0$, so $x - 1$ is a factor || Test the easy values on the list first. || M1
+~rule Factor theorem | $r = 1$
 >> $\begin{array}{r|rrrr} 1 & 1 & -2 & -5 & 6 \\ & & 1 & -1 & -6 \\ \hline & 1 & -1 & -6 & 0 \end{array}$, so $P(x) = (x - 1)(x^2 - x - 6)$ || Divide by $x - 1$. || A1
+~rule Synthetic division | $r = 1$
 >> $(x - 1)(x - 3)(x + 2) = 0$, so $x = 1$, $3$ or $-2$ || Two numbers with product $-6$ and sum $-1$ are $-3$ and $2$. || A1
+~rule Zero product property | three factors
 >> [[plot -4 5 -12 12 | fn x^3-2x^2-5x+6 | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 3,0 se 3]]
+~check The three zeros add to $2$, which matches the term $-2x^2$.
 = $x = -2$, $1$, $3$
 ?? set(solve(x**3-2*x**2-5*x+6,x))=={-2,1,3}
 @@frq On-level | A fraction as a zero
 Solve $3x^3 + 4x^2 - 5x - 2 = 0$.
 () [5]
+~plan The coefficient $3$ means thirds can be zeros. Find one zero, divide, then factor.
 >> Possible zeros: $\pm1, \; \pm2, \; \pm\tfrac13, \; \pm\tfrac23$ || Write the factors of $2$ over the factors of $3$. || M1
->> $P(1) = 3 + 4 - 5 - 2 = 0$, so $x - 1$ is a factor || Test values from the list. || A1
+~rule Rational root theorem | constant $-2$, leading coefficient $3$
+>> $P(1) = 3 + 4 - 5 - 2 = 0$, so $x - 1$ is a factor || Let $P$ be the left side, written $P(x)$. Test values from the list. || A1
+~rule Factor theorem | $r = 1$
 >> $\begin{array}{r|rrrr} 1 & 3 & 4 & -5 & -2 \\ & & 3 & 7 & 2 \\ \hline & 3 & 7 & 2 & 0 \end{array}$, so $(x - 1)(3x^2 + 7x + 2) = 0$ || Divide by $x - 1$. || M1
->> $(x - 1)(3x + 1)(x + 2) = 0$ || Split $7x$ into $6x + x$: $\; 3x(x + 2) + (x + 2)$. || A1
+~rule Synthetic division | $r = 1$
+>> $(x - 1)(3x + 1)(x + 2) = 0$ || Split $7x$ into $6x + x$, then group. || A1
+~rule Splitting the middle term | $pq = 6$ and $p + q = 7$
 >> $x = 1$, $x = -\tfrac13$ or $x = -2$ || Set each factor equal to $0$. || A1
->> [[plot -4 3 -8 10 | fn 3x^3+4x^2-5x-2 | pt -2,0 nw −2 | pt -0.333,0 ne −⅓ | pt 1,0 se 1]]
+~rule Zero product property | three factors
+>> [[plot -4 3 -8 10 | fn 3x^3+4x^2-5x-2 | pt -2,0 nw −2 | pt -0.333,0 ne −⅓ | pt 1,0 se 1 | tag -3.6,8 e y = P(x)]]
+~check The product of the zeros is $\tfrac23$, which is $2 \div 3$.
 = $x = -2$, $-\tfrac13$, $1$
 ?? set(solve(3*x**3+4*x**2-5*x-2,x))=={-2,-R(1,3),1}
 @@frq Advanced | Prove that a number is irrational
 (a) [2] Write a polynomial with integer coefficients that has $\sqrt[3]{5}$ as a zero.
+~plan Start with the number and undo the cube root.
 >> $x = \sqrt[3]{5}$, so $x^3 = 5$ || Name the number $x$, then cube both sides. || M1
+~rule Cubing both sides | the cube undoes the cube root
 >> $x^3 - 5 = 0$, so the polynomial is $x^3 - 5$ || Subtract $5$ from both sides. || A1
+~check The coefficients $1$ and $-5$ are integers, as the question asks.
 = $x^3 - 5$
 ?? True
 (b) [3] Use the rational root theorem to show that $\sqrt[3]{5}$ is irrational.
->> Possible rational zeros of $x^3 - 5$: $\pm1$ and $\pm5$ || Write the factors of $5$ over the factors of $1$. || M1
->> $(\pm1)^3 = \pm1$ and $(\pm5)^3 = \pm125$, and none of these is $5$ || Test every value. A zero must have the cube $5$. || A1
+~plan List every rational candidate and show that none works.
+>> Candidates: $\pm1$ and $\pm5$ || These come from the factors of $5$ over the factors of $1$. || M1
+~rule Rational root theorem | the polynomial is $x^3 - 5$
+>> $(\pm1)^3 = \pm1$ and $(\pm5)^3 = \pm125$ || A zero must have the cube $5$, and none of these does. || A1
 >> $x^3 - 5$ has no rational zeros, but $\sqrt[3]{5}$ is a zero || So $\sqrt[3]{5}$ cannot be rational. || R1
+~rule Irrational number | a real number that is not rational
 >> $\sqrt[3]{5}$ is irrational || State the conclusion. || AG
+~check Since $1^3 < 5 < 2^3$, the number lies between $1$ and $2$, where there is no integer.
 = No possible rational zero works, as required
 ?? all((r**3-5)!=0 for r in (1,-1,5,-5))
 (c) [3] The equation $x^3 + kx + 4 = 0$ has a positive integer solution, and $k$ is an integer. Find all possible values of $k$.
->> The solution is $1$, $2$ or $4$ || The leading coefficient is $1$, so an integer solution must divide $4$. It is positive. || M1
+~plan With leading coefficient $1$, an integer solution divides $4$. Try each positive one.
+>> The solution is $1$, $2$ or $4$ || These are the positive factors of $4$. || M1
+~rule Rational root theorem | the constant term is $4$
 >> $1 + k + 4 = 0$ gives $k = -5$, and $8 + 2k + 4 = 0$ gives $k = -6$ || Substitute $x = 1$ and $x = 2$. || A1
+~rule Solution of an equation | the value makes the equation true
 >> $64 + 4k + 4 = 0$ gives $k = -17$ || Substitute $x = 4$. All three values of $k$ are integers. || A1
+~check For $k = -17$, $4^3 - 17(4) + 4 = 64 - 68 + 4$ is zero.
 = $k = -5$, $-6$ or $-17$
 ?? [solve((x**3+k*x+4).subs(x,i),k)[0] for i in (1,2,4)]==[-5,-6,-17]
 
@@ -890,84 +931,129 @@ Count the zeros of a polynomial, and use conjugates to find zeros that are not g
 @@mcq Definition
 What does the fundamental theorem of algebra tell you about $x^5 - 4x^2 + 1 = 0$?
 * It has exactly $5$ complex solutions, counting repeats :: The number of solutions equals the degree.
-- It has $5$ real solutions :: Some of the solutions can be imaginary.
-- It has $5$ different solutions :: Solutions can repeat in general.
-- It has at most $5$ solutions, and possibly none :: Every polynomial of degree $1$ or more has at least one complex zero.
+- It has $5$ real solutions :: Some of the solutions can be imaginary. ::: Assumed that all complex solutions are real.
+- It has $5$ different solutions :: Solutions can repeat in general. ::: Forgot that a solution can be repeated.
+- It has at most $5$ solutions, and possibly none :: Every polynomial of degree $1$ or more has at least one complex zero. ::: Mixed up the count of complex solutions with a limit on real ones.
+~plan The theorem counts solutions among all complex numbers, with repeats.
 >> The degree of $x^5 - 4x^2 + 1$ is $5$ || Find the highest power.
->> $5$ complex solutions, counting repeats || The number of solutions equals the degree. Real solutions are complex numbers too.
+>> $5$ complex solutions, counting repeats || Real solutions are complex numbers too.
+~rule Fundamental theorem of algebra | $n = 5$
+~check A simple case: $x^2 = 0$ has degree $2$ and the solution $0$ counted twice.
 @@mcq Key idea
 A polynomial with **rational** coefficients has $4 - \sqrt7$ as a zero. Which number must also be a zero?
 * $4 + \sqrt7$ :: Irrational zeros of this form come in conjugate pairs when the coefficients are rational.
-- $-4 + \sqrt7$ :: This is the opposite. Only the sign of the root part changes.
-- $-4 - \sqrt7$ :: The $4$ keeps its sign.
-- No other zero is certain :: With rational coefficients the conjugate is certain.
+- $-4 + \sqrt7$ :: This is the opposite. Only the sign of the root part changes. ::: Changed both signs instead of only the sign of the root.
+- $-4 - \sqrt7$ :: The $4$ keeps its sign. ::: Changed the sign of the rational part.
+- No other zero is certain :: With rational coefficients the conjugate is certain. ::: Did not know that the conjugate is forced.
+~plan Irrational zeros come from a $\pm$ sign, so the partner flips the sign of the root part.
 >> $x = 4 \pm \sqrt7$ || The $\pm$ in the quadratic formula gives irrational zeros in pairs.
+~rule Surd pairs | the root part is $\sqrt7$
 >> Sum $= 8$ and product $= 16 - 7 = 9$ || Check that the pair gives rational coefficients.
+~rule Sum and product of solutions | $r = 4 + \sqrt7$ and $s = 4 - \sqrt7$
 >> $x^2 - 8x + 9$ || Both coefficients are rational. With only one of the zeros this would not work.
+~check Completing the square, $(x - 4)^2 = 16 - 9 = 7$, which returns both numbers.
 ?? expand((x-4+sqrt(7))*(x-4-sqrt(7)))==x**2-8*x+9
 @@mcq Common mistake
 A polynomial with real coefficients has degree $3$. A student says its zeros are $2$, $3i$ and $5$. Why is this impossible?
 * $-3i$ must also be a zero, which makes four zeros :: A cubic has exactly three.
-- A cubic cannot have imaginary zeros :: It can have two, as a conjugate pair.
-- The real zeros must be conjugates too :: The conjugate of a real number is itself.
-- All the zeros of a cubic must be real :: Only one of them must be real.
->> $3i$ is a zero, so $-3i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs.
+- A cubic cannot have imaginary zeros :: It can have two, as a conjugate pair. ::: Thought that imaginary zeros are impossible for cubics.
+- The real zeros must be conjugates too :: The conjugate of a real number is itself. ::: Applied pairing to real numbers, where it changes nothing.
+- All the zeros of a cubic must be real :: Only one of them must be real. ::: Believed that real coefficients force all the zeros to be real.
+~plan Real coefficients force imaginary zeros into pairs. Then count.
+>> $3i$ is a zero, so $-3i$ is a zero || The coefficients are real.
+~rule Conjugate roots | $p = 0$, $q = 3$
 >> $2, \; 5, \; 3i, \; -3i$ || That makes four zeros.
 >> A cubic has exactly $3$ zeros || So these cannot all be zeros of a cubic.
+~rule Fundamental theorem of algebra | $n = 3$
+~check A cubic can have the zeros $2$, $3i$ and $-3i$, which is three.
 @@mcq Conclusion
 A polynomial with real coefficients has degree $7$. What is the least number of **real** zeros it can have?
 * $1$ :: Imaginary zeros come in pairs, so at most $6$ of the $7$ are not real.
-- $0$ :: An odd number of zeros cannot all be in pairs.
-- $7$ :: Some of the zeros can be imaginary.
-- $3$ :: Three pairs of imaginary zeros are possible, which leaves one.
+- $0$ :: An odd number of zeros cannot all be in pairs. ::: Forgot that the count is odd, so one zero has no partner.
+- $7$ :: Some of the zeros can be imaginary. ::: Assumed that all the zeros must be real.
+- $3$ :: Three pairs of imaginary zeros are possible, which leaves one. ::: Allowed only two pairs when three are possible.
+~plan Imaginary zeros come in pairs, and $7$ is odd.
 >> [[plot -3 3 -6 6 | fn 0.2x^7+x]] || An example with one real zero. The ends go in opposite directions, so the graph must cross the x-axis.
->> $7 = 2 + 2 + 2 + 1$ || There are $7$ zeros. Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them.
+>> $7 = 2 + 2 + 2 + 1$ || Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them.
+~rule Conjugate roots | each imaginary zero brings its partner
 >> $7 - 6 = 1$ || At least one zero is left, and it is real.
+~rule Fundamental theorem of algebra | $7$ zeros in all
+~check The two ends of a degree $7$ graph point opposite ways, so it must cross the axis.
 @@frq Basic | Complete the list
 A polynomial has real coefficients and degree $4$. Two of its zeros are $-i$ and $2 + 3i$.
 (a) [2] Write down the other two zeros.
->> $-i$ is a zero, so $i$ is a zero || The coefficients are real, so the conjugate of each imaginary zero is also a zero. || A1
->> $2 + 3i$ is a zero, so $2 - 3i$ is a zero || Change the sign of the imaginary part. || A1
+~plan Real coefficients mean that each imaginary zero brings its conjugate.
+>> $-i$ is a zero, so $i$ is a zero || Change the sign of the imaginary part. || A1
+~rule Conjugate roots | $p = 0$, $q = 1$
+>> $2 + 3i$ is a zero, so $2 - 3i$ is a zero || Again only the imaginary part changes sign. || A1
+~rule Complex conjugate | $a = 2$, $b = 3$
+~check The four zeros match the degree $4$.
 = $i$ and $2 - 3i$
 ?? True
 (b) [3] Write the polynomial with leading coefficient $1$ as a product of two quadratics.
->> $(x - i)(x + i) = x^2 - i^2 = x^2 + 1$ || Multiply the factors for the first pair, with $i^2 = -1$. || A1
+~plan Multiply the two factors of each conjugate pair. The $i$ disappears.
+>> $(x - i)(x + i) = x^2 + 1$ || Multiply the factors for the first pair. || A1
+~rule Difference of squares | $a = x$, $b = i$
 >> Sum $= (2 + 3i) + (2 - 3i) = 4$ and product $= 4 - 9i^2 = 13$ || Find the sum and the product of the second pair. || M1
->> $(x^2 + 1)(x^2 - 4x + 13)$ || Use $x^2 - (\text{sum})x + \text{product}$ for the second quadratic. || A1
+~rule Imaginary unit | $i^2 = -1$
+>> $(x^2 + 1)(x^2 - 4x + 13)$ || Build the second quadratic from the sum and product. || A1
+~rule Sum and product of solutions | sum $4$, product $13$
+~check The second factor is $(x - 2)^2 + 9$, which is $0$ only at $x = 2 \pm 3i$.
 = $(x^2 + 1)(x^2 - 4x + 13)$
 ?? same_set(solve((x**2+1)*(x**2-4*x+13),x),[I,-I,2+3*I,2-3*I])
 @@frq On-level | Find the rest
 $1 + 2i$ is a zero of $P(x) = x^3 - 5x^2 + 11x - 15$.
 () [5] Find the other zeros.
+~plan A second zero comes free, as the conjugate. Then either build its quadratic factor or use the sum of the zeros.
 # Method 1: Build the quadratic factor
->> $1 - 2i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs. || A1
+>> $1 - 2i$ is a zero || The coefficients are real. || A1
+~rule Conjugate roots | $p = 1$, $q = 2$
 >> Sum $= 2$ and product $= 1 - 4i^2 = 5$ || Find the sum and the product of the pair. || M1
->> $x^2 - 2x + 5$ is a factor || Use $x^2 - (\text{sum})x + \text{product}$. || A1
->> $x^3 - 5x^2 + 11x - 15 = (x^2 - 2x + 5)(x - 3)$ || The other factor starts with $x$, because $x^2 \cdot x = x^3$. It ends with $-3$, because $5 \times (-3) = -15$. || M1
+>> $x^2 - 2x + 5$ is a factor || Build it from the sum and the product. || A1
+~rule Sum and product of solutions | sum $2$, product $5$
+>> $x^3 - 5x^2 + 11x - 15 = (x^2 - 2x + 5)(x - 3)$ || The other factor starts with $x$ and ends with $-3$, since $5 \times (-3) = -15$. || M1
+~rule Equal polynomials | the leading terms and constants must agree
 >> $x = 3$ || Set $x - 3$ equal to $0$. || A1
 # Method 2: Sum of all the zeros
->> $1 - 2i$ is a zero || The coefficients are real, so imaginary zeros come in conjugate pairs. || A1
->> $x^3 - 5x^2 + 11x - 15 = (x - p)(x - q)(x - r)$ || Write the cubic in terms of its three zeros. || M1
+>> $1 - 2i$ is a zero || The coefficients are real. || A1
+~rule Conjugate roots | imaginary zeros pair up
+>> $x^3 - 5x^2 + 11x - 15 = (x - p)(x - q)(x - r)$ || Let $p$, $q$ and $r$ be the three zeros. || M1
+~rule Factor theorem | each zero gives a factor
 >> $p + q + r = 5$ || Compare the $x^2$ terms: $-(p + q + r) = -5$. || A1
+~rule Equal polynomials | match the $x^2$ coefficients
 >> $(1 + 2i) + (1 - 2i) + r = 5$ || Substitute the two zeros you know. || M1
 >> $r = 3$ || Subtract $2$ from both sides. || A1
->> [[plot -2 6 -18 14 | fn x^3-5x^2+11x-15 | pt 3,0 nw 3]] || The only x-intercept is the real zero, 3.
+# Then
+>> [[plot -2 6 -18 14 | fn x^3-5x^2+11x-15 | pt 3,0 nw 3 | tag 1.1,-14 e zeros: p = 1 + 2i, q = 1 − 2i, r = 3]] || The only x-intercept is the real zero, 3.
+~check At $x = 3$ the cubic is $27 - 45 + 33 - 15 = 0$.
 = $1 - 2i$ and $3$
 ?? expand((x**2-2*x+5)*(x-3))==x**3-5*x**2+11*x-15
 @@frq Advanced | Two kinds of conjugate
 A polynomial $P(x)$ has rational coefficients, and $1 + \sqrt3$ and $2i$ are zeros. Its degree is as small as possible, and $P(0) = 16$.
 (a) [2] State the degree of $P$ and explain.
->> $1 - \sqrt3$ and $-2i$ are also zeros || The coefficients are rational, so both irrational zeros and imaginary zeros come in conjugate pairs. || R1
+~plan Rational coefficients pair up both kinds of zero, the surd and the imaginary.
+>> $1 - \sqrt3$ is also a zero || The partner of an irrational zero of this form. || R1
+~rule Surd pairs | the root part is $\sqrt3$
+>> $-2i$ is also a zero || The partner of an imaginary zero.
+~rule Conjugate roots | $p = 0$, $q = 2$
 >> $4$ zeros, so the degree is $4$ || The smallest degree equals the number of zeros. || A1
+~rule Fundamental theorem of algebra | $4$ zeros need degree $4$
+~check A cubic has room for only three of these four numbers.
 = $4$
 ?? True
 (b) [4] Find $P(x)$ in standard form.
->> Sum $= 2$ and product $= 1^2 - (\sqrt3)^2 = -2$, so $x^2 - 2x - 2$ || Use $x^2 - (\text{sum})x + \text{product}$ for $1 \pm \sqrt3$. || A1
->> $(x - 2i)(x + 2i) = x^2 - 4i^2 = x^2 + 4$ || Multiply the factors for $\pm 2i$. || A1
->> $P(x) = a(x^2 - 2x - 2)(x^2 + 4)$ and $P(0) = -8a = 16$, so $a = -2$ || Include an unknown constant $a$, then use $P(0) = 16$. || M1
->> $P(x) = -2(x^4 - 2x^3 + 2x^2 - 8x - 8)$ || Expand: $x^4 + 4x^2 - 2x^3 - 8x - 2x^2 - 8$.
->> $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$ || Multiply every term by $-2$. || A1
->> [[plot -3 4 -20 40 | fn -2x^4+4x^3-4x^2+16x+16 | pt -0.732,0 nw 1 − √3 | pt 2.732,0 ne 1 + √3 | pt 0,16 w (0, 16)]]
+~plan Make one quadratic from each pair. The value $P(0) = 16$ fixes the constant in front.
+>> Sum $= 2$ and product $= 1 - 3 = -2$, so $x^2 - 2x - 2$ || Use the pair $1 \pm \sqrt3$. || A1
+~rule Sum and product of solutions | sum $2$, product $-2$
+>> $(x - 2i)(x + 2i) = x^2 + 4$ || Multiply the factors for $\pm 2i$. || A1
+~rule Difference of squares | $a = x$, $b = 2i$
+>> $P(x) = a(x^2 - 2x - 2)(x^2 + 4)$ || Call the constant in front $a$. || M1
+~rule Factor theorem | each pair gives a quadratic factor
+>> $P(0) = -8a = 16$, so $a = -2$ || Use the given value.
+>> $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$ || Expand to $x^4 - 2x^3 + 2x^2 - 8x - 8$, then multiply by $-2$. || A1
+~rule Distributive property | each term times $-2$
+>> [[plot -3 4 -20 40 | fn -2x^4+4x^3-4x^2+16x+16 | pt -0.732,0 nw 1 − √3 | pt 2.732,0 ne 1 + √3 | pt 0,16 w (0, 16) | tag -2.8,34 e a = −2]]
+~check At $x = 0$ the standard form gives $16$, and at $x = 2$ it is $-32 + 32 - 16 + 32 + 16 = 32$.
 = $P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$
 ?? expand(-2*(x**2-2*x-2)*(x**2+4))==-2*x**4+4*x**3-4*x**2+16*x+16 and same_set(solve(x**2-2*x-2,x),[1+sqrt(3),1-sqrt(3)])
 

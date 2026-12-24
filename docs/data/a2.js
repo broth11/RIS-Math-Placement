@@ -3831,23 +3831,37 @@ window.UNITS.a2={
       {
        "t": "$\\pm1, \\; \\pm2, \\; \\pm\\tfrac13, \\; \\pm\\tfrac23$",
        "fb": "The fractions are upside down.",
-       "ok": false
+       "ok": false,
+       "y": "Put the leading coefficient on top."
       },
       {
        "t": "$\\pm1, \\; \\pm3$",
        "fb": "The factor $2$ of the leading coefficient gives halves as well.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the leading coefficient supplies denominators."
       },
       {
        "t": "$1, \\; 3, \\; \\tfrac12, \\; \\tfrac32$",
        "fb": "Zeros can be negative too.",
-       "ok": false
+       "ok": false,
+       "y": "Left out the negative candidates."
       }
      ],
      "sol": [
       {
-       "w": "$\\dfrac{p}{q}$, where $p$ divides the constant term and $q$ divides the leading coefficient",
-       "r": "Write the theorem."
+       "p": "A rational zero is a fraction built from the constant term over the leading coefficient."
+      },
+      {
+       "w": "$p$ divides $-3$ and $q$ divides $2$",
+       "r": "Take the last number and the first number of the polynomial.",
+       "rules": [
+        [
+         "Rational root theorem",
+         "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+         "the constant term is $-3$, the leading coefficient $2$"
+        ]
+       ],
+       "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
       },
       {
        "w": "$p = \\pm1, \\pm3$ and $q = 1, 2$",
@@ -3856,6 +3870,9 @@ window.UNITS.a2={
       {
        "w": "$\\pm1, \\; \\pm3, \\; \\pm\\tfrac12, \\; \\pm\\tfrac32$",
        "r": "Write every fraction."
+      },
+      {
+       "k": "There are $2 \\times 2 = 4$ positive fractions, and each has a negative partner."
       }
      ],
      "marks": 1
@@ -3869,7 +3886,8 @@ window.UNITS.a2={
       {
        "t": "There are more rational zeros to test, such as $\\pm\\tfrac12$",
        "fb": "The denominator must divide the leading coefficient, $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Added denominators that the leading coefficient $1$ cannot give."
       },
       {
        "t": "The polynomial has no rational zeros",
@@ -3879,30 +3897,62 @@ window.UNITS.a2={
       {
        "t": "The theorem does not work here",
        "fb": "It works for every polynomial with integer coefficients.",
-       "ok": false
+       "ok": false,
+       "y": "Doubted the theorem although its conditions are met."
       },
       {
        "t": "The polynomial has no real zeros",
        "fb": "A cubic always has at least one real zero. This one is irrational.",
-       "ok": false
+       "ok": false,
+       "y": "Treated \"no rational zeros\" as \"no real zeros\"."
       }
      ],
      "sol": [
       {
-       "f": "[[plot -3 3 -5 5 | fn x^3+x+1 | pt -0.682,0 nw −0.682]]",
+       "p": "The theorem lists every candidate that is a fraction. If all fail, none is rational."
+      },
+      {
+       "f": "[[plot -3 3 -5 5 | fn x^3+x+1 | pt -0.682,0 nw −0.682 | tag 0.6,-3.5 e y = P(x)]]",
        "c": "There is a real zero near −0.682, but it is not a rational number."
       },
       {
-       "w": "$P(1) = 1 + 1 + 1 = 3$ and $P(-1) = -1 - 1 + 1 = -1$",
-       "r": "Neither value is $0$, so neither number is a zero."
+       "w": "$P(1) = 3$ and $P(-1) = -1$",
+       "r": "Let $P$ be the polynomial, written $P(x)$. Neither value is $0$.",
+       "rules": [
+        [
+         "Zeros of a function",
+         "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+         "a zero makes the value $0$"
+        ]
+       ],
+       "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
       },
       {
        "w": "There are no rational zeros",
-       "r": "The list contains **every** possible rational zero."
+       "r": "The list contains every possible rational zero.",
+       "rules": [
+        [
+         "Rational root theorem",
+         "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+         "the only candidates are $1$ and $-1$"
+        ]
+       ],
+       "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
       },
       {
        "w": "$P(-1) < 0 < P(0)$",
-       "r": "There is still a real zero between $-1$ and $0$. It is irrational."
+       "r": "The sign changes, so there is still a real zero between $-1$ and $0$. It is irrational.",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         "the graph must cross the axis"
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
+      },
+      {
+       "k": "The sketch shows one crossing, at a point that is neither $-1$ nor $1$."
       }
      ],
      "marks": 1
@@ -3916,17 +3966,20 @@ window.UNITS.a2={
       {
        "t": "Round the coefficients",
        "fb": "This changes the zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the numbers, so the zeros changed too."
       },
       {
        "t": "List the factors of $1$ and of $\\tfrac12$",
        "fb": "Fractions do not have factors in this sense.",
-       "ok": false
+       "ok": false,
+       "y": "Applied the idea of factors to fractions."
       },
       {
        "t": "Test $x = 0$",
        "fb": "$P(0) = -1$, so $0$ is not a zero.",
-       "ok": false
+       "ok": false,
+       "y": "Tested one value before making a list."
       },
       {
        "t": "Multiply by $4$ to get integer coefficients",
@@ -3936,16 +3989,38 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "The theorem only works with whole number coefficients. Clear the fractions first."
+      },
+      {
        "w": "The denominators are $2$ and $4$",
-       "r": "The theorem needs integer coefficients."
+       "r": "The lowest common denominator is $4$.",
+       "rules": [
+        [
+         "Least common denominator",
+         "multiply every term by the smallest number that all the denominators divide into",
+         "of $\\tfrac12$ and $\\tfrac34$"
+        ]
+       ],
+       "y": "Each denominator divides into that number, so every fraction turns into a whole amount."
       },
       {
        "w": "$4\\left(\\tfrac12 x^3 - x^2 + \\tfrac34 x - 1\\right) = 2x^3 - 4x^2 + 3x - 4$",
-       "r": "Multiply by the lowest common denominator, $4$."
+       "r": "Multiply every term by $4$.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "four terms, each times $4$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$P(x) = 0$ exactly when $4P(x) = 0$",
-       "r": "So both polynomials have the same zeros."
+       "r": "Let $P$ be the given polynomial. Both versions have the same zeros."
+      },
+      {
+       "k": "At $x = 2$ the original is $\\tfrac12$ and the new polynomial is $2$, four times as much."
       }
      ],
      "marks": 1
@@ -3959,12 +4034,14 @@ window.UNITS.a2={
       {
        "t": "It equals the constant term",
        "fb": "It is a factor of it, and not always the whole number.",
-       "ok": false
+       "ok": false,
+       "y": "Took one particular factor to be the only one."
       },
       {
        "t": "It is a fraction",
        "fb": "A denominator that divides $1$ is $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that a rational number has to look like a fraction."
       },
       {
        "t": "It is an integer that divides the constant term",
@@ -3974,13 +4051,25 @@ window.UNITS.a2={
       {
        "t": "It is positive",
        "fb": "The zeros of $x + 2$ are negative.",
-       "ok": false
+       "ok": false,
+       "y": "Looked only for positive zeros."
       }
      ],
      "sol": [
       {
+       "p": "With leading coefficient $1$, the bottom of the fraction has very little choice."
+      },
+      {
        "w": "$r = \\dfrac{p}{q}$, where $q$ divides $1$",
-       "r": "Use the theorem with the leading coefficient $1$."
+       "r": "Use the leading coefficient $1$.",
+       "rules": [
+        [
+         "Rational root theorem",
+         "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+         "the leading coefficient is $1$"
+        ]
+       ],
+       "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
       },
       {
        "w": "$q = 1$, so $r = \\pm p$",
@@ -3988,7 +4077,10 @@ window.UNITS.a2={
       },
       {
        "w": "$p$ divides the constant term",
-       "r": "This is the other condition in the theorem."
+       "r": "This holds for the numerator of every rational zero."
+      },
+      {
+       "k": "For $x^2 + x - 6$ the zeros $2$ and $-3$ are integers that divide $6$."
       }
      ],
      "marks": 1
@@ -4006,14 +4098,28 @@ window.UNITS.a2={
        "text": "List all possible rational zeros.",
        "sol": [
         {
+         "p": "The leading coefficient is $1$, so only the factors of $6$ can be rational zeros."
+        },
+        {
          "w": "$\\dfrac{p}{q}$: $\\; p$ divides $6$ and $q$ divides $1$",
-         "r": "Use the rational root theorem.",
-         "m": "M1"
+         "r": "Read the constant and the leading coefficient.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational root theorem",
+           "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+           "constant $6$, leading coefficient $1$"
+          ]
+         ],
+         "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
         },
         {
          "w": "$\\pm1, \\; \\pm2, \\; \\pm3, \\; \\pm6$",
          "r": "List the factors of $6$ with both signs.",
          "m": "A1"
+        },
+        {
+         "k": "There are $4$ positive factors of $6$, so the list has $8$ numbers."
         }
        ],
        "ans": "$\\pm1, \\; \\pm2, \\; \\pm3, \\; \\pm6$"
@@ -4024,23 +4130,53 @@ window.UNITS.a2={
        "text": "Find all zeros of $P(x)$.",
        "sol": [
         {
+         "p": "Test easy candidates until one works. Then divide, and factor what is left."
+        },
+        {
          "w": "$P(1) = 1 - 2 - 5 + 6 = 0$, so $x - 1$ is a factor",
          "r": "Test the easy values on the list first.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 1$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$\\begin{array}{r|rrrr} 1 & 1 & -2 & -5 & 6 \\\\ & & 1 & -1 & -6 \\\\ \\hline & 1 & -1 & -6 & 0 \\end{array}$, so $P(x) = (x - 1)(x^2 - x - 6)$",
          "r": "Divide by $x - 1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 1$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$(x - 1)(x - 3)(x + 2) = 0$, so $x = 1$, $3$ or $-2$",
          "r": "Two numbers with product $-6$ and sum $-1$ are $-3$ and $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "three factors"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "f": "[[plot -4 5 -12 12 | fn x^3-2x^2-5x+6 | pt -2,0 nw −2 | pt 1,0 ne 1 | pt 3,0 se 3]]",
          "c": ""
+        },
+        {
+         "k": "The three zeros add to $2$, which matches the term $-2x^2$."
         }
        ],
        "ans": "$x = -2$, $1$, $3$"
@@ -4061,33 +4197,79 @@ window.UNITS.a2={
        "text": "",
        "sol": [
         {
+         "p": "The coefficient $3$ means thirds can be zeros. Find one zero, divide, then factor."
+        },
+        {
          "w": "Possible zeros: $\\pm1, \\; \\pm2, \\; \\pm\\tfrac13, \\; \\pm\\tfrac23$",
          "r": "Write the factors of $2$ over the factors of $3$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Rational root theorem",
+           "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+           "constant $-2$, leading coefficient $3$"
+          ]
+         ],
+         "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
         },
         {
          "w": "$P(1) = 3 + 4 - 5 - 2 = 0$, so $x - 1$ is a factor",
-         "r": "Test values from the list.",
-         "m": "A1"
+         "r": "Let $P$ be the left side, written $P(x)$. Test values from the list.",
+         "m": "A1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "$r = 1$"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$\\begin{array}{r|rrrr} 1 & 3 & 4 & -5 & -2 \\\\ & & 3 & 7 & 2 \\\\ \\hline & 3 & 7 & 2 & 0 \\end{array}$, so $(x - 1)(3x^2 + 7x + 2) = 0$",
          "r": "Divide by $x - 1$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Synthetic division",
+           "to divide by $x - r$: bring down the first coefficient, then multiply by $r$ and add, column by column",
+           "$r = 1$"
+          ]
+         ],
+         "y": "It is long division with the powers of $x$ left out, because their places already say which power each number belongs to."
         },
         {
          "w": "$(x - 1)(3x + 1)(x + 2) = 0$",
-         "r": "Split $7x$ into $6x + x$: $\\; 3x(x + 2) + (x + 2)$.",
-         "m": "A1"
+         "r": "Split $7x$ into $6x + x$, then group.",
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting the middle term",
+           "$ax^2 + bx + c$: write $b = p + q$ with $pq = ac$, then group",
+           "$pq = 6$ and $p + q = 7$"
+          ]
+         ],
+         "y": "The product $pq = ac$ is what makes the two groups end with the same bracket."
         },
         {
          "w": "$x = 1$, $x = -\\tfrac13$ or $x = -2$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "three factors"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
-         "f": "[[plot -4 3 -8 10 | fn 3x^3+4x^2-5x-2 | pt -2,0 nw −2 | pt -0.333,0 ne −⅓ | pt 1,0 se 1]]",
+         "f": "[[plot -4 3 -8 10 | fn 3x^3+4x^2-5x-2 | pt -2,0 nw −2 | pt -0.333,0 ne −⅓ | pt 1,0 se 1 | tag -3.6,8 e y = P(x)]]",
          "c": ""
+        },
+        {
+         "k": "The product of the zeros is $\\tfrac23$, which is $2 \\div 3$."
         }
        ],
        "ans": "$x = -2$, $-\\tfrac13$, $1$"
@@ -4108,14 +4290,28 @@ window.UNITS.a2={
        "text": "Write a polynomial with integer coefficients that has $\\sqrt[3]{5}$ as a zero.",
        "sol": [
         {
+         "p": "Start with the number and undo the cube root."
+        },
+        {
          "w": "$x = \\sqrt[3]{5}$, so $x^3 = 5$",
          "r": "Name the number $x$, then cube both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cubing both sides",
+           "$A = B$ exactly when $A^3 = B^3$",
+           "the cube undoes the cube root"
+          ]
+         ],
+         "y": "Each number has only one cube, and cubing keeps the sign, so no false answers appear."
         },
         {
          "w": "$x^3 - 5 = 0$, so the polynomial is $x^3 - 5$",
          "r": "Subtract $5$ from both sides.",
          "m": "A1"
+        },
+        {
+         "k": "The coefficients $1$ and $-5$ are integers, as the question asks."
         }
        ],
        "ans": "$x^3 - 5$"
@@ -4126,24 +4322,46 @@ window.UNITS.a2={
        "text": "Use the rational root theorem to show that $\\sqrt[3]{5}$ is irrational.",
        "sol": [
         {
-         "w": "Possible rational zeros of $x^3 - 5$: $\\pm1$ and $\\pm5$",
-         "r": "Write the factors of $5$ over the factors of $1$.",
-         "m": "M1"
+         "p": "List every rational candidate and show that none works."
         },
         {
-         "w": "$(\\pm1)^3 = \\pm1$ and $(\\pm5)^3 = \\pm125$, and none of these is $5$",
-         "r": "Test every value. A zero must have the cube $5$.",
+         "w": "Candidates: $\\pm1$ and $\\pm5$",
+         "r": "These come from the factors of $5$ over the factors of $1$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational root theorem",
+           "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+           "the polynomial is $x^3 - 5$"
+          ]
+         ],
+         "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
+        },
+        {
+         "w": "$(\\pm1)^3 = \\pm1$ and $(\\pm5)^3 = \\pm125$",
+         "r": "A zero must have the cube $5$, and none of these does.",
          "m": "A1"
         },
         {
          "w": "$x^3 - 5$ has no rational zeros, but $\\sqrt[3]{5}$ is a zero",
          "r": "So $\\sqrt[3]{5}$ cannot be rational.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "Irrational number",
+           "cannot be written as a fraction of whole numbers: its decimal never ends and never repeats",
+           "a real number that is not rational"
+          ]
+         ],
+         "y": "A fraction's long division has only so many remainders, so its decimal must stop or repeat."
         },
         {
          "w": "$\\sqrt[3]{5}$ is irrational",
          "r": "State the conclusion.",
          "m": "AG"
+        },
+        {
+         "k": "Since $1^3 < 5 < 2^3$, the number lies between $1$ and $2$, where there is no integer."
         }
        ],
        "ans": "No possible rational zero works, as required"
@@ -4154,19 +4372,41 @@ window.UNITS.a2={
        "text": "The equation $x^3 + kx + 4 = 0$ has a positive integer solution, and $k$ is an integer. Find all possible values of $k$.",
        "sol": [
         {
+         "p": "With leading coefficient $1$, an integer solution divides $4$. Try each positive one."
+        },
+        {
          "w": "The solution is $1$, $2$ or $4$",
-         "r": "The leading coefficient is $1$, so an integer solution must divide $4$. It is positive.",
-         "m": "M1"
+         "r": "These are the positive factors of $4$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational root theorem",
+           "with integer coefficients, a rational zero $\\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient",
+           "the constant term is $4$"
+          ]
+         ],
+         "y": "Put $\\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$."
         },
         {
          "w": "$1 + k + 4 = 0$ gives $k = -5$, and $8 + 2k + 4 = 0$ gives $k = -6$",
          "r": "Substitute $x = 1$ and $x = 2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "the value makes the equation true"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
         },
         {
          "w": "$64 + 4k + 4 = 0$ gives $k = -17$",
          "r": "Substitute $x = 4$. All three values of $k$ are integers.",
          "m": "A1"
+        },
+        {
+         "k": "For $k = -17$, $4^3 - 17(4) + 4 = 64 - 68 + 4$ is zero."
         }
        ],
        "ans": "$k = -5$, $-6$ or $-17$"
@@ -4200,17 +4440,20 @@ window.UNITS.a2={
       {
        "t": "It has $5$ different solutions",
        "fb": "Solutions can repeat in general.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that a solution can be repeated."
       },
       {
        "t": "It has $5$ real solutions",
        "fb": "Some of the solutions can be imaginary.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that all complex solutions are real."
       },
       {
        "t": "It has at most $5$ solutions, and possibly none",
        "fb": "Every polynomial of degree $1$ or more has at least one complex zero.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up the count of complex solutions with a limit on real ones."
       },
       {
        "t": "It has exactly $5$ complex solutions, counting repeats",
@@ -4220,12 +4463,26 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "The theorem counts solutions among all complex numbers, with repeats."
+      },
+      {
        "w": "The degree of $x^5 - 4x^2 + 1$ is $5$",
        "r": "Find the highest power."
       },
       {
        "w": "$5$ complex solutions, counting repeats",
-       "r": "The number of solutions equals the degree. Real solutions are complex numbers too."
+       "r": "Real solutions are complex numbers too.",
+       "rules": [
+        [
+         "Fundamental theorem of algebra",
+         "a polynomial of degree $n \\ge 1$ has exactly $n$ complex zeros, counting repeats",
+         "$n = 5$"
+        ]
+       ],
+       "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
+      },
+      {
+       "k": "A simple case: $x^2 = 0$ has degree $2$ and the solution $0$ counted twice."
       }
      ],
      "marks": 1
@@ -4239,12 +4496,14 @@ window.UNITS.a2={
       {
        "t": "$-4 + \\sqrt7$",
        "fb": "This is the opposite. Only the sign of the root part changes.",
-       "ok": false
+       "ok": false,
+       "y": "Changed both signs instead of only the sign of the root."
       },
       {
        "t": "No other zero is certain",
        "fb": "With rational coefficients the conjugate is certain.",
-       "ok": false
+       "ok": false,
+       "y": "Did not know that the conjugate is forced."
       },
       {
        "t": "$4 + \\sqrt7$",
@@ -4254,21 +4513,44 @@ window.UNITS.a2={
       {
        "t": "$-4 - \\sqrt7$",
        "fb": "The $4$ keeps its sign.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the rational part."
       }
      ],
      "sol": [
       {
+       "p": "Irrational zeros come from a $\\pm$ sign, so the partner flips the sign of the root part."
+      },
+      {
        "w": "$x = 4 \\pm \\sqrt7$",
-       "r": "The $\\pm$ in the quadratic formula gives irrational zeros in pairs."
+       "r": "The $\\pm$ in the quadratic formula gives irrational zeros in pairs.",
+       "rules": [
+        [
+         "Surd pairs",
+         "with rational coefficients, a zero $\\sqrt{k}$ brings the zero $-\\sqrt{k}$",
+         "the root part is $\\sqrt7$"
+        ]
+       ],
+       "y": "$(x - \\sqrt{k})(x + \\sqrt{k}) = x^2 - k$ has no roots in it, while a single factor would leave one behind."
       },
       {
        "w": "Sum $= 8$ and product $= 16 - 7 = 9$",
-       "r": "Check that the pair gives rational coefficients."
+       "r": "Check that the pair gives rational coefficients.",
+       "rules": [
+        [
+         "Sum and product of solutions",
+         "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+         "$r = 4 + \\sqrt7$ and $s = 4 - \\sqrt7$"
+        ]
+       ],
+       "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
       },
       {
        "w": "$x^2 - 8x + 9$",
        "r": "Both coefficients are rational. With only one of the zeros this would not work."
+      },
+      {
+       "k": "Completing the square, $(x - 4)^2 = 16 - 9 = 7$, which returns both numbers."
       }
      ],
      "marks": 1
@@ -4282,7 +4564,8 @@ window.UNITS.a2={
       {
        "t": "A cubic cannot have imaginary zeros",
        "fb": "It can have two, as a conjugate pair.",
-       "ok": false
+       "ok": false,
+       "y": "Thought that imaginary zeros are impossible for cubics."
       },
       {
        "t": "$-3i$ must also be a zero, which makes four zeros",
@@ -4292,18 +4575,31 @@ window.UNITS.a2={
       {
        "t": "All the zeros of a cubic must be real",
        "fb": "Only one of them must be real.",
-       "ok": false
+       "ok": false,
+       "y": "Believed that real coefficients force all the zeros to be real."
       },
       {
        "t": "The real zeros must be conjugates too",
        "fb": "The conjugate of a real number is itself.",
-       "ok": false
+       "ok": false,
+       "y": "Applied pairing to real numbers, where it changes nothing."
       }
      ],
      "sol": [
       {
+       "p": "Real coefficients force imaginary zeros into pairs. Then count."
+      },
+      {
        "w": "$3i$ is a zero, so $-3i$ is a zero",
-       "r": "The coefficients are real, so imaginary zeros come in conjugate pairs."
+       "r": "The coefficients are real.",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$p = 0$, $q = 3$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
       },
       {
        "w": "$2, \\; 5, \\; 3i, \\; -3i$",
@@ -4311,7 +4607,18 @@ window.UNITS.a2={
       },
       {
        "w": "A cubic has exactly $3$ zeros",
-       "r": "So these cannot all be zeros of a cubic."
+       "r": "So these cannot all be zeros of a cubic.",
+       "rules": [
+        [
+         "Fundamental theorem of algebra",
+         "a polynomial of degree $n \\ge 1$ has exactly $n$ complex zeros, counting repeats",
+         "$n = 3$"
+        ]
+       ],
+       "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
+      },
+      {
+       "k": "A cubic can have the zeros $2$, $3i$ and $-3i$, which is three."
       }
      ],
      "marks": 1
@@ -4325,12 +4632,14 @@ window.UNITS.a2={
       {
        "t": "$0$",
        "fb": "An odd number of zeros cannot all be in pairs.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the count is odd, so one zero has no partner."
       },
       {
        "t": "$3$",
        "fb": "Three pairs of imaginary zeros are possible, which leaves one.",
-       "ok": false
+       "ok": false,
+       "y": "Allowed only two pairs when three are possible."
       },
       {
        "t": "$1$",
@@ -4340,21 +4649,44 @@ window.UNITS.a2={
       {
        "t": "$7$",
        "fb": "Some of the zeros can be imaginary.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that all the zeros must be real."
       }
      ],
      "sol": [
+      {
+       "p": "Imaginary zeros come in pairs, and $7$ is odd."
+      },
       {
        "f": "[[plot -3 3 -6 6 | fn 0.2x^7+x]]",
        "c": "An example with one real zero. The ends go in opposite directions, so the graph must cross the x-axis."
       },
       {
        "w": "$7 = 2 + 2 + 2 + 1$",
-       "r": "There are $7$ zeros. Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them."
+       "r": "Imaginary zeros come in pairs, so there can be $0$, $2$, $4$ or $6$ of them.",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "each imaginary zero brings its partner"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
       },
       {
        "w": "$7 - 6 = 1$",
-       "r": "At least one zero is left, and it is real."
+       "r": "At least one zero is left, and it is real.",
+       "rules": [
+        [
+         "Fundamental theorem of algebra",
+         "a polynomial of degree $n \\ge 1$ has exactly $n$ complex zeros, counting repeats",
+         "$7$ zeros in all"
+        ]
+       ],
+       "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
+      },
+      {
+       "k": "The two ends of a degree $7$ graph point opposite ways, so it must cross the axis."
       }
      ],
      "marks": 1
@@ -4372,14 +4704,36 @@ window.UNITS.a2={
        "text": "Write down the other two zeros.",
        "sol": [
         {
+         "p": "Real coefficients mean that each imaginary zero brings its conjugate."
+        },
+        {
          "w": "$-i$ is a zero, so $i$ is a zero",
-         "r": "The coefficients are real, so the conjugate of each imaginary zero is also a zero.",
-         "m": "A1"
+         "r": "Change the sign of the imaginary part.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "$p = 0$, $q = 1$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
         },
         {
          "w": "$2 + 3i$ is a zero, so $2 - 3i$ is a zero",
-         "r": "Change the sign of the imaginary part.",
-         "m": "A1"
+         "r": "Again only the imaginary part changes sign.",
+         "m": "A1",
+         "rules": [
+          [
+           "Complex conjugate",
+           "the conjugate of $a + bi$ is $a - bi$",
+           "$a = 2$, $b = 3$"
+          ]
+         ],
+         "y": "The pair are mirror images in the real axis, so only the imaginary part changes sign."
+        },
+        {
+         "k": "The four zeros match the degree $4$."
         }
        ],
        "ans": "$i$ and $2 - 3i$"
@@ -4390,19 +4744,49 @@ window.UNITS.a2={
        "text": "Write the polynomial with leading coefficient $1$ as a product of two quadratics.",
        "sol": [
         {
-         "w": "$(x - i)(x + i) = x^2 - i^2 = x^2 + 1$",
-         "r": "Multiply the factors for the first pair, with $i^2 = -1$.",
-         "m": "A1"
+         "p": "Multiply the two factors of each conjugate pair. The $i$ disappears."
+        },
+        {
+         "w": "$(x - i)(x + i) = x^2 + 1$",
+         "r": "Multiply the factors for the first pair.",
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x$, $b = i$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "Sum $= (2 + 3i) + (2 - 3i) = 4$ and product $= 4 - 9i^2 = 13$",
          "r": "Find the sum and the product of the second pair.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$(x^2 + 1)(x^2 - 4x + 13)$",
-         "r": "Use $x^2 - (\\text{sum})x + \\text{product}$ for the second quadratic.",
-         "m": "A1"
+         "r": "Build the second quadratic from the sum and product.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "sum $4$, product $13$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
+        },
+        {
+         "k": "The second factor is $(x - 2)^2 + 9$, which is $0$ only at $x = 2 \\pm 3i$."
         }
        ],
        "ans": "$(x^2 + 1)(x^2 - 4x + 13)$"
@@ -4423,12 +4807,23 @@ window.UNITS.a2={
        "text": "Find the other zeros.",
        "sol": [
         {
+         "p": "A second zero comes free, as the conjugate. Then either build its quadratic factor or use the sum of the zeros."
+        },
+        {
          "h": "Method 1: Build the quadratic factor"
         },
         {
          "w": "$1 - 2i$ is a zero",
-         "r": "The coefficients are real, so imaginary zeros come in conjugate pairs.",
-         "m": "A1"
+         "r": "The coefficients are real.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "$p = 1$, $q = 2$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
         },
         {
          "w": "Sum $= 2$ and product $= 1 - 4i^2 = 5$",
@@ -4437,13 +4832,29 @@ window.UNITS.a2={
         },
         {
          "w": "$x^2 - 2x + 5$ is a factor",
-         "r": "Use $x^2 - (\\text{sum})x + \\text{product}$.",
-         "m": "A1"
+         "r": "Build it from the sum and the product.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "sum $2$, product $5$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
         },
         {
          "w": "$x^3 - 5x^2 + 11x - 15 = (x^2 - 2x + 5)(x - 3)$",
-         "r": "The other factor starts with $x$, because $x^2 \\cdot x = x^3$. It ends with $-3$, because $5 \\times (-3) = -15$.",
-         "m": "M1"
+         "r": "The other factor starts with $x$ and ends with $-3$, since $5 \\times (-3) = -15$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equal polynomials",
+           "two polynomials are equal for every $x$ only when the coefficients of each power are equal",
+           "the leading terms and constants must agree"
+          ]
+         ],
+         "y": "A difference in even one coefficient would give two different values for almost every $x$."
         },
         {
          "w": "$x = 3$",
@@ -4455,18 +4866,42 @@ window.UNITS.a2={
         },
         {
          "w": "$1 - 2i$ is a zero",
-         "r": "The coefficients are real, so imaginary zeros come in conjugate pairs.",
-         "m": "A1"
+         "r": "The coefficients are real.",
+         "m": "A1",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "imaginary zeros pair up"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
         },
         {
          "w": "$x^3 - 5x^2 + 11x - 15 = (x - p)(x - q)(x - r)$",
-         "r": "Write the cubic in terms of its three zeros.",
-         "m": "M1"
+         "r": "Let $p$, $q$ and $r$ be the three zeros.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "each zero gives a factor"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
          "w": "$p + q + r = 5$",
          "r": "Compare the $x^2$ terms: $-(p + q + r) = -5$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Equal polynomials",
+           "two polynomials are equal for every $x$ only when the coefficients of each power are equal",
+           "match the $x^2$ coefficients"
+          ]
+         ],
+         "y": "A difference in even one coefficient would give two different values for almost every $x$."
         },
         {
          "w": "$(1 + 2i) + (1 - 2i) + r = 5$",
@@ -4479,8 +4914,14 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "f": "[[plot -2 6 -18 14 | fn x^3-5x^2+11x-15 | pt 3,0 nw 3]]",
+         "h": "Then"
+        },
+        {
+         "f": "[[plot -2 6 -18 14 | fn x^3-5x^2+11x-15 | pt 3,0 nw 3 | tag 1.1,-14 e zeros: p = 1 + 2i, q = 1 − 2i, r = 3]]",
          "c": "The only x-intercept is the real zero, 3."
+        },
+        {
+         "k": "At $x = 3$ the cubic is $27 - 45 + 33 - 15 = 0$."
         }
        ],
        "ans": "$1 - 2i$ and $3$"
@@ -4501,14 +4942,49 @@ window.UNITS.a2={
        "text": "State the degree of $P$ and explain.",
        "sol": [
         {
-         "w": "$1 - \\sqrt3$ and $-2i$ are also zeros",
-         "r": "The coefficients are rational, so both irrational zeros and imaginary zeros come in conjugate pairs.",
-         "m": "R1"
+         "p": "Rational coefficients pair up both kinds of zero, the surd and the imaginary."
+        },
+        {
+         "w": "$1 - \\sqrt3$ is also a zero",
+         "r": "The partner of an irrational zero of this form.",
+         "m": "R1",
+         "rules": [
+          [
+           "Surd pairs",
+           "with rational coefficients, a zero $\\sqrt{k}$ brings the zero $-\\sqrt{k}$",
+           "the root part is $\\sqrt3$"
+          ]
+         ],
+         "y": "$(x - \\sqrt{k})(x + \\sqrt{k}) = x^2 - k$ has no roots in it, while a single factor would leave one behind."
+        },
+        {
+         "w": "$-2i$ is also a zero",
+         "r": "The partner of an imaginary zero.",
+         "m": "",
+         "rules": [
+          [
+           "Conjugate roots",
+           "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+           "$p = 0$, $q = 2$"
+          ]
+         ],
+         "y": "The quadratic formula adds and subtracts the same imaginary number."
         },
         {
          "w": "$4$ zeros, so the degree is $4$",
          "r": "The smallest degree equals the number of zeros.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Fundamental theorem of algebra",
+           "a polynomial of degree $n \\ge 1$ has exactly $n$ complex zeros, counting repeats",
+           "$4$ zeros need degree $4$"
+          ]
+         ],
+         "y": "Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all."
+        },
+        {
+         "k": "A cubic has room for only three of these four numbers."
         }
        ],
        "ans": "$4$"
@@ -4519,33 +4995,71 @@ window.UNITS.a2={
        "text": "Find $P(x)$ in standard form.",
        "sol": [
         {
-         "w": "Sum $= 2$ and product $= 1^2 - (\\sqrt3)^2 = -2$, so $x^2 - 2x - 2$",
-         "r": "Use $x^2 - (\\text{sum})x + \\text{product}$ for $1 \\pm \\sqrt3$.",
-         "m": "A1"
+         "p": "Make one quadratic from each pair. The value $P(0) = 16$ fixes the constant in front."
         },
         {
-         "w": "$(x - 2i)(x + 2i) = x^2 - 4i^2 = x^2 + 4$",
+         "w": "Sum $= 2$ and product $= 1 - 3 = -2$, so $x^2 - 2x - 2$",
+         "r": "Use the pair $1 \\pm \\sqrt3$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Sum and product of solutions",
+           "if $ax^2 + bx + c = 0$ has solutions $r$ and $s$, then $r + s = -\\dfrac{b}{a}$ and $rs = \\dfrac{c}{a}$",
+           "sum $2$, product $-2$"
+          ]
+         ],
+         "y": "$a(x - r)(x - s)$ multiplies out to $ax^2 - a(r + s)x + ars$. Compare it with $ax^2 + bx + c$."
+        },
+        {
+         "w": "$(x - 2i)(x + 2i) = x^2 + 4$",
          "r": "Multiply the factors for $\\pm 2i$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = x$, $b = 2i$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
-         "w": "$P(x) = a(x^2 - 2x - 2)(x^2 + 4)$ and $P(0) = -8a = 16$, so $a = -2$",
-         "r": "Include an unknown constant $a$, then use $P(0) = 16$.",
-         "m": "M1"
+         "w": "$P(x) = a(x^2 - 2x - 2)(x^2 + 4)$",
+         "r": "Call the constant in front $a$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factor theorem",
+           "$r$ is a zero of $f$ exactly when $x - r$ is a factor",
+           "each pair gives a quadratic factor"
+          ]
+         ],
+         "y": "The factor $x - r$ is $0$ at $x = r$, so the whole product is $0$ there."
         },
         {
-         "w": "$P(x) = -2(x^4 - 2x^3 + 2x^2 - 8x - 8)$",
-         "r": "Expand: $x^4 + 4x^2 - 2x^3 - 8x - 2x^2 - 8$.",
+         "w": "$P(0) = -8a = 16$, so $a = -2$",
+         "r": "Use the given value.",
          "m": ""
         },
         {
          "w": "$P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$",
-         "r": "Multiply every term by $-2$.",
-         "m": "A1"
+         "r": "Expand to $x^4 - 2x^3 + 2x^2 - 8x - 8$, then multiply by $-2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "each term times $-2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
-         "f": "[[plot -3 4 -20 40 | fn -2x^4+4x^3-4x^2+16x+16 | pt -0.732,0 nw 1 − √3 | pt 2.732,0 ne 1 + √3 | pt 0,16 w (0, 16)]]",
+         "f": "[[plot -3 4 -20 40 | fn -2x^4+4x^3-4x^2+16x+16 | pt -0.732,0 nw 1 − √3 | pt 2.732,0 ne 1 + √3 | pt 0,16 w (0, 16) | tag -2.8,34 e a = −2]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 0$ the standard form gives $16$, and at $x = 2$ it is $-32 + 32 - 16 + 32 + 16 = 32$."
         }
        ],
        "ans": "$P(x) = -2x^4 + 4x^3 - 4x^2 + 16x + 16$"
