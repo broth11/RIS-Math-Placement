@@ -2190,7 +2190,7 @@ window.UNITS.e4={
         },
         {
          "w": "$y = -2x + 8$, so $m = -2$",
-         "r": "Subtract $2x$ from both sides, then read the slope.",
+         "r": "Let $m$ be the slope. Subtract $2x$ from both sides, then read it.",
          "m": "",
          "rules": [
           [
@@ -2246,7 +2246,7 @@ window.UNITS.e4={
          "m": "A1"
         },
         {
-         "f": "[[plot -6 10 -5 7 | grid | line -2,8 | dash -2,1 | pt 2,-3 e (2, −3)]]",
+         "f": "[[plot -6 10 -5 7 | grid | line -2,8 | dash -2,1 | pt 2,-3 e (2, −3) | tag 4,-5 e new line, m = −2]]",
          "c": ""
         },
         {

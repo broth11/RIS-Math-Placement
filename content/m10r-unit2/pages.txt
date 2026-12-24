@@ -677,10 +677,10 @@ In $y = f(x - 3) + 2$, how is the graph of $f$ moved?
 - $3$ right and $2$ down :: The outside $+2$ moves up. ::: Read the outside $+2$ as a move down.
 - $2$ right and $3$ up :: The numbers are swapped. ::: Swapped which number is the sideways move.
 ~plan The number inside the bracket moves the graph across, and the number outside moves it up or down.
->> $h = 3$ and $k = 2$ || Match the equation with $y = f(x - h) + k$.
+>> $h = 3$ and $k = 2$ || Let $h$ be the shift right and $k$ the shift up in $y = f(x - h) + k$.
 ~rule Transformations | $a = 1$, $b = 1$, $h = 3$, $k = 2$
 ~why At $x = 3$ the bracket is $0$, so what happened at $0$ now happens $3$ to the right.
->> [[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s]] || An example with f(x) = x². The dashed graph moves 3 right and 2 up.
+>> [[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s | tag 1.5,0 s h = 3 | tag 3.4,1 e k = 2]] || An example with f(x) = x². The dashed graph moves 3 right and 2 up.
 ~check With $f(x) = x^2$, the lowest point moves from $(0, 0)$ to $(3, 2)$.
 @@mcq Common mistake
 What does $y = f(2x)$ do to the graph of $y = f(x)$?
@@ -689,10 +689,10 @@ What does $y = f(2x)$ do to the graph of $y = f(x)$?
 - Vertical stretch by factor $2$ :: The $2$ is inside the function. ::: Treated the inside factor as outside. $y = 2f(x)$ stretches vertically.
 - Shift right $2$ :: Shifts use addition. ::: Confused multiplying with adding. $f(x - 2)$ is a shift right by $2$.
 ~plan The $2$ acts on $x$ before $f$ does, so it changes the graph sideways, in the opposite way to how it looks.
->> The point at $x = a$ moves to $x = \dfrac{a}{2}$ || Find which input of the new graph gives the old value $f(a)$.
+>> The point at $x = a$ moves to $x = \dfrac{a}{2}$ || Let $a$ be any input of $f$. Find the input of the new graph that gives the same value $f(a)$.
 ~rule Transformations | $b = 2$
 ~why $f\left(2 \cdot \dfrac a2\right) = f(a)$, so each height appears at half the old $x$ value.
->> [[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x]] || An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x).
+>> [[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x | seg 1.25,1.406 2.5,1.406 | pt 2.5,1.406 se x = a | pt 1.25,1.406 nw x = a/2]] || An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x).
 ~check If $f(x) = x - 4$, the zero is at $4$, while $f(2x) = 2x - 4$ has its zero at $2$.
 @@mcq Conclusion
 Which transformation reflects a graph in the $x$-axis?
@@ -794,10 +794,10 @@ A curve starts at $(0, 0)$ and passes through $(4, 6)$. Which fits?
 - $y = 2\sqrt{x}$ :: It gives $4$ at $x = 4$. ::: Gives only $4$ at $x = 4$, because the stretch is too small.
 - $y = 6\sqrt{x}$ :: It gives $12$. ::: Used the height $6$ as the stretch and forgot that $\sqrt4 = 2$.
 ~plan The curve starts at the origin, so there are no shifts. Only the stretch is unknown, and the other point gives it.
->> $6 = a\sqrt4$ || Substitute $(4, 6)$ into $y = a\sqrt{x}$.
+>> $6 = a\sqrt4$ || Let $a$ be the stretch. Substitute $(4, 6)$ into $y = a\sqrt{x}$.
 ~rule Square root graph | $h = 0$, $k = 0$
 >> $6 = 2a$, so $a = 3$ || Replace $\sqrt4$ with $2$ and divide by $2$.
->> [[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se]]
+>> [[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se | tag 5.5,7 nw y = a√x, a = 3]]
 ~check The equation $y = 3\sqrt{x}$ gives $0$ at $x = 0$ and $6$ at $x = 4$.
 @@frq Basic | From a description
 (a) [3] The graph of $f(x) = \sqrt{x}$ is stretched vertically by $4$, then moved $2$ right and $3$ down. Write $g(x)$.
@@ -816,6 +816,7 @@ The graph of $g$, a transformation of $f(x) = \sqrt{x}$, is shown.
 [[plot -5 6 -2 6 | root 1,-3,0 | @ -3,0 -2,1 1,2]]
 (a) [3] Write a rule for $g$.
 ~plan The start of the curve gives both shifts. A marked point then fixes the stretch.
+>> [[plot -5 6 -2 6 | root 1,-3,0 | @ -3,0 -2,1 1,2 | tag -3,-1 e start (h, k) | tag 2.5,3.2 n y = a√(x − h) + k]] || Let $h$ and $k$ be the coordinates of the start of the curve, and $a$ the stretch, in $g(x) = a\sqrt{x - h} + k$.
 >> Start point $(-3, 0)$ gives $h = -3$ and $k = 0$ || Read where the curve begins. || M1
 ~rule Square root graph | $h = -3$, $k = 0$
 >> $1 = a\sqrt{-2 + 3}$, so $a = 1$ || Substitute the point $(-2, 1)$. || M1
@@ -1197,9 +1198,9 @@ The graph of $f^{-1}$ is the reflection of $f$ in which line?
 - The $y$-axis :: That changes the sign of $x$. ::: Reflection in the $y$-axis only changes the sign of $x$.
 - $y = -x$ :: That swaps and negates. ::: Reflection in $y = -x$ swaps the coordinates and also changes both signs.
 ~plan An inverse swaps the coordinates of every point. Find the mirror line that does that.
->> $(a, b) \to (b, a)$ || Swap the coordinates of a general point.
+>> $(a, b) \to (b, a)$ || Let $a$ and $b$ be the coordinates of any point on the graph, and swap them.
 ~rule Inverse points
->> [[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0]] || An example with a line and its inverse.
+>> [[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0 | pt 1,3 nw (a, b) | pt 3,1 se (b, a)]] || An example with a line and its inverse.
 ~check $(1, 3)$ and $(3, 1)$ have midpoint $(2, 2)$, which lies on $y = x$.
 @@mcq Conclusion
 The point $(2, -5)$ is on $f$. Which point is on $f^{-1}$?

@@ -23,6 +23,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | AP Precalculus Unit 2, unit set | 23 | One check matched another and was rewritten. All 143 solutions of the unit read as pictures. No mistakes found in the questions. |
 | 2026-12-24 | New rules from Ben's review | 1 | Every rule box now has "Why this works". A new letter must be explained and labelled on a diagram, and the check looks for it. One sample (area to volume) got its labelled diagram. |
 | 2026-12-24 | Math 10 Regular Unit 4, skill pages and unit set | 76 | All finished, every picture read. Diagrams were redrawn with each new letter on them, angles of depression are copied down to the object with the reason, and each part has its own plan and check. No question or answer changed. |
+| 2026-12-24 | Graph letters | 7 | The new-letter check now covers graphs too. Seven finished solutions got their letters labelled on the graph. |
 
 ## Corrections to questions or answers
 

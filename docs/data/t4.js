@@ -3411,7 +3411,8 @@ window.UNITS.t4={
        "$\\sin\\theta = \\dfrac{\\text{opposite}}{\\text{hypotenuse}}$",
        "opposite $1$, hypotenuse $2$"
       ]
-     ]
+     ],
+     "y": "Right triangles with the same acute angle are similar, so this ratio of sides is the same in all of them, whatever their size."
     },
     {
      "k": "The calculator in degree mode also gives $0.5$."

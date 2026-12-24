@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LIMIT = {"plan": 45, "why": 50, "check": 50, "wrong": 30}      # words, with each piece of maths counted as one
 NAMES_A_RULE = re.compile(r"\b(formula|theorem|rule|law|property|identity)\b", re.I)
-FIGURE = re.compile(r"\[\[(geo|solid)\b")
+FIGURE = re.compile(r"\[\[(geo|solid|plot)\b")
 
 RULE = {b[0]: b[1:2] for b in ([c.strip() for c in l.split(" | ")] for l in (ROOT / "content/rules.txt").read_text(encoding="utf-8").splitlines()
                               if "|" in l and l[0] != "#")}

@@ -1905,7 +1905,8 @@ window.UNITS.t2={
          "$(a + b)(a - b) = a^2 - b^2$",
          "$a = 2$, $b = \\sqrt7$"
         ]
-       ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       }
      ],
      "marks": 1
@@ -3025,7 +3026,7 @@ window.UNITS.t2={
       },
       {
        "w": "$h = 3$ and $k = 2$",
-       "r": "Match the equation with $y = f(x - h) + k$.",
+       "r": "Let $h$ be the shift right and $k$ the shift up in $y = f(x - h) + k$.",
        "rules": [
         [
          "Transformations",
@@ -3036,7 +3037,7 @@ window.UNITS.t2={
        "y": "At $x = 3$ the bracket is $0$, so what happened at $0$ now happens $3$ to the right."
       },
       {
-       "f": "[[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s]]",
+       "f": "[[plot -3 8 -1 9 | fd x^2 | fn (x-3)^2+2 | arr 0,0 2.8,1.9 | pt 3,2 s | tag 1.5,0 s h = 3 | tag 3.4,1 e k = 2]]",
        "c": "An example with f(x) = x². The dashed graph moves 3 right and 2 up."
       },
       {
@@ -3081,7 +3082,7 @@ window.UNITS.t2={
       },
       {
        "w": "The point at $x = a$ moves to $x = \\dfrac{a}{2}$",
-       "r": "Find which input of the new graph gives the old value $f(a)$.",
+       "r": "Let $a$ be any input of $f$. Find the input of the new graph that gives the same value $f(a)$.",
        "rules": [
         [
          "Transformations",
@@ -3092,7 +3093,7 @@ window.UNITS.t2={
        "y": "$f\\left(2 \\cdot \\dfrac a2\\right) = f(a)$, so each height appears at half the old $x$ value."
       },
       {
-       "f": "[[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x]]",
+       "f": "[[plot -5 5 -3 3 | fd x^3/4-x | fn (2x)^3/4-2x | seg 1.25,1.406 2.5,1.406 | pt 2.5,1.406 se x = a | pt 1.25,1.406 nw x = a/2]]",
        "c": "An example. The solid graph y = f(2x) is half as wide as the dashed graph y = f(x)."
       },
       {
@@ -3549,7 +3550,7 @@ window.UNITS.t2={
       },
       {
        "w": "$6 = a\\sqrt4$",
-       "r": "Substitute $(4, 6)$ into $y = a\\sqrt{x}$.",
+       "r": "Let $a$ be the stretch. Substitute $(4, 6)$ into $y = a\\sqrt{x}$.",
        "rules": [
         [
          "Square root graph",
@@ -3564,7 +3565,7 @@ window.UNITS.t2={
        "r": "Replace $\\sqrt4$ with $2$ and divide by $2$."
       },
       {
-       "f": "[[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se]]",
+       "f": "[[plot -1 9 -1 9 | grid | root 3,0,0 | pt 4,6 nw (4, 6) | pt 0,0 se | tag 5.5,7 nw y = a√x, a = 3]]",
        "c": ""
       },
       {
@@ -3638,6 +3639,10 @@ window.UNITS.t2={
        "sol": [
         {
          "p": "The start of the curve gives both shifts. A marked point then fixes the stretch."
+        },
+        {
+         "f": "[[plot -5 6 -2 6 | root 1,-3,0 | @ -3,0 -2,1 1,2 | tag -3,-1 e start (h, k) | tag 2.5,3.2 n y = a√(x − h) + k]]",
+         "c": "Let $h$ and $k$ be the coordinates of the start of the curve, and $a$ the stretch, in $g(x) = a\\sqrt{x - h} + k$."
         },
         {
          "w": "Start point $(-3, 0)$ gives $h = -3$ and $k = 0$",
@@ -5332,7 +5337,7 @@ window.UNITS.t2={
       },
       {
        "w": "$(a, b) \\to (b, a)$",
-       "r": "Swap the coordinates of a general point.",
+       "r": "Let $a$ and $b$ be the coordinates of any point on the graph, and swap them.",
        "rules": [
         [
          "Inverse points",
@@ -5343,7 +5348,7 @@ window.UNITS.t2={
        "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
-       "f": "[[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0]]",
+       "f": "[[plot -6 6 -5 5 | grid | line 2,1 | line 0.5,-0.5 | dash 1,0 | pt 1,3 nw (a, b) | pt 3,1 se (b, a)]]",
        "c": "An example with a line and its inverse."
       },
       {
