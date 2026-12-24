@@ -1053,36 +1053,40 @@ window.UNITS.e3={
  ],
  "set": [
   {
-   "id": "e3-s-m1",
+   "id": "e3-a-s-m1",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "Two parallel lines are cut by a transversal. Corresponding angles are\n\n[[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1,-2.5 8.5,6.875 | para 7,0 10,0 | para 8,4 10,4 | ang 6.2,4 10,4 8.5,6.875 1 | ang 3,0 10,0 6.2,4 2]]",
+   "kind": "Same side",
+   "stem": "The two lines are parallel. The angle marked $?$ measures\n\n[[geo auto 260 170 | seg 0,0 10,0 | seg 0,4 10,4 | seg 1.834,-2.5 6.031,6.5 | para 8,0 10,0 | para 8,4 10,4 | ang 3,0 10,0 4.865,4 65° | ang 4.865,4 3,0 10,4 ?]]",
    "opts": [
     {
-     "t": "equal",
-     "fb": "They sit in matching positions.",
+     "t": "$65^\\circ$",
+     "fb": "The two angles are equal only when they are corresponding or alternate angles.",
+     "ok": false
+    },
+    {
+     "t": "$25^\\circ$",
+     "fb": "The two angles add to $180^\\circ$, not $90^\\circ$.",
+     "ok": false
+    },
+    {
+     "t": "$115^\\circ$",
+     "fb": "Same-side interior angles add to $180^\\circ$.",
      "ok": true
     },
     {
-     "t": "supplementary",
-     "fb": "That is true of same-side interior angles.",
-     "ok": false
-    },
-    {
-     "t": "never equal",
-     "fb": "Parallel lines make them equal.",
-     "ok": false
-    },
-    {
-     "t": "complementary",
-     "fb": "They need not add to $90^\\circ$.",
+     "t": "$295^\\circ$",
+     "fb": "That is $360^\\circ - 65^\\circ$. The angle is on one side of a straight line.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Matching positions",
-     "r": "Recall the parallel line rules."
+     "w": "$65 + {?} = 180$",
+     "r": "The two angles are same-side interior angles."
+    },
+    {
+     "w": "${?} = 115$",
+     "r": "Subtract $65$ from both sides."
     }
    ],
    "marks": 1,
@@ -1092,40 +1096,83 @@ window.UNITS.e3={
    "calc": false
   },
   {
-   "id": "e3-s-m2",
+   "id": "e3-a-s-m2",
    "type": "mcq",
-   "kind": "First step",
-   "stem": "The sum of the interior angles of a hexagon is found from",
+   "kind": "Third angle",
+   "stem": "Two angles of a triangle measure $48^\\circ$ and $67^\\circ$. The third angle measures",
    "opts": [
     {
-     "t": "$360^\\circ \\div 6$",
-     "fb": "That is one exterior angle of a regular hexagon.",
+     "t": "$115^\\circ$",
+     "fb": "That is $48 + 67$. Subtract it from $180^\\circ$.",
      "ok": false
     },
     {
-     "t": "$6 \\cdot 180^\\circ$",
-     "fb": "That counts angles at the center too.",
+     "t": "$19^\\circ$",
+     "fb": "Subtract both angles from $180^\\circ$.",
      "ok": false
     },
     {
-     "t": "$(6 - 1) \\cdot 180^\\circ$",
-     "fb": "Subtract $2$, not $1$.",
-     "ok": false
-    },
-    {
-     "t": "$(6 - 2) \\cdot 180^\\circ$",
-     "fb": "A hexagon splits into $4$ triangles.",
+     "t": "$65^\\circ$",
+     "fb": "$180 - 48 - 67 = 65$.",
      "ok": true
+    },
+    {
+     "t": "$245^\\circ$",
+     "fb": "The angles of a triangle add to $180^\\circ$, not $360^\\circ$.",
+     "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[geo auto 200 180 | poly -2.5,-4.33 2.5,-4.33 5,0 2.5,4.33 -2.5,4.33 -5,0 | dash -2.5,-4.33 5,0 | dash -2.5,-4.33 2.5,4.33 | dash -2.5,-4.33 -2.5,4.33]]",
-     "c": "A hexagon splits into 6 − 2 = 4 triangles."
+     "f": "[[geo auto | poly 0,0 10,0 5.956,6.615 | ang 0,0 5.956,6.615 10,0 48° | ang 10,0 0,0 5.956,6.615 ? | ang 5.956,6.615 10,0 0,0 67°]]",
+     "c": ""
     },
     {
-     "w": "$4 \\cdot 180 = 720$",
-     "r": "Count the triangles."
+     "w": "$180^\\circ - 48^\\circ - 67^\\circ = 65^\\circ$",
+     "r": "The three angles add to $180^\\circ$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-a-s-m3",
+   "type": "mcq",
+   "kind": "Octagon",
+   "stem": "The sum of the interior angles of an octagon is",
+   "opts": [
+    {
+     "t": "$1080^\\circ$",
+     "fb": "$(8 - 2) \\cdot 180 = 1080$.",
+     "ok": true
+    },
+    {
+     "t": "$135^\\circ$",
+     "fb": "That is one angle of a regular octagon.",
+     "ok": false
+    },
+    {
+     "t": "$1440^\\circ$",
+     "fb": "Subtract $2$ from the number of sides first.",
+     "ok": false
+    },
+    {
+     "t": "$360^\\circ$",
+     "fb": "That is the sum of the exterior angles.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$S = (n - 2) \\cdot 180^\\circ$",
+     "r": "Write the angle sum rule."
+    },
+    {
+     "w": "$S = (8 - 2) \\cdot 180^\\circ = 1080^\\circ$",
+     "r": "An octagon has $n = 8$ sides."
     }
    ],
    "marks": 1,
@@ -1135,11 +1182,104 @@ window.UNITS.e3={
    "calc": false
   },
   {
-   "id": "e3-s-f1",
+   "id": "e3-a-s-m4",
+   "type": "mcq",
+   "kind": "Similar or not",
+   "stem": "A triangle has angles of $40^\\circ$ and $75^\\circ$. A triangle with which two angles is similar to it?",
+   "opts": [
+    {
+     "t": "$75^\\circ$ and $65^\\circ$",
+     "fb": "Its third angle is $40^\\circ$, so two pairs of angles match.",
+     "ok": true
+    },
+    {
+     "t": "$65^\\circ$ and $55^\\circ$",
+     "fb": "Neither $40^\\circ$ nor $75^\\circ$ appears.",
+     "ok": false
+    },
+    {
+     "t": "$40^\\circ$ and $55^\\circ$",
+     "fb": "Its third angle is $85^\\circ$.",
+     "ok": false
+    },
+    {
+     "t": "$75^\\circ$ and $50^\\circ$",
+     "fb": "Its third angle is $55^\\circ$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$180^\\circ - 40^\\circ - 75^\\circ = 65^\\circ$",
+     "r": "Find the third angle of the first triangle."
+    },
+    {
+     "w": "Its angles are $40^\\circ$, $65^\\circ$ and $75^\\circ$",
+     "r": "A similar triangle has the same three angles."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Triangle angles",
-   "stem": "The angles of a triangle are $x^\\circ$, $(x + 20)^\\circ$ and $(2x - 12)^\\circ$.\n\n[[geo auto 330 230 | poly 0,0 9,0 6.101,5.689 | ang 0,0 6.101,5.689 9,0 x° | ang 9,0 0,0 6.101,5.689 (x + 20)° | ang 6.101,5.689 9,0 0,0 (2x − 12)°]]",
+   "title": "Alternate angles",
+   "stem": "The two lines are parallel.\n\n[[geo auto 300 200 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.33,-2.5 4.742,6.5 | para 8,0 10,0 | para 8,4 10,4 | ang 3,0 10,0 4.072,4 (3x + 15)° | ang 4.072,4 0,4 3,0 (5x − 25)°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $x$ and the size of the two marked angles.",
+     "sol": [
+      {
+       "w": "$3x + 15 = 5x - 25$",
+       "r": "Alternate interior angles are equal.",
+       "m": "M1"
+      },
+      {
+       "w": "$40 = 2x$, so $x = 20$",
+       "r": "Subtract $3x$, add $25$, then divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$3(20) + 15 = 75^\\circ$",
+       "r": "Put $x = 20$ into one of the angles.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 20$, both angles $75^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Find the other angle that makes a straight line with the lower marked angle.",
+     "sol": [
+      {
+       "w": "$180^\\circ - 75^\\circ = 105^\\circ$",
+       "r": "Angles on a straight line add to $180^\\circ$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$105^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-a-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Three angles",
+   "stem": "The angles of a triangle are $x^\\circ$, $(x + 10)^\\circ$ and $(2x - 30)^\\circ$.\n\n[[geo auto 320 220 | poly 0,0 10,0 4.679,5.576 | ang 0,0 4.679,5.576 10,0 x° | ang 10,0 0,0 4.679,5.576 (x + 10)° | ang 4.679,5.576 10,0 0,0 (2x − 30)°]]",
    "parts": [
     {
      "label": "a",
@@ -1147,131 +1287,799 @@ window.UNITS.e3={
      "text": "Find the three angles.",
      "sol": [
       {
-       "w": "$x + x + 20 + 2x - 12 = 180$",
-       "r": "Angles of a triangle add to $180$.",
+       "w": "$x + (x + 10) + (2x - 30) = 180$",
+       "r": "The angles of a triangle add to $180^\\circ$.",
        "m": "M1"
       },
       {
-       "w": "$4x = 172$, so $x = 43$",
-       "r": "Collect terms and solve.",
-       "m": "M1"
+       "w": "$4x - 20 = 180$, so $x = 50$",
+       "r": "Collect like terms, add $20$, then divide by $4$.",
+       "m": "A1"
       },
       {
-       "w": "$43^\\circ, 63^\\circ, 74^\\circ$",
-       "r": "Put $x$ into each angle.",
+       "w": "$50^\\circ$, $60^\\circ$, $70^\\circ$",
+       "r": "Put $x = 50$ into each angle.",
        "m": "A1"
       }
      ],
-     "ans": "$43^\\circ, 63^\\circ, 74^\\circ$"
+     "ans": "$50^\\circ$, $60^\\circ$, $70^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Is the triangle acute, right or obtuse?",
+     "sol": [
+      {
+       "w": "Acute, because all three angles are less than $90^\\circ$",
+       "r": "Compare the largest angle with $90^\\circ$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Acute"
     }
    ],
-   "marks": 3,
+   "marks": 4,
    "pages": [
     2
    ],
    "calc": false
   },
   {
-   "id": "e3-s-f2",
+   "id": "e3-a-s-f3",
    "type": "frq",
    "level": "On-level",
-   "title": "Regular polygon",
-   "stem": "A regular polygon has interior angles of $140^\\circ$.",
+   "title": "Hexagon angles",
+   "stem": "Five angles of a hexagon measure $100^\\circ$, $105^\\circ$, $125^\\circ$, $130^\\circ$ and $140^\\circ$.\n\n[[geo auto 240 210 | poly 0,0 5,0 7.5,4 5,8 0,8.5 -2.5,4 | name 2.5,4 6 sides]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Find one exterior angle.",
+     "text": "Find the sum of the interior angles of a hexagon.",
      "sol": [
       {
-       "f": "[[geo auto 200 190 | poly -1.71,-4.698 1.71,-4.698 4.33,-2.5 4.924,0.868 3.214,3.83 0,5 -3.214,3.83 -4.924,0.868 -4.33,-2.5 | ang 1.71,-4.698 -1.71,-4.698 4.33,-2.5 140° | dash 1.71,-4.698 4.446,-4.698 | ang 1.71,-4.698 4.446,-4.698 4.33,-2.5]]",
-       "c": "The interior and exterior angles make a straight line."
-      },
-      {
-       "w": "$180 - 140$",
-       "r": "Angles on a straight line.",
+       "w": "$(6 - 2) \\cdot 180^\\circ$",
+       "r": "Use $(n - 2) \\cdot 180^\\circ$ with $n = 6$.",
        "m": "M1"
       },
       {
-       "w": "$40^\\circ$",
-       "r": "Work out the difference.",
+       "w": "$720^\\circ$",
+       "r": "Work out the product.",
        "m": "A1"
       }
      ],
-     "ans": "$40^\\circ$"
+     "ans": "$720^\\circ$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "How many sides does it have?",
+     "text": "Find the sixth angle.",
      "sol": [
       {
-       "w": "$n = \\dfrac{360}{40}$",
-       "r": "Exterior angles add to $360$.",
+       "w": "$720 - (100 + 105 + 125 + 130 + 140)$",
+       "r": "Take the five known angles from the sum.",
        "m": "M1"
       },
       {
-       "w": "$9$ sides",
-       "r": "Work out the quotient.",
+       "w": "$720 - 600 = 120^\\circ$",
+       "r": "Work out the difference.",
        "m": "A1"
       }
      ],
-     "ans": "$9$"
+     "ans": "$120^\\circ$"
     }
    ],
    "marks": 4,
    "pages": [
-    1,
     3
    ],
    "calc": false
   },
   {
-   "id": "e3-s-f3",
+   "id": "e3-a-s-f4",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Shadows",
-   "stem": "At the same time of day, a $1.6$ m girl casts a $2.4$ m shadow and a tree casts a $10.5$ m shadow.\n\n[[geo auto 320 180 | poly 0,0 3,0 3,2 | rt 3,0 0,0 3,2 | side 3,0 0,0 2.4 m | side 3,2 3,0 1.6 m | poly 6,0 17,0 17,7.33 | rt 17,0 6,0 17,7.33 | side 17,0 6,0 10.5 m | side 17,7.33 17,0 h]]",
+   "level": "On-level",
+   "title": "Flagpole shadow",
+   "stem": "At the same time of day, a $1.5$ m student casts a $2$ m shadow and a flagpole casts a $12$ m shadow.\n\n[[geo auto 320 180 | poly 0,0 2,0 2,1.5 | rt 2,0 0,0 2,1.5 | side 2,0 0,0 2 m | side 2,1.5 2,0 1.5 m | poly 5,0 17,0 17,9 | rt 17,0 5,0 17,9 | side 17,0 5,0 12 m | side 17,9 17,0 h]]",
    "parts": [
     {
      "label": "a",
      "marks": 2,
-     "text": "Why are the two triangles similar?",
+     "text": "Explain why the two triangles are similar.",
      "sol": [
       {
        "w": "Both have a right angle at the ground",
-       "r": "Compare the first pair of angles.",
+       "r": "Name the first pair of equal angles.",
        "m": "M1"
       },
       {
-       "w": "The sun's rays make equal angles, so angle-angle applies",
-       "r": "Give the second pair and the rule.",
+       "w": "The sun's rays make the same angle with the ground, so two pairs of angles are equal",
+       "r": "Name the second pair and conclude.",
        "m": "R1"
       }
      ],
-     "ans": "Angle-angle similarity"
+     "ans": "They have two pairs of equal angles"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "How tall is the tree?",
+     "text": "Find the height of the flagpole.",
      "sol": [
       {
-       "w": "$\\dfrac{h}{10.5} = \\dfrac{1.6}{2.4}$",
-       "r": "Match height with shadow.",
+       "w": "$\\dfrac{h}{1.5} = \\dfrac{12}{2}$",
+       "r": "Matching sides of similar triangles are in proportion.",
        "m": "M1"
       },
       {
-       "w": "$h = 7$ m",
-       "r": "Solve the proportion.",
+       "w": "$h = 9$ m",
+       "r": "Multiply both sides by $1.5$.",
        "m": "A1"
       }
      ],
-     "ans": "$7$ m"
+     "ans": "$9$ m"
     }
    ],
    "marks": 4,
    "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-a-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Between parallel lines",
+   "stem": "The two horizontal lines are parallel. Two straight paths from point $P$ cross to the lower line.\n\n[[geo auto 320 200 | seg 0,0 11,0 | seg 0,4 11,4 | para 10,0 11,0 | para 10,4 11,4 | seg 2.2,0 5,4 | seg 5,4 9,0 | ang 2.2,0 9,0 5,4 55° | ang 9,0 5,4 2.2,0 45° | tag 5,4 n P | tag 2.2,0 s Q | tag 9,0 s R]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the angle between $PQ$ and the upper line, on the left of $P$.",
+     "sol": [
+      {
+       "w": "It is an alternate interior angle to $\\angle PQR$",
+       "r": "Use the transversal $PQ$.",
+       "m": "M1"
+      },
+      {
+       "w": "$55^\\circ$",
+       "r": "Alternate interior angles of parallel lines are equal.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$55^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the angle between $PR$ and the upper line, on the right of $P$.",
+     "sol": [
+      {
+       "w": "It is an alternate interior angle to $\\angle PRQ$",
+       "r": "Use the transversal $PR$.",
+       "m": "M1"
+      },
+      {
+       "w": "$45^\\circ$",
+       "r": "Alternate interior angles of parallel lines are equal.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$45^\\circ$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find $\\angle QPR$.",
+     "sol": [
+      {
+       "w": "$55^\\circ + \\angle QPR + 45^\\circ = 180^\\circ$",
+       "r": "The three angles at $P$ make a straight line.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\angle QPR = 80^\\circ$",
+       "r": "Subtract $55^\\circ$ and $45^\\circ$ from $180^\\circ$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$80^\\circ$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-a-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Two triangles",
+   "stem": "In triangle $ABC$, $\\angle A = 35^\\circ$ and $\\angle B = 80^\\circ$. In triangle $DEF$, $\\angle D = 80^\\circ$ and $\\angle E = 65^\\circ$.\n\n[[geo auto 330 200 | poly 0,0 8,0 7.121,4.986 | tag 0,0 sw A | tag 8,0 se B | tag 7.121,4.986 n C | ang 0,0 7.121,4.986 8,0 35° | ang 8,0 0,0 7.121,4.986 80° | poly 11,0 23,0 21.681,7.479 | tag 23,0 se D | tag 21.681,7.479 n E | tag 11,0 sw F | ang 23,0 11,0 21.681,7.479 80° | ang 21.681,7.479 23,0 11,0 65°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $\\angle C$ and $\\angle F$.",
+     "sol": [
+      {
+       "w": "$\\angle C = 180 - 35 - 80 = 65^\\circ$",
+       "r": "The angles of a triangle add to $180^\\circ$.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\angle F = 180 - 80 - 65 = 35^\\circ$",
+       "r": "Do the same for the second triangle.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\angle C = 65^\\circ$, $\\angle F = 35^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Are the triangles similar? If they are, write down the matching vertices.",
+     "sol": [
+      {
+       "w": "Both have angles $35^\\circ$, $65^\\circ$ and $80^\\circ$, so they are similar",
+       "r": "Compare the angles.",
+       "m": "R1"
+      },
+      {
+       "w": "$A \\to F$, $B \\to D$, $C \\to E$",
+       "r": "Match the equal angles.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Yes: $A$ with $F$, $B$ with $D$, $C$ with $E$"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "$AB = 8$ cm, $BC = 5$ cm and $FD = 12$ cm. Find $DE$.",
+     "sol": [
+      {
+       "w": "$AB$ matches $FD$ and $BC$ matches $DE$",
+       "r": "Use the matching vertices.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\dfrac{DE}{5} = \\dfrac{12}{8}$",
+       "r": "Matching sides are in proportion.",
+       "m": "M1"
+      },
+      {
+       "w": "$DE = 7.5$ cm",
+       "r": "Multiply both sides by $5$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7.5$ cm"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    2,
+    4
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "e3-b-s-m1",
+   "type": "mcq",
+   "kind": "Find the matches",
+   "stem": "The two lines are parallel and $\\angle 1 = 110^\\circ$. Which other angles also measure $110^\\circ$?\n\n[[geo auto 260 190 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.09,-2.5 5.366,6.5 | para 8,0 10,0 | para 8,4 10,4 | name 3.6,4.8 1 | name 5.5,4.8 2 | name 3.3,3.2 3 | name 5.2,3.2 4 | name 2.1,0.8 5 | name 4,0.8 6 | name 1.8,-0.8 7 | name 3.7,-0.8 8]]",
+   "opts": [
+    {
+     "t": "$\\angle 4$, $\\angle 6$ and $\\angle 7$",
+     "fb": "$\\angle 6$ and $\\angle 7$ each measure $70^\\circ$.",
+     "ok": false
+    },
+    {
+     "t": "$\\angle 2$, $\\angle 3$ and $\\angle 6$",
+     "fb": "These are the $70^\\circ$ angles.",
+     "ok": false
+    },
+    {
+     "t": "$\\angle 4$, $\\angle 5$ and $\\angle 8$",
+     "fb": "$\\angle 4$ is vertical to $\\angle 1$, $\\angle 5$ corresponds to $\\angle 1$, and $\\angle 8$ is vertical to $\\angle 5$.",
+     "ok": true
+    },
+    {
+     "t": "$\\angle 5$ only",
+     "fb": "Vertical angles of $\\angle 1$ and $\\angle 5$ are also equal to them.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\angle 4 = \\angle 1$ and $\\angle 5 = \\angle 1$",
+     "r": "Use vertical angles and corresponding angles."
+    },
+    {
+     "w": "$\\angle 8 = \\angle 5$",
+     "r": "Use vertical angles again."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-m2",
+   "type": "mcq",
+   "kind": "Exterior angle",
+   "stem": "An exterior angle of a triangle measures $130^\\circ$. One of the two interior angles not next to it is $55^\\circ$. The other one is",
+   "opts": [
+    {
+     "t": "$185^\\circ$",
+     "fb": "Subtract $55$ from the exterior angle. Do not add it.",
+     "ok": false
+    },
+    {
+     "t": "$125^\\circ$",
+     "fb": "That is $180 - 55$.",
+     "ok": false
+    },
+    {
+     "t": "$50^\\circ$",
+     "fb": "That is the interior angle next to the exterior angle.",
+     "ok": false
+    },
+    {
+     "t": "$75^\\circ$",
+     "fb": "The exterior angle equals the sum of the two interior angles: $130 - 55 = 75$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[geo auto | poly 0,0 8,0 5.482,7.826 | seg 8,0 11.5,0 | ang 8,0 11.5,0 5.482,7.826 130° | ang 0,0 5.482,7.826 8,0 55° | ang 5.482,7.826 8,0 0,0 ?]]",
+     "c": ""
+    },
+    {
+     "w": "$130^\\circ - 55^\\circ = 75^\\circ$",
+     "r": "An exterior angle equals the sum of the two interior angles away from it."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-m3",
+   "type": "mcq",
+   "kind": "Count the sides",
+   "stem": "The interior angles of a polygon add to $900^\\circ$. The number of sides is",
+   "opts": [
+    {
+     "t": "$9$",
+     "fb": "A nine-sided polygon has an angle sum of $1260^\\circ$.",
+     "ok": false
+    },
+    {
+     "t": "$3$",
+     "fb": "Add $2$ to $5$. Do not subtract it.",
+     "ok": false
+    },
+    {
+     "t": "$5$",
+     "fb": "That is $900 \\div 180$. Add $2$ to it.",
+     "ok": false
+    },
+    {
+     "t": "$7$",
+     "fb": "$(7 - 2) \\cdot 180 = 900$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(n - 2) \\cdot 180 = 900$",
+     "r": "Set the angle sum rule equal to $900$."
+    },
+    {
+     "w": "$n - 2 = 5$, so $n = 7$",
+     "r": "Divide by $180$, then add $2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-m4",
+   "type": "mcq",
+   "kind": "Two right triangles",
+   "stem": "Two right triangles each have an angle of $35^\\circ$. Which statement is true?",
+   "opts": [
+    {
+     "t": "They are similar only if their sides are equal",
+     "fb": "Similar triangles can have different sizes.",
+     "ok": false
+    },
+    {
+     "t": "They are similar, because two pairs of angles are equal",
+     "fb": "The angles are $90^\\circ$ and $35^\\circ$ in both.",
+     "ok": true
+    },
+    {
+     "t": "There is not enough information to tell",
+     "fb": "Two pairs of equal angles are enough.",
+     "ok": false
+    },
+    {
+     "t": "They are congruent, because their angles are equal",
+     "fb": "Equal angles do not fix the size.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "Both have angles $90^\\circ$, $35^\\circ$ and $55^\\circ$",
+     "r": "Find the third angle of each triangle."
+    },
+    {
+     "w": "Equal angles give similar triangles",
+     "r": "Say what equal angles tell you."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A road across two streets",
+   "stem": "A straight road crosses two parallel streets. The two angles shown are on the same side of the road.\n\n[[geo auto 300 200 | seg 0,0 10,0 | seg 0,4 10,4 | seg 7.91,-2.5 4.634,6.5 | para 2,0 3,0 | para 2,4 3,4 | ang 7,0 10,0 5.544,4 (x + 40)° | ang 5.544,4 7,0 10,4 x°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the two angles.",
+     "sol": [
+      {
+       "w": "$x + (x + 40) = 180$",
+       "r": "Same-side interior angles add to $180^\\circ$.",
+       "m": "M1"
+      },
+      {
+       "w": "$2x = 140$, so $x = 70$",
+       "r": "Subtract $40$, then divide by $2$.",
+       "m": "A1"
+      },
+      {
+       "w": "$70^\\circ$ and $110^\\circ$",
+       "r": "Add $40$ to get the other angle.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$70^\\circ$ and $110^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "What angle does the road make with the upper street, on the other side of the road from the $x^\\circ$ angle and between the two streets?",
+     "sol": [
+      {
+       "w": "$180^\\circ - 70^\\circ = 110^\\circ$",
+       "r": "The two angles make a straight line along the street.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$110^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A roof frame",
+   "stem": "A roof frame is an isosceles triangle. The angle at the top is $110^\\circ$.\n\n[[geo auto 320 150 | poly 0,0 10,0 5,3.501 | tick 0,0 5,3.501 1 | tick 5,3.501 10,0 1 | seg 10,0 13,0 | ang 5,3.501 0,0 10,0 110° | ang 0,0 5,3.501 10,0 x° | ang 10,0 0,0 5,3.501 x°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the size of each angle $x$.",
+     "sol": [
+      {
+       "w": "$2x + 110 = 180$",
+       "r": "The two base angles are equal and the three angles add to $180^\\circ$.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 35$",
+       "r": "Subtract $110$, then divide by $2$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$35^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A beam continues the base past one corner. Find the angle between the roof and the beam.",
+     "sol": [
+      {
+       "w": "$180^\\circ - 35^\\circ$",
+       "r": "The angle makes a straight line with the base angle.",
+       "m": "M1"
+      },
+      {
+       "w": "$145^\\circ$",
+       "r": "Work out the difference.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$145^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A garden bed",
+   "stem": "A garden bed is a pentagon. Two of its angles are right angles and the other three are equal.\n\n[[geo auto 220 210 | poly 0,0 6,0 6,4 3,5.732 0,4 | rt 0,0 6,0 0,4 | rt 6,0 6,4 0,0]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the sum of the interior angles of a pentagon.",
+     "sol": [
+      {
+       "w": "$(5 - 2) \\cdot 180^\\circ$",
+       "r": "Use $(n - 2) \\cdot 180^\\circ$ with $n = 5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$540^\\circ$",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$540^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the size of each of the three equal angles.",
+     "sol": [
+      {
+       "w": "$540 - 2 \\cdot 90 = 360$",
+       "r": "Take the two right angles from the sum.",
+       "m": "M1"
+      },
+      {
+       "w": "$360 \\div 3 = 120^\\circ$",
+       "r": "Share the rest equally.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$120^\\circ$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Width of a river",
+   "stem": "To find the width $TA$ of a river, Mia stands at $A$ opposite a tree $T$. She marks $B$ and $C$ along the bank, then walks away from the river to $D$, so that $T$, $B$ and $D$ are in a straight line.\n\n[[geo auto 320 260 | poly 0,30 0,0 20,0 | poly 20,0 28,0 28,-12 | rt 0,0 20,0 0,30 | rt 28,0 20,0 28,-12 | tag 0,30 nw T | tag 0,0 sw A | tag 20,0 ne B | tag 28,0 ne C | tag 28,-12 se D | side 20,0 0,0 20 m | side 28,0 20,0 8 m | side 28,0 28,-12 12 m]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Explain why triangles $TAB$ and $DCB$ are similar.",
+     "sol": [
+      {
+       "w": "The angles at $B$ are vertical angles, so they are equal",
+       "r": "Name the first pair of equal angles.",
+       "m": "M1"
+      },
+      {
+       "w": "Both triangles have a right angle, so two pairs of angles are equal",
+       "r": "Name the second pair and conclude.",
+       "m": "R1"
+      }
+     ],
+     "ans": "They have two pairs of equal angles"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the width of the river.",
+     "sol": [
+      {
+       "w": "$\\dfrac{TA}{12} = \\dfrac{20}{8}$",
+       "r": "Matching sides of similar triangles are in proportion.",
+       "m": "M1"
+      },
+      {
+       "w": "$TA = 30$ m",
+       "r": "Multiply both sides by $12$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$30$ m"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-f5",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A line across a triangle",
+   "stem": "In triangle $ABC$, $DE$ is parallel to $BC$, $\\angle A = 50^\\circ$ and $\\angle ADE = 60^\\circ$.\n\n[[geo auto 260 250 | poly 0,0 10,0 6.133,10.623 | seg 3.373,5.843 7.873,5.843 | tag 0,0 sw B | tag 10,0 se C | tag 6.133,10.623 n A | tag 3.373,5.843 w D | tag 7.873,5.843 e E | ang 6.133,10.623 0,0 10,0 50° | ang 3.373,5.843 7.873,5.843 6.133,10.623 60°]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find $\\angle ABC$.",
+     "sol": [
+      {
+       "w": "$\\angle ABC$ and $\\angle ADE$ are corresponding angles",
+       "r": "Use $AB$ as the transversal.",
+       "m": "M1"
+      },
+      {
+       "w": "$60^\\circ$",
+       "r": "Corresponding angles of parallel lines are equal.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$60^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find $\\angle ACB$.",
+     "sol": [
+      {
+       "w": "$\\angle ACB = 180 - 50 - 60$",
+       "r": "The angles of triangle $ABC$ add to $180^\\circ$.",
+       "m": "M1"
+      },
+      {
+       "w": "$70^\\circ$",
+       "r": "Work out the difference.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$70^\\circ$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Find $\\angle DEC$.",
+     "sol": [
+      {
+       "w": "$\\angle DEC + \\angle ACB = 180^\\circ$",
+       "r": "These are same-side interior angles with transversal $AC$.",
+       "m": "M1"
+      },
+      {
+       "w": "$\\angle DEC = 110^\\circ$",
+       "r": "Subtract $70^\\circ$ from $180^\\circ$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$110^\\circ$"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e3-b-s-f6",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A ramp and its post",
+   "stem": "A ramp rises $1.5$ m over a horizontal distance of $6$ m. It makes an angle of $14^\\circ$ with the ground. A vertical post holds it up, $2$ m from the low end.\n\n[[geo auto 340 190 | poly 0,0 6,0 6,1.5 | seg 2,0 2,0.5 | rt 6,0 0,0 6,1.5 | rt 2,0 6,0 2,0.5 | ang 0,0 6,1.5 6,0 14° | side 6,0 0,0 6 m | side 6,1.5 6,0 1.5 m | tag 2,0.5 n h | tag 0,0 sw A]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the angle between the ramp and the vertical end of the ramp.",
+     "sol": [
+      {
+       "w": "$180 - 90 - 14$",
+       "r": "The angles of the large triangle add to $180^\\circ$.",
+       "m": "M1"
+      },
+      {
+       "w": "$76^\\circ$",
+       "r": "Work out the difference.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$76^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Explain why the small triangle made by the post is similar to the large triangle.",
+     "sol": [
+      {
+       "w": "Both triangles share the $14^\\circ$ angle at $A$",
+       "r": "Name the first pair of equal angles.",
+       "m": "M1"
+      },
+      {
+       "w": "Both have a right angle, so two pairs of angles are equal",
+       "r": "Name the second pair and conclude.",
+       "m": "R1"
+      }
+     ],
+     "ans": "They have two pairs of equal angles"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Find the height of the post.",
+     "sol": [
+      {
+       "w": "$\\dfrac{h}{1.5} = \\dfrac{2}{6}$",
+       "r": "Matching sides of similar triangles are in proportion.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 1.5 \\times \\dfrac13$",
+       "r": "Multiply both sides by $1.5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 0.5$ m",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$0.5$ m"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    2,
     4
    ],
    "calc": false

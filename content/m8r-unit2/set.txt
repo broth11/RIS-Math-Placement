@@ -1,69 +1,221 @@
-@@mcq 1 | Definition
-Two figures are congruent when
-* a rigid motion maps one onto the other :: Slides, flips and turns keep size and shape.
-- they have the same angles only :: The sides may differ in length.
-- one is a dilation of the other :: A dilation can change the size.
-- they have the same perimeter :: Different shapes can share a perimeter.
->> Same size and same shape || Recall the meaning of congruent.
-@@mcq 2,4 | Key idea
-The point $(3, -5)$ is rotated $180^\circ$ about the origin. Its image is
-* $(-3, 5)$ :: Both signs change.
-- $(3, 5)$ :: That is a reflection in the $x$-axis.
-- $(-3, -5)$ :: That is a reflection in the $y$-axis.
-- $(-5, 3)$ :: A half turn does not swap the coordinates.
->> [[plot -8 8 -6 6 | grid | pt 3,-5 e (3, −5) | pt -3,5 w (−3, 5) | seg 3,-5 -3,5]] || A half turn about the origin.
->> $(x, y) \to (-x, -y)$ || Use the half-turn rule.
-@@mcq 6,7 | Conclusion
-Two similar rectangles have side lengths in the ratio $2 : 5$. Their areas are in the ratio
-* $4 : 25$ :: Square the side ratio.
-- $2 : 5$ :: That is the ratio of the perimeters.
-- $8 : 125$ :: That is for volumes.
-- $4 : 10$ :: Square each number.
->> [[geo auto 280 160 | poly 0,0 2,0 2,2 0,2 | side 2,0 0,0 2 | poly 6,0 11,0 11,5 6,5 | side 11,0 6,0 5 | name 1,1 4 | name 8.5,2.5 25]] || An example with squares.
->> $2^2 : 5^2$ || Areas use the square of the ratio.
-?? R(4,25)==R(2,5)**2
-@@frq 2,3 | On-level | Two moves
-The point $A(-5, 2)$ is reflected in the $y$-axis and then translated $3$ units down.
-(a) [3] Find the final image.
->> $(5, 2)$ || Change the sign of $x$. || M1
->> $(5, 2 - 3)$ || Subtract $3$ from $y$. || M1
->> $(5, -1)$ || Write the final point. || A1
->> [[plot -6 6 -4.5 4.5 | grid | pt -5,2 n A | guide -5,2 5,2 | guide 5,2 5,-1 | pt 5,-1 s A′]]
-= $(5, -1)$
-?? -(-5)==5 and 2-3==-1
-(b) [1] Would the order of the two moves change the answer here?
->> No, since one changes only $x$ and the other only $y$ || Compare what each move changes. || R1
-= No
-?? (-(-5),2-3)==(5,-1)
-@@frq 5,6 | On-level | Enlarge
-A triangle has vertices $(1, 1)$, $(4, 1)$ and $(1, 3)$. It is dilated by scale factor $3$ about the origin.
+@@mcq 1 | Matching sides
+Triangle $ABC$ is congruent to triangle $DEF$. $AB = 8$ cm and $DE = (3x - 1)$ cm. The value of $x$ is
 
-[[plot -1 13 -1 9.5 | grid | poly 1,1 4,1 1,3]]
+[[geo auto 320 180 | poly 0,0 8,0 2,5 | side 8,0 0,0 8 cm | tag 0,0 sw A | tag 8,0 se B | tag 2,5 n C | poly 11,0 19,0 13,5 | side 19,0 11,0 (3x − 1) cm | tag 11,0 sw D | tag 19,0 se E | tag 13,5 n F]]
 
-(a) [2] Find the image of each vertex.
->> $(3, 3)$ and $(12, 3)$ || Multiply both coordinates by $3$. || M1
->> $(3, 3), (12, 3), (3, 9)$ || Do the same for the third. || A1
->> [[plot -1 13 -1 9.5 | grid | poly 1,1 4,1 1,3 | image 3,3 12,3 3,9 | guide 0,0 12,3 | guide 0,0 3,9]]
-= $(3, 3), (12, 3), (3, 9)$
-?? [(3*a,3*b) for a,b in [(1,1),(4,1),(1,3)]]==[(3,3),(12,3),(3,9)]
-(b) [2] Is the image similar to the original, congruent to it, or both?
->> The sides are $3$ times as long and the angles are equal || Compare sides and angles. || M1
->> Similar, not congruent || The size has changed. || A1
-= Similar only
-?? 12-3==3*(4-1)
-@@frq 1,4,7 | Advanced | Similar gardens
-Two gardens are similar rectangles. The small one is $6$ m by $8$ m. The large one has perimeter $70$ m.
+* $3$ :: $AB$ matches $DE$, so $3x - 1 = 8$.
+- $\dfrac73$ :: Add $1$ to both sides before you divide.
+- $8$ :: That is the length of $DE$, not the value of $x$.
+- $9$ :: That is $3x$. Divide by $3$.
+>> $3x - 1 = 8$ || Matching sides of congruent figures are equal.
+>> $3x = 9$, so $x = 3$ || Add $1$ to both sides, then divide by $3$.
+?? 3*3-1==8
+@@mcq 2 | Move a point
+The point $A(-3, 4)$ is translated by $(x, y) \to (x + 5, y - 6)$. The image is
+* $(2, -2)$ :: $-3 + 5 = 2$ and $4 - 6 = -2$.
+- $(-8, 10)$ :: Add $5$ to $x$ and subtract $6$ from $y$.
+- $(2, 10)$ :: The rule subtracts $6$ from $y$.
+- $(-9, 9)$ :: The $5$ changes $x$ and the $-6$ changes $y$.
+>> [[plot -6 6 -4.5 4.5 | grid | pt -3,4 w A(−3, 4) | guide -3,4 2,4 | guide 2,4 2,-2 | pt 2,-2 e A′]] || 5 units right, then 6 units down.
+>> $(-3 + 5, 4 - 6) = (2, -2)$ || Put the coordinates of $A$ into the rule.
+?? (-3+5,4-6)==(2,-2)
+@@mcq 3 | Reflect a point
+The point $(4, -7)$ is reflected in the $x$-axis. The image is
+* $(4, 7)$ :: Only the sign of $y$ changes.
+- $(-4, -7)$ :: That is the reflection in the $y$-axis.
+- $(-4, 7)$ :: That is a turn of $180^\circ$.
+- $(-7, 4)$ :: The coordinates do not swap.
+>> $(x, y) \to (x, -y)$ || Keep $x$ and change the sign of $y$.
+>> $(4, -7) \to (4, 7)$ || Apply the rule.
+?? (4,-(-7))==(4,7)
+@@mcq 4 | Turn a point
+The point $(2, 5)$ is rotated $90^\circ$ counterclockwise about the origin. The image is
+* $(-5, 2)$ :: A quarter turn counterclockwise gives $(x, y) \to (-y, x)$.
+- $(5, -2)$ :: That is the turn clockwise.
+- $(-2, -5)$ :: That is a turn of $180^\circ$.
+- $(-2, 5)$ :: That is the reflection in the $y$-axis.
+>> $(x, y) \to (-y, x)$ || Use the rule for $90^\circ$ counterclockwise.
+>> [[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt -5,2 w (−5, 2) | seg 0,0 2,5 | seg 0,0 -5,2]] || The segment to the point turns through a right angle.
+?? 2*(-5)+5*2==0
+@@mcq 5 | Dilate a point
+The point $(6, -4)$ is dilated by a scale factor of $\dfrac12$ about the origin. The image is
+* $(3, -2)$ :: Multiply both coordinates by $\dfrac12$.
+- $(12, -8)$ :: That is a scale factor of $2$.
+- $(5.5, -4.5)$ :: Multiply by the scale factor. Do not add or subtract it.
+- $(3, -4)$ :: Both coordinates are multiplied.
+>> $\left(\dfrac12 \cdot 6, \dfrac12 \cdot (-4)\right) = (3, -2)$ || Multiply each coordinate by the scale factor.
+?? (R(6,2),R(-4,2))==(3,-2)
+@@mcq 6 | Missing side
+The two triangles are similar. The value of $x$ is
 
-[[geo auto 320 180 | poly 0,0 8,0 8,6 0,6 | side 8,0 0,0 8 m | side 8,6 8,0 6 m | poly 13,0 33,0 33,15 13,15]]
+[[geo auto 320 190 | poly 0,0 4,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | poly 7,0 17,0 17,7.5 | side 17,0 7,0 10 | side 17,7.5 17,0 x]]
 
-(a) [3] Find the dimensions of the large garden.
->> Small perimeter $28$ m || Add all four sides. || M1
->> $k = \dfrac{70}{28} = 2.5$ || Divide the perimeters. || M1
->> $15$ m by $20$ m || Multiply each side by the factor. || A1
-= $15$ m by $20$ m
-?? R(70,28)==R(5,2) and 2*(15+20)==70
-(b) [2] Find the area of the large garden.
->> $15 \cdot 20$ || Multiply the two sides. || M1
->> $300$ m² || Work out the product. || A1
-= $300$ m²
-?? 15*20==48*R(25,4)
+* $7.5$ :: The scale factor is $\dfrac{10}{4} = 2.5$ and $3 \times 2.5 = 7.5$.
+- $9$ :: Similar figures are scaled by a factor, not by adding $6$.
+- $1.2$ :: Multiply by $2.5$ for the larger triangle.
+- $13\dfrac13$ :: The side $x$ matches the side of length $3$.
+>> $\dfrac{x}{3} = \dfrac{10}{4}$ || Matching sides of similar figures are in proportion.
+>> $x = 3 \times 2.5 = 7.5$ || Multiply both sides by $3$.
+?? 3*R(10,4)==R(15,2)
+@@mcq 7 | Area ratio
+Two similar triangles have matching sides in the ratio $3 : 4$. The smaller has an area of $27$ cm². The area of the larger is
+* $48$ cm² :: Areas are in the ratio $9 : 16$.
+- $36$ cm² :: That multiplies by the ratio of the sides, not its square.
+- $64$ cm² :: $\left(\dfrac43\right)^3$ is for volumes.
+- $15.1875$ cm² :: The larger area must be greater than $27$ cm².
+>> $\dfrac{27}{A} = \left(\dfrac34\right)^2 = \dfrac{9}{16}$ || The ratio of the areas is the square of the ratio of the sides.
+>> $A = 27 \times \dfrac{16}{9} = 48$ cm² || Solve the proportion for $A$.
+?? 27*R(16,9)==48
+@@frq 1 | On-level | Matching parts
+Triangle $ABC$ is congruent to triangle $PQR$. $AB = 5$ cm, $BC = 8$ cm, $\angle B = 70^\circ$ and $PR = 9$ cm.
+
+[[geo auto 320 180 | poly 0,0 8,0 1.6,4.7 | tag 0,0 sw B | tag 8,0 se C | tag 1.6,4.7 n A | side 8,0 0,0 8 cm | side 0,0 1.6,4.7 5 cm | ang 0,0 8,0 1.6,4.7 70° | poly 11,0 19,0 12.6,4.7 | tag 11,0 sw Q | tag 19,0 se R | tag 12.6,4.7 n P | side 12.6,4.7 19,0 9 cm]]
+
+(a) [3] Write down $PQ$, $QR$ and $\angle Q$.
+>> $PQ = AB = 5$ cm || $PQ$ matches $AB$. || A1
+>> $QR = BC = 8$ cm || $QR$ matches $BC$. || A1
+>> $\angle Q = \angle B = 70^\circ$ || $Q$ matches $B$. || A1
+= $PQ = 5$ cm, $QR = 8$ cm, $\angle Q = 70^\circ$
+?? 5==5 and 8==8
+(b) [2] Find the perimeter of triangle $ABC$.
+>> $AC = PR = 9$ cm || $AC$ matches $PR$. || M1
+>> $5 + 8 + 9 = 22$ cm || Add the three sides. || A1
+= $22$ cm
+?? 5+8+9==22
+@@frq 2 | Basic | Slide a triangle
+The triangle is translated $5$ units left and $2$ units up.
+
+[[plot -6 6 -4.5 4.5 | grid | poly 1,-3 4,-3 4,-1 | tag 1,-3 sw A | tag 4,-3 se B | tag 4,-1 ne C]]
+
+(a) [3] Give the coordinates of $A'$, $B'$ and $C'$.
+>> $A(1, -3) \to A'(-4, -1)$ || Subtract $5$ from $x$ and add $2$ to $y$. || M1
+>> $B(4, -3) \to B'(-1, -1)$ || Apply the same rule. || A1
+>> $C(4, -1) \to C'(-1, 1)$ || Apply the same rule. || A1
+>> [[plot -6 6 -4.5 4.5 | grid | poly 1,-3 4,-3 4,-1 | image -4,-1 -1,-1 -1,1 | tag -4,-1 sw A′ | tag -1,-1 se B′ | tag -1,1 ne C′]]
+= $(-4, -1)$, $(-1, -1)$, $(-1, 1)$
+?? [(x-5,y+2) for x,y in [(1,-3),(4,-3),(4,-1)]]==[(-4,-1),(-1,-1),(-1,1)]
+(b) [1] Are the two triangles congruent? Explain.
+>> Yes, a translation does not change lengths or angles || State what a translation keeps. || R1
+= Yes
+?? 4-1==-1-(-4)
+@@frq 3 | On-level | Mirror image
+Triangle $PQR$ has vertices $P(-5, 1)$, $Q(-1, 1)$ and $R(-2, 4)$.
+
+[[plot -6 6 -4.5 4.5 | grid | poly -5,1 -1,1 -2,4 | tag -5,1 sw P | tag -1,1 se Q | tag -2,4 n R]]
+
+(a) [3] Give the vertices of its reflection in the $y$-axis.
+>> $(x, y) \to (-x, y)$ || Change the sign of each $x$-coordinate. || M1
+>> $P'(5, 1)$ and $Q'(1, 1)$ || Apply the rule to $P$ and $Q$. || A1
+>> $R'(2, 4)$ || Apply the rule to $R$. || A1
+>> [[plot -6 6 -4.5 4.5 | grid | poly -5,1 -1,1 -2,4 | image 5,1 1,1 2,4 | tag 5,1 se P′ | tag 1,1 sw Q′ | tag 2,4 n R′]]
+= $P'(5, 1)$, $Q'(1, 1)$, $R'(2, 4)$
+?? [(-x,y) for x,y in [(-5,1),(-1,1),(-2,4)]]==[(5,1),(1,1),(2,4)]
+(b) [1] How far is $R$ from its image $R'$?
+>> $2 - (-2) = 4$ units || Both points have $y = 4$, so subtract the $x$-coordinates. || A1
+= $4$ units
+?? 2-(-2)==4
+@@frq 4 | On-level | A quarter turn
+The triangle is rotated $90^\circ$ clockwise about the origin.
+
+[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | tag 1,1 sw A | tag 4,1 se B | tag 4,3 ne C]]
+
+(a) [3] Give the coordinates of $A'$, $B'$ and $C'$.
+>> $(x, y) \to (y, -x)$ || Use the rule for $90^\circ$ clockwise. || M1
+>> $A'(1, -1)$ and $B'(1, -4)$ || Apply the rule to $A$ and $B$. || A1
+>> $C'(3, -4)$ || Apply the rule to $C$. || A1
+>> [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 1,-1 1,-4 3,-4 | tag 1,-1 w A′ | tag 1,-4 sw B′ | tag 3,-4 se C′]]
+= $(1, -1)$, $(1, -4)$, $(3, -4)$
+?? [(y,-x) for x,y in [(1,1),(4,1),(4,3)]]==[(1,-1),(1,-4),(3,-4)]
+(b) [1] Describe one rotation that takes the image back to the start.
+>> $90^\circ$ counterclockwise about the origin || Turn the same amount the opposite way. || A1
+= $90^\circ$ counterclockwise about the origin
+?? [(-b,a) for a,b in [(1,-1),(1,-4),(3,-4)]]==[(1,1),(4,1),(4,3)]
+@@frq 5 | On-level | Make it bigger
+The triangle is dilated by a scale factor of $1.5$ about the origin.
+
+[[plot -1 11 -1 8 | grid | poly 2,2 6,2 2,4 | tag 2,2 sw A | tag 6,2 se B | tag 2,4 nw C]]
+
+(a) [3] Find the coordinates of the image.
+>> $(x, y) \to (1.5x, 1.5y)$ || Multiply each coordinate by $1.5$. || M1
+>> $A'(3, 3)$ and $B'(9, 3)$ || Apply the rule to $A$ and $B$. || A1
+>> $C'(3, 6)$ || Apply the rule to $C$. || A1
+>> [[plot -1 11 -1 8 | grid | poly 2,2 6,2 2,4 | image 3,3 9,3 3,6 | guide 0,0 9,3 | guide 0,0 3,6]]
+= $(3, 3)$, $(9, 3)$, $(3, 6)$
+?? [(R(3,2)*x,R(3,2)*y) for x,y in [(2,2),(6,2),(2,4)]]==[(3,3),(9,3),(3,6)]
+(b) [1] Is this an enlargement or a reduction? Give a reason.
+>> Enlargement, because the scale factor is greater than $1$ || Compare the scale factor with $1$. || R1
+= Enlargement
+?? R(3,2)>1
+@@frq 6 | On-level | Two rectangles
+Rectangle $1$ is $6$ cm by $9$ cm. Rectangle $2$ is $10$ cm by $15$ cm.
+
+[[geo auto 320 210 | poly 0,0 6,0 6,9 0,9 | side 6,0 0,0 6 cm | side 6,9 6,0 9 cm | poly 11,0 21,0 21,15 11,15 | side 21,0 11,0 10 cm | side 21,15 21,0 15 cm]]
+
+(a) [2] Are the rectangles similar? Show why.
+>> $\dfrac{6}{10} = \dfrac35$ and $\dfrac{9}{15} = \dfrac35$ || Compare the ratios of the matching sides. || M1
+>> Yes, the ratios are equal and all angles are $90^\circ$ || State the conclusion. || R1
+= Yes
+?? R(6,10)==R(9,15)
+(b) [2] A third rectangle is similar to Rectangle $1$. Its shorter side is $14$ cm. Find its longer side.
+>> $\dfrac{y}{9} = \dfrac{14}{6}$ || Set up a proportion with matching sides. || M1
+>> $y = 21$ cm || Multiply both sides by $9$. || A1
+= $21$ cm
+?? 9*R(14,6)==21
+@@frq 7 | On-level | Similar pentagons
+Two pentagons are similar. A side of the small one is $5$ cm and the matching side of the large one is $15$ cm. The small pentagon has a perimeter of $22$ cm and an area of $35$ cm².
+
+[[geo auto 320 180 | poly 1,0 4,0 5,2.6 2.5,4.4 0,2.6 | side 4,0 1,0 5 cm | name 2.5,2.2 35 cm² | poly 9,0 18,0 21,7.8 13.5,13.2 6,7.8 | side 18,0 9,0 15 cm]]
+
+(a) [2] Find the perimeter of the large pentagon.
+>> $k = \dfrac{15}{5} = 3$ || Divide the matching sides to get the scale factor. || M1
+>> $22 \times 3 = 66$ cm || Perimeter is multiplied by the scale factor. || A1
+= $66$ cm
+?? 22*3==66
+(b) [2] Find the area of the large pentagon.
+>> $35 \times 3^2$ || Area is multiplied by the square of the scale factor. || M1
+>> $315$ cm² || Work out the product. || A1
+= $315$ cm²
+?? 35*9==315
+@@frq 1,2,3 | Multistage | Flip, then slide
+Triangle $ABC$ is reflected in the $y$-axis. The image is then translated $4$ units down.
+
+[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | tag 1,1 sw A | tag 4,1 se B | tag 4,3 ne C]]
+
+(a) [2] Find the vertices after the reflection.
+>> $(x, y) \to (-x, y)$ || Change the sign of each $x$-coordinate. || M1
+>> $(-1, 1)$, $(-4, 1)$, $(-4, 3)$ || Apply the rule to the three vertices. || A1
+= $(-1, 1)$, $(-4, 1)$, $(-4, 3)$
+?? [(-x,y) for x,y in [(1,1),(4,1),(4,3)]]==[(-1,1),(-4,1),(-4,3)]
+(b) [2] Find the vertices of the final image.
+>> $(x, y) \to (x, y - 4)$ || Subtract $4$ from each $y$-coordinate. || M1
+>> $(-1, -3)$, $(-4, -3)$, $(-4, -1)$ || Apply the rule to the reflected vertices. || A1
+>> [[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image -1,-3 -4,-3 -4,-1]]
+= $(-1, -3)$, $(-4, -3)$, $(-4, -1)$
+?? [(x,y-4) for x,y in [(-1,1),(-4,1),(-4,3)]]==[(-1,-3),(-4,-3),(-4,-1)]
+(c) [2] Is the final image congruent to triangle $ABC$? Explain.
+>> A reflection and a translation keep all lengths and angles || Say what each move keeps. || M1
+>> Yes, they are congruent || A sequence of rigid motions gives a congruent figure. || R1
+= Yes
+?? 4-1==-1-(-4) and 3-1==-1-(-3)
+@@frq 5,6,7 | Multistage | Enlarge a rectangle
+A rectangle has vertices $(1, 1)$, $(3, 1)$, $(3, 2)$ and $(1, 2)$. It is dilated by a scale factor of $3$ about the origin.
+
+[[plot -1 11 -1 8 | grid | poly 1,1 3,1 3,2 1,2]]
+
+(a) [2] Find the vertices of the image.
+>> $(x, y) \to (3x, 3y)$ || Multiply each coordinate by $3$. || M1
+>> $(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$ || Apply the rule to the four vertices. || A1
+>> [[plot -1 11 -1 8 | grid | poly 1,1 3,1 3,2 1,2 | image 3,3 9,3 9,6 3,6 | guide 0,0 9,6]]
+= $(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$
+?? [(3*x,3*y) for x,y in [(1,1),(3,1),(3,2),(1,2)]]==[(3,3),(9,3),(9,6),(3,6)]
+(b) [2] Find the perimeter of each rectangle.
+>> $2(2 + 1) = 6$ units || The first rectangle is $2$ by $1$. || A1
+>> $2(6 + 3) = 18$ units || The image is $6$ by $3$. || A1
+= $6$ units and $18$ units
+?? 2*(2+1)==6 and 2*(6+3)==18
+(c) [3] Find the ratio of the areas, and explain why it is not $3 : 1$.
+>> $2 \times 1 = 2$ and $6 \times 3 = 18$ || Find both areas. || M1
+>> $18 : 2 = 9 : 1$ || Simplify the ratio. || A1
+>> Both the length and the width are multiplied by $3$ || So the area is multiplied by $3^2 = 9$. || R1
+= $9 : 1$
+?? R(18,2)==3**2

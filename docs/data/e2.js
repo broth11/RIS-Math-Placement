@@ -1773,36 +1773,40 @@ window.UNITS.e2={
  ],
  "set": [
   {
-   "id": "e2-s-m1",
+   "id": "e2-a-s-m1",
    "type": "mcq",
-   "kind": "Definition",
-   "stem": "Two figures are congruent when",
+   "kind": "Matching sides",
+   "stem": "Triangle $ABC$ is congruent to triangle $DEF$. $AB = 8$ cm and $DE = (3x - 1)$ cm. The value of $x$ is\n\n[[geo auto 320 180 | poly 0,0 8,0 2,5 | side 8,0 0,0 8 cm | tag 0,0 sw A | tag 8,0 se B | tag 2,5 n C | poly 11,0 19,0 13,5 | side 19,0 11,0 (3x − 1) cm | tag 11,0 sw D | tag 19,0 se E | tag 13,5 n F]]",
    "opts": [
     {
-     "t": "they have the same angles only",
-     "fb": "The sides may differ in length.",
-     "ok": false
-    },
-    {
-     "t": "one is a dilation of the other",
-     "fb": "A dilation can change the size.",
-     "ok": false
-    },
-    {
-     "t": "they have the same perimeter",
-     "fb": "Different shapes can share a perimeter.",
-     "ok": false
-    },
-    {
-     "t": "a rigid motion maps one onto the other",
-     "fb": "Slides, flips and turns keep size and shape.",
+     "t": "$3$",
+     "fb": "$AB$ matches $DE$, so $3x - 1 = 8$.",
      "ok": true
+    },
+    {
+     "t": "$9$",
+     "fb": "That is $3x$. Divide by $3$.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac73$",
+     "fb": "Add $1$ to both sides before you divide.",
+     "ok": false
+    },
+    {
+     "t": "$8$",
+     "fb": "That is the length of $DE$, not the value of $x$.",
+     "ok": false
     }
    ],
    "sol": [
     {
-     "w": "Same size and same shape",
-     "r": "Recall the meaning of congruent."
+     "w": "$3x - 1 = 8$",
+     "r": "Matching sides of congruent figures are equal."
+    },
+    {
+     "w": "$3x = 9$, so $x = 3$",
+     "r": "Add $1$ to both sides, then divide by $3$."
     }
    ],
    "marks": 1,
@@ -1812,135 +1816,1387 @@ window.UNITS.e2={
    "calc": false
   },
   {
-   "id": "e2-s-m2",
+   "id": "e2-a-s-m2",
    "type": "mcq",
-   "kind": "Key idea",
-   "stem": "The point $(3, -5)$ is rotated $180^\\circ$ about the origin. Its image is",
+   "kind": "Move a point",
+   "stem": "The point $A(-3, 4)$ is translated by $(x, y) \\to (x + 5, y - 6)$. The image is",
    "opts": [
     {
-     "t": "$(3, 5)$",
-     "fb": "That is a reflection in the $x$-axis.",
+     "t": "$(-8, 10)$",
+     "fb": "Add $5$ to $x$ and subtract $6$ from $y$.",
      "ok": false
     },
     {
-     "t": "$(-3, 5)$",
-     "fb": "Both signs change.",
+     "t": "$(-9, 9)$",
+     "fb": "The $5$ changes $x$ and the $-6$ changes $y$.",
+     "ok": false
+    },
+    {
+     "t": "$(2, -2)$",
+     "fb": "$-3 + 5 = 2$ and $4 - 6 = -2$.",
      "ok": true
     },
     {
-     "t": "$(-5, 3)$",
-     "fb": "A half turn does not swap the coordinates.",
-     "ok": false
-    },
-    {
-     "t": "$(-3, -5)$",
-     "fb": "That is a reflection in the $y$-axis.",
+     "t": "$(2, 10)$",
+     "fb": "The rule subtracts $6$ from $y$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[plot -8 8 -6 6 | grid | pt 3,-5 e (3, −5) | pt -3,5 w (−3, 5) | seg 3,-5 -3,5]]",
-     "c": "A half turn about the origin."
+     "f": "[[plot -6 6 -4.5 4.5 | grid | pt -3,4 w A(−3, 4) | guide -3,4 2,4 | guide 2,4 2,-2 | pt 2,-2 e A′]]",
+     "c": "5 units right, then 6 units down."
     },
     {
-     "w": "$(x, y) \\to (-x, -y)$",
-     "r": "Use the half-turn rule."
+     "w": "$(-3 + 5, 4 - 6) = (2, -2)$",
+     "r": "Put the coordinates of $A$ into the rule."
     }
    ],
    "marks": 1,
    "pages": [
-    2,
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-m3",
+   "type": "mcq",
+   "kind": "Reflect a point",
+   "stem": "The point $(4, -7)$ is reflected in the $x$-axis. The image is",
+   "opts": [
+    {
+     "t": "$(-4, -7)$",
+     "fb": "That is the reflection in the $y$-axis.",
+     "ok": false
+    },
+    {
+     "t": "$(4, 7)$",
+     "fb": "Only the sign of $y$ changes.",
+     "ok": true
+    },
+    {
+     "t": "$(-4, 7)$",
+     "fb": "That is a turn of $180^\\circ$.",
+     "ok": false
+    },
+    {
+     "t": "$(-7, 4)$",
+     "fb": "The coordinates do not swap.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x, y) \\to (x, -y)$",
+     "r": "Keep $x$ and change the sign of $y$."
+    },
+    {
+     "w": "$(4, -7) \\to (4, 7)$",
+     "r": "Apply the rule."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-m4",
+   "type": "mcq",
+   "kind": "Turn a point",
+   "stem": "The point $(2, 5)$ is rotated $90^\\circ$ counterclockwise about the origin. The image is",
+   "opts": [
+    {
+     "t": "$(-5, 2)$",
+     "fb": "A quarter turn counterclockwise gives $(x, y) \\to (-y, x)$.",
+     "ok": true
+    },
+    {
+     "t": "$(-2, 5)$",
+     "fb": "That is the reflection in the $y$-axis.",
+     "ok": false
+    },
+    {
+     "t": "$(5, -2)$",
+     "fb": "That is the turn clockwise.",
+     "ok": false
+    },
+    {
+     "t": "$(-2, -5)$",
+     "fb": "That is a turn of $180^\\circ$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x, y) \\to (-y, x)$",
+     "r": "Use the rule for $90^\\circ$ counterclockwise."
+    },
+    {
+     "f": "[[plot -8 8 -6 6 | grid | pt 2,5 e (2, 5) | pt -5,2 w (−5, 2) | seg 0,0 2,5 | seg 0,0 -5,2]]",
+     "c": "The segment to the point turns through a right angle."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     4
    ],
    "calc": false
   },
   {
-   "id": "e2-s-m3",
+   "id": "e2-a-s-m5",
    "type": "mcq",
-   "kind": "Conclusion",
-   "stem": "Two similar rectangles have side lengths in the ratio $2 : 5$. Their areas are in the ratio",
+   "kind": "Dilate a point",
+   "stem": "The point $(6, -4)$ is dilated by a scale factor of $\\dfrac12$ about the origin. The image is",
    "opts": [
     {
-     "t": "$4 : 10$",
-     "fb": "Square each number.",
+     "t": "$(5.5, -4.5)$",
+     "fb": "Multiply by the scale factor. Do not add or subtract it.",
      "ok": false
     },
     {
-     "t": "$4 : 25$",
-     "fb": "Square the side ratio.",
+     "t": "$(3, -2)$",
+     "fb": "Multiply both coordinates by $\\dfrac12$.",
      "ok": true
     },
     {
-     "t": "$2 : 5$",
-     "fb": "That is the ratio of the perimeters.",
+     "t": "$(3, -4)$",
+     "fb": "Both coordinates are multiplied.",
      "ok": false
     },
     {
-     "t": "$8 : 125$",
-     "fb": "That is for volumes.",
+     "t": "$(12, -8)$",
+     "fb": "That is a scale factor of $2$.",
      "ok": false
     }
    ],
    "sol": [
     {
-     "f": "[[geo auto 280 160 | poly 0,0 2,0 2,2 0,2 | side 2,0 0,0 2 | poly 6,0 11,0 11,5 6,5 | side 11,0 6,0 5 | name 1,1 4 | name 8.5,2.5 25]]",
-     "c": "An example with squares."
-    },
-    {
-     "w": "$2^2 : 5^2$",
-     "r": "Areas use the square of the ratio."
+     "w": "$\\left(\\dfrac12 \\cdot 6, \\dfrac12 \\cdot (-4)\\right) = (3, -2)$",
+     "r": "Multiply each coordinate by the scale factor."
     }
    ],
    "marks": 1,
    "pages": [
-    6,
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-m6",
+   "type": "mcq",
+   "kind": "Missing side",
+   "stem": "The two triangles are similar. The value of $x$ is\n\n[[geo auto 320 190 | poly 0,0 4,0 4,3 | side 4,0 0,0 4 | side 4,3 4,0 3 | poly 7,0 17,0 17,7.5 | side 17,0 7,0 10 | side 17,7.5 17,0 x]]",
+   "opts": [
+    {
+     "t": "$7.5$",
+     "fb": "The scale factor is $\\dfrac{10}{4} = 2.5$ and $3 \\times 2.5 = 7.5$.",
+     "ok": true
+    },
+    {
+     "t": "$1.2$",
+     "fb": "Multiply by $2.5$ for the larger triangle.",
+     "ok": false
+    },
+    {
+     "t": "$9$",
+     "fb": "Similar figures are scaled by a factor, not by adding $6$.",
+     "ok": false
+    },
+    {
+     "t": "$13\\dfrac13$",
+     "fb": "The side $x$ matches the side of length $3$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{x}{3} = \\dfrac{10}{4}$",
+     "r": "Matching sides of similar figures are in proportion."
+    },
+    {
+     "w": "$x = 3 \\times 2.5 = 7.5$",
+     "r": "Multiply both sides by $3$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-m7",
+   "type": "mcq",
+   "kind": "Area ratio",
+   "stem": "Two similar triangles have matching sides in the ratio $3 : 4$. The smaller has an area of $27$ cm². The area of the larger is",
+   "opts": [
+    {
+     "t": "$64$ cm²",
+     "fb": "$\\left(\\dfrac43\\right)^3$ is for volumes.",
+     "ok": false
+    },
+    {
+     "t": "$15.1875$ cm²",
+     "fb": "The larger area must be greater than $27$ cm².",
+     "ok": false
+    },
+    {
+     "t": "$48$ cm²",
+     "fb": "Areas are in the ratio $9 : 16$.",
+     "ok": true
+    },
+    {
+     "t": "$36$ cm²",
+     "fb": "That multiplies by the ratio of the sides, not its square.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{27}{A} = \\left(\\dfrac34\\right)^2 = \\dfrac{9}{16}$",
+     "r": "The ratio of the areas is the square of the ratio of the sides."
+    },
+    {
+     "w": "$A = 27 \\times \\dfrac{16}{9} = 48$ cm²",
+     "r": "Solve the proportion for $A$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
     7
    ],
    "calc": false
   },
   {
-   "id": "e2-s-f1",
+   "id": "e2-a-s-f1",
    "type": "frq",
    "level": "On-level",
-   "title": "Two moves",
-   "stem": "The point $A(-5, 2)$ is reflected in the $y$-axis and then translated $3$ units down.",
+   "title": "Matching parts",
+   "stem": "Triangle $ABC$ is congruent to triangle $PQR$. $AB = 5$ cm, $BC = 8$ cm, $\\angle B = 70^\\circ$ and $PR = 9$ cm.\n\n[[geo auto 320 180 | poly 0,0 8,0 1.6,4.7 | tag 0,0 sw B | tag 8,0 se C | tag 1.6,4.7 n A | side 8,0 0,0 8 cm | side 0,0 1.6,4.7 5 cm | ang 0,0 8,0 1.6,4.7 70° | poly 11,0 19,0 12.6,4.7 | tag 11,0 sw Q | tag 19,0 se R | tag 12.6,4.7 n P | side 12.6,4.7 19,0 9 cm]]",
    "parts": [
     {
      "label": "a",
      "marks": 3,
-     "text": "Find the final image.",
+     "text": "Write down $PQ$, $QR$ and $\\angle Q$.",
      "sol": [
       {
-       "w": "$(5, 2)$",
-       "r": "Change the sign of $x$.",
-       "m": "M1"
-      },
-      {
-       "w": "$(5, 2 - 3)$",
-       "r": "Subtract $3$ from $y$.",
-       "m": "M1"
-      },
-      {
-       "w": "$(5, -1)$",
-       "r": "Write the final point.",
+       "w": "$PQ = AB = 5$ cm",
+       "r": "$PQ$ matches $AB$.",
        "m": "A1"
       },
       {
-       "f": "[[plot -6 6 -4.5 4.5 | grid | pt -5,2 n A | guide -5,2 5,2 | guide 5,2 5,-1 | pt 5,-1 s A′]]",
+       "w": "$QR = BC = 8$ cm",
+       "r": "$QR$ matches $BC$.",
+       "m": "A1"
+      },
+      {
+       "w": "$\\angle Q = \\angle B = 70^\\circ$",
+       "r": "$Q$ matches $B$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$PQ = 5$ cm, $QR = 8$ cm, $\\angle Q = 70^\\circ$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the perimeter of triangle $ABC$.",
+     "sol": [
+      {
+       "w": "$AC = PR = 9$ cm",
+       "r": "$AC$ matches $PR$.",
+       "m": "M1"
+      },
+      {
+       "w": "$5 + 8 + 9 = 22$ cm",
+       "r": "Add the three sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$22$ cm"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f2",
+   "type": "frq",
+   "level": "Basic",
+   "title": "Slide a triangle",
+   "stem": "The triangle is translated $5$ units left and $2$ units up.\n\n[[plot -6 6 -4.5 4.5 | grid | poly 1,-3 4,-3 4,-1 | tag 1,-3 sw A | tag 4,-3 se B | tag 4,-1 ne C]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Give the coordinates of $A'$, $B'$ and $C'$.",
+     "sol": [
+      {
+       "w": "$A(1, -3) \\to A'(-4, -1)$",
+       "r": "Subtract $5$ from $x$ and add $2$ to $y$.",
+       "m": "M1"
+      },
+      {
+       "w": "$B(4, -3) \\to B'(-1, -1)$",
+       "r": "Apply the same rule.",
+       "m": "A1"
+      },
+      {
+       "w": "$C(4, -1) \\to C'(-1, 1)$",
+       "r": "Apply the same rule.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly 1,-3 4,-3 4,-1 | image -4,-1 -1,-1 -1,1 | tag -4,-1 sw A′ | tag -1,-1 se B′ | tag -1,1 ne C′]]",
        "c": ""
       }
      ],
-     "ans": "$(5, -1)$"
+     "ans": "$(-4, -1)$, $(-1, -1)$, $(-1, 1)$"
     },
     {
      "label": "b",
      "marks": 1,
-     "text": "Would the order of the two moves change the answer here?",
+     "text": "Are the two triangles congruent? Explain.",
      "sol": [
       {
-       "w": "No, since one changes only $x$ and the other only $y$",
-       "r": "Compare what each move changes.",
+       "w": "Yes, a translation does not change lengths or angles",
+       "r": "State what a translation keeps.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Mirror image",
+   "stem": "Triangle $PQR$ has vertices $P(-5, 1)$, $Q(-1, 1)$ and $R(-2, 4)$.\n\n[[plot -6 6 -4.5 4.5 | grid | poly -5,1 -1,1 -2,4 | tag -5,1 sw P | tag -1,1 se Q | tag -2,4 n R]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Give the vertices of its reflection in the $y$-axis.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (-x, y)$",
+       "r": "Change the sign of each $x$-coordinate.",
+       "m": "M1"
+      },
+      {
+       "w": "$P'(5, 1)$ and $Q'(1, 1)$",
+       "r": "Apply the rule to $P$ and $Q$.",
+       "m": "A1"
+      },
+      {
+       "w": "$R'(2, 4)$",
+       "r": "Apply the rule to $R$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly -5,1 -1,1 -2,4 | image 5,1 1,1 2,4 | tag 5,1 se P′ | tag 1,1 sw Q′ | tag 2,4 n R′]]",
+       "c": ""
+      }
+     ],
+     "ans": "$P'(5, 1)$, $Q'(1, 1)$, $R'(2, 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "How far is $R$ from its image $R'$?",
+     "sol": [
+      {
+       "w": "$2 - (-2) = 4$ units",
+       "r": "Both points have $y = 4$, so subtract the $x$-coordinates.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$4$ units"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "A quarter turn",
+   "stem": "The triangle is rotated $90^\\circ$ clockwise about the origin.\n\n[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | tag 1,1 sw A | tag 4,1 se B | tag 4,3 ne C]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Give the coordinates of $A'$, $B'$ and $C'$.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (y, -x)$",
+       "r": "Use the rule for $90^\\circ$ clockwise.",
+       "m": "M1"
+      },
+      {
+       "w": "$A'(1, -1)$ and $B'(1, -4)$",
+       "r": "Apply the rule to $A$ and $B$.",
+       "m": "A1"
+      },
+      {
+       "w": "$C'(3, -4)$",
+       "r": "Apply the rule to $C$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 1,-1 1,-4 3,-4 | tag 1,-1 w A′ | tag 1,-4 sw B′ | tag 3,-4 se C′]]",
+       "c": ""
+      }
+     ],
+     "ans": "$(1, -1)$, $(1, -4)$, $(3, -4)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Describe one rotation that takes the image back to the start.",
+     "sol": [
+      {
+       "w": "$90^\\circ$ counterclockwise about the origin",
+       "r": "Turn the same amount the opposite way.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$90^\\circ$ counterclockwise about the origin"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Make it bigger",
+   "stem": "The triangle is dilated by a scale factor of $1.5$ about the origin.\n\n[[plot -1 11 -1 8 | grid | poly 2,2 6,2 2,4 | tag 2,2 sw A | tag 6,2 se B | tag 2,4 nw C]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the coordinates of the image.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (1.5x, 1.5y)$",
+       "r": "Multiply each coordinate by $1.5$.",
+       "m": "M1"
+      },
+      {
+       "w": "$A'(3, 3)$ and $B'(9, 3)$",
+       "r": "Apply the rule to $A$ and $B$.",
+       "m": "A1"
+      },
+      {
+       "w": "$C'(3, 6)$",
+       "r": "Apply the rule to $C$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 11 -1 8 | grid | poly 2,2 6,2 2,4 | image 3,3 9,3 3,6 | guide 0,0 9,3 | guide 0,0 3,6]]",
+       "c": ""
+      }
+     ],
+     "ans": "$(3, 3)$, $(9, 3)$, $(3, 6)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Is this an enlargement or a reduction? Give a reason.",
+     "sol": [
+      {
+       "w": "Enlargement, because the scale factor is greater than $1$",
+       "r": "Compare the scale factor with $1$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Enlargement"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Two rectangles",
+   "stem": "Rectangle $1$ is $6$ cm by $9$ cm. Rectangle $2$ is $10$ cm by $15$ cm.\n\n[[geo auto 320 210 | poly 0,0 6,0 6,9 0,9 | side 6,0 0,0 6 cm | side 6,9 6,0 9 cm | poly 11,0 21,0 21,15 11,15 | side 21,0 11,0 10 cm | side 21,15 21,0 15 cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Are the rectangles similar? Show why.",
+     "sol": [
+      {
+       "w": "$\\dfrac{6}{10} = \\dfrac35$ and $\\dfrac{9}{15} = \\dfrac35$",
+       "r": "Compare the ratios of the matching sides.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes, the ratios are equal and all angles are $90^\\circ$",
+       "r": "State the conclusion.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A third rectangle is similar to Rectangle $1$. Its shorter side is $14$ cm. Find its longer side.",
+     "sol": [
+      {
+       "w": "$\\dfrac{y}{9} = \\dfrac{14}{6}$",
+       "r": "Set up a proportion with matching sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$y = 21$ cm",
+       "r": "Multiply both sides by $9$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$21$ cm"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f7",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Similar pentagons",
+   "stem": "Two pentagons are similar. A side of the small one is $5$ cm and the matching side of the large one is $15$ cm. The small pentagon has a perimeter of $22$ cm and an area of $35$ cm².\n\n[[geo auto 320 180 | poly 1,0 4,0 5,2.6 2.5,4.4 0,2.6 | side 4,0 1,0 5 cm | name 2.5,2.2 35 cm² | poly 9,0 18,0 21,7.8 13.5,13.2 6,7.8 | side 18,0 9,0 15 cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the perimeter of the large pentagon.",
+     "sol": [
+      {
+       "w": "$k = \\dfrac{15}{5} = 3$",
+       "r": "Divide the matching sides to get the scale factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$22 \\times 3 = 66$ cm",
+       "r": "Perimeter is multiplied by the scale factor.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$66$ cm"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the area of the large pentagon.",
+     "sol": [
+      {
+       "w": "$35 \\times 3^2$",
+       "r": "Area is multiplied by the square of the scale factor.",
+       "m": "M1"
+      },
+      {
+       "w": "$315$ cm²",
+       "r": "Work out the product.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$315$ cm²"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Flip, then slide",
+   "stem": "Triangle $ABC$ is reflected in the $y$-axis. The image is then translated $4$ units down.\n\n[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | tag 1,1 sw A | tag 4,1 se B | tag 4,3 ne C]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the vertices after the reflection.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (-x, y)$",
+       "r": "Change the sign of each $x$-coordinate.",
+       "m": "M1"
+      },
+      {
+       "w": "$(-1, 1)$, $(-4, 1)$, $(-4, 3)$",
+       "r": "Apply the rule to the three vertices.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(-1, 1)$, $(-4, 1)$, $(-4, 3)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the vertices of the final image.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (x, y - 4)$",
+       "r": "Subtract $4$ from each $y$-coordinate.",
+       "m": "M1"
+      },
+      {
+       "w": "$(-1, -3)$, $(-4, -3)$, $(-4, -1)$",
+       "r": "Apply the rule to the reflected vertices.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image -1,-3 -4,-3 -4,-1]]",
+       "c": ""
+      }
+     ],
+     "ans": "$(-1, -3)$, $(-4, -3)$, $(-4, -1)$"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "Is the final image congruent to triangle $ABC$? Explain.",
+     "sol": [
+      {
+       "w": "A reflection and a translation keep all lengths and angles",
+       "r": "Say what each move keeps.",
+       "m": "M1"
+      },
+      {
+       "w": "Yes, they are congruent",
+       "r": "A sequence of rigid motions gives a congruent figure.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    }
+   ],
+   "marks": 6,
+   "pages": [
+    1,
+    2,
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-a-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Enlarge a rectangle",
+   "stem": "A rectangle has vertices $(1, 1)$, $(3, 1)$, $(3, 2)$ and $(1, 2)$. It is dilated by a scale factor of $3$ about the origin.\n\n[[plot -1 11 -1 8 | grid | poly 1,1 3,1 3,2 1,2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the vertices of the image.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (3x, 3y)$",
+       "r": "Multiply each coordinate by $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$",
+       "r": "Apply the rule to the four vertices.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -1 11 -1 8 | grid | poly 1,1 3,1 3,2 1,2 | image 3,3 9,3 9,6 3,6 | guide 0,0 9,6]]",
+       "c": ""
+      }
+     ],
+     "ans": "$(3, 3)$, $(9, 3)$, $(9, 6)$, $(3, 6)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the perimeter of each rectangle.",
+     "sol": [
+      {
+       "w": "$2(2 + 1) = 6$ units",
+       "r": "The first rectangle is $2$ by $1$.",
+       "m": "A1"
+      },
+      {
+       "w": "$2(6 + 3) = 18$ units",
+       "r": "The image is $6$ by $3$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$6$ units and $18$ units"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "Find the ratio of the areas, and explain why it is not $3 : 1$.",
+     "sol": [
+      {
+       "w": "$2 \\times 1 = 2$ and $6 \\times 3 = 18$",
+       "r": "Find both areas.",
+       "m": "M1"
+      },
+      {
+       "w": "$18 : 2 = 9 : 1$",
+       "r": "Simplify the ratio.",
+       "m": "A1"
+      },
+      {
+       "w": "Both the length and the width are multiplied by $3$",
+       "r": "So the area is multiplied by $3^2 = 9$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$9 : 1$"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    6,
+    7
+   ],
+   "calc": false
+  }
+ ],
+ "setb": [
+  {
+   "id": "e2-b-s-m1",
+   "type": "mcq",
+   "kind": "Matching angles",
+   "stem": "Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $\\angle C = 100^\\circ$ and $\\angle G = (2x + 30)^\\circ$. The value of $x$ is\n\n[[geo auto 320 180 | poly 0,0 6,0 5,4 1.5,3 | tag 0,0 sw A | tag 6,0 se B | tag 5,4 n C | tag 1.5,3 nw D | ang 5,4 6,0 1.5,3 100° | poly 9,0 15,0 14,4 10.5,3 | tag 9,0 sw E | tag 15,0 se F | tag 14,4 n G | tag 10.5,3 nw H | ang 14,4 15,0 10.5,3 (2x + 30)°]]",
+   "opts": [
+    {
+     "t": "$35$",
+     "fb": "$C$ matches $G$, so $2x + 30 = 100$.",
+     "ok": true
+    },
+    {
+     "t": "$65$",
+     "fb": "Subtract $30$ before you divide by $2$.",
+     "ok": false
+    },
+    {
+     "t": "$25$",
+     "fb": "The angles are equal. They do not add up to $180^\\circ$.",
+     "ok": false
+    },
+    {
+     "t": "$100$",
+     "fb": "That is the size of $\\angle G$, not the value of $x$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$2x + 30 = 100$",
+     "r": "Matching angles of congruent figures are equal."
+    },
+    {
+     "w": "$2x = 70$, so $x = 35$",
+     "r": "Subtract $30$, then divide by $2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-m2",
+   "type": "mcq",
+   "kind": "Find the start",
+   "stem": "After the translation $(x, y) \\to (x - 4, y + 2)$, a point is at $(1, -3)$. Where did it start?",
+   "opts": [
+    {
+     "t": "$(5, -5)$",
+     "fb": "Undo the slide: add $4$ to $x$ and subtract $2$ from $y$.",
+     "ok": true
+    },
+    {
+     "t": "$(-3, -5)$",
+     "fb": "The $x$-coordinate must go back right by $4$.",
+     "ok": false
+    },
+    {
+     "t": "$(-3, -1)$",
+     "fb": "That applies the rule again instead of undoing it.",
+     "ok": false
+    },
+    {
+     "t": "$(5, -1)$",
+     "fb": "The $y$-coordinate must go back down by $2$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -3 9 -7 2 | grid | pt 1,-3 n image | guide 1,-3 5,-3 | guide 5,-3 5,-5 | pt 5,-5 s start]]",
+     "c": "Go back the way the point came."
+    },
+    {
+     "w": "$x - 4 = 1$ and $y + 2 = -3$",
+     "r": "Set the rule equal to the image."
+    },
+    {
+     "w": "$x = 5$ and $y = -5$",
+     "r": "Add $4$, and subtract $2$."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-m3",
+   "type": "mcq",
+   "kind": "Stays put",
+   "stem": "Which point does not move when it is reflected in the $y$-axis?",
+   "opts": [
+    {
+     "t": "$(-6, 6)$",
+     "fb": "It moves to $(6, 6)$.",
+     "ok": false
+    },
+    {
+     "t": "$(6, 0)$",
+     "fb": "It moves to $(-6, 0)$.",
+     "ok": false
+    },
+    {
+     "t": "$(6, 6)$",
+     "fb": "It moves to $(-6, 6)$.",
+     "ok": false
+    },
+    {
+     "t": "$(0, 6)$",
+     "fb": "It is on the mirror line.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$(x, y) \\to (-x, y)$",
+     "r": "A point stays put only when $-x = x$."
+    },
+    {
+     "w": "$x = 0$",
+     "r": "So the point is on the $y$-axis."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-m4",
+   "type": "mcq",
+   "kind": "Name the turn",
+   "stem": "A rotation about the origin takes $(3, 4)$ to $(4, -3)$. The rotation is",
+   "opts": [
+    {
+     "t": "$90^\\circ$ counterclockwise",
+     "fb": "That gives $(-4, 3)$.",
+     "ok": false
+    },
+    {
+     "t": "$270^\\circ$ clockwise",
+     "fb": "That is the same as $90^\\circ$ counterclockwise.",
+     "ok": false
+    },
+    {
+     "t": "$90^\\circ$ clockwise",
+     "fb": "The rule $(x, y) \\to (y, -x)$ gives $(4, -3)$.",
+     "ok": true
+    },
+    {
+     "t": "$180^\\circ$",
+     "fb": "That gives $(-3, -4)$.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "f": "[[plot -8 8 -6 6 | grid | pt 3,4 n (3, 4) | pt 4,-3 s (4, −3) | seg 0,0 3,4 | seg 0,0 4,-3]]",
+     "c": "The point turns a quarter turn in the direction of the clock hands."
+    },
+    {
+     "w": "$(3, 4) \\to (4, -3)$ matches $(x, y) \\to (y, -x)$",
+     "r": "Compare with the rotation rules."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-m5",
+   "type": "mcq",
+   "kind": "Find the factor",
+   "stem": "A dilation about the origin takes $(2, 3)$ to $(8, 12)$. The scale factor is",
+   "opts": [
+    {
+     "t": "$9$",
+     "fb": "That is $12 - 3$. Divide instead.",
+     "ok": false
+    },
+    {
+     "t": "$\\dfrac14$",
+     "fb": "That takes the image back to the start.",
+     "ok": false
+    },
+    {
+     "t": "$6$",
+     "fb": "Divide the coordinates. Do not subtract them.",
+     "ok": false
+    },
+    {
+     "t": "$4$",
+     "fb": "$8 \\div 2 = 4$ and $12 \\div 3 = 4$.",
+     "ok": true
+    }
+   ],
+   "sol": [
+    {
+     "w": "$k = \\dfrac{8}{2} = \\dfrac{12}{3} = 4$",
+     "r": "Divide an image coordinate by the matching original coordinate."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-m6",
+   "type": "mcq",
+   "kind": "Same shape",
+   "stem": "Which rectangle is similar to a $4$ cm by $10$ cm rectangle?\n\n[[geo auto 160 210 | poly 0,0 4,0 4,10 0,10 | side 4,0 0,0 4 cm | side 4,10 4,0 10 cm]]",
+   "opts": [
+    {
+     "t": "$8$ cm by $14$ cm",
+     "fb": "Adding $4$ to each side changes the shape.",
+     "ok": false
+    },
+    {
+     "t": "$10$ cm by $20$ cm",
+     "fb": "$\\dfrac{10}{4} = 2.5$ but $\\dfrac{20}{10} = 2$.",
+     "ok": false
+    },
+    {
+     "t": "$6$ cm by $15$ cm",
+     "fb": "$\\dfrac64 = \\dfrac{15}{10} = 1.5$.",
+     "ok": true
+    },
+    {
+     "t": "$6$ cm by $12$ cm",
+     "fb": "Adding $2$ to each side changes the shape.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\dfrac{4}{10} = 0.4$",
+     "r": "Find the ratio of short side to long side."
+    },
+    {
+     "w": "$\\dfrac{6}{15} = 0.4$",
+     "r": "The similar rectangle has the same ratio."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    6
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-m7",
+   "type": "mcq",
+   "kind": "Perimeter ratio",
+   "stem": "Two similar hexagons have areas of $16$ cm² and $81$ cm². The ratio of their perimeters is",
+   "opts": [
+    {
+     "t": "$2 : 3$",
+     "fb": "Take the square root once, not twice.",
+     "ok": false
+    },
+    {
+     "t": "$8 : 40.5$",
+     "fb": "Halving the areas does not give the side ratio.",
+     "ok": false
+    },
+    {
+     "t": "$4 : 9$",
+     "fb": "Take the square root of each area.",
+     "ok": true
+    },
+    {
+     "t": "$16 : 81$",
+     "fb": "That is the ratio of the areas.",
+     "ok": false
+    }
+   ],
+   "sol": [
+    {
+     "w": "$\\left(\\dfrac{a}{b}\\right)^2 = \\dfrac{16}{81}$",
+     "r": "The ratio of the areas is the square of the ratio of the sides."
+    },
+    {
+     "w": "$\\dfrac{a}{b} = \\dfrac49$",
+     "r": "Take the square root. Perimeters have the same ratio as sides."
+    }
+   ],
+   "marks": 1,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f1",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Floor tiles",
+   "stem": "Two floor tiles are congruent. One has sides of $20$ cm, $20$ cm, $35$ cm and $x$ cm. The perimeter of the other is $110$ cm.\n\n[[geo auto 200 190 | poly 0,-3.5 2,0 0,2 -2,0 | side 2,0 0,-3.5 35 cm | side 0,2 2,0 20 cm | side -2,0 0,2 20 cm | side 0,-3.5 -2,0 x cm]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find $x$.",
+     "sol": [
+      {
+       "w": "$20 + 20 + 35 + x = 110$",
+       "r": "Congruent figures have equal perimeters.",
+       "m": "M1"
+      },
+      {
+       "w": "$75 + x = 110$",
+       "r": "Collect the known lengths.",
+       "m": "M1"
+      },
+      {
+       "w": "$x = 35$",
+       "r": "Subtract $75$ from both sides.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$x = 35$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A third tile has the same four side lengths in the same order. Must it be congruent to the others? Explain.",
+     "sol": [
+      {
+       "w": "No, its angles can be different",
+       "r": "Four sides can be joined at different angles.",
+       "m": "M1"
+      },
+      {
+       "w": "Congruent figures need equal sides and equal angles",
+       "r": "Matching sides alone do not fix a quadrilateral.",
+       "m": "R1"
+      }
+     ],
+     "ans": "No"
+    }
+   ],
+   "marks": 5,
+   "pages": [
+    1
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f2",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Find the slide",
+   "stem": "Triangle $ABC$ is translated to triangle $A'B'C'$.\n\n[[plot -8 8 -6 6 | grid | poly -5,2 -3,2 -5,5 | image 1,-1 3,-1 1,2 | tag -5,2 sw A | tag -3,2 se B | tag -5,5 n C | tag 1,-1 sw A′ | tag 3,-1 se B′ | tag 1,2 n C′]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Write the rule for the translation.",
+     "sol": [
+      {
+       "w": "$1 - (-5) = 6$ and $-1 - 2 = -3$",
+       "r": "Subtract the coordinates of $A$ from those of $A'$.",
+       "m": "M1"
+      },
+      {
+       "w": "$(x, y) \\to (x + 6, y - 3)$",
+       "r": "Write the changes in $x$ and $y$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(x + 6, y - 3)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The same translation moves point $D$ to $D'(4, -4)$. Where was $D$?",
+     "sol": [
+      {
+       "w": "$x + 6 = 4$ and $y - 3 = -4$",
+       "r": "Set the rule equal to the image.",
+       "m": "M1"
+      },
+      {
+       "w": "$D(-2, -1)$",
+       "r": "Undo each change.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(-2, -1)$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    2
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f3",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Half a kite",
+   "stem": "The diagram shows half of a kite. The other half is its reflection in the $y$-axis.\n\n[[plot -8 8 -6 6 | grid | poly 0,4 3,1 0,-5 | tag 0,4 ne (0, 4) | tag 3,1 e (3, 1) | tag 0,-5 se (0, −5)]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the fourth vertex of the kite.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (-x, y)$",
+       "r": "Change the sign of $x$ for a reflection in the $y$-axis.",
+       "m": "M1"
+      },
+      {
+       "w": "$(-3, 1)$",
+       "r": "Apply the rule to $(3, 1)$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -8 8 -6 6 | grid | poly 0,4 3,1 0,-5 | image 0,4 -3,1 0,-5 | tag -3,1 w (−3, 1)]]",
+       "c": ""
+      }
+     ],
+     "ans": "$(-3, 1)$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Find the area of the whole kite, in square units.",
+     "sol": [
+      {
+       "w": "$2 \\times \\left(\\dfrac12 \\times 9 \\times 3\\right)$",
+       "r": "Each half is a triangle with base $9$ along the $y$-axis and height $3$.",
+       "m": "M1"
+      },
+      {
+       "w": "$27$ square units",
+       "r": "Work out the value.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$27$"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    3
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f4",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Before the turn",
+   "stem": "A triangle is rotated $180^\\circ$ about the origin. The diagram shows the image.\n\n[[plot -6 6 -4.5 4.5 | grid | image -1,-2 -4,-2 -1,-4 | tag -1,-2 ne P′ | tag -4,-2 nw Q′ | tag -1,-4 se R′]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Find the vertices $P$, $Q$ and $R$ of the original triangle.",
+     "sol": [
+      {
+       "w": "$(x, y) \\to (-x, -y)$",
+       "r": "A second half turn brings each point back.",
+       "m": "M1"
+      },
+      {
+       "w": "$P(1, 2)$ and $Q(4, 2)$",
+       "r": "Apply the rule to $P'$ and $Q'$.",
+       "m": "A1"
+      },
+      {
+       "w": "$R(1, 4)$",
+       "r": "Apply the rule to $R'$.",
+       "m": "A1"
+      },
+      {
+       "f": "[[plot -6 6 -4.5 4.5 | grid | poly 1,2 4,2 1,4 | image -1,-2 -4,-2 -1,-4 | tag 1,2 sw P | tag 4,2 se Q | tag 1,4 n R]]",
+       "c": ""
+      }
+     ],
+     "ans": "$P(1, 2)$, $Q(4, 2)$, $R(1, 4)$"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Name two reflections that together do the same as a $180^\\circ$ rotation.",
+     "sol": [
+      {
+       "w": "Reflect in the $x$-axis, then in the $y$-axis",
+       "r": "Each reflection changes one sign.",
+       "m": "A1"
+      }
+     ],
+     "ans": "The $x$-axis and the $y$-axis"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f5",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Resize a logo",
+   "stem": "A design program dilates a logo about the origin. The point $(8, 12)$ moves to $(6, 9)$.\n\n[[plot -1 14 -1 14 | grid | pt 8,12 e (8, 12) | pt 6,9 w (6, 9) | guide 0,0 8,12]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the scale factor.",
+     "sol": [
+      {
+       "w": "$k = \\dfrac{6}{8}$",
+       "r": "Divide the image coordinate by the original coordinate.",
+       "m": "M1"
+      },
+      {
+       "w": "$k = \\dfrac34$",
+       "r": "Simplify the fraction.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$\\dfrac34$"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "The logo was $20$ cm wide. Find its new width, and say whether the new logo is an enlargement or a reduction.",
+     "sol": [
+      {
+       "w": "$20 \\times \\dfrac34 = 15$ cm",
+       "r": "Multiply the width by the scale factor.",
+       "m": "A1"
+      },
+      {
+       "w": "Reduction, because $\\dfrac34 < 1$",
+       "r": "Compare the scale factor with $1$.",
+       "m": "R1"
+      }
+     ],
+     "ans": "$15$ cm, a reduction"
+    }
+   ],
+   "marks": 4,
+   "pages": [
+    5
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f6",
+   "type": "frq",
+   "level": "On-level",
+   "title": "Photo to poster",
+   "stem": "A photo is $10$ cm wide and $15$ cm tall. It is enlarged to a similar poster that is $40$ cm wide.\n\n[[geo auto 320 220 | poly 0,0 10,0 10,15 0,15 | side 10,0 0,0 10 cm | side 0,0 0,15 15 cm | poly 18,0 58,0 58,60 18,60 | side 58,0 18,0 40 cm | side 58,60 58,0 h]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the height of the poster.",
+     "sol": [
+      {
+       "w": "$\\dfrac{h}{15} = \\dfrac{40}{10}$",
+       "r": "Set up a proportion with matching sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$h = 60$ cm",
+       "r": "Multiply both sides by $15$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$60$ cm"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "Can the whole photo be printed to fill an $8$ cm by $10$ cm frame exactly, without cutting or stretching it? Explain.",
+     "sol": [
+      {
+       "w": "$\\dfrac{10}{15} = \\dfrac23$ and $\\dfrac{8}{10} = \\dfrac45$",
+       "r": "Compare the ratios of width to height.",
+       "m": "M1"
+      },
+      {
+       "w": "No, the two rectangles are not similar",
+       "r": "The ratios are different.",
        "m": "R1"
       }
      ],
@@ -1949,119 +3205,201 @@ window.UNITS.e2={
    ],
    "marks": 4,
    "pages": [
-    2,
-    3
-   ],
-   "calc": false
-  },
-  {
-   "id": "e2-s-f2",
-   "type": "frq",
-   "level": "On-level",
-   "title": "Enlarge",
-   "stem": "A triangle has vertices $(1, 1)$, $(4, 1)$ and $(1, 3)$. It is dilated by scale factor $3$ about the origin.\n\n[[plot -1 13 -1 9.5 | grid | poly 1,1 4,1 1,3]]",
-   "parts": [
-    {
-     "label": "a",
-     "marks": 2,
-     "text": "Find the image of each vertex.",
-     "sol": [
-      {
-       "w": "$(3, 3)$ and $(12, 3)$",
-       "r": "Multiply both coordinates by $3$.",
-       "m": "M1"
-      },
-      {
-       "w": "$(3, 3), (12, 3), (3, 9)$",
-       "r": "Do the same for the third.",
-       "m": "A1"
-      },
-      {
-       "f": "[[plot -1 13 -1 9.5 | grid | poly 1,1 4,1 1,3 | image 3,3 12,3 3,9 | guide 0,0 12,3 | guide 0,0 3,9]]",
-       "c": ""
-      }
-     ],
-     "ans": "$(3, 3), (12, 3), (3, 9)$"
-    },
-    {
-     "label": "b",
-     "marks": 2,
-     "text": "Is the image similar to the original, congruent to it, or both?",
-     "sol": [
-      {
-       "w": "The sides are $3$ times as long and the angles are equal",
-       "r": "Compare sides and angles.",
-       "m": "M1"
-      },
-      {
-       "w": "Similar, not congruent",
-       "r": "The size has changed.",
-       "m": "A1"
-      }
-     ],
-     "ans": "Similar only"
-    }
-   ],
-   "marks": 4,
-   "pages": [
-    5,
     6
    ],
    "calc": false
   },
   {
-   "id": "e2-s-f3",
+   "id": "e2-b-s-f7",
    "type": "frq",
-   "level": "Advanced",
-   "title": "Similar gardens",
-   "stem": "Two gardens are similar rectangles. The small one is $6$ m by $8$ m. The large one has perimeter $70$ m.\n\n[[geo auto 320 180 | poly 0,0 8,0 8,6 0,6 | side 8,0 0,0 8 m | side 8,6 8,0 6 m | poly 13,0 33,0 33,15 13,15]]",
+   "level": "On-level",
+   "title": "Two rugs",
+   "stem": "Two rugs are similar rectangles with areas of $6$ m² and $13.5$ m².\n\n[[geo auto 320 170 | poly 0,0 3,0 3,2 0,2 | name 1.5,1 6 m² | poly 6,0 10.5,0 10.5,3 6,3 | name 8.25,1.5 13.5 m²]]",
    "parts": [
     {
      "label": "a",
-     "marks": 3,
-     "text": "Find the dimensions of the large garden.",
+     "marks": 2,
+     "text": "Find the scale factor from the small rug to the large one.",
      "sol": [
       {
-       "w": "Small perimeter $28$ m",
-       "r": "Add all four sides.",
+       "w": "$k^2 = \\dfrac{13.5}{6} = \\dfrac94$",
+       "r": "Divide the areas to get the square of the scale factor.",
        "m": "M1"
       },
       {
-       "w": "$k = \\dfrac{70}{28} = 2.5$",
-       "r": "Divide the perimeters.",
-       "m": "M1"
-      },
-      {
-       "w": "$15$ m by $20$ m",
-       "r": "Multiply each side by the factor.",
+       "w": "$k = \\dfrac32$",
+       "r": "Take the square root.",
        "m": "A1"
       }
      ],
-     "ans": "$15$ m by $20$ m"
+     "ans": "$\\dfrac32$"
     },
     {
      "label": "b",
      "marks": 2,
-     "text": "Find the area of the large garden.",
+     "text": "The border of the small rug is $10$ m long. Find the length of the border of the large rug.",
      "sol": [
       {
-       "w": "$15 \\cdot 20$",
-       "r": "Multiply the two sides.",
+       "w": "$10 \\times \\dfrac32$",
+       "r": "Perimeter is multiplied by the scale factor.",
        "m": "M1"
       },
       {
-       "w": "$300$ m²",
+       "w": "$15$ m",
        "r": "Work out the product.",
        "m": "A1"
       }
      ],
-     "ans": "$300$ m²"
+     "ans": "$15$ m"
     }
    ],
-   "marks": 5,
+   "marks": 4,
+   "pages": [
+    7
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f8",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "Find the moves",
+   "stem": "Triangle $1$ has vertices $(1, 1)$, $(4, 1)$ and $(4, 3)$. Triangle $2$ has vertices $(4, -1)$, $(1, -1)$ and $(1, -3)$.\n\n[[plot -6 6 -4.5 4.5 | grid | poly 1,1 4,1 4,3 | image 4,-1 1,-1 1,-3 | name 3,1.7 1 | name 2,-1.7 2]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 3,
+     "text": "Describe a rotation followed by a translation that takes Triangle $1$ to Triangle $2$.",
+     "sol": [
+      {
+       "w": "Rotate $180^\\circ$ about the origin",
+       "r": "The triangle is turned upside down.",
+       "m": "M1"
+      },
+      {
+       "w": "This gives $(-1, -1)$, $(-4, -1)$, $(-4, -3)$",
+       "r": "Use $(x, y) \\to (-x, -y)$.",
+       "m": "A1"
+      },
+      {
+       "w": "Then translate $5$ units right",
+       "r": "Compare $(-1, -1)$ with $(4, -1)$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "Rotate $180^\\circ$ about the origin, then translate $5$ units right"
+    },
+    {
+     "label": "b",
+     "marks": 1,
+     "text": "Are the two triangles congruent? Give a reason.",
+     "sol": [
+      {
+       "w": "Yes, one is the image of the other after rigid motions",
+       "r": "Rotations and translations keep size and shape.",
+       "m": "R1"
+      }
+     ],
+     "ans": "Yes"
+    },
+    {
+     "label": "c",
+     "marks": 2,
+     "text": "The same two moves are applied to the point $(2, 2)$. Where does it end up?",
+     "sol": [
+      {
+       "w": "$(2, 2) \\to (-2, -2)$",
+       "r": "Rotate first.",
+       "m": "M1"
+      },
+      {
+       "w": "$(3, -2)$",
+       "r": "Add $5$ to the $x$-coordinate.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$(3, -2)$"
+    }
+   ],
+   "marks": 6,
    "pages": [
     1,
-    4,
+    2,
+    4
+   ],
+   "calc": false
+  },
+  {
+   "id": "e2-b-s-f9",
+   "type": "frq",
+   "level": "Multistage",
+   "title": "A garden plan",
+   "stem": "On a plan, a garden is a right triangle with sides $3$ cm, $4$ cm and $5$ cm. In the real garden, the shortest side is $12$ m.\n\n[[geo auto 320 190 | poly 0,0 4,0 0,3 | rt 0,0 4,0 0,3 | side 4,0 0,0 4 cm | side 0,0 0,3 3 cm | side 0,3 4,0 5 cm | name 2,-1.6 plan | poly 7,0 15,0 7,6 | rt 7,0 15,0 7,6 | side 7,0 7,6 12 m | name 11,-1.6 garden]]",
+   "parts": [
+    {
+     "label": "a",
+     "marks": 2,
+     "text": "Find the lengths of the other two sides of the garden.",
+     "sol": [
+      {
+       "w": "$\\dfrac{12 \\text{ m}}{3 \\text{ cm}} = 4$ m for each cm",
+       "r": "Compare the matching shortest sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$16$ m and $20$ m",
+       "r": "Multiply $4$ and $5$ by $4$.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$16$ m and $20$ m"
+    },
+    {
+     "label": "b",
+     "marks": 2,
+     "text": "A fence around the garden costs $150$ baht per meter. Find the cost.",
+     "sol": [
+      {
+       "w": "$12 + 16 + 20 = 48$ m",
+       "r": "Add the three sides.",
+       "m": "M1"
+      },
+      {
+       "w": "$48 \\times 150 = 7200$ baht",
+       "r": "Multiply by the cost per meter.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$7200$ baht"
+    },
+    {
+     "label": "c",
+     "marks": 3,
+     "text": "One bag of grass seed covers $20$ m². How many bags are needed for the whole garden?",
+     "sol": [
+      {
+       "w": "$\\dfrac12 \\times 12 \\times 16 = 96$ m²",
+       "r": "Use the two sides that meet at the right angle.",
+       "m": "M1"
+      },
+      {
+       "w": "$96 \\div 20 = 4.8$",
+       "r": "Divide by the area that one bag covers.",
+       "m": "A1"
+      },
+      {
+       "w": "$5$ bags",
+       "r": "Round up, because $4$ bags are not enough.",
+       "m": "A1"
+      }
+     ],
+     "ans": "$5$ bags"
+    }
+   ],
+   "marks": 7,
+   "pages": [
+    5,
+    6,
     7
    ],
    "calc": false

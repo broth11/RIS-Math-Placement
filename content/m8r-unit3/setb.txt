@@ -1,0 +1,140 @@
+@@mcq 1 | Find the matches
+The two lines are parallel and $\angle 1 = 110^\circ$. Which other angles also measure $110^\circ$?
+
+[[geo auto 260 190 | seg 0,0 10,0 | seg 0,4 10,4 | seg 2.09,-2.5 5.366,6.5 | para 8,0 10,0 | para 8,4 10,4 | name 3.6,4.8 1 | name 5.5,4.8 2 | name 3.3,3.2 3 | name 5.2,3.2 4 | name 2.1,0.8 5 | name 4,0.8 6 | name 1.8,-0.8 7 | name 3.7,-0.8 8]]
+
+* $\angle 4$, $\angle 5$ and $\angle 8$ :: $\angle 4$ is vertical to $\angle 1$, $\angle 5$ corresponds to $\angle 1$, and $\angle 8$ is vertical to $\angle 5$.
+- $\angle 2$, $\angle 3$ and $\angle 6$ :: These are the $70^\circ$ angles.
+- $\angle 5$ only :: Vertical angles of $\angle 1$ and $\angle 5$ are also equal to them.
+- $\angle 4$, $\angle 6$ and $\angle 7$ :: $\angle 6$ and $\angle 7$ each measure $70^\circ$.
+>> $\angle 4 = \angle 1$ and $\angle 5 = \angle 1$ || Use vertical angles and corresponding angles.
+>> $\angle 8 = \angle 5$ || Use vertical angles again.
+?? 180-110==70
+@@mcq 2 | Exterior angle
+An exterior angle of a triangle measures $130^\circ$. One of the two interior angles not next to it is $55^\circ$. The other one is
+* $75^\circ$ :: The exterior angle equals the sum of the two interior angles: $130 - 55 = 75$.
+- $50^\circ$ :: That is the interior angle next to the exterior angle.
+- $125^\circ$ :: That is $180 - 55$.
+- $185^\circ$ :: Subtract $55$ from the exterior angle. Do not add it.
+>> [[geo auto | poly 0,0 8,0 5.482,7.826 | seg 8,0 11.5,0 | ang 8,0 11.5,0 5.482,7.826 130° | ang 0,0 5.482,7.826 8,0 55° | ang 5.482,7.826 8,0 0,0 ?]]
+>> $130^\circ - 55^\circ = 75^\circ$ || An exterior angle equals the sum of the two interior angles away from it.
+?? 130-55==75
+@@mcq 3 | Count the sides
+The interior angles of a polygon add to $900^\circ$. The number of sides is
+* $7$ :: $(7 - 2) \cdot 180 = 900$.
+- $5$ :: That is $900 \div 180$. Add $2$ to it.
+- $3$ :: Add $2$ to $5$. Do not subtract it.
+- $9$ :: A nine-sided polygon has an angle sum of $1260^\circ$.
+>> $(n - 2) \cdot 180 = 900$ || Set the angle sum rule equal to $900$.
+>> $n - 2 = 5$, so $n = 7$ || Divide by $180$, then add $2$.
+?? (7-2)*180==900
+@@mcq 4 | Two right triangles
+Two right triangles each have an angle of $35^\circ$. Which statement is true?
+* They are similar, because two pairs of angles are equal :: The angles are $90^\circ$ and $35^\circ$ in both.
+- They are congruent, because their angles are equal :: Equal angles do not fix the size.
+- They are similar only if their sides are equal :: Similar triangles can have different sizes.
+- There is not enough information to tell :: Two pairs of equal angles are enough.
+>> Both have angles $90^\circ$, $35^\circ$ and $55^\circ$ || Find the third angle of each triangle.
+>> Equal angles give similar triangles || Say what equal angles tell you.
+?? 180-90-35==55
+@@frq 1 | On-level | A road across two streets
+A straight road crosses two parallel streets. The two angles shown are on the same side of the road.
+
+[[geo auto 300 200 | seg 0,0 10,0 | seg 0,4 10,4 | seg 7.91,-2.5 4.634,6.5 | para 2,0 3,0 | para 2,4 3,4 | ang 7,0 10,0 5.544,4 (x + 40)° | ang 5.544,4 7,0 10,4 x°]]
+
+(a) [3] Find the two angles.
+>> $x + (x + 40) = 180$ || Same-side interior angles add to $180^\circ$. || M1
+>> $2x = 140$, so $x = 70$ || Subtract $40$, then divide by $2$. || A1
+>> $70^\circ$ and $110^\circ$ || Add $40$ to get the other angle. || A1
+= $70^\circ$ and $110^\circ$
+?? 70+110==180
+(b) [1] What angle does the road make with the upper street, on the other side of the road from the $x^\circ$ angle and between the two streets?
+>> $180^\circ - 70^\circ = 110^\circ$ || The two angles make a straight line along the street. || A1
+= $110^\circ$
+?? 180-70==110
+@@frq 2 | On-level | A roof frame
+A roof frame is an isosceles triangle. The angle at the top is $110^\circ$.
+
+[[geo auto 320 150 | poly 0,0 10,0 5,3.501 | tick 0,0 5,3.501 1 | tick 5,3.501 10,0 1 | seg 10,0 13,0 | ang 5,3.501 0,0 10,0 110° | ang 0,0 5,3.501 10,0 x° | ang 10,0 0,0 5,3.501 x°]]
+
+(a) [2] Find the size of each angle $x$.
+>> $2x + 110 = 180$ || The two base angles are equal and the three angles add to $180^\circ$. || M1
+>> $x = 35$ || Subtract $110$, then divide by $2$. || A1
+= $35^\circ$
+?? 2*35+110==180
+(b) [2] A beam continues the base past one corner. Find the angle between the roof and the beam.
+>> $180^\circ - 35^\circ$ || The angle makes a straight line with the base angle. || M1
+>> $145^\circ$ || Work out the difference. || A1
+= $145^\circ$
+?? 180-35==145 and 110+35==145
+@@frq 3 | On-level | A garden bed
+A garden bed is a pentagon. Two of its angles are right angles and the other three are equal.
+
+[[geo auto 220 210 | poly 0,0 6,0 6,4 3,5.732 0,4 | rt 0,0 6,0 0,4 | rt 6,0 6,4 0,0]]
+
+(a) [2] Find the sum of the interior angles of a pentagon.
+>> $(5 - 2) \cdot 180^\circ$ || Use $(n - 2) \cdot 180^\circ$ with $n = 5$. || M1
+>> $540^\circ$ || Work out the product. || A1
+= $540^\circ$
+?? (5-2)*180==540
+(b) [2] Find the size of each of the three equal angles.
+>> $540 - 2 \cdot 90 = 360$ || Take the two right angles from the sum. || M1
+>> $360 \div 3 = 120^\circ$ || Share the rest equally. || A1
+= $120^\circ$
+?? R(540-180,3)==120
+@@frq 4 | On-level | Width of a river
+To find the width $TA$ of a river, Mia stands at $A$ opposite a tree $T$. She marks $B$ and $C$ along the bank, then walks away from the river to $D$, so that $T$, $B$ and $D$ are in a straight line.
+
+[[geo auto 320 260 | poly 0,30 0,0 20,0 | poly 20,0 28,0 28,-12 | rt 0,0 20,0 0,30 | rt 28,0 20,0 28,-12 | tag 0,30 nw T | tag 0,0 sw A | tag 20,0 ne B | tag 28,0 ne C | tag 28,-12 se D | side 20,0 0,0 20 m | side 28,0 20,0 8 m | side 28,0 28,-12 12 m]]
+
+(a) [2] Explain why triangles $TAB$ and $DCB$ are similar.
+>> The angles at $B$ are vertical angles, so they are equal || Name the first pair of equal angles. || M1
+>> Both triangles have a right angle, so two pairs of angles are equal || Name the second pair and conclude. || R1
+= They have two pairs of equal angles
+?? R(30,20)==R(12,8)
+(b) [2] Find the width of the river.
+>> $\dfrac{TA}{12} = \dfrac{20}{8}$ || Matching sides of similar triangles are in proportion. || M1
+>> $TA = 30$ m || Multiply both sides by $12$. || A1
+= $30$ m
+?? 12*R(20,8)==30
+@@frq 1,2 | Multistage | A line across a triangle
+In triangle $ABC$, $DE$ is parallel to $BC$, $\angle A = 50^\circ$ and $\angle ADE = 60^\circ$.
+
+[[geo auto 260 250 | poly 0,0 10,0 6.133,10.623 | seg 3.373,5.843 7.873,5.843 | tag 0,0 sw B | tag 10,0 se C | tag 6.133,10.623 n A | tag 3.373,5.843 w D | tag 7.873,5.843 e E | ang 6.133,10.623 0,0 10,0 50° | ang 3.373,5.843 7.873,5.843 6.133,10.623 60°]]
+
+(a) [2] Find $\angle ABC$.
+>> $\angle ABC$ and $\angle ADE$ are corresponding angles || Use $AB$ as the transversal. || M1
+>> $60^\circ$ || Corresponding angles of parallel lines are equal. || A1
+= $60^\circ$
+?? 60==60
+(b) [2] Find $\angle ACB$.
+>> $\angle ACB = 180 - 50 - 60$ || The angles of triangle $ABC$ add to $180^\circ$. || M1
+>> $70^\circ$ || Work out the difference. || A1
+= $70^\circ$
+?? 180-50-60==70
+(c) [2] Find $\angle DEC$.
+>> $\angle DEC + \angle ACB = 180^\circ$ || These are same-side interior angles with transversal $AC$. || M1
+>> $\angle DEC = 110^\circ$ || Subtract $70^\circ$ from $180^\circ$. || A1
+= $110^\circ$
+?? 180-70==110
+@@frq 2,4 | Multistage | A ramp and its post
+A ramp rises $1.5$ m over a horizontal distance of $6$ m. It makes an angle of $14^\circ$ with the ground. A vertical post holds it up, $2$ m from the low end.
+
+[[geo auto 340 190 | poly 0,0 6,0 6,1.5 | seg 2,0 2,0.5 | rt 6,0 0,0 6,1.5 | rt 2,0 6,0 2,0.5 | ang 0,0 6,1.5 6,0 14° | side 6,0 0,0 6 m | side 6,1.5 6,0 1.5 m | tag 2,0.5 n h | tag 0,0 sw A]]
+
+(a) [2] Find the angle between the ramp and the vertical end of the ramp.
+>> $180 - 90 - 14$ || The angles of the large triangle add to $180^\circ$. || M1
+>> $76^\circ$ || Work out the difference. || A1
+= $76^\circ$
+?? 180-90-14==76
+(b) [2] Explain why the small triangle made by the post is similar to the large triangle.
+>> Both triangles share the $14^\circ$ angle at $A$ || Name the first pair of equal angles. || M1
+>> Both have a right angle, so two pairs of angles are equal || Name the second pair and conclude. || R1
+= They have two pairs of equal angles
+?? R(1,2)/2==R(3,2)/6
+(c) [3] Find the height of the post.
+>> $\dfrac{h}{1.5} = \dfrac{2}{6}$ || Matching sides of similar triangles are in proportion. || M1
+>> $h = 1.5 \times \dfrac13$ || Multiply both sides by $1.5$. || M1
+>> $h = 0.5$ m || Work out the product. || A1
+= $0.5$ m
+?? R(3,2)*R(2,6)==R(1,2)
