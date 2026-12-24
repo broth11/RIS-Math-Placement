@@ -1,77 +1,109 @@
 @@mcq 1 | Which table
 Which table shows $y$ varying inversely with $x$?
 * $x$: $2, 3, 6$ and $y$: $12, 8, 4$ :: Each product $xy$ is $24$.
-- $x$: $2, 3, 6$ and $y$: $6, 9, 18$ :: Here $y = 3x$, which is direct variation.
-- $x$: $2, 3, 6$ and $y$: $12, 11, 8$ :: The products are $24$, $33$ and $48$.
-- $x$: $2, 3, 6$ and $y$: $4, 9, 36$ :: Here $y = x^2$.
+- $x$: $2, 3, 6$ and $y$: $6, 9, 18$ :: Here $y = 3x$, which is direct variation. ::: The quotient is constant there, so that is direct variation.
+- $x$: $2, 3, 6$ and $y$: $12, 11, 8$ :: The products are $24$, $33$ and $48$. ::: The products change from column to column.
+- $x$: $2, 3, 6$ and $y$: $4, 9, 36$ :: Here $y = x^2$. ::: There the outputs are the squares of the inputs.
+~plan Inverse variation means that each column has the same product.
 >> $2 \cdot 12 = 3 \cdot 8 = 6 \cdot 4 = 24$ || Inverse variation has a constant product.
+~rule Inverse variation | the product is $24$ every time
+~check Doubling $x$ from $3$ to $6$ halves $y$ from $8$ to $4$.
 ?? 2*12==3*8==6*4
 @@mcq 2 | Match the asymptotes
 Which function has asymptotes $x = -2$ and $y = 1$?
 * $y = \dfrac{1}{x + 2} + 1$ :: The denominator is zero at $x = -2$ and the graph is raised by $1$.
-- $y = \dfrac{1}{x - 2} + 1$ :: Its vertical asymptote is $x = 2$.
-- $y = \dfrac{1}{x + 1} - 2$ :: The two numbers are swapped.
-- $y = \dfrac{1}{x + 2} - 1$ :: Its horizontal asymptote is $y = -1$.
+- $y = \dfrac{1}{x - 2} + 1$ :: Its vertical asymptote is $x = 2$. ::: The denominator there is zero at $x = 2$.
+- $y = \dfrac{1}{x + 1} - 2$ :: The two numbers are swapped. ::: That one has asymptotes $x = -1$ and $y = -2$.
+- $y = \dfrac{1}{x + 2} - 1$ :: Its horizontal asymptote is $y = -1$. ::: That graph is lowered, so its horizontal line is at $-1$.
+~plan Match the denominator to the vertical line and the added number to the horizontal one.
 >> [[plot -8 4 -5 7 | grid | rat 1,-2,1]] || The dashed lines are the asymptotes.
+>> $x + 2 = 0$ and $y = 1$ || Read each line from the equation.
+~rule Reciprocal function | $h = -2$ and $k = 1$
+~check Far to the right the output creeps down toward $1$.
 ?? -2+2==0
 @@mcq 3 | A point on the inverse
 The point $(2, 7)$ is on the graph of $f$. Which point is on the graph of $f^{-1}$?
 * $(7, 2)$ :: An inverse swaps the inputs and outputs.
-- $(-2, -7)$ :: That changes both signs.
-- $(2, \frac17)$ :: That takes a reciprocal.
-- $(-7, 2)$ :: Only the order swaps.
+- $(-2, -7)$ :: That changes both signs. ::: Negating both numbers reflects through the origin, which is not the inverse.
+- $(2, \frac17)$ :: That takes a reciprocal. ::: A reciprocal changes a value without swapping the roles.
+- $(-7, 2)$ :: Only the order swaps. ::: Only the order swaps, with no change of sign.
+~plan The inverse swaps the two numbers in each point.
 >> [[plot -1 9 -1 9 | grid | dash 1,0 | pt 2,7 w (2, 7) | pt 7,2 s (7, 2)]] || The two points mirror each other in y = x.
 >> $f(2) = 7$ means $f^{-1}(7) = 2$ || Swap the coordinates.
+~rule Inverse points | $(2, 7)$ becomes $(7, 2)$
+~check The midpoint of the two points, $(4.5, 4.5)$, sits on the mirror line.
 ?? tuple(reversed((2,7)))==(7,2)
 @@mcq 4 | Undefined values
 Which values of $x$ make $\dfrac{x + 1}{x^2 - 4x}$ undefined?
 * $0$ and $4$ :: $x^2 - 4x = x(x - 4)$.
-- $4$ only :: The factor $x$ also gives zero.
-- $-1$ :: That makes the numerator zero, which is allowed.
-- $2$ and $-2$ :: That is for $x^2 - 4$.
+- $4$ only :: The factor $x$ also gives zero. ::: Dividing by $x$ first lost the value $0$.
+- $-1$ :: That makes the numerator zero, which is allowed. ::: A zero numerator is fine, because the fraction is then zero.
+- $2$ and $-2$ :: That is for $x^2 - 4$. ::: Factored the bottom as if it were $x^2 - 4$.
+~plan Only a zero denominator makes a fraction undefined.
 >> $x(x - 4) = 0$ || Set the denominator equal to zero.
+~rule Zero product property | $x = 0$ or $x - 4 = 0$
+~rule Excluded values | both values are barred
+~check The bottom at $x = 4$ is $16 - 16$.
 ?? 0**2-4*0==0 and 4**2-4*4==0
 @@mcq 5 | Divide
 $\dfrac{x^2}{x + 2} \div \dfrac{x}{x + 2}$ equals
 * $x$ :: The factors $x + 2$ cancel and one $x$ cancels.
-- $\dfrac{x^3}{(x + 2)^2}$ :: That multiplies without taking the reciprocal.
-- $\dfrac1x$ :: The reciprocal is used the wrong way round.
-- $x^2$ :: One factor of $x$ cancels.
+- $\dfrac{x^3}{(x + 2)^2}$ :: That multiplies without taking the reciprocal. ::: Multiplied the two fractions as they stand.
+- $\dfrac1x$ :: The reciprocal is used the wrong way round. ::: Flipped the first fraction instead of the second.
+- $x^2$ :: One factor of $x$ cancels. ::: Cancelled $x + 2$ but left both copies of $x$.
+~plan Multiply by the reciprocal and cancel.
 >> $\dfrac{x^2}{x + 2} \cdot \dfrac{x + 2}{x} = x$ || Multiply by the reciprocal and cancel.
+~rule Dividing fractions | the divisor is $\dfrac{x}{x + 2}$
+~check At $x = 3$ the division is $\dfrac95 \div \dfrac35$, which is $3$.
 ?? simplify(x**2/(x+2)/(x/(x+2))-x)==0
 @@mcq 6 | The remainder
 The remainder when $x^2 + 3x + 5$ is divided by $x + 1$ is
 * $3$ :: $(x + 1)(x + 2) = x^2 + 3x + 2$, and $5 - 2 = 3$.
-- $5$ :: The constant in the product must be taken off.
-- $2$ :: That is the constant in $(x + 1)(x + 2)$.
-- $9$ :: Put $x = -1$, not $x = 1$.
+- $5$ :: The constant in the product must be taken off. ::: The $5$ still contains the $2$ that the factors use up.
+- $2$ :: That is the constant in $(x + 1)(x + 2)$. ::: That is the part of $5$ already used, not what is left.
+- $9$ :: Put $x = -1$, not $x = 1$. ::: Substituted $1$, but the divisor is zero at $-1$.
+~plan The remainder is the value of the polynomial where $x + 1$ is zero.
 >> $x^2 + 3x + 5 = (x + 1)(x + 2) + 3$ || Divide and collect what is left over.
+~rule Remainder theorem | the value at $x = -1$ is $1 - 3 + 5$
+~check Both methods agree on a remainder of $3$.
 ?? expand((x+1)*(x+2)+3-(x**2+3*x+5))==0
 @@mcq 7 | Common denominator
 The least common denominator of $\dfrac{1}{6x}$ and $\dfrac{1}{4x^2}$ is
 * $12x^2$ :: It is the smallest multiple of both $6x$ and $4x^2$.
-- $24x^3$ :: It works but is not the least.
-- $2x$ :: That is the greatest common factor.
-- $10x^3$ :: Do not add the numbers.
+- $24x^3$ :: It works but is not the least. ::: Multiplying the two denominators works but is larger than needed.
+- $2x$ :: That is the greatest common factor. ::: That is a shared factor, not a shared multiple.
+- $10x^3$ :: Do not add the numbers. ::: Added the coefficients and the exponents.
+~plan Take the smallest multiple of the numbers and the highest power of $x$.
 >> LCM of $6$ and $4$ is $12$, and the highest power is $x^2$ || Treat numbers and powers separately.
+~rule Least common denominator | both $6x$ and $4x^2$ divide $12x^2$
+~check The result is $2x$ times $6x$, and also $3$ times $4x^2$.
 ?? lcm(6,4)==12
 @@mcq 8 | Check the answer
 How many solutions does $\dfrac{x}{x - 3} = \dfrac{3}{x - 3}$ have?
 * none :: The only candidate, $x = 3$, makes the denominators zero.
-- one, $x = 3$ :: $x = 3$ is not allowed.
-- one, $x = 0$ :: The left side is $0$ and the right side is $-1$.
-- every number :: Test $x = 4$: $4 \ne 3$.
+- one, $x = 3$ :: $x = 3$ is not allowed. ::: That value makes both denominators zero.
+- one, $x = 0$ :: The left side is $0$ and the right side is $-1$. ::: The two sides are $0$ and $-1$ there.
+- every number :: Test $x = 4$: $4 \ne 3$. ::: The sides are $4$ and $3$ at $x = 4$.
+~plan Solve, then test the candidate in the denominators.
 >> $x = 3$ after multiplying by $x - 3$ || Solve, then check the denominators.
+~rule Excluded values | $x - 3$ is $0$ at $x = 3$
+~check With equal denominators the tops must match, and that happens only at the barred value.
 ?? R(4,4-3)!=R(3,4-3)
 @@frq 1 | On-level | Buying rice
 The cost $y$ baht of rice varies directly with the mass $x$ kg. $5$ kg costs $175$ baht.
 (a) [2] Write the equation.
+~plan The cost of each kilogram is the constant of variation.
 >> $k = \dfrac{175}{5} = 35$ || Divide the cost by the mass. || M1
+~rule Direct variation | cost divided by mass stays the same
 >> $y = 35x$ || Put $k$ into $y = kx$. || A1
+~check Five kilograms at $35$ baht each make $175$ baht.
 = $y = 35x$
 ?? R(175,5)==35
 (b) [1] Find the cost of $12$ kg.
+~plan Substitute the mass into the equation.
 >> $y = 35 \cdot 12 = 420$ baht || Substitute $x = 12$. || A1
+~skip rule: substitution
+~check Ten kilograms cost $350$ baht, and two more cost $70$ baht.
 = $420$ baht
 ?? 35*12==420
 @@frq 2 | On-level | Read the graph
@@ -80,12 +112,18 @@ The graph has the form $y = \dfrac{1}{x - h} + k$.
 [[plot -4 8 -5 7 | grid | rat 1,2,1 | pt 3,2 ne (3, 2)]]
 
 (a) [2] Give the two asymptotes.
+~plan The asymptotes are the two lines that the branches approach.
 >> $x = 2$ || The graph never crosses this vertical line. || A1
 >> $y = 1$ || The graph levels off toward this height. || A1
+~rule Reciprocal function | these are $x = h$ and $y = k$
+~check The two branches sit on opposite sides of both lines.
 = $x = 2$ and $y = 1$
 ?? R(1,1)+1==2
 (b) [1] Write the equation.
+~plan The two asymptotes give the two shifts, and a point confirms them.
 >> $y = \dfrac{1}{x - 2} + 1$ || Put $h = 2$ and $k = 1$. Check with $(3, 2)$. || A1
+~rule Shifting a graph | $\dfrac1x$ is moved $2$ right and $1$ up
+~check The marked point works, because $\dfrac11 + 1$ is $2$.
 = $y = \dfrac{1}{x - 2} + 1$
 ?? R(1,3-2)+1==2
 @@frq 3 | On-level | Undo a square
@@ -94,31 +132,47 @@ Let $f(x) = x^2 + 3$ for $x \ge 0$.
 [[plot 0 8 0 10 | fn x^2+3 ; 0 2.65 | pt 0,3 e (0, 3)]]
 
 (a) [3] Find $f^{-1}(x)$ and state its domain.
+~plan Swap $x$ and $y$, solve, and use the restriction to choose the root.
 >> $x = y^2 + 3$ || Swap $x$ and $y$. || M1
+~rule Inverse points | $(0, 3)$ on $f$ becomes $(3, 0)$
 >> $f^{-1}(x) = \sqrt{x - 3}$ || Subtract $3$ and take the positive square root, since $y \ge 0$. || A1
 >> Domain $x \ge 3$ || The domain of the inverse is the range of $f$. || A1
+~rule Even root domain | the radicand is $x - 3$
+~check For example $f(2) = 7$, and the root of $7 - 3$ is $2$.
 = $\sqrt{x - 3}$, $x \ge 3$
 ?? simplify(sqrt(7-3)**2+3-7)==0
 @@frq 4 | On-level | Factor both
 (a) [3] Simplify $\dfrac{2x^2 - 8x}{x^2 - 16}$ and state the excluded values.
+~plan Factor completely, then cancel the shared factor.
 >> $\dfrac{2x(x - 4)}{(x - 4)(x + 4)}$ || Factor the top and the bottom. || M1
+~rule Greatest common factor | $2x^2 - 8x = 2x(x - 4)$
 >> $\dfrac{2x}{x + 4}$ || Cancel the common factor. || A1
 >> $x \ne 4$ and $x \ne -4$ || Use the zeros of the original denominator. || A1
+~rule Excluded values | $x^2 - 16$ must not be $0$
+~check Trying $x = 6$, the fraction $\dfrac{24}{20}$ agrees with $\dfrac{12}{10}$.
 = $\dfrac{2x}{x + 4}$, $x \ne \pm 4$
 ?? simplify((2*x**2-8*x)/(x**2-16)-2*x/(x+4))==0
 @@frq 5 | On-level | Multiply fractions
 (a) [3] Simplify $\dfrac{x^2 - 4}{x} \cdot \dfrac{3x^2}{x + 2}$.
+~plan Factor first, so that the shared factors can be removed before multiplying out.
 >> $\dfrac{(x - 2)(x + 2)}{x} \cdot \dfrac{3x^2}{x + 2}$ || Factor the difference of squares. || M1
+~rule Difference of squares | $x^2 - 4 = x^2 - 2^2$
 >> $\dfrac{3x^2 (x - 2)(x + 2)}{x(x + 2)}$ || Multiply the tops and the bottoms. || M1
+~rule Multiplying fractions | the two tops go together, and so do the two bottoms
 >> $3x(x - 2)$ || Cancel the common factors. || A1
+~rule Cancelling a common factor | $x(x + 2)$ divides out
+~check At $x = 3$ the product $\dfrac53 \cdot \dfrac{27}{5}$ and the answer are both $9$.
 = $3x(x - 2)$
 ?? simplify((x**2-4)/x*3*x**2/(x+2)-3*x*(x-2))==0
 @@frq 6 | On-level | No remainder
 $x^2 + 4x + k$ is divided by $x + 1$.
 (a) [3] Find the value of $k$ that leaves no remainder.
+~plan Divide as usual and carry $k$ along into the remainder.
 >> $x^2 + 4x + k = x(x + 1) + 3x + k$ || Divide the first term by $x$ and subtract. || M1
 >> $3x + k = 3(x + 1) + (k - 3)$ || Repeat with the new first term. || M1
 >> $k = 3$ || Set the remainder $k - 3$ equal to zero. || A1
+~rule Factor theorem | $x + 1$ is a factor exactly when $-1$ is a zero
+~check With $x = -1$ the expression is $1 - 4 + 3$, which vanishes.
 = $k = 3$
 ?? expand((x+1)*(x+3)-(x**2+4*x+3))==0
 @@frq 7 | On-level | Perimeter
@@ -127,16 +181,23 @@ A rectangle has sides $\dfrac{4}{x}$ m and $\dfrac{3}{x + 2}$ m.
 [[geo auto 300 160 | poly 0,0 9,0 9,4 0,4 | side 9,0 0,0 4 ÷ x | side 9,4 9,0 3 ÷ (x + 2)]]
 
 (a) [3] Write its perimeter as a single fraction.
+~plan The perimeter is twice the sum of the two sides, so add the fractions first.
 >> $2\left(\dfrac{4}{x} + \dfrac{3}{x + 2}\right)$ || Double the sum of the two sides. || M1
+~rule Perimeter of a rectangle | $l = \dfrac4x$ and $w = \dfrac{3}{x + 2}$
 >> $2 \cdot \dfrac{4(x + 2) + 3x}{x(x + 2)}$ || Write both over the common denominator. || M1
+~rule Adding fractions | the common denominator is $x(x + 2)$
 >> $\dfrac{14x + 16}{x(x + 2)}$ || Collect like terms and multiply by $2$. || A1
+~check At $x = 1$ the sides are $4$ m and $1$ m, so the perimeter is $10$ m.
 = $\dfrac{14x + 16}{x(x + 2)}$
 ?? simplify(2*(4/x+3/(x+2))-(14*x+16)/(x*(x+2)))==0
 @@frq 8 | On-level | Clear the fractions
 (a) [3] Solve $\dfrac1x + \dfrac14 = \dfrac{5}{2x}$.
+~plan Multiply every term by the common denominator to clear the fractions.
 >> Multiply every term by $4x$ || Use the least common denominator. || M1
+~rule Least common denominator | $x$, $4$ and $2x$ all divide $4x$
 >> $4 + x = 10$ || Simplify each term. || M1
 >> $x = 6$, which is not excluded || Subtract $4$ and check. || A1
+~check At $x = 6$ both sides come to $\dfrac{5}{12}$.
 = $x = 6$
 ?? R(1,6)+R(1,4)==R(5,12)
 @@frq 1,2 | Multistage | A road trip
@@ -145,18 +206,27 @@ A town is $240$ km away. The travel time is $t$ hours at a speed of $s$ km/h.
 [[plot 0 130 0 12 | fn 240/x ; 22 125 | xl speed s (km/h) | yl time t (h)]]
 
 (a) [2] Write $t$ in terms of $s$ and find the time at $60$ km/h.
+~plan Time is distance divided by speed, and the distance is fixed.
 >> $t = \dfrac{240}{s}$ || Time is distance divided by speed. || M1
+~rule Speed | rearranged, time is distance over speed
 >> $4$ hours || Put $s = 60$ into the equation. || A1
+~check Four hours at $60$ km/h cover $240$ km.
 = $t = \dfrac{240}{s}$, $4$ hours
 ?? R(240,60)==4
 (b) [2] What speed gets there in $3$ hours?
->> $3 = \dfrac{240}{s}$ || Put $t = 3$ into the equation. || M1
->> $80$ km/h || Multiply by $s$ and divide by $3$. || A1
+~plan Put the wanted time in and solve for the speed.
+>> $3s = 240$ || Put $t = 3$ into the equation and multiply by $s$. || M1
+>> $80$ km/h || Divide both sides by $3$. || A1
+~skip rule: solving a one step equation
+~check Driving faster than $60$ km/h saves time, as $80$ km/h does.
 = $80$ km/h
 ?? R(240,80)==3
 (c) [2] Can the travel time ever be $0$ hours? Explain.
+~plan The fraction could be zero only if its top were zero.
 >> $\dfrac{240}{s}$ is never zero, because the top is not zero || Look at the fraction. || M1
+~rule Zero of a fraction | the numerator is the fixed $240$
 >> No, the graph only gets close to $t = 0$ || State the conclusion. || R1
+~check Even at $2400$ km/h the trip would still take a tenth of an hour.
 = No
 ?? R(240,1000000)>0
 @@frq 7,8 | Multistage | Two printers
@@ -165,17 +235,26 @@ Printer A prints a report in $10$ minutes. With printer B as well, it takes $6$ 
 [[geo auto 300 150 | poly 0,0 4,0 4,3 0,3 | name 2,1.5 A | poly 7,0 11,0 11,3 7,3 | name 9,1.5 B]]
 
 (a) [2] Write an equation for the time $b$ that printer B takes alone.
+~plan Work with the part of the report done each minute.
 >> $\dfrac{1}{10} + \dfrac1b$ || Add the parts of the report done each minute. || M1
 >> $\dfrac{1}{10} + \dfrac1b = \dfrac16$ || Set it equal to the joint rate. || A1
+~skip rule: adding two rates of work
+~check Each fraction is a share of one report per minute.
 = $\dfrac{1}{10} + \dfrac1b = \dfrac16$
 ?? R(1,10)+R(1,15)==R(1,6)
 (b) [2] Find $b$.
+~plan Subtract the rate of printer A from the joint rate to leave the rate of B.
 >> $\dfrac1b = \dfrac16 - \dfrac{1}{10} = \dfrac{1}{15}$ || Subtract over the denominator $30$. || M1
+~rule Adding fractions | $\dfrac{5}{30} - \dfrac{3}{30} = \dfrac{2}{30}$
 >> $b = 15$ minutes || Take the reciprocal. || A1
+~check Printer B alone is slower than A alone, yet together they beat either.
 = $15$ minutes
 ?? R(1,6)-R(1,10)==R(1,15)
 (c) [2] When they work together, what fraction of the report does printer A print?
+~plan The share of printer A is its rate multiplied by the minutes it works.
 >> $\dfrac{1}{10} \cdot 6$ || Multiply its rate by the time worked. || M1
 >> $\dfrac35$ || Simplify the fraction. || A1
+~skip rule: rate multiplied by time
+~check Printer B then prints $\dfrac{6}{15}$, which is the remaining $\dfrac25$.
 = $\dfrac35$
 ?? R(6,10)==R(3,5)

@@ -160,6 +160,7 @@ Cross multiplication | if $\dfrac ab = \dfrac cd$, then $ad = bc$ | Multiply bot
 Factoring a trinomial | $x^2 + (p + q)x + pq = (x + p)(x + q)$ | Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.
 
 # Polynomials
+Remainder theorem | dividing $p(x)$ by $x - r$ leaves the remainder $p(r)$ | $p(x)$ equals $x - r$ times the quotient, plus the remainder, and at $x = r$ the first part is $0$.
 Standard form | terms in order from the greatest power to the least | Adding in a different order does not change the value, and this order puts the leading term first.
 Degree of a product | degrees add: $x^m \cdot x^n = x^{m+n}$ | The highest power of the product comes from multiplying the highest power of each factor.
 Leading term | for large $|x|$, a polynomial behaves like its leading term | At $x = 100$, $x^3$ is $1\,000\,000$ while $5x^2$ is only $50\,000$. The gap keeps growing.

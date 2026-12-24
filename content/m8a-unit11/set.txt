@@ -1,132 +1,193 @@
 @@mcq 1 | Direct variation
 $y$ varies directly with $x$, and $y = 18$ when $x = 6$. The equation is
 * $y = 3x$ :: $k = \dfrac{18}{6} = 3$.
-- $y = \dfrac{108}{x}$ :: That is inverse variation.
-- $y = x + 12$ :: Direct variation has the form $y = kx$.
-- $y = \dfrac13 x$ :: $k$ is $y$ divided by $x$.
+- $y = \dfrac{108}{x}$ :: That is inverse variation. ::: Multiplied the pair, which is how inverse variation works.
+- $y = x + 12$ :: Direct variation has the form $y = kx$. ::: Adding $12$ fits this pair only and is not a multiplication.
+- $y = \dfrac13 x$ :: $k$ is $y$ divided by $x$. ::: Divided $x$ by $y$ instead of $y$ by $x$.
+~plan Find the quotient that stays constant.
 >> $k = \dfrac{y}{x} = \dfrac{18}{6} = 3$ || Divide $y$ by $x$ to find the constant.
+~rule Direct variation | the quotient is $\dfrac{18}{6}$
+~check Three times $6$ makes $18$.
 ?? R(18,6)==3
 @@mcq 2 | Asymptotes
 The asymptotes of $y = \dfrac{1}{x - 3} + 2$ are
 * $x = 3$ and $y = 2$ :: The denominator is zero at $x = 3$ and the graph levels off at $2$.
-- $x = -3$ and $y = 2$ :: Solve $x - 3 = 0$.
-- $x = 2$ and $y = 3$ :: The two numbers are swapped.
-- $x = 3$ and $y = 0$ :: The $+2$ moves the graph up.
+- $x = -3$ and $y = 2$ :: Solve $x - 3 = 0$. ::: Took the sign inside the denominator at face value.
+- $x = 2$ and $y = 3$ :: The two numbers are swapped. ::: Gave the outside number to the vertical line.
+- $x = 3$ and $y = 0$ :: The $+2$ moves the graph up. ::: Left out the upward shift of $2$.
+~plan The denominator gives the vertical line and the added number gives the horizontal one.
 >> [[plot -3 9 -4 8 | grid | rat 1,3,2]] || The dashed lines are the asymptotes.
 >> $x - 3 = 0$ gives $x = 3$, and $y = 2$ || Read the shifts from the equation.
+~rule Reciprocal function | $h = 3$ and $k = 2$
+~check Very close to the line, at $x = 3.001$, the value is over $1000$.
 ?? 3-3==0
 @@mcq 3 | Find the inverse
 The inverse of $y = 3x + 6$ is
 * $y = \dfrac{x}{3} - 2$ :: Swap $x$ and $y$, then solve for $y$.
-- $y = \dfrac{x}{3} - 6$ :: Divide the $6$ by $3$ too.
-- $y = -3x - 6$ :: That changes the signs, not the inverse.
-- $y = \dfrac{1}{3x + 6}$ :: That is the reciprocal.
+- $y = \dfrac{x}{3} - 6$ :: Divide the $6$ by $3$ too. ::: Divided only the $x$ by $3$ and left the $6$ whole.
+- $y = -3x - 6$ :: That changes the signs, not the inverse. ::: Changing signs does not reverse multiplying and adding.
+- $y = \dfrac{1}{3x + 6}$ :: That is the reciprocal. ::: A reciprocal does not swap input and output.
+~plan Swap the letters, then undo the $+6$ before the multiplication by $3$.
 >> $x = 3y + 6$ || Swap $x$ and $y$.
+~rule Inverse points | inputs and outputs trade places
 >> $y = \dfrac{x - 6}{3} = \dfrac{x}{3} - 2$ || Subtract $6$, then divide by $3$.
+~check The original sends $1$ to $9$, and $\dfrac93 - 2$ returns $1$.
 ?? 3*(R(9,3)-2)+6==9
 @@mcq 4 | Simplify
 $\dfrac{6x^4}{15x}$ simplifies to
 * $\dfrac{2x^3}{5}$ :: Divide the numbers by $3$ and subtract the exponents.
-- $\dfrac{2x^4}{5}$ :: One factor of $x$ cancels too.
-- $\dfrac{2x^5}{5}$ :: Subtract the exponents. Do not add them.
-- $\dfrac{x^3}{9}$ :: Divide $6$ and $15$ by $3$. Do not subtract.
+- $\dfrac{2x^4}{5}$ :: One factor of $x$ cancels too. ::: Left the $x$ in the denominator without cancelling it.
+- $\dfrac{2x^5}{5}$ :: Subtract the exponents. Do not add them. ::: Added the exponents, which belongs to multiplication.
+- $\dfrac{x^3}{9}$ :: Divide $6$ and $15$ by $3$. Do not subtract. ::: Subtracted $6$ from $15$ instead of dividing both by $3$.
+~plan Reduce the numbers and the powers separately.
 >> $\dfrac{6}{15} = \dfrac25$ and $\dfrac{x^4}{x} = x^3$ || Simplify the numbers and the powers separately.
+~rule Quotient rule | $x^{4 - 1} = x^3$
+~check At $x = 1$ the given value is $\dfrac{6}{15}$, equal to $\dfrac25$.
 ?? simplify(6*x**4/(15*x)-2*x**3/5)==0
 @@mcq 5 | Multiply
 $\dfrac{x}{4} \cdot \dfrac{8}{x^3}$ equals
 * $\dfrac{2}{x^2}$ :: $\dfrac{8x}{4x^3} = \dfrac{2}{x^2}$.
-- $2x^2$ :: There are more factors of $x$ on the bottom.
-- $\dfrac{x^4}{32}$ :: That multiplies by the reciprocal.
-- $\dfrac{8 + x}{4 + x^3}$ :: Multiply fractions. Do not add.
+- $2x^2$ :: There are more factors of $x$ on the bottom. ::: Put the leftover powers of $x$ on top instead of below.
+- $\dfrac{x^4}{32}$ :: That multiplies by the reciprocal. ::: Multiplied by the second fraction turned upside down.
+- $\dfrac{8 + x}{4 + x^3}$ :: Multiply fractions. Do not add. ::: Added tops and bottoms, which is not how fractions multiply.
+~plan Multiply across and cancel.
 >> $\dfrac{8x}{4x^3} = \dfrac{2}{x^2}$ || Multiply, then cancel common factors.
+~rule Multiplying fractions | $8x$ sits over $4x^3$
+~check Trying $x = 2$, the product is a half, and so is $\dfrac{2}{4}$.
 ?? simplify(x/4*8/x**3-2/x**2)==0
 @@mcq 6 | Divide
 $(x^2 + 7x + 12) \div (x + 3)$ equals
 * $x + 4$ :: $(x + 3)(x + 4) = x^2 + 7x + 12$.
-- $x + 9$ :: Factor the top first.
-- $x - 4$ :: The signs of the factors are positive.
-- $x^2 + 6x + 9$ :: Divide, do not subtract.
+- $x + 9$ :: Factor the top first. ::: Took $3$ from $12$ instead of finding the other factor.
+- $x - 4$ :: The signs of the factors are positive. ::: Both factors of $12$ here are positive.
+- $x^2 + 6x + 9$ :: Divide, do not subtract. ::: Took the divisor away instead of dividing by it.
+~plan The top factors, and one factor should match the divisor.
 >> $\dfrac{(x + 3)(x + 4)}{x + 3} = x + 4$ || Factor and cancel.
+~rule Factoring a trinomial | $3 \cdot 4 = 12$ and $3 + 4 = 7$
+~check At $x = 0$ the division is $12 \div 3$, which is $4$.
 ?? expand((x+3)*(x+4)-(x**2+7*x+12))==0
 @@mcq 7 | Same denominator
 $\dfrac{5}{x} + \dfrac{2}{x}$ equals
 * $\dfrac{7}{x}$ :: Add the numerators and keep the denominator.
-- $\dfrac{7}{2x}$ :: The denominator does not double.
-- $\dfrac{10}{x}$ :: Add the numerators. Do not multiply.
-- $\dfrac{7}{x^2}$ :: The denominator stays $x$.
+- $\dfrac{7}{2x}$ :: The denominator does not double. ::: Added the denominators as well as the numerators.
+- $\dfrac{10}{x}$ :: Add the numerators. Do not multiply. ::: Multiplied the numerators in a sum.
+- $\dfrac{7}{x^2}$ :: The denominator stays $x$. ::: Multiplied the two denominators although they already match.
+~plan The denominator is shared, so only the numerators combine.
 >> $\dfrac{5 + 2}{x}$ || The denominators are already the same.
+~rule Adding fractions | both are over $x$
+~check With $x = 7$ the sum is $\dfrac57 + \dfrac27 = 1$, as $\dfrac77$ predicts.
 ?? simplify(5/x+2/x-7/x)==0
 @@mcq 8 | Solve a proportion
 The solution of $\dfrac{4}{x} = \dfrac25$ is
 * $x = 10$ :: $2x = 20$.
-- $x = 2.5$ :: That is $\frac{5}{2}$. Multiply by $4$.
-- $x = \dfrac85$ :: Cross multiply: $2x = 4 \cdot 5$.
-- $x = 7$ :: Use multiplication, not addition.
+- $x = 2.5$ :: That is $\frac{5}{2}$. Multiply by $4$. ::: Divided $5$ by $2$ and stopped before using the $4$.
+- $x = \dfrac85$ :: Cross multiply: $2x = 4 \cdot 5$. ::: Multiplied straight across instead of cross multiplying.
+- $x = 7$ :: Use multiplication, not addition. ::: Added numbers, which has no place in a proportion.
+~plan Cross multiply to get a one step equation.
 >> $4 \cdot 5 = 2x$ || Cross multiply.
+~rule Cross multiplication | the fractions are $\dfrac4x$ and $\dfrac25$
 >> $x = 10$ || Divide by $2$.
+~check The fraction $\dfrac{4}{10}$ reduces to $\dfrac25$.
 ?? R(4,10)==R(2,5)
 @@frq 1 | On-level | Inverse variation
 $y$ varies inversely with $x$, and $y = 8$ when $x = 3$.
 (a) [2] Write the equation.
+~plan Call the constant product $k$ and find it from the given pair.
 >> $k = xy = 3 \cdot 8 = 24$ || Multiply the given values. || M1
+~rule Inverse variation | the pair is $(3, 8)$
 >> $y = \dfrac{24}{x}$ || Put $k$ into $y = \dfrac{k}{x}$. || A1
+~check The equation returns $8$ when $x = 3$.
 = $y = \dfrac{24}{x}$
 ?? R(24,3)==8
 (b) [1] Find $y$ when $x = 12$.
+~plan Substitute into the equation just written.
 >> $y = \dfrac{24}{12} = 2$ || Substitute $x = 12$. || A1
+~skip rule: substitution
+~check Four times the input gives a quarter of the output.
 = $2$
 ?? R(24,12)==2
 @@frq 2 | On-level | Graph it
 (a) [3] Graph $y = \dfrac{2}{x} - 1$. State the asymptotes.
+~plan Find the asymptotes first, then plot points on both sides of the vertical one.
 >> Asymptotes $x = 0$ and $y = -1$ || Read them from the form $y = \dfrac{a}{x - h} + k$. || A1
+~rule Reciprocal function | $a = 2$, $h = 0$ and $k = -1$
 >> Points $(1, 1)$, $(2, 0)$, $(-1, -3)$, $(-2, -2)$ || Make a table on both sides of $x = 0$. || M1
 >> [[plot -6 6 -6 5 | grid | rat 2,0,-1 | pt 1,1 e (1, 1) | pt -2,-2 w (−2, −2)]] || Draw both branches. || A1
+~check Every plotted point has $x$ times one more than $y$ equal to $2$.
 = $x = 0$ and $y = -1$
 ?? R(2,1)-1==1 and R(2,-2)-1==-2
 @@frq 3 | On-level | Undo the function
 Let $f(x) = 5x - 10$.
 (a) [2] Find $f^{-1}(x)$.
+~plan Swap and solve, reversing the steps in the opposite order.
 >> $x = 5y - 10$ || Swap $x$ and $y$. || M1
+~rule Inverse points | the letters swap roles
 >> $f^{-1}(x) = \dfrac{x}{5} + 2$ || Add $10$, then divide by $5$. || A1
+~check Because $f(3) = 5$, the inverse should send $5$ to $3$, and $1 + 2$ is $3$.
 = $\dfrac{x}{5} + 2$
 ?? simplify((x+10)/5-(x/5+2))==0
 (b) [1] Check that $f(f^{-1}(x)) = x$.
+~plan Put the inverse into $f$ and watch the operations cancel.
 >> $5\left(\dfrac{x}{5} + 2\right) - 10 = x$ || Put $f^{-1}(x)$ into $f$ and expand. || A1
+~rule Composite function | $f$ acts on $\dfrac{x}{5} + 2$
+~check Trying $x = 15$, the inner value is $5$ and $f(5)$ is $15$.
 = AG
 ?? expand(5*(x/5+2)-10-x)==0
 @@frq 4 | On-level | Cancel factors
 (a) [3] Simplify $\dfrac{x^2 - 9}{x^2 + 5x + 6}$ and state the excluded values.
+~plan Factor both, cancel, and read the excluded values from the original bottom.
 >> $\dfrac{(x - 3)(x + 3)}{(x + 2)(x + 3)}$ || Factor the top and the bottom. || M1
+~rule Difference of squares | $x^2 - 9 = (x - 3)(x + 3)$
+~rule Factoring a trinomial | $x^2 + 5x + 6 = (x + 2)(x + 3)$
 >> $\dfrac{x - 3}{x + 2}$ || Cancel the common factor. || A1
+~rule Cancelling a common factor | the factor is $x + 3$
 >> $x \ne -2$ and $x \ne -3$ || Use the zeros of the original denominator. || A1
+~rule Excluded values | both original factors count
+~check At $x = 3$ the given fraction and the simplified one are both zero.
 = $\dfrac{x - 3}{x + 2}$, $x \ne -2, -3$
 ?? simplify((x**2-9)/(x**2+5*x+6)-(x-3)/(x+2))==0
 @@frq 5 | On-level | Divide fractions
 (a) [3] Simplify $\dfrac{x + 5}{3x} \div \dfrac{x^2 - 25}{6x^2}$.
+~plan Flip the divisor, factor, and cancel across the product.
 >> $\dfrac{x + 5}{3x} \cdot \dfrac{6x^2}{x^2 - 25}$ || Multiply by the reciprocal. || M1
+~rule Dividing fractions | the divisor turns over
 >> $\dfrac{x + 5}{3x} \cdot \dfrac{6x^2}{(x - 5)(x + 5)}$ || Factor the difference of squares. || M1
+~rule Difference of squares | $x^2 - 25 = x^2 - 5^2$
 >> $\dfrac{2x}{x - 5}$ || Cancel the common factors. || A1
+~check At $x = 1$ the question is $2 \div (-4)$, which matches $\dfrac{2}{-4}$.
 = $\dfrac{2x}{x - 5}$
 ?? simplify((x+5)/(3*x)/((x**2-25)/(6*x**2))-2*x/(x-5))==0
 @@frq 6 | On-level | With a remainder
 (a) [3] Divide $x^2 - 5x + 11$ by $x - 2$.
+~plan Peel off multiples of $x - 2$ until only a number is left.
 >> $x^2 - 5x + 11 = x(x - 2) - 3x + 11$ || Divide the first term by $x$ and subtract. || M1
 >> $-3x + 11 = -3(x - 2) + 5$ || Repeat with the new first term. || M1
 >> $x - 3 + \dfrac{5}{x - 2}$ || Write quotient plus remainder over divisor. || A1
+~rule Remainder theorem | at $x = 2$ the dividend equals $5$
+~check Multiplying back, $(x - 3)(x - 2) + 5$ returns the dividend.
 = $x - 3 + \dfrac{5}{x - 2}$
 ?? expand((x-2)*(x-3)+5-(x**2-5*x+11))==0
 @@frq 7 | On-level | Unlike denominators
 (a) [3] Add $\dfrac{3}{x - 1} + \dfrac{2}{x + 1}$.
+~plan The common denominator is the product of the two, a difference of squares.
 >> $\dfrac{3(x + 1)}{(x - 1)(x + 1)} + \dfrac{2(x - 1)}{(x - 1)(x + 1)}$ || Write both over the common denominator. || M1
 >> $\dfrac{3x + 3 + 2x - 2}{(x - 1)(x + 1)}$ || Add the numerators. || M1
+~rule Adding fractions | the denominators are now equal
 >> $\dfrac{5x + 1}{x^2 - 1}$ || Combine the like terms. || A1
+~rule Difference of squares | $(x - 1)(x + 1) = x^2 - 1$
+~check At $x = 2$ the sum $3 + \dfrac23$ equals $\dfrac{11}{3}$.
 = $\dfrac{5x + 1}{x^2 - 1}$
 ?? simplify(3/(x-1)+2/(x+1)-(5*x+1)/(x**2-1))==0
 @@frq 8 | On-level | A rational equation
 (a) [3] Solve $\dfrac{x}{x + 6} = \dfrac{2}{x + 1}$.
+~plan Cross multiply, solve the quadratic and test both roots.
 >> $x(x + 1) = 2(x + 6)$ || Cross multiply. || M1
+~rule Cross multiplication | there is one fraction on each side
 >> $x^2 - x - 12 = 0$, so $(x - 4)(x + 3) = 0$ || Expand, collect and factor. || M1
+~rule Factoring a trinomial | $-4 + 3 = -1$ and $(-4)(3) = -12$
 >> $x = 4$ or $x = -3$, and neither is excluded || Check that no denominator is zero. || A1
+~rule Excluded values | the barred values are $-6$ and $-1$
+~check At $x = 4$ both fractions reduce to $\dfrac25$.
 = $x = 4$ or $x = -3$
 ?? R(4,10)==R(2,5) and R(-3,3)==R(2,-2)
 @@frq 1,2 | Multistage | Sharing a bus
@@ -135,18 +196,28 @@ A bus costs $6000$ baht. The cost is shared equally by $n$ students.
 [[plot 0 110 0 320 | fn 6000/x ; 20 105 | xl students n | yl cost each (baht)]]
 
 (a) [2] Write the cost $c$ for each student and find it when $n = 40$.
+~plan Let $c$ be the cost for each student. Sharing equally means dividing the total by the number.
 >> $c = \dfrac{6000}{n}$ || The product $cn$ is always $6000$. || M1
+~rule Inverse variation | cost times students is the fixed total
 >> $150$ baht || Put $n = 40$ into the equation. || A1
+>> [[plot 0 110 0 320 | fn 6000/x ; 20 105 | xl students n | yl cost each c (baht) | pt 40,150 ne (40, 150)]]
+~check Forty payments of $150$ baht make $6000$ baht.
 = $c = \dfrac{6000}{n}$, $150$ baht
 ?? R(6000,40)==150
 (b) [2] Each student can pay at most $120$ baht. What is the fewest number of students?
+~plan The share falls as more students join, so find where it reaches $120$ baht.
 >> $\dfrac{6000}{n} \le 120$, so $n \ge 50$ || Multiply by $n$ and divide by $120$. || M1
+~rule Multiplying by a positive number | $n$ counts students, so it is positive
 >> $50$ students || Give the smallest whole number. || A1
+~check With $49$ students the share would be just over $122$ baht.
 = $50$
 ?? R(6000,50)==120
 (c) [2] Can the cost for each student ever be $0$ baht? Explain.
+~plan A fraction is zero only when its top is zero.
 >> $\dfrac{6000}{n}$ is never zero, because the top is not zero || Look at the fraction. || M1
+~rule Zero of a fraction | the top is always $6000$
 >> No, $c = 0$ is an asymptote || The cost gets close to $0$ but never reaches it. || R1
+~check Even a million students would each pay a small positive amount.
 = No
 ?? R(6000,1000000)>0
 @@frq 7,8 | Multistage | Filling a tank
@@ -155,17 +226,26 @@ Pipe A fills a tank in $4$ hours. Pipe B fills it in $12$ hours.
 [[geo auto 260 190 | poly 0,0 8,0 8,5 0,5 | name 4,2.5 tank | arr -2,6 1,4.6 | arr 10,6 7,4.6 | name -2.4,6.4 A | name 10.4,6.4 B]]
 
 (a) [2] What fraction of the tank do both pipes fill in one hour?
+~plan Work with rates: the part of the tank filled in one hour.
 >> $\dfrac14 + \dfrac1{12}$ || Add the two rates. || M1
 >> $\dfrac13$ of the tank || Write over $12$ and simplify. || A1
+~rule Adding fractions | $\dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12}$
+~check Together they fill more each hour than pipe A does alone.
 = $\dfrac13$
 ?? R(1,4)+R(1,12)==R(1,3)
 (b) [2] How long do both pipes take to fill the tank?
->> $\dfrac13 t = 1$ || The fraction filled must be the whole tank. || M1
->> $t = 3$ hours || Multiply by $3$. || A1
+~plan The tank is full when the parts added hour by hour make one whole.
+>> $\dfrac13 \times \text{hours} = 1$ || The fraction filled must be the whole tank. || M1
+>> $3$ hours || Multiply by $3$. || A1
+~skip rule: solving a one step equation
+~check In $3$ hours pipe A fills three quarters and pipe B fills one quarter.
 = $3$ hours
 ?? R(1,3)*3==1
 (c) [2] Pipe A and another pipe C together take $2.4$ hours. How long does pipe C take alone?
->> $\dfrac14 + \dfrac1c = \dfrac{5}{12}$ || The joint rate is $1 \div 2.4 = \dfrac{5}{12}$. || M1
->> $\dfrac1c = \dfrac16$, so $c = 6$ hours || Subtract $\dfrac14$ and take the reciprocal. || A1
+~plan The joint time gives the joint rate, and taking away pipe A leaves the rate of pipe C.
+>> $\dfrac14 + \dfrac{1}{\text{hours for C}} = \dfrac{5}{12}$ || The joint rate is $1 \div 2.4 = \dfrac{5}{12}$. || M1
+>> $\dfrac{1}{\text{hours for C}} = \dfrac16$, so pipe C takes $6$ hours || Subtract $\dfrac14$ and take the reciprocal. || A1
+~rule Adding fractions | $\dfrac{5}{12} - \dfrac{3}{12} = \dfrac{2}{12}$
+~check In $2.4$ hours pipe A fills $0.6$ of the tank and pipe C fills $0.4$.
 = $6$ hours
 ?? R(1,4)+R(1,6)==R(5,12)
