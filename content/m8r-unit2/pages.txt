@@ -460,7 +460,7 @@ A dilation about the origin sends $(4, -10)$ to $(6, -15)$.
 ~rule Dilation | the factor $\dfrac32$ from (a)
 >> $(8, 2)$ || Divide by $\tfrac32$. || A1
 ~skip rule: the last step divides
-~check $\tfrac32 \times 8 = 12$ and $\tfrac32 \times 2 = 3$.
+~check Dilate $(8, 2)$ again: half as much again gives $12$ across and $3$ up.
 = $(8, 2)$
 ?? (R(3,2)*8,R(3,2)*2)==(12,3)
 

@@ -83,7 +83,7 @@ What is the solution of $\dfrac{5}{3}w - 6 = \dfrac{2}{3}w$?
 >> $w - 6 = 0$ || Subtract $\dfrac23 w$ from both sides.
 >> $w = 6$ || Add $6$.
 ~skip rule: these steps undo operations
-~check At $w = 6$ both sides equal $4$.
+~check Substituting $w = 6$ gives $4$ on the left and $4$ on the right.
 ?? R(5,3)*6-6==R(2,3)*6
 @@frq Advanced | How many solutions
 (a) [3] Solve $5(x - 2) + 4 = 5x - 6$. How many solutions are there?

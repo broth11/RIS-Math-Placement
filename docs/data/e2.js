@@ -1907,7 +1907,7 @@ window.UNITS.e2={
          "m": "A1"
         },
         {
-         "k": "$\\tfrac32 \\times 8 = 12$ and $\\tfrac32 \\times 2 = 3$."
+         "k": "Dilate $(8, 2)$ again: half as much again gives $12$ across and $3$ up."
         }
        ],
        "ans": "$(8, 2)$"
@@ -3932,7 +3932,7 @@ window.UNITS.e2={
      "r": "Subtract $30$, then divide by $2$."
     },
     {
-     "k": "With $x = 35$, $\\angle G = 70 + 30 = 100^\\circ$."
+     "k": "Putting $x = 35$ back makes $\\angle G$ equal $100^\\circ$, the same as $\\angle C$."
     }
    ],
    "marks": 1,

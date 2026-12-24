@@ -12,7 +12,7 @@ Quadrilateral $ABCD$ is congruent to quadrilateral $EFGH$. $\angle C = 100^\circ
 ~rule Congruent figures | $\angle G = \angle C$
 >> $2x = 70$, so $x = 35$ || Subtract $30$, then divide by $2$.
 ~skip rule: the last step solves an equation
-~check With $x = 35$, $\angle G = 70 + 30 = 100^\circ$.
+~check Putting $x = 35$ back makes $\angle G$ equal $100^\circ$, the same as $\angle C$.
 ?? 2*35+30==100
 @@mcq 2 | Find the start
 After the translation $(x, y) \to (x - 4, y + 2)$, a point is at $(1, -3)$. Where did it start?

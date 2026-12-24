@@ -1241,7 +1241,7 @@ window.UNITS.e1={
        "r": "Add $6$."
       },
       {
-       "k": "At $w = 6$ both sides equal $4$."
+       "k": "Substituting $w = 6$ gives $4$ on the left and $4$ on the right."
       }
      ],
      "marks": 1
