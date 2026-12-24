@@ -7108,16 +7108,38 @@ window.UNITS.u2={
      "t": "Write $5 + \\sqrt{-12}$ in the form $a + bi$.",
      "sol": [
       {
+       "p": "The awkward piece is the root of a negative number. Pull the minus sign out as $i$, then tidy the root that remains."
+      },
+      {
        "w": "$\\sqrt{-12} = \\sqrt{12} \\cdot \\sqrt{-1} = i\\sqrt{12}$",
-       "r": "Take out $i$ first."
+       "r": "Take out $i$ first, so that only a positive number stays under the root.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$k = 12$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$i\\sqrt{4 \\cdot 3} = 2i\\sqrt{3}$",
-       "r": "Take out the perfect square $4$."
+       "r": "Take out the perfect square $4$.",
+       "rules": [
+        [
+         "Product of roots",
+         "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+         "$a = 4$, $b = 3$"
+        ]
+       ],
+       "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
       },
       {
        "w": "$5 + 2\\sqrt{3}\\,i$",
        "r": "Write the real part first, then the imaginary part."
+      },
+      {
+       "k": "Squaring the imaginary part gives $(2\\sqrt{3}\\,i)^2 = 12i^2 = -12$, the number we began with."
       }
      ],
      "ans": "$5 + 2\\sqrt{3}\\,i$"
@@ -7133,12 +7155,34 @@ window.UNITS.u2={
      "t": "Simplify $(3 + 4i) - (5 - 2i)$.",
      "sol": [
       {
+       "p": "Real numbers and multiples of $i$ are unlike terms, so collect each kind separately."
+      },
+      {
        "w": "$3 + 4i - 5 + 2i$",
-       "r": "Change both signs."
+       "r": "The minus sign reaches both terms of the second bracket.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "the factor in front of the second bracket is $-1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$(3 - 5) + (4 + 2)i$",
-       "r": "Combine like terms."
+       "r": "Gather the real parts, then the imaginary parts.",
+       "rules": [
+        [
+         "Like terms",
+         "$px^n + qx^n = (p + q)x^n$",
+         "$4i + 2i = 6i$"
+        ]
+       ],
+       "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
+      },
+      {
+       "k": "Adding $5 - 2i$ back to the answer gives $3 + 4i$, the first bracket."
       }
      ],
      "ans": "$-2 + 6i$"
@@ -7149,8 +7193,19 @@ window.UNITS.u2={
      "t": "Simplify $(2 + 3i)(4 - i)$.",
      "sol": [
       {
+       "p": "Multiply as with two binomials, then use the one new fact about $i$ to remove the square."
+      },
+      {
        "w": "$8 - 2i + 12i - 3i^2$",
-       "r": "Multiply each term by each term."
+       "r": "Multiply each term by each term.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "each of $2$ and $3i$ times each of $4$ and $-i$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "f": "[[area 4 −i | 2 3i | 8 −2i ; 12i −3i²]]",
@@ -7158,11 +7213,22 @@ window.UNITS.u2={
       },
       {
        "w": "$8 + 10i - 3(-1)$",
-       "r": "Combine $-2i + 12i$, and replace $i^2$ with $-1$."
+       "r": "Combine $-2i + 12i$, and replace $i^2$ with $-1$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$11 + 10i$",
        "r": "Combine the real parts: $8 + 3$."
+      },
+      {
+       "k": "Dividing back, $(11 + 10i)(4 + i) = 34 + 51i$, which is $17(2 + 3i)$. That matches, since $(4 - i)(4 + i) = 17$."
       }
      ],
      "ans": "$11 + 10i$"
@@ -7184,17 +7250,20 @@ window.UNITS.u2={
       {
        "t": "$-7i$",
        "fb": "The radical symbol means the principal root.",
-       "ok": false
+       "ok": false,
+       "y": "Chose the second square root of $-49$, though the symbol names just one."
       },
       {
        "t": "$49i$",
        "fb": "Take the square root of 49.",
-       "ok": false
+       "ok": false,
+       "y": "Never took the root of $49$."
       },
       {
        "t": "$-7$",
        "fb": "$(-7)^2 = 49$, not $-49$.",
-       "ok": false
+       "ok": false,
+       "y": "Moved the minus sign outside the root, as if roots ignored it."
       },
       {
        "t": "$7i$",
@@ -7204,16 +7273,26 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "Split off the minus sign first. It becomes $i$, and $49$ has an ordinary root."
+      },
+      {
        "w": "$\\sqrt{-49} = \\sqrt{49} \\cdot \\sqrt{-1}$",
-       "r": "Separate the negative sign."
+       "r": "Separate the negative sign.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$k = 49$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$= 7i$",
-       "r": "Use $\\sqrt{49} = 7$ and $\\sqrt{-1} = i$."
+       "r": "Use $\\sqrt{49} = 7$ and write $i$ for $\\sqrt{-1}$."
       },
       {
-       "w": "$(7i)^2 = 49i^2 = -49$",
-       "r": "Check by squaring."
+       "k": "Squaring goes back to the start: $(7i)^2 = 49i^2 = -49$."
       }
      ],
      "marks": 1
@@ -7227,17 +7306,20 @@ window.UNITS.u2={
       {
        "t": "$9i$",
        "fb": "Squaring removes the $i$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared the $3$ and left $i$ as it was."
       },
       {
        "t": "$-3$",
        "fb": "The $3$ is squared too.",
-       "ok": false
+       "ok": false,
+       "y": "Squared only the $i$."
       },
       {
        "t": "$9$",
        "fb": "$i^2 = -1$.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the sign that $i^2$ brings."
       },
       {
        "t": "$-9$",
@@ -7247,12 +7329,34 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "The square covers both factors, the $3$ and the $i$."
+      },
+      {
        "w": "$(3i)^2 = 3^2 \\cdot i^2$",
-       "r": "Square both factors."
+       "r": "Square both factors.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$a = 3$, $b = i$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
       },
       {
        "w": "$= 9(-1) = -9$",
-       "r": "Use $i^2 = -1$."
+       "r": "Swap $i^2$ for $-1$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "k": "Writing the square out, $3i \\cdot 3i = 9 \\cdot (i \\cdot i) = 9 \\cdot (-1)$."
       }
      ],
      "marks": 1
@@ -7266,12 +7370,14 @@ window.UNITS.u2={
       {
        "t": "$1$",
        "fb": "That is $i^4$.",
-       "ok": false
+       "ok": false,
+       "y": "Went one power too far."
       },
       {
        "t": "$i$",
        "fb": "That would need $i^2 = 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the minus sign from $i^2$."
       },
       {
        "t": "$-i$",
@@ -7281,21 +7387,44 @@ window.UNITS.u2={
       {
        "t": "$-1$",
        "fb": "That is $i^2$.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped one power early."
       }
      ],
      "sol": [
+      {
+       "p": "Peel off an $i^2$, because that is the piece whose value we know."
+      },
       {
        "f": "[[plot -2 2 -2 2 | grid | pt 1,0 ne (1, 0) | pt 0,1 ne i | pt -1,0 nw (−1, 0) | pt 0,-1 se −i | xl real part | yl imaginary part]]",
        "c": "Each multiplication by i is a quarter turn: 1, i, −1, −i."
       },
       {
        "w": "$i^3 = i^2 \\cdot i$",
-       "r": "Write the power so that $i^2$ appears."
+       "r": "Write the power so that $i^2$ appears.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "exponents $2$ and $1$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$= -1 \\cdot i = -i$",
-       "r": "Use $i^2 = -1$."
+       "r": "Replace $i^2$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "k": "One more factor of $i$ should give $i^4 = 1$, and indeed $-i \\cdot i = -i^2 = 1$."
       }
      ],
      "marks": 1
@@ -7314,27 +7443,52 @@ window.UNITS.u2={
       {
        "t": "A number with both parts",
        "fb": "The $i$ terms cancel.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped before combining the middle terms."
       },
       {
        "t": "Zero",
        "fb": "It equals $17$.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that conjugates wipe each other out completely, as opposites do."
       },
       {
        "t": "Imaginary with no real part",
        "fb": "The middle terms cancel, not the real part.",
-       "ok": false
+       "ok": false,
+       "y": "Expected the real terms to cancel."
       }
      ],
      "sol": [
       {
+       "p": "Expand all four products and watch what happens to the two middle ones."
+      },
+      {
        "w": "$(4 + i)(4 - i) = 16 - 4i + 4i - i^2$",
-       "r": "Multiply each term by each term."
+       "r": "Multiply each term by each term.",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$a = 4$, $b = i$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
       },
       {
        "w": "$= 16 - (-1) = 17$",
-       "r": "The imaginary terms cancel, and $i^2 = -1$. The result is real."
+       "r": "The imaginary terms cancel, and $-i^2 = 1$. The result is real.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$i^2 = -1$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+      },
+      {
+       "k": "The shortcut for such pairs adds the squares of $4$ and $1$: $16 + 1 = 17$."
       }
      ],
      "marks": 1
@@ -7352,14 +7506,28 @@ window.UNITS.u2={
        "text": "$\\sqrt{-81}$",
        "sol": [
         {
+         "p": "Split off $i$, take the ordinary root, then fill in the missing real part."
+        },
+        {
          "w": "$\\sqrt{-81} = \\sqrt{81} \\cdot \\sqrt{-1}$",
          "r": "Separate the negative sign.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$k = 81$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$= 9i = 0 + 9i$",
-         "r": "Use $\\sqrt{-1} = i$. The real part is $0$.",
+         "r": "There is no real term, so the real part is $0$.",
          "m": "A1"
+        },
+        {
+         "k": "The square of $9i$ is $81i^2 = -81$, as a square root requires."
         }
        ],
        "ans": "$0 + 9i$"
@@ -7370,14 +7538,33 @@ window.UNITS.u2={
        "text": "$7 - \\sqrt{-18}$",
        "sol": [
         {
+         "p": "Simplify the root on its own first, and only then subtract it from $7$."
+        },
+        {
          "w": "$\\sqrt{-18} = i\\sqrt{18} = i\\sqrt{9 \\times 2} = 3\\sqrt{2}\\,i$",
          "r": "Take out $i$ first, then the perfect square $9$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$k = 18$"
+          ],
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 9$, $b = 2$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$.\nRaise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
         },
         {
          "w": "$7 - 3\\sqrt{2}\\,i$",
-         "r": "Subtract this from $7$.",
+         "r": "Subtract this from $7$. The parts are unlike, so they stay apart.",
          "m": "A1"
+        },
+        {
+         "k": "Squaring $3\\sqrt{2}\\,i$ gives $9 \\times 2 \\times (-1) = -18$, so the root was simplified correctly."
         }
        ],
        "ans": "$7 - 3\\sqrt{2}\\,i$"
@@ -7398,14 +7585,28 @@ window.UNITS.u2={
        "text": "$(6 - 5i) + (-2 + 9i)$",
        "sol": [
         {
+         "p": "Addition needs no new ideas: real goes with real and imaginary with imaginary."
+        },
+        {
          "w": "$(6 - 2) + (-5 + 9)i$",
          "r": "Add the real parts, then add the imaginary parts.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$-5i + 9i = 4i$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "w": "$4 + 4i$",
          "r": "Combine each pair.",
          "m": "A1"
+        },
+        {
+         "k": "Taking $-2 + 9i$ away from the answer returns $6 - 5i$."
         }
        ],
        "ans": "$4 + 4i$"
@@ -7416,19 +7617,41 @@ window.UNITS.u2={
        "text": "$(5 - 2i)^2$",
        "sol": [
         {
+         "p": "Squaring a two-term number gives three pieces. After expanding, turn $i^2$ into $-1$."
+        },
+        {
          "w": "$5^2 - 2(5)(2i) + (2i)^2$",
-         "r": "Use $(a - b)^2 = a^2 - 2ab + b^2$ with $a = 5$ and $b = 2i$. You can also expand $(5 - 2i)(5 - 2i)$.",
-         "m": "M1"
+         "r": "Square the first term, take twice the product, then square the last term.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 5$, $b = 2i$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$= 25 - 20i + 4i^2 = 25 - 20i - 4$",
          "r": "Replace $i^2$ with $-1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$(2i)^2 = -4$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$= 21 - 20i$",
          "r": "Combine the real parts.",
          "m": "A1"
+        },
+        {
+         "k": "Sizes should multiply: $5 - 2i$ has squared length $25 + 4 = 29$, and $21^2 + 20^2 = 841 = 29^2$."
         }
        ],
        "ans": "$21 - 20i$"
@@ -7449,14 +7672,36 @@ window.UNITS.u2={
        "text": "Simplify $(3 + 7i)(3 - 7i)$.",
        "sol": [
         {
+         "p": "The brackets differ only in one sign, so the middle terms will vanish."
+        },
+        {
          "w": "$3^2 - (7i)^2 = 9 - 49i^2$",
-         "r": "Use $(a + b)(a - b) = a^2 - b^2$.",
-         "m": "M1"
+         "r": "Square each term and subtract.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$a = 3$, $b = 7i$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$= 9 + 49 = 58$",
-         "r": "$-49i^2 = -49(-1) = 49$.",
-         "m": "A1"
+         "r": "Here $-49i^2 = -49(-1) = 49$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$i^2 = -1$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
+        },
+        {
+         "k": "Expanding in full gives $9 - 21i + 21i - 49i^2$, and the middle pair really does cancel."
         }
        ],
        "ans": "$58$"
@@ -7467,9 +7712,20 @@ window.UNITS.u2={
        "text": "Find real numbers $x$ and $y$ with $(2x - 1) + (y + 3)i = 9 - 4i$.",
        "sol": [
         {
+         "p": "One equation between complex numbers is secretly two equations: one for real parts, one for imaginary parts."
+        },
+        {
          "w": "$2x - 1 = 9$ and $y + 3 = -4$",
-         "r": "Two complex numbers are equal only if their real parts are equal and their imaginary parts are equal.",
-         "m": "M1"
+         "r": "Match the real parts with each other, and the imaginary parts with each other.",
+         "m": "M1",
+         "rules": [
+          [
+           "Equal complex numbers",
+           "$a + bi = c + di$ only when $a = c$ and $b = d$",
+           "$a = 2x - 1$, $b = y + 3$, $c = 9$, $d = -4$"
+          ]
+         ],
+         "y": "A real amount can never make up for an imaginary one, so each part has to match on its own."
         },
         {
          "w": "$2x = 10$, so $x = 5$",
@@ -7480,6 +7736,9 @@ window.UNITS.u2={
          "w": "$y = -7$",
          "r": "Solve the equation for the imaginary parts: subtract $3$.",
          "m": "A1"
+        },
+        {
+         "k": "Putting them back, $(2 \\cdot 5 - 1) + (-7 + 3)i$ reads $9 - 4i$."
         }
        ],
        "ans": "$x = 5$, $y = -7$"
@@ -7513,24 +7772,54 @@ window.UNITS.u2={
      "t": "Solve $x^2 - 4x + 13 = 0$.",
      "sol": [
       {
-       "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{4 \\pm \\sqrt{(-4)^2 - 4(1)(13)}}{2(1)}$",
-       "r": "Substitute $a = 1$, $b = -4$ and $c = 13$."
+       "p": "Nothing factors here, so use the formula. A negative number under the root just brings in $i$."
+      },
+      {
+       "w": "$x = \\dfrac{-(-4) \\pm \\sqrt{(-4)^2 - 4(1)(13)}}{2(1)}$",
+       "r": "Substitute, keeping the sign of $-4$.",
+       "rules": [
+        [
+         "Quadratic formula",
+         "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+         "$a = 1$, $b = -4$, $c = 13$"
+        ]
+       ],
+       "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
       },
       {
        "w": "$x = \\dfrac{4 \\pm \\sqrt{-36}}{2}$",
-       "r": "The discriminant is $16 - 52 = -36$."
+       "r": "The part under the root is $16 - 52 = -36$."
       },
       {
        "w": "$x = \\dfrac{4 \\pm 6i}{2}$",
-       "r": "$\\sqrt{-36} = 6i$."
+       "r": "Rewrite the root with $i$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$\\sqrt{-36} = 6i$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$x = 2 \\pm 3i$",
-       "r": "Divide both terms by $2$."
+       "r": "Divide both terms by $2$.",
+       "rules": [
+        [
+         "Splitting a fraction",
+         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         "$p = 4$, $q = \\pm 6i$, $r = 2$"
+        ]
+       ],
+       "y": "Dividing a sum by a number divides each part of the sum by it."
       },
       {
        "f": "[[plot -4 8 -4 24 | grid | fn x^2-4x+13 | pt 2,9 s (2, 9)]]",
        "c": "The lowest point is above the $x$-axis, so no real number is a solution."
+      },
+      {
+       "k": "The two roots add to $4$ and multiply to $4 + 9 = 13$, exactly what this equation needs."
       }
      ],
      "ans": "$x = 2 \\pm 3i$"
@@ -7541,12 +7830,31 @@ window.UNITS.u2={
      "t": "Solve $(x + 5)^2 = -8$.",
      "sol": [
       {
+       "p": "The unknown sits inside one square already, so undo the square directly instead of expanding."
+      },
+      {
        "w": "$x + 5 = \\pm\\sqrt{-8}$",
-       "r": "Take both square roots."
+       "r": "Take both square roots.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 8$, for the expression $x + 5$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
       },
       {
        "w": "$x + 5 = \\pm 2\\sqrt{2}\\,i$",
-       "r": "$\\sqrt{-8} = \\sqrt{4 \\times 2} \\cdot \\sqrt{-1} = 2\\sqrt{2}\\,i$."
+       "r": "Write $\\sqrt{-8} = \\sqrt{4 \\times 2} \\cdot \\sqrt{-1}$.",
+       "rules": [
+        [
+         "Imaginary unit",
+         "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+         "$\\sqrt{-8} = i\\sqrt{8}$"
+        ]
+       ],
+       "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
       },
       {
        "w": "$x = -5 \\pm 2\\sqrt{2}\\,i$",
@@ -7555,6 +7863,9 @@ window.UNITS.u2={
       {
        "f": "[[plot -11 2 -4 24 | grid | fn (x+5)^2+8 | pt -5,8 s (−5, 8)]]",
        "c": "$y = (x + 5)^2 + 8$ stays above the $x$-axis, so no real number is a solution."
+      },
+      {
+       "k": "Adding $5$ to a root leaves $\\pm 2\\sqrt{2}\\,i$, whose square is $8i^2 = -8$."
       }
      ],
      "ans": "$x = -5 \\pm 2\\sqrt{2}\\,i$"
@@ -7576,17 +7887,20 @@ window.UNITS.u2={
       {
        "t": "No solutions of any kind",
        "fb": "There are solutions in the complex numbers.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that complex numbers count as solutions."
       },
       {
        "t": "One repeated real number",
        "fb": "That needs a discriminant of zero.",
-       "ok": false
+       "ok": false,
+       "y": "Mistook a negative discriminant for zero."
       },
       {
        "t": "Two different real numbers",
        "fb": "That needs a positive discriminant.",
-       "ok": false
+       "ok": false,
+       "y": "Took the sign under the root to be positive without computing it."
       },
       {
        "t": "Two complex conjugates",
@@ -7596,16 +7910,38 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "The type of solution depends only on the sign of the number under the root."
+      },
+      {
        "f": "[[plot -3 3 -2 10 | fn 2x^2+x+1]]",
        "c": "The graph never meets the x-axis, so the solutions are not real."
       },
       {
-       "w": "$b^2 - 4ac = 1^2 - 4(2)(1) = -7$",
-       "r": "Substitute $a = 2$, $b = 1$ and $c = 1$ into the discriminant."
+       "w": "$1^2 - 4(2)(1) = -7$",
+       "r": "Work out the discriminant from the coefficients $2$, $1$ and $1$.",
+       "rules": [
+        [
+         "Discriminant test",
+         "$b^2 - 4ac > 0$: two real solutions; $= 0$: one; $< 0$: none",
+         "$a = 2$, $b = 1$, $c = 1$"
+        ]
+       ],
+       "y": "The solutions use $\\pm\\sqrt{b^2 - 4ac}$, and a negative number has no real square root."
       },
       {
        "w": "$x = \\dfrac{-1 \\pm \\sqrt{7}\\,i}{4}$",
-       "r": "It is negative, so the $\\pm$ part is imaginary. The two solutions are conjugates."
+       "r": "It is negative, so the $\\pm$ part is imaginary. The two solutions are conjugates.",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$p = -\\tfrac14$, $q = \\tfrac{\\sqrt7}{4}$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
+      },
+      {
+       "k": "Since $2x^2 + x + 1$ has its lowest value $\\tfrac78$, above zero, no real number can work."
       }
      ],
      "marks": 1
@@ -7619,17 +7955,20 @@ window.UNITS.u2={
       {
        "t": "$-3 \\pm 8i$",
        "fb": "The $8i$ must be divided too.",
-       "ok": false
+       "ok": false,
+       "y": "Divided only the first term by $2$."
       },
       {
        "t": "$-6 \\pm 4i$",
        "fb": "The $-6$ must be divided too.",
-       "ok": false
+       "ok": false,
+       "y": "Divided only the second term by $2$."
       },
       {
        "t": "$-3 \\pm 4$",
        "fb": "The $i$ stays.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the $i$ while dividing."
       },
       {
        "t": "$-3 \\pm 4i$",
@@ -7639,12 +7978,26 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "The fraction bar covers the whole top, so the $2$ divides each term."
+      },
+      {
        "w": "$\\dfrac{-6}{2} \\pm \\dfrac{8i}{2}$",
-       "r": "Divide **both** terms of the numerator by $2$."
+       "r": "Divide **both** terms of the numerator by $2$.",
+       "rules": [
+        [
+         "Splitting a fraction",
+         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         "$p = -6$, $q = \\pm 8i$, $r = 2$"
+        ]
+       ],
+       "y": "Dividing a sum by a number divides each part of the sum by it."
       },
       {
        "w": "$= -3 \\pm 4i$",
        "r": "Work out each fraction."
+      },
+      {
+       "k": "Multiplying $-3 \\pm 4i$ by $2$ brings back $-6 \\pm 8i$."
       }
      ],
      "marks": 1
@@ -7658,17 +8011,20 @@ window.UNITS.u2={
       {
        "t": "Factor as $(x - 5)(x + 5)$",
        "fb": "That product is $x^2 - 25$.",
-       "ok": false
+       "ok": false,
+       "y": "Forced a difference of squares onto a sum."
       },
       {
        "t": "Divide by $x$",
        "fb": "That does not isolate $x$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the equation as if every term held an $x$."
       },
       {
        "t": "Say there are no solutions",
        "fb": "There are complex solutions.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at real numbers."
       },
       {
        "t": "Write $x^2 = -25$ and take square roots",
@@ -7678,16 +8034,30 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "With no $x$-term, get $x^2$ alone and take roots."
+      },
+      {
        "f": "[[plot -6 6 -10 60 | fn x^2+25 | pt 0,25 se (0, 25)]]",
        "c": "The graph is always above the x-axis, so x² = −25 has only imaginary solutions."
       },
       {
        "w": "$x^2 = -25$",
-       "r": "Subtract $25$ from both sides. There is no $x$-term, so you can take square roots."
+       "r": "Subtract $25$ from both sides."
       },
       {
        "w": "$x = \\pm\\sqrt{-25} = \\pm 5i$",
-       "r": "Take both roots, with $\\sqrt{-1} = i$."
+       "r": "Take both roots, writing the minus sign as $i$.",
+       "rules": [
+        [
+         "Roots of a negative number",
+         "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+         "$k = 25$"
+        ]
+       ],
+       "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+      },
+      {
+       "k": "Either sign works, because $(\\pm 5i)^2 + 25 = -25 + 25 = 0$."
       }
      ],
      "marks": 1
@@ -7706,31 +8076,44 @@ window.UNITS.u2={
       {
        "t": "$-3 + 2i$",
        "fb": "Only the sign of the imaginary part changes.",
-       "ok": false
+       "ok": false,
+       "y": "Changed the sign of the real part as well."
       },
       {
        "t": "$-3 - 2i$",
        "fb": "The real part is the same for both.",
-       "ok": false
+       "ok": false,
+       "y": "Took the opposite of the whole number."
       },
       {
        "t": "$2 - 3i$",
        "fb": "The parts are not swapped.",
-       "ok": false
+       "ok": false,
+       "y": "Swapped the real and imaginary parts."
       }
      ],
      "sol": [
+      {
+       "p": "Real coefficients make the two non-real roots mirror images, so only one sign changes."
+      },
       {
        "f": "[[plot -2 6 -4 4 | grid | arr 0,0 3,-2 | arr 0,0 3,2 | pt 3,-2 e 3 − 2i | pt 3,2 e 3 + 2i | xl real part | yl imaginary part]]",
        "c": "Conjugates are reflections of each other in the real axis."
       },
       {
-       "w": "$x = p \\pm qi$",
-       "r": "When the coefficients are real, the quadratic formula gives non-real solutions in this form."
+       "w": "$3 - 2i$ and $3 + 2i$",
+       "r": "Keep the real part and change the sign of the imaginary part.",
+       "rules": [
+        [
+         "Conjugate roots",
+         "when the coefficients are real, a root $p + qi$ brings the root $p - qi$",
+         "$p = 3$, $q = -2$"
+        ]
+       ],
+       "y": "The quadratic formula adds and subtracts the same imaginary number."
       },
       {
-       "w": "$3 - 2i$ and $3 + 2i$",
-       "r": "Change the sign of the imaginary part to find the other solution."
+       "k": "Their sum is $6$ and their product $9 + 4 = 13$, both real, so $x^2 - 6x + 13$ has real coefficients."
       }
      ],
      "marks": 1
@@ -7748,14 +8131,28 @@ window.UNITS.u2={
        "text": "Solve $x^2 + 64 = 0$.",
        "sol": [
         {
+         "p": "There is no middle term, so isolate the square and take both roots."
+        },
+        {
          "w": "$x^2 = -64$",
          "r": "Subtract $64$ from both sides.",
          "m": "M1"
         },
         {
          "w": "$x = \\pm\\sqrt{-64} = \\pm 8i$",
-         "r": "Take both square roots, with $\\sqrt{-1} = i$.",
-         "m": "A1"
+         "r": "Take both square roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 64$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
+        },
+        {
+         "k": "Factoring the other way, $(x - 8i)(x + 8i)$ multiplies out to $x^2 + 64$."
         }
        ],
        "ans": "$x = \\pm 8i$"
@@ -7766,6 +8163,9 @@ window.UNITS.u2={
        "text": "Solve $2x^2 + 24 = 0$.",
        "sol": [
         {
+         "p": "Clear the constant and the coefficient first, so that $x^2$ stands alone. Then take roots and simplify."
+        },
+        {
          "w": "$2x^2 = -24$, so $x^2 = -12$",
          "r": "Subtract $24$, then divide by $2$.",
          "m": "M1"
@@ -7773,12 +8173,31 @@ window.UNITS.u2={
         {
          "w": "$x = \\pm\\sqrt{-12} = \\pm\\sqrt{12}\\,i$",
          "r": "Take both square roots and take out $i$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Roots of a negative number",
+           "$u^2 = -k$ with $k > 0$ gives $u = \\pm i\\sqrt{k}$",
+           "$k = 12$"
+          ]
+         ],
+         "y": "Squaring $i\\sqrt{k}$ and squaring $-i\\sqrt{k}$ both give $-k$."
         },
         {
          "w": "$x = \\pm\\sqrt{4 \\times 3}\\,i = \\pm 2\\sqrt{3}\\,i$",
          "r": "Take out the perfect square $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product of roots",
+           "$\\sqrt[n]{ab} = \\sqrt[n]{a} \\cdot \\sqrt[n]{b}$",
+           "$a = 4$, $b = 3$"
+          ]
+         ],
+         "y": "Raise $\\sqrt[n]{a} \\cdot \\sqrt[n]{b}$ to the power $n$ and you get $ab$, so it is the $n$th root of $ab$."
+        },
+        {
+         "k": "Putting it back, $2(\\pm 2\\sqrt{3}\\,i)^2 = 2(-12) = -24$, which cancels the $+24$."
         }
        ],
        "ans": "$x = \\pm 2\\sqrt{3}\\,i$"
@@ -7799,12 +8218,23 @@ window.UNITS.u2={
        "text": "Solve $x^2 + 6x + 25 = 0$.",
        "sol": [
         {
+         "p": "Two roads work: the formula, or completing the square, which is quick because the middle number is even."
+        },
+        {
          "h": "Method 1: Quadratic formula"
         },
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{-6 \\pm \\sqrt{6^2 - 4(1)(25)}}{2(1)}$",
-         "r": "Write the formula. Substitute $a = 1$, $b = 6$ and $c = 25$.",
-         "m": "M1"
+         "w": "$x = \\dfrac{-6 \\pm \\sqrt{6^2 - 4(1)(25)}}{2(1)}$",
+         "r": "Substitute the three coefficients into the formula.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 1$, $b = 6$, $c = 25$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{-6 \\pm \\sqrt{-64}}{2}$",
@@ -7813,13 +8243,29 @@ window.UNITS.u2={
         },
         {
          "w": "$x = \\dfrac{-6 \\pm 8i}{2}$",
-         "r": "$\\sqrt{-64} = 8i$.",
-         "m": "A1"
+         "r": "Rewrite the root with $i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$\\sqrt{-64} = 8i$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$x = -3 \\pm 4i$",
          "r": "Divide both terms by $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Splitting a fraction",
+           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+           "$p = -6$, $q = \\pm 8i$, $r = 2$"
+          ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
          "h": "Method 2: Complete the square"
@@ -7827,17 +8273,41 @@ window.UNITS.u2={
         {
          "w": "$x^2 + 6x + 9 = -25 + 9$",
          "r": "Subtract $25$, then add $3^2 = 9$ to both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Completing the square",
+           "$x^2 + bx + \\left(\\dfrac{b}{2}\\right)^2 = \\left(x + \\dfrac{b}{2}\\right)^2$",
+           "$b = 6$"
+          ]
+         ],
+         "y": "A square of side $x + \\tfrac b2$ is made of $x^2$, two strips of $\\tfrac b2$ by $x$, and a corner square of side $\\tfrac b2$."
         },
         {
          "w": "$(x + 3)^2 = -16$",
          "r": "Write the left side as a square.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = x$, $b = 3$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$x + 3 = \\pm 4i$",
-         "r": "Take both square roots, with $\\sqrt{-16} = 4i$.",
-         "m": "A1"
+         "r": "Take both square roots.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$\\sqrt{-16} = 4i$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$x = -3 \\pm 4i$",
@@ -7845,8 +8315,14 @@ window.UNITS.u2={
          "m": "A1"
         },
         {
+         "h": "Then"
+        },
+        {
          "f": "[[plot -8 2 -4 36 | fn x^2+6x+25 | pt -3,16 s (−3, 16)]]",
          "c": "The graph does not meet the x-axis, so the solutions are not real."
+        },
+        {
+         "k": "Both methods agree. Also the roots add to $-6$ and multiply to $9 + 16 = 25$."
         }
        ],
        "ans": "$x = -3 \\pm 4i$"
@@ -7867,9 +8343,20 @@ window.UNITS.u2={
        "text": "Solve $2x^2 - 2x + 5 = 0$.",
        "sol": [
         {
-         "w": "$x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\dfrac{2 \\pm \\sqrt{(-2)^2 - 4(2)(5)}}{2(2)}$",
-         "r": "Write the formula. Substitute $a = 2$, $b = -2$ and $c = 5$.",
-         "m": "M1"
+         "p": "Substitute carefully into the formula, then divide each term by the common factor."
+        },
+        {
+         "w": "$x = \\dfrac{-(-2) \\pm \\sqrt{(-2)^2 - 4(2)(5)}}{2(2)}$",
+         "r": "Substitute, keeping the sign of $-2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quadratic formula",
+           "if $ax^2 + bx + c = 0$ and $a \\ne 0$, then $x = \\dfrac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+           "$a = 2$, $b = -2$, $c = 5$"
+          ]
+         ],
+         "y": "It is what completing the square gives when it is done once with the letters $a$, $b$ and $c$."
         },
         {
          "w": "$x = \\dfrac{2 \\pm \\sqrt{-36}}{4}$",
@@ -7878,17 +8365,36 @@ window.UNITS.u2={
         },
         {
          "w": "$x = \\dfrac{2 \\pm 6i}{4}$",
-         "r": "$\\sqrt{-36} = 6i$.",
-         "m": "A1"
+         "r": "Rewrite the root with $i$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$\\sqrt{-36} = 6i$"
+          ]
+         ],
+         "y": "The number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$x = \\dfrac{1 \\pm 3i}{2}$, or $\\dfrac{1}{2} \\pm \\dfrac{3}{2}i$",
          "r": "Divide every term by $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "the factor $2$ is in $2$, $6i$ and $4$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "f": "[[plot -3 4 -3 20 | fn 2x^2-2x+5]]",
          "c": "The graph does not meet the x-axis."
+        },
+        {
+         "k": "For these two roots the sum is $1$ and the product is $\\tfrac{1 + 9}{4} = \\tfrac52$, matching $\\tfrac{2}{2}$ and $\\tfrac52$."
         }
        ],
        "ans": "$x = \\dfrac{1 \\pm 3i}{2}$"
@@ -7899,24 +8405,67 @@ window.UNITS.u2={
        "text": "Show that $x = 1 + 2i$ satisfies $x^2 - 2x + 5 = 0$.",
        "sol": [
         {
+         "p": "To test a solution, work out each term with the given number and see whether they total zero."
+        },
+        {
          "w": "$x^2 = (1 + 2i)^2 = 1 + 4i + 4i^2 = -3 + 4i$",
-         "r": "Square $x$, with $i^2 = -1$.",
-         "m": "M1"
+         "r": "Square $x$ first.",
+         "m": "M1",
+         "rules": [
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = 1$, $b = 2i$"
+          ],
+          [
+           "Imaginary unit",
+           "$i^2 = -1$, and $\\sqrt{-k} = i\\sqrt{k}$ for $k > 0$",
+           "$4i^2 = -4$"
+          ]
+         ],
+         "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$.\nThe number $i$ is defined as a square root of $-1$, so $(i\\sqrt{k})^2 = i^2 k = -k$."
         },
         {
          "w": "$-2x = -2(1 + 2i) = -2 - 4i$",
          "r": "Multiply both parts by $-2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "the factor is $-2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x^2 - 2x + 5 = (-3 + 4i) + (-2 - 4i) + 5 = 0$",
          "r": "Add the three terms. The real parts and the imaginary parts both give $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Like terms",
+           "$px^n + qx^n = (p + q)x^n$",
+           "$4i - 4i = 0$"
+          ]
+         ],
+         "y": "$2x^2 + 3x^2$ is two squares and three more squares, five squares in all."
         },
         {
          "w": "$x = 1 + 2i$ is a solution",
          "r": "The left side equals the right side.",
-         "m": "AG"
+         "m": "AG",
+         "rules": [
+          [
+           "Solution of an equation",
+           "a value that makes both sides equal",
+           "the value makes the two sides equal"
+          ]
+         ],
+         "y": "Putting that value in turns the equation into a true statement, so substituting is the test."
+        },
+        {
+         "k": "Completing the square says $(x - 1)^2 = -4$, and $(2i)^2$ is indeed $-4$."
         }
        ],
        "ans": "The left side is $0$, so it is a solution"
@@ -7950,20 +8499,50 @@ window.UNITS.u2={
      "t": "Solve $\\sqrt{x + 2} = x$.",
      "sol": [
       {
+       "p": "The unknown is trapped under a root, so square to free it. Squaring can invent answers, so test each one at the end."
+      },
+      {
        "w": "$x + 2 = x^2$",
-       "r": "Square both sides."
+       "r": "Square both sides.",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = \\sqrt{x + 2}$, $B = x$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
       },
       {
        "w": "$x^2 - x - 2 = 0$, so $(x - 2)(x + 1) = 0$",
-       "r": "Make one side zero, then factor."
+       "r": "Make one side zero, then factor.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -2$, $q = 1$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$x = 2$: $\\sqrt{4} = 2$, true. $x = -1$: $\\sqrt{1} = 1 \\ne -1$, false.",
-       "r": "Check each value in the original equation."
+       "r": "The product is zero for two values. Test each in the original equation.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 2$, $q = x + 1$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
       },
       {
        "w": "$x = 2$",
        "r": "Reject $x = -1$. It is extraneous."
+      },
+      {
+       "k": "On the graph, $y = \\sqrt{x + 2}$ and $y = x$ cross only once, at $(2, 2)$."
       }
      ],
      "ans": "$x = 2$"
@@ -7974,8 +8553,19 @@ window.UNITS.u2={
      "t": "Solve $\\sqrt[3]{2x - 1} = -3$.",
      "sol": [
       {
+       "p": "A cube undoes a cube root, and it keeps the minus sign, so no extra answers can sneak in."
+      },
+      {
        "w": "$2x - 1 = (-3)^3 = -27$",
-       "r": "Cube both sides. A cube root can be negative."
+       "r": "Cube both sides. A cube root can be negative.",
+       "rules": [
+        [
+         "Cubing both sides",
+         "$A = B$ exactly when $A^3 = B^3$",
+         "$A = \\sqrt[3]{2x - 1}$, $B = -3$"
+        ]
+       ],
+       "y": "Each number has only one cube, and cubing keeps the sign, so no false answers appear."
       },
       {
        "w": "$2x = -26$",
@@ -7988,6 +8578,9 @@ window.UNITS.u2={
       {
        "f": "[[plot -20 10 -5 5 | grid | root 1.26,0.5,0,3 | dash 0,-3 | pt -13,-3 nw (−13, −3)]]",
        "c": "A cube root graph goes below zero, so it can reach $-3$."
+      },
+      {
+       "k": "The answer works, since $2(-13) - 1 = -27$ and the number whose cube is $-27$ is $-3$."
       }
      ],
      "ans": "$x = -13$"
@@ -7998,12 +8591,23 @@ window.UNITS.u2={
      "t": "Solve $\\sqrt{3x + 1} - 4 = 0$.",
      "sol": [
       {
+       "p": "Squaring works cleanly only when the root stands alone, so move the $4$ first."
+      },
+      {
        "w": "$\\sqrt{3x + 1} = 4$",
        "r": "Add $4$ to both sides, so that the root is alone."
       },
       {
        "w": "$3x + 1 = 16$",
-       "r": "Square both sides."
+       "r": "Square both sides.",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = \\sqrt{3x + 1}$, $B = 4$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
       },
       {
        "w": "$3x = 15$, so $x = 5$",
@@ -8016,6 +8620,9 @@ window.UNITS.u2={
       {
        "f": "[[plot -2 9 -2 7 | grid | root 1.7320508,-0.3333333,0 | dash 0,4 | pt 5,4 nw (5, 4)]]",
        "c": "$y = \\sqrt{3x + 1}$ reaches $4$ at $x = 5$."
+      },
+      {
+       "k": "Working forwards from $x = 5$: triple it, add one, take the root and take away four, and you land on $0$."
       }
      ],
      "ans": "$x = 5$"
@@ -8062,7 +8669,8 @@ window.UNITS.u2={
       {
        "t": "Square both sides",
        "fb": "Squaring now creates a cross term with the root in it.",
-       "ok": false
+       "ok": false,
+       "y": "Squared before isolating the root."
       },
       {
        "t": "Subtract $2$ from both sides",
@@ -8072,26 +8680,42 @@ window.UNITS.u2={
       {
        "t": "Add $3$ to both sides",
        "fb": "The $3$ is inside the root.",
-       "ok": false
+       "ok": false,
+       "y": "Tried to move a number out from under the root."
       },
       {
        "t": "Divide by $2$",
        "fb": "The $2$ is added, not multiplied.",
-       "ok": false
+       "ok": false,
+       "y": "Read the added $2$ as a factor."
       }
      ],
      "sol": [
+      {
+       "p": "Ask what is outside the root, and remove it before squaring."
+      },
       {
        "w": "$\\sqrt{x - 3} = 5$",
        "r": "Subtract $2$ from both sides, so that the root is alone."
       },
       {
        "w": "$x - 3 = 25$",
-       "r": "Then square both sides."
+       "r": "Then square both sides.",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "$A = \\sqrt{x - 3}$, $B = 5$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
       },
       {
        "w": "$x = 28$",
-       "r": "Add $3$. Check: $\\sqrt{25} + 2 = 7$."
+       "r": "Add $3$."
+      },
+      {
+       "k": "Trying $28$ in the first equation, the root becomes $5$, and adding $2$ gives the required $7$."
       }
      ],
      "marks": 1
@@ -8105,12 +8729,14 @@ window.UNITS.u2={
       {
        "t": "$x^2 - 4$",
        "fb": "Square the whole bracket.",
-       "ok": false
+       "ok": false,
+       "y": "Squared only the $x$."
       },
       {
        "t": "$x^2 - 16$",
        "fb": "That is $(x-4)(x+4)$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared each term separately."
       },
       {
        "t": "$x^2 - 8x + 16$",
@@ -8120,10 +8746,14 @@ window.UNITS.u2={
       {
        "t": "$x^2 + 16$",
        "fb": "The middle term is missing.",
-       "ok": false
+       "ok": false,
+       "y": "Dropped the middle term and kept the sign of $-4$."
       }
      ],
      "sol": [
+      {
+       "p": "Squaring a difference means multiplying it by itself, which creates a middle term."
+      },
       {
        "f": "[[area x −4 | x −4 | x² −4x ; −4x 16]]",
        "c": "The middle parts add to −8x."
@@ -8134,7 +8764,18 @@ window.UNITS.u2={
       },
       {
        "w": "$= x^2 - 4x - 4x + 16 = x^2 - 8x + 16$",
-       "r": "Multiply each term by each term, then combine."
+       "r": "Multiply each term by each term, then combine.",
+       "rules": [
+        [
+         "Square of a binomial",
+         "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+         "$a = x$, $b = 4$"
+        ]
+       ],
+       "y": "The bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
+      },
+      {
+       "k": "Test $x = 10$: the bracket squared is $36$, and $100 - 80 + 16 = 36$."
       }
      ],
      "marks": 1
@@ -8148,12 +8789,14 @@ window.UNITS.u2={
       {
        "t": "Roots are undefined for positive numbers",
        "fb": "They are defined.",
-       "ok": false
+       "ok": false,
+       "y": "Confused this with the domain of a root."
       },
       {
        "t": "The squared equation has fewer solutions",
        "fb": "It can have more, never fewer.",
-       "ok": false
+       "ok": false,
+       "y": "Reversed which equation has more solutions."
       },
       {
        "t": "Two numbers that are opposites have the same square",
@@ -8163,10 +8806,14 @@ window.UNITS.u2={
       {
        "t": "Squaring makes numbers bigger",
        "fb": "That is not the reason.",
-       "ok": false
+       "ok": false,
+       "y": "Described how size changes, not why signs matter."
       }
      ],
      "sol": [
+      {
+       "p": "Think about which information squaring throws away."
+      },
       {
        "f": "[[plot -5 5 -2 18 | fn x^2 | dash 0,9 | pt -3,9 sw −3 | pt 3,9 se 3]]",
        "c": "The numbers 3 and −3 have the same square, so squaring cannot tell them apart."
@@ -8176,8 +8823,19 @@ window.UNITS.u2={
        "r": "Opposite numbers have the same square."
       },
       {
-       "w": "$A^2 = B^2$ is true when $A = B$ **or** $A = -B$",
-       "r": "So the squared equation can have extra solutions. Check each one in the original."
+       "w": "Equal squares mean the two sides are equal **or** opposite",
+       "r": "The squared equation allows both cases, so it can have extra solutions.",
+       "rules": [
+        [
+         "Squaring both sides",
+         "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+         "the two sides may be $3$ and $-3$"
+        ]
+       ],
+       "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
+      },
+      {
+       "k": "A tiny case: $x = 3$ has one solution, but $x^2 = 9$ has two."
       }
      ],
      "marks": 1
@@ -8191,7 +8849,8 @@ window.UNITS.u2={
       {
        "t": "Two",
        "fb": "There are none.",
-       "ok": false
+       "ok": false,
+       "y": "Expected two answers because a squaring step was involved."
       },
       {
        "t": "None",
@@ -8201,26 +8860,42 @@ window.UNITS.u2={
       {
        "t": "One, $x = -3$",
        "fb": "At $x = -3$ the left side is $+1$.",
-       "ok": false
+       "ok": false,
+       "y": "Squared without looking at the sign of the right side."
       },
       {
        "t": "Infinitely many",
        "fb": "The two sides are never equal.",
-       "ok": false
+       "ok": false,
+       "y": "Thought the two sides always matched."
       }
      ],
      "sol": [
+      {
+       "p": "Look at the signs of the two sides before doing any algebra."
+      },
       {
        "f": "[[plot -4 6 -3 5 | grid | fn sqrt(2x+7) ; -3.5 6 | dash 0,-1]]",
        "c": "A square root is never negative, so the graph never reaches y = −1."
       },
       {
        "w": "$\\sqrt{2x + 7} \\ge 0$",
-       "r": "The symbol $\\sqrt{\\phantom{x}}$ means the root that is not negative."
+       "r": "The root symbol means the root that is not negative.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$n = 2$, an even index"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$-1 < 0$",
        "r": "The right side is negative, so the two sides are never equal. There is no real solution."
+      },
+      {
+       "k": "Squaring anyway gives $x = -3$, but there the left side is $1$, not $-1$."
       }
      ],
      "marks": 1
@@ -8238,18 +8913,32 @@ window.UNITS.u2={
        "text": "$\\sqrt{x + 5} = 6$",
        "sol": [
         {
+         "p": "The root is already alone, so one squaring finishes the job."
+        },
+        {
          "w": "$x + 5 = 6^2 = 36$",
          "r": "Square both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{x + 5}$, $B = 6$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
         },
         {
          "w": "$x = 31$",
-         "r": "Subtract $5$. Check: $\\sqrt{31 + 5} = \\sqrt{36} = 6$.",
+         "r": "Subtract $5$.",
          "m": "A1"
         },
         {
          "f": "[[plot -8 40 -2 9 | fn sqrt(x+5) ; -5 40 | dash 0,6 | pt 31,6 se (31, 6)]]",
          "c": ""
+        },
+        {
+         "k": "Substituting, $\\sqrt{31 + 5} = \\sqrt{36} = 6$, so nothing extraneous crept in."
         }
        ],
        "ans": "$x = 31$"
@@ -8260,14 +8949,28 @@ window.UNITS.u2={
        "text": "$\\sqrt[3]{x - 4} = 2$",
        "sol": [
         {
+         "p": "This is a cube root, so cube both sides instead of squaring."
+        },
+        {
          "w": "$x - 4 = 2^3 = 8$",
          "r": "Cube both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cubing both sides",
+           "$A = B$ exactly when $A^3 = B^3$",
+           "$A = \\sqrt[3]{x - 4}$, $B = 2$"
+          ]
+         ],
+         "y": "Each number has only one cube, and cubing keeps the sign, so no false answers appear."
         },
         {
          "w": "$x = 12$",
-         "r": "Add $4$. Check: $\\sqrt[3]{12 - 4} = \\sqrt[3]{8} = 2$.",
+         "r": "Add $4$.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 12$ the left side is $\\sqrt[3]{8}$, which is $2$."
         }
        ],
        "ans": "$x = 12$"
@@ -8288,6 +8991,9 @@ window.UNITS.u2={
        "text": "Solve $2\\sqrt{x - 1} + 3 = 11$.",
        "sol": [
         {
+         "p": "Peel away the layers from the outside: the added $3$, then the factor $2$, then the root."
+        },
+        {
          "w": "$2\\sqrt{x - 1} = 8$, so $\\sqrt{x - 1} = 4$",
          "r": "Subtract $3$, then divide by $2$, so that the root is alone.",
          "m": "M1"
@@ -8295,12 +9001,23 @@ window.UNITS.u2={
         {
          "w": "$x - 1 = 4^2 = 16$",
          "r": "Square both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{x - 1}$, $B = 4$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
         },
         {
          "w": "$x = 17$",
-         "r": "Add $1$. Check: $2\\sqrt{16} + 3 = 8 + 3 = 11$.",
+         "r": "Add $1$.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 17$ the root is worth $4$, so doubling it and adding $3$ really does give $11$."
         }
        ],
        "ans": "$x = 17$"
@@ -8311,9 +9028,20 @@ window.UNITS.u2={
        "text": "Solve $\\sqrt{4x + 9} = \\sqrt{x + 24}$.",
        "sol": [
         {
+         "p": "Both sides are single roots, so one squaring removes them together."
+        },
+        {
          "w": "$4x + 9 = x + 24$",
          "r": "Square both sides. Each side is a single root.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{4x + 9}$, $B = \\sqrt{x + 24}$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
         },
         {
          "w": "$3x = 15$, so $x = 5$",
@@ -8328,6 +9056,9 @@ window.UNITS.u2={
         {
          "f": "[[plot -26 14 -2 9 | fn sqrt(4x+9) ; -2.25 14 | fd sqrt(x+24) ; -24 14 | pt 5,5.385 se x = 5]]",
          "c": ""
+        },
+        {
+         "k": "Both amounts under the roots equal $29$, which is positive, so both roots exist."
         }
        ],
        "ans": "$x = 5$"
@@ -8348,19 +9079,46 @@ window.UNITS.u2={
        "text": "Solve $\\sqrt{2x + 3} = x$. Show which answer is extraneous.",
        "sol": [
         {
+         "p": "Square, solve the quadratic, then let the original equation judge each candidate."
+        },
+        {
          "w": "$2x + 3 = x^2$",
          "r": "Square both sides.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{2x + 3}$, $B = x$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them."
         },
         {
          "w": "$x^2 - 2x - 3 = 0$, so $(x - 3)(x + 1) = 0$",
          "r": "Make one side zero. Two numbers with product $-3$ and sum $-2$ are $-3$ and $1$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -3$, $q = 1$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 3$ or $x = -1$",
          "r": "Set each factor equal to zero. These are possible answers only.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$p = x - 3$, $q = x + 1$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = 3$: $\\; \\sqrt{2(3) + 3} = \\sqrt{9} = 3$",
@@ -8375,6 +9133,9 @@ window.UNITS.u2={
         {
          "f": "[[plot -3 6 -3 6 | grid | fn sqrt(2x+3) ; -1.5 6 | dash 1,0 | pt 3,3 se (3, 3) | open -1,-1]]",
          "c": "The graphs meet only at x = 3. At x = −1 the line is below the x-axis."
+        },
+        {
+         "k": "A square root cannot be negative, so any true solution of $\\sqrt{2x + 3} = x$ needs $x \\ge 0$. Only $3$ qualifies."
         }
        ],
        "ans": "$x = 3$"
@@ -8385,14 +9146,38 @@ window.UNITS.u2={
        "text": "Solve $\\sqrt{x + 7} = x - 5$.",
        "sol": [
         {
+         "p": "The right side has two terms, so squaring it creates a middle term. Test both answers afterwards."
+        },
+        {
          "w": "$x + 7 = (x - 5)^2 = x^2 - 10x + 25$",
          "r": "Square both sides. Remember the middle term.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Squaring both sides",
+           "$A = B$ leads to $A^2 = B^2$, but not the other way round",
+           "$A = \\sqrt{x + 7}$, $B = x - 5$"
+          ],
+          [
+           "Square of a binomial",
+           "$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$",
+           "$a = x$, $b = 5$"
+          ]
+         ],
+         "y": "Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them.\nThe bracket times itself has four products: $a^2$, two matching products $ab$ with the same sign, and $b^2$."
         },
         {
          "w": "$x^2 - 11x + 18 = 0$, so $(x - 9)(x - 2) = 0$",
          "r": "Make one side zero. Two numbers with product $18$ and sum $-11$ are $-9$ and $-2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -9$, $q = -2$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$x = 9$: $\\; \\sqrt{16} = 4 = 9 - 5$. $\\quad x = 2$: $\\; \\sqrt{9} = 3$ but $2 - 5 = -3$",
@@ -8402,6 +9187,9 @@ window.UNITS.u2={
         {
          "f": "[[plot -8 12 -6 7 | grid | fn sqrt(x+7) ; -7 12 | dash 1,-5 | pt 9,4 se (9, 4) | open 2,-3]]",
          "c": "The other answer, x = 2, is extraneous."
+        },
+        {
+         "k": "The right side must not be negative, so a solution needs $x \\ge 5$. That rules out $2$ at a glance."
         }
        ],
        "ans": "$x = 9$"
@@ -8435,12 +9223,34 @@ window.UNITS.u2={
      "t": "Simplify $(3x^2y)^3$.",
      "sol": [
       {
+       "p": "The outside power belongs to every factor inside, the number included."
+      },
+      {
        "w": "$3^3 (x^2)^3 y^3$",
-       "r": "Raise every factor to the power."
+       "r": "Raise every factor to the power.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "three factors, $3$, $x^2$ and $y$, with $n = 3$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
       },
       {
        "w": "$27x^6y^3$",
-       "r": "Multiply the exponents."
+       "r": "Cube the $3$, and multiply the exponents on $x$.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$(x^2)^3 = x^6$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "At $x = 1$ and $y = 1$ both forms give $27$, and at $x = 2$, $y = 1$ both give $12^3 = 1728$."
       }
      ],
      "ans": "$27x^6y^3$"
@@ -8451,8 +9261,19 @@ window.UNITS.u2={
      "t": "Simplify $\\dfrac{4x^{-3}y^2}{8x^2y^{-1}}$ with positive exponents.",
      "sol": [
       {
+       "p": "Treat the numbers and each letter separately, then move anything with a negative exponent across the fraction bar."
+      },
+      {
        "w": "$\\dfrac{4}{8}\\, x^{-3 - 2}\\, y^{2 - (-1)}$",
-       "r": "Divide the numbers and subtract the exponents."
+       "r": "Divide the numbers and subtract the exponents.",
+       "rules": [
+        [
+         "Quotient rule",
+         "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+         "once for $x$ and once for $y$"
+        ]
+       ],
+       "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
       },
       {
        "w": "$\\tfrac{1}{2} x^{-5} y^3$",
@@ -8460,7 +9281,18 @@ window.UNITS.u2={
       },
       {
        "w": "$\\dfrac{y^3}{2x^5}$",
-       "r": "$x^{-5} = \\tfrac{1}{x^5}$, so $x^5$ goes to the bottom."
+       "r": "Send $x^5$ to the bottom.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = x$, $n = 5$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "k": "At $x = 1$, $y = 2$ the original is $\\dfrac{4 \\cdot 4}{8 \\cdot \\frac12} = 4$, and so is $\\dfrac{8}{2}$."
       }
      ],
      "ans": "$\\dfrac{y^3}{2x^5}$"
@@ -8482,7 +9314,8 @@ window.UNITS.u2={
       {
        "t": "$6x^{12}$",
        "fb": "$2^3 = 8$, not $6$.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied $2$ by $3$ instead of cubing it."
       },
       {
        "t": "$8x^{12}$",
@@ -8492,22 +9325,46 @@ window.UNITS.u2={
       {
        "t": "$8x^7$",
        "fb": "A power of a power multiplies exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Added the exponents."
       },
       {
        "t": "$2x^{12}$",
        "fb": "The $2$ is inside the bracket, so it is cubed too.",
-       "ok": false
+       "ok": false,
+       "y": "Raised only the letter to the power."
       }
      ],
      "sol": [
       {
-       "w": "$(ab)^n = a^n b^n$, so $(2x^4)^3 = 2^3 (x^4)^3$",
-       "r": "Raise every factor to the power, including the $2$."
+       "p": "Both factors inside the bracket get cubed."
+      },
+      {
+       "w": "$(2x^4)^3 = 2^3 (x^4)^3$",
+       "r": "Raise every factor to the power, including the $2$.",
+       "rules": [
+        [
+         "Power of a product",
+         "$(ab)^n = a^n b^n$",
+         "$a = 2$, $b = x^4$, $n = 3$"
+        ]
+       ],
+       "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
       },
       {
        "w": "$= 8x^{4 \\times 3} = 8x^{12}$",
-       "r": "For a power of a power, multiply the exponents."
+       "r": "For a power of a power, multiply the exponents.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$m = 4$, $n = 3$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "Written out, $2x^4 \\cdot 2x^4 \\cdot 2x^4$ has $2 \\cdot 2 \\cdot 2 = 8$ and twelve factors of $x$."
       }
      ],
      "marks": 1
@@ -8526,27 +9383,40 @@ window.UNITS.u2={
       {
        "t": "$0$",
        "fb": "A zero exponent does not give zero.",
-       "ok": false
+       "ok": false,
+       "y": "Read the exponent as a factor of zero."
       },
       {
        "t": "$-1$",
        "fb": "The bracket includes the minus sign.",
-       "ok": false
+       "ok": false,
+       "y": "Applied the power before the bracket."
       },
       {
        "t": "$-5$",
        "fb": "That is the power $1$.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up exponent $0$ with exponent $1$."
       }
      ],
      "sol": [
       {
-       "w": "$a^0 = 1$ for $a \\ne 0$",
-       "r": "Write the rule. The base here is $-5$, which is not $0$."
+       "p": "The base is everything in the bracket, and it is not zero."
       },
       {
-       "w": "$(-5)^0 = \\dfrac{(-5)^1}{(-5)^1} = 1$",
-       "r": "It follows from subtracting equal exponents: $1 - 1 = 0$."
+       "w": "$(-5)^0 = 1$",
+       "r": "The base is $-5$, which is not $0$.",
+       "rules": [
+        [
+         "Zero exponent",
+         "$a^0 = 1$ when $a \\ne 0$",
+         "$a = -5$"
+        ]
+       ],
+       "y": "$\\dfrac{a^3}{a^3}$ is $1$, and the quotient rule writes it as $a^{3-3} = a^0$."
+      },
+      {
+       "k": "Divide a power by itself: $\\dfrac{(-5)^2}{(-5)^2} = 1$, and subtracting exponents calls the same thing $(-5)^0$."
       }
      ],
      "marks": 1
@@ -8565,27 +9435,44 @@ window.UNITS.u2={
       {
        "t": "$-9$",
        "fb": "The exponent does not make the value negative.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the minus sign in the exponent as a minus on the answer."
       },
       {
        "t": "$\\dfrac{1}{6}$",
        "fb": "$3^2 = 9$, not $6$.",
-       "ok": false
+       "ok": false,
+       "y": "Computed $3 \\times 2$ in place of $3^2$."
       },
       {
        "t": "$-6$",
        "fb": "An exponent is not multiplication by the base.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied base by exponent."
       }
      ],
      "sol": [
       {
-       "w": "$a^{-n} = \\dfrac{1}{a^n}$",
-       "r": "Write the rule. A negative exponent means the reciprocal."
+       "p": "A minus sign in an exponent turns the power upside down."
       },
       {
-       "w": "$3^{-2} = \\dfrac{1}{3^2} = \\dfrac{1}{9}$",
-       "r": "Substitute $a = 3$ and $n = 2$. The result is positive."
+       "w": "$3^{-2} = \\dfrac{1}{3^2}$",
+       "r": "A negative exponent means the reciprocal.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 3$, $n = 2$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+      },
+      {
+       "w": "$= \\dfrac{1}{9}$",
+       "r": "Square the $3$. The result is positive."
+      },
+      {
+       "k": "Following the pattern $3^1 = 3$, $3^0 = 1$, each step down divides by $3$, so $3^{-2} = \\tfrac19$."
       }
      ],
      "marks": 1
@@ -8599,7 +9486,8 @@ window.UNITS.u2={
       {
        "t": "$ab = 10$",
        "fb": "Multiplying exponents belongs to a power of a power.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied where the rule adds."
       },
       {
        "t": "$a + b = 10$",
@@ -8609,22 +9497,46 @@ window.UNITS.u2={
       {
        "t": "$a = b = 5$",
        "fb": "Other pairs also add to $10$.",
-       "ok": false
+       "ok": false,
+       "y": "Took one possible pair to be the only one."
       },
       {
        "t": "$a - b = 10$",
        "fb": "That is for division.",
-       "ok": false
+       "ok": false,
+       "y": "Used the rule for dividing powers."
       }
      ],
      "sol": [
       {
+       "p": "Write the left side as a single power of $2$, then compare."
+      },
+      {
        "w": "$2^a \\cdot 2^b = 2^{a + b}$",
-       "r": "To multiply powers of the same base, add the exponents."
+       "r": "To multiply powers of the same base, add the exponents.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$m = a$, $n = b$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$2^{a + b} = 2^{10}$, so $a + b = 10$",
-       "r": "The bases are equal, so the exponents are equal."
+       "r": "The bases are equal, so the exponents are equal.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Try $a = 3$ and $b = 7$: $8 \\times 128 = 1024$, which is $2^{10}$."
       }
      ],
      "marks": 1
@@ -8642,9 +9554,23 @@ window.UNITS.u2={
        "text": "$x^5 \\cdot x^{-2}$",
        "sol": [
         {
+         "p": "Same base and multiplication: combine the exponents, minding the sign."
+        },
+        {
          "w": "$x^{5 + (-2)} = x^3$",
-         "r": "Use $a^m \\cdot a^n = a^{m + n}$.",
-         "m": "A1"
+         "r": "Add the exponents.",
+         "m": "A1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$m = 5$, $n = -2$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+        },
+        {
+         "k": "Five factors of $x$ on top and two underneath leave three."
         }
        ],
        "ans": "$x^3$"
@@ -8655,14 +9581,28 @@ window.UNITS.u2={
        "text": "$\\dfrac{6a^8}{2a^3}$",
        "sol": [
         {
+         "p": "Handle the numbers and the powers as two separate divisions."
+        },
+        {
          "w": "$\\dfrac{6}{2} \\cdot a^{8 - 3}$",
-         "r": "Divide the numbers. Use $\\tfrac{a^m}{a^n} = a^{m - n}$ for the powers.",
-         "m": "M1"
+         "r": "Divide the numbers, and subtract the exponents.",
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$m = 8$, $n = 3$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$3a^5$",
          "r": "Work out the number and the exponent.",
          "m": "A1"
+        },
+        {
+         "k": "Multiplication undoes the division: $3a^5$ times the bottom, $2a^3$, rebuilds $6a^8$."
         }
        ],
        "ans": "$3a^5$"
@@ -8673,9 +9613,23 @@ window.UNITS.u2={
        "text": "$4^{-2}$",
        "sol": [
         {
+         "p": "Flip first, then square."
+        },
+        {
          "w": "$\\dfrac{1}{4^2} = \\dfrac{1}{16}$",
-         "r": "Use $a^{-n} = \\tfrac{1}{a^n}$.",
-         "m": "A1"
+         "r": "A negative exponent means the reciprocal.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = 4$, $n = 2$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "k": "Multiplying $\\tfrac{1}{16}$ by $4^2$ gives $1$, as $4^{-2} \\cdot 4^2 = 4^0$ should."
         }
        ],
        "ans": "$\\dfrac{1}{16}$"
@@ -8696,22 +9650,49 @@ window.UNITS.u2={
        "text": "Simplify $(2x^{-3}y)^{-2}$ with positive exponents.",
        "sol": [
         {
+         "p": "There are two sensible orders: give every factor the power, or deal with the minus sign first."
+        },
+        {
          "h": "Method 1: Raise each factor to the power"
         },
         {
          "w": "$2^{-2} \\cdot (x^{-3})^{-2} \\cdot y^{-2}$",
-         "r": "Use $(ab)^n = a^n b^n$ for all three factors.",
-         "m": "M1"
+         "r": "Give all three factors the power $-2$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "three factors, $2$, $x^{-3}$ and $y$, with $n = -2$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "w": "$= 2^{-2} x^6 y^{-2}$",
          "r": "Multiply the exponents: $-3 \\times (-2) = 6$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$m = -3$, $n = -2$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$= \\dfrac{x^6}{4y^2}$",
-         "r": "Move the factors with negative exponents to the bottom, with $2^2 = 4$.",
-         "m": "A1"
+         "r": "Move the factors with negative exponents to the bottom.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$2^{-2} = \\tfrac14$ and $y^{-2} = \\tfrac{1}{y^2}$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "h": "Method 2: Take the reciprocal first"
@@ -8719,17 +9700,47 @@ window.UNITS.u2={
         {
          "w": "$\\dfrac{1}{(2x^{-3}y)^2}$",
          "r": "The outside exponent is negative, so take the reciprocal.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "the base is the whole bracket, $n = 2$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "w": "$= \\dfrac{1}{4x^{-6}y^2}$",
          "r": "Square each factor on the bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$n = 2$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$."
         },
         {
          "w": "$= \\dfrac{x^6}{4y^2}$",
-         "r": "$x^{-6}$ on the bottom becomes $x^6$ on the top.",
-         "m": "A1"
+         "r": "A negative power on the bottom moves to the top.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$\\tfrac{1}{x^{-6}} = x^6$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "At $x = 1$, $y = 1$ the original is $2^{-2} = \\tfrac14$, and the answer is $\\tfrac14$ too."
         }
        ],
        "ans": "$\\dfrac{x^6}{4y^2}$"
@@ -8740,14 +9751,36 @@ window.UNITS.u2={
        "text": "Evaluate $\\left(\\dfrac{2}{3}\\right)^{-3}$.",
        "sol": [
         {
+         "p": "A negative exponent on a fraction turns it upside down, which makes the rest easy."
+        },
+        {
          "w": "$\\left(\\dfrac{3}{2}\\right)^3$",
-         "r": "A negative exponent means the reciprocal, so turn the fraction over.",
-         "m": "M1"
+         "r": "Turn the fraction over and drop the minus sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = \\tfrac23$, $n = 3$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "w": "$= \\dfrac{3^3}{2^3} = \\dfrac{27}{8}$",
          "r": "Cube the top and the bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a quotient",
+           "$\\left(\\dfrac{a}{b}\\right)^n = \\dfrac{a^n}{b^n}$",
+           "$a = 3$, $b = 2$, $n = 3$"
+          ]
+         ],
+         "y": "The fraction is used as a factor $n$ times, so the tops multiply together and so do the bottoms."
+        },
+        {
+         "k": "The positive power is $\\left(\\tfrac23\\right)^3 = \\tfrac{8}{27}$, and $\\tfrac{8}{27} \\times \\tfrac{27}{8} = 1$."
         }
        ],
        "ans": "$\\dfrac{27}{8}$"
@@ -8768,14 +9801,38 @@ window.UNITS.u2={
        "text": "Simplify $\\dfrac{(3m^2n^{-1})^3}{9m^{-1}n^4}$ with positive exponents.",
        "sol": [
         {
+         "p": "Finish the power on top first. Then divide numbers and each letter separately."
+        },
+        {
          "w": "$(3m^2n^{-1})^3 = 3^3 m^6 n^{-3} = 27m^6n^{-3}$",
-         "r": "Cube every factor on the top. Multiply the exponents.",
-         "m": "M1"
+         "r": "Cube every factor on the top.",
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a product",
+           "$(ab)^n = a^n b^n$",
+           "$n = 3$"
+          ],
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "the exponents $2$ and $-1$ are each multiplied by $3$"
+          ]
+         ],
+         "y": "$(ab)^3 = ab \\cdot ab \\cdot ab$. Regroup the factors to get $a^3 b^3$.\n$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$\\dfrac{27}{9} \\cdot m^{6 - (-1)} \\cdot n^{-3 - 4}$",
          "r": "Divide the numbers and subtract the exponents of each letter.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "once for $m$ and once for $n$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$= 3m^7n^{-7}$",
@@ -8784,8 +9841,19 @@ window.UNITS.u2={
         },
         {
          "w": "$= \\dfrac{3m^7}{n^7}$",
-         "r": "Write $n^{-7}$ as $\\tfrac{1}{n^7}$.",
-         "m": "A1"
+         "r": "Move the negative power to the bottom.",
+         "m": "A1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = n$, exponent $7$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
+        },
+        {
+         "k": "With $m = 1$ and $n = 1$ the original is $\\tfrac{27}{9} = 3$, matching the answer."
         }
        ],
        "ans": "$\\dfrac{3m^7}{n^7}$"
@@ -8819,12 +9887,31 @@ window.UNITS.u2={
      "t": "Evaluate $27^{2/3}$.",
      "sol": [
       {
+       "p": "Split the fraction into a root and a power. Doing the root first keeps the numbers small."
+      },
+      {
        "w": "$(\\sqrt[3]{27})^2$",
-       "r": "Denominator $3$ means cube root. Numerator $2$ means square."
+       "r": "Denominator $3$ means cube root. Numerator $2$ means square.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 27$, $m = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$3^2$",
-       "r": "$\\sqrt[3]{27} = 3$, because $3^3 = 27$."
+       "r": "Find the number whose cube is $27$.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$3^3 = 27$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
       },
       {
        "w": "$9$",
@@ -8833,6 +9920,9 @@ window.UNITS.u2={
       {
        "f": "[[solid box 3 3 3 | w 3 | h 3 | d 3 | cap volume 27]]",
        "c": "A cube with volume $27$ has edges of length $27^{1/3} = 3$. Each face has area $27^{2/3} = 9$."
+      },
+      {
+       "k": "The other order agrees: $27^2 = 729$, and the cube root of $729$ is $9$, because $9^3 = 729$."
       }
      ],
      "ans": "$9$"
@@ -8843,12 +9933,34 @@ window.UNITS.u2={
      "t": "Evaluate $16^{-3/4}$.",
      "sol": [
       {
+       "p": "Deal with the minus sign first, then the root, then the power."
+      },
+      {
        "w": "$\\dfrac{1}{16^{3/4}}$",
-       "r": "The negative sign means reciprocal."
+       "r": "The negative sign means reciprocal.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 16$, $n = \\tfrac34$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$\\dfrac{1}{(\\sqrt[4]{16})^3} = \\dfrac{1}{2^3}$",
-       "r": "Fourth root, then cube."
+       "r": "Fourth root, then cube.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 16$, $m = 3$, $n = 4$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
+      },
+      {
+       "k": "Since $16 = 2^4$, the power is $(2^4)^{-3/4} = 2^{-3}$, which is one eighth again."
       }
      ],
      "ans": "$\\dfrac{1}{8}$"
@@ -8859,16 +9971,38 @@ window.UNITS.u2={
      "t": "Write $\\sqrt[3]{x^5}\\cdot\\sqrt{x}$ as a single power.",
      "sol": [
       {
+       "p": "Write both roots as powers of $x$, so that the exponent rules can combine them."
+      },
+      {
        "w": "$x^{5/3} \\cdot x^{1/2}$",
-       "r": "Change each root to a fraction exponent."
+       "r": "Change each root to a fraction exponent.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$\\sqrt[3]{x^5} = x^{5/3}$ and $\\sqrt{x} = x^{1/2}$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$x^{10/6 + 3/6}$",
-       "r": "Add the exponents with the common denominator $6$."
+       "r": "Add the exponents with the common denominator $6$.",
+       "rules": [
+        [
+         "Product rule",
+         "$a^m \\cdot a^n = a^{m+n}$",
+         "$m = \\tfrac53$, $n = \\tfrac12$"
+        ]
+       ],
+       "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
       },
       {
        "w": "$x^{13/6}$",
        "r": "Add the tops."
+      },
+      {
+       "k": "Put $x = 64$: the original is $\\sqrt[3]{64^5} \\cdot 8 = 1024 \\cdot 8 = 2^{13}$, and $64^{13/6} = 2^{13}$."
       }
      ],
      "ans": "$x^{13/6}$"
@@ -8890,7 +10024,8 @@ window.UNITS.u2={
       {
        "t": "$x^{-4}$",
        "fb": "That is $\\dfrac{1}{x^4}$.",
-       "ok": false
+       "ok": false,
+       "y": "Confused a fraction exponent with a negative one."
       },
       {
        "t": "$\\sqrt[4]{x}$",
@@ -8900,26 +10035,34 @@ window.UNITS.u2={
       {
        "t": "$\\dfrac{x}{4}$",
        "fb": "A fraction exponent is not division of the base.",
-       "ok": false
+       "ok": false,
+       "y": "Read the fraction as a division of $x$."
       },
       {
        "t": "$4\\sqrt{x}$",
        "fb": "The $4$ is the index of the root.",
-       "ok": false
+       "ok": false,
+       "y": "Put the $4$ outside as a multiplier instead of as the index."
       }
      ],
      "sol": [
       {
-       "w": "$a^{1/n} = \\sqrt[n]{a}$",
-       "r": "Write the definition. The denominator is the root."
+       "p": "Look at the denominator: it names the root."
       },
       {
        "w": "$x^{1/4} = \\sqrt[4]{x}$",
-       "r": "Substitute $n = 4$."
+       "r": "The denominator $4$ is the root, and the numerator $1$ changes nothing.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$m = 1$, $n = 4$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
-       "w": "$(x^{1/4})^4 = x^{4/4} = x$",
-       "r": "Check: raising it to the power $4$ gives $x$."
+       "k": "Raising to the fourth power undoes it: $(x^{1/4})^4 = x^{4/4} = x$."
       }
      ],
      "marks": 1
@@ -8933,12 +10076,14 @@ window.UNITS.u2={
       {
        "t": "$\\sqrt{8^3}$",
        "fb": "The root and the power are swapped.",
-       "ok": false
+       "ok": false,
+       "y": "Used the numerator as the root."
       },
       {
        "t": "$64$",
        "fb": "You still need the cube root.",
-       "ok": false
+       "ok": false,
+       "y": "Cubed and then stopped."
       },
       {
        "t": "$4$",
@@ -8948,17 +10093,40 @@ window.UNITS.u2={
       {
        "t": "$\\dfrac{16}{3}$",
        "fb": "A fraction exponent is not multiplication.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the base by the fraction."
       }
      ],
      "sol": [
       {
-       "w": "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$, so $8^{2/3} = (\\sqrt[3]{8})^2$",
-       "r": "The denominator $3$ is the root and the numerator $2$ is the power."
+       "p": "Bottom number for the root, top number for the power."
+      },
+      {
+       "w": "$8^{2/3} = (\\sqrt[3]{8})^2$",
+       "r": "The denominator $3$ is the root and the numerator $2$ is the power.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 8$, $m = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$= 2^2 = 4$",
-       "r": "$\\sqrt[3]{8} = 2$, because $2^3 = 8$. Then square."
+       "r": "Take the cube root, then square.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$2^3 = 8$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Because $8 = 2^3$, the expression is $2^{3 \\times 2/3} = 2^2$."
       }
      ],
      "marks": 1
@@ -8972,17 +10140,20 @@ window.UNITS.u2={
       {
        "t": "$x^{14}$",
        "fb": "A root does not multiply the power.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied by the index instead of dividing."
       },
       {
        "t": "$x^{5}$",
        "fb": "Subtracting $2$ is not a rule.",
-       "ok": false
+       "ok": false,
+       "y": "Took away the index from the exponent."
       },
       {
        "t": "$x^{2/7}$",
        "fb": "The numerator is the power.",
-       "ok": false
+       "ok": false,
+       "y": "Put the power underneath and the root on top."
       },
       {
        "t": "$x^{7/2}$",
@@ -8992,12 +10163,34 @@ window.UNITS.u2={
      ],
      "sol": [
       {
+       "p": "A square root halves the exponent."
+      },
+      {
        "w": "$\\sqrt{x^7} = (x^7)^{1/2}$",
-       "r": "A square root is the power $\\tfrac{1}{2}$."
+       "r": "A square root is the power $\\tfrac{1}{2}$.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$m = 1$, $n = 2$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$= x^{7 \\times 1/2} = x^{7/2}$",
-       "r": "Multiply the exponents. The power is on the top and the root is on the bottom."
+       "r": "Multiply the exponents. The power is on the top and the root is on the bottom.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$m = 7$, $n = \\tfrac12$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
+      },
+      {
+       "k": "Squaring the result gives $x^{7/2 \\times 2} = x^7$, as it should."
       }
      ],
      "marks": 1
@@ -9011,12 +10204,14 @@ window.UNITS.u2={
       {
        "t": "Divide $81$ by $4$",
        "fb": "That is not a root.",
-       "ok": false
+       "ok": false,
+       "y": "Turned the denominator into a division."
       },
       {
        "t": "Multiply $81$ by $\\tfrac{3}{4}$",
        "fb": "That is not what the exponent means.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the exponent as a multiplier."
       },
       {
        "t": "Take the fourth root of $81$",
@@ -9026,17 +10221,40 @@ window.UNITS.u2={
       {
        "t": "Cube $81$",
        "fb": "That gives a huge number.",
-       "ok": false
+       "ok": false,
+       "y": "Began with the power, which makes the numbers huge."
       }
      ],
      "sol": [
       {
+       "p": "Choose the order that keeps the arithmetic small."
+      },
+      {
        "w": "$81^{3/4} = (\\sqrt[4]{81})^3$",
-       "r": "The denominator $4$ is the root. Take it first to keep the numbers small."
+       "r": "The denominator $4$ is the root. Take it first to keep the numbers small.",
+       "rules": [
+        [
+         "Rational exponent",
+         "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+         "$a = 81$, $m = 3$, $n = 4$"
+        ]
+       ],
+       "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
       },
       {
        "w": "$= 3^3 = 27$",
-       "r": "$\\sqrt[4]{81} = 3$, because $3^4 = 81$. Then cube."
+       "r": "Find the fourth root, then cube.",
+       "rules": [
+        [
+         "Meaning of an nth root",
+         "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+         "$3^4 = 81$"
+        ]
+       ],
+       "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+      },
+      {
+       "k": "Writing $81$ as $3^4$ gives $3^{4 \\times 3/4} = 3^3$, with no root to find."
       }
      ],
      "marks": 1
@@ -9054,14 +10272,36 @@ window.UNITS.u2={
        "text": "$49^{1/2}$ and $125^{1/3}$",
        "sol": [
         {
+         "p": "A fraction exponent with $1$ on top is simply a root."
+        },
+        {
          "w": "$49^{1/2} = \\sqrt{49} = 7$",
          "r": "The power $\\tfrac{1}{2}$ is a square root.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$m = 1$, $n = 2$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$125^{1/3} = \\sqrt[3]{125} = 5$",
-         "r": "The power $\\tfrac{1}{3}$ is a cube root, and $5^3 = 125$.",
-         "m": "A1"
+         "r": "The power $\\tfrac{1}{3}$ is a cube root.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$5^3 = 125$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "Undo each root: $7^2 = 49$ and $5^3 = 125$."
         }
        ],
        "ans": "$7$ and $5$"
@@ -9072,14 +10312,36 @@ window.UNITS.u2={
        "text": "$32^{3/5}$",
        "sol": [
         {
+         "p": "Take the fifth root first, then cube the small number that results."
+        },
+        {
          "w": "$32^{3/5} = (\\sqrt[5]{32})^3$",
          "r": "The denominator $5$ is the root and the numerator $3$ is the power.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = 32$, $m = 3$, $n = 5$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$= 2^3 = 8$",
-         "r": "$\\sqrt[5]{32} = 2$, because $2^5 = 32$. Then cube.",
-         "m": "A1"
+         "r": "Find the fifth root, then cube.",
+         "m": "A1",
+         "rules": [
+          [
+           "Meaning of an nth root",
+           "$\\sqrt[n]{a} = b$ when $b^n = a$, with $b \\ge 0$ if $n$ is even",
+           "$2^5 = 32$"
+          ]
+         ],
+         "y": "A root undoes a power. Since $2^3 = 8$, the cube root of $8$ is $2$."
+        },
+        {
+         "k": "With $32 = 2^5$, the exponents multiply to $5 \\times \\tfrac35 = 3$, giving $2^3$."
         }
        ],
        "ans": "$8$"
@@ -9100,19 +10362,54 @@ window.UNITS.u2={
        "text": "Evaluate $\\left(\\dfrac{4}{25}\\right)^{-3/2}$.",
        "sol": [
         {
+         "p": "Handle the three parts of the exponent in turn: the sign, the denominator, then the numerator."
+        },
+        {
          "w": "$\\left(\\dfrac{25}{4}\\right)^{3/2}$",
          "r": "The exponent is negative, so take the reciprocal of the fraction.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = \\tfrac{4}{25}$, $n = \\tfrac32$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "w": "$= \\left(\\sqrt{\\dfrac{25}{4}}\\right)^3 = \\left(\\dfrac{5}{2}\\right)^3$",
          "r": "The denominator $2$ means square root. Take it before you cube.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$m = 3$, $n = 2$"
+          ],
+          [
+           "Quotient of roots",
+           "$\\sqrt[n]{\\dfrac{a}{b}} = \\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$",
+           "$a = 25$, $b = 4$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$.\nRaise $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}}$ to the power $n$ and you get $\\dfrac{a}{b}$, so it is the $n$th root of $\\dfrac{a}{b}$."
         },
         {
          "w": "$= \\dfrac{125}{8}$",
          "r": "Cube the top and the bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a quotient",
+           "$\\left(\\dfrac{a}{b}\\right)^n = \\dfrac{a^n}{b^n}$",
+           "$a = 5$, $b = 2$, $n = 3$"
+          ]
+         ],
+         "y": "The fraction is used as a factor $n$ times, so the tops multiply together and so do the bottoms."
+        },
+        {
+         "k": "The base is below $1$ and the exponent is negative, so the value must exceed $1$. Indeed $\\tfrac{125}{8} = 15.625$."
         }
        ],
        "ans": "$\\dfrac{125}{8}$"
@@ -9123,14 +10420,28 @@ window.UNITS.u2={
        "text": "Write $\\sqrt[4]{a^3}$ with a rational exponent.",
        "sol": [
         {
-         "w": "$\\sqrt[n]{a^m} = a^{m/n}$ with $n = 4$ and $m = 3$",
-         "r": "The root goes on the bottom and the power goes on the top.",
-         "m": "M1"
+         "p": "The index of the root goes under the fraction line, and the power goes on top."
+        },
+        {
+         "w": "Root index $4$, power $3$",
+         "r": "Read the two numbers from the radical.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$m = 3$, $n = 4$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$a^{3/4}$",
-         "r": "Substitute the two numbers.",
+         "r": "Put the index underneath.",
          "m": "A1"
+        },
+        {
+         "k": "Raising $a^{3/4}$ to the fourth power gives $a^3$, which is what a fourth root of $a^3$ must do."
         }
        ],
        "ans": "$a^{3/4}$"
@@ -9151,24 +10462,54 @@ window.UNITS.u2={
        "text": "Simplify $\\dfrac{x^{3/4}\\cdot \\sqrt{x}}{\\sqrt[4]{x}}$ as a single power, for $x > 0$.",
        "sol": [
         {
+         "p": "Turn every root into a fraction exponent. Then the problem is only adding and subtracting fractions."
+        },
+        {
          "w": "$\\dfrac{x^{3/4} \\cdot x^{1/2}}{x^{1/4}}$",
-         "r": "Write each root as a power: $\\sqrt{x} = x^{1/2}$ and $\\sqrt[4]{x} = x^{1/4}$.",
-         "m": "M1"
+         "r": "Write each root as a power.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$\\sqrt{x} = x^{1/2}$ and $\\sqrt[4]{x} = x^{1/4}$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$x^{3/4 + 2/4} = x^{5/4}$ on the top",
          "r": "Add the exponents with the common denominator $4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$m = \\tfrac34$, $n = \\tfrac12$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$x^{5/4 - 1/4}$",
          "r": "Subtract the exponent of the bottom.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Quotient rule",
+           "$\\dfrac{a^m}{a^n} = a^{m-n}$",
+           "$m = \\tfrac54$, $n = \\tfrac14$"
+          ]
+         ],
+         "y": "Dividing cancels matching factors: $\\dfrac{5^3}{5^2} = \\dfrac{5 \\cdot 5 \\cdot 5}{5 \\cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule."
         },
         {
          "w": "$x^{4/4} = x$",
          "r": "Work out the exponent.",
          "m": "A1"
+        },
+        {
+         "k": "Test $x = 16$: the top is $8 \\cdot 4 = 32$, the bottom is $2$, and the quotient is $16$."
         }
        ],
        "ans": "$x$"
@@ -9179,17 +10520,36 @@ window.UNITS.u2={
        "text": "Solve $x^{2/3} = 25$ for $x > 0$.",
        "sol": [
         {
+         "p": "Undo the exponent, either all at once with its reciprocal or in two smaller steps."
+        },
+        {
          "h": "Method 1: Use the reciprocal power"
         },
         {
          "w": "$\\left(x^{2/3}\\right)^{3/2} = 25^{3/2}$",
          "r": "Raise both sides to the power $\\tfrac{3}{2}$, because $\\tfrac{2}{3} \\times \\tfrac{3}{2} = 1$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$m = \\tfrac23$, $n = \\tfrac32$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
         },
         {
          "w": "$x = (\\sqrt{25})^3 = 5^3$",
          "r": "Take the square root first, then cube.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$a = 25$, $m = 3$, $n = 2$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$x = 125$",
@@ -9202,17 +10562,47 @@ window.UNITS.u2={
         {
          "w": "$(\\sqrt[3]{x})^2 = 25$",
          "r": "Write the power as a root and a square.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$m = 2$, $n = 3$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$\\sqrt[3]{x} = 5$",
          "r": "Take the square root. Use only $5$, because $x > 0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Square roots of a number",
+           "$x^2 = a$ with $a > 0$ gives $x = \\pm\\sqrt{a}$",
+           "$\\pm 5$, of which only $5$ fits here"
+          ]
+         ],
+         "y": "A negative number squared is positive, so both signs give back $a$."
         },
         {
          "w": "$x = 5^3 = 125$",
          "r": "Cube both sides.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Cubing both sides",
+           "$A = B$ exactly when $A^3 = B^3$",
+           "$A = \\sqrt[3]{x}$, $B = 5$"
+          ]
+         ],
+         "y": "Each number has only one cube, and cubing keeps the sign, so no false answers appear."
+        },
+        {
+         "h": "Then"
+        },
+        {
+         "k": "Cube root of $125$ is $5$, and $5$ squared is $25$, as the equation asks."
         }
        ],
        "ans": "$x = 125$"
@@ -9246,12 +10636,23 @@ window.UNITS.u2={
      "t": "Solve $2^{x + 1} = 32$.",
      "sol": [
       {
+       "p": "The unknown is in an exponent, so write $32$ with the same base as the left side and compare."
+      },
+      {
        "w": "$2^{x + 1} = 2^5$",
        "r": "Write $32$ as a power of $2$."
       },
       {
        "w": "$x + 1 = 5$",
-       "r": "The bases match, so the exponents match."
+       "r": "The bases match, so the exponents match.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
       },
       {
        "w": "$x = 4$",
@@ -9260,6 +10661,9 @@ window.UNITS.u2={
       {
        "f": "[[plot -3 6 -5 42 | grid | fn 2^(x+1) | dash 0,32 | pt 4,32 nw (4, 32)]]",
        "c": "$y = 2^{x + 1}$ reaches $32$ at $x = 4$."
+      },
+      {
+       "k": "Put $4$ back in: the exponent becomes $5$, and five twos multiplied together make $32$."
       }
      ],
      "ans": "$x = 4$"
@@ -9270,20 +10674,42 @@ window.UNITS.u2={
      "t": "Solve $9^{x} = 27^{x - 1}$.",
      "sol": [
       {
+       "p": "Neither base is a power of the other, yet both are powers of $3$."
+      },
+      {
        "w": "$(3^2)^x = (3^3)^{x - 1}$",
-       "r": "$9 = 3^2$ and $27 = 3^3$, so use base $3$."
+       "r": "Replace $9$ and $27$ by powers of $3$."
       },
       {
        "w": "$3^{2x} = 3^{3(x - 1)}$",
-       "r": "For a power of a power, multiply the exponents."
+       "r": "For a power of a power, multiply the exponents.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "inner exponents $2$ and $3$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$."
       },
       {
        "w": "$2x = 3x - 3$",
-       "r": "The bases match, so set the exponents equal."
+       "r": "The bases match, so set the exponents equal.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $3$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
       },
       {
        "w": "$x = 3$",
        "r": "Subtract $2x$ and add $3$ on both sides."
+      },
+      {
+       "k": "Both sides come to $729$: $9^3 = 729$ and $27^2 = 729$."
       }
      ],
      "ans": "$x = 3$"
@@ -9294,16 +10720,40 @@ window.UNITS.u2={
      "t": "Solve $4^x = \\dfrac{1}{8}$.",
      "sol": [
       {
+       "p": "A fraction on the right is no obstacle: a negative exponent writes it as a power of $2$."
+      },
+      {
        "w": "$(2^2)^x = \\dfrac{1}{2^3}$",
        "r": "Write $4$ and $8$ as powers of $2$."
       },
       {
        "w": "$2^{2x} = 2^{-3}$",
-       "r": "Multiply the exponents on the left. A reciprocal is a negative exponent."
+       "r": "Multiply the exponents on the left, and write the reciprocal with a minus sign.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$m = 2$, $n = x$"
+        ],
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$a = 2$, $n = 3$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nEach step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$2x = -3$",
-       "r": "The bases match, so the exponents match."
+       "r": "The bases match, so the exponents match.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $2$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
       },
       {
        "w": "$x = -\\tfrac{3}{2}$",
@@ -9312,6 +10762,9 @@ window.UNITS.u2={
       {
        "f": "[[plot -4 2 -0.2 1.6 | grid | fn 4^x | dash 0,0.125 | pt -1.5,0.125 nw (−3/2, 1/8)]]",
        "c": "$y = 4^x$ has the value $\\tfrac{1}{8}$ at $x = -\\tfrac{3}{2}$."
+      },
+      {
+       "k": "Working forwards, $4^{-3/2} = (\\sqrt4)^{-3} = 2^{-3}$, which is $\\tfrac18$."
       }
      ],
      "ans": "$x = -\\tfrac{3}{2}$"
@@ -9361,12 +10814,14 @@ window.UNITS.u2={
       {
        "t": "Set $x = 125 \\div 25$",
        "fb": "An exponent is not a multiplier.",
-       "ok": false
+       "ok": false,
+       "y": "Read the exponent as a coefficient."
       },
       {
        "t": "Divide both sides by $25$",
        "fb": "The variable stays in the exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Divided as if $x$ multiplied the base."
       },
       {
        "t": "Write both sides as powers of $5$",
@@ -9376,21 +10831,41 @@ window.UNITS.u2={
       {
        "t": "Take the square root of $125$",
        "fb": "That does not remove the variable exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Used a root that has nothing to do with the unknown."
       }
      ],
      "sol": [
       {
+       "p": "Both numbers are powers of the same small number."
+      },
+      {
        "w": "$(5^2)^x = 5^3$",
-       "r": "$25$ and $125$ are both powers of $5$, so use base $5$."
+       "r": "Rewrite both numbers with base $5$."
       },
       {
        "w": "$5^{2x} = 5^3$, so $2x = 3$",
-       "r": "Multiply the exponents on the left, then set the exponents equal."
+       "r": "Multiply the exponents on the left, then set the exponents equal.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$m = 2$, $n = x$"
+        ],
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $5$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
       },
       {
        "w": "$x = \\tfrac{3}{2}$",
        "r": "Divide both sides by $2$."
+      },
+      {
+       "k": "A check: $25^{3/2} = (\\sqrt{25})^3 = 5^3 = 125$."
       }
      ],
      "marks": 1
@@ -9409,27 +10884,49 @@ window.UNITS.u2={
       {
        "t": "$2^{x + 5}$",
        "fb": "A power of a power multiplies exponents.",
-       "ok": false
+       "ok": false,
+       "y": "Added $2$ to the exponent instead of multiplying."
       },
       {
        "t": "$2^{2x + 3}$",
        "fb": "The $3$ must be doubled too.",
-       "ok": false
+       "ok": false,
+       "y": "Doubled only the $x$."
       },
       {
        "t": "$2^{x + 6}$",
        "fb": "The $x$ must be doubled too.",
-       "ok": false
+       "ok": false,
+       "y": "Doubled only the $3$."
       }
      ],
      "sol": [
       {
+       "p": "Replace $4$ by $2^2$ and keep the whole old exponent in brackets."
+      },
+      {
        "w": "$4^{x + 3} = (2^2)^{x + 3}$",
-       "r": "Write $4$ as $2^2$. Keep the brackets around the exponent."
+       "r": "Write $4$ as $2^2$."
       },
       {
        "w": "$= 2^{2(x + 3)} = 2^{2x + 6}$",
-       "r": "Multiply the exponents. The $2$ multiplies both terms."
+       "r": "Multiply the exponents. The $2$ multiplies both terms.",
+       "rules": [
+        [
+         "Power of a power",
+         "$(a^m)^n = a^{mn}$",
+         "$m = 2$, $n = x + 3$"
+        ],
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$2$ times $x$ and $2$ times $3$"
+        ]
+       ],
+       "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\n$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "Try $x = 0$: the old form is $4^3$ and the new one is $2^6$, and both are $64$."
       }
      ],
      "marks": 1
@@ -9443,12 +10940,14 @@ window.UNITS.u2={
       {
        "t": "Because the exponents are whole numbers",
        "fb": "They need not be.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed exponents must be integers."
       },
       {
        "t": "Because any two equal powers have equal exponents",
        "fb": "Not for base $1$: $1^2 = 1^5$.",
-       "ok": false
+       "ok": false,
+       "y": "Applied the idea to every base, including $1$."
       },
       {
        "t": "An exponential with base $3$ takes each value only once",
@@ -9458,21 +10957,36 @@ window.UNITS.u2={
       {
        "t": "Because $3$ is odd",
        "fb": "Parity does not matter.",
-       "ok": false
+       "ok": false,
+       "y": "Looked at whether the base is odd or even."
       }
      ],
      "sol": [
+      {
+       "p": "Picture the graph: can one height be reached twice?"
+      },
       {
        "f": "[[plot -3 3 -2 12 | fn 3^x | ha 3 | pt 1,3 se]]",
        "c": "Each height above 0 is reached exactly once."
       },
       {
-       "w": "$y = 3^x$ is always increasing",
-       "r": "A larger $x$ always gives a larger $y$, so no value is repeated."
+       "w": "The graph of $y = 3^x$ is always rising",
+       "r": "A larger input always gives a larger output, so no value is repeated."
       },
       {
        "w": "$3^a = 3^b$ gives $a = b$",
-       "r": "Equal outputs can only come from equal inputs."
+       "r": "Equal outputs can only come from equal inputs.",
+       "rules": [
+        [
+         "Matching exponents",
+         "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+         "the base is $3$"
+        ]
+       ],
+       "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+      },
+      {
+       "k": "Powers in order, $\\tfrac13, 1, 3, 9, 27$, keep growing and never come back."
       }
      ],
      "marks": 1
@@ -9491,31 +11005,48 @@ window.UNITS.u2={
       {
        "t": "One, $x = 2$",
        "fb": "$2^2 = 4$.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the minus sign on $4$."
       },
       {
        "t": "Two",
        "fb": "There are none.",
-       "ok": false
+       "ok": false,
+       "y": "Expected a positive and a negative solution."
       },
       {
        "t": "One, $x = -2$",
        "fb": "$2^{-2} = \\tfrac{1}{4}$, which is positive.",
-       "ok": false
+       "ok": false,
+       "y": "Put a minus sign on the exponent to make the result negative."
       }
      ],
      "sol": [
+      {
+       "p": "Before solving, ask which values a power of $2$ can take at all."
+      },
       {
        "f": "[[plot -4 4 -6 10 | fn 2^x | dash 0,-4]]",
        "c": "The graph of y = 2ˣ is always above the x-axis."
       },
       {
-       "w": "$2^x > 0$ for every real $x$",
-       "r": "Check some values: $2^3 = 8$, $\\; 2^0 = 1$, $\\; 2^{-3} = \\tfrac{1}{8}$. A negative exponent gives a small positive number."
+       "w": "$2^3 = 8$, $\\; 2^0 = 1$, $\\; 2^{-3} = \\tfrac{1}{8}$",
+       "r": "Every power of $2$ is positive, even with a negative exponent.",
+       "rules": [
+        [
+         "Negative exponent",
+         "$a^{-n} = \\dfrac{1}{a^n}$",
+         "$2^{-3} = \\tfrac{1}{2^3}$"
+        ]
+       ],
+       "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
       },
       {
        "w": "$-4 < 0$",
        "r": "The two sides are never equal, so there is no solution."
+      },
+      {
+       "k": "On the graph the line $y = -4$ lies wholly below the curve, so they never meet."
       }
      ],
      "marks": 1
@@ -9533,6 +11064,9 @@ window.UNITS.u2={
        "text": "$3^x = 81$",
        "sol": [
         {
+         "p": "Count how many factors of $3$ make $81$."
+        },
+        {
          "w": "$3^x = 3^4$",
          "r": "Write $81$ as a power of $3$: $\\; 3 \\times 3 \\times 3 \\times 3 = 81$.",
          "m": "M1"
@@ -9540,11 +11074,22 @@ window.UNITS.u2={
         {
          "w": "$x = 4$",
          "r": "The bases match, so the exponents match.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $3$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
          "f": "[[plot -1 5 -10 100 | fn 3^x | dash 0,81 | pt 4,81 nw (4, 81)]]",
          "c": ""
+        },
+        {
+         "k": "Halving the steps, $3^4 = 9 \\times 9 = 81$."
         }
        ],
        "ans": "$x = 4$"
@@ -9555,6 +11100,9 @@ window.UNITS.u2={
        "text": "$5^{x - 2} = 125$",
        "sol": [
         {
+         "p": "Write $125$ with base $5$, then solve the small equation in the exponents."
+        },
+        {
          "w": "$5^{x - 2} = 5^3$",
          "r": "Write $125$ as a power of $5$.",
          "m": "M1"
@@ -9562,7 +11110,18 @@ window.UNITS.u2={
         {
          "w": "$x - 2 = 3$, so $x = 5$",
          "r": "Set the exponents equal, then add $2$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $5$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
+        },
+        {
+         "k": "When $x = 5$ the left side is $5^3$, which is $125$."
         }
        ],
        "ans": "$x = 5$"
@@ -9583,14 +11142,30 @@ window.UNITS.u2={
        "text": "Solve $8^{x} = 16^{x - 1}$.",
        "sol": [
         {
+         "p": "Find a base that both $8$ and $16$ are built from."
+        },
+        {
          "w": "$(2^3)^x = (2^4)^{x - 1}$",
-         "r": "$8$ and $16$ are both powers of $2$.",
+         "r": "Rewrite both with base $2$.",
          "m": "M1"
         },
         {
          "w": "$2^{3x} = 2^{4x - 4}$, so $3x = 4x - 4$",
          "r": "Multiply the exponents, then set them equal.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "inner exponents $3$ and $4$"
+          ],
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $2$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
          "w": "$x = 4$",
@@ -9598,7 +11173,7 @@ window.UNITS.u2={
          "m": "A1"
         },
         {
-         "n": "Check: $8^4 = 4096$ and $16^3 = 4096$."
+         "k": "Both sides equal $4096$, since $8^4 = 4096$ and $16^3 = 4096$."
         }
        ],
        "ans": "$x = 4$"
@@ -9609,19 +11184,46 @@ window.UNITS.u2={
        "text": "Solve $\\left(\\dfrac{1}{3}\\right)^{x} = 27$.",
        "sol": [
         {
+         "p": "A fraction with $1$ on top is a negative power, so both sides can use base $3$."
+        },
+        {
          "w": "$(3^{-1})^x = 3^3$",
-         "r": "Write $\\tfrac{1}{3}$ as $3^{-1}$ and $27$ as $3^3$.",
-         "m": "M1"
+         "r": "Rewrite both numbers with base $3$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Negative exponent",
+           "$a^{-n} = \\dfrac{1}{a^n}$",
+           "$a = 3$, $n = 1$"
+          ]
+         ],
+         "y": "Each step down in exponent divides by $a$: $a^1$, then $a^0 = 1$, then $a^{-1} = \\dfrac1a$."
         },
         {
          "w": "$3^{-x} = 3^3$, so $-x = 3$",
          "r": "Multiply the exponents, then set them equal.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$m = -1$, $n = x$"
+          ],
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $3$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\nPowers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
          "w": "$x = -3$",
          "r": "Multiply both sides by $-1$.",
          "m": "A1"
+        },
+        {
+         "k": "Putting it back, $\\left(\\tfrac13\\right)^{-3} = 3^3 = 27$."
         }
        ],
        "ans": "$x = -3$"
@@ -9642,24 +11244,59 @@ window.UNITS.u2={
        "text": "Solve $\\sqrt{5} \\cdot 25^{x} = 125$.",
        "sol": [
         {
+         "p": "Every number here is a power of $5$, including the root. Convert them all, then compare exponents."
+        },
+        {
          "w": "$5^{1/2} \\cdot (5^2)^x = 5^3$",
-         "r": "Write every number as a power of $5$. A square root is the power $\\tfrac{1}{2}$.",
-         "m": "M1"
+         "r": "Write every number as a power of $5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Rational exponent",
+           "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m$",
+           "$\\sqrt5 = 5^{1/2}$"
+          ]
+         ],
+         "y": "$\\left(a^{1/n}\\right)^n = a^1$, so $a^{1/n}$ is the $n$th root. Raising that root to the power $m$ gives $a^{m/n}$."
         },
         {
          "w": "$5^{1/2 + 2x} = 5^3$",
          "r": "Multiply powers of the same base by adding the exponents.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Power of a power",
+           "$(a^m)^n = a^{mn}$",
+           "$m = 2$, $n = x$"
+          ],
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$m = \\tfrac12$, $n = 2x$"
+          ]
+         ],
+         "y": "$(x^2)^3$ is three copies of $x^2$, so there are $2 \\times 3 = 6$ factors of $x$.\n$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
         },
         {
          "w": "$\\tfrac{1}{2} + 2x = 3$, so $2x = \\tfrac{5}{2}$",
          "r": "Set the exponents equal, then subtract $\\tfrac{1}{2}$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $5$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
          "w": "$x = \\tfrac{5}{4}$",
          "r": "Divide both sides by $2$.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = \\tfrac54$ the second factor is $25^{5/4} = 5^{5/2}$, and $5^{1/2} \\cdot 5^{5/2} = 5^3$."
         }
        ],
        "ans": "$x = \\dfrac{5}{4}$"
@@ -9670,9 +11307,25 @@ window.UNITS.u2={
        "text": "A culture of $100$ bacteria doubles every hour. When does it reach $3200$?",
        "sol": [
         {
+         "p": "Doubling means multiplying by $2$ once each hour. Build that into an equation and solve for the exponent."
+        },
+        {
+         "w": "Let $t$ stand for the number of hours",
+         "r": "Name the unknown time.",
+         "m": ""
+        },
+        {
          "w": "$100 \\cdot 2^t = 3200$",
          "r": "The number starts at $100$ and is multiplied by $2$ every hour.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Exponential function",
+           "$y = ab^x$, where $a$ is the value at $x = 0$ and $b$ is the multiplier",
+           "$a = 100$, $b = 2$"
+          ]
+         ],
+         "y": "Each step of $1$ in $x$ multiplies $y$ by $b$ once more, and $b^0 = 1$ leaves $a$ at the start."
         },
         {
          "w": "$2^t = 32 = 2^5$",
@@ -9682,11 +11335,22 @@ window.UNITS.u2={
         {
          "w": "$t = 5$, so after $5$ hours",
          "r": "The bases match, so the exponents match.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Matching exponents",
+           "if $b^m = b^n$ with $b > 0$ and $b \\ne 1$, then $m = n$",
+           "the base is $2$"
+          ]
+         ],
+         "y": "Powers of such a base never repeat a value, so equal powers need equal exponents."
         },
         {
-         "f": "[[plot 0 6 0 4000 | fn 100*2^x | ha 3200 | pt 5,3200 nw (5, 3200) | xl time (h) | yl bacteria]]",
+         "f": "[[plot 0 6 0 4000 | fn 100*2^x | ha 3200 | pt 5,3200 nw (5, 3200) | xl t (hours) | yl bacteria]]",
          "c": ""
+        },
+        {
+         "k": "Counting hour by hour: $200, 400, 800, 1600, 3200$ is five doublings."
         }
        ],
        "ans": "After $5$ hours"

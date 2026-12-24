@@ -57,6 +57,12 @@ Reciprocal | the reciprocal of $\dfrac{a}{b}$ is $\dfrac{b}{a}$, and their produ
 Roots keep order | if $0 \le a < b$, then $\sqrt{a} < \sqrt{b}$ | A square with more area has a longer side.
 Significant figures | count from the first digit that is not zero; round up when the next digit is $5$ or more | Zeros in front only place the decimal point, and a next digit of $5$ or more is at least halfway to the next value.
 Rate of work | part of the job done $=$ rate $\times$ time, and the whole job is $1$ | A worker who needs $6$ hours does $\dfrac16$ of the job in each hour.
+Imaginary unit | $i^2 = -1$, and $\sqrt{-k} = i\sqrt{k}$ for $k > 0$ | The number $i$ is defined as a square root of $-1$, so $(i\sqrt{k})^2 = i^2 k = -k$.
+Roots of a negative number | $u^2 = -k$ with $k > 0$ gives $u = \pm i\sqrt{k}$ | Squaring $i\sqrt{k}$ and squaring $-i\sqrt{k}$ both give $-k$.
+Equal complex numbers | $a + bi = c + di$ only when $a = c$ and $b = d$ | A real amount can never make up for an imaginary one, so each part has to match on its own.
+Conjugate roots | when the coefficients are real, a root $p + qi$ brings the root $p - qi$ | The quadratic formula adds and subtracts the same imaginary number.
+Squaring both sides | $A = B$ leads to $A^2 = B^2$, but not the other way round | Opposite numbers have the same square, so squaring can let in answers that the first equation rejects. Check them.
+Cubing both sides | $A = B$ exactly when $A^3 = B^3$ | Each number has only one cube, and cubing keeps the sign, so no false answers appear.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.

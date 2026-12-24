@@ -1579,90 +1579,137 @@ $$\sqrt{-9} = \sqrt{9}\cdot\sqrt{-1} = 3i$$
 A **complex number** has the form $a + bi$, where $a$ is the **real part** and $b$ is the **imaginary part**.
 @@ex Write in the form a + bi
 Write $5 + \sqrt{-12}$ in the form $a + bi$.
->> $\sqrt{-12} = \sqrt{12} \cdot \sqrt{-1} = i\sqrt{12}$ || Take out $i$ first.
+~plan The awkward piece is the root of a negative number. Pull the minus sign out as $i$, then tidy the root that remains.
+>> $\sqrt{-12} = \sqrt{12} \cdot \sqrt{-1} = i\sqrt{12}$ || Take out $i$ first, so that only a positive number stays under the root.
+~rule Imaginary unit | $k = 12$
 >> $i\sqrt{4 \cdot 3} = 2i\sqrt{3}$ || Take out the perfect square $4$.
+~rule Product of roots | $a = 4$, $b = 3$
 >> $5 + 2\sqrt{3}\,i$ || Write the real part first, then the imaginary part.
+~check Squaring the imaginary part gives $(2\sqrt{3}\,i)^2 = 12i^2 = -12$, the number we began with.
 = $5 + 2\sqrt{3}\,i$
 @@text Arithmetic
 Treat $i$ like a variable when you add, subtract or multiply. Then replace every $i^2$ with $-1$.
 @@ex Add and subtract
 Simplify $(3 + 4i) - (5 - 2i)$.
->> $3 + 4i - 5 + 2i$ || Change both signs.
->> $(3 - 5) + (4 + 2)i$ || Combine like terms.
+~plan Real numbers and multiples of $i$ are unlike terms, so collect each kind separately.
+>> $3 + 4i - 5 + 2i$ || The minus sign reaches both terms of the second bracket.
+~rule Distributive property | the factor in front of the second bracket is $-1$
+>> $(3 - 5) + (4 + 2)i$ || Gather the real parts, then the imaginary parts.
+~rule Like terms | $4i + 2i = 6i$
+~check Adding $5 - 2i$ back to the answer gives $3 + 4i$, the first bracket.
 = $-2 + 6i$
 @@ex Multiply
 Simplify $(2 + 3i)(4 - i)$.
+~plan Multiply as with two binomials, then use the one new fact about $i$ to remove the square.
 >> $8 - 2i + 12i - 3i^2$ || Multiply each term by each term.
+~rule Distributive property | each of $2$ and $3i$ times each of $4$ and $-i$
 >> [[area 4 −i | 2 3i | 8 −2i ; 12i −3i²]]
 >> $8 + 10i - 3(-1)$ || Combine $-2i + 12i$, and replace $i^2$ with $-1$.
+~rule Imaginary unit | $i^2 = -1$
 >> $11 + 10i$ || Combine the real parts: $8 + 3$.
+~check Dividing back, $(11 + 10i)(4 + i) = 34 + 51i$, which is $17(2 + 3i)$. That matches, since $(4 - i)(4 + i) = 17$.
 = $11 + 10i$
 @@trap Watch out: take out i first
 $\sqrt{-4}\cdot\sqrt{-9} = (2i)(3i) = -6$. It is **not** $\sqrt{36} = 6$.
 @@mcq Definition
 What is $\sqrt{-49}$?
 * $7i$ :: $\sqrt{-49} = \sqrt{49}\sqrt{-1}$.
-- $-7$ :: $(-7)^2 = 49$, not $-49$.
-- $-7i$ :: The radical symbol means the principal root.
-- $49i$ :: Take the square root of 49.
+- $-7$ :: $(-7)^2 = 49$, not $-49$. ::: Moved the minus sign outside the root, as if roots ignored it.
+- $-7i$ :: The radical symbol means the principal root. ::: Chose the second square root of $-49$, though the symbol names just one.
+- $49i$ :: Take the square root of 49. ::: Never took the root of $49$.
+~plan Split off the minus sign first. It becomes $i$, and $49$ has an ordinary root.
 >> $\sqrt{-49} = \sqrt{49} \cdot \sqrt{-1}$ || Separate the negative sign.
->> $= 7i$ || Use $\sqrt{49} = 7$ and $\sqrt{-1} = i$.
->> $(7i)^2 = 49i^2 = -49$ || Check by squaring.
+~rule Imaginary unit | $k = 49$
+>> $= 7i$ || Use $\sqrt{49} = 7$ and write $i$ for $\sqrt{-1}$.
+~check Squaring goes back to the start: $(7i)^2 = 49i^2 = -49$.
 @@mcq Common mistake
 What is $(3i)^2$?
 * $-9$ :: $9i^2 = 9(-1)$.
-- $9$ :: $i^2 = -1$.
-- $-3$ :: The $3$ is squared too.
-- $9i$ :: Squaring removes the $i$.
+- $9$ :: $i^2 = -1$. ::: Dropped the sign that $i^2$ brings.
+- $-3$ :: The $3$ is squared too. ::: Squared only the $i$.
+- $9i$ :: Squaring removes the $i$. ::: Squared the $3$ and left $i$ as it was.
+~plan The square covers both factors, the $3$ and the $i$.
 >> $(3i)^2 = 3^2 \cdot i^2$ || Square both factors.
->> $= 9(-1) = -9$ || Use $i^2 = -1$.
+~rule Power of a product | $a = 3$, $b = i$
+>> $= 9(-1) = -9$ || Swap $i^2$ for $-1$.
+~rule Imaginary unit | $i^2 = -1$
+~check Writing the square out, $3i \cdot 3i = 9 \cdot (i \cdot i) = 9 \cdot (-1)$.
 @@mcq Key idea
 Which is equal to $i^3$?
 * $-i$ :: $i^3 = i^2 \cdot i = -i$.
-- $-1$ :: That is $i^2$.
-- $1$ :: That is $i^4$.
-- $i$ :: That would need $i^2 = 1$.
+- $-1$ :: That is $i^2$. ::: Stopped one power early.
+- $1$ :: That is $i^4$. ::: Went one power too far.
+- $i$ :: That would need $i^2 = 1$. ::: Lost the minus sign from $i^2$.
+~plan Peel off an $i^2$, because that is the piece whose value we know.
 >> [[plot -2 2 -2 2 | grid | pt 1,0 ne (1, 0) | pt 0,1 ne i | pt -1,0 nw (−1, 0) | pt 0,-1 se −i | xl real part | yl imaginary part]] || Each multiplication by i is a quarter turn: 1, i, −1, −i.
 >> $i^3 = i^2 \cdot i$ || Write the power so that $i^2$ appears.
->> $= -1 \cdot i = -i$ || Use $i^2 = -1$.
+~rule Product rule | exponents $2$ and $1$
+>> $= -1 \cdot i = -i$ || Replace $i^2$.
+~rule Imaginary unit | $i^2 = -1$
+~check One more factor of $i$ should give $i^4 = 1$, and indeed $-i \cdot i = -i^2 = 1$.
 @@mcq Conclusion
 You multiply $(4 + i)(4 - i)$. What kind of number is the result?
 * A real number :: $16 - i^2 = 17$. The imaginary parts cancel.
-- Imaginary with no real part :: The middle terms cancel, not the real part.
-- A number with both parts :: The $i$ terms cancel.
-- Zero :: It equals $17$.
+- Imaginary with no real part :: The middle terms cancel, not the real part. ::: Expected the real terms to cancel.
+- A number with both parts :: The $i$ terms cancel. ::: Stopped before combining the middle terms.
+- Zero :: It equals $17$. ::: Assumed that conjugates wipe each other out completely, as opposites do.
+~plan Expand all four products and watch what happens to the two middle ones.
 >> $(4 + i)(4 - i) = 16 - 4i + 4i - i^2$ || Multiply each term by each term.
->> $= 16 - (-1) = 17$ || The imaginary terms cancel, and $i^2 = -1$. The result is real.
+~rule Difference of squares | $a = 4$, $b = i$
+>> $= 16 - (-1) = 17$ || The imaginary terms cancel, and $-i^2 = 1$. The result is real.
+~rule Imaginary unit | $i^2 = -1$
+~check The shortcut for such pairs adds the squares of $4$ and $1$: $16 + 1 = 17$.
 @@frq Basic | Use i
 Write each in the form $a + bi$.
 (a) [2] $\sqrt{-81}$
+~plan Split off $i$, take the ordinary root, then fill in the missing real part.
 >> $\sqrt{-81} = \sqrt{81} \cdot \sqrt{-1}$ || Separate the negative sign. || M1
->> $= 9i = 0 + 9i$ || Use $\sqrt{-1} = i$. The real part is $0$. || A1
+~rule Imaginary unit | $k = 81$
+>> $= 9i = 0 + 9i$ || There is no real term, so the real part is $0$. || A1
+~check The square of $9i$ is $81i^2 = -81$, as a square root requires.
 = $0 + 9i$
 (b) [2] $7 - \sqrt{-18}$
+~plan Simplify the root on its own first, and only then subtract it from $7$.
 >> $\sqrt{-18} = i\sqrt{18} = i\sqrt{9 \times 2} = 3\sqrt{2}\,i$ || Take out $i$ first, then the perfect square $9$. || M1
->> $7 - 3\sqrt{2}\,i$ || Subtract this from $7$. || A1
+~rule Imaginary unit | $k = 18$
+~rule Product of roots | $a = 9$, $b = 2$
+>> $7 - 3\sqrt{2}\,i$ || Subtract this from $7$. The parts are unlike, so they stay apart. || A1
+~check Squaring $3\sqrt{2}\,i$ gives $9 \times 2 \times (-1) = -18$, so the root was simplified correctly.
 = $7 - 3\sqrt{2}\,i$
 @@frq On-level | Operate
 Simplify.
 (a) [2] $(6 - 5i) + (-2 + 9i)$
+~plan Addition needs no new ideas: real goes with real and imaginary with imaginary.
 >> $(6 - 2) + (-5 + 9)i$ || Add the real parts, then add the imaginary parts. || M1
+~rule Like terms | $-5i + 9i = 4i$
 >> $4 + 4i$ || Combine each pair. || A1
+~check Taking $-2 + 9i$ away from the answer returns $6 - 5i$.
 = $4 + 4i$
 (b) [3] $(5 - 2i)^2$
->> $5^2 - 2(5)(2i) + (2i)^2$ || Use $(a - b)^2 = a^2 - 2ab + b^2$ with $a = 5$ and $b = 2i$. You can also expand $(5 - 2i)(5 - 2i)$. || M1
+~plan Squaring a two-term number gives three pieces. After expanding, turn $i^2$ into $-1$.
+>> $5^2 - 2(5)(2i) + (2i)^2$ || Square the first term, take twice the product, then square the last term. || M1
+~rule Square of a binomial | $a = 5$, $b = 2i$
 >> $= 25 - 20i + 4i^2 = 25 - 20i - 4$ || Replace $i^2$ with $-1$. || A1
+~rule Imaginary unit | $(2i)^2 = -4$
 >> $= 21 - 20i$ || Combine the real parts. || A1
+~check Sizes should multiply: $5 - 2i$ has squared length $25 + 4 = 29$, and $21^2 + 20^2 = 841 = 29^2$.
 = $21 - 20i$
 @@frq Advanced | Conjugates
 (a) [2] Simplify $(3 + 7i)(3 - 7i)$.
->> $3^2 - (7i)^2 = 9 - 49i^2$ || Use $(a + b)(a - b) = a^2 - b^2$. || M1
->> $= 9 + 49 = 58$ || $-49i^2 = -49(-1) = 49$. || A1
+~plan The brackets differ only in one sign, so the middle terms will vanish.
+>> $3^2 - (7i)^2 = 9 - 49i^2$ || Square each term and subtract. || M1
+~rule Difference of squares | $a = 3$, $b = 7i$
+>> $= 9 + 49 = 58$ || Here $-49i^2 = -49(-1) = 49$. || A1
+~rule Imaginary unit | $i^2 = -1$
+~check Expanding in full gives $9 - 21i + 21i - 49i^2$, and the middle pair really does cancel.
 = $58$
 (b) [3] Find real numbers $x$ and $y$ with $(2x - 1) + (y + 3)i = 9 - 4i$.
->> $2x - 1 = 9$ and $y + 3 = -4$ || Two complex numbers are equal only if their real parts are equal and their imaginary parts are equal. || M1
+~plan One equation between complex numbers is secretly two equations: one for real parts, one for imaginary parts.
+>> $2x - 1 = 9$ and $y + 3 = -4$ || Match the real parts with each other, and the imaginary parts with each other. || M1
+~rule Equal complex numbers | $a = 2x - 1$, $b = y + 3$, $c = 9$, $d = -4$
 >> $2x = 10$, so $x = 5$ || Solve the equation for the real parts. || A1
 >> $y = -7$ || Solve the equation for the imaginary parts: subtract $3$. || A1
+~check Putting them back, $(2 \cdot 5 - 1) + (-7 + 3)i$ reads $9 - 4i$.
 = $x = 5$, $y = -7$
 
 @@page 12 | Quadratics with complex solutions | 2.20 | 10, 11 | Complex numbers
@@ -1673,93 +1720,142 @@ When $b^2 - 4ac < 0$ the graph never meets the $x$-axis, so there are no real so
 The two answers are a pair $p + qi$ and $p - qi$. These are **complex conjugates**.
 @@ex A negative discriminant
 Solve $x^2 - 4x + 13 = 0$.
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{4 \pm \sqrt{(-4)^2 - 4(1)(13)}}{2(1)}$ || Substitute $a = 1$, $b = -4$ and $c = 13$.
->> $x = \dfrac{4 \pm \sqrt{-36}}{2}$ || The discriminant is $16 - 52 = -36$.
->> $x = \dfrac{4 \pm 6i}{2}$ || $\sqrt{-36} = 6i$.
+~plan Nothing factors here, so use the formula. A negative number under the root just brings in $i$.
+>> $x = \dfrac{-(-4) \pm \sqrt{(-4)^2 - 4(1)(13)}}{2(1)}$ || Substitute, keeping the sign of $-4$.
+~rule Quadratic formula | $a = 1$, $b = -4$, $c = 13$
+>> $x = \dfrac{4 \pm \sqrt{-36}}{2}$ || The part under the root is $16 - 52 = -36$.
+>> $x = \dfrac{4 \pm 6i}{2}$ || Rewrite the root with $i$.
+~rule Imaginary unit | $\sqrt{-36} = 6i$
 >> $x = 2 \pm 3i$ || Divide both terms by $2$.
+~rule Splitting a fraction | $p = 4$, $q = \pm 6i$, $r = 2$
 >> [[plot -4 8 -4 24 | grid | fn x^2-4x+13 | pt 2,9 s (2, 9)]] || The lowest point is above the $x$-axis, so no real number is a solution.
+~check The two roots add to $4$ and multiply to $4 + 9 = 13$, exactly what this equation needs.
 = $x = 2 \pm 3i$
 @@ex By square roots
 Solve $(x + 5)^2 = -8$.
+~plan The unknown sits inside one square already, so undo the square directly instead of expanding.
 >> $x + 5 = \pm\sqrt{-8}$ || Take both square roots.
->> $x + 5 = \pm 2\sqrt{2}\,i$ || $\sqrt{-8} = \sqrt{4 \times 2} \cdot \sqrt{-1} = 2\sqrt{2}\,i$.
+~rule Roots of a negative number | $k = 8$, for the expression $x + 5$
+>> $x + 5 = \pm 2\sqrt{2}\,i$ || Write $\sqrt{-8} = \sqrt{4 \times 2} \cdot \sqrt{-1}$.
+~rule Imaginary unit | $\sqrt{-8} = i\sqrt{8}$
 >> $x = -5 \pm 2\sqrt{2}\,i$ || Subtract $5$ from both sides.
 >> [[plot -11 2 -4 24 | grid | fn (x+5)^2+8 | pt -5,8 s (−5, 8)]] || $y = (x + 5)^2 + 8$ stays above the $x$-axis, so no real number is a solution.
+~check Adding $5$ to a root leaves $\pm 2\sqrt{2}\,i$, whose square is $8i^2 = -8$.
 = $x = -5 \pm 2\sqrt{2}\,i$
 @@trap Watch out: keep i outside the root
 Write $2\sqrt{2}\,i$ or $2i\sqrt{2}$. Writing $\sqrt{2i}$ means something else.
 @@mcq Key idea
 What type of solutions does $2x^2 + x + 1 = 0$ have?
 * Two complex conjugates :: The discriminant is $1 - 8 = -7$.
-- Two different real numbers :: That needs a positive discriminant.
-- One repeated real number :: That needs a discriminant of zero.
-- No solutions of any kind :: There are solutions in the complex numbers.
+- Two different real numbers :: That needs a positive discriminant. ::: Took the sign under the root to be positive without computing it.
+- One repeated real number :: That needs a discriminant of zero. ::: Mistook a negative discriminant for zero.
+- No solutions of any kind :: There are solutions in the complex numbers. ::: Forgot that complex numbers count as solutions.
+~plan The type of solution depends only on the sign of the number under the root.
 >> [[plot -3 3 -2 10 | fn 2x^2+x+1]] || The graph never meets the x-axis, so the solutions are not real.
->> $b^2 - 4ac = 1^2 - 4(2)(1) = -7$ || Substitute $a = 2$, $b = 1$ and $c = 1$ into the discriminant.
+>> $1^2 - 4(2)(1) = -7$ || Work out the discriminant from the coefficients $2$, $1$ and $1$.
+~rule Discriminant test | $a = 2$, $b = 1$, $c = 1$
 >> $x = \dfrac{-1 \pm \sqrt{7}\,i}{4}$ || It is negative, so the $\pm$ part is imaginary. The two solutions are conjugates.
+~rule Conjugate roots | $p = -\tfrac14$, $q = \tfrac{\sqrt7}{4}$
+~check Since $2x^2 + x + 1$ has its lowest value $\tfrac78$, above zero, no real number can work.
 @@mcq Common mistake
 What is $\dfrac{-6 \pm 8i}{2}$?
 * $-3 \pm 4i$ :: Divide both the real part and the imaginary part by 2.
-- $-3 \pm 8i$ :: The $8i$ must be divided too.
-- $-6 \pm 4i$ :: The $-6$ must be divided too.
-- $-3 \pm 4$ :: The $i$ stays.
+- $-3 \pm 8i$ :: The $8i$ must be divided too. ::: Divided only the first term by $2$.
+- $-6 \pm 4i$ :: The $-6$ must be divided too. ::: Divided only the second term by $2$.
+- $-3 \pm 4$ :: The $i$ stays. ::: Lost the $i$ while dividing.
+~plan The fraction bar covers the whole top, so the $2$ divides each term.
 >> $\dfrac{-6}{2} \pm \dfrac{8i}{2}$ || Divide **both** terms of the numerator by $2$.
+~rule Splitting a fraction | $p = -6$, $q = \pm 8i$, $r = 2$
 >> $= -3 \pm 4i$ || Work out each fraction.
+~check Multiplying $-3 \pm 4i$ by $2$ brings back $-6 \pm 8i$.
 @@mcq First step
 What is the quickest way to solve $x^2 + 25 = 0$?
 * Write $x^2 = -25$ and take square roots :: There is no $x$-term, so roots work at once.
-- Factor as $(x - 5)(x + 5)$ :: That product is $x^2 - 25$.
-- Divide by $x$ :: That does not isolate $x$.
-- Say there are no solutions :: There are complex solutions.
+- Factor as $(x - 5)(x + 5)$ :: That product is $x^2 - 25$. ::: Forced a difference of squares onto a sum.
+- Divide by $x$ :: That does not isolate $x$. ::: Treated the equation as if every term held an $x$.
+- Say there are no solutions :: There are complex solutions. ::: Stopped at real numbers.
+~plan With no $x$-term, get $x^2$ alone and take roots.
 >> [[plot -6 6 -10 60 | fn x^2+25 | pt 0,25 se (0, 25)]] || The graph is always above the x-axis, so x² = −25 has only imaginary solutions.
->> $x^2 = -25$ || Subtract $25$ from both sides. There is no $x$-term, so you can take square roots.
->> $x = \pm\sqrt{-25} = \pm 5i$ || Take both roots, with $\sqrt{-1} = i$.
+>> $x^2 = -25$ || Subtract $25$ from both sides.
+>> $x = \pm\sqrt{-25} = \pm 5i$ || Take both roots, writing the minus sign as $i$.
+~rule Roots of a negative number | $k = 25$
+~check Either sign works, because $(\pm 5i)^2 + 25 = -25 + 25 = 0$.
 @@mcq Conclusion
 One solution of a quadratic with real coefficients is $3 - 2i$. What is the other?
 * $3 + 2i$ :: Non-real solutions come in conjugate pairs.
-- $-3 + 2i$ :: Only the sign of the imaginary part changes.
-- $-3 - 2i$ :: The real part is the same for both.
-- $2 - 3i$ :: The parts are not swapped.
+- $-3 + 2i$ :: Only the sign of the imaginary part changes. ::: Changed the sign of the real part as well.
+- $-3 - 2i$ :: The real part is the same for both. ::: Took the opposite of the whole number.
+- $2 - 3i$ :: The parts are not swapped. ::: Swapped the real and imaginary parts.
+~plan Real coefficients make the two non-real roots mirror images, so only one sign changes.
 >> [[plot -2 6 -4 4 | grid | arr 0,0 3,-2 | arr 0,0 3,2 | pt 3,-2 e 3 − 2i | pt 3,2 e 3 + 2i | xl real part | yl imaginary part]] || Conjugates are reflections of each other in the real axis.
->> $x = p \pm qi$ || When the coefficients are real, the quadratic formula gives non-real solutions in this form.
->> $3 - 2i$ and $3 + 2i$ || Change the sign of the imaginary part to find the other solution.
+>> $3 - 2i$ and $3 + 2i$ || Keep the real part and change the sign of the imaginary part.
+~rule Conjugate roots | $p = 3$, $q = -2$
+~check Their sum is $6$ and their product $9 + 4 = 13$, both real, so $x^2 - 6x + 13$ has real coefficients.
 @@frq Basic | Square roots
 (a) [2] Solve $x^2 + 64 = 0$.
+~plan There is no middle term, so isolate the square and take both roots.
 >> $x^2 = -64$ || Subtract $64$ from both sides. || M1
->> $x = \pm\sqrt{-64} = \pm 8i$ || Take both square roots, with $\sqrt{-1} = i$. || A1
+>> $x = \pm\sqrt{-64} = \pm 8i$ || Take both square roots. || A1
+~rule Roots of a negative number | $k = 64$
+~check Factoring the other way, $(x - 8i)(x + 8i)$ multiplies out to $x^2 + 64$.
 = $x = \pm 8i$
 (b) [3] Solve $2x^2 + 24 = 0$.
+~plan Clear the constant and the coefficient first, so that $x^2$ stands alone. Then take roots and simplify.
 >> $2x^2 = -24$, so $x^2 = -12$ || Subtract $24$, then divide by $2$. || M1
 >> $x = \pm\sqrt{-12} = \pm\sqrt{12}\,i$ || Take both square roots and take out $i$. || A1
+~rule Roots of a negative number | $k = 12$
 >> $x = \pm\sqrt{4 \times 3}\,i = \pm 2\sqrt{3}\,i$ || Take out the perfect square $4$. || A1
+~rule Product of roots | $a = 4$, $b = 3$
+~check Putting it back, $2(\pm 2\sqrt{3}\,i)^2 = 2(-12) = -24$, which cancels the $+24$.
 = $x = \pm 2\sqrt{3}\,i$
 @@frq On-level | Use the formula
 (a) [4] Solve $x^2 + 6x + 25 = 0$.
+~plan Two roads work: the formula, or completing the square, which is quick because the middle number is even.
 # Method 1: Quadratic formula
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{-6 \pm \sqrt{6^2 - 4(1)(25)}}{2(1)}$ || Write the formula. Substitute $a = 1$, $b = 6$ and $c = 25$. || M1
+>> $x = \dfrac{-6 \pm \sqrt{6^2 - 4(1)(25)}}{2(1)}$ || Substitute the three coefficients into the formula. || M1
+~rule Quadratic formula | $a = 1$, $b = 6$, $c = 25$
 >> $x = \dfrac{-6 \pm \sqrt{-64}}{2}$ || $36 - 100 = -64$. || A1
->> $x = \dfrac{-6 \pm 8i}{2}$ || $\sqrt{-64} = 8i$. || A1
+>> $x = \dfrac{-6 \pm 8i}{2}$ || Rewrite the root with $i$. || A1
+~rule Imaginary unit | $\sqrt{-64} = 8i$
 >> $x = -3 \pm 4i$ || Divide both terms by $2$. || A1
+~rule Splitting a fraction | $p = -6$, $q = \pm 8i$, $r = 2$
 # Method 2: Complete the square
 >> $x^2 + 6x + 9 = -25 + 9$ || Subtract $25$, then add $3^2 = 9$ to both sides. || M1
+~rule Completing the square | $b = 6$
 >> $(x + 3)^2 = -16$ || Write the left side as a square. || A1
->> $x + 3 = \pm 4i$ || Take both square roots, with $\sqrt{-16} = 4i$. || A1
+~rule Square of a binomial | $a = x$, $b = 3$
+>> $x + 3 = \pm 4i$ || Take both square roots. || A1
+~rule Imaginary unit | $\sqrt{-16} = 4i$
 >> $x = -3 \pm 4i$ || Subtract $3$ from both sides. || A1
+# Then
 >> [[plot -8 2 -4 36 | fn x^2+6x+25 | pt -3,16 s (−3, 16)]] || The graph does not meet the x-axis, so the solutions are not real.
+~check Both methods agree. Also the roots add to $-6$ and multiply to $9 + 16 = 25$.
 = $x = -3 \pm 4i$
 @@frq Advanced | Solve and check
 (a) [4] Solve $2x^2 - 2x + 5 = 0$.
->> $x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a} = \dfrac{2 \pm \sqrt{(-2)^2 - 4(2)(5)}}{2(2)}$ || Write the formula. Substitute $a = 2$, $b = -2$ and $c = 5$. || M1
+~plan Substitute carefully into the formula, then divide each term by the common factor.
+>> $x = \dfrac{-(-2) \pm \sqrt{(-2)^2 - 4(2)(5)}}{2(2)}$ || Substitute, keeping the sign of $-2$. || M1
+~rule Quadratic formula | $a = 2$, $b = -2$, $c = 5$
 >> $x = \dfrac{2 \pm \sqrt{-36}}{4}$ || $4 - 40 = -36$. || A1
->> $x = \dfrac{2 \pm 6i}{4}$ || $\sqrt{-36} = 6i$. || A1
+>> $x = \dfrac{2 \pm 6i}{4}$ || Rewrite the root with $i$. || A1
+~rule Imaginary unit | $\sqrt{-36} = 6i$
 >> $x = \dfrac{1 \pm 3i}{2}$, or $\dfrac{1}{2} \pm \dfrac{3}{2}i$ || Divide every term by $2$. || A1
+~rule Cancelling a common factor | the factor $2$ is in $2$, $6i$ and $4$
 >> [[plot -3 4 -3 20 | fn 2x^2-2x+5]] || The graph does not meet the x-axis.
+~check For these two roots the sum is $1$ and the product is $\tfrac{1 + 9}{4} = \tfrac52$, matching $\tfrac{2}{2}$ and $\tfrac52$.
 = $x = \dfrac{1 \pm 3i}{2}$
 (b) [3] Show that $x = 1 + 2i$ satisfies $x^2 - 2x + 5 = 0$.
->> $x^2 = (1 + 2i)^2 = 1 + 4i + 4i^2 = -3 + 4i$ || Square $x$, with $i^2 = -1$. || M1
+~plan To test a solution, work out each term with the given number and see whether they total zero.
+>> $x^2 = (1 + 2i)^2 = 1 + 4i + 4i^2 = -3 + 4i$ || Square $x$ first. || M1
+~rule Square of a binomial | $a = 1$, $b = 2i$
+~rule Imaginary unit | $4i^2 = -4$
 >> $-2x = -2(1 + 2i) = -2 - 4i$ || Multiply both parts by $-2$. || A1
+~rule Distributive property | the factor is $-2$
 >> $x^2 - 2x + 5 = (-3 + 4i) + (-2 - 4i) + 5 = 0$ || Add the three terms. The real parts and the imaginary parts both give $0$. || A1
+~rule Like terms | $4i - 4i = 0$
 >> $x = 1 + 2i$ is a solution || The left side equals the right side. || AG
+~rule Solution of an equation | the value makes the two sides equal
+~check Completing the square says $(x - 1)^2 = -4$, and $(2i)^2$ is indeed $-4$.
 = The left side is $0$, so it is a solution
 
 @@page 13 | Root equations and extraneous solutions | 2.21, 2.22 | 7, u1.12 | Root equations
@@ -1780,25 +1876,36 @@ y=x | orange
 y=-\sqrt{x+2} | grey | dashed
 @@ex A square root
 Solve $\sqrt{x + 2} = x$.
+~plan The unknown is trapped under a root, so square to free it. Squaring can invent answers, so test each one at the end.
 >> $x + 2 = x^2$ || Square both sides.
+~rule Squaring both sides | $A = \sqrt{x + 2}$, $B = x$
 >> $x^2 - x - 2 = 0$, so $(x - 2)(x + 1) = 0$ || Make one side zero, then factor.
->> $x = 2$: $\sqrt{4} = 2$, true. $x = -1$: $\sqrt{1} = 1 \ne -1$, false. || Check each value in the original equation.
+~rule Factoring a trinomial | $p = -2$, $q = 1$
+>> $x = 2$: $\sqrt{4} = 2$, true. $x = -1$: $\sqrt{1} = 1 \ne -1$, false. || The product is zero for two values. Test each in the original equation.
+~rule Zero product property | $p = x - 2$, $q = x + 1$
 >> $x = 2$ || Reject $x = -1$. It is extraneous.
+~check On the graph, $y = \sqrt{x + 2}$ and $y = x$ cross only once, at $(2, 2)$.
 = $x = 2$
 @@ex A cube root
 Solve $\sqrt[3]{2x - 1} = -3$.
+~plan A cube undoes a cube root, and it keeps the minus sign, so no extra answers can sneak in.
 >> $2x - 1 = (-3)^3 = -27$ || Cube both sides. A cube root can be negative.
+~rule Cubing both sides | $A = \sqrt[3]{2x - 1}$, $B = -3$
 >> $2x = -26$ || Add $1$ to both sides.
 >> $x = -13$ || Divide both sides by $2$.
 >> [[plot -20 10 -5 5 | grid | root 1.26,0.5,0,3 | dash 0,-3 | pt -13,-3 nw (−13, −3)]] || A cube root graph goes below zero, so it can reach $-3$.
+~check The answer works, since $2(-13) - 1 = -27$ and the number whose cube is $-27$ is $-3$.
 = $x = -13$
 @@ex Isolate first
 Solve $\sqrt{3x + 1} - 4 = 0$.
+~plan Squaring works cleanly only when the root stands alone, so move the $4$ first.
 >> $\sqrt{3x + 1} = 4$ || Add $4$ to both sides, so that the root is alone.
 >> $3x + 1 = 16$ || Square both sides.
+~rule Squaring both sides | $A = \sqrt{3x + 1}$, $B = 4$
 >> $3x = 15$, so $x = 5$ || Subtract $1$, then divide by $3$.
 >> $\sqrt{3(5) + 1} - 4 = 4 - 4 = 0$ || Check in the original equation.
 >> [[plot -2 9 -2 7 | grid | root 1.7320508,-0.3333333,0 | dash 0,4 | pt 5,4 nw (5, 4)]] || $y = \sqrt{3x + 1}$ reaches $4$ at $x = 5$.
+~check Working forwards from $x = 5$: triple it, add one, take the root and take away four, and you land on $0$.
 = $x = 5$
 @@trap Watch out: a square root is never negative
 $\sqrt{x} = -5$ has no real solution. You can see this before squaring.
@@ -1809,75 +1916,109 @@ The graph of $y = \sqrt{x}$ never goes below the $x$-axis, so it never meets the
 @@mcq First step
 What is the first step for $\sqrt{x - 3} + 2 = 7$?
 * Subtract $2$ from both sides :: The root should be alone before you square.
-- Square both sides :: Squaring now creates a cross term with the root in it.
-- Add $3$ to both sides :: The $3$ is inside the root.
-- Divide by $2$ :: The $2$ is added, not multiplied.
+- Square both sides :: Squaring now creates a cross term with the root in it. ::: Squared before isolating the root.
+- Add $3$ to both sides :: The $3$ is inside the root. ::: Tried to move a number out from under the root.
+- Divide by $2$ :: The $2$ is added, not multiplied. ::: Read the added $2$ as a factor.
+~plan Ask what is outside the root, and remove it before squaring.
 >> $\sqrt{x - 3} = 5$ || Subtract $2$ from both sides, so that the root is alone.
 >> $x - 3 = 25$ || Then square both sides.
->> $x = 28$ || Add $3$. Check: $\sqrt{25} + 2 = 7$.
+~rule Squaring both sides | $A = \sqrt{x - 3}$, $B = 5$
+>> $x = 28$ || Add $3$.
+~check Trying $28$ in the first equation, the root becomes $5$, and adding $2$ gives the required $7$.
 @@mcq Common mistake
 You square both sides of $\sqrt{x} = x - 4$. What is the right side?
 * $x^2 - 8x + 16$ :: A squared binomial has a middle term.
-- $x^2 - 16$ :: That is $(x-4)(x+4)$.
-- $x^2 + 16$ :: The middle term is missing.
-- $x^2 - 4$ :: Square the whole bracket.
+- $x^2 - 16$ :: That is $(x-4)(x+4)$. ::: Squared each term separately.
+- $x^2 + 16$ :: The middle term is missing. ::: Dropped the middle term and kept the sign of $-4$.
+- $x^2 - 4$ :: Square the whole bracket. ::: Squared only the $x$.
+~plan Squaring a difference means multiplying it by itself, which creates a middle term.
 >> [[area x −4 | x −4 | x² −4x ; −4x 16]] || The middle parts add to −8x.
 >> $(x - 4)^2 = (x - 4)(x - 4)$ || Square the whole right side, not each term.
 >> $= x^2 - 4x - 4x + 16 = x^2 - 8x + 16$ || Multiply each term by each term, then combine.
+~rule Square of a binomial | $a = x$, $b = 4$
+~check Test $x = 10$: the bracket squared is $36$, and $100 - 80 + 16 = 36$.
 @@mcq Key idea
 Why can squaring create extraneous solutions?
 * Two numbers that are opposites have the same square :: So the squared equation also holds where the two sides are opposites.
-- Squaring makes numbers bigger :: That is not the reason.
-- Roots are undefined for positive numbers :: They are defined.
-- The squared equation has fewer solutions :: It can have more, never fewer.
+- Squaring makes numbers bigger :: That is not the reason. ::: Described how size changes, not why signs matter.
+- Roots are undefined for positive numbers :: They are defined. ::: Confused this with the domain of a root.
+- The squared equation has fewer solutions :: It can have more, never fewer. ::: Reversed which equation has more solutions.
+~plan Think about which information squaring throws away.
 >> [[plot -5 5 -2 18 | fn x^2 | dash 0,9 | pt -3,9 sw −3 | pt 3,9 se 3]] || The numbers 3 and −3 have the same square, so squaring cannot tell them apart.
 >> $3 \ne -3$, but $3^2 = (-3)^2 = 9$ || Opposite numbers have the same square.
->> $A^2 = B^2$ is true when $A = B$ **or** $A = -B$ || So the squared equation can have extra solutions. Check each one in the original.
+>> Equal squares mean the two sides are equal **or** opposite || The squared equation allows both cases, so it can have extra solutions.
+~rule Squaring both sides | the two sides may be $3$ and $-3$
+~check A tiny case: $x = 3$ has one solution, but $x^2 = 9$ has two.
 @@mcq Conclusion
 How many real solutions does $\sqrt{2x + 7} = -1$ have?
 * None :: A square root is never negative.
-- One, $x = -3$ :: At $x = -3$ the left side is $+1$.
-- Two :: There are none.
-- Infinitely many :: The two sides are never equal.
+- One, $x = -3$ :: At $x = -3$ the left side is $+1$. ::: Squared without looking at the sign of the right side.
+- Two :: There are none. ::: Expected two answers because a squaring step was involved.
+- Infinitely many :: The two sides are never equal. ::: Thought the two sides always matched.
+~plan Look at the signs of the two sides before doing any algebra.
 >> [[plot -4 6 -3 5 | grid | fn sqrt(2x+7) ; -3.5 6 | dash 0,-1]] || A square root is never negative, so the graph never reaches y = −1.
->> $\sqrt{2x + 7} \ge 0$ || The symbol $\sqrt{\phantom{x}}$ means the root that is not negative.
+>> $\sqrt{2x + 7} \ge 0$ || The root symbol means the root that is not negative.
+~rule Meaning of an nth root | $n = 2$, an even index
 >> $-1 < 0$ || The right side is negative, so the two sides are never equal. There is no real solution.
+~check Squaring anyway gives $x = -3$, but there the left side is $1$, not $-1$.
 @@frq Basic | Solve
 (a) [2] $\sqrt{x + 5} = 6$
+~plan The root is already alone, so one squaring finishes the job.
 >> $x + 5 = 6^2 = 36$ || Square both sides. || M1
->> $x = 31$ || Subtract $5$. Check: $\sqrt{31 + 5} = \sqrt{36} = 6$. || A1
+~rule Squaring both sides | $A = \sqrt{x + 5}$, $B = 6$
+>> $x = 31$ || Subtract $5$. || A1
 >> [[plot -8 40 -2 9 | fn sqrt(x+5) ; -5 40 | dash 0,6 | pt 31,6 se (31, 6)]]
+~check Substituting, $\sqrt{31 + 5} = \sqrt{36} = 6$, so nothing extraneous crept in.
 = $x = 31$
 (b) [2] $\sqrt[3]{x - 4} = 2$
+~plan This is a cube root, so cube both sides instead of squaring.
 >> $x - 4 = 2^3 = 8$ || Cube both sides. || M1
->> $x = 12$ || Add $4$. Check: $\sqrt[3]{12 - 4} = \sqrt[3]{8} = 2$. || A1
+~rule Cubing both sides | $A = \sqrt[3]{x - 4}$, $B = 2$
+>> $x = 12$ || Add $4$. || A1
+~check With $x = 12$ the left side is $\sqrt[3]{8}$, which is $2$.
 = $x = 12$
 @@frq On-level | Isolate, square and check
 (a) [3] Solve $2\sqrt{x - 1} + 3 = 11$.
+~plan Peel away the layers from the outside: the added $3$, then the factor $2$, then the root.
 >> $2\sqrt{x - 1} = 8$, so $\sqrt{x - 1} = 4$ || Subtract $3$, then divide by $2$, so that the root is alone. || M1
 >> $x - 1 = 4^2 = 16$ || Square both sides. || M1
->> $x = 17$ || Add $1$. Check: $2\sqrt{16} + 3 = 8 + 3 = 11$. || A1
+~rule Squaring both sides | $A = \sqrt{x - 1}$, $B = 4$
+>> $x = 17$ || Add $1$. || A1
+~check With $x = 17$ the root is worth $4$, so doubling it and adding $3$ really does give $11$.
 = $x = 17$
 (b) [3] Solve $\sqrt{4x + 9} = \sqrt{x + 24}$.
+~plan Both sides are single roots, so one squaring removes them together.
 >> $4x + 9 = x + 24$ || Square both sides. Each side is a single root. || M1
+~rule Squaring both sides | $A = \sqrt{4x + 9}$, $B = \sqrt{x + 24}$
 >> $3x = 15$, so $x = 5$ || Subtract $x$ and $9$ from both sides, then divide by $3$. || A1
 >> $\sqrt{4(5) + 9} = \sqrt{29}$ and $\sqrt{5 + 24} = \sqrt{29}$ || Check in the original equation. The sides are equal, so keep $x = 5$. || R1
 >> [[plot -26 14 -2 9 | fn sqrt(4x+9) ; -2.25 14 | fd sqrt(x+24) ; -24 14 | pt 5,5.385 se x = 5]]
+~check Both amounts under the roots equal $29$, which is positive, so both roots exist.
 = $x = 5$
 @@frq Advanced | Extraneous solutions
 (a) [5] Solve $\sqrt{2x + 3} = x$. Show which answer is extraneous.
+~plan Square, solve the quadratic, then let the original equation judge each candidate.
 >> $2x + 3 = x^2$ || Square both sides. || M1
+~rule Squaring both sides | $A = \sqrt{2x + 3}$, $B = x$
 >> $x^2 - 2x - 3 = 0$, so $(x - 3)(x + 1) = 0$ || Make one side zero. Two numbers with product $-3$ and sum $-2$ are $-3$ and $1$. || M1
+~rule Factoring a trinomial | $p = -3$, $q = 1$
 >> $x = 3$ or $x = -1$ || Set each factor equal to zero. These are possible answers only. || A1
+~rule Zero product property | $p = x - 3$, $q = x + 1$
 >> $x = 3$: $\; \sqrt{2(3) + 3} = \sqrt{9} = 3$ || Check. The sides are equal, so keep $x = 3$. || A1
 >> $x = -1$: $\; \sqrt{2(-1) + 3} = \sqrt{1} = 1 \ne -1$ || Check. The sides are different, so $x = -1$ is extraneous. || R1
 >> [[plot -3 6 -3 6 | grid | fn sqrt(2x+3) ; -1.5 6 | dash 1,0 | pt 3,3 se (3, 3) | open -1,-1]] || The graphs meet only at x = 3. At x = −1 the line is below the x-axis.
+~check A square root cannot be negative, so any true solution of $\sqrt{2x + 3} = x$ needs $x \ge 0$. Only $3$ qualifies.
 = $x = 3$
 (b) [3] Solve $\sqrt{x + 7} = x - 5$.
+~plan The right side has two terms, so squaring it creates a middle term. Test both answers afterwards.
 >> $x + 7 = (x - 5)^2 = x^2 - 10x + 25$ || Square both sides. Remember the middle term. || M1
+~rule Squaring both sides | $A = \sqrt{x + 7}$, $B = x - 5$
+~rule Square of a binomial | $a = x$, $b = 5$
 >> $x^2 - 11x + 18 = 0$, so $(x - 9)(x - 2) = 0$ || Make one side zero. Two numbers with product $18$ and sum $-11$ are $-9$ and $-2$. || A1
+~rule Factoring a trinomial | $p = -9$, $q = -2$
 >> $x = 9$: $\; \sqrt{16} = 4 = 9 - 5$. $\quad x = 2$: $\; \sqrt{9} = 3$ but $2 - 5 = -3$ || Check both. Keep $x = 9$ and reject $x = 2$. || A1
 >> [[plot -8 12 -6 7 | grid | fn sqrt(x+7) ; -7 12 | dash 1,-5 | pt 9,4 se (9, 4) | open 2,-3]] || The other answer, x = 2, is extraneous.
+~check The right side must not be negative, so a solution needs $x \ge 5$. That rules out $2$ at a glance.
 = $x = 9$
 
 @@page 14 | Exponent rules | 2.23, 2.24 | 2, u1.1 | Exponents
@@ -1898,82 +2039,131 @@ Zero and negative exponents follow from the pattern: each time the exponent drop
 Each step to the right divides by $2$. The values get close to zero but stay positive.
 @@ex A power of a product
 Simplify $(3x^2y)^3$.
+~plan The outside power belongs to every factor inside, the number included.
 >> $3^3 (x^2)^3 y^3$ || Raise every factor to the power.
->> $27x^6y^3$ || Multiply the exponents.
+~rule Power of a product | three factors, $3$, $x^2$ and $y$, with $n = 3$
+>> $27x^6y^3$ || Cube the $3$, and multiply the exponents on $x$.
+~rule Power of a power | $(x^2)^3 = x^6$
+~check At $x = 1$ and $y = 1$ both forms give $27$, and at $x = 2$, $y = 1$ both give $12^3 = 1728$.
 = $27x^6y^3$
 @@ex Negative exponents
 Simplify $\dfrac{4x^{-3}y^2}{8x^2y^{-1}}$ with positive exponents.
+~plan Treat the numbers and each letter separately, then move anything with a negative exponent across the fraction bar.
 >> $\dfrac{4}{8}\, x^{-3 - 2}\, y^{2 - (-1)}$ || Divide the numbers and subtract the exponents.
+~rule Quotient rule | once for $x$ and once for $y$
 >> $\tfrac{1}{2} x^{-5} y^3$ || Work out each exponent: $-3 - 2 = -5$ and $2 + 1 = 3$.
->> $\dfrac{y^3}{2x^5}$ || $x^{-5} = \tfrac{1}{x^5}$, so $x^5$ goes to the bottom.
+>> $\dfrac{y^3}{2x^5}$ || Send $x^5$ to the bottom.
+~rule Negative exponent | $a = x$, $n = 5$
+~check At $x = 1$, $y = 2$ the original is $\dfrac{4 \cdot 4}{8 \cdot \frac12} = 4$, and so is $\dfrac{8}{2}$.
 = $\dfrac{y^3}{2x^5}$
 @@trap Watch out: a negative exponent is not a negative number
 $2^{-3} = \dfrac{1}{8}$, which is positive. The minus sign means "take the reciprocal".
 @@mcq Common mistake
 What is $(2x^4)^3$?
 * $8x^{12}$ :: The $2$ is cubed, and the exponents multiply.
-- $2x^{12}$ :: The $2$ is inside the bracket, so it is cubed too.
-- $8x^7$ :: A power of a power multiplies exponents.
-- $6x^{12}$ :: $2^3 = 8$, not $6$.
->> $(ab)^n = a^n b^n$, so $(2x^4)^3 = 2^3 (x^4)^3$ || Raise every factor to the power, including the $2$.
+- $2x^{12}$ :: The $2$ is inside the bracket, so it is cubed too. ::: Raised only the letter to the power.
+- $8x^7$ :: A power of a power multiplies exponents. ::: Added the exponents.
+- $6x^{12}$ :: $2^3 = 8$, not $6$. ::: Multiplied $2$ by $3$ instead of cubing it.
+~plan Both factors inside the bracket get cubed.
+>> $(2x^4)^3 = 2^3 (x^4)^3$ || Raise every factor to the power, including the $2$.
+~rule Power of a product | $a = 2$, $b = x^4$, $n = 3$
 >> $= 8x^{4 \times 3} = 8x^{12}$ || For a power of a power, multiply the exponents.
+~rule Power of a power | $m = 4$, $n = 3$
+~check Written out, $2x^4 \cdot 2x^4 \cdot 2x^4$ has $2 \cdot 2 \cdot 2 = 8$ and twelve factors of $x$.
 @@mcq Definition
 What is $(-5)^0$?
 * $1$ :: Any nonzero number to the power $0$ is $1$.
-- $-1$ :: The bracket includes the minus sign.
-- $0$ :: A zero exponent does not give zero.
-- $-5$ :: That is the power $1$.
->> $a^0 = 1$ for $a \ne 0$ || Write the rule. The base here is $-5$, which is not $0$.
->> $(-5)^0 = \dfrac{(-5)^1}{(-5)^1} = 1$ || It follows from subtracting equal exponents: $1 - 1 = 0$.
+- $-1$ :: The bracket includes the minus sign. ::: Applied the power before the bracket.
+- $0$ :: A zero exponent does not give zero. ::: Read the exponent as a factor of zero.
+- $-5$ :: That is the power $1$. ::: Mixed up exponent $0$ with exponent $1$.
+~plan The base is everything in the bracket, and it is not zero.
+>> $(-5)^0 = 1$ || The base is $-5$, which is not $0$.
+~rule Zero exponent | $a = -5$
+~check Divide a power by itself: $\dfrac{(-5)^2}{(-5)^2} = 1$, and subtracting exponents calls the same thing $(-5)^0$.
 @@mcq Key idea
 Which is equal to $3^{-2}$?
 * $\dfrac{1}{9}$ :: A negative exponent gives the reciprocal of $3^2$.
-- $-9$ :: The exponent does not make the value negative.
-- $-6$ :: An exponent is not multiplication by the base.
-- $\dfrac{1}{6}$ :: $3^2 = 9$, not $6$.
->> $a^{-n} = \dfrac{1}{a^n}$ || Write the rule. A negative exponent means the reciprocal.
->> $3^{-2} = \dfrac{1}{3^2} = \dfrac{1}{9}$ || Substitute $a = 3$ and $n = 2$. The result is positive.
+- $-9$ :: The exponent does not make the value negative. ::: Treated the minus sign in the exponent as a minus on the answer.
+- $-6$ :: An exponent is not multiplication by the base. ::: Multiplied base by exponent.
+- $\dfrac{1}{6}$ :: $3^2 = 9$, not $6$. ::: Computed $3 \times 2$ in place of $3^2$.
+~plan A minus sign in an exponent turns the power upside down.
+>> $3^{-2} = \dfrac{1}{3^2}$ || A negative exponent means the reciprocal.
+~rule Negative exponent | $a = 3$, $n = 2$
+>> $= \dfrac{1}{9}$ || Square the $3$. The result is positive.
+~check Following the pattern $3^1 = 3$, $3^0 = 1$, each step down divides by $3$, so $3^{-2} = \tfrac19$.
 @@mcq Conclusion
 If $2^a \cdot 2^b = 2^{10}$, what must be true?
 * $a + b = 10$ :: Multiplying powers with the same base adds exponents.
-- $ab = 10$ :: Multiplying exponents belongs to a power of a power.
-- $a - b = 10$ :: That is for division.
-- $a = b = 5$ :: Other pairs also add to $10$.
+- $ab = 10$ :: Multiplying exponents belongs to a power of a power. ::: Multiplied where the rule adds.
+- $a - b = 10$ :: That is for division. ::: Used the rule for dividing powers.
+- $a = b = 5$ :: Other pairs also add to $10$. ::: Took one possible pair to be the only one.
+~plan Write the left side as a single power of $2$, then compare.
 >> $2^a \cdot 2^b = 2^{a + b}$ || To multiply powers of the same base, add the exponents.
+~rule Product rule | $m = a$, $n = b$
 >> $2^{a + b} = 2^{10}$, so $a + b = 10$ || The bases are equal, so the exponents are equal.
+~rule Matching exponents | the base is $2$
+~check Try $a = 3$ and $b = 7$: $8 \times 128 = 1024$, which is $2^{10}$.
 @@frq Basic | Apply the rules
 Simplify. Use positive exponents.
 (a) [1] $x^5 \cdot x^{-2}$
->> $x^{5 + (-2)} = x^3$ || Use $a^m \cdot a^n = a^{m + n}$. || A1
+~plan Same base and multiplication: combine the exponents, minding the sign.
+>> $x^{5 + (-2)} = x^3$ || Add the exponents. || A1
+~rule Product rule | $m = 5$, $n = -2$
+~check Five factors of $x$ on top and two underneath leave three.
 = $x^3$
 (b) [2] $\dfrac{6a^8}{2a^3}$
->> $\dfrac{6}{2} \cdot a^{8 - 3}$ || Divide the numbers. Use $\tfrac{a^m}{a^n} = a^{m - n}$ for the powers. || M1
+~plan Handle the numbers and the powers as two separate divisions.
+>> $\dfrac{6}{2} \cdot a^{8 - 3}$ || Divide the numbers, and subtract the exponents. || M1
+~rule Quotient rule | $m = 8$, $n = 3$
 >> $3a^5$ || Work out the number and the exponent. || A1
+~check Multiplication undoes the division: $3a^5$ times the bottom, $2a^3$, rebuilds $6a^8$.
 = $3a^5$
 (c) [1] $4^{-2}$
->> $\dfrac{1}{4^2} = \dfrac{1}{16}$ || Use $a^{-n} = \tfrac{1}{a^n}$. || A1
+~plan Flip first, then square.
+>> $\dfrac{1}{4^2} = \dfrac{1}{16}$ || A negative exponent means the reciprocal. || A1
+~rule Negative exponent | $a = 4$, $n = 2$
+~check Multiplying $\tfrac{1}{16}$ by $4^2$ gives $1$, as $4^{-2} \cdot 4^2 = 4^0$ should.
 = $\dfrac{1}{16}$
 @@frq On-level | Several rules
 (a) [3] Simplify $(2x^{-3}y)^{-2}$ with positive exponents.
+~plan There are two sensible orders: give every factor the power, or deal with the minus sign first.
 # Method 1: Raise each factor to the power
->> $2^{-2} \cdot (x^{-3})^{-2} \cdot y^{-2}$ || Use $(ab)^n = a^n b^n$ for all three factors. || M1
+>> $2^{-2} \cdot (x^{-3})^{-2} \cdot y^{-2}$ || Give all three factors the power $-2$. || M1
+~rule Power of a product | three factors, $2$, $x^{-3}$ and $y$, with $n = -2$
 >> $= 2^{-2} x^6 y^{-2}$ || Multiply the exponents: $-3 \times (-2) = 6$. || A1
->> $= \dfrac{x^6}{4y^2}$ || Move the factors with negative exponents to the bottom, with $2^2 = 4$. || A1
+~rule Power of a power | $m = -3$, $n = -2$
+>> $= \dfrac{x^6}{4y^2}$ || Move the factors with negative exponents to the bottom. || A1
+~rule Negative exponent | $2^{-2} = \tfrac14$ and $y^{-2} = \tfrac{1}{y^2}$
 # Method 2: Take the reciprocal first
 >> $\dfrac{1}{(2x^{-3}y)^2}$ || The outside exponent is negative, so take the reciprocal. || M1
+~rule Negative exponent | the base is the whole bracket, $n = 2$
 >> $= \dfrac{1}{4x^{-6}y^2}$ || Square each factor on the bottom. || A1
->> $= \dfrac{x^6}{4y^2}$ || $x^{-6}$ on the bottom becomes $x^6$ on the top. || A1
+~rule Power of a product | $n = 2$
+>> $= \dfrac{x^6}{4y^2}$ || A negative power on the bottom moves to the top. || A1
+~rule Negative exponent | $\tfrac{1}{x^{-6}} = x^6$
+# Then
+~check At $x = 1$, $y = 1$ the original is $2^{-2} = \tfrac14$, and the answer is $\tfrac14$ too.
 = $\dfrac{x^6}{4y^2}$
 (b) [2] Evaluate $\left(\dfrac{2}{3}\right)^{-3}$.
->> $\left(\dfrac{3}{2}\right)^3$ || A negative exponent means the reciprocal, so turn the fraction over. || M1
+~plan A negative exponent on a fraction turns it upside down, which makes the rest easy.
+>> $\left(\dfrac{3}{2}\right)^3$ || Turn the fraction over and drop the minus sign. || M1
+~rule Negative exponent | $a = \tfrac23$, $n = 3$
 >> $= \dfrac{3^3}{2^3} = \dfrac{27}{8}$ || Cube the top and the bottom. || A1
+~rule Power of a quotient | $a = 3$, $b = 2$, $n = 3$
+~check The positive power is $\left(\tfrac23\right)^3 = \tfrac{8}{27}$, and $\tfrac{8}{27} \times \tfrac{27}{8} = 1$.
 = $\dfrac{27}{8}$
 @@frq Advanced | Simplify a quotient
 (a) [4] Simplify $\dfrac{(3m^2n^{-1})^3}{9m^{-1}n^4}$ with positive exponents.
->> $(3m^2n^{-1})^3 = 3^3 m^6 n^{-3} = 27m^6n^{-3}$ || Cube every factor on the top. Multiply the exponents. || M1
+~plan Finish the power on top first. Then divide numbers and each letter separately.
+>> $(3m^2n^{-1})^3 = 3^3 m^6 n^{-3} = 27m^6n^{-3}$ || Cube every factor on the top. || M1
+~rule Power of a product | $n = 3$
+~rule Power of a power | the exponents $2$ and $-1$ are each multiplied by $3$
 >> $\dfrac{27}{9} \cdot m^{6 - (-1)} \cdot n^{-3 - 4}$ || Divide the numbers and subtract the exponents of each letter. || M1
+~rule Quotient rule | once for $m$ and once for $n$
 >> $= 3m^7n^{-7}$ || Work out the exponents: $6 + 1 = 7$ and $-3 - 4 = -7$. || A1
->> $= \dfrac{3m^7}{n^7}$ || Write $n^{-7}$ as $\tfrac{1}{n^7}$. || A1
+>> $= \dfrac{3m^7}{n^7}$ || Move the negative power to the bottom. || A1
+~rule Negative exponent | $a = n$, exponent $7$
+~check With $m = 1$ and $n = 1$ the original is $\tfrac{27}{9} = 3$, matching the answer.
 = $\dfrac{3m^7}{n^7}$
 
 @@page 15 | Rational exponents and roots | 2.25 | 14, u1.2 | Exponents
@@ -1986,92 +2176,147 @@ $$a^{1/n} = \sqrt[n]{a} \qquad a^{m/n} = \left(\sqrt[n]{a}\right)^m$$
 The **denominator** of the fraction is the root and the **numerator** is the power.
 @@ex Take the root first
 Evaluate $27^{2/3}$.
+~plan Split the fraction into a root and a power. Doing the root first keeps the numbers small.
 >> $(\sqrt[3]{27})^2$ || Denominator $3$ means cube root. Numerator $2$ means square.
->> $3^2$ || $\sqrt[3]{27} = 3$, because $3^3 = 27$.
+~rule Rational exponent | $a = 27$, $m = 2$, $n = 3$
+>> $3^2$ || Find the number whose cube is $27$.
+~rule Meaning of an nth root | $3^3 = 27$
 >> $9$ || Square the root.
 >> [[solid box 3 3 3 | w 3 | h 3 | d 3 | cap volume 27]] || A cube with volume $27$ has edges of length $27^{1/3} = 3$. Each face has area $27^{2/3} = 9$.
+~check The other order agrees: $27^2 = 729$, and the cube root of $729$ is $9$, because $9^3 = 729$.
 = $9$
 @@ex A negative rational exponent
 Evaluate $16^{-3/4}$.
+~plan Deal with the minus sign first, then the root, then the power.
 >> $\dfrac{1}{16^{3/4}}$ || The negative sign means reciprocal.
+~rule Negative exponent | $a = 16$, $n = \tfrac34$
 >> $\dfrac{1}{(\sqrt[4]{16})^3} = \dfrac{1}{2^3}$ || Fourth root, then cube.
+~rule Rational exponent | $a = 16$, $m = 3$, $n = 4$
+~check Since $16 = 2^4$, the power is $(2^4)^{-3/4} = 2^{-3}$, which is one eighth again.
 = $\dfrac{1}{8}$
 @@ex Rewrite a radical
 Write $\sqrt[3]{x^5}\cdot\sqrt{x}$ as a single power.
+~plan Write both roots as powers of $x$, so that the exponent rules can combine them.
 >> $x^{5/3} \cdot x^{1/2}$ || Change each root to a fraction exponent.
+~rule Rational exponent | $\sqrt[3]{x^5} = x^{5/3}$ and $\sqrt{x} = x^{1/2}$
 >> $x^{10/6 + 3/6}$ || Add the exponents with the common denominator $6$.
+~rule Product rule | $m = \tfrac53$, $n = \tfrac12$
 >> $x^{13/6}$ || Add the tops.
+~check Put $x = 64$: the original is $\sqrt[3]{64^5} \cdot 8 = 1024 \cdot 8 = 2^{13}$, and $64^{13/6} = 2^{13}$.
 = $x^{13/6}$
 @@trap Watch out: order of the fraction
 In $x^{2/3}$ the root is 3 and the power is 2. $x^{3/2}$ means square root, then cube.
 @@mcq Definition
 What does $x^{1/4}$ mean?
 * $\sqrt[4]{x}$ :: A denominator of $4$ is a fourth root.
-- $\dfrac{x}{4}$ :: A fraction exponent is not division of the base.
-- $x^{-4}$ :: That is $\dfrac{1}{x^4}$.
-- $4\sqrt{x}$ :: The $4$ is the index of the root.
->> $a^{1/n} = \sqrt[n]{a}$ || Write the definition. The denominator is the root.
->> $x^{1/4} = \sqrt[4]{x}$ || Substitute $n = 4$.
->> $(x^{1/4})^4 = x^{4/4} = x$ || Check: raising it to the power $4$ gives $x$.
+- $\dfrac{x}{4}$ :: A fraction exponent is not division of the base. ::: Read the fraction as a division of $x$.
+- $x^{-4}$ :: That is $\dfrac{1}{x^4}$. ::: Confused a fraction exponent with a negative one.
+- $4\sqrt{x}$ :: The $4$ is the index of the root. ::: Put the $4$ outside as a multiplier instead of as the index.
+~plan Look at the denominator: it names the root.
+>> $x^{1/4} = \sqrt[4]{x}$ || The denominator $4$ is the root, and the numerator $1$ changes nothing.
+~rule Rational exponent | $m = 1$, $n = 4$
+~check Raising to the fourth power undoes it: $(x^{1/4})^4 = x^{4/4} = x$.
 @@mcq Common mistake
 What is $8^{2/3}$?
 * $4$ :: The cube root of $8$ is $2$, then $2^2 = 4$.
-- $\dfrac{16}{3}$ :: A fraction exponent is not multiplication.
-- $64$ :: You still need the cube root.
-- $\sqrt{8^3}$ :: The root and the power are swapped.
->> $a^{m/n} = \left(\sqrt[n]{a}\right)^m$, so $8^{2/3} = (\sqrt[3]{8})^2$ || The denominator $3$ is the root and the numerator $2$ is the power.
->> $= 2^2 = 4$ || $\sqrt[3]{8} = 2$, because $2^3 = 8$. Then square.
+- $\dfrac{16}{3}$ :: A fraction exponent is not multiplication. ::: Multiplied the base by the fraction.
+- $64$ :: You still need the cube root. ::: Cubed and then stopped.
+- $\sqrt{8^3}$ :: The root and the power are swapped. ::: Used the numerator as the root.
+~plan Bottom number for the root, top number for the power.
+>> $8^{2/3} = (\sqrt[3]{8})^2$ || The denominator $3$ is the root and the numerator $2$ is the power.
+~rule Rational exponent | $a = 8$, $m = 2$, $n = 3$
+>> $= 2^2 = 4$ || Take the cube root, then square.
+~rule Meaning of an nth root | $2^3 = 8$
+~check Because $8 = 2^3$, the expression is $2^{3 \times 2/3} = 2^2$.
 @@mcq Key idea
 Which is equal to $\sqrt{x^7}$ for $x \ge 0$?
 * $x^{7/2}$ :: The square root has index $2$.
-- $x^{2/7}$ :: The numerator is the power.
-- $x^{14}$ :: A root does not multiply the power.
-- $x^{5}$ :: Subtracting $2$ is not a rule.
+- $x^{2/7}$ :: The numerator is the power. ::: Put the power underneath and the root on top.
+- $x^{14}$ :: A root does not multiply the power. ::: Multiplied by the index instead of dividing.
+- $x^{5}$ :: Subtracting $2$ is not a rule. ::: Took away the index from the exponent.
+~plan A square root halves the exponent.
 >> $\sqrt{x^7} = (x^7)^{1/2}$ || A square root is the power $\tfrac{1}{2}$.
+~rule Rational exponent | $m = 1$, $n = 2$
 >> $= x^{7 \times 1/2} = x^{7/2}$ || Multiply the exponents. The power is on the top and the root is on the bottom.
+~rule Power of a power | $m = 7$, $n = \tfrac12$
+~check Squaring the result gives $x^{7/2 \times 2} = x^7$, as it should.
 @@mcq First step
 To evaluate $81^{3/4}$ by hand, what is easiest first?
 * Take the fourth root of $81$ :: It gives the small number $3$, which is easy to cube.
-- Cube $81$ :: That gives a huge number.
-- Multiply $81$ by $\tfrac{3}{4}$ :: That is not what the exponent means.
-- Divide $81$ by $4$ :: That is not a root.
+- Cube $81$ :: That gives a huge number. ::: Began with the power, which makes the numbers huge.
+- Multiply $81$ by $\tfrac{3}{4}$ :: That is not what the exponent means. ::: Treated the exponent as a multiplier.
+- Divide $81$ by $4$ :: That is not a root. ::: Turned the denominator into a division.
+~plan Choose the order that keeps the arithmetic small.
 >> $81^{3/4} = (\sqrt[4]{81})^3$ || The denominator $4$ is the root. Take it first to keep the numbers small.
->> $= 3^3 = 27$ || $\sqrt[4]{81} = 3$, because $3^4 = 81$. Then cube.
+~rule Rational exponent | $a = 81$, $m = 3$, $n = 4$
+>> $= 3^3 = 27$ || Find the fourth root, then cube.
+~rule Meaning of an nth root | $3^4 = 81$
+~check Writing $81$ as $3^4$ gives $3^{4 \times 3/4} = 3^3$, with no root to find.
 @@frq Basic | Evaluate
 (a) [2] $49^{1/2}$ and $125^{1/3}$
+~plan A fraction exponent with $1$ on top is simply a root.
 >> $49^{1/2} = \sqrt{49} = 7$ || The power $\tfrac{1}{2}$ is a square root. || A1
->> $125^{1/3} = \sqrt[3]{125} = 5$ || The power $\tfrac{1}{3}$ is a cube root, and $5^3 = 125$. || A1
+~rule Rational exponent | $m = 1$, $n = 2$
+>> $125^{1/3} = \sqrt[3]{125} = 5$ || The power $\tfrac{1}{3}$ is a cube root. || A1
+~rule Meaning of an nth root | $5^3 = 125$
+~check Undo each root: $7^2 = 49$ and $5^3 = 125$.
 = $7$ and $5$
 (b) [2] $32^{3/5}$
+~plan Take the fifth root first, then cube the small number that results.
 >> $32^{3/5} = (\sqrt[5]{32})^3$ || The denominator $5$ is the root and the numerator $3$ is the power. || M1
->> $= 2^3 = 8$ || $\sqrt[5]{32} = 2$, because $2^5 = 32$. Then cube. || A1
+~rule Rational exponent | $a = 32$, $m = 3$, $n = 5$
+>> $= 2^3 = 8$ || Find the fifth root, then cube. || A1
+~rule Meaning of an nth root | $2^5 = 32$
+~check With $32 = 2^5$, the exponents multiply to $5 \times \tfrac35 = 3$, giving $2^3$.
 = $8$
 @@frq On-level | Negative and fractional
 (a) [3] Evaluate $\left(\dfrac{4}{25}\right)^{-3/2}$.
+~plan Handle the three parts of the exponent in turn: the sign, the denominator, then the numerator.
 >> $\left(\dfrac{25}{4}\right)^{3/2}$ || The exponent is negative, so take the reciprocal of the fraction. || M1
+~rule Negative exponent | $a = \tfrac{4}{25}$, $n = \tfrac32$
 >> $= \left(\sqrt{\dfrac{25}{4}}\right)^3 = \left(\dfrac{5}{2}\right)^3$ || The denominator $2$ means square root. Take it before you cube. || A1
+~rule Rational exponent | $m = 3$, $n = 2$
+~rule Quotient of roots | $a = 25$, $b = 4$
 >> $= \dfrac{125}{8}$ || Cube the top and the bottom. || A1
+~rule Power of a quotient | $a = 5$, $b = 2$, $n = 3$
+~check The base is below $1$ and the exponent is negative, so the value must exceed $1$. Indeed $\tfrac{125}{8} = 15.625$.
 = $\dfrac{125}{8}$
 (b) [2] Write $\sqrt[4]{a^3}$ with a rational exponent.
->> $\sqrt[n]{a^m} = a^{m/n}$ with $n = 4$ and $m = 3$ || The root goes on the bottom and the power goes on the top. || M1
->> $a^{3/4}$ || Substitute the two numbers. || A1
+~plan The index of the root goes under the fraction line, and the power goes on top.
+>> Root index $4$, power $3$ || Read the two numbers from the radical. || M1
+~rule Rational exponent | $m = 3$, $n = 4$
+>> $a^{3/4}$ || Put the index underneath. || A1
+~check Raising $a^{3/4}$ to the fourth power gives $a^3$, which is what a fourth root of $a^3$ must do.
 = $a^{3/4}$
 @@frq Advanced | Combine
 (a) [4] Simplify $\dfrac{x^{3/4}\cdot \sqrt{x}}{\sqrt[4]{x}}$ as a single power, for $x > 0$.
->> $\dfrac{x^{3/4} \cdot x^{1/2}}{x^{1/4}}$ || Write each root as a power: $\sqrt{x} = x^{1/2}$ and $\sqrt[4]{x} = x^{1/4}$. || M1
+~plan Turn every root into a fraction exponent. Then the problem is only adding and subtracting fractions.
+>> $\dfrac{x^{3/4} \cdot x^{1/2}}{x^{1/4}}$ || Write each root as a power. || M1
+~rule Rational exponent | $\sqrt{x} = x^{1/2}$ and $\sqrt[4]{x} = x^{1/4}$
 >> $x^{3/4 + 2/4} = x^{5/4}$ on the top || Add the exponents with the common denominator $4$. || A1
+~rule Product rule | $m = \tfrac34$, $n = \tfrac12$
 >> $x^{5/4 - 1/4}$ || Subtract the exponent of the bottom. || M1
+~rule Quotient rule | $m = \tfrac54$, $n = \tfrac14$
 >> $x^{4/4} = x$ || Work out the exponent. || A1
+~check Test $x = 16$: the top is $8 \cdot 4 = 32$, the bottom is $2$, and the quotient is $16$.
 = $x$
 (b) [3] Solve $x^{2/3} = 25$ for $x > 0$.
+~plan Undo the exponent, either all at once with its reciprocal or in two smaller steps.
 # Method 1: Use the reciprocal power
 >> $\left(x^{2/3}\right)^{3/2} = 25^{3/2}$ || Raise both sides to the power $\tfrac{3}{2}$, because $\tfrac{2}{3} \times \tfrac{3}{2} = 1$. || M1
+~rule Power of a power | $m = \tfrac23$, $n = \tfrac32$
 >> $x = (\sqrt{25})^3 = 5^3$ || Take the square root first, then cube. || A1
+~rule Rational exponent | $a = 25$, $m = 3$, $n = 2$
 >> $x = 125$ || Work out $5 \times 5 \times 5$. || A1
 # Method 2: Undo one step at a time
 >> $(\sqrt[3]{x})^2 = 25$ || Write the power as a root and a square. || M1
+~rule Rational exponent | $m = 2$, $n = 3$
 >> $\sqrt[3]{x} = 5$ || Take the square root. Use only $5$, because $x > 0$. || A1
+~rule Square roots of a number | $\pm 5$, of which only $5$ fits here
 >> $x = 5^3 = 125$ || Cube both sides. || A1
+~rule Cubing both sides | $A = \sqrt[3]{x}$, $B = 5$
+# Then
+~check Cube root of $125$ is $5$, and $5$ squared is $25$, as the equation asks.
 = $x = 125$
 
 @@page 16 | Exponential equations with a common base | 2.26 | 15, u1.4 | Exponents
@@ -2092,96 +2337,147 @@ y=k | orange
 k=8 | slider 1 32 1
 @@ex Same base on both sides
 Solve $2^{x + 1} = 32$.
+~plan The unknown is in an exponent, so write $32$ with the same base as the left side and compare.
 >> $2^{x + 1} = 2^5$ || Write $32$ as a power of $2$.
 >> $x + 1 = 5$ || The bases match, so the exponents match.
+~rule Matching exponents | the base is $2$
 >> $x = 4$ || Subtract $1$ from both sides.
 >> [[plot -3 6 -5 42 | grid | fn 2^(x+1) | dash 0,32 | pt 4,32 nw (4, 32)]] || $y = 2^{x + 1}$ reaches $32$ at $x = 4$.
+~check Put $4$ back in: the exponent becomes $5$, and five twos multiplied together make $32$.
 = $x = 4$
 @@ex Change both sides
 Solve $9^{x} = 27^{x - 1}$.
->> $(3^2)^x = (3^3)^{x - 1}$ || $9 = 3^2$ and $27 = 3^3$, so use base $3$.
+~plan Neither base is a power of the other, yet both are powers of $3$.
+>> $(3^2)^x = (3^3)^{x - 1}$ || Replace $9$ and $27$ by powers of $3$.
 >> $3^{2x} = 3^{3(x - 1)}$ || For a power of a power, multiply the exponents.
+~rule Power of a power | inner exponents $2$ and $3$
 >> $2x = 3x - 3$ || The bases match, so set the exponents equal.
+~rule Matching exponents | the base is $3$
 >> $x = 3$ || Subtract $2x$ and add $3$ on both sides.
+~check Both sides come to $729$: $9^3 = 729$ and $27^2 = 729$.
 = $x = 3$
 @@ex Fractions and negative exponents
 Solve $4^x = \dfrac{1}{8}$.
+~plan A fraction on the right is no obstacle: a negative exponent writes it as a power of $2$.
 >> $(2^2)^x = \dfrac{1}{2^3}$ || Write $4$ and $8$ as powers of $2$.
->> $2^{2x} = 2^{-3}$ || Multiply the exponents on the left. A reciprocal is a negative exponent.
+>> $2^{2x} = 2^{-3}$ || Multiply the exponents on the left, and write the reciprocal with a minus sign.
+~rule Power of a power | $m = 2$, $n = x$
+~rule Negative exponent | $a = 2$, $n = 3$
 >> $2x = -3$ || The bases match, so the exponents match.
+~rule Matching exponents | the base is $2$
 >> $x = -\tfrac{3}{2}$ || Divide both sides by $2$.
 >> [[plot -4 2 -0.2 1.6 | grid | fn 4^x | dash 0,0.125 | pt -1.5,0.125 nw (−3/2, 1/8)]] || $y = 4^x$ has the value $\tfrac{1}{8}$ at $x = -\tfrac{3}{2}$.
+~check Working forwards, $4^{-3/2} = (\sqrt4)^{-3} = 2^{-3}$, which is $\tfrac18$.
 = $x = -\tfrac{3}{2}$
 @@trap Watch out: the whole exponent
 In $8^{x-2} = 2^{3(x-2)}$ the $3$ multiplies all of $x - 2$. Keep the bracket.
 @@mcq First step
 What is the best first step for $25^x = 125$?
 * Write both sides as powers of $5$ :: $25 = 5^2$ and $125 = 5^3$.
-- Divide both sides by $25$ :: The variable stays in the exponent.
-- Set $x = 125 \div 25$ :: An exponent is not a multiplier.
-- Take the square root of $125$ :: That does not remove the variable exponent.
->> $(5^2)^x = 5^3$ || $25$ and $125$ are both powers of $5$, so use base $5$.
+- Divide both sides by $25$ :: The variable stays in the exponent. ::: Divided as if $x$ multiplied the base.
+- Set $x = 125 \div 25$ :: An exponent is not a multiplier. ::: Read the exponent as a coefficient.
+- Take the square root of $125$ :: That does not remove the variable exponent. ::: Used a root that has nothing to do with the unknown.
+~plan Both numbers are powers of the same small number.
+>> $(5^2)^x = 5^3$ || Rewrite both numbers with base $5$.
 >> $5^{2x} = 5^3$, so $2x = 3$ || Multiply the exponents on the left, then set the exponents equal.
+~rule Power of a power | $m = 2$, $n = x$
+~rule Matching exponents | the base is $5$
 >> $x = \tfrac{3}{2}$ || Divide both sides by $2$.
+~check A check: $25^{3/2} = (\sqrt{25})^3 = 5^3 = 125$.
 @@mcq Common mistake
 How do you write $4^{x+3}$ with base $2$?
 * $2^{2x + 6}$ :: The $2$ multiplies the whole exponent.
-- $2^{2x + 3}$ :: The $3$ must be doubled too.
-- $2^{x + 6}$ :: The $x$ must be doubled too.
-- $2^{x + 5}$ :: A power of a power multiplies exponents.
->> $4^{x + 3} = (2^2)^{x + 3}$ || Write $4$ as $2^2$. Keep the brackets around the exponent.
+- $2^{2x + 3}$ :: The $3$ must be doubled too. ::: Doubled only the $x$.
+- $2^{x + 6}$ :: The $x$ must be doubled too. ::: Doubled only the $3$.
+- $2^{x + 5}$ :: A power of a power multiplies exponents. ::: Added $2$ to the exponent instead of multiplying.
+~plan Replace $4$ by $2^2$ and keep the whole old exponent in brackets.
+>> $4^{x + 3} = (2^2)^{x + 3}$ || Write $4$ as $2^2$.
 >> $= 2^{2(x + 3)} = 2^{2x + 6}$ || Multiply the exponents. The $2$ multiplies both terms.
+~rule Power of a power | $m = 2$, $n = x + 3$
+~rule Distributive property | $2$ times $x$ and $2$ times $3$
+~check Try $x = 0$: the old form is $4^3$ and the new one is $2^6$, and both are $64$.
 @@mcq Key idea
 Why can you set the exponents equal in $3^a = 3^b$?
 * An exponential with base $3$ takes each value only once :: So equal outputs need equal inputs.
-- Because $3$ is odd :: Parity does not matter.
-- Because the exponents are whole numbers :: They need not be.
-- Because any two equal powers have equal exponents :: Not for base $1$: $1^2 = 1^5$.
+- Because $3$ is odd :: Parity does not matter. ::: Looked at whether the base is odd or even.
+- Because the exponents are whole numbers :: They need not be. ::: Assumed exponents must be integers.
+- Because any two equal powers have equal exponents :: Not for base $1$: $1^2 = 1^5$. ::: Applied the idea to every base, including $1$.
+~plan Picture the graph: can one height be reached twice?
 >> [[plot -3 3 -2 12 | fn 3^x | ha 3 | pt 1,3 se]] || Each height above 0 is reached exactly once.
->> $y = 3^x$ is always increasing || A larger $x$ always gives a larger $y$, so no value is repeated.
+>> The graph of $y = 3^x$ is always rising || A larger input always gives a larger output, so no value is repeated.
 >> $3^a = 3^b$ gives $a = b$ || Equal outputs can only come from equal inputs.
+~rule Matching exponents | the base is $3$
+~check Powers in order, $\tfrac13, 1, 3, 9, 27$, keep growing and never come back.
 @@mcq Conclusion
 How many solutions does $2^x = -4$ have?
 * None :: A power of a positive base is always positive.
-- One, $x = -2$ :: $2^{-2} = \tfrac{1}{4}$, which is positive.
-- One, $x = 2$ :: $2^2 = 4$.
-- Two :: There are none.
+- One, $x = -2$ :: $2^{-2} = \tfrac{1}{4}$, which is positive. ::: Put a minus sign on the exponent to make the result negative.
+- One, $x = 2$ :: $2^2 = 4$. ::: Ignored the minus sign on $4$.
+- Two :: There are none. ::: Expected a positive and a negative solution.
+~plan Before solving, ask which values a power of $2$ can take at all.
 >> [[plot -4 4 -6 10 | fn 2^x | dash 0,-4]] || The graph of y = 2ˣ is always above the x-axis.
->> $2^x > 0$ for every real $x$ || Check some values: $2^3 = 8$, $\; 2^0 = 1$, $\; 2^{-3} = \tfrac{1}{8}$. A negative exponent gives a small positive number.
+>> $2^3 = 8$, $\; 2^0 = 1$, $\; 2^{-3} = \tfrac{1}{8}$ || Every power of $2$ is positive, even with a negative exponent.
+~rule Negative exponent | $2^{-3} = \tfrac{1}{2^3}$
 >> $-4 < 0$ || The two sides are never equal, so there is no solution.
+~check On the graph the line $y = -4$ lies wholly below the curve, so they never meet.
 @@frq Basic | One base
 Solve each equation.
 (a) [2] $3^x = 81$
+~plan Count how many factors of $3$ make $81$.
 >> $3^x = 3^4$ || Write $81$ as a power of $3$: $\; 3 \times 3 \times 3 \times 3 = 81$. || M1
 >> $x = 4$ || The bases match, so the exponents match. || A1
+~rule Matching exponents | the base is $3$
 >> [[plot -1 5 -10 100 | fn 3^x | dash 0,81 | pt 4,81 nw (4, 81)]]
+~check Halving the steps, $3^4 = 9 \times 9 = 81$.
 = $x = 4$
 (b) [2] $5^{x - 2} = 125$
+~plan Write $125$ with base $5$, then solve the small equation in the exponents.
 >> $5^{x - 2} = 5^3$ || Write $125$ as a power of $5$. || M1
 >> $x - 2 = 3$, so $x = 5$ || Set the exponents equal, then add $2$. || A1
+~rule Matching exponents | the base is $5$
+~check When $x = 5$ the left side is $5^3$, which is $125$.
 = $x = 5$
 @@frq On-level | Change both sides
 (a) [3] Solve $8^{x} = 16^{x - 1}$.
->> $(2^3)^x = (2^4)^{x - 1}$ || $8$ and $16$ are both powers of $2$. || M1
+~plan Find a base that both $8$ and $16$ are built from.
+>> $(2^3)^x = (2^4)^{x - 1}$ || Rewrite both with base $2$. || M1
 >> $2^{3x} = 2^{4x - 4}$, so $3x = 4x - 4$ || Multiply the exponents, then set them equal. || A1
+~rule Power of a power | inner exponents $3$ and $4$
+~rule Matching exponents | the base is $2$
 >> $x = 4$ || Subtract $3x$ and add $4$ on both sides. || A1
-!> Check: $8^4 = 4096$ and $16^3 = 4096$.
+~check Both sides equal $4096$, since $8^4 = 4096$ and $16^3 = 4096$.
 = $x = 4$
 (b) [3] Solve $\left(\dfrac{1}{3}\right)^{x} = 27$.
->> $(3^{-1})^x = 3^3$ || Write $\tfrac{1}{3}$ as $3^{-1}$ and $27$ as $3^3$. || M1
+~plan A fraction with $1$ on top is a negative power, so both sides can use base $3$.
+>> $(3^{-1})^x = 3^3$ || Rewrite both numbers with base $3$. || M1
+~rule Negative exponent | $a = 3$, $n = 1$
 >> $3^{-x} = 3^3$, so $-x = 3$ || Multiply the exponents, then set them equal. || A1
+~rule Power of a power | $m = -1$, $n = x$
+~rule Matching exponents | the base is $3$
 >> $x = -3$ || Multiply both sides by $-1$. || A1
+~check Putting it back, $\left(\tfrac13\right)^{-3} = 3^3 = 27$.
 = $x = -3$
 @@frq Advanced | Roots as powers
 (a) [4] Solve $\sqrt{5} \cdot 25^{x} = 125$.
->> $5^{1/2} \cdot (5^2)^x = 5^3$ || Write every number as a power of $5$. A square root is the power $\tfrac{1}{2}$. || M1
+~plan Every number here is a power of $5$, including the root. Convert them all, then compare exponents.
+>> $5^{1/2} \cdot (5^2)^x = 5^3$ || Write every number as a power of $5$. || M1
+~rule Rational exponent | $\sqrt5 = 5^{1/2}$
 >> $5^{1/2 + 2x} = 5^3$ || Multiply powers of the same base by adding the exponents. || A1
+~rule Power of a power | $m = 2$, $n = x$
+~rule Product rule | $m = \tfrac12$, $n = 2x$
 >> $\tfrac{1}{2} + 2x = 3$, so $2x = \tfrac{5}{2}$ || Set the exponents equal, then subtract $\tfrac{1}{2}$. || M1
+~rule Matching exponents | the base is $5$
 >> $x = \tfrac{5}{4}$ || Divide both sides by $2$. || A1
+~check With $x = \tfrac54$ the second factor is $25^{5/4} = 5^{5/2}$, and $5^{1/2} \cdot 5^{5/2} = 5^3$.
 = $x = \dfrac{5}{4}$
 (b) [3] A culture of $100$ bacteria doubles every hour. When does it reach $3200$?
+~plan Doubling means multiplying by $2$ once each hour. Build that into an equation and solve for the exponent.
+>> Let $t$ stand for the number of hours || Name the unknown time.
 >> $100 \cdot 2^t = 3200$ || The number starts at $100$ and is multiplied by $2$ every hour. || M1
+~rule Exponential function | $a = 100$, $b = 2$
 >> $2^t = 32 = 2^5$ || Divide both sides by $100$, then write $32$ as a power of $2$. || A1
 >> $t = 5$, so after $5$ hours || The bases match, so the exponents match. || A1
->> [[plot 0 6 0 4000 | fn 100*2^x | ha 3200 | pt 5,3200 nw (5, 3200) | xl time (h) | yl bacteria]]
+~rule Matching exponents | the base is $2$
+>> [[plot 0 6 0 4000 | fn 100*2^x | ha 3200 | pt 5,3200 nw (5, 3200) | xl t (hours) | yl bacteria]]
+~check Counting hour by hour: $200, 400, 800, 1600, 3200$ is five doublings.
 = After $5$ hours
