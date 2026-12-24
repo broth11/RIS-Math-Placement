@@ -70,6 +70,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | IB HL Unit 2, skills 4 to 6 | 31 | Added four rules for division. The letter check now skips the column letters of division tables. No mistakes found in the questions. |
 | 2026-12-24 | IB HL Unit 2, skills 7 and 8 | 19 | Added the rational root theorem and the fundamental theorem of algebra to the rules. No mistakes found in the questions. |
 | 2026-12-24 | IB HL Unit 2, skills 9 and 10 | 21 | No mistakes found in the questions. |
+| 2026-12-24 | IB HL Unit 2, skills 11 to 13, which completes the skill pages | 35 | Added five rules for the intermediate value theorem, symmetry and extrema. No mistakes found in the questions. |
 
 ## Corrections to questions or answers
 

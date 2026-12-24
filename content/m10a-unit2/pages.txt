@@ -1337,95 +1337,134 @@ Show that a zero exists in an interval, and close in on its value.
 @@mcq Key idea
 $f$ is a polynomial with $f(1) = -4$ and $f(3) = 6$. What must be true?
 * $f$ has at least one zero between $1$ and $3$ :: A continuous graph must cross $y = 0$ to go from $-4$ to $6$.
-- $f$ has exactly one zero between $1$ and $3$ :: The graph could cross three times.
-- $f(2) = 1$ :: The theorem does not give the value halfway.
-- $f$ is increasing between $1$ and $3$ :: The graph can go up and down on the way.
->> [[plot -1 5 -7 9 | fn 5x-9 | pt 1,-4 e (1, −4) | pt 3,6 e (3, 6) | ha 0]] || The simplest example. A graph with no breaks must cross the x-axis to get from (1, −4) to (3, 6).
+- $f$ has exactly one zero between $1$ and $3$ :: The graph could cross three times. ::: Turned "at least one" into "exactly one".
+- $f(2) = 1$ :: The theorem does not give the value halfway. ::: Assumed that the graph is a straight line.
+- $f$ is increasing between $1$ and $3$ :: The graph can go up and down on the way. ::: Assumed that a graph from low to high never turns.
+~plan The two values have opposite signs, so the graph has to cross the axis in between.
+>> [[plot -1 5 -7 9 | fn 5x-9 | pt 1,-4 e (1, −4) | pt 3,6 e (3, 6) | ha 0 | pt 1.8,0 nw c]] || The simplest example. A graph with no breaks must cross the x-axis to get from (1, −4) to (3, 6).
 >> $f$ is continuous || Every polynomial is continuous. Its graph has no breaks.
->> $-4 < 0 < 6$ || $0$ is between $f(1)$ and $f(3)$.
->> $f(c) = 0$ for at least one $c$ between $1$ and $3$ || This follows from the intermediate value theorem.
+>> $-4 < 0 < 6$ || The height $0$ is between $f(1)$ and $f(3)$.
+>> $f(c) = 0$ for at least one $c$ between $1$ and $3$ || Call such an input $c$.
+~rule Intermediate value theorem | $a = 1$, $b = 3$, $k = 0$
+~check A cubic can go from $-4$ to $6$ while crossing three times, so only "at least one" is safe.
 @@mcq Definition
 Which condition does the intermediate value theorem need?
 * The function is continuous on the interval :: The graph must have no breaks or jumps.
-- The function is a quadratic :: Any continuous function works.
-- The function is increasing :: The theorem also works for functions that rise and fall.
-- The function has a zero :: This is what you want to show, not a condition.
->> Continuous on $[a, b]$ || With no breaks or jumps, the graph takes every height between $f(a)$ and $f(b)$.
->> Every polynomial is continuous || So the theorem always applies to polynomials.
+- The function is a quadratic :: Any continuous function works. ::: Limited the theorem to one family of functions.
+- The function is increasing :: The theorem also works for functions that rise and fall. ::: Added a condition about direction that is not needed.
+- The function has a zero :: This is what you want to show, not a condition. ::: Took the conclusion to be the condition.
+~plan Think about what could let a graph jump from below the axis to above it without touching.
+>> Continuous on $[a, b]$ || Let $a$ and $b$ be the ends. The graph has no breaks or jumps between them.
+~rule Intermediate value theorem | the first condition
+>> Every polynomial is continuous || So every polynomial meets this condition on any interval.
+~check A step from $-1$ straight to $1$ has no zero, and it is exactly the jump that the condition rules out.
 @@mcq Common mistake
 $f(x) = \dfrac{1}{x - 2}$ has $f(1) = -1$ and $f(3) = 1$. A student says that $f$ must have a zero between $1$ and $3$. What is wrong?
 * $f$ is not continuous at $x = 2$ :: The graph jumps from below the axis to above it at an asymptote.
-- The signs of $f(1)$ and $f(3)$ are the same :: They are different.
-- Nothing. The zero is $x = 2$ :: $f(2)$ is undefined, not $0$.
-- The interval must start at $0$ :: Any interval is allowed.
+- The signs of $f(1)$ and $f(3)$ are the same :: They are different. ::: Misread the signs of the two values.
+- Nothing. The zero is $x = 2$ :: $f(2)$ is undefined, not $0$. ::: Treated the place where $f$ has no value as a zero.
+- The interval must start at $0$ :: Any interval is allowed. ::: Invented a rule about where intervals start.
+~plan Before using the theorem, check that the graph has no break between the two points.
 >> [[plot -3 7 -5 5 | grid | rat 1,2,0 | pt 1,-1 sw (1, −1) | pt 3,1 ne (3, 1)]] || The graph jumps over the x-axis at x = 2, where f has no value.
 >> $x - 2 = 0$ at $x = 2$ || $f$ is not defined there, and $2$ is between $1$ and $3$.
 >> $\dfrac{1}{x - 2} = 0$ has no solution || A fraction is $0$ only when its numerator is $0$.
+~rule Zero of a fraction | the numerator is $1$
 >> The theorem does not apply || It needs a function that is continuous on the whole interval.
+~rule Intermediate value theorem | $f$ is not continuous on $[1, 3]$
+~check At $x = 1.9$ the value is $-10$ and at $x = 2.1$ it is $10$, a jump past $0$.
 @@mcq Conclusion
 $g$ is a polynomial with $g(0) = 2$ and $g(5) = 3$. What does the theorem tell you about zeros of $g$ between $0$ and $5$?
 * Nothing. There may or may not be zeros :: $0$ is not between $2$ and $3$.
-- There are no zeros :: The graph could dip below the axis and come back.
-- There is exactly one zero :: The values have the same sign, so the theorem gives no zero.
-- There are two zeros :: This is possible, but it is not certain.
+- There are no zeros :: The graph could dip below the axis and come back. ::: Read "no information" as "no zeros".
+- There is exactly one zero :: The values have the same sign, so the theorem gives no zero. ::: Read equal signs as a single crossing.
+- There are two zeros :: This is possible, but it is not certain. ::: Took a possible case as certain.
+~plan The theorem only speaks about heights between the two end values.
 >> [[plot -1 6 -5 7 | fn 0.2x+2 ; -1 6 | fd x^2-4.8x+2 | pt 0,2 nw (0, 2) | pt 5,3 se (5, 3)]] || Two graphs through the same points. One has no zeros and the other has two.
 >> $2 > 0$ and $3 > 0$ || Both values are positive, so $0$ is not between them.
->> $g$ may have no zeros, or two || For example, the graph could stay above the axis, or go below it and come back.
+>> $g$ may have no zeros, or two || The graph could stay above the axis, or go below it and come back.
+~rule Sign between zeros | equal signs allow an even number of crossings
 >> $g(x) = 2.5$ has a solution || This is what the theorem does tell you, because $2 < 2.5 < 3$.
+~rule Intermediate value theorem | $k = 2.5$
+~check The two sketched graphs share both end points, yet only one of them reaches the axis.
 @@frq Basic | Show that a zero exists
 Let $f(x) = x^3 - 4x - 2$.
 (a) [3] Show that $f$ has a zero between $2$ and $3$.
+~plan Show that the sign changes and that the function has no breaks.
 >> $f(2) = 2^3 - 4(2) - 2 = -2$ and $f(3) = 3^3 - 4(3) - 2 = 13$ || Substitute both ends of the interval. || M1
 >> $f$ is a polynomial, so it is continuous || You must state this condition. || R1
 >> $f(2) < 0 < f(3)$ || The signs are different. || A1
->> $f$ has a zero between $2$ and $3$ || This follows from the intermediate value theorem. || AG
+>> $f$ has a zero between $2$ and $3$ || A continuous function with a sign change must pass through $0$. || AG
+~rule Intermediate value theorem | $a = 2$, $b = 3$, $k = 0$
 >> [[plot -3 4 -8 14 | fn x^3-4x-2 | pt 2,-2 e (2, −2) | pt 3,13 w (3, 13) | pt 2.214,0 nw]]
+~check At $x = 2.5$ the value is $3.625$, so the zero lies in the left half.
 = $f$ changes sign and is continuous, as required
 ?? (x**3-4*x-2).subs(x,2)==-2 and (x**3-4*x-2).subs(x,3)==13
 (b) [1] Find this zero to 3 significant figures.
+~plan "Significant figures" means that a calculator root is expected.
 >> $x = 2.21 \; (2.21431\ldots)$ || Graph $y = x^3 - 4x - 2$ and use G-Solv, then ROOT. Take the root between $2$ and $3$. || A1
+~rule Zeros of a function | $f(x) = x^3 - 4x - 2$
+~check Values at $2.21$ and $2.22$ have opposite signs, so a zero lies between them.
 = $2.21$
 ?? near(nsolve(x**3-4*x-2,2.2),2.21)
 @@frq On-level | Close in
 Let $f(x) = x^4 - 3x^3 + 5$.
 (a) [2] Show that $f$ has a zero between $1$ and $2$.
+~plan Evaluate both ends and compare the signs.
 >> $f(1) = 1 - 3 + 5 = 3$ and $f(2) = 16 - 24 + 5 = -3$ || Substitute both ends of the interval. || M1
 >> $f$ is continuous, and $f(2) < 0 < f(1)$ || $f$ is a polynomial, and its sign changes. || R1
->> $f$ has a zero between $1$ and $2$ || This follows from the intermediate value theorem. || AG
+>> $f$ has a zero between $1$ and $2$ || The graph must meet the axis on the way. || AG
+~rule Intermediate value theorem | $a = 1$, $b = 2$, $k = 0$
 >> [[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 1,3 ne (1, 3) | pt 2,-3 w (2, −3)]]
+~check The graph goes from a point above the axis to one the same distance below it.
 = The sign changes, as required
 ?? (x**4-3*x**3+5).subs(x,1)==3 and (x**4-3*x**3+5).subs(x,2)==-3
 (b) [3] Find an interval of width $0.25$ that contains this zero, by halving the interval.
->> $f(1.5) = 5.0625 - 10.125 + 5 = -0.0625$ || Test the middle of the interval. $f(1) > 0$ and $f(1.5) < 0$, so the zero is between $1$ and $1.5$. || M1
+~plan Test the middle and keep the half with the sign change. Do it twice.
+>> $f(1.5) = 5.0625 - 10.125 + 5 = -0.0625$ || $f(1) > 0$ and $f(1.5) < 0$, so the zero is between $1$ and $1.5$. || M1
+~rule Halving the interval | the midpoint of $1$ and $2$ is $1.5$
 >> $f(1.25) = 2.44140\ldots - 5.85937\ldots + 5 = 1.58 \; (1.58203\ldots)$ || Test the middle of the new interval. || A1
->> $1.25 < x < 1.5$ || $f(1.25) > 0$ and $f(1.5) < 0$, so the sign changes in this half. Its width is $0.25$. || A1
+>> $1.25 < x < 1.5$ || $f(1.25) > 0$ and $f(1.5) < 0$, so the sign changes in this half. || A1
+~rule Intermediate value theorem | a sign change on $[1.25, 1.5]$
+~check A calculator puts this zero near $1.49$, inside the interval.
 = $1.25 < x < 1.5$
 ?? (x**4-3*x**3+5).subs(x,R(3,2))==-R(1,16) and near((x**4-3*x**3+5).subs(x,R(5,4)),1.58)
 (c) [2] $f$ has another real zero. Between which two consecutive integers is it?
->> $f(2) = -3$ and $f(3) = 81 - 81 + 5 = 5$ || Test the next integers and look for another change of sign. || M1
+~plan Try the next integers until the sign changes back.
+>> $f(2) = -3$ and $f(3) = 81 - 81 + 5 = 5$ || Test the next integers. || M1
 >> Between $2$ and $3$ || $f$ is continuous and $f(2) < 0 < f(3)$. || A1
+~rule Intermediate value theorem | $a = 2$, $b = 3$
 >> [[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 2,-3 w (2, −3) | pt 3,5 w (3, 5)]]
+~check A quartic has at most four real zeros, and this is a different one from the zero near $1.49$.
 = Between $2$ and $3$
 ?? (x**4-3*x**3+5).subs(x,3)==5
 @@frq Advanced | Use the theorem with a constant
 Let $f(x) = x^3 - 6x + k$.
 (a) [3] Find the values of $k$ for which $f(1)$ and $f(2)$ have opposite signs.
->> $f(1) = 1 - 6 + k = k - 5$ and $f(2) = 8 - 12 + k = k - 4$ || Substitute $x = 1$ and $x = 2$. || M1
->> $k - 5 < 0$ and $k - 4 > 0$ || $k - 5$ is always less than $k - 4$, so it must be the negative one. || M1
->> $k < 5$ and $k > 4$, so $4 < k < 5$ || Both conditions must be true. || A1
+~plan Write both values in terms of $k$, then decide which one must be negative.
+>> $f(1) = k - 5$ and $f(2) = k - 4$ || Substitute $x = 1$ and $x = 2$. || M1
+>> $k - 5 < 0$ and $k - 4 > 0$ || The number $k - 5$ is the smaller one, so it must be the negative one. || M1
+>> $4 < k < 5$ || Both conditions must be true. || A1
+~rule Compound inequality | $k < 5$ and $k > 4$
+~check With $k = 4.5$ the values are $-0.5$ and $0.5$.
 = $4 < k < 5$
 ?? (x**3-6*x+k).subs(x,1)==k-5 and (x**3-6*x+k).subs(x,2)==k-4
 (b) [3] When $k = 5.5$, both $f(1)$ and $f(2)$ are positive. Show that $f$ still has zeros between $1$ and $2$.
->> $f(1) = 1 - 6 + 5.5 = 0.5$ and $f(2) = 8 - 12 + 5.5 = 1.5$ || Substitute the endpoints. The signs are equal, so test a point between them. || M1
+~plan The ends have the same sign, so look inside the interval for a value with the other sign.
+>> $f(1) = 0.5$ and $f(2) = 1.5$ || Substitute the endpoints. The signs are equal. || M1
 >> $f(1.5) = 3.375 - 9 + 5.5 = -0.125$ || Test the middle of the interval. || A1
->> $f(1) > 0 > f(1.5)$ and $f(1.5) < 0 < f(2)$, and $f$ is continuous || Use the intermediate value theorem on each half. || R1
+>> $f(1) > 0 > f(1.5)$ and $f(1.5) < 0 < f(2)$ || $f$ is continuous, so use each half on its own. || R1
+~rule Intermediate value theorem | on $[1, 1.5]$ and on $[1.5, 2]$
 >> $f$ has a zero in $(1, 1.5)$ and another in $(1.5, 2)$ || State the conclusion. || AG
 >> [[plot 0 3 -2 8 | fn x^3-6x+5.5 | pt 1,0.5 ne (1, 0.5) | pt 1.5,-0.125 s | pt 2,1.5 se (2, 1.5)]] || Both ends of the interval are above the x-axis, but the graph goes below it between them.
+~check A calculator shows zeros near $1.22$ and $1.60$.
 = $f(1.5) < 0$, so there are at least two zeros
 ?? (x**3-6*x+R(11,2)).subs(x,R(3,2))==-R(1,8)
 (c) [2] What does this show about using only the endpoints of an interval?
->> $f(1)$ and $f(2)$ have the same sign, but there are two zeros between them || Use the result of part (b) as an example. || M1
->> Equal signs at the endpoints do not prove that there are no zeros || The theorem gives information only when the signs are different. || R1
+~plan Part (b) is a ready-made example. Say what it rules out.
+>> $f(1)$ and $f(2)$ have the same sign, but there are two zeros between them || Use the result of part (b). || M1
+>> Equal signs at the ends do not prove that there are no zeros || The theorem gives information only when the signs are different. || R1
+~rule Intermediate value theorem | it never says that a zero does not exist
+~check The same happens for $y = x^2 - 1$ on $[-2, 2]$: both ends are $3$, with two zeros inside.
 = Same signs at the ends do not rule out zeros
 ?? True
 
@@ -1434,92 +1473,137 @@ Decide whether a function is even, odd or neither, from its equation or its grap
 @@mcq Definition
 A function satisfies $f(-x) = -f(x)$ for every $x$ in its domain. What do you know about its graph?
 * It has rotational symmetry about the origin :: The point $(a, b)$ is matched with $(-a, -b)$.
-- It has reflection symmetry in the $y$-axis :: This is $f(-x) = f(x)$, an even function.
-- It has reflection symmetry in the $x$-axis :: A function's graph cannot have this symmetry unless it is $f(x) = 0$.
-- It passes through $(0, 1)$ :: If $0$ is in the domain, then $f(0) = 0$.
+- It has reflection symmetry in the $y$-axis :: This is $f(-x) = f(x)$, an even function. ::: Mixed up this definition with that of an even function.
+- It has reflection symmetry in the $x$-axis :: A function's graph cannot have this symmetry unless it is $f(x) = 0$. ::: Allowed a graph that would give two outputs for one input.
+- It passes through $(0, 1)$ :: If $0$ is in the domain, then $f(0) = 0$. ::: Forgot that $f(0)$ must equal its own opposite.
+~plan Read the equation as a statement about matching points.
 >> [[plot -4 4 -6 6 | fn x^3/3-2x | pt -3,-3 w (−3, −3) | pt 3,3 e (3, 3) | guide -3,-3 3,3]] || An example. A half turn about the origin leaves the graph unchanged.
 >> $f(-x) = -f(x)$ is the definition of an odd function || Compare $y = x^3$, where $f(-2) = -8 = -f(2)$.
->> $(a, b)$ on the graph gives $(-a, -b)$ on the graph || Opposite inputs have opposite outputs.
+~rule Odd function | the given equation
+>> Opposite inputs have opposite outputs || Each point has a partner with both coordinates of the other sign.
 >> A $180°$ rotation about the origin maps the graph onto itself || This is what happens when both coordinates change sign.
+~rule Rotation rules | a half turn sends $(x, y)$ to $(-x, -y)$
+~check For $y = x^3$ the points $(2, 8)$ and $(-2, -8)$ swap under a half turn.
 @@mcq Common mistake
 Which polynomial is an even function?
 * $x^4 - 3x^2 + 7$ :: Every exponent is even. The constant is $7x^0$.
-- $x^4 + 3x$ :: The degree is even, but the term $3x$ has an odd exponent.
-- $(x - 1)^2$ :: This expands to $x^2 - 2x + 1$, which has an odd power.
-- $x^3 - x$ :: Every exponent is odd, so this is an odd function.
->> [[plot -3 3 -2 14 | fn x^4-3x^2+7]] || The graph is its own reflection in the y-axis.
->> $(-x)^4 - 3(-x)^2 + 7$ || Substitute $-x$ for $x$.
+- $x^4 + 3x$ :: The degree is even, but the term $3x$ has an odd exponent. ::: Looked only at the degree.
+- $(x - 1)^2$ :: This expands to $x^2 - 2x + 1$, which has an odd power. ::: Saw an even exponent on the bracket and did not expand.
+- $x^3 - x$ :: Every exponent is odd, so this is an odd function. ::: Mixed up even with odd.
+~plan Even means that every power of $x$ is even. A constant counts.
+>> [[plot -3 3 -2 14 | fn x^4-3x^2+7 | tag 0.3,13 e y = f(x)]] || The graph is its own reflection in the y-axis.
+>> $(-x)^4 - 3(-x)^2 + 7$ || Let $f$ be the polynomial, and substitute $-x$ for $x$.
 >> $= x^4 - 3x^2 + 7 = f(x)$ || Even powers of $-x$ are positive, so nothing changes.
+~rule Sign of a power | the exponents $4$ and $2$
 >> Every exponent is even || The constant counts as $7x^0$. An even degree alone is not enough.
+~rule Even function | $f(-x) = f(x)$
+~check At $x = 2$ and at $x = -2$ the value is $11$.
 @@mcq First step
 How do you test algebraically whether $f(x) = x^3 + 2x - 1$ is even, odd or neither?
 * Find and simplify $f(-x)$, then compare it with $f(x)$ and $-f(x)$ :: These are the two definitions.
-- Find $f(1)$ and $f(-1)$ only :: Two values can show that a function is neither, but cannot prove that it is even or odd.
-- Look at the degree :: The degree does not decide it. The $-1$ matters here.
-- Solve $f(x) = 0$ :: The zeros do not decide it.
+- Find $f(1)$ and $f(-1)$ only :: Two values can show that a function is neither, but cannot prove that it is even or odd. ::: Took a test at one point as a proof.
+- Look at the degree :: The degree does not decide it. The $-1$ matters here. ::: Used the degree, which ignores the other terms.
+- Solve $f(x) = 0$ :: The zeros do not decide it. ::: Confused symmetry with zeros.
+~plan Both definitions compare $f(-x)$ with something, so work that out first.
 >> $f(-x) = (-x)^3 + 2(-x) - 1 = -x^3 - 2x - 1$ || Substitute $-x$ for $x$ and simplify.
+~rule Sign of a power | the odd exponents keep the minus sign
 >> $f(x) = x^3 + 2x - 1$ and $-f(x) = -x^3 - 2x + 1$ || Write the two functions to compare it with.
 >> $f$ is neither even nor odd || $f(-x)$ is not equal to either of them.
+~rule Odd function | the test fails because of the constant
+~check Here $f(1) = 2$ and $f(-1) = -4$, neither equal nor opposite.
 @@mcq Conclusion
 $f$ is an odd function with domain all real numbers, and $f(3) = 8$. What is $f(-3) + f(0)$?
 * $-8$ :: $f(-3) = -8$ and $f(0) = 0$.
-- $8$ :: For an odd function the sign of the output changes.
-- $0$ :: $f(3) + f(-3) = 0$, but the question adds $f(0)$.
-- It cannot be found :: $f(0) = -f(0)$ gives $f(0) = 0$.
+- $8$ :: For an odd function the sign of the output changes. ::: Kept the sign of the output.
+- $0$ :: $f(3) + f(-3) = 0$, but the question adds $f(0)$. ::: Added $f(3)$ and $f(-3)$ only.
+- It cannot be found :: $f(0) = -f(0)$ gives $f(0) = 0$. ::: Did not see that $f(0)$ is fixed.
+~plan An odd function fixes both values: one from $f(3)$, and one at zero.
 >> [[plot -5 5 -11 11 | fn x^3/9+5x/3 | pt 3,8 nw (3, 8) | pt -3,-8 se (−3, −8) | pt 0,0 se]] || An example of an odd function with f(3) = 8.
->> $f(-3) = -f(3) = -8$ || Use the definition $f(-x) = -f(x)$.
->> $f(0) = -f(0)$, so $2f(0) = 0$ and $f(0) = 0$ || Use the definition with $x = 0$, because $-0 = 0$.
+>> $f(-3) = -f(3) = -8$ || Use the definition.
+~rule Odd function | $x = 3$
+>> $f(0) = -f(0)$, so $f(0) = 0$ || Put $x = 0$ into the definition, because $-0 = 0$.
 >> $-8 + 0 = -8$ || Add the two values.
+~check The curve in the sketch passes through $(-3, -8)$ and through the origin.
 @@frq Basic | Test each function
 Decide whether each function is even, odd or neither. Show your test.
 (a) [2] $f(x) = 2x^3 - 5x$
->> $f(-x) = 2(-x)^3 - 5(-x) = -2x^3 + 5x$ || Substitute $-x$ for $x$. An odd power keeps the minus sign. || M1
+~plan Replace $x$ with $-x$ and compare.
+>> $f(-x) = 2(-x)^3 - 5(-x) = -2x^3 + 5x$ || Substitute $-x$. An odd power keeps the minus sign. || M1
+~rule Sign of a power | exponents $3$ and $1$
 >> $= -(2x^3 - 5x) = -f(x)$, so $f$ is odd || Every sign changed, so take out $-1$. || A1
+~rule Odd function | $f(-x) = -f(x)$
 >> [[plot -3 3 -8 8 | fn 2x^3-5x]] || The graph has rotational symmetry about the origin.
+~check Trying $2$ and $-2$ gives $6$ and $-6$, a pair of opposite outputs.
 = Odd
 ?? expand((2*x**3-5*x).subs(x,-x)+(2*x**3-5*x))==0
 (b) [2] $g(x) = x^4 + x^2 - 3x$
+~plan Substitute $-x$, then compare with $g(x)$ and with $-g(x)$.
 >> $g(-x) = (-x)^4 + (-x)^2 - 3(-x) = x^4 + x^2 + 3x$ || Substitute $-x$ for $x$. || M1
 >> $g(-x) \ne g(x)$ and $g(-x) \ne -g(x)$, so $g$ is neither || Only one of the three signs changed. || A1
+~rule Even function | it fails on the term $-3x$
 >> [[plot -3 3 -4 10 | fn x^4+x^2-3x]] || The graph has neither kind of symmetry.
+~check One pair of values shows it: $g(1) = -1$ and $g(-1) = 5$.
 = Neither
 ?? True
 @@frq On-level | Products and symmetry
 $f$ is an even function and $g$ is an odd function.
 (a) [2] Show that $h(x) = f(x)g(x)$ is odd.
->> $h(-x) = f(-x) \cdot g(-x) = f(x) \cdot \big(-g(x)\big)$ || $f$ is even, so $f(-x) = f(x)$. $g$ is odd, so $g(-x) = -g(x)$. || M1
+~plan Work out $h(-x)$ using what you know about $f$ and $g$.
+>> $h(-x) = f(-x) \cdot g(-x) = f(x) \cdot \big(-g(x)\big)$ || $f$ keeps its value and $g$ changes sign. || M1
+~rule Even function | $f(-x) = f(x)$
 >> $= -f(x)g(x) = -h(x)$ || Move the minus sign to the front. || A1
->> $h$ is odd || This is the definition of an odd function. || AG
+>> $h$ is odd || This is the definition. || AG
+~rule Odd function | $h(-x) = -h(x)$
+~check The same pattern as signs: a positive factor times a negative one is negative.
 = $h(-x) = -h(x)$, as required
 ?? True
 (b) [2] Check this result with $f(x) = x^2 + 1$ and $g(x) = x^3$.
+~plan Build the product, then test it directly.
 >> $h(x) = (x^2 + 1)(x^3) = x^5 + x^3$ || Multiply the two functions. || M1
->> $h(-x) = (-x)^5 + (-x)^3 = -x^5 - x^3 = -h(x)$, so $h$ is odd || Substitute $-x$ for $x$. This agrees with part (a). || A1
+~rule Product rule | $x^2 \cdot x^3 = x^5$
+>> $h(-x) = -x^5 - x^3 = -h(x)$, so $h$ is odd || This agrees with part (a). || A1
+~rule Odd function | only odd powers
+~check At $x = 1$ the value of $h$ is $2$, and at $x = -1$ it is $-2$.
 = $h(x) = x^5 + x^3$ is odd
 ?? expand((x**2+1)*x**3)==x**5+x**3
 (c) [2] Decide whether $k(x) = g(g(x))$ is even or odd.
->> $k(-x) = g\big(g(-x)\big) = g\big(-g(x)\big)$ || Substitute $-x$, and use $g(-x) = -g(x)$ on the inside. || M1
->> $= -g\big(g(x)\big) = -k(x)$, so $k$ is odd || Use the definition again on the outside, with $g(x)$ as the input. || A1
+~plan Work from the inside out, moving the minus sign one layer at a time.
+>> $k(-x) = g\big(g(-x)\big) = g\big(-g(x)\big)$ || Substitute $-x$ and change the inside first. || M1
+~rule Composite function | the inner function is $g$
+>> $= -g\big(g(x)\big) = -k(x)$, so $k$ is odd || The outer $g$ also passes the minus sign out. || A1
+~rule Odd function | applied to the input $g(x)$
+~check With $g(x) = x^3$ the composition is $x^9$, an odd power.
 = Odd
 ?? True
 @@frq Advanced | Find the constants
 $P(x) = (a - 2)x^4 + bx^3 + (a + b)x^2 + 6x + c$.
 (a) [3] Find $a$, $b$ and $c$ if $P$ is an odd function.
->> $a - 2 = 0$, $\; a + b = 0$ and $c = 0$ || An odd function has only odd powers, so the coefficients of $x^4$, $x^2$ and the constant must be $0$. || M1
+~plan An odd function has only odd powers, so three coefficients must vanish.
+>> $a - 2 = 0$, $\; a + b = 0$ and $c = 0$ || These are the coefficients of $x^4$, $x^2$ and the constant. || M1
+~rule Odd function | the even powers must disappear
 >> $a = 2$ and $c = 0$ || Solve the first equation and read the last one. || A1
->> $b = -a = -2$ || Substitute $a = 2$ into $a + b = 0$. || A1
+>> $b = -2$ || Substitute $a = 2$ into $a + b = 0$. || A1
+~check With these values, $P(1) = 4$ and $P(-1) = -4$.
 = $a = 2$, $b = -2$, $c = 0$
 ?? 2-2==0 and 2+(-2)==0
 (b) [3] For these values, find the zeros of $P$ and explain how the symmetry appears in them.
->> $P(x) = -2x^3 + 6x = -2x(x^2 - 3)$ || Substitute the values, then take out $-2x$. || M1
->> $x = 0$ or $x^2 = 3$, so $x = 0$, $\sqrt3$ or $-\sqrt3$ || Set each factor equal to $0$. || A1
->> The zeros are $0$ and the opposite pair $\pm\sqrt3$ || For an odd function, if $P(r) = 0$ then $P(-r) = -P(r) = 0$. || R1
+~plan Put in the values, factor, and compare the zeros with each other.
+>> $P(x) = -2x^3 + 6x = -2x(x^2 - 3)$ || Substitute, then take out $-2x$. || M1
+~rule Greatest common factor | it is $-2x$
+>> $x = 0$, $\sqrt3$ or $-\sqrt3$ || Set each factor equal to $0$. || A1
+~rule Zero product property | $x = 0$ or $x^2 = 3$
+>> The zeros are $0$ and the opposite pair $\pm\sqrt3$ || For an odd function, a zero at one number forces a zero at its opposite. || R1
+~rule Odd function | $P(-x) = -P(x)$
 >> [[plot -3 3 -8 8 | fn -2x^3+6x | pt -1.732,0 ne −√3 | pt 0,0 se | pt 1.732,0 ne √3]] || The zeros −√3 and √3 are the same distance from the origin.
+~check The three zeros add to $0$, as a set that mirrors itself must.
 = $x = 0$, $\pm\sqrt3$
 ?? set(solve(-2*x**3+6*x,x))=={0,sqrt(3),-sqrt(3)}
 (c) [2] Can $P$ be an even function for any $a$, $b$ and $c$? Explain.
->> An even function has no odd powers, but $P$ has the term $6x$ || Even powers do not change when $x$ becomes $-x$, but $6x$ becomes $-6x$. || R1
->> The coefficient $6$ does not depend on $a$, $b$ or $c$, so no || It can never be $0$. || A1
+~plan An even function cannot keep a term with an odd power. Look for one that never vanishes.
+>> $P$ has the term $6x$ || A term with $x$ to an odd power changes sign when $x$ becomes $-x$. || R1
+>> So the answer is no || The coefficient $6$ does not depend on $a$, $b$ or $c$. || A1
+~rule Even function | only even powers are allowed
+~check Even the best choice, $a = 2$, $b = 0$, $c = 0$, leaves $2x^2 + 6x$, which is not symmetric.
 = No
 ?? True
 
@@ -1528,66 +1612,95 @@ Find local and global maxima and minima with a graphing calculator, and interpre
 @@mcq Definition
 What is the difference between a local maximum and a global maximum?
 * A global maximum is the highest point on the whole graph, and a local one is highest only near itself :: A graph can have several local maxima.
-- A local maximum is always higher :: No point is higher than a global maximum.
-- A global maximum is always at the vertex :: Only parabolas have a vertex.
-- They are two names for the same thing :: A cubic can have a local maximum and no global one.
+- A local maximum is always higher :: No point is higher than a global maximum. ::: Got the comparison the wrong way round.
+- A global maximum is always at the vertex :: Only parabolas have a vertex. ::: Carried an idea about parabolas over to all graphs.
+- They are two names for the same thing :: A cubic can have a local maximum and no global one. ::: Ignored the difference between nearby and everywhere.
+~plan One word compares with neighbors and the other with the whole graph.
 >> [[plot -4 4 -6 10 | fn -0.3x^4+2.4x^2+0.8x+1 | pt 2.079,7.432 n global | pt -1.911,4.235 n local]] || The higher peak is the global maximum. The other peak is only a local maximum.
->> Local: higher than the points **near** it || There can be several local maxima on one graph.
->> Global: higher than, or equal to, **every** point || A global maximum is usually a local maximum too, but a local one is not always global.
+>> Local: higher than the points near it || There can be several local maxima on one graph.
+~rule Local and global extrema | local looks nearby
+>> Global: higher than, or equal to, every point || A global maximum is usually a local one too, but a local one is not always global.
+~rule Local and global extrema | global looks everywhere
+~check In the sketch both peaks are higher than their neighbors, but only one is the highest of all.
 @@mcq Key idea
 What is the greatest number of turning points that a polynomial of degree $5$ can have?
 * $4$ :: A polynomial of degree $n$ has at most $n - 1$ turning points.
-- $5$ :: This is the greatest number of zeros.
-- $6$ :: The number is one less than the degree, not one more.
-- $3$ :: Degree $5$ can have two maxima and two minima.
+- $5$ :: This is the greatest number of zeros. ::: Counted zeros instead of turning points.
+- $6$ :: The number is one less than the degree, not one more. ::: Added one instead of subtracting it.
+- $3$ :: Degree $5$ can have two maxima and two minima. ::: Took two too few.
+~plan The limit on turning points comes from the degree.
 >> [[plot -3 3 -5 5 | fn x^5-5x^3+4x]] || This graph of degree 5 has 4 turning points.
->> Degree $n$: at most $n - 1$ turning points || Compare: a line has $0$, a parabola has $1$, and a cubic has at most $2$.
+>> Degree $5$: at most $5 - 1$ turning points || Compare: a line has $0$, a parabola $1$, and a cubic at most $2$.
+~rule Zeros and turns | $n = 5$
 >> $5 - 1 = 4$ || It can have fewer. For example, $y = x^5$ has none.
+~check The sketched degree $5$ graph has two peaks and two dips.
 @@mcq Common mistake
 $f(x) = x^3 - 3x$ has a local maximum at $(-1, 2)$. A student says the greatest value of $f$ is $2$. What is wrong?
 * $f(x) \to \infty$ as $x \to \infty$, so there is no greatest value :: For example, $f(3) = 18$.
-- The greatest value is $-1$ :: $-1$ is the $x$-coordinate of the turning point.
-- The greatest value is at the local minimum :: The local minimum is $(1, -2)$.
-- Nothing is wrong :: Check the ends of the graph as well.
+- The greatest value is $-1$ :: $-1$ is the $x$-coordinate of the turning point. ::: Gave the input of the turning point as the value.
+- The greatest value is at the local minimum :: The local minimum is $(1, -2)$. ::: Looked for the greatest value at a low point.
+- Nothing is wrong :: Check the ends of the graph as well. ::: Did not look beyond the turning points.
+~plan A local maximum only beats its neighbors. Check what happens far to the right.
 >> [[plot -3 4 -5 10 | fn x^3-3x | pt -1,2 n (−1, 2)]] || Further to the right, the graph goes higher than 2.
 >> $f(x) \to \infty$ as $x \to \infty$ || The degree is odd, so one end goes up without a limit.
+~rule End behavior | odd degree, positive coefficient
 >> $f(3) = 27 - 9 = 18 > 2$ || One value above $2$ shows that $2$ is not the greatest value.
+~rule Local and global extrema | the value $2$ is only local
+~check Even $f(2.5) = 8.125$ is already above $2$.
 ?? (x**3-3*x).subs(x,3)==18
 @@mcq Conclusion
 A polynomial graph has exactly $3$ turning points and goes up at both ends. What can you conclude?
 * Its degree is even and at least $4$ :: Matching ends mean an even degree, and $3$ turning points need degree $4$ or more.
-- Its degree is exactly $4$ :: Degree $6$ can also have $3$ turning points.
-- Its degree is $3$ :: A cubic has at most $2$ turning points.
-- It has four real zeros :: The graph could stay above the $x$-axis.
->> [[plot -3 3 -5 8 | fn x^4-4x^2+x+2]] || An example of degree 4 with 3 turning points.
+- Its degree is exactly $4$ :: Degree $6$ can also have $3$ turning points. ::: Took the smallest possible degree as certain.
+- Its degree is $3$ :: A cubic has at most $2$ turning points. ::: Forgot that the number of turns is at most one less than the degree.
+- It has four real zeros :: The graph could stay above the $x$-axis. ::: Assumed that every turn crosses the axis.
+~plan The ends tell you whether the degree is even, and the turning points give a smallest degree.
+>> [[plot -3 3 -5 8 | fn x^4-4x^2+x+2 | tag -2.9,7 e degree n = 4]] || An example of degree 4 with 3 turning points.
 >> Both ends go up, so the degree is even || Ends that go the same way need an even degree.
->> $n - 1 \ge 3$, so $n \ge 4$ || A polynomial of degree $n$ has at most $n - 1$ turning points.
+~rule End behavior | matching ends
+>> $n - 1 \ge 3$, so $n \ge 4$ || Let $n$ be the degree.
+~rule Zeros and turns | at most $n - 1$ turning points
+~check The graph of $y = x^4 - 2x^2 + 5$ has three turning points and no zeros at all.
 @@frq Basic | Use the calculator
 Let $f(x) = x^3 - 4x^2 + x + 5$.
 (a) [2] Find the local maximum. Give coordinates to 3 significant figures.
->> $y = x^3 - 4x^2 + x + 5$ || Graph the function in a window that shows both turning points, and use G-Solv, then MAX. || M1
->> $(0.131, 5.06) \; (0.131482\ldots, 5.06460\ldots)$ || Read both coordinates and round to 3 significant figures. || A1
+~plan Three significant figures and a cubic point to the calculator.
+>> $y = x^3 - 4x^2 + x + 5$ || Graph in a window that shows both turning points, and use G-Solv, then MAX. || M1
+>> $(0.131, 5.06) \; (0.131482\ldots, 5.06460\ldots)$ || Read both coordinates and round them. || A1
+~rule Local and global extrema | the peak on the left
 >> [[plot -2 5 -6 9 | fn x^3-4x^2+x+5 | pt 0.131,5.065 ne (0.131, 5.06) | pt 2.535,-1.879 s (2.54, −1.88)]]
+~check Values at $x = 0$ and $x = 0.3$ are $5$ and about $4.97$, both lower.
 = $(0.131, 5.06)$
 ?? near(solve(3*x**2-8*x+1,x),[0.131,2.54]) and near((x**3-4*x**2+x+5).subs(x,(8-sqrt(52))/6),5.06)
 (b) [2] Find the local minimum. Give coordinates to 3 significant figures.
+~plan Use the same graph and ask for the low point.
 >> Lowest point near $x = 2.5$ || On the same graph, use G-Solv, then MIN. || M1
->> $(2.54, -1.88) \; (2.53518\ldots, -1.87941\ldots)$ || Read both coordinates and round to 3 significant figures. || A1
+>> $(2.54, -1.88) \; (2.53518\ldots, -1.87941\ldots)$ || Read both coordinates and round them. || A1
+~rule Local and global extrema | the dip on the right
+~check The neighbors $x = 2$ and $x = 3$ give $-1$, which is higher.
 = $(2.54, -1.88)$
 ?? near((x**3-4*x**2+x+5).subs(x,(8+sqrt(52))/6),-1.88)
 @@frq On-level | Local and global
 Let $f(x) = -x^4 + 2x^3 + 3x^2 - 2$.
 (a) [4] Find the coordinates of all the turning points, to 3 significant figures.
->> $y = -x^4 + 2x^3 + 3x^2 - 2$ || Graph the function. There are three turning points. || M1
->> Maximum at $(-0.686, -1.46) \; (-0.686140\ldots, -1.45533\ldots)$ || Use G-Solv, then MAX. The first one is on the left. || A1
+~plan A quartic can turn three times, so look for all three on the screen.
+>> $y = -x^4 + 2x^3 + 3x^2 - 2$ || Graph the function. || M1
+~rule Zeros and turns | degree $4$ allows at most $3$ turns
+>> Maximum at $(-0.686, -1.46) \; (-0.686140\ldots, -1.45533\ldots)$ || Use G-Solv, then MAX. This one is on the left. || A1
 >> Minimum at $(0, -2)$ || Use G-Solv, then MIN. || A1
 >> Maximum at $(2.19, 10.4) \; (2.18614\ldots, 10.3928\ldots)$ || Use MAX again and move right. || A1
+~rule Local and global extrema | two peaks and one dip
 >> [[plot -3 4 -8 13 | fn -x^4+2x^3+3x^2-2 | pt -0.686,-1.455 nw | pt 0,-2 s | pt 2.186,10.39 n (2.19, 10.4)]] || The two turning points on the left are (−0.686, −1.46) and (0, −2).
+~check The order is peak, dip, peak, as for a quartic that falls at both ends.
 = $(-0.686, -1.46)$, $(0, -2)$ and $(2.19, 10.4)$
 ?? near(sorted(solve(diff(-x**4+2*x**3+3*x**2-2,x),x)),[-0.686,0,2.19]) and near([(-x**4+2*x**3+3*x**2-2).subs(x,(3-sqrt(33))/4),(-x**4+2*x**3+3*x**2-2).subs(x,(3+sqrt(33))/4)],[-1.46,10.4])
 (b) [2] State the range of $f$.
->> $f(x) \to -\infty$ at both ends, so the greatest value is the higher maximum || Compare $-1.46$ and $10.4$. || M1
->> $f(x) \le 10.4$ || There is no least value, because both ends go down without a limit. || A1
+~plan Both ends go down, so the highest turning point is the top of the whole graph.
+>> $f(x) \to -\infty$ at both ends || So the greatest value is the higher maximum. || M1
+~rule End behavior | even degree, negative coefficient
+>> $f(x) \le 10.4$ || There is no least value. || A1
+~rule Domain and range | all the outputs
+~check Other values, such as $f(3) = -2$ and $f(1) = 2$, stay below $10.4$.
 = $f(x) \le 10.4$
 ?? True
 @@frq Advanced | Volume of a box
@@ -1596,21 +1709,32 @@ A box made from a sheet of card has volume $V(x) = x(24 - 2x)(18 - 2x)$ cm³, wh
 [[solid box 8 6 2.2 | w 24 − 2x | d 18 − 2x | h x]]
 
 (a) [2] State the domain of $V$ in this context.
+~plan All three edge lengths must be positive.
 >> $x > 0$, $\; 24 - 2x > 0$ and $18 - 2x > 0$ || Every length of the box must be positive. || M1
->> $x < 12$ and $x < 9$, so $0 < x < 9$ || All conditions must be true, so the smaller limit is the one that counts. || A1
+~rule Domain and range | the inputs that give a box
+>> $0 < x < 9$ || Here $x < 12$ and $x < 9$, so the smaller limit counts. || A1
+~rule Compound inequality | $x > 0$ and $x < 9$
+~check At $x = 9$ the width $18 - 2x$ is $0$, so there is no box.
 = $0 < x < 9$
 ?? solve(18-2*x,x)==[9]
 (b) [3] Find the greatest volume and the height that gives it, to 3 significant figures.
->> $y = x(24 - 2x)(18 - 2x)$ for $0 < x < 9$ || Graph $V$ on its domain and use G-Solv, then MAX. || M1
+~plan Graph the volume on its domain and find the highest point.
+>> $y = x(24 - 2x)(18 - 2x)$ for $0 < x < 9$ || Use G-Solv, then MAX. || M1
 >> $x = 3.39 \; (3.39444\ldots)$ cm || The $x$-coordinate is the height. || A1
 >> $V = 655 \; (654.977\ldots)$ cm³ || The $y$-coordinate is the greatest volume. || A1
+~rule Local and global extrema | the only peak on the domain is the global one
 >> [[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | pt 3.394,654.98 n (3.39, 655) | xl x (cm) | yl volume (cm³)]]
+~check Nearby heights give less: $x = 3$ gives $648$ and $x = 4$ gives $640$.
 = $655$ cm³, with height $3.39$ cm
 ?? near(min(solve(diff(x*(24-2*x)*(18-2*x),x),x)),3.39) and near((x*(24-2*x)*(18-2*x)).subs(x,min(solve(diff(x*(24-2*x)*(18-2*x),x),x))),655)
 (c) [3] The box must hold at least $500$ cm³. Find the possible heights.
->> $V(x) = 500$ || "At least $500$" starts at the boundary. Graph $y = 500$ on the same axes. || M1
+~plan "At least" means that the graph is on or above a horizontal line.
+>> $V(x) = 500$ || Start at the boundary. Graph $y = 500$ on the same axes. || M1
 >> $x = 1.64 \; (1.63895\ldots)$ and $x = 5.50 \; (5.50387\ldots)$ || Use G-Solv, then INTSECT, for each point inside the domain. || A1
->> $1.64 \le x \le 5.50$ || The graph of $V$ is above the line $y = 500$ between these points. || A1
+~rule Intersections | $V(x) = 500$
+>> $1.64 \le x \le 5.50$ || The graph of $V$ is above the line between these points. || A1
+~rule Words for inequalities | at least $500$ means $V \ge 500$
 >> [[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | ha 500 | pt 1.64,500 nw 1.64 | pt 5.5,500 ne 5.50 | xl x (cm) | yl volume (cm³)]]
+~check At $x = 2$ the volume is $560$, and at $x = 6$ it is $432$.
 = $1.64 \le x \le 5.50$
 ?? near(sorted(re(N(r)) for r in Poly(x*(24-2*x)*(18-2*x)-500,x).nroots())[:2],[1.64,5.50])

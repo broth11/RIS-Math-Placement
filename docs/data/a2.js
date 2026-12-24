@@ -6381,22 +6381,28 @@ window.UNITS.a2={
       {
        "t": "$f$ is increasing between $1$ and $3$",
        "fb": "The graph can go up and down on the way.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that a graph from low to high never turns."
       },
       {
        "t": "$f(2) = 1$",
        "fb": "The theorem does not give the value halfway.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that the graph is a straight line."
       },
       {
        "t": "$f$ has exactly one zero between $1$ and $3$",
        "fb": "The graph could cross three times.",
-       "ok": false
+       "ok": false,
+       "y": "Turned \"at least one\" into \"exactly one\"."
       }
      ],
      "sol": [
       {
-       "f": "[[plot -1 5 -7 9 | fn 5x-9 | pt 1,-4 e (1, −4) | pt 3,6 e (3, 6) | ha 0]]",
+       "p": "The two values have opposite signs, so the graph has to cross the axis in between."
+      },
+      {
+       "f": "[[plot -1 5 -7 9 | fn 5x-9 | pt 1,-4 e (1, −4) | pt 3,6 e (3, 6) | ha 0 | pt 1.8,0 nw c]]",
        "c": "The simplest example. A graph with no breaks must cross the x-axis to get from (1, −4) to (3, 6)."
       },
       {
@@ -6405,11 +6411,22 @@ window.UNITS.a2={
       },
       {
        "w": "$-4 < 0 < 6$",
-       "r": "$0$ is between $f(1)$ and $f(3)$."
+       "r": "The height $0$ is between $f(1)$ and $f(3)$."
       },
       {
        "w": "$f(c) = 0$ for at least one $c$ between $1$ and $3$",
-       "r": "This follows from the intermediate value theorem."
+       "r": "Call such an input $c$.",
+       "rules": [
+        [
+         "Intermediate value theorem",
+         "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+         "$a = 1$, $b = 3$, $k = 0$"
+        ]
+       ],
+       "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+      },
+      {
+       "k": "A cubic can go from $-4$ to $6$ while crossing three times, so only \"at least one\" is safe."
       }
      ],
      "marks": 1
@@ -6423,7 +6440,8 @@ window.UNITS.a2={
       {
        "t": "The function is a quadratic",
        "fb": "Any continuous function works.",
-       "ok": false
+       "ok": false,
+       "y": "Limited the theorem to one family of functions."
       },
       {
        "t": "The function is continuous on the interval",
@@ -6433,22 +6451,38 @@ window.UNITS.a2={
       {
        "t": "The function has a zero",
        "fb": "This is what you want to show, not a condition.",
-       "ok": false
+       "ok": false,
+       "y": "Took the conclusion to be the condition."
       },
       {
        "t": "The function is increasing",
        "fb": "The theorem also works for functions that rise and fall.",
-       "ok": false
+       "ok": false,
+       "y": "Added a condition about direction that is not needed."
       }
      ],
      "sol": [
       {
+       "p": "Think about what could let a graph jump from below the axis to above it without touching."
+      },
+      {
        "w": "Continuous on $[a, b]$",
-       "r": "With no breaks or jumps, the graph takes every height between $f(a)$ and $f(b)$."
+       "r": "Let $a$ and $b$ be the ends. The graph has no breaks or jumps between them.",
+       "rules": [
+        [
+         "Intermediate value theorem",
+         "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+         "the first condition"
+        ]
+       ],
+       "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
       },
       {
        "w": "Every polynomial is continuous",
-       "r": "So the theorem always applies to polynomials."
+       "r": "So every polynomial meets this condition on any interval."
+      },
+      {
+       "k": "A step from $-1$ straight to $1$ has no zero, and it is exactly the jump that the condition rules out."
       }
      ],
      "marks": 1
@@ -6462,7 +6496,8 @@ window.UNITS.a2={
       {
        "t": "Nothing. The zero is $x = 2$",
        "fb": "$f(2)$ is undefined, not $0$.",
-       "ok": false
+       "ok": false,
+       "y": "Treated the place where $f$ has no value as a zero."
       },
       {
        "t": "$f$ is not continuous at $x = 2$",
@@ -6472,15 +6507,20 @@ window.UNITS.a2={
       {
        "t": "The signs of $f(1)$ and $f(3)$ are the same",
        "fb": "They are different.",
-       "ok": false
+       "ok": false,
+       "y": "Misread the signs of the two values."
       },
       {
        "t": "The interval must start at $0$",
        "fb": "Any interval is allowed.",
-       "ok": false
+       "ok": false,
+       "y": "Invented a rule about where intervals start."
       }
      ],
      "sol": [
+      {
+       "p": "Before using the theorem, check that the graph has no break between the two points."
+      },
       {
        "f": "[[plot -3 7 -5 5 | grid | rat 1,2,0 | pt 1,-1 sw (1, −1) | pt 3,1 ne (3, 1)]]",
        "c": "The graph jumps over the x-axis at x = 2, where f has no value."
@@ -6491,11 +6531,30 @@ window.UNITS.a2={
       },
       {
        "w": "$\\dfrac{1}{x - 2} = 0$ has no solution",
-       "r": "A fraction is $0$ only when its numerator is $0$."
+       "r": "A fraction is $0$ only when its numerator is $0$.",
+       "rules": [
+        [
+         "Zero of a fraction",
+         "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+         "the numerator is $1$"
+        ]
+       ],
+       "y": "A fraction is $0$ only when there is nothing on top to share out."
       },
       {
        "w": "The theorem does not apply",
-       "r": "It needs a function that is continuous on the whole interval."
+       "r": "It needs a function that is continuous on the whole interval.",
+       "rules": [
+        [
+         "Intermediate value theorem",
+         "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+         "$f$ is not continuous on $[1, 3]$"
+        ]
+       ],
+       "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+      },
+      {
+       "k": "At $x = 1.9$ the value is $-10$ and at $x = 2.1$ it is $10$, a jump past $0$."
       }
      ],
      "marks": 1
@@ -6509,12 +6568,14 @@ window.UNITS.a2={
       {
        "t": "There are two zeros",
        "fb": "This is possible, but it is not certain.",
-       "ok": false
+       "ok": false,
+       "y": "Took a possible case as certain."
       },
       {
        "t": "There are no zeros",
        "fb": "The graph could dip below the axis and come back.",
-       "ok": false
+       "ok": false,
+       "y": "Read \"no information\" as \"no zeros\"."
       },
       {
        "t": "Nothing. There may or may not be zeros",
@@ -6524,10 +6585,14 @@ window.UNITS.a2={
       {
        "t": "There is exactly one zero",
        "fb": "The values have the same sign, so the theorem gives no zero.",
-       "ok": false
+       "ok": false,
+       "y": "Read equal signs as a single crossing."
       }
      ],
      "sol": [
+      {
+       "p": "The theorem only speaks about heights between the two end values."
+      },
       {
        "f": "[[plot -1 6 -5 7 | fn 0.2x+2 ; -1 6 | fd x^2-4.8x+2 | pt 0,2 nw (0, 2) | pt 5,3 se (5, 3)]]",
        "c": "Two graphs through the same points. One has no zeros and the other has two."
@@ -6538,11 +6603,30 @@ window.UNITS.a2={
       },
       {
        "w": "$g$ may have no zeros, or two",
-       "r": "For example, the graph could stay above the axis, or go below it and come back."
+       "r": "The graph could stay above the axis, or go below it and come back.",
+       "rules": [
+        [
+         "Sign between zeros",
+         "a polynomial can only change sign at a zero",
+         "equal signs allow an even number of crossings"
+        ]
+       ],
+       "y": "The graph has no breaks, so it cannot get from above the axis to below without meeting it."
       },
       {
        "w": "$g(x) = 2.5$ has a solution",
-       "r": "This is what the theorem does tell you, because $2 < 2.5 < 3$."
+       "r": "This is what the theorem does tell you, because $2 < 2.5 < 3$.",
+       "rules": [
+        [
+         "Intermediate value theorem",
+         "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+         "$k = 2.5$"
+        ]
+       ],
+       "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+      },
+      {
+       "k": "The two sketched graphs share both end points, yet only one of them reaches the axis."
       }
      ],
      "marks": 1
@@ -6560,6 +6644,9 @@ window.UNITS.a2={
        "text": "Show that $f$ has a zero between $2$ and $3$.",
        "sol": [
         {
+         "p": "Show that the sign changes and that the function has no breaks."
+        },
+        {
          "w": "$f(2) = 2^3 - 4(2) - 2 = -2$ and $f(3) = 3^3 - 4(3) - 2 = 13$",
          "r": "Substitute both ends of the interval.",
          "m": "M1"
@@ -6576,12 +6663,23 @@ window.UNITS.a2={
         },
         {
          "w": "$f$ has a zero between $2$ and $3$",
-         "r": "This follows from the intermediate value theorem.",
-         "m": "AG"
+         "r": "A continuous function with a sign change must pass through $0$.",
+         "m": "AG",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "$a = 2$, $b = 3$, $k = 0$"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
         },
         {
          "f": "[[plot -3 4 -8 14 | fn x^3-4x-2 | pt 2,-2 e (2, −2) | pt 3,13 w (3, 13) | pt 2.214,0 nw]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 2.5$ the value is $3.625$, so the zero lies in the left half."
         }
        ],
        "ans": "$f$ changes sign and is continuous, as required"
@@ -6592,9 +6690,23 @@ window.UNITS.a2={
        "text": "Find this zero to 3 significant figures.",
        "sol": [
         {
+         "p": "\"Significant figures\" means that a calculator root is expected."
+        },
+        {
          "w": "$x = 2.21$ $(2.21431\\ldots)$",
          "r": "Graph $y = x^3 - 4x - 2$ and use G-Solv, then ROOT. Take the root between $2$ and $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zeros of a function",
+           "the $x$-intercepts of $y = f(x)$ are the solutions of $f(x) = 0$",
+           "$f(x) = x^3 - 4x - 2$"
+          ]
+         ],
+         "y": "The height of the graph is the output, and it is $0$ exactly on the $x$-axis."
+        },
+        {
+         "k": "Values at $2.21$ and $2.22$ have opposite signs, so a zero lies between them."
         }
        ],
        "ans": "$2.21$"
@@ -6615,6 +6727,9 @@ window.UNITS.a2={
        "text": "Show that $f$ has a zero between $1$ and $2$.",
        "sol": [
         {
+         "p": "Evaluate both ends and compare the signs."
+        },
+        {
          "w": "$f(1) = 1 - 3 + 5 = 3$ and $f(2) = 16 - 24 + 5 = -3$",
          "r": "Substitute both ends of the interval.",
          "m": "M1"
@@ -6626,12 +6741,23 @@ window.UNITS.a2={
         },
         {
          "w": "$f$ has a zero between $1$ and $2$",
-         "r": "This follows from the intermediate value theorem.",
-         "m": "AG"
+         "r": "The graph must meet the axis on the way.",
+         "m": "AG",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "$a = 1$, $b = 2$, $k = 0$"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
         },
         {
          "f": "[[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 1,3 ne (1, 3) | pt 2,-3 w (2, −3)]]",
          "c": ""
+        },
+        {
+         "k": "The graph goes from a point above the axis to one the same distance below it."
         }
        ],
        "ans": "The sign changes, as required"
@@ -6642,9 +6768,20 @@ window.UNITS.a2={
        "text": "Find an interval of width $0.25$ that contains this zero, by halving the interval.",
        "sol": [
         {
+         "p": "Test the middle and keep the half with the sign change. Do it twice."
+        },
+        {
          "w": "$f(1.5) = 5.0625 - 10.125 + 5 = -0.0625$",
-         "r": "Test the middle of the interval. $f(1) > 0$ and $f(1.5) < 0$, so the zero is between $1$ and $1.5$.",
-         "m": "M1"
+         "r": "$f(1) > 0$ and $f(1.5) < 0$, so the zero is between $1$ and $1.5$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Halving the interval",
+           "test the midpoint, keep the half where the sign changes, and repeat",
+           "the midpoint of $1$ and $2$ is $1.5$"
+          ]
+         ],
+         "y": "A change of sign traps a zero, and each step makes the trap half as wide."
         },
         {
          "w": "$f(1.25) = 2.44140\\ldots - 5.85937\\ldots + 5 = 1.58$ $(1.58203\\ldots)$",
@@ -6653,8 +6790,19 @@ window.UNITS.a2={
         },
         {
          "w": "$1.25 < x < 1.5$",
-         "r": "$f(1.25) > 0$ and $f(1.5) < 0$, so the sign changes in this half. Its width is $0.25$.",
-         "m": "A1"
+         "r": "$f(1.25) > 0$ and $f(1.5) < 0$, so the sign changes in this half.",
+         "m": "A1",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "a sign change on $[1.25, 1.5]$"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+        },
+        {
+         "k": "A calculator puts this zero near $1.49$, inside the interval."
         }
        ],
        "ans": "$1.25 < x < 1.5$"
@@ -6665,18 +6813,32 @@ window.UNITS.a2={
        "text": "$f$ has another real zero. Between which two consecutive integers is it?",
        "sol": [
         {
+         "p": "Try the next integers until the sign changes back."
+        },
+        {
          "w": "$f(2) = -3$ and $f(3) = 81 - 81 + 5 = 5$",
-         "r": "Test the next integers and look for another change of sign.",
+         "r": "Test the next integers.",
          "m": "M1"
         },
         {
          "w": "Between $2$ and $3$",
          "r": "$f$ is continuous and $f(2) < 0 < f(3)$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "$a = 2$, $b = 3$"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
         },
         {
          "f": "[[plot -1 4 -5 10 | fn x^4-3x^3+5 | pt 2,-3 w (2, −3) | pt 3,5 w (3, 5)]]",
          "c": ""
+        },
+        {
+         "k": "A quartic has at most four real zeros, and this is a different one from the zero near $1.49$."
         }
        ],
        "ans": "Between $2$ and $3$"
@@ -6697,19 +6859,33 @@ window.UNITS.a2={
        "text": "Find the values of $k$ for which $f(1)$ and $f(2)$ have opposite signs.",
        "sol": [
         {
-         "w": "$f(1) = 1 - 6 + k = k - 5$ and $f(2) = 8 - 12 + k = k - 4$",
+         "p": "Write both values in terms of $k$, then decide which one must be negative."
+        },
+        {
+         "w": "$f(1) = k - 5$ and $f(2) = k - 4$",
          "r": "Substitute $x = 1$ and $x = 2$.",
          "m": "M1"
         },
         {
          "w": "$k - 5 < 0$ and $k - 4 > 0$",
-         "r": "$k - 5$ is always less than $k - 4$, so it must be the negative one.",
+         "r": "The number $k - 5$ is the smaller one, so it must be the negative one.",
          "m": "M1"
         },
         {
-         "w": "$k < 5$ and $k > 4$, so $4 < k < 5$",
+         "w": "$4 < k < 5$",
          "r": "Both conditions must be true.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "$k < 5$ and $k > 4$"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "k": "With $k = 4.5$ the values are $-0.5$ and $0.5$."
         }
        ],
        "ans": "$4 < k < 5$"
@@ -6720,8 +6896,11 @@ window.UNITS.a2={
        "text": "When $k = 5.5$, both $f(1)$ and $f(2)$ are positive. Show that $f$ still has zeros between $1$ and $2$.",
        "sol": [
         {
-         "w": "$f(1) = 1 - 6 + 5.5 = 0.5$ and $f(2) = 8 - 12 + 5.5 = 1.5$",
-         "r": "Substitute the endpoints. The signs are equal, so test a point between them.",
+         "p": "The ends have the same sign, so look inside the interval for a value with the other sign."
+        },
+        {
+         "w": "$f(1) = 0.5$ and $f(2) = 1.5$",
+         "r": "Substitute the endpoints. The signs are equal.",
          "m": "M1"
         },
         {
@@ -6730,9 +6909,17 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "w": "$f(1) > 0 > f(1.5)$ and $f(1.5) < 0 < f(2)$, and $f$ is continuous",
-         "r": "Use the intermediate value theorem on each half.",
-         "m": "R1"
+         "w": "$f(1) > 0 > f(1.5)$ and $f(1.5) < 0 < f(2)$",
+         "r": "$f$ is continuous, so use each half on its own.",
+         "m": "R1",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "on $[1, 1.5]$ and on $[1.5, 2]$"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
         },
         {
          "w": "$f$ has a zero in $(1, 1.5)$ and another in $(1.5, 2)$",
@@ -6742,6 +6929,9 @@ window.UNITS.a2={
         {
          "f": "[[plot 0 3 -2 8 | fn x^3-6x+5.5 | pt 1,0.5 ne (1, 0.5) | pt 1.5,-0.125 s | pt 2,1.5 se (2, 1.5)]]",
          "c": "Both ends of the interval are above the x-axis, but the graph goes below it between them."
+        },
+        {
+         "k": "A calculator shows zeros near $1.22$ and $1.60$."
         }
        ],
        "ans": "$f(1.5) < 0$, so there are at least two zeros"
@@ -6752,14 +6942,28 @@ window.UNITS.a2={
        "text": "What does this show about using only the endpoints of an interval?",
        "sol": [
         {
+         "p": "Part (b) is a ready-made example. Say what it rules out."
+        },
+        {
          "w": "$f(1)$ and $f(2)$ have the same sign, but there are two zeros between them",
-         "r": "Use the result of part (b) as an example.",
+         "r": "Use the result of part (b).",
          "m": "M1"
         },
         {
-         "w": "Equal signs at the endpoints do not prove that there are no zeros",
+         "w": "Equal signs at the ends do not prove that there are no zeros",
          "r": "The theorem gives information only when the signs are different.",
-         "m": "R1"
+         "m": "R1",
+         "rules": [
+          [
+           "Intermediate value theorem",
+           "if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$",
+           "it never says that a zero does not exist"
+          ]
+         ],
+         "y": "A graph with no breaks cannot get from one height to another without passing through every height in between."
+        },
+        {
+         "k": "The same happens for $y = x^2 - 1$ on $[-2, 2]$: both ends are $3$, with two zeros inside."
         }
        ],
        "ans": "Same signs at the ends do not rule out zeros"
@@ -6792,17 +6996,20 @@ window.UNITS.a2={
       {
        "t": "It passes through $(0, 1)$",
        "fb": "If $0$ is in the domain, then $f(0) = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that $f(0)$ must equal its own opposite."
       },
       {
        "t": "It has reflection symmetry in the $y$-axis",
        "fb": "This is $f(-x) = f(x)$, an even function.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up this definition with that of an even function."
       },
       {
        "t": "It has reflection symmetry in the $x$-axis",
        "fb": "A function's graph cannot have this symmetry unless it is $f(x) = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Allowed a graph that would give two outputs for one input."
       },
       {
        "t": "It has rotational symmetry about the origin",
@@ -6812,20 +7019,42 @@ window.UNITS.a2={
      ],
      "sol": [
       {
+       "p": "Read the equation as a statement about matching points."
+      },
+      {
        "f": "[[plot -4 4 -6 6 | fn x^3/3-2x | pt -3,-3 w (−3, −3) | pt 3,3 e (3, 3) | guide -3,-3 3,3]]",
        "c": "An example. A half turn about the origin leaves the graph unchanged."
       },
       {
        "w": "$f(-x) = -f(x)$ is the definition of an odd function",
-       "r": "Compare $y = x^3$, where $f(-2) = -8 = -f(2)$."
+       "r": "Compare $y = x^3$, where $f(-2) = -8 = -f(2)$.",
+       "rules": [
+        [
+         "Odd function",
+         "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+         "the given equation"
+        ]
+       ],
+       "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
       },
       {
-       "w": "$(a, b)$ on the graph gives $(-a, -b)$ on the graph",
-       "r": "Opposite inputs have opposite outputs."
+       "w": "Opposite inputs have opposite outputs",
+       "r": "Each point has a partner with both coordinates of the other sign."
       },
       {
        "w": "A $180°$ rotation about the origin maps the graph onto itself",
-       "r": "This is what happens when both coordinates change sign."
+       "r": "This is what happens when both coordinates change sign.",
+       "rules": [
+        [
+         "Rotation rules",
+         "$90^\\circ$ counterclockwise: $(-y, x)$, $180^\\circ$: $(-x, -y)$, $90^\\circ$ clockwise: $(y, -x)$",
+         "a half turn sends $(x, y)$ to $(-x, -y)$"
+        ]
+       ],
+       "y": "A turn about the origin keeps each point the same distance from the origin. A quarter turn swaps the two coordinates, and the signs show where the point lands."
+      },
+      {
+       "k": "For $y = x^3$ the points $(2, 8)$ and $(-2, -8)$ swap under a half turn."
       }
      ],
      "marks": 1
@@ -6844,35 +7073,60 @@ window.UNITS.a2={
       {
        "t": "$x^4 + 3x$",
        "fb": "The degree is even, but the term $3x$ has an odd exponent.",
-       "ok": false
+       "ok": false,
+       "y": "Looked only at the degree."
       },
       {
        "t": "$x^3 - x$",
        "fb": "Every exponent is odd, so this is an odd function.",
-       "ok": false
+       "ok": false,
+       "y": "Mixed up even with odd."
       },
       {
        "t": "$(x - 1)^2$",
        "fb": "This expands to $x^2 - 2x + 1$, which has an odd power.",
-       "ok": false
+       "ok": false,
+       "y": "Saw an even exponent on the bracket and did not expand."
       }
      ],
      "sol": [
       {
-       "f": "[[plot -3 3 -2 14 | fn x^4-3x^2+7]]",
+       "p": "Even means that every power of $x$ is even. A constant counts."
+      },
+      {
+       "f": "[[plot -3 3 -2 14 | fn x^4-3x^2+7 | tag 0.3,13 e y = f(x)]]",
        "c": "The graph is its own reflection in the y-axis."
       },
       {
        "w": "$(-x)^4 - 3(-x)^2 + 7$",
-       "r": "Substitute $-x$ for $x$."
+       "r": "Let $f$ be the polynomial, and substitute $-x$ for $x$."
       },
       {
        "w": "$= x^4 - 3x^2 + 7 = f(x)$",
-       "r": "Even powers of $-x$ are positive, so nothing changes."
+       "r": "Even powers of $-x$ are positive, so nothing changes.",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "the exponents $4$ and $2$"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
       },
       {
        "w": "Every exponent is even",
-       "r": "The constant counts as $7x^0$. An even degree alone is not enough."
+       "r": "The constant counts as $7x^0$. An even degree alone is not enough.",
+       "rules": [
+        [
+         "Even function",
+         "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+         "$f(-x) = f(x)$"
+        ]
+       ],
+       "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+      },
+      {
+       "k": "At $x = 2$ and at $x = -2$ the value is $11$."
       }
      ],
      "marks": 1
@@ -6891,23 +7145,37 @@ window.UNITS.a2={
       {
        "t": "Solve $f(x) = 0$",
        "fb": "The zeros do not decide it.",
-       "ok": false
+       "ok": false,
+       "y": "Confused symmetry with zeros."
       },
       {
        "t": "Look at the degree",
        "fb": "The degree does not decide it. The $-1$ matters here.",
-       "ok": false
+       "ok": false,
+       "y": "Used the degree, which ignores the other terms."
       },
       {
        "t": "Find $f(1)$ and $f(-1)$ only",
        "fb": "Two values can show that a function is neither, but cannot prove that it is even or odd.",
-       "ok": false
+       "ok": false,
+       "y": "Took a test at one point as a proof."
       }
      ],
      "sol": [
       {
+       "p": "Both definitions compare $f(-x)$ with something, so work that out first."
+      },
+      {
        "w": "$f(-x) = (-x)^3 + 2(-x) - 1 = -x^3 - 2x - 1$",
-       "r": "Substitute $-x$ for $x$ and simplify."
+       "r": "Substitute $-x$ for $x$ and simplify.",
+       "rules": [
+        [
+         "Sign of a power",
+         "an even power of a negative number is positive, an odd power is negative",
+         "the odd exponents keep the minus sign"
+        ]
+       ],
+       "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
       },
       {
        "w": "$f(x) = x^3 + 2x - 1$ and $-f(x) = -x^3 - 2x + 1$",
@@ -6915,7 +7183,18 @@ window.UNITS.a2={
       },
       {
        "w": "$f$ is neither even nor odd",
-       "r": "$f(-x)$ is not equal to either of them."
+       "r": "$f(-x)$ is not equal to either of them.",
+       "rules": [
+        [
+         "Odd function",
+         "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+         "the test fails because of the constant"
+        ]
+       ],
+       "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+      },
+      {
+       "k": "Here $f(1) = 2$ and $f(-1) = -4$, neither equal nor opposite."
       }
      ],
      "marks": 1
@@ -6929,12 +7208,14 @@ window.UNITS.a2={
       {
        "t": "$8$",
        "fb": "For an odd function the sign of the output changes.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the sign of the output."
       },
       {
        "t": "$0$",
        "fb": "$f(3) + f(-3) = 0$, but the question adds $f(0)$.",
-       "ok": false
+       "ok": false,
+       "y": "Added $f(3)$ and $f(-3)$ only."
       },
       {
        "t": "$-8$",
@@ -6944,25 +7225,40 @@ window.UNITS.a2={
       {
        "t": "It cannot be found",
        "fb": "$f(0) = -f(0)$ gives $f(0) = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "Did not see that $f(0)$ is fixed."
       }
      ],
      "sol": [
+      {
+       "p": "An odd function fixes both values: one from $f(3)$, and one at zero."
+      },
       {
        "f": "[[plot -5 5 -11 11 | fn x^3/9+5x/3 | pt 3,8 nw (3, 8) | pt -3,-8 se (−3, −8) | pt 0,0 se]]",
        "c": "An example of an odd function with f(3) = 8."
       },
       {
        "w": "$f(-3) = -f(3) = -8$",
-       "r": "Use the definition $f(-x) = -f(x)$."
+       "r": "Use the definition.",
+       "rules": [
+        [
+         "Odd function",
+         "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+         "$x = 3$"
+        ]
+       ],
+       "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
       },
       {
-       "w": "$f(0) = -f(0)$, so $2f(0) = 0$ and $f(0) = 0$",
-       "r": "Use the definition with $x = 0$, because $-0 = 0$."
+       "w": "$f(0) = -f(0)$, so $f(0) = 0$",
+       "r": "Put $x = 0$ into the definition, because $-0 = 0$."
       },
       {
        "w": "$-8 + 0 = -8$",
        "r": "Add the two values."
+      },
+      {
+       "k": "The curve in the sketch passes through $(-3, -8)$ and through the origin."
       }
      ],
      "marks": 1
@@ -6980,18 +7276,40 @@ window.UNITS.a2={
        "text": "$f(x) = 2x^3 - 5x$",
        "sol": [
         {
+         "p": "Replace $x$ with $-x$ and compare."
+        },
+        {
          "w": "$f(-x) = 2(-x)^3 - 5(-x) = -2x^3 + 5x$",
-         "r": "Substitute $-x$ for $x$. An odd power keeps the minus sign.",
-         "m": "M1"
+         "r": "Substitute $-x$. An odd power keeps the minus sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Sign of a power",
+           "an even power of a negative number is positive, an odd power is negative",
+           "exponents $3$ and $1$"
+          ]
+         ],
+         "y": "The minus signs cancel in pairs, and an odd number of them leaves one over."
         },
         {
          "w": "$= -(2x^3 - 5x) = -f(x)$, so $f$ is odd",
          "r": "Every sign changed, so take out $-1$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "$f(-x) = -f(x)$"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
         },
         {
          "f": "[[plot -3 3 -8 8 | fn 2x^3-5x]]",
          "c": "The graph has rotational symmetry about the origin."
+        },
+        {
+         "k": "Trying $2$ and $-2$ gives $6$ and $-6$, a pair of opposite outputs."
         }
        ],
        "ans": "Odd"
@@ -7002,6 +7320,9 @@ window.UNITS.a2={
        "text": "$g(x) = x^4 + x^2 - 3x$",
        "sol": [
         {
+         "p": "Substitute $-x$, then compare with $g(x)$ and with $-g(x)$."
+        },
+        {
          "w": "$g(-x) = (-x)^4 + (-x)^2 - 3(-x) = x^4 + x^2 + 3x$",
          "r": "Substitute $-x$ for $x$.",
          "m": "M1"
@@ -7009,11 +7330,22 @@ window.UNITS.a2={
         {
          "w": "$g(-x) \\ne g(x)$ and $g(-x) \\ne -g(x)$, so $g$ is neither",
          "r": "Only one of the three signs changed.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Even function",
+           "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+           "it fails on the term $-3x$"
+          ]
+         ],
+         "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
         },
         {
          "f": "[[plot -3 3 -4 10 | fn x^4+x^2-3x]]",
          "c": "The graph has neither kind of symmetry."
+        },
+        {
+         "k": "One pair of values shows it: $g(1) = -1$ and $g(-1) = 5$."
         }
        ],
        "ans": "Neither"
@@ -7034,9 +7366,20 @@ window.UNITS.a2={
        "text": "Show that $h(x) = f(x)g(x)$ is odd.",
        "sol": [
         {
+         "p": "Work out $h(-x)$ using what you know about $f$ and $g$."
+        },
+        {
          "w": "$h(-x) = f(-x) \\cdot g(-x) = f(x) \\cdot \\big(-g(x)\\big)$",
-         "r": "$f$ is even, so $f(-x) = f(x)$. $g$ is odd, so $g(-x) = -g(x)$.",
-         "m": "M1"
+         "r": "$f$ keeps its value and $g$ changes sign.",
+         "m": "M1",
+         "rules": [
+          [
+           "Even function",
+           "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+           "$f(-x) = f(x)$"
+          ]
+         ],
+         "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
         },
         {
          "w": "$= -f(x)g(x) = -h(x)$",
@@ -7045,8 +7388,19 @@ window.UNITS.a2={
         },
         {
          "w": "$h$ is odd",
-         "r": "This is the definition of an odd function.",
-         "m": "AG"
+         "r": "This is the definition.",
+         "m": "AG",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "$h(-x) = -h(x)$"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+        },
+        {
+         "k": "The same pattern as signs: a positive factor times a negative one is negative."
         }
        ],
        "ans": "$h(-x) = -h(x)$, as required"
@@ -7057,14 +7411,36 @@ window.UNITS.a2={
        "text": "Check this result with $f(x) = x^2 + 1$ and $g(x) = x^3$.",
        "sol": [
         {
-         "w": "$h(x) = (x^2 + 1)(x^3) = x^5 + x^3$",
-         "r": "Multiply the two functions.",
-         "m": "M1"
+         "p": "Build the product, then test it directly."
         },
         {
-         "w": "$h(-x) = (-x)^5 + (-x)^3 = -x^5 - x^3 = -h(x)$, so $h$ is odd",
-         "r": "Substitute $-x$ for $x$. This agrees with part (a).",
-         "m": "A1"
+         "w": "$h(x) = (x^2 + 1)(x^3) = x^5 + x^3$",
+         "r": "Multiply the two functions.",
+         "m": "M1",
+         "rules": [
+          [
+           "Product rule",
+           "$a^m \\cdot a^n = a^{m+n}$",
+           "$x^2 \\cdot x^3 = x^5$"
+          ]
+         ],
+         "y": "$x^2 \\cdot x^3$ is two factors of $x$ and then three more, five in all, which is $x^5$."
+        },
+        {
+         "w": "$h(-x) = -x^5 - x^3 = -h(x)$, so $h$ is odd",
+         "r": "This agrees with part (a).",
+         "m": "A1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "only odd powers"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+        },
+        {
+         "k": "At $x = 1$ the value of $h$ is $2$, and at $x = -1$ it is $-2$."
         }
        ],
        "ans": "$h(x) = x^5 + x^3$ is odd"
@@ -7075,14 +7451,36 @@ window.UNITS.a2={
        "text": "Decide whether $k(x) = g(g(x))$ is even or odd.",
        "sol": [
         {
+         "p": "Work from the inside out, moving the minus sign one layer at a time."
+        },
+        {
          "w": "$k(-x) = g\\big(g(-x)\\big) = g\\big(-g(x)\\big)$",
-         "r": "Substitute $-x$, and use $g(-x) = -g(x)$ on the inside.",
-         "m": "M1"
+         "r": "Substitute $-x$ and change the inside first.",
+         "m": "M1",
+         "rules": [
+          [
+           "Composite function",
+           "$(f \\circ g)(x) = f(g(x))$",
+           "the inner function is $g$"
+          ]
+         ],
+         "y": "The inside function runs first, and its output becomes the input of the outside one."
         },
         {
          "w": "$= -g\\big(g(x)\\big) = -k(x)$, so $k$ is odd",
-         "r": "Use the definition again on the outside, with $g(x)$ as the input.",
-         "m": "A1"
+         "r": "The outer $g$ also passes the minus sign out.",
+         "m": "A1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "applied to the input $g(x)$"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
+        },
+        {
+         "k": "With $g(x) = x^3$ the composition is $x^9$, an odd power."
         }
        ],
        "ans": "Odd"
@@ -7103,9 +7501,20 @@ window.UNITS.a2={
        "text": "Find $a$, $b$ and $c$ if $P$ is an odd function.",
        "sol": [
         {
+         "p": "An odd function has only odd powers, so three coefficients must vanish."
+        },
+        {
          "w": "$a - 2 = 0$, $\\; a + b = 0$ and $c = 0$",
-         "r": "An odd function has only odd powers, so the coefficients of $x^4$, $x^2$ and the constant must be $0$.",
-         "m": "M1"
+         "r": "These are the coefficients of $x^4$, $x^2$ and the constant.",
+         "m": "M1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "the even powers must disappear"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
         },
         {
          "w": "$a = 2$ and $c = 0$",
@@ -7113,9 +7522,12 @@ window.UNITS.a2={
          "m": "A1"
         },
         {
-         "w": "$b = -a = -2$",
+         "w": "$b = -2$",
          "r": "Substitute $a = 2$ into $a + b = 0$.",
          "m": "A1"
+        },
+        {
+         "k": "With these values, $P(1) = 4$ and $P(-1) = -4$."
         }
        ],
        "ans": "$a = 2$, $b = -2$, $c = 0$"
@@ -7126,23 +7538,53 @@ window.UNITS.a2={
        "text": "For these values, find the zeros of $P$ and explain how the symmetry appears in them.",
        "sol": [
         {
-         "w": "$P(x) = -2x^3 + 6x = -2x(x^2 - 3)$",
-         "r": "Substitute the values, then take out $-2x$.",
-         "m": "M1"
+         "p": "Put in the values, factor, and compare the zeros with each other."
         },
         {
-         "w": "$x = 0$ or $x^2 = 3$, so $x = 0$, $\\sqrt3$ or $-\\sqrt3$",
+         "w": "$P(x) = -2x^3 + 6x = -2x(x^2 - 3)$",
+         "r": "Substitute, then take out $-2x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Greatest common factor",
+           "the greatest number, with the lowest power of each variable, that divides every term",
+           "it is $-2x$"
+          ]
+         ],
+         "y": "A higher power would not fit into the term that has the lowest one."
+        },
+        {
+         "w": "$x = 0$, $\\sqrt3$ or $-\\sqrt3$",
          "r": "Set each factor equal to $0$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           "$x = 0$ or $x^2 = 3$"
+          ]
+         ],
+         "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "The zeros are $0$ and the opposite pair $\\pm\\sqrt3$",
-         "r": "For an odd function, if $P(r) = 0$ then $P(-r) = -P(r) = 0$.",
-         "m": "R1"
+         "r": "For an odd function, a zero at one number forces a zero at its opposite.",
+         "m": "R1",
+         "rules": [
+          [
+           "Odd function",
+           "$f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin",
+           "$P(-x) = -P(x)$"
+          ]
+         ],
+         "y": "Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$."
         },
         {
          "f": "[[plot -3 3 -8 8 | fn -2x^3+6x | pt -1.732,0 ne −√3 | pt 0,0 se | pt 1.732,0 ne √3]]",
          "c": "The zeros −√3 and √3 are the same distance from the origin."
+        },
+        {
+         "k": "The three zeros add to $0$, as a set that mirrors itself must."
         }
        ],
        "ans": "$x = 0$, $\\pm\\sqrt3$"
@@ -7153,14 +7595,28 @@ window.UNITS.a2={
        "text": "Can $P$ be an even function for any $a$, $b$ and $c$? Explain.",
        "sol": [
         {
-         "w": "An even function has no odd powers, but $P$ has the term $6x$",
-         "r": "Even powers do not change when $x$ becomes $-x$, but $6x$ becomes $-6x$.",
+         "p": "An even function cannot keep a term with an odd power. Look for one that never vanishes."
+        },
+        {
+         "w": "$P$ has the term $6x$",
+         "r": "A term with $x$ to an odd power changes sign when $x$ becomes $-x$.",
          "m": "R1"
         },
         {
-         "w": "The coefficient $6$ does not depend on $a$, $b$ or $c$, so no",
-         "r": "It can never be $0$.",
-         "m": "A1"
+         "w": "So the answer is no",
+         "r": "The coefficient $6$ does not depend on $a$, $b$ or $c$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Even function",
+           "$f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis",
+           "only even powers are allowed"
+          ]
+         ],
+         "y": "Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis."
+        },
+        {
+         "k": "Even the best choice, $a = 2$, $b = 0$, $c = 0$, leaves $2x^2 + 6x$, which is not symmetric."
         }
        ],
        "ans": "No"
@@ -7199,31 +7655,56 @@ window.UNITS.a2={
       {
        "t": "A local maximum is always higher",
        "fb": "No point is higher than a global maximum.",
-       "ok": false
+       "ok": false,
+       "y": "Got the comparison the wrong way round."
       },
       {
        "t": "They are two names for the same thing",
        "fb": "A cubic can have a local maximum and no global one.",
-       "ok": false
+       "ok": false,
+       "y": "Ignored the difference between nearby and everywhere."
       },
       {
        "t": "A global maximum is always at the vertex",
        "fb": "Only parabolas have a vertex.",
-       "ok": false
+       "ok": false,
+       "y": "Carried an idea about parabolas over to all graphs."
       }
      ],
      "sol": [
+      {
+       "p": "One word compares with neighbors and the other with the whole graph."
+      },
       {
        "f": "[[plot -4 4 -6 10 | fn -0.3x^4+2.4x^2+0.8x+1 | pt 2.079,7.432 n global | pt -1.911,4.235 n local]]",
        "c": "The higher peak is the global maximum. The other peak is only a local maximum."
       },
       {
-       "w": "Local: higher than the points **near** it",
-       "r": "There can be several local maxima on one graph."
+       "w": "Local: higher than the points near it",
+       "r": "There can be several local maxima on one graph.",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "local looks nearby"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
       },
       {
-       "w": "Global: higher than, or equal to, **every** point",
-       "r": "A global maximum is usually a local maximum too, but a local one is not always global."
+       "w": "Global: higher than, or equal to, every point",
+       "r": "A global maximum is usually a local one too, but a local one is not always global.",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "global looks everywhere"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "In the sketch both peaks are higher than their neighbors, but only one is the highest of all."
       }
      ],
      "marks": 1
@@ -7242,31 +7723,48 @@ window.UNITS.a2={
       {
        "t": "$5$",
        "fb": "This is the greatest number of zeros.",
-       "ok": false
+       "ok": false,
+       "y": "Counted zeros instead of turning points."
       },
       {
        "t": "$3$",
        "fb": "Degree $5$ can have two maxima and two minima.",
-       "ok": false
+       "ok": false,
+       "y": "Took two too few."
       },
       {
        "t": "$6$",
        "fb": "The number is one less than the degree, not one more.",
-       "ok": false
+       "ok": false,
+       "y": "Added one instead of subtracting it."
       }
      ],
      "sol": [
+      {
+       "p": "The limit on turning points comes from the degree."
+      },
       {
        "f": "[[plot -3 3 -5 5 | fn x^5-5x^3+4x]]",
        "c": "This graph of degree 5 has 4 turning points."
       },
       {
-       "w": "Degree $n$: at most $n - 1$ turning points",
-       "r": "Compare: a line has $0$, a parabola has $1$, and a cubic has at most $2$."
+       "w": "Degree $5$: at most $5 - 1$ turning points",
+       "r": "Compare: a line has $0$, a parabola $1$, and a cubic at most $2$.",
+       "rules": [
+        [
+         "Zeros and turns",
+         "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
+         "$n = 5$"
+        ]
+       ],
+       "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
       },
       {
        "w": "$5 - 1 = 4$",
        "r": "It can have fewer. For example, $y = x^5$ has none."
+      },
+      {
+       "k": "The sketched degree $5$ graph has two peaks and two dips."
       }
      ],
      "marks": 1
@@ -7280,7 +7778,8 @@ window.UNITS.a2={
       {
        "t": "The greatest value is $-1$",
        "fb": "$-1$ is the $x$-coordinate of the turning point.",
-       "ok": false
+       "ok": false,
+       "y": "Gave the input of the turning point as the value."
       },
       {
        "t": "$f(x) \\to \\infty$ as $x \\to \\infty$, so there is no greatest value",
@@ -7290,26 +7789,50 @@ window.UNITS.a2={
       {
        "t": "The greatest value is at the local minimum",
        "fb": "The local minimum is $(1, -2)$.",
-       "ok": false
+       "ok": false,
+       "y": "Looked for the greatest value at a low point."
       },
       {
        "t": "Nothing is wrong",
        "fb": "Check the ends of the graph as well.",
-       "ok": false
+       "ok": false,
+       "y": "Did not look beyond the turning points."
       }
      ],
      "sol": [
+      {
+       "p": "A local maximum only beats its neighbors. Check what happens far to the right."
+      },
       {
        "f": "[[plot -3 4 -5 10 | fn x^3-3x | pt -1,2 n (−1, 2)]]",
        "c": "Further to the right, the graph goes higher than 2."
       },
       {
        "w": "$f(x) \\to \\infty$ as $x \\to \\infty$",
-       "r": "The degree is odd, so one end goes up without a limit."
+       "r": "The degree is odd, so one end goes up without a limit.",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "odd degree, positive coefficient"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
       },
       {
        "w": "$f(3) = 27 - 9 = 18 > 2$",
-       "r": "One value above $2$ shows that $2$ is not the greatest value."
+       "r": "One value above $2$ shows that $2$ is not the greatest value.",
+       "rules": [
+        [
+         "Local and global extrema",
+         "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+         "the value $2$ is only local"
+        ]
+       ],
+       "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+      },
+      {
+       "k": "Even $f(2.5) = 8.125$ is already above $2$."
       }
      ],
      "marks": 1
@@ -7323,12 +7846,14 @@ window.UNITS.a2={
       {
        "t": "It has four real zeros",
        "fb": "The graph could stay above the $x$-axis.",
-       "ok": false
+       "ok": false,
+       "y": "Assumed that every turn crosses the axis."
       },
       {
        "t": "Its degree is $3$",
        "fb": "A cubic has at most $2$ turning points.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot that the number of turns is at most one less than the degree."
       },
       {
        "t": "Its degree is even and at least $4$",
@@ -7338,21 +7863,44 @@ window.UNITS.a2={
       {
        "t": "Its degree is exactly $4$",
        "fb": "Degree $6$ can also have $3$ turning points.",
-       "ok": false
+       "ok": false,
+       "y": "Took the smallest possible degree as certain."
       }
      ],
      "sol": [
       {
-       "f": "[[plot -3 3 -5 8 | fn x^4-4x^2+x+2]]",
+       "p": "The ends tell you whether the degree is even, and the turning points give a smallest degree."
+      },
+      {
+       "f": "[[plot -3 3 -5 8 | fn x^4-4x^2+x+2 | tag -2.9,7 e degree n = 4]]",
        "c": "An example of degree 4 with 3 turning points."
       },
       {
        "w": "Both ends go up, so the degree is even",
-       "r": "Ends that go the same way need an even degree."
+       "r": "Ends that go the same way need an even degree.",
+       "rules": [
+        [
+         "End behavior",
+         "even degree: both ends go the same way. Odd degree: opposite ways",
+         "matching ends"
+        ]
+       ],
+       "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
       },
       {
        "w": "$n - 1 \\ge 3$, so $n \\ge 4$",
-       "r": "A polynomial of degree $n$ has at most $n - 1$ turning points."
+       "r": "Let $n$ be the degree.",
+       "rules": [
+        [
+         "Zeros and turns",
+         "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
+         "at most $n - 1$ turning points"
+        ]
+       ],
+       "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
+      },
+      {
+       "k": "The graph of $y = x^4 - 2x^2 + 5$ has three turning points and no zeros at all."
       }
      ],
      "marks": 1
@@ -7370,18 +7918,32 @@ window.UNITS.a2={
        "text": "Find the local maximum. Give coordinates to 3 significant figures.",
        "sol": [
         {
+         "p": "Three significant figures and a cubic point to the calculator."
+        },
+        {
          "w": "$y = x^3 - 4x^2 + x + 5$",
-         "r": "Graph the function in a window that shows both turning points, and use G-Solv, then MAX.",
+         "r": "Graph in a window that shows both turning points, and use G-Solv, then MAX.",
          "m": "M1"
         },
         {
          "w": "$(0.131, 5.06)$ $(0.131482\\ldots, 5.06460\\ldots)$",
-         "r": "Read both coordinates and round to 3 significant figures.",
-         "m": "A1"
+         "r": "Read both coordinates and round them.",
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "the peak on the left"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
         },
         {
          "f": "[[plot -2 5 -6 9 | fn x^3-4x^2+x+5 | pt 0.131,5.065 ne (0.131, 5.06) | pt 2.535,-1.879 s (2.54, −1.88)]]",
          "c": ""
+        },
+        {
+         "k": "Values at $x = 0$ and $x = 0.3$ are $5$ and about $4.97$, both lower."
         }
        ],
        "ans": "$(0.131, 5.06)$"
@@ -7392,14 +7954,28 @@ window.UNITS.a2={
        "text": "Find the local minimum. Give coordinates to 3 significant figures.",
        "sol": [
         {
+         "p": "Use the same graph and ask for the low point."
+        },
+        {
          "w": "Lowest point near $x = 2.5$",
          "r": "On the same graph, use G-Solv, then MIN.",
          "m": "M1"
         },
         {
          "w": "$(2.54, -1.88)$ $(2.53518\\ldots, -1.87941\\ldots)$",
-         "r": "Read both coordinates and round to 3 significant figures.",
-         "m": "A1"
+         "r": "Read both coordinates and round them.",
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "the dip on the right"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
+        },
+        {
+         "k": "The neighbors $x = 2$ and $x = 3$ give $-1$, which is higher."
         }
        ],
        "ans": "$(2.54, -1.88)$"
@@ -7420,13 +7996,24 @@ window.UNITS.a2={
        "text": "Find the coordinates of all the turning points, to 3 significant figures.",
        "sol": [
         {
+         "p": "A quartic can turn three times, so look for all three on the screen."
+        },
+        {
          "w": "$y = -x^4 + 2x^3 + 3x^2 - 2$",
-         "r": "Graph the function. There are three turning points.",
-         "m": "M1"
+         "r": "Graph the function.",
+         "m": "M1",
+         "rules": [
+          [
+           "Zeros and turns",
+           "degree $n$ allows at most $n$ zeros and $n - 1$ turning points",
+           "degree $4$ allows at most $3$ turns"
+          ]
+         ],
+         "y": "Each zero uses up one factor of $x$, and a polynomial of degree $n$ has room for only $n$ of them."
         },
         {
          "w": "Maximum at $(-0.686, -1.46)$ $(-0.686140\\ldots, -1.45533\\ldots)$",
-         "r": "Use G-Solv, then MAX. The first one is on the left.",
+         "r": "Use G-Solv, then MAX. This one is on the left.",
          "m": "A1"
         },
         {
@@ -7437,11 +8024,22 @@ window.UNITS.a2={
         {
          "w": "Maximum at $(2.19, 10.4)$ $(2.18614\\ldots, 10.3928\\ldots)$",
          "r": "Use MAX again and move right.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "two peaks and one dip"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
         },
         {
          "f": "[[plot -3 4 -8 13 | fn -x^4+2x^3+3x^2-2 | pt -0.686,-1.455 nw | pt 0,-2 s | pt 2.186,10.39 n (2.19, 10.4)]]",
          "c": "The two turning points on the left are (−0.686, −1.46) and (0, −2)."
+        },
+        {
+         "k": "The order is peak, dip, peak, as for a quartic that falls at both ends."
         }
        ],
        "ans": "$(-0.686, -1.46)$, $(0, -2)$ and $(2.19, 10.4)$"
@@ -7452,14 +8050,36 @@ window.UNITS.a2={
        "text": "State the range of $f$.",
        "sol": [
         {
-         "w": "$f(x) \\to -\\infty$ at both ends, so the greatest value is the higher maximum",
-         "r": "Compare $-1.46$ and $10.4$.",
-         "m": "M1"
+         "p": "Both ends go down, so the highest turning point is the top of the whole graph."
+        },
+        {
+         "w": "$f(x) \\to -\\infty$ at both ends",
+         "r": "So the greatest value is the higher maximum.",
+         "m": "M1",
+         "rules": [
+          [
+           "End behavior",
+           "even degree: both ends go the same way. Odd degree: opposite ways",
+           "even degree, negative coefficient"
+          ]
+         ],
+         "y": "An even power of a negative number is positive and an odd power is negative. The leading coefficient then keeps or flips the sign."
         },
         {
          "w": "$f(x) \\le 10.4$",
-         "r": "There is no least value, because both ends go down without a limit.",
-         "m": "A1"
+         "r": "There is no least value.",
+         "m": "A1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "all the outputs"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
+        },
+        {
+         "k": "Other values, such as $f(3) = -2$ and $f(1) = 2$, stay below $10.4$."
         }
        ],
        "ans": "$f(x) \\le 10.4$"
@@ -7480,14 +8100,36 @@ window.UNITS.a2={
        "text": "State the domain of $V$ in this context.",
        "sol": [
         {
-         "w": "$x > 0$, $\\; 24 - 2x > 0$ and $18 - 2x > 0$",
-         "r": "Every length of the box must be positive.",
-         "m": "M1"
+         "p": "All three edge lengths must be positive."
         },
         {
-         "w": "$x < 12$ and $x < 9$, so $0 < x < 9$",
-         "r": "All conditions must be true, so the smaller limit is the one that counts.",
-         "m": "A1"
+         "w": "$x > 0$, $\\; 24 - 2x > 0$ and $18 - 2x > 0$",
+         "r": "Every length of the box must be positive.",
+         "m": "M1",
+         "rules": [
+          [
+           "Domain and range",
+           "domain: all the inputs ($x$-values); range: all the outputs ($y$-values)",
+           "the inputs that give a box"
+          ]
+         ],
+         "y": "The domain is read along the horizontal axis and the range along the vertical one."
+        },
+        {
+         "w": "$0 < x < 9$",
+         "r": "Here $x < 12$ and $x < 9$, so the smaller limit counts.",
+         "m": "A1",
+         "rules": [
+          [
+           "Compound inequality",
+           "AND: both statements are true; OR: at least one is true",
+           "$x > 0$ and $x < 9$"
+          ]
+         ],
+         "y": "AND keeps only where the two graphs overlap. OR keeps everything that either graph covers."
+        },
+        {
+         "k": "At $x = 9$ the width $18 - 2x$ is $0$, so there is no box."
         }
        ],
        "ans": "$0 < x < 9$"
@@ -7498,8 +8140,11 @@ window.UNITS.a2={
        "text": "Find the greatest volume and the height that gives it, to 3 significant figures.",
        "sol": [
         {
+         "p": "Graph the volume on its domain and find the highest point."
+        },
+        {
          "w": "$y = x(24 - 2x)(18 - 2x)$ for $0 < x < 9$",
-         "r": "Graph $V$ on its domain and use G-Solv, then MAX.",
+         "r": "Use G-Solv, then MAX.",
          "m": "M1"
         },
         {
@@ -7510,11 +8155,22 @@ window.UNITS.a2={
         {
          "w": "$V = 655$ $(654.977\\ldots)$ cm³",
          "r": "The $y$-coordinate is the greatest volume.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Local and global extrema",
+           "a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain",
+           "the only peak on the domain is the global one"
+          ]
+         ],
+         "y": "Nearby is a smaller set than everywhere, so a graph can have several local ones."
         },
         {
          "f": "[[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | pt 3.394,654.98 n (3.39, 655) | xl x (cm) | yl volume (cm³)]]",
          "c": ""
+        },
+        {
+         "k": "Nearby heights give less: $x = 3$ gives $648$ and $x = 4$ gives $640$."
         }
        ],
        "ans": "$655$ cm³, with height $3.39$ cm"
@@ -7525,23 +8181,45 @@ window.UNITS.a2={
        "text": "The box must hold at least $500$ cm³. Find the possible heights.",
        "sol": [
         {
+         "p": "\"At least\" means that the graph is on or above a horizontal line."
+        },
+        {
          "w": "$V(x) = 500$",
-         "r": "\"At least $500$\" starts at the boundary. Graph $y = 500$ on the same axes.",
+         "r": "Start at the boundary. Graph $y = 500$ on the same axes.",
          "m": "M1"
         },
         {
          "w": "$x = 1.64$ $(1.63895\\ldots)$ and $x = 5.50$ $(5.50387\\ldots)$",
          "r": "Use G-Solv, then INTSECT, for each point inside the domain.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Intersections",
+           "$f(x) = g(x)$ where the two graphs meet; the solutions are the $x$-values",
+           "$V(x) = 500$"
+          ]
+         ],
+         "y": "At a meeting point both graphs have the same height for the same input."
         },
         {
          "w": "$1.64 \\le x \\le 5.50$",
-         "r": "The graph of $V$ is above the line $y = 500$ between these points.",
-         "m": "A1"
+         "r": "The graph of $V$ is above the line between these points.",
+         "m": "A1",
+         "rules": [
+          [
+           "Words for inequalities",
+           "at least: $\\ge$; at most: $\\le$; more than: $>$; less than: $<$",
+           "at least $500$ means $V \\ge 500$"
+          ]
+         ],
+         "y": "Ask whether the boundary value itself is allowed, then which side of it is allowed."
         },
         {
          "f": "[[plot 0 10 0 800 | fn x(24-2x)(18-2x) ; 0 9 | ha 500 | pt 1.64,500 nw 1.64 | pt 5.5,500 ne 5.50 | xl x (cm) | yl volume (cm³)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = 2$ the volume is $560$, and at $x = 6$ it is $432$."
         }
        ],
        "ans": "$1.64 \\le x \\le 5.50$"

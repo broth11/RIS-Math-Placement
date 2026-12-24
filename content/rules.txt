@@ -87,6 +87,11 @@ Synthetic division | to divide by $x - r$: bring down the first coefficient, the
 Equal polynomials | two polynomials are equal for every $x$ only when the coefficients of each power are equal | A difference in even one coefficient would give two different values for almost every $x$.
 Rational root theorem | with integer coefficients, a rational zero $\dfrac pq$ in lowest terms has $p$ dividing the constant term and $q$ dividing the leading coefficient | Put $\dfrac pq$ into the polynomial and clear the fractions. Every term but one then contains $p$, so $p$ must divide the last one, and the same holds for $q$.
 Fundamental theorem of algebra | a polynomial of degree $n \ge 1$ has exactly $n$ complex zeros, counting repeats | Every such polynomial has at least one complex zero. Divide its factor out and repeat on what is left, $n$ times in all.
+Intermediate value theorem | if $f$ is continuous on $[a, b]$ and $k$ lies between $f(a)$ and $f(b)$, then $f(c) = k$ for at least one $c$ between $a$ and $b$ | A graph with no breaks cannot get from one height to another without passing through every height in between.
+Halving the interval | test the midpoint, keep the half where the sign changes, and repeat | A change of sign traps a zero, and each step makes the trap half as wide.
+Even function | $f(-x) = f(x)$ for every $x$: the graph is symmetric in the $y$-axis | Opposite inputs give equal outputs, so every point has a mirror image across the $y$-axis.
+Odd function | $f(-x) = -f(x)$ for every $x$: the graph has half-turn symmetry about the origin | Opposite inputs give opposite outputs, so every point $(x, y)$ has the partner $(-x, -y)$.
+Local and global extrema | a local maximum or minimum is the highest or lowest point near it, a global one is the highest or lowest on the whole domain | Nearby is a smaller set than everywhere, so a graph can have several local ones.
 
 # Exponents
 Quotient rule | $\dfrac{a^m}{a^n} = a^{m-n}$ | Dividing cancels matching factors: $\dfrac{5^3}{5^2} = \dfrac{5 \cdot 5 \cdot 5}{5 \cdot 5} = 5^{3-2}$. Fraction exponents follow the same rule.
