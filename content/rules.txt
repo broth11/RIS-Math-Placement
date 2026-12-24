@@ -82,3 +82,19 @@ Central angle of a regular polygon | central angle $= \dfrac{360^\circ}{n}$ | Th
 Area of a triangle | $A = \dfrac12 bh$ | A triangle is half of a rectangle with the same base and height.
 Angle-angle similarity | two pairs of equal angles make two triangles similar | The third angles must then be equal too, so one triangle is an enlargement of the other.
 Back bearing | back bearing $=$ bearing $\pm 180^\circ$ | Turning round is half a turn, and north points the same way at both ends.
+
+# Variation and rational functions
+Direct variation | $y = kx$, so $\dfrac{y}{x} = k$ | Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$.
+Inverse variation | $y = \dfrac{k}{x}$, so $xy = k$ | Doubling $x$ halves $y$, so the product stays at the same number, $k$.
+Reciprocal function | $y = \dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$ | At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$.
+Leading coefficients | $y = \dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \dfrac ac$ | For very large $x$ the constants hardly matter, so the fraction is close to $\dfrac{ax}{cx}$.
+Splitting a fraction | $\dfrac{p + q}{r} = \dfrac pr + \dfrac qr$ | Dividing a sum by a number divides each part of the sum by it.
+Cancelling a common factor | $\dfrac{ac}{bc} = \dfrac ab$ when $c \ne 0$ | $\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms.
+Excluded values | a denominator can never be $0$ | Division by $0$ has no value, because no number times $0$ gives back a number such as $5$.
+Hole in a graph | a factor that cancels leaves a hole where that factor is $0$ | The original has no value there, but the simplified form agrees with it everywhere else.
+Zero of a fraction | $\dfrac pq = 0$ when $p = 0$ and $q \ne 0$ | A fraction is $0$ only when there is nothing on top to share out.
+Multiplying fractions | $\dfrac ab \cdot \dfrac cd = \dfrac{ac}{bd}$ | Taking $\dfrac ab$ of $\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them.
+Dividing fractions | $\dfrac ab \div \dfrac cd = \dfrac ab \cdot \dfrac dc$ | Dividing by $\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\dfrac dc$.
+Adding fractions | $\dfrac{a}{c} \pm \dfrac{b}{c} = \dfrac{a \pm b}{c}$ | The denominator names the size of the parts, so only the number of parts is added or taken away.
+Cross multiplication | if $\dfrac ab = \dfrac cd$, then $ad = bc$ | Multiply both sides by $bd$ and each denominator cancels.
+Factoring a trinomial | $x^2 + (p + q)x + pq = (x + p)(x + q)$ | Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.

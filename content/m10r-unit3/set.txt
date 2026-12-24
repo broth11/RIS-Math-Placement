@@ -1,146 +1,215 @@
 @@mcq 1 | Key idea
 Which pairs show inverse variation?
 * $(2, 9)$, $(3, 6)$, $(6, 3)$ :: Each product is $18$.
-- $(2, 6)$, $(3, 9)$, $(4, 12)$ :: Each ratio is $3$.
-- $(1, 4)$, $(2, 5)$, $(3, 6)$ :: Neither is constant.
-- $(2, 4)$, $(3, 9)$, $(4, 16)$ :: This is $y = x^2$.
+- $(2, 6)$, $(3, 9)$, $(4, 12)$ :: Each ratio is $3$. ::: These have the same quotient, $3$, which is direct variation.
+- $(1, 4)$, $(2, 5)$, $(3, 6)$ :: Neither is constant. ::: Each pair differs by $3$. Neither the product nor the quotient stays fixed.
+- $(2, 4)$, $(3, 9)$, $(4, 16)$ :: This is $y = x^2$. ::: Here $y = x^2$, so the product keeps growing.
+~plan Multiply each pair. Inverse variation is the list where every product matches.
 >> [[plot 0 9 0 12 | fd 18/x ; 1.5 9 | dots 2,9 3,6 6,3]] || The points lie on y = 18/x.
->> $2 \cdot 9 = 3 \cdot 6 = 6 \cdot 3$ || Constant product.
+>> $2 \cdot 9 = 3 \cdot 6 = 6 \cdot 3$ || Multiply the pairs in the first list.
+~rule Inverse variation | $k = 18$
+~check The first coordinate rises from $2$ to $6$ while the second falls from $9$ to $3$.
 ?? 2*9==3*6==6*3
 @@mcq 3 | Common mistake
 What is the range of $y = \dfrac{5}{x - 4} + 2$?
 * $y \ne 2$ :: The fraction is never zero.
-- $y \ne 4$ :: That is the excluded $x$.
-- All real $y$ :: $2$ is never reached.
-- $y \ne 5$ :: The numerator does not set the range.
+- $y \ne 4$ :: That is the excluded $x$. ::: $4$ is the input that is not allowed, which affects the domain.
+- All real $y$ :: $2$ is never reached. ::: The fraction is never $0$, so the value $2$ is never reached.
+- $y \ne 5$ :: The numerator does not set the range. ::: The numerator stretches the graph and does not set a missing output.
+~plan The range is missing the height of the horizontal asymptote.
 >> [[plot -5 13 -6 9 | grid | rat 5,4,2 | tag 11,2 s y = 2]]
->> $\dfrac{5}{x-4} \ne 0$ || So $y \ne 2$.
+>> $\dfrac{5}{x - 4} \ne 0$, so $y \ne 2$ || Ask whether the fraction can ever be zero.
+~rule Reciprocal function | $a = 5$, $h = 4$, $k = 2$
+~check Setting $y = 2$ needs $\dfrac{5}{x - 4} = 0$, which no $x$ gives.
 @@mcq 5 | Conclusion
 Where is the hole of $\dfrac{(x - 1)(x + 2)}{(x - 1)}$?
 * At $x = 1$, on the line $y = x + 2$ :: The factor cancels.
-- At $x = -2$ :: That is a zero.
-- There is an asymptote at $x = 1$ :: The factor cancels completely.
-- There is no break :: The original is undefined at $1$.
+- At $x = -2$ :: That is a zero. ::: $-2$ is where the factor $x + 2$ is zero, giving an intercept.
+- There is an asymptote at $x = 1$ :: The factor cancels completely. ::: The factor $x - 1$ cancels completely, so no factor is left to make an asymptote.
+- There is no break :: The original is undefined at $1$. ::: The original still has $0$ on the bottom at $x = 1$.
+~plan A factor that appears top and bottom cancels and leaves a gap in the graph.
 >> [[plot -5 5 -3 7 | grid | line 1,2 | open 1,3 | tag 1,3 nw (1, 3)]]
->> $x - 1$ cancels, $x \ne 1$ || Point $(1, 3)$.
+>> $x - 1$ cancels, with $x \ne 1$, giving the point $(1, 3)$ || Put $x = 1$ into the simplified form $x + 2$.
+~rule Hole in a graph | the factor is $x - 1$
+~check At $x = 1.01$ the function gives $3.01$, close to $3$.
 @@mcq 6 | First step
 Simplify $\dfrac{x^2 - 9}{x - 3}$, $x \ne 3$.
 * $x + 3$ :: $(x - 3)(x + 3) \div (x - 3)$.
-- $x - 3$ :: The other factor remains.
-- $x^2 - 3$ :: Terms were cancelled.
-- $x + 9$ :: The factors are $x \pm 3$.
+- $x - 3$ :: The other factor remains. ::: Kept the wrong factor. $x - 3$ cancels, and $x + 3$ remains.
+- $x^2 - 3$ :: Terms were cancelled. ::: Cancelled the $x$ in $x^2$ with the $x$ below, but they are terms.
+- $x + 9$ :: The factors are $x \pm 3$. ::: $9$ splits into $3 \times 3$, so the factors are $x - 3$ and $x + 3$.
+~plan The top is a difference of two squares.
 >> [[plot -4 6 -2 9 | grid | line 1,3 | open 3,6]] || The graph is the line y = x + 3 with the point at x = 3 missing.
->> $\dfrac{(x-3)(x+3)}{x-3}$ || Cancel.
+>> $\dfrac{(x - 3)(x + 3)}{x - 3}$ || Factor the top, then cancel $x - 3$.
+~rule Difference of squares | $b = 3$
+~check Any allowed value will do: at $x = 4$ the fraction is $7$, and so is $x + 3$.
 ?? simplify((x**2-9)/(x-3)-(x+3))==0
 @@mcq 8 | Key idea
 Which is the LCD of $\dfrac{1}{x^2 - 4}$ and $\dfrac{1}{x + 2}$?
 * $(x - 2)(x + 2)$ :: $x + 2$ is already a factor of $x^2 - 4$.
-- $(x + 2)^2(x - 2)$ :: A factor is repeated needlessly.
-- $x^2 + x - 2$ :: This is not a multiple.
-- $x + 2$ :: It does not contain $x - 2$.
->> $x^2 - 4 = (x-2)(x+2)$ || The first denominator already contains both.
+- $(x + 2)^2(x - 2)$ :: A factor is repeated needlessly. ::: A factor was repeated. The common denominator needs each factor only once.
+- $x^2 + x - 2$ :: This is not a multiple. ::: This expression does not factor to include $x - 2$, so neither denominator divides it properly.
+- $x + 2$ :: It does not contain $x - 2$. ::: It lacks the factor $x - 2$ that the first denominator needs.
+~plan Factor the first denominator. It may already contain the second.
+>> $x^2 - 4 = (x - 2)(x + 2)$ || Factor and compare with $x + 2$.
+~rule Difference of squares | $b = 2$
+~check $x + 2$ divides $(x - 2)(x + 2)$ exactly, leaving $x - 2$.
 @@mcq 10 | Common mistake
 How many solutions has $\dfrac{x}{x - 5} = \dfrac{5}{x - 5}$?
 * None :: $x = 5$ is excluded.
-- One, $x = 5$ :: That makes the denominator zero.
-- Two :: There is only one candidate.
-- Infinitely many :: The sides are equal only at the excluded value.
->> $x = 5$ is extraneous || No solution.
+- One, $x = 5$ :: That makes the denominator zero. ::: $x = 5$ makes both denominators zero.
+- Two :: There is only one candidate. ::: Cross multiplying gives only one value, $x = 5$, and it is rejected.
+- Infinitely many :: The sides are equal only at the excluded value. ::: The sides are equal only when $x = 5$, which is not allowed.
+~plan Solve as usual, then check the answer against the denominator.
+>> $x = 5$ is extraneous, so there is no solution || The tops give $x = 5$, which makes $x - 5 = 0$.
+~rule Excluded values
+~check For any allowed $x$, equal fractions with equal denominators need equal tops, $x = 5$.
 @@mcq 11 | Conclusion
 Which is the inverse of $y = \dfrac{4}{x - 1}$?
 * $y = \dfrac{4}{x} + 1$ :: $x(y - 1) = 4$.
-- $y = \dfrac{4}{x} - 1$ :: The sign is wrong.
-- $y = \dfrac{x - 1}{4}$ :: That is the reciprocal.
-- $y = \dfrac{4}{x + 1}$ :: The $1$ belongs outside.
+- $y = \dfrac{4}{x} - 1$ :: The sign is wrong. ::: Added where the $1$ should be subtracted, or the other way round: $x = \dfrac{4}{y - 1}$ gives $y = \dfrac4x + 1$.
+- $y = \dfrac{x - 1}{4}$ :: That is the reciprocal. ::: That is the fraction turned over, not the inverse function.
+- $y = \dfrac{4}{x + 1}$ :: The $1$ belongs outside. ::: The $1$ is added after dividing, not inside the denominator.
+~plan Swap $x$ and $y$, then get $y$ alone.
 >> [[plot -7 9 -6 8 | grid | rat 4,1,0 | fd 4/x+1 ; -7 -0.5 | fd 4/x+1 ; 0.5 9]] || The solid graph is the function and the dashed graph is its inverse.
->> $y - 1 = \dfrac{4}{x}$ || Solve for $y$.
+>> $y - 1 = \dfrac{4}{x}$, so $y = \dfrac4x + 1$ || From $x = \dfrac{4}{y - 1}$, multiply by $y - 1$, divide by $x$, then add $1$.
+~rule Inverse points
+~check The original sends $3$ to $2$, and $\dfrac42 + 1 = 3$ sends $2$ back.
 ?? simplify(4/(4/x+1-1)-x)==0
 @@frq 2 | On-level | A speed model
 The speed of an object is modelled by $s(t) = \dfrac{900}{t + 6}$ (cm/s), where $t \ge 0$ is the time in seconds.
 (a) [2] Find $s(0)$ and $s(12)$.
->> $s(0) = 150$ || Substitute $t = 0$. || A1
->> $s(12) = 50$ || Substitute $t = 12$. || A1
+~plan "Find $s(0)$" means put that time in place of $t$.
+>> $s(0) = \dfrac{900}{6} = 150$ || Substitute $t = 0$. || A1
+>> $s(12) = \dfrac{900}{18} = 50$ || Substitute $t = 12$. || A1
+~check A later time gives a smaller speed, as the denominator has grown.
+~skip rule: this is substitution into the model
 = $150$ and $50$
 ?? 900/6==150 and 900/18==50
 (b) [2] When is the speed $60$ cm/s?
->> $60(t + 6) = 900$ || Multiply by $t + 6$. || M1
->> $t = 9$ || Divide by $60$, then subtract $6$. || A1
+~plan Now the speed is known and the time is wanted, so set the model equal to $60$.
+>> $60(t + 6) = 900$ || Multiply both sides by $t + 6$. || M1
+~rule Cross multiplication | $\dfrac{60}{1} = \dfrac{900}{t + 6}$
+>> $t = 9$ || Divide both sides by $60$, then subtract $6$. || A1
 >> [[plot 0 30 0 180 | fn 900/(x+6) | pt 0,150 ne (0, 150) | pt 9,60 ne (9, 60) | pt 12,50 ne (12, 50) | xl time t (s) | yl speed (cm/s)]]
+~check Run it forwards: after $9$ seconds the model gives $\dfrac{900}{15} = 60$.
 = $t = 9$ s
 ?? 900/15==60
 (c) [2] State the domain and range in this context.
+~plan In context the time cannot be negative. See what that does to the speed.
 >> Domain $t \ge 0$ || Time starts at zero. || A1
->> Range $0 < s \le 150$ || The speed decreases from $150$ towards $0$. || A1
+>> Range $0 < s \le 150$ || The speed starts at $150$ and falls towards $0$ without reaching it. || A1
+~rule Reciprocal function | $a = 900$, $h = -6$, $k = 0$
+~check At $t = 894$ the speed is $1$ cm/s, small but not zero.
 = $t \ge 0$; $0 < s \le 150$
 ?? limit(900/(x+6),x,oo)==0
 @@frq 3,4 | On-level | Graph features
 $f(x) = \dfrac{x + 4}{x - 2}$
 (a) [2] Rewrite as $k + \dfrac{a}{x - h}$.
+~plan Write the top using $x - 2$, so that it splits neatly.
 >> $x + 4 = (x - 2) + 6$ || Match the denominator. || M1
->> $f(x) = 1 + \dfrac{6}{x - 2}$ || Split. || A1
+>> $f(x) = 1 + \dfrac{6}{x - 2}$ || Split into two fractions and simplify. || A1
+~rule Splitting a fraction
+~check The two forms agree at $x = 3$, where each equals $7$.
 = $1 + \dfrac{6}{x-2}$
 ?? simplify((x+4)/(x-2)-1-6/(x-2))==0
 (b) [3] Sketch the graph with asymptotes and intercepts.
 
 [[plot -8 10 -8 10 | grid]]
->> Asymptotes $x = 2$, $y = 1$ || From the rewritten form. || M1
->> Intercepts $(-4, 0)$ and $(0, -2)$ || Numerator zero; $x = 0$. || A1
+~plan The form from part (a) gives the asymptotes. The original form gives the intercepts quickly.
+>> Asymptotes $x = 2$ and $y = 1$ || Read them from the rewritten form. || M1
+~rule Reciprocal function | $a = 6$, $h = 2$, $k = 1$
+>> Intercepts $(-4, 0)$ and $(0, -2)$ || Set the top to zero, then set $x = 0$. || A1
+~rule Zero of a fraction
 >> [[plot -8 10 -8 10 | grid | rat 6,2,1 | pt -4,0 sw (−4, 0) | pt 0,-2 w (0, −2)]] || Draw both branches. || A1
+~check The numerator $6$ is positive, so the branches are upper right and lower left.
 = Branches about $x = 2$, $y = 1$
 ?? (0+4)/(0-2)==-2
 @@frq 6,7 | On-level | Divide
 (a) [4] Simplify $\dfrac{5x^2 + 20x}{x^2 + 2x - 8} \div \dfrac{x}{x^2 - 4}$.
->> $\dfrac{5x(x + 4)}{(x + 4)(x - 2)} \cdot \dfrac{(x - 2)(x + 2)}{x}$ || Factor and flip. || M1M1
->> $5(x + 2)$ || Cancel common factors. || A1
->> $x \ne 0, -4, \pm2$ || Include the divisor's zeros. || A1
+~plan Change the division into multiplication, factor every part, then cancel.
+>> $\dfrac{5x(x + 4)}{(x + 4)(x - 2)} \cdot \dfrac{(x - 2)(x + 2)}{x}$ || Factor, and flip the divisor. || M1M1
+~rule Dividing fractions
+~rule Difference of squares | $b = 2$
+~rule Factoring a trinomial | $p = 4$, $q = -2$
+>> $5(x + 2)$ || Cancel the common factors. || A1
+~rule Cancelling a common factor | the factors are $x$, $x + 4$ and $x - 2$
+>> $x \ne 0, -4, \pm2$ || Include the zeros of the divisor's numerator. || A1
+~check A spot check at $x = 1$ gives $15$ from the division and from $5(x + 2)$.
 = $5x + 10$, $x \ne 0, -4, \pm2$
 ?? simplify((5*x**2+20*x)/(x**2+2*x-8)/(x/(x**2-4))-5*x-10)==0
 @@frq 8 | On-level | Add
 (a) [4] Simplify $\dfrac{5}{x - 6} + \dfrac{2}{x + 3}$.
+~plan No factor is shared, so the common denominator is the product of the two.
 >> LCD $(x - 6)(x + 3)$ || Choose the common denominator. || M1
->> $\dfrac{5(x + 3) + 2(x - 6)}{(x - 6)(x + 3)}$ || Build and add. || M1
->> $\dfrac{7x + 3}{(x - 6)(x + 3)}$ || Collect the terms in the top. || A1
->> $x \ne 6, -3$ || Zero denominators. || A1
+>> $\dfrac{5(x + 3) + 2(x - 6)}{(x - 6)(x + 3)}$ || Multiply each top by the missing factor, then add. || M1
+~rule Adding fractions
+>> $\dfrac{7x + 3}{(x - 6)(x + 3)}$ || Expand and collect the terms on top. || A1
+~rule Distributive property
+>> $x \ne 6, -3$ || Use the values that make a denominator zero. || A1
+~check Setting $x = 0$ turns the sum into $-\dfrac56 + \dfrac23$, which is $-\dfrac16$, as the answer says.
 = $\dfrac{7x+3}{(x-6)(x+3)}$, $x \ne 6, -3$
 ?? simplify(5/(x-6)+2/(x+3)-(7*x+3)/((x-6)*(x+3)))==0
 @@frq 9 | On-level | Complex fraction
 (a) [4] Simplify $\dfrac{1 - \frac{4}{x^2}}{1 + \frac{2}{x}}$.
->> Multiply top and bottom by $x^2$ || Clear the fractions. || M1
->> $\dfrac{x^2 - 4}{x^2 + 2x}$ || Distribute. || A1
->> $\dfrac{(x - 2)(x + 2)}{x(x + 2)} = \dfrac{x - 2}{x}$ || Factor and cancel. || A1
->> $x \ne 0, -2$ || Original restrictions. || A1
+~plan One multiplication by $x^2$ clears both small fractions.
+>> Multiply top and bottom by $x^2$ || Use the LCD of the small fractions. || M1
+>> $\dfrac{x^2 - 4}{x^2 + 2x}$ || Distribute the $x^2$. || A1
+~rule Distributive property | $a = x^2$
+>> $\dfrac{(x - 2)(x + 2)}{x(x + 2)} = \dfrac{x - 2}{x}$ || Factor and cancel $x + 2$. || A1
+~rule Difference of squares | $b = 2$
+~rule Cancelling a common factor | $c = x + 2$
+>> $x \ne 0, -2$ || Keep the original restrictions. || A1
+~check At $x = 2$ both forms give $0$.
 = $\dfrac{x-2}{x}$, $x \ne 0, -2$
 ?? simplify((1-4/x**2)/(1+2/x)-(x-2)/x)==0
 @@frq 10 | On-level | Solve
 (a) [5] Solve $\dfrac{5}{x - 2} - \dfrac{1}{x + 4} = \dfrac{2x + 30}{x^2 + 2x - 8}$.
->> $x^2 + 2x - 8 = (x - 2)(x + 4)$, $x \ne 2, -4$ || Factor and note restrictions. || A1
->> $5(x + 4) - (x - 2) = 2x + 30$ || Multiply by the LCD. || M1
->> $4x + 22 = 2x + 30$ || Combine the like terms. || A1
+~plan Factor the right-hand denominator: it is the product of the two on the left.
+>> $x^2 + 2x - 8 = (x - 2)(x + 4)$, $x \ne 2, -4$ || Factor and note the restrictions. || A1
+~rule Factoring a trinomial | $p = -2$, $q = 4$
+>> $5(x + 4) - (x - 2) = 2x + 30$ || Multiply every term by the LCD. || M1
+~rule Cancelling a common factor
+>> $4x + 22 = 2x + 30$ || Expand and combine like terms. || A1
+~rule Distributive property | $a = 5$ and $a = -1$
 >> $x = 4$ || Subtract $2x$ and $22$, then halve. || A1
->> It is not an excluded value || Check. || R1
+>> It is not an excluded value, so it stands || Compare with $2$ and $-4$. || R1
+~check Put $4$ back: the left side is $\dfrac52 - \dfrac18$ and the right is $\dfrac{38}{16}$, both $\dfrac{19}{8}$.
 = $x = 4$
 ?? solve(5/(x-2)-1/(x+4)-(2*x+30)/(x**2+2*x-8),x)==[4]
 @@frq 3,10,11 | Multistage | Light from a lamp
 $I(d) = \dfrac{480}{d + 6}$ models the brightness of a lamp, in lux, at $d$ meters.
 (a) [2] Find $I(4)$.
+~plan Put the distance in place of $d$.
 >> $I(4) = \dfrac{480}{10}$ || Substitute $d = 4$. || M1
 >> $48$ lux || Work out $480 \div 10$. || A1
+~check The product of brightness and $d + 6$ should be the constant: $48 \times 10 = 480$.
+~skip rule: this is substitution into the model
 = $48$ lux
 ?? 480/10==48
 (b) [3] At what distance is $I = 20$?
->> $20(d + 6) = 480$ || Cross multiply. || M1
->> $d + 6 = 24$ || Divide by $20$. || A1
+~plan The brightness is given and the distance is wanted, so solve the model for $d$.
+>> $20(d + 6) = 480$ || Multiply both sides by $d + 6$. || M1
+~rule Cross multiplication | $\dfrac{20}{1} = \dfrac{480}{d + 6}$
+>> $d + 6 = 24$ || Divide both sides by $20$. || A1
 >> $d = 18$ meters || Subtract $6$. || A1
 >> [[plot 0 45 0 100 | fn 480/(x+6) | pt 4,48 ne (4, 48) | pt 18,20 ne (18, 20) | xl distance d (m) | yl brightness (lux)]]
+~check $\dfrac{480}{24} = 20$, and $18$ m is farther than $4$ m, so the light is dimmer.
 = $18$ meters
 ?? 480/24==20
 (c) [2] Interpret the horizontal asymptote.
->> $I = 0$ || The fraction approaches zero. || A1
->> The brightness falls towards $0$ lux but never reaches it || In the model. || R1
+~plan A horizontal asymptote shows what happens far from the lamp.
+>> $I = 0$ || The fraction approaches zero as $d$ grows. || A1
+~rule Reciprocal function | $a = 480$, $h = -6$, $k = 0$
+>> The brightness falls towards $0$ lux but never reaches it || Say it in terms of the lamp. || R1
+~check $I(474) = 1$ lux: faint, but still above zero.
 = Approaches $0$ lux
 ?? limit(480/(x+6),x,oo)==0
 (d) [2] Find $I^{-1}(x)$ and say what it gives.
->> $d = \dfrac{480}{I} - 6$ || Solve for $d$. || M1
->> It gives the distance at which the brightness is $I$ || The inverse reverses the model. || R1
+~plan An inverse reverses the roles: brightness goes in and distance comes out.
+>> $I = \dfrac{480}{d + 6}$ gives $d = \dfrac{480}{I} - 6$ || Multiply by $d + 6$, divide by $I$, then subtract $6$. || M1
+~rule Inverse points
+>> It gives the distance at which the brightness is $I$ || Read what goes in and what comes out. || R1
+~check $\dfrac{480}{48} - 6 = 4$, which reverses part (a).
 = $I^{-1}(x) = \dfrac{480}{x} - 6$
 ?? 480/(480/x-6+6)==x

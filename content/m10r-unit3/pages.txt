@@ -3,63 +3,90 @@ Tell direct variation from inverse variation using equations, tables and graphs.
 @@mcq Key idea
 Which equation shows inverse variation?
 * $y = \dfrac{6}{x}$ :: The product $xy$ is constant.
-- $y = 6x$ :: This is direct variation.
-- $y = x + 6$ :: This is neither.
-- $y = \dfrac{x}{6}$ :: This is direct variation with $k = \tfrac16$.
+- $y = 6x$ :: This is direct variation. ::: This is direct variation: $y$ is $x$ times a constant.
+- $y = x + 6$ :: This is neither. ::: Added a constant. Neither the product nor the quotient of $x$ and $y$ stays fixed.
+- $y = \dfrac{x}{6}$ :: This is direct variation with $k = \tfrac16$. ::: Saw a fraction and called it inverse. Here $x$ is on top, so $y = \dfrac16 x$ is direct.
+~plan Inverse variation keeps the product $xy$ fixed. Test which equation does that.
 >> [[plot 0 13 0 13 | fn 6/x ; 0.4 13 | fd x]] || The solid curve is y = 6/x. The dashed line shows direct variation.
->> $xy = 6$ || A constant product means inverse variation.
+>> $xy = 6$ || Multiply both sides of $y = \dfrac6x$ by $x$.
+~rule Inverse variation | $k = 6$
+~check At $x = 2$, $y = 3$, and at $x = 3$, $y = 2$: one goes up as the other comes down.
 @@mcq Common mistake
 A table has $(2, 12)$, $(3, 8)$, $(4, 6)$. What kind of variation is this?
 * Inverse :: Each product is $24$.
-- Direct :: The ratio $\tfrac yx$ changes.
-- Neither :: The products are equal.
-- Both :: A function cannot vary both ways here.
+- Direct :: The ratio $\tfrac yx$ changes. ::: Direct variation needs $\dfrac yx$ to stay fixed, but it goes $6$, $\tfrac83$, $\tfrac32$.
+- Neither :: The products are equal. ::: Judged by the differences in $y$. Variation is tested with products and quotients.
+- Both :: A function cannot vary both ways here. ::: A function can follow only one of the two here: the products match and the quotients do not.
+~plan A table shows its type through products or quotients. Try the products first.
 >> [[plot 0 10 0 14 | fd 24/x ; 1.6 10 | dots 2,12 3,8 4,6]] || The points lie on y = 24/x.
->> $2 \cdot 12 = 3 \cdot 8 = 4 \cdot 6 = 24$ || Test the products.
+>> $2 \cdot 12 = 3 \cdot 8 = 4 \cdot 6 = 24$ || Multiply each pair.
+~rule Inverse variation | $k = 24$
+~check As $x$ doubles from $2$ to $4$, $y$ halves from $12$ to $6$.
 ?? 2*12==3*8==4*6
 @@mcq Conclusion
 What shape is the graph of direct variation?
 * A straight line through the origin :: $y = kx$.
-- A curve with two branches :: That is inverse variation.
-- A parabola :: That is quadratic.
-- A line not through the origin :: Then $y = 0$ would not give $x = 0$.
+- A curve with two branches :: That is inverse variation. ::: That is inverse variation, which never passes through the origin.
+- A parabola :: That is quadratic. ::: A parabola comes from $x^2$, and direct variation has $x$ only to the first power.
+- A line not through the origin :: Then $y = 0$ would not give $x = 0$. ::: A line that misses the origin has a constant added, so $\dfrac yx$ is not fixed.
+~plan Start from the equation of direct variation and ask what it looks like at $x = 0$.
 >> [[plot 0 6 0 14 | fn 2x | pt 0,0 ne]] || An example, y = 2x.
->> $y = kx$ gives $(0, 0)$ || A line through the origin.
+>> $y = kx$ gives $(0, 0)$ || Let $k$ be the constant, and substitute $x = 0$.
+~rule Direct variation
+~check For $y = 2x$, the points $(1, 2)$ and $(2, 4)$ line up with the origin.
 @@frq Basic | Classify
 Say whether each shows direct variation, inverse variation or neither.
 (a) [1] $xy = 10$
->> Inverse || The product is constant. || A1
+~plan Look at what stays fixed: the product, the quotient or neither.
+>> Inverse || The product $xy$ is given as a constant. || A1
+~rule Inverse variation | $k = 10$
+~check $x = 2$ gives $y = 5$ and $x = 5$ gives $y = 2$, so $y$ falls as $x$ grows.
 = Inverse
 ?? True
 (b) [1] $y = 4x$
+~plan Compare $y = 4x$ with the two variation equations.
 >> Direct || It has the form $y = kx$. || A1
+~rule Direct variation | $k = 4$
+~check Doubling $x$ from $1$ to $2$ doubles $y$ from $4$ to $8$.
 = Direct
 ?? True
 (c) [1] $y = 3x + 2$
->> Neither || The line does not pass through the origin. || A1
+~plan The extra $2$ is the clue. Test whether the quotient or the product stays fixed.
+>> Neither || The line $y = 3x + 2$ does not pass through the origin, and $xy$ changes too. || A1
 >> [[plot -3 4 -3 10 | grid | line 3,2 | pt 0,2 e (0, 2)]] || The line does not pass through the origin.
+~check At $x = 1$ and $x = 2$, $\dfrac yx$ is $5$ and then $4$, so it is not constant.
+~skip rule: neither variation rule applies
 = Neither
 ?? 3*0+2!=0
 @@frq On-level | From a table
 | $x$ ¦ $1$ ¦ $2$ ¦ $4$ ¦ $5$ |
 | $y$ ¦ $20$ ¦ $10$ ¦ $5$ ¦ $4$ |
 (a) [2] Decide the type of variation and justify it.
->> $1 \cdot 20 = 2 \cdot 10 = 4 \cdot 5 = 5 \cdot 4 = 20$ || Work out each product. || M1
->> Inverse variation || The product $xy$ is constant. || R1
+~plan Test both kinds: products for inverse, quotients for direct.
+>> $1 \cdot 20 = 2 \cdot 10 = 4 \cdot 5 = 5 \cdot 4 = 20$ || Multiply each column. || M1
+~rule Inverse variation | $k = 20$
+>> Inverse variation || The product $xy$ is the same in every column. || R1
+~check The quotients $\dfrac yx$ are $20$, $5$, $\tfrac54$ and $\tfrac45$, so it is not direct.
 = Inverse variation, $xy = 20$
 ?? 1*20==2*10==4*5==5*4
 (b) [2] Find $y$ when $x = 8$.
->> $y = \dfrac{20}{8}$ || Use $y = \tfrac{20}{x}$. || M1
->> $y = \dfrac52$ || Simplify the fraction. || A1
+~plan Part (a) gave the constant, so the table's rule is $y = \dfrac{20}{x}$.
+>> $y = \dfrac{20}{8}$ || Substitute $x = 8$. || M1
+~rule Inverse variation | $k = 20$
+>> $y = \dfrac52$ || Divide top and bottom by $4$. || A1
 >> [[plot 0 10 0 22 | fd 20/x ; 0.9 10 | dots 1,20 2,10 4,5 5,4 | pt 8,2.5 ne (8, 2.5)]]
+~check $8 \times \dfrac52 = 20$, the same product as in the table.
 = $\dfrac52$
 ?? R(20,8)==R(5,2)
 @@frq Advanced | Constant rates
 (a) [3] A job takes $6$ workers $10$ days. Assume workers and days vary inversely. How many days for $15$ workers?
->> $k = 6 \times 10 = 60$ worker-days || The product is constant. || M1
->> $d = \dfrac{60}{15}$ || Divide by the new number of workers. || M1
+~plan More workers means fewer days, and the product of the two stays fixed. It counts the whole job.
+>> [[plot 0 20 0 16 | fn 60/x ; 3.7 20 | pt 6,10 ne (6, 10) | pt 15,4 ne (15, 4) | tag 9,9 ne d = k/w | xl workers w | yl days d]] || Let $w$ be the number of workers, $d$ the number of days and $k$ the size of the job in worker-days.
+>> $k = 6 \times 10 = 60$ worker-days || Multiply the workers by the days. || M1
+~rule Inverse variation | $x$ is $w$ and $y$ is $d$
+>> $d = \dfrac{60}{15}$ || Divide the job by the new number of workers. || M1
 >> $4$ days || State the answer. || A1
->> [[plot 0 20 0 16 | fn 60/x ; 3.7 20 | pt 6,10 ne (6, 10) | pt 15,4 ne (15, 4) | xl workers | yl days]]
+~check $15$ workers is $2.5$ times $6$, and $10 \div 2.5 = 4$.
 = $4$ days
 ?? 60/15==4
 
@@ -68,62 +95,89 @@ Find the constant and use the equation to predict.
 @@mcq First step
 $y$ varies inversely with $x$ and $y = 9$ when $x = 4$. What is $k$?
 * $36$ :: $k = xy$.
-- $\dfrac{9}{4}$ :: That is for direct variation.
-- $13$ :: Adding is not used.
-- $\dfrac49$ :: This is a quotient, not a product.
->> $k = 4 \times 9 = 36$ || Multiply the pair.
+- $\dfrac{9}{4}$ :: That is for direct variation. ::: That is $\dfrac yx$, the constant for direct variation.
+- $13$ :: Adding is not used. ::: Added the pair. A constant of variation is a product or a quotient.
+- $\dfrac49$ :: This is a quotient, not a product. ::: Divided $x$ by $y$. For inverse variation multiply them.
+~plan "Varies inversely" says the product is fixed, so one pair is enough to find it.
+>> $k = 4 \times 9 = 36$ || Let $k$ be the constant, and multiply the pair.
+~rule Inverse variation | $x = 4$, $y = 9$
+~check Back in $y = \dfrac{36}{x}$, $x = 4$ gives $y = 9$.
 @@mcq Common mistake
 $x$ varies directly with $y$ and $y = 45$ when $x = 9$. Which equation is right?
 * $y = 5x$ :: $45 = 5 \times 9$.
-- $y = \dfrac{405}{x}$ :: That is inverse variation.
-- $y = x + 36$ :: A sum is not variation.
-- $y = \dfrac{x}{5}$ :: This gives $\tfrac95$ at $x = 9$.
->> $\dfrac yx = 5$ || The ratio is constant.
+- $y = \dfrac{405}{x}$ :: That is inverse variation. ::: This is inverse variation, where the product is fixed instead of the quotient.
+- $y = x + 36$ :: A sum is not variation. ::: Fitted the pair by adding $36$. Variation never adds a constant.
+- $y = \dfrac{x}{5}$ :: This gives $\tfrac95$ at $x = 9$. ::: Turned the quotient over. $\dfrac yx = \dfrac{45}{9} = 5$.
+~plan "Varies directly" fixes the quotient $\dfrac yx$. Find it from the given pair.
+>> $\dfrac yx = \dfrac{45}{9} = 5$, so $y = 5x$ || Divide $y$ by $x$, then multiply up.
+~rule Direct variation | $x = 9$, $y = 45$
+~check $5 \times 9 = 45$, which matches the given pair.
 @@mcq Conclusion
 If $y$ varies inversely with $x$ and $x$ is doubled, what happens to $y$?
 * It is halved :: The product stays fixed.
-- It is doubled :: That is direct variation.
-- It decreases by $2$ :: The change is a factor, not a difference.
-- It stays the same :: Then the product would double.
->> [[plot 0 12 0 14 | fn 24/x ; 1.7 12 | guide 3,0 3,8 | guide 6,0 6,4 | pt 3,8 ne (3, 8) | pt 6,4 ne (6, 4)]] || An example, y = 24/x: x doubles from 3 to 6, and y halves from 8 to 4.
->> $y_2 = \dfrac{k}{2x} = \dfrac12 y_1$ || Substitute $2x$.
+- It is doubled :: That is direct variation. ::: Doubling $y$ too is what happens in direct variation.
+- It decreases by $2$ :: The change is a factor, not a difference. ::: Subtracted. The change is a factor of $\tfrac12$, not a fixed amount.
+- It stays the same :: Then the product would double. ::: If $y$ stayed the same, the product $xy$ would double instead of staying fixed.
+~plan Write $y$ before and after the change, using the same constant.
+>> [[plot 0 12 0 14 | fn 24/x ; 1.7 12 | guide 3,0 3,8 | guide 6,0 6,4 | pt 3,8 ne (3, 8) | pt 6,4 ne (6, 4) | tag 7,9 ne y = k/x, k = 24]] || An example with $k = 24$: $x$ doubles from $3$ to $6$, and $y$ halves from $8$ to $4$.
+>> $y_2 = \dfrac{k}{2x} = \dfrac12 y_1$ || Let $k$ be the constant, $y_1 = \dfrac kx$ the old value and $y_2$ the new one. Replace $x$ with $2x$.
+~rule Inverse variation
+~check With $y = \dfrac{24}{x}$, going from $x = 3$ to $x = 6$ takes $y$ from $8$ to $4$.
 @@frq Basic | Find and use
 $y$ varies inversely with $x$, and $y = 7$ when $x = 8$.
 (a) [2] Write an equation.
->> $k = 8 \times 7 = 56$ || Multiply $x$ and $y$. || M1
->> $y = \dfrac{56}{x}$ || Write the model. || A1
+~plan Inverse variation means a fixed product. Use the given pair to find it.
+>> $k = 8 \times 7 = 56$ || Let $k$ be the constant, and multiply $x$ and $y$. || M1
+~rule Inverse variation | $x = 8$, $y = 7$
+>> $y = \dfrac{56}{x}$ || Write the model with $56$ in place of $k$. || A1
+~check The equation returns the given pair: $\dfrac{56}{8} = 7$.
 = $y = \dfrac{56}{x}$
 ?? 56/8==7
 (b) [2] Find $y$ when $x = 14$.
+~plan The model is known now, so substitute the new $x$.
 >> $y = \dfrac{56}{14}$ || Substitute $x = 14$ into the model. || M1
 >> $y = 4$ || Work out $56 \div 14$. || A1
 >> [[plot 0 20 0 20 | fn 56/x ; 2.7 20 | pt 8,7 ne (8, 7) | pt 14,4 ne (14, 4)]]
+~check The product is still fixed: $14 \times 4 = 56$.
+~skip rule: this substitutes into the model
 = $4$
 ?? 56/14==4
 @@frq On-level | Direct variation
 $x$ varies directly with $y$, and $y = 52$ when $x = 4$.
 (a) [2] Write an equation and find $y$ when $x = 30$.
->> $y = 13x$ || $k = 52 \div 4 = 13$. || M1
->> $y = 390$ || Replace $x$ with $30$. || A1
+~plan "Directly" means a fixed multiple. Find the multiple from the pair $x = 4$, $y = 52$.
+>> $y = 13x$ || Find the constant: $52 \div 4 = 13$. || M1
+~rule Direct variation | $x = 4$, $y = 52$, so $k = 13$
+>> $y = 13 \times 30 = 390$ || Replace $x$ with $30$. || A1
+~check $x = 30$ is $7.5$ times $4$, and $7.5 \times 52 = 390$.
 = $y = 13x$; $y = 390$
 ?? 13*30==390
 (b) [1] Describe the graph.
->> A straight line through the origin with slope $13$ || Direct variation. || A1
+~plan Read the shape and the steepness from the form $y = kx$.
+>> A straight line through the origin with slope $13$ || Every direct variation is a line through $(0, 0)$, with slope $k$. || A1
+~rule Direct variation | $k = 13$
 >> [[plot 0 10 0 130 | fn 13x | pt 4,52 nw (4, 52)]]
+~check The points $(0, 0)$ and $(4, 52)$ give slope $\dfrac{52}{4} = 13$.
 = Line through $(0,0)$, slope $13$
 ?? 13*0==0
 @@frq Advanced | Gas law
 The volume $V$ of a gas varies inversely with pressure $P$. When $P = 120$ kPa, $V = 3$ L.
 (a) [3] Find $P$ when $V = 4.5$ L.
->> $k = 120 \times 3 = 360$ || Find the constant. || M1
->> $360 = P \times 4.5$ || Use $PV = k$. || M1
->> $P = 80$ kPa || Divide by $4.5$. || A1
->> [[plot 0 10 0 250 | fn 360/x ; 1.4 10 | pt 3,120 ne (3, 120) | pt 4.5,80 ne (4.5, 80) | xl volume V (L) | yl pressure P (kPa)]]
+~plan "Varies inversely" means $PV$ stays fixed. Find that number, then use it with the new volume.
+>> [[plot 0 10 0 250 | fn 360/x ; 1.4 10 | pt 3,120 ne (3, 120) | pt 4.5,80 ne (4.5, 80) | tag 6,100 ne PV = k | xl volume V (L) | yl pressure P (kPa)]] || Let $k$ be the constant product of pressure and volume.
+>> $k = 120 \times 3 = 360$ || Find the constant from the first pair. || M1
+~rule Inverse variation | $x$ is $V$ and $y$ is $P$
+>> $360 = P \times 4.5$ || Put the new volume into $PV = k$. || M1
+>> $P = 80$ kPa || Divide both sides by $4.5$. || A1
+~check The volume went up, so the pressure must come down: $80 < 120$.
 = $80$ kPa
 ?? 360/4.5==80
 (b) [2] What happens to $P$ if $V$ is tripled?
+~plan No numbers are needed. Replace $V$ by $3V$ and compare.
 >> $P = \dfrac{k}{3V}$ || Replace $V$ with $3V$. || M1
->> $P$ is divided by $3$ || The product is fixed. || A1
+~rule Inverse variation
+>> $P$ is divided by $3$ || $\dfrac{k}{3V}$ is one third of $\dfrac kV$. || A1
+~check From $V = 1$ to $V = 3$, $P$ goes from $360$ to $120$, one third as much.
 = $P$ becomes one third
 ?? R(1,3)*3==1
 
@@ -132,62 +186,86 @@ Graph $y = \dfrac{a}{x - h} + k$ and name its asymptotes, domain and range.
 @@mcq Key idea
 What is the vertical asymptote of $y = \dfrac{7}{x + 5} - 2$?
 * $x = -5$ :: The denominator is zero there.
-- $x = 5$ :: $x + 5 = 0$ gives $-5$.
-- $y = -2$ :: This is the horizontal one.
-- $x = 7$ :: The numerator does not set the asymptote.
+- $x = 5$ :: $x + 5 = 0$ gives $-5$. ::: Took the sign inside at face value. $x + 5 = 0$ gives $x = -5$.
+- $y = -2$ :: This is the horizontal one. ::: $y = -2$ is the horizontal asymptote.
+- $x = 7$ :: The numerator does not set the asymptote. ::: The numerator stretches the graph. It does not move the asymptotes.
+~plan A vertical asymptote sits where the denominator is zero.
 >> [[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag -5,5 w x = −5]]
->> $x + 5 = 0$ || Set the denominator to zero.
+>> $x + 5 = 0$, so $x = -5$ || Set the denominator equal to zero.
+~rule Reciprocal function | $a = 7$, $h = -5$, $k = -2$
+~check At $x = -4.99$ the fraction is $700$, so the graph shoots up near $x = -5$.
 @@mcq Common mistake
 What is the horizontal asymptote of $y = \dfrac{7}{x + 5} - 2$?
 * $y = -2$ :: The fraction approaches $0$.
-- $y = 7$ :: The numerator is not the value approached.
-- $y = 0$ :: The $-2$ shifts the graph down.
-- $y = -5$ :: This comes from the denominator.
+- $y = 7$ :: The numerator is not the value approached. ::: The numerator stretches the graph. The level it approaches comes from the constant added.
+- $y = 0$ :: The $-2$ shifts the graph down. ::: Forgot the $-2$. The fraction tends to $0$, and then $2$ is subtracted.
+- $y = -5$ :: This comes from the denominator. ::: $-5$ is where the denominator is zero, which gives the vertical asymptote.
+~plan A horizontal asymptote is the value $y$ approaches when $x$ is very large.
 >> [[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag 3,-2 s y = −2]]
->> $\dfrac{7}{x+5} \to 0$ so $y \to -2$ || As $x$ grows.
+>> $\dfrac{7}{x + 5} \to 0$, so $y \to -2$ || Let $x$ grow and see what is left.
+~rule Reciprocal function | $h = -5$, $k = -2$
+~check At $x = 995$, $y = \dfrac{7}{1000} - 2 = -1.993$, very close to $-2$.
 @@mcq Conclusion
 In $y = \dfrac{-2}{x}$, which quadrants hold the graph?
 * II and IV :: $x$ and $y$ have opposite signs.
-- I and III :: That needs a positive numerator.
-- I and II :: A reciprocal graph is not in only upper quadrants.
-- III and IV :: It is in II for negative $x$.
+- I and III :: That needs a positive numerator. ::: Quadrants I and III need a positive numerator.
+- I and II :: A reciprocal graph is not in only upper quadrants. ::: A reciprocal graph has one branch for positive $x$ and one for negative $x$, on opposite sides.
+- III and IV :: It is in II for negative $x$. ::: For negative $x$ the value $\dfrac{-2}{x}$ is positive, which is quadrant II, not III.
+~plan The sign of $y$ follows from the sign of $x$. Check one positive and one negative $x$.
 >> [[plot -6 6 -4.5 4.5 | grid | rat -2,0,0]] || The graph of y = −2/x.
->> $x > 0$ gives $y < 0$ || Opposite signs.
+>> $x > 0$ gives $y < 0$, and $x < 0$ gives $y > 0$ || Divide $-2$ by a positive and by a negative number.
+~check The points $(1, -2)$ and $(-1, 2)$ are in quadrants IV and II.
+~skip rule: this uses only the signs in a quotient
 @@frq Basic | Read the form
 $f(x) = \dfrac{3}{x - 1} - 2$
 (a) [2] State the asymptotes.
->> $x = 1$ || Zero denominator. || A1
->> $y = -2$ || The constant added. || A1
+~plan The function is already in transformed form, so both asymptotes can be read from it.
+>> $x = 1$ || Set the denominator equal to zero. || A1
+~rule Reciprocal function | $a = 3$, $h = 1$, $k = -2$
+>> $y = -2$ || Read the constant added to the fraction. || A1
+~check $f(1001) = -1.997$, close to $-2$.
 = $x = 1$, $y = -2$
 ?? limit(3/(x-1)-2,x,oo)==-2
 (b) [2] State the domain and range.
->> Domain: all real $x \ne 1$ || The function is undefined at $1$. || A1
->> Range: all real $y \ne -2$ || The fraction is never $0$. || A1
+~plan The domain and range miss exactly the two asymptote values.
+>> Domain: all real $x \ne 1$ || The denominator is zero at $x = 1$. || A1
+~rule Excluded values
+>> Range: all real $y \ne -2$ || The fraction is never zero, so $y$ is never $-2$. || A1
 >> [[plot -6 8 -8 5 | grid | rat 3,1,-2 | tag 1,-7 e x = 1 | tag 6,-2 s y = −2]]
+~check Making $f(x)$ equal to $-2$ would need the fraction to vanish, and a fraction with $3$ on top never does.
 = $x \ne 1$; $y \ne -2$
 ?? solve(3/(x-1)-2+2,x)==[]
 @@frq On-level | Sketch
 $g(x) = \dfrac{-4}{x - 1} + 2$
 (a) [2] Find the intercepts.
+~plan Each intercept has one coordinate equal to zero.
 >> $g(0) = \dfrac{-4}{-1} + 2 = 6$ || Set $x = 0$. || A1
->> $\dfrac{-4}{x - 1} = -2$ gives $x = 3$ || Set $g(x) = 0$. || A1
+>> $\dfrac{-4}{x - 1} = -2$, so $x = 3$ || Set $g(x) = 0$, move the $2$ across and solve. || A1
+~check Put the second intercept back: $g(3) = \dfrac{-4}{2} + 2 = 0$.
+~skip rule: an intercept just sets one coordinate to zero
 = $(0, 6)$ and $(3, 0)$
 ?? R(-4,-1)+2==6 and solve(-4/(x-1)+2,x)==[3]
 (b) [3] Sketch the graph, showing asymptotes and intercepts.
 
 [[plot -6 8 -6 10 | grid]]
+~plan Draw the asymptotes first. The sign of the numerator then says which corners the branches use.
 >> Asymptotes $x = 1$ and $y = 2$ || Draw them dashed. || M1
->> Negative numerator, so branches are upper left and lower right || Use the sign of $a$. || R1
->> [[plot -6 8 -6 10 | grid | rat -4,1,2 | pt 0,6 w (0, 6) | pt 3,0 se (3, 0) | tag 1,9 e x = 1 | tag -5,2 s y = 2]] || Draw both branches. || A1
+~rule Reciprocal function | $a = -4$, $h = 1$, $k = 2$
+>> Negative numerator, so the branches are upper left and lower right || Use the sign of the numerator. || R1
+>> [[plot -6 8 -6 10 | grid | rat -4,1,2 | pt 0,6 w (0, 6) | pt 3,0 se (3, 0) | tag 1,9 e x = 1 | tag -5,2 s y = 2]] || Draw both branches through the intercepts. || A1
+~check One more point: $g(2) = -2$, which is on the lower right branch.
 = Branches about $x = 1$, $y = 2$ through $(0, 6)$, $(3, 0)$
 ?? limit(-4/(x-1)+2,x,oo)==2
 @@frq Advanced | Describe
 (a) [4] Describe the transformations that take $y = \dfrac1x$ to $g(x) = \dfrac{-5}{x + 2} - 3$.
+~plan Match $g$ with $\dfrac{a}{x - h} + k$ and read one change from each number.
 >> Reflection in the $x$-axis || The numerator is negative. || A1
->> Vertical stretch by factor $5$ || $|a| = 5$. || A1
->> Shift $2$ left || $x + 2$. || A1
->> Shift $3$ down || $k = -3$. || A1
+~rule Transformations | $a = -5$, $b = 1$, $h = -2$, $k = -3$
+>> Vertical stretch by factor $5$ || Take the size of the numerator. || A1
+>> Shift $2$ left || The denominator is $x + 2$. || A1
+>> Shift $3$ down || The constant is $-3$. || A1
 >> [[plot -11 7 -11 7 | grid | rat -5,-2,-3 | tag -2,-8 w x = −2 | tag 5,-3 n y = −3]]
+~check The point $(1, 1)$ on $y = \dfrac1x$ goes to $(-1, -8)$, and $g(-1) = -8$.
 = Reflect, stretch by $5$, $2$ left, $3$ down
 ?? R(-5,2)-3==R(-11,2)
 
@@ -196,63 +274,89 @@ Divide $\dfrac{ax + b}{cx + d}$ to find the transformed reciprocal form.
 @@mcq First step
 How do you rewrite $\dfrac{2x + 5}{x + 1}$?
 * Write $2x + 5 = 2(x + 1) + 3$ :: This gives $2 + \tfrac{3}{x+1}$.
-- Cancel the $x$ :: $x$ is not a factor.
-- Cancel $5$ and $1$ :: Terms are not factors.
-- Multiply by $x$ :: That changes the function.
+- Cancel the $x$ :: $x$ is not a factor. ::: $x$ is a term, not a factor of the whole top and bottom, so it cannot cancel.
+- Cancel $5$ and $1$ :: Terms are not factors. ::: Cancelled numbers that are added. Only factors cancel.
+- Multiply by $x$ :: That changes the function. ::: Multiplying by $x$ makes a different function.
+~plan Make the denominator appear inside the numerator, so that part divides out.
 >> [[plot -7 6 -4 8 | grid | rat 3,-1,2]] || The graph of y = 2 + 3/(x + 1).
->> $\dfrac{2(x+1) + 3}{x+1} = 2 + \dfrac{3}{x+1}$ || Split the fraction.
+>> $\dfrac{2(x + 1) + 3}{x + 1} = 2 + \dfrac{3}{x + 1}$ || Write $2x + 5$ as $2(x + 1) + 3$, then split.
+~rule Splitting a fraction
+~check At $x = 0$ both forms give $5$.
 ?? simplify((2*x+5)/(x+1)-2-3/(x+1))==0
 @@mcq Key idea
 What is the horizontal asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
 * $y = 3$ :: Ratio of leading coefficients $\tfrac62$.
-- $y = 6$ :: The denominator also has a leading coefficient.
-- $y = -\tfrac14$ :: This is the $y$-intercept.
-- $y = -2$ :: This is the vertical asymptote value of $x$.
+- $y = 6$ :: The denominator also has a leading coefficient. ::: Used only the top coefficient. Divide by the bottom one too.
+- $y = -\tfrac14$ :: This is the $y$-intercept. ::: $-\tfrac14$ is the value at $x = 0$, the $y$-intercept.
+- $y = -2$ :: This is the vertical asymptote value of $x$. ::: $-2$ makes the denominator zero, so it belongs to the vertical asymptote.
+~plan For very large $x$ only the terms with $x$ matter.
 >> [[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag 6,3 n y = 3]]
->> $\dfrac{6x}{2x} = 3$ || Large $x$ makes the constants unimportant.
+>> $\dfrac{6x}{2x} = 3$, so $y = 3$ || Keep the leading terms.
+~rule Leading coefficients | $a = 6$, $c = 2$
+~check At $x = 1000$ the value is $\dfrac{5999}{2004} \approx 2.99$.
 ?? limit((6*x-1)/(2*x+4),x,oo)==3
 @@mcq Conclusion
 What is the vertical asymptote of $y = \dfrac{6x - 1}{2x + 4}$?
 * $x = -2$ :: $2x + 4 = 0$.
-- $x = 2$ :: The sign is wrong.
-- $x = -4$ :: Divide by $2$ as well.
-- $x = \tfrac16$ :: This is the zero.
+- $x = 2$ :: The sign is wrong. ::: Lost the sign: $2x + 4 = 0$ gives a negative $x$.
+- $x = -4$ :: Divide by $2$ as well. ::: Stopped at $2x = -4$. Divide by $2$ as well.
+- $x = \tfrac16$ :: This is the zero. ::: $\tfrac16$ makes the numerator zero, which is the $x$-intercept.
+~plan Only the denominator decides where the graph breaks.
 >> [[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag -2,-5 w x = −2]]
->> $2x + 4 = 0$ || Denominator zero.
+>> $2x + 4 = 0$, so $x = -2$ || Set the denominator equal to zero.
+~rule Excluded values
+~check At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole.
 @@frq Basic | Split the fraction
 (a) [3] Write $f(x) = \dfrac{3x + 7}{x + 2}$ in the form $k + \dfrac{a}{x - h}$.
->> $3x + 7 = 3(x + 2) + 1$ || Match the denominator. || M1
->> $\dfrac{3(x+2)}{x+2} + \dfrac{1}{x+2}$ || Split into two fractions. || M1
->> $f(x) = 3 + \dfrac{1}{x + 2}$ || Simplify the first. || A1
+~plan Rewrite the top so that it contains the whole denominator, $x + 2$.
+>> $3x + 7 = 3(x + 2) + 1$ || Match $3x$ with $3$ lots of the denominator and keep what is left. || M1
+>> $\dfrac{3(x + 2)}{x + 2} + \dfrac{1}{x + 2}$ || Split into two fractions. || M1
+~rule Splitting a fraction
+>> $f(x) = 3 + \dfrac{1}{x + 2}$ || Simplify the first fraction. || A1
+~rule Cancelling a common factor | the common factor is $x + 2$
+~check At $x = 0$, $\dfrac72$ and $3 + \dfrac12$ agree.
 = $3 + \dfrac{1}{x+2}$
 ?? simplify((3*x+7)/(x+2)-3-1/(x+2))==0
 (b) [2] State the asymptotes.
->> $x = -2$ || Denominator zero. || A1
->> $y = 3$ || The constant term. || A1
+~plan The new form from part (a) shows both asymptotes.
+>> $x = -2$ || Set the denominator equal to zero. || A1
+>> $y = 3$ || Read the constant outside the fraction. || A1
+~rule Reciprocal function | $a = 1$, $h = -2$, $k = 3$
 >> [[plot -8 5 -4 10 | grid | rat 1,-2,3 | tag -2,-2 e x = −2 | tag 3.5,3 s y = 3]]
+~check The original form agrees: the leading coefficients give $\dfrac31 = 3$.
 = $x = -2$, $y = 3$
 ?? limit((3*x+7)/(x+2),x,oo)==3
 @@frq On-level | Negative result
 $g(x) = \dfrac{2x - 7}{x - 2}$
 (a) [3] Rewrite $g$ in transformed form.
->> $2x - 7 = 2(x - 2) - 3$ || Write the numerator using the denominator. || M1
->> $\dfrac{2(x - 2)}{x - 2} - \dfrac{3}{x - 2}$ || Split. || M1
->> $g(x) = 2 - \dfrac{3}{x - 2}$ || Divide out the common factors. || A1
+~plan Write the top using $x - 2$, then split. Keep track of what is left over.
+>> $2x - 7 = 2(x - 2) - 3$ || $2(x - 2) = 2x - 4$, so take off $3$ more. || M1
+>> $\dfrac{2(x - 2)}{x - 2} - \dfrac{3}{x - 2}$ || Split into two fractions. || M1
+~rule Splitting a fraction
+>> $g(x) = 2 - \dfrac{3}{x - 2}$ || Divide out the common factor. || A1
+~check Try $x = 3$: the old form is $2 \cdot 3 - 7 = -1$ over $1$, and the new one is $2 - 3$.
 = $g(x) = \dfrac{-3}{x-2} + 2$
 ?? simplify((2*x-7)/(x-2)-2+3/(x-2))==0
 (b) [2] Find the intercepts.
->> $g(0) = \dfrac72$ || Set $x = 0$. || A1
->> $2x - 7 = 0$ gives $x = \dfrac72$ || Numerator zero. || A1
+~plan One intercept has $x = 0$, the other has a numerator of zero.
+>> $g(0) = \dfrac72$ || Substitute $x = 0$ into the original form. || A1
+>> $2x - 7 = 0$, so $x = \dfrac72$ || Set the numerator equal to zero. || A1
+~rule Zero of a fraction | $p = 2x - 7$, $q = x - 2$
 >> [[plot -5 9 -5 8 | grid | rat -3,2,2 | pt 0,3.5 w (0, 7/2) | pt 3.5,0 se (7/2, 0)]]
+~check At $x = \dfrac72$ the denominator is $\dfrac32$, not $0$, so the point exists.
 = $\left(0,\tfrac72\right)$, $\left(\tfrac72, 0\right)$
 ?? R(-7,-2)==R(7,2)
 @@frq Advanced | Leading coefficient
 (a) [4] Write $h(x) = \dfrac{4x + 1}{2x - 6}$ as $k + \dfrac{a}{x - 3}$.
+~plan Divide the top by $2x - 6$ first, then take the $2$ out of the denominator to get $x - 3$.
 >> $4x + 1 = 2(2x - 6) + 13$ || Divide: $2(2x - 6) = 4x - 12$. || M1
 >> $h(x) = 2 + \dfrac{13}{2x - 6}$ || Split the fraction. || M1
->> $\dfrac{13}{2(x - 3)}$ || Factor the $2$ out of the denominator. || A1
->> $h(x) = 2 + \dfrac{13/2}{x - 3}$ || Write in the requested form. || A1
+~rule Splitting a fraction
+>> $\dfrac{13}{2x - 6} = \dfrac{13}{2(x - 3)}$ || Factor $2$ out of the denominator. || A1
+~rule Distributive property
+>> $h(x) = 2 + \dfrac{13/2}{x - 3}$ || Move the $2$ under the $13$, as the form asks. || A1
 >> [[plot -9 14 -9 13 | grid | rat 6.5,3,2 | tag 3,-7 e x = 3 | tag 11,2 s y = 2]]
+~check Both forms give $8.5$ when $x = 4$, since $\dfrac{17}{2} = 2 + 6.5$.
 = $h(x) = 2 + \dfrac{13/2}{x-3}$
 ?? simplify((4*x+1)/(2*x-6)-2-R(13,2)/(x-3))==0
 
@@ -261,69 +365,103 @@ Factor to find where the graph crosses, where it has a hole and what it does far
 @@mcq Key idea
 $f(x) = \dfrac{(x - 2)(x + 1)}{(x - 2)(x + 3)}$. What happens at $x = 2$?
 * A hole :: The factor cancels.
-- A vertical asymptote :: That needs a factor left in the denominator.
-- An $x$-intercept :: The function is undefined there.
-- Nothing :: The original is undefined at $2$.
+- A vertical asymptote :: That needs a factor left in the denominator. ::: A vertical asymptote needs a zero factor that stays in the denominator after cancelling.
+- An $x$-intercept :: The function is undefined there. ::: The function has no value at $x = 2$, so it cannot cross the axis there.
+- Nothing :: The original is undefined at $2$. ::: The original has $0$ on the bottom at $x = 2$, so something does happen.
+~plan $x - 2$ is in both the top and the bottom, so ask what cancelling it leaves behind.
 >> [[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag 2,0.6 ne hole]] || After the common factor cancels, one point is missing at x = 2.
->> $(x - 2)$ cancels but $x \ne 2$ || A removable break.
+>> $(x - 2)$ cancels, but $x \ne 2$ || Cancel the common factor and keep the restriction.
+~rule Hole in a graph | the factor is $x - 2$
+~check Near $x = 2$ the values are close to $\dfrac35$, so nothing shoots off.
 @@mcq Common mistake
 For the same $f$, what is the vertical asymptote?
 * $x = -3$ :: This factor stays in the denominator.
-- $x = 2$ :: That is a hole.
-- $x = -1$ :: That is the zero.
-- $x = 3$ :: The sign is wrong.
+- $x = 2$ :: That is a hole. ::: $x - 2$ cancels, so it leaves a hole and not an asymptote.
+- $x = -1$ :: That is the zero. ::: $x + 1$ is in the numerator, which gives the $x$-intercept.
+- $x = 3$ :: The sign is wrong. ::: Lost the sign: $x + 3 = 0$ gives $x = -3$.
+~plan Cancel first. The vertical asymptote comes from what stays on the bottom.
 >> [[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag -3,-4 w x = −3]]
->> $x + 3 = 0$ || Remaining denominator factor.
+>> $x + 3 = 0$, so $x = -3$ || Use the factor left in the denominator.
+~rule Excluded values
+~check At $x = -3$ the top, $x + 1$, is $-2$, not zero.
 @@mcq Conclusion
 For the same $f$, what is $f(x)$ approaching as $x \to \infty$?
 * $1$ :: Degrees match with leading coefficients $1$.
-- $0$ :: The top has the same degree.
-- $\infty$ :: The degrees are equal.
-- $-\tfrac13$ :: That is $f(0)$.
+- $0$ :: The top has the same degree. ::: The top and bottom have the same degree, so the value does not die away to $0$.
+- $\infty$ :: The degrees are equal. ::: It would grow without limit only if the top had the higher degree.
+- $-\tfrac13$ :: That is $f(0)$. ::: $-\tfrac13$ is what the simplified form gives at $x = 0$.
+~plan "Far away" means only the highest powers of $x$ matter.
 >> [[plot -14 14 -6 8 | grid | rat -2,-3,1 | open 2,0.6 | tag 10,1 n y = 1]] || Far to the right, the graph gets close to y = 1.
->> $\dfrac{x^2}{x^2} = 1$ || Compare leading terms.
+>> $\dfrac{x^2}{x^2} = 1$ || Compare the leading terms of the top and the bottom.
+~rule Leading coefficients | both are $1$
+~check At $x = 100$ the simplified value is $\dfrac{101}{103} \approx 0.98$.
 ?? limit((x+1)/(x+3),x,oo)==1
 @@frq Basic | Intercepts
 $f(x) = \dfrac{x - 3}{x + 1}$
 (a) [2] Find the intercepts.
->> $f(x) = 0$ when $x = 3$ || Numerator zero. || A1
+~plan An $x$-intercept needs a zero on top. The $y$-intercept needs $x = 0$.
+>> $f(x) = 0$ when $x = 3$ || Set the numerator equal to zero. || A1
+~rule Zero of a fraction | $p = x - 3$, $q = x + 1$
 >> $f(0) = -3$ || Substitute $x = 0$. || A1
+~check Each intercept checks: the top is $0$ at $x = 3$, and $x = 0$ leaves $\dfrac{-3}{1}$.
 = $(3, 0)$, $(0, -3)$
 ?? (0-3)/(0+1)==-3
 (b) [2] State the asymptotes.
->> $x = -1$ || Denominator zero. || A1
->> $y = 1$ || Equal degrees, ratio $1$. || A1
+~plan Nothing cancels, so the denominator gives the vertical asymptote.
+>> $x = -1$ || Set the denominator equal to zero. || A1
+~rule Excluded values
+>> $y = 1$ || Both degrees are $1$, so divide the leading coefficients. || A1
+~rule Leading coefficients | $a = 1$, $c = 1$
 >> [[plot -8 7 -6 8 | grid | rat -4,-1,1 | pt 3,0 se (3, 0) | pt 0,-3 e (0, −3)]]
+~check $f(999) = \dfrac{996}{1000} = 0.996$, close to $1$.
 = $x = -1$, $y = 1$
 ?? limit((x-3)/(x+1),x,oo)==1
 @@frq On-level | A hole
 $g(x) = \dfrac{x^2 - 4}{x^2 - x - 2}$
 (a) [3] Factor and find the hole.
->> $\dfrac{(x - 2)(x + 2)}{(x - 2)(x + 1)}$ || Factor top and bottom. || M1
+~plan A hole comes from a factor that the top and bottom share, so factor both.
+>> $\dfrac{(x - 2)(x + 2)}{(x - 2)(x + 1)}$ || Factor the top and the bottom. || M1
+~rule Difference of squares | $x^2 - 4 = (x - 2)(x + 2)$
+~rule Factoring a trinomial | $p = -2$, $q = 1$
 >> $\dfrac{x + 2}{x + 1}$ for $x \ne 2$ || Cancel the common factor. || M1
->> Hole at $\left(2, \tfrac43\right)$ || Substitute $x = 2$ in the simplified form. || A1
+~rule Cancelling a common factor | $c = x - 2$
+>> Hole at $\left(2, \tfrac43\right)$ || Substitute $x = 2$ into the simplified form. || A1
+~rule Hole in a graph | the factor is $x - 2$
+~check Just beside the hole, $g(2.01) = \dfrac{4.01}{3.01} \approx 1.33$.
 = Hole at $\left(2, \tfrac43\right)$
 ?? factor((x**2-4)/(x**2-x-2))==(x+2)/(x+1) and R(4,3)==R(4,3)
 (b) [3] State the asymptotes and $x$-intercept.
->> $x = -1$ || Remaining denominator factor. || A1
->> $y = 1$ || Ratio of leading coefficients. || A1
->> $(-2, 0)$ || Set the simplified numerator to zero. || A1
+~plan Use the simplified form from part (a) for all three features.
+>> $x = -1$ || Use the factor left in the denominator. || A1
+>> $y = 1$ || Divide the leading coefficients. || A1
+~rule Leading coefficients | both are $1$
+>> $(-2, 0)$ || Set the simplified numerator equal to zero. || A1
+~rule Zero of a fraction | $p = x + 2$, $q = x + 1$
 >> [[plot -7 7 -5 7 | grid | rat 1,-1,1 | open 2,1.333 | tag 2,1.333 ne (2, 4/3) | pt -2,0 sw (−2, 0)]]
+~check $g(-2) = \dfrac{0}{4 + 2 - 2} = 0$ in the original form too.
 = $x = -1$, $y = 1$, $(-2, 0)$
 ?? limit((x+2)/(x+1),x,oo)==1
 @@frq Advanced | Sketch with a hole
 $h(x) = \dfrac{x^2 - 9}{x^2 - 5x + 6}$
 (a) [3] Simplify and find the key features.
+~plan Factor and cancel first. The shared factor gives the hole, and the rest gives everything else.
 >> $\dfrac{(x - 3)(x + 3)}{(x - 3)(x - 2)} = \dfrac{x + 3}{x - 2}$, $x \ne 3$ || Factor and cancel. || M1
->> Hole at $(3, 6)$, asymptotes $x = 2$, $y = 1$ || Substitute $x = 3$ in the simplified form. || A1
->> Intercepts $(-3, 0)$ and $\left(0, -\tfrac32\right)$ || Use the simplified form. || A1
+~rule Difference of squares | $x^2 - 9 = (x - 3)(x + 3)$
+~rule Factoring a trinomial | $p = -3$, $q = -2$
+>> Hole at $(3, 6)$, asymptotes $x = 2$, $y = 1$ || Substitute $x = 3$ into the simplified form for the hole. || A1
+~rule Hole in a graph | the factor is $x - 3$
+>> Intercepts $(-3, 0)$ and $\left(0, -\tfrac32\right)$ || Set the simplified top to zero, then set $x = 0$. || A1
+~check The original at $x = 0$ gives $\dfrac{-9}{6} = -\dfrac32$, the same intercept.
 = Hole $(3,6)$; $x = 2$, $y = 1$; $(-3,0)$, $(0,-\tfrac32)$
 ?? (3+3)/(3-2)==6
 (b) [2] Sketch the graph.
 
 [[plot -6 8 -8 10 | grid]]
->> Two branches around $x = 2$ and $y = 1$ || Since $h(x) = 1 + \tfrac{5}{x - 2}$. || M1
+~plan Draw the two asymptotes, place the intercepts, then mark the missing point.
+>> Two branches around $x = 2$ and $y = 1$ || Rewrite first: $h(x) = 1 + \dfrac{5}{x - 2}$. || M1
+~rule Reciprocal function | $a = 5$, $h = 2$, $k = 1$
 >> [[plot -6 8 -8 10 | grid | rat 5,2,1 | open 3,6 | tag 3,6 ne (3, 6) | pt -3,0 sw (−3, 0) | pt 0,-1.5 w (0, −3/2)]] || Mark the hole with an open circle. || A1
+~check The numerator $5$ is positive, so the branches are upper right and lower left, as drawn.
 = Reciprocal graph with a hole at $(3, 6)$
 ?? simplify(1+5/(x-2)-(x+3)/(x-2))==0
 
@@ -332,46 +470,69 @@ Factor, cancel common factors and state excluded values.
 @@mcq First step
 What is the first step to simplify $\dfrac{x^2 - 7x}{x^2 - 4x - 21}$?
 * Factor the top and the bottom :: Only factors can cancel.
-- Cancel the $x^2$ terms :: Terms cannot be cancelled.
-- Cancel $7x$ with $4x$ :: They are not factors.
-- Divide by $x^2$ :: This does not simplify the fraction.
->> $\dfrac{x(x - 7)}{(x - 7)(x + 3)}$ || Factor first.
+- Cancel the $x^2$ terms :: Terms cannot be cancelled. ::: $x^2$ is a term in each, not a factor of the whole, so it cannot cancel.
+- Cancel $7x$ with $4x$ :: They are not factors. ::: $7x$ and $4x$ are pieces of sums. Only factors cancel.
+- Divide by $x^2$ :: This does not simplify the fraction. ::: Dividing top and bottom by $x^2$ is allowed but makes it more tangled.
+~plan Cancelling works on factors only, so turn each sum into a product.
+>> $\dfrac{x(x - 7)}{(x - 7)(x + 3)}$ || Factor the top and the bottom.
+~rule Factoring a trinomial | $p = -7$, $q = 3$
+~check Multiply the factors back: $(x - 7)(x + 3) = x^2 - 4x - 21$.
 ?? factor((x**2-7*x)/(x**2-4*x-21))==x/(x+3)
 @@mcq Common mistake
 Which are all the excluded values of $\dfrac{x(x - 7)}{(x - 7)(x + 3)}$?
 * $7$ and $-3$ :: Use the original denominator.
-- $-3$ only :: $7$ also makes the original undefined.
-- $0$ and $7$ :: $0$ is a zero of the top.
-- $-7$ and $3$ :: The signs are wrong.
->> $(x - 7)(x + 3) = 0$ || Before cancelling.
+- $-3$ only :: $7$ also makes the original undefined. ::: $-3$ does make it undefined, but so does $7$, which was in the original denominator.
+- $0$ and $7$ :: $0$ is a zero of the top. ::: $0$ makes the top zero. A zero on top is allowed.
+- $-7$ and $3$ :: The signs are wrong. ::: Lost the signs: $x - 7 = 0$ gives $7$ and $x + 3 = 0$ gives $-3$.
+~plan Excluded values come from the denominator as it was before anything cancelled.
+>> $(x - 7)(x + 3) = 0$, so $x = 7$ or $x = -3$ || Set the original denominator equal to zero.
+~rule Zero product property | $p = x - 7$, $q = x + 3$
+~check At $x = 7$ the original reads $\dfrac00$, which has no value.
 @@mcq Conclusion
 Which can be simplified?
 * $\dfrac{3x + 6}{x + 2}$ :: $3x + 6 = 3(x + 2)$.
-- $\dfrac{x + 6}{x + 2}$ :: There is no common factor.
-- $\dfrac{x^2 + 4}{x^2}$ :: $4$ is not a factor of the bottom.
-- $\dfrac{x}{x + 1}$ :: $x$ is a term, not a factor, below.
->> $\dfrac{3(x + 2)}{x + 2} = 3$ || Common factor.
+- $\dfrac{x + 6}{x + 2}$ :: There is no common factor. ::: $x + 6$ and $x + 2$ share no factor.
+- $\dfrac{x^2 + 4}{x^2}$ :: $4$ is not a factor of the bottom. ::: The $4$ is added on top, so $x^2$ is not a factor of the whole top.
+- $\dfrac{x}{x + 1}$ :: $x$ is a term, not a factor, below. ::: $x$ is a factor above but only a term below.
+~plan Something can cancel only when the top and bottom share a whole factor.
+>> $\dfrac{3(x + 2)}{x + 2} = 3$ || Factor $3$ out of $3x + 6$, then cancel.
+~rule Cancelling a common factor | $c = x + 2$
+~check At $x = 1$: $\dfrac93 = 3$.
 @@frq Basic | A common factor
 (a) [3] Simplify $\dfrac{6x^2 + 9x}{3x}$ and state the restriction.
+~plan The bottom is one term, so look for that factor on top.
 >> $\dfrac{3x(2x + 3)}{3x}$ || Factor the numerator. || M1
+~rule Distributive property | $a = 3x$
 >> $2x + 3$ || Cancel $3x$. || A1
+~rule Cancelling a common factor | $c = 3x$
 >> $x \ne 0$ || The original denominator is $3x$. || A1
 >> [[plot -4 4 -4 9 | grid | line 2,3 | open 0,3]] || The graph is the line y = 2x + 3 with the point at x = 0 missing.
+~check Test one allowed value: $x = 1$ makes the start $\dfrac{15}{3}$ and the answer $2 + 3$.
 = $2x + 3$, $x \ne 0$
 ?? simplify((6*x**2+9*x)/(3*x)-2*x-3)==0
 @@frq On-level | Trinomials
 (a) [4] Simplify $\dfrac{x^2 + 4x}{x^2 - 3x - 28}$, with restrictions.
->> $\dfrac{x(x + 4)}{(x - 7)(x + 4)}$ || Factor both. || M1A1
+~plan Factor both parts and look for the shared bracket. Note the restrictions before cancelling.
+>> $\dfrac{x(x + 4)}{(x - 7)(x + 4)}$ || Factor the top and the bottom. || M1A1
+~rule Factoring a trinomial | $p = -7$, $q = 4$
 >> $\dfrac{x}{x - 7}$ || Cancel $x + 4$. || A1
->> $x \ne 7, -4$ || Values that make the original denominator zero. || A1
+~rule Cancelling a common factor | $c = x + 4$
+>> $x \ne 7, -4$ || Use the values that make the original denominator zero. || A1
+~rule Excluded values
+~check At $x = 1$: the original is $\dfrac{5}{-30}$ and the answer is $\dfrac{1}{-6}$, which are equal.
 = $\dfrac{x}{x-7}$, $x \ne 7, -4$
 ?? simplify((x**2+4*x)/(x**2-3*x-28)-x/(x-7))==0
 @@frq Advanced | Opposite factors
 (a) [4] Simplify $\dfrac{9 - x^2}{x^2 + x - 12}$.
+~plan $9 - x^2$ and $x - 3$ run in opposite directions, so expect to take out a minus sign.
 >> $\dfrac{(3 - x)(3 + x)}{(x + 4)(x - 3)}$ || Factor the top and the bottom. || M1
->> $3 - x = -(x - 3)$ || Make the factors match. || M1
->> $-\dfrac{x + 3}{x + 4}$ || Cancel $x - 3$. || A1
->> $x \ne 3, -4$ || From the original denominator. || A1
+~rule Difference of squares | $9 - x^2 = (3 - x)(3 + x)$
+~rule Factoring a trinomial | $p = 4$, $q = -3$
+>> $3 - x = -(x - 3)$ || Take out $-1$ to make the factors match. || M1
+>> $-\dfrac{x + 3}{x + 4}$ || Cancel $x - 3$ and keep the minus sign. || A1
+~rule Cancelling a common factor | $c = x - 3$
+>> $x \ne 3, -4$ || Read them from the original denominator. || A1
+~check At $x = 0$: $\dfrac{9}{-12} = -\dfrac34$, and the answer gives $-\dfrac34$.
 = $-\dfrac{x+3}{x+4}$, $x \ne 3, -4$
 ?? simplify((9-x**2)/(x**2+x-12)+(x+3)/(x+4))==0
 
@@ -380,45 +541,71 @@ Factor everything, flip for division and cancel across the product.
 @@mcq First step
 How do you divide $\dfrac{a}{b} \div \dfrac{c}{d}$?
 * Multiply by $\dfrac dc$ :: Use the reciprocal of the divisor.
-- Multiply by $\dfrac cd$ :: That is multiplication by the divisor.
-- Divide the numerators only :: Both parts change.
-- Flip the first fraction :: Only the second is flipped.
->> $\dfrac ab \cdot \dfrac dc$ || Keep, change, flip.
+- Multiply by $\dfrac cd$ :: That is multiplication by the divisor. ::: That multiplies by the divisor itself, which undoes nothing.
+- Divide the numerators only :: Both parts change. ::: A fraction is divided by flipping the whole divisor, not by working on the tops alone.
+- Flip the first fraction :: Only the second is flipped. ::: Only the divisor is flipped. The first fraction stays as it is.
+~plan Dividing by a fraction can be turned into a multiplication. Decide which fraction turns over.
+>> $\dfrac ab \cdot \dfrac dc$ || Keep the first, change to times, flip the second.
+~rule Dividing fractions
+~check With numbers, $\dfrac12 \div \dfrac14 = \dfrac12 \cdot 4 = 2$, and two quarters do make a half.
 @@mcq Common mistake
 Which values are excluded in $\dfrac{x}{x - 1} \div \dfrac{x + 2}{x - 3}$?
 * $1, 3$ and $-2$ :: $x + 2$ is in the denominator after flipping.
-- $1$ and $3$ :: The divisor's numerator cannot be zero either.
-- $1$ only :: $3$ makes the divisor undefined.
-- $1$ and $-2$ :: $3$ is also excluded.
->> $x - 1$, $x - 3$, $x + 2 \ne 0$ || All denominators.
+- $1$ and $3$ :: The divisor's numerator cannot be zero either. ::: $x + 2$ ends up on the bottom after flipping, so $-2$ is excluded too.
+- $1$ only :: $3$ makes the divisor undefined. ::: $x = 3$ makes the divisor itself undefined.
+- $1$ and $-2$ :: $3$ is also excluded. ::: $3$ is excluded as well, since $x - 3$ is a denominator of the divisor.
+~plan Check every denominator that appears, both before and after the flip.
+>> $x - 1 \ne 0$, $x - 3 \ne 0$, $x + 2 \ne 0$ || List the original denominators and the divisor's numerator.
+~rule Excluded values | $x + 2$ moves to the bottom after flipping
+~check At $x = -2$ the divisor is $0$, and nothing can be divided by $0$.
 @@mcq Conclusion
 Simplify $\dfrac{x}{4} \cdot \dfrac{8}{x^2}$.
 * $\dfrac{2}{x}$ :: Cancel $x$ and $4$.
-- $2x$ :: The $x$ should remain below.
-- $\dfrac{x}{2}$ :: The power of $x$ is lower, not higher.
-- $\dfrac{32}{x^3}$ :: This multiplies the wrong parts.
->> $\dfrac{8x}{4x^2} = \dfrac{2}{x}$ || Cancel.
+- $2x$ :: The $x$ should remain below. ::: Kept the $x$ on top. The bottom has the higher power.
+- $\dfrac{x}{2}$ :: The power of $x$ is lower, not higher. ::: Cancelled the powers the wrong way up.
+- $\dfrac{32}{x^3}$ :: This multiplies the wrong parts. ::: Multiplied the top of one fraction by the top of the other but added nothing to cancel.
+~plan Join the two into one fraction, then cancel common factors.
+>> $\dfrac{8x}{4x^2} = \dfrac{2}{x}$ || Multiply across, then cancel $4x$.
+~rule Multiplying fractions
+~rule Cancelling a common factor | $c = 4x$
+~check Picking $x = 2$, the product is $\dfrac12 \cdot 2 = 1$, and the answer $\dfrac2x$ is also $1$.
 ?? simplify(x/4*8/x**2-2/x)==0
 @@frq Basic | Multiply
 (a) [4] Simplify $\dfrac{x^2 - 25}{x^2 - 2x - 15} \cdot \dfrac{x + 3}{x + 4}$.
+~plan Factor everything before multiplying, so common factors show up.
 >> $\dfrac{(x - 5)(x + 5)}{(x - 5)(x + 3)} \cdot \dfrac{x + 3}{x + 4}$ || Factor the first fraction. || M1
+~rule Difference of squares | $x^2 - 25 = (x - 5)(x + 5)$
+~rule Factoring a trinomial | $p = -5$, $q = 3$
 >> $\dfrac{x + 5}{x + 4}$ || Cancel $x - 5$ and $x + 3$. || M1A1
->> $x \ne 5, -3, -4$ || Zero denominators. || A1
+~rule Cancelling a common factor | the factors are $x - 5$ and $x + 3$
+>> $x \ne 5, -3, -4$ || Use every value that made a denominator zero. || A1
+~check At $x = 0$: $\dfrac{-25}{-15} \cdot \dfrac34 = \dfrac54$, matching $\dfrac54$.
 = $\dfrac{x+5}{x+4}$, $x \ne 5, -3, -4$
 ?? simplify((x**2-25)/(x**2-2*x-15)*(x+3)/(x+4)-(x+5)/(x+4))==0
 @@frq On-level | Divide
 (a) [4] Simplify $\dfrac{6x^2 - 18x}{x^2 + x - 12} \div \dfrac{3x}{x^2 - 16}$.
+~plan Turn the division into a multiplication, then factor and cancel across both fractions.
 >> $\dfrac{6x(x - 3)}{(x + 4)(x - 3)} \cdot \dfrac{(x - 4)(x + 4)}{3x}$ || Factor and multiply by the reciprocal. || M1M1
+~rule Dividing fractions
+~rule Difference of squares | $x^2 - 16 = (x - 4)(x + 4)$
 >> $2(x - 4)$ || Cancel the common factors. || A1
->> $x \ne 0, 3, \pm4$ || Include the divisor's zeros. || A1
+~rule Cancelling a common factor | the factors are $3x$, $x - 3$ and $x + 4$
+>> $x \ne 0, 3, \pm4$ || Include the zeros of the divisor's numerator. || A1
+~check Substituting $x = 1$ gives $-6$ both in the division and in $2(x - 4)$.
 = $2x - 8$, $x \ne 0, 3, \pm4$
 ?? simplify((6*x**2-18*x)/(x**2+x-12)/(3*x/(x**2-16))-2*(x-4))==0
 @@frq Advanced | Longer quotient
 (a) [5] Simplify $\dfrac{x^2 + 7x + 10}{x^2 - 4} \div \dfrac{x + 5}{x + 4}$.
+~plan Flip the divisor first. Then every factor can be cancelled against any other in the product.
 >> $\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)}$ || Factor the first fraction. || M1
->> $\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)} \cdot \dfrac{x + 4}{x + 5}$ || Multiply by the reciprocal. || M1
+~rule Factoring a trinomial | $p = 2$, $q = 5$
+~rule Difference of squares | $x^2 - 4 = (x - 2)(x + 2)$
+>> $\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)} \cdot \dfrac{x + 4}{x + 5}$ || Multiply by the reciprocal of the divisor. || M1
+~rule Dividing fractions
 >> $\dfrac{x + 4}{x - 2}$ || Cancel $x + 2$ and $x + 5$. || A1A1
->> $x \ne \pm2, -4, -5$ || Exclude zeros of all denominators and the divisor. || A1
+~rule Cancelling a common factor | the factors are $x + 2$ and $x + 5$
+>> $x \ne \pm2, -4, -5$ || Exclude zeros of all denominators and of the divisor's top. || A1
+~check With $x = 0$ the starting fractions divide to $-2$, which is what $\dfrac{x + 4}{x - 2}$ gives.
 = $\dfrac{x+4}{x-2}$, $x \ne \pm2, -4, -5$
 ?? simplify((x**2+7*x+10)/(x**2-4)/((x+5)/(x+4))-(x+4)/(x-2))==0
 
@@ -427,47 +614,71 @@ Find the LCD, build each fraction and combine the numerators.
 @@mcq First step
 What is the LCD of $\dfrac{1}{x}$ and $\dfrac{1}{x + 1}$?
 * $x(x + 1)$ :: It contains both denominators.
-- $x + 1$ :: $x$ must divide it too.
-- $2x + 1$ :: Adding the denominators is not the LCD.
-- $x$ :: It is missing $x + 1$.
->> $x(x+1)$ || Product of different factors.
+- $x + 1$ :: $x$ must divide it too. ::: $x$ has to divide the common denominator too.
+- $2x + 1$ :: Adding the denominators is not the LCD. ::: Adding the denominators does not give a multiple of either.
+- $x$ :: It is missing $x + 1$. ::: Missing $x + 1$, so the second fraction cannot be written over it.
+~plan The common denominator must be a multiple of both. These two share no factor.
+>> $x(x + 1)$ || Multiply the two different factors.
+~check It divides by $x$ to leave $x + 1$, and by $x + 1$ to leave $x$.
+~skip rule: this is the definition of a common denominator
 @@mcq Common mistake
 Which is $\dfrac{4}{x - 2} + \dfrac{5}{x - 2}$?
 * $\dfrac{9}{x - 2}$ :: Add numerators, keep the denominator.
-- $\dfrac{9}{2x - 4}$ :: Denominators are not added.
-- $\dfrac{20}{x - 2}$ :: This multiplies.
-- $\dfrac{9}{(x-2)^2}$ :: The denominator stays.
->> $\dfrac{4 + 5}{x - 2}$ || Same denominator.
+- $\dfrac{9}{2x - 4}$ :: Denominators are not added. ::: Added the denominators as well. They name the size of the parts and stay.
+- $\dfrac{20}{x - 2}$ :: This multiplies. ::: Multiplied the numerators. Adding fractions adds them.
+- $\dfrac{9}{(x-2)^2}$ :: The denominator stays. ::: Multiplied the denominators, which is for multiplying fractions.
+~plan Both fractions have the same denominator already.
+>> $\dfrac{4 + 5}{x - 2}$ || Add the numerators and keep the denominator.
+~rule Adding fractions | $a = 4$, $b = 5$, $c = x - 2$
+~check Choose $x = 3$, where the two fractions are just $4$ and $5$ and the answer is $9$.
 @@mcq Key idea
 When subtracting a fraction with numerator $x + 4$, what must you do?
 * Put $x + 4$ in brackets and change every sign :: The minus applies to the whole numerator.
-- Change only the first sign :: The second would be wrong.
-- Subtract the denominators :: They are kept.
-- Ignore the sign :: The result would change.
->> $-(x + 4) = -x - 4$ || Distribute the minus.
+- Change only the first sign :: The second would be wrong. ::: The minus applies to both terms, not just the first.
+- Subtract the denominators :: They are kept. ::: The denominators are never subtracted.
+- Ignore the sign :: The result would change. ::: Dropping the minus would add the fraction instead.
+~plan A minus in front of a fraction belongs to its whole numerator.
+>> $-(x + 4) = -x - 4$ || Put brackets round the numerator and distribute the minus.
+~rule Distributive property | $a = -1$
+~check Put in $x = 1$: the bracket is $5$, so subtracting it must give $-5$, and $-1 - 4$ does.
 @@frq Basic | Simple denominators
 (a) [4] Simplify $\dfrac{7}{x} - \dfrac{3}{x + 2}$.
->> LCD $x(x + 2)$ || Find the common denominator. || M1
->> $\dfrac{7(x + 2) - 3x}{x(x + 2)}$ || Build and combine. || M1
->> $\dfrac{4x + 14}{x(x + 2)}$ || Collect like terms. || A1
->> $x \ne 0, -2$ || Zero denominators. || A1
+~plan The denominators share nothing, so the common one is their product.
+>> LCD $x(x + 2)$ || Choose the common denominator. || M1
+>> $\dfrac{7(x + 2) - 3x}{x(x + 2)}$ || Multiply each top by the missing factor, then combine. || M1
+~rule Adding fractions | $c = x(x + 2)$
+>> $\dfrac{4x + 14}{x(x + 2)}$ || Expand and collect like terms. || A1
+~rule Distributive property | $a = 7$
+>> $x \ne 0, -2$ || Use the values that make a denominator zero. || A1
+~check For $x = 1$ the question reads $7 - 1$, and the answer reads $\dfrac{18}{3}$: both are $6$.
 = $\dfrac{4x+14}{x(x+2)}$, $x \ne 0, -2$
 ?? simplify(7/x-3/(x+2)-(4*x+14)/(x*(x+2)))==0
 @@frq On-level | Factor first
 (a) [4] Simplify $\dfrac{5x}{x^2 - 25} - \dfrac{2}{x - 5}$.
->> $x^2 - 25 = (x - 5)(x + 5)$, which is the LCD || Factor the first denominator as a difference of squares. || M1
->> $\dfrac{5x - 2(x + 5)}{(x - 5)(x + 5)}$ || Multiply the second by $\tfrac{x+5}{x+5}$. || M1
->> $\dfrac{3x - 10}{(x - 5)(x + 5)}$ || Collect the terms in the top. || A1
->> $x \ne \pm 5$ || Excluded values. || A1
+~plan $x^2 - 25$ already contains $x - 5$, so it is the common denominator.
+>> $x^2 - 25 = (x - 5)(x + 5)$, which is the LCD || Factor the first denominator. || M1
+~rule Difference of squares | $b = 5$
+>> $\dfrac{5x - 2(x + 5)}{(x - 5)(x + 5)}$ || Multiply the second fraction by $\dfrac{x + 5}{x + 5}$, then subtract. || M1
+~rule Adding fractions
+>> $\dfrac{3x - 10}{(x - 5)(x + 5)}$ || Collect the terms on top. || A1
+~rule Distributive property | $a = -2$
+>> $x \ne \pm5$ || Write the excluded values. || A1
+~check Zero is easy to test: the question gives $\dfrac25$, and the answer gives $\dfrac{-10}{-25}$, the same.
 = $\dfrac{3x-10}{x^2-25}$, $x \ne \pm5$
 ?? simplify(5*x/(x**2-25)-2/(x-5)-(3*x-10)/(x**2-25))==0
 @@frq Advanced | Cancel at the end
 (a) [5] Simplify $\dfrac{6x}{x^2 - 25} - \dfrac{3}{x - 5}$.
+~plan Combine first, then look again: the new numerator may share a factor with the bottom.
 >> $x^2 - 25 = (x - 5)(x + 5)$ || Factor the first denominator. || M1
->> $\dfrac{6x - 3(x + 5)}{(x - 5)(x + 5)}$ || Use the LCD. || M1
+~rule Difference of squares | $b = 5$
+>> $\dfrac{6x - 3(x + 5)}{(x - 5)(x + 5)}$ || Write both over the common denominator. || M1
+~rule Adding fractions
 >> $\dfrac{3(x - 5)}{(x - 5)(x + 5)}$ || Collect the top and take out $3$. || A1
+~rule Distributive property | $a = 3$
 >> $\dfrac{3}{x + 5}$ || Cancel $x - 5$. || A1
->> $x \ne \pm 5$ || Keep the original restrictions. || A1
+~rule Cancelling a common factor | $c = x - 5$
+>> $x \ne \pm5$ || Keep both original restrictions, even the one that cancelled. || A1
+~check At $x = 0$: $0 + \dfrac35 = \dfrac35$, and $\dfrac{3}{5}$ matches.
 = $\dfrac{3}{x+5}$, $x \ne \pm5$
 ?? simplify(6*x/(x**2-25)-3/(x-5)-3/(x+5))==0
 
@@ -476,48 +687,70 @@ Clear small fractions by multiplying by the LCD.
 @@mcq First step
 What is the best first step for $\dfrac{\frac{x}{3} + 2}{1 + \frac{5}{x}}$?
 * Multiply the top and bottom by $3x$ :: $3x$ clears all the small denominators.
-- Cancel the $x$ :: Nothing is a factor yet.
-- Add $1$ and $2$ :: These are different kinds of terms.
-- Flip the top :: Only a division of single fractions is flipped.
->> $\dfrac{x^2 + 6x}{3x + 15}$ || After multiplying by $3x$.
+- Cancel the $x$ :: Nothing is a factor yet. ::: $x$ is only part of a sum in each, so it is not a factor to cancel.
+- Add $1$ and $2$ :: These are different kinds of terms. ::: $1$ and $2$ sit in different places of the fraction and cannot be combined like that.
+- Flip the top :: Only a division of single fractions is flipped. ::: Flipping works when the top and the bottom are each a single fraction.
+~plan Look for one thing that clears both small denominators at once.
+>> $\dfrac{x^2 + 6x}{3x + 15}$ || Multiply the top and the bottom by $3x$.
+~rule Cancelling a common factor | read backwards: multiplying both parts by $3x$ keeps the value
+~check Compare the two at $x = 3$: the original is $3 \div \dfrac83$, and the new fraction is $\dfrac{27}{24}$. Each is $\dfrac98$.
 ?? simplify((x/3+2)/(1+5/x)-(x**2+6*x)/(3*x+15))==0
 @@mcq Common mistake
 Which values are excluded from $\dfrac{1}{1 + \frac{1}{x}}$?
 * $0$ and $-1$ :: $\tfrac1x$ needs $x \ne 0$ and the whole denominator needs $x \ne -1$.
-- $0$ only :: $x = -1$ makes the bottom zero.
-- $-1$ only :: $x = 0$ is undefined.
-- None :: Both values break it.
->> $1 + \dfrac1x = 0$ when $x = -1$ || Check the main denominator too.
+- $0$ only :: $x = -1$ makes the bottom zero. ::: $x = -1$ makes $1 + \dfrac1x$ equal to $0$, so it is excluded too.
+- $-1$ only :: $x = 0$ is undefined. ::: $x = 0$ makes $\dfrac1x$ undefined.
+- None :: Both values break it. ::: Both values break the expression, one in the small fraction and one in the big one.
+~plan There are two denominators: the small one and the big one. Check each.
+>> $1 + \dfrac1x = 0$ when $x = -1$ || The small fraction rules out $0$. Now set the big denominator to zero.
+~rule Excluded values
+~check At $x = -1$: the bottom is $1 - 1 = 0$.
 @@mcq Conclusion
 Simplify $\dfrac{\frac{a}{b}}{\frac{c}{d}}$.
 * $\dfrac{ad}{bc}$ :: Multiply by the reciprocal.
-- $\dfrac{ac}{bd}$ :: That is multiplication.
-- $\dfrac{bc}{ad}$ :: This is upside down.
-- $\dfrac{a + d}{b + c}$ :: Addition is not involved.
->> $\dfrac ab \cdot \dfrac dc$ || Divide means multiply by the reciprocal.
+- $\dfrac{ac}{bd}$ :: That is multiplication. ::: That multiplies the two fractions instead of dividing.
+- $\dfrac{bc}{ad}$ :: This is upside down. ::: Flipped the wrong one. The bottom fraction is the one turned over.
+- $\dfrac{a + d}{b + c}$ :: Addition is not involved. ::: A fraction over a fraction is a division, so nothing is added.
+~plan The big fraction bar means "divided by".
+>> $\dfrac ab \cdot \dfrac dc = \dfrac{ad}{bc}$ || Multiply the top fraction by the reciprocal of the bottom one.
+~rule Dividing fractions
+~check With numbers, $\dfrac{1/2}{1/4} = 2$, and $\dfrac{1 \cdot 4}{2 \cdot 1} = 2$.
 @@frq Basic | One variable
 (a) [5] Simplify $\dfrac{\frac{x}{4} - 1}{1 - \frac{4}{x}}$.
->> Multiply top and bottom by $4x$ || The LCD of the small fractions. || M1
->> $\dfrac{x^2 - 4x}{4x - 16}$ || Distribute. || M1
+~plan The small denominators are $4$ and $x$, so $4x$ clears both at once.
+>> Multiply top and bottom by $4x$ || Use the LCD of the small fractions. || M1
+>> $\dfrac{x^2 - 4x}{4x - 16}$ || Distribute the $4x$. || M1
+~rule Distributive property | $a = 4x$
 >> $\dfrac{x(x - 4)}{4(x - 4)}$ || Factor the top and the bottom. || A1
->> $\dfrac{x}{4}$ || Cancel. || A1
->> $x \ne 0, 4$ || Exclude the zeros. || A1
+>> $\dfrac{x}{4}$ || Cancel $x - 4$. || A1
+~rule Cancelling a common factor | $c = x - 4$
+>> $x \ne 0, 4$ || Exclude where a small or big denominator is zero. || A1
+~check A value such as $x = 8$ turns the original into $1 \div \dfrac12 = 2$, matching $\dfrac84$.
 = $\dfrac x4$, $x \ne 0, 4$
 ?? simplify((x/4-1)/(1-4/x)-x/4)==0
 @@frq On-level | Two terms
 (a) [5] Simplify $\dfrac{\frac{x}{3} + 2}{3 + \frac{9}{x}}$.
->> Multiply top and bottom by $3x$ || Clear the denominators. || M1
->> $\dfrac{x^2 + 6x}{9x + 27}$ || Distribute. || M1A1
+~plan Clear the denominators $3$ and $x$ together, then factor what appears.
+>> Multiply top and bottom by $3x$ || Use the LCD of the small fractions. || M1
+>> $\dfrac{x^2 + 6x}{9x + 27}$ || Distribute the $3x$. || M1A1
+~rule Distributive property | $a = 3x$
 >> $\dfrac{x(x + 6)}{9(x + 3)}$ || Factor the top and the bottom. || A1
->> $x \ne 0, -3$ || Original restrictions. || A1
+>> $x \ne 0, -3$ || Keep the original restrictions. || A1
+~rule Excluded values
+~check At the allowed value $x = 3$, the original and the simplified fraction both equal one half.
 = $\dfrac{x(x+6)}{9(x+3)}$, $x \ne 0, -3$
 ?? simplify((x/3+2)/(3+9/x)-x*(x+6)/(9*(x+3)))==0
 @@frq Advanced | Fractions in both
 (a) [5] Simplify $\dfrac{\frac{1}{x} - \frac{1}{3}}{\frac{1}{x^2} - \frac19}$.
->> Multiply top and bottom by $9x^2$ || The LCD. || M1
+~plan The small denominators are $x$, $3$, $x^2$ and $9$. Their LCD is $9x^2$.
+>> Multiply top and bottom by $9x^2$ || Use the LCD of all the small fractions. || M1
 >> $\dfrac{9x - 3x^2}{9 - x^2}$ || Distribute. || M1A1
+~rule Distributive property | $a = 9x^2$
 >> $\dfrac{3x(3 - x)}{(3 - x)(3 + x)}$ || Factor the top and the bottom. || A1
->> $\dfrac{3x}{x + 3}$, $x \ne 0, \pm 3$ || Cancel $3 - x$. || A1
+~rule Difference of squares | $9 - x^2 = (3 - x)(3 + x)$
+>> $\dfrac{3x}{x + 3}$, $x \ne 0, \pm3$ || Cancel $3 - x$. || A1
+~rule Cancelling a common factor | $c = 3 - x$
+~check At $x = 1$: $\dfrac{2/3}{8/9} = \dfrac34$, and $\dfrac{3}{4}$ matches.
 = $\dfrac{3x}{x+3}$, $x \ne 0, \pm3$
 ?? simplify((1/x-R(1,3))/(1/x**2-R(1,9))-3*x/(x+3))==0
 
@@ -526,51 +759,75 @@ Cross multiply or multiply by the LCD, then reject extraneous answers.
 @@mcq First step
 To solve $\dfrac{x + 5}{x} = \dfrac{x - 1}{x - 4}$, what do you do?
 * Cross multiply :: $(x + 5)(x - 4) = x(x - 1)$.
-- Add the numerators :: That loses the denominators.
-- Cancel the $x$ :: $x$ is not a factor on both sides.
-- Set the numerators equal :: Denominators differ.
->> $(x+5)(x-4) = x(x-1)$ || Cross multiply.
+- Add the numerators :: That loses the denominators. ::: Adding the numerators leaves out what each was divided by.
+- Cancel the $x$ :: $x$ is not a factor on both sides. ::: $x$ is a term in $x + 5$, so it cannot cancel.
+- Set the numerators equal :: Denominators differ. ::: Numerators are equal only when the denominators are the same.
+~plan The equation is one fraction equal to another.
+>> $(x + 5)(x - 4) = x(x - 1)$ || Multiply each top by the other bottom.
+~rule Cross multiplication | $a = x + 5$, $b = x$, $c = x - 1$, $d = x - 4$
+~check Expanding gives $x^2 + x - 20 = x^2 - x$, so $x = 10$, and $\dfrac{15}{10} = \dfrac96$.
 ?? expand((x+5)*(x-4))==x**2+x-20
 @@mcq Common mistake
 An equation with denominator $x - 3$ gives $x = 3$. What is the conclusion?
 * Reject it :: It makes a denominator zero.
-- Keep it :: It is not a valid value.
-- Replace it with $-3$ :: There is no rule for that.
-- The equation has all values :: The equation may have none.
+- Keep it :: It is not a valid value. ::: It makes a denominator zero, so it cannot be kept.
+- Replace it with $-3$ :: There is no rule for that. ::: Changing the sign gives a different number, with no reason behind it.
+- The equation has all values :: The equation may have none. ::: One rejected value does not make every number a solution.
+~plan A solution has to be a value the original equation can actually use.
 >> [[plot -2 8 -5 5 | grid | rat 1,3,0]] || An expression with x − 3 in a denominator has no value at x = 3.
->> Division by zero is undefined || Extraneous.
+>> Reject it, because $x - 3$ would be $0$ || Test the value in the original denominator.
+~rule Excluded values
+~check At $x = 3$ the equation contains $\dfrac{1}{0}$, so neither side has a value.
 @@mcq Key idea
 Multiplying by the LCD is used to
 * clear every denominator :: Then solve the new equation.
-- make the equation quadratic :: That only happens sometimes.
-- find the domain :: The domain comes from the denominators.
-- avoid checking :: Checking is still needed.
->> LCD $\times$ each term || Removes fractions.
+- make the equation quadratic :: That only happens sometimes. ::: The degree of the new equation depends on the problem.
+- find the domain :: The domain comes from the denominators. ::: Domain comes from the denominators, which you must note before clearing them.
+- avoid checking :: Checking is still needed. ::: Clearing can create an answer that the original cannot use, so checking is still needed.
+~plan Ask what the LCD does to each fraction.
+>> LCD $\times$ each term || Multiply every term, so that each denominator cancels.
+~rule Cancelling a common factor
+~check $\dfrac x2 + \dfrac x3 = 5$ becomes $3x + 2x = 30$, with no fractions left.
+~skip wrong: none
 @@frq Basic | Cross multiply
 (a) [5] Solve $\dfrac{x + 4}{x} = \dfrac{x - 2}{x - 5}$.
->> Restrictions $x \ne 0, 5$ || Zero denominators. || A1
->> $(x + 4)(x - 5) = x(x - 2)$ || Cross multiply. || M1
+~plan One fraction equals one fraction, so cross multiply. Note the excluded values first.
+>> Restrictions $x \ne 0, 5$ || Read the values that make a denominator zero. || A1
+>> $(x + 4)(x - 5) = x(x - 2)$ || Multiply each top by the other bottom. || M1
+~rule Cross multiplication
 >> $x^2 - x - 20 = x^2 - 2x$ || Expand each side. || M1
->> $x = 20$ || Cancel $x^2$, then add $2x$ and $20$. || A1
->> Check: $\tfrac{24}{20} = \tfrac{18}{15}$ || Both sides equal $\tfrac65$. || A1
+~rule Distributive property
+>> $x = 20$ || Take $x^2$ from both sides, then add $2x$ and $20$. || A1
+>> Check: $\dfrac{24}{20} = \dfrac{18}{15}$ || Substitute into both sides, which equal $\dfrac65$. || A1
 >> [[plot -4 30 -4 6 | rat 4,0,1 | rat 3,5,1 | pt 20,1.2 n x = 20]] || The two curves cross at x = 20.
+~check $20$ is not $0$ or $5$, so it is allowed.
 = $x = 20$
 ?? solve((x+4)/x-(x-2)/(x-5),x)==[20]
 @@frq On-level | Number denominators
 (a) [4] Solve $\dfrac{3x + 1}{5} - \dfrac{x - 4}{2} = 3$.
->> Multiply every term by $10$ || The LCD. || M1
->> $2(3x + 1) - 5(x - 4) = 30$ || Distribute. || M1
->> $x + 22 = 30$ || Combine the like terms. || A1
+~plan The denominators are numbers, so multiply every term by their LCD, $10$.
+>> Multiply every term by $10$ || Use the LCD of $5$ and $2$. || M1
+>> $2(3x + 1) - 5(x - 4) = 30$ || Cancel each denominator. The minus stays with the whole second top. || M1
+~rule Cancelling a common factor
+>> $x + 22 = 30$ || Expand and combine like terms. || A1
+~rule Distributive property | $a = -5$ on the second bracket
 >> $x = 8$ || Subtract $22$. || A1
+~check In the first equation, $x = 8$ makes the fractions $\dfrac{25}{5}$ and $\dfrac{4}{2}$, and their difference is $3$.
 = $x = 8$
 ?? solve((3*x+1)/5-(x-4)/2-3,x)==[8]
 @@frq Advanced | Extraneous
 (a) [5] Solve $\dfrac{x}{x - 2} + \dfrac{1}{x} = \dfrac{4}{x^2 - 2x}$.
+~plan Factor $x^2 - 2x$ first: it shows the LCD and the excluded values together.
 >> Restrictions $x \ne 0, 2$ || Factor $x^2 - 2x = x(x - 2)$. || A1
+~rule Excluded values
 >> $x^2 + (x - 2) = 4$ || Multiply every term by $x(x - 2)$. || M1
+~rule Cancelling a common factor
 >> $x^2 + x - 6 = 0$ || Move every term to one side. || A1
->> $(x + 3)(x - 2) = 0$ || Factor the top and the bottom. || M1
->> $x = -3$ only, since $x = 2$ is excluded || Reject the extraneous value. || R1
+>> $(x + 3)(x - 2) = 0$ || Factor the quadratic. || M1
+~rule Factoring a trinomial | $p = 3$, $q = -2$
+~rule Zero product property
+>> $x = -3$ only, since $x = 2$ is excluded || Reject the value that the restrictions ruled out. || R1
+~check Put $-3$ back into the equation: the left side is $\dfrac35 - \dfrac13 = \dfrac{4}{15}$, matching the right.
 = $x = -3$
 ?? solve(x/(x-2)+1/x-4/(x**2-2*x),x)==[-3]
 
@@ -579,55 +836,79 @@ Swap x and y, clear the denominator and solve for y.
 @@mcq First step
 After swapping in $y = \dfrac{2}{x - 1}$, which equation do you get?
 * $x = \dfrac{2}{y - 1}$ :: Every $x$ and $y$ changes places.
-- $x = \dfrac{2}{x - 1}$ :: $y$ was not swapped.
-- $y = \dfrac{2}{y - 1}$ :: $x$ was not swapped.
-- $x = \dfrac{y - 1}{2}$ :: The fraction was inverted.
->> Swap both || Then solve for $y$.
+- $x = \dfrac{2}{x - 1}$ :: $y$ was not swapped. ::: Only $x$ and $y$ trade places. Here $y$ was left in place of $x$.
+- $y = \dfrac{2}{y - 1}$ :: $x$ was not swapped. ::: $x$ was not swapped, so $y$ appears on both sides.
+- $x = \dfrac{y - 1}{2}$ :: The fraction was inverted. ::: The fraction was turned over. Swapping does not invert anything.
+~plan An inverse runs the function backwards, so $x$ and $y$ trade places.
+>> $x = \dfrac{2}{y - 1}$ || Swap every $x$ and $y$.
+~rule Inverse points
+~check $(3, 1)$ is on $y = \dfrac{2}{x - 1}$, and $(1, 3)$ satisfies the swapped equation.
 @@mcq Key idea
 What is the inverse of $y = \dfrac1x$?
 * $y = \dfrac1x$ :: The function is its own inverse.
-- $y = x$ :: That is the identity.
-- $y = -\dfrac1x$ :: The sign does not change.
-- $y = x^2$ :: This is unrelated.
+- $y = x$ :: That is the identity. ::: $y = x$ is the mirror line, not the inverse of $\dfrac1x$.
+- $y = -\dfrac1x$ :: The sign does not change. ::: No sign changes when $x$ and $y$ are swapped.
+- $y = x^2$ :: This is unrelated. ::: Squaring has nothing to do with this function.
+~plan Swap and solve, and compare with what you started with.
 >> [[plot -5 5 -4 4 | grid | rat 1,0,0 | dash 1,0]] || The graph of y = 1/x is its own reflection in the dashed line y = x.
->> $x = \dfrac1y$ gives $y = \dfrac1x$ || Self-inverse.
+>> $x = \dfrac1y$, so $y = \dfrac1x$ || Swap $x$ and $y$, then solve for $y$.
+~rule Inverse points
+~check $\dfrac{1}{1/4} = 4$: applying it twice returns the start.
 @@mcq Conclusion
 If $f$ has vertical asymptote $x = 3$, its inverse has
 * horizontal asymptote $y = 3$ :: The roles of $x$ and $y$ swap.
-- vertical asymptote $x = 3$ :: Coordinates swap.
-- horizontal asymptote $y = -3$ :: The sign does not change.
-- no asymptote :: The asymptotes reflect in $y = x$.
+- vertical asymptote $x = 3$ :: Coordinates swap. ::: The roles of $x$ and $y$ swap, so a vertical line does not stay vertical.
+- horizontal asymptote $y = -3$ :: The sign does not change. ::: Reflection in $y = x$ keeps the number $3$ and does not change its sign.
+- no asymptote :: The asymptotes reflect in $y = x$. ::: The asymptote reflects along with the graph, so it does not disappear.
+~plan The inverse's graph is a reflection in $y = x$. Reflect the line too.
 >> [[plot -3 9 -3 9 | grid | fn 2/(x-3)+1 ; 3.2 9 | fd 2/(x-1)+3 ; 1.2 9 | va 3 | ha 3]] || An example. The vertical asymptote x = 3 becomes the horizontal asymptote y = 3.
->> Reflect in $y = x$ || Lines swap.
+>> Horizontal asymptote $y = 3$ || Reflect $x = 3$ in the line $y = x$.
+~rule Inverse points
+~check In the example, the dashed curve levels off at height $3$.
 @@frq Basic | Shifted reciprocal
 (a) [3] Find the inverse of $f(x) = \dfrac{3}{x} + 2$.
->> $x = \dfrac3y + 2$ || Swap. || M1
+~plan Swap $x$ and $y$, then undo the operations to get $y$ alone.
+>> $x = \dfrac3y + 2$ || Swap $x$ and $y$. || M1
+~rule Inverse points
 >> $x - 2 = \dfrac3y$ || Subtract $2$. || M1
->> $f^{-1}(x) = \dfrac{3}{x - 2}$ || Solve for $y$. || A1
+>> $f^{-1}(x) = \dfrac{3}{x - 2}$ || Multiply by $y$ and divide by $x - 2$. || A1
+~rule Cross multiplication | $\dfrac{x - 2}{1} = \dfrac{3}{y}$
 >> [[plot -6 9 -6 9 | grid | rat 3,0,2 | fd 3/(x-2) ; -6 1.6 | fd 3/(x-2) ; 2.3 9]] || The solid graph is f and the dashed graph is its inverse.
+~check Follow one number there and back: $f$ sends $1$ to $5$, and the inverse sends $5$ to $1$.
 = $f^{-1}(x) = \dfrac{3}{x-2}$
 ?? simplify(3/(3/(x-2))+2-x)==0
 @@frq On-level | Linear over linear
 (a) [4] Find the inverse of $g(x) = \dfrac{x + 1}{x - 2}$.
->> $x = \dfrac{y + 1}{y - 2}$ || Swap. || M1
->> $x(y - 2) = y + 1$ || Multiply by $y - 2$. || M1
->> $xy - y = 2x + 1$ || Collect the $y$ terms. || A1
->> $g^{-1}(x) = \dfrac{2x + 1}{x - 1}$ || Factor out $y$ and divide. || A1
+~plan $y$ will appear twice, so clear the fraction, then gather every $y$ on one side.
+>> $x = \dfrac{y + 1}{y - 2}$ || Swap $x$ and $y$. || M1
+~rule Inverse points
+>> $x(y - 2) = y + 1$ || Multiply both sides by $y - 2$. || M1
+>> $xy - y = 2x + 1$ || Expand, then collect the $y$ terms on one side. || A1
+~rule Distributive property | $a = x$
+>> $g^{-1}(x) = \dfrac{2x + 1}{x - 1}$ || Factor out $y$ and divide by $x - 1$. || A1
 >> [[plot -6 9 -6 9 | grid | rat 3,2,1 | fd 3/(x-1)+2 ; -6 0.6 | fd 3/(x-1)+2 ; 1.4 9]] || The solid graph is g and the dashed graph is its inverse.
+~check The inverse should undo $g$. Since $g(3) = 4$, it must send $4$ back to $3$, and $\dfrac93$ does.
 = $g^{-1}(x) = \dfrac{2x+1}{x-1}$
 ?? simplify(((2*x+1)/(x-1)+1)/((2*x+1)/(x-1)-2)-x)==0
 @@frq Advanced | Domain and range
 $h(x) = \dfrac{2x - 1}{x + 3}$
 (a) [4] Find $h^{-1}(x)$.
->> $x(y + 3) = 2y - 1$ || Swap and multiply. || M1
->> $xy - 2y = -1 - 3x$ || Collect $y$. || M1
->> $y(x - 2) = -(3x + 1)$ || Factor the top and the bottom. || A1
+~plan Swap, multiply up, and collect $y$, because it appears in two places.
+>> $x(y + 3) = 2y - 1$ || Swap $x$ and $y$, then multiply by the denominator. || M1
+~rule Inverse points
+>> $xy - 2y = -1 - 3x$ || Expand and collect the $y$ terms. || M1
+~rule Distributive property
+>> $y(x - 2) = -(3x + 1)$ || Take out $y$ on the left and $-1$ on the right. || A1
 >> $h^{-1}(x) = \dfrac{-3x - 1}{x - 2}$ || Divide both sides by $x - 2$. || A1
+~check Round trip: $h$ takes $1$ to $\dfrac14$, and the answer brings $\dfrac14$ back to $1$.
 = $h^{-1}(x) = \dfrac{3x+1}{2-x}$
 ?? simplify((2*((3*x+1)/(2-x))-1)/((3*x+1)/(2-x)+3)-x)==0
 (b) [2] State the domain and range of $h^{-1}$.
->> Domain $x \ne 2$ || $h$ has horizontal asymptote $y = 2$. || A1
->> Range $y \ne -3$ || $h$ has vertical asymptote $x = -3$. || A1
+~plan The inverse swaps inputs and outputs, so its domain is the range of $h$.
+>> Domain $x \ne 2$ || $h$ has horizontal asymptote $y = 2$, so it never outputs $2$. || A1
+~rule Leading coefficients | $a = 2$, $c = 1$
+>> Range $y \ne -3$ || $h$ has vertical asymptote $x = -3$, so it never inputs $-3$. || A1
 >> [[plot -9 12 -13 7 | grid | rat -7,2,-3 | tag 2,5 e x = 2 | tag 8,-3 n y = −3]] || The graph of the inverse of h.
+~check The denominator of $h^{-1}(x) = \dfrac{3x + 1}{2 - x}$ is zero at $x = 2$.
 = $x \ne 2$; $y \ne -3$
 ?? limit((2*x-1)/(x+3),x,oo)==2

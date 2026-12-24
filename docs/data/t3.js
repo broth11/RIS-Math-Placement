@@ -23,17 +23,20 @@ window.UNITS.t3={
       {
        "t": "$y = \\dfrac{x}{6}$",
        "fb": "This is direct variation with $k = \\tfrac16$.",
-       "ok": false
+       "ok": false,
+       "y": "Saw a fraction and called it inverse. Here $x$ is on top, so $y = \\dfrac16 x$ is direct."
       },
       {
        "t": "$y = 6x$",
        "fb": "This is direct variation.",
-       "ok": false
+       "ok": false,
+       "y": "This is direct variation: $y$ is $x$ times a constant."
       },
       {
        "t": "$y = x + 6$",
        "fb": "This is neither.",
-       "ok": false
+       "ok": false,
+       "y": "Added a constant. Neither the product nor the quotient of $x$ and $y$ stays fixed."
       },
       {
        "t": "$y = \\dfrac{6}{x}$",
@@ -43,12 +46,26 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "Inverse variation keeps the product $xy$ fixed. Test which equation does that."
+      },
+      {
        "f": "[[plot 0 13 0 13 | fn 6/x ; 0.4 13 | fd x]]",
        "c": "The solid curve is y = 6/x. The dashed line shows direct variation."
       },
       {
        "w": "$xy = 6$",
-       "r": "A constant product means inverse variation."
+       "r": "Multiply both sides of $y = \\dfrac6x$ by $x$.",
+       "rules": [
+        [
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         "$k = 6$"
+        ]
+       ],
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+      },
+      {
+       "k": "At $x = 2$, $y = 3$, and at $x = 3$, $y = 2$: one goes up as the other comes down."
       }
      ],
      "marks": 1
@@ -62,17 +79,20 @@ window.UNITS.t3={
       {
        "t": "Both",
        "fb": "A function cannot vary both ways here.",
-       "ok": false
+       "ok": false,
+       "y": "A function can follow only one of the two here: the products match and the quotients do not."
       },
       {
        "t": "Neither",
        "fb": "The products are equal.",
-       "ok": false
+       "ok": false,
+       "y": "Judged by the differences in $y$. Variation is tested with products and quotients."
       },
       {
        "t": "Direct",
        "fb": "The ratio $\\tfrac yx$ changes.",
-       "ok": false
+       "ok": false,
+       "y": "Direct variation needs $\\dfrac yx$ to stay fixed, but it goes $6$, $\\tfrac83$, $\\tfrac32$."
       },
       {
        "t": "Inverse",
@@ -82,12 +102,26 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "A table shows its type through products or quotients. Try the products first."
+      },
+      {
        "f": "[[plot 0 10 0 14 | fd 24/x ; 1.6 10 | dots 2,12 3,8 4,6]]",
        "c": "The points lie on y = 24/x."
       },
       {
        "w": "$2 \\cdot 12 = 3 \\cdot 8 = 4 \\cdot 6 = 24$",
-       "r": "Test the products."
+       "r": "Multiply each pair.",
+       "rules": [
+        [
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         "$k = 24$"
+        ]
+       ],
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+      },
+      {
+       "k": "As $x$ doubles from $2$ to $4$, $y$ halves from $12$ to $6$."
       }
      ],
      "marks": 1
@@ -101,17 +135,20 @@ window.UNITS.t3={
       {
        "t": "A parabola",
        "fb": "That is quadratic.",
-       "ok": false
+       "ok": false,
+       "y": "A parabola comes from $x^2$, and direct variation has $x$ only to the first power."
       },
       {
        "t": "A line not through the origin",
        "fb": "Then $y = 0$ would not give $x = 0$.",
-       "ok": false
+       "ok": false,
+       "y": "A line that misses the origin has a constant added, so $\\dfrac yx$ is not fixed."
       },
       {
        "t": "A curve with two branches",
        "fb": "That is inverse variation.",
-       "ok": false
+       "ok": false,
+       "y": "That is inverse variation, which never passes through the origin."
       },
       {
        "t": "A straight line through the origin",
@@ -121,12 +158,26 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "Start from the equation of direct variation and ask what it looks like at $x = 0$."
+      },
+      {
        "f": "[[plot 0 6 0 14 | fn 2x | pt 0,0 ne]]",
        "c": "An example, y = 2x."
       },
       {
        "w": "$y = kx$ gives $(0, 0)$",
-       "r": "A line through the origin."
+       "r": "Let $k$ be the constant, and substitute $x = 0$.",
+       "rules": [
+        [
+         "Direct variation",
+         "$y = kx$, so $\\dfrac{y}{x} = k$",
+         ""
+        ]
+       ],
+       "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
+      },
+      {
+       "k": "For $y = 2x$, the points $(1, 2)$ and $(2, 4)$ line up with the origin."
       }
      ],
      "marks": 1
@@ -144,9 +195,23 @@ window.UNITS.t3={
        "text": "$xy = 10$",
        "sol": [
         {
+         "p": "Look at what stays fixed: the product, the quotient or neither."
+        },
+        {
          "w": "Inverse",
-         "r": "The product is constant.",
-         "m": "A1"
+         "r": "The product $xy$ is given as a constant.",
+         "m": "A1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           "$k = 10$"
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+        },
+        {
+         "k": "$x = 2$ gives $y = 5$ and $x = 5$ gives $y = 2$, so $y$ falls as $x$ grows."
         }
        ],
        "ans": "Inverse"
@@ -157,9 +222,23 @@ window.UNITS.t3={
        "text": "$y = 4x$",
        "sol": [
         {
+         "p": "Compare $y = 4x$ with the two variation equations."
+        },
+        {
          "w": "Direct",
          "r": "It has the form $y = kx$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Direct variation",
+           "$y = kx$, so $\\dfrac{y}{x} = k$",
+           "$k = 4$"
+          ]
+         ],
+         "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
+        },
+        {
+         "k": "Doubling $x$ from $1$ to $2$ doubles $y$ from $4$ to $8$."
         }
        ],
        "ans": "Direct"
@@ -170,13 +249,19 @@ window.UNITS.t3={
        "text": "$y = 3x + 2$",
        "sol": [
         {
+         "p": "The extra $2$ is the clue. Test whether the quotient or the product stays fixed."
+        },
+        {
          "w": "Neither",
-         "r": "The line does not pass through the origin.",
+         "r": "The line $y = 3x + 2$ does not pass through the origin, and $xy$ changes too.",
          "m": "A1"
         },
         {
          "f": "[[plot -3 4 -3 10 | grid | line 3,2 | pt 0,2 e (0, 2)]]",
          "c": "The line does not pass through the origin."
+        },
+        {
+         "k": "At $x = 1$ and $x = 2$, $\\dfrac yx$ is $5$ and then $4$, so it is not constant."
         }
        ],
        "ans": "Neither"
@@ -197,14 +282,28 @@ window.UNITS.t3={
        "text": "Decide the type of variation and justify it.",
        "sol": [
         {
+         "p": "Test both kinds: products for inverse, quotients for direct."
+        },
+        {
          "w": "$1 \\cdot 20 = 2 \\cdot 10 = 4 \\cdot 5 = 5 \\cdot 4 = 20$",
-         "r": "Work out each product.",
-         "m": "M1"
+         "r": "Multiply each column.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           "$k = 20$"
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
          "w": "Inverse variation",
-         "r": "The product $xy$ is constant.",
+         "r": "The product $xy$ is the same in every column.",
          "m": "R1"
+        },
+        {
+         "k": "The quotients $\\dfrac yx$ are $20$, $5$, $\\tfrac54$ and $\\tfrac45$, so it is not direct."
         }
        ],
        "ans": "Inverse variation, $xy = 20$"
@@ -215,18 +314,32 @@ window.UNITS.t3={
        "text": "Find $y$ when $x = 8$.",
        "sol": [
         {
+         "p": "Part (a) gave the constant, so the table's rule is $y = \\dfrac{20}{x}$."
+        },
+        {
          "w": "$y = \\dfrac{20}{8}$",
-         "r": "Use $y = \\tfrac{20}{x}$.",
-         "m": "M1"
+         "r": "Substitute $x = 8$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           "$k = 20$"
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
          "w": "$y = \\dfrac52$",
-         "r": "Simplify the fraction.",
+         "r": "Divide top and bottom by $4$.",
          "m": "A1"
         },
         {
          "f": "[[plot 0 10 0 22 | fd 20/x ; 0.9 10 | dots 1,20 2,10 4,5 5,4 | pt 8,2.5 ne (8, 2.5)]]",
          "c": ""
+        },
+        {
+         "k": "$8 \\times \\dfrac52 = 20$, the same product as in the table."
         }
        ],
        "ans": "$\\dfrac52$"
@@ -247,13 +360,28 @@ window.UNITS.t3={
        "text": "A job takes $6$ workers $10$ days. Assume workers and days vary inversely. How many days for $15$ workers?",
        "sol": [
         {
+         "p": "More workers means fewer days, and the product of the two stays fixed. It counts the whole job."
+        },
+        {
+         "f": "[[plot 0 20 0 16 | fn 60/x ; 3.7 20 | pt 6,10 ne (6, 10) | pt 15,4 ne (15, 4) | tag 9,9 ne d = k/w | xl workers w | yl days d]]",
+         "c": "Let $w$ be the number of workers, $d$ the number of days and $k$ the size of the job in worker-days."
+        },
+        {
          "w": "$k = 6 \\times 10 = 60$ worker-days",
-         "r": "The product is constant.",
-         "m": "M1"
+         "r": "Multiply the workers by the days.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           "$x$ is $w$ and $y$ is $d$"
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
          "w": "$d = \\dfrac{60}{15}$",
-         "r": "Divide by the new number of workers.",
+         "r": "Divide the job by the new number of workers.",
          "m": "M1"
         },
         {
@@ -262,8 +390,7 @@ window.UNITS.t3={
          "m": "A1"
         },
         {
-         "f": "[[plot 0 20 0 16 | fn 60/x ; 3.7 20 | pt 6,10 ne (6, 10) | pt 15,4 ne (15, 4) | xl workers | yl days]]",
-         "c": ""
+         "k": "$15$ workers is $2.5$ times $6$, and $10 \\div 2.5 = 4$."
         }
        ],
        "ans": "$4$ days"
@@ -296,12 +423,14 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac49$",
        "fb": "This is a quotient, not a product.",
-       "ok": false
+       "ok": false,
+       "y": "Divided $x$ by $y$. For inverse variation multiply them."
       },
       {
        "t": "$\\dfrac{9}{4}$",
        "fb": "That is for direct variation.",
-       "ok": false
+       "ok": false,
+       "y": "That is $\\dfrac yx$, the constant for direct variation."
       },
       {
        "t": "$36$",
@@ -311,13 +440,28 @@ window.UNITS.t3={
       {
        "t": "$13$",
        "fb": "Adding is not used.",
-       "ok": false
+       "ok": false,
+       "y": "Added the pair. A constant of variation is a product or a quotient."
       }
      ],
      "sol": [
       {
+       "p": "\"Varies inversely\" says the product is fixed, so one pair is enough to find it."
+      },
+      {
        "w": "$k = 4 \\times 9 = 36$",
-       "r": "Multiply the pair."
+       "r": "Let $k$ be the constant, and multiply the pair.",
+       "rules": [
+        [
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         "$x = 4$, $y = 9$"
+        ]
+       ],
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+      },
+      {
+       "k": "Back in $y = \\dfrac{36}{x}$, $x = 4$ gives $y = 9$."
       }
      ],
      "marks": 1
@@ -331,7 +475,8 @@ window.UNITS.t3={
       {
        "t": "$y = \\dfrac{405}{x}$",
        "fb": "That is inverse variation.",
-       "ok": false
+       "ok": false,
+       "y": "This is inverse variation, where the product is fixed instead of the quotient."
       },
       {
        "t": "$y = 5x$",
@@ -341,18 +486,34 @@ window.UNITS.t3={
       {
        "t": "$y = \\dfrac{x}{5}$",
        "fb": "This gives $\\tfrac95$ at $x = 9$.",
-       "ok": false
+       "ok": false,
+       "y": "Turned the quotient over. $\\dfrac yx = \\dfrac{45}{9} = 5$."
       },
       {
        "t": "$y = x + 36$",
        "fb": "A sum is not variation.",
-       "ok": false
+       "ok": false,
+       "y": "Fitted the pair by adding $36$. Variation never adds a constant."
       }
      ],
      "sol": [
       {
-       "w": "$\\dfrac yx = 5$",
-       "r": "The ratio is constant."
+       "p": "\"Varies directly\" fixes the quotient $\\dfrac yx$. Find it from the given pair."
+      },
+      {
+       "w": "$\\dfrac yx = \\dfrac{45}{9} = 5$, so $y = 5x$",
+       "r": "Divide $y$ by $x$, then multiply up.",
+       "rules": [
+        [
+         "Direct variation",
+         "$y = kx$, so $\\dfrac{y}{x} = k$",
+         "$x = 9$, $y = 45$"
+        ]
+       ],
+       "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
+      },
+      {
+       "k": "$5 \\times 9 = 45$, which matches the given pair."
       }
      ],
      "marks": 1
@@ -366,7 +527,8 @@ window.UNITS.t3={
       {
        "t": "It stays the same",
        "fb": "Then the product would double.",
-       "ok": false
+       "ok": false,
+       "y": "If $y$ stayed the same, the product $xy$ would double instead of staying fixed."
       },
       {
        "t": "It is halved",
@@ -376,22 +538,38 @@ window.UNITS.t3={
       {
        "t": "It decreases by $2$",
        "fb": "The change is a factor, not a difference.",
-       "ok": false
+       "ok": false,
+       "y": "Subtracted. The change is a factor of $\\tfrac12$, not a fixed amount."
       },
       {
        "t": "It is doubled",
        "fb": "That is direct variation.",
-       "ok": false
+       "ok": false,
+       "y": "Doubling $y$ too is what happens in direct variation."
       }
      ],
      "sol": [
       {
-       "f": "[[plot 0 12 0 14 | fn 24/x ; 1.7 12 | guide 3,0 3,8 | guide 6,0 6,4 | pt 3,8 ne (3, 8) | pt 6,4 ne (6, 4)]]",
-       "c": "An example, y = 24/x: x doubles from 3 to 6, and y halves from 8 to 4."
+       "p": "Write $y$ before and after the change, using the same constant."
+      },
+      {
+       "f": "[[plot 0 12 0 14 | fn 24/x ; 1.7 12 | guide 3,0 3,8 | guide 6,0 6,4 | pt 3,8 ne (3, 8) | pt 6,4 ne (6, 4) | tag 7,9 ne y = k/x, k = 24]]",
+       "c": "An example with $k = 24$: $x$ doubles from $3$ to $6$, and $y$ halves from $8$ to $4$."
       },
       {
        "w": "$y_2 = \\dfrac{k}{2x} = \\dfrac12 y_1$",
-       "r": "Substitute $2x$."
+       "r": "Let $k$ be the constant, $y_1 = \\dfrac kx$ the old value and $y_2$ the new one. Replace $x$ with $2x$.",
+       "rules": [
+        [
+         "Inverse variation",
+         "$y = \\dfrac{k}{x}$, so $xy = k$",
+         ""
+        ]
+       ],
+       "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+      },
+      {
+       "k": "With $y = \\dfrac{24}{x}$, going from $x = 3$ to $x = 6$ takes $y$ from $8$ to $4$."
       }
      ],
      "marks": 1
@@ -409,14 +587,28 @@ window.UNITS.t3={
        "text": "Write an equation.",
        "sol": [
         {
+         "p": "Inverse variation means a fixed product. Use the given pair to find it."
+        },
+        {
          "w": "$k = 8 \\times 7 = 56$",
-         "r": "Multiply $x$ and $y$.",
-         "m": "M1"
+         "r": "Let $k$ be the constant, and multiply $x$ and $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           "$x = 8$, $y = 7$"
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
          "w": "$y = \\dfrac{56}{x}$",
-         "r": "Write the model.",
+         "r": "Write the model with $56$ in place of $k$.",
          "m": "A1"
+        },
+        {
+         "k": "The equation returns the given pair: $\\dfrac{56}{8} = 7$."
         }
        ],
        "ans": "$y = \\dfrac{56}{x}$"
@@ -426,6 +618,9 @@ window.UNITS.t3={
        "marks": 2,
        "text": "Find $y$ when $x = 14$.",
        "sol": [
+        {
+         "p": "The model is known now, so substitute the new $x$."
+        },
         {
          "w": "$y = \\dfrac{56}{14}$",
          "r": "Substitute $x = 14$ into the model.",
@@ -439,6 +634,9 @@ window.UNITS.t3={
         {
          "f": "[[plot 0 20 0 20 | fn 56/x ; 2.7 20 | pt 8,7 ne (8, 7) | pt 14,4 ne (14, 4)]]",
          "c": ""
+        },
+        {
+         "k": "The product is still fixed: $14 \\times 4 = 56$."
         }
        ],
        "ans": "$4$"
@@ -459,14 +657,28 @@ window.UNITS.t3={
        "text": "Write an equation and find $y$ when $x = 30$.",
        "sol": [
         {
-         "w": "$y = 13x$",
-         "r": "$k = 52 \\div 4 = 13$.",
-         "m": "M1"
+         "p": "\"Directly\" means a fixed multiple. Find the multiple from the pair $x = 4$, $y = 52$."
         },
         {
-         "w": "$y = 390$",
+         "w": "$y = 13x$",
+         "r": "Find the constant: $52 \\div 4 = 13$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Direct variation",
+           "$y = kx$, so $\\dfrac{y}{x} = k$",
+           "$x = 4$, $y = 52$, so $k = 13$"
+          ]
+         ],
+         "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
+        },
+        {
+         "w": "$y = 13 \\times 30 = 390$",
          "r": "Replace $x$ with $30$.",
          "m": "A1"
+        },
+        {
+         "k": "$x = 30$ is $7.5$ times $4$, and $7.5 \\times 52 = 390$."
         }
        ],
        "ans": "$y = 13x$; $y = 390$"
@@ -477,13 +689,27 @@ window.UNITS.t3={
        "text": "Describe the graph.",
        "sol": [
         {
+         "p": "Read the shape and the steepness from the form $y = kx$."
+        },
+        {
          "w": "A straight line through the origin with slope $13$",
-         "r": "Direct variation.",
-         "m": "A1"
+         "r": "Every direct variation is a line through $(0, 0)$, with slope $k$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Direct variation",
+           "$y = kx$, so $\\dfrac{y}{x} = k$",
+           "$k = 13$"
+          ]
+         ],
+         "y": "Doubling $x$ doubles $y$, so the quotient stays at the same number, $k$."
         },
         {
          "f": "[[plot 0 10 0 130 | fn 13x | pt 4,52 nw (4, 52)]]",
          "c": ""
+        },
+        {
+         "k": "The points $(0, 0)$ and $(4, 52)$ give slope $\\dfrac{52}{4} = 13$."
         }
        ],
        "ans": "Line through $(0,0)$, slope $13$"
@@ -504,23 +730,37 @@ window.UNITS.t3={
        "text": "Find $P$ when $V = 4.5$ L.",
        "sol": [
         {
+         "p": "\"Varies inversely\" means $PV$ stays fixed. Find that number, then use it with the new volume."
+        },
+        {
+         "f": "[[plot 0 10 0 250 | fn 360/x ; 1.4 10 | pt 3,120 ne (3, 120) | pt 4.5,80 ne (4.5, 80) | tag 6,100 ne PV = k | xl volume V (L) | yl pressure P (kPa)]]",
+         "c": "Let $k$ be the constant product of pressure and volume."
+        },
+        {
          "w": "$k = 120 \\times 3 = 360$",
-         "r": "Find the constant.",
-         "m": "M1"
+         "r": "Find the constant from the first pair.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           "$x$ is $V$ and $y$ is $P$"
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
          "w": "$360 = P \\times 4.5$",
-         "r": "Use $PV = k$.",
+         "r": "Put the new volume into $PV = k$.",
          "m": "M1"
         },
         {
          "w": "$P = 80$ kPa",
-         "r": "Divide by $4.5$.",
+         "r": "Divide both sides by $4.5$.",
          "m": "A1"
         },
         {
-         "f": "[[plot 0 10 0 250 | fn 360/x ; 1.4 10 | pt 3,120 ne (3, 120) | pt 4.5,80 ne (4.5, 80) | xl volume V (L) | yl pressure P (kPa)]]",
-         "c": ""
+         "k": "The volume went up, so the pressure must come down: $80 < 120$."
         }
        ],
        "ans": "$80$ kPa"
@@ -531,14 +771,28 @@ window.UNITS.t3={
        "text": "What happens to $P$ if $V$ is tripled?",
        "sol": [
         {
+         "p": "No numbers are needed. Replace $V$ by $3V$ and compare."
+        },
+        {
          "w": "$P = \\dfrac{k}{3V}$",
          "r": "Replace $V$ with $3V$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse variation",
+           "$y = \\dfrac{k}{x}$, so $xy = k$",
+           ""
+          ]
+         ],
+         "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
         },
         {
          "w": "$P$ is divided by $3$",
-         "r": "The product is fixed.",
+         "r": "$\\dfrac{k}{3V}$ is one third of $\\dfrac kV$.",
          "m": "A1"
+        },
+        {
+         "k": "From $V = 1$ to $V = 3$, $P$ goes from $360$ to $120$, one third as much."
         }
        ],
        "ans": "$P$ becomes one third"
@@ -571,17 +825,20 @@ window.UNITS.t3={
       {
        "t": "$y = -2$",
        "fb": "This is the horizontal one.",
-       "ok": false
+       "ok": false,
+       "y": "$y = -2$ is the horizontal asymptote."
       },
       {
        "t": "$x = 5$",
        "fb": "$x + 5 = 0$ gives $-5$.",
-       "ok": false
+       "ok": false,
+       "y": "Took the sign inside at face value. $x + 5 = 0$ gives $x = -5$."
       },
       {
        "t": "$x = 7$",
        "fb": "The numerator does not set the asymptote.",
-       "ok": false
+       "ok": false,
+       "y": "The numerator stretches the graph. It does not move the asymptotes."
       },
       {
        "t": "$x = -5$",
@@ -591,12 +848,26 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "A vertical asymptote sits where the denominator is zero."
+      },
+      {
        "f": "[[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag -5,5 w x = −5]]",
        "c": ""
       },
       {
-       "w": "$x + 5 = 0$",
-       "r": "Set the denominator to zero."
+       "w": "$x + 5 = 0$, so $x = -5$",
+       "r": "Set the denominator equal to zero.",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$a = 7$, $h = -5$, $k = -2$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "k": "At $x = -4.99$ the fraction is $700$, so the graph shoots up near $x = -5$."
       }
      ],
      "marks": 1
@@ -615,27 +886,44 @@ window.UNITS.t3={
       {
        "t": "$y = 7$",
        "fb": "The numerator is not the value approached.",
-       "ok": false
+       "ok": false,
+       "y": "The numerator stretches the graph. The level it approaches comes from the constant added."
       },
       {
        "t": "$y = -5$",
        "fb": "This comes from the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "$-5$ is where the denominator is zero, which gives the vertical asymptote."
       },
       {
        "t": "$y = 0$",
        "fb": "The $-2$ shifts the graph down.",
-       "ok": false
+       "ok": false,
+       "y": "Forgot the $-2$. The fraction tends to $0$, and then $2$ is subtracted."
       }
      ],
      "sol": [
+      {
+       "p": "A horizontal asymptote is the value $y$ approaches when $x$ is very large."
+      },
       {
        "f": "[[plot -15 6 -9 7 | grid | rat 7,-5,-2 | tag 3,-2 s y = −2]]",
        "c": ""
       },
       {
-       "w": "$\\dfrac{7}{x+5} \\to 0$ so $y \\to -2$",
-       "r": "As $x$ grows."
+       "w": "$\\dfrac{7}{x + 5} \\to 0$, so $y \\to -2$",
+       "r": "Let $x$ grow and see what is left.",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$h = -5$, $k = -2$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "k": "At $x = 995$, $y = \\dfrac{7}{1000} - 2 = -1.993$, very close to $-2$."
       }
      ],
      "marks": 1
@@ -654,27 +942,36 @@ window.UNITS.t3={
       {
        "t": "I and III",
        "fb": "That needs a positive numerator.",
-       "ok": false
+       "ok": false,
+       "y": "Quadrants I and III need a positive numerator."
       },
       {
        "t": "I and II",
        "fb": "A reciprocal graph is not in only upper quadrants.",
-       "ok": false
+       "ok": false,
+       "y": "A reciprocal graph has one branch for positive $x$ and one for negative $x$, on opposite sides."
       },
       {
        "t": "III and IV",
        "fb": "It is in II for negative $x$.",
-       "ok": false
+       "ok": false,
+       "y": "For negative $x$ the value $\\dfrac{-2}{x}$ is positive, which is quadrant II, not III."
       }
      ],
      "sol": [
+      {
+       "p": "The sign of $y$ follows from the sign of $x$. Check one positive and one negative $x$."
+      },
       {
        "f": "[[plot -6 6 -4.5 4.5 | grid | rat -2,0,0]]",
        "c": "The graph of y = −2/x."
       },
       {
-       "w": "$x > 0$ gives $y < 0$",
-       "r": "Opposite signs."
+       "w": "$x > 0$ gives $y < 0$, and $x < 0$ gives $y > 0$",
+       "r": "Divide $-2$ by a positive and by a negative number."
+      },
+      {
+       "k": "The points $(1, -2)$ and $(-1, 2)$ are in quadrants IV and II."
       }
      ],
      "marks": 1
@@ -692,14 +989,28 @@ window.UNITS.t3={
        "text": "State the asymptotes.",
        "sol": [
         {
+         "p": "The function is already in transformed form, so both asymptotes can be read from it."
+        },
+        {
          "w": "$x = 1$",
-         "r": "Zero denominator.",
-         "m": "A1"
+         "r": "Set the denominator equal to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Reciprocal function",
+           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+           "$a = 3$, $h = 1$, $k = -2$"
+          ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
         },
         {
          "w": "$y = -2$",
-         "r": "The constant added.",
+         "r": "Read the constant added to the fraction.",
          "m": "A1"
+        },
+        {
+         "k": "$f(1001) = -1.997$, close to $-2$."
         }
        ],
        "ans": "$x = 1$, $y = -2$"
@@ -710,18 +1021,32 @@ window.UNITS.t3={
        "text": "State the domain and range.",
        "sol": [
         {
+         "p": "The domain and range miss exactly the two asymptote values."
+        },
+        {
          "w": "Domain: all real $x \\ne 1$",
-         "r": "The function is undefined at $1$.",
-         "m": "A1"
+         "r": "The denominator is zero at $x = 1$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
          "w": "Range: all real $y \\ne -2$",
-         "r": "The fraction is never $0$.",
+         "r": "The fraction is never zero, so $y$ is never $-2$.",
          "m": "A1"
         },
         {
          "f": "[[plot -6 8 -8 5 | grid | rat 3,1,-2 | tag 1,-7 e x = 1 | tag 6,-2 s y = −2]]",
          "c": ""
+        },
+        {
+         "k": "Making $f(x)$ equal to $-2$ would need the fraction to vanish, and a fraction with $3$ on top never does."
         }
        ],
        "ans": "$x \\ne 1$; $y \\ne -2$"
@@ -742,14 +1067,20 @@ window.UNITS.t3={
        "text": "Find the intercepts.",
        "sol": [
         {
+         "p": "Each intercept has one coordinate equal to zero."
+        },
+        {
          "w": "$g(0) = \\dfrac{-4}{-1} + 2 = 6$",
          "r": "Set $x = 0$.",
          "m": "A1"
         },
         {
-         "w": "$\\dfrac{-4}{x - 1} = -2$ gives $x = 3$",
-         "r": "Set $g(x) = 0$.",
+         "w": "$\\dfrac{-4}{x - 1} = -2$, so $x = 3$",
+         "r": "Set $g(x) = 0$, move the $2$ across and solve.",
          "m": "A1"
+        },
+        {
+         "k": "Put the second intercept back: $g(3) = \\dfrac{-4}{2} + 2 = 0$."
         }
        ],
        "ans": "$(0, 6)$ and $(3, 0)$"
@@ -760,19 +1091,33 @@ window.UNITS.t3={
        "text": "Sketch the graph, showing asymptotes and intercepts.\n\n[[plot -6 8 -6 10 | grid]]",
        "sol": [
         {
-         "w": "Asymptotes $x = 1$ and $y = 2$",
-         "r": "Draw them dashed.",
-         "m": "M1"
+         "p": "Draw the asymptotes first. The sign of the numerator then says which corners the branches use."
         },
         {
-         "w": "Negative numerator, so branches are upper left and lower right",
-         "r": "Use the sign of $a$.",
+         "w": "Asymptotes $x = 1$ and $y = 2$",
+         "r": "Draw them dashed.",
+         "m": "M1",
+         "rules": [
+          [
+           "Reciprocal function",
+           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+           "$a = -4$, $h = 1$, $k = 2$"
+          ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+        },
+        {
+         "w": "Negative numerator, so the branches are upper left and lower right",
+         "r": "Use the sign of the numerator.",
          "m": "R1"
         },
         {
          "w": "[[plot -6 8 -6 10 | grid | rat -4,1,2 | pt 0,6 w (0, 6) | pt 3,0 se (3, 0) | tag 1,9 e x = 1 | tag -5,2 s y = 2]]",
-         "r": "Draw both branches.",
+         "r": "Draw both branches through the intercepts.",
          "m": "A1"
+        },
+        {
+         "k": "One more point: $g(2) = -2$, which is on the lower right branch."
         }
        ],
        "ans": "Branches about $x = 1$, $y = 2$ through $(0, 6)$, $(3, 0)$"
@@ -793,28 +1138,42 @@ window.UNITS.t3={
        "text": "Describe the transformations that take $y = \\dfrac1x$ to $g(x) = \\dfrac{-5}{x + 2} - 3$.",
        "sol": [
         {
+         "p": "Match $g$ with $\\dfrac{a}{x - h} + k$ and read one change from each number."
+        },
+        {
          "w": "Reflection in the $x$-axis",
          "r": "The numerator is negative.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Transformations",
+           "$y = a\\,f(b(x - h)) + k$",
+           "$a = -5$, $b = 1$, $h = -2$, $k = -3$"
+          ]
+         ],
+         "y": "Changes outside $f$ act on the outputs. Changes inside act on the inputs, so they move the graph sideways and in the opposite sense."
         },
         {
          "w": "Vertical stretch by factor $5$",
-         "r": "$|a| = 5$.",
+         "r": "Take the size of the numerator.",
          "m": "A1"
         },
         {
          "w": "Shift $2$ left",
-         "r": "$x + 2$.",
+         "r": "The denominator is $x + 2$.",
          "m": "A1"
         },
         {
          "w": "Shift $3$ down",
-         "r": "$k = -3$.",
+         "r": "The constant is $-3$.",
          "m": "A1"
         },
         {
          "f": "[[plot -11 7 -11 7 | grid | rat -5,-2,-3 | tag -2,-8 w x = −2 | tag 5,-3 n y = −3]]",
          "c": ""
+        },
+        {
+         "k": "The point $(1, 1)$ on $y = \\dfrac1x$ goes to $(-1, -8)$, and $g(-1) = -8$."
         }
        ],
        "ans": "Reflect, stretch by $5$, $2$ left, $3$ down"
@@ -847,17 +1206,20 @@ window.UNITS.t3={
       {
        "t": "Cancel the $x$",
        "fb": "$x$ is not a factor.",
-       "ok": false
+       "ok": false,
+       "y": "$x$ is a term, not a factor of the whole top and bottom, so it cannot cancel."
       },
       {
        "t": "Multiply by $x$",
        "fb": "That changes the function.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplying by $x$ makes a different function."
       },
       {
        "t": "Cancel $5$ and $1$",
        "fb": "Terms are not factors.",
-       "ok": false
+       "ok": false,
+       "y": "Cancelled numbers that are added. Only factors cancel."
       },
       {
        "t": "Write $2x + 5 = 2(x + 1) + 3$",
@@ -867,12 +1229,26 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "Make the denominator appear inside the numerator, so that part divides out."
+      },
+      {
        "f": "[[plot -7 6 -4 8 | grid | rat 3,-1,2]]",
        "c": "The graph of y = 2 + 3/(x + 1)."
       },
       {
-       "w": "$\\dfrac{2(x+1) + 3}{x+1} = 2 + \\dfrac{3}{x+1}$",
-       "r": "Split the fraction."
+       "w": "$\\dfrac{2(x + 1) + 3}{x + 1} = 2 + \\dfrac{3}{x + 1}$",
+       "r": "Write $2x + 5$ as $2(x + 1) + 3$, then split.",
+       "rules": [
+        [
+         "Splitting a fraction",
+         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         ""
+        ]
+       ],
+       "y": "Dividing a sum by a number divides each part of the sum by it."
+      },
+      {
+       "k": "At $x = 0$ both forms give $5$."
       }
      ],
      "marks": 1
@@ -891,27 +1267,44 @@ window.UNITS.t3={
       {
        "t": "$y = 6$",
        "fb": "The denominator also has a leading coefficient.",
-       "ok": false
+       "ok": false,
+       "y": "Used only the top coefficient. Divide by the bottom one too."
       },
       {
        "t": "$y = -2$",
        "fb": "This is the vertical asymptote value of $x$.",
-       "ok": false
+       "ok": false,
+       "y": "$-2$ makes the denominator zero, so it belongs to the vertical asymptote."
       },
       {
        "t": "$y = -\\tfrac14$",
        "fb": "This is the $y$-intercept.",
-       "ok": false
+       "ok": false,
+       "y": "$-\\tfrac14$ is the value at $x = 0$, the $y$-intercept."
       }
      ],
      "sol": [
+      {
+       "p": "For very large $x$ only the terms with $x$ matter."
+      },
       {
        "f": "[[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag 6,3 n y = 3]]",
        "c": ""
       },
       {
-       "w": "$\\dfrac{6x}{2x} = 3$",
-       "r": "Large $x$ makes the constants unimportant."
+       "w": "$\\dfrac{6x}{2x} = 3$, so $y = 3$",
+       "r": "Keep the leading terms.",
+       "rules": [
+        [
+         "Leading coefficients",
+         "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+         "$a = 6$, $c = 2$"
+        ]
+       ],
+       "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
+      },
+      {
+       "k": "At $x = 1000$ the value is $\\dfrac{5999}{2004} \\approx 2.99$."
       }
      ],
      "marks": 1
@@ -925,7 +1318,8 @@ window.UNITS.t3={
       {
        "t": "$x = -4$",
        "fb": "Divide by $2$ as well.",
-       "ok": false
+       "ok": false,
+       "y": "Stopped at $2x = -4$. Divide by $2$ as well."
       },
       {
        "t": "$x = -2$",
@@ -935,22 +1329,38 @@ window.UNITS.t3={
       {
        "t": "$x = 2$",
        "fb": "The sign is wrong.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the sign: $2x + 4 = 0$ gives a negative $x$."
       },
       {
        "t": "$x = \\tfrac16$",
        "fb": "This is the zero.",
-       "ok": false
+       "ok": false,
+       "y": "$\\tfrac16$ makes the numerator zero, which is the $x$-intercept."
       }
      ],
      "sol": [
+      {
+       "p": "Only the denominator decides where the graph breaks."
+      },
       {
        "f": "[[plot -12 9 -7 12 | grid | rat -6.5,-2,3 | tag -2,-5 w x = −2]]",
        "c": ""
       },
       {
-       "w": "$2x + 4 = 0$",
-       "r": "Denominator zero."
+       "w": "$2x + 4 = 0$, so $x = -2$",
+       "r": "Set the denominator equal to zero.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "At $x = -2$ the top is $-13$, not $0$, so this is an asymptote and not a hole."
       }
      ],
      "marks": 1
@@ -968,19 +1378,41 @@ window.UNITS.t3={
        "text": "Write $f(x) = \\dfrac{3x + 7}{x + 2}$ in the form $k + \\dfrac{a}{x - h}$.",
        "sol": [
         {
+         "p": "Rewrite the top so that it contains the whole denominator, $x + 2$."
+        },
+        {
          "w": "$3x + 7 = 3(x + 2) + 1$",
-         "r": "Match the denominator.",
+         "r": "Match $3x$ with $3$ lots of the denominator and keep what is left.",
          "m": "M1"
         },
         {
-         "w": "$\\dfrac{3(x+2)}{x+2} + \\dfrac{1}{x+2}$",
+         "w": "$\\dfrac{3(x + 2)}{x + 2} + \\dfrac{1}{x + 2}$",
          "r": "Split into two fractions.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting a fraction",
+           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+           ""
+          ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
          "w": "$f(x) = 3 + \\dfrac{1}{x + 2}$",
-         "r": "Simplify the first.",
-         "m": "A1"
+         "r": "Simplify the first fraction.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "the common factor is $x + 2$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+        },
+        {
+         "k": "At $x = 0$, $\\dfrac72$ and $3 + \\dfrac12$ agree."
         }
        ],
        "ans": "$3 + \\dfrac{1}{x+2}$"
@@ -991,18 +1423,32 @@ window.UNITS.t3={
        "text": "State the asymptotes.",
        "sol": [
         {
+         "p": "The new form from part (a) shows both asymptotes."
+        },
+        {
          "w": "$x = -2$",
-         "r": "Denominator zero.",
+         "r": "Set the denominator equal to zero.",
          "m": "A1"
         },
         {
          "w": "$y = 3$",
-         "r": "The constant term.",
-         "m": "A1"
+         "r": "Read the constant outside the fraction.",
+         "m": "A1",
+         "rules": [
+          [
+           "Reciprocal function",
+           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+           "$a = 1$, $h = -2$, $k = 3$"
+          ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
         },
         {
          "f": "[[plot -8 5 -4 10 | grid | rat 1,-2,3 | tag -2,-2 e x = −2 | tag 3.5,3 s y = 3]]",
          "c": ""
+        },
+        {
+         "k": "The original form agrees: the leading coefficients give $\\dfrac31 = 3$."
         }
        ],
        "ans": "$x = -2$, $y = 3$"
@@ -1023,19 +1469,33 @@ window.UNITS.t3={
        "text": "Rewrite $g$ in transformed form.",
        "sol": [
         {
+         "p": "Write the top using $x - 2$, then split. Keep track of what is left over."
+        },
+        {
          "w": "$2x - 7 = 2(x - 2) - 3$",
-         "r": "Write the numerator using the denominator.",
+         "r": "$2(x - 2) = 2x - 4$, so take off $3$ more.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{2(x - 2)}{x - 2} - \\dfrac{3}{x - 2}$",
-         "r": "Split.",
-         "m": "M1"
+         "r": "Split into two fractions.",
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting a fraction",
+           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+           ""
+          ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
          "w": "$g(x) = 2 - \\dfrac{3}{x - 2}$",
-         "r": "Divide out the common factors.",
+         "r": "Divide out the common factor.",
          "m": "A1"
+        },
+        {
+         "k": "Try $x = 3$: the old form is $2 \\cdot 3 - 7 = -1$ over $1$, and the new one is $2 - 3$."
         }
        ],
        "ans": "$g(x) = \\dfrac{-3}{x-2} + 2$"
@@ -1046,18 +1506,32 @@ window.UNITS.t3={
        "text": "Find the intercepts.",
        "sol": [
         {
+         "p": "One intercept has $x = 0$, the other has a numerator of zero."
+        },
+        {
          "w": "$g(0) = \\dfrac72$",
-         "r": "Set $x = 0$.",
+         "r": "Substitute $x = 0$ into the original form.",
          "m": "A1"
         },
         {
-         "w": "$2x - 7 = 0$ gives $x = \\dfrac72$",
-         "r": "Numerator zero.",
-         "m": "A1"
+         "w": "$2x - 7 = 0$, so $x = \\dfrac72$",
+         "r": "Set the numerator equal to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero of a fraction",
+           "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+           "$p = 2x - 7$, $q = x - 2$"
+          ]
+         ],
+         "y": "A fraction is $0$ only when there is nothing on top to share out."
         },
         {
          "f": "[[plot -5 9 -5 8 | grid | rat -3,2,2 | pt 0,3.5 w (0, 7/2) | pt 3.5,0 se (7/2, 0)]]",
          "c": ""
+        },
+        {
+         "k": "At $x = \\dfrac72$ the denominator is $\\dfrac32$, not $0$, so the point exists."
         }
        ],
        "ans": "$\\left(0,\\tfrac72\\right)$, $\\left(\\tfrac72, 0\\right)$"
@@ -1078,6 +1552,9 @@ window.UNITS.t3={
        "text": "Write $h(x) = \\dfrac{4x + 1}{2x - 6}$ as $k + \\dfrac{a}{x - 3}$.",
        "sol": [
         {
+         "p": "Divide the top by $2x - 6$ first, then take the $2$ out of the denominator to get $x - 3$."
+        },
+        {
          "w": "$4x + 1 = 2(2x - 6) + 13$",
          "r": "Divide: $2(2x - 6) = 4x - 12$.",
          "m": "M1"
@@ -1085,21 +1562,40 @@ window.UNITS.t3={
         {
          "w": "$h(x) = 2 + \\dfrac{13}{2x - 6}$",
          "r": "Split the fraction.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Splitting a fraction",
+           "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+           ""
+          ]
+         ],
+         "y": "Dividing a sum by a number divides each part of the sum by it."
         },
         {
-         "w": "$\\dfrac{13}{2(x - 3)}$",
-         "r": "Factor the $2$ out of the denominator.",
-         "m": "A1"
+         "w": "$\\dfrac{13}{2x - 6} = \\dfrac{13}{2(x - 3)}$",
+         "r": "Factor $2$ out of the denominator.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           ""
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$h(x) = 2 + \\dfrac{13/2}{x - 3}$",
-         "r": "Write in the requested form.",
+         "r": "Move the $2$ under the $13$, as the form asks.",
          "m": "A1"
         },
         {
          "f": "[[plot -9 14 -9 13 | grid | rat 6.5,3,2 | tag 3,-7 e x = 3 | tag 11,2 s y = 2]]",
          "c": ""
+        },
+        {
+         "k": "Both forms give $8.5$ when $x = 4$, since $\\dfrac{17}{2} = 2 + 6.5$."
         }
        ],
        "ans": "$h(x) = 2 + \\dfrac{13/2}{x-3}$"
@@ -1132,7 +1628,8 @@ window.UNITS.t3={
       {
        "t": "Nothing",
        "fb": "The original is undefined at $2$.",
-       "ok": false
+       "ok": false,
+       "y": "The original has $0$ on the bottom at $x = 2$, so something does happen."
       },
       {
        "t": "A hole",
@@ -1142,22 +1639,38 @@ window.UNITS.t3={
       {
        "t": "An $x$-intercept",
        "fb": "The function is undefined there.",
-       "ok": false
+       "ok": false,
+       "y": "The function has no value at $x = 2$, so it cannot cross the axis there."
       },
       {
        "t": "A vertical asymptote",
        "fb": "That needs a factor left in the denominator.",
-       "ok": false
+       "ok": false,
+       "y": "A vertical asymptote needs a zero factor that stays in the denominator after cancelling."
       }
      ],
      "sol": [
+      {
+       "p": "$x - 2$ is in both the top and the bottom, so ask what cancelling it leaves behind."
+      },
       {
        "f": "[[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag 2,0.6 ne hole]]",
        "c": "After the common factor cancels, one point is missing at x = 2."
       },
       {
-       "w": "$(x - 2)$ cancels but $x \\ne 2$",
-       "r": "A removable break."
+       "w": "$(x - 2)$ cancels, but $x \\ne 2$",
+       "r": "Cancel the common factor and keep the restriction.",
+       "rules": [
+        [
+         "Hole in a graph",
+         "a factor that cancels leaves a hole where that factor is $0$",
+         "the factor is $x - 2$"
+        ]
+       ],
+       "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+      },
+      {
+       "k": "Near $x = 2$ the values are close to $\\dfrac35$, so nothing shoots off."
       }
      ],
      "marks": 1
@@ -1176,27 +1689,44 @@ window.UNITS.t3={
       {
        "t": "$x = 3$",
        "fb": "The sign is wrong.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the sign: $x + 3 = 0$ gives $x = -3$."
       },
       {
        "t": "$x = -1$",
        "fb": "That is the zero.",
-       "ok": false
+       "ok": false,
+       "y": "$x + 1$ is in the numerator, which gives the $x$-intercept."
       },
       {
        "t": "$x = 2$",
        "fb": "That is a hole.",
-       "ok": false
+       "ok": false,
+       "y": "$x - 2$ cancels, so it leaves a hole and not an asymptote."
       }
      ],
      "sol": [
+      {
+       "p": "Cancel first. The vertical asymptote comes from what stays on the bottom."
+      },
       {
        "f": "[[plot -10 7 -5 7 | grid | rat -2,-3,1 | open 2,0.6 | tag -3,-4 w x = −3]]",
        "c": ""
       },
       {
-       "w": "$x + 3 = 0$",
-       "r": "Remaining denominator factor."
+       "w": "$x + 3 = 0$, so $x = -3$",
+       "r": "Use the factor left in the denominator.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "At $x = -3$ the top, $x + 1$, is $-2$, not zero."
       }
      ],
      "marks": 1
@@ -1210,12 +1740,14 @@ window.UNITS.t3={
       {
        "t": "$-\\tfrac13$",
        "fb": "That is $f(0)$.",
-       "ok": false
+       "ok": false,
+       "y": "$-\\tfrac13$ is what the simplified form gives at $x = 0$."
       },
       {
        "t": "$\\infty$",
        "fb": "The degrees are equal.",
-       "ok": false
+       "ok": false,
+       "y": "It would grow without limit only if the top had the higher degree."
       },
       {
        "t": "$1$",
@@ -1225,17 +1757,32 @@ window.UNITS.t3={
       {
        "t": "$0$",
        "fb": "The top has the same degree.",
-       "ok": false
+       "ok": false,
+       "y": "The top and bottom have the same degree, so the value does not die away to $0$."
       }
      ],
      "sol": [
+      {
+       "p": "\"Far away\" means only the highest powers of $x$ matter."
+      },
       {
        "f": "[[plot -14 14 -6 8 | grid | rat -2,-3,1 | open 2,0.6 | tag 10,1 n y = 1]]",
        "c": "Far to the right, the graph gets close to y = 1."
       },
       {
        "w": "$\\dfrac{x^2}{x^2} = 1$",
-       "r": "Compare leading terms."
+       "r": "Compare the leading terms of the top and the bottom.",
+       "rules": [
+        [
+         "Leading coefficients",
+         "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+         "both are $1$"
+        ]
+       ],
+       "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
+      },
+      {
+       "k": "At $x = 100$ the simplified value is $\\dfrac{101}{103} \\approx 0.98$."
       }
      ],
      "marks": 1
@@ -1253,14 +1800,28 @@ window.UNITS.t3={
        "text": "Find the intercepts.",
        "sol": [
         {
+         "p": "An $x$-intercept needs a zero on top. The $y$-intercept needs $x = 0$."
+        },
+        {
          "w": "$f(x) = 0$ when $x = 3$",
-         "r": "Numerator zero.",
-         "m": "A1"
+         "r": "Set the numerator equal to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero of a fraction",
+           "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+           "$p = x - 3$, $q = x + 1$"
+          ]
+         ],
+         "y": "A fraction is $0$ only when there is nothing on top to share out."
         },
         {
          "w": "$f(0) = -3$",
          "r": "Substitute $x = 0$.",
          "m": "A1"
+        },
+        {
+         "k": "Each intercept checks: the top is $0$ at $x = 3$, and $x = 0$ leaves $\\dfrac{-3}{1}$."
         }
        ],
        "ans": "$(3, 0)$, $(0, -3)$"
@@ -1271,18 +1832,40 @@ window.UNITS.t3={
        "text": "State the asymptotes.",
        "sol": [
         {
+         "p": "Nothing cancels, so the denominator gives the vertical asymptote."
+        },
+        {
          "w": "$x = -1$",
-         "r": "Denominator zero.",
-         "m": "A1"
+         "r": "Set the denominator equal to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
          "w": "$y = 1$",
-         "r": "Equal degrees, ratio $1$.",
-         "m": "A1"
+         "r": "Both degrees are $1$, so divide the leading coefficients.",
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficients",
+           "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+           "$a = 1$, $c = 1$"
+          ]
+         ],
+         "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
         },
         {
          "f": "[[plot -8 7 -6 8 | grid | rat -4,-1,1 | pt 3,0 se (3, 0) | pt 0,-3 e (0, −3)]]",
          "c": ""
+        },
+        {
+         "k": "$f(999) = \\dfrac{996}{1000} = 0.996$, close to $1$."
         }
        ],
        "ans": "$x = -1$, $y = 1$"
@@ -1303,19 +1886,54 @@ window.UNITS.t3={
        "text": "Factor and find the hole.",
        "sol": [
         {
+         "p": "A hole comes from a factor that the top and bottom share, so factor both."
+        },
+        {
          "w": "$\\dfrac{(x - 2)(x + 2)}{(x - 2)(x + 1)}$",
-         "r": "Factor top and bottom.",
-         "m": "M1"
+         "r": "Factor the top and the bottom.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$x^2 - 4 = (x - 2)(x + 2)$"
+          ],
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -2$, $q = 1$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.\nMultiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$\\dfrac{x + 2}{x + 1}$ for $x \\ne 2$",
          "r": "Cancel the common factor.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = x - 2$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "Hole at $\\left(2, \\tfrac43\\right)$",
-         "r": "Substitute $x = 2$ in the simplified form.",
-         "m": "A1"
+         "r": "Substitute $x = 2$ into the simplified form.",
+         "m": "A1",
+         "rules": [
+          [
+           "Hole in a graph",
+           "a factor that cancels leaves a hole where that factor is $0$",
+           "the factor is $x - 2$"
+          ]
+         ],
+         "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+        },
+        {
+         "k": "Just beside the hole, $g(2.01) = \\dfrac{4.01}{3.01} \\approx 1.33$."
         }
        ],
        "ans": "Hole at $\\left(2, \\tfrac43\\right)$"
@@ -1326,23 +1944,45 @@ window.UNITS.t3={
        "text": "State the asymptotes and $x$-intercept.",
        "sol": [
         {
+         "p": "Use the simplified form from part (a) for all three features."
+        },
+        {
          "w": "$x = -1$",
-         "r": "Remaining denominator factor.",
+         "r": "Use the factor left in the denominator.",
          "m": "A1"
         },
         {
          "w": "$y = 1$",
-         "r": "Ratio of leading coefficients.",
-         "m": "A1"
+         "r": "Divide the leading coefficients.",
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficients",
+           "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+           "both are $1$"
+          ]
+         ],
+         "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
         },
         {
          "w": "$(-2, 0)$",
-         "r": "Set the simplified numerator to zero.",
-         "m": "A1"
+         "r": "Set the simplified numerator equal to zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Zero of a fraction",
+           "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+           "$p = x + 2$, $q = x + 1$"
+          ]
+         ],
+         "y": "A fraction is $0$ only when there is nothing on top to share out."
         },
         {
          "f": "[[plot -7 7 -5 7 | grid | rat 1,-1,1 | open 2,1.333 | tag 2,1.333 ne (2, 4/3) | pt -2,0 sw (−2, 0)]]",
          "c": ""
+        },
+        {
+         "k": "$g(-2) = \\dfrac{0}{4 + 2 - 2} = 0$ in the original form too."
         }
        ],
        "ans": "$x = -1$, $y = 1$, $(-2, 0)$"
@@ -1363,19 +2003,46 @@ window.UNITS.t3={
        "text": "Simplify and find the key features.",
        "sol": [
         {
+         "p": "Factor and cancel first. The shared factor gives the hole, and the rest gives everything else."
+        },
+        {
          "w": "$\\dfrac{(x - 3)(x + 3)}{(x - 3)(x - 2)} = \\dfrac{x + 3}{x - 2}$, $x \\ne 3$",
          "r": "Factor and cancel.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$x^2 - 9 = (x - 3)(x + 3)$"
+          ],
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -3$, $q = -2$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.\nMultiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "Hole at $(3, 6)$, asymptotes $x = 2$, $y = 1$",
-         "r": "Substitute $x = 3$ in the simplified form.",
-         "m": "A1"
+         "r": "Substitute $x = 3$ into the simplified form for the hole.",
+         "m": "A1",
+         "rules": [
+          [
+           "Hole in a graph",
+           "a factor that cancels leaves a hole where that factor is $0$",
+           "the factor is $x - 3$"
+          ]
+         ],
+         "y": "The original has no value there, but the simplified form agrees with it everywhere else."
         },
         {
          "w": "Intercepts $(-3, 0)$ and $\\left(0, -\\tfrac32\\right)$",
-         "r": "Use the simplified form.",
+         "r": "Set the simplified top to zero, then set $x = 0$.",
          "m": "A1"
+        },
+        {
+         "k": "The original at $x = 0$ gives $\\dfrac{-9}{6} = -\\dfrac32$, the same intercept."
         }
        ],
        "ans": "Hole $(3,6)$; $x = 2$, $y = 1$; $(-3,0)$, $(0,-\\tfrac32)$"
@@ -1386,14 +2053,28 @@ window.UNITS.t3={
        "text": "Sketch the graph.\n\n[[plot -6 8 -8 10 | grid]]",
        "sol": [
         {
+         "p": "Draw the two asymptotes, place the intercepts, then mark the missing point."
+        },
+        {
          "w": "Two branches around $x = 2$ and $y = 1$",
-         "r": "Since $h(x) = 1 + \\tfrac{5}{x - 2}$.",
-         "m": "M1"
+         "r": "Rewrite first: $h(x) = 1 + \\dfrac{5}{x - 2}$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Reciprocal function",
+           "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+           "$a = 5$, $h = 2$, $k = 1$"
+          ]
+         ],
+         "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
         },
         {
          "w": "[[plot -6 8 -8 10 | grid | rat 5,2,1 | open 3,6 | tag 3,6 ne (3, 6) | pt -3,0 sw (−3, 0) | pt 0,-1.5 w (0, −3/2)]]",
          "r": "Mark the hole with an open circle.",
          "m": "A1"
+        },
+        {
+         "k": "The numerator $5$ is positive, so the branches are upper right and lower left, as drawn."
         }
        ],
        "ans": "Reciprocal graph with a hole at $(3, 6)$"
@@ -1431,23 +2112,40 @@ window.UNITS.t3={
       {
        "t": "Cancel $7x$ with $4x$",
        "fb": "They are not factors.",
-       "ok": false
+       "ok": false,
+       "y": "$7x$ and $4x$ are pieces of sums. Only factors cancel."
       },
       {
        "t": "Divide by $x^2$",
        "fb": "This does not simplify the fraction.",
-       "ok": false
+       "ok": false,
+       "y": "Dividing top and bottom by $x^2$ is allowed but makes it more tangled."
       },
       {
        "t": "Cancel the $x^2$ terms",
        "fb": "Terms cannot be cancelled.",
-       "ok": false
+       "ok": false,
+       "y": "$x^2$ is a term in each, not a factor of the whole, so it cannot cancel."
       }
      ],
      "sol": [
       {
+       "p": "Cancelling works on factors only, so turn each sum into a product."
+      },
+      {
        "w": "$\\dfrac{x(x - 7)}{(x - 7)(x + 3)}$",
-       "r": "Factor first."
+       "r": "Factor the top and the bottom.",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -7$, $q = 3$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
+      },
+      {
+       "k": "Multiply the factors back: $(x - 7)(x + 3) = x^2 - 4x - 21$."
       }
      ],
      "marks": 1
@@ -1461,7 +2159,8 @@ window.UNITS.t3={
       {
        "t": "$0$ and $7$",
        "fb": "$0$ is a zero of the top.",
-       "ok": false
+       "ok": false,
+       "y": "$0$ makes the top zero. A zero on top is allowed."
       },
       {
        "t": "$7$ and $-3$",
@@ -1471,18 +2170,34 @@ window.UNITS.t3={
       {
        "t": "$-7$ and $3$",
        "fb": "The signs are wrong.",
-       "ok": false
+       "ok": false,
+       "y": "Lost the signs: $x - 7 = 0$ gives $7$ and $x + 3 = 0$ gives $-3$."
       },
       {
        "t": "$-3$ only",
        "fb": "$7$ also makes the original undefined.",
-       "ok": false
+       "ok": false,
+       "y": "$-3$ does make it undefined, but so does $7$, which was in the original denominator."
       }
      ],
      "sol": [
       {
-       "w": "$(x - 7)(x + 3) = 0$",
-       "r": "Before cancelling."
+       "p": "Excluded values come from the denominator as it was before anything cancelled."
+      },
+      {
+       "w": "$(x - 7)(x + 3) = 0$, so $x = 7$ or $x = -3$",
+       "r": "Set the original denominator equal to zero.",
+       "rules": [
+        [
+         "Zero product property",
+         "if $pq = 0$, then $p = 0$ or $q = 0$",
+         "$p = x - 7$, $q = x + 3$"
+        ]
+       ],
+       "y": "Two numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
+      },
+      {
+       "k": "At $x = 7$ the original reads $\\dfrac00$, which has no value."
       }
      ],
      "marks": 1
@@ -1496,12 +2211,14 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{x^2 + 4}{x^2}$",
        "fb": "$4$ is not a factor of the bottom.",
-       "ok": false
+       "ok": false,
+       "y": "The $4$ is added on top, so $x^2$ is not a factor of the whole top."
       },
       {
        "t": "$\\dfrac{x + 6}{x + 2}$",
        "fb": "There is no common factor.",
-       "ok": false
+       "ok": false,
+       "y": "$x + 6$ and $x + 2$ share no factor."
       },
       {
        "t": "$\\dfrac{3x + 6}{x + 2}$",
@@ -1511,13 +2228,28 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{x}{x + 1}$",
        "fb": "$x$ is a term, not a factor, below.",
-       "ok": false
+       "ok": false,
+       "y": "$x$ is a factor above but only a term below."
       }
      ],
      "sol": [
       {
+       "p": "Something can cancel only when the top and bottom share a whole factor."
+      },
+      {
        "w": "$\\dfrac{3(x + 2)}{x + 2} = 3$",
-       "r": "Common factor."
+       "r": "Factor $3$ out of $3x + 6$, then cancel.",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "$c = x + 2$"
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "k": "At $x = 1$: $\\dfrac93 = 3$."
       }
      ],
      "marks": 1
@@ -1535,14 +2267,33 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{6x^2 + 9x}{3x}$ and state the restriction.",
        "sol": [
         {
+         "p": "The bottom is one term, so look for that factor on top."
+        },
+        {
          "w": "$\\dfrac{3x(2x + 3)}{3x}$",
          "r": "Factor the numerator.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 3x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$2x + 3$",
          "r": "Cancel $3x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = 3x$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 0$",
@@ -1552,6 +2303,9 @@ window.UNITS.t3={
         {
          "f": "[[plot -4 4 -4 9 | grid | line 2,3 | open 0,3]]",
          "c": "The graph is the line y = 2x + 3 with the point at x = 0 missing."
+        },
+        {
+         "k": "Test one allowed value: $x = 1$ makes the start $\\dfrac{15}{3}$ and the answer $2 + 3$."
         }
        ],
        "ans": "$2x + 3$, $x \\ne 0$"
@@ -1572,19 +2326,49 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{x^2 + 4x}{x^2 - 3x - 28}$, with restrictions.",
        "sol": [
         {
+         "p": "Factor both parts and look for the shared bracket. Note the restrictions before cancelling."
+        },
+        {
          "w": "$\\dfrac{x(x + 4)}{(x - 7)(x + 4)}$",
-         "r": "Factor both.",
-         "m": "M1A1"
+         "r": "Factor the top and the bottom.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -7$, $q = 4$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$\\dfrac{x}{x - 7}$",
          "r": "Cancel $x + 4$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = x + 4$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 7, -4$",
-         "r": "Values that make the original denominator zero.",
-         "m": "A1"
+         "r": "Use the values that make the original denominator zero.",
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+        },
+        {
+         "k": "At $x = 1$: the original is $\\dfrac{5}{-30}$ and the answer is $\\dfrac{1}{-6}$, which are equal."
         }
        ],
        "ans": "$\\dfrac{x}{x-7}$, $x \\ne 7, -4$"
@@ -1605,24 +2389,51 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{9 - x^2}{x^2 + x - 12}$.",
        "sol": [
         {
+         "p": "$9 - x^2$ and $x - 3$ run in opposite directions, so expect to take out a minus sign."
+        },
+        {
          "w": "$\\dfrac{(3 - x)(3 + x)}{(x + 4)(x - 3)}$",
          "r": "Factor the top and the bottom.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$9 - x^2 = (3 - x)(3 + x)$"
+          ],
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 4$, $q = -3$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.\nMultiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$3 - x = -(x - 3)$",
-         "r": "Make the factors match.",
+         "r": "Take out $-1$ to make the factors match.",
          "m": "M1"
         },
         {
          "w": "$-\\dfrac{x + 3}{x + 4}$",
-         "r": "Cancel $x - 3$.",
-         "m": "A1"
+         "r": "Cancel $x - 3$ and keep the minus sign.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = x - 3$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 3, -4$",
-         "r": "From the original denominator.",
+         "r": "Read them from the original denominator.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 0$: $\\dfrac{9}{-12} = -\\dfrac34$, and the answer gives $-\\dfrac34$."
         }
        ],
        "ans": "$-\\dfrac{x+3}{x+4}$, $x \\ne 3, -4$"
@@ -1655,7 +2466,8 @@ window.UNITS.t3={
       {
        "t": "Multiply by $\\dfrac cd$",
        "fb": "That is multiplication by the divisor.",
-       "ok": false
+       "ok": false,
+       "y": "That multiplies by the divisor itself, which undoes nothing."
       },
       {
        "t": "Multiply by $\\dfrac dc$",
@@ -1665,18 +2477,34 @@ window.UNITS.t3={
       {
        "t": "Divide the numerators only",
        "fb": "Both parts change.",
-       "ok": false
+       "ok": false,
+       "y": "A fraction is divided by flipping the whole divisor, not by working on the tops alone."
       },
       {
        "t": "Flip the first fraction",
        "fb": "Only the second is flipped.",
-       "ok": false
+       "ok": false,
+       "y": "Only the divisor is flipped. The first fraction stays as it is."
       }
      ],
      "sol": [
       {
+       "p": "Dividing by a fraction can be turned into a multiplication. Decide which fraction turns over."
+      },
+      {
        "w": "$\\dfrac ab \\cdot \\dfrac dc$",
-       "r": "Keep, change, flip."
+       "r": "Keep the first, change to times, flip the second.",
+       "rules": [
+        [
+         "Dividing fractions",
+         "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+         ""
+        ]
+       ],
+       "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
+      },
+      {
+       "k": "With numbers, $\\dfrac12 \\div \\dfrac14 = \\dfrac12 \\cdot 4 = 2$, and two quarters do make a half."
       }
      ],
      "marks": 1
@@ -1690,17 +2518,20 @@ window.UNITS.t3={
       {
        "t": "$1$ and $-2$",
        "fb": "$3$ is also excluded.",
-       "ok": false
+       "ok": false,
+       "y": "$3$ is excluded as well, since $x - 3$ is a denominator of the divisor."
       },
       {
        "t": "$1$ only",
        "fb": "$3$ makes the divisor undefined.",
-       "ok": false
+       "ok": false,
+       "y": "$x = 3$ makes the divisor itself undefined."
       },
       {
        "t": "$1$ and $3$",
        "fb": "The divisor's numerator cannot be zero either.",
-       "ok": false
+       "ok": false,
+       "y": "$x + 2$ ends up on the bottom after flipping, so $-2$ is excluded too."
       },
       {
        "t": "$1, 3$ and $-2$",
@@ -1710,8 +2541,22 @@ window.UNITS.t3={
      ],
      "sol": [
       {
-       "w": "$x - 1$, $x - 3$, $x + 2 \\ne 0$",
-       "r": "All denominators."
+       "p": "Check every denominator that appears, both before and after the flip."
+      },
+      {
+       "w": "$x - 1 \\ne 0$, $x - 3 \\ne 0$, $x + 2 \\ne 0$",
+       "r": "List the original denominators and the divisor's numerator.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         "$x + 2$ moves to the bottom after flipping"
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "At $x = -2$ the divisor is $0$, and nothing can be divided by $0$."
       }
      ],
      "marks": 1
@@ -1730,23 +2575,45 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{x}{2}$",
        "fb": "The power of $x$ is lower, not higher.",
-       "ok": false
+       "ok": false,
+       "y": "Cancelled the powers the wrong way up."
       },
       {
        "t": "$\\dfrac{32}{x^3}$",
        "fb": "This multiplies the wrong parts.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the top of one fraction by the top of the other but added nothing to cancel."
       },
       {
        "t": "$2x$",
        "fb": "The $x$ should remain below.",
-       "ok": false
+       "ok": false,
+       "y": "Kept the $x$ on top. The bottom has the higher power."
       }
      ],
      "sol": [
       {
+       "p": "Join the two into one fraction, then cancel common factors."
+      },
+      {
        "w": "$\\dfrac{8x}{4x^2} = \\dfrac{2}{x}$",
-       "r": "Cancel."
+       "r": "Multiply across, then cancel $4x$.",
+       "rules": [
+        [
+         "Multiplying fractions",
+         "$\\dfrac ab \\cdot \\dfrac cd = \\dfrac{ac}{bd}$",
+         ""
+        ],
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "$c = 4x$"
+        ]
+       ],
+       "y": "Taking $\\dfrac ab$ of $\\dfrac cd$ cuts into $b$ times as many parts and keeps $a$ times as many of them.\n$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "k": "Picking $x = 2$, the product is $\\dfrac12 \\cdot 2 = 1$, and the answer $\\dfrac2x$ is also $1$."
       }
      ],
      "marks": 1
@@ -1764,19 +2631,46 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{x^2 - 25}{x^2 - 2x - 15} \\cdot \\dfrac{x + 3}{x + 4}$.",
        "sol": [
         {
+         "p": "Factor everything before multiplying, so common factors show up."
+        },
+        {
          "w": "$\\dfrac{(x - 5)(x + 5)}{(x - 5)(x + 3)} \\cdot \\dfrac{x + 3}{x + 4}$",
          "r": "Factor the first fraction.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$x^2 - 25 = (x - 5)(x + 5)$"
+          ],
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = -5$, $q = 3$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.\nMultiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
         },
         {
          "w": "$\\dfrac{x + 5}{x + 4}$",
          "r": "Cancel $x - 5$ and $x + 3$.",
-         "m": "M1A1"
+         "m": "M1A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "the factors are $x - 5$ and $x + 3$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 5, -3, -4$",
-         "r": "Zero denominators.",
+         "r": "Use every value that made a denominator zero.",
          "m": "A1"
+        },
+        {
+         "k": "At $x = 0$: $\\dfrac{-25}{-15} \\cdot \\dfrac34 = \\dfrac54$, matching $\\dfrac54$."
         }
        ],
        "ans": "$\\dfrac{x+5}{x+4}$, $x \\ne 5, -3, -4$"
@@ -1797,19 +2691,46 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{6x^2 - 18x}{x^2 + x - 12} \\div \\dfrac{3x}{x^2 - 16}$.",
        "sol": [
         {
+         "p": "Turn the division into a multiplication, then factor and cancel across both fractions."
+        },
+        {
          "w": "$\\dfrac{6x(x - 3)}{(x + 4)(x - 3)} \\cdot \\dfrac{(x - 4)(x + 4)}{3x}$",
          "r": "Factor and multiply by the reciprocal.",
-         "m": "M1M1"
+         "m": "M1M1",
+         "rules": [
+          [
+           "Dividing fractions",
+           "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+           ""
+          ],
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$x^2 - 16 = (x - 4)(x + 4)$"
+          ]
+         ],
+         "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$.\nMultiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$2(x - 4)$",
          "r": "Cancel the common factors.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "the factors are $3x$, $x - 3$ and $x + 4$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 0, 3, \\pm4$",
-         "r": "Include the divisor's zeros.",
+         "r": "Include the zeros of the divisor's numerator.",
          "m": "A1"
+        },
+        {
+         "k": "Substituting $x = 1$ gives $-6$ both in the division and in $2(x - 4)$."
         }
        ],
        "ans": "$2x - 8$, $x \\ne 0, 3, \\pm4$"
@@ -1830,24 +2751,59 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{x^2 + 7x + 10}{x^2 - 4} \\div \\dfrac{x + 5}{x + 4}$.",
        "sol": [
         {
+         "p": "Flip the divisor first. Then every factor can be cancelled against any other in the product."
+        },
+        {
          "w": "$\\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)}$",
          "r": "Factor the first fraction.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 2$, $q = 5$"
+          ],
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$x^2 - 4 = (x - 2)(x + 2)$"
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nMultiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$\\dfrac{(x + 2)(x + 5)}{(x - 2)(x + 2)} \\cdot \\dfrac{x + 4}{x + 5}$",
-         "r": "Multiply by the reciprocal.",
-         "m": "M1"
+         "r": "Multiply by the reciprocal of the divisor.",
+         "m": "M1",
+         "rules": [
+          [
+           "Dividing fractions",
+           "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+           ""
+          ]
+         ],
+         "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
         },
         {
          "w": "$\\dfrac{x + 4}{x - 2}$",
          "r": "Cancel $x + 2$ and $x + 5$.",
-         "m": "A1A1"
+         "m": "A1A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "the factors are $x + 2$ and $x + 5$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne \\pm2, -4, -5$",
-         "r": "Exclude zeros of all denominators and the divisor.",
+         "r": "Exclude zeros of all denominators and of the divisor's top.",
          "m": "A1"
+        },
+        {
+         "k": "With $x = 0$ the starting fractions divide to $-2$, which is what $\\dfrac{x + 4}{x - 2}$ gives."
         }
        ],
        "ans": "$\\dfrac{x+4}{x-2}$, $x \\ne \\pm2, -4, -5$"
@@ -1880,7 +2836,8 @@ window.UNITS.t3={
       {
        "t": "$x$",
        "fb": "It is missing $x + 1$.",
-       "ok": false
+       "ok": false,
+       "y": "Missing $x + 1$, so the second fraction cannot be written over it."
       },
       {
        "t": "$x(x + 1)$",
@@ -1890,18 +2847,26 @@ window.UNITS.t3={
       {
        "t": "$x + 1$",
        "fb": "$x$ must divide it too.",
-       "ok": false
+       "ok": false,
+       "y": "$x$ has to divide the common denominator too."
       },
       {
        "t": "$2x + 1$",
        "fb": "Adding the denominators is not the LCD.",
-       "ok": false
+       "ok": false,
+       "y": "Adding the denominators does not give a multiple of either."
       }
      ],
      "sol": [
       {
-       "w": "$x(x+1)$",
-       "r": "Product of different factors."
+       "p": "The common denominator must be a multiple of both. These two share no factor."
+      },
+      {
+       "w": "$x(x + 1)$",
+       "r": "Multiply the two different factors."
+      },
+      {
+       "k": "It divides by $x$ to leave $x + 1$, and by $x + 1$ to leave $x$."
       }
      ],
      "marks": 1
@@ -1915,7 +2880,8 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{20}{x - 2}$",
        "fb": "This multiplies.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the numerators. Adding fractions adds them."
       },
       {
        "t": "$\\dfrac{9}{x - 2}$",
@@ -1925,18 +2891,34 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{9}{(x-2)^2}$",
        "fb": "The denominator stays.",
-       "ok": false
+       "ok": false,
+       "y": "Multiplied the denominators, which is for multiplying fractions."
       },
       {
        "t": "$\\dfrac{9}{2x - 4}$",
        "fb": "Denominators are not added.",
-       "ok": false
+       "ok": false,
+       "y": "Added the denominators as well. They name the size of the parts and stay."
       }
      ],
      "sol": [
       {
+       "p": "Both fractions have the same denominator already."
+      },
+      {
        "w": "$\\dfrac{4 + 5}{x - 2}$",
-       "r": "Same denominator."
+       "r": "Add the numerators and keep the denominator.",
+       "rules": [
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         "$a = 4$, $b = 5$, $c = x - 2$"
+        ]
+       ],
+       "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
+      },
+      {
+       "k": "Choose $x = 3$, where the two fractions are just $4$ and $5$ and the answer is $9$."
       }
      ],
      "marks": 1
@@ -1950,12 +2932,14 @@ window.UNITS.t3={
       {
        "t": "Change only the first sign",
        "fb": "The second would be wrong.",
-       "ok": false
+       "ok": false,
+       "y": "The minus applies to both terms, not just the first."
       },
       {
        "t": "Ignore the sign",
        "fb": "The result would change.",
-       "ok": false
+       "ok": false,
+       "y": "Dropping the minus would add the fraction instead."
       },
       {
        "t": "Put $x + 4$ in brackets and change every sign",
@@ -1965,13 +2949,28 @@ window.UNITS.t3={
       {
        "t": "Subtract the denominators",
        "fb": "They are kept.",
-       "ok": false
+       "ok": false,
+       "y": "The denominators are never subtracted."
       }
      ],
      "sol": [
       {
+       "p": "A minus in front of a fraction belongs to its whole numerator."
+      },
+      {
        "w": "$-(x + 4) = -x - 4$",
-       "r": "Distribute the minus."
+       "r": "Put brackets round the numerator and distribute the minus.",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = -1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
+      },
+      {
+       "k": "Put in $x = 1$: the bracket is $5$, so subtracting it must give $-5$, and $-1 - 4$ does."
       }
      ],
      "marks": 1
@@ -1989,24 +2988,46 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{7}{x} - \\dfrac{3}{x + 2}$.",
        "sol": [
         {
+         "p": "The denominators share nothing, so the common one is their product."
+        },
+        {
          "w": "LCD $x(x + 2)$",
-         "r": "Find the common denominator.",
+         "r": "Choose the common denominator.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{7(x + 2) - 3x}{x(x + 2)}$",
-         "r": "Build and combine.",
-         "m": "M1"
+         "r": "Multiply each top by the missing factor, then combine.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           "$c = x(x + 2)$"
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
         },
         {
          "w": "$\\dfrac{4x + 14}{x(x + 2)}$",
-         "r": "Collect like terms.",
-         "m": "A1"
+         "r": "Expand and collect like terms.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 7$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x \\ne 0, -2$",
-         "r": "Zero denominators.",
+         "r": "Use the values that make a denominator zero.",
          "m": "A1"
+        },
+        {
+         "k": "For $x = 1$ the question reads $7 - 1$, and the answer reads $\\dfrac{18}{3}$: both are $6$."
         }
        ],
        "ans": "$\\dfrac{4x+14}{x(x+2)}$, $x \\ne 0, -2$"
@@ -2027,24 +3048,53 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{5x}{x^2 - 25} - \\dfrac{2}{x - 5}$.",
        "sol": [
         {
+         "p": "$x^2 - 25$ already contains $x - 5$, so it is the common denominator."
+        },
+        {
          "w": "$x^2 - 25 = (x - 5)(x + 5)$, which is the LCD",
-         "r": "Factor the first denominator as a difference of squares.",
-         "m": "M1"
+         "r": "Factor the first denominator.",
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$b = 5$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$\\dfrac{5x - 2(x + 5)}{(x - 5)(x + 5)}$",
-         "r": "Multiply the second by $\\tfrac{x+5}{x+5}$.",
-         "m": "M1"
+         "r": "Multiply the second fraction by $\\dfrac{x + 5}{x + 5}$, then subtract.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           ""
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
         },
         {
          "w": "$\\dfrac{3x - 10}{(x - 5)(x + 5)}$",
-         "r": "Collect the terms in the top.",
+         "r": "Collect the terms on top.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = -2$"
+          ]
+         ]
+        },
+        {
+         "w": "$x \\ne \\pm5$",
+         "r": "Write the excluded values.",
          "m": "A1"
         },
         {
-         "w": "$x \\ne \\pm 5$",
-         "r": "Excluded values.",
-         "m": "A1"
+         "k": "Zero is easy to test: the question gives $\\dfrac25$, and the answer gives $\\dfrac{-10}{-25}$, the same."
         }
        ],
        "ans": "$\\dfrac{3x-10}{x^2-25}$, $x \\ne \\pm5$"
@@ -2065,29 +3115,67 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{6x}{x^2 - 25} - \\dfrac{3}{x - 5}$.",
        "sol": [
         {
+         "p": "Combine first, then look again: the new numerator may share a factor with the bottom."
+        },
+        {
          "w": "$x^2 - 25 = (x - 5)(x + 5)$",
          "r": "Factor the first denominator.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$b = 5$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
          "w": "$\\dfrac{6x - 3(x + 5)}{(x - 5)(x + 5)}$",
-         "r": "Use the LCD.",
-         "m": "M1"
+         "r": "Write both over the common denominator.",
+         "m": "M1",
+         "rules": [
+          [
+           "Adding fractions",
+           "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+           ""
+          ]
+         ],
+         "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
         },
         {
          "w": "$\\dfrac{3(x - 5)}{(x - 5)(x + 5)}$",
          "r": "Collect the top and take out $3$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 3$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$\\dfrac{3}{x + 5}$",
          "r": "Cancel $x - 5$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = x - 5$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+        },
+        {
+         "w": "$x \\ne \\pm5$",
+         "r": "Keep both original restrictions, even the one that cancelled.",
          "m": "A1"
         },
         {
-         "w": "$x \\ne \\pm 5$",
-         "r": "Keep the original restrictions.",
-         "m": "A1"
+         "k": "At $x = 0$: $0 + \\dfrac35 = \\dfrac35$, and $\\dfrac{3}{5}$ matches."
         }
        ],
        "ans": "$\\dfrac{3}{x+5}$, $x \\ne \\pm5$"
@@ -2120,17 +3208,20 @@ window.UNITS.t3={
       {
        "t": "Add $1$ and $2$",
        "fb": "These are different kinds of terms.",
-       "ok": false
+       "ok": false,
+       "y": "$1$ and $2$ sit in different places of the fraction and cannot be combined like that."
       },
       {
        "t": "Cancel the $x$",
        "fb": "Nothing is a factor yet.",
-       "ok": false
+       "ok": false,
+       "y": "$x$ is only part of a sum in each, so it is not a factor to cancel."
       },
       {
        "t": "Flip the top",
        "fb": "Only a division of single fractions is flipped.",
-       "ok": false
+       "ok": false,
+       "y": "Flipping works when the top and the bottom are each a single fraction."
       },
       {
        "t": "Multiply the top and bottom by $3x$",
@@ -2140,8 +3231,21 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "Look for one thing that clears both small denominators at once."
+      },
+      {
        "w": "$\\dfrac{x^2 + 6x}{3x + 15}$",
-       "r": "After multiplying by $3x$."
+       "r": "Multiply the top and the bottom by $3x$.",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "read backwards: multiplying both parts by $3x$ keeps the value"
+        ]
+       ]
+      },
+      {
+       "k": "Compare the two at $x = 3$: the original is $3 \\div \\dfrac83$, and the new fraction is $\\dfrac{27}{24}$. Each is $\\dfrac98$."
       }
      ],
      "marks": 1
@@ -2155,7 +3259,8 @@ window.UNITS.t3={
       {
        "t": "$0$ only",
        "fb": "$x = -1$ makes the bottom zero.",
-       "ok": false
+       "ok": false,
+       "y": "$x = -1$ makes $1 + \\dfrac1x$ equal to $0$, so it is excluded too."
       },
       {
        "t": "$0$ and $-1$",
@@ -2165,18 +3270,34 @@ window.UNITS.t3={
       {
        "t": "None",
        "fb": "Both values break it.",
-       "ok": false
+       "ok": false,
+       "y": "Both values break the expression, one in the small fraction and one in the big one."
       },
       {
        "t": "$-1$ only",
        "fb": "$x = 0$ is undefined.",
-       "ok": false
+       "ok": false,
+       "y": "$x = 0$ makes $\\dfrac1x$ undefined."
       }
      ],
      "sol": [
       {
+       "p": "There are two denominators: the small one and the big one. Check each."
+      },
+      {
        "w": "$1 + \\dfrac1x = 0$ when $x = -1$",
-       "r": "Check the main denominator too."
+       "r": "The small fraction rules out $0$. Now set the big denominator to zero.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "At $x = -1$: the bottom is $1 - 1 = 0$."
       }
      ],
      "marks": 1
@@ -2190,7 +3311,8 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{ac}{bd}$",
        "fb": "That is multiplication.",
-       "ok": false
+       "ok": false,
+       "y": "That multiplies the two fractions instead of dividing."
       },
       {
        "t": "$\\dfrac{ad}{bc}$",
@@ -2200,18 +3322,34 @@ window.UNITS.t3={
       {
        "t": "$\\dfrac{a + d}{b + c}$",
        "fb": "Addition is not involved.",
-       "ok": false
+       "ok": false,
+       "y": "A fraction over a fraction is a division, so nothing is added."
       },
       {
        "t": "$\\dfrac{bc}{ad}$",
        "fb": "This is upside down.",
-       "ok": false
+       "ok": false,
+       "y": "Flipped the wrong one. The bottom fraction is the one turned over."
       }
      ],
      "sol": [
       {
-       "w": "$\\dfrac ab \\cdot \\dfrac dc$",
-       "r": "Divide means multiply by the reciprocal."
+       "p": "The big fraction bar means \"divided by\"."
+      },
+      {
+       "w": "$\\dfrac ab \\cdot \\dfrac dc = \\dfrac{ad}{bc}$",
+       "r": "Multiply the top fraction by the reciprocal of the bottom one.",
+       "rules": [
+        [
+         "Dividing fractions",
+         "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+         ""
+        ]
+       ],
+       "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$."
+      },
+      {
+       "k": "With numbers, $\\dfrac{1/2}{1/4} = 2$, and $\\dfrac{1 \\cdot 4}{2 \\cdot 1} = 2$."
       }
      ],
      "marks": 1
@@ -2229,14 +3367,25 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{\\frac{x}{4} - 1}{1 - \\frac{4}{x}}$.",
        "sol": [
         {
+         "p": "The small denominators are $4$ and $x$, so $4x$ clears both at once."
+        },
+        {
          "w": "Multiply top and bottom by $4x$",
-         "r": "The LCD of the small fractions.",
+         "r": "Use the LCD of the small fractions.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{x^2 - 4x}{4x - 16}$",
-         "r": "Distribute.",
-         "m": "M1"
+         "r": "Distribute the $4x$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 4x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$\\dfrac{x(x - 4)}{4(x - 4)}$",
@@ -2245,13 +3394,24 @@ window.UNITS.t3={
         },
         {
          "w": "$\\dfrac{x}{4}$",
-         "r": "Cancel.",
-         "m": "A1"
+         "r": "Cancel $x - 4$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = x - 4$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x \\ne 0, 4$",
-         "r": "Exclude the zeros.",
+         "r": "Exclude where a small or big denominator is zero.",
          "m": "A1"
+        },
+        {
+         "k": "A value such as $x = 8$ turns the original into $1 \\div \\dfrac12 = 2$, matching $\\dfrac84$."
         }
        ],
        "ans": "$\\dfrac x4$, $x \\ne 0, 4$"
@@ -2272,14 +3432,25 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{\\frac{x}{3} + 2}{3 + \\frac{9}{x}}$.",
        "sol": [
         {
+         "p": "Clear the denominators $3$ and $x$ together, then factor what appears."
+        },
+        {
          "w": "Multiply top and bottom by $3x$",
-         "r": "Clear the denominators.",
+         "r": "Use the LCD of the small fractions.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{x^2 + 6x}{9x + 27}$",
-         "r": "Distribute.",
-         "m": "M1A1"
+         "r": "Distribute the $3x$.",
+         "m": "M1A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 3x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$\\dfrac{x(x + 6)}{9(x + 3)}$",
@@ -2288,8 +3459,19 @@ window.UNITS.t3={
         },
         {
          "w": "$x \\ne 0, -3$",
-         "r": "Original restrictions.",
-         "m": "A1"
+         "r": "Keep the original restrictions.",
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+        },
+        {
+         "k": "At the allowed value $x = 3$, the original and the simplified fraction both equal one half."
         }
        ],
        "ans": "$\\dfrac{x(x+6)}{9(x+3)}$, $x \\ne 0, -3$"
@@ -2310,24 +3492,54 @@ window.UNITS.t3={
        "text": "Simplify $\\dfrac{\\frac{1}{x} - \\frac{1}{3}}{\\frac{1}{x^2} - \\frac19}$.",
        "sol": [
         {
+         "p": "The small denominators are $x$, $3$, $x^2$ and $9$. Their LCD is $9x^2$."
+        },
+        {
          "w": "Multiply top and bottom by $9x^2$",
-         "r": "The LCD.",
+         "r": "Use the LCD of all the small fractions.",
          "m": "M1"
         },
         {
          "w": "$\\dfrac{9x - 3x^2}{9 - x^2}$",
          "r": "Distribute.",
-         "m": "M1A1"
+         "m": "M1A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = 9x^2$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$\\dfrac{3x(3 - x)}{(3 - x)(3 + x)}$",
          "r": "Factor the top and the bottom.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Difference of squares",
+           "$(a + b)(a - b) = a^2 - b^2$",
+           "$9 - x^2 = (3 - x)(3 + x)$"
+          ]
+         ],
+         "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
         },
         {
-         "w": "$\\dfrac{3x}{x + 3}$, $x \\ne 0, \\pm 3$",
+         "w": "$\\dfrac{3x}{x + 3}$, $x \\ne 0, \\pm3$",
          "r": "Cancel $3 - x$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           "$c = 3 - x$"
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+        },
+        {
+         "k": "At $x = 1$: $\\dfrac{2/3}{8/9} = \\dfrac34$, and $\\dfrac{3}{4}$ matches."
         }
        ],
        "ans": "$\\dfrac{3x}{x+3}$, $x \\ne 0, \\pm3$"
@@ -2360,17 +3572,20 @@ window.UNITS.t3={
       {
        "t": "Cancel the $x$",
        "fb": "$x$ is not a factor on both sides.",
-       "ok": false
+       "ok": false,
+       "y": "$x$ is a term in $x + 5$, so it cannot cancel."
       },
       {
        "t": "Add the numerators",
        "fb": "That loses the denominators.",
-       "ok": false
+       "ok": false,
+       "y": "Adding the numerators leaves out what each was divided by."
       },
       {
        "t": "Set the numerators equal",
        "fb": "Denominators differ.",
-       "ok": false
+       "ok": false,
+       "y": "Numerators are equal only when the denominators are the same."
       },
       {
        "t": "Cross multiply",
@@ -2380,8 +3595,22 @@ window.UNITS.t3={
      ],
      "sol": [
       {
-       "w": "$(x+5)(x-4) = x(x-1)$",
-       "r": "Cross multiply."
+       "p": "The equation is one fraction equal to another."
+      },
+      {
+       "w": "$(x + 5)(x - 4) = x(x - 1)$",
+       "r": "Multiply each top by the other bottom.",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$a = x + 5$, $b = x$, $c = x - 1$, $d = x - 4$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
+      },
+      {
+       "k": "Expanding gives $x^2 + x - 20 = x^2 - x$, so $x = 10$, and $\\dfrac{15}{10} = \\dfrac96$."
       }
      ],
      "marks": 1
@@ -2395,12 +3624,14 @@ window.UNITS.t3={
       {
        "t": "The equation has all values",
        "fb": "The equation may have none.",
-       "ok": false
+       "ok": false,
+       "y": "One rejected value does not make every number a solution."
       },
       {
        "t": "Replace it with $-3$",
        "fb": "There is no rule for that.",
-       "ok": false
+       "ok": false,
+       "y": "Changing the sign gives a different number, with no reason behind it."
       },
       {
        "t": "Reject it",
@@ -2410,17 +3641,32 @@ window.UNITS.t3={
       {
        "t": "Keep it",
        "fb": "It is not a valid value.",
-       "ok": false
+       "ok": false,
+       "y": "It makes a denominator zero, so it cannot be kept."
       }
      ],
      "sol": [
+      {
+       "p": "A solution has to be a value the original equation can actually use."
+      },
       {
        "f": "[[plot -2 8 -5 5 | grid | rat 1,3,0]]",
        "c": "An expression with x − 3 in a denominator has no value at x = 3."
       },
       {
-       "w": "Division by zero is undefined",
-       "r": "Extraneous."
+       "w": "Reject it, because $x - 3$ would be $0$",
+       "r": "Test the value in the original denominator.",
+       "rules": [
+        [
+         "Excluded values",
+         "a denominator can never be $0$",
+         ""
+        ]
+       ],
+       "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+      },
+      {
+       "k": "At $x = 3$ the equation contains $\\dfrac{1}{0}$, so neither side has a value."
       }
      ],
      "marks": 1
@@ -2434,12 +3680,14 @@ window.UNITS.t3={
       {
        "t": "make the equation quadratic",
        "fb": "That only happens sometimes.",
-       "ok": false
+       "ok": false,
+       "y": "The degree of the new equation depends on the problem."
       },
       {
        "t": "avoid checking",
        "fb": "Checking is still needed.",
-       "ok": false
+       "ok": false,
+       "y": "Clearing can create an answer that the original cannot use, so checking is still needed."
       },
       {
        "t": "clear every denominator",
@@ -2449,13 +3697,28 @@ window.UNITS.t3={
       {
        "t": "find the domain",
        "fb": "The domain comes from the denominators.",
-       "ok": false
+       "ok": false,
+       "y": "Domain comes from the denominators, which you must note before clearing them."
       }
      ],
      "sol": [
       {
+       "p": "Ask what the LCD does to each fraction."
+      },
+      {
        "w": "LCD $\\times$ each term",
-       "r": "Removes fractions."
+       "r": "Multiply every term, so that each denominator cancels.",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         ""
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
+      },
+      {
+       "k": "$\\dfrac x2 + \\dfrac x3 = 5$ becomes $3x + 2x = 30$, with no fractions left."
       }
      ],
      "marks": 1
@@ -2473,33 +3736,55 @@ window.UNITS.t3={
        "text": "Solve $\\dfrac{x + 4}{x} = \\dfrac{x - 2}{x - 5}$.",
        "sol": [
         {
+         "p": "One fraction equals one fraction, so cross multiply. Note the excluded values first."
+        },
+        {
          "w": "Restrictions $x \\ne 0, 5$",
-         "r": "Zero denominators.",
+         "r": "Read the values that make a denominator zero.",
          "m": "A1"
         },
         {
          "w": "$(x + 4)(x - 5) = x(x - 2)$",
-         "r": "Cross multiply.",
-         "m": "M1"
+         "r": "Multiply each top by the other bottom.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           ""
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
         },
         {
          "w": "$x^2 - x - 20 = x^2 - 2x$",
          "r": "Expand each side.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           ""
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x = 20$",
-         "r": "Cancel $x^2$, then add $2x$ and $20$.",
+         "r": "Take $x^2$ from both sides, then add $2x$ and $20$.",
          "m": "A1"
         },
         {
-         "w": "Check: $\\tfrac{24}{20} = \\tfrac{18}{15}$",
-         "r": "Both sides equal $\\tfrac65$.",
+         "w": "Check: $\\dfrac{24}{20} = \\dfrac{18}{15}$",
+         "r": "Substitute into both sides, which equal $\\dfrac65$.",
          "m": "A1"
         },
         {
          "f": "[[plot -4 30 -4 6 | rat 4,0,1 | rat 3,5,1 | pt 20,1.2 n x = 20]]",
          "c": "The two curves cross at x = 20."
+        },
+        {
+         "k": "$20$ is not $0$ or $5$, so it is allowed."
         }
        ],
        "ans": "$x = 20$"
@@ -2520,24 +3805,46 @@ window.UNITS.t3={
        "text": "Solve $\\dfrac{3x + 1}{5} - \\dfrac{x - 4}{2} = 3$.",
        "sol": [
         {
+         "p": "The denominators are numbers, so multiply every term by their LCD, $10$."
+        },
+        {
          "w": "Multiply every term by $10$",
-         "r": "The LCD.",
+         "r": "Use the LCD of $5$ and $2$.",
          "m": "M1"
         },
         {
          "w": "$2(3x + 1) - 5(x - 4) = 30$",
-         "r": "Distribute.",
-         "m": "M1"
+         "r": "Cancel each denominator. The minus stays with the whole second top.",
+         "m": "M1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           ""
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x + 22 = 30$",
-         "r": "Combine the like terms.",
-         "m": "A1"
+         "r": "Expand and combine like terms.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = -5$ on the second bracket"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$x = 8$",
          "r": "Subtract $22$.",
          "m": "A1"
+        },
+        {
+         "k": "In the first equation, $x = 8$ makes the fractions $\\dfrac{25}{5}$ and $\\dfrac{4}{2}$, and their difference is $3$."
         }
        ],
        "ans": "$x = 8$"
@@ -2558,14 +3865,33 @@ window.UNITS.t3={
        "text": "Solve $\\dfrac{x}{x - 2} + \\dfrac{1}{x} = \\dfrac{4}{x^2 - 2x}$.",
        "sol": [
         {
+         "p": "Factor $x^2 - 2x$ first: it shows the LCD and the excluded values together."
+        },
+        {
          "w": "Restrictions $x \\ne 0, 2$",
          "r": "Factor $x^2 - 2x = x(x - 2)$.",
-         "m": "A1"
+         "m": "A1",
+         "rules": [
+          [
+           "Excluded values",
+           "a denominator can never be $0$",
+           ""
+          ]
+         ],
+         "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
         },
         {
          "w": "$x^2 + (x - 2) = 4$",
          "r": "Multiply every term by $x(x - 2)$.",
-         "m": "M1"
+         "m": "M1",
+         "rules": [
+          [
+           "Cancelling a common factor",
+           "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+           ""
+          ]
+         ],
+         "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
         },
         {
          "w": "$x^2 + x - 6 = 0$",
@@ -2574,13 +3900,29 @@ window.UNITS.t3={
         },
         {
          "w": "$(x + 3)(x - 2) = 0$",
-         "r": "Factor the top and the bottom.",
-         "m": "M1"
+         "r": "Factor the quadratic.",
+         "m": "M1",
+         "rules": [
+          [
+           "Factoring a trinomial",
+           "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+           "$p = 3$, $q = -2$"
+          ],
+          [
+           "Zero product property",
+           "if $pq = 0$, then $p = 0$ or $q = 0$",
+           ""
+          ]
+         ],
+         "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end.\nTwo numbers that are not zero cannot multiply to zero, so at least one factor must be zero."
         },
         {
          "w": "$x = -3$ only, since $x = 2$ is excluded",
-         "r": "Reject the extraneous value.",
+         "r": "Reject the value that the restrictions ruled out.",
          "m": "R1"
+        },
+        {
+         "k": "Put $-3$ back into the equation: the left side is $\\dfrac35 - \\dfrac13 = \\dfrac{4}{15}$, matching the right."
         }
        ],
        "ans": "$x = -3$"
@@ -2613,17 +3955,20 @@ window.UNITS.t3={
       {
        "t": "$x = \\dfrac{y - 1}{2}$",
        "fb": "The fraction was inverted.",
-       "ok": false
+       "ok": false,
+       "y": "The fraction was turned over. Swapping does not invert anything."
       },
       {
        "t": "$x = \\dfrac{2}{x - 1}$",
        "fb": "$y$ was not swapped.",
-       "ok": false
+       "ok": false,
+       "y": "Only $x$ and $y$ trade places. Here $y$ was left in place of $x$."
       },
       {
        "t": "$y = \\dfrac{2}{y - 1}$",
        "fb": "$x$ was not swapped.",
-       "ok": false
+       "ok": false,
+       "y": "$x$ was not swapped, so $y$ appears on both sides."
       },
       {
        "t": "$x = \\dfrac{2}{y - 1}$",
@@ -2633,8 +3978,22 @@ window.UNITS.t3={
      ],
      "sol": [
       {
-       "w": "Swap both",
-       "r": "Then solve for $y$."
+       "p": "An inverse runs the function backwards, so $x$ and $y$ trade places."
+      },
+      {
+       "w": "$x = \\dfrac{2}{y - 1}$",
+       "r": "Swap every $x$ and $y$.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "k": "$(3, 1)$ is on $y = \\dfrac{2}{x - 1}$, and $(1, 3)$ satisfies the swapped equation."
       }
      ],
      "marks": 1
@@ -2648,17 +4007,20 @@ window.UNITS.t3={
       {
        "t": "$y = x$",
        "fb": "That is the identity.",
-       "ok": false
+       "ok": false,
+       "y": "$y = x$ is the mirror line, not the inverse of $\\dfrac1x$."
       },
       {
        "t": "$y = -\\dfrac1x$",
        "fb": "The sign does not change.",
-       "ok": false
+       "ok": false,
+       "y": "No sign changes when $x$ and $y$ are swapped."
       },
       {
        "t": "$y = x^2$",
        "fb": "This is unrelated.",
-       "ok": false
+       "ok": false,
+       "y": "Squaring has nothing to do with this function."
       },
       {
        "t": "$y = \\dfrac1x$",
@@ -2668,12 +4030,26 @@ window.UNITS.t3={
      ],
      "sol": [
       {
+       "p": "Swap and solve, and compare with what you started with."
+      },
+      {
        "f": "[[plot -5 5 -4 4 | grid | rat 1,0,0 | dash 1,0]]",
        "c": "The graph of y = 1/x is its own reflection in the dashed line y = x."
       },
       {
-       "w": "$x = \\dfrac1y$ gives $y = \\dfrac1x$",
-       "r": "Self-inverse."
+       "w": "$x = \\dfrac1y$, so $y = \\dfrac1x$",
+       "r": "Swap $x$ and $y$, then solve for $y$.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "k": "$\\dfrac{1}{1/4} = 4$: applying it twice returns the start."
       }
      ],
      "marks": 1
@@ -2692,27 +4068,44 @@ window.UNITS.t3={
       {
        "t": "horizontal asymptote $y = -3$",
        "fb": "The sign does not change.",
-       "ok": false
+       "ok": false,
+       "y": "Reflection in $y = x$ keeps the number $3$ and does not change its sign."
       },
       {
        "t": "no asymptote",
        "fb": "The asymptotes reflect in $y = x$.",
-       "ok": false
+       "ok": false,
+       "y": "The asymptote reflects along with the graph, so it does not disappear."
       },
       {
        "t": "vertical asymptote $x = 3$",
        "fb": "Coordinates swap.",
-       "ok": false
+       "ok": false,
+       "y": "The roles of $x$ and $y$ swap, so a vertical line does not stay vertical."
       }
      ],
      "sol": [
+      {
+       "p": "The inverse's graph is a reflection in $y = x$. Reflect the line too."
+      },
       {
        "f": "[[plot -3 9 -3 9 | grid | fn 2/(x-3)+1 ; 3.2 9 | fd 2/(x-1)+3 ; 1.2 9 | va 3 | ha 3]]",
        "c": "An example. The vertical asymptote x = 3 becomes the horizontal asymptote y = 3."
       },
       {
-       "w": "Reflect in $y = x$",
-       "r": "Lines swap."
+       "w": "Horizontal asymptote $y = 3$",
+       "r": "Reflect $x = 3$ in the line $y = x$.",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
+      },
+      {
+       "k": "In the example, the dashed curve levels off at height $3$."
       }
      ],
      "marks": 1
@@ -2730,9 +4123,20 @@ window.UNITS.t3={
        "text": "Find the inverse of $f(x) = \\dfrac{3}{x} + 2$.",
        "sol": [
         {
+         "p": "Swap $x$ and $y$, then undo the operations to get $y$ alone."
+        },
+        {
          "w": "$x = \\dfrac3y + 2$",
-         "r": "Swap.",
-         "m": "M1"
+         "r": "Swap $x$ and $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$x - 2 = \\dfrac3y$",
@@ -2741,12 +4145,23 @@ window.UNITS.t3={
         },
         {
          "w": "$f^{-1}(x) = \\dfrac{3}{x - 2}$",
-         "r": "Solve for $y$.",
-         "m": "A1"
+         "r": "Multiply by $y$ and divide by $x - 2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Cross multiplication",
+           "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+           "$\\dfrac{x - 2}{1} = \\dfrac{3}{y}$"
+          ]
+         ],
+         "y": "Multiply both sides by $bd$ and each denominator cancels."
         },
         {
          "f": "[[plot -6 9 -6 9 | grid | rat 3,0,2 | fd 3/(x-2) ; -6 1.6 | fd 3/(x-2) ; 2.3 9]]",
          "c": "The solid graph is f and the dashed graph is its inverse."
+        },
+        {
+         "k": "Follow one number there and back: $f$ sends $1$ to $5$, and the inverse sends $5$ to $1$."
         }
        ],
        "ans": "$f^{-1}(x) = \\dfrac{3}{x-2}$"
@@ -2767,28 +4182,50 @@ window.UNITS.t3={
        "text": "Find the inverse of $g(x) = \\dfrac{x + 1}{x - 2}$.",
        "sol": [
         {
+         "p": "$y$ will appear twice, so clear the fraction, then gather every $y$ on one side."
+        },
+        {
          "w": "$x = \\dfrac{y + 1}{y - 2}$",
-         "r": "Swap.",
-         "m": "M1"
+         "r": "Swap $x$ and $y$.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$x(y - 2) = y + 1$",
-         "r": "Multiply by $y - 2$.",
+         "r": "Multiply both sides by $y - 2$.",
          "m": "M1"
         },
         {
          "w": "$xy - y = 2x + 1$",
-         "r": "Collect the $y$ terms.",
-         "m": "A1"
+         "r": "Expand, then collect the $y$ terms on one side.",
+         "m": "A1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           "$a = x$"
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$g^{-1}(x) = \\dfrac{2x + 1}{x - 1}$",
-         "r": "Factor out $y$ and divide.",
+         "r": "Factor out $y$ and divide by $x - 1$.",
          "m": "A1"
         },
         {
          "f": "[[plot -6 9 -6 9 | grid | rat 3,2,1 | fd 3/(x-1)+2 ; -6 0.6 | fd 3/(x-1)+2 ; 1.4 9]]",
          "c": "The solid graph is g and the dashed graph is its inverse."
+        },
+        {
+         "k": "The inverse should undo $g$. Since $g(3) = 4$, it must send $4$ back to $3$, and $\\dfrac93$ does."
         }
        ],
        "ans": "$g^{-1}(x) = \\dfrac{2x+1}{x-1}$"
@@ -2809,24 +4246,46 @@ window.UNITS.t3={
        "text": "Find $h^{-1}(x)$.",
        "sol": [
         {
+         "p": "Swap, multiply up, and collect $y$, because it appears in two places."
+        },
+        {
          "w": "$x(y + 3) = 2y - 1$",
-         "r": "Swap and multiply.",
-         "m": "M1"
+         "r": "Swap $x$ and $y$, then multiply by the denominator.",
+         "m": "M1",
+         "rules": [
+          [
+           "Inverse points",
+           "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+           ""
+          ]
+         ],
+         "y": "The inverse runs the function backwards, so what went in now comes out."
         },
         {
          "w": "$xy - 2y = -1 - 3x$",
-         "r": "Collect $y$.",
-         "m": "M1"
+         "r": "Expand and collect the $y$ terms.",
+         "m": "M1",
+         "rules": [
+          [
+           "Distributive property",
+           "$a(b \\pm c) = ab \\pm ac$",
+           ""
+          ]
+         ],
+         "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
         },
         {
          "w": "$y(x - 2) = -(3x + 1)$",
-         "r": "Factor the top and the bottom.",
+         "r": "Take out $y$ on the left and $-1$ on the right.",
          "m": "A1"
         },
         {
          "w": "$h^{-1}(x) = \\dfrac{-3x - 1}{x - 2}$",
          "r": "Divide both sides by $x - 2$.",
          "m": "A1"
+        },
+        {
+         "k": "Round trip: $h$ takes $1$ to $\\dfrac14$, and the answer brings $\\dfrac14$ back to $1$."
         }
        ],
        "ans": "$h^{-1}(x) = \\dfrac{3x+1}{2-x}$"
@@ -2837,18 +4296,32 @@ window.UNITS.t3={
        "text": "State the domain and range of $h^{-1}$.",
        "sol": [
         {
+         "p": "The inverse swaps inputs and outputs, so its domain is the range of $h$."
+        },
+        {
          "w": "Domain $x \\ne 2$",
-         "r": "$h$ has horizontal asymptote $y = 2$.",
-         "m": "A1"
+         "r": "$h$ has horizontal asymptote $y = 2$, so it never outputs $2$.",
+         "m": "A1",
+         "rules": [
+          [
+           "Leading coefficients",
+           "$y = \\dfrac{ax + b}{cx + d}$ has horizontal asymptote $y = \\dfrac ac$",
+           "$a = 2$, $c = 1$"
+          ]
+         ],
+         "y": "For very large $x$ the constants hardly matter, so the fraction is close to $\\dfrac{ax}{cx}$."
         },
         {
          "w": "Range $y \\ne -3$",
-         "r": "$h$ has vertical asymptote $x = -3$.",
+         "r": "$h$ has vertical asymptote $x = -3$, so it never inputs $-3$.",
          "m": "A1"
         },
         {
          "f": "[[plot -9 12 -13 7 | grid | rat -7,2,-3 | tag 2,5 e x = 2 | tag 8,-3 n y = −3]]",
          "c": "The graph of the inverse of h."
+        },
+        {
+         "k": "The denominator of $h^{-1}(x) = \\dfrac{3x + 1}{2 - x}$ is zero at $x = 2$."
         }
        ],
        "ans": "$x \\ne 2$; $y \\ne -3$"
@@ -2876,27 +4349,44 @@ window.UNITS.t3={
     {
      "t": "$(2, 6)$, $(3, 9)$, $(4, 12)$",
      "fb": "Each ratio is $3$.",
-     "ok": false
+     "ok": false,
+     "y": "These have the same quotient, $3$, which is direct variation."
     },
     {
      "t": "$(1, 4)$, $(2, 5)$, $(3, 6)$",
      "fb": "Neither is constant.",
-     "ok": false
+     "ok": false,
+     "y": "Each pair differs by $3$. Neither the product nor the quotient stays fixed."
     },
     {
      "t": "$(2, 4)$, $(3, 9)$, $(4, 16)$",
      "fb": "This is $y = x^2$.",
-     "ok": false
+     "ok": false,
+     "y": "Here $y = x^2$, so the product keeps growing."
     }
    ],
    "sol": [
+    {
+     "p": "Multiply each pair. Inverse variation is the list where every product matches."
+    },
     {
      "f": "[[plot 0 9 0 12 | fd 18/x ; 1.5 9 | dots 2,9 3,6 6,3]]",
      "c": "The points lie on y = 18/x."
     },
     {
      "w": "$2 \\cdot 9 = 3 \\cdot 6 = 6 \\cdot 3$",
-     "r": "Constant product."
+     "r": "Multiply the pairs in the first list.",
+     "rules": [
+      [
+       "Inverse variation",
+       "$y = \\dfrac{k}{x}$, so $xy = k$",
+       "$k = 18$"
+      ]
+     ],
+     "y": "Doubling $x$ halves $y$, so the product stays at the same number, $k$."
+    },
+    {
+     "k": "The first coordinate rises from $2$ to $6$ while the second falls from $9$ to $3$."
     }
    ],
    "marks": 1,
@@ -2914,12 +4404,14 @@ window.UNITS.t3={
     {
      "t": "$y \\ne 4$",
      "fb": "That is the excluded $x$.",
-     "ok": false
+     "ok": false,
+     "y": "$4$ is the input that is not allowed, which affects the domain."
     },
     {
      "t": "All real $y$",
      "fb": "$2$ is never reached.",
-     "ok": false
+     "ok": false,
+     "y": "The fraction is never $0$, so the value $2$ is never reached."
     },
     {
      "t": "$y \\ne 2$",
@@ -2929,17 +4421,32 @@ window.UNITS.t3={
     {
      "t": "$y \\ne 5$",
      "fb": "The numerator does not set the range.",
-     "ok": false
+     "ok": false,
+     "y": "The numerator stretches the graph and does not set a missing output."
     }
    ],
    "sol": [
+    {
+     "p": "The range is missing the height of the horizontal asymptote."
+    },
     {
      "f": "[[plot -5 13 -6 9 | grid | rat 5,4,2 | tag 11,2 s y = 2]]",
      "c": ""
     },
     {
-     "w": "$\\dfrac{5}{x-4} \\ne 0$",
-     "r": "So $y \\ne 2$."
+     "w": "$\\dfrac{5}{x - 4} \\ne 0$, so $y \\ne 2$",
+     "r": "Ask whether the fraction can ever be zero.",
+     "rules": [
+      [
+       "Reciprocal function",
+       "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+       "$a = 5$, $h = 4$, $k = 2$"
+      ]
+     ],
+     "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+    },
+    {
+     "k": "Setting $y = 2$ needs $\\dfrac{5}{x - 4} = 0$, which no $x$ gives."
     }
    ],
    "marks": 1,
@@ -2962,27 +4469,44 @@ window.UNITS.t3={
     {
      "t": "At $x = -2$",
      "fb": "That is a zero.",
-     "ok": false
+     "ok": false,
+     "y": "$-2$ is where the factor $x + 2$ is zero, giving an intercept."
     },
     {
      "t": "There is an asymptote at $x = 1$",
      "fb": "The factor cancels completely.",
-     "ok": false
+     "ok": false,
+     "y": "The factor $x - 1$ cancels completely, so no factor is left to make an asymptote."
     },
     {
      "t": "There is no break",
      "fb": "The original is undefined at $1$.",
-     "ok": false
+     "ok": false,
+     "y": "The original still has $0$ on the bottom at $x = 1$."
     }
    ],
    "sol": [
+    {
+     "p": "A factor that appears top and bottom cancels and leaves a gap in the graph."
+    },
     {
      "f": "[[plot -5 5 -3 7 | grid | line 1,2 | open 1,3 | tag 1,3 nw (1, 3)]]",
      "c": ""
     },
     {
-     "w": "$x - 1$ cancels, $x \\ne 1$",
-     "r": "Point $(1, 3)$."
+     "w": "$x - 1$ cancels, with $x \\ne 1$, giving the point $(1, 3)$",
+     "r": "Put $x = 1$ into the simplified form $x + 2$.",
+     "rules": [
+      [
+       "Hole in a graph",
+       "a factor that cancels leaves a hole where that factor is $0$",
+       "the factor is $x - 1$"
+      ]
+     ],
+     "y": "The original has no value there, but the simplified form agrees with it everywhere else."
+    },
+    {
+     "k": "At $x = 1.01$ the function gives $3.01$, close to $3$."
     }
    ],
    "marks": 1,
@@ -3000,12 +4524,14 @@ window.UNITS.t3={
     {
      "t": "$x + 9$",
      "fb": "The factors are $x \\pm 3$.",
-     "ok": false
+     "ok": false,
+     "y": "$9$ splits into $3 \\times 3$, so the factors are $x - 3$ and $x + 3$."
     },
     {
      "t": "$x - 3$",
      "fb": "The other factor remains.",
-     "ok": false
+     "ok": false,
+     "y": "Kept the wrong factor. $x - 3$ cancels, and $x + 3$ remains."
     },
     {
      "t": "$x + 3$",
@@ -3015,17 +4541,32 @@ window.UNITS.t3={
     {
      "t": "$x^2 - 3$",
      "fb": "Terms were cancelled.",
-     "ok": false
+     "ok": false,
+     "y": "Cancelled the $x$ in $x^2$ with the $x$ below, but they are terms."
     }
    ],
    "sol": [
+    {
+     "p": "The top is a difference of two squares."
+    },
     {
      "f": "[[plot -4 6 -2 9 | grid | line 1,3 | open 3,6]]",
      "c": "The graph is the line y = x + 3 with the point at x = 3 missing."
     },
     {
-     "w": "$\\dfrac{(x-3)(x+3)}{x-3}$",
-     "r": "Cancel."
+     "w": "$\\dfrac{(x - 3)(x + 3)}{x - 3}$",
+     "r": "Factor the top, then cancel $x - 3$.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$b = 3$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "k": "Any allowed value will do: at $x = 4$ the fraction is $7$, and so is $x + 3$."
     }
    ],
    "marks": 1,
@@ -3043,7 +4584,8 @@ window.UNITS.t3={
     {
      "t": "$(x + 2)^2(x - 2)$",
      "fb": "A factor is repeated needlessly.",
-     "ok": false
+     "ok": false,
+     "y": "A factor was repeated. The common denominator needs each factor only once."
     },
     {
      "t": "$(x - 2)(x + 2)$",
@@ -3053,18 +4595,34 @@ window.UNITS.t3={
     {
      "t": "$x^2 + x - 2$",
      "fb": "This is not a multiple.",
-     "ok": false
+     "ok": false,
+     "y": "This expression does not factor to include $x - 2$, so neither denominator divides it properly."
     },
     {
      "t": "$x + 2$",
      "fb": "It does not contain $x - 2$.",
-     "ok": false
+     "ok": false,
+     "y": "It lacks the factor $x - 2$ that the first denominator needs."
     }
    ],
    "sol": [
     {
-     "w": "$x^2 - 4 = (x-2)(x+2)$",
-     "r": "The first denominator already contains both."
+     "p": "Factor the first denominator. It may already contain the second."
+    },
+    {
+     "w": "$x^2 - 4 = (x - 2)(x + 2)$",
+     "r": "Factor and compare with $x + 2$.",
+     "rules": [
+      [
+       "Difference of squares",
+       "$(a + b)(a - b) = a^2 - b^2$",
+       "$b = 2$"
+      ]
+     ],
+     "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel."
+    },
+    {
+     "k": "$x + 2$ divides $(x - 2)(x + 2)$ exactly, leaving $x - 2$."
     }
    ],
    "marks": 1,
@@ -3082,12 +4640,14 @@ window.UNITS.t3={
     {
      "t": "One, $x = 5$",
      "fb": "That makes the denominator zero.",
-     "ok": false
+     "ok": false,
+     "y": "$x = 5$ makes both denominators zero."
     },
     {
      "t": "Infinitely many",
      "fb": "The sides are equal only at the excluded value.",
-     "ok": false
+     "ok": false,
+     "y": "The sides are equal only when $x = 5$, which is not allowed."
     },
     {
      "t": "None",
@@ -3097,13 +4657,28 @@ window.UNITS.t3={
     {
      "t": "Two",
      "fb": "There is only one candidate.",
-     "ok": false
+     "ok": false,
+     "y": "Cross multiplying gives only one value, $x = 5$, and it is rejected."
     }
    ],
    "sol": [
     {
-     "w": "$x = 5$ is extraneous",
-     "r": "No solution."
+     "p": "Solve as usual, then check the answer against the denominator."
+    },
+    {
+     "w": "$x = 5$ is extraneous, so there is no solution",
+     "r": "The tops give $x = 5$, which makes $x - 5 = 0$.",
+     "rules": [
+      [
+       "Excluded values",
+       "a denominator can never be $0$",
+       ""
+      ]
+     ],
+     "y": "Division by $0$ has no value, because no number times $0$ gives back a number such as $5$."
+    },
+    {
+     "k": "For any allowed $x$, equal fractions with equal denominators need equal tops, $x = 5$."
     }
    ],
    "marks": 1,
@@ -3121,12 +4696,14 @@ window.UNITS.t3={
     {
      "t": "$y = \\dfrac{x - 1}{4}$",
      "fb": "That is the reciprocal.",
-     "ok": false
+     "ok": false,
+     "y": "That is the fraction turned over, not the inverse function."
     },
     {
      "t": "$y = \\dfrac{4}{x} - 1$",
      "fb": "The sign is wrong.",
-     "ok": false
+     "ok": false,
+     "y": "Added where the $1$ should be subtracted, or the other way round: $x = \\dfrac{4}{y - 1}$ gives $y = \\dfrac4x + 1$."
     },
     {
      "t": "$y = \\dfrac{4}{x} + 1$",
@@ -3136,17 +4713,32 @@ window.UNITS.t3={
     {
      "t": "$y = \\dfrac{4}{x + 1}$",
      "fb": "The $1$ belongs outside.",
-     "ok": false
+     "ok": false,
+     "y": "The $1$ is added after dividing, not inside the denominator."
     }
    ],
    "sol": [
+    {
+     "p": "Swap $x$ and $y$, then get $y$ alone."
+    },
     {
      "f": "[[plot -7 9 -6 8 | grid | rat 4,1,0 | fd 4/x+1 ; -7 -0.5 | fd 4/x+1 ; 0.5 9]]",
      "c": "The solid graph is the function and the dashed graph is its inverse."
     },
     {
-     "w": "$y - 1 = \\dfrac{4}{x}$",
-     "r": "Solve for $y$."
+     "w": "$y - 1 = \\dfrac{4}{x}$, so $y = \\dfrac4x + 1$",
+     "r": "From $x = \\dfrac{4}{y - 1}$, multiply by $y - 1$, divide by $x$, then add $1$.",
+     "rules": [
+      [
+       "Inverse points",
+       "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+       ""
+      ]
+     ],
+     "y": "The inverse runs the function backwards, so what went in now comes out."
+    },
+    {
+     "k": "The original sends $3$ to $2$, and $\\dfrac42 + 1 = 3$ sends $2$ back."
     }
    ],
    "marks": 1,
@@ -3168,14 +4760,20 @@ window.UNITS.t3={
      "text": "Find $s(0)$ and $s(12)$.",
      "sol": [
       {
-       "w": "$s(0) = 150$",
+       "p": "\"Find $s(0)$\" means put that time in place of $t$."
+      },
+      {
+       "w": "$s(0) = \\dfrac{900}{6} = 150$",
        "r": "Substitute $t = 0$.",
        "m": "A1"
       },
       {
-       "w": "$s(12) = 50$",
+       "w": "$s(12) = \\dfrac{900}{18} = 50$",
        "r": "Substitute $t = 12$.",
        "m": "A1"
+      },
+      {
+       "k": "A later time gives a smaller speed, as the denominator has grown."
       }
      ],
      "ans": "$150$ and $50$"
@@ -3186,18 +4784,32 @@ window.UNITS.t3={
      "text": "When is the speed $60$ cm/s?",
      "sol": [
       {
+       "p": "Now the speed is known and the time is wanted, so set the model equal to $60$."
+      },
+      {
        "w": "$60(t + 6) = 900$",
-       "r": "Multiply by $t + 6$.",
-       "m": "M1"
+       "r": "Multiply both sides by $t + 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$\\dfrac{60}{1} = \\dfrac{900}{t + 6}$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
       },
       {
        "w": "$t = 9$",
-       "r": "Divide by $60$, then subtract $6$.",
+       "r": "Divide both sides by $60$, then subtract $6$.",
        "m": "A1"
       },
       {
        "f": "[[plot 0 30 0 180 | fn 900/(x+6) | pt 0,150 ne (0, 150) | pt 9,60 ne (9, 60) | pt 12,50 ne (12, 50) | xl time t (s) | yl speed (cm/s)]]",
        "c": ""
+      },
+      {
+       "k": "Run it forwards: after $9$ seconds the model gives $\\dfrac{900}{15} = 60$."
       }
      ],
      "ans": "$t = 9$ s"
@@ -3208,14 +4820,28 @@ window.UNITS.t3={
      "text": "State the domain and range in this context.",
      "sol": [
       {
+       "p": "In context the time cannot be negative. See what that does to the speed."
+      },
+      {
        "w": "Domain $t \\ge 0$",
        "r": "Time starts at zero.",
        "m": "A1"
       },
       {
        "w": "Range $0 < s \\le 150$",
-       "r": "The speed decreases from $150$ towards $0$.",
-       "m": "A1"
+       "r": "The speed starts at $150$ and falls towards $0$ without reaching it.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$a = 900$, $h = -6$, $k = 0$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
+      },
+      {
+       "k": "At $t = 894$ the speed is $1$ cm/s, small but not zero."
       }
      ],
      "ans": "$t \\ge 0$; $0 < s \\le 150$"
@@ -3240,14 +4866,28 @@ window.UNITS.t3={
      "text": "Rewrite as $k + \\dfrac{a}{x - h}$.",
      "sol": [
       {
+       "p": "Write the top using $x - 2$, so that it splits neatly."
+      },
+      {
        "w": "$x + 4 = (x - 2) + 6$",
        "r": "Match the denominator.",
        "m": "M1"
       },
       {
        "w": "$f(x) = 1 + \\dfrac{6}{x - 2}$",
-       "r": "Split.",
-       "m": "A1"
+       "r": "Split into two fractions and simplify.",
+       "m": "A1",
+       "rules": [
+        [
+         "Splitting a fraction",
+         "$\\dfrac{p + q}{r} = \\dfrac pr + \\dfrac qr$",
+         ""
+        ]
+       ],
+       "y": "Dividing a sum by a number divides each part of the sum by it."
+      },
+      {
+       "k": "The two forms agree at $x = 3$, where each equals $7$."
       }
      ],
      "ans": "$1 + \\dfrac{6}{x-2}$"
@@ -3258,19 +4898,41 @@ window.UNITS.t3={
      "text": "Sketch the graph with asymptotes and intercepts.\n\n[[plot -8 10 -8 10 | grid]]",
      "sol": [
       {
-       "w": "Asymptotes $x = 2$, $y = 1$",
-       "r": "From the rewritten form.",
-       "m": "M1"
+       "p": "The form from part (a) gives the asymptotes. The original form gives the intercepts quickly."
+      },
+      {
+       "w": "Asymptotes $x = 2$ and $y = 1$",
+       "r": "Read them from the rewritten form.",
+       "m": "M1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$a = 6$, $h = 2$, $k = 1$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
       },
       {
        "w": "Intercepts $(-4, 0)$ and $(0, -2)$",
-       "r": "Numerator zero; $x = 0$.",
-       "m": "A1"
+       "r": "Set the top to zero, then set $x = 0$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Zero of a fraction",
+         "$\\dfrac pq = 0$ when $p = 0$ and $q \\ne 0$",
+         ""
+        ]
+       ],
+       "y": "A fraction is $0$ only when there is nothing on top to share out."
       },
       {
        "w": "[[plot -8 10 -8 10 | grid | rat 6,2,1 | pt -4,0 sw (−4, 0) | pt 0,-2 w (0, −2)]]",
        "r": "Draw both branches.",
        "m": "A1"
+      },
+      {
+       "k": "The numerator $6$ is positive, so the branches are upper right and lower left."
       }
      ],
      "ans": "Branches about $x = 2$, $y = 1$"
@@ -3296,19 +4958,51 @@ window.UNITS.t3={
      "text": "Simplify $\\dfrac{5x^2 + 20x}{x^2 + 2x - 8} \\div \\dfrac{x}{x^2 - 4}$.",
      "sol": [
       {
+       "p": "Change the division into multiplication, factor every part, then cancel."
+      },
+      {
        "w": "$\\dfrac{5x(x + 4)}{(x + 4)(x - 2)} \\cdot \\dfrac{(x - 2)(x + 2)}{x}$",
-       "r": "Factor and flip.",
-       "m": "M1M1"
+       "r": "Factor, and flip the divisor.",
+       "m": "M1M1",
+       "rules": [
+        [
+         "Dividing fractions",
+         "$\\dfrac ab \\div \\dfrac cd = \\dfrac ab \\cdot \\dfrac dc$",
+         ""
+        ],
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$b = 2$"
+        ],
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = 4$, $q = -2$"
+        ]
+       ],
+       "y": "Dividing by $\\dfrac cd$ asks how many of them fit, which is the same as multiplying by $\\dfrac dc$.\nMultiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.\nMultiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$5(x + 2)$",
-       "r": "Cancel common factors.",
-       "m": "A1"
+       "r": "Cancel the common factors.",
+       "m": "A1",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "the factors are $x$, $x + 4$ and $x - 2$"
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
       },
       {
        "w": "$x \\ne 0, -4, \\pm2$",
-       "r": "Include the divisor's zeros.",
+       "r": "Include the zeros of the divisor's numerator.",
        "m": "A1"
+      },
+      {
+       "k": "A spot check at $x = 1$ gives $15$ from the division and from $5(x + 2)$."
       }
      ],
      "ans": "$5x + 10$, $x \\ne 0, -4, \\pm2$"
@@ -3334,24 +5028,46 @@ window.UNITS.t3={
      "text": "Simplify $\\dfrac{5}{x - 6} + \\dfrac{2}{x + 3}$.",
      "sol": [
       {
+       "p": "No factor is shared, so the common denominator is the product of the two."
+      },
+      {
        "w": "LCD $(x - 6)(x + 3)$",
        "r": "Choose the common denominator.",
        "m": "M1"
       },
       {
        "w": "$\\dfrac{5(x + 3) + 2(x - 6)}{(x - 6)(x + 3)}$",
-       "r": "Build and add.",
-       "m": "M1"
+       "r": "Multiply each top by the missing factor, then add.",
+       "m": "M1",
+       "rules": [
+        [
+         "Adding fractions",
+         "$\\dfrac{a}{c} \\pm \\dfrac{b}{c} = \\dfrac{a \\pm b}{c}$",
+         ""
+        ]
+       ],
+       "y": "The denominator names the size of the parts, so only the number of parts is added or taken away."
       },
       {
        "w": "$\\dfrac{7x + 3}{(x - 6)(x + 3)}$",
-       "r": "Collect the terms in the top.",
-       "m": "A1"
+       "r": "Expand and collect the terms on top.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         ""
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x \\ne 6, -3$",
-       "r": "Zero denominators.",
+       "r": "Use the values that make a denominator zero.",
        "m": "A1"
+      },
+      {
+       "k": "Setting $x = 0$ turns the sum into $-\\dfrac56 + \\dfrac23$, which is $-\\dfrac16$, as the answer says."
       }
      ],
      "ans": "$\\dfrac{7x+3}{(x-6)(x+3)}$, $x \\ne 6, -3$"
@@ -3376,24 +5092,51 @@ window.UNITS.t3={
      "text": "Simplify $\\dfrac{1 - \\frac{4}{x^2}}{1 + \\frac{2}{x}}$.",
      "sol": [
       {
+       "p": "One multiplication by $x^2$ clears both small fractions."
+      },
+      {
        "w": "Multiply top and bottom by $x^2$",
-       "r": "Clear the fractions.",
+       "r": "Use the LCD of the small fractions.",
        "m": "M1"
       },
       {
        "w": "$\\dfrac{x^2 - 4}{x^2 + 2x}$",
-       "r": "Distribute.",
-       "m": "A1"
+       "r": "Distribute the $x^2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = x^2$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$\\dfrac{(x - 2)(x + 2)}{x(x + 2)} = \\dfrac{x - 2}{x}$",
-       "r": "Factor and cancel.",
-       "m": "A1"
+       "r": "Factor and cancel $x + 2$.",
+       "m": "A1",
+       "rules": [
+        [
+         "Difference of squares",
+         "$(a + b)(a - b) = a^2 - b^2$",
+         "$b = 2$"
+        ],
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         "$c = x + 2$"
+        ]
+       ],
+       "y": "Multiplying out gives $a^2 - ab + ab - b^2$, and the two middle terms cancel.\n$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
       },
       {
        "w": "$x \\ne 0, -2$",
-       "r": "Original restrictions.",
+       "r": "Keep the original restrictions.",
        "m": "A1"
+      },
+      {
+       "k": "At $x = 2$ both forms give $0$."
       }
      ],
      "ans": "$\\dfrac{x-2}{x}$, $x \\ne 0, -2$"
@@ -3418,19 +5161,46 @@ window.UNITS.t3={
      "text": "Solve $\\dfrac{5}{x - 2} - \\dfrac{1}{x + 4} = \\dfrac{2x + 30}{x^2 + 2x - 8}$.",
      "sol": [
       {
+       "p": "Factor the right-hand denominator: it is the product of the two on the left."
+      },
+      {
        "w": "$x^2 + 2x - 8 = (x - 2)(x + 4)$, $x \\ne 2, -4$",
-       "r": "Factor and note restrictions.",
-       "m": "A1"
+       "r": "Factor and note the restrictions.",
+       "m": "A1",
+       "rules": [
+        [
+         "Factoring a trinomial",
+         "$x^2 + (p + q)x + pq = (x + p)(x + q)$",
+         "$p = -2$, $q = 4$"
+        ]
+       ],
+       "y": "Multiplying out the brackets gives $px + qx$ in the middle and $pq$ at the end."
       },
       {
        "w": "$5(x + 4) - (x - 2) = 2x + 30$",
-       "r": "Multiply by the LCD.",
-       "m": "M1"
+       "r": "Multiply every term by the LCD.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cancelling a common factor",
+         "$\\dfrac{ac}{bc} = \\dfrac ab$ when $c \\ne 0$",
+         ""
+        ]
+       ],
+       "y": "$\\dfrac cc = 1$, and multiplying by $1$ changes nothing. Only factors can cancel, never terms."
       },
       {
        "w": "$4x + 22 = 2x + 30$",
-       "r": "Combine the like terms.",
-       "m": "A1"
+       "r": "Expand and combine like terms.",
+       "m": "A1",
+       "rules": [
+        [
+         "Distributive property",
+         "$a(b \\pm c) = ab \\pm ac$",
+         "$a = 5$ and $a = -1$"
+        ]
+       ],
+       "y": "$3(10 + 2)$ is three tens and three twos: every term in the bracket is taken $3$ times."
       },
       {
        "w": "$x = 4$",
@@ -3438,9 +5208,12 @@ window.UNITS.t3={
        "m": "A1"
       },
       {
-       "w": "It is not an excluded value",
-       "r": "Check.",
+       "w": "It is not an excluded value, so it stands",
+       "r": "Compare with $2$ and $-4$.",
        "m": "R1"
+      },
+      {
+       "k": "Put $4$ back: the left side is $\\dfrac52 - \\dfrac18$ and the right is $\\dfrac{38}{16}$, both $\\dfrac{19}{8}$."
       }
      ],
      "ans": "$x = 4$"
@@ -3465,6 +5238,9 @@ window.UNITS.t3={
      "text": "Find $I(4)$.",
      "sol": [
       {
+       "p": "Put the distance in place of $d$."
+      },
+      {
        "w": "$I(4) = \\dfrac{480}{10}$",
        "r": "Substitute $d = 4$.",
        "m": "M1"
@@ -3473,6 +5249,9 @@ window.UNITS.t3={
        "w": "$48$ lux",
        "r": "Work out $480 \\div 10$.",
        "m": "A1"
+      },
+      {
+       "k": "The product of brightness and $d + 6$ should be the constant: $48 \\times 10 = 480$."
       }
      ],
      "ans": "$48$ lux"
@@ -3483,13 +5262,24 @@ window.UNITS.t3={
      "text": "At what distance is $I = 20$?",
      "sol": [
       {
+       "p": "The brightness is given and the distance is wanted, so solve the model for $d$."
+      },
+      {
        "w": "$20(d + 6) = 480$",
-       "r": "Cross multiply.",
-       "m": "M1"
+       "r": "Multiply both sides by $d + 6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Cross multiplication",
+         "if $\\dfrac ab = \\dfrac cd$, then $ad = bc$",
+         "$\\dfrac{20}{1} = \\dfrac{480}{d + 6}$"
+        ]
+       ],
+       "y": "Multiply both sides by $bd$ and each denominator cancels."
       },
       {
        "w": "$d + 6 = 24$",
-       "r": "Divide by $20$.",
+       "r": "Divide both sides by $20$.",
        "m": "A1"
       },
       {
@@ -3500,6 +5290,9 @@ window.UNITS.t3={
       {
        "f": "[[plot 0 45 0 100 | fn 480/(x+6) | pt 4,48 ne (4, 48) | pt 18,20 ne (18, 20) | xl distance d (m) | yl brightness (lux)]]",
        "c": ""
+      },
+      {
+       "k": "$\\dfrac{480}{24} = 20$, and $18$ m is farther than $4$ m, so the light is dimmer."
       }
      ],
      "ans": "$18$ meters"
@@ -3510,14 +5303,28 @@ window.UNITS.t3={
      "text": "Interpret the horizontal asymptote.",
      "sol": [
       {
+       "p": "A horizontal asymptote shows what happens far from the lamp."
+      },
+      {
        "w": "$I = 0$",
-       "r": "The fraction approaches zero.",
-       "m": "A1"
+       "r": "The fraction approaches zero as $d$ grows.",
+       "m": "A1",
+       "rules": [
+        [
+         "Reciprocal function",
+         "$y = \\dfrac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$",
+         "$a = 480$, $h = -6$, $k = 0$"
+        ]
+       ],
+       "y": "At $x = h$ the denominator is $0$. Far from $h$ the fraction gets close to $0$, which leaves $k$."
       },
       {
        "w": "The brightness falls towards $0$ lux but never reaches it",
-       "r": "In the model.",
+       "r": "Say it in terms of the lamp.",
        "m": "R1"
+      },
+      {
+       "k": "$I(474) = 1$ lux: faint, but still above zero."
       }
      ],
      "ans": "Approaches $0$ lux"
@@ -3528,14 +5335,28 @@ window.UNITS.t3={
      "text": "Find $I^{-1}(x)$ and say what it gives.",
      "sol": [
       {
-       "w": "$d = \\dfrac{480}{I} - 6$",
-       "r": "Solve for $d$.",
-       "m": "M1"
+       "p": "An inverse reverses the roles: brightness goes in and distance comes out."
+      },
+      {
+       "w": "$I = \\dfrac{480}{d + 6}$ gives $d = \\dfrac{480}{I} - 6$",
+       "r": "Multiply by $d + 6$, divide by $I$, then subtract $6$.",
+       "m": "M1",
+       "rules": [
+        [
+         "Inverse points",
+         "$(a, b)$ on $f$ means $(b, a)$ on $f^{-1}$",
+         ""
+        ]
+       ],
+       "y": "The inverse runs the function backwards, so what went in now comes out."
       },
       {
        "w": "It gives the distance at which the brightness is $I$",
-       "r": "The inverse reverses the model.",
+       "r": "Read what goes in and what comes out.",
        "m": "R1"
+      },
+      {
+       "k": "$\\dfrac{480}{48} - 6 = 4$, which reverses part (a)."
       }
      ],
      "ans": "$I^{-1}(x) = \\dfrac{480}{x} - 6$"

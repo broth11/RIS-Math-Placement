@@ -24,6 +24,7 @@ Do not change a question, an option, an answer or a mark during the pass, except
 | 2026-12-24 | New rules from Ben's review | 1 | Every rule box now has "Why this works". A new letter must be explained and labelled on a diagram, and the check looks for it. One sample (area to volume) got its labelled diagram. |
 | 2026-12-24 | Math 10 Regular Unit 4, skill pages and unit set | 76 | All finished, every picture read. Diagrams were redrawn with each new letter on them, angles of depression are copied down to the object with the reason, and each part has its own plan and check. No question or answer changed. |
 | 2026-12-24 | Graph letters | 7 | The new-letter check now covers graphs too. Seven finished solutions got their letters labelled on the graph. |
+| 2026-12-24 | Math 10 Regular Unit 3, skill pages and unit set | 100 | All finished, every picture read. Rational expressions and functions: each step names its rule, checks put a number into the original, and graph letters are labelled. No question or answer changed. |
 
 ## Corrections to questions or answers
 
